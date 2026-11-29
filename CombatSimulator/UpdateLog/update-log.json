@@ -1,5 +1,17 @@
 [
   {
+    "version": "3.0.1.0",
+    "date": "2026-11-29",
+    "title": "Combat Simulator 3.0.1.0",
+    "changes": [
+      "Duel Camera with death shots and transitions",
+      "Mounted death: your mount falls as a ragdoll, and exact mount collision lets you slump onto it",
+      "Ragdolls now line up with the drawn body: no more sinking into the ground or vanishing while mounted",
+      "Fixed wrong monster attack effects",
+      "Exact ground collision and weapon body-mesh collision are now off by default for new setups and resets (saved settings are kept); turn them on in Ragdoll > Ground Detection and Ragdoll > Weapon Drop"
+    ]
+  },
+  {
     "version": "3.0.0.2",
     "date": "2026-11-22",
     "title": "Combat Simulator 3.0.0.2",
