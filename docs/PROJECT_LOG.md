@@ -73,14 +73,17 @@
 
 - 界面极简：调试和内部参数不进界面（斜杠命令可以），选择用下拉，不让用户手填编号或文本（2026-10-24，用户裁决）。
 - Professional Mode 精简：删掉的控件改为常量，常量取用户已保存的值；用户改过的偏好保留为控件（2026-11-09，用户裁决，`6da2a1e`…`0a7b2fe`）。
-- 精简时的取舍：Enemy Control 的攻击功能删除；Guided Collapse 只留膝盖跪下；逐骨表和 Bone Profiles 删除；近战同时攻击上限滑条保留（2026-11-09，用户裁决）。
+- 精简时的取舍：Enemy Control 的攻击功能删除；Guided Collapse 只留膝盖跪下（2026-11-22 起是 “Death guidance” 下拉里的 Knee buckle 一档，折叠栏已删，见下面“死亡引导”）；逐骨表和 Bone Profiles 删除；近战同时攻击上限滑条保留（2026-11-09，用户裁决）。
 - Glamourer 的死亡/重置套装功能已删；Targets、Party 并入 Combat 页签；Armor Detachment 移到 Ragdoll 页签（2026-11-11，`cbe891d`）。
 - Armor Detachment 的 “Still-attached pieces follow the body” 已删除，连同它为 true 时才走的路径（尸体被投到抓取/托举上时，还穿在身上的衣物跟着搬走：`DismembermentController.ShouldCarryExternalRig`、`IsGarmentWorn`，以及交给库的 `CarryExternalRigOnAnchor` 回调——库里回调为 null 即“什么都不带”，与原来选项关时一样）；用户保存的值是 false，行为不变；退役键 `KoStripGarmentFollowsBody`（2026-11-21，用户裁决）。
 - 伤害数字由插件自己画（客户端角色不显示游戏的 flytext）；别人的数字不弱化，只强化玩家自己的：打出去橙金粗描边不飘动，挨打红色带负号、在胸口高度（2026-11-13，用户裁决，`a371a6e`、`66d23b7`）。
 - 名字和数字默认只在玩家自己的血条上；其他人是小血条，只在“有关”时显示（队友 10 m 内，用户确认合适）；敌人按视线显示，看不到敌人时脚下罗盘指向最近的敌人；匿名模式优先级最高，隐藏全部名字和数字（2026-11-13，用户裁决，`e0553d5`、`00f9d20`、`8a8d4ea`）。
 - 血条前缀是固定状态词，由状态自动决定；自定义 Sim Label / Dead Label 输入框已删（2026-11-13，用户裁决，`7e27feb`）。
 - 结果 banner 一直显示到重置，下面一行写原因，称呼用 you / your；标题：DISGRACED（尸体被抢）、ROUTED（被俘者被处决）、ANNIHILATED（全灭）、REMAINS SECURED（战国主公阵亡但尸体守住）、VICTORY；新模式由规则部件实现 `DescribeOutcome`（问全部部件，后答覆盖先答；B6 起）；Settings → GUI Settings → Show Battle Result Banner 可关（2026-11-13，用户裁决，`8a8d4ea`、`66d23b7`）。
+- 结果 banner 的标题和原因行可由用户改：每种结局一个稳定键（`Battle/Rules/OutcomeTexts.cs`：Victory.PlayerAlive / Victory.PlayerFell / Defeat.Annihilated / Defeat.Executed / WarringStates.LordFellCaptivesExecuted / WarringStates.RemainsSecured / WarringStates.CorpseSeized），规则只挑键、给默认词；设置 `ResultBannerTexts` 只存改过的字段（空或等于默认即不存，默认词以后改了未动的结局照样跟着变）；界面 Settings → GUI Settings → Show Battle Result Banner 下的 “Banner texts” 折叠项：下拉选结局 + Title / Reason line 两个输入框 + Reset / Reset all。这是“只用下拉、不让手填”的获批例外（2026-11-27，用户要求）。
 - 状态词：Killed in battle / Executed / Corpse captured，不用 Fallen（2026-11-13，用户裁决，`8a8d4ea`）。
+- 开发者隐藏功能 HP drain：Combat 页签 → Simulation Controls → “HP drain (Dev)” + “% max HP per second” 滑条（0.1–10，默认 1），只在开发者功能解锁时显示（公开版不出现、不生效）；模拟进行中每帧平滑扣**模拟** HP（`CombatEngine.DrainPlayerHp`，不走 `OnDamageLanded`，无伤害数字/受击），到 0 走正常 `OnEntityDeath`；被俘、已死、未开始时不扣；设置 `DevHpDrainEnabled`（默认关）/`DevHpDrainPercentPerSecond`（2026-11-22，用户要求）。
+- Ragdoll 页签 → Ragdoll Trigger → “Activation Delay (s)” 滑条旁加 “-”/“+” 按钮，每次 ±0.1 s，夹在滑条范围内、取整到 0.1、立即保存（2026-11-22，用户要求）。
 
 ### 默认值 / 配置
 
@@ -88,6 +91,7 @@
 - 退役的设置写进 `Configuration.cs` 的退役键列表，旧配置读入时清掉；删字段要连同 `[JsonExtensionData]` 里的旧键一起清（2026-11-09）。
 - 2026-11-13 新默认值：布娃娃开、身体停下即启动（固定延迟档仍是 1 s）；Mesh LOD 开 5.5 mm；战败嘲讽开、每 3 s（用户裁决，`66d23b7`）。
 - `RagdollAnatomicalHingeAxis` / `RagdollAnatomicalRom` / `RagdollAnthropometricMass` 默认关（2026-07-04，用户实测裁决，`8bdab5f`）。
+- 精确地面（Ragdoll 页签 → Ground Detection → “Exact ground collision”，`RagdollExactGroundCollision`）和武器撞身体网格（Ragdoll 页签 → Weapon Drop → “Weapon collision” = Body mesh，`WeaponBodyMeshContacts`）默认关（武器为 Simple），原因是开销；只影响新装和重置，用户已保存的值不动、不做迁移（2026-11-29，用户裁决）。NPC 碰撞形状的 mesh 默认迁移（`MigrateNpcCollisionMeshDefault`）只记标志、不改值，默认骨骼胶囊不再靠两条迁移的先后顺序。
 
 ### 物理 / 布娃娃
 
@@ -118,12 +122,44 @@
 - `CameraModeCoordinator` 是唯一的镜头写入方，按优先级仲裁（2026-07-03）。
 - Camera 页新增 “Switch to Directed when a battle starts”，默认关；Camera 页控件占页面宽度 60%（2026-11-13，用户裁决，`3a90949`）。
 
+### 自动死亡镜头（2026-11-22，用户裁决；当天晚些时候更正）
+
+- **死亡镜头：被抓机位改回原距离、只调竖直位置；新增五个档案（用户，2026-11-22 夜）**：被抓机位的距离和镜头恢复到 `b2f76d7` 之前（胸到头，0.95 m 画面高 → 静止挂着约 1.5 m），只把画面下移到头顶在画面高 91%（`ShotAnchor.HeadTop`），“从头顶到大腿中部贴合距离”作废。新增 Level close / High close / High full body / Ground line close / Ground line full body（存的数字 15–19）；Ground line 两个按身体最低的投影点把身体放在画面底边（`ShotAnchor.Lowest`），不推近；五个都不受 Allow below ground 影响；原三个档案逐位不变 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§6.1。
+- **记住上一次死亡的水平角度（用户，2026-11-22 夜）**：死亡镜头结束时把“镜头方位 − 死亡时角色的朝向”存进配置（`DuelDeathShotAngle`，一个值，跨会话）；下一次死亡从相机当前方位沿较短的弧平滑转到“朝向 + 记住的角度”（1.2 s 起，峰值 ≤ 150°/s），与高度 / 距离的缓动同时。**在重置时记录**：`Stop` 的最开头先存，早于释放相机；存的路径：重置 / 重开一场、停止模拟、复活、换相机模式、私有场景接管、卸载；换图、登出、出错、读不到身体时不存。只在玩家这次确实转过相机（或用的就是记住的角度）时存；被抓期间转的不计入。转的过程中玩家拖动 → 取消剩下的转动、只跟手。没有记住的角度 → 与之前逐位相同。Duel Camera 折叠栏有一个只在有值时出现的 **Forget angle** 按钮 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1。
+- **水平方向归玩家（用户，2026-11-22 夜，游戏内试过侧向偏好之后）**：Duel 死亡镜头不再选边。方位 = 倒下那一刻相机的方位 + 玩家的左右拖动（游戏相机自己的 yaw 的逐帧变化，一比一、不加弹簧不限速）；开始、静止、姿态变化、被抓、被挡时程序都不改方位。程序只管注视点（档案的主体）、仰角、距离，全部缓动；上下拖动仍锁定，滚轮改远近。视线被墙挡住时不换侧，沿原方向收近并放宽视角，挡的东西没了再缓回去。**选边的整套机制（候选侧、滞后、偏好、静止时重选、被挡换边、回退）和 “Side preference” 下拉同批删除**（设置 `DuelDeathShotSide` 退役）。档案只剩三个，按主体 / 距离 / 高度区分：**Low close**（原 Low three-quarter，数值不变，存的数字仍是 1）、Low on the face、Low full body；只在方向上不同的 Hips up to the face / Low from the feet / Low from behind 删除；**Auto 删除**（它只在方向不同的档案之间挑，方向归玩家后无事可做），默认 Low close。旧值迁移：Hips up to the face → Low on the face，其余 → Low close。被抓机位的主体改为**头顶到大腿中部**（注视点在两端中间，约下胸 / 腹部；距离按这段范围贴合，头顶上方只留正常的头部空间），被抓时方位同样归玩家 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§5、§6.1。下面几条里凡是讲选边、换边、侧向偏好、Auto、六个档案的，以这一条为准。
+- **更正（用户，2026-11-22）：自动死亡镜头只在 Duel 相机模式下起作用；Directed 相机的死亡构图原样恢复**（以 `4ac3039` 为准：`TickDeath` / `SolveDeathFraming` / 凶手双人构图 / 锁俯仰钉缩放 / `OverrideDeathLookAt` / `HoldForCutscene` / 调试叠层 / “Dynamic Cam” 工具条 / “Death shot” 三选一 + Body coverage；六个 `DynCamDeath*` / `ShowDynamicCamToolbar` / `DynCamDebugOverlay` 设置不再退役；私有模块的入口回到原来的含义）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §9.5。下面几条里凡是说“取代 Directed 死亡构图 / 在 Directed Camera 折叠栏里”的，以这一条为准。
+- 档案改为一族低机位镜头（用户游戏内反馈：只有 Low three-quarter 可用）：Low three-quarter（不变）、Low on the face、Hips up to the face、Low from the feet、Low from behind、Low full body + Auto；Face / Along the body / Overhead / Ground profile 删除。**换边永远缓动、没有硬切**；当前的边不坏就不动，要换取离相机最近的一侧。身体被抓起（Enemy Control 的抓取）时用 “When grabbed” 的两个机位（Level / Slightly above）。控件只在 Camera 页签 → Duel Camera 折叠栏：Duel death shot、When grabbed、Allow below ground（设置 `DuelDeathShot` / `DuelDeathShotGrabbed` / `DuelDeathShotBelowGround`；旧键 `DeathShotProfile` / `DeathShotBelowGround` 迁移后退役，已删除的档案 → Auto）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§5、§6.1、§9.4。
+
+- 自动死亡镜头取代 Directed 相机的死亡构图：5 个档案（Low three-quarter、Face、Along the body、Overhead、Ground profile）+ Auto，只用骨骼位置逐帧求解；第一版只拍尸体（凶手双人构图随旧构图删除，以后可作为档案回来）；“Death shot” 下拉改为档案下拉，Body coverage 滑条去掉，“Looking up” 以 Ground profile 保留；死亡镜头期间玩家只保留左右环绕和滚轮，俯仰锁定；默认一条连续镜头，无滚转 → [DEATH_SHOTS.md](DEATH_SHOTS.md)。P0/P1（轨迹导出 + 纯计算求解器 `Camera/DeathShots/` + `Tests/DeathShots`）离线门槛全过；P2（2026-11-22）已接进游戏：`Camera/DeathShotDirector.cs`，由 `DynamicCameraController` 驱动，旧死亡构图（`TickDeath`/`SolveDeathFraming`/锁俯仰钉缩放/`OverrideDeathLookAt`/`HoldForCutscene`/凶手双人构图/调试叠层/浮动工具条）同批删除，待游戏内验证。
+- 眼位阻尼作用在绕注视点的轨道坐标上（直角坐标的缓动会穿过身体，也封不住视线转速）；换边只在开始、第一次静止、被移动后再静止、被挡 1.5 s、改档案时发生，每次死亡在身体被移动前最多一次 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5、§7。
+- 运行时的约定（[DEATH_SHOTS.md](DEATH_SHOTS.md) §9）：位姿交接（`ActiveCameraController.PoseOverride`）是两级的，自动死亡镜头先写、过场镜头（owner 60）后写并覆盖；过场镜头占着相机时自动死亡镜头等待，交还后从过场留下的画面重新开始。玩家的左右环绕取游戏相机 `DirH` 的逐帧变化量、滚轮取 ImGui 原始滚轮（景别），俯仰锁定，重新选边时归零；游戏自己的缩放距离在镜头期间保持不变。设置 `DeathShotProfile` 默认 Auto，不从旧选项迁移（用户裁决）；`DynCamDeathFraming`（Directs 里的 Death）保留；退役键 `DynCamDeathIgnoreKiller`、`DynCamDeathBodyVisibility`、`DynCamDeathBodyBand`、`DynCamDeathAngle`、`ShowDynamicCamToolbar`、`DynCamDebugOverlay`。
+- 地面查询不按网格缓存：求解器在阻尼之后才把眼位压到地面以上，网格化的地面高度在坡上会让眼位一格一格跳；只对同一帧内完全相同的查询去重，每帧射线数写在 `DeathShot:` 的 5 s 汇总里。
+- （已撤销，见本节第一条）侧向偏好（2026-11-22，用户要求）：Duel Camera 折叠栏 **Side preference**（Nearest 默认 / Face side / Behind the head / Body's left / Body's right，设置 `DuelDeathShotSide`）。脸的朝向取自头骨相对绑定姿态的世界旋转（不假定骨轴；物理开始后读布娃娃写回骨架的姿态），只在选边的时刻用，换边照常缓动；脸朝天 → Nearest，脸朝地 → 头转向的一侧，偏好一侧被挡 → 另一侧并记日志。离线：静止时脸在相机一侧 Low three-quarter 76.5% → 87.7%、Auto 58.6% → 91.5%；Nearest 逐位相同 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1。
+- 私有模块：自动死亡镜头没有私有模块入口（私有场景占用相机时它不跑）；`ProfileFramingOverride` / `TemporaryDeathInputs` / `TemporaryDeathActor` 作用在 Directed 自己的死亡构图上，含义与 `4ac3039` 相同（2026-11-22 更正后）。
+- Enemy Control 的 WASD / 左摇杆方向按**实际渲染的视线**的水平分量（`GameCameraView.Forward`），不按游戏相机的 `DirH`：死亡镜头或过场镜头接管画面时 `DirH` 与画面无关，按它算 W 会朝镜头走；水平分量退化（正俯 / 正仰）时才退回 `DirH`（2026-11-22）。
+- 自动死亡镜头期间游戏自己的缩放距离和俯仰都保持在开始时的值；复活的 0.3 s 过渡里 FoV 跟着位姿一起插值；过场死亡镜头交还的同一帧自动镜头就接手 FoV（`CutsceneShotDirector.HandingBack`）（2026-11-22）。
+- “Allow below ground”（2026-11-22，用户裁决：到地面以下做成选项，默认关）：Camera 页签 → Duel Camera → **Allow below ground**，设置 `DuelDeathShotBelowGround`。开启后低机位档案（仰角 < 0 的侧向）在躺地的尸体上保持配方的仰拍位置，眼位在地下（离线：仰 22°、1.25 m、深度中位 0.42 m，对应旧镜头的 19–26°、1.0–1.35 m、0.27–0.48 m）；地面不算遮挡，墙照算（按挡面的法线和高度区分）；其余档案和选项关着时的输出不变（逐位相同）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §9.6。
+- 旧 Death Cam 仅存的三个镜头有 76–81% 的帧眼位离地不足 5 cm、多数在地面以下（当时关着相机碰撞，尸体躺地后等于从地下仰拍）；新镜头不进地面，同样的侧向在躺地后是贴地平拍（离线复现，`Tests/DeathShots`）。
+
+### 决斗镜头（2026-11-22，用户裁决）
+
+- 新增第三个相机模式 **Duel**（Camera 页签 → Camera mode：Game / Follow bone / Directed / Duel），不改现有两个模式；任何时候可用，为 1v1 调校：玩家与一个对手的双人构图，眼位在玩家背后偏一侧（近 36°、远 20°），近则紧、远则宽，关键时刻短暂推近（用户裁决方案草图，细节由实现定）→ [DUEL_CAMERA.md](DUEL_CAMERA.md)。界面只有一个 **Framing** 下拉（Tight / Standard / Wide）。
+- 所有者 `CameraOwner.Duel = 16`：紧挨 Directed 战斗构图（15）之上，让 Enemy Control 附身（20）、自动死亡镜头（25）、私有场景（45）、Follow bone（50）、过场镜头（60）。位姿交接（`ActiveCameraController.PoseOverride`）现在是**三级**的：决斗镜头先写，自动死亡镜头覆盖，过场镜头再覆盖。玩家倒下的那一帧决斗镜头停下，死亡镜头从当时的画面接手；Duel 模式下死亡镜头总是开着（档案取 Directed 页保存的值），`DynamicCameraController` 在 Duel 模式、玩家活着时什么都不做。
+- 镜头自己不越过两人的连线：交叉换位 / 换对手时重新选边（取离眼位近的一侧，走短路转过去）；只有玩家拖过去、或一侧被挡（先同侧让位 20–60°，不行才换侧）才越线，且从玩家背后绕。没有硬切（传送除外）。
+- **游戏按自己相机的 `DirH` 移动玩家**，位姿交接后画面与 `DirH` 无关，所以决斗镜头每帧经协调者写 `DirH`，并从读回值减去写入值得到玩家的拖动。写的是“渲染 yaw 向‘玩家在连线上的正背后’靠拢，最多 30°”，不是纯渲染 yaw：离线闭环里纯渲染 yaw 下按住 D 是螺旋，向内一侧 1.3 s 收到 1.1–1.7 m、镜头被迫 222°/s 绕转；靠拢后 W 正对对手、A / D 是 2.8–3.4 m 的正圆（[DUEL_CAMERA.md](DUEL_CAMERA.md) §7.3、§8.2）。代价是屏幕正上方与 W 差约 20°；待游戏内判断，`DuelCameraSolver.MoveLean = 0` 即改回。
+- 游戏自己也会转 `DirH`（Standard 移动方式下键盘 A / D 转身带着相机、Legacy 下跑动时相机回正、手柄自动回正）：只有鼠标键按着或右摇杆离开中心时才把 `DirH` / `DirV` 的变化算作玩家拖动，其余写回。Standard 下 A / D 因此是原地转身、绕圈用 Q / E；Legacy 下 W 朝对手、A / D 绕圈（按游戏的已知行为推的，待游戏内核对）→ [DUEL_CAMERA.md](DUEL_CAMERA.md) §7.2、§7.3。
+- 没有对手满 2 s，决斗镜头把相机还给游戏（0.3 s 过渡）并等待，有对手再缓入（单人构图锁着俯仰和缩放，像相机被锁）。Duel 模式下相机碰撞补丁与 Directed 一样常开；Death shot 档案和 Allow below ground 在 Duel Camera 折叠栏里也能改。
+- 死亡镜头和决斗镜头共用 `Camera/CameraCollisionWorld.cs`（从 `DeathShotDirector` 原样搬出的世界查询）。
+- 关键时刻只用插件已有的事件：`CombatEvents.DamageLanded`（重击、击倒）和轮询 `TelegraphSystem.Active`（格挡成功、大招将至）；插件里没有“破防 / 硬直”事件，没有为镜头加玩法。
+- “Switch to Directed when a battle starts” 不把 Duel 模式改成 Directed。
+
 ### 特效 / 语音
 
 - Effects → VFX → “Others' skill effects”：All / Limited（默认，镜头 20 m 内、每秒最多 4 个）/ None；玩家自己的和打到玩家的总是显示。技能特效是插件自己生成的，游戏的战斗特效设置管不到，所以在插件里限（2026-11-14，用户提出问题，档位由协调者定，`def39cd`）。
 - 弓/枪普攻在箭到达时结算（0.6 s + 飞行时间）；箭用弓模型自带的 `atr_arrow` 子网格（2026-11-01，`c8b60e1`、`aa35fbf`）。
 - 台词分类只按日文意思判断，英文不管（2026-10-25，用户裁决）。
 - 一个敌人只有一个声音，不跨声线借台词；缺台词就静默（2026-10-25，用户裁决，`2c831de`）。
+- 寒冷地区的呼气白雾在模拟死亡的身体上停掉（2026-11-22）：钩住游戏生成白雾的 VfxContainer 每帧函数（`Effects/ColdBreathSuppressor.cs`，签名扫描，模块偏移约 `0x8CF2E0`），主人在模拟里已死（战斗进行中，且玩家 `PlayerState`、`NpcSelector.SelectedNpcs` 里的敌人、`Companions` 里的队友 `State.IsAlive` 为 false）就在调原函数之前返回——和游戏自己对 `Mode == Dead` 的提前返回一样，计时器不走；不写任何游戏状态。签名找不到时只记一条警告、功能关闭。复活 / 重置 / 停战后照常呼气。
 
 ### 敌人行为层 / Enemy Control（2026-11-15）
 
@@ -152,10 +188,20 @@
 - Armor Detachment 触发：Off / On KO（倒地当下）/ On ragdoll activated（该角色布娃娃物理开始时）；“每次受击”删除。设置 `KoStripTrigger`，旧键 `KoStripEnabled`/`KoStripOnHitEnabled` 迁移后退役。
 - 分离 Timing：On death（默认，死亡当下；身体上的部位在布娃娃开始前由插件逐帧收起）/ On ragdoll activated。设置 `DismemberTiming`，玩家与敌人共用。
 
+### 死亡引导（2026-11-22，用户裁决）
+
+- Ragdoll 页签 → Ragdoll Trigger 新增下拉 **Death guidance**（Auto / Limp / Knee buckle / Hold the legs / Hold the pose / Slow slump），取代 “Guided Collapse” 折叠栏（勾选、黄字提示、“Start at once” 按钮同批删除）；“Ragdoll starts” 和延迟滑条不变；玩家、队友、敌人同一个设置 → [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md)。库 0.1.0-beta.5（`PoseHold`）。
+- 设置 `RagdollDeathGuidance`（插件枚举，存数字）。默认 Limp，用户在游戏里认可 Auto 之前不改默认；旧 `GuidedCollapse.Enabled` true → Knee buckle、false → Limp（用户保存的是 false → Limp），旧键迁移后退役。交给库时 `GuidedCollapseOptions.Enabled` 恒为 false（Knee buckle 档自己启动跪下，且只在站着时；两个都开会启动两次）。
+- “膝盖和小腿基本不动” = 腿部关节保持角度（摩擦式：马达力矩上限调高、软度 0，超过就滑、停在滑到的位置；不是弹簧）。Knee buckle 原样保留为一档，只多了“物理启动时站着才启动”。
+- 库实现相对设计的四处偏离（按离线结果）：① 保持到被碰为止（抓取立刻结束；打 / 踢 / 踩 0.3 s 内放开），不按时间放完——撤掉保持会让没躺稳的身体很久以后再塌一次；② 地面保持用有上限的速度马达（小腿和脚对世界的摩擦，0.5 × 体重），不是硬约束；③ “支撑侧取较重一边”的力矩单位关掉（蹲着的身体会像雕像一样站住）；④ 两个 Hold 档在站着启动时不起作用（同样会成雕像）。
+- 离线结论（97 份录制 × 3 个启动点 × 6 档，门槛 = 动能尖峰和静止后再动不比 Limp 多）：躺着启动 Hold the legs 过门槛且腿型、漂移都好于 Limp；跪 / 蹲启动小腿留住了（41 / 74，Limp 5）但更抖、身体向前折，不过门槛；Slow slump 保住倒向但略抖（站、正在倒不过）；Knee buckle 数值没动，站着启动仍然抖（不过）；Auto 四类起始状态里三类不过——所以默认 Limp。数值待 P3 用 `Tests/RagdollReplay --what-if` + `Tests/DeathShots guidance` 调。
+
 ## 3. 教训与死路
 
 ### 流程
 
+- 2026-11-22：**用户没有明确答复的建议不是裁决，更不是删除现有功能的依据。** 自动死亡镜头“取代 Directed 死亡构图”只是协调者提的方案，用户没有说过同意；据此删掉了用户在用的构图、控件和设置（保存的值也在插件保存时被清掉），用户进游戏后要求全部恢复。删除或替换现有功能之前，要有用户对“删掉 X”这件事本身的明确答复；新功能先并存（放在新的模式 / 选项下），等用户看过再谈替换。
+- 2026-11-22：**倒下那一刻无法预知脸和身体最后朝哪边，所以镜头自动选边只能是“先摆好、再纠正”。** 自动死亡镜头先后做过：开始时按身体正面选边、静止时重选；“能不动就不动、要动取最近”；按脸的朝向选（Side preference，脸取自头骨相对绑定姿态的旋转）。离线指标每一版都达标（静止时脸在相机一侧 87–91%、无硬切、换边缓动），用户在游戏里的结论是“不太行”：相机先摆好一个位置，身体落定后又转过去纠正，不流畅。布娃娃的最终姿态取决于之后几秒的物理，开头任何一次选择都是猜。结论：水平方向交给玩家（现行决定见 §2“自动死亡镜头”第一条），程序只做不需要预知的事（跟主体、仰角、距离）。不要再做“预测最终朝向”或“静止后自动转到正面 / 脸”的方案；要做也只能是玩家主动触发的动作。
 - 2026-11-22：克隆角色的外观必须取正在渲染的 Human（`Customize` + `EquipmentModels`），不能用 `CopyFromCharacter` 复制的游戏数据：Glamourer 只改渲染模型，换种族时克隆会变回换装前的真实角色；同步判断“绘制对象 N 帧没变”不核对结果。分离部件、护甲克隆同一条路径。
 
 - 2026-11-15：RagdollReplay 的 synthetic 第一轮录像从不删除，%TEMP% 堆了 37 GB 把 C 盘写满，回放出现截断录像（"bad magic"/"ends after"）的假差异；已修（`57e5250`）。跑大批回放前先看磁盘。
@@ -171,7 +217,7 @@
 - 2026-11-13：抢尸 2 s 就完成但没人被抓起，日志显示布娃娃 3.8 s 才启动 → 依赖布娃娃的动作要等布娃娃（`244246f`）。
 - 2026-10-25：合并和编译串在一条命令里，冲突标记被打进 DLL 的嵌入资源 → 合并后先确认没有 CONFLICT 再编译。
 - 2026-07-04：migration 别复用已经被消费过的标志位（`KneeHingeStiffnessMigrated20260704`）。
-- 工具：PowerShell 连续两个 `-match` 会覆盖 `$Matches`，用 `[regex]::Match`；源码是 CRLF，sed/perl 多行替换会损坏文件，用 Edit。
+- 工具：PowerShell 连续两个 `-match` 会覆盖 `$Matches`，用 `[regex]::Match`；源码是 CRLF，sed/perl 多行替换会损坏文件，用 Edit。Git Bash 里单行的 `sed -i` 也会把整份 CRLF 文件写成 LF（2026-11-22），同样别用。
 
 ### 物理 / 布娃娃
 
@@ -201,6 +247,7 @@
 
 ### 游戏数据 / 逆向
 
+- 2026-11-22：寒冷地区的呼气白雾不是动画，是 VFX（行 301 `wh_breath00f` / 478 `wh_breath01f`）：VfxContainer 的每帧函数每 2.5 s 重新生成一次，生成后不存进容器的槽位，唯一的停止条件是主人 `IsDead()`（`Mode == Dead`）。所以删除已有实例、冻结动画槽位都停不住它；早先的 `ed61fda`（`SetMode(Dead)`）/ `a21dff9`（把附加 / 嘴唇 / 叠加槽速度清零）处理的是呼吸动画，不是这个白雾。正解是在这个函数入口按模拟死亡提前返回（见 §2“特效 / 语音”）。
 - 2026-11-01：Lumina 的 `MdlFile` 解析当前 v6（0x01000006）模型会抛异常 → 用 `RagdollController.TryReadModelGeometryData(byte[])`；`MtrlFile`/`TexFile` 正常。
 - 2026-11-01：NPC 布娃娃是延迟订阅 `OnRenderFrame` 的，挂在它上面读姿态拿到的是动画姿态而不是布娃娃姿态。
 - 2026-11-10：地面 raycast（材质位 `0x4000`）永远打不到水面；水面是材质位 `0x8000` 的碰撞体。
@@ -277,7 +324,6 @@
 
 - [ ] 库 0.1.0-beta.3（A6 拆分，插件 `090f549`）：布娃娃、头发、软组织、抓取、尸体穿行、武器、肢解照常。
 - [ ] 过场跟拍镜头（Camera → Cutscene Shots）：Play Now 画面切进机位；日志 `CutShot: camera check` 误差小、`pose handed … in N` N>0；FoV 是否对；近景角色不淡出。
-- [ ] Directed 死亡构图：日志 `DynamicCam look-at override` 的 `sceneChi` 与 `commandedChi`/`renderedChi` 对比，定位 0.26 rad 偏差出在哪一步。
 - [ ] 敌人行为层：多对多开巡逻时全员巡逻（日志 `patrolling`，不再 `idle 100%`）；Enemy Control 只在战败后接管；1v1 战败立刻接管；被救起不接管。
 - [ ] 可达生成：不再刷到墙外/崖上/地下；日志 `spawn spot moved`、`post moved`。
 - [ ] Enemy Control 精简（只控制一个敌人）：Effects → Enemy Control → Show Enemy Control GUI 打开的窗口里不再有 Swarm 折叠栏；控制、镜头切换、Release、抓取照常。（手臂姿势部分已被 2026-11-21 的恢复取代，见下一节。）
@@ -294,12 +340,31 @@
 
 ### 2026-11-22 批次
 
+- [ ] **寒冷地区呼气白雾**（无界面选项）：加载时日志 `ColdBreath: hook installed at 0x… (module offset 0x8CF2E0)`（找不到时是一条 `ColdBreath: … not found … (feature off)` 警告）；Diagnose 的 “Functions we hook” 表里有 `ColdBreathSuppressor.Detour`。到有白雾的寒冷地区（例：库尔札斯中央高地 / 西部高地）开战：玩家、敌人、队友死后白雾停（每具身体第一次被跳过时一行 `ColdBreath: suppressed on <名字> (simulated death)`），活着的人照常呼气；复活 / 重置 / 停战后又开始呼气；`FrameCost:` 无变化。
 - [ ] Detach armor 三档时机；On KO 倒地当下脱（Body/Legs 选 “Drop when the body settles” 时上衣裤子仍等身体静止）；On ragdoll activated 等物理开始。
 - [ ] 分离 Timing：On death 时部件当下飞出、身上部位同时消失，布娃娃启动时不重现不闪；敌人不再有部件已飞出而身上仍在的约 3 s。
 - [ ] 用 Glamourer 换种族和装备后，分离部件与护甲克隆是当前外观（含 Penumbra 模组）；日志无 `skeleton did not match` / `never resolved`。
 - [ ] 液体效果：Reset 后日志不再连续出现 “World fluid layer”；离倒地点 10–20 m 转镜头不掉帧；再次出现时不卡。
+- [ ] Directed 死亡构图恢复：Camera mode = Directed 时倒地是原来的构图（落到尸体旁、带凶手），Directed Camera 折叠栏里有 Directs / Body coverage / Death shot（Looking up / Default / Looking down）/ Show toolbar，“Dynamic Cam” 工具条可开；日志有 `DynamicCam: death framing armed`、没有 `DeathShot:`；过场死亡镜头结束后 `DynamicCam: death framing resumes after the cutscene shot`。用户保存的六个值若在此前被清掉，由协调者从备份恢复（缺失时的默认值：`DynCamDeathIgnoreKiller` false、`DynCamDeathBodyVisibility` 1.0、`DynCamDeathBodyBand` −0.45、`DynCamDeathAngle` 0.45、`ShowDynamicCamToolbar` false、`DynCamDebugOverlay` false）。
+- [ ] **死亡镜头：被抓机位 + 五个新档案**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§6.1：被抓起时远近与改动前一样（约 1.5 m），头顶靠近画面上沿、上方只留一点空间，画面往下到髋和大腿中部之间；Level / Slightly above 都看。Duel death shot 下拉逐个看 Level close、High close、High full body、Ground line close、Ground line full body：Ground line 两个在倒下、布娃娃落地、左右拖动时身体下沿一直贴着画面底边（落地时缓动，不跳），上方是周围环境。
+- [ ] **死亡镜头记住的角度**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1、§11 第 0 条：死后把镜头转到一侧 → 重置（日志 `DeathShot: remembered +N° from the facing at death (simulation reset; …)`）→ 下次死亡镜头平滑转到同一侧（`remembered angle … easing …`），画面与上次相同；转的过程中拖动即停、跟手；没转过相机的死亡不改记住的值；折叠栏最下面 **Forget angle** 按钮按后下次留在原位；重启游戏后仍记得。
+- [ ] **自动死亡镜头，水平方向归玩家**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §11：倒下时镜头不绕，留在原方位，只降低、靠近、对准身体；左右拖动（鼠标 / 右摇杆）绕身体转、跟手，松手即停，之后布娃娃开始 / 静止都不自己转（5 s 汇总 `player's orbit +N° since the start`，不动手时不变——若在变说明游戏自己动了 yaw）；上下拖动无反应；Duel death shot 三个档案（Low close / Low on the face / Low full body），死亡中换档案只缓动仰角和距离；转到墙后时沿原方向收近（`view blocked … pulled in front of it`）、转开后缓回；被抓起时画面从头顶到大腿中部、头顶上方不空（When grabbed：Level / Slightly above），左右仍归玩家；保存的旧档案值迁移后下拉显示正确。
+- [ ] （被上一条取代，不用看）自动死亡镜头，上一版的一族档案（只在 Duel 模式）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §11：Camera mode = Duel → Duel Camera → Duel death shot 逐个档案看；全程没有硬切（日志 `side at … (eased over N°)`）；Auto 在身体静止时多数不动；被抓起时缓到上半身（When grabbed：Level / Slightly above）、晃动时画面稳、放下静止后缓回；Allow below ground；`camera check`；`rays/frame`。
+- [ ] （已删除，不用看）Side preference（Camera 页签 → Duel Camera 折叠栏）：Face side 时镜头在脸朝向的一侧（日志 `DeathShot: side at … preference face side: met (face azimuth N°)`）；若明显在后脑勺一侧，说明游戏里读到的头骨旋转与录像不一致；脸朝天时与 Nearest 相同；其余三个选项各看一次；死亡中改偏好相机缓过去。
+- [ ] Allow below ground（Camera 页签 → Duel Camera 折叠栏里的勾选，默认关）：勾上后躺地的低机位到地面以下仰拍，地面从下面看不见（5 s 汇总里 `eye … m BELOW ground`）；游戏没有把相机推回地面以上；水边、室内时的画面；墙边沿原方向收近（不换侧）；关掉或被抓起时相机穿过地面升上来、不跳。
+- [ ] 旧配置载入无异常（`DeathShotProfile` / `DeathShotBelowGround` 迁移到 `DuelDeathShot*`）；战斗时的 Directed 构图（越肩、敌人入画、缩放 / 俯仰记忆、复活后回到战斗构图）照常。
+- [ ] 决斗镜头（已接入，未在游戏里看过）→ [DUEL_CAMERA.md](DUEL_CAMERA.md) §10：Camera 页签 → Camera mode = Duel，折叠栏 Duel Camera（状态行 + Framing）。看：日志 `DuelCam: camera check over 60 frames`（眼位 / 注视点差毫米级、镜头差 < 1°）；**移动手感**（日志 `start` 行的 movement mode；Legacy：W 朝对手、A / D 绕对手转；Standard：A / D 原地转身、Q / E 绕圈；不按鼠标键时镜头不漂到玩家正面；屏幕正上方与 W 差约 20° 别不别扭）；没有敌人约 2 s 后镜头回到游戏相机；两人分居画面两侧、近紧远宽；穿过对手后镜头不越线、约 1 s 转回；推近（重击 / 格挡 / 大招 / 击倒）的幅度和频率；多敌人时换对手不乱跳；左右拖动回正、俯仰方向对不对、滚轮；墙边 / 背靠墙 / 坡地；倒下时死亡镜头无跳接手、过场镜头后 `DuelCam: resumes`；Follow bone 与 Directed 不变。
+- [ ] 死亡引导（库 0.1.0-beta.5，未在游戏里看过）→ [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md) §6：Ragdoll 页签 → Ragdoll Trigger → **Death guidance**。旧配置载入后是 Limp、行为与以前一样，Ragdoll 页签不再有 “Guided Collapse” 折叠栏。选 Hold the legs：日志每具身体一行 `Ragdoll: guidance HoldLegs -> HoldLegs (start Lying, …): N joint(s) held, M body(ies) held to the ground`；躺下的尸体腿型保住、不再慢慢滚成俯 / 仰、不比 Limp 抖；跪 / 蹲结束的死亡动画小腿留在原地，但前折和抖是否难看（离线不过门槛）；踩 / 打 / 踢后 0.3 s 松开、抓起立刻松开；很久以后没有“第二次塌下去”。Auto：日志里每具身体选了哪一档。Knee buckle：延迟 0 时与以前的 “Knee buckle on death” 一样，延迟 3.7 s 时日志是 `-> None`。敌人、队友尸体同样生效，`FrameCost:` 无明显变化。
+- [ ] 库 0.1.0-beta.5：Limp 下布娃娃、抓取、头发、武器照常（回放三模式 97/97、扩展 6/6 已过）。
+
+### 2026-11-29 批次
+
+- [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
 
 ## 5. 搁置与未完成
+
+- 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。
+- 2026-11-29：标准回放集里 32 份 2026-11-14 的 3 版录制是开着旧 “Accurate” 整网格碰撞录的，旧路径删除后不能再回放（明确拒绝）；可回放的标准集现为 65 份（+5 份私有模块录制需完整版）。要恢复覆盖得开着新选项重录。
 
 - 已知仍未覆盖的泄漏路径（2026-11-15 审查）：战斗中对假敌人用 `<mo>` 宏、右键菜单命令（标记、查看）没有拦；`MouseOverTarget` 不清除。
 - 布娃娃关节 Tier A（降维坐标关节）未开始，BEPU2 没有 articulation，需要先做可行性验证；解剖 ROM 系列默认关。

@@ -25,6 +25,7 @@ public sealed class DevExperimentalStub : IDevExperimental
     public void TickWorld(float deltaTime) { }
     public void Tick(float deltaTime) { }
     public void BeforePlayerDeath() { }
+    public System.Collections.Generic.IReadOnlyList<string> BeforeMountRagdoll(nint mountAddress) => System.Array.Empty<string>();
     public void OnPlayerDeath(nint playerAddress) { }
     public void OnNpcDeath(nint npcAddress) { }
     public void ResetWorldState() { }

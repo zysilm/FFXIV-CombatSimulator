@@ -48,7 +48,8 @@ internal sealed class SyntheticSettings : IHostSettingsSource
 }
 
 /// <summary>Made-up models: a 10 cm box for every "j_" bone of a body surface, the full box as its reduced surface
-/// once a fixed step asks for it, and a 0.5 x 1.7 x 0.5 m box for another character's mesh collider.</summary>
+/// once a fixed step asks for it, and a 16 x 30 x 16 cm box on each of the first bones of another character (its mesh
+/// collider pieces).</summary>
 internal sealed class SyntheticMeshSource : IMeshSource
 {
     private readonly ReplayMeshSource inner;
@@ -68,6 +69,15 @@ internal sealed class SyntheticMeshSource : IMeshSource
         var skeleton = skeletons.Known(actor);
         if (skeleton == null) return null;
         var cache = new FrozenMeshGeometryCache();
+        // Another character's collision surface: a box on each of its first bones past the root (mesh collider pieces).
+        if (use == BodySurfaceUse.CharacterCollider)
+        {
+            var names = skeleton.At(0).Names;
+            for (var i = 1; i < names.Length && cache.Count < 12; i++)
+                if (!string.IsNullOrEmpty(names[i]) && !cache.Names.Contains(names[i]))
+                    cache.AddLocal(names[i]!, Box(new Vector3(.08f, .15f, .08f)));
+            return cache.Count == 0 ? null : cache;
+        }
         foreach (var name in skeleton.At(0).Names)
             if (name != null && name.StartsWith("j_", StringComparison.Ordinal))
                 cache.AddLocal(name, Box(new Vector3(.05f)));
@@ -104,20 +114,6 @@ internal sealed class SyntheticMeshSource : IMeshSource
 
     public Dictionary<int, RagdollController.SoftTissueMeshFit> SoftTissueFits(nint actor, IHostSkeleton skeleton,
         HashSet<int> candidates, bool verboseLog) => inner.SoftTissueFits(actor, skeleton, candidates, verboseLog);
-
-    public bool TryCollectActorTriangles(nint actor, IHostSkeleton skeleton, string label, bool verboseLog,
-        List<Triangle> triangles, out int loadedModels, out int processedMeshes)
-    {
-        var box = Box(new Vector3(.25f, .85f, .25f));
-        for (var i = 0; i < box.Indices.Length; i += 3)
-        {
-            var lift = new Vector3(0, .85f, 0);
-            triangles.Add(new Triangle(box.Vertices[box.Indices[i]] + lift, box.Vertices[box.Indices[i + 1]] + lift,
-                box.Vertices[box.Indices[i + 2]] + lift));
-        }
-        loadedModels = processedMeshes = 1;
-        return true;
-    }
 
     public void PollHairMesh() { }
     public HairMeshBinding? HairMesh => inner.HairMesh;

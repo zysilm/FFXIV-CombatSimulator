@@ -43,6 +43,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     private Effects.ArrowImpactController arrowImpactController = null!;
     private DismembermentController dismembermentController = null!;
     private Dev.KoStripController armorDetachmentController = null!;
+    private MountRagdolls mountRagdolls = null!;
 
     // NPC ragdoll controllers (multiple concurrent, persist until sim stop/reset/zone change)
     private readonly Dictionary<nint, RagdollController> npcRagdolls = new();
@@ -57,6 +58,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public Effects.ArrowImpactController ArrowImpacts => arrowImpactController;
     public DismembermentController Dismemberment => dismembermentController;
     public Dev.KoStripController ArmorDetachment => armorDetachmentController;
+    /// <summary>Mounted death: the player's mount ragdolls (Ragdoll tab > Mounts & NPCs).</summary>
+    public MountRagdolls MountRagdolls => mountRagdolls;
     /// <summary>The NPC ragdolls kept, by character address (the FrameCost line counts them).</summary>
     public IReadOnlyDictionary<nint, RagdollController> NpcRagdolls => npcRagdolls;
 
@@ -76,7 +79,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     /// <summary>The player's ragdoll, the weapon drop and the player's weapon visibility.</summary>
     public void CreatePlayerBody(IObjectTable objectTable)
     {
-        ragdollController = new RagdollController(boneTransformService, npcSelector, movementBlockHook, m.Config, log, GetPartyCollisionAddresses);
+        mountRagdolls = new MountRagdolls(m.Config, boneTransformService, log, () => devExperimental);
+        ragdollController = new RagdollController(boneTransformService, npcSelector, movementBlockHook, m.Config, log, GetPlayerCollisionAddresses);
         ragdollController.RunAnimatedHair = true;
         weaponDropController = new WeaponDropController(boneTransformService, m.Config, log, ragdollController);
         playerWeaponVisibilityController = new Effects.PlayerWeaponVisibilityController(m.Config, objectTable, boneTransformService);
@@ -283,6 +287,15 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
                 npcRagdollStaggerBudget + NpcRagdollActivationStagger, NpcRagdollMaxStagger);
         }
         npcRagdolls[address] = controller;
+    }
+
+    /// <summary>The player's ragdoll's collision actors: the party list, noted by the read-only mounted-death
+    /// diagnostic (<see cref="MountRagdolls.NotePlayerCollisionActors"/>).</summary>
+    private IReadOnlyList<nint> GetPlayerCollisionAddresses()
+    {
+        var list = GetPartyCollisionAddresses();
+        mountRagdolls.NotePlayerCollisionActors(list);
+        return list;
     }
 
     /// <summary>

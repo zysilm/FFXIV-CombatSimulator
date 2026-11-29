@@ -42,12 +42,16 @@ public unsafe class ActiveCameraController : IDisposable
     private Hook<GetCameraPositionDelegate>? getCameraPosHook;
     private delegate void SetCameraLookAtDelegate(nint camera, Vector3* lookAt, Vector3* cameraPosition, Vector3* scratch);
     private Hook<SetCameraLookAtDelegate>? setCameraLookAtHook;
+    /// <summary>Replaces the main camera's look-at point only, while this controller is active (the Directed camera's
+    /// death framing; the private module's scenes wrap it).</summary>
     public Func<Vector3, Vector3, Vector3?>? ModeLookAtOverride { get; set; }
 
     public delegate bool CameraPoseOverride(ref Vector3 lookAt, ref Vector3 eye);
 
     /// <summary>Replaces the main camera's eye and look-at point inside the game's camera update, whether or not this
-    /// controller is active (cutscene shots). Returns true when it changed them; must not throw.</summary>
+    /// controller is active. Three levels behind the one delegate (Composition/CameraModule): the duel camera writes
+    /// first, the automatic death shot (Duel mode) over it, a cutscene shot over both. Returns true when it changed
+    /// them; must not throw.</summary>
     public CameraPoseOverride? PoseOverride { get; set; }
 
     /// <summary>True while <see cref="PoseOverride"/> may move the eye close to a character: models are kept drawn.</summary>
@@ -68,6 +72,35 @@ public unsafe class ActiveCameraController : IDisposable
         Vector3* sceneCameraPos, Vector3* lookAtVector);
     private Hook<ShouldDrawGameObjectDelegate>? shouldDrawHook;
     private bool shouldDrawHookActive;
+    // True while keep-visible is wanted: the detour answers true. While the hook is on only for an observer
+    // (ShouldDrawObserveRequested) it answers what the game's own function answers.
+    private volatile bool shouldDrawForceTrue;
+
+    /// <summary>Read-only diagnostic (Camera/MountProbe.cs): told every ShouldDrawGameObject call the detour sees, as
+    /// (game object, the answer returned, true when the answer was the forced keep-visible one). Must not throw.</summary>
+    public Action<nint, bool, bool>? ShouldDrawObserver { get; set; }
+
+    /// <summary>Set by the mount probe while it runs: the hook stays on even when keep-visible is not wanted, and then
+    /// passes every call to the game's own function unchanged, so the observer sees the game's answer.</summary>
+    public bool ShouldDrawObserveRequested { get; set; }
+
+    /// <summary>True while the ShouldDrawGameObject hook is installed and enabled.</summary>
+    public bool ShouldDrawHookEnabled => shouldDrawHookActive;
+
+    /// <summary>True while the hook forces "draw" (keep-visible wanted).</summary>
+    public bool ShouldDrawForcing => shouldDrawHookActive && shouldDrawForceTrue;
+
+    /// <summary>True while the local player is dead in the simulation and ragdolled as a rider (their draw object is
+    /// attached to the mount, so its skeleton root stays at the saddle while the body lies elsewhere): keep-visible is
+    /// on then too.</summary>
+    public Func<bool>? RiderRagdollActive { get; set; }
+
+    /// <summary>The second keep-visible gate: the culling bounds of the player's and the mount's draw objects (null
+    /// when the hook could not be made).</summary>
+    public CullingBoundsKeepVisible? CullingBounds { get; private set; }
+
+    /// <summary>True while keep-visible is wanted (both gates).</summary>
+    public bool KeepVisibleWanted { get; private set; }
 
     // Camera distance override — allow closer zoom when active
     private float savedMinDistance;
@@ -86,6 +119,10 @@ public unsafe class ActiveCameraController : IDisposable
     private ActiveCameraInputs? Inputs => TemporaryInputs?.Invoke();
     private static float Input(float? value, float fallback) => value.HasValue && float.IsFinite(value.Value) ? value.Value : fallback;
     private bool DynamicCameraEnabled => DynamicCameraEnabledOverride?.Invoke() ?? config.EnableDynamicCamera;
+    /// <summary>Camera mode Duel (the duel camera, and the automatic death shot, which runs in this mode only).</summary>
+    private bool DuelCameraEnabled => config.EnableDuelCamera && !config.EnableActiveCamera;
+    /// <summary>A mode that places its own eye and keeps it clear of terrain itself: the game's camera collision is off.</summary>
+    private bool DirectedOrDuel => DynamicCameraEnabled || DuelCameraEnabled;
     public void ReleaseDistanceOverride() => RestoreMinDistance();
 
     /// <summary>Resolved orbit center from the CameraModeCoordinator (highest-priority
@@ -96,7 +133,7 @@ public unsafe class ActiveCameraController : IDisposable
     /// <summary>Current camera write authority, from the CameraModeCoordinator. The
     /// min-distance/vertical-lock overrides only apply when an active-camera
     /// personality (user bone follow or monster follow) is in charge — not when the
-    /// Directed camera, a cutscene shot or an external provider drive angles and zoom themselves.</summary>
+    /// Directed camera, a death shot, a cutscene shot or an external provider drive angles and zoom themselves.</summary>
     public Func<CameraOwner>? GetCurrentOwner;
 
     public ActiveCameraController(IGameInteropProvider gameInterop, IClientState clientState,
@@ -110,6 +147,7 @@ public unsafe class ActiveCameraController : IDisposable
 
         InitCollisionPatch(sigScanner);
         InitShouldDrawHook(gameInterop);
+        CullingBounds = new CullingBoundsKeepVisible(gameInterop, sigScanner, log);
     }
 
     private void InitShouldDrawHook(IGameInteropProvider gameInterop)
@@ -135,8 +173,25 @@ public unsafe class ActiveCameraController : IDisposable
         FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject* gameObject,
         Vector3* sceneCameraPos, Vector3* lookAtVector)
     {
-        // Always return true — prevents character/NPC models from disappearing at close zoom
-        return true;
+        // Keep-visible: always return true — prevents character/NPC models from disappearing at close zoom
+        if (shouldDrawForceTrue)
+        {
+            if (ShouldDrawObserver is { } forcedObserver)
+            {
+                try { forcedObserver((nint)gameObject, true, true); }
+                catch { }
+            }
+            return true;
+        }
+
+        // On only for the mount probe: the game's own answer, unchanged.
+        var result = shouldDrawHook!.Original(thisPtr, gameObject, sceneCameraPos, lookAtVector);
+        if (ShouldDrawObserver is { } observer)
+        {
+            try { observer((nint)gameObject, result, false); }
+            catch { }
+        }
+        return result;
     }
 
     private void InitCollisionPatch(ISigScanner sigScanner)
@@ -322,7 +377,8 @@ public unsafe class ActiveCameraController : IDisposable
         // The camera update stores these two buffers (its locals) as the scene camera's position and look-at
         // point right after this call, and builds its view from them: a pose written here is the one rendered.
         // Both overrides therefore write the caller's buffers after the original returns (handing the original
-        // a copy, as this hook once did, changed nothing the game kept). The cutscene pose runs last and wins.
+        // a copy, as this hook once did, changed nothing the game kept). The pose override (death shot, then a
+        // cutscene shot over it) runs last and wins.
         if (isMain && IsActive && ModeLookAtOverride != null)
         {
             try
@@ -376,20 +432,31 @@ public unsafe class ActiveCameraController : IDisposable
         // stack the active-cam min-distance/vertical-lock overrides on top of them — the
         // vertical lock in particular would overwrite the pitch they just solved for.
         var owner = GetCurrentOwner?.Invoke() ?? CameraOwner.None;
-        var modeOwnsAngles = owner is CameraOwner.DynamicCam or CameraOwner.DynamicDeath or CameraOwner.CutsceneShot ||
+        var modeOwnsAngles = owner is CameraOwner.DynamicCam or CameraOwner.Duel or CameraOwner.DynamicDeath or CameraOwner.CutsceneShot ||
             owner == CameraOwner.External && (ExternalOwnsAngles?.Invoke() ?? true);
 
         UpdateCollisionPolicy();
 
-        // ShouldDrawGameObject hook: enable when prevent fade is wanted
+        // Keep-visible: wanted when prevent fade is (the user's option, or a camera mode that may put the eye close to
+        // a character), and while the player lies ragdolled as a rider. Two gates: the ShouldDrawGameObject hook
+        // (the game hides a character when the camera comes close) and the culling bounds of the player and the
+        // mount (CullingBoundsKeepVisible).
         bool wantPreventFade = (IsActive && config.ActiveCameraPreventFade) || (PoseOverrideActive?.Invoke() ?? false);
-        if (wantPreventFade && !shouldDrawHookActive && shouldDrawHook != null)
+        bool keepVisible = wantPreventFade || (RiderRagdollActive?.Invoke() ?? false);
+        KeepVisibleWanted = keepVisible;
+        shouldDrawForceTrue = keepVisible;
+        UpdateCullingBounds(keepVisible);
+        // The mount probe keeps the hook on as a pass-through (the game's own answer) while it observes.
+        bool wantHook = keepVisible || ShouldDrawObserveRequested;
+        if (wantHook && !shouldDrawHookActive && shouldDrawHook != null)
         {
             shouldDrawHook.Enable();
             shouldDrawHookActive = true;
-            log.Info("ActiveCamera: ShouldDrawGameObject hook enabled");
+            log.Info(keepVisible
+                ? "ActiveCamera: ShouldDrawGameObject hook enabled"
+                : "ActiveCamera: ShouldDrawGameObject hook enabled (pass-through, for the mount probe)");
         }
-        else if (!wantPreventFade && shouldDrawHookActive && shouldDrawHook != null)
+        else if (!wantHook && shouldDrawHookActive && shouldDrawHook != null)
         {
             shouldDrawHook.Disable();
             shouldDrawHookActive = false;
@@ -516,11 +583,16 @@ public unsafe class ActiveCameraController : IDisposable
         }
     }
 
-    // Dynamic Cam always supplies its own terrain clearance. This controller is
+    // The Directed camera and the duel camera always supply their own terrain clearance. This controller is
     // the sole owner of the shared native patch, including when a mode resets.
+    // (So the game's camera collision is off for the whole of an automatic death shot, which runs in Duel mode. A
+    // below-ground death shot does not depend on it: its eye is written after the game's collision has run, into the
+    // buffers the game stores without another check. The patch only keeps the game's own orbit camera, which is
+    // what the shot blends back to, from being pulled about meanwhile. The duel camera hands its eye over the same
+    // way; in Duel mode the patch also stays on while the camera is back with the game for want of an opponent.)
     public void UpdateCollisionPolicy()
     {
-        if (DynamicCameraEnabled || (IsActive && config.ActiveCameraDisableCollision))
+        if (DirectedOrDuel || (IsActive && config.ActiveCameraDisableCollision))
             EnableCollisionPatch();
         else
             DisableCollisionPatch();
@@ -540,7 +612,7 @@ public unsafe class ActiveCameraController : IDisposable
 
     private void DisableCollisionPatch(bool force = false)
     {
-        if (!force && DynamicCameraEnabled) return;
+        if (!force && DirectedOrDuel) return;
         if (!collisionPatchActive || collisionOriginalBytes == null) return;
         WriteMemory(collisionPatchAddress, collisionOriginalBytes);
         collisionPatchActive = false;
@@ -556,6 +628,17 @@ public unsafe class ActiveCameraController : IDisposable
     [DllImport("kernel32.dll")]
     private static extern bool VirtualProtect(nint lpAddress, nuint dwSize, uint flNewProtect, out uint lpflOldProtect);
 
+    /// <summary>The culling-bounds gate for the local player's draw object and their mount's (framework thread).</summary>
+    private void UpdateCullingBounds(bool keepVisible)
+    {
+        var bounds = CullingBounds;
+        if (bounds == null) return;
+        nint playerDraw = nint.Zero, mountDraw = nint.Zero;
+        if (keepVisible)
+            CullingBoundsKeepVisible.ResolveLocalDraws(out playerDraw, out mountDraw);
+        bounds.Update(keepVisible && (playerDraw != nint.Zero || mountDraw != nint.Zero), playerDraw, mountDraw);
+    }
+
     public void Dispose()
     {
         DisableCollisionPatch(force: true);
@@ -563,6 +646,7 @@ public unsafe class ActiveCameraController : IDisposable
         modeActive = false;
         UpdateEffectiveActive();
         RestoreMinDistance();
+        CullingBounds?.Dispose();
         shouldDrawHook?.Dispose();
         getCameraPosHook?.Dispose();
         setCameraLookAtHook?.Dispose();

@@ -14,6 +14,9 @@ using RagdollReplay;
 // Usage:
 //   RagdollReplay <file.rgdrec | folder> [--keep] [--synthetic-meshes | --synthetic-colliders | --synthetic-hair]
 //   RagdollReplay <file.rgdrec | folder> --extensions   (stage A3b: the extension points, see ExtensionCheck.cs)
+//   RagdollReplay <file.rgdrec | folder> --export-trajectories [outFolder]   (read-only, see TrajectoryExport.cs)
+//   RagdollReplay <file.rgdrec | folder> --what-if <profile> [--start-at 0..100] ...   (re-simulation, see WhatIf.cs)
+//   RagdollReplay --config-migration [saved config.json]   (the "Death guidance" setting, see ConfigMigrationCheck.cs)
 // Replays each recording through the plugin's RagdollController and reports, per file, "identical" or the
 // first difference. Exit code 0 when every file replayed identically.
 
@@ -22,7 +25,16 @@ if (args.Length < 1)
     Console.Error.WriteLine("usage: RagdollReplay <file.rgdrec | folder> [--keep] [--synthetic-meshes | --synthetic-colliders | --synthetic-hair]");
     return 2;
 }
+// No recording: the plugin's saved "Death guidance" setting, migrated and handed to the library.
+if (args.Contains("--config-migration")) return ConfigMigrationCheck.Run(args);
 if (args.Contains("--extensions")) return ExtensionCheck.Run(args[0]);
+// Not a replay: re-simulates a recording from a chosen point of its death animation with a chosen guidance profile
+// (WhatIf.cs).
+if (args.Contains("--what-if")) return WhatIf.Run(args);
+// Read-only: writes pose trajectories for the death-shot camera check (TrajectoryExport.cs); nothing is replayed.
+var exportAt = Array.IndexOf(args, "--export-trajectories");
+if (exportAt >= 0)
+    return TrajectoryExport.Run(args[0], exportAt + 1 < args.Length && !args[exportAt + 1].StartsWith("--", StringComparison.Ordinal) ? args[exportAt + 1] : null);
 var keep = args.Contains("--keep");
 var synthetic = args.Contains("--synthetic-meshes") || args.Contains("--synthetic-colliders") || args.Contains("--synthetic-hair");
 SyntheticSettings.MeshVolumes = args.Contains("--synthetic-meshes");
@@ -94,6 +106,10 @@ internal static class ReplayDriver
                 source.IndicesOf(RecordType.HairMesh).Count > 0)
                 throw new ReplayUnsupportedException("uses mesh products (reduced meshes, mesh colliders or hair meshes): a version 2 recording cannot answer the mesh source");
         }
+        // The whole-mesh collider of library 0.1.0-beta.5 and before ("Accurate") was replaced by mesh pieces per bone.
+        foreach (var index in source.IndicesOf(RecordType.MeshProduct))
+            if (source.Records[index][0].AsString == MeshProductKind.ActorTriangles)
+                throw new ReplayUnsupportedException("uses the retired whole-mesh collider of another character (library 0.1.0-beta.5 and before)");
 
         var skeletons = new ReplaySkeletons(source);
         var log = new ReplayLog();
@@ -111,6 +127,9 @@ internal static class ReplayDriver
             Clock = clock,
             Random = new ReplayRandom(source),
             Meshes = synthetic ? new SyntheticMeshSource(meshes, skeletons) : meshes,
+            // The game's board held the poses other ragdolls wrote; a replay answers the recorded reads. The synthetic
+            // first run has no other ragdolls: an empty board, whose answers its recording then holds.
+            PoseBoard = synthetic ? new RagdollPoseBoard() : new ReplayPoseBoard(source),
             // The plugin build under test, as the game's host gives it (written into the replayed recording's header; the
             // library is compiled once, so this replaces the plugin's conditional compilation, stage A4).
             Build = CombatSimulator.Animation.Hosting.FfxivRagdollHost.ThisBuild,
@@ -251,22 +270,9 @@ internal static class ReplayDriver
         return true;
     }
 
-    // Version 3: every value, except the label of another character's triangle soup. The label is the character's
-    // name as the collider provider listed it; the controller only puts it into log lines, and the provider's names
-    // are not recorded (ActorList holds addresses), so the replay cannot hand the same one back. It stays in the
-    // record to show whose mesh it is.
-    private static bool EqualInputs(RagdollRecord original, RagdollRecord replayed)
-    {
-        if (original.Type != RecordType.MeshProduct || original[0].AsString != MeshProductKind.ActorTriangles)
-            return original.ContentEquals(replayed);
-        if (replayed.Type != RecordType.MeshProduct || replayed[0].AsString != MeshProductKind.ActorTriangles ||
-            replayed.Values.Length != original.Values.Length) return false;
-        for (var i = 0; i < original.Values.Length; i++)
-            if (i != ActorTrianglesLabel && !original.Values[i].Equals(replayed.Values[i])) return false;
-        return true;
-    }
-
-    private const int ActorTrianglesLabel = 2;
+    // Version 3: every value. (Until library 0.1.0-beta.5 the label of another character's triangle soup was left out;
+    // that whole-mesh collider is gone, and a recording that used it no longer replays.)
+    private static bool EqualInputs(RagdollRecord original, RagdollRecord replayed) => original.ContentEquals(replayed);
 
     /// <summary>
     /// Whether the local player's live hair rig was running, and current, when the recording started. It is state
@@ -313,7 +319,7 @@ internal static class ReplayDriver
         return string.Join(", ", parts);
     }
 
-    private static RagdollController.ReplayCarriedState CarriedState(ReplaySource source, ReplayMeshSource meshes)
+    internal static RagdollController.ReplayCarriedState CarriedState(ReplaySource source, ReplayMeshSource meshes)
     {
         var a = source.Activate;
         var s = new RagdollController.ReplayCarriedState

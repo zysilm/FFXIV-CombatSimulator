@@ -452,6 +452,22 @@ public unsafe partial class DismembermentController : IDisposable
     private readonly List<Pending> pending = new();
     private readonly HashSet<int> allocatedIndices = new();
 
+    /// <summary>
+    /// True when this actor address is one of our live helper clones (separated parts, armour and garment
+    /// pieces). Checked against the clone list itself, which every delete path leaves through. Not by index:
+    /// <c>allocatedIndices</c> holds ClientObjectManager slots (200–248), whereas <c>GameObject.ObjectIndex</c>
+    /// of a client actor is that slot + 200 (clone slot 200 is object 400, while a spawned enemy in slot 0 is
+    /// object 200), so an index comparison misses the clones and hits living enemies.
+    /// </summary>
+    public bool IsHelperClone(nint address)
+    {
+        if (address == 0) return false;
+        foreach (var c in clones)
+            if ((nint)c.Chara == address)
+                return true;
+        return false;
+    }
+
     private static readonly string[] BodyGearHandoffBones =
     {
         "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c",
@@ -497,6 +513,45 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     public bool HasAny => clones.Count > 0 || pending.Count > 0;
+
+    /// <summary>
+    /// A share of the body's separable bones, whatever its skeleton: <paramref name="percent"/> of the humanoid
+    /// limb list on a humanoid skeleton, of the generic candidates otherwise. <paramref name="reason"/> says why
+    /// nothing was picked (empty when something was).
+    /// </summary>
+    public IReadOnlyList<string> SelectBonesByPercent(nint sourceAddress, float percent, out string reason)
+    {
+        var skelN = boneService.TryGetSkeleton(sourceAddress);
+        if (skelN == null)
+        {
+            reason = "the skeleton could not be read";
+            return Array.Empty<string>();
+        }
+        var skel = skelN.Value;
+        var share = Math.Clamp(percent, 0f, 100f) / 100f;
+
+        var humanoid = IsHumanoidSkeleton(skel);
+        List<string> candidates;
+        if (humanoid)
+        {
+            candidates = new List<string>();
+            foreach (var bone in HumanoidEnemyBones)
+                if (boneService.ResolveBoneIndex(skel, bone) >= 0)
+                    candidates.Add(bone);
+        }
+        else
+        {
+            candidates = BuildGenericEnemyCandidates(skel);
+        }
+
+        var count = Math.Clamp((int)Math.Round(candidates.Count * share, MidpointRounding.AwayFromZero), 0, candidates.Count);
+        var picked = humanoid ? PickRandom(candidates, count) : PickRandomNonOverlapping(skel, candidates, count);
+        reason = picked.Count > 0 ? string.Empty
+            : candidates.Count == 0 ? $"no separable bones ({(humanoid ? "humanoid" : "generic")} skeleton)"
+            : count == 0 ? $"the share {percent:0}% rounds to no bone of {candidates.Count}"
+            : $"none of {candidates.Count} candidates could be picked ({(humanoid ? "humanoid" : "generic")} skeleton)";
+        return picked;
+    }
 
     public IReadOnlyList<string> SelectRandomEnemyBones(nint sourceAddress, int humanoidCount, float genericPercent)
     {

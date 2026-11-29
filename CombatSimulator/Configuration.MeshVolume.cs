@@ -7,8 +7,8 @@ public partial class Configuration
     /// Unsupported regions retain explicit legacy fallbacks and report their source diagnostics.</summary>
     public bool RagdollMeshVolumes { get; set; } = false;
     /// <summary>Weapons collide with the cached body surface even while ragdoll bodies keep their
-    /// lightweight volumes. Only weapon contacts use it, at a coarse collision LOD.</summary>
-    public bool WeaponBodyMeshContacts { get; set; } = true;
+    /// lightweight volumes. Only weapon contacts use it, at a coarse collision LOD. Costs a surface capture, so default off.</summary>
+    public bool WeaponBodyMeshContacts { get; set; } = false;
     public const float WeaponBodyMeshLodToleranceMm = AdvancedRagdoll.RagdollTuning.WeaponBodyMeshLodToleranceMm;
     public int RagdollMeshContactQuality { get; set; } = 50;
     public bool RagdollMeshCollisionLod { get; set; } = true;

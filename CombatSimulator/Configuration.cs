@@ -15,14 +15,6 @@ using Newtonsoft.Json.Linq;
 namespace CombatSimulator;
 
 [Serializable]
-public class GuidedCollapseSettings
-{
-    // Knee buckle on death. The knee power-loss pattern is the only guided collapse; its tuning is
-    // fixed at the GuidedCollapseKneePowerLossSettings defaults.
-    public bool Enabled { get; set; } = false;
-}
-
-[Serializable]
 public class RecentNpcEntry
 {
     public uint BNpcBaseId { get; set; }
@@ -80,6 +72,9 @@ public partial class Configuration : IPluginConfiguration
     public bool ShowAllBarLabels { get; set; } = false;
     // The battle's result across the screen (and why), kept until the battle is reset.
     public bool ShowResultBanner { get; set; } = true;
+    // The user's own banner words, by situation key (Battle/Rules/OutcomeTexts.cs); only overrides are kept,
+    // an empty field shows the default.
+    public Dictionary<string, Battle.Rules.OutcomeTextOverride> ResultBannerTexts { get; set; } = new();
     // Starting or resetting a battle switches the camera to the Directed camera.
     public bool DirectedCameraOnBattle { get; set; } = false;
     // Skill effects of everyone but the player: 0 all, 1 limited (those near the camera, those on the
@@ -253,6 +248,9 @@ public partial class Configuration : IPluginConfiguration
 
     // Ragdoll physics (Experimental)
     public bool EnableRagdoll { get; set; } = true;
+    // Mounted death: the player's own mount gets a ragdoll at the moment the player dies, and the player is
+    // visually dismounted (Ragdoll tab > Mounts & NPCs). Needs EnableRagdoll.
+    public bool EnableMountRagdoll { get; set; } = true;
     public float RagdollActivationDelay { get; set; } = 1.0f;
     // When physics takes over from the death animation: index into RagdollTrigger.Labels. 0 waits
     // RagdollActivationDelay seconds; the others find the moment from the animation or the fall.
@@ -263,8 +261,8 @@ public partial class Configuration : IPluginConfiguration
     // raycasts/triangles at activation, so default off.
     public bool ExtendTerrainDetection { get; set; } = false;
     // Build the ragdoll's ground from the game's own collision triangles instead of a 1 m grid of heights
-    // sampled from them. Follows steps, edges and props exactly; costs more when a patch is built.
-    public bool RagdollExactGroundCollision { get; set; } = true;
+    // sampled from them. Follows steps, edges and props exactly; costs more when a patch is built, so default off.
+    public bool RagdollExactGroundCollision { get; set; } = false;
     // Bodies in water get buoyancy and drag (WaterBuoyancy) and float on the game's water surfaces.
     public bool RagdollWaterBuoyancy { get; set; } = true;
     // Which liquid the water behaves as: index into WaterBuoyancy.LiquidLabels (0 water, 1 dense liquid).
@@ -294,9 +292,10 @@ public partial class Configuration : IPluginConfiguration
     // PC Dismemberment and Enemy Dismemberment: "Timing".
     public SeparationTiming DismemberTiming { get; set; } = SeparationTiming.OnDeath;
 
-    // Death collapse — physics-driven guided collapse on death (relaxation family + directed
-    // knee power-loss). Config lives in GuidedCollapse; see DEATH_COLLAPSE_RESEARCH.md.
-    public GuidedCollapseSettings GuidedCollapse { get; set; } = new();
+    // Ragdoll Trigger: "Death guidance" - what the body does when physics takes it over (player, allies and
+    // enemies alike; docs/RAGDOLL_DEATH_GUIDANCE.md). Replaced the GuidedCollapse object and its one switch,
+    // "Knee buckle on death" (2026-11-22, MigrateRagdollDeathGuidance).
+    public RagdollDeathGuidance RagdollDeathGuidance { get; set; } = RagdollDeathGuidance.Limp;
     // Weapon drop physics — runs as part of ragdoll; weapon detaches and falls on death
     public bool WeaponDropMeshCollision { get; set; } = false;
     public bool HidePlayerLeftWeapon { get; set; }
@@ -334,12 +333,16 @@ public partial class Configuration : IPluginConfiguration
     public bool RagdollVerboseLog { get; set; } = false;
     public bool DevCompanionAppearanceVariant { get; set; } = false;
     public bool DevPartyApproachDebugLog { get; set; } = false;
+    // Dev HP drain: the player's SIMULATED HP loses this % of max HP per second while a simulation runs.
+    public bool DevHpDrainEnabled { get; set; } = false;
+    public float DevHpDrainPercentPerSecond { get; set; } = 1.0f;
     public bool RagdollNpcCollision { get; set; } = true;
     public bool RagdollNpcCollisionAutoSize { get; set; } = true;
     public float RagdollNpcCollisionScale { get; set; } = 0.0001f;
-    // Fast = the per-bone capsule proxies that already exist for the ragdoll, nothing built at
-    // activation. Accurate = a skinned snapshot of the rendered mesh, more faithful but built at
-    // activation (may hitch).
+    // Ragdoll tab > Mounts & NPCs > "Exact character & mount collision" (a checkbox): BoneCapsule (off, the default) = a
+    // capsule per bone; Mesh (on) = the local player's ragdoll collides with other characters' rendered models, one
+    // triangle mesh per bone that follows the bone (docs/MESH_COLLIDERS.md). The saved value "Mesh" of the retired
+    // "Accurate" choice keeps meaning "on".
     public RagdollNpcCollisionMode RagdollNpcCollisionMode { get; set; } = RagdollNpcCollisionMode.BoneCapsule;
 
     /// <summary>
@@ -543,6 +546,8 @@ public partial class Configuration : IPluginConfiguration
         MigrateHpBarLabelSwitches(); // before the purge below: it reads the retired switches
         MigrateKoStripHangChoices(); // reads retired keys, so before they are purged
         MigrateKoStripTrigger(); // reads retired keys, so before they are purged
+        MigrateRagdollDeathGuidance(); // reads a retired key, so before they are purged
+        MigrateDuelDeathShot(); // reads retired keys, so before they are purged
         RemoveRetiredOptions();
         MigrateSplitVfxToggles();
         MigrateKoStripClothHoldPreset();
@@ -552,9 +557,9 @@ public partial class Configuration : IPluginConfiguration
         MigrateEnemyDismembermentDefaults();
         MigrateNpcCollisionMeshDefault();
         MigrateEnemyTacticsMeleeCap();
-        MigrateNpcCollisionConvexHullDefault(); // after the mesh default above: it overrides that verdict
+        MigrateNpcCollisionConvexHullDefault(); // forces bone capsule once; the mesh migration above only sets its flag
         NormalizeNpcCollisionMode();
-        GuidedCollapse ??= new GuidedCollapseSettings();
+        RagdollDeathGuidance = RagdollDeathGuidances.Clamp(RagdollDeathGuidance);
         MigrateRagdollLegModelRebuild();
     }
 
@@ -583,6 +588,8 @@ public partial class Configuration : IPluginConfiguration
         "KoStripDelay", "KoStripDelaySeconds", "KoStripLHand", "KoStripRHand", "KoStripLFoot", "KoStripRFoot",
         // "Detach armor" became one setting (KoStripTrigger), 2026-11-22.
         "KoStripEnabled", "KoStripOnHitEnabled",
+        // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
+        "GuidedCollapse",
         // Ragdoll pages, simplified 2026-11 (values fixed in RagdollTuning or the ON side of a switch).
         "PartyEnemyDeathRagdoll", "NpcRagdollActivationDelay", "MaxNpcRagdolls", "RagdollGravity", "RagdollDamping",
         "RagdollSolverIterations", "RagdollSolverSubsteps", "NpcRagdollSolverIterations", "NpcRagdollSolverSubsteps",
@@ -646,6 +653,14 @@ public partial class Configuration : IPluginConfiguration
         // Armor Detachment's "Still-attached pieces follow the body", removed (2026-11-21, user's decision):
         // pieces never ride along when the body is relocated onto a grab or hold.
         "KoStripGarmentFollowsBody",
+        // The automatic death shot's two settings from the days it ran in Directed mode (2026-11-22, for a few
+        // hours): it runs in Duel mode only now and its settings are DuelDeathShot / DuelDeathShotBelowGround
+        // (MigrateDuelDeathShot carries them over). The Directed camera's own death framing and its settings
+        // (DynCamDeath*, ShowDynamicCamToolbar, DynCamDebugOverlay) are back and are NOT retired.
+        "DeathShotProfile", "DeathShotBelowGround",
+        // The Duel death shot's "Side preference", removed (2026-11-22, user's decision): the death shot no longer
+        // chooses a side at all, the horizontal direction is the player's.
+        "DuelDeathShotSide",
         // Fighting Mode (the experimental 1v1 side-view lane, its weapon hitboxes, AI and cameras), removed
         // (2026-11-15, user's decision: no longer used).
         "FightingMode", "FightingModeLaneHalfWidth", "FightingModeMinSeparation", "FightingModeMaxSeparation",
@@ -719,6 +734,41 @@ public partial class Configuration : IPluginConfiguration
         KoStripTrigger = Dev.ArmorDetachmentTriggers.FromRetiredSwitches(Flag(PrivateConfigFields, "KoStripEnabled"), Flag(PrivateConfigFields, "KoStripOnHitEnabled"));
     }
 
+    // The automatic death shot moved to Duel mode and its settings were renamed (DeathShotProfile → DuelDeathShot,
+    // DeathShotBelowGround → DuelDeathShotBelowGround). The dropdown is three shots now, told apart by subject,
+    // distance and height (the horizontal direction is the player's): a saved Low three-quarter is Low close (the
+    // same number); a saved shot that no longer exists becomes the one with its subject (Hips up to the face → Low
+    // on the face; Low from the feet, Low from behind, Auto and the older ones → Low close:
+    // DeathShotProfiles.Migrate). Whatever is saved under the new name is checked the same way.
+    private void MigrateDuelDeathShot()
+    {
+        if (PrivateConfigFields != null)
+        {
+            if (PrivateConfigFields.TryGetValue("DeathShotProfile", out var profile) && profile.Type == JTokenType.Integer &&
+                profile.Value<int>() == (int)Camera.DeathShots.DeathShotProfile.LowClose)
+                DuelDeathShot = Camera.DeathShots.DeathShotProfile.LowClose;
+            if (PrivateConfigFields.TryGetValue("DeathShotBelowGround", out var below) && below.Type == JTokenType.Boolean)
+                DuelDeathShotBelowGround = below.Value<bool>();
+        }
+        DuelDeathShot = Camera.DeathShots.DeathShotProfiles.Migrate(DuelDeathShot);
+        if (DuelDeathShotAngle is { } angle && !float.IsFinite(angle))
+            DuelDeathShotAngle = null;
+        if (!System.Enum.IsDefined(DuelDeathShotGrabbed))
+            DuelDeathShotGrabbed = Camera.DeathShots.DeathShotGrabbedFraming.Level;
+    }
+
+    // "Guided Collapse" was an object with one switch, "Knee buckle on death". It is one choice of "Death guidance"
+    // now: a saved on becomes Knee buckle, a saved off becomes Limp.
+    private void MigrateRagdollDeathGuidance()
+    {
+        if (PrivateConfigFields == null || !PrivateConfigFields.TryGetValue("GuidedCollapse", out var saved))
+            return;
+
+        var enabled = saved is JObject guided && guided.TryGetValue("Enabled", out var token)
+                      && token.Type == JTokenType.Boolean && token.Value<bool>();
+        RagdollDeathGuidance = RagdollDeathGuidances.FromRetiredKneeBuckleSwitch(enabled);
+    }
+
     private void RemoveRetiredOptions()
     {
         if (PrivateConfigFields == null)
@@ -783,6 +833,7 @@ public partial class Configuration : IPluginConfiguration
         nameof(PartyCompanionDeathRagdoll),
         nameof(NpcRagdollFineDetail),
         nameof(WeaponBodyMeshContacts),
+        nameof(EnableMountRagdoll),
     };
 
     /// <summary>
@@ -815,7 +866,7 @@ public partial class Configuration : IPluginConfiguration
     }
 
     /// <summary>
-    /// Restore everything on the Ragdoll page — the ragdoll options themselves, guided collapse, NPC
+    /// Restore everything on the Ragdoll page — the ragdoll options themselves, death guidance, NPC
     /// collision and its settle pass, Armor Detachment's options (not its trigger) — to defaults.
     ///
     /// Done by reflection against a fresh Configuration rather than by a hand-written list of
@@ -838,7 +889,6 @@ public partial class Configuration : IPluginConfiguration
             property.SetValue(this, property.GetValue(defaults));
         }
 
-        GuidedCollapse = new GuidedCollapseSettings();
         Save();
     }
 
@@ -917,19 +967,17 @@ public partial class Configuration : IPluginConfiguration
     }
 
     /// <summary>
-    /// The skinned mesh is the default now: a corpse falling against a creature should meet the shape
-    /// the player can see, not a stack of capsules standing in for it.
-    ///
-    /// Only configs still sitting on the OLD default are moved. Anyone who went and picked a mode
-    /// deliberately picked it, and a change of default is no reason to overrule them.
+    /// Retired: this once moved bone-capsule configs onto the skinned mesh, but
+    /// <see cref="MigrateNpcCollisionConvexHullDefault"/> (added later, always run after this in the
+    /// same load) forces bone capsule on every config that reaches it with this flag unset, which
+    /// undid the move. Every build that has the later migration also ran this one first, so a saved
+    /// config with this flag unset always has the later flag unset too. Only the flag is set now, so
+    /// the NPC collision default no longer depends on the order of the two.
     /// </summary>
     private void MigrateNpcCollisionMeshDefault()
     {
         if (NpcCollisionMeshDefaultMigrated)
             return;
-
-        if (RagdollNpcCollisionMode == RagdollNpcCollisionMode.BoneCapsule)
-            RagdollNpcCollisionMode = RagdollNpcCollisionMode.Mesh;
 
         NpcCollisionMeshDefaultMigrated = true;
         Save();

@@ -18,9 +18,16 @@ public enum CameraOwner
     /// <summary>Dynamic Camera combat framing (over-the-shoulder). Yields to every mode
     /// that owns player movement, including Enemy Control follow.</summary>
     DynamicCam = 15,
+    /// <summary>The duel camera (DuelCameraDirector: the lens, the game camera's yaw kept on the rendered view, zoom
+    /// and pitch held here; eye and look-at through the pose hand-over). It stands where the Directed camera's
+    /// combat framing stands (the two are never on together) and yields to the same things: Enemy Control's creature
+    /// follow (the player is steering a creature, the camera belongs to it), the death shot, a scene, the user's
+    /// Follow-bone camera, a cutscene shot.</summary>
+    Duel = 16,
     /// <summary>Enemy Control creature follow (orbit center only, user keeps rotation/zoom).</summary>
     EnemyControlFollow = 20,
-    /// <summary>Dynamic Camera DEATH shot. Deliberately above EnemyControlFollow: the marquee use
+    /// <summary>The automatic death shot (DeathShotDirector: FoV and held zoom here, eye and look-at through the
+    /// pose hand-over). Deliberately above EnemyControlFollow: the marquee use
     /// of Enemy Control after a death is the creature handling the corpse, and testing showed
     /// the follow centre stealing the camera away from the body the moment a grab started —
     /// the death shot is the one framing that scene and must keep the camera through it.</summary>
@@ -93,6 +100,7 @@ public sealed unsafe partial class CameraModeCoordinator
         CameraOwner.External,
         CameraOwner.DynamicDeath,
         CameraOwner.EnemyControlFollow,
+        CameraOwner.Duel,
         CameraOwner.DynamicCam,
     };
 
@@ -105,6 +113,10 @@ public sealed unsafe partial class CameraModeCoordinator
     private float savedMaxFoV;
     private bool fovOverridden;
     private CameraOwner lastLoggedOwner = CameraOwner.None;
+
+    /// <summary>The game's own FoV field, saved while some owner's FoV is applied (what releasing goes back to);
+    /// null when no FoV is overridden.</summary>
+    public float? SavedFov => fovOverridden ? savedFoV : null;
 
     /// <summary>Winner of the last Apply pass (scalar write authority).</summary>
     public CameraOwner CurrentOwner { get; private set; } = CameraOwner.None;

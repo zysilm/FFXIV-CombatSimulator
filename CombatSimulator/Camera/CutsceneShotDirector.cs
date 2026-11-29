@@ -34,9 +34,13 @@ namespace CombatSimulator.Camera;
 /// the shot's eye and look-at point (<see cref="OverridePose"/>, from the SetCameraLookAt detour the plugin already
 /// hooks), so the game builds its own view and projection from them. No roll (the game camera has no roll field the
 /// plugin knows to work). It blends in from the camera it found over <see cref="BlendSeconds"/>, and at the end releases
-/// the coordinator and blends back over the same time to whatever camera the game then produces (the Directed camera's
-/// death framing, which waits while the shot plays, Enemy Control's follow, ...). Not while a
-/// private scene runs.
+/// the coordinator and blends back over the same time to whatever camera is there then. In Directed mode: the game's
+/// own camera, driven by the Directed camera's death framing, which waits while the shot plays
+/// (<see cref="DynamicCameraController.HoldForCutscene"/>) and starts its translate again from the camera the shot
+/// leaves. In Duel mode: the automatic death shot (<see cref="DeathShotDirector"/>) or the duel camera, which wait
+/// while this shot holds the camera, take it back in the frame it starts blending out (<see cref="HandingBack"/>) and
+/// write their pose just before this one's in the same hand-over. Otherwise the game's own camera (Enemy Control's
+/// follow, ...). Not while a private scene runs.
 ///
 /// Log: one <c>CutShot:</c> line when a shot starts (shot, roles, actors, duration) and one when it ends (time, reason,
 /// remaps and fallbacks used).
@@ -167,6 +171,15 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
     }
 
     public bool IsPlaying => phase != Phase.Idle;
+
+    /// <summary>The shot holds the camera (it is not blending out yet): the automatic death shot and the duel camera wait.</summary>
+    public bool OwnsCamera => phase == Phase.Playing;
+
+    /// <summary>Called when a shot starts blending out, right after it gave up the coordinator and before the
+    /// coordinator applies this frame: whoever takes the camera next by the pose hand-over (the automatic death shot,
+    /// the duel camera) can ask for its FoV in the same frame, so the lens does not fall back to the game's own for one
+    /// frame in between.</summary>
+    public Action? HandingBack { get; set; }
 
     // ------------------------------------------------------------------
     // Triggers
@@ -343,6 +356,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         blendOutTime = 0f;
         coordinator.Release(CameraOwner.CutsceneShot);
         ReleaseDynamic();
+        HandingBack?.Invoke();
     }
 
     private void Finish(string reason)

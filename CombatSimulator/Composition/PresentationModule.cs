@@ -38,7 +38,6 @@ internal sealed class PresentationModule
     private CombatSimulator.ActionCombat.EnemyOmenVfx enemyOmenVfx = null!;
     private OsuParryOverlay osuParryOverlay = null!;
     private ReticleOverlay reticleOverlay = null!;
-    private DynamicCameraDebugOverlay dynamicCameraDebugOverlay = null!;
     private UpdateLogPopupController updateLogPopupController = null!;
     private VoiceDirector voiceDirector = null!;
 
@@ -75,6 +74,7 @@ internal sealed class PresentationModule
     private Dev.KoStripController armorDetachmentController => m.Corpse.ArmorDetachment;
     private ActiveCameraController activeCameraController => m.Camera.Active;
     private DynamicCameraController dynamicCameraController => m.Camera.Dynamic;
+    private DynamicCameraDebugOverlay dynamicCameraDebugOverlay = null!;
     private EnemyControlController enemyControlController => m.Actors.EnemyControl;
     private HookSafetyChecker hookSafetyChecker => m.SafetyDev.HookSafety;
     private Dev.IDevExperimental devExperimental => m.SafetyDev.DevExperimental;
@@ -89,6 +89,8 @@ internal sealed class PresentationModule
         mainWindow.HideResultBanner = warBanner.Hide;
         mainWindow.ArmorDetachment = armorDetachmentController;
         mainWindow.CutsceneShots = m.Camera.CutsceneShots;
+        mainWindow.DuelCameraStatus = () => m.Camera.Duel?.Status ?? "off";
+        mainWindow.ForgetDuelDeathShotAngle = () => m.Camera.DeathShots.ForgetAngle();
         enemyControlController.GrabStarted += mainWindow.HideEnemyControlAnchorMarkers;
     }
 
@@ -159,9 +161,14 @@ internal sealed class PresentationModule
         // the game camera, so the wheel's INTENT has to be read here — the camera struct
         // has no pending-zoom field to intercept. Skipped while ImGui wants the mouse
         // (scrolling one of our own windows must not retune the shot).
+        // (The duel camera and the automatic death shot of Duel mode take the wheel the same way.)
         var imguiIo = Dalamud.Bindings.ImGui.ImGui.GetIO();
         if (!imguiIo.WantCaptureMouse && imguiIo.MouseWheel != 0f)
+        {
             dynamicCameraController.NotifyMouseWheel(imguiIo.MouseWheel);
+            m.Camera.Duel.NotifyMouseWheel(imguiIo.MouseWheel);
+            m.Camera.DeathShots.NotifyMouseWheel(imguiIo.MouseWheel);
+        }
 
         if (config.ShowShortcuts)
             mainWindow.DrawShortcutsBar();

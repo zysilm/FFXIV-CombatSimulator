@@ -31,7 +31,6 @@ public partial class MainWindow : IDisposable
     /// <summary>Takes the battle result banner off the screen (its switch was turned off).</summary>
     public Action? HideResultBanner { get; set; }
 
-    private static readonly string[] NpcCollisionModeLabels = { "Fast", "Accurate" };
 
     private readonly Configuration config;
     private readonly NpcSelector npcSelector;
@@ -362,11 +361,11 @@ public partial class MainWindow : IDisposable
             case 2: // Camera
                 DrawActiveCamSection();
                 DrawDynamicCamSection();
+                DrawDuelCamSection();
                 DrawCutsceneShotsSection();
                 break;
             case 3: // Ragdoll
                 DrawRagdollSection();
-                DrawGuidedCollapseSection();
                 DrawNpcCollisionSection();
                 DrawArmorDetachmentEntrySection();
                 DrawArmorDetachmentOthersSection();
@@ -2070,6 +2069,27 @@ public partial class MainWindow : IDisposable
             }
             HelpMarker("Attacks can randomly land as critical and/or direct hits. Off = every hit deals its base damage.");
 
+            if (DevExperimentalUnlocked)
+            {
+                var drain = config.DevHpDrainEnabled;
+                if (ImGui.Checkbox("HP drain (Dev)", ref drain))
+                {
+                    config.DevHpDrainEnabled = drain;
+                    config.Save();
+                }
+                HelpMarker("While a simulation runs, your simulated HP drops by this share of max HP every second until you fall. No damage numbers.");
+                if (drain)
+                {
+                    var percent = config.DevHpDrainPercentPerSecond;
+                    ImGui.SetNextItemWidth(220);
+                    if (ImGui.SliderFloat("% max HP per second##devhpdrain", ref percent, 0.1f, 10f, "%.1f"))
+                    {
+                        config.DevHpDrainPercentPerSecond = MathF.Round(Math.Clamp(percent, 0.1f, 10f), 1);
+                        config.Save();
+                    }
+                }
+            }
+
             if (isActive)
             {
                 var ps = combatEngine.State.PlayerState;
@@ -2310,7 +2330,7 @@ public partial class MainWindow : IDisposable
                 config.EnemyMonsterDismembermentBonePercent = defaults.EnemyMonsterDismembermentBonePercent;
                 config.Save();
             }
-            HelpMarker("Restore enemy settings to defaults: enabled, human limb count 0, monster bone percent 100%.");
+            HelpMarker("Restore enemy settings to defaults: off, human limb count 0, monster bone percent 100%.");
 
             var enemyDismember = config.EnableEnemyDismemberment;
             if (ImGui.Checkbox("Enable for enemies##enemy_dismemberment_enable", ref enemyDismember))
@@ -2689,6 +2709,77 @@ public partial class MainWindow : IDisposable
         ImGui.TextWrapped(protects);
     }
 
+    private int selectedBannerSituation;
+
+    /// <summary>
+    /// The result banner's words, per situation (Battle/Rules/OutcomeTexts.cs): the inputs show the words in
+    /// force; only what differs from the default is saved, so an untouched situation follows the defaults.
+    /// </summary>
+    private void DrawBannerTexts()
+    {
+        if (!ImGui.TreeNode("Banner texts"))
+            return;
+        var situations = Battle.Rules.OutcomeTexts.All;
+        selectedBannerSituation = Math.Clamp(selectedBannerSituation, 0, situations.Count - 1);
+        var situation = situations[selectedBannerSituation];
+        var texts = config.ResultBannerTexts;
+
+        if (ImGui.BeginCombo("Situation##bannerText", situation.Label))
+        {
+            for (var i = 0; i < situations.Count; i++)
+            {
+                var selected = i == selectedBannerSituation;
+                if (ImGui.Selectable(situations[i].Label, selected))
+                    selectedBannerSituation = i;
+                if (selected)
+                    ImGui.SetItemDefaultFocus();
+            }
+            ImGui.EndCombo();
+        }
+        situation = situations[selectedBannerSituation];
+
+        var shown = Battle.Rules.OutcomeTexts.Resolve(Battle.Rules.OutcomeTexts.Default(situation.Key), texts);
+        var title = shown.Title;
+        if (ImGui.InputText("Title##bannerText", ref title, 64))
+            SetBannerText(situation, title, null);
+        var reason = shown.Reason;
+        if (ImGui.InputText("Reason line##bannerText", ref reason, 256))
+            SetBannerText(situation, null, reason);
+
+        if (ImGui.Button("Reset##bannerText") && texts.Remove(situation.Key))
+            config.Save();
+        if (ImGui.IsItemHovered())
+            ImGui.SetTooltip("Restore this situation's default words.");
+        ImGui.SameLine();
+        if (ImGui.Button("Reset all##bannerText") && texts.Count > 0)
+        {
+            texts.Clear();
+            config.Save();
+        }
+        if (ImGui.IsItemHovered())
+            ImGui.SetTooltip("Restore the default words of every situation.");
+
+        ImGui.TreePop();
+    }
+
+    /// <summary>One field of a situation's words edited (the other null, left as it is); the default or empty
+    /// is stored as nothing.</summary>
+    private void SetBannerText(Battle.Rules.OutcomeTexts.Situation situation, string? title, string? reason)
+    {
+        var texts = config.ResultBannerTexts;
+        if (!texts.TryGetValue(situation.Key, out var entry) || entry == null)
+            entry = new Battle.Rules.OutcomeTextOverride();
+        if (title != null)
+            entry.Title = title == situation.Title ? null : title;
+        if (reason != null)
+            entry.Reason = reason == situation.Reason ? null : reason;
+        if (entry.IsEmpty)
+            texts.Remove(situation.Key);
+        else
+            texts[situation.Key] = entry;
+        config.Save();
+    }
+
     private void DrawGuiSettingsSection()
     {
         if (ImGui.CollapsingHeader("GUI Settings"))
@@ -2718,6 +2809,7 @@ public partial class MainWindow : IDisposable
                 config.Save();
             }
             HelpMarker("When a battle is won or lost, its result and the reason stay across the screen until the battle is reset.");
+            DrawBannerTexts();
 
             var damageNumbers = config.ShowDamageNumbers;
             if (ImGui.Checkbox("Show Damage Numbers", ref damageNumbers))
@@ -2837,7 +2929,7 @@ public partial class MainWindow : IDisposable
         }
     }
 
-    private static readonly string[] CameraModeLabels = { "Game", "Follow bone", "Directed" };
+    private static readonly string[] CameraModeLabels = { "Game", "Follow bone", "Directed", "Duel" };
     private static readonly string[] ActiveCamVerticalLabels = { "Free", "Locked: level", "Locked: slight tilt", "Locked: strong tilt" };
     private static readonly float[] ActiveCamVerticalAngles = { 0f, 0f, 0.4f, 0.8f };
 
@@ -2848,18 +2940,20 @@ public partial class MainWindow : IDisposable
     {
         // One mode instead of two Enable switches: Active Camera always took priority over the
         // directed camera when both were on, so "Follow bone" here means exactly that.
-        var mode = config.EnableActiveCamera ? 1 : config.EnableDynamicCamera ? 2 : 0;
+        var mode = config.EnableActiveCamera ? 1 : config.EnableDynamicCamera ? 2 : config.EnableDuelCamera ? 3 : 0;
         ImGui.SetNextItemWidth(CameraItemWidth());
         if (ImGui.Combo("Camera mode##camera", ref mode, CameraModeLabels, CameraModeLabels.Length))
         {
             config.EnableActiveCamera = mode == 1;
             config.EnableDynamicCamera = mode == 2;
+            config.EnableDuelCamera = mode == 3;
             config.Save();
             activeCameraController.SetActive(mode == 1);
         }
         HelpMarker("Game: the game's own camera.\n" +
                    "Follow bone: the camera tracks a bone of your character; you rotate and zoom freely.\n" +
-                   "Directed: the camera frames you over the shoulder in combat and composes a shot when you go down.");
+                   "Directed: the camera frames you over the shoulder in combat and composes a shot when you go down.\n" +
+                   "Duel: the camera frames you and one opponent together; made for one-on-one fights.");
 
         var directedOnBattle = config.DirectedCameraOnBattle;
         if (ImGui.Checkbox("Switch to Directed when a battle starts##camera", ref directedOnBattle))
@@ -2867,7 +2961,7 @@ public partial class MainWindow : IDisposable
             config.DirectedCameraOnBattle = directedOnBattle;
             config.Save();
         }
-        HelpMarker("Start or Reset puts the camera in Directed mode, whatever mode it was in.");
+        HelpMarker("Start or Reset puts the camera in Directed mode, unless it is in Duel mode.");
 
         if (!config.EnableActiveCamera)
             return;
@@ -2940,36 +3034,6 @@ public partial class MainWindow : IDisposable
         ImGui.Unindent();
     }
 
-    private void DrawGuidedCollapseSection()
-    {
-        if (!ImGui.CollapsingHeader("Guided Collapse##guidedcollapse"))
-            return;
-
-        var guided = config.GuidedCollapse;
-        var enabled = guided.Enabled;
-        if (ImGui.Checkbox("Knee buckle on death##guidedcollapse", ref enabled))
-        {
-            guided.Enabled = enabled;
-            config.Save();
-        }
-        HelpMarker("On death the knees give way first and the body folds forward over them, instead of dropping straight into a limp ragdoll. Requires Enable Ragdoll.");
-
-        if (guided.Enabled && !config.EnableRagdoll)
-            ImGui.TextColored(new Vector4(1f, 0.75f, 0.25f, 1f), "Enable Ragdoll above; the knee buckle only arms during ragdoll activation.");
-
-        if (guided.Enabled && (config.RagdollActivationDelay > 0.001f || config.RagdollTriggerMode != (int)RagdollTriggerMode.FixedDelay))
-        {
-            ImGui.TextColored(new Vector4(1f, 0.75f, 0.25f, 1f), "The ragdoll does not start at once; the buckle starts from the death-animation pose it starts in.");
-            ImGui.SameLine();
-            if (ImGui.SmallButton("Start at once##guidedcollapseDelay"))
-            {
-                config.RagdollTriggerMode = (int)RagdollTriggerMode.FixedDelay;
-                config.RagdollActivationDelay = 0f;
-                config.Save();
-            }
-        }
-    }
-
     private void DrawRagdollSection()
     {
         if (ImGui.CollapsingHeader("Ragdoll Trigger"))
@@ -3025,13 +3089,38 @@ public partial class MainWindow : IDisposable
                 {
                     var delay = config.RagdollActivationDelay;
                     ImGui.SetNextItemWidth(360);
-                    if (ImGui.SliderFloat("Activation Delay (s)##ragdoll", ref delay, 0.0f, RagdollTrigger.MaximumWait, "%.1f"))
+                    if (ImGui.SliderFloat("##ragdoll_activation_delay", ref delay, 0.0f, RagdollTrigger.MaximumWait, "%.1f"))
                     {
                         config.RagdollActivationDelay = delay;
                         config.Save();
                     }
+                    var step = 0f;
+                    ImGui.SameLine();
+                    if (ImGui.Button("-##ragdoll_delay_dec")) step = -0.1f;
+                    ImGui.SameLine();
+                    if (ImGui.Button("+##ragdoll_delay_inc")) step = 0.1f;
+                    if (step != 0f)
+                    {
+                        config.RagdollActivationDelay = MathF.Round(
+                            Math.Clamp(config.RagdollActivationDelay + step, 0.0f, RagdollTrigger.MaximumWait), 1);
+                        config.Save();
+                    }
+                    ImGui.SameLine();
+                    ImGui.TextUnformatted("Activation Delay (s)");
                     HelpMarker("Seconds after death before ragdoll physics take over.");
                 }
+
+                var guidance = Math.Max(0, Array.IndexOf(RagdollDeathGuidances.DropdownOrder, config.RagdollDeathGuidance));
+                ImGui.SetNextItemWidth(360);
+                if (ImGui.Combo("Death guidance##ragdoll", ref guidance, RagdollDeathGuidances.DropdownLabels, RagdollDeathGuidances.DropdownLabels.Length))
+                {
+                    config.RagdollDeathGuidance = RagdollDeathGuidances.DropdownOrder[guidance];
+                    config.Save();
+                }
+                HelpMarker("What the body does when physics takes it over. The same for you, allies and enemies.\n" +
+                           "A hold lasts until the body is touched: a grab ends it at once, a hit, a kick or someone\n" +
+                           "walking over the body within 0.3 s. The two Hold choices do nothing on a body that still stands.\n" +
+                           string.Join("\n", RagdollDeathGuidances.DropdownHelp));
 
                 ImGui.Unindent();
             }
@@ -3066,7 +3155,7 @@ public partial class MainWindow : IDisposable
                 HelpMarker("Off: the ground is a grid of heights sampled every metre, which smooths over steps, edges and props.\n" +
                            "On: the ground under your own body is the game's own collision mesh, triangle for triangle.\n" +
                            "Enemies and companions keep the sampled grid, so many of them dying at once costs nothing extra.\n" +
-                           "Takes effect at the next ragdoll. Not used together with Rendered Mesh Body Collision. Default on.");
+                           "Takes effect at the next ragdoll. Not used together with Rendered Mesh Body Collision. Default off.");
 
                 // One dropdown: off, or which liquid the water behaves as.
                 var liquid = config.RagdollWaterBuoyancy ? Math.Clamp(config.RagdollWaterLiquid, 0, AdvancedRagdoll.WaterBuoyancy.LiquidLabels.Length - 1) + 1 : 0;
@@ -3108,8 +3197,8 @@ public partial class MainWindow : IDisposable
                 config.Save();
             }
             HelpMarker("On death the weapon detaches from the hand and falls with its own physics.\n" +
-                       "Simple: the weapon is a box and lands on approximate body capsules.\n" +
-                       "Body mesh (default): it lands on a coarse copy of the rendered body surface. The local player's surface is cached in advance; other characters are captured when their weapon drops (may hitch briefly).\n" +
+                       "Simple (default): the weapon is a box and lands on approximate body capsules.\n" +
+                       "Body mesh: it lands on a coarse copy of the rendered body surface. The local player's surface is cached in advance; other characters are captured when their weapon drops (may hitch briefly).\n" +
                        "Full mesh: the weapon's own shape is also fitted from its mesh (up to 24 parts). May cause stuttering at death.\n" +
                        "Applies to new weapon drops.");
             if (weaponCollision >= 1)
@@ -3261,8 +3350,8 @@ public partial class MainWindow : IDisposable
                     config.Save();
                 }
                 HelpMarker("Quality: full collision surfaces and the most thorough body-to-body contact search.\n" +
-                           "Balanced (default): full surfaces, contact search reduced by half.\n" +
-                           "Performance: also simplifies the collision surfaces (5.5 mm target error), built in the background. " +
+                           "Balanced: full surfaces, contact search reduced by half.\n" +
+                           "Performance (default): also simplifies the collision surfaces (5.5 mm target error), built in the background. " +
                            "Can visibly change ground contact and body contours.\n" +
                            "Surface simplification takes effect on the next ragdoll activation; contact search applies immediately.");
             }
@@ -3290,30 +3379,39 @@ public partial class MainWindow : IDisposable
 
     private void DrawNpcCollisionSection()
     {
-        if (ImGui.CollapsingHeader("NPC Collision"))
+        if (!ImGui.CollapsingHeader("Mounts & NPCs"))
+            return;
+
+        var npcCollision = config.RagdollNpcCollision;
+        if (ImGui.Checkbox("Enable NPC Collision##npccol", ref npcCollision))
         {
-            var npcCollision = config.RagdollNpcCollision;
-            if (ImGui.Checkbox("Enable NPC Collision##npccol", ref npcCollision))
+            config.RagdollNpcCollision = npcCollision;
+            config.Save();
+        }
+        HelpMarker("Active combat targets have per-bone collision volumes for ragdoll interaction. Client-controlled enemies and companions can step onto low corpse surfaces instead of pushing through them.");
+
+        using (ImRaii.Disabled(!config.RagdollNpcCollision))
+        {
+            var exactCharacters = config.RagdollNpcCollisionMode == RagdollNpcCollisionMode.Mesh;
+            if (ImGui.Checkbox("Exact character & mount collision##npccolmode", ref exactCharacters))
             {
-                config.RagdollNpcCollision = npcCollision;
+                config.RagdollNpcCollisionMode = exactCharacters ? RagdollNpcCollisionMode.Mesh : RagdollNpcCollisionMode.BoneCapsule;
                 config.Save();
             }
-            HelpMarker("Active combat targets have per-bone collision volumes for ragdoll interaction. Client-controlled enemies and companions can step onto low corpse surfaces instead of pushing through them.");
-
-            if (config.RagdollNpcCollision)
-            {
-                ImGui.Indent();
-                var collisionMode = config.RagdollNpcCollisionMode == RagdollNpcCollisionMode.Mesh ? 1 : 0;
-                ImGui.SetNextItemWidth(200f);
-                if (ImGui.Combo("Collision shape##npccolmode", ref collisionMode, NpcCollisionModeLabels, NpcCollisionModeLabels.Length))
-                {
-                    config.RagdollNpcCollisionMode = collisionMode == 1 ? RagdollNpcCollisionMode.Mesh : RagdollNpcCollisionMode.BoneCapsule;
-                    config.Save();
-                }
-                HelpMarker("Fast (default): the per-bone capsule proxies; nothing is built at activation.\nAccurate: snapshots the rendered model mesh with the current pose and tracks the root transform. Built at activation, may hitch. Takes effect on next ragdoll activation.");
-                ImGui.Unindent();
-            }
         }
+        HelpMarker("Off: your mount and other characters are a capsule per bone.\n" +
+                   "On: your own body collides with the exact models of your mount and the characters around it " +
+                   "(enemies, companions), triangle for triangle, following their bones. Lets you slump onto your mount " +
+                   "when you die riding it.\n" +
+                   "Enemies' and companions' bodies keep the capsules. Needs Enable NPC Collision. Takes effect at the next ragdoll. Default off.");
+
+        var mountRagdoll = config.EnableMountRagdoll;
+        if (ImGui.Checkbox("Ragdoll the mount on mounted death##mountragdoll", ref mountRagdoll))
+        {
+            config.EnableMountRagdoll = mountRagdoll;
+            config.Save();
+        }
+        HelpMarker("When you die while mounted, your mount falls as a ragdoll and you come off it. Needs Enable Ragdoll.");
     }
 
     public void DrawShortcutsBar()

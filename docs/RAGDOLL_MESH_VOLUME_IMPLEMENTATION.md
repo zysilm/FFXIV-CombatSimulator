@@ -103,9 +103,9 @@ OOM 栈位于 BEPU 的 `BatcherContinuations.CreateContinuation` / `CompoundPair
 
 新增 CPU 多线程与碰撞 LOD 对照功能：`Parallel Mesh Physics` 默认开，在所有控制器之间共享双 worker，物理步同步完成后才执行蒙皮更新/游戏骨骼写回；最后一个引用释放时销毁线程及 worker 缓冲。普通步进及实验武器返回的两个半步都经过同一入口。可即时关闭对照，没有把物理异步延迟到下一游戏帧。
 
-`Collision Mesh LOD` 为实验选项，默认关；`LOD Target Error` 默认 3 mm、范围 0.5–50 mm，下次激活生效。完整 mesh 用于 COM/惯量、查询及原始表面调试，碰撞 LOD 独立使用保留原顶点的简化拓扑。保留开放边界/锐利折线和顶点绑定；实时 refit 从完整顶点数组按索引选取，检测采样误差超标后恢复对应区域完整碰撞网格。目标误差属于有限采样，不是全局几何或全姿势严格上限。示例曲面/凹腰实测初始采样误差约 2.83/2.13 mm。
+`Collision Mesh LOD` 最初为实验选项、默认关（3 mm）；2026-11-13 起默认开、目标误差 5.5 mm，界面上是 **Mesh collision performance** 下拉的 **Performance**（默认）档；下次激活生效。完整 mesh 用于 COM/惯量、查询及原始表面调试，碰撞 LOD 独立使用保留原顶点的简化拓扑。保留开放边界/锐利折线和顶点绑定；实时 refit 从完整顶点数组按索引选取，检测采样误差超标后恢复对应区域完整碰撞网格。目标误差属于有限采样，不是全局几何或全姿势严格上限。示例曲面/凹腰实测初始采样误差约 2.83/2.13 mm。
 
-同面数夹具从 146,950 双面碰撞三角形降到约 23,330（完整查询仍保留原 73,475 面）。多线程在密集场景中位数 50.7→40.1 ms；展开场景变化很小。LOD 在部分场景有效，在较粗三角形引发更多重叠接触的场景也可能更慢，故保留默认关闭与独立对照。完整四组历史实验及最终 600 步记录见 MeshStress README，不能用减面比例推算 FPS。超预算日志现在分别记录 skin/refit、collision、solve、other、实际求解迭代/子步、worker 和碰撞/完整面数，便于核对设置是否真的生效。
+同面数夹具从 146,950 双面碰撞三角形降到约 23,330（完整查询仍保留原 73,475 面）。多线程在密集场景中位数 50.7→40.1 ms；展开场景变化很小。LOD 在部分场景有效，在较粗三角形引发更多重叠接触的场景也可能更慢，当时保留默认关闭与独立对照（2026-11-13 起默认开，见上）。完整四组历史实验及最终 600 步记录见 MeshStress README，不能用减面比例推算 FPS。超预算日志现在分别记录 skin/refit、collision、solve、other、实际求解迭代/子步、worker 和碰撞/完整面数，便于核对设置是否真的生效。
 
 游戏后续反馈为部分肢体穿地。初始全局抬升日志不能独立解释它：新的 mesh 专属诊断仅发现 12 mm 实际面穿透，而较大的 249 mm 请求来自其他包围体。复现进一步确认，落地后脚部蒙皮向下变形 80 mm，原来的无厚度地形停在骨骼 y≈0.206 m，未恢复到应有的 0.28 m。单纯放大预测接触距离或完整检测三角面仍失败。
 
@@ -134,7 +134,7 @@ Actual game logs at 3 mm showed repeated deformation fallbacks and about 50,088/
 
 ## 武器专用身体 mesh 接触（2026-10-20）
 
-用户反馈：开启 `Rendered Mesh Body Collision` 后武器落到身上的效果明显变好，但整体 mesh 布娃娃仍有拖慢，默认不敢开。新增 `WeaponBodyMeshContacts`（默认开，Weapon Drop 区 **Weapons collide with body mesh**），与全身 mesh 开关解耦：布娃娃刚体保持原有体积，只有武器接触使用缓存的身体表面。
+用户反馈：开启 `Rendered Mesh Body Collision` 后武器落到身上的效果明显变好，但整体 mesh 布娃娃仍有拖慢，默认不敢开。新增 `WeaponBodyMeshContacts`（Weapon Drop 区 **Weapon collision** 下拉的 **Body mesh**；2026-11-29 起默认关，即 **Simple**，已保存的选择不动），与全身 mesh 开关解耦：布娃娃刚体保持原有体积，只有武器接触使用缓存的身体表面。
 
 - 缓存：复用 `FrozenMeshGeometryCache`。主控制器在仅武器模式下只预载本地玩家；其他角色在其武器掉落时按需同步捕获一次（以地址＋EntityId＋DrawObject 为键，最多 8 个，失败结果也缓存避免重复卡顿）。仅武器模式固定生成 8 mm 碰撞 LOD（`targetFaceRatio .15`，后台构建）；全身 mesh 自身仍按原 LOD 设置决定是否使用。`Refresh Mesh` 同时清空两类缓存。
 - 普通武器掉落（`WeaponDropController`）：有缓存时用每个身体区域一个运动学双面 mesh 替换原 18 根骨段胶囊，按游戏骨骼 ModelPose×角色缩放跟随；前臂/手区域沿用释放期接触屏蔽。存在 mesh 碰撞体时使用 2×1/120 s、4 子步和硬接触材质。无缓存（关闭、非人形、读取失败）回退原胶囊。

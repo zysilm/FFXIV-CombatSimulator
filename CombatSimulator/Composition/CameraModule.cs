@@ -12,7 +12,7 @@ namespace CombatSimulator.Composition;
 
 /// <summary>
 /// The camera: the coordinator (the one writer), the game camera hook, the active and the dynamic
-/// camera (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// camera, the automatic death shots, the cutscene shots and the duel camera (docs/PLUGIN_ARCHITECTURE.md §6.1).
 /// </summary>
 internal sealed unsafe class CameraModule
 {
@@ -22,7 +22,9 @@ internal sealed unsafe class CameraModule
     private GameCameraUpdateHook gameCameraUpdateHook = null!;
     private ActiveCameraController activeCameraController = null!;
     private DynamicCameraController dynamicCameraController = null!;
+    private DeathShotDirector deathShotDirector = null!;
     private CutsceneShotDirector cutsceneShotDirector = null!;
+    private DuelCameraDirector duelCameraDirector = null!;
 
     public CameraModule(PluginModules modules) => m = modules;
 
@@ -32,6 +34,8 @@ internal sealed unsafe class CameraModule
     public GameCameraUpdateHook UpdateHook => gameCameraUpdateHook;
     public ActiveCameraController Active => activeCameraController;
     public DynamicCameraController Dynamic => dynamicCameraController;
+    public DeathShotDirector DeathShots => deathShotDirector;
+    public DuelCameraDirector Duel => duelCameraDirector;
 
     private IPluginLog log => m.Log;
     private CombatEngine combatEngine => m.Combat.Engine;
@@ -97,6 +101,82 @@ internal sealed unsafe class CameraModule
         activeCameraController.PoseOverrideActive = () => cutsceneShotDirector.IsPlaying;
     }
 
+    /// <summary>
+    /// The duel camera (docs/DUEL_CAMERA.md), camera mode "Duel": a two-shot of the player and one opponent while a
+    /// simulation runs. Its lens, the game camera's yaw and the held zoom and pitch go through the coordinator (owner
+    /// Duel, just above the Directed camera's combat framing and below everything else); its eye and look-at point
+    /// through the same hand-over as the shots.
+    ///
+    /// With it, the automatic death shot (docs/DEATH_SHOTS.md): in Duel mode, and only there, it takes the camera when
+    /// the player goes down (the Directed camera keeps its own death framing). It reads the player's body, asks Enemy
+    /// Control whether a grab holds it, and hands its pose over the same way.
+    ///
+    /// The pose hand-over has three levels from here on: the duel camera writes first, the automatic death shot over
+    /// it, a cutscene shot over both. A cutscene shot that ends blends out to whichever of the two is running below it.
+    /// </summary>
+    public void CreateDuel(ITargetManager targetManager, ICondition condition, IClientState clientState, IGamepadState gamepadState,
+        IGameConfig gameConfig, System.Func<bool> sceneActive)
+    {
+        deathShotDirector = new DeathShotDirector(
+            m.Config, cameraModeCoordinator, combatEngine, boneTransformService, RagdollFor,
+            () => m.Actors.EnemyControl.IsHoldingGrab,
+            sceneActive, condition, clientState, log);
+        deathShotDirector.CutsceneOwnsCamera = () => cutsceneShotDirector.OwnsCamera;
+        duelCameraDirector = new DuelCameraDirector(
+            m.Config, cameraModeCoordinator, combatEngine, npcSelector, boneTransformService, m.Combat.Telegraphs,
+            RagdollFor,
+            () => targetManager.Target?.Address ?? nint.Zero,
+            sceneActive,
+            condition,
+            clientState,
+            gamepadState,
+            gameConfig,
+            log);
+        duelCameraDirector.CutsceneOwnsCamera = () => cutsceneShotDirector.OwnsCamera;
+        duelCameraDirector.DeathShotHoldsOff = () => deathShotDirector.HoldsOffForTheDeathPose;
+        cutsceneShotDirector.HandingBack = () =>
+        {
+            deathShotDirector.ResumeNow();
+            duelCameraDirector.ResumeNow();
+        };
+        gameCameraUpdateHook.PostCameraUpdate = camera =>
+        {
+            cutsceneShotDirector.OnPostCameraUpdate(camera);
+            deathShotDirector.OnPostCameraUpdate(camera);
+            duelCameraDirector.OnPostCameraUpdate(camera);
+        };
+        activeCameraController.PoseOverride = (ref System.Numerics.Vector3 lookAt, ref System.Numerics.Vector3 eye) =>
+        {
+            var duel = duelCameraDirector.OverridePose(ref lookAt, ref eye);
+            var death = deathShotDirector.OverridePose(ref lookAt, ref eye);
+            if (death) duelCameraDirector.NotePoseSuperseded();
+            var cutscene = cutsceneShotDirector.OverridePose(ref lookAt, ref eye);
+            if (cutscene)
+            {
+                deathShotDirector.NotePoseSuperseded();
+                duelCameraDirector.NotePoseSuperseded();
+            }
+            return duel || death || cutscene;
+        };
+        activeCameraController.PoseOverrideActive = () => cutsceneShotDirector.IsPlaying || deathShotDirector.IsRunning || duelCameraDirector.IsRunning;
+        activeCameraController.RiderRagdollActive = PlayerRagdolledAsRider;
+        // The culling-bounds gate encloses the bones as drawn after every bone writer (the ragdoll's write-back).
+        if (activeCameraController.CullingBounds is { } cullingBounds)
+            boneTransformService.OnPosePrepared += cullingBounds.CaptureDrawnPose;
+    }
+
+    /// <summary>The local player is dead in the simulation, their ragdoll is active, and their draw object is attached
+    /// to a mount (<c>Attach.ExecuteType == 3</c>: the skeleton root stays at the saddle while the body lies elsewhere).</summary>
+    private bool PlayerRagdolledAsRider()
+    {
+        if (!ragdollController.IsActive || combatEngine.State.PlayerState.IsAlive) return false;
+        if (Core.Services.ObjectTable.LocalPlayer is not { } player || player.Address == nint.Zero) return false;
+        var draw = ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)player.Address)->DrawObject;
+        if (draw == null || draw->Object.GetObjectType() != FFXIVClientStructs.FFXIV.Client.Graphics.Scene.ObjectType.CharacterBase)
+            return false;
+        return ((FFXIVClientStructs.FFXIV.Client.Graphics.Scene.CharacterBase*)draw)->Attach.ExecuteType == 3;
+    }
+
     /// <summary>The ragdoll of a body: the player's, or an enemy's / ally's death ragdoll.</summary>
     private RagdollController? RagdollFor(nint address)
     {
@@ -108,10 +188,13 @@ internal sealed unsafe class CameraModule
     /// <summary>Put the camera in Directed mode for a battle, when that is asked for.</summary>
     public void SwitchToDirectedCameraForBattle()
     {
-        if (!m.Config.DirectedCameraOnBattle || (m.Config.EnableDynamicCamera && !m.Config.EnableActiveCamera))
+        // (Not out of Duel mode: that is a battle camera the user picked.)
+        if (!m.Config.DirectedCameraOnBattle || m.Config.EnableDuelCamera && !m.Config.EnableActiveCamera ||
+            (m.Config.EnableDynamicCamera && !m.Config.EnableActiveCamera))
             return;
         m.Config.EnableActiveCamera = false;
         m.Config.EnableDynamicCamera = true;
+        m.Config.EnableDuelCamera = false;
         activeCameraController.SetActive(false);
         m.Config.Save();
     }

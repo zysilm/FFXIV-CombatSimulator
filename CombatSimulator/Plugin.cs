@@ -72,6 +72,12 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     partial void TryPrivateCommand(string[] parts, ref bool handled);
 
     private bool hookSafetyScanned;
+    // The read-only scene diagnostic (/combatsim sceneprobe); made on first use.
+    private SceneProbe? sceneProbe;
+    // The read-only mounted-player diagnostic (/combatsim mountprobe); made on first use.
+    private MountProbe? mountProbe;
+    // Stops the cold-zone breath on bodies dead in the simulation; null when the game function was not found.
+    private Effects.ColdBreathSuppressor? coldBreathSuppressor;
     private bool wasLoggedIn;
 
     // ---- The feature modules (docs/PLUGIN_ARCHITECTURE.md §6.1) ----
@@ -124,6 +130,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private ActiveCameraController activeCameraController => cameraModule.Active;
     private DynamicCameraController dynamicCameraController => cameraModule.Dynamic;
     private CutsceneShotDirector cutsceneShots => cameraModule.CutsceneShots;
+    private DuelCameraDirector duelCamera => cameraModule.Duel;
     // Combat
     private CombatEngine combatEngine => combatModule.Engine;
     private CombatSimulator.ActionCombat.ActionComboSink actionComboSink => combatModule.ComboSink;
@@ -168,6 +175,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         ICondition condition,
         IGamepadState gamepadState,
         IKeyState keyState,
+        IGameConfig gameConfig,
         ITargetManager targetManager,
         ISigScanner sigScanner,
         IPluginLog log)
@@ -268,6 +276,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             dynamicCameraController.HandlePlayerDeath(
                 combatEngine.LastPlayerKillerAddress, combatEngine.LastPlayerKillerEntityId);
             devExperimental.BeforePlayerDeath();
+            // Mounted death: the player's own mount ragdolls and the player is visually dismounted, before the
+            // player's death animation and ragdoll (CombatEngine.ExecuteDeathAnimation, right after this event).
+            corpseModule.MountRagdolls.OnBeforePlayerDeath();
         };
         // Cutscene follow shots for death and victory (docs/CUTSCENE_SHOTS.md). After the Directed camera has armed its
         // death framing above: the shot holds that framing while it plays and hands the camera back to it. (These
@@ -277,6 +288,14 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         combatEvents.DamageLanded += cutsceneShots.NoteDamage;
         combatEvents.SimulationStarted += cutsceneShots.OnSimulationStarted;
         combatEvents.SimulationReset += cutsceneShots.OnSimulationReset;
+        // The duel camera (docs/DUEL_CAMERA.md), camera mode "Duel": under the death shot and the cutscene shots in the
+        // pose hand-over. Heavy hits and the finishing blow are its key moments.
+        cameraModule.CreateDuel(targetManager, condition, clientState, gamepadState, gameConfig, () => PrivateDirectorActive);
+        combatEvents.DamageLanded += duelCamera.NoteDamage;
+        // The automatic death shot (Duel mode only): told when the death animation starts (the ragdoll is armed with
+        // it), and ended at once by a reset.
+        combatEvents.BeforePlayerDeath += cameraModule.DeathShots.OnDeathAnimation;
+        combatEvents.SimulationReset += cameraModule.DeathShots.OnSimulationReset;
         actorsModule.WireActorCallbacks(chatGui);
 
         // Re-register alive spawned NPCs on sim start (they're removed from
@@ -318,6 +337,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             armorDetachmentController.Reset();
             npcScaleController.Reset();
             devExperimental.ResetTransientState();
+            corpseModule.MountRagdolls.Clear();
             enemyControlController.Despawn();
             dynamicCameraController.Reset();
 
@@ -375,6 +395,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         combatModule.CreateUseActionHook(gameInterop);
         useActionHook.Enable();
         movementBlockHook.Enable();
+        // The cold-zone breath stops on simulated bodies (the game only stops it for Mode == Dead).
+        coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, companionManager,
+            dismembermentController.IsHelperClone, log);
 
         activeCameraController.SetActive(config.EnableActiveCamera);
 
@@ -440,6 +463,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     public void Dispose()
     {
         DisposePrivateDirectors();
+        sceneProbe?.Dispose();
+        mountProbe?.Dispose();
         Animation.BodyTypeAnimationFallback.Shutdown();
         framework.Update -= OnFrameworkUpdateTimed;
         clientState.TerritoryChanged -= OnTerritoryChanged;
@@ -467,6 +492,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
         // Resource disposal (BEPU sims, hooks, event handlers) — always safe; any game-memory
         // access inside is itself guarded.
+        // The breath hook first: its detour reads the engine, the selector and the allies.
+        coldBreathSuppressor?.Dispose();
         companionManager.Dispose();
         spectatorController.Dispose();
         npcScaleController.Dispose();
@@ -488,6 +515,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         npcCorpseFootIkSolver.Dispose();
         combatEngine.Dispose();
         devExperimental.Dispose();
+        corpseModule.MountRagdolls.Dispose();
         enemyControlController.Dispose();
         armorDetachmentController.Dispose();
         ragdollController.Dispose();
@@ -497,6 +525,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         RagdollRecordingSession.Stop();
         boneTransformService.Dispose();
         cutsceneShots.Dispose();
+        duelCamera.Dispose();
+        cameraModule.DeathShots.Dispose();
         dynamicCameraController.Dispose();
         gameCameraUpdateHook.Dispose();
         cameraModeCoordinator.Reset();
@@ -577,6 +607,40 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                     break;
                 }
 
+            case "sceneprobe":
+                {
+                    // Read-only: what the game's scene looks like now (conditions, player, object table, cameras,
+                    // input, cutscene, this plugin's state), as "SceneProbe:" lines in dalamud.log.
+                    sceneProbe ??= new SceneProbe(pluginInterface, framework, clientState, Services.ObjectTable,
+                        Services.Condition, Services.GameGui, Services.DataManager, log, SceneProbePluginState);
+                    var sceneCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "";
+                    var sceneText = sceneCommand switch
+                    {
+                        "start" => sceneProbe.Start(),
+                        "stop" => sceneProbe.Stop(),
+                        _ => sceneProbe.Snapshot(),
+                    };
+                    chatGui.Print($"[CombatSim] Scene probe: {sceneText}");
+                    break;
+                }
+
+            case "mountprobe":
+                {
+                    // Read-only: the mounted player's visibility gates, attach state and (after a mounted death) the
+                    // rider / mount ragdoll roots, as "MountProbe:" lines in dalamud.log.
+                    mountProbe ??= new MountProbe(framework, Services.Condition, log, boneTransformService,
+                        activeCameraController, () => ragdollController, () => corpseModule.MountRagdolls.Ragdolls.Values, combatEvents);
+                    var mountCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "";
+                    var mountText = mountCommand switch
+                    {
+                        "start" => mountProbe.Start(),
+                        "stop" => mountProbe.Stop(),
+                        _ => mountProbe.Status(),
+                    };
+                    chatGui.Print($"[CombatSim] Mount probe: {mountText}");
+                    break;
+                }
+
             case "geometry":
                 var geometryCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "status";
                 if (geometryCommand == "marker" && clientState.IsLoggedIn && Services.ObjectTable.LocalPlayer is { } geometryPlayer)
@@ -641,6 +705,23 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                 config.Save();
                 break;
         }
+    }
+
+    /// <summary>This plugin's own state for the scene probe's snapshot: one line, read-only.</summary>
+    private string SceneProbePluginState()
+    {
+        var spawned = 0;
+        foreach (var npc in npcSpawner.SpawnedNpcs)
+            if (npc.IsSpawned) spawned++;
+        return $"simulation={(combatEngine.IsActive ? "running" : "stopped")}" +
+               $" enemies={spawned}/{npcSpawner.SpawnedNpcs.Count} (pending {npcSpawner.PendingCount}, spawnMode={npcSpawner.SpawnModeActive})" +
+               $" selected={npcSelector.SelectedNpcs.Count}" +
+               $" allies={companionManager.Companions.Count} (pending {companionManager.PendingCount})" +
+               $" spectators={spectatorController.LiveCount} (pending {spectatorController.PendingCount})" +
+               $" barriers={(safetyBarriers.FirstDown is { } down ? "DOWN: " + down : "all up")}" +
+               $" cameraOwner={cameraModeCoordinator.CurrentOwner}" +
+               $" cutprobe={(cutsceneShots.Probe.Active ? "recording" : "off")}" +
+               $" privateDirector={PrivateDirectorActive}";
     }
 
     private void ExportActionDatabase()
@@ -730,6 +811,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             // then the coordinator resolves priority and writes the camera once, and
             // the orbit hook host reflects whether any mode supplies an orbit center.
             dynamicCameraController.Tick(deltaTime);
+            duelCamera.Tick(deltaTime);
+            cameraModule.DeathShots.Tick(deltaTime);
             TickPrivateDirectors(deltaTime);
             cutsceneShots.Tick(deltaTime);
             gameCameraUpdateHook.Tick();
@@ -774,6 +857,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             // outside a battle too) and enemies (who set theirs after the previous step).
             crowdMover.Update(deltaTime);
 
+            // Riding with Exact character & mount collision on: the mount's surface is captured before any death needs it.
+            corpseModule.MountRagdolls.PrewarmMountCollision(corpseModule.PlayerRagdoll);
+
             if (!combatEngine.IsActive)
                 return;
 
@@ -795,6 +881,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             }
             mapEnemyController.Tick(deltaTime);
             combatEngine.Tick(deltaTime);
+            // Dev-only (hidden unless the dev features are unlocked; never in a public build).
+            if (config.DevHpDrainEnabled && mainWindow.DevExperimentalUnlocked)
+                combatEngine.DrainPlayerHp(config.DevHpDrainPercentPerSecond, deltaTime);
             corpseModule.ProcessPendingNpcRagdolls(deltaTime);
             battleModule.TickWar(deltaTime);
             npcAiController.Tick(deltaTime, npcSelector.SelectedNpcs);
@@ -832,8 +921,11 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         npcScaleController.Reset();
         spectatorController.DespawnAll();
         devExperimental.ResetWorldState();
+        corpseModule.MountRagdolls.Clear();
         enemyControlController.Despawn();
         cutsceneShots.Stop("zone change");
+        duelCamera.Stop("zone change");
+        cameraModule.DeathShots.Stop("zone change");
         dynamicCameraController.Reset();
 
         if (combatEngine.IsActive)
@@ -865,8 +957,11 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             npcScaleController.Reset();
             spectatorController.DespawnAll();
             devExperimental.ResetWorldState();
+            corpseModule.MountRagdolls.Clear();
             enemyControlController.Despawn();
             cutsceneShots.Stop("logged out");
+            duelCamera.Stop("logged out");
+            cameraModule.DeathShots.Stop("logged out");
             dynamicCameraController.Reset();
             npcSpawner.DespawnAll();
             companionManager.DespawnAll();
