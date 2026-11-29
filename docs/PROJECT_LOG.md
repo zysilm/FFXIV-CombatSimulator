@@ -240,6 +240,7 @@
 
 ### 构建 / 配置
 
+- 2026-11-29：`Tests/RagdollReplay` 不编译插件，它引用 `%TEMP%\AdvancedRagdollReplay\plugin` 里已有的 `CombatSimulator.dll` / `AdvancedRagdoll.dll`；那里是旧版时回放的是旧代码，65/65 说明不了新改动（这次第一轮就是这样）。回放前先 `dotnet build CombatSimulator -c Release -p:DefineConstants=PUBLIC_BUILD -o %TEMP%\AdvancedRagdollReplay\plugin`，并核对那里 `AdvancedRagdoll.dll` 的版本。
 - 2026-11-14：游戏的热重载只监视 `CombatSimulator.dll` 的写入；被引用的库若生成引用程序集，只改库里的方法体不会重写插件 DLL，游戏不重载 → 库项目设 `ProduceReferenceAssembly=false`（`fa89b5a`）。（2026-11-14 起插件改引用 NuGet 包，这条只在库还是同仓库项目引用时有意义：包里的 DLL 只在升版本时变，升版本会重新编译插件 DLL，游戏照常重载；库项目里的这个设置留着无害。）
 - 2026-11-14：命令行的 `-p:DefineConstants=…` 会传给被引用的项目并顶掉它自己的编译常量 → `ProjectReference` 上加 `GlobalPropertiesToRemove="DefineConstants"`。（改引用 NuGet 包后不再适用：包是编好的 DLL。）
 - 2026-11-14：用户配置按“类型名, 程序集名”保存（`$type`），写进配置的类型换了程序集，旧配置就读不回来 → 这类类型留在插件程序集里。
