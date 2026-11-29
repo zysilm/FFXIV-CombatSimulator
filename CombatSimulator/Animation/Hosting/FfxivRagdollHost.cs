@@ -22,8 +22,10 @@ namespace CombatSimulator.Animation.Hosting;
 /// <summary>Builds the host of a controller from the plugin's services.</summary>
 internal static class FfxivRagdollHost
 {
+    /// <param name="colliderCandidates">Adds the characters the ragdoll builds per-bone collision for (null: none, and
+    /// the options that need them stay off). The combat simulator passes its combat targets.</param>
     public static RagdollHostServices Create(BoneTransformService boneService, Configuration config, IPluginLog log,
-        Npcs.NpcSelector? npcSelector, Safety.MovementBlockHook? movementBlockHook,
+        Action<List<ColliderCandidate>>? colliderCandidates, Safety.MovementBlockHook? movementBlockHook,
         Func<IReadOnlyList<nint>>? extraCollisionProvider)
     {
         var actors = new FfxivRagdollActor(movementBlockHook);
@@ -35,7 +37,7 @@ internal static class FfxivRagdollHost
             Skeletons = new FfxivSkeletonSource(boneService),
             World = FfxivWorldQuery.Instance,
             Actors = actors,
-            Colliders = new FfxivColliderActors(npcSelector, movementBlockHook, extraCollisionProvider),
+            Colliders = new FfxivColliderActors(colliderCandidates, movementBlockHook, extraCollisionProvider),
             Settings = new ConfigRagdollSettings(config),
             Log = ragdollLog,
             Scheduler = scheduler,
@@ -284,7 +286,18 @@ internal sealed unsafe class FfxivRagdollActor : IHostActors
 
     public FfxivRagdollActor(Safety.MovementBlockHook? movementBlockHook) => this.movementBlockHook = movementBlockHook;
 
-    public bool GameRunning => Core.Services.ObjectTable.LocalPlayer != null;
+    /// <summary>False at logout / game close and during an area change (<see cref="Core.AreaChange"/>): the library
+    /// then skips its writes into the character (animation speed restore, follow position, soft-tissue scales).</summary>
+    public bool GameRunning
+    {
+        get
+        {
+            if (Core.Services.ObjectTable.LocalPlayer == null) return false;
+            if (!Core.AreaChange.InProgress) return true;
+            Core.AreaChange.NoteSkipped("character writes skipped");
+            return false;
+        }
+    }
 
     public nint LocalPlayer => Core.Services.ObjectTable.LocalPlayer?.Address ?? 0;
 
@@ -292,13 +305,30 @@ internal sealed unsafe class FfxivRagdollActor : IHostActors
     /// freed, its memory often still reads back the stale EntityId.</summary>
     public bool IsAlive(nint actor, uint entityId)
     {
-        if (actor == nint.Zero) return false;
-        foreach (var o in Core.Services.ObjectTable)
-        {
-            if (o.Address != actor) continue;
-            return entityId == 0 || o.EntityId == entityId;
-        }
-        return false;
+        var live = LiveObject(actor);
+        return live != null && (entityId == 0 || live->EntityId == entityId);
+    }
+
+    /// <summary>
+    /// The actor when its address is a live object-table entry, else null. The table is the game's own
+    /// (<c>GameObjectManager.Objects.IndexSorted</c>, what Dalamud's object table reads): first the slot the actor's
+    /// own ObjectIndex names (a live object sits at its index: one read, no scan), then the whole table (819
+    /// pointer compares, about a microsecond) only when that slot holds something else — an actor that is gone, or
+    /// one whose index field no longer matches. Reading ObjectIndex of a freed actor is a plain read of the same
+    /// memory EntityId used to be read from; the verdict never rests on it.
+    /// </summary>
+    internal static GameObject* LiveObject(nint actor)
+    {
+        if (actor == nint.Zero) return null;
+        var manager = GameObjectManager.Instance();
+        if (manager == null) return null;
+        var table = manager->Objects.IndexSorted;
+        var index = ((GameObject*)actor)->ObjectIndex;
+        if (index < table.Length && (nint)table[index].Value == actor) return (GameObject*)actor;
+        for (var i = 0; i < table.Length; i++)
+            if ((nint)table[i].Value == actor)
+                return (GameObject*)actor;
+        return null;
     }
 
     public Vector3 GetPosition(nint actor, ActorSite site)
@@ -308,7 +338,14 @@ internal sealed unsafe class FfxivRagdollActor : IHostActors
     }
 
     public float GetFacing(nint actor, ActorSite site) => ((GameObject*)actor)->Rotation;
-    public uint GetEntityId(nint actor) => ((GameObject*)actor)->EntityId;
+    /// <summary>The actor's EntityId, or 0 when the address is not a live object-table entry: the ragdoll's per-step
+    /// guard compares this with the id taken at activation, and a freed actor's memory often still reads back the
+    /// stale id, which let the step go on to write the animation speed into freed memory (RagdollSystem 5c3d9dc).</summary>
+    public uint GetEntityId(nint actor)
+    {
+        var live = LiveObject(actor);
+        return live == null ? 0 : live->EntityId;
+    }
 
     /// <summary>The Dalamud game object id (only asked of the local player, as before).</summary>
     public ulong GetGameObjectId(nint actor)
@@ -361,28 +398,26 @@ internal sealed unsafe class FfxivRagdollActor : IHostActors
 
 internal sealed unsafe class FfxivColliderActors : IHostColliders
 {
-    private readonly Npcs.NpcSelector? npcSelector;
+    private readonly Action<List<ColliderCandidate>>? colliderCandidates;
     private readonly Safety.MovementBlockHook? movementBlockHook;
     private readonly Func<IReadOnlyList<nint>>? extraCollisionProvider;
 
-    public FfxivColliderActors(Npcs.NpcSelector? npcSelector, Safety.MovementBlockHook? movementBlockHook,
+    public FfxivColliderActors(Action<List<ColliderCandidate>>? colliderCandidates, Safety.MovementBlockHook? movementBlockHook,
         Func<IReadOnlyList<nint>>? extraCollisionProvider)
     {
-        this.npcSelector = npcSelector;
+        this.colliderCandidates = colliderCandidates;
         this.movementBlockHook = movementBlockHook;
         this.extraCollisionProvider = extraCollisionProvider;
     }
 
-    public bool HasSelector => npcSelector != null;
+    public bool HasSelector => colliderCandidates != null;
     public bool HasExtraColliders => extraCollisionProvider != null;
     public bool HasMovementBlock => movementBlockHook != null;
 
     public void GetSelectedNpcs(List<ColliderCandidate> destination)
     {
         destination.Clear();
-        if (npcSelector == null) return;
-        foreach (var npc in npcSelector.SelectedNpcs)
-            destination.Add(new ColliderCandidate(npc.Address, npc.BattleChara != null, npc.Name));
+        colliderCandidates?.Invoke(destination);
     }
 
     public IReadOnlyList<nint> GetExtraColliders() => extraCollisionProvider?.Invoke() ?? Array.Empty<nint>();

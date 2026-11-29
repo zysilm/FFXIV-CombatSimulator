@@ -22,12 +22,20 @@ public class WeaponDropController : WeaponDropSimulation
         : base(FfxivWeaponDropHost.Create(boneService, config, log), ragdoll)
     {
         this.boneService = boneService;
-        boneService.OnRenderFrame += OnRenderFrame;
+        boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
+    }
+
+    /// <summary>The render-hook step, paused while the game changes area: it moves the dropped weapons' draw objects,
+    /// which the game may be freeing then (<see cref="Core.AreaChange"/>).</summary>
+    private void OnRenderFrameOutsideAreaChange()
+    {
+        if (Core.AreaChange.InProgress) return;
+        OnRenderFrame();
     }
 
     public override void Dispose()
     {
-        boneService.OnRenderFrame -= OnRenderFrame;
+        boneService.OnRenderFrame -= OnRenderFrameOutsideAreaChange;
         base.Dispose();
     }
 }

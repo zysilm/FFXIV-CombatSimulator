@@ -805,7 +805,10 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
             animationController.Tick(deltaTime);
             victoryCelebration?.Tick(deltaTime);
-            armorDetachmentController.Tick(deltaTime);
+            // Committing a detachment writes the source's equipment and spawns clones; the game frees actors during an
+            // area change while the local player is still there, so it waits (Core.AreaChange).
+            if (!Core.AreaChange.InProgress) armorDetachmentController.Tick(deltaTime);
+            else if (armorDetachmentController.HasWork) Core.AreaChange.NoteSkipped("armour detachment paused");
 
             // Camera controllers run independently of combat. Submitters tick first,
             // then the coordinator resolves priority and writes the camera once, and

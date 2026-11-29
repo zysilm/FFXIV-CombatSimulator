@@ -36,12 +36,14 @@ public unsafe class RagdollController : Ragdoll
 #pragma warning restore CA2255
     internal static void RegisterHumanoidProfile() => UseHumanoidProfile(FfxivHumanoidProfile.Profile);
 
-    public RagdollController(BoneTransformService boneService, Npcs.NpcSelector npcSelector,
+    /// <param name="colliderCandidates">Adds the characters this ragdoll collides with per bone (the combat simulator:
+    /// its combat targets).</param>
+    internal RagdollController(BoneTransformService boneService, Action<List<ColliderCandidate>> colliderCandidates,
         Safety.MovementBlockHook movementBlockHook, Configuration config, IPluginLog log,
         Func<IReadOnlyList<nint>>? extraCollisionProvider = null)
-        : this(FfxivRagdollHost.Create(boneService, config, log, npcSelector, movementBlockHook, extraCollisionProvider), boneService)
+        : this(FfxivRagdollHost.Create(boneService, config, log, colliderCandidates, movementBlockHook, extraCollisionProvider), boneService)
     {
-        boneService.OnRenderFrame += OnRenderFrame;
+        boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
         Core.Services.Framework.Update += ApplyDeferredFollowTransform;
     }
 
@@ -49,7 +51,7 @@ public unsafe class RagdollController : Ragdoll
     public RagdollController(BoneTransformService boneService, Configuration config, IPluginLog log)
         : this(FfxivRagdollHost.Create(boneService, config, log, null, null, null), boneService)
     {
-        boneService.OnRenderFrame += OnRenderFrame;
+        boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
         Core.Services.Framework.Update += ApplyDeferredFollowTransform;
     }
 
@@ -66,12 +68,25 @@ public unsafe class RagdollController : Ragdoll
 
     private void ApplyDeferredFollowTransform(IFramework _) => OnFrameworkTick();
 
+    /// <summary>The render-hook step, paused while the game changes area: it reads the target's skeleton and writes the
+    /// ragdoll pose and the animation speed into it, and the game frees actors and draw objects then while the local
+    /// player is still there (<see cref="Core.AreaChange"/>). The step clock does not catch up afterwards.</summary>
+    private void OnRenderFrameOutsideAreaChange()
+    {
+        if (Core.AreaChange.InProgress)
+        {
+            if (IsActive) Core.AreaChange.NoteSkipped("ragdoll steps paused");
+            return;
+        }
+        OnRenderFrame();
+    }
+
     public override void Dispose()
     {
         base.Dispose();
         if (boneService != null)
         {
-            boneService.OnRenderFrame -= OnRenderFrame;
+            boneService.OnRenderFrame -= OnRenderFrameOutsideAreaChange;
             Core.Services.Framework.Update -= ApplyDeferredFollowTransform;
         }
     }
