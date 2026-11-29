@@ -3,7 +3,7 @@
     "Name": "Ragdoll System",
     "Author": "zysilm",
     "Punchline": "Ragdoll physics on character death.",
-    "Description": "Applies ragdoll physics to characters when they die in-game. Features per-bone physics configuration, hair physics simulation, terrain collision, and optional NPC death ragdoll support. Non-humanoid NPCs are handled gracefully with automatic bone-set detection.",
+    "Description": "Applies ragdoll physics to your character, and optionally to nearby enemies, when they die in-game. Choose when physics takes over and what the body does, with ground, water and nearby-character collision, dropped weapons, hair and soft-tissue physics, and optional armor detachment. Powered by the AdvancedRagdoll library, the same ragdoll as Combat Simulator.",
     "RepoUrl": "https://github.com/zysilm/RagdollSystem",
     "Tags": [
       "ragdoll",
@@ -14,11 +14,11 @@
       "other"
     ],
     "LoadPriority": 0,
-    "AssemblyVersion": "2.8.0.3",
+    "AssemblyVersion": "3.0.1.0",
     "InternalName": "RagdollSystem",
-    "DownloadLinkInstall": "https://github.com/zysilm/RagdollSystem/releases/download/v2.8.0.3/RagdollSystem.zip",
-    "DownloadLinkUpdate": "https://github.com/zysilm/RagdollSystem/releases/download/v2.8.0.3/RagdollSystem.zip",
-    "DownloadLinkTesting": "https://github.com/zysilm/RagdollSystem/releases/download/v2.8.0.3/RagdollSystem.zip",
+    "DownloadLinkInstall": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
+    "DownloadLinkUpdate": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
+    "DownloadLinkTesting": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
     "DalamudApiLevel": 15
   },
   {
