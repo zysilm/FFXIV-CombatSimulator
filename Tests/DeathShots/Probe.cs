@@ -7,16 +7,16 @@ namespace DeathShots;
 /// <summary>One run, printed twice a second: for looking into what a shot did on one recording.</summary>
 internal static class Probe
 {
-    public static void Run(List<Trajectory> all, string name, string profileName, int azimuth)
+    public static void Run(List<Trajectory> all, string name, string profileName, int azimuth, FallFraming? fall = null)
     {
         var t = all.FirstOrDefault(x => x.Name.Contains(name, StringComparison.OrdinalIgnoreCase));
         if (t == null || !Enum.TryParse<DeathShotProfile>(profileName, true, out var profile))
         {
-            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFace|LowFullBody> [start azimuth 0..7]");
+            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFace|LowFullBody> [start azimuth 0..7] [Focused|FocusedSelf]");
             return;
         }
         var world = new RecordedWorld(t);
-        var cams = Runners.New(t, world, StartCamera.For(t, azimuth), profile, out var scale);
+        var cams = Runners.New(t, world, StartCamera.For(t, azimuth), profile, out var scale, frameFall: fall);
         Console.WriteLine($"{t.Name}: {t.Frames.Length} frames, {t.Seconds:F1} s, body scale {scale:F2}, exact ground triangles {t.Triangles.Length / 3}");
         var next = 0f;
         for (var i = 0; i < cams.Length; i++)

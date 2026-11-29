@@ -101,6 +101,40 @@
 - 日志：`DeathShot: start — … (remembered angle +N° from the facing F°; easing +M° to azimuth A°)`；结束时 `DeathShot: remembered +N° from the facing at death (<原因>; was …)`，或 `no angle remembered (<原因>) — the camera was not turned during the shot`。
 - 离线：“Close recall” 列（记住的角度 = 朝向 + 140°）：568 次死亡结束时方位与目标相差 ≤ 0.00003°，转角 0–180°（中位 90°），1.22–1.89 s 转完，最快 150°/s，硬切 0；转的那段视线最快 163°/s（这是程序自己的转动，不受 60°/s 限制，只报告）；主体在画面内 98.2%（转的过程中相机还在 5 m 外）；760 次里有 2 帧眼位在地形内被放到表面。门槛“没有输入就没有方位变化”改为“……除非正在转向记住的角度”。单元检查 6 项：转到目标（140°，1.42 s，峰值 150°/s，起步 3.5°/s）；跨 ±180° 走短弧（20° 而不是 340°），179° 用更长时间；转的过程中拖动 → 停在当时（140° 里的 43°），之后逐帧只跟手；手动不到 1° 不取消；没有记住的 → 逐位相同；同一相对角度在朝向不同的身体上给出同样的画面。没有记住的角度时全部 2280 次运行与 `b2f76d7` 逐位相同（`hash --against`）。
 
+### 5.2 死亡过渡（Death transition，2026-11-29，用户要求）
+
+用户：很多死亡动作很快，镜头追上时已经错过了倒下的过程；希望能选“倒下时也把全身框住”，或者“等死亡姿势定住了再转过去”。Duel Camera 折叠栏新增下拉 **Death transition**（设置 `DuelDeathShotTransition`，默认 Default），每次死亡开始时读一次。下拉顺序 Default / Focused / Focused (self) / Delayed；存的数字 Default 0、Focused 1、Delayed 2、Focused (self) 3（后加的排在后面，已存的值含义不变）。
+
+- **代码**：`DeathShots/DeathShotTransition.cs`（`DeathShotTransition`、`IDeathShotTransition`、`DeathShotTransitions.Create`、`DeathRestGate`）、`DeathShots/FallEnvelope.cs`（`FallFraming`：两种 Focused 的全部参数，`FallFraming.Whole` / `FallFraming.Self`；`FallEnvelope`）、求解器的 `DeathShotInput.FrameFall`（`FallFraming?`，null = 不框倒下）。导演里只有一个接入点 `DeathShotDirector.TransitionLetsBegin`（每帧问“现在能开始吗”）和一个输入（`FrameFall = transition.FramesFall`）；决斗镜头只读 `DeathShotDirector.HoldsOffForTheDeathPose`。两种 Focused 的差别全在 `FallFraming` 这一个记录里，代码里没有按选项分支的 if。
+- **Default**：与以前逐位相同（`hash --against`，6840 次运行全部相同；不读任何东西、不多打日志）。
+- **Focused**：死亡那一刻照常接手，但直到身体第一次静止（与 §5 的“静止”同一个检测；等布娃娃期间不算）之前，主体换成“倒下要占的空间”（`ShotSubject.FallEnvelope`），静止后用正常的档案变换缓到下拉里的档案（只变主体、距离和镜头，方位不变，`Reason = "settled"`）。被抓起也结束它。
+  - 空间（`FallEnvelope`）= 第一帧就预测好的部分 + 看到的部分，**只增不减**：预测 = 站立的柱子（第一帧头顶 → 髋下的地面）+ 地面上髋前、髋后各 0.75 × 站立身高的两点（向前 / 向后倒能到的地方；离线比较了 0 / 0.5 / 0.75 / 1.0，0.75 在录像上所有档案都不差于 Default，身体在画面里比 1.0 大）；看到的 = 此后每帧 22 根骨骼 + 头顶，按 ±x / ±y / ±z 各保留最远的一个点。拟合 = 现在的身体 + 这些点，按 Low full body 的方式贴合（安全框 0.85，1.2–9 m），拟合距离只增不减。
+  - 仰角是档案自己的；镜头不窄于死亡时相机的镜头（最大 1 rad；镜头变窄比距离拉远快，先切掉身体的就是它）；眼位不进地下（无论 Allow below ground）；进入不用慢弹簧（§5 第 7 条的前 2.5 s 慢弹簧在 Focused 期间关掉，否则朝相机倒的身体会先出画）。速度上限照旧。
+- **Focused (self)**（2026-11-29，用户要求：Focused 好，但画面是“全景”、把敌人也框了进来；要一个只框自己身体、身体占满画面的版本）。
+  - **为什么 Focused 的画面里有敌人**（查过代码）：求解器根本不知道对手——`DeathShotSolver` 的输入里没有对手，拟合点只有身体和 `FallEnvelope.Points`（`Solve` 的 `ShotSubject.FallEnvelope` 分支），决斗镜头在致命一击那一帧就停手（DUEL_CAMERA §7.1），之后不再混入。敌人进画面是三件事叠在一起：① **方位**：死亡镜头保留倒下那一刻决斗镜头的方位（§5 第 4 条，用户裁决），而决斗镜头的眼位在“从对手看过去的玩家背后再偏 36°”（DUEL_CAMERA §2），所以对手就站在身体后面的视线上；② **距离**：Focused 的空间只增不减，站立的柱子 + 髋前后各 0.75 × 身高的地面点从第一帧一直留到身体静止（录像里中位 6.5 s，大半时间身体早已躺下），眼位平均 3.9–4.5 m，身体只占画面宽 / 高的约 0.3（倒下 3 s 以后 0.23–0.26），身后 2–3 m 的对手整个人都在画面里；③ **镜头**：不窄于决斗镜头的镜头（0.72–1.0 rad）。“只框自己”因此不能靠“去掉对手”实现（本来就没有），只能让身体占满画面：身体大了，身后的对手就被挤出画面 / 被身体挡住。
+  - **做法**（`FallFraming.Self`）：预测与 Focused 相同（柱子 + 0.75 × 身高），但**空间会忘**：`FallEnvelope` 按 0.1 s 一片记下每片的 ±x / ±y / ±z 极值，超过 1.0 s 的片（预测在第一片里）丢掉，拟合距离也不再只增不减（`FallFraming.Forgets`）——身体倒下后画面收到身体本身，再被抛 / 拖动时又放出去，都经过正常的阻尼（距离弹簧 0.6 s、≤ 2 m/s）；安全框 0.92（Focused 0.85）；镜头用档案自己的（0.62），不保留决斗镜头更宽的镜头；最小距离 1.2 m（同 Focused）。其余（仰角、眼位不进地下、关掉进入慢弹簧、静止 / 被抓时缓到档案）与 Focused 相同。
+  - **常数怎么定的**（`transition --scan`，见下面离线）：记忆 ∞ / 1.5 / 1.0 / 0.8 / 0.5 s × 安全框 0.85 / 0.92 / 0.95 × 镜头（死亡时的 / 档案的）。只增不减时怎么收紧都没用（安全框 0.92、预测 0.25：身体 0.34，整个对手仍 99.8% 在画面里）。记忆越短身体越大、对手越少，但整个身体在画面里的比例和“又放出去”的次数在 0.8 s 以下开始变差；1.0 s + 0.92 + 档案镜头在全身在画面里上与 Focused 持平（Low close 96.2% vs 95.8%），身体大 1.6–1.8 倍。档案镜头比死亡时的宽镜头对手更少（66% vs 79%，Low close）：宽镜头离得近、身体四周留的空间多，对手的脚和头更容易都在画面里。
+- **Delayed**：死亡那一刻**不**接手。决斗镜头继续拍（倒下的玩家按倒下的对手那样读：布娃娃时头和髋用刚体），直到 `DeathRestGate` 放行，下一帧决斗镜头放手、死亡镜头照 Default 的方式从它留下的画面接手（与 Default 是同一个交接）。
+  - 放行 = 死亡动画已开始后，身体静止（7 个点 < 5 cm/s 持续 0.8 s）：没有布娃娃时就是死亡动画进了循环（定住的姿势），布娃娃预期会来时只算刚体静止（动画先停下不算）。最多等 12 s（一直被拖动 / 抽动的身体）。等的时候若过场镜头或游戏接管相机，立即放行（死亡镜头照旧在它们下面等）。
+  - 决斗镜头当时没在运行（没对手、在等待）时不会因此开始，画面就是游戏相机。
+- **日志**（都以 `DuelCam: transition=` 开头）：Delayed：`transition=Delayed — the player is down; the fight camera keeps the picture until the death pose holds …`，放行时 `transition=Delayed waited N s (ragdoll at rest | death pose holds (loop) | waited the most (12 s) | <Owner> has the camera) — the death shot takes over on the next frame …`。Focused：开始 `transition=Focused — framing the fall from T s: envelope top=Y bottom=Y (span m …)`，期间每秒 `transition=Focused T s — envelope top=… bottom=… (span …); frame: eye … m from the look-at, lens …°, body reach R (all of it in the picture | PART OF IT OUT); in the picture on N of M frames so far`，结束 `transition=Focused ends at T s (the body rests | the body is grabbed | …) — the whole body was in the picture on N of M frames (P%), farthest reach R; easing to <档案>`。Focused (self)：同一组三行，前缀 `transition=FocusedSelf`；开始那行里预测之后写 `what the body has left is let go after 1.0 s`（Focused 写 `it only ever grows`），并以 `The player's own body alone, tight (inside 0.92 of the frame, the shot's lens 35.5°): the opponent is ignored.` 结尾。
+- **离线**（`Tests/DeathShots`：`dotnet run -c Release -- transition`，单元检查也在 `unit` / 默认运行里）：
+  - 录像（95 条 × 8 个起始方位；“倒下” = 从死亡到 Default 第一次静止，两边同一段帧；“在画面里” = 22 根骨骼 + 头顶全部在画面内）：整个身体在画面里的帧 Default → Focused：Low close 44.4% → 95.8%，Low on the face 27.1% → 96.0%，Low full body 96.4% → 96.5%，Mid close 43.6% → 99.0%，High close 39.6% → 99.7%，Ground line close 30.5% → 96.1%；头顶和双脚都在画面里 48.5% → 97.2%（Low close）。代价：倒下期间眼位到注视点平均 3.9–4.5 m（Default 2.0–2.8 m），身体只占画面宽 / 高的 0.27–0.31（“size”：身体投影的宽、高各占画面宽、高的比例取大者；倒下 3 s 以后 0.23–0.26）。（旧版这里写的“0.6–0.7”是 reach——身体离画面中心最远的点到边缘的比例——身体偏在一边时它大而身体其实很小，不能当大小用。）Focused 仍出画的帧几乎全在 3 s 以后（布娃娃被抛 / 滑出去时追不上，Default 也一样）。硬切 0（眼位在地形内的除外），视线 ≤ 60°/s。静止后落到与 Default 相同的镜头：440 次可比的运行里 437 次在录像结束时与 Default 相差 < 5 cm；3 次（同一条录像，High close）倒下期间眼位远到 5–7 m、被放到录到的地形上面，之后留在那里下不来（§12）。
+  - Focused (self) 对 Focused（同一组录像、同一段帧；`dotnet run -c Release -- transition`，`--scan` 另列候选；对手 = 决斗时站在身体后面 2.5 m、偏视线 36° 的人，“整个对手” = 头和低点都在画面里，“部分” = 任何一点在画面里）：
+
+    | 档案 | 全身在画面里 D / F / S | 身体大小 F → S（3 s 后） | 眼位 m F → S | 整个对手在画面里 D / F / S | 部分 F → S | 又放出去 > 0.5 m（760 次里）F / S |
+    |---|---|---|---|---|---|---|
+    | Low close | 44.4 / 95.8 / 96.2% | 0.31 → 0.51（0.26 → 0.55） | 3.9 → 3.0 | 44.8 / 99.9 / 66.4% | 100 → 97.6% | 41 / 47 |
+    | Low on the face | 27.1 / 96.0 / 95.9% | 0.31 → 0.52（0.26 → 0.56） | 3.9 → 3.1 | 31.1 / 99.9 / 64.8% | 100 → 97.3% | 40 / 48 |
+    | Low full body | 96.4 / 96.5 / 95.9% | 0.30 → 0.51（0.25 → 0.55） | 3.9 → 3.0 | 54.7 / 99.9 / 66.6% | 100 → 97.5% | 40 / 51 |
+    | Mid close | 43.6 / 99.0 / 95.6% | 0.27 → 0.48（0.23 → 0.52） | 4.5 → 3.3 | 29.5 / 99.1 / 46.4% | 100 → 97.2% | 97 / 56 |
+    | High close | 39.6 / 99.7 / 96.2% | 0.28 → 0.48（0.25 → 0.54） | 4.5 → 3.4 | 21.9 / 95.9 / 30.1% | 100 → 80.3% | 114 / 77 |
+    | Ground line close | 30.5 / 96.1 / 95.9% | 0.31 → 0.51（0.26 → 0.55） | 3.9 → 3.0 | 84.8 / 99.9 / 66.6% | 100 → 97.5% | 40 / 48 |
+
+    对手“部分在画面里”在所有方案里都接近 100%（Default Low close 也有 92.6%）：对手就在身体后面的视线上，只要方位不变，身体后面总露出一点。Focused (self) 能做到的是不再把**整个**对手拍进来。硬切 0（眼位在地形内的除外），视线 ≤ 60°/s；静止后落到与 Default 相同的镜头：每个档案 440 次可比的运行里 0 次差 > 5 cm，High close 4 次（Focused 3 次，同一类：倒下时眼位被放到录到的地形上）。代价：Mid close / High close 全身在画面里比 Focused 低 3.4–3.5 个点（Focused 退到 4.5 m 什么都拍得到），仍 ≥ 95.6%；出画的帧多在 1–3 s（推测是身体先跪 / 坐住超过 1 s、空间已忘掉后又倒下去；没有逐条核对）：所有档案合计 Focused 209 / 361 / 36387 帧（< 1 s / 1–3 s / 以后），Focused (self) 349 / 6892 / 45617。
+  - 合成：0.5 s 内僵直向前 / 向后倒、0.8 s 先跪再扑倒，4 个档案 × 8 个方位：先跪再扑倒 100% 在画面里（Default 37–100%）；僵直倒 96.5–98.1%（Default 62.8–97.0%），出画的几帧都在正对相机倒下的两个方位、死后 0.4–0.6 s（眼位 3 m/s 的上限追不上）；8 s 后与 Default 的镜头相同（0.0 cm）。Focused (self)：先跪再扑倒 100%，僵直倒 93.2–97.8%（门槛 90%，High close 最低），8 s 后与 Default 相同（0.0 cm），硬切 0；合成的倒下 1.3–1.6 s 就静止，空间还来不及忘，身体大小与 Focused 几乎一样（0.38 vs 0.35–0.37）——差别在录像里那种躺几秒才静止的死亡上。
+  - Delayed（录像，死亡动画从第一帧开始、预期布娃娃）：59 条在刚体静止时放行（等了中位 6.5 s、p90 11.1 s；物理开始中位 4.2 s），8 条到 12 s 上限；放行后 1 s 内身体移动中位 0.5 cm、p95 18.5 cm；没有一次在布娃娃到来之前因动画停下而放行。单元检查：死亡动画开始前不放行、没有布娃娃时死亡姿势定住 0.8 s 后放行、布娃娃时只算刚体静止、一直动 / 读不到身体时 12 s 放行。
+
 ## 6. 布娃娃
 
 - 动画期间注视点跟着主体走（镜头跟着倒下），方位不变。
@@ -135,7 +169,8 @@ dotnet run -c Release                    单元检查 + 指标对照 + 门槛（
 dotnet run -c Release -- stats           轨迹里有什么
 dotnet run -c Release -- where           各档案的距离 / 仰角 / 离地（§4 的表）
 dotnet run -c Release -- sheets 6        接触表 PNG → %TEMP%\DeathShots\sheets（附 legend.txt）
-dotnet run -c Release -- probe <录像名的一部分> <LowClose|LowFace|LowFullBody> [0..7]   一次运行，每 0.5 s 一行
+dotnet run -c Release -- probe <录像名的一部分> <LowClose|LowFace|LowFullBody> [0..7] [Focused|FocusedSelf]   一次运行，每 0.5 s 一行（第 5 个参数：用这个死亡过渡框倒下）
+dotnet run -c Release -- transition [--scan]   死亡过渡（§5.2）：单元检查 + 录像对照；--scan 另列 Focused (self) 的候选参数
 dotnet run -c Release -- hash [--save <文件> | --against <文件>]   每次运行一个哈希；以后改动要求“不动镜头”时用它证明逐位相同
 ```
 
@@ -260,12 +295,13 @@ dotnet run -c Release -- hash [--save <文件> | --against <文件>]   每次运
 | `… s — <档案> [<姿态>] …` | 每 5 s | 状态、位置源、相机相对身体正面的角度、眼位离地、视角、**`player's orbit +N° since the start (M° turned in the last 5 s), azimuth A°`**、size、眼位和视线最大速度（含玩家自己转的）、每帧射线数、是否被抓 / 被挡 |
 | `end after … s (<原因>) —` | 结束 | 换档案次数、玩家一共转了多少度 |
 
-没有 `side at …`、`fallback`、`preference` 行了。
+没有 `side at …`、`fallback`、`preference` 行了。死亡过渡（Focused / Focused (self) / Delayed）的行以 `DuelCam: transition=` 开头，见 §5.2。
 
 ### 9.4 界面与设置
 
 - Camera 页签 → **Camera mode** = **Duel** → 折叠栏 **Duel Camera**：
   - **Duel death shot**：Low close、Low on the face、Low full body（默认 Low close；死亡中改了相机缓到新档案）。设置 `DuelDeathShot`。
+  - **Death transition**：Default / Focused / Focused (self) / Delayed（默认 Default；每次死亡开始时读一次，§5.2）。设置 `DuelDeathShotTransition`（存的数字 0 / 1 / 3 / 2）。
   - **When grabbed**：Level / Slightly above（默认 Level）。设置 `DuelDeathShotGrabbed`。
   - **Allow below ground**（默认关）。设置 `DuelDeathShotBelowGround`。
   - **Forget angle** 按钮（只在有记住的角度时出现，§5.1）。设置 `DuelDeathShotAngle`。
@@ -302,6 +338,7 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 7. Allow below ground：勾上后躺地的三个档案到地面以下仰拍（5 s 汇总里 `eye … m BELOW ground`）。
 8. `camera check over 60 frames`：眼位 / 注视点差毫米级，镜头差 < 1°。布娃娃开始那一帧画面不跳；过场死亡镜头结束后 `DeathShot: resumes`；复活 0.3 s 回到决斗镜头。
 9. **Directed 模式**：死亡时是原来的构图，日志里没有 `DeathShot:` 行。
+10. **Death transition**（§5.2）：Focused——倒下的过程中整个身体（头顶到脚）一直在画面里，镜头比 Default 远，身体静止后缓到下拉里的档案（日志 `DuelCam: transition=Focused …`，结束行里有全身在画面里的比例）；Focused (self)——同样全身在画面里，但身体躺下后画面在约 1 s 内收到身体本身，身体比 Focused 大、身后的对手不再整个在画面里（日志 `DuelCam: transition=FocusedSelf …`，开始行以 `the opponent is ignored.` 结尾）；Delayed——倒下时还是决斗镜头的画面，死亡动画定住 / 布娃娃静止后（最多 12 s）死亡镜头才接手，接手与 Default 一样平滑（日志 `DuelCam: transition=Delayed waited N s (…)`）；Default 与以前相同。
 
 ## 12. 已知的不足
 
@@ -315,3 +352,6 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 - 被抓时相机比身体稳，摆幅大时画面下沿会在大腿中部上下浮动。
 - 被抓信号只有 Enemy Control 的抓取；私有模块自己的抓取不算。
 - 凶手双人构图在 Duel 的自动死亡镜头里没有（Directed 的死亡构图里有）。
+- Focused：倒下要占的空间包含被布娃娃抛出 / 拖出去的整段路程，身体被抛远时镜头会退得很远（上限 9 m × 体型），身体在画面里很小；离线有一条录像（High close）眼位这样退到 5–7 m 后被放到录到的地形上面，静止后下不来，与 Default 的镜头差 3.8–4.7 m。不是按死亡动画的骨骼预先采样（没有读动画数据），而是按站立身高 + 预计倒下的范围 + 看到的骨骼。
+- Focused (self)：不改方位，所以对手（在身体后面的视线上）总会露出一部分；它只是不再把整个对手拍进来。空间会忘：倒下 1–3 s 的出画比 Focused 多（推测是身体先跪 / 坐住超过 1 s、画面已经收近后再倒下去）（倒下 1–3 s 的出画帧 6892 vs 361，§5.2）；身体被抛 / 拖动时画面跟着放出去再收回（“又放出去 > 0.5 m”与 Focused 次数相当）。Mid close / High close 全身在画面里比 Focused 低约 3.5 个点。
+- Delayed：等的时候画面是决斗镜头；决斗镜头没在运行时就是游戏相机。死亡动画的“循环”是按骨骼静止判断的，不读时间线；一个在循环里动得较多的死亡动画（模组）要等到 12 s 上限。

@@ -181,20 +181,6 @@ internal sealed class ReplayMeshSource : IMeshSource
         return fits;
     }
 
-    public bool TryCollectActorTriangles(nint actor, IHostSkeleton skeleton, string label, bool verboseLog,
-        List<Triangle> triangles, out int loadedModels, out int processedMeshes)
-    {
-        loadedModels = processedMeshes = 0;
-        if (!products) { source.Diverged($"mesh collider of 0x{actor:X} asked (not in a version 2 recording)"); return false; }
-        var r = Take(MeshProductKind.ActorTriangles, x => (nint)x[1].AsULong == actor, $"triangles of 0x{actor:X}");
-        if (r == null) return false;
-        loadedModels = r[4].AsInt;
-        processedMeshes = r[5].AsInt;
-        var corners = Rec.Vectors(r[6]);
-        for (var i = 0; i + 2 < corners.Length; i += 3) triangles.Add(new Triangle(corners[i], corners[i + 1], corners[i + 2]));
-        return r[3].AsBool;
-    }
-
     // The hair model is followed on the framework tick, which a replay does not run: the samples come from the
     // HairMesh record of the rig build that used them (in the frame being replayed: a build the game did not make
     // must not take the record of a later one), and the rebuild flag from its MeshProduct record.

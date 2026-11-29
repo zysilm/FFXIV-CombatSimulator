@@ -195,14 +195,6 @@ internal sealed class ReplaySkeletons : IHostSkeletonSource
 
     public IHostSkeleton? TryGetSkeleton(nint actor, PosePurpose site = PosePurpose.Other)
     {
-        if (site == PosePurpose.ColliderMeshRoot)
-        {
-            // Only the root is used, recorded as the collider's transform. When the game had no skeleton the
-            // controller read the position instead and turned it by nothing: the record holds exactly that.
-            var t = source.Take(RecordType.ActorTransform, x => x[0].AsInt == (int)ActorSite.ColliderMesh && (nint)x[1].AsULong == actor);
-            if (t == null) { source.Diverged($"mesh collider root of 0x{actor:X} read, none recorded"); return null; }
-            return new ReplaySkeleton(actor, source) { Available = true, RootValue = new RootTransform(t[2].AsVector3, t[3].AsQuaternion, Vector3.One) };
-        }
         if (site != PosePurpose.Other)
         {
             var (record, index) = source.Peek(RecordType.SkeletonPose,
@@ -339,7 +331,7 @@ internal sealed class ReplayActors : IHostActors
                 return source.Activate[4].AsVector3;
             case ActorSite.Identity:
                 return identity?[6].AsVector3 ?? default;
-            case ActorSite.ColliderMesh or ActorSite.ColliderFallback or ActorSite.ColliderFallbackBuild:
+            case ActorSite.ColliderFallback or ActorSite.ColliderFallbackBuild:
             {
                 var r = source.Take(RecordType.ActorTransform, x => x[0].AsInt == (int)site && (nint)x[1].AsULong == actor);
                 if (r == null) { source.Diverged($"{site} transform of 0x{actor:X} read, none recorded"); return default; }
@@ -558,12 +550,40 @@ internal sealed class ReplayLog : IRagdollLog
     public readonly List<string> Problems = new();
     /// <summary>The death-guidance line of the run, if the controller wrote one.</summary>
     public string? Guidance;
+    /// <summary>The run's Exact character &amp; mount collision lines ("MeshColliders: ...").</summary>
+    public readonly List<string> MeshColliders = new();
     public void Info(string message)
     {
         if (message.StartsWith("Ragdoll: guidance", StringComparison.Ordinal)) Guidance = message;
+        if (message.StartsWith("MeshColliders:", StringComparison.Ordinal)) MeshColliders.Add(message);
     }
     public void Warning(string message) => Problems.Add("warning: " + message);
     public void Warning(Exception exception, string message) => Problems.Add($"warning: {message} ({exception.GetType().Name}: {exception.Message})\n{exception.StackTrace}");
     public void Error(string message) => Problems.Add("error: " + message);
     public void Error(Exception exception, string message) => Problems.Add($"error: {message} ({exception.GetType().Name}: {exception.Message})\n{exception.StackTrace}");
+}
+
+/// <summary>
+/// The host's pose board as the recording says it answered (PoseBoardRead records, read for mesh collider pieces,
+/// docs/MESH_COLLIDERS.md): each read takes the record its own call produced. Nothing a replay publishes is kept: the
+/// other ragdolls that published in the game are not running here.
+/// </summary>
+internal sealed class ReplayPoseBoard : IHostPoseBoard
+{
+    private readonly ReplaySource source;
+    public ReplayPoseBoard(ReplaySource source) => this.source = source;
+
+    public void Publish(nint actor, RootTransform root, ReadOnlySpan<BoneQs> pose) { }
+    public void Withdraw(nint actor) { }
+
+    public bool TryRead(nint actor, out BoardPose pose)
+    {
+        pose = null!;
+        var r = source.Take(RecordType.PoseBoardRead, x => (nint)x[0].AsULong == actor);
+        if (r == null) { source.Diverged($"pose board read for 0x{actor:X}, none recorded"); return false; }
+        if (!r[1].AsBool) return false;
+        var bones = System.Runtime.InteropServices.MemoryMarshal.Cast<byte, BoneQs>(r[5].Data).ToArray();
+        pose = new BoardPose { Root = new RootTransform(r[2].AsVector3, r[3].AsQuaternion, r[4].AsVector3), Pose = bones, Count = bones.Length };
+        return true;
+    }
 }

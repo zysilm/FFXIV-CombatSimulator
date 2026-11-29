@@ -99,6 +99,9 @@ public enum ShotSubject
     HeldBody,
     /// <summary>Every body point given, head top to feet.</summary>
     WholeBody,
+    /// <summary>The whole body as it is now, plus the space it has taken up and is expected to take up over its fall
+    /// (<see cref="DeathShots.FallEnvelope"/>): the Focused transition's framing until the body rests.</summary>
+    FallEnvelope,
 }
 
 /// <summary>What the frame's vertical placement is solved from (the distance and the orbit are the subject's either way).</summary>
@@ -224,6 +227,21 @@ public sealed record ShotRecipe(
         DeathShotProfile.GrabbedLevel => GrabbedLevel,
         DeathShotProfile.GrabbedAbove => GrabbedAbove,
         _ => LowClose,
+    };
+
+    /// <summary>
+    /// A Focused transition's framing of a falling body for a shot (<see cref="ShotSubject.FallEnvelope"/>): the
+    /// shot's elevation, fitted (as far as it takes to keep the envelope inside the framing's safe frame, from its
+    /// least distance to 9 m on the reference body), centred, the eye above the ground whatever "Allow below ground"
+    /// says; the lens the shot's, or — when the framing keeps the start lens — <paramref name="atLeastFov"/> where
+    /// that is wider (the camera's at the death, up to 1 rad). Taking up the shot itself once the body rests then
+    /// changes the subject, the distance and the lens, not the angle.
+    /// </summary>
+    public static ShotRecipe FallOf(ShotRecipe shot, float atLeastFov, FallFraming framing) => shot with
+    {
+        Subject = ShotSubject.FallEnvelope, FrameHeight = 0f, SafeFrame = framing.SafeFrame, MinDistance = framing.MinDistance, MaxDistance = 9f,
+        Fov = framing.KeepsStartLens && float.IsFinite(atLeastFov) ? Math.Clamp(atLeastFov, shot.Fov, MathF.Max(shot.Fov, 1f)) : shot.Fov,
+        Low = false, Anchor = ShotAnchor.Centre, AnchorAt = 0.5f, AnchorSpan = 0f,
     };
 
     public static ShotRecipe Of(DeathShotGrabbedFraming framing) =>

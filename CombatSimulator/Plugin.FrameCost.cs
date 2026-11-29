@@ -49,7 +49,8 @@ public sealed partial class CombatSimulatorPlugin
                 $"{npcRagdolls.Count} corpses, {npcSelector.SelectedNpcs.Count} enemies, {companionManager.Companions.Count} allies, " +
                 $"NPC collision {(config.NpcCollisionActive ? "on" : "off")} | per game frame: " +
                 $"ragdolls {ragdoll.TotalMs / frames:F2} ms (tracking characters {ragdoll.CollidersMs / frames:F2}, " +
-                $"physics {ragdoll.PhysicsMs / frames:F2}), feet on corpses {feetMs / frames:F2} ms, " +
+                $"physics {ragdoll.PhysicsMs / frames:F2}, of it mesh pieces {ragdoll.MeshPiecesMs / frames:F2} for " +
+                $"{(double)ragdoll.MeshPieceSteps / frames:F0} piece steps), feet on corpses {feetMs / frames:F2} ms, " +
                 $"{(double)ragdoll.SteppedFrames / frames:F1} ragdolls stepping, " +
                 $"{(double)ragdoll.TrackedColliders / frames:F0} character collision sets tracked | costliest per frame (ms): " +
                 Core.FrameCostMeter.TakeTop(8, frames));

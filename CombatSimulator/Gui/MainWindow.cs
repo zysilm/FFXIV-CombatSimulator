@@ -31,7 +31,6 @@ public partial class MainWindow : IDisposable
     /// <summary>Takes the battle result banner off the screen (its switch was turned off).</summary>
     public Action? HideResultBanner { get; set; }
 
-    private static readonly string[] NpcCollisionModeLabels = { "Fast", "Accurate" };
 
     private readonly Configuration config;
     private readonly NpcSelector npcSelector;
@@ -2331,7 +2330,7 @@ public partial class MainWindow : IDisposable
                 config.EnemyMonsterDismembermentBonePercent = defaults.EnemyMonsterDismembermentBonePercent;
                 config.Save();
             }
-            HelpMarker("Restore enemy settings to defaults: enabled, human limb count 0, monster bone percent 100%.");
+            HelpMarker("Restore enemy settings to defaults: off, human limb count 0, monster bone percent 100%.");
 
             var enemyDismember = config.EnableEnemyDismemberment;
             if (ImGui.Checkbox("Enable for enemies##enemy_dismemberment_enable", ref enemyDismember))
@@ -3156,7 +3155,7 @@ public partial class MainWindow : IDisposable
                 HelpMarker("Off: the ground is a grid of heights sampled every metre, which smooths over steps, edges and props.\n" +
                            "On: the ground under your own body is the game's own collision mesh, triangle for triangle.\n" +
                            "Enemies and companions keep the sampled grid, so many of them dying at once costs nothing extra.\n" +
-                           "Takes effect at the next ragdoll. Not used together with Rendered Mesh Body Collision. Default on.");
+                           "Takes effect at the next ragdoll. Not used together with Rendered Mesh Body Collision. Default off.");
 
                 // One dropdown: off, or which liquid the water behaves as.
                 var liquid = config.RagdollWaterBuoyancy ? Math.Clamp(config.RagdollWaterLiquid, 0, AdvancedRagdoll.WaterBuoyancy.LiquidLabels.Length - 1) + 1 : 0;
@@ -3198,8 +3197,8 @@ public partial class MainWindow : IDisposable
                 config.Save();
             }
             HelpMarker("On death the weapon detaches from the hand and falls with its own physics.\n" +
-                       "Simple: the weapon is a box and lands on approximate body capsules.\n" +
-                       "Body mesh (default): it lands on a coarse copy of the rendered body surface. The local player's surface is cached in advance; other characters are captured when their weapon drops (may hitch briefly).\n" +
+                       "Simple (default): the weapon is a box and lands on approximate body capsules.\n" +
+                       "Body mesh: it lands on a coarse copy of the rendered body surface. The local player's surface is cached in advance; other characters are captured when their weapon drops (may hitch briefly).\n" +
                        "Full mesh: the weapon's own shape is also fitted from its mesh (up to 24 parts). May cause stuttering at death.\n" +
                        "Applies to new weapon drops.");
             if (weaponCollision >= 1)
@@ -3351,8 +3350,8 @@ public partial class MainWindow : IDisposable
                     config.Save();
                 }
                 HelpMarker("Quality: full collision surfaces and the most thorough body-to-body contact search.\n" +
-                           "Balanced (default): full surfaces, contact search reduced by half.\n" +
-                           "Performance: also simplifies the collision surfaces (5.5 mm target error), built in the background. " +
+                           "Balanced: full surfaces, contact search reduced by half.\n" +
+                           "Performance (default): also simplifies the collision surfaces (5.5 mm target error), built in the background. " +
                            "Can visibly change ground contact and body contours.\n" +
                            "Surface simplification takes effect on the next ragdoll activation; contact search applies immediately.");
             }
@@ -3380,30 +3379,39 @@ public partial class MainWindow : IDisposable
 
     private void DrawNpcCollisionSection()
     {
-        if (ImGui.CollapsingHeader("NPC Collision"))
+        if (!ImGui.CollapsingHeader("Mounts & NPCs"))
+            return;
+
+        var npcCollision = config.RagdollNpcCollision;
+        if (ImGui.Checkbox("Enable NPC Collision##npccol", ref npcCollision))
         {
-            var npcCollision = config.RagdollNpcCollision;
-            if (ImGui.Checkbox("Enable NPC Collision##npccol", ref npcCollision))
+            config.RagdollNpcCollision = npcCollision;
+            config.Save();
+        }
+        HelpMarker("Active combat targets have per-bone collision volumes for ragdoll interaction. Client-controlled enemies and companions can step onto low corpse surfaces instead of pushing through them.");
+
+        using (ImRaii.Disabled(!config.RagdollNpcCollision))
+        {
+            var exactCharacters = config.RagdollNpcCollisionMode == RagdollNpcCollisionMode.Mesh;
+            if (ImGui.Checkbox("Exact character & mount collision##npccolmode", ref exactCharacters))
             {
-                config.RagdollNpcCollision = npcCollision;
+                config.RagdollNpcCollisionMode = exactCharacters ? RagdollNpcCollisionMode.Mesh : RagdollNpcCollisionMode.BoneCapsule;
                 config.Save();
             }
-            HelpMarker("Active combat targets have per-bone collision volumes for ragdoll interaction. Client-controlled enemies and companions can step onto low corpse surfaces instead of pushing through them.");
-
-            if (config.RagdollNpcCollision)
-            {
-                ImGui.Indent();
-                var collisionMode = config.RagdollNpcCollisionMode == RagdollNpcCollisionMode.Mesh ? 1 : 0;
-                ImGui.SetNextItemWidth(200f);
-                if (ImGui.Combo("Collision shape##npccolmode", ref collisionMode, NpcCollisionModeLabels, NpcCollisionModeLabels.Length))
-                {
-                    config.RagdollNpcCollisionMode = collisionMode == 1 ? RagdollNpcCollisionMode.Mesh : RagdollNpcCollisionMode.BoneCapsule;
-                    config.Save();
-                }
-                HelpMarker("Fast (default): the per-bone capsule proxies; nothing is built at activation.\nAccurate: snapshots the rendered model mesh with the current pose and tracks the root transform. Built at activation, may hitch. Takes effect on next ragdoll activation.");
-                ImGui.Unindent();
-            }
         }
+        HelpMarker("Off: your mount and other characters are a capsule per bone.\n" +
+                   "On: your own body collides with the exact models of your mount and the characters around it " +
+                   "(enemies, companions), triangle for triangle, following their bones. Lets you slump onto your mount " +
+                   "when you die riding it.\n" +
+                   "Enemies' and companions' bodies keep the capsules. Needs Enable NPC Collision. Takes effect at the next ragdoll. Default off.");
+
+        var mountRagdoll = config.EnableMountRagdoll;
+        if (ImGui.Checkbox("Ragdoll the mount on mounted death##mountragdoll", ref mountRagdoll))
+        {
+            config.EnableMountRagdoll = mountRagdoll;
+            config.Save();
+        }
+        HelpMarker("When you die while mounted, your mount falls as a ragdoll and you come off it. Needs Enable Ragdoll.");
     }
 
     public void DrawShortcutsBar()

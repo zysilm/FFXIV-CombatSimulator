@@ -91,6 +91,7 @@
 - 退役的设置写进 `Configuration.cs` 的退役键列表，旧配置读入时清掉；删字段要连同 `[JsonExtensionData]` 里的旧键一起清（2026-11-09）。
 - 2026-11-13 新默认值：布娃娃开、身体停下即启动（固定延迟档仍是 1 s）；Mesh LOD 开 5.5 mm；战败嘲讽开、每 3 s（用户裁决，`66d23b7`）。
 - `RagdollAnatomicalHingeAxis` / `RagdollAnatomicalRom` / `RagdollAnthropometricMass` 默认关（2026-07-04，用户实测裁决，`8bdab5f`）。
+- 精确地面（Ragdoll 页签 → Ground Detection → “Exact ground collision”，`RagdollExactGroundCollision`）和武器撞身体网格（Ragdoll 页签 → Weapon Drop → “Weapon collision” = Body mesh，`WeaponBodyMeshContacts`）默认关（武器为 Simple），原因是开销；只影响新装和重置，用户已保存的值不动、不做迁移（2026-11-29，用户裁决）。NPC 碰撞形状的 mesh 默认迁移（`MigrateNpcCollisionMeshDefault`）只记标志、不改值，默认骨骼胶囊不再靠两条迁移的先后顺序。
 
 ### 物理 / 布娃娃
 
@@ -356,7 +357,14 @@
 - [ ] 死亡引导（库 0.1.0-beta.5，未在游戏里看过）→ [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md) §6：Ragdoll 页签 → Ragdoll Trigger → **Death guidance**。旧配置载入后是 Limp、行为与以前一样，Ragdoll 页签不再有 “Guided Collapse” 折叠栏。选 Hold the legs：日志每具身体一行 `Ragdoll: guidance HoldLegs -> HoldLegs (start Lying, …): N joint(s) held, M body(ies) held to the ground`；躺下的尸体腿型保住、不再慢慢滚成俯 / 仰、不比 Limp 抖；跪 / 蹲结束的死亡动画小腿留在原地，但前折和抖是否难看（离线不过门槛）；踩 / 打 / 踢后 0.3 s 松开、抓起立刻松开；很久以后没有“第二次塌下去”。Auto：日志里每具身体选了哪一档。Knee buckle：延迟 0 时与以前的 “Knee buckle on death” 一样，延迟 3.7 s 时日志是 `-> None`。敌人、队友尸体同样生效，`FrameCost:` 无明显变化。
 - [ ] 库 0.1.0-beta.5：Limp 下布娃娃、抓取、头发、武器照常（回放三模式 97/97、扩展 6/6 已过）。
 
+### 2026-11-29 批次
+
+- [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
+
 ## 5. 搁置与未完成
+
+- 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。
+- 2026-11-29：标准回放集里 32 份 2026-11-14 的 3 版录制是开着旧 “Accurate” 整网格碰撞录的，旧路径删除后不能再回放（明确拒绝）；可回放的标准集现为 65 份（+5 份私有模块录制需完整版）。要恢复覆盖得开着新选项重录。
 
 - 已知仍未覆盖的泄漏路径（2026-11-15 审查）：战斗中对假敌人用 `<mo>` 宏、右键菜单命令（标记、查看）没有拦；`MouseOverTarget` 不清除。
 - 布娃娃关节 Tier A（降维坐标关节）未开始，BEPU2 没有 articulation，需要先做可行性验证；解剖 ROM 系列默认关。

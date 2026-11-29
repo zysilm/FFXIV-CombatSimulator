@@ -32,6 +32,7 @@ internal interface IActorsModuleSettings : ICombatAiSettings
 internal interface ICorpseModuleSettings
 {
     bool EnableRagdoll { get; }
+    bool EnableMountRagdoll { get; }
     bool EnableNpcDeathRagdoll { get; }
     bool EnableCombatCompanions { get; }
     bool PartyCompanionDeathRagdoll { get; }

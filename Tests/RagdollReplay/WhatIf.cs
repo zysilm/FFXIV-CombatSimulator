@@ -17,7 +17,9 @@ namespace RagdollReplay;
 /// "What if" re-simulation (death guidance, phase P0; README.md):
 ///   RagdollReplay &lt;file.rgdrec | folder&gt; --what-if &lt;recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto&gt;
 ///       [--start-at 0|25|50|75|100] [--out folder] [--seconds 12] [--recorded-dt] [--only text]
-///       [--set Field=value ...] [--label name]
+///       [--set Field=value ...] [--label name] [--render-scale]
+/// --render-scale: the character's scale is the skeleton root's (what the plugin's host answers since 2026-11-28: the
+/// scale the game renders with, which includes the height scale) instead of the recorded draw-object scale.
 /// It is not a replay: nothing is compared bit for bit. From a recording it takes the character (skeleton, scale,
 /// hull fits, soft-tissue fits, settings, what the controller carried into the activation) and the death animation
 /// (the pose of every frame before physics started), starts physics at a chosen point of that animation with a
@@ -32,6 +34,9 @@ namespace RagdollReplay;
 internal static class WhatIf
 {
     private static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
+
+    /// <summary>--render-scale: answer the skeleton root's scale as the character's scale (see the summary).</summary>
+    public static bool RenderScale;
 
     /// <summary>The profiles; the library's profile of each (GuidedCollapseOptions.TensionProfile).</summary>
     private static readonly Dictionary<string, RagdollTensionProfile> Profiles = new(StringComparer.OrdinalIgnoreCase)
@@ -57,6 +62,12 @@ internal static class WhatIf
         var outRoot = Value(args, "--out") ?? Path.Combine(Path.GetTempPath(), "DeathGuidance", "whatif");
         var seconds = float.Parse(Value(args, "--seconds") ?? "12", Inv);
         var recordedDt = args.Contains("--recorded-dt");
+        RenderScale = args.Contains("--render-scale");
+        Colliders = args.Contains("--colliders");
+        BoardRecording = Value(args, "--board");
+        Sqpack = Value(args, "--sqpack");
+        MeshOverride = Value(args, "--mesh") is { } mesh ? mesh.Equals("on", StringComparison.OrdinalIgnoreCase) : null;
+        AllowPrivate = args.Contains("--allow-private");
         var only = Value(args, "--only");
         // The library's guidance numbers (PoseHoldTuning), by field name: --set HoldLegsTension=3 --set GroundHold=false ...
         for (var i = 0; i + 1 < args.Length; i++)
@@ -90,6 +101,13 @@ internal static class WhatIf
         return failed == 0 ? 0 : 1;
     }
 
+    // --colliders / --board / --sqpack / --mesh / --allow-private (WhatIfColliders.cs).
+    internal static bool Colliders;
+    internal static string? BoardRecording;
+    internal static string? Sqpack;
+    internal static bool? MeshOverride;
+    internal static bool AllowPrivate;
+
     private static string? Value(string[] args, string name)
     {
         var at = Array.IndexOf(args, name);
@@ -108,7 +126,9 @@ internal static class WhatIf
     {
         var source = new ReplaySource(path);
         var header = source.Header;
-        if (header[2].AsBool) return "SKIPPED: recorded with the private module";
+        // A recording made with the private module ran extensions this run does not have; --allow-private runs it anyway
+        // (a what-if compares runs under the same conditions, not with the recording).
+        if (header[2].AsBool && !AllowPrivate) return "SKIPPED: recorded with the private module";
         var name = Path.GetFileNameWithoutExtension(path);
 
         // The recording's frames: dt, and the target's pose before physics (every such frame has one).
@@ -156,17 +176,43 @@ internal static class WhatIf
         var world = new WhatIfWorld(source);
         var libraryProfile = Profiles[profile];
         var keepRecorded = profile.Equals("recorded", StringComparison.OrdinalIgnoreCase);
+
+        // --colliders: the recording's other characters, posed as it read them (WhatIfColliders.cs).
+        var whatIfFrames = new WhatIfFrames { StartFrame = startFrame, PreFrames = preFrames };
+        foreach (var f in frames) whatIfFrames.Numbers.Add(source.Records[f.Index][0].AsInt);
+        RecordedColliders? recordedColliders = null;
+        RecordedPoseBoard? board = null;
+        OfflineModel? boardModel = null;
+        var colliderNote = "";
+        IMeshSource meshSource = meshes;
+        if (Colliders)
+        {
+            recordedColliders = new RecordedColliders(source, actor);
+            skeletons.Others = a => recordedColliders.Skeleton(a);
+            if (BoardRecording != null) board = new RecordedPoseBoard(BoardRecording, whatIfFrames);
+            var offline = new WhatIfMeshSource(meshes, recordedColliders);
+            if (board != null && Sqpack != null)
+            {
+                boardModel = OfflineModel.Load(Sqpack, board.ModelCharaId, out var modelNote);
+                colliderNote = $"; board character 0x{board.Actor:X} ModelChara {board.ModelCharaId}: {modelNote}";
+                if (boardModel != null) offline.AddModel(board.Actor, boardModel, Vector3.One);
+            }
+            meshSource = offline;
+            colliderNote = $"colliders: extra [{string.Join(",", recordedColliders.Extra.Select(a => $"0x{a:X}"))}], " +
+                           $"selected [{string.Join(",", recordedColliders.Selected.Select(a => $"0x{a:X}"))}]" + colliderNote;
+        }
         var host = new RagdollHostServices
         {
             Skeletons = skeletons,
             World = world,
             Actors = new WhatIfActors(source, skeletons),
-            Colliders = new WhatIfColliders(),
+            Colliders = recordedColliders != null ? new RestoredColliders(recordedColliders) : new WhatIfColliders(),
             Settings = new WhatIfSettings(new ReplaySettings(source), libraryProfile, keepRecorded),
             Log = log,
             Clock = clock,
             Random = new WhatIfRandom(name),
-            Meshes = meshes,
+            Meshes = meshSource,
+            PoseBoard = board,
             Build = CombatSimulator.Animation.Hosting.FfxivRagdollHost.ThisBuild,
         };
         var (firstPose, firstPoseIndex) = source.Peek(RecordType.SkeletonPose, r => (nint)r[0].AsULong == actor);
@@ -221,6 +267,8 @@ internal static class WhatIf
                 }
                 clock.AdvanceFrame(dt);
                 skeletons.BeginFrame(frame);
+                whatIfFrames.Current = frame;
+                recordedColliders?.Advance(whatIfFrames.NumberAt(frame));
                 controller.ReplayRenderFrame();
                 if (!controller.ReplayActive) break;
                 if (frame >= startFrame)
@@ -274,10 +322,23 @@ internal static class WhatIf
             Line("exactRays", world.ExactAnswers.ToString(Inv));
             Line("fieldRays", world.FieldAnswers.ToString(Inv));
             numbers.WriteTo(text);
+            if (recordedColliders != null)
+            {
+                var groundY = source.Peek(RecordType.InitEnd).Record?[3].AsFloat ?? 0f;
+                var metrics = board != null
+                    ? ColliderMetrics.Measure(produced, board, boardModel, recordedColliders, whatIfFrames, Vector3.One, groundY)
+                    : "";
+                Line("colliders", colliderNote);
+                Line("colliderMetrics", metrics);
+                if (board != null) Line("boardReads", $"{board.Hits}/{board.Reads}");
+                colliderNote = $"\n    {colliderNote}\n    {metrics}" + (board != null ? $"\n    pose board answered {board.Hits} of {board.Reads} reads" : "") +
+                               string.Concat(log.MeshColliders.Select(l => "\n    " + l));
+            }
             File.WriteAllText(Path.Combine(folder, name + ".wi"), text.ToString());
             note = $"start frame {startFrame + 1} of {preFrames} ({upTo.ToString("F2", Inv)} s), {numbers.Ticks} fixed steps, " +
                    $"{numbers.Bodies} bodies{(log.Guidance != null ? ", " + log.Guidance : "")}" +
-                   $"{(log.Problems.Count > 0 ? $", {log.Problems.Count} problem(s): {log.Problems[0].Split('\n')[0]}" : "")}";
+                   $"{(log.Problems.Count > 0 ? $", {log.Problems.Count} problem(s): {log.Problems[0].Split('\n')[0]}" : "")}" +
+                   colliderNote;
         }
         finally
         {
@@ -339,8 +400,11 @@ internal sealed class WhatIfSkeletons : IHostSkeletonSource
         skeleton.RootValue = new RootTransform(position, root.Rotation, root.Scale);
     }
 
+    /// <summary>--colliders: the other characters' skeletons as the recording read them (null: there are none).</summary>
+    public Func<nint, ReplaySkeleton?>? Others;
+
     public IHostSkeleton? TryGetSkeleton(nint actor, PosePurpose site = PosePurpose.Other)
-        => actor == target && skeleton is { Available: true } ? skeleton : null;
+        => actor == target ? (skeleton is { Available: true } ? skeleton : null) : Others?.Invoke(actor);
 
     public Vector3? GetBoneWorldPosition(nint actor, string boneName) => null;
 }
@@ -544,6 +608,7 @@ internal sealed class WhatIfActors : IHostActors
     {
         ActorSite.Activation => source.Activate[4].AsVector3,
         ActorSite.Identity => identity?[6].AsVector3 ?? default,
+        _ when actor != (nint)source.Activate[0].AsULong && skeletons.Others?.Invoke(actor) is { } other => other.RootValue.Position,
         _ => skeletons.Target?.RootValue.Position ?? source.Activate[4].AsVector3,
     };
 
@@ -555,8 +620,25 @@ internal sealed class WhatIfActors : IHostActors
     public bool TryGetDrawScale(nint actor, out Vector3 scale)
     {
         scale = Vector3.One;
+        if (actor != (nint)source.Activate[0].AsULong && skeletons.Others?.Invoke(actor) is { } other)
+        {
+            if (!other.DrawScaleValid) return false;
+            scale = other.DrawScale;
+            return true;
+        }
         var known = skeletons.Target;
-        if (known == null || !known.DrawScaleValid) return false;
+        if (known == null) return false;
+        if (WhatIf.RenderScale && known.Available)
+        {
+            var s = known.RootValue.Scale;
+            if (float.IsFinite(s.X) && float.IsFinite(s.Y) && float.IsFinite(s.Z) &&
+                MathF.Abs(s.X) >= 1e-6f && MathF.Abs(s.Y) >= 1e-6f && MathF.Abs(s.Z) >= 1e-6f)
+            {
+                scale = s;
+                return true;
+            }
+        }
+        if (!known.DrawScaleValid) return false;
         scale = known.DrawScale;
         return true;
     }
@@ -623,7 +705,10 @@ internal sealed class WhatIfSettings : IHostSettingsSource
         settings.RagdollMeshVolumes = false;
         settings.RagdollHairPhysics = false;
         settings.RagdollHairBodyMesh = false;
-        settings.NpcCollisionActive = false;
+        // Other characters are restored only with --colliders; --mesh switches Exact character & mount collision for the run.
+        if (!WhatIf.Colliders) settings.NpcCollisionActive = false;
+        if (WhatIf.MeshOverride is { } mesh)
+            settings.RagdollNpcCollisionMode = mesh ? RagdollNpcCollisionMode.Mesh : RagdollNpcCollisionMode.BoneCapsule;
         settings.WeaponBodyMeshContacts = false;
         settings.RagdollVerboseLog = false;
         return true;

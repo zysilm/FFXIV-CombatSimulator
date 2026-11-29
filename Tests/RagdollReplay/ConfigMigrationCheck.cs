@@ -6,6 +6,7 @@ using AdvancedRagdoll.Hosting;
 using CombatSimulator;
 using CombatSimulator.Animation.Hosting;
 using Newtonsoft.Json;
+using NpcCollisionMode = CombatSimulator.RagdollNpcCollisionMode;
 
 namespace RagdollReplay;
 
@@ -84,6 +85,31 @@ internal static class ConfigMigrationCheck
             RagdollDeathGuidances.DropdownOrder.Length == expected.Length && RagdollDeathGuidances.DropdownLabels.Length == expected.Length
             && RagdollDeathGuidances.DropdownHelp.Length == expected.Length
             && expected.All(e => RagdollDeathGuidances.DropdownOrder.Count(c => c == e.Choice) == 1));
+
+        // Exact ground and weapon body-mesh collision: off for a new install and after a reset, a saved choice kept.
+        var fresh = Load("{ \"$type\": \"CombatSimulator.Configuration, CombatSimulator\" }");
+        Check("a new install -> exact ground off, weapon collision Simple",
+            !fresh.RagdollExactGroundCollision && !fresh.WeaponBodyMeshContacts && !fresh.WeaponDropMeshCollision);
+        var keptOn = Load(Head + ", \"RagdollExactGroundCollision\": true, \"WeaponBodyMeshContacts\": true }");
+        Check("saved exact ground / body mesh on are kept", keptOn.RagdollExactGroundCollision && keptOn.WeaponBodyMeshContacts);
+        keptOn.ResetRagdollPageDefaults();
+        Check("Reset All to Defaults (Ragdoll tab) -> exact ground off, weapon collision Simple",
+            !keptOn.RagdollExactGroundCollision && !keptOn.WeaponBodyMeshContacts);
+
+        // NPC collision shape: the mesh-default migration only records its flag; the result for every flag state.
+        NpcCollisionMode NpcMode(string flags, int mode)
+            => Load(Head + flags + $", \"RagdollNpcCollisionMode\": {mode} }}").RagdollNpcCollisionMode;
+        const string neither = "";
+        const string meshOnly = ", \"NpcCollisionMeshDefaultMigrated\": true";
+        const string both = ", \"NpcCollisionMeshDefaultMigrated\": true, \"NpcCollisionConvexHullDefaultMigrated20260716\": true";
+        Check("a new install -> bone capsule", fresh.RagdollNpcCollisionMode == NpcCollisionMode.BoneCapsule);
+        foreach (var mode in new[] { 0, 1, 2, 3 })
+        {
+            Check($"no NPC flags, saved {mode} -> bone capsule", NpcMode(neither, mode) == NpcCollisionMode.BoneCapsule);
+            Check($"mesh flag only, saved {mode} -> bone capsule", NpcMode(meshOnly, mode) == NpcCollisionMode.BoneCapsule);
+            var expectedMode = mode is 2 or 3 ? NpcCollisionMode.Mesh : NpcCollisionMode.BoneCapsule;
+            Check($"both NPC flags, saved {mode} -> {expectedMode}", NpcMode(both, mode) == expectedMode);
+        }
 
         var at = Array.IndexOf(args, "--config-migration");
         var file = at >= 0 && at + 1 < args.Length ? args[at + 1] : null;

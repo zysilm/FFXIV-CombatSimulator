@@ -74,6 +74,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private bool hookSafetyScanned;
     // The read-only scene diagnostic (/combatsim sceneprobe); made on first use.
     private SceneProbe? sceneProbe;
+    // The read-only mounted-player diagnostic (/combatsim mountprobe); made on first use.
+    private MountProbe? mountProbe;
     // Stops the cold-zone breath on bodies dead in the simulation; null when the game function was not found.
     private Effects.ColdBreathSuppressor? coldBreathSuppressor;
     private bool wasLoggedIn;
@@ -274,6 +276,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             dynamicCameraController.HandlePlayerDeath(
                 combatEngine.LastPlayerKillerAddress, combatEngine.LastPlayerKillerEntityId);
             devExperimental.BeforePlayerDeath();
+            // Mounted death: the player's own mount ragdolls and the player is visually dismounted, before the
+            // player's death animation and ragdoll (CombatEngine.ExecuteDeathAnimation, right after this event).
+            corpseModule.MountRagdolls.OnBeforePlayerDeath();
         };
         // Cutscene follow shots for death and victory (docs/CUTSCENE_SHOTS.md). After the Directed camera has armed its
         // death framing above: the shot holds that framing while it plays and hands the camera back to it. (These
@@ -332,6 +337,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             armorDetachmentController.Reset();
             npcScaleController.Reset();
             devExperimental.ResetTransientState();
+            corpseModule.MountRagdolls.Clear();
             enemyControlController.Despawn();
             dynamicCameraController.Reset();
 
@@ -458,6 +464,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     {
         DisposePrivateDirectors();
         sceneProbe?.Dispose();
+        mountProbe?.Dispose();
         Animation.BodyTypeAnimationFallback.Shutdown();
         framework.Update -= OnFrameworkUpdateTimed;
         clientState.TerritoryChanged -= OnTerritoryChanged;
@@ -508,6 +515,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         npcCorpseFootIkSolver.Dispose();
         combatEngine.Dispose();
         devExperimental.Dispose();
+        corpseModule.MountRagdolls.Dispose();
         enemyControlController.Dispose();
         armorDetachmentController.Dispose();
         ragdollController.Dispose();
@@ -613,6 +621,23 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                         _ => sceneProbe.Snapshot(),
                     };
                     chatGui.Print($"[CombatSim] Scene probe: {sceneText}");
+                    break;
+                }
+
+            case "mountprobe":
+                {
+                    // Read-only: the mounted player's visibility gates, attach state and (after a mounted death) the
+                    // rider / mount ragdoll roots, as "MountProbe:" lines in dalamud.log.
+                    mountProbe ??= new MountProbe(framework, Services.Condition, log, boneTransformService,
+                        activeCameraController, () => ragdollController, () => corpseModule.MountRagdolls.Ragdolls.Values, combatEvents);
+                    var mountCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "";
+                    var mountText = mountCommand switch
+                    {
+                        "start" => mountProbe.Start(),
+                        "stop" => mountProbe.Stop(),
+                        _ => mountProbe.Status(),
+                    };
+                    chatGui.Print($"[CombatSim] Mount probe: {mountText}");
                     break;
                 }
 
@@ -832,6 +857,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             // outside a battle too) and enemies (who set theirs after the previous step).
             crowdMover.Update(deltaTime);
 
+            // Riding with Exact character & mount collision on: the mount's surface is captured before any death needs it.
+            corpseModule.MountRagdolls.PrewarmMountCollision(corpseModule.PlayerRagdoll);
+
             if (!combatEngine.IsActive)
                 return;
 
@@ -893,6 +921,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         npcScaleController.Reset();
         spectatorController.DespawnAll();
         devExperimental.ResetWorldState();
+        corpseModule.MountRagdolls.Clear();
         enemyControlController.Despawn();
         cutsceneShots.Stop("zone change");
         duelCamera.Stop("zone change");
@@ -928,6 +957,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             npcScaleController.Reset();
             spectatorController.DespawnAll();
             devExperimental.ResetWorldState();
+            corpseModule.MountRagdolls.Clear();
             enemyControlController.Despawn();
             cutsceneShots.Stop("logged out");
             duelCamera.Stop("logged out");

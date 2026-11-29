@@ -47,6 +47,11 @@ public interface IDevExperimental : IDisposable
     void TickWorld(float deltaTime);
     void Tick(float deltaTime);
     void BeforePlayerDeath();
+
+    /// <summary>Mounted death: the player's mount is about to get its ragdoll. Returns the bones the optional
+    /// module takes over, which the mount's ragdoll then leaves out; empty when it takes none.</summary>
+    System.Collections.Generic.IReadOnlyList<string> BeforeMountRagdoll(nint mountAddress);
+
     void OnPlayerDeath(nint playerAddress);
 
     /// <summary>An NPC has just died. Raised before the ragdoll gates, so it still fires when

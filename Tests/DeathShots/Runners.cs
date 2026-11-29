@@ -10,6 +10,8 @@ internal struct Cam
     public Vector3 Eye, LookAt, BaseEye, GoalEye, GoalLookAt;
     public float Fov;
     public bool Cut, Holding, PulledIn, HasDiagnostics;
+    /// <summary>The Focused transition framed the fall on this frame.</summary>
+    public bool Focusing;
     public PoseClass Pose;
     public DeathShotProfile Shot;
     public int ShotChanges, Pops;
@@ -51,7 +53,7 @@ internal static class Runners
     /// <paramref name="yaw"/>: the player's orbit over time (none = no input); <paramref name="grabbed"/>: the body
     /// is told to be held all the way (the recordings have no grabs: this is the held framing on a falling body).</summary>
     public static Cam[] New(Trajectory t, RecordedWorld world, StartCamera start, DeathShotProfile profile, out float bodyScale, bool oldSourceAtSwitch = true, bool belowGround = false,
-        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null)
+        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, FallFraming? frameFall = null)
     {
         var solver = new DeathShotSolver(world);
         // A remembered angle is from the body's facing at death, as the plugin stores it.
@@ -72,13 +74,13 @@ internal static class Runners
                 PreviousSourceExtra = switching ? f.Bone.Skip(CoreBones).ToArray() : null,
                 Dt = f.Dt, Points = t.Points(f.Runtime), Extra = extra, PhysicsStarted = f.PhysicsStarted, ExpectRagdoll = true,
                 Profile = profile, Aspect = Aspect, UserSize = 1f, AllowBelowGround = belowGround,
-                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level,
+                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level, FrameFall = frameFall,
             });
             cams[i] = new Cam
             {
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
                 Eye = o.Eye, LookAt = o.LookAt, Fov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
-                Holding = o.Holding, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
+                Holding = o.Holding, Focusing = o.Focusing, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
                 ShotChanges = o.ShotChanges, Pops = o.TerrainPops,
                 Event = o.ShotChanged ? $"{f.Time:F1}s {o.Reason} -> {o.Shot} [{o.Pose}]" : null,
             };

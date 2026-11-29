@@ -48,6 +48,12 @@ public struct DeathShotInput
     public bool Grabbed;
     /// <summary>The option "When grabbed".</summary>
     public DeathShotGrabbedFraming GrabbedFraming;
+    /// <summary>The Focused transitions (<see cref="DeathShotTransition.Focused"/>, <see cref="DeathShotTransition.FocusedSelf"/>):
+    /// from the shot's first frame until the body first comes to rest, frame the space the falling body takes up
+    /// (<see cref="FallEnvelope"/>, never shrinking) instead of the shot's subject, as this framing says; then ease to
+    /// the shot. Read on the first frame; a grab, or it going null, ends it too. Null: the shot as it has always been
+    /// (bit for bit).</summary>
+    public FallFraming? FrameFall;
 }
 
 /// <summary>What the solver hands back each frame: the pose for the game camera (eye and look-at through the pose
@@ -94,8 +100,16 @@ public struct DeathShotOutput
     /// hips moved because of it, before the solver absorbed it.</summary>
     public bool SourceSwitched;
     public float SourceJump;
-    /// <summary>Why the shot in use was taken: start, profile, grabbed, framing, released.</summary>
+    /// <summary>Why the shot in use was taken: start, profile, grabbed, framing, released, settled (the end of the
+    /// Focused transition's framing of the fall).</summary>
     public string Reason;
+    /// <summary>The Focused transition frames the fall this frame (<see cref="DeathShotInput.FrameFall"/>), and the
+    /// top and the bottom of the space the fall takes up (world heights; NaN when it does not).</summary>
+    public bool Focusing;
+    public float EnvelopeTop, EnvelopeBottom;
+    /// <summary>While <see cref="Focusing"/>: how far the body's own points (all of them, the top of the head
+    /// included) reach toward the edge of the picture this frame is rendered with (1 = the edge, more = outside).</summary>
+    public float BodyReach;
 }
 
 /// <summary>
@@ -223,6 +237,13 @@ public sealed class DeathShotSolver
     private readonly SettleDetector calm = new(CalmSpeed, CalmSeconds);
     private readonly List<(Vector3 P, float R)> fit = new();
 
+    // the Focused transition: the fall's envelope, framed until the body first rests; the fitted distance never shrinks
+    private readonly FallEnvelope envelope = new();
+    private bool focusing;
+    private FallFraming? fallFraming;
+    private float fallDistance;
+    private ShotRecipe? fallRecipe;
+
     // start camera
     private bool hasStart;
     private Vector3 startEye, startLook;
@@ -311,6 +332,11 @@ public sealed class DeathShotSolver
         reason = "start";
         holding = false;
         holdFor = 0f;
+        focusing = false;
+        fallFraming = null;
+        fallDistance = 0f;
+        fallRecipe = null;
+        envelope.Reset();
         motion = motionVelocity = 0f;
         lookVelocity = default;
         azimuthVelocity = elevationVelocity = distanceVelocity = fovVelocity = 0f;
@@ -452,9 +478,29 @@ public sealed class DeathShotSolver
             if (settled || calmNow || releaseAge > ReleaseSeconds) grabbed = releasing = false;
         }
         wasSettled = settled;
-        var wanted = grabbed ? ShotRecipe.Of(input.GrabbedFraming) : ShotRecipe.Of(input.Profile);
+        // The Focused transition: until the body first rests (or is grabbed, or it is not asked for any more) the shot
+        // frames the space the fall takes up, the body as it is now included; then it eases to its own subject.
+        var wasFocusing = focusing;
+        if (!has)
+        {
+            fallFraming = input.FrameFall;
+            focusing = fallFraming != null;
+        }
+        else if (focusing && (settled || grabbed || input.FrameFall == null)) focusing = false;
+        if (focusing)
+        {
+            var axis = points.Head - points.Chest;
+            axis = axis.LengthSquared() > 1e-6f ? Vector3.Normalize(axis) : frame.Axis;
+            envelope.Add(points, extraNow, points.Head + axis * (0.18f * scale), groundY, frame.FrontHorizontal, fallFraming!, time);
+        }
+        var shot = ShotRecipe.Of(input.Profile);
+        // (Focused keeps the fall's lens no narrower than the camera's at the death: the distance cannot grow as fast
+        // as a lens narrows, and a narrowing lens is what would cut the falling body off first. Focused (self) takes
+        // the shot's own lens: less room around the body for what stands behind it.)
+        if (focusing && fallRecipe?.Profile != shot.Profile) fallRecipe = ShotRecipe.FallOf(shot, hasStart ? startFov : shot.Fov, fallFraming!);
+        var wanted = grabbed ? ShotRecipe.Of(input.GrabbedFraming) : focusing ? fallRecipe! : shot;
         var changed = has && wanted != recipe;
-        if (changed) reason = grabbed != wasGrabbed ? grabbed ? "grabbed" : "released" : grabbed ? "framing" : "profile";
+        if (changed) reason = grabbed != wasGrabbed ? grabbed ? "grabbed" : "released" : wasFocusing && !focusing ? "settled" : grabbed ? "framing" : "profile";
         recipe = wanted;
 
         // ---- 4. this frame's goal: the player's azimuth, the shot's elevation and distance, the constraints ----
@@ -552,7 +598,7 @@ public sealed class DeathShotSolver
             else if (MathF.Abs(dd) > dead) heldDistance += dd - MathF.Sign(dd) * dead;
 
             // The entry eases in on slower springs; a source switch doubles the damping for half a second.
-            var entry = hasStart ? 1f - SmoothStep((time - (EntrySeconds - 0.5f)) / 1.0f) : 0f;
+            var entry = hasStart && !focusing ? 1f - SmoothStep((time - (EntrySeconds - 0.5f)) / 1.0f) : 0f;
             // (The doubling comes in and goes out smoothly: a step in the spring constants would itself be felt.)
             var sinceSwitch = switchAge - dt; // 0 on the frame of the switch itself
             var bump = sinceSwitch < SwitchSeconds ? MathF.Sin(MathF.PI * MathF.Max(0f, sinceSwitch) / SwitchSeconds) : 0f;
@@ -700,7 +746,43 @@ public sealed class DeathShotSolver
         output.TerrainPops = pops;
         output.PulledIn = pulled;
         output.Reason = reason;
+        output.Focusing = focusing;
+        output.EnvelopeTop = focusing && envelope.Has ? envelope.Max.Y : float.NaN;
+        output.EnvelopeBottom = focusing && envelope.Has ? envelope.Min.Y : float.NaN;
+        output.BodyReach = focusing ? BodyReachOf(eye, lookAt, fov, aspect, points, extraNow) : 0f;
         return output;
+    }
+
+    /// <summary>How far a body's points (the top of its head included, without radii) reach toward the edge of the
+    /// picture from a pose (1 = the edge; more, or a point behind the eye = outside).</summary>
+    public static float BodyReachOf(Vector3 eye, Vector3 lookAt, float verticalFov, float aspect, in BodyPoints p, IReadOnlyList<Vector3>? extra)
+    {
+        var fwd = lookAt - eye;
+        if (fwd.LengthSquared() < 1e-8f) return float.MaxValue;
+        fwd = Vector3.Normalize(fwd);
+        DynamicCameraSolver.BasisFromForward(fwd, out var right, out var up);
+        var tanV = MathF.Tan(verticalFov * 0.5f);
+        var tanH = tanV * aspect;
+        var reach = 0f;
+        void Of(Vector3 point)
+        {
+            var v = point - eye;
+            var z = Vector3.Dot(v, fwd);
+            reach = z < 0.05f ? float.MaxValue
+                : MathF.Max(reach, MathF.Max(MathF.Abs(Vector3.Dot(v, right)) / (z * tanH), MathF.Abs(Vector3.Dot(v, up)) / (z * tanV)));
+        }
+        var axis = p.Head - p.Chest;
+        if (axis.LengthSquared() > 1e-6f) Of(p.Head + Vector3.Normalize(axis) * 0.18f);
+        Of(p.Hips);
+        Of(p.Chest);
+        Of(p.Head);
+        Of(p.ShoulderL);
+        Of(p.ShoulderR);
+        Of(p.FootL);
+        Of(p.FootR);
+        if (extra != null)
+            for (var i = 0; i < extra.Count; i++) Of(extra[i]);
+        return reach;
     }
 
     /// <summary>A vector turned about the vertical so that its azimuth grows by <paramref name="angle"/>.</summary>
@@ -887,6 +969,8 @@ public sealed class DeathShotSolver
                 Take(p.FootL, radius);
                 Take(p.FootR, radius);
                 foreach (var e in extra) Take(e, radius);
+                if (r.Subject == ShotSubject.FallEnvelope)
+                    foreach (var e in envelope.Points) Take(e, radius);
                 centre = (min + max) * 0.5f;
                 break;
             }
@@ -901,6 +985,10 @@ public sealed class DeathShotSolver
         var sized = r.FrameHeight > 0f ? r.FrameHeight * scale * 0.5f / tanV : 0f;
         var least = MathF.Max(sized, r.MinDistance * scale);
         var most = r.MaxDistance * scale * MathF.Max(1f, userSize);
+        // The fall's envelope: the framing does not close in again while the body falls (it only ever widens) —
+        // unless the envelope itself forgets (Focused (self)): then the fit follows it in.
+        var envelopeFit = r.Subject == ShotSubject.FallEnvelope && fallFraming is { Forgets: false };
+        if (envelopeFit) least = MathF.Min(MathF.Max(least, fallDistance), r.MaxDistance * scale);
         var goal = new Goal { Centre = centre, Fov = fovNow };
 
         // Free orbit about the subject's centre. Where the ground stops the eye, the elevation gives way
@@ -910,6 +998,7 @@ public sealed class DeathShotSolver
         var aim = centre;
         var anchor = centre;
         var d = least;
+        var fitted = least;
         for (var pass = 0; pass < 4; pass++)
         {
             var away = OrbitDirection(az, elevationNow);
@@ -924,6 +1013,7 @@ public sealed class DeathShotSolver
                 d = MathF.Max(d, (MathF.Abs(Vector3.Dot(q, up)) + radius) / ky - z);
                 d = MathF.Max(d, 0.3f - z);
             }
+            fitted = d;
             d = MathF.Min(d * userSize, most);
             // The vertical placement: the eye and the aim move together along the frame's up, so the distance and
             // the direction are the subject's and only where the subject sits in the frame changes.
@@ -936,6 +1026,7 @@ public sealed class DeathShotSolver
             if (eye.Y >= floor - 1e-4f) break;
             elevationNow = MathF.Asin(Math.Clamp((floor - aim.Y) / d, -1f, 1f));
         }
+        if (envelopeFit) fallDistance = MathF.Max(fallDistance, fitted);
         goal.Centre = aim;
         goal.LookAt = aim;
         goal.Anchor = anchor;

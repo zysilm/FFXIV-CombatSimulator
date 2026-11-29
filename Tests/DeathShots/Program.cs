@@ -6,8 +6,10 @@ using DeathShots;
 //   dotnet run -c Release -- stats             what the exported trajectories contain
 //   dotnet run -c Release -- unit              unit checks only
 //   dotnet run -c Release -- sheets [n]        contact sheets (PNG) of n recordings into %TEMP%\DeathShots\sheets
-//   dotnet run -c Release -- probe <name> <profile> [0..7]   one run on one recording, printed twice a second
+//   dotnet run -c Release -- probe <name> <profile> [0..7] [Focused|FocusedSelf]   one run on one recording, printed twice a second
 //   dotnet run -c Release -- where             how far, how high each shot sits on a lying / standing body (for the documentation)
+//   dotnet run -c Release -- transition        the death transition: unit checks, Focused and Focused (self) against Default and Delayed's start on the recordings
+//   dotnet run -c Release -- transition --scan the same, with the Focused (self) candidates its numbers were chosen from
 //   dotnet run -c Release -- hash [--save <file> | --against <file>]
 //                                              one hash per run (every shot, no input) over every pose;
 //                                              --against compares with a saved list: equal = bit-identical output
@@ -42,6 +44,9 @@ if (command is "guidance" or "guidance-validate" or "guidance-sheets")
 
 var failures = 0;
 if (command is "unit" or "run") failures += UnitChecks.Run();
+Transitions.Verbose = args.Contains("--verbose");
+Transitions.Scan = args.Contains("--scan");
+if (command is "unit" or "run" or "transition") failures += Transitions.Unit();
 if (command == "unit") return failures == 0 ? 0 : 1;
 
 if (!Directory.Exists(folder) || Directory.GetFiles(folder, "*.dstraj").Length == 0)
@@ -56,11 +61,17 @@ switch (command)
         Stats.Run(all);
         return 0;
     case "probe":
-        Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0);
+        Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0,
+            args.Length > 4 && Enum.TryParse<CombatSimulator.Camera.DeathShots.DeathShotTransition>(args[4], true, out var tr) ? CombatSimulator.Camera.DeathShots.DeathShotTransitions.Create(tr).FramesFall : null);
         return 0;
     case "where":
         UnitChecks.Where();
         return 0;
+    case "transition":
+
+        failures += Transitions.Recorded(all);
+        Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
+        return failures == 0 ? 0 : 1;
     case "hash":
         return MetricRun.Hash(all, args.Length > 2 && args[1] == "--save" ? args[2] : null, args.Length > 2 && args[1] == "--against" ? args[2] : null);
     case "sheets":

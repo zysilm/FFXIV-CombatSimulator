@@ -26,7 +26,7 @@ Limits: only the player's and NPCs' ragdoll bodies float; dropped weapons, gear 
 Water with no collider (decorative puddles, some streams) is not detected. The swell is not the
 visible one.
 
-## Exact ground collision (on by default)
+## Exact ground collision (off by default)
 
 `Animation/WorldCollisionMesh.cs` (reads game memory), `Animation/CollisionMeshGeometry.cs` (pure) and
 `TryAddExactGround` in `Animation/RagdollController.cs`.
@@ -46,7 +46,8 @@ grid coarsens so it never exceeds 25 samples a side.
 
 Only the local player's ragdoll uses it. Every ragdoll has its own simulation, and building the static
 mesh was measured at 2-17 ms for 500-5 000 triangles (32 ms for 80 000), so enemies and companions keep
-the sampled grid and a wave of deaths costs nothing extra.
+the sampled grid and a wave of deaths costs nothing extra. Off by default for the cost of building each patch
+(2026-11-29); a saved choice is kept.
 
 The scene is walked under the same shared lock the game's raycasts take. Not used together with
 Rendered Mesh Body Collision. Weapon and gear drops still use their own sampled ground.

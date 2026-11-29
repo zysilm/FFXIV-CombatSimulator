@@ -40,9 +40,14 @@ internal static class FfxivRagdollHost
             Log = ragdollLog,
             Scheduler = scheduler,
             Meshes = new FfxivMeshSource(boneService, actors, ragdollLog, scheduler),
+            PoseBoard = PoseBoard,
             Build = ThisBuild,
         };
     }
+
+    /// <summary>The one board every controller of the plugin publishes its written pose on and reads other ragdolled
+    /// characters from (mesh collider pieces, docs/MESH_COLLIDERS.md §3.3). Render thread only.</summary>
+    internal static readonly RagdollPoseBoard PoseBoard = new();
 
     /// <summary>This plugin build, for the library (compiled once): written into recordings (with the plugin's version);
     /// the build with the optional module also resets and restores the follow position per activation (the conditional
@@ -103,11 +108,38 @@ internal sealed unsafe class FfxivSkeletonPose : IHostSkeleton
         get
         {
             var skeleton = Access.CharBase->Skeleton;
-            return new RootTransform(
+            var root = new RootTransform(
                 new Vector3(skeleton->Transform.Position.X, skeleton->Transform.Position.Y, skeleton->Transform.Position.Z),
                 new Quaternion(skeleton->Transform.Rotation.X, skeleton->Transform.Rotation.Y,
                     skeleton->Transform.Rotation.Z, skeleton->Transform.Rotation.W),
                 new Vector3(skeleton->Transform.Scale.X, skeleton->Transform.Scale.Y, skeleton->Transform.Scale.Z));
+            // Read-only diagnostic (Camera/MountProbe.cs): the last root handed to the library for a watched draw object.
+            var watch = RootWatch;
+            if (watch != null) watch.Note((nint)Access.CharBase, root);
+            return root;
+        }
+    }
+
+    /// <summary>Set only while the mount probe runs (Camera/MountProbe.cs); null otherwise (one null check per read).</summary>
+    internal static RootReadWatch? RootWatch;
+
+    /// <summary>Remembers the last skeleton root the library read for up to two draw objects (rider, mount).</summary>
+    internal sealed class RootReadWatch
+    {
+        public nint TargetA;
+        public nint TargetB;
+        public RootTransform LastA;
+        public RootTransform LastB;
+        public int ReadsA;
+        public int ReadsB;
+        public long LastTicksA;
+        public long LastTicksB;
+
+        public void Note(nint charBase, RootTransform root)
+        {
+            if (charBase == nint.Zero) return;
+            if (charBase == TargetA) { LastA = root; ReadsA++; LastTicksA = Environment.TickCount64; }
+            else if (charBase == TargetB) { LastB = root; ReadsB++; LastTicksB = Environment.TickCount64; }
         }
     }
 
@@ -283,15 +315,9 @@ internal sealed unsafe class FfxivRagdollActor : IHostActors
         => Core.Services.ObjectTable.LocalPlayer is { } player && player.Address == actor ? player.GameObjectId : 0;
     public int GetObjectIndex(nint actor) => ((GameObject*)actor)->ObjectIndex;
 
-    public bool TryGetDrawScale(nint actor, out Vector3 scale)
-    {
-        scale = Vector3.One;
-        var gameObject = (GameObject*)actor;
-        if (gameObject->DrawObject == null) return false;
-        var s = gameObject->DrawObject->Scale;
-        scale = new Vector3(s.X, s.Y, s.Z);
-        return true;
-    }
+    /// <summary>The scale the character is rendered with (<see cref="FfxivRenderScale"/>): what the library converts
+    /// between world and model space with, builds the bodies with and writes the pose back with.</summary>
+    public bool TryGetDrawScale(nint actor, out Vector3 scale) => FfxivRenderScale.TryGet((GameObject*)actor, out scale);
 
     public void ReadAppearance(nint actor, Span<byte> customize, out int modelCharaId)
     {
@@ -374,6 +400,45 @@ internal sealed unsafe class FfxivColliderActors : IHostColliders
         if (sk == null) return false;
         position = new Vector3(sk->Transform.Position.X, sk->Transform.Position.Y, sk->Transform.Position.Z);
         rotation = new Quaternion(sk->Transform.Rotation.X, sk->Transform.Rotation.Y, sk->Transform.Rotation.Z, sk->Transform.Rotation.W);
+        return true;
+    }
+}
+
+/// <summary>
+/// The scale the game renders a character with. The render skeleton's root transform (<c>Skeleton-&gt;Transform</c>) is
+/// what the game multiplies the model pose by when it draws: its scale is the draw object's scale
+/// (<c>DrawObject.Scale</c>, which the NPC Scale effect writes) times the character's race / height scale
+/// (CharacterBase ModelScale, +0x2A4). <c>DrawObject.Scale</c> alone leaves the height scale out (a player of
+/// height scale 1.04 reads 1.00), so a ragdoll converted with it is drawn scaled by that factor about the skeleton
+/// root: ~3–4 cm off on a body lying near its feet, 13 cm into the ground for a rider whose root stays at the saddle.
+/// </summary>
+internal static unsafe class FfxivRenderScale
+{
+    /// <summary>The skeleton root's scale when the actor has a character draw object with a skeleton and a usable
+    /// scale; otherwise the draw object's scale (what was read before). False without a draw object.</summary>
+    public static bool TryGet(GameObject* actor, out Vector3 scale)
+    {
+        scale = Vector3.One;
+        if (actor == null || actor->DrawObject == null) return false;
+        var draw = actor->DrawObject;
+        if (draw->Object.GetObjectType() == FFXIVClientStructs.FFXIV.Client.Graphics.Scene.ObjectType.CharacterBase && TryGet((CharacterBase*)draw, out scale))
+            return true;
+        var s = draw->Scale;
+        scale = new Vector3(s.X, s.Y, s.Z);
+        return true;
+    }
+
+    /// <summary>The render skeleton root's scale, when there is a skeleton and its scale is finite and non-zero.</summary>
+    public static bool TryGet(CharacterBase* characterBase, out Vector3 scale)
+    {
+        scale = Vector3.One;
+        if (characterBase == null || characterBase->Skeleton == null) return false;
+        var t = characterBase->Skeleton->Transform.Scale;
+        var s = new Vector3(t.X, t.Y, t.Z);
+        if (!float.IsFinite(s.X) || !float.IsFinite(s.Y) || !float.IsFinite(s.Z) ||
+            MathF.Abs(s.X) < 1e-6f || MathF.Abs(s.Y) < 1e-6f || MathF.Abs(s.Z) < 1e-6f)
+            return false;
+        scale = s;
         return true;
     }
 }

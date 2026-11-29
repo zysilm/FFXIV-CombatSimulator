@@ -33,10 +33,12 @@ the replay references a public build of the plugin.
 
 - **Version 3** (from A2b): what the mesh source handed over is recorded as finished products (MeshProduct records:
   body surfaces, the reduced surfaces taken from them, weapon-contact surfaces, soft-tissue fits, other characters'
-  triangle soups, the hair rebuild flag, and the body surfaces carried into the activation), every wall-clock reading
-  but the frame's dt is a Clock record, and the Activate record ends with `followWasActive`. Everything is replayed and
-  compared, mesh paths included, except the label of another character's triangle soup (its name as the collider
-  provider lists it: only used in log lines and not recorded anywhere the replay could hand it back from).
+  collision surfaces (body surfaces of use 2, AdvancedRagdoll 0.1.0-beta.6), the hair rebuild flag, and the body
+  surfaces carried into the activation), every wall-clock reading but the frame's dt is a Clock record, and the
+  Activate record ends with `followWasActive`; the pose board reads of mesh collider pieces are PoseBoardRead records.
+  Everything is replayed and compared, mesh paths included. A recording that used the whole-mesh collider of library
+  0.1.0-beta.5 and before (an `actorTriangles` product, the retired "Accurate" collision shape) is refused: that path no
+  longer exists (32 of the 3-version recordings of 2026-11-14).
 - **Version 2** (the 55 gold recordings): read as before. The replay answers the hull fits (StructuralFits), the
   soft-tissue fits (from the bone definitions they became) and nothing else of the models; it refuses files that used
   mesh volumes, reduced surfaces, mesh colliders or hair samples. The comparison leaves out what version 3 added (the
@@ -78,7 +80,8 @@ did, recorded answers nobody asked for, and errors the controller logged.
 
 Until a version 3 recording with mesh paths exists, this checks the recorder and the replay on them without the game:
 a first run replays the recording with made-up models (`SyntheticMeshes.cs`: a box per bone as the body surface, the
-box as its reduced surface, a box as every other character's mesh collider) and the mesh settings forced on; a second
+box as its reduced surface, for another character a 16 x 30 x 16 cm box on each of its first twelve bones as the
+surface its mesh collider pieces are made of, and an empty pose board) and the mesh settings forced on; a second
 run replays the recording the first one wrote and must reproduce it bit for bit, inputs included. The line
 "synthetic mesh products" says which products were exercised. `--synthetic-colliders`: mesh colliders of other
 characters; `--synthetic-hair`: the same plus hair physics resting on the body surface (the local player's
@@ -121,7 +124,7 @@ user's recordings and do not go into the repository.
 ```
 ... RagdollReplay.dll <file | folder> --what-if <recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto>
         [--start-at 0|25|50|75|100] [--out folder] [--seconds 12] [--recorded-dt] [--only text]
-        [--set Field=value ...] [--label name]
+        [--set Field=value ...] [--label name] [--render-scale]
 ```
 
 Not a replay: nothing is compared bit for bit (`WhatIf.cs`). From a recording it takes the character (skeleton, scale,
@@ -137,12 +140,27 @@ times, to the end of the recording). One recording therefore gives standing, mid
   AdvancedRagdoll from 0.1.0-beta.5; the plugin's setting is "Death guidance", `docs/RAGDOLL_DEATH_GUIDANCE.md`). `--set Field=value` (repeatable) sets one of the library's guidance numbers (`PoseHoldTuning`) for
   the run; `--label name` writes the run into `<out>/<name>/` instead of `<out>/<profile>/`, so a variant can stand
   beside the profiles in the tables (`Tests/DeathShots guidance --profiles limp,hold-legs,<name>`).
+- Scale: the recorded draw-object scale, as the plugin's host answered before 2026-11-28; `--render-scale` answers the
+  skeleton root's scale instead (what the host answers since: the scale the game renders with, which includes the
+  race / height scale), for the comparison of the two on recordings whose two scales differ.
 - Ground: a downward ray the recording cast from the same place is answered as the game answered it (at the recorded
   start that is every ray, so the ground mesh is the recorded one); any other from the recorded ground triangles or
   the height field of all recorded hits (the same reconstruction as `Tests/DeathShots/Trajectory.cs` `RecordedWorld`).
-- Not restored: other characters' colliders, grabs and every other call from outside, hair, mesh volumes, weapon
-  strikes. The random source is seeded by the recording's name. A recording that never started physics has no hull
-  fits: its body is built from the default volumes.
+- Not restored: other characters' colliders (unless `--colliders`, below), grabs and every other call from outside,
+  hair, mesh volumes, weapon strikes. The random source is seeded by the recording's name. A recording that never
+  started physics has no hull fits: its body is built from the default volumes. A recording made with the private
+  module is skipped unless `--allow-private` (its extensions do not run here; the runs still compare with each other).
+- `--colliders [--board <recording>] [--sqpack <dir>] [--mesh on|off]` (`WhatIfColliders.cs`, docs/MESH_COLLIDERS.md
+  §4.3): the characters the controller was given as colliders (ActorList records) are restored, each posed every frame
+  as the recording read it (its ColliderBuild / ColliderFrame skeleton poses). `--board`: a recording of a character
+  driven by its own ragdoll in the same session (the player's mount on a mounted death), frame-aligned by render
+  frame number; its written poses (PoseOut, the frame before) answer the pose board. `--sqpack`: that character's
+  body model read offline from the game's data (a monster ModelChara, from its recording's Identity record), skinned
+  to its recorded skeleton (reference pose as bind pose) — the surface its mesh collider pieces are cut from; other
+  characters have no model offline and get capsule pieces. `--mesh` switches Exact character & mount collision on or off for
+  the run. The run then also prints (and writes into the `.wi` file as `colliderMetrics`) the pelvis height above the
+  ground over time, the largest body speed, and how deep body centres went into the board character's model as
+  drawn (generalized winding number, every sixth frame; soft tissue, cloth and hair bodies left out).
 - Output per run, in `<out>/<profile>/s<start>/` (default `%TEMP%\DeathGuidance\whatif`): `<recording>.dstraj` (the
   trajectory format of `--export-trajectories`, written from the recording the run itself made, which is then
   deleted) and `<recording>.wi`, "key=value" lines of what only the simulation knows (`PhysicsNumbers`: per joint
@@ -168,7 +186,9 @@ predictor of one particular death.
 No recording (`ConfigMigrationCheck.cs`). It reads the plugin's real `Configuration` the way Dalamud does, runs
 `Initialize` (nothing is saved) and checks: the retired `GuidedCollapse` object becomes `RagdollDeathGuidance` (on =
 Knee buckle, off = Limp) and is purged; a saved choice survives; "Reset All to Defaults" gives Limp; each choice
-reaches the library as its `RagdollTensionProfile` with `GuidedCollapseOptions.Enabled` off. With a file (only read)
+reaches the library as its `RagdollTensionProfile` with `GuidedCollapseOptions.Enabled` off; exact ground and weapon
+body-mesh collision are off for a new install and after the reset while a saved "on" is kept; the NPC collision shape
+after both NPC migrations for each saved flag state. With a file (only read)
 it prints what that saved configuration becomes. It lives here because this is the test project that loads the built
 plugin. Exit code 0 when every check passed.
 

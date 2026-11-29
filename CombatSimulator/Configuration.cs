@@ -248,6 +248,9 @@ public partial class Configuration : IPluginConfiguration
 
     // Ragdoll physics (Experimental)
     public bool EnableRagdoll { get; set; } = true;
+    // Mounted death: the player's own mount gets a ragdoll at the moment the player dies, and the player is
+    // visually dismounted (Ragdoll tab > Mounts & NPCs). Needs EnableRagdoll.
+    public bool EnableMountRagdoll { get; set; } = true;
     public float RagdollActivationDelay { get; set; } = 1.0f;
     // When physics takes over from the death animation: index into RagdollTrigger.Labels. 0 waits
     // RagdollActivationDelay seconds; the others find the moment from the animation or the fall.
@@ -258,8 +261,8 @@ public partial class Configuration : IPluginConfiguration
     // raycasts/triangles at activation, so default off.
     public bool ExtendTerrainDetection { get; set; } = false;
     // Build the ragdoll's ground from the game's own collision triangles instead of a 1 m grid of heights
-    // sampled from them. Follows steps, edges and props exactly; costs more when a patch is built.
-    public bool RagdollExactGroundCollision { get; set; } = true;
+    // sampled from them. Follows steps, edges and props exactly; costs more when a patch is built, so default off.
+    public bool RagdollExactGroundCollision { get; set; } = false;
     // Bodies in water get buoyancy and drag (WaterBuoyancy) and float on the game's water surfaces.
     public bool RagdollWaterBuoyancy { get; set; } = true;
     // Which liquid the water behaves as: index into WaterBuoyancy.LiquidLabels (0 water, 1 dense liquid).
@@ -336,9 +339,10 @@ public partial class Configuration : IPluginConfiguration
     public bool RagdollNpcCollision { get; set; } = true;
     public bool RagdollNpcCollisionAutoSize { get; set; } = true;
     public float RagdollNpcCollisionScale { get; set; } = 0.0001f;
-    // Fast = the per-bone capsule proxies that already exist for the ragdoll, nothing built at
-    // activation. Accurate = a skinned snapshot of the rendered mesh, more faithful but built at
-    // activation (may hitch).
+    // Ragdoll tab > Mounts & NPCs > "Exact character & mount collision" (a checkbox): BoneCapsule (off, the default) = a
+    // capsule per bone; Mesh (on) = the local player's ragdoll collides with other characters' rendered models, one
+    // triangle mesh per bone that follows the bone (docs/MESH_COLLIDERS.md). The saved value "Mesh" of the retired
+    // "Accurate" choice keeps meaning "on".
     public RagdollNpcCollisionMode RagdollNpcCollisionMode { get; set; } = RagdollNpcCollisionMode.BoneCapsule;
 
     /// <summary>
@@ -553,7 +557,7 @@ public partial class Configuration : IPluginConfiguration
         MigrateEnemyDismembermentDefaults();
         MigrateNpcCollisionMeshDefault();
         MigrateEnemyTacticsMeleeCap();
-        MigrateNpcCollisionConvexHullDefault(); // after the mesh default above: it overrides that verdict
+        MigrateNpcCollisionConvexHullDefault(); // forces bone capsule once; the mesh migration above only sets its flag
         NormalizeNpcCollisionMode();
         RagdollDeathGuidance = RagdollDeathGuidances.Clamp(RagdollDeathGuidance);
         MigrateRagdollLegModelRebuild();
@@ -829,6 +833,7 @@ public partial class Configuration : IPluginConfiguration
         nameof(PartyCompanionDeathRagdoll),
         nameof(NpcRagdollFineDetail),
         nameof(WeaponBodyMeshContacts),
+        nameof(EnableMountRagdoll),
     };
 
     /// <summary>
@@ -962,19 +967,17 @@ public partial class Configuration : IPluginConfiguration
     }
 
     /// <summary>
-    /// The skinned mesh is the default now: a corpse falling against a creature should meet the shape
-    /// the player can see, not a stack of capsules standing in for it.
-    ///
-    /// Only configs still sitting on the OLD default are moved. Anyone who went and picked a mode
-    /// deliberately picked it, and a change of default is no reason to overrule them.
+    /// Retired: this once moved bone-capsule configs onto the skinned mesh, but
+    /// <see cref="MigrateNpcCollisionConvexHullDefault"/> (added later, always run after this in the
+    /// same load) forces bone capsule on every config that reaches it with this flag unset, which
+    /// undid the move. Every build that has the later migration also ran this one first, so a saved
+    /// config with this flag unset always has the later flag unset too. Only the flag is set now, so
+    /// the NPC collision default no longer depends on the order of the two.
     /// </summary>
     private void MigrateNpcCollisionMeshDefault()
     {
         if (NpcCollisionMeshDefaultMigrated)
             return;
-
-        if (RagdollNpcCollisionMode == RagdollNpcCollisionMode.BoneCapsule)
-            RagdollNpcCollisionMode = RagdollNpcCollisionMode.Mesh;
 
         NpcCollisionMeshDefaultMigrated = true;
         Save();

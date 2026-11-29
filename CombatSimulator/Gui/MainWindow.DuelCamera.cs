@@ -74,6 +74,19 @@ public partial class MainWindow
                    "Ground line close / full body: low, the body on the bottom edge of the picture, the surroundings above it.\n" +
                    "Changing it while you are down eases the camera over to the new shot.");
 
+        var transition = Array.IndexOf(DeathShotTransitions.Choices, config.DuelDeathShotTransition);
+        ImGui.SetNextItemWidth(CameraItemWidth());
+        if (PresetCombo("Death transition##duelcam", DeathShotTransitions.Labels, Math.Max(0, transition), out var pickedTransition))
+        {
+            config.DuelDeathShotTransition = DeathShotTransitions.Choices[pickedTransition];
+            config.Save();
+        }
+        HelpMarker("How the camera goes from the fight to the death shot when you go down.\n" +
+                   "Default: the death shot takes over at once and moves in to its shot.\n" +
+                   "Focused: it takes over at once, but keeps your whole body in the picture while it falls, with room around it, then moves in once you lie still.\n" +
+                   "Focused (self): the same, framed tighter on your own body only: it fills the picture and the enemy is left out.\n" +
+                   "Delayed: the fight camera stays until the death pose holds (the death animation in its loop, or the ragdoll at rest), then the death shot takes over.");
+
         var grabbed = (int)config.DuelDeathShotGrabbed;
         ImGui.SetNextItemWidth(CameraItemWidth());
         if (PresetCombo("When grabbed##duelcam", DeathShotProfiles.GrabbedLabels, grabbed, out var pickedGrabbed))

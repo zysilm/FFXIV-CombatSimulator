@@ -133,6 +133,7 @@ internal sealed unsafe class CameraModule
             gameConfig,
             log);
         duelCameraDirector.CutsceneOwnsCamera = () => cutsceneShotDirector.OwnsCamera;
+        duelCameraDirector.DeathShotHoldsOff = () => deathShotDirector.HoldsOffForTheDeathPose;
         cutsceneShotDirector.HandingBack = () =>
         {
             deathShotDirector.ResumeNow();
@@ -158,6 +159,22 @@ internal sealed unsafe class CameraModule
             return duel || death || cutscene;
         };
         activeCameraController.PoseOverrideActive = () => cutsceneShotDirector.IsPlaying || deathShotDirector.IsRunning || duelCameraDirector.IsRunning;
+        activeCameraController.RiderRagdollActive = PlayerRagdolledAsRider;
+        // The culling-bounds gate encloses the bones as drawn after every bone writer (the ragdoll's write-back).
+        if (activeCameraController.CullingBounds is { } cullingBounds)
+            boneTransformService.OnPosePrepared += cullingBounds.CaptureDrawnPose;
+    }
+
+    /// <summary>The local player is dead in the simulation, their ragdoll is active, and their draw object is attached
+    /// to a mount (<c>Attach.ExecuteType == 3</c>: the skeleton root stays at the saddle while the body lies elsewhere).</summary>
+    private bool PlayerRagdolledAsRider()
+    {
+        if (!ragdollController.IsActive || combatEngine.State.PlayerState.IsAlive) return false;
+        if (Core.Services.ObjectTable.LocalPlayer is not { } player || player.Address == nint.Zero) return false;
+        var draw = ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)player.Address)->DrawObject;
+        if (draw == null || draw->Object.GetObjectType() != FFXIVClientStructs.FFXIV.Client.Graphics.Scene.ObjectType.CharacterBase)
+            return false;
+        return ((FFXIVClientStructs.FFXIV.Client.Graphics.Scene.CharacterBase*)draw)->Attach.ExecuteType == 3;
     }
 
     /// <summary>The ragdoll of a body: the player's, or an enemy's / ally's death ragdoll.</summary>

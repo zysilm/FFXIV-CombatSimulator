@@ -17,77 +17,11 @@ using Lumina.Data.Parsing;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// Raw model files (moved here from RagdollController.cs in stage A2b, unchanged): the validated MDL parser, the
-// skinned-triangle reader of other characters' mesh colliders, and the helpers the other model readers share.
+// Raw model files (moved here from RagdollController.cs in stage A2b, unchanged): the validated MDL parser and
+// the helpers the model readers share.
 internal sealed unsafe partial class FfxivMeshSource
 {
-    // The game-reading half of the controller's BuildMeshCollision: the character's skinned models as one
-    // triangle soup. The controller warns and builds the shape; exceptions outside a single slot reach its catch.
-    private const int MeshCollisionMaxTriangles = 8000;
-    private const int MeshCollisionPreferredLod = 0; // LOD0: matches the on-screen silhouette exactly (Low LOD shrank/coarsened the collision hull).
-
-    public bool TryCollectActorTriangles(nint address, IHostSkeleton skeleton, string label, bool verboseLog,
-        List<Triangle> triangles, out int loadedModels, out int processedMeshes)
-    {
-        loadedModels = 0;
-        processedMeshes = 0;
-        var ns = FfxivSkeletonPose.Of(skeleton);
-        if (!TryBuildSkinDeltas(ns, out var skinDeltas))
-            return false;
-
-        var slotCount = Math.Clamp(ns.CharBase->SlotCount, 0, 32);
-        for (int slot = 0; slot < slotCount && triangles.Count < MeshCollisionMaxTriangles; slot++)
-        {
-            var renderModel = ns.CharBase->Models == null ? null : ns.CharBase->Models[slot];
-            if (renderModel == null || renderModel->ModelResourceHandle == null)
-                continue;
-
-            var resourceHandle = (ResourceHandle*)renderModel->ModelResourceHandle;
-            var modelPath = resourceHandle->FileName.ToString();
-            if (string.IsNullOrWhiteSpace(modelPath) ||
-                !modelPath.EndsWith(".mdl", StringComparison.OrdinalIgnoreCase))
-                continue;
-
-            try
-            {
-                var mdl = Services.DataManager.GameData.GetFile<MdlFile>(modelPath);
-                if (mdl == null)
-                {
-                    log.Warning($"RagdollController: {label} mesh collision slot {slot} '{modelPath}' returned null MdlFile");
-                    continue;
-                }
-
-                loadedModels++;
-                var beforeMeshes = processedMeshes;
-                var beforeTriangles = triangles.Count;
-                processedMeshes += AppendSkinnedMdlTriangles(modelPath, MeshCollisionMdlData.FromMdlFile(mdl), ns, skinDeltas, triangles, verboseLog);
-                if (verboseLog)
-                {
-                    log.Info($"RagdollController: {label} mesh slot {slot} '{modelPath}' geometry-only mdl: meshes={processedMeshes - beforeMeshes}, triangles={triangles.Count - beforeTriangles}");
-                }
-            }
-            catch (Exception ex)
-            {
-                var rawData = TryGetRawFileData(modelPath);
-                string? rawParseError = null;
-                if (rawData != null &&
-                    TryParseRawMdlCollisionData(rawData, out var rawMdl, out rawParseError))
-                {
-                    loadedModels++;
-                    var beforeMeshes = processedMeshes;
-                    var beforeTriangles = triangles.Count;
-                    processedMeshes += AppendSkinnedMdlTriangles(modelPath, rawMdl, ns, skinDeltas, triangles, verboseLog);
-                    log.Warning($"RagdollController: {label} mesh collision mdl parser failed for slot {slot} '{modelPath}' ({ex.GetType().Name}: {ex.Message}), raw geometry fallback used: meshes={processedMeshes - beforeMeshes}, triangles={triangles.Count - beforeTriangles}");
-                }
-                else
-                {
-                    var rawLength = rawData?.Length ?? -1;
-                    log.Warning(ex, $"RagdollController: {label} mesh collision failed to load mdl slot {slot} '{modelPath}' (rawBytes={(rawLength >= 0 ? rawLength.ToString() : "unavailable")}, rawFallback={rawParseError ?? "unavailable"})");
-                }
-            }
-        }
-        return true;
-    }
+    private const int MeshCollisionPreferredLod = 0; // LOD0: matches the on-screen silhouette exactly.
 
     private bool TryLoadMeshCollisionMdlData(string label, int slot, string modelPath, out MeshCollisionMdlData mdl)
     {
@@ -129,11 +63,14 @@ internal sealed unsafe partial class FfxivMeshSource
     }
 
     /// <summary>
-    /// The scale a character is drawn with, read straight from the game, for the model readers here. The ragdoll's
-    /// GetCharacterScale and the dropped-weapon simulation (stage A5) read the same through their hosts.
+    /// The scale a character is drawn with, read straight from the game, for the model readers here: the render
+    /// skeleton root's scale (<see cref="FfxivRenderScale"/>, the draw object's scale times the height scale). The
+    /// ragdoll's GetCharacterScale and the dropped-weapon simulation (stage A5) read the same through their hosts.
     /// </summary>
     internal static Vector3 GetCharacterScale(nint address, SkeletonAccess ns)
     {
+        if (FfxivRenderScale.TryGet(ns.CharBase, out var renderScale))
+            return renderScale;
         if (address != nint.Zero)
         {
             var gameObject = (GameObject*)address;
@@ -216,173 +153,6 @@ internal sealed unsafe partial class FfxivMeshSource
             Strings = mdl.Strings ?? Array.Empty<byte>(),
             ExtraLodEnabled = mdl.ModelHeader.ExtraLodEnabled,
         };
-    }
-
-    private int AppendSkinnedMdlTriangles(
-        string modelPath,
-        MeshCollisionMdlData mdl,
-        SkeletonAccess ns,
-        Matrix4x4[] skinDeltas,
-        List<Triangle> triangles,
-        bool verboseLog)
-    {
-        if (!TrySelectMdlLod(mdl, out var lodIndex, out var lod))
-        {
-            log.Warning($"RagdollController: mesh collision '{modelPath}' has no usable LOD");
-            return 0;
-        }
-
-        if (mdl.Data.Length == 0 || mdl.Meshes.Length == 0 || mdl.VertexDeclarations.Length == 0 ||
-            mdl.BoneTables.Length == 0 || mdl.BoneNameOffsets.Length == 0 || mdl.Strings.Length == 0)
-        {
-            log.Warning($"RagdollController: mesh collision '{modelPath}' has incomplete MdlFile data");
-            return 0;
-        }
-        if (mdl.FileHeader.VertexOffset == null || mdl.FileHeader.VertexBufferSize == null ||
-            mdl.FileHeader.IndexOffset == null || mdl.FileHeader.IndexBufferSize == null ||
-            lodIndex >= mdl.FileHeader.VertexOffset.Length || lodIndex >= mdl.FileHeader.VertexBufferSize.Length ||
-            lodIndex >= mdl.FileHeader.IndexOffset.Length || lodIndex >= mdl.FileHeader.IndexBufferSize.Length)
-        {
-            log.Warning($"RagdollController: mesh collision '{modelPath}' has incomplete LOD{lodIndex} buffer header");
-            return 0;
-        }
-
-        if (!TryGetIntRange(mdl.FileHeader.VertexOffset[lodIndex], mdl.FileHeader.VertexBufferSize[lodIndex], mdl.Data.Length, out _, out _) ||
-            !TryGetIntRange(mdl.FileHeader.IndexOffset[lodIndex], mdl.FileHeader.IndexBufferSize[lodIndex], mdl.Data.Length, out _, out _))
-        {
-            log.Warning($"RagdollController: mesh collision '{modelPath}' LOD{lodIndex} buffer ranges are outside file data");
-            return 0;
-        }
-
-        var processedMeshIndices = new HashSet<int>();
-        var processedMeshes = 0;
-        processedMeshes += AppendSkinnedMdlMeshRange(modelPath, mdl, lodIndex, lod.MeshIndex, lod.MeshCount,
-            ns, skinDeltas, triangles, processedMeshIndices, verboseLog);
-
-        if (mdl.ExtraLodEnabled && lodIndex < mdl.ExtraLods.Length)
-        {
-            var extra = mdl.ExtraLods[lodIndex];
-            processedMeshes += AppendSkinnedMdlMeshRange(modelPath, mdl, lodIndex, extra.GlassMeshIndex, extra.GlassMeshCount,
-                ns, skinDeltas, triangles, processedMeshIndices, verboseLog);
-            processedMeshes += AppendSkinnedMdlMeshRange(modelPath, mdl, lodIndex, extra.MaterialChangeMeshIndex, extra.MaterialChangeMeshCount,
-                ns, skinDeltas, triangles, processedMeshIndices, verboseLog);
-            processedMeshes += AppendSkinnedMdlMeshRange(modelPath, mdl, lodIndex, extra.CrestChangeMeshIndex, extra.CrestChangeMeshCount,
-                ns, skinDeltas, triangles, processedMeshIndices, verboseLog);
-        }
-
-        return processedMeshes;
-    }
-
-    private int AppendSkinnedMdlMeshRange(
-        string modelPath,
-        MeshCollisionMdlData mdl,
-        int lodIndex,
-        ushort meshStart,
-        ushort meshCount,
-        SkeletonAccess ns,
-        Matrix4x4[] skinDeltas,
-        List<Triangle> triangles,
-        HashSet<int> processedMeshIndices,
-        bool verboseLog)
-    {
-        if (meshCount == 0)
-            return 0;
-
-        var meshEnd = Math.Min(mdl.Meshes.Length, meshStart + meshCount);
-        var processedMeshes = 0;
-        for (int meshIndex = meshStart; meshIndex < meshEnd && triangles.Count < MeshCollisionMaxTriangles; meshIndex++)
-        {
-            if (!processedMeshIndices.Add(meshIndex))
-                continue;
-            if (AppendSkinnedMdlMeshTriangles(modelPath, mdl, lodIndex, meshIndex, ns, skinDeltas, triangles, verboseLog))
-                processedMeshes++;
-        }
-
-        return processedMeshes;
-    }
-
-    private bool AppendSkinnedMdlMeshTriangles(
-        string modelPath,
-        MeshCollisionMdlData mdl,
-        int lodIndex,
-        int meshIndex,
-        SkeletonAccess ns,
-        Matrix4x4[] skinDeltas,
-        List<Triangle> triangles,
-        bool verboseLog)
-    {
-        if (meshIndex < 0 || meshIndex >= mdl.Meshes.Length || meshIndex >= mdl.VertexDeclarations.Length)
-            return false;
-
-        var mesh = mdl.Meshes[meshIndex];
-        if (mesh.VertexCount == 0 || mesh.IndexCount < 3)
-            return false;
-
-        var localToHavok = BuildMdlMeshBoneMap(mdl, mesh, ns, verboseLog);
-        return AppendSkinnedMdlMeshTriangles(modelPath, mdl, lodIndex, meshIndex, localToHavok, skinDeltas, triangles, verboseLog);
-    }
-
-    private bool AppendSkinnedMdlMeshTriangles(
-        string modelPath,
-        MeshCollisionMdlData mdl,
-        int lodIndex,
-        int meshIndex,
-        int[] localToHavok,
-        Matrix4x4[] skinDeltas,
-        List<Triangle> triangles,
-        bool verboseLog)
-    {
-        if (meshIndex < 0 || meshIndex >= mdl.Meshes.Length || meshIndex >= mdl.VertexDeclarations.Length)
-            return false;
-
-        var mesh = mdl.Meshes[meshIndex];
-        if (mesh.VertexCount == 0 || mesh.IndexCount < 3)
-            return false;
-
-        var skinnedVertices = new Vector3[mesh.VertexCount];
-        for (int i = 0; i < skinnedVertices.Length; i++)
-        {
-            var vertex = ReadMdlCollisionVertex(mdl.Data, mdl.FileHeader.VertexOffset[lodIndex],
-                mesh, mdl.VertexDeclarations[meshIndex], i);
-            skinnedVertices[i] = SkinVertex(vertex, localToHavok, skinDeltas);
-        }
-
-        var indexByteOffset = (ulong)mdl.FileHeader.IndexOffset[lodIndex] + ((ulong)mesh.StartIndex * 2UL);
-        var indexByteLength = (ulong)mesh.IndexCount * 2UL;
-        if (!TryGetIntRange(indexByteOffset, indexByteLength, mdl.Data.Length, out var indexStart, out _))
-        {
-            if (verboseLog)
-                log.Warning($"RagdollController: mesh collision '{modelPath}' mesh {meshIndex} index range outside file data");
-            return false;
-        }
-
-        var indexData = mdl.Data.AsSpan(indexStart, checked((int)indexByteLength));
-        for (int i = 0; i + 2 < mesh.IndexCount && triangles.Count < MeshCollisionMaxTriangles; i += 3)
-        {
-            var ia = ReadUInt16(indexData, i * 2);
-            var ib = ReadUInt16(indexData, (i + 1) * 2);
-            var ic = ReadUInt16(indexData, (i + 2) * 2);
-            if (ia >= skinnedVertices.Length || ib >= skinnedVertices.Length || ic >= skinnedVertices.Length)
-                continue;
-
-            var a = skinnedVertices[ia];
-            var b = skinnedVertices[ib];
-            var c = skinnedVertices[ic];
-            if (!IsFinite(a) || !IsFinite(b) || !IsFinite(c))
-                continue;
-            if (Vector3.Cross(b - a, c - a).LengthSquared() < 1e-8f)
-                continue;
-
-            // Reverse the model's triangle winding. BEPU meshes are one-sided (a body only
-            // collides with a triangle's front face). FFXIV model geometry is authored in a
-            // left-handed space, so feeding its raw winding into BEPU's right-handed normal
-            // convention points every face INWARD — the ragdoll then falls straight through
-            // the mount's outer shell and catches on the interior. Swapping b/c flips the
-            // normals outward so the corpse rests on the surface.
-            triangles.Add(new Triangle(a, c, b));
-        }
-
-        return true;
     }
 
     private int[] BuildMdlMeshBoneMap(MeshCollisionMdlData mdl, MdlStructs.MeshStruct mesh, SkeletonAccess ns, bool verboseLog)

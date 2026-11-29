@@ -84,6 +84,10 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     /// <summary>True while a cutscene shot holds the camera (not while it blends out): the duel camera waits.</summary>
     public Func<bool>? CutsceneOwnsCamera { get; set; }
 
+    /// <summary>True while the player is down and the death shot's transition holds it off (DeathShotDirector
+    /// .HoldsOffForTheDeathPose): a running duel camera keeps the picture until it lets go.</summary>
+    public Func<bool>? DeathShotHoldsOff { get; set; }
+
     // ---- state ----
     private State state = State.Idle;
     private bool failed;
@@ -290,9 +294,10 @@ public sealed unsafe class DuelCameraDirector : IDisposable
             off = "no player";
             blend = false;
         }
-        if (off == null && !combatEngine.State.PlayerState.IsAlive)
+        if (off == null && !combatEngine.State.PlayerState.IsAlive && !(state == State.Running && DeathShotHoldsOff?.Invoke() == true))
         {
-            // The automatic death shot takes it from here, from the picture as it is.
+            // The automatic death shot takes it from here, from the picture as it is. (Its "Delayed" transition holds
+            // it off until the death pose holds: a duel camera that is running keeps the picture until then.)
             off = "the player is down";
             blend = false;
         }
@@ -506,7 +511,9 @@ public sealed unsafe class DuelCameraDirector : IDisposable
 
     private void Step(FFXIVClientStructs.FFXIV.Client.Game.Camera* game, nint playerAddress, float dt)
     {
-        if (!ReadSubject(playerAddress, false, ref playerHead, out var player))
+        // (A player who is down is read as a fallen fighter is: only while the death shot's "Delayed" transition
+        // leaves the picture to this camera.)
+        if (!ReadSubject(playerAddress, !combatEngine.State.PlayerState.IsAlive, ref playerHead, out var player))
         {
             // Nothing to solve from this frame (the model is being redrawn): the last pose stays.
             Submit();
