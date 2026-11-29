@@ -38,7 +38,9 @@ public unsafe partial class DismembermentController : IDisposable
 {
     private readonly BoneTransformService boneService;
     private readonly GlamourerIpc glamourerIpc;
-    private readonly AnimationController animationController;
+    // Plays the combat death animation on a severed head's clone (the combat simulator's AnimationController); null:
+    // the clone keeps the pose it was spawned in.
+    private readonly Action<nint>? playCloneDeathAnimation;
     private readonly IObjectTable objectTable;
     private readonly Configuration config;
     // What the local simulation's contact callbacks read on the physics worker threads: a copy of the
@@ -500,11 +502,11 @@ public unsafe partial class DismembermentController : IDisposable
     };
 
     public DismembermentController(BoneTransformService boneService, GlamourerIpc glamourerIpc,
-        AnimationController animationController, IObjectTable objectTable, Configuration config, IPluginLog log)
+        Action<nint>? playCloneDeathAnimation, IObjectTable objectTable, Configuration config, IPluginLog log)
     {
         this.boneService = boneService;
         this.glamourerIpc = glamourerIpc;
-        this.animationController = animationController;
+        this.playCloneDeathAnimation = playCloneDeathAnimation;
         this.objectTable = objectTable;
         this.config = config;
         this.log = log;
@@ -700,6 +702,8 @@ public unsafe partial class DismembermentController : IDisposable
         var dt = (float)bodyHideClock.Elapsed.TotalSeconds;
         bodyHideClock.Restart();
         if (bodyHides.Count == 0) return;
+        // Writes bone scales into the bodies; the game frees actors during an area change (Core.AreaChange).
+        if (Core.AreaChange.InProgress) return;
 
         for (var i = bodyHides.Count - 1; i >= 0; i--)
         {
@@ -921,6 +925,13 @@ public unsafe partial class DismembermentController : IDisposable
 
     public void RemoveAll()
     {
+        ProcessDeferredNativeDespawns();
+        if (deferredNativeDespawns.Count > 0 && objectTable.LocalPlayer == null && !Core.AreaChange.InProgress)
+        {
+            // Logged out / closing with teardowns still waiting: the game frees those actors itself.
+            foreach (var c in deferredNativeDespawns) allocatedIndices.Remove(c.ObjectIndex);
+            deferredNativeDespawns.Clear();
+        }
         pending.Clear();
         bodyHides.Clear();
         if (clones.Count == 0)
@@ -944,6 +955,18 @@ public unsafe partial class DismembermentController : IDisposable
             attachmentFrameDt = Math.Clamp(elapsed, 0f, 0.1f);
 
             TickCloneSlotCooldowns();
+            ProcessDeferredNativeDespawns();
+
+            // Everything below reads and writes the clones' and their sources' native memory (skeletons, model poses,
+            // draw objects) and spawns new actors. During an area change the game tears that memory down before
+            // TerritoryChanged fires and our cleanup runs, so the whole pipeline waits (pending delays, the physics
+            // accumulator and the clones stay as they are) until the world is safe again (RagdollSystem c9e0037).
+            if (!Core.AreaChange.WorldSafeForNativeWrites)
+            {
+                if ((clones.Count > 0 || pending.Count > 0) && Core.AreaChange.InProgress)
+                    Core.AreaChange.NoteSkipped("separated parts and armour pieces paused");
+                return;
+            }
 
             // Pending spawns: at once, or (timing "On ragdoll activated") the instant physics takes the
             // body over, whatever start moment the ragdoll uses.
@@ -1461,7 +1484,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (IsHeadLimb(c.LimbRootBone) && c.GearKeepModelSlot < 0)
         {
             c.KeepTimelineRunning = true;
-            animationController.PlayDeathAnimationOnActor((Character*)c.Chara, forceCombatDeath: true);
+            playCloneDeathAnimation?.Invoke((nint)c.Chara);
         }
         log.Info($"Dismember: clone idx={c.ObjectIndex} drawn (settling)");
     }
@@ -7505,23 +7528,61 @@ public unsafe partial class DismembermentController : IDisposable
         return -1;
     }
 
+    // Clones whose native teardown (restore the hidden pointers, delete the actor) had to wait because an area change
+    // was in progress when they were despawned. Retried from the render frame once the world is safe again. Their
+    // allocatedIndices entry stays until then, so the slot is not handed to a new clone while the old actor may still
+    // be in the object table (RagdollSystem c9e0037).
+    private readonly List<Clone> deferredNativeDespawns = new();
+
+    /// <summary>Restores the clone's nulled model / material pointers (so the game's destructor frees them) and deletes
+    /// the actor. Only while <see cref="Core.AreaChange.WorldSafeForNativeWrites"/>.</summary>
+    private void FinishNativeDespawn(Clone c)
+    {
+        if (c.GearHiddenMaterials != null) RestoreHiddenMaterials(c);
+        if (c.GearHiddenModels != null) RestoreHiddenModels(c);
+
+        var clientObjMgr = ClientObjectManager.Instance();
+        if (clientObjMgr != null && c.ObjectIndex >= 0)
+        {
+            if (c.Chara != null) ((GameObject*)c.Chara)->DisableDraw();
+            clientObjMgr->DeleteObjectByIndex((ushort)c.ObjectIndex, 0);
+        }
+    }
+
+    /// <summary>The native teardown of clones despawned during an area change, once the world is safe. A clone whose slot
+    /// no longer holds it (the game removed it with the area) is only forgotten: nothing of it is touched.</summary>
+    private void ProcessDeferredNativeDespawns()
+    {
+        if (deferredNativeDespawns.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+
+        var clientObjMgr = ClientObjectManager.Instance();
+        int finished = 0, gone = 0;
+        foreach (var c in deferredNativeDespawns)
+        {
+            try
+            {
+                var stillOurs = clientObjMgr != null && c.ObjectIndex >= 0 && c.Chara != null &&
+                                (nint)clientObjMgr->GetObjectByIndex((ushort)c.ObjectIndex) == (nint)c.Chara;
+                if (stillOurs) { FinishNativeDespawn(c); finished++; }
+                else gone++;
+            }
+            catch (Exception ex)
+            {
+                log.Warning(ex, $"Dismember: deferred despawn clone idx={c.ObjectIndex} failed");
+            }
+            allocatedIndices.Remove(c.ObjectIndex);
+            CooldownCloneSlot(c.ObjectIndex);
+        }
+        log.Info($"Ragdoll: area change over — {finished} deferred clone(s) deleted, {gone} already gone with the area");
+        deferredNativeDespawns.Clear();
+    }
+
     private void DespawnClone(Clone c)
     {
         c.GearOperation?.Cancel();
+        var deferred = false;
         try
         {
-            // Only touch the clone's draw-object memory while the session is alive. At logout
-            // and shutdown the game frees the draw objects before our cleanup runs, and the
-            // restore walk (GetKeptModel → Materials) on the freed model is an uncatchable AV
-            // — it produced a crash dump from exactly this line during HandleLoggedOut.
-            var worldAlive = Core.Services.ObjectTable.LocalPlayer != null;
-            if (worldAlive)
-            {
-                // Put the nulled model/material pointers back so the game's destructor frees them.
-                if (c.GearHiddenMaterials != null) RestoreHiddenMaterials(c);
-                if (c.GearHiddenModels != null) RestoreHiddenModels(c);
-            }
-
             if (simulation != null)
             {
                 UnregisterPcCollisionBodies(c);
@@ -7560,20 +7621,38 @@ public unsafe partial class DismembermentController : IDisposable
             c.GearRagdollRig = null;
             c.GearGarmentRig = null;
 
-            // Same session-alive gate for the actor itself.
-            var clientObjMgr = ClientObjectManager.Instance();
-            if (clientObjMgr != null && c.ObjectIndex >= 0 && worldAlive)
+            // Only touch the clone's draw-object memory (and delete the actor) while the session is alive and no
+            // area change is tearing objects down. At logout and shutdown the game frees the draw objects before our
+            // cleanup runs, and the restore walk (GetKeptModel → Materials) on the freed model is an uncatchable AV —
+            // it produced a crash dump from exactly this line during HandleLoggedOut; during a teleport / Return
+            // LocalPlayer stays non-null while the same happens (RagdollSystem 37424b7). During an area change the
+            // teardown waits for a safe frame (ProcessDeferredNativeDespawns) rather than leaving a half-torn-down
+            // actor in the object table; at logout / close the game frees everything itself.
+            if (!Core.AreaChange.WorldSafeForNativeWrites)
             {
-                if (c.Chara != null) ((GameObject*)c.Chara)->DisableDraw();
-                clientObjMgr->DeleteObjectByIndex((ushort)c.ObjectIndex, 0);
+                if (Core.AreaChange.InProgress && c.ObjectIndex >= 0)
+                {
+                    deferred = true;
+                    deferredNativeDespawns.Add(c);
+                    Core.AreaChange.NoteSkipped("clone teardown deferred to a safe frame");
+                }
+                return;
             }
+
+            FinishNativeDespawn(c);
         }
         catch (Exception ex)
         {
             log.Warning(ex, $"Dismember: despawn clone idx={c.ObjectIndex} failed");
         }
-        allocatedIndices.Remove(c.ObjectIndex);
-        CooldownCloneSlot(c.ObjectIndex);
+        finally
+        {
+            if (!deferred)
+            {
+                allocatedIndices.Remove(c.ObjectIndex);
+                CooldownCloneSlot(c.ObjectIndex);
+            }
+        }
     }
 
     private (StaticHandle, TypedIndex) CreateTerrainPatch(float centerX, float centerZ, float aboveY)

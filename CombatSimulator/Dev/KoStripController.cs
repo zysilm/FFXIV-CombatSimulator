@@ -215,6 +215,9 @@ public unsafe class KoStripController : IDisposable
     /// <summary>Strip now, ignoring the once-per-actor guard (manual test button).</summary>
     public void StripNow(nint characterAddress) => DoStrip(characterAddress, other: false);
 
+    /// <summary>A knockout waits for its ragdoll, or a detachment waits for its pieces to load.</summary>
+    public bool HasWork => awaitingRagdoll.Count > 0 || preparedStrips.Count > 0;
+
     public void Tick(float deltaTime)
     {
         TickAwaitingRagdoll(deltaTime);

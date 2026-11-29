@@ -360,6 +360,7 @@
 ### 2026-11-29 批次
 
 - [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
+- [ ] **换区不崩**（分支 `fix/territory-change-crashes`，移植 RagdollSystem `37424b7`/`5c3d9dc`/`c9e0037`②；共用判断 `Core/AreaChange.cs`）：布娃娃中（玩家死后倒地）且 Ragdoll 页签 → Armor Detachment 有护甲脱落 / 半脱挂件在场时，传送、返回（Return）、退出副本都不崩；几秒后（过去的崩溃落在换区后 2–4 s）也不崩。日志：换区时出现 `Ragdoll: area change — separated parts and armour pieces paused` / `ragdoll steps paused` / `clone teardown deferred to a safe frame` / `character writes skipped`（各至多每 5 s 一行），换区结束后一行 `Ragdoll: area change over — N deferred clone(s) deleted, M already gone with the area`。另看：换区后玩家动画正常（不卡在定格——换区中跳过了恢复动画速度）；新区里没有残留的脱落装备；平时（不换区）脱落、分离、武器掉落、尸体布娃娃与以前一样。
 
 ## 5. 搁置与未完成
 

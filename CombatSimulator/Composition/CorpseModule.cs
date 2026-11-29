@@ -80,7 +80,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public void CreatePlayerBody(IObjectTable objectTable)
     {
         mountRagdolls = new MountRagdolls(m.Config, boneTransformService, log, () => devExperimental);
-        ragdollController = new RagdollController(boneTransformService, npcSelector, movementBlockHook, m.Config, log, GetPlayerCollisionAddresses);
+        ragdollController = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPlayerCollisionAddresses);
         ragdollController.RunAnimatedHair = true;
         weaponDropController = new WeaponDropController(boneTransformService, m.Config, log, ragdollController);
         playerWeaponVisibilityController = new Effects.PlayerWeaponVisibilityController(m.Config, objectTable, boneTransformService);
@@ -96,7 +96,9 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public void CreateLimbsAndArmor(IDalamudPluginInterface pluginInterface, IObjectTable objectTable)
     {
         RagdollRecordingSession.Configure(System.IO.Path.Combine(pluginInterface.GetPluginConfigDirectory(), "ragdoll-rec"), new Animation.Hosting.DalamudRagdollLog(log));
-        dismembermentController = new DismembermentController(boneTransformService, glamourerIpc, animationController, objectTable, m.Config, log);
+        dismembermentController = new DismembermentController(boneTransformService, glamourerIpc,
+            clone => animationController.PlayDeathAnimationOnActor((FFXIVClientStructs.FFXIV.Client.Game.Character.Character*)clone, forceCombatDeath: true),
+            objectTable, m.Config, log);
         dismembermentController.PlayerRagdollController = ragdollController;
         dismembermentController.EnemyNpcIdentityResolver = address =>
         {
@@ -185,7 +187,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
 
         var partyMode = config.EnableCombatCompanions;
         var controller = partyMode
-            ? new RagdollController(boneTransformService, npcSelector, movementBlockHook, m.Config, log, GetPartyCollisionAddresses)
+            ? new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPartyCollisionAddresses)
             : new RagdollController(boneTransformService, m.Config, log);
 
         IReadOnlyList<string> bones = Array.Empty<string>();
@@ -268,7 +270,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
 
         log.Info($"Companion death ragdoll: activating for 0x{address:X}");
 
-        var controller = new RagdollController(boneTransformService, npcSelector, movementBlockHook, m.Config, log, GetPartyCollisionAddresses);
+        var controller = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPartyCollisionAddresses);
         controller.SetDismemberedBones(Array.Empty<string>());
         // Shares the enemy stagger budget — a wipe drops companions alongside enemies, and they are
         // the same kind of load. See ActivateNpcDeathRagdoll.
@@ -287,6 +289,13 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
                 npcRagdollStaggerBudget + NpcRagdollActivationStagger, NpcRagdollMaxStagger);
         }
         npcRagdolls[address] = controller;
+    }
+
+    /// <summary>A ragdoll's per-bone collision candidates: the combat targets (enemies) of the selector.</summary>
+    private void AddCombatTargets(List<ColliderCandidate> destination)
+    {
+        foreach (var npc in npcSelector.SelectedNpcs)
+            destination.Add(new ColliderCandidate(npc.Address, npc.BattleChara != null, npc.Name));
     }
 
     /// <summary>The player's ragdoll's collision actors: the party list, noted by the read-only mounted-death
