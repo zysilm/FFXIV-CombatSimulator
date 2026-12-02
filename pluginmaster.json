@@ -14,11 +14,11 @@
       "other"
     ],
     "LoadPriority": 0,
-    "AssemblyVersion": "3.0.1.0",
+    "AssemblyVersion": "3.0.1.1",
     "InternalName": "RagdollSystem",
-    "DownloadLinkInstall": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
-    "DownloadLinkUpdate": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
-    "DownloadLinkTesting": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.0/RagdollSystem.zip",
+    "DownloadLinkInstall": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.1/RagdollSystem.zip",
+    "DownloadLinkUpdate": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.1/RagdollSystem.zip",
+    "DownloadLinkTesting": "https://github.com/zysilm/RagdollSystem/releases/download/v3.0.1.1/RagdollSystem.zip",
     "DalamudApiLevel": 15
   },
   {
