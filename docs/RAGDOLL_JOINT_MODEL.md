@@ -1,0 +1,138 @@
+# Ragdoll joint model: frames and range of motion
+
+How the ragdoll decides where a joint's limits sit, and what is still open. This replaces the old
+"D → B → C → A" overhaul plan (deleted from the repository root in 0d9a587); what became of that plan is in §5.
+
+The code is in the AdvancedRagdoll library (`Ragdoll.Joints.cs`, `Ragdoll.RigBuild.cs`); the numbers are in
+`CombatSimulator/Animation/FfxivHumanoidProfile.cs` (`BoneDefinitions`, `RangeOfMotion`, `HingeFrameTargets`).
+
+## 1. The problem this solves
+
+A ragdoll takes over a body in whatever pose the death animation left it: standing, mid-fall, or already lying.
+Two things used to be built from that moment's pose or from the world:
+
+- With the anatomical range of motion **off** (the default), every ball joint's cone and twist range is centred
+  on the hand-off pose. A shoulder handed over raised 100 degrees may then swing a further 77 degrees (its
+  cone) in any direction, including straight through its real limit.
+- With it **on**, the limits were anatomical, but their directions came from the character's facing yaw and from
+  world up: "forward" was the flattened facing direction, "down" was world down. That is only the body's own
+  forward and down while the body is upright. For a body handed over lying down, the caps pointed the wrong way
+  and the solver had to tear the pose apart on the first step. Measured on 9 player recordings started lying:
+  peak energy 1800 (median) against 20 with the option off, 61 energy spikes against 6, torso 78 degrees away
+  from the hand-off pose, clavicle twisted 98 degrees.
+
+## 2. Joint frames
+
+Every joint has a frame carried by its **parent bone**, built from the skeleton's reference pose:
+
+```
+carry       = parentLive * inverse(parentReference)      // how the parent bone has turned since the reference pose
+Forward/Up/Lateral = carry applied to the skeleton's forward / up / lateral axes
+restChild   = carry * childReference                     // where the child sits when the joint is at rest
+RestToLive  = childLive * inverse(restChild)             // how far the joint is from rest right now
+RestSegment = the child's segment direction, turned back by RestToLive
+Side        = which side of the midline the joint is on in the reference pose
+```
+
+`JointModel.ResolveJointFrame` builds it once per joint at activation. Nothing in it reads the facing yaw or the
+world axes, so a limit means the same thing standing, falling, lying, or upside down. A bone with no reference
+pose (a generic skeleton) falls back to the skeleton root's axes, with rest = the hand-off pose.
+
+Limits built from the frame, when the option is on:
+
+| Joint | Swing | Twist |
+|---|---|---|
+| Hip, shoulder (entries in `RangeOfMotion`) | per-direction caps (flexion / extension / abduction / adduction, plus four diagonals) along the frame's forward and lateral-out axes; a bounding cone around the frame's "down" | table range, zero at the reference pose |
+| Hip only | kneecap-facing caps (internal / external rotation that survive any flexion) | |
+| Clavicle, spine, neck, head (no entry) | the bone's own cone from `BoneDefinitions`, centred on `RestSegment` instead of the hand-off pose | the bone's own range, zero at the reference pose |
+| Knee | fold cap from the table; the signed hinge limit (always on) owns the hyperextension stop | |
+| Elbow | its own always-on walls (flexion, hyperextension, pronation) | |
+| Ankle | its own cone around the **hand-off** pose | table range around the hand-off pose |
+| Cloth, soft tissue, weapons | unchanged: centred on the hand-off pose | |
+
+**The start pose is always inside.** Death animations do leave joints outside a textbook range. Each limit is
+measured against the hand-off pose when it is built, and a limit the pose is already past is opened on that side
+only, by the overshoot plus 0.05 rad (`ContainStart`, `ContainStartTwist`). So turning the option on never
+produces a first-step correction. The twist measured for this (`MeasureTwist`) is the same measurement BEPU's
+`TwistLimit` makes; `tests/JointFrames` in the library checks that against the solver, sign included.
+
+One line per activation reports it:
+`[Ragdoll Init] Joint frames: N from the reference pose, M from the skeleton root; anatomical range of motion on/off; K limit(s) opened to hold the start pose, most X deg (<limit>)`.
+
+Hinge axes are not part of this: knees take theirs from the reference pose through `HingeFrameTargets`
+(always on). A hinge without such an entry falls back to the joint frame's forward axis, where it used to read
+the facing yaw.
+
+## 3. What was measured
+
+Offline, `Tests/RagdollReplay --what-if limp`, 8 s, 9 player recordings (2 more are skipped: private modules),
+started at 100 % of the death animation (lying), 50 % (falling) and 0 % (standing). "Today" is the option off on
+the arm fixes of 0e2340a (elbow hinge frames, clavicle mass) with library 0.1.0-beta.7; "old" is the same build
+with the option on; "new" is this change (library 0.1.0-beta.8) with the option on. Median / maximum over the
+9 runs.
+
+| | Lying: today | old option on | new option on | Falling: today | old | new | Standing: today | old | new |
+|---|---|---|---|---|---|---|---|---|---|
+| Peak energy | 19.9 / 678 | 1800 / 2234 | 19.9 / 678 | 62 / 676 | 198 / 623 | 64 / 676 | 142 / 726 | 170 / 737 | 168 / 726 |
+| Energy spikes (late) | 6 (0) | 61 (17) | 4 (0) | 6 (0) | 7 (6) | 6 (0) | 14 (0) | 16 (7) | 7 (4) |
+| Arm kick, first 3 ticks, rad/s | 9.3 / 27.3 | 26.2 / 26.7 | 9.3 / 25.3 | 7.5 / 16.5 | 21.0 / 21.9 | 7.5 / 15.8 | 6.4 / 8.3 | 22.7 / 23.7 | 6.4 / 8.3 |
+| Runs hitting the arm speed cap | 3/9 | 9/9 | 3/9 | 8/9 | 9/9 | 8/9 | 8/9 | 9/9 | 8/9 |
+| Arms off the hand-off pose at the end, deg | 56.1 / 85.1 | 135.2 / 149.1 | 55.2 / 156.8 | 67.2 / 84.6 | 103.2 / 157.8 | 89.6 / 167.3 | 82.6 / 85.0 | 139.0 / 179.1 | 78.7 / 131.2 |
+| Torso off the hand-off pose, deg | 14.2 / 14.4 | 77.7 / 80.7 | 14.3 / 15.4 | 14.1 / 14.7 | 18.1 / 45.0 | 14.1 / 16.3 | 14.3 / 14.4 | 43.5 / 63.5 | 22.8 / 31.7 |
+| Knees off the hand-off pose, deg | 27.1 / 53.0 | 23.4 / 86.5 | 33.9 / 53.7 | 31.1 / 70.4 | 34.2 / 81.1 | 27.9 / 58.2 | 35.3 / 43.0 | 14.8 / 88.9 | 69.1 / 85.6 |
+| Head and neck off the hand-off pose, deg | 29.8 / 34.7 | 88.5 / 109.2 | 24.1 / 47.1 | 33.5 / 34.1 | 110.8 / 139.6 | 28.4 / 68.7 | 30.5 / 33.4 | 55.1 / 80.5 | 60.7 / 100.9 |
+| Clavicle off its rest on the chest, run max, deg | 52.2 / 53.3 | 61.9 / 67.8 | 41.2 / 46.6 | 30.7 / 34.9 | 30.4 / 39.0 | 22.8 / 29.5 | 33.4 / 43.3 | 31.3 / 43.6 | 28.9 / 34.8 |
+| Clavicle twist, run max, deg | 10.4 / 13.9 | 97.6 / 137.2 | 8.7 / 11.0 | 11.8 / 19.5 | 89.3 / 90.7 | 8.8 / 24.6 | 18.5 / 46.2 | 91.7 / 94.1 | 19.1 / 47.4 |
+| Clavicle limit stress (angle / limit) | 1.00 / 1.08 | 1.18 / 1.42 | 1.03 / 1.06 | 1.03 / 1.11 | 1.04 / 1.13 | 1.02 / 1.11 | 1.07 / 1.15 | 1.07 / 1.10 | 1.08 / 1.12 |
+| Upper arm past its anatomical range, run max, deg | 0.0 / 0.0 | 0.0 / 37.9 | 0.0 / 2.8 | 0.0 / 0.0 | 0.0 / 26.7 | 0.0 / 33.5 | 35.0 / 44.7 | 0.7 / 22.3 | 23.1 / 40.8 |
+| Upper arm twist, run max, deg | 70.5 / 80.5 | 128.8 / 179.1 | 71.4 / 91.6 | 55.3 / 67.0 | 82.8 / 178.3 | 61.0 / 93.1 | 96.1 / 112.4 | 141.9 / 165.1 | 90.9 / 97.5 |
+| Hip past its anatomical range, run max, deg | 1.2 / 33.0 | 17.0 / 18.7 | 0.0 / 2.1 | 13.0 / 36.6 | 26.3 / 43.4 | 0.0 / 3.0 | 55.7 / 64.2 | 17.6 / 20.2 | 1.5 / 4.0 |
+| Knee bent the wrong way, run max, deg | 0.0 / 14.7 | 88.8 / 90.8 | 0.0 / 15.9 | 0.0 / 0.0 | 0.0 / 154.9 | 0.0 / 0.0 | 30.4 / 38.0 | 68.6 / 156.9 | 0.4 / 118.6 |
+| Neck off its rest, run max, deg | 22.5 / 42.9 | 109.7 / 127.7 | 27.4 / 33.3 | 58.5 / 60.1 | 103.9 / 105.0 | 35.2 / 39.4 | 46.2 / 60.7 | 51.6 / 86.4 | 30.8 / 48.0 |
+| Runs at rest within 8 s | 4/9 | 2/9 | 6/9 | 3/9 | 0/9 | 1/9 | 1/9 | 2/9 | 1/9 |
+
+With the option off, this change on library 0.1.0-beta.8 gives the same what-if result files as 0e2340a on
+0.1.0-beta.7 in all 27 runs, byte for byte (apart from the line that holds the run's label). Without the elbow
+hinge frames of 0e2340a it would not: an elbow without a reference-pose frame now takes its fallback axis from
+the joint frame instead of the facing yaw.
+
+Reading it:
+
+- The frames fix what they were meant to fix. The lying-start blow-up is gone (energy, spikes, first-tick kick,
+  torso and clavicle all back at the option-off level), and the option now does what it claims: hips stay inside
+  their range instead of running up to 56 degrees (median, standing starts) past it, the neck no longer folds 58
+  degrees off its rest, the clavicle stays nearer its rest and does not twist.
+- It is not a clean win over option off. A few single runs end far from the hand-off pose (one arm at 157–167
+  degrees against 85; one knee transiently 119 degrees the wrong way in a standing start; four late energy spikes
+  in standing starts against none). Arms end further from the hand-off pose in falling starts (90 against 67
+  degrees median), and head and neck in standing starts (61 against 31): a joint no longer has a cone around the
+  pose it died in to hold it there. Knees fold deeper in standing starts (69 against 35 degrees off the hand-off
+  pose), because the hips no longer absorb the collapse by leaving their range.
+- "Knee bent the wrong way" is a sideways buckle, not a reversed limit: in a standing start the leg is handed over
+  straight, the knee hinge sits at dead centre under the body's weight, and the two knee hinges are driven up to
+  50 degrees out of their plane for about 0.3 s before the leg folds properly. It happens today as well (30
+  degrees median). Fixing the ankle on the shin's reference pose made it much worse (79 degrees median in an
+  earlier build of this change), which is why the ankle keeps its hand-off range (§2).
+
+## 4. Status and what is open
+
+- **The option stays off by default.** The numbers above are mixed, and the last in-game verdict on this option
+  (2026-07-04: "knees fold forward, bending too large") was about how it looks, which these metrics have not
+  predicted well before. It needs an in-game look first. The option is not in the UI; `RagdollAnatomicalRom` in
+  the plugin configuration turns it on.
+- Open, in order of how much they matter:
+  1. The straight-leg knee buckle in standing starts (above). It is a property of the knee hinge under load, with
+     or without this option.
+  2. The single-run outliers with the option on (one arm, one hip twist) have not been traced.
+  3. Shoulder twist is one range for every arm position. A real shoulder's axial range depends on elevation.
+  4. The shoulder's bounding cone is centred on the frame's "down", which follows the chest, not the clavicle.
+     The per-direction caps do the real work; the cone is only a backstop.
+
+## 5. What became of the old plan
+
+| Old tier | What it was | Now |
+|---|---|---|
+| D — data | per-joint anatomical ranges in the profile | Kept, trimmed. The clavicle entry was a copy of the shoulder's ranges (±90 degrees of twist for a clavicle) and is gone; the spine and neck entries were direction-less cones wider than the bones' own cones and are gone; the two knee hinges' fold caps summed to 160 degrees against the table's own stated 135–145 and are now 50 + 85. |
+| B — hinge axes | knee axis from the pose, not from a guess | Superseded: knee axes come from the reference pose (`HingeFrameTargets`), always on. The pose-derived fallback remains for hinges without an entry and now reads the joint frame. |
+| C — range of motion | directional caps, kneecap caps, axial ranges, a signed hinge flexion limit | Directional and kneecap caps and axial ranges are kept, on the joint frames of §2 instead of facing yaw and world up. The signed hinge flexion limit is deleted: it duplicated the knee's always-on signed limit with the opposite sign convention. |
+| A — articulation | replace the maximal-coordinate rig with an articulated one | Never started and not planned. Nothing measured here points at the solver formulation. |
