@@ -121,10 +121,17 @@ public static class FfxivHumanoidProfile
             MassBudget = MassBudget(),
 
             HingeFrameTargets = ImmutableArray.Create(
+                // Hinges whose axis and fold direction come from the bone's own bind-pose frame, carried by its
+                // live rotation (pose-independent; see the library's BuildBindPoseHingeFrames).
                 new HingeFrameTarget("j_asi_b_l", "j_asi_a_l", "j_asi_c_l"), // upper knee: thigh -> shin -> calf
                 new HingeFrameTarget("j_asi_b_r", "j_asi_a_r", "j_asi_c_r"),
                 new HingeFrameTarget("j_asi_c_l", "j_asi_b_l", "j_asi_d_l"), // lower knee: shin -> calf -> ankle
-                new HingeFrameTarget("j_asi_c_r", "j_asi_b_r", "j_asi_d_r")),
+                new HingeFrameTarget("j_asi_c_r", "j_asi_b_r", "j_asi_d_r"),
+                // Elbow: upper arm -> forearm -> hand. Without this the elbow's axis came from the character's
+                // facing (flattened yaw), which is meaningless for a body that is lying or falling: the hinge
+                // started up to ~75° violated and the first step slammed the forearm into place.
+                new HingeFrameTarget("j_ude_b_l", "j_ude_a_l", "j_te_l"),
+                new HingeFrameTarget("j_ude_b_r", "j_ude_a_r", "j_te_r")),
 
             // Only the torso and the thighs are fitted: they are what a lying body rests on, and where a
             // fixed volume around the bone is furthest from the surface (the spine runs along the back of
@@ -347,12 +354,14 @@ public static class FfxivHumanoidProfile
             // Head and neck.
             { "j_kao", 0.036f },
             { "j_kubi", 0.045f },
-            // Trunk. Two clavicles receive .001 each from the thorax/chest allocation.
+            // Trunk. Two clavicles receive .010 each (0.7 kg of 70) from the chest allocation (.104 - .018 = .086),
+            // so the total is unchanged. At .001 (0.07 kg, 1/104 of the chest) the clavicle was a near-massless link
+            // between the chest and a whole arm: the arm's reaction spun it up to the angular cap on the first step.
             { "j_kosi", 0.142f },
             { "j_sebo_a", 0.139f },
             { "j_sebo_b", 0.110f },
-            { "j_sebo_c", 0.104f },
-            { "j_sako", 0.001f },
+            { "j_sebo_c", 0.086f },
+            { "j_sako", 0.010f },
         }.ToImmutableDictionary(),
         ProximalFingers = ImmutableArray.Create(
             Sided("j_oya_a"), Sided("j_hito_a"), Sided("j_naka_a"), Sided("j_kusu_a"), Sided("j_ko_a")),
