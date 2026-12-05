@@ -46,7 +46,7 @@ Limits built from the frame, when the option is on:
 | Hip only | kneecap-facing caps (internal / external rotation that survive any flexion) | |
 | Clavicle, spine, neck, head (no entry) | the bone's own cone from `BoneDefinitions`, centred on `RestSegment` instead of the hand-off pose | the bone's own range, zero at the reference pose |
 | Knee | fold cap from the table; the signed hinge limit (always on) owns the hyperextension stop | |
-| Elbow | its own always-on walls (flexion, hyperextension, pronation) | |
+| Elbow | its own always-on walls (flexion, hyperextension, pronation). The hyperextension wall is fixed on the upper arm: its fold direction is `Cross(hinge axis, upper-arm segment)`, and it opens to hold the hand-off pose (`ContainStart`) | |
 | Ankle | its own cone around the **hand-off** pose | table range around the hand-off pose |
 | Cloth, soft tissue, weapons | unchanged: centred on the hand-off pose | |
 
@@ -59,9 +59,24 @@ produces a first-step correction. The twist measured for this (`MeasureTwist`) i
 One line per activation reports it:
 `[Ragdoll Init] Joint frames: N from the reference pose, M from the skeleton root; anatomical range of motion on/off; K limit(s) opened to hold the start pose, most X deg (<limit>)`.
 
-Hinge axes are not part of this: knees take theirs from the reference pose through `HingeFrameTargets`
-(always on). A hinge without such an entry falls back to the joint frame's forward axis, where it used to read
-the facing yaw.
+Hinge axes are not part of this: knees and elbows take theirs from the reference pose through
+`HingeFrameTargets` (always on). A hinge without such an entry falls back to the joint frame's forward axis,
+where it used to read the facing yaw.
+
+**A direction a limit is measured against must ride the parent.** The reference-pose hinge frame is stored in the
+hinge bone's own (child) frame. That is right for the axis, which a rotation about itself does not move, and it is
+wrong for the fold direction: carried by the forearm, it turns with the elbow's own flexion. The elbow's
+hyperextension wall is the one limit that reads the fold direction, and with 0e2340a (elbows added to
+`HingeFrameTargets`) that wall started 75.5–77.5 degrees from the forearm in every activation, whatever the real
+bend (all 582 elbows of 97 recordings x 3 start points), 17.5–19.5 degrees inside its 95-degree limit. An elbow
+handed over bent could fold further but could not open more than that: it "froze at one angle", most visibly on
+a body hanging from a grab. The library (0.1.0-beta.8) now takes the elbow's fold direction from the hinge axis and
+the upper arm's live segment, `Cross(axis, parent segment)`: the same direction in the reference pose, unmoved by
+flexion. The wall is then anatomical, and a hand-off pose can be past it (12 of 194 elbows in standing starts, all
+left arms of a combat stance, by 3–60 degrees), so it opens to hold the start pose like the other limits. Only
+elbows with a `HingeFrameTargets` entry take this path; a rig without one is unchanged (library golden tests byte
+for byte). `tests/ElbowHinge` in the library checks it on the real rig build: an elbow handed over at 90 degrees,
+body hanging from a grab on the chest, straightens to under 10 degrees (it stops at 70 without the change).
 
 ## 3. What was measured
 
@@ -90,6 +105,28 @@ with the option on; "new" is this change (library 0.1.0-beta.8) with the option 
 | Knee bent the wrong way, run max, deg | 0.0 / 14.7 | 88.8 / 90.8 | 0.0 / 15.9 | 0.0 / 0.0 | 0.0 / 154.9 | 0.0 / 0.0 | 30.4 / 38.0 | 68.6 / 156.9 | 0.4 / 118.6 |
 | Neck off its rest, run max, deg | 22.5 / 42.9 | 109.7 / 127.7 | 27.4 / 33.3 | 58.5 / 60.1 | 103.9 / 105.0 | 35.2 / 39.4 | 46.2 / 60.7 | 51.6 / 86.4 | 30.8 / 48.0 |
 | Runs at rest within 8 s | 4/9 | 2/9 | 6/9 | 3/9 | 0/9 | 1/9 | 1/9 | 2/9 | 1/9 |
+
+**The "today" and "new" columns above were measured with the elbows locked** (the fold-direction fault of §2, fixed
+afterwards in the same library version). The arm numbers in them (arms off the hand-off pose, upper arm twist) are
+lower than a free elbow gives; the table has not been re-measured. What the elbow change itself does, option off,
+97 recordings (all of them, NPCs included), median / maximum, lying / falling / standing starts:
+
+| | Before 0e2340a | 0e2340a (elbow locked) | Elbow fixed |
+|---|---|---|---|
+| Arm body against its parent, first 3 ticks, rad/s | 23.3 / 27.7, 19.3 / 27.9, 17.0 / 27.9 | 10.0 / 27.3, 8.3 / 27.7, 7.4 / 11.4 | 10.0 / 27.3, 8.3 / 28.0, 7.4 / 11.4 |
+| Runs with an arm body at the 14 rad/s cap | 97, 95, 97 | 73, 90, 95 | 79, 90, 96 |
+| Runs at rest within 8 s | 34, 41, 48 | 31, 44, 47 | 53, 49, 47 |
+| Energy spikes (after 4 s) | 40 (15), 55 (3), 58 (0) | 36 (0), 56 (3), 49 (4) | 66 (8), 56 (16), 27 (1) |
+| Elbows handed over bent 30 degrees or more that never opened 20 degrees | 22/189, 4/186, 6/117 | 188/189, 186/186, 110/117 | 0/189, 0/186, 1/117 |
+| The same elbows, bend at the end, median (start 54 / 39 / 58) | 10.0, 6.7, 5.3 | 41.3, 28.1, 42.1 | 5.0, 5.0, 5.0 |
+| Arms off the hand-off pose at the end, deg | 97.4 / 137.8, 80.6 / 137.8, 82.6 / 143.3 | 63.4 / 87.5, 74.2 / 90.7, 74.1 / 96.8 | 100.9 / 139.1, 83.0 / 139.1, 84.4 / 139.7 |
+| Legs, hips, knees, torso, head and neck off the hand-off pose | | | within 1.5 degrees (median) of 0e2340a at every start |
+
+The first-tick kick, which was the flinging, keeps the whole gain of 0e2340a. The drop of "arms off the hand-off
+pose" from 97 to 63 degrees that 0e2340a reported was the locked elbow, not a calmer arm: a free arm lying on the
+ground ends about as far from its hand-off pose as before. The late energy spikes of the fixed build are mostly one
+recording (7 of 8 lying, 11 of 16 falling; the same recording had 9 before 0e2340a): feet in the lying start, one
+hand at the wrist in the falling start.
 
 With the option off, this change on library 0.1.0-beta.8 gives the same what-if result files as 0e2340a on
 0.1.0-beta.7 in all 27 runs, byte for byte (apart from the line that holds the run's label). Without the elbow
