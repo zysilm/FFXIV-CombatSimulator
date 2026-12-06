@@ -46,7 +46,7 @@ Limits built from the frame, when the option is on:
 | Hip only | kneecap-facing caps (internal / external rotation that survive any flexion) | |
 | Clavicle, spine, neck, head (no entry) | the bone's own cone from `BoneDefinitions`, centred on `RestSegment` instead of the hand-off pose | the bone's own range, zero at the reference pose |
 | Knee | fold cap from the table; the signed hinge limit (always on) owns the hyperextension stop | |
-| Elbow | its own always-on walls (flexion, hyperextension, pronation). The hyperextension wall is fixed on the upper arm: its fold direction is `Cross(hinge axis, upper-arm segment)`, and it opens to hold the hand-off pose (`ContainStart`) | |
+| Elbow | its own always-on walls (flexion, hyperextension, pronation). The hyperextension wall is fixed on the upper arm: its fold direction is `Cross(hinge axis, upper-arm segment)`, and it opens to hold the hand-off pose (`ContainStart`). No rest servo: inside the walls the angle is decided by gravity, contact and joint friction alone | |
 | Ankle | its own cone around the **hand-off** pose | table range around the hand-off pose |
 | Cloth, soft tissue, weapons | unchanged: centred on the hand-off pose | |
 
@@ -77,6 +77,18 @@ left arms of a combat stance, by 3–60 degrees), so it opens to hold the start 
 elbows with a `HingeFrameTargets` entry take this path; a rig without one is unchanged (library golden tests byte
 for byte). `tests/ElbowHinge` in the library checks it on the real rig build: an elbow handed over at 90 degrees,
 body hanging from a grab on the chest, straightens to under 10 degrees (it stops at 70 without the change).
+
+**The elbow has no passive rest.** Knees and elbows both used to carry a servo about the hinge axis that pulls
+the joint straight (`AddAnatomicalHingeRestBias`: target 0, 10 Hz, torque budget 200; in the plugin since June,
+always on since the option was removed in 88a937c). On a knee that is wanted and stays. On an elbow the budget is
+far above the forearm's own weight, so the arm was one rod: an elbow handed over bent was straight a third of a
+second after physics started and stayed straight while the body was carried or swung. While the hyperextension
+wall was misplaced (0e2340a) the wall hid the servo and the elbow sat at the hand-off bend minus 18 degrees; with
+the wall fixed the servo was free and held the elbow at 0 to 8 degrees, which read as "still stiff, at a smaller
+angle". The library (0.1.0-beta.8) now gives the servo to knees only (`HasPassiveHingeRest`); a dead elbow has no
+torque of its own. `tests/ElbowHinge` checks it: a body held at the chest and swung half a metre forward and back
+must flex each elbow past 20 degrees (29.8 now; 9.8 with the servo). All 34 humanoid golden files of the library
+changed with it (every scenario has two elbows; the weapon-drop goldens, which have no elbow, are byte for byte).
 
 ## 3. What was measured
 
@@ -128,6 +140,47 @@ ground ends about as far from its hand-off pose as before. The late energy spike
 recording (7 of 8 lying, 11 of 16 falling; the same recording had 9 before 0e2340a): feet in the lying start, one
 hand at the wrist in the falling start.
 
+**Without the elbow's rest servo.** The same 97 recordings, option off, lying / falling / standing starts;
+"servo" is the "Elbow fixed" column above (library 138cde8), "no servo" the same plugin build with the elbows'
+servo removed:
+
+| | Servo | No servo |
+|---|---|---|
+| Arm body against its parent, first 3 ticks, rad/s, median / max | 10.0 / 27.3, 8.3 / 28.0, 7.4 / 11.4 | 7.6 / 27.4, 3.5 / 27.7, 0.1 / 5.2 |
+| Runs with an arm body at the 14 rad/s cap | 79, 90, 96 | 64, 92, 94 |
+| Runs at rest within 8 s (median rest tick) | 53 (241), 49 (275), 47 (302) | 38 (285), 37 (284), 41 (288) |
+| Energy spikes (after 4 s) | 66 (8), 56 (16), 27 (1) | 55 (12), 51 (3), 43 (4) |
+| Runs with an angular speed above 3 rad/s after 4 s | 2, 9, 10 | 4, 11, 2 |
+| Elbows handed over bent 30 degrees or more: bend at the end, median (start 54 / 39 / 58) | 5.0, 5.0, 5.0 | 51.6, 31.5, 30.5 |
+| The same elbows that never opened 20 degrees | 0/189, 0/186, 1/117 | 121/189, 73/186, 20/117 |
+| Arms off the hand-off pose at the end, deg, median / max | 100.9 / 139.1, 83.0 / 139.1, 84.4 / 139.7 | 81.7 / 133.5, 77.6 / 133.5, 80.0 / 150.2 |
+| Knee bend at the end, change per knee (paired), median / mean, deg | | -0.3 / 0.0, -0.1 / -3.7, +0.5 / +1.8 |
+| Legs, torso off the hand-off pose, change per run (paired), median, deg | | 0.0, -0.1, 0.0 (legs); 0.0, 0.0, 0.0 (torso) |
+
+The servo was also most of what was left of the first-tick arm kick: snapping a bent elbow straight is a kick.
+The price is rest: fewer runs come to rest within 8 s. An elbow that lies on the ground now keeps the bend it
+fell with (lying start: 121 of 189 never open 20 degrees). That is a supported arm, not a locked joint: the same
+elbows move as soon as the body is lifted. The knee servo is untouched; the knee and leg differences are the
+run-to-run spread of a changed fall (the paired medians are within 0.5 degrees, as they were between 0e2340a and
+the elbow fix, where no leg joint changed either); the falling start's mean of -3.7 degrees is a tail of runs that
+land differently.
+
+Held body (a grab on the head, 20 physics frames after the start, lifted 0.9 m; 97 recordings, 194 elbows;
+lying / standing starts):
+
+| | Servo | No servo |
+|---|---|---|
+| Elbow bend when the grab starts (0.33 s after the hand-off), median | 5, 1 | 55, 36 |
+| Elbows at 8 degrees or less at that moment | 122, 171 | 5, 50 |
+| Elbows at 8 degrees or less 4 s into the lift | 190, 190 | 146, 153 |
+| Upper arm 25 degrees or more off vertical 4 s into the lift: elbows still at 8 degrees or less | 50/54, 40/44 | 22/35, 19/46 |
+| Held point swung 0.5 m to each side, once every 2 s: largest elbow bend during the swing, median | 8, 6 | 34, 22 |
+| Elbows that stayed at 8 degrees or less through the swing | 103, 128 | 13, 23 |
+
+A body hanging from its head has its arms hanging straight either way (146 to 153 of 194 elbows within 8 degrees
+without the servo): "straight" is the correct picture of a held arm at rest. The difference is in motion, and where
+the upper arm is not vertical: without the servo the forearm hangs and swings on its own.
+
 With the option off, this change on library 0.1.0-beta.8 gives the same what-if result files as 0e2340a on
 0.1.0-beta.7 in all 27 runs, byte for byte (apart from the line that holds the run's label). Without the elbow
 hinge frames of 0e2340a it would not: an elbow without a reference-pose frame now takes its fallback axis from
@@ -157,6 +210,8 @@ Reading it:
   (2026-07-04: "knees fold forward, bending too large") was about how it looks, which these metrics have not
   predicted well before. It needs an in-game look first. The option is not in the UI; `RagdollAnatomicalRom` in
   the plugin configuration turns it on.
+- The elbow's passive rest servo is gone (library 0.1.0-beta.8, local pack); the knee's stays. To be looked at in
+  the game: a carried body's forearms swing; a lying body's elbows keep the bend they fell with.
 - Open, in order of how much they matter:
   1. The straight-leg knee buckle in standing starts (above). It is a property of the knee hinge under load, with
      or without this option.
