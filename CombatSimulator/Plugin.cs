@@ -78,6 +78,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private MountProbe? mountProbe;
     // Stops the cold-zone breath on bodies dead in the simulation; null when the game function was not found.
     private Effects.ColdBreathSuppressor? coldBreathSuppressor;
+    // "Stop music while you are down" (Effects tab -> Sound): mutes the game BGM while the player is down.
+    private Effects.DeathMusicMute deathMusicMute = null!;
     private bool wasLoggedIn;
 
     // ---- The feature modules (docs/PLUGIN_ARCHITECTURE.md §6.1) ----
@@ -398,6 +400,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         // The cold-zone breath stops on simulated bodies (the game only stops it for Mode == Dead).
         coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, companionManager,
             dismembermentController.IsHelperClone, log);
+        deathMusicMute = new Effects.DeathMusicMute(new Effects.GameMusicMuteSwitch(gameConfig), line => log.Info(line));
 
         activeCameraController.SetActive(config.EnableActiveCamera);
 
@@ -494,6 +497,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         // access inside is itself guarded.
         // The breath hook first: its detour reads the engine, the selector and the allies.
         coldBreathSuppressor?.Dispose();
+        // Give the music back if a mute of ours is still on (unload, hot reload, game close).
+        deathMusicMute?.Release("plugin unloaded");
         companionManager.Dispose();
         spectatorController.Dispose();
         npcScaleController.Dispose();
@@ -774,6 +779,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             if (wasLoggedIn && !loggedIn)
                 HandleLoggedOut();
             wasLoggedIn = loggedIn;
+            TickDeathMusic(loggedIn);
             if (!loggedIn)
                 return;
             TickPrivateCommandBridge();
@@ -937,6 +943,22 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             chatGui.Print("[CombatSim] Zone changed. Combat simulation stopped.");
             combatEngine.StopSimulation();
         }
+        deathMusicMute.Release("zone change");
+    }
+
+    /// <summary>
+    /// "Stop music while you are down": silent while the option is on, a simulated battle runs and the player is
+    /// down in it. Anything else (revive, reset, new battle, stop, option off, logout) gives the music back.
+    /// </summary>
+    private void TickDeathMusic(bool loggedIn)
+    {
+        string reason;
+        if (!loggedIn) reason = "logged out";
+        else if (!config.StopMusicWhileDown) reason = "option turned off";
+        else if (!combatEngine.IsActive) reason = "simulation stopped";
+        else if (combatEngine.State.PlayerState.IsAlive) reason = "player back up (revive / reset / new battle)";
+        else reason = string.Empty;
+        deathMusicMute.Update(reason.Length == 0, reason);
     }
 
     /// <summary>

@@ -160,6 +160,7 @@
 - 台词分类只按日文意思判断，英文不管（2026-10-25，用户裁决）。
 - 一个敌人只有一个声音，不跨声线借台词；缺台词就静默（2026-10-25，用户裁决，`2c831de`）。
 - 寒冷地区的呼气白雾在模拟死亡的身体上停掉（2026-11-22）：钩住游戏生成白雾的 VfxContainer 每帧函数（`Effects/ColdBreathSuppressor.cs`，签名扫描，模块偏移约 `0x8CF2E0`），主人在模拟里已死（战斗进行中，且玩家 `PlayerState`、`NpcSelector.SelectedNpcs` 里的敌人、`Companions` 里的队友 `State.IsAlive` 为 false）就在调原函数之前返回——和游戏自己对 `Mode == Dead` 的提前返回一样，计时器不走；不写任何游戏状态。签名找不到时只记一条警告、功能关闭。复活 / 重置 / 停战后照常呼气。
+- 死亡时停 BGM（2026-12-06，用户提出；Effects → Sound → “Stop music while you are down”，默认关）：只写游戏自己的 BGM 静音开关（System 配置 `IsSndBgm`，UInt，1 = 静音，经 Dalamud `IGameConfig`），不打内存补丁。效果是静音不是暂停：曲子在后台照走，恢复后从当时进度继续。状态机 `Effects/DeathMusicMute.cs` 每帧按“开关开 + 模拟进行中 + 玩家 `IsAlive` 为 false”判定，只撤销自己造成的静音：倒下前已静音不动；倒下期间用户自己改了以用户为准；复活 / 重置 / 新战斗 / 停战 / 关开关 / 登出 / 换区 / 卸载都恢复。游戏若在静音期间崩溃，`IsSndBgm=1` 会留在游戏配置里（需用户自己取消静音）。
 
 ### 敌人行为层 / Enemy Control（2026-11-15）
 
@@ -362,6 +363,10 @@
 
 - [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
 - [ ] **换区不崩**（分支 `fix/territory-change-crashes`，移植 RagdollSystem `37424b7`/`5c3d9dc`/`c9e0037`②；共用判断 `Core/AreaChange.cs`）：布娃娃中（玩家死后倒地）且 Ragdoll 页签 → Armor Detachment 有护甲脱落 / 半脱挂件在场时，传送、返回（Return）、退出副本都不崩；几秒后（过去的崩溃落在换区后 2–4 s）也不崩。日志：换区时出现 `Ragdoll: area change — separated parts and armour pieces paused` / `ragdoll steps paused` / `clone teardown deferred to a safe frame` / `character writes skipped`（各至多每 5 s 一行），换区结束后一行 `Ragdoll: area change over — N deferred clone(s) deleted, M already gone with the area`。另看：换区后玩家动画正常（不卡在定格——换区中跳过了恢复动画速度）；新区里没有残留的脱落装备；平时（不换区）脱落、分离、武器掉落、尸体布娃娃与以前一样。
+
+### 2026-12-06 批次
+
+- [ ] **死亡时停 BGM**（分支 `feat/death-bgm-mute`，未在游戏里看过；离线 `Tests/DeathMusic` 27 项已过）：Effects 页签 → **Sound** 折叠栏 → “Stop music while you are down”（默认关）。勾上后模拟战斗中倒下：BGM 立刻无声，日志 `DeathMusic: player down — BGM muted (it was on, IsSndBgm=0).`；Revive / Reset / 新开一场 / Stop 后音乐回来，日志 `DeathMusic: player back up … — BGM restored` 或 `simulation stopped …`。要核对：①写 `IsSndBgm` 后游戏是否当场静音、当场恢复（不用重开设置窗口）；② 系统设置 → 声音里 BGM 的“静音”框跟着勾上 / 取消；③ 倒下前自己已静音 BGM：日志 `already muted … left alone`，复活后仍静音；④ 倒下期间自己在系统设置里把 BGM 打开：日志 `unmuted by the user`，这次倒地不再被静音；⑤ 倒下时换区、关掉勾选、热重载插件，音乐都回来（`zone change` / `option turned off` / `plugin unloaded`）；⑥ 游戏原生死亡不受影响。
 
 ## 5. 搁置与未完成
 

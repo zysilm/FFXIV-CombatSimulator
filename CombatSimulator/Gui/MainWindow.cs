@@ -354,6 +354,7 @@ public partial class MainWindow : IDisposable
             case 1: // Effects
                 DrawHitVfxSection();
                 DrawArrowImpactSection();
+                DrawSoundSection();
                 DrawPrivateEffectsSection();
                 DrawExperimentalEffects();
                 DrawEnemyControlEntrySection();
@@ -2227,6 +2228,21 @@ public partial class MainWindow : IDisposable
     };
 
     private static readonly string[] OthersSkillEffectLabels = { "All", "Limited", "None" };
+
+    private void DrawSoundSection()
+    {
+        if (!ImGui.CollapsingHeader("Sound"))
+            return;
+
+        var stopMusic = config.StopMusicWhileDown;
+        if (ImGui.Checkbox("Stop music while you are down##sound", ref stopMusic))
+        {
+            config.StopMusicWhileDown = stopMusic;
+            config.Save();
+        }
+        HelpMarker("When you fall in a simulated battle, the game's music goes silent. It comes back when you " +
+                   "are revived or the battle is reset or stopped. Your own music settings are kept.");
+    }
 
     private void DrawHitVfxSection()
     {

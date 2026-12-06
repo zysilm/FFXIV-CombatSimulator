@@ -80,6 +80,9 @@ public partial class Configuration : IPluginConfiguration
     // Skill effects of everyone but the player: 0 all, 1 limited (those near the camera, those on the
     // player, and only a few a second), 2 none (only those on the player). The player's own always show.
     public int OthersSkillEffects { get; set; } = 1;
+    // Mute the game's BGM while the player is down in a simulated battle; given back on revive, reset or stop
+    // (Effects/DeathMusicMute.cs). Off by default.
+    public bool StopMusicWhileDown { get; set; } = false;
 
     // Simulation
     public bool EnableCriticalHits { get; set; } = true;
