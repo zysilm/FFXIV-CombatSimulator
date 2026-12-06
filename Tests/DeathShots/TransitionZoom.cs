@@ -188,8 +188,10 @@ internal static partial class Transitions
             var b = body(i * dt);
             var o = solver.Step(new DeathShotInput { Dt = dt, Points = b.P, Extra = b.Extra, Profile = profile, Aspect = Aspect, UserSize = 1f, Follow = follow });
             outputs[i] = o;
-            // (The synthetic bodies carry the knees as their first two extra points.)
-            frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, dt, b.P, b.Extra[0], b.Extra[1], solver.BodyScale, false, o.LookLag, o.Fov);
+            // (The synthetic bodies carry the knees as their first two extra points. A shot zoomed to the feet is
+            // measured on the feet in their place: the "knees" of these runs are the lower end of what the zoom fits.)
+            var feet = ShotRecipe.Of(profile).ZoomSpan == ZoomSpan.HeadToFeet;
+            frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, dt, b.P, feet ? b.P.FootL : b.Extra[0], feet ? b.P.FootR : b.Extra[1], solver.BodyScale, false, o.LookLag, o.Fov);
         }
         return (frames, outputs);
     }
@@ -239,7 +241,7 @@ internal static partial class Transitions
                 $"narrowest {least / Deg:0.0}°, widest ×{most:0.000}, fastest {rate / Deg:0.0}°/s");
         }
 
-        // Knees not readable: the base camera's lens, bit for bit.
+        // Knees not readable: the base camera's lens, bit for bit (a shot zoomed to the feet needs no knees: it is fitted all the same).
         foreach (var follow in new[] { false, true })
         {
             var ok = true;
@@ -247,9 +249,11 @@ internal static partial class Transitions
             {
                 var (d, o) = RunSyntheticZoom(Topple(+1, 0.8f), 0.7f, profile, follow, 2.2f, 4f);
                 var z = Zoomed(d, o, Aspect, _ => (null, null));
-                ok &= z.Select(f => f.Fov).SequenceEqual(d.Select(f => f.Fov)) && z.All(f => !f.Fitted);
+                ok &= ShotRecipe.Of(profile).ZoomSpan == ZoomSpan.HeadToFeet
+                    ? z.All(f => f.Fitted)
+                    : z.Select(f => f.Fov).SequenceEqual(d.Select(f => f.Fov)) && z.All(f => !f.Fitted);
             }
-            Check($"{(follow ? "Zoom follow" : "Zoom")}: knees not readable: the lens is {(follow ? "Follow" : "Default")}'s, bit for bit (every shot)", ok);
+            Check($"{(follow ? "Zoom follow" : "Zoom")}: knees not readable: the lens is {(follow ? "Follow" : "Default")}'s, bit for bit (every shot zoomed to the knees; Low-mid full body, zoomed to the feet, still fitted)", ok);
         }
 
         // A lying body seen from Low close: the body fills more of the frame than with Default's lens, and at rest the
@@ -316,7 +320,7 @@ internal static partial class Transitions
             ("knocked back 3 m", KnockedBack()),
             ("twitching", Twitching()),
         };
-        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.MidClose, DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody };
+        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody, DeathShotProfile.MidClose, DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody };
         Console.WriteLine("death transition Zoom — synthetic falls (flat ground, 8 start azimuths × start 2.2 / 3.4 m, lens 41°, 9 s), every shot below pooled");
         Header();
         foreach (var (name, body) in falls)
@@ -378,7 +382,7 @@ internal static partial class Transitions
             }
             Console.WriteLine($"leg bones, mean length over {count} recordings: " + string.Join(", ", sums.Select((s, j) => $"{names[j]}→{names[j + 1]} {s / count:0.000} m")));
         }
-        var profiles = new[] { DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody, DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.LowFace };
+        var profiles = new[] { DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody, DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.LowMidFullBody };
         Console.WriteLine($"death transitions Zoom, Zoom follow — Default, Follow, Zoom, Zoom follow over the recorded deaths: {usable.Count} trajectories × 16 start cameras (8 azimuths × near 2.2 m / far 5 m)");
         Console.WriteLine("  head / knee L / knee R / all three = frames with the point inside the picture (%); span = head top to knees, vertical, as a part of the frame's height:");
         Console.WriteLine("  mean / p10 / p90 over every frame, and the mean at rest; reach = how far the furthest of the three reaches toward the edge (mean; 1 = the edge);");
@@ -444,8 +448,10 @@ internal static partial class Transitions
             });
             outputs[i] = o;
             var nan = new Vector3(float.NaN);
+            // (A shot zoomed to the feet: the feet in the knees' place, as in RunSyntheticZoom.)
+            var feet = ShotRecipe.Of(profile).ZoomSpan == ZoomSpan.HeadToFeet;
             frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, f.Dt, p,
-                kneeL >= 0 ? f.Runtime[kneeL] : nan, kneeR >= 0 ? f.Runtime[kneeR] : nan, solver.BodyScale, false, o.LookLag, o.Fov);
+                feet ? p.FootL : kneeL >= 0 ? f.Runtime[kneeL] : nan, feet ? p.FootR : kneeR >= 0 ? f.Runtime[kneeR] : nan, solver.BodyScale, false, o.LookLag, o.Fov);
         }
         return (frames, outputs);
     }

@@ -12,7 +12,7 @@ internal static class Probe
         var t = all.FirstOrDefault(x => x.Name.Contains(name, StringComparison.OrdinalIgnoreCase));
         if (t == null || !Enum.TryParse<DeathShotProfile>(profileName, true, out var profile))
         {
-            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFace|LowFullBody> [start azimuth 0..7] [Follow]");
+            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFullBody|LowMidClose|...> [start azimuth 0..7] [Follow]");
             return;
         }
         var world = new RecordedWorld(t);

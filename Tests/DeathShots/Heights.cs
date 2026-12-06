@@ -7,7 +7,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// Low / Low-mid / Mid side by side (docs/DEATH_SHOTS.md §4): on the synthetic bodies (<see cref="UnitChecks.LowMid"/>)
+/// Low / Low-mid / Mid side by side (docs/DEATH_SHOTS.md §4; both Low-mid shots against the full-body ones): on the synthetic bodies (<see cref="UnitChecks.LowMid"/>)
 /// and over the recordings (8 start azimuths, far and near start camera, Default and Follow, no input): eye height above
 /// the ground, elevation of the eye about the look-at point, distance, head and hips in the picture, the eye down at
 /// the ground or the elevation given way to it, cuts.
@@ -42,8 +42,9 @@ internal static class Heights
         var usable = all.Where(t => t.Humanoid && t.Frames.Length >= 2).ToList();
         var profiles = new[]
         {
-            DeathShotProfile.LowClose, DeathShotProfile.LowMidClose, DeathShotProfile.MidClose,
-            DeathShotProfile.LowFullBody, DeathShotProfile.LowMidFullBody, DeathShotProfile.MidFullBody,
+            // (Both Low-mid shots are whole-body shots since 2026-12-06: they sit with the full-body ones.)
+            DeathShotProfile.LowClose, DeathShotProfile.MidClose,
+            DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody, DeathShotProfile.MidFullBody,
         };
         var parts = new ConcurrentBag<(int Profile, bool Follow, Acc A)>();
         Parallel.ForEach(usable, t =>
