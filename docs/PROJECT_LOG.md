@@ -126,6 +126,7 @@
 
 ### 自动死亡镜头（2026-11-22，用户裁决；当天晚些时候更正）
 
+- **Focused / Focused (self) 收紧后退（用户，2026-12-06，分支 `feat/duel-camera-distance`）**：Duel 的 Distance 拉近后，死亡时不再先从约 2.2 m 退到约 4 m 再推近。地面留白 0.75 → 0.25 × 身高，且随“倒下进度”展开（头顶下降或髋水平移动 ÷ 0.75 × 身高）；拟合要的距离比死亡时相机远时只放出进度那么多（`d = 起始 + (拟合 − 起始) × 进度`）。两种 Focused 都改，Default / Delayed 逐位不变（6984 次运行哈希相同）。离线：近机位（2.2 m）开头 2 s 平均后退 1.35–1.90 → 0.61–0.73 m，代价是倒下期间全身在画面里下降（整段 85–91% → 68–81%，开头 2 s 60–69% → 16–42%）；远机位（5 m）全身在画面里差 ≤ 1 个点。僵直倒、被击飞仍会退 1.8–3 m（L 形 / 整段路程）。录像门槛 95% → 94% → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2“收紧后退”。
 - **死亡镜头：被抓机位改回原距离、只调竖直位置；新增五个档案（用户，2026-11-22 夜）**：被抓机位的距离和镜头恢复到 `b2f76d7` 之前（胸到头，0.95 m 画面高 → 静止挂着约 1.5 m），只把画面下移到头顶在画面高 91%（`ShotAnchor.HeadTop`），“从头顶到大腿中部贴合距离”作废。新增 Level close / High close / High full body / Ground line close / Ground line full body（存的数字 15–19）；Ground line 两个按身体最低的投影点把身体放在画面底边（`ShotAnchor.Lowest`），不推近；五个都不受 Allow below ground 影响；原三个档案逐位不变 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§6.1。
 - **记住上一次死亡的水平角度（用户，2026-11-22 夜）**：死亡镜头结束时把“镜头方位 − 死亡时角色的朝向”存进配置（`DuelDeathShotAngle`，一个值，跨会话）；下一次死亡从相机当前方位沿较短的弧平滑转到“朝向 + 记住的角度”（1.2 s 起，峰值 ≤ 150°/s），与高度 / 距离的缓动同时。**在重置时记录**：`Stop` 的最开头先存，早于释放相机；存的路径：重置 / 重开一场、停止模拟、复活、换相机模式、私有场景接管、卸载；换图、登出、出错、读不到身体时不存。只在玩家这次确实转过相机（或用的就是记住的角度）时存；被抓期间转的不计入。转的过程中玩家拖动 → 取消剩下的转动、只跟手。没有记住的角度 → 与之前逐位相同。Duel Camera 折叠栏有一个只在有值时出现的 **Forget angle** 按钮 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1。
 - **水平方向归玩家（用户，2026-11-22 夜，游戏内试过侧向偏好之后）**：Duel 死亡镜头不再选边。方位 = 倒下那一刻相机的方位 + 玩家的左右拖动（游戏相机自己的 yaw 的逐帧变化，一比一、不加弹簧不限速）；开始、静止、姿态变化、被抓、被挡时程序都不改方位。程序只管注视点（档案的主体）、仰角、距离，全部缓动；上下拖动仍锁定，滚轮改远近。视线被墙挡住时不换侧，沿原方向收近并放宽视角，挡的东西没了再缓回去。**选边的整套机制（候选侧、滞后、偏好、静止时重选、被挡换边、回退）和 “Side preference” 下拉同批删除**（设置 `DuelDeathShotSide` 退役）。档案只剩三个，按主体 / 距离 / 高度区分：**Low close**（原 Low three-quarter，数值不变，存的数字仍是 1）、Low on the face、Low full body；只在方向上不同的 Hips up to the face / Low from the feet / Low from behind 删除；**Auto 删除**（它只在方向不同的档案之间挑，方向归玩家后无事可做），默认 Low close。旧值迁移：Hips up to the face → Low on the face，其余 → Low close。被抓机位的主体改为**头顶到大腿中部**（注视点在两端中间，约下胸 / 腹部；距离按这段范围贴合，头顶上方只留正常的头部空间），被抓时方位同样归玩家 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§5、§6.1。下面几条里凡是讲选边、换边、侧向偏好、Auto、六个档案的，以这一条为准。
@@ -369,6 +370,10 @@
 
 - [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
 - [ ] **换区不崩**（分支 `fix/territory-change-crashes`，移植 RagdollSystem `37424b7`/`5c3d9dc`/`c9e0037`②；共用判断 `Core/AreaChange.cs`）：布娃娃中（玩家死后倒地）且 Ragdoll 页签 → Armor Detachment 有护甲脱落 / 半脱挂件在场时，传送、返回（Return）、退出副本都不崩；几秒后（过去的崩溃落在换区后 2–4 s）也不崩。日志：换区时出现 `Ragdoll: area change — separated parts and armour pieces paused` / `ragdoll steps paused` / `clone teardown deferred to a safe frame` / `character writes skipped`（各至多每 5 s 一行），换区结束后一行 `Ragdoll: area change over — N deferred clone(s) deleted, M already gone with the area`。另看：换区后玩家动画正常（不卡在定格——换区中跳过了恢复动画速度）；新区里没有残留的脱落装备；平时（不换区）脱落、分离、武器掉落、尸体布娃娃与以前一样。
+
+### 2026-12-06 批次
+
+- [ ] **死亡过渡收紧后退**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → Death transition 选 Focused (self) 或 Focused；Distance 拉近）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2“收紧后退”、§11 第 10 条：倒下那一刻镜头不先大幅拉远，随倒下逐步放出；日志开始行 `The distance widens from the camera's D m at the death …`，每秒行 `the fall P% of the way`，结束行 `the eye at most E m from the look-at (D m at the death)`（E − D 以前约 1.8 m）。倒得远时身体可能短暂贴边或出画（用户已接受）；看僵直倒、被击飞时是否仍明显后退。
 
 ## 5. 搁置与未完成
 

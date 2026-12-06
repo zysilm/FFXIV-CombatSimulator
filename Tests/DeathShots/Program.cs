@@ -10,6 +10,7 @@ using DeathShots;
 //   dotnet run -c Release -- where             how far, how high each shot sits on a lying / standing body (for the documentation)
 //   dotnet run -c Release -- transition        the death transition: unit checks, Focused and Focused (self) against Default and Delayed's start on the recordings
 //   dotnet run -c Release -- transition --scan the same, with the Focused (self) candidates its numbers were chosen from
+//   dotnet run -c Release -- retreat           the Focused transitions: how far the camera pulls back at the death, near and far starts, synthetic and recorded falls
 //   dotnet run -c Release -- hash [--save <file> | --against <file>]
 //                                              one hash per run (every shot, no input) over every pose;
 //                                              --against compares with a saved list: equal = bit-identical output
@@ -64,6 +65,8 @@ switch (command)
         Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0,
             args.Length > 4 && Enum.TryParse<CombatSimulator.Camera.DeathShots.DeathShotTransition>(args[4], true, out var tr) ? CombatSimulator.Camera.DeathShots.DeathShotTransitions.Create(tr).FramesFall : null);
         return 0;
+    case "retreat":
+        return Transitions.Retreat(all);
     case "where":
         UnitChecks.Where();
         return 0;

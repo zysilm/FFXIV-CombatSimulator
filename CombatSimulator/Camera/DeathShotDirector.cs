@@ -164,7 +164,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     // the Focused framing's log
     private bool lastFocusing;
     private int focusFrames, focusInside;
-    private float focusWorst;
+    private float focusWorst, focusFarthest, focusFrom;
     private long nextFocusLogAt;
     private const long FocusLogMs = 1000;
 
@@ -649,7 +649,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         lastGrabbed = false;
         lastFocusing = false;
         focusFrames = focusInside = 0;
-        focusWorst = 0f;
+        focusWorst = focusFarthest = 0f;
+        focusFrom = float.NaN;
         haveLastOut = false;
         last = default;
         lastExpect = false;
@@ -1106,20 +1107,27 @@ public sealed unsafe class DeathShotDirector : IDisposable
             focusFrames++;
             if (o.BodyReach <= 1f) focusInside++;
             focusWorst = MathF.Max(focusWorst, MathF.Min(o.BodyReach, 99f));
+            focusFarthest = MathF.Max(focusFarthest, distance);
             var now = Environment.TickCount64;
             if (!lastFocusing)
             {
+                focusFrom = o.FallFrom;
                 log.Info($"{tag} — framing the fall from {t:0.0} s: envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} " +
-                         $"(span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m: the standing body down to the ground, and the ground {framing.FootprintReach:0.0#} × its height in front and behind" +
+                         $"(span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m: the standing body down to the ground, and the ground in front and behind widening with the fall " +
+                         $"to {framing.FootprintReach:0.0#} × its height" +
                          (framing.Forgets ? $"; what the body has left is let go after {framing.Memory:0.0} s" : "; it only ever grows") +
-                         $"), until the body rests; then {Label(o.Shot)}." +
+                         $"), until the body rests; then {Label(o.Shot)}. " +
+                         (float.IsFinite(o.FallFrom)
+                             ? $"The distance widens from the camera's {o.FallFrom:0.00} m at the death as the fall goes, all the way to the fit once the head is " +
+                               $"{framing.WidensOver:0.0#} × the height down or the hips have moved that far: a close camera is not first pulled back."
+                             : "No camera to start from: the fit at once.") +
                          (framing.Forgets ? $" The player's own body alone, tight (inside {framing.SafeFrame:0.00} of the frame, the shot's lens {Degrees(o.GoalFov):0.0}°): the opponent is ignored." : ""));
                 nextFocusLogAt = now + FocusLogMs;
             }
             else if (now >= nextFocusLogAt)
             {
                 nextFocusLogAt = now + FocusLogMs;
-                log.Info($"{tag} {t:0.0} s — envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} (span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m); " +
+                log.Info($"{tag} {t:0.0} s — envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} (span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m, the fall {o.FallProgress * 100f:0}% of the way); " +
                          $"frame: eye {distance:0.00} m from the look-at, lens {Degrees(o.Fov):0.0}°, body reach {o.BodyReach:0.00} of the way to the edge " +
                          $"({(o.BodyReach <= 1f ? "all of it in the picture" : "PART OF IT OUT")}); in the picture on {focusInside} of {focusFrames} frames so far.");
             }
@@ -1129,7 +1137,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             fallFramed = true;
             var why = o.Reason == "settled" ? "the body rests" : o.Grabbed ? "the body is grabbed" : "no longer asked for";
             log.Info($"{tag} ends at {t:0.0} s ({why}) — the whole body was in the picture on {focusInside} of {focusFrames} frames " +
-                     $"({(focusFrames > 0 ? 100f * focusInside / focusFrames : 100f):0.0}%), farthest reach {focusWorst:0.00}; easing to {Label(o.Shot)}.");
+                     $"({(focusFrames > 0 ? 100f * focusInside / focusFrames : 100f):0.0}%), farthest reach {focusWorst:0.00}, the eye at most {focusFarthest:0.00} m from the look-at ({(float.IsFinite(focusFrom) ? $"{focusFrom:0.00} m" : "no camera")} at the death); easing to {Label(o.Shot)}.");
         }
         lastFocusing = o.Focusing;
     }
