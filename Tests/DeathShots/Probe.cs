@@ -7,16 +7,16 @@ namespace DeathShots;
 /// <summary>One run, printed twice a second: for looking into what a shot did on one recording.</summary>
 internal static class Probe
 {
-    public static void Run(List<Trajectory> all, string name, string profileName, int azimuth, FallFraming? fall = null)
+    public static void Run(List<Trajectory> all, string name, string profileName, int azimuth, bool follow = false)
     {
         var t = all.FirstOrDefault(x => x.Name.Contains(name, StringComparison.OrdinalIgnoreCase));
         if (t == null || !Enum.TryParse<DeathShotProfile>(profileName, true, out var profile))
         {
-            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFace|LowFullBody> [start azimuth 0..7] [Focused|FocusedSelf]");
+            Console.Error.WriteLine("usage: probe <part of a recording name> <LowClose|LowFullBody|LowMidClose|...> [start azimuth 0..7] [Follow]");
             return;
         }
         var world = new RecordedWorld(t);
-        var cams = Runners.New(t, world, StartCamera.For(t, azimuth), profile, out var scale, frameFall: fall);
+        var cams = Runners.New(t, world, StartCamera.For(t, azimuth), profile, out var scale, follow: follow);
         Console.WriteLine($"{t.Name}: {t.Frames.Length} frames, {t.Seconds:F1} s, body scale {scale:F2}, exact ground triangles {t.Triangles.Length / 3}");
         var next = 0f;
         for (var i = 0; i < cams.Length; i++)
@@ -48,7 +48,7 @@ internal static class Probe
             var away = c.Eye - c.LookAt;
             Console.WriteLine($"  t={f.Time,5:F1} {(f.PhysicsStarted ? "ragdoll" : "anim   ")} {c.Pose,-8} {c.Shot,-15} hold={(c.Holding ? 1 : 0)} " +
                               $"az {DeathShotMath.Azimuth(away) * 57.3f,6:F1} dist {away.Length(),5:F2} elev {MathF.Asin(away.Y / away.Length()) * 57.3f,6:F1} clear {c.Eye.Y - (world.GroundBelow(c.Eye + new Vector3(0f, 1.5f, 0f)) ?? ground),5:F2} " +
-                              $"whole-body reach {(reach > 99f ? "behind" : reach.ToString("F2"))} (goal {(goalReach > 99f ? "behind" : goalReach.ToString("F2"))}, {Vector3.Distance(c.GoalEye, c.GoalLookAt):F2} m) hips above ground {p.Hips.Y - ground:F2} goal off {Vector3.Distance(c.Eye, c.GoalEye):F2}" +
+                              $"whole-body reach {(reach > 99f ? "behind" : reach.ToString("F2"))} (goal {(goalReach > 99f ? "behind" : goalReach.ToString("F2"))}, {Vector3.Distance(c.GoalEye, c.GoalLookAt):F2} m) hips above ground {p.Hips.Y - ground:F2} goal off {Vector3.Distance(c.Eye, c.GoalEye):F2} look lag {c.LookLag:F2}" +
                               $"{(c.PulledIn ? " pulled-in" : "")}{(c.Cut ? " CUT" : "")}{(c.Event != null ? " <" + c.Event + ">" : "")}");
         }
     }

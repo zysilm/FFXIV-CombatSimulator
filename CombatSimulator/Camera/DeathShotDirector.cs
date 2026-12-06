@@ -50,11 +50,11 @@ public readonly record struct DeathShotRequest(
 /// Directed mode the Directed camera has its own death framing and this does nothing. While Enemy Control's grab holds
 /// the body (a carried corpse included) the solver is told, and frames it as a held body ("When grabbed").
 ///
-/// How the shot takes over from the fight is the death transition ("Death transition", docs/DEATH_SHOTS.md §5.2), one
-/// <see cref="IDeathShotTransition"/> per death, asked at the one hand-over point (<see cref="TransitionLetsBegin"/>):
-/// Default, Focused and Focused (self) take over at the moment of death (the two Focused ones also have the solver
-/// frame the whole fall first, as their <see cref="FallFraming"/> says);
-/// Delayed leaves the picture to the duel camera until the death pose holds.
+/// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
+/// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
+/// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
+/// Zoom (§5.3) hands the game Default's pose unchanged and changes the lens alone (<see cref="DeathShotZoom"/>): it
+/// fits the body from the top of the head to the knees (to the feet on a shot that asks for it). Zoom follow (§5.4) is the same lens on Follow's pose.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
 {
@@ -81,6 +81,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         "j_asi_a_l", "j_asi_a_r", "j_asi_b_l", "j_asi_b_r", "j_asi_c_l", "j_asi_c_r",
     };
     private const int CoreBones = 7;
+    /// <summary>The knees among <see cref="Bones"/>, for the death transitions Zoom and Zoom follow (<see cref="DeathShotZoom"/>).</summary>
+    private static readonly int[] KneeBones = { Array.IndexOf(Bones, DeathShotZoom.KneeBones[0]), Array.IndexOf(Bones, DeathShotZoom.KneeBones[1]) };
 
     private static string Label(DeathShotProfile profile) => DeathShotProfiles.Label(profile);
 
@@ -100,6 +102,9 @@ public sealed unsafe class DeathShotDirector : IDisposable
     private readonly IPluginLog log;
     private readonly CameraCollisionWorld world = new();
     private readonly DeathShotSolver solver;
+    /// <summary>The death transitions Zoom / Zoom follow: Default's / Follow's camera with the lens fitted to the head
+    /// top and the knees.</summary>
+    private readonly DeathShotZoom zoom = new();
 
     /// <summary>True while a cutscene shot holds the camera (not while it blends out): the death shot waits.</summary>
     public Func<bool>? CutsceneOwnsCamera { get; set; }
@@ -154,19 +159,22 @@ public sealed unsafe class DeathShotDirector : IDisposable
     /// <summary>The player has turned the camera when they have turned it this far in all.</summary>
     private const float TurnedAtAll = 2f * MathF.PI / 180f;
 
-    // The transition from the fight to the shot ("Death transition", config.DuelDeathShotTransition): chosen at the
-    // death and kept for it. Whether it has let the shot begin in this death, and whether the Focused framing of the
-    // fall has run its course in it (a shot that starts again in the same death does not frame the fall again).
-    private IDeathShotTransition? transition;
-    private bool transitionPassed, fallFramed;
-    private static readonly BodyPoints NoBody = new(new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN),
-        new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN));
-    // the Focused framing's log
-    private bool lastFocusing;
-    private int focusFrames, focusInside;
-    private float focusWorst;
-    private long nextFocusLogAt;
-    private const long FocusLogMs = 1000;
+    // The transition from the fight to the shot ("Death transition", config.DuelDeathShotTransition): read when this
+    // death's shot first starts and kept for the death (a shot that starts again after a cutscene keeps it).
+    private DeathShotTransition transition;
+    private bool transitionChosen;
+    // the transition's log: how far the look-at trails the shot while the body moves (per second with Follow and Zoom
+    // follow; a summary for each when the body comes to rest)
+    private int lagFrames, secondFrames;
+    private float lagSum, lagMost, secondLagMost, secondLagSum, secondEyeLagMost, secondCarried;
+    private bool lagReported;
+    private long nextLagLogAt;
+    private const long LagLogMs = 1000;
+    // Zoom's and Zoom follow's lines: the start line waits for the first frame; per second, the narrowest and widest lens handed out and
+    // the head top to the knees as a part of the frame's height (mean over the frames it could be measured)
+    private bool zoomStartPending;
+    private float secondLensLeast, secondLensMost, secondSpanSum;
+    private int secondSpanFrames;
 
     // blend back to the game's camera
     private float blendOutTime;
@@ -220,15 +228,6 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     /// <summary>One line for the Camera tab.</summary>
     public string Status => status;
-
-    /// <summary>
-    /// The player is down and the death transition holds the death shot off ("Delayed": until the death pose holds):
-    /// the duel camera keeps the picture meanwhile. Read by the duel camera, which ticks before this, so on the frame
-    /// of the death (before this has chosen the death's transition) it is the setting that answers.
-    /// </summary>
-    public bool HoldsOffForTheDeathPose =>
-        !transitionPassed && state == State.Idle && !failed && DuelMode && combatEngine.IsActive && !combatEngine.State.PlayerState.IsAlive &&
-        (transition?.CanWait ?? DeathShotTransitions.Create(config.DuelDeathShotTransition).CanWait);
 
     /// <summary>Raw mouse wheel from the plugin's draw pass (the game's zoom is held during the shot).</summary>
     public void NotifyMouseWheel(float wheel)
@@ -319,9 +318,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         if (alive)
         {
             deathAnimationStarted = false;
-            // The next death chooses its transition again.
-            transition = null;
-            transitionPassed = fallFramed = false;
+            // The next death reads its transition again.
+            transitionChosen = false;
         }
         Advance(dt);
         if (!DuelMode || !combatEngine.IsActive || sceneActive())
@@ -343,61 +341,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             if (state is State.Running or State.Waiting) Stop("no player");
             return;
         }
-        var request = new DeathShotRequest(player.Address, config.DuelDeathShot, RagdollToCome: !deathAnimationStarted);
-        if (!TransitionLetsBegin(dt, in request))
-            return;
-        Run(dt, request);
-    }
-
-    /// <summary>
-    /// The one hand-over point of the death transition (docs/DEATH_SHOTS.md §5.2): chosen from the setting at the
-    /// death and kept for it; asked every frame until it lets the shot begin. Default and Focused let it begin at
-    /// once (nothing is read for them). Delayed is fed the body until the death pose holds; meanwhile the duel camera
-    /// keeps the picture (<see cref="HoldsOffForTheDeathPose"/>). It stops waiting at once when a cutscene shot or the
-    /// game takes the camera (the shot then waits for them as it always does).
-    /// </summary>
-    private bool TransitionLetsBegin(float dt, in DeathShotRequest request)
-    {
-        if (transitionPassed) return true;
-        if (transition == null)
-        {
-            transition = DeathShotTransitions.Create(config.DuelDeathShotTransition);
-            if (transition.CanWait)
-                log.Info($"DuelCam: transition={DeathShotTransitions.Label(transition.Kind)} — the player is down; the fight camera keeps the picture until the death pose holds " +
-                         $"(the death animation in its loop, or the ragdoll at rest; at most {DeathRestGate.MaxWait:0} s), then the death shot takes over.");
-        }
-        string? why = null;
-        if (transition.CanWait && state == State.Idle && !transition.MayBegin(ReadWait(dt, in request)))
-        {
-            var above = CutsceneOwnsCamera?.Invoke() == true ? CameraOwner.CutsceneShot : coordinator.CurrentOwner;
-            why = above > CameraOwner.DynamicDeath ? $"{above} has the camera" : GameOwnsCamera();
-            if (why == null)
-            {
-                var key = -20 - (int)(transition.Waited * 2f);
-                if (statusKey != key) SetStatus(key, $"death shot waits for the death pose ({DeathShotTransitions.Label(transition.Kind)}) — {transition.Waited:0.0} s");
-                return false;
-            }
-        }
-        transitionPassed = true;
-        if (!transition.CanWait) return true;
-        log.Info($"DuelCam: transition={DeathShotTransitions.Label(transition.Kind)} waited {transition.Waited:0.0} s ({transition.Why ?? why ?? "a shot is already under way"}) — " +
-                 "the death shot takes over on the next frame, from the picture the fight camera leaves.");
-        // The duel camera ticks before this and lets go on its next tick: the shot starts then, so the hand-over is the
-        // same one as at the moment of death.
-        return state != State.Idle;
-    }
-
-    /// <summary>The body for a transition that waits: the ragdoll's rigid bodies once its physics runs, the animated
-    /// bones before (as <see cref="Step"/> reads them); points that cannot be read are NaN (it keeps waiting, up to its
-    /// limit).</summary>
-    private DeathWait ReadWait(float dt, in DeathShotRequest request)
-    {
-        var ragdoll = ragdollFor(request.Subject);
-        var physics = ragdoll is { IsActive: true, PhysicsStarted: true } && ReadBodies(ragdoll);
-        var points = physics ? PointsOf(bodyNow) : ReadBones(request.Subject) ? PointsOf(boneNow) : NoBody;
-        var expect = config.EnableRagdoll &&
-            (request.RagdollToCome || ragdoll is { IsActive: true } && (physics || !ragdoll.PhysicsStarted));
-        return new DeathWait(points, dt, !request.RagdollToCome, expect, physics);
+        Run(dt, new DeathShotRequest(player.Address, config.DuelDeathShot, RagdollToCome: !deathAnimationStarted));
     }
 
     /// <summary>Before <see cref="Run"/>: the blend back to the game's camera, and the end of a shot nobody asked
@@ -617,7 +561,23 @@ public sealed unsafe class DeathShotDirector : IDisposable
             haveShotAngle = true;
         }
         grabYaw = 0f;
+        // The death transition: read once per death (a shot that starts again after a cutscene keeps it).
+        if (!transitionChosen)
+        {
+            transition = DeathShotTransitions.Of(config.DuelDeathShotTransition);
+            transitionChosen = true;
+            // (Zoom's and Zoom follow's line waits for the first frame: it says what lens the body asks for.)
+            zoomStartPending = DeathShotTransitions.Zooms(transition);
+            if (!zoomStartPending)
+            log.Info(transition == DeathShotTransition.Follow
+                ? $"DuelCam: transition=Follow — the death shot takes over at once and eases in to {Label(profile)}, carried with the body as it moves " +
+                  $"(the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed): the look-at point and the eye keep up with the fall. " +
+                  "Once a second while the body moves: how far the look-at trails the shot."
+                : $"DuelCam: transition=Default — the death shot takes over at once and eases in to {Label(profile)}; its springs follow the body " +
+                  $"(look-at {DeathShotSolver.EntryLookSmoothTime:0.0#} s for the first {DeathShotSolver.EntrySeconds:0.#} s, then {DeathShotSolver.LookSmoothTime:0.0#} s, at most {DeathShotSolver.MaxLookSpeed:0} m/s): a fast fall is answered a moment late.");
+        }
         solver.Begin(eye, look, rendered, recall);
+        zoom.Reset();
         state = State.Running;
         shotTime = 0f;
         hadFrame = false;
@@ -647,9 +607,11 @@ public sealed unsafe class DeathShotDirector : IDisposable
         lastSettled = lastPulled = false;
         lastPops = 0;
         lastGrabbed = false;
-        lastFocusing = false;
-        focusFrames = focusInside = 0;
-        focusWorst = 0f;
+        lagFrames = secondFrames = 0;
+        lagSum = lagMost = secondLagMost = secondLagSum = secondEyeLagMost = secondCarried = 0f;
+        lagReported = false;
+        nextLagLogAt = Environment.TickCount64 + LagLogMs;
+        ResetZoomSecond();
         haveLastOut = false;
         last = default;
         lastExpect = false;
@@ -765,7 +727,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             AllowBelowGround = config.DuelDeathShotBelowGround,
             Grabbed = bodyGrabbed(),
             GrabbedFraming = config.DuelDeathShotGrabbed,
-            FrameFall = fallFramed ? null : transition?.FramesFall,
+            Follow = DeathShotTransitions.Follows(transition),
         });
 
         // This death's angle from the facing, for RememberAngle (while the turn to a remembered angle is under way
@@ -781,11 +743,21 @@ public sealed unsafe class DeathShotDirector : IDisposable
         lastPhysics = physics;
         shotTime += Math.Clamp(dt, 0f, 0.1f);
 
-        if (CutsceneView.CanHandOver(o.Eye, o.LookAt) && float.IsFinite(o.Fov))
+        // Zoom / Zoom follow: the pose is Default's / Follow's, the lens is fitted to the head top and the knees (from the bones read this frame;
+        // a knee never read is none, and the lens is then Default's).
+        var lens = o.Fov;
+        if (DeathShotTransitions.Zooms(transition))
+        {
+            Vector3? kneeL = boneKnown[KneeBones[0]] ? source[KneeBones[0]] : null;
+            Vector3? kneeR = boneKnown[KneeBones[1]] ? source[KneeBones[1]] : null;
+            lens = zoom.Step(in o, in points, kneeL, kneeR, solver.BodyScale, aspect, userSize, dt);
+        }
+
+        if (CutsceneView.CanHandOver(o.Eye, o.LookAt) && float.IsFinite(lens))
         {
             poseEye = o.Eye;
             poseLook = o.LookAt;
-            poseFov = o.Fov;
+            poseFov = lens;
             havePose = true;
         }
         Submit();
@@ -1046,7 +1018,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
                 ? $"DeathShot: the body is held at {t:0.0} s — framed as a held body ({Label(o.Shot)}) until it is let go and lies still."
                 : $"DeathShot: the body lies still again at {t:0.0} s — back to {Label(o.Shot)}.");
         }
-        ReportFocus(in o, t);
+        ReportTransition(in o, t);
 
         if (o.TerrainPops > lastPops)
             log.Info($"DeathShot: the eye was inside terrain at {t:0.0} s and was put on its surface ({o.TerrainPops} so far).");
@@ -1086,52 +1058,105 @@ public sealed unsafe class DeathShotDirector : IDisposable
         log.Info($"DeathShot: {t:0.0} s — {Label(o.Shot)} [{PoseWord(o.Pose)}], " +
                  $"{(o.Holding ? "holding" : expect && !physics ? "waiting for the ragdoll" : "following")}, {(physics ? "ragdoll bodies" : "bones")}; " +
                  $"{Side(in o, in points)}, eye {(ground is { } g ? o.Eye.Y >= g ? $"{o.Eye.Y - g:0.00} m above ground" : $"{g - o.Eye.Y:0.00} m BELOW ground" : "over no ground")}, " +
-                 $"lens {Degrees(o.Fov):0.0}°; player's orbit {Degrees(userYaw):+0;-0}° since the start ({Degrees(windowYaw):0}° turned in the last 5 s), azimuth {Degrees(o.Azimuth):0}°{(haveShotAngle ? $" = {Degrees(shotAngle):+0;-0}° from the facing" : "")}{(o.Recalling ? " (turning to the remembered angle)" : "")}, size ×{userSize:0.00}; " +
+                 $"lens {Degrees(poseFov):0.0}°{(DeathShotTransitions.Zooms(transition) ? $" (zoomed; the shot's own {Degrees(o.Fov):0.0}°)" : "")}; player's orbit {Degrees(userYaw):+0;-0}° since the start ({Degrees(windowYaw):0}° turned in the last 5 s), azimuth {Degrees(o.Azimuth):0}°{(haveShotAngle ? $" = {Degrees(shotAngle):+0;-0}° from the facing" : "")}{(o.Recalling ? " (turning to the remembered angle)" : "")}, size ×{userSize:0.00}; " +
                  $"last 5 s: eye up to {windowEyeSpeed:0.00} m/s, view up to {windowViewRate:0}°/s, " +
                  $"{(windowFrames > 0 ? (float)windowRays / windowFrames : 0f):0.0} rays/frame (max {windowRaysMax}); " +
                  $"{(o.Grabbed ? "held; " : "")}{(o.PulledIn ? "view blocked, pulled in; " : "")}handed {overrideCount}.");
         ResetWindow();
     }
 
-    /// <summary>The Focused transitions' lines (<c>transition=Focused</c> / <c>transition=FocusedSelf</c>): when it
-    /// starts framing the fall, once a second while it does (the space the fall takes up, the frame, whether the whole
-    /// body is in it), and when it hands over to the shot.</summary>
-    private void ReportFocus(in DeathShotOutput o, float t)
+    /// <summary>
+    /// The death transition's lines (<c>DuelCam: transition=Default</c> / <c>Follow</c> / <c>Zoom</c> / <c>Zoom follow</c>):
+    /// how far the look-at point trails where the shot wants it (its subject) while the body moves (not at rest, not
+    /// held). With Follow once a second (the mean and the most of that second, the eye's most, how far the camera was
+    /// carried with the body); for each, a summary when the body comes to rest, to compare them in the log. Zoom: its
+    /// start line on the first frame, and once a second while the body is not at rest, the lens handed out, the lens it
+    /// is heading for and the head top to the knees as a part of the frame's height (its rest line says the same).
+    /// Zoom follow: Zoom's lines, its line a second carrying Follow's numbers as well.
+    /// </summary>
+    private void ReportTransition(in DeathShotOutput o, float t)
     {
-        var distance = Vector3.Distance(o.Eye, o.LookAt);
-        var framing = transition?.FramesFall ?? FallFraming.Whole;
-        var tag = $"DuelCam: transition={framing.Kind}";
-        if (o.Focusing)
+        var tag = $"DuelCam: transition={DeathShotTransitions.Label(transition)}";
+        var now = Environment.TickCount64;
+        var zooming = DeathShotTransitions.Zooms(transition);
+        if (zooming)
         {
-            focusFrames++;
-            if (o.BodyReach <= 1f) focusInside++;
-            focusWorst = MathF.Max(focusWorst, MathF.Min(o.BodyReach, 99f));
-            var now = Environment.TickCount64;
-            if (!lastFocusing)
+            if (zoomStartPending)
             {
-                log.Info($"{tag} — framing the fall from {t:0.0} s: envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} " +
-                         $"(span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m: the standing body down to the ground, and the ground {framing.FootprintReach:0.0#} × its height in front and behind" +
-                         (framing.Forgets ? $"; what the body has left is let go after {framing.Memory:0.0} s" : "; it only ever grows") +
-                         $"), until the body rests; then {Label(o.Shot)}." +
-                         (framing.Forgets ? $" The player's own body alone, tight (inside {framing.SafeFrame:0.00} of the frame, the shot's lens {Degrees(o.GoalFov):0.0}°): the opponent is ignored." : ""));
-                nextFocusLogAt = now + FocusLogMs;
+                zoomStartPending = false;
+                log.Info($"{tag} — the death shot takes over at once and eases in to {Label(o.Shot)} " +
+                         (DeathShotTransitions.Follows(transition)
+                             ? $"exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed), only the lens changes: "
+                             : "exactly as Default (eye and look-at), only the lens changes: ") +
+                         $"it zooms to fit the body from the top of the head to the " +
+                         (ShotRecipe.Of(o.Shot) is { ZoomSpan: ZoomSpan.HeadToFeet } toFeet ? $"feet into {toFeet.SafeFrame:0.00} of the frame " : $"knees into {DeathShotZoom.SafeFrame:0.00} of the frame ") +
+                         $"(lens {Degrees(DeathShotZoom.MinFov):0}° at the narrowest, at most ×{DeathShotZoom.WidenLimit:0.00} of the shot's own; spring {DeathShotZoom.SmoothTime:0.0} s, at most {Degrees(DeathShotZoom.MaxRate):0}°/s). " +
+                         $"Now: {ZoomState(o)}. Once a second while the body moves: the lens and the fit" +
+                         (DeathShotTransitions.Follows(transition) ? ", and how far the look-at trails the shot." : "."));
             }
-            else if (now >= nextFocusLogAt)
+            secondLensLeast = MathF.Min(secondLensLeast, zoom.Fov);
+            secondLensMost = MathF.Max(secondLensMost, zoom.Fov);
+            if (float.IsFinite(zoom.Span))
             {
-                nextFocusLogAt = now + FocusLogMs;
-                log.Info($"{tag} {t:0.0} s — envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} (span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m); " +
-                         $"frame: eye {distance:0.00} m from the look-at, lens {Degrees(o.Fov):0.0}°, body reach {o.BodyReach:0.00} of the way to the edge " +
-                         $"({(o.BodyReach <= 1f ? "all of it in the picture" : "PART OF IT OUT")}); in the picture on {focusInside} of {focusFrames} frames so far.");
+                secondSpanSum += zoom.Span;
+                secondSpanFrames++;
             }
         }
-        else if (lastFocusing)
+        if (!o.Holding && !o.Grabbed)
         {
-            fallFramed = true;
-            var why = o.Reason == "settled" ? "the body rests" : o.Grabbed ? "the body is grabbed" : "no longer asked for";
-            log.Info($"{tag} ends at {t:0.0} s ({why}) — the whole body was in the picture on {focusInside} of {focusFrames} frames " +
-                     $"({(focusFrames > 0 ? 100f * focusInside / focusFrames : 100f):0.0}%), farthest reach {focusWorst:0.00}; easing to {Label(o.Shot)}.");
+            lagReported = false;
+            lagFrames++;
+            lagSum += o.LookLag;
+            lagMost = MathF.Max(lagMost, o.LookLag);
+            secondFrames++;
+            secondLagSum += o.LookLag;
+            secondLagMost = MathF.Max(secondLagMost, o.LookLag);
+            secondEyeLagMost = MathF.Max(secondEyeLagMost, Vector3.Distance(o.Eye, o.GoalEye));
+            secondCarried += o.Carried;
         }
-        lastFocusing = o.Focusing;
+        else if (o.Holding && !lagReported && lagFrames > 0)
+        {
+            lagReported = true;
+            log.Info($"{tag}: the body rests at {t:0.0} s — while it moved the look-at trailed the shot by {lagSum / lagFrames:0.00} m on average, " +
+                     $"at most {lagMost:0.00} m ({lagFrames} frames){(zooming ? $"; {ZoomState(o)}" : "")}.");
+        }
+        if (transition == DeathShotTransition.Default || now < nextLagLogAt) return;
+        nextLagLogAt = now + LagLogMs;
+        // Follow's part of the line (Follow, Zoom follow): how far the look-at trailed in the last second.
+        var following = DeathShotTransitions.Follows(transition) && secondFrames > 0
+            ? $"look-at {secondLagSum / secondFrames:0.00} m off the shot's subject on average in the last second, at most {secondLagMost:0.00} m; " +
+              $"eye at most {secondEyeLagMost:0.00} m off its goal; carried {secondCarried:0.00} m with the body"
+            : null;
+        secondFrames = 0;
+        secondLagSum = secondLagMost = secondEyeLagMost = secondCarried = 0f;
+        if (zooming)
+        {
+            if (!o.Holding && secondLensMost > 0f)
+                log.Info($"{tag} {t:0.0} s — {ZoomState(o)}; lens {Degrees(secondLensLeast):0.0}–{Degrees(secondLensMost):0.0}° in the last second, " +
+                         $"head top to {SpanEnd} {(secondSpanFrames > 0 ? $"{100f * secondSpanSum / secondSpanFrames:0}%" : "not measured")} of the frame's height on average" +
+                         $"{(following != null ? $"; {following}" : "")}.");
+            ResetZoomSecond();
+            return;
+        }
+        if (following != null) log.Info($"{tag} {t:0.0} s — {following}.");
+    }
+
+    /// <summary>Zoom now: the lens handed out, its goal, the shot's own, and the head top to the knees in the picture.</summary>
+    private string ZoomState(in DeathShotOutput o) =>
+        $"lens {Degrees(zoom.Fov):0.0}° → target {Degrees(zoom.TargetFov):0.0}° (the shot's own {Degrees(o.Fov):0.0}°), " +
+        (zoom.Fitted && float.IsFinite(zoom.Span)
+            ? $"head top to {SpanEnd} {100f * zoom.Span:0}% of the frame's height, reaching {100f * zoom.Reach:0}% of the way to the edge"
+            : $"head top or {SpanEnd} not readable: the shot's own lens");
+
+    /// <summary>What the zoom fits the head top down to on this shot (<see cref="ZoomSpan"/>).</summary>
+    private string SpanEnd => zoom.ToFeet ? "feet" : "knees";
+
+    private void ResetZoomSecond()
+    {
+        secondLensLeast = float.MaxValue;
+        secondLensMost = 0f;
+        secondSpanSum = 0f;
+        secondSpanFrames = 0;
     }
 
     private void ResetWindow()

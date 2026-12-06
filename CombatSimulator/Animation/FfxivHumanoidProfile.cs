@@ -121,10 +121,17 @@ public static class FfxivHumanoidProfile
             MassBudget = MassBudget(),
 
             HingeFrameTargets = ImmutableArray.Create(
+                // Hinges whose axis and fold direction come from the bone's own bind-pose frame, carried by its
+                // live rotation (pose-independent; see the library's BuildBindPoseHingeFrames).
                 new HingeFrameTarget("j_asi_b_l", "j_asi_a_l", "j_asi_c_l"), // upper knee: thigh -> shin -> calf
                 new HingeFrameTarget("j_asi_b_r", "j_asi_a_r", "j_asi_c_r"),
                 new HingeFrameTarget("j_asi_c_l", "j_asi_b_l", "j_asi_d_l"), // lower knee: shin -> calf -> ankle
-                new HingeFrameTarget("j_asi_c_r", "j_asi_b_r", "j_asi_d_r")),
+                new HingeFrameTarget("j_asi_c_r", "j_asi_b_r", "j_asi_d_r"),
+                // Elbow: upper arm -> forearm -> hand. Without this the elbow's axis came from the character's
+                // facing (flattened yaw), which is meaningless for a body that is lying or falling: the hinge
+                // started up to ~75° violated and the first step slammed the forearm into place.
+                new HingeFrameTarget("j_ude_b_l", "j_ude_a_l", "j_te_l"),
+                new HingeFrameTarget("j_ude_b_r", "j_ude_a_r", "j_te_r")),
 
             // Only the torso and the thighs are fitted: they are what a lying body rests on, and where a
             // fixed volume around the bone is furthest from the surface (the spine runs along the back of
@@ -347,12 +354,14 @@ public static class FfxivHumanoidProfile
             // Head and neck.
             { "j_kao", 0.036f },
             { "j_kubi", 0.045f },
-            // Trunk. Two clavicles receive .001 each from the thorax/chest allocation.
+            // Trunk. Two clavicles receive .010 each (0.7 kg of 70) from the chest allocation (.104 - .018 = .086),
+            // so the total is unchanged. At .001 (0.07 kg, 1/104 of the chest) the clavicle was a near-massless link
+            // between the chest and a whole arm: the arm's reaction spun it up to the angular cap on the first step.
             { "j_kosi", 0.142f },
             { "j_sebo_a", 0.139f },
             { "j_sebo_b", 0.110f },
-            { "j_sebo_c", 0.104f },
-            { "j_sako", 0.001f },
+            { "j_sebo_c", 0.086f },
+            { "j_sako", 0.010f },
         }.ToImmutableDictionary(),
         ProximalFingers = ImmutableArray.Create(
             Sided("j_oya_a"), Sided("j_hito_a"), Sided("j_naka_a"), Sided("j_kusu_a"), Sided("j_ko_a")),
@@ -382,13 +391,16 @@ public static class FfxivHumanoidProfile
     //   Hip      flexion 120, extension 20, abduction 45, adduction 25, axial +/-40
     //   Shoulder flexion 170, extension 50, abduction 170, adduction 40, axial +/-90
     //   Ankle    dorsiflexion 20, plantarflexion 45,         inv/eversion +/-20
-    //   Neck     flexion/extension +/-45, lateral +/-40,     axial +/-70
-    //   Spine    (per segment) flex/ext +/-15, lateral +/-15, axial +/-10
     //
-    // Wired: the AXIAL twist range of every joint and the knee/elbow FLEXION + HYPEREXTENSION
-    // bounds about the hinge axis. Only active while RagdollAnatomicalRom is on; off by
-    // default (the twist governors, hemisphere locks, and profile-table limits stay active
-    // regardless).
+    // Wired, while RagdollAnatomicalRom is on (off by default): the hip and shoulder swing as
+    // per-direction caps plus their axial range, the knee's fold cap, and the ankle's axial range.
+    // Directions are the parent bone's own axes and angles are measured from the joint's rest in
+    // the reference pose (the library's joint frames, docs/RAGDOLL_JOINT_MODEL.md), so the table
+    // means the same lying, falling or standing. The knee/elbow hyperextension stop and the
+    // elbow's flexion and pronation walls are the joints' own signed limits, always on.
+    // The spine, neck, head and clavicle have no entry on purpose: a direction-less entry is only
+    // a cone, and the cone each of them already has in BoneDefinitions is the tighter one. With
+    // the option on they keep it, measured from the joint's rest instead of the hand-off pose.
     private static ImmutableDictionary<string, JointRom> RangeOfMotion() => new Dictionary<string, JointRom>
     {
         // Hinge joints
@@ -399,10 +411,10 @@ public static class FfxivHumanoidProfile
         // j_asi_c); a measured death pose bent j_asi_c (lower) more than j_asi_b (upper) — see
         // LogLegBoneStructureDiagnostics — so the budget below is weighted the same way rather
         // than split evenly or given to each in full (which would let the pair fold past 180°).
-        { "j_asi_b", new JointRom(D2R(60f),  D2R(5f),   0f,        0f,        D2R(-10f), D2R(10f)) }, // Knee (upper, shin)
-        { "j_asi_c", new JointRom(D2R(100f), D2R(5f),   0f,        0f,        D2R(-10f), D2R(10f)) }, // Knee (lower, calf)
+        { "j_asi_b", new JointRom(D2R(50f),  D2R(5f),   0f,        0f,        D2R(-10f), D2R(10f)) }, // Knee (upper, shin)
+        { "j_asi_c", new JointRom(D2R(85f),  D2R(5f),   0f,        0f,        D2R(-10f), D2R(10f)) }, // Knee (lower, calf)
         { "j_ude_b", new JointRom(D2R(145f), D2R(5f),   0f,        0f,        D2R(-80f), D2R(80f)) }, // Elbow (forearm)
-        // Ball joints (axial wired now; swing fields deferred to Tier A)
+        // Ball joints
         // Hip flexion: 120° is the CLINICAL value measured with a bent knee. With the knee
         // extended the two-joint hamstrings cap passive flexion at ~80–90°; death poses mostly
         // have near-straight legs, so 95° is the relaxed-body compromise (no cross-joint
@@ -410,11 +422,9 @@ public static class FfxivHumanoidProfile
         // its chest flat onto its legs.
         { "j_asi_a", new JointRom(D2R(95f),  D2R(20f),  D2R(45f),  D2R(25f),  D2R(-40f), D2R(40f)) }, // Hip (thigh)
         { "j_ude_a", new JointRom(D2R(170f), D2R(50f),  D2R(170f), D2R(40f),  D2R(-90f), D2R(90f)) }, // Shoulder (upper arm)
-        { "j_sako",  new JointRom(D2R(170f), D2R(50f),  D2R(170f), D2R(40f),  D2R(-90f), D2R(90f)) }, // Shoulder (clavicle)
+        // The clavicle (j_sako) has no entry on purpose: these are the glenohumeral ranges, measured from the
+        // arm hanging at the side, and a clavicle neither hangs nor turns 90 degrees about itself. Without an
+        // entry it keeps its own small cone and twist range (BoneDefinitions), measured from its rest on the chest.
         { "j_asi_d", new JointRom(D2R(20f),  D2R(45f),  0f,        0f,        D2R(-20f), D2R(20f)) }, // Ankle (foot): dorsi/plantar + inv/ev
-        { "j_kubi",  new JointRom(D2R(45f),  D2R(45f),  D2R(40f),  D2R(40f),  D2R(-70f), D2R(70f)) }, // Neck
-        { "j_sebo_a",new JointRom(D2R(15f),  D2R(15f),  D2R(15f),  D2R(15f),  D2R(-10f), D2R(10f)) }, // Lower spine
-        { "j_sebo_b",new JointRom(D2R(15f),  D2R(15f),  D2R(15f),  D2R(15f),  D2R(-10f), D2R(10f)) }, // Mid spine
-        { "j_sebo_c",new JointRom(D2R(15f),  D2R(15f),  D2R(15f),  D2R(15f),  D2R(-10f), D2R(10f)) }, // Chest
     }.ToImmutableDictionary();
 }

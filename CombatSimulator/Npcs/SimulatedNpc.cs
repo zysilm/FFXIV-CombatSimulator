@@ -41,6 +41,12 @@ public unsafe class SimulatedNpc : Combatant
     /// its range tests then use the same reach and the same gap as its movement.
     /// </summary>
     public bool CrowdDriven { get; set; }
+    /// <summary>
+    /// The target <see cref="Combatant.InReach"/> was judged against on the last crowd pass while
+    /// fighting; null otherwise. A different target (a fresh engagement or a switch) is judged afresh
+    /// (<see cref="CombatantMath.InReachOnEngage"/>), the same one with the hysteresis.
+    /// </summary>
+    public Simulation.SimulatedEntityState? ReachTarget { get; set; }
     /// <summary>Moving at a walk (a patrol), not a run.</summary>
     public bool WalkPace { get; set; }
     /// <summary>Where this enemy is going to carry off the fallen lord's body (Warring States), or null.</summary>

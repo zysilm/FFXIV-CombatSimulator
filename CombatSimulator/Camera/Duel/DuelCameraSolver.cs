@@ -109,6 +109,19 @@ public sealed class DuelCameraSolver
     public const float BaseElevation = 10f * Deg;
     public const float MinUserPitch = -14f * Deg, MaxUserPitch = 30f * Deg;
     public const float WheelStep = 0.10f, MinUserSize = 0.6f, MaxUserSize = 1.8f;
+
+    // ---- the saved "Distance" (docs/DUEL_CAMERA.md §2.1) ----
+    /// <summary>Steps either side of the framing's own distance (<see cref="DuelInput.Distance"/>). Further: a wheel
+    /// notch's worth each (×1.65 at the most). Closer: from the framing's own distance to the closest, evenly in
+    /// log-distance.</summary>
+    public const int DistanceSteps = 5;
+    /// <summary>At the closest, the low point of the player that stays in the picture sits this far up (feet to head
+    /// bone), and the eye comes as near as the fit allows (the safe part of the picture filled; further back only
+    /// when the opponent would not fit). With the head point above, the picture shows the player from the top of the
+    /// head to the bottom of the hips (Tests/DuelCamera "closest").</summary>
+    public const float ClosestPlayerLow = 0.78f;
+    /// <summary>... and the opponent's (as high as the wheel takes it).</summary>
+    public const float ClosestOpponentLow = 0.6f;
     /// <summary>The player's left/right offset goes back to nothing after this long without input, over about this long.</summary>
     public const float YawRecentreDelay = 1.0f, YawRecentreTime = 0.8f;
     /// <summary>The player may turn the camera this far off "behind the player" on either side.</summary>
@@ -196,6 +209,8 @@ public sealed class DuelCameraSolver
 
     // the player's hand
     private float userYaw, userPitch, userSize = 1f, yawIdle = 10f;
+    // the saved "Distance" this frame, in steps (0 = the framing's own)
+    private int step;
 
     // the yaw the player moves by, as a lean off the rendered one
     private float moveLean, moveLeanVel;
@@ -288,6 +303,7 @@ public sealed class DuelCameraSolver
         if (!began || !input.Player.IsFinite) return last;
         var aspect = float.IsFinite(input.Aspect) && input.Aspect > 0.2f && input.Aspect < 8f ? input.Aspect : 16f / 9f;
         var recipe = RecipeFor(input.Framing);
+        step = Math.Clamp(input.Distance, -DistanceSteps, DistanceSteps);
         var player = input.Player;
         var two = input.Opponent is { IsFinite: true };
         var opponent = two ? input.Opponent!.Value : default;
@@ -419,11 +435,32 @@ public sealed class DuelCameraSolver
         eps = DeathShotMath.Spring(eps, BaseElevation + userPitch, ref epsVel, ElevationSmooth, ElevationCap, dt);
 
         // ---- how far, and the lens: the recipe's for this separation, more when the fighters do not fit ----
-        BuildPoints(in opponent, twoShot, scale, recipe.PlayerFrom);
         var preferred = twoShot
             ? recipe.Near + (recipe.Far - recipe.Near) * DeathShotMath.SmoothStep((separation / scale - TightenRange) / (WidenRange - TightenRange))
             : recipe.Single;
-        preferred = MathF.Max(MinDistance * scale, preferred * scale * userSize);
+        if (step >= 0)
+        {
+            // The framing's own distance (step 0: exactly as before the setting existed), or further by whole wheel notches.
+            var size = step == 0 ? userSize : userSize * MathF.Exp(WheelStep * step);
+            BuildPoints(in opponent, twoShot, scale, PlayerLow(recipe.PlayerFrom, size), OpponentLow(size));
+            preferred = MathF.Max(MinDistance * scale, preferred * scale * size);
+        }
+        else
+        {
+            // Closer: from the framing's own distance to the closest, where the eye comes as near as the player from
+            // the top of the head to the bottom of the hips (and the opponent) fit in the picture. Not by a factor:
+            // the framings' own distances are 1.4 to 3.7 times that, and a factor would leave steps that do nothing.
+            // MinDistance does not hold the eye back here; the fit does.
+            var t = 1f + step / (float)DistanceSteps;
+            BuildPoints(in opponent, twoShot, scale, ClosestPlayerLow, ClosestOpponentLow);
+            var closest = FitDistance(recipe.Fov, aspect, 0.5f * scale, recipe.Max * scale);
+            var own = MathF.Max(closest, MathF.Max(MinDistance * scale, preferred * scale));
+            BuildPoints(in opponent, twoShot, scale,
+                ClosestPlayerLow + (PlayerLow(recipe.PlayerFrom, userSize) - ClosestPlayerLow) * t,
+                ClosestOpponentLow + (OpponentLow(userSize) - ClosestOpponentLow) * t);
+            // (The wheel on top: wheeled in, the fit below holds the eye at the closest; wheeled out, further.)
+            preferred = MathF.Exp(MathF.Log(closest) + (MathF.Log(own) - MathF.Log(closest)) * t) * userSize;
+        }
         var distanceTarget = preferred;
         var fovTarget = recipe.Fov;
         var over = Overflow(EyeAt(preferred), recipe.Fov, aspect);
@@ -709,22 +746,43 @@ public sealed class DuelCameraSolver
 
     /// <summary>What has to stay in the picture: each fighter's head and a point low on the body (not the feet: a
     /// close two-shot may lose them).</summary>
-    private void BuildPoints(in DuelSubject opponent, bool twoShot, float scale, float playerFrom)
+    /// <summary>How far up the player (feet to head) the low point that stays in the picture is, for the framing's
+    /// <paramref name="playerFrom"/> and a size (the wheel's, times further steps of the Distance setting): wheeled in
+    /// closer than the recipe, the player asked for less of the bodies, not for the camera to back off again.</summary>
+    private static float PlayerLow(float playerFrom, float size) => MathF.Min(0.7f, playerFrom + MathF.Max(0f, 1f - size));
+
+    /// <summary>The same for the opponent.</summary>
+    private static float OpponentLow(float size) => MathF.Min(0.6f, 0.2f + MathF.Max(0f, 1f - size));
+
+    /// <summary>The nearest distance between <paramref name="near"/> and <paramref name="far"/> at which the points
+    /// fit in the safe part of the picture with the lens (<paramref name="far"/> when they do not fit even there).</summary>
+    private float FitDistance(float lens, float aspect, float near, float far)
+    {
+        if (far <= near || Overflow(EyeAt(far), lens, aspect) > 1f) return MathF.Max(near, far);
+        if (Overflow(EyeAt(near), lens, aspect) <= 1f) return near;
+        for (var i = 0; i < 14; i++)
+        {
+            var mid = (near + far) * 0.5f;
+            if (Overflow(EyeAt(mid), lens, aspect) > 1f) near = mid;
+            else far = mid;
+        }
+        return far;
+    }
+
+    private void BuildPoints(in DuelSubject opponent, bool twoShot, float scale, float playerLow, float opponentLow)
     {
         // The player's points ride on the eased anchor, so the player's own bob does not shake the aim.
         var feet = anchor - new Vector3(0f, AnchorHeight * height, 0f);
         points[0] = new Vector3(feet.X, feet.Y + height + 0.05f * scale, feet.Z);
         radii[0] = 0.16f * scale;
-        // Wheeled in closer than the recipe: the player asked for less of the bodies, not for the camera to back off again.
-        var closer = MathF.Max(0f, 1f - userSize);
-        points[1] = new Vector3(feet.X, feet.Y + MathF.Min(0.7f, playerFrom + closer) * height, feet.Z);
+        points[1] = new Vector3(feet.X, feet.Y + playerLow * height, feet.Z);
         radii[1] = 0.25f * scale;
         pointCount = 2;
         if (!twoShot) return;
         var tall = opponent.Height;
         points[2] = opponent.Head;
         radii[2] = Math.Clamp(0.16f * tall / ReferenceHeight, 0.12f, 0.6f);
-        points[3] = opponent.At(MathF.Min(0.6f, 0.2f + closer));
+        points[3] = opponent.At(opponentLow);
         radii[3] = Math.Clamp(opponent.Radius, 0.25f, 1.5f);
         pointCount = 4;
     }
@@ -812,7 +870,9 @@ public sealed class DuelCameraSolver
     private bool BeatFits(float amount, bool twoShot, float aspect, float viewAz, float viewPitch,
         out float distance, out float lens, out float az, out float pitch)
     {
-        distance = MathF.Max(MinDistance * 0.8f, dist * (1f - BeatPush * amount));
+        // (Set closer than the framing's own, the eye may already be nearer than this floor: the push-in never pushes
+        // it back out.)
+        distance = MathF.Max(step < 0 ? MathF.Min(MinDistance * 0.8f, dist) : MinDistance * 0.8f, dist * (1f - BeatPush * amount));
         lens = fov * (1f - BeatZoom * amount);
         az = viewAz;
         pitch = viewPitch;

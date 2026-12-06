@@ -60,6 +60,17 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     public static readonly string[] FramingLabels = { "Tight", "Standard", "Wide" };
     public static readonly DuelFraming[] Framings = { DuelFraming.Tight, DuelFraming.Standard, DuelFraming.Wide };
 
+    /// <summary>What the "Distance" slider shows for a step (<see cref="Configuration.DuelCameraDistance"/>).</summary>
+    public static string DistanceLabel(int step) => step switch
+    {
+        0 => "As the framing",
+        <= -DuelCameraSolver.DistanceSteps => "Closest: head to hips",
+        < 0 => $"{-step} closer",
+        _ => $"{step} further",
+    };
+
+    private static string DistanceWord(int step) => $"{step:+0;-0;0} ({DistanceLabel(step)})";
+
     private enum State { Idle, Waiting, Running, BlendOut }
 
     private readonly Configuration config;
@@ -83,10 +94,6 @@ public sealed unsafe class DuelCameraDirector : IDisposable
 
     /// <summary>True while a cutscene shot holds the camera (not while it blends out): the duel camera waits.</summary>
     public Func<bool>? CutsceneOwnsCamera { get; set; }
-
-    /// <summary>True while the player is down and the death shot's transition holds it off (DeathShotDirector
-    /// .HoldsOffForTheDeathPose): a running duel camera keeps the picture until it lets go.</summary>
-    public Func<bool>? DeathShotHoldsOff { get; set; }
 
     // ---- state ----
     private State state = State.Idle;
@@ -294,10 +301,9 @@ public sealed unsafe class DuelCameraDirector : IDisposable
             off = "no player";
             blend = false;
         }
-        if (off == null && !combatEngine.State.PlayerState.IsAlive && !(state == State.Running && DeathShotHoldsOff?.Invoke() == true))
+        if (off == null && !combatEngine.State.PlayerState.IsAlive)
         {
-            // The automatic death shot takes it from here, from the picture as it is. (Its "Delayed" transition holds
-            // it off until the death pose holds: a duel camera that is running keeps the picture until then.)
+            // The automatic death shot takes it from here, from the picture as it is.
             off = "the player is down";
             blend = false;
         }
@@ -494,7 +500,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
         var legacy = LegacyMovement();
 
         var from = eye - look;
-        log.Info($"DuelCam: {(afterWaiting ? "resumes" : "start")} — framing {config.DuelCameraFraming}; from the camera at azimuth " +
+        log.Info($"DuelCam: {(afterWaiting ? "resumes" : "start")} — framing {config.DuelCameraFraming}, distance {DistanceWord(config.DuelCameraDistance)}; from the camera at azimuth " +
                  $"{Degrees(DeathShotMath.Azimuth(from)):0}°, {from.Length():0.00} m, lens {Degrees(rendered):0.0}° " +
                  $"(game yaw {Degrees(game->DirH):0}°, pitch {Degrees(originalDirV):0}° held at {Degrees(heldDirV):0}°; a drag is read off the game's pitch as the game counts it, " +
                  $"positive = looking up = the eye goes down, so it moves the view as it does in the game's own camera, inverted or not; " +
@@ -511,9 +517,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
 
     private void Step(FFXIVClientStructs.FFXIV.Client.Game.Camera* game, nint playerAddress, float dt)
     {
-        // (A player who is down is read as a fallen fighter is: only while the death shot's "Delayed" transition
-        // leaves the picture to this camera.)
-        if (!ReadSubject(playerAddress, !combatEngine.State.PlayerState.IsAlive, ref playerHead, out var player))
+        if (!ReadSubject(playerAddress, false, ref playerHead, out var player))
         {
             // Nothing to solve from this frame (the model is being redrawn): the last pose stays.
             Submit();
@@ -601,6 +605,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
             OpponentId = id,
             Aspect = aspect,
             Framing = config.DuelCameraFraming,
+            Distance = config.DuelCameraDistance,
             YawInput = yawIn,
             PitchInput = pitchIn,
             WheelInput = wheel,
@@ -1037,7 +1042,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
                  $"{o.Distance:0.00} m from the player, lens {Degrees(o.Fov):0.0}°, eye {(ground is { } g ? $"{o.Eye.Y - g:0.00} m above ground" : "over no ground")}" +
                  $"{(o.Pull < 0.98f ? $", pulled in to {o.Pull * 100f:0} %" : "")}{(o.Lift > 0.01f ? $", lifted {o.Lift:0.00} m" : "")}; " +
                  $"rendered yaw {Degrees(o.Yaw):0}°, movement yaw {Degrees(o.MoveYaw):0}° ({Degrees(DeathShotMath.AngleDelta(o.Yaw, o.MoveYaw)):+0;-0}°); " +
-                 $"player yaw {Degrees(o.UserYaw):0}°, pitch {Degrees(o.UserPitch):0}°, size ×{o.UserSize:0.00}; " +
+                 $"player yaw {Degrees(o.UserYaw):0}°, pitch {Degrees(o.UserPitch):0}°, size ×{o.UserSize:0.00} (wheel) on distance {DistanceWord(config.DuelCameraDistance)}; " +
                  $"last 5 s: eye up to {windowEyeSpeed:0.0} m/s, view up to {windowViewRate:0}°/s, " +
                  $"{(windowFrames > 0 ? (float)windowRays / windowFrames : 0f):0.0} rays/frame (max {windowRaysMax}); " +
                  $"crossings {o.SideChanges}, picked again {o.Reanchors}, beats {beatsTaken} (+{beatsRefused} refused); handed {overrideCount}.");

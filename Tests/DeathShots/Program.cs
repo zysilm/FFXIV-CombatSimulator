@@ -6,13 +6,17 @@ using DeathShots;
 //   dotnet run -c Release -- stats             what the exported trajectories contain
 //   dotnet run -c Release -- unit              unit checks only
 //   dotnet run -c Release -- sheets [n]        contact sheets (PNG) of n recordings into %TEMP%\DeathShots\sheets
-//   dotnet run -c Release -- probe <name> <profile> [0..7] [Focused|FocusedSelf]   one run on one recording, printed twice a second
+//   dotnet run -c Release -- probe <name> <profile> [0..7] [Follow]   one run on one recording, printed twice a second
 //   dotnet run -c Release -- where             how far, how high each shot sits on a lying / standing body (for the documentation)
-//   dotnet run -c Release -- transition        the death transition: unit checks, Focused and Focused (self) against Default and Delayed's start on the recordings
-//   dotnet run -c Release -- transition --scan the same, with the Focused (self) candidates its numbers were chosen from
-//   dotnet run -c Release -- hash [--save <file> | --against <file>]
+//   dotnet run -c Release -- transition        the death transition: unit checks, Follow against Default on synthetic falls and the recordings
+//   dotnet run -c Release -- zoom              the death transition Zoom against Default and Follow: unit checks, synthetic falls, the recordings
+//   dotnet run -c Release -- hash [--save <file> | --against <file>] [--follow] [--zoom]
 //                                              one hash per run (every shot, no input) over every pose;
-//                                              --against compares with a saved list: equal = bit-identical output
+//                                              --against compares with a saved list: equal = bit-identical output;
+//                                              --follow: the same with the death transition Follow;
+//                                              --zoom: with Zoom's lens (--follow --zoom: Zoom follow)
+//   dotnet run -c Release -- heights           Low / Low-mid / Mid side by side: eye height, elevation, distance, framing
+//   dotnet run -c Release -- compare           every dropdown shot under Default and Zoom follow: distance, eye, lens, head-to-knees / -feet fill, by orbit angle
 //   ... --traj <folder>                        trajectories from somewhere else (default %TEMP%\DeathShots\traj)
 // The trajectories come from the user's ragdoll recordings:
 //   Tests/RagdollReplay: dotnet run -c Release -- <ragdoll-rec folder> --export-trajectories
@@ -45,8 +49,9 @@ if (command is "guidance" or "guidance-validate" or "guidance-sheets")
 var failures = 0;
 if (command is "unit" or "run") failures += UnitChecks.Run();
 Transitions.Verbose = args.Contains("--verbose");
-Transitions.Scan = args.Contains("--scan");
 if (command is "unit" or "run" or "transition") failures += Transitions.Unit();
+if (command is "unit" or "run" or "zoom") failures += Transitions.ZoomUnit();
+if (command == "zoom") failures += Transitions.ZoomSynthetic();
 if (command == "unit") return failures == 0 ? 0 : 1;
 
 if (!Directory.Exists(folder) || Directory.GetFiles(folder, "*.dstraj").Length == 0)
@@ -62,18 +67,26 @@ switch (command)
         return 0;
     case "probe":
         Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0,
-            args.Length > 4 && Enum.TryParse<CombatSimulator.Camera.DeathShots.DeathShotTransition>(args[4], true, out var tr) ? CombatSimulator.Camera.DeathShots.DeathShotTransitions.Create(tr).FramesFall : null);
+            args.Length > 4 && args[4].Equals("Follow", StringComparison.OrdinalIgnoreCase));
         return 0;
+    case "compare":
+        return Compare.Run(all);
+    case "heights":
+        failures += Heights.Run(all);
+        return failures == 0 ? 0 : 1;
     case "where":
         UnitChecks.Where();
         return 0;
     case "transition":
-
         failures += Transitions.Recorded(all);
         Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
         return failures == 0 ? 0 : 1;
+    case "zoom":
+        failures += Transitions.ZoomRecorded(all);
+        Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
+        return failures == 0 ? 0 : 1;
     case "hash":
-        return MetricRun.Hash(all, args.Length > 2 && args[1] == "--save" ? args[2] : null, args.Length > 2 && args[1] == "--against" ? args[2] : null);
+        return MetricRun.Hash(all, args.Length > 2 && args[1] == "--save" ? args[2] : null, args.Length > 2 && args[1] == "--against" ? args[2] : null, args.Contains("--follow"), args.Contains("--zoom"));
     case "sheets":
         Sheets.Run(all, args.Length > 1 && int.TryParse(args[1], out var n) ? n : 6);
         return 0;

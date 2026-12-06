@@ -133,7 +133,6 @@ internal sealed unsafe class CameraModule
             gameConfig,
             log);
         duelCameraDirector.CutsceneOwnsCamera = () => cutsceneShotDirector.OwnsCamera;
-        duelCameraDirector.DeathShotHoldsOff = () => deathShotDirector.HoldsOffForTheDeathPose;
         cutsceneShotDirector.HandingBack = () =>
         {
             deathShotDirector.ResumeNow();

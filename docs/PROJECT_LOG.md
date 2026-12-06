@@ -116,6 +116,12 @@
 - 私有模块：A3b/A4 需要时由协调者改接法，代码不进公开库（2026-11-14，用户授权协调者自行决定）。
 - 插件以 NuGet 包引用 AdvancedRagdoll（`PackageReference`，精确版本，锁文件锁定），不用子模块，也不留源码副本；库很少改动，改动在库自己的仓库（`C:\PROJECT\AdvancedRagdoll`）里做，打 `v<版本>` 标签发布，插件再升 `PackageReference`（2026-11-14，用户裁决；流程见 `AGENT_WORKFLOW.md` §3）。库自己的离线测试搬进库仓库 `tests/`。
 - 网格体积（两条工作线程）不开 BEPU 确定性模式：游戏行为不变，这条路径的录制只核对产物被正确回答，不要求逐位相同（2026-11-14，用户按协调者建议裁决）。
+- 肘铰链轴取自骨骼局部参考姿势帧（与膝相同），不再用角色朝向（铰链轴一项已被下面 2026-12-06 的“弯曲平面法线”取代）；锁骨 0.7 kg（从胸扣）。躺姿/下落起始时手臂被甩开的根因（2026-12-05，`0e2340a`）。更正（2026-12-05）：`0e2340a` 同时把肘锁死了（折叠方向存在前臂骨局部系，随屈肘一起转，超伸墙永远离交接姿态约 18°），当时报的“手臂末态偏离 97°→63°”是肘被锁住的结果，不是手臂更稳；头几步的甩动确实降了（23.3/19.3/17.0 → 10.0/8.3/7.4 rad/s），修肘后保持不变。肘的折叠方向改为 `Cross(铰链轴, 上臂段)`（跟上臂走）并用 ContainStart 包住交接姿态，在库 0.1.0-beta.8 → [RAGDOLL_JOINT_MODEL.md](RAGDOLL_JOINT_MODEL.md) §2、§3。关节摩擦按所承载子树质量计算（B2）试过，8 秒内静止数退步，已放弃。
+- 解剖 ROM 的参考系改为父骨骼相对参考姿势的朝向（不再用 yaw/世界上方向），库 0.1.0-beta.8（未发布，分支 `feat/anatomical-rom-d`）；ROM 默认仍关，待游戏内验证 → [RAGDOLL_JOINT_MODEL.md](RAGDOLL_JOINT_MODEL.md)（2026-12-05）。踝不能固定到小腿参考姿势（站姿膝侧弯恶化）。
+- 肘没有“被动伸直伺服”，膝保留（用户裁决，2026-12-06）。`AddAnatomicalHingeRestBias`（目标 0、10 Hz、力矩上限 200）只对膝生效（库 `HasPassiveHingeRest`）；肘的角度只由限位墙、重力、接触和关节摩擦决定。不做抓取特例。库 0.1.0-beta.8 本地包（未发布，分支 `feat/anatomical-rom-d`）→ [RAGDOLL_JOINT_MODEL.md](RAGDOLL_JOINT_MODEL.md) §2、§3。
+- 肘关节铰链轴取交接姿势的弯曲平面法线 Cross(上臂, 前臂)（AdvancedRagdoll 0.1.0-beta.8）。弯曲小于 6° 用参考轴，
+  15° 以上用弯曲平面，中间绕前臂轴平滑过渡。折叠方向一律为 Cross(轴, 上臂)。伸直墙保留 ContainStart，只为接近
+  伸直且被动画摆成轻微反弓的肘。不再把前臂骨自身坐标系里的轴当作主路径。
 
 ### 镜头
 
@@ -124,6 +130,7 @@
 
 ### 自动死亡镜头（2026-11-22，用户裁决；当天晚些时候更正）
 
+- **死亡过渡只留 Default，新增 Follow；Focused / Focused (self) / Delayed 删除（用户，2026-12-06，分支 `feat/duel-camera-distance`）**：Focused 系为把整个倒下的身体框进画面而后退，用户在游戏里看到的是“镜头太远”，df8703b 的收紧后退看不出差别；Delayed 把倒下交给决斗镜头。用户要的是“倒下时镜头别落后”。Follow：取景、距离、档案与 Default 相同，求解器把镜头主体的中心用 0.08 s 的临界阻尼弹簧平滑，这一帧走了多少就把注视点（连同绕它的眼位轨道）先带过去多少，眼位上限加上带走的长度、爬地仍 3 m/s；身体静止 / 被抓 / 换档案时不带，静止后与 Default 相同。存的数字 Default 0、Follow 4；旧的 1 / 2 / 3 不改写、读时当 Default（`DeathShotTransitions.Of`）。三者的代码（`FallEnvelope`、`DeathRestGate`、`IDeathShotTransition`、`TransitionLetsBegin`、决斗镜头的 `DeathShotHoldsOff`、`retreat` 测试等）同批删除。Default 逐位不变（13968 次运行），Duel digest 不变。离线：录像注视点平均落后 0.155–0.242 → 0.044–0.073 m（时间落后约 0.5 → 0.08 s），头 / 髋在画面里不降，静止后 0 次与 Default 差 > 5 cm；代价是眼位最快约 12 m/s（Default 约 6）、远机位一条录像 1 次眼位被放到地形上 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2。
 - **死亡镜头：被抓机位改回原距离、只调竖直位置；新增五个档案（用户，2026-11-22 夜）**：被抓机位的距离和镜头恢复到 `b2f76d7` 之前（胸到头，0.95 m 画面高 → 静止挂着约 1.5 m），只把画面下移到头顶在画面高 91%（`ShotAnchor.HeadTop`），“从头顶到大腿中部贴合距离”作废。新增 Level close / High close / High full body / Ground line close / Ground line full body（存的数字 15–19）；Ground line 两个按身体最低的投影点把身体放在画面底边（`ShotAnchor.Lowest`），不推近；五个都不受 Allow below ground 影响；原三个档案逐位不变 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§6.1。
 - **记住上一次死亡的水平角度（用户，2026-11-22 夜）**：死亡镜头结束时把“镜头方位 − 死亡时角色的朝向”存进配置（`DuelDeathShotAngle`，一个值，跨会话）；下一次死亡从相机当前方位沿较短的弧平滑转到“朝向 + 记住的角度”（1.2 s 起，峰值 ≤ 150°/s），与高度 / 距离的缓动同时。**在重置时记录**：`Stop` 的最开头先存，早于释放相机；存的路径：重置 / 重开一场、停止模拟、复活、换相机模式、私有场景接管、卸载；换图、登出、出错、读不到身体时不存。只在玩家这次确实转过相机（或用的就是记住的角度）时存；被抓期间转的不计入。转的过程中玩家拖动 → 取消剩下的转动、只跟手。没有记住的角度 → 与之前逐位相同。Duel Camera 折叠栏有一个只在有值时出现的 **Forget angle** 按钮 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1。
 - **水平方向归玩家（用户，2026-11-22 夜，游戏内试过侧向偏好之后）**：Duel 死亡镜头不再选边。方位 = 倒下那一刻相机的方位 + 玩家的左右拖动（游戏相机自己的 yaw 的逐帧变化，一比一、不加弹簧不限速）；开始、静止、姿态变化、被抓、被挡时程序都不改方位。程序只管注视点（档案的主体）、仰角、距离，全部缓动；上下拖动仍锁定，滚轮改远近。视线被墙挡住时不换侧，沿原方向收近并放宽视角，挡的东西没了再缓回去。**选边的整套机制（候选侧、滞后、偏好、静止时重选、被挡换边、回退）和 “Side preference” 下拉同批删除**（设置 `DuelDeathShotSide` 退役）。档案只剩三个，按主体 / 距离 / 高度区分：**Low close**（原 Low three-quarter，数值不变，存的数字仍是 1）、Low on the face、Low full body；只在方向上不同的 Hips up to the face / Low from the feet / Low from behind 删除；**Auto 删除**（它只在方向不同的档案之间挑，方向归玩家后无事可做），默认 Low close。旧值迁移：Hips up to the face → Low on the face，其余 → Low close。被抓机位的主体改为**头顶到大腿中部**（注视点在两端中间，约下胸 / 腹部；距离按这段范围贴合，头顶上方只留正常的头部空间），被抓时方位同样归玩家 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§5、§6.1。下面几条里凡是讲选边、换边、侧向偏好、Auto、六个档案的，以这一条为准。
@@ -160,6 +167,7 @@
 - 台词分类只按日文意思判断，英文不管（2026-10-25，用户裁决）。
 - 一个敌人只有一个声音，不跨声线借台词；缺台词就静默（2026-10-25，用户裁决，`2c831de`）。
 - 寒冷地区的呼气白雾在模拟死亡的身体上停掉（2026-11-22）：钩住游戏生成白雾的 VfxContainer 每帧函数（`Effects/ColdBreathSuppressor.cs`，签名扫描，模块偏移约 `0x8CF2E0`），主人在模拟里已死（战斗进行中，且玩家 `PlayerState`、`NpcSelector.SelectedNpcs` 里的敌人、`Companions` 里的队友 `State.IsAlive` 为 false）就在调原函数之前返回——和游戏自己对 `Mode == Dead` 的提前返回一样，计时器不走；不写任何游戏状态。签名找不到时只记一条警告、功能关闭。复活 / 重置 / 停战后照常呼气。
+- 死亡时停 BGM（2026-12-06，用户提出；Effects → Sound → “Stop music while you are down”，新装默认开，2026-12-06 用户决定；已存的设置不变）：只写游戏自己的 BGM 静音开关（System 配置 `IsSndBgm`，UInt，1 = 静音，经 Dalamud `IGameConfig`），不打内存补丁。效果是静音不是暂停：曲子在后台照走，恢复后从当时进度继续。状态机 `Effects/DeathMusicMute.cs` 每帧按“开关开 + 模拟进行中 + 玩家 `IsAlive` 为 false”判定，只撤销自己造成的静音：倒下前已静音不动；倒下期间用户自己改了以用户为准；复活 / 重置 / 新战斗 / 停战 / 关开关 / 登出 / 换区 / 卸载都恢复。游戏若在静音期间崩溃，`IsSndBgm=1` 会留在游戏配置里（需用户自己取消静音）。
 
 ### 敌人行为层 / Enemy Control（2026-11-15）
 
@@ -200,6 +208,7 @@
 
 ### 流程
 
+- 2026-12-06：**“倒下时把整个身体框住”靠后退来实现，用户看到的只是“镜头太远”。** Focused / Focused (self) 离线指标（全身在画面里 44% → 96%）很好看，游戏里却被否决；df8703b 的收紧后退（近机位开头 2 s 后退 1.9 → 0.7 m）在游戏里看不出差别。用户在意的是“镜头落后于倒下”，不是“身体是否完整在画面里”：先问清楚观感上的问题是什么，再选指标；同一个问题换参数收紧不如换机制（Follow：带着走而不是退远）。
 - 2026-11-22：**用户没有明确答复的建议不是裁决，更不是删除现有功能的依据。** 自动死亡镜头“取代 Directed 死亡构图”只是协调者提的方案，用户没有说过同意；据此删掉了用户在用的构图、控件和设置（保存的值也在插件保存时被清掉），用户进游戏后要求全部恢复。删除或替换现有功能之前，要有用户对“删掉 X”这件事本身的明确答复；新功能先并存（放在新的模式 / 选项下），等用户看过再谈替换。
 - 2026-11-22：**倒下那一刻无法预知脸和身体最后朝哪边，所以镜头自动选边只能是“先摆好、再纠正”。** 自动死亡镜头先后做过：开始时按身体正面选边、静止时重选；“能不动就不动、要动取最近”；按脸的朝向选（Side preference，脸取自头骨相对绑定姿态的旋转）。离线指标每一版都达标（静止时脸在相机一侧 87–91%、无硬切、换边缓动），用户在游戏里的结论是“不太行”：相机先摆好一个位置，身体落定后又转过去纠正，不流畅。布娃娃的最终姿态取决于之后几秒的物理，开头任何一次选择都是猜。结论：水平方向交给玩家（现行决定见 §2“自动死亡镜头”第一条），程序只做不需要预知的事（跟主体、仰角、距离）。不要再做“预测最终朝向”或“静止后自动转到正面 / 脸”的方案；要做也只能是玩家主动触发的动作。
 - 2026-11-22：克隆角色的外观必须取正在渲染的 Human（`Customize` + `EquipmentModels`），不能用 `CopyFromCharacter` 复制的游戏数据：Glamourer 只改渲染模型，换种族时克隆会变回换装前的真实角色；同步判断“绘制对象 N 帧没变”不核对结果。分离部件、护甲克隆同一条路径。
@@ -235,8 +244,18 @@
 - 2026-07-04：解剖铰链轴/ROM/人体测量质量三项实测：膝盖向前反折、整体弯折过大 → 默认关；重启这条路线前先解决超伸侧失守。
 - 2026-07-03：给同一对刚体堆约束越过 BEPU 批次上限 64，fallback batch 移除运动学接触时 NRE（`SequentialFallbackBatch.RemoveOneBodyReferenceFromDynamicsSet`）→ 加约束前先算骨盆等共享刚体的批次预算。
 - 2026-07-08：BEPU 删刚体前没先删约束，静默腐坏，几十秒后在休眠岛遍历时 AV。
+- 2026-12-05：限位的参考方向必须跟父刚体走。参考姿势铰链帧存在子骨（前臂）局部系：轴绕自身转不动所以没事，折叠方向会随关节自己的屈伸转 → 肘的超伸墙每次激活都离前臂 75.5–77.5°（582 个肘无一例外），肘只能再弯不能伸直（抓起时“僵在一个角度”）。`0e2340a` 的离线对照没看出来：末态偏离变小被当成了改进 → 末态“离交接姿态更近”不等于更好，要单独看关节能不能走完它的行程（肘弯曲 起始→最小→结束）。
 - （日期不详）ORZ 死亡姿势膝肘冻结，根因是折叠止挡轴取自初始姿态（`-forwardWorld`）→ 改用父段方向测弯曲角。
 - 2026-06-27：关节轴由死亡瞬间姿态 `Cross(thigh, shin)` 推导，近乎伸直时数值退化，左右膝轴不对称。
+- 2026-12-06：肘“僵在一个更小的角度”不是上一次修复的残差，而是 6 月就有、88a937c 精简 UI 后永远开着的肘/膝伸直伺服（力矩上限 200，前臂自重力矩只有个位数 N·m）：交接后 0.33 s 内把弯着的肘拉直，之后整条手臂是一根棍（抓着摆动时肘最大弯曲中位数 6–8°，去掉后 22–34°）。`0e2340a` 的错墙把它挡住了，所以当时看到的是“锁在约 90°”，墙修好后才露出来；修复前它同样存在。教训：① 一个限位修好后，先查它原来挡着什么；② 库里注释写“仅在某设置打开时生效”而设置已被删掉的地方，等于永远生效，删设置时要把这种注释和默认值一起核对；③ 离线对照里“肘末态弯曲中位数 5°”曾被当成“肘自由了”的证据，其实是伺服的落点——“全部收敛到同一个值”本身就该起疑；④ 这个伺服同时是剩余的开头手臂踢动的主要来源（站姿起始 7.4 → 0.1 rad/s）。
+- 骨骼自身的坐标系不能决定铰链轴。前臂骨带旋前/滚转时，前臂携带的轴仍垂直于前臂，但不垂直于上臂，最小弯曲角
+  = |90° − 轴与上臂夹角|。20261206-105501-001 右肘为 42.5°，前臂被锁在 47.5° 以上，没有任何限位顶住、也没有伺服。
+- 改成上臂携带同一根轴是死路：那只前臂离铰链平面 45°，第一帧就被甩进去（49.9°→26.2°）。
+- 之前否定“旋前导致轴歪”的假设是错的。依据是旧的 97 份录像，而那批录像里前臂几乎不扭（躺/落起点离面 ≤0.5°）。
+  样本里没有的姿势，不能用样本去否定；结论只能写“在这批数据里没出现”。
+- “伸直中位数 5°”曾被读成肘关节自由，其实是伺服的落点。读指标前先确认是谁把它推到那里的。
+- 重放工具拒绝开发版录像（私有模块、非 PUBLIC_BUILD、未驱动 TryGetNpcTraversalRootHeight）。绕过后逐位一致，
+  可证明游戏里跑的确实是新库。补丁建议见 ragdoll-replay-dev-build.patch（未应用）。
 
 ### 构建 / 配置
 
@@ -358,10 +377,34 @@
 - [ ] 死亡引导（库 0.1.0-beta.5，未在游戏里看过）→ [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md) §6：Ragdoll 页签 → Ragdoll Trigger → **Death guidance**。旧配置载入后是 Limp、行为与以前一样，Ragdoll 页签不再有 “Guided Collapse” 折叠栏。选 Hold the legs：日志每具身体一行 `Ragdoll: guidance HoldLegs -> HoldLegs (start Lying, …): N joint(s) held, M body(ies) held to the ground`；躺下的尸体腿型保住、不再慢慢滚成俯 / 仰、不比 Limp 抖；跪 / 蹲结束的死亡动画小腿留在原地，但前折和抖是否难看（离线不过门槛）；踩 / 打 / 踢后 0.3 s 松开、抓起立刻松开；很久以后没有“第二次塌下去”。Auto：日志里每具身体选了哪一档。Knee buckle：延迟 0 时与以前的 “Knee buckle on death” 一样，延迟 3.7 s 时日志是 `-> None`。敌人、队友尸体同样生效，`FrameCost:` 无明显变化。
 - [ ] 库 0.1.0-beta.5：Limp 下布娃娃、抓取、头发、武器照常（回放三模式 97/97、扩展 6/6 已过）。
 
+### 2026-12-06 批次
+
+- [ ] **肘是松的**（库 0.1.0-beta.8 本地包，nupkg SHA-256 `5336e3ce…`，DLL `705fdfbd…`，未发布）→ [RAGDOLL_JOINT_MODEL.md](RAGDOLL_JOINT_MODEL.md) §2、§3：Enemy Control 抓起尸体（抓头）走动 / 转身时，前臂相对上臂会甩动，不再是一根直棍；静止提着时手臂自然垂直下垂（这是对的，不算僵）；躺在地上的尸体肘保持倒下时的弯曲（被地面托着，不是锁死——一抓起来就会动）；躺着 / 下落中启动布娃娃时手臂不被甩开（`0e2340a` 的效果保持，离线看开头踢动更小）；膝盖表现与之前一致；布娃娃静止下来可能比之前慢一点（离线：8 s 内静止 53/49/47 → 38/37/41，共 97）。
+- 肘轴改取弯曲平面（beta.8 新包）：抓取前臂旋前的尸体，前臂应能甩动并伸直；交接第一帧手臂不得跳动；
+  站立、倒地姿势的肘部观感不应变化。
+
+### 2026-12-05 批次
+
+- [ ] **肘不再僵住**（库 0.1.0-beta.8 本地包，未发布）→ [RAGDOLL_JOINT_MODEL.md](RAGDOLL_JOINT_MODEL.md) §2：Enemy Control 抓起一具死时手臂弯着的尸体，肘应垂直伸开而不是停在死时的角度；躺着 / 下落中启动布娃娃时手臂仍不被甩开（`0e2340a` 的效果保持）；站着启动（战斗架势，左臂）手臂不抽动。（被 2026-12-06 批次的“肘是松的”取代）
+
 ### 2026-11-29 批次
 
 - [ ] **角色网格碰撞**（库 0.1.0-beta.6，未在游戏里看过）→ [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §3、§4：Ragdoll 页签 → Mounts & NPCs → **Exact character & mount collision**（“Enable NPC Collision” 关时变灰；默认关；下拉 “Collision shape” 已删）。勾上后骑乘死亡：骑上坐骑时日志 `MeshColliders: captured 0x…: N bone regions …`（预热）；死亡时 `MeshColliders: extra actor pieces=N tris=… build=… ms, posed by its ragdoll`；骑手趴在 / 坐在坐骑身上，不穿过、不弹飞，坐骑倒下时跟着下去；`MountCollision:` 行 `exactCharacterCollision=on`；`FrameCost:` 的 mesh pieces 毫秒数；敌人 / 队友模型读不出时日志 `bone capsules for it`。关时一切与以前一样。
 - [ ] **换区不崩**（分支 `fix/territory-change-crashes`，移植 RagdollSystem `37424b7`/`5c3d9dc`/`c9e0037`②；共用判断 `Core/AreaChange.cs`）：布娃娃中（玩家死后倒地）且 Ragdoll 页签 → Armor Detachment 有护甲脱落 / 半脱挂件在场时，传送、返回（Return）、退出副本都不崩；几秒后（过去的崩溃落在换区后 2–4 s）也不崩。日志：换区时出现 `Ragdoll: area change — separated parts and armour pieces paused` / `ragdoll steps paused` / `clone teardown deferred to a safe frame` / `character writes skipped`（各至多每 5 s 一行），换区结束后一行 `Ragdoll: area change over — N deferred clone(s) deleted, M already gone with the area`。另看：换区后玩家动画正常（不卡在定格——换区中跳过了恢复动画速度）；新区里没有残留的脱落装备；平时（不换区）脱落、分离、武器掉落、尸体布娃娃与以前一样。
+
+### 2026-12-06 批次
+
+- [ ] **死亡过渡 Follow**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Death transition** 选 Follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2、§11 第 10 条：下拉只有 Default / Follow，以前选过 Focused / Delayed 的显示并按 Default 工作；快速倒下、被击飞时镜头和身体一起走、身体不先滑到画面边上；取景远近与 Default 相同；静止后画面与 Default 一样；无跳、抽动的尸体画面不抖；斜坡上身体朝相机倒时眼位是否往坡上退得难看。日志 `DuelCam: transition=Follow …` 每秒一行 `look-at M m off the shot's subject`（约 0.1 m），静止行 `trailed the shot by M m on average`，可与 Default 的静止行对照。
+- [ ] （被本批“Low-mid 对调”一条取代，不用看）**死亡镜头 Low-mid close / Low-mid full body**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**，在 Low full body 和 Mid close 之间）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§11 第 11 条：高度是否落在 Low 和 Mid 之间、偏 Low。躺地的尸体：Low-mid close 眼位不再贴地（5 s 汇总 `eye … m above ground` 约 0.25–0.35 m，Low close 约 0.16 m），略俯；Low-mid full body 约 0.4–0.6 m，明显没有 Mid full body 那么俯视。站 / 跪时 Low-mid close 略仰、Low-mid full body 近乎平视。Allow below ground 开着时它们不进地下。原有档案应与以前完全相同。
+- [ ] **死亡过渡 Zoom**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Death transition** 选 Zoom）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.3、§11 第 12 条：镜头位置和走法与 Default 一样，只有焦距在变——身体远 / 小时拉近（最窄 15°），头顶或膝盖要出画时放宽（最多比档案自己的宽 35%）；不跳、不抖、变焦不快于 15°/s；静止后保持变焦后的取景，档案自己的慢推近照常。用户的设置（Duel death shot = Ground line close）：从远处倒下时先拉近，静止后多半比 Default 略宽（约 40°），头顶和两膝都在画面里（离线 55.9% → 90.2%）；身体贴在画面底边时以视轴为中心的变焦拉不近，看这是否显得“该拉近却没拉近”。日志 `DuelCam: transition=Zoom — … Now: lens A° → target B° …, head top to knees N% of the frame's height`，身体在动时每秒一行（含 `lens X–Y° in the last second`），静止一行；5 s 汇总 `lens … (zoomed; the shot's own …°)`。已存的 Default / Follow 不受影响。
+- [ ] **死亡过渡 Zoom follow**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Death transition** 选 Zoom follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.4、§11 第 13 条：镜头位置和走法与 Follow 一样（倒下、被击飞时镜头和身体一起走，没有 Zoom / Default 那约 0.5 s 的滞后），焦距照 Zoom 变（拉近 / 放宽、最窄 15°、≤ 15°/s）；静止后与 Zoom 的画面相同。看：倒下时是否还觉得“有延迟”；Ground line close 上原地瘫倒、躺下后镜头还在往近处收的一两秒，头顶或膝盖会不会短暂出画（离线合成约 0.8 s；变焦平滑参数与 Zoom 相同，放宽更快会更抖，§5.4 有数据）。离线（录像，八个档案合计）：三点在画面里 Zoom 80.1% → Zoom follow 82.0%，注视点落后 0.164 → 0.051 m，镜头角加速度 p99 68 → 61°/s²。日志 `DuelCam: transition=Zoom follow — … exactly as Follow (…), only the lens changes: …`，身体在动时每秒一行（Zoom 的数后接 `look-at M m off the shot's subject …; carried C m with the body`），静止一行；5 s 汇总 `lens … (zoomed; the shot's own …°)`。已存的 Default / Follow / Zoom 不受影响（存的数字 6）。
+- [ ] **死亡时停 BGM**（分支 `feat/death-bgm-mute`，未在游戏里看过；离线 `Tests/DeathMusic` 27 项已过）：Effects 页签 → **Sound** 折叠栏 → “Stop music while you are down”（默认关）。勾上后模拟战斗中倒下：BGM 立刻无声，日志 `DeathMusic: player down — BGM muted (it was on, IsSndBgm=0).`；Revive / Reset / 新开一场 / Stop 后音乐回来，日志 `DeathMusic: player back up … — BGM restored` 或 `simulation stopped …`。要核对：①写 `IsSndBgm` 后游戏是否当场静音、当场恢复（不用重开设置窗口）；② 系统设置 → 声音里 BGM 的“静音”框跟着勾上 / 取消；③ 倒下前自己已静音 BGM：日志 `already muted … left alone`，复活后仍静音；④ 倒下期间自己在系统设置里把 BGM 打开：日志 `unmuted by the user`，这次倒地不再被静音；⑤ 倒下时换区、关掉勾选、热重载插件，音乐都回来（`zone change` / `option turned off` / `plugin unloaded`）；⑥ 游戏原生死亡不受影响。
+- [ ] **死亡镜头 Low-mid 对调 + 新 Low-mid full body + 删除 Low on the face**（用户：Zoom follow 下的 Low-mid full body 很喜欢，但不是全身镜头；Low on the face 不要了）（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4（2026-12-06 晚）、§11 第 11 条：**Low-mid close（存的数字 24）现在就是原来的 Low-mid full body**，数值逐个相同（离线 Default / Follow / Zoom / Zoom follow 各 1552 次逐位相同），躺地约 1.9 m、眼位离地约 0.4–0.6 m，配 Zoom follow 转到脚那一侧镜头收到 15–20°——应与用户喜欢的那个画面完全一样；原来的 Low-mid close（髋到胸、仰 8°）删除。**Low-mid full body（25）是新的**：同样高度（俯 2°、眼位下限 0.38 m）、安全框 0.85 → 0.55，躺地约 2.7 m（×1.4），身体四周留出空间；配 Zoom / Zoom follow 时框头顶到脚（框进 0.55，变焦不吃掉留白；日志 `head top to feet`），转到哪一侧都是全身、镜头约 27–33°，静止时两脚 100% 在画面里。**已存了 25 的用户现在得到的是新的全身镜头**；想要原来那个画面要改选 Low-mid close。Low on the face 删除：存的 10（以及原来迁到它的 11）读成 Low close，下拉显示 Low close。其余八个档案逐位不变（四种过渡各 12416 / 12416）。看：Low-mid close 是否仍是那个画面；Low-mid full body 够不够远、留白合不合适（0.55 是先定的，0.62 ≈ 2.4 m、0.50 ≈ 2.9 m 可换）、站着时约 5 m 是否太远。
+- [ ] **死亡镜头：四个 close 档改为 Low-mid close 的做法，四个 full body 档变焦到脚**（用户：Low-mid close 的做法用到其他 close 档上）（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**，配 **Death transition** = Zoom follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4（2026-12-06 夜）：Low close、Mid close、High close、Ground line close 改为全身贴合的距离（躺地约 1.9 m）+ 各自原来的高度，Zoom / Zoom follow 下框头顶到膝盖，转到脚那一侧应变成 15–20° 的长焦近景（与 Low-mid close 一样，只是高度不同）；Low / Mid / High / Ground line full body 在 Zoom / Zoom follow 下框头顶到脚、始终是全身。Default / Follow 下四个 close 档也变远了（全身主体），这是接受的变化。24、25 不变。没有离线对照表（用户要求跳过）。看：每个 close 档在脚那一侧是否都有那种长焦近景；Low close 贴地（没加眼位下限）时画面是否还好；full body 档在 Zoom 下是否离得合适（安全框 0.85，没留额外空间）。
+
+### 2026-12-06 批次
+
+- [ ] 开打即在射程内就原地出手（`CombatantMath.InReachOnEngage`、`SimulatedNpc.ReachTarget`）：War Generator 把敌人刷在约 1.2 yalm 处开战，近战敌人不再先往里挪到站位间隙再打，站着就打；远程/法系敌人开战时目标已在射程内同样原地开火。换目标时同理（新目标已在射程内就不走）。目标跑出射程后照旧追击、停在站位间隙。开 Enhanced enemy tactics 时：近战名额（Melee attackers at once）未满则贴身的新敌人当帧拿到名额、原地打；名额已满仍去外圈等位（上限不变）。只改敌人，队友不变。
 
 ## 5. 搁置与未完成
 

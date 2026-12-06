@@ -9,9 +9,14 @@ internal struct Cam
 {
     public Vector3 Eye, LookAt, BaseEye, GoalEye, GoalLookAt;
     public float Fov;
+    /// <summary>The shot's own lens (the solver's; <see cref="Fov"/> is the zoom's when the run has one).</summary>
+    public float OwnFov;
     public bool Cut, Holding, PulledIn, HasDiagnostics;
-    /// <summary>The Focused transition framed the fall on this frame.</summary>
-    public bool Focusing;
+    /// <summary>How far the damped look-at point is from the shot's goal (m), and how far Follow carried the camera
+    /// with the body this frame (m).</summary>
+    public float LookLag, Carried;
+    /// <summary>The shot's own push-in at rest (the part of the distance left; 1 = none).</summary>
+    public float PushIn;
     public PoseClass Pose;
     public DeathShotProfile Shot;
     public int ShotChanges, Pops;
@@ -38,6 +43,17 @@ internal readonly record struct StartCamera(Vector3 Eye, Vector3 LookAt, float F
         const float distance = 5f;
         return new StartCamera(p.Chest + DeathShotMath.OrbitDirection(azimuth, elevation) * distance, p.Chest, DefaultFov, azimuth, elevation, distance);
     }
+
+    /// <summary>A close duel camera at the death (the Duel "Distance" slider near its closest): 2.2 m from the chest,
+    /// 10° above, lens 0.72.</summary>
+    public static StartCamera Near(Trajectory t, int k)
+    {
+        var p = t.Points(t.Frames[0].Runtime);
+        var azimuth = k * MathF.PI / 4f;
+        const float elevation = 10f * MathF.PI / 180f;
+        const float distance = 2.2f;
+        return new StartCamera(p.Chest + DeathShotMath.OrbitDirection(azimuth, elevation) * distance, p.Chest, 0.72f, azimuth, elevation, distance);
+    }
 }
 
 internal static class Runners
@@ -51,10 +67,14 @@ internal static class Runners
 
     /// <summary>The new solver over a trajectory, fed what the plugin would read (bones, then ragdoll bodies).
     /// <paramref name="yaw"/>: the player's orbit over time (none = no input); <paramref name="grabbed"/>: the body
-    /// is told to be held all the way (the recordings have no grabs: this is the held framing on a falling body).</summary>
+    /// is told to be held all the way (the recordings have no grabs: this is the held framing on a falling body);
+    /// <paramref name="follow"/>: the death transition Follow; <paramref name="zoom"/>: the lens of the death transitions
+    /// Zoom / Zoom follow handed out instead of the solver's (<see cref="DeathShotZoom"/>, fed as the plugin feeds it).</summary>
     public static Cam[] New(Trajectory t, RecordedWorld world, StartCamera start, DeathShotProfile profile, out float bodyScale, bool oldSourceAtSwitch = true, bool belowGround = false,
-        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, FallFraming? frameFall = null)
+        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, bool follow = false, bool zoom = false)
     {
+        var lens = zoom ? new DeathShotZoom() : null;
+        int kneeL = t.BoneIndex(DeathShotZoom.KneeBones[0]), kneeR = t.BoneIndex(DeathShotZoom.KneeBones[1]);
         var solver = new DeathShotSolver(world);
         // A remembered angle is from the body's facing at death, as the plugin stores it.
         solver.Begin(start.Eye, start.LookAt, start.Fov, remembered is { } angle ? DeathShotMath.WrapAngle(t.Facing + angle) : null);
@@ -68,20 +88,23 @@ internal static class Runners
             // On the frame the ragdoll starts the plugin can still read the bones as well as the bodies.
             var switching = oldSourceAtSwitch && f.PhysicsStarted && !wasPhysics;
             wasPhysics = f.PhysicsStarted;
+            var points = t.Points(f.Runtime);
             var o = solver.Step(new DeathShotInput
             {
                 PreviousSource = switching ? t.Points(f.Bone) : null,
                 PreviousSourceExtra = switching ? f.Bone.Skip(CoreBones).ToArray() : null,
-                Dt = f.Dt, Points = t.Points(f.Runtime), Extra = extra, PhysicsStarted = f.PhysicsStarted, ExpectRagdoll = true,
+                Dt = f.Dt, Points = points, Extra = extra, PhysicsStarted = f.PhysicsStarted, ExpectRagdoll = true,
                 Profile = profile, Aspect = Aspect, UserSize = 1f, AllowBelowGround = belowGround,
-                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level, FrameFall = frameFall,
+                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level, Follow = follow,
             });
             cams[i] = new Cam
             {
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
-                Eye = o.Eye, LookAt = o.LookAt, Fov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
-                Holding = o.Holding, Focusing = o.Focusing, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
-                ShotChanges = o.ShotChanges, Pops = o.TerrainPops,
+                Eye = o.Eye, LookAt = o.LookAt,
+                Fov = lens?.Step(o, points, kneeL >= 0 ? f.Runtime[kneeL] : null, kneeR >= 0 ? f.Runtime[kneeR] : null, solver.BodyScale, Aspect, 1f, f.Dt) ?? o.Fov,
+                OwnFov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
+                Holding = o.Holding, LookLag = o.LookLag, Carried = o.Carried, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
+                ShotChanges = o.ShotChanges, Pops = o.TerrainPops, PushIn = o.PushIn,
                 Event = o.ShotChanged ? $"{f.Time:F1}s {o.Reason} -> {o.Shot} [{o.Pose}]" : null,
             };
         }

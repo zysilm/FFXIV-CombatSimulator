@@ -80,6 +80,9 @@ public partial class Configuration : IPluginConfiguration
     // Skill effects of everyone but the player: 0 all, 1 limited (those near the camera, those on the
     // player, and only a few a second), 2 none (only those on the player). The player's own always show.
     public int OthersSkillEffects { get; set; } = 1;
+    // Mute the game's BGM while the player is down in a simulated battle; given back on revive, reset or stop
+    // (Effects/DeathMusicMute.cs). Off by default.
+    public bool StopMusicWhileDown { get; set; } = true;
 
     // Simulation
     public bool EnableCriticalHits { get; set; } = true;
@@ -737,9 +740,8 @@ public partial class Configuration : IPluginConfiguration
     // The automatic death shot moved to Duel mode and its settings were renamed (DeathShotProfile → DuelDeathShot,
     // DeathShotBelowGround → DuelDeathShotBelowGround). The dropdown is three shots now, told apart by subject,
     // distance and height (the horizontal direction is the player's): a saved Low three-quarter is Low close (the
-    // same number); a saved shot that no longer exists becomes the one with its subject (Hips up to the face → Low
-    // on the face; Low from the feet, Low from behind, Auto and the older ones → Low close:
-    // DeathShotProfiles.Migrate). Whatever is saved under the new name is checked the same way.
+    // same number); a saved shot that no longer exists becomes Low close (Low on the face, Hips up to the face, Low
+    // from the feet, Low from behind, Auto and the older ones: DeathShotProfiles.Migrate). Whatever is saved under the new name is checked the same way.
     private void MigrateDuelDeathShot()
     {
         if (PrivateConfigFields != null)

@@ -6,13 +6,14 @@ using System;
 using System.Numerics;
 using CombatSimulator.Camera;
 using CombatSimulator.Camera.DeathShots;
+using CombatSimulator.Camera.Duel;
 using Dalamud.Bindings.ImGui;
 
 namespace CombatSimulator.Gui;
 
 /// <summary>
-/// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): one option of
-/// its own, and the automatic death shot's three (death shots run in this mode, and only in it).
+/// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): two options of
+/// its own (Framing, Distance), and the automatic death shot's (death shots run in this mode, and only in it).
 /// </summary>
 public partial class MainWindow
 {
@@ -33,7 +34,8 @@ public partial class MainWindow
         ImGui.TextWrapped(
             "While a simulation runs the camera frames you and one opponent together, from behind you and to one side, " +
             "closer when you are close and wider when you separate, and pushes in for a moment on heavy hits and guards. " +
-            "Drag to look round (it comes back on its own) or up and down a little; the wheel changes the size. " +
+            "Drag to look round (it comes back on its own) or up and down a little. Distance below sets how close it sits; " +
+            "the mouse wheel moves it closer or further on top of that (kept from fight to fight, but not saved). " +
             "With nobody to fight the camera is the game's own. When you go down, the automatic death shot takes over.");
         ImGui.TextColored(new Vector4(0.6f, 0.8f, 1f, 1f), $"Status: {DuelCameraStatus?.Invoke() ?? "off"}");
 
@@ -45,6 +47,19 @@ public partial class MainWindow
             config.Save();
         }
         HelpMarker("Tight: close, from the waist up. Standard: most of the body. Wide: further back, whole bodies.");
+
+        // A slider by the user's choice (the one exception to "options are dropdowns"); no typing a number in.
+        var distance = Math.Clamp(config.DuelCameraDistance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps);
+        ImGui.SetNextItemWidth(CameraItemWidth());
+        if (ImGui.SliderInt("Distance##duelcam", ref distance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps,
+                DuelCameraDirector.DistanceLabel(distance), ImGuiSliderFlags.NoInput | ImGuiSliderFlags.AlwaysClamp))
+        {
+            config.DuelCameraDistance = Math.Clamp(distance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps);
+            config.Save();
+        }
+        HelpMarker("How far the camera sits, on top of the framing. In the middle it is the framing's own distance. " +
+                   "All the way left, it frames you from the top of your head to your hips (a little further back when that would leave the opponent out). " +
+                   "To the right it backs off. The mouse wheel still moves it closer or further on top of this, without saving.");
 
         ImGui.TextWrapped("When you go down in Duel mode the automatic death shot takes over:");
         DrawDuelDeathShotControls();
@@ -64,28 +79,31 @@ public partial class MainWindow
         }
         HelpMarker("Which way the camera looks from is yours: drag left or right to go round the body, as with the game's camera. " +
                    "It stays where you leave it, and the next death shot turns to the same side by itself. The shot sets what is framed, how close and how low; the wheel changes the size.\n" +
-                   "Low close: hips to chest, close, from below.\n" +
-                   "Low on the face: the head, close, low.\n" +
-                   "Low full body: the whole body, from further back, low.\n" +
-                   "Mid close: hips to chest, close, from a little above.\n" +
+                   "The close shots frame the whole body from close by; with the Zoom transitions they become close telephoto pictures of the head to the knees. The full body shots keep the head to the feet.\n" +
+                   "Low close: close, from below.\n" +
+                   "Low full body: the whole body, low.\n" +
+                   "Low-mid close: close, a little higher than Low; on a body lying on the ground the camera stays off the ground.\n" +
+                   "Low-mid full body: the same height, further back, with room around the body.\n" +
+                   "Mid close: close, from a little above.\n" +
                    "Mid full body: the whole body from a little above.\n" +
-                   "High close: hips to chest, close, from above.\n" +
+                   "High close: close, from above.\n" +
                    "High full body: the whole body from high above.\n" +
                    "Ground line close / full body: low, the body on the bottom edge of the picture, the surroundings above it.\n" +
                    "Changing it while you are down eases the camera over to the new shot.");
 
-        var transition = Array.IndexOf(DeathShotTransitions.Choices, config.DuelDeathShotTransition);
+        // (A saved transition that has been removed reads as Default.)
+        var transition = Array.IndexOf(DeathShotTransitions.Choices, DeathShotTransitions.Of(config.DuelDeathShotTransition));
         ImGui.SetNextItemWidth(CameraItemWidth());
-        if (PresetCombo("Death transition##duelcam", DeathShotTransitions.Labels, Math.Max(0, transition), out var pickedTransition))
+        if (PresetCombo("Death transition##duelcam", DeathShotTransitions.Labels, transition, out var pickedTransition))
         {
             config.DuelDeathShotTransition = DeathShotTransitions.Choices[pickedTransition];
             config.Save();
         }
-        HelpMarker("How the camera goes from the fight to the death shot when you go down.\n" +
-                   "Default: the death shot takes over at once and moves in to its shot.\n" +
-                   "Focused: it takes over at once, but keeps your whole body in the picture while it falls, with room around it, then moves in once you lie still.\n" +
-                   "Focused (self): the same, framed tighter on your own body only: it fills the picture and the enemy is left out.\n" +
-                   "Delayed: the fight camera stays until the death pose holds (the death animation in its loop, or the ragdoll at rest), then the death shot takes over.");
+        HelpMarker("How the camera goes from the fight to the death shot when you go down. All take over at once and move in to the same shot.\n" +
+                   "Default: the camera eases after your body, a moment behind a fast fall.\n" +
+                   "Follow: the camera moves with your body as it falls, without the delay; once you lie still it is the same as Default.\n" +
+                   "Zoom: the camera moves as with Default; only the zoom changes, to fit you from the top of the head to the knees. A small or distant body is zoomed in on.\n" +
+                   "Zoom follow: the camera moves as with Follow, and zooms as with Zoom.");
 
         var grabbed = (int)config.DuelDeathShotGrabbed;
         ImGui.SetNextItemWidth(CameraItemWidth());

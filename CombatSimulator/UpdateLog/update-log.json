@@ -1,5 +1,16 @@
 [
   {
+    "version": "3.0.2.0",
+    "date": "2026-12-06",
+    "title": "Combat Simulator 3.0.2.0",
+    "changes": [
+      "Improved Duel Camera",
+      "Improved ragdoll arms",
+      "Enemies already in reach attack from where they stand",
+      "Option to stop the music while you are down"
+    ]
+  },
+  {
     "version": "3.0.1.2",
     "date": "2026-12-02",
     "title": "Combat Simulator 3.0.1.2",

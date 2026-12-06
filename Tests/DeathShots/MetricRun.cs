@@ -86,8 +86,9 @@ internal static class MetricRun
 
     private static string Short(DeathShotProfile p) => p switch
     {
-        DeathShotProfile.LowClose => "Close", DeathShotProfile.LowFace => "Face", DeathShotProfile.LowFullBody => "Full",
-        DeathShotProfile.MidClose => "Mid", DeathShotProfile.MidFullBody => "Mid full", DeathShotProfile.HighClose => "High", DeathShotProfile.HighFullBody => "High full",
+        DeathShotProfile.LowClose => "Close", DeathShotProfile.LowFullBody => "Full",
+        DeathShotProfile.LowMidClose => "LowMid", DeathShotProfile.LowMidFullBody => "LowMid full",
+        DeathShotProfile.MidClose => "Mid",DeathShotProfile.MidFullBody => "Mid full", DeathShotProfile.HighClose => "High", DeathShotProfile.HighFullBody => "High full",
         DeathShotProfile.GroundLineClose => "GL close", DeathShotProfile.GroundLineFullBody => "GL full", _ => p.ToString(),
     };
 
@@ -185,33 +186,36 @@ internal static class MetricRun
     /// One hash per run (trajectory × shot × start azimuth, default options, no input) over every output pose (eye,
     /// look-at, FoV, bit for bit). <paramref name="save"/> writes the list; <paramref name="against"/> compares with
     /// a saved one: a change that is meant to leave the shots alone must reproduce every run of the saved list.
+    /// <paramref name="follow"/>: the same with the death transition Follow (save and compare its own list).
+    /// <paramref name="zoom"/>: with the lens of Zoom (with <paramref name="follow"/>: Zoom follow) handed out.
     /// </summary>
-    public static int Hash(List<Trajectory> all, string? save, string? against)
+    public static int Hash(List<Trajectory> all, string? save, string? against, bool follow = false, bool zoom = false)
     {
         var usable = all.Where(t => t.Humanoid && t.Frames.Length >= 2).ToList();
         var profiles = DeathShotProfiles.Choices;
-        var lines = new string[usable.Count * 8 * profiles.Length];
+        // Eight start azimuths from the far start camera (k 0..7) and eight from the near one (k 8..15).
+        var lines = new string[usable.Count * 16 * profiles.Length];
         Parallel.For(0, usable.Count, i =>
         {
             var t = usable[i];
             var world = new RecordedWorld(t);
             for (var pi = 0; pi < profiles.Length; pi++)
-            for (var k = 0; k < 8; k++)
+            for (var k = 0; k < 16; k++)
             {
                 var h = 14695981039346656037UL;
                 void Mix(float v) { h = (h ^ BitConverter.SingleToUInt32Bits(v)) * 1099511628211UL; }
-                var cams = Runners.New(t, world, StartCamera.For(t, k), profiles[pi], out _);
+                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _, follow: follow, zoom: zoom);
                 foreach (var c in cams)
                 {
                     Mix(c.Eye.X); Mix(c.Eye.Y); Mix(c.Eye.Z); Mix(c.LookAt.X); Mix(c.LookAt.Y); Mix(c.LookAt.Z); Mix(c.Fov);
                 }
-                lines[(i * profiles.Length + pi) * 8 + k] = $"{t.Name}/{profiles[pi]}|{k}|{h:X16}|{cams.Length}";
+                lines[(i * profiles.Length + pi) * 16 + k] = $"{t.Name}/{profiles[pi]}|{k}|{h:X16}|{cams.Length}";
             }
         });
         if (save != null)
         {
             File.WriteAllLines(save, lines);
-            Console.WriteLine($"{lines.Length} runs (every shot) saved to {save}");
+            Console.WriteLine($"{lines.Length} runs (every shot{(follow ? ", Follow" : "")}{(zoom ? ", Zoom's lens" : "")}) saved to {save}");
             return 0;
         }
         if (against == null)
@@ -310,7 +314,7 @@ internal static class MetricRun
             }, cam.Eye, dir, right, up, lens);
             if (chain.Reach <= 1f) a.ChainIn++;
             var subject = column.Subject;
-            var own = column.OwnIsChain ? chain : subject switch { ShotSubject.HipsToChest => hipsChest, ShotSubject.Head => head, ShotSubject.HeldBody => held, _ => body };
+            var own = column.OwnIsChain ? chain : subject switch { ShotSubject.HipsToChest => hipsChest, ShotSubject.HeldBody => held, _ => body };
             if (own.Reach <= 1f) a.OwnIn++;
             if (bodySettled) { a.RestFrames++; if (own.Reach <= 1f) a.OwnInRest++; else lostAtRest++; }
             if (column.GroundLine is { } line)
@@ -337,8 +341,8 @@ internal static class MetricRun
             }
             if (own.Reach <= 0.92f) a.OwnSafe++;
             // Subject size: how much of the frame its extent takes, the larger of the two axes; a single point
-            // (the head) by the head's size at its depth.
-            a.Size.Add(subject == ShotSubject.Head ? 0.24f * scale / (2f * MathF.Max(0.05f, head.Depth) * tanV) : MathF.Max(own.SpanX, own.SpanY) * 0.5f);
+            
+            a.Size.Add(MathF.Max(own.SpanX, own.SpanY) * 0.5f);
 
             // the azimuth: the shot's against the start camera's plus the hand's; the rendered eye's against the shot's
             if (cam.HasDiagnostics)
@@ -387,7 +391,7 @@ internal static class MetricRun
             if (world.HasTriangles)
             {
                 a.TriFrames++;
-                var centre = subject switch { ShotSubject.HipsToChest => (p.Hips + p.Chest) * 0.5f, ShotSubject.Head => headCentre, ShotSubject.HeldBody => p.Chest, _ => p.Hips };
+                var centre = subject switch { ShotSubject.HipsToChest => (p.Hips + p.Chest) * 0.5f, ShotSubject.HeldBody => p.Chest, _ => p.Hips };
                 if (world.BlockedByTriangles(cam.Eye, centre)) a.TriBlocked++;
             }
             if (cam.PulledIn) a.PulledIn++;
@@ -603,7 +607,7 @@ internal static class MetricRun
         var directed = columns.First(c => c.Name == "Directed").A;
         var old = new Acc();
         foreach (var c in columns.Where(c => c.Name.StartsWith("DC-", StringComparison.Ordinal))) old.Merge(c.A);
-        double In(Acc a, ShotSubject s) => 100.0 * (s switch { ShotSubject.HipsToChest => a.HipsChestIn, ShotSubject.Head => a.HeadIn, ShotSubject.HeldBody => a.HeldIn, _ => a.WholeIn }) / a.Frames;
+        double In(Acc a, ShotSubject s) => 100.0 * (s switch { ShotSubject.HipsToChest => a.HipsChestIn, ShotSubject.HeldBody => a.HeldIn, _ => a.WholeIn }) / a.Frames;
         Console.WriteLine("gates (baselines: Directed = the Directed camera's death framing; Old = the three old Death Cam shots pooled):");
         foreach (var c in columns.Where(c => c.IsNew))
         {
@@ -615,8 +619,9 @@ internal static class MetricRun
                 Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  info  below ground allowed: eye under the ground on {Pct(a.BelowGround, a.Frames)}% of frames ({Pct(a.BelowGroundAtRest, a.RestFrames)}% with the body at rest), " +
                     $"depth median {(a.Depth.Count > 0 ? Stats.P(a.Depth, .5f) : 0f):F2} m, max {(a.Depth.Count > 0 ? a.Depth.Max() : 0f):F2} m; eye found inside terrain {a.Pops} time(s)"));
                 if (c.Name.StartsWith("Close", StringComparison.Ordinal))
-                    Gate("old presets on a lying body at rest: looking up 19-26 deg from 1.0-1.35 m (reference body)",
-                        a.LyingUp.Count > 0 && a.LyingUp.Min() >= 19f && a.LyingUp.Max() <= 26f && a.LyingDistance.Min() >= 1.0f && a.LyingDistance.Max() <= 1.35f,
+                    // (Since 2026-12-06 Low close is fitted to the whole body: the old presets' elevation, not their 1.0–1.35 m.)
+                    Gate("old presets' elevation on a lying body at rest: looking up 19-26 deg (reference body; the distance is the whole body's)",
+                        a.LyingUp.Count > 0 && a.LyingUp.Min() >= 19f && a.LyingUp.Max() <= 26f,
                         a.LyingUp.Count == 0 ? "no lying frames" : $"up {a.LyingUp.Min():F1}..{a.LyingUp.Max():F1} deg, distance {a.LyingDistance.Min():F2}..{a.LyingDistance.Max():F2} m over {a.LyingFrames} frames");
             }
             else
@@ -680,9 +685,9 @@ internal static class MetricRun
             else
                 Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  info  with the {(c.Orbit ? "hand moving" : $"turn to the remembered angle (view up to {a.ViewSpeed.Max():F0} deg/s)")}: eye jerk p99 {jerk:F0} m/s3, view angular acceleration p99 {accel:F0} deg/s2 (Directed {Stats.P(directed.Jerk, .99f):F0} / {Stats.P(directed.ViewAccel, .99f):F0}, Old {Stats.P(old.Jerk, .99f):F0} / {Stats.P(old.ViewAccel, .99f):F0})"));
             if (c.Name == "Close")
-                Gate("old presets' height and distance on a standing or kneeling body (19-26 deg up, 1.0-1.35 m)",
-                    a.OldUp.Count > 0 && a.OldUp.Min() >= 19f && a.OldUp.Max() <= 26f && a.OldDistance.Min() >= 1.0f && a.OldDistance.Max() <= 1.35f &&
-                    a.OldRawPlayer.Count > 0 && a.OldRawPlayer.Min() >= 1.0f && a.OldRawPlayer.Max() <= 1.35f,
+                // (Since 2026-12-06 Low close is fitted to the whole body: the old presets' elevation, not their 1.0–1.35 m.)
+                Gate("old presets' elevation on a standing or kneeling body (19-26 deg up; the distance is the whole body's)",
+                    a.OldUp.Count > 0 && a.OldUp.Min() >= 19f && a.OldUp.Max() <= 26f,
                     a.OldUp.Count == 0 ? "no standing start" : $"up {a.OldUp.Min():F1}..{a.OldUp.Max():F1}, distance {a.OldDistance.Min():F2}..{a.OldDistance.Max():F2} m for the reference body, " +
                                                                  $"{a.OldRawPlayer.Min():F2}..{a.OldRawPlayer.Max():F2} m on the player's own body; {a.OldLimited} of {a.OldStarts} standing starts give way to the ground or a wall and are not counted");
         }
