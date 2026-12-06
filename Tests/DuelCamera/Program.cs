@@ -8,6 +8,8 @@ using DuelCamera;
 //   dotnet run -c Release                 unit checks, then the metric run over the scripted duels and its gates
 //                                         (exit code 0 = all pass)
 //   dotnet run -c Release -- unit         unit checks only
+//   dotnet run -c Release -- closest      the "Distance" setting at its closest: eye distance and how much of the player is in the picture
+//   dotnet run -c Release -- digest [d]   one hash of every output of every duel and framing (at Distance step d, default 0)
 //   dotnet run -c Release -- events       the metric run, with what happened in each duel (opponent picks, sides, crossings)
 //   dotnet run -c Release -- probe <part of a duel's name> [tight|standard|wide]   one run, four lines a second
 // There are no recordings of two fighters, so every duel here is scripted: the numbers say what the solver does on
@@ -19,8 +21,49 @@ var command = args.Length > 0 ? args[0] : "run";
 var failures = 0;
 if (command is "unit" or "run" or "events") failures += UnitChecks.Run();
 if (command == "unit") return failures == 0 ? 0 : 1;
+if (command is "run" or "events" or "closest") failures += Closest.Run();
+if (command == "closest") return failures == 0 ? 0 : 1;
 
 var scenarios = Scenarios.All();
+if (command == "digest")
+{
+    // Every output of every scripted duel in every framing, bit for bit, folded into one FNV-1a hash per framing (not
+    // HashCode: it is seeded per process), to show a change leaves the camera's output exactly as it was.
+    // Optional: the Distance step to run at (default 0, the framing's own distance).
+    var setting = args.Length > 1 && int.TryParse(args[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var ds) ? ds : 0;
+    static ulong Mix(ulong h, int v)
+    {
+        for (var b = 0; b < 4; b++)
+        {
+            h ^= (byte)(v >> (8 * b));
+            h *= 1099511628211UL;
+        }
+        return h;
+    }
+    var all = 14695981039346656037UL;
+    foreach (var framing in new[] { DuelFraming.Tight, DuelFraming.Standard, DuelFraming.Wide })
+    {
+        var one = 14695981039346656037UL;
+        var count = 0;
+        foreach (var s in scenarios)
+            foreach (var f in Runner.Run(s, framing, Camera.Duel, out _, distanceSetting: setting))
+            {
+                var o = f.Out;
+                foreach (var v in new[] { o.Eye.X, o.Eye.Y, o.Eye.Z, o.LookAt.X, o.LookAt.Y, o.LookAt.Z, o.Fov, o.Yaw, o.MoveYaw, o.Separation,
+                                          o.Distance, o.OffAxis, o.Beat, o.Pull, o.Lift, o.UserYaw, o.UserPitch, o.UserSize, o.Give })
+                    one = Mix(one, BitConverter.SingleToInt32Bits(v));
+                one = Mix(one, (o.Cut ? 1 : 0) | (o.TwoShot ? 2 : 0));
+                one = Mix(one, o.Side);
+                one = Mix(one, o.SideChanges);
+                one = Mix(one, o.Reanchors);
+                count++;
+            }
+        all = Mix(Mix(all, (int)one), (int)(one >> 32));
+        Console.WriteLine($"{framing,-8} {count} frames  digest {one:X16}");
+    }
+    Console.WriteLine($"all      digest {all:X16}");
+    return 0;
+}
 if (command == "probe")
 {
     var name = args.Length > 1 ? args[1] : "";

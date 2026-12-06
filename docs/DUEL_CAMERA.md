@@ -11,7 +11,7 @@
   - `DuelOpponentPicker.cs`：选对手（带回差）。
   - `DuelCameraSolver.cs`：`DuelCameraSolver`、`DuelView`（无滚转的投影）。世界查询和弹簧沿用死亡镜头的 `IDeathShotWorld`、`DeathShotMath`（`Camera/DeathShots/DeathShotDamping.cs`）。
 - `CombatSimulator/Camera/DuelCameraDirector.cs`：运行时（§7）——读两个角色、选对手、把关键时刻变成推近、读玩家的手、用游戏的射线回答世界查询、把位姿 / FoV / 游戏相机的 yaw 交给游戏、日志。
-- `CombatSimulator/Camera/Configuration.DuelCamera.cs`：两个设置。`Gui/MainWindow.DuelCamera.cs`：界面。`Composition/CameraModule.cs` 的 `CreateDuel`：接线。
+- `CombatSimulator/Camera/Configuration.DuelCamera.cs`：三个设置（模式、Framing、Distance）。`Gui/MainWindow.DuelCamera.cs`：界面。`Composition/CameraModule.cs` 的 `CreateDuel`：接线。
 - `Tests/DuelCamera/`：单元检查、合成决斗、指标、门槛（§8）。
 
 ## 2. 构图
@@ -20,7 +20,7 @@
 
 - **眼位绕玩家转**（轨道中心 = 玩家身高 74% 处）。方位 = “从对手看过去的玩家背后”，再向一侧转一个角 φ：两人相距 ≤ 2.5 m 时 36°，≥ 14 m 时 20°，中间平滑过渡。近处偏侧，两人分居画面两边；远处接近越肩，远处的人不用拉远镜头就留在画面里（眼位绕玩家 D 米时，两人在眼位处的夹角永远小于 φ）。
 - **仰角**：眼位在轨道中心上方 10°（约与头同高，略俯视），玩家可调 −14°…+30°。
-- **距离**（眼位到玩家）：按两人间距在 near（≤ 2 m）与 far（≥ 9 m）之间过渡，再乘玩家的滚轮倍数。放不下（见下）就继续后退到上限，还放不下才放宽镜头。
+- **距离**（眼位到玩家）：按两人间距在 near（≤ 2 m）与 far（≥ 9 m）之间过渡，再按存盘的 **Distance** 档位调（§2.1，默认 0 = 不变），再乘玩家的滚轮倍数。放不下（见下）就继续后退到上限，还放不下才放宽镜头。
 
 | Framing | 镜头（垂直） | near / far | 无对手 | 后退上限 | 镜头上限 | 玩家必须入画的部分 |
 |---|---:|---:|---:|---:|---:|---|
@@ -28,9 +28,29 @@
 | Standard | 0.72 | 2.7 / 4.2 | 3.6 | 8 | 1.00 | 大腿以上（30% 起） |
 | Wide | 0.82 | 3.3 / 5.2 | 4.4 | 10 | 1.10 | 几乎全身（15% 起） |
 
-- **必须留在画面里的点**：玩家的头、玩家的低点（上表）、对手的头、对手的低点（身高 20% 处，半径取命中半径）。“放不下” = 这四点的包围框超过画面安全区（宽 0.86、高 0.88）。滚轮滚近时低点相应上移（玩家要的是更近，不是让镜头再退回去）。
+- **必须留在画面里的点**：玩家的头、玩家的低点（上表）、对手的头、对手的低点（身高 20% 处，半径取命中半径）。“放不下” = 这四点的包围框超过画面安全区（宽 0.86、高 0.88）。滚轮滚近（或 Distance 调近）时低点相应上移（玩家要的是更近，不是让镜头再退回去）。
 - **瞄准**：视线方向在“包围框居中”与“对手居中”之间取 0.6（`AimBias`）：玩家在自己一侧靠外，对手刚过中线。实际落点（Standard，相距 3 m）：玩家 x ≈ −0.40、对手 ≈ +0.10（画面半宽 = 1）。包围框比画面宽时（镜头正绕向新对手、或某人贴着镜头）优先保住玩家，对手随镜头转到位再入画。
 - **没有对手**：对手没了的头 2 s 是单人构图（方位保持在当时的位置，距离取表里的“无对手”）；满 2 s 仍没有对手，镜头用 0.3 s 过渡还给游戏相机并等待，有对手时再缓入（§7.1）。
+
+### 2.1 Distance（存盘的远近，2026-12-06）
+
+用户要能调远近并存进配置，选定做成滑条（“选项用下拉”的例外，用户同意；滑条不能手填数字）。Framing 下拉和滚轮都保留：滚轮在 Distance 的基础上临时微调（跨战斗保留、不存盘），Framing 仍定镜头和构图配方。
+
+- 设置 `DuelCameraDistance`（整数，−5…+5，默认 0）；求解器收 `DuelInput.Distance`，常量在 `DuelCameraSolver`（`DistanceSteps = 5`、`ClosestPlayerLow = 0.78`、`ClosestOpponentLow = 0.6`）。
+- **0**：Framing 自己的距离，代码路径与加这个设置之前完全相同（离线逐位相同，§8.3）。新装、老配置（没有这个键）都是 0。
+- **+1…+5**：远一档 = 滚轮滚远一格（× e^0.1），+5 = ×1.65，与滚轮滚远 5 格的输出逐位相同。
+- **−1…−5**：不是乘系数（各 Framing 自己的距离是“头顶到臀底”距离的 1.4–3.7 倍，乘系数会有几档什么都不变），而是在“Framing 自己的距离”与“最近”之间按对数距离均分。
+- **最近（−5）= 头顶到臀部底部**：玩家的低点升到身高（脚 → 头骨 `j_kao`）的 0.78，对手的低点升到 0.6；距离不按配方，而是取“这些点刚好放进画面安全区”的最近距离（二分，和放不下时后退用的是同一个包围框）。此时 `MinDistance`（1.3 m）不起作用，由包围框定；击打推近的下限（`MinDistance × 0.8`）改为不大于当前距离，推近不会反而把镜头推远。滚轮在最近档上再滚近不会更近（包围框挡着），滚远照常。
+- **依据**：游戏 `.sklb` 的绑定姿势（c0101：`j_kao` 1.614 m、髋关节 `j_asi_a` 0.60、`j_kosi` 0.67；c0201：`j_asi_a` 0.62）→ 臀部底部约在 `j_kao` 高度的 0.53–0.56，头顶约 1.12（`j_kao` 上方约 0.2 m）。离线（`closest`）静止时画面上下边在玩家竖直轴上的位置：
+
+| Framing | 无对手 | 对手 3 m | 对手 9 m | 眼位到玩家（1.5 m 身高） |
+|---|---|---|---|---:|
+| Tight | 0.56–1.18 | 0.53–1.22 | 0.55–1.20 | 1.47–1.74 m |
+| Standard | 0.56–1.19 | 0.54–1.21 | 0.54–1.20 | 1.27–1.42 m |
+| Wide | 0.56–1.19 | 0.54–1.21 | 0.54–1.21 | 1.11–1.26 m |
+
+  （1.614 m 的 c0101 身高结果相同：0.53–0.56 到 1.18–1.21。）30 个有对手的情形里 28 个正好是头顶到臀底；剩下 2 个（Tight、对手 5 m）为了让对手留在画面里退到 0.47–0.48 起。加这个设置之前最近只能到 Tight + 滚轮滚到底：0.42–0.46 起（大腿上部），眼位 1.74–2.04 m；Standard / Wide 更远。
+- 击打推近在最近档上照常（短暂地推到腰以上，两个头仍在画面里）；墙把镜头拉近、抬过头顶等约束不变。
 
 ## 3. 侧（不越轴）
 
@@ -104,7 +124,7 @@
    - **只有手真的在相机上时**才把 `DirH` / `DirV` 的变化算作玩家的拖动：鼠标左键或右键按着（`GetAsyncKeyState`；游戏只在按着鼠标键时用鼠标转相机），或手柄右摇杆离开中心（`IGamepadState.RightStick`，死区 0.2），取本帧或上一帧。其余的变化是游戏自己转的——Standard 移动方式下键盘 A / D 转身时相机跟着转、Legacy 下跑动时相机回到角色背后、手柄的自动回正——一律不算，下一帧被写回。（代价：键盘的相机键、鼠标键按着时同时用键盘转身，前者不起作用，后者会被算进去。）
    - 左右 = 游戏相机 `DirH` 相对上一帧写入值的变化（游戏照常积分鼠标 / 手柄，灵敏度和反向都跟游戏走），累加成偏移；停手 1 s 后按 0.8 s 的时间常数回正。
    - 俯仰 = 游戏相机 `DirV` 相对保持值的变化（保持值取开始时的俯仰，夹在游戏限位内侧 1/4 处，两个方向都拖得动）；`DirV` 与眼位仰角的关系是常量“相反”（相机结构体注明 `DirV` 正 = 向上看 = 眼位在下；旧死亡构图的 `DirVSignForChi = -1` 同理）。玩家在游戏里的“垂直反转”设置不用另外处理：游戏在改 `DirV` 时已经应用了它，这里只读变化量，所以同样的拖动与游戏自己的相机同向。限位 −14°…+30°，不回正。
-   - 滚轮 = ImGui 原始滚轮，每格约 10%，0.6–1.8 倍，不回正，跨战斗保留（不存盘）。游戏自己的缩放距离保持在开始时的值。
+   - 滚轮 = ImGui 原始滚轮，每格约 10%，0.6–1.8 倍，乘在存盘的 Distance（§2.1）之上，不回正，跨战斗保留（不存盘）。游戏自己的缩放距离保持在开始时的值。
 4. **交接**：眼位 + 注视点经 `ActiveCameraController.PoseOverride`；FoV（求解器的垂直视角按“字段 → 实际视角”比例（只在镜头静止时量：没有任何 FoV 请求在生效、且字段连续 3 帧没变；量到的值整个会话保留，不静止时沿用，从没量到过就等几帧再开始）换成字段值）、游戏相机的 `DirH`（见 §7.3）、保持的 `DirV` 和缩放走协调者。镜头期间强制开着防淡出。
 5. **世界**：与死亡镜头共用一个类（`Camera/CameraCollisionWorld.cs`，从 `DeathShotDirector` 里原样搬出）的三种查询（`BGCollisionModule.RaycastMaterialFilter` 的地面和遮挡、`TryFindWaterSurface` 的水面），同一帧内相同的查询只打一次。只查地形和墙，不查角色。每帧射线数写在 5 s 汇总里。
 6. **时序**：与死亡镜头一样，求解在框架帧里做，读到的是上一渲染帧的位置。
@@ -129,7 +149,7 @@
 
 | 行 | 什么时候 | 内容 |
 |---|---|---|
-| `start —` / `resumes —` | 开始；等待之后重新开始 | Framing、起始相机的方位 / 距离 / 视角、游戏 yaw、俯仰及其保持值、FoV 字段、字段→视角比例（measured now / kept from an earlier start）、宽高比、移动方式（Standard / Legacy / unknown） |
+| `start —` / `resumes —` | 开始；等待之后重新开始 | Framing、Distance 档位（如 `distance -5 (Closest: head to hips)`）、起始相机的方位 / 距离 / 视角、游戏 yaw、俯仰及其保持值、FoV 字段、字段→视角比例（measured now / kept from an earlier start）、宽高比、移动方式（Standard / Legacy / unknown） |
 | `cannot start yet —` | 开始不了（每种原因一行） | 原因 |
 | `opponent at … s —` | 对手变了 | 名字、原因（first / it is striking at the player / it is attacking the player / the player targets it / it is nearer / the last one is down / … gone / out of range / nobody left）、距离 |
 | `side at … s — crosses the line …` | 越线 | 原因（player / blocked / hidden）、第几次 |
@@ -138,15 +158,15 @@
 | `beat at … s —` | 推近被采纳 | 哪种时刻 |
 | `cut at … s` | 玩家一帧内被移动 > 8 m | |
 | `camera check over 60 frames —` | 开始后前 60 次交接 | 场景相机的眼位 / 注视点与交出位姿之差的最大值、镜头差；**游戏的 yaw 与写入值之差的最大值**，以及其中手不在相机上时的最大值（游戏自己转的，被写回）；当时的渲染 yaw 与移动 yaw |
-| `… s — two-shot with …` | 每 5 s | 对手、间距、眼位偏离背后的角度和侧、距离、镜头、眼位离地、收近 / 抬升、渲染 yaw 与移动 yaw、玩家的 yaw / 俯仰 / 倍数、这 5 s 眼位最大速度和视线最大转速、每帧射线数、越线 / 重新选边 / 推近次数、已交接次数 |
+| `… s — two-shot with …` | 每 5 s | 对手、间距、眼位偏离背后的角度和侧、距离、镜头、眼位离地、收近 / 抬升、渲染 yaw 与移动 yaw、玩家的 yaw / 俯仰 / 滚轮倍数及其所在的 Distance 档位（`size ×1.00 (wheel) on distance 0 (As the framing)`）、这 5 s 眼位最大速度和视线最大转速、每帧射线数、越线 / 重新选边 / 推近次数、已交接次数 |
 | `waits at … s —` | 让给更高的所有者 | 谁 |
 | `end after … s (<原因>) —` | 结束 | 交接次数、越线、重新选边、推近（被拒数） |
 
 ### 7.5 界面与设置
 
 - Camera 页签 → **Camera mode** 下拉：Game / Follow bone / Directed / **Duel**。
-- 选 Duel 后出现折叠栏 **Duel Camera**：一行状态、一个下拉 **Framing**（Tight / Standard / Wide，默认 Standard）；下面一行说明“Duel 模式下倒地时自动死亡镜头接手”，再是自动死亡镜头的三个控件：**Duel death shot** 下拉（Low close / Low on the face / Low full body / Level close / High close / High full body / Ground line close / Ground line full body；水平方向归玩家，没有选边的选项）、**When grabbed** 下拉（Level / Slightly above）、**Allow below ground** 勾选，以及 **Death transition** 下拉（Default / Focused / Focused (self) / Delayed，设置 `DuelDeathShotTransition`，在 Duel death shot 下面）。这几个只在这里出现（设置 `DuelDeathShot` / `DuelDeathShotGrabbed` / `DuelDeathShotBelowGround`）；Directed Camera 折叠栏里的 “Death shot” 是 Directed 自己的死亡构图的角度，两者无关（→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §9.4、§9.5）。
-- 设置：`EnableDuelCamera`（默认 false）、`DuelCameraFraming`（默认 Standard）。没有改任何已有设置的默认值。
+- 选 Duel 后出现折叠栏 **Duel Camera**：一行状态、一个下拉 **Framing**（Tight / Standard / Wide，默认 Standard）、其下一个滑条 **Distance**（§2.1：左端 “Closest: head to hips”，中间 “As the framing”，其余显示 “N closer” / “N further”；不能手填）；下面一行说明“Duel 模式下倒地时自动死亡镜头接手”，再是自动死亡镜头的三个控件：**Duel death shot** 下拉（Low close / Low on the face / Low full body / Level close / High close / High full body / Ground line close / Ground line full body；水平方向归玩家，没有选边的选项）、**When grabbed** 下拉（Level / Slightly above）、**Allow below ground** 勾选，以及 **Death transition** 下拉（Default / Focused / Focused (self) / Delayed，设置 `DuelDeathShotTransition`，在 Duel death shot 下面）。这几个只在这里出现（设置 `DuelDeathShot` / `DuelDeathShotGrabbed` / `DuelDeathShotBelowGround`）；Directed Camera 折叠栏里的 “Death shot” 是 Directed 自己的死亡构图的角度，两者无关（→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §9.4、§9.5）。
+- 设置：`EnableDuelCamera`（默认 false）、`DuelCameraFraming`（默认 Standard）、`DuelCameraDistance`（默认 0 = Framing 自己的距离）。没有改任何已有设置的默认值。
 
 ## 8. 离线检查
 
@@ -154,6 +174,8 @@
 cd Tests/DuelCamera
 dotnet run -c Release                   单元检查 + 指标 + 门槛（退出码 0 = 全过）
 dotnet run -c Release -- unit           只跑单元检查
+dotnet run -c Release -- closest        只跑 Distance 最近档的检查（§2.1：眼位距离、画面里玩家从哪到哪；两端档位对照滚轮）
+dotnet run -c Release -- digest [档位]  全部合成决斗 × 三档 Framing 的输出逐位哈希（默认档位 0），用来证明改动不改变输出
 dotnet run -c Release -- events         另外列出每场决斗里发生了什么（选对手、选边、越线）
 dotnet run -c Release -- probe <决斗名的一部分> [tight|standard|wide]   一次运行，每秒四行
 ```
@@ -255,6 +277,7 @@ dotnet run -c Release -- probe <决斗名的一部分> [tight|standard|wide]   �
 对照：Standard 的两人入画不低于两条基线、玩家比拉远的相机大 1.3 倍以上、对手不比它小、两人分居两侧 ≥ 90%。
 闭环：按住 W 在 2.3 s 内到达；按住 D 保持在 2.5–3.6 m；两头始终在画面内。
 另有 51 项单元检查：选对手（最近、回差、保持时间、倒下后停留、没人、超出范围）；侧角；第一帧接着起始相机；静止双人构图的落点（偏角、仰角、两人分居两侧、玩家更近、距离）；移动 yaw 正对对手且在靠拢上限内；整个场景旋转平移后镜头跟着转；三档 Framing 的距离、小体型；交叉换位不越线并回到背后；没人时方位不变、玩家拖多少转多少、移动 yaw = 渲染 yaw；拖 60° 镜头跟着转并自己回正、拖开时移动跟画面、拖过线后留在另一侧、滚轮三格、俯仰 +20° 与限位；推近的升 / 幅度 / 结束 / 两头在画面内、较弱的被拒、间隔、Finish 总被采纳、放不下时让步；墙（眼位不穿墙、0.4–1.5 s 内换侧、换侧后恢复全距离）、走廊（两侧都是墙：不出墙、不来回换侧）、土坎、水面；传送是硬切且镜头跟着走；对手走进镜头时眼位让开；两人重合与非数输入；对手绕着玩家乱转时视线转速不超上限。
+**Distance（§2.1，2026-12-06）**：档位 0 时全部合成决斗 × 三档 Framing（3 × 11760 帧）的输出逐位不变（`digest` 在改动前后都是 `3D4F491A0885FF70`），指标表与改动前逐字相同。`closest`：最近档单独一人时画面正好是头顶到臀底（下沿 ≥ 0.50、上沿 1.12–1.24），任何情形都不比“头顶到臀底”更近（上沿 ≥ 1.12、下沿 ≤ 0.58），对手的头在画面里，推近时两个头在画面里、推近不把镜头推远；滚轮在最近档上滚近不更近、滚远更远；−5…+5 每档都比前一档远。合成决斗里最近档对照“今天的滚轮滚到底”、+5 对照“滚轮滚远 5 格”：两头入画不低于对照、眼位离玩家不比对照近 0.05 m 以上、不进地面、不穿墙、没有硬切、越线次数不多于对照（+5 与滚远 5 格逐项相同；最近档的“两人入画”低，因为它数的是玩家身高一半处，最近档本来就不拍）。
 
 ### 8.4 离线能证明和不能证明的
 
@@ -297,7 +320,7 @@ dotnet run -c Release -- probe <决斗名的一部分> [tight|standard|wide]   �
 11. 倒下：死亡镜头从当时的画面接手，没有跳（日志 `DuelCam: end … (the player is down)` 紧接 `DeathShot: start`）。复活 / 重置后回到决斗镜头。 全部敌人倒下 / 没选敌人：约 2 s 后镜头缓回游戏相机（日志 `DuelCam: end … (nobody to fight)`），俯仰和缩放自由；再有敌人时缓入。
 12. 胜利过场镜头（Camera 页签 → Cutscene Shots 里选了 Victory）：过场播完后 `DuelCam: resumes`，没有跳。
 13. Enemy Control 附身时：`DuelCam: waits … EnemyControlFollow has the camera`，放开后 `resumes`。
-14. Framing 三档的差别；拉拉菲尔 / 鲁加、大型怪的景别。
+14. Framing 三档的差别；拉拉菲尔 / 鲁加、大型怪的景别。 **Distance** 滑条（Framing 下面）：拖到最左 “Closest: head to hips” 时画面上沿略高于头顶、下沿在臀部底部（对手很近时可能退一点让对手入画）；拖到中间与没有这个滑条时一样；往右变远；滚轮仍在它的基础上临时调；日志 `start` 行和 5 s 汇总里的 `distance …` 与滑条一致；重启游戏后滑条位置还在。
 15. Follow bone 和 Directed 两个模式与以前完全一样（Directed 倒地时是它自己的死亡构图，不是自动死亡镜头）；“Switch to Directed when a battle starts” 勾着时 Duel 模式不被改掉。
 16. 开销：5 s 汇总里的 `rays/frame`（平常 4–5 条），以及 `FrameCost:`。
 

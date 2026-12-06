@@ -4,7 +4,7 @@
 
 namespace CombatSimulator;
 
-/// <summary>Duel camera settings (docs/DUEL_CAMERA.md): the mode itself, its one framing option, and the automatic
+/// <summary>Duel camera settings (docs/DUEL_CAMERA.md): the mode itself, its framing and distance, and the automatic
 /// death shot's options (docs/DEATH_SHOTS.md), which runs in this mode only.</summary>
 public partial class Configuration
 {
@@ -15,6 +15,12 @@ public partial class Configuration
 
     /// <summary>How close the two-shot sits.</summary>
     public Camera.Duel.DuelFraming DuelCameraFraming { get; set; } = Camera.Duel.DuelFraming.Standard;
+
+    /// <summary>"Distance": steps from the framing's own distance (0, the default: as before the setting existed).
+    /// Below 0 closer, down to −<see cref="Camera.Duel.DuelCameraSolver.DistanceSteps"/>, where the player is framed
+    /// from the top of the head to the bottom of the hips; above 0 further, a wheel notch's worth a step. The mouse
+    /// wheel still adjusts on top of it for the session.</summary>
+    public int DuelCameraDistance { get; set; } = 0;
 
     /// <summary>"Duel death shot": what the death shot frames and from how far and how low (the horizontal direction
     /// is the player's own). (Named apart from the Directed camera's own "Death shot" option, which is its death

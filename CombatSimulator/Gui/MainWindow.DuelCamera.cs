@@ -6,13 +6,14 @@ using System;
 using System.Numerics;
 using CombatSimulator.Camera;
 using CombatSimulator.Camera.DeathShots;
+using CombatSimulator.Camera.Duel;
 using Dalamud.Bindings.ImGui;
 
 namespace CombatSimulator.Gui;
 
 /// <summary>
-/// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): one option of
-/// its own, and the automatic death shot's three (death shots run in this mode, and only in it).
+/// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): two options of
+/// its own (Framing, Distance), and the automatic death shot's (death shots run in this mode, and only in it).
 /// </summary>
 public partial class MainWindow
 {
@@ -33,7 +34,8 @@ public partial class MainWindow
         ImGui.TextWrapped(
             "While a simulation runs the camera frames you and one opponent together, from behind you and to one side, " +
             "closer when you are close and wider when you separate, and pushes in for a moment on heavy hits and guards. " +
-            "Drag to look round (it comes back on its own) or up and down a little; the wheel changes the size. " +
+            "Drag to look round (it comes back on its own) or up and down a little. Distance below sets how close it sits; " +
+            "the mouse wheel moves it closer or further on top of that (kept from fight to fight, but not saved). " +
             "With nobody to fight the camera is the game's own. When you go down, the automatic death shot takes over.");
         ImGui.TextColored(new Vector4(0.6f, 0.8f, 1f, 1f), $"Status: {DuelCameraStatus?.Invoke() ?? "off"}");
 
@@ -45,6 +47,19 @@ public partial class MainWindow
             config.Save();
         }
         HelpMarker("Tight: close, from the waist up. Standard: most of the body. Wide: further back, whole bodies.");
+
+        // A slider by the user's choice (the one exception to "options are dropdowns"); no typing a number in.
+        var distance = Math.Clamp(config.DuelCameraDistance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps);
+        ImGui.SetNextItemWidth(CameraItemWidth());
+        if (ImGui.SliderInt("Distance##duelcam", ref distance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps,
+                DuelCameraDirector.DistanceLabel(distance), ImGuiSliderFlags.NoInput | ImGuiSliderFlags.AlwaysClamp))
+        {
+            config.DuelCameraDistance = Math.Clamp(distance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps);
+            config.Save();
+        }
+        HelpMarker("How far the camera sits, on top of the framing. In the middle it is the framing's own distance. " +
+                   "All the way left, it frames you from the top of your head to your hips (a little further back when that would leave the opponent out). " +
+                   "To the right it backs off. The mouse wheel still moves it closer or further on top of this, without saving.");
 
         ImGui.TextWrapped("When you go down in Duel mode the automatic death shot takes over:");
         DrawDuelDeathShotControls();
