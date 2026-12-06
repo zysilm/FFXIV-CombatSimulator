@@ -17,16 +17,16 @@ namespace CombatSimulator.Camera.DeathShots;
 /// </summary>
 public enum DeathShotProfile
 {
-    /// <summary>Hips to chest, close, from below looking up (the former "Low three-quarter").</summary>
+    /// <summary>The whole body fitted close, from below looking up (the former "Low three-quarter").</summary>
     LowClose = 1,
     /// <summary>The whole body, farther, low.</summary>
     LowFullBody = 14,
 
-    /// <summary>Hips to chest, close, from above.</summary>
+    /// <summary>The whole body fitted close, from above.</summary>
     HighClose = 16,
     /// <summary>The whole body from high above (not straight down).</summary>
     HighFullBody = 17,
-    /// <summary>Hips to chest, low, the body's lowest point on the frame's bottom edge.</summary>
+    /// <summary>The whole body fitted close, low, its lowest point on the frame's bottom edge.</summary>
     GroundLineClose = 18,
     /// <summary>The whole body, low, its lowest point on the frame's bottom edge, the surroundings above.</summary>
     GroundLineFullBody = 19,
@@ -34,7 +34,7 @@ public enum DeathShotProfile
     GrabbedLevel = 20,
     /// <summary>A held-up body, from slightly above.</summary>
     GrabbedAbove = 21,
-    /// <summary>Hips to chest, close, from a little above.</summary>
+    /// <summary>The whole body fitted close, from a little above.</summary>
     MidClose = 22,
     /// <summary>The whole body from a little above.</summary>
     MidFullBody = 23,
@@ -159,18 +159,25 @@ public sealed record ShotRecipe(
 {
     public const float Deg = MathF.PI / 180f;
 
-    /// <summary>Hips to chest, medium close on a narrow lens, from below looking up 22°: the three surviving shots of
-    /// the old Death Cam (19–26° up, 1.0–1.35 m, FoV 0.57–0.65). On a body on the ground the eye cannot go below it,
-    /// so the same shot ends at ground level (unless "Allow below ground").</summary>
-    public static readonly ShotRecipe LowClose = new(DeathShotProfile.LowClose, ShotSubject.HipsToChest,
-        Fov: 0.62f, FrameHeight: 0.80f, SafeFrame: 0.85f, Elevation: -22f * Deg,
-        MinDistance: 0.8f, MaxDistance: 4f);
+    /// <summary>The closes (Low, Mid, High, Ground line close) are shot the way Low-mid close is (2026-12-06): the
+    /// whole body's distance (as far as keeps all of it in 0.85 of the frame; on a body lying on the ground about
+    /// 1.9 m), each at its own height, and with Zoom / Zoom follow the lens fitted to the head top and the knees, which
+    /// turns into a telephoto close-up as the player orbits toward the feet. Until then they framed hips to chest at
+    /// 1.25 m (frame 0.80 m high).
+    ///
+    /// Low close: from below looking up 22° (the old Death Cam's height). On a body on the ground the eye cannot go
+    /// below it, so the shot ends at ground level (unless "Allow below ground").</summary>
+    public static readonly ShotRecipe LowClose = new(DeathShotProfile.LowClose, ShotSubject.WholeBody,
+        Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -22f * Deg,
+        MinDistance: 1.2f, MaxDistance: 9f);
 
     /// <summary>The whole body, head to feet, low (looking up 12°) on the same narrow lens, as far as it takes to
-    /// keep all of it in the frame from where the player has put the camera.</summary>
+    /// keep all of it in the frame from where the player has put the camera. The full bodies (Low, Mid, High, Ground
+    /// line full body) fit the zoom to the head top and the feet (<see cref="ZoomSpan.HeadToFeet"/>, 2026-12-06), so
+    /// with Zoom / Zoom follow they stay whole-body shots where the closes turn into close-ups.</summary>
     public static readonly ShotRecipe LowFullBody = new(DeathShotProfile.LowFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -12f * Deg,
-        MinDistance: 1.2f, MaxDistance: 9f);
+        MinDistance: 1.2f, MaxDistance: 9f, ZoomSpan: ZoomSpan.HeadToFeet);
 
     /// <summary>The recipe that was "Low-mid full body" until 2026-12-06, renamed and kept number for number (the user
     /// liked its look as a close shot): the whole body, as far as it takes to keep all of it in 0.85 of the frame,
@@ -193,40 +200,40 @@ public sealed record ShotRecipe(
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.55f, Elevation: 2f * Deg,
         MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f, ZoomSpan: ZoomSpan.HeadToFeet);
 
-    /// <summary>Hips to chest at Low close's distance, looking down 16°. Not a low shot: "Allow below ground" does
+    /// <summary>A close (see Low close) looking down 16°. Not a low shot: "Allow below ground" does
     /// not apply (nor to the high and ground-line shots below).</summary>
-    public static readonly ShotRecipe MidClose = new(DeathShotProfile.MidClose, ShotSubject.HipsToChest,
-        Fov: 0.62f, FrameHeight: 0.80f, SafeFrame: 0.85f, Elevation: 16f * Deg,
-        MinDistance: 0.8f, MaxDistance: 4f, Low: false);
+    public static readonly ShotRecipe MidClose = new(DeathShotProfile.MidClose, ShotSubject.WholeBody,
+        Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 16f * Deg,
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false);
 
     /// <summary>The whole body looking down 25°, as far as it takes to keep all of it in the frame.</summary>
     public static readonly ShotRecipe MidFullBody = new(DeathShotProfile.MidFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 25f * Deg,
-        MinDistance: 1.2f, MaxDistance: 9f, Low: false);
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false, ZoomSpan: ZoomSpan.HeadToFeet);
 
-    /// <summary>Hips to chest at the same distance, looking down 35°.</summary>
-    public static readonly ShotRecipe HighClose = new(DeathShotProfile.HighClose, ShotSubject.HipsToChest,
-        Fov: 0.62f, FrameHeight: 0.80f, SafeFrame: 0.85f, Elevation: 35f * Deg,
-        MinDistance: 0.8f, MaxDistance: 4f, Low: false);
+    /// <summary>A close (see Low close) looking down 35°.</summary>
+    public static readonly ShotRecipe HighClose = new(DeathShotProfile.HighClose, ShotSubject.WholeBody,
+        Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 35f * Deg,
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false);
 
     /// <summary>The whole body looking down 50° (not straight down: the frame keeps the world's up), as far as it
     /// takes to keep all of it in the frame.</summary>
     public static readonly ShotRecipe HighFullBody = new(DeathShotProfile.HighFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 50f * Deg,
-        MinDistance: 1.2f, MaxDistance: 9f, Low: false);
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false, ZoomSpan: ZoomSpan.HeadToFeet);
 
-    /// <summary>Hips to chest at Low close's distance, low (looking up 14°), the frame raised so the subject's lowest
-    /// point sits on the bottom edge (4% above it) and the rest of the frame shows what is above. The eye stays above
+    /// <summary>A close (see Low close), low (looking up 14°), the frame raised so the body's lowest point sits on the
+    /// bottom edge (4% above it), the body in the lower 70% of the frame and the rest showing what is above. The eye stays above
     /// the ground ("Allow below ground" does not apply: under the ground the bottom edge would be the ground's underside).</summary>
-    public static readonly ShotRecipe GroundLineClose = new(DeathShotProfile.GroundLineClose, ShotSubject.HipsToChest,
-        Fov: 0.62f, FrameHeight: 0.80f, SafeFrame: 0.85f, Elevation: -14f * Deg,
-        MinDistance: 0.8f, MaxDistance: 4f, Low: false, Anchor: ShotAnchor.Lowest, AnchorAt: 0.04f, AnchorSpan: 0.70f);
+    public static readonly ShotRecipe GroundLineClose = new(DeathShotProfile.GroundLineClose, ShotSubject.WholeBody,
+        Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -14f * Deg,
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false, Anchor: ShotAnchor.Lowest, AnchorAt: 0.04f, AnchorSpan: 0.70f);
 
     /// <summary>The whole body, low (looking up 12°), its lowest point on the bottom edge (4% above it), the body in the
     /// lower 60% of the frame.</summary>
     public static readonly ShotRecipe GroundLineFullBody = new(DeathShotProfile.GroundLineFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -12f * Deg,
-        MinDistance: 1.2f, MaxDistance: 9f, Low: false, Anchor: ShotAnchor.Lowest, AnchorAt: 0.04f, AnchorSpan: 0.60f);
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false, Anchor: ShotAnchor.Lowest, AnchorAt: 0.04f, AnchorSpan: 0.60f, ZoomSpan: ZoomSpan.HeadToFeet);
 
     /// <summary>A held-up body, camera level with it: the distance of the upper body (chest to head, frame 0.95 m
     /// high), aimed down so the top of the head sits <see cref="HeldHeadroom"/> below the frame's top edge and the

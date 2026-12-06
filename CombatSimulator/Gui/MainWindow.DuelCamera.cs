@@ -79,13 +79,14 @@ public partial class MainWindow
         }
         HelpMarker("Which way the camera looks from is yours: drag left or right to go round the body, as with the game's camera. " +
                    "It stays where you leave it, and the next death shot turns to the same side by itself. The shot sets what is framed, how close and how low; the wheel changes the size.\n" +
-                   "Low close: hips to chest, close, from below.\n" +
-                   "Low full body: the whole body, from further back, low.\n" +
-                   "Low-mid close: the whole body fitted close, a little higher than Low full body; on a body lying on the ground the camera stays off the ground. With Zoom transitions, a close telephoto picture of the head to the knees.\n" +
-                   "Low-mid full body: the same height, further back, with room around the body; with Zoom transitions it keeps the head to the feet.\n" +
-                   "Mid close: hips to chest, close, from a little above.\n" +
+                   "The close shots frame the whole body from close by; with the Zoom transitions they become close telephoto pictures of the head to the knees. The full body shots keep the head to the feet.\n" +
+                   "Low close: close, from below.\n" +
+                   "Low full body: the whole body, low.\n" +
+                   "Low-mid close: close, a little higher than Low; on a body lying on the ground the camera stays off the ground.\n" +
+                   "Low-mid full body: the same height, further back, with room around the body.\n" +
+                   "Mid close: close, from a little above.\n" +
                    "Mid full body: the whole body from a little above.\n" +
-                   "High close: hips to chest, close, from above.\n" +
+                   "High close: close, from above.\n" +
                    "High full body: the whole body from high above.\n" +
                    "Ground line close / full body: low, the body on the bottom edge of the picture, the surroundings above it.\n" +
                    "Changing it while you are down eases the camera over to the new shot.");
