@@ -179,3 +179,12 @@ differs from the old file, in each seed, at an ally event with no potency and ac
 line 26, seed 3 line 6 of the seed), everything after following from the HP; the run with both differs from that one
 only in 244 `h log DamageTaken` lines (now 134 on the player, 214 on allies, 30 on enemies that the harness's enemies
 hit; none of them "You").
+
+2026-12-06: `functions.txt`, `loop-rescue`, `loop-lord-captured` (and their `.weights.txt`) re-recorded for the gameplay
+change "an enemy already in reach when it engages (or switches to) a target fights from where it stands"
+(`CombatantMath.InReachOnEngage`, `NpcAiController.TryCrowdMove` with `SimulatedNpc.ReachTarget`): before, the reach
+hysteresis made it walk in to its standing gap first. `functions.txt` only gains the `InReachOnEngage` lines. Each loop file
+first differs at an enemy's `C` line on a new target with `in 0` before and `in 1` now (rescue: E4, a ranged enemy, at
+frame 0 of seed 1, 15.6 m off; lord-captured: E2 at frame 75 on switching to A4, 3.7 m off), everything after following
+from it. Outcomes: rescue seed 2 now ends at frame 830 with the allies wiped (before: the 30 s limit, 1 ally standing);
+the other five runs end at the same frame with the same numbers. The other 15 files were unchanged.

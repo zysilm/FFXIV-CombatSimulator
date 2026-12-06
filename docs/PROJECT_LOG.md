@@ -402,6 +402,10 @@
 - [ ] **死亡镜头 Low-mid 对调 + 新 Low-mid full body + 删除 Low on the face**（用户：Zoom follow 下的 Low-mid full body 很喜欢，但不是全身镜头；Low on the face 不要了）（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4（2026-12-06 晚）、§11 第 11 条：**Low-mid close（存的数字 24）现在就是原来的 Low-mid full body**，数值逐个相同（离线 Default / Follow / Zoom / Zoom follow 各 1552 次逐位相同），躺地约 1.9 m、眼位离地约 0.4–0.6 m，配 Zoom follow 转到脚那一侧镜头收到 15–20°——应与用户喜欢的那个画面完全一样；原来的 Low-mid close（髋到胸、仰 8°）删除。**Low-mid full body（25）是新的**：同样高度（俯 2°、眼位下限 0.38 m）、安全框 0.85 → 0.55，躺地约 2.7 m（×1.4），身体四周留出空间；配 Zoom / Zoom follow 时框头顶到脚（框进 0.55，变焦不吃掉留白；日志 `head top to feet`），转到哪一侧都是全身、镜头约 27–33°，静止时两脚 100% 在画面里。**已存了 25 的用户现在得到的是新的全身镜头**；想要原来那个画面要改选 Low-mid close。Low on the face 删除：存的 10（以及原来迁到它的 11）读成 Low close，下拉显示 Low close。其余八个档案逐位不变（四种过渡各 12416 / 12416）。看：Low-mid close 是否仍是那个画面；Low-mid full body 够不够远、留白合不合适（0.55 是先定的，0.62 ≈ 2.4 m、0.50 ≈ 2.9 m 可换）、站着时约 5 m 是否太远。
 - [ ] **死亡镜头：四个 close 档改为 Low-mid close 的做法，四个 full body 档变焦到脚**（用户：Low-mid close 的做法用到其他 close 档上）（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**，配 **Death transition** = Zoom follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4（2026-12-06 夜）：Low close、Mid close、High close、Ground line close 改为全身贴合的距离（躺地约 1.9 m）+ 各自原来的高度，Zoom / Zoom follow 下框头顶到膝盖，转到脚那一侧应变成 15–20° 的长焦近景（与 Low-mid close 一样，只是高度不同）；Low / Mid / High / Ground line full body 在 Zoom / Zoom follow 下框头顶到脚、始终是全身。Default / Follow 下四个 close 档也变远了（全身主体），这是接受的变化。24、25 不变。没有离线对照表（用户要求跳过）。看：每个 close 档在脚那一侧是否都有那种长焦近景；Low close 贴地（没加眼位下限）时画面是否还好；full body 档在 Zoom 下是否离得合适（安全框 0.85，没留额外空间）。
 
+### 2026-12-06 批次
+
+- [ ] 开打即在射程内就原地出手（`CombatantMath.InReachOnEngage`、`SimulatedNpc.ReachTarget`）：War Generator 把敌人刷在约 1.2 yalm 处开战，近战敌人不再先往里挪到站位间隙再打，站着就打；远程/法系敌人开战时目标已在射程内同样原地开火。换目标时同理（新目标已在射程内就不走）。目标跑出射程后照旧追击、停在站位间隙。开 Enhanced enemy tactics 时：近战名额（Melee attackers at once）未满则贴身的新敌人当帧拿到名额、原地打；名额已满仍去外圈等位（上限不变）。只改敌人，队友不变。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。
