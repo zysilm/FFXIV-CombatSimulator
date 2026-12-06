@@ -205,7 +205,7 @@ internal static class Transitions
             ("in place", Crumple()),
             ("knocked back 3 m", KnockedBack()),
         };
-        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.GroundLineClose };
+        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.GroundLineClose };
         Console.WriteLine($"  synthetic falls (flat ground, 8 start azimuths, lens 41°, 10° above): look-at off the shot's goal during the fall, mean / most (m), Default → Follow");
         foreach (var start in new[] { 2.2f, 3.4f })
         foreach (var (name, body) in falls)
@@ -322,7 +322,7 @@ internal static class Transitions
         Console.WriteLine("  eye lag the same for the eye; time lag = the delay (s) that best lines the look-at's path up with the goal's, per run: mean / p90 / most;");
         Console.WriteLine("  in = frames of the fall with the head / the hips / every bone and the head top inside the picture; speed, accel = frame to frame, p99 / most (cuts left out);");
         Console.WriteLine("  at rest = runs whose body has been at rest for the last 3 s or more of the recording: how far Follow's eye or look-at is from Default's at the end (median / most), and how many > 5 cm.");
-        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.GroundLineClose };
+        var profiles = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.GroundLineClose };
         Console.WriteLine($"  {"start",-5} {"shot",-17} {"variant",-8} {"lag mean/p90/most",19} {"eye lag mean/p90",17} {"time lag",17} {"in head/hips/all",19} " +
                           $"{"eye m/s",11} {"look m/s",11} {"eye m/s²",13} {"look m/s²",13} {"cuts-pops",9} {"at rest",18}");
         foreach (var near in new[] { true, false })

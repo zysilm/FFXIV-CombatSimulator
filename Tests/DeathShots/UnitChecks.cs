@@ -81,6 +81,7 @@ internal static class UnitChecks
         SoftChanges();
         Grabbed();
         Remembered();
+        LowMid(print: false);
         Console.WriteLine(failures == 0 ? "unit checks: all ok" : $"unit checks: {failures} FAILED");
         return failures;
     }
@@ -701,6 +702,73 @@ internal static class UnitChecks
                 Console.WriteLine($"{DeathShotProfiles.Label(profile) + (below ? " (below ground)" : ""),-32} {away.Length(),5:F2} {MathF.Asin(away.Y / away.Length()) / Deg,14:F0} {o.BaseEye.Y,13:F2}  {ShotRecipe.Of(o.Shot).Subject}");
             }
         }
+    }
+
+    /// <summary>
+    /// The Low-mid shots against Low and Mid on synthetic bodies (on the back, on a side, face down, kneeling,
+    /// standing; flat ground; 8 start azimuths; 8 s each, no input): eye height above the ground, elevation of the eye
+    /// about the look-at point, distance. Each Low-mid value must sit between Low's and Mid's, nearer Low (0.28 to
+    /// 9/20 of the way). <paramref name="print"/>: the table for docs/DEATH_SHOTS.md (the "heights" command).
+    /// </summary>
+    public static void LowMid(bool print)
+    {
+        Check("saved numbers: Low-mid close 24, Low-mid full body 25, in the dropdown between Low full body and Mid close",
+            (int)DeathShotProfile.LowMidClose == 24 && (int)DeathShotProfile.LowMidFullBody == 25 &&
+            Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.LowMidClose) == Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.LowFullBody) + 1 &&
+            Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.MidClose) == Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.LowMidFullBody) + 1 &&
+            DeathShotProfiles.Label(DeathShotProfile.LowMidClose) == "Low-mid close" && DeathShotProfiles.Label(DeathShotProfile.LowMidFullBody) == "Low-mid full body" &&
+            DeathShotProfiles.Migrate(DeathShotProfile.LowMidClose) == DeathShotProfile.LowMidClose && DeathShotProfiles.Migrate(DeathShotProfile.LowMidFullBody) == DeathShotProfile.LowMidFullBody);
+        var poses = new (string Name, BodyPoints Body)[] { ("on the back", Lying(0f)), ("on a side", Lying(90f * Deg)), ("face down", Lying(MathF.PI)), ("kneeling", Kneeling), ("standing", Standing) };
+        (float Height, float Elevation, float Distance) At(BodyPoints body, DeathShotProfile profile, bool below)
+        {
+            float h = 0f, e = 0f, d = 0f;
+            for (var k = 0; k < 8; k++)
+            {
+                var solver = new DeathShotSolver(new SolidGroundWorld());
+                solver.Begin(body.Chest + DeathShotMath.OrbitDirection(k * 45f * Deg, 15f * Deg) * 5f, body.Chest, 0.78f);
+                DeathShotOutput o = default;
+                for (var i = 0; i < 60 * 8; i++)
+                    o = solver.Step(new DeathShotInput { Dt = 1f / 60f, Points = body, Extra = All(body), Profile = profile, Aspect = 16f / 9f, UserSize = 1f, AllowBelowGround = below });
+                var away = o.BaseEye - o.BaseLookAt;
+                h += o.BaseEye.Y / 8f;
+                e += MathF.Asin(away.Y / away.Length()) / Deg / 8f;
+                d += away.Length() / 8f;
+            }
+            return (h, e, d);
+        }
+        if (print)
+        {
+            Console.WriteLine("Low / Low-mid / Mid on synthetic bodies (reference body, flat ground, mean of 8 start azimuths, at rest after 8 s);");
+            Console.WriteLine("t = where Low-mid sits from Low (0) to Mid (1)");
+        }
+        foreach (var (low, mid, lowMid) in new[]
+                 {
+                     (DeathShotProfile.LowClose, DeathShotProfile.MidClose, DeathShotProfile.LowMidClose),
+                     (DeathShotProfile.LowFullBody, DeathShotProfile.MidFullBody, DeathShotProfile.LowMidFullBody),
+                 })
+        {
+            if (print) Console.WriteLine($"-- {DeathShotProfiles.Label(lowMid)}   {"eye height m: Low / Low-mid / Mid (t)",-44} {"elevation deg (t)",-30} distance m");
+            var worst = (Min: 1f, Max: 0f);
+            foreach (var (name, body) in poses)
+            {
+                var a = At(body, low, false);
+                var b = At(body, lowMid, false);
+                var c = At(body, mid, false);
+                float T(float x, float y, float z) => MathF.Abs(z - x) < 1e-3f ? float.NaN : (y - x) / (z - x);
+                var th = T(a.Height, b.Height, c.Height);
+                var te = T(a.Elevation, b.Elevation, c.Elevation);
+                worst = (MathF.Min(worst.Min, MathF.Min(th, te)), MathF.Max(worst.Max, MathF.Max(th, te)));
+                if (print)
+                    Console.WriteLine($"   {name,-12} {a.Height,5:F2} / {b.Height,5:F2} / {c.Height,5:F2} ({th:F2}){"",17} {a.Elevation,5:F1} / {b.Elevation,5:F1} / {c.Elevation,5:F1} ({te:F2})   {a.Distance:F2} / {b.Distance:F2} / {c.Distance:F2}");
+            }
+            Check($"{DeathShotProfiles.Label(lowMid)}: eye height and elevation between {DeathShotProfiles.Label(low)} and {DeathShotProfiles.Label(mid)}, nearer the low one (0.28..0.45 of the way), on every synthetic pose",
+                worst.Min >= 0.28f && worst.Max <= 0.45f, $"t {worst.Min:F2}..{worst.Max:F2}");
+        }
+        // "Allow below ground" is for the low shots: Low-mid keeps the eye above the ground with it on.
+        var lying = Lying(0f);
+        Check("Allow below ground does not take a Low-mid eye under the ground (same shot either way)",
+            At(lying, DeathShotProfile.LowMidClose, true).Height >= 0.2f && At(lying, DeathShotProfile.LowMidFullBody, true).Height >= 0.4f &&
+            MathF.Abs(At(lying, DeathShotProfile.LowMidClose, true).Height - At(lying, DeathShotProfile.LowMidClose, false).Height) < 1e-5f);
     }
 
     /// <summary>The remembered direction: a shot given one turns to it from the camera's own azimuth

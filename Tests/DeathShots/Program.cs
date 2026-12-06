@@ -9,9 +9,11 @@ using DeathShots;
 //   dotnet run -c Release -- probe <name> <profile> [0..7] [Follow]   one run on one recording, printed twice a second
 //   dotnet run -c Release -- where             how far, how high each shot sits on a lying / standing body (for the documentation)
 //   dotnet run -c Release -- transition        the death transition: unit checks, Follow against Default on synthetic falls and the recordings
-//   dotnet run -c Release -- hash [--save <file> | --against <file>]
+//   dotnet run -c Release -- hash [--save <file> | --against <file>] [--follow]
 //                                              one hash per run (every shot, no input) over every pose;
-//                                              --against compares with a saved list: equal = bit-identical output
+//                                              --against compares with a saved list: equal = bit-identical output;
+//                                              --follow: the same with the death transition Follow
+//   dotnet run -c Release -- heights           Low / Low-mid / Mid side by side: eye height, elevation, distance, framing
 //   ... --traj <folder>                        trajectories from somewhere else (default %TEMP%\DeathShots\traj)
 // The trajectories come from the user's ragdoll recordings:
 //   Tests/RagdollReplay: dotnet run -c Release -- <ragdoll-rec folder> --export-trajectories
@@ -62,6 +64,9 @@ switch (command)
         Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0,
             args.Length > 4 && args[4].Equals("Follow", StringComparison.OrdinalIgnoreCase));
         return 0;
+    case "heights":
+        failures += Heights.Run(all);
+        return failures == 0 ? 0 : 1;
     case "where":
         UnitChecks.Where();
         return 0;
@@ -70,7 +75,7 @@ switch (command)
         Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
         return failures == 0 ? 0 : 1;
     case "hash":
-        return MetricRun.Hash(all, args.Length > 2 && args[1] == "--save" ? args[2] : null, args.Length > 2 && args[1] == "--against" ? args[2] : null);
+        return MetricRun.Hash(all, args.Length > 2 && args[1] == "--save" ? args[2] : null, args.Length > 2 && args[1] == "--against" ? args[2] : null, args.Contains("--follow"));
     case "sheets":
         Sheets.Run(all, args.Length > 1 && int.TryParse(args[1], out var n) ? n : 6);
         return 0;
