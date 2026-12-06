@@ -46,7 +46,7 @@ Limits built from the frame, when the option is on:
 | Hip only | kneecap-facing caps (internal / external rotation that survive any flexion) | |
 | Clavicle, spine, neck, head (no entry) | the bone's own cone from `BoneDefinitions`, centred on `RestSegment` instead of the hand-off pose | the bone's own range, zero at the reference pose |
 | Knee | fold cap from the table; the signed hinge limit (always on) owns the hyperextension stop | |
-| Elbow | its own always-on walls (flexion, hyperextension, pronation). The hyperextension wall is fixed on the upper arm: its fold direction is `Cross(hinge axis, upper-arm segment)`, and it opens to hold the hand-off pose (`ContainStart`). No rest servo: inside the walls the angle is decided by gravity, contact and joint friction alone | |
+| Elbow | hinge axis from the hand-off bend plane (below); its own always-on walls (flexion, hyperextension, pronation). The hyperextension wall is fixed on the upper arm: its fold direction is `Cross(hinge axis, upper-arm segment)`, and it opens to hold the hand-off pose (`ContainStart`). No rest servo: inside the walls the angle is decided by gravity, contact and joint friction alone | |
 | Ankle | its own cone around the **hand-off** pose | table range around the hand-off pose |
 | Cloth, soft tissue, weapons | unchanged: centred on the hand-off pose | |
 
@@ -59,8 +59,9 @@ produces a first-step correction. The twist measured for this (`MeasureTwist`) i
 One line per activation reports it:
 `[Ragdoll Init] Joint frames: N from the reference pose, M from the skeleton root; anatomical range of motion on/off; K limit(s) opened to hold the start pose, most X deg (<limit>)`.
 
-Hinge axes are not part of this: knees and elbows take theirs from the reference pose through
-`HingeFrameTargets` (always on). A hinge without such an entry falls back to the joint frame's forward axis,
+Hinge axes are not part of this: knees take theirs from the reference pose through
+`HingeFrameTargets` (always on); elbows take theirs from the hand-off bend plane (below), with the reference pose as the
+straight-arm fallback. A hinge without such an entry falls back to the joint frame's forward axis,
 where it used to read the facing yaw.
 
 **A direction a limit is measured against must ride the parent.** The reference-pose hinge frame is stored in the
@@ -77,6 +78,44 @@ left arms of a combat stance, by 3–60 degrees), so it opens to hold the start 
 elbows with a `HingeFrameTargets` entry take this path; a rig without one is unchanged (library golden tests byte
 for byte). `tests/ElbowHinge` in the library checks it on the real rig build: an elbow handed over at 90 degrees,
 body hanging from a grab on the chest, straightens to under 10 degrees (it stops at 70 without the change).
+
+**The elbow's hinge axis is the plane the arm is bent in at hand-off.** The axis is
+`Cross(upper-arm segment, forearm segment)` of the pose the body is handed over in
+(`ResolveElbowHingeAxis`, `Ragdoll.Joints.cs`). The hand-off bend is then plain flexion about the axis, whatever
+the bones' own rotations are, and the forearm can swing all the way to straight. The reference-pose hinge frame
+(or the profile axis, for a rig without one) is only the fallback for a nearly straight arm, whose bend has no
+plane: under 6 degrees of bend the reference axis is used as is, from 15 degrees the bend-plane axis, and in
+between the axis turns from one to the other about the forearm (smoothstep). Both ends are perpendicular to the
+forearm, so the swivel hinge starts satisfied and the first step moves nothing.
+
+Neither bone's own frame can say where the axis is. The reference frame is stored in the forearm bone's frame, and
+an animation turns that bone about more than the hinge (pronation, or a roll that belongs to the shoulder). The
+axis then stays perpendicular to the forearm but not to the upper arm, and the smallest bend the hinge allows is
+`|90 - angle(axis, upper arm)|`. In the recording 20261206-105501-001 the right elbow's axis was 42.5 degrees from
+the upper arm: the forearm could only circle the upper arm and never came closer than 47.5 degrees, with no limit
+at its bound and no servo. Carrying the same axis on the upper arm instead leaves that forearm 45 degrees out of
+the hinge plane; the first step throws it in (bend 49.9 to 26.2 in one frame).
+
+The fold direction is `Cross(axis, upper-arm segment)` for every elbow, so the hyperextension wall (95 degrees
+from it) is consistent with the axis: a bent elbow starts `90 - bend` degrees from the fold direction, inside the
+wall by construction. `ContainStart` stays on that wall for one case only: a nearly straight elbow keeps the
+reference axis, and an animation may hand it over a few degrees past straight by that axis (8 degrees the wrong
+way moved 4.8 degrees on the first frame without it, 0.0 with it).
+
+Blend range, from 970 hand-off elbows (97 recordings, starts 0/25/50/75/100), angle between the reference axis
+and the bend-plane axis on plain flexions:
+
+| Hand-off bend | elbows | mean | max | opposite sign |
+|---|---|---|---|---|
+| 0-3 | 4 | 10.5 | 14 | 2 |
+| 3-6 | 7 | 4.7 | 10 | 1 |
+| 6-10 | 7 | 2.0 | 4 | 2 |
+| 10-15 | 7 | 0.7 | 1 | 0 |
+| 15-20 | 11 | 0.5 | 2 | 0 |
+| 20+ | 934 | 0.0 | 1 | 10 (twisted forearms) |
+
+Under 6 degrees the bend plane is noise; from 10 degrees the two axes agree within 2 degrees wherever the forearm
+is not twisted, so turning between 6 and 15 degrees changes nothing for those and frees the twisted ones.
 
 **The elbow has no passive rest.** Knees and elbows both used to carry a servo about the hinge axis that pulls
 the joint straight (`AddAnatomicalHingeRestBias`: target 0, 10 Hz, torque budget 200; in the plugin since June,
@@ -204,6 +243,32 @@ Reading it:
   degrees median). Fixing the ankle on the shin's reference pose made it much worse (79 degrees median in an
   earlier build of this change), which is why the ankle keeps its hand-off range (§2).
 
+**Elbow axis from the bend plane.** Recording 20261206-105501-001 (player, two grabs), right / left elbow bend in
+degrees, d370736 against the new axis (the new run diverges from the recording, as expected):
+
+| Phase (frames) | Right, d370736 mean / min / max | Right, new | Left, d370736 | Left, new |
+|---|---|---|---|---|
+| before the grab (248-439) | 50.3 / 41.4 / 59.7 | 57.6 / 43.8 / 65.5 | 40.6 / 28.8 / 46.5 | 39.4 / 31.8 / 44.2 |
+| grab 1 (440-751) | 49.7 / 37.0 / 65.0 | 8.3 / 0.0 / 67.3 | 7.1 / 3.9 / 48.0 | 9.0 / 0.4 / 48.7 |
+| grab 2 (769-1042) | 48.5 / 34.5 / 67.9 | 8.7 / 0.4 / 69.7 | 8.5 / 3.6 / 48.0 | 12.3 / 0.1 / 51.5 |
+
+Right elbow axis against the upper arm: 42.5 degrees before, 89.8 now; first frame 50.2 to 50.7 degrees.
+
+97 recordings, lying / falling / standing starts, d370736 against the new axis:
+
+| | d370736 | new axis |
+|---|---|---|
+| Arm against parent, ticks 1-3, rad/s, median | 7.6, 3.5, 0.1 | 7.6, 3.5, 0.0 |
+| Runs hitting the 14 rad/s cap | 64, 92, 94 | 63, 92, 95 |
+| Rested within 8 s | 38, 37, 41 | 40, 35, 38 |
+| Energy spikes (late) | 55 (12), 51 (3), 43 (4) | 51 (14), 47 (7), 32 (0) |
+| Runs with late angular speed over 3 rad/s | 4, 11, 2 | 3, 10, 3 |
+| Bent elbows (30+): never opened 20 degrees | 121/189, 73/186, 20/117 | 121/189, 74/186, 18/117 |
+| Knee bend at the end, paired difference, median | | 0.0, 0.0, 0.0 |
+
+Grab proxy (lift by the head, 194 elbows): elbows at 8 degrees or less 4 s into the lift 146 / 153 before and
+after; swung, elbows that stayed at 8 degrees or less 13 / 23 before, 13 / 34 after.
+
 ## 4. Status and what is open
 
 - **The option stays off by default.** The numbers above are mixed, and the last in-game verdict on this option
@@ -212,6 +277,11 @@ Reading it:
   the plugin configuration turns it on.
 - The elbow's passive rest servo is gone (library 0.1.0-beta.8, local pack); the knee's stays. To be looked at in
   the game: a carried body's forearms swing; a lying body's elbows keep the bend they fell with.
+- Elbow axis from the hand-off bend plane: implemented in 0.1.0-beta.8, pending in-game verification (grab a body
+  whose forearm is pronated; the forearm must swing and straighten).
+- The late-spike counts move by a few runs in either direction between builds. The runs involved are ones that
+  are already thrashing at the 14 rad/s cap in both builds; this is an open stability item of its own, not an
+  elbow item.
 - Open, in order of how much they matter:
   1. The straight-leg knee buckle in standing starts (above). It is a property of the knee hinge under load, with
      or without this option.
