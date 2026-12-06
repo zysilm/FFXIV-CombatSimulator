@@ -31,7 +31,7 @@ public static class Runner
     public const float Aspect = 16f / 9f;
     public const float StartDistance = 5f, StartElevation = 15f * DeathShotMath.Deg, StartFov = 0.78f;
 
-    public static List<Frame> Run(Scenario scenario, DuelFraming framing, Camera camera, out TestWorld world, float? moveLean = null)
+    public static List<Frame> Run(Scenario scenario, DuelFraming framing, Camera camera, out TestWorld world, float? moveLean = null, int distanceSetting = 0, float wheelAtStart = 0f)
     {
         world = scenario.World();
         var script = scenario.Script();
@@ -81,7 +81,8 @@ public static class Runner
                     Framing = framing,
                     YawInput = m.YawInput,
                     PitchInput = m.PitchInput,
-                    WheelInput = m.WheelInput,
+                    WheelInput = m.WheelInput + (i == 0 ? wheelAtStart : 0f),
+                    Distance = distanceSetting,
                 });
             }
             else

@@ -64,6 +64,10 @@ public struct DuelInput
     /// eye's azimuth about what it looks at), up/down (radians, positive = the eye goes up), and wheel notches
     /// (positive = closer).</summary>
     public float YawInput, PitchInput, WheelInput;
+    /// <summary>The player's saved "Distance", in steps from the framing's own (0): below it closer, down to
+    /// −<see cref="DuelCameraSolver.DistanceSteps"/>, where the player is framed from the top of the head to the bottom
+    /// of the hips; above it further, a wheel notch's worth a step. The wheel's size applies on top of it.</summary>
+    public int Distance;
 }
 
 /// <summary>One frame of output of <see cref="DuelCameraSolver"/>.</summary>
