@@ -15,7 +15,7 @@ namespace DeathShots;
 ///   dotnet run -c Release -- transition --verbose  the same, every shot (otherwise the summary rows only)
 /// "Default unchanged" is the hash: dotnet run -c Release -- hash --against &lt;list saved before the change&gt;.
 /// </summary>
-internal static class Transitions
+internal static partial class Transitions
 {
     private const float Deg = MathF.PI / 180f;
     private const float Aspect = 16f / 9f;
@@ -174,12 +174,13 @@ internal static class Transitions
     {
         failures = 0;
         Console.WriteLine("death transition — unit checks");
-        Check("saved numbers: Default 0, Follow 4; the dropdown is Default, Follow",
-            (int)DeathShotTransition.Default == 0 && (int)DeathShotTransition.Follow == 4 &&
-            DeathShotTransitions.Choices.SequenceEqual(new[] { DeathShotTransition.Default, DeathShotTransition.Follow }) &&
-            DeathShotTransitions.Labels.SequenceEqual(new[] { "Default", "Follow" }));
+        Check("saved numbers: Default 0, Follow 4, Zoom 5; the dropdown is Default, Follow, Zoom",
+            (int)DeathShotTransition.Default == 0 && (int)DeathShotTransition.Follow == 4 && (int)DeathShotTransition.Zoom == 5 &&
+            DeathShotTransitions.Choices.SequenceEqual(new[] { DeathShotTransition.Default, DeathShotTransition.Follow, DeathShotTransition.Zoom }) &&
+            DeathShotTransitions.Labels.SequenceEqual(new[] { "Default", "Follow", "Zoom" }) &&
+            DeathShotTransitions.Of(DeathShotTransition.Zoom) == DeathShotTransition.Zoom && DeathShotTransitions.Label(DeathShotTransition.Zoom) == "Zoom");
         Check("the removed transitions (saved 1 Focused, 2 Delayed, 3 Focused (self)) and anything unknown read as Default",
-            new[] { 1, 2, 3, 5, 7, -1 }.All(v => DeathShotTransitions.Of((DeathShotTransition)v) == DeathShotTransition.Default) &&
+            new[] { 1, 2, 3, 6, 7, -1 }.All(v => DeathShotTransitions.Of((DeathShotTransition)v) == DeathShotTransition.Default) &&
             DeathShotTransitions.Of(DeathShotTransition.Follow) == DeathShotTransition.Follow &&
             DeathShotTransitions.Label((DeathShotTransition)1) == "Default" && DeathShotTransitions.Label(DeathShotTransition.Follow) == "Follow");
 

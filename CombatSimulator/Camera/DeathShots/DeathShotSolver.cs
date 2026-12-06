@@ -106,6 +106,9 @@ public struct DeathShotOutput
     public float LookLag;
     /// <summary>How far the camera was carried with the body this frame (<see cref="DeathShotInput.Follow"/>; m).</summary>
     public float Carried;
+    /// <summary>The shot's own push-in at rest, as the part of the distance left (1 = none; 0.88 = all of it): for the
+    /// death transition Zoom (<see cref="DeathShotZoom"/>), which frames the body as if there were none.</summary>
+    public float PushIn;
 }
 
 /// <summary>
@@ -759,6 +762,7 @@ public sealed class DeathShotSolver
         output.Reason = reason;
         output.LookLag = Vector3.Distance(look, goal.LookAt);
         output.Carried = carriedLength;
+        output.PushIn = 1f - ShotRecipe.PushInAmount * motion;
         return output;
     }
 

@@ -13,6 +13,8 @@ internal struct Cam
     /// <summary>How far the damped look-at point is from the shot's goal (m), and how far Follow carried the camera
     /// with the body this frame (m).</summary>
     public float LookLag, Carried;
+    /// <summary>The shot's own push-in at rest (the part of the distance left; 1 = none).</summary>
+    public float PushIn;
     public PoseClass Pose;
     public DeathShotProfile Shot;
     public int ShotChanges, Pops;
@@ -94,7 +96,7 @@ internal static class Runners
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
                 Eye = o.Eye, LookAt = o.LookAt, Fov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
                 Holding = o.Holding, LookLag = o.LookLag, Carried = o.Carried, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
-                ShotChanges = o.ShotChanges, Pops = o.TerrainPops,
+                ShotChanges = o.ShotChanges, Pops = o.TerrainPops, PushIn = o.PushIn,
                 Event = o.ShotChanged ? $"{f.Time:F1}s {o.Reason} -> {o.Shot} [{o.Pose}]" : null,
             };
         }
