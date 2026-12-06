@@ -232,8 +232,9 @@ public sealed record ShotRecipe(
     /// <summary>
     /// A Focused transition's framing of a falling body for a shot (<see cref="ShotSubject.FallEnvelope"/>): the
     /// shot's elevation, fitted (as far as it takes to keep the envelope inside the framing's safe frame, from its
-    /// least distance to 9 m on the reference body), centred, the eye above the ground whatever "Allow below ground"
-    /// says; the lens the shot's, or — when the framing keeps the start lens — <paramref name="atLeastFov"/> where
+    /// least distance to 9 m on the reference body; from a camera at the death that is closer, only as much of the
+    /// way out as the fall has gone, <see cref="FallEnvelope.Progress"/>), centred, the eye above the ground whatever
+    /// "Allow below ground" says; the lens the shot's, or — when the framing keeps the start lens — <paramref name="atLeastFov"/> where
     /// that is wider (the camera's at the death, up to 1 rad). Taking up the shot itself once the body rests then
     /// changes the subject, the distance and the lens, not the angle.
     /// </summary>

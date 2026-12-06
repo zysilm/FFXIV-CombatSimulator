@@ -50,8 +50,8 @@ public struct DeathShotInput
     public DeathShotGrabbedFraming GrabbedFraming;
     /// <summary>The Focused transitions (<see cref="DeathShotTransition.Focused"/>, <see cref="DeathShotTransition.FocusedSelf"/>):
     /// from the shot's first frame until the body first comes to rest, frame the space the falling body takes up
-    /// (<see cref="FallEnvelope"/>, never shrinking) instead of the shot's subject, as this framing says; then ease to
-    /// the shot. Read on the first frame; a grab, or it going null, ends it too. Null: the shot as it has always been
+    /// (<see cref="FallEnvelope"/>, widening with the fall from the camera's distance at the death) instead of the
+    /// shot's subject, as this framing says; then ease to the shot. Read on the first frame; a grab, or it going null, ends it too. Null: the shot as it has always been
     /// (bit for bit).</summary>
     public FallFraming? FrameFall;
 }
@@ -107,6 +107,9 @@ public struct DeathShotOutput
     /// top and the bottom of the space the fall takes up (world heights; NaN when it does not).</summary>
     public bool Focusing;
     public float EnvelopeTop, EnvelopeBottom;
+    /// <summary>While <see cref="Focusing"/>: how far the fall has gone (0..1, <see cref="FallEnvelope.Progress"/>), and the
+    /// camera's distance at the death the framing widens from (NaN without one; NaN when not focusing).</summary>
+    public float FallProgress, FallFrom;
     /// <summary>While <see cref="Focusing"/>: how far the body's own points (all of them, the top of the head
     /// included) reach toward the edge of the picture this frame is rendered with (1 = the edge, more = outside).</summary>
     public float BodyReach;
@@ -242,6 +245,8 @@ public sealed class DeathShotSolver
     private bool focusing;
     private FallFraming? fallFraming;
     private float fallDistance;
+    // the camera's distance at the death (the framing widens from it with the fall); NaN without a camera to start from
+    private float fallFrom = float.NaN;
     private ShotRecipe? fallRecipe;
 
     // start camera
@@ -335,6 +340,7 @@ public sealed class DeathShotSolver
         focusing = false;
         fallFraming = null;
         fallDistance = 0f;
+        fallFrom = float.NaN;
         fallRecipe = null;
         envelope.Reset();
         motion = motionVelocity = 0f;
@@ -485,6 +491,7 @@ public sealed class DeathShotSolver
         {
             fallFraming = input.FrameFall;
             focusing = fallFraming != null;
+            fallFrom = focusing && hasStart ? Vector3.Distance(startEye, startLook) : float.NaN;
         }
         else if (focusing && (settled || grabbed || input.FrameFall == null)) focusing = false;
         if (focusing)
@@ -749,6 +756,8 @@ public sealed class DeathShotSolver
         output.Focusing = focusing;
         output.EnvelopeTop = focusing && envelope.Has ? envelope.Max.Y : float.NaN;
         output.EnvelopeBottom = focusing && envelope.Has ? envelope.Min.Y : float.NaN;
+        output.FallProgress = focusing && envelope.Has ? envelope.Progress : float.NaN;
+        output.FallFrom = focusing ? fallFrom : float.NaN;
         output.BodyReach = focusing ? BodyReachOf(eye, lookAt, fov, aspect, points, extraNow) : 0f;
         return output;
     }
@@ -989,6 +998,9 @@ public sealed class DeathShotSolver
         // unless the envelope itself forgets (Focused (self)): then the fit follows it in.
         var envelopeFit = r.Subject == ShotSubject.FallEnvelope && fallFraming is { Forgets: false };
         if (envelopeFit) least = MathF.Min(MathF.Max(least, fallDistance), r.MaxDistance * scale);
+        // ... and it widens with the fall: from the camera's distance at the death, as much of the way out to the fit
+        // as the fall has gone (a close camera is not first taken out to frame the whole standing body).
+        var widening = r.Subject == ShotSubject.FallEnvelope && float.IsFinite(fallFrom);
         var goal = new Goal { Centre = centre, Fov = fovNow };
 
         // Free orbit about the subject's centre. Where the ground stops the eye, the elevation gives way
@@ -1014,6 +1026,7 @@ public sealed class DeathShotSolver
                 d = MathF.Max(d, 0.3f - z);
             }
             fitted = d;
+            if (widening && d > fallFrom) d = fallFrom + (d - fallFrom) * envelope.Progress;
             d = MathF.Min(d * userSize, most);
             // The vertical placement: the eye and the aim move together along the frame's up, so the distance and
             // the direction are the subject's and only where the subject sits in the frame changes.

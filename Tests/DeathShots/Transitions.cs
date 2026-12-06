@@ -14,7 +14,7 @@ namespace DeathShots;
 ///   dotnet run -c Release -- transition --scan  the same, with the Focused (self) candidates its numbers were chosen from
 /// "Default unchanged" is the hash: dotnet run -c Release -- hash --against &lt;list saved before the change&gt;.
 /// </summary>
-internal static class Transitions
+internal static partial class Transitions
 {
     private const float Deg = MathF.PI / 180f;
     private const float Aspect = 16f / 9f;
@@ -82,18 +82,19 @@ internal static class Transitions
     };
 
     /// <summary>A duel-like camera at the death: 3.4 m from the body's 74% height, 10° above, FoV 0.72.</summary>
-    private static (Vector3 Eye, Vector3 Look) DuelStart(float azimuth)
+    private static (Vector3 Eye, Vector3 Look) DuelStart(float azimuth, float distance = 3.4f)
     {
         var look = new Vector3(0f, 0.74f * 1.65f, 0f);
-        return (look + DeathShotMath.OrbitDirection(azimuth, 10f * Deg) * 3.4f, look);
+        return (look + DeathShotMath.OrbitDirection(azimuth, 10f * Deg) * distance, look);
     }
 
     private sealed record SynthRun(float[] Reach, float[] Size, bool[] Focusing, bool[] Holding, Vector3[] Eye, Vector3[] Look, float[] Fov, float MaxViewRate, int Cuts);
 
-    private static SynthRun RunSynthetic(Func<float, Body> body, float azimuth, DeathShotProfile profile, FallFraming? focused, float seconds = 9f, bool ragdoll = false)
+    private static SynthRun RunSynthetic(Func<float, Body> body, float azimuth, DeathShotProfile profile, FallFraming? focused, float seconds = 9f, bool ragdoll = false,
+        float startDistance = 3.4f)
     {
         var solver = new DeathShotSolver(new Flat());
-        var (eye0, look0) = DuelStart(azimuth);
+        var (eye0, look0) = DuelStart(azimuth, startDistance);
         solver.Begin(eye0, look0, 0.72f);
         const float dt = 1f / 60f;
         var n = (int)(seconds / dt);
@@ -138,6 +139,7 @@ internal static class Transitions
         Console.WriteLine("death transition — unit checks");
         GateChecks();
         FocusedChecks();
+        CloseStartChecks();
         return failures;
     }
 
@@ -375,11 +377,11 @@ internal static class Transitions
         var variants = new List<(string Name, FallFraming? Framing)> { ("Default", null), ("Focused", FallFraming.Whole), ("FocusedSelf", FallFraming.Self) };
         if (Scan)
             foreach (var memory in new[] { float.PositiveInfinity, 1.5f, 1.0f, 0.8f, 0.5f })
-            foreach (var reach in new[] { 0.75f })
+            foreach (var reach in new[] { FallFraming.Self.FootprintReach })
             foreach (var safe in new[] { 0.85f, 0.92f, 0.95f })
             foreach (var keep in new[] { true, false })
             {
-                var c = new FallFraming(DeathShotTransition.FocusedSelf, reach, safe, 1.0f, keep, memory);
+                var c = FallFraming.Self with { FootprintReach = reach, SafeFrame = safe, MinDistance = 1.0f, KeepsStartLens = keep, Memory = memory };
                 if (c != FallFraming.Self && (float.IsFinite(memory) || safe == 0.85f && keep))
                     variants.Add(($"mem {(float.IsFinite(memory) ? $"{memory:0.0}" : "∞")} reach {reach:0.00} safe {safe:0.00} {(keep ? "start" : "shot")} lens", c));
             }
@@ -509,11 +511,14 @@ internal static class Transitions
             }
             var (dd, ff, ss) = (sums[0], sums[1], sums[2]);
             var label = DeathShotProfiles.Label(profiles[p]);
-            Check($"{label}: Focused keeps the whole body in the picture during the fall more than Default, on ≥ 95% of the frames", Pct(ff, ff.In) > Pct(dd, dd.In) && Pct(ff, ff.In) >= 95.0,
-                $"{Pct(ff, ff.In):0.0}% vs {Pct(dd, dd.In):0.0}%");
-            // (Low full body already frames the whole body in Default: there Focused (self) is to stay within a point of it.)
-            Check($"{label}: FocusedSelf keeps the whole body in the picture during the fall on ≥ 95% of the frames, not below Default's by more than a point",
-                Pct(ss, ss.In) >= 95.0 && Pct(ss, ss.In) >= Pct(dd, dd.In) - 1.0, $"{Pct(ss, ss.In):0.0}% vs Default {Pct(dd, dd.In):0.0}%, Focused {Pct(ff, ff.In):0.0}%");
+            // (Since 2026-12-06 both widen with the fall from the camera's distance at the death and leave a quarter of
+            // the height of ground, not three quarters laid down at once: the user took a body now and then at the
+            // edge for a camera that does not first pull back. Before: ≥ 95%, and Focused above Default.)
+            // (Low full body already frames the whole body in Default: there they are to stay within a point of it.)
+            Check($"{label}: Focused keeps the whole body in the picture during the fall on ≥ 94% of the frames, not below Default's by more than a point",
+                Pct(ff, ff.In) >= 94.0 && Pct(ff, ff.In) >= Pct(dd, dd.In) - 1.0, $"{Pct(ff, ff.In):0.0}% vs {Pct(dd, dd.In):0.0}%");
+            Check($"{label}: FocusedSelf keeps the whole body in the picture during the fall on ≥ 94% of the frames, not below Default's by more than a point",
+                Pct(ss, ss.In) >= 94.0 && Pct(ss, ss.In) >= Pct(dd, dd.In) - 1.0, $"{Pct(ss, ss.In):0.0}% vs Default {Pct(dd, dd.In):0.0}%, Focused {Pct(ff, ff.In):0.0}%");
             Check($"{label}: FocusedSelf frames the body at least 1.4 × as large as Focused, with the whole opponent in the picture less often",
                 ss.Size >= 1.4 * ff.Size && ss.Opponent < ff.Opponent,
                 $"size {ss.Size / ss.Frames:0.00} vs {ff.Size / ff.Frames:0.00} (after 3 s {ss.SizeBy[2] / Math.Max(1, ss.FramesBy[2]):0.00} vs {ff.SizeBy[2] / Math.Max(1, ff.FramesBy[2]):0.00}), " +

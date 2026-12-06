@@ -15,8 +15,8 @@ public enum DeathShotTransition
     /// <summary>The death shot takes over at the moment of death and eases in to its shot (as it always has).</summary>
     Default = 0,
     /// <summary>The death shot takes over at the moment of death, but until the body comes to rest it frames the
-    /// whole space the falling body takes up (<see cref="FallEnvelope"/>), so nothing of it leaves the picture while
-    /// it falls; then it eases to its shot.</summary>
+    /// space the falling body takes up (<see cref="FallEnvelope"/>), widening with the fall from the camera's distance
+    /// at the death, so little of it leaves the picture while it falls; then it eases to its shot.</summary>
     Focused = 1,
     /// <summary>The fight camera keeps the picture until the death pose holds (the death animation in its loop, or
     /// the ragdoll at rest: <see cref="DeathRestGate"/>); the death shot then takes over as it does at once otherwise.</summary>
