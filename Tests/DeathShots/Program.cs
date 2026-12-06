@@ -16,6 +16,7 @@ using DeathShots;
 //                                              --follow: the same with the death transition Follow;
 //                                              --zoom: with Zoom's lens (--follow --zoom: Zoom follow)
 //   dotnet run -c Release -- heights           Low / Low-mid / Mid side by side: eye height, elevation, distance, framing
+//   dotnet run -c Release -- compare           every dropdown shot under Default and Zoom follow: distance, eye, lens, head-to-knees / -feet fill, by orbit angle
 //   ... --traj <folder>                        trajectories from somewhere else (default %TEMP%\DeathShots\traj)
 // The trajectories come from the user's ragdoll recordings:
 //   Tests/RagdollReplay: dotnet run -c Release -- <ragdoll-rec folder> --export-trajectories
@@ -68,6 +69,8 @@ switch (command)
         Probe.Run(all, args.Length > 1 ? args[1] : "", args.Length > 2 ? args[2] : "LowClose", args.Length > 3 && int.TryParse(args[3], out var k) ? k : 0,
             args.Length > 4 && args[4].Equals("Follow", StringComparison.OrdinalIgnoreCase));
         return 0;
+    case "compare":
+        return Compare.Run(all);
     case "heights":
         failures += Heights.Run(all);
         return failures == 0 ? 0 : 1;

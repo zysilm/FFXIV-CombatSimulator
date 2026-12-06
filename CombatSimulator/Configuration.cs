@@ -740,9 +740,8 @@ public partial class Configuration : IPluginConfiguration
     // The automatic death shot moved to Duel mode and its settings were renamed (DeathShotProfile → DuelDeathShot,
     // DeathShotBelowGround → DuelDeathShotBelowGround). The dropdown is three shots now, told apart by subject,
     // distance and height (the horizontal direction is the player's): a saved Low three-quarter is Low close (the
-    // same number); a saved shot that no longer exists becomes the one with its subject (Hips up to the face → Low
-    // on the face; Low from the feet, Low from behind, Auto and the older ones → Low close:
-    // DeathShotProfiles.Migrate). Whatever is saved under the new name is checked the same way.
+    // same number); a saved shot that no longer exists becomes Low close (Low on the face, Hips up to the face, Low
+    // from the feet, Low from behind, Auto and the older ones: DeathShotProfiles.Migrate). Whatever is saved under the new name is checked the same way.
     private void MigrateDuelDeathShot()
     {
         if (PrivateConfigFields != null)

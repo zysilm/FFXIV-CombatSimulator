@@ -300,17 +300,7 @@ internal static class UnitChecks
             Check("settled body: push-in of 12 % over 8 s, then the camera is still", o.Holding && MathF.Abs(ratio - 0.88f) < 0.01f && moved < 1e-5f, $"ratio {ratio:F3}, movement after {moved * 1000f:F3} mm");
         }
 
-        // The other two shots: subject, height, distance.
-        var faceStanding = RunStatic(world, standing, DeathShotProfile.LowFace, 12f, 45f * Deg);
-        var fsAway = faceStanding.Out.BaseEye - HeadCentre(standing);
-        Check("Low on the face, standing: the head, from 15 deg below it, 1.0 m, on the camera's azimuth",
-            MathF.Abs(MathF.Asin(fsAway.Y / fsAway.Length()) / Deg + 15f) < 1.5f && MathF.Abs(fsAway.Length() - 1.0f) < 0.05f && Reach(faceStanding.Out, HeadCentre(standing)) <= 1f &&
-            RenderedOff(faceStanding.Out, 45f * Deg) < 0.05f,
-            $"{MathF.Asin(fsAway.Y / fsAway.Length()) / Deg:F1} deg, {fsAway.Length():F2} m");
-        var face = RunStatic(world, supine, DeathShotProfile.LowFace, 14f, 45f * Deg);
-        Check("Low on the face, lying: head in frame, close, at ground level (the eye cannot go below the head), eye >= 10 cm up",
-            Reach(face.Out, HeadCentre(supine)) <= 1f && Vector3.Distance(face.Out.BaseEye, HeadCentre(supine)) < 1.2f && face.Out.BaseEye.Y < 0.4f && face.MinClearance >= 0.0999f,
-            $"{Vector3.Distance(face.Out.BaseEye, HeadCentre(supine)):F2} m, eye height {face.Out.BaseEye.Y:F2}");
+        // The full body shot: subject, height, distance.
         bool fullIn = true, fullLow = true, fullKept = true;
         float fullNear = float.MaxValue, fullFar = 0f;
         for (var k = 0; k < 8; k++)
@@ -350,7 +340,6 @@ internal static class UnitChecks
                 var subject = ShotRecipe.Of(profile).Subject switch
                 {
                     ShotSubject.HipsToChest => new[] { pose.Body.Hips, pose.Body.Chest },
-                    ShotSubject.Head => new[] { HeadCentre(pose.Body) },
                     _ => extra,
                 };
                 if (Reach(o, subject) > 1f) lost += $" {profile}/{pose.Name}/{k * 45}";
@@ -448,7 +437,7 @@ internal static class UnitChecks
                 worstShot = MathF.Max(worstShot, MathF.Abs(DeathShotMath.AngleDelta(start + yaw, o.Azimuth)) / Deg);
                 if (t >= 3.5f) worstRendered = MathF.Max(worstRendered, RenderedOff(o, start + yaw));
                 if (t is > 4f and <= 5f) fastest = MathF.Max(fastest, MathF.Abs(DeathShotMath.AngleDelta(DeathShotMath.Azimuth(lastEye - o.LookAt), DeathShotMath.Azimuth(o.Eye - o.LookAt))) * 60f / Deg);
-                if (t >= 4f) worstReach = MathF.Max(worstReach, Reach(o, ShotRecipe.Of(profile).Subject == ShotSubject.WholeBody ? extra : ShotRecipe.Of(profile).Subject == ShotSubject.Head ? new[] { HeadCentre(body) } : new[] { body.Hips, body.Chest }));
+                if (t >= 4f) worstReach = MathF.Max(worstReach, Reach(o, ShotRecipe.Of(profile).Subject == ShotSubject.WholeBody ? extra : new[] { body.Hips, body.Chest }));
                 minClear = MathF.Min(minClear, o.Eye.Y);
                 lastEye = o.Eye;
             }
@@ -553,7 +542,7 @@ internal static class UnitChecks
 
         // The dropdown changed while dead, through the three shots and back.
         var lying = Lying(90f * Deg);
-        var order = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody, DeathShotProfile.LowClose };
+        var order = new[] { DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidFullBody, DeathShotProfile.LowClose };
         var tour = Follow(world, _ => lying, (t, input) => input with { Profile = order[Math.Min(order.Length - 1, (int)(t / 6f))] }, order.Length * 6f);
         Check("the dropdown changed while dead, through the three shots and back: every change eased (no cut frame), view <= 60 deg/s, eye <= 3 m/s, the azimuth untouched",
             tour.Events.Count == order.Length - 1 && tour.CutFrames == 0 && tour.MaxViewRate <= 60.5f && tour.MaxEyeSpeed <= 3.01f && tour.Last.Shot == order[^1] && tour.MaxAzimuthOff < 1e-4f && tour.MaxRenderedOff < 0.5f,
@@ -705,10 +694,15 @@ internal static class UnitChecks
     }
 
     /// <summary>
-    /// The Low-mid shots against Low and Mid on synthetic bodies (on the back, on a side, face down, kneeling,
-    /// standing; flat ground; 8 start azimuths; 8 s each, no input): eye height above the ground, elevation of the eye
-    /// about the look-at point, distance. Each Low-mid value must sit between Low's and Mid's, nearer Low (0.28 to
-    /// 9/20 of the way). <paramref name="print"/>: the table for docs/DEATH_SHOTS.md (the "heights" command).
+    /// The Low-mid shots against Low full body and Mid full body on synthetic bodies (on the back, on a side, face
+    /// down, kneeling, standing; flat ground; 8 start azimuths; 8 s each, no input): eye height above the ground,
+    /// elevation of the eye about the look-at point, distance. Both are whole-body shots at one height (2026-12-06:
+    /// Low-mid close is the recipe that was Low-mid full body; Low-mid full body is the same height farther, its zoom
+    /// fitted to the feet). Low-mid close's height and elevation sit between Low's and Mid's, nearer Low (0.28 to 9/20
+    /// of the way); Low-mid full body keeps its height on every lying pose, at least 1.3 times as far. Then the zoom of
+    /// both on a lying body, from four sides: Low-mid close fits the head top to the knees, Low-mid full body the head top
+    /// to the feet (both in the picture, within its safe frame). <paramref name="print"/>: the table for
+    /// docs/DEATH_SHOTS.md (the "heights" command).
     /// </summary>
     public static void LowMid(bool print)
     {
@@ -718,17 +712,19 @@ internal static class UnitChecks
             Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.MidClose) == Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.LowMidFullBody) + 1 &&
             DeathShotProfiles.Label(DeathShotProfile.LowMidClose) == "Low-mid close" && DeathShotProfiles.Label(DeathShotProfile.LowMidFullBody) == "Low-mid full body" &&
             DeathShotProfiles.Migrate(DeathShotProfile.LowMidClose) == DeathShotProfile.LowMidClose && DeathShotProfiles.Migrate(DeathShotProfile.LowMidFullBody) == DeathShotProfile.LowMidFullBody);
+        Check("Low-mid close is the former Low-mid full body number for number; Low-mid full body differs only in its safe frame and its zoom (to the feet)",
+            ShotRecipe.LowMidClose with { Profile = DeathShotProfile.LowMidFullBody } == new ShotRecipe(DeathShotProfile.LowMidFullBody, ShotSubject.WholeBody,
+                Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 2f * Deg, MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f) &&
+            ShotRecipe.LowMidFullBody == ShotRecipe.LowMidClose with { Profile = DeathShotProfile.LowMidFullBody, SafeFrame = ShotRecipe.LowMidFullBody.SafeFrame, ZoomSpan = ZoomSpan.HeadToFeet } &&
+            ShotRecipe.LowMidFullBody.SafeFrame < ShotRecipe.LowMidClose.SafeFrame &&
+            DeathShotProfiles.Choices.All(p => p == DeathShotProfile.LowMidFullBody || ShotRecipe.Of(p).ZoomSpan == ZoomSpan.HeadToKnees));
         var poses = new (string Name, BodyPoints Body)[] { ("on the back", Lying(0f)), ("on a side", Lying(90f * Deg)), ("face down", Lying(MathF.PI)), ("kneeling", Kneeling), ("standing", Standing) };
         (float Height, float Elevation, float Distance) At(BodyPoints body, DeathShotProfile profile, bool below)
         {
             float h = 0f, e = 0f, d = 0f;
             for (var k = 0; k < 8; k++)
             {
-                var solver = new DeathShotSolver(new SolidGroundWorld());
-                solver.Begin(body.Chest + DeathShotMath.OrbitDirection(k * 45f * Deg, 15f * Deg) * 5f, body.Chest, 0.78f);
-                DeathShotOutput o = default;
-                for (var i = 0; i < 60 * 8; i++)
-                    o = solver.Step(new DeathShotInput { Dt = 1f / 60f, Points = body, Extra = All(body), Profile = profile, Aspect = 16f / 9f, UserSize = 1f, AllowBelowGround = below });
+                var o = Settled(body, profile, k * 45f * Deg, below);
                 var away = o.BaseEye - o.BaseLookAt;
                 h += o.BaseEye.Y / 8f;
                 e += MathF.Asin(away.Y / away.Length()) / Deg / 8f;
@@ -738,38 +734,95 @@ internal static class UnitChecks
         }
         if (print)
         {
-            Console.WriteLine("Low / Low-mid / Mid on synthetic bodies (reference body, flat ground, mean of 8 start azimuths, at rest after 8 s);");
+            Console.WriteLine("Low / Low-mid / Mid full body on synthetic bodies (reference body, flat ground, mean of 8 start azimuths, at rest after 8 s);");
             Console.WriteLine("t = where Low-mid sits from Low (0) to Mid (1)");
         }
-        foreach (var (low, mid, lowMid) in new[]
-                 {
-                     (DeathShotProfile.LowClose, DeathShotProfile.MidClose, DeathShotProfile.LowMidClose),
-                     (DeathShotProfile.LowFullBody, DeathShotProfile.MidFullBody, DeathShotProfile.LowMidFullBody),
-                 })
+        var nearer = float.MaxValue;
+        var lowest = float.MaxValue;
+        foreach (var lowMid in new[] { DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody })
         {
             if (print) Console.WriteLine($"-- {DeathShotProfiles.Label(lowMid)}   {"eye height m: Low / Low-mid / Mid (t)",-44} {"elevation deg (t)",-30} distance m");
             var worst = (Min: 1f, Max: 0f);
             foreach (var (name, body) in poses)
             {
-                var a = At(body, low, false);
+                var a = At(body, DeathShotProfile.LowFullBody, false);
                 var b = At(body, lowMid, false);
-                var c = At(body, mid, false);
+                var c = At(body, DeathShotProfile.MidFullBody, false);
                 float T(float x, float y, float z) => MathF.Abs(z - x) < 1e-3f ? float.NaN : (y - x) / (z - x);
                 var th = T(a.Height, b.Height, c.Height);
                 var te = T(a.Elevation, b.Elevation, c.Elevation);
                 worst = (MathF.Min(worst.Min, MathF.Min(th, te)), MathF.Max(worst.Max, MathF.Max(th, te)));
+                if (lowMid == DeathShotProfile.LowMidFullBody && name is not ("kneeling" or "standing"))
+                {
+                    nearer = MathF.Min(nearer, b.Distance / At(body, DeathShotProfile.LowMidClose, false).Distance);
+                    lowest = MathF.Min(lowest, b.Height);
+                }
                 if (print)
                     Console.WriteLine($"   {name,-12} {a.Height,5:F2} / {b.Height,5:F2} / {c.Height,5:F2} ({th:F2}){"",17} {a.Elevation,5:F1} / {b.Elevation,5:F1} / {c.Elevation,5:F1} ({te:F2})   {a.Distance:F2} / {b.Distance:F2} / {c.Distance:F2}");
             }
-            Check($"{DeathShotProfiles.Label(lowMid)}: eye height and elevation between {DeathShotProfiles.Label(low)} and {DeathShotProfiles.Label(mid)}, nearer the low one (0.28..0.45 of the way), on every synthetic pose",
-                worst.Min >= 0.28f && worst.Max <= 0.45f, $"t {worst.Min:F2}..{worst.Max:F2}");
+            if (lowMid == DeathShotProfile.LowMidClose)
+                Check("Low-mid close: eye height and elevation between Low full body and Mid full body, nearer the low one (0.28..0.45 of the way), on every synthetic pose",
+                    worst.Min >= 0.28f && worst.Max <= 0.45f, $"t {worst.Min:F2}..{worst.Max:F2}");
         }
+        Check("Low-mid full body on a lying body: at least 1.3 times as far as Low-mid close, the eye still at least 0.38 m up (its eye floor)",
+            nearer >= 1.3f && lowest >= 0.38f - 1e-3f, $"distance x{nearer:F2} at the least, eye {lowest:F2} m at the lowest");
+
+        // The zoom (Zoom follow at rest) on a body on its back, from beyond the head, the side, the feet and between.
+        foreach (var lowMid in new[] { DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody })
+        {
+            var recipe = ShotRecipe.Of(lowMid);
+            var toFeet = recipe.ZoomSpan == ZoomSpan.HeadToFeet;
+            var body = Lying(0f);
+            // (The synthetic body has no knees: halfway down the legs.)
+            Vector3 kneeL = Vector3.Lerp(body.Hips, body.FootL, 0.5f), kneeR = Vector3.Lerp(body.Hips, body.FootR, 0.5f);
+            var (lensLeast, lensMost, reachMost) = (float.MaxValue, 0f, 0f);
+            var parts = new List<string>();
+            foreach (var azimuthDeg in new[] { 0f, 45f, 90f, 135f, 180f })
+            {
+                var solver = new DeathShotSolver(new SolidGroundWorld());
+                var zoom = new DeathShotZoom();
+                var start = (MathF.Atan2(body.Head.X - body.FeetMid.X, body.Head.Z - body.FeetMid.Z) / Deg + azimuthDeg) * Deg;
+                solver.Begin(body.Chest + DeathShotMath.OrbitDirection(start, 15f * Deg) * 5f, body.Chest, 0.78f);
+                DeathShotOutput o = default;
+                var lens = 0f;
+                for (var i = 0; i < 60 * 12; i++)
+                {
+                    o = solver.Step(new DeathShotInput { Dt = 1f / 60f, Points = body, Extra = All(body), Profile = lowMid, Aspect = 16f / 9f, UserSize = 1f, Follow = true });
+                    lens = zoom.Step(o, body, kneeL, kneeR, solver.BodyScale, 16f / 9f, 1f, 1f / 60f);
+                }
+                // (The zoom's own measure of what it fits: the head top and the knees, or the feet.)
+                var reach = zoom.Reach;
+                lensLeast = MathF.Min(lensLeast, lens);
+                lensMost = MathF.Max(lensMost, lens);
+                reachMost = MathF.Max(reachMost, reach);
+                parts.Add($"{azimuthDeg:0}° {lens / Deg:F1}° reach {reach:F2}");
+                if (toFeet != zoom.ToFeet) reachMost = float.NaN;
+            }
+            // (At rest the shot pushes in by PushInAmount on top of the zoom, up to PushInSafeFrame.)
+            var safe = MathF.Min((toFeet ? recipe.SafeFrame : DeathShotZoom.SafeFrame) / (1f - ShotRecipe.PushInAmount), DeathShotZoom.PushInSafeFrame);
+            Check($"{DeathShotProfiles.Label(lowMid)}, zoomed, on its back from beyond the head to beyond the feet, pushed in: the head top and the {(toFeet ? "feet" : "knees")} reach no further than {safe:F2} of the way to the edge",
+                reachMost <= safe + 0.005f, string.Join("; ", parts));
+        }
+
         // "Allow below ground" is for the low shots: Low-mid keeps the eye above the ground with it on.
         var lying = Lying(0f);
         Check("Allow below ground does not take a Low-mid eye under the ground (same shot either way)",
-            At(lying, DeathShotProfile.LowMidClose, true).Height >= 0.2f && At(lying, DeathShotProfile.LowMidFullBody, true).Height >= 0.4f &&
-            MathF.Abs(At(lying, DeathShotProfile.LowMidClose, true).Height - At(lying, DeathShotProfile.LowMidClose, false).Height) < 1e-5f);
+            At(lying, DeathShotProfile.LowMidClose, true).Height >= 0.37f && At(lying, DeathShotProfile.LowMidFullBody, true).Height >= 0.37f &&
+            MathF.Abs(At(lying, DeathShotProfile.LowMidClose, true).Height - At(lying, DeathShotProfile.LowMidClose, false).Height) < 1e-5f &&
+            MathF.Abs(At(lying, DeathShotProfile.LowMidFullBody, true).Height - At(lying, DeathShotProfile.LowMidFullBody, false).Height) < 1e-5f);
     }
+
+    /// <summary>A synthetic body on flat ground after 8 s of one shot, the camera starting 5 m out at an azimuth.</summary>
+    private static DeathShotOutput Settled(BodyPoints body, DeathShotProfile profile, float azimuth, bool below)
+    {
+        var solver = new DeathShotSolver(new SolidGroundWorld());
+        solver.Begin(body.Chest + DeathShotMath.OrbitDirection(azimuth, 15f * Deg) * 5f, body.Chest, 0.78f);
+        DeathShotOutput o = default;
+        for (var i = 0; i < 60 * 8; i++)
+            o = solver.Step(new DeathShotInput { Dt = 1f / 60f, Points = body, Extra = All(body), Profile = profile, Aspect = 16f / 9f, UserSize = 1f, AllowBelowGround = below });
+        return o;
+    }
+
 
     /// <summary>The remembered direction: a shot given one turns to it from the camera's own azimuth
     /// (DeathShotSolver.Begin; the plugin gives the body's facing at death + the angle the player left the last

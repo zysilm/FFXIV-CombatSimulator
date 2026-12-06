@@ -9,6 +9,8 @@ internal struct Cam
 {
     public Vector3 Eye, LookAt, BaseEye, GoalEye, GoalLookAt;
     public float Fov;
+    /// <summary>The shot's own lens (the solver's; <see cref="Fov"/> is the zoom's when the run has one).</summary>
+    public float OwnFov;
     public bool Cut, Holding, PulledIn, HasDiagnostics;
     /// <summary>How far the damped look-at point is from the shot's goal (m), and how far Follow carried the camera
     /// with the body this frame (m).</summary>
@@ -100,7 +102,7 @@ internal static class Runners
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
                 Eye = o.Eye, LookAt = o.LookAt,
                 Fov = lens?.Step(o, points, kneeL >= 0 ? f.Runtime[kneeL] : null, kneeR >= 0 ? f.Runtime[kneeR] : null, solver.BodyScale, Aspect, 1f, f.Dt) ?? o.Fov,
-                Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
+                OwnFov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
                 Holding = o.Holding, LookLag = o.LookLag, Carried = o.Carried, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
                 ShotChanges = o.ShotChanges, Pops = o.TerrainPops, PushIn = o.PushIn,
                 Event = o.ShotChanged ? $"{f.Time:F1}s {o.Reason} -> {o.Shot} [{o.Pose}]" : null,

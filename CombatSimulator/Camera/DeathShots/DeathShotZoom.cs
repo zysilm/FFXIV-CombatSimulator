@@ -11,7 +11,8 @@ namespace CombatSimulator.Camera.DeathShots;
 /// <summary>
 /// The death transition <see cref="DeathShotTransition.Zoom"/> (docs/DEATH_SHOTS.md §5.3): Default's camera, eye and
 /// look-at point untouched, with only the lens changed so the body from the top of the head to the knees fills the
-/// picture's safe frame. A body that is far or small is zoomed in on (a narrower lens); one that overfills the
+/// picture's safe frame (a shot whose recipe asks for <see cref="ZoomSpan.HeadToFeet"/>: the head top to the feet
+/// into the shot's own safe frame; "the knees" below then reads as the feet). A body that is far or small is zoomed in on (a narrower lens); one that overfills the
 /// picture gets a wider lens, but never much wider than Default's own. Game-free: it reads the solver's output and
 /// the bones, and hands back a vertical FoV. <see cref="DeathShotTransition.ZoomFollow"/> (§5.4) is this same lens fed
 /// Follow's output instead of Default's: below, "Default" reads as whichever camera it is fed.
@@ -61,7 +62,10 @@ public sealed class DeathShotZoom
     /// <summary>Whether this frame's goal came from the body (false: the head top or a knee could not be read or
     /// stood behind the eye, and the goal is Default's lens).</summary>
     public bool Fitted { get; private set; }
-    /// <summary>The head top to the knees in the picture handed out: their vertical spread as a part of the frame's
+    /// <summary>Whether this frame's shot fits the head top to the feet (<see cref="ZoomSpan.HeadToFeet"/>): then
+    /// <see cref="Span"/> and <see cref="Reach"/> are of the head top and the feet.</summary>
+    public bool ToFeet { get; private set; }
+    /// <summary>The head top to the knees (or the feet, <see cref="ToFeet"/>) in the picture handed out: their vertical spread as a part of the frame's
     /// height, and how far the furthest of them reaches toward the frame edge (1 = the edge). NaN when not fitted.</summary>
     public float Span { get; private set; } = float.NaN;
     public float Reach { get; private set; } = float.NaN;
@@ -71,7 +75,7 @@ public sealed class DeathShotZoom
         has = false;
         offset = velocity = held = age = 0f;
         Fov = TargetFov = 0f;
-        Fitted = false;
+        Fitted = ToFeet = false;
         Span = Reach = float.NaN;
     }
 
@@ -95,7 +99,17 @@ public sealed class DeathShotZoom
         var least = MathF.Min(ZoomOf(MinFov), baseZoom);
         var widest = MathF.Log(WidenLimit);
 
-        // The goal: the lens that puts the head top and the knees just inside the safe frame, seen from Default's pose.
+        // The shot's span: the head top to the knees (into SafeFrame), or to the feet (into the shot's own safe frame).
+        var recipe = ShotRecipe.Of(o.Shot);
+        ToFeet = recipe.ZoomSpan == ZoomSpan.HeadToFeet;
+        var safe = ToFeet ? recipe.SafeFrame : SafeFrame;
+        if (ToFeet)
+        {
+            kneeL = p.FootL;
+            kneeR = p.FootR;
+        }
+
+        // The goal: the lens that puts the head top and the lower pair just inside the safe frame, seen from Default's pose.
         var goal = 0f;
         var raw = Raw(o.Eye, o.LookAt, p, kneeL, kneeR, scale, aspect);
         Fitted = float.IsFinite(raw) && raw > 1e-4f;
@@ -103,7 +117,7 @@ public sealed class DeathShotZoom
         {
             // (At rest, with the push-in under way: framed as without it, so it still pushes in, but not past PushInSafeFrame.)
             var pushIn = o.PushIn is > 0.5f and <= 1f ? o.PushIn : 1f;
-            var tan = raw * MathF.Max(pushIn / SafeFrame, 1f / PushInSafeFrame) * size;
+            var tan = raw * MathF.Max(pushIn / safe, 1f / PushInSafeFrame) * size;
             goal = MathF.Max(MathF.Min(MathF.Log(tan), baseZoom + widest), least) - baseZoom;
         }
 

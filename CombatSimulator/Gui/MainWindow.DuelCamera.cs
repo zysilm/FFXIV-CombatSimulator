@@ -80,10 +80,9 @@ public partial class MainWindow
         HelpMarker("Which way the camera looks from is yours: drag left or right to go round the body, as with the game's camera. " +
                    "It stays where you leave it, and the next death shot turns to the same side by itself. The shot sets what is framed, how close and how low; the wheel changes the size.\n" +
                    "Low close: hips to chest, close, from below.\n" +
-                   "Low on the face: the head, close, low.\n" +
                    "Low full body: the whole body, from further back, low.\n" +
-                   "Low-mid close: hips to chest, close, a little higher than Low close; on a body lying on the ground the camera stays off the ground.\n" +
-                   "Low-mid full body: the whole body, a little higher than Low full body.\n" +
+                   "Low-mid close: the whole body fitted close, a little higher than Low full body; on a body lying on the ground the camera stays off the ground. With Zoom transitions, a close telephoto picture of the head to the knees.\n" +
+                   "Low-mid full body: the same height, further back, with room around the body; with Zoom transitions it keeps the head to the feet.\n" +
                    "Mid close: hips to chest, close, from a little above.\n" +
                    "Mid full body: the whole body from a little above.\n" +
                    "High close: hips to chest, close, from above.\n" +

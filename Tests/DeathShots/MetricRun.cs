@@ -86,7 +86,7 @@ internal static class MetricRun
 
     private static string Short(DeathShotProfile p) => p switch
     {
-        DeathShotProfile.LowClose => "Close", DeathShotProfile.LowFace => "Face", DeathShotProfile.LowFullBody => "Full",
+        DeathShotProfile.LowClose => "Close", DeathShotProfile.LowFullBody => "Full",
         DeathShotProfile.LowMidClose => "LowMid", DeathShotProfile.LowMidFullBody => "LowMid full",
         DeathShotProfile.MidClose => "Mid",DeathShotProfile.MidFullBody => "Mid full", DeathShotProfile.HighClose => "High", DeathShotProfile.HighFullBody => "High full",
         DeathShotProfile.GroundLineClose => "GL close", DeathShotProfile.GroundLineFullBody => "GL full", _ => p.ToString(),
@@ -314,7 +314,7 @@ internal static class MetricRun
             }, cam.Eye, dir, right, up, lens);
             if (chain.Reach <= 1f) a.ChainIn++;
             var subject = column.Subject;
-            var own = column.OwnIsChain ? chain : subject switch { ShotSubject.HipsToChest => hipsChest, ShotSubject.Head => head, ShotSubject.HeldBody => held, _ => body };
+            var own = column.OwnIsChain ? chain : subject switch { ShotSubject.HipsToChest => hipsChest, ShotSubject.HeldBody => held, _ => body };
             if (own.Reach <= 1f) a.OwnIn++;
             if (bodySettled) { a.RestFrames++; if (own.Reach <= 1f) a.OwnInRest++; else lostAtRest++; }
             if (column.GroundLine is { } line)
@@ -341,8 +341,8 @@ internal static class MetricRun
             }
             if (own.Reach <= 0.92f) a.OwnSafe++;
             // Subject size: how much of the frame its extent takes, the larger of the two axes; a single point
-            // (the head) by the head's size at its depth.
-            a.Size.Add(subject == ShotSubject.Head ? 0.24f * scale / (2f * MathF.Max(0.05f, head.Depth) * tanV) : MathF.Max(own.SpanX, own.SpanY) * 0.5f);
+            
+            a.Size.Add(MathF.Max(own.SpanX, own.SpanY) * 0.5f);
 
             // the azimuth: the shot's against the start camera's plus the hand's; the rendered eye's against the shot's
             if (cam.HasDiagnostics)
@@ -391,7 +391,7 @@ internal static class MetricRun
             if (world.HasTriangles)
             {
                 a.TriFrames++;
-                var centre = subject switch { ShotSubject.HipsToChest => (p.Hips + p.Chest) * 0.5f, ShotSubject.Head => headCentre, ShotSubject.HeldBody => p.Chest, _ => p.Hips };
+                var centre = subject switch { ShotSubject.HipsToChest => (p.Hips + p.Chest) * 0.5f, ShotSubject.HeldBody => p.Chest, _ => p.Hips };
                 if (world.BlockedByTriangles(cam.Eye, centre)) a.TriBlocked++;
             }
             if (cam.PulledIn) a.PulledIn++;
@@ -607,7 +607,7 @@ internal static class MetricRun
         var directed = columns.First(c => c.Name == "Directed").A;
         var old = new Acc();
         foreach (var c in columns.Where(c => c.Name.StartsWith("DC-", StringComparison.Ordinal))) old.Merge(c.A);
-        double In(Acc a, ShotSubject s) => 100.0 * (s switch { ShotSubject.HipsToChest => a.HipsChestIn, ShotSubject.Head => a.HeadIn, ShotSubject.HeldBody => a.HeldIn, _ => a.WholeIn }) / a.Frames;
+        double In(Acc a, ShotSubject s) => 100.0 * (s switch { ShotSubject.HipsToChest => a.HipsChestIn, ShotSubject.HeldBody => a.HeldIn, _ => a.WholeIn }) / a.Frames;
         Console.WriteLine("gates (baselines: Directed = the Directed camera's death framing; Old = the three old Death Cam shots pooled):");
         foreach (var c in columns.Where(c => c.IsNew))
         {

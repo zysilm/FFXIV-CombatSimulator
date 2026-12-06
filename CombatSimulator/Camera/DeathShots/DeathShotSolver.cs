@@ -954,11 +954,6 @@ public sealed class DeathShotSolver
                 fit.Add((p.Hips, 0.16f * scale));
                 fit.Add((p.Chest, 0.16f * scale));
                 break;
-            case ShotSubject.Head:
-                // j_kao sits at the base of the skull: the head's middle is a little further along the neck.
-                centre = p.Head + headAxis * (0.09f * scale);
-                fit.Add((centre, 0.14f * scale));
-                break;
             case ShotSubject.HeldBody:
             {
                 // A held body: the distance is that of the upper body (chest and head, the orbit about a point nearer

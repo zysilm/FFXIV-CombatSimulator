@@ -13,11 +13,11 @@
 - `CombatSimulator/Camera/DeathShots/`：**这个目录里的文件一律不碰游戏**（只吃骨骼位置和一个小接口），`Tests/DeathShots` 直接链接编译它们——求解器只有一份。
   - `BodyFrame.cs`：`BodyPoints`（7 个点）、`BodyFrame`（身体坐标系）。
   - `PoseClass.cs`：`PoseClass`、`PoseClassifier`（带回差和最短停留；现在只用于日志和状态行，不参与决定）。
-  - `ShotRecipe.cs`：`DeathShotProfile`（下拉里的档案 + 被抓的两个机位）、`ShotRecipe`（数值；`EyeFloor` 是档案自己的眼位下限，§4 Low-mid）、`DeathShotProfiles.Migrate`（旧值 → 现有档案）。
+  - `ShotRecipe.cs`：`DeathShotProfile`（下拉里的档案 + 被抓的两个机位）、`ShotRecipe`（数值；`EyeFloor` 是档案自己的眼位下限，§4 Low-mid；`ZoomSpan` 是 Zoom / Zoom follow 框到膝盖还是脚，§4、§5.3）、`DeathShotProfiles.Migrate`（旧值 → 现有档案）。
   - `DeathShotDamping.cs`：`IDeathShotWorld`（地面 / 水面 / 遮挡三个查询）、`DeathShotMath`（角度、临界阻尼弹簧）、`SettleDetector`。
   - `DeathShotSolver.cs`：`DeathShotInput` / `DeathShotOutput` / `DeathShotSolver`（`DeathShotInput.Follow`：§5.2）。
   - `DeathShotTransition.cs`：`DeathShotTransition`（Default / Follow / Zoom / Zoom follow）、`DeathShotTransitions`（下拉、`Of`：已删除的旧值读成 Default；`Follows` / `Zooms`：哪些带着身体走、哪些变焦）。
-  - `DeathShotZoom.cs`：死亡过渡 Zoom / Zoom follow 的变焦（§5.3、§5.4）：Default / Follow 的位姿不动，只按头顶到膝盖算镜头焦距。
+  - `DeathShotZoom.cs`：死亡过渡 Zoom / Zoom follow 的变焦（§5.3、§5.4）：Default / Follow 的位姿不动，只按头顶到膝盖（档案要求时到脚，`ZoomSpan.HeadToFeet`）算镜头焦距。
 - `Tests/RagdollReplay/TrajectoryExport.cs`：只读的轨迹导出。
 - `CombatSimulator/Camera/DeathShotDirector.cs`：运行时（§9）——读骨骼 / 布娃娃刚体、用游戏的射线回答 `IDeathShotWorld`、把位姿和 FoV 交给游戏、玩家的环绕和滚轮、日志。自己判断什么时候跑（只在 Duel 模式，§9.1）。
 - `Tests/DeathShots/`：单元检查、指标对照、接触表、单次探查。
@@ -47,17 +47,17 @@
 | 档案（界面名） | 主体 | 镜头 | 仰角 | 存的数字 |
 |---|---|---|---|---:|
 | **Low close**（原 Low three-quarter，数值没变） | 髋到胸 | 画面高 0.80 m，FoV 0.62 → 1.25 m | −22° | 1 |
-| **Low on the face** | 头（`j_kao` 沿颈向外 9 cm） | 画面高 0.62 m，FoV 0.60 → 1.0 m | −15° | 10 |
+| ~~Low on the face~~（2026-12-06 删除） | 头（`j_kao` 沿颈向外 9 cm） | 画面高 0.62 m，FoV 0.60 → 1.0 m | −15° | 10（保留不用） |
 | **Low full body** | 全身（头顶到脚，22 个点） | 贴合（安全框 0.85），FoV 0.62，1.2–9 m | −12° | 14 |
 
 - 改名：Low three-quarter 的“三分之二侧”是方向，方向现在归玩家，所以叫 **Low close**。
 - **Auto 删除**：它原来做的事是“按姿态在几个方向不同的档案里挑离相机最近的一侧”。方向归玩家之后它没有东西可挑；让它在主体 / 距离上自己换档，就又是“先摆好、再纠正”。默认档案改为 Low close（用户唯一认可的那个）。
 - 删除的档案（只在方向上不同）：Hips up to the face（11）、Low from the feet（12）、Low from behind（13）。
-- 迁移（`DeathShotProfiles.Migrate`，在 `Configuration.MigrateDuelDeathShot` 里调用）：保存的值不在下拉里时，按主体归到现有档案——Hips up to the face（胸到头）→ Low on the face；Low from the feet、Low from behind（髋到胸）→ Low close；Auto（0）和更早删除的 2–5 → Low close。数字不重用。`DuelDeathShotSide` 退役。
+- 迁移（`DeathShotProfiles.Migrate`，在 `Configuration.MigrateDuelDeathShot` 里调用）：保存的值不在下拉里时归到现有档案。原来按主体归：Hips up to the face（胸到头）→ Low on the face；Low from the feet、Low from behind（髋到胸）→ Low close；Auto（0）和更早删除的 2–5 → Low close。2026-12-06 Low on the face 删除后**一律 → Low close**（10 和 11 都是）。数字不重用。`DuelDeathShotSide` 退役。
 - 被抓起时的两个机位不在下拉里，见 §6.1。
 - **新增五个档案（2026-11-22 夜，用户要求“角度变化、尸体下沿贴画面下沿”）**，存的数字 15–19（追加，不重排）：**Level close**（髋到胸，1.25 m，平视 0°）、**High close**（髋到胸，1.25 m，俯 35°）、**High full body**（全身贴合，俯 50°，不正俯，画面上方向保持世界竖直）、**Ground line close**（髋到胸的距离，仰 8°，画面上移到主体最低点落在画面底边上方 4%，其余是周围环境）、**Ground line full body**（全身，仰 6°，最低点在底边上方 4%，身体占画面下部 60%）。“贴底边”= 每帧按主体最低的投影点（各贴合点减半径，沉进地面的不算）求出眼位和注视点沿画面上方向的平移（`ShotAnchor.Lowest`，距离和方向不变），由注视点的弹簧缓动；贴底边的两个不推近。五个都不是低机位：**Allow below ground 对它们无效**（地下看时“底边”是地面的背面）。离线：主体在画面内（全程 / 静止）Level 99.9/100、High 99.6/100、High full 98.0/98.7、Ground line close 98.5/99.1、Ground line full 96.0/96.8；离地 < 5 cm 0 帧、硬切 0；最低点离底边（画面高的比例）静止中位 0.039 / 0.036，p95 偏差 0.021 / 0.059；下落中中位 0.047 / 0.053，p95 偏差 0.37 / 0.16。原三个档案与 `cb1b0e6` 逐位相同（`hash --against`，2280 次）。
 - 2026-11-22 夜（游戏内反馈）：**Level close 删除**（与其他档案看不出区别；数字 15 保留不用，存的 15 迁移到 Low close）；新增中间一档 **Mid close**（髋到胸，1.25 m，俯 16°，数字 22）和 **Mid full body**（全身贴合，俯 25°，数字 23）；Ground line 两个眼位放低：close 仰 8° → 14°、full body 仰 6° → 12°（贴底边构图和离地净空不变）。
-- 2026-12-06（用户反馈：Low 有时太低，Mid 偏高、尤其 Mid full body）：新增 **Low-mid close**（存的数字 24）和 **Low-mid full body**（25），下拉里在 Low full body 和 Mid close 之间。高度在 Low 和 Mid 之间、偏 Low，插值系数约 0.37（3/8）：
+- （下面这一条的两个配方已被下一条“2026-12-06 晚”取代：现在的 Low-mid close 是这里的 Low-mid full body，这里的 Low-mid close 已删除。）2026-12-06（用户反馈：Low 有时太低，Mid 偏高、尤其 Mid full body）：新增 **Low-mid close**（存的数字 24）和 **Low-mid full body**（25），下拉里在 Low full body 和 Mid close 之间。高度在 Low 和 Mid 之间、偏 Low，插值系数约 0.37（3/8）：
   - **Low-mid close**：髋到胸，画面高 0.80 m、FoV 0.62 → 1.25 m（与 Low / Mid close 相同），仰 8°（−22° + 0.37 × 38°），**眼位下限 0.25 m × 体型**。
   - **Low-mid full body**：全身贴合（安全框 0.85、FoV 0.62、1.2–9 m），俯 2°（−12° + 0.38 × 37°），**眼位下限 0.38 m × 体型**。
   - 为什么要眼位下限（`ShotRecipe.EyeFloor`，新字段，默认 0 = 原来的 10 cm 净空）：只插值仰角不够。尸体躺在地上时，任何仰拍都被地面压成贴地平拍——Low close 躺地是 +2°、眼位 0.16 m，仰 8° 的 Low-mid 也会落到同一处（“Low 太低”的正是这个）。下限让求解器在眼位低于“地面 + 下限”时就让仰角（与原来让给 10 cm 净空的是同一个循环，`Solve` 里），所以躺地时眼位停在 Low 和 Mid 之间，站着 / 跪着时仍按插值的仰角拍。只作用于目标位姿；阻尼、软着陆、贴地上限都不变。别的档案下限为 0，输出逐位不变。
@@ -84,6 +84,50 @@
 
     按均值算 t：close 眼位 0.36（静止 0.40）、仰角 0.38（静止 0.39）；full body 眼位 0.47（静止 0.40）、仰角 0.49（静止 0.42）。full body 全程的 t 偏高是倒下过程中 Low full body 本身也被地面托着（Low 在倒下时也贴地），静止时（看得最久的画面）0.40–0.42。录像里的 t 比合成身体高一点：录像的体型多在 1 以上（下限按体型放大）、地面有坡。Low-mid 的“让路”比例高是设计如此（躺地时眼位停在下限上）；贴地帧 Low 69.7% → Low-mid 1.6% / 0.2%。Follow：数字几乎相同（Low-mid close 贴地 4.8%（静止 1.3%），倒下时眼位被带着走、目标的下限管不到；硬切 0，远机位各 1 次眼位在地形内，与其他档案的 Follow 相同，§5.2）。
   - 门槛：两个新档案过 §8.3 的全部门槛（离地 < 5 cm 0 帧、硬切 0、方位不变、静止后不漂、视线 ≤ 60°/s、构图 / 净空 / 平滑不差于基线），过 §5.2 的 Follow 门槛（近 / 远各一行）；单元检查 3 项（存的数字和下拉位置；合成身体上 t 在 0.28–0.45；开 Allow below ground 不进地下）。原有档案与改动前逐位相同：`hash --against`（Default）13968 / 13968，`hash --against --follow`（Follow）13968 / 13968。
+- **2026-12-06 晚（用户在游戏里用 Zoom follow 试了 Low-mid full body：很喜欢这个画面，但它其实不是全身镜头；另要求删除 Low on the face）**：
+  - **对调**：**Low-mid close（24）= 原 Low-mid full body 的配方，逐个数字相同**（全身贴合，安全框 0.85、FoV 0.62、1.2–9 m、俯 2°、眼位下限 0.38 m × 体型，不是低机位）。原 Low-mid close（髋到胸、仰 8°、下限 0.25 m）删除。离线：新 24 与旧 25 的 `hash` 在 Default / Follow / Zoom / Zoom follow 下各 1552 / 1552 逐位相同。存的数字不变：存了 24 的人得到这个镜头，存了 25 的人得到下面新的全身镜头。
+  - **它为什么在游戏里是“近景”**：躺地的身体按画面宽度贴合，全身档案停在约 1.9 m；Zoom / Zoom follow 只框头顶到膝盖（§5.3）。相机转向脚那一侧时，头顶和膝盖沿视线排成一列，投影的跨度变小，镜头一路收窄到下限 15°——1.9 m 外的长焦，读起来是近景。游戏日志（相机在身体正面 +135° → 15.1°、+78° → 19.7°、−17° → 35.9°）就是这个。
+  - **新 Low-mid full body（25）**：同一高度（俯 2°、眼位下限 0.38 m × 体型、不是低机位），**安全框 0.85 → 0.55**：躺地静止 1.92 → 2.68 m（×1.40），横着看身体占画面宽约 55%、两边各留约 22%。Zoom / Zoom follow 时它框**头顶到两脚**（`j_asi_d_l / r`），而且框进档案自己的安全框 0.55 而不是 0.85，所以变焦不会把留出的空间吃掉。新字段 `ShotRecipe.ZoomSpan`（`HeadToKnees` 默认 / `HeadToFeet`），只有 25 是 `HeadToFeet`；脚总能读到，所以 25 在膝盖读不到时照样变焦。静止后的慢推近照常（推近后头顶 / 脚到边缘 0.63）。日志里 Zoom 的 `head top to knees` 在 25 上写成 `head top to feet`。
+  - 安全框为什么取 0.55（录像、躺地静止的平均距离）：0.62 → 2.44 m（×1.27），0.55 → 2.68 m（×1.40），0.50 → 2.88 m（×1.50）。0.55 已明显远一档；再小站着时全身要退到 5 m 以上（0.55 站着 5.1 m）。
+  - **Low on the face（10）删除**（用户要求）：10 保留不用，存的 10 和 11（Hips up to the face，原来迁到 Low on the face）都 → Low close；`ShotSubject.Head` 只有它用，同批删除。
+  - 原有八个档案逐位不变：`hash --against`（Default / Follow / Zoom / Zoom follow）各 12416 / 12416。
+  - 对照（`Tests/DeathShots -- compare`；97 条录像 × 16 个起始相机，无输入）。躺地、静止时（看得最久的画面）：距离、眼位离地、仰角（眼位相对注视点）两种过渡下相同；镜头 = Default 的（档案自己的）/ Zoom follow 交出的（平均，p10–p90）；“头→膝 / 头→脚” = Zoom follow 时头顶到膝盖 / 到脚的竖直跨度占画面高；“在画面里” = Zoom follow 时头顶 / 两膝 / 两脚在画面里的帧 %：
+
+    | 档案 | 距离 m | 眼位离地 m | 仰角 ° | 镜头 Default → Zoom follow ° | 头→膝 / 头→脚 | 在画面里 % 头 / 膝 / 脚 |
+    |---|---|---|---|---|---|---|
+    | Low close | 1.41 | 0.19 | 2.9 | 35.6 → 32.7（22.2–42.8） | 0.28 / 0.44 | 98.2 / 99.7 / 30.2 |
+    | Low full body | 1.81 | 0.23 | 4.0 | 35.6 → 26.7（15.0–36.3） | 0.28 / 0.31 | 97.1 / 100 / 55.3 |
+    | 旧 Low-mid close（已删） | 1.42 | 0.33 | 8.5 | 35.5 → 33.8（25.7–42.7） | 0.32 / 0.60 | 98.1 / 99.6 / 31.3 |
+    | **Low-mid close**（= 旧 Low-mid full body） | 1.92 | 0.54 | 13.3 | 35.5 → **26.7（15.0–36.1）** | 0.34 / 0.46 | 97.2 / 100 / 56.0 |
+    | **Low-mid full body**（新） | **2.68** | 0.57 | 11.0 | 35.5 → 31.3（25.1–36.4） | 0.19 / 0.21 | 98.5 / 100 / **100** |
+    | Mid close | 1.42 | 0.54 | 17.4 | 35.5 → 36.6（27.5–46.5） | 0.40 / 0.71 | 98.6 / 97.1 / 33.2 |
+    | Mid full body | 2.13 | 1.01 | 25.9 | 35.6 → 26.5（15.0–35.9） | 0.45 / 0.63 | 99.1 / 100 / 56.0 |
+    | High close | 1.42 | 0.95 | 35.6 | 35.5 → 39.2（29.3–46.8） | 0.53 / 0.85 | 93.3 / 84.0 / 33.0 |
+    | High full body | 2.49 | 2.01 | 50.2 | 35.5 → 26.5（16.6–34.9） | 0.54 / 0.77 | 99.7 / 100 / 56.7 |
+    | Ground line close | 1.53 | 0.20 | −7.4 | 35.5 → 40.2（33.1–46.8） | 0.20 / 0.26 | 91.7 / 98.6 / 41.1 |
+    | Ground line full body | 2.08 | 0.26 | −6.4 | 35.6 → 36.1（28.9–45.3） | 0.17 / 0.18 | 94.0 / 99.9 / 67.6 |
+
+    在动（倒下、布娃娃）时，Zoom follow：Low-mid close 距离 2.61 m、眼位 0.83 m、镜头 27.0°（15.7–39.8），头 / 膝 / 脚在画面里 92.8 / 99.0 / 67.7%；新 Low-mid full body 3.45 m、0.87 m、31.6°（22.6–43.1），99.2 / 99.6 / 96.3%（旧 Low-mid close 1.91 m、0.65 m、34.7°，98.0 / 85.7 / 40.5%）。
+
+    Zoom follow、躺地静止，按相机相对身体长轴的方位（0° = 头那一端外，90° = 横着，180° = 脚那一端外，±22.5°）：镜头 ° / 头→膝 / 头→脚 / 距离 m / 眼位 m：
+
+    | 档案 | 0° | 45° | 90° | 135° | 180° |
+    |---|---|---|---|---|---|
+    | Low close | 26.6 / .36 / .29 / 1.42 / .22 | 31.9 / .28 / .23 / 1.41 / .18 | 36.7 / .22 / .20 / 1.41 / .18 | 34.4 / .27 / .65 / 1.42 / .19 | 30.2 / .31 / 1.24 / 1.42 / .18 |
+    | Low full body | 30.2 / .41 / .33 / 1.54 / .20 | 33.1 / .27 / .22 / 1.81 / .19 | 31.2 / .21 / .18 / 1.91 / .22 | 20.2 / .27 / .34 / 1.91 / .21 | 17.2 / .34 / .61 / 1.66 / .36 |
+    | **Low-mid close** | 31.3 / .52 / .48 / 1.85 / .53 | 33.7 / .37 / .33 / 1.87 / .49 | 31.0 / .23 / .22 / 1.92 / .54 | **19.7** / .31 / .57 / 1.96 / .53 | **16.8** / .41 / .87 / 2.00 / .67 |
+    | **Low-mid full body** | 29.6 / .33 / .30 / 2.38 / .54 | 33.1 / .24 / .21 / 2.59 / .52 | 32.5 / .14 / .13 / 2.85 / .56 | 31.1 / .13 / .20 / 2.75 / .57 | 27.5 / .17 / .31 / 2.60 / .70 |
+    | Mid close | 35.3 / .54 / .52 / 1.42 / .57 | 34.1 / .44 / .41 / 1.42 / .54 | 36.0 / .25 / .32 / 1.41 / .53 | 40.1 / .37 / 1.05 / 1.42 / .54 | 38.8 / .49 / 1.90 / 1.42 / .53 |
+    | Mid full body | 33.7 / .53 / .58 / 2.31 / 1.11 | 32.7 / .48 / .50 / 2.05 / .98 | 30.9 / .26 / .28 / 1.90 / .89 | 18.9 / .49 / .87 / 2.17 / 1.02 | 16.2 / .60 / 1.10 / 2.44 / 1.20 |
+    | High close | 41.2 / .68 / .73 / 1.42 / .97 | 36.5 / .57 / .60 / 1.42 / .95 | 36.2 / .31 / .45 / 1.41 / .95 | 41.9 / .56 / 1.23 / 1.41 / .93 | 44.7 / .68 / 1.79 / 1.42 / .95 |
+    | High full body | 33.2 / .58 / .71 / 2.95 / 2.36 | 31.2 / .57 / .69 / 2.51 / 2.04 | 30.0 / .33 / .38 / 1.93 / 1.58 | 19.7 / .63 / 1.05 / 2.51 / 2.02 | 19.2 / .69 / 1.14 / 3.09 / 2.49 |
+    | Ground line close | 40.5 / .22 / .18 / 1.54 / .20 | 40.2 / .21 / .17 / 1.54 / .20 | 40.0 / .18 / .17 / 1.53 / .20 | 40.5 / .19 / .38 / 1.53 / .20 | 40.0 / .20 / .58 / 1.54 / .19 |
+    | Ground line full body | 38.6 / .21 / .17 / 2.05 / .23 | 39.0 / .20 / .17 / 2.06 / .25 | 36.7 / .16 / .14 / 2.13 / .29 | 34.0 / .14 / .18 / 2.11 / .27 | 31.7 / .16 / .26 / 1.93 / .21 |
+
+  - **读表：Low-mid close 与众不同的是“高度 × 距离”，窄镜头不是它独有的**。四个全身档案（Low / Low-mid / Mid / High full body 的配方）在 Zoom follow 下都在 135–180° 收到 16–20°：全身的距离（1.8–2.5 m）由整个身体的长度定，变焦却只框头顶到膝盖，从脚那一侧看这段在画面里很短。四个 close 档（髋到胸，1.42 m）不会：距离由髋到胸定、近，头顶到膝盖在画面里本来就大，从脚那一侧看膝盖离相机近、投影更大（头→脚 1.0–1.9 个画面高，镜头停在 30–45°）。Ground line 两档以视轴为中心变焦拉不近（§5.3）。在四个全身档案里区分 Low-mid close 的是高度：眼位 0.5–0.67 m、仰角约 13°，介于 Low full body（0.2 m，贴地平视）和 Mid full body（1.0 m、26°，长焦下是俯视）之间——半低的眼位、1.9 m、长焦压缩，三者一起才是用户喜欢的那个画面。
+  - **环绕对新 Low-mid full body 的影响**：框的是头顶到脚，转到脚那一侧时脚离相机近、在画面下方，头顶到脚的跨度不缩小，所以镜头不会收到长焦——0° → 180° 是 29.6 / 33.1 / 32.5 / 31.1 / 27.5°，始终是全身、带四周；静止时两脚 100% 在画面里（Low-mid close 56.0%）。代价：不会出现 Low-mid close 那种转到脚边就变成长焦近景的效果（这正是两个档案的分工）。
+  - 门槛：两个档案都过 §8.3、§5.2、§5.3 / §5.4 的门槛；`zoom` 的录像和合成倒下里加了 Low-mid full body（它的“膝盖”列换成脚：三点在画面里 Default 95.9 → Zoom follow 97.2%，静止 97.7 → 98.5%）。单元检查：存的数字和下拉位置；24 与旧 25 配方逐项相等、25 只差安全框和 `ZoomSpan`、其余档案都是 `HeadToKnees`；24 的眼位 / 仰角在 Low full body 和 Mid full body 之间（t 0.30–0.39）；25 躺地距离 ≥ 24 的 1.3 倍（1.39）、眼位 ≥ 0.38 m；两者躺地从 0 / 45 / 90 / 135 / 180° 变焦（24 到膝盖 ≤ 0.92，180° 时 15° 下限；25 到脚 ≤ 0.63）；Allow below ground 不影响两者。
+  - §5.2–§5.4 的表是这之前量的：表里的 Low-mid close 是已删除的旧配方（髋到胸），Low on the face 已删除。
 - 全身的贴合点带半径（0.10 m × scale；头顶 0.18 m 处另加一点），沉进地面的点抬到地面 + 3 cm。
 
 各档案在参考体型（1.7 m）、平地上的落点（`Tests/DeathShots -- where`；方位是相机原来的，这里取横在身体一侧）：
@@ -91,10 +135,8 @@
 | 姿态 | 档案 | 到主体 m | 仰角 ° | 眼位离地 m | 开 Allow below ground 时 |
 |---|---|---:|---:|---:|---|
 | 躺着（仰 / 侧 / 俯相同） | Low close | 1.25 | +2（贴地） | 0.16 | 仰 22°，眼位在地下 0.35 m |
-| | Low on the face | 1.00 | +2（贴地） | 0.16 | 仰 15°，地下 0.14 m |
 | | Low full body | 1.85–1.95（横着看；顺着身体看更近，最近 1.2 m） | +1（贴地） | 0.16 | 仰 12°，地下 0.26–0.28 m |
 | 站着 | Low close | 1.25 | −22 | 0.65 | 相同 |
-| | Low on the face | 1.00 | −15 | 1.29 | 相同 |
 | | Low full body | 3.40 | −11（地面让路） | 0.18 | 仰 12°，0.14 m |
 
 ## 5. 每帧的顺序
@@ -188,7 +230,7 @@ Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTrans
 用户：“以 Default 为基础……尽量缩放到能看清整个头顶到膝盖……不要位移，要缩放。太远会自动拉近。”只框玩家自己，不管敌人。
 
 - **镜头位置就是 Default**：求解器照 Default 跑（`Follow = false`），眼位和注视点原样交给游戏，逐位相同；**只换镜头焦距**（`DeathShotZoom`，`CombatSimulator/Camera/DeathShots/DeathShotZoom.cs`，不碰游戏，`Tests/DeathShots` 链接同一份）。存的数字 5（Default 0、Follow 4 不变，1–3 不复用）；已存的设置不受影响，新装默认仍是 Follow。
-- **目标**：从 Default 这一帧的位姿看过去，让头顶（`j_kao` 沿颈向外 0.18 m × 体型，与求解器相同）和两膝（`j_asi_b_l / r`；录像里大腿 `j_asi_a→b` 0.41 m、`b→c` 只有 7 cm，`b` 是膝关节）都落在画面安全框 0.85 以内的最窄镜头——上下按画面高、左右按画面宽（16:9）各算一次取大的。躺着的身体按骨骼的实际投影算，不按站立高度。变焦以视轴为中心（相机不动），所以身体偏在画面一边时（Ground line 把身体放在底边）只能拉近到最远那一点碰到安全框为止。
+- **目标**：从 Default 这一帧的位姿看过去，让头顶（`j_kao` 沿颈向外 0.18 m × 体型，与求解器相同）和两膝（`j_asi_b_l / r`；录像里大腿 `j_asi_a→b` 0.41 m、`b→c` 只有 7 cm，`b` 是膝关节）都落在画面安全框 0.85 以内的最窄镜头——上下按画面高、左右按画面宽（16:9）各算一次取大的。躺着的身体按骨骼的实际投影算，不按站立高度。变焦以视轴为中心（相机不动），所以身体偏在画面一边时（Ground line 把身体放在底边）只能拉近到最远那一点碰到安全框为止。档案可以改成框头顶到两脚（`j_asi_d_l / r`；`ShotRecipe.ZoomSpan = HeadToFeet`，框进档案自己的安全框而不是 0.85；现在只有 Low-mid full body，§4 2026-12-06 晚）。
 - **上下限**：最窄 **15°**（垂直视角）。再窄画面会把尸体和相机弹簧的每一点抖动都放大、透视压扁成长焦感；15° 时 5 m 外（远的战斗相机）的头顶到膝盖（约 1.1 m）仍在画面里。最宽 = Default 这一帧镜头的 **×1.35**（按 tan(半视角)；35.5° → 46.9°），与求解器视线被墙挡、收近时放宽镜头用的上限相同（`MaxFovWiden`）：身体比画面还大（站着 / 跪着时的 close 档）时允许放宽到能装下头顶到膝盖，但不会比 Default 宽太多，近距离广角的变形不出这个范围。
 - **平滑**：变焦存为相对 Default 镜头的偏移（在 ln tan(半视角) 空间里：同样一步在任何焦距下是同样比例的大小变化）。偏移走临界阻尼弹簧 **0.5 s**，自己的转速 **≤ 15°/s**（每帧硬限，开始的 0.6 s 内线性放开）；目标离开 **2 %** 的死区才响应（抽动的尸体不让镜头“呼吸”），身体静止后死区关闭、精确对准。Default 自己的镜头变化（从战斗相机的焦距缓进、被墙挡时放宽）直接透过。开始那一帧偏移为 0，就是战斗相机的焦距：没有硬切。
 - **读不到 / 估不了**：膝盖骨骼从没读到过、任何一点在眼睛后面或太近（< 0.1 m）——目标就是 Default 的焦距，偏移缓回 0；从头到尾读不到时输出与 Default **逐位相同**。
@@ -298,11 +340,12 @@ dotnet run -c Release                    单元检查 + 指标对照 + 门槛（
 dotnet run -c Release -- stats           轨迹里有什么
 dotnet run -c Release -- where           各档案的距离 / 仰角 / 离地（§4 的表）
 dotnet run -c Release -- sheets 6        接触表 PNG → %TEMP%\DeathShots\sheets（附 legend.txt）
-dotnet run -c Release -- probe <录像名的一部分> <LowClose|LowFace|LowFullBody> [0..7] [Follow]   一次运行，每 0.5 s 一行（第 5 个参数 Follow：用 Follow 过渡；每行带注视点落后 `look lag`）
+dotnet run -c Release -- probe <录像名的一部分> <LowClose|LowFullBody|LowMidClose|…（枚举名）> [0..7] [Follow]   一次运行，每 0.5 s 一行（第 5 个参数 Follow：用 Follow 过渡；每行带注视点落后 `look lag`）
 dotnet run -c Release -- transition [--verbose]   死亡过渡（§5.2）：单元检查 + 合成倒下 + 录像上 Follow 对 Default；--verbose 列出不过的运行
 dotnet run -c Release -- zoom [--verbose]         死亡过渡 Zoom / Zoom follow（§5.3、§5.4）：单元检查 + 合成倒下 + 录像上 Default / Follow / Zoom / Zoom follow 对照（头顶 / 膝盖在画面里、跨度、焦距、转速、抖、目标转速、镜头落后目标、注视点落后、硬切、眼位差）；--verbose 列出合成倒下里 Zoom follow 比 Follow 少框进的帧
 dotnet run -c Release -- hash [--save <文件> | --against <文件>] [--follow] [--zoom]   每次运行一个哈希（16 个起始相机：8 个方位 × 远 / 近）；以后改动要求“不动镜头”时用它证明逐位相同；--follow 用 Follow 过渡，--zoom 交出 Zoom 的镜头，两个都加 = Zoom follow（各另存一份）
 dotnet run -c Release -- heights         Low / Low-mid / Mid 对照（§4）：合成身体 + 录像，眼位离地、仰角、距离、头 / 髋在画面里、贴地、让路、硬切
+dotnet run -c Release -- compare         下拉里每个档案在 Default 和 Zoom follow 下的对照（§4 2026-12-06 晚）：躺地静止 / 在动，距离、眼位离地、仰角、镜头（档案自己的 / 交出的）、头顶到膝盖 / 到脚占画面高、头顶 / 两膝 / 两脚在画面里；再按相机相对身体长轴的方位（0 / 45 / 90 / 135 / 180°）分列 Zoom follow 的镜头和填充
 ```
 
 轨迹（`%TEMP%\DeathShots\traj\*.dstraj`，共约 32 MB）来自用户自己的录像，**不进仓库**。
@@ -369,7 +412,7 @@ dotnet run -c Release -- heights         Low / Low-mid / Mid 对照（§4）：�
 
 单元检查 57 项（记住的角度 6 项见 §5.1），其中关于这一版的：
 - 三个档案 × 五种姿态 × 8 个起始方位，无输入：镜头方位逐帧等于起始相机的方位（最大 0.00003°），渲染出的也是，主体在画面内。
-- Low close 站着：仰 22°、1.25 m，方位不变；Low on the face 站着：仰 15°、1.0 m；Low full body 躺着 8 个方位全身都在画面内。
+- Low close 站着：仰 22°、1.25 m，方位不变；（Low on the face 站着仰 15°、1.0 m 的检查随档案删除，2026-12-06）Low full body 躺着 8 个方位全身都在画面内。
 - 玩家 1 s 内拖 120°（每个档案）：镜头方位逐帧等于手的位置，渲染出来就是 120°/s，无硬切，主体在画面内。无输入 20 s：方位偏差 0.0000°。
 - 墙挡在中间：方位不变，眼位收到墙前（墙在 0.70 m，眼位 0.55 m），FoV 35.5° → 48.0°；墙没了缓回原位，无硬切，视线 ≤ 60°/s。
 - 倒下（站 → 俯卧）三个档案：方位不变、无硬切、视线 ≤ 60°/s、眼位 ≤ 3 m/s。下拉在三个档案间来回换：都是缓动。静止的身体被移动并转了 150°：相机跟着走，方位不变。
@@ -431,7 +474,7 @@ dotnet run -c Release -- heights         Low / Low-mid / Mid 对照（§4）：�
 ### 9.4 界面与设置
 
 - Camera 页签 → **Camera mode** = **Duel** → 折叠栏 **Duel Camera**：
-  - **Duel death shot**：Low close、Low on the face、Low full body、Low-mid close、Low-mid full body、Mid close、Mid full body、High close、High full body、Ground line close、Ground line full body（默认 Low close；死亡中改了相机缓到新档案）。设置 `DuelDeathShot`。
+  - **Duel death shot**：Low close、Low full body、Low-mid close、Low-mid full body、Mid close、Mid full body、High close、High full body、Ground line close、Ground line full body（默认 Low close；死亡中改了相机缓到新档案）。设置 `DuelDeathShot`。
   - **Death transition**：Default / Follow / Zoom / Zoom follow（新装默认 Follow；每次死亡开始时读一次，§5.2–§5.4）。设置 `DuelDeathShotTransition`（存的数字 0 / 4 / 5 / 6；已删除的 1 / 2 / 3 读成 Default）。
   - **When grabbed**：Level / Slightly above（默认 Level）。设置 `DuelDeathShotGrabbed`。
   - **Allow below ground**（默认关）。设置 `DuelDeathShotBelowGround`。
@@ -463,7 +506,7 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 1. **倒下的那一刻镜头不绕**（没有记住的角度时）：相机留在原来的方位，只是降低、靠近、对准身体（约 2–3 s）。日志 `DeathShot: start — … azimuth N° (kept …)`。
 2. **左右拖动**（鼠标 / 右摇杆）：镜头绕着身体转，跟手，像游戏相机；松手就停在那儿，之后身体怎么翻、布娃娃开始、静止，镜头都不自己转。5 s 汇总里 `player's orbit +N° since the start`——不动手时这个数不变。**如果不动手它也在变，说明游戏自己在动相机的 yaw，请把那几行日志给我。**
 3. 上下拖动没有反应（锁定）；滚轮改远近。
-4. 三个档案：Low close（髋到胸，近）、Low on the face（头，近）、Low full body（全身，远）；死亡中在下拉里换，相机缓过去，方位不变。
+4. 档案（Low on the face 已删除）：Low close（髋到胸，近）、Low full body（全身，远）等；死亡中在下拉里换，相机缓过去，方位不变。
 5. 靠墙：把镜头转到墙后面，镜头沿原来的方向收近到墙前、视角变宽（日志 `view blocked … pulled in front of it`），转开后缓回去（`view clear again`）。不会自己跳到另一侧。
 6. 被抓起：日志 `the body is held`，远近与 `b2f76d7` 之前相同，头顶在画面高 91%，画面往下到髋和大腿中部之间；Level 平视 / Slightly above 略俯；左右仍然归你。放下并静止后缓回原档案。
 7. Allow below ground：勾上后躺地的三个档案到地面以下仰拍（5 s 汇总里 `eye … m BELOW ground`）。
@@ -471,7 +514,7 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 9. **Directed 模式**：死亡时是原来的构图，日志里没有 `DeathShot:` 行。
 10. **Death transition**（§5.2）：下拉里有 Default、Follow（和 Zoom、Zoom follow，第 12、13 条）；以前选过 Focused / Focused (self) / Delayed 的，下拉显示 Default，行为也是 Default。Default 与以前相同（日志 `DuelCam: transition=Default — …`）。Follow——倒下（尤其快速倒下、被击飞）时镜头和身体一起走，身体不先滑到画面边上再被追回来；取景、远近与 Default 相同；身体静止后的画面与 Default 一样；没有跳、没有抖（抽动的尸体画面不该跟着抖）。日志开始一行 `DuelCam: transition=Follow — …`，身体在动时每秒一行 `look-at M m off the shot's subject …`（M 应在 0.1 m 上下，Default 那边静止行里的平均约 0.15–0.25 m），静止时一行 `the body rests at T s — … trailed the shot by M m on average`。
 
-11. **Low-mid close / Low-mid full body**（§4）：Duel death shot 下拉里在 Low full body 和 Mid close 之间。躺在地上的尸体：Low-mid close 眼位比 Low close 高一截（离地约 0.25–0.35 m、略俯约 6–9°，不贴地），比 Mid close 低（Mid 约 0.5 m、俯 16°）；Low-mid full body 离地约 0.4–0.6 m、俯约 9–13°，比 Mid full body（约 1 m、俯 25°）低得多。站 / 跪时 Low-mid close 略仰（8°），Low-mid full body 近乎平视。5 s 汇总里的 `eye … m above ground` 可对照。开 Allow below ground 对它们没有影响。
+11. **Low-mid close / Low-mid full body**（§4，2026-12-06 晚对调后）：Duel death shot 下拉里在 Low full body 和 Mid close 之间。Low-mid close 就是之前（对调前）的 Low-mid full body，画面应与之前完全一样：躺地时约 1.9 m、眼位离地约 0.4–0.6 m（俯约 9–13°）；配 Zoom follow 时转到脚那一侧镜头收到 15–20°（日志 `lens … → target …`），头顶到膝盖的长焦近景。Low-mid full body 是新的：同样的高度、更远（躺地约 2.7 m，身体四周留出空间），配 Zoom / Zoom follow 时框头顶到脚（日志写 `head top to feet`），转到哪一侧都是全身、镜头约 27–33°，不会变成长焦近景。站 / 跪时两者都近乎平视。开 Allow below ground 对它们没有影响。以前存了 Low on the face 的，下拉显示 Low close。
 
 12. **Death transition = Zoom**（§5.3）：下拉第三项。倒下时镜头的位置和走法与 Default 完全一样，只有焦距在变：身体远 / 小时慢慢拉近（最窄 15°），头顶或膝盖要出画时放宽（最多比档案自己的宽 35%）；不跳、不抖（抽动的尸体焦距不跟着“呼吸”）、变焦不快于 15°/s；静止后保持这个取景，档案自己的慢推近照常。Ground line close 上静止后多半略宽于 Default（约 40°，头顶和两膝都在画面里）；从远处的战斗相机倒下时先拉近。日志：开始一行 `DuelCam: transition=Zoom — … Now: lens A° → target B° …, head top to knees N% of the frame's height …`，身体在动时每秒一行 `transition=Zoom T s — lens … → target …; lens X–Y° in the last second, head top to knees N% …`，静止一行 `the body rests at …; lens … → target …`。看两件事：拉近 / 放宽的速度合不合适（太慢 / 太快）；以视轴为中心变焦时身体偏在画面底边（Ground line）会不会显得“该拉近却没拉近”。
 
@@ -489,6 +532,6 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 - 被抓时相机比身体稳，摆幅大时画面下沿会在大腿中部上下浮动。
 - 被抓信号只有 Enemy Control 的抓取；私有模块自己的抓取不算。
 - 凶手双人构图在 Duel 的自动死亡镜头里没有（Directed 的死亡构图里有）。
-- Zoom：变焦以视轴为中心（相机不动），身体偏在画面一边时拉不近——Ground line 两档把身体放在底边，Zoom 在它们上面主要是放宽、把头顶和膝盖收进画面，而不是拉近。close 档（1.25 m 拍髋到胸）站 / 跪的身体，头顶到膝盖放宽 35% 也装不下。镜头角加速度 p99 比 Default 高（58–72 vs 13–17°/s²），每分钟反向 1–3 次。膝盖只用 `j_asi_b`，脚和手不在要框的范围里，变窄后可能出画。
+- Zoom：变焦以视轴为中心（相机不动），身体偏在画面一边时拉不近——Ground line 两档把身体放在底边，Zoom 在它们上面主要是放宽、把头顶和膝盖收进画面，而不是拉近。close 档（1.25 m 拍髋到胸）站 / 跪的身体，头顶到膝盖放宽 35% 也装不下。镜头角加速度 p99 比 Default 高（58–72 vs 13–17°/s²），每分钟反向 1–3 次。膝盖只用 `j_asi_b`，脚和手不在要框的范围里，变窄后可能出画（Low-mid full body 例外：它框头顶到脚，`ZoomSpan.HeadToFeet`）。
 - Zoom follow：同上（同一个变焦），另外放宽方向的弹簧（0.5 s）跟不上“身体躺下后眼位还在往近处收”：合成的原地瘫倒在 Ground line 两档上头顶或膝盖出画约 0.8 s（§5.4）；录像上没有这个差距。
 - Follow：眼位跟着身体走，最快约 12 m/s、加速度比 Default 大得多（p99 18–32 vs 4–7 m/s²）——画面是“跟着身体”的，不是“慢慢追上”的；这正是要的，但对晕镜头的人可能更难受。抽动的尸体注视点抖 ±0.35 cm（Default ±0.04 cm）。眼位保持到身体的距离：身体朝相机倒、相机在斜坡上时眼位会沿坡往后退（Default 落后反而靠近），离线录像在远机位有 1 次退进陡坎、被放到地形表面上（一次跳，§5.2）。位置仍晚一帧（与 Default 相同）。
