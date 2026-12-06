@@ -28,8 +28,9 @@ public partial class Configuration
     public Camera.DeathShots.DeathShotProfile DuelDeathShot { get; set; } = Camera.DeathShots.DeathShotProfile.GroundLineClose;
 
     /// <summary>"Death transition": how the death shot keeps up with the falling body — its springs follow it
-    /// (Default), or the camera is carried with it as it moves (Follow); the same shot either way. The saved numbers:
-    /// Default 0, Follow 4. 1, 2 and 3 (Focused, Delayed, Focused (self), removed on 2026-12-06) are left as saved
+    /// (Default), or the camera is carried with it as it moves (Follow); the same shot either way; or Default's camera with the
+    /// lens alone zoomed to fit the head to the knees (Zoom). The saved numbers:
+    /// Default 0, Follow 4, Zoom 5. 1, 2 and 3 (Focused, Delayed, Focused (self), removed on 2026-12-06) are left as saved
     /// and read as Default (<see cref="Camera.DeathShots.DeathShotTransitions.Of"/>). Read at each death.</summary>
     public Camera.DeathShots.DeathShotTransition DuelDeathShotTransition { get; set; } = Camera.DeathShots.DeathShotTransition.Follow;
 

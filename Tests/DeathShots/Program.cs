@@ -9,6 +9,7 @@ using DeathShots;
 //   dotnet run -c Release -- probe <name> <profile> [0..7] [Follow]   one run on one recording, printed twice a second
 //   dotnet run -c Release -- where             how far, how high each shot sits on a lying / standing body (for the documentation)
 //   dotnet run -c Release -- transition        the death transition: unit checks, Follow against Default on synthetic falls and the recordings
+//   dotnet run -c Release -- zoom              the death transition Zoom against Default and Follow: unit checks, synthetic falls, the recordings
 //   dotnet run -c Release -- hash [--save <file> | --against <file>] [--follow]
 //                                              one hash per run (every shot, no input) over every pose;
 //                                              --against compares with a saved list: equal = bit-identical output;
@@ -47,6 +48,8 @@ var failures = 0;
 if (command is "unit" or "run") failures += UnitChecks.Run();
 Transitions.Verbose = args.Contains("--verbose");
 if (command is "unit" or "run" or "transition") failures += Transitions.Unit();
+if (command is "unit" or "run" or "zoom") failures += Transitions.ZoomUnit();
+if (command == "zoom") failures += Transitions.ZoomSynthetic();
 if (command == "unit") return failures == 0 ? 0 : 1;
 
 if (!Directory.Exists(folder) || Directory.GetFiles(folder, "*.dstraj").Length == 0)
@@ -72,6 +75,10 @@ switch (command)
         return 0;
     case "transition":
         failures += Transitions.Recorded(all);
+        Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
+        return failures == 0 ? 0 : 1;
+    case "zoom":
+        failures += Transitions.ZoomRecorded(all);
         Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
         return failures == 0 ? 0 : 1;
     case "hash":

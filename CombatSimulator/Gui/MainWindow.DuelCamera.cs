@@ -99,9 +99,10 @@ public partial class MainWindow
             config.DuelDeathShotTransition = DeathShotTransitions.Choices[pickedTransition];
             config.Save();
         }
-        HelpMarker("How the camera goes from the fight to the death shot when you go down. Both take over at once and move in to the same shot.\n" +
+        HelpMarker("How the camera goes from the fight to the death shot when you go down. All take over at once and move in to the same shot.\n" +
                    "Default: the camera eases after your body, a moment behind a fast fall.\n" +
-                   "Follow: the camera moves with your body as it falls, without the delay; once you lie still it is the same as Default.");
+                   "Follow: the camera moves with your body as it falls, without the delay; once you lie still it is the same as Default.\n" +
+                   "Zoom: the camera moves as with Default; only the zoom changes, to fit you from the top of the head to the knees. A small or distant body is zoomed in on.");
 
         var grabbed = (int)config.DuelDeathShotGrabbed;
         ImGui.SetNextItemWidth(CameraItemWidth());
