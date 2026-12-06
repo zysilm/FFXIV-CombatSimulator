@@ -167,7 +167,7 @@
 - 台词分类只按日文意思判断，英文不管（2026-10-25，用户裁决）。
 - 一个敌人只有一个声音，不跨声线借台词；缺台词就静默（2026-10-25，用户裁决，`2c831de`）。
 - 寒冷地区的呼气白雾在模拟死亡的身体上停掉（2026-11-22）：钩住游戏生成白雾的 VfxContainer 每帧函数（`Effects/ColdBreathSuppressor.cs`，签名扫描，模块偏移约 `0x8CF2E0`），主人在模拟里已死（战斗进行中，且玩家 `PlayerState`、`NpcSelector.SelectedNpcs` 里的敌人、`Companions` 里的队友 `State.IsAlive` 为 false）就在调原函数之前返回——和游戏自己对 `Mode == Dead` 的提前返回一样，计时器不走；不写任何游戏状态。签名找不到时只记一条警告、功能关闭。复活 / 重置 / 停战后照常呼气。
-- 死亡时停 BGM（2026-12-06，用户提出；Effects → Sound → “Stop music while you are down”，默认关）：只写游戏自己的 BGM 静音开关（System 配置 `IsSndBgm`，UInt，1 = 静音，经 Dalamud `IGameConfig`），不打内存补丁。效果是静音不是暂停：曲子在后台照走，恢复后从当时进度继续。状态机 `Effects/DeathMusicMute.cs` 每帧按“开关开 + 模拟进行中 + 玩家 `IsAlive` 为 false”判定，只撤销自己造成的静音：倒下前已静音不动；倒下期间用户自己改了以用户为准；复活 / 重置 / 新战斗 / 停战 / 关开关 / 登出 / 换区 / 卸载都恢复。游戏若在静音期间崩溃，`IsSndBgm=1` 会留在游戏配置里（需用户自己取消静音）。
+- 死亡时停 BGM（2026-12-06，用户提出；Effects → Sound → “Stop music while you are down”，新装默认开，2026-12-06 用户决定；已存的设置不变）：只写游戏自己的 BGM 静音开关（System 配置 `IsSndBgm`，UInt，1 = 静音，经 Dalamud `IGameConfig`），不打内存补丁。效果是静音不是暂停：曲子在后台照走，恢复后从当时进度继续。状态机 `Effects/DeathMusicMute.cs` 每帧按“开关开 + 模拟进行中 + 玩家 `IsAlive` 为 false”判定，只撤销自己造成的静音：倒下前已静音不动；倒下期间用户自己改了以用户为准；复活 / 重置 / 新战斗 / 停战 / 关开关 / 登出 / 换区 / 卸载都恢复。游戏若在静音期间崩溃，`IsSndBgm=1` 会留在游戏配置里（需用户自己取消静音）。
 
 ### 敌人行为层 / Enemy Control（2026-11-15）
 

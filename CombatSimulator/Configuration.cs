@@ -82,7 +82,7 @@ public partial class Configuration : IPluginConfiguration
     public int OthersSkillEffects { get; set; } = 1;
     // Mute the game's BGM while the player is down in a simulated battle; given back on revive, reset or stop
     // (Effects/DeathMusicMute.cs). Off by default.
-    public bool StopMusicWhileDown { get; set; } = false;
+    public bool StopMusicWhileDown { get; set; } = true;
 
     // Simulation
     public bool EnableCriticalHits { get; set; } = true;
