@@ -804,6 +804,9 @@ static class FunctionTable
         foreach (var gap in new[] { 0f, 1f, 1.25f, 1.2501f, 3f, 3.0001f })
         foreach (var reach in new[] { 2f, 3f, 15f })
             L($"NextInReach({inReach};{H(gap)};{H(reach)};{H(CombatantMath.StandGap(reach))}) = {CombatantMath.NextInReach(inReach, gap, reach, CombatantMath.StandGap(reach))}");
+        foreach (var gap in new[] { 0f, 1f, 1.25f, 1.2501f, 3f, 3.0001f, 15f, 15.0001f })
+        foreach (var reach in new[] { 2f, 3f, 15f })
+            L($"InReachOnEngage({H(gap)};{H(reach)}) = {CombatantMath.InReachOnEngage(gap, reach)}");
 
         var settings = new[]
         {

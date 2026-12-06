@@ -596,6 +596,8 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         var speed = MoveSpeedOf(npc);
         Vector3? goal = null;
         npc.WalkPace = false;
+        var reachTarget = npc.ReachTarget;
+        npc.ReachTarget = null;
 
         var target = combatEngine.GetNpcTarget(npc);
         var fighting = npc.AiState is CombatantAiState.Engaging or CombatantAiState.Combat or CombatantAiState.Chasing;
@@ -625,7 +627,12 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
             var gap = CrowdGap(npc, target, npcPos, targetPos);
             var stand = CombatantMath.StandGap(reach);
 
-            npc.InReach = CombatantMath.NextInReach(npc.InReach, gap, reach, stand);
+            // A fight just begun or a new target: one already within reach is fought from where the
+            // enemy stands, no step in. The same target as on the last pass: the hysteresis.
+            npc.InReach = reachTarget == target
+                ? CombatantMath.NextInReach(npc.InReach, gap, reach, stand)
+                : CombatantMath.InReachOnEngage(gap, reach);
+            npc.ReachTarget = target;
 
             var bodies = world.HitboxRadiusOf(npc) + EntityHitboxRadius(target);
             if (TacticsGoal(npc, npcPos, targetPos, stand, bodies, deltaTime, out var tacticsSpeed) is { } tactic)

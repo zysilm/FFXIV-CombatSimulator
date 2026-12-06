@@ -299,6 +299,10 @@
 - [ ] 用 Glamourer 换种族和装备后，分离部件与护甲克隆是当前外观（含 Penumbra 模组）；日志无 `skeleton did not match` / `never resolved`。
 - [ ] 液体效果：Reset 后日志不再连续出现 “World fluid layer”；离倒地点 10–20 m 转镜头不掉帧；再次出现时不卡。
 
+### 2026-12-06 批次
+
+- [ ] 开打即在射程内就原地出手（`CombatantMath.InReachOnEngage`、`SimulatedNpc.ReachTarget`）：War Generator 把敌人刷在约 1.2 yalm 处开战，近战敌人不再先往里挪到站位间隙再打，站着就打；远程/法系敌人开战时目标已在射程内同样原地开火。换目标时同理（新目标已在射程内就不走）。目标跑出射程后照旧追击、停在站位间隙。开 Enhanced enemy tactics 时：近战名额（Melee attackers at once）未满则贴身的新敌人当帧拿到名额、原地打；名额已满仍去外圈等位（上限不变）。只改敌人，队友不变。
+
 ## 5. 搁置与未完成
 
 - 已知仍未覆盖的泄漏路径（2026-11-15 审查）：战斗中对假敌人用 `<mo>` 宏、右键菜单命令（标记、查看）没有拦；`MouseOverTarget` 不清除。

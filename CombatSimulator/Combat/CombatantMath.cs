@@ -110,6 +110,13 @@ public static class CombatantMath
     }
 
     /// <summary>
+    /// In reach the moment a fight with a target begins (an enemy engaging it or switching to it): a
+    /// target already within reach is fought from where the fighter stands, with no step in to the
+    /// standing gap. From then on <see cref="NextInReach"/>.
+    /// </summary>
+    public static bool InReachOnEngage(float gap, float reach) => gap <= reach;
+
+    /// <summary>
     /// The point <paramref name="distance"/> from the target's centre on the side the fighter is on (in
     /// front of it, +Z, when the two coincide). The caller adds the body radii to the standing gap.
     /// </summary>
