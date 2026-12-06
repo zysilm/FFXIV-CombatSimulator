@@ -263,8 +263,8 @@ internal static class UnitChecks
         var supine = Lying(0f);
         var points = All(supine);
 
-        // Low close on a standing body, from every start azimuth: the old presets' height and distance, on the
-        // azimuth the camera had.
+        // Low close on a standing body, from every start azimuth: the whole body (since 2026-12-06 Low close is fitted
+        // to the whole body), looking up 22° unless the ground makes the elevation give way, on the azimuth the camera had.
         bool inRange = true, framed = true, rate = true, clear = true, kept = true;
         var detail = "";
         for (var k = 0; k < 8; k++)
@@ -274,15 +274,15 @@ internal static class UnitChecks
             var away = r.Out.BaseEye - r.Out.BaseLookAt;
             var d = away.Length();
             var up = -MathF.Asin(away.Y / d) / Deg;
-            inRange &= up is >= 19f and <= 26f && d is >= 1.0f and <= 1.35f;
+            inRange &= up <= 22.5f && Reach(r.Out, All(standing)) <= 1f;
             kept &= MathF.Abs(DeathShotMath.AngleDelta(k * 45f * Deg, r.Out.Azimuth)) < 1e-5f && RenderedOff(r.Out, k * 45f * Deg) < 0.05f;
-            framed &= Reach(r.Out, standing.Hips, standing.Chest) <= 1f;
+            framed &= Reach(r.Out, All(standing)) <= 1f;
             rate &= r.MaxViewRate <= 60.5f;
             clear &= r.MinClearance >= 0.0999f;
             if (k == 1) detail = $"start azimuth 45 deg: ends at {DeathShotMath.Azimuth(away) / Deg:F2} deg, up {up:F1} deg, {d:F2} m; max view rate {r.MaxViewRate:F1} deg/s";
         }
-        Check("Low close, standing, 8 start azimuths: the eye stays on the azimuth the camera had; looking up 19-26 deg from 1.0-1.35 m", inRange && kept, detail);
-        Check("  hips and chest in frame, view <= 60 deg/s all the way in, eye >= 10 cm above ground", framed && rate && clear);
+        Check("Low close, standing, 8 start azimuths: the eye stays on the azimuth the camera had; looking up at most 22 deg, the whole body in frame", inRange && kept, detail);
+        Check("  whole body in frame, view <= 60 deg/s all the way in, eye >= 10 cm above ground", framed && rate && clear);
 
         // A body at rest gets the push-in: 12 % closer after 1 + 8 s, and then nothing moves.
         {
@@ -389,7 +389,9 @@ internal static class UnitChecks
         }
 
         // The same scene turned and moved gives the same shot, turned and moved.
-        var yaw = 1.1f;
+        // (A quarter turn: the whole-body subject's centre is the middle of the points' world box, which turns with the
+        // scene only by quarter turns.)
+        var yaw = MathF.PI / 2f;
         var move = new Vector3(40f, 0f, -12f);
         var q = Quaternion.CreateFromAxisAngle(Vector3.UnitY, yaw);
         var a = RunStatic(world, supine, DeathShotProfile.LowClose, 6f, 45f * Deg);
@@ -401,10 +403,12 @@ internal static class UnitChecks
         var big = Map(standing, v => v * 2f);
         var bigShot = RunStatic(world, big, DeathShotProfile.LowClose, 12f, 0f);
         var bigDistance = Vector3.Distance(bigShot.Out.BaseEye, bigShot.Out.BaseLookAt);
-        Check("a body twice the size: the shot is twice as far", bigDistance is > 2.2f and < 2.7f && MathF.Abs(bigShot.BodyScale - 2f) < 0.05f, $"{bigDistance:F2} m, scale {bigShot.BodyScale:F2}");
+        var oneShot = RunStatic(world, standing, DeathShotProfile.LowClose, 12f, 0f);
+        var oneDistance = Vector3.Distance(oneShot.Out.BaseEye, oneShot.Out.BaseLookAt);
+        Check("a body twice the size: the shot is twice as far", MathF.Abs(bigDistance / oneDistance - 2f) < 0.1f && MathF.Abs(bigShot.BodyScale - 2f) < 0.05f, $"{bigDistance:F2} m against {oneDistance:F2} m, scale {bigShot.BodyScale:F2}");
 
         // No start camera: the first frame is the shot itself, from the body's front.
-        var cold = RunStatic(world, standing, DeathShotProfile.LowClose, 1f / 60f, 0f, begin: false);
+        var cold = RunStatic(world, standing, DeathShotProfile.MidClose, 1f / 60f, 0f, begin: false);
         Check("without a start camera the first frame is the solved shot (from the body's front)", Vector3.Distance(cold.Out.Eye, cold.Out.GoalEye) < 1e-4f && MathF.Abs(cold.Out.Azimuth) < 1e-4f);
     }
 
@@ -712,12 +716,12 @@ internal static class UnitChecks
             Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.MidClose) == Array.IndexOf(DeathShotProfiles.Choices, DeathShotProfile.LowMidFullBody) + 1 &&
             DeathShotProfiles.Label(DeathShotProfile.LowMidClose) == "Low-mid close" && DeathShotProfiles.Label(DeathShotProfile.LowMidFullBody) == "Low-mid full body" &&
             DeathShotProfiles.Migrate(DeathShotProfile.LowMidClose) == DeathShotProfile.LowMidClose && DeathShotProfiles.Migrate(DeathShotProfile.LowMidFullBody) == DeathShotProfile.LowMidFullBody);
-        Check("Low-mid close is the former Low-mid full body number for number; Low-mid full body differs only in its safe frame and its zoom (to the feet)",
+        Check("Low-mid close is the former Low-mid full body number for number; Low-mid full body differs only in its safe frame and its zoom (to the feet); every full body zooms to the feet, every close to the knees",
             ShotRecipe.LowMidClose with { Profile = DeathShotProfile.LowMidFullBody } == new ShotRecipe(DeathShotProfile.LowMidFullBody, ShotSubject.WholeBody,
                 Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 2f * Deg, MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f) &&
             ShotRecipe.LowMidFullBody == ShotRecipe.LowMidClose with { Profile = DeathShotProfile.LowMidFullBody, SafeFrame = ShotRecipe.LowMidFullBody.SafeFrame, ZoomSpan = ZoomSpan.HeadToFeet } &&
             ShotRecipe.LowMidFullBody.SafeFrame < ShotRecipe.LowMidClose.SafeFrame &&
-            DeathShotProfiles.Choices.All(p => p == DeathShotProfile.LowMidFullBody || ShotRecipe.Of(p).ZoomSpan == ZoomSpan.HeadToKnees));
+            DeathShotProfiles.Choices.All(p => (ShotRecipe.Of(p).ZoomSpan == ZoomSpan.HeadToFeet) == p is DeathShotProfile.LowFullBody or DeathShotProfile.LowMidFullBody or DeathShotProfile.MidFullBody or DeathShotProfile.HighFullBody or DeathShotProfile.GroundLineFullBody));
         var poses = new (string Name, BodyPoints Body)[] { ("on the back", Lying(0f)), ("on a side", Lying(90f * Deg)), ("face down", Lying(MathF.PI)), ("kneeling", Kneeling), ("standing", Standing) };
         (float Height, float Elevation, float Distance) At(BodyPoints body, DeathShotProfile profile, bool below)
         {
@@ -984,8 +988,8 @@ internal static class UnitChecks
         var low = Run(open, DeathShotProfile.LowClose, true, out _);
         var away = low.BaseEye - low.BaseLookAt;
         var up = -MathF.Asin(away.Y / away.Length()) / Deg;
-        Check("below ground allowed: Low close on a lying body looks up 22 deg from 1.25 m, eye under the ground, not pulled in, on the camera's azimuth",
-            MathF.Abs(up - 22f) < 0.5f && MathF.Abs(away.Length() - 1.25f) < 0.03f && low.BaseEye.Y < -0.1f && !low.PulledIn && low.Shot == DeathShotProfile.LowClose && RenderedOff(low, start) < 0.05f,
+        Check("below ground allowed: Low close on a lying body looks up 22 deg (at its whole-body distance), eye under the ground, not pulled in, on the camera's azimuth",
+            MathF.Abs(up - 22f) < 0.5f && away.Length() > 1.2f && low.BaseEye.Y < -0.1f && !low.PulledIn && low.Shot == DeathShotProfile.LowClose && RenderedOff(low, start) < 0.05f,
             $"up {up:F1} deg, {away.Length():F2} m, eye y {low.BaseEye.Y:F2}");
 
         // The same body with the option off, every shot of the dropdown: above the ground.

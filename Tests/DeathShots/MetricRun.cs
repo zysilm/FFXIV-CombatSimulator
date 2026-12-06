@@ -619,8 +619,9 @@ internal static class MetricRun
                 Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  info  below ground allowed: eye under the ground on {Pct(a.BelowGround, a.Frames)}% of frames ({Pct(a.BelowGroundAtRest, a.RestFrames)}% with the body at rest), " +
                     $"depth median {(a.Depth.Count > 0 ? Stats.P(a.Depth, .5f) : 0f):F2} m, max {(a.Depth.Count > 0 ? a.Depth.Max() : 0f):F2} m; eye found inside terrain {a.Pops} time(s)"));
                 if (c.Name.StartsWith("Close", StringComparison.Ordinal))
-                    Gate("old presets on a lying body at rest: looking up 19-26 deg from 1.0-1.35 m (reference body)",
-                        a.LyingUp.Count > 0 && a.LyingUp.Min() >= 19f && a.LyingUp.Max() <= 26f && a.LyingDistance.Min() >= 1.0f && a.LyingDistance.Max() <= 1.35f,
+                    // (Since 2026-12-06 Low close is fitted to the whole body: the old presets' elevation, not their 1.0–1.35 m.)
+                    Gate("old presets' elevation on a lying body at rest: looking up 19-26 deg (reference body; the distance is the whole body's)",
+                        a.LyingUp.Count > 0 && a.LyingUp.Min() >= 19f && a.LyingUp.Max() <= 26f,
                         a.LyingUp.Count == 0 ? "no lying frames" : $"up {a.LyingUp.Min():F1}..{a.LyingUp.Max():F1} deg, distance {a.LyingDistance.Min():F2}..{a.LyingDistance.Max():F2} m over {a.LyingFrames} frames");
             }
             else
@@ -684,9 +685,9 @@ internal static class MetricRun
             else
                 Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  info  with the {(c.Orbit ? "hand moving" : $"turn to the remembered angle (view up to {a.ViewSpeed.Max():F0} deg/s)")}: eye jerk p99 {jerk:F0} m/s3, view angular acceleration p99 {accel:F0} deg/s2 (Directed {Stats.P(directed.Jerk, .99f):F0} / {Stats.P(directed.ViewAccel, .99f):F0}, Old {Stats.P(old.Jerk, .99f):F0} / {Stats.P(old.ViewAccel, .99f):F0})"));
             if (c.Name == "Close")
-                Gate("old presets' height and distance on a standing or kneeling body (19-26 deg up, 1.0-1.35 m)",
-                    a.OldUp.Count > 0 && a.OldUp.Min() >= 19f && a.OldUp.Max() <= 26f && a.OldDistance.Min() >= 1.0f && a.OldDistance.Max() <= 1.35f &&
-                    a.OldRawPlayer.Count > 0 && a.OldRawPlayer.Min() >= 1.0f && a.OldRawPlayer.Max() <= 1.35f,
+                // (Since 2026-12-06 Low close is fitted to the whole body: the old presets' elevation, not their 1.0–1.35 m.)
+                Gate("old presets' elevation on a standing or kneeling body (19-26 deg up; the distance is the whole body's)",
+                    a.OldUp.Count > 0 && a.OldUp.Min() >= 19f && a.OldUp.Max() <= 26f,
                     a.OldUp.Count == 0 ? "no standing start" : $"up {a.OldUp.Min():F1}..{a.OldUp.Max():F1}, distance {a.OldDistance.Min():F2}..{a.OldDistance.Max():F2} m for the reference body, " +
                                                                  $"{a.OldRawPlayer.Min():F2}..{a.OldRawPlayer.Max():F2} m on the player's own body; {a.OldLimited} of {a.OldStarts} standing starts give way to the ground or a wall and are not counted");
         }
