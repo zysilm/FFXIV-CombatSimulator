@@ -50,11 +50,9 @@ public readonly record struct DeathShotRequest(
 /// Directed mode the Directed camera has its own death framing and this does nothing. While Enemy Control's grab holds
 /// the body (a carried corpse included) the solver is told, and frames it as a held body ("When grabbed").
 ///
-/// How the shot takes over from the fight is the death transition ("Death transition", docs/DEATH_SHOTS.md §5.2), one
-/// <see cref="IDeathShotTransition"/> per death, asked at the one hand-over point (<see cref="TransitionLetsBegin"/>):
-/// Default, Focused and Focused (self) take over at the moment of death (the two Focused ones also have the solver
-/// frame the whole fall first, as their <see cref="FallFraming"/> says);
-/// Delayed leaves the picture to the duel camera until the death pose holds.
+/// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
+/// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
+/// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
 {
@@ -154,19 +152,17 @@ public sealed unsafe class DeathShotDirector : IDisposable
     /// <summary>The player has turned the camera when they have turned it this far in all.</summary>
     private const float TurnedAtAll = 2f * MathF.PI / 180f;
 
-    // The transition from the fight to the shot ("Death transition", config.DuelDeathShotTransition): chosen at the
-    // death and kept for it. Whether it has let the shot begin in this death, and whether the Focused framing of the
-    // fall has run its course in it (a shot that starts again in the same death does not frame the fall again).
-    private IDeathShotTransition? transition;
-    private bool transitionPassed, fallFramed;
-    private static readonly BodyPoints NoBody = new(new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN),
-        new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN), new Vector3(float.NaN));
-    // the Focused framing's log
-    private bool lastFocusing;
-    private int focusFrames, focusInside;
-    private float focusWorst, focusFarthest, focusFrom;
-    private long nextFocusLogAt;
-    private const long FocusLogMs = 1000;
+    // The transition from the fight to the shot ("Death transition", config.DuelDeathShotTransition): read when this
+    // death's shot first starts and kept for the death (a shot that starts again after a cutscene keeps it).
+    private DeathShotTransition transition;
+    private bool transitionChosen;
+    // the transition's log: how far the look-at trails the shot while the body moves (per second with Follow; a
+    // summary for either when the body comes to rest)
+    private int lagFrames, secondFrames;
+    private float lagSum, lagMost, secondLagMost, secondLagSum, secondEyeLagMost, secondCarried;
+    private bool lagReported;
+    private long nextLagLogAt;
+    private const long LagLogMs = 1000;
 
     // blend back to the game's camera
     private float blendOutTime;
@@ -220,15 +216,6 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     /// <summary>One line for the Camera tab.</summary>
     public string Status => status;
-
-    /// <summary>
-    /// The player is down and the death transition holds the death shot off ("Delayed": until the death pose holds):
-    /// the duel camera keeps the picture meanwhile. Read by the duel camera, which ticks before this, so on the frame
-    /// of the death (before this has chosen the death's transition) it is the setting that answers.
-    /// </summary>
-    public bool HoldsOffForTheDeathPose =>
-        !transitionPassed && state == State.Idle && !failed && DuelMode && combatEngine.IsActive && !combatEngine.State.PlayerState.IsAlive &&
-        (transition?.CanWait ?? DeathShotTransitions.Create(config.DuelDeathShotTransition).CanWait);
 
     /// <summary>Raw mouse wheel from the plugin's draw pass (the game's zoom is held during the shot).</summary>
     public void NotifyMouseWheel(float wheel)
@@ -319,9 +306,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         if (alive)
         {
             deathAnimationStarted = false;
-            // The next death chooses its transition again.
-            transition = null;
-            transitionPassed = fallFramed = false;
+            // The next death reads its transition again.
+            transitionChosen = false;
         }
         Advance(dt);
         if (!DuelMode || !combatEngine.IsActive || sceneActive())
@@ -343,61 +329,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             if (state is State.Running or State.Waiting) Stop("no player");
             return;
         }
-        var request = new DeathShotRequest(player.Address, config.DuelDeathShot, RagdollToCome: !deathAnimationStarted);
-        if (!TransitionLetsBegin(dt, in request))
-            return;
-        Run(dt, request);
-    }
-
-    /// <summary>
-    /// The one hand-over point of the death transition (docs/DEATH_SHOTS.md §5.2): chosen from the setting at the
-    /// death and kept for it; asked every frame until it lets the shot begin. Default and Focused let it begin at
-    /// once (nothing is read for them). Delayed is fed the body until the death pose holds; meanwhile the duel camera
-    /// keeps the picture (<see cref="HoldsOffForTheDeathPose"/>). It stops waiting at once when a cutscene shot or the
-    /// game takes the camera (the shot then waits for them as it always does).
-    /// </summary>
-    private bool TransitionLetsBegin(float dt, in DeathShotRequest request)
-    {
-        if (transitionPassed) return true;
-        if (transition == null)
-        {
-            transition = DeathShotTransitions.Create(config.DuelDeathShotTransition);
-            if (transition.CanWait)
-                log.Info($"DuelCam: transition={DeathShotTransitions.Label(transition.Kind)} — the player is down; the fight camera keeps the picture until the death pose holds " +
-                         $"(the death animation in its loop, or the ragdoll at rest; at most {DeathRestGate.MaxWait:0} s), then the death shot takes over.");
-        }
-        string? why = null;
-        if (transition.CanWait && state == State.Idle && !transition.MayBegin(ReadWait(dt, in request)))
-        {
-            var above = CutsceneOwnsCamera?.Invoke() == true ? CameraOwner.CutsceneShot : coordinator.CurrentOwner;
-            why = above > CameraOwner.DynamicDeath ? $"{above} has the camera" : GameOwnsCamera();
-            if (why == null)
-            {
-                var key = -20 - (int)(transition.Waited * 2f);
-                if (statusKey != key) SetStatus(key, $"death shot waits for the death pose ({DeathShotTransitions.Label(transition.Kind)}) — {transition.Waited:0.0} s");
-                return false;
-            }
-        }
-        transitionPassed = true;
-        if (!transition.CanWait) return true;
-        log.Info($"DuelCam: transition={DeathShotTransitions.Label(transition.Kind)} waited {transition.Waited:0.0} s ({transition.Why ?? why ?? "a shot is already under way"}) — " +
-                 "the death shot takes over on the next frame, from the picture the fight camera leaves.");
-        // The duel camera ticks before this and lets go on its next tick: the shot starts then, so the hand-over is the
-        // same one as at the moment of death.
-        return state != State.Idle;
-    }
-
-    /// <summary>The body for a transition that waits: the ragdoll's rigid bodies once its physics runs, the animated
-    /// bones before (as <see cref="Step"/> reads them); points that cannot be read are NaN (it keeps waiting, up to its
-    /// limit).</summary>
-    private DeathWait ReadWait(float dt, in DeathShotRequest request)
-    {
-        var ragdoll = ragdollFor(request.Subject);
-        var physics = ragdoll is { IsActive: true, PhysicsStarted: true } && ReadBodies(ragdoll);
-        var points = physics ? PointsOf(bodyNow) : ReadBones(request.Subject) ? PointsOf(boneNow) : NoBody;
-        var expect = config.EnableRagdoll &&
-            (request.RagdollToCome || ragdoll is { IsActive: true } && (physics || !ragdoll.PhysicsStarted));
-        return new DeathWait(points, dt, !request.RagdollToCome, expect, physics);
+        Run(dt, new DeathShotRequest(player.Address, config.DuelDeathShot, RagdollToCome: !deathAnimationStarted));
     }
 
     /// <summary>Before <see cref="Run"/>: the blend back to the game's camera, and the end of a shot nobody asked
@@ -617,6 +549,18 @@ public sealed unsafe class DeathShotDirector : IDisposable
             haveShotAngle = true;
         }
         grabYaw = 0f;
+        // The death transition: read once per death (a shot that starts again after a cutscene keeps it).
+        if (!transitionChosen)
+        {
+            transition = DeathShotTransitions.Of(config.DuelDeathShotTransition);
+            transitionChosen = true;
+            log.Info(transition == DeathShotTransition.Follow
+                ? $"DuelCam: transition=Follow — the death shot takes over at once and eases in to {Label(profile)}, carried with the body as it moves " +
+                  $"(the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed): the look-at point and the eye keep up with the fall. " +
+                  "Once a second while the body moves: how far the look-at trails the shot."
+                : $"DuelCam: transition=Default — the death shot takes over at once and eases in to {Label(profile)}; its springs follow the body " +
+                  $"(look-at {DeathShotSolver.EntryLookSmoothTime:0.0#} s for the first {DeathShotSolver.EntrySeconds:0.#} s, then {DeathShotSolver.LookSmoothTime:0.0#} s, at most {DeathShotSolver.MaxLookSpeed:0} m/s): a fast fall is answered a moment late.");
+        }
         solver.Begin(eye, look, rendered, recall);
         state = State.Running;
         shotTime = 0f;
@@ -647,10 +591,10 @@ public sealed unsafe class DeathShotDirector : IDisposable
         lastSettled = lastPulled = false;
         lastPops = 0;
         lastGrabbed = false;
-        lastFocusing = false;
-        focusFrames = focusInside = 0;
-        focusWorst = focusFarthest = 0f;
-        focusFrom = float.NaN;
+        lagFrames = secondFrames = 0;
+        lagSum = lagMost = secondLagMost = secondLagSum = secondEyeLagMost = secondCarried = 0f;
+        lagReported = false;
+        nextLagLogAt = Environment.TickCount64 + LagLogMs;
         haveLastOut = false;
         last = default;
         lastExpect = false;
@@ -766,7 +710,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             AllowBelowGround = config.DuelDeathShotBelowGround,
             Grabbed = bodyGrabbed(),
             GrabbedFraming = config.DuelDeathShotGrabbed,
-            FrameFall = fallFramed ? null : transition?.FramesFall,
+            Follow = transition == DeathShotTransition.Follow,
         });
 
         // This death's angle from the facing, for RememberAngle (while the turn to a remembered angle is under way
@@ -1047,7 +991,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
                 ? $"DeathShot: the body is held at {t:0.0} s — framed as a held body ({Label(o.Shot)}) until it is let go and lies still."
                 : $"DeathShot: the body lies still again at {t:0.0} s — back to {Label(o.Shot)}.");
         }
-        ReportFocus(in o, t);
+        ReportTransition(in o, t);
 
         if (o.TerrainPops > lastPops)
             log.Info($"DeathShot: the eye was inside terrain at {t:0.0} s and was put on its surface ({o.TerrainPops} so far).");
@@ -1094,52 +1038,41 @@ public sealed unsafe class DeathShotDirector : IDisposable
         ResetWindow();
     }
 
-    /// <summary>The Focused transitions' lines (<c>transition=Focused</c> / <c>transition=FocusedSelf</c>): when it
-    /// starts framing the fall, once a second while it does (the space the fall takes up, the frame, whether the whole
-    /// body is in it), and when it hands over to the shot.</summary>
-    private void ReportFocus(in DeathShotOutput o, float t)
+    /// <summary>
+    /// The death transition's lines (<c>DuelCam: transition=Default</c> / <c>transition=Follow</c>): how far the
+    /// look-at point trails where the shot wants it (its subject) while the body moves (not at rest, not held). With
+    /// Follow once a second (the mean and the most of that second, the eye's most, how far the camera was carried with
+    /// the body); for either, a summary when the body comes to rest, to compare the two in the log.
+    /// </summary>
+    private void ReportTransition(in DeathShotOutput o, float t)
     {
-        var distance = Vector3.Distance(o.Eye, o.LookAt);
-        var framing = transition?.FramesFall ?? FallFraming.Whole;
-        var tag = $"DuelCam: transition={framing.Kind}";
-        if (o.Focusing)
+        var tag = $"DuelCam: transition={DeathShotTransitions.Label(transition)}";
+        var now = Environment.TickCount64;
+        if (!o.Holding && !o.Grabbed)
         {
-            focusFrames++;
-            if (o.BodyReach <= 1f) focusInside++;
-            focusWorst = MathF.Max(focusWorst, MathF.Min(o.BodyReach, 99f));
-            focusFarthest = MathF.Max(focusFarthest, distance);
-            var now = Environment.TickCount64;
-            if (!lastFocusing)
-            {
-                focusFrom = o.FallFrom;
-                log.Info($"{tag} — framing the fall from {t:0.0} s: envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} " +
-                         $"(span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m: the standing body down to the ground, and the ground in front and behind widening with the fall " +
-                         $"to {framing.FootprintReach:0.0#} × its height" +
-                         (framing.Forgets ? $"; what the body has left is let go after {framing.Memory:0.0} s" : "; it only ever grows") +
-                         $"), until the body rests; then {Label(o.Shot)}. " +
-                         (float.IsFinite(o.FallFrom)
-                             ? $"The distance widens from the camera's {o.FallFrom:0.00} m at the death as the fall goes, all the way to the fit once the head is " +
-                               $"{framing.WidensOver:0.0#} × the height down or the hips have moved that far: a close camera is not first pulled back."
-                             : "No camera to start from: the fit at once.") +
-                         (framing.Forgets ? $" The player's own body alone, tight (inside {framing.SafeFrame:0.00} of the frame, the shot's lens {Degrees(o.GoalFov):0.0}°): the opponent is ignored." : ""));
-                nextFocusLogAt = now + FocusLogMs;
-            }
-            else if (now >= nextFocusLogAt)
-            {
-                nextFocusLogAt = now + FocusLogMs;
-                log.Info($"{tag} {t:0.0} s — envelope top={o.EnvelopeTop:0.00} bottom={o.EnvelopeBottom:0.00} (span {o.EnvelopeTop - o.EnvelopeBottom:0.00} m, the fall {o.FallProgress * 100f:0}% of the way); " +
-                         $"frame: eye {distance:0.00} m from the look-at, lens {Degrees(o.Fov):0.0}°, body reach {o.BodyReach:0.00} of the way to the edge " +
-                         $"({(o.BodyReach <= 1f ? "all of it in the picture" : "PART OF IT OUT")}); in the picture on {focusInside} of {focusFrames} frames so far.");
-            }
+            lagReported = false;
+            lagFrames++;
+            lagSum += o.LookLag;
+            lagMost = MathF.Max(lagMost, o.LookLag);
+            secondFrames++;
+            secondLagSum += o.LookLag;
+            secondLagMost = MathF.Max(secondLagMost, o.LookLag);
+            secondEyeLagMost = MathF.Max(secondEyeLagMost, Vector3.Distance(o.Eye, o.GoalEye));
+            secondCarried += o.Carried;
         }
-        else if (lastFocusing)
+        else if (o.Holding && !lagReported && lagFrames > 0)
         {
-            fallFramed = true;
-            var why = o.Reason == "settled" ? "the body rests" : o.Grabbed ? "the body is grabbed" : "no longer asked for";
-            log.Info($"{tag} ends at {t:0.0} s ({why}) — the whole body was in the picture on {focusInside} of {focusFrames} frames " +
-                     $"({(focusFrames > 0 ? 100f * focusInside / focusFrames : 100f):0.0}%), farthest reach {focusWorst:0.00}, the eye at most {focusFarthest:0.00} m from the look-at ({(float.IsFinite(focusFrom) ? $"{focusFrom:0.00} m" : "no camera")} at the death); easing to {Label(o.Shot)}.");
+            lagReported = true;
+            log.Info($"{tag}: the body rests at {t:0.0} s — while it moved the look-at trailed the shot by {lagSum / lagFrames:0.00} m on average, " +
+                     $"at most {lagMost:0.00} m ({lagFrames} frames).");
         }
-        lastFocusing = o.Focusing;
+        if (transition != DeathShotTransition.Follow || now < nextLagLogAt) return;
+        nextLagLogAt = now + LagLogMs;
+        if (secondFrames == 0) return;
+        log.Info($"{tag} {t:0.0} s — look-at {secondLagSum / secondFrames:0.00} m off the shot's subject on average in the last second, at most {secondLagMost:0.00} m; " +
+                 $"eye at most {secondEyeLagMost:0.00} m off its goal; carried {secondCarried:0.00} m with the body.");
+        secondFrames = 0;
+        secondLagSum = secondLagMost = secondEyeLagMost = secondCarried = 0f;
     }
 
     private void ResetWindow()

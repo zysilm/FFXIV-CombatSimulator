@@ -89,18 +89,17 @@ public partial class MainWindow
                    "Ground line close / full body: low, the body on the bottom edge of the picture, the surroundings above it.\n" +
                    "Changing it while you are down eases the camera over to the new shot.");
 
-        var transition = Array.IndexOf(DeathShotTransitions.Choices, config.DuelDeathShotTransition);
+        // (A saved transition that has been removed reads as Default.)
+        var transition = Array.IndexOf(DeathShotTransitions.Choices, DeathShotTransitions.Of(config.DuelDeathShotTransition));
         ImGui.SetNextItemWidth(CameraItemWidth());
-        if (PresetCombo("Death transition##duelcam", DeathShotTransitions.Labels, Math.Max(0, transition), out var pickedTransition))
+        if (PresetCombo("Death transition##duelcam", DeathShotTransitions.Labels, transition, out var pickedTransition))
         {
             config.DuelDeathShotTransition = DeathShotTransitions.Choices[pickedTransition];
             config.Save();
         }
-        HelpMarker("How the camera goes from the fight to the death shot when you go down.\n" +
-                   "Default: the death shot takes over at once and moves in to its shot.\n" +
-                   "Focused: it takes over at once, but keeps your whole body in the picture while it falls, with room around it, then moves in once you lie still.\n" +
-                   "Focused (self): the same, framed tighter on your own body only: it fills the picture and the enemy is left out.\n" +
-                   "Delayed: the fight camera stays until the death pose holds (the death animation in its loop, or the ragdoll at rest), then the death shot takes over.");
+        HelpMarker("How the camera goes from the fight to the death shot when you go down. Both take over at once and move in to the same shot.\n" +
+                   "Default: the camera eases after your body, a moment behind a fast fall.\n" +
+                   "Follow: the camera moves with your body as it falls, without the delay; once you lie still it is the same as Default.");
 
         var grabbed = (int)config.DuelDeathShotGrabbed;
         ImGui.SetNextItemWidth(CameraItemWidth());

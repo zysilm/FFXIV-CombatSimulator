@@ -10,8 +10,9 @@ internal struct Cam
     public Vector3 Eye, LookAt, BaseEye, GoalEye, GoalLookAt;
     public float Fov;
     public bool Cut, Holding, PulledIn, HasDiagnostics;
-    /// <summary>The Focused transition framed the fall on this frame.</summary>
-    public bool Focusing;
+    /// <summary>How far the damped look-at point is from the shot's goal (m), and how far Follow carried the camera
+    /// with the body this frame (m).</summary>
+    public float LookLag, Carried;
     public PoseClass Pose;
     public DeathShotProfile Shot;
     public int ShotChanges, Pops;
@@ -38,6 +39,17 @@ internal readonly record struct StartCamera(Vector3 Eye, Vector3 LookAt, float F
         const float distance = 5f;
         return new StartCamera(p.Chest + DeathShotMath.OrbitDirection(azimuth, elevation) * distance, p.Chest, DefaultFov, azimuth, elevation, distance);
     }
+
+    /// <summary>A close duel camera at the death (the Duel "Distance" slider near its closest): 2.2 m from the chest,
+    /// 10° above, lens 0.72.</summary>
+    public static StartCamera Near(Trajectory t, int k)
+    {
+        var p = t.Points(t.Frames[0].Runtime);
+        var azimuth = k * MathF.PI / 4f;
+        const float elevation = 10f * MathF.PI / 180f;
+        const float distance = 2.2f;
+        return new StartCamera(p.Chest + DeathShotMath.OrbitDirection(azimuth, elevation) * distance, p.Chest, 0.72f, azimuth, elevation, distance);
+    }
 }
 
 internal static class Runners
@@ -51,9 +63,10 @@ internal static class Runners
 
     /// <summary>The new solver over a trajectory, fed what the plugin would read (bones, then ragdoll bodies).
     /// <paramref name="yaw"/>: the player's orbit over time (none = no input); <paramref name="grabbed"/>: the body
-    /// is told to be held all the way (the recordings have no grabs: this is the held framing on a falling body).</summary>
+    /// is told to be held all the way (the recordings have no grabs: this is the held framing on a falling body);
+    /// <paramref name="follow"/>: the death transition Follow.</summary>
     public static Cam[] New(Trajectory t, RecordedWorld world, StartCamera start, DeathShotProfile profile, out float bodyScale, bool oldSourceAtSwitch = true, bool belowGround = false,
-        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, FallFraming? frameFall = null)
+        Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, bool follow = false)
     {
         var solver = new DeathShotSolver(world);
         // A remembered angle is from the body's facing at death, as the plugin stores it.
@@ -74,13 +87,13 @@ internal static class Runners
                 PreviousSourceExtra = switching ? f.Bone.Skip(CoreBones).ToArray() : null,
                 Dt = f.Dt, Points = t.Points(f.Runtime), Extra = extra, PhysicsStarted = f.PhysicsStarted, ExpectRagdoll = true,
                 Profile = profile, Aspect = Aspect, UserSize = 1f, AllowBelowGround = belowGround,
-                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level, FrameFall = frameFall,
+                UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = grabbed.HasValue, GrabbedFraming = grabbed ?? DeathShotGrabbedFraming.Level, Follow = follow,
             });
             cams[i] = new Cam
             {
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
                 Eye = o.Eye, LookAt = o.LookAt, Fov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
-                Holding = o.Holding, Focusing = o.Focusing, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
+                Holding = o.Holding, LookLag = o.LookLag, Carried = o.Carried, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
                 ShotChanges = o.ShotChanges, Pops = o.TerrainPops,
                 Event = o.ShotChanged ? $"{f.Time:F1}s {o.Reason} -> {o.Shot} [{o.Pose}]" : null,
             };

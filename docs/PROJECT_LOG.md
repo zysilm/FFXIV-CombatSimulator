@@ -126,7 +126,7 @@
 
 ### 自动死亡镜头（2026-11-22，用户裁决；当天晚些时候更正）
 
-- **Focused / Focused (self) 收紧后退（用户，2026-12-06，分支 `feat/duel-camera-distance`）**：Duel 的 Distance 拉近后，死亡时不再先从约 2.2 m 退到约 4 m 再推近。地面留白 0.75 → 0.25 × 身高，且随“倒下进度”展开（头顶下降或髋水平移动 ÷ 0.75 × 身高）；拟合要的距离比死亡时相机远时只放出进度那么多（`d = 起始 + (拟合 − 起始) × 进度`）。两种 Focused 都改，Default / Delayed 逐位不变（6984 次运行哈希相同）。离线：近机位（2.2 m）开头 2 s 平均后退 1.35–1.90 → 0.61–0.73 m，代价是倒下期间全身在画面里下降（整段 85–91% → 68–81%，开头 2 s 60–69% → 16–42%）；远机位（5 m）全身在画面里差 ≤ 1 个点。僵直倒、被击飞仍会退 1.8–3 m（L 形 / 整段路程）。录像门槛 95% → 94% → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2“收紧后退”。
+- **死亡过渡只留 Default，新增 Follow；Focused / Focused (self) / Delayed 删除（用户，2026-12-06，分支 `feat/duel-camera-distance`）**：Focused 系为把整个倒下的身体框进画面而后退，用户在游戏里看到的是“镜头太远”，df8703b 的收紧后退看不出差别；Delayed 把倒下交给决斗镜头。用户要的是“倒下时镜头别落后”。Follow：取景、距离、档案与 Default 相同，求解器把镜头主体的中心用 0.08 s 的临界阻尼弹簧平滑，这一帧走了多少就把注视点（连同绕它的眼位轨道）先带过去多少，眼位上限加上带走的长度、爬地仍 3 m/s；身体静止 / 被抓 / 换档案时不带，静止后与 Default 相同。存的数字 Default 0、Follow 4；旧的 1 / 2 / 3 不改写、读时当 Default（`DeathShotTransitions.Of`）。三者的代码（`FallEnvelope`、`DeathRestGate`、`IDeathShotTransition`、`TransitionLetsBegin`、决斗镜头的 `DeathShotHoldsOff`、`retreat` 测试等）同批删除。Default 逐位不变（13968 次运行），Duel digest 不变。离线：录像注视点平均落后 0.155–0.242 → 0.044–0.073 m（时间落后约 0.5 → 0.08 s），头 / 髋在画面里不降，静止后 0 次与 Default 差 > 5 cm；代价是眼位最快约 12 m/s（Default 约 6）、远机位一条录像 1 次眼位被放到地形上 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2。
 - **死亡镜头：被抓机位改回原距离、只调竖直位置；新增五个档案（用户，2026-11-22 夜）**：被抓机位的距离和镜头恢复到 `b2f76d7` 之前（胸到头，0.95 m 画面高 → 静止挂着约 1.5 m），只把画面下移到头顶在画面高 91%（`ShotAnchor.HeadTop`），“从头顶到大腿中部贴合距离”作废。新增 Level close / High close / High full body / Ground line close / Ground line full body（存的数字 15–19）；Ground line 两个按身体最低的投影点把身体放在画面底边（`ShotAnchor.Lowest`），不推近；五个都不受 Allow below ground 影响；原三个档案逐位不变 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§6.1。
 - **记住上一次死亡的水平角度（用户，2026-11-22 夜）**：死亡镜头结束时把“镜头方位 − 死亡时角色的朝向”存进配置（`DuelDeathShotAngle`，一个值，跨会话）；下一次死亡从相机当前方位沿较短的弧平滑转到“朝向 + 记住的角度”（1.2 s 起，峰值 ≤ 150°/s），与高度 / 距离的缓动同时。**在重置时记录**：`Stop` 的最开头先存，早于释放相机；存的路径：重置 / 重开一场、停止模拟、复活、换相机模式、私有场景接管、卸载；换图、登出、出错、读不到身体时不存。只在玩家这次确实转过相机（或用的就是记住的角度）时存；被抓期间转的不计入。转的过程中玩家拖动 → 取消剩下的转动、只跟手。没有记住的角度 → 与之前逐位相同。Duel Camera 折叠栏有一个只在有值时出现的 **Forget angle** 按钮 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.1。
 - **水平方向归玩家（用户，2026-11-22 夜，游戏内试过侧向偏好之后）**：Duel 死亡镜头不再选边。方位 = 倒下那一刻相机的方位 + 玩家的左右拖动（游戏相机自己的 yaw 的逐帧变化，一比一、不加弹簧不限速）；开始、静止、姿态变化、被抓、被挡时程序都不改方位。程序只管注视点（档案的主体）、仰角、距离，全部缓动；上下拖动仍锁定，滚轮改远近。视线被墙挡住时不换侧，沿原方向收近并放宽视角，挡的东西没了再缓回去。**选边的整套机制（候选侧、滞后、偏好、静止时重选、被挡换边、回退）和 “Side preference” 下拉同批删除**（设置 `DuelDeathShotSide` 退役）。档案只剩三个，按主体 / 距离 / 高度区分：**Low close**（原 Low three-quarter，数值不变，存的数字仍是 1）、Low on the face、Low full body；只在方向上不同的 Hips up to the face / Low from the feet / Low from behind 删除；**Auto 删除**（它只在方向不同的档案之间挑，方向归玩家后无事可做），默认 Low close。旧值迁移：Hips up to the face → Low on the face，其余 → Low close。被抓机位的主体改为**头顶到大腿中部**（注视点在两端中间，约下胸 / 腹部；距离按这段范围贴合，头顶上方只留正常的头部空间），被抓时方位同样归玩家 → [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§5、§6.1。下面几条里凡是讲选边、换边、侧向偏好、Auto、六个档案的，以这一条为准。
@@ -203,6 +203,7 @@
 
 ### 流程
 
+- 2026-12-06：**“倒下时把整个身体框住”靠后退来实现，用户看到的只是“镜头太远”。** Focused / Focused (self) 离线指标（全身在画面里 44% → 96%）很好看，游戏里却被否决；df8703b 的收紧后退（近机位开头 2 s 后退 1.9 → 0.7 m）在游戏里看不出差别。用户在意的是“镜头落后于倒下”，不是“身体是否完整在画面里”：先问清楚观感上的问题是什么，再选指标；同一个问题换参数收紧不如换机制（Follow：带着走而不是退远）。
 - 2026-11-22：**用户没有明确答复的建议不是裁决，更不是删除现有功能的依据。** 自动死亡镜头“取代 Directed 死亡构图”只是协调者提的方案，用户没有说过同意；据此删掉了用户在用的构图、控件和设置（保存的值也在插件保存时被清掉），用户进游戏后要求全部恢复。删除或替换现有功能之前，要有用户对“删掉 X”这件事本身的明确答复；新功能先并存（放在新的模式 / 选项下），等用户看过再谈替换。
 - 2026-11-22：**倒下那一刻无法预知脸和身体最后朝哪边，所以镜头自动选边只能是“先摆好、再纠正”。** 自动死亡镜头先后做过：开始时按身体正面选边、静止时重选；“能不动就不动、要动取最近”；按脸的朝向选（Side preference，脸取自头骨相对绑定姿态的旋转）。离线指标每一版都达标（静止时脸在相机一侧 87–91%、无硬切、换边缓动），用户在游戏里的结论是“不太行”：相机先摆好一个位置，身体落定后又转过去纠正，不流畅。布娃娃的最终姿态取决于之后几秒的物理，开头任何一次选择都是猜。结论：水平方向交给玩家（现行决定见 §2“自动死亡镜头”第一条），程序只做不需要预知的事（跟主体、仰角、距离）。不要再做“预测最终朝向”或“静止后自动转到正面 / 脸”的方案；要做也只能是玩家主动触发的动作。
 - 2026-11-22：克隆角色的外观必须取正在渲染的 Human（`Customize` + `EquipmentModels`），不能用 `CopyFromCharacter` 复制的游戏数据：Glamourer 只改渲染模型，换种族时克隆会变回换装前的真实角色；同步判断“绘制对象 N 帧没变”不核对结果。分离部件、护甲克隆同一条路径。
@@ -373,7 +374,7 @@
 
 ### 2026-12-06 批次
 
-- [ ] **死亡过渡收紧后退**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → Death transition 选 Focused (self) 或 Focused；Distance 拉近）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2“收紧后退”、§11 第 10 条：倒下那一刻镜头不先大幅拉远，随倒下逐步放出；日志开始行 `The distance widens from the camera's D m at the death …`，每秒行 `the fall P% of the way`，结束行 `the eye at most E m from the look-at (D m at the death)`（E − D 以前约 1.8 m）。倒得远时身体可能短暂贴边或出画（用户已接受）；看僵直倒、被击飞时是否仍明显后退。
+- [ ] **死亡过渡 Follow**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Death transition** 选 Follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2、§11 第 10 条：下拉只有 Default / Follow，以前选过 Focused / Delayed 的显示并按 Default 工作；快速倒下、被击飞时镜头和身体一起走、身体不先滑到画面边上；取景远近与 Default 相同；静止后画面与 Default 一样；无跳、抽动的尸体画面不抖；斜坡上身体朝相机倒时眼位是否往坡上退得难看。日志 `DuelCam: transition=Follow …` 每秒一行 `look-at M m off the shot's subject`（约 0.1 m），静止行 `trailed the shot by M m on average`，可与 Default 的静止行对照。
 
 ## 5. 搁置与未完成
 
