@@ -4,9 +4,9 @@
     "net10.0-windows7.0": {
       "AdvancedRagdoll": {
         "type": "Direct",
-        "requested": "[0.1.0-beta.7, )",
-        "resolved": "0.1.0-beta.7",
-        "contentHash": "b/2ZrYPUHNLYAuyl50eVV/61aNCb4++UQ/zFGDQJnuo+DCjfNqNWKpuzNPSK0+wA2kW+oSPhaAkkbENgRwz1Dw==",
+        "requested": "[0.1.0-beta.8, )",
+        "resolved": "0.1.0-beta.8",
+        "contentHash": "neg/XeigqMt8UpcJ5p/luAZYDwr2USy2p1PI0WCiJuFxXU2qLqe4/XYtXdNXi5ud4R0Us2sg61vul1JQpS+0Mg==",
         "dependencies": {
           "BepuPhysics": "[2.5.0-beta.22]"
         }
