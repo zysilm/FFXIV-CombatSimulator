@@ -27,10 +27,10 @@ public partial class Configuration
     /// framing's angle.)</summary>
     public Camera.DeathShots.DeathShotProfile DuelDeathShot { get; set; } = Camera.DeathShots.DeathShotProfile.LowClose;
 
-    /// <summary>"Death transition": how the camera goes from the fight to the death shot — at once (Default), at once
-    /// but keeping the whole falling body in the picture until it rests (Focused; Focused (self) framed tighter on the
-    /// body alone), or only once the death pose holds, the fight camera keeping the picture meanwhile (Delayed). The
-    /// saved numbers: Default 0, Focused 1, Delayed 2, Focused (self) 3. Read at each death.</summary>
+    /// <summary>"Death transition": how the death shot keeps up with the falling body — its springs follow it
+    /// (Default), or the camera is carried with it as it moves (Follow); the same shot either way. The saved numbers:
+    /// Default 0, Follow 4. 1, 2 and 3 (Focused, Delayed, Focused (self), removed on 2026-12-06) are left as saved
+    /// and read as Default (<see cref="Camera.DeathShots.DeathShotTransitions.Of"/>). Read at each death.</summary>
     public Camera.DeathShots.DeathShotTransition DuelDeathShotTransition { get; set; } = Camera.DeathShots.DeathShotTransition.Default;
 
     /// <summary>"Allow below ground": the low shots keep their from-below placement on a body on the ground, with the

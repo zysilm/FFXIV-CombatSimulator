@@ -190,22 +190,23 @@ internal static class MetricRun
     {
         var usable = all.Where(t => t.Humanoid && t.Frames.Length >= 2).ToList();
         var profiles = DeathShotProfiles.Choices;
-        var lines = new string[usable.Count * 8 * profiles.Length];
+        // Eight start azimuths from the far start camera (k 0..7) and eight from the near one (k 8..15).
+        var lines = new string[usable.Count * 16 * profiles.Length];
         Parallel.For(0, usable.Count, i =>
         {
             var t = usable[i];
             var world = new RecordedWorld(t);
             for (var pi = 0; pi < profiles.Length; pi++)
-            for (var k = 0; k < 8; k++)
+            for (var k = 0; k < 16; k++)
             {
                 var h = 14695981039346656037UL;
                 void Mix(float v) { h = (h ^ BitConverter.SingleToUInt32Bits(v)) * 1099511628211UL; }
-                var cams = Runners.New(t, world, StartCamera.For(t, k), profiles[pi], out _);
+                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _);
                 foreach (var c in cams)
                 {
                     Mix(c.Eye.X); Mix(c.Eye.Y); Mix(c.Eye.Z); Mix(c.LookAt.X); Mix(c.LookAt.Y); Mix(c.LookAt.Z); Mix(c.Fov);
                 }
-                lines[(i * profiles.Length + pi) * 8 + k] = $"{t.Name}/{profiles[pi]}|{k}|{h:X16}|{cams.Length}";
+                lines[(i * profiles.Length + pi) * 16 + k] = $"{t.Name}/{profiles[pi]}|{k}|{h:X16}|{cams.Length}";
             }
         });
         if (save != null)
