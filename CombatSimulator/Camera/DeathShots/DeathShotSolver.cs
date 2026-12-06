@@ -48,7 +48,7 @@ public struct DeathShotInput
     public bool Grabbed;
     /// <summary>The option "When grabbed".</summary>
     public DeathShotGrabbedFraming GrabbedFraming;
-    /// <summary>The death transition <see cref="DeathShotTransition.Follow"/>: the camera (look-at point and eye alike)
+    /// <summary>The death transitions <see cref="DeathShotTransition.Follow"/> and <see cref="DeathShotTransition.ZoomFollow"/>: the camera (look-at point and eye alike)
     /// is carried with the body as it moves, so the shot's springs only ease the framing, not the body's own motion
     /// (<see cref="DeathShotSolver.FollowSmoothTime"/>). Not while the body is held at rest, nor while it is grabbed.
     /// False: the shot as it has always been (bit for bit).</summary>

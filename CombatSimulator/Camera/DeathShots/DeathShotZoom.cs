@@ -13,7 +13,8 @@ namespace CombatSimulator.Camera.DeathShots;
 /// look-at point untouched, with only the lens changed so the body from the top of the head to the knees fills the
 /// picture's safe frame. A body that is far or small is zoomed in on (a narrower lens); one that overfills the
 /// picture gets a wider lens, but never much wider than Default's own. Game-free: it reads the solver's output and
-/// the bones, and hands back a vertical FoV.
+/// the bones, and hands back a vertical FoV. <see cref="DeathShotTransition.ZoomFollow"/> (§5.4) is this same lens fed
+/// Follow's output instead of Default's: below, "Default" reads as whichever camera it is fed.
 ///
 /// The zoom is about the view axis (the camera does not move), so a body away from the middle of the picture (the
 /// ground-line shots put it on the bottom edge) can only be zoomed in on until its far end reaches the safe frame.

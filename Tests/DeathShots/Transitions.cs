@@ -174,13 +174,18 @@ internal static partial class Transitions
     {
         failures = 0;
         Console.WriteLine("death transition — unit checks");
-        Check("saved numbers: Default 0, Follow 4, Zoom 5; the dropdown is Default, Follow, Zoom",
-            (int)DeathShotTransition.Default == 0 && (int)DeathShotTransition.Follow == 4 && (int)DeathShotTransition.Zoom == 5 &&
-            DeathShotTransitions.Choices.SequenceEqual(new[] { DeathShotTransition.Default, DeathShotTransition.Follow, DeathShotTransition.Zoom }) &&
-            DeathShotTransitions.Labels.SequenceEqual(new[] { "Default", "Follow", "Zoom" }) &&
-            DeathShotTransitions.Of(DeathShotTransition.Zoom) == DeathShotTransition.Zoom && DeathShotTransitions.Label(DeathShotTransition.Zoom) == "Zoom");
+        Check("saved numbers: Default 0, Follow 4, Zoom 5, Zoom follow 6; the dropdown is Default, Follow, Zoom, Zoom follow",
+            (int)DeathShotTransition.Default == 0 && (int)DeathShotTransition.Follow == 4 && (int)DeathShotTransition.Zoom == 5 && (int)DeathShotTransition.ZoomFollow == 6 &&
+            DeathShotTransitions.Choices.SequenceEqual(new[] { DeathShotTransition.Default, DeathShotTransition.Follow, DeathShotTransition.Zoom, DeathShotTransition.ZoomFollow }) &&
+            DeathShotTransitions.Labels.SequenceEqual(new[] { "Default", "Follow", "Zoom", "Zoom follow" }) &&
+            DeathShotTransitions.Of(DeathShotTransition.Zoom) == DeathShotTransition.Zoom && DeathShotTransitions.Label(DeathShotTransition.Zoom) == "Zoom" &&
+            DeathShotTransitions.Of(DeathShotTransition.ZoomFollow) == DeathShotTransition.ZoomFollow && DeathShotTransitions.Label(DeathShotTransition.ZoomFollow) == "Zoom follow");
+        Check("which transitions carry the camera with the body (Follow, Zoom follow) and which fit the lens (Zoom, Zoom follow)",
+            DeathShotTransitions.Choices.Select(DeathShotTransitions.Follows).SequenceEqual(new[] { false, true, false, true }) &&
+            DeathShotTransitions.Choices.Select(DeathShotTransitions.Zooms).SequenceEqual(new[] { false, false, true, true }) &&
+            !DeathShotTransitions.Follows((DeathShotTransition)7) && !DeathShotTransitions.Zooms((DeathShotTransition)7));
         Check("the removed transitions (saved 1 Focused, 2 Delayed, 3 Focused (self)) and anything unknown read as Default",
-            new[] { 1, 2, 3, 6, 7, -1 }.All(v => DeathShotTransitions.Of((DeathShotTransition)v) == DeathShotTransition.Default) &&
+            new[] { 1, 2, 3, 7, 8, -1 }.All(v => DeathShotTransitions.Of((DeathShotTransition)v) == DeathShotTransition.Default) &&
             DeathShotTransitions.Of(DeathShotTransition.Follow) == DeathShotTransition.Follow &&
             DeathShotTransitions.Label((DeathShotTransition)1) == "Default" && DeathShotTransitions.Label(DeathShotTransition.Follow) == "Follow");
 

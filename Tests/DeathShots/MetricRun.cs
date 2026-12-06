@@ -187,8 +187,9 @@ internal static class MetricRun
     /// look-at, FoV, bit for bit). <paramref name="save"/> writes the list; <paramref name="against"/> compares with
     /// a saved one: a change that is meant to leave the shots alone must reproduce every run of the saved list.
     /// <paramref name="follow"/>: the same with the death transition Follow (save and compare its own list).
+    /// <paramref name="zoom"/>: with the lens of Zoom (with <paramref name="follow"/>: Zoom follow) handed out.
     /// </summary>
-    public static int Hash(List<Trajectory> all, string? save, string? against, bool follow = false)
+    public static int Hash(List<Trajectory> all, string? save, string? against, bool follow = false, bool zoom = false)
     {
         var usable = all.Where(t => t.Humanoid && t.Frames.Length >= 2).ToList();
         var profiles = DeathShotProfiles.Choices;
@@ -203,7 +204,7 @@ internal static class MetricRun
             {
                 var h = 14695981039346656037UL;
                 void Mix(float v) { h = (h ^ BitConverter.SingleToUInt32Bits(v)) * 1099511628211UL; }
-                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _, follow: follow);
+                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _, follow: follow, zoom: zoom);
                 foreach (var c in cams)
                 {
                     Mix(c.Eye.X); Mix(c.Eye.Y); Mix(c.Eye.Z); Mix(c.LookAt.X); Mix(c.LookAt.Y); Mix(c.LookAt.Z); Mix(c.Fov);
@@ -214,7 +215,7 @@ internal static class MetricRun
         if (save != null)
         {
             File.WriteAllLines(save, lines);
-            Console.WriteLine($"{lines.Length} runs (every shot{(follow ? ", Follow" : "")}) saved to {save}");
+            Console.WriteLine($"{lines.Length} runs (every shot{(follow ? ", Follow" : "")}{(zoom ? ", Zoom's lens" : "")}) saved to {save}");
             return 0;
         }
         if (against == null)

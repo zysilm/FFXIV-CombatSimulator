@@ -5,26 +5,33 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// The death transition Zoom (docs/DEATH_SHOTS.md §5.3) against Default and Follow: on synthetic falls and over the
-/// recorded deaths (every trajectory × 16 start cameras: 8 azimuths × near / far). Per variant: the head top and
-/// each knee in the picture, the head top to the knees as a part of the frame's height (mean, p10, p90; all frames
-/// and at rest), the lens (least / mean / most), how fast the lens turns (p99 / most, °/s) and how much it shakes
-/// (acceleration p99, reversals), cuts, and how far the eye and the look-at are from Default's (Zoom: must be 0).
+/// The death transitions Zoom (docs/DEATH_SHOTS.md §5.3) and Zoom follow (§5.4) against Default and Follow: on
+/// synthetic falls and over the recorded deaths (every trajectory × 16 start cameras: 8 azimuths × near / far). Per
+/// variant: the head top and each knee in the picture, the head top to the knees as a part of the frame's height
+/// (mean, p10, p90; all frames and at rest), the lens (least / mean / most), how fast the lens turns (p99 / most, °/s)
+/// and how much it shakes (acceleration p99, reversals), how fast the zoom's goal moves and how far the lens is
+/// behind it, how far the look-at trails the shot while the body moves, cuts, and how far the eye and the look-at are
+/// from the camera the variant is built on (Zoom: Default's; Zoom follow: Follow's; both must be 0) and from Follow's.
 ///   dotnet run -c Release -- zoom [--verbose]
 /// </summary>
 internal static partial class Transitions
 {
     // ------------------------------------------------------------------ per-frame record of a run
 
+    /// <summary>One frame: the pose and lens handed out, … , the look-at's lag behind the shot's goal (m) and the lens
+    /// the zoom is heading for (the variants without a zoom: their own lens).</summary>
     private readonly record struct ZoomFrame(Vector3 Eye, Vector3 Look, float Fov, bool Cut, bool Holding, float Dt,
-        BodyPoints P, Vector3 KneeL, Vector3 KneeR, float Scale, bool Fitted);
+        BodyPoints P, Vector3 KneeL, Vector3 KneeR, float Scale, bool Fitted, float LookLag, float Target);
 
     private sealed class ZoomStat
     {
-        public long Frames, Head, KneeL, KneeR, All, Cuts, LensJumps, Reversals, Runs, Fitted, Measured, RestFrames, AllRest;
+        public long Frames, Head, KneeL, KneeR, All, Cuts, LensJumps, Reversals, Runs, Fitted, Measured, RestFrames, AllRest, Moving, Capped;
         public readonly List<float> Span = new(), SpanRest = new(), Clip = new(), ClipRest = new(), Reach = new(), ReachRest = new(), Fov = new(), FovRest = new(), Rate = new(), OwnRate = new(), Accel = new();
-        public float EyeOff, LookOff;
-        public long Differs;
+        /// <summary>While the body moves: the look-at's lag (m), how fast the zoom's goal moves (°/s, as the lens' own
+        /// turn), how far the lens is behind its goal (zoom space: 0.1 ≈ 10 % of the size).</summary>
+        public readonly List<float> Lag = new(), GoalRate = new(), Behind = new();
+        public float EyeOff, LookOff, FollowEyeOff, FollowLookOff;
+        public long Differs, FollowDiffers;
         public double Seconds;
 
         public void Add(ZoomStat o)
@@ -32,16 +39,20 @@ internal static partial class Transitions
             Frames += o.Frames; Head += o.Head; KneeL += o.KneeL; KneeR += o.KneeR; All += o.All; Cuts += o.Cuts; LensJumps += o.LensJumps;
             Reversals += o.Reversals; Runs += o.Runs; Fitted += o.Fitted; Measured += o.Measured; Seconds += o.Seconds; Differs += o.Differs;
             Span.AddRange(o.Span); SpanRest.AddRange(o.SpanRest); Clip.AddRange(o.Clip); ClipRest.AddRange(o.ClipRest); ReachRest.AddRange(o.ReachRest); FovRest.AddRange(o.FovRest); RestFrames += o.RestFrames; AllRest += o.AllRest; Reach.AddRange(o.Reach); Fov.AddRange(o.Fov); Rate.AddRange(o.Rate); OwnRate.AddRange(o.OwnRate); Accel.AddRange(o.Accel);
+            Lag.AddRange(o.Lag); GoalRate.AddRange(o.GoalRate); Behind.AddRange(o.Behind); Moving += o.Moving; Capped += o.Capped; FollowDiffers += o.FollowDiffers;
             EyeOff = MathF.Max(EyeOff, o.EyeOff);
             LookOff = MathF.Max(LookOff, o.LookOff);
+            FollowEyeOff = MathF.Max(FollowEyeOff, o.FollowEyeOff);
+            FollowLookOff = MathF.Max(FollowLookOff, o.FollowLookOff);
         }
     }
 
     /// <summary>A lens that turns faster than this in a frame is counted as a jump (a hard cut of the lens).</summary>
     private const float LensJumpRate = 60f * Deg;
 
-    /// <summary>The numbers of one run, against Default's run on the same body (<paramref name="reference"/>).</summary>
-    private static ZoomStat Measure(ZoomFrame[] run, ZoomFrame[] reference)
+    /// <summary>The numbers of one run, against the run of the camera it is built on, on the same body
+    /// (<paramref name="reference"/>: Default's, or Follow's for Zoom follow), and against Follow's (<paramref name="follow"/>).</summary>
+    private static ZoomStat Measure(ZoomFrame[] run, ZoomFrame[] reference, ZoomFrame[] follow)
     {
         var s = new ZoomStat { Runs = 1 };
         float lastRate = float.NaN;
@@ -85,6 +96,16 @@ internal static partial class Transitions
             s.EyeOff = MathF.Max(s.EyeOff, Vector3.Distance(f.Eye, reference[i].Eye));
             s.LookOff = MathF.Max(s.LookOff, Vector3.Distance(f.Look, reference[i].Look));
             if (f.Eye != reference[i].Eye || f.Look != reference[i].Look) s.Differs++;
+            s.FollowEyeOff = MathF.Max(s.FollowEyeOff, Vector3.Distance(f.Eye, follow[i].Eye));
+            s.FollowLookOff = MathF.Max(s.FollowLookOff, Vector3.Distance(f.Look, follow[i].Look));
+            if (f.Eye != follow[i].Eye || f.Look != follow[i].Look) s.FollowDiffers++;
+            var moving = !f.Holding;
+            if (moving)
+            {
+                s.Moving++;
+                s.Lag.Add(f.LookLag);
+                s.Behind.Add(MathF.Abs(ZoomOf(f.Fov) - ZoomOf(f.Target)));
+            }
             if (i == 0 || f.Dt < 1e-4f) continue;
             var rate = (f.Fov - run[i - 1].Fov) / f.Dt;
             s.Rate.Add(MathF.Abs(rate) / Deg);
@@ -92,7 +113,15 @@ internal static partial class Transitions
             // (As the zoom caps it: in zoom space, at the lens of Default's this frame with last frame's offset.)
             var lastOffset = ZoomOf(run[i - 1].Fov) - ZoomOf(reference[i - 1].Fov);
             var own = ZoomOf(f.Fov) - ZoomOf(reference[i].Fov) - lastOffset;
-            s.OwnRate.Add(MathF.Abs(own) * MathF.Sin(2f * MathF.Atan(MathF.Exp(ZoomOf(reference[i].Fov) + lastOffset))) / f.Dt / Deg);
+            var ownRate = MathF.Abs(own) * MathF.Sin(2f * MathF.Atan(MathF.Exp(ZoomOf(reference[i].Fov) + lastOffset))) / f.Dt / Deg;
+            s.OwnRate.Add(ownRate);
+            if (ownRate >= 0.98f * DeathShotZoom.MaxRate / Deg) s.Capped++;
+            if (moving && !run[i - 1].Holding)
+            {
+                // The goal's own move: the change of its offset from the base camera's lens, as the lens' own turn.
+                var goal = ZoomOf(f.Target) - ZoomOf(reference[i].Fov) - (ZoomOf(run[i - 1].Target) - ZoomOf(reference[i - 1].Fov));
+                s.GoalRate.Add(MathF.Abs(goal) * MathF.Sin(f.Target) / f.Dt / Deg);
+            }
             if (MathF.Abs(rate) > LensJumpRate) s.LensJumps++;
             if (float.IsFinite(lastRate))
             {
@@ -138,7 +167,7 @@ internal static partial class Transitions
             var f = reference[i];
             var (kl, kr) = knees?.Invoke(i) ?? ((Vector3?)f.KneeL, (Vector3?)f.KneeR);
             var fov = zoom.Step(outputs[i], f.P, kl, kr, f.Scale, aspect, 1f, f.Dt);
-            run[i] = f with { Fov = fov, Fitted = zoom.Fitted };
+            run[i] = f with { Fov = fov, Fitted = zoom.Fitted, Target = zoom.TargetFov };
         }
         return run;
     }
@@ -160,7 +189,7 @@ internal static partial class Transitions
             var o = solver.Step(new DeathShotInput { Dt = dt, Points = b.P, Extra = b.Extra, Profile = profile, Aspect = Aspect, UserSize = 1f, Follow = follow });
             outputs[i] = o;
             // (The synthetic bodies carry the knees as their first two extra points.)
-            frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, dt, b.P, b.Extra[0], b.Extra[1], solver.BodyScale, false);
+            frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, dt, b.P, b.Extra[0], b.Extra[1], solver.BodyScale, false, o.LookLag, o.Fov);
         }
         return (frames, outputs);
     }
@@ -176,40 +205,51 @@ internal static partial class Transitions
         var still = StandingBody();
         var lying = LyingStill();
 
-        // Eye and look-at are Default's by construction; the lens moves within its bounds, smoothly.
+        // Eye and look-at are the base camera's by construction (Zoom: Default's; Zoom follow: Follow's); the lens moves
+        // within its bounds, smoothly. A lying body and a body that falls (Follow carries the camera with it).
+        foreach (var follow in new[] { false, true })
         {
+            var (name, baseName) = follow ? ("Zoom follow", "Follow") : ("Zoom", "Default");
             var ok = true;
             float most = 0f, least = float.MaxValue, rate = 0f;
+            foreach (var body in new[] { lying, Topple(+1, 0.8f), KnockedBack() })
             foreach (var profile in DeathShotProfiles.Choices)
             for (var k = 0; k < 8; k++)
             {
-                var (d, o) = RunSyntheticZoom(lying, k * 45f * Deg, profile, false, 2.2f, 6f);
+                var (d, o) = RunSyntheticZoom(body, k * 45f * Deg, profile, follow, 2.2f, 6f);
                 var z = Zoomed(d, o, Aspect);
                 for (var i = 0; i < z.Length; i++)
                 {
                     ok &= z[i].Eye == d[i].Eye && z[i].Look == d[i].Look;
-                    // (The zoom's own turn: the change of its offset from Default's lens.)
-                    if (i > 0) rate = MathF.Max(rate, MathF.Abs(ZoomOf(z[i].Fov) - ZoomOf(d[i].Fov) - ZoomOf(z[i - 1].Fov) + ZoomOf(d[i - 1].Fov)) * MathF.Sin(z[i].Fov) / z[i].Dt);
+                    // (The zoom's own turn: the change of its offset from the base camera's lens, in degrees as the zoom
+                    // caps it: at the lens of the base camera's this frame with last frame's offset; as Measure.)
+                    if (i > 0)
+                    {
+                        var lastOffset = ZoomOf(z[i - 1].Fov) - ZoomOf(d[i - 1].Fov);
+                        rate = MathF.Max(rate, MathF.Abs(ZoomOf(z[i].Fov) - ZoomOf(d[i].Fov) - lastOffset) *
+                                               MathF.Sin(2f * MathF.Atan(MathF.Exp(ZoomOf(d[i].Fov) + lastOffset))) / z[i].Dt);
+                    }
                     most = MathF.Max(most, MathF.Tan(z[i].Fov * 0.5f) / MathF.Tan(o[i].Fov * 0.5f));
                     least = MathF.Min(least, z[i].Fov);
                 }
             }
-            Check("eye and look-at bit for bit Default's (every shot, 8 azimuths, a lying body)", ok);
-            Check("the lens never narrower than 15°, never wider than ×1.35 of Default's (tan), its own turn never faster than 15°/s (+1%)",
+            Check($"{name}: eye and look-at bit for bit {baseName}'s (every shot, 8 azimuths, a lying, a toppling and a knocked-back body)", ok);
+            Check($"{name}: the lens never narrower than 15°, never wider than ×1.35 of {baseName}'s (tan), its own turn never faster than 15°/s (+1%)",
                 least >= DeathShotZoom.MinFov - 1e-4f && most <= DeathShotZoom.WidenLimit + 1e-3f && rate <= DeathShotZoom.MaxRate * 1.01f,
                 $"narrowest {least / Deg:0.0}°, widest ×{most:0.000}, fastest {rate / Deg:0.0}°/s");
         }
 
-        // Knees not readable: Default's lens, bit for bit.
+        // Knees not readable: the base camera's lens, bit for bit.
+        foreach (var follow in new[] { false, true })
         {
             var ok = true;
             foreach (var profile in DeathShotProfiles.Choices)
             {
-                var (d, o) = RunSyntheticZoom(Topple(+1, 0.8f), 0.7f, profile, false, 2.2f, 4f);
+                var (d, o) = RunSyntheticZoom(Topple(+1, 0.8f), 0.7f, profile, follow, 2.2f, 4f);
                 var z = Zoomed(d, o, Aspect, _ => (null, null));
                 ok &= z.Select(f => f.Fov).SequenceEqual(d.Select(f => f.Fov)) && z.All(f => !f.Fitted);
             }
-            Check("knees not readable: the lens is Default's, bit for bit (every shot)", ok);
+            Check($"{(follow ? "Zoom follow" : "Zoom")}: knees not readable: the lens is {(follow ? "Follow" : "Default")}'s, bit for bit (every shot)", ok);
         }
 
         // A lying body seen from Low close: the body fills more of the frame than with Default's lens, and at rest the
@@ -263,7 +303,7 @@ internal static partial class Transitions
         return failures;
     }
 
-    /// <summary>The synthetic falls: Default, Follow, Zoom side by side.</summary>
+    /// <summary>The synthetic falls: Default, Follow, Zoom, Zoom follow side by side.</summary>
     public static int ZoomSynthetic()
     {
         failures = 0;
@@ -281,22 +321,39 @@ internal static partial class Transitions
         Header();
         foreach (var (name, body) in falls)
         {
-            var stats = new[] { new ZoomStat(), new ZoomStat(), new ZoomStat() };
+            var stats = NewStats();
             foreach (var start in new[] { 2.2f, 3.4f })
             foreach (var profile in profiles)
             for (var k = 0; k < 8; k++)
             {
                 var (d, o) = RunSyntheticZoom(body, k * 45f * Deg, profile, false, start);
-                var (f, _) = RunSyntheticZoom(body, k * 45f * Deg, profile, true, start);
+                var (f, fo) = RunSyntheticZoom(body, k * 45f * Deg, profile, true, start);
                 var z = Zoomed(d, o, Aspect);
-                stats[0].Add(Measure(d, d));
-                stats[1].Add(Measure(f, d));
-                stats[2].Add(Measure(z, d));
+                var zf = Zoomed(f, fo, Aspect);
+                stats[0].Add(Measure(d, d, f));
+                stats[1].Add(Measure(f, d, f));
+                stats[2].Add(Measure(z, d, f));
+                stats[3].Add(Measure(zf, f, f));
+                if (Verbose) Missed(name, profile, start, k, zf, f);
             }
             Rows(name, stats);
-            Gates(name, stats);
+            Gates(name, stats, followSlack: 2.0);
         }
         return failures;
+    }
+
+    /// <summary>--verbose: the frames where the zoomed run loses the head top or a knee that its base camera's lens
+    /// keeps in the picture (when, and how far the lens is from its goal then).</summary>
+    private static void Missed(string name, DeathShotProfile profile, float start, int k, ZoomFrame[] run, ZoomFrame[] reference)
+    {
+        bool All(in ZoomFrame f) => InFrame(f.Eye, f.Look, f.Fov, DeathShotZoom.HeadTopOf(f.P, f.Scale)) && InFrame(f.Eye, f.Look, f.Fov, f.KneeL) && InFrame(f.Eye, f.Look, f.Fov, f.KneeR);
+        var lost = new List<int>();
+        for (var i = 0; i < run.Length; i++)
+            if (!All(run[i]) && All(reference[i])) lost.Add(i);
+        if (lost.Count == 0) return;
+        var worst = lost.MaxBy(i => ZoomOf(run[i].Target) - ZoomOf(run[i].Fov));
+        Console.WriteLine($"      {name}, {DeathShotProfiles.Label(profile)}, start {start} m, azimuth {k * 45}°: {lost.Count} frames lost, " +
+                          $"{lost[0] * run[0].Dt:0.00}–{lost[^1] * run[0].Dt:0.00} s; at {worst * run[0].Dt:0.00} s lens {run[worst].Fov / Deg:0.0}° → target {run[worst].Target / Deg:0.0}° (base {reference[worst].Fov / Deg:0.0}°)");
     }
 
     // ------------------------------------------------------------------ the recordings
@@ -322,13 +379,15 @@ internal static partial class Transitions
             Console.WriteLine($"leg bones, mean length over {count} recordings: " + string.Join(", ", sums.Select((s, j) => $"{names[j]}→{names[j + 1]} {s / count:0.000} m")));
         }
         var profiles = new[] { DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody, DeathShotProfile.LowClose, DeathShotProfile.LowFullBody, DeathShotProfile.LowMidClose, DeathShotProfile.MidClose, DeathShotProfile.HighClose, DeathShotProfile.LowFace };
-        Console.WriteLine($"death transition Zoom — Default, Follow, Zoom over the recorded deaths: {usable.Count} trajectories × 16 start cameras (8 azimuths × near 2.2 m / far 5 m)");
+        Console.WriteLine($"death transitions Zoom, Zoom follow — Default, Follow, Zoom, Zoom follow over the recorded deaths: {usable.Count} trajectories × 16 start cameras (8 azimuths × near 2.2 m / far 5 m)");
         Console.WriteLine("  head / knee L / knee R / all three = frames with the point inside the picture (%); span = head top to knees, vertical, as a part of the frame's height:");
         Console.WriteLine("  mean / p10 / p90 over every frame, and the mean at rest; reach = how far the furthest of the three reaches toward the edge (mean; 1 = the edge);");
         Console.WriteLine("  lens = least / mean / most (°); rate = how fast the lens turns, p99 / most (°/s); accel p99 (°/s²); rev = reversals of the lens a minute;");
-        Console.WriteLine("  jumps = frames the lens turns faster than 60°/s; cuts = cut frames of the pose; eye/look = most distance from Default's (m), and frames that differ at all.");
+        Console.WriteLine("  jumps = frames the lens turns faster than 60°/s; cuts = cut frames of the pose; eye/look = most distance from the base camera's (Default's; Zoom follow: Follow's) (m), and frames that differ at all;");
+        Console.WriteLine("  while the body moves: lag = the look-at behind the shot's goal, mean / p90 (m); goal = how fast the zoom's goal moves, p99 (°/s); behind = the lens behind its goal, mean / p90 (zoom space: 0.10 ≈ 10 % of the size);");
+        Console.WriteLine("  cap = frames the zoom turns at its 15°/s cap (%); vsFollow = most distance of the eye / look-at from Follow's (m), and frames that differ.");
         Header();
-        var totals = new[] { new ZoomStat(), new ZoomStat(), new ZoomStat() };
+        var totals = NewStats();
         foreach (var profile in profiles)
         {
             var bag = new ConcurrentBag<(int V, ZoomStat S)>();
@@ -340,16 +399,19 @@ internal static partial class Transitions
                 {
                     var start = k < 8 ? StartCamera.Near(t, k) : StartCamera.For(t, k - 8);
                     var (d, o) = RunRecorded(t, world, start, profile, false, kl, kr);
-                    var (f, _) = RunRecorded(t, world, start, profile, true, kl, kr);
-                    var z = Zoomed(d, o, Aspect, kl < 0 || kr < 0 ? _ => (null, null) : null);
-                    bag.Add((0, Measure(d, d)));
-                    bag.Add((1, Measure(f, d)));
-                    bag.Add((2, Measure(z, d)));
+                    var (f, fo) = RunRecorded(t, world, start, profile, true, kl, kr);
+                    var noKnees = kl < 0 || kr < 0 ? (Func<int, (Vector3?, Vector3?)>)(_ => (null, null)) : null;
+                    var z = Zoomed(d, o, Aspect, noKnees);
+                    var zf = Zoomed(f, fo, Aspect, noKnees);
+                    bag.Add((0, Measure(d, d, f)));
+                    bag.Add((1, Measure(f, d, f)));
+                    bag.Add((2, Measure(z, d, f)));
+                    bag.Add((3, Measure(zf, f, f)));
                 }
             });
-            var stats = new[] { new ZoomStat(), new ZoomStat(), new ZoomStat() };
+            var stats = NewStats();
             foreach (var (v, s) in bag) stats[v].Add(s);
-            for (var v = 0; v < 3; v++) totals[v].Add(stats[v]);
+            for (var v = 0; v < stats.Length; v++) totals[v].Add(stats[v]);
             Rows(DeathShotProfiles.Label(profile), stats);
             Gates(DeathShotProfiles.Label(profile), stats);
         }
@@ -383,46 +445,61 @@ internal static partial class Transitions
             outputs[i] = o;
             var nan = new Vector3(float.NaN);
             frames[i] = new ZoomFrame(o.Eye, o.LookAt, o.Fov, o.Cut, o.Holding, f.Dt, p,
-                kneeL >= 0 ? f.Runtime[kneeL] : nan, kneeR >= 0 ? f.Runtime[kneeR] : nan, solver.BodyScale, false);
+                kneeL >= 0 ? f.Runtime[kneeL] : nan, kneeR >= 0 ? f.Runtime[kneeR] : nan, solver.BodyScale, false, o.LookLag, o.Fov);
         }
         return (frames, outputs);
     }
 
     // ------------------------------------------------------------------ table
 
-    private static readonly string[] VariantNames = { "Default", "Follow", "Zoom" };
+    private static readonly string[] VariantNames = { "Default", "Follow", "Zoom", "Zoom follow" };
+
+    private static ZoomStat[] NewStats() => VariantNames.Select(_ => new ZoomStat()).ToArray();
 
     private static void Header() =>
-        Console.WriteLine($"  {"",-22} {"variant",-8} {"head/kneeL/kneeR/all %",24} {"span mean/p10/p90",19} {"rest",5} {"clip",5} {"rest",5} {"all@rest",8} {"reach@rest",10} {"lens@rest",9} {"reach",6} {"lens °",17} {"rate °/s",12} {"own",5} {"acc",5} {"rev",5} {"jumps",5} {"cuts",4} {"eye/look m, frames",22}");
+        Console.WriteLine($"  {"",-22} {"variant",-11} {"head/kneeL/kneeR/all %",24} {"span mean/p10/p90",19} {"rest",5} {"clip",5} {"rest",5} {"all@rest",8} {"reach@rest",10} {"lens@rest",9} {"reach",6} {"lens °",17} {"rate °/s",12} {"own",5} {"acc",5} {"rev",5} {"jumps",5} {"cuts",4} {"eye/look m, frames",22} " +
+                          $"{"lag m",11} {"goal",5} {"behind",11} {"cap",4} {"vsFollow m, frames",22}");
 
     private static void Rows(string name, ZoomStat[] stats)
     {
-        for (var v = 0; v < 3; v++)
+        for (var v = 0; v < stats.Length; v++)
         {
             var s = stats[v];
             string Pct(long n) => s.Frames > 0 ? (100.0 * n / s.Frames).ToString("0.0") : "–";
             var minutes = s.Seconds / 60.0;
-            Console.WriteLine($"  {name,-22} {VariantNames[v],-8} {Pct(s.Head),5}/{Pct(s.KneeL),5}/{Pct(s.KneeR),5}/{Pct(s.All),5} " +
+            Console.WriteLine($"  {name,-22} {VariantNames[v],-11} {Pct(s.Head),5}/{Pct(s.KneeL),5}/{Pct(s.KneeR),5}/{Pct(s.All),5} " +
                               $"{Mean(s.Span),5:0.000}/{P(s.Span, 0.1f),5:0.000}/{P(s.Span, 0.9f),5:0.000} {Mean(s.SpanRest),5:0.000} {Mean(s.Clip),5:0.000} {Mean(s.ClipRest),5:0.000} {(s.RestFrames > 0 ? 100.0 * s.AllRest / s.RestFrames : double.NaN),8:0.0} {Mean(s.ReachRest),10:0.00} {Mean(s.FovRest),9:0.0} {Mean(s.Reach),6:0.00} " +
                               $"{(s.Fov.Count > 0 ? s.Fov.Min() : float.NaN),5:0.0}/{Mean(s.Fov),5:0.0}/{Most(s.Fov),5:0.0} {P(s.Rate, 0.99f),5:0.0}/{Most(s.Rate),5:0.0} {Most(s.OwnRate),5:0.0} " +
-                              $"{P(s.Accel, 0.99f),5:0} {(minutes > 0 ? s.Reversals / minutes : 0),5:0.0} {s.LensJumps,5} {s.Cuts,4} {s.EyeOff,7:0.000}/{s.LookOff,6:0.000} {s.Differs,7}");
+                              $"{P(s.Accel, 0.99f),5:0} {(minutes > 0 ? s.Reversals / minutes : 0),5:0.0} {s.LensJumps,5} {s.Cuts,4} {s.EyeOff,7:0.000}/{s.LookOff,6:0.000} {s.Differs,7} " +
+                              $"{Mean(s.Lag),5:0.000}/{P(s.Lag, 0.9f),5:0.000} {P(s.GoalRate, 0.99f),5:0.0} {Mean(s.Behind),5:0.000}/{P(s.Behind, 0.9f),5:0.000} {(s.Frames > 0 ? 100.0 * s.Capped / s.Frames : 0),4:0.0} " +
+                              $"{s.FollowEyeOff,7:0.000}/{s.FollowLookOff,6:0.000} {s.FollowDiffers,7}");
         }
     }
 
-    /// <summary>Zoom's gates: Default's camera exactly; the lens inside its bounds, under its rate, without jumps; the
-    /// head top to the knees filling more of the frame than Default on average; the three points in the picture no
-    /// less often than Default (within a point).</summary>
-    private static void Gates(string name, ZoomStat[] stats)
+    /// <summary>The gates of Zoom (against Default) and of Zoom follow (against Follow): the base camera exactly; the
+    /// lens inside its bounds, under its rate, without jumps; the head top to the knees filling no less of the frame
+    /// than the base camera's lens on average; the three points in the picture no less often than with it (within a
+    /// point). Zoom follow also against Zoom: the three points in the picture no less often (within a point).
+    /// <paramref name="followSlack"/>: the points Zoom follow may fall below Follow in the picture (1; on the synthetic
+    /// falls 2: the crumple in place on the ground-line shots, where Follow's eye keeps closing in after the body lies
+    /// down and the lens' 0.5 s spring trails the widening goal, docs/DEATH_SHOTS.md §5.4).</summary>
+    private static void Gates(string name, ZoomStat[] stats, double followSlack = 1.0)
     {
-        var (d, z) = (stats[0], stats[2]);
         double Frac(long n, ZoomStat s) => s.Frames > 0 ? 100.0 * n / s.Frames : 100.0;
-        Check($"{name}: Zoom's eye and look-at are Default's, every frame", z.Differs == 0 && z.EyeOff == 0f && z.LookOff == 0f);
-        Check($"{name}: Zoom's lens ≥ 15°, its own turn ≤ 15°/s (+1%), no jump, no more cuts than Default",
-            (z.Fov.Count == 0 || z.Fov.Min() >= DeathShotZoom.MinFov / Deg - 1e-3f) && Most(z.OwnRate) <= DeathShotZoom.MaxRate / Deg * 1.01f && z.LensJumps == 0 && z.Cuts <= d.Cuts,
-            $"least {(z.Fov.Count > 0 ? z.Fov.Min() : float.NaN):0.0}°, own turn at most {Most(z.OwnRate):0.0}°/s (with Default's own {Most(z.Rate):0.0}°/s), jumps {z.LensJumps}, cuts {d.Cuts} → {z.Cuts}");
-        Check($"{name}: head top to knees fill no less of the frame than with Default (mean span inside the frame, within 0.01)", Mean(z.Clip) >= Mean(d.Clip) - 0.01f,
-            $"{Mean(d.Clip):0.000} → {Mean(z.Clip):0.000}");
-        Check($"{name}: head top and both knees in the picture no less than 1 point below Default's",
-            Frac(z.All, z) >= Frac(d.All, d) - 1.0, $"{Frac(d.All, d):0.0} → {Frac(z.All, z):0.0}%");
+        Check($"{name}: Zoom follow: head top and both knees in the picture no less than 1 point below Zoom's",
+            Frac(stats[3].All, stats[3]) >= Frac(stats[2].All, stats[2]) - 1.0, $"{Frac(stats[2].All, stats[2]):0.0} → {Frac(stats[3].All, stats[3]):0.0}%");
+        foreach (var (b, z, zoomName, baseName, slack) in new[] { (stats[0], stats[2], "Zoom", "Default", 1.0), (stats[1], stats[3], "Zoom follow", "Follow", followSlack) })
+        {
+            Check($"{name}: {zoomName}'s eye and look-at are {baseName}'s, every frame", z.Differs == 0 && z.EyeOff == 0f && z.LookOff == 0f);
+            Check($"{name}: {zoomName}'s lens ≥ 15°, its own turn ≤ 15°/s (+1%), no jump, no more cuts than {baseName}",
+                (z.Fov.Count == 0 || z.Fov.Min() >= DeathShotZoom.MinFov / Deg - 1e-3f) && Most(z.OwnRate) <= DeathShotZoom.MaxRate / Deg * 1.01f && z.LensJumps == 0 && z.Cuts <= b.Cuts,
+                $"least {(z.Fov.Count > 0 ? z.Fov.Min() : float.NaN):0.0}°, own turn at most {Most(z.OwnRate):0.0}°/s (with {baseName}'s own {Most(z.Rate):0.0}°/s), jumps {z.LensJumps}, cuts {b.Cuts} → {z.Cuts}");
+            Check($"{name}: {zoomName}: head top to knees fill no less of the frame than with {baseName} (mean span inside the frame, within 0.01)", Mean(z.Clip) >= Mean(b.Clip) - 0.01f,
+                $"{Mean(b.Clip):0.000} → {Mean(z.Clip):0.000}");
+            Check($"{name}: {zoomName}: head top and both knees in the picture no less than {slack:0} point{(slack > 1 ? "s" : "")} below {baseName}'s",
+                Frac(z.All, z) >= Frac(b.All, b) - slack, $"{Frac(b.All, b):0.0} → {Frac(z.All, z):0.0}%");
+        }
+        var zf = stats[3];
+        Check($"{name}: Zoom follow's eye and look-at are Follow's, every frame (against the Follow run itself)", zf.FollowDiffers == 0 && zf.FollowEyeOff == 0f && zf.FollowLookOff == 0f);
     }
 }
