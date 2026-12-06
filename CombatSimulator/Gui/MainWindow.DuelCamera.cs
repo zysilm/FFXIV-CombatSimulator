@@ -82,6 +82,8 @@ public partial class MainWindow
                    "Low close: hips to chest, close, from below.\n" +
                    "Low on the face: the head, close, low.\n" +
                    "Low full body: the whole body, from further back, low.\n" +
+                   "Low-mid close: hips to chest, close, a little higher than Low close; on a body lying on the ground the camera stays off the ground.\n" +
+                   "Low-mid full body: the whole body, a little higher than Low full body.\n" +
                    "Mid close: hips to chest, close, from a little above.\n" +
                    "Mid full body: the whole body from a little above.\n" +
                    "High close: hips to chest, close, from above.\n" +

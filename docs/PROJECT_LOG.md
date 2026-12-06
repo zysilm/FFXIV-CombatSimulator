@@ -368,6 +368,7 @@
 ### 2026-12-06 批次
 
 - [ ] **死亡过渡 Follow**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Death transition** 选 Follow）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §5.2、§11 第 10 条：下拉只有 Default / Follow，以前选过 Focused / Delayed 的显示并按 Default 工作；快速倒下、被击飞时镜头和身体一起走、身体不先滑到画面边上；取景远近与 Default 相同；静止后画面与 Default 一样；无跳、抽动的尸体画面不抖；斜坡上身体朝相机倒时眼位是否往坡上退得难看。日志 `DuelCam: transition=Follow …` 每秒一行 `look-at M m off the shot's subject`（约 0.1 m），静止行 `trailed the shot by M m on average`，可与 Default 的静止行对照。
+- [ ] **死亡镜头 Low-mid close / Low-mid full body**（Camera 页签 → Camera mode = Duel → 折叠栏 Duel Camera → **Duel death shot**，在 Low full body 和 Mid close 之间）→ [DEATH_SHOTS.md](DEATH_SHOTS.md) §4、§11 第 11 条：高度是否落在 Low 和 Mid 之间、偏 Low。躺地的尸体：Low-mid close 眼位不再贴地（5 s 汇总 `eye … m above ground` 约 0.25–0.35 m，Low close 约 0.16 m），略俯；Low-mid full body 约 0.4–0.6 m，明显没有 Mid full body 那么俯视。站 / 跪时 Low-mid close 略仰、Low-mid full body 近乎平视。Allow below ground 开着时它们不进地下。原有档案应与以前完全相同。
 
 ## 5. 搁置与未完成
 

@@ -908,11 +908,14 @@ public sealed class DeathShotSolver
         return length > budget ? from + step * (budget / length) : wanted;
     }
 
-    private float FloorAt(Vector3 eye)
+    private float FloorAt(Vector3 eye) => FloorAt(eye, GroundClearance);
+
+    /// <summary>The lowest the eye may be: <paramref name="clearance"/> above the ground under it, <see cref="WaterClearance"/> above water.</summary>
+    private float FloorAt(Vector3 eye, float clearance)
     {
         var from = eye + new Vector3(0f, GroundRayLift, 0f);
         var floor = float.NegativeInfinity;
-        if (world.GroundBelow(from) is { } ground) floor = ground + GroundClearance;
+        if (world.GroundBelow(from) is { } ground) floor = ground + clearance;
         if (world.WaterBelow(from) is { } water) floor = MathF.Max(floor, water + WaterClearance);
         return floor;
     }
@@ -1031,7 +1034,9 @@ public sealed class DeathShotSolver
             eye = aim + away * d;
             // A below-ground shot keeps the recipe's placement: nothing gives way to the ground.
             if (Below(r, el)) break;
-            var floor = FloorAt(eye);
+            // (A shot with its own eye floor keeps the goal's eye that high above the ground: on a body lying on the
+            // ground the elevation gives way sooner, and the eye is not pressed down to the ground.)
+            var floor = r.EyeFloor > 0f ? FloorAt(eye, MathF.Max(GroundClearance, r.EyeFloor * scale)) : FloorAt(eye);
             if (eye.Y >= floor - 1e-4f) break;
             elevationNow = MathF.Asin(Math.Clamp((floor - aim.Y) / d, -1f, 1f));
         }

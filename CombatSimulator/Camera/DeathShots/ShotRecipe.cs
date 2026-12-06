@@ -39,6 +39,10 @@ public enum DeathShotProfile
     MidClose = 22,
     /// <summary>The whole body from a little above.</summary>
     MidFullBody = 23,
+    /// <summary>Hips to chest, close, between Low close and Mid close, nearer Low.</summary>
+    LowMidClose = 24,
+    /// <summary>The whole body, between Low full body and Mid full body, nearer Low.</summary>
+    LowMidFullBody = 25,
 }
 
 /// <summary>The "When grabbed" dropdown.</summary>
@@ -54,14 +58,15 @@ public static class DeathShotProfiles
     public static readonly DeathShotProfile[] Choices =
     {
         DeathShotProfile.LowClose, DeathShotProfile.LowFace, DeathShotProfile.LowFullBody,
+        DeathShotProfile.LowMidClose, DeathShotProfile.LowMidFullBody,
         DeathShotProfile.MidClose, DeathShotProfile.MidFullBody, DeathShotProfile.HighClose, DeathShotProfile.HighFullBody,
         DeathShotProfile.GroundLineClose, DeathShotProfile.GroundLineFullBody,
     };
 
     public static readonly string[] ChoiceLabels =
     {
-        "Low close", "Low on the face", "Low full body", "Mid close", "Mid full body", "High close", "High full body",
-        "Ground line close", "Ground line full body",
+        "Low close", "Low on the face", "Low full body", "Low-mid close", "Low-mid full body", "Mid close", "Mid full body",
+        "High close", "High full body", "Ground line close", "Ground line full body",
     };
 
     public static readonly string[] GrabbedLabels = { "Level", "Slightly above" };
@@ -139,7 +144,10 @@ public sealed record ShotRecipe(
     /// <summary>Where the anchor sits up the frame: 0 = the bottom edge, 1 = the top edge.</summary>
     float AnchorAt = 0.5f,
     /// <summary>With <see cref="ShotAnchor.Lowest"/>: the part of the frame's height the subject may take (0 = <see cref="SafeFrame"/>).</summary>
-    float AnchorSpan = 0f)
+    float AnchorSpan = 0f,
+    /// <summary>The lowest the shot puts the eye above the ground under it, metres (0 = the solver's 10 cm clearance).
+    /// On a body lying on the ground the elevation gives way to it, so the eye is not pressed down to the ground.</summary>
+    float EyeFloor = 0f)
 {
     public const float Deg = MathF.PI / 180f;
 
@@ -160,6 +168,22 @@ public sealed record ShotRecipe(
     public static readonly ShotRecipe LowFullBody = new(DeathShotProfile.LowFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -12f * Deg,
         MinDistance: 1.2f, MaxDistance: 9f);
+
+    /// <summary>Between Low close and Mid close, about 3/8 of the way from Low (docs/DEATH_SHOTS.md §4): hips to chest
+    /// at the same 1.25 m, looking up 8° (−22° + 0.37 × 38°), the eye at least 0.25 m above the ground (Low close's eye
+    /// on a lying body is at 0.16 m, pressed down by the ground; Mid close's at 0.47 m): on a lying body it sits about
+    /// 6.5° above the subject instead of on the ground. Not a low shot: "Allow below ground" does not apply.</summary>
+    public static readonly ShotRecipe LowMidClose = new(DeathShotProfile.LowMidClose, ShotSubject.HipsToChest,
+        Fov: 0.62f, FrameHeight: 0.80f, SafeFrame: 0.85f, Elevation: -8f * Deg,
+        MinDistance: 0.8f, MaxDistance: 4f, Low: false, EyeFloor: 0.25f);
+
+    /// <summary>Between Low full body and Mid full body, about 3/8 of the way from Low: the whole body, as far as it
+    /// takes to keep all of it in the frame, looking down 2° (−12° + 0.38 × 37°), the eye at least 0.38 m above the
+    /// ground (Low full body's eye on a lying body is at 0.16 m, Mid full body's at 0.95 m): on a lying body about 9°
+    /// above it. Not a low shot either.</summary>
+    public static readonly ShotRecipe LowMidFullBody = new(DeathShotProfile.LowMidFullBody, ShotSubject.WholeBody,
+        Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 2f * Deg,
+        MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f);
 
     /// <summary>Hips to chest at Low close's distance, looking down 16°. Not a low shot: "Allow below ground" does
     /// not apply (nor to the high and ground-line shots below).</summary>
@@ -215,6 +239,8 @@ public sealed record ShotRecipe(
     {
         DeathShotProfile.LowFace => LowFace,
         DeathShotProfile.LowFullBody => LowFullBody,
+        DeathShotProfile.LowMidClose => LowMidClose,
+        DeathShotProfile.LowMidFullBody => LowMidFullBody,
         DeathShotProfile.MidClose => MidClose,
         DeathShotProfile.MidFullBody => MidFullBody,
         DeathShotProfile.HighClose => HighClose,

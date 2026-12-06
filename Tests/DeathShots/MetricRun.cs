@@ -87,7 +87,8 @@ internal static class MetricRun
     private static string Short(DeathShotProfile p) => p switch
     {
         DeathShotProfile.LowClose => "Close", DeathShotProfile.LowFace => "Face", DeathShotProfile.LowFullBody => "Full",
-        DeathShotProfile.MidClose => "Mid", DeathShotProfile.MidFullBody => "Mid full", DeathShotProfile.HighClose => "High", DeathShotProfile.HighFullBody => "High full",
+        DeathShotProfile.LowMidClose => "LowMid", DeathShotProfile.LowMidFullBody => "LowMid full",
+        DeathShotProfile.MidClose => "Mid",DeathShotProfile.MidFullBody => "Mid full", DeathShotProfile.HighClose => "High", DeathShotProfile.HighFullBody => "High full",
         DeathShotProfile.GroundLineClose => "GL close", DeathShotProfile.GroundLineFullBody => "GL full", _ => p.ToString(),
     };
 
@@ -185,8 +186,9 @@ internal static class MetricRun
     /// One hash per run (trajectory × shot × start azimuth, default options, no input) over every output pose (eye,
     /// look-at, FoV, bit for bit). <paramref name="save"/> writes the list; <paramref name="against"/> compares with
     /// a saved one: a change that is meant to leave the shots alone must reproduce every run of the saved list.
+    /// <paramref name="follow"/>: the same with the death transition Follow (save and compare its own list).
     /// </summary>
-    public static int Hash(List<Trajectory> all, string? save, string? against)
+    public static int Hash(List<Trajectory> all, string? save, string? against, bool follow = false)
     {
         var usable = all.Where(t => t.Humanoid && t.Frames.Length >= 2).ToList();
         var profiles = DeathShotProfiles.Choices;
@@ -201,7 +203,7 @@ internal static class MetricRun
             {
                 var h = 14695981039346656037UL;
                 void Mix(float v) { h = (h ^ BitConverter.SingleToUInt32Bits(v)) * 1099511628211UL; }
-                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _);
+                var cams = Runners.New(t, world, k < 8 ? StartCamera.For(t, k) : StartCamera.Near(t, k - 8), profiles[pi], out _, follow: follow);
                 foreach (var c in cams)
                 {
                     Mix(c.Eye.X); Mix(c.Eye.Y); Mix(c.Eye.Z); Mix(c.LookAt.X); Mix(c.LookAt.Y); Mix(c.LookAt.Z); Mix(c.Fov);
@@ -212,7 +214,7 @@ internal static class MetricRun
         if (save != null)
         {
             File.WriteAllLines(save, lines);
-            Console.WriteLine($"{lines.Length} runs (every shot) saved to {save}");
+            Console.WriteLine($"{lines.Length} runs (every shot{(follow ? ", Follow" : "")}) saved to {save}");
             return 0;
         }
         if (against == null)
