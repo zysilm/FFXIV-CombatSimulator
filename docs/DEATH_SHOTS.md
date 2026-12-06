@@ -16,8 +16,8 @@
   - `ShotRecipe.cs`：`DeathShotProfile`（下拉里的档案 + 被抓的两个机位）、`ShotRecipe`（数值；`EyeFloor` 是档案自己的眼位下限，§4 Low-mid）、`DeathShotProfiles.Migrate`（旧值 → 现有档案）。
   - `DeathShotDamping.cs`：`IDeathShotWorld`（地面 / 水面 / 遮挡三个查询）、`DeathShotMath`（角度、临界阻尼弹簧）、`SettleDetector`。
   - `DeathShotSolver.cs`：`DeathShotInput` / `DeathShotOutput` / `DeathShotSolver`（`DeathShotInput.Follow`：§5.2）。
-  - `DeathShotTransition.cs`：`DeathShotTransition`（Default / Follow / Zoom）、`DeathShotTransitions`（下拉、`Of`：已删除的旧值读成 Default）。
-  - `DeathShotZoom.cs`：死亡过渡 Zoom 的变焦（§5.3）：Default 的位姿不动，只按头顶到膝盖算镜头焦距。
+  - `DeathShotTransition.cs`：`DeathShotTransition`（Default / Follow / Zoom / Zoom follow）、`DeathShotTransitions`（下拉、`Of`：已删除的旧值读成 Default；`Follows` / `Zooms`：哪些带着身体走、哪些变焦）。
+  - `DeathShotZoom.cs`：死亡过渡 Zoom / Zoom follow 的变焦（§5.3、§5.4）：Default / Follow 的位姿不动，只按头顶到膝盖算镜头焦距。
 - `Tests/RagdollReplay/TrajectoryExport.cs`：只读的轨迹导出。
 - `CombatSimulator/Camera/DeathShotDirector.cs`：运行时（§9）——读骨骼 / 布娃娃刚体、用游戏的射线回答 `IDeathShotWorld`、把位姿和 FoV 交给游戏、玩家的环绕和滚轮、日志。自己判断什么时候跑（只在 Duel 模式，§9.1）。
 - `Tests/DeathShots/`：单元检查、指标对照、接触表、单次探查。
@@ -132,7 +132,7 @@
 
 ### 5.2 死亡过渡（Death transition；2026-11-29 加，2026-12-06 改为 Default / Follow）
 
-Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTransition`，新装默认 Follow），每次死亡开始时读一次（过场镜头之后重新开始的同一次死亡沿用）。Default 和 Follow **镜头一样**（同一个档案、同一个取景和距离），差别只在倒下时跟不跟得上身体；第三个选项 Zoom（2026-12-06 加）见 §5.3：
+Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTransition`，新装默认 Follow），每次死亡开始时读一次（过场镜头之后重新开始的同一次死亡沿用）。Default 和 Follow **镜头一样**（同一个档案、同一个取景和距离），差别只在倒下时跟不跟得上身体；第三个选项 Zoom（2026-12-06 加）见 §5.3，第四个 Zoom follow（Follow 的镜头 + Zoom 的变焦，2026-12-06 加）见 §5.4：
 
 - **Default**：与以前逐位相同（`hash --against`，近 / 远两种起始共 13968 次运行全部相同）。
 - **Follow**：倒下时镜头随身体一起走，不落后；身体静止后与 Default 完全相同。
@@ -233,6 +233,37 @@ Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTrans
 - 门槛（每个档案一行，全部通过）：眼位 / 注视点每帧与 Default 逐位相同；镜头 ≥ 15°；自转 ≤ 15°/s（+1%）；没有跳、硬切不比 Default 多；画面内跨度不比 Default 少 0.01 以上；三点在画面里不比 Default 低 1 个点以上。
 - 合成倒下（平地、8 个方位 × 起始 2.2 / 3.4 m、6 个档案）：三点在画面里 Default → Zoom：僵直向前 88.1 → 96.3%、向后 88.3 → 96.4%、先跪再扑倒 70.0 → 89.9%、原地瘫倒 97.1 → 98.3%、被击飞 81.3 → 88.0%、抽动 92.4 → 95.3%；静止时 90–100% → 92–100%。
 
+### 5.4 Zoom follow（Death transition 的第四个选项；2026-12-06 加）
+
+用户试了 Zoom：“Zoom 属于 Default 类型，有延迟。再做一个 zoom-follow。”即 **Follow 的镜头位置 + Zoom 的变焦**。
+
+- **镜头位置就是 Follow**：求解器照 Follow 跑（`Follow = true`，§5.2），眼位和注视点原样交给游戏，逐位相同；焦距用 **同一个** `DeathShotZoom`（§5.3），只是喂给它的是 Follow 的输出（它的位姿、焦距、推近）而不是 Default 的。没有第二份代码：导演里 `DeathShotTransitions.Follows(t)` 决定求解器带不带着身体走（Follow、Zoom follow），`Zooms(t)` 决定交不交出变焦的镜头（Zoom、Zoom follow）。存的数字 **6**（Default 0、Follow 4、Zoom 5 不变；1–3 不复用；7 及以上未知、读成 Default）；已存的设置不受影响，新装默认仍是 Follow。
+- **平滑参数不单独调**（弹簧 0.5 s、≤ 15°/s、死区 2%，与 Zoom 相同）。担心的是 Follow 把主体跟得更紧，变焦目标会变得更快。录像上并没有：目标自己的转速 p99 112.8 vs Zoom 110.8°/s，镜头落后目标（变焦空间）平均 0.118 vs 0.120，顶到 15°/s 上限的帧 0.4% vs 0.9%，镜头角加速度 p99 61 vs 68°/s²、每分钟反向 1.9 vs 2.3——Follow 让身体待在画面里该在的位置，目标反而更稳。唯一的反例是合成的“原地瘫倒”：Ground line 两档、身体躺下后 Follow 的眼位继续往近处收（1.8–2.8 s），身体在画面里变大、目标要放宽，0.5 s 的弹簧落后约 6°，头顶或膝盖出画约 0.8 s（三点在画面里 Follow 100% → Zoom follow 98.2%；Default → Zoom 是 97.1 → 98.3%）。试过只把“放宽”方向的弹簧改快（Zoom follow 专用）：0.35 s 时这一项回到 99.1%、录像三点在画面里 82.0 → 83.3%，但录像镜头角加速度 p99 61 → 73°/s²、每分钟反向 1.9 → 2.8，比 Zoom 还抖；0.25 s 更抖（抽动的尸体每分钟反向 2.4）。放宽上限改 25°/s 没有作用（落后的是弹簧，不是上限）。所以保持与 Zoom 相同；这是体验上的取舍，用户若觉得“出画”比“抖”更难看，再给 Zoom follow 单开放宽弹簧。
+- 其余同 Zoom（§5.3）：上下限 15° / ×1.35、读不到膝盖时逐位等于 Follow 的镜头、静止后保持变焦取景、推近、滚轮、被抓。
+
+**日志**（以 `DuelCam: transition=Zoom follow` 开头）：开始一行同 Zoom，写的是 `exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over 0.08 s; not at rest, not while grabbed), only the lens changes: …`；身体不静止时每秒一行是 Zoom 那行后面接上 Follow 那行的数：`transition=Zoom follow T s — lens A° → target B° (…), head top to knees N% …; lens X–Y° in the last second, head top to knees N% of the frame's height on average; look-at M m off the shot's subject on average in the last second, at most X m; eye at most E m off its goal; carried C m with the body.`；静止一行同 Zoom（含注视点平均 / 最大落后）。5 s 汇总的 `lens` 同 Zoom，带 `(zoomed; the shot's own C°)`。
+
+**离线**（`Tests/DeathShots`：`dotnet run -c Release -- zoom [--verbose]`，同 §5.3，多了 Zoom follow 一行和几列）。单元检查：存的数字和下拉（0 / 4 / 5 / 6，7、8、−1 读成 Default）、`Follows` / `Zooms`；躺着、僵直倒下、被击飞三种身体 × 每个档案 × 8 个方位，Zoom 的眼位 / 注视点逐位等于 Default、Zoom follow 逐位等于 Follow，镜头 ≥ 15°、≤ ×1.35、自转 ≤ 15°/s；膝盖读不到 → 镜头逐位等于各自底下那个相机的。`hash --follow --zoom` 存 Zoom follow 的基线。
+
+录像（97 条 × 16 个起始相机，同 §5.3）。列同 §5.3，另加：“注视点落后” = 身体在动时注视点到求解器目标注视点的距离（平均 / p90，m）；“目标转速” = 变焦目标自己的转速 p99（°/s）；“镜头落后目标” = 交出的镜头与目标在变焦空间的差（平均 / p90；0.10 ≈ 大小差 10%）；“顶上限” = 自转在 15°/s 上限上的帧（%）；“与 Follow 眼位差”。
+
+| 档案 | 过渡 | 三点在画面里 %（静止时） | 跨度 平均 / p10 / p90 | 画面内跨度（静止） | 镜头 ° 最窄 / 平均 / 最宽（静止平均） | 转速 p99 / 最大 °/s（自转） | 抖 | 目标转速 | 镜头落后目标 | 顶上限 % | 注视点落后 m | 硬切 | 与 Follow 眼位差 m |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Ground line close** | Default | 52.7（55.9） | 0.330 / 0.083 / 0.778 | 0.258（0.186） | 35.5 / 36.0 / 44.7（35.5） | 6.3 / 22.9 | 13 / 0.0 | – | – | – | 0.150 / 0.404 | 0 | 3.17 |
+| | Follow | 56.6（55.9） | 0.323 / 0.082 / 0.771 | 0.269（0.186） | 同 Default | 同 Default | 13 / 0.0 | – | – | – | 0.046 / 0.098 | 1 | 0 |
+| | Zoom | 79.7（90.2） | 0.287 / 0.079 / 0.681 | 0.258（0.188） | 15.0 / 40.4 / 51.4（40.2） | 17.9 / 31.8（15.0） | 67 / 2.2 | 106.2 | 0.107 / 0.315 | 1.5 | 0.150 / 0.404 | 0 | 3.17 |
+| | **Zoom follow** | **81.4（90.2）** | 0.286 / 0.080 / 0.694 | 0.271（0.188） | 15.0 / 39.8 / 47.1（40.2） | 17.9 / 36.5（15.0） | 66 / 1.8 | 118.3 | 0.118 / 0.335 | 0.5 | **0.046 / 0.098** | 1 | **0** |
+| 八个档案合计 | Default | 65.7（65.0） | 0.391 / 0.090 / 0.845 | 0.327（0.287） | 34.4 / 35.9 / 48.0（35.4） | 6.5 / 27.4 | 14 / 0.0 | – | – | – | 0.164 / 0.431 | 0 | 5.14 |
+| | Follow | 68.3（65.0） | 0.388 / 0.089 / 0.847 | 0.338（0.287） | 同 Default | 同 Default | 14 / 0.0 | – | – | – | 0.051 / 0.111 | 7 | 0 |
+| | Zoom | 80.1（86.0） | 0.377 / 0.098 / 0.730 | 0.345（0.305） | 15.0 / 35.8 / 59.2（35.4） | 17.9 / 41.4（15.0） | 68 / 2.3 | 110.8 | 0.120 / 0.344 | 0.9 | 0.164 / 0.431 | 0 | 5.14 |
+| | **Zoom follow** | **82.0（86.0）** | 0.381 / 0.100 / 0.756 | 0.359（0.305） | 15.0 / 35.3 / 59.2（35.4） | 17.9 / 36.5（15.0） | 61 / 1.9 | 112.8 | 0.118 / 0.326 | 0.4 | **0.051 / 0.111** | 7 | **0** |
+
+（其余档案见 `zoom` 的输出：每个档案 Zoom follow 的三点在画面里都不比 Zoom 低（只有 Low full body 低 0.1 个点；Ground line full body 92.0 vs 91.8、Low close 90.9 vs 87.4、Low full body 94.7 vs 94.8、Low-mid close 91.1 vs 87.6、Mid close 91.4 vs 87.6、High close 78.3 vs 76.0、Low on the face 36.4 vs 35.9），注视点落后都是 Follow 的 0.043–0.068 m（Zoom 0.149–0.228 m）。Zoom follow 的硬切就是 Follow 的（眼位被放到地形表面上，§5.2），每个档案 0 或 1 次，与 Follow 逐帧相同。）
+
+- 读表：Zoom follow = Zoom 的取景 + Follow 的不落后。三点在画面里比 Zoom 再高约 2 个点（倒下时身体不先滑到画面边上），静止后与 Zoom 相同（静止后 Follow 与 Default 相同，§5.2）；注视点落后 0.164 → 0.051 m（时间约 0.5 → 0.08 s，§5.2）；镜头比 Zoom 稳（角加速度 p99 68 → 61°/s²、反向 2.3 → 1.9 次 / 分）。代价与 Follow 相同：眼位最快约 12 m/s、远机位一条录像 1 次眼位被放到地形上。
+- 门槛（每个档案一行，全部通过）：Zoom follow 的眼位 / 注视点每帧与 Follow 逐位相同（与 Follow 那次运行本身比，0 帧不同）；镜头 ≥ 15°；自转 ≤ 15°/s（+1%）；没有跳、硬切不比 Follow 多；画面内跨度不比 Follow 少 0.01 以上；三点在画面里不比 Follow 低 1 个点以上、不比 Zoom 低 1 个点以上。Zoom 的门槛不变（§5.3）。
+- 合成倒下（同 §5.3）：三点在画面里 Default / Follow / Zoom / Zoom follow：僵直向前 88.1 / 92.2 / 96.3 / **98.1**%、向后 88.3 / 91.9 / 96.4 / **98.3**%、先跪再扑倒 70.0 / 74.8 / 89.9 / **89.9**%、原地瘫倒 97.1 / 100.0 / 98.3 / **98.2**%、被击飞 81.3 / 93.2 / 88.0 / **98.0**%、抽动 92.4 / 92.5 / 95.3 / **95.3**%；注视点落后（平均，五种倒下）Zoom 0.35–1.52 m → Zoom follow 0.09–0.20 m（被击飞 1.516 → 0.195 m）。合成倒下上“不比 Follow 低”的门槛放宽到 2 个点，只为原地瘫倒那一项（上面平滑参数一段；`zoom --verbose` 列出那些帧：Ground line close / full body，1.75–2.8 s）。
+
 ## 6. 布娃娃
 
 - 动画期间注视点跟着主体走（镜头跟着倒下），方位不变。
@@ -269,8 +300,8 @@ dotnet run -c Release -- where           各档案的距离 / 仰角 / 离地（
 dotnet run -c Release -- sheets 6        接触表 PNG → %TEMP%\DeathShots\sheets（附 legend.txt）
 dotnet run -c Release -- probe <录像名的一部分> <LowClose|LowFace|LowFullBody> [0..7] [Follow]   一次运行，每 0.5 s 一行（第 5 个参数 Follow：用 Follow 过渡；每行带注视点落后 `look lag`）
 dotnet run -c Release -- transition [--verbose]   死亡过渡（§5.2）：单元检查 + 合成倒下 + 录像上 Follow 对 Default；--verbose 列出不过的运行
-dotnet run -c Release -- zoom                     死亡过渡 Zoom（§5.3）：单元检查 + 合成倒下 + 录像上 Default / Follow / Zoom 对照（头顶 / 膝盖在画面里、跨度、焦距、转速、抖、硬切、眼位差）
-dotnet run -c Release -- hash [--save <文件> | --against <文件>] [--follow]   每次运行一个哈希（16 个起始相机：8 个方位 × 远 / 近）；以后改动要求“不动镜头”时用它证明逐位相同；--follow 用 Follow 过渡（另存一份）
+dotnet run -c Release -- zoom [--verbose]         死亡过渡 Zoom / Zoom follow（§5.3、§5.4）：单元检查 + 合成倒下 + 录像上 Default / Follow / Zoom / Zoom follow 对照（头顶 / 膝盖在画面里、跨度、焦距、转速、抖、目标转速、镜头落后目标、注视点落后、硬切、眼位差）；--verbose 列出合成倒下里 Zoom follow 比 Follow 少框进的帧
+dotnet run -c Release -- hash [--save <文件> | --against <文件>] [--follow] [--zoom]   每次运行一个哈希（16 个起始相机：8 个方位 × 远 / 近）；以后改动要求“不动镜头”时用它证明逐位相同；--follow 用 Follow 过渡，--zoom 交出 Zoom 的镜头，两个都加 = Zoom follow（各另存一份）
 dotnet run -c Release -- heights         Low / Low-mid / Mid 对照（§4）：合成身体 + 录像，眼位离地、仰角、距离、头 / 髋在画面里、贴地、让路、硬切
 ```
 
@@ -395,13 +426,13 @@ dotnet run -c Release -- heights         Low / Low-mid / Mid 对照（§4）：�
 | `… s — <档案> [<姿态>] …` | 每 5 s | 状态、位置源、相机相对身体正面的角度、眼位离地、视角、**`player's orbit +N° since the start (M° turned in the last 5 s), azimuth A°`**、size、眼位和视线最大速度（含玩家自己转的）、每帧射线数、是否被抓 / 被挡 |
 | `end after … s (<原因>) —` | 结束 | 换档案次数、玩家一共转了多少度 |
 
-没有 `side at …`、`fallback`、`preference` 行了。死亡过渡（Default / Follow / Zoom）的行以 `DuelCam: transition=` 开头，见 §5.2、§5.3。5 s 汇总里的 `lens` 是实际交给游戏的镜头（Zoom 时后面带 `(zoomed; the shot's own …°)`）。
+没有 `side at …`、`fallback`、`preference` 行了。死亡过渡（Default / Follow / Zoom / Zoom follow）的行以 `DuelCam: transition=` 开头，见 §5.2–§5.4。5 s 汇总里的 `lens` 是实际交给游戏的镜头（Zoom / Zoom follow 时后面带 `(zoomed; the shot's own …°)`）。
 
 ### 9.4 界面与设置
 
 - Camera 页签 → **Camera mode** = **Duel** → 折叠栏 **Duel Camera**：
   - **Duel death shot**：Low close、Low on the face、Low full body、Low-mid close、Low-mid full body、Mid close、Mid full body、High close、High full body、Ground line close、Ground line full body（默认 Low close；死亡中改了相机缓到新档案）。设置 `DuelDeathShot`。
-  - **Death transition**：Default / Follow / Zoom（新装默认 Follow；每次死亡开始时读一次，§5.2、§5.3）。设置 `DuelDeathShotTransition`（存的数字 0 / 4 / 5；已删除的 1 / 2 / 3 读成 Default）。
+  - **Death transition**：Default / Follow / Zoom / Zoom follow（新装默认 Follow；每次死亡开始时读一次，§5.2–§5.4）。设置 `DuelDeathShotTransition`（存的数字 0 / 4 / 5 / 6；已删除的 1 / 2 / 3 读成 Default）。
   - **When grabbed**：Level / Slightly above（默认 Level）。设置 `DuelDeathShotGrabbed`。
   - **Allow below ground**（默认关）。设置 `DuelDeathShotBelowGround`。
   - **Forget angle** 按钮（只在有记住的角度时出现，§5.1）。设置 `DuelDeathShotAngle`。
@@ -438,11 +469,13 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 7. Allow below ground：勾上后躺地的三个档案到地面以下仰拍（5 s 汇总里 `eye … m BELOW ground`）。
 8. `camera check over 60 frames`：眼位 / 注视点差毫米级，镜头差 < 1°。布娃娃开始那一帧画面不跳；过场死亡镜头结束后 `DeathShot: resumes`；复活 0.3 s 回到决斗镜头。
 9. **Directed 模式**：死亡时是原来的构图，日志里没有 `DeathShot:` 行。
-10. **Death transition**（§5.2）：下拉里有 Default、Follow（和 Zoom，第 12 条）；以前选过 Focused / Focused (self) / Delayed 的，下拉显示 Default，行为也是 Default。Default 与以前相同（日志 `DuelCam: transition=Default — …`）。Follow——倒下（尤其快速倒下、被击飞）时镜头和身体一起走，身体不先滑到画面边上再被追回来；取景、远近与 Default 相同；身体静止后的画面与 Default 一样；没有跳、没有抖（抽动的尸体画面不该跟着抖）。日志开始一行 `DuelCam: transition=Follow — …`，身体在动时每秒一行 `look-at M m off the shot's subject …`（M 应在 0.1 m 上下，Default 那边静止行里的平均约 0.15–0.25 m），静止时一行 `the body rests at T s — … trailed the shot by M m on average`。
+10. **Death transition**（§5.2）：下拉里有 Default、Follow（和 Zoom、Zoom follow，第 12、13 条）；以前选过 Focused / Focused (self) / Delayed 的，下拉显示 Default，行为也是 Default。Default 与以前相同（日志 `DuelCam: transition=Default — …`）。Follow——倒下（尤其快速倒下、被击飞）时镜头和身体一起走，身体不先滑到画面边上再被追回来；取景、远近与 Default 相同；身体静止后的画面与 Default 一样；没有跳、没有抖（抽动的尸体画面不该跟着抖）。日志开始一行 `DuelCam: transition=Follow — …`，身体在动时每秒一行 `look-at M m off the shot's subject …`（M 应在 0.1 m 上下，Default 那边静止行里的平均约 0.15–0.25 m），静止时一行 `the body rests at T s — … trailed the shot by M m on average`。
 
 11. **Low-mid close / Low-mid full body**（§4）：Duel death shot 下拉里在 Low full body 和 Mid close 之间。躺在地上的尸体：Low-mid close 眼位比 Low close 高一截（离地约 0.25–0.35 m、略俯约 6–9°，不贴地），比 Mid close 低（Mid 约 0.5 m、俯 16°）；Low-mid full body 离地约 0.4–0.6 m、俯约 9–13°，比 Mid full body（约 1 m、俯 25°）低得多。站 / 跪时 Low-mid close 略仰（8°），Low-mid full body 近乎平视。5 s 汇总里的 `eye … m above ground` 可对照。开 Allow below ground 对它们没有影响。
 
 12. **Death transition = Zoom**（§5.3）：下拉第三项。倒下时镜头的位置和走法与 Default 完全一样，只有焦距在变：身体远 / 小时慢慢拉近（最窄 15°），头顶或膝盖要出画时放宽（最多比档案自己的宽 35%）；不跳、不抖（抽动的尸体焦距不跟着“呼吸”）、变焦不快于 15°/s；静止后保持这个取景，档案自己的慢推近照常。Ground line close 上静止后多半略宽于 Default（约 40°，头顶和两膝都在画面里）；从远处的战斗相机倒下时先拉近。日志：开始一行 `DuelCam: transition=Zoom — … Now: lens A° → target B° …, head top to knees N% of the frame's height …`，身体在动时每秒一行 `transition=Zoom T s — lens … → target …; lens X–Y° in the last second, head top to knees N% …`，静止一行 `the body rests at …; lens … → target …`。看两件事：拉近 / 放宽的速度合不合适（太慢 / 太快）；以视轴为中心变焦时身体偏在画面底边（Ground line）会不会显得“该拉近却没拉近”。
+
+13. **Death transition = Zoom follow**（§5.4）：下拉第四项。镜头的位置和走法与 Follow 完全一样（快速倒下、被击飞时镜头和身体一起走），焦距照 Zoom 变（同第 12 条）。看：倒下时还有没有“落后”的感觉（应与 Follow 一样）；变焦跟得上吗——尤其 Ground line close 上原地瘫倒、躺下后镜头还在往近处收的那一两秒，头顶或膝盖会不会短暂出画（离线约 0.8 s），出画和变焦抖哪个更难看。日志：开始一行 `DuelCam: transition=Zoom follow — … exactly as Follow (…), only the lens changes: … Now: lens A° → target B° …`，身体在动时每秒一行 Zoom 的数后面接 `look-at M m off the shot's subject …; carried C m with the body`（注视点落后约 0.05–0.1 m；Zoom 是约 0.15–0.4 m），静止一行同 Zoom。
 
 ## 12. 已知的不足
 
@@ -457,4 +490,5 @@ Directed 模式是自动死亡镜头出现之前的样子，以 `4ac3039` 为准
 - 被抓信号只有 Enemy Control 的抓取；私有模块自己的抓取不算。
 - 凶手双人构图在 Duel 的自动死亡镜头里没有（Directed 的死亡构图里有）。
 - Zoom：变焦以视轴为中心（相机不动），身体偏在画面一边时拉不近——Ground line 两档把身体放在底边，Zoom 在它们上面主要是放宽、把头顶和膝盖收进画面，而不是拉近。close 档（1.25 m 拍髋到胸）站 / 跪的身体，头顶到膝盖放宽 35% 也装不下。镜头角加速度 p99 比 Default 高（58–72 vs 13–17°/s²），每分钟反向 1–3 次。膝盖只用 `j_asi_b`，脚和手不在要框的范围里，变窄后可能出画。
+- Zoom follow：同上（同一个变焦），另外放宽方向的弹簧（0.5 s）跟不上“身体躺下后眼位还在往近处收”：合成的原地瘫倒在 Ground line 两档上头顶或膝盖出画约 0.8 s（§5.4）；录像上没有这个差距。
 - Follow：眼位跟着身体走，最快约 12 m/s、加速度比 Default 大得多（p99 18–32 vs 4–7 m/s²）——画面是“跟着身体”的，不是“慢慢追上”的；这正是要的，但对晕镜头的人可能更难受。抽动的尸体注视点抖 ±0.35 cm（Default ±0.04 cm）。眼位保持到身体的距离：身体朝相机倒、相机在斜坡上时眼位会沿坡往后退（Default 落后反而靠近），离线录像在远机位有 1 次退进陡坎、被放到地形表面上（一次跳，§5.2）。位置仍晚一帧（与 Default 相同）。
