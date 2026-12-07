@@ -57,6 +57,8 @@ internal static class Seams
         var stats = rules.ToDictionary(r => r, _ => new Stats());
         var torso = new Stats();
         Stats pairedWhole = new(), pairedSplit = new();
+        var inward = new[] { "seam", "seam, chest + belly merged", "joint", "axial", "axial seam", "partial 0.25", "partial 0.5" }.Select(r => (Rule: r, Sink: new List<float>())).ToArray();
+        var inwardArea = inward.ToDictionary(r => r.Rule, _ => new double[2]);
         int chestTops = 0, brokenTops = 0;
         var splits = new Dictionary<string, int>();
         var perRegion = new Dictionary<(string, GarmentRegion), List<float>>();
@@ -123,6 +125,13 @@ internal static class Seams
                         TorsoSeams(slot, skeleton, positions, vertices, triangles, toSkeleton, plan, chestSplit, pairedSplit);
                     }
 
+                    // Pieces that stay on the body (torso / chest / waist, as if held): how far their boundary
+                    // vertices are pulled toward the body's bone axes by the collapsed foreign bones.
+                    foreach (var (rule, sink) in inward)
+                        HangingInward(slot, skeleton, positions, vertices, triangles, toSkeleton,
+                            rule.Contains("merged") ? plan.Where(r => r != GarmentRegion.Chest).ToList() : plan, chestSplit,
+                            rule.Contains("merged") ? "seam" : rule, sink, inwardArea[rule]);
+
                     foreach (var region in plan)
                     {
                         var (map, rootOf, shown) = GarmentBreak.BuildRegionMap(slot, skeleton.Names, skeleton.Parents, mask, region, chestSplit);
@@ -181,6 +190,14 @@ internal static class Seams
         {
             Console.WriteLine($"  tops with a chest piece, torso whole: {Summary(pairedWhole)}");
             Console.WriteLine($"  tops with a chest piece, split      : {Summary(pairedSplit)}");
+        }
+        Console.WriteLine("  pieces that stay on (torso / chest / waist), boundary vertices (some weight on a hidden bone): inward pull toward the body's bone axes");
+        foreach (var (rule, sink) in inward)
+        {
+            var d = sink.OrderBy(x => x).ToArray();
+            float P(double q) => d.Length == 0 ? 0 : d[Math.Min(d.Length - 1, (int)(q * d.Length))] * 1000f;
+            Console.WriteLine($"    {rule,-28} n={d.Length,6}  p50 {P(.5),5:F1}  p95 {P(.95),5:F1}  p99 {P(.99),5:F1} mm  >10mm {100.0 * d.Count(x => x > .01f) / Math.Max(1, d.Length),5:F1}%" +
+                              $"  hidden regions still drawn: {100.0 * inwardArea[rule][1] / Math.Max(1e-9, inwardArea[rule][0]):F1}% of their area");
         }
         {
             var d = torso.Displacement.OrderBy(x => x).ToArray();
@@ -248,6 +265,123 @@ internal static class Seams
         }
     }
 
+    // Pieces that stay on (anchor / chest), as drawn with the hidden bones collapsed by `rule`: inward pull of
+    // their boundary vertices (some weight on a hidden bone) toward the nearest body bone axis, and the area
+    // the hidden regions' own triangles still cover on that clone, as a share of their worn area.
+    private static void HangingInward(int slot, Skeleton skeleton, Vector3[] positions, List<RenderedGeometryVertex> vertices,
+        List<int> triangles, int[] toSkeleton, IReadOnlyList<GarmentRegion> plan, string? chestSplit, string rule,
+        List<float> sink, double[] area)
+    {
+        var mask = GarmentBreak.RegionMask(plan);
+        var anchor = GarmentBreak.AnchorRegion(slot);
+        var raw = GarmentBreak.BuildRegionMap(slot, skeleton.Names, skeleton.Parents, mask, GarmentRegion.Whole, chestSplit).Map;
+        var axes = new List<(Vector3 A, Vector3 B)>();
+        for (var i = 0; i < skeleton.Names.Length; i++)
+        {
+            var p = skeleton.Parents[i];
+            if (p >= 0 && skeleton.Names[i].StartsWith("j_") && skeleton.Names[p].StartsWith("j_") &&
+                Vector3.Distance(positions[i], positions[p]) > 0.01f)
+                axes.Add((positions[p], positions[i]));
+        }
+        static float SegmentDistance(Vector3 v, Vector3 a, Vector3 b)
+        {
+            var ab = b - a;
+            var t = Math.Clamp(Vector3.Dot(v - a, ab) / ab.LengthSquared(), 0f, 1f);
+            return Vector3.Distance(v, a + ab * t);
+        }
+        var partial = rule.StartsWith("partial") ? float.Parse(rule[8..], System.Globalization.CultureInfo.InvariantCulture) : 0f;
+        var owner = vertices.Select(v => (int)raw[toSkeleton[v.Influences.MaxBy(i => i.Weight).BoneIndex]]).ToArray();
+        foreach (var region in plan.Where(r => r is GarmentRegion.Torso or GarmentRegion.Chest or GarmentRegion.Waist))
+        {
+            var (map, rootOf, shown) = GarmentBreak.BuildRegionMap(slot, skeleton.Names, skeleton.Parents, mask, region, chestSplit);
+            var host = GarmentBreak.HostRegion(slot, region, mask);
+            var bones = skeleton.Names.Length;
+            var target = new Vector3[bones];
+            var axis = new int[bones];
+            var rotation = new Quaternion[bones];
+            for (var b = 0; b < bones; b++)
+            {
+                if (map[b] == region) continue;
+                target[b] = positions[GarmentBreak.SeamBone(b, map, rootOf, shown, anchor, host)];
+                Matrix4x4.Decompose(skeleton.Model[b], out _, out rotation[b], out _);
+                var adjacent = skeleton.Parents[b] >= 0 && map[skeleton.Parents[b]] == region;
+                axis[b] = rule == "axial" || (rule == "axial seam" && adjacent) ? AlongAxis(skeleton.Names, skeleton.Parents, positions, rotation, b) : -1;
+            }
+            var drawn = new Vector3[vertices.Count];
+            for (var v = 0; v < vertices.Count; v++)
+            {
+                var influences = vertices[v].Influences;
+                var p = vertices[v].WorldPosition;
+                var total = influences.Sum(i => i.Weight);
+                var q = Vector3.Zero;
+                foreach (var influence in influences)
+                {
+                    var bone = toSkeleton[influence.BoneIndex];
+                    Vector3 d;
+                    if (map[bone] == region) d = p;
+                    else if (rule == "joint") d = positions[bone];
+                    else if (partial > 0f) d = positions[bone] + (p - positions[bone]) * partial;
+                    else if (axis[bone] >= 0) d = CollapseAlongAxis(p, positions[bone], rotation[bone], axis[bone], target[bone]);
+                    else d = target[bone];
+                    q += d * (influence.Weight / total);
+                }
+                drawn[v] = q;
+                if (owner[v] != (int)region || !influences.Any(i => map[toSkeleton[i.BoneIndex]] != region)) continue;
+                var nearest = axes.MinBy(a => SegmentDistance(p, a.A, a.B));
+                sink.Add(SegmentDistance(p, nearest.A, nearest.B) - SegmentDistance(q, nearest.A, nearest.B));
+            }
+            for (var t = 0; t + 2 < triangles.Count; t += 3)
+            {
+                int a = triangles[t], b = triangles[t + 1], c = triangles[t + 2];
+                if (owner[a] == (int)region || owner[b] == (int)region || owner[c] == (int)region) continue;
+                area[0] += Vector3.Cross(vertices[b].WorldPosition - vertices[a].WorldPosition, vertices[c].WorldPosition - vertices[a].WorldPosition).Length() / 2;
+                area[1] += Vector3.Cross(drawn[b] - drawn[a], drawn[c] - drawn[a]).Length() / 2;
+            }
+        }
+    }
+
+    /// <summary>
+    /// The bone-local axis (0 X, 1 Y, 2 Z) that runs along bone <paramref name="bone"/> (toward its first child
+    /// at least 1 cm away, else away from its parent), or -1 when no local axis lies within ~25° of it.
+    /// <paramref name="positions"/> / <paramref name="rotations"/>: model-space pose of every bone.
+    /// </summary>
+    private static int AlongAxis(IReadOnlyList<string> names, IReadOnlyList<int> parents,
+        IReadOnlyList<System.Numerics.Vector3> positions, IReadOnlyList<System.Numerics.Quaternion> rotations, int bone)
+    {
+        var direction = System.Numerics.Vector3.Zero;
+        for (var i = 0; i < parents.Count && i < positions.Count; i++)
+            if (parents[i] == bone && System.Numerics.Vector3.Distance(positions[i], positions[bone]) > 0.01f)
+            {
+                direction = positions[i] - positions[bone];
+                break;
+            }
+        if (direction == System.Numerics.Vector3.Zero && parents[bone] >= 0 && parents[bone] < positions.Count)
+            direction = positions[bone] - positions[parents[bone]];
+        if (direction.LengthSquared() < 1e-8f) return -1;
+        var local = System.Numerics.Vector3.Normalize(System.Numerics.Vector3.Transform(direction,
+            System.Numerics.Quaternion.Inverse(System.Numerics.Quaternion.Normalize(rotations[bone]))));
+        var ax = MathF.Abs(local.X);
+        var ay = MathF.Abs(local.Y);
+        var az = MathF.Abs(local.Z);
+        var k = ax >= ay && ax >= az ? 0 : ay >= az ? 1 : 2;
+        return MathF.Max(ax, MathF.Max(ay, az)) >= 0.9f ? k : -1;
+    }
+
+    /// <summary>
+    /// Where a point skinned to a hidden bone is drawn when the bone collapses flat along its own length
+    /// (<paramref name="axis"/>, from <see cref="AlongAxis"/>) onto the seam joint <paramref name="target"/> instead of to
+    /// a point: the point keeps its offset around the bone's axis. A tube (sleeve, trouser leg, skirt panel) folds
+    /// into the ring it has at the seam, so the vertices blended across the seam stay on the surface instead of
+    /// being pulled to the joint inside the body.
+    /// </summary>
+    private static System.Numerics.Vector3 CollapseAlongAxis(System.Numerics.Vector3 point, System.Numerics.Vector3 bonePosition,
+        System.Numerics.Quaternion boneRotation, int axis, System.Numerics.Vector3 target)
+    {
+        var rotation = System.Numerics.Quaternion.Normalize(boneRotation);
+        var local = System.Numerics.Vector3.Transform(point - bonePosition, System.Numerics.Quaternion.Inverse(rotation));
+        if (axis == 0) local.X = 0f; else if (axis == 1) local.Y = 0f; else local.Z = 0f;
+        return target + System.Numerics.Vector3.Transform(local, rotation);
+    }
     private static string Summary(Stats s)
     {
         var d = s.Displacement.OrderBy(x => x).ToArray();

@@ -6105,7 +6105,13 @@ public unsafe partial class DismembermentController : IDisposable
                 log.Info($"GearDrop: break apart — model of slot {modelSlot} could not be read ({route}); it drops whole");
                 return whole;
             }
-            return GarmentBreak.PlanRegions(modelSlot, names, parents, GarmentRegionWeights.Read(data, names));
+            var regions = GarmentBreak.PlanRegions(modelSlot, names, parents, GarmentRegionWeights.Read(data, names));
+            // Pieces that would both stay on the body are drawn as one (no seam pulled into the body between them).
+            var merged = GarmentBreak.MergeHangingNeighbours(regions,
+                (region, mask) => GarmentWillHang(modelSlot, region, mask));
+            if (merged.Count != regions.Count)
+                log.Info($"GearDrop: break apart — chest and belly both stay on the body; drawn as one torso piece");
+            return merged;
         }
         catch (Exception ex)
         {
