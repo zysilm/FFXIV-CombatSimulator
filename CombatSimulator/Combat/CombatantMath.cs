@@ -51,7 +51,7 @@ public readonly record struct ReachScale(float NonMelee, float Melee)
 {
     public static ReachScale From(ICombatAiSettings settings)
     {
-        var attack = Math.Clamp(settings.NpcAttackRangeScale, 0.1f, 100f);
+        var attack = Math.Clamp(settings.NpcAttackRangeScale, 0.01f, 100f);
         var visualScale = settings.EnableNpcScale
             ? Math.Clamp(settings.NpcScale, 0.01f, 3.0f)
             : 1.0f;

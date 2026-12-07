@@ -116,7 +116,7 @@ static class OrigEnemy
     }
 
     private static float NpcAttackRangeScale(OrigConfig config)
-        => Math.Clamp(config.NpcAttackRangeScale, 0.1f, 100f);
+        => Math.Clamp(config.NpcAttackRangeScale, 0.01f, 100f);
 
     public static float ScaleNpcNonMeleeRange(OrigConfig config, float range)
         => MathF.Max(0.001f, MathF.Max(0f, range) * NpcAttackRangeScale(config));
