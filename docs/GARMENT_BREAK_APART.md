@@ -86,6 +86,35 @@ Sleeves p95 32 mm (joint rule 65 mm, subtree rule 535 mm), legs 25 mm (49 / 190 
 before the chest split. With it, all 240 garments: p95 36.6 mm, p99 64.5 mm, > 10 mm 16.2 %, > 30 mm 7.0 %,
 triangles 9.4 %; 5.6 % of all triangles straddle a seam; chest p95 33.7 mm, belly / torso 33.4 mm.)
 
+### Seams on pieces that stay on the body (2026-12-08)
+
+A piece that hangs (torso / chest / waist with a hold) has its boundary vertices pulled toward the collapse
+point, which is a joint inside the body, so its edge sinks into the body. Measured with `seams` on the anchor /
+chest pieces of all broken garments (as if held): inward pull of their boundary vertices (some weight on a hidden
+bone) toward the nearest body bone axis, and how much of the hidden regions' own area the clone still draws.
+
+| Hidden bones collapse | boundary vertices | inward p50 | p95 | p99 | > 10 mm | hidden area still drawn |
+| --- | --- | --- | --- | --- | --- | --- |
+| at the seam joint (production) | 57,564 | 3.1 mm | 37.9 mm | 55.4 mm | 31.5 % | 1.3 % |
+| same, chest + belly merged | 43,560 | 2.9 mm | 32.4 mm | 45.7 mm | 27.6 % | 1.7 % |
+| each at its own joint | 57,564 | 3.1 | 36.1 | 54.0 | 31.3 % | 17.6 % |
+| flat along its own length onto the seam joint | 57,564 | 0.3 | 30.3 | 47.3 | 18.9 % | 16.0 % |
+| same, only the bones next to the piece | 57,564 | 0.8 | 35.7 | 53.7 | 25.6 % | 6.3 % |
+| shrunk to 0.25 around its joint | 57,564 | 2.5 | 27.6 | 41.4 | 27.0 % | 32.0 % |
+| shrunk to 0.5 around its joint | 57,564 | 1.8 | 18.6 | 27.8 | 18.9 % | 50.4 % |
+
+A bone can only be moved, turned and scaled as a whole, so no collapse keeps a ring of blended vertices (an
+armhole, a waistband) in place without also drawing part of the hidden region on the hanging piece: every rule
+that pulls less leaves more of the torn sleeve / leg / tail visible on the body. Chosen:
+
+- **Pieces that both stay on are not split** (`GarmentBreak.MergeHangingNeighbours`, applied when the break is
+  planned, with the holds of that moment): chest and belly both held → one torso piece. That removes the
+  chest / belly seam (a quarter of the hanging boundary vertices) and saves a clone. Log:
+  `GearDrop: break apart — chest and belly both stay on the body; drawn as one torso piece`.
+- The seam between a hanging piece and a torn-off one keeps the seam-joint collapse. The flat-along-the-bone
+  collapse halves the share of boundary vertices pulled more than 10 mm but leaves 16 % of the torn regions drawn
+  as flattened rings at the seam; not adopted.
+
 ## Behaviour
 
 - Until the pieces are released they sit exactly where the garment was (live mirror of the body), so the

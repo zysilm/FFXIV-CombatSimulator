@@ -4,6 +4,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace CombatSimulator.Dev;
 
@@ -307,6 +308,25 @@ public static class GarmentBreak
 
     /// <summary>Break the piece only if every region gets its own clone; otherwise it drops whole.</summary>
     public static bool FitsBudget(int regionCount, int room) => regionCount >= 2 && regionCount <= room;
+
+    /// <summary>
+    /// Pieces that both stay on the body are not split: when the chest and the belly (torso) would both hang,
+    /// they are one torso piece. Splitting them only adds a seam whose blended vertices the collapse pulls in to
+    /// the spine, i.e. into the body, on both pieces (GearDropLifecycle `seams`: 24 % of the hanging pieces'
+    /// boundary vertices). <paramref name="willHang"/>: does a region hang, given the break's region mask.
+    /// Fewer than two pieces left: the whole garment (a single <see cref="GarmentRegion.Whole"/>).
+    /// </summary>
+    public static IReadOnlyList<GarmentRegion> MergeHangingNeighbours(IReadOnlyList<GarmentRegion> regions,
+        Func<GarmentRegion, int, bool> willHang)
+    {
+        if (!regions.Contains(GarmentRegion.Chest) || !regions.Contains(GarmentRegion.Torso)) return regions;
+        var mask = RegionMask(regions);
+        if (!willHang(GarmentRegion.Chest, mask) || !willHang(GarmentRegion.Torso, mask)) return regions;
+        var merged = new List<GarmentRegion>(regions.Count);
+        foreach (var region in regions)
+            if (region != GarmentRegion.Chest) merged.Add(region);
+        return merged.Count >= 2 ? merged : new[] { GarmentRegion.Whole };
+    }
 
     // The segments of the top (slot 1) and lower (slot 3) garment rigs, by the bone each starts at.
     private static readonly string[] TopRigBones =
