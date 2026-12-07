@@ -14,13 +14,21 @@ public partial class MainWindow
     public KoStripController? ArmorDetachment { get; set; }
 
     private static readonly string[] ArmorDetachmentTriggerLabels = { "Off", "On KO", "On ragdoll activated" };
-    private static readonly string[] ArmorDetachmentRemovedLabels = { "Fall physically", "Just vanish" };
+    private static readonly string[] ArmorDetachmentRemovedLabels = { "Fall physically", "Just vanish", "Break apart" };
     private static readonly string[] ArmorDetachmentLifetimeLabels =
         { "Stay until reset", "Fade after 2 s", "Fade after 10 s", "Fade after 30 s" };
     private static readonly float[] ArmorDetachmentLifetimeSeconds = { 0f, 2f, 10f, 30f };
     private static readonly string[] ArmorDetachmentGarmentLabels =
         { "Drop when the body settles", "Half off, hanging on the body" };
     private static readonly int[] ArmorDetachmentGarmentPresets = { 1, 5 };
+    // Every part in the two "stays on at" tables, and nothing else.
+    private const int AllTopHolds =
+        GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
+        GarmentTether.TopLeftUpperArm | GarmentTether.TopLeftForearm |
+        GarmentTether.TopRightUpperArm | GarmentTether.TopRightForearm;
+    private const int AllLowerHolds =
+        GarmentTether.LowerWaist | GarmentTether.LowerLeftThigh | GarmentTether.LowerLeftShin |
+        GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
 
     private void DrawArmorDetachmentEntrySection()
     {
@@ -53,16 +61,23 @@ public partial class MainWindow
             () => config.KoStripEars || config.KoStripNeck || config.KoStripWrists || config.KoStripRFinger || config.KoStripLFinger,
             v => config.KoStripEars = config.KoStripNeck = config.KoStripWrists = config.KoStripRFinger = config.KoStripLFinger = v);
 
-        var removed = config.KoStripPhysicsDrop || config.KoStripPhysicsDropClothing ? 0 : 1;
+        var removed = !(config.KoStripPhysicsDrop || config.KoStripPhysicsDropClothing) ? 1
+            : config.KoStripBreakApart ? 2 : 0;
         ImGui.SetNextItemWidth(ArmorDetachmentItemWidth());
         if (ImGui.Combo("Removed pieces##armordetach", ref removed, ArmorDetachmentRemovedLabels, ArmorDetachmentRemovedLabels.Length))
         {
-            config.KoStripPhysicsDrop = config.KoStripPhysicsDropClothing = removed == 0;
+            config.KoStripPhysicsDrop = config.KoStripPhysicsDropClothing = removed != 1;
+            config.KoStripBreakApart = removed == 2;
             config.Save();
         }
-        HelpMarker("Fall physically: each piece drops as its own object.\nJust vanish: pieces are hidden without spawning anything.");
+        HelpMarker("Fall physically: each piece drops as its own object.\n" +
+                   "Just vanish: pieces are hidden without spawning anything.\n" +
+                   "Break apart: like Fall physically, but body and legs tear into several pieces\n" +
+                   "(torso, sleeves, coat tails; waist, legs, skirt) that come off separately.\n" +
+                   "Heavier on performance: every piece uses one more helper character; when too few\n" +
+                   "are left, the garment falls in one piece instead.");
 
-        ImGui.BeginDisabled(removed != 0);
+        ImGui.BeginDisabled(removed == 1);
 
         var lifetime = config.KoStripCloneAutoExpireEnabled
             ? Math.Max(1, Array.IndexOf(ArmorDetachmentLifetimeSeconds, config.KoStripCloneAutoExpireSeconds))
@@ -86,11 +101,27 @@ public partial class MainWindow
         HelpMarker("Drop when the body settles: the garment stays on until the body comes to rest, then falls off\n" +
                    "and goes limp and flat wherever it is no longer around the body.\n" +
                    "Half off, hanging on the body: the parts ticked below stay on the body; the rest is pulled off,\n" +
-                   "folds, lies flat and swings with the body.");
+                   "folds, lies flat and swings with the body.\n" +
+                   "With Break apart, only the torso / waist piece can stay hanging; sleeves, legs,\n" +
+                   "coat tails and skirt panels always tear off and fall.");
 
         if (ArmorDetachmentGarmentPresets[garment] == 5)
         {
             ImGui.Indent();
+
+            if (ImGui.Button("Tick all##armordetachholds"))
+            {
+                config.KoStripTopHolds = AllTopHolds;
+                config.KoStripLowerHolds = AllLowerHolds;
+                config.Save();
+            }
+            ImGui.SameLine();
+            if (ImGui.Button("Untick all##armordetachholds"))
+            {
+                config.KoStripTopHolds = 0;
+                config.KoStripLowerHolds = 0;
+                config.Save();
+            }
 
             ImGui.TextUnformatted("Top stays on at");
             HelpMarker("Tick every part of the top that should stay on the body. Everything else comes off and\n" +

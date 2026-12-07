@@ -17,6 +17,7 @@ unsafe class Program
         public readonly Configuration Config = new();
         public readonly GlamourerIpc Glamour = new();
         public readonly DismembermentController Drops = new();
+        public readonly Dalamud.Plugin.Services.Log Log = new();
         public readonly KoStripController Controller;
         public Character* Actor = (Character*)NativeMemory.AllocZeroed((nuint)sizeof(Character));
         CharacterBase* draw = (CharacterBase*)NativeMemory.AllocZeroed((nuint)sizeof(CharacterBase));
@@ -39,7 +40,7 @@ unsafe class Program
             otherDraw->Models = (FFXIVClientStructs.FFXIV.Client.Graphics.Render.Model**)NativeMemory.AllocZeroed(80);
             otherDraw->Models[1] = (FFXIVClientStructs.FFXIV.Client.Graphics.Render.Model*)1;
             Services.ObjectTable.LocalPlayer = new Player { Address = Address };
-            Controller = new(Config, Glamour, Drops, new Dalamud.Plugin.Services.Log());
+            Controller = new(Config, Glamour, Drops, Log);
         }
         public void Dispose()
         {
@@ -48,8 +49,33 @@ unsafe class Program
             NativeMemory.Free(otherDraw->Models); NativeMemory.Free(otherDraw); NativeMemory.Free(Other);
         }
     }
-    static void Main()
+    static readonly GarmentRegion[] TopRegions =
+        { GarmentRegion.Torso, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve, GarmentRegion.Tail };
+
+    // A humanoid skeleton's garment-relevant bones (parents precede children, as in the game's skeletons).
+    static (string[] Names, int[] Parents) Skeleton()
     {
+        var bones = new (string Name, string? Parent)[]
+        {
+            ("n_root", null), ("n_hara", "n_root"), ("j_kosi", "n_hara"), ("j_sebo_a", "j_kosi"), ("j_sebo_b", "j_sebo_a"),
+            ("j_sebo_c", "j_sebo_b"), ("j_kubi", "j_sebo_c"), ("j_sako_l", "j_sebo_c"), ("j_sako_r", "j_sebo_c"),
+            ("j_ude_a_l", "j_sako_l"), ("j_ude_a_r", "j_sako_r"), ("j_ude_b_l", "j_ude_a_l"), ("j_ude_b_r", "j_ude_a_r"),
+            ("j_te_l", "j_ude_b_l"), ("j_te_r", "j_ude_b_r"), ("j_asi_a_l", "j_kosi"), ("j_asi_a_r", "j_kosi"),
+            ("j_asi_b_l", "j_asi_a_l"), ("j_asi_b_r", "j_asi_a_r"), ("j_sk_f_a_l", "j_kosi"), ("j_sk_f_b_l", "j_sk_f_a_l"),
+            ("j_sk_b_a_r", "j_kosi"), ("j_sk_b_b_r", "j_sk_b_a_r"),
+        };
+        var names = bones.Select(b => b.Name).ToArray();
+        var parents = bones.Select(b => b.Parent == null ? -1 : Array.IndexOf(names, b.Parent)).ToArray();
+        return (names, parents);
+    }
+
+    static void Main(string[] args)
+    {
+        if (args.Length > 0 && args[0] == "seams")
+        {
+            Seams.Run(args.Length > 1 ? args[1] : "C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack");
+            return;
+        }
         var tests = new (string, Action)[]
         {
             ("non-physics stripping stays immediate", () => {
@@ -263,6 +289,173 @@ unsafe class Program
                 f.Controller.Forget(f.OtherAddress);
                 f.Controller.StripOtherOnKo(f.OtherAddress, ally: true);
                 Check(f.Drops.Calls == 2, "revived ally kept its guard");
+            }),
+            // Break apart (Removed pieces = Break apart): regions, budget, lifecycle.
+            ("break apart is off by default: one whole piece", () => {
+                using var f = new Fixture(); f.Drops.Regions = TopRegions;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Calls == 1 && f.Drops.Spawns[0].Region == GarmentRegion.Whole, "broke apart while off");
+            }),
+            ("a top breaks into one clone per region, all committed together", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Calls == 4, "not one clone per region");
+                var mask = GarmentBreak.RegionMask(TopRegions);
+                for (var i = 0; i < 4; i++)
+                    Check(f.Drops.Spawns[i].Region == TopRegions[i] && f.Drops.Spawns[i].Mask == mask && f.Drops.Spawns[i].Slot == 1,
+                        $"region {i} spawned wrong");
+                Check(f.Drops.Spawns[1].Bone == "j_ude_a_l" && f.Drops.Spawns[2].Bone == "j_ude_a_r" && f.Drops.Spawns[0].Bone == "j_kosi",
+                    "region attach bones");
+                for (var i = 0; i < 3; i++) f.Drops.Operations[i].Ready();
+                f.Controller.Tick(.1f);
+                Check(f.Glamour.Removes == 0, "stripped before every region was ready");
+                f.Drops.Operations[3].Ready(); f.Controller.Tick(.1f);
+                Check(f.Glamour.Removes == 1 && f.Drops.Operations.All(o => o.IsCommitted), "regions not committed together");
+                Check(f.Log.Lines.Exists(l => l.Contains("breaks apart") && l.Contains("4 region(s)") && l.Contains("setup")),
+                    "no break log line");
+            }),
+            ("one failed region cancels every region and keeps the outfit", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions;
+                f.Controller.StripNow(f.Address); f.Drops.Operations[2].Cancel();
+                foreach (var o in f.Drops.Operations) if (!o.IsCancelled) o.Ready();
+                f.Controller.Tick(.1f);
+                Check(f.Glamour.Removes == 0 && f.Drops.Operations.All(o => o.IsCancelled), "partial break committed");
+            }),
+            ("a region that cannot be created rolls the break back", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions; f.Drops.FailCall = 3;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Operations.Count == 2 && f.Drops.Operations.All(o => o.IsCancelled) && f.Glamour.Removes == 0,
+                    "orphaned regions or stripped outfit");
+            }),
+            ("reset cancels every region", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions;
+                f.Controller.StripNow(f.Address); f.Controller.Reset();
+                foreach (var o in f.Drops.Operations) o.Ready();
+                f.Controller.Tick(.1f);
+                Check(f.Drops.Operations.All(o => o.IsCancelled) && f.Glamour.Removes == 0, "a region survived reset");
+            }),
+            ("the player's budget: the whole piece when the regions do not fit", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions;
+                f.Drops.Own = GarmentBreak.PlayerCloneBudget - 3;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Calls == 1 && f.Drops.Spawns[0].Region == GarmentRegion.Whole, "over the player's budget");
+                Check(f.Log.Lines.Exists(l => l.Contains("drops whole")), "no budget log line");
+                using var g = new Fixture(); g.Config.KoStripBreakApart = true; g.Drops.Regions = TopRegions;
+                g.Drops.Own = GarmentBreak.PlayerCloneBudget - 4;
+                g.Controller.StripNow(g.Address);
+                Check(g.Drops.Calls == 4, "exactly enough budget did not break");
+                using var h = new Fixture(); h.Config.KoStripBreakApart = true; h.Drops.Regions = TopRegions; h.Drops.Free = 3;
+                h.Controller.StripNow(h.Address);
+                Check(h.Drops.Calls == 1, "broke with too few free clone slots");
+            }),
+            ("others break within their cap without retiring older pieces for it", () => {
+                using var f = new Fixture(); f.Config.KoStripEnemies = true; f.Config.KoStripBreakApart = true;
+                f.Drops.Regions = TopRegions; f.Drops.Own = 4;
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
+                Check(f.Drops.Calls == 4 && f.Drops.LastKeep == KoStripController.MaxOthersDroppedPieces - 4, "enemy break or its room");
+                using var g = new Fixture(); g.Config.KoStripEnemies = true; g.Config.KoStripBreakApart = true;
+                g.Drops.Regions = TopRegions; g.Drops.Own = KoStripController.MaxOthersDroppedPieces - 2;
+                g.Controller.StripOtherOnKo(g.OtherAddress, ally: false);
+                Check(g.Drops.Calls == 1 && g.Drops.LastKeep == KoStripController.MaxOthersDroppedPieces - 1,
+                    "a full cap still broke the piece or asked room for regions");
+            }),
+            ("gloves, boots and hats never break", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true; f.Drops.Regions = TopRegions;
+                f.Config.KoStripBody = false; f.Config.KoStripHands = true; f.Config.KoStripHead = true; f.Config.KoStripPhysicsDrop = true;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Calls == 3 && f.Drops.Spawns.All(s => s.Region == GarmentRegion.Whole), "a paired piece or hat broke");
+            }),
+            ("a garment with one region drops whole", () => {
+                using var f = new Fixture(); f.Config.KoStripBreakApart = true;
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.Calls == 1 && f.Drops.Spawns[0].Region == GarmentRegion.Whole, "one-region garment");
+            }),
+            // GarmentBreak itself (pure).
+            ("bones map to regions by their chain", () => {
+                var (names, parents) = Skeleton();
+                var top = GarmentBreak.Classify(1, names, parents);
+                GarmentRegion At(GarmentRegion[] r, string bone) => r[Array.IndexOf(names, bone)];
+                Check(At(top, "j_te_l") == GarmentRegion.LeftSleeve && At(top, "j_ude_a_r") == GarmentRegion.RightSleeve &&
+                      At(top, "j_sako_l") == GarmentRegion.Torso && At(top, "j_sk_f_b_l") == GarmentRegion.Tail &&
+                      At(top, "j_asi_b_l") == GarmentRegion.Torso && At(top, "n_root") == GarmentRegion.Torso, "top classification");
+                var legs = GarmentBreak.Classify(3, names, parents);
+                Check(At(legs, "j_asi_b_l") == GarmentRegion.LeftLeg && At(legs, "j_asi_a_r") == GarmentRegion.RightLeg &&
+                      At(legs, "j_sk_b_b_r") == GarmentRegion.Skirt && At(legs, "j_kosi") == GarmentRegion.Waist &&
+                      At(legs, "j_ude_a_l") == GarmentRegion.Waist, "legs classification");
+            }),
+            ("regions come from how the model's vertices are skinned", () => {
+                var (names, parents) = Skeleton();
+                int I(string bone) => Array.IndexOf(names, bone);
+                // count vertices skinned fully to a bone, plus blended ones (half and half).
+                List<GarmentBreak.VertexWeights> Mesh(params (string Bone, int Pure, string? Blend, int Blended)[] parts)
+                {
+                    var list = new List<GarmentBreak.VertexWeights>();
+                    foreach (var (bone, pure, blend, blended) in parts)
+                    {
+                        for (var i = 0; i < pure; i++) list.Add(new(new[] { I(bone) }, new[] { 1f }));
+                        for (var i = 0; i < blended; i++) list.Add(new(new[] { I(bone), I(blend!) }, new[] { .55f, .45f }));
+                    }
+                    return list;
+                }
+                var jacket = Mesh(("j_sebo_b", 600, null, 0), ("j_ude_a_l", 80, "j_sako_l", 20), ("j_ude_a_r", 80, "j_sako_r", 20),
+                    ("j_sk_f_b_l", 120, "j_kosi", 40));
+                var full = GarmentBreak.PlanRegions(1, names, parents, jacket);
+                Check(full.SequenceEqual(TopRegions), "jacket: " + string.Join(",", full));
+                // A sleeveless top: the arm bones carry a sliver (under 3%) - it stays on the torso.
+                var sleeveless = GarmentBreak.PlanRegions(1, names, parents,
+                    Mesh(("j_sebo_b", 900, null, 0), ("j_ude_a_l", 10, null, 0), ("j_ude_a_r", 10, null, 0)));
+                Check(sleeveless.SequenceEqual(new[] { GarmentRegion.Whole }), "sleeveless top broke: " + string.Join(",", sleeveless));
+                // A hem that is mostly blend across the seam stays on the torso.
+                var shirt = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_b", 600, null, 0),
+                    ("j_ude_a_l", 100, null, 0), ("j_ude_a_r", 100, null, 0), ("j_sk_f_a_l", 40, "j_kosi", 120)));
+                Check(shirt.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve }), "shirt");
+                var trousers = GarmentBreak.PlanRegions(3, names, parents,
+                    Mesh(("j_kosi", 200, null, 0), ("j_asi_b_l", 300, "j_asi_a_l", 50), ("j_asi_a_r", 300, null, 0)));
+                Check(trousers.SequenceEqual(new[] { GarmentRegion.Waist, GarmentRegion.LeftLeg, GarmentRegion.RightLeg }), "trousers");
+                var skirt = GarmentBreak.PlanRegions(3, names, parents, Mesh(("j_kosi", 100, null, 0),
+                    ("j_asi_a_l", 100, null, 0), ("j_asi_a_r", 100, null, 0), ("j_sk_b_b_r", 300, null, 0)));
+                Check(skirt.SequenceEqual(new[] { GarmentRegion.Waist, GarmentRegion.LeftLeg, GarmentRegion.RightLeg, GarmentRegion.Skirt }), "skirt");
+                // Only the side regions: no anchor piece; a lone side region is no break.
+                var legsOnly = GarmentBreak.PlanRegions(3, names, parents, Mesh(("j_asi_a_l", 100, null, 0), ("j_asi_a_r", 100, null, 0)));
+                Check(legsOnly.SequenceEqual(new[] { GarmentRegion.LeftLeg, GarmentRegion.RightLeg }), "legs only");
+                Check(GarmentBreak.PlanRegions(3, names, parents, Mesh(("j_asi_a_l", 100, null, 0))).SequenceEqual(new[] { GarmentRegion.Whole }), "one leg");
+                Check(GarmentBreak.PlanRegions(2, names, parents, jacket).SequenceEqual(new[] { GarmentRegion.Whole }), "gloves");
+                // Sleeves (and legs) come off as a pair or not at all.
+                var oneDirtySleeve = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_b", 600, null, 0),
+                    ("j_ude_a_l", 100, null, 0), ("j_ude_a_r", 20, "j_sako_r", 80), ("j_sk_f_b_l", 120, null, 0)));
+                Check(oneDirtySleeve.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.Tail }), "one sleeve: " + string.Join(",", oneDirtySleeve));
+                // A side region that is not a piece shows with the anchor.
+                var mask = GarmentBreak.RegionMask(shirt);
+                Check(GarmentBreak.Effective(GarmentRegion.Tail, mask, 1) == GarmentRegion.Torso &&
+                      GarmentBreak.Effective(GarmentRegion.LeftSleeve, mask, 1) == GarmentRegion.LeftSleeve, "effective region");
+            }),
+            ("only sleeves, legs, tails and skirts tear off; the anchor can hang", () => {
+                Check(!GarmentBreak.IsDetached(GarmentRegion.Whole) && !GarmentBreak.IsDetached(GarmentRegion.Torso) &&
+                      !GarmentBreak.IsDetached(GarmentRegion.Waist) && GarmentBreak.IsDetached(GarmentRegion.LeftSleeve) &&
+                      GarmentBreak.IsDetached(GarmentRegion.Skirt) && GarmentBreak.IsDetached(GarmentRegion.Tail), "detached set");
+            }),
+            ("hidden bones collapse at the seam joint", () => {
+                var (names, parents) = Skeleton();
+                int I(string bone) => Array.IndexOf(names, bone);
+                var mask = GarmentBreak.RegionMask(TopRegions);
+                var (map, rootOf, shown) = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.LeftSleeve);
+                Check(shown.SequenceEqual(new[] { I("j_ude_a_l") }), "sleeve roots");
+                Check(GarmentBreak.SeamBone(I("j_kosi"), map, rootOf, shown, GarmentRegion.Torso) == I("j_ude_a_l") &&
+                      GarmentBreak.SeamBone(I("j_te_r"), map, rootOf, shown, GarmentRegion.Torso) == I("j_ude_a_r") &&
+                      GarmentBreak.SeamBone(I("j_sk_f_b_l"), map, rootOf, shown, GarmentRegion.Torso) == I("j_sk_f_a_l"),
+                    "sleeve clone seams");
+                var torso = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.Torso);
+                Check(GarmentBreak.SeamBone(I("j_te_l"), torso.Map, torso.RootOf, torso.ShownRoots, GarmentRegion.Torso) == I("j_ude_a_l"),
+                    "torso clone seam");
+                var tail = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.Tail);
+                Check(tail.ShownRoots.SequenceEqual(new[] { I("j_sk_f_a_l"), I("j_sk_b_a_r") }), "tail roots (one per chain)");
+                Check(GarmentBreak.SeamBone(I("j_kosi"), tail.Map, tail.RootOf, tail.ShownRoots, GarmentRegion.Torso) == I("j_kosi"),
+                    "with several chain heads an anchor bone stays at its own joint");
+            }),
+            ("budget arithmetic", () => {
+                Check(GarmentBreak.Room(free: 10, own: 12, cap: 16) == 4 && GarmentBreak.Room(free: 2, own: 0, cap: 16) == 2 &&
+                      GarmentBreak.Room(free: 5, own: 20, cap: 16) == 0, "room");
+                Check(GarmentBreak.FitsBudget(4, 4) && !GarmentBreak.FitsBudget(4, 3) && !GarmentBreak.FitsBudget(1, 9), "fits");
             }),
         };
         foreach (var (name, test) in tests) { test(); Console.WriteLine($"PASS {name}"); }

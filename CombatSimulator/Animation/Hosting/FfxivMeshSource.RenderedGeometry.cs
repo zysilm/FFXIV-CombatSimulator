@@ -174,7 +174,7 @@ internal sealed unsafe partial class FfxivMeshSource
         return file.Exists && file.Length is > 0 and <= 16777216 ? File.ReadAllBytes(resolved) : null;
     }
 
-    private static bool TryLoadRenderedModel(ResourceHandle* resource, string path, out ModelGeometryData data, out string route)
+    internal static bool TryLoadRenderedModel(ResourceHandle* resource, string path, out ModelGeometryData data, out string route)
     {
         data = new(); route = "unavailable";
         // Some resource versions retain the full MDL; others expose metadata only. Only accept

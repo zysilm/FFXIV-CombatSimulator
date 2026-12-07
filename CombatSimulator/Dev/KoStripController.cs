@@ -363,33 +363,49 @@ public unsafe class KoStripController : IDisposable
             Address = characterAddress, ObjectIndex = objectIndex, Slot = slot, Other = other,
             EntityId = ((GameObject*)characterAddress)->EntityId,
         };
-        if (other)
-        {
-            var needed = 0;
-            foreach (var drop in EnumerateGearDrops(slot.ApiSlot))
-                if (drop.Clothing ? config.KoStripPhysicsDropClothing : config.KoStripPhysicsDrop)
-                    needed++;
-            if (needed > 0)
-            {
-                var retired = dismemberment.RetireOldestOthersGearPieces(MaxOthersDroppedPieces - needed);
-                if (retired > 0)
-                    log.Info($"KoStrip: others' dropped pieces at the cap ({MaxOthersDroppedPieces}); retired the oldest {retired}");
-            }
-        }
+        // "Break apart": a body top / lower garment comes off as several regions, one helper clone each, when
+        // the budget has room for all of them; otherwise it drops whole.
+        var setupClock = System.Diagnostics.Stopwatch.StartNew();
+        var plans = new List<(GearDropSpec Drop, IReadOnlyList<GarmentRegion> Regions)>();
+        var needed = 0;
         foreach (var drop in EnumerateGearDrops(slot.ApiSlot))
         {
             if (!(drop.Clothing ? config.KoStripPhysicsDropClothing : config.KoStripPhysicsDrop))
                 continue;
-            var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, drop.KeepSlot, glamourBase64,
-                hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone);
-            if (operation == null)
+            var regions = PlanBreak(characterAddress, drop, slot.ApiSlot, other);
+            plans.Add((drop, regions));
+            needed += regions.Count;
+        }
+        if (other && needed > 0)
+        {
+            var retired = dismemberment.RetireOldestOthersGearPieces(MaxOthersDroppedPieces - needed);
+            if (retired > 0)
+                log.Info($"KoStrip: others' dropped pieces at the cap ({MaxOthersDroppedPieces}); retired the oldest {retired}");
+        }
+        foreach (var (drop, regions) in plans)
+        {
+            var mask = GarmentBreak.RegionMask(regions);
+            foreach (var region in regions)
             {
-                foreach (var piece in preparation.Pieces) piece.Cancel();
-                log.Warning($"KoStrip: could not prepare slot {slot.ApiSlot}; original appearance retained");
-                return default;
+                var operation = dismemberment.SpawnGearDrop(characterAddress, GarmentBreak.AttachBone(region, drop.Bone),
+                    drop.KeepSlot, glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone,
+                    region: region, regionMask: mask);
+                if (operation == null)
+                {
+                    foreach (var piece in preparation.Pieces) piece.Cancel();
+                    log.Warning($"KoStrip: could not prepare slot {slot.ApiSlot}; original appearance retained");
+                    return default;
+                }
+                preparation.Pieces.Add(operation);
+                nDrop++;
             }
-            preparation.Pieces.Add(operation);
-            nDrop++;
+            if (regions.Count > 1)
+            {
+                var names = new List<string>(regions.Count);
+                foreach (var region in regions) names.Add(GarmentBreak.Name(region));
+                log.Info($"KoStrip: slot {slot.ApiSlot} breaks apart on 0x{characterAddress:X} — {regions.Count} region(s) " +
+                         $"({string.Join(", ", names)}), {regions.Count} helper clone(s), setup {setupClock.Elapsed.TotalMilliseconds:F1} ms");
+            }
         }
 
         if (nDrop > 0)
@@ -404,6 +420,31 @@ public unsafe class KoStripController : IDisposable
 
         SetEquipmentDirect(character, slot.GameSlot, 0);
         return new StripResult(0, 1, nDrop);
+    }
+
+    private static readonly IReadOnlyList<GarmentRegion> WholePiece = new[] { GarmentRegion.Whole };
+
+    /// <summary>
+    /// The regions a removed piece comes off as: several with "Break apart" for a body top / lower garment
+    /// whose model has them, when every region gets a helper clone within the budget (the player's
+    /// <see cref="GarmentBreak.PlayerCloneBudget"/>; others' <see cref="MaxOthersDroppedPieces"/>, without
+    /// retiring older pieces for it); otherwise the whole piece.
+    /// </summary>
+    private IReadOnlyList<GarmentRegion> PlanBreak(nint characterAddress, GearDropSpec drop, byte apiSlot, bool other)
+    {
+        if (!config.KoStripBreakApart || drop.HiddenOppositeRootBone != null || !GarmentBreak.CanBreakSlot(drop.KeepSlot))
+            return WholePiece;
+        var regions = dismemberment.PlanGarmentRegions(characterAddress, drop.KeepSlot);
+        if (regions.Count < 2)
+            return WholePiece;
+        var usage = dismemberment.HelperCloneUsage(characterAddress, other, drop.KeepSlot);
+        var cap = other ? MaxOthersDroppedPieces : GarmentBreak.PlayerCloneBudget;
+        var room = GarmentBreak.Room(usage.Free, usage.Own, cap);
+        if (GarmentBreak.FitsBudget(regions.Count, room))
+            return regions;
+        log.Info($"KoStrip: slot {apiSlot} on 0x{characterAddress:X} drops whole — breaking it needs {regions.Count} helper clones, " +
+                 $"room for {room} ({usage.Own} in use of {cap}, {usage.Free} free)");
+        return WholePiece;
     }
 
     private void TickPreparedStrips(float deltaTime)

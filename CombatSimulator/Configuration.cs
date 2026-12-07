@@ -145,6 +145,11 @@ public partial class Configuration : IPluginConfiguration
     public bool KoStripPhysicsDrop { get; set; } = true;
     public bool KoStripPhysicsDropClothing { get; set; } = true;
 
+    // "Removed pieces" = Break apart: with the physical drop on, a body top / lower garment comes off as
+    // several pieces (torso, sleeves, tails; waist, legs, skirt), each its own helper clone
+    // (Dev/GarmentBreak.cs). Off by default (2026-12-07).
+    public bool KoStripBreakApart { get; set; } = false;
+
     // Auto-recycle: despawn a physics-dropped piece a fixed time after it settles, rather than letting
     // it linger until reset/zone-change. Off by default — a stale dropped piece surviving into a zone
     // transition is the known crash exposure this exists to reduce.

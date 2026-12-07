@@ -195,6 +195,7 @@
 
 - Armor Detachment 触发：Off / On KO（倒地当下）/ On ragdoll activated（该角色布娃娃物理开始时）；“每次受击”删除。设置 `KoStripTrigger`，旧键 `KoStripEnabled`/`KoStripOnHitEnabled` 迁移后退役。
 - 分离 Timing：On death（默认，死亡当下；身体上的部位在布娃娃开始前由插件逐帧收起）/ On ragdoll activated。设置 `DismemberTiming`，玩家与敌人共用。
+- Armor Detachment → Removed pieces 第三项 Break apart（2026-12-07，用户批准“方案 1”；默认不开）：上衣/下装按骨骼区域撕成几块，每块一个辅助角色，接缝按骨骼分界（接受跨界三角形被压扁）；半脱挂时只有躯干/腰那块能挂，其余撕下掉落；辅助角色不够时整件掉落 → [GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md)。
 
 ### 死亡引导（2026-11-22，用户裁决）
 
@@ -405,6 +406,11 @@
 ### 2026-12-06 批次
 
 - [ ] 开打即在射程内就原地出手（`CombatantMath.InReachOnEngage`、`SimulatedNpc.ReachTarget`）：War Generator 把敌人刷在约 1.2 yalm 处开战，近战敌人不再先往里挪到站位间隙再打，站着就打；远程/法系敌人开战时目标已在射程内同样原地开火。换目标时同理（新目标已在射程内就不走）。目标跑出射程后照旧追击、停在站位间隙。开 Enhanced enemy tactics 时：近战名额（Melee attackers at once）未满则贴身的新敌人当帧拿到名额、原地打；名额已满仍去外圈等位（上限不变）。只改敌人，队友不变。
+
+### 2026-12-07 批次
+
+- [ ] **衣物撕裂成几块（Break apart）**（分支 `feat/garment-break-apart`，用户批准“方案 1”）→ [GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md)：Ragdoll 页签 → **Armor Detachment** 折叠栏 → **Removed pieces** 选第三项 **Break apart**（默认仍是 Fall physically；设置 `KoStripBreakApart`，已保存的设置不动）。勾 Body / Legs，点 **Detach Now** 或倒地：上衣分成躯干、左右袖子、（有的话）下摆/燕尾，下装分成腰、左右腿、（有的话）裙摆，每块一个辅助角色，按骨骼分界，接缝处跨边界的三角形会被压扁（离线：各块自身顶点 p95 位移 34 mm，旧的“整段收到子树根”做法 144 mm）。要看：① 脱落前整件看起来完整、没有缝、没有闪；② 身体静止后各块分别滑落并散开（袖子/腿往各自一侧，下摆/裙摆往后），不叠成一堆；③ 接缝处（肩、腰、胯）有没有难看的拉丝或尖刺；④ 下摆/裙摆那一块（一个髋部刚体 + 垂下的链）落地是否自然；⑤ Body / Legs = **Half off, hanging on the body** 时只有躯干/腰那块按勾选挂在身上（Waist/Belly/Chest/Collar，肩头算 Upper arm），袖子、腿、下摆、裙摆一律撕下掉落；⑥ Dropped pieces 选 Fade 时每一块都淡出；Reset、传送/换区后没有残留的块，换区不崩；⑦ Allies / Enemies 勾上时敌人也撕裂，打多个敌人后（每人上限 16 块，不为撕裂挤掉旧块）后来的衣物整件掉落；⑧ 帧数（每人最多多 7 个辅助角色）；⑨ Penumbra 模组衣物也能撕裂（读不到模型时整件掉，日志一行）。日志：`KoStrip: slot 4 breaks apart on 0x… — 4 region(s) (torso, left sleeve, right sleeve, tail), 4 helper clone(s), setup N ms`（slot 4 上衣、7 下装）；预算不够 `KoStrip: slot … drops whole — breaking it needs N helper clones, room for M (…)`；每块 `GearDrop: clone idx=… armed (slot=1, bone=j_ude_a_l, region=left sleeve, hanging=False)`；读不到模型 `GearDrop: break apart — model of slot … could not be read (…); it drops whole`。先定的数值（可调）：侧块至少占 3% 顶点且 70% 顶点 ≥90% 权重在块内才单独成块、左右成对决定；散开速度 0.9 m/s + 上抬 0.45 m/s；玩家预算 16 个辅助角色。
+- [ ] **Half off 勾选表加“Tick all / Untick all”**：Ragdoll 页签 → Armor Detachment → Body / Legs = Half off, hanging on the body 时，“Top stays on at” 表上方一行两个按钮；Tick all 把上衣 8 项和下装 5 项全勾上，Untick all 全部取消，两张表同时变，立刻保存。
 
 ## 5. 搁置与未完成
 

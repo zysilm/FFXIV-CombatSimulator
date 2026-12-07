@@ -50,7 +50,9 @@ Fourteen checks execute the production KoStripController and operation state mac
 allocation/IPC and locally allocated native-layout character fixtures. They cover immediate
 non-physics behavior, successful commit, allocation and synchronization failures, paired pieces,
 reset, manual operation with KO disabled, changed outfits, timeout, logout, repeated clicks and
-on-hit retry. No native game functions are invoked by these tests.
+on-hit retry. No native game functions are invoked by these tests. Since 2026-12-07 they also cover
+"Removed pieces" = Break apart (one clone per garment region, committed together; budgets) — see
+[GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md).
 
 `Tests/GearDropProbe` is a separate Windows read-only diagnostic using ReadProcessMemory. It does
 not inject code, write game memory or call game functions. `--watch` observes the player and local
