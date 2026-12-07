@@ -343,6 +343,9 @@ public unsafe partial class DismembermentController : IDisposable
         // Per body: collapse progress (0 worn volume .. 1 flat panel) and whether the collision box has
         // already been swapped for the flat one. See GarmentFlatten.
         public bool TetherLost;        // the body the pinned segments follow is gone; let them fall
+        // Half off: the clone bones drawn exactly as worn, copied from the body each frame (every bone whose
+        // nearest rig segment is pinned). Null until first needed; empty when nothing is pinned.
+        public int[]? MirroredBones;
         public float[] Flatten = Array.Empty<float>();
         public bool[] FlattenShapeApplied = Array.Empty<bool>();
     }
@@ -524,6 +527,7 @@ public unsafe partial class DismembermentController : IDisposable
         this.log = log;
         boneService.OnRenderFrame += OnRenderFrame;
         boneService.OnFinalPoseModifiers += HideSeparatedPartsOnBodies;
+        boneService.OnFinalPoseModifiers += MirrorHangingGarments;
     }
 
     public bool HasAny => clones.Count > 0 || pending.Count > 0;
@@ -3798,6 +3802,130 @@ public unsafe partial class DismembermentController : IDisposable
             LogGarmentRelease(c, rig, avgLinear);
         }
         return true;
+    }
+
+    /// <summary>
+    /// The parts of a hanging garment that stay on are drawn exactly as the body wears them: after every
+    /// other pose writer of the frame (the body's ragdoll included), so the copied pose is the one the body
+    /// is drawn with. Break apart's region collapse is re-applied afterwards: bones outside the region stay
+    /// hidden.
+    /// </summary>
+    private void MirrorHangingGarments()
+    {
+        if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        foreach (var c in clones)
+        {
+            if (!c.Armed || !c.GearTethered || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig) continue;
+            try
+            {
+                if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
+                MirrorPinnedSegments(skel, c, rig);
+                if (c.GearRegion != GarmentRegion.Whole)
+                    IsolateGarmentRegion(skel, c);
+            }
+            catch (Exception ex)
+            {
+                log.Warning(ex, $"GearDrop: clone idx={c.ObjectIndex} could not mirror its retained part");
+            }
+        }
+    }
+
+    /// <summary>
+    /// Half off: every clone bone that belongs to a pinned segment (its nearest rig segment, itself or up the
+    /// chain, is pinned: the segment's own bone and every descendant not under another segment, so breasts,
+    /// soft-tissue bones, collar and spine helpers, skirt bones under a pinned waist) takes the body's live
+    /// pose, converted from the body's skeleton frame into the clone's. Extra skeletons attached under such
+    /// a bone too. The rig only drives one bone per segment; without this the bones it does not drive kept the
+    /// frozen release pose and the retained part clipped into the moving body.
+    /// </summary>
+    private void MirrorPinnedSegments(SkeletonAccess skel, Clone c, GarmentRig rig)
+    {
+        if (objectTable.LocalPlayer is not { } player || player.Address != c.SourceAddress) return;
+        if (boneService.TryGetSkeleton(c.SourceAddress) is not { } source) return;
+        var n = Math.Min(skel.BoneCount, skel.ParentCount);
+        if (source.BoneCount != skel.BoneCount || source.ParentCount != skel.ParentCount) return;
+        var cloneSkeleton = skel.CharBase->Skeleton;
+        var sourceSkeleton = source.CharBase->Skeleton;
+        if (cloneSkeleton == null || sourceSkeleton == null) return;
+
+        if (rig.MirroredBones == null)
+        {
+            // Owner = nearest rig segment up the chain (itself included); mirrored when that segment is pinned.
+            var pinnedBones = new Dictionary<int, bool>();
+            foreach (var rb in rig.Bodies)
+                if (rb.BoneIndex >= 0) pinnedBones[rb.BoneIndex] = rb.Pinned;
+            var list = new List<int>();
+            for (var i = 0; i < n; i++)
+            {
+                var bone = i;
+                for (var guard = 0; bone >= 0 && bone < n && guard < 256; guard++)
+                {
+                    if (pinnedBones.TryGetValue(bone, out var pinned))
+                    {
+                        if (pinned) list.Add(i);
+                        break;
+                    }
+                    bone = skel.HavokSkeleton->ParentIndices[bone];
+                }
+            }
+            rig.MirroredBones = list.ToArray();
+            var segments = new List<string>();
+            foreach (var rb in rig.Bodies) if (rb.Pinned) segments.Add(rb.BoneName);
+            log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot}" +
+                     (c.GearRegion != GarmentRegion.Whole ? $" {GarmentBreak.Name(c.GearRegion)}" : "") +
+                     $" hangs on the body: {list.Count} bone(s) mirrored from the body's live pose (pinned segments: {string.Join(", ", segments)})");
+        }
+        if (rig.MirroredBones.Length == 0) return;
+
+        // Body model space -> world -> clone model space (skeleton position, rotation and scale of each).
+        var sp = new Vector3(sourceSkeleton->Transform.Position.X, sourceSkeleton->Transform.Position.Y, sourceSkeleton->Transform.Position.Z);
+        var sr = Quaternion.Normalize(new Quaternion(sourceSkeleton->Transform.Rotation.X, sourceSkeleton->Transform.Rotation.Y,
+            sourceSkeleton->Transform.Rotation.Z, sourceSkeleton->Transform.Rotation.W));
+        var ss = new Vector3(sourceSkeleton->Transform.Scale.X, sourceSkeleton->Transform.Scale.Y, sourceSkeleton->Transform.Scale.Z);
+        var cp = new Vector3(cloneSkeleton->Transform.Position.X, cloneSkeleton->Transform.Position.Y, cloneSkeleton->Transform.Position.Z);
+        var cr = Quaternion.Normalize(new Quaternion(cloneSkeleton->Transform.Rotation.X, cloneSkeleton->Transform.Rotation.Y,
+            cloneSkeleton->Transform.Rotation.Z, cloneSkeleton->Transform.Rotation.W));
+        var cs = new Vector3(cloneSkeleton->Transform.Scale.X, cloneSkeleton->Transform.Scale.Y, cloneSkeleton->Transform.Scale.Z);
+        if (!(ss.X > 1e-4f && ss.Y > 1e-4f && ss.Z > 1e-4f)) ss = Vector3.One;
+        if (!(cs.X > 1e-4f && cs.Y > 1e-4f && cs.Z > 1e-4f)) cs = Vector3.One;
+        var crInv = Quaternion.Inverse(cr);
+        var rotation = Quaternion.Normalize(crInv * sr);
+
+        void Copy(ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf from,
+            ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf to)
+        {
+            var world = sp + Vector3.Transform(new Vector3(from.Translation.X, from.Translation.Y, from.Translation.Z) * ss, sr);
+            var model = Vector3.Transform(world - cp, crInv) / cs;
+            var r = Quaternion.Normalize(rotation * new Quaternion(from.Rotation.X, from.Rotation.Y, from.Rotation.Z, from.Rotation.W));
+            to.Translation.X = model.X; to.Translation.Y = model.Y; to.Translation.Z = model.Z;
+            to.Rotation.X = r.X; to.Rotation.Y = r.Y; to.Rotation.Z = r.Z; to.Rotation.W = r.W;
+            to.Scale.X = from.Scale.X; to.Scale.Y = from.Scale.Y; to.Scale.Z = from.Scale.Z;
+        }
+
+        var mirrored = new HashSet<int>(rig.MirroredBones);
+        foreach (var i in rig.MirroredBones)
+            Copy(ref source.Pose->ModelPose.Data[i], ref skel.Pose->ModelPose.Data[i]);
+
+        // Extra skeletons (soft-tissue / garment bones of mods) attached under a mirrored bone.
+        for (var ps = 1; ps < cloneSkeleton->PartialSkeletonCount; ps++)
+        {
+            var to = cloneSkeleton->PartialSkeletons[ps].GetHavokPose(0);
+            if (to == null || to->Skeleton == null || to->ModelInSync == 0 || to->Skeleton->Bones.Length < 1) continue;
+            var name = to->Skeleton->Bones[0].Name.String ?? "";
+            var mainIdx = boneService.ResolveBoneIndex(skel, name);
+            if (mainIdx < 0 || !mirrored.Contains(mainIdx)) continue;
+            FFXIVClientStructs.Havok.Animation.Rig.hkaPose* from = null;
+            for (var qs = 1; qs < sourceSkeleton->PartialSkeletonCount && from == null; qs++)
+            {
+                var candidate = sourceSkeleton->PartialSkeletons[qs].GetHavokPose(0);
+                if (candidate != null && candidate->Skeleton != null && candidate->Skeleton->Bones.Length > 0 &&
+                    candidate->Skeleton->Bones[0].Name.String == name)
+                    from = candidate;
+            }
+            if (from == null || from->ModelInSync == 0 || from->ModelPose.Length != to->ModelPose.Length) continue;
+            for (var b = 0; b < to->ModelPose.Length; b++)
+                Copy(ref from->ModelPose.Data[b], ref to->ModelPose.Data[b]);
+        }
     }
 
     /// <summary>
@@ -8091,6 +8219,7 @@ public unsafe partial class DismembermentController : IDisposable
     {
         boneService.OnRenderFrame -= OnRenderFrame;
         boneService.OnFinalPoseModifiers -= HideSeparatedPartsOnBodies;
+        boneService.OnFinalPoseModifiers -= MirrorHangingGarments;
         RemoveAll();
         DestroySimulation();
     }
