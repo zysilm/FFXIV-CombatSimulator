@@ -257,4 +257,31 @@ public static class GarmentBreak
 
     /// <summary>Break the piece only if every region gets its own clone; otherwise it drops whole.</summary>
     public static bool FitsBudget(int regionCount, int room) => regionCount >= 2 && regionCount <= room;
+
+    // The segments of the top (slot 1) and lower (slot 3) garment rigs, by the bone each starts at.
+    private static readonly string[] TopRigBones =
+        { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c", "j_sako_l", "j_sako_r", "j_ude_a_l", "j_ude_b_l", "j_ude_a_r", "j_ude_b_r" };
+    private static readonly string[] LowerRigBones = { "j_kosi", "j_asi_a_l", "j_asi_b_l", "j_asi_a_r", "j_asi_b_r" };
+
+    /// <summary>
+    /// Does a garment (or one region of it) hang on the body: is one of its own rig segments held
+    /// (<paramref name="isHeld"/>: by the bone the segment starts at)? A region torn off never hangs; nothing
+    /// held means the garment slides straight off.
+    /// </summary>
+    public static bool WillHang(int modelSlot, GarmentRegion region, int regionMask, Func<string, bool> isHeld)
+    {
+        if (!CanBreakSlot(modelSlot) || IsDetached(region)) return false;
+        foreach (var bone in modelSlot == 1 ? TopRigBones : LowerRigBones)
+        {
+            if (!isHeld(bone)) continue;
+            if (region == GarmentRegion.Whole) return true;
+            var raw = bone.StartsWith("j_ude_", StringComparison.Ordinal)
+                ? bone.EndsWith("_l", StringComparison.Ordinal) ? GarmentRegion.LeftSleeve : GarmentRegion.RightSleeve
+                : bone.StartsWith("j_asi_", StringComparison.Ordinal)
+                    ? bone.EndsWith("_l", StringComparison.Ordinal) ? GarmentRegion.LeftLeg : GarmentRegion.RightLeg
+                    : AnchorRegion(modelSlot);
+            if (Effective(raw, regionMask, modelSlot) == region) return true;
+        }
+        return false;
+    }
 }

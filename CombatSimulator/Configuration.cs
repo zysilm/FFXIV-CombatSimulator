@@ -57,6 +57,7 @@ public partial class Configuration : IPluginConfiguration
     public bool NpcCollisionConvexHullDefaultMigrated20260716 { get; set; } = false;
     public bool RagdollLegModelRebuildMigrated20260816 { get; set; } = false;
     public bool EnemyTacticsMeleeCapMigrated20261102 { get; set; } = false;
+    public bool ArmorDetachmentGarmentHoldsMigrated20261207 { get; set; } = false;
 
     // General
     public bool ShowMainWindow { get; set; } = false;
@@ -156,14 +157,10 @@ public partial class Configuration : IPluginConfiguration
     public bool KoStripCloneAutoExpireEnabled { get; set; } = false;
     public float KoStripCloneAutoExpireSeconds { get; set; } = 2f;
 
-    // Body/Legs garment behaviour. Stored values keep their historic numbering:
-    // 1 drop when the body settles, 5 Visual only (enhanced).
-    public const int KoStripClothHoldPresetDefault = 5;
-    public int KoStripClothHoldPreset { get; set; } = KoStripClothHoldPresetDefault;
-
-    // Half off, hanging on the body (preset 5): which parts of the top / lower garment stay on the body
-    // (sums of the GarmentTether.Top* / Lower* bits) and how hard the rest is pulled down (index into
-    // GarmentTether.PullLabels).
+    // Body / legs garments always come off "half off, hanging on the body" (the "Body / Legs" choice and its
+    // "Drop when the body settles" were removed 2026-12-07; MigrateArmorDetachmentGarmentHolds): which parts
+    // of the top / lower garment stay on the body (sums of the GarmentTether.Top* / Lower* bits; none ticked:
+    // it slides straight off) and how hard the rest is pulled down (index into GarmentTether.PullLabels).
     // Defaults: the top stays on at the waist, collar and both arms; the lower garment comes off
     // completely; a gentle pull (index 1 of GarmentTether.PullLabels).
     public int KoStripTopHolds { get; set; } =
@@ -556,9 +553,9 @@ public partial class Configuration : IPluginConfiguration
         MigrateKoStripTrigger(); // reads retired keys, so before they are purged
         MigrateRagdollDeathGuidance(); // reads a retired key, so before they are purged
         MigrateDuelDeathShot(); // reads retired keys, so before they are purged
+        MigrateArmorDetachmentGarmentHolds(); // reads a retired key, so before they are purged
         RemoveRetiredOptions();
         MigrateSplitVfxToggles();
-        MigrateKoStripClothHoldPreset();
         MigrateActionGuardDefaultButton();
         MigrateActionBasicAttackDefaultButton();
         MigrateActionAttackShapeDefaults();
@@ -596,6 +593,8 @@ public partial class Configuration : IPluginConfiguration
         "KoStripDelay", "KoStripDelaySeconds", "KoStripLHand", "KoStripRHand", "KoStripLFoot", "KoStripRFoot",
         // "Detach armor" became one setting (KoStripTrigger), 2026-11-22.
         "KoStripEnabled", "KoStripOnHitEnabled",
+        // "Body / Legs" removed, 2026-12-07 (MigrateArmorDetachmentGarmentHolds).
+        "KoStripClothHoldPreset",
         // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
         "GuidedCollapse",
         // Ragdoll pages, simplified 2026-11 (values fixed in RagdollTuning or the ON side of a switch).
@@ -793,21 +792,22 @@ public partial class Configuration : IPluginConfiguration
         pluginInterface?.SavePluginConfig(this);
     }
 
-    // Only two garment behaviours remain. Quick and Clingy differed from Natural only in how long the
-    // body had to rest, Slide to floor was dropped, and the old Visual only became Visual only (enhanced).
-    private void MigrateKoStripClothHoldPreset()
+    // "Body / Legs" is gone (2026-12-07): garments always come off the hanging way. A saved choice other than
+    // "Half off, hanging on the body" (5, and the old Visual only 4 that became it) dropped the whole garment,
+    // so nothing is held any more: it slides straight off. A saved 5 keeps its holds. One-shot; the retired key
+    // is purged afterwards (RetiredOptionNames).
+    private void MigrateArmorDetachmentGarmentHolds()
     {
-        var preset = KoStripClothHoldPreset switch
-        {
-            1 or 5 => KoStripClothHoldPreset,
-            4 => 5,
-            // The retired presets (Natural, Quick, Clingy, Slide to floor) all dropped the garment: map them
-            // to "Drop when the body settles", whatever the default is.
-            _ => 1,
-        };
-        if (preset == KoStripClothHoldPreset)
+        if (ArmorDetachmentGarmentHoldsMigrated20261207)
             return;
-        KoStripClothHoldPreset = preset;
+        if (PrivateConfigFields != null &&
+            PrivateConfigFields.TryGetValue("KoStripClothHoldPreset", out var preset) && preset.Type == JTokenType.Integer &&
+            preset.Value<int>() is not (4 or 5))
+        {
+            KoStripTopHolds = 0;
+            KoStripLowerHolds = 0;
+        }
+        ArmorDetachmentGarmentHoldsMigrated20261207 = true;
         Save();
     }
 

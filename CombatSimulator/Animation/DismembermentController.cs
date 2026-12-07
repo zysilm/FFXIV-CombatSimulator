@@ -80,12 +80,9 @@ public unsafe partial class DismembermentController : IDisposable
     private const float GearGarmentHandoffGroundReleaseHeight = 0.11f;
     private const float GearBodyHandoffSlip = 0.10f;
     private const float GearLegsHandoffSlip = 0.06f;
-    private const float GearBodyVisualBindSlip = 0.12f;
-    private const float GearLegsVisualBindSlip = 0.07f;
-    // Cloth hold (event-driven release). Stored preset ints: 1 Natural (release once the body settles) and
-    // 5 Visual only (enhanced), which never arms and is handled by the real-attachment path. Any other
-    // value behaves as Natural. All frame counts are 60fps-equivalent.
-    private const int ClothHoldPresetVisualEnhanced = 5;
+    // Body / legs garments always come off "half off, hanging on the body" (GarmentTether): a garment with
+    // held parts waits on the body until it has come to rest, one with nothing held slides straight off.
+    // All frame counts are 60fps-equivalent.
     private const bool StayOnBodyUsesTether = true;
     private const int ClothHoldMinFrames = 18;             // always attach at least ~0.3s
     private const float ClothHoldRestSpeed = 0.15f;        // anchor speed (m/s) below which the body is "settled"
@@ -272,7 +269,6 @@ public unsafe partial class DismembermentController : IDisposable
         public bool GearVisualBindHasLastPose;
         public int GearBindElapsedFrames;                     // auto hold: 60fps-equiv frames since bind start
         public int GearBindRestFrames;                        // auto hold: consecutive near-rest frames (anchor settled)
-        public float GearBindSlip;                            // auto hold: accumulated garment slide-down (m), monotonic
         public bool GearRealAttachmentRequested;
         public RealAttachmentState? RealAttachment;
         public bool GearTethered;                             // half off: some rig segments stay on the body
@@ -290,6 +286,7 @@ public unsafe partial class DismembermentController : IDisposable
         public int[]? GearRegionKeptRoots;                   // the shown region's first bones (seam joints)
         public Vector3[]? GearRegionTargets;                 // per-frame scratch: collapse point per bone
         public Vector3[]? GearRegionPositions;               // per-frame scratch: bone positions before the collapse
+        public bool GearLimp;                                 // came off the hanging way: joints open, no worn-shape hold
     }
 
     private sealed class GearPartialPoseSnapshot
@@ -823,16 +820,15 @@ public unsafe partial class DismembermentController : IDisposable
             LimbRootBone = attachBone,
             GlamourBase64 = glamourBase64,
             GearKeepModelSlot = keepModelSlot,
-            // Preset 5 is "half off, hanging on the body": the limp rig with some segments left on the body
-            // (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
+            // Body / legs: "half off, hanging on the body", the limp rig with the held segments left on the
+            // body (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
             // while the tethered version is being evaluated in game.
             GearRealAttachmentRequested = !StayOnBodyUsesTether && keepModelSlot is 1 or 3 &&
-                config.KoStripPhysicsDropClothing && config.KoStripClothHoldPreset == ClothHoldPresetVisualEnhanced,
-            // A broken garment hangs on by its anchor region (torso / waist) only; sleeves, legs, tails and
-            // skirt panels are torn off and fall.
+                config.KoStripPhysicsDropClothing,
+            // Hangs only if one of its own segments is held. A broken garment hangs on by its anchor region
+            // (torso / waist) only; sleeves, legs, tails and skirt panels are torn off and fall.
             GearTethered = StayOnBodyUsesTether && keepModelSlot is 1 or 3 && hiddenOppositeRootBone == null &&
-                !GarmentBreak.IsDetached(region) &&
-                config.KoStripPhysicsDropClothing && config.KoStripClothHoldPreset == ClothHoldPresetVisualEnhanced,
+                config.KoStripPhysicsDropClothing && GarmentWillHang(keepModelSlot, region, regionMask),
             GearRegion = region,
             GearRegionMask = region == GarmentRegion.Whole ? 0 : regionMask,
             // CharacterSetup.CopyFromCharacter copies the actor's game-side setup, not necessarily
@@ -1884,7 +1880,9 @@ public unsafe partial class DismembermentController : IDisposable
                     MathF.Max(0.035f, spec.Half.Z * 0.65f)), mass * 0.3f, baseLinear, baseAngular, anyRegion: true);
         }
 
-        if (c.GearTethered)
+        // A torn-off region has its own push (ResolveRegionSeparationVelocity); everything else comes off the
+        // hanging way: held parts stay, the rest is pulled off (all of it when nothing is held).
+        if (!GarmentBreak.IsDetached(c.GearRegion))
             ApplyGarmentTether(skel, c, rig, bodySpecs, joints, skelPos, skelRot);
 
         // Cloth has no joint stiffness to speak of. The stiff rig default resists several times the torque
@@ -1909,15 +1907,16 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     // Half off: keep the pinned segments on the body, give every other segment the pull that folds it
-    // down over them, and open the joints fully with no worn-shape hold. Falls back to a plain drop when
-    // the rig has nothing to pin.
+    // down over them, and open the joints fully with no worn-shape hold. With nothing pinned (nothing
+    // ticked) every segment gets the same pull: the garment slides straight off.
     private void ApplyGarmentTether(SkeletonAccess skel, Clone c, GarmentRig rig,
         List<RagdollController.ExternalRigBodySpec> bodySpecs,
         List<RagdollController.ExternalRigJointSpec> joints, Vector3 skelPos, Quaternion skelRot)
     {
+        c.GearLimp = true;
         var pinCenter = Vector3.Zero;
         var pinned = 0;
-        for (var i = 0; i < rig.Bodies.Count; i++)
+        for (var i = 0; i < rig.Bodies.Count && c.GearTethered; i++)
         {
             var rb = rig.Bodies[i];
             if (!GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, c.GearKeepModelSlot, rb.BoneName,
@@ -1928,13 +1927,10 @@ public unsafe partial class DismembermentController : IDisposable
             pinned++;
         }
 
-        if (pinned == 0)
-        {
+        if (pinned > 0)
+            pinCenter /= pinned;
+        else
             c.GearTethered = false;
-            return;
-        }
-
-        pinCenter /= pinned;
         var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
         var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKeepModelSlot);
         var lift = GarmentTether.LiftDirection(towardFeet, ResolveGarmentLateral(skel, c, skelPos, skelRot),
@@ -1946,7 +1942,7 @@ public unsafe partial class DismembermentController : IDisposable
             bodySpecs[i] = new RagdollController.ExternalRigBodySpec(spec.Name, spec.Parts, spec.Mass,
                 spec.Position, spec.Orientation,
                 spec.LinearVelocity + GarmentTether.PullVelocity(towardFeet, lift,
-                    Vector3.Distance(spec.Position, pinCenter), pullStrength),
+                    pinned > 0 ? Vector3.Distance(spec.Position, pinCenter) : GarmentTether.ReferenceDistance, pullStrength),
                 spec.AngularVelocity);
         }
 
@@ -2555,6 +2551,17 @@ public unsafe partial class DismembermentController : IDisposable
         rig.MaxHalfExtent = MathF.Max(rig.MaxHalfExtent, MathF.Max(half.X, MathF.Max(half.Y, half.Z)));
         indexByName[boneName] = bodyIndex;
         return true;
+    }
+
+    /// <summary>
+    /// Will this garment (or this region of it) hang on the body: is one of its own rig segments held by the
+    /// parts ticked under "stays on at"? Nothing held: it slides straight off.
+    /// </summary>
+    private bool GarmentWillHang(int slot, GarmentRegion region, int regionMask)
+    {
+        var holds = slot == 1 ? config.KoStripTopHolds : config.KoStripLowerHolds;
+        return GarmentBreak.WillHang(slot, region, regionMask,
+            bone => GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, slot, bone, holds));
     }
 
     private bool IsBoneInGearRegion(SkeletonAccess skel, Clone c, string boneName)
@@ -3742,7 +3749,7 @@ public unsafe partial class DismembermentController : IDisposable
         var relaxUntilFrame = GarmentSwingHoldFrameCount(c) + GarmentSwingRelaxFrameCount(c);
         if (c.GearArmedFrames <= relaxUntilFrame + substepsThisFrame)
         {
-            var swingFactor = c.GearTethered ? 1f : MathF.Max(GarmentSwingFactor(c), GarmentLimpness(rig));
+            var swingFactor = c.GearLimp ? 1f : MathF.Max(GarmentSwingFactor(c), GarmentLimpness(rig));
             if (rig.IsLocal)
                 RelaxLocalGarmentRigSwings(rig, swingFactor);
             else
@@ -3751,7 +3758,7 @@ public unsafe partial class DismembermentController : IDisposable
         var poseGuideUntilFrame = GarmentPoseGuideFrameCount(c);
         if (poseGuideUntilFrame > 0 && c.GearArmedFrames <= poseGuideUntilFrame + substepsThisFrame)
         {
-            var poseGuideStrength = c.GearTethered ? 0f : GarmentPoseGuideStrength(c) * (1f - GarmentLimpness(rig));
+            var poseGuideStrength = c.GearLimp ? 0f : GarmentPoseGuideStrength(c) * (1f - GarmentLimpness(rig));
             if (rig.IsLocal)
                 ApplyLocalGarmentRigPoseGuidance(rig, poseGuideStrength);
             else
@@ -3759,7 +3766,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
         // The handoff drag pulls the whole rig back toward the body: a half-off garment is being pulled away,
         // and a torn-off region (Break apart) is meant to leave it.
-        if (!c.GearTethered && !GarmentBreak.IsDetached(c.GearRegion))
+        if (!c.GearLimp && !GarmentBreak.IsDetached(c.GearRegion))
             ApplyGarmentHandoffDrag(c, avgPos, avgLinear);
         MaybeResampleGearGround(c, avgPos);
 
@@ -4363,6 +4370,10 @@ public unsafe partial class DismembermentController : IDisposable
     private bool ShouldSkipGarmentDeflate(Clone c)
         => c.GearGarmentRig != null || UseAdvancedGarmentPhysics(c);
 
+    // Before it is released the garment sits exactly where it was worn (the live body pose). A piece that
+    // will hang on the body waits there until the body has come to rest, then its free part is pulled off
+    // while the held parts ride the body. A piece with nothing to hold on by (no part ticked, or a region
+    // torn off by Break apart) is placed once and released at once: it slides straight off.
     private bool TryUpdateGarmentVisualBind(SkeletonAccess skel, Clone c)
     {
         if (!UseAdvancedGarmentPhysics(c))
@@ -4373,20 +4384,17 @@ public unsafe partial class DismembermentController : IDisposable
             c.GearVisualBindStarted = true;
             c.GearBindElapsedFrames = 0;
             c.GearBindRestFrames = 0;
-            c.GearBindSlip = 0f;
             c.GearHandoffHasPrevAnchor = false;
             c.GearVisualBindHasLastPose = false;
         }
 
-        var slipMax = c.GearTethered ? 0f : c.GearKeepModelSlot == 1 ? GearBodyVisualBindSlip : GearLegsVisualBindSlip;
-
-        // Release on an event (body settled, or garment slid to the floor), not a timer.
-        if (!ApplyGarmentBindPose(skel, c, ComputeAutoBindSlip(c, slipMax)))
+        if (!ApplyGarmentBindPose(skel, c))
             return false; // source skeleton gone -> arm now
+        if (!c.GearTethered)
+            return false;
 
+        // Release on an event (the body settled), not a timer.
         c.GearBindElapsedFrames += substepsThisFrame;
-        // Rest test uses the RAW anchor velocity (see ApplyGarmentBindPose): the true body motion, free of
-        // the garment's own slide-down, so a settling body is detected instead of being masked by the slip.
         var resting = c.GearHandoffReleaseVelocity.Length() < ClothHoldRestSpeed;
         c.GearBindRestFrames = resting
             ? Math.Min(c.GearBindRestFrames + substepsThisFrame, 3600)
@@ -4395,13 +4403,13 @@ public unsafe partial class DismembermentController : IDisposable
         return !ShouldReleaseGarmentBind(c);
     }
 
-    private bool ApplyGarmentBindPose(SkeletonAccess skel, Clone c, float slip)
+    private bool ApplyGarmentBindPose(SkeletonAccess skel, Clone c)
     {
-        if (!TryResolveGarmentVisualBindPose(skel, c, slip, out var rootPos, out var rootRot,
+        if (!TryResolveGarmentVisualBindPose(skel, c, out var rootPos, out var rootRot,
                 out var releaseVelocity, out var releaseAngularVelocity, out var liveMirrorRoot))
             return false;
 
-        if (liveMirrorRoot && !TryApplyLiveGarmentBindPose(skel, c, slip))
+        if (liveMirrorRoot && !TryApplyLiveGarmentBindPose(skel, c))
             return false;
 
         SetCloneBaseTransform(c, rootPos, rootRot);
@@ -4412,17 +4420,6 @@ public unsafe partial class DismembermentController : IDisposable
         c.GearHandoffReleaseAngularVelocity = releaseAngularVelocity;
         c.GearHandoffHasReleaseVelocity = true;
         return true;
-    }
-
-    // Slip (garment slide-down, metres): the full slipMax over the dwell window, monotonic, and only once
-    // the body is settling.
-    private float ComputeAutoBindSlip(Clone c, float slipMax)
-    {
-        var dwell = ClothHoldRestDwellFrames;
-        var restProgress = Math.Clamp(c.GearBindRestFrames / (float)dwell, 0f, 1f);
-        var target = slipMax * restProgress * restProgress;
-        if (target > c.GearBindSlip) c.GearBindSlip = target; // monotonic - never slide back up
-        return c.GearBindSlip;
     }
 
     private bool ShouldReleaseGarmentBind(Clone c)
@@ -4443,7 +4440,7 @@ public unsafe partial class DismembermentController : IDisposable
             SetCloneBaseTransform(c, c.GearVisualBindLastRootPos, c.GearVisualBindLastRootRot);
     }
 
-    private bool TryApplyLiveGarmentBindPose(SkeletonAccess skel, Clone c, float slip = 0f)
+    private bool TryApplyLiveGarmentBindPose(SkeletonAccess skel, Clone c)
     {
         if (!UseAdvancedGarmentPhysics(c))
             return false;
@@ -4477,16 +4474,10 @@ public unsafe partial class DismembermentController : IDisposable
             dst.Scale.Z = src.Scale.Z;
         }
 
-        if (slip > 0.0001f &&
-            TryGetSkeletonWorldTransform(sourceSkel, out var sourceRootPos, out var sourceRootRot))
-        {
-            ApplyLiveGarmentBindSlip(sourceSkel, skel, c, sourceRootPos, sourceRootRot, slip);
-        }
-
         return true;
     }
 
-    private bool TryResolveGarmentVisualBindPose(SkeletonAccess skel, Clone c, float slip,
+    private bool TryResolveGarmentVisualBindPose(SkeletonAccess skel, Clone c,
         out Vector3 rootPos, out Quaternion rootRot, out Vector3 releaseVelocity,
         out Vector3 releaseAngularVelocity, out bool liveMirrorRoot)
     {
@@ -4499,7 +4490,6 @@ public unsafe partial class DismembermentController : IDisposable
         var bones = c.GearKeepModelSlot == 1 ? BodyGearVisualBindBones : LegsGearHandoffBones;
         var sourceRootPos = Vector3.Zero;
         var sourceRootRot = Quaternion.Identity;
-        var slipDir = -Vector3.UnitY;
         var anchorWorld = Vector3.Zero;
 
         var sourceSkelN = boneService.TryGetSkeleton(c.SourceAddress);
@@ -4515,7 +4505,6 @@ public unsafe partial class DismembermentController : IDisposable
             if (liveMirrorRoot)
             {
                 rootRot = sourceRootRot;
-                slipDir = ResolveGarmentSlipDirection(sourceSkel, sourceRootPos, sourceRootRot, c.GearKeepModelSlot);
             }
             else if (!TryAverageSourceBoneWorldPositions(c.SourceAddress, bones, out anchorWorld))
             {
@@ -4530,8 +4519,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (!liveMirrorRoot && !TryResolveGarmentVisualBindRotation(c, out rootRot))
             rootRot = c.Handoff?.SkeletonRot ?? Quaternion.Identity;
 
-        // Velocity from the RAW anchor (before slip): the true body motion, so the settle test and the
-        // release seed aren't polluted by the garment's own downward slide.
+        // Velocity from the anchor: the true body motion, for the settle test and the release seed.
         var dt = frameDt;
         if (c.GearHandoffHasPrevAnchor)
         {
@@ -4558,13 +4546,10 @@ public unsafe partial class DismembermentController : IDisposable
         c.GearHandoffPrevAnchorRot = rootRot;
         c.GearHandoffHasPrevAnchor = true;
 
-        var slippedAnchor = anchorWorld + slipDir * MathF.Max(0f, slip);
-
         if (liveMirrorRoot)
         {
             // The clone's ModelPose was copied from the live source just before this call. Keep the same
-            // skeleton root transform; per-bone offsets do the actual slide so bent legs/sleeves can
-            // follow their own local axes instead of dragging the whole garment as one rigid shell.
+            // skeleton root transform.
             rootPos = sourceRootPos;
         }
         else
@@ -4572,114 +4557,9 @@ public unsafe partial class DismembermentController : IDisposable
             var anchorModel = TryAverageModelBonePositions(skel, out var modelAnchor, bones)
                 ? modelAnchor
                 : ResolveGearAnchorModelPos(skel, c);
-            rootPos = slippedAnchor - Vector3.Transform(anchorModel, rootRot);
+            rootPos = anchorWorld - Vector3.Transform(anchorModel, rootRot);
         }
         return true;
-    }
-
-    private void ApplyLiveGarmentBindSlip(
-        SkeletonAccess sourceSkel,
-        SkeletonAccess targetSkel,
-        Clone c,
-        Vector3 sourceRootPos,
-        Quaternion sourceRootRot,
-        float slip)
-    {
-        var rootRotInv = Quaternion.Inverse(sourceRootRot);
-        if (c.GearKeepModelSlot == 3)
-        {
-            var waistDir = ResolveGarmentSlipDirection(sourceSkel, sourceRootPos, sourceRootRot, 3);
-            OffsetModelBoneWorld(targetSkel, "j_kosi", waistDir * slip * 0.65f, rootRotInv);
-            ApplyLegBindSlip(sourceSkel, targetSkel, sourceRootPos, sourceRootRot, rootRotInv, "l", slip, waistDir);
-            ApplyLegBindSlip(sourceSkel, targetSkel, sourceRootPos, sourceRootRot, rootRotInv, "r", slip, waistDir);
-            return;
-        }
-
-        if (c.GearKeepModelSlot == 1)
-        {
-            var bodyDir = ResolveGarmentSlipDirection(sourceSkel, sourceRootPos, sourceRootRot, 1);
-            OffsetModelBoneWorld(targetSkel, "j_kosi", bodyDir * slip * 0.45f, rootRotInv);
-            OffsetModelBoneWorld(targetSkel, "j_sebo_a", bodyDir * slip * 0.70f, rootRotInv);
-            OffsetModelBoneWorld(targetSkel, "j_sebo_b", bodyDir * slip * 0.90f, rootRotInv);
-            OffsetModelBoneWorld(targetSkel, "j_sebo_c", bodyDir * slip, rootRotInv);
-            OffsetModelBoneWorld(targetSkel, "j_kubi", bodyDir * slip, rootRotInv);
-            ApplyArmBindSlip(sourceSkel, targetSkel, sourceRootPos, sourceRootRot, rootRotInv, "l", slip, bodyDir);
-            ApplyArmBindSlip(sourceSkel, targetSkel, sourceRootPos, sourceRootRot, rootRotInv, "r", slip, bodyDir);
-            ApplySkirtBindSlip(targetSkel, bodyDir * slip, rootRotInv);
-        }
-    }
-
-    private void ApplyLegBindSlip(
-        SkeletonAccess sourceSkel,
-        SkeletonAccess targetSkel,
-        Vector3 sourceRootPos,
-        Quaternion sourceRootRot,
-        Quaternion rootRotInv,
-        string side,
-        float slip,
-        Vector3 fallbackDir)
-    {
-        var thighDir = fallbackDir;
-        if (TryBoneDelta(sourceSkel, sourceRootPos, sourceRootRot, $"j_asi_a_{side}", $"j_asi_b_{side}", out var thighAxis))
-            thighDir = NormalizeOrFallback(thighAxis, fallbackDir);
-
-        var shinDir = thighDir;
-        if (TryBoneDelta(sourceSkel, sourceRootPos, sourceRootRot, $"j_asi_b_{side}", $"j_asi_d_{side}", out var shinAxis) ||
-            TryBoneDelta(sourceSkel, sourceRootPos, sourceRootRot, $"j_asi_b_{side}", $"j_asi_c_{side}", out shinAxis))
-        {
-            shinDir = NormalizeOrFallback(shinAxis, thighDir);
-        }
-
-        OffsetModelBoneWorld(targetSkel, $"j_asi_a_{side}", thighDir * slip, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_asi_b_{side}", shinDir * slip, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_asi_c_{side}", shinDir * slip, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_asi_d_{side}", shinDir * slip * 0.85f, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_asi_e_{side}", shinDir * slip * 0.85f, rootRotInv);
-    }
-
-    private void ApplyArmBindSlip(
-        SkeletonAccess sourceSkel,
-        SkeletonAccess targetSkel,
-        Vector3 sourceRootPos,
-        Quaternion sourceRootRot,
-        Quaternion rootRotInv,
-        string side,
-        float slip,
-        Vector3 fallbackDir)
-    {
-        var armDir = fallbackDir;
-        if (TryBoneDelta(sourceSkel, sourceRootPos, sourceRootRot, $"j_ude_a_{side}", $"j_te_{side}", out var armAxis) ||
-            TryBoneDelta(sourceSkel, sourceRootPos, sourceRootRot, $"j_ude_a_{side}", $"j_ude_b_{side}", out armAxis))
-        {
-            armDir = NormalizeOrFallback(armAxis, fallbackDir);
-        }
-
-        var sleeveSlip = slip * 0.45f;
-        OffsetModelBoneWorld(targetSkel, $"j_sako_{side}", armDir * sleeveSlip * 0.35f, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_ude_a_{side}", armDir * sleeveSlip, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_ude_b_{side}", armDir * sleeveSlip, rootRotInv);
-        OffsetModelBoneWorld(targetSkel, $"j_te_{side}", armDir * sleeveSlip * 0.85f, rootRotInv);
-    }
-
-    private static void OffsetModelBoneWorld(SkeletonAccess skel, string boneName, Vector3 worldOffset, Quaternion rootRotInv)
-    {
-        var idx = FindBoneIndexByName(skel, boneName);
-        if (idx < 0 || idx >= skel.BoneCount)
-            return;
-
-        OffsetModelBoneWorld(skel, idx, worldOffset, rootRotInv);
-    }
-
-    private static void OffsetModelBoneWorld(SkeletonAccess skel, int boneIndex, Vector3 worldOffset, Quaternion rootRotInv)
-    {
-        if (worldOffset.LengthSquared() <= 1e-10f)
-            return;
-
-        var modelOffset = Vector3.Transform(worldOffset, rootRotInv);
-        ref var m = ref skel.Pose->ModelPose.Data[boneIndex];
-        m.Translation.X += modelOffset.X;
-        m.Translation.Y += modelOffset.Y;
-        m.Translation.Z += modelOffset.Z;
     }
 
     private static int FindBoneIndexByName(SkeletonAccess skel, string boneName)
@@ -4693,17 +4573,6 @@ public unsafe partial class DismembermentController : IDisposable
         }
 
         return -1;
-    }
-
-    private static void ApplySkirtBindSlip(SkeletonAccess skel, Vector3 worldOffset, Quaternion rootRotInv)
-    {
-        var count = Math.Min(skel.BoneCount, skel.ParentCount);
-        for (var i = 0; i < count; i++)
-        {
-            var name = skel.HavokSkeleton->Bones[i].Name.String;
-            if (name != null && name.StartsWith("j_sk_", StringComparison.Ordinal))
-                OffsetModelBoneWorld(skel, i, worldOffset, rootRotInv);
-        }
     }
 
     private Vector3 ResolveGarmentSlipDirection(SkeletonAccess skel, Vector3 skelPos, Quaternion skelRot, int slot)

@@ -18,9 +18,6 @@ public partial class MainWindow
     private static readonly string[] ArmorDetachmentLifetimeLabels =
         { "Stay until reset", "Fade after 2 s", "Fade after 10 s", "Fade after 30 s" };
     private static readonly float[] ArmorDetachmentLifetimeSeconds = { 0f, 2f, 10f, 30f };
-    private static readonly string[] ArmorDetachmentGarmentLabels =
-        { "Drop when the body settles", "Half off, hanging on the body" };
-    private static readonly int[] ArmorDetachmentGarmentPresets = { 1, 5 };
     // Every part in the two "stays on at" tables, and nothing else.
     private const int AllTopHolds =
         GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
@@ -91,24 +88,9 @@ public partial class MainWindow
         }
         HelpMarker("Fading pieces out reduces the chance of one surviving into a zone change.");
 
-        var garment = Math.Max(0, Array.IndexOf(ArmorDetachmentGarmentPresets, config.KoStripClothHoldPreset));
-        ImGui.SetNextItemWidth(ArmorDetachmentItemWidth());
-        if (ImGui.Combo("Body / Legs##armordetach", ref garment, ArmorDetachmentGarmentLabels, ArmorDetachmentGarmentLabels.Length))
+        // Body / legs always come off half off, hanging on the body: the ticked parts stay on.
+        if (config.KoStripBody || config.KoStripLegs)
         {
-            config.KoStripClothHoldPreset = ArmorDetachmentGarmentPresets[garment];
-            config.Save();
-        }
-        HelpMarker("Drop when the body settles: the garment stays on until the body comes to rest, then falls off\n" +
-                   "and goes limp and flat wherever it is no longer around the body.\n" +
-                   "Half off, hanging on the body: the parts ticked below stay on the body; the rest is pulled off,\n" +
-                   "folds, lies flat and swings with the body.\n" +
-                   "With Break apart, only the torso / waist piece can stay hanging; sleeves, legs,\n" +
-                   "coat tails and skirt panels always tear off and fall.");
-
-        if (ArmorDetachmentGarmentPresets[garment] == 5)
-        {
-            ImGui.Indent();
-
             if (ImGui.Button("Tick all##armordetachholds"))
             {
                 config.KoStripTopHolds = AllTopHolds;
@@ -122,48 +104,58 @@ public partial class MainWindow
                 config.KoStripLowerHolds = 0;
                 config.Save();
             }
+            HelpMarker("Body and legs come off half off, hanging on the body: the parts ticked below stay on the\n" +
+                       "body; the rest is pulled off, folds, lies flat and swings with the body.\n" +
+                       "Nothing ticked: the garment slides straight off.\n" +
+                       "With Break apart, only the torso / waist piece can stay hanging; sleeves, legs,\n" +
+                       "coat tails and skirt panels always tear off and fall.");
 
-            ImGui.TextUnformatted("Top stays on at");
-            HelpMarker("Tick every part of the top that should stay on the body. Everything else comes off and\n" +
-                       "hangs from the ticked parts. More holds keep it from drooping; left and right are the\n" +
-                       "character's own. Applies to the next detachment.");
-            if (ImGui.BeginTable("##armordetachtophold", 3, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchSame))
+            if (config.KoStripBody)
             {
-                ImGui.TableSetupColumn("Left arm");
-                ImGui.TableSetupColumn("Body");
-                ImGui.TableSetupColumn("Right arm");
-                ImGui.TableHeadersRow();
-                ArmorDetachmentHoldRow(true, ("Upper arm", GarmentTether.TopLeftUpperArm), ("Collar", GarmentTether.TopCollar), ("Upper arm", GarmentTether.TopRightUpperArm));
-                ArmorDetachmentHoldRow(true, ("Forearm", GarmentTether.TopLeftForearm), ("Chest", GarmentTether.TopChest), ("Forearm", GarmentTether.TopRightForearm));
-                ArmorDetachmentHoldRow(true, null, ("Belly", GarmentTether.TopBelly), null);
-                ArmorDetachmentHoldRow(true, null, ("Waist", GarmentTether.TopWaist), null);
-                ImGui.EndTable();
+                ImGui.TextUnformatted("Top stays on at");
+                HelpMarker("Tick every part of the top that should stay on the body. Everything else comes off and\n" +
+                           "hangs from the ticked parts. More holds keep it from drooping; left and right are the\n" +
+                           "character's own. Applies to the next detachment.");
+                if (ImGui.BeginTable("##armordetachtophold", 3, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchSame))
+                {
+                    ImGui.TableSetupColumn("Left arm");
+                    ImGui.TableSetupColumn("Body");
+                    ImGui.TableSetupColumn("Right arm");
+                    ImGui.TableHeadersRow();
+                    ArmorDetachmentHoldRow(true, ("Upper arm", GarmentTether.TopLeftUpperArm), ("Collar", GarmentTether.TopCollar), ("Upper arm", GarmentTether.TopRightUpperArm));
+                    ArmorDetachmentHoldRow(true, ("Forearm", GarmentTether.TopLeftForearm), ("Chest", GarmentTether.TopChest), ("Forearm", GarmentTether.TopRightForearm));
+                    ArmorDetachmentHoldRow(true, null, ("Belly", GarmentTether.TopBelly), null);
+                    ArmorDetachmentHoldRow(true, null, ("Waist", GarmentTether.TopWaist), null);
+                    ImGui.EndTable();
+                }
+                if (config.KoStripTopHolds == 0)
+                    ImGui.TextDisabled("Nothing ticked: the top slides straight off.");
+                ImGui.Spacing();
             }
-            if (config.KoStripTopHolds == 0)
-                ImGui.TextDisabled("Nothing ticked: the top drops off completely.");
 
-            ImGui.Spacing();
-            ImGui.TextUnformatted("Trousers / skirt stay on at");
-            HelpMarker("Tick every part of the lower garment that should stay on the body.\nApplies to the next detachment.");
-            if (ImGui.BeginTable("##armordetachlowerhold", 3, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchSame))
+            if (config.KoStripLegs)
             {
-                ImGui.TableSetupColumn("Left leg");
-                ImGui.TableSetupColumn("Body");
-                ImGui.TableSetupColumn("Right leg");
-                ImGui.TableHeadersRow();
-                ArmorDetachmentHoldRow(false, ("Thigh", GarmentTether.LowerLeftThigh), ("Waist", GarmentTether.LowerWaist), ("Thigh", GarmentTether.LowerRightThigh));
-                ArmorDetachmentHoldRow(false, ("Shin", GarmentTether.LowerLeftShin), null, ("Shin", GarmentTether.LowerRightShin));
-                ImGui.EndTable();
+                ImGui.TextUnformatted("Trousers / skirt stay on at");
+                HelpMarker("Tick every part of the lower garment that should stay on the body.\nApplies to the next detachment.");
+                if (ImGui.BeginTable("##armordetachlowerhold", 3, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchSame))
+                {
+                    ImGui.TableSetupColumn("Left leg");
+                    ImGui.TableSetupColumn("Body");
+                    ImGui.TableSetupColumn("Right leg");
+                    ImGui.TableHeadersRow();
+                    ArmorDetachmentHoldRow(false, ("Thigh", GarmentTether.LowerLeftThigh), ("Waist", GarmentTether.LowerWaist), ("Thigh", GarmentTether.LowerRightThigh));
+                    ArmorDetachmentHoldRow(false, ("Shin", GarmentTether.LowerLeftShin), null, ("Shin", GarmentTether.LowerRightShin));
+                    ImGui.EndTable();
+                }
+                if (config.KoStripLowerHolds == 0)
+                    ImGui.TextDisabled("Nothing ticked: the lower garment slides straight off.");
+                ImGui.Spacing();
             }
-            if (config.KoStripLowerHolds == 0)
-                ImGui.TextDisabled("Nothing ticked: the lower garment drops off completely.");
 
-            ImGui.Spacing();
             ArmorDetachmentCombo("Pull##armordetach", GarmentTether.PullLabels,
                 () => config.KoStripHangPull, v => config.KoStripHangPull = v);
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +
                        "Applies to the next detachment.");
-            ImGui.Unindent();
         }
 
         ImGui.EndDisabled();
