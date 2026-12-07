@@ -1192,14 +1192,33 @@ public partial class MainWindow : IDisposable
 
     private void DrawNpcAttackRangeSlider()
     {
-        var scale = Math.Clamp(config.NpcAttackRangeScale, 0.1f, 100f);
+        var scale = Math.Clamp(config.NpcAttackRangeScale, 0.01f, 100f);
         ImGui.SetNextItemWidth(220f);
-        if (ImGui.SliderFloat("Attack range scale", ref scale, 0.1f, 100f, "%.2fx",
+        if (ImGui.SliderFloat("##npc_attack_range_scale", ref scale, 0.01f, 100f, "%.2fx",
                 ImGuiSliderFlags.Logarithmic))
         {
-            config.NpcAttackRangeScale = Math.Clamp(scale, 0.1f, 100f);
+            config.NpcAttackRangeScale = Math.Clamp(scale, 0.01f, 100f);
             config.Save();
         }
+        // Fine steps: 0.01 below 1.0, 0.1 from 1.0 to 10, 1 above 10.
+        var current = Math.Clamp(config.NpcAttackRangeScale, 0.01f, 100f);
+        var direction = 0;
+        ImGui.SameLine();
+        if (ImGui.Button("-##npc_attack_range_dec")) direction = -1;
+        ImGui.SameLine();
+        if (ImGui.Button("+##npc_attack_range_inc")) direction = 1;
+        if (direction != 0)
+        {
+            var step = direction > 0
+                ? (current < 1f ? 0.01f : current < 10f ? 0.1f : 1f)
+                : (current <= 1f ? 0.01f : current <= 10f ? 0.1f : 1f);
+            var decimals = step < 0.05f ? 2 : step < 0.5f ? 1 : 0;
+            config.NpcAttackRangeScale = Math.Clamp(
+                MathF.Round(current + direction * step, decimals), 0.01f, 100f);
+            config.Save();
+        }
+        ImGui.SameLine();
+        ImGui.TextUnformatted("Attack range scale");
         HelpMarker("Multiplies enemy attack/skill reach and the matching chase/formation stopping distance. " +
                    "Default is 1.00x. Increasing it lets enemies stop farther away and attack from that distance; " +
                    "very small NPC Scale values may need a large multiplier to restore usable melee reach.");
