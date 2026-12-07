@@ -49,6 +49,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private readonly IFramework framework;
     private readonly IChatGui chatGui;
     private readonly IPluginLog log;
+#if !PUBLIC_BUILD
+    private readonly TeeLog teeLog;
+#endif
 
     private readonly Configuration config;
     private readonly PluginModules modules;
@@ -182,6 +185,11 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         ISigScanner sigScanner,
         IPluginLog log)
     {
+#if !PUBLIC_BUILD
+        // Dev builds also write our own log file (dalamud.log stops at its per-session size cap). Wrapped
+        // before anything else so every consumer below, and Services.Log, gets the tee.
+        log = teeLog = new TeeLog(log, pluginInterface.GetPluginConfigDirectory());
+#endif
         this.pluginInterface = pluginInterface;
         this.commandManager = commandManager;
         this.clientState = clientState;
@@ -540,6 +548,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         npcSelector.Dispose();
 
         log.Info("Combat Simulator unloaded.");
+#if !PUBLIC_BUILD
+        teeLog.Dispose();
+#endif
     }
 
     private void OnCommand(string command, string args)
