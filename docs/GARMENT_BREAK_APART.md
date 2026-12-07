@@ -2,7 +2,7 @@
 
 Ragdoll tab → **Armor Detachment** → **Removed pieces** = **Break apart** (third choice after "Fall physically"
 and "Just vanish"; stored as `KoStripBreakApart`, default off, so new installs still get "Fall physically"; saved
-settings are not touched). Everything else on the page (trigger, slots, "Dropped pieces" fade, "Body / Legs")
+settings are not touched). Everything else on the page (trigger, slots, "Dropped pieces" fade, the "stays on at" holds)
 applies as before. Allies and enemies ("Armor Detachment: Allies and Enemies") use the same setting.
 
 A body top or lower garment that comes off breaks into regions; each region is its own helper clone that shows
@@ -62,13 +62,16 @@ Sleeves p95 32 mm (joint rule 65 mm, subtree rule 535 mm), legs 25 mm (49 / 190 
 - Until the pieces are released they sit exactly where the garment was (live mirror of the body), so the
   garment looks whole; KoStrip commits the slot only when every region's clone is ready (one failed region
   cancels all and keeps the outfit, as for paired gloves).
-- "Drop when the body settles": every region releases when the body settles, like the whole garment. Side
-  regions get a push away from the body (0.9 m/s sideways out of their own side, tails/skirt backwards along
-  the source root's heading, +0.45 m/s up) and skip the handoff drag that pulls a garment back to the body, so
-  the pieces scatter.
-- "Half off, hanging on the body": only the anchor region (torso / waist) can stay hanging, pinned by the ticked
-  holds of its own segments (Waist, Belly, Chest, Collar; the shoulder caps count as Upper arm). Sleeves, legs,
-  tails and skirt panels always tear off and fall. If no hold applies to the anchor, it falls too.
+- Garments always come off half off, hanging on the body ([REAL_ATTACHMENT.md](REAL_ATTACHMENT.md); the
+  "Body / Legs" choice was removed 2026-12-07). Only the anchor region (torso / waist) can stay hanging, pinned
+  by the ticked holds of its own segments (Waist, Belly, Chest, Collar; the shoulder caps count as Upper arm;
+  a forearm, thigh or shin hold counts only while that sleeve / leg is not a piece of its own). It waits on the body until
+  the body has come to rest, then hangs.
+- Sleeves, legs, tails and skirt panels always tear off, and so does an anchor with nothing held: they are
+  released at once (no wait for the body to rest). Torn-off regions get a push away from the body (0.9 m/s
+  sideways out of their own side, tails/skirt backwards along the source root's heading, +0.45 m/s up) and skip
+  the handoff drag that pulls a garment back to the body, so the pieces scatter; an anchor with nothing held
+  slides straight off with the Pull.
 - Rigs: the torso keeps the top's spine/shoulder segments, a sleeve its upper arm + forearm, a leg its thigh +
   shin, the waist its hip segment; tails/skirt ride one hip-sized body with their `j_sk_*` chains hanging from it
   (`DriveSkirtHang`). A rig of one body is allowed for regions.

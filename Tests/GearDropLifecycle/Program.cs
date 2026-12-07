@@ -452,6 +452,21 @@ unsafe class Program
                 Check(GarmentBreak.SeamBone(I("j_kosi"), tail.Map, tail.RootOf, tail.ShownRoots, GarmentRegion.Torso) == I("j_kosi"),
                     "with several chain heads an anchor bone stays at its own joint");
             }),
+            ("a garment hangs only by its own held segments; nothing held slides straight off", () => {
+                Func<string, bool> None = _ => false, Waist = b => b == "j_kosi", Arms = b => b.StartsWith("j_ude_") || b.StartsWith("j_sako_");
+                Check(!GarmentBreak.WillHang(1, GarmentRegion.Whole, 0, None), "nothing held still hangs");
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Whole, 0, Waist) && GarmentBreak.WillHang(3, GarmentRegion.Whole, 0, Waist), "whole garment");
+                var top = GarmentBreak.RegionMask(TopRegions);
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Torso, top, Waist), "torso held at the waist");
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Torso, top, Arms), "shoulder caps (Upper arm) hold the torso");
+                Check(!GarmentBreak.WillHang(1, GarmentRegion.Torso, top, b => b.StartsWith("j_ude_")), "a torn-off sleeve's hold kept the torso");
+                Check(!GarmentBreak.WillHang(1, GarmentRegion.LeftSleeve, top, Arms), "a sleeve hangs");
+                var shirtNoSleeves = GarmentBreak.RegionMask(new[] { GarmentRegion.Torso, GarmentRegion.Tail });
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Torso, shirtNoSleeves, b => b.StartsWith("j_ude_")), "sleeves on the torso hold it");
+                var legs = GarmentBreak.RegionMask(new[] { GarmentRegion.Waist, GarmentRegion.LeftLeg, GarmentRegion.RightLeg });
+                Check(!GarmentBreak.WillHang(3, GarmentRegion.Waist, legs, b => b.StartsWith("j_asi_b_")), "shin holds kept the waist");
+                Check(!GarmentBreak.WillHang(2, GarmentRegion.Whole, 0, _ => true), "gloves hang");
+            }),
             ("budget arithmetic", () => {
                 Check(GarmentBreak.Room(free: 10, own: 12, cap: 16) == 4 && GarmentBreak.Room(free: 2, own: 0, cap: 16) == 2 &&
                       GarmentBreak.Room(free: 5, own: 20, cap: 16) == 0, "room");
