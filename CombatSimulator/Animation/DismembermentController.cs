@@ -346,6 +346,11 @@ public unsafe partial class DismembermentController : IDisposable
         // Half off: the clone bones drawn exactly as worn, copied from the body each frame (every bone whose
         // nearest rig segment is pinned). Null until first needed; empty when nothing is pinned.
         public int[]? MirroredBones;
+        public long MirrorFrame = -1;     // render frame of the last copy (diagnostics)
+        public float MirrorCheckClock;    // seconds until the next once-per-second mirror check
+        public float MirrorErrorPrepared = -1f; // max clone-vs-body distance of the mirrored bones at submission
+        public string MirrorErrorBone = "";
+        public bool MirrorCheckNextFrame; // measure again at the start of the next render frame
         public float[] Flatten = Array.Empty<float>();
         public bool[] FlattenShapeApplied = Array.Empty<bool>();
     }
@@ -528,6 +533,7 @@ public unsafe partial class DismembermentController : IDisposable
         boneService.OnRenderFrame += OnRenderFrame;
         boneService.OnFinalPoseModifiers += HideSeparatedPartsOnBodies;
         boneService.OnFinalPoseModifiers += MirrorHangingGarments;
+        boneService.OnPosePrepared += CheckMirroredGarments;
     }
 
     public bool HasAny => clones.Count > 0 || pending.Count > 0;
@@ -980,6 +986,8 @@ public unsafe partial class DismembermentController : IDisposable
             frameDt = Math.Clamp(elapsed, MinFrameDt, MaxFrameDt);
             attachmentFrameDt = Math.Clamp(elapsed, 0f, 0.1f);
 
+            renderFrameIndex++;
+            CheckMirroredGarmentsAfterGame();
             TickCloneSlotCooldowns();
             ProcessDeferredNativeDespawns();
 
@@ -3804,6 +3812,73 @@ public unsafe partial class DismembermentController : IDisposable
         return true;
     }
 
+    private long renderFrameIndex;
+
+    /// <summary>
+    /// Mirror diagnostics, once per second per hanging garment: the largest world distance between a mirrored
+    /// clone bone and the body's same bone, measured at submission (after every plugin pose writer, the pose
+    /// handed to the game this frame) and again at the start of the next render frame, before any plugin write
+    /// (what the game's own animation / skeleton physics did to both after the hook).
+    /// </summary>
+    private void CheckMirroredGarments()
+    {
+        if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        foreach (var c in clones)
+        {
+            if (!c.GearTethered || c.GearGarmentRig is not { TetherLost: false, MirroredBones.Length: > 0 } rig) continue;
+            rig.MirrorCheckClock -= frameDt;
+            if (rig.MirrorCheckClock > 0f) continue;
+            rig.MirrorCheckClock = 1f;
+            if (!TryMirrorError(c, rig, out var error, out var bone)) continue;
+            rig.MirrorErrorPrepared = error;
+            rig.MirrorErrorBone = bone;
+            rig.MirrorCheckNextFrame = true;
+        }
+    }
+
+    private void CheckMirroredGarmentsAfterGame()
+    {
+        if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        foreach (var c in clones)
+        {
+            if (c.GearGarmentRig is not { MirrorCheckNextFrame: true } rig) continue;
+            rig.MirrorCheckNextFrame = false;
+            var after = TryMirrorError(c, rig, out var error, out var bone) ? $"{error * 1000f:F1} mm ({bone})" : "n/a";
+            log.Info($"GearDrop: mirror check idx={c.ObjectIndex} slot={c.GearKeepModelSlot}" +
+                     (c.GearRegion != GarmentRegion.Whole ? $" {GarmentBreak.Name(c.GearRegion)}" : "") +
+                     $" — body pose read and clone written in render frame {rig.MirrorFrame} (final-pose pass, after the " +
+                     $"ragdoll's render step); mirrored bones vs the body as submitted: max {rig.MirrorErrorPrepared * 1000f:F1} mm " +
+                     $"({rig.MirrorErrorBone}); at the start of frame {renderFrameIndex}, before plugin writes: max {after}");
+        }
+    }
+
+    private bool TryMirrorError(Clone c, GarmentRig rig, out float maxError, out string worstBone)
+    {
+        maxError = 0f;
+        worstBone = "";
+        if (c.Chara == null || rig.MirroredBones == null) return false;
+        if (boneService.TryGetSkeleton((nint)c.Chara) is not { } clone || boneService.TryGetSkeleton(c.SourceAddress) is not { } source)
+            return false;
+        var cs = clone.CharBase->Skeleton;
+        var ss = source.CharBase->Skeleton;
+        if (cs == null || ss == null || clone.BoneCount != source.BoneCount) return false;
+        Vector3 World(FFXIVClientStructs.FFXIV.Client.Graphics.Render.Skeleton* sk, ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf m)
+        {
+            var scale = new Vector3(sk->Transform.Scale.X, sk->Transform.Scale.Y, sk->Transform.Scale.Z);
+            if (!(scale.X > 1e-4f)) scale = Vector3.One;
+            var rot = Quaternion.Normalize(new Quaternion(sk->Transform.Rotation.X, sk->Transform.Rotation.Y, sk->Transform.Rotation.Z, sk->Transform.Rotation.W));
+            return new Vector3(sk->Transform.Position.X, sk->Transform.Position.Y, sk->Transform.Position.Z) +
+                   Vector3.Transform(new Vector3(m.Translation.X, m.Translation.Y, m.Translation.Z) * scale, rot);
+        }
+        foreach (var i in rig.MirroredBones)
+        {
+            if (i < 0 || i >= clone.BoneCount) continue;
+            var d = Vector3.Distance(World(cs, ref clone.Pose->ModelPose.Data[i]), World(ss, ref source.Pose->ModelPose.Data[i]));
+            if (d > maxError) { maxError = d; worstBone = BoneName(clone, i); }
+        }
+        return true;
+    }
+
     /// <summary>
     /// The parts of a hanging garment that stay on are drawn exactly as the body wears them: after every
     /// other pose writer of the frame (the body's ragdoll included), so the copied pose is the one the body
@@ -3876,6 +3951,7 @@ public unsafe partial class DismembermentController : IDisposable
                      $" hangs on the body: {list.Count} bone(s) mirrored from the body's live pose (pinned segments: {string.Join(", ", segments)})");
         }
         if (rig.MirroredBones.Length == 0) return;
+        rig.MirrorFrame = renderFrameIndex;
 
         // Body model space -> world -> clone model space (skeleton position, rotation and scale of each).
         var sp = new Vector3(sourceSkeleton->Transform.Position.X, sourceSkeleton->Transform.Position.Y, sourceSkeleton->Transform.Position.Z);
@@ -8220,6 +8296,7 @@ public unsafe partial class DismembermentController : IDisposable
         boneService.OnRenderFrame -= OnRenderFrame;
         boneService.OnFinalPoseModifiers -= HideSeparatedPartsOnBodies;
         boneService.OnFinalPoseModifiers -= MirrorHangingGarments;
+        boneService.OnPosePrepared -= CheckMirroredGarments;
         RemoveAll();
         DestroySimulation();
     }
