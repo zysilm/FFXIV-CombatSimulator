@@ -170,6 +170,10 @@ public partial class Configuration : IPluginConfiguration
     public int KoStripLowerHolds { get; set; } = 0;
     public int KoStripHangPull { get; set; } = 1;
 
+    // "Held parts follow the body exactly": the parts that stay on copy the body's live pose every frame
+    // (DismembermentController.MirrorPinnedSegments). Off by default (2026-12-08): off is the earlier behaviour.
+    public bool KoStripMirrorHeldParts { get; set; } = false;
+
     // Unselected previous implementation of preset 5 (whole-garment slide): how far the top and the lower garment slide down from their worn
     // position, in metres on a scale-one actor. The top never travels more than 0.08 m and the lower
     // garment never more than 65% of the thigh, whatever is set here.

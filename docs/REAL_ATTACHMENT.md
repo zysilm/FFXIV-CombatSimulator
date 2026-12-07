@@ -17,13 +17,17 @@ The garment is a limp box chain (see `GarmentFlatten`), with three particulars:
   Stored as bit sums in `KoStripTopHolds` / `KoStripLowerHolds`. Each frame those boxes are re-placed on the
   live body bone with the velocity that carries them there (bounded, so a teleport cannot launch them). A
   garment with a held segment waits on the body (live pose) until the body has come to rest, then hangs.
-- **The retained part is drawn exactly as worn** (2026-12-08). The rig drives one bone per segment; every other
+- **Optional: the retained part is drawn exactly as worn** (2026-12-08; checkbox **Held parts follow the body
+  exactly** under the hold tables, `KoStripMirrorHeldParts`, default off; off is the behaviour before it: only the
+  pinned rig segments follow the body). The rig drives one bone per segment; with the option every other
   bone of the clone whose nearest rig segment up the chain is pinned (breasts, mod soft-tissue bones, collar and
   spine helpers, skirt bones under a pinned waist) and every extra skeleton attached under one takes the body's
   live model-space pose each frame, converted through the two skeleton roots (position, rotation, scale)
   (`MirrorPinnedSegments`). It runs in the final-pose pass (`OnFinalPoseModifiers`, after the body's ragdoll and
   every other writer); Break apart's region collapse is re-applied after it. Before this those bones kept the
-  frozen release pose and the retained part clipped into the moving body. Free segments are unchanged; the
+  frozen release pose. Weapon / holster attach bones (`n_buki_*`) are never copied, and a Break apart piece copies
+  only bones of its own region. In game it did not stop the clipping the user saw (with Break apart a likely
+  cause is the seam collapse toward the spine / shoulder joints), hence optional. Free segments are unchanged; the
   pinned rig bodies they hang from are placed on the same live bones, so the seam stays closed (a one-frame
   difference is possible while the body moves fast: the pins are placed in the earlier render pass). Log, once
   per clone: `GearDrop: clone idx=… slot=1 [region] hangs on the body: N bone(s) mirrored from the body's live
