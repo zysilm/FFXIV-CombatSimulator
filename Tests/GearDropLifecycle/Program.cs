@@ -73,7 +73,12 @@ unsafe class Program
     {
         if (args.Length > 0 && args[0] == "seams")
         {
-            Seams.Run(args.Length > 1 ? args[1] : "C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack");
+            var sqpack = args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack";
+            if (args.Contains("--chest-candidates"))
+                foreach (var split in new[] { null, "j_sebo_a", "j_sebo_b", "j_sebo_c" })
+                    Seams.Run(sqpack, split, topsOnly: true);
+            else
+                Seams.Run(sqpack, GarmentBreak.ChestSplitBone, topsOnly: false);
             return;
         }
         var tests = new (string, Action)[]
@@ -376,7 +381,8 @@ unsafe class Program
                 var top = GarmentBreak.Classify(1, names, parents);
                 GarmentRegion At(GarmentRegion[] r, string bone) => r[Array.IndexOf(names, bone)];
                 Check(At(top, "j_te_l") == GarmentRegion.LeftSleeve && At(top, "j_ude_a_r") == GarmentRegion.RightSleeve &&
-                      At(top, "j_sako_l") == GarmentRegion.Torso && At(top, "j_sk_f_b_l") == GarmentRegion.Tail &&
+                      At(top, "j_sako_l") == GarmentRegion.Chest && At(top, "j_kubi") == GarmentRegion.Chest &&
+                      At(top, "j_sebo_b") == GarmentRegion.Chest && At(top, "j_sebo_a") == GarmentRegion.Torso && At(top, "j_sk_f_b_l") == GarmentRegion.Tail &&
                       At(top, "j_asi_b_l") == GarmentRegion.Torso && At(top, "n_root") == GarmentRegion.Torso, "top classification");
                 var legs = GarmentBreak.Classify(3, names, parents);
                 Check(At(legs, "j_asi_b_l") == GarmentRegion.LeftLeg && At(legs, "j_asi_a_r") == GarmentRegion.RightLeg &&
@@ -397,16 +403,16 @@ unsafe class Program
                     }
                     return list;
                 }
-                var jacket = Mesh(("j_sebo_b", 600, null, 0), ("j_ude_a_l", 80, "j_sako_l", 20), ("j_ude_a_r", 80, "j_sako_r", 20),
+                var jacket = Mesh(("j_sebo_a", 600, null, 0), ("j_ude_a_l", 80, "j_sako_l", 20), ("j_ude_a_r", 80, "j_sako_r", 20),
                     ("j_sk_f_b_l", 120, "j_kosi", 40));
                 var full = GarmentBreak.PlanRegions(1, names, parents, jacket);
                 Check(full.SequenceEqual(TopRegions), "jacket: " + string.Join(",", full));
                 // A sleeveless top: the arm bones carry a sliver (under 3%) - it stays on the torso.
                 var sleeveless = GarmentBreak.PlanRegions(1, names, parents,
-                    Mesh(("j_sebo_b", 900, null, 0), ("j_ude_a_l", 10, null, 0), ("j_ude_a_r", 10, null, 0)));
+                    Mesh(("j_sebo_a", 900, null, 0), ("j_ude_a_l", 10, null, 0), ("j_ude_a_r", 10, null, 0)));
                 Check(sleeveless.SequenceEqual(new[] { GarmentRegion.Whole }), "sleeveless top broke: " + string.Join(",", sleeveless));
                 // A hem that is mostly blend across the seam stays on the torso.
-                var shirt = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_b", 600, null, 0),
+                var shirt = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_a", 600, null, 0),
                     ("j_ude_a_l", 100, null, 0), ("j_ude_a_r", 100, null, 0), ("j_sk_f_a_l", 40, "j_kosi", 120)));
                 Check(shirt.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve }), "shirt");
                 var trousers = GarmentBreak.PlanRegions(3, names, parents,
@@ -451,6 +457,57 @@ unsafe class Program
                 Check(tail.ShownRoots.SequenceEqual(new[] { I("j_sk_f_a_l"), I("j_sk_b_a_r") }), "tail roots (one per chain)");
                 Check(GarmentBreak.SeamBone(I("j_kosi"), tail.Map, tail.RootOf, tail.ShownRoots, GarmentRegion.Torso) == I("j_kosi"),
                     "with several chain heads an anchor bone stays at its own joint");
+            }),
+            ("a top's torso splits into chest and belly when both halves hold together", () => {
+                var (names, parents) = Skeleton();
+                int I(string bone) => Array.IndexOf(names, bone);
+                List<GarmentBreak.VertexWeights> Mesh(params (string Bone, int Pure, string? Blend, int Blended)[] parts)
+                {
+                    var list = new List<GarmentBreak.VertexWeights>();
+                    foreach (var (bone, pure, blend, blended) in parts)
+                    {
+                        for (var i = 0; i < pure; i++) list.Add(new(new[] { I(bone) }, new[] { 1f }));
+                        for (var i = 0; i < blended; i++) list.Add(new(new[] { I(bone), I(blend!) }, new[] { .55f, .45f }));
+                    }
+                    return list;
+                }
+                var shirt = Mesh(("j_sebo_a", 300, null, 0), ("j_sebo_c", 300, "j_sebo_b", 40), ("j_ude_a_l", 100, null, 0), ("j_ude_a_r", 100, null, 0));
+                var plan = GarmentBreak.PlanRegions(1, names, parents, shirt);
+                Check(plan.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.Chest, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve }),
+                    "split: " + string.Join(",", plan));
+                // Blended across the mid-spine: the halves would be strips; the torso stays whole.
+                var blended = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_a", 100, "j_sebo_b", 200), ("j_sebo_b", 100, "j_sebo_a", 200),
+                    ("j_ude_a_l", 100, null, 0), ("j_ude_a_r", 100, null, 0)));
+                Check(blended.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve }), "blended: " + string.Join(",", blended));
+                Check(GarmentBreak.PlanRegions(1, names, parents, shirt, chestSplit: null).SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve }),
+                    "no split asked for");
+                // Sleeves that are not pieces stay on the chest, and their holds hang it.
+                var sleeveless = GarmentBreak.PlanRegions(1, names, parents, Mesh(("j_sebo_a", 300, null, 0), ("j_sebo_c", 300, null, 0),
+                    ("j_ude_a_l", 5, null, 0), ("j_ude_a_r", 5, null, 0)));
+                Check(sleeveless.SequenceEqual(new[] { GarmentRegion.Torso, GarmentRegion.Chest }), "torso + chest: " + string.Join(",", sleeveless));
+                var chestOnly = GarmentBreak.RegionMask(sleeveless);
+                Check(GarmentBreak.Effective(GarmentRegion.LeftSleeve, chestOnly, 1) == GarmentRegion.Chest, "a sleeve that is not a piece goes with the chest");
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Chest, chestOnly, b => b == "j_ude_b_l"), "forearm hold hangs the chest");
+                // Holds: Collar / Chest (and the shoulder caps) hang the chest, Belly / Waist the belly.
+                var mask = GarmentBreak.RegionMask(plan);
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Chest, mask, b => b == "j_sebo_c") &&
+                      GarmentBreak.WillHang(1, GarmentRegion.Chest, mask, b => b == "j_sebo_b") &&
+                      GarmentBreak.WillHang(1, GarmentRegion.Chest, mask, b => b == "j_sako_l") &&
+                      !GarmentBreak.WillHang(1, GarmentRegion.Chest, mask, b => b is "j_kosi" or "j_sebo_a"), "chest holds");
+                Check(GarmentBreak.WillHang(1, GarmentRegion.Torso, mask, b => b == "j_kosi") &&
+                      GarmentBreak.WillHang(1, GarmentRegion.Torso, mask, b => b == "j_sebo_a") &&
+                      !GarmentBreak.WillHang(1, GarmentRegion.Torso, mask, b => b is "j_sebo_b" or "j_sebo_c" or "j_sako_l"), "belly holds");
+                // Seams: the chest hides the belly at the mid-spine, the belly hides the chest there too; a sleeve
+                // hides the chest at its shoulder.
+                var positions = new System.Numerics.Vector3[names.Length];
+                var chest = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.Chest);
+                Check(GarmentBreak.SeamBone(I("j_kosi"), chest.Map, chest.RootOf, chest.ShownRoots, GarmentRegion.Torso) == I("j_sebo_b"), "chest seam");
+                var belly = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.Torso);
+                Check(GarmentBreak.SeamBone(I("j_kubi"), belly.Map, belly.RootOf, belly.ShownRoots, GarmentRegion.Torso) == I("j_sebo_b"), "belly seam");
+                var sleeve = GarmentBreak.BuildRegionMap(1, names, parents, mask, GarmentRegion.LeftSleeve);
+                Check(GarmentBreak.SeamBone(I("j_sako_l"), sleeve.Map, sleeve.RootOf, sleeve.ShownRoots, GarmentRegion.Torso,
+                    GarmentBreak.HostRegion(1, GarmentRegion.LeftSleeve, mask)) == I("j_ude_a_l"), "sleeve seam on the chest");
+                Check(GarmentBreak.AttachBone(GarmentRegion.Chest, "j_kosi") == GarmentBreak.ChestSplitBone, "chest attach bone");
             }),
             ("a garment hangs only by its own held segments; nothing held slides straight off", () => {
                 Func<string, bool> None = _ => false, Waist = b => b == "j_kosi", Arms = b => b.StartsWith("j_ude_") || b.StartsWith("j_sako_");

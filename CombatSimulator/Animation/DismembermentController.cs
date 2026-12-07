@@ -4295,6 +4295,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
 
         var anchor = GarmentBreak.AnchorRegion(c.GearKeepModelSlot);
+        var host = GarmentBreak.HostRegion(c.GearKeepModelSlot, c.GearRegion, c.GearRegionMask);
         var pose = skel.Pose;
         var positions = c.GearRegionPositions!;
         for (var i = 0; i < n; i++)
@@ -4305,7 +4306,7 @@ public unsafe partial class DismembermentController : IDisposable
         // Seam points first (all read before anything is written).
         for (var i = 0; i < n; i++)
             if (map[i] != c.GearRegion)
-                targets[i] = positions[GarmentBreak.SeamBone(i, map, rootOf, kept, anchor)];
+                targets[i] = positions[GarmentBreak.SeamBone(i, map, rootOf, kept, anchor, host)];
         for (var i = 0; i < n; i++)
         {
             if (map[i] == c.GearRegion) continue;
