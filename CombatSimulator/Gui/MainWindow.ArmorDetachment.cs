@@ -156,6 +156,12 @@ public partial class MainWindow
                 () => config.KoStripHangPull, v => config.KoStripHangPull = v);
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +
                        "Applies to the next detachment.");
+
+            ArmorDetachmentCheckbox("Held parts follow the body exactly",
+                () => config.KoStripMirrorHeldParts, v => config.KoStripMirrorHeldParts = v);
+            HelpMarker("The parts that stay on copy the body's live pose every frame (chest, soft-tissue and collar\n" +
+                       "bones included), so they move exactly with the body. Heavier.\n" +
+                       "Off: the parts that stay on follow the body by their main bones only.");
         }
 
         ImGui.EndDisabled();
