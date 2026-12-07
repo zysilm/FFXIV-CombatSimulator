@@ -28,6 +28,9 @@ public enum GarmentRegion
     RightLeg = 7,
     /// <summary>Skirt panels of a lower garment (the j_sk_* chains).</summary>
     Skirt = 8,
+    /// <summary>The upper half of a top's torso (from <see cref="GarmentBreak.ChestSplitBone"/> up: chest,
+    /// collar, neck, shoulder caps). When it is a piece, <see cref="Torso"/> is the belly half.</summary>
+    Chest = 9,
 }
 
 /// <summary>
@@ -48,6 +51,12 @@ public static class GarmentBreak
     public const float MinSideClean = 0.7f;
     public const float CleanInside = 0.9f;
 
+    /// <summary>Where a top's torso splits into chest (this bone and up) and belly. Chosen by measurement on
+    /// real tops (GearDropLifecycle `seams`, GARMENT_BREAK_APART.md).</summary>
+    public const string ChestSplitBone = "j_sebo_b";
+
+    internal const int RegionCount = (int)GarmentRegion.Chest + 1;
+
     /// <summary>The player's helper clones (armour pieces and separated parts together) a break may bring
     /// the total up to. Equal to the clone slots reserved for the player.</summary>
     public const int PlayerCloneBudget = 16;
@@ -59,8 +68,9 @@ public static class GarmentBreak
 
     public static bool IsAnchor(GarmentRegion region) => region is GarmentRegion.Torso or GarmentRegion.Waist;
 
-    /// <summary>A region that is torn off and falls away from the rest (everything but Whole and the anchor).</summary>
-    public static bool IsDetached(GarmentRegion region) => region != GarmentRegion.Whole && !IsAnchor(region);
+    /// <summary>A region that is torn off and always falls away from the rest (sleeves, legs, tails, skirt); the
+    /// anchor and the chest can hang on the body by their own holds.</summary>
+    public static bool IsDetached(GarmentRegion region) => region != GarmentRegion.Whole && region != GarmentRegion.Chest && !IsAnchor(region);
 
     public static int Bit(GarmentRegion region) => 1 << (int)region;
 
@@ -71,6 +81,7 @@ public static class GarmentBreak
         GarmentRegion.RightSleeve => "j_ude_a_r",
         GarmentRegion.LeftLeg => "j_asi_a_l",
         GarmentRegion.RightLeg => "j_asi_a_r",
+        GarmentRegion.Chest => ChestSplitBone,
         GarmentRegion.Whole => wholeAttachBone,
         _ => "j_kosi",
     };
@@ -90,7 +101,8 @@ public static class GarmentBreak
     /// thigh a leg, the first j_sk_ bone of a chain a tail/skirt), otherwise to the anchor region.
     /// <paramref name="parents"/>[i] is bone i's parent index (-1 for a root).
     /// </summary>
-    public static GarmentRegion[] Classify(int modelSlot, IReadOnlyList<string> names, IReadOnlyList<int> parents)
+    public static GarmentRegion[] Classify(int modelSlot, IReadOnlyList<string> names, IReadOnlyList<int> parents,
+        string? chestSplit = ChestSplitBone)
     {
         var count = Math.Min(names.Count, parents.Count);
         var regions = new GarmentRegion[count];
@@ -100,7 +112,7 @@ public static class GarmentBreak
             var bone = i;
             for (var guard = 0; bone >= 0 && bone < count && guard < 256; guard++)
             {
-                if (StartsRegion(modelSlot, names[bone] ?? "") is { } found)
+                if (StartsRegion(modelSlot, names[bone] ?? "", chestSplit) is { } found)
                 {
                     region = found;
                     break;
@@ -112,13 +124,14 @@ public static class GarmentBreak
         return regions;
     }
 
-    private static GarmentRegion? StartsRegion(int modelSlot, string name)
+    private static GarmentRegion? StartsRegion(int modelSlot, string name, string? chestSplit)
     {
         if (modelSlot == 1)
         {
             if (name == "j_ude_a_l") return GarmentRegion.LeftSleeve;
             if (name == "j_ude_a_r") return GarmentRegion.RightSleeve;
             if (name.StartsWith("j_sk_", StringComparison.Ordinal)) return GarmentRegion.Tail;
+            if (chestSplit != null && name == chestSplit) return GarmentRegion.Chest;
         }
         else if (modelSlot == 3)
         {
@@ -136,48 +149,60 @@ public static class GarmentBreak
     /// Which regions this garment breaks into, in a fixed order (anchor first), from the skeleton and how
     /// the model's vertices are skinned. A vertex belongs to the region of its strongest bone; a side region
     /// becomes a piece if it has <see cref="MinSideShare"/> of the vertices and <see cref="MinSideClean"/>
-    /// of them skinned (nearly) only inside it; otherwise it stays with the anchor. Fewer than two regions:
-    /// no break (a single <see cref="GarmentRegion.Whole"/>). Bones the skeleton lacks count for the anchor.
+    /// of them skinned (nearly) only inside it; otherwise it stays with the anchor. A top's torso then splits
+    /// into chest and belly (at <paramref name="chestSplit"/>) only if both halves, as they would be drawn,
+    /// pass the same test. Fewer than two regions: no break (a single <see cref="GarmentRegion.Whole"/>).
+    /// Bones the skeleton lacks count for the anchor.
     /// </summary>
     public static IReadOnlyList<GarmentRegion> PlanRegions(int modelSlot, IReadOnlyList<string> names,
-        IReadOnlyList<int> parents, IReadOnlyList<VertexWeights> vertices)
+        IReadOnlyList<int> parents, IReadOnlyList<VertexWeights> vertices, string? chestSplit = ChestSplitBone)
     {
         var whole = new[] { GarmentRegion.Whole };
         if (!CanBreakSlot(modelSlot) || vertices.Count == 0) return whole;
 
-        var raw = Classify(modelSlot, names, parents);
+        var raw = Classify(modelSlot, names, parents, chestSplit);
         var anchor = AnchorRegion(modelSlot);
         GarmentRegion RegionOf(int bone) => bone >= 0 && bone < raw.Length ? raw[bone] : anchor;
 
-        var own = new int[(int)GarmentRegion.Skirt + 1];
-        var clean = new int[own.Length];
+        var all = 0;
         foreach (var vertex in vertices)
+            if (vertex.Bones.Length > 0) all++;
+        bool Passes(int count, int cleanCount) => all > 0 && count >= MinSideShare * all && cleanCount >= MinSideClean * count;
+
+        // Per region: vertices whose strongest bone is in it, and those of them skinned (nearly) only inside it,
+        // with each bone's region as given by `map`.
+        (int[] Own, int[] Clean) Count(Func<GarmentRegion, GarmentRegion> map)
         {
-            int strongest = -1;
-            float best = -1f, total = 0f;
-            for (var i = 0; i < vertex.Bones.Length && i < vertex.Weights.Length; i++)
+            var own = new int[RegionCount];
+            var clean = new int[RegionCount];
+            foreach (var vertex in vertices)
             {
-                total += vertex.Weights[i];
-                if (vertex.Weights[i] > best) { best = vertex.Weights[i]; strongest = i; }
+                int strongest = -1;
+                float best = -1f, total = 0f;
+                for (var i = 0; i < vertex.Bones.Length && i < vertex.Weights.Length; i++)
+                {
+                    total += vertex.Weights[i];
+                    if (vertex.Weights[i] > best) { best = vertex.Weights[i]; strongest = i; }
+                }
+                if (strongest < 0 || total <= 0f) continue;
+                var region = map(RegionOf(vertex.Bones[strongest]));
+                own[(int)region]++;
+                var inside = 0f;
+                for (var i = 0; i < vertex.Bones.Length && i < vertex.Weights.Length; i++)
+                    if (map(RegionOf(vertex.Bones[i])) == region) inside += vertex.Weights[i];
+                if (inside >= CleanInside * total) clean[(int)region]++;
             }
-            if (strongest < 0 || total <= 0f) continue;
-            var region = RegionOf(vertex.Bones[strongest]);
-            own[(int)region]++;
-            var inside = 0f;
-            for (var i = 0; i < vertex.Bones.Length && i < vertex.Weights.Length; i++)
-                if (RegionOf(vertex.Bones[i]) == region) inside += vertex.Weights[i];
-            if (inside >= CleanInside * total) clean[(int)region]++;
+            return (own, clean);
         }
 
-        var all = 0;
-        foreach (var count in own) all += count;
+        // Side regions first, with the chest counted as torso.
+        var (own, clean) = Count(r => r == GarmentRegion.Chest ? anchor : r);
         var sides = modelSlot == 1
             ? new[] { GarmentRegion.LeftSleeve, GarmentRegion.RightSleeve, GarmentRegion.Tail }
             : new[] { GarmentRegion.LeftLeg, GarmentRegion.RightLeg, GarmentRegion.Skirt };
         // Left and right are decided together (both pieces or neither): one sleeve torn off and the other
         // left on the torso reads as a mistake.
-        bool Passes(int count, int cleanCount) => all > 0 && count >= MinSideShare * all && cleanCount >= MinSideClean * count;
-        var pieces = new List<GarmentRegion>(4);
+        var pieces = new List<GarmentRegion>(5);
         var anchorVertices = own[(int)anchor];
         int left = (int)sides[0], right = (int)sides[1], hip = (int)sides[2];
         if (Passes(own[left], clean[left]) && Passes(own[right], clean[right]))
@@ -191,6 +216,17 @@ public static class GarmentBreak
             pieces.Add(sides[2]);
         else
             anchorVertices += own[hip];
+
+        // Then the torso along the spine, counted as the two halves would be drawn (sleeves that are not pieces
+        // belong to the chest, a tail that is not one to the belly).
+        var chest = false;
+        if (modelSlot == 1 && chestSplit != null && anchorVertices > 0)
+        {
+            var (torsoOwn, torsoClean) = Count(r => Effective(r, RegionMask(pieces) | Bit(GarmentRegion.Chest), modelSlot));
+            chest = Passes(torsoOwn[(int)GarmentRegion.Chest], torsoClean[(int)GarmentRegion.Chest]) &&
+                    Passes(torsoOwn[(int)anchor], torsoClean[(int)anchor]);
+        }
+        if (chest) pieces.Insert(0, GarmentRegion.Chest);
         if (anchorVertices > 0) pieces.Insert(0, anchor);
         return pieces.Count >= 2 ? pieces : whole;
     }
@@ -202,18 +238,23 @@ public static class GarmentBreak
         return mask;
     }
 
-    /// <summary>The region a bone is shown in: its raw region if that region is a piece of this break, else the anchor.</summary>
+    /// <summary>The region a bone is shown in: its raw region if that region is a piece of this break; a sleeve
+    /// that is not a piece stays on the chest when the chest is one (it hangs from the shoulder); else the anchor.</summary>
     public static GarmentRegion Effective(GarmentRegion raw, int regionMask, int modelSlot)
-        => (regionMask & Bit(raw)) != 0 ? raw : AnchorRegion(modelSlot);
+        => (regionMask & Bit(raw)) != 0 ? raw
+            : raw is GarmentRegion.LeftSleeve or GarmentRegion.RightSleeve && (regionMask & Bit(GarmentRegion.Chest)) != 0
+                ? GarmentRegion.Chest
+                : AnchorRegion(modelSlot);
 
     /// <summary>
     /// What a clone showing <paramref name="shown"/> needs to hide the rest: every bone's effective region,
     /// every bone's region root (the first bone of its chain within its region), and the shown region's roots.
     /// </summary>
     public static (GarmentRegion[] Map, int[] RootOf, int[] ShownRoots) BuildRegionMap(int modelSlot,
-        IReadOnlyList<string> names, IReadOnlyList<int> parents, int regionMask, GarmentRegion shown)
+        IReadOnlyList<string> names, IReadOnlyList<int> parents, int regionMask, GarmentRegion shown,
+        string? chestSplit = ChestSplitBone)
     {
-        var map = Classify(modelSlot, names, parents);
+        var map = Classify(modelSlot, names, parents, chestSplit);
         var n = map.Length;
         for (var i = 0; i < n; i++)
             map[i] = Effective(map[i], regionMask, modelSlot);
@@ -238,16 +279,25 @@ public static class GarmentBreak
     /// <summary>
     /// The joint a hidden bone collapses to, chosen so that a vertex skinned partly across the seam is pulled
     /// toward where it already is: a bone of another side region at the first bone of its own region (that
-    /// sleeve's shoulder, that leg's hip); a bone of the anchor, for a sleeve or a leg (one first bone), at
-    /// that first bone (the shoulder / hip joint on the seam); for coat tails or a skirt (a ring of chain
-    /// heads around the hip) at its own joint, since the nearest chain head may sit on the far side of the
-    /// body. Measured on real garments (GearDropLifecycle `seams`).
+    /// sleeve's shoulder, that leg's hip, the chest's mid-spine); a bone of the anchor or of the region the
+    /// shown one hangs from (<paramref name="host"/>: the chest for a sleeve when the chest is a piece), for a
+    /// region with one first bone (sleeve, leg, chest), at that first bone (the joint on the seam); for coat
+    /// tails or a skirt (a ring of chain heads around the hip) at its own joint, since the nearest chain head
+    /// may sit on the far side of the body. Measured on real garments (GearDropLifecycle `seams`).
     /// </summary>
-    public static int SeamBone(int bone, GarmentRegion[] map, int[] rootOf, int[] shownRoots, GarmentRegion anchor)
+    public static int SeamBone(int bone, GarmentRegion[] map, int[] rootOf, int[] shownRoots, GarmentRegion anchor,
+        GarmentRegion? host = null)
     {
-        if (map[bone] != anchor) return rootOf[bone];
+        if (map[bone] != anchor && map[bone] != (host ?? anchor)) return rootOf[bone];
         return shownRoots.Length == 1 ? shownRoots[0] : bone;
     }
+
+    /// <summary>The region a shown region hangs from: a sleeve from the chest when the chest is a piece of this
+    /// break, everything else from the anchor.</summary>
+    public static GarmentRegion HostRegion(int modelSlot, GarmentRegion shown, int regionMask)
+        => shown is GarmentRegion.LeftSleeve or GarmentRegion.RightSleeve && (regionMask & Bit(GarmentRegion.Chest)) != 0
+            ? GarmentRegion.Chest
+            : AnchorRegion(modelSlot);
 
     /// <summary>
     /// How many more helper clones this actor's pieces may take: the free clone slots, and what is left
@@ -268,9 +318,13 @@ public static class GarmentBreak
     /// (<paramref name="isHeld"/>: by the bone the segment starts at)? A region torn off never hangs; nothing
     /// held means the garment slides straight off.
     /// </summary>
-    public static bool WillHang(int modelSlot, GarmentRegion region, int regionMask, Func<string, bool> isHeld)
+    public static bool WillHang(int modelSlot, GarmentRegion region, int regionMask, Func<string, bool> isHeld,
+        string? chestSplit = ChestSplitBone)
     {
         if (!CanBreakSlot(modelSlot) || IsDetached(region)) return false;
+        // The top's spine from the bottom: everything from the split up (and the shoulder caps) is chest.
+        var spine = new[] { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c" };
+        var split = chestSplit == null ? -1 : Array.IndexOf(spine, chestSplit);
         foreach (var bone in modelSlot == 1 ? TopRigBones : LowerRigBones)
         {
             if (!isHeld(bone)) continue;
@@ -279,7 +333,10 @@ public static class GarmentBreak
                 ? bone.EndsWith("_l", StringComparison.Ordinal) ? GarmentRegion.LeftSleeve : GarmentRegion.RightSleeve
                 : bone.StartsWith("j_asi_", StringComparison.Ordinal)
                     ? bone.EndsWith("_l", StringComparison.Ordinal) ? GarmentRegion.LeftLeg : GarmentRegion.RightLeg
-                    : AnchorRegion(modelSlot);
+                    : modelSlot == 1 && split >= 0 &&
+                      (bone.StartsWith("j_sako_", StringComparison.Ordinal) || Array.IndexOf(spine, bone) >= split)
+                        ? GarmentRegion.Chest
+                        : AnchorRegion(modelSlot);
             if (Effective(raw, regionMask, modelSlot) == region) return true;
         }
         return false;
