@@ -287,6 +287,8 @@ public unsafe partial class DismembermentController : IDisposable
         public Vector3[]? GearRegionTargets;                 // per-frame scratch: collapse point per bone
         public Vector3[]? GearRegionPositions;               // per-frame scratch: bone positions before the collapse
         public bool GearLimp;                                 // came off the hanging way: joints open, no worn-shape hold
+        public Vector3 GearStartVelocity;                     // average start velocity of the rig bodies (diagnostics)
+        public int GearReleaseChecks;                         // release diagnostics logged so far (0.5 s, 2 s)
     }
 
     private sealed class GearPartialPoseSnapshot
@@ -1901,6 +1903,9 @@ public unsafe partial class DismembermentController : IDisposable
             };
         }
 
+        var startVelocity = Vector3.Zero;
+        foreach (var bodySpec in bodySpecs) startVelocity += bodySpec.LinearVelocity;
+        c.GearStartVelocity = bodySpecs.Count > 0 ? startVelocity / bodySpecs.Count : Vector3.Zero;
         if (c.GearRegion != GarmentRegion.Whole)
             return bodySpecs.Count >= 1;
         return bodySpecs.Count >= 3 && joints.Count > 0;
@@ -3788,8 +3793,37 @@ public unsafe partial class DismembermentController : IDisposable
         if (c.GearKeepModelSlot == 1 || c.GearRegion == GarmentRegion.Skirt)
             DriveSkirtHang(skel, c);
         if (c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
+        {
             ApplyGarmentFlatten(skel, c, rig, skelPos, skelRot);
+            LogGarmentRelease(c, rig, avgLinear);
+        }
         return true;
+    }
+
+    /// <summary>
+    /// Diagnostics for a body / legs garment (or one region of it), 0.5 s and 2 s after it was released: does
+    /// it hang, how fast did it start and is it moving, and how far has its first segment come from the body
+    /// bone it sat on. One line each.
+    /// </summary>
+    private void LogGarmentRelease(Clone c, GarmentRig rig, Vector3 averageVelocity)
+    {
+        var due = c.GearReleaseChecks switch { 0 => 30, 1 => 120, _ => int.MaxValue };
+        if (c.GearArmedFrames < due || rig.Bodies.Count == 0) return;
+        c.GearReleaseChecks++;
+        var bone = rig.Bodies[0].BoneName;
+        var distance = "n/a";
+        if (TryGetGarmentRigBoneWorldPosition(c, rig, bone, out var pieceWorld) &&
+            TryAverageSourceBoneWorldPositions(c.SourceAddress, new[] { bone }, out var bodyWorld))
+            distance = $"{Vector3.Distance(pieceWorld, bodyWorld):F2} m";
+        var pinned = 0;
+        foreach (var rb in rig.Bodies) if (rb.Pinned) pinned++;
+        var v = c.GearStartVelocity;
+        log.Info($"GearDrop: release check idx={c.ObjectIndex} slot={c.GearKeepModelSlot} " +
+                 $"{(c.GearRegion == GarmentRegion.Whole ? "whole" : GarmentBreak.Name(c.GearRegion))} " +
+                 $"{(c.GearReleaseChecks == 1 ? "0.5" : "2.0")} s after release — hanging={c.GearTethered} " +
+                 $"pinned {pinned}/{rig.Bodies.Count} limp={c.GearLimp} {(rig.IsLocal ? "local" : "ragdoll")} sim; " +
+                 $"start velocity ({v.X:F2},{v.Y:F2},{v.Z:F2}) {v.Length():F2} m/s, now {averageVelocity.Length():F2} m/s; " +
+                 $"{bone} is {distance} from the body's");
     }
 
     // The body's left-right direction at the moment the rig is built, from the shoulders (top) or hips
