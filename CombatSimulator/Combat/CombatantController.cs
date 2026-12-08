@@ -68,6 +68,25 @@ public abstract unsafe class CombatantController<TSelf> : IDisposable where TSel
     /// <summary>The crowd on the plugin's navigation mesh: the only thing that moves either side. Null or not ready: they stand.</summary>
     public ICrowdAgents? Crowd { protected get; set; }
 
+    /// <summary>The corpses a walker may step onto (the plugin's corpse module); null: nobody steps onto a corpse.</summary>
+    public ICorpseStepSurface? CorpseSteps { protected get; set; }
+
+    /// <summary>
+    /// How far to hold this combatant's root above where the crowd put it (<paramref name="ground"/>) because it walks
+    /// onto, stands on or steps off a corpse lying on the ground: the same rule and smoothing for both sides
+    /// (<see cref="CorpseStep"/>). <paramref name="rootOffset"/>: what the caller adds to every root anyway;
+    /// <paramref name="footLift"/>: a foot solver's own stance height (0 for none). 0 with NPC collision off.
+    /// </summary>
+    protected float CorpseStepLift(TSelf self, Vector3 ground, Vector3 velocity, float rootOffset, float footLift, float deltaTime)
+    {
+        if (!config.NpcCollisionActive)
+        {
+            self.CorpseStep.Clear();
+            return 0f;
+        }
+        return self.CorpseStep.Update(CorpseSteps, self.Address, ground, velocity, rootOffset, footLift, deltaTime);
+    }
+
     /// <summary>
     /// The random numbers behind the side's own decisions (the enemies: timer stagger, engage jitter,
     /// patrol legs, which ready skill, sidesteps; the allies: the stagger of a new ally's first attack and
