@@ -24,6 +24,11 @@ public partial class Configuration
     // An engaged enemy more than 15y from its target sprints (1.8x) until within 8y.
     public bool EnemyTacticsCharge { get; set; } = true;
 
+    // An enemy standing still (no goal: in reach, casting, at its post) is not pushed away by the player or
+    // another body walking into it (CrowdAgentParams.For holdGround). Independent of the master switch.
+    // Off by default (2026-12-08): off = the crowd pushes overlapping bodies apart, as before.
+    public bool EnemyHoldGround { get; set; } = false;
+
     public bool TacticsCharge => EnhancedEnemyTactics && EnemyTacticsCharge;
     public bool TacticsRespectEngage => EnhancedEnemyTactics && EnemyTacticsRespectEngage;
 }

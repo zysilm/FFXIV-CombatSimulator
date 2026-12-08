@@ -321,7 +321,12 @@ void HoldGround()
         var past = WalkPast(hold);
         Console.WriteLine($"      {(hold ? "holding its ground" : "before (shoved)   ")}: player 0.5 m off -> enemy moved {stand:F2} m; player walks into it -> {walkIn:F2} m " +
                           $"(a big one, radius 1.5: {big:F2} m); a walker passing it: holder moved {past.HolderMoved:F2} m, closest centres {past.Closest:F2} m, walker {past.Left:F2} m from its goal");
-        if (!hold) continue;
+        if (!hold)
+        {
+            // The option off ("Hold ground when standing still", default) is the crowd as before: overlapping bodies pushed apart.
+            Check(stand > 0.4f && walkIn > 0.4f && big > 1.5f, "with hold ground off the crowd no longer pushes a standing enemy out as before");
+            continue;
+        }
         Check(stand < 0.05f && walkIn < 0.05f && big < 0.05f, "the player still shoves a standing enemy");
         Check(past.HolderMoved < 0.05f, "a walker shoves an enemy holding its ground");
         Check(past.Left < 0.5f, "a walker did not get past an enemy holding its ground");

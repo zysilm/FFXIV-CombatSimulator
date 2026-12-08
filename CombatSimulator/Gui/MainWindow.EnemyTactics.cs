@@ -27,6 +27,11 @@ public partial class MainWindow
                    "call for help or flee at low HP, and big monsters turn slowly.\n" +
                    "Off = enemies walk straight into reach and fight.");
 
+        // Works with the master switch off too.
+        TacticsCheckbox("Hold ground when standing still", () => config.EnemyHoldGround, v => config.EnemyHoldGround = v,
+            "Enemies that are not moving are not pushed away when you or another body walks into them.\n" +
+            "Moving enemies still steer around others.");
+
         using (ImRaii.Disabled(!config.EnhancedEnemyTactics))
         {
             TacticsCheckbox("Idle until engaged", () => config.EnemyTacticsRespectEngage, v => config.EnemyTacticsRespectEngage = v,

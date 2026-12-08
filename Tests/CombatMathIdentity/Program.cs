@@ -280,6 +280,7 @@ sealed class FakeSettings(OrigConfig c) : ICombatAiSettings
     public bool TacticsRespectEngage => false;
     public bool TacticsCharge => false;
     public int EnemyTacticsMeleeAttackers => 8;
+    public bool EnemyHoldGround => false;
     public bool NpcCollisionActive => true;
     public float DefaultNpcHeightOffset => 0f;
     public uint WarCaptiveEmoteId => 19;
