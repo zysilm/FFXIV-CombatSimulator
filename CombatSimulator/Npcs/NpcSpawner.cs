@@ -21,7 +21,7 @@ namespace CombatSimulator.Npcs;
 /// Frame 1: CreateBattleCharacter → configure properties → set ModelCharaId → RenderFlags=0
 /// Frame 2+: Poll IsReadyToDraw() → EnableDraw()
 /// </summary>
-public unsafe class NpcSpawner : IDisposable
+public unsafe partial class NpcSpawner : IDisposable
 {
     private readonly IObjectTable objectTable;
     private readonly IDataManager dataManager;
@@ -46,9 +46,6 @@ public unsafe class NpcSpawner : IDisposable
     private uint nextEntityId = 0xF0000001;
 
     private const int MaxPendingFrames = 120;
-    // CharacterBase::ModelScale. This member is not exposed by the current
-    // FFXIVClientStructs surface; ActorMorpher uses the same field.
-    private const int CharacterBaseModelScaleOffset = 0x2A4;
 
     public IReadOnlyList<SimulatedNpc> SpawnedNpcs => spawnedNpcs;
     public int PendingCount => pendingSpawns.Count + spawnQueue.Count;
@@ -163,6 +160,9 @@ public unsafe class NpcSpawner : IDisposable
 
         TickPendingSpawns();
         EnforceSpawnPlacements();
+#if !PUBLIC_BUILD
+        TickScaleDiagnostics();
+#endif
     }
 
     /// <summary>
@@ -330,7 +330,13 @@ public unsafe class NpcSpawner : IDisposable
             }
             else if (request.BNpcBaseId > 0)
             {
-                // Monster/creature: use native SetupBNpc API
+                // Monster/creature: use native SetupBNpc API. It also applies BNpcBase.Scale the
+                // way the game does for a real monster: its SetScale virtual writes GameObject.Scale
+                // and copies it into DrawObject.Scale (the hitbox follows GameObject.Scale). Do not
+                // write the scale anywhere else: the drawn size is DrawObject.Scale x CharacterBase
+                // +0x2A0 x +0x2A4, so a second copy in +0x2A4 drew monsters at Scale² (Ultros 1.7 ->
+                // 2.89). Disassembly, game 2026.11.25: SetupBNpc 0x8D3630, SetScale 0x89AC30 ->
+                // 0x89B380, skeleton scale 0x43DA30.
                 character->CharacterSetup.SetupBNpc(request.BNpcBaseId, request.BNpcNameId);
                 log.Info($"[SpawnDbg] SetupBNpc({request.BNpcBaseId}, {request.BNpcNameId}) done. ModelCharaId={character->ModelContainer.ModelCharaId}");
             }
@@ -500,7 +506,6 @@ public unsafe class NpcSpawner : IDisposable
                 MainHandWeapon = mainHandWeapon,
                 OffHandWeapon = offHandWeapon,
                 LoadWeapons = request.ENpcBaseId > 0 || bNpcAppearance?.HasWeapons == true || defaultFists,
-                ModelScale = bNpcAppearance?.ModelScale,
             });
             requestByObjectIndex[index] = CloneRequest(request);
             log.Info($"NPC '{npcName}' created at index {index}, entityId={entityId:X}. Pending draw...");
@@ -543,7 +548,9 @@ public unsafe class NpcSpawner : IDisposable
 
                     // Load weapons AFTER EnableDraw (self-copy resets DrawData weapons)
                     LoadPendingWeapons(chara, pending);
-                    ApplyPendingModelScale(chara, pending);
+#if !PUBLIC_BUILD
+                    QueueScaleDiagnostic(npc);
+#endif
 
                     // Now make targetable (was 0 during setup)
                     var obj = (GameObject*)chara;
@@ -559,7 +566,9 @@ public unsafe class NpcSpawner : IDisposable
                     log.Warning($"NPC '{npc.Name}' timed out after {pending.FramesWaited} frames. Force enabling.");
                     chara->EnableDraw();
                     LoadPendingWeapons(chara, pending);
-                    ApplyPendingModelScale(chara, pending);
+#if !PUBLIC_BUILD
+                    QueueScaleDiagnostic(npc);
+#endif
 
                     var obj = (GameObject*)chara;
                     obj->TargetableStatus = ObjectTargetableFlags.IsTargetable;
@@ -833,7 +842,7 @@ public unsafe class NpcSpawner : IDisposable
             $"Scale={scale?.ToString("R") ?? "none"}, Body=0x{equipment?[1] ?? 0:X}, " +
             $"MH=0x{mainHand:X}, OH=0x{offHand:X}");
 
-        return new BNpcAppearanceData(modelType, customize, equipment, mainHand, offHand, scale);
+        return new BNpcAppearanceData(modelType, customize, equipment, mainHand, offHand);
     }
 
     private static void ApplyBNpcAppearance(Character* character, BNpcAppearanceData appearance)
@@ -847,22 +856,6 @@ public unsafe class NpcSpawner : IDisposable
             for (var index = 0; index < target.Length && index < equipment.Length; index++)
                 target[index].Value = equipment[index];
         }
-    }
-
-    private void ApplyPendingModelScale(BattleChara* chara, PendingSpawn pending)
-    {
-        if (pending.ModelScale is not { } scale)
-            return;
-
-        var characterBase = ((GameObject*)chara)->GetCharacterBase();
-        if (characterBase == null)
-        {
-            log.Warning($"[SpawnDbg] CharacterBase unavailable while applying scale for '{pending.Npc.Name}'.");
-            return;
-        }
-
-        *(float*)((byte*)characterBase + CharacterBaseModelScaleOffset) = scale;
-        log.Info($"[SpawnDbg] Applied BNpc model scale {scale:R} to '{pending.Npc.Name}'.");
     }
 
     /// <summary>
@@ -1403,7 +1396,6 @@ public unsafe class NpcSpawner : IDisposable
         public ulong MainHandWeapon { get; set; }
         public ulong OffHandWeapon { get; set; }
         public bool LoadWeapons { get; set; }
-        public float? ModelScale { get; set; }
     }
 
     private sealed record BNpcAppearanceData(
@@ -1411,8 +1403,7 @@ public unsafe class NpcSpawner : IDisposable
         byte[]? Customize,
         ulong[]? Equipment,
         ulong MainHandWeapon,
-        ulong OffHandWeapon,
-        float? ModelScale)
+        ulong OffHandWeapon)
     {
         public bool HasWeapons => MainHandWeapon != 0 || OffHandWeapon != 0;
     }

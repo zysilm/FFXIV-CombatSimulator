@@ -267,6 +267,8 @@
 
 ### 游戏数据 / 逆向
 
+- 2026-12-08：角色画出的大小 = `DrawObject.Scale` × CharacterBase `+0x2A0` × `+0x2A4`（骨架根缩放，游戏 0x43DA30）。`SetupBNpc` 已经按 BNpcBase.Scale 调 SetScale 虚函数：写 `GameObject.Scale` 并复制进 `DrawObject.Scale`（命中半径跟 `GameObject.Scale`），同时写 `CharacterData.ModelScale`（这时还没有 draw object，`+0x2A4` 由游戏建 draw object 时自己定）。所以生成怪不能再往 `+0x2A4` 写一遍（f7f7b4a 照 ActorMorpher 写了，怪物成了 Scale²）。证据：反汇编 2026.11.25 版 SetupBNpc 0x8D3630 → SetScale 0x89AC30 → 0x89B380。
+
 - 2026-11-22：寒冷地区的呼气白雾不是动画，是 VFX（行 301 `wh_breath00f` / 478 `wh_breath01f`）：VfxContainer 的每帧函数每 2.5 s 重新生成一次，生成后不存进容器的槽位，唯一的停止条件是主人 `IsDead()`（`Mode == Dead`）。所以删除已有实例、冻结动画槽位都停不住它；早先的 `ed61fda`（`SetMode(Dead)`）/ `a21dff9`（把附加 / 嘴唇 / 叠加槽速度清零）处理的是呼吸动画，不是这个白雾。正解是在这个函数入口按模拟死亡提前返回（见 §2“特效 / 语音”）。
 - 2026-11-01：Lumina 的 `MdlFile` 解析当前 v6（0x01000006）模型会抛异常 → 用 `RagdollController.TryReadModelGeometryData(byte[])`；`MtrlFile`/`TexFile` 正常。
 - 2026-11-01：NPC 布娃娃是延迟订阅 `OnRenderFrame` 的，挂在它上面读姿态拿到的是动画姿态而不是布娃娃姿态。
@@ -376,6 +378,10 @@
 - [ ] 决斗镜头（已接入，未在游戏里看过）→ [DUEL_CAMERA.md](DUEL_CAMERA.md) §10：Camera 页签 → Camera mode = Duel，折叠栏 Duel Camera（状态行 + Framing）。看：日志 `DuelCam: camera check over 60 frames`（眼位 / 注视点差毫米级、镜头差 < 1°）；**移动手感**（日志 `start` 行的 movement mode；Legacy：W 朝对手、A / D 绕对手转；Standard：A / D 原地转身、Q / E 绕圈；不按鼠标键时镜头不漂到玩家正面；屏幕正上方与 W 差约 20° 别不别扭）；没有敌人约 2 s 后镜头回到游戏相机；两人分居画面两侧、近紧远宽；穿过对手后镜头不越线、约 1 s 转回；推近（重击 / 格挡 / 大招 / 击倒）的幅度和频率；多敌人时换对手不乱跳；左右拖动回正、俯仰方向对不对、滚轮；墙边 / 背靠墙 / 坡地；倒下时死亡镜头无跳接手、过场镜头后 `DuelCam: resumes`；Follow bone 与 Directed 不变。
 - [ ] 死亡引导（库 0.1.0-beta.5，未在游戏里看过）→ [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md) §6：Ragdoll 页签 → Ragdoll Trigger → **Death guidance**。旧配置载入后是 Limp、行为与以前一样，Ragdoll 页签不再有 “Guided Collapse” 折叠栏。选 Hold the legs：日志每具身体一行 `Ragdoll: guidance HoldLegs -> HoldLegs (start Lying, …): N joint(s) held, M body(ies) held to the ground`；躺下的尸体腿型保住、不再慢慢滚成俯 / 仰、不比 Limp 抖；跪 / 蹲结束的死亡动画小腿留在原地，但前折和抖是否难看（离线不过门槛）；踩 / 打 / 踢后 0.3 s 松开、抓起立刻松开；很久以后没有“第二次塌下去”。Auto：日志里每具身体选了哪一档。Knee buckle：延迟 0 时与以前的 “Knee buckle on death” 一样，延迟 3.7 s 时日志是 `-> None`。敌人、队友尸体同样生效，`FrameCost:` 无明显变化。
 - [ ] 库 0.1.0-beta.5：Limp 下布娃娃、抓取、头发、武器照常（回放三模式 97/97、扩展 6/6 已过）。
+
+### 2026-12-08 批次
+
+- [ ] **生成的怪物和野外真怪一样大**（分支 `fix/spawn-scale`）：先关掉 Effects 页签 → NPC Scale，在有同种真怪的地方用战争生成器 / Virtual Enemies 生成它（例：奥尔特罗斯 BNpcBase 3367，Scale 1.7）。开发版日志每生成一个 NPC 约 1.5 s 后有一行 `SpawnScale: '<名字>' base=… model=… go.Scale=… draw.Scale=… cb+2A0=… cb+2A4=… skel=… hitbox=… charData.ModelScale=… bnpcBase.Scale=… | real(sameModel) '<真怪>' … spawn/real=1 MATCH | npcScaleEffect=off`。修好的样子：生成怪 `go.Scale = draw.Scale = bnpcBase.Scale`、`cb+2A4` 与同模型真怪相同（怪物应为 1）、`skel` 与真怪相同、结尾 `MATCH`；旧版预计是 `cb+2A4=1.7`、`skel≈2.89`。附近没有同模型真怪时写 `real(otherModel)`，只能对照字段。人形 BNpc（Type 1/2）也看一眼：`cb+2A4` 由游戏按种族身高算，应与真怪一致。打击距离、碰撞、布娃娃大小随画出的大小走，不应再显得“隔空打”。
 
 ### 2026-12-06 批次
 
