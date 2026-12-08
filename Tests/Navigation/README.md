@@ -31,3 +31,9 @@ body toward the approach and on the mesh; a body against the outside of a wall a
 walkable side within 0.3 m, and the straight walk through the wall is refused (the navmesh raycast
 `NavMeshService.WalkableStraight` uses); a body inside the wall has no spot (kneels where it is); two bodies 0.6 m apart
 get kneelers at least 0.8 m apart, and one body never gets a second kneeler; one who fell at the first spot is not knelt on.
+
+Holding its ground (2026-12-08, `CombatSimulator/Navigation/CrowdAgentParams.cs`, linked): an agent standing with no goal, the
+player put in the crowd as an obstacle every frame as `CrowdMover.SetObstacle` does. With the old parameters DtCrowd's collision
+pass pushes the standing enemy out to a radius sum: 0.50 m with the player 0.5 m off, 0.99 m as the player walks into it, 2.00 m
+for a radius-1.5 enemy. Holding its ground (collision query range 0): 0.00 m in all three; a walker sent past it still goes round
+(closest centres 1.01 m) and reaches its goal, the same as before.

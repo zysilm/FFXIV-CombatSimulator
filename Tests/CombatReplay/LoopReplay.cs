@@ -300,7 +300,7 @@ sealed unsafe class FlatWorld : ICombatWorld, ICrowdAgents
 
     public bool Ready => true;
 
-    public bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false)
+    public bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false, bool holdGround = false)
     {
         log.Note(Call.CrowdDrive);
         if (address == nint.Zero)

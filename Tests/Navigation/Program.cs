@@ -257,11 +257,77 @@ var cases = new (string, Action)[]
     ("a kneel spot beside a body is within 0.3 m of it, on the mesh, clear of other kneelers and the fallen", () => {
         KneelSpots();
     }),
+    ("an enemy standing to fight is not shoved by the player standing in or walking into it; one walking past still goes round", () => {
+        HoldGround();
+    }),
     // Last: it changes the mesh's flags.
     ("only what can be walked to from where the player stands is kept: roof and island are cut off", () => {
         CutOff();
     }),
 };
+
+// An enemy standing to fight (no goal), the player in the crowd as CrowdMover.SetObstacle puts it (taken out and
+// put back where the player is every frame, no update flags), stepped as the plugin steps it; the agents' parameters
+// are the production ones (CombatSimulator/Navigation/CrowdAgentParams.cs, linked). Before (2026-12-08) every agent
+// had a collision query range, so DtCrowd's collision pass pushed the standing enemy out to a radius sum from the
+// player: the user's "enemies pushed away from me, more as I walk into them".
+void HoldGround()
+{
+    const float dt = 1f / 60f;
+    var at = Snap(new Vector3(-20, 0, -25)).Pos;
+    // How far the standing enemy (radius enemyR) is moved: the player (0.5) put at `playerAt(t)` every frame.
+    float Shoved(bool hold, float enemyR, Func<float, Vector3> playerAt, float seconds)
+    {
+        var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
+        var enemy = crowd.AddAgent(NavMeshBuild.ToRc(at), CrowdAgentParams.For(enemyR, 9f, hold));
+        DtCrowdAgent? player = null;
+        var worst = 0f;
+        for (var f = 0; f < seconds / dt; f++)
+        {
+            if (player != null) crowd.RemoveAgent(player);
+            var p = CrowdAgentParams.For(0.5f, 0.5f); p.updateFlags = 0;
+            player = crowd.AddAgent(NavMeshBuild.ToRc(Snap(playerAt(f * dt)).Pos), p);
+            crowd.Update(dt, null);
+            worst = MathF.Max(worst, Vector2.Distance(new(enemy.npos.X, enemy.npos.Z), new(at.X, at.Z)));
+        }
+        return worst;
+    }
+    // A walking enemy sent past one holding its ground (0.2 m off the line between them).
+    (float HolderMoved, float Closest, float Left) WalkPast(bool hold)
+    {
+        var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
+        var holder = crowd.AddAgent(NavMeshBuild.ToRc(at), CrowdAgentParams.For(0.5f, 9f, hold));
+        var walker = crowd.AddAgent(NavMeshBuild.ToRc(Snap(at + new Vector3(-4, 0, 0.2f)).Pos), CrowdAgentParams.For(0.5f, 9f));
+        var goal = Snap(at + new Vector3(4, 0, 0));
+        crowd.RequestMoveTarget(walker, goal.Ref, NavMeshBuild.ToRc(goal.Pos));
+        var (moved, closest) = (0f, float.MaxValue);
+        for (var f = 0; f < 4f / dt; f++)
+        {
+            crowd.Update(dt, null);
+            moved = MathF.Max(moved, Vector2.Distance(new(holder.npos.X, holder.npos.Z), new(at.X, at.Z)));
+            closest = MathF.Min(closest, Vector2.Distance(new(walker.npos.X, walker.npos.Z), new(holder.npos.X, holder.npos.Z)));
+        }
+        return (moved, closest, Vector2.Distance(new(walker.npos.X, walker.npos.Z), new(goal.Pos.X, goal.Pos.Z)));
+    }
+
+    Vector3 Standing(float t) => at + new Vector3(0.5f, 0, 0);
+    // From 3 m off at a run (6 m/s) into the enemy's centre, then standing there.
+    Vector3 WalkingIn(float t) => at + new Vector3(MathF.Max(0f, 3f - 6f * t), 0, 0.05f);
+    foreach (var hold in new[] { false, true })
+    {
+        var stand = Shoved(hold, 0.5f, Standing, 2f);
+        var walkIn = Shoved(hold, 0.5f, WalkingIn, 2f);
+        var big = Shoved(hold, 1.5f, WalkingIn, 2f);
+        var past = WalkPast(hold);
+        Console.WriteLine($"      {(hold ? "holding its ground" : "before (shoved)   ")}: player 0.5 m off -> enemy moved {stand:F2} m; player walks into it -> {walkIn:F2} m " +
+                          $"(a big one, radius 1.5: {big:F2} m); a walker passing it: holder moved {past.HolderMoved:F2} m, closest centres {past.Closest:F2} m, walker {past.Left:F2} m from its goal");
+        if (!hold) continue;
+        Check(stand < 0.05f && walkIn < 0.05f && big < 0.05f, "the player still shoves a standing enemy");
+        Check(past.HolderMoved < 0.05f, "a walker shoves an enemy holding its ground");
+        Check(past.Left < 0.5f, "a walker did not get past an enemy holding its ground");
+        Check(past.Closest > 0.5f, "a walker went through an enemy holding its ground");
+    }
+}
 
 void RunCrowd(bool report)
 {
