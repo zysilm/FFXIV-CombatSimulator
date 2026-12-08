@@ -27,8 +27,6 @@ public unsafe partial class CombatCompanionManager
     // 1 m inside its reach; moving resumes only once the target is out of reach. Reach is
     // ReachPolicy.Ally (CombatantController.ReachNowOf): authored ranges, a melee auto-attack at least 3,
     // a caster's swing 3.5.
-    // A corpse lower than this under an ally's feet is stepped onto; a higher one is walked through.
-    private const float CorpseStepLimit = 0.65f;
 
     // What the allies did, counted per frame and written to the log every few seconds of a fight, so
     // an ally standing about can be explained from the log.
@@ -94,11 +92,8 @@ public unsafe partial class CombatCompanionManager
         if (!crowd.TryGetMotion(companion.Address, out var position, out var velocity))
             return true;
 
-        // Standing on a corpse: up onto it when it is low enough to step on.
-        if (config.NpcCollisionActive &&
-            corpses.ResolveCorpseTraversalHeight(companion.Address, position) is { } support &&
-            support > position.Y && support - position.Y <= CorpseStepLimit)
-            position.Y = support;
+        // Onto a corpse lying on the ground: the same step as the enemies' (up before the legs reach it).
+        position.Y += CorpseStepLift(companion, position, velocity, 0f, 0f, deltaTime);
 
         world.AddApproachNpc(companion.Address);
         world.SetApproachPosition(companion, position.X, position.Y, position.Z);
