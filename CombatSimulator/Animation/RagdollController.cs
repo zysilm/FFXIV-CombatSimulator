@@ -21,10 +21,12 @@ namespace CombatSimulator.Animation;
 /// whose signatures carry game types or FFXIV bone names. Everything else (including the nested types, reachable as
 /// <c>RagdollController.X</c>) is inherited unchanged.
 /// </summary>
-public unsafe class RagdollController : Ragdoll
+public unsafe partial class RagdollController : Ragdoll
 {
     // Only the render-hook subscription uses it; null offline.
     private readonly BoneTransformService? boneService;
+    // The plugin log (null offline): the load correction's summary line (RagdollController.CharacterLoad.cs).
+    private readonly IPluginLog? pluginLog;
 
     /// <summary>
     /// Registers the FFXIV humanoid profile with the library when the plugin assembly loads, before any plugin code
@@ -44,6 +46,7 @@ public unsafe class RagdollController : Ragdoll
         : this(FfxivRagdollHost.Create(boneService, config, log, colliderCandidates, movementBlockHook, extraCollisionProvider), boneService)
     {
         boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
+        pluginLog = log;
         Core.Services.Framework.Update += ApplyDeferredFollowTransform;
     }
 
@@ -76,9 +79,11 @@ public unsafe class RagdollController : Ragdoll
         if (Core.AreaChange.InProgress)
         {
             if (IsActive) Core.AreaChange.NoteSkipped("ragdoll steps paused");
+            characterLoadEntries.Clear(); // nothing is posed across an area change; the correction starts over
             return;
         }
-        OnRenderFrame();
+        // The local player's ragdoll also poses the characters its corpse rests on (RagdollController.CharacterLoad.cs).
+        OnRenderFrameWithCharacterLoad();
     }
 
     public override void Dispose()
@@ -87,6 +92,7 @@ public unsafe class RagdollController : Ragdoll
         if (boneService != null)
         {
             boneService.OnRenderFrame -= OnRenderFrameOutsideAreaChange;
+            characterLoadEntries.Clear();
             Core.Services.Framework.Update -= ApplyDeferredFollowTransform;
         }
     }
