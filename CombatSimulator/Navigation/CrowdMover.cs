@@ -62,6 +62,8 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         public int Frame;
         public float Radius;
         public float Speed;
+        // Standing with no collision neighbours: nothing shoves it (CrowdAgentParams.For).
+        public bool Holding;
         // Put by SetObstacle: walked round, never moved (the player, someone kneeling).
         public bool Obstacle;
     }
@@ -91,15 +93,17 @@ public sealed class CrowdMover : Combat.ICrowdAgents
     /// <summary>
     /// Ask this actor to walk to <paramref name="goal"/> (or stand where it is, when null) this frame.
     /// The actor joins the crowd at <paramref name="position"/>, snapped to the floor under it, the
-    /// first time. False when it is not over the mesh (it then stands).
+    /// first time. False when it is not over the mesh (it then stands). Standing with <paramref name="holdGround"/>,
+    /// nothing shoves it (the player standing in it or walking into it, others passing): see <see cref="CrowdAgentParams.For"/>.
     /// </summary>
-    public bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false)
+    public bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false, bool holdGround = false)
     {
         Sync();
         if (crowd == null || address == nint.Zero)
             return false;
 
         radius = Math.Clamp(radius, 0.3f, MaxAgentRadius);
+        var hold = holdGround && goal == null;
         // New to the fight: never on the mesh, or not for a while. One that was turned away (no mesh under
         // it yet) stays new until it joins, so a rebuilt mesh that reaches it still puts it on reachable ground.
         var fresh = !lastDriven.TryGetValue(address, out var seen) || frame - seen > FreshAfterFrames;
@@ -128,18 +132,19 @@ public sealed class CrowdMover : Combat.ICrowdAgents
                 NoteRefused(position);
                 return false;
             }
-            var p = AgentParams(radius, speed);
+            var p = CrowdAgentParams.For(radius, speed, hold);
             var crowdAgent = crowd.AddAgent(NavMeshBuild.ToRc(floor), p);
             if (crowdAgent == null)
                 return false;
-            agent = new Agent { Crowd = crowdAgent, Radius = radius, Speed = speed };
+            agent = new Agent { Crowd = crowdAgent, Radius = radius, Speed = speed, Holding = hold };
             agents[address] = agent;
         }
-        else if (MathF.Abs(agent.Speed - speed) > 0.05f || MathF.Abs(agent.Radius - radius) > 0.05f)
+        else if (MathF.Abs(agent.Speed - speed) > 0.05f || MathF.Abs(agent.Radius - radius) > 0.05f || agent.Holding != hold)
         {
             agent.Speed = speed;
             agent.Radius = radius;
-            crowd.UpdateAgentParameters(agent.Crowd, AgentParams(radius, speed));
+            agent.Holding = hold;
+            crowd.UpdateAgentParameters(agent.Crowd, CrowdAgentParams.For(radius, speed, hold));
         }
         agent.Frame = frame;
         lastDriven[address] = frame;
@@ -211,7 +216,7 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         lastDriven[address] = frame;
         if (!navMesh.TryFloor(position, FloorSearch, out var floor, out _))
             return;
-        var p = AgentParams(Math.Clamp(radius, 0.3f, MaxAgentRadius), 0.5f);
+        var p = CrowdAgentParams.For(Math.Clamp(radius, 0.3f, MaxAgentRadius), 0.5f);
         p.updateFlags = 0;
         var crowdAgent = crowd.AddAgent(NavMeshBuild.ToRc(floor), p);
         if (crowdAgent != null)
@@ -340,30 +345,13 @@ public sealed class CrowdMover : Combat.ICrowdAgents
             WarmUp(mesh);
     }
 
-    private DtCrowdAgentParams AgentParams(float radius, float speed)
-    {
-        return new DtCrowdAgentParams
-        {
-            radius = radius,
-            height = 2f,
-            maxAcceleration = MathF.Max(8f, speed * 4f),
-            maxSpeed = MathF.Max(0.5f, speed),
-            collisionQueryRange = MathF.Max(3f, radius * 8f),
-            pathOptimizationRange = MathF.Max(6f, radius * 30f),
-            separationWeight = 1.5f,
-            updateFlags = DtCrowdAgentUpdateFlags.DT_CROWD_ANTICIPATE_TURNS | DtCrowdAgentUpdateFlags.DT_CROWD_OBSTACLE_AVOIDANCE |
-                          DtCrowdAgentUpdateFlags.DT_CROWD_SEPARATION | DtCrowdAgentUpdateFlags.DT_CROWD_OPTIMIZE_VIS |
-                          DtCrowdAgentUpdateFlags.DT_CROWD_OPTIMIZE_TOPO,
-            obstacleAvoidanceType = 2,
-        };
-    }
 
     // .NET re-compiles hot code during its first seconds of use, which made the first crowd updates
     // take up to 10 ms (Tests/Navigation). Play a throwaway crowd on the new mesh off the framework
     // thread first, so that happens before a fight. The mesh is only read.
     private void WarmUp(DtNavMesh mesh)
     {
-        var p = AgentParams(0.45f, 6f);
+        var p = CrowdAgentParams.For(0.45f, 6f);
         Task.Run(() =>
         {
             try

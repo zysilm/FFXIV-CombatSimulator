@@ -159,7 +159,8 @@ public interface ICrowdAgents
     /// <param name="newToBattle">First time this combatant joins the crowd since it was spawned: one off the ground the party
     /// can reach is put on the nearest of it however far (the whole mesh); later re-joins (released from control,
     /// revived) only from close by.</param>
-    bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false);
+    /// <param name="holdGround">Standing (no goal), it is not shoved: the player or others may overlap it, as in the game.</param>
+    bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false, bool holdGround = false);
     bool TrySnapToFloor(Vector3 point, out Vector3 floor);
     void SetObstacle(nint address, Vector3 position, float radius);
     bool TryGetMotion(nint address, out Vector3 position, out Vector3 velocity);

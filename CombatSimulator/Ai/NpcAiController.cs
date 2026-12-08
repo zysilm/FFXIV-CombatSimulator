@@ -649,7 +649,9 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         else
             npc.InReach = false;
 
-        if (!crowd.Drive(npc.Address, npcPos, world.HitboxRadiusOf(npc), speed, goal, newToBattle: !npc.JoinedCrowd))
+        // Standing (no goal: in reach, casting, at its post) it holds its ground: the player standing in it or
+        // walking into it does not shove it away, as in the game.
+        if (!crowd.Drive(npc.Address, npcPos, world.HitboxRadiusOf(npc), speed, goal, newToBattle: !npc.JoinedCrowd, holdGround: true))
             return false;
         npc.JoinedCrowd = true;
         NoteEnemyActivity(EnemyActivityOf(npc, fighting && target is { IsAlive: true }));

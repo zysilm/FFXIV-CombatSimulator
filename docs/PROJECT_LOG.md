@@ -418,6 +418,10 @@
 - [ ] **“Held parts follow the body exactly” 改为勾选项，默认关**（2026-12-08，用户裁决）：Ragdoll 页签 → Armor Detachment，勾 Body 或 Legs 时在勾选表和 Pull 下面；关 = 加照搬之前的行为（只有被勾住的物理段跟着身体），开 = 上一条的照搬。每秒一行的 `mirror check` 诊断已删除；开着时每件开始挂时仍有一行 `… hangs on the body: N bone(s) mirrored …`。照搬不再包括武器/挂件挂点骨（`n_buki_*`），Break apart 的块只照搬自己区域的骨（00:33 那次 `mirror check` 的大数字来自 `n_buki_l` 和区域外被随后隐藏的 `iv_*` 腿部骨，不说明身体本身的偏差）。要看：默认关时与加照搬之前一样；勾上后挂着的部分是否更贴身。
 - [ ] **Break apart：挂在身上的块之间不再有往身体里收的接缝**（2026-12-08，用户批准）→ [GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md) “Seams on pieces that stay on the body”：胸块和腹块都会挂在身上时（例如勾了 Waist 和 Collar），不再拆开，画成一整块躯干（少一个辅助角色）；日志 `GearDrop: break apart — chest and belly both stay on the body; drawn as one torso piece`。离线：挂着的块的边界顶点里有 24% 来自胸腹接缝，合并后这些不再往身体里收；剩下与撕下的块（袖子、腿、下摆）之间的接缝仍按接缝关节收缩（边界顶点往身体轴线内收 p95 32 mm，>10 mm 的占 28%）。试过的其他收缩方式（沿骨方向压扁、部分缩放、各收在自己关节）都会在挂着的块上留下撕下部分的残影（6–50% 面积），没有采用。要看：Ragdoll 页签 → Armor Detachment → Removed pieces = Break apart，勾 Waist + Collar，Detach Now：躯干一整块挂在身上，袖子撕下；肩口/腰口与身体之间的穿进是否还明显。
 
+### 2026-12-08 批次
+
+- [ ] **站着的敌人不再被玩家顶开**（`Navigation/CrowdAgentParams.cs`、`CrowdMover.Drive(holdGround)`）：原因是 DetourCrowd 每帧的碰撞消解（与更新标志无关）会把重叠的代理推到两者半径之和；玩家作为障碍代理每帧放进人群，于是站着打的敌人被推开（半径 0.5 的被推 0.5–1.0 m，大体型 1.5 的被推 2 m），玩家往里走就一路推。现在敌人没有目标点时（射程内、读条、哨兵站岗）不查碰撞邻居，谁都推不动它；走动的敌人照旧绕开它（离线 `Tests/Navigation` 新增一项：改前 0.50/0.99/2.00 m，改后 0.00）。看：War Generator 刷怪距离 0.5 yalm、攻击射程倍率很大时，开战后敌人原地不动；玩家走进敌人身体里，敌人不让位（身体可以重叠，与游戏一致）。副作用：多只敌人刷在一起时彼此重叠也不再被推开。队友不变（仍会被玩家挤开）。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。

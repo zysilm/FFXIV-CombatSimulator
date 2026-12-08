@@ -9,5 +9,6 @@
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Navigation/NavMeshBuild.cs" Link="Production/NavMeshBuild.cs" />
     <Compile Include="../../CombatSimulator/Battle/Rules/KneelSpot.cs" Link="Production/KneelSpot.cs" />
+    <Compile Include="../../CombatSimulator/Navigation/CrowdAgentParams.cs" Link="Production/CrowdAgentParams.cs" />
   </ItemGroup>
 </Project>
