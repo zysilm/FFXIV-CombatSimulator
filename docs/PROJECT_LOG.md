@@ -406,6 +406,10 @@
 
 - [ ] 开打即在射程内就原地出手（`CombatantMath.InReachOnEngage`、`SimulatedNpc.ReachTarget`）：War Generator 把敌人刷在约 1.2 yalm 处开战，近战敌人不再先往里挪到站位间隙再打，站着就打；远程/法系敌人开战时目标已在射程内同样原地开火。换目标时同理（新目标已在射程内就不走）。目标跑出射程后照旧追击、停在站位间隙。开 Enhanced enemy tactics 时：近战名额（Melee attackers at once）未满则贴身的新敌人当帧拿到名额、原地打；名额已满仍去外圈等位（上限不变）。只改敌人，队友不变。
 
+### 2026-12-08 批次：尸体压在活着的敌人身上
+
+- [ ] **尸体留在站着 / 待机的敌人身上**（分支 `feat/corpse-on-enemy`，AdvancedRagdoll 0.1.0-beta.9，本地包未发布；库分支 `exp/corpse-on-enemy`；离线 `tests/CorpseOnEnemy`）。无界面选项。玩家死后让布娃娃倒在站着或待机的敌人背上 / 肩上，精确网格碰撞（Exact character & mount collision）开和关都要看。看：① 敌人站着或待机时尸体能留在身上，不再被呼吸起伏一点点抖下来、不陷进敌人身体；② 被压住的骨骼（背、肩、腰）待机起伏明显变小，尸体离开、或敌人走动 / 转身后约 0.2 s 内回到原动画，没有残留偏移、没有一跳；③ 敌人走动或转身时尸体照旧滑下来，不会被带着走；敌人走过地上的尸体时拖拽和以前一样；④ 被压的敌人死亡时（死亡动画、它自己的布娃娃）不被拉住、不抖；敌人消失 / 重置时不报错；⑤ 头、脸、头发跟着脖子走，不和身体分开；⑥ `dalamud.log` 压着时每 5 秒一行 `CorpseLoad: the corpse held N character(s) still under it in the last 5 s; largest bone offset X cm`，X 是被移动最远的骨骼（离线：人形约 1–2 cm，狼约 5 cm，贝希摩斯类大型怪物的头尾末端可到约 15 cm）。被压住的骨骼连旋转一起被按住（网格碰撞时表面不再随呼吸摇晃），所以被压部位和它下面的头、手臂会跟着“定住”，敌人一动就放开；看这个定住是否显得僵、头脸头发有没有和脖子错开。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。

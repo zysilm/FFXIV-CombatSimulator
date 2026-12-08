@@ -82,6 +82,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
         mountRagdolls = new MountRagdolls(m.Config, boneTransformService, log, () => devExperimental);
         ragdollController = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPlayerCollisionAddresses);
         ragdollController.RunAnimatedHair = true;
+        ragdollController.CharacterLoadTarget = IsCharacterLoadTarget;
         weaponDropController = new WeaponDropController(boneTransformService, m.Config, log, ragdollController);
         playerWeaponVisibilityController = new Effects.PlayerWeaponVisibilityController(m.Config, objectTable, boneTransformService);
     }
@@ -231,6 +232,30 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     {
         pendingNpcRagdolls.Clear();
         pendingNpcRagdollAddresses.Clear();
+    }
+
+    /// <summary>
+    /// Whether the player's corpse may pose this character under its weight (the load correction,
+    /// RagdollController.CharacterLoad.cs): the player's ragdoll is the local player's, and the character is still the
+    /// object at its table slot, alive (in the game and in the simulation) and has no ragdoll of its own, kept or
+    /// queued. Asked from the render hook every frame, before the offsets are written and before they are asked for.
+    /// </summary>
+    private bool IsCharacterLoadTarget(nint address)
+    {
+        if (address == nint.Zero || npcRagdolls.ContainsKey(address) || pendingNpcRagdollAddresses.Contains(address))
+            return false;
+        var objectTable = Core.Services.ObjectTable;
+        var player = objectTable.LocalPlayer;
+        if (player == null || !ragdollController.IsActive || ragdollController.TargetCharacterAddress != player.Address)
+            return false;
+        var index = ((GameObject*)address)->ObjectIndex;
+        if (index >= objectTable.Length) return false;
+        var obj = objectTable[index];
+        if (obj == null || obj.Address != address || obj.IsDead) return false;
+        if (FindNpcByAddress(address) is { IsAlive: false }) return false;
+        foreach (var companion in companionManager.Companions)
+            if (companion.Address == address && !companion.IsAlive) return false;
+        return true;
     }
 
     private bool HasLiveNpcRagdoll(nint address)
