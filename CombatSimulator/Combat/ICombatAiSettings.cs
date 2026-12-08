@@ -31,6 +31,8 @@ public interface ICombatAiSettings : ICombatRosterSettings
     bool TacticsRespectEngage { get; }
     bool TacticsCharge { get; }
     int EnemyTacticsMeleeAttackers { get; }
+    /// <summary>Enemies standing still are not pushed away by bodies walking into them (independent of the tactics switch).</summary>
+    bool EnemyHoldGround { get; }
     bool NpcCollisionActive { get; }
     float DefaultNpcHeightOffset { get; }
     /// <summary>The emote a captive holds (the companions' captive loop).</summary>

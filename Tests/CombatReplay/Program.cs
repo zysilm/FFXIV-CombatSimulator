@@ -150,6 +150,7 @@ sealed record Settings : ICombatAiSettings
     public bool TacticsRespectEngage { get; init; }
     public bool TacticsCharge { get; init; }
     public int EnemyTacticsMeleeAttackers { get; init; } = 8;
+    public bool EnemyHoldGround { get; init; }
     public bool NpcCollisionActive { get; init; } = true;
     public float DefaultNpcHeightOffset { get; init; }
     public uint WarCaptiveEmoteId { get; init; } = 19;
