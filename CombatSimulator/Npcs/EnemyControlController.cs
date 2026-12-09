@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Numerics;
 using System.Text;
@@ -62,8 +63,12 @@ public unsafe partial class EnemyControlController : IDisposable
     // they're allocated by different owners, so there's no reason to force them to match.
     // NpcAnchor/PlayerAnchor are the picked points this hold uses (null = the bone, as before anchors; an enemy anchor
     // whose bone this creature lacks is already dropped to null here). PlayerBone/Index are for the log only.
-    private readonly struct ActiveGrabPair
+    // Filter smooths the target this pair sends; Carrying is whether it carries the body or only leans it against the
+    // enemy (EnemyControlGrabHoldRoles), decided once every pair is armed.
+    private sealed class ActiveGrabPair
     {
+        public readonly EnemyControlGrabTargetFilter Filter = new();
+        public bool Carrying;
         public readonly int RagdollSlotId;
         public readonly int ConformSlotId;
         public readonly string NpcBone;
@@ -576,6 +581,7 @@ public unsafe partial class EnemyControlController : IDisposable
 
         activeGrabPairs.Clear();
         grabAnchorReportTimer = -1f;
+        lastGrabTargetTimestamp = 0;
         var resolvedPairs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         var duplicateResolvedPairs = 0;
 
@@ -680,8 +686,10 @@ public unsafe partial class EnemyControlController : IDisposable
                 grabAnchorReportTimer = 0f;
             }
 
-            activeGrabPairs.Add(new ActiveGrabPair(ragdollSlotId.Value, conformSlotId, npcBone, npcAnchor, playerAnchor,
-                playerBone, i, startGap));
+            var active = new ActiveGrabPair(ragdollSlotId.Value, conformSlotId, npcBone, npcAnchor, playerAnchor,
+                playerBone, i, startGap);
+            active.Filter.Step(target.Value, 0f); // the first target passes unchanged: no lag at grab start
+            activeGrabPairs.Add(active);
             log.Info($"EnemyControlMode: grab pair {i} started ({npcBone}->{playerBone}).");
         }
 
@@ -695,6 +703,8 @@ public unsafe partial class EnemyControlController : IDisposable
             return;
         }
 
+        AssignGrabHolds();
+        grabAnchorReportTimer = 0f; // the 1 s follow-up line (every pair's hold and gap; anchored pairs also their GrabAnchor line)
         grabAttackActive = true;
         ApplyGrabAttackTimeline();
         GrabStarted?.Invoke();
@@ -720,13 +730,49 @@ public unsafe partial class EnemyControlController : IDisposable
     private void UpdatePreparedGrabTargets()
     {
         if (!grabAttackActive) return;
+        // The targets come from the enemy's animated bones, so they carry its idle sway, breathing and tremor; each
+        // pair's filter takes those out and follows real movement (EnemyControlGrabTargetFilter).
+        var now = Stopwatch.GetTimestamp();
+        var dt = lastGrabTargetTimestamp == 0 ? 0f : (float)((now - lastGrabTargetTimestamp) / (double)Stopwatch.Frequency);
+        lastGrabTargetTimestamp = now;
         foreach (var pair in activeGrabPairs)
         {
             var target = pair.NpcAnchor != null
                 ? ResolveEnemyAnchorTarget(pair.NpcAnchor)
                 : grabConform.GripAnchor(pair.ConformSlotId) ?? ResolveGrabAttackTarget(pair.NpcBone);
-            if (target.HasValue) playerRagdoll.UpdateGrabTarget(pair.RagdollSlotId, target.Value);
+            if (target.HasValue) playerRagdoll.UpdateGrabTarget(pair.RagdollSlotId, pair.Filter.Step(target.Value, dt));
         }
+    }
+
+    // When the grab targets were last read (Stopwatch ticks; 0 = not since the grab started).
+    private long lastGrabTargetTimestamp;
+
+    /// <summary>
+    /// Tell the ragdoll how each pair holds (docs/ENEMY_CONTROL_GRAB.md §2 "Holds"): pairs whose enemy end is a hand or
+    /// a finger carry the body as an elastic hand, the others only lean it against the enemy; with no pair on a hand,
+    /// the first one carries it. A rigid grab keeps its firm servo (the library ignores the hold for it).
+    /// </summary>
+    private void AssignGrabHolds()
+    {
+        var onHand = new bool[activeGrabPairs.Count];
+        for (var i = 0; i < onHand.Length; i++)
+        {
+            var bone = activeGrabPairs[i].NpcBone;
+            onHand[i] = EnemyControlGrabHoldRoles.IsHandBoneName(bone) ||
+                        (controlledAddress != nint.Zero && grabConform.IsOnDigitHand(controlledAddress, bone));
+        }
+        var carrying = EnemyControlGrabHoldRoles.Carrying(onHand);
+        var summary = new StringBuilder();
+        for (var i = 0; i < carrying.Length; i++)
+        {
+            var pair = activeGrabPairs[i];
+            pair.Carrying = carrying[i];
+            playerRagdoll.SetGrabHold(pair.RagdollSlotId, carrying[i] ? GrabHold.Hand : GrabHold.Leaning);
+            if (summary.Length > 0) summary.Append("; ");
+            summary.Append($"pair {pair.Index} '{pair.NpcBone}'->'{pair.PlayerBone}' {(carrying[i] ? "carries" : "leans")}" +
+                           $"{(onHand[i] ? " (on a hand)" : "")}");
+        }
+        log.Info($"Grab: holds — {summary}{(config.EnemyControlGrabRigid ? " (rigid grab: all pairs stay firm)" : "")}");
     }
 
     // ── Anchored grab (docs/ENEMY_CONTROL_GRAB.md §3) ──
@@ -804,12 +850,11 @@ public unsafe partial class EnemyControlController : IDisposable
     }
 
     /// <summary>The GrabAnchor follow-up line: how far each anchored pair's two points still are apart.</summary>
-    private void ReportAnchoredGrab()
+    private void ReportGrabHolds()
     {
         var body = GrabbedBodyAddress();
         foreach (var pair in activeGrabPairs)
         {
-            if (pair.NpcAnchor == null && pair.PlayerAnchor == null) continue;
             var target = pair.NpcAnchor != null
                 ? ResolveEnemyAnchorTarget(pair.NpcAnchor)
                 : grabConform.GripAnchor(pair.ConformSlotId) ?? ResolveGrabAttackTarget(pair.NpcBone);
@@ -818,6 +863,11 @@ public unsafe partial class EnemyControlController : IDisposable
                 held = p;
             held ??= boneService.GetBoneWorldPos(body, pair.PlayerBone);
             if (!target.HasValue || !held.HasValue) continue;
+            // How the elastic hold reads in game: a carrying pair sits about a centimetre under the hand, a leaning one
+            // a few centimetres off its point; "smoothing" is how far the filtered target is from the raw bone now.
+            log.Info($"Grab: pair {pair.Index} ({(pair.Carrying ? "carries" : "leans")}) after {GrabAnchorReportSeconds:F1} s — " +
+                     $"gap {Vector3.Distance(held.Value, target.Value) * 1000f:F0} mm, smoothing {Vector3.Distance(pair.Filter.Value, target.Value) * 1000f:F1} mm");
+            if (pair.NpcAnchor == null && pair.PlayerAnchor == null) continue;
             log.Info($"GrabAnchor: pair {pair.Index} after {GrabAnchorReportSeconds:F1} s — gap {Vector3.Distance(held.Value, target.Value) * 1000f:F0} mm " +
                      $"(start {pair.StartGap * 1000f:F0} mm)");
         }
@@ -851,7 +901,7 @@ public unsafe partial class EnemyControlController : IDisposable
                 if (grabAnchorReportTimer >= GrabAnchorReportSeconds)
                 {
                     grabAnchorReportTimer = -1f;
-                    ReportAnchoredGrab();
+                    ReportGrabHolds();
                 }
             }
         }

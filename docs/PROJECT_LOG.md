@@ -410,6 +410,16 @@
 
 - [ ] **尸体留在站着 / 待机的敌人身上**（分支 `feat/corpse-on-enemy`，AdvancedRagdoll 0.1.0-beta.9，本地包未发布；库分支 `exp/corpse-on-enemy`；离线 `tests/CorpseOnEnemy`）。无界面选项。玩家死后让布娃娃倒在站着或待机的敌人背上 / 肩上，精确网格碰撞（Exact character & mount collision）开和关都要看。看：① 敌人站着或待机时尸体能留在身上，不再被呼吸起伏一点点抖下来、不陷进敌人身体；② 被压住的骨骼（背、肩、腰）待机起伏明显变小，尸体离开、或敌人走动 / 转身后约 0.2 s 内回到原动画，没有残留偏移、没有一跳；③ 敌人走动或转身时尸体照旧滑下来，不会被带着走；敌人走过地上的尸体时拖拽和以前一样；④ 被压的敌人死亡时（死亡动画、它自己的布娃娃）不被拉住、不抖；敌人消失 / 重置时不报错；⑤ 头、脸、头发跟着脖子走，不和身体分开；⑥ `dalamud.log` 压着时每 5 秒一行 `CorpseLoad: the corpse held N character(s) still under it in the last 5 s; largest bone offset X cm`，X 是被移动最远的骨骼（离线：人形约 1–2 cm，狼约 5 cm，贝希摩斯类大型怪物的头尾末端可到约 15 cm）。被压住的骨骼连旋转一起被按住（网格碰撞时表面不再随呼吸摇晃），所以被压部位和它下面的头、手臂会跟着“定住”，敌人一动就放开；看这个定住是否显得僵、头脸头发有没有和脖子错开。
 
+### 2026-12-09 批次：抓取手感（弹性的手、靠着、目标平滑）
+
+- [ ] **抓取不再把身体钉成木板**（分支 `feat/grab-feel`，AdvancedRagdoll 0.1.0-beta.9 本地包、库分支 `dev/contact-load`）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §2 第 10 条。全自动，无新选项。Effects 页签 → Enemy Control 折叠栏 → 勾 Show Enemy Control GUI，打开 “Enemy Control” 窗口 → **Grab Profiles** 折叠栏逐个载入档案再抓：
+  - grabby / grabby2 / grabby3（头贴敌人胸或头、骨盆在手指/手上）：身体挂在手上、头靠在胸前（离开胸前一两厘米，档案两点间距比身体长时停在够不着处，不拉长脖子），敌人转身、挥手时身体会摆，不再是一整块跟着平移；抓起那一下脖子不被拉长；待机时身体不跟着敌人的呼吸 / 抖动颤。
+  - handgrab2、jawgrab、facefront 系（单手抓头）、kneeling（抓耳）：不掉、不垂头；静止时抓点在手下约 1 cm（离线 12 mm），摆动和以前单点一样自然。
+  - Embrace（三只手）、doublegrab、facial4（多对都在手上）：仍然托得住，不滑落。
+  - `GrabRigid = true` 的档案（界面上没有这个开关，用户现有档案都是 false）：和以前一样硬，不受影响。
+  - 日志：开始时 `Grab: holds — pair 0 '…'->'…' leans; pair 1 '…'->'…' carries (on a hand)`，库 `Ragdoll: Grab #N holds as Hand|Leaning`；1 s 后每对一行 `Grab: pair N (carries|leans) after 1.0 s — gap G mm, smoothing S mm`（承重的 gap 约 5–15 mm；靠着的够得着时约 15–45 mm）。
+  - 离线对照（70 kg 合成人形、前后同一个 harness）：两点档案 0.4 m 急动后的摆幅 2–5 cm → 17–20 cm；抓起时头颈关节最大拉开 40 → 8 mm、颈 24 → 4 mm；间距 +15% / +30% 时脊柱拉长 +2.9% / +7.3% → 约 0；敌人抖动传进身体的加速度（骨盆）2.9–4.3 → ≤ 0.1 m/s²；无掉落；代价是静止时抓点离手 6–16 mm（以前 ≤ 2 mm）。`Tests/GrabFeel` 43 项。数值（6 Hz、阻尼比 1、2 × 体重共享、抓起 3.5 m/s；靠着 3 Hz、0.5 × 体重；平滑 0.6 Hz + 8 Hz/(m/s)）是先定的，可再调。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。
