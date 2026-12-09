@@ -37,3 +37,13 @@ player put in the crowd as an obstacle every frame as `CrowdMover.SetObstacle` d
 pass pushes the standing enemy out to a radius sum: 0.50 m with the player 0.5 m off, 0.99 m as the player walks into it, 2.00 m
 for a radius-1.5 enemy. Holding its ground (collision query range 0): 0.00 m in all three; a walker sent past it still goes round
 (closest centres 1.01 m) and reaches its goal, the same as before.
+
+Pushed with weight (2026-12-09, `CombatSimulator/Navigation/CrowdPush.cs`, linked): the player is no longer a crowd agent;
+`CrowdFrame` steps the crowd as `CrowdMover.Update` does (each actor's push first, then the crowd), or the old way (the
+player an obstacle agent) for the "before" rows. The player walks (2.4 m/s) or runs (6 m/s) into a standing r 0.5 and r 1.5
+enemy, pushes 1.5 s and stands; the table prints the enemy's speed over time, peak, largest speed change per second, deepest
+overlap and how it comes to rest. Before: full speed in the first frames (70–177 m/s²), overlap ≤ 0.10 m. After: from
+rest at the enemy's acceleration (r 0.5: 20 m/s², r 1.5: 2.2 m/s²), capped (5.0 / 1.67 m/s), overlap 0.25 m (r 0.5 walking)
+to 1.93 m (r 1.5 run through), never a step back toward the player, stood still within 0.25 s of the bodies parting.
+Holding its ground: 0. A line of three enemies pushed together keeps 1.00 m apart; six on one spot with no player end
+bit-identical to before. Pushed at a run into a wall and toward the mesh's outer edge: never off the mesh.

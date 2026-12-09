@@ -64,8 +64,10 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         public float Speed;
         // Standing with no collision neighbours: nothing shoves it (CrowdAgentParams.For).
         public bool Holding;
-        // Put by SetObstacle: walked round, never moved (the player, someone kneeling).
+        // Put by SetObstacle: walked round, never moved (someone kneeling).
         public bool Obstacle;
+        // How fast the player is pushing it aside (CrowdPush), on top of its own walk.
+        public Vector3 Push;
     }
 
     private readonly Dictionary<nint, Agent> agents = new();
@@ -73,6 +75,10 @@ public sealed class CrowdMover : Combat.ICrowdAgents
     // seen for a while is new to the fight.
     private readonly Dictionary<nint, int> lastDriven = new();
     private int spawnSnaps;
+    // The player, pushing whoever it walks into (CrowdPush); set every frame of a fight by SetPusher.
+    private Vector3 pusherPosition, pusherLast;
+    private float pusherRadius;
+    private int pusherFrame = -1, pusherLastFrame = -1;
 
     public CrowdMover(NavMeshService navMesh, IPluginLog log)
     {
@@ -203,7 +209,7 @@ public sealed class CrowdMover : Combat.ICrowdAgents
     }
 
     /// <summary>
-    /// Something the crowd walks round but does not move (the player): put where it is now, standing.
+    /// Something the crowd walks round but does not move (someone kneeling): put where it is now, standing.
     /// Call every frame, like <see cref="Drive"/>.
     /// </summary>
     public void SetObstacle(nint address, Vector3 position, float radius)
@@ -222,6 +228,24 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         if (crowdAgent != null)
             agents[address] = new Agent { Crowd = crowdAgent, Radius = radius, Speed = 0f, Frame = frame, Obstacle = true };
     }
+
+    /// <summary>
+    /// The player this frame: not in the crowd (whose collision pass would shove whoever it walks into at its own
+    /// speed, at once), but pushing those it overlaps aside with weight (<see cref="CrowdPush"/>) at the next
+    /// <see cref="Update"/>. Not called in a frame: nobody is pushed.
+    /// </summary>
+    public void SetPusher(nint address, Vector3 position, float radius)
+    {
+        Sync();
+        if (crowd == null || address == nint.Zero)
+            return;
+        pusherPosition = position;
+        pusherRadius = Math.Clamp(radius, 0.3f, MaxAgentRadius);
+        pusherFrame = frame;
+    }
+
+    /// <summary>How fast the player is pushing this actor aside (zero when it is not).</summary>
+    public Vector3 PushOf(nint address) => agents.TryGetValue(address, out var agent) ? agent.Push : Vector3.Zero;
 
     /// <summary>
     /// The walkable floor nearest a point within <paramref name="within"/> metres sideways (a spot to kneel
@@ -264,7 +288,11 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         }
 
         if (agents.Count > 0 && deltaTime > 0f)
-            crowd.Update(MathF.Min(deltaTime, 0.1f), null);
+        {
+            var dt = MathF.Min(deltaTime, 0.1f);
+            PushAside(dt);
+            crowd.Update(dt, null);
+        }
         frame++;
         Report();
     }
@@ -279,7 +307,7 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         if (!agents.TryGetValue(address, out var agent))
             return false;
         position = NavMeshBuild.ToVector(agent.Crowd.npos);
-        velocity = NavMeshBuild.ToVector(agent.Crowd.vel);
+        velocity = NavMeshBuild.ToVector(agent.Crowd.vel) + agent.Push;
         if (!float.IsFinite(position.X + position.Y + position.Z))
             return false;
         if (Simulation.TerrainHeightService.TrySampleGroundNear(position, GroundAbove, GroundBelow, out var ground))
@@ -287,7 +315,40 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         return true;
     }
 
+    // The player's push for this step (CrowdPush), before the crowd's own step, which then keeps the pushed apart from
+    // the others. One holding its ground (standing, "Hold ground when standing still") is not pushed at all.
+    private void PushAside(float dt)
+    {
+        CrowdPush.Pusher? pusher = null;
+        if (pusherFrame == frame)
+        {
+            var velocity = pusherLastFrame == frame - 1 ? (pusherPosition - pusherLast) / dt : Vector3.Zero;
+            pusher = new CrowdPush.Pusher(pusherPosition, pusherRadius, velocity);
+            pusherLast = pusherPosition;
+            pusherLastFrame = frame;
+        }
+        foreach (var agent in agents.Values)
+        {
+            if (agent.Obstacle || agent.Holding)
+            {
+                agent.Push = Vector3.Zero;
+                continue;
+            }
+            if (pusher == null && agent.Push == Vector3.Zero)
+                continue;
+            agent.Push = CrowdPush.Advance(crowd!, agent.Crowd, agent.Radius, agent.Push, pusher, dt);
+            var speed = agent.Push.Length();
+            if (speed > 0.3f)
+            {
+                pushedFrames++;
+                fastestPush = MathF.Max(fastestPush, speed);
+            }
+        }
+    }
+
     // What the crowd did, written to the log every few seconds while it moves anyone.
+    private int pushedFrames;
+    private float fastestPush;
     private int refusedCount;
     private Vector3 lastRefused;
     private readonly System.Diagnostics.Stopwatch reportClock = System.Diagnostics.Stopwatch.StartNew();
@@ -307,6 +368,12 @@ public sealed class CrowdMover : Combat.ICrowdAgents
         {
             log.Info($"Crowd: {spawnSnaps} new actors were off the ground the fight is on and were put onto it.");
             spawnSnaps = 0;
+        }
+        if (pushedFrames > 0)
+        {
+            log.Info($"Crowd: the player pushed actors aside for {pushedFrames} actor-frames in {ReportSeconds:0} s, the fastest at {fastestPush:F2} m/s.");
+            pushedFrames = 0;
+            fastestPush = 0f;
         }
         if (agents.Count == 0 && refusedCount == 0)
             return;

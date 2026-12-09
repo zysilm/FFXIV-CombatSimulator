@@ -411,6 +411,10 @@
 - [ ] **站着的敌人不再被玩家顶开**（`Navigation/CrowdAgentParams.cs`、`CrowdMover.Drive(holdGround)`）：原因是 DetourCrowd 每帧的碰撞消解（与更新标志无关）会把重叠的代理推到两者半径之和；玩家作为障碍代理每帧放进人群，于是站着打的敌人被推开（半径 0.5 的被推 0.5–1.0 m，大体型 1.5 的被推 2 m），玩家往里走就一路推。现在敌人没有目标点时（射程内、读条、哨兵站岗）不查碰撞邻居，谁都推不动它；走动的敌人照旧绕开它（离线 `Tests/Navigation` 新增一项：改前 0.50/0.99/2.00 m，改后 0.00）。看：War Generator 刷怪距离 0.5 yalm、攻击射程倍率很大时，开战后敌人原地不动；玩家走进敌人身体里，敌人不让位（身体可以重叠，与游戏一致）。副作用：多只敌人刷在一起时彼此重叠也不再被推开。队友不变（仍会被玩家挤开）。
 - [ ] **上一条改为选项，默认关**（`Configuration.EnemyHoldGround = false`，Combat 页 > “Enhanced enemy tactics” 折叠栏 > “Hold ground when standing still”，放在总开关下方、不受总开关禁用，总开关关着也生效）：关 = 与 7e41b8f 之前完全相同（人群参数逐位相同，CombatReplay 金标不变）；开 = 上一条的行为。`Tests/Navigation` 两种模式都断言（关：照旧被推开；开：不动）。看：勾上后玩家走进站着的敌人，敌人不让位；不勾则照旧被挤开。
 
+### 2026-12-09 批次
+
+- [ ] **玩家推敌人有重量感**（`Navigation/CrowdPush.cs` 新增、`CrowdMover.SetPusher` / `PushAside`、`NpcAiController.ApplyCrowdMotion`、`CombatCompanionManager.Crowd.cs`）：原因：玩家每帧作为障碍代理放进 DetourCrowd，人群的碰撞消解（反编译 DotRecast 2026.3.1 `DtCrowd.HandleCollisions`：4 轮、每轮按重叠 ×0.5×0.7 直接挪 `npos`，不动 `vel`）把撞到的人瞬间以玩家的速度挤开，速度为 0 所以不播走路动画、是滑开的。现在玩家不在人群里，每帧只记位置；被它压到的敌人/队友有自己的推开速度：目标 = 离开玩家方向 × min(上限, 8/s × 重叠深度)，加速度有限（减速快一倍）。重量 ∝ 半径²：半径 0.5 → 上限 5 m/s、加速 20 m/s²；半径 1.5 → 1.67 m/s、2.2 m/s²（数值是先定的，可调）。位移沿走廊在网格上走，之后人群照常分开敌人之间。被推得够快（>0.3 m/s）且自己没在走时播**走路**动画、朝移动方向；读条/动作锁定中只挪位置不换动画；队友被推只播动画、不改 AI 状态。“Hold ground when standing still” 勾上时站着的敌人仍完全不动（离线 0.000 m/s）。离线（`Tests/Navigation`）：改前首帧就到全速（70–177 m/s²）、重叠 ≤0.10 m；改后从 0 起步、封顶，大体型明显更慢，重叠 0.25 m（小怪、步行）到 1.9 m（大怪、跑步穿过），停下后不回弹、分开后 0.25 s 内站定，推向墙和网格边缘都不出网格；CombatReplay 金标全部逐字节相同。看：Combat 页签 > “Enhanced enemy tactics” 折叠栏 > “Hold ground when standing still” **不勾**，走进站着的小怪，它应先慢后快地让开、走着退开而不是滑开，玩家能陷进它身体一点；跑步撞小怪会顶开一段后从它身边/身体穿过；大体型（半径 1.5 左右）明显推不太动、玩家会陷进很深；停下后敌人平稳停住、不弹回、不卡；被推时转身背对玩家走开再转回来是否别扭（如别扭可改成被推时保持朝向目标）；读条中被推不打断读条动画。日志：每 5 s `Crowd: the player pushed actors aside for N actor-frames …, the fastest at X m/s`。副作用：走动中的敌人和队友不再主动绕开玩家（游戏本来允许重叠），撞上后被慢慢推开；队友也一样被推（同一条代码路径）。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。

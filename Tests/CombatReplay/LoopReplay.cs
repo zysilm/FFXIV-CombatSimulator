@@ -347,6 +347,13 @@ sealed unsafe class FlatWorld : ICombatWorld, ICrowdAgents
         Agents[address] = new Agent { Position = position, Radius = radius, Frame = crowdFrame, Obstacle = true };
     }
 
+    // The flat world has no collisions, so the player pushes no one (no push velocity, Navigation.CrowdPush); it is
+    // held where it is like an obstacle, as it was before it became a pusher (2026-12-09), so the frame hashes are
+    // unchanged.
+    public void SetPusher(nint address, Vector3 position, float radius) => SetObstacle(address, position, radius);
+
+    public Vector3 PushOf(nint address) => Vector3.Zero;
+
     public bool TryGetMotion(nint address, out Vector3 position, out Vector3 velocity)
     {
         position = velocity = default;

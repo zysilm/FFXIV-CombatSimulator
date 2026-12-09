@@ -18,11 +18,10 @@ public static class CrowdAgentParams
     /// <para>
     /// DetourCrowd resolves overlapping bodies every update (DtCrowd's collision pass, whatever the update
     /// flags): each agent is pushed out of every neighbour within its collision query range until the two
-    /// are a radius sum apart. The player is in the crowd as an obstacle agent, so an enemy standing to
-    /// fight was shoved away as the player stood in or walked into it. In the game nobody is shoved: bodies
-    /// overlap. One holding its ground (<paramref name="holdGround"/>) has no neighbours (a collision query
-    /// range of 0), so nothing displaces it; those walking still find it among their neighbours, steer round
-    /// it and are pushed out of it themselves.
+    /// are a radius sum apart. The player is not in the crowd: it pushes actors aside with weight
+    /// (<see cref="CrowdPush"/>). One holding its ground (<paramref name="holdGround"/>) has no neighbours (a
+    /// collision query range of 0) and is not pushed, so nothing displaces it; those walking still find it
+    /// among their neighbours, steer round it and are pushed out of it themselves.
     /// </para>
     /// </summary>
     public static DtCrowdAgentParams For(float radius, float speed, bool holdGround = false)

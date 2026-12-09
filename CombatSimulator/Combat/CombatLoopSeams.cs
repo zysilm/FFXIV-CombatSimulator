@@ -163,7 +163,12 @@ public interface ICrowdAgents
     bool Drive(nint address, Vector3 position, float radius, float speed, Vector3? goal, bool newToBattle = false, bool holdGround = false);
     bool TrySnapToFloor(Vector3 point, out Vector3 floor);
     void SetObstacle(nint address, Vector3 position, float radius);
+    /// <summary>The player this frame: not in the crowd, it pushes those it walks into aside with weight (Navigation.CrowdPush).</summary>
+    void SetPusher(nint address, Vector3 position, float radius);
+    /// <summary>The velocity is the crowd's walk plus the push (<see cref="PushOf"/>).</summary>
     bool TryGetMotion(nint address, out Vector3 position, out Vector3 velocity);
+    /// <summary>How fast the player is pushing this one aside (zero when it is not).</summary>
+    Vector3 PushOf(nint address);
 
     /// <summary>The walkable floor nearest a point within <paramref name="within"/> metres sideways, its height the real ground.</summary>
     bool TryFloorWithin(Vector3 point, float within, out Vector3 floor);
