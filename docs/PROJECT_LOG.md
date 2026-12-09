@@ -443,6 +443,16 @@
 
 - [ ] **玩家推敌人有重量感**（`Navigation/CrowdPush.cs` 新增、`CrowdMover.SetPusher` / `PushAside`、`NpcAiController.ApplyCrowdMotion`、`CombatCompanionManager.Crowd.cs`）：原因：玩家每帧作为障碍代理放进 DetourCrowd，人群的碰撞消解（反编译 DotRecast 2026.3.1 `DtCrowd.HandleCollisions`：4 轮、每轮按重叠 ×0.5×0.7 直接挪 `npos`，不动 `vel`）把撞到的人瞬间以玩家的速度挤开，速度为 0 所以不播走路动画、是滑开的。现在玩家不在人群里，每帧只记位置；被它压到的敌人/队友有自己的推开速度：目标 = 离开玩家方向 × min(上限, 8/s × 重叠深度)，加速度有限（减速快一倍）。重量 ∝ 半径²：半径 0.5 → 上限 5 m/s、加速 20 m/s²；半径 1.5 → 1.67 m/s、2.2 m/s²（数值是先定的，可调）。位移沿走廊在网格上走，之后人群照常分开敌人之间。被推得够快（>0.3 m/s）且自己没在走时播**走路**动画、朝移动方向；读条/动作锁定中只挪位置不换动画；队友被推只播动画、不改 AI 状态。“Hold ground when standing still” 勾上时站着的敌人仍完全不动（离线 0.000 m/s）。离线（`Tests/Navigation`）：改前首帧就到全速（70–177 m/s²）、重叠 ≤0.10 m；改后从 0 起步、封顶，大体型明显更慢，重叠 0.25 m（小怪、步行）到 1.9 m（大怪、跑步穿过），停下后不回弹、分开后 0.25 s 内站定，推向墙和网格边缘都不出网格；CombatReplay 金标全部逐字节相同。看：Combat 页签 > “Enhanced enemy tactics” 折叠栏 > “Hold ground when standing still” **不勾**，走进站着的小怪，它应先慢后快地让开、走着退开而不是滑开，玩家能陷进它身体一点；跑步撞小怪会顶开一段后从它身边/身体穿过；大体型（半径 1.5 左右）明显推不太动、玩家会陷进很深；停下后敌人平稳停住、不弹回、不卡；被推时转身背对玩家走开再转回来是否别扭（如别扭可改成被推时保持朝向目标）；读条中被推不打断读条动画。日志：每 5 s `Crowd: the player pushed actors aside for N actor-frames …, the fastest at X m/s`。副作用：走动中的敌人和队友不再主动绕开玩家（游戏本来允许重叠），撞上后被慢慢推开；队友也一样被推（同一条代码路径）。
 
+### 2026-12-09 批次：抓取手感（弹性的手、靠着、目标平滑）
+
+- [ ] **抓取不再把身体钉成木板**（分支 `feat/grab-feel`，AdvancedRagdoll 0.1.0-beta.9 本地包、库分支 `dev/contact-load`）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §2 第 10 条。全自动，无新选项。Effects 页签 → Enemy Control 折叠栏 → 勾 Show Enemy Control GUI，打开 “Enemy Control” 窗口 → **Grab Profiles** 折叠栏逐个载入档案再抓：
+  - grabby / grabby2 / grabby3（头贴敌人胸或头、骨盆在手指/手上）：身体挂在手上、头靠在胸前（离开胸前一两厘米，档案两点间距比身体长时停在够不着处，不拉长脖子），敌人转身、挥手时身体会摆，不再是一整块跟着平移；抓起那一下脖子不被拉长；待机时身体不跟着敌人的呼吸 / 抖动颤。
+  - handgrab2、jawgrab、facefront 系（单手抓头）、kneeling（抓耳）：不掉、不垂头；静止时抓点在手下约 1 cm（离线 12 mm），摆动和以前单点一样自然。
+  - Embrace（三只手）、doublegrab、facial4（多对都在手上）：仍然托得住，不滑落。
+  - `GrabRigid = true` 的档案（界面上没有这个开关，用户现有档案都是 false）：和以前一样硬，不受影响。
+  - 日志：开始时 `Grab: holds — pair 0 '…'->'…' leans; pair 1 '…'->'…' carries (on a hand)`，库 `Ragdoll: Grab #N holds as Hand|Leaning`；1 s 后每对一行 `Grab: pair N (carries|leans) after 1.0 s — gap G mm, smoothing S mm`（承重的 gap 约 5–15 mm；靠着的够得着时约 15–45 mm）。
+  - 离线对照（70 kg 合成人形、前后同一个 harness）：两点档案 0.4 m 急动后的摆幅 2–5 cm → 17–20 cm；抓起时头颈关节最大拉开 40 → 8 mm、颈 24 → 4 mm；间距 +15% / +30% 时脊柱拉长 +2.9% / +7.3% → 约 0；敌人抖动传进身体的加速度（骨盆）2.9–4.3 → ≤ 0.1 m/s²；无掉落；代价是静止时抓点离手 6–16 mm（以前 ≤ 2 mm）。`Tests/GrabFeel` 43 项。数值（6 Hz、阻尼比 1、2 × 体重共享、抓起 3.5 m/s；靠着 3 Hz、0.5 × 体重；平滑 0.6 Hz + 8 Hz/(m/s)）是先定的，可再调。
+
 ## 5. 搁置与未完成
 
 - 2026-11-29：胶囊碰撞体（Exact character & mount collision 关）读的是另一个角色写回前的动画骨架，而不是驱动它的布娃娃写的姿态（骑乘死亡录制里坐骑 `j_kosi` 差 12–20 cm）；网格块已改读姿态公告板，胶囊为保持逐位相同没改 → [MESH_COLLIDERS.md](MESH_COLLIDERS.md) §1.3、§7。

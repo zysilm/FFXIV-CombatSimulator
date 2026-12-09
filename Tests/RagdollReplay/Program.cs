@@ -391,6 +391,9 @@ internal static class ReplayDriver
             case nameof(RagdollController.SetGrabTuning):
                 controller.SetGrabTuning(call[2].AsInt, call[3].AsFloat, call[4].AsFloat, call[5].AsFloat);
                 break;
+            case nameof(RagdollController.SetGrabHold):
+                controller.SetGrabHold(call[2].AsInt, (GrabHold)call[3].AsInt);
+                break;
             case nameof(RagdollController.UpdateGrabTarget):
                 controller.UpdateGrabTarget(call[2].AsInt, call[3].AsVector3);
                 break;

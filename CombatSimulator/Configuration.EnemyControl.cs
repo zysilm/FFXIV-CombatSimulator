@@ -64,6 +64,12 @@ public partial class Configuration
     public float EnemyControlGrabGripReach { get; set; } = 1.75f;
     // Spring-grab servo tuning (ignored by a rigid grab, which holds the bone kinematically).
     //
+    // Since 2026-12-09 Enemy Control's grab pairs hold as an elastic hand (pairs on a hand or finger) or only lean the
+    // body against the enemy (the others): docs/ENEMY_CONTROL_GRAB.md §2 item 10. Those holds set their own spring
+    // from the body's weight; for them Frequency and Speed below are upper bounds (the defaults are above the
+    // automatic values, so they change nothing) and Force is not used. A rigid grab keeps its firm servo, tuned as
+    // before. The history below is that of the firm hold.
+    //
     // Force is floored internally at the rig's own weight plus headroom (ResolveGrabServoForce), so
     // a value below that does nothing; speed is a ceiling on how fast the hold may move the bone and
     // is rarely the binding constraint.

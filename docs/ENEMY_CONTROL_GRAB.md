@@ -16,7 +16,14 @@
 2. **敌人端骨骼**：`ResolveGrabAttackBone` —— 配置的骨骼这只生物没有时，依次退到另一只手 `j_te_l`/`j_te_r`、头 `j_kao`、脖子 `j_kubi`、胸 `j_sebo_c`，都没有就取骨架最末一根。
 3. **去重**：解析后的同一组（骨骼 + 精确点）只建一个约束（无手生物多对都退到同一根骨骼时，免得堆几十个相同约束）。
 4. **握持体积**（`GrabConformSolver.GripAnchor`）：抓取瞬间从手指骨相对手骨的位置量出“握持体积中心”，存为手骨局部偏移，0.3 s 后抓取动画到位再量一次；目标点 = 手骨 + 偏移 × Grip depth（Fitting → Grip depth，默认 1.75）。没有手指的生物用骨骼原点。
-5. **约束**：`playerRagdoll.CreateGrabConstraint(玩家骨骼, 目标点, …)`：库在承载该骨骼的刚体上（骨骼自己有刚体就是它，否则最近的有刚体的祖先，偏移到骨骼所在处）挂一个有限力伺服，0.18 s 拉入、限速、力下限 = 全身重量 + 余量；之后每次 `OnPosePrepared` 用 `UpdateGrabTarget` 跟上敌人的手。
+5. **约束**：`playerRagdoll.CreateGrabConstraint(玩家骨骼, 目标点, …)`：库在承载该骨骼的刚体上（骨骼自己有刚体就是它，否则最近的有刚体的祖先，偏移到骨骼所在处）挂一个有限力伺服，0.18 s 拉入；之后每次 `OnPosePrepared` 用 `UpdateGrabTarget` 跟上敌人的手（目标先经过平滑，见第 10 条）。伺服怎么握由第 10 条的“握法”决定。
+10. **握法与目标平滑**（2026-12-09，自动、无界面选项）：
+   - **哪个对承重**（`EnemyControlGrabHoldRoles`、`EnemyControlController.AssignGrabHolds`）：敌人端是手或手指的对“承重”（库 `GrabHold.Hand`），其余（胸、头……）只“靠着”（`GrabHold.Leaning`）；一个手都没有时第一个对承重。手的判定：游戏的人形手/手指骨名（`j_te_`、`j_oya_`、`j_hito_`、`j_naka_`、`j_kusu_`、`j_ko_`），或骨架上是手/手指（`ConformSolver.IsOnDigitHand`：本身或往上 5 级内的祖先通过 `HasDigitHand`）。所以 grabby 一类（头贴敌人胸、骨盆在手指上）变成挂在手指上、头靠在胸前，不再两头钉死成一块木板，两点间距不等于身长时也不再拉伸或压缩脊柱。
+   - **承重的手**（库）：弹性的手。弹簧按它承担的负载设定（全身质量 ÷ 承重对数：6 Hz、阻尼比 1），再按 sqrt(负载 / 被抓刚体质量) 换算到被抓刚体上（伺服的有效质量只有被抓的那块，头只有约 4 kg，却挂着整个身体）；所有承重对共用一份力预算 = 2 × 体重（每个至少 1 × 体重）；抓起时限速 3.5 m/s，到手（4 cm 内）或 1.5 s 后在 0.3 s 内放开到 12 m/s。静止时抓点在手下约 1 cm，身体会晃、会摆，不会滑出手。
+   - **靠着**（库）：半个身体上 3 Hz、阻尼比 1，力至多 0.5 × 体重。够得着的点停在离它一两厘米处；够不着（点离手比身体还长）就停在够不着的地方，不去拉长脊柱。
+   - **用户的伺服设置**（档案里的 `GrabServoForce` / `GrabServoSpeed` / `GrabServoFrequency`，界面上没有）：频率和速度当上限（默认 120 Hz、50 m/s 都比自动值大，等于不起作用），力不再使用（以前低于力下限也不起作用）。`GrabRigid = true` 的抓取不受影响，照旧是硬伺服。
+   - **目标平滑**（`EnemyControlGrabTargetFilter`，one-euro 滤波）：敌人的骨骼带着待机摆动、呼吸、抖动，以前每帧原样传进被抓的身体。静止时时间常数约 0.27 s（截止 0.6 Hz），截止频率随目标速度上升（每 m/s 加 8 Hz），所以真的挥动、转身、走动时只落后几厘米、手一停就跟上。抓取开始的第一帧和超过 1.5 m 的跳变原样通过。
+   - 日志：抓取开始一行 `Grab: holds — pair 0 '…'->'…' leans; pair 1 '…'->'…' carries (on a hand)`（rigid 时注明全部保持硬伺服），库一行 `Ragdoll: Grab #N holds as Hand|Leaning`；开始 1 s 后每个对一行 `Grab: pair N (carries|leans) after 1.0 s — gap G mm, smoothing S mm`。
 6. **手指贴合**（`ConformSolver.OnRenderFrame`）：每个手指关节转向玩家身体表面（表面用 `TryGetCharacterSurface`：按种族/体型的轻量表面轮廓，退而用物理胶囊），每帧最多转 Finger max angle，强度 Finger strength。
 7. **接触**：软接触（默认）时敌人的碰撞体全程保留，尸体靠在它身上；关闭时抓取期间把敌人的碰撞体停放。
 8. **抓取动画**：Grab animation（默认内置抓握循环，或任选表情的循环动画），放开 1 s 后恢复原动画。
@@ -69,6 +76,7 @@
 
 - `Tests/GrabAnchor`（`dotnet run -c Release`）：骨骼局部 ↔ 世界往返（旋转 + 非均匀缩放，2000 组）、点随骨骼重摆、随缩放放大；合成网格上的射线–三角形与拥有骨骼；沿法线贴回；旧 JSON 读入后点为 null、档案往返保留点、深拷贝、带点的对不被去重吞掉；带手臂字段的档案载入 → 保存 → 载入后 13 个值和两端点都不变，没有手臂字段的档案覆盖关闭；源码检查界面的档案保存/载入两个方向都复制了 13 个字段。
 - `Tests/RenderedGeometry` 带 sqpack 路径运行时追加跨种族检查：14 个种族的裸体（smallclothes 经种族变形）绑定姿势上拾取，换到别的种族解析，报到对方表面的距离（贴回前/后）。鲁加男、硌狮男、拉拉菲尔不参与（离线骨架与模型对不上，同 RagdollHullFit）。离线贴回的是真实网格；游戏里贴回的是表面轮廓。
+- `Tests/GrabFeel`（`dotnet run -c Release`）：§2 第 10 条的承重/靠着判定（手和手指骨名、grabby / Embrace / 无手档案）和目标平滑（30/60/144 fps 下抖动加速度至少降 10 倍、呼吸保留一半以上；0.4 m 急动落后不到 5 cm、150 ms 内跟上；稳步 1.5、6 m/s 落后不到 3 cm；第一帧、跳变、非有限值、Reset 原样通过）。握法本身的离线对照（70 kg 合成人形，前后同一套）在库测试之外的临时 harness 里，数字见 PROJECT_LOG §4 2026-12-09 批次。
 
 ## 4. 代码落点
 
@@ -82,4 +90,6 @@
 | `Npcs/EnemyControlGrabConformSolver.cs` | 握持体积、手指贴合、`HasDigitHand` |
 | `Gui/MainWindow.EnemyControl.cs` | Enemy Control 窗口：抓取对行、Pick/Clear、拾取覆盖层、标记 |
 | `Configuration.EnemyControl.cs` | 抓取设置（含手臂姿势）、内置档案、配置去重 |
-| 库 `Ragdoll.Grab.cs` | `CreateGrabConstraint` / `CreateGrabConstraintAt`、伺服 |
+| `Npcs/EnemyControlGrabHoldRoles.cs` | 哪个对承重、哪个靠着（§2 第 10 条） |
+| `Npcs/EnemyControlGrabTargetFilter.cs` | 抓取目标平滑（one-euro） |
+| 库 `Ragdoll.Grab.cs` | `CreateGrabConstraint` / `CreateGrabConstraintAt`、伺服、`GrabHold`（Firm / Hand / Leaning）与 `SetGrabHold` |
