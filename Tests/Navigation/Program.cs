@@ -260,34 +260,58 @@ var cases = new (string, Action)[]
     ("an enemy standing to fight is not shoved by the player standing in or walking into it; one walking past still goes round", () => {
         HoldGround();
     }),
+    ("the player pushing into an enemy: it gives way with weight (ramps up, capped, the big one slower), stops smoothly, stays on the mesh; enemies keep apart", () => {
+        PushWithWeight();
+    }),
     // Last: it changes the mesh's flags.
     ("only what can be walked to from where the player stands is kept: roof and island are cut off", () => {
         CutOff();
     }),
 };
 
-// An enemy standing to fight (no goal), the player in the crowd as CrowdMover.SetObstacle puts it (taken out and
-// put back where the player is every frame, no update flags), stepped as the plugin steps it; the agents' parameters
-// are the production ones (CombatSimulator/Navigation/CrowdAgentParams.cs, linked). Before (2026-12-08) every agent
-// had a collision query range, so DtCrowd's collision pass pushed the standing enemy out to a radius sum from the
-// player: the user's "enemies pushed away from me, more as I walk into them".
+// One frame of the crowd as the plugin steps it, the player (radius 0.5) at `player`. Weighted (2026-12-09 on): the
+// player is not in the crowd; each actor not holding its ground is pushed first (CrowdMover.PushAside →
+// CombatSimulator/Navigation/CrowdPush.cs, linked), then the crowd steps. Before: the player was an obstacle agent,
+// taken out and put back where it is every frame with no update flags (the old CrowdMover.SetObstacle), so DtCrowd's
+// collision pass shoved whoever it overlapped out at once.
+void CrowdFrame(DtCrowd crowd, bool weighted, Vector3 player, Vector3 playerVelocity, ref DtCrowdAgent? playerAgent,
+    (DtCrowdAgent Agent, float Radius, bool Holding)[] actors, Vector3[] push, float dt)
+{
+    if (weighted)
+    {
+        var pusher = new CrowdPush.Pusher(player, 0.5f, playerVelocity);
+        for (var i = 0; i < actors.Length; i++)
+            push[i] = actors[i].Holding ? Vector3.Zero : CrowdPush.Advance(crowd, actors[i].Agent, actors[i].Radius, push[i], pusher, dt);
+    }
+    else
+    {
+        if (playerAgent != null) crowd.RemoveAgent(playerAgent);
+        var p = CrowdAgentParams.For(0.5f, 0.5f); p.updateFlags = 0;
+        playerAgent = crowd.AddAgent(NavMeshBuild.ToRc(Snap(player).Pos), p);
+    }
+    crowd.Update(dt, null);
+}
+
+// An enemy standing to fight (no goal) with the player standing in it or walking into it, stepped as the plugin steps
+// it; the agents' parameters are the production ones (CombatSimulator/Navigation/CrowdAgentParams.cs, linked). Before
+// (2026-12-08) every agent had a collision query range, so DtCrowd's collision pass pushed the standing enemy out to a
+// radius sum from the player: the user's "enemies pushed away from me, more as I walk into them".
 void HoldGround()
 {
     const float dt = 1f / 60f;
     var at = Snap(new Vector3(-20, 0, -25)).Pos;
     // How far the standing enemy (radius enemyR) is moved: the player (0.5) put at `playerAt(t)` every frame.
-    float Shoved(bool hold, float enemyR, Func<float, Vector3> playerAt, float seconds)
+    float Shoved(bool hold, float enemyR, Func<float, Vector3> playerAt, float seconds, bool weighted = true)
     {
         var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
         var enemy = crowd.AddAgent(NavMeshBuild.ToRc(at), CrowdAgentParams.For(enemyR, 9f, hold));
+        var actors = new[] { (enemy, enemyR, hold) };
+        var push = new Vector3[1];
         DtCrowdAgent? player = null;
         var worst = 0f;
         for (var f = 0; f < seconds / dt; f++)
         {
-            if (player != null) crowd.RemoveAgent(player);
-            var p = CrowdAgentParams.For(0.5f, 0.5f); p.updateFlags = 0;
-            player = crowd.AddAgent(NavMeshBuild.ToRc(Snap(playerAt(f * dt)).Pos), p);
-            crowd.Update(dt, null);
+            CrowdFrame(crowd, weighted, playerAt(f * dt), (playerAt((f + 1) * dt) - playerAt(f * dt)) / dt, ref player, actors, push, dt);
             worst = MathF.Max(worst, Vector2.Distance(new(enemy.npos.X, enemy.npos.Z), new(at.X, at.Z)));
         }
         return worst;
@@ -313,24 +337,206 @@ void HoldGround()
     Vector3 Standing(float t) => at + new Vector3(0.5f, 0, 0);
     // From 3 m off at a run (6 m/s) into the enemy's centre, then standing there.
     Vector3 WalkingIn(float t) => at + new Vector3(MathF.Max(0f, 3f - 6f * t), 0, 0.05f);
-    foreach (var hold in new[] { false, true })
+    foreach (var (hold, weighted) in new[] { (false, false), (false, true), (true, false), (true, true) })
     {
-        var stand = Shoved(hold, 0.5f, Standing, 2f);
-        var walkIn = Shoved(hold, 0.5f, WalkingIn, 2f);
-        var big = Shoved(hold, 1.5f, WalkingIn, 2f);
+        var stand = Shoved(hold, 0.5f, Standing, 2f, weighted);
+        var walkIn = Shoved(hold, 0.5f, WalkingIn, 2f, weighted);
+        var big = Shoved(hold, 1.5f, WalkingIn, 2f, weighted);
         var past = WalkPast(hold);
-        Console.WriteLine($"      {(hold ? "holding its ground" : "before (shoved)   ")}: player 0.5 m off -> enemy moved {stand:F2} m; player walks into it -> {walkIn:F2} m " +
+        Console.WriteLine($"      {(hold ? "holding its ground" : "not holding      ")}, {(weighted ? "pushed with weight" : "before (in crowd) ")}: player 0.5 m off -> enemy moved {stand:F2} m; player walks into it -> {walkIn:F2} m " +
                           $"(a big one, radius 1.5: {big:F2} m); a walker passing it: holder moved {past.HolderMoved:F2} m, closest centres {past.Closest:F2} m, walker {past.Left:F2} m from its goal");
         if (!hold)
         {
-            // The option off ("Hold ground when standing still", default) is the crowd as before: overlapping bodies pushed apart.
-            Check(stand > 0.4f && walkIn > 0.4f && big > 1.5f, "with hold ground off the crowd no longer pushes a standing enemy out as before");
+            // The option off ("Hold ground when standing still", default): overlapping bodies still end apart (the
+            // standing player 0.5 m into it: pushed out to touching), only now with weight (PushWithWeight).
+            Check(stand > 0.4f && walkIn > 0.4f && big > 0.4f, "with hold ground off a standing enemy is no longer pushed out of the player");
             continue;
         }
         Check(stand < 0.05f && walkIn < 0.05f && big < 0.05f, "the player still shoves a standing enemy");
         Check(past.HolderMoved < 0.05f, "a walker shoves an enemy holding its ground");
         Check(past.Left < 0.5f, "a walker did not get past an enemy holding its ground");
         Check(past.Closest > 0.5f, "a walker went through an enemy holding its ground");
+    }
+}
+
+// The player walking into a standing enemy (no goal, "Hold ground when standing still" off) and pushing on, then
+// stopping, before (the player an obstacle agent in the crowd: shoved out at once) and after (pushed with weight,
+// CrowdPush): the enemy's speed over time, its overlap with the player, and how it stops; a line of enemies pushed
+// together keeps apart; an enemy pushed into a wall and off the edge of the mesh stays on it.
+void PushWithWeight()
+{
+    const float dt = 1f / 60f;
+    var at = Snap(new Vector3(-20, 0, -25)).Pos;
+    // On the walkable floor: the nearest polygon's point within a centimetre sideways.
+    bool OnMesh(RcVec3f p)
+    {
+        query.FindNearestPoly(p, new RcVec3f(0.05f, 1f, 0.05f), filter, out var r, out var q, out _);
+        return r != 0 && new Vector2(q.X - p.X, q.Z - p.Z).Length() < 0.01f;
+    }
+
+    // The player from 1 m short of touching, walking +X (0.05 m off the line) at `speed` for `pushFor` seconds after
+    // touching, then standing; `rest` more seconds.
+    (float[] Speed, float Overlap, int Contact, int Stop, int Apart, int OffMesh, float BackStep) Run(bool weighted, float r, float speed, float pushFor = 1.5f, float rest = 3f, bool hold = false)
+    {
+        var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
+        var enemy = crowd.AddAgent(NavMeshBuild.ToRc(at), CrowdAgentParams.For(r, 6f, hold));
+        var actors = new[] { (enemy, r, hold) };
+        var push = new Vector3[1];
+        DtCrowdAgent? playerAgent = null;
+        var start = at + new Vector3(-(r + 0.5f + 1f), 0, 0.05f);
+        var walkFor = 1f / speed + pushFor;
+        Vector3 PlayerAt(float t) => start + new Vector3(speed * MathF.Min(t, walkFor), 0, 0);
+        var frames = (int)((walkFor + rest) / dt);
+        var speeds = new float[frames];
+        var (overlap, contact, offMesh, backStep, apart) = (0f, -1, 0, 0f, -1);
+        var stop = (int)MathF.Ceiling(walkFor / dt);
+        for (var f = 0; f < frames; f++)
+        {
+            var player = PlayerAt(f * dt);
+            var before = NavMeshBuild.ToVector(enemy.npos);
+            CrowdFrame(crowd, weighted, player, (PlayerAt((f + 1) * dt) - player) / dt, ref playerAgent, actors, push, dt);
+            var now = NavMeshBuild.ToVector(enemy.npos);
+            var step = new Vector3(now.X - before.X, 0, now.Z - before.Z);
+            speeds[f] = step.Length() / dt;
+            var away = new Vector3(now.X - player.X, 0, now.Z - player.Z);
+            var depth = r + 0.5f - away.Length();
+            overlap = MathF.Max(overlap, depth);
+            if (contact < 0 && depth > 0f) contact = f;
+            if (apart < 0 && f >= stop && depth <= 0f) apart = f;
+            if (!OnMesh(enemy.npos)) offMesh++;
+            // Once the player stands: never a step back toward it (a snap back).
+            if (f > stop && away.LengthSquared() > 1e-6f)
+                backStep = MathF.Max(backStep, -Vector3.Dot(step, Vector3.Normalize(away)));
+        }
+        return (speeds, overlap, contact, stop, apart, offMesh, backStep);
+    }
+
+    float At(float[] s, int f) => f >= 0 && f < s.Length ? s[f] : 0f;
+    Console.WriteLine("      enemy speed (m/s) at t s after first contact; the player stops (stands where it is) at 1.5 s. Overlap: deepest, m.");
+    Console.WriteLine("      Out: s after the stop until the bodies no longer overlap; slide: m moved after that; rest: s after that until it stands.");
+    var marks = new[] { 0f, 0.05f, 0.1f, 0.25f, 0.5f, 1f, 1.45f, 1.6f, 1.75f, 2f, 2.5f, 3f };
+    Console.WriteLine("      " + "case".PadRight(30) + string.Concat(marks.Select(m => $"{m,6:0.##}")) + "   peak  max accel  overlap    out  slide   rest");
+    foreach (var (r, speed, label) in new[] { (0.5f, 2.4f, "r 0.5, walk 2.4"), (0.5f, 6f, "r 0.5, run 6.0"), (1.5f, 2.4f, "r 1.5, walk 2.4"), (1.5f, 6f, "r 1.5, run 6.0") })
+    {
+        foreach (var weighted in new[] { false, true })
+        {
+            var run = Run(weighted, r, speed);
+            var s = run.Speed;
+            var c = run.Contact;
+            var peak = s.Max();
+            var accel = 0f;
+            for (var f = 1; f < s.Length; f++) accel = MathF.Max(accel, MathF.Abs(s[f] - s[f - 1]) / dt);
+            accel = MathF.Max(accel, s[0] / dt);
+            var apart = run.Apart;
+            var slide = 0f;
+            if (apart >= 0) for (var f = apart + 1; f < s.Length; f++) slide += s[f] * dt;
+            var rest = 0f;
+            if (apart >= 0) for (var f = s.Length - 1; f > apart; f--) if (s[f] > 0f) { rest = (f - apart) * dt; break; }
+            var stood = apart >= 0 && s[^1] == 0f;
+            Console.WriteLine($"      {(weighted ? "after " : "before")} {label,-23}" + string.Concat(marks.Select(m => $"{At(s, c + (int)MathF.Round(m / dt)),6:F2}")) +
+                              $" {peak,6:F2} {accel,9:F1} {run.Overlap,8:F2} {(apart < 0 ? "  never" : $"{(apart - run.Stop) * dt,7:F2}")} {slide,6:F2} {rest,6:F2}" +
+                              (run.OffMesh > 0 ? $"  OFF MESH {run.OffMesh} frames" : ""));
+            if (!weighted) continue;
+            var light = CrowdPush.Acceleration(r);
+            Check(At(s, c) <= light * dt * 1.01f + 1e-3f, $"{label}: the push does not start from rest");
+            Check(accel <= light * CrowdPush.BrakeScale * 1.01f + 0.05f, $"{label}: the push changes speed faster than its weight allows ({accel:F1} m/s²)");
+            Check(peak <= CrowdPush.MaxSpeed(r) + 0.01f, $"{label}: pushed faster than its top speed");
+            Check(run.OffMesh == 0, $"{label}: left the mesh");
+            Check(run.BackStep < 1e-3f, $"{label}: snapped back toward the player after it stopped ({run.BackStep:F4} m)");
+            Check(stood, $"{label}: still moving (or still inside the player) {rest:F1} s after the player stopped");
+            // Once apart it only brakes: at most v²/(2·brake) from the top speed.
+            var most = CrowdPush.MaxSpeed(r) * CrowdPush.MaxSpeed(r) / (2f * light * CrowdPush.BrakeScale);
+            Check(slide <= most + 0.02f, $"{label}: slid {slide:F2} m once apart (at most {most:F2})");
+        }
+    }
+    // Heavier is slower to give way, at the same push: a lower top speed, and longer to get to 1 m/s.
+    float ToOneMetre((float[] Speed, float Overlap, int Contact, int Stop, int Apart, int OffMesh, float BackStep) run)
+    {
+        for (var f = run.Contact; f < run.Speed.Length; f++) if (run.Speed[f] >= 1f) return (f - run.Contact) * dt;
+        return float.PositiveInfinity;
+    }
+    foreach (var speed in new[] { 2.4f, 6f })
+    {
+        var (lightRun, heavyRun) = (Run(true, 0.5f, speed), Run(true, 1.5f, speed));
+        var (light, heavy) = (lightRun.Speed.Max(), heavyRun.Speed.Max());
+        var (lightUp, heavyUp) = (ToOneMetre(lightRun), ToOneMetre(heavyRun));
+        Console.WriteLine($"      at {speed} m/s: fastest {light:F2} m/s (r 0.5) vs {heavy:F2} m/s (r 1.5); to 1 m/s in {lightUp:F2} s vs {(float.IsInfinity(heavyUp) ? "never" : $"{heavyUp:F2} s")}");
+        Check(heavy < light * 0.8f && heavyUp > lightUp * 3f, $"at {speed} m/s the big enemy is not slower to give way");
+    }
+    // Holding its ground ("Hold ground when standing still" on): not moved at all.
+    var held = Run(true, 0.5f, 6f, hold: true).Speed.Max();
+    var heldBig = Run(true, 1.5f, 2.4f, hold: true).Speed.Max();
+    Console.WriteLine($"      holding its ground, pushed with weight: fastest {held:F3} m/s (r 0.5 at a run), {heldBig:F3} m/s (r 1.5 at a walk)");
+    Check(held == 0f && heldBig == 0f, "an enemy holding its ground was pushed");
+
+    // A line of three standing enemies (r 0.5, touching) with the player walking into the first for 3 s, then 2 s
+    // standing: how close any two come, and at the end. And six standing on top of each other with no player: the
+    // crowd separates them exactly as before (with no one pushing, the push is not applied at all).
+    (float Closest, float End, int OffMesh, Vector3[] Final) Line(bool weighted, bool player, Vector3[] starts)
+    {
+        var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
+        var actors = starts.Select(s => (crowd.AddAgent(NavMeshBuild.ToRc(Snap(s).Pos), CrowdAgentParams.For(0.5f, 6f)), 0.5f, false)).ToArray();
+        var push = new Vector3[actors.Length];
+        DtCrowdAgent? playerAgent = null;
+        var origin = at + new Vector3(-2f, 0, 0.05f);
+        var (closest, offMesh) = (float.MaxValue, 0);
+        float MinSpacing()
+        {
+            var m = float.MaxValue;
+            for (var i = 0; i < actors.Length; i++)
+                for (var j = i + 1; j < actors.Length; j++)
+                    m = MathF.Min(m, new Vector2(actors[i].Item1.npos.X - actors[j].Item1.npos.X, actors[i].Item1.npos.Z - actors[j].Item1.npos.Z).Length());
+            return m;
+        }
+        for (var f = 0; f < 5f / dt; f++)
+        {
+            var t = f * dt;
+            if (player)
+            {
+                var p = origin + new Vector3(2.4f * MathF.Min(t, 3f), 0, 0);
+                CrowdFrame(crowd, weighted, p, t < 3f ? new Vector3(2.4f, 0, 0) : Vector3.Zero, ref playerAgent, actors, push, dt);
+            }
+            else
+                crowd.Update(dt, null);
+            if (f > 60) closest = MathF.Min(closest, MinSpacing());
+            foreach (var a in actors) if (!OnMesh(a.Item1.npos)) offMesh++;
+        }
+        return (closest, MinSpacing(), offMesh, actors.Select(a => NavMeshBuild.ToVector(a.Item1.npos)).ToArray());
+    }
+    var line = new[] { at + new Vector3(0, 0, 0), at + new Vector3(1, 0, 0), at + new Vector3(2, 0, 0) };
+    var heap = Enumerable.Range(0, 6).Select(i => at + new Vector3(0.1f * MathF.Cos(i), 0, 0.1f * MathF.Sin(i))).ToArray();
+    foreach (var weighted in new[] { false, true })
+    {
+        var l = Line(weighted, true, line);
+        Console.WriteLine($"      {(weighted ? "after " : "before")}: three enemies in a line, the player walks into the first for 3 s: closest centres after the first second {l.Closest:F2} m, at the end {l.End:F2} m (touching 1.00); off the mesh {l.OffMesh} frames");
+        Check(l.OffMesh == 0, "an enemy in the line left the mesh");
+        if (weighted) Check(l.End > 0.9f, "pushed enemies end up inside each other");
+    }
+    var heapBefore = Line(false, false, heap);
+    var heapAfter = Line(true, false, heap);
+    var same = heapBefore.Final.Zip(heapAfter.Final).All(p => p.First == p.Second);
+    Console.WriteLine($"      six enemies on top of each other, no player: closest at the end {heapBefore.End:F2} m before, {heapAfter.End:F2} m after; positions identical: {same}");
+    Check(same, "the crowd separates enemies differently with no one pushing");
+
+    // Pushed at a run into the house's south wall (east of the door), and toward the far edge of the ground (x 40).
+    foreach (var (enemyAt, toward, label) in new[] { (new Vector3(3, 0, -6.2f), Vector3.UnitZ, "into a wall"), (new Vector3(38.6f, 0, 0), Vector3.UnitX, "off the edge of the mesh") })
+    {
+        var crowd = new DtCrowd(new DtCrowdConfig(1.5f), mesh!);
+        var enemy = crowd.AddAgent(NavMeshBuild.ToRc(Snap(enemyAt).Pos), CrowdAgentParams.For(0.5f, 6f));
+        var actors = new[] { (enemy, 0.5f, false) };
+        var push = new Vector3[1];
+        DtCrowdAgent? playerAgent = null;
+        var (offMesh, furthest) = (0, float.MinValue);
+        var startAt = enemyAt - toward * 2f;
+        for (var f = 0; f < 3f / dt; f++)
+        {
+            var p = startAt + toward * MathF.Min(6f * f * dt, 3.4f);
+            CrowdFrame(crowd, true, p, toward * 6f, ref playerAgent, actors, push, dt);
+            if (!OnMesh(enemy.npos)) offMesh++;
+            furthest = MathF.Max(furthest, Vector3.Dot(NavMeshBuild.ToVector(enemy.npos), toward));
+        }
+        Console.WriteLine($"      pushed at a run {label}: furthest {furthest:F2} m along the push (the enemy started at {Vector3.Dot(enemyAt, toward):F2}); off the mesh {offMesh} frames; ends {push[0].Length():F2} m/s");
+        Check(offMesh == 0, $"pushed {label}, the enemy left the mesh");
     }
 }
 

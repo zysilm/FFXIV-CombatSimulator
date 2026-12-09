@@ -97,7 +97,20 @@ public unsafe partial class CombatCompanionManager
 
         world.AddApproachNpc(companion.Address);
         world.SetApproachPosition(companion, position.X, position.Y, position.Z);
-        if (IsWalking(velocity, out var flat))
+        // Pushed aside by the player while standing: it walks (not slides), but what it is doing does not change;
+        // casting or locked in an action, the push moves it but does not take over its animation.
+        var pushed = crowd.PushOf(companion.Address);
+        if (pushed != Vector3.Zero && !IsWalking(velocity - pushed, out _))
+        {
+            if (!companion.State.IsCasting && companion.State.AnimationLock <= 0f && IsWalking(velocity, out var pushFlat))
+            {
+                world.ApplyMoving(companion, deltaTime, ActorVisualStateController.NormalWalkTimelineId);
+                TurnToward(companion, position + pushFlat, deltaTime);
+            }
+            else
+                StopMoveAnim(companion);
+        }
+        else if (IsWalking(velocity, out var flat))
         {
             EnterCompanionState(
                 companion,

@@ -277,9 +277,9 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         crowdDriven.Clear();
         var crowd = Crowd;
         var crowdReady = crowd is { Ready: true };
-        // The player is in the crowd as something to walk round.
+        // The player is not in the crowd: it pushes those it walks into aside with weight (Navigation.CrowdPush).
         if (crowdReady && combatEngine.State.PlayerState.IsAlive)
-            crowd!.SetObstacle(player.Address, playerPos, world.HitboxRadiusAt(player.Address));
+            crowd!.SetPusher(player.Address, playerPos, world.HitboxRadiusAt(player.Address));
         foreach (var npc in npcs)
         {
             npc.CrowdDriven = false;
@@ -683,9 +683,14 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
             position.Y += lift + config.DefaultNpcHeightOffset;
             world.SetApproachPosition(npc, position.X, position.Y, position.Z);
 
-            if (IsWalking(velocity, out var flat))
+            // Pushed aside by the player (its own walk too slow to show): it walks, rather than sliding; casting or
+            // locked in an action, the push moves it but does not take over its animation.
+            var push = crowd.PushOf(npc.Address);
+            var busy = npc.State.IsCasting || npc.State.AnimationLock > 0f;
+            if (IsWalking(busy ? velocity - push : velocity, out var flat))
             {
-                StartApproachMoveAnim(npc, deltaTime, npc.WalkPace ? ActorVisualStateController.NormalWalkTimelineId : (ushort)0);
+                var pushed = !IsWalking(velocity - push, out _);
+                StartApproachMoveAnim(npc, deltaTime, npc.WalkPace || pushed ? ActorVisualStateController.NormalWalkTimelineId : (ushort)0);
                 ForceRotateToward(npc, position + flat, deltaTime);
             }
             else
