@@ -426,6 +426,9 @@ public partial class Configuration : IPluginConfiguration
     public int SpawnCount { get; set; } = 1;
     public int AllyStrength { get; set; } = 0;          // as EnemyStrength, for allies from the NPC catalog
     public int AllyLevel { get; set; } = 0;
+    // Weapon override for spawned human-model characters (War Generator): an ItemUICategory row id, each
+    // standing for the weakest weapon of that type (Npcs/WeaponOverrideCatalog). 0 = off: their own weapon.
+    public uint SpawnWeaponOverride { get; set; } = 0;
     public float MapSpawnRadius { get; set; } = 60.0f;
     // War Generator rules for the player's side. See docs/WAR_GENERATOR.md.
     public bool WarCaptives { get; set; } = false;

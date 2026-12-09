@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
+using Lumina.Excel;
 using Lumina.Excel.Sheets;
 
 namespace CombatSimulator.Npcs;
@@ -57,13 +58,26 @@ public static unsafe class NpcWeaponClassifier
 
     /// <summary>Pugilist-line job used for bare-handed humanoids — no weapon means fists.</summary>
     public const uint MonkJobId = 20;
-    private static IDataManager? dataManager;
+    private static Func<ExcelSheet<Item>?>? itemSheet;
+    private static Func<ExcelSheet<ClassJob>?>? classJobSheet;
+    private static Func<ExcelSheet<ModelChara>?>? modelCharaSheet;
     private static IPluginLog? pluginLog;
     private static bool cacheBuilt;
 
     public static void Initialize(IDataManager dataManager, IPluginLog log)
+        => Initialize(() => dataManager.GetExcelSheet<Item>(), () => dataManager.GetExcelSheet<ClassJob>(),
+            () => dataManager.GetExcelSheet<ModelChara>(), log);
+
+    /// <summary>The same from bare sheets: the offline tests open the game data with Lumina directly.</summary>
+    public static void Initialize(
+        Func<ExcelSheet<Item>?> items,
+        Func<ExcelSheet<ClassJob>?> classJobs,
+        Func<ExcelSheet<ModelChara>?> modelCharas,
+        IPluginLog? log)
     {
-        NpcWeaponClassifier.dataManager = dataManager;
+        itemSheet = items;
+        classJobSheet = classJobs;
+        modelCharaSheet = modelCharas;
         pluginLog = log;
         itemCategoryCache.Clear();
         itemJobCache.Clear();
@@ -143,9 +157,7 @@ public static unsafe class NpcWeaponClassifier
         // a game-data version does not expose the sentinel row through Lumina.
         if (modelCharaId == 0)
             return true;
-        if (dataManager == null)
-            return false;
-        var row = dataManager.GetExcelSheet<ModelChara>().GetRowOrDefault(modelCharaId);
+        var row = modelCharaSheet?.Invoke()?.GetRowOrDefault(modelCharaId);
         return row is { } model && model.Type == 1;
     }
 
@@ -191,12 +203,12 @@ public static unsafe class NpcWeaponClassifier
 
         cacheBuilt = true;
 
-        if (dataManager == null)
+        if (itemSheet == null)
             return;
 
         try
         {
-            var sheet = dataManager.GetExcelSheet<Item>();
+            var sheet = itemSheet();
             if (sheet == null)
                 return;
 
@@ -204,7 +216,7 @@ public static unsafe class NpcWeaponClassifier
             // (GLA/PLD, THM/BLM, CNJ/WHM, ARC/BRD, …) resolve to the job instead of poisoning
             // the set as ambiguous — shared sets between class and job are the NORM, and the
             // old "any conflict → 0" rule wiped out entire weapon families (swords most of all).
-            var jobSheet = dataManager.GetExcelSheet<ClassJob>();
+            var jobSheet = classJobSheet?.Invoke();
             if (jobSheet != null)
             {
                 foreach (var job in jobSheet)

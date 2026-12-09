@@ -111,7 +111,9 @@
 
 **battle profile 接管**：`CombatRecipe` 就是战争生成器的 JSON 定义，扩展字段：`allies`（目录条目组）、敌人组的 `placement / patrol / strength / level`，以及后续的 `modes`。旧字段原样兼容（`companions` 的可见玩家/自己克隆、`mapEnemies` 的地图感知）。用户 profile 存为配置目录下 `BattleProfiles/<name>.json`，与内置的一起列出。战争生成器顶部：选 profile、Start/Stop、把“当前场上的阵容”存为 profile、删除自己存的。
 
-**UI**（tab 改名 "War Generator"，选人部分原样保留）：选人列表下面依次是 Side（Opponent/Ally）、Count、Placement（Around me / In front / Across the map，仅对手）、Patrol（仅对手）、强度、等级、Spawn。已生成列表里同时列出队友和对手。
+**UI**（tab 改名 "War Generator"，选人部分原样保留）：选人列表下面依次是 Side（Opponent/Ally）、Count、Placement（Around me / In front / Across the map，仅对手）、Patrol（仅对手）、Weapon override、强度、等级、Spawn。已生成列表里同时列出队友和对手。
+
+**Weapon override**（2026-12-09，用户裁决）：下拉 Off（默认）+ 每种主手武器类型一项（ItemUICategory，名字取游戏语言）。选了类型后，生成器生成的**每个人类模型（ModelChara Type 1）角色**一律换成该类型里最弱的武器（物品等级最低，同级取 Item 行号最小；只算有武器模型、且模型能解析出职业的；生产/采集工具和限定职业不列），剑类（根职业为剑术师）配最弱的盾，双持/弓等用物品自带的 `ModelSub`。之后职业、ClassJob、技能、远程/HP、箭、掉落武器都从这把武器推出。亚人（Type 2）、Type 3 人形怪、从野外选的真 NPC 不受影响。设置是全局的（`SpawnWeaponOverride`，存 ItemUICategory 行号），不进 `NpcSpawnRequest`/profile：与强度、等级同理，重新生成时按当时的设置。代码 `Npcs/WeaponOverrideCatalog.cs`，离线清单 `Tests/WeaponOverride`。人类模型角色的武器在第一次绘制**之前**写进 DrawData（克隆时那里是玩家的武器，以前绘制后才换，站姿跟了玩家的武器）。
 
 ### 4.3 第二、三步（已实现）
 

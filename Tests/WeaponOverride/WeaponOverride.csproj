@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><NoWarn>CA1416</NoWarn></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../CombatSimulator/Npcs/WeaponOverrideCatalog.cs" Link="Production/WeaponOverrideCatalog.cs" />
+    <Compile Include="../../CombatSimulator/Npcs/NpcWeaponClassifier.cs" Link="Production/NpcWeaponClassifier.cs" />
+    <Compile Include="../../CombatSimulator/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="../../CombatSimulator/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
+    <Compile Include="../../CombatSimulator/Simulation/CombatGeometry.cs" Link="Production/CombatGeometry.cs" />
+    <Compile Include="../../CombatSimulator/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
+    <Reference Include="Dalamud"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Dalamud.dll</HintPath></Reference>
+    <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>
+    <Reference Include="InteropGenerator.Runtime"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/InteropGenerator.Runtime.dll</HintPath></Reference>
+    <Reference Include="Lumina"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Lumina.dll</HintPath></Reference>
+    <Reference Include="Lumina.Excel"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Lumina.Excel.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

@@ -444,6 +444,23 @@ public unsafe partial class NpcSpawner : IDisposable
                 mainHandWeapon = fistMain; offHandWeapon = fistOff; defaultFists = true;
                 log.Info($"NPC '{npcName}' has no main-hand weapon: default fists 0x{fistMain:X}/0x{fistOff:X} assigned");
             }
+            // War Generator → Weapon override: every spawned human-model character takes the weakest weapon
+            // of the chosen type, whatever it held. Its job, kit, range, stance, arrows and dropped weapon
+            // all follow from the weapon below. DemiHuman and monster models have no player weapon stances,
+            // and characters picked from the field never come through here.
+            var weaponOverridden = false;
+            if (weaponUsesHumanJob &&
+                WeaponOverrideCatalog.Find(dataManager, config.SpawnWeaponOverride) is { } weaponOverride)
+            {
+                mainHandWeapon = weaponOverride.MainHand;
+                offHandWeapon = weaponOverride.OffHand;
+                weaponOverridden = true;
+                log.Info(
+                    $"NPC '{npcName}': weapon override '{weaponOverride.CategoryName}' -> item {weaponOverride.ItemId} " +
+                    $"'{weaponOverride.ItemName}' (ilvl {weaponOverride.ItemLevel}, job {weaponOverride.JobId}) " +
+                    $"MH=0x{mainHandWeapon:X} OH=0x{offHandWeapon:X}" +
+                    (weaponOverride.OffHandItemId != 0 ? $" with {weaponOverride.OffHandItemId} '{weaponOverride.OffHandItemName}'" : ""));
+            }
             var weaponStyle = NpcWeaponClassifier.DetectFromPackedWeapon(mainHandWeapon);
             var jobId = weaponUsesHumanJob
                 ? NpcWeaponClassifier.DetectJobFromPackedWeapon(mainHandWeapon)
@@ -497,6 +514,15 @@ public unsafe partial class NpcSpawner : IDisposable
                 },
             };
 
+            var loadWeapons = request.ENpcBaseId > 0 || bNpcAppearance?.HasWeapons == true || defaultFists ||
+                              weaponOverridden;
+            // A human-model character is drawn holding its own weapons from the first frame: the clone
+            // still carries the local player's weapons here, and the battle stance came out as the
+            // player's when they were only swapped after EnableDraw.
+            var weaponsBeforeDraw = loadWeapons && weaponUsesHumanJob && mainHandWeapon != 0;
+            if (weaponsBeforeDraw)
+                WriteWeaponsBeforeDraw(character, mainHandWeapon, offHandWeapon);
+
             // Step 8: Add to pending - delay EnableDraw to next frame
             // (RaidsRewritten does this to allow file replacements to run)
             pendingSpawns.Add(new PendingSpawn
@@ -505,7 +531,8 @@ public unsafe partial class NpcSpawner : IDisposable
                 FramesWaited = 0,
                 MainHandWeapon = mainHandWeapon,
                 OffHandWeapon = offHandWeapon,
-                LoadWeapons = request.ENpcBaseId > 0 || bNpcAppearance?.HasWeapons == true || defaultFists,
+                LoadWeapons = loadWeapons,
+                WeaponsBeforeDraw = weaponsBeforeDraw,
             });
             requestByObjectIndex[index] = CloneRequest(request);
             log.Info($"NPC '{npcName}' created at index {index}, entityId={entityId:X}. Pending draw...");
@@ -543,11 +570,8 @@ public unsafe partial class NpcSpawner : IDisposable
                     var character = (Character*)chara;
                     log.Info($"[SpawnDbg] '{npc.Name}' IsReadyToDraw=true @ frame {pending.FramesWaited}. Mode={character->Mode}, ClassJob={character->CharacterData.ClassJob}, ModelCharaId={character->ModelContainer.ModelCharaId}");
 
-                    chara->EnableDraw();
+                    EnableDrawWithWeapons(chara, pending);
                     log.Info($"[SpawnDbg] '{npc.Name}' EnableDraw called. DrawObject={(nint)((GameObject*)chara)->DrawObject:X}");
-
-                    // Load weapons AFTER EnableDraw (self-copy resets DrawData weapons)
-                    LoadPendingWeapons(chara, pending);
 #if !PUBLIC_BUILD
                     QueueScaleDiagnostic(npc);
 #endif
@@ -564,8 +588,7 @@ public unsafe partial class NpcSpawner : IDisposable
                 {
                     // Timeout - force enable draw
                     log.Warning($"NPC '{npc.Name}' timed out after {pending.FramesWaited} frames. Force enabling.");
-                    chara->EnableDraw();
-                    LoadPendingWeapons(chara, pending);
+                    EnableDrawWithWeapons(chara, pending);
 #if !PUBLIC_BUILD
                     QueueScaleDiagnostic(npc);
 #endif
@@ -741,6 +764,83 @@ public unsafe partial class NpcSpawner : IDisposable
             Patrol = src.Patrol,
             Squad = src.Squad,
         };
+    }
+
+    /// <summary>
+    /// Draws a pending character. A human-model one (<see cref="PendingSpawn.WeaponsBeforeDraw"/>) must hold its
+    /// own weapons when the draw starts: they are put in again here if anything took them out since the
+    /// spawn wrote them. Weapons are (re)loaded after EnableDraw as before, which leaves equal ones in place.
+    /// </summary>
+    private void EnableDrawWithWeapons(BattleChara* chara, PendingSpawn pending)
+    {
+        var character = (Character*)chara;
+        if (pending.WeaponsBeforeDraw &&
+            character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand).ModelId.Id !=
+            (ushort)pending.MainHandWeapon)
+        {
+            log.Warning($"NPC '{pending.Npc.Name}': its weapon was gone from the draw data at the draw; written again.");
+            WriteWeaponsBeforeDraw(character, pending.MainHandWeapon, pending.OffHandWeapon);
+        }
+
+#if !PUBLIC_BUILD
+        var firstMain = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand);
+        var firstOff = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.OffHand);
+        var firstDraw = $"MH={firstMain.ModelId.Id}/{firstMain.ModelId.Type}/{firstMain.ModelId.Variant} " +
+                        $"(timeline {WeaponTimelineOf(firstMain)}) OH={firstOff.ModelId.Id}/{firstOff.ModelId.Type}/{firstOff.ModelId.Variant}";
+#endif
+
+        chara->EnableDraw();
+        // Load weapons AFTER EnableDraw as well (the self-copy reset DrawData weapons; a weapon written before
+        // the draw is already in place and stays).
+        LoadPendingWeapons(chara, pending);
+
+#if !PUBLIC_BUILD
+        if (pending.LoadWeapons)
+        {
+            var finalMain = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand);
+            var finalOff = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.OffHand);
+            var match = firstMain.ModelId.Id == finalMain.ModelId.Id ? "same weapon at first draw" : "DIFFERENT weapon at first draw";
+            log.Info(
+                $"SpawnWeapon: '{pending.Npc.Name}' first draw {firstDraw} | final " +
+                $"MH={finalMain.ModelId.Id}/{finalMain.ModelId.Type}/{finalMain.ModelId.Variant} (timeline {WeaponTimelineOf(finalMain)}) " +
+                $"OH={finalOff.ModelId.Id}/{finalOff.ModelId.Type}/{finalOff.ModelId.Variant} | ClassJob={character->CharacterData.ClassJob} | " +
+                $"{(pending.WeaponsBeforeDraw ? match : "not written before the draw")}");
+        }
+#endif
+    }
+
+#if !PUBLIC_BUILD
+    // DrawObjectData +0x66 (FFXIVClientStructs' UnkWeaponTimelineId, not public): the weapon's timeline set,
+    // logged to see whether the stance set follows the weapon.
+    private static ushort WeaponTimelineOf(DrawObjectData data) => *(ushort*)((byte*)&data + 0x66);
+#endif
+
+    /// <summary>
+    /// Puts a weapon pair into the character's draw data before its first draw, so the draw starts with them.
+    /// LoadWeapon runs on the undrawn character (it did so before the April 2026 move to after EnableDraw, without
+    /// trouble; the only problem then was the self-copy that ran later and reset them); if it kept nothing,
+    /// the model ids are written into the slots directly.
+    /// </summary>
+    private void WriteWeaponsBeforeDraw(Character* character, ulong mainHand, ulong offHand)
+    {
+        var mainId = *(WeaponModelId*)&mainHand;
+        var offId = *(WeaponModelId*)&offHand;
+        try
+        {
+            character->DrawData.LoadWeapon(DrawDataContainer.WeaponSlot.MainHand, mainId, 0, 0, 0, 0, false);
+            character->DrawData.LoadWeapon(DrawDataContainer.WeaponSlot.OffHand, offId, 0, 0, 0, 0, false);
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, "Writing weapons before the draw: LoadWeapon failed.");
+        }
+
+        ref var main = ref character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand);
+        if (main.ModelId.Id != mainId.Id)
+            main.ModelId = mainId;
+        ref var off = ref character->DrawData.Weapon(DrawDataContainer.WeaponSlot.OffHand);
+        if (off.ModelId.Id != offId.Id)
+            off.ModelId = offId;
     }
 
     private void LoadPendingWeapons(BattleChara* chara, PendingSpawn pending)
@@ -1396,6 +1496,8 @@ public unsafe partial class NpcSpawner : IDisposable
         public ulong MainHandWeapon { get; set; }
         public ulong OffHandWeapon { get; set; }
         public bool LoadWeapons { get; set; }
+        /// <summary>The weapons were written into the draw data before the first draw (human-model characters).</summary>
+        public bool WeaponsBeforeDraw { get; set; }
     }
 
     private sealed record BNpcAppearanceData(
