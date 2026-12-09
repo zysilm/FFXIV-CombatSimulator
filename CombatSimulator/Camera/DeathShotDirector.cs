@@ -53,8 +53,9 @@ public readonly record struct DeathShotRequest(
 /// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
 /// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
 /// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
-/// Zoom (§5.3) hands the game Default's pose unchanged and changes the lens alone (<see cref="DeathShotZoom"/>): it
-/// fits the body from the top of the head to the knees (to the feet on a shot that asks for it). Zoom follow (§5.4) is the same lens on Follow's pose.
+/// Zoom (§5.3) hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
+/// fits the body from the top of the head to the knees (to the feet on a shot that asks for it); on a close it also
+/// turns the view from that eye onto the head-to-knees span. Zoom follow (§5.4) is the same on Follow's pose.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
 {
@@ -743,20 +744,22 @@ public sealed unsafe class DeathShotDirector : IDisposable
         lastPhysics = physics;
         shotTime += Math.Clamp(dt, 0f, 0.1f);
 
-        // Zoom / Zoom follow: the pose is Default's / Follow's, the lens is fitted to the head top and the knees (from the bones read this frame;
-        // a knee never read is none, and the lens is then Default's).
+        // Zoom / Zoom follow: the eye is Default's / Follow's, the lens is fitted to the head top and the knees (from the bones read this frame;
+        // a knee never read is none, and the lens is then Default's); a close also turns the view onto that span (the look-at; §5.3).
         var lens = o.Fov;
+        var lookAt = o.LookAt;
         if (DeathShotTransitions.Zooms(transition))
         {
             Vector3? kneeL = boneKnown[KneeBones[0]] ? source[KneeBones[0]] : null;
             Vector3? kneeR = boneKnown[KneeBones[1]] ? source[KneeBones[1]] : null;
-            lens = zoom.Step(in o, in points, kneeL, kneeR, solver.BodyScale, aspect, userSize, dt);
+            lens = zoom.Step(in o, in points, kneeL, kneeR, solver.BodyScale, aspect, userSize, dt, world);
+            lookAt = zoom.LookAt;
         }
 
-        if (CutsceneView.CanHandOver(o.Eye, o.LookAt) && float.IsFinite(lens))
+        if (CutsceneView.CanHandOver(o.Eye, lookAt) && float.IsFinite(lens))
         {
             poseEye = o.Eye;
-            poseLook = o.LookAt;
+            poseLook = lookAt;
             poseFov = lens;
             havePose = true;
         }
@@ -1088,6 +1091,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
                          (DeathShotTransitions.Follows(transition)
                              ? $"exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed), only the lens changes: "
                              : "exactly as Default (eye and look-at), only the lens changes: ") +
+                         (DeathShotZoom.Aims(ShotRecipe.Of(o.Shot)) ? "(a close: the view also turns from the eye onto the head-to-knees span) " : "") +
                          $"it zooms to fit the body from the top of the head to the " +
                          (ShotRecipe.Of(o.Shot) is { ZoomSpan: ZoomSpan.HeadToFeet } toFeet ? $"feet into {toFeet.SafeFrame:0.00} of the frame " : $"knees into {DeathShotZoom.SafeFrame:0.00} of the frame ") +
                          $"(lens {Degrees(DeathShotZoom.MinFov):0}° at the narrowest, at most ×{DeathShotZoom.WidenLimit:0.00} of the shot's own; spring {DeathShotZoom.SmoothTime:0.0} s, at most {Degrees(DeathShotZoom.MaxRate):0}°/s). " +
@@ -1146,7 +1150,11 @@ public sealed unsafe class DeathShotDirector : IDisposable
         $"lens {Degrees(zoom.Fov):0.0}° → target {Degrees(zoom.TargetFov):0.0}° (the shot's own {Degrees(o.Fov):0.0}°), " +
         (zoom.Fitted && float.IsFinite(zoom.Span)
             ? $"head top to {SpanEnd} {100f * zoom.Span:0}% of the frame's height, reaching {100f * zoom.Reach:0}% of the way to the edge"
-            : $"head top or {SpanEnd} not readable: the shot's own lens");
+            : $"head top or {SpanEnd} not readable: the shot's own lens") +
+        (DeathShotZoom.Aims(ShotRecipe.Of(o.Shot)) || zoom.AimShift > 0f
+            ? $"; view turned {Degrees(zoom.AimAngle):0.0}° onto the span (look-at moved {zoom.AimShift:0.00} m)" +
+              (zoom.MidThigh ? ", to mid-thigh (the knees do not fit)" : "") + (zoom.AimBlocked ? ", turning back: a wall stands in that view" : "")
+            : "");
 
     /// <summary>What the zoom fits the head top down to on this shot (<see cref="ZoomSpan"/>).</summary>
     private string SpanEnd => zoom.ToFeet ? "feet" : "knees";

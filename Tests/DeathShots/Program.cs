@@ -16,6 +16,7 @@ using DeathShots;
 //                                              --follow: the same with the death transition Follow;
 //                                              --zoom: with Zoom's lens (--follow --zoom: Zoom follow)
 //   dotnet run -c Release -- heights           Low / Low-mid / Mid side by side: eye height, elevation, distance, framing
+//   dotnet run -c Release -- closeaim          the closes under Zoom follow: the view turned onto the head-to-knees span against the zoom alone, by pose and angle
 //   dotnet run -c Release -- compare           every dropdown shot under Default and Zoom follow: distance, eye, lens, head-to-knees / -feet fill, by orbit angle
 //   ... --traj <folder>                        trajectories from somewhere else (default %TEMP%\DeathShots\traj)
 // The trajectories come from the user's ragdoll recordings:
@@ -52,6 +53,12 @@ Transitions.Verbose = args.Contains("--verbose");
 if (command is "unit" or "run" or "transition") failures += Transitions.Unit();
 if (command is "unit" or "run" or "zoom") failures += Transitions.ZoomUnit();
 if (command == "zoom") failures += Transitions.ZoomSynthetic();
+if (command == "closeaim")
+{
+    failures += Transitions.CloseAim();
+    Console.WriteLine(failures == 0 ? "== ALL PASS" : $"== {failures} FAILURE(S)");
+    return failures == 0 ? 0 : 1;
+}
 if (command == "unit") return failures == 0 ? 0 : 1;
 
 if (!Directory.Exists(folder) || Directory.GetFiles(folder, "*.dstraj").Length == 0)
