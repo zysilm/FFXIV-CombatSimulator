@@ -250,32 +250,6 @@ public sealed unsafe class EnemyControlGrabConformSolver : IDisposable
     }
 
     /// <summary>
-    /// Whether a bone is a hand (<see cref="HasDigitHand"/>) or one of a hand's digits: the bone itself, or an ancestor
-    /// up to <see cref="MaxDigitJoints"/> levels above it, passes <see cref="HasDigitHand"/>. A grab pair held by such a
-    /// bone carries the body (<see cref="EnemyControlGrabHoldRoles"/>).
-    /// </summary>
-    public bool IsOnDigitHand(nint actor, string bone)
-    {
-        if (HasDigitHand(actor, bone)) return true;
-        var skelN = boneService.TryGetSkeleton(actor);
-        if (skelN == null) return false;
-        var skel = skelN.Value;
-        var count = Math.Min(skel.BoneCount, skel.ParentCount);
-        var index = boneService.ResolveBoneIndex(skel, bone);
-        if (index < 0 || index >= count) return false;
-
-        var parents = skel.HavokSkeleton->ParentIndices;
-        var bones = skel.HavokSkeleton->Bones;
-        for (var level = 0; level < MaxDigitJoints; level++)
-        {
-            index = parents[index];
-            if (index < 0 || index >= count || index >= bones.Length) return false;
-            if (bones[index].Name.String is { } name && HasDigitHand(actor, name)) return true;
-        }
-        return false;
-    }
-
-    /// <summary>
     /// Every root-to-leaf path below the hand is a digit. Bones whose names start with "n_" are
     /// skipped: that is the game's prefix for helper/attachment bones (weapon mounts hang off the
     /// hand exactly like a finger would), and curling a sword into someone's neck is not the goal.

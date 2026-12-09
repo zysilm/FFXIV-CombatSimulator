@@ -1,9 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <!-- Offline checks of the grab's feel on the plugin side (docs/ENEMY_CONTROL_GRAB.md §2 "Holds"): which pairs carry
-       the body, and the smoothing of the enemy's grab targets. Compiles the production files as they are. -->
-  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><RootNamespace>GrabFeelTests</RootNamespace></PropertyGroup>
-  <ItemGroup>
-    <Compile Include="../../CombatSimulator/Npcs/EnemyControlGrabHoldRoles.cs" Link="Production/EnemyControlGrabHoldRoles.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyControlGrabTargetFilter.cs" Link="Production/EnemyControlGrabTargetFilter.cs" />
-  </ItemGroup>
-</Project>
