@@ -390,11 +390,6 @@ sealed class NoCorpses : ICorpseQuery
     public Vector3? BodyPositionOf(nint address) => null;
     public Vector3? LordBodyPosition() => null;
     public float? ResolveCorpseTraversalHeight(nint actorAddress, Vector3 position) => null;
-    public bool TryStepHeight(nint walker, Vector3 from, Vector3 root, float terrainY, int pathSamples, out float rootY)
-    {
-        rootY = terrainY;
-        return false;
-    }
 }
 
 /// <summary>

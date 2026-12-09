@@ -11,9 +11,8 @@ namespace CombatSimulator.Combat;
 /// plugin's corpse module (<c>Composition/CorpseModule.cs</c>) from the ragdolls. Given to the allies'
 /// controller by constructor (and through it to the battle rules), and to the enemies' feet, in place of
 /// the plugin's methods they were handed before.
-/// <para>It also answers <see cref="ICorpseStepSurface"/> (enemies and allies stepping onto a lying corpse, <see cref="CorpseStep"/>).</para>
 /// </summary>
-public interface ICorpseQuery : ICorpseStepSurface
+public interface ICorpseQuery
 {
     /// <summary>Where a fallen actor's body lies: its ragdoll's pelvis, or null without one.</summary>
     Vector3? BodyPositionOf(nint address);

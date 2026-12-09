@@ -64,8 +64,6 @@ public abstract unsafe class Combatant
     /// and CombatCompanionManager.Crowd).</summary>
     public bool InReach { get; set; }
     public ActorVisualState VisualState { get; set; } = new();
-    /// <summary>Its root held up onto a corpse lying on the ground while the crowd walks it (CombatantController.CorpseStepLift).</summary>
-    public CorpseStep CorpseStep { get; } = new();
 
     // Lifecycle
     public bool IsAlive => State.IsAlive;
