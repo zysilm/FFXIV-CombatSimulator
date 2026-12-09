@@ -1487,6 +1487,40 @@ public partial class MainWindow : IDisposable
             ImGui.TextDisabled("Nothing chosen.");
     }
 
+    // "Off" then one name per weapon type, parallel to WeaponOverrideCatalog.Choices (built once).
+    private string[]? warWeaponNames;
+
+    /// <summary>Weapon override for spawned human-model characters: Off, or one weapon type for all of them.</summary>
+    private void DrawWarWeaponOverride()
+    {
+        var choices = WeaponOverrideCatalog.Choices(dataManager);
+        if (warWeaponNames == null || warWeaponNames.Length != choices.Count + 1)
+        {
+            warWeaponNames = new string[choices.Count + 1];
+            warWeaponNames[0] = "Off";
+            for (var i = 0; i < choices.Count; i++)
+                warWeaponNames[i + 1] = choices[i].CategoryName;
+        }
+
+        var selected = 0;
+        for (var i = 0; i < choices.Count; i++)
+            if (choices[i].CategoryId == config.SpawnWeaponOverride)
+                selected = i + 1;
+
+        ImGui.Spacing();
+        WarLabel("Weapon override");
+        HelpMarker("Off: each spawned character keeps its own weapon.\n" +
+                   "A weapon type: every spawned human-model character gets the weakest weapon of that type " +
+                   "(and fights and stands as its class), even if it had a weapon of its own. " +
+                   "Monsters, beast tribes and characters picked from the field are not changed.");
+        ImGui.SetNextItemWidth(WarFill);
+        if (ImGui.Combo("##warWeapon", ref selected, warWeaponNames, warWeaponNames.Length))
+        {
+            config.SpawnWeaponOverride = selected == 0 ? 0u : choices[selected - 1].CategoryId;
+            config.Save();
+        }
+    }
+
     private void DrawWarSpawnSettings()
     {
         // Which side and how many.
@@ -1561,6 +1595,8 @@ public partial class MainWindow : IDisposable
             HelpMarker("Decided when it is spawned: it walks about where it was put instead of standing, " +
                        "and joins the fight only when your side comes within sight or a neighbour is attacked.");
         }
+
+        DrawWarWeaponOverride();
 
         // Strength + level. The opponents' apply to every enemy: spawned, map-sensed, auto-selected
         // and a profile's. Allies from the catalog have their own.

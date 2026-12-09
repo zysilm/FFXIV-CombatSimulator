@@ -382,6 +382,11 @@
 - [ ] 死亡引导（库 0.1.0-beta.5，未在游戏里看过）→ [RAGDOLL_DEATH_GUIDANCE.md](RAGDOLL_DEATH_GUIDANCE.md) §6：Ragdoll 页签 → Ragdoll Trigger → **Death guidance**。旧配置载入后是 Limp、行为与以前一样，Ragdoll 页签不再有 “Guided Collapse” 折叠栏。选 Hold the legs：日志每具身体一行 `Ragdoll: guidance HoldLegs -> HoldLegs (start Lying, …): N joint(s) held, M body(ies) held to the ground`；躺下的尸体腿型保住、不再慢慢滚成俯 / 仰、不比 Limp 抖；跪 / 蹲结束的死亡动画小腿留在原地，但前折和抖是否难看（离线不过门槛）；踩 / 打 / 踢后 0.3 s 松开、抓起立刻松开；很久以后没有“第二次塌下去”。Auto：日志里每具身体选了哪一档。Knee buckle：延迟 0 时与以前的 “Knee buckle on death” 一样，延迟 3.7 s 时日志是 `-> None`。敌人、队友尸体同样生效，`FrameCost:` 无明显变化。
 - [ ] 库 0.1.0-beta.5：Limp 下布娃娃、抓取、头发、武器照常（回放三模式 97/97、扩展 6/6 已过）。
 
+### 2026-12-09 批次
+
+- [ ] **人类敌人用自己武器的战斗站姿**（分支 `feat/enemy-weapons`）：玩家先换成与敌人武器不同的职业（例：赤魔），用 War Generator 页签 → “2. Spawn it” 生成一个人类模型 NPC（空手的会拿隐形拳套，按格斗家/武僧站）。看它待机/战斗站姿是不是它自己武器的，而不是玩家的。开发版日志每个人类角色一行 `SpawnWeapon: '<名字>' first draw MH=…/…/… (timeline N) OH=… | final MH=… (timeline N) OH=… | ClassJob=… | same weapon at first draw`：first draw 与 final 的武器应相同；如果写着 `DIFFERENT` 或出现 `its weapon was gone from the draw data at the draw` 警告，说明绘制前写入没留住。若武器对了站姿仍是玩家的，说明站姿另有来源（届时再考虑生成后重绘，注意 §3“崩溃分析”里的重绘竞态）。另看：武器照常显示（不隐形、不重复）、生成不崩。
+- [ ] **Weapon override**：War Generator 页签 → “2. Spawn it” → Weapon override 选一个类型（例：Archer's Arm），生成人类模型 NPC：拿最弱的弓（Weathered Shortbow）、按吟游诗人站姿、放弓的技能、远程射箭有箭；死后弓掉落。选 Gladiator's Arm 时左手有盾。原本就有武器的 NPC 也被换掉。日志 `NPC '<名字>': weapon override '<类型>' -> item … MH=… OH=…`。亚人、怪物、野外选中的 NPC 不变；选回 Off 后空手 NPC 仍是拳套。清单见 `dotnet run --project Tests/WeaponOverride -c Release`。
+
 ### 2026-12-08 批次
 
 - [ ] **生成的怪物和野外真怪一样大**（分支 `fix/spawn-scale`）：先关掉 Effects 页签 → NPC Scale，在有同种真怪的地方用战争生成器 / Virtual Enemies 生成它（例：奥尔特罗斯 BNpcBase 3367，Scale 1.7）。开发版日志每生成一个 NPC 约 1.5 s 后有一行 `SpawnScale: '<名字>' base=… model=… go.Scale=… draw.Scale=… cb+2A0=… cb+2A4=… skel=… hitbox=… charData.ModelScale=… bnpcBase.Scale=… | real(sameModel) '<真怪>' … spawn/real=1 MATCH | npcScaleEffect=off`。修好的样子：生成怪 `go.Scale = draw.Scale = bnpcBase.Scale`、`cb+2A4` 与同模型真怪相同（怪物应为 1）、`skel` 与真怪相同、结尾 `MATCH`；旧版预计是 `cb+2A4=1.7`、`skel≈2.89`。附近没有同模型真怪时写 `real(otherModel)`，只能对照字段。人形 BNpc（Type 1/2）也看一眼：`cb+2A4` 由游戏按种族身高算，应与真怪一致。打击距离、碰撞、布娃娃大小随画出的大小走，不应再显得“隔空打”。
