@@ -106,14 +106,15 @@ body over from the death animation. Ragdoll tab, "Ragdoll Trigger", "Ragdoll sta
 | At 90% of the death animation | when nine tenths of it have played |
 | When the body falls fastest | when the pelvis drops at 1.2 m/s or more, or, in a slower fall, once it has lost 30% of its top speed |
 | When the body has landed | when the pelvis has come down a quarter of its height and stopped falling |
-| When the body has stopped moving | once the death animation has moved the body (0.3 m/s or more): on the frame its slowing motion comes down to 0.03 m/s, within the last 2 s of the death animation (0.1 s into the stillness if it stops dead); before that window only the animation ending starts it. With no death animation to time it by: still for 0.3 s |
+| When the body has stopped moving | within the last 2.4 s of the death animation: on the frame the main bones' last large motion (0.3 m/s or more) has died away to under 0.3 m/s with under 2 cm predicted left to go, or at the latest when a slowing motion comes down to 0.03 m/s (0.1 s into the stillness if it stops dead); before that window only the animation ending starts it. With no death animation to time it by: still for 0.3 s |
 
 How fast the body moves is read from its main bones (those with a rigid body, less fingers, toes,
 hair, cloth, soft tissue and weapons), in its own space and per second of the death animation's own
-clock: the speed nine tenths of them are under, so a limb still moving counts. On the two recorded
-deaths this starts physics on the frame the body comes to rest, 16.5 animation frames (0.55 s)
-earlier than the earlier rule, and their slow kneeling phase (0.088 m/s at its slowest, 3.4 s
-before the end) never starts it.
+clock: the speed nine tenths of them are under, so a limb still moving counts. On the three recorded
+deaths this starts physics one or two animation frames after the last large motion (frame 133 of
+the 6.2 s animation, with about 2 cm of its slow ease-out left to the ragdoll), 28 animation frames
+(0.93 s) earlier than the earlier rule, and their slow kneeling phase (0.088 m/s at its slowest,
+3.4 s before the end) never starts it.
 
 The last five also start when the death animation runs out (a death without a fall), fall back on the
 fixed delay when nothing they go by can be read, and never start later than 30 seconds. The
