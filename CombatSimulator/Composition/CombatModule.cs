@@ -168,9 +168,6 @@ internal sealed class CombatModule
             telegraphSystem.IsBusy);
         npcAiController.Crowd = crowdMover;
         companionManager.Crowd = crowdMover;
-        // Both sides step onto corpses lying on the ground by the same rule (CorpseStep).
-        npcAiController.CorpseSteps = corpses;
-        companionManager.CorpseSteps = corpses;
         npcSpawner.Navmesh = vnavmeshIpc;
         // Spawns only where the party can walk to (the plugin's navigation mesh, when it is there).
         npcSpawner.ReachableSpot = point =>
@@ -183,7 +180,6 @@ internal sealed class CombatModule
         };
         npcCorpseFootIkSolver.CorpseSupportHeightProvider = corpses.ResolveCorpseTraversalHeight;
         enemyControlController.FootIkSolver = npcCorpseFootIkSolver;
-        enemyControlController.CorpseSteps = corpses;
         virtualEnemyLookAt = new VirtualEnemyLookAtController(boneTransformService, config, npcSpawner, combatEngine,
             addr => devExperimental.ControlsNpc(addr) || enemyControlController.ControlsNpc(addr),
             log);

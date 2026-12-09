@@ -399,68 +399,6 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
         return best;
     }
 
-    // A walker steps up onto a corpse at most this far (m), times its draw scale (1 to 2); and the look-ahead
-    // (the library) at most about a third of the walker's own height.
-    private const float CorpseStepLimit = 0.65f;
-
-    // CorpseStep: line every 5 s while walkers step onto corpses.
-    private readonly System.Diagnostics.Stopwatch stepReportClock = System.Diagnostics.Stopwatch.StartNew();
-    private readonly HashSet<nint> stepWalkers = new();
-    private float stepHighest;
-
-    /// <summary>
-    /// The root height at which a walker's own lowest colliders rest on a corpse lying on the ground, the highest any
-    /// ragdoll gives (<see cref="ICorpseStepSurface"/>): each ragdoll's look-ahead with the walker's real colliders
-    /// (bone capsules, or exact character collision by its pieces' bounds). A body counts only while it lies low on the
-    /// ground, settled and not held up by a character (the library decides). Nothing without NPC collision.
-    /// </summary>
-    public bool TryStepHeight(nint walker, Vector3 from, Vector3 root, float terrainY, int pathSamples, out float rootY)
-    {
-        rootY = terrainY;
-        if (!config.NpcCollisionActive || walker == nint.Zero)
-            return false;
-        var scale = 1f;
-        var gameObject = (GameObject*)walker;
-        if (gameObject->DrawObject != null)
-        {
-            var s = gameObject->DrawObject->Scale;
-            var max = MathF.Max(s.X, MathF.Max(s.Y, s.Z));
-            if (float.IsFinite(max) && max > 0f) scale = max;
-        }
-        var maxClimb = CorpseStepLimit * Math.Clamp(scale, 1f, 2f);
-        var found = false;
-        var best = terrainY;
-
-        void Ask(RagdollController controller)
-        {
-            if (!controller.IsActive ||
-                !controller.TryPreviewNpcTraversalRootHeight(walker, root, terrainY, maxClimb, out var y, from, pathSamples) ||
-                (found && y <= best))
-                return;
-            best = y;
-            found = true;
-        }
-
-        Ask(ragdollController);
-        foreach (var controller in npcRagdolls.Values)
-            Ask(controller);
-        if (found)
-        {
-            rootY = best;
-            stepWalkers.Add(walker);
-            stepHighest = MathF.Max(stepHighest, best - terrainY);
-        }
-        if (stepReportClock.Elapsed.TotalSeconds >= 5)
-        {
-            stepReportClock.Restart();
-            if (stepWalkers.Count > 0)
-                log.Info($"CorpseStep: {stepWalkers.Count} walker(s) stepped onto lying corpses in the last 5 s; highest step {stepHighest * 100f:F0} cm.");
-            stepWalkers.Clear();
-            stepHighest = 0f;
-        }
-        return found;
-    }
-
     public IReadOnlyList<RagdollController> GetActiveCorpseRagdolls()
     {
         var result = new List<RagdollController>(npcRagdolls.Count + 1);

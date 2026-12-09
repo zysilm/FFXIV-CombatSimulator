@@ -674,10 +674,8 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
             if (npc.BattleChara == null || !crowd.TryGetMotion(npc.Address, out var position, out var velocity))
                 continue;
 
-            // Onto a corpse lying on the ground: up before the legs reach it (the look-ahead), and no lower than the
-            // stance both legs of the foot solver agree on; the same step as the allies'.
-            var footLift = config.NpcCollisionActive ? MathF.Max(0f, world.FootIkPelvisOffset(npc.Address)) : 0f;
-            var lift = CorpseStepLift(npc, position, velocity, config.DefaultNpcHeightOffset, footLift, deltaTime);
+            // Standing on a corpse: the foot solver asks the body up by what both legs agree on.
+            var lift = config.NpcCollisionActive ? MathF.Max(0f, world.FootIkPelvisOffset(npc.Address)) : 0f;
             if (config.NpcCollisionActive)
                 world.ReportFootIkRootLift(npc.Address, lift);
             position.Y += lift + config.DefaultNpcHeightOffset;

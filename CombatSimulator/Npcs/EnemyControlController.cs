@@ -94,8 +94,7 @@ public unsafe partial class EnemyControlController : IDisposable
     private uint EnemyControlEntityId;
     private nint controlledAddress;
     private Npcs.SimulatedNpc? controlledNpc; // the enemy taken over (its AI skips it while held)
-    // The controlled creature held up onto a corpse lying on the ground (the AI's rule, Combat/CorpseStep.cs).
-    private readonly Combat.CorpseStep corpseStep = new();
+    private bool corpseTraversalSupportActive;
 
     private float yaw;
     private float posX, posY, posZ;
@@ -104,12 +103,11 @@ public unsafe partial class EnemyControlController : IDisposable
     private bool lastMovementActive;
     private readonly ActorVisualState visualState = new();
     // Same per-leg solver NpcAiController uses. When it has bones resolved for the controlled
-    // creature, it bends the affected leg(s) onto a corpse, and the stance both legs agree on is one
-    // input of the root's corpse step (the larger of it and the look-ahead, not their sum). Null (or
-    // unresolved bones, e.g. a non-humanoid creature): the look-ahead alone.
+    // creature, it owns bending the affected leg(s) onto a corpse and root height below skips its
+    // own corpse query entirely — otherwise both would react to the same contact and the whole
+    // body would still lift on top of the leg bend. Null (or unresolved bones, e.g. a non-humanoid
+    // creature) falls back to the existing capsule-based root handling unchanged.
     public NpcCorpseFootIkSolver? FootIkSolver { get; set; }
-    /// <summary>The corpses the controlled creature may step onto (the plugin's corpse module); null: none.</summary>
-    public Combat.ICorpseStepSurface? CorpseSteps { get; set; }
     private bool lastLoggedLegIkHandlesCorpse;
 
     private const string GrabAttackLoopKey = "normal/aettouch_loop";
@@ -241,7 +239,7 @@ public unsafe partial class EnemyControlController : IDisposable
     private void BeginControl(Vector3 pos, float rot)
     {
         posX = pos.X; posY = pos.Y; posZ = pos.Z; yaw = rot;
-        corpseStep.Clear();
+        corpseTraversalSupportActive = false;
         // Block the game from moving the actor so our writes win.
         movementBlock.AddApproachNpc(controlledAddress);
         // Camera follow is submitted per-frame in OnUpdate per the remembered preference
@@ -368,12 +366,18 @@ public unsafe partial class EnemyControlController : IDisposable
         if ((ExternalControlActive && !ExternalManualControlActive) || config.EnemyControlGroundWalk)
         {
             // Map collision/navmesh cannot see the separate BEPU ragdoll simulation. Resolve the
-            // terrain first; a corpse lying on the ground is stepped onto by the same rule as the AI's
-            // enemies and allies (CorpseStep): up before the legs reach it, by the creature's real
-            // colliders, and never onto a body that is falling or that it carries.
+            // terrain first, then explicitly treat the player's structural ragdoll bodies as a
+            // walkable surface. Kinematic NPC collision only pushes the corpse; it can never lift
+            // this manually positioned actor by itself.
             var terrainY = SnapToFloor(posX, posY, posZ);
-            // A humanoid creature's legs bend onto the corpse via FootIkSolver; the stance both legs agree
-            // on is held to the same rule (only while walking or already up).
+            var visualScale = GetVisualScale(obj);
+            var maxClimb = 0.65f * MathF.Max(1f, visualScale);
+            var desiredY = terrainY;
+            // A humanoid creature's legs already bend onto the corpse via FootIkSolver — root only
+            // takes the shared part of that correction (see GetPelvisOffset) instead of separately
+            // deciding whether/how much to rise, so the two don't double-react to the same contact.
+            // Non-humanoid creatures (no resolvable leg bones) still rely on the capsule-based query
+            // entirely, unchanged.
             var legIkHandlesCorpse = allowCorpseTraversal &&
                                      FootIkSolver?.IsSupported(controlledAddress) == true;
             if (legIkHandlesCorpse != lastLoggedLegIkHandlesCorpse)
@@ -382,23 +386,54 @@ public unsafe partial class EnemyControlController : IDisposable
                 lastLoggedLegIkHandlesCorpse = legIkHandlesCorpse;
             }
 
-            var lift = 0f;
-            if (allowCorpseTraversal)
+            bool hasCorpseSupport;
+            if (legIkHandlesCorpse)
             {
-                var footLift = legIkHandlesCorpse ? MathF.Max(0f, FootIkSolver!.GetPelvisOffset(controlledAddress)) : 0f;
-                var velocity = new Vector3(posX - oldPos.X, 0f, posZ - oldPos.Z) / dt;
-                lift = corpseStep.Update(CorpseSteps, controlledAddress, new Vector3(posX, terrainY, posZ), velocity, 0f, footLift, dt);
+                var pelvisOffset = FootIkSolver!.GetPelvisOffset(controlledAddress);
+                desiredY = terrainY + pelvisOffset;
+                hasCorpseSupport = pelvisOffset > 0.0001f;
             }
             else
-                corpseStep.Clear();
-            posY = terrainY + lift;
+            {
+                hasCorpseSupport = allowCorpseTraversal &&
+                    playerRagdoll.TryGetNpcTraversalRootHeight(
+                        controlledAddress, new Vector3(posX, posY, posZ), terrainY, maxClimb, out desiredY);
+            }
+
+            if (hasCorpseSupport)
+            {
+                // The ragdoll query returns a unilateral support plane: while the same physical
+                // foot/body contact remains under the creature it does not feed the corpse's
+                // compression/rebound back into root height. The corpse still receives the real
+                // kinematic collision and visibly yields; only the controller feedback is removed.
+                var fallScale = MathF.Max(1f, visualScale);
+                var maxFall = MathF.Max(0.02f * fallScale, 1.5f * fallScale * dt);
+                // Initial acquisition must clear the corpse immediately. A genuine handoff to a
+                // higher volume rises at a bounded rate; downward travel is reserved for walk-off.
+                var maxRise = MathF.Max(0.03f * fallScale, 4.5f * fallScale * dt);
+                posY = desiredY > posY
+                    ? corpseTraversalSupportActive ? MathF.Min(desiredY, posY + maxRise) : desiredY
+                    : MathF.Max(desiredY, posY - maxFall);
+                corpseTraversalSupportActive = true;
+            }
+            else if (corpseTraversalSupportActive && posY > terrainY + 0.001f)
+            {
+                var maxFall = MathF.Max(0.04f, 4.5f * dt);
+                posY = MathF.Max(terrainY, posY - maxFall);
+                corpseTraversalSupportActive = posY > terrainY + 0.001f;
+            }
+            else
+            {
+                posY = terrainY;
+                corpseTraversalSupportActive = false;
+            }
             // The feet are measured on the root height decided here; the solver needs that lift to
             // report a stance height that does not shrink by what the root just rose (see ReportRootLift).
-            FootIkSolver?.ReportRootLift(controlledAddress, lift);
+            FootIkSolver?.ReportRootLift(controlledAddress, posY - terrainY);
         }
         else
         {
-            corpseStep.Clear();
+            corpseTraversalSupportActive = false;
             FootIkSolver?.ReportRootLift(controlledAddress, 0f);
             // ── Vertical: keyboard Q/E + gamepad D-pad up/down. Any height, but not below ground. ──
             var up = 0f;
