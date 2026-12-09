@@ -17,7 +17,7 @@
   - `DeathShotDamping.cs`：`IDeathShotWorld`（地面 / 水面 / 遮挡三个查询）、`DeathShotMath`（角度、临界阻尼弹簧）、`SettleDetector`。
   - `DeathShotSolver.cs`：`DeathShotInput` / `DeathShotOutput` / `DeathShotSolver`（`DeathShotInput.Follow`：§5.2）。
   - `DeathShotTransition.cs`：`DeathShotTransition`（Default / Follow / Zoom / Zoom follow）、`DeathShotTransitions`（下拉、`Of`：已删除的旧值读成 Default；`Follows` / `Zooms`：哪些带着身体走、哪些变焦）。
-  - `DeathShotZoom.cs`：死亡过渡 Zoom / Zoom follow 的变焦（§5.3、§5.4）：Default / Follow 的位姿不动，只按头顶到膝盖（档案要求时到脚，`ZoomSpan.HeadToFeet`）算镜头焦距。
+  - `DeathShotZoom.cs`：死亡过渡 Zoom / Zoom follow 的变焦（§5.3、§5.4）：Default / Follow 的眼位不动，按头顶到膝盖（档案要求时到脚，`ZoomSpan.HeadToFeet`）算镜头焦距；五个 close 档另外从眼位把视线转到头顶—膝盖这一段上（`DeathShotZoom.Aims`、`LookAt`，§5.3 “close 档转向”）。
 - `Tests/RagdollReplay/TrajectoryExport.cs`：只读的轨迹导出。
 - `CombatSimulator/Camera/DeathShotDirector.cs`：运行时（§9）——读骨骼 / 布娃娃刚体、用游戏的射线回答 `IDeathShotWorld`、把位姿和 FoV 交给游戏、玩家的环绕和滚轮、日志。自己判断什么时候跑（只在 Duel 模式，§9.1）。
 - `Tests/DeathShots/`：单元检查、指标对照、接触表、单次探查。
@@ -230,13 +230,42 @@ Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTrans
 
 用户：“以 Default 为基础……尽量缩放到能看清整个头顶到膝盖……不要位移，要缩放。太远会自动拉近。”只框玩家自己，不管敌人。
 
-- **镜头位置就是 Default**：求解器照 Default 跑（`Follow = false`），眼位和注视点原样交给游戏，逐位相同；**只换镜头焦距**（`DeathShotZoom`，`CombatSimulator/Camera/DeathShots/DeathShotZoom.cs`，不碰游戏，`Tests/DeathShots` 链接同一份）。存的数字 5（Default 0、Follow 4 不变，1–3 不复用）；已存的设置不受影响，新装默认仍是 Follow。
-- **目标**：从 Default 这一帧的位姿看过去，让头顶（`j_kao` 沿颈向外 0.18 m × 体型，与求解器相同）和两膝（`j_asi_b_l / r`；录像里大腿 `j_asi_a→b` 0.41 m、`b→c` 只有 7 cm，`b` 是膝关节）都落在画面安全框 0.85 以内的最窄镜头——上下按画面高、左右按画面宽（16:9）各算一次取大的。躺着的身体按骨骼的实际投影算，不按站立高度。变焦以视轴为中心（相机不动），所以身体偏在画面一边时（Ground line 把身体放在底边）只能拉近到最远那一点碰到安全框为止。档案可以改成框头顶到两脚（`j_asi_d_l / r`；`ShotRecipe.ZoomSpan = HeadToFeet`，框进档案自己的安全框而不是 0.85；现在只有 Low-mid full body，§4 2026-12-06 晚）。
+- **镜头位置就是 Default**：求解器照 Default 跑（`Follow = false`），眼位和注视点原样交给游戏，逐位相同；**只换镜头焦距**（close 档另外转视线，眼位仍逐位相同：见下面“close 档转向”）（`DeathShotZoom`，`CombatSimulator/Camera/DeathShots/DeathShotZoom.cs`，不碰游戏，`Tests/DeathShots` 链接同一份）。存的数字 5（Default 0、Follow 4 不变，1–3 不复用）；已存的设置不受影响，新装默认仍是 Follow。
+- **目标**：从 Default 这一帧的位姿看过去，让头顶（`j_kao` 沿颈向外 0.18 m × 体型，与求解器相同）和两膝（`j_asi_b_l / r`；录像里大腿 `j_asi_a→b` 0.41 m、`b→c` 只有 7 cm，`b` 是膝关节）都落在画面安全框 0.85 以内的最窄镜头——上下按画面高、左右按画面宽（16:9）各算一次取大的。躺着的身体按骨骼的实际投影算，不按站立高度。变焦以视轴为中心（相机不动），所以身体偏在画面一边时（Ground line 把身体放在底边）只能拉近到最远那一点碰到安全框为止（全身档如此；五个 close 档 2026-12-09 起另外把视线转到这一段上，见下面“close 档转向”）。档案可以改成框头顶到两脚（`j_asi_d_l / r`；`ShotRecipe.ZoomSpan = HeadToFeet`，框进档案自己的安全框而不是 0.85；现在只有 Low-mid full body，§4 2026-12-06 晚）。
 - **上下限**：最窄 **15°**（垂直视角）。再窄画面会把尸体和相机弹簧的每一点抖动都放大、透视压扁成长焦感；15° 时 5 m 外（远的战斗相机）的头顶到膝盖（约 1.1 m）仍在画面里。最宽 = Default 这一帧镜头的 **×1.35**（按 tan(半视角)；35.5° → 46.9°），与求解器视线被墙挡、收近时放宽镜头用的上限相同（`MaxFovWiden`）：身体比画面还大（站着 / 跪着时的 close 档）时允许放宽到能装下头顶到膝盖，但不会比 Default 宽太多，近距离广角的变形不出这个范围。
 - **平滑**：变焦存为相对 Default 镜头的偏移（在 ln tan(半视角) 空间里：同样一步在任何焦距下是同样比例的大小变化）。偏移走临界阻尼弹簧 **0.5 s**，自己的转速 **≤ 15°/s**（每帧硬限，开始的 0.6 s 内线性放开）；目标离开 **2 %** 的死区才响应（抽动的尸体不让镜头“呼吸”），身体静止后死区关闭、精确对准。Default 自己的镜头变化（从战斗相机的焦距缓进、被墙挡时放宽）直接透过。开始那一帧偏移为 0，就是战斗相机的焦距：没有硬切。
 - **读不到 / 估不了**：膝盖骨骼从没读到过、任何一点在眼睛后面或太近（< 0.1 m）——目标就是 Default 的焦距，偏移缓回 0；从头到尾读不到时输出与 Default **逐位相同**。
 - **停稳以后：保持变焦后的取景，不回到档案自己的焦距**。“过渡”管的是从战斗到死亡镜头的整个画面，静止后看得最久的那一幅正是要框头顶到膝盖的那一幅；倒下时拉近、躺下后又放回去，等于把同一个变化做两遍。档案自己的慢推近（8 s 内近 12%）保留：静止时按“没有推近”的位姿算目标，所以推近照样读得出是推近；推近到头顶或膝盖离边缘 0.92 时，变焦不再跟着变窄（`PushInSafeFrame`），不出画。
 - 滚轮：目标焦距 × 滚轮的倍数（滚远 = 更宽），所以滚轮仍然改远近。被抓起时同样框头顶到膝盖（被抓机位把头顶放在画面高 91%，变焦以视轴为中心，所以基本只会放宽）。
+
+**close 档转向（2026-12-09，用户：close 档只有从头 / 脚那一端看才拉得近）**。适用：`ZoomSpan.HeadToKnees` 且主体是全身的档案 = Low close、Low-mid close、Mid close、High close、Ground line close（`DeathShotZoom.Aims`）。全身档（`HeadToFeet`）、被抓的两个机位、Default / Follow 不变。
+
+- **原因（已核实）**：上面那条“变焦以视轴为中心”。close 档的注视点是全身的中心（髋附近，§4 2026-12-06 夜），`Raw()` 取头顶、两膝离画面中心的最大偏移、对称地贴合。从侧面看，头顶离中心约 0.9 m、膝盖约 0.45 m，镜头只能收到 ±0.9 m——几乎还是全身，看起来和 full body 一样；从头 / 脚那一端看三点都在视轴附近，所以拉得近。Ground line close 把身体放在底边（`Anchor = Lowest`），离轴更远，几乎拉不近。离线（合成躺地、Low-mid close、侧面 90°）：头顶到边缘 0.92、膝盖只到 0.40，头→膝只占画面宽 0.66。
+- **做法**：眼位仍是 Default / Follow 的（逐位相同），**视线从眼位转过去**：注视点从 Default 的注视点移向头顶—膝盖这一段在画面里的中点，镜头按这一段贴合进安全框 0.85，所以从任何方位看头顶到膝盖都填满安全框。转向存为 Default 视线的偏移（眼前一个单位的平面里、Default 自己的坐标系；Default 的视线变化直接透过），和镜头**同一套平滑**：临界阻尼弹簧 0.5 s、自己的转速 ≤ 15°/s（每帧硬限，开始 0.6 s 内线性放开）、目标离开死区（半个画面高的 2%）才响应、身体静止后死区关闭并保持；开始那一帧偏移为 0（无跳）。转角上限 30°。注视点仍在 Default 注视点到眼位的距离上（只换方向）。
+  - 目标方向几次迭代求出（透视下转动让各点移动不均）：居中档让这一段的投影中点落在视轴上；镜头目标从**当前已平滑的**视线算（转向还没到位时镜头不会先收紧把膝盖切出画）。
+  - **Ground line close 保持构图**：这一段的最低点（每点减去求解器的半径：膝盖 0.10 m × 体型、头顶 0.05 m，≈ 地面线）放在画面高 4%（`AnchorAt`），这一段占其上方 70%（`AnchorSpan`），左右居中、不出安全框；镜头被 15° 下限卡住时仍按 4% 放底边，这一段占得少一些。
+  - **退到大腿中部**：只有头顶到膝盖在最宽镜头（Default 的 ×1.35）下也装不下（按没有推近的距离算），或膝盖在眼睛后面时，才改框头顶到大腿中部（膝盖与 `j_kosi` 的中点）；装得下（留 5% 余量）后回到膝盖。默认从不用大腿中部。膝盖读不到 → 与原来完全相同（不转、镜头是 Default 的，逐位相同）。
+  - **墙**：求解器只保证“主体中心 → 眼位”这条线不被挡（被挡就沿线收近，§5 第 6 步）。转过去的视线可能擦过那面墙，所以每帧再问一条射线：这一段的中点 → 眼位被挡、挡面不朝上（墙；朝上 45° 内的是地面起伏，和求解器一样放过），而 Default 的注视点 → 眼位不被挡时，放弃转向（目标回 0，按同样的平滑转回 Default 的视线；日志 `turning back: a wall stands in that view`）。射线每帧 +1（被挡时 +2）。眼位没动，所以相机碰撞、地面净空、贴地都不受影响。
+  - 滚轮、推近、上下限照旧：目标焦距 × 滚轮；静止推近时按“没有推近”算、最近到 0.92；15° / ×1.35 不变。玩家左右环绕时 Default 的视线带着偏移一起转，目标随身体在画面里的位置变化、按 15°/s 跟上。
+- **离线**（`Tests/DeathShots -- closeaim`；合成静止身体、参考体型、平地，Zoom follow，相机从 2.2 m 外起，12 s 后（推近完成））。before = 原来的变焦（以 Follow 注视点为中心，静止时的目标），after = 转向。H / W = 头顶到膝盖占画面高 / 宽，头 / 膝 = 离边缘（1 = 边缘），镜头为垂直视角，位移 = 注视点移动 m / 转角 °。Low-mid close：
+
+  | 姿势 | 方位 | before H / W，头 / 膝，镜头 | after H / W，头 / 膝，镜头，位移 |
+  |---|---|---|---|
+  | 仰躺 | 0°（头端） | 0.54 / 0.10，0.92 / 0.17，34.0° | 0.92 / 0.17，0.92 / 0.92，20.2°，0.17 m / 6.4° |
+  | 仰躺 | 45° | 0.21 / 0.61，0.92 / 0.29，36.3° | 0.26 / 0.92，0.92 / 0.92，23.8°，0.26 m / 9.4° |
+  | 仰躺 | 90°（侧面） | 0.04 / 0.66，0.92 / 0.40，31.7° | 0.05 / **0.92**，0.92 / 0.92，**22.6°**，0.20 m / 6.7° |
+  | 仰躺 | 180°（脚端） | 0.48 / 0.32，0.57 / 0.39，15.0° | 0.48 / 0.32，0.48 / 0.48，15.0°，0.02 m / 0.7° |
+  | 俯卧 | 90° | 0.04 / 0.66，0.92 / 0.40，31.7° | 0.09 / 0.92，0.92 / 0.92，22.6°，0.20 m / 6.8° |
+  | 侧躺 | 90° | 0.21 / 0.65，0.92 / 0.38，33.2° | 0.31 / 0.92，0.92 / 0.92，23.4°，0.21 m / 7.3° |
+  | 蜷缩侧躺 | 90° | 0.37 / 0.66，0.92 / 0.43，32.0° | 0.55 / 0.92，0.92 / 0.92，22.8°，0.14 m / 6.9° |
+  | 蜷缩侧躺 | 135° | 0.63 / 0.43，0.92 / 0.75，20.0° | 0.86 / 0.57，0.57 / 0.86，15.0°，0.17 m / 8.6° |
+
+  其余 close 档同样（Low / Mid / High close 的数字与 Low-mid 相近：侧面 31.6–33.2° → 22.5–23.4°，头 / 膝都到 0.92；头端（仰 / 俯 / 侧躺）24–35° → 15–25°）。**Ground line close**（仰躺）：侧面 35.6° → 21.0°，W 0.51 → 0.85；45° 36.9° → 21.4°；头端 / 135° / 脚端 33–38° → 15°（下限）；膝盖关节在画面高 14–27%（它们下面的地面线在 4%），头顶最高到 74%，三点都不出安全框（≤ 0.85）。门槛（全部通过）：每个 close × 4 个姿势 × 5 个方位转向后头顶和膝盖都在画面里（最大 0.92）；居中档最远的那点在 0.85–0.92（或镜头在 15°）；头顶到膝盖在最宽镜头下也装不下（站着的身体，1.4 m）→ 大腿中部、在画面里，3 m 时回到膝盖；转过去的视线被墙挡而 Default 的不被挡 → 不转（注视点逐位等于 Default）；膝盖读不到 → 注视点和镜头逐位等于 Default。
+  - **15° 下限**：从脚那一端（以及侧躺 / 蜷缩时的头端）看，close 档在约 1.9 m 处 15° 仍收不紧，头顶到膝盖只到边缘的 0.47–0.74（转向前也是 15°，没有变化）。要更紧只能放开下限或让眼位靠近，这不在这次改动里。
+  - 滚轮（Low-mid close、仰躺、侧面）：×0.7 / ×1 / ×1.5 时最远点到边缘 1.21 / 0.92 / 0.61——与转向前相同（滚轮同时改眼位距离和镜头）。
+- **录像**（97 条 × 16 个起始相机，无输入；`zoom`）：Zoom follow 时头顶和两膝都在画面里 Ground line close 91.2 → **98.9**%、Low close 94.8 → 97.9%、Low-mid close 94.6 → 98.1%、Mid close 95.5 → 98.0%、High close 96.2 → 97.6%；静止时头→膝占画面高 0.157 → 0.299、0.270 → 0.375、0.333 → 0.452、0.378 → 0.505、0.500 → 0.644。躺地静止、按方位（`compare`，Zoom follow 镜头 °，0 / 45 / 90 / 135 / 180°）：Low-mid close 31.3 / 33.7 / 31.0 / 19.7 / 16.8 → 19.7 / 21.6 / 21.9 / 16.4 / 15.3；Ground line close 39.4 / 39.0 / 37.3 / 34.4 / 31.6 → 19.5 / 21.2 / 21.5 / 16.7 / 16.5。转角平均 5–10°（倒下时更大，偶尔顶到 30° 上限），最快 14.6°/s；注视点最多移开约 1.0 m（倒下途中）。门槛：眼位每帧逐位等于 Default / Follow；转速 ≤ 15°/s（+1%）；其余 §5.3 / §5.4 门槛不变，全部通过。
+- **不变的**：`hash --against`：Default、Follow 各 15520 / 15520 逐位相同；Zoom、Zoom follow 下五个全身档 7760 / 7760 逐位相同，只有五个 close 档变了。
+- 日志：Zoom 的状态里加 `view turned N° onto the span (look-at moved M m)`，退到大腿中部时 `, to mid-thigh (the knees do not fit)`，墙挡时 `, turning back: a wall stands in that view`；开始一行写 `(a close: the view also turns from the eye onto the head-to-knees span)`。
 
 **日志**（以 `DuelCam: transition=Zoom` 开头）：开始一行在镜头第一帧写（这时才知道身体要多大的镜头）：`transition=Zoom — … only the lens changes: it zooms to fit the body from the top of the head to the knees into 0.85 of the frame (lens 15° at the narrowest, at most ×1.35 of the shot's own; spring 0.5 s, at most 15°/s). Now: lens A° → target B° (the shot's own C°), head top to knees N% of the frame's height, reaching M% of the way to the edge.`；身体不静止时每秒一行 `transition=Zoom T s — lens A° → target B° (…), head top to knees N% …; lens X–Y° in the last second, head top to knees N% of the frame's height on average.`；静止时一行 `the body rests at T s — … ; lens … → target …`。5 s 汇总的 `lens` 是实际交出的镜头，后面带 `(zoomed; the shot's own C°)`。膝盖读不到时写 `head top or knees not readable: the shot's own lens`。
 
@@ -271,7 +300,7 @@ Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTrans
 
 读表：
 - Zoom 做的主要是**把出画的头顶 / 膝盖收进画面**（三点在画面里：合计 65.7% → 80.1%，静止 65.0% → 86.0%），以及**把小的身体拉近**（Low full body 静止镜头 35.6° → 26.7°，画面内跨度 0.193 → 0.270）。close 档拍髋到胸、1.25 m，头顶到膝盖本来就装不下，Zoom 在这些档案上多半是放宽（Ground line close 静止平均 35.5° → 40.2°、Mid / High close 也放宽），画面内跨度大致不变——这是“头顶到膝盖都看得见”和“不比 Default 宽太多”之间的取舍。
-- **用户的设置（Ground line close）**：倒下时（尤其远机位开始）会先拉近，静止后通常比 Default 略宽（约 40°），换来静止时头顶和两膝都在画面里 55.9% → 90.2%。身体贴在画面底边，以视轴为中心的变焦拉不近：要更近只能移动相机，这不在这个选项里。
+- **用户的设置（Ground line close）**：倒下时（尤其远机位开始）会先拉近，静止后通常比 Default 略宽（约 40°），换来静止时头顶和两膝都在画面里 55.9% → 90.2%。身体贴在画面底边，以视轴为中心的变焦拉不近：要更近只能移动相机，这不在这个选项里。（2026-12-09 起 close 档从眼位转向头顶—膝盖这一段，Ground line close 静止约 40° → 15–21°，见上面“close 档转向”；这一段的表是那之前量的。）
 - 代价：镜头角加速度 p99 13–17 → 58–72°/s²、每分钟反向 0 → 1–3 次（Default 的镜头几乎不动）；自转最快 15.0°/s，没有一帧跳。
 - 门槛（每个档案一行，全部通过）：眼位 / 注视点每帧与 Default 逐位相同；镜头 ≥ 15°；自转 ≤ 15°/s（+1%）；没有跳、硬切不比 Default 多；画面内跨度不比 Default 少 0.01 以上；三点在画面里不比 Default 低 1 个点以上。
 - 合成倒下（平地、8 个方位 × 起始 2.2 / 3.4 m、6 个档案）：三点在画面里 Default → Zoom：僵直向前 88.1 → 96.3%、向后 88.3 → 96.4%、先跪再扑倒 70.0 → 89.9%、原地瘫倒 97.1 → 98.3%、被击飞 81.3 → 88.0%、抽动 92.4 → 95.3%；静止时 90–100% → 92–100%。
@@ -282,7 +311,7 @@ Duel Camera 折叠栏的下拉 **Death transition**（设置 `DuelDeathShotTrans
 
 - **镜头位置就是 Follow**：求解器照 Follow 跑（`Follow = true`，§5.2），眼位和注视点原样交给游戏，逐位相同；焦距用 **同一个** `DeathShotZoom`（§5.3），只是喂给它的是 Follow 的输出（它的位姿、焦距、推近）而不是 Default 的。没有第二份代码：导演里 `DeathShotTransitions.Follows(t)` 决定求解器带不带着身体走（Follow、Zoom follow），`Zooms(t)` 决定交不交出变焦的镜头（Zoom、Zoom follow）。存的数字 **6**（Default 0、Follow 4、Zoom 5 不变；1–3 不复用；7 及以上未知、读成 Default）；已存的设置不受影响，新装默认仍是 Follow。
 - **平滑参数不单独调**（弹簧 0.5 s、≤ 15°/s、死区 2%，与 Zoom 相同）。担心的是 Follow 把主体跟得更紧，变焦目标会变得更快。录像上并没有：目标自己的转速 p99 112.8 vs Zoom 110.8°/s，镜头落后目标（变焦空间）平均 0.118 vs 0.120，顶到 15°/s 上限的帧 0.4% vs 0.9%，镜头角加速度 p99 61 vs 68°/s²、每分钟反向 1.9 vs 2.3——Follow 让身体待在画面里该在的位置，目标反而更稳。唯一的反例是合成的“原地瘫倒”：Ground line 两档、身体躺下后 Follow 的眼位继续往近处收（1.8–2.8 s），身体在画面里变大、目标要放宽，0.5 s 的弹簧落后约 6°，头顶或膝盖出画约 0.8 s（三点在画面里 Follow 100% → Zoom follow 98.2%；Default → Zoom 是 97.1 → 98.3%）。试过只把“放宽”方向的弹簧改快（Zoom follow 专用）：0.35 s 时这一项回到 99.1%、录像三点在画面里 82.0 → 83.3%，但录像镜头角加速度 p99 61 → 73°/s²、每分钟反向 1.9 → 2.8，比 Zoom 还抖；0.25 s 更抖（抽动的尸体每分钟反向 2.4）。放宽上限改 25°/s 没有作用（落后的是弹簧，不是上限）。所以保持与 Zoom 相同；这是体验上的取舍，用户若觉得“出画”比“抖”更难看，再给 Zoom follow 单开放宽弹簧。
-- 其余同 Zoom（§5.3）：上下限 15° / ×1.35、读不到膝盖时逐位等于 Follow 的镜头、静止后保持变焦取景、推近、滚轮、被抓。
+- 其余同 Zoom（§5.3）：上下限 15° / ×1.35、读不到膝盖时逐位等于 Follow 的镜头、静止后保持变焦取景、推近、滚轮、被抓。五个 close 档的转向（§5.3 “close 档转向”，2026-12-09）也一样：眼位逐位是 Follow 的，视线从那里转到头顶—膝盖这一段上；下面的表是那之前量的。
 
 **日志**（以 `DuelCam: transition=Zoom follow` 开头）：开始一行同 Zoom，写的是 `exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over 0.08 s; not at rest, not while grabbed), only the lens changes: …`；身体不静止时每秒一行是 Zoom 那行后面接上 Follow 那行的数：`transition=Zoom follow T s — lens A° → target B° (…), head top to knees N% …; lens X–Y° in the last second, head top to knees N% of the frame's height on average; look-at M m off the shot's subject on average in the last second, at most X m; eye at most E m off its goal; carried C m with the body.`；静止一行同 Zoom（含注视点平均 / 最大落后）。5 s 汇总的 `lens` 同 Zoom，带 `(zoomed; the shot's own C°)`。
 

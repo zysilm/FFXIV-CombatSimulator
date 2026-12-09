@@ -100,8 +100,9 @@ internal static class Runners
             cams[i] = new Cam
             {
                 Azimuth = o.Azimuth, UserYaw = yaw?.Invoke(f.Time) ?? 0f, Grabbed = o.Grabbed, RecallOffset = o.RecallOffset, Recalling = o.Recalling,
-                Eye = o.Eye, LookAt = o.LookAt,
-                Fov = lens?.Step(o, points, kneeL >= 0 ? f.Runtime[kneeL] : null, kneeR >= 0 ? f.Runtime[kneeR] : null, solver.BodyScale, Aspect, 1f, f.Dt) ?? o.Fov,
+                // (Zoom / Zoom follow: a close also turns the view onto the head-to-knees span; the eye is the solver's.)
+                Fov = lens?.Step(o, points, kneeL >= 0 ? f.Runtime[kneeL] : null, kneeR >= 0 ? f.Runtime[kneeR] : null, solver.BodyScale, Aspect, 1f, f.Dt, world) ?? o.Fov,
+                Eye = o.Eye, LookAt = lens?.LookAt ?? o.LookAt,
                 OwnFov = o.Fov, Cut = o.Cut, BaseEye = o.BaseEye, GoalEye = o.GoalEye, GoalLookAt = o.GoalLookAt,
                 Holding = o.Holding, LookLag = o.LookLag, Carried = o.Carried, PulledIn = o.PulledIn, HasDiagnostics = true, Pose = o.Pose, Shot = o.Shot,
                 ShotChanges = o.ShotChanges, Pops = o.TerrainPops, PushIn = o.PushIn,
