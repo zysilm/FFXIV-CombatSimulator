@@ -13,6 +13,7 @@
     <Compile Include="../../CombatSimulator/Animation/ModelGeometryData.cs" Link="Production/ModelGeometryData.cs" />
     <Compile Include="../../CombatSimulator/Animation/RenderedGeometryDecoder.cs" Link="Production/RenderedGeometryDecoder.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentRegionWeights.cs" Link="Production/GarmentRegionWeights.cs" />
+    <Compile Include="../../CombatSimulator/Animation/GarmentMeshConstraints.cs" Link="Production/GarmentMeshConstraints.cs" />
     <Compile Include="../RagdollHullFit/Skeleton.cs" Link="Shared/Skeleton.cs" />
     <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>
     <Reference Include="InteropGenerator.Runtime"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/InteropGenerator.Runtime.dll</HintPath></Reference>

@@ -799,7 +799,7 @@ internal sealed unsafe partial class FfxivMeshSource
         }
     }
 
-    private static Matrix4x4 QsToMatrix(HkQsTransform transform)
+    internal static Matrix4x4 QsToMatrix(HkQsTransform transform)
         => QsToMatrix(System.Runtime.CompilerServices.Unsafe.As<HkQsTransform, BoneQs>(ref transform));
 
     private static string ReadNullTerminatedString(byte[] strings, uint offset)

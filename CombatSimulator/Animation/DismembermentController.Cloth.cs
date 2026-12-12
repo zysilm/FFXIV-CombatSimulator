@@ -1,0 +1,163 @@
+// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+using System;
+using System.Numerics;
+using AdvancedRagdoll.Attachment;
+using static CombatSimulator.Animation.Hosting.FfxivMeshSource;
+
+namespace CombatSimulator.Animation;
+
+public unsafe partial class DismembermentController
+{
+    private struct ClothBinding
+    {
+        public int Index, Part, Anchor, Link;
+        public string Name;
+        public Matrix4x4 InverseRest, FromWorld;
+    }
+
+    private float[] BindCloth(SkeletonAccess skel, GarmentRig rig, string[] names)
+    {
+        if (!RagdollController.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(0, skel), out var rest))
+            throw new InvalidOperationException("No reference pose");
+        var skeleton = skel.CharBase->Skeleton;
+        var mobility = new float[names.Length];
+        rig.ClothBones = new ClothBinding[names.Length];
+        for (int i=0;i<names.Length;i++)
+        {
+            var name = names[i];
+            int b = boneService.ResolveBoneIndex(skel,name);
+            ref var bind = ref rig.ClothBones[i];
+            bind.Name = name;
+            bind.Index = -1;
+            mobility[i] = 1;
+            if ((uint)b >= rest.Length || !Matrix4x4.Invert(rest[b],out bind.InverseRest)) continue;
+            bind.Index = b;
+            if (name.StartsWith("j_ex_",StringComparison.Ordinal) || name.StartsWith("j_sk_",StringComparison.Ordinal)) continue;
+            mobility[i] = rig.Bodies.Exists(rb=>rb.Pinned && rb.BoneIndex==b) ? .06f : .45f;
+        }
+        // A clothing-only partial may no longer exist on the undressed source.
+        // Bind it to the clone's connection in both reference and current space.
+        for (int ps=1;ps<skeleton->PartialSkeletonCount;ps++)
+        {
+            var part = &skeleton->PartialSkeletons[ps];
+            var pose = part->GetHavokPose(0);
+            int anchor = part->ConnectedParentBoneIndex, link = part->ConnectedBoneIndex;
+            if (pose==null || pose->Skeleton==null || (uint)anchor>=rest.Length) continue;
+            var h = pose->Skeleton;
+            int n = h->Bones.Length;
+            if (n>4096 || (uint)link>=n || h->ParentIndices.Length<n || h->ReferencePose.Length<n ||
+                h->Bones[link].Name.String!=BoneName(skel,anchor)) continue;
+            var local = new Matrix4x4[n];
+            bool valid = true;
+            for (int j=0;j<n;j++)
+            {
+                int parent = h->ParentIndices[j];
+                if (parent>=j) { valid=false; break; }
+                local[j] = QsToMatrix(h->ReferencePose.Data[j]);
+                if (parent>=0) local[j] *= local[parent];
+            }
+            if (!valid || !Matrix4x4.Invert(local[link],out var inv)) continue;
+            for (int j=0;j<n;j++)
+            {
+                int i = Array.IndexOf(names,h->Bones[j].Name.String);
+                if (i<0 || j==link || rig.ClothBones[i].Index>=0) continue;
+                ref var bind = ref rig.ClothBones[i];
+                if (!Matrix4x4.Invert(local[j]*inv*rest[anchor],out bind.InverseRest)) continue;
+                bind.Index=j; bind.Part=ps; bind.Anchor=anchor; bind.Link=link;
+            }
+        }
+        return mobility;
+    }
+
+    // The source may have unloaded the clothing skeleton. Move the entire partial,
+    // including its connection, so native consumers of absolute model poses and
+    // consumers that reconstruct the attachment both see the same transform.
+    private static void AlignGarmentPartials(SkeletonAccess skel, GarmentRig rig)
+    {
+        var skeleton = skel.CharBase->Skeleton;
+        for (int ps=1; ps<skeleton->PartialSkeletonCount; ps++)
+        {
+            var part = &skeleton->PartialSkeletons[ps];
+            int anchor = part->ConnectedParentBoneIndex, link = part->ConnectedBoneIndex;
+            if ((uint)anchor>=skel.Pose->ModelPose.Length || !rig.MirrorOwners.ContainsKey(anchor)) continue;
+            var pose = part->GetHavokPose(0);
+            if (pose==null || pose->Skeleton==null || pose->ModelInSync==0 ||
+                pose->ModelPose.Length!=pose->Skeleton->Bones.Length || (uint)link>=pose->ModelPose.Length ||
+                pose->Skeleton->Bones[link].Name.String!=BoneName(skel,anchor)) continue;
+            var connection = QsToMatrix(pose->ModelPose.Data[link]);
+            var target = QsToMatrix(skel.Pose->ModelPose.Data[anchor]);
+            if (!Matrix4x4.Invert(connection,out var inverse)) continue;
+            var transform = inverse*target;
+            if (!Matrix4x4.Decompose(transform,out _,out var rotation,out _) ||
+                !float.IsFinite(rotation.LengthSquared()+transform.Translation.LengthSquared())) continue;
+            for (int i=0;i<pose->ModelPose.Length;i++)
+            {
+                ref var m = ref pose->ModelPose.Data[i];
+                var p = Vector3.Transform(new Vector3(m.Translation.X,m.Translation.Y,m.Translation.Z),transform);
+                var q = rotation*new Quaternion(m.Rotation.X,m.Rotation.Y,m.Rotation.Z,m.Rotation.W);
+                m.Translation.X=p.X; m.Translation.Y=p.Y; m.Translation.Z=p.Z;
+                m.Rotation.X=q.X; m.Rotation.Y=q.Y; m.Rotation.Z=q.Z; m.Rotation.W=q.W;
+            }
+        }
+    }
+
+    private void DriveCloth(SkeletonAccess skel, Clone c, GarmentRig rig, GarmentMeshConstraints cloth)
+    {
+        if (!TryGetSkeletonWorldTransform(skel,out var pos,out var rot)) return;
+        var skeleton = skel.CharBase->Skeleton;
+        var scale = skeleton->Transform.Scale;
+        var world = Matrix4x4.CreateScale(scale.X,scale.Y,scale.Z)*Matrix4x4.CreateFromQuaternion(rot)*Matrix4x4.CreateTranslation(pos);
+        if (!Matrix4x4.Invert(world,out var inverse)) return;
+        for (int i=0;i<rig.ClothBones.Length;i++)
+        {
+            ref var b = ref rig.ClothBones[i];
+            if (b.Index<0) { cloth.Skin[i]=world; continue; }
+            if (b.Part>=skeleton->PartialSkeletonCount) return;
+            var part = &skeleton->PartialSkeletons[b.Part];
+            var pose = b.Part==0 ? skel.Pose : part->GetHavokPose(0);
+            if (pose==null || pose->Skeleton==null || (uint)b.Index>=pose->ModelPose.Length ||
+                (uint)b.Index>=pose->Skeleton->Bones.Length || pose->Skeleton->Bones[b.Index].Name.String!=b.Name) return;
+            var frame = world;
+            b.FromWorld = inverse;
+            if (b.Part!=0)
+            {
+                if (part->ConnectedBoneIndex!=b.Link || part->ConnectedParentBoneIndex!=b.Anchor ||
+                    (uint)b.Link>=pose->ModelPose.Length || (uint)b.Anchor>=skel.Pose->ModelPose.Length ||
+                    !Matrix4x4.Invert(QsToMatrix(pose->ModelPose.Data[b.Link]),out var invLink)) return;
+                frame = invLink*QsToMatrix(skel.Pose->ModelPose.Data[b.Anchor])*world;
+                if (!Matrix4x4.Invert(frame,out b.FromWorld)) return;
+            }
+            cloth.Skin[i] = b.InverseRest*QsToMatrix(pose->ModelPose.Data[b.Index])*frame;
+        }
+        Span<GarmentMeshConstraints.Capsule> body = stackalloc GarmentMeshConstraints.Capsule[rig.Bodies.Count];
+        int count=0;
+        if (c.GearRagdollRig!=null && PlayerRagdollController is { } ragdoll)
+            foreach (var rb in rig.Bodies)
+                if (ragdoll.TryGetBoneCapsule(rb.BoneName,out var cap))
+                {
+                    var axis = Vector3.Transform(Vector3.UnitY,cap.Orientation)*cap.HalfLength;
+                    body[count++] = new(cap.Center-axis,cap.Center+axis,cap.Radius+.004f);
+                }
+        if (count==0)
+        {
+            Span<GarmentFlatten.Segment> segments = stackalloc GarmentFlatten.Segment[body.Length];
+            count = CollectSourceBodySegments(c,rig,segments);
+            for (int i=0;i<count;i++)
+            {
+                var h = rig.Bodies[i].HalfExtents;
+                body[i] = new(segments[i].A,segments[i].B,Math.Min(h.X,h.Z));
+            }
+        }
+        cloth.Advance(frameDt,body[..count],c.GearGroundY);
+        for (int i=0;i<rig.ClothBones.Length;i++)
+        {
+            ref var b = ref rig.ClothBones[i];
+            if (b.Index<0) continue;
+            var d = Vector3.TransformNormal(cloth.Correction[i],b.FromWorld);
+            if (!(d.LengthSquared()<.25f)) continue;
+            var pose = b.Part==0 ? skel.Pose : skeleton->PartialSkeletons[b.Part].GetHavokPose(0);
+            ref var t = ref pose->ModelPose.Data[b.Index].Translation;
+            t.X+=d.X; t.Y+=d.Y; t.Z+=d.Z;
+        }
+    }
+}

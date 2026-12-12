@@ -346,6 +346,11 @@ public unsafe partial class DismembermentController : IDisposable
         // Half off: the clone bones drawn exactly as worn, copied from the body each frame (every bone whose
         // nearest rig segment is pinned). Null until first needed; empty when nothing is pinned.
         public int[]? MirroredBones;
+        public readonly Dictionary<int, int> MirrorOwners = new();
+        public int SlipMode;
+        public GarmentMeshConstraints? MeshConstraints;
+        public ClothBinding[] ClothBones = Array.Empty<ClothBinding>();
+        public float SlipPull;
         public float[] Flatten = Array.Empty<float>();
         public bool[] FlattenShapeApplied = Array.Empty<bool>();
     }
@@ -379,6 +384,8 @@ public unsafe partial class DismembermentController : IDisposable
         public Vector3 HalfExtents;
         public float Mass;
         public bool Pinned;            // half off: this segment is carried by the body instead of falling
+        public float SlipFraction, SlipSpeed;
+        public Vector3 SlipOffset;
         public Vector3 DepthAxisLocal; // body-local front/back direction: the one a collapsing segment loses
     }
 
@@ -970,6 +977,7 @@ public unsafe partial class DismembermentController : IDisposable
         ClearPcNpcCollisionStatics();
     }
 
+    private bool loggedWornGarment;
     private void OnRenderFrame()
     {
         try
@@ -980,6 +988,17 @@ public unsafe partial class DismembermentController : IDisposable
             frameDt = Math.Clamp(elapsed, MinFrameDt, MaxFrameDt);
             attachmentFrameDt = Math.Clamp(elapsed, 0f, 0.1f);
 
+            if (!loggedWornGarment && Core.AreaChange.WorldSafeForNativeWrites &&
+                objectTable.LocalPlayer is { } wearer && boneService.TryGetSkeleton(wearer.Address) is { } worn &&
+                worn.CharBase->SlotCount > 1 && worn.CharBase->Models != null && worn.CharBase->Models[1] != null)
+            {
+                var handle = (FFXIVClientStructs.FFXIV.Client.System.Resource.Handle.ResourceHandle*)worn.CharBase->Models[1]->ModelResourceHandle;
+                if (handle != null)
+                {
+                    loggedWornGarment = true;
+                    log.Info($"GearDrop: worn top={Encoding.UTF8.GetString(handle->FileName.AsSpan())}");
+                }
+            }
             TickCloneSlotCooldowns();
             ProcessDeferredNativeDespawns();
 
@@ -1941,6 +1960,10 @@ public unsafe partial class DismembermentController : IDisposable
         else
             c.GearTethered = false;
         var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
+        rig.SlipMode = Math.Clamp(config.KoStripHoldSlip, 0, 2);
+        rig.SlipPull = pullStrength;
+        if (pinned > 0 && c.GearRegion == GarmentRegion.Whole)
+            rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
         var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKeepModelSlot);
         var lift = GarmentTether.LiftDirection(towardFeet, ResolveGarmentLateral(skel, c, skelPos, skelRot),
             Vector3.Transform(Vector3.UnitZ, skelRot));
@@ -1964,6 +1987,49 @@ public unsafe partial class DismembermentController : IDisposable
         }
     }
 
+    private GarmentMeshConstraints? ReadGarmentConstraints(SkeletonAccess skel, Clone c, GarmentRig rig)
+    {
+        var model = GetKeptModel(c);
+        if (model == null || model->ModelResourceHandle == null) return null;
+        var resource = (FFXIVClientStructs.FFXIV.Client.System.Resource.Handle.ResourceHandle*)model->ModelResourceHandle;
+        var path = Encoding.UTF8.GetString(resource->FileName.AsSpan());
+        try
+        {
+            if (!Hosting.FfxivMeshSource.TryLoadRenderedModel(resource, path, out var data, out _) || data.Lods.Length == 0) return null;
+            var names = new string[data.BoneNameOffsets.Length];
+            for (int i=0;i<names.Length;i++)
+                names[i] = RenderedGeometryDecoder.StringAt(data.Strings, data.BoneNameOffsets[i]);
+            var shapes = new bool[data.Shapes.Length];
+            for (int i = 0; i < shapes.Length; i++)
+            {
+                var name = RenderedGeometryDecoder.StringAt(data.Strings, data.Shapes[i].StringOffset);
+                int key = name.Length == 0 ? -1 : model->GetShapeIndex(name);
+                shapes[i] = key is >= 0 and < 32 && (model->EnabledShapeKeyIndexMask & (1u << key)) != 0;
+            }
+            var identity = new Matrix4x4[names.Length];
+            Array.Fill(identity, Matrix4x4.Identity);
+            var vertices = new List<AdvancedRagdoll.RenderedGeometryVertex>();
+            var indices = new List<int>();
+            var lod = data.Lods[0];
+            for (int m = lod.MeshIndex; m < Math.Min(data.Meshes.Length, lod.MeshIndex + lod.MeshCount); m++)
+            {
+                var mesh = data.Meshes[m];
+                if (c.GearHiddenMatSet?.Contains(mesh.MaterialIndex) == true || mesh.BoneTableIndex >= data.BoneTables.Length) continue;
+                var palette = data.BoneTables[mesh.BoneTableIndex].BoneIndex;
+                var map = new int[palette.Length];
+                for (int i = 0; i < map.Length; i++) map[i] = palette[i] < names.Length ? palette[i] : -1;
+                RenderedGeometryDecoder.Append(data, 0, m, c.GearKeepModelSlot, model->EnabledAttributeIndexMask,
+                    shapes, map, identity, null, Matrix4x4.Identity, vertices, indices);
+            }
+            if (indices.Count == 0) return null;
+            var mobility = BindCloth(skel, rig, names);
+            var result = new GarmentMeshConstraints(vertices, indices, mobility);
+            log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} model='{path}' triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
+            return result;
+        }
+        catch (Exception ex) { log.Warning(ex, $"GearDrop: cloth constraints unavailable for {path}"); return null; }
+    }
+
     // Carry the pinned segments to the live body bones they sit on.
     private void DriveGarmentTetherPins(Clone c, GarmentRig rig)
     {
@@ -1980,8 +2046,29 @@ public unsafe partial class DismembermentController : IDisposable
         }
 
         var source = sourceN.Value;
-        foreach (var rb in rig.Bodies)
+        if (rig.SlipMode != 0)
         {
+            Span<Vector3> offsets = stackalloc Vector3[rig.Bodies.Count];
+            offsets.Clear();
+            for (int i = 0; i < rig.Bodies.Count; i++)
+            {
+                var segment = rig.Bodies[i];
+                if (!segment.Pinned) continue;
+                var axis = HoldSlideAxis(source, sourcePos, sourceRot, c.GearKeepModelSlot, segment.BoneName);
+                offsets[i] = GarmentSlide.Advance(axis, rig.SlipMode, rig.SlipPull, frameDt,
+                    ref segment.SlipFraction, ref segment.SlipSpeed);
+                rig.Bodies[i] = segment;
+            }
+            for (int i = 0; i < rig.Bodies.Count; i++)
+            {
+                var segment = rig.Bodies[i];
+                segment.SlipOffset = offsets[i];
+                rig.Bodies[i] = segment;
+            }
+        }
+        for (int index = 0; index < rig.Bodies.Count; index++)
+        {
+            var rb = rig.Bodies[index];
             if (!rb.Pinned || rb.BoneIndex < 0 || rb.BoneIndex >= source.BoneCount) continue;
             if (!TryGetGarmentRigBodyPose(c, rb, out var currentPos, out var currentRot, out _, out _)) continue;
 
@@ -1989,6 +2076,7 @@ public unsafe partial class DismembermentController : IDisposable
             var boneWorldPos = ModelToWorld(new Vector3(bone.Translation.X, bone.Translation.Y, bone.Translation.Z), sourcePos, sourceRot);
             var boneWorldRot = Quaternion.Normalize(sourceRot * new Quaternion(bone.Rotation.X, bone.Rotation.Y, bone.Rotation.Z, bone.Rotation.W));
             var (position, rotation) = GarmentTether.PinnedBodyPose(boneWorldPos, boneWorldRot, rb.BodyToBoneRotation, rb.BodyToBoneOffsetLocal);
+            position += rb.SlipOffset;
             if (!float.IsFinite(position.LengthSquared()) || !float.IsFinite(rotation.LengthSquared())) continue;
 
             var linear = GarmentTether.FollowVelocity(currentPos, position, frameDt);
@@ -3812,8 +3900,7 @@ public unsafe partial class DismembermentController : IDisposable
     /// </summary>
     private void MirrorHangingGarments()
     {
-        // Optional (Armor Detachment "Held parts follow the body exactly", off by default): off, nothing here runs.
-        if (!config.KoStripMirrorHeldParts || clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
         foreach (var c in clones)
         {
             if (!c.Armed || !c.GearTethered || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig) continue;
@@ -3821,6 +3908,8 @@ public unsafe partial class DismembermentController : IDisposable
             {
                 if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
                 MirrorPinnedSegments(skel, c, rig);
+                if (rig.MeshConstraints is { } cloth) DriveCloth(skel, c, rig, cloth);
+                AlignGarmentPartials(skel, rig);
                 if (c.GearRegion != GarmentRegion.Whole)
                     IsolateGarmentRegion(skel, c);
             }
@@ -3869,7 +3958,11 @@ public unsafe partial class DismembermentController : IDisposable
                 {
                     if (pinnedBones.TryGetValue(bone, out var pinned))
                     {
-                        if (pinned) list.Add(i);
+                        if (pinned)
+                        {
+                            list.Add(i);
+                            rig.MirrorOwners[i] = rig.Bodies.FindIndex(body => body.BoneIndex == bone && body.Pinned);
+                        }
                         break;
                     }
                     bone = skel.HavokSkeleton->ParentIndices[bone];
@@ -3899,9 +3992,11 @@ public unsafe partial class DismembermentController : IDisposable
         var rotation = Quaternion.Normalize(crInv * sr);
 
         void Copy(ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf from,
-            ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf to)
+            ref FFXIVClientStructs.Havok.Common.Base.Math.QsTransform.hkQsTransformf to, int ownerBone)
         {
             var world = sp + Vector3.Transform(new Vector3(from.Translation.X, from.Translation.Y, from.Translation.Z) * ss, sr);
+            if (rig.SlipMode != 0 && rig.MirrorOwners.TryGetValue(ownerBone, out int owner) && owner >= 0)
+                world += rig.Bodies[owner].SlipOffset;
             var model = Vector3.Transform(world - cp, crInv) / cs;
             var r = Quaternion.Normalize(rotation * new Quaternion(from.Rotation.X, from.Rotation.Y, from.Rotation.Z, from.Rotation.W));
             to.Translation.X = model.X; to.Translation.Y = model.Y; to.Translation.Z = model.Z;
@@ -3909,29 +4004,36 @@ public unsafe partial class DismembermentController : IDisposable
             to.Scale.X = from.Scale.X; to.Scale.Y = from.Scale.Y; to.Scale.Z = from.Scale.Z;
         }
 
-        var mirrored = new HashSet<int>(rig.MirroredBones);
         foreach (var i in rig.MirroredBones)
-            Copy(ref source.Pose->ModelPose.Data[i], ref skel.Pose->ModelPose.Data[i]);
+            Copy(ref source.Pose->ModelPose.Data[i], ref skel.Pose->ModelPose.Data[i], i);
 
         // Extra skeletons (soft-tissue / garment bones of mods) attached under a mirrored bone.
         for (var ps = 1; ps < cloneSkeleton->PartialSkeletonCount; ps++)
         {
-            var to = cloneSkeleton->PartialSkeletons[ps].GetHavokPose(0);
+            var targetPart = &cloneSkeleton->PartialSkeletons[ps];
+            var to = targetPart->GetHavokPose(0);
             if (to == null || to->Skeleton == null || to->ModelInSync == 0 || to->Skeleton->Bones.Length < 1) continue;
-            var name = to->Skeleton->Bones[0].Name.String ?? "";
-            var mainIdx = boneService.ResolveBoneIndex(skel, name);
-            if (mainIdx < 0 || !mirrored.Contains(mainIdx)) continue;
+            int mainIdx = targetPart->ConnectedParentBoneIndex, link = targetPart->ConnectedBoneIndex;
+            if (!rig.MirrorOwners.ContainsKey(mainIdx) || (uint)link >= to->Skeleton->Bones.Length ||
+                to->ModelPose.Length != to->Skeleton->Bones.Length || to->Skeleton->Bones[link].Name.String != BoneName(skel, mainIdx)) continue;
             FFXIVClientStructs.Havok.Animation.Rig.hkaPose* from = null;
             for (var qs = 1; qs < sourceSkeleton->PartialSkeletonCount && from == null; qs++)
             {
                 var candidate = sourceSkeleton->PartialSkeletons[qs].GetHavokPose(0);
-                if (candidate != null && candidate->Skeleton != null && candidate->Skeleton->Bones.Length > 0 &&
-                    candidate->Skeleton->Bones[0].Name.String == name)
-                    from = candidate;
+                var part = &sourceSkeleton->PartialSkeletons[qs];
+                if (candidate == null || candidate->Skeleton == null || candidate->ModelInSync == 0 ||
+                    part->ConnectedParentBoneIndex != mainIdx || part->ConnectedBoneIndex != link ||
+                    candidate->Skeleton->Bones.Length != to->Skeleton->Bones.Length ||
+                    candidate->ModelPose.Length != to->ModelPose.Length) continue;
+                bool matches = true;
+                for (int b = 0; b < to->ModelPose.Length; b++)
+                    if (candidate->Skeleton->Bones[b].Name.String != to->Skeleton->Bones[b].Name.String)
+                    { matches = false; break; }
+                if (matches) from = candidate;
             }
             if (from == null || from->ModelInSync == 0 || from->ModelPose.Length != to->ModelPose.Length) continue;
             for (var b = 0; b < to->ModelPose.Length; b++)
-                Copy(ref from->ModelPose.Data[b], ref to->ModelPose.Data[b]);
+                to->ModelPose.Data[b] = from->ModelPose.Data[b]; // Partial model space follows its own connection.
         }
     }
 
@@ -4743,6 +4845,24 @@ public unsafe partial class DismembermentController : IDisposable
         }
 
         return -1;
+    }
+
+    private Vector3 HoldSlideAxis(SkeletonAccess source, Vector3 pos, Quaternion rot, int slot, string bone)
+    {
+        var bit = GarmentTether.HoldBit(FfxivHumanoidProfile.Profile, slot, bone);
+        var (from, to) = (slot, bit) switch
+        {
+            (1, GarmentTether.TopLeftUpperArm) => ("j_ude_a_l", "j_ude_b_l"),
+            (1, GarmentTether.TopRightUpperArm) => ("j_ude_a_r", "j_ude_b_r"),
+            (1, GarmentTether.TopLeftForearm) => ("j_ude_b_l", "j_te_l"),
+            (1, GarmentTether.TopRightForearm) => ("j_ude_b_r", "j_te_r"),
+            (3, GarmentTether.LowerLeftThigh) => ("j_asi_a_l", "j_asi_b_l"),
+            (3, GarmentTether.LowerRightThigh) => ("j_asi_a_r", "j_asi_b_r"),
+            (3, GarmentTether.LowerLeftShin) => ("j_asi_b_l", "j_asi_c_l"),
+            (3, GarmentTether.LowerRightShin) => ("j_asi_b_r", "j_asi_c_r"),
+            _ => ("j_sebo_c", "j_kosi")
+        };
+        return TryBoneDelta(source, pos, rot, from, to, out var delta) ? delta : Vector3.Zero;
     }
 
     private Vector3 ResolveGarmentSlipDirection(SkeletonAccess skel, Vector3 skelPos, Quaternion skelRot, int slot)

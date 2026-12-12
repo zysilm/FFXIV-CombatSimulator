@@ -71,6 +71,7 @@ unsafe class Program
 
     static void Main(string[] args)
     {
+        if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
         if (args.Length > 0 && args[0] == "seams")
         {
             var sqpack = args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack";

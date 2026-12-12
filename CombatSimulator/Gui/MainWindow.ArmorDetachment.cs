@@ -157,11 +157,12 @@ public partial class MainWindow
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +
                        "Applies to the next detachment.");
 
-            ArmorDetachmentCheckbox("Held parts follow the body exactly",
-                () => config.KoStripMirrorHeldParts, v => config.KoStripMirrorHeldParts = v);
-            HelpMarker("The parts that stay on copy the body's live pose every frame (chest, soft-tissue and collar\n" +
-                       "bones included), so they move exactly with the body. Heavier.\n" +
-                       "Off: the parts that stay on follow the body by their main bones only.");
+            ArmorDetachmentCombo("Hold slip##armordetach", new[] { "Fixed", "Loose", "Slide and catch" },
+                () => config.KoStripHoldSlip, v => config.KoStripHoldSlip = v);
+            HelpMarker("Tick at least one hold. Loose allows a short slip. Slide and catch lets the selected parts\n" +
+                       "slide farther along the body or limb before catching. Gravity and Pull drive the slide.\n" +
+                       "Applies to the next detachment.");
+
         }
 
         ImGui.EndDisabled();
