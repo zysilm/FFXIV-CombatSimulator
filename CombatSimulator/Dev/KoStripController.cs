@@ -36,10 +36,7 @@ public static class ArmorDetachmentTriggers
 }
 
 /// <summary>
-/// Hidden dev mode: "Strip KO". On knockout, visually unequips the selected gear /
-/// accessory slots — a dramatic fighting-game style strip. Tier 1: purely visual, no
-/// physics drop. No restore — the strip is left in place (Glamourer keeps it, or it
-/// clears on the next natural redraw / zone change).
+/// Prepare physical copies of selected equipment before removing it from the actor.
 ///
 /// Per slot it prefers Glamourer's <c>SetItem(slot, itemId:0)</c> (Glamourer resolves its
 /// per-slot "Nothing" item) applied WITHOUT the <c>Once</c> flag, so Glamourer retains it
@@ -146,10 +143,10 @@ public unsafe class KoStripController : IDisposable
         new(14, DrawDataContainer.EquipmentSlot.LFinger, c => c.KoStripLFinger, 9),
     };
 
-    // Slots whose model can be isolated on a clone and physically dropped instead of just vanishing.
+    // Slots with physical drops.
     // Hands and Feet are paired equipment models, so each produces TWO clones. HiddenOppositeRootBone
     // identifies only the other arm/leg subtree to hide; the visible side keeps its complete bind pose.
-    // Clothing=true selects the clothing toggle and hides any baked-in skin material.
+    // Clothing hides baked-in skin materials.
     private static readonly Dictionary<byte, GearDropSpec[]> Droppable = new()
     {
         [3]  = new[] { new GearDropSpec("j_kao", 0, false) }, // Head / hat
@@ -297,32 +294,21 @@ public unsafe class KoStripController : IDisposable
         var gameObj = (GameObject*)characterAddress;
         if (gameObj->DrawObject == null) return;
         var objectIndex = gameObj->ObjectIndex;
-        var character = (Character*)characterAddress;
 
         // Capture the full Glamourer state BEFORE we strip anything, so a dropped piece can reproduce a
         // glam hat/accessory (which leaves the real equipment id empty). null if Glamourer absent.
         // Others' pieces are cloned from what they render (DismembermentController), never from a
         // Glamourer state.
-        var anyDrop = config.KoStripPhysicsDrop || config.KoStripPhysicsDropClothing;
-        var glamState = anyDrop && !other ? glamourer.GetStateBase64((int)objectIndex) : null;
-
-        var nGlam = 0;
-        var nDirect = 0;
-        var nDrop = 0;
+        var glamState = other ? null : glamourer.GetStateBase64((int)objectIndex);
         var accepted = false;
         foreach (var slot in Slots)
         {
             if (!slot.Enabled(config)) continue;
             if (other && !dismemberment.HasEquipmentInSlot(characterAddress, slot.ModelSlot)) continue;
-            var result = StripOneSlot(characterAddress, character, objectIndex, slot, glamState, other);
-            nGlam += result.Glamourer;
-            nDirect += result.Direct;
-            nDrop += result.Drop;
-            accepted |= result.Accepted;
+            accepted |= PrepareSlot(characterAddress, objectIndex, slot, glamState, other);
         }
 
         if (accepted) stripped.Add(characterAddress);
-        log.Info($"KoStrip: stripped 0x{characterAddress:X} (idx={objectIndex}) — {nGlam} via Glamourer, {nDirect} direct, {nDrop} physics-dropped");
     }
 
     /// <summary>Forget tracked actors so a fresh fight re-strips. No appearance change.</summary>
@@ -336,115 +322,38 @@ public unsafe class KoStripController : IDisposable
         others.Clear();
     }
 
-    private readonly struct StripResult
-    {
-        public readonly int Glamourer;
-        public readonly int Direct;
-        public readonly int Drop;
-        public readonly bool Accepted;
-
-        public StripResult(int glamourer, int direct, int drop)
-        {
-            Glamourer = glamourer;
-            Direct = direct;
-            Drop = drop;
-            Accepted = true;
-        }
-    }
-
-    private StripResult StripOneSlot(nint characterAddress, Character* character, uint objectIndex,
+    private bool PrepareSlot(nint characterAddress, uint objectIndex,
         StripSlot slot, string? glamourBase64, bool other)
     {
         if (preparedStrips.Exists(p => p.Address == characterAddress && p.Slot.ApiSlot == slot.ApiSlot))
-            return new StripResult(0, 0, 0);
-        var nDrop = 0;
+            return true;
         var preparation = new PreparedStrip
         {
             Address = characterAddress, ObjectIndex = objectIndex, Slot = slot, Other = other,
             EntityId = ((GameObject*)characterAddress)->EntityId,
         };
-        // "Break apart": a body top / lower garment comes off as several regions, one helper clone each, when
-        // the budget has room for all of them; otherwise it drops whole.
-        var setupClock = System.Diagnostics.Stopwatch.StartNew();
-        var plans = new List<(GearDropSpec Drop, IReadOnlyList<GarmentRegion> Regions)>();
-        var needed = 0;
-        foreach (var drop in EnumerateGearDrops(slot.ApiSlot))
+        var drops = Droppable[slot.ApiSlot];
+        if (other)
         {
-            if (!(drop.Clothing ? config.KoStripPhysicsDropClothing : config.KoStripPhysicsDrop))
-                continue;
-            var regions = PlanBreak(characterAddress, drop, slot.ApiSlot, other);
-            plans.Add((drop, regions));
-            needed += regions.Count;
-        }
-        if (other && needed > 0)
-        {
-            var retired = dismemberment.RetireOldestOthersGearPieces(MaxOthersDroppedPieces - needed);
+            var retired = dismemberment.RetireOldestOthersGearPieces(MaxOthersDroppedPieces - drops.Length);
             if (retired > 0)
                 log.Info($"KoStrip: others' dropped pieces at the cap ({MaxOthersDroppedPieces}); retired the oldest {retired}");
         }
-        foreach (var (drop, regions) in plans)
+        foreach (var drop in drops)
         {
-            var mask = GarmentBreak.RegionMask(regions);
-            foreach (var region in regions)
+            var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, drop.KeepSlot,
+                glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone);
+            if (operation == null)
             {
-                var operation = dismemberment.SpawnGearDrop(characterAddress, GarmentBreak.AttachBone(region, drop.Bone),
-                    drop.KeepSlot, glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone,
-                    region: region, regionMask: mask);
-                if (operation == null)
-                {
-                    foreach (var piece in preparation.Pieces) piece.Cancel();
-                    log.Warning($"KoStrip: could not prepare slot {slot.ApiSlot}; original appearance retained");
-                    return default;
-                }
-                preparation.Pieces.Add(operation);
-                nDrop++;
+                foreach (var piece in preparation.Pieces) piece.Cancel();
+                log.Warning($"KoStrip: could not prepare slot {slot.ApiSlot}; original appearance retained");
+                return false;
             }
-            if (regions.Count > 1)
-            {
-                var names = new List<string>(regions.Count);
-                foreach (var region in regions) names.Add(GarmentBreak.Name(region));
-                log.Info($"KoStrip: slot {slot.ApiSlot} breaks apart on 0x{characterAddress:X} — {regions.Count} region(s) " +
-                         $"({string.Join(", ", names)}), {regions.Count} helper clone(s), setup {setupClock.Elapsed.TotalMilliseconds:F1} ms");
-            }
+            preparation.Pieces.Add(operation);
         }
-
-        if (nDrop > 0)
-        {
-            preparedStrips.Add(preparation);
-            log.Info($"KoStrip: preparing slot {slot.ApiSlot} ({nDrop} piece(s)); waiting for rendered appearance");
-            return new StripResult(0, 0, 0); // Count only committed removals, never mere spawn requests.
-        }
-
-        if (glamourer.SetItem((int)objectIndex, slot.ApiSlot, 0, persist: !other))
-            return new StripResult(1, 0, nDrop);
-
-        SetEquipmentDirect(character, slot.GameSlot, 0);
-        return new StripResult(0, 1, nDrop);
-    }
-
-    private static readonly IReadOnlyList<GarmentRegion> WholePiece = new[] { GarmentRegion.Whole };
-
-    /// <summary>
-    /// The regions a removed piece comes off as: several with "Break apart" for a body top / lower garment
-    /// whose model has them, when every region gets a helper clone within the budget (the player's
-    /// <see cref="GarmentBreak.PlayerCloneBudget"/>; others' <see cref="MaxOthersDroppedPieces"/>, without
-    /// retiring older pieces for it); otherwise the whole piece.
-    /// </summary>
-    private IReadOnlyList<GarmentRegion> PlanBreak(nint characterAddress, GearDropSpec drop, byte apiSlot, bool other)
-    {
-        if (!config.KoStripBreakApart || drop.HiddenOppositeRootBone != null || !GarmentBreak.CanBreakSlot(drop.KeepSlot))
-            return WholePiece;
-        var regions = dismemberment.PlanGarmentRegions(characterAddress, drop.KeepSlot);
-        if (regions.Count < 2)
-            return WholePiece;
-        var usage = dismemberment.HelperCloneUsage(characterAddress, other, drop.KeepSlot);
-        var cap = other ? MaxOthersDroppedPieces : GarmentBreak.PlayerCloneBudget;
-        var room = GarmentBreak.Room(usage.Free, usage.Own, cap);
-        if (GarmentBreak.FitsBudget(regions.Count, room))
-            return regions;
-        log.Info($"KoStrip: slot {apiSlot} on 0x{characterAddress:X} drops whole — breaking it needs {regions.Count} helper clones, " +
-                 $"room for {room} ({usage.Own} in use of {cap}, {usage.Free} free)");
-        return WholePiece;
+        preparedStrips.Add(preparation);
+        log.Info($"KoStrip: preparing slot {slot.ApiSlot} ({drops.Length} piece(s)); waiting for rendered appearance");
+        return true;
     }
 
     private void TickPreparedStrips(float deltaTime)
@@ -493,15 +402,6 @@ public unsafe class KoStripController : IDisposable
                 log.Warning(ex, $"KoStrip: slot {preparation.Slot.ApiSlot} commit failed");
             }
         }
-    }
-
-    private IEnumerable<GearDropSpec> EnumerateGearDrops(byte apiSlot)
-    {
-        if (!Droppable.TryGetValue(apiSlot, out var drops))
-            yield break;
-
-        foreach (var drop in drops)
-            yield return drop;
     }
 
     private static void SetEquipmentDirect(Character* character, DrawDataContainer.EquipmentSlot slot, ulong value)

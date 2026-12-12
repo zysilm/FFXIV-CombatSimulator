@@ -17,10 +17,10 @@ internal static class GarmentModelCache
     private static readonly object Gate = new();
 
     internal static Entry? Get(string root, Type writer, byte[] source, string[] skeleton, HashSet<int> hidden,
-        Func<byte[], ModelGeometryData?> parse)
+        Func<byte[], ModelGeometryData?> parse, bool tear = false, bool lower = false, uint attributes = uint.MaxValue)
     {
         if (source.Length is 0 or > 67108864) return null;
-        string config = "v1|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
+        string config = "v5|" + attributes + "|" + lower + "|" + tear + "|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
         using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         hash.AppendData(source);
         hash.AppendData(Encoding.UTF8.GetBytes(config));
@@ -43,7 +43,13 @@ internal static class GarmentModelCache
             }
             var input = parse(source);
             if (input == null) return null;
-            var result = GarmentRemesh.Generate(writer, input, skeleton, hidden);
+            GarmentRemesh.Output? result = null;
+            if (tear)
+            {
+                try { result = GarmentRemesh.Generate(writer, input, skeleton, hidden, true, lower, attributes); }
+                catch (Exception) { result = null; }
+            }
+            result ??= GarmentRemesh.Generate(writer, input, skeleton, hidden, attributes: attributes);
             if (result == null) return null;
             var verified = parse(result.Bytes);
             if (verified == null || verified.BoneNameOffsets.Length != result.First + result.Controls.Length ||

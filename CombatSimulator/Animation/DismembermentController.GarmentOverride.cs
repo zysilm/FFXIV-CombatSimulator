@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Numerics;
+using System.Text;
 using System.Threading.Tasks;
 using CombatSimulator.Dev;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
@@ -21,6 +22,9 @@ public unsafe partial class DismembermentController
         public readonly GarmentRemesh.Control[] Pairs = model.Controls;
         public readonly (int Index, int Host, Matrix4x4 Relative, string Name, string Driver)[] Controls =
             new (int, int, Matrix4x4, string, string)[model.Controls.Length];
+        public float TearTime;
+        public readonly float High=model.Controls.Where(c=>c.Side!=0).Select(c=>c.Center.Y).DefaultIfEmpty().Max();
+        public readonly float Low=model.Controls.Where(c=>c.Side!=0).Select(c=>c.Center.Y).DefaultIfEmpty().Min();
         public bool Bound;
     }
 
@@ -30,7 +34,7 @@ public unsafe partial class DismembermentController
     // Return false only while an off-thread, managed-only conversion is pending.
     private bool PrepareGarment(Clone c)
     {
-        if (c.GearKeepModelSlot is not (1 or 3) || !c.GearTethered || c.GearRegion != GarmentRegion.Whole ||
+        if (c.GearKeepModelSlot is not (1 or 3) || !c.GearTethered ||
             objectTable.LocalPlayer is not { } player || c.SourceAddress != player.Address ||
             c.GearExpectedAppearanceSignature is not { } signature) return true;
         try
@@ -41,20 +45,32 @@ public unsafe partial class DismembermentController
             var sourcePath = signature[..split].Replace('\\', '/');
             if (c.ModelTask == null)
             {
-                if (boneService.TryGetSkeleton(player.Address) is not { } skel) return true;
+                if (boneService.TryGetSkeleton(player.Address) is not { } skel)
+                {
+                    if (c.FramesWaited < MaxPendingFrames) return false;
+                    log.Verbose($"GearDrop: skeleton unavailable slot={c.GearKeepModelSlot}");
+                    return true;
+                }
                 var skeleton = new string[skel.BoneCount];
                 for (int i = 0; i < skeleton.Length; i++) skeleton[i] = BoneName(skel, i);
                 var hidden = new HashSet<int>();
                 var cb = skel.CharBase;
                 if (cb->Models == null || cb->SlotCount <= c.GearKeepModelSlot) return true;
                 var source = cb->Models[c.GearKeepModelSlot];
-                if (source == null || source->Materials == null || GetModelAppearanceSignature(source) != signature) return true;
+                if (source == null || source->Materials == null || GetModelAppearanceSignature(source) != signature)
+                {
+                    log.Verbose($"GearDrop: source changed before conversion slot={c.GearKeepModelSlot}");
+                    return true;
+                }
                 for (int i = 0; i < source->MaterialCount; i++)
                 {
                     var mat = source->Materials[i];
-                    if (mat == null || mat->MaterialResourceHandle == null) return true;
-                    if (mat->MaterialResourceHandle->FileName.ToString().Contains("/body/", StringComparison.OrdinalIgnoreCase)) hidden.Add(i);
+                    // Disabled variants may have empty material slots. Exclude them from the
+                    // mesh without dropping the other slots or relaxing signature checks.
+                    if (mat == null || mat->MaterialResourceHandle == null) { hidden.Add(i); continue; }
+                    if (Encoding.UTF8.GetString(mat->MaterialResourceHandle->FileName.AsSpan()).Contains("/body/", StringComparison.OrdinalIgnoreCase)) hidden.Add(i);
                 }
+                uint attributes = source->EnabledAttributeIndexMask;
                 var writer = AppDomain.CurrentDomain.GetAssemblies()
                     .Where(a => !a.IsDynamic && a.GetName().Name == "Penumbra.GameData")
                     .Select(a => a.GetType("Penumbra.GameData.Files.MdlFile")).FirstOrDefault(t => t != null);
@@ -62,18 +78,30 @@ public unsafe partial class DismembermentController
                 string cache = Path.Combine(pi.GetPluginConfigDirectory(), "garment-cache");
                 var raw = Path.IsPathRooted(sourcePath) ? null : Core.Services.DataManager.GameData.GetFile(sourcePath)?.Data;
                 if (raw == null && !Path.IsPathRooted(sourcePath)) return true;
+                bool lower = c.GearKeepModelSlot == 3;
+                bool tear = lower ? config.KoStripLowerTearing : config.KoStripTearing;
+                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear}");
                 c.ModelTask = Task.Run(() =>
                 {
                     try
                     {
                         if (raw == null && new FileInfo(sourcePath).Length > 67108864) return null;
-                        return GarmentModelCache.Get(cache, writer, raw ?? File.ReadAllBytes(sourcePath), skeleton, hidden, ParseGarment);
+                        return GarmentModelCache.Get(cache, writer, raw ?? File.ReadAllBytes(sourcePath), skeleton, hidden, ParseGarment, tear, lower, attributes);
                     }
                     catch (Exception ex) { log.Warning($"GearDrop: model conversion failed ({ex.GetType().Name})"); return null; }
                 });
             }
-            if (!c.ModelTask.IsCompleted) return c.FramesWaited >= MaxPendingFrames;
-            if (c.ModelTask.Result is { } model) RouteGarment(c, model, sourcePath);
+            if (!c.ModelTask.IsCompleted)
+            {
+                if (c.FramesWaited < MaxPendingFrames) return false;
+                log.Warning($"GearDrop: conversion timed out slot={c.GearKeepModelSlot}");
+                return true;
+            }
+            if (c.ModelTask.Result is { } model)
+            {
+                RouteGarment(c, model, sourcePath);
+                if (c.Override == null) log.Verbose($"GearDrop: route skipped slot={c.GearKeepModelSlot}");
+            }
             else log.Verbose($"GearDrop: using original skinning slot={c.GearKeepModelSlot}");
         }
         catch (Exception ex) { log.Warning(ex, "GearDrop: garment generation unavailable, keeping original"); }
@@ -162,7 +190,7 @@ public unsafe partial class DismembermentController
             binding.Controls[i] = (b, host, rest[b] * inv, pair.Bone, pair.Host);
         }
         binding.Bound = true;
-        log.Info($"GearDrop: garment controls={binding.Controls.Length}, materials matched");
+        log.Info($"GearDrop: garment controls={binding.Controls.Length}, tearControls={binding.Pairs.Count(c=>c.Side!=0)}, materials matched");
         return true;
     }
 

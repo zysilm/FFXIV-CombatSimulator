@@ -15,6 +15,7 @@ internal static partial class Seams
         foreach (var path in args.Skip(2))
         {
             var data = ReadProbe(File.ReadAllBytes(path));
+            uint attributes = uint.Parse(Environment.GetEnvironmentVariable("CLOTH_ATTRIBUTES") ?? uint.MaxValue.ToString());
             if (GarmentRemesh.Generate(writer, data, [], new()) != null) throw new Exception("Missing skeleton accepted");
             var root = Path.Combine(Path.GetTempPath(), "CombatSimulator", "remesh-tests");
             var result = GarmentModelCache.Get(root, writer, data.Data, skeleton.Names, new(), ReadProbe) ?? throw new Exception("Unsupported model");
@@ -22,6 +23,24 @@ internal static partial class Seams
             if (cached == null || !cached.Controls.SequenceEqual(result.Controls)) throw new Exception("Invalid cache");
             var output = ReadProbe(File.ReadAllBytes(result.File));
             var (original, faces) = Decode(data);
+            bool lower=path.EndsWith("_dwn.mdl",StringComparison.OrdinalIgnoreCase);
+            {
+                var (visible,visibleFaces) = Decode(data,null,attributes);
+                var cut=GarmentRemesh.Generate(writer,data,skeleton.Names,new(),true,lower,attributes)!;
+                var entry=GarmentModelCache.Get(root,writer,data.Data,skeleton.Names,new(),ReadProbe,true,lower,attributes)!;
+                if(entry.File==result.File || !File.ReadAllBytes(entry.File).SequenceEqual(cut.Bytes)) throw new Exception("Tear cache mismatch");
+                var torn=ReadProbe(cut.Bytes);
+                var (closed,ids)=Decode(torn,null,attributes);
+                if(ids.Count!=visibleFaces.Count || ids.Where((id,k)=>Vector3.DistanceSquared(closed[id].WorldPosition,visible[visibleFaces[k]].WorldPosition)>1e-9f).Any())
+                    throw new Exception("Tear changed rest shape");
+                var skin=Enumerable.Repeat(Matrix4x4.Identity,cut.First+cut.Controls.Length).ToArray();
+                for(int k=0;k<cut.Controls.Length;k++)
+                    skin[cut.First+k]=Matrix4x4.CreateTranslation(GarmentRemesh.Opening(cut.Controls[k],1,2,0));
+                var (opened,_)=Decode(torn,skin,attributes);
+                var gaps=Enumerable.Range(0,ids.Count).GroupBy(k=>visibleFaces[k]).Select(g=>g.Max(k=>Vector3.Distance(opened[ids[k]].WorldPosition,opened[ids[g.First()]].WorldPosition))).ToArray();
+                Console.WriteLine($"tear controls={cut.Controls.Count(c=>c.Side!=0)} duplicates={closed.Count-visible.Count} separated={gaps.Count(x=>x>.04f)} max={gaps.Max():F3}");
+                if((attributes!=uint.MaxValue || closed.Count>visible.Count) && !gaps.Any(x=>x>.04f)) throw new Exception("Split did not open");
+            }
             var (rest, indices) = Decode(output);
             if (!faces.SequenceEqual(indices) || rest.Count != original.Count ||
                 rest.Where((v, i) => Vector3.DistanceSquared(v.WorldPosition, original[i].WorldPosition) > 1e-10f).Any())

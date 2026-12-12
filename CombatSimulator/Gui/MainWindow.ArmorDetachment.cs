@@ -14,18 +14,9 @@ public partial class MainWindow
     public KoStripController? ArmorDetachment { get; set; }
 
     private static readonly string[] ArmorDetachmentTriggerLabels = { "Off", "On KO", "On ragdoll activated" };
-    private static readonly string[] ArmorDetachmentRemovedLabels = { "Fall physically", "Just vanish", "Break apart" };
     private static readonly string[] ArmorDetachmentLifetimeLabels =
         { "Stay until reset", "Fade after 2 s", "Fade after 10 s", "Fade after 30 s" };
     private static readonly float[] ArmorDetachmentLifetimeSeconds = { 0f, 2f, 10f, 30f };
-    // Every part in the two "stays on at" tables, and nothing else.
-    private const int AllTopHolds =
-        GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
-        GarmentTether.TopLeftUpperArm | GarmentTether.TopLeftForearm |
-        GarmentTether.TopRightUpperArm | GarmentTether.TopRightForearm;
-    private const int AllLowerHolds =
-        GarmentTether.LowerWaist | GarmentTether.LowerLeftThigh | GarmentTether.LowerLeftShin |
-        GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
 
     private void DrawArmorDetachmentEntrySection()
     {
@@ -58,24 +49,6 @@ public partial class MainWindow
             () => config.KoStripEars || config.KoStripNeck || config.KoStripWrists || config.KoStripRFinger || config.KoStripLFinger,
             v => config.KoStripEars = config.KoStripNeck = config.KoStripWrists = config.KoStripRFinger = config.KoStripLFinger = v);
 
-        var removed = !(config.KoStripPhysicsDrop || config.KoStripPhysicsDropClothing) ? 1
-            : config.KoStripBreakApart ? 2 : 0;
-        ImGui.SetNextItemWidth(ArmorDetachmentItemWidth());
-        if (ImGui.Combo("Removed pieces##armordetach", ref removed, ArmorDetachmentRemovedLabels, ArmorDetachmentRemovedLabels.Length))
-        {
-            config.KoStripPhysicsDrop = config.KoStripPhysicsDropClothing = removed != 1;
-            config.KoStripBreakApart = removed == 2;
-            config.Save();
-        }
-        HelpMarker("Fall physically: each piece drops as its own object.\n" +
-                   "Just vanish: pieces are hidden without spawning anything.\n" +
-                   "Break apart: like Fall physically, but body and legs tear into several pieces\n" +
-                   "(torso, sleeves, coat tails; waist, legs, skirt) that come off separately.\n" +
-                   "Heavier on performance: every piece uses one more helper character; when too few\n" +
-                   "are left, the garment falls in one piece instead.");
-
-        ImGui.BeginDisabled(removed == 1);
-
         var lifetime = config.KoStripCloneAutoExpireEnabled
             ? Math.Max(1, Array.IndexOf(ArmorDetachmentLifetimeSeconds, config.KoStripCloneAutoExpireSeconds))
             : 0;
@@ -93,8 +66,8 @@ public partial class MainWindow
         {
             if (ImGui.Button("Tick all##armordetachholds"))
             {
-                config.KoStripTopHolds = AllTopHolds;
-                config.KoStripLowerHolds = AllLowerHolds;
+                config.KoStripTopHolds = Configuration.AllTopHolds;
+                config.KoStripLowerHolds = Configuration.AllLowerHolds;
                 config.Save();
             }
             ImGui.SameLine();
@@ -104,11 +77,8 @@ public partial class MainWindow
                 config.KoStripLowerHolds = 0;
                 config.Save();
             }
-            HelpMarker("Body and legs come off half off, hanging on the body: the parts ticked below stay on the\n" +
-                       "body; the rest is pulled off, folds, lies flat and swings with the body.\n" +
-                       "Nothing ticked: the garment slides straight off.\n" +
-                       "With Break apart, only the torso / waist piece can stay hanging; sleeves, legs,\n" +
-                       "coat tails and skirt panels always tear off and fall.");
+            HelpMarker("Checked parts stay on the body while the rest of the garment hangs loose.\n" +
+                       "Clear all holds to let the whole garment slide off.");
 
             if (config.KoStripBody)
             {
@@ -129,7 +99,7 @@ public partial class MainWindow
                     ImGui.EndTable();
                 }
                 if (config.KoStripTopHolds == 0)
-                    ImGui.TextDisabled("Nothing ticked: the top slides straight off.");
+                    ImGui.TextDisabled("Nothing ticked: the top falls free without Tearing or Hold slip.");
                 ImGui.Spacing();
             }
 
@@ -148,24 +118,28 @@ public partial class MainWindow
                     ImGui.EndTable();
                 }
                 if (config.KoStripLowerHolds == 0)
-                    ImGui.TextDisabled("Nothing ticked: the lower garment slides straight off.");
+                    ImGui.TextDisabled("Nothing ticked: the lower garment falls free without Tearing or Hold slip.");
                 ImGui.Spacing();
             }
 
+            ArmorDetachmentCombo("Tearing##armordetach", new[] { "Off", "Top", "Lower", "Both" },
+                () => (config.KoStripTearing ? 1 : 0) | (config.KoStripLowerTearing ? 2 : 0),
+                v => { config.KoStripTearing = (v & 1) != 0; config.KoStripLowerTearing = (v & 2) != 0; });
+            HelpMarker("Select at least one hold per garment. Compatible tops rip down the front.\n" +
+                       "Skirts open from the hem and fitted bottoms split along the side.");
             ArmorDetachmentCombo("Pull##armordetach", GarmentTether.PullLabels,
                 () => config.KoStripHangPull, v => config.KoStripHangPull = v);
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +
                        "Applies to the next detachment.");
 
-            ArmorDetachmentCombo("Hold slip##armordetach", new[] { "Fixed", "Loose", "Slide and catch" },
-                () => config.KoStripHoldSlip, v => config.KoStripHoldSlip = v);
-            HelpMarker("Tick at least one hold. Loose allows a short slip. Slide and catch lets the selected parts\n" +
-                       "slide farther along the body or limb before catching. Gravity and Pull drive the slide.\n" +
-                       "Applies to the next detachment.");
+            ArmorDetachmentCombo("Hold slip##armordetach", new[] { "Fixed", "Loose", "Slide and catch", "Slide off" },
+                () => config.KoStripHoldSlip == 4 ? 3 : config.KoStripHoldSlip,
+                v => config.KoStripHoldSlip = v == 3 ? 4 : v);
+            HelpMarker("Select at least one hold. Loose and Slide and catch follow gravity and Pull.\n" +
+                       "Slide off releases past the feet.\n" +
+                       "Pull adjusts slide speed. Applies to the next detachment.");
 
         }
-
-        ImGui.EndDisabled();
 
         if (ImGui.Button("Detach Now##armordetach"))
         {

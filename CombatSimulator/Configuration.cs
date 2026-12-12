@@ -3,6 +3,7 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
+using GarmentTether = AdvancedRagdoll.Attachment.GarmentTether;
 using System.Collections.Generic;
 using System.Linq;
 using CombatSimulator.Animation;
@@ -124,10 +125,10 @@ public partial class Configuration : IPluginConfiguration
     // Armor Detachment (Ragdoll tab): "Detach armor" - Off, On KO (at the knockout itself), or On ragdoll
     // activated (the moment the body's ragdoll physics starts). Replaced KoStripEnabled / KoStripOnHitEnabled
     // (2026-11-22, MigrateKoStripTrigger).
-    public Dev.ArmorDetachmentTrigger KoStripTrigger { get; set; } = Dev.ArmorDetachmentTrigger.Off;
+    public Dev.ArmorDetachmentTrigger KoStripTrigger { get; set; } = Dev.ArmorDetachmentTrigger.OnKo;
     public bool KoStripHead { get; set; } = true;
     public bool KoStripBody { get; set; } = true;
-    public bool KoStripHands { get; set; } = true;
+    public bool KoStripHands { get; set; } = false;
     public bool KoStripLegs { get; set; } = true;
     public bool KoStripFeet { get; set; } = false;
     public bool KoStripEars { get; set; } = false;
@@ -141,16 +142,6 @@ public partial class Configuration : IPluginConfiguration
     public bool KoStripAllies { get; set; } = false;
     public bool KoStripEnemies { get; set; } = false;
 
-    // Physically drop removed pieces instead of just hiding them. The UI sets both together; separate
-    // fields remain because hats/accessories and clothing take different runtime paths.
-    public bool KoStripPhysicsDrop { get; set; } = true;
-    public bool KoStripPhysicsDropClothing { get; set; } = true;
-
-    // "Removed pieces" = Break apart: with the physical drop on, a body top / lower garment comes off as
-    // several pieces (torso, sleeves, tails; waist, legs, skirt), each its own helper clone
-    // (Dev/GarmentBreak.cs). Off by default (2026-12-07).
-    public bool KoStripBreakApart { get; set; } = false;
-
     // Auto-recycle: despawn a physics-dropped piece a fixed time after it settles, rather than letting
     // it linger until reset/zone-change. Off by default — a stale dropped piece surviving into a zone
     // transition is the known crash exposure this exists to reduce.
@@ -161,15 +152,27 @@ public partial class Configuration : IPluginConfiguration
     // "Drop when the body settles" were removed 2026-12-07; MigrateArmorDetachmentGarmentHolds): which parts
     // of the top / lower garment stay on the body (sums of the GarmentTether.Top* / Lower* bits; none ticked:
     // it slides straight off) and how hard the rest is pulled down (index into GarmentTether.PullLabels).
-    // Defaults: the top stays on at the waist, collar and both arms; the lower garment comes off
-    // completely; a gentle pull (index 1 of GarmentTether.PullLabels).
-    public int KoStripTopHolds { get; set; } =
-        AdvancedRagdoll.Attachment.GarmentTether.TopWaist | AdvancedRagdoll.Attachment.GarmentTether.TopCollar |
-        AdvancedRagdoll.Attachment.GarmentTether.TopLeftUpperArm | AdvancedRagdoll.Attachment.GarmentTether.TopLeftForearm |
-        AdvancedRagdoll.Attachment.GarmentTether.TopRightUpperArm | AdvancedRagdoll.Attachment.GarmentTether.TopRightForearm;
-    public int KoStripLowerHolds { get; set; } = 0;
-    public int KoStripHangPull { get; set; } = 1;
-    public int KoStripHoldSlip { get; set; }
+    // Every part in the two "stays on at" tables, and nothing else.
+    internal const int AllTopHolds =
+        GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
+        GarmentTether.TopLeftUpperArm | GarmentTether.TopLeftForearm |
+        GarmentTether.TopRightUpperArm | GarmentTether.TopRightForearm;
+    internal const int AllLowerHolds =
+        GarmentTether.LowerWaist | GarmentTether.LowerLeftThigh | GarmentTether.LowerLeftShin |
+        GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
+    public int KoStripTopHolds { get; set; } = AllTopHolds;
+    public int KoStripLowerHolds { get; set; } = AllLowerHolds;
+    public int KoStripHangPull { get; set; } = 2;
+    public bool KoStripTearing { get; set; } = true;
+    public bool KoStripLowerTearing { get; set; } = true;
+
+    // Keep saved Slide off at 4. Retired mode 3 falls back to Slide and catch.
+    private int holdSlip = 2;
+    public int KoStripHoldSlip
+    {
+        get => holdSlip;
+        set => holdSlip = value is 0 or 1 or 2 or 4 ? value : 2;
+    }
 
 
     // Unselected previous implementation of preset 5 (whole-garment slide): how far the top and the lower garment slide down from their worn
@@ -183,9 +186,7 @@ public partial class Configuration : IPluginConfiguration
     /// </summary>
     private static readonly HashSet<string> ArmorDetachmentResetExclusions = new(StringComparer.Ordinal)
     {
-        // The master switch. Resetting it would turn the whole feature off and take the page with
-        // it, which reads as the button having broken something rather than having restored it —
-        // same reasoning as EnableRagdoll on the Ragdoll page (see RagdollPageResetExclusions).
+        // Preserve the selected trigger when resetting garment options.
         nameof(KoStripTrigger),
     };
 

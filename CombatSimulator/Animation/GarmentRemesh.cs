@@ -9,14 +9,17 @@ using System.Text.RegularExpressions;
 namespace CombatSimulator.Animation;
 
 // All inputs are managed snapshots. Never edit a live or shared vertex buffer.
-internal static class GarmentRemesh
+internal static partial class GarmentRemesh
 {
-    internal record Control(string Bone, string Host, Vector3 Center);
+    internal record Control(string Bone, string Host, Vector3 Center, int Side = 0);
     internal record Output(byte[] Bytes, int First, Control[] Controls);
-    private record Vertex(int W, int B, int Width, int Host, Vector3 Point, int Table);
+    private record Vertex(int WeightOffset, int BoneOffset, int Width, int Host, Vector3 Point, int Table)
+    {
+        public int W = WeightOffset, B = BoneOffset, Side;
+    }
     private static readonly string[] SparePrefixes = ["j_oya_", "j_hito_", "j_naka_", "j_kusu_", "j_ko_", "j_sk_"];
 
-    internal static Output? Generate(Type writer, ModelGeometryData data, string[] skeleton, HashSet<int> hidden)
+    internal static Output? Generate(Type writer, ModelGeometryData data, string[] skeleton, HashSet<int> hidden, bool tear = false, bool lower = false, uint attributes = uint.MaxValue)
     {
         if (data.FileHeader.Version != 0x01000006 || data.Lods.Length == 0 || data.BoneTables.Length == 0) return null;
         dynamic mdl = Activator.CreateInstance(writer, data.Data)!;
@@ -30,12 +33,35 @@ internal static class GarmentRemesh
         byte[] buffer = mdl.RemainingData;
         var vertices = new List<Vertex>();
         var meshes = new List<int>();
+        var activeFaces = new Dictionary<int, bool[]>();
         var tables = new Dictionary<int, List<ushort>>();
         var lod = data.Lods[0];
         for (int mi = lod.MeshIndex; mi < lod.MeshIndex + lod.MeshCount; mi++)
         {
             var mesh = data.Meshes[mi];
             if (hidden.Contains(mesh.MaterialIndex) || Regex.IsMatch(materials[mesh.MaterialIndex], @"mt_c\d{4}b\d{4}", RegexOptions.IgnoreCase)) continue;
+            // The MDL may contain several mutually exclusive outfits in one mesh.
+            // Allocate controls only to vertices referenced by enabled submeshes.
+            bool[]? visible = null;
+            if (attributes != uint.MaxValue && mesh.SubMeshCount > 0)
+            {
+                visible = new bool[mesh.VertexCount];
+                var active = new bool[mesh.IndexCount];
+                int indexBase = checked((int)mdl.IndexOffset[0]);
+                for (int i = mesh.SubMeshIndex; i < mesh.SubMeshIndex + mesh.SubMeshCount; i++)
+                {
+                    var sub = data.Submeshes[i];
+                    if ((sub.AttributeIndexMask & attributes) != sub.AttributeIndexMask) continue;
+                    Array.Fill(active, true, checked((int)(sub.IndexOffset - mesh.StartIndex)), checked((int)sub.IndexCount));
+                    for (int k = 0; k < sub.IndexCount; k++)
+                    {
+                        int offset = checked(indexBase + ((int)sub.IndexOffset + k) * 2);
+                        visible[BitConverter.ToUInt16(buffer, offset)] = true;
+                    }
+                }
+                if (!visible.Contains(true)) continue;
+                if (tear) activeFaces.Add(mi, active);
+            }
             int table = mesh.BoneTableIndex;
             if (table >= data.BoneTables.Length || mesh.VertexCount == 0) continue;
             var palette = data.BoneTables[table].BoneIndex;
@@ -53,12 +79,14 @@ internal static class GarmentRemesh
             }
             for (int v = 0; v < mesh.VertexCount; v++)
             {
+                if (visible != null && !visible[v]) continue;
                 int w = At(v, weight.Stream, weight.Offset, width), b = At(v, bone.Stream, bone.Offset, width);
                 int dominant = -1;
                 for (int k = 0; k < width; k++)
                 {
                     if (buffer[w + k] == 0) continue;
                     if (buffer[b + k] >= palette.Length) return null;
+                    if (tear && !skeleton.Contains(names[palette[buffer[b + k]]])) continue;
                     if (dominant < 0 || buffer[w + k] > buffer[w + dominant]) dominant = k;
                 }
                 if (dominant < 0) continue;
@@ -76,8 +104,13 @@ internal static class GarmentRemesh
             tables.TryAdd(table, palette.ToList());
         }
         if (vertices.Count < 32 || vertices.Count > 300000) return null;
+        if (tear)
+        {
+            CutGarment((object)mdl, data, meshes, vertices, lower, activeFaces);
+            buffer = mdl.RemainingData;
+        }
         // Reserve one patch for each dominant host, then split the widest remaining patches.
-        var seeds = vertices.GroupBy(v => v.Host).OrderByDescending(g => g.Count()).Take(available.Length).Select(g => g.First()).ToList();
+        var seeds = vertices.GroupBy(v => (v.Host, v.Side)).OrderByDescending(g => g.Key.Side != 0).ThenByDescending(g => g.Count()).Take(available.Length).Select(g => g.First()).ToList();
         var distances = Enumerable.Repeat(float.PositiveInfinity, vertices.Count).ToArray();
         int limit = Math.Min(available.Length, Math.Max(seeds.Count, Math.Max(8, (int)Math.Sqrt(vertices.Count / 10))));
         for (int i = 0; i < seeds.Count && seeds.Count < limit; i++)
@@ -86,25 +119,25 @@ internal static class GarmentRemesh
             for (int j = 0; j < vertices.Count; j++)
             {
                 var v = vertices[j];
-                if (v.Host == seeds[i].Host) distances[j] = Math.Min(distances[j], Vector3.DistanceSquared(v.Point, seeds[i].Point));
+                if (v.Host == seeds[i].Host && v.Side == seeds[i].Side) distances[j] = Math.Min(distances[j], Vector3.DistanceSquared(v.Point, seeds[i].Point));
                 if (distances[j] < float.PositiveInfinity && distances[j] > farthest) { best = j; farthest = distances[j]; }
             }
             if (i == seeds.Count - 1 && best >= 0) seeds.Add(vertices[best]);
         }
         if (seeds.Count < 4) return null;
-        var controls = seeds.Select((v, i) => new Control(available[i], names[v.Host], v.Point)).ToArray();
+        var controls = seeds.Select((v, i) => new Control(available[i], names[v.Host], v.Point, v.Side)).ToArray();
         foreach (var v in vertices)
         {
             int a = -1, b = -1;
             float da = float.MaxValue, db = float.MaxValue;
             for (int k = 0; k < seeds.Count; k++)
             {
-                if (seeds[k].Host != v.Host) continue;
+                if (seeds[k].Host != v.Host || seeds[k].Side != v.Side) continue;
                 float d = Vector3.DistanceSquared(v.Point, seeds[k].Point);
                 if (d < da) { b = a; db = da; a = k; da = d; }
                 else if (d < db) { b = k; db = d; }
             }
-            if (a < 0) continue;
+            if (a < 0) { if (v.Side != 0) return null; continue; }
             int second = b < 0 || v.Width == 4 ? 0 : (int)Math.Round(64 * da / Math.Max(1e-10f, da + db));
             Rewrite(buffer, v, tables[v.Table], first + a, first + b, second);
         }

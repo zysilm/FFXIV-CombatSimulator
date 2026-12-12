@@ -6,6 +6,23 @@ namespace CombatSimulator.Animation;
 
 internal static class GarmentSlide
 {
+    // Sample one shared route for all holds so the shoulders and waist do not diverge.
+    public static Vector3 AlongBody(Vector3 start, Vector3 hip, Vector3 knee, Vector3 ankle,
+        float pull, float dt, ref float progress)
+    {
+        Vector3 end = ankle + (ankle - knee) * .55f;
+        float first = Vector3.Distance(start, hip);
+        float second = Vector3.Distance(hip, knee);
+        float length = first + second + Vector3.Distance(knee, end);
+        if (!float.IsFinite(length) || length < .001f) return default;
+        progress = Math.Clamp(progress + dt * (.65f + .45f * Math.Clamp(pull, 0, 2)) / length, 0, 1);
+        float distance = length * progress;
+        if (distance < first) return (hip - start) * (distance / first);
+        if (distance < first + second) return Vector3.Lerp(hip, knee, (distance - first) / second) - start;
+        if (progress >= 1 || length <= first + second) return end - start;
+        return Vector3.Lerp(knee, end, (distance - first - second) / (length - first - second)) - start;
+    }
+
     // Store progress along the live limb, never a frozen world-space displacement.
     public static Vector3 Advance(Vector3 axis, int mode, float pull, float dt, ref float fraction, ref float speed)
     {

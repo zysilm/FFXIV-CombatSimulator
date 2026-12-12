@@ -37,7 +37,7 @@ internal sealed class GarmentMeshConstraints
         (center[i],Limit(torque[i]/Math.Max(1e-6f,inertia[i]),.15f));
 
 
-    public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility, int firstControl = int.MaxValue)
+    public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility, int firstControl = int.MaxValue, GarmentRemesh.Control[]? controls=null)
     {
         this.firstControl=firstControl;
         center=new Vector3[mobility.Length];
@@ -46,7 +46,7 @@ internal sealed class GarmentMeshConstraints
         Skin = new Matrix4x4[mobility.Length];
         Correction = new Vector3[mobility.Length];
         total = new float[mobility.Length];
-        var cells = new Dictionary<(int,int,int),int>();
+        var cells = new Dictionary<(int,int,int,int),int>();
         var map = new int[vertices.Count];
         Array.Fill(map,-1);
         foreach (int i in indices)
@@ -55,7 +55,12 @@ internal sealed class GarmentMeshConstraints
             var v = vertices[i];
             var p = v.WorldPosition;
             if (!(p.LengthSquared() < 100)) throw new ArgumentException("Invalid garment position");
-            var key = ((int)MathF.Round(p.X*32), (int)MathF.Round(p.Y*32), (int)MathF.Round(p.Z*32));
+            // Do not weld opposite lips of a cut back together in the particle grid.
+            int side=0;
+            if(controls!=null)
+                foreach(var weight in v.Influences)
+                    if(weight.BoneIndex>=firstControl) side=controls[weight.BoneIndex-firstControl].Side;
+            var key = (side,(int)MathF.Round(p.X*32), (int)MathF.Round(p.Y*32), (int)MathF.Round(p.Z*32));
             if (!cells.TryGetValue(key,out int k))
             {
                 if (nodes.Count >= 4096) throw new ArgumentException("Garment exceeds particle budget");

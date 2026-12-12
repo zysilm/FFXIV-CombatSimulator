@@ -1,4 +1,6 @@
-# Garment break apart (2026-12-07)
+# Archived garment splitting experiment (2026-12-07)
+
+> Retired on 2026-12-12. The following notes describe historical behavior. Armor Detachment now drops each top and lower garment whole.
 
 Ragdoll tab → **Armor Detachment** → **Removed pieces** = **Break apart** (third choice after "Fall physically"
 and "Just vanish"; stored as `KoStripBreakApart`, default off, so new installs still get "Fall physically"; saved

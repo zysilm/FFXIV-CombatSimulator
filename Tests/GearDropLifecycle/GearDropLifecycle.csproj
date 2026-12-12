@@ -4,16 +4,16 @@
     <!-- GearDropOperation is internal to the library; the library grants this test InternalsVisibleTo (from
          0.1.0-beta.2). Keep the version equal to CombatSimulator.csproj's. -->
     <PackageReference Include="AdvancedRagdoll" Version="0.1.0-beta.8" />
-    <!-- The seams run (argument "seams") reads real garments from the game data. -->
+    <!-- Garment tests read reference skeletons from the game data. -->
     <PackageReference Include="Lumina" Version="7.6.0" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Dev/KoStripController.cs" Link="Production/KoStripController.cs" />
-    <Compile Include="../../CombatSimulator/Dev/GarmentBreak.cs" Link="Production/GarmentBreak.cs" />
     <Compile Include="../../CombatSimulator/Animation/ModelGeometryData.cs" Link="Production/ModelGeometryData.cs" />
     <Compile Include="../../CombatSimulator/Animation/RenderedGeometryDecoder.cs" Link="Production/RenderedGeometryDecoder.cs" />
-    <Compile Include="../../CombatSimulator/Animation/GarmentRegionWeights.cs" Link="Production/GarmentRegionWeights.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentModelCache.cs" Link="Production/GarmentModelCache.cs" />
+    <Compile Include="../../CombatSimulator/Animation/GarmentTear.cs" Link="Production/GarmentTear.cs" />
+    <Compile Include="../../CombatSimulator/Animation/GarmentSlide.cs" Link="Production/GarmentSlide.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentRemesh.cs" Link="Production/GarmentRemesh.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentMeshConstraints.cs" Link="Production/GarmentMeshConstraints.cs" />
     <Compile Include="../RagdollHullFit/Skeleton.cs" Link="Shared/Skeleton.cs" />

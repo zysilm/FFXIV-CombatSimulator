@@ -277,16 +277,6 @@ public unsafe partial class DismembermentController : IDisposable
         public float GearGroundSampleZ;
         public bool GearGroundHasSample;
         public int GearSquashAxis = -1;                       // locked gravity-aligned crush axis (-1 = unset)
-        // Break apart: the region of the garment this clone shows (Whole = all of it) and the regions the
-        // garment broke into (GarmentBreak bits). The rest of the skeleton is collapsed at the seam joints
-        // every frame (IsolateGarmentRegion).
-        public GarmentRegion GearRegion = GarmentRegion.Whole;
-        public int GearRegionMask;
-        public GarmentRegion[]? GearRegionMap;               // effective region per bone
-        public int[]? GearRegionRootOf;                      // per bone: the first bone of its region chain
-        public int[]? GearRegionKeptRoots;                   // the shown region's first bones (seam joints)
-        public Vector3[]? GearRegionTargets;                 // per-frame scratch: collapse point per bone
-        public Vector3[]? GearRegionPositions;               // per-frame scratch: bone positions before the collapse
         public bool GearLimp;                                 // came off the hanging way: joints open, no worn-shape hold
         public Vector3 GearStartVelocity;                     // average start velocity of the rig bodies (diagnostics)
         public int GearReleaseChecks;                         // release diagnostics logged so far (0.5 s, 2 s)
@@ -351,7 +341,8 @@ public unsafe partial class DismembermentController : IDisposable
         public int SlipMode;
         public GarmentMeshConstraints? MeshConstraints;
         public ClothBinding[] ClothBones = Array.Empty<ClothBinding>();
-        public float SlipPull;
+        public float SlipPull, SlideProgress;
+        public bool SlidOff;
         public float[] Flatten = Array.Empty<float>();
         public bool[] FlattenShapeApplied = Array.Empty<bool>();
     }
@@ -463,8 +454,6 @@ public unsafe partial class DismembermentController : IDisposable
         public string? GearHiddenOppositeRootBone;
         public bool GearRealAttachmentRequested;
         public bool GearTethered;
-        public GarmentRegion GearRegion = GarmentRegion.Whole;
-        public int GearRegionMask;
     }
 
     private sealed class RenderedHumanAppearance
@@ -794,11 +783,8 @@ public unsafe partial class DismembermentController : IDisposable
     /// <paramref name="keepModelSlot"/>, freezes it, and tumbles it from <paramref name="attachBone"/>.
     /// For paired Hands/Feet models, <paramref name="hiddenOppositeRootBone"/> hides the other side so two calls
     /// can create independent left/right clones. The caller unequips the real slot afterward.</summary>
-    /// <remarks>Break apart: <paramref name="region"/> is the one region of the garment this clone shows,
-    /// <paramref name="regionMask"/> every region the garment broke into (one call per region).</remarks>
     internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, string? glamourBase64,
-        bool hideSkin = false, string? hiddenOppositeRootBone = null,
-        GarmentRegion region = GarmentRegion.Whole, int regionMask = 0)
+        bool hideSkin = false, string? hiddenOppositeRootBone = null)
     {
         if (sourceAddress == nint.Zero || string.IsNullOrEmpty(attachBone) || keepModelSlot < 0) return null;
 
@@ -816,14 +802,11 @@ public unsafe partial class DismembermentController : IDisposable
 
         // A new explicit detachment replaces the previous piece. Persistent/visual-only clones
         // must not permanently suppress subsequent requests after the player gets dressed again.
-        // The regions of one break are spawned one after another and are all still uncommitted: a region
-        // replaces the same region, or any piece of the slot that has already come off.
         for (var i = clones.Count - 1; i >= 0; i--)
         {
             var old = clones[i];
             if (old.SourceAddress != sourceAddress || old.GearKeepModelSlot != keepModelSlot ||
                 !string.Equals(old.GearHiddenOppositeRootBone, hiddenOppositeRootBone, StringComparison.Ordinal)) continue;
-            if (old.GearRegion != region && old.GearOperation is { IsCommitted: false, IsCancelled: false }) continue;
             DespawnClone(old);
             clones.RemoveAt(i);
         }
@@ -837,14 +820,9 @@ public unsafe partial class DismembermentController : IDisposable
             // Body / legs: "half off, hanging on the body", the limp rig with the held segments left on the
             // body (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
             // while the tethered version is being evaluated in game.
-            GearRealAttachmentRequested = !StayOnBodyUsesTether && keepModelSlot is 1 or 3 &&
-                config.KoStripPhysicsDropClothing,
-            // Hangs only if one of its own segments is held. A broken garment hangs on by its anchor region
-            // (torso / waist) only; sleeves, legs, tails and skirt panels are torn off and fall.
+            GearRealAttachmentRequested = !StayOnBodyUsesTether && keepModelSlot is 1 or 3,
             GearTethered = StayOnBodyUsesTether && keepModelSlot is 1 or 3 && hiddenOppositeRootBone == null &&
-                config.KoStripPhysicsDropClothing && GarmentWillHang(keepModelSlot, region, regionMask),
-            GearRegion = region,
-            GearRegionMask = region == GarmentRegion.Whole ? 0 : regionMask,
+                GarmentWillHang(keepModelSlot),
             // CharacterSetup.CopyFromCharacter copies the actor's game-side setup, not necessarily
             // the model currently rendered by Glamourer. Remember the live rendered garment so the
             // clone cannot arm against that bootstrap appearance while a race/customize redraw is
@@ -1183,8 +1161,6 @@ public unsafe partial class DismembermentController : IDisposable
             GearExpectedAppearanceSignature = p.GearExpectedAppearanceSignature,
             GearHideSkin = p.GearHideSkin,
             GearHiddenOppositeRootBone = p.GearHiddenOppositeRootBone,
-            GearRegion = p.GearRegion,
-            GearRegionMask = p.GearRegionMask,
         });
         log.Info($"Dismember: clone idx={index} bone={p.LimbRootBone} at ({severancePos.X:F1},{severancePos.Y:F1},{severancePos.Z:F1})");
     }
@@ -1778,10 +1754,6 @@ public unsafe partial class DismembermentController : IDisposable
         // and folded the rig into a knot. A settling garment should just slide/drape, not be flung.
 
         var mass = MathF.Max(0.05f, spec.Mass);
-        // Break apart: a torn-off region (sleeve, leg, tail, skirt) gets a small push away from the body so
-        // the pieces scatter instead of landing as one stack; the anchor region does not.
-        if (GarmentBreak.IsDetached(c.GearRegion))
-            baseLinear += ResolveRegionSeparationVelocity(skel, c, skelPos, skelRot);
         if (IsPairedGearPiece(c))
         {
             ResolvePairedGearReleaseVelocity(c, baseLinear, baseAngular,
@@ -1884,21 +1856,7 @@ public unsafe partial class DismembermentController : IDisposable
                 BodyGarmentInitialSwingFactor, BodyGarmentPoseGuideArmForce);
         }
 
-        // Coat tails / skirt panels have no segment in the garment rigs above: they ride one waist-sized
-        // body at the hip, and their j_sk_ chains hang from it (DriveSkirtHang).
-        if (c.GearRegion is GarmentRegion.Tail or GarmentRegion.Skirt && bodySpecs.Count == 0)
-        {
-            AddGarmentRigBody(skel, c, rig, bodySpecs, indexByName, "j_kosi", null,
-                skelPos, skelRot, new Vector3(
-                    MathF.Max(0.045f, spec.Half.X * 0.75f),
-                    MathF.Max(0.018f, spec.Half.Y * 0.16f),
-                    MathF.Max(0.035f, spec.Half.Z * 0.65f)), mass * 0.3f, baseLinear, baseAngular, anyRegion: true);
-        }
-
-        // A torn-off region has its own push (ResolveRegionSeparationVelocity); everything else comes off the
-        // hanging way: held parts stay, the rest is pulled off (all of it when nothing is held).
-        if (!GarmentBreak.IsDetached(c.GearRegion))
-            ApplyGarmentTether(skel, c, rig, bodySpecs, joints, skelPos, skelRot);
+        ApplyGarmentTether(skel, c, rig, bodySpecs, joints, skelPos, skelRot);
 
         // Cloth has no joint stiffness to speak of. The stiff rig default resists several times the torque
         // a garment segment's own weight produces, which made the whole chain land as one rigid board.
@@ -1919,8 +1877,6 @@ public unsafe partial class DismembermentController : IDisposable
         var startVelocity = Vector3.Zero;
         foreach (var bodySpec in bodySpecs) startVelocity += bodySpec.LinearVelocity;
         c.GearStartVelocity = bodySpecs.Count > 0 ? startVelocity / bodySpecs.Count : Vector3.Zero;
-        if (c.GearRegion != GarmentRegion.Whole)
-            return bodySpecs.Count >= 1;
         return bodySpecs.Count >= 3 && joints.Count > 0;
     }
 
@@ -1950,9 +1906,9 @@ public unsafe partial class DismembermentController : IDisposable
         else
             c.GearTethered = false;
         var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
-        rig.SlipMode = Math.Clamp(config.KoStripHoldSlip, 0, 2);
+        rig.SlipMode = config.KoStripHoldSlip;
         rig.SlipPull = pullStrength;
-        if (pinned > 0 && c.GearRegion == GarmentRegion.Whole)
+        if (pinned > 0)
             rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
         var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKeepModelSlot);
         var lift = GarmentTether.LiftDirection(towardFeet, ResolveGarmentLateral(skel, c, skelPos, skelRot),
@@ -2023,7 +1979,7 @@ public unsafe partial class DismembermentController : IDisposable
                     mobility[i]=1;
                 }
             }
-            var result = new GarmentMeshConstraints(vertices, indices, mobility, c.Override?.First ?? int.MaxValue);
+            var result = new GarmentMeshConstraints(vertices, indices, mobility, c.Override?.First ?? int.MaxValue, c.Override?.Pairs);
             log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
             return result;
         }
@@ -2046,7 +2002,38 @@ public unsafe partial class DismembermentController : IDisposable
         }
 
         var source = sourceN.Value;
-        if (rig.SlipMode != 0)
+        if (rig.SlipMode == 4 && rig.SlideProgress >= 1)
+        {
+            // The final pin update supplied the exit velocity. Leave the dynamic bodies free.
+            for (int i = 0; i < rig.Bodies.Count; i++)
+            {
+                var rb = rig.Bodies[i];
+                rb.Pinned = false;
+                rig.Bodies[i] = rb;
+            }
+            rig.SlidOff = true;
+            c.GearTethered = false;
+            return;
+        }
+        bool lower = c.GearKeepModelSlot == 3;
+        if (rig.SlipMode == 4 &&
+            TryGetBoneWorldPosition(source, sourcePos, sourceRot, lower ? "j_kosi" : "j_sebo_c", out var start) &&
+            TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var hip, "j_asi_a_l", "j_asi_a_r") &&
+            TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var knee, "j_asi_b_l", "j_asi_b_r") &&
+            TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var ankle, "j_asi_c_l", "j_asi_c_r"))
+        {
+            var offset = GarmentSlide.AlongBody(start, hip, knee, ankle,
+                rig.SlipPull, frameDt, ref rig.SlideProgress);
+            offset.Y = Math.Max(offset.Y, c.GearGroundY + .025f - start.Y);
+            for (int i = 0; i < rig.Bodies.Count; i++)
+            {
+                var rb = rig.Bodies[i];
+                if (!rb.Pinned) continue;
+                rb.SlipOffset = offset;
+                rig.Bodies[i] = rb;
+            }
+        }
+        else if (rig.SlipMode != 0)
         {
             Span<Vector3> offsets = stackalloc Vector3[rig.Bodies.Count];
             offsets.Clear();
@@ -2576,12 +2563,8 @@ public unsafe partial class DismembermentController : IDisposable
         Vector3 requestedHalf,
         float mass,
         Vector3 baseLinear,
-        Vector3 baseAngular,
-        bool anyRegion = false)
+        Vector3 baseAngular)
     {
-        // Break apart: a region's rig keeps only the garment segments on its own bones.
-        if (!anyRegion && !IsBoneInGearRegion(skel, c, boneName))
-            return false;
         if (!TryGetBoneWorldPosition(skel, skelPos, skelRot, boneName, out var boneWorldPos) ||
             !TryGetBoneWorldRotation(skel, skelRot, boneName, out var boneWorldRot))
         {
@@ -2650,50 +2633,16 @@ public unsafe partial class DismembermentController : IDisposable
         return true;
     }
 
-    /// <summary>
-    /// Will this garment (or this region of it) hang on the body: is one of its own rig segments held by the
-    /// parts ticked under "stays on at"? Nothing held: it slides straight off.
-    /// </summary>
-    private bool GarmentWillHang(int slot, GarmentRegion region, int regionMask)
+    private static readonly string[] TopRigBones =
+        { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c", "j_sako_l", "j_sako_r", "j_ude_a_l", "j_ude_b_l", "j_ude_a_r", "j_ude_b_r" };
+    private static readonly string[] LowerRigBones = { "j_kosi", "j_asi_a_l", "j_asi_b_l", "j_asi_a_r", "j_asi_b_r" };
+
+    private bool GarmentWillHang(int slot)
     {
         var holds = slot == 1 ? config.KoStripTopHolds : config.KoStripLowerHolds;
-        return GarmentBreak.WillHang(slot, region, regionMask,
-            bone => GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, slot, bone, holds));
-    }
-
-    private bool IsBoneInGearRegion(SkeletonAccess skel, Clone c, string boneName)
-    {
-        if (c.GearRegion == GarmentRegion.Whole) return true;
-        var n = Math.Min(skel.BoneCount, skel.ParentCount);
-        if (c.GearRegionMap == null || c.GearRegionMap.Length != n)
-            BuildGarmentRegionMap(skel, c, n);
-        var idx = boneService.ResolveBoneIndex(skel, boneName);
-        return idx >= 0 && idx < n && c.GearRegionMap![idx] == c.GearRegion;
-    }
-
-    // Away from the body: a sleeve / leg sideways out of its own side, coat tails and skirt panels
-    // backwards (the source root's heading: the one reliable front reference), with a little lift.
-    private const float RegionSeparationSpeed = 0.9f;
-    private const float RegionSeparationLift = 0.45f;
-
-    private Vector3 ResolveRegionSeparationVelocity(SkeletonAccess skel, Clone c, Vector3 skelPos, Quaternion skelRot)
-    {
-        Vector3 away;
-        switch (c.GearRegion)
-        {
-            case GarmentRegion.LeftSleeve or GarmentRegion.LeftLeg:
-                away = -ResolveGarmentLateral(skel, c, skelPos, skelRot);
-                break;
-            case GarmentRegion.RightSleeve or GarmentRegion.RightLeg:
-                away = ResolveGarmentLateral(skel, c, skelPos, skelRot);
-                break;
-            default:
-                away = -Vector3.Transform(Vector3.UnitZ, c.Handoff?.SkeletonRot ?? c.SeveranceWorldRot);
-                break;
-        }
-        away.Y = 0f;
-        away = away.LengthSquared() > 1e-6f ? Vector3.Normalize(away) : Vector3.Zero;
-        return away * RegionSeparationSpeed + Vector3.UnitY * RegionSeparationLift;
+        foreach (var bone in slot == 1 ? TopRigBones : LowerRigBones)
+            if (GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, slot, bone, holds)) return true;
+        return false;
     }
 
     private void AddGarmentRigJoint(
@@ -3317,10 +3266,6 @@ public unsafe partial class DismembermentController : IDisposable
                 log.Warning("GarmentOverride: pose invalid, retiring binding");
                 return false;
             }
-            // Last write of the frame: whatever posed the clone above (live mirror, frozen pose, rig,
-            // flattening, skirt hang), a broken-off region shows only its own part of the garment.
-            if (keep && c.GearRegion != GarmentRegion.Whole)
-                IsolateGarmentRegion(skel, c);
             return keep;
         }
 
@@ -3587,7 +3532,7 @@ public unsafe partial class DismembermentController : IDisposable
                 ApplyHandoffPose(skel, c);
             if (TryUpdateGarmentVisualBind(skel, c))
                 return true;
-            if (UseAdvancedGarmentPhysics(c) && c.GearVisualBindStarted)
+            if (IsGarmentHandoffGear(c) && c.GearVisualBindStarted)
             {
                 ApplyLastGarmentVisualBindPose(c);
                 c.SettleFrames = 0;
@@ -3684,8 +3629,7 @@ public unsafe partial class DismembermentController : IDisposable
                 }
             }
             c.Armed = true;
-            log.Info($"GearDrop: clone idx={c.ObjectIndex} armed (slot={c.GearKeepModelSlot}, bone={c.LimbRootBone}" +
-                     (c.GearRegion != GarmentRegion.Whole ? $", region={GarmentBreak.Name(c.GearRegion)}, hanging={c.GearTethered}" : "") + ")");
+            log.Info($"GearDrop: clone idx={c.ObjectIndex} armed (slot={c.GearKeepModelSlot}, bone={c.LimbRootBone}, hanging={c.GearTethered})");
             return true;
         }
 
@@ -3875,9 +3819,7 @@ public unsafe partial class DismembermentController : IDisposable
             else
                 PlayerRagdollController?.ApplyExternalRigPoseGuidance(c.GearRagdollRig, poseGuideStrength);
         }
-        // The handoff drag pulls the whole rig back toward the body: a half-off garment is being pulled away,
-        // and a torn-off region (Break apart) is meant to leave it.
-        if (!c.GearLimp && !GarmentBreak.IsDetached(c.GearRegion))
+        if (!c.GearLimp)
             ApplyGarmentHandoffDrag(c, avgPos, avgLinear);
         MaybeResampleGearGround(c, avgPos);
 
@@ -3896,7 +3838,7 @@ public unsafe partial class DismembermentController : IDisposable
             return true;
 
         DriveGarmentRigBones(skel, c, rig, skelPos, skelRot);
-        if (c.GearKeepModelSlot == 1 || c.GearRegion == GarmentRegion.Skirt)
+        if (c.GearKeepModelSlot == 1)
             DriveSkirtHang(skel, c);
         if (c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
         {
@@ -3909,24 +3851,22 @@ public unsafe partial class DismembermentController : IDisposable
     /// <summary>
     /// The parts of a hanging garment that stay on are drawn exactly as the body wears them: after every
     /// other pose writer of the frame (the body's ragdoll included), so the copied pose is the one the body
-    /// is drawn with. Break apart's region collapse is re-applied afterwards: bones outside the region stay
-    /// hidden.
+    /// is drawn with.
     /// </summary>
     private void MirrorHangingGarments()
     {
         if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
         foreach (var c in clones)
         {
-            if (!c.Armed || !c.GearTethered || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig) continue;
+            if (!c.Armed || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig ||
+                (!c.GearTethered && !rig.SlidOff)) continue;
             try
             {
                 if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
-                MirrorPinnedSegments(skel, c, rig);
+                if (c.GearTethered) MirrorPinnedSegments(skel, c, rig);
                 if(c.Override is { } binding && !PoseOverride(skel,binding)) { HideEntireBody(c); continue; }
                 if (rig.MeshConstraints is { } cloth) DriveCloth(skel, c, rig, cloth);
-                AlignGarmentPartials(skel, rig);
-                if (c.GearRegion != GarmentRegion.Whole)
-                    IsolateGarmentRegion(skel, c);
+                if (c.GearTethered) AlignGarmentPartials(skel, rig);
             }
             catch (Exception ex)
             {
@@ -3960,14 +3900,9 @@ public unsafe partial class DismembermentController : IDisposable
             foreach (var rb in rig.Bodies)
                 if (rb.BoneIndex >= 0) pinnedBones[rb.BoneIndex] = rb.Pinned;
             var list = new List<int>();
-            if (c.GearRegion != GarmentRegion.Whole && (c.GearRegionMap == null || c.GearRegionMap.Length != n))
-                BuildGarmentRegionMap(skel, c, n);
             for (var i = 0; i < n; i++)
             {
-                // Only bones the garment can be drawn with: not the weapon / holster attach points (n_buki_*), and
-                // for a Break apart piece only its own region (the rest is collapsed right after anyway).
                 if (BoneName(skel, i).StartsWith("n_buki", StringComparison.Ordinal)) continue;
-                if (c.GearRegion != GarmentRegion.Whole && c.GearRegionMap![i] != c.GearRegion) continue;
                 var bone = i;
                 for (var guard = 0; bone >= 0 && bone < n && guard < 256; guard++)
                 {
@@ -3987,7 +3922,6 @@ public unsafe partial class DismembermentController : IDisposable
             var segments = new List<string>();
             foreach (var rb in rig.Bodies) if (rb.Pinned) segments.Add(rb.BoneName);
             log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot}" +
-                     (c.GearRegion != GarmentRegion.Whole ? $" {GarmentBreak.Name(c.GearRegion)}" : "") +
                      $" hangs on the body: {list.Count} bone(s) mirrored from the body's live pose (pinned segments: {string.Join(", ", segments)})");
         }
         if (rig.MirroredBones.Length == 0) return;
@@ -4053,7 +3987,7 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     /// <summary>
-    /// Diagnostics for a body / legs garment (or one region of it), 0.5 s and 2 s after it was released: does
+    /// Diagnostics for a body or legs garment, 0.5 s and 2 s after it was released: does
     /// it hang, how fast did it start and is it moving, and how far has its first segment come from the body
     /// bone it sat on. One line each.
     /// </summary>
@@ -4071,7 +4005,6 @@ public unsafe partial class DismembermentController : IDisposable
         foreach (var rb in rig.Bodies) if (rb.Pinned) pinned++;
         var v = c.GearStartVelocity;
         log.Info($"GearDrop: release check idx={c.ObjectIndex} slot={c.GearKeepModelSlot} " +
-                 $"{(c.GearRegion == GarmentRegion.Whole ? "whole" : GarmentBreak.Name(c.GearRegion))} " +
                  $"{(c.GearReleaseChecks == 1 ? "0.5" : "2.0")} s after release — hanging={c.GearTethered} " +
                  $"pinned {pinned}/{rig.Bodies.Count} limp={c.GearLimp} {(rig.IsLocal ? "local" : "ragdoll")} sim; " +
                  $"start velocity ({v.X:F2},{v.Y:F2},{v.Z:F2}) {v.Length():F2} m/s, now {averageVelocity.Length():F2} m/s; " +
@@ -4152,7 +4085,7 @@ public unsafe partial class DismembermentController : IDisposable
                         GarmentFlatten.CollapsedHalfExtents(rb.HalfExtents, depthAxis));
                     // The top is created without corpse contacts because it is born around the torso. A
                     // segment that has left the body and gone flat can rest on the corpse like cloth.
-                    if (rig.FlattenShapeApplied[b] && (c.GearKeepModelSlot == 1 || c.GearTethered) && c.GearRagdollRig != null)
+                    if (rig.FlattenShapeApplied[b] && (c.GearKeepModelSlot == 1 || c.GearTethered || rig.SlidOff) && c.GearRagdollRig != null)
                         PlayerRagdollController?.SetExternalRigBodyRagdollContact(c.GearRagdollRig, rb.ExternalIndex, true);
                     else if (rig.FlattenShapeApplied[b] && rb.LocalBody.HasValue)
                         gearNoBodyContactHandles.Remove(rb.LocalBody.Value.Value);
@@ -4314,17 +4247,6 @@ public unsafe partial class DismembermentController : IDisposable
                 // away from it. This is the same anchor-backsolve used by the body garment at j_kosi.
                 return driveRootWorld - Vector3.Transform(driveRootModel, rootRot);
             }
-        }
-
-        // A sleeve / leg region has no waist segment: back the root out of its own first segment the same way.
-        if (c.GearRegion != GarmentRegion.Whole && rig.Bodies.Count > 0 &&
-            !TryGetGarmentRigBoneWorldPosition(c, rig, "j_kosi", out _))
-        {
-            var first = rig.Bodies[0].BoneName;
-            if (TryGetGarmentRigBoneWorldPosition(c, rig, first, out var firstWorld) &&
-                TryCapturedModelPos(skel, c, first, out var firstModel))
-                return firstWorld - Vector3.Transform(firstModel, rootRot);
-            return fallback;
         }
 
         if (c.GearKeepModelSlot is not (1 or 3) ||
@@ -4556,114 +4478,26 @@ public unsafe partial class DismembermentController : IDisposable
         }
     }
 
-    /// <summary>
-    /// Break apart: show only this clone's region of the garment. Every other bone (and every extra
-    /// skeleton hanging off one) is collapsed to ~0 scale at a seam joint: a bone of another side region at
-    /// the first bone of its own region (the other shoulder / hip joint), a bone of the anchor region at
-    /// the nearest first bone of the shown region. Vertices skinned partly across the seam are pulled
-    /// toward that joint, where they already are, instead of toward a far bone (collapsing the torso at
-    /// the waist would drag a sleeve's shoulder half a metre down).
-    /// </summary>
-    private void IsolateGarmentRegion(SkeletonAccess skel, Clone c)
-    {
-        var n = Math.Min(skel.BoneCount, skel.ParentCount);
-        if (n <= 0) return;
-        if (c.GearRegionMap == null || c.GearRegionMap.Length != n)
-            BuildGarmentRegionMap(skel, c, n);
-        var map = c.GearRegionMap!;
-        var rootOf = c.GearRegionRootOf!;
-        var kept = c.GearRegionKeptRoots!;
-        var targets = c.GearRegionTargets!;
-        if (kept.Length == 0)
-        {
-            HideEntireBody(c); // the skeleton has none of this region's bones: nothing of it to show
-            return;
-        }
-
-        var anchor = GarmentBreak.AnchorRegion(c.GearKeepModelSlot);
-        var host = GarmentBreak.HostRegion(c.GearKeepModelSlot, c.GearRegion, c.GearRegionMask);
-        var pose = skel.Pose;
-        var positions = c.GearRegionPositions!;
-        for (var i = 0; i < n; i++)
-        {
-            ref var m = ref pose->ModelPose.Data[i];
-            positions[i] = new Vector3(m.Translation.X, m.Translation.Y, m.Translation.Z);
-        }
-        // Seam points first (all read before anything is written).
-        for (var i = 0; i < n; i++)
-            if (map[i] != c.GearRegion)
-                targets[i] = positions[GarmentBreak.SeamBone(i, map, rootOf, kept, anchor, host)];
-        for (var i = 0; i < n; i++)
-        {
-            if (map[i] == c.GearRegion) continue;
-            ref var m = ref pose->ModelPose.Data[i];
-            m.Translation.X = targets[i].X; m.Translation.Y = targets[i].Y; m.Translation.Z = targets[i].Z;
-            m.Scale.X = 0.0001f; m.Scale.Y = 0.0001f; m.Scale.Z = 0.0001f; // not 0: a singular matrix renders NaN
-        }
-
-        var skeleton = skel.CharBase->Skeleton;
-        if (skeleton == null) return;
-        for (var ps = 1; ps < skeleton->PartialSkeletonCount; ps++)
-        {
-            var ppose = skeleton->PartialSkeletons[ps].GetHavokPose(0);
-            if (ppose == null || ppose->Skeleton == null || ppose->ModelInSync == 0) continue;
-            var count = ppose->ModelPose.Length;
-            if (count < 1 || ppose->Skeleton->Bones.Length < 1) continue;
-            var mainIdx = boneService.ResolveBoneIndex(skel, ppose->Skeleton->Bones[0].Name.String ?? "");
-            if (mainIdx < 0 || mainIdx >= n || map[mainIdx] == c.GearRegion) continue;
-            var t = targets[mainIdx];
-            for (var b = 0; b < count; b++)
-            {
-                ref var m = ref ppose->ModelPose.Data[b];
-                m.Translation.X = t.X; m.Translation.Y = t.Y; m.Translation.Z = t.Z;
-                m.Scale.X = 0.0001f; m.Scale.Y = 0.0001f; m.Scale.Z = 0.0001f;
-            }
-        }
-    }
-
-    private static void BuildGarmentRegionMap(SkeletonAccess skel, Clone c, int n)
-    {
-        var names = new string[n];
-        var parents = new int[n];
-        for (var i = 0; i < n; i++)
-        {
-            names[i] = BoneName(skel, i);
-            var parent = skel.HavokSkeleton->ParentIndices[i];
-            parents[i] = parent >= 0 && parent < n ? parent : -1;
-        }
-        var (map, rootOf, shownRoots) = GarmentBreak.BuildRegionMap(c.GearKeepModelSlot, names, parents,
-            c.GearRegionMask, c.GearRegion);
-        c.GearRegionMap = map;
-        c.GearRegionRootOf = rootOf;
-        c.GearRegionKeptRoots = shownRoots;
-        c.GearRegionTargets = new Vector3[n];
-        c.GearRegionPositions = new Vector3[n];
-    }
-
     private static bool IsGarmentHandoffGear(Clone c)
         => c.GearKeepModelSlot is 1 or 3;
-
-    private bool UseAdvancedGarmentPhysics(Clone c)
-        => config.KoStripPhysicsDropClothing && IsGarmentHandoffGear(c);
 
     // Gloves/boots are rigid, but they use the same host-ragdoll/local-rig lifecycle and bone drive as
     // body/legs. Each side is a one-body rig, which guarantees a real dynamic collider without deflating.
     private bool UseEquipmentRig(Clone c)
-        => UseAdvancedGarmentPhysics(c) || IsPairedGearPiece(c);
+        => IsGarmentHandoffGear(c) || IsPairedGearPiece(c);
 
     // Body/legs garments never do the visual "deflate" squash: an articulated rig settles them, and even
     // the single-body fallback (rig couldn't build) should just rest, not squash. Pieces on a rig skip it
     // too; the hat and rig-less fallbacks keep deflate.
     private bool ShouldSkipGarmentDeflate(Clone c)
-        => c.GearGarmentRig != null || UseAdvancedGarmentPhysics(c);
+        => c.GearGarmentRig != null || IsGarmentHandoffGear(c);
 
     // Before it is released the garment sits exactly where it was worn (the live body pose). A piece that
     // will hang on the body waits there until the body has come to rest, then its free part is pulled off
-    // while the held parts ride the body. A piece with nothing to hold on by (no part ticked, or a region
-    // torn off by Break apart) is placed once and released at once: it slides straight off.
+    // while the held parts ride the body. With no holds it slides off immediately.
     private bool TryUpdateGarmentVisualBind(SkeletonAccess skel, Clone c)
     {
-        if (!UseAdvancedGarmentPhysics(c))
+        if (!IsGarmentHandoffGear(c))
             return false;
 
         if (!c.GearVisualBindStarted)
@@ -4729,7 +4563,7 @@ public unsafe partial class DismembermentController : IDisposable
 
     private bool TryApplyLiveGarmentBindPose(SkeletonAccess skel, Clone c)
     {
-        if (!UseAdvancedGarmentPhysics(c))
+        if (!IsGarmentHandoffGear(c))
             return false;
 
         var sourceSkelN = boneService.TryGetSkeleton(c.SourceAddress);
@@ -5081,7 +4915,7 @@ public unsafe partial class DismembermentController : IDisposable
 
     private void ApplyGarmentHandoffDrag(Clone c, Vector3 bodyPos, Vector3 linearVelocity)
     {
-        if (!UseAdvancedGarmentPhysics(c) || c.GearArmedFrames > GearGarmentHandoffFrames)
+        if (!IsGarmentHandoffGear(c) || c.GearArmedFrames > GearGarmentHandoffFrames)
             return;
 
         if (!float.IsNegativeInfinity(c.GearGroundY) &&
@@ -5590,9 +5424,6 @@ public unsafe partial class DismembermentController : IDisposable
 
     private void ApplyGearGroundContactDamping(Clone c, float averageHeight, float lowestHeight)
     {
-        if (IsGarmentHandoffGear(c) && !UseAdvancedGarmentPhysics(c))
-            return;
-
         if (c.GearArmedFrames < 8 || c.GearRestFrames < 2)
             return;
 
@@ -6204,87 +6035,6 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     /// <summary>
-    /// Break apart: the regions the garment rendered in <paramref name="modelSlot"/> (1 top, 3 lower) breaks
-    /// into, from how its model's vertices are skinned (GarmentBreak.PlanRegions) to the source skeleton. A single
-    /// <see cref="GarmentRegion.Whole"/> when it does not break (no such model, one region only).
-    /// </summary>
-    internal IReadOnlyList<GarmentRegion> PlanGarmentRegions(nint sourceAddress, int modelSlot)
-    {
-        var whole = new[] { GarmentRegion.Whole };
-        if (sourceAddress == nint.Zero || !GarmentBreak.CanBreakSlot(modelSlot)) return whole;
-        var draw = ((GameObject*)sourceAddress)->DrawObject;
-        if (draw == null) return whole;
-        var cb = (CharacterBase*)draw;
-        if (cb->Models == null || modelSlot >= cb->SlotCount || cb->Models[modelSlot] == null) return whole;
-        var resource = (FFXIVClientStructs.FFXIV.Client.System.Resource.Handle.ResourceHandle*)cb->Models[modelSlot]->ModelResourceHandle;
-        if (resource == null) return whole;
-
-        var skelN = boneService.TryGetSkeleton(sourceAddress);
-        if (skelN == null) return whole;
-        var skel = skelN.Value;
-        var n = Math.Min(skel.BoneCount, skel.ParentCount);
-        var names = new string[n];
-        var parents = new int[n];
-        for (var i = 0; i < n; i++)
-        {
-            names[i] = BoneName(skel, i);
-            parents[i] = skel.HavokSkeleton->ParentIndices[i];
-        }
-
-        // The model as rendered (Penumbra's file included): its vertices' skin weights decide the regions.
-        var path = Encoding.UTF8.GetString(resource->FileName.AsSpan());
-        try
-        {
-            if (!Hosting.FfxivMeshSource.TryLoadRenderedModel(resource, path, out var data, out var route))
-            {
-                log.Info($"GearDrop: break apart — model of slot {modelSlot} could not be read ({route}); it drops whole");
-                return whole;
-            }
-            var regions = GarmentBreak.PlanRegions(modelSlot, names, parents, GarmentRegionWeights.Read(data, names));
-            // Pieces that would both stay on the body are drawn as one (no seam pulled into the body between them).
-            var merged = GarmentBreak.MergeHangingNeighbours(regions,
-                (region, mask) => GarmentWillHang(modelSlot, region, mask));
-            if (merged.Count != regions.Count)
-                log.Info($"GearDrop: break apart — chest and belly both stay on the body; drawn as one torso piece");
-            return merged;
-        }
-        catch (Exception ex)
-        {
-            log.Warning(ex, $"GearDrop: break apart — model of slot {modelSlot} could not be read; it drops whole");
-            return whole;
-        }
-    }
-
-    /// <summary>
-    /// Helper clones, for the break budget: the clone slots this actor's pieces could still take
-    /// (<c>Free</c>), and how many clones its pieces already use (<c>Own</c>: the player's clones of every
-    /// kind; for others, others' armour pieces). Clones of <paramref name="replacingSlot"/> on this actor
-    /// are not counted: a new request replaces them.
-    /// </summary>
-    internal (int Free, int Own) HelperCloneUsage(nint sourceAddress, bool other, int replacingSlot)
-    {
-        var total = (int)(CloneSlotEndExclusive - CloneSlotStart);
-        var replaced = 0;
-        var playerClones = 0;
-        var othersPieces = 0;
-        foreach (var c in clones)
-        {
-            if (c.SourceAddress == sourceAddress && c.GearKeepModelSlot == replacingSlot &&
-                string.IsNullOrEmpty(c.GearHiddenOppositeRootBone))
-            {
-                replaced++;
-                continue;
-            }
-            if (c.IsPlayerControlledSource) playerClones++;
-            else if (c.GearKeepModelSlot >= 0) othersPieces++;
-        }
-        var free = total - (allocatedIndices.Count - replaced) - coolingCloneSlotSet.Count;
-        if (other)
-            free = Math.Min(free, total - ReservedPlayerCloneSlots - (CountNonPlayerClones() - replaced));
-        return (Math.Max(0, free), other ? othersPieces : playerClones);
-    }
-
-    /// <summary>
     /// Keep at most <paramref name="keep"/> dropped pieces from actors other than the player, retiring
     /// the oldest first (already-dropped pieces before ones still being prepared). Each piece is its own
     /// physics body; this bounds what a big battle can pile up. Returns how many were retired.
@@ -6330,7 +6080,8 @@ public unsafe partial class DismembermentController : IDisposable
         if (model == null || model->ModelResourceHandle == null)
             return null;
 
-        var modelPath = model->ModelResourceHandle->FileName.ToString();
+        // Resource paths are UTF-8. Locale-dependent decoding can break disk and Penumbra lookups.
+        var modelPath = Encoding.UTF8.GetString(model->ModelResourceHandle->FileName.AsSpan());
         if (string.IsNullOrEmpty(modelPath))
             return null;
 
@@ -6342,7 +6093,7 @@ public unsafe partial class DismembermentController : IDisposable
             var material = model->Materials != null ? model->Materials[i] : null;
             var resource = material != null ? material->MaterialResourceHandle : null;
             if (resource != null)
-                signature.Append(resource->FileName.ToString());
+                signature.Append(Encoding.UTF8.GetString(resource->FileName.AsSpan()));
         }
 
         return signature.ToString();
@@ -6368,7 +6119,7 @@ public unsafe partial class DismembermentController : IDisposable
             if (mat == null) continue;
             var rh = mat->MaterialResourceHandle;
             if (rh == null) continue;
-            var path = rh->FileName.ToString();
+            var path = Encoding.UTF8.GetString(rh->FileName.AsSpan());
 
 
             if (!string.IsNullOrEmpty(path) && path.Contains("/body/", StringComparison.OrdinalIgnoreCase))
@@ -6505,7 +6256,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (handle == null || handle->ModelData == null)
             return false;
 
-        modelPath = handle->FileName.ToString();
+        modelPath = Encoding.UTF8.GetString(handle->FileName.AsSpan());
         var maxBytes = MdlModelDataSafetyLimit;
         if (handle->FileSize2 > 0)
             maxBytes = (int)Math.Min((uint)MdlModelDataSafetyLimit, handle->FileSize2);

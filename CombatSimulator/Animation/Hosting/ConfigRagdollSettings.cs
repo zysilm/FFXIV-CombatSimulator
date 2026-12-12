@@ -37,7 +37,7 @@ internal sealed class ConfigRagdollSettings : IHostSettingsSource
         if (s.EnableCombatCompanions != c.EnableCombatCompanions) { s.EnableCombatCompanions = c.EnableCombatCompanions; changed = true; }
         if (s.EnableNpcDeathRagdoll != c.EnableNpcDeathRagdoll) { s.EnableNpcDeathRagdoll = c.EnableNpcDeathRagdoll; changed = true; }
         if (s.ExtendTerrainDetection != c.ExtendTerrainDetection) { s.ExtendTerrainDetection = c.ExtendTerrainDetection; changed = true; }
-        if (s.KoStripPhysicsDropClothing != c.KoStripPhysicsDropClothing) { s.KoStripPhysicsDropClothing = c.KoStripPhysicsDropClothing; changed = true; }
+        if (!s.KoStripPhysicsDropClothing) { s.KoStripPhysicsDropClothing = true; changed = true; }
         if (s.NpcCollisionActive != c.NpcCollisionActive) { s.NpcCollisionActive = c.NpcCollisionActive; changed = true; }
         if (s.NpcRagdollFineDetail != c.NpcRagdollFineDetail) { s.NpcRagdollFineDetail = c.NpcRagdollFineDetail; changed = true; }
         if (s.PartyCompanionDeathRagdoll != c.PartyCompanionDeathRagdoll) { s.PartyCompanionDeathRagdoll = c.PartyCompanionDeathRagdoll; changed = true; }

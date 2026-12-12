@@ -31,28 +31,19 @@ while KoStrip still hid the source. This is independently sufficient to cause di
   appearance also cancels a stale request. Failed requests release retry guards.
 - Repeated clicks share a pending slot preparation. A new request after completion replaces the old
   clone for that source/slot/side, instead of being silently suppressed by its continued existence.
-- Only committed slots are logged as physics drops. Appearance failure logs now include expected
-  and actual signatures, IPC acceptance and stable-draw frame counts.
+- Only committed slots count as physics drops. The original remains equipped until every copy for that slot is ready.
 
-## Triggers
+## Triggers and physical drops
 
-Ragdoll tab → **Armor Detachment** → **Detach armor**: Off / On KO / On each enemy hit (stored as the
-two exclusive switches KoStripEnabled / KoStripOnHitEnabled). On-hit detachment fires from `CombatEngine.OnPlayerDamagedByNpc` (every enemy hit
-that deals damage to the player, including the killing blow) and requests the next enabled slot in
-the order Head, Ears, Neck, Wrists, R/L Finger, Body, Hands, Legs, Feet. A failed preparation
-releases its slot for the next hit. Both triggers use the same preparation/commit lifecycle.
+Armor Detachment supports Off, On KO and On ragdoll activated. Detach Now still works with automatic triggers off.
+Each selected slot drops physically. A top or lower garment remains one piece. Gloves and boots retain separate left and right copies.
+Old mode settings are ignored. Holds, pull, slip and fade settings still apply.
 
 ## Validation and limits
 
-`dotnet run --project Tests/GearDropLifecycle/GearDropLifecycle.csproj -c Release`
-
-Fourteen checks execute the production KoStripController and operation state machine with mocked
-allocation/IPC and locally allocated native-layout character fixtures. They cover immediate
-non-physics behavior, successful commit, allocation and synchronization failures, paired pieces,
-reset, manual operation with KO disabled, changed outfits, timeout, logout, repeated clicks and
-on-hit retry. No native game functions are invoked by these tests. Since 2026-12-07 they also cover
-"Removed pieces" = Break apart (one clone per garment region, committed together; budgets) — see
-[GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md).
+Run `dotnet run --project Tests/GearDropLifecycle/GearDropLifecycle.csproj -c Release` to check the full slot list,
+paired drops, preparation failures, actor changes, cancellation, timeout, reset and trigger timing.
+The tests use mocked allocation and IPC and do not call native game functions.
 
 `Tests/GearDropProbe` is a separate Windows read-only diagnostic using ReadProcessMemory. It does
 not inject code, write game memory or call game functions. `--watch` observes the player and local
