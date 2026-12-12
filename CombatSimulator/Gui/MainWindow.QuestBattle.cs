@@ -7,7 +7,7 @@ public partial class MainWindow
 {
     internal bool StartingQuestProfile { get; private set; }
 
-    internal bool StartQuestBattle(uint battle, uint cut)
+    internal bool StartQuestBattle(uint battle, uint cut, bool checkOnly = false)
     {
         var profile = recipeBook.Recipes.FirstOrDefault(p => p.Quest is { } q && q.Battle == battle && q.Cut == cut);
         if (profile == null) return false;
@@ -15,7 +15,7 @@ public partial class MainWindow
             companionManager.PendingCount > 0 || companionManager.Companions.Count > 0 ||
             profile.MapEnemies.Any(g => g.Enabled) || !profile.Enemies.Any(g => g.Count > 0)) return false;
 
-        return StartRecipe(profile);
+        return checkOnly ? PassSafetyBarrier(null, true) && ValidateQuestRoster(profile) : StartRecipe(profile);
     }
 
     private bool ValidateQuestRoster(CombatRecipe profile)

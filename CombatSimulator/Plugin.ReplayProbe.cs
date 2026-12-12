@@ -29,6 +29,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void ArmReplayProbe(bool enable)
     {
+        if (enable && mapRequest != null) return;
+        requestedMap = false;
         enable = enable && InReplayInn();
         handoff = null;
         requestedProfile = null;
@@ -39,14 +41,26 @@ public sealed unsafe partial class CombatSimulatorPlugin
         replayStatus = "";
         replayLastCut = 0;
         replayPrevious = null;
-        log.Info(enable ? "ReplayProbe: armed for 15 minutes" : "ReplayProbe: stopped");
+        log.Info(enable ? "ReplayProbe: journal opened" : "ReplayProbe: stopped");
     }
 
     private void ObserveReplay()
     {
-        if (replayStarted == 0) return;
+        TickQuestMap();
+        if (!config.ShowJournalBattleWindow || mapRequest != null || combatEngine.IsActive)
+        {
+            if (replayStarted != 0) ArmReplayProbe(false);
+            return;
+        }
+        if (replayStarted == 0)
+        {
+            if (!clientState.IsLoggedIn || AreaChange.InProgress) return;
+            var journal = Services.GameGui.GetAddonByName("CutSceneReplay", 1);
+            if (journal.IsNull || !journal.IsVisible || !InReplayInn()) return;
+            ArmReplayProbe(true);
+        }
         long ms = Environment.TickCount64 - replayStarted;
-        if (ms > 900000 || !clientState.IsLoggedIn || (!AreaChange.InProgress && clientState.TerritoryType != replayInn))
+        if (!clientState.IsLoggedIn || (!AreaChange.InProgress && clientState.TerritoryType != replayInn))
         {
             ArmReplayProbe(false);
             return;
@@ -93,6 +107,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
             replayLastCut = cut;
             AdvanceHandoff(cut, phases.Contains("PostCutScene"), watching, visible, count == 0);
             if (handoff != null || replayStarted == 0) return;
+            if (!visible && !watching && cut == 0) { ArmReplayProbe(false); return; }
             if (visible && !watching && cut == 0 && !combatEngine.IsActive)
                 InspectReplay();
             else if (replayEntries.Count > 0 || replayTarget != null) ClearReplaySelection();
@@ -177,13 +192,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 var profile = requestedProfile;
                 handoff = null;
                 requestedProfile = null;
-                if (!mainWindow.StartQuestBattle(profile.Battle, profile.Cut))
-                {
-                    chatGui.PrintError("[CombatSim] Battle unavailable. Check actors, profile and safety barriers.");
-                    return;
-                }
-                log.Info($"QuestBattle: started battle={profile.Battle} cut={profile.Cut}");
-                ArmReplayProbe(false);
+                FinishReplay(profile);
                 break;
         }
     }
@@ -192,25 +201,21 @@ public sealed unsafe partial class CombatSimulatorPlugin
     {
         var link = battleIndex![e.Title];
         ImGui.TextWrapped($"{e.Title} / #{e.Number} / ID {e.Cut} / Battle {link.Battle}");
-        ImGui.TextWrapped(link.Kind == BattleSceneKind.Opening ? "Scripted opening" :
-            "Battle script reference. Placement before combat is unconfirmed.");
-        if (link.Kind == BattleSceneKind.Candidate)
-            ImGui.TextDisabled("Preview first if you are unsure where this scene belongs.");
-        if (ImGui.Button("Replay only")) { requestedProfile = null; RequestReplay(e); }
-        ImGui.Separator();
         if (QuestRosterMap.Resolve(link.Battle, e.Cut) is { } roster)
         {
+            DrawReplayActions(e, link);
+            ImGui.Separator();
             ImGui.TextWrapped("Opponents: " + string.Join(", ", roster.Enemies.Select(a => a.Name)));
             ImGui.TextWrapped("Allies: " + (roster.Allies.Length == 0 ? "Solo" : string.Join(", ", roster.Allies.Select(a => a.Name))));
-            ImGui.TextWrapped("After playback or skip, the journal closes and the fight starts here in the inn.");
-            if (ImGui.Button("Play then fight"))
-            {
-                requestedProfile = link;
-                RequestReplay(e);
-            }
         }
-        else ImGui.TextWrapped("Replay only. No battle profile is linked to this scene.");
-        if (ImGui.Button("Back")) selectedReplay = null;
+        else
+        {
+            if (ImGui.Button("Replay only")) { requestedProfile = null; RequestReplay(e); }
+            ImGui.SameLine();
+            if (ImGui.Button("Back")) selectedReplay = null;
+        }
+        if (link.Kind == BattleSceneKind.Candidate)
+            ImGui.TextWrapped("Battle script reference. Placement before combat is unconfirmed.");
     }
 
     private ReplayEntry? selectedReplay;
@@ -245,6 +250,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void RequestReplay(ReplayEntry entry)
     {
+        log.Info($"QuestBattle: selected cut={entry.Cut} battle={requestedProfile?.Battle} occupied={Services.Condition[ConditionFlag.OccupiedInQuestEvent]}");
         replayTarget = entry;
         replayDeadline = Environment.TickCount64 + 10000;
         rowSent = false;
@@ -349,6 +355,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void DrawReplayTest()
     {
+        if (mapRequest is { } request) { DrawMapRequest(request); return; }
         if (replayStarted == 0 || AreaChange.InProgress) return;
         if (handoff != null)
         {
@@ -364,9 +371,10 @@ public sealed unsafe partial class CombatSimulatorPlugin
         ImGui.SetNextWindowSize(new(495, 365), ImGuiCond.FirstUseEver);
         if (ImGui.Begin("Quest Battle - Inn replay"))
         {
-            ImGui.TextWrapped("Select a chapter in the journal. Only battle-linked scenes are shown.");
+            if (selectedReplay == null)
+                ImGui.TextWrapped("Select a battle below. OccupiedInQuestEvent is normal while the journal is open.");
             ImGui.TextDisabled($"This chapter: {Math.Max(0, playableCount)} playable / {replayEntries.Count} linked scenes");
-            ImGui.InputText("Title or ID", ref replayFilter, 96);
+            if (selectedReplay == null) ImGui.InputText("Title or ID", ref replayFilter, 96);
             ImGui.TextUnformatted(replayStatus);
             if (replayTarget != null)
             {

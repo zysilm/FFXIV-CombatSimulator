@@ -43,43 +43,4 @@ Check(SpectatorReactionPlan.CreateDefaultVictoryLines().Count > 0 && SpectatorRe
 Check(!ReferenceEquals(SpectatorReactionPlan.CreateDefaultVictoryLines(), SpectatorReactionPlan.CreateDefaultVictoryLines()),
     "Defaults must be fresh lists so config edits cannot mutate them");
 
-var rng = new Random(9);
-Check(EncounterPlan.Pick(0, rng) == null && EncounterPlan.Pick(-1, rng) == null &&
-      EncounterPlan.Pick(999, rng) == null, "Unknown backgrounds stay off");
-Check(EncounterPlan.Pick(1, rng) != null, "Random encounter");
-for (int i = 0; i < EncounterPlan.Scenes.Length; i++)
-{
-    var scene = EncounterPlan.Scenes[i];
-    Check(EncounterPlan.Pick(i+2, rng) == scene && scene.Emote > 0, scene.Name);
-    Check(scene.Triumph > 0 && scene.FollowUp > 0 && scene.Triumph != scene.FollowUp, "Distinct victory motions");
-    var round = new EncounterRound(scene);
-    Check(round.TurningPoint(true, false) == null, "No mid-fight line during intro");
-    round.Answer(true);
-    round.Answer(false);
-    Check(round.Boasted && !round.Choosing && round.Remaining > 0, "Reply must latch");
-    round.Interrupt();
-    Check(round.TurningPoint(false, true) == scene.LeadInTrouble && round.TurningPoint(true, false) == null,
-        "Only one crowd interruption per round");
-    Check(round.Remaining == 0 && round.Finish(false)!.Contains(scene.Comeback), "Defeat callback");
-    Check(round.Finish(true) == null, "No duplicate outcome");
-    var fresh = new EncounterRound(scene);
-    for (int j = 0; j < 50; j++) fresh.Tick(.25f);
-    Check(!fresh.Choosing && fresh.Remaining == 0 && fresh.Finish(true) == scene.Win, "Timeout and victory");
-    var quiet = new EncounterRound(scene);
-    quiet.Answer(false);
-    Check(quiet.Finish(false) == scene.Loss, "No unearned taunt");
-}
-
-var leader = new EncounterReaction(.4f);
-Check(!leader.Due(.25f, false, true) && leader.Due(.25f, false, true), "Wait for control handover");
-for (int i = 0; i < 17; i++) Check(!leader.Due(.25f, false, true), "Space out victory gestures");
-Check(leader.Due(.25f, false, true) && leader.Done && !leader.Due(.25f, false, true), "Leader stops after two");
-var crowd = new EncounterReaction(0);
-Check(crowd.Due(.1f, false, false) && crowd.Done, "Supporters only cheer once");
-var interrupted = new EncounterReaction(0);
-Check(interrupted.Due(.1f, false, true) && !interrupted.Due(.1f, true, true) && interrupted.Done,
-    "Manual movement or grab cancels second cue");
-var busy = new EncounterReaction(0);
-Check(!busy.Due(.1f, true, true) && busy.Done, "Never start over an active grab");
-
 Console.WriteLine($"Passed {checks} spectator reaction checks.");

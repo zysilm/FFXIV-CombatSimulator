@@ -198,18 +198,6 @@ public sealed unsafe partial class SpectatorController
             pendingBridgeMessages.Clear();
     }
 
-    private double encounterQuietUntil;
-
-    internal void EncounterLine(string line)
-    {
-        if (disposed || !config.SpectatorChatterEnabled || spectators.Count == 0) return;
-        var available = spectators.Where(a => !a.DespawnRequested && a.IsDrawn &&
-            a.ChatterUntil <= chatterClock).ToList();
-        if (available.Count == 0 || ActiveChatterCount >= MaxChatterConcurrent) return;
-        if (TryStartChatter(available[Random.Shared.Next(available.Count)], line, true, out _))
-            encounterQuietUntil = chatterClock + ChatterBubbleSeconds;
-    }
-
     private void TickChatter(float deltaTime)
     {
         chatterClock += Math.Clamp(deltaTime, 0f, 1f);
@@ -224,7 +212,6 @@ public sealed unsafe partial class SpectatorController
             return;
         }
 
-        if (chatterClock < encounterQuietUntil) return;
         if (!chatterWasEnabled)
             chatterWasEnabled = true;
 

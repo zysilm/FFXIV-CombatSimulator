@@ -42,4 +42,14 @@ foreach (var roster in QuestRosterMap.All)
 Check(QuestRosterMap.Resolve(11, 55) == null);
 Check(QuestRosterMap.Resolve(12, 54) == null);
 Check(QuestRosterMap.Resolve(0, 0) == null);
+Check(QuestMapAnchors.NoInstanceContent != 0 && unchecked((ushort)QuestMapAnchors.NoInstanceContent) == 0);
+Check(QuestMapAnchors.Lookup(155) == (635u, 6842088u));
+Check(QuestMapAnchors.Lookup(uint.MaxValue) == default);
+foreach (var roster in QuestRosterMap.All)
+{
+    var (zone, anchor) = QuestMapAnchors.Lookup(roster.Battle);
+    bool taskMap = roster.Battle is 51 or 53 or 85 or 105 or 106 or 131 or 149 or 180;
+    Check(zone > 0 && zone != 659 && anchor > 0);
+    Check(QuestMapAnchors.IsTaskMap(roster.Battle) == taskMap);
+}
 Console.WriteLine($"Passed {checks} quest battle checks.");

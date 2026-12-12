@@ -224,7 +224,7 @@ public partial class MainWindow : IDisposable
         "Spectators (Experimental)",
         "Settings",
         "Diagnose",
-        "Encounter",
+        "Scene",
     };
 
     /// <summary>Sidebar index of a tab by name. Jump targets resolve through this rather than
@@ -391,7 +391,7 @@ public partial class MainWindow : IDisposable
                 DrawDiagnoseSection();
                 break;
             case 8:
-                DrawEncounterSettings();
+                DrawSceneSettings();
                 break;
             default:
                 DrawDevTabContent(selectedTab);
@@ -1262,40 +1262,14 @@ public partial class MainWindow : IDisposable
     /// <summary>A label on its own line above the control it names (keeps narrow columns tidy).</summary>
     private static void WarLabel(string text) => ImGui.TextUnformatted(text);
 
-    internal Action? OpenInnReplay { get; set; }
-
-    internal string EncounterStatus { get; set; } = "Waiting for battle";
-
-    private void DrawEncounterSettings()
+    private void DrawSceneSettings()
     {
-        ImGui.TextUnformatted("Quest Battle - Inn replay");
-        ImGui.TextWrapped("In an inn room, open The Unending Journey and choose a chapter. Pick a battle scene to replay or follow with an inn battle. The picker stays active for 15 minutes.");
-        if (ImGui.Button("Open scene picker")) OpenInnReplay?.Invoke();
-        ImGui.Separator();
-        ImGui.TextWrapped("Encounter - " + EncounterStatus);
-        ImGui.Separator();
-        var background = config.EncounterBackground;
-        if (ImGui.Combo("Background", ref background, EncounterPlan.Choices, EncounterPlan.Choices.Length))
+        var enabled = config.ShowJournalBattleWindow;
+        if (ImGui.Checkbox("Show battle window in The Unending Journey", ref enabled))
         {
-            config.EncounterBackground = background;
+            config.ShowJournalBattleWindow = enabled;
             config.Save();
         }
-        if (background != 0)
-        {
-            if (background >= 2 && background < EncounterPlan.Choices.Length)
-                ImGui.TextWrapped(EncounterPlan.Scenes[background - 2].Premise);
-            ImGui.TextWrapped("Starts on simulation start or reset, including patrols and map battles. Reply, skip or attack. Stakes are narrative only.");
-            var emotes = config.SpectatorReactionEmotes;
-            var chatter = config.SpectatorChatterEnabled;
-            if (ImGui.Checkbox("Spectator reactions", ref emotes) |
-                ImGui.Checkbox("Spectator chatter", ref chatter))
-            {
-                config.SpectatorReactionEmotes = emotes;
-                config.SpectatorChatterEnabled = chatter;
-                config.Save();
-            }
-        }
-        ImGui.TextWrapped("Changes to the background apply on the next start or reset. Spectators use the existing crowd settings.");
     }
 
     private void DrawVirtualEnemiesTab()

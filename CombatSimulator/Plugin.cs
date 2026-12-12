@@ -267,7 +267,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         // Crowd reactions to the result; React() is a no-op unless SpectatorReactionEmotes.
         // spectatorController is constructed after this runs, hence the late lookup.
         // ('=' as always: the first handler of the outcome replaces anything set before it.) (OutcomeDecided #1)
-        combatEvents.OutcomeDecided = ResolveEncounter;
+        combatEvents.OutcomeDecided = won => spectatorController?.React(won ? SpectatorReaction.PlayerVictory : SpectatorReaction.PlayerDefeat);
         actorsModule.CreateSpectators(clientState);
         // NpcAiController's constructor subscribes its own SimulationStarted #1 and SimulationReset #4.
         combatModule.CreateEnemyAi();
@@ -415,17 +415,12 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         combatModeRouter.AttackCommitted += (npc, request) => voiceDirector.NotifyAttackCommitted(npc, request);
         combatEvents.SimulationReset += voiceDirector.Reset;                     // (SimulationReset #7)
         // Stories speak through the same bubbles; enemy lines wait until the scene is over.
-        voiceDirector.LinesSuppressed = () => PrivateDirectorActive || EncounterHolding;
+        voiceDirector.LinesSuppressed = () => PrivateDirectorActive;
         // Only a story's performer is held back, and only while the story runs, so it never talks
         // over its own lines. Enemy Control possesses the killer on every defeat; that actor is
         // often the last enemy standing and must still gloat.
         voiceDirector.IsActorReserved = addr => PrivateDirectorActive && enemyControlController.ControlsNpc(addr);
         mainWindow.VoiceDirector = voiceDirector;
-        mainWindow.OpenInnReplay = () =>
-        {
-            if (InReplayInn()) ArmReplayProbe(true);
-            else chatGui.PrintError("[CombatSim] Open the replay picker in an inn room.");
-        };
         InitPrivateDirectors();
         AttachPrivateEffects();
         presentationModule.CreateHpBarsAndDamageNumbers(gameGui, clientState);
@@ -448,9 +443,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         };
         combatEvents.OutcomeDecided += cutsceneShots.OnOutcome;                  // (OutcomeDecided #3)
         combatEvents.SimulationReset += battleModule.ResetWar;                   // (SimulationReset #9)
-        combatEvents.SimulationStarted += BeginEncounter;
-        combatEvents.SimulationReset += BeginEncounter;
-        combatEvents.DamageLanded += (_, _, _) => InterruptEncounter();
+        combatEvents.SimulationStarted += () => questEngagePending = questSession = mainWindow.StartingQuestProfile;
+        combatEvents.SimulationReset += () => questEngagePending = questSession = combatEngine.IsActive && questSession;
         presentationModule.CreateOverlays(gameGui, clientState, dataManager, hadExistingConfig);
 
         // Register
@@ -626,17 +620,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                     break;
                 }
 
-            case "replayprobe":
-                var startReplay = parts.Length < 2 || !parts[1].Equals("stop", StringComparison.OrdinalIgnoreCase);
-                if (startReplay && !InReplayInn())
-                {
-                    chatGui.PrintError("[CombatSim] Open the replay test in an inn room.");
-                    break;
-                }
-                ArmReplayProbe(startReplay);
-                chatGui.Print(replayStarted == 0 ? "[CombatSim] Replay probe stopped." : "[CombatSim] Replay probe armed for 15 minutes.");
-                break;
-
             case "sceneprobe":
                 {
                     // Read-only: what the game's scene looks like now (conditions, player, object table, cameras,
@@ -775,7 +758,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private void OnDraw()
     {
         presentationModule.OnDraw(clientState);
-        DrawEncounter();
         DrawReplayTest();
     }
 
@@ -847,8 +829,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                 combatEngine.EngageAllIdleEnemies();
                 log.Info($"QuestBattle: engaged {npcSpawner.SpawnedNpcs.Count} opponents");
             }
-            TickEncounter(deltaTime);
-            companionManager.AwaitingEncounterReply = EncounterHolding;
             companionManager.Tick(deltaTime, npcSelector.SelectedNpcs);
             actorsModule.ProcessPendingGlamourerApplies();
             // After the spawners: none of the simulation's own actors is left as a game target, and they are
@@ -940,8 +920,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                 combatEngine.DrainPlayerHp(config.DevHpDrainPercentPerSecond, deltaTime);
             corpseModule.ProcessPendingNpcRagdolls(deltaTime);
             battleModule.TickWar(deltaTime);
-            if (!EncounterHolding) npcAiController.Tick(deltaTime, npcSelector.SelectedNpcs);
-            TickEncounterReactions(deltaTime);
+            npcAiController.Tick(deltaTime, npcSelector.SelectedNpcs);
             // Remaining experimental dev ticking (Victory/Hold + occlusion hide).
             devExperimental.Tick(deltaTime);
         }

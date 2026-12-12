@@ -43,7 +43,7 @@ public enum SeparationTiming
 [Serializable]
 public partial class Configuration : IPluginConfiguration
 {
-    public int EncounterBackground { get; set; } = 1;
+    public bool ShowJournalBattleWindow { get; set; } = true;
     public int Version { get; set; } = 1;
 
     // Preserve private/dev-only config fields when this object is loaded and saved by a

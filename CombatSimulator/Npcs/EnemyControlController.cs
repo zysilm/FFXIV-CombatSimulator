@@ -478,9 +478,6 @@ public unsafe partial class EnemyControlController : IDisposable
     /// <summary>Whether the controlled enemy's grab holds the body now.</summary>
     public bool IsHoldingGrab => grabAttackActive;
 
-    internal bool BusyForEncounter => lastMovementActive || grabAttackActive || grabAttackRestorePending ||
-        ExternalControlActive || prevAttackKeyDown;
-
     /// <summary>Raised once each time a grab takes hold (every pair armed). The Enemy Control window hides its
     /// grab-point markers on it (docs/ENEMY_CONTROL_GRAB.md §3.2).</summary>
     public event Action? GrabStarted;
