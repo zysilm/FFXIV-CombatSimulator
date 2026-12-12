@@ -1,5 +1,17 @@
 [
   {
+    "version": "3.0.3.0",
+    "date": "2026-12-12",
+    "title": "Combat Simulator 3.0.3.0",
+    "changes": [
+      "Armor Detachment now defaults to On KO for new installations.",
+      "Garments can slide, drape and tear in multiple places.",
+      "Improved close-up death camera framing and ragdoll stability.",
+      "Larger enemies resist pushing. Stationary enemies can hold their ground.",
+      "Choose weapons for spawned human characters."
+    ]
+  },
+  {
     "version": "3.0.2.0",
     "date": "2026-12-06",
     "title": "Combat Simulator 3.0.2.0",
