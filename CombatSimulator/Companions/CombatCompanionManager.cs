@@ -308,12 +308,15 @@ public unsafe partial class CombatCompanionManager : CombatantController<CombatC
         return true;
     }
 
+    internal bool AwaitingEncounterReply { get; set; }
+
     public override void Tick(float deltaTime, IReadOnlyList<SimulatedNpc> enemies)
     {
         while (spawnQueue.TryDequeue(out var source))
             ProcessSpawnRequest(source);
 
         TickPendingSpawns();
+        if (AwaitingEncounterReply) return;
 
         if (!config.EnableCombatCompanions)
             return;

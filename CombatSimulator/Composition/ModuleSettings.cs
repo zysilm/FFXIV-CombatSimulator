@@ -64,8 +64,6 @@ internal interface ICombatModuleSettings :
 /// <summary>The battle module: the battle's end (the celebration, the result banner, the body ready to be held).</summary>
 internal interface IBattleModuleSettings : IBattleRuleSettings
 {
-    bool EnableVictoryCelebration { get; }
-    float VictoryCelebrationStagger { get; }
     /// <summary>Enemy Control's "On death: Control killer".</summary>
     bool EnemyControlControlKiller { get; }
     /// <summary>The user's banner words by situation key (only overrides; Battle/Rules/OutcomeTexts.cs).</summary>

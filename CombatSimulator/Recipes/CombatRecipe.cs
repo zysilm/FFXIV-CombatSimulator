@@ -16,6 +16,7 @@ namespace CombatSimulator.Recipes;
 /// </summary>
 public sealed class CombatRecipe
 {
+    [JsonIgnore] internal QuestRoster? Quest { get; init; }
     public string Name { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
     /// <summary>

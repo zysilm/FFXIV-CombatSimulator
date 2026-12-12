@@ -148,6 +148,7 @@ public sealed class CombatRecipeBook
             loaded.Add(new CombatRecipe { Name = "Empty Skirmish", Description = "No embedded recipes were loaded." });
 
         LoadUserRecipes(loaded);
+        QuestProfiles.AppendTo(loaded);
         return loaded;
     }
 

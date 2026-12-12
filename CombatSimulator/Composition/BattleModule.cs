@@ -30,7 +30,6 @@ internal sealed unsafe class BattleModule
 {
     private readonly PluginModules m;
 
-    private VictoryCelebrationDirector? victoryCelebration;
     private readonly WarBanner warBanner = new();
     private CorpseSeizure<SimulatedNpc> corpseSeizure = null!;
     private bool outcomeShown;
@@ -39,12 +38,10 @@ internal sealed unsafe class BattleModule
 
     public BattleModule(PluginModules modules) => m = modules;
 
-    public VictoryCelebrationDirector? VictoryCelebration => victoryCelebration;
     public WarBanner Banner => warBanner;
 
     private IBattleModuleSettings config => m.Config;
     private IPluginLog log => m.Log;
-    private AnimationController animationController => m.World.Animation;
     private CombatEngine combatEngine => m.Combat.Engine;
     private NpcAiController npcAiController => m.Combat.EnemyAi;
     private NpcSelector npcSelector => m.Actors.Selector;
@@ -52,36 +49,6 @@ internal sealed unsafe class BattleModule
     private RagdollController ragdollController => m.Corpse.PlayerRagdoll;
     private EnemyControlController enemyControlController => m.Actors.EnemyControl;
     private Vector3? LordBodyPosition() => m.Corpse.LordBodyPosition();
-
-    /// <summary>The celebration after an outcome; animation plays it. (The crowd's reaction is subscribed
-    /// by the plugin's constructor right after.)</summary>
-    public void CreateVictoryCelebration()
-    {
-        victoryCelebration = new VictoryCelebrationDirector(animationController, Services.DataManager, log)
-        {
-            MaxStagger = () => config.VictoryCelebrationStagger,
-            Companions = LivingCompanionActors,
-            IsExternallyDriven = address => enemyControlController.ControlsNpc(address),
-            // The celebration lasts exactly as long as the outcome it belongs to: a revive, a new
-            // wave or stopping the simulation ends it and returns everyone to idle.
-            OutcomeHolds = mood => config.EnableVictoryCelebration && combatEngine.IsActive && mood switch
-            {
-                CelebrationMood.EnemyVictory => !combatEngine.State.PlayerState.IsAlive && !companionManager.HasLivingCompanions,
-                CelebrationMood.PartyVictory => npcSelector.SelectedNpcs.Count > 0 && npcSelector.SelectedNpcs.All(n => !n.IsAlive),
-                _ => true,
-            },
-        };
-        animationController.Victory = victoryCelebration;
-    }
-
-    private IEnumerable<(nint Address, uint EntityId)> LivingCompanionActors()
-    {
-        var result = new List<(nint, uint)>();
-        foreach (var companion in companionManager.Companions)
-            if (companion.IsSpawned && companion.State.IsAlive && companion.BattleChara != null)
-                result.Add((companion.Address, companion.SimulatedEntityId));
-        return result;
-    }
 
     /// <summary>The fight over the lord's body, given to its battle rule. (The banner and the reset are
     /// subscribed by the plugin's constructor right after.)</summary>

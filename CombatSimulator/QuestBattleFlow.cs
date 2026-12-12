@@ -1,0 +1,335 @@
+﻿using System;
+
+namespace CombatSimulator;
+
+internal enum BattleSceneKind { None, Candidate, Opening }
+
+internal static class BattleSceneFilter
+{
+    internal static BattleSceneKind Classify(string key)
+    {
+        if (key == "CUT_START_NCUT") return BattleSceneKind.Opening;
+        if (key.StartsWith("CUT_SCENE_", StringComparison.Ordinal) ||
+            key.StartsWith("NCUT_", StringComparison.Ordinal) ||
+            key.StartsWith("CUT_CLSTHM", StringComparison.Ordinal))
+            return BattleSceneKind.Candidate;
+        return BattleSceneKind.None;
+    }
+}
+
+internal sealed record QuestActor(uint BaseId, uint NameId, string Name, bool Boss = false);
+internal sealed record QuestRoster(uint Battle, uint Cut, string Title, QuestActor[] Enemies, QuestActor[] Allies);
+
+internal static class QuestRosterMap
+{
+    // Compact encounters drawn from one phase of each duty. NameId 0 denotes an ENpc resident.
+    private static readonly QuestActor Golem = new(549, 30, "Clay golem", true);
+    internal static readonly QuestRoster[] All =
+    [
+        new(11, 54, "Chasing Shadows",
+            [new(548, 939, "Frenzied elm", true)],
+            [new(1002275, 0, "Yda"), new(1002276, 0, "Papalymo")]),
+        new(35, 133, "Lurkers in the Grotto",
+            [new(903, 940, "Frenzied goobbue", true), new(902, 941, "Frenzied mossback")],
+            [new(904, 1374, "Cultured conjurer")]),
+        new(37, 140, "Underneath the Sultantree",
+            [new(898, 945, "Blanga", true), new(885, 942, "Lesser blanga")],
+            [new(889, 713, "Thancred")]),
+        new(15, 69, "Spirithold Broken", [Golem], []),
+        new(29, 203, "Just Deserts", [Golem], []),
+        new(18, 189, "Way Down in the Hole", [Golem], []),
+        new(12, 58, "To Guard a Guardian",
+            [new(924, 946, "Quzal Huatotl the Shrieker", true), new(925, 193, "Ixali lostwing"),
+             new(926, 194, "Ixali slowbeak"), new(927, 947, "Ixali sincaller")],
+            [new(922, 948, "Galfrid the Gallant"), new(920, 619, "Yda"), new(921, 620, "Papalymo")]),
+        new(36, 208, "Feint and Strike",
+            [new(906, 1373, "Baenryss of the Deep", true), new(907, 978, "Drowned outranger"),
+             new(908, 977, "Drowned brawler"), new(915, 976, "Drowned saltmage")],
+            [new(910, 982, "Ryssfloh"), new(911, 981, "Yellowjacket"), new(913, 729, "Y'shtola")]),
+        new(38, 194, "Duty, Honor, Country",
+            [new(891, 949, "Garibald the Fargone", true), new(892, 974, "Lawless bowman"),
+             new(893, 973, "Lawless fistfighter"), new(896, 972, "Lawless spellweaver")],
+            [new(887, 936, "Owyne"), new(888, 935, "Papashan"), new(894, 970, "Sultansworn elite")]),
+        new(44, 76, "Into a Copper Hell",
+            [new(960, 991, "Filthy bodyguard"), new(961, 989, "Boastful bodyguard"),
+             new(962, 990, "Raucous bodyguard")], []),
+        new(45, 84, "Lord of the Inferno",
+            [new(967, 992, "Highcant Hatsugg Chah", true), new(968, 256, "Amalj'aa bruiser"),
+             new(969, 251, "Amalj'aa ranger"), new(970, 248, "Amalj'aa halberdier")],
+            [new(963, 993, "Flame sergeant"), new(964, 994, "Flame gladiator"), new(966, 1005, "Flame thaumaturge")]),
+        new(46, 217, "The Company You Keep (Twin Adder)",
+            [new(1020, 996, "imperial decurion", true), new(1023, 995, "imperial funditor"), new(1022, 997, "imperial imaginifer"), new(1021, 998, "imperial bestiarius")],
+            [new(1017, 1001, "serpent gladiator"), new(1018, 1176, "serpent conjurer"), new(1019, 999, "serpent archer")]),
+        new(48, 218, "The Company You Keep (Maelstrom)",
+            [new(1020, 996, "imperial decurion", true), new(1023, 995, "imperial funditor"), new(1022, 997, "imperial imaginifer"), new(1021, 998, "imperial bestiarius")],
+            [new(1030, 1003, "storm marauder"), new(1031, 1002, "storm conjurer"), new(1032, 1004, "storm archer")]),
+        new(47, 219, "The Company You Keep (Immortal Flames)",
+            [new(1020, 996, "imperial decurion", true), new(1023, 995, "imperial funditor"), new(1022, 997, "imperial imaginifer"), new(1021, 998, "imperial bestiarius")],
+            [new(966, 1005, "flame thaumaturge"), new(1025, 1006, "flame conjurer"), new(965, 1007, "flame pugilist")]),
+        new(64, 256, "Every Little Thing She Does Is Magitek",
+            [new(55, 2234, "imperial hoplomachus"), new(63, 2235, "imperial secutor"), new(64, 2236, "imperial signifer"), new(62, 2238, "imperial eques")],
+            [new(1876, 1486, "Cid"), new(2173, 1502, "Wedge")]),
+        new(65, 258, "Escape from Castrum Centri",
+            [new(1020, 996, "imperial decurion", true), new(62, 2238, "imperial eques"), new(64, 2236, "imperial signifer")],
+            [new(1656, 1418, "Biggs"), new(2173, 1502, "Wedge"), new(2045, 1492, "Urianger")]),
+        new(89, 580, "Guardian of Eorzea",
+            [new(3101, 2872, "Hoary Boulder", true), new(3102, 2873, "Coultenet the Cultured")],
+            []),
+        new(111, 792, "At the End of Our Hope",
+            [new(3980, 4125, "spear-wielding heretic"), new(3982, 4126, "cane-waving heretic"), new(4319, 4127, "spell-weaving heretic")],
+            []),
+        new(104, 794, "A Series of Unfortunate Events",
+            [new(4051, 3515, "lan'laii Vundu"), new(4053, 3517, "vuk'laii Vundu"), new(4052, 3516, "nat'laii Vundu")],
+            [new(4099, 4129, "Emmanellain the Lofty"), new(1738, 2082, "Haurchefant of the Silver Fuller")]),
+        new(105, 796, "Divine Intervention",
+            [new(4112, 3850, "Ser Grinnaux the Bull", true), new(4113, 4131, "Ser Paulecrain Coldfire")],
+            [new(4111, 4130, "Alphinaud")]),
+        new(106, 800, "Keeping the Flame Alive",
+            [new(3494, 3119, "Ilberd of the Dull Blade", true), new(3952, 4135, "Crystal Brave lancer"), new(3953, 4136, "Crystal Brave archer"), new(3954, 4137, "Crystal Brave conjurer")],
+            [new(3974, 4130, "Alphinaud"), new(3512, 3127, "Yugiri Mistwalker"), new(3783, 4133, "Raubahn")]),
+        new(109, 854, "Fire and Blood",
+            [new(3843, 4142, "Ser Charibert the Stern", true), new(4171, 4143, "Temple Knight magicker")],
+            [new(4162, 4130, "Alphinaud"), new(4169, 4144, "the Mongrel")]),
+        new(110, 895, "Close Encounters of the VIth Kind",
+            [new(3735, 3818, "Regula van Hydrus", true), new(4203, 4148, "imperial centurion"), new(4204, 4147, "imperial medicus")],
+            [new(3974, 4130, "Alphinaud"), new(3984, 1394, "Estinien Wyrmblood"), new(913, 729, "Y'shtola")]),
+        new(155, 1394, "In Crimson It Began",
+            [new(6710, 5954, "Zenos yae Galvus", true), new(6499, 5580, "imperial secutor"), new(6500, 5581, "imperial signifer")],
+            [new(6755, 4130, "Alphinaud"), new(5455, 4740, "Pipin of the Steel Heart"), new(6090, 5239, "Alisaie")]),
+        new(163, 1431, "The Time between the Seconds",
+            [new(7082, 6039, "Zenos yae Galvus", true)],
+            [new(6492, 5574, "Yugiri Mistwalker")]),
+        new(181, 1676, "Hope on the Waves",
+            [new(6633, 6141, "imperial centurion", true), new(6757, 6143, "imperial hastatus"), new(6496, 5577, "imperial hoplomachus"), new(4204, 4147, "imperial medicus")],
+            [new(8624, 7054, "Tansui the Foxed"), new(8620, 4130, "Alphinaud"), new(6492, 5574, "Yugiri Mistwalker")]),
+        new(191, 2041, "A Feast of Lies",
+            [new(10578, 8374, "Ran'jit", true), new(10579, 8373, "Eulmoran adjutant")],
+            [new(10071, 8378, "Y'shtola"), new(6090, 5239, "Alisaie"), new(10596, 4130, "Alphinaud")]),
+        new(180, 1741, "Return to the Rift",
+            [new(7741, 5625, "level checker"), new(6825, 6263, "magna roader"), new(6825, 6263, "magna roader")],
+            [new(8606, 7142, "Alpha"), new(8609, 1486, "Cid")]),
+        new(20, 35, "That Old Familiar Feeling",
+            [new(630, 925, "nameless attacker"), new(630, 925, "nameless attacker"), new(630, 925, "nameless attacker")],
+            [new(629, 690, "Aldis, Sword of Nald")]),
+        new(21, 36, "The Face of Thal",
+            [new(636, 928, "Kindness of the Alacran"), new(633, 929, "Temperance of the Alacran"), new(634, 1306, "Diligence of the Alacran")],
+            [new(638, 689, "Mylla Swordsong")]),
+        new(23, 43, "The Rematch",
+            [new(1324, 969, "Leavold, Sword of Thal", true), new(635, 1304, "Charity of the Alacran"), new(637, 1307, "Humility of the Alacran")],
+            [new(629, 690, "Aldis, Sword of Nald"), new(638, 689, "Mylla Swordsong")]),
+        new(30, 164, "The Spirit Is Willing",
+            [new(674, 756, "Temperance of the Alacran"), new(675, 757, "Kindness of the Alacran"), new(700, 829, "Alacran bloodhound")],
+            [new(694, 823, "Chuchuto Brightstar")]),
+        new(31, 165, "Keeping the Spirit Alive",
+            [new(696, 751, "Hamon Holyfist", true)],
+            []),
+        new(34, 166, "Return of the Holyfist",
+            [new(706, 907, "Weggfarr Wideaxe", true), new(700, 829, "Alacran bloodhound"), new(701, 830, "Alacran war hound")],
+            [new(705, 751, "Hamon Holyfist"), new(694, 823, "Chuchuto Brightstar")]),
+        new(25, 37, "Axe in the Stone",
+            [new(326, 561, "megalocrab"), new(326, 825, "molting megalocrab"), new(957, 827, "island megalocrab")],
+            [new(713, 824, "Solkwyb the Enlightened")]),
+        new(26, 38, "The Mountain That Strides",
+            [new(996, 834, "scarred jackal", true), new(995, 833, "pack jackal"), new(998, 835, "pack jackal")],
+            [new(713, 824, "Solkwyb the Enlightened")]),
+        new(28, 41, "Bringing Down the Mountain",
+            [new(994, 906, "Kujata", true), new(995, 833, "pack jackal")],
+            [new(713, 824, "Solkwyb the Enlightened"), new(715, 826, "Broenbhar Rocksplitter")]),
+        new(55, 21, "Lance of Destiny",
+            [new(1741, 1942, "Kamapuaa", true)],
+            []),
+        new(10, 28, "Proof of Might",
+            [new(547, 614, "Foulques of the Mist", true)],
+            []),
+        new(5, 11, "To Catch a Poacher",
+            [new(79, 140, "Coeurlclaw poacher"), new(81, 240, "boar poacher"), new(311, 241, "wolf poacher")],
+            [new(539, 598, "Leih Aliapoh")]),
+        new(3, 14, "The One That Got Away",
+            [new(540, 600, "Pawah Mujuuk the Ghost", true), new(1430, 601, "Coeurlclaw falconer"), new(1428, 602, "hunting falcon")],
+            [new(539, 598, "Leih Aliapoh"), new(542, 599, "Silvairre the Virtuous")]),
+        new(95, 688, "Cloying Victory",
+            [new(3466, 3159, "Aisibhir Badwind", true), new(3462, 3153, "Bloody Executioner deckhand"), new(3465, 3156, "Bloody Executioner gunner")],
+            [new(3398, 3133, "Captain Jacke"), new(3394, 3129, "V'kebbe the Stray")]),
+        new(16, 8, "Trial by Water",
+            [new(298, 142, "young antelope stag"), new(298, 142, "young antelope stag"), new(59, 56, "water sprite")],
+            [new(551, 622, "Wood Wailer lance")]),
+        new(17, 19, "In Nature's Embrace",
+            [new(301, 596, "Akoman", true)],
+            [new(558, 628, "Sylphie Sweetwind")]),
+        new(40, 51, "The Threat of Superiority",
+            [new(674, 756, "Temperance of the Alacran"), new(675, 757, "Kindness of the Alacran"), new(701, 830, "Alacran war hound")],
+            []),
+        new(43, 168, "Facing Your Demons",
+            [new(682, 841, "Mormo", true), new(1239, 1213, "Mormo's missionary")],
+            [new(683, 842, "Cocobygo the Craven"), new(684, 843, "Cocobani the Cold"), new(685, 844, "Cocobezi the Contemplative")]),
+        new(51, 45, "Over the Rails",
+            [new(2050, 1951, "Morningstar boatswain"), new(2051, 1952, "Morningstar falmadair"), new(2052, 1953, "Morningstar navigator"), new(2057, 1954, "Morningstar gunner")],
+            [new(2048, 1493, "Foreseer K'lyhia")]),
+        new(53, 48, "Sinking Doesmaga",
+            [new(2080, 1500, "Doesmaga Poisonheart", true), new(2078, 1968, "Morningstar topman"), new(2079, 1969, "Morningstar cosier")],
+            [new(2048, 1493, "Foreseer K'lyhia")]),
+        new(68, 330, "Parley in the Sagolii",
+            [new(1558, 1421, "Jenlyns Straightblade", true), new(1664, 1911, "Sultansworn elite"), new(1665, 1912, "Sultansworn squire")],
+            []),
+        new(69, 332, "Keeping the Oath",
+            [new(1561, 1894, "Death's Embrace master", true), new(1560, 1893, "Death's Embrace executioner"), new(1562, 1895, "Death's Embrace assassin")],
+            [new(1557, 1808, "Solkzagyl the Loyal"), new(1663, 1421, "Jenlyns Straightblade")]),
+        new(125, 976, "This Little Sword of Mine",
+            [new(1557, 1808, "Solkzagyl the Loyal", true)],
+            []),
+        new(71, 340, "Five Easy Pieces",
+            [new(1600, 1416, "Widargelt the Watcher", true)],
+            []),
+        new(132, 960, "Appetite for Destruction",
+            [new(4650, 4228, "H'raha Tia Fistborn", true)],
+            [new(1600, 1416, "Widargelt the Watcher"), new(4565, 4226, "O'tchakha of the Endless Day")]),
+        new(66, 320, "Pride and Duty (Will Take You from the Mountain)",
+            [new(1719, 1936, "crazed archelon"), new(1720, 1937, "crazed notochelone"), new(1722, 1939, "crazed sprite")],
+            [new(1588, 1391, "Curious Gorge")]),
+        new(72, 336, "Into the Dragon's Maw",
+            [new(1591, 1394, "Estinien Wyrmblood", true)],
+            []),
+        new(116, 936, "Sworn Upon a Lance",
+            [new(4281, 4190, "Graoully", true), new(4236, 4185, "zombie dragon")],
+            [new(4283, 4191, "Heustienne Truethrust")]),
+        new(77, 325, "Doing It the Bard Way",
+            [new(1963, 2149, "Ixali sabreur", true), new(1841, 1778, "Ixali watchwolf"), new(1841, 1778, "Ixali watchwolf")],
+            []),
+        new(78, 327, "Requiem for the Fallen",
+            [new(1963, 2149, "Ixali sabreur", true), new(1841, 1778, "Ixali watchwolf"), new(1841, 1778, "Ixali watchwolf"), new(554, 193, "Ixali lostwing")],
+            [new(1594, 1395, "Jehantel the Godsbow")]),
+        new(133, 964, "The Ballad of Oblivion",
+            [new(4511, 4239, "Ligeia", true)],
+            [new(4508, 4236, "Serpent Captain Sanson Smyth"), new(4509, 4237, "Guydelot the Spent")]),
+        new(99, 691, "The Crow Knows",
+            [new(3474, 3165, "Karasu Redbeak", true), new(3476, 3166, "imperial shadow"), new(3477, 3167, "imperial nightshadow")],
+            [new(3387, 3164, "Oboro Moonrise")]),
+        new(100, 692, "Master and Student",
+            [new(3389, 3172, "Gekkai the Blind", true), new(3390, 3168, "imperial darkshadow")],
+            [new(3387, 3164, "Oboro Moonrise"), new(3388, 3169, "Tsubame Sunrise")]),
+        new(131, 962, "In Her Defense",
+            [new(4579, 4243, "Redway the Relinquished", true), new(4639, 4245, "Truehound gunner"), new(4640, 4246, "Truehound cutter")],
+            [new(3387, 3164, "Oboro Moonrise")]),
+        new(146, 992, "Our Answer",
+            [new(4427, 4269, "Esteem", true), new(4429, 4271, "dark sprite"), new(4429, 4271, "dark sprite")],
+            []),
+        new(147, 994, "The Flame in the Abyss",
+            [new(4512, 4324, "unmoving moogle"), new(4513, 4325, "malcontent moogle"), new(4514, 4326, "matted moogle"), new(4515, 4327, "mordacious moogle")],
+            [new(4519, 4331, "Sidurgu of the Obsidian Heart")]),
+        new(139, 995, "Absolution",
+            [new(4746, 4332, "Ystride Godhand", true), new(4729, 4322, "Temple Knight heavy infantry"), new(4739, 4333, "Temple Knight light infantry")],
+            [new(4519, 4331, "Sidurgu of the Obsidian Heart"), new(4733, 4321, "Rielle the Voiceless")]),
+        new(118, 974, "A Joye-ful Reunion",
+            [new(4322, 4201, "unstoppable aevis"), new(4322, 4201, "unstoppable aevis"), new(4323, 4202, "unstoppable dragonfly")],
+            [new(4325, 4203, "House Haillenarte banneret"), new(4286, 4193, "Joye of Nine Faces")]),
+        new(130, 975, "Rise of the Machinists",
+            [new(4321, 4200, "unstoppable wyvern", true), new(4323, 4202, "unstoppable dragonfly"), new(4323, 4202, "unstoppable dragonfly")],
+            [new(4285, 4192, "Rostnsthal the Reborn"), new(4286, 4193, "Joye of Nine Faces"), new(4328, 4204, "Stephanivien Brightsun")]),
+        new(76, 348, "Heart of the Forest",
+            [new(24, 24, "treant"), new(24, 24, "treant"), new(326, 561, "megalocrab")],
+            [new(1675, 1422, "Raya-O-Senna"), new(1676, 1423, "A-Ruhn-Senna")]),
+        new(74, 344, "Always Bet on Black",
+            [new(1575, 2100, "Barbatos", true)],
+            [new(1576, 2098, "Lostkin Kazagg Chah"), new(1577, 2099, "Dozol Meloc the Yea-sayer")]),
+        new(126, 938, "The Defiant Ones",
+            [new(4165, 4179, "barghest", true), new(4232, 4173, "Defiant burn mage"), new(4233, 4174, "Defiant strike mage")],
+            [new(4210, 4178, "Lalai Darkeyes")]),
+        new(162, 1526, "Shades of Shatotto",
+            [new(6888, 5648, "Shatotto", true), new(7295, 5649, "gemstone golem")],
+            []),
+        new(79, 350, "Austerities of Flame",
+            [new(1513, 1402, "Ifrit-Egi", true), new(134, 116, "fire sprite")],
+            [new(1514, 1640, "Y'mhitra the Learned")]),
+        new(80, 351, "Austerities of Earth",
+            [new(2203, 1403, "Titan-Egi", true), new(131, 113, "earth sprite")],
+            [new(1514, 1640, "Y'mhitra the Learned")]),
+        new(81, 354, "Austerities of Wind",
+            [new(2209, 1404, "Garuda-Egi", true), new(133, 115, "wind sprite")],
+            [new(1514, 1640, "Y'mhitra the Learned")]),
+        new(82, 355, "Primal Burdens",
+            [new(2218, 1651, "Tristan Nightflicker", true), new(2219, 2148, "Belias-Egi")],
+            [new(1514, 1640, "Y'mhitra the Learned")]),
+        new(149, 967, "I Could Have Tranced All Night",
+            [new(4788, 1402, "Ifrit-Egi"), new(4899, 1403, "Titan-Egi"), new(4900, 1404, "Garuda-Egi")],
+            [new(1514, 1640, "Y'mhitra the Learned"), new(4833, 3881, "Dancing Wolf")]),
+        new(148, 968, "A Flare for the Dramatic",
+            [new(4834, 3882, "Ascian of the Twelfth Chalice", true), new(4835, 3883, "Ascian of the Twelfth Sword"), new(4836, 3884, "Ascian of the Twelfth Staff"), new(4837, 3885, "Ascian of the Twelfth Pentacle")],
+            [new(1514, 1640, "Y'mhitra the Learned"), new(4833, 3881, "Dancing Wolf")]),
+        new(84, 358, "The Consequences of Anger",
+            [new(1522, 1650, "tonberry wanderer", true), new(3583, 3230, "poison slime")],
+            [new(1520, 1531, "Alka Zolka the Thinker")]),
+        new(85, 360, "The Beast Within",
+            [new(1528, 1650, "tonberry wanderer", true), new(1528, 1650, "tonberry wanderer"), new(1528, 1650, "tonberry wanderer")],
+            [new(1520, 2147, "Alka Zolka the Slayer")]),
+        new(135, 940, "Forward, the Royal Marines",
+            [new(4260, 4163, "Bitoso", true), new(4268, 4170, "voidsent discarnate")],
+            [new(4261, 4164, "Captain Alka Zolka"), new(4264, 4167, "Surito Carito the Strategist")]),
+        new(143, 980, "Fortune Favors the Bole",
+            [new(4587, 4248, "bandit leader", true), new(4585, 4247, "Rathefrost bandit"), new(4585, 4247, "Rathefrost bandit")],
+            [new(4307, 3860, "Leveva Heavensreader")]),
+        new(144, 983, "Slings and Arrows",
+            [new(4773, 3866, "Serpent Reavest fin"), new(4774, 3867, "Serpent Reavest fang"), new(4775, 3868, "Serpent Reavest claw"), new(4776, 3869, "Serpent Reavest tail")],
+            [new(4307, 3860, "Leveva Heavensreader"), new(4308, 3861, "Quimperain Evertrue")]),
+        new(119, 986, "Spearheading Initiatives",
+            [new(4601, 4250, "false Temple Knight banneret", true), new(4602, 4251, "false Temple Knight heavy infantry"), new(4600, 4249, "false Temple Knight chirurgeon")],
+            [new(4307, 3860, "Leveva Heavensreader")]),
+        new(141, 989, "The Hands of Fate",
+            [new(4708, 3871, "Sevestre", true), new(4709, 3872, "Bibliothec binder"), new(4710, 3873, "Bibliothec cataloger")],
+            [new(4307, 3860, "Leveva Heavensreader"), new(4308, 3861, "Quimperain Evertrue"), new(4599, 3870, "Jannequinard the Succedent")]),
+        new(195, 2100, "The Soul of Temperance",
+            [new(10666, 8395, "Sophrosyne", true)],
+            [new(10665, 8396, "Giott the Aleforged")])
+    ];
+
+    internal static QuestRoster? Resolve(uint battle, uint cut)
+        => Array.Find(All, r => r.Battle == battle && r.Cut == cut);
+}
+
+internal enum ReplayStep { Wait, CloseJournal, Launch, Cancel }
+
+// One handoff per explicit request. A skip also runs the game's PostCutScene task.
+internal sealed class QuestBattleFlow(uint expected, long started)
+{
+    private bool played, cleaned, closing, done;
+    private long deadline = started + 15000;
+    private long readySince = -1;
+    internal bool Closing => closing;
+
+    internal ReplayStep Advance(long now, uint cut, bool post, bool watching, bool menu, bool ready)
+    {
+        if (done) return ReplayStep.Wait;
+        if (now >= deadline || (cut != 0 && (cut != expected || closing)))
+        {
+            done = true;
+            return ReplayStep.Cancel;
+        }
+        if (!played && cut == expected && watching)
+        {
+            played = true;
+            deadline = now + 900000;
+        }
+        if (!played) return ReplayStep.Wait;
+        if (post) cleaned = true;
+        if (cut != 0 || watching || post)
+        {
+            readySince = -1;
+            return ReplayStep.Wait;
+        }
+        if (!closing)
+        {
+            if (!menu) return ReplayStep.Wait;
+            if (!cleaned) { done = true; return ReplayStep.Cancel; }
+            closing = true;
+            deadline = now + 15000;
+            return ReplayStep.CloseJournal;
+        }
+        if (menu || !ready) readySince = -1;
+        else if (readySince < 0) readySince = now;
+        else if (now - readySince >= 750)
+        {
+            done = true;
+            return ReplayStep.Launch;
+        }
+        return ReplayStep.Wait;
+    }
+}

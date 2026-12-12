@@ -2024,45 +2024,6 @@ public unsafe class AnimationController : IDisposable
         }
     }
 
-    /// <summary>Post-fight celebration; assigned by the plugin. Null keeps PlayVictory a no-op.</summary>
-    public VictoryCelebrationDirector? Victory { get; set; }
-
-    /// <summary>
-    /// Execute victory animation: the survivors of the winning side celebrate in place.
-    /// Off unless config.EnableVictoryCelebration; party victories also need
-    /// config.VictoryCelebrationCompanions. The player is never animated here.
-    /// </summary>
-    public void PlayVictory(bool isPlayerVictory, IReadOnlyList<SimulatedNpc>? npcs = null)
-    {
-        if (!config.EnableVictoryCelebration || Victory == null) return;
-        try
-        {
-            var player = Core.Services.ObjectTable.LocalPlayer;
-            if (isPlayerVictory)
-            {
-                if (!config.VictoryCelebrationCompanions || Victory.Companions == null) return;
-                // Companions celebrate toward the player who led the fight.
-                Victory.Begin(CelebrationMood.PartyVictory, Victory.Companions(),
-                    player != null ? ((GameObject*)player.Address)->GetGameObjectId().Id : 0);
-                return;
-            }
-            if (npcs == null) return;
-            var winners = new List<(nint, uint)>();
-            foreach (var npc in npcs)
-                // Client-spawned enemies are the usual winners, so they must not be filtered out;
-                // actors under Enemy Control are skipped by the director's IsExternallyDriven.
-                if (npc.BattleChara != null && npc.State.IsAlive)
-                    winners.Add((npc.Address, npc.SimulatedEntityId));
-            // Facing the fallen player gives a gloat its direction; emotes with no target ignore it.
-            Victory.Begin(CelebrationMood.EnemyVictory, winners,
-                player != null ? ((GameObject*)player.Address)->GetGameObjectId().Id : 0);
-        }
-        catch (Exception ex)
-        {
-            log.Warning(ex, "AnimationController: victory celebration failed to start.");
-        }
-    }
-
     /// <summary>A motion-only one-shot from the creature's own model family (see
     /// NpcModelActionTimelineProvider.SelectFlourish; independent of the attack pool), used as a
     /// celebratory flourish by creatures that cannot play player emotes.</summary>

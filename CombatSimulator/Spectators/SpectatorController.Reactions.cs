@@ -74,7 +74,7 @@ public sealed unsafe partial class SpectatorController
 
     private void ClearReactions() => pendingReactions.Clear();
 
-    private ushort ReactionTimeline(uint emoteId)
+    internal ushort ReactionTimeline(uint emoteId)
     {
         if (reactionTimelines.TryGetValue(emoteId, out var cached)) return cached;
         cached = 0;

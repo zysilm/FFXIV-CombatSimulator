@@ -43,6 +43,7 @@ public enum SeparationTiming
 [Serializable]
 public partial class Configuration : IPluginConfiguration
 {
+    public int EncounterBackground { get; set; } = 1;
     public int Version { get; set; } = 1;
 
     // Preserve private/dev-only config fields when this object is loaded and saved by a
@@ -650,7 +651,7 @@ public partial class Configuration : IPluginConfiguration
         "SpectatorChatterBubbleDuration", "SpectatorChatterMaxConcurrent",
         // Effects, Enemy Control, Camera and Settings tabs, simplified 2026-11.
         "NpcSkillVfxMaxDistance", "HitVfxPath", "HitFeedbackDelay", "HitVfxDefaultMigrated20260830",
-        "VictoryCelebrationStagger", "EnemyVoiceGuaranteeKills", "ArrowImpactMaxPerTarget",
+        "EnemyVoiceGuaranteeKills", "ArrowImpactMaxPerTarget",
         "RagdollFollowPosition", "RagdollFollowPositionDefaultMigrated20260816",
         "EnemyControlAttackEnabled", "EnemyControlAttackStrength", "EnemyControlVerticalSpeed",
         "EnemyControlSwarmClimbDelay", "EnemyControlSwarmEnhancedStompTracking",

@@ -224,6 +224,7 @@ public partial class MainWindow : IDisposable
         "Spectators (Experimental)",
         "Settings",
         "Diagnose",
+        "Encounter",
     };
 
     /// <summary>Sidebar index of a tab by name. Jump targets resolve through this rather than
@@ -388,6 +389,9 @@ public partial class MainWindow : IDisposable
                 break;
             case 7: // Diagnose
                 DrawDiagnoseSection();
+                break;
+            case 8:
+                DrawEncounterSettings();
                 break;
             default:
                 DrawDevTabContent(selectedTab);
@@ -738,12 +742,13 @@ public partial class MainWindow : IDisposable
         ImGui.End();
     }
 
-    private void StartRecipe(CombatRecipe recipe)
+    private bool StartRecipe(CombatRecipe recipe)
     {
         // Spawns simulated actors: refused while a safety barrier is down.
         if (!PassSafetyBarrier(null, spawnsActors: true))
-            return;
+            return false;
 
+        if (recipe.Quest != null && !ValidateQuestRoster(recipe)) return false;
         StopFastCombat(print: false);
 
         // Recipe-scoped NPC collision. Null leaves the user's own setting in force; the
@@ -766,7 +771,9 @@ public partial class MainWindow : IDisposable
         config.CombatCompanionMaxCount = Math.Min(CombatCompanionManager.MaxCompanionCap, TotalRequestedCompanions(recipe));
 
         npcSpawner.SpawnModeActive = true;
-        combatEngine.StartSimulation();
+        StartingQuestProfile = recipe.Quest != null;
+        try { combatEngine.StartSimulation(); }
+        finally { StartingQuestProfile = false; }
         var mapEnemySettings = BuildRecipeMapEnemySettings(recipe);
         mapEnemyController.SetRecipeSettings(mapEnemySettings);
 
@@ -791,9 +798,17 @@ public partial class MainWindow : IDisposable
         foreach (var group in recipe.Enemies)
             queuedEnemies += QueueRecipeGroup(group, ally: false);
 
+        if (recipe.Quest != null && (queuedEnemies != recipe.Enemies.Count || queuedCompanions != recipe.Allies.Count))
+        {
+            StopFastCombat(false);
+            chatGui.PrintError("[CombatSim] Could not queue the complete quest roster.");
+            return false;
+        }
+
         var mapEnemyText = mapEnemySettings != null ? $", up to {mapEnemySettings.MaxCount} map enemy/enemies" : "";
         chatGui.Print($"[CombatSim] Started battle profile '{recipe.Name}' ({queuedCompanions} companion(s), {queuedEnemies} enemy/enemies queued{mapEnemyText}).");
         log.Info($"Battle profile started: '{recipe.Name}', rule {(WarFallenRule)config.WarFallenRule}, hostages {config.WarCaptives}, corpse seizure {config.WarRetreat}; {queuedCompanions} allies, {queuedEnemies} enemies queued.");
+        return true;
     }
 
     /// <summary>Queue one group of a profile; returns how many were queued.</summary>
@@ -1246,6 +1261,42 @@ public partial class MainWindow : IDisposable
 
     /// <summary>A label on its own line above the control it names (keeps narrow columns tidy).</summary>
     private static void WarLabel(string text) => ImGui.TextUnformatted(text);
+
+    internal Action? OpenInnReplay { get; set; }
+
+    internal string EncounterStatus { get; set; } = "Waiting for battle";
+
+    private void DrawEncounterSettings()
+    {
+        ImGui.TextUnformatted("Quest Battle - Inn replay");
+        ImGui.TextWrapped("In an inn room, open The Unending Journey and choose a chapter. Pick a battle scene to replay or follow with an inn battle. The picker stays active for 15 minutes.");
+        if (ImGui.Button("Open scene picker")) OpenInnReplay?.Invoke();
+        ImGui.Separator();
+        ImGui.TextWrapped("Encounter - " + EncounterStatus);
+        ImGui.Separator();
+        var background = config.EncounterBackground;
+        if (ImGui.Combo("Background", ref background, EncounterPlan.Choices, EncounterPlan.Choices.Length))
+        {
+            config.EncounterBackground = background;
+            config.Save();
+        }
+        if (background != 0)
+        {
+            if (background >= 2 && background < EncounterPlan.Choices.Length)
+                ImGui.TextWrapped(EncounterPlan.Scenes[background - 2].Premise);
+            ImGui.TextWrapped("Starts on simulation start or reset, including patrols and map battles. Reply, skip or attack. Stakes are narrative only.");
+            var emotes = config.SpectatorReactionEmotes;
+            var chatter = config.SpectatorChatterEnabled;
+            if (ImGui.Checkbox("Spectator reactions", ref emotes) |
+                ImGui.Checkbox("Spectator chatter", ref chatter))
+            {
+                config.SpectatorReactionEmotes = emotes;
+                config.SpectatorChatterEnabled = chatter;
+                config.Save();
+            }
+        }
+        ImGui.TextWrapped("Changes to the background apply on the next start or reset. Spectators use the existing crowd settings.");
+    }
 
     private void DrawVirtualEnemiesTab()
     {
@@ -2356,8 +2407,6 @@ public partial class MainWindow : IDisposable
                 HelpMarker("How long the struck target freezes and how hard the camera punches on impact.");
             }
         }
-
-        DrawVictoryCelebrationSection();
 
         DrawNpcScaleSection();
 

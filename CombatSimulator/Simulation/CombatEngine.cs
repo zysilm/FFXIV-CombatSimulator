@@ -1023,7 +1023,6 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
                         ReleaseCaptive(entity, entity.CurrentHp / (float)Math.Max(1, entity.MaxHp));
                 if (State.PlayerState.IsCaptive)
                     ReleaseCaptive(State.PlayerState, State.PlayerState.CurrentHp / (float)Math.Max(1, State.PlayerState.MaxHp));
-                animationController.PlayVictory(isPlayerVictory: true);
                 OnOutcomeDecided?.Invoke(true);
             }
         }
@@ -1091,16 +1090,6 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
             return;
         enemyVictoryTriggered = true;
 
-        // Try cinematic victory sequence first; fall back to normal emotes.
-        SimulatedNpc? cinematicNpc = null;
-        if (VictorySequence != null)
-        {
-            var (started, cNpc) = VictorySequence.TryStart(npcSelector.SelectedNpcs);
-            if (started) cinematicNpc = cNpc;
-        }
-
-        if (cinematicNpc == null)
-            animationController.PlayVictory(isPlayerVictory: false, npcSelector.SelectedNpcs);
         OnOutcomeDecided?.Invoke(false);
     }
 

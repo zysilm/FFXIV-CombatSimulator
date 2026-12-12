@@ -13,6 +13,9 @@ public enum SpectatorReaction
     PlayerDefeat,
     StoryStarted,
     GrabStarted,
+    Applause,
+    Alarm,
+    Amused,
 }
 
 /// <summary>Which chatter pool the decisive phase speaks from.</summary>
@@ -49,6 +52,9 @@ public static class SpectatorReactionPlan
     // huh 17, think 39, angry 2. One-shots blended over the spectator's own loop.
     public static IReadOnlyList<SpectatorReactionEmote> Pool(SpectatorReaction reaction) => reaction switch
     {
+        SpectatorReaction.Applause => new SpectatorReactionEmote[] { new(7, 3f), new(6, 1f), new(195, 1f) },
+        SpectatorReaction.Alarm => new SpectatorReactionEmote[] { new(26, 2f), new(32, 1f), new(1, 1f) },
+        SpectatorReaction.Amused => new SpectatorReactionEmote[] { new(21, 3f), new(7, 2f), new(17, 1f) },
         SpectatorReaction.PlayerVictory => new SpectatorReactionEmote[] { new(6, 3f), new(7, 3f), new(195, 2f), new(1, 1f) },
         SpectatorReaction.PlayerDefeat => new SpectatorReactionEmote[] { new(32, 3f), new(1, 2f), new(26, 1f), new(24, 1f) },
         SpectatorReaction.StoryStarted => new SpectatorReactionEmote[] { new(1, 2f), new(17, 2f), new(39, 1f) },
