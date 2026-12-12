@@ -5,6 +5,60 @@ internal static partial class Seams
 {
     private static System.Reflection.MethodInfo? rawParser;
 
+    internal static void BodyContact()
+    {
+        RenderedGeometryVertex Body(Vector3 p) => new(p,[new(0,.5f,p),new(1,.5f,p)],1);
+        var surface = new GarmentBodySurface([Body(new(-1,-1,0)),Body(new(1,-1,0)),Body(new(0,1,0))],[0,1,2]);
+        if (!surface.Update([Matrix4x4.Identity,Matrix4x4.CreateTranslation(0,0,.02f)]) ||
+            !surface.Nearest(Vector3.Zero,out var hit) || Math.Abs(hit.Depth(Vector3.Zero)-.013f)>.0001f ||
+            surface.Nearest(Vector3.UnitZ,out _)) throw new Exception("Skin contact mismatch");
+        var vertices = new List<RenderedGeometryVertex>();
+        foreach (int side in new[] {1,2})
+            foreach (var p in new[] {Vector3.Zero,.04f*Vector3.UnitX,.04f*Vector3.UnitY})
+                vertices.Add(new(p,[new(0,.75f,p),new(side,.25f,p)],1));
+        var cloth = new GarmentMeshConstraints(vertices,[0,1,2,3,4,5],[.06f,1,1],1,
+            [new("left","host",default,1),new("right","host",default,-1)]);
+        Array.Fill(cloth.Skin,Matrix4x4.Identity);
+        cloth.Advance(1f/60,[],float.NegativeInfinity,surface);
+        if (cloth.Correction[1].Z < .0129f) throw new Exception("No surface response");
+        cloth.Skin[2] = Matrix4x4.CreateTranslation(0,0,.08f);
+        cloth.CheckSeams(surface);
+        if (cloth.SeamCorrection[0]!=default || cloth.SeamCorrection[2]!=default ||
+            Math.Abs(cloth.SeamCorrection[1].Z*.25f-.013f)>.0001f) throw new Exception("Seam correction mismatch");
+        if (!surface.Update([Matrix4x4.Identity,Matrix4x4.CreateTranslation(0,0,.022f)]) ||
+            !surface.Contact(Vector3.Zero,ref hit,false) || Math.Abs(hit.Depth(Vector3.Zero)-.014f)>.0001f)
+            throw new Exception("Stale contact plane");
+        if (surface.Update([Matrix4x4.Identity])) throw new Exception("Invalid skin accepted");
+    }
+
+    internal static void BodyModel(string file)
+    {
+        var data = ReadProbe(File.ReadAllBytes(file));
+        var (vertices,ids) = Decode(data);
+        var surface = new GarmentBodySurface(vertices.ToArray(),ids.ToArray());
+        var skin = Enumerable.Repeat(Matrix4x4.Identity,data.BoneNameOffsets.Length).ToArray();
+        foreach (bool cached in new[] { false, true })
+        {
+            var planes = new GarmentBodySurface.Plane[1000];
+            var timer = System.Diagnostics.Stopwatch.StartNew();
+            int hits=0;
+            for (int frame=0;frame<65;frame++)
+            {
+                if (frame==5) timer.Restart();
+                Array.Fill(skin,Matrix4x4.CreateTranslation(frame*.0001f,0,0));
+                if (!surface.Update(skin)) throw new Exception("Invalid body pose");
+                for (int i=0;i<1000;i++)
+                {
+                    var point = vertices[ids[i*ids.Count/1000]].WorldPosition + Vector3.UnitX*(frame*.0001f);
+                    if (!surface.Contact(point,ref planes[i],!cached || ((i+frame)&15)==0) || Math.Abs(planes[i].Depth(point)-.003f)>.0001f)
+                        throw new Exception("Body refit mismatch");
+                    hits++;
+                }
+            }
+            Console.WriteLine($"body cached={cached} triangles={surface.FaceCount} hits={hits} refit + 1000 queries={timer.Elapsed.TotalMilliseconds/60:F2} ms");
+        }
+    }
+
     internal static void TornCloth()
     {
         GarmentRemesh.Control[] controls = [new("patch","host",Vector3.Zero,1)];

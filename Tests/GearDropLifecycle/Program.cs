@@ -52,11 +52,20 @@ unsafe class Program
     }
     static void Main(string[] args)
     {
+        if (args.Length > 0 && args[0] == "cloth-body") { foreach (var path in args.Skip(1)) Seams.BodyModel(path); return; }
         if (args.Length > 0 && args[0] == "cloth-remesh") { Seams.Remesh(args); return; }
         if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
         var tests = new (string, Action)[]
         {
+            ("body skinning and final seam contact", Seams.BodyContact),
             ("torn panels sag, stay attached and settle on contact", Seams.TornCloth),
+            ("fully held clothing follows without solver bodies until a release is required", () => {
+                foreach (int count in new[] { 5, 10 })
+                foreach (int mode in new[] { 0, 1, 2, 4 })
+                for (int pins = 0; pins <= count; pins++)
+                    Check(GarmentSlide.CanFollowDirectly(mode,pins,count) == (mode != 4 && pins == count),
+                        "wrong garment physics mode");
+            }),
             ("loose and slide and catch retain their original limits", () => {
                 for (int mode = 0; mode <= 2; mode++)
                 {

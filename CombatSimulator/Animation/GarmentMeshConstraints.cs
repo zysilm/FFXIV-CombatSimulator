@@ -16,7 +16,8 @@ internal sealed class GarmentMeshConstraints
         public Vector3 Rest, Position, Velocity, Target;
         public int Samples;
         public float Mobility, Release;
-        public bool Contact;
+        public bool Contact, HasSurface;
+        public GarmentBodySurface.Plane Plane;
         public readonly Dictionary<int,float> Weights = new();
     }
     private readonly List<Particle> nodes = new();
@@ -26,7 +27,15 @@ internal sealed class GarmentMeshConstraints
     private bool ready;
     private float elapsed;
     private readonly float[] opening;
-    public readonly Vector3[] OpeningOffset;
+    public readonly Vector3[] OpeningOffset, SeamCorrection;
+    private readonly List<RenderedGeometryVertex> seamSamples = new();
+    private readonly float[] seamWeights;
+    private readonly GarmentBodySurface.Plane[] seamPlanes;
+    private GarmentBodySurface? lastSurface;
+    private int tick;
+    public int SurfaceHits { get; private set; }
+    public int SeamPushes { get; private set; }
+    public int SeamSamples => seamSamples.Count;
 
     // Apply the same control translation to simulation and rendering. Skin is
     // rebuilt from the live pose before each call, so the offset never accumulates.
@@ -61,6 +70,9 @@ internal sealed class GarmentMeshConstraints
         this.firstControl=firstControl;
         opening = new float[mobility.Length];
         OpeningOffset = new Vector3[mobility.Length];
+        SeamCorrection = new Vector3[mobility.Length];
+        seamWeights = new float[mobility.Length];
+        var lips = new Dictionary<(Vector3,int), RenderedGeometryVertex>();
         center=new Vector3[mobility.Length];
         torque=new Vector3[mobility.Length];
         inertia=new float[mobility.Length];
@@ -81,6 +93,15 @@ internal sealed class GarmentMeshConstraints
             if(controls!=null)
                 foreach(var weight in v.Influences)
                     if(weight.BoneIndex>=firstControl) side=controls[weight.BoneIndex-firstControl].Side;
+            if (side != 0)
+            {
+                if (lips.TryGetValue((p,-side),out var opposite))
+                {
+                    seamSamples.Add(opposite);
+                    seamSamples.Add(v);
+                }
+                else lips.TryAdd((p,side),v);
+            }
             var key = (side,(int)MathF.Round(p.X*32), (int)MathF.Round(p.Y*32), (int)MathF.Round(p.Z*32));
             if (!cells.TryGetValue(key,out int k))
             {
@@ -96,6 +117,7 @@ internal sealed class GarmentMeshConstraints
                 if ((uint)w.BoneIndex < mobility.Length && w.Weight > 0)
                     node.Weights[w.BoneIndex] = node.Weights.GetValueOrDefault(w.BoneIndex) + w.Weight;
         }
+        seamPlanes = new GarmentBodySurface.Plane[seamSamples.Count];
         old = new Vector3[Count];
         foreach (var node in nodes)
         {
@@ -119,7 +141,7 @@ internal sealed class GarmentMeshConstraints
         }
     }
 
-    public void Advance(float dt, ReadOnlySpan<Capsule> body, float ground)
+    public void Advance(float dt, ReadOnlySpan<Capsule> body, float ground, GarmentBodySurface? surface = null)
     {
         // A variable projection rate changes the balance between contact and
         // edge tension. Keep the last solved corrections between fixed ticks.
@@ -129,6 +151,11 @@ internal sealed class GarmentMeshConstraints
         int steps = (int)(elapsed / h);
         if (steps == 0) return;
         elapsed -= steps * h;
+        bool changed = surface != lastSurface;
+        lastSurface = surface;
+        if (changed) Array.Clear(seamPlanes);
+        SurfaceHits = 0;
+        int sample = ++tick;
         Array.Clear(Correction);
         Array.Clear(center);
         Array.Clear(torque);
@@ -150,6 +177,8 @@ internal sealed class GarmentMeshConstraints
                 p.Position = p.Target;
                 p.Velocity = default;
             }
+            p.HasSurface = surface != null && surface.Contact(p.Position,ref p.Plane,changed || (sample++ & 15)==0);
+            if (p.HasSurface) SurfaceHits++;
         }
         ready = true;
         float damping = MathF.Exp(-7*h);
@@ -178,7 +207,16 @@ internal sealed class GarmentMeshConstraints
                 }
                 foreach (var p in nodes)
                 {
-                    foreach (var cap in body)
+                    if (p.HasSurface)
+                    {
+                        float depth = p.Plane.Depth(p.Position);
+                        if (depth > 0)
+                        {
+                            p.Contact = true;
+                            p.Position += p.Plane.Normal * Math.Min(depth,.02f);
+                        }
+                    }
+                    else foreach (var cap in body)
                     {
                         var axis = cap.B-cap.A;
                         var center = cap.A + axis*Math.Clamp(Vector3.Dot(p.Position-cap.A,axis)/Math.Max(1e-9f,axis.LengthSquared()),0,1);
@@ -219,6 +257,39 @@ internal sealed class GarmentMeshConstraints
                 torque[b]+=Vector3.Cross(r,p.Position-p.Target-Correction[b])*w;
                 inertia[b]+=w*r.LengthSquared();
             }
+    }
+
+    // Inspect the actual split vertices after the patch rotations and translations.
+    // Invert the small control weight only on the added channels, never on a body bone.
+    public void CheckSeams(GarmentBodySurface surface)
+    {
+        Array.Clear(SeamCorrection);
+        Array.Clear(seamWeights);
+        SeamPushes = 0;
+        for (int i=0;i<seamSamples.Count;i++)
+        {
+            var v = seamSamples[i];
+            Vector3 position = default;
+            float share = 0;
+            foreach (var w in v.Influences)
+            {
+                position += Vector3.Transform(v.WorldPosition,Skin[w.BoneIndex])*w.Weight;
+                if (w.BoneIndex >= firstControl) share += w.Weight;
+            }
+            ref var plane = ref seamPlanes[i];
+            if (share < .1f || !surface.Contact(position,ref plane,((tick+i)&15)==0)) continue;
+            float depth = plane.Depth(position);
+            if (depth <= 0) continue;
+            SeamPushes++;
+            foreach (var w in v.Influences)
+            {
+                if (w.BoneIndex < firstControl) continue;
+                SeamCorrection[w.BoneIndex] += plane.Normal*(Math.Min(.015f,depth)*w.Weight/share);
+                seamWeights[w.BoneIndex] += w.Weight;
+            }
+        }
+        for (int i=firstControl;i<seamWeights.Length;i++)
+            if (seamWeights[i]>0) SeamCorrection[i] = Limit(SeamCorrection[i]/seamWeights[i],.06f);
     }
 
     private static Vector3 Limit(Vector3 v,float max) =>

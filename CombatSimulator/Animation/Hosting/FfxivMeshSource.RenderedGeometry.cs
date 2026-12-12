@@ -16,7 +16,7 @@ internal sealed unsafe partial class FfxivMeshSource
 {
     /// <summary>Framework/render-thread only. Snapshot currently loaded visible models and pose;
     /// returned arrays own all data. It captures CPU geometry, not shader/GPU displacement.</summary>
-    private RenderedGeometrySnapshot BuildRenderedGeometrySnapshot(nint actor, SkeletonAccess skel)
+    internal static RenderedGeometrySnapshot BuildRenderedGeometrySnapshot(nint actor, SkeletonAccess skel, bool bodyRest = false)
     {
         var result = new RenderedGeometrySnapshot();
         var diagnostics = new List<string>();
@@ -34,6 +34,13 @@ internal sealed unsafe partial class FfxivMeshSource
         var world = Matrix4x4.CreateScale(scale) * Matrix4x4.CreateFromQuaternion(rotation) *
                     Matrix4x4.CreateTranslation(transform.Position.X, transform.Position.Y, transform.Position.Z);
         BuildRenderedSkinPalette(skel, diagnostics, ref skin, out var names, out var parents, out var owners, out var boneByName);
+        if (bodyRest)
+        {
+            // Keep the PBD-deformed rest positions. The cloth host supplies the
+            // live primary skin matrices on subsequent frames.
+            Array.Fill(skin, Matrix4x4.Identity);
+            world = Matrix4x4.Identity;
+        }
         bool human = cb->GetModelType() == CharacterBase.ModelType.Human;
         ushort targetRace = human ? ((Human*)cb)->RaceSexId : (ushort)0;
         var penumbraLoaded = IsRenderedPenumbraLoaded();
@@ -48,6 +55,7 @@ internal sealed unsafe partial class FfxivMeshSource
             // Hair/accessories have independent physical rigs. Keep anatomy and the visible
             // equipment covering it, including mod replacements of these rendered slots.
             if (human && slot is not (0 or 1 or 2 or 3 or 4 or 11)) continue;
+            if (bodyRest && slot is not (1 or 3)) continue;
             var model = cb->Models[slot];
             if (model == null || model->ModelResourceHandle == null) continue;
             var resource = (ResourceHandle*)model->ModelResourceHandle;
@@ -114,12 +122,23 @@ internal sealed unsafe partial class FfxivMeshSource
                 foreach (int mi in meshIndices)
                 {
                     var mesh = data.Meshes[mi];
+                    if (bodyRest)
+                    {
+                        if (model->Materials == null || mesh.MaterialIndex >= model->MaterialCount) continue;
+                        var material = model->Materials[mesh.MaterialIndex];
+                        if (material == null || material->MaterialResourceHandle == null) continue;
+                        var materialPath = Encoding.UTF8.GetString(material->MaterialResourceHandle->FileName.AsSpan());
+                        if (!materialPath.Contains("/body/", StringComparison.OrdinalIgnoreCase)) continue;
+                    }
                     if (mesh.BoneTableIndex >= data.BoneTables.Length) continue;
                     var palette = data.BoneTables[mesh.BoneTableIndex].BoneIndex;
                     var map = new int[palette.Length]; Array.Fill(map, -1);
                     for (int bi = 0; bi < palette.Length; bi++)
                         if (palette[bi] < data.BoneNameOffsets.Length)
                             map[bi] = boneByName.GetValueOrDefault(RenderedGeometryDecoder.StringAt(data.Strings, data.BoneNameOffsets[palette[bi]]), -1);
+                    if (bodyRest)
+                        for (int bi=0;bi<map.Length;bi++)
+                            if (map[bi]>=skel.BoneCount) map[bi]=-1;
                     RenderedGeometryDecoder.Append(data, 0, mi, slot, model->EnabledAttributeIndexMask,
                         shapes, map, skin, raceDeform, world, vertices, triangles, owners);
                 }
@@ -162,7 +181,7 @@ internal sealed unsafe partial class FfxivMeshSource
         catch { return false; }
     }
 
-    private byte[]? TryLoadRenderedPbd(nint actor, out string route)
+    private static byte[]? TryLoadRenderedPbd(nint actor, out string route)
     {
         const string path = "chara/xls/boneDeformer/human.pbd";
         route = "actor collection unresolved";

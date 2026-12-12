@@ -91,7 +91,7 @@ internal sealed unsafe partial class FfxivMeshSource
         return scale;
     }
 
-    private bool TryBuildSkinDeltas(SkeletonAccess ns, out Matrix4x4[] skinDeltas)
+    private static bool TryBuildSkinDeltas(SkeletonAccess ns, out Matrix4x4[] skinDeltas)
     {
         skinDeltas = Array.Empty<Matrix4x4>();
         if (ns.HavokSkeleton == null || ns.Pose == null ||

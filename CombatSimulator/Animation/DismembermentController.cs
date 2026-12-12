@@ -332,6 +332,9 @@ public unsafe partial class DismembermentController : IDisposable
         public readonly List<GarmentSwingConstraint> SwingConstraints = new();
         public readonly List<GarmentPoseGuideConstraint> PoseGuideConstraints = new();
         public bool IsLocal;
+        public bool DirectFollow;
+        public float MotionTime, PeakBoneStep, PeakClothStep;
+        public Vector3[]? PreviousCorrections;
         // Per body: collapse progress (0 worn volume .. 1 flat panel) and whether the collision box has
         // already been swapped for the flat one. See GarmentFlatten.
         public bool TetherLost;        // the body the pinned segments follow is gone; let them fall
@@ -379,6 +382,9 @@ public unsafe partial class DismembermentController : IDisposable
         public bool Pinned;            // half off: this segment is carried by the body instead of falling
         public float SlipFraction, SlipSpeed;
         public Vector3 SlipOffset;
+        public Vector3 PreviousBonePosition;
+        public RigidPose FollowPose;
+        public BodyVelocity FollowVelocity;
         public Vector3 DepthAxisLocal; // body-local front/back direction: the one a collapsing segment loses
     }
 
@@ -1725,6 +1731,8 @@ public unsafe partial class DismembermentController : IDisposable
         if (!TryBuildGarmentRigSpecs(skel, c, spec, skelPos, skelRot, out var rig, out var bodySpecs, out var joints))
             return false;
 
+        if (TryFollowGarmentDirectly(c, rig, bodySpecs)) return true;
+
         if (!ragdoll.TryCreateExternalRig(bodySpecs, joints, out var handle,
                 collideWithRagdoll: c.GearKeepModelSlot != 1 && !c.GearTethered))
             return false;
@@ -1737,6 +1745,23 @@ public unsafe partial class DismembermentController : IDisposable
 
     /// <summary>Build the sim-agnostic body/joint specs for an equipment rig. Body, legs, and each isolated
     /// glove/boot all use articulated bone chains. Shared by the host and local simulations.</summary>
+    // Fully pinned clothing reads the source pose and never creates solver bodies.
+    // The cloth pass still projects against the player's capsules in world space.
+    private bool TryFollowGarmentDirectly(Clone c, GarmentRig rig,
+        List<RagdollController.ExternalRigBodySpec> specs)
+    {
+        if (!rig.DirectFollow) return false;
+        for (int i = 0; i < rig.Bodies.Count; i++)
+        {
+            var rb = rig.Bodies[i];
+            rb.FollowPose = new RigidPose(specs[i].Position, specs[i].Orientation);
+            rig.Bodies[i] = rb;
+        }
+        c.GearGarmentRig = rig;
+        log.Info($"GearDrop: direct follow slot={c.GearKeepModelSlot} pins={rig.Bodies.Count} physics bodies=0");
+        return true;
+    }
+
     private bool TryBuildGarmentRigSpecs(SkeletonAccess skel, Clone c, GearShapeSpec spec,
         Vector3 skelPos, Quaternion skelRot,
         out GarmentRig rig,
@@ -1911,6 +1936,7 @@ public unsafe partial class DismembermentController : IDisposable
         var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
         rig.SlipMode = config.KoStripHoldSlip;
         rig.SlipPull = pullStrength;
+        rig.DirectFollow = GarmentSlide.CanFollowDirectly(rig.SlipMode, pinned, rig.Bodies.Count);
         if (pinned > 0)
             rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
         var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKeepModelSlot);
@@ -2071,7 +2097,17 @@ public unsafe partial class DismembermentController : IDisposable
 
             var linear = GarmentTether.FollowVelocity(currentPos, position, frameDt);
             var angular = GarmentTether.FollowAngularVelocity(Quaternion.Normalize(currentRot), rotation, frameDt);
-            if (c.GearRagdollRig != null)
+            if (rig.DirectFollow)
+            {
+                if (rig.MotionTime >= 3 && rig.MotionTime < 6)
+                    rig.PeakBoneStep = Math.Max(rig.PeakBoneStep, Vector3.Distance(rb.PreviousBonePosition, boneWorldPos));
+                rb.PreviousBonePosition = boneWorldPos;
+                rb.FollowPose = new RigidPose(position, rotation);
+                rb.FollowVelocity.Linear = linear;
+                rb.FollowVelocity.Angular = angular;
+                rig.Bodies[index] = rb;
+            }
+            else if (c.GearRagdollRig != null)
             {
                 PlayerRagdollController?.TrySetExternalRigBodyPose(c.GearRagdollRig, rb.ExternalIndex, position, rotation, linear, angular);
             }
@@ -2219,6 +2255,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (!TryBuildGarmentRigSpecs(skel, c, spec, skelPos, skelRot, out var rig, out var bodySpecs, out var joints))
             return false;
 
+        if (TryFollowGarmentDirectly(c, rig, bodySpecs)) return true;
         EnsureSimulation();
         if (simulation == null)
             return false;
@@ -2529,6 +2566,14 @@ public unsafe partial class DismembermentController : IDisposable
         linearVelocity = Vector3.Zero;
         angularVelocity = Vector3.Zero;
 
+        if (c.GearGarmentRig is { DirectFollow: true })
+        {
+            position = rb.FollowPose.Position;
+            orientation = rb.FollowPose.Orientation;
+            linearVelocity = rb.FollowVelocity.Linear;
+            angularVelocity = rb.FollowVelocity.Angular;
+            return true;
+        }
         if (c.GearRagdollRig != null)
             return PlayerRagdollController?.TryGetExternalRigBodyPose(
                 c.GearRagdollRig, rb.ExternalIndex, out position, out orientation, out linearVelocity, out angularVelocity) == true;
@@ -3756,6 +3801,7 @@ public unsafe partial class DismembermentController : IDisposable
             return true;
 
         DriveGarmentTetherPins(c, rig);
+        if (rig.DirectFollow && rig.TetherLost) return false;
 
         var posSum = Vector3.Zero;
         var linearSum = Vector3.Zero;
@@ -3805,7 +3851,7 @@ public unsafe partial class DismembermentController : IDisposable
         // Widen the rig's swing limits from their tight spawn ROM toward full over ~1s. Only while relaxing
         // (once at full ROM there's nothing to re-apply). Routed to whichever sim hosts the rig.
         var relaxUntilFrame = GarmentSwingHoldFrameCount(c) + GarmentSwingRelaxFrameCount(c);
-        if (c.GearArmedFrames <= relaxUntilFrame + substepsThisFrame)
+        if (!rig.DirectFollow && c.GearArmedFrames <= relaxUntilFrame + substepsThisFrame)
         {
             var swingFactor = c.GearLimp ? 1f : MathF.Max(GarmentSwingFactor(c), GarmentLimpness(rig));
             if (rig.IsLocal)
@@ -3814,7 +3860,7 @@ public unsafe partial class DismembermentController : IDisposable
                 PlayerRagdollController?.RelaxExternalRigSwingLimits(c.GearRagdollRig, swingFactor);
         }
         var poseGuideUntilFrame = GarmentPoseGuideFrameCount(c);
-        if (poseGuideUntilFrame > 0 && c.GearArmedFrames <= poseGuideUntilFrame + substepsThisFrame)
+        if (!rig.DirectFollow && poseGuideUntilFrame > 0 && c.GearArmedFrames <= poseGuideUntilFrame + substepsThisFrame)
         {
             var poseGuideStrength = c.GearLimp ? 0f : GarmentPoseGuideStrength(c) * (1f - GarmentLimpness(rig));
             if (rig.IsLocal)
@@ -3826,7 +3872,7 @@ public unsafe partial class DismembermentController : IDisposable
             ApplyGarmentHandoffDrag(c, avgPos, avgLinear);
         MaybeResampleGearGround(c, avgPos);
 
-        if (TryEstimateGarmentRigGroundStats(c, rig, out var averageGroundHeight, out var lowestGroundHeight))
+        if (!rig.DirectFollow && TryEstimateGarmentRigGroundStats(c, rig, out var averageGroundHeight, out var lowestGroundHeight))
             ApplyGearGroundContactDamping(c, averageGroundHeight, lowestGroundHeight);
 
         c.GearDeflateFrames = 0;
@@ -3845,7 +3891,7 @@ public unsafe partial class DismembermentController : IDisposable
             DriveSkirtHang(skel, c);
         if (c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
         {
-            ApplyGarmentFlatten(skel, c, rig, skelPos, skelRot);
+            if (!rig.DirectFollow) ApplyGarmentFlatten(skel, c, rig, skelPos, skelRot);
             LogGarmentRelease(c, rig, avgLinear);
         }
         return true;
@@ -3858,7 +3904,10 @@ public unsafe partial class DismembermentController : IDisposable
     /// </summary>
     private void MirrorHangingGarments()
     {
-        if (clones.Count == 0 || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        if (clones.Count == 0) { bodyStamp = default; bodyBuild = null; return; }
+        if (!Core.AreaChange.WorldSafeForNativeWrites) return;
+        GarmentBodySurface? surface = null;
+        bool attempted = false;
         foreach (var c in clones)
         {
             if (!c.Armed || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig ||
@@ -3868,7 +3917,17 @@ public unsafe partial class DismembermentController : IDisposable
                 if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
                 if (c.GearTethered) MirrorPinnedSegments(skel, c, rig);
                 if(c.Override is { } binding && !PoseOverride(skel,binding)) { HideEntireBody(c); continue; }
-                if (rig.MeshConstraints is { } cloth) DriveCloth(skel, c, rig, cloth);
+                if (rig.MeshConstraints is { } cloth)
+                {
+                    bool player = objectTable.LocalPlayer?.Address == c.SourceAddress;
+                    if (player && !attempted)
+                    {
+                        attempted = true;
+                        try { surface = UpdateBodySurface(c.SourceAddress); }
+                        catch (Exception ex) { log.Warning(ex, "GearDrop: using capsule fallback"); }
+                    }
+                    DriveCloth(skel, c, rig, cloth, player ? surface : null);
+                }
                 if (c.GearTethered) AlignGarmentPartials(skel, rig);
             }
             catch (Exception ex)
@@ -4009,7 +4068,7 @@ public unsafe partial class DismembermentController : IDisposable
         var v = c.GearStartVelocity;
         log.Info($"GearDrop: release check idx={c.ObjectIndex} slot={c.GearKeepModelSlot} " +
                  $"{(c.GearReleaseChecks == 1 ? "0.5" : "2.0")} s after release — hanging={c.GearTethered} " +
-                 $"pinned {pinned}/{rig.Bodies.Count} limp={c.GearLimp} {(rig.IsLocal ? "local" : "ragdoll")} sim; " +
+                 $"pinned {pinned}/{rig.Bodies.Count} limp={c.GearLimp} {(rig.DirectFollow ? "direct" : rig.IsLocal ? "local" : "ragdoll")} sim; " +
                  $"start velocity ({v.X:F2},{v.Y:F2},{v.Z:F2}) {v.Length():F2} m/s, now {averageVelocity.Length():F2} m/s; " +
                  $"{bone} is {distance} from the body's");
     }

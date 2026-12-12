@@ -6,6 +6,11 @@ namespace CombatSimulator.Animation;
 
 internal static class GarmentSlide
 {
+    // Only permanently held segments have a fully prescribed pose. Slide off
+    // needs live rigid bodies to carry the release velocity past the feet.
+    public static bool CanFollowDirectly(int mode, int pinned, int count) =>
+        mode is 0 or 1 or 2 && count > 0 && pinned == count;
+
     // Sample one shared route for all holds so the shoulders and waist do not diverge.
     public static Vector3 AlongBody(Vector3 start, Vector3 hip, Vector3 knee, Vector3 ankle,
         float pull, float dt, ref float progress)

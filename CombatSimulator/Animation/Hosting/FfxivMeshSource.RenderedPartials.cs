@@ -7,7 +7,7 @@ namespace CombatSimulator.Animation.Hosting;
 
 internal sealed unsafe partial class FfxivMeshSource
 {
-    private void BuildRenderedSkinPalette(SkeletonAccess skel, List<string> diagnostics, ref Matrix4x4[] skin,
+    private static void BuildRenderedSkinPalette(SkeletonAccess skel, List<string> diagnostics, ref Matrix4x4[] skin,
         out string[] names, out int[] parents, out int[] owners, out Dictionary<string, int> byName)
     {
         var nameList = new List<string>(); var parentList = new List<int>(); var ownerList = new List<int>();
