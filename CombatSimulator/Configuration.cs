@@ -166,6 +166,7 @@ public partial class Configuration : IPluginConfiguration
     public bool KoStripTearing { get; set; } = true;
     [JsonProperty("KoStripTearLocation")]
     private int LegacyTearLocation { set => KoStripTearLocations = 1 << Math.Clamp(value, 0, 3); }
+    public bool KoStripStraightTear { get; set; }
     public int KoStripTearLocations { get; set; } = 1;
     public bool KoStripLowerTearing { get; set; } = true;
 

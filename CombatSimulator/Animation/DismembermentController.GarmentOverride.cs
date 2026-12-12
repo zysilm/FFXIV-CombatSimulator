@@ -51,6 +51,20 @@ public unsafe partial class DismembermentController
                     log.Verbose($"GearDrop: skeleton unavailable slot={c.GearKeepModelSlot}");
                     return true;
                 }
+                if (c.GarmentInput == null)
+                {
+                    var gameBytes = Path.IsPathRooted(sourcePath) ? null : Core.Services.DataManager.GameData.GetFile(sourcePath)?.Data;
+                    if (gameBytes == null && !Path.IsPathRooted(sourcePath)) return true;
+                    c.GarmentInput = Task.Run(() =>
+                    {
+                        if (gameBytes == null && new FileInfo(sourcePath).Length > 67108864) return null;
+                        return ParseGarment(gameBytes ?? File.ReadAllBytes(sourcePath));
+                    });
+                }
+                if (!c.GarmentInput.IsCompleted) return c.FramesWaited >= MaxPendingFrames;
+                var input = c.GarmentInput.GetAwaiter().GetResult();
+                c.GarmentInput = null;
+                if (input == null) return true;
                 var skeleton = new string[skel.BoneCount];
                 for (int i = 0; i < skeleton.Length; i++) skeleton[i] = BoneName(skel, i);
                 var hidden = new HashSet<int>();
@@ -76,18 +90,27 @@ public unsafe partial class DismembermentController
                     .Select(a => a.GetType("Penumbra.GameData.Files.MdlFile")).FirstOrDefault(t => t != null);
                 if (writer == null) { log.Verbose("GearDrop: no loaded model writer"); return true; }
                 string cache = Path.Combine(pi.GetPluginConfigDirectory(), "garment-cache");
-                var raw = Path.IsPathRooted(sourcePath) ? null : Core.Services.DataManager.GameData.GetFile(sourcePath)?.Data;
-                if (raw == null && !Path.IsPathRooted(sourcePath)) return true;
                 bool lower = c.GearKeepModelSlot == 3;
                 bool tear = lower ? config.KoStripLowerTearing : config.KoStripTearing;
+                // Resolve names on the game thread. MDL order need not match runtime bit indices.
+                bool straight = config.KoStripStraightTear;
+                var protectedShapes = new bool[input.Shapes.Length];
+                uint enabled = source->EnabledShapeKeyIndexMask;
+                for (int i = 0; tear && i < input.Shapes.Length; i++)
+                {
+                    var name = RenderedGeometryDecoder.StringAt(input.Strings, input.Shapes[i].StringOffset);
+                    int key = name.Length == 0 ? -1 : source->GetShapeIndex(name);
+                    protectedShapes[i] = key is < 0 or >= 32 || (enabled & (1u << key)) != 0;
+                }
                 var preferred = (TearLocation)Math.Clamp(config.KoStripTearLocations, 1, 15);
-                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear} preferred={preferred}");
+                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear} preferred={preferred} straight={straight} shapes={enabled:X} protected={protectedShapes.Count(x=>x)}/{protectedShapes.Length}");
                 c.ModelTask = Task.Run(() =>
                 {
                     try
                     {
-                        if (raw == null && new FileInfo(sourcePath).Length > 67108864) return null;
-                        return GarmentModelCache.Get(cache, writer, raw ?? File.ReadAllBytes(sourcePath), skeleton, hidden, ParseGarment, tear, lower, attributes, preferred);
+                        return GarmentModelCache.Get(cache, writer, input.Data, skeleton, hidden,
+                            bytes => ReferenceEquals(bytes, input.Data) ? input : ParseGarment(bytes),
+                            tear, lower, attributes, preferred, straight, protectedShapes);
                     }
                     catch (Exception ex) { log.Warning($"GearDrop: model conversion failed ({ex.GetType().Name})"); return null; }
                 });

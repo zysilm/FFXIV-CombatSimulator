@@ -231,6 +231,7 @@ public unsafe partial class DismembermentController : IDisposable
         // -1 = limb mode.
         public int GearKeepModelSlot = -1;
         public GearDropOperation? GearOperation;
+        public System.Threading.Tasks.Task<ModelGeometryData?>? GarmentInput;
         public System.Threading.Tasks.Task<GarmentModelCache.Entry?>? ModelTask;
         public GarmentOverride? Override;
         public string? GearExpectedAppearanceSignature;

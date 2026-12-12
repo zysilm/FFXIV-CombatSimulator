@@ -150,6 +150,9 @@ public partial class MainWindow
             }
             HelpMarker("Select one preferred seam or several simultaneous seams. Left and right follow the character.\n" +
                        "One selection allows fallback. Multiple selections skip unavailable seams.");
+            ArmorDetachmentCombo("Tear style##armordetach", new[] { "Jagged", "Straight" },
+                () => config.KoStripStraightTear ? 1 : 0, v => config.KoStripStraightTear = v == 1);
+            HelpMarker("Straight follows the nearest mesh edges without the added zigzag. Applies to the next detachment.");
             ArmorDetachmentCombo("Pull##armordetach", GarmentTether.PullLabels,
                 () => config.KoStripHangPull, v => config.KoStripHangPull = v);
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +

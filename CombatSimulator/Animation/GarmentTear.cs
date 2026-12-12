@@ -14,25 +14,40 @@ internal static partial class GarmentRemesh
 {
     // Partition faces, not individual vertices. Only vertices incident to both
     // sides need a second copy. The original index order and submesh ranges stay intact.
-    private static void CutGarment(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices, bool lower, Dictionary<int, bool[]> activeFaces, TearLocation preferred)
+    private static void CutGarment(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices, bool lower, Dictionary<int, bool[]> activeFaces, TearLocation preferred, bool straight, bool[]? protectedShapes)
     {
         dynamic mdl = model;
         if (mdl.EnableEdgeGeometry || mdl.Lods[0].EdgeGeometrySize != 0 || mdl.VertexOffset[0] != 0 ||
            mdl.IndexOffset[0] != mdl.VertexBufferSize[0]) return;
+        // A shape can span several meshes. Keep any range referenced by an
+        // active or unresolved key, even when another key shares that range.
+        var protect = new bool[data.ShapeMeshes.Length];
+        if (protectedShapes == null || protectedShapes.Length != data.Shapes.Length)
+            Array.Fill(protect, true);
+        else
+        {
+            for (int i = 0; i < data.Shapes.Length; i++)
+            {
+                if (!protectedShapes[i]) continue;
+                var shape = data.Shapes[i];
+                Array.Fill(protect, true, shape.ShapeMeshStartIndex[0], shape.ShapeMeshCount[0]);
+            }
+        }
+
         var selected = Enum.GetValues<TearLocation>().Where(x => (preferred & x) != 0).ToArray();
         if (selected.Length > 1)
         {
             foreach (var location in selected)
-                TryCut(model, data, meshes, vertices, activeFaces, lower, location, true);
+                TryCut(model, data, meshes, vertices, activeFaces, protect, straight, lower, location, true);
             return;
         }
         // Retry only when no mesh was cut. A successful opening never gets a second seam.
         foreach (var location in new[] { preferred, TearLocation.Front, TearLocation.Left, TearLocation.Right, TearLocation.Back }.Distinct())
-            if (TryCut(model, data, meshes, vertices, activeFaces, lower, location)) break;
+            if (TryCut(model, data, meshes, vertices, activeFaces, protect, straight, lower, location)) break;
     }
 
     private static bool TryCut(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices,
-        Dictionary<int, bool[]> activeFaces, bool lower, TearLocation location, bool multiple = false)
+        Dictionary<int, bool[]> activeFaces, bool[] protect, bool straight, bool lower, TearLocation location, bool multiple = false)
     {
         dynamic mdl = model;
         byte[] source = mdl.RemainingData;
@@ -78,10 +93,12 @@ internal static partial class GarmentRemesh
             int Id(int i) => BitConverter.ToUInt16(source, start + i * 2);
             var mask = new byte[(int)target.VertexCount];
             // Shape keys replace individual index entries. Preserve both the base
-            // vertices and every replacement across all shapes and seam passes.
+            // vertices and replacements used by protected shapes across all passes.
             var protectedVertices = new bool[mask.Length];
-            foreach (var shape in data.ShapeMeshes)
+            for (int si = 0; si < data.ShapeMeshes.Length; si++)
             {
+                if (!protect[si]) continue;
+                var shape = data.ShapeMeshes[si];
                 if (shape.MeshIndexOffset != mesh.StartIndex) continue;
                 if ((ulong)shape.ShapeValueOffset + shape.ShapeValueCount > (ulong)data.ShapeValues.Length)
                     throw new InvalidDataException("Invalid garment shape range");
@@ -103,7 +120,8 @@ internal static partial class GarmentRemesh
                 if (a == null || mid == null || end == null) continue;
                 var p = (a.Point + mid.Point + end.Point) / 3;
                 if (lateral ? Facing(p) < outer * .55f || Facing(p) > limit : Facing(p) < .015f || Math.Abs(p.X) > .14f) continue;
-                int side = Across(p) > .004f * MathF.Sin(92 * p.Y) ? 2 : 1;
+                float offset = straight ? 0 : .004f * MathF.Sin(92 * p.Y);
+                int side = Across(p) > offset ? 2 : 1;
                 for (int k = i; k < i + 3; k++)
                 {
                     if (protectedVertices[Id(k)]) continue;

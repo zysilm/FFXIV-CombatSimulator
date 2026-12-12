@@ -29,8 +29,13 @@ internal static partial class Seams
             {
                 var (visible,visibleFaces) = Decode(data,null,attributes);
                 var preferred = Enum.Parse<TearLocation>(Environment.GetEnvironmentVariable("CLOTH_LOCATION") ?? "Front");
-                var cut=GarmentRemesh.Generate(writer,data,hosts,new(),true,lower,attributes,preferred)!;
-                var entry=GarmentModelCache.Get(root,writer,data.Data,hosts,new(),ReadProbe,true,lower,attributes,preferred)!;
+                bool straight = Environment.GetEnvironmentVariable("CLOTH_STRAIGHT") == "1";
+                bool[]? protectedShapes = null;
+                if (Environment.GetEnvironmentVariable("CLOTH_ACTIVE_SHAPES") is { } keys)
+                    protectedShapes = data.Shapes.Select(shape => keys.Split(',').Contains(
+                        RenderedGeometryDecoder.StringAt(data.Strings, shape.StringOffset))).ToArray();
+                var cut=GarmentRemesh.Generate(writer,data,hosts,new(),true,lower,attributes,preferred,straight,protectedShapes)!;
+                var entry=GarmentModelCache.Get(root,writer,data.Data,hosts,new(),ReadProbe,true,lower,attributes,preferred,straight,protectedShapes)!;
                 if(entry.File==result.File || !File.ReadAllBytes(entry.File).SequenceEqual(cut.Bytes)) throw new Exception("Tear cache mismatch");
                 var torn=ReadProbe(cut.Bytes);
                 var (closed,ids)=Decode(torn,null,attributes);
@@ -38,6 +43,19 @@ internal static partial class Seams
                     throw new Exception("Tear changed rest shape");
                 for (int shape=0;shape<data.Shapes.Length;shape++)
                 {
+                    if (protectedShapes == null || protectedShapes[shape])
+                    {
+                        var key = data.Shapes[shape];
+                        foreach (var range in data.ShapeMeshes.Skip(key.ShapeMeshStartIndex[0]).Take(key.ShapeMeshCount[0]))
+                        for (uint j = 0; j < range.ShapeValueCount; j++)
+                        {
+                            var value = data.ShapeValues[range.ShapeValueOffset + j];
+                            int index = checked((int)(range.MeshIndexOffset + value.BaseIndicesIndex) * 2);
+                            if (BitConverter.ToUInt16(data.Data, checked((int)data.FileHeader.IndexOffset[0] + index)) !=
+                                BitConverter.ToUInt16(torn.Data, checked((int)torn.FileHeader.IndexOffset[0] + index)))
+                                throw new Exception($"Modified protected index for shape {shape}");
+                        }
+                    }
                     var (before,oldIds)=Decode(data,null,attributes,shape);
                     var (after,newIds)=Decode(torn,null,attributes,shape);
                     if (oldIds.Count!=newIds.Count || oldIds.Where((id,k)=>
@@ -63,9 +81,9 @@ internal static partial class Seams
                 }
                 var (opened,_)=Decode(torn,skin,attributes);
                 var gaps=Enumerable.Range(0,ids.Count).GroupBy(k=>visibleFaces[k]).Select(g=>g.Max(k=>Vector3.Distance(opened[ids[k]].WorldPosition,opened[ids[g.First()]].WorldPosition))).ToArray();
-                if (Environment.GetEnvironmentVariable("CLOTH_REQUIRE_ALL") == "1")
+                if (Environment.GetEnvironmentVariable("CLOTH_REQUIRE_ALL") == "1" || Environment.GetEnvironmentVariable("CLOTH_REQUIRE_FB") == "1")
                 {
-                    foreach (int kind in lower ? new[] {2,6,3,4} : new[] {1,5,3,4})
+                    foreach (int kind in (lower ? new[] {2,6,3,4} : new[] {1,5,3,4}).Take(Environment.GetEnvironmentVariable("CLOTH_REQUIRE_ALL") == "1" ? 4 : 2))
                     {
                         var widths = Enumerable.Range(0,ids.Count).GroupBy(k=>visibleFaces[k])
                             .Where(g=>closed[ids[g.First()]].Influences.Any(w=>w.BoneIndex>=cut.First &&
