@@ -3,6 +3,7 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
+using System.Linq;
 using AdvancedRagdoll.Attachment;
 using CombatSimulator.Dev;
 using Dalamud.Bindings.ImGui;
@@ -125,8 +126,30 @@ public partial class MainWindow
             ArmorDetachmentCombo("Tearing##armordetach", new[] { "Off", "Top", "Lower", "Both" },
                 () => (config.KoStripTearing ? 1 : 0) | (config.KoStripLowerTearing ? 2 : 0),
                 v => { config.KoStripTearing = (v & 1) != 0; config.KoStripLowerTearing = (v & 2) != 0; });
-            HelpMarker("Select at least one hold per garment. Compatible tops rip down the front.\n" +
-                       "Skirts open from the hem and fitted bottoms split along the side.");
+            HelpMarker("Select at least one hold per garment. Applies to your next detachment.");
+            var locations = new[] { "Front", "Back", "Left", "Right" };
+            int mask = Math.Clamp(config.KoStripTearLocations, 1, 15);
+            var preview = string.Join(" + ", locations.Where((_, i) => (mask & (1 << i)) != 0));
+            ImGui.SetNextItemWidth(ArmorDetachmentItemWidth());
+            if (ImGui.BeginCombo("Tear locations##armordetach", mask == 15 ? "All" : preview))
+            {
+                for (int i = 0; i < locations.Length; i++)
+                {
+                    int bit = 1 << i;
+                    bool selected = (mask & bit) != 0;
+                    ImGui.BeginDisabled(mask == bit);
+                    if (ImGui.Checkbox(locations[i], ref selected))
+                    {
+                        mask ^= bit;
+                        config.KoStripTearLocations = mask;
+                        config.Save();
+                    }
+                    ImGui.EndDisabled();
+                }
+                ImGui.EndCombo();
+            }
+            HelpMarker("Select one preferred seam or several simultaneous seams. Left and right follow the character.\n" +
+                       "One selection allows fallback. Multiple selections skip unavailable seams.");
             ArmorDetachmentCombo("Pull##armordetach", GarmentTether.PullLabels,
                 () => config.KoStripHangPull, v => config.KoStripHangPull = v);
             HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +

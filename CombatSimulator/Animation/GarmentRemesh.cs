@@ -19,7 +19,7 @@ internal static partial class GarmentRemesh
     }
     private static readonly string[] SparePrefixes = ["j_oya_", "j_hito_", "j_naka_", "j_kusu_", "j_ko_", "j_sk_"];
 
-    internal static Output? Generate(Type writer, ModelGeometryData data, string[] skeleton, HashSet<int> hidden, bool tear = false, bool lower = false, uint attributes = uint.MaxValue)
+    internal static Output? Generate(Type writer, ModelGeometryData data, string[] skeleton, HashSet<int> hidden, bool tear = false, bool lower = false, uint attributes = uint.MaxValue, TearLocation preferred = TearLocation.Front)
     {
         if (data.FileHeader.Version != 0x01000006 || data.Lods.Length == 0 || data.BoneTables.Length == 0) return null;
         dynamic mdl = Activator.CreateInstance(writer, data.Data)!;
@@ -106,7 +106,7 @@ internal static partial class GarmentRemesh
         if (vertices.Count < 32 || vertices.Count > 300000) return null;
         if (tear)
         {
-            CutGarment((object)mdl, data, meshes, vertices, lower, activeFaces);
+            CutGarment((object)mdl, data, meshes, vertices, lower, activeFaces, preferred);
             buffer = mdl.RemainingData;
         }
         // Reserve one patch for each dominant host, then split the widest remaining patches.

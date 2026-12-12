@@ -164,10 +164,13 @@ public partial class Configuration : IPluginConfiguration
     public int KoStripLowerHolds { get; set; } = AllLowerHolds;
     public int KoStripHangPull { get; set; } = 2;
     public bool KoStripTearing { get; set; } = true;
+    [JsonProperty("KoStripTearLocation")]
+    private int LegacyTearLocation { set => KoStripTearLocations = 1 << Math.Clamp(value, 0, 3); }
+    public int KoStripTearLocations { get; set; } = 1;
     public bool KoStripLowerTearing { get; set; } = true;
 
     // Keep saved Slide off at 4. Retired mode 3 falls back to Slide and catch.
-    private int holdSlip = 2;
+    private int holdSlip = 1;
     public int KoStripHoldSlip
     {
         get => holdSlip;

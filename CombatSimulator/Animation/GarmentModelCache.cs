@@ -17,10 +17,10 @@ internal static class GarmentModelCache
     private static readonly object Gate = new();
 
     internal static Entry? Get(string root, Type writer, byte[] source, string[] skeleton, HashSet<int> hidden,
-        Func<byte[], ModelGeometryData?> parse, bool tear = false, bool lower = false, uint attributes = uint.MaxValue)
+        Func<byte[], ModelGeometryData?> parse, bool tear = false, bool lower = false, uint attributes = uint.MaxValue, TearLocation preferred = TearLocation.Front)
     {
         if (source.Length is 0 or > 67108864) return null;
-        string config = "v5|" + attributes + "|" + lower + "|" + tear + "|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
+        string config = (tear ? $"v9|{preferred}|" : "v5|") + attributes + "|" + lower + "|" + tear + "|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
         using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         hash.AppendData(source);
         hash.AppendData(Encoding.UTF8.GetBytes(config));
@@ -46,7 +46,7 @@ internal static class GarmentModelCache
             GarmentRemesh.Output? result = null;
             if (tear)
             {
-                try { result = GarmentRemesh.Generate(writer, input, skeleton, hidden, true, lower, attributes); }
+                try { result = GarmentRemesh.Generate(writer, input, skeleton, hidden, true, lower, attributes, preferred); }
                 catch (Exception) { result = null; }
             }
             result ??= GarmentRemesh.Generate(writer, input, skeleton, hidden, attributes: attributes);

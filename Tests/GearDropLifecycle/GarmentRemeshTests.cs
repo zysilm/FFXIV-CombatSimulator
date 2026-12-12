@@ -26,8 +26,9 @@ internal static partial class Seams
             bool lower=path.EndsWith("_dwn.mdl",StringComparison.OrdinalIgnoreCase);
             {
                 var (visible,visibleFaces) = Decode(data,null,attributes);
-                var cut=GarmentRemesh.Generate(writer,data,skeleton.Names,new(),true,lower,attributes)!;
-                var entry=GarmentModelCache.Get(root,writer,data.Data,skeleton.Names,new(),ReadProbe,true,lower,attributes)!;
+                var preferred = Enum.Parse<TearLocation>(Environment.GetEnvironmentVariable("CLOTH_LOCATION") ?? "Front");
+                var cut=GarmentRemesh.Generate(writer,data,skeleton.Names,new(),true,lower,attributes,preferred)!;
+                var entry=GarmentModelCache.Get(root,writer,data.Data,skeleton.Names,new(),ReadProbe,true,lower,attributes,preferred)!;
                 if(entry.File==result.File || !File.ReadAllBytes(entry.File).SequenceEqual(cut.Bytes)) throw new Exception("Tear cache mismatch");
                 var torn=ReadProbe(cut.Bytes);
                 var (closed,ids)=Decode(torn,null,attributes);
@@ -35,10 +36,28 @@ internal static partial class Seams
                     throw new Exception("Tear changed rest shape");
                 var skin=Enumerable.Repeat(Matrix4x4.Identity,cut.First+cut.Controls.Length).ToArray();
                 for(int k=0;k<cut.Controls.Length;k++)
-                    skin[cut.First+k]=Matrix4x4.CreateTranslation(GarmentRemesh.Opening(cut.Controls[k],1,2,0));
+                    skin[cut.First+k]=Matrix4x4.CreateTranslation(GarmentRemesh.Opening(cut.Controls[k],1));
+                var panel = new GarmentMeshConstraints(closed,ids,
+                    Enumerable.Range(0,skin.Length).Select(i=>i<cut.First ? .06f : 1f).ToArray(),cut.First,cut.Controls);
+                for (int frame=0;frame<150;frame++)
+                {
+                    Array.Fill(panel.Skin,Matrix4x4.Identity);
+                    panel.OpenSeam(cut.Controls,frame/60f,2,0);
+                    panel.Advance(frame%2==0 ? .010f : .023333f,[],float.NegativeInfinity);
+                }
+                for(int k=0;k<cut.Controls.Length;k++)
+                {
+                    var delta = panel.Correction[cut.First+k]*3;
+                    if(delta.Length()>.16f) delta=Vector3.Normalize(delta)*.16f;
+                    skin[cut.First+k].Translation+=delta;
+                }
                 var (opened,_)=Decode(torn,skin,attributes);
                 var gaps=Enumerable.Range(0,ids.Count).GroupBy(k=>visibleFaces[k]).Select(g=>g.Max(k=>Vector3.Distance(opened[ids[k]].WorldPosition,opened[ids[g.First()]].WorldPosition))).ToArray();
-                Console.WriteLine($"tear controls={cut.Controls.Count(c=>c.Side!=0)} duplicates={closed.Count-visible.Count} separated={gaps.Count(x=>x>.04f)} max={gaps.Max():F3}");
+                if (Environment.GetEnvironmentVariable("CLOTH_REQUIRE_SIDE") == "1" &&
+                    (!cut.Controls.Any(c=>c.Side==3) || !cut.Controls.Any(c=>c.Side==-3) ||
+                     cut.Controls.Any(c=>Math.Abs(c.Side)==2) || !gaps.Any(x=>x>.04f)))
+                    throw new Exception("Expected a lateral opening only");
+                Console.WriteLine($"tear kind={string.Join(",",cut.Controls.Select(c=>Math.Abs(c.Side)).Distinct())} controls={cut.Controls.Count(c=>c.Side!=0)} duplicates={closed.Count-visible.Count} separated={gaps.Count(x=>x>.04f)} max={gaps.Max():F3}");
                 if((attributes!=uint.MaxValue || closed.Count>visible.Count) && !gaps.Any(x=>x>.04f)) throw new Exception("Split did not open");
             }
             var (rest, indices) = Decode(output);

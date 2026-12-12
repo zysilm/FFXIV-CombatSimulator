@@ -15,7 +15,8 @@ internal sealed class GarmentMeshConstraints
     {
         public Vector3 Rest, Position, Velocity, Target;
         public int Samples;
-        public float Mobility;
+        public float Mobility, Release;
+        public bool Contact;
         public readonly Dictionary<int,float> Weights = new();
     }
     private readonly List<Particle> nodes = new();
@@ -23,6 +24,24 @@ internal sealed class GarmentMeshConstraints
     private readonly float[] total;
     private readonly Vector3[] old;
     private bool ready;
+    private float elapsed;
+    private readonly float[] opening;
+    public readonly Vector3[] OpeningOffset;
+
+    // Apply the same control translation to simulation and rendering. Skin is
+    // rebuilt from the live pose before each call, so the offset never accumulates.
+    public void OpenSeam(GarmentRemesh.Control[] controls, float time, float high, float low)
+    {
+        for (int k = 0; k < controls.Length; k++)
+        {
+            var control = controls[k];
+            if (control.Side == 0) continue;
+            int i = firstControl + k;
+            opening[i] = GarmentRemesh.OpeningFraction(control, time, high, low);
+            OpeningOffset[i] = Vector3.TransformNormal(GarmentRemesh.Opening(control, opening[i]), Skin[i]);
+            Skin[i].Translation += OpeningOffset[i];
+        }
+    }
     public int Count => nodes.Count;
     public int EdgeCount => edges.Count;
     public readonly Matrix4x4[] Skin;
@@ -40,6 +59,8 @@ internal sealed class GarmentMeshConstraints
     public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility, int firstControl = int.MaxValue, GarmentRemesh.Control[]? controls=null)
     {
         this.firstControl=firstControl;
+        opening = new float[mobility.Length];
+        OpeningOffset = new Vector3[mobility.Length];
         center=new Vector3[mobility.Length];
         torque=new Vector3[mobility.Length];
         inertia=new float[mobility.Length];
@@ -100,16 +121,30 @@ internal sealed class GarmentMeshConstraints
 
     public void Advance(float dt, ReadOnlySpan<Capsule> body, float ground)
     {
+        // A variable projection rate changes the balance between contact and
+        // edge tension. Keep the last solved corrections between fixed ticks.
+        const float h = 1f / 120;
+        if (!(dt > 0)) return;
+        elapsed += Math.Min(dt, .05f);
+        int steps = (int)(elapsed / h);
+        if (steps == 0) return;
+        elapsed -= steps * h;
         Array.Clear(Correction);
         Array.Clear(center);
         Array.Clear(torque);
         Array.Clear(inertia);
-        if (!(dt>0)) return;
-        dt = Math.Min(dt,.05f);
         foreach (var p in nodes)
         {
             p.Target = default;
-            foreach (var (b,w) in p.Weights) p.Target += Vector3.Transform(p.Rest,Skin[b])*w;
+            p.Release = 0;
+            foreach (var (b,w) in p.Weights)
+            {
+                p.Target += Vector3.Transform(p.Rest,Skin[b])*w;
+                if (b >= firstControl) p.Release += opening[b] * w;
+            }
+            // Remeshed vertices carry 64/255 control weight. Only the torn
+            // fraction loses tension. The remaining spring follows the body.
+            p.Release = Math.Clamp(p.Release * (255f / 64), 0, 1);
             if (!ready || !(Vector3.DistanceSquared(p.Position,p.Target)<.36f))
             {
                 p.Position = p.Target;
@@ -117,8 +152,6 @@ internal sealed class GarmentMeshConstraints
             }
         }
         ready = true;
-        int steps = (int)MathF.Ceiling(dt*90);
-        float h = dt/steps;
         float damping = MathF.Exp(-7*h);
         for (int step=0; step<steps; step++)
         {
@@ -126,8 +159,9 @@ internal sealed class GarmentMeshConstraints
             {
                 var p = nodes[i];
                 old[i] = p.Position;
+                p.Contact = false;
                 p.Position += p.Velocity*(h*damping) - Vector3.UnitY*(9.81f*h*h);
-                float spring = 60 + 3500*(1-p.Mobility);
+                float spring = 60 + 3500*(1-p.Mobility)*(1-.96f*p.Release);
                 p.Position = Vector3.Lerp(p.Position,p.Target,spring*h*h/(1+spring*h*h));
             }
             for (int pass=0;pass<4;pass++)
@@ -151,13 +185,24 @@ internal sealed class GarmentMeshConstraints
                         var r = p.Position-center;
                         float d = r.LengthSquared();
                         if (d<cap.Radius*cap.Radius)
+                        {
+                            p.Contact = true;
                             p.Position = center + (d>1e-10f ? r/MathF.Sqrt(d) : Vector3.UnitZ)*cap.Radius;
+                        }
                     }
                     p.Position = p.Target + Limit(p.Position-p.Target,.025f+.2f*p.Mobility);
-                    p.Position.Y = Math.Max(ground,p.Position.Y);
+                    if (p.Position.Y <= ground) { p.Position.Y = ground; p.Contact = true; }
                 }
             }
-            for (int i=0;i<Count;i++) nodes[i].Velocity = Limit((nodes[i].Position-old[i])/h,4);
+            for (int i=0;i<Count;i++)
+            {
+                var p = nodes[i];
+                var velocity = Limit((p.Position-old[i])/h,4);
+                // Contact projection is not a bounce impulse. Dissipate tiny
+                // corrections without freezing a patch when the body moves.
+                if (p.Contact) velocity *= .65f;
+                p.Velocity = velocity;
+            }
         }
         foreach (var p in nodes)
             foreach (var (b,w) in p.Weights)

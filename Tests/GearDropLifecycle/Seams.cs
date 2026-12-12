@@ -5,6 +5,41 @@ internal static partial class Seams
 {
     private static System.Reflection.MethodInfo? rawParser;
 
+    internal static void TornCloth()
+    {
+        GarmentRemesh.Control[] controls = [new("patch","host",Vector3.Zero,1)];
+        var vertices = new List<RenderedGeometryVertex>();
+        foreach (var p in new[] { Vector3.Zero, Vector3.UnitZ*.06f, Vector3.UnitX*.06f })
+            vertices.Add(new(p, [new(0,191f/255,p),new(1,64f/255,p)], 1));
+        var cloth = new GarmentMeshConstraints(vertices,[0,1,2],[.06f,1],1,controls);
+        Vector3 Tick(float time, float dt, float shift, float ground, bool contact = false)
+        {
+            Array.Fill(cloth.Skin,Matrix4x4.CreateTranslation(shift,0,0));
+            cloth.OpenSeam(controls,time,0,0);
+            var cap = new GarmentMeshConstraints.Capsule(new(.09f,-1,0),new(.09f,1,0),.09f);
+            cloth.Advance(dt,contact ? [cap] : [],ground);
+            return cloth.Correction[1];
+        }
+        for (int i=0;i<120;i++) Tick(0,1f/60,0,-1);
+        float closed = cloth.Correction[1].Y;
+        for (int i=0;i<180;i++) Tick(i/60f,1f/60,0,-1);
+        var open = cloth.Correction[1];
+        if (!(open.Y < closed-.015f && open.Y > -.08f)) throw new Exception($"Sag {closed} -> {open.Y}");
+        for (int i=0;i<120;i++) Tick(3,1f/60,.1f,-.012f);
+        var settled = cloth.Correction[1];
+        if (!(Math.Abs(settled.X)<.001f && settled.Y>=-.0121f)) throw new Exception("Lost attachment or floor");
+        for (int i=0;i<120;i++)
+            if (!(Vector3.Distance(Tick(3,i%2==0 ? .010f : .021f,.1f,-.012f), settled)<.0001f))
+                throw new Exception($"Contact jitter {settled} -> {cloth.Correction[1]}");
+        for (int i=0;i<240;i++) Tick(3,1f/60,.1f,-1,true);
+        var supported = cloth.Correction[1];
+        if (!(supported.X > .005f)) throw new Exception("Missing body response");
+        for (int i=0;i<120;i++)
+            if (!(Vector3.Distance(Tick(3,i%2==0 ? .010f : .021f,.1f,-1,true),supported)<.0001f))
+                throw new Exception($"Capsule drift {supported} -> {cloth.Correction[1]}");
+        Console.WriteLine($"Sag mm: closed={-closed*1000:F1} open={-open.Y*1000:F1} supported={-settled.Y*1000:F1}");
+    }
+
     internal static void Cloth(string file)
     {
         object?[] parameters = { File.ReadAllBytes(file), null };

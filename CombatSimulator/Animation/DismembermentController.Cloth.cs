@@ -148,7 +148,11 @@ public unsafe partial class DismembermentController
                 body[i] = new(segments[i].A,segments[i].B,Math.Min(h.X,h.Z));
             }
         }
-        if(c.Override is { } active) active.TearTime+=frameDt;
+        if (c.Override is { } active)
+        {
+            active.TearTime += frameDt;
+            cloth.OpenSeam(active.Pairs, active.TearTime, active.High, active.Low);
+        }
         cloth.Advance(frameDt,body[..count],c.GearGroundY);
         for (int i=0;i<rig.ClothBones.Length;i++)
         {
@@ -167,9 +171,7 @@ public unsafe partial class DismembermentController
             ref var t = ref m.Translation;
             if(c.Override is { } binding && i>=binding.First)
             {
-                var control=binding.Pairs[i-binding.First];
-                var opening=GarmentRemesh.Opening(control,binding.TearTime,binding.High,binding.Low);
-                d+=Vector3.TransformNormal(opening,cloth.Skin[i]*inverse);
+                d += Vector3.TransformNormal(cloth.OpeningOffset[i], inverse);
                 var (center,angle)=cloth.Patch(i);
                 float radians=angle.Length();
                 if(radians>1e-5f && float.IsFinite(radians))

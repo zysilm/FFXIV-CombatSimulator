@@ -80,13 +80,14 @@ public unsafe partial class DismembermentController
                 if (raw == null && !Path.IsPathRooted(sourcePath)) return true;
                 bool lower = c.GearKeepModelSlot == 3;
                 bool tear = lower ? config.KoStripLowerTearing : config.KoStripTearing;
-                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear}");
+                var preferred = (TearLocation)Math.Clamp(config.KoStripTearLocations, 1, 15);
+                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear} preferred={preferred}");
                 c.ModelTask = Task.Run(() =>
                 {
                     try
                     {
                         if (raw == null && new FileInfo(sourcePath).Length > 67108864) return null;
-                        return GarmentModelCache.Get(cache, writer, raw ?? File.ReadAllBytes(sourcePath), skeleton, hidden, ParseGarment, tear, lower, attributes);
+                        return GarmentModelCache.Get(cache, writer, raw ?? File.ReadAllBytes(sourcePath), skeleton, hidden, ParseGarment, tear, lower, attributes, preferred);
                     }
                     catch (Exception ex) { log.Warning($"GearDrop: model conversion failed ({ex.GetType().Name})"); return null; }
                 });

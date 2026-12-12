@@ -7,29 +7,61 @@ using System.Numerics;
 
 namespace CombatSimulator.Animation;
 
+[Flags]
+internal enum TearLocation { Front = 1, Back = 2, Left = 4, Right = 8 }
+
 internal static partial class GarmentRemesh
 {
     // Partition faces, not individual vertices. Only vertices incident to both
     // sides need a second copy. The original index order and submesh ranges stay intact.
-    private static void CutGarment(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices, bool lower, Dictionary<int, bool[]> activeFaces)
+    private static void CutGarment(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices, bool lower, Dictionary<int, bool[]> activeFaces, TearLocation preferred)
     {
         dynamic mdl = model;
         if (mdl.EnableEdgeGeometry || mdl.Lods[0].EdgeGeometrySize != 0 || mdl.VertexOffset[0] != 0 ||
            mdl.IndexOffset[0] != mdl.VertexBufferSize[0]) return;
+        var selected = Enum.GetValues<TearLocation>().Where(x => (preferred & x) != 0).ToArray();
+        if (selected.Length > 1)
+        {
+            foreach (var location in selected)
+                TryCut(model, data, meshes, vertices, activeFaces, lower, location, true);
+            return;
+        }
+        // Retry only when no mesh was cut. A successful opening never gets a second seam.
+        foreach (var location in new[] { preferred, TearLocation.Front, TearLocation.Left, TearLocation.Right, TearLocation.Back }.Distinct())
+            if (TryCut(model, data, meshes, vertices, activeFaces, lower, location)) break;
+    }
+
+    private static bool TryCut(object model, ModelGeometryData data, List<int> meshes, List<Vertex> vertices,
+        Dictionary<int, bool[]> activeFaces, bool lower, TearLocation location, bool multiple = false)
+    {
+        dynamic mdl = model;
         byte[] source = mdl.RemainingData;
         int indexStart = checked((int)mdl.IndexOffset[0]);
         using var expanded = new MemoryStream();
         expanded.Write(source, 0, indexStart);
         var byWeight = vertices.ToDictionary(v => v.W);
-        // A continuous front panel below the crotch can open upward from the hem.
-        // On separate legs, cut the outer side of one leg instead.
-        float waist = vertices.Max(v => v.Point.Y);
-        bool panel = lower && vertices.Count(v => v.Point.Y < waist - .28f &&
-            Math.Abs(v.Point.X) < .035f && v.Point.Z > .04f) >= 8;
-        bool lateral = lower && !panel;
-        int lip = lateral ? 3 : panel ? 2 : 1;
-        float outer = lateral ? vertices.Max(v => v.Point.X) : 0;
-        var rim = lateral ? vertices.Where(v => v.Point.X >= outer * .75f).Select(v => v.Point.Z).ToArray() : Array.Empty<float>();
+        // Side sign distinguishes the two lips. Magnitude encodes the plane and propagation direction.
+        int lip = location switch
+        {
+            TearLocation.Left => 3,
+            TearLocation.Right => 4,
+            TearLocation.Back => lower ? 6 : 5,
+            _ => lower ? 2 : 1
+        };
+        bool lateral = location is TearLocation.Left or TearLocation.Right;
+        float Facing(Vector3 p) => location switch
+        {
+            TearLocation.Left => p.X,
+            TearLocation.Right => -p.X,
+            TearLocation.Back => -p.Z,
+            _ => p.Z
+        };
+        // Exclude extended sleeves when estimating the side of the torso in bind pose.
+        float limit = lower ? float.PositiveInfinity : .26f;
+        float outer = lateral ? vertices.Select(v => Facing(v.Point)).Where(x => x <= limit).DefaultIfEmpty().Max() : 0;
+        if (lateral && outer < .015f) return false;
+        var rim = lateral ? vertices.Where(v => Facing(v.Point) >= outer * .75f && Facing(v.Point) <= limit)
+            .Select(v => v.Point.Z).ToArray() : Array.Empty<float>();
         float middle = lateral && rim.Length > 0 ? (rim.Min() + rim.Max()) * .5f : 0;
         float Across(Vector3 p) => lateral ? p.Z - middle : p.X;
         foreach (int mi in meshes)
@@ -38,11 +70,14 @@ internal static partial class GarmentRemesh
             if (data.ShapeMeshes.Any(s => s.MeshIndexOffset == mesh.StartIndex && s.ShapeValueCount > 0)) continue;
             var w = data.VertexDeclarations[mi].VertexElements.First(e => e.Usage == 1);
             var b = data.VertexDeclarations[mi].VertexElements.First(e => e.Usage == 2);
-            int At(int v, int stream, int offset) => checked((int)mesh.VertexBufferOffset[stream] + v * mesh.VertexBufferStride[stream] + offset);
+            // Earlier seams can move the streams and append vertices. Index ranges stay fixed.
+            dynamic target = mdl.Meshes[mi];
+            int[] current = { (int)target.VertexBufferOffset1, (int)target.VertexBufferOffset2, (int)target.VertexBufferOffset3 };
+            int At(int v, int stream, int offset) => checked(current[stream] + v * mesh.VertexBufferStride[stream] + offset);
             Vertex? Get(int i) => byWeight.GetValueOrDefault(At(i, w.Stream, w.Offset));
             int start = checked(indexStart + (int)mesh.StartIndex * 2);
             int Id(int i) => BitConverter.ToUInt16(source, start + i * 2);
-            var mask = new byte[mesh.VertexCount];
+            var mask = new byte[(int)target.VertexCount];
             var right = new List<int>();
             activeFaces.TryGetValue(mi, out var active);
             for (int i = 0; i < mesh.IndexCount; i += 3)
@@ -51,7 +86,7 @@ internal static partial class GarmentRemesh
                 var a = Get(Id(i)); var mid = Get(Id(i + 1)); var end = Get(Id(i + 2));
                 if (a == null || mid == null || end == null) continue;
                 var p = (a.Point + mid.Point + end.Point) / 3;
-                if (lateral ? p.X < outer * .55f : p.Z < .015f || Math.Abs(p.X) > .14f) continue;
+                if (lateral ? Facing(p) < outer * .55f || Facing(p) > limit : Facing(p) < .015f || Math.Abs(p.X) > .14f) continue;
                 int side = Across(p) > .004f * MathF.Sin(92 * p.Y) ? 2 : 1;
                 for (int k = i; k < i + 3; k++)
                 {
@@ -59,10 +94,9 @@ internal static partial class GarmentRemesh
                     if (side == 2) right.Add(k);
                 }
             }
-            var shared = Enumerable.Range(0, mask.Length).Where(i => mask[i] == 3 && Math.Abs(Across(Get(i)!.Point)) < .045f).ToArray();
+            var shared = Enumerable.Range(0, mask.Length).Where(i => mask[i] == 3 && Get(i)!.Side == 0 && Math.Abs(Across(Get(i)!.Point)) < .045f).ToArray();
             if (shared.Length < 3 || shared.Length + mask.Length > ushort.MaxValue ||
                shared.Max(i => Get(i)!.Point.Y) - shared.Min(i => Get(i)!.Point.Y) < .012f) continue;
-            dynamic target = mdl.Meshes[mi];
             int streams = target.VertexStreamCount;
             if (streams < 1 || streams > 3 || w.Stream >= streams || b.Stream >= streams) throw new InvalidDataException();
             var offsets = new int[streams];
@@ -90,12 +124,17 @@ internal static partial class GarmentRemesh
             {
                 if (Get(i) is not { } v) continue;
                 v.W = W(i); v.B = B(i);
-                if (mask[i] == 3 || (mask[i] != 0 && (lateral ? v.Point.X > outer * .65f : v.Point.Z > .01f && Math.Abs(v.Point.X) < .115f)))
+                // Give each seam a narrow band of cloth so edge tension does not
+                // pull it closed. Reserve corners for the nearest opening.
+                if (multiple && !copy.ContainsKey(i) &&
+                    (v.Side != 0 || Math.Abs(Across(v.Point)) > .07f ||
+                     Math.Abs(Across(v.Point)) >= Facing(v.Point))) continue;
+                if (mask[i] == 3 || (mask[i] != 0 && (lateral ? Facing(v.Point) > outer * .65f : Facing(v.Point) > .01f && Math.Abs(v.Point.X) < .115f)))
                     v.Side = mask[i] == 2 ? lip : -lip;
                 if (copy.TryGetValue(i, out int j)) vertices.Add(new Vertex(W(j), B(j), v.Width, v.Host, v.Point, v.Table) { Side = lip });
             }
         }
-        if (expanded.Length == indexStart) return;
+        if (expanded.Length == indexStart) return false;
         while (expanded.Position % 4 != 0) expanded.WriteByte(0);
         uint size = checked((uint)expanded.Length);
         expanded.Write(source, indexStart, source.Length - indexStart);
@@ -107,17 +146,31 @@ internal static partial class GarmentRemesh
         lod.IndexDataOffset = size;
         lod.EdgeGeometryDataOffset = checked((uint)(lod.EdgeGeometryDataOffset + size - indexStart));
         mdl.Lods[0] = lod;
+        return true;
     }
 
-    internal static Vector3 Opening(Control control, float time, float high, float low)
+    internal static float OpeningFraction(Control control, float time, float high, float low)
     {
         if (control.Side == 0) return default;
         float phase = (high - control.Center.Y) / Math.Max(.05f, high - low);
         int kind = Math.Abs(control.Side);
-        if (kind == 2) phase = 1 - phase;
+        if (kind is 2 or 6) phase = 1 - phase;
         float t = Math.Clamp((time - phase * .42f) / .3f, 0, 1);
+        return t * t * (3 - 2 * t);
+    }
+
+    internal static Vector3 Opening(Control control, float fraction)
+    {
+        if (control.Side == 0) return default;
+        int kind = Math.Abs(control.Side);
         float spread = Math.Sign(control.Side) * .19f;
-        var offset = kind == 3 ? new Vector3(.045f, -.018f, spread) : new Vector3(spread, -.018f, .045f);
-        return offset * (t * t * (3 - 2 * t));
+        var offset = kind switch
+        {
+            3 => new Vector3(.045f, 0, spread),
+            4 => new Vector3(-.045f, 0, spread),
+            5 or 6 => new Vector3(spread, 0, -.045f),
+            _ => new Vector3(spread, 0, .045f)
+        };
+        return offset * fraction;
     }
 }

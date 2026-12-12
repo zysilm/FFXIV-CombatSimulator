@@ -56,6 +56,7 @@ unsafe class Program
         if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
         var tests = new (string, Action)[]
         {
+            ("torn panels sag, stay attached and settle on contact", Seams.TornCloth),
             ("loose and slide and catch retain their original limits", () => {
                 for (int mode = 0; mode <= 2; mode++)
                 {
