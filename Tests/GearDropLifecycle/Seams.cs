@@ -17,7 +17,7 @@ using Lumina;
 ///             "hide a part" code collapses a subtree.
 /// Also reports how the garments split and how many triangles straddle a seam (drawn squashed).
 /// </summary>
-internal static class Seams
+internal static partial class Seams
 {
     private sealed class Stats
     {
@@ -444,7 +444,7 @@ internal static class Seams
         return before > 1e-5f && MathF.Abs(Vector3.Distance(a2, b2) - before) > 0.25f * before;
     }
 
-    private static (List<RenderedGeometryVertex> Vertices, List<int> Triangles) Decode(ModelGeometryData data)
+    private static (List<RenderedGeometryVertex> Vertices, List<int> Triangles) Decode(ModelGeometryData data, Matrix4x4[]? skin = null)
     {
         var vertices = new List<RenderedGeometryVertex>();
         var triangles = new List<int>();
@@ -458,7 +458,7 @@ internal static class Seams
             if (mesh.BoneTableIndex >= data.BoneTables.Length) continue;
             var palette = data.BoneTables[mesh.BoneTableIndex].BoneIndex;
             var map = palette.Select(p => p < data.BoneNameOffsets.Length ? (int)p : -1).ToArray();
-            RenderedGeometryDecoder.Append(data, 0, meshIndex, 0, uint.MaxValue, new bool[data.Shapes.Length], map, identity,
+            RenderedGeometryDecoder.Append(data, 0, meshIndex, 0, uint.MaxValue, new bool[data.Shapes.Length], map, skin ?? identity,
                 null, Matrix4x4.Identity, vertices, triangles);
         }
         return (vertices, triangles);

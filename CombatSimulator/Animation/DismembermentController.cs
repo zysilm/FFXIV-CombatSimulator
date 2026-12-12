@@ -231,6 +231,8 @@ public unsafe partial class DismembermentController : IDisposable
         // -1 = limb mode.
         public int GearKeepModelSlot = -1;
         public GearDropOperation? GearOperation;
+        public System.Threading.Tasks.Task<GarmentModelCache.Entry?>? ModelTask;
+        public GarmentOverride? Override;
         public string? GearExpectedAppearanceSignature;
         // Paired model slots (Hands/Feet) use one clone per side. Only this opposite arm/leg subtree is
         // hidden; preserving the visible side's full bind pose avoids stretching blended gear vertices.
@@ -242,7 +244,6 @@ public unsafe partial class DismembermentController : IDisposable
         public bool GearHideSkin;                            // clothing: hide the baked-in skin material(s)
         public List<(int Idx, nint Ptr)>? GearHiddenMaterials; // nulled skin material pointers (restored)
         public HashSet<int>? GearHiddenMatSet;
-        public HashSet<int>? GearMatLogged;                  // material paths already logged (diagnostics)
         public List<(int Idx, Vector3 T, Quaternion R, Vector3 S)>? GearPoseSnapshot; // frozen pose (independent)
         public List<GearPartialPoseSnapshot>? GearPartialPoseSnapshots; // frozen non-body partial skeletons
         public Dictionary<int, (Vector3 T, Quaternion R)>? GearCapById; // captured rest pose by bone idx (skirt hang)
@@ -977,7 +978,6 @@ public unsafe partial class DismembermentController : IDisposable
         ClearPcNpcCollisionStatics();
     }
 
-    private bool loggedWornGarment;
     private void OnRenderFrame()
     {
         try
@@ -988,17 +988,6 @@ public unsafe partial class DismembermentController : IDisposable
             frameDt = Math.Clamp(elapsed, MinFrameDt, MaxFrameDt);
             attachmentFrameDt = Math.Clamp(elapsed, 0f, 0.1f);
 
-            if (!loggedWornGarment && Core.AreaChange.WorldSafeForNativeWrites &&
-                objectTable.LocalPlayer is { } wearer && boneService.TryGetSkeleton(wearer.Address) is { } worn &&
-                worn.CharBase->SlotCount > 1 && worn.CharBase->Models != null && worn.CharBase->Models[1] != null)
-            {
-                var handle = (FFXIVClientStructs.FFXIV.Client.System.Resource.Handle.ResourceHandle*)worn.CharBase->Models[1]->ModelResourceHandle;
-                if (handle != null)
-                {
-                    loggedWornGarment = true;
-                    log.Info($"GearDrop: worn top={Encoding.UTF8.GetString(handle->FileName.AsSpan())}");
-                }
-            }
             TickCloneSlotCooldowns();
             ProcessDeferredNativeDespawns();
 
@@ -1523,6 +1512,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
         if (!c.Chara->IsReadyToDraw() && c.FramesWaited < MaxPendingFrames) return;
 
+        if (!PrepareGarment(c)) return;
         c.Chara->EnableDraw();
         c.DrawEnabled = true;
         c.SettleFrames = 8;        // let it idle into a real pose before freezing
@@ -2023,8 +2013,18 @@ public unsafe partial class DismembermentController : IDisposable
             }
             if (indices.Count == 0) return null;
             var mobility = BindCloth(skel, rig, names);
-            var result = new GarmentMeshConstraints(vertices, indices, mobility);
-            log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} model='{path}' triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
+            if(c.Override is { } binding)
+            {
+                if(names.Length!=binding.First+binding.Controls.Length) throw new InvalidOperationException("Unexpected binding palette");
+                for(int i=binding.First;i<names.Length;i++)
+                {
+                    if(names[i]!=binding.Controls[i-binding.First].Name || rig.ClothBones[i].Index!=binding.Controls[i-binding.First].Index)
+                        throw new InvalidOperationException("Override channel mismatch");
+                    mobility[i]=1;
+                }
+            }
+            var result = new GarmentMeshConstraints(vertices, indices, mobility, c.Override?.First ?? int.MaxValue);
+            log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
             return result;
         }
         catch (Exception ex) { log.Warning(ex, $"GearDrop: cloth constraints unavailable for {path}"); return null; }
@@ -3312,6 +3312,11 @@ public unsafe partial class DismembermentController : IDisposable
         if (c.GearKeepModelSlot >= 0)
         {
             var keep = UpdateGearClone(c, drawObj, skel);
+            if (keep && c.Override is { Bound:true } binding && !PoseOverride(skel,binding))
+            {
+                log.Warning("GarmentOverride: pose invalid, retiring binding");
+                return false;
+            }
             // Last write of the frame: whatever posed the clone above (live mirror, frozen pose, rig,
             // flattening, skirt hang), a broken-off region shows only its own part of the garment.
             if (keep && c.GearRegion != GarmentRegion.Whole)
@@ -3516,6 +3521,15 @@ public unsafe partial class DismembermentController : IDisposable
 
         // Hide face / hair / body / other gear so ONLY the dropped piece renders. Re-asserted each frame
         // (models load a few frames after EnableDraw, and a glamour redraw can repopulate them).
+        if(!c.Armed && c.Override is { Bound:false } loading && IsKeptModelPresent(c))
+        {
+            if(!OverrideMatches(loading,c.GearExpectedAppearanceSignature!,GetModelAppearanceSignature(GetKeptModel(c))) ||
+               !BindOverride(skel,loading) || !PoseOverride(skel,loading))
+            {
+                log.Warning("GarmentOverride: incompatible clone, cancelling before commit");
+                return false;
+            }
+        }
         HideNonKeptModels(c);
         HideWeapons(c);
         if (c.GearHideSkin) HideSkinMaterials(c); // clothing: drop the baked-in body skin, keep the cloth
@@ -3908,6 +3922,7 @@ public unsafe partial class DismembermentController : IDisposable
             {
                 if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
                 MirrorPinnedSegments(skel, c, rig);
+                if(c.Override is { } binding && !PoseOverride(skel,binding)) { HideEntireBody(c); continue; }
                 if (rig.MeshConstraints is { } cloth) DriveCloth(skel, c, rig, cloth);
                 AlignGarmentPartials(skel, rig);
                 if (c.GearRegion != GarmentRegion.Whole)
@@ -6354,9 +6369,8 @@ public unsafe partial class DismembermentController : IDisposable
             var rh = mat->MaterialResourceHandle;
             if (rh == null) continue;
             var path = rh->FileName.ToString();
-            c.GearMatLogged ??= new HashSet<int>();
-            if (c.GearMatLogged.Add(i))
-                log.Verbose($"GearDrop: clone idx={c.ObjectIndex} mat[{i}] = {path}");
+
+
             if (!string.IsNullOrEmpty(path) && path.Contains("/body/", StringComparison.OrdinalIgnoreCase))
             {
                 c.GearHiddenMatSet.Add(i);
@@ -7774,10 +7788,23 @@ public unsafe partial class DismembermentController : IDisposable
 
         if (c.GlamourAttemptsLeft <= 0 && c.GlamourFramesUntil <= 0 && !IsDeferredGlamourReady(c))
         {
+            if(c.Override is { } failed && !c.Armed)
+            {
+                // Retry the same hidden actor through the normal glamour handshake.
+                // The original hasn't been stripped at this point.
+                ReleaseOverride(failed.Collection);
+                c.Override=null;
+                c.GlamourApplyAccepted=false;
+                c.GlamourStableDrawFrames=0;
+                c.GlamourAttemptsLeft=12;
+                c.GlamourFramesUntil=1;
+                log.Warning("GearDrop: retrying original garment after material mismatch");
+                return;
+            }
             c.GlamourSyncFailed = true;
             log.Warning($"Dismember: glamour did not reach the rendered clone idx={obj->ObjectIndex}; " +
                 $"slot={c.GearKeepModelSlot}, accepted={c.GlamourApplyAccepted}, stableFrames={c.GlamourStableDrawFrames}; " +
-                $"expected={c.GearExpectedAppearanceSignature}; actual={GetModelAppearanceSignature(GetKeptModel(c))}; retiring clone");
+                "retiring clone");
         }
     }
 
@@ -7789,6 +7816,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (c.GearKeepModelSlot >= 0 && !string.IsNullOrEmpty(c.GearExpectedAppearanceSignature))
         {
             var actual = GetModelAppearanceSignature(GetKeptModel(c));
+            if(c.Override is { } binding) return OverrideMatches(binding,c.GearExpectedAppearanceSignature,actual);
             return string.Equals(actual, c.GearExpectedAppearanceSignature, StringComparison.OrdinalIgnoreCase);
         }
 
@@ -8005,6 +8033,7 @@ public unsafe partial class DismembermentController : IDisposable
 
     private void DespawnClone(Clone c)
     {
+        if(c.Override is { } binding) { ReleaseOverride(binding.Collection); c.Override=null; }
         c.GearOperation?.Cancel();
         var deferred = false;
         try

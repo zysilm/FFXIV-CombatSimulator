@@ -154,9 +154,34 @@ public unsafe partial class DismembermentController
             ref var b = ref rig.ClothBones[i];
             if (b.Index<0) continue;
             var d = Vector3.TransformNormal(cloth.Correction[i],b.FromWorld);
+            // Spare channels carry 64/255 of the vertex. Limit their contribution to 4 cm.
+            if(c.Override!=null && i>=c.Override.First)
+            {
+                d*=3f;
+                if(d.LengthSquared()>.16f*.16f) d=Vector3.Normalize(d)*.16f;
+            }
             if (!(d.LengthSquared()<.25f)) continue;
             var pose = b.Part==0 ? skel.Pose : skeleton->PartialSkeletons[b.Part].GetHavokPose(0);
-            ref var t = ref pose->ModelPose.Data[b.Index].Translation;
+            ref var m = ref pose->ModelPose.Data[b.Index];
+            ref var t = ref m.Translation;
+            if(c.Override is { } binding && i>=binding.First)
+            {
+                var (center,angle)=cloth.Patch(i);
+                float radians=angle.Length();
+                if(radians>1e-5f && float.IsFinite(radians))
+                {
+                    var axis=Vector3.Transform(angle/radians,Quaternion.Inverse(rot));
+                    var delta=Quaternion.CreateFromAxisAngle(axis,radians);
+                    var arm=new Vector3(t.X,t.Y,t.Z)-Vector3.Transform(center,inverse);
+                    var pivot=Vector3.Transform(arm,delta)-arm;
+                    var q=Quaternion.Normalize(delta*new Quaternion(m.Rotation.X,m.Rotation.Y,m.Rotation.Z,m.Rotation.W));
+                    if(pivot.LengthSquared()<.25f && float.IsFinite(q.LengthSquared()))
+                    {
+                        d+=pivot;
+                        m.Rotation.X=q.X; m.Rotation.Y=q.Y; m.Rotation.Z=q.Z; m.Rotation.W=q.W;
+                    }
+                }
+            }
             t.X+=d.X; t.Y+=d.Y; t.Z+=d.Z;
         }
     }

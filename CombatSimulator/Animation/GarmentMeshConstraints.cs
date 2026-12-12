@@ -27,9 +27,22 @@ internal sealed class GarmentMeshConstraints
     public int EdgeCount => edges.Count;
     public readonly Matrix4x4[] Skin;
     public readonly Vector3[] Correction;
+    private readonly Vector3[] center, torque;
+    private readonly float[] inertia;
+    private readonly int firstControl;
 
-    public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility)
+    // First-order rigid fit about the weighted patch centroid. A shared
+    // translation has zero moment. Clamp angular corrections for narrow patches.
+    public (Vector3 Center,Vector3 Angle) Patch(int i) =>
+        (center[i],Limit(torque[i]/Math.Max(1e-6f,inertia[i]),.15f));
+
+
+    public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility, int firstControl = int.MaxValue)
     {
+        this.firstControl=firstControl;
+        center=new Vector3[mobility.Length];
+        torque=new Vector3[mobility.Length];
+        inertia=new float[mobility.Length];
         Skin = new Matrix4x4[mobility.Length];
         Correction = new Vector3[mobility.Length];
         total = new float[mobility.Length];
@@ -83,6 +96,9 @@ internal sealed class GarmentMeshConstraints
     public void Advance(float dt, ReadOnlySpan<Capsule> body, float ground)
     {
         Array.Clear(Correction);
+        Array.Clear(center);
+        Array.Clear(torque);
+        Array.Clear(inertia);
         if (!(dt>0)) return;
         dt = Math.Min(dt,.05f);
         foreach (var p in nodes)
@@ -139,7 +155,20 @@ internal sealed class GarmentMeshConstraints
             for (int i=0;i<Count;i++) nodes[i].Velocity = Limit((nodes[i].Position-old[i])/h,4);
         }
         foreach (var p in nodes)
-            foreach (var (b,w) in p.Weights) Correction[b] += (p.Position-p.Target)*(w/total[b]);
+            foreach (var (b,w) in p.Weights)
+            {
+                Correction[b] += (p.Position-p.Target)*(w/total[b]);
+                if(b>=firstControl) center[b]+=p.Target*(w/total[b]);
+            }
+        if(firstControl>=Skin.Length) return;
+        foreach(var p in nodes)
+            foreach(var (b,w) in p.Weights)
+            {
+                if(b<firstControl) continue;
+                var r=p.Target-center[b];
+                torque[b]+=Vector3.Cross(r,p.Position-p.Target-Correction[b])*w;
+                inertia[b]+=w*r.LengthSquared();
+            }
     }
 
     private static Vector3 Limit(Vector3 v,float max) =>
