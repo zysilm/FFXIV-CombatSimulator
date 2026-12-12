@@ -20,7 +20,7 @@ internal static class GarmentModelCache
         Func<byte[], ModelGeometryData?> parse, bool tear = false, bool lower = false, uint attributes = uint.MaxValue, TearLocation preferred = TearLocation.Front)
     {
         if (source.Length is 0 or > 67108864) return null;
-        string config = (tear ? $"v9|{preferred}|" : "v5|") + attributes + "|" + lower + "|" + tear + "|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
+        string config = (tear ? $"v11|{preferred}|" : "v5|") + attributes + "|" + lower + "|" + tear + "|" + writer.Module.ModuleVersionId + "|" + string.Join(",", hidden.Order()) + "|" + string.Join("|", skeleton);
         using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
         hash.AppendData(source);
         hash.AppendData(Encoding.UTF8.GetBytes(config));

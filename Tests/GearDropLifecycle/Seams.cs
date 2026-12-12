@@ -109,13 +109,15 @@ internal static partial class Seams
             .GetMethod("TryReadModelGeometryData", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static)!;
     }
 
-    private static (List<RenderedGeometryVertex> Vertices, List<int> Triangles) Decode(ModelGeometryData data, Matrix4x4[]? skin = null, uint attributes = uint.MaxValue)
+    private static (List<RenderedGeometryVertex> Vertices, List<int> Triangles) Decode(ModelGeometryData data, Matrix4x4[]? skin = null, uint attributes = uint.MaxValue, int shape = -1)
     {
         var vertices = new List<RenderedGeometryVertex>();
         var triangles = new List<int>();
         if (data.Lods.Length == 0) return (vertices, triangles);
         var identity = new Matrix4x4[Math.Max(1, data.BoneNameOffsets.Length)];
         Array.Fill(identity, Matrix4x4.Identity);
+        var activeShapes = new bool[data.Shapes.Length];
+        if (shape >= 0) activeShapes[shape] = true;
         var lod = data.Lods[0];
         for (var meshIndex = lod.MeshIndex; meshIndex < Math.Min(data.Meshes.Length, lod.MeshIndex + lod.MeshCount); meshIndex++)
         {
@@ -123,7 +125,7 @@ internal static partial class Seams
             if (mesh.BoneTableIndex >= data.BoneTables.Length) continue;
             var palette = data.BoneTables[mesh.BoneTableIndex].BoneIndex;
             var map = palette.Select(p => p < data.BoneNameOffsets.Length ? (int)p : -1).ToArray();
-            RenderedGeometryDecoder.Append(data, 0, meshIndex, 0, attributes, new bool[data.Shapes.Length], map, skin ?? identity,
+            RenderedGeometryDecoder.Append(data, 0, meshIndex, 0, attributes, activeShapes, map, skin ?? identity,
                 null, Matrix4x4.Identity, vertices, triangles);
         }
         return (vertices, triangles);

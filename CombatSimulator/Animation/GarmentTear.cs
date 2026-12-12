@@ -67,7 +67,6 @@ internal static partial class GarmentRemesh
         foreach (int mi in meshes)
         {
             var mesh = data.Meshes[mi];
-            if (data.ShapeMeshes.Any(s => s.MeshIndexOffset == mesh.StartIndex && s.ShapeValueCount > 0)) continue;
             var w = data.VertexDeclarations[mi].VertexElements.First(e => e.Usage == 1);
             var b = data.VertexDeclarations[mi].VertexElements.First(e => e.Usage == 2);
             // Earlier seams can move the streams and append vertices. Index ranges stay fixed.
@@ -78,6 +77,23 @@ internal static partial class GarmentRemesh
             int start = checked(indexStart + (int)mesh.StartIndex * 2);
             int Id(int i) => BitConverter.ToUInt16(source, start + i * 2);
             var mask = new byte[(int)target.VertexCount];
+            // Shape keys replace individual index entries. Preserve both the base
+            // vertices and every replacement across all shapes and seam passes.
+            var protectedVertices = new bool[mask.Length];
+            foreach (var shape in data.ShapeMeshes)
+            {
+                if (shape.MeshIndexOffset != mesh.StartIndex) continue;
+                if ((ulong)shape.ShapeValueOffset + shape.ShapeValueCount > (ulong)data.ShapeValues.Length)
+                    throw new InvalidDataException("Invalid garment shape range");
+                for (uint j = 0; j < shape.ShapeValueCount; j++)
+                {
+                    var value = data.ShapeValues[shape.ShapeValueOffset + j];
+                    if (value.BaseIndicesIndex >= mesh.IndexCount || value.ReplacingVertexIndex >= mesh.VertexCount)
+                        throw new InvalidDataException("Invalid garment shape index");
+                    protectedVertices[Id(value.BaseIndicesIndex)] = true;
+                    protectedVertices[value.ReplacingVertexIndex] = true;
+                }
+            }
             var right = new List<int>();
             activeFaces.TryGetValue(mi, out var active);
             for (int i = 0; i < mesh.IndexCount; i += 3)
@@ -90,6 +106,7 @@ internal static partial class GarmentRemesh
                 int side = Across(p) > .004f * MathF.Sin(92 * p.Y) ? 2 : 1;
                 for (int k = i; k < i + 3; k++)
                 {
+                    if (protectedVertices[Id(k)]) continue;
                     mask[Id(k)] |= (byte)side;
                     if (side == 2) right.Add(k);
                 }
@@ -131,7 +148,11 @@ internal static partial class GarmentRemesh
                      Math.Abs(Across(v.Point)) >= Facing(v.Point))) continue;
                 if (mask[i] == 3 || (mask[i] != 0 && (lateral ? Facing(v.Point) > outer * .65f : Facing(v.Point) > .01f && Math.Abs(v.Point.X) < .115f)))
                     v.Side = mask[i] == 2 ? lip : -lip;
-                if (copy.TryGetValue(i, out int j)) vertices.Add(new Vertex(W(j), B(j), v.Width, v.Host, v.Point, v.Table) { Side = lip });
+                if (copy.TryGetValue(i, out int j))
+                {
+                    v.Seam = true;
+                    vertices.Add(new Vertex(W(j), B(j), v.Width, v.Host, v.Point, v.Table) { Side = lip, Seam = true });
+                }
             }
         }
         if (expanded.Length == indexStart) return false;

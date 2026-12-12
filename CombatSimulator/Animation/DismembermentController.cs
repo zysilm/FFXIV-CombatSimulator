@@ -1104,7 +1104,7 @@ public unsafe partial class DismembermentController : IDisposable
 
         var clientObjMgr = ClientObjectManager.Instance();
         if (clientObjMgr == null) return;
-        var createResult = TryCreateCloneActor(clientObjMgr, isPlayerControlledSource, severancePos, out var index);
+        var createResult = TryCreateCloneActor(clientObjMgr, isPlayerControlledSource, p.GearTethered, severancePos, out var index);
         if (createResult == 0xFFFFFFFF)
             return;
 
@@ -1165,7 +1165,7 @@ public unsafe partial class DismembermentController : IDisposable
         log.Info($"Dismember: clone idx={index} bone={p.LimbRootBone} at ({severancePos.X:F1},{severancePos.Y:F1},{severancePos.Z:F1})");
     }
 
-    private uint TryCreateCloneActor(ClientObjectManager* mgr, bool isPlayerControlledSource, Vector3 spawnPos, out int index)
+    private uint TryCreateCloneActor(ClientObjectManager* mgr, bool isPlayerControlledSource, bool garment, Vector3 spawnPos, out int index)
     {
         index = -1;
         if (!isPlayerControlledSource)
@@ -1173,7 +1173,7 @@ public unsafe partial class DismembermentController : IDisposable
 
         for (var pass = 0; pass < 2; pass++)
         {
-            var createResult = TryCreateCloneActorInFreeSlot(mgr, isPlayerControlledSource, out index);
+            var createResult = TryCreateCloneActorInFreeSlot(mgr, isPlayerControlledSource, garment, out index);
             if (createResult != 0xFFFFFFFF)
                 return createResult;
 
@@ -1187,7 +1187,7 @@ public unsafe partial class DismembermentController : IDisposable
         return 0xFFFFFFFF;
     }
 
-    private uint TryCreateCloneActorInFreeSlot(ClientObjectManager* mgr, bool isPlayerControlledSource, out int index)
+    private uint TryCreateCloneActorInFreeSlot(ClientObjectManager* mgr, bool isPlayerControlledSource, bool garment, out int index)
     {
         index = -1;
         EnsureCloneSlotQueue();
@@ -1202,7 +1202,9 @@ public unsafe partial class DismembermentController : IDisposable
             var hint = freeCloneSlots.Dequeue();
             if (allocatedIndices.Contains((int)hint)) continue;
             if (coolingCloneSlotSet.Contains((int)hint)) continue;
-            if (mgr->GetObjectByIndex((ushort)hint) != null)
+            // Client slots map to object indices +200. Penumbra treats 440..447
+            // as special actors, which cannot receive an isolated garment collection.
+            if ((garment && hint is >= 240 and <= 247) || mgr->GetObjectByIndex((ushort)hint) != null)
             {
                 freeCloneSlots.Enqueue(hint);
                 continue;

@@ -156,7 +156,7 @@ public unsafe partial class DismembermentController
             if (assign != 0 || get.InvokeFunc(target).Item3.Item1 != id ||
                 !string.Equals(resolve.InvokeFunc(path, target), file, StringComparison.OrdinalIgnoreCase) ||
                 get.InvokeFunc(source) != original || resolve.InvokeFunc(path, source) != playerPath)
-            { log.Warning($"GarmentOverride: isolation failed assign={assign}"); return; }
+            { log.Warning($"GarmentOverride: isolation failed idx={target} slot={c.GearKeepModelSlot} assign={assign}"); return; }
             c.Override = new GarmentOverride(model, id);
             id = Guid.Empty;
             log.Info($"GarmentOverride: isolated idx={target} paths={redirects.Count}");

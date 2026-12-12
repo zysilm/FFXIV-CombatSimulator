@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.0.3.1",
+    "date": "2026-12-12",
+    "title": "Combat Simulator 3.0.3.1",
+    "changes": [
+      "Fixed missing garment tears, especially with multiple locations selected."
+    ]
+  },
+  {
     "version": "3.0.3.0",
     "date": "2026-12-12",
     "title": "Combat Simulator 3.0.3.0",

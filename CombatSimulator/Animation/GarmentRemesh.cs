@@ -15,9 +15,29 @@ internal static partial class GarmentRemesh
     internal record Output(byte[] Bytes, int First, Control[] Controls);
     private record Vertex(int WeightOffset, int BoneOffset, int Width, int Host, Vector3 Point, int Table)
     {
+        public bool Seam;
         public int W = WeightOffset, B = BoneOffset, Side;
     }
     private static readonly string[] SparePrefixes = ["j_oya_", "j_hito_", "j_naka_", "j_kusu_", "j_ko_", "j_sk_"];
+
+    // Each split needs both lips on the same host. Reserve the largest split
+    // per direction before spending channels on smaller patches and nearby cloth.
+    private static void FitSeamBudget(List<Vertex> vertices, int budget)
+    {
+        var groups = vertices.Where(v => v.Side != 0)
+            .GroupBy(v => (v.Host, Direction: Math.Abs(v.Side)))
+            .Select(g => new { Vertices = g, g.Key.Direction, Split = g.Count(v => v.Seam),
+                Cost = g.Select(v => v.Side).Distinct().Count() })
+            .OrderByDescending(g => g.Split).ThenByDescending(g => g.Vertices.Count()).ToList();
+        if (groups.Sum(g => g.Cost) <= budget) return;
+
+        var primary = groups.DistinctBy(g => g.Direction).ToHashSet();
+        foreach (var group in groups.OrderByDescending(g => primary.Contains(g)))
+        {
+            if (group.Cost <= budget) budget -= group.Cost;
+            else foreach (var vertex in group.Vertices) vertex.Side = 0;
+        }
+    }
 
     internal static Output? Generate(Type writer, ModelGeometryData data, string[] skeleton, HashSet<int> hidden, bool tear = false, bool lower = false, uint attributes = uint.MaxValue, TearLocation preferred = TearLocation.Front)
     {
@@ -109,6 +129,7 @@ internal static partial class GarmentRemesh
             CutGarment((object)mdl, data, meshes, vertices, lower, activeFaces, preferred);
             buffer = mdl.RemainingData;
         }
+        if (tear) FitSeamBudget(vertices, available.Length);
         // Reserve one patch for each dominant host, then split the widest remaining patches.
         var seeds = vertices.GroupBy(v => (v.Host, v.Side)).OrderByDescending(g => g.Key.Side != 0).ThenByDescending(g => g.Count()).Take(available.Length).Select(g => g.First()).ToList();
         var distances = Enumerable.Repeat(float.PositiveInfinity, vertices.Count).ToArray();
