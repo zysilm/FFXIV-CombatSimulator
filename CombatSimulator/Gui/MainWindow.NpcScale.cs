@@ -39,11 +39,11 @@ public partial class MainWindow
 
         if (ImGui.Button("Reset Defaults##npcScale"))
         {
-            config.EnableNpcScale = true;
+            config.EnableNpcScale = false;
             config.NpcScale = 0.99f;
             config.NpcAttackRangeScale = 1f;
             config.Save();
         }
-        HelpMarker("Restore the defaults: enabled with a final visual scale of 0.99 and 1.00x attack range.");
+        HelpMarker("Restore original NPC sizes and 1.00x attack range. The optional scale resets to 0.99.");
     }
 }

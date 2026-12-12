@@ -1,0 +1,107 @@
+﻿using System;
+using System.Linq;
+using System.Numerics;
+using CombatSimulator.Core;
+using Dalamud.Bindings.ImGui;
+using Dalamud.Game.ClientState.Conditions;
+using Lumina.Excel.Sheets;
+
+namespace CombatSimulator;
+
+public sealed unsafe partial class CombatSimulatorPlugin
+{
+    private sealed record FightEntry(QuestRoster Roster, BattleLink Link, QuestMap? Map,
+        string Chapter, string Kind, string Search);
+
+    private FightEntry[]? fights;
+    private FightEntry[] matches = [];
+    private FightEntry? selectedFight;
+    private static readonly string[] Chapters = ["All chapters", "A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
+    private static readonly string[] FightKinds = ["All battles", "Quest", "Dungeon", "Trial"];
+    private string fightSearch = "";
+    private int chapterFilter, kindFilter;
+
+    private static FightEntry MakeFightEntry(QuestRoster roster)
+    {
+        var link = new BattleLink(roster.Battle, roster.Cut, BattleSceneKind.None);
+        var map = ResolveMap(link);
+        var duty = DutyBattle.Find(roster.Battle);
+        var kind = duty?.Kind ?? "Quest";
+        var zone = FieldBattle.Find(roster.Battle)?.EventZone ?? map?.Zone ?? 0;
+        var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
+        if (duty == null && roster.Cut != 0 &&
+            Services.DataManager.GetExcelSheet<QuestBattle>().GetRowOrDefault(roster.Battle) is { } battle &&
+            Services.DataManager.GetExcelSheet<Quest>().GetRowOrDefault(battle.Quest.RowId) is { } quest)
+            expansion = quest.Expansion.RowId;
+        var chapter = expansion is uint id && id < Chapters.Length - 1 ? Chapters[id + 1] : "Other";
+        var actors = string.Join(" ", roster.Enemies.Concat(roster.Allies).Select(a => a.Name));
+        return new(roster, link, map, chapter, kind, $"{roster.Title} {map?.Name} {actors}");
+    }
+
+    private string? FightBlocked()
+    {
+        if (!InReplayInn()) return "Available in an inn room.";
+        if (combatEngine.IsActive || bailStarted != 0 || mapRequest != null || Services.Condition[ConditionFlag.InCombat])
+            return "Battle or transfer in progress.";
+        var journal = Services.GameGui.GetAddonByName("CutSceneReplay", 1);
+        if (replayStarted != 0 || !journal.IsNull && journal.IsVisible || Services.Condition[ConditionFlag.OccupiedInQuestEvent])
+            return "Close the journal or finish the event.";
+        if (Services.ObjectTable.LocalPlayer == null || Animation.AnimationController.PlayerBusyReason() != null)
+            return "Waiting for player control.";
+        return null;
+    }
+
+    private void DrawFightOnly()
+    {
+        bool changed = fights == null;
+        if (fights == null)
+        {
+            fights = QuestRosterMap.Profiles.Select(MakeFightEntry).OrderBy(f => f.Roster.Title).ToArray();
+        }
+        var width = ImGui.GetContentRegionAvail().X - 8;
+        ImGui.SetNextItemWidth(width);
+        changed |= ImGui.InputTextWithHint("##fightSearch", "Battle, map or character", ref fightSearch, 128);
+        var half = (width - ImGui.GetStyle().ItemSpacing.X) * .5f;
+        ImGui.SetNextItemWidth(half);
+        changed |= ImGui.Combo("##fightChapter", ref chapterFilter, Chapters, Chapters.Length);
+        ImGui.SameLine();
+        ImGui.SetNextItemWidth(half);
+        changed |= ImGui.Combo("##fightKind", ref kindFilter, FightKinds, FightKinds.Length);
+        if (changed)
+        {
+            var term = fightSearch.Trim();
+            matches = fights.Where(f => (chapterFilter == 0 || f.Chapter == Chapters[chapterFilter]) &&
+                (kindFilter == 0 || f.Kind == FightKinds[kindFilter]) &&
+                f.Search.Contains(term, StringComparison.OrdinalIgnoreCase)).ToArray();
+            selectedFight = matches.FirstOrDefault();
+        }
+        // Reserve room for the selection, destination, event warning and launch row.
+        var line = ImGui.GetTextLineHeightWithSpacing();
+        var footer = line * 3 + ImGui.GetFrameHeightWithSpacing() + 16f;
+        var listHeight = MathF.Max(line * 7, ImGui.GetContentRegionAvail().Y - footer);
+        if (ImGui.BeginListBox("##fights", new Vector2(width, listHeight)))
+        {
+            if (changed) ImGui.SetScrollY(0);
+            foreach (var f in matches)
+                if (ImGui.Selectable($"{f.Roster.Title}##{f.Link.Battle}", selectedFight == f)) selectedFight = f;
+            ImGui.EndListBox();
+        }
+        if (selectedFight is not { } entry) { ImGui.TextDisabled("No matches"); return; }
+        ImGui.TextDisabled($"{matches.Length} matches  /  {entry.Chapter}  /  {entry.Kind}");
+        var blocked = FightBlocked();
+        var state = CheckMapPlugin(out _, statusOnly: true);
+        bool travel = entry.Map != null && state is MapPlugin.Enabled or MapPlugin.Disabled;
+        ImGui.TextUnformatted(travel ? entry.Map!.Name : "Fight here (no map transfer)");
+        if (travel && entry.Map!.TaskMap) DrawTaskWarning();
+        ImGui.BeginDisabled(blocked != null);
+        if (ImGui.Button("Fight Only") && FightBlocked() == null &&
+            Services.ObjectTable.LocalPlayer is { } player)
+        {
+            log.Info($"Scene: Fight Only battle={entry.Link.Battle} title={entry.Roster.Title} travel={travel}");
+            if (travel) QueueMap(entry.Link, clientState.TerritoryType, entry.Map!, player.Address);
+            else StartLinkedBattle(entry.Link);
+        }
+        ImGui.EndDisabled();
+        if (blocked != null) { ImGui.SameLine(); ImGui.TextDisabled(blocked); }
+    }
+}

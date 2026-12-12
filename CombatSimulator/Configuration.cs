@@ -80,11 +80,11 @@ public partial class Configuration : IPluginConfiguration
     public Dictionary<string, Battle.Rules.OutcomeTextOverride> ResultBannerTexts { get; set; } = new();
     // Starting or resetting a battle switches the camera to the Directed camera.
     public bool DirectedCameraOnBattle { get; set; } = false;
-    // Skill effects of everyone but the player: 0 all, 1 limited (those near the camera, those on the
-    // player, and only a few a second), 2 none (only those on the player). The player's own always show.
+    // 0 all, 1 two nearby particles per second, 2 none. Includes hits on the player.
     public int OthersSkillEffects { get; set; } = 1;
     // Mute the game's BGM while the player is down in a simulated battle; given back on revive, reset or stop
     // (Effects/DeathMusicMute.cs). Off by default.
+    public bool AutomaticBattleMusic { get; set; } = true;
     public bool StopMusicWhileDown { get; set; } = true;
 
     // Simulation
@@ -109,7 +109,7 @@ public partial class Configuration : IPluginConfiguration
     // own data (ordinary, notorious, boss); 1-5 force Weak, Normal, Strong, Elite, Boss.
     // Applies to every enemy: spawned, map-sensed, auto-selected and those a recipe starts with.
     public int EnemyStrength { get; set; }
-    // Enemy level, 1-100; 0 follows the player's level. Only the difference to the player matters.
+    // Enemy level, 1-200; 0 follows the player's level. Only the difference to the player matters.
     public int EnemyLevel { get; set; }
     public float DefaultNpcHeightOffset { get; set; } = 0f; // Y offset added to spawn position
 
@@ -523,7 +523,7 @@ public partial class Configuration : IPluginConfiguration
     // experimental control. It normalizes authored BNpc sizes instead of multiplying them (for
     // example, 0.99 does not leave a 3.5-scale boss at 3.465). Disable the effect to restore the
     // authored size; an enabled value of exactly 1.0 means an absolute final scale of 1.0.
-    public bool EnableNpcScale { get; set; } = true;
+    public bool EnableNpcScale { get; set; } = false;
     public float NpcScale { get; set; } = 0.99f;
     [JsonIgnore] public int LightAttackPotency => 120;
     // Soft-target selection: ranged basic attack / ranged skills use a longer, wider selection cone
@@ -671,10 +671,8 @@ public partial class Configuration : IPluginConfiguration
         // Armor Detachment's "Still-attached pieces follow the body", removed (2026-11-21, user's decision):
         // pieces never ride along when the body is relocated onto a grab or hold.
         "KoStripGarmentFollowsBody",
-        // The automatic death shot's two settings from the days it ran in Directed mode (2026-11-22, for a few
-        // hours): it runs in Duel mode only now and its settings are DuelDeathShot / DuelDeathShotBelowGround
-        // (MigrateDuelDeathShot carries them over). The Directed camera's own death framing and its settings
-        // (DynCamDeath*, ShowDynamicCamToolbar, DynCamDebugOverlay) are back and are NOT retired.
+        "DynCamDeathFraming", "DynCamDeathIgnoreKiller", "DynCamDeathBodyVisibility",
+        "DynCamDeathBodyBand", "DynCamDeathAngle", "ShowDynamicCamToolbar",
         "DeathShotProfile", "DeathShotBelowGround",
         // The Duel death shot's "Side preference", removed (2026-11-22, user's decision): the death shot no longer
         // chooses a side at all, the horizontal direction is the player's.

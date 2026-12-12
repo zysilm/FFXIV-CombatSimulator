@@ -276,18 +276,12 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         actorsModule.CreateMapEnemies(objectTable);
         combatEvents.BeforePlayerDeath = () =>
         {
-            // The killing blow was recorded when it landed; deaths resolve on a delay, so by
-            // now the engine knows exactly who to frame alongside the body.
-            dynamicCameraController.HandlePlayerDeath(
-                combatEngine.LastPlayerKillerAddress, combatEngine.LastPlayerKillerEntityId);
             devExperimental.BeforePlayerDeath();
             // Mounted death: the player's own mount ragdolls and the player is visually dismounted, before the
             // player's death animation and ragdoll (CombatEngine.ExecuteDeathAnimation, right after this event).
             corpseModule.MountRagdolls.OnBeforePlayerDeath();
         };
-        // Cutscene follow shots for death and victory (docs/CUTSCENE_SHOTS.md). After the Directed camera has armed its
-        // death framing above: the shot holds that framing while it plays and hands the camera back to it. (These
-        // listeners run before the SimulationStarted / SimulationReset handlers numbered #2 / #5 and on below.)
+        // Cutscene follow shots for death and victory (docs/CUTSCENE_SHOTS.md).
         cameraModule.CreateCutsceneShots(targetManager, dataManager, condition, clientState, pluginInterface.GetPluginConfigDirectory(), () => PrivateDirectorActive);
         combatEvents.BeforePlayerDeath += cutsceneShots.OnPlayerDeath;
         combatEvents.DamageLanded += cutsceneShots.NoteDamage;
@@ -297,7 +291,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         // pose hand-over. Heavy hits and the finishing blow are its key moments.
         cameraModule.CreateDuel(targetManager, condition, clientState, gamepadState, gameConfig, () => PrivateDirectorActive);
         combatEvents.DamageLanded += duelCamera.NoteDamage;
-        // The automatic death shot (Duel mode only): told when the death animation starts (the ragdoll is armed with
+        // The automatic death shot (Directed and Duel): told when the death animation starts (the ragdoll is armed with
         // it), and ended at once by a reset.
         combatEvents.BeforePlayerDeath += cameraModule.DeathShots.OnDeathAnimation;
         combatEvents.SimulationReset += cameraModule.DeathShots.OnSimulationReset;
@@ -420,6 +414,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         // over its own lines. Enemy Control possesses the killer on every defeat; that actor is
         // often the last enemy standing and must still gloat.
         voiceDirector.IsActorReserved = addr => PrivateDirectorActive && enemyControlController.ControlsNpc(addr);
+        mainWindow.DrawFightOnly = DrawFightOnly;
+        mainWindow.CanBailScene = CanBailScene;
+        mainWindow.BailScene = BeginBail;
         mainWindow.VoiceDirector = voiceDirector;
         InitPrivateDirectors();
         AttachPrivateEffects();
@@ -443,7 +440,16 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         };
         combatEvents.OutcomeDecided += cutsceneShots.OnOutcome;                  // (OutcomeDecided #3)
         combatEvents.SimulationReset += battleModule.ResetWar;                   // (SimulationReset #9)
-        combatEvents.SimulationStarted += () => questEngagePending = questSession = mainWindow.StartingQuestProfile;
+        combatEvents.SimulationStarted += () =>
+        {
+            ResetBattleMusic();
+            linkedCombat = false;
+            musicBattle = mainWindow.StartingQuestBattle;
+            questEngagePending = questSession = musicBattle != 0;
+        };
+        combatEvents.SimulationReset += () => { if (!combatEngine.IsActive) localScene = false; };
+        combatEvents.SimulationReset += ResetBattleMusic;
+        combatEvents.OutcomeDecided += _ => { musicFinished = true; ReleaseBattleMusic(); };
         combatEvents.SimulationReset += () => questEngagePending = questSession = combatEngine.IsActive && questSession;
         presentationModule.CreateOverlays(gameGui, clientState, dataManager, hadExistingConfig);
 
@@ -470,6 +476,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
     public void Dispose()
     {
+        ReleaseSceneClimate();
+        ReleaseBattleMusic();
         DisposePrivateDirectors();
         sceneProbe?.Dispose();
         mountProbe?.Dispose();
@@ -791,7 +799,11 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             if (wasLoggedIn && !loggedIn)
                 HandleLoggedOut();
             wasLoggedIn = loggedIn;
+            TickSceneExit();
             ObserveReplay();
+            if (climateZone != 0 && (!loggedIn || !combatEngine.IsActive || climateZone != clientState.TerritoryType))
+                ReleaseSceneClimate();
+            TickBattleMusic(loggedIn);
             TickDeathMusic(loggedIn);
             if (!loggedIn)
                 return;

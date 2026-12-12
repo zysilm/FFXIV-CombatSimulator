@@ -165,7 +165,6 @@ internal sealed class PresentationModule
         var imguiIo = Dalamud.Bindings.ImGui.ImGui.GetIO();
         if (!imguiIo.WantCaptureMouse && imguiIo.MouseWheel != 0f)
         {
-            dynamicCameraController.NotifyMouseWheel(imguiIo.MouseWheel);
             m.Camera.Duel.NotifyMouseWheel(imguiIo.MouseWheel);
             m.Camera.DeathShots.NotifyMouseWheel(imguiIo.MouseWheel);
         }
@@ -175,9 +174,6 @@ internal sealed class PresentationModule
 
         if (config.ShowFastCombatToolbar)
             mainWindow.DrawFastCombatToolbar();
-
-        if (config.ShowDynamicCamToolbar)
-            mainWindow.DrawDynamicCamToolbar();
 
         if (config.ShowActiveCamToolbar)
             mainWindow.DrawActiveCamToolbar();

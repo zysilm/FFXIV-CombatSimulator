@@ -34,10 +34,7 @@ namespace CombatSimulator.Camera;
 /// the shot's eye and look-at point (<see cref="OverridePose"/>, from the SetCameraLookAt detour the plugin already
 /// hooks), so the game builds its own view and projection from them. No roll (the game camera has no roll field the
 /// plugin knows to work). It blends in from the camera it found over <see cref="BlendSeconds"/>, and at the end releases
-/// the coordinator and blends back over the same time to whatever camera is there then. In Directed mode: the game's
-/// own camera, driven by the Directed camera's death framing, which waits while the shot plays
-/// (<see cref="DynamicCameraController.HoldForCutscene"/>) and starts its translate again from the camera the shot
-/// leaves. In Duel mode: the automatic death shot (<see cref="DeathShotDirector"/>) or the duel camera, which wait
+/// the coordinator and blends back over the same time to whatever camera is there then. In Directed or Duel: the automatic death shot (<see cref="DeathShotDirector"/>) or the duel camera, which wait
 /// while this shot holds the camera, take it back in the frame it starts blending out (<see cref="HandingBack"/>) and
 /// write their pose just before this one's in the same hand-over. Otherwise the game's own camera (Enemy Control's
 /// follow, ...). Not while a private scene runs.

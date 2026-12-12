@@ -55,12 +55,6 @@ public interface IDynamicCameraDebugSettings
 {
     bool EnableDynamicCamera { get; }
     bool DynCamDebugOverlay { get; }
-    float DynCamDeathAngle { get; }
-    float DynCamDeathBodyBand { get; }
-    float DynCamDeathBodyVisibility { get; }
-    float DynCamDeathCloseUpDistance { get; }
-    bool DynCamDeathMaximizeBody { get; }
-    float DynCamDeathTranslateDuration { get; }
     float DynCamShoulderScreenFrac { get; }
     float DynCamSubjectScreenShare { get; }
 }

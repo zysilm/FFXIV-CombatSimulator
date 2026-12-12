@@ -42,15 +42,12 @@ public unsafe class ActiveCameraController : IDisposable
     private Hook<GetCameraPositionDelegate>? getCameraPosHook;
     private delegate void SetCameraLookAtDelegate(nint camera, Vector3* lookAt, Vector3* cameraPosition, Vector3* scratch);
     private Hook<SetCameraLookAtDelegate>? setCameraLookAtHook;
-    /// <summary>Replaces the main camera's look-at point only, while this controller is active (the Directed camera's
-    /// death framing; the private module's scenes wrap it).</summary>
-    public Func<Vector3, Vector3, Vector3?>? ModeLookAtOverride { get; set; }
 
     public delegate bool CameraPoseOverride(ref Vector3 lookAt, ref Vector3 eye);
 
     /// <summary>Replaces the main camera's eye and look-at point inside the game's camera update, whether or not this
     /// controller is active. Three levels behind the one delegate (Composition/CameraModule): the duel camera writes
-    /// first, the automatic death shot (Duel mode) over it, a cutscene shot over both. Returns true when it changed
+    /// first, the automatic death shot (Directed and Duel) over it, a cutscene shot over both. Returns true when it changed
     /// them; must not throw.</summary>
     public CameraPoseOverride? PoseOverride { get; set; }
 
@@ -376,21 +373,6 @@ public unsafe class ActiveCameraController : IDisposable
 
         // The camera update stores these two buffers (its locals) as the scene camera's position and look-at
         // point right after this call, and builds its view from them: a pose written here is the one rendered.
-        // Both overrides therefore write the caller's buffers after the original returns (handing the original
-        // a copy, as this hook once did, changed nothing the game kept). The pose override (death shot, then a
-        // cutscene shot over it) runs last and wins.
-        if (isMain && IsActive && ModeLookAtOverride != null)
-        {
-            try
-            {
-                var owned = ModeLookAtOverride(*lookAt, *cameraPosition);
-                if (owned.HasValue && float.IsFinite(owned.Value.X) && float.IsFinite(owned.Value.Y) &&
-                    float.IsFinite(owned.Value.Z))
-                    *lookAt = owned.Value;
-            }
-            catch (Exception ex) { log.Warning(ex, "Mode look-at override failed; using native target."); }
-        }
-
         if (isMain && PoseOverride != null)
         {
             var target = *lookAt;
@@ -585,7 +567,7 @@ public unsafe class ActiveCameraController : IDisposable
 
     // The Directed camera and the duel camera always supply their own terrain clearance. This controller is
     // the sole owner of the shared native patch, including when a mode resets.
-    // (So the game's camera collision is off for the whole of an automatic death shot, which runs in Duel mode. A
+    // (So the game's camera collision is off for the whole of an automatic death shot. A
     // below-ground death shot does not depend on it: its eye is written after the game's collision has run, into the
     // buffers the game stores without another check. The patch only keeps the game's own orbit camera, which is
     // what the shot blends back to, from being pulled about meanwhile. The duel camera hands its eye over the same

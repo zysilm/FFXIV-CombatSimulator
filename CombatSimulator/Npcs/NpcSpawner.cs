@@ -369,7 +369,24 @@ public unsafe partial class NpcSpawner : IDisposable
             // Scale. Reapply customize/equipment after self-copy so DemiHuman variations sharing
             // one skeleton reach EnableDraw with the selected row's complete appearance.
             if (bNpcAppearance is { } resolvedAppearance)
+            {
                 ApplyBNpcAppearance(character, resolvedAppearance);
+
+                // These battle rows use generic soldiers. Keep combat identity and equipment
+                // overrides independent of the named knights' event costumes.
+                uint costume = (request.BNpcBaseId, request.BNpcNameId) switch
+                {
+                    (4112, 3850) => 1011898, // Grinnaux
+                    (4113, 4131) => 1012116, // Paulecrain
+                    _ => 0,
+                };
+                if (costume != 0 && dataManager.GetExcelSheet<Lumina.Excel.Sheets.ENpcBase>()
+                        .GetRowOrDefault(costume) is { ModelBody: > 0 } appearance)
+                {
+                    OverwriteCustomizeFromENpc(character, appearance, allowEquipmentStrip: false);
+                    log.Info($"[SpawnDbg] BNpc {request.BNpcBaseId}/{request.BNpcNameId} costume ENpc={costume}");
+                }
+            }
 
             // Step 6a: Re-assert ObjectKind. The humanoid bootstrap clones from the
             // local player (a Pc), and CopyFromCharacter copies base GameObject

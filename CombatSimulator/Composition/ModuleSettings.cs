@@ -82,7 +82,6 @@ internal interface IPresentationModuleSettings :
 {
     bool ShowShortcuts { get; }
     bool ShowFastCombatToolbar { get; }
-    bool ShowDynamicCamToolbar { get; }
     bool ShowActiveCamToolbar { get; }
     bool ShowEnemyControlGui { get; }
     bool ShowMainWindow { get; }

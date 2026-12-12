@@ -46,6 +46,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void ObserveReplay()
     {
+        if (bailStarted != 0) return;
         TickQuestMap();
         if (!config.ShowJournalBattleWindow || mapRequest != null || combatEngine.IsActive)
         {
@@ -119,7 +120,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         }
     }
 
-    private sealed record BattleLink(uint Battle, uint Cut, BattleSceneKind Kind);
+    private enum SceneMode { Normal, EventMap, Solo }
+    private sealed record BattleLink(uint Battle, uint Cut, BattleSceneKind Kind, SceneMode Mode = SceneMode.Normal);
     private System.Collections.Generic.Dictionary<string, BattleLink>? battleIndex;
     private QuestBattleFlow? handoff;
     private BattleLink? requestedProfile;
@@ -130,7 +132,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
     {
         var quests = Services.DataManager.GetExcelSheet<Quest>();
         var byQuest = Services.DataManager.GetExcelSheet<QuestBattle>().ToLookup(b => b.Quest.RowId);
-        var index = new System.Collections.Generic.Dictionary<string, BattleLink>();
+        var index = new System.Collections.Generic.Dictionary<string, BattleLink>(StringComparer.OrdinalIgnoreCase);
         var journal = Services.DataManager.GetExcelSheet<CompleteJournal>()
             .GroupBy(r => r.Name.ExtractText()).Where(g => g.Key.Length > 0 && g.Count() == 1);
         foreach (var group in journal)
@@ -154,6 +156,22 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 }
             }
         }
+        // Use the journal's localized title, exact entry and opening. Some
+        // duty titles also occur in empty quest rows (e.g. Akadaemia Anyder).
+        var sheet = Services.DataManager.GetExcelSheet<CompleteJournal>();
+        var instances = Services.DataManager.GetExcelSheet<InstanceContent>();
+        var dutyCount = 0;
+        foreach (var duty in DutyBattle.All)
+        {
+            if (sheet.GetRowOrDefault(duty.Journal) is not { } entry ||
+                entry.Cutscene[0].RowId != duty.Cut ||
+                instances.GetRowOrDefault(duty.Instance) is not { } instance ||
+                instance.Cutscene.RowId != duty.Cut) continue;
+            var title = entry.Name.ExtractText();
+            if (title.Length == 0 || !index.TryAdd(title, new(duty.Key, duty.Cut, BattleSceneKind.Opening))) continue;
+            dutyCount++;
+        }
+        log.Info($"Scene: {dutyCount} dungeon and trial openings linked");
         battleIndex = index;
         log.Info($"QuestBattle: {index.Count} linked titles, {index.Values.Count(x => x.Kind == BattleSceneKind.Opening)} explicit openings");
     }
@@ -200,13 +218,14 @@ public sealed unsafe partial class CombatSimulatorPlugin
     private void DrawBattleChoice(ReplayEntry e)
     {
         var link = battleIndex![e.Title];
-        ImGui.TextWrapped($"{e.Title} / #{e.Number} / ID {e.Cut} / Battle {link.Battle}");
+        var duty = DutyBattle.Find(link.Battle);
+        ImGui.TextWrapped(duty == null ? e.Title : $"{duty.Kind} ? {e.Title}");
         if (QuestRosterMap.Resolve(link.Battle, e.Cut) is { } roster)
         {
             DrawReplayActions(e, link);
             ImGui.Separator();
-            ImGui.TextWrapped("Opponents: " + string.Join(", ", roster.Enemies.Select(a => a.Name)));
-            ImGui.TextWrapped("Allies: " + (roster.Allies.Length == 0 ? "Solo" : string.Join(", ", roster.Allies.Select(a => a.Name))));
+            ImGui.TextWrapped("Enemies: " + string.Join(", ", roster.Enemies.Select(a => a.Name)));
+            if (roster.Allies.Length > 0) ImGui.TextWrapped("Allies: " + string.Join(", ", roster.Allies.Select(a => a.Name)));
         }
         else
         {
@@ -214,8 +233,6 @@ public sealed unsafe partial class CombatSimulatorPlugin
             ImGui.SameLine();
             if (ImGui.Button("Back")) selectedReplay = null;
         }
-        if (link.Kind == BattleSceneKind.Candidate)
-            ImGui.TextWrapped("Battle script reference. Placement before combat is unconfirmed.");
     }
 
     private ReplayEntry? selectedReplay;
@@ -250,7 +267,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void RequestReplay(ReplayEntry entry)
     {
-        log.Info($"QuestBattle: selected cut={entry.Cut} battle={requestedProfile?.Battle} occupied={Services.Condition[ConditionFlag.OccupiedInQuestEvent]}");
+        log.Info($"QuestBattle: selected cut={entry.Cut} battle={requestedProfile?.Battle} mode={requestedProfile?.Mode} occupied={Services.Condition[ConditionFlag.OccupiedInQuestEvent]}");
         replayTarget = entry;
         replayDeadline = Environment.TickCount64 + 10000;
         rowSent = false;
@@ -297,7 +314,13 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 (item->State & TreeListItemState.Disabled) != 0 ||
                 (item->Type & (TreeListItemType.Group | TreeListItemType.SectionHeader)) != 0) continue;
             var title = item->StringValues[0].ToString();
-            if (!battleIndex!.TryGetValue(title, out var link) || !journalIndex.TryGetValue(title, out var ids)) continue;
+            if (!battleIndex!.TryGetValue(title, out var link)) continue;
+            if (DutyBattle.Find(link.Battle) != null)
+            {
+                replayEntries.Add(new(i, title, 1, link.Cut));
+                continue;
+            }
+            if (!journalIndex.TryGetValue(title, out var ids)) continue;
             for (int j = 0; j < ids.Length && ids[j] != 0; j++)
                 if (ids[j] == link.Cut) replayEntries.Add(new(i, title, j + 1, ids[j]));
         }
@@ -329,7 +352,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         if (detail == null || !detail->IsVisible) return;
         var name = detail->GetTextNodeById(10);
         var number = detail->GetTextNodeById(42);
-        if (name == null || number == null || name->NodeText.ToString() != target.Title ||
+        if (name == null || number == null || !string.Equals(name->NodeText.ToString(), target.Title, StringComparison.OrdinalIgnoreCase) ||
             !int.TryParse(number->NodeText.ToString(), out int current) || current < 1 ||
             (expectedNumber != 0 && current != expectedNumber)) return;
         if (current != target.Number)
@@ -347,7 +370,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         nextReplayScan = now + 2500;
         bool handled = PressReplayButton(detail, 49);
         if (handled && requestedProfile is { } profile && profile.Cut == target.Cut &&
-            battleIndex![target.Title] == profile && QuestRosterMap.Resolve(profile.Battle, target.Cut) != null)
+            battleIndex![target.Title] == (profile with { Mode = SceneMode.Normal }) && QuestRosterMap.Resolve(profile.Battle, target.Cut) != null)
             handoff = new QuestBattleFlow(target.Cut, now);
         replayStatus = handled ? $"Requested {target.Cut}" : "Play unavailable.";
         log.Info($"ReplayProbe: Play requested={target.Cut} title={target.Title} number={current} handled={handled}");
@@ -368,14 +391,15 @@ public sealed unsafe partial class CombatSimulatorPlugin
             return;
         }
         if (replayPrevious?.Contains("menu=True") != true || combatEngine.IsActive) return;
-        ImGui.SetNextWindowSize(new(495, 365), ImGuiCond.FirstUseEver);
-        if (ImGui.Begin("Quest Battle - Inn replay"))
+        ImGui.SetNextWindowSize(new(440, 300), ImGuiCond.FirstUseEver);
+        if (ImGui.Begin("Quest Battle###ScenePicker"))
         {
             if (selectedReplay == null)
-                ImGui.TextWrapped("Select a battle below. OccupiedInQuestEvent is normal while the journal is open.");
-            ImGui.TextDisabled($"This chapter: {Math.Max(0, playableCount)} playable / {replayEntries.Count} linked scenes");
-            if (selectedReplay == null) ImGui.InputText("Title or ID", ref replayFilter, 96);
-            ImGui.TextUnformatted(replayStatus);
+            {
+                ImGui.SetNextItemWidth(-1);
+                ImGui.InputTextWithHint("##sceneFilter", "Title or ID", ref replayFilter, 96);
+            }
+            if (replayStatus.Length > 0) ImGui.TextWrapped(replayStatus);
             if (replayTarget != null)
             {
                 if (ImGui.Button("Cancel selection")) { replayTarget = null; replayStatus = ""; }
@@ -395,8 +419,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 {
                     if (!e.Title.Contains(replayFilter, StringComparison.OrdinalIgnoreCase) &&
                         !e.Cut.ToString().Contains(replayFilter)) continue;
-                    var mode = HasRoster(e) ? "Battle" : "Replay only";
-                    if (ImGui.Selectable($"{mode}   {e.Title}   #{e.Number}   [{e.Cut}]##{e.Row}-{e.Number}"))
+                    var mode = DutyBattle.Find(battleIndex![e.Title].Battle)?.Kind ?? (HasRoster(e) ? "Quest" : "Replay only");
+                    if (ImGui.Selectable($"{mode}   {e.Title}##{e.Row}-{e.Number}"))
                     {
                         selectedReplay = e;
                         break;

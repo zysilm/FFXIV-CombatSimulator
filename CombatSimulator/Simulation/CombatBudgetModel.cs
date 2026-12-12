@@ -58,10 +58,14 @@ public static class CombatBudgetModel
 
     // What a character of a level is worth, as the HP a typically equipped one has: the game's own
     // growth, which is slow to 50 and then steep. Only ratios of it are used.
+    public const int MaxEnemyLevel = 200;
+
     private static readonly (int Level, float Hp)[] LevelCurve =
     {
         (1, 150f), (10, 400f), (20, 800f), (30, 1_500f), (40, 2_600f), (50, 4_500f),
         (60, 15_000f), (70, 30_000f), (80, 55_000f), (90, 80_000f), (100, 160_000f),
+        // Simulator-only levels double HP and damage every 50 levels.
+        (MaxEnemyLevel, 640_000f),
     };
 
     /// <summary>The worth of a level on the curve above, interpolated on a logarithmic scale.</summary>
@@ -157,7 +161,7 @@ public static class CombatBudgetModel
     {
         var hp = MathF.Max(1f, playerMaxHp) * SecondsToKill(tier) / SelfKillSeconds
                  * (ranged ? RangedHpShare : 1f) * MathF.Max(0.0001f, levelFactor);
-        return (int)Math.Clamp(MathF.Round(hp), 1f, int.MaxValue);
+        return hp >= int.MaxValue ? int.MaxValue : (int)MathF.Max(1f, MathF.Round(hp));
     }
 
     /// <summary>

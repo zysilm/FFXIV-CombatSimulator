@@ -7,8 +7,42 @@ namespace CombatSimulator;
 // Resolve only explicitly listed maps and verify both the scene and the content type.
 internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool Estimated, bool TaskMap)
 {
-    internal static QuestMap? Resolve(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level)
+    internal static QuestMap? Resolve(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level, bool eventMap = false)
     {
+        if (FieldBattle.Find(battle) is { } field)
+        {
+            if (eventMap || territory(field.EventZone) is not { } sourceZone ||
+                sourceZone.TerritoryIntendedUse.RowId != 29 ||
+                sourceZone.ContentFinderCondition.ValueNullable is not { } finderRow ||
+                finderRow.ContentLinkType != 1 || finderRow.Content.RowId != field.Instance ||
+                finderRow.TerritoryType.RowId != field.EventZone ||
+                territory(field.Field) is not { } dest || dest.RowId != field.Field ||
+                dest.TerritoryIntendedUse.RowId != 1 || dest.ExclusiveType != 0 ||
+                dest.ContentFinderCondition.RowId != 0 || !dest.IsInUse || dest.IsPvpZone ||
+                dest.Bg.ExtractText().Length == 0 || dest.Bg.ExtractText() != sourceZone.Bg.ExtractText() ||
+                level(field.Anchor) is not { Type: 40 or 45 } start || start.Territory.RowId != dest.RowId ||
+                !float.IsFinite(start.X + start.Y + start.Z)) return null;
+            return new(dest.RowId, new(start.X, start.Y, start.Z), dest.PlaceName.Value.Name.ExtractText(), true, false);
+        }
+        if (DutyBattle.Find(battle) is { } duty)
+        {
+            if (territory(duty.Zone) is not { } zoneRow || zoneRow.RowId != duty.Zone ||
+                zoneRow.TerritoryIntendedUse.RowId is not (3 or 10) || !zoneRow.IsInUse || zoneRow.IsPvpZone ||
+                zoneRow.ContentFinderCondition.ValueNullable is not { } content ||
+                content.ContentLinkType != 1 || content.Content.RowId != duty.Instance ||
+                content.TerritoryType.RowId != duty.Zone || zoneRow.Bg.ExtractText().Length == 0) return null;
+
+            Vector3 position;
+            if (duty.LayoutPoint is { } point) position = point;
+            else if (level(duty.Anchor) is { Type: 51 } marker &&
+                marker.Territory.ValueNullable is { } origin &&
+                origin.Bg.ExtractText() == zoneRow.Bg.ExtractText())
+                position = new(marker.X, marker.Y, marker.Z);
+            else return null;
+            if (duty.LandingY is float floor) position.Y = floor;
+            if (!float.IsFinite(position.X + position.Y + position.Z)) return null;
+            return new(duty.Zone, position, zoneRow.PlaceName.Value.Name.ExtractText(), true, true);
+        }
         var (zone, anchor) = QuestMapAnchors.Lookup(battle);
         if (zone == 0 || territory(zone) is not { } t || t.RowId != zone ||
             level(anchor) is not { } l || !float.IsFinite(l.X + l.Y + l.Z) ||
@@ -33,6 +67,17 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
             if (source.RowId != zone || l.Object.RowId != 1020056) return null;
         }
         else if (source.QuestBattle.RowId != battle || l.Type is not (40 or 8 or 9)) return null;
+        if (eventMap && !taskMap)
+        {
+            // Yanxia's anchor belongs to the field, all other anchors to the duty.
+            var eventZone = battle == 163 ? 685u : source.RowId;
+            if (territory(eventZone) is not { } target || target.RowId != eventZone ||
+                target.QuestBattle.RowId != battle || target.TerritoryIntendedUse.RowId != 9 ||
+                target.Bg.ExtractText() != t.Bg.ExtractText() ||
+                target.ContentFinderCondition.ValueNullable is not { } finder ||
+                finder.ContentLinkType != 5 || finder.Content.RowId != battle) return null;
+            return new(eventZone, new(l.X, l.Y, l.Z), target.PlaceName.Value.Name.ExtractText(), l.Type != 40, true);
+        }
         return new(zone, new(l.X, l.Y, l.Z), t.PlaceName.Value.Name.ExtractText(), l.Type != 40, taskMap);
     }
 }

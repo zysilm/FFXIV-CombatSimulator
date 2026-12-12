@@ -56,24 +56,15 @@ internal sealed unsafe class CameraModule
     }
 
     /// <summary>
-    /// Dynamic Camera: over-the-shoulder combat framing, and a two-subject composition
-    /// (corpse + killer) on death. Submits through the coordinator like every other mode
-    /// and never clears player input — see DynamicCameraController.
+    /// Directed over-the-shoulder framing during combat.
     /// </summary>
     public void CreateDynamic(ISigScanner sigScanner)
     {
         dynamicCameraController = new DynamicCameraController(
             m.Config, cameraModeCoordinator, combatEngine, npcSelector,
-            boneTransformService, ragdollController, sigScanner, log);
+            boneTransformService, log);
         dynamicCameraController.GetCurrentOwner = () => cameraModeCoordinator.CurrentOwner;
-        // The death shot forces its locked pitch/zoom inside the game's camera update.
-        // Framework-time writes are otherwise overwritten by controller, keyboard and wheel input.
-        gameCameraUpdateHook.PreCameraUpdate = camera =>
-        {
-            activeCameraController.UpdateCollisionPolicy();
-            dynamicCameraController.OnPreCameraUpdate(camera);
-        };
-        activeCameraController.ModeLookAtOverride = dynamicCameraController.OverrideDeathLookAt;
+        gameCameraUpdateHook.PreCameraUpdate = _ => activeCameraController.UpdateCollisionPolicy();
     }
 
     /// <summary>
@@ -107,8 +98,8 @@ internal sealed unsafe class CameraModule
     /// Duel, just above the Directed camera's combat framing and below everything else); its eye and look-at point
     /// through the same hand-over as the shots.
     ///
-    /// With it, the automatic death shot (docs/DEATH_SHOTS.md): in Duel mode, and only there, it takes the camera when
-    /// the player goes down (the Directed camera keeps its own death framing). It reads the player's body, asks Enemy
+    /// With it, the automatic death shot (docs/DEATH_SHOTS.md): in Directed or Duel, it takes the camera when
+    /// the player goes down. It reads the player's body, asks Enemy
     /// Control whether a grab holds it, and hands its pose over the same way.
     ///
     /// The pose hand-over has three levels from here on: the duel camera writes first, the automatic death shot over

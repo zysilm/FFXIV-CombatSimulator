@@ -19,16 +19,18 @@ internal static class QuestProfiles
     internal static void AppendTo(List<CombatRecipe> profiles)
     {
         var used = profiles.Select(p => p.Name).ToHashSet(StringComparer.OrdinalIgnoreCase);
-        foreach (var roster in QuestRosterMap.All)
+        foreach (var roster in QuestRosterMap.Profiles)
         {
-            var label = "[CutScene] " + roster.Title;
+            var duty = DutyBattle.Find(roster.Battle);
+            var label = "[CutScene] " + (duty == null ? "" : duty.Kind + " - ") + roster.Title;
             var name = label;
             for (int suffix = 2; !used.Add(name); suffix++) name = $"{label} ({suffix})";
             profiles.Add(new CombatRecipe
             {
                 Quest = roster,
                 Name = name,
-                Description = $"Quest Battle {roster.Battle} / Scene {roster.Cut}. " +
+                Description = (roster.Cut == 0 ? "Fight only" : duty == null ? $"Quest Battle {roster.Battle}" : $"{duty.Kind} boss battle {duty.Instance}") +
+                    (roster.Cut == 0 ? ". " : $" / Scene {roster.Cut}. ") +
                     "Opponents: " + string.Join(", ", roster.Enemies.Select(a => a.Name)) +
                     (roster.Allies.Length == 0 ? ". Solo." : ". Allies: " + string.Join(", ", roster.Allies.Select(a => a.Name)) + "."),
                 Enemies = roster.Enemies.Select(GroupFor).ToList(),

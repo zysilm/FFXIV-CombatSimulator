@@ -373,11 +373,15 @@ var cases = new (string, Action)[]
     }),
     ("a level gap scales the enemy as levels do in the game; equal levels change nothing, whatever the level", () => {
         Check(CombatBudgetModel.LevelFactor(15, 15) == 1f && CombatBudgetModel.LevelFactor(100, 100) == 1f && CombatBudgetModel.LevelFactor(1, 1) == 1f, "equal levels must be neutral");
-        for (var level = 2; level <= 100; level++)
+        for (var level = 2; level <= CombatBudgetModel.MaxEnemyLevel; level++)
             Check(CombatBudgetModel.LevelWorth(level) > CombatBudgetModel.LevelWorth(level - 1), $"level {level} is not worth more than the one below");
         Check(Within(CombatBudgetModel.LevelFactor(80, 100) * CombatBudgetModel.LevelFactor(100, 80), 1f, 0.001f), "the gap is not the same both ways");
         Check(CombatBudgetModel.LevelFactor(100, 15) > 200f && CombatBudgetModel.LevelFactor(15, 100) < 0.005f, "a level 100 enemy must dwarf a level 15 character");
-        Check(CombatBudgetModel.LevelWorth(-5) == CombatBudgetModel.LevelWorth(1) && CombatBudgetModel.LevelWorth(400) == CombatBudgetModel.LevelWorth(100), "levels outside 1-100 clamp");
+        Check(CombatBudgetModel.LevelWorth(-5) == CombatBudgetModel.LevelWorth(1) && CombatBudgetModel.LevelWorth(400) == CombatBudgetModel.LevelWorth(200), "levels outside 1-200 clamp");
+        Check(CombatBudgetModel.LevelWorth(100) == 160_000f, "level 100 baseline changed");
+        Check(CombatBudgetModel.LevelFactor(150, 100) == 2 && CombatBudgetModel.LevelFactor(200, 100) == 4, "extended level scaling");
+        Check(CombatBudgetModel.EnemyMaxHp(160_000, EnemyTier.Normal, false, 4) > 580_000, "extended HP");
+        Check(CombatBudgetModel.EnemyMaxHp(160_000, EnemyTier.Boss, false, CombatBudgetModel.LevelFactor(200, 1)) == int.MaxValue, "HP overflow");
         // What is shown: a level 100 enemy against a level 15 character with 300 HP has a level 100 enemy's HP.
         var shown = CombatBudgetModel.EnemyMaxHp(300, EnemyTier.Normal, false, CombatBudgetModel.LevelFactor(100, 15));
         Console.WriteLine($"      a level 15 character with 300 HP sees a normal level 100 enemy with {shown} HP, a level 20 one with {CombatBudgetModel.EnemyMaxHp(300, EnemyTier.Normal, false, CombatBudgetModel.LevelFactor(20, 15))}, a level 10 one with {CombatBudgetModel.EnemyMaxHp(300, EnemyTier.Normal, false, CombatBudgetModel.LevelFactor(10, 15))}");

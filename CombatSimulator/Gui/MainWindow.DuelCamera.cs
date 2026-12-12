@@ -13,7 +13,7 @@ namespace CombatSimulator.Gui;
 
 /// <summary>
 /// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): two options of
-/// its own (Framing, Distance), and the automatic death shot's (death shots run in this mode, and only in it).
+/// its own framing and distance, followed by shared death camera settings.
 /// </summary>
 public partial class MainWindow
 {
@@ -36,7 +36,7 @@ public partial class MainWindow
             "closer when you are close and wider when you separate, and pushes in for a moment on heavy hits and guards. " +
             "Drag to look round (it comes back on its own) or up and down a little. Distance below sets how close it sits; " +
             "the mouse wheel moves it closer or further on top of that (kept from fight to fight, but not saved). " +
-            "With nobody to fight the camera is the game's own. When you go down, the automatic death shot takes over.");
+            "With nobody to fight the camera is the game's own.");
         ImGui.TextColored(new Vector4(0.6f, 0.8f, 1f, 1f), $"Status: {DuelCameraStatus?.Invoke() ?? "off"}");
 
         var framing = Array.IndexOf(DuelCameraDirector.Framings, config.DuelCameraFraming);
@@ -61,18 +61,32 @@ public partial class MainWindow
                    "All the way left, it frames you from the top of your head to your hips (a little further back when that would leave the opponent out). " +
                    "To the right it backs off. The mouse wheel still moves it closer or further on top of this, without saving.");
 
-        ImGui.TextWrapped("When you go down in Duel mode the automatic death shot takes over:");
-        DrawDuelDeathShotControls();
         ImGui.Unindent();
     }
 
-    /// <summary>The automatic death shot's options. It runs in Duel mode only, so they are here only (the Directed
-    /// camera has its own death framing and its own "Death shot" option).</summary>
-    private void DrawDuelDeathShotControls()
+    private void DrawDeathCameraSection()
+    {
+        if (config.EnableActiveCamera || !(config.EnableDynamicCamera || config.EnableDuelCamera))
+            return;
+        if (!ImGui.CollapsingHeader("Death Camera (for Directed and Duel Camera)"))
+            return;
+
+        ImGui.Indent();
+        var enabled = config.EnableDeathCamera;
+        if (ImGui.Checkbox("Enable Death Camera", ref enabled))
+        {
+            config.EnableDeathCamera = enabled;
+            config.Save();
+        }
+        if (enabled) DrawDeathShotControls();
+        ImGui.Unindent();
+    }
+
+    private void DrawDeathShotControls()
     {
         var shot = Array.IndexOf(DeathShotProfiles.Choices, config.DuelDeathShot);
         ImGui.SetNextItemWidth(CameraItemWidth());
-        if (PresetCombo("Duel death shot##duelcam", DeathShotProfiles.ChoiceLabels, shot, out var pickedShot))
+        if (PresetCombo("Death shot##duelcam", DeathShotProfiles.ChoiceLabels, shot, out var pickedShot))
         {
             config.DuelDeathShot = DeathShotProfiles.Choices[pickedShot];
             config.Save();

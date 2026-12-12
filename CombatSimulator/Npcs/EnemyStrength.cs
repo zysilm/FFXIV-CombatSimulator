@@ -23,7 +23,7 @@ internal static class EnemyStrength
     }
 
     /// <summary>The chosen level; 0 follows the player's own.</summary>
-    public static int ResolveLevel(int chosen) => chosen > 0 ? chosen : PlayerLevel;
+    public static int ResolveLevel(int chosen) => chosen > 0 ? System.Math.Min(chosen, CombatBudgetModel.MaxEnemyLevel) : PlayerLevel;
 
     public static float LevelFactor(int enemyLevel) => CombatBudgetModel.LevelFactor(enemyLevel, PlayerLevel);
 

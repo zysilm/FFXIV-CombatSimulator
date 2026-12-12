@@ -216,15 +216,15 @@ public partial class MainWindow : IDisposable
 
     private static readonly string[] TabNames = new[]
     {
+        "War Selector",
+        "War Generator",
         "Combat",
         "Effects",
         "Camera",
         "Ragdoll",
-        "War Generator",
         "Spectators (Experimental)",
         "Settings",
         "Diagnose",
-        "Scene",
     };
 
     /// <summary>Sidebar index of a tab by name. Jump targets resolve through this rather than
@@ -233,7 +233,8 @@ public partial class MainWindow : IDisposable
 
     public void Draw()
     {
-        ImGui.SetNextWindowSize(new Vector2(420, 230), ImGuiCond.FirstUseEver);
+        ImGui.SetNextWindowSize(new Vector2(440, 300), ImGuiCond.FirstUseEver);
+        ImGui.SetNextWindowSizeConstraints(new Vector2(350, 260), new Vector2(float.MaxValue));
         var showWindow = config.ShowMainWindow;
         if (!ImGui.Begin("Combat Simulator", ref showWindow))
         {
@@ -243,25 +244,31 @@ public partial class MainWindow : IDisposable
         }
         config.ShowMainWindow = showWindow;
 
+        var half = (ImGui.GetContentRegionAvail().X - ImGui.GetStyle().ItemSpacing.X) * .5f;
+        var size = new Vector2(half, ImGui.GetFrameHeight() * 1.8f);
+        ImGui.PushStyleColor(ImGuiCol.Button, new Vector4(.09f, .36f, .68f, 1f));
+        ImGui.PushStyleColor(ImGuiCol.ButtonHovered, new Vector4(.13f, .47f, .83f, 1f));
+        ImGui.PushStyleColor(ImGuiCol.ButtonActive, new Vector4(.06f, .27f, .55f, 1f));
+        ImGui.PushStyleColor(ImGuiCol.Text, Vector4.One);
+        if (ImGui.Button("War Selector", size)) OpenProfessional("War Selector");
+        ImGui.SameLine();
+        if (ImGui.Button("War Generator", size)) OpenProfessional("War Generator");
+        ImGui.PopStyleColor(4);
+        ImGui.Spacing();
+
         DrawFastCombatPanel(compact: false);
-
+        DrawFastToolbarToggle();
         ImGui.Separator();
-        if (ImGui.Button("Professional Mode"))
+        if (ImGui.Button("Professional Mode", new Vector2(-1, 0))) OpenProfessional();
+
+        var anonymousMode = config.AnonymousMode;
+        if (ImGui.Checkbox("Anonymous Mode", ref anonymousMode))
         {
-            config.ShowProfessionalWindow = true;
+            config.AnonymousMode = anonymousMode;
             config.Save();
         }
-        HelpMarker("Open the detailed configuration and advanced tools window.");
+        HelpMarker("Hide every name and number on the HP bars, your own included.");
 
-        if (ImGui.Button("War Generator"))
-        {
-            config.ShowProfessionalWindow = true;
-            selectedTab = TabIndex("War Generator");
-            config.Save();
-        }
-        HelpMarker("Open the War Generator: build a battle, choose its rules, and save it as a profile.");
-
-        ImGui.Separator();
         vnavmeshIpc.RefreshStatus();
         if (vnavmeshIpc.IsAvailable)
             ImGui.TextColored(new Vector4(0f, 0.85f, 0f, 1f), "vnavmesh: active");
@@ -276,10 +283,38 @@ public partial class MainWindow : IDisposable
         ImGui.End();
     }
 
+    private bool revealProfessional;
+
+    private void OpenProfessional(string? tab = null)
+    {
+        if (tab != null) selectedTab = TabIndex(tab);
+        config.ShowProfessionalWindow = true;
+        config.Save();
+        revealProfessional = true;
+    }
+
+    private void DrawFastToolbarToggle()
+    {
+        var show = config.ShowFastCombatToolbar;
+        if (ImGui.Checkbox("Show Fast Combat Toolbar", ref show))
+        {
+            config.ShowFastCombatToolbar = show;
+            config.Save();
+        }
+        HelpMarker("Show the floating battle profile selector with Start, Reset, Stop and Bail.");
+    }
+
     public void DrawProfessional()
     {
         ImGui.SetNextWindowSize(new Vector2(560, 500), ImGuiCond.FirstUseEver);
         ImGui.SetNextWindowSizeConstraints(new Vector2(360, 240), new Vector2(float.MaxValue));
+        var reveal = revealProfessional;
+        revealProfessional = false;
+        if (reveal)
+        {
+            ImGui.SetNextWindowCollapsed(false, ImGuiCond.Always);
+            ImGui.SetNextWindowFocus();
+        }
         var showWindow = config.ShowProfessionalWindow;
         if (!ImGui.Begin("Combat Simulator - Professional Mode", ref showWindow))
         {
@@ -317,8 +352,13 @@ public partial class MainWindow : IDisposable
         {
             if (i == diagnoseIndex)
                 DrawDiagnoseSidebarEntry(i);
-            else if (ImGui.Selectable(TabNames[i], selectedTab == i))
-                selectedTab = i;
+            else
+            {
+                bool war = TabNames[i] is "War Selector" or "War Generator";
+                if (war) ImGui.PushStyleColor(ImGuiCol.Text, new Vector4(.38f, .76f, 1f, 1f));
+                if (ImGui.Selectable(TabNames[i], selectedTab == i)) selectedTab = i;
+                if (war) ImGui.PopStyleColor();
+            }
         }
         DrawDevSidebarEntry(ref selectedTab);
         ImGui.EndChild();
@@ -338,9 +378,10 @@ public partial class MainWindow : IDisposable
 
         // Right content panel
         ImGui.BeginChild("##content", new Vector2(0, contentHeight), true);
-        switch (selectedTab)
+        if (reveal) ImGui.SetScrollY(0);
+        switch (TabNames.ElementAtOrDefault(selectedTab))
         {
-            case 0: // Combat
+            case "Combat":
                 DrawSimulationSection();
                 DrawActionModeSection();
                 DrawEnemyTacticsSection();
@@ -352,7 +393,7 @@ public partial class MainWindow : IDisposable
                     ImGui.Unindent();
                 }
                 break;
-            case 1: // Effects
+            case "Effects":
                 DrawHitVfxSection();
                 DrawArrowImpactSection();
                 DrawSoundSection();
@@ -360,13 +401,14 @@ public partial class MainWindow : IDisposable
                 DrawExperimentalEffects();
                 DrawEnemyControlEntrySection();
                 break;
-            case 2: // Camera
+            case "Camera":
                 DrawActiveCamSection();
                 DrawDynamicCamSection();
                 DrawDuelCamSection();
+                DrawDeathCameraSection();
                 DrawCutsceneShotsSection();
                 break;
-            case 3: // Ragdoll
+            case "Ragdoll":
                 DrawRagdollSection();
                 DrawNpcCollisionSection();
                 DrawArmorDetachmentEntrySection();
@@ -378,20 +420,20 @@ public partial class MainWindow : IDisposable
                     ImGui.SetTooltip("Restore every option on this page to its default.\n" +
                                      "Leaves Enable Ragdoll and Detach armor alone: resetting them would switch the feature off.");
                 break;
-            case 4: // War Generator
+            case "War Generator":
                 DrawVirtualEnemiesTab();
                 break;
-            case 5: // Spectators (Experimental)
+            case "Spectators (Experimental)":
                 DrawSpectatorsTab();
                 break;
-            case 6: // Settings
+            case "Settings":
                 DrawGuiSettingsSection();
                 break;
-            case 7: // Diagnose
+            case "Diagnose":
                 DrawDiagnoseSection();
                 break;
-            case 8:
-                DrawSceneSettings();
+            case "War Selector":
+                DrawWarSelector();
                 break;
             default:
                 DrawDevTabContent(selectedTab);
@@ -489,6 +531,20 @@ public partial class MainWindow : IDisposable
         }
     }
 
+    internal Func<bool>? CanBailScene { get; set; }
+    internal Action? BailScene { get; set; }
+
+    private static bool FastButton(string label, Vector4 color, Vector2 size)
+    {
+        ImGui.PushStyleColor(ImGuiCol.Button, color);
+        ImGui.PushStyleColor(ImGuiCol.ButtonHovered, Vector4.Lerp(color, Vector4.One, .16f));
+        ImGui.PushStyleColor(ImGuiCol.ButtonActive, Vector4.Lerp(color, new Vector4(0, 0, 0, 1), .16f));
+        ImGui.PushStyleColor(ImGuiCol.Text, label == "Stop" ? new Vector4(.1f, .08f, .03f, 1) : Vector4.One);
+        bool clicked = ImGui.Button(label, size);
+        ImGui.PopStyleColor(4);
+        return clicked;
+    }
+
     private void DrawFastCombatPanel(bool compact)
     {
         var recipes = recipeBook.Recipes;
@@ -497,64 +553,29 @@ public partial class MainWindow : IDisposable
         if (!compact)
         {
             ImGui.TextUnformatted("Battle Profile");
-            HelpMarker("A battle profile sets up both sides in one click. Put your own together and save them in the War Generator tab of the settings window.");
+            HelpMarker(BuildActionModeQuickHelp());
         }
-
         DrawRecipeCombo("##CombatRecipe", compact ? 220f : -1f);
         if (!compact && ImGui.IsItemHovered())
             ImGui.SetTooltip("Choose the battle profile used by Start and Reset.");
 
         var recipe = recipes.Count > 0 ? recipes[selectedRecipeIndex] : null;
-
-        if (!compact)
-        {
-            ImGui.TextDisabled("Action combat");
-            HelpMarker(BuildActionModeQuickHelp());
-        }
-
-        if (compact)
-            ImGui.SameLine();
-
+        if (compact) ImGui.SameLine();
+        var size = new Vector2(compact ? 70f : (ImGui.GetContentRegionAvail().X - 3 * ImGui.GetStyle().ItemSpacing.X) / 4f, 0);
         using (ImRaii.Disabled(recipe == null))
         {
-            if (ImGui.Button("Start", compact ? new Vector2(70, 0) : new Vector2(110, 0)) && recipe != null)
-                StartRecipe(recipe);
+            if (ImGui.Button("Start", size) && recipe != null) StartRecipe(recipe);
         }
-        if (!compact)
-            HelpMarker("Stop any existing recipe battle, spawn the selected companions and virtual enemies, then start combat.");
-
         ImGui.SameLine();
-        if (ImGui.Button("Reset", compact ? new Vector2(70, 0) : new Vector2(110, 0)))
-            ResetFastCombat();
-        if (!compact)
-            HelpMarker("Reset the current combat state. Existing recipe companions are revived and virtual enemies are regenerated using the current setup.");
-
+        if (ImGui.Button("Reset", size)) ResetFastCombat();
         ImGui.SameLine();
-        var canRevive = combatEngine.IsActive && !combatEngine.State.PlayerState.IsAlive;
-        using (ImRaii.Disabled(!canRevive))
-        {
-            if (ImGui.Button("Revive", compact ? new Vector2(70, 0) : new Vector2(110, 0)) && canRevive)
-                combatEngine.RevivePlayerInPlace();
-        }
-        if (!compact)
-            HelpMarker("Revive the player in place when defeated, restoring HP/MP without resetting enemies or companions. Disabled while the player is alive.");
-
+        if (FastButton("Stop", new Vector4(.98f, .78f, .18f, 1), size)) StopFastCombat();
         ImGui.SameLine();
-        if (ImGui.Button("Stop", compact ? new Vector2(70, 0) : new Vector2(110, 0)))
-            StopFastCombat();
-        if (!compact)
-            HelpMarker("Stop combat and clear all recipe companions and virtual enemies.");
-
-        if (!compact)
-        {
-            var anonymousMode = config.AnonymousMode;
-            if (ImGui.Checkbox("Anonymous Mode", ref anonymousMode))
-            {
-                config.AnonymousMode = anonymousMode;
-                config.Save();
-            }
-            HelpMarker("Hide every name and number on the HP bars, your own included.");
-        }
+        var canBail = CanBailScene?.Invoke() == true;
+        using (ImRaii.Disabled(!canBail))
+            if (FastButton("Bail", new Vector4(.75f, .12f, .12f, 1), size) && canBail)
+                BailScene?.Invoke();
+        if (ImGui.IsItemHovered()) ImGui.SetTooltip("Stop the scene, return to the inn and disable Hyperborea.");
     }
 
     private string BuildActionModeQuickHelp()
@@ -608,12 +629,12 @@ public partial class MainWindow : IDisposable
     private const string EnemyLevelHelp =
         "Only the gap to your own level matters; your gear does not.\n" +
         "The gap counts as it does in the game: an enemy's HP and damage grow with what its level is worth against yours.\n" +
-        "Ten levels above you is roughly twice to three times as strong; a level 100 enemy against a level 15 character has hundreds of times the HP and kills in one hit.\n" +
+        "Above level 100, enemy HP and damage double every 50 levels, up to 4x at level 200.\n" +
         "Leave it on \"My level\" for an even fight.";
 
     // One strength dropdown and one level slider; returns true when either changed.
     private static bool DrawEnemyStrengthAndLevel(string id, string strengthLabel, string levelLabel, ref int strength, ref int level,
-        string strengthHelp = EnemyStrengthHelp, string levelHelp = EnemyLevelHelp)
+        string strengthHelp = EnemyStrengthHelp, string levelHelp = EnemyLevelHelp, int maxLevel = CombatBudgetModel.MaxEnemyLevel)
     {
         var changed = false;
         strength = Math.Clamp(strength, 0, CombatBudgetModel.StrengthChoices.Length - 1);
@@ -621,9 +642,9 @@ public partial class MainWindow : IDisposable
         changed |= ImGui.Combo($"{strengthLabel}##{id}", ref strength, CombatBudgetModel.StrengthChoices, CombatBudgetModel.StrengthChoices.Length);
         HelpMarker(strengthHelp);
 
-        level = Math.Clamp(level, 0, 100);
+        level = Math.Clamp(level, 0, maxLevel);
         ImGui.SetNextItemWidth(200);
-        changed |= ImGui.SliderInt($"{levelLabel}##{id}", ref level, 0, 100, level == 0 ? "My level" : "%d");
+        changed |= ImGui.SliderInt($"{levelLabel}##{id}", ref level, 0, maxLevel, level == 0 ? "My level" : "%d", ImGuiSliderFlags.AlwaysClamp);
         HelpMarker(levelHelp);
         return changed;
     }
@@ -771,9 +792,9 @@ public partial class MainWindow : IDisposable
         config.CombatCompanionMaxCount = Math.Min(CombatCompanionManager.MaxCompanionCap, TotalRequestedCompanions(recipe));
 
         npcSpawner.SpawnModeActive = true;
-        StartingQuestProfile = recipe.Quest != null;
+        StartingQuestBattle = recipe.Quest?.Battle ?? 0;
         try { combatEngine.StartSimulation(); }
-        finally { StartingQuestProfile = false; }
+        finally { StartingQuestBattle = 0; }
         var mapEnemySettings = BuildRecipeMapEnemySettings(recipe);
         mapEnemyController.SetRecipeSettings(mapEnemySettings);
 
@@ -1053,7 +1074,7 @@ public partial class MainWindow : IDisposable
         chatGui.Print("[CombatSim] Fast combat reset.");
     }
 
-    private void StopFastCombat(bool print = true)
+    internal void StopFastCombat(bool print = true)
     {
         combatEngine.StopSimulation();
         foreach (var npc in new List<SimulatedNpc>(npcSpawner.SpawnedNpcs))
@@ -1262,13 +1283,62 @@ public partial class MainWindow : IDisposable
     /// <summary>A label on its own line above the control it names (keeps narrow columns tidy).</summary>
     private static void WarLabel(string text) => ImGui.TextUnformatted(text);
 
-    private void DrawSceneSettings()
+    internal Action? DrawFightOnly { get; set; }
+
+    private void DrawWarSelector()
     {
         var enabled = config.ShowJournalBattleWindow;
         if (ImGui.Checkbox("Show battle window in The Unending Journey", ref enabled))
         {
             config.ShowJournalBattleWindow = enabled;
             config.Save();
+        }
+
+        ImGui.Spacing();
+        WarCard("Optional plugins", DrawScenePlugins);
+        if (DrawFightOnly != null) WarCard("Fight Only", DrawFightOnly);
+    }
+
+    private static void DrawScenePlugins()
+    {
+        var plugins = CombatSimulator.Core.Services.PluginInterface.InstalledPlugins;
+        var unit = ImGui.GetTextLineHeight();
+        ImGui.PushStyleVar(ImGuiStyleVar.CellPadding, new Vector2(unit * 0.5f, unit * 0.35f));
+        if (ImGui.BeginTable("##scenePlugins", 3, ImGuiTableFlags.RowBg | ImGuiTableFlags.BordersInnerV,
+                new Vector2(WarFill, 0)))
+        {
+            ImGui.TableSetupColumn("Plugin", ImGuiTableColumnFlags.WidthStretch, 1f);
+            ImGui.TableSetupColumn("Feature", ImGuiTableColumnFlags.WidthStretch, 1.4f);
+            ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthStretch, 1.15f);
+            ImGui.TableHeadersRow();
+            Row("Hyperborea", "Map loading");
+            Row("Brio", "Time and weather");
+            Row("Orchestrion", "Battle music");
+            ImGui.EndTable();
+        }
+        ImGui.PopStyleVar();
+
+        void Row(string name, string feature)
+        {
+            var plugin = plugins.FirstOrDefault(p => string.Equals(p.InternalName, name, StringComparison.OrdinalIgnoreCase));
+            var (status, color) = plugin?.IsLoaded switch
+            {
+                true => ("Loaded", new Vector4(0.39f, 0.88f, 0.64f, 1f)),
+                false => ("Not loaded", new Vector4(1f, 0.76f, 0.32f, 1f)),
+                null => ("Not installed", new Vector4(1f, 0.48f, 0.45f, 1f)),
+            };
+
+            ImGui.TableNextRow();
+            ImGui.TableNextColumn();
+            ImGui.TextUnformatted(name);
+            ImGui.TableNextColumn();
+            ImGui.TextWrapped(feature);
+            ImGui.TableNextColumn();
+            var pos = ImGui.GetCursorScreenPos() + new Vector2(unit * 0.25f, unit * 0.5f);
+            ImGui.GetWindowDrawList().AddCircleFilled(pos, unit * 0.2f, ImGui.GetColorU32(color));
+            ImGui.Dummy(new Vector2(unit * 0.5f, unit));
+            ImGui.SameLine();
+            ImGui.TextColored(color, status);
         }
     }
 
@@ -1631,7 +1701,7 @@ public partial class MainWindow : IDisposable
             var allyStrength = config.AllyStrength;
             var allyLevel = config.AllyLevel;
             if (DrawEnemyStrengthAndLevel("warAllies", "Strength", "Level", ref allyStrength, ref allyLevel,
-                    AllyStrengthHelp, AllyLevelHelp))
+                    AllyStrengthHelp, AllyLevelHelp, maxLevel: 100))
             {
                 config.AllyStrength = allyStrength;
                 config.AllyLevel = allyLevel;
@@ -2295,6 +2365,13 @@ public partial class MainWindow : IDisposable
         if (!ImGui.CollapsingHeader("Sound"))
             return;
 
+        var music = config.AutomaticBattleMusic;
+        if (ImGui.Checkbox("Automatic battle music", ref music))
+        {
+            config.AutomaticBattleMusic = music;
+            config.Save();
+        }
+        HelpMarker("Uses Orchestrion when available. Picks a quest or field battle track on engagement and releases it after combat.");
         var stopMusic = config.StopMusicWhileDown;
         if (ImGui.Checkbox("Stop music while you are down##sound", ref stopMusic))
         {
@@ -2313,6 +2390,7 @@ public partial class MainWindow : IDisposable
             if (ImGui.Checkbox("Action VFX", ref actionVfx))
             {
                 config.EnableCharacterVfx = config.EnableTargetVfx = actionVfx;
+                if (!actionVfx) animationController.RemoveAllActiveVfx();
                 config.Save();
             }
             HelpMarker("Spawn action effects: cast circles and caster effects, and impact effects on the target.");
@@ -2326,9 +2404,9 @@ public partial class MainWindow : IDisposable
                     config.OthersSkillEffects = others;
                     config.Save();
                 }
-                HelpMarker("Skill effects of allies and enemies. Your own, and anything that hits you, always show.\n" +
-                           "Limited: only those near the camera, and a few a second, so a big battle does not flash white.\n" +
-                           "None: only your own and those that hit you.");
+                HelpMarker("Applies to allies and enemies, including attacks that hit you.\n" +
+                           "Limited allows one particle every half-second within 20 m of the camera.\n" +
+                           "None hides their skill particles. Your own effects remain on.");
             }
 
             var spark = config.EnableHitVfx || config.EnableHitSparkVfx;
@@ -2945,13 +3023,7 @@ public partial class MainWindow : IDisposable
             }
             HelpMarker("Show a floating shortcuts bar for quick access to common actions.");
 
-            var showFastCombatToolbar = config.ShowFastCombatToolbar;
-            if (ImGui.Checkbox("Show Fast Combat Toolbar", ref showFastCombatToolbar))
-            {
-                config.ShowFastCombatToolbar = showFastCombatToolbar;
-                config.Save();
-            }
-            HelpMarker("Show a compact recipe selector with Start, Reset, and Stop controls.");
+            DrawFastToolbarToggle();
 
             var showDefeatPopup = config.ShowDefeatRevivePopup;
             if (ImGui.Checkbox("Show Defeat Revive Popup", ref showDefeatPopup))
@@ -3027,7 +3099,7 @@ public partial class MainWindow : IDisposable
         }
         HelpMarker("Game: the game's own camera.\n" +
                    "Follow bone: the camera tracks a bone of your character; you rotate and zoom freely.\n" +
-                   "Directed: the camera frames you over the shoulder in combat and composes a shot when you go down.\n" +
+                   "Directed: the camera frames you over the shoulder in combat.\n" +
                    "Duel: the camera frames you and one opponent together; made for one-on-one fights.");
 
         var directedOnBattle = config.DirectedCameraOnBattle;

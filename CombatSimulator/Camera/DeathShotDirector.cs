@@ -46,8 +46,7 @@ public readonly record struct DeathShotRequest(
 /// the player's hand moves while this owns the camera) is the shot's orbit, one to one. Nothing here or in the solver
 /// picks a side. The wheel is the shot's size; the pitch is the shot's.
 ///
-/// It runs in camera mode Duel only (<see cref="Tick"/>): there it takes over when the player goes down. In
-/// Directed mode the Directed camera has its own death framing and this does nothing. While Enemy Control's grab holds
+/// Directed and Duel share the same automatic death shot. While Enemy Control's grab holds
 /// the body (a carried corpse included) the solver is told, and frames it as a held body ("When grabbed").
 ///
 /// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
@@ -241,8 +240,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
     // Per frame
     // ------------------------------------------------------------------
 
-    /// <summary>Camera mode Duel: the only mode the automatic death shot runs in.</summary>
-    private bool DuelMode => config.EnableDuelCamera && !config.EnableActiveCamera && !config.EnableDynamicCamera;
+    private bool DeathCameraEnabled => config.EnableDeathCamera && !config.EnableActiveCamera &&
+        (config.EnableDynamicCamera || config.EnableDuelCamera);
 
     /// <summary>CombatEvents.BeforePlayerDeath: the player's death animation starts now, and with it the ragdoll is
     /// armed (when ragdolls are on). Until then a shot that already runs (the player has been down since the killing
@@ -263,7 +262,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     private void RememberAngle(string reason)
     {
         if (!haveDeathFacing && !haveShotAngle) return;
-        var store = reason is "simulation reset" or "no simulation" or "revived" or "not in Duel mode" or "a scene has the camera"
+        var store = reason is "simulation reset" or "no simulation" or "revived" or "death camera disabled" or "a scene has the camera"
             or "no longer wanted" or "unloaded" or "stopped";
         var discard = reason is "zone change" or "logged out" or "error" or "tick stalled" or "the body cannot be read" or "no player";
         if (!store && !discard) return;
@@ -295,7 +294,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
         grabYaw = turnedTotal = 0f;
     }
 
-    /// <summary>The Duel Camera header's "Forget angle": the next death shot stays where the camera is again.</summary>
+    /// <summary>The Death Camera header's "Forget angle": the next death shot stays where the camera is again.</summary>
     public void ForgetAngle()
     {
         config.DuelDeathShotAngle = null;
@@ -309,7 +308,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     public void OnSimulationReset() => Stop("simulation reset");
 
     /// <summary>
-    /// Every framework tick (before the coordinator applies): in Duel mode, with a simulation running and the player
+    /// Every framework tick (before the coordinator applies): in Directed or Duel, with a simulation running and the player
     /// down, the death shot runs; a player back on their feet gets the camera back over 0.3 s; anything else ends it
     /// at once.
     /// </summary>
@@ -323,9 +322,9 @@ public sealed unsafe class DeathShotDirector : IDisposable
             transitionChosen = false;
         }
         Advance(dt);
-        if (!DuelMode || !combatEngine.IsActive || sceneActive())
+        if (!DeathCameraEnabled || !combatEngine.IsActive || sceneActive())
         {
-            if (state is State.Running or State.Waiting) Stop(!DuelMode ? "not in Duel mode" : !combatEngine.IsActive ? "no simulation" : "a scene has the camera");
+            if (state is State.Running or State.Waiting) Stop(!DeathCameraEnabled ? "death camera disabled" : !combatEngine.IsActive ? "no simulation" : "a scene has the camera");
             failed = false;
             return;
         }

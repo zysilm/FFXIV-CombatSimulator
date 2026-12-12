@@ -5,7 +5,7 @@
 namespace CombatSimulator;
 
 /// <summary>Duel camera settings (docs/DUEL_CAMERA.md): the mode itself, its framing and distance, and the automatic
-/// death shot's options (docs/DEATH_SHOTS.md), which runs in this mode only.</summary>
+/// death shot options shared with Directed.</summary>
 public partial class Configuration
 {
     /// <summary>Camera mode "Duel": a two-shot of the player and one opponent while a simulation runs. Exclusive with
@@ -22,9 +22,9 @@ public partial class Configuration
     /// wheel still adjusts on top of it for the session.</summary>
     public int DuelCameraDistance { get; set; } = -5;
 
-    /// <summary>"Duel death shot": what the death shot frames and from how far and how low (the horizontal direction
-    /// is the player's own). (Named apart from the Directed camera's own "Death shot" option, which is its death
-    /// framing's angle.)</summary>
+    public bool EnableDeathCamera { get; set; } = true;
+
+    /// <summary>Shared death framing. Keep the existing Duel keys for saved preferences.</summary>
     public Camera.DeathShots.DeathShotProfile DuelDeathShot { get; set; } = Camera.DeathShots.DeathShotProfile.GroundLineClose;
 
     /// <summary>"Death transition": how the death shot keeps up with the falling body — its springs follow it
@@ -32,7 +32,7 @@ public partial class Configuration
     /// lens alone zoomed to fit the head to the knees (Zoom), or Follow's camera with that lens (Zoom follow). The saved numbers:
     /// Default 0, Follow 4, Zoom 5, Zoom follow 6. 1, 2 and 3 (Focused, Delayed, Focused (self), removed on 2026-12-06) are left as saved
     /// and read as Default (<see cref="Camera.DeathShots.DeathShotTransitions.Of"/>). Read at each death.</summary>
-    public Camera.DeathShots.DeathShotTransition DuelDeathShotTransition { get; set; } = Camera.DeathShots.DeathShotTransition.Follow;
+    public Camera.DeathShots.DeathShotTransition DuelDeathShotTransition { get; set; } = Camera.DeathShots.DeathShotTransition.ZoomFollow;
 
     /// <summary>"Allow below ground": the low shots keep their from-below placement on a body on the ground, with the
     /// eye under it looking up through the one-sided ground — the look of the old Death Cam with camera collision

@@ -508,7 +508,7 @@ public unsafe class AnimationController : IDisposable
     /// <summary>Spawn a one-shot hit spark on the struck target (reuses the configured HitVfxPath).</summary>
     public void SpawnHitSpark(nint targetAddress)
     {
-        if (targetAddress == nint.Zero || actorVfxCreate == null)
+        if (!config.EnableTargetVfx || targetAddress == nint.Zero || actorVfxCreate == null)
             return;
         var path = !string.IsNullOrWhiteSpace(config.HitVfxPath) ? config.HitVfxPath : HitVfxCandidates[0];
         var player = Core.Services.ObjectTable.LocalPlayer;
@@ -794,6 +794,8 @@ public unsafe class AnimationController : IDisposable
 
     public void RemoveAllActiveVfx()
     {
+        skillEffects.Reset();
+        pendingTargetVfx.Clear();
         pendingNpcTimelineVfx.Clear();
         for (var i = trackedActorVfx.Count - 1; i >= 0; i--)
             RemoveTrackedActorVfxAt(i);
@@ -813,7 +815,7 @@ public unsafe class AnimationController : IDisposable
     /// </summary>
     public bool PlayNpcCastVfx(SimulatedNpc npc, ActionData data)
     {
-        if (!config.EnableCharacterVfx)
+        if (!config.EnableCharacterVfx || config.OthersSkillEffects >= 2)
             return false;
         if (string.IsNullOrEmpty(data.CastVfxPath) && string.IsNullOrEmpty(data.StartVfxPath))
             return false;
@@ -828,12 +830,12 @@ public unsafe class AnimationController : IDisposable
             var ttl = ResolveVfxTtl(data.ActionId, VfxTtlFloorFor(data.DamageType));
 
             var spawned = false;
-            if (!string.IsNullOrEmpty(data.CastVfxPath))
+            if (!string.IsNullOrEmpty(data.CastVfxPath) && AllowSkillParticle(false, casterAddr))
             {
                 SpawnAndTrack(data.CastVfxPath, casterAddr, casterAddr, casterEntityId, ttl);
                 spawned = true;
             }
-            if (!string.IsNullOrEmpty(data.StartVfxPath))
+            if (!string.IsNullOrEmpty(data.StartVfxPath) && AllowSkillParticle(false, casterAddr))
             {
                 SpawnAndTrack(data.StartVfxPath, casterAddr, casterAddr, casterEntityId, ttl);
                 spawned = true;
@@ -896,6 +898,8 @@ public unsafe class AnimationController : IDisposable
 
             if (request.IsSourcePlayer)
                 PlayPlayerActionTimeline(request);
+            else if (!request.IsHostileSource && UseBasicFeedback(false))
+                PlaySkillMotion(request);
 
             if (!request.IsSourcePlayer && request.IsHostileSource)
             {
@@ -903,6 +907,8 @@ public unsafe class AnimationController : IDisposable
                 // weapon swing. Prefer an authored animation from their own mon_sp model family;
                 // retain a real action's exact family timeline when one is already known.
                 var playedModelAction = PlayNpcModelActionTimeline(request, modelCharaId, modelAction);
+                if (!playedModelAction && UseBasicFeedback(false) && IsHumanSkeletonCaster(request.SourceEntityId))
+                    PlaySkillMotion(request);
                 // The monster shot timeline only exists for monster skeletons. A Human-skeleton
                 // archer or gunner already animates through Receive (its weapon stance carries the
                 // shot and weaponskill motions); forcing the monster timeline on it played nothing
@@ -940,47 +946,26 @@ public unsafe class AnimationController : IDisposable
         return Vector3.DistanceSquared(view.Position, request.SourcePosition) > limit * limit;
     }
 
-    // "Limited" skill effects of others: those whose caster is within this of the camera, at most this
-    // many actions' effects a second (the player's own and those that strike the player always show).
-    private const float OthersVfxNearMeters = 20f;
-    private const int OthersVfxPerSecond = 4;
-    private readonly Queue<double> othersVfxTimes = new();
-    private readonly System.Diagnostics.Stopwatch othersVfxClock = System.Diagnostics.Stopwatch.StartNew();
+    private readonly SkillVfxPolicy skillEffects = new();
+    private bool UseBasicFeedback(bool player) => SkillVfxPolicy.UseBasicFeedback(
+        config.EnableCharacterVfx || config.EnableTargetVfx, player, config.OthersSkillEffects);
 
-    /// <summary>
-    /// Whether an action's effects are shown, by the "Others' skill effects" choice. The player's own
-    /// always are, and so are those that strike the player; the rest by the choice: all, a few of the
-    /// nearest, or none. In a melee of forty a screen of overlapping flashes hides the fight.
-    /// </summary>
-    private bool OthersVfxAllowed(ActionEffectRequest request)
+    private bool AllowSkillParticle(bool player, nint source)
     {
-        if (request.IsSourcePlayer || config.OthersSkillEffects <= 0)
-            return true;
-        var me = Core.Services.ObjectTable.LocalPlayer;
-        if (me != null)
-            foreach (var target in request.Targets)
-                if ((uint)target.TargetId == me.EntityId)
-                    return true;
-        if (config.OthersSkillEffects >= 2)
-            return false;
-
-        if (Camera.GameCameraView.TryRead(out var view) &&
-            Vector3.DistanceSquared(view.Position, request.SourcePosition) > OthersVfxNearMeters * OthersVfxNearMeters)
-            return false;
-        var now = othersVfxClock.Elapsed.TotalSeconds;
-        while (othersVfxTimes.Count > 0 && now - othersVfxTimes.Peek() > 1.0)
-            othersVfxTimes.Dequeue();
-        if (othersVfxTimes.Count >= OthersVfxPerSecond)
-            return false;
-        othersVfxTimes.Enqueue(now);
-        return true;
+        if (source == 0) return false;
+        var near = true;
+        if (!player && config.OthersSkillEffects == 1)
+            near = Camera.GameCameraView.TryRead(out var view) &&
+                Vector3.DistanceSquared(view.Position, ((GameObject*)source)->Position) <= 20f * 20f;
+        return skillEffects.Allow(config.EnableCharacterVfx || config.EnableTargetVfx,
+            player, config.OthersSkillEffects, near, Environment.TickCount64);
     }
 
     private void SpawnActionVfx(ActionEffectRequest request)
     {
         if (actorVfxCreate == null) return;
         if (IsBeyondVfxCull(request)) return;
-        if (!OthersVfxAllowed(request)) return;
+        if (!request.IsSourcePlayer && config.OthersSkillEffects >= 2) return;
 
         try
         {
@@ -1006,13 +991,13 @@ public unsafe class AnimationController : IDisposable
                     request.AttackStyle == NpcAttackStyle.Magic ? SpellVfxTtl : PhysicalVfxTtl);
 
                 if (!request.SuppressCastVfx && !string.IsNullOrEmpty(request.CastVfxPath))
-                    SpawnAndTrack(request.CastVfxPath, casterAddr, orientAddr, casterEntityId, ttl);
+                    if (AllowSkillParticle(request.IsSourcePlayer, casterAddr)) SpawnAndTrack(request.CastVfxPath, casterAddr, orientAddr, casterEntityId, ttl);
 
                 if (!request.SuppressCastVfx && !string.IsNullOrEmpty(request.StartVfxPath))
-                    SpawnAndTrack(request.StartVfxPath, casterAddr, orientAddr, casterEntityId, ttl);
+                    if (AllowSkillParticle(request.IsSourcePlayer, casterAddr)) SpawnAndTrack(request.StartVfxPath, casterAddr, orientAddr, casterEntityId, ttl);
 
                 foreach (var path in request.CasterVfxPaths)
-                    SpawnAndTrack(path, casterAddr, orientAddr, casterEntityId, ttl);
+                    if (AllowSkillParticle(request.IsSourcePlayer, casterAddr)) SpawnAndTrack(path, casterAddr, orientAddr, casterEntityId, ttl);
             }
 
             // Spawn target VFX (hit/impact effects from ActionTimelineHit TMB)
@@ -1052,21 +1037,25 @@ public unsafe class AnimationController : IDisposable
 
     private void PlayPlayerActionTimeline(ActionEffectRequest request)
     {
-        if (request.AttackStyle != NpcAttackStyle.Magic && !request.IsRanged)
+        if (!UseBasicFeedback(true) && request.AttackStyle != NpcAttackStyle.Magic && !request.IsRanged)
             return;
 
+        PlaySkillMotion(request);
+    }
+
+    private void PlaySkillMotion(ActionEffectRequest request)
+    {
+        if (request.ActionId is 7 or 8 && UseBasicFeedback(request.IsSourcePlayer)) return;
         var timelineId = request.AnimationEndTimelineId != 0
             ? request.AnimationEndTimelineId
             : request.AnimationStartTimelineId;
         if (timelineId == 0)
             return;
 
-        var player = Core.Services.ObjectTable.LocalPlayer;
-        if (player == null)
-            return;
-
+        var caster = FindCharacter(request.SourceEntityId, request.IsSourcePlayer);
+        if (caster == null) return;
         var targetObjId = request.Targets.Count > 0 ? request.Targets[0].TargetId : 0;
-        emotePlayer.PlayOneShot((Character*)player.Address, timelineId, targetObjId);
+        emotePlayer.PlayOneShot(caster, timelineId, targetObjId);
     }
 
     /// <summary>
@@ -1112,6 +1101,7 @@ public unsafe class AnimationController : IDisposable
             : (request.IsSourcePlayer && config.EnableHitFeedback) ? MathF.Max(0f, config.HitFeedbackDelay) : 0f;
         if (delay <= 0.001f)
         {
+            if (!AllowSkillParticle(request.IsSourcePlayer, casterAddrNow)) return;
             SpawnAndTrack(path, casterAddrNow, targetAddrNow, targetEntityId, UntrackedVfxTtl);
             return;
         }
@@ -1141,6 +1131,7 @@ public unsafe class AnimationController : IDisposable
             if (tAddr == 0)
                 continue;
             var (cAddr, _) = ResolveActorAddress(p.CasterEntityId, p.CasterIsPlayer);
+            if (!config.EnableTargetVfx || !AllowSkillParticle(p.CasterIsPlayer, cAddr)) continue;
             SpawnAndTrack(p.Path, cAddr, tAddr, tId, UntrackedVfxTtl);
         }
     }
@@ -1316,7 +1307,9 @@ public unsafe class AnimationController : IDisposable
 
             // Fill header
             var seq = globalSequence++;
-            var actionId = ResolveAutoAttackActionId(casterPtr, request.ActionId);
+            // Receive also plays the native skill. Keep its damage feedback, but play
+            // the authored motion separately when its particles are restricted.
+            var actionId = ResolveAutoAttackActionId(casterPtr, UseBasicFeedback(request.IsSourcePlayer) ? 7u : request.ActionId);
             headerPtr->AnimationTargetId = request.Targets[0].TargetId;
             headerPtr->ActionId = actionId;
             headerPtr->GlobalSequence = seq;
@@ -1539,7 +1532,7 @@ public unsafe class AnimationController : IDisposable
 
         // This track remains authoritative even when VFX are disabled, unavailable, or culled:
         // those settings must not make the unrelated simulator Action VFX appear in its place.
-        if (actorVfxCreate == null || IsNpcTimelineVfxCulled(sourceEntityId))
+        if (config.OthersSkillEffects >= 2 || actorVfxCreate == null || IsNpcTimelineVfxCulled(sourceEntityId))
             return true;
 
         foreach (var timelineEvent in track)
@@ -1625,6 +1618,7 @@ public unsafe class AnimationController : IDisposable
             target = source;
         }
 
+        if (!ShouldPlayNpcTimelineVfx(pending.Role) || !AllowSkillParticle(false, (nint)source)) return;
         SpawnAndTrack(
             pending.Path,
             (nint)source,
@@ -2232,9 +2226,9 @@ public unsafe class AnimationController : IDisposable
         if (casterPtr == null) return false;
 
         var modelCharaId = casterPtr->ModelContainer.ModelCharaId;
+        ushort preferredTimeline = 0;
         if (modelCharaId > 0)
         {
-            ushort preferredTimeline = 0;
             var action = dataManager.GetExcelSheet<Lumina.Excel.Sheets.Action>()
                 ?.GetRowOrDefault(actionId == 0 ? 7u : actionId);
             if (action != null && action.Value.AnimationEnd.RowId <= ushort.MaxValue)
@@ -2274,7 +2268,7 @@ public unsafe class AnimationController : IDisposable
             NativeMemory.Clear(effectsPtr,   (nuint)effectsSize);
             NativeMemory.Clear(targetIdsPtr, (nuint)idsSize);
 
-            var aid = ResolveAutoAttackActionId(casterPtr, actionId == 0 ? 7u : actionId);
+            var aid = ResolveAutoAttackActionId(casterPtr, actionId == 0 || UseBasicFeedback(false) ? 7u : actionId);
             headerPtr->AnimationTargetId  = 0xE0000000UL;
             headerPtr->ActionId           = aid;
             headerPtr->GlobalSequence     = globalSequence++;
@@ -2291,6 +2285,8 @@ public unsafe class AnimationController : IDisposable
             ActionEffectHandler.Receive(
                 npc.SimulatedEntityId, casterPtr, &casterPos,
                 headerPtr, effectsPtr, targetIdsPtr);
+            if (aid != actionId && preferredTimeline != 0 && NpcWeaponClassifier.IsHumanSkeleton(casterPtr))
+                emotePlayer.PlayOneShot(casterPtr, preferredTimeline, targetEntityId);
             return true;
         }
         catch (Exception ex)
@@ -2326,6 +2322,13 @@ public unsafe class AnimationController : IDisposable
         var player = Core.Services.ObjectTable.LocalPlayer;
         if (player == null || player.Address == nint.Zero) return;
         var casterPtr = (Character*)player.Address;
+        if (UseBasicFeedback(true) && actionId > 8 &&
+            dataManager.GetExcelSheet<Lumina.Excel.Sheets.Action>().GetRowOrDefault(actionId) is { } skill &&
+            skill.AnimationEnd.RowId is > 0 and <= ushort.MaxValue)
+        {
+            emotePlayer.PlayOneShot(casterPtr, (ushort)skill.AnimationEnd.RowId);
+            return;
+        }
 
         var headerSize   = sizeof(ActionEffectHandler.Header);
         var effectsSize  = sizeof(ActionEffectHandler.TargetEffects);
@@ -2341,7 +2344,7 @@ public unsafe class AnimationController : IDisposable
             NativeMemory.Clear(effectsPtr,   (nuint)effectsSize);
             NativeMemory.Clear(targetIdsPtr, (nuint)idsSize);
 
-            var aid = ResolveAutoAttackActionId(casterPtr, actionId == 0 ? 7u : actionId);
+            var aid = ResolveAutoAttackActionId(casterPtr, actionId == 0 || UseBasicFeedback(true) ? 7u : actionId);
             headerPtr->AnimationTargetId  = 0xE0000000UL;
             headerPtr->ActionId           = aid;
             headerPtr->GlobalSequence     = globalSequence++;
@@ -2384,7 +2387,7 @@ public unsafe class AnimationController : IDisposable
     /// </summary>
     public void SpawnHitVfxOnActor(nint actorAddress)
     {
-        if (actorVfxCreate == null || actorAddress == nint.Zero) return;
+        if (!config.EnableTargetVfx || !config.EnableHitVfx || actorVfxCreate == null || actorAddress == nint.Zero) return;
 
         try
         {
