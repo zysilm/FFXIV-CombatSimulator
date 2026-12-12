@@ -41,6 +41,14 @@ public sealed class NpcTimelineVfxTrackProvider
     private readonly IPluginLog log;
     private readonly Dictionary<string, NpcTimelineVfxEvent[]> trackCache =
         new(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, int> strikeFrames = new(StringComparer.OrdinalIgnoreCase);
+
+    internal int StrikeFrame(string tmbPath)
+    {
+        GetTrack(tmbPath);
+        return strikeFrames.GetValueOrDefault(tmbPath);
+    }
+
     private readonly Dictionary<string, NpcTimelineVfxRole> roleCache =
         new(StringComparer.OrdinalIgnoreCase);
 
@@ -76,17 +84,21 @@ public sealed class NpcTimelineVfxTrackProvider
             if (itemCount <= 0)
                 return Array.Empty<NpcTimelineVfxEvent>();
 
+            var timing = new NpcStrikeTiming();
             var events = new List<NpcTimelineVfxEvent>();
             var offset = 12;
-            for (var itemIndex = 0; itemIndex < itemCount && offset + 12 <= data.Length; itemIndex++)
+            for (var itemIndex = 0; itemIndex < itemCount; itemIndex++)
             {
+                if (offset > data.Length - 8) { timing.Reject(); break; }
                 var size = ReadInt32(data, offset + 4);
-                if (size < 8 || offset + size > data.Length)
-                    break;
+                if (size < 8 || size > data.Length - offset) { timing.Reject(); break; }
+
+                if (HasMagic(data, offset, "C011") && size == 20 && ReadInt32(data, offset + 12) == 1)
+                    timing.FlyText(ReadInt16(data, offset + 10));
 
                 var isVfx = HasMagic(data, offset, "C012");
                 var isAsyncVfx = HasMagic(data, offset, "C173");
-                if ((isVfx || isAsyncVfx) && offset + 24 <= data.Length)
+                if ((isVfx || isAsyncVfx) && size >= 24)
                 {
                     var frame = Math.Max(0, (int)ReadInt16(data, offset + 10));
                     var durationFrames = isVfx ? Math.Max(0, ReadInt32(data, offset + 12)) : 0;
@@ -96,6 +108,8 @@ public sealed class NpcTimelineVfxTrackProvider
                     if (path != null)
                     {
                         var role = ResolveRole(path);
+                        if ((role & NpcTimelineVfxRole.Projectile) != 0) timing.Reject();
+                        if ((role & NpcTimelineVfxRole.Impact) != 0) timing.Impact(frame);
                         var lifetime = Math.Clamp(
                             durationFrames / FramesPerSecond + LifetimeGraceSeconds,
                             MinimumLifetimeSeconds,
@@ -111,6 +125,8 @@ public sealed class NpcTimelineVfxTrackProvider
                 offset += size;
             }
 
+            if (timing.Frame > 0) strikeFrames[tmbPath] = timing.Frame;
+            log.Debug($"NPC strike timing: {tmbPath} frame={timing.Frame} (0=fallback)");
             if (events.Count == 0)
                 return Array.Empty<NpcTimelineVfxEvent>();
 

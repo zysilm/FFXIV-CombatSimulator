@@ -25,12 +25,7 @@ public sealed class TelegraphedAttackExecutor : IAttackExecutor
 
     public bool Execute(SimulatedNpc source, in NpcAttackRequest req)
     {
-        var windup = MathF.Max(0.01f, config.ActionWindupSeconds);
-        var leadIn = MathF.Max(0f, req.CastTime - windup);
-        var total = leadIn + windup;
-
-        source.State.AnimationLock = MathF.Max(source.State.AnimationLock, total);
-        telegraphs.Spawn(source, req, windup, leadIn);
+        telegraphs.Spawn(source, req, config.ActionWindupSeconds);
         return true;
     }
 }

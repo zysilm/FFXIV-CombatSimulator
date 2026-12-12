@@ -42,6 +42,7 @@ public sealed class ActiveTelegraph
     public float RecoveryRemaining;
     public bool TargetIsPlayer;
     public TelegraphOutcome Outcome;
+    internal NpcModelActionSelection? PreparedSwing;
     public bool WindupAnimationPlayed;
     /// <summary>Action row that authored the selected model-family windup; used only for VFX.</summary>
     public uint ModelVfxActionId;
@@ -103,20 +104,27 @@ public sealed class TelegraphSystem
         this.markers = markers;
     }
 
-    public void Spawn(SimulatedNpc source, in NpcAttackRequest req, float windup, float leadIn = 0f)
+    public void Spawn(SimulatedNpc source, in NpcAttackRequest req, float defaultWindup)
     {
         var target = combatEngine.State.GetEntity(req.TargetId);
         if (target == null || !target.IsAlive)
             return;
 
-        var normalizedLeadIn = MathF.Max(0f, leadIn);
+        // Select once before scheduling, including when playback waits for a cast.
+        NpcModelActionSelection? prepared = null;
+        int frame = 0;
+        if (config.ActionEnemyWindupSwing && (req.Style == NpcAttackStyle.Melee ||
+            (req.IsAutoAttack && req.Style == NpcAttackStyle.Auto)))
+            prepared = animationController.PrepareWindup(source, req.ActionId, out frame);
+        var (windup, normalizedLeadIn) = NpcStrikeTiming.Plan(frame, defaultWindup, req.CastTime);
+        source.State.AnimationLock = MathF.Max(source.State.AnimationLock, normalizedLeadIn + windup);
         var windupAnimationPlayed = false;
         var modelVfxActionId = 0u;
         var modelTimelineOwnsVfx = false;
         if (normalizedLeadIn <= 0f)
             windupAnimationPlayed = TryPlayWindupAnimation(
                 source,
-                req,
+                req, prepared,
                 out modelVfxActionId,
                 out modelTimelineOwnsVfx);
 
@@ -155,11 +163,12 @@ public sealed class TelegraphSystem
             AnchorPos = combatEngine.GetSimulatedEntityPosition(target),
             Radius = req.Radius > 0 ? req.Radius : MeleeStrikeRadius,
             LeadInTotal = normalizedLeadIn,
-            LeadInElapsed = normalizedLeadIn <= 0f ? 0f : 0f,
+            LeadInElapsed = 0f,
             WindupTotal = MathF.Max(0.01f, windup),
             WindupElapsed = 0f,
             TargetIsPlayer = target.IsPlayer,
             Outcome = TelegraphOutcome.Pending,
+            PreparedSwing = prepared,
             WindupAnimationPlayed = windupAnimationPlayed,
             ModelVfxActionId = modelVfxActionId,
             ModelTimelineOwnsVfx = modelTimelineOwnsVfx,
@@ -202,7 +211,7 @@ public sealed class TelegraphSystem
                 if (!t.WindupAnimationPlayed)
                     t.WindupAnimationPlayed = TryPlayWindupAnimation(
                         t.Source,
-                        t.Request,
+                        t.Request, t.PreparedSwing,
                         out t.ModelVfxActionId,
                         out t.ModelTimelineOwnsVfx);
                 if (windupDt <= 0f)
@@ -360,6 +369,7 @@ public sealed class TelegraphSystem
     private bool TryPlayWindupAnimation(
         SimulatedNpc source,
         in NpcAttackRequest req,
+        NpcModelActionSelection? prepared,
         out uint modelVfxActionId,
         out bool modelTimelineOwnsVfx)
     {
@@ -376,7 +386,7 @@ public sealed class TelegraphSystem
                    req.ActionId,
                    req.TargetId <= uint.MaxValue ? (uint)req.TargetId : 0,
                    out modelVfxActionId,
-                   out modelTimelineOwnsVfx);
+                   out modelTimelineOwnsVfx, prepared);
     }
 
     private void Finish(ActiveTelegraph t, TelegraphOutcome outcome)

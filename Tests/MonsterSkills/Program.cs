@@ -1,10 +1,38 @@
 using System.Numerics;
+using CombatSimulator.Animation;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 
 // Offline checks for enemy-skill geometry. Each section names the production rule it pins.
 int checks = 0;
 void Check(bool ok, string message) { checks++; if (!ok) throw new Exception(message); }
+
+var timing = new NpcStrikeTiming();
+Check(timing.Frame == 0, "missing cue");
+timing.FlyText(20);
+Check(timing.Frame == 20, "single fly text");
+timing.Impact(19);
+Check(timing.Frame == 19, "corroborating target effect");
+timing.Impact(19);
+Check(timing.Frame == 19, "same-frame duplicate");
+timing.Impact(23);
+Check(timing.Frame == 0, "multiple impacts");
+timing = default;
+timing.FlyText(21);
+timing.Impact(11);
+Check(timing.Frame == 0, "conflicting cues");
+timing = default;
+timing.FlyText(20);
+timing.Reject();
+Check(timing.Frame == 0, "projectile");
+timing = default;
+timing.FlyText(15);
+timing.FlyText(25);
+Check(timing.Frame == 0, "multi-hit");
+foreach (int frame in new[] { 0, 8, 46 })
+    Check(NpcStrikeTiming.Plan(frame, .39f, 0) == (.39f, 0f), "fallback");
+Check(NpcStrikeTiming.Plan(30, .39f, 3) == (1f, 2f), "cast duration preserved");
+Check(NpcStrikeTiming.Plan(30, .39f, .5f) == (1f, 0f), "swing cannot land before cue");
 
 // ---- CastType mapping (measured on the Action sheet; see CastTypeMapping doc) ----
 Check(CastTypeMapping.Map(1, 3, true) == AoeShape.Single, "1 single");

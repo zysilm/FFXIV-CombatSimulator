@@ -2208,6 +2208,29 @@ public unsafe class AnimationController : IDisposable
             out _);
     }
 
+    private ushort PreferredWindup(uint actionId)
+    {
+        var action = dataManager.GetExcelSheet<Lumina.Excel.Sheets.Action>()
+            ?.GetRowOrDefault(actionId == 0 ? 7u : actionId);
+        return action != null && action.Value.AnimationEnd.RowId <= ushort.MaxValue
+            ? (ushort)action.Value.AnimationEnd.RowId : (ushort)0;
+    }
+
+    private NpcModelActionSelection SelectWindup(uint model, uint actionId)
+        => npcModelActionTimelines.SelectAction(model, PreferredWindup(actionId), actionId);
+
+    internal NpcModelActionSelection PrepareWindup(SimulatedNpc npc, uint actionId, out int frame)
+    {
+        frame = 0;
+        var actor = FindCharacter(npc.SimulatedEntityId, isPlayer: false);
+        if (actor == null || actor->ModelContainer.ModelCharaId <= 0) return default;
+        var model = (uint)actor->ModelContainer.ModelCharaId;
+        var selection = SelectWindup(model, actionId);
+        if (selection.TimelineId != 0 && npcModelActionTimelines.ResolveTmbPath(model, selection.TimelineId) is { } path)
+            frame = npcTimelineVfxTracks.StrikeFrame(path);
+        return selection;
+    }
+
     /// <summary>
     /// Plays a selected model-family windup toward the supplied target and reports whether that
     /// timeline has taken ownership of VFX playback. The ownership flag lets the strike suppress
@@ -2218,7 +2241,8 @@ public unsafe class AnimationController : IDisposable
         uint actionId,
         uint targetEntityId,
         out uint modelVfxActionId,
-        out bool modelTimelineOwnsVfx)
+        out bool modelTimelineOwnsVfx,
+        NpcModelActionSelection? prepared = null)
     {
         modelVfxActionId = 0;
         modelTimelineOwnsVfx = false;
@@ -2226,18 +2250,9 @@ public unsafe class AnimationController : IDisposable
         if (casterPtr == null) return false;
 
         var modelCharaId = casterPtr->ModelContainer.ModelCharaId;
-        ushort preferredTimeline = 0;
         if (modelCharaId > 0)
         {
-            var action = dataManager.GetExcelSheet<Lumina.Excel.Sheets.Action>()
-                ?.GetRowOrDefault(actionId == 0 ? 7u : actionId);
-            if (action != null && action.Value.AnimationEnd.RowId <= ushort.MaxValue)
-                preferredTimeline = (ushort)action.Value.AnimationEnd.RowId;
-
-            var modelAction = npcModelActionTimelines.SelectAction(
-                (uint)modelCharaId,
-                preferredTimeline,
-                actionId);
+            var modelAction = prepared ?? SelectWindup((uint)modelCharaId, actionId);
             if (modelAction.TimelineId != 0)
             {
                 emotePlayer.PlayOneShot(casterPtr, modelAction.TimelineId, targetEntityId);
@@ -2285,7 +2300,8 @@ public unsafe class AnimationController : IDisposable
             ActionEffectHandler.Receive(
                 npc.SimulatedEntityId, casterPtr, &casterPos,
                 headerPtr, effectsPtr, targetIdsPtr);
-            if (aid != actionId && preferredTimeline != 0 && NpcWeaponClassifier.IsHumanSkeleton(casterPtr))
+            var preferredTimeline = modelCharaId > 0 && aid != actionId ? PreferredWindup(actionId) : (ushort)0;
+            if (preferredTimeline != 0 && NpcWeaponClassifier.IsHumanSkeleton(casterPtr))
                 emotePlayer.PlayOneShot(casterPtr, preferredTimeline, targetEntityId);
             return true;
         }

@@ -536,8 +536,7 @@ public partial class Configuration : IPluginConfiguration
     [JsonIgnore] public float TelegraphAlpha => 0.45f;
     public float TelegraphThickness { get; set; } = 3.0f;
 
-    // Action Mode windup: the strike resolves this long after the telegraph appears, so it's
-    // the time the player has to react, and the duration of the osu-style approach circle.
+    // Fallback windup when the selected melee animation has no usable strike cue.
     [JsonIgnore] public float ActionWindupSeconds => new[] { 0.6f, 0.39f, 0.3f }[ActionDifficultyIndex];
 
     // Play a wind-up swing on the enemy when the telegraph starts so the windup has body
