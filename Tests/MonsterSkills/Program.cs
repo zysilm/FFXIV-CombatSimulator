@@ -34,6 +34,24 @@ foreach (int frame in new[] { 0, 8, 46 })
 Check(NpcStrikeTiming.Plan(30, .39f, 3) == (1f, 2f), "cast duration preserved");
 Check(NpcStrikeTiming.Plan(30, .39f, .5f) == (1f, 0f), "swing cannot land before cue");
 
+timing = default;
+timing.FlyText(26);
+timing.Impact(24);
+timing.Impact(9);
+timing.Impact(24);
+timing.Attack(8);
+Check(timing.Contacts().Length == 0, "uncorroborated second effect");
+timing.Attack(24);
+Check(timing.Contacts().SequenceEqual(new[] { 9, 24 }), "ordered distinct contacts");
+timing.Reject();
+Check(timing.Contacts().Length == 0, "reject projectile chain");
+const string rush = "chara/action/mon_sp/m0057/mon_sp006.tmb";
+Check(NpcMotionCues.Lookup(rush, 0xC3EB09C7).SequenceEqual(new[] { 16, 30, 70 }), "rush");
+Check(NpcMotionCues.Lookup(rush, 1).Length == 0, "changed timeline");
+Check(NpcStrikeTiming.Plan(30, .39f, 3, 2) == (1f, 2.5f), "fast animation");
+Check(NpcStrikeTiming.Plan(60, .39f, 5, .5f, true) == (2f, 1f), "slow special");
+Check(NpcStrikeTiming.Rate(0) == 0 && NpcStrikeTiming.Rate(float.NaN) == 1, "hitstop and invalid rate");
+
 // ---- CastType mapping (measured on the Action sheet; see CastTypeMapping doc) ----
 Check(CastTypeMapping.Map(1, 3, true) == AoeShape.Single, "1 single");
 Check(CastTypeMapping.Map(2, 25, true) == AoeShape.Circle, "aimed type 2 (Fire II) is target-centred");

@@ -535,9 +535,10 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         uint modelVfxActionId = 0,
         bool modelTimelineOwnsVfx = false,
         TelegraphShape? area = null,
-        ulong excludeTargetId = 0)
+        ulong excludeTargetId = 0,
+        NpcStrikeBudget? burst = null)
         => settlement.ProcessNpcAction(npc, actionId, targetId, potency, attackStyle, radius,
-            suppressCasterActionEffect, suppressCastVfx, modelVfxActionId, modelTimelineOwnsVfx, area, excludeTargetId);
+            suppressCasterActionEffect, suppressCastVfx, modelVfxActionId, modelTimelineOwnsVfx, area, excludeTargetId, burst);
 
     /// <summary>An ally's attack lands (see <see cref="HitSettlement"/>).</summary>
     public SimulatedActionResult ProcessCompanionAction(

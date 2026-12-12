@@ -15,6 +15,7 @@ public sealed class EnemyAreaMarker
     public uint SourceSimId;
     public uint ActionId;
     public TelegraphShape Shape;
+    internal ActiveTelegraph? Telegraph;
     public float Elapsed;
     public float Duration;
     /// <summary>Optional liveness check (e.g. "still casting this action"); false removes the marker.</summary>
@@ -40,7 +41,7 @@ public sealed class EnemyAreaMarkers
     /// <summary>Raised when a marker leaves the list (resolve, cancel, expiry or clear).</summary>
     public event Action<EnemyAreaMarker>? Removing;
 
-    public int Add(uint sourceSimId, uint actionId, in TelegraphShape shape, float duration, Func<bool>? stillValid = null)
+    public int Add(uint sourceSimId, uint actionId, in TelegraphShape shape, float duration, Func<bool>? stillValid = null, ActiveTelegraph? telegraph = null)
     {
         var marker = new EnemyAreaMarker
         {
@@ -50,6 +51,7 @@ public sealed class EnemyAreaMarkers
             Shape = shape,
             Duration = MathF.Max(0.01f, duration),
             StillValid = stillValid,
+            Telegraph = telegraph,
         };
         markers.Add(marker);
         Added?.Invoke(marker);
@@ -84,6 +86,11 @@ public sealed class EnemyAreaMarkers
         for (var i = markers.Count - 1; i >= 0; i--)
         {
             var m = markers[i];
+            if (m.Telegraph is { } t)
+            {
+                m.Elapsed = MathF.Min(m.Duration, t.LeadInElapsed + t.WindupElapsed);
+                continue;
+            }
             m.Elapsed += dt;
             var invalid = false;
             try { invalid = m.StillValid != null && !m.StillValid(); }

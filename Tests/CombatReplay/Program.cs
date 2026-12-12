@@ -5,6 +5,22 @@ using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 
+{
+    int rolls = 0;
+    DamageResult Roll() => new() { Damage = 101, IsCritical = true, IsDirectHit = true };
+    var burst = new NpcStrikeBudget(3);
+    int all = 0, partial = 0;
+    for (int i = 0; i < 3; i++)
+    {
+        burst.Index = i;
+        var hit = burst.Share(1, () => { rolls++; return Roll(); });
+        if (!hit.IsCritical || !hit.IsDirectHit) throw new Exception("Lost hit flags");
+        all += hit.Damage;
+        if (i != 1) partial += burst.Share(2, () => { rolls++; return Roll(); }).Damage;
+    }
+    if (rolls != 2 || all != 101 || partial != 67) throw new Exception("Burst damage budget");
+}
+
 // Fixed-seed decision replay (docs/PLUGIN_ARCHITECTURE.md §8.1), the part the extracted pure code allows
 // at refactor stage B1. See README.md.
 //

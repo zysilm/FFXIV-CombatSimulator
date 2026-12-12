@@ -109,6 +109,28 @@ internal interface IHitSettlementHost
     void PlayHitReactionOnTarget(SimulatedEntityState target, bool isDamage, bool includePlayer);
 }
 
+/// <summary>One roll per target per swing. A missed share is forfeited.</summary>
+public sealed class NpcStrikeBudget
+{
+    private readonly Dictionary<uint, DamageResult> rolls = new();
+    private readonly int count;
+    internal int Index { get; set; }
+    internal NpcStrikeBudget(int count) => this.count = count;
+
+    internal DamageResult Share(uint id, Func<DamageResult> roll)
+    {
+        if (!rolls.TryGetValue(id, out var full))
+            rolls[id] = full = roll();
+        return new DamageResult
+        {
+            Damage = full.Damage / count + (Index < full.Damage % count ? 1 : 0),
+            IsCritical = full.IsCritical,
+            IsDirectHit = full.IsDirectHit,
+            DamageType = full.DamageType,
+        };
+    }
+}
+
 /// <summary>
 /// How an attack lands, for both sides (refactor stage B6: the engine's two paths, one for an enemy's attack
 /// and one for an ally's, made one, the differences being the side's <see cref="HitSide"/>): the damage,
@@ -170,9 +192,10 @@ internal sealed class HitSettlement
         uint modelVfxActionId = 0,
         bool modelTimelineOwnsVfx = false,
         TelegraphShape? area = null,
-        ulong excludeTargetId = 0)
+        ulong excludeTargetId = 0,
+        NpcStrikeBudget? burst = null)
         => Settle(HitSide.Enemy, npc, null, targetId, actionId, potency, attackStyle, radius,
-            suppressCasterActionEffect, suppressCastVfx, modelVfxActionId, modelTimelineOwnsVfx, area, excludeTargetId);
+            suppressCasterActionEffect, suppressCastVfx, modelVfxActionId, modelTimelineOwnsVfx, area, excludeTargetId, burst);
 
     /// <summary>An ally's attack on an enemy.</summary>
     public SimulatedActionResult ProcessCompanionAction(
@@ -204,7 +227,8 @@ internal sealed class HitSettlement
         uint modelVfxActionId,
         bool modelTimelineOwnsVfx,
         TelegraphShape? area,
-        ulong excludeTargetId)
+        ulong excludeTargetId,
+        NpcStrikeBudget? burst = null)
     {
         var result = new SimulatedActionResult
         {
@@ -262,13 +286,15 @@ internal sealed class HitSettlement
         // One rule for both sides (one set of numbers, docs/COMBAT_BUDGET_MODEL.md): a bare potency, the one
         // given, else the action's, else an auto-attack's.
         var damageType = side.SkillDamageType ? resolvedActionData?.DamageType ?? SimDamageType.Physical : SimDamageType.Physical;
-        DamageResult dmgResult;
-        if (potency > 0)
-            dmgResult = damageCalculator.CalculateNpcAutoAttack(attacker.State, target, potency, damageType);
-        else if (resolvedActionData != null)
-            dmgResult = damageCalculator.CalculateNpcAutoAttack(attacker.State, target, resolvedActionData.Potency, damageType);
-        else
-            dmgResult = damageCalculator.CalculateNpcAutoAttack(attacker.State, target);
+        DamageResult RollPrimary()
+        {
+            if (potency > 0)
+                return damageCalculator.CalculateNpcAutoAttack(attacker.State, target, potency, damageType);
+            if (resolvedActionData != null)
+                return damageCalculator.CalculateNpcAutoAttack(attacker.State, target, resolvedActionData.Potency, damageType);
+            return damageCalculator.CalculateNpcAutoAttack(attacker.State, target);
+        }
+        var dmgResult = burst == null ? RollPrimary() : burst.Share(target.EntityId, RollPrimary);
 
         // A bow or gun auto-attack starts its shot motion now and lands when the arrow arrives; the
         // damage, flinch and death wait for that moment. Everything else lands as it always has.
@@ -313,8 +339,9 @@ internal sealed class HitSettlement
             if (extraTarget.EntityId == primaryId)
                 continue;
 
-            var extraDamage = damageCalculator.CalculateNpcAutoAttack(attacker.State, extraTarget,
+            DamageResult RollExtra() => damageCalculator.CalculateNpcAutoAttack(attacker.State, extraTarget,
                 visualAction.Potency > 0 ? visualAction.Potency : 110, damageType);
+            var extraDamage = burst == null ? RollExtra() : burst.Share(extraTarget.EntityId, RollExtra);
             if (!deferred)
                 Land(side, attacker, extraTarget, extraDamage, primary: false);
             hits.Add(new AppliedActionDamage(extraTarget, extraDamage));

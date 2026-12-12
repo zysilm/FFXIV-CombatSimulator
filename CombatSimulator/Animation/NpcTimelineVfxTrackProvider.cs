@@ -41,12 +41,12 @@ public sealed class NpcTimelineVfxTrackProvider
     private readonly IPluginLog log;
     private readonly Dictionary<string, NpcTimelineVfxEvent[]> trackCache =
         new(StringComparer.OrdinalIgnoreCase);
-    private readonly Dictionary<string, int> strikeFrames = new(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, int[]> strikeFrames = new(StringComparer.OrdinalIgnoreCase);
 
-    internal int StrikeFrame(string tmbPath)
+    internal int[] StrikeFrames(string tmbPath)
     {
         GetTrack(tmbPath);
-        return strikeFrames.GetValueOrDefault(tmbPath);
+        return strikeFrames.GetValueOrDefault(tmbPath) ?? Array.Empty<int>();
     }
 
     private readonly Dictionary<string, NpcTimelineVfxRole> roleCache =
@@ -109,6 +109,7 @@ public sealed class NpcTimelineVfxTrackProvider
                     {
                         var role = ResolveRole(path);
                         if ((role & NpcTimelineVfxRole.Projectile) != 0) timing.Reject();
+                        if ((role & NpcTimelineVfxRole.Attack) != 0) timing.Attack(frame);
                         if ((role & NpcTimelineVfxRole.Impact) != 0) timing.Impact(frame);
                         var lifetime = Math.Clamp(
                             durationFrames / FramesPerSecond + LifetimeGraceSeconds,
@@ -125,8 +126,10 @@ public sealed class NpcTimelineVfxTrackProvider
                 offset += size;
             }
 
-            if (timing.Frame > 0) strikeFrames[tmbPath] = timing.Frame;
-            log.Debug($"NPC strike timing: {tmbPath} frame={timing.Frame} (0=fallback)");
+            int[] frames = timing.Frame > 0 ? [timing.Frame] : timing.Contacts();
+            if (frames.Length == 0 && !timing.Rejected) frames = NpcMotionCues.Resolve(tmbPath, data);
+            if (frames.Length > 0) strikeFrames[tmbPath] = frames;
+            log.Debug($"NPC strike timing: {tmbPath} frames=[{string.Join(",", frames)}]");
             if (events.Count == 0)
                 return Array.Empty<NpcTimelineVfxEvent>();
 

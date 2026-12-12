@@ -188,6 +188,7 @@ public unsafe class AnimationController : IDisposable
         public float Remaining;
         public float Lifetime;
         public NpcTimelineVfxRole Role;
+        public bool FollowSwing;
     }
 
     /// <summary>Resolved address of the native ActorVfxCreate function (0 if unresolved).</summary>
@@ -779,6 +780,7 @@ public unsafe class AnimationController : IDisposable
     /// </summary>
     public void Tick(float deltaTime)
     {
+        swingRates.Clear();
         TickGuardVisualRestore(deltaTime);
         TickPendingTargetVfx(deltaTime);
         TickPendingNpcTimelineVfx(deltaTime);
@@ -1520,7 +1522,8 @@ public unsafe class AnimationController : IDisposable
         uint modelCharaId,
         ushort timelineId,
         uint sourceEntityId,
-        uint targetEntityId)
+        uint targetEntityId,
+        bool followSwing = false)
     {
         var tmbPath = npcModelActionTimelines.ResolveTmbPath(modelCharaId, timelineId);
         if (tmbPath == null)
@@ -1543,6 +1546,7 @@ public unsafe class AnimationController : IDisposable
             var pending = new PendingNpcTimelineVfx
             {
                 Path = timelineEvent.Path,
+                FollowSwing = followSwing,
                 SourceEntityId = sourceEntityId,
                 TargetEntityId = targetEntityId,
                 Remaining = timelineEvent.DelaySeconds,
@@ -1591,7 +1595,7 @@ public unsafe class AnimationController : IDisposable
         for (var i = pendingNpcTimelineVfx.Count - 1; i >= 0; i--)
         {
             var pending = pendingNpcTimelineVfx[i];
-            pending.Remaining -= deltaTime;
+            pending.Remaining -= deltaTime * (pending.FollowSwing ? SwingRate(pending.SourceEntityId) : 1f);
             if (pending.Remaining > 0f)
                 continue;
 
@@ -2219,15 +2223,24 @@ public unsafe class AnimationController : IDisposable
     private NpcModelActionSelection SelectWindup(uint model, uint actionId)
         => npcModelActionTimelines.SelectAction(model, PreferredWindup(actionId), actionId);
 
-    internal NpcModelActionSelection PrepareWindup(SimulatedNpc npc, uint actionId, out int frame)
+    private readonly Dictionary<uint, float> swingRates = new();
+
+    internal float SwingRate(uint entityId)
     {
-        frame = 0;
+        if (swingRates.TryGetValue(entityId, out float rate)) return rate;
+        var actor = FindCharacter(entityId, isPlayer: false);
+        return swingRates[entityId] = actor == null ? 1f : NpcStrikeTiming.Rate(actor->Timeline.OverallSpeed);
+    }
+
+    internal NpcModelActionSelection PrepareWindup(SimulatedNpc npc, uint actionId, out int[] frames)
+    {
+        frames = Array.Empty<int>();
         var actor = FindCharacter(npc.SimulatedEntityId, isPlayer: false);
         if (actor == null || actor->ModelContainer.ModelCharaId <= 0) return default;
         var model = (uint)actor->ModelContainer.ModelCharaId;
         var selection = SelectWindup(model, actionId);
         if (selection.TimelineId != 0 && npcModelActionTimelines.ResolveTmbPath(model, selection.TimelineId) is { } path)
-            frame = npcTimelineVfxTracks.StrikeFrame(path);
+            frames = npcTimelineVfxTracks.StrikeFrames(path);
         return selection;
     }
 
@@ -2263,7 +2276,7 @@ public unsafe class AnimationController : IDisposable
                         (uint)modelCharaId,
                         modelAction.TimelineId,
                         npc.SimulatedEntityId,
-                        targetEntityId);
+                        targetEntityId, followSwing: true);
                 }
                 return true;
             }

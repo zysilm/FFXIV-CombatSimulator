@@ -42,6 +42,8 @@ public sealed class ActiveTelegraph
     public float RecoveryRemaining;
     public bool TargetIsPlayer;
     public TelegraphOutcome Outcome;
+    internal int[] Frames = Array.Empty<int>();
+    internal NpcStrikeBudget? Burst;
     internal NpcModelActionSelection? PreparedSwing;
     public bool WindupAnimationPlayed;
     /// <summary>Action row that authored the selected model-family windup; used only for VFX.</summary>
@@ -112,12 +114,15 @@ public sealed class TelegraphSystem
 
         // Select once before scheduling, including when playback waits for a cast.
         NpcModelActionSelection? prepared = null;
-        int frame = 0;
+        int[] frames = Array.Empty<int>();
         if (config.ActionEnemyWindupSwing && (req.Style == NpcAttackStyle.Melee ||
             (req.IsAutoAttack && req.Style == NpcAttackStyle.Auto)))
-            prepared = animationController.PrepareWindup(source, req.ActionId, out frame);
-        var (windup, normalizedLeadIn) = NpcStrikeTiming.Plan(frame, defaultWindup, req.CastTime);
-        source.State.AnimationLock = MathF.Max(source.State.AnimationLock, normalizedLeadIn + windup);
+            prepared = animationController.PrepareWindup(source, req.ActionId, out frames);
+        float initialSpeed = frames.Length > 0 ? animationController.SwingRate(source.SimulatedEntityId) : 1f;
+        var (windup, normalizedLeadIn) = NpcStrikeTiming.Plan(
+            frames.Length > 0 ? frames[0] : 0, defaultWindup, req.CastTime,
+            initialSpeed, motionCue: frames.Length > 0);
+        source.State.AnimationLock = MathF.Max(source.State.AnimationLock, normalizedLeadIn + windup / (initialSpeed > 0f ? initialSpeed : 1f));
         var windupAnimationPlayed = false;
         var modelVfxActionId = 0u;
         var modelTimelineOwnsVfx = false;
@@ -143,21 +148,21 @@ public sealed class TelegraphSystem
         // against exactly it at the strike. Off ⇒ the legacy circle on the target below.
         var hasShape = false;
         var shape = default(TelegraphShape);
-        var markerId = 0;
+
         if (config.EnemyTelegraphRealShapes)
         {
             shape = SnapshotShape(combatEngine, source, req, target);
             hasShape = true;
-            markerId = markers.Add(source.SimulatedEntityId, req.ActionId, shape, normalizedLeadIn + MathF.Max(0.01f, windup));
         }
 
         // The enemy's real swing fires at the strike (when the circle closes), so it stays
         // synced with the telegraph and keeps its impact sound/reaction.
-        active.Add(new ActiveTelegraph
+        var telegraph = new ActiveTelegraph
         {
             Shape = shape,
             HasShape = hasShape,
-            MarkerId = markerId,
+            Frames = frames,
+            Burst = frames.Length > 1 ? new NpcStrikeBudget(frames.Length) : null,
             Source = source,
             Request = req,
             AnchorPos = combatEngine.GetSimulatedEntityPosition(target),
@@ -173,7 +178,16 @@ public sealed class TelegraphSystem
             ModelVfxActionId = modelVfxActionId,
             ModelTimelineOwnsVfx = modelTimelineOwnsVfx,
             CastVfxPlayed = castVfxPlayed,
-        });
+        };
+        AddMarker(telegraph);
+        active.Add(telegraph);
+    }
+
+    private void AddMarker(ActiveTelegraph t)
+    {
+        if (t.HasShape)
+            t.MarkerId = markers.Add(t.Source.SimulatedEntityId, t.Request.ActionId,
+                t.Shape, t.LeadInTotal + t.WindupTotal, telegraph: t);
     }
 
     public void Tick(float dt)
@@ -218,7 +232,12 @@ public sealed class TelegraphSystem
                     continue;
             }
 
-            t.WindupElapsed += windupDt;
+            if (!t.WindupAnimationPlayed) t.Burst = null;
+            var speed = t.Frames.Length > 0 && t.WindupAnimationPlayed
+                ? animationController.SwingRate(t.Source.SimulatedEntityId) : 1f;
+            t.WindupElapsed += windupDt * speed;
+            if (t.Frames.Length > 0 && !t.InGrace && t.WindupElapsed < t.WindupTotal)
+                t.Source.State.AnimationLock = MathF.Max(t.Source.State.AnimationLock, dt);
 
             if (!t.InGrace)
             {
@@ -238,14 +257,20 @@ public sealed class TelegraphSystem
                     continue;
                 }
                 // Inside but not guarding — open the late-guard grace before the strike lands.
-                if (lateTol <= 0f)
+                var grace = lateTol;
+                if (t.Burst is { } burst && burst.Index + 1 < t.Frames.Length && speed > 0f)
+                {
+                    var next = (t.Frames[burst.Index + 1] - t.Frames[burst.Index]) / 30f;
+                    grace = MathF.Min(grace, (next - (t.WindupElapsed - t.WindupTotal)) / speed);
+                }
+                if (grace <= 0f)
                 {
                     DoHit(t);
                     continue;
                 }
                 t.InGrace = true;
-                t.GraceTotal = lateTol;
-                t.GraceRemaining = lateTol;
+                t.GraceTotal = grace;
+                t.GraceRemaining = grace;
             }
             else
             {
@@ -255,6 +280,9 @@ public sealed class TelegraphSystem
                     continue;
                 }
                 t.GraceRemaining -= dt;
+                if (t.Burst is { } sequence && sequence.Index + 1 < t.Frames.Length &&
+                    t.WindupElapsed >= t.WindupTotal + (t.Frames[sequence.Index + 1] - t.Frames[sequence.Index]) / 30f)
+                    t.GraceRemaining = 0f;
                 if (t.GraceRemaining <= 0f)
                 {
                     if (IsInside(t, target))
@@ -313,7 +341,7 @@ public sealed class TelegraphSystem
             modelVfxActionId: t.ModelVfxActionId,
             modelTimelineOwnsVfx: t.ModelTimelineOwnsVfx,
             area: HasArea(t) ? t.Shape : null,
-            excludeTargetId: excludeTargetId);
+            excludeTargetId: excludeTargetId, burst: t.Burst);
 
     private void DoGuard(ActiveTelegraph t)
     {
@@ -393,6 +421,19 @@ public sealed class TelegraphSystem
     {
         markers.Remove(t.MarkerId);
         t.MarkerId = 0;
+        if (t.Burst is { } burst && t.WindupAnimationPlayed && burst.Index + 1 < t.Frames.Length &&
+            t.Source.State.IsAlive && combatEngine.State.GetEntity(t.Request.TargetId) is { IsAlive: true })
+        {
+            // Carry elapsed animation time through late input and frame overshoot.
+            int previous = t.Frames[burst.Index++];
+            t.WindupElapsed = MathF.Max(0f, t.WindupElapsed - t.WindupTotal);
+            t.WindupTotal = (t.Frames[burst.Index] - previous) / 30f;
+            t.LeadInElapsed = t.LeadInTotal = 0f;
+            t.InGrace = false;
+            t.GraceRemaining = t.GraceTotal = 0f;
+            AddMarker(t);
+            return;
+        }
         t.Outcome = outcome;
         t.InGrace = false;
         t.Resolved = true;
