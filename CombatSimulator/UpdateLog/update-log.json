@@ -1,5 +1,15 @@
 [
   {
+    "version": "3.1.0.0",
+    "date": "2026-12-13",
+    "title": "Combat Simulator 3.1.0.0",
+    "changes": [
+      "War Selector is available. Install Hyperborea, Brio and Orchestrion. Try it. It is good.",
+      "Improved combat feel.",
+      "Added gear physics options."
+    ]
+  },
+  {
     "version": "3.0.3.1",
     "date": "2026-12-12",
     "title": "Combat Simulator 3.0.3.1",
