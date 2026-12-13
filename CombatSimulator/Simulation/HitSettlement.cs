@@ -732,7 +732,6 @@ internal sealed class HitSettlement
             CastType = source.CastType,
             ConeAngleDeg = source.ConeAngleDeg,
             InnerRadius = source.InnerRadius,
-            OmenVfxPath = source.OmenVfxPath,
             CanTargetHostile = source.CanTargetHostile,
             DamageType = source.DamageType,
             NativeMpCost = source.NativeMpCost,

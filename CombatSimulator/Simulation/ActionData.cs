@@ -49,8 +49,6 @@ public class ActionData
     public float ConeAngleDeg { get; set; } = CastTypeMapping.DefaultConeAngleDeg;
     /// <summary>Donut safe radius. The sheet has none, so it is a fraction of the outer radius.</summary>
     public float InnerRadius { get; set; }
-    /// <summary>Ground-marker VFX for this action (vfx/omen/eff/…), set only when the file exists.</summary>
-    public string OmenVfxPath { get; set; } = string.Empty;
     public bool CanTargetHostile { get; set; }
     public SimDamageType DamageType { get; set; }
     public int NativeMpCost { get; set; }

@@ -4,9 +4,10 @@
     "date": "2026-12-13",
     "title": "Combat Simulator 3.1.0.2",
     "changes": [
-      "Guarding during skills adds a counter hit.",
-      "Fight Only can load the event map.",
-      "Boss enemies now deal twice the damage."
+      "Added counter mode.",
+      "Added event map and Bail out buttons.",
+      "Increased boss damage.",
+      "Improved enemy attack ranges."
     ]
   },
   {

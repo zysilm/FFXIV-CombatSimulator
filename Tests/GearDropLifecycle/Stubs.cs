@@ -65,12 +65,16 @@ namespace CombatSimulator.Animation
     {
         internal readonly List<GearDropOperation> Operations = new();
         internal readonly List<(int Slot, string Bone)> Spawns = new();
+        internal readonly List<(int Slot, bool SlideOff)> SpawnModes = new();
         public int Calls, FailCall = -1, Judged, RetireRequests, LastKeep = -1;
         public bool SourceUnchanged = true, Detachable = true, Equipped = true;
+        // Model slots that render nothing (in addition to Equipped = false for all).
+        public readonly HashSet<int> Bare = new();
         internal GearDropOperation? SpawnGearDrop(nint address, string bone, int slot, string? state, bool hideSkin,
-            string? hiddenOppositeRootBone)
+            string? hiddenOppositeRootBone, bool slideOff = false)
         {
             Spawns.Add((slot, bone));
+            SpawnModes.Add((slot, slideOff));
             if (++Calls == FailCall) return null;
             var operation = new GearDropOperation(); Operations.Add(operation); return operation;
         }
@@ -80,7 +84,7 @@ namespace CombatSimulator.Animation
         internal unsafe bool IsSameLiveActor(nint address, uint objectIndex, uint entityId)
             => ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)address)->ObjectIndex == objectIndex &&
                ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)address)->EntityId == entityId;
-        internal bool HasEquipmentInSlot(nint address, int modelSlot) => Equipped;
+        internal bool HasEquipmentInSlot(nint address, int modelSlot) => Equipped && !Bare.Contains(modelSlot);
         internal int RetireOldestOthersGearPieces(int keep) { RetireRequests++; LastKeep = keep; return 0; }
         // Direct writes of an equipment slot (model and dyes), applied to the actor's draw data.
         internal readonly List<(nint Address, FFXIVClientStructs.FFXIV.Client.Game.Character.DrawDataContainer.EquipmentSlot Slot, ulong Value)> Writes = new();

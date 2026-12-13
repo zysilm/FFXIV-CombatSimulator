@@ -608,6 +608,9 @@ public partial class Configuration : IPluginConfiguration
         "KoStripClothHoldPreset",
         // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
         "EnemyControlOnDeath",
+        // Enemy skills' "Game omens" area markers and "Outline over omen", removed (2026-12-13, user's decision: the
+        // game's omen never lined up with the area). A saved Game omens choice keeps real shapes, i.e. Drawn outlines.
+        "EnemyNativeOmenVfx", "EnemyAreaOverlayWithOmen",
         // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
         "GuidedCollapse",
         // Ragdoll pages, simplified 2026-11 (values fixed in RagdollTuning or the ON side of a switch).

@@ -20,7 +20,7 @@ namespace CombatSimulator.Composition;
 
 /// <summary>
 /// What the player sees and hears besides the game: the windows, the HP bars and damage numbers, the
-/// overlays, the enemies' omen VFX, the enemies' voices, the update-log popup; and the per-frame drawing
+/// overlays, the enemies' voices, the update-log popup; and the per-frame drawing
 /// of all of them (docs/PLUGIN_ARCHITECTURE.md §6.1).
 /// </summary>
 internal sealed class PresentationModule
@@ -35,7 +35,6 @@ internal sealed class PresentationModule
     private CombatLinkOverlay combatLinkOverlay = null!;
     private TelegraphOverlay telegraphOverlay = null!;
     private EnemyAreaOverlay enemyAreaOverlay = null!;
-    private CombatSimulator.ActionCombat.EnemyOmenVfx enemyOmenVfx = null!;
     private OsuParryOverlay osuParryOverlay = null!;
     private ReticleOverlay reticleOverlay = null!;
     private DragControlController dragControl = null!;
@@ -48,7 +47,6 @@ internal sealed class PresentationModule
     public HpBarOverlay HpBars => hpBarOverlay;
     public DamageNumberOverlay DamageNumbers => damageNumbers;
     public CombatLogWindow CombatLog => combatLogWindow;
-    public CombatSimulator.ActionCombat.EnemyOmenVfx EnemyOmens => enemyOmenVfx;
     public VoiceDirector Voices => voiceDirector;
 
     private IPresentationModuleSettings config => m.Config;
@@ -130,8 +128,8 @@ internal sealed class PresentationModule
         damageNumbers = new Gui.DamageNumberOverlay(gameGui, config, combatEngine.ResolveEntityAddress);
     }
 
-    /// <summary>The combat log window, the overlays, the omen VFX and the update-log popup.</summary>
-    public void CreateOverlays(IGameGui gameGui, IClientState clientState, IDataManager dataManager, bool hadExistingConfig)
+    /// <summary>The combat log window, the overlays and the update-log popup.</summary>
+    public void CreateOverlays(IGameGui gameGui, IClientState clientState, bool hadExistingConfig)
     {
         combatLogWindow = new CombatLogWindow(combatEngine);
         ragdollDebugOverlay = new RagdollDebugOverlay(ragdollController, dismembermentController, mainWindow, config, gameGui, clientState);
@@ -142,9 +140,6 @@ internal sealed class PresentationModule
                 ? (actionDataProvider.GetActionData(castActionId)?.Name ?? "Casting", castProgress)
                 : null;
         enemyAreaOverlay = new EnemyAreaOverlay(enemyAreaMarkers, gameGui, config);
-        enemyOmenVfx = new CombatSimulator.ActionCombat.EnemyOmenVfx(
-            enemyAreaMarkers, animationController, actionDataProvider.GetActionData, dataManager, config, log);
-        enemyAreaOverlay.HasNativeOmen = enemyOmenVfx.HasOmen;
         osuParryOverlay = new OsuParryOverlay(telegraphSystem, gameGui, config, playerGuardController);
         reticleOverlay = new ReticleOverlay(playerHitboxResolver, combatEngine, gameGui);
         // Enemy Control's "Drag control": from the defeat (the moment Control killer takes over the killer; both may be

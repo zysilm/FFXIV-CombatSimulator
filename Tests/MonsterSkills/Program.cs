@@ -1,4 +1,5 @@
 using System.Numerics;
+using CombatSimulator.ActionCombat;
 using CombatSimulator.Animation;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
@@ -166,6 +167,55 @@ Check(!TelegraphShape.Build(AoeShape.Cone, 3, 0, 0, 90, 0, caster, hb, tgt, 2.5f
 // Snapshot is fixed: the shape does not follow a target that moves after commit.
 var moved = new Vector3(14, 0, 10);
 Check(!breath.Contains(moved), "moving out after snapshot dodges");
+
+// ---- Auto-attack that borrowed a family row: its area is the row's (EnemyAttackArea) ----
+// Rows as ActionDataProvider reads them (shape from CastType, cone angle from the omen, donut hole 0.4 R).
+var foulBreath = new ActionArea(AoeShape.Cone, 3, 6, 0, 90, 0);
+var realmShaker = new ActionArea(AoeShape.CircleSelf, 5, 6, 0, 90, 0);
+var silkscreen = new ActionArea(AoeShape.Line, 4, 15, 4, 90, 0);
+var aimedCircle = new ActionArea(AoeShape.Circle, 2, 5, 0, 90, 0);
+var ring = new ActionArea(AoeShape.Donut, 10, 10, 0, 90, 4);
+var swing = new ActionArea(AoeShape.Single, 1, 0, 0, 90, 0);
+TelegraphShape Auto(ActionArea? borrowed) =>
+    EnemyAttackArea.Snapshot(EnemyAttackArea.Source(true, null, borrowed), 0f, caster, hb, tgt, 2.5f);
+// Borrowed area row → the same shape a real skill with that row gets (one path: TelegraphShape.Build).
+var autoBreath = Auto(foulBreath);
+Check(autoBreath == breath, "borrowed cone = the skill's cone (caster-anchored, aimed at the target, hitbox added)");
+Check(Auto(realmShaker) == pbaoe, "borrowed type 5 = caster circle + hitbox");
+Check(Auto(silkscreen) == silk, "borrowed rect from the caster toward the target");
+Check(Auto(aimedCircle) == fire2, "borrowed aimed circle sits on the target");
+Check(Auto(ring) == donut, "borrowed donut on the caster");
+// The hit resolves against exactly that area: an ally beside the target inside the cone is struck, one behind the caster is not.
+Check(EnemyAttackArea.HitArea(true, autoBreath) is { } hitArea && hitArea == autoBreath, "hit uses the drawn area");
+var allyInside = new Vector3(11, 0, 15);
+var allyBehind = new Vector3(10, 0, 7);
+Check(autoBreath.Contains(allyInside) && !autoBreath.Contains(allyBehind), "allies in the area are hit, others not");
+// Single-target row, family timeline without a row (ActionId 0 → no data), plain auto → the 2.5 m circle on the target.
+foreach (var (what, borrowed) in new (string, ActionArea?)[] { ("single-target row", swing), ("no row", null) })
+{
+    var circle = Auto(borrowed);
+    Check(!circle.IsArea && circle.Kind == TelegraphKind.Circle && circle.Origin == tgt && circle.Radius == 2.5f, $"{what}: circle");
+    Check(EnemyAttackArea.HitArea(true, circle) == null, $"{what}: hits the primary only");
+}
+// An auto-attack never takes the request's skill row; a skill keeps its own row (borrowed ignored).
+Check(EnemyAttackArea.Source(true, foulBreath, null) == null, "auto ignores a skill row");
+Check(EnemyAttackArea.Source(false, silkscreen, foulBreath) == silkscreen, "skill keeps its own row");
+Check(EnemyAttackArea.Source(false, null, foulBreath) == null, "skill without data stays a circle");
+// A sized single-target skill still becomes a caster circle (ProcessNpcAction's reading).
+var sized = EnemyAttackArea.Snapshot(swing, 4f, caster, hb, tgt, 2.5f);
+Check(sized.IsArea && sized.Origin == caster && sized.Radius == 4f, "request radius → caster circle");
+// Real shapes off: TelegraphSystem takes no snapshot (HasShape false) → no area, the legacy circle.
+Check(EnemyAttackArea.HitArea(false, autoBreath) == null, "real shapes off → circle, primary only");
+// Size limit: what the kit already caps (radius 15, length 20), plus rectangle width 15.
+Check(EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.CircleSelf, 5, 15, 0, 90, 0)), "15 m circle kept");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.CircleSelf, 2, 30, 0, 90, 0)), "30 m circle → circle");
+Check(EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 12, 20, 6, 90, 0)), "20 x 6 line kept (Ultima Blow)");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)), "40 m wide sweep (m0934) → circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 4, 25, 4, 90, 0)), "25 m line → circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 8, 0, 8, 90, 0)), "charge → circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.GroundCircle, 7, 5, 0, 90, 0)), "ground circle → circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Cone, 3, 0, 0, 90, 0)), "sizeless cone → circle");
+Check(!Auto(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)).IsArea, "oversized borrowed row draws the circle");
 
 // ---- HP phases ----
 var phased = new List<NpcSkill>

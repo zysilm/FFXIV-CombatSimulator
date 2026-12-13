@@ -54,12 +54,8 @@ public sealed class EnemyAreaMarkers
             Telegraph = telegraph,
         };
         markers.Add(marker);
-        Added?.Invoke(marker);
         return marker.Id;
     }
-
-    /// <summary>Raised after a marker is added.</summary>
-    public event Action<EnemyAreaMarker>? Added;
 
     public void Remove(int id)
     {

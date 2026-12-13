@@ -159,7 +159,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private HpBarOverlay hpBarOverlay => presentationModule.HpBars;
     private Gui.DamageNumberOverlay damageNumbers => presentationModule.DamageNumbers;
     private CombatLogWindow combatLogWindow => presentationModule.CombatLog;
-    private CombatSimulator.ActionCombat.EnemyOmenVfx enemyOmenVfx => presentationModule.EnemyOmens;
     private VoiceDirector voiceDirector => presentationModule.Voices;
     // Safety / Dev
     private HookSafetyChecker hookSafetyChecker => safetyDevModule.HookSafety;
@@ -456,7 +455,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         combatEvents.SimulationReset += ResetBattleMusic;
         combatEvents.OutcomeDecided += _ => { musicFinished = true; ReleaseBattleMusic(); };
         combatEvents.SimulationReset += () => questEngagePending = questSession = combatEngine.IsActive && questSession;
-        presentationModule.CreateOverlays(gameGui, clientState, dataManager, hadExistingConfig);
+        presentationModule.CreateOverlays(gameGui, clientState, hadExistingConfig);
 
         // Register
         commandManager.AddHandler(CommandName, new CommandInfo(OnCommand)
@@ -506,7 +505,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             companionManager.DespawnAll();
             spectatorController.DespawnAll();
             npcSpawner.DespawnAll();
-            enemyOmenVfx.Dispose();
             combatEngine.StopSimulation();
             npcSelector.DeselectAll();
         }
@@ -878,7 +876,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                 playerGuardController.Tick(deltaTime);
                 telegraphSystem.Tick(deltaTime);
                 enemyAreaMarkers.Tick(deltaTime);
-                enemyOmenVfx.Tick();
             }
 
             // Action combat loop (player combo/guard + enemy telegraphs). Runs every

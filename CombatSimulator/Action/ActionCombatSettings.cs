@@ -75,13 +75,11 @@ public interface IHitFeedbackSettings
 }
 
 /// <summary>
-/// How the enemies' attack areas are shown: the game's own omen (<see cref="EnemyOmenVfx"/>) and the drawn areas
-/// and telegraphs (<c>Gui.EnemyAreaOverlay</c>, <c>Gui.TelegraphOverlay</c>).
+/// How the enemies' attack areas are shown: the drawn areas and telegraphs (<c>Gui.EnemyAreaOverlay</c>,
+/// <c>Gui.TelegraphOverlay</c>).
 /// </summary>
 public interface IEnemyAreaDisplaySettings
 {
-    bool EnemyNativeOmenVfx { get; }
-    bool EnemyAreaOverlayWithOmen { get; }
     bool ShowTelegraphs { get; }
     float TelegraphAlpha { get; }
     float TelegraphThickness { get; }

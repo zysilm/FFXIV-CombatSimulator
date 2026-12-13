@@ -278,6 +278,7 @@ public unsafe partial class DismembermentController : IDisposable
         public bool GearRealAttachmentRequested;
         public RealAttachmentState? RealAttachment;
         public bool GearTethered;                             // half off: some rig segments stay on the body
+        public bool GearSlideOff;                             // held segments slide off at once ("Slide off"), whatever the setting
         public float GearGroundSampleX;                       // last horizontal position the ground was sampled at
         public float GearGroundSampleZ;
         public bool GearGroundHasSample;
@@ -466,6 +467,7 @@ public unsafe partial class DismembermentController : IDisposable
         public string? GearHiddenOppositeRootBone;
         public bool GearRealAttachmentRequested;
         public bool GearTethered;
+        public bool GearSlideOff;
     }
 
     private sealed class RenderedHumanAppearance
@@ -794,9 +796,11 @@ public unsafe partial class DismembermentController : IDisposable
     /// of <paramref name="sourceAddress"/> that hides every model except CharacterBase model slot
     /// <paramref name="keepModelSlot"/>, freezes it, and tumbles it from <paramref name="attachBone"/>.
     /// For paired Hands/Feet models, <paramref name="hiddenOppositeRootBone"/> hides the other side so two calls
-    /// can create independent left/right clones. The caller unequips the real slot afterward.</summary>
+    /// can create independent left/right clones. The caller unequips the real slot afterward.
+    /// <paramref name="slideOff"/>: a top / lower garment does not wait for the body to rest and its held
+    /// segments slide off past the feet, as with the "Slide off" hold slip.</summary>
     internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, string? glamourBase64,
-        bool hideSkin = false, string? hiddenOppositeRootBone = null)
+        bool hideSkin = false, string? hiddenOppositeRootBone = null, bool slideOff = false)
     {
         if (sourceAddress == nint.Zero || string.IsNullOrEmpty(attachBone) || keepModelSlot < 0) return null;
 
@@ -835,6 +839,7 @@ public unsafe partial class DismembermentController : IDisposable
             GearRealAttachmentRequested = !StayOnBodyUsesTether && keepModelSlot is 1 or 3,
             GearTethered = StayOnBodyUsesTether && keepModelSlot is 1 or 3 && hiddenOppositeRootBone == null &&
                 GarmentWillHang(keepModelSlot),
+            GearSlideOff = slideOff,
             // CharacterSetup.CopyFromCharacter copies the actor's game-side setup, not necessarily
             // the model currently rendered by Glamourer. Remember the live rendered garment so the
             // clone cannot arm against that bootstrap appearance while a race/customize redraw is
@@ -1172,6 +1177,7 @@ public unsafe partial class DismembermentController : IDisposable
             GearKeepModelSlot = p.GearKeepModelSlot,
             GearRealAttachmentRequested = p.GearRealAttachmentRequested,
             GearTethered = p.GearTethered,
+            GearSlideOff = p.GearSlideOff,
             GearExpectedAppearanceSignature = p.GearExpectedAppearanceSignature,
             GearHideSkin = p.GearHideSkin,
             GearHiddenOppositeRootBone = p.GearHiddenOppositeRootBone,
@@ -1941,7 +1947,7 @@ public unsafe partial class DismembermentController : IDisposable
         else
             c.GearTethered = false;
         var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
-        rig.SlipMode = config.KoStripHoldSlip;
+        rig.SlipMode = c.GearSlideOff ? 4 : config.KoStripHoldSlip;
         rig.SlipPull = pullStrength;
         rig.DirectFollow = GarmentSlide.CanFollowDirectly(rig.SlipMode, pinned, rig.Bodies.Count);
         if (pinned > 0)
@@ -2043,6 +2049,24 @@ public unsafe partial class DismembermentController : IDisposable
         foreach (var c in clones)
             if (c.GearKeepModelSlot >= 0 && c.SourceAddress == sourceAddress)
                 c.SourceReleased = true;
+    }
+
+    /// <summary>
+    /// True while a piece is being made from this actor or still reads its body: a clone waiting to spawn, one
+    /// not yet released (it copies the body's pose until then), one hanging on the body, or one in its first
+    /// second of falling (its start pose and speed come from the body). A redraw of the actor then would pull
+    /// the body out from under it.
+    /// </summary>
+    internal bool HasPiecesReadingFrom(nint sourceAddress)
+    {
+        if (sourceAddress == nint.Zero) return false;
+        foreach (var p in pending)
+            if (p.SourceAddress == sourceAddress) return true;
+        foreach (var c in clones)
+            if (c.SourceAddress == sourceAddress && c.GearKeepModelSlot >= 0 && !c.SourceReleased &&
+                (!c.Armed || c.GearTethered || c.GearArmedFrames < 60))
+                return true;
+        return false;
     }
 
     // The body the held segments followed is gone. A rig with solver bodies lets them all go; a rig that
@@ -4682,7 +4706,8 @@ public unsafe partial class DismembermentController : IDisposable
         if (c.GearBindElapsedFrames < ClothHoldMinFrames)
             return false;
 
-        return c.GearBindElapsedFrames >= ClothHoldNaturalCapFrames ||
+        // Sliding off does not wait for the body to come to rest.
+        return c.GearSlideOff || c.GearBindElapsedFrames >= ClothHoldNaturalCapFrames ||
                c.GearBindRestFrames >= ClothHoldRestDwellFrames;
     }
 

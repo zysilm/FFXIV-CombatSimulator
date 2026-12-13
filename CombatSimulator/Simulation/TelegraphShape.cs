@@ -17,7 +17,7 @@ public enum TelegraphKind
 
 /// <summary>
 /// A snapshotted enemy attack area: where it is, which way it points and how big it is, frozen
-/// when the attack is committed. The overlay draws exactly this, the omen VFX is placed from it,
+/// when the attack is committed. The overlay draws exactly this,
 /// and the hit test at resolve uses it — so what the player sees is what hits, and stepping out
 /// of the drawn area during the windup is a real dodge.
 /// <para><see cref="Rotation"/> uses the game's yaw convention: forward = (sin r, cos r) on XZ.</para>

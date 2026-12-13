@@ -138,6 +138,19 @@ internal static class ConfigMigrationCheck
         var numberAgain = Load(numberResaved);
         Check("read again: Control killer, no drag", numberAgain.EnemyControlControlKiller && !numberAgain.EnemyControlDragControl);
 
+        // Enemy skills' Area markers: "Game omens" (EnemyNativeOmenVfx, with "Outline over omen") removed 2026-12-13.
+        // A saved Game omens choice (real shapes + omen) is Drawn outlines; Classic circles stays; the keys are purged.
+        var omens = Load(Head + ", \"EnemyTelegraphRealShapes\": true, \"EnemyNativeOmenVfx\": true, \"EnemyAreaOverlayWithOmen\": true }");
+        Check("saved Game omens -> Drawn outlines (real shapes)", omens.EnemyTelegraphRealShapes);
+        Check("the omen keys are gone after loading",
+            omens.PrivateConfigFields?.ContainsKey("EnemyNativeOmenVfx") != true && omens.PrivateConfigFields?.ContainsKey("EnemyAreaOverlayWithOmen") != true);
+        var omensResaved = JsonConvert.SerializeObject(omens, Formatting.Indented, DalamudSettings);
+        Check("saved again: no omen keys, real shapes on",
+            !omensResaved.Contains("Omen", StringComparison.Ordinal) && omensResaved.Contains("\"EnemyTelegraphRealShapes\": true", StringComparison.Ordinal));
+        Check("saved Classic circles (omen key still on) -> Classic circles",
+            !Load(Head + ", \"EnemyTelegraphRealShapes\": false, \"EnemyNativeOmenVfx\": true }").EnemyTelegraphRealShapes);
+        Check("a new install -> Drawn outlines", fresh.EnemyTelegraphRealShapes);
+
         var at = Array.IndexOf(args, "--config-migration");
         var file = at >= 0 && at + 1 < args.Length ? args[at + 1] : null;
         if (file != null)

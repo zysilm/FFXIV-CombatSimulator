@@ -242,7 +242,7 @@ public unsafe class KoStripController : IDisposable
     }
 
     /// <summary>Strip now, ignoring the once-per-actor guard (manual test button).</summary>
-    public void StripNow(nint characterAddress) => DoStrip(characterAddress, other: false);
+    public void StripNow(nint characterAddress) => DoStrip(characterAddress, other: false, knockout: false);
 
     /// <summary>A knockout waits for its ragdoll, or a detachment waits for its pieces to load.</summary>
     public bool HasWork => awaitingRagdoll.Count > 0 || preparedStrips.Count > 0;
@@ -327,7 +327,7 @@ public unsafe class KoStripController : IDisposable
         return eligible;
     }
 
-    private void DoStrip(nint characterAddress, bool other)
+    private void DoStrip(nint characterAddress, bool other, bool knockout = true)
     {
         if (characterAddress == nint.Zero) return;
         var gameObj = (GameObject*)characterAddress;
@@ -343,11 +343,90 @@ public unsafe class KoStripController : IDisposable
         foreach (var slot in Slots)
         {
             if (!slot.Enabled(config)) continue;
+            // A knockout leaves alone a slot already off (one at a time on hits, StripNextOnHit) and still
+            // as it was left. Detach Now still takes every selected slot.
+            if (knockout && StillRemoved(characterAddress, slot, glamState))
+            {
+                accepted = true;
+                continue;
+            }
             if (other && !dismemberment.HasEquipmentInSlot(characterAddress, slot.ModelSlot)) continue;
             accepted |= PrepareSlot(characterAddress, objectIndex, slot, glamState, other);
         }
 
         if (accepted) stripped.Add(characterAddress);
+    }
+
+    // A slot this controller removed from this same actor that still shows what the removal left (the
+    // player's: Glamourer's item for it, from the state captured just now; others: the draw-data slot empty).
+    private bool StillRemoved(nint characterAddress, StripSlot slot, string? state)
+    {
+        var outfit = removedOutfits.Find(o => o.Address == characterAddress);
+        if (outfit == null || outfit.EntityId != ((GameObject*)characterAddress)->EntityId) return false;
+        var removed = outfit.Slots.Find(s => s.Slot.ApiSlot == slot.ApiSlot);
+        if (removed == null) return false;
+        if (!removed.ViaGlamourer) return ReadEquipmentModel(characterAddress, slot.GameSlot) == 0;
+        return removed.ItemSince is not { } since ||
+               !GlamourStateItems.TryRead(state, SlotName(slot), out var now, out _, out _) || now == since;
+    }
+
+    // ── One slot per hit, in a given order (the player only) ──────────────────────────────────────
+
+    /// <summary>Hits of one attacker that follow each other this closely are one attack (the shares of a multi-hit attack).</summary>
+    internal const float HitAttackGapSeconds = 1.0f;
+    /// <summary>At least this long between two slots coming off on hits, whoever strikes.</summary>
+    internal const float HitMinIntervalSeconds = 0.4f;
+    private readonly Dictionary<uint, float> lastHitByAttacker = new();
+    private float lastHitStrip = float.NegativeInfinity;
+
+    /// <summary>
+    /// A hit landed on the living player (HP taken, not guarded). With <paramref name="enabled"/>, the first
+    /// slot of <paramref name="order"/> (equipment slots, <see cref="DrawDataContainer.EquipmentSlot"/> values)
+    /// that is still worn, not already coming off and not already removed comes off with the usual physical
+    /// drop, garments sliding off the body. At most one slot per attack: only an attacker's first hit after
+    /// a pause longer than <see cref="HitAttackGapSeconds"/> counts, and only once
+    /// <see cref="HitMinIntervalSeconds"/> has passed since the last slot taken this way. Slots taken here are
+    /// remembered like any other (put back on reset; the knockout does not take them again).
+    /// Returns the slot started, or -1.
+    /// </summary>
+    public int StripNextOnHit(nint playerAddress, bool enabled, IReadOnlyList<int> order,
+        uint attackerId, string attackerName, float now)
+    {
+        if (!enabled || playerAddress == nint.Zero || order.Count == 0) return -1;
+        var player = Core.Services.ObjectTable.LocalPlayer;
+        if (player == null || player.Address != playerAddress) return -1;
+
+        // A clock that went back (a new fight) starts every count over.
+        if (now < lastHitStrip) lastHitStrip = float.NegativeInfinity;
+        var newAttack = !lastHitByAttacker.TryGetValue(attackerId, out var last) ||
+                        now < last || now - last > HitAttackGapSeconds;
+        lastHitByAttacker[attackerId] = now;
+        if (!newAttack || now - lastHitStrip < HitMinIntervalSeconds) return -1;
+
+        var gameObj = (GameObject*)playerAddress;
+        if (gameObj->DrawObject == null) return -1;
+        string? glamState = null;
+        var stateRead = false;
+        for (var position = 0; position < order.Count; position++)
+        {
+            var index = Array.FindIndex(Slots, s => (int)s.GameSlot == order[position]);
+            if (index < 0) continue;
+            var slot = Slots[index];
+            if (preparedStrips.Exists(p => p.Address == playerAddress && p.Slot.ApiSlot == slot.ApiSlot)) continue;
+            if (!dismemberment.HasEquipmentInSlot(playerAddress, slot.ModelSlot)) continue;
+            if (!stateRead)
+            {
+                stateRead = true;
+                glamState = glamourer.GetStateBase64((int)gameObj->ObjectIndex);
+            }
+            if (StillRemoved(playerAddress, slot, glamState)) continue;
+            if (!PrepareSlot(playerAddress, gameObj->ObjectIndex, slot, glamState, other: false, slideOff: true))
+                continue;
+            lastHitStrip = now;
+            log.Info($"HitStrip: slot {SlotName(slot)} ({position + 1}/{order.Count}) after hit by {attackerName}");
+            return order[position];
+        }
+        return -1;
     }
 
     /// <summary>
@@ -364,6 +443,8 @@ public unsafe class KoStripController : IDisposable
         stripped.Clear();
         awaitingRagdoll.Clear();
         others.Clear();
+        lastHitByAttacker.Clear();
+        lastHitStrip = float.NegativeInfinity;
         if (restoreOutfits)
             foreach (var outfit in removedOutfits) RestoreOutfit(outfit);
         removedOutfits.Clear();
@@ -480,7 +561,7 @@ public unsafe class KoStripController : IDisposable
     }
 
     private bool PrepareSlot(nint characterAddress, uint objectIndex,
-        StripSlot slot, string? glamourBase64, bool other)
+        StripSlot slot, string? glamourBase64, bool other, bool slideOff = false)
     {
         if (preparedStrips.Exists(p => p.Address == characterAddress && p.Slot.ApiSlot == slot.ApiSlot))
             return true;
@@ -499,7 +580,8 @@ public unsafe class KoStripController : IDisposable
         foreach (var drop in drops)
         {
             var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, drop.KeepSlot,
-                glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone);
+                glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone,
+                slideOff: slideOff);
             if (operation == null)
             {
                 foreach (var piece in preparation.Pieces) piece.Cancel();

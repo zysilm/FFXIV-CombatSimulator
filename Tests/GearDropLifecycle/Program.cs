@@ -428,6 +428,78 @@ unsafe class Program
                 f.Controller.Reset(restoreOutfits: true);
                 Check(f.Worn(f.Actor, DrawDataContainer.EquipmentSlot.Body) == Fixture.PlayerBody && f.Glamour.Restores.Count == 0, "not put back directly");
             }),
+            // One slot per attack on the player, in a given order (StripNextOnHit).
+            ("hits take the listed slots in order, skipping what is not worn", () => {
+                using var f = new Fixture(); f.Glamour.Worn["Neck"] = (3001, 0, 0);
+                var order = new List<int> { 5, 6, 3, 1 }; // Ears (not worn), Neck, Legs, Body
+                f.Drops.Bare.Add(5);
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 6, "necklace not first");
+                Check(f.Drops.Spawns.Count == 1 && f.Drops.Spawns[0] == (6, "j_kubi") && f.Drops.SpawnModes[0].SlideOff,
+                    "necklace not dropped as an accessory, or not sliding off");
+                Check(f.Log.Lines.Contains("HitStrip: slot Neck (2/4) after hit by A"), "no log line");
+                f.Commit();
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f) == 3, "legs not second");
+                f.Commit();
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 4f) == 1, "body not third");
+                f.Commit();
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 6f) == -1 && f.Drops.Calls == 3,
+                    "took a slot again once the list was done");
+                Check(f.Glamour.PersistentRemoves == 3, "not removed like a knockout's slots");
+            }),
+            ("a slot still coming off is not taken again", () => {
+                using var f = new Fixture(); var order = new List<int> { 1, 3 };
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "body not first");
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 2, "B", 1f) == 3, "legs not next while body loads");
+                Check(f.Drops.Spawns.Count(s => s.Slot == 1) == 1, "body prepared twice");
+            }),
+            ("a multi-hit attack takes one slot", () => {
+                using var f = new Fixture(); var order = new List<int> { 1, 3, 4 };
+                foreach (var t in new[] { 0f, .3f, .6f, .9f, 1.5f })
+                    f.Controller.StripNextOnHit(f.Address, true, order, 7, "A", t);
+                Check(f.Drops.Spawns.Count == 1, $"one attack took {f.Drops.Spawns.Count} slot(s)");
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 7, "A", 1.5f + KoStripController.HitAttackGapSeconds + .1f) == 3,
+                    "the attacker's next attack took nothing");
+            }),
+            ("hits from several attackers are spaced by the minimum interval", () => {
+                using var f = new Fixture(); var order = new List<int> { 1, 3, 4 };
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "first hit took nothing");
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 2, "B", KoStripController.HitMinIntervalSeconds - .1f) == -1,
+                    "a second attacker's hit inside the interval took a slot");
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 3, "C", KoStripController.HitMinIntervalSeconds + .1f) == 3,
+                    "a hit after the interval took nothing");
+            }),
+            ("off, an empty list or another actor take nothing", () => {
+                using var f = new Fixture(); var order = new List<int> { 1 };
+                Check(f.Controller.StripNextOnHit(f.Address, false, order, 1, "A", 0f) == -1, "took a slot while off");
+                Check(f.Controller.StripNextOnHit(f.Address, true, new List<int>(), 2, "B", 5f) == -1, "empty list took a slot");
+                Check(f.Controller.StripNextOnHit(f.OtherAddress, true, order, 3, "C", 10f) == -1, "took a slot off another actor");
+                Check(f.Drops.Calls == 0 && f.Glamour.Calls == 0, "touched anything");
+            }),
+            ("a combat reset puts back slots taken on hits", () => {
+                using var f = new Fixture(); var order = new List<int> { 1, 3 };
+                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f); f.Commit();
+                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f); f.Commit();
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Contains((0, "Body", 2002UL, (byte)7, (byte)9, false)) &&
+                      f.Glamour.Restores.Contains((0, "Legs", 2004UL, (byte)3, (byte)0, false)) && f.Glamour.Restores.Count == 2,
+                    "hit-taken slots not put back");
+                // A new fight (its clock starts over) takes them again.
+                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "nothing taken after the reset");
+            }),
+            ("a knockout does not take slots already taken on hits", () => {
+                using var f = new Fixture(); f.Config.KoStripLegs = f.Config.KoStripFeet = true;
+                var order = new List<int> { 1, 3 };
+                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f); f.Commit();       // body off
+                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f);                   // legs still loading
+                f.Controller.StripOnKo(f.Address);
+                Check(f.Drops.Spawns.Count(s => s.Slot == 1) == 1 && f.Drops.Spawns.Count(s => s.Slot == 3) == 1,
+                    "the knockout took a hit-taken slot again");
+                Check(f.Drops.SpawnModes.Count(s => s.Slot == 4 && !s.SlideOff) == 2, "the knockout did not take the rest as configured");
+                f.Commit();
+                Check(f.Glamour.PersistentRemoves == 3, "wrong removals");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 3, "not everything put back");
+            }),
         };
         foreach (var (name, test) in tests) { test(); Console.WriteLine($"PASS {name}"); }
     }

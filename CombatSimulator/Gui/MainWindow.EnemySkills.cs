@@ -26,7 +26,7 @@ public partial class MainWindow
         }
     }
 
-    private static readonly string[] EnemyAreaMarkerLabels = { "Game omens", "Drawn outlines", "Classic circles" };
+    private static readonly string[] EnemyAreaMarkerLabels = { "Drawn outlines", "Classic circles" };
 
     private void DrawEnemySkillsContent()
     {
@@ -43,33 +43,14 @@ public partial class MainWindow
         HelpMarker("Most real skills kept per monster (their own species' skills: area, cast, animation).\n" +
                    "Area skills are preferred, plus one single-target attack. 0 = monsters auto-attack only.");
 
-        var markers = !config.EnemyTelegraphRealShapes ? 2 : config.EnemyNativeOmenVfx ? 0 : 1;
+        var markers = config.EnemyTelegraphRealShapes ? 0 : 1;
         ImGui.SetNextItemWidth(180f);
         if (ImGui.Combo("Area markers##enemySkills", ref markers, EnemyAreaMarkerLabels, EnemyAreaMarkerLabels.Length))
         {
-            config.EnemyTelegraphRealShapes = markers != 2;
-            config.EnemyNativeOmenVfx = markers == 0;
+            config.EnemyTelegraphRealShapes = markers == 0;
             config.Save();
         }
-        HelpMarker("Game omens: areas take their real shape (cone, line, donut, circle) and use the game's own ground marker.\n" +
-                   "Drawn outlines: real shapes, drawn by the plugin.\n" +
+        HelpMarker("Drawn outlines: areas take their real shape (cone, line, donut, circle), drawn by the plugin.\n" +
                    "Classic circles: every attack uses a simple circle. Real cast times only apply to real shapes.");
-
-        if (markers == 0)
-        {
-            EnemySkillToggle("Outline over omen", () => config.EnemyAreaOverlayWithOmen, v => config.EnemyAreaOverlayWithOmen = v,
-                "Also draw the outline on top of the native marker.");
-        }
-    }
-
-    private void EnemySkillToggle(string label, Func<bool> get, Action<bool> set, string tooltip)
-    {
-        var value = get();
-        if (ImGui.Checkbox(label, ref value))
-        {
-            set(value);
-            config.Save();
-        }
-        HelpMarker(tooltip);
     }
 }

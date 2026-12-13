@@ -450,7 +450,7 @@ public static class BattleRuleFactory
 | `CorpseModule` | `ragdollController`、`npcRagdolls`、`pendingNpcRagdolls`、`pendingNpcRagdollAddresses`、`npcRagdollStaggerBudget`、`weaponDropController`、`dismembermentController`、`armorDetachmentController`、`arrowImpactController`、`playerWeaponVisibilityController` | `ICorpseQuery（2026-11-15 起在 `Combat/ICorpseQuery.cs`，public，由构造注入队友管理器）` |
 | `CameraModule` | `cameraModeCoordinator`、`gameCameraUpdateHook`、`activeCameraController`、`dynamicCameraController`、`deathShotDirector`（2026-11-22，自动死亡镜头，自己驱动，只在 Duel 模式）、`cutsceneShotDirector` | — |
 | `FightingModule`（2026-11-15 删除） | `fightingModeController`、`fightingCombatController`、`enemyControlController`（后者已移到 `ActorsModule`） | `ICorpseGrab`、“谁被外部接管”的查询 |
-| `PresentationModule` | `mainWindow`、`hpBarOverlay`、`damageNumbers`、`combatLogWindow`、各 overlay、`enemyOmenVfx`、`voiceDirector`、`updateLogPopupController` | — |
+| `PresentationModule` | `mainWindow`、`hpBarOverlay`、`damageNumbers`、`combatLogWindow`、各 overlay、`voiceDirector`、`updateLogPopupController` | — |
 | `SafetyDevModule` | `hookSafetyChecker`、`devExperimental`、`Plugin.cs:80-96` 的 partial 钩子 | — |
 
 插件类只剩：构造各模块、宿主事件（5 条）、斜杠命令、§6.4 的每帧清单、§6.3 的订阅清单。
@@ -550,7 +550,7 @@ public sealed class CombatEvents                   // 类型化事件；订阅�
 | 3 | Glamourer 排队、`animationController.Tick`、`victoryCelebration.Tick`、护甲 | 993–997 | 跑 |
 | 4 | 镜头：Fighting → 动态镜头 → 可选模块的导演 → 镜头钩子 → 仲裁 → 主动镜头 | 1002–1008 | 跑 |
 | 5 | `playerTargetController.Tick` | 1012 | 跑 |
-| 6 | **预警结算**：`playerGuardController` → `telegraphSystem` → `enemyAreaMarkers` → `enemyOmenVfx` | 1019–1022 | 跑 |
+| 6 | **预警结算**：`playerGuardController` → `telegraphSystem` → `enemyAreaMarkers` | 1019–1022 | 跑 |
 | 7 | `fightingCombatController`、`actionModeController`、`hitFeedbackController` | 1026–1034 | 跑 |
 | 8 | 观众、子模块世界级、缩放、箭 | 1038–1041 | 跑 |
 | 9 | **导航网格** `EnsureAround`（仅战斗中）、`navMesh.Tick`；世界几何；可选模块的效果 | 1043–1048 | 跑 |

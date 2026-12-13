@@ -164,7 +164,7 @@ public partial class ActionDataProvider
         ApplyDatabaseOverride(actionId, data);
 
         // Area details the shape alone can't carry: the omen's cone angle and the donut hole.
-        ResolveOmen(action, data);
+        ResolveConeAngle(action, data);
         if (data.Shape == AoeShape.Donut)
             data.InnerRadius = data.Radius * CastTypeMapping.DonutInnerFraction;
 
@@ -271,11 +271,9 @@ public partial class ActionDataProvider
 
     /// <summary>
     /// The Omen sheet names the ground marker the game draws under a cast (e.g. gl_fan090_1bf).
-    /// The name also carries the cone's full angle, which the Action sheet itself does not. The
-    /// VFX path is only kept when the file exists: a missing .avfx handed to the game's loader
-    /// can take down its file thread, so every consumer can trust a non-empty path.
+    /// The name carries the cone's full angle, which the Action sheet itself does not.
     /// </summary>
-    private void ResolveOmen(Action action, ActionData data)
+    private void ResolveConeAngle(Action action, ActionData data)
     {
         try
         {
@@ -284,14 +282,10 @@ public partial class ActionDataProvider
                 return;
 
             data.ConeAngleDeg = CastTypeMapping.ParseConeAngleDeg(name);
-            var withExt = name.EndsWith(".avfx", StringComparison.OrdinalIgnoreCase) ? name : name + ".avfx";
-            var path = withExt.Contains('/') ? withExt : $"vfx/omen/eff/{withExt}";
-            if (dataManager.FileExists(path))
-                data.OmenVfxPath = path;
         }
         catch (Exception ex)
         {
-            log.Warning(ex, $"[VFX] Failed to resolve omen for action {data.ActionId}");
+            log.Warning(ex, $"[VFX] Failed to read the cone angle for action {data.ActionId}");
         }
     }
 

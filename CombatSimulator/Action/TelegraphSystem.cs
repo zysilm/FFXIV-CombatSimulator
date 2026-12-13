@@ -59,6 +59,11 @@ public sealed class ActiveTelegraph
     /// <summary>Real-shape snapshot (only when real-shape telegraphs are on); see <see cref="TelegraphShape"/>.</summary>
     public TelegraphShape Shape;
     public bool HasShape;
+    /// <summary>
+    /// Action row the area came from: the request's own, or — for an auto-attack that
+    /// borrowed an area row's animation — that row (<see cref="EnemyAttackArea.Source"/>).
+    /// </summary>
+    public uint AreaActionId;
     public int MarkerId;
 
     public bool IsApproachActive => LeadInElapsed >= LeadInTotal;
@@ -85,6 +90,8 @@ public sealed class TelegraphSystem
     private readonly IPluginLog log;
     private readonly EnemyAreaMarkers markers;
     private readonly List<ActiveTelegraph> active = new();
+    // Borrowed area rows already announced in the log (one line per row per session).
+    private readonly HashSet<uint> loggedBorrowedAreas = new();
 
     public IReadOnlyList<ActiveTelegraph> Active => active;
 
@@ -153,13 +160,19 @@ public sealed class TelegraphSystem
 
         // Real shape: snapshot the action's own area now (origin, facing, size), draw it, and hit
         // against exactly it at the strike. Off ⇒ the legacy circle on the target below.
+        // An auto-attack that plays a borrowed area row's animation takes that row's area too.
         var hasShape = false;
         var shape = default(TelegraphShape);
+        var areaActionId = req.ActionId;
 
         if (config.EnemyTelegraphRealShapes)
         {
-            shape = SnapshotShape(combatEngine, source, req, target);
+            shape = SnapshotShape(combatEngine, source, req, target, prepared?.ActionId ?? 0, out areaActionId);
             hasShape = true;
+            if (req.IsAutoAttack && shape.IsArea && loggedBorrowedAreas.Add(areaActionId))
+                log.Info($"Telegraph: {source.Name}'s auto-attack takes the area of borrowed action {areaActionId} " +
+                         $"({shape.Kind} r{shape.Radius:F1} w{shape.Width:F1} {float.RadiansToDegrees(shape.HalfAngleRad * 2f):F0}°, " +
+                         $"windup {windup:F2}s).");
         }
 
         // The enemy's real swing fires at the strike (when the circle closes), so it stays
@@ -168,6 +181,7 @@ public sealed class TelegraphSystem
         {
             Shape = shape,
             HasShape = hasShape,
+            AreaActionId = areaActionId,
             Frames = frames,
             Burst = frames.Length > 1 ? new NpcStrikeBudget(frames.Length) : null,
             Source = source,
@@ -193,7 +207,7 @@ public sealed class TelegraphSystem
     private void AddMarker(ActiveTelegraph t)
     {
         if (t.HasShape)
-            t.MarkerId = markers.Add(t.Source.SimulatedEntityId, t.Request.ActionId,
+            t.MarkerId = markers.Add(t.Source.SimulatedEntityId, t.AreaActionId,
                 t.Shape, t.LeadInTotal + t.WindupTotal, telegraph: t);
     }
 
@@ -310,34 +324,34 @@ public sealed class TelegraphSystem
     }
 
     /// <summary>Real-shape areas resolve everyone standing in them, not just the primary.</summary>
-    private static bool HasArea(ActiveTelegraph t) => t.HasShape && t.Shape.IsArea;
+    private static bool HasArea(ActiveTelegraph t) => EnemyAttackArea.HitArea(t.HasShape, t.Shape) != null;
 
     /// <summary>
-    /// Snapshot the area of an enemy attack against <paramref name="target"/>, mirroring how
-    /// <see cref="CombatEngine.ProcessNpcAction"/> reads the action (a sized single-target skill
-    /// becomes a caster circle there, so it does here too).
+    /// Snapshot the area of an enemy attack against <paramref name="target"/> (<see cref="EnemyAttackArea"/>):
+    /// a skill's own row, or for an auto-attack the area row whose animation it borrowed
+    /// (<paramref name="borrowedActionId"/>, the attack pool's ActionId); anything else is the circle on the
+    /// target. <paramref name="areaActionId"/> is the row the area came from (logged once per borrowed row).
     /// </summary>
     public static TelegraphShape SnapshotShape(
-        CombatEngine engine, SimulatedNpc source, in NpcAttackRequest req, SimulatedEntityState target)
+        CombatEngine engine, SimulatedNpc source, in NpcAttackRequest req, SimulatedEntityState target,
+        uint borrowedActionId, out uint areaActionId)
     {
-        var data = req.IsAutoAttack ? null : engine.GetActionData(req.ActionId);
-        var shape = data?.Shape ?? AoeShape.Single;
-        var radius = req.Radius > 0f ? req.Radius : data?.Radius ?? 0f;
-        if (req.Radius > 0f && shape == AoeShape.Single)
-            shape = AoeShape.CircleSelf;
+        var skill = req.IsAutoAttack ? null : AreaOf(engine.GetActionData(req.ActionId));
+        var borrowed = req.IsAutoAttack && borrowedActionId != 0 ? AreaOf(engine.GetActionData(borrowedActionId)) : null;
+        var area = EnemyAttackArea.Source(req.IsAutoAttack, skill, borrowed);
+        areaActionId = req.IsAutoAttack && area != null ? borrowedActionId : req.ActionId;
 
-        return TelegraphShape.Build(
-            shape,
-            data?.CastType ?? 1,
-            radius,
-            data?.Width ?? 0f,
-            data?.ConeAngleDeg ?? CastTypeMapping.DefaultConeAngleDeg,
-            data?.InnerRadius ?? 0f,
+        return EnemyAttackArea.Snapshot(
+            area,
+            req.Radius,
             engine.GetSimulatedEntityPosition(source.State),
             source.HitboxRadius,
             engine.GetSimulatedEntityPosition(target),
-            req.Radius > 0 ? req.Radius : MeleeStrikeRadius);
+            MeleeStrikeRadius);
     }
+
+    private static ActionArea? AreaOf(ActionData? data)
+        => data == null ? null : new ActionArea(data.Shape, data.CastType, data.Radius, data.Width, data.ConeAngleDeg, data.InnerRadius);
 
     private SimulatedActionResult ResolveStrike(ActiveTelegraph t, ulong excludeTargetId = 0)
         => combatEngine.ProcessNpcAction(
@@ -347,7 +361,7 @@ public sealed class TelegraphSystem
             suppressCastVfx: t.CastVfxPlayed,
             modelVfxActionId: t.ModelVfxActionId,
             modelTimelineOwnsVfx: t.ModelTimelineOwnsVfx,
-            area: HasArea(t) ? t.Shape : null,
+            area: EnemyAttackArea.HitArea(t.HasShape, t.Shape),
             excludeTargetId: excludeTargetId, burst: t.Burst);
 
     private void DoGuard(ActiveTelegraph t)

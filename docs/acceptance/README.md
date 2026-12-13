@@ -11,7 +11,7 @@ Branches kept for selective rollback:
 | `fix/interaction-bugs` | Bug fixes from the review (section 1) |
 | `feat/voice` | Enemy voices, phase 1 — [voice.md](voice.md) |
 | `feat/victory-story` | Victory celebration, story pool/grips/scripted grab, spectator reactions — [victory-story.md](victory-story.md) |
-| `feat/monster-skills` | Monster real skills, real-shape telegraphs, omen markers, casts, phases — [monster-skills.md](monster-skills.md) |
+| `feat/monster-skills` | Monster real skills, real-shape telegraphs, casts, phases — [monster-skills.md](monster-skills.md) |
 | `feat/ai-movement` | Enhanced enemy tactics — [ai-movement.md](ai-movement.md) |
 
 Integration-only commits: "Idle until engaged" defaults off (public builds have no auto-engage control);
@@ -22,9 +22,8 @@ casters hold position while a snapshotted area cast channels.
 1. **Voice native call.** Enable *Enemy voices*, start a fight, press **Preview** next to an enemy in
    Enemy Voices > Advanced. If the game crashes or nothing plays, stop here and leave voices off — see
    [voice.md](voice.md) section 0.
-2. **Omen markers.** Enable *Monster real skills* + *Real-shape telegraphs* + *Native omen markers*, fight one
-   coeurl/goobbue. Markers must appear (or fall back to outlines) without errors; turn markers off if they
-   misplace — see [monster-skills.md](monster-skills.md).
+2. **Omen markers.** Removed (2026-12-13): the game's omen did not line up with the area, so areas are drawn
+   outlines only — see [monster-skills.md](monster-skills.md) section 3.
 3. With every new flag **off**, play one ordinary fight and confirm it looks like before apart from section 1.
 
 ## 1. Bug fixes (always on)
@@ -59,7 +58,7 @@ spots capped inside attack reach; player self-centred AoEs (Overpower etc.) now 
 | Victory celebration | Main window → Victory Celebration | [victory-story.md](victory-story.md) §a |
 | Story pool / line variants / grips / scripted grab / cues | Dev → Stories | [victory-story.md](victory-story.md) §b–h; example profiles in `examples.json.example` |
 | Spectator reactions / outcome chatter | Spectators section | [victory-story.md](victory-story.md) §f |
-| Monster real skills, telegraphs, omens, casts, phases, humanoid AoE | Map enemies → Enemy skills | [monster-skills.md](monster-skills.md) |
+| Monster real skills, telegraphs, casts, phases, humanoid AoE | Map enemies → Enemy skills | [monster-skills.md](monster-skills.md) |
 | Enhanced enemy tactics (+ sub-switches) | Combat tab → Enhanced enemy tactics | [ai-movement.md](ai-movement.md) |
 
 ## 3. Interactions to watch when several features are on

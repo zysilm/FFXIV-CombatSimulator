@@ -4,7 +4,7 @@ Branch `feat/monster-skills`. Covers what enemies use, how it is telegraphed and
 **Every new option defaults off.** With all of them off, enemies behave as before, except for the
 one data fix in section 0. All options live in **Map enemies**, right under the **Humanoid skills**
 slider (heading "Enemy skills"). Kit options (monster skills, humanoid AoE, HP phases) only affect
-enemies **spawned or registered after** you change them. Shape, omen and cast options take effect
+enemies **spawned or registered after** you change them. Shape and cast options take effect
 straight away.
 
 Offline tests: `dotnet run --project Tests/MonsterSkills/MonsterSkills.csproj -c Release` (60 checks:
@@ -44,7 +44,6 @@ plus all player damage actions):
 - Cone angle comes from the omen name (`gl_fan120` means 120°). It is 90° when there is no omen,
   which covers every player cone.
 - Donuts get a safe hole (40% of the radius, which is a heuristic: the sheet has no inner radius).
-- The omen VFX path is recorded only when the file exists.
 
 **Visible effect with every option off.** Player PBAoEs that are self-targeted type 2 (Overpower,
 Steel Cyclone, Total Eclipse and similar) now splash around **the player** instead of around the
@@ -117,43 +116,14 @@ The rules at the strike:
 **Unverified.** The overlay's ground height is the caster's Y. On slopes, long lines may float or
 sink a little.
 
-## 3. Native omen markers — `Native omen markers` (needs 2) and `Outline over omen`
+## 3. Native omen markers — removed (2026-12-13)
 
-**What changed.**
-- Each area gets the action's Omen-sheet ground marker. If the action has none, it gets a generic
-  marker of the same shape: `general_1bf` circle, `general02f` rect, or `gl_fanNNN_1bf` fan.
-- The marker is placed and turned to match the snapshot. Rects scale to (half width, 1, length);
-  circles, cones and donuts scale to (r, 1, r).
-- The transform is written every frame, and the marker is removed when the area resolves.
-- If the marker can't be shown, the drawn outline takes over.
-- `Outline over omen` draws both, so you can check that they line up.
-
-**Crash-risk mitigations.**
-- A path is used only after `IDataManager.FileExists` confirms it, checked twice: once when the
-  action data is built and again before spawning. All 57 omen paths referenced by monster rows
-  exist. Of the generic fans, 030/060/090/120/150/180 exist; 270 and 135 do not, and those fall
-  back to the outline.
-- The VFX is bound to the **local player**, not the casting NPC: other plugins hooking actor VFX
-  creation have crashed on our modified NPCs. The binding only gives Penumbra a collection; the
-  transform is overwritten.
-- The pointer lifetime goes through the existing `CreateManualVfx` / `IsManualVfxAlive` /
-  `RemoveManualVfx` set. The dtor hook drops pointers the game frees.
-- Every area marker has a hard lifetime of its duration + 1s, so a missed removal can't leave an
-  omen on the floor. Reset clears everything, and plugin unload removes live omens.
-
-**Test.**
-1. Turn on 2 and 3, plus `Outline over omen`.
-2. Coeurl Megablaster: the red game fan lines up with the outline.
-3. A cyclops Glower line covers the drawn rectangle.
-4. Turn the outline option off. Only the game marker shows.
-5. Zone out mid-cast: no crash, and no lingering marker.
-
-**Unverified.**
-- Whether an actor-bound omen with an overwritten transform renders at the written position: it
-  could snap to the player. If it does, turn the option off. The outline still works.
-- Rect omen origin and direction (some `general02f` files may be centred instead of starting at
-  the origin).
-- Fan omens might need an extra yaw offset.
+The game's own omen under each area ("Game omens" in `Area markers`, with `Outline over omen`) was
+removed after in-game testing: the marker did not sit where the area is. The omen VFX was bound to
+the local player (an actor VFX), and the game re-poses an actor VFX from its owner every frame, so
+the transform the plugin wrote each frame did not hold (the risk listed as unverified here before).
+`Area markers` is now **Drawn outlines** / **Classic circles**; a saved Game omens choice loads as
+Drawn outlines. The Omen sheet is still read for the cone angle (`gl_fan120` means 120°).
 
 ## 4. Telegraphed casts — `Telegraphed casts` (needs 2) and `Longest cast` (default 5s)
 

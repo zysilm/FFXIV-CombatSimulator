@@ -16,8 +16,7 @@ namespace CombatSimulator.Gui;
 /// circle, cone, rectangle or donut — projected onto the ground the same way
 /// <see cref="TelegraphOverlay"/> projects its circles. A translucent fill grows from the origin
 /// with the cast/windup progress over the full outline, so the zone reads as "filling up". The
-/// outline is the exact area the hit test uses. Markers whose native omen VFX is showing are
-/// skipped unless the overlay is asked to draw on top of it.
+/// outline is the exact area the hit test uses.
 /// </summary>
 public sealed class EnemyAreaOverlay
 {
@@ -28,9 +27,6 @@ public sealed class EnemyAreaOverlay
     private readonly EnemyAreaMarkers markers;
     private readonly IGameGui gameGui;
     private readonly ActionCombat.IEnemyAreaDisplaySettings config;
-
-    /// <summary>True when a native omen is rendering for this marker (set by the omen layer).</summary>
-    public Func<EnemyAreaMarker, bool>? HasNativeOmen { private get; set; }
 
     public EnemyAreaOverlay(EnemyAreaMarkers markers, IGameGui gameGui, ActionCombat.IEnemyAreaDisplaySettings config)
     {
@@ -48,8 +44,6 @@ public sealed class EnemyAreaOverlay
         var drawList = ImGui.GetBackgroundDrawList();
         foreach (var m in list)
         {
-            if (HasNativeOmen?.Invoke(m) == true && !config.EnemyAreaOverlayWithOmen)
-                continue;
             // Single-target strike circles are the legacy telegraph, still governed by its own
             // "Show telegraph circles" switch; only real areas are always drawn.
             if (!m.Shape.IsArea && !config.ShowTelegraphs)

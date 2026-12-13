@@ -67,6 +67,17 @@ rig in the controller's own simulation. Log: `GearDrop: clone idx=... lost the b
   `RevertState`. Log: `KoStrip: outfit of 0x... (idx=N) put back: A slot(s), B left as changed since`.
 - A zone change, a logout and unloading the plugin write nothing.
 
+## One slot per hit (2026-12-13)
+
+`KoStripController.StripNextOnHit` takes one slot off the player per landed attack, in an order the caller gives
+(a Dev option). The first listed slot that is still worn (`HasEquipmentInSlot`), not being prepared and not already
+removed (`StillRemoved`) goes through the same preparation, commit and record as any other slot, with
+`SpawnGearDrop(slideOff: true)`: a top or lower garment does not wait for the body to rest, and its held segments
+slide off past the feet (slip mode 4, "Slide off"), whatever Hold slip is set to. Accessories drop as usual.
+An attacker's hits closer than 1.0 s apart are one attack (only its first hit counts); two slots are at least
+0.4 s apart. A knockout skips slots already removed and still as left; Detach Now does not skip them.
+Log: `HitStrip: slot Neck (1/3) after hit by …`.
+
 ## Validation and limits
 
 Run `dotnet run --project Tests/GearDropLifecycle/GearDropLifecycle.csproj -c Release` to check the full slot list,
