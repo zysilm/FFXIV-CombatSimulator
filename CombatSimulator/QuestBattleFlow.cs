@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Linq;
+using System.Numerics;
 
 namespace CombatSimulator;
 
@@ -50,7 +51,10 @@ internal sealed record QuestRoster(uint Battle, uint Cut, string Title, QuestAct
 
 // Type 7 duties have no opening in InstanceContent. Cut zero is for direct launch only.
 // Field anchors are quest staging points, not exact instance spawn coordinates.
-internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, uint Anchor, QuestRoster Roster)
+// Quest is the row whose script starts the duty. Point replaces Field and Anchor
+// when the duty map has no open-world twin.
+internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, uint Anchor, QuestRoster Roster,
+    uint Quest = 0, Vector3? Point = null)
 {
     internal static readonly FieldBattle[] All =
     [
@@ -59,10 +63,11 @@ internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, ui
              new(6960, 6156, "Oroniri warrior"), new(6961, 6157, "Oroniri hunter"),
              new(6964, 6162, "Dotharli warrior"), new(6965, 6163, "Dotharli hunter")],
             [new(6955, 6146, "Lyse"), new(6956, 5575, "Gosetsu Everfall"),
-             new(6957, 6148, "Hien"), new(6958, 6149, "Cirina of the Laughing Reeds")])),
+             new(6957, 6148, "Hien"), new(6958, 6149, "Cirina of the Laughing Reeds")]), 68051),
         new(5026, 797, 622, 7587550, new(0x80000000u | 5026, 0, "The Will of the Moon",
             [new(9377, 6153, "Magnai the Older", true), new(9378, 7716, "Daidukul the Mirthful")],
-            [new(9379, 6148, "Hien")]))
+            [new(9379, 6148, "Hien")]), 68683),
+        .. QuestBattleCatalog.SoloDuties
     ];
 
     internal static FieldBattle? Find(uint key) => Array.Find(All, f => f.Roster.Battle == key);
@@ -329,7 +334,8 @@ internal static class QuestRosterMap
             [new(10665, 8396, "Giott the Aleforged")])
     ];
 
-    internal static readonly QuestRoster[] Profiles = [.. All, .. DutyBattle.All.Select(d => d.Roster), .. FieldBattle.All.Select(f => f.Roster)];
+    internal static readonly QuestRoster[] Profiles = [.. All, .. DutyBattle.All.Select(d => d.Roster), .. FieldBattle.All.Select(f => f.Roster),
+        .. DutyBattle.Intermediate.Select(d => d.Roster), .. QuestBattleCatalog.Rosters];
 
     internal static QuestRoster? Resolve(uint battle, uint cut)
         => Array.Find(Profiles, r => r.Battle == battle && r.Cut == cut);

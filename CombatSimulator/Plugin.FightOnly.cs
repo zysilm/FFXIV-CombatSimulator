@@ -11,13 +11,14 @@ namespace CombatSimulator;
 public sealed unsafe partial class CombatSimulatorPlugin
 {
     private sealed record FightEntry(QuestRoster Roster, BattleLink Link, QuestMap? Map,
-        string Chapter, string Kind, string Search);
+        string Chapter, string Kind, string Label, string Search);
 
     private FightEntry[]? fights;
     private FightEntry[] matches = [];
     private FightEntry? selectedFight;
     private static readonly string[] Chapters = ["All chapters", "A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
-    private static readonly string[] FightKinds = ["All battles", "Quest", "Dungeon", "Trial"];
+    // Quests are listed by journal group, so every choice can match something.
+    private static readonly string[] FightKinds = [.. QuestCategory.Names, "Dungeon", "Trial"];
     private string fightSearch = "";
     private int chapterFilter, kindFilter;
 
@@ -26,16 +27,23 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var link = new BattleLink(roster.Battle, roster.Cut, BattleSceneKind.None);
         var map = ResolveMap(link);
         var duty = DutyBattle.Find(roster.Battle);
-        var kind = duty?.Kind ?? "Quest";
+        var kind = duty?.Kind ?? QuestCategory.Names[2];
         var zone = FieldBattle.Find(roster.Battle)?.EventZone ?? map?.Zone ?? 0;
         var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
-        if (duty == null && roster.Cut != 0 &&
-            Services.DataManager.GetExcelSheet<QuestBattle>().GetRowOrDefault(roster.Battle) is { } battle &&
-            Services.DataManager.GetExcelSheet<Quest>().GetRowOrDefault(battle.Quest.RowId) is { } quest)
+        // A quest belongs to its own expansion and journal group, wherever it is fought.
+        var questId = QuestCategory.QuestOf(roster.Battle,
+            id => Services.DataManager.GetExcelSheet<QuestBattle>().GetRowOrDefault(id));
+        if (questId != 0 && Services.DataManager.GetExcelSheet<Quest>().GetRowOrDefault(questId) is { } quest)
+        {
             expansion = quest.Expansion.RowId;
+            if (duty == null) kind = QuestCategory.Names[QuestCategory.Classify(quest)];
+        }
         var chapter = expansion is uint id && id < Chapters.Length - 1 ? Chapters[id + 1] : "Other";
         var actors = string.Join(" ", roster.Enemies.Concat(roster.Allies).Select(a => a.Name));
-        return new(roster, link, map, chapter, kind, $"{roster.Title} {map?.Name} {actors}");
+        var label = duty is { Dungeon: true, RoomNumber: 0 }
+            ? $"{roster.Title} - Final Boss: {string.Join(" & ", roster.Enemies.Select(a => a.Name))}"
+            : roster.Title;
+        return new(roster, link, map, chapter, kind, label, $"{label} {map?.Name} {actors}");
     }
 
     private string? FightBlocked()
@@ -56,7 +64,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         bool changed = fights == null;
         if (fights == null)
         {
-            fights = QuestRosterMap.Profiles.Select(MakeFightEntry).OrderBy(f => f.Roster.Title).ToArray();
+            fights = QuestRosterMap.Profiles.Select(MakeFightEntry).OrderBy(f => f.Label).ToArray();
         }
         var width = ImGui.GetContentRegionAvail().X - 8;
         ImGui.SetNextItemWidth(width);
@@ -83,7 +91,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         {
             if (changed) ImGui.SetScrollY(0);
             foreach (var f in matches)
-                if (ImGui.Selectable($"{f.Roster.Title}##{f.Link.Battle}", selectedFight == f)) selectedFight = f;
+                if (ImGui.Selectable($"{f.Label}##{f.Link.Battle}", selectedFight == f)) selectedFight = f;
             ImGui.EndListBox();
         }
         if (selectedFight is not { } entry) { ImGui.TextDisabled("No matches"); return; }

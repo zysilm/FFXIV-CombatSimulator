@@ -9,6 +9,10 @@ using var stream=Assembly.GetExecutingAssembly().GetManifestResourceStream(Battl
     ?? throw new Exception("Bundled direct-name resource missing");
 var links=BattleNpcNameResolver.ReadLinks(stream);
 Check(links.Values.Sum(v=>v.Length)==20280,"Unexpected pinned dataset size");
+using var catalogStream=Assembly.GetExecutingAssembly().GetManifestResourceStream(BattleNpcNameResolver.ResourceName)!;
+var catalog=BattleNpcNameResolver.ReadCatalogLinks(catalogStream);
+Check(catalog[6829].SequenceEqual(new uint[]{6267}), "Missing dungeon Number XXIV");
+Check(catalog[16187].Contains(12392u), "Lost Subject Number XXIV");
 var names=new Dictionary<uint,string>{{118,"midge swarm"},{53,"unrelated same-number name"},{130,"lindwurm"},{206,"anole stalker"},{462,"snapscales"}};
 Check(BattleNpcNameResolver.Resolve(136,links,names).Any(n=>n.NameId==118&&n.Name=="midge swarm"),"Lost directly sourced swarm appearance");
 foreach(uint appearance in new uint[]{19257,19271})
@@ -35,4 +39,10 @@ var allNames=links.Values.SelectMany(n=>n).Distinct().ToDictionary(n=>n,n=>$"Loc
 foreach(var (appearance,ids) in links)
     foreach(var result in BattleNpcNameResolver.Resolve(appearance,links,allNames))
         Check(ids.Contains(result.NameId),"Resolver invented a pair outside direct source data");
+// A roster actor only spawns when the catalogue holds its exact appearance and name pair.
+var added=CombatSimulator.QuestBattleCatalog.Rosters.Concat(CombatSimulator.QuestBattleCatalog.SoloDuties.Select(f=>f.Roster)).ToArray();
+Check(added.Length==119,"Unexpected number of added quest battles");
+foreach(var roster in added)
+    foreach(var actor in roster.Enemies.Concat(roster.Allies))
+        Check(actor.NameId!=0&&catalog.TryGetValue(actor.BaseId,out var pairs)&&pairs.Contains(actor.NameId),$"{roster.Title}: {actor.Name} ({actor.BaseId}/{actor.NameId}) has no direct name link");
 Console.WriteLine($"PASS {checks} checks; {links.Count} base rows / 20,280 direct pairs, swarm regressions, localization, variants, missing-name fallback and strict CSV validation.");

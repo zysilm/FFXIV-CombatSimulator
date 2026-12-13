@@ -252,7 +252,7 @@ public class NpcCatalog
         {
             using var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(BattleNpcNameResolver.ResourceName)
                 ?? throw new InvalidDataException("Embedded direct battle NPC name links are missing.");
-            var links = BattleNpcNameResolver.ReadLinks(stream);
+            var links = BattleNpcNameResolver.ReadCatalogLinks(stream);
             log.Info($"Loaded bundled direct BNpc name links for {links.Count} BNpcBase rows.");
             return links;
         }

@@ -38,6 +38,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
     }
     private bool localScene, autoAttempted, linkedCombat;
     private long bailStarted, returnedAt;
+    private static bool SceneAirborne() =>
+        Services.Condition[ConditionFlag.Jumping] || Services.Condition[ConditionFlag.Jumping61];
 
     // Mirror the verified Hyperborea checkbox. Resolve all members before changing any state.
     private sealed class HyperControl
@@ -225,6 +227,12 @@ public sealed unsafe partial class CombatSimulatorPlugin
             if (layout != trip.Inn || !InReplayInn()) { returnedAt = 0; return; }
             if (returnedAt == 0) returnedAt = now;
             if (now - returnedAt < 750) return;
+            // Never block Revert on jumping. Bound the wait for physics after returning.
+            if (SceneAirborne())
+            {
+                if (now - returnedAt < 4000) return;
+                log.Warning($"QuestMap: still airborne after Revert inn={layout} player={Services.ObjectTable.LocalPlayer?.Position}");
+            }
             control.Disable();
             AppDomain.CurrentDomain.SetData(TripKey, null);
             sceneTrip = null;

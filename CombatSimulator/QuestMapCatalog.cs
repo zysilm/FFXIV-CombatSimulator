@@ -9,6 +9,16 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
 {
     internal static QuestMap? Resolve(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level, bool eventMap = false)
     {
+        if (FieldBattle.Find(battle) is { Point: { } landing } solo)
+        {
+            if (eventMap || territory(solo.EventZone) is not { } own || own.RowId != solo.EventZone ||
+                own.TerritoryIntendedUse.RowId != 29 || own.IsPvpZone ||
+                own.ContentFinderCondition.ValueNullable is not { } entry ||
+                entry.ContentLinkType != 1 || entry.Content.RowId != solo.Instance ||
+                entry.TerritoryType.RowId != solo.EventZone || own.Bg.ExtractText().Length == 0 ||
+                !float.IsFinite(landing.X + landing.Y + landing.Z)) return null;
+            return new(own.RowId, landing, own.PlaceName.Value.Name.ExtractText(), true, true);
+        }
         if (FieldBattle.Find(battle) is { } field)
         {
             if (eventMap || territory(field.EventZone) is not { } sourceZone ||
@@ -79,5 +89,27 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
             return new(eventZone, new(l.X, l.Y, l.Z), target.PlaceName.Value.Name.ExtractText(), l.Type != 40, true);
         }
         return new(zone, new(l.X, l.Y, l.Z), t.PlaceName.Value.Name.ExtractText(), l.Type != 40, taskMap);
+    }
+}
+
+// The journal groups quests the same way: section, then category, then genre.
+internal static class QuestCategory
+{
+    internal static readonly string[] Names = ["All battles", "Main Scenario", "Side Quests", "Class & Job Quests", "Role Quests"];
+
+    // Sections 0 and 1 hold the main scenario and section 6 class and job quests,
+    // where category 95 is the role quests. Everything else is a side quest.
+    internal static int Classify(Quest quest)
+    {
+        if (quest.JournalGenre.ValueNullable?.JournalCategory.ValueNullable is not { } category) return 2;
+        var section = category.JournalSection.RowId;
+        return section is 0 or 1 ? 1 : section != 6 ? 2 : category.RowId == 95 ? 4 : 3;
+    }
+
+    // Zero for dungeons, trials and unknown rows.
+    internal static uint QuestOf(uint battle, Func<uint, QuestBattle?> row)
+    {
+        if (FieldBattle.Find(battle) is { } field) return field.Quest;
+        return DutyBattle.Find(battle) == null && row(battle) is { } quest ? quest.Quest.RowId : 0;
     }
 }

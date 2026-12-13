@@ -272,10 +272,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
             var pos = player.Position;
             // Accept the floor under the player, even if they walked away from the marker.
             bool found = BGCollisionModule.RaycastMaterialFilter(pos + Vector3.UnitY * 2, -Vector3.UnitY, out var hit, 5f);
+            bool airborne = SceneAirborne();
             if (now >= nextLandingLog)
             {
                 nextLandingLog = now + 2000;
-                log.Info($"QuestMap: landing zone={layout} player={pos} floor={(found ? hit.Point.Y : float.NaN)} busy={Animation.AnimationController.PlayerBusyReason() ?? "none"}");
+                log.Info($"QuestMap: landing zone={layout} player={pos} floor={(found ? hit.Point.Y : float.NaN)} airborne={airborne} busy={Animation.AnimationController.PlayerBusyReason() ?? "none"}");
             }
             if (!found ||
                 !float.IsFinite(hit.Point.Y) || Math.Abs(hit.Point.Y - pos.Y) > 1.5f ||
@@ -308,7 +309,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 return;
             }
             recovery = default;
-            if (Animation.AnimationController.PlayerBusyReason() != null) { stableGround = 0; return; }
+            if (airborne || Animation.AnimationController.PlayerBusyReason() != null) { stableGround = 0; return; }
             if (stableGround == 0) stableGround = now;
             if (now - stableGround < 750) return;
             if (CheckMapPlugin(out _, true) != MapPlugin.Enabled) { CancelMap(); return; }
@@ -326,7 +327,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
     {
         if (ImGui.Begin("Quest Battle", ImGuiWindowFlags.AlwaysAutoResize))
         {
-            if (request.Link.Mode == SceneMode.EventMap || QuestMapAnchors.IsTaskMap(request.Link.Battle) || DutyBattle.Find(request.Link.Battle) != null) DrawTaskWarning();
+            if (request.Link.Mode == SceneMode.EventMap || QuestMapAnchors.IsTaskMap(request.Link.Battle) || DutyBattle.Find(request.Link.Battle) != null ||
+                FieldBattle.Find(request.Link.Battle)?.Point != null) DrawTaskWarning();
             if (loadingMap) ImGui.TextUnformatted($"Waiting for terrain in zone #{request.Zone}...");
             else
             {

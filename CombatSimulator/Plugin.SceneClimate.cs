@@ -24,20 +24,34 @@ public sealed unsafe partial class CombatSimulatorPlugin
                     p.InternalName == "Brio" && p.IsLoaded)) return;
 
             // Brio has no climate IPC. Only use the service contract checked locally.
-            var assembly = AppDomain.CurrentDomain.GetAssemblies().SingleOrDefault(a =>
-                a.GetName().Name == "Brio" && a.GetName().Version == new Version(0, 8, 0, 12));
-            if (assembly == null)
+            // A reloaded Brio leaves its old assembly in the AppDomain. Newest first.
+            var candidates = AppDomain.CurrentDomain.GetAssemblies().Where(a =>
+                a.GetName().Name == "Brio" && a.GetName().Version == new Version(0, 8, 0, 12)).Reverse().ToArray();
+            if (candidates.Length == 0)
             {
-                log.Info("QuestMap: skipping climate, unsupported or ambiguous Brio version");
+                log.Info("QuestMap: skipping climate, unsupported Brio version");
                 return;
             }
-            object? Service(string name)
+            static object? Find(System.Reflection.Assembly source, string name)
             {
                 object?[] args = { null };
-                var type = assembly.GetType("Brio.Game.World." + name, true)!;
-                return assembly.GetType("Brio.Brio", true)!.GetMethod("TryGetService")!
+                var type = source.GetType("Brio.Game.World." + name, true)!;
+                return source.GetType("Brio.Brio", true)!.GetMethod("TryGetService")!
                     .MakeGenericMethod(type).Invoke(null, args) is true ? args[0] : null;
             }
+            // The live copy is the first one that still hands out its services.
+            System.Reflection.Assembly? assembly = null;
+            foreach (var candidate in candidates)
+            {
+                try { if (Find(candidate, "TimeService") != null) { assembly = candidate; break; } }
+                catch { }
+            }
+            if (assembly == null)
+            {
+                log.Info($"QuestMap: skipping climate, no live Brio services in {candidates.Length} loaded copies");
+                return;
+            }
+            object? Service(string name) => Find(assembly, name);
 
             climateZone = current.RowId;
             if (climate.Minute is int minute && Service("TimeService") is { } time &&

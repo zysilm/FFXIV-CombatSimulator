@@ -1,0 +1,103 @@
+using System.Reflection;
+using CombatSimulator;
+using CombatSimulator.Npcs;
+using Lumina.Excel.Sheets;
+
+// Checks every catalogue entry against the installed game: the plugin's own map
+// resolution, its NPC name links, the quest that owns each battle and its journal group.
+internal static class GameData
+{
+    internal static void Run()
+    {
+        var sqpack = Environment.GetEnvironmentVariable("FFXIV_SQPACK") ??
+            @"C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack";
+        if (!Directory.Exists(sqpack))
+        {
+            Console.WriteLine("Game data not found. Map and name checks skipped.");
+            return;
+        }
+        using var game = new Lumina.GameData(sqpack);
+        int checks = 0;
+        void Check(bool ok, string what)
+        {
+            if (!ok) throw new Exception("Game data check failed: " + what);
+            checks++;
+        }
+        var territories = game.GetExcelSheet<TerritoryType>()!;
+        var levels = game.GetExcelSheet<Level>()!;
+        var bases = game.GetExcelSheet<BNpcBase>()!;
+        var models = game.GetExcelSheet<ModelChara>()!;
+        var quests = game.GetExcelSheet<Quest>()!;
+        var battles = game.GetExcelSheet<QuestBattle>()!;
+        var names = game.GetExcelSheet<BNpcName>()!.Where(n => n.Singular.ExtractText().Trim().Length > 0)
+            .ToDictionary(n => n.RowId, n => n.Singular.ExtractText());
+        using var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(BattleNpcNameResolver.ResourceName)
+            ?? throw new Exception("Bundled name links missing");
+        var links = BattleNpcNameResolver.ReadCatalogLinks(stream);
+
+        QuestMap? Map(uint battle) => QuestMap.Resolve(battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
+        // The catalogue lists an appearance under exactly one name id per distinct name.
+        void Actor(QuestRoster roster, QuestActor actor)
+        {
+            var row = bases.GetRowOrDefault(actor.BaseId);
+            Check(row != null && models.GetRowOrDefault(row.Value.ModelChara.RowId) is { Type: 1 or 2 or 3 },
+                $"{roster.Title}: {actor.Name} has no spawnable model");
+            Check(BattleNpcNameResolver.Resolve(actor.BaseId, links, names).Any(n => n.NameId == actor.NameId && n.Name == actor.Name),
+                $"{roster.Title}: {actor.Name} ({actor.BaseId}/{actor.NameId}) is not in the name catalogue");
+        }
+
+        var added = QuestBattleCatalog.Rosters.Concat(QuestBattleCatalog.SoloDuties.Select(f => f.Roster)).ToArray();
+        foreach (var roster in added)
+        {
+            var map = Map(roster.Battle);
+            Check(map != null && float.IsFinite(map.Position.X + map.Position.Y + map.Position.Z), $"{roster.Title}: map does not resolve");
+            foreach (var actor in roster.Enemies.Concat(roster.Allies)) Actor(roster, actor);
+        }
+        // Earlier entries keep resolving through the same path.
+        foreach (var roster in QuestRosterMap.Profiles) Check(Map(roster.Battle) != null, $"{roster.Title}: map does not resolve");
+
+        foreach (var roster in QuestBattleCatalog.Rosters)
+        {
+            var battle = battles.GetRowOrDefault(roster.Battle);
+            Check(battle != null && quests.GetRowOrDefault(battle.Value.Quest.RowId) is { } quest &&
+                quest.Name.ExtractText().Length > 0 && roster.Title.StartsWith(quest.Name.ExtractText().Trim(), StringComparison.Ordinal),
+                $"{roster.Title}: quest row");
+            Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == battle!.Value.Quest.RowId, $"{roster.Title}: quest lookup");
+            Check(QuestBattleCatalog.Rosters.Count(r => battles.GetRow(r.Battle).Quest.RowId == battle.Value.Quest.RowId) == 1 &&
+                QuestRosterMap.All.All(r => battles.GetRow(r.Battle).Quest.RowId != battle.Value.Quest.RowId),
+                $"{roster.Title}: repeated phase");
+            var map = Map(roster.Battle)!;
+            Check(map.TaskMap == QuestBattleCatalog.IsTaskMap(roster.Battle), $"{roster.Title}: task map flag");
+            if (roster.Cut != 0)
+                Check(battle.Value.QuestBattleParams.Any(p => p.ScriptValue == roster.Cut &&
+                    BattleSceneFilter.Classify(p.ScriptInstruction.ToString()) != BattleSceneKind.None) &&
+                    game.GetExcelSheet<CompleteJournal>()!.Any(j => j.Unknown0 + 65536u == battle.Value.Quest.RowId &&
+                        j.Cutscene.Any(c => c.RowId == roster.Cut)), $"{roster.Title}: journal scene");
+        }
+        foreach (var field in FieldBattle.All)
+        {
+            var quest = quests.GetRowOrDefault(field.Quest);
+            Check(quest != null && quest.Value.QuestParams.Any(p => p.ScriptArg == field.Instance &&
+                p.ScriptInstruction.ToString().StartsWith("QUESTBATTLE", StringComparison.Ordinal)), $"{field.Roster.Title}: quest does not start this duty");
+            Check(QuestCategory.QuestOf(field.Roster.Battle, id => battles.GetRowOrDefault(id)) == field.Quest, $"{field.Roster.Title}: quest lookup");
+            Check(Map(field.Roster.Battle) is { } map && map.TaskMap == (field.Point != null) &&
+                map.Zone == (field.Point != null ? field.EventZone : field.Field), $"{field.Roster.Title}: landing map");
+        }
+
+        // The filter reads the journal's own grouping.
+        var sections = game.GetExcelSheet<JournalSection>()!;
+        Check(sections.GetRow(0).Name.ExtractText().StartsWith("Main Scenario") && sections.GetRow(1).Name.ExtractText().StartsWith("Main Scenario") &&
+            sections.GetRow(6).Name.ExtractText() == "Class & Job Quests" &&
+            game.GetExcelSheet<JournalCategory>()!.GetRow(95) is { } role && role.Name.ExtractText() == "Role Quests" && role.JournalSection.RowId == 6,
+            "journal sections moved");
+        Check(QuestCategory.Classify(quests.GetRow(68098)) == 3 && QuestCategory.Classify(quests.GetRow(68051)) == 1 &&
+            QuestCategory.Classify(quests.GetRow(70359)) == 4 && QuestCategory.Classify(quests.GetRow(70255)) == 2, "category samples");
+        var counts = new int[QuestCategory.Names.Length];
+        foreach (var roster in QuestRosterMap.Profiles)
+            if (QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) is var id and not 0)
+                counts[QuestCategory.Classify(quests.GetRow(id))]++;
+        Check(counts[0] == 0 && counts.Skip(1).All(c => c > 0), "empty category");
+        Console.WriteLine($"Passed {checks} game data checks: {added.Length} added battles, " +
+            string.Join(", ", QuestCategory.Names.Skip(1).Select((n, i) => $"{n} {counts[i + 1]}")) + ".");
+    }
+}

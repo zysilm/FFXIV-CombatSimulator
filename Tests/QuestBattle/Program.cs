@@ -71,15 +71,38 @@ foreach (var field in FieldBattle.All)
     Check(QuestRosterMap.Resolve(roster.Battle, 0) == roster);
     Check(QuestRosterMap.Resolve(roster.Battle, 1445) == null);
     Check(DutyBattle.Find(roster.Battle) == null && FieldBattle.Find(roster.Battle) == field);
-    Check(field.Field != field.EventZone && field.Anchor != 0 && roster.Enemies.Length > 0);
+    Check(field.Quest != 0 && roster.Enemies.Length > 0);
+    Check(field.Point is { } p ? field.Field == 0 && field.Anchor == 0 && float.IsFinite(p.X + p.Y + p.Z)
+        : field.Field != field.EventZone && field.Anchor != 0);
 }
+Check(FieldBattle.All.Length == 2 + QuestBattleCatalog.SoloDuties.Length);
+Check(FieldBattle.All.Select(f => f.Quest).Distinct().Count() == FieldBattle.All.Length);
+Check(FieldBattle.Find(0x80000000u | 5009) is { EventZone: 708, Quest: 68098, Point: not null } deck &&
+    deck.Roster.Enemies.Select(e => e.BaseId).SequenceEqual(new uint[] { 7144, 7145, 7146, 7149 }) &&
+    deck.Roster.Allies.Single().BaseId == 7148);
+Check(QuestBattleCatalog.Anchors.Count == QuestBattleCatalog.Rosters.Length);
+foreach (var roster in QuestBattleCatalog.Rosters)
+{
+    Check(roster.Battle is > 0 and < 5000 && QuestRosterMap.All.All(r => r.Battle != roster.Battle));
+    Check(QuestRosterMap.Resolve(roster.Battle, roster.Cut) == roster);
+    Check(roster.Cut == 0 || QuestRosterMap.Resolve(roster.Battle, 0) == null);
+    var (zone, anchor) = QuestMapAnchors.Lookup(roster.Battle);
+    Check(zone > 0 && anchor > 0 && QuestBattleCatalog.Anchors[roster.Battle] == (zone, anchor));
+    Check(QuestMapAnchors.IsTaskMap(roster.Battle) == QuestBattleCatalog.IsTaskMap(roster.Battle));
+    Check(roster.Enemies.Length is > 0 and <= 4 && roster.Allies.Length <= 3 &&
+        roster.Enemies.Concat(roster.Allies).All(a => a.BaseId > 0 && a.NameId > 0 && a.Name.Length > 0));
+}
+Check(QuestRosterMap.All.All(r => !QuestBattleCatalog.IsTaskMap(r.Battle)));
+Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.OrdinalIgnoreCase).Count() >=
+    QuestRosterMap.Profiles.Length - 3);
 Check(DutyBattle.Find(0x80000000u | 100) is { Zone: 1242, Anchor: 0, LayoutPoint: { Y: -87.9f } });
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => !d.Dungeon) == 104);
 Check(QuestRosterMap.Profiles.Select(p => p.Battle).Distinct().Count() == QuestRosterMap.Profiles.Length);
 Check(DutyBattle.All.Select(d => d.Cut).Distinct().Count() == DutyBattle.All.Length);
 Check(DutyBattle.All.Select(d => d.Journal).Distinct().Count() == DutyBattle.All.Length);
-Check(DutyBattle.All.Count(d => d.LandingY.HasValue) == 20);
+Check(DutyBattle.All.Count(d => d.LandingY.HasValue) == 21);
+Check(DutyBattle.Find(0x80000000u | 95)?.LandingY == -474f);
 Check(DutyBattle.Find(0x80000000u | 97)?.LandingY == 12f);
 Check(DutyBattle.Find(0x80000000u | 83)?.LandingY == 55.25f);
 foreach (var duty in DutyBattle.All)
@@ -91,4 +114,20 @@ foreach (var duty in DutyBattle.All)
     Check(duty.Zone > 0 && (duty.Anchor > 0) != duty.LayoutPoint.HasValue);
     Check(duty.Bosses.Length > 0 && duty.Bosses.All(a => a.Boss && a.NameId > 0 && a.BaseId > 0));
 }
+Check(DutyBattle.Intermediate.Length == 198);
+Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 101);
+foreach (var room in DutyBattle.Intermediate)
+{
+    var opening = DutyBattle.All.Single(d => d.Instance == room.Instance);
+    Check(room.Dungeon && room.RoomNumber is 1 or 2 && room.Zone == opening.Zone);
+    Check(room.Cut == opening.Cut && room.Journal == opening.Journal);
+    Check(DutyBattle.Find(room.Key) == room && DutyBattle.Find(opening.Key) == opening);
+    Check(room.Anchor == 0 && room.LandingY == null && room.LayoutPoint is { } p && float.IsFinite(p.X + p.Y + p.Z));
+    Check(QuestRosterMap.Resolve(room.Key, 0)?.Enemies == room.Bosses);
+    Check(QuestRosterMap.Resolve(room.Key, opening.Cut) == null);
+    Check(room.Bosses.Length > 0 && room.Bosses.All(a => a.Boss && a.NameId > 0 && a.BaseId > 0));
+}
+Check(DutyBattle.Intermediate.Single(d => d.Instance == 100 && d.RoomNumber == 2).Bosses.Single().BaseId == 17994);
+Check(DutyBattle.Intermediate.Single(d => d.Instance == 71 && d.RoomNumber == 1).Bosses.Length == 2);
 Console.WriteLine($"Passed {checks} quest battle checks.");
+GameData.Run();

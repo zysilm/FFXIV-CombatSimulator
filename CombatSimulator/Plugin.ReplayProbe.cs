@@ -133,11 +133,14 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var quests = Services.DataManager.GetExcelSheet<Quest>();
         var byQuest = Services.DataManager.GetExcelSheet<QuestBattle>().ToLookup(b => b.Quest.RowId);
         var index = new System.Collections.Generic.Dictionary<string, BattleLink>(StringComparer.OrdinalIgnoreCase);
+        // A repeated title is usable when only one of its rows has scenes to replay.
         var journal = Services.DataManager.GetExcelSheet<CompleteJournal>()
-            .GroupBy(r => r.Name.ExtractText()).Where(g => g.Key.Length > 0 && g.Count() == 1);
+            .GroupBy(r => r.Name.ExtractText()).Where(g => g.Key.Length > 0)
+            .Select(g => (g.Key, Rows: g.Count() == 1 ? g.ToList() : g.Where(r => r.Cutscene.Any(c => c.RowId != 0)).ToList()))
+            .Where(g => g.Rows.Count == 1);
         foreach (var group in journal)
         {
-            var row = group.First();
+            var row = group.Rows[0];
             // The journal stores a quest-local number. Also check the localized title and exact cut ID.
             var questId = row.Unknown0 + 65536u;
             if (!byQuest.Contains(questId) || quests.GetRowOrDefault(questId) is not { } quest ||

@@ -269,6 +269,8 @@
 
 ### 游戏数据 / 逆向
 
+- 2026-12-13：任务战斗的敌人数据。旧表 `QuestBattle` 的早期行（约 ≤152）在 `QuestBattleParams` 里给出 `Level` 行（Type 9，`Object` = BNpcBase），可以直接读出阵容；之后的行和全部 `InstanceContent` 类型 7 的单人任务，敌人只在服务器上，客户端的 lgb 里没有 BNpc，`Level` 表里也没有。能用的线索只有：副本目标文本（`InstanceContentTextData` 的 “Defeat X”）、任务日志文本、脚本键里的罗马音名字，再靠 BNpcBase 编号相邻（同一场战斗的角色连号）和同期内容的编号范围定位。`BNpcBase.Battalion` 0 = 友方，4–7 = 敌方（少数例外）。名字表里挂了几百个名字的通用行（9020、6358）是服务器直接下发外观的占位，不能当模型用——5.0 以后不少任务 Boss 只有这种行，所以收录不了。人类角色的 `ModelChara` 是 0，是有效行，别当成“没模型”过滤掉。生成和校验脚本没进仓库，判定规则写在 `Tests/QuestBattle/GameData.cs` 能复核的范围内。
+
 - 2026-12-08：角色画出的大小 = `DrawObject.Scale` × CharacterBase `+0x2A0` × `+0x2A4`（骨架根缩放，游戏 0x43DA30）。`SetupBNpc` 已经按 BNpcBase.Scale 调 SetScale 虚函数：写 `GameObject.Scale` 并复制进 `DrawObject.Scale`（命中半径跟 `GameObject.Scale`），同时写 `CharacterData.ModelScale`（这时还没有 draw object，`+0x2A4` 由游戏建 draw object 时自己定）。所以生成怪不能再往 `+0x2A4` 写一遍（f7f7b4a 照 ActorMorpher 写了，怪物成了 Scale²）。证据：反汇编 2026.11.25 版 SetupBNpc 0x8D3630 → SetScale 0x89AC30 → 0x89B380。
 
 - 2026-11-22：寒冷地区的呼气白雾不是动画，是 VFX（行 301 `wh_breath00f` / 478 `wh_breath01f`）：VfxContainer 的每帧函数每 2.5 s 重新生成一次，生成后不存进容器的槽位，唯一的停止条件是主人 `IsDead()`（`Mode == Dead`）。所以删除已有实例、冻结动画槽位都停不住它；早先的 `ed61fda`（`SetMode(Dead)`）/ `a21dff9`（把附加 / 嘴唇 / 叠加槽速度清零）处理的是呼吸动画，不是这个白雾。正解是在这个函数入口按模拟死亡提前返回（见 §2“特效 / 语音”）。
@@ -295,6 +297,10 @@
 ## 4. 待游戏内验证
 
 按领域列出。验证过的从这里删掉，结论写进 §2 或 §3。
+
+### 2026-12-13 批次
+
+- [ ] **任务战斗补齐（未提交时为工作区改动，`dev/integration`）**：War Selector 页签 → Fight Only 卡片，第二个下拉 “All battles / Main Scenario / Side Quests / Class & Job Quests / Role Quests / Dungeon / Trial”（任务按纪行分组列出，不再有单独的 Quest 项）。新增 119 场（旧表 73、单人任务副本 46），数据在 `CombatSimulator/QuestBattleCatalog.cs`。要看：① Blood on the Deck（选 Class & Job Quests，搜 “Blood”）：落在船上甲板，敌人 sham shinobi / vanara / Adjunct Ostyrgrein / Gurumi Borlumi，队友 Musosai——阵容模型不支持分阶段，四个敌人同时出场；② 落点：46 场单人任务里 7 场落在同地图的野外区域，39 场直接进副本地图（会显示 “Event map may crash the game.”）；这 39 场里 20 场的落点取自地图上通用的 PopRange，只保证站得住，不保证是剧情里的战斗位置（副本编号 5076 5074 5073 5071 5059 5058 5057 5055 5054 5053 5052 5048 5044 5037 5035 5028 5021 5006 5004 5002）；旧表新增里 6 场进任务专用地图（93 108 150 168 171 175）；日志看 `QuestMap: landing` / `vertical recovery` / `falling`；③ 人形怪是否隐形（demihuman 无身体网格的老问题）；④ 纪行里 Fool Me Twice、And My Axe 现在应能 “Play then fight”（同名纪行条目只有一条带过场时也建立关联）。单人任务副本一律 Fight Only：离线数据判断不出纪行过场在战斗前还是战斗后。
 
 ### 战争生成器 / 规则（2026-11-13）
 

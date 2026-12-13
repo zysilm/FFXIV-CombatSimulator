@@ -1,4 +1,13 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
-  <ItemGroup><Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" /></ItemGroup>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <PropertyGroup><DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" />
+    <Compile Include="../../CombatSimulator/QuestBattleCatalog.cs" /><Compile Include="../../CombatSimulator/QuestMapCatalog.cs" />
+    <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
+    <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
+    <!-- The game data checks read the same sheet definitions as the plugin. -->
+    <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
+    <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
+  </ItemGroup>
 </Project>

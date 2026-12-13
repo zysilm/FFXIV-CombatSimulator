@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace CombatSimulator;
 
 internal static class QuestMapAnchors
@@ -5,7 +7,8 @@ internal static class QuestMapAnchors
     // Hyperborea 1.0.1.3 checks a nonzero int override, then narrows it to
     // ushort. Explicit zero content skips native InstanceContent setup.
     internal const int NoInstanceContent = 1 << 16;
-    internal static bool IsTaskMap(uint battle) => battle is 51 or 53 or 85 or 105 or 106 or 131 or 149 or 180;
+    internal static bool IsTaskMap(uint battle) => battle is 51 or 53 or 85 or 105 or 106 or 131 or 149 or 180 ||
+        QuestBattleCatalog.IsTaskMap(battle);
 
     internal static (uint Zone, uint Anchor) Lookup(uint battle) => battle switch
     {
@@ -94,6 +97,6 @@ internal static class QuestMapAnchors
         131 => (490, 5908273),
         149 => (502, 5923525),
         180 => (658, 7236403),
-        _ => default
+        _ => QuestBattleCatalog.Anchors.GetValueOrDefault(battle)
     };
 }

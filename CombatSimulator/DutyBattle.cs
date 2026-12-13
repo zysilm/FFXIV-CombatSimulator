@@ -22,6 +22,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         (1167, 10507177) => -118f,
         (1194, 10321573) => -191.75f,
         (1198, 10497693) => 12f,
+        // Alexandria's live platform is four metres above the cached mesh.
+        (1199, 10407038) => -474f,
         (1266, 11556865) => -190f,
         (1292, 11860920) => 317.25f,
         (368, 4651242) => 349.035f,
@@ -33,10 +35,13 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         _ => null,
     };
 
-    internal uint Key => Instance | 0x80000000u;
+    // The top bit identifies instance content. Bits 16-23 select a fight-only
+    // room. Zero preserves existing journal keys and saved final boss profiles.
+    internal uint RoomNumber { get; private init; }
+    internal uint Key => Instance | 0x80000000u | (RoomNumber << 16);
     internal bool Dungeon => Instance < 20000;
     internal string Kind => Dungeon ? "Dungeon" : "Trial";
-    internal QuestRoster Roster => new(Key, Cut, Title, Bosses, []);
+    internal QuestRoster Roster => new(Key, RoomNumber == 0 ? Cut : 0, Title, Bosses, []);
 
     // One representative encounter per unique journal opening. Anchor is the
     // arena's Level marker, sometimes shared by difficulties on the same layout.
@@ -460,6 +465,324 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(19905, 14749, "Enuo", true)]),
     ];
 
-    private static readonly Dictionary<uint, DutyBattle> ByKey = All.ToDictionary(d => d.Key);
+    private static readonly Dictionary<uint, DutyBattle> Openings = All.ToDictionary(d => d.Instance);
+
+    // Keep the original Instance and Cut for territory and BGM validation.
+    // Only All is indexed by the journal. Intermediate rosters have no replay.
+    private static DutyBattle Room(uint instance, uint number, Vector3 point, QuestActor[] bosses)
+    {
+        var opening = Openings[instance];
+        return opening with
+        {
+            RoomNumber = number, Anchor = 0, LayoutPoint = point, Bosses = bosses,
+            Title = $"{opening.Title} - Boss {number}: {string.Join(" & ", bosses.Select(b => b.Name))}",
+        };
+    }
+
+    // planmap encounter markers, adjusted to a walkable point on the same floor.
+    internal static readonly DutyBattle[] Intermediate =
+    [
+        // Sastasha
+        Room(4, 1, new(78.7f, 29.79f, -48.01f), [new(411, 1204, "Chopper", true)]),
+        Room(4, 2, new(-18.23f, 22.64f, 51.03f), [new(413, 1382, "Captain Madison", true)]),
+        // the Tam-Tara Deepcroft
+        Room(2, 1, new(7.87f, 29.82f, -14.71f), [new(567, 455, "void soulcounter", true)]),
+        Room(2, 2, new(-15.16f, 23.5f, 29.52f), [new(567, 455, "void soulcounter", true)]),
+        // Copperbell Mines
+        Room(3, 1, new(43f, -9.75f, -93.56f), [new(14460, 548, "Kottos", true)]),
+        Room(3, 2, new(33.25f, -38f, 108.63f), [new(14448, 554, "Ichorous Ire", true)]),
+        // Halatali
+        Room(7, 1, new(10.4f, 1f, 113.38f), [new(17987, 1194, "Firemane", true)]),
+        Room(7, 2, new(-137f, -4.27f, -114.8f), [new(17988, 1196, "thunderclap guivre", true)]),
+        // the Thousand Maws of Toto-Rak
+        Room(1, 1, new(-116f, -3.91f, 112.12f), [new(270, 442, "Coeurl o' Nine Tails", true)]),
+        Room(1, 2, new(-77.41f, -8f, -49.78f), [new(270, 442, "Coeurl o' Nine Tails", true)]),
+        // Haukke Manor
+        Room(6, 1, new(-11.7f, 0f, -0.01f), [new(272, 423, "manor claviger", true)]),
+        Room(6, 2, new(-13.1f, -18.75f, 0.02f), [new(273, 426, "manor jester", true), new(274, 427, "manor steward", true)]),
+        // Brayflox's Longstop
+        Room(8, 1, new(113.96f, -2.52f, -20f), [new(423, 1280, "great yellow pelican", true)]),
+        Room(8, 2, new(-10.62f, 6f, -83.51f), [new(990, 1284, "inferno drake", true)]),
+        // the Sunken Temple of Qarn
+        Room(9, 1, new(-61f, -11.75f, -61f), [new(18298, 1567, "teratotaur", true)]),
+        Room(9, 2, new(50f, -48.07f, 14f), [new(18300, 1569, "temple guardian", true)]),
+        // Cutter's Cry
+        Room(12, 1, new(-19.88f, -9.29f, 206.42f), [new(18683, 1585, "myrmidon princess", true)]),
+        Room(12, 2, new(-144.27f, -4.11f, 143.23f), [new(18687, 1589, "giant tunnel worm", true)]),
+        // the Stone Vigil
+        Room(11, 1, new(0f, 0.25f, 120f), [new(1461, 1677, "Chudo-Yudo", true)]),
+        Room(11, 2, new(35.9f, 4f, -80.22f), [new(14535, 1678, "Koshchei", true)]),
+        // Dzemael Darkhold
+        Room(13, 1, new(39.65f, -14.4f, 73.8f), [new(19082, 1397, "All-seeing Eye", true)]),
+        Room(13, 2, new(-94.62f, -30.02f, -33.34f), [new(19083, 1415, "Taulurd", true)]),
+        // the Aurum Vale
+        Room(5, 1, new(30.97f, -9f, -33.13f), [new(19212, 1534, "Locksmith", true)]),
+        Room(5, 2, new(-160.68f, -30.04f, -156.32f), [new(19213, 1533, "Coincounter", true)]),
+        // the Wanderer's Palace
+        Room(10, 1, new(124.74f, -12f, 117.83f), [new(1052, 1548, "Keeper of Halidom", true)]),
+        Room(10, 2, new(42.7f, 0.18f, -216.79f), [new(1053, 1549, "giant bavarois", true)]),
+        // Castrum Meridianum
+        Room(15, 1, new(22.41f, 70.25f, -45.97f), [new(14538, 557, "the Black Eft", true)]),
+        Room(15, 2, new(-10.23f, 70.25f, 41.77f), [new(14541, 2116, "magitek vanguard F-1", true)]),
+        // the Praetorium
+        Room(86, 1, new(-150.71f, -104f, 0.01f), [new(14450, 2134, "Mark II magitek colossus", true)]),
+        Room(86, 2, new(-551.41f, -268f, 220.14f), [new(14451, 2135, "Nero tol Scaeva", true)]),
+        // Amdapor Keep
+        Room(14, 1, new(-16f, 0.25f, 2f), [new(1488, 1689, "psycheflayer", true)]),
+        Room(14, 2, new(200.2f, 22f, -115.77f), [new(643, 1694, "demon wall", true)]),
+        // Pharos Sirius
+        Room(17, 1, new(42f, 30.25f, -56f), [new(2299, 2259, "Symond the Unsinkable", true)]),
+        Room(17, 2, new(0f, 90.29f, 2f), [new(2292, 2261, "zu", true)]),
+        // Copperbell Mines (Hard)
+        Room(18, 1, new(48.37f, -8.36f, -147.02f), [new(2375, 2282, "hecatoncheir mastermind", true)]),
+        Room(18, 2, new(32.98f, -37.27f, 100.89f), [new(2381, 2285, "Gogmagolem", true)]),
+        // Haukke Manor (Hard)
+        Room(19, 1, new(-16.51f, 17f, 0.01f), [new(2412, 426, "manor jester", true)]),
+        Room(19, 2, new(15.26f, 0f, -0.15f), [new(2415, 2341, "Ash", true)]),
+        // the Lost City of Amdapor
+        Room(22, 1, new(98.19f, 42.25f, -12.33f), [new(2688, 2556, "decaying gourmand", true)]),
+        Room(22, 2, new(-8.62f, 12.25f, 70.14f), [new(2701, 2560, "Arioch", true)]),
+        // Halatali (Hard)
+        Room(21, 1, new(-59.13f, -10f, -108.35f), [new(2757, 2597, "Pyracmon", true)]),
+        Room(21, 2, new(138.29f, 4.75f, 226.57f), [new(2761, 2598, "catoblepas", true)]),
+        // Brayflox's Longstop (Hard)
+        Room(20, 1, new(111.1f, -2.31f, -33.95f), [new(2791, 2548, "Illuminati commander", true)]),
+        Room(20, 2, new(-24.39f, 25.89f, -175.83f), [new(2793, 2549, "magitek vangob G-III", true)]),
+        // Hullbreaker Isle
+        Room(23, 1, new(220.45f, 65f, -16.62f), [new(2968, 2901, "sasquatch", true)]),
+        Room(23, 2, new(-79.28f, 44.32f, -125.27f), [new(2994, 2903, "Sjoorm", true)]),
+        // the Tam-Tara Deepcroft (Hard)
+        Room(24, 1, new(28.1f, 16.5f, 97.4f), [new(3050, 2852, "Liavinne", true)]),
+        Room(24, 2, new(88.01f, 22.25f, -33.07f), [new(3053, 2855, "spare body", true)]),
+        // the Stone Vigil (Hard)
+        Room(25, 1, new(-48.54f, -3.75f, 25.42f), [new(2998, 2778, "Gorynich", true)]),
+        Room(25, 2, new(-0.06f, 4f, -233.8f), [new(3000, 2775, "Cuca Fera", true)]),
+        // Snowcloak
+        Room(27, 1, new(57.53f, -2.5f, -96.83f), [new(3335, 3038, "Wandil", true)]),
+        Room(27, 2, new(-103.91f, 10.55f, -105.5f), [new(14711, 3040, "yeti", true)]),
+        // Sastasha (Hard)
+        Room(28, 1, new(160.93f, 14.33f, -73.56f), [new(3258, 3014, "Karlabos", true)]),
+        Room(28, 2, new(-103.41f, 15.75f, 124.14f), [new(3259, 3015, "Captain Madison", true)]),
+        // the Sunken Temple of Qarn (Hard)
+        Room(26, 1, new(-35.94f, -50.84f, -1.09f), [new(3284, 3065, "damaged adjudicator", true)]),
+        Room(26, 2, new(226.35f, -4f, -0.01f), [new(3348, 3071, "sabotender emperatriz", true)]),
+        // the Keeper of the Lake
+        Room(32, 1, new(33.16f, 26.5f, -17.07f), [new(14631, 3369, "Einhander", true)]),
+        Room(32, 2, new(8.46f, 346.36f, -149.82f), [new(3688, 3373, "magitek gunship", true)]),
+        // the Wanderer's Palace (Hard)
+        Room(30, 1, new(125.22f, -12f, 117.27f), [new(3530, 3091, "Frumious Koheel Ja", true)]),
+        Room(30, 2, new(43.14f, 0.18f, -216.88f), [new(3532, 3093, "Slithy Zolool Ja", true)]),
+        // Amdapor Keep (Hard)
+        Room(29, 1, new(-124.44f, -2.6f, -12.98f), [new(3424, 3272, "Anchag", true)]),
+        Room(29, 2, new(200.43f, 44.19f, -137.61f), [new(3426, 3274, "boogyman", true)]),
+        // the Dusk Vigil
+        Room(36, 1, new(0.37f, 0f, 14.11f), [new(3721, 3405, "towering oliphant", true)]),
+        Room(36, 2, new(191.96f, -8f, -107.39f), [new(3722, 3406, "Ser Yuhelmeric", true)]),
+        // Sohm Al
+        Room(37, 1, new(-136.25f, 12f, 180.46f), [new(3727, 3791, "Raskovnik", true)]),
+        Room(37, 2, new(163.26f, 137.66f, -73.95f), [new(3729, 3793, "Myath", true)]),
+        // the Aery
+        Room(39, 1, new(342f, 94f, -185.3f), [new(3750, 3452, "Rangda", true)]),
+        Room(39, 2, new(30.33f, 60f, 68.46f), [new(14704, 3455, "Gyascutus", true)]),
+        // the Vault
+        Room(34, 1, new(-9.11f, -291.75f, -99.45f), [new(4177, 3634, "Ser Adelphel", true)]),
+        Room(34, 2, new(7.82f, 0f, 72f), [new(4180, 3639, "Ser Grinnaux", true)]),
+        // the Great Gubal Library
+        Room(31, 1, new(-9.93f, 0f, 0.12f), [new(3714, 3923, "demon tome", true)]),
+        Room(31, 2, new(177.79f, -8f, 40.95f), [new(3715, 3925, "Byblos", true)]),
+        // the Aetherochemical Research Facility
+        Room(38, 1, new(-124.08f, 395.21f, -295.61f), [new(3735, 3818, "Regula van Hydrus", true)]),
+        Room(38, 2, new(241.67f, 225.25f, 272.19f), [new(3738, 3821, "Harmachis", true)]),
+        // Neverreap
+        Room(33, 1, new(55.78f, 38.25f, 221.03f), [new(3947, 3726, "Nunyenunc", true)]),
+        Room(33, 2, new(172.04f, 64.13f, -10.5f), [new(3970, 3734, "Canu Vanu", true)]),
+        // the Fractal Continuum
+        Room(35, 1, new(131.06f, 3.08f, 44.9f), [new(4114, 3428, "phantom ray", true)]),
+        Room(35, 2, new(-170.88f, 0.25f, 92.58f), [new(4115, 3429, "minotaur", true)]),
+        // Saint Mocianne's Arboretum
+        Room(41, 1, new(-14.73f, 3f, -82.11f), [new(5167, 4653, "Rose Garden", true)]),
+        Room(41, 2, new(-253.62f, -46f, -134.03f), [new(5170, 4656, "queen hawk", true)]),
+        // Pharos Sirius (Hard)
+        Room(40, 1, new(0.04f, 90.15f, -8f), [new(5180, 4567, "ghrah luminary", true)]),
+        Room(40, 2, new(31.91f, 30.25f, -55.95f), [new(5185, 4571, "8th Order Patriarch Be Gu", true)]),
+        // the Antitower
+        Room(43, 1, new(-365.02f, 325f, -238.92f), [new(5372, 4805, "Zuro Roggo", true)]),
+        Room(43, 2, new(175.86f, -21.75f, 137.41f), [new(15746, 4808, "Ziggy", true)]),
+        // the Lost City of Amdapor (Hard)
+        Room(42, 1, new(-219.94f, 12f, -279.53f), [new(5327, 4744, "Achamoth", true)]),
+        Room(42, 2, new(-272.1f, -278.5f, -223.96f), [new(5329, 4745, "winged lion", true)]),
+        // Sohr Khai
+        Room(44, 1, new(-400.06f, 8f, -159.03f), [new(5627, 4943, "Chieftain Moglin", true)]),
+        Room(44, 2, new(394.22f, 25.5f, 99.61f), [new(5468, 4952, "Poqhiraj", true)]),
+        // Hullbreaker Isle (Hard)
+        Room(45, 2, new(-71.79f, 44.34f, -123.91f), [new(5699, 4911, "Ymir", true)]),
+        // Xelphatol
+        Room(46, 1, new(-79.2f, 28f, -61.23f), [new(6043, 5265, "Nuzal Hueloc", true)]),
+        Room(46, 2, new(232.77f, 113.25f, 26.22f), [new(6047, 5269, "Dotoli Ciloc", true)]),
+        // the Great Gubal Library (Hard)
+        Room(47, 1, new(-9.93f, 0f, 0.09f), [new(5995, 5218, "liquid flame", true)]),
+        Room(47, 2, new(177.78f, -7.75f, 12.88f), [new(5991, 5216, "Demon of the Tome", true)]),
+        // Baelsar's Wall
+        Room(48, 1, new(-174.06f, 3.06f, 60.56f), [new(6456, 5560, "magitek predator", true)]),
+        Room(48, 2, new(106.97f, -299.84f, 0.18f), [new(6458, 5562, "armored weapon", true)]),
+        // Sohm Al (Hard)
+        Room(49, 1, new(168.4f, 137.54f, 243.5f), [new(6419, 5529, "the Leightonward", true)]),
+        Room(49, 2, new(297.52f, 112f, 133.23f), [new(6422, 5530, "Gowrow", true)]),
+        // the Sirensong Sea
+        Room(52, 1, new(-1.79f, 3f, -228.27f), [new(6907, 6071, "Lugat", true)]),
+        Room(52, 2, new(-4.02f, 4.33f, 71.18f), [new(6908, 6072, "the Governor", true)]),
+        // Shisui of the Violet Tides
+        Room(50, 1, new(0.19f, 18.5f, 79.34f), [new(6924, 6237, "Amikiri", true)]),
+        Room(50, 2, new(0.09f, 27.25f, -196.56f), [new(6926, 6241, "Ruby Princess", true)]),
+        // Bardam's Mettle
+        Room(53, 1, new(4.81f, -0.31f, 265.66f), [new(6814, 6173, "Garula", true)]),
+        // Doma Castle
+        Room(54, 1, new(138.04f, 40.75f, 20.69f), [new(7116, 6200, "magitek rearguard", true)]),
+        Room(54, 2, new(-227.61f, 45.5f, 130.49f), [new(7120, 6203, "magitek hexadrone", true)]),
+        // Castrum Abania
+        Room(55, 1, new(-212.91f, -2f, 177.88f), [new(6825, 6263, "magna roader", true)]),
+        Room(55, 2, new(10.58f, 14f, 198.27f), [new(6829, 6267, "Number XXIV", true)]),
+        // Ala Mhigo
+        Room(56, 1, new(-203.25f, 35f, 72.01f), [new(7076, 6037, "magitek scorpion", true)]),
+        Room(56, 2, new(249.99f, 106.75f, -58.01f), [new(7078, 6038, "Aulus mal Asina", true)]),
+        // Kugane Castle
+        Room(57, 1, new(-120.22f, 0.25f, 6.02f), [new(6772, 6085, "zuiko-maru", true)]),
+        Room(57, 2, new(279.92f, -90.75f, 39.42f), [new(6774, 6087, "dojun-maru", true)]),
+        // the Temple of the Fist
+        Room(51, 1, new(423.29f, 65.25f, 452.97f), [new(6997, 6118, "Arbuda", true)]),
+        Room(51, 2, new(-249.6f, 296f, -88.41f), [new(6995, 6119, "coeurl sruti", true), new(6996, 6120, "coeurl smriti", true)]),
+        // the Drowned City of Skalla
+        Room(58, 1, new(-233.07f, -1.91f, 4.11f), [new(8107, 6907, "Kelpie", true)]),
+        Room(58, 2, new(101.8f, 9f, 6.06f), [new(8108, 6908, "the Old One", true)]),
+        // Hells' Lid
+        Room(59, 1, new(-70.27f, -3f, 139.68f), [new(8380, 6994, "Otake-maru", true)]),
+        Room(59, 2, new(59.04f, -26f, -108.65f), [new(8381, 6995, "Kamaitachi", true)]),
+        // the Fractal Continuum (Hard)
+        Room(60, 1, new(-0.01f, 46.75f, -338.08f), [new(8390, 7056, "Motherbit", true)]),
+        Room(60, 2, new(-340f, -13.75f, 250f), [new(8388, 7055, "the Ultima Warrior", true)]),
+        // the Swallow's Compass
+        Room(61, 1, new(-240f, -480f, 8.82f), [new(8662, 7200, "Otengu", true)]),
+        Room(61, 2, new(25.82f, 0f, 322.37f), [new(8664, 7202, "Daidarabotchi", true)]),
+        // the Burn
+        Room(63, 1, new(174.09f, 13f, 185.95f), [new(9241, 7667, "Hedetet", true)]),
+        Room(63, 2, new(2f, 34.25f, -70.44f), [new(9130, 7669, "defective drone", true)]),
+        // Saint Mocianne's Arboretum (Hard)
+        Room(62, 1, new(8.86f, 3f, -86.38f), [new(9263, 7659, "Nullchu", true)]),
+        Room(62, 2, new(76.33f, -358.5f, -74.47f), [new(9257, 7660, "Lakhamu", true)]),
+        // the Ghimlyt Dark
+        Room(64, 1, new(-180.57f, 60f, 77.21f), [new(9690, 7855, "Mark III-B magitek colossus", true)]),
+        Room(64, 2, new(134f, 30f, -18.67f), [new(9493, 7856, "Prometheus", true)]),
+        // Holminster Switch
+        Room(72, 1, new(-15f, 0f, 245f), [new(10122, 8299, "forgiven dissonance", true)]),
+        Room(72, 2, new(78f, 0f, -75f), [new(10123, 8300, "Tesleen, the Forgiven", true)]),
+        // Dohn Mheg
+        Room(65, 1, new(2f, 7.25f, 38.16f), [new(1010, 8141, "Aenc Thon, Lord of the Lingering Gaze", true)]),
+        Room(65, 2, new(8.34f, 23.25f, -342.24f), [new(2446, 8143, "Griaule", true)]),
+        // the Qitana Ravel
+        Room(66, 1, new(2f, 5.5f, 320.12f), [new(10159, 8231, "Lozatl", true)]),
+        Room(66, 2, new(61.8f, -21f, -29.65f), [new(10160, 8232, "Batsquatch", true)]),
+        // Malikah's Well
+        Room(69, 1, new(277.79f, 17f, 204.24f), [new(9849, 8252, "greater armadillo", true)]),
+        Room(69, 2, new(207.93f, -86f, 274.92f), [new(9850, 8250, "amphibious Talos", true)]),
+        // Amaurot
+        Room(67, 1, new(-79.51f, 748.25f, 81.65f), [new(10166, 8201, "the First Beast", true)]),
+        Room(67, 2, new(59.94f, 728f, -322.82f), [new(10168, 8202, "Terminus bellwether", true)]),
+        // Akadaemia Anyder
+        Room(71, 1, new(-305f, -30.25f, 220.5f), [new(10155, 8235, "Cladoselache", true), new(10156, 8236, "Doliodus", true)]),
+        Room(71, 2, new(-224f, -27f, -25f), [new(9374, 8272, "morbol marquis", true)]),
+        // the Grand Cosmos
+        Room(73, 1, new(2f, 0f, 187f), [new(11290, 9041, "Seeker of Solitude", true)]),
+        Room(73, 2, new(-9f, -12.5f, -69f), [new(11268, 9044, "leannan sith", true)]),
+        // Anamnesis Anyder
+        Room(74, 1, new(-39.99f, 95f, 295f), [new(11481, 9260, "Unknown", true)]),
+        // the Heroes' Gauntlet
+        Room(75, 1, new(-680f, -24f, 464f), [new(11756, 9505, "spectral thief", true)]),
+        Room(75, 2, new(-405.67f, 1.33f, -526.42f), [new(11761, 9508, "spectral necromancer", true)]),
+        // Matoya's Relict
+        Room(76, 1, new(-180f, -220f, -131f), [new(12300, 9735, "mudman", true)]),
+        Room(76, 2, new(2f, 150.25f, -140.68f), [new(12415, 9738, "nixie", true)]),
+        // Paglth'an
+        Room(77, 1, new(-520f, 0f, 145f), [new(12649, 10075, "amhuluk", true)]),
+        Room(77, 2, new(-175f, -18f, 9f), [new(12716, 10076, "magitek core", true)]),
+        // the Tower of Zot
+        Room(78, 1, new(68f, -442.75f, -120.5f), [new(13294, 10256, "Minduruva", true)]),
+        Room(78, 2, new(-258f, -168.75f, -21f), [new(13295, 10257, "Sanduruva", true)]),
+        // the Tower of Babil
+        Room(80, 1, new(-300.18f, -175f, 71.14f), [new(13303, 10279, "Barnabas", true)]),
+        Room(80, 2, new(221f, 1f, 306.1f), [new(13306, 10282, "Lugae", true)]),
+        // Vanaspati
+        Room(83, 1, new(-375.15f, 14.5f, 93.58f), [new(13288, 10717, "Terminus snatcher", true)]),
+        Room(83, 2, new(-295.14f, 41.5f, -341.11f), [new(13289, 10718, "Terminus wrecker", true)]),
+        // Ktisis Hyperboreia
+        Room(82, 1, new(-143.55f, 496f, 44.92f), [new(13091, 10396, "Lyssa", true)]),
+        Room(82, 2, new(0.44f, 630.25f, 44.16f), [new(13349, 10398, "Ladon Lord", true)]),
+        // the Aitiascope
+        Room(81, 1, new(-6.01f, 164.17f, 479.33f), [new(13417, 10290, "Livia the Undeterred", true)]),
+        Room(81, 2, new(11f, -211.25f, 144f), [new(13419, 10292, "Rhitahtyn the Unshakable", true)]),
+        // the Dead Ends
+        Room(84, 1, new(266.5f, 501.25f, -178f), [new(13508, 10313, "caustic Grebuloff", true)]),
+        Room(84, 2, new(-105f, 0.25f, -210f), [new(13510, 10315, "Peacekeeper", true)]),
+        // Smileton
+        Room(85, 1, new(-45f, 196f, -19.97f), [new(13519, 10331, "face", true)]),
+        Room(85, 2, new(64f, -38.75f, -112f), [new(13521, 10333, "frameworker", true)]),
+        // the Stigma Dreamscape
+        Room(79, 1, new(-144f, 684f, -122f), [new(13335, 10401, "Proto-Omega", true)]),
+        Room(79, 2, new(0f, -712f, 7f), [new(13334, 10403, "Arch-Lambda", true)]),
+        // Alzadaal's Legacy
+        Room(87, 1, new(124f, 303.5f, -85f), [new(14457, 11241, "ambujam", true)]),
+        Room(87, 2, new(-0.19f, -16f, -182f), [new(14444, 11239, "armored chariot", true)]),
+        // the Fell Court of Troia
+        Room(88, 2, new(2f, -697.83f, -139f), [new(14701, 11384, "Beatrice", true)]),
+        // Lapis Manalis
+        Room(89, 1, new(24f, 386.25f, -734f), [new(15614, 11992, "Albion", true)]),
+        Room(89, 2, new(350f, 34f, -385f), [new(14705, 10308, "Galatea Magna", true)]),
+        // the Aetherfont
+        Room(90, 1, new(-322.01f, 0f, 129f), [new(16107, 12336, "Lyngbakr", true)]),
+        Room(90, 2, new(422.97f, 19.97f, -399.61f), [new(16106, 12337, "Arkas", true)]),
+        // the Lunar Subterrane
+        Room(91, 1, new(-400.95f, -550.5f, -213.09f), [new(16354, 12500, "dark elf", true)]),
+        Room(91, 2, new(0.4f, 200f, 90.27f), [new(16418, 12484, "Damcyan antlion", true)]),
+        // Ihuykatumu
+        Room(94, 1, new(35f, -202.5f, -86f), [new(16784, 12723, "prime punutiy", true)]),
+        Room(94, 2, new(80f, -133.93f, 62f), [new(16789, 12716, "Drowsie", true)]),
+        // Worqor Zormor
+        Room(92, 1, new(-108f, 11f, 131.81f), [new(16729, 12699, "Ryoqor Terteh", true)]),
+        Room(92, 2, new(-53.05f, 323f, -48.03f), [new(16733, 12703, "Kahderyor", true)]),
+        // the Skydeep Cenote
+        Room(96, 1, new(-105.06f, -52f, -155.62f), [new(16851, 12755, "Feather Ray", true)]),
+        Room(96, 2, new(-85f, -210f, -145f), [new(16772, 12888, "Firearms", true)]),
+        // Vanguard
+        Room(97, 1, new(-100f, 7f, 216.27f), [new(16669, 12750, "Vanguard commander R8", true)]),
+        Room(97, 2, new(2f, 7.18f, -86.67f), [new(16951, 12757, "Protector", true)]),
+        // Origenics
+        Room(93, 1, new(-88f, -120f, -172.36f), [new(16773, 12741, "Herpekaris", true)]),
+        Room(93, 2, new(-172f, -94f, -141.93f), [new(16752, 12693, "Deceiver", true)]),
+        // Alexandria
+        Room(95, 1, new(852f, 46.07f, 831f), [new(16755, 12844, "Antivirus X", true)]),
+        Room(95, 2, new(-533.05f, -466f, -362f), [new(16746, 12864, "Amalgam", true)]),
+        // Tender Valley
+        Room(98, 1, new(-65f, -4f, 485f), [new(16948, 12889, "barreltender", true)]),
+        Room(98, 2, new(-128f, -174f, -43.75f), [new(16830, 12853, "Anthracite", true)]),
+        // The Strayborough Deadwalk
+        Room(99, 1, new(0.01f, -29f, 140.27f), [new(16771, 13073, "His Royal Headness Leonogg I", true)]),
+        Room(99, 2, new(17f, -38f, -159.5f), [new(16842, 12760, "Jack-in-the-Pot", true)]),
+        // Yuweyawata Field Station
+        Room(100, 1, new(73.02f, -0.75f, 288.72f), [new(17985, 13623, "Lindblum zaghnal", true)]),
+        Room(100, 2, new(116f, 12.5f, -62.5f), [new(17994, 13634, "Overseer Kanilokka", true)]),
+        // the Underkeep
+        Room(101, 1, new(-248f, -70f, 122f), [new(18321, 13753, "gargant", true)]),
+        Room(101, 2, new(-0.08f, -234f, -173.37f), [new(18349, 13757, "soldier S0", true)]),
+        // the Meso Terminal
+        Room(102, 1, new(270f, -582.5f, 20f), [new(18575, 13970, "chirurgeon general", true)]),
+        Room(102, 2, new(58f, -490f, -237f), [new(18576, 14047, "bloody headsman", true), new(18577, 14049, "pale headsman", true), new(18578, 14048, "ravenous headsman", true), new(18579, 14050, "pestilent headsman", true)]),
+        // Mistwake
+        Room(103, 1, new(84f, 45.75f, 377f), [new(18497, 14270, "Treno catoblepas", true)]),
+        Room(103, 2, new(280.9f, -98f, -284.99f), [new(19063, 14271, "Amdusias", true)]),
+        // the Clyteum
+        Room(104, 1, new(-615f, 0f, 574f), [new(19500, 14716, "eye of the scorpion", true)]),
+        Room(104, 2, new(660f, -15f, -141f), [new(19519, 14734, "chort", true)]),
+    ];
+
+    private static readonly Dictionary<uint, DutyBattle> ByKey = All.Concat(Intermediate).ToDictionary(d => d.Key);
     internal static DutyBattle? Find(uint key) => ByKey.GetValueOrDefault(key);
 }

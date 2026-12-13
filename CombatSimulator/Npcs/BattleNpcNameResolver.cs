@@ -13,7 +13,7 @@ internal static class BattleNpcNameResolver
 {
     internal const string ResourceName = "CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv";
 
-    public static IReadOnlyDictionary<uint, uint[]> ReadLinks(Stream stream)
+    public static Dictionary<uint, uint[]> ReadLinks(Stream stream)
     {
         ArgumentNullException.ThrowIfNull(stream);
         using var reader = new StreamReader(stream, leaveOpen: true);
@@ -41,6 +41,15 @@ internal static class BattleNpcNameResolver
             result[appearance] = values;
         }
         return result;
+    }
+
+    // Castrum Abania's Number XXIV is absent from the bundled snapshot.
+    // Keep the dungeon appearance distinct from Subject Number XXIV (16187).
+    internal static IReadOnlyDictionary<uint, uint[]> ReadCatalogLinks(Stream stream)
+    {
+        var links = ReadLinks(stream);
+        links.TryAdd(6829, [6267]);
+        return links;
     }
 
     public static IReadOnlyList<BattleNpcName> Resolve(uint appearance,
