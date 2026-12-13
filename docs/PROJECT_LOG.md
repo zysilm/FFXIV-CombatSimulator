@@ -197,6 +197,9 @@
 ### 脱装 / 分离时机（2026-11-22，用户裁决）
 
 - Armor Detachment 触发：Off / On KO（倒地当下）/ On ragdoll activated（该角色布娃娃物理开始时）；“每次受击”删除。设置 `KoStripTrigger`，旧键 `KoStripEnabled`/`KoStripOnHitEnabled` 迁移后退役。
+- 重置把脱下的穿回去（2026-12-13，用户裁决）：战斗重置（含停止）时，`KoStripController` 把它脱掉的槽位（物品 + 染色）写回仍是同一个活体的角色——玩家、跨重置保留的队友、不重建的敌人；队友复活时同样写回。只写回“仍是脱掉后那个样子”的槽位，期间被换过的不动。换区、登出、卸载不写任何角色。玩家逐槽经 Glamourer `SetItem`（带 Once）恢复，不整套 `ApplyState`、不 `RevertState`。
+- 队友 / 敌人的脱落不经过 Glamourer，一律直接写 `DrawData`（2026-12-13）：Glamourer 的状态按角色标识保存、角色销毁后仍在，同种 NPC 再生成会继承。
+- 脱下的衣物跟随的是“仍在对象表同一槽位的同一个角色”（`DismembermentController.FollowedSource`，每帧核对），玩家、队友、敌人同一条规则；角色没了或穿回衣服后，挂着的衣物松开自由掉落，不销毁。撕裂 / 重蒙皮 / Penumbra 隔离 / 网格贴身碰撞仍只给玩家（2026-12-13）。
 - 分离 Timing：On death（默认，死亡当下；身体上的部位在布娃娃开始前由插件逐帧收起）/ On ragdoll activated。设置 `DismemberTiming`，玩家与敌人共用。
 - Armor Detachment → Removed pieces 第三项 Break apart（2026-12-07，用户批准“方案 1”；默认不开）：上衣/下装按骨骼区域撕成几块，每块一个辅助角色，接缝按骨骼分界（接受跨界三角形被压扁）；半脱挂时只有躯干/腰那块能挂，其余撕下掉落；辅助角色不够时整件掉落 → [GARMENT_BREAK_APART.md](GARMENT_BREAK_APART.md)。
 - “Body / Legs” 下拉删除（2026-12-07，用户裁决）：上衣/下装一律走“半脱挂在身上”（GarmentTether）；勾了的部位留在身上并等身体静止后再挂，什么都不勾 = 脱下当时立刻整件滑落（不再等身体静止）。“Drop when the body settles”及其滑移（slip）代码同批删除。旧键 `KoStripClothHoldPreset` 一次性迁移后退役：存的不是 Half off（5，旧 4）→ 上衣、下装勾选全清空；存 5 的保留勾选；新装保持默认勾选 → [REAL_ATTACHMENT.md](REAL_ATTACHMENT.md)。
@@ -290,6 +293,12 @@
 - 2026-07-03：死亡相机跟踪被踢走的尸体要读 BEPU 刚体位置，骨骼 `ModelPose` 停在死亡点。
 - 2026-10-24：`vo_line = 8200000 + NpcYell.RowId` 是错的；真实映射是分块常量偏移；`374680e` 第二轮配对混进错误声音已撤销，`proven-v6` 配对不可信。
 - 2026-10-25：台词分类按英文判断导致意思错乱（「さてここからだ」被当击杀台词）。
+
+### 护甲脱落
+
+- 2026-12-13：**给别的角色调 Glamourer 的 `SetItem` 会为它建一份状态**（`FindState` 会创建），按角色标识保存、角色销毁后不删；同标识的新角色基础装备没变时直接套用。带 Once 只是把来源标成 manual，状态照样留着。对 NPC 的外观改动直接写 `DrawData`。
+- 2026-12-13：`8780a75` 给“全勾住的衣物”加了“跟随对象没了就销毁”，而跟随对象的读取当时只认本地玩家 → 队友 / 敌人的衣物武装后下一帧就被销毁（默认配置必现，无日志）。按“是不是本地玩家”分支的地方，加新角色类型时要逐个核对。
+- 2026-12-13：目录 NPC 队友（`AdoptNpc`）没有 `OriginalEquipment`，旧的“重置 / 复活恢复装备”对它们是空操作；`OriginalEquipment` 现在只属于 `DevCompanionAppearanceVariant`（克隆队友），护甲脱落的恢复在 `KoStripController` 里。
 
 ### 崩溃分析
 
@@ -455,6 +464,12 @@
 ### 2026-12-09 批次
 
 - [ ] **玩家推敌人有重量感**（`Navigation/CrowdPush.cs` 新增、`CrowdMover.SetPusher` / `PushAside`、`NpcAiController.ApplyCrowdMotion`、`CombatCompanionManager.Crowd.cs`）：原因：玩家每帧作为障碍代理放进 DetourCrowd，人群的碰撞消解（反编译 DotRecast 2026.3.1 `DtCrowd.HandleCollisions`：4 轮、每轮按重叠 ×0.5×0.7 直接挪 `npos`，不动 `vel`）把撞到的人瞬间以玩家的速度挤开，速度为 0 所以不播走路动画、是滑开的。现在玩家不在人群里，每帧只记位置；被它压到的敌人/队友有自己的推开速度：目标 = 离开玩家方向 × min(上限, 8/s × 重叠深度)，加速度有限（减速快一倍）。重量 ∝ 半径²：半径 0.5 → 上限 5 m/s、加速 20 m/s²；半径 1.5 → 1.67 m/s、2.2 m/s²（数值是先定的，可调）。位移沿走廊在网格上走，之后人群照常分开敌人之间。被推得够快（>0.3 m/s）且自己没在走时播**走路**动画、朝移动方向；读条/动作锁定中只挪位置不换动画；队友被推只播动画、不改 AI 状态。“Hold ground when standing still” 勾上时站着的敌人仍完全不动（离线 0.000 m/s）。离线（`Tests/Navigation`）：改前首帧就到全速（70–177 m/s²）、重叠 ≤0.10 m；改后从 0 起步、封顶，大体型明显更慢，重叠 0.25 m（小怪、步行）到 1.9 m（大怪、跑步穿过），停下后不回弹、分开后 0.25 s 内站定，推向墙和网格边缘都不出网格；CombatReplay 金标全部逐字节相同。看：Combat 页签 > “Enhanced enemy tactics” 折叠栏 > “Hold ground when standing still” **不勾**，走进站着的小怪，它应先慢后快地让开、走着退开而不是滑开，玩家能陷进它身体一点；跑步撞小怪会顶开一段后从它身边/身体穿过；大体型（半径 1.5 左右）明显推不太动、玩家会陷进很深；停下后敌人平稳停住、不弹回、不卡；被推时转身背对玩家走开再转回来是否别扭（如别扭可改成被推时保持朝向目标）；读条中被推不打断读条动画。日志：每 5 s `Crowd: the player pushed actors aside for N actor-frames …, the fastest at X m/s`。副作用：走动中的敌人和队友不再主动绕开玩家（游戏本来允许重叠），撞上后被慢慢推开；队友也一样被推（同一条代码路径）。
+
+### 2026-12-13 批次：队友 / 敌人的护甲脱落与重置恢复
+
+- [ ] **队友 / 敌人的衣物不再消失** → [GEAR_DROP_LIFECYCLE.md](GEAR_DROP_LIFECYCLE.md) “Allies and enemies”：Ragdoll 页签 → **Armor Detachment: Allies and Enemies** 折叠栏勾 Allies / Enemies，Armor Detachment 里表全勾、Hold slip = Loose（用户当前配置）。队友或人形敌人倒地：衣服挂在身上并跟着尸体动（没有撕裂）；日志 `GearDrop: clone idx=… armed (… hanging=True)` 之后有 `… hangs on the body: N bone(s) mirrored …`，不再武装后就没有下文。把队友遣散（War Selector 页签 → On the Field 折叠栏 → Allies 里该队友的 Despawn 按钮）或敌人被单独移除时：挂着的衣物掉到地上，日志 `GearDrop: clone idx=… lost the body it hung on; falling free`，不崩。另看 20 人混战时 `FrameCost:` 行。
+- [ ] **重置后穿回衣服**：① 玩家倒地脱衣 → Reset 或 Stop：上衣 / 下装回来，染色不变，日志 `KoStrip: outfit of 0x… (idx=0) put back: 2 slot(s), 0 left as changed since`；其余槽位和 Glamourer 里别的改动不动；脱掉后自己在 Glamourer 换过的槽位不被覆盖（日志里计入 left）。② 战斗中 Reset（队友保留）：War Selector 的目录队友（例：Alphinaud）衣服回来；再次倒地还会再脱。③ 队友被救起：衣服回来，挂在身上的那件掉到地上。④ Stop 再 Start 后新生成的同名 NPC 是穿着衣服的。⑤ 换区 / 登出不恢复（玩家仍是脱掉的样子，与以前一样）。
+- [ ] 上两条的已知限制：本次会话之前已经留在 Glamourer 里的 NPC 状态（今天 5 个被接受的队友）不会被清掉，重启游戏或在 Glamourer 里还原即可；玩家用 Detach Now 在模拟之外脱的，也要到下一次 Reset / Stop 才穿回。
 
 ## 5. 搁置与未完成
 

@@ -27,8 +27,15 @@ unsafe class Program
         public Character* Other = (Character*)NativeMemory.AllocZeroed((nuint)sizeof(Character));
         CharacterBase* otherDraw = (CharacterBase*)NativeMemory.AllocZeroed((nuint)sizeof(CharacterBase));
         public nint OtherAddress => (nint)Other;
+        // What the other actor and the player wear on the body and the legs (model and dyes).
+        public const ulong OtherBody = 0x0000_0903_0001_0BB8, OtherLegs = 0x0000_0000_0002_0BB9, PlayerBody = 0x0000_0405_0001_1770;
+        public ref ulong Worn(Character* actor, DrawDataContainer.EquipmentSlot slot) => ref actor->DrawData.Equipment(slot).Value;
+        public void Commit() { foreach (var piece in Drops.Operations) if (!piece.IsCancelled && !piece.IsCommitted) piece.Ready(); Controller.Tick(.1f); }
         public Fixture()
         {
+            Worn(Other, DrawDataContainer.EquipmentSlot.Body) = OtherBody;
+            Worn(Other, DrawDataContainer.EquipmentSlot.Legs) = OtherLegs;
+            Worn(Actor, DrawDataContainer.EquipmentSlot.Body) = PlayerBody;
             ((GameObject*)Actor)->DrawObject = (DrawObject*)draw;
             draw->SlotCount = 10;
             draw->Models = (FFXIVClientStructs.FFXIV.Client.Graphics.Render.Model**)NativeMemory.AllocZeroed(80);
@@ -140,7 +147,7 @@ unsafe class Program
                 Check(f.Glamour.Removes == 0 && f.Drops.Operations.All(p => p.IsCancelled), "failed pair partially committed");
             }),
             ("reset cancels preparation and cannot strip afterward", () => {
-                using var f = new Fixture(); f.Controller.StripNow(f.Address); f.Controller.Reset();
+                using var f = new Fixture(); f.Controller.StripNow(f.Address); f.Controller.Reset(restoreOutfits: true);
                 f.Drops.Operations[0].Ready(); f.Controller.Tick(.1f);
                 Check(f.Drops.Operations[0].IsCancelled && f.Glamour.Removes == 0, "late ready callback revived reset request");
             }),
@@ -198,8 +205,9 @@ unsafe class Program
                 using var f = new Fixture(); f.Config.KoStripEnemies = true;
                 f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
                 f.Drops.Operations[0].Ready(); f.Controller.Tick(.1f);
-                Check(f.Glamour.Removes == 1 && f.Glamour.PersistentRemoves == 0 && f.Glamour.StateCaptures == 0,
-                    "enemy strip persisted in or captured from Glamourer");
+                Check(f.Glamour.Calls == 0, "an enemy's strip went through Glamourer");
+                Check(f.Drops.Writes.Count == 1 && f.Drops.Writes[0] == (f.OtherAddress, DrawDataContainer.EquipmentSlot.Body, 0UL),
+                    "enemy slot not removed by a direct write");
             }),
             ("the player's strip still persists in Glamourer and skips the humanoid judge", () => {
                 using var f = new Fixture(); f.Controller.StripOnKo(f.Address);
@@ -212,7 +220,7 @@ unsafe class Program
                 f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
                 ((GameObject*)f.Other)->EntityId = 0x40000002;
                 f.Drops.Operations[0].Ready(); f.Controller.Tick(.1f);
-                Check(f.Glamour.Removes == 0 && f.Drops.Operations[0].IsCancelled, "stripped the next actor");
+                Check(f.Glamour.Calls == 0 && f.Drops.Writes.Count == 0 && f.Drops.Operations[0].IsCancelled, "stripped the next actor");
             }),
             ("a recycled address is judged afresh", () => {
                 using var f = new Fixture(); f.Config.KoStripEnemies = true;
@@ -231,7 +239,7 @@ unsafe class Program
             ("unequipped slots on others are skipped", () => {
                 using var f = new Fixture(); f.Config.KoStripEnemies = true; f.Drops.Equipped = false;
                 f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
-                Check(f.Drops.Calls == 0 && f.Glamour.Removes == 0, "stripped a slot with no equipment");
+                Check(f.Drops.Calls == 0 && f.Glamour.Calls == 0 && f.Drops.Writes.Count == 0, "stripped a slot with no equipment");
             }),
             // "Detach armor": Off / On KO (at the knockout) / On ragdoll activated.
             ("retired switches map to the trigger", () => {
@@ -299,7 +307,8 @@ unsafe class Program
                 f.Config.KoStripTrigger = ArmorDetachmentTrigger.OnRagdollActivated;
                 var started = false; f.Controller.RagdollPhysicsStarted = _ => started;
                 f.Controller.StripOnKo(f.Address); f.Controller.StripOtherOnKo(f.OtherAddress, ally: true);
-                f.Controller.Forget(f.OtherAddress); f.Controller.Reset(); started = true; f.Controller.Tick(.1f);
+                f.Controller.Forget(f.OtherAddress); f.Controller.Reset(restoreOutfits: true); started = true; f.Controller.Tick(.1f);
+                Check(f.Drops.Writes.Count == 0 && f.Glamour.Restores.Count == 0, "put back a slot that never came off");
                 Check(f.Drops.Calls == 0, "a dropped wait still detached");
             }),
             ("a revived ally can lose its armour again", () => {
@@ -311,6 +320,113 @@ unsafe class Program
                 f.Controller.Forget(f.OtherAddress);
                 f.Controller.StripOtherOnKo(f.OtherAddress, ally: true);
                 Check(f.Drops.Calls == 2, "revived ally kept its guard");
+            }),
+            // What came off is put back on a combat reset and on a revive, on the same live actor only.
+            ("a piece follows its body only while the same live actor is in that slot", () => {
+                const nint body = 0x1000; const uint entity = 0x40000001;
+                Check(GarmentSlide.CanFollowSource(true, body, entity, body, entity, true), "live source not followed");
+                Check(!GarmentSlide.CanFollowSource(false, body, entity, body, entity, true), "followed after the session ended");
+                Check(!GarmentSlide.CanFollowSource(true, 0, 0, 0, 0, true), "followed no source");
+                Check(!GarmentSlide.CanFollowSource(true, body, entity, 0, 0, false), "followed an empty slot");
+                Check(!GarmentSlide.CanFollowSource(true, body, entity, 0x2000, entity, true), "followed another object in the slot");
+                Check(!GarmentSlide.CanFollowSource(true, body, entity, body, entity + 1, true), "followed a new actor at the recycled address");
+                Check(!GarmentSlide.CanFollowSource(true, body, entity, body, entity, false), "followed an actor without a draw object");
+            }),
+            ("a slot's item and dyes are read from a Glamourer state", () => {
+                var worn = new Dictionary<string, (ulong, byte, byte)> { ["Body"] = (40123, 12, 34), ["Legs"] = (GlamourerIpc.Nothing, 0, 0) };
+                var state = GlamourerIpc.Encode(worn);
+                Check(GlamourStateItems.TryRead(state, "Body", out var item, out var a, out var b) && item == 40123 && a == 12 && b == 34, "body not read");
+                Check(GlamourStateItems.TryRead(state, "Legs", out item, out _, out _) && item == GlamourerIpc.Nothing, "large item id not read");
+                Check(!GlamourStateItems.TryRead(state, "Head", out _, out _, out _), "read a slot the state does not hold");
+                var plain = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes("{\"Equipment\":{\"Feet\":{\"ItemId\":5,\"Stain\":1,\"Stain2\":2}}}"));
+                Check(GlamourStateItems.TryRead(plain, "Feet", out item, out a, out b) && item == 5 && a == 1 && b == 2, "plain JSON state not read");
+                Check(!GlamourStateItems.TryRead(null, "Body", out _, out _, out _) && !GlamourStateItems.TryRead("captured-outfit", "Body", out _, out _, out _)
+                    && !GlamourStateItems.TryRead(Convert.ToBase64String(new byte[] { 6, 1, 2, 3 }), "Body", out _, out _, out _), "unreadable state accepted");
+            }),
+            ("a combat reset puts an enemy's slots back, never through Glamourer", () => {
+                using var f = new Fixture(); f.Config.KoStripEnemies = f.Config.KoStripLegs = true;
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false); f.Commit();
+                Check(f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) == 0 && f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Legs) == 0, "not removed");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) == Fixture.OtherBody &&
+                      f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Legs) == Fixture.OtherLegs, "item or dyes not put back");
+                Check(f.Drops.Writes.Count == 4 && f.Glamour.Calls == 0, "wrong writes, or Glamourer asked about an enemy");
+                Check(f.Drops.Released.Contains(f.OtherAddress), "pieces still hanging on the re-dressed actor not released");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Drops.Writes.Count == 4, "put back twice");
+            }),
+            ("a revived ally gets its slots back", () => {
+                using var f = new Fixture(); f.Config.KoStripAllies = true;
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: true); f.Commit();
+                f.Controller.Forget(f.OtherAddress);
+                Check(f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) == Fixture.OtherBody && f.Glamour.Calls == 0, "revive did not put the slot back");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Drops.Writes.Count == 2, "revive left a record behind");
+            }),
+            ("nothing is put back on another actor at the address, or without a reset", () => {
+                using var f = new Fixture(); f.Config.KoStripEnemies = true;
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false); f.Commit();
+                ((GameObject*)f.Other)->EntityId = 0x40000002; // the slot was recycled
+                f.Controller.Forget(f.OtherAddress);
+                Check(f.Drops.Writes.Count == 1 && f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) == 0, "revive path wrote to another actor");
+                using var g = new Fixture(); g.Config.KoStripEnemies = true;
+                g.Controller.StripOtherOnKo(g.OtherAddress, ally: false); g.Commit();
+                ((GameObject*)g.Other)->EntityId = 0x40000002;
+                g.Controller.Reset(restoreOutfits: true);
+                Check(g.Drops.Writes.Count == 1, "reset wrote to another actor");
+                using var h = new Fixture(); h.Config.KoStripEnemies = true;
+                h.Controller.StripOtherOnKo(h.OtherAddress, ally: false); h.Commit();
+                h.Controller.Reset(restoreOutfits: false);
+                h.Controller.Reset(restoreOutfits: true);
+                Check(h.Drops.Writes.Count == 1, "a zone change or logout wrote to an actor");
+                using var k = new Fixture(); k.Config.KoStripEnemies = true;
+                k.Controller.StripOtherOnKo(k.OtherAddress, ally: false); k.Commit();
+                Services.ObjectTable.LocalPlayer = null;
+                k.Controller.Reset(restoreOutfits: true);
+                Check(k.Drops.Writes.Count == 1, "wrote after logout");
+            }),
+            ("a slot dressed again since is left alone", () => {
+                using var f = new Fixture(); f.Config.KoStripEnemies = true;
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false); f.Commit();
+                f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) = 0x77;
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Worn(f.Other, DrawDataContainer.EquipmentSlot.Body) == 0x77 && f.Drops.Writes.Count == 1, "overwrote a newer piece");
+            }),
+            ("a combat reset puts the player's slots back one by one", () => {
+                using var f = new Fixture(); f.Config.KoStripLegs = true;
+                f.Controller.StripOnKo(f.Address); f.Commit();
+                Check(f.Glamour.PersistentRemoves == 2 && f.Glamour.Worn["Body"].Item == GlamourerIpc.Nothing, "player not stripped through Glamourer");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 2 && f.Drops.Writes.Count == 0, "not restored slot by slot through Glamourer");
+                Check(f.Glamour.Restores.Contains((0, "Body", 2002UL, (byte)7, (byte)9, false)) &&
+                      f.Glamour.Restores.Contains((0, "Legs", 2004UL, (byte)3, (byte)0, false)), "wrong item, dyes or flags");
+                Check(f.Glamour.Worn["Head"].Item == 2001, "touched a slot that was not removed");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 2, "restored twice");
+            }),
+            ("a slot the player changed since is not overwritten", () => {
+                using var f = new Fixture(); f.Config.KoStripLegs = true;
+                f.Controller.StripOnKo(f.Address); f.Commit();
+                f.Glamour.Worn["Body"] = (3333, 0, 0);
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 1 && f.Glamour.Restores[0].Slot == "Legs" && f.Glamour.Worn["Body"].Item == 3333,
+                    "overwrote the player's own change");
+            }),
+            ("detaching twice before a reset still restores the outfit", () => {
+                using var f = new Fixture();
+                f.Controller.StripNow(f.Address); f.Commit();
+                f.Controller.StripNow(f.Address); f.Commit();
+                Check(f.Glamour.Removes == 2, "second detachment not committed");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 1 && f.Glamour.Restores[0].Item == 2002 && f.Glamour.Restores[0].Stain1 == 7,
+                    "restored the bare slot instead of the outfit");
+            }),
+            ("without Glamourer the player's slot is written and put back directly", () => {
+                using var f = new Fixture(); f.Glamour.Available = false;
+                f.Controller.StripOnKo(f.Address); f.Commit();
+                Check(f.Worn(f.Actor, DrawDataContainer.EquipmentSlot.Body) == 0, "not removed");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Worn(f.Actor, DrawDataContainer.EquipmentSlot.Body) == Fixture.PlayerBody && f.Glamour.Restores.Count == 0, "not put back directly");
             }),
         };
         foreach (var (name, test) in tests) { test(); Console.WriteLine($"PASS {name}"); }

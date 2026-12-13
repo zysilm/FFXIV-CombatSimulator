@@ -93,7 +93,7 @@ public sealed unsafe class DamageNumberOverlay
             Anchor = head,
             Born = (float)clock.Elapsed.TotalSeconds,
             Drift = own ? 0f : (float)(random.NextDouble() * 2 - 1),
-            Text = (taken ? "-" : "") + (hit.IsDirectHit ? $"{hit.Damage:N0}!" : $"{hit.Damage:N0}"),
+            Text = (taken ? "-" : "") + (hit.IsDirectHit ? $"{hit.Damage}!" : $"{hit.Damage}"),
             Color = taken ? OwnTaken
                 : dealt ? hit.IsCritical ? OwnDealtCritical : OwnDealt
                 : hit.IsCritical ? Critical : friend ? OnFriend : OnEnemy,

@@ -333,7 +333,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             corpseModule.DeactivateAllNpcRagdolls();
             weaponDropController.RemoveAll();
             dismembermentController.RemoveAll();
-            armorDetachmentController.Reset();
             npcScaleController.Reset();
             devExperimental.ResetTransientState();
             corpseModule.MountRagdolls.Clear();
@@ -347,14 +346,20 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             else
                 companionManager.DespawnAll();
 
-            if (npcSpawner.SpawnedNpcs.Count == 0) return;
+            if (npcSpawner.SpawnedNpcs.Count > 0)
+            {
+                log.Info($"Sim reset — despawning and re-queuing {npcSpawner.SpawnedNpcs.Count} virtual enemies.");
 
-            log.Info($"Sim reset — despawning and re-queuing {npcSpawner.SpawnedNpcs.Count} virtual enemies.");
+                foreach (var npc in new List<SimulatedNpc>(npcSpawner.SpawnedNpcs))
+                    npcSelector.UnregisterSpawnedNpc(npc);
 
-            foreach (var npc in new List<SimulatedNpc>(npcSpawner.SpawnedNpcs))
-                npcSelector.UnregisterSpawnedNpc(npc);
+                npcSpawner.RegenerateAll();
+            }
 
-            npcSpawner.RegenerateAll();
+            // Armor Detachment: what came off is put back on everyone still here (the player, allies kept
+            // across the reset, enemies that are not regenerated). After the despawns above, so nothing is
+            // written to an actor that is being removed.
+            armorDetachmentController.Reset(restoreOutfits: true);
         };
 
         combatEvents.EnemyDied = corpseModule.OnNpcDeathRagdoll;
@@ -961,7 +966,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         corpseModule.DeactivateAllNpcRagdolls();
         weaponDropController.RemoveAll();
         dismembermentController.RemoveAll();
-        armorDetachmentController.Reset();
+        armorDetachmentController.Reset(restoreOutfits: false);
         npcScaleController.Reset();
         spectatorController.DespawnAll();
         devExperimental.ResetWorldState();
@@ -1013,7 +1018,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             corpseModule.DeactivateAllNpcRagdolls();
             weaponDropController.RemoveAll();
             dismembermentController.RemoveAll();
-            armorDetachmentController.Reset();
+            armorDetachmentController.Reset(restoreOutfits: false);
             npcScaleController.Reset();
             spectatorController.DespawnAll();
             devExperimental.ResetWorldState();

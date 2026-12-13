@@ -22,9 +22,41 @@ namespace CombatSimulator.Integration
 {
     public sealed class GlamourerIpc
     {
-        public int Removes, PersistentRemoves, StateCaptures;
-        public string GetStateBase64(int index) { StateCaptures++; return "captured-outfit"; }
-        public bool SetItem(int index, byte slot, ulong item, bool persist) { Removes++; if (persist) PersistentRemoves++; return true; }
+        // Glamourer's item for an emptied slot (any value that is not a real item).
+        public const ulong Nothing = 0xFFFFFF00;
+        public int Calls, Removes, PersistentRemoves, StateCaptures;
+        public bool Available = true;
+        // The one state the stub keeps (the player's): slot name -> item and dyes.
+        public readonly Dictionary<string, (ulong Item, byte Stain1, byte Stain2)> Worn = new()
+        {
+            ["Head"] = (2001, 0, 0), ["Body"] = (2002, 7, 9), ["Hands"] = (2003, 0, 0), ["Legs"] = (2004, 3, 0), ["Feet"] = (2005, 0, 0),
+        };
+        public readonly List<(int Index, string Slot, ulong Item, byte Stain1, byte Stain2, bool Persist)> Restores = new();
+        static readonly Dictionary<byte, string> Names = new()
+        {
+            [3] = "Head", [4] = "Body", [5] = "Hands", [7] = "Legs", [8] = "Feet",
+            [9] = "Ears", [10] = "Neck", [11] = "Wrists", [12] = "RFinger", [14] = "LFinger",
+        };
+        // The real format: base64 of a version byte and gzip-compressed JSON.
+        public static string Encode(IReadOnlyDictionary<string, (ulong Item, byte Stain1, byte Stain2)> worn)
+        {
+            var json = "{\"FileVersion\":2,\"Equipment\":{" + string.Join(",", worn.Select(w =>
+                $"\"{w.Key}\":{{\"ItemId\":{w.Value.Item},\"Crest\":false,\"Apply\":true,\"Stain\":{w.Value.Stain1},\"Stain2\":{w.Value.Stain2}}}")) + "}}";
+            using var buffer = new MemoryStream();
+            buffer.WriteByte(6);
+            using (var gzip = new System.IO.Compression.GZipStream(buffer, System.IO.Compression.CompressionMode.Compress, true))
+                gzip.Write(System.Text.Encoding.UTF8.GetBytes(json));
+            return Convert.ToBase64String(buffer.ToArray());
+        }
+        public string? GetStateBase64(int index) { Calls++; StateCaptures++; return Available ? Encode(Worn) : null; }
+        public bool SetItem(int index, byte slot, ulong item, bool persist = true, byte stain1 = 0, byte stain2 = 0)
+        {
+            Calls++;
+            if (!Available) return false;
+            if (item == 0) { Removes++; if (persist) PersistentRemoves++; Worn[Names[slot]] = (Nothing, 0, 0); }
+            else { Restores.Add((index, Names[slot], item, stain1, stain2, persist)); Worn[Names[slot]] = (item, stain1, stain2); }
+            return true;
+        }
     }
 }
 namespace CombatSimulator.Animation
@@ -50,6 +82,15 @@ namespace CombatSimulator.Animation
                ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)address)->EntityId == entityId;
         internal bool HasEquipmentInSlot(nint address, int modelSlot) => Equipped;
         internal int RetireOldestOthersGearPieces(int keep) { RetireRequests++; LastKeep = keep; return 0; }
+        // Direct writes of an equipment slot (model and dyes), applied to the actor's draw data.
+        internal readonly List<(nint Address, FFXIVClientStructs.FFXIV.Client.Game.Character.DrawDataContainer.EquipmentSlot Slot, ulong Value)> Writes = new();
+        internal readonly List<nint> Released = new();
+        internal unsafe void LoadEquipmentModel(nint address, FFXIVClientStructs.FFXIV.Client.Game.Character.DrawDataContainer.EquipmentSlot slot, ulong value)
+        {
+            Writes.Add((address, slot, value));
+            ((FFXIVClientStructs.FFXIV.Client.Game.Character.Character*)address)->DrawData.Equipment(slot).Value = value;
+        }
+        internal void ReleaseGearDropsFrom(nint address) => Released.Add(address);
     }
 }
 namespace Dalamud.Plugin.Services

@@ -39,6 +39,34 @@ Armor Detachment supports Off, On KO and On ragdoll activated. Detach Now still 
 Each selected slot drops physically. A top or lower garment remains one piece. Gloves and boots retain separate left and right copies.
 Old mode settings are ignored. Holds, pull, slip and fade settings still apply.
 
+## Allies and enemies (2026-12-13)
+
+A piece reads the body it came off only while the object in that body's object-table slot is still the same
+actor (same address and entity, with a draw object), checked every frame (`DismembermentController.FollowedSource`,
+rule in `GarmentSlide.CanFollowSource`). One rule for the player, allies and enemies: held parts follow the body,
+the body pose copy and the collision capsules (the ragdoll driving that body, `RagdollFor`) use it. Tearing,
+generated skinning controls, Penumbra isolation and the mesh body surface stay with the player.
+
+When the body is gone (despawned, another actor in the slot, logout) or has its outfit back, hanging pieces let
+go and fall free: a rig with solver bodies unpins them, a fully held one (no solver bodies) is rebuilt as a free
+rig in the controller's own simulation. Log: `GearDrop: clone idx=... lost the body it hung on; falling free`.
+
+## Putting the outfit back (2026-12-13)
+
+`KoStripController` remembers, per actor and committed slot, what the slot wore (item and dyes).
+
+- Allies and enemies: always a direct draw-data write, never Glamourer (Glamourer keeps a state per actor identity
+  that outlives the actor). The remembered value is the slot's draw-data value.
+- The player: Glamourer `SetItem(slot, 0)` as before; the item and dyes come from the state captured before the
+  strip (`GlamourStateItems`), and the item Glamourer shows afterwards is read back once. Without Glamourer: the
+  direct write, as for the others.
+- A combat reset (Reset and Stop; `Reset(restoreOutfits: true)`, after enemies are regenerated) and an ally's
+  revive (`Forget`) write the slots back, only on an actor that is still the same live actor, and only slots that
+  are still as the strip left them (the player's: Glamourer still shows the read-back item; others: the draw-data
+  slot is still empty). The player's slots go back one by one with `SetItem` (Once flag); no `ApplyState`, no
+  `RevertState`. Log: `KoStrip: outfit of 0x... (idx=N) put back: A slot(s), B left as changed since`.
+- A zone change, a logout and unloading the plugin write nothing.
+
 ## Validation and limits
 
 Run `dotnet run --project Tests/GearDropLifecycle/GearDropLifecycle.csproj -c Release` to check the full slot list,

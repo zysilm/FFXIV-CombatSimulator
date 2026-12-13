@@ -198,8 +198,13 @@ public unsafe partial class DismembermentController
         }
         Span<GarmentMeshConstraints.Capsule> body = stackalloc GarmentMeshConstraints.Capsule[rig.Bodies.Count];
         int count=0;
-        if (PlayerRagdollController is { } ragdoll && (c.GearRagdollRig != null ||
-            (rig.DirectFollow && ragdoll.IsSimulationReady && ragdoll.TargetCharacterAddress == c.SourceAddress)))
+        // The capsules of the ragdoll that hosts the rig, else of the ragdoll driving the body the garment
+        // follows (the player's, an ally's or an enemy's own).
+        var ragdoll = c.GearRagdollRig != null ? PlayerRagdollController
+            : rig.DirectFollow && FollowedSource(c) != nint.Zero ? RagdollFor?.Invoke(c.SourceAddress)
+            : null;
+        if (ragdoll != null && (c.GearRagdollRig != null ||
+            (ragdoll.IsSimulationReady && ragdoll.TargetCharacterAddress == c.SourceAddress)))
             foreach (var rb in rig.Bodies)
                 if (ragdoll.TryGetBoneCapsule(rb.BoneName,out var cap))
                 {

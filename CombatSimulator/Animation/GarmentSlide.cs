@@ -11,6 +11,13 @@ internal static class GarmentSlide
     public static bool CanFollowDirectly(int mode, int pinned, int count) =>
         mode is 0 or 1 or 2 && count > 0 && pinned == count;
 
+    // A dropped piece reads the body it came off (the player's, an ally's, an enemy's) only while the
+    // object now in that body's table slot is the same actor, with a draw object. liveAddress is zero
+    // when the slot is empty.
+    public static bool CanFollowSource(bool sessionAlive, nint source, uint sourceEntityId,
+        nint liveAddress, uint liveEntityId, bool liveHasDrawObject) =>
+        sessionAlive && source != 0 && liveAddress == source && liveEntityId == sourceEntityId && liveHasDrawObject;
+
     // Sample one shared route for all holds so the shoulders and waist do not diverge.
     public static Vector3 AlongBody(Vector3 start, Vector3 hip, Vector3 knee, Vector3 ankle,
         float pull, float dt, ref float progress)

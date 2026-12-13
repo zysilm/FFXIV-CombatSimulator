@@ -9,6 +9,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Dev/KoStripController.cs" Link="Production/KoStripController.cs" />
+    <Compile Include="../../CombatSimulator/Dev/GlamourStateItems.cs" Link="Production/GlamourStateItems.cs" />
     <Compile Include="../../CombatSimulator/Animation/ModelGeometryData.cs" Link="Production/ModelGeometryData.cs" />
     <Compile Include="../../CombatSimulator/Animation/RenderedGeometryDecoder.cs" Link="Production/RenderedGeometryDecoder.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentModelCache.cs" Link="Production/GarmentModelCache.cs" />

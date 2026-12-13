@@ -219,16 +219,19 @@ public class GlamourerIpc
     /// so Glamourer retains the manipulation in its managed state and re-applies it on every
     /// redraw. Without this, a plain draw-object write is reverted by Glamourer on the next
     /// equipment update.
+    ///
+    /// <paramref name="stain1"/> / <paramref name="stain2"/> are the two dye channels (0: undyed),
+    /// used when a removed piece is put back.
     /// </summary>
-    public bool SetItem(int objectIndex, byte apiSlot, ulong itemId, bool persist = true)
+    public bool SetItem(int objectIndex, byte apiSlot, ulong itemId, bool persist = true, byte stain1 = 0, byte stain2 = 0)
     {
         if (objectIndex < 0) return false;
         try
         {
             var subscriber = pluginInterface.GetIpcSubscriber<int, byte, ulong, IReadOnlyList<byte>, uint, ulong, int>("Glamourer.SetItem.V3");
-            // Two dye channels, both undyed. StainIds guards empty lists, but some Glamourer
+            // Two dye channels. StainIds guards empty lists, but some Glamourer
             // builds expect a concrete 2-element list — pass one explicitly to be safe.
-            var stains = new List<byte> { 0, 0 };
+            var stains = new List<byte> { stain1, stain2 };
             var flags = (ulong)(persist ? ApplyFlagEquipment : ApplyFlagOnce | ApplyFlagEquipment);
             var result = subscriber.InvokeFunc(objectIndex, apiSlot, itemId, stains, 0u, flags);
             IsAvailable = true;

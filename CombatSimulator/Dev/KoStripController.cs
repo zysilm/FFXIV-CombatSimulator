@@ -38,12 +38,18 @@ public static class ArmorDetachmentTriggers
 /// <summary>
 /// Prepare physical copies of selected equipment before removing it from the actor.
 ///
-/// Per slot it prefers Glamourer's <c>SetItem(slot, itemId:0)</c> (Glamourer resolves its
+/// The player: per slot Glamourer's <c>SetItem(slot, itemId:0)</c> (Glamourer resolves its
 /// per-slot "Nothing" item) applied WITHOUT the <c>Once</c> flag, so Glamourer retains it
 /// and re-applies on redraw — a raw draw-object write alone is reverted by Glamourer's
-/// equipment-update hook. If Glamourer isn't present (SetItem fails), it falls back to a
-/// direct smallclothes write on the draw object (same idiom as the companion defeat
-/// appearance). Either way it only touches visual/draw state, so it generates no packets.
+/// equipment-update hook. If Glamourer isn't present (SetItem fails), a direct write on the
+/// draw data. Allies and enemies: always the direct write, never Glamourer (Glamourer keeps a
+/// state per actor identity that outlives the actor, so a later actor of the same kind would
+/// come up without the piece). Either way it only touches visual/draw state, so it generates
+/// no packets.
+///
+/// What each committed slot wore (item and dyes) is remembered per actor and put back on a
+/// combat reset and when an ally is revived, for actors that are still the same live actor and
+/// only where the slot is still as this controller left it.
 /// </summary>
 public unsafe class KoStripController : IDisposable
 {
@@ -78,8 +84,34 @@ public unsafe class KoStripController : IDisposable
         public StripSlot Slot;
         public readonly List<GearDropOperation> Pieces = new();
         public float Age;
+        // The player's Glamourer state from before anything was removed (null: no Glamourer).
+        public string? GlamourState;
     }
     private readonly List<PreparedStrip> preparedStrips = new();
+
+    // What a committed slot wore, so a reset or a revive can put it back.
+    private sealed class RemovedSlot
+    {
+        public StripSlot Slot;
+        // Removed through Glamourer (the player): the item and dyes its state held before, and the item
+        // it shows in the slot since. Null until read back after the removal.
+        public bool ViaGlamourer;
+        public ulong Item;
+        public byte Stain1, Stain2;
+        public ulong? ItemSince;
+        // Removed by a direct write (allies, enemies, the player without Glamourer): the draw data's
+        // value for the slot, model and dyes.
+        public ulong Model;
+    }
+    private sealed class RemovedOutfit
+    {
+        public nint Address;
+        public uint ObjectIndex;
+        public uint EntityId;
+        public bool Other;
+        public readonly List<RemovedSlot> Slots = new();
+    }
+    private readonly List<RemovedOutfit> removedOutfits = new();
 
     // Allies and enemies ("others"): which actor an address belonged to when it was judged, and whether
     // its armour can come off (a humanoid wearing real equipment). A new actor at a recycled address is
@@ -248,8 +280,9 @@ public unsafe class KoStripController : IDisposable
     }
 
     /// <summary>
-    /// Forget an actor whose equipment came back (a revived ally): its pieces can come off again.
-    /// Pieces already on the floor stay.
+    /// An actor is back on its feet (a revived ally), or another actor now lives at its address: what
+    /// this controller removed is put back if it is still the same live actor, and its pieces can come
+    /// off again. Pieces still hanging on it let go; pieces already on the floor stay.
     /// </summary>
     public void Forget(nint characterAddress)
     {
@@ -262,6 +295,12 @@ public unsafe class KoStripController : IDisposable
         awaitingRagdoll.RemoveAll(a => a.Address == characterAddress);
         stripped.Remove(characterAddress);
         others.Remove(characterAddress);
+        for (var i = removedOutfits.Count - 1; i >= 0; i--)
+        {
+            if (removedOutfits[i].Address != characterAddress) continue;
+            RestoreOutfit(removedOutfits[i]);
+            removedOutfits.RemoveAt(i);
+        }
     }
 
     private bool OthersEnabled(bool ally) => ally ? config.KoStripAllies : config.KoStripEnemies;
@@ -311,8 +350,13 @@ public unsafe class KoStripController : IDisposable
         if (accepted) stripped.Add(characterAddress);
     }
 
-    /// <summary>Forget tracked actors so a fresh fight re-strips. No appearance change.</summary>
-    public void Reset()
+    /// <summary>
+    /// Forget tracked actors so a fresh fight re-strips. A combat reset (<paramref name="restoreOutfits"/>)
+    /// first puts back what was removed, on every actor that is still the same live actor (the player,
+    /// allies kept across the reset, enemies that stay). A zone change, a logout and unloading do not
+    /// touch any actor.
+    /// </summary>
+    public void Reset(bool restoreOutfits)
     {
         foreach (var preparation in preparedStrips)
             foreach (var piece in preparation.Pieces) piece.Cancel();
@@ -320,6 +364,119 @@ public unsafe class KoStripController : IDisposable
         stripped.Clear();
         awaitingRagdoll.Clear();
         others.Clear();
+        if (restoreOutfits)
+            foreach (var outfit in removedOutfits) RestoreOutfit(outfit);
+        removedOutfits.Clear();
+    }
+
+    private static string SlotName(StripSlot slot) => slot.GameSlot.ToString();
+
+    private static ulong ReadEquipmentModel(nint address, DrawDataContainer.EquipmentSlot slot)
+        => ((Character*)address)->DrawData.Equipment(slot).Value;
+
+    private RemovedSlot RemovedSlotFor(PreparedStrip preparation, out bool known)
+    {
+        var outfit = removedOutfits.Find(o => o.Address == preparation.Address);
+        if (outfit != null && (outfit.EntityId != preparation.EntityId || outfit.ObjectIndex != preparation.ObjectIndex))
+        {
+            removedOutfits.Remove(outfit); // another actor's record at a recycled address
+            outfit = null;
+        }
+        if (outfit == null)
+        {
+            outfit = new RemovedOutfit
+            {
+                Address = preparation.Address, ObjectIndex = preparation.ObjectIndex,
+                EntityId = preparation.EntityId, Other = preparation.Other,
+            };
+            removedOutfits.Add(outfit);
+        }
+        var slot = outfit.Slots.Find(s => s.Slot.ApiSlot == preparation.Slot.ApiSlot);
+        known = slot != null;
+        if (slot == null)
+        {
+            slot = new RemovedSlot { Slot = preparation.Slot };
+            outfit.Slots.Add(slot);
+        }
+        return slot;
+    }
+
+    // Remove the slot from the actor and remember what it wore. A slot removed before and still as this
+    // controller left it keeps its first record (the outfit, not the bare slot).
+    private void RemoveSlot(PreparedStrip preparation, List<RemovedSlot> readBack)
+    {
+        var removed = RemovedSlotFor(preparation, out var known);
+        var name = SlotName(preparation.Slot);
+        // Allies and enemies never go through Glamourer: it would keep the change for that actor identity.
+        if (!preparation.Other && glamourer.SetItem((int)preparation.ObjectIndex, preparation.Slot.ApiSlot, 0, persist: true))
+        {
+            var read = GlamourStateItems.TryRead(preparation.GlamourState, name, out var item, out var stain1, out var stain2);
+            if (!(known && removed.ViaGlamourer && read && removed.ItemSince == item))
+            {
+                removed.ViaGlamourer = read;
+                removed.Item = item; removed.Stain1 = stain1; removed.Stain2 = stain2;
+                if (!read)
+                    log.Warning($"KoStrip: slot {preparation.Slot.ApiSlot} item not readable from the captured state; it will not be put back on reset");
+            }
+            removed.ItemSince = null;
+            removed.Model = 0;
+            if (removed.ViaGlamourer) readBack.Add(removed);
+            return;
+        }
+
+        var model = ReadEquipmentModel(preparation.Address, preparation.Slot.GameSlot);
+        if (!(known && !removed.ViaGlamourer && model == 0))
+        {
+            removed.ViaGlamourer = false;
+            removed.Model = model;
+        }
+        dismemberment.LoadEquipmentModel(preparation.Address, preparation.Slot.GameSlot, 0);
+    }
+
+    private void RestoreOutfit(RemovedOutfit outfit)
+    {
+        var player = Core.Services.ObjectTable.LocalPlayer;
+        var live = player != null && (outfit.Other
+            ? player.Address != outfit.Address &&
+              dismemberment.IsSameLiveActor(outfit.Address, outfit.ObjectIndex, outfit.EntityId)
+            : player.Address == outfit.Address && ((GameObject*)outfit.Address)->DrawObject != null);
+        if (!live) return; // gone, or another actor in its place: nothing is written
+
+        string? state = null;
+        var stateRead = false;
+        int restored = 0, left = 0;
+        foreach (var slot in outfit.Slots)
+        {
+            if (slot.ViaGlamourer)
+            {
+                if (!stateRead)
+                {
+                    stateRead = true;
+                    state = glamourer.GetStateBase64((int)outfit.ObjectIndex);
+                }
+                // Only a slot that still shows what the removal left: a piece put on since stays.
+                if (slot.ItemSince is not { } since ||
+                    !GlamourStateItems.TryRead(state, SlotName(slot.Slot), out var now, out _, out _) || now != since ||
+                    !glamourer.SetItem((int)outfit.ObjectIndex, slot.Slot.ApiSlot, slot.Item, persist: false,
+                        slot.Stain1, slot.Stain2))
+                {
+                    left++;
+                    continue;
+                }
+            }
+            else
+            {
+                if (ReadEquipmentModel(outfit.Address, slot.Slot.GameSlot) != 0)
+                {
+                    left++;
+                    continue;
+                }
+                dismemberment.LoadEquipmentModel(outfit.Address, slot.Slot.GameSlot, slot.Model);
+            }
+            restored++;
+        }
+        dismemberment.ReleaseGearDropsFrom(outfit.Address);
+        log.Info($"KoStrip: outfit of 0x{outfit.Address:X} (idx={outfit.ObjectIndex}) put back: {restored} slot(s), {left} left as changed since");
     }
 
     private bool PrepareSlot(nint characterAddress, uint objectIndex,
@@ -330,7 +487,7 @@ public unsafe class KoStripController : IDisposable
         var preparation = new PreparedStrip
         {
             Address = characterAddress, ObjectIndex = objectIndex, Slot = slot, Other = other,
-            EntityId = ((GameObject*)characterAddress)->EntityId,
+            EntityId = ((GameObject*)characterAddress)->EntityId, GlamourState = glamourBase64,
         };
         var drops = Droppable[slot.ApiSlot];
         if (other)
@@ -358,6 +515,8 @@ public unsafe class KoStripController : IDisposable
 
     private void TickPreparedStrips(float deltaTime)
     {
+        List<RemovedSlot>? readBack = null;
+        var readBackIndex = 0;
         for (var i = preparedStrips.Count - 1; i >= 0; i--)
         {
             var preparation = preparedStrips[i];
@@ -389,10 +548,8 @@ public unsafe class KoStripController : IDisposable
             }
             try
             {
-                // Others are not kept stripped in Glamourer's state: their outfit comes back on a revive
-                // or a reset, and an enemy of the same kind spawned later must not inherit the change.
-                if (!glamourer.SetItem((int)preparation.ObjectIndex, preparation.Slot.ApiSlot, 0, persist: !preparation.Other))
-                    SetEquipmentDirect(character, preparation.Slot.GameSlot, 0);
+                RemoveSlot(preparation, readBack ??= new List<RemovedSlot>());
+                readBackIndex = (int)preparation.ObjectIndex;
                 foreach (var piece in preparation.Pieces) piece.Commit();
                 log.Info($"KoStrip: committed slot {preparation.Slot.ApiSlot}; {preparation.Pieces.Count} physics-dropped");
             }
@@ -402,14 +559,15 @@ public unsafe class KoStripController : IDisposable
                 log.Warning(ex, $"KoStrip: slot {preparation.Slot.ApiSlot} commit failed");
             }
         }
+
+        // What Glamourer shows in the slots just removed (the player's only), read once: a reset puts a
+        // slot back only while it still shows this.
+        if (readBack is not { Count: > 0 }) return;
+        var state = glamourer.GetStateBase64(readBackIndex);
+        foreach (var removed in readBack)
+            if (GlamourStateItems.TryRead(state, SlotName(removed.Slot), out var since, out _, out _))
+                removed.ItemSince = since;
     }
 
-    private static void SetEquipmentDirect(Character* character, DrawDataContainer.EquipmentSlot slot, ulong value)
-    {
-        var model = new EquipmentModelId { Value = value };
-        character->DrawData.Equipment(slot).Value = value;
-        character->DrawData.LoadEquipment(slot, &model, true);
-    }
-
-    public void Dispose() => Reset();
+    public void Dispose() => Reset(restoreOutfits: false);
 }

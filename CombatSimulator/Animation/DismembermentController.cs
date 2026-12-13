@@ -184,6 +184,10 @@ public unsafe partial class DismembermentController : IDisposable
     private sealed class Clone
     {
         public nint SourceAddress;
+        // The actor the piece came off (its object-table slot and entity when the clone was made): its
+        // skeleton is read only while that same actor is still there (FollowedSource).
+        public uint SourceObjectIndex, SourceEntityId;
+        public bool SourceReleased; // that actor has its outfit back: nothing follows it any more
         public string LimbRootBone = "";
         public int ObjectIndex = -1;
         public long CreatedSeq;
@@ -338,6 +342,7 @@ public unsafe partial class DismembermentController : IDisposable
         // Per body: collapse progress (0 worn volume .. 1 flat panel) and whether the collision box has
         // already been swapped for the flat one. See GarmentFlatten.
         public bool TetherLost;        // the body the pinned segments follow is gone; let them fall
+        public int SourceUnreadableFrames;
         // Half off: the clone bones drawn exactly as worn, copied from the body each frame (every bone whose
         // nearest rig segment is pinned). Null until first needed; empty when nothing is pinned.
         public int[]? MirroredBones;
@@ -1145,6 +1150,8 @@ public unsafe partial class DismembermentController : IDisposable
         clones.Add(new Clone
         {
             SourceAddress = p.SourceAddress,
+            SourceObjectIndex = ((GameObject*)p.SourceAddress)->ObjectIndex,
+            SourceEntityId = ((GameObject*)p.SourceAddress)->EntityId,
             LimbRootBone = p.LimbRootBone,
             ObjectIndex = index,
             CreatedSeq = nextCloneSeq++,
@@ -2015,20 +2022,83 @@ public unsafe partial class DismembermentController : IDisposable
         catch (Exception ex) { log.Warning(ex, $"GearDrop: cloth constraints unavailable for {path}"); return null; }
     }
 
+    private const int MaxSourceUnreadableFrames = 30;
+
+    /// <summary>
+    /// The address of the actor a piece came off, or zero once that actor is no longer the one in its
+    /// object-table slot (despawned, replaced by another actor, logged out) or has its outfit back. Every
+    /// read of the source's skeleton for a dropped piece goes through this, each frame.
+    /// </summary>
+    private nint FollowedSource(Clone c)
+        => !c.SourceReleased && IsSameLiveActor(c.SourceAddress, c.SourceObjectIndex, c.SourceEntityId)
+            ? c.SourceAddress
+            : nint.Zero;
+
+    /// <summary>
+    /// The actor has its outfit back (a revived ally, a reset): pieces still hanging on it let go and
+    /// fall; pieces already on the floor stay.
+    /// </summary>
+    internal void ReleaseGearDropsFrom(nint sourceAddress)
+    {
+        foreach (var c in clones)
+            if (c.GearKeepModelSlot >= 0 && c.SourceAddress == sourceAddress)
+                c.SourceReleased = true;
+    }
+
+    // The body the held segments followed is gone. A rig with solver bodies lets them all go; a rig that
+    // only copied the body's pose is rebuilt as a free one by UpdateGarmentRigClone.
+    private void LoseGarmentTether(Clone c, GarmentRig rig)
+    {
+        rig.TetherLost = true;
+        if (rig.DirectFollow) return;
+        for (int i = 0; i < rig.Bodies.Count; i++)
+        {
+            var rb = rig.Bodies[i];
+            rb.Pinned = false;
+            rig.Bodies[i] = rb;
+        }
+        c.GearTethered = false;
+        log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot} lost the body it hung on; falling free");
+    }
+
+    // A fully held garment has no solver bodies. When its body is gone, build the free rig from the pose
+    // it is drawn in and let it fall.
+    private bool TryReleaseFollowedGarment(SkeletonAccess skel, Clone c)
+    {
+        c.GearTethered = false;
+        c.GearGarmentRig = null;
+        if (!TryGetSkeletonWorldTransform(skel, out var position, out _)) return false;
+        if (!TryCreateLocalGarmentRig(skel, c, BuildGearShapeSpec(c), position) || c.GearGarmentRig is not { DirectFollow: false })
+        {
+            log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot} lost the body it hung on and could not be rebuilt; removed");
+            return false;
+        }
+        log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot} lost the body it hung on; falling free");
+        return true;
+    }
+
     // Carry the pinned segments to the live body bones they sit on.
     private void DriveGarmentTetherPins(Clone c, GarmentRig rig)
     {
         if (!c.GearTethered || rig.TetherLost)
             return;
 
-        var sourceN = objectTable.LocalPlayer is { } player && player.Address == c.SourceAddress
-            ? boneService.TryGetSkeleton(c.SourceAddress)
-            : null;
-        if (sourceN == null || !TryGetSkeletonWorldTransform(sourceN.Value, out var sourcePos, out var sourceRot))
+        // The player's, an ally's or an enemy's body, while it is still the actor the piece came off.
+        var followed = FollowedSource(c);
+        if (followed == nint.Zero)
         {
-            rig.TetherLost = true;
+            LoseGarmentTether(c, rig);
             return;
         }
+        var sourceN = boneService.TryGetSkeleton(followed);
+        if (sourceN == null || !TryGetSkeletonWorldTransform(sourceN.Value, out var sourcePos, out var sourceRot))
+        {
+            // The actor is there but its pose is not readable this frame (a slot of it is reloading): hold
+            // the last pose for a moment before giving up.
+            if (++rig.SourceUnreadableFrames > MaxSourceUnreadableFrames) LoseGarmentTether(c, rig);
+            return;
+        }
+        rig.SourceUnreadableFrames = 0;
 
         var source = sourceN.Value;
         if (rig.SlipMode == 4 && rig.SlideProgress >= 1)
@@ -3801,7 +3871,11 @@ public unsafe partial class DismembermentController : IDisposable
             return true;
 
         DriveGarmentTetherPins(c, rig);
-        if (rig.DirectFollow && rig.TetherLost) return false;
+        if (rig.DirectFollow && rig.TetherLost)
+        {
+            if (!TryReleaseFollowedGarment(skel, c)) return false;
+            rig = c.GearGarmentRig!;
+        }
 
         var posSum = Vector3.Zero;
         var linearSum = Vector3.Zero;
@@ -3947,8 +4021,7 @@ public unsafe partial class DismembermentController : IDisposable
     /// </summary>
     private void MirrorPinnedSegments(SkeletonAccess skel, Clone c, GarmentRig rig)
     {
-        if (objectTable.LocalPlayer is not { } player || player.Address != c.SourceAddress) return;
-        if (boneService.TryGetSkeleton(c.SourceAddress) is not { } source) return;
+        if (boneService.TryGetSkeleton(FollowedSource(c)) is not { } source) return;
         var n = Math.Min(skel.BoneCount, skel.ParentCount);
         if (source.BoneCount != skel.BoneCount || source.ParentCount != skel.ParentCount) return;
         var cloneSkeleton = skel.CharBase->Skeleton;
@@ -4061,7 +4134,7 @@ public unsafe partial class DismembermentController : IDisposable
         var bone = rig.Bodies[0].BoneName;
         var distance = "n/a";
         if (TryGetGarmentRigBoneWorldPosition(c, rig, bone, out var pieceWorld) &&
-            TryAverageSourceBoneWorldPositions(c.SourceAddress, new[] { bone }, out var bodyWorld))
+            TryAverageSourceBoneWorldPositions(FollowedSource(c), new[] { bone }, out var bodyWorld))
             distance = $"{Vector3.Distance(pieceWorld, bodyWorld):F2} m";
         var pinned = 0;
         foreach (var rb in rig.Bodies) if (rb.Pinned) pinned++;
@@ -4222,8 +4295,7 @@ public unsafe partial class DismembermentController : IDisposable
             if (n > 0) return n;
         }
 
-        if (objectTable.LocalPlayer is not { } player || player.Address != c.SourceAddress) return 0;
-        var sourceN = boneService.TryGetSkeleton(c.SourceAddress);
+        var sourceN = boneService.TryGetSkeleton(FollowedSource(c));
         if (sourceN == null || !TryGetSkeletonWorldTransform(sourceN.Value, out var sourcePos, out var sourceRot)) return 0;
         var source = sourceN.Value;
         var boneCount = Math.Min(source.BoneCount, source.ParentCount);
@@ -4628,7 +4700,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (!IsGarmentHandoffGear(c))
             return false;
 
-        var sourceSkelN = boneService.TryGetSkeleton(c.SourceAddress);
+        var sourceSkelN = boneService.TryGetSkeleton(FollowedSource(c));
         if (sourceSkelN == null)
             return false;
 
@@ -4675,7 +4747,8 @@ public unsafe partial class DismembermentController : IDisposable
         var sourceRootRot = Quaternion.Identity;
         var anchorWorld = Vector3.Zero;
 
-        var sourceSkelN = boneService.TryGetSkeleton(c.SourceAddress);
+        var followed = FollowedSource(c);
+        var sourceSkelN = boneService.TryGetSkeleton(followed);
         if (sourceSkelN != null)
         {
             var sourceSkel = sourceSkelN.Value;
@@ -4689,12 +4762,12 @@ public unsafe partial class DismembermentController : IDisposable
             {
                 rootRot = sourceRootRot;
             }
-            else if (!TryAverageSourceBoneWorldPositions(c.SourceAddress, bones, out anchorWorld))
+            else if (!TryAverageSourceBoneWorldPositions(followed, bones, out anchorWorld))
             {
                 return false;
             }
         }
-        else if (!TryAverageSourceBoneWorldPositions(c.SourceAddress, bones, out anchorWorld))
+        else if (!TryAverageSourceBoneWorldPositions(followed, bones, out anchorWorld))
         {
             return false;
         }
@@ -4804,15 +4877,16 @@ public unsafe partial class DismembermentController : IDisposable
     private bool TryResolveGarmentVisualBindRotation(Clone c, out Quaternion rotation)
     {
         rotation = Quaternion.Identity;
-        if (TryBuildSourceGarmentFrame(c.SourceAddress, c.GearKeepModelSlot == 3, out rotation))
+        var followed = FollowedSource(c);
+        if (TryBuildSourceGarmentFrame(followed, c.GearKeepModelSlot == 3, out rotation))
             return true;
 
         var primary = c.GearKeepModelSlot == 1 ? "j_sebo_b" : "j_kosi";
-        if (TryGetSourceBoneWorldRotation(c.SourceAddress, primary, out rotation))
+        if (TryGetSourceBoneWorldRotation(followed, primary, out rotation))
             return true;
 
         return c.GearKeepModelSlot == 1 &&
-               TryGetSourceBoneWorldRotation(c.SourceAddress, "j_kosi", out rotation);
+               TryGetSourceBoneWorldRotation(followed, "j_kosi", out rotation);
     }
 
     private bool TryBuildSourceGarmentFrame(nint sourceAddress, bool legs, out Quaternion rotation)
@@ -5017,7 +5091,7 @@ public unsafe partial class DismembermentController : IDisposable
         targetVelocity = Vector3.Zero;
 
         var bones = c.GearKeepModelSlot == 1 ? BodyGearHandoffBones : LegsGearHandoffBones;
-        if (!TryAverageSourceBoneWorldPositions(c.SourceAddress, bones, out targetPos))
+        if (!TryAverageSourceBoneWorldPositions(FollowedSource(c), bones, out targetPos))
             return false;
 
         var slip = (c.GearKeepModelSlot == 1 ? GearBodyHandoffSlip : GearLegsHandoffSlip) *
@@ -6030,7 +6104,7 @@ public unsafe partial class DismembermentController : IDisposable
     {
         var clone = clones.Find(c => ReferenceEquals(c.GearOperation, operation));
         // Any source (the player, an ally, an enemy); nothing is read once the session is gone.
-        if (clone == null || clone.SourceAddress == nint.Zero || objectTable.LocalPlayer == null) return false;
+        if (clone == null || FollowedSource(clone) == nint.Zero) return false;
         var draw = ((GameObject*)clone.SourceAddress)->DrawObject;
         if (draw == null) return false;
         var cb = (CharacterBase*)draw;
@@ -6079,8 +6153,24 @@ public unsafe partial class DismembermentController : IDisposable
         IGameObject? live;
         try { live = objectTable[(int)objectIndex]; }
         catch { return false; }
-        return live != null && live.Address == address && ((GameObject*)address)->EntityId == entityId &&
-               ((GameObject*)address)->DrawObject != null;
+        // The object is read only once the table says it is the one at that address.
+        var liveAddress = live?.Address ?? nint.Zero;
+        if (liveAddress != address) return false;
+        return GarmentSlide.CanFollowSource(true, address, entityId, liveAddress,
+            ((GameObject*)liveAddress)->EntityId, ((GameObject*)liveAddress)->DrawObject != null);
+    }
+
+    /// <summary>
+    /// Write one equipment slot of an actor's draw data (model and dyes; zero: nothing worn) and have the
+    /// game load it. Visual only. The caller has checked that the actor is the live one it means.
+    /// </summary>
+    internal void LoadEquipmentModel(nint address, DrawDataContainer.EquipmentSlot slot, ulong value)
+    {
+        if (address == nint.Zero || !Core.AreaChange.WorldSafeForNativeWrites) return;
+        var character = (Character*)address;
+        var model = new EquipmentModelId { Value = value };
+        character->DrawData.Equipment(slot).Value = value;
+        character->DrawData.LoadEquipment(slot, &model, true);
     }
 
     /// <summary>Does this human draw a real equipment model (not the bare body) in model slot <paramref name="modelSlot"/>?</summary>

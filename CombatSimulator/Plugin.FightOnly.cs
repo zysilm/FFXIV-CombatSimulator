@@ -110,29 +110,51 @@ public sealed unsafe partial class CombatSimulatorPlugin
             if (map != null) QueueMap(link, clientState.TerritoryType, map, player.Address);
             else StartLinkedBattle(link);
         }
+        // A disabled button still explains itself: the tooltip ends with the reason.
+        bool Button(string label, Vector4? color, string? disabled, string tip)
+        {
+            ImGui.BeginDisabled(disabled != null);
+            if (color is { } c)
+            {
+                ImGui.PushStyleColor(ImGuiCol.Button, c);
+                ImGui.PushStyleColor(ImGuiCol.ButtonHovered, Vector4.Lerp(c, Vector4.One, .16f));
+                ImGui.PushStyleColor(ImGuiCol.ButtonActive, Vector4.Lerp(c, new Vector4(0, 0, 0, 1), .16f));
+            }
+            bool clicked = ImGui.Button(label);
+            if (color != null) ImGui.PopStyleColor(3);
+            ImGui.EndDisabled();
+            if (ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled))
+                ImGui.SetTooltip(disabled == null ? tip : $"{tip}\nUnavailable: {disabled}");
+            return clicked && disabled == null;
+        }
+        void BailButton()
+        {
+            ImGui.SameLine();
+            // Same action and colour as the toolbar's Bail.
+            if (Button("Bail out", new Vector4(.75f, .12f, .12f, 1), CanBailScene() ? null : "No scene to leave.",
+                "Stop the scene, return to the inn and disable Hyperborea.")) BeginBail();
+        }
         if (!travel)
         {
             ImGui.TextUnformatted("Fight here (no map transfer)");
-            ImGui.BeginDisabled(blocked != null);
-            if (ImGui.Button("Fight Only")) Launch(null, SceneMode.Normal);
-            ImGui.EndDisabled();
-            if (blocked != null) { ImGui.SameLine(); ImGui.TextDisabled(blocked); }
+            if (Button("Fight Only", null, blocked, (entry.Normal ?? entry.Event) == null
+                ? "Start this battle where you stand. It has no map to travel to."
+                : $"Start this battle where you stand. Map travel needs Hyperborea (now: {state})."))
+                Launch(null, SceneMode.Normal);
+            BailButton();
             return;
         }
         ImGui.TextUnformatted(entry.Normal != null && entry.Event != null && entry.Normal.Name != entry.Event.Name
             ? $"{entry.Normal.Name}  /  Event map: {entry.Event.Name}" : (entry.Normal ?? entry.Event)!.Name);
         if (entry.Event != null) DrawTaskWarning();
-        ImGui.BeginDisabled(blocked != null || entry.Normal == null);
-        if (ImGui.Button("Fight on normal map")) Launch(entry.Normal, SceneMode.Normal);
-        ImGui.EndDisabled();
+        if (Button("Fight on event map", new Vector4(.80f, .42f, .05f, 1),
+            entry.Event == null ? "This battle has no event map." : blocked,
+            "Travel to the battle's own instanced map, the closest to the story.\nEvent maps may crash the game."))
+            Launch(entry.Event, SceneMode.EventMap);
         ImGui.SameLine();
-        ImGui.BeginDisabled(blocked != null || entry.Event == null);
-        ImGui.PushStyleColor(ImGuiCol.Button, new Vector4(.65f, .09f, .09f, 1));
-        ImGui.PushStyleColor(ImGuiCol.ButtonHovered, new Vector4(.83f, .14f, .14f, 1));
-        ImGui.PushStyleColor(ImGuiCol.ButtonActive, new Vector4(.52f, .06f, .06f, 1));
-        if (ImGui.Button("Fight on event map")) Launch(entry.Event, SceneMode.EventMap);
-        ImGui.PopStyleColor(3);
-        ImGui.EndDisabled();
-        if (blocked != null) { ImGui.SameLine(); ImGui.TextDisabled(blocked); }
+        if (Button("Fight on normal map", null, entry.Normal == null ? "This battle has no open-world map." : blocked,
+            "Travel to the open-world map near where the battle takes place. Safer than the event map."))
+            Launch(entry.Normal, SceneMode.Normal);
+        BailButton();
     }
 }
