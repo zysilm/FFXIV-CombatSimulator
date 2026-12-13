@@ -88,6 +88,13 @@ public sealed class TelegraphSystem
 
     public IReadOnlyList<ActiveTelegraph> Active => active;
 
+    /// <summary>
+    /// The player has just guarded this enemy's strike: (the enemy, how fast the guard ring was closing, in
+    /// closes per second, <see cref="GuardRing.ShrinkSpeed"/>). Raised once the strike is finished, so it changes
+    /// nothing of the strike's own timing. The counter hangs on it (<see cref="ActionModeController"/>).
+    /// </summary>
+    public Action<SimulatedNpc, float>? PlayerGuardSucceeded { get; set; }
+
     public TelegraphSystem(
         CombatEngine combatEngine,
         AnimationController animationController,
@@ -351,7 +358,12 @@ public sealed class TelegraphSystem
         var struckOthers = HasArea(t) && ResolveStrike(t, t.Request.TargetId).Success;
         if (!t.WindupAnimationPlayed && !struckOthers)
             PlayWhiffSwing(t);
+        // The ring the player has just read: this strike's windup at the enemy's animation speed (read
+        // before Finish, which moves a multi-hit swing on to its next contact).
+        var ringSpeed = GuardRing.ShrinkSpeed(t.WindupTotal,
+            t.Frames.Length > 0 && t.WindupAnimationPlayed ? animationController.SwingRate(t.Source.SimulatedEntityId) : 1f);
         Finish(t, TelegraphOutcome.Guarded);
+        PlayerGuardSucceeded?.Invoke(t.Source, ringSpeed);
     }
 
     private void DoHit(ActiveTelegraph t)

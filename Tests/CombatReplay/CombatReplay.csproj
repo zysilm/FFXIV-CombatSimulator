@@ -51,6 +51,8 @@
     <!-- Stage B6: the engine's hit settlement, the corpse seizure, the geometry the fake engine's areas use. -->
     <Compile Include="../../CombatSimulator/Simulation/HitSettlement.cs" Link="Production/Loop/HitSettlement.cs" />
     <Compile Include="../../CombatSimulator/Simulation/CombatGeometry.cs" Link="Production/Loop/CombatGeometry.cs" />
+    <!-- The player's guard and counter rules (game-free), for the counter's settlement in PlayerHitReplay.cs. -->
+    <Compile Include="../../CombatSimulator/Action/PlayerCounterRules.cs" Link="Production/Loop/PlayerCounterRules.cs" />
     <Compile Include="../../CombatSimulator/Battle/CorpseSeizure.cs" Link="Production/Loop/CorpseSeizure.cs" />
     <Compile Include="../../CombatSimulator/Action/IAttackExecutor.cs" Link="Production/Loop/IAttackExecutor.cs" />
     <Compile Include="../../CombatSimulator/Animation/ActorVisualStateController.cs" Link="Production/Loop/ActorVisualStateController.cs" />

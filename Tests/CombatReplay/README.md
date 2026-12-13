@@ -17,6 +17,13 @@ loop of this harness's own. The round level (`golden/loop-*.txt`, stage B4a) run
   reach for both policies, MP prices, pace, speed, turn rate and turning, threat share, weights, the due check,
   "hit by someone new", draw and hold with seeded generators). Floats as raw bits; any NaN is written `NaN`
   (its payload is not fixed, see Tests/CombatMathIdentity).
+- `golden/player-hits.txt` and the `player hits …` checks (`PlayerHitReplay.cs`, 2026-12-13) — the player's hits through
+  the production `HitSettlement.ProcessPlayerAction` over the recording engine of `SettlementReplay.cs`: the press
+  commits the swing, the hit (HP, number, flinch, spark, threat, MP on hit, deaths) lands at the contact — a blow at
+  the hit-feedback delay, a shot at the ranged contact an enemy's arrow has; a target that fell meanwhile takes
+  nothing (per target for an area); a striker who fell drops a blow but not a shot; the in-flight hit can be
+  cancelled, scaled, labelled; a recorded fight has the same totals as with instant settlement; the counter (an
+  instant hit of the skill in progress on the guarded enemy, times the guard ring's multiplier, labelled).
 - `golden/<scenario>.txt` — three scenarios, each with seeds 1, 2, 3 and three time steps (1/60 s, 1/30 s, a fixed
   jittered sequence), 30 s at most:
   - `field-8v8-melee` — 8 allies (2 tanks) and the player against 8 melee enemies (two big ones), Stay down.

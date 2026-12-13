@@ -18,7 +18,8 @@ namespace CombatSimulator.Gui;
 /// enemies, red on the player's side; a critical hit is larger and gold. A hit on the player, or by
 /// the player, is much larger than the rest of the battle's, so the player's own fight reads at a
 /// glance in a crowd. Drawn by the plugin itself, since the game's own flytext does not show for
-/// client-side actors.
+/// client-side actors. A hit that carries a word (<see cref="DamageResult.Label"/>: a counter) has it over the
+/// number, slanted, as wide as the number and a third of its height, one unit with it.
 /// </summary>
 public sealed unsafe class DamageNumberOverlay
 {
@@ -60,6 +61,7 @@ public sealed unsafe class DamageNumberOverlay
         public float Scale;
         public bool Own;
         public float Lower;         // metres below the head it starts (the player's chest)
+        public string? Label;       // a word over the number (a counter), or null
     }
 
     public DamageNumberOverlay(IGameGui gameGui, IDamageNumberSettings config, Func<SimulatedEntityState, nint> resolveAddress)
@@ -97,6 +99,7 @@ public sealed unsafe class DamageNumberOverlay
                 : hit.IsCritical ? Critical : friend ? OnFriend : OnEnemy,
             Own = own,
             Lower = taken ? ChestDrop : 0f,
+            Label = string.IsNullOrEmpty(hit.Label) ? null : hit.Label,
             Scale = own
                 ? hit.IsCritical ? OwnCriticalScale : OwnScale
                 : hit.IsCritical ? BattleCriticalScale : BattleScale,
@@ -140,6 +143,9 @@ public sealed unsafe class DamageNumberOverlay
             var pos = screen + new Vector2(n.Drift * 28f - extent.X / 2f, -extent.Y / 2f);
 
             var shadowColor = ImGui.ColorConvertFloat4ToU32(shadow with { W = shadow.W * alpha });
+            var color = ImGui.ColorConvertFloat4ToU32(n.Color with { W = alpha });
+            if (n.Label != null)
+                DrawLabel(drawList, font, n.Label, pos, extent.X, size, n.Own, color, shadowColor);
             if (n.Own)
             {
                 // A heavy outline all round, so the player's own numbers read over anything.
@@ -152,7 +158,71 @@ public sealed unsafe class DamageNumberOverlay
             }
             else
                 drawList.AddText(font, size, pos + new Vector2(2f, 2f), shadowColor, n.Text);
-            drawList.AddText(font, size, pos, ImGui.ColorConvertFloat4ToU32(n.Color with { W = alpha }), n.Text);
+            drawList.AddText(font, size, pos, color, n.Text);
+        }
+    }
+
+    // The word over a number: a third of the number's height, exactly the number's width, slanted.
+    private const float LabelHeightShare = 1f / 3f;
+    private const float LabelSlant = 0.22f;      // sideways lean per unit of height (the font has no italic face)
+    private const float LabelOverlap = 0.12f;    // of the number's line height the word sits down into (the line's empty top)
+
+    /// <summary>
+    /// The word of a labelled number, drawn with the number's own colour, outline and fade, moving with it.
+    /// <paramref name="numberPos"/> is the number's top-left, <paramref name="numberWidth"/> its width,
+    /// <paramref name="numberSize"/> its font size.
+    /// </summary>
+    private static void DrawLabel(ImDrawListPtr drawList, ImFontPtr font, string label, Vector2 numberPos,
+        float numberWidth, float numberSize, bool heavyOutline, uint color, uint shadowColor)
+    {
+        var size = MathF.Max(8f, numberSize * LabelHeightShare);
+        var natural = ImGui.CalcTextSize(label) * (size / ImGui.GetFontSize());
+        if (natural.X < 1f || numberWidth < 1f)
+            return;
+        var pos = new Vector2(MathF.Round(numberPos.X), MathF.Round(numberPos.Y - natural.Y + numberSize * LabelOverlap));
+
+        if (heavyOutline)
+        {
+            var thick = MathF.Max(1f, size * 0.06f);
+            for (var k = 0; k < 8; k++)
+            {
+                var a = k * MathF.PI / 4f;
+                AddFittedText(drawList, font, size, pos, new Vector2(MathF.Cos(a), MathF.Sin(a)) * thick, shadowColor, label, natural, numberWidth);
+            }
+        }
+        else
+            AddFittedText(drawList, font, size, pos, new Vector2(1f, 1f), shadowColor, label, natural, numberWidth);
+        AddFittedText(drawList, font, size, pos, Vector2.Zero, color, label, natural, numberWidth);
+    }
+
+    /// <summary>
+    /// Text fitted to a width and slanted. The glyphs are laid out by ImGui at their own shape (so they stay as
+    /// sharp as any text of that size), then their quads are moved: spread evenly when the text is narrower than
+    /// the width, squeezed when it is wider, and sheared for the slant.
+    /// </summary>
+    private static void AddFittedText(ImDrawListPtr drawList, ImFontPtr font, float size, Vector2 pos, Vector2 offset,
+        uint color, string text, Vector2 natural, float width)
+    {
+        var first = drawList.VtxBuffer.Size;
+        drawList.AddText(font, size, pos, color, text);
+        var count = drawList.VtxBuffer.Size - first;
+        if (count <= 0)
+            return;
+
+        var vertices = drawList.VtxBuffer.Data + first;
+        // Four vertices a glyph, in reading order, when none was clipped away at the screen's edge.
+        var glyphs = count / 4;
+        var spread = width > natural.X && glyphs > 1 && glyphs * 4 == count && glyphs == text.Length;
+        var gap = spread ? (width - natural.X) / (glyphs - 1) : 0f;
+        var squeeze = spread ? 1f : width / natural.X;
+        var bottom = pos.Y + natural.Y;
+        // The slant pushes the top to the right: start half of that to the left, so the word stays centred.
+        var lean = natural.Y * LabelSlant * 0.5f;
+        for (var i = 0; i < count; i++)
+        {
+            ref var v = ref vertices[i];
+            var x = pos.X + (v.Pos.X - pos.X) * squeeze + MathF.Round(i / 4 * gap);
+            v.Pos = new Vector2(x + (bottom - v.Pos.Y) * LabelSlant - lean + offset.X, v.Pos.Y + offset.Y);
         }
     }
 

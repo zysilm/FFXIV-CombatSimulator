@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using System.Numerics;
 using CombatSimulator.Animation;
 using CombatSimulator.Npcs;
+using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
 
 namespace CombatSimulator.ActionCombat;
@@ -33,11 +34,6 @@ public sealed class HitFeedbackController
     // a target that died (and is now ragdolled) is left alone instead of being un-frozen.
     private readonly Dictionary<uint, float> hitstop = new();
 
-    // Scheduled hits: feedback is delayed from input until the weapon visually connects. Stored by
-    // entity id so the target is re-resolved at fire time (skipped if it died/despawned meanwhile).
-    private struct PendingHit { public uint EntityId; public float Timer; }
-    private readonly List<PendingHit> pending = new();
-
     /// <summary>Current camera-shake world offset; read by the camera hook each frame.</summary>
     public Vector3 CurrentShakeOffset { get; private set; }
 
@@ -53,20 +49,25 @@ public sealed class HitFeedbackController
         this.log = log;
     }
 
-    /// <summary>Schedule feedback for a confirmed hit on <paramref name="target"/>. Fired after
-    /// <see cref="Configuration.HitFeedbackDelay"/> so it lands when the weapon visually connects.</summary>
-    public void TriggerHit(SimulatedNpc? target)
+    /// <summary>
+    /// A hit of the player's has just landed (<c>CombatEngine.OnPlayerHitSettled</c>): the feedback on the enemy
+    /// it was aimed at, in the same moment as the damage and its number. A hit that was dropped (its target had
+    /// already fallen) never gets here; a killing blow does, and sparks without freezing the falling body.
+    /// </summary>
+    internal void OnPlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed)
     {
-        if (target == null || !config.EnableHitFeedback || target.Address == 0)
+        if (!config.EnableHitFeedback)
             return;
 
-        var delay = MathF.Max(0f, config.HitFeedbackDelay);
-        if (delay <= 0.001f)
+        foreach (var struck in landed)
         {
-            FireHit(target);
+            if (struck.Target != hit.Primary)
+                continue;
+            var npc = resolveNpc(struck.Target.EntityId);
+            if (npc != null)
+                FireHit(npc);
             return;
         }
-        pending.Add(new PendingHit { EntityId = target.State.EntityId, Timer = delay });
     }
 
     /// <summary>Actually apply the feedback (camera + spark + hitstop) on the target now.</summary>
@@ -114,23 +115,6 @@ public sealed class HitFeedbackController
 
     public void Tick(float dt)
     {
-        // Scheduled hits: count down and fire when the weapon connects, re-resolving so a target
-        // that died/despawned during the windup is simply skipped.
-        for (int i = pending.Count - 1; i >= 0; i--)
-        {
-            var p = pending[i];
-            p.Timer -= dt;
-            if (p.Timer > 0f)
-            {
-                pending[i] = p;
-                continue;
-            }
-            pending.RemoveAt(i);
-            var npc = resolveNpc(p.EntityId);
-            if (npc != null && npc.IsAlive)
-                FireHit(npc);
-        }
-
         // Camera shake: high-frequency jitter that decays to zero.
         if (shakeTime > 0f)
         {
@@ -190,7 +174,6 @@ public sealed class HitFeedbackController
                 anim.SetActorAnimationSpeed(npc.Address, 1f);
         }
         hitstop.Clear();
-        pending.Clear();
         shakeTime = 0f;
         CurrentShakeOffset = Vector3.Zero;
     }

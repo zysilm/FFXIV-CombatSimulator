@@ -4,6 +4,7 @@
 
 using System;
 using CombatSimulator.Animation;
+using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
 using Dalamud.Bindings.ImGui;
@@ -21,7 +22,6 @@ namespace CombatSimulator.ActionCombat;
 /// </summary>
 public sealed class ActionModeController
 {
-    private const float GuardCancelLockRatio = 0.70f;
     private const float PhysicalRangedBasicPotencyRatio = 0.75f;
 
     private readonly IActionInputSettings config;
@@ -31,12 +31,13 @@ public sealed class ActionModeController
     private readonly TelegraphSystem telegraphs;
     private readonly CombatEngine combatEngine;
     private readonly AnimationController animationController;
-    private readonly HitFeedbackController hitFeedback;
     private readonly IGamepadState gamepadState;
     private readonly IPluginLog log;
 
+    // The skill in progress: a guard that succeeds during it earns one counter (PlayerCounterRules.cs).
+    private readonly PlayerSkillWindow skillWindow = new();
+
     private float swingCooldown;
-    private float guardLockoutTimer;
     private float attackLockoutTimer;
     private int comboStep;
     private float comboTimer;
@@ -53,7 +54,6 @@ public sealed class ActionModeController
         TelegraphSystem telegraphs,
         CombatEngine combatEngine,
         AnimationController animationController,
-        HitFeedbackController hitFeedback,
         IGamepadState gamepadState,
         IPluginLog log)
     {
@@ -64,7 +64,6 @@ public sealed class ActionModeController
         this.telegraphs = telegraphs;
         this.combatEngine = combatEngine;
         this.animationController = animationController;
-        this.hitFeedback = hitFeedback;
         this.gamepadState = gamepadState;
         this.log = log;
     }
@@ -76,7 +75,7 @@ public sealed class ActionModeController
         if (!combatEngine.IsActive)
         {
             guard.Reset();
-            guardLockoutTimer = 0f;
+            skillWindow.Clear();
             attackLockoutTimer = 0f;
             guardKeyWasDown = false;
             basicAttackKeyWasDown = false;
@@ -87,7 +86,7 @@ public sealed class ActionModeController
         if (!combatEngine.State.PlayerState.IsAlive)
         {
             guard.Reset();
-            guardLockoutTimer = 0f;
+            skillWindow.Clear();
             attackLockoutTimer = 0f;
             guardKeyWasDown = false;
             basicAttackKeyWasDown = false;
@@ -96,7 +95,7 @@ public sealed class ActionModeController
         }
 
         if (swingCooldown > 0f) swingCooldown = MathF.Max(0f, swingCooldown - dt);
-        if (guardLockoutTimer > 0f) guardLockoutTimer = MathF.Max(0f, guardLockoutTimer - dt);
+        skillWindow.Tick(dt);
         if (attackLockoutTimer > 0f) attackLockoutTimer = MathF.Max(0f, attackLockoutTimer - dt);
         if (comboTimer > 0f)
         {
@@ -164,7 +163,6 @@ public sealed class ActionModeController
 
         const uint AutoAttackId = 7;
         var duration = MathF.Max(0.05f, animationController.ResolveActionAnimationDuration(AutoAttackId));
-        guardLockoutTimer = MathF.Max(guardLockoutTimer, duration * GuardCancelLockRatio);
         attackLockoutTimer = MathF.Max(attackLockoutTimer, duration);
         swingCooldown = config.LightSwingInterval;
 
@@ -180,8 +178,6 @@ public sealed class ActionModeController
             : 0;
         if (struck == 0)
             animationController.PlayPlayerActionAnimationOnly(AutoAttackId);
-        else
-            hitFeedback.TriggerHit(primary);
     }
 
     private unsafe void TickGuardKey()
@@ -250,7 +246,6 @@ public sealed class ActionModeController
         var primary = hitbox.ResolvePrimary(range, angle, smallestAngle);
         if (primary != null && combatEngine.TryReplacePlayerAttack(actionId, primary.State.EntityId))
         {
-            guardLockoutTimer = MathF.Max(guardLockoutTimer, duration * GuardCancelLockRatio);
             attackLockoutTimer = MathF.Max(attackLockoutTimer, duration);
             swingCooldown = config.LightSwingInterval;
             return;
@@ -259,9 +254,10 @@ public sealed class ActionModeController
         if (!combatEngine.TrySpendPlayerActionMp(actionId, duration, out _, out _))
             return;
 
-        guardLockoutTimer = MathF.Max(guardLockoutTimer, duration * GuardCancelLockRatio);
         attackLockoutTimer = MathF.Max(attackLockoutTimer, duration);
         swingCooldown = config.LightSwingInterval;
+        // The skill is in progress from this press to the end of its animation, hit or miss.
+        skillWindow.Begin(actionId, duration);
         comboStep = comboTimer > 0f ? (comboStep + 1) % 3 : 0;
         comboTimer = config.LightComboWindow;
 
@@ -271,8 +267,6 @@ public sealed class ActionModeController
             : 0;
         if (struck == 0)
             animationController.PlayPlayerActionAnimationOnly(actionId); // reliable miss feedback
-        else
-            hitFeedback.TriggerHit(primary);
     }
 
     // Derive the soft-target selection cone from the action's real data. Any CIRCLE AoE is treated as
@@ -293,12 +287,33 @@ public sealed class ActionModeController
         return (range, angle, ranged);
     }
 
-    private bool TryGuard()
-    {
-        if (guardLockoutTimer > 0f)
-            return false;
+    // Guarding is allowed during the player's own attacks: only the guard's own timers can refuse it, and it
+    // does not call the attack off (its hit still lands at the contact).
+    private bool TryGuard() => guard.TryGuard();
 
-        return guard.TryGuard();
+    /// <summary>
+    /// The player has just guarded an enemy's strike (<see cref="TelegraphSystem.PlayerGuardSucceeded"/>). During a
+    /// skill (not a basic attack) the first such guard earns a counter: one more hit of that skill on the enemy
+    /// whose strike was guarded, at once (no swing, no MP, no cooldown), wherever it stands, for the skill's
+    /// normal damage times a multiplier that grows with how fast the guard ring was closing
+    /// (<see cref="GuardRing.CounterMultiplier"/>). Later guards during the same skill earn nothing; a counter
+    /// that finds its enemy already down is dropped without using the skill's counter up.
+    /// </summary>
+    public void OnGuardSucceeded(SimulatedNpc enemy, float ringSpeed)
+    {
+        if (!skillWindow.CounterAvailable)
+            return;
+
+        var multiplier = GuardRing.CounterMultiplier(ringSpeed);
+        var hit = combatEngine.CounterPlayerAttack(skillWindow.ActionId, enemy.State.EntityId, multiplier, skillWindow.Duration);
+        if (hit == null || hit.LandedCount == 0)
+        {
+            log.Info($"Counter: dropped (skill {skillWindow.ActionId}, target '{enemy.Name}' is down or gone).");
+            return;
+        }
+        skillWindow.TakeCounter();
+        log.Info($"Counter: skill {skillWindow.ActionId} '{hit.Action.Name}' on '{enemy.Name}' x{multiplier:F2} " +
+                 $"(ring {ringSpeed:F2} closes/s, {1f / MathF.Max(ringSpeed, 0.001f):F2}s), {hit.LandedCount} target(s).");
     }
 
     private void SuppressGuardGamepadInputIfNeeded()

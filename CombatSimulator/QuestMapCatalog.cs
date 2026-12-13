@@ -11,7 +11,8 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
     {
         if (FieldBattle.Find(battle) is { Point: { } landing } solo)
         {
-            if (eventMap || territory(solo.EventZone) is not { } own || own.RowId != solo.EventZone ||
+            // The duty map is the only map. Both requests land on it.
+            if (territory(solo.EventZone) is not { } own || own.RowId != solo.EventZone ||
                 own.TerritoryIntendedUse.RowId != 29 || own.IsPvpZone ||
                 own.ContentFinderCondition.ValueNullable is not { } entry ||
                 entry.ContentLinkType != 1 || entry.Content.RowId != solo.Instance ||
@@ -21,7 +22,7 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
         }
         if (FieldBattle.Find(battle) is { } field)
         {
-            if (eventMap || territory(field.EventZone) is not { } sourceZone ||
+            if (territory(field.EventZone) is not { } sourceZone || sourceZone.RowId != field.EventZone ||
                 sourceZone.TerritoryIntendedUse.RowId != 29 ||
                 sourceZone.ContentFinderCondition.ValueNullable is not { } finderRow ||
                 finderRow.ContentLinkType != 1 || finderRow.Content.RowId != field.Instance ||
@@ -32,6 +33,10 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
                 dest.Bg.ExtractText().Length == 0 || dest.Bg.ExtractText() != sourceZone.Bg.ExtractText() ||
                 level(field.Anchor) is not { Type: 40 or 45 } start || start.Territory.RowId != dest.RowId ||
                 !float.IsFinite(start.X + start.Y + start.Z)) return null;
+            // The duty map shares the field's layout, so the same point is on its floor.
+            if (eventMap)
+                return sourceZone.IsPvpZone ? null
+                    : new(sourceZone.RowId, new(start.X, start.Y, start.Z), sourceZone.PlaceName.Value.Name.ExtractText(), true, true);
             return new(dest.RowId, new(start.X, start.Y, start.Z), dest.PlaceName.Value.Name.ExtractText(), true, false);
         }
         if (DutyBattle.Find(battle) is { } duty)
@@ -89,6 +94,14 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
             return new(eventZone, new(l.X, l.Y, l.Z), target.PlaceName.Value.Name.ExtractText(), l.Type != 40, true);
         }
         return new(zone, new(l.X, l.Y, l.Z), t.PlaceName.Value.Name.ExtractText(), l.Type != 40, taskMap);
+    }
+
+    // What Fight Only can offer: the open-world map, the event map, either or both.
+    internal static (QuestMap? Normal, QuestMap? Event) ResolveBoth(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level)
+    {
+        var normal = Resolve(battle, territory, level);
+        var special = Resolve(battle, territory, level, true);
+        return (normal is { TaskMap: false } ? normal : null, special is { TaskMap: true } ? special : null);
     }
 }
 

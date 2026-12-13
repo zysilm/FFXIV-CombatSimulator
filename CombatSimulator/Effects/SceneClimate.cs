@@ -11,7 +11,7 @@ internal readonly record struct SceneClimate(int? Minute, byte? Weather)
         if (FieldBattle.Find(battle) is { } field)
         {
             foreach (var t in territories)
-                if (t.RowId == field.EventZone && current.RowId == (field.Point == null ? field.Field : field.EventZone)) { source = t; break; }
+                if (t.RowId == field.EventZone && (current.RowId == field.EventZone || field.Point == null && current.RowId == field.Field)) { source = t; break; }
         }
         else if (DutyBattle.Find(battle) is { } duty)
         {

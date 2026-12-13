@@ -65,5 +65,13 @@ public partial class CombatEngine
 
         public void PlayHitReactionOnTarget(SimulatedEntityState target, bool isDamage, bool includePlayer)
             => engine.PlayHitReactionOnTarget(target, isDamage, includePlayer);
+
+        public void RegisterPlayerDamage(SimulatedEntityState player, SimulatedEntityState target, int damage)
+            => engine.targeting.RegisterPlayerDamage(player, target.EntityId, damage);
+        public void RegisterPlayerDamageTotal(int total) => engine.targeting.RegisterPlayerDamage(total);
+        public void RaisePlayerAttackLanded() => engine.OnPlayerAttackLanded?.Invoke();
+        public void RaisePlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed) => engine.OnPlayerHitSettled?.Invoke(hit, landed);
+        public void DropPlayerHitEffect(SimulatedEntityState target)
+            => engine.animationController.DropPendingPlayerTargetVfx(engine.GetGameEntityId(target));
     }
 }

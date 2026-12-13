@@ -1,0 +1,327 @@
+# player hits: the press commits, the hit lands at the contact (HitSettlement.ProcessPlayerAction)
+## melee lands at the contact
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:3692d/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3ED3A06D
+h deferred lands
+h land E1 3692d/Physical by P hp 36308
+h damage landed E1 3692d/Physical by P
+h player threat E1 3692
+h player attack landed
+h engage E1
+h player dealt 3692
+h flinch E1 True player False
+h hit settled action 500 label - [E1:3692d/Physical]
+h spark E1
+s after t 3ED5555A E1:36308 E2:40000 E3:40000 E4:40000 mp 5300 dealt 3692
+## shot lands at the ranged contact
+h contact delay P -> E4 = 3F527D28
+e press Attack -> E4 delay 3F527D28 shot True
+h area of [7 Attack p90 Single r00000000 rg41C80000 Physical] from P on E4 hit False
+h effect P [7 Attack p90 Single r00000000 rg41C80000 Physical] [E4:1289/Physical] cast-vfx-off False contact 3F527D28 defer-react True
+h defer 3F527D28
+r takes in 1 settles at 3F527D28
+h deferred lands
+h land E4 1289/Physical by P hp 38711
+h damage landed E4 1289/Physical by P
+h player threat E4 1289
+h player attack landed
+h engage E4
+h player dealt 1289
+h flinch E4 True player False
+h hit settled action 7 label - [E4:1289/Physical]
+h spark E4
+s after t 3F555553 E1:40000 E2:40000 E3:40000 E4:38711 mp 5000 dealt 1289
+## target dead at the contact
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:3072/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3EC28F5C
+e E1 falls to someone else
+h deferred lands
+h drop effect E1
+s after t 3EC44448 E1:0 E2:40000 E3:40000 E4:40000 mp 5000 dealt 0
+## area: per target
+e press Whirl -> E1 delay 3EC28F5C shot False
+h area of [501 Whirl p160 CircleSelf r40A00000 rg00000000 Physical] from P on E1 hit False
+h hostiles of P
+h effect P [501 Whirl p160 CircleSelf r40A00000 rg00000000 Physical] [E1:1953/Physical,E2:2318d/Physical,E3:1936/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 3 settles at 3EC28F5C
+e E2 falls to someone else
+h deferred lands
+h land E1 1953/Physical by P hp 38047
+h damage landed E1 1953/Physical by P
+h player threat E1 1953
+h drop effect E2
+h land E3 1936/Physical by P hp 38064
+h damage landed E3 1936/Physical by P
+h player threat E3 1936
+h player attack landed
+h engage E1
+h engage E3
+h player dealt 3889
+h flinch E1 True player False
+h flinch E3 True player False
+h hit settled action 501 label - [E1:1953/Physical,E3:1936/Physical]
+h spark E1
+e press Whirl -> E1 delay 3EC28F5C shot False
+h area of [501 Whirl p160 CircleSelf r40A00000 rg00000000 Physical] from P on E1 hit False
+h hostiles of P
+h effect P [501 Whirl p160 CircleSelf r40A00000 rg00000000 Physical] [E1:2392/Physical,E3:2438/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 2 settles at 3F4369D2
+e E1 falls to someone else
+h deferred lands
+h drop effect E1
+h land E3 2438/Physical by P hp 35626
+h damage landed E3 2438/Physical by P
+h player threat E3 2438
+h player attack landed
+h engage E3
+h player dealt 2438
+h flinch E3 True player False
+h hit settled action 501 label - [E3:2438/Physical]
+s after t 3F444443 E1:0 E2:0 E3:35626 E4:40000 mp 5000 dealt 6327
+## striker falls before the contact
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:2893/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3EC28F5C
+e P falls
+h deferred lands
+h drop effect E1
+s blow, striker dead t 3EC44448 E1:40000 E2:40000 E3:40000 E4:40000 mp 5000 dealt 0
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:2893/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3EC28F5C
+e P is taken captive
+h deferred lands
+h drop effect E1
+s blow, striker captive t 3EC44448 E1:40000 E2:40000 E3:40000 E4:40000 mp 5000 dealt 0
+h contact delay P -> E4 = 3F527D28
+e press Attack -> E4 delay 3F527D28 shot True
+h area of [7 Attack p90 Single r00000000 rg41C80000 Physical] from P on E4 hit False
+h effect P [7 Attack p90 Single r00000000 rg41C80000 Physical] [E4:1302/Physical] cast-vfx-off False contact 3F527D28 defer-react True
+h defer 3F527D28
+r takes in 1 settles at 3F527D28
+e P falls
+h deferred lands
+h land E4 1302/Physical by P hp 38698
+h damage landed E4 1302/Physical by P
+h player threat E4 1302
+h player attack landed
+h engage E4
+h player dealt 1302
+h flinch E4 True player False
+h hit settled action 7 label - [E4:1302/Physical]
+h spark E4
+s shot, shooter dead t 3F555553 E1:40000 E2:40000 E3:40000 E4:38698 mp 5000 dealt 1302
+## the seam: cancel, scale, label, instant
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:3100/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3EC28F5C
+h deferred lands
+h drop effect E1
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:3053/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3F4369D2
+h deferred lands
+h land E1 7632/Physical by P hp 32368
+h damage landed E1 7632/Physical by P label Counter
+h player threat E1 7632
+h player attack landed
+h engage E1
+h player dealt 7632
+h flinch E1 True player False
+h hit settled action 500 label Counter [E1:7632/Physical]
+h spark E1
+e press Slash -> E1 delay 00000000 shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h land E1 3029/Physical by P hp 29339
+h damage landed E1 3029/Physical by P
+h player threat E1 3029
+h player attack landed
+h engage E1
+h player dealt 3029
+h flinch E1 True player False
+h hit settled action 500 label - [E1:3029/Physical]
+h spark E1
+r takes in 1 settles at 3F444443
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:2860/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3F92C5F8
+h deferred lands
+h land E1 2860/Physical by P hp 0
+h damage landed E1 2860/Physical by P
+h player threat E1 2860
+h player attack landed
+h engage E1
+h player dealt 2860
+h flinch E1 True player False
+h hit settled action 500 label - [E1:2860/Physical]
+h spark E1
+h death E1 executed False
+s after t 3F933330 E1:0 E2:40000 E3:40000 E4:40000 mp 5000 dealt 13521
+## totals of a recorded fight
+t 0 Whirl->E3 E1:57037 E2:56988 E3:58028 E4:60000 dealt 7947 mp 5000
+t 1 Whirl->E3 E1:54518 E2:55079 E3:56003 E4:60000 dealt 14400 mp 5000
+t 2 Attack->E2 E1:54518 E2:53371 E3:56003 E4:60000 dealt 16108 mp 5300
+t 3 Slash->E2 E1:54518 E2:50414 E3:56003 E4:60000 dealt 19065 mp 5300
+t 4 Whirl->E2 E1:51543 E2:47878 E3:54137 E4:60000 dealt 26442 mp 5300
+t 5 Attack->E3 E1:51543 E2:47878 E3:52543 E4:60000 dealt 28036 mp 5600
+t 6 Whirl->E1 E1:49594 E2:45906 E3:48868 E4:60000 dealt 35632 mp 5600
+t 7 Attack->E1 E1:48252 E2:45906 E3:48868 E4:60000 dealt 36974 mp 5900
+t 8 Attack->E3 E1:48252 E2:45906 E3:47247 E4:60000 dealt 38595 mp 6200
+t 9 Attack->E3 E1:48252 E2:45906 E3:45858 E4:60000 dealt 39984 mp 6500
+t 10 Attack->E1 E1:46893 E2:45906 E3:45858 E4:60000 dealt 41343 mp 6800
+t 11 Slash->E2 E1:46893 E2:42991 E3:45858 E4:60000 dealt 44258 mp 6800
+t 12 Slash->E2 E1:46893 E2:39296 E3:45858 E4:60000 dealt 47953 mp 6800
+t 13 Slash->E3 E1:46893 E2:39296 E3:40494 E4:60000 dealt 53317 mp 6800
+t 14 Whirl->E3 E1:44922 E2:37424 E3:38645 E4:60000 dealt 59009 mp 6800
+t 15 Slash->E3 E1:44922 E2:37424 E3:34373 E4:60000 dealt 63281 mp 6800
+t 16 Whirl->E1 E1:43018 E2:35515 E3:32415 E4:60000 dealt 69052 mp 6800
+t 17 Whirl->E2 E1:41080 E2:33619 E3:30404 E4:60000 dealt 74897 mp 6800
+t 18 Slash->E3 E1:41080 E2:33619 E3:27298 E4:60000 dealt 78003 mp 6800
+t 19 Slash->E2 E1:41080 E2:29937 E3:27298 E4:60000 dealt 81685 mp 6800
+t 20 Attack->E2 E1:41080 E2:28258 E3:27298 E4:60000 dealt 83364 mp 7100
+t 21 Whirl->E2 E1:39163 E2:25766 E3:25408 E4:60000 dealt 89663 mp 7100
+t 22 Slash->E3 E1:39163 E2:25766 E3:20819 E4:60000 dealt 94252 mp 7100
+t 23 Slash->E1 E1:34857 E2:25766 E3:20819 E4:60000 dealt 98558 mp 7100
+t 24 Attack->E1 E1:33495 E2:25766 E3:20819 E4:60000 dealt 99920 mp 7400
+t 25 Whirl->E2 E1:31510 E2:23742 E3:18889 E4:60000 dealt 105859 mp 7400
+t 26 Slash->E1 E1:27159 E2:23742 E3:18889 E4:60000 dealt 110210 mp 7400
+t 27 Whirl->E1 E1:25280 E2:21739 E3:17034 E4:60000 dealt 115947 mp 7400
+t 28 Attack->E2 E1:25280 E2:20427 E3:17034 E4:60000 dealt 117259 mp 7700
+t 29 Whirl->E2 E1:21688 E2:18414 E3:15090 E4:60000 dealt 124808 mp 7700
+t 30 Slash->E2 E1:21688 E2:15430 E3:15090 E4:60000 dealt 127792 mp 7700
+t 31 Attack->E3 E1:21688 E2:15430 E3:13758 E4:60000 dealt 129124 mp 8000
+t 32 Attack->E1 E1:19666 E2:15430 E3:13758 E4:60000 dealt 131146 mp 8300
+t 33 Attack->E1 E1:18284 E2:15430 E3:13758 E4:60000 dealt 132528 mp 8600
+t 34 Attack->E3 E1:18284 E2:15430 E3:12425 E4:60000 dealt 133861 mp 8900
+t 35 Whirl->E1 E1:16303 E2:13549 E3:10453 E4:60000 dealt 139695 mp 8900
+t 36 Whirl->E2 E1:14294 E2:11625 E3:7527 E4:60000 dealt 146554 mp 8900
+t 37 Attack->E3 E1:14294 E2:11625 E3:5934 E4:60000 dealt 148147 mp 9200
+t 38 Whirl->E1 E1:11862 E2:9597 E3:4027 E4:60000 dealt 154514 mp 9200
+t 39 Attack->E3 E1:11862 E2:9597 E3:2758 E4:60000 dealt 155783 mp 9500
+t 40 Attack->E3 E1:11862 E2:9597 E3:1402 E4:60000 dealt 157139 mp 9800
+t 41 Whirl->E2 E1:9333 E2:7726 E3:0 E4:60000 dealt 163960 mp 9800
+t 42 Slash->E2 E1:9333 E2:3397 E3:0 E4:60000 dealt 168289 mp 9800
+t 43 Slash->E1 E1:6480 E2:3397 E3:0 E4:60000 dealt 171142 mp 9800
+t 44 Whirl->E1 E1:4226 E2:503 E3:0 E4:60000 dealt 176290 mp 9800
+t 45 Attack->E2 E1:4226 E2:0 E3:0 E4:60000 dealt 178036 mp 10000
+t 46 Whirl->E1 E1:1760 E2:0 E3:0 E4:60000 dealt 180502 mp 10000
+t 47 Attack->E1 E1:72 E2:0 E3:0 E4:60000 dealt 182190 mp 10000
+t 48 Slash->E1 E1:0 E2:0 E3:0 E4:60000 dealt 185258 mp 10000
+t deaths h death E3 executed False,h death E2 executed False,h death E1 executed False
+t presses 49 identical to instant settlement True
+## counter
+e press Attack -> E1 delay 3EC28F5C shot False
+h area of [7 Attack p90 Single r00000000 rg41C80000 Physical] from P on E1 hit False
+h effect P [7 Attack p90 Single r00000000 rg41C80000 Physical] [E1:1315/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3EC28F5C
+e guard succeeds against E4 ring 3FC00000
+h deferred lands
+h land E1 1315/Physical by P hp 38685
+h damage landed E1 1315/Physical by P
+h player threat E1 1315
+h player attack landed
+h engage E1
+h player dealt 1315
+h flinch E1 True player False
+h hit settled action 7 label - [E1:1315/Physical]
+h spark E1
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:2978/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 3F4369D2
+e guard succeeds against E4 ring 3FC00000
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E4 hit False
+h land E4 7390/Physical by P hp 32610
+h damage landed E4 7390/Physical by P label Counter
+h player threat E4 7390
+h player attack landed
+h engage E4
+h player dealt 7390
+h flinch E4 True player False
+h hit settled action 500 label Counter [E4:7390/Physical]
+h spark E4
+e guard succeeds against E4 ring 3FC00000
+e guard succeeds against E2 ring 3FC00000
+h deferred lands
+h land E1 2978/Physical by P hp 35707
+h damage landed E1 2978/Physical by P
+h player threat E1 2978
+h player attack landed
+h engage E1
+h player dealt 2978
+h flinch E1 True player False
+h hit settled action 500 label - [E1:2978/Physical]
+h spark E1
+e guard succeeds against E4 ring 3FC00000
+e press Slash -> E1 delay 3EC28F5C shot False
+h area of [500 Slash p200 Single r00000000 rg40400000 Physical] from P on E1 hit False
+h effect P [500 Slash p200 Single r00000000 rg40400000 Physical] [E1:3027/Physical] cast-vfx-off False contact 3EC28F5C defer-react True
+h defer 3EC28F5C
+r takes in 1 settles at 402962F6
+e E4 falls to someone else
+e guard succeeds against E4 ring 3FC00000
+h deferred lands
+h land E1 3027/Physical by P hp 32680
+h damage landed E1 3027/Physical by P
+h player threat E1 3027
+h player attack landed
+h engage E1
+h player dealt 3027
+h flinch E1 True player False
+h hit settled action 500 label - [E1:3027/Physical]
+h spark E1
+e guard succeeds against E4 ring 3FC00000
+h area of [501 Whirl p160 Circle r40A00000 rg00000000 Physical] from P on E4 hit False
+h hostiles of P
+h land E4 8541c/Physical by P hp 24069
+h damage landed E4 8541c/Physical by P label Counter
+h player threat E4 8541
+h player attack landed
+h engage E4
+h player dealt 8541
+h flinch E4 True player False
+h hit settled action 501 label Counter [E4:8541c/Physical]
+h spark E4
+e guard succeeds against E2 ring 40555555
+h area of [501 Whirl p160 Circle r40A00000 rg00000000 Physical] from P on E2 hit False
+h hostiles of P
+h land E2 12176c/Physical by P hp 27824
+h damage landed E2 12176c/Physical by P label Counter
+h player threat E2 12176
+h land E1 8060/Physical by P hp 24620
+h damage landed E1 8060/Physical by P label Counter
+h player threat E1 8060
+h land E3 8016/Physical by P hp 31984
+h damage landed E3 8016/Physical by P label Counter
+h player threat E3 8016
+h player attack landed
+h engage E2
+h engage E1
+h engage E3
+h player dealt 28252
+h flinch E2 True player False
+h flinch E1 True player False
+h flinch E3 True player False
+h hit settled action 501 label Counter [E2:12176c/Physical,E1:8060/Physical,E3:8016/Physical]
+h spark E2
+s after t 40299992 E1:24620 E2:27824 E3:31984 E4:24069 mp 5300 dealt 51503

@@ -176,7 +176,9 @@ sealed class RecordingHost : IHitSettlementHost
     }
 
     public void RaiseHit(SimulatedEntityState source, SimulatedEntityState target, int damage) => L($"on hit {N(source)} -> {N(target)} {damage}");
-    public void RaiseDamageLanded(SimulatedEntityState target, DamageResult damage, SimulatedEntityState? source) => L($"damage landed {N(target)} {D(damage)} by {N(source)}");
+    // The damage number is drawn from this (a labelled hit, a counter, says so; no enemy's or ally's hit is labelled).
+    public void RaiseDamageLanded(SimulatedEntityState target, DamageResult damage, SimulatedEntityState? source)
+        => L($"damage landed {N(target)} {D(damage)} by {N(source)}{(damage.Label == null ? "" : $" label {damage.Label}")}");
     public void RaisePlayerDamagedByNpc() => L("player damaged");
     public void RaisePlayerHitByNpc(uint npcId) => L($"player hit by {name(npcId)}");
 
@@ -218,6 +220,20 @@ sealed class RecordingHost : IHitSettlementHost
 
     public void PlayHitReactionOnTarget(SimulatedEntityState target, bool isDamage, bool includePlayer)
         => L($"flinch {N(target)} {isDamage} player {includePlayer}");
+
+    // The player's hits (PlayerHitReplay.cs); an enemy's or an ally's attack never calls these.
+    public void RegisterPlayerDamage(SimulatedEntityState player, SimulatedEntityState target, int damage) => L($"player threat {N(target)} {damage}");
+    public void RegisterPlayerDamageTotal(int total) => L($"player dealt {total}");
+    public void RaisePlayerAttackLanded() => L("player attack landed");
+    // CombatEngine.OnPlayerHitSettled, and what HitFeedbackController does with it: the spark, hit-stop and
+    // camera shake on the enemy the hit was aimed at, if it landed on it.
+    public void RaisePlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed)
+    {
+        L($"hit settled action {hit.ActionId} label {hit.Label ?? "-"} [{Hits(landed)}]");
+        if (landed.Any(l => l.Target == hit.Primary))
+            L($"spark {N(hit.Primary)}");
+    }
+    public void DropPlayerHitEffect(SimulatedEntityState target) => L($"drop effect {N(target)}");
 }
 
 /// <summary>

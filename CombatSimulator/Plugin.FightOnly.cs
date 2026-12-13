@@ -10,7 +10,7 @@ namespace CombatSimulator;
 
 public sealed unsafe partial class CombatSimulatorPlugin
 {
-    private sealed record FightEntry(QuestRoster Roster, BattleLink Link, QuestMap? Map,
+    private sealed record FightEntry(QuestRoster Roster, BattleLink Link, QuestMap? Normal, QuestMap? Event,
         string Chapter, string Kind, string Label, string Search);
 
     private FightEntry[]? fights;
@@ -25,7 +25,10 @@ public sealed unsafe partial class CombatSimulatorPlugin
     private static FightEntry MakeFightEntry(QuestRoster roster)
     {
         var link = new BattleLink(roster.Battle, roster.Cut, BattleSceneKind.None);
-        var map = ResolveMap(link);
+        var (normal, special) = QuestMap.ResolveBoth(roster.Battle,
+            id => Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(id),
+            id => Services.DataManager.GetExcelSheet<Level>().GetRowOrDefault(id));
+        var map = normal ?? special;
         var duty = DutyBattle.Find(roster.Battle);
         var kind = duty?.Kind ?? QuestCategory.Names[2];
         var zone = FieldBattle.Find(roster.Battle)?.EventZone ?? map?.Zone ?? 0;
@@ -43,7 +46,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var label = duty is { Dungeon: true, RoomNumber: 0 }
             ? $"{roster.Title} - Final Boss: {string.Join(" & ", roster.Enemies.Select(a => a.Name))}"
             : roster.Title;
-        return new(roster, link, map, chapter, kind, label, $"{label} {map?.Name} {actors}");
+        return new(roster, link, normal, special, chapter, kind, label, $"{label} {map?.Name} {actors}");
     }
 
     private string? FightBlocked()
@@ -98,17 +101,37 @@ public sealed unsafe partial class CombatSimulatorPlugin
         ImGui.TextDisabled($"{matches.Length} matches  /  {entry.Chapter}  /  {entry.Kind}");
         var blocked = FightBlocked();
         var state = CheckMapPlugin(out _, statusOnly: true);
-        bool travel = entry.Map != null && state is MapPlugin.Enabled or MapPlugin.Disabled;
-        ImGui.TextUnformatted(travel ? entry.Map!.Name : "Fight here (no map transfer)");
-        if (travel && entry.Map!.TaskMap) DrawTaskWarning();
-        ImGui.BeginDisabled(blocked != null);
-        if (ImGui.Button("Fight Only") && FightBlocked() == null &&
-            Services.ObjectTable.LocalPlayer is { } player)
+        bool travel = (entry.Normal ?? entry.Event) != null && state is MapPlugin.Enabled or MapPlugin.Disabled;
+        void Launch(QuestMap? map, SceneMode mode)
         {
-            log.Info($"Scene: Fight Only battle={entry.Link.Battle} title={entry.Roster.Title} travel={travel}");
-            if (travel) QueueMap(entry.Link, clientState.TerritoryType, entry.Map!, player.Address);
-            else StartLinkedBattle(entry.Link);
+            if (FightBlocked() != null || Services.ObjectTable.LocalPlayer is not { } player) return;
+            var link = entry.Link with { Mode = mode };
+            log.Info($"Scene: Fight Only battle={link.Battle} title={entry.Roster.Title} map={(map == null ? "here" : map.TaskMap ? "event" : "normal")}");
+            if (map != null) QueueMap(link, clientState.TerritoryType, map, player.Address);
+            else StartLinkedBattle(link);
         }
+        if (!travel)
+        {
+            ImGui.TextUnformatted("Fight here (no map transfer)");
+            ImGui.BeginDisabled(blocked != null);
+            if (ImGui.Button("Fight Only")) Launch(null, SceneMode.Normal);
+            ImGui.EndDisabled();
+            if (blocked != null) { ImGui.SameLine(); ImGui.TextDisabled(blocked); }
+            return;
+        }
+        ImGui.TextUnformatted(entry.Normal != null && entry.Event != null && entry.Normal.Name != entry.Event.Name
+            ? $"{entry.Normal.Name}  /  Event map: {entry.Event.Name}" : (entry.Normal ?? entry.Event)!.Name);
+        if (entry.Event != null) DrawTaskWarning();
+        ImGui.BeginDisabled(blocked != null || entry.Normal == null);
+        if (ImGui.Button("Fight on normal map")) Launch(entry.Normal, SceneMode.Normal);
+        ImGui.EndDisabled();
+        ImGui.SameLine();
+        ImGui.BeginDisabled(blocked != null || entry.Event == null);
+        ImGui.PushStyleColor(ImGuiCol.Button, new Vector4(.65f, .09f, .09f, 1));
+        ImGui.PushStyleColor(ImGuiCol.ButtonHovered, new Vector4(.83f, .14f, .14f, 1));
+        ImGui.PushStyleColor(ImGuiCol.ButtonActive, new Vector4(.52f, .06f, .06f, 1));
+        if (ImGui.Button("Fight on event map")) Launch(entry.Event, SceneMode.EventMap);
+        ImGui.PopStyleColor(3);
         ImGui.EndDisabled();
         if (blocked != null) { ImGui.SameLine(); ImGui.TextDisabled(blocked); }
     }

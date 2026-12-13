@@ -191,6 +191,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         settlement.ForgetExecutionWindups();
         pendingDeaths.Clear();
         ClearDeferredHits();
+        settlement.ForgetPlayerHits();
 
         AddLogEntry("Combat simulation started.", CombatLogType.Info);
         log.Info("Combat simulation started.");
@@ -298,6 +299,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         settlement.ForgetExecutionWindups();
         pendingDeaths.Clear();
         ClearDeferredHits();
+        settlement.ForgetPlayerHits();
 
         AddLogEntry("Combat state reset.", CombatLogType.Info);
         log.Info("Combat state reset.");
@@ -1294,7 +1296,8 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
     /// Action-Mode player attack: given a soft-target primary, fan out the action's REAL shape via
     /// <see cref="ResolveActionTargets"/> and apply with its real potency (or an override for the
     /// basic attack). Reuses the same shape module + feedback (swing/impact sound/hit-react/flytext)
-    /// normal mode uses. Returns the number of enemies hit; 0 = whiff (caller plays animation-only).
+    /// normal mode uses. The swing starts now; the hit itself (HP, number, flinch, threat, deaths) lands at
+    /// the contact moment. Returns the number of enemies it takes in; 0 = whiff (caller plays animation-only).
     /// </summary>
     public int ApplyPlayerActionMode(uint actionId, ulong primaryEntityId, int potencyOverride = 0, float animationDuration = 0f)
     {
@@ -1319,60 +1322,63 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         if (actionData.Shape is AoeShape.Circle or AoeShape.GroundCircle)
             actionData.Shape = AoeShape.CircleSelf;
 
-        var hits = new List<AppliedActionDamage>();
-        var total = 0;
-        var targets = ResolveActionTargets(ps, primary, actionData);
-        var damageAction = ScaleActionPotency(actionData, targets.Count);
-        foreach (var target in targets)
-        {
-            if (target.IsPlayer || target.IsCompanion || !target.IsAlive)
-                continue;
-            var dmg = damageCalculator.Calculate(
-                ps, target, damageAction, false,
-                EnableCriticalHits, EnableDirectHits);
-            LandDamage(target, dmg, ps);
-            hits.Add(new AppliedActionDamage(target, dmg));
-            total += dmg.Damage;
-            State.TotalDamageDealt += dmg.Damage;
-            targeting.RegisterPlayerDamage(State.PlayerState, target.EntityId, dmg.Damage);
-        }
-
-        if (hits.Count == 0)
-            return 0;
-
-        if (total > 0)
-            OnPlayerAttackLanded?.Invoke();
-        foreach (var hit in hits)
-            EngageIdleTarget(hit.Target.EntityId);
-
-        if (State.CombatStartTime == 0)
-            State.CombatStartTime = State.SimulationTime;
-
-        if (actionId == 7 && potencyOverride > 0)
-            RestoreMp(ps, BasicAttackMpRestore);
-
-        targeting.RegisterPlayerDamage(total);
-        TriggerActionEffect(ps, actionData, hits);
-
-        foreach (var hit in hits)
-            if (!hit.Target.IsAlive)
-                OnEntityDeath(hit.Target);
-
-        return hits.Count;
+        // The press commits the swing; what the hit does waits for the contact (HitSettlement.ProcessPlayerAction).
+        var hit = settlement.ProcessPlayerAction(
+            actionData, primary, PlayerContactDelay(actionData, primary, out var isShot), isShot,
+            EnableCriticalHits, EnableDirectHits,
+            mpOnHit: actionId == 7 && potencyOverride > 0 ? BasicAttackMpRestore : 0);
+        return hit?.TargetCount ?? 0;
     }
 
-    private static ActionData ScaleActionPotency(ActionData actionData, int actualTargets)
+    /// <summary>
+    /// Seconds from the player's key press to the hit connecting. A bow or gun shot connects when an enemy's
+    /// does (<see cref="RangedContactDelay"/>: the release, then the flight); everything else when the weapon
+    /// visually connects, the one delay the spark, hit-stop and camera shake have always used
+    /// (<see cref="ICombatEngineSettings.HitFeedbackDelay"/>).
+    /// </summary>
+    private float PlayerContactDelay(ActionData actionData, SimulatedEntityState primary, out bool isShot)
     {
-        var falloff = VirtualActionModel.AoeActualTargetFalloff(actionData, actualTargets);
-        if (Math.Abs(falloff - 1f) < 0.001f)
-            return actionData;
-
-        var scaled = HitSettlement.CloneActionData(actionData);
-        scaled.Potency = Math.Max(1, (int)MathF.Round(scaled.Potency * falloff));
-        if (scaled.ComboPotency > 0)
-            scaled.ComboPotency = Math.Max(1, (int)MathF.Round(scaled.ComboPotency * falloff));
-        return scaled;
+        var shot = actionData.DamageType == SimDamageType.Magical ? -1f : RangedContactDelay(State.PlayerState, primary);
+        isShot = shot >= 0f;
+        return isShot ? shot : MathF.Max(0f, config.HitFeedbackDelay);
     }
+
+    /// <summary>
+    /// A counter: one more hit of a skill of the player's, at once, on <paramref name="targetEntityId"/> wherever
+    /// it stands, for what the skill deals it by the usual rules times <paramref name="multiplier"/>. No swing, no
+    /// MP, no cooldown. An area skill is centred on the target (a cone or a line is aimed at it). It goes through
+    /// the same settlement as every hit of the player's (<see cref="HitSettlement.ProcessPlayerAction"/>), landing
+    /// with no delay and named (<see cref="ActionCombat.GuardRing.CounterLabel"/>). Null when the target is down
+    /// or gone (the counter is dropped).
+    /// </summary>
+    public PlayerHit? CounterPlayerAttack(uint actionId, ulong targetEntityId, float multiplier, float animationDuration = 0f)
+    {
+        var ps = State.PlayerState;
+        if (!ps.IsAlive || ps.IsCaptive)
+            return null;
+
+        var target = State.GetEntity(targetEntityId);
+        if (target == null || !target.IsAlive || !IsHostile(ps, target))
+            return null;
+
+        var actionData = GetActionDataOrFallback(actionId, animationDuration);
+        if (actionData.Shape is AoeShape.CircleSelf or AoeShape.GroundCircle or AoeShape.Donut)
+            actionData.Shape = AoeShape.Circle;
+
+        return settlement.ProcessPlayerAction(
+            actionData, target, contactDelay: 0f, isShot: false,
+            EnableCriticalHits, EnableDirectHits,
+            damageScale: multiplier, label: ActionCombat.GuardRing.CounterLabel, playEffect: false);
+    }
+
+    /// <summary>The player's hits that have been made and have not landed yet (each can still be scaled, named or called off).</summary>
+    public IReadOnlyList<PlayerHit> PlayerHitsInFlight => settlement.PlayerHitsInFlight;
+
+    /// <summary>
+    /// A hit of the player's has just landed on these targets (damage, number and flinch are done; deaths follow):
+    /// the spark, hit-stop and camera shake hang on it, so they cannot drift from the damage.
+    /// </summary>
+    internal Action<PlayerHit, IReadOnlyList<AppliedActionDamage>>? OnPlayerHitSettled { get; set; }
 
     /// <summary>Engage a still-idle selected enemy (mirrors the sim-mode first-hit engage).</summary>
     private void EngageIdleTarget(uint entityId)

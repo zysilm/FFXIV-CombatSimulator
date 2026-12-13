@@ -82,7 +82,32 @@ internal static class GameData
             Check(QuestCategory.QuestOf(field.Roster.Battle, id => battles.GetRowOrDefault(id)) == field.Quest, $"{field.Roster.Title}: quest lookup");
             Check(Map(field.Roster.Battle) is { } map && map.TaskMap == (field.Point != null) &&
                 map.Zone == (field.Point != null ? field.EventZone : field.Field), $"{field.Roster.Title}: landing map");
+            Check(QuestMap.Resolve(field.Roster.Battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id), true) is
+                { TaskMap: true } duty && duty.Zone == field.EventZone, $"{field.Roster.Title}: event map");
         }
+
+        // Fight Only offers a normal and an event map. Count what each entry can use.
+        var kinds = new Dictionary<string, int[]>();
+        foreach (var roster in QuestRosterMap.Profiles)
+        {
+            var (normal, special) = QuestMap.ResolveBoth(roster.Battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
+            Check(normal == null || !normal.TaskMap, $"{roster.Title}: normal resolution returned an event map");
+            Check(special != null && special.TaskMap, $"{roster.Title}: no event map");
+            Check((normal ?? special) == Map(roster.Battle) || Map(roster.Battle) == special, $"{roster.Title}: default map changed");
+            foreach (var map in new[] { normal, special })
+                Check(map == null || float.IsFinite(map.Position.X + map.Position.Y + map.Position.Z) && map.Name.Length > 0 &&
+                    territories.GetRowOrDefault(map.Zone) is { } zone && zone.Bg.ExtractText().Length > 0, $"{roster.Title}: landing");
+            Check(normal == null || special == null || normal.Zone != special.Zone &&
+                territories.GetRow(normal.Zone).Bg.ExtractText() == territories.GetRow(special.Zone).Bg.ExtractText(), $"{roster.Title}: maps differ in layout");
+            var duty = DutyBattle.Find(roster.Battle);
+            var group = duty != null ? duty.Kind : FieldBattle.Find(roster.Battle) != null ? "Solo duty" : "Quest battle";
+            if (!kinds.TryGetValue(group, out var row)) kinds[group] = row = new int[4];
+            row[normal != null ? special != null ? 0 : 1 : special != null ? 2 : 3]++;
+        }
+        foreach (var (group, row) in kinds.OrderBy(k => k.Key))
+            Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 144, 0, 14, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 9, 0, 39, 0 }) &&
+            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 301, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }), "map kind counts");
 
         // The filter reads the journal's own grouping.
         var sections = game.GetExcelSheet<JournalSection>()!;

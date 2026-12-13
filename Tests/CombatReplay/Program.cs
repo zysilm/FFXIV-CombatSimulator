@@ -88,6 +88,8 @@ foreach (var scenario in LoopScenarios.All)
 outputs.Add(("settlement.txt", SettlementReplay.Run()));
 outputs.Add(("outcomes.txt", Outcomes.Table()));
 outputs.Add(("seizure.txt", SeizureReplay.Run()));
+// The player's hits settle at the contact moment (PlayerHitReplay.cs).
+outputs.Add(("player-hits.txt", PlayerHitReplay.Run()));
 
 var failed = false;
 foreach (var (file, text) in outputs)
@@ -129,6 +131,8 @@ foreach (var (file, text) in outputs)
 }
 // Patrol and Enemy Control after a lost fight: checked, not compared with a golden file (PatrolReplay.cs).
 if (!PatrolReplay.Check())
+    failed = true;
+if (!PlayerHitReplay.Check())
     failed = true;
 return failed ? 1 : 0;
 

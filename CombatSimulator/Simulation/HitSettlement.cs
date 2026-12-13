@@ -65,6 +65,55 @@ public sealed record HitSide(
 }
 
 /// <summary>
+/// A hit of the player's between the key press and the moment it connects (<see cref="HitSettlement.ProcessPlayerAction"/>):
+/// what was paid for and rolled at the press (the action, who it takes in, each target's damage) and when it
+/// lands. Until it lands it can still be changed: scaled (<see cref="DamageScale"/>), named
+/// (<see cref="Label"/>, shown with its damage numbers) or called off (<see cref="Cancelled"/>).
+/// </summary>
+public sealed class PlayerHit
+{
+    internal PlayerHit(ActionData action, SimulatedEntityState primary, List<AppliedActionDamage> hits,
+        float delay, float settleTime, bool isShot, int mpOnHit)
+    {
+        Action = action;
+        Primary = primary;
+        Hits = hits;
+        Delay = delay;
+        SettleTime = settleTime;
+        IsShot = isShot;
+        MpOnHit = mpOnHit;
+    }
+
+    public uint ActionId => Action.ActionId;
+    /// <summary>The action as it was used (its potency and shape as the press resolved them).</summary>
+    public ActionData Action { get; }
+    /// <summary>Who it was aimed at.</summary>
+    public SimulatedEntityState Primary { get; }
+    /// <summary>Seconds from the press to the contact.</summary>
+    public float Delay { get; }
+    /// <summary>The simulation time (<see cref="SimulationState.SimulationTime"/>) at which it lands.</summary>
+    public float SettleTime { get; }
+    /// <summary>An arrow or a bullet: once loosed it lands whatever becomes of the shooter. A blow needs its striker standing.</summary>
+    public bool IsShot { get; }
+    /// <summary>MP the player gains when it lands on someone.</summary>
+    public int MpOnHit { get; }
+    /// <summary>How many targets it takes in.</summary>
+    public int TargetCount => Hits.Count;
+    /// <summary>Each target's damage is multiplied by this as it lands.</summary>
+    public float DamageScale { get; set; } = 1f;
+    /// <summary>A word shown with its damage numbers (<see cref="DamageResult.Label"/>), or null.</summary>
+    public string? Label { get; set; }
+    /// <summary>Called off: nothing lands.</summary>
+    public bool Cancelled { get; set; }
+    /// <summary>It has landed, or was dropped.</summary>
+    public bool Settled { get; internal set; }
+    /// <summary>How many targets it actually landed on (0 until it settles, or when it was dropped).</summary>
+    public int LandedCount { get; internal set; }
+    /// <summary>Each target with the damage rolled for it at the press (before <see cref="DamageScale"/>).</summary>
+    internal List<AppliedActionDamage> Hits { get; }
+}
+
+/// <summary>
 /// What the hit settlement uses of the engine (<see cref="CombatEngine"/>): its state, the battle's rule parts,
 /// the game (positions, targets in an area, the shot's flight, effects and flinches) and its events.
 /// Implemented by the engine over the game, and by a recording fake in <c>Tests/CombatReplay</c>.
@@ -107,6 +156,17 @@ internal interface IHitSettlementHost
     void PlayActionVfx(SimulatedEntityState source, ActionData actionData, IReadOnlyList<AppliedActionDamage> hits,
         bool suppressCastVfx, bool modelTimelineOwnsVfx);
     void PlayHitReactionOnTarget(SimulatedEntityState target, bool isDamage, bool includePlayer);
+
+    /// <summary>One hit of the player's on a target: its threat on the player (<c>TargetingService.RegisterPlayerDamage</c>).</summary>
+    void RegisterPlayerDamage(SimulatedEntityState player, SimulatedEntityState target, int damage);
+    /// <summary>What a whole action of the player's dealt (<c>TargetingService.RegisterPlayerDamage</c>).</summary>
+    void RegisterPlayerDamageTotal(int total);
+    /// <summary><c>OnPlayerAttackLanded</c>.</summary>
+    void RaisePlayerAttackLanded();
+    /// <summary>A hit of the player's has landed on these targets (<c>OnPlayerHitSettled</c>: the spark, hit-stop and camera shake).</summary>
+    void RaisePlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed);
+    /// <summary>A hit of the player's did not land on this target: its impact effect still waiting for the contact is dropped.</summary>
+    void DropPlayerHitEffect(SimulatedEntityState target);
 }
 
 /// <summary>One roll per target per swing. A missed share is forfeited.</summary>
@@ -410,6 +470,160 @@ internal sealed class HitSettlement
 
         FinishDeaths(side, attacker, hits, target, primaryId, result);
         return result;
+    }
+
+    private readonly List<PlayerHit> playerHitsInFlight = new();
+
+    /// <summary>The player's hits that have been made and have not landed yet.</summary>
+    public IReadOnlyList<PlayerHit> PlayerHitsInFlight => playerHitsInFlight;
+
+    /// <summary>The player's hits still on their way are forgotten (the battle starts or is reset).</summary>
+    public void ForgetPlayerHits() => playerHitsInFlight.Clear();
+
+    /// <summary>
+    /// The player's attack. What the press commits happens now: who the action takes in (its real shape
+    /// around <paramref name="primary"/>), each target's damage roll, the swing and its effects
+    /// (<paramref name="playEffect"/>). What the hit does happens when it connects, <paramref name="contactDelay"/>
+    /// seconds later (<see cref="SettlePlayerHit"/>), through the same deferral as an enemy's arrow
+    /// (<see cref="IHitSettlementHost.DeferHit"/>); with no delay it lands at once. Null when it takes in nobody
+    /// (a whiff).
+    /// </summary>
+    public PlayerHit? ProcessPlayerAction(
+        ActionData actionData,
+        SimulatedEntityState primary,
+        float contactDelay,
+        bool isShot,
+        bool enableCrit,
+        bool enableDirectHit,
+        int mpOnHit = 0,
+        float damageScale = 1f,
+        string? label = null,
+        bool playEffect = true)
+    {
+        var player = State.PlayerState;
+        if (!player.IsAlive || player.IsCaptive || !primary.IsAlive)
+            return null;
+
+        var targets = host.ResolveActionTargets(player, primary, actionData, primaryAlreadyHit: false);
+        var damageAction = ScaleActionPotency(actionData, targets.Count);
+        var hits = new List<AppliedActionDamage>();
+        foreach (var target in targets)
+        {
+            if (target.IsPlayer || target.IsCompanion || !target.IsAlive)
+                continue;
+            hits.Add(new AppliedActionDamage(target,
+                damageCalculator.Calculate(player, target, damageAction, false, enableCrit, enableDirectHit)));
+        }
+        if (hits.Count == 0)
+            return null;
+
+        var delay = MathF.Max(0f, contactDelay);
+        var hit = new PlayerHit(actionData, primary, hits, delay, State.SimulationTime + delay, isShot, mpOnHit)
+        {
+            DamageScale = damageScale,
+            Label = label,
+        };
+        if (playEffect)
+            host.TriggerActionEffect(player, actionData, hits, suppressCastVfx: false, delay, deferHitReaction: true);
+
+        if (delay <= 0f)
+        {
+            SettlePlayerHit(hit);
+            return hit;
+        }
+        playerHitsInFlight.Add(hit);
+        host.DeferHit(delay, () => SettlePlayerHit(hit));
+        return hit;
+    }
+
+    /// <summary>
+    /// A hit of the player's connects: HP, the damage number, the threat, the tallies, the MP gained on a hit,
+    /// the flinch, the spark and the deaths, all at this moment. Each target is looked at again: one that has
+    /// fallen meanwhile takes nothing (no hit on a corpse). A blow whose striker has fallen or been taken
+    /// captive before it connected does not land, as an enemy's does not (<see cref="Settle"/> refuses a dead
+    /// attacker); a shot already loosed lands all the same, as an enemy's arrow does.
+    /// </summary>
+    private void SettlePlayerHit(PlayerHit hit)
+    {
+        playerHitsInFlight.Remove(hit);
+        if (hit.Settled)
+            return;
+        hit.Settled = true;
+
+        var player = State.PlayerState;
+        if (hit.Cancelled || (!hit.IsShot && (!player.IsAlive || player.IsCaptive)))
+        {
+            foreach (var dropped in hit.Hits)
+                host.DropPlayerHitEffect(dropped.Target);
+            return;
+        }
+
+        var landed = new List<AppliedActionDamage>();
+        var total = 0;
+        foreach (var rolled in hit.Hits)
+        {
+            if (!rolled.Target.IsAlive)
+            {
+                host.DropPlayerHitEffect(rolled.Target);
+                continue;
+            }
+            var damage = Scaled(rolled.DamageResult, hit.DamageScale, hit.Label);
+            host.LandDamage(rolled.Target, damage, player);
+            State.TotalDamageDealt += damage.Damage;
+            host.RegisterPlayerDamage(player, rolled.Target, damage.Damage);
+            landed.Add(new AppliedActionDamage(rolled.Target, damage));
+            total += damage.Damage;
+        }
+        hit.LandedCount = landed.Count;
+        if (landed.Count == 0)
+            return;
+
+        if (total > 0)
+            host.RaisePlayerAttackLanded();
+        foreach (var struck in landed)
+            host.EngageIdleTarget(struck.Target.EntityId);
+        if (State.CombatStartTime == 0)
+            State.CombatStartTime = State.SimulationTime;
+        if (hit.MpOnHit > 0 && player.MaxMp > 0)
+            player.CurrentMp = Math.Min(player.MaxMp, player.CurrentMp + hit.MpOnHit);
+        host.RegisterPlayerDamageTotal(total);
+
+        foreach (var struck in landed)
+            host.PlayHitReactionOnTarget(struck.Target, struck.DamageResult.Damage > 0, includePlayer: false);
+        host.RaisePlayerHitSettled(hit, landed);
+
+        foreach (var struck in landed)
+            if (!struck.Target.IsAlive)
+                host.OnEntityDeath(struck.Target);
+    }
+
+    private static DamageResult Scaled(DamageResult rolled, float scale, string? label)
+    {
+        if (label == null && MathF.Abs(scale - 1f) < 0.0001f)
+            return rolled;
+        return new DamageResult
+        {
+            Damage = Math.Max(0, (int)MathF.Round(rolled.Damage * MathF.Max(0f, scale))),
+            Healing = rolled.Healing,
+            IsCritical = rolled.IsCritical,
+            IsDirectHit = rolled.IsDirectHit,
+            DamageType = rolled.DamageType,
+            Label = label,
+        };
+    }
+
+    /// <summary>An area action's potency falls off with how many it actually takes in (<see cref="VirtualActionModel.AoeActualTargetFalloff"/>).</summary>
+    private static ActionData ScaleActionPotency(ActionData actionData, int actualTargets)
+    {
+        var falloff = VirtualActionModel.AoeActualTargetFalloff(actionData, actualTargets);
+        if (Math.Abs(falloff - 1f) < 0.001f)
+            return actionData;
+
+        var scaled = CloneActionData(actionData);
+        scaled.Potency = Math.Max(1, (int)MathF.Round(scaled.Potency * falloff));
+        if (scaled.ComboPotency > 0)
+            scaled.ComboPotency = Math.Max(1, (int)MathF.Round(scaled.ComboPotency * falloff));
+        return scaled;
     }
 
     /// <summary>

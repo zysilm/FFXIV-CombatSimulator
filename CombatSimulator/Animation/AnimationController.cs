@@ -1117,6 +1117,13 @@ public unsafe class AnimationController : IDisposable
         });
     }
 
+    /// <summary>
+    /// A hit of the player's did not land on this target (it fell before the contact): the impact effects
+    /// still waiting for that contact are dropped with it.
+    /// </summary>
+    public void DropPendingPlayerTargetVfx(uint targetGameId)
+        => pendingTargetVfx.RemoveAll(p => p.CasterIsPlayer && p.TargetSimId == targetGameId);
+
     private void TickPendingTargetVfx(float dt)
     {
         for (var i = pendingTargetVfx.Count - 1; i >= 0; i--)
@@ -2467,7 +2474,6 @@ public unsafe class AnimationController : IDisposable
             return;
 
         var character = (Character*)player.Address;
-        var timeline = config.GuardTimelineId != 0 ? config.GuardTimelineId : guardTimeline;
         if (!guardVisualRestorePending)
         {
             guardSavedWeaponDrawn = character->Timeline.IsWeaponDrawn;
@@ -2475,10 +2481,55 @@ public unsafe class AnimationController : IDisposable
             guardVisualRestorePending = true;
         }
 
-        guardVisualRestoreTimer = MathF.Max(0.25f, config.GuardActiveWindow + config.GuardRecovery);
+        guardVisualRestoreTimer = GuardAnimationDuration;
         character->Timeline.IsWeaponDrawn = true;
         character->Timeline.ModelState = 1;
-        character->Timeline.PlayActionTimeline(timeline != 0 ? timeline : (ushort)78);
+        character->Timeline.PlayActionTimeline(GuardTimelineInUse);
+    }
+
+    /// <summary>The timeline a guard plays: the configured one, else the one found in the game data, else battle/weapon_guard (78).</summary>
+    private ushort GuardTimelineInUse
+    {
+        get
+        {
+            var timeline = config.GuardTimelineId != 0 ? config.GuardTimelineId : guardTimeline;
+            return timeline != 0 ? timeline : (ushort)78;
+        }
+    }
+
+    /// <summary>battle/weapon_guard as authored: 25 frames. Used when the timeline in use cannot be read.</summary>
+    private const float GuardAnimationFallbackSeconds = 25f / 30f;
+    private ushort guardDurationTimeline;
+    private float guardDurationSeconds;
+
+    /// <summary>
+    /// How long the guard animation lasts, in seconds: the authored length of the timeline a guard plays (its TMB
+    /// header), the same for every weapon and job since they all play that one timeline. One guard cycle is this
+    /// long (<see cref="ActionCombat.GuardTimers"/>): the guard cannot be raised again before the pose is over.
+    /// </summary>
+    public float GuardAnimationDuration
+    {
+        get
+        {
+            var timeline = GuardTimelineInUse;
+            if (guardDurationTimeline == timeline && guardDurationSeconds > 0f)
+                return guardDurationSeconds;
+
+            var seconds = GuardAnimationFallbackSeconds;
+            try
+            {
+                var key = dataManager.GetExcelSheet<Lumina.Excel.Sheets.ActionTimeline>()?.GetRowOrDefault(timeline)?.Key.ExtractText();
+                if (!string.IsNullOrWhiteSpace(key) && ActionCombat.GuardTimers.TimelineSeconds(dataManager.GetFile($"chara/action/{key}.tmb")?.Data) is { } authored)
+                    seconds = authored;
+                log.Info($"AnimationController: guard animation {timeline} '{key}' lasts {seconds:F2}s.");
+            }
+            catch (Exception ex)
+            {
+                log.Warning(ex, "AnimationController: Failed to read the guard animation's duration.");
+            }
+            guardDurationTimeline = timeline;
+            return guardDurationSeconds = seconds;
+        }
     }
 
     private void TickGuardVisualRestore(float deltaTime)

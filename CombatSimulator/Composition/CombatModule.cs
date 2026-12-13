@@ -131,11 +131,15 @@ internal sealed class CombatModule
         hitFeedbackController = new CombatSimulator.ActionCombat.HitFeedbackController(
             config, npcSelector.GetSelectedNpc, animationController, log);
         gameCameraUpdateHook.HitShakeProvider = () => hitFeedbackController.CurrentShakeOffset;
+        // The spark, hit-stop and camera shake of the player's hit fire from its settlement, with the damage.
+        combatEngine.OnPlayerHitSettled = hitFeedbackController.OnPlayerHitSettled;
         // A corpse landing hard shakes the view like any other impact.
         ragdollController.HardLanding += hitFeedbackController.ShakeForHardLanding;
         actionModeController = new CombatSimulator.ActionCombat.ActionModeController(
             config, actionComboSink, playerHitboxResolver, playerGuardController,
-            telegraphSystem, combatEngine, animationController, hitFeedbackController, gamepadState, log);
+            telegraphSystem, combatEngine, animationController, gamepadState, log);
+        // A guard that succeeds during a skill of the player's earns a counter.
+        telegraphSystem.PlayerGuardSucceeded = actionModeController.OnGuardSucceeded;
         combatModeRouter = new CombatSimulator.ActionCombat.CombatModeRouter(
             new CombatSimulator.ActionCombat.TelegraphedAttackExecutor(telegraphSystem, config));
     }

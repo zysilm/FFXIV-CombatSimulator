@@ -48,9 +48,7 @@ public interface IPlayerGuardSettings
 {
     float ChainGuardWindow { get; }
     float GuardActiveWindow { get; }
-    float GuardCooldown { get; }
     int GuardMaxChain { get; }
-    float GuardRecovery { get; }
 }
 
 /// <summary>
@@ -73,7 +71,6 @@ public interface IHitFeedbackSettings
     bool EnableHitSparkVfx { get; }
     float HitCameraShake { get; }
     float HitCameraShakeDuration { get; }
-    float HitFeedbackDelay { get; }
     float HitstopMs { get; }
 }
 

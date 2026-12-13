@@ -488,8 +488,8 @@ public partial class Configuration : IPluginConfiguration
     [JsonIgnore] public int GuardMaxChain => new[] { 5, 3, 2 }[ActionDifficultyIndex];                  // blocks per press
 
     // Fixed Action Mode tuning.
-    [JsonIgnore] public float GuardRecovery => 0.35f;      // lockout after a guard CHAIN ends
-    [JsonIgnore] public float GuardCooldown => 0.15f;      // min time between guard attempts
+    // (The guard's recovery is the rest of its animation, AnimationController.GuardAnimationDuration: no fixed
+    // recovery or cooldown.)
     public ushort GuardTimelineId { get; set; } = 0;       // 0 = auto/fallback
     [JsonIgnore] public string GuardSuccessVfxPath => "vfx/ws/wax_heavyswing/eff/wax_heavy1t0h.avfx";
     [JsonIgnore] public string EnemyTelegraphVfxPath => "vfx/common/eff/cmhit_fire1t.avfx";

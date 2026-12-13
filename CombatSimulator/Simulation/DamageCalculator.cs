@@ -13,6 +13,8 @@ public class DamageResult
     public bool IsCritical { get; set; }
     public bool IsDirectHit { get; set; }
     public SimDamageType DamageType { get; set; }
+    /// <summary>A word drawn with the damage number, or null.</summary>
+    public string? Label { get; set; }
 }
 
 /// <summary>
