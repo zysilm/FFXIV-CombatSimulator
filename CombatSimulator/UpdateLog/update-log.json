@@ -1,5 +1,13 @@
 [
   {
+    "version": "3.1.0.1",
+    "date": "2026-12-13",
+    "title": "Combat Simulator 3.1.0.1",
+    "changes": [
+      "Scene weather now applies on repeat visits."
+    ]
+  },
+  {
     "version": "3.1.0.0",
     "date": "2026-12-13",
     "title": "Combat Simulator 3.1.0.0",

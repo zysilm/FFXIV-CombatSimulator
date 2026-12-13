@@ -54,19 +54,44 @@ public sealed unsafe partial class CombatSimulatorPlugin
             object? Service(string name) => Find(assembly, name);
 
             climateZone = current.RowId;
-            if (climate.Minute is int minute && Service("TimeService") is { } time &&
-                time.GetType().GetProperty("EorzeaTime")!.GetValue(time) is long now && now > 0)
-                restoreClock = SetClimateValue(time, "IsTimeFrozen", "EorzeaTime", now - now % 86400 + minute * 60L);
+            // Each status says why a value is or is not held, for reading reports from the log.
+            string clock = "none", weather = "none";
+            if (climate.Minute is int minute)
+                clock = Service("TimeService") is { } time &&
+                    time.GetType().GetProperty("EorzeaTime")!.GetValue(time) is long now && now > 0
+                    ? SetClimateValue(time, "IsTimeFrozen", "EorzeaTime", now - now % 86400 + minute * 60L, out restoreClock)
+                    : "skip:no-service";
 
-            if (climate.Weather is byte id && Service("EnvironmentService") is { } env &&
-                env.GetType().GetProperty("TerritoryWeatherTable")!.GetValue(env) is IEnumerable<Weather> table &&
-                table.Any(w => w.RowId == id))
+            if (climate.Weather is byte id)
             {
-                var type = env.GetType().GetProperty("CurrentWeather")!.PropertyType;
-                restoreWeather = SetClimateValue(env, "WeatherOverrideEnabled", "CurrentWeather",
-                    Activator.CreateInstance(type, new object[] { id })!);
+                if (Service("EnvironmentService") is not { } env) weather = "skip:no-service";
+                else
+                {
+                    var tableProperty = env.GetType().GetProperty("TerritoryWeatherTable")!;
+                    uint[] Rows() => tableProperty.GetValue(env) is IEnumerable<Weather> table
+                        ? table.Select(w => w.RowId).ToArray() : [];
+                    var rows = Rows();
+                    var stale = "";
+                    if (!rows.Contains(id))
+                    {
+                        // Brio caches the table per territory id but also refills it on every
+                        // zone change, before the new scene exists. Back in a zone it has
+                        // cached, the table is the previous map's or empty and is not reread.
+                        stale = $" stale-table[{string.Join(",", rows)}]";
+                        env.GetType().GetMethod("UpdateWeathersForCurrentTerritory",
+                            System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)?.Invoke(env, null);
+                        rows = Rows();
+                    }
+                    if (!rows.Contains(id)) weather = $"skip:not-in-table[{string.Join(",", rows)}]";
+                    else
+                    {
+                        var type = env.GetType().GetProperty("CurrentWeather")!.PropertyType;
+                        weather = SetClimateValue(env, "WeatherOverrideEnabled", "CurrentWeather",
+                            Activator.CreateInstance(type, new object[] { id })!, out restoreWeather) + stale;
+                    }
+                }
             }
-            log.Info($"QuestMap: {climate} Brio clock={restoreClock != null} weather={restoreWeather != null}");
+            log.Info($"QuestMap: {climate} Brio clock={clock} weather={weather}");
         }
         catch (Exception ex)
         {
@@ -75,24 +100,35 @@ public sealed unsafe partial class CombatSimulatorPlugin
         }
     }
 
-    private static Action<bool>? SetClimateValue(object service, string flag, string field, object value)
+    // Brio's switch only stops the game from rewriting the value, and Brio turns it off on
+    // every territory change. Our own hold is released before this runs, so a switch that
+    // is already on belongs to the user. The value Brio reports is the game's live one and
+    // can already equal ours right after a zone load, so equality is no reason to skip:
+    // without the switch the game replaces it on its next update.
+    private static string SetClimateValue(object service, string flag, string field, object value, out Action<bool>? restore)
     {
+        restore = null;
         var enabled = service.GetType().GetProperty(flag)!;
         var property = service.GetType().GetProperty(field)!;
         var previous = property.GetValue(service);
-        if (enabled.GetValue(service) is not false || previous == null || previous.Equals(value)) return null;
+        if (previous == null) return "skip:no-service";
+        if (enabled.GetValue(service) is not false) return "skip:user-override";
         enabled.SetValue(service, true);
         try { property.SetValue(service, value); }
         catch { enabled.SetValue(service, false); throw; }
 
         var owner = new WeakReference<object>(service);
-        return sameZone =>
+        restore = sameZone =>
         {
             if (!owner.TryGetTarget(out var target) || enabled.GetValue(target) is not true) return;
-            if (!value.Equals(property.GetValue(target))) return;
-            try { if (sameZone) property.SetValue(target, previous); }
+            // Brio drops our hold on a zone change. A switch that is on after one is only
+            // ours if it still holds our value.
+            bool ours = value.Equals(property.GetValue(target));
+            if (!sameZone && !ours) return;
+            try { if (sameZone && ours) property.SetValue(target, previous); }
             finally { enabled.SetValue(target, false); }
         };
+        return previous.Equals(value) ? "applied:held" : "applied";
     }
 
     private void ReleaseSceneClimate()
