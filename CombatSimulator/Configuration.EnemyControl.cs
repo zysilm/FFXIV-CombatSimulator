@@ -16,7 +16,11 @@ public partial class Configuration
     // else lives in the window this opens, and every feature inside it defaults off.
     public bool ShowEnemyControlGui { get; set; } = false;
 
+    // "On death": Nothing / Control killer (the dropdown in the Enemy Control window).
     public bool EnemyControlControlKiller { get; set; } = false;
+    // "Drag control": after the battle is lost with you down, drag any ragdoll with the left mouse button
+    // (Npcs/DragControlController.cs). Independent of On death; both may be on.
+    public bool EnemyControlDragControl { get; set; } = false;
     public float EnemyControlMoveSpeed { get; set; } = 6f;
     [Newtonsoft.Json.JsonIgnore] public float EnemyControlVerticalSpeed => 2.5f;
     public int EnemyControlAttackKey { get; set; } = 0x59;
@@ -197,5 +201,19 @@ public partial class Configuration
     // Pairs differ by bones AND anchors (two picked points under the same pair of bones are two holds).
     private static bool DeduplicateEnemyControlGrabPairs(List<EnemyControlGrabPairConfig> pairs, bool ensureOne)
         => EnemyControlGrabPairList.Deduplicate(pairs, ensureOne);
+
+    // A development build of 2026-12-13 briefly stored On death as one number, EnemyControlOnDeath (0 Nothing,
+    // 1 Control killer, 2 Drag control), and retired EnemyControlControlKiller. Back to the switch plus a separate
+    // Drag control switch: 1 → Control killer; 2 → Nothing + Drag control; 0 or anything else → Nothing. Reads the
+    // retired key, so it runs before the purge. Configs that never had the number are untouched.
+    private void MigrateEnemyControlOnDeathNumber()
+    {
+        if (PrivateConfigFields == null || !PrivateConfigFields.TryGetValue("EnemyControlOnDeath", out var saved) ||
+            saved.Type != Newtonsoft.Json.Linq.JTokenType.Integer)
+            return;
+        var choice = (int)saved;
+        EnemyControlControlKiller = choice == 1;
+        if (choice == 2) EnemyControlDragControl = true;
+    }
 
 }

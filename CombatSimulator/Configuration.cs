@@ -564,6 +564,7 @@ public partial class Configuration : IPluginConfiguration
         MigrateRagdollDeathGuidance(); // reads a retired key, so before they are purged
         MigrateDuelDeathShot(); // reads retired keys, so before they are purged
         MigrateArmorDetachmentGarmentHolds(); // reads a retired key, so before they are purged
+        MigrateEnemyControlOnDeathNumber(); // reads a retired key, so before they are purged
         RemoveRetiredOptions();
         MigrateSplitVfxToggles();
         MigrateActionGuardDefaultButton();
@@ -605,6 +606,8 @@ public partial class Configuration : IPluginConfiguration
         "KoStripEnabled", "KoStripOnHitEnabled",
         // "Body / Legs" removed, 2026-12-07 (MigrateArmorDetachmentGarmentHolds).
         "KoStripClothHoldPreset",
+        // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
+        "EnemyControlOnDeath",
         // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
         "GuidedCollapse",
         // Ragdoll pages, simplified 2026-11 (values fixed in RagdollTuning or the ON side of a switch).

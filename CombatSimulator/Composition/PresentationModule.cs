@@ -38,6 +38,7 @@ internal sealed class PresentationModule
     private CombatSimulator.ActionCombat.EnemyOmenVfx enemyOmenVfx = null!;
     private OsuParryOverlay osuParryOverlay = null!;
     private ReticleOverlay reticleOverlay = null!;
+    private DragControlController dragControl = null!;
     private UpdateLogPopupController updateLogPopupController = null!;
     private VoiceDirector voiceDirector = null!;
 
@@ -146,6 +147,15 @@ internal sealed class PresentationModule
         enemyAreaOverlay.HasNativeOmen = enemyOmenVfx.HasOmen;
         osuParryOverlay = new OsuParryOverlay(telegraphSystem, gameGui, config, playerGuardController);
         reticleOverlay = new ReticleOverlay(playerHitboxResolver, combatEngine, gameGui);
+        // Enemy Control's "Drag control": from the defeat (the moment Control killer takes over the killer; both may be
+        // on) while you are down, until you are raised, the battle is reset or stopped, or the zone changes. Read every
+        // frame, so ticking it takes effect at once, also when you are already down.
+        dragControl = new DragControlController(
+            () => config.EnemyControlDragControl && combatEngine.IsActive &&
+                  m.Battle.BattleLost && !combatEngine.State.PlayerState.IsAlive,
+            () => m.Corpse.GetActiveCorpseRagdolls(),
+            ragdoll => ReferenceEquals(ragdoll, ragdollController),
+            gameGui, log);
         dynamicCameraDebugOverlay = new DynamicCameraDebugOverlay(dynamicCameraController, gameGui, config);
         updateLogPopupController = new UpdateLogPopupController(m.Config, log, hadExistingConfig);
     }
@@ -168,6 +178,10 @@ internal sealed class PresentationModule
             m.Camera.Duel.NotifyMouseWheel(imguiIo.MouseWheel);
             m.Camera.DeathShots.NotifyMouseWheel(imguiIo.MouseWheel);
         }
+
+        // Drag control (inert unless chosen and the battle is lost with you down). Its window sits at the back of ImGui's
+        // window order, so every other window above the cursor keeps the click.
+        dragControl.Draw();
 
         if (config.ShowShortcuts)
             mainWindow.DrawShortcutsBar();

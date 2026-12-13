@@ -77,12 +77,15 @@ public class DamageCalculator
             return result;
 
         // One rate for everyone: the player's, sized by the player's HP, times the attacker's level worth.
-        // The same skill hits as hard from an enemy or an ally as from the player.
+        // The same skill hits as hard from an enemy or an ally as from the player; only an enemy Boss
+        // hits harder (CombatBudgetModel.BossDamageFactor), on every path, since every hit comes here.
         var actionMode = IsActionMode();
         var playerHp = source.IsPlayer ? source.MaxHp : PlayerMaxHp();
         if (playerHp <= 0f) playerHp = source.MaxHp;
         var levelFactor = source.IsPlayer ? 1f : source.LevelFactor;
+        var isEnemy = !source.IsPlayer && !source.IsCompanion;
         var damage = potency * CombatBudgetModel.DamagePerPotency(playerHp, actionMode, levelFactor)
+                     * CombatBudgetModel.TierDamageFactor(source.Tier, isEnemy)
                      * MathF.Max(0f, damageMultiplier)
                      * MathF.Max(0f, target.IncomingDamageScale);
 

@@ -40,6 +40,10 @@ internal sealed unsafe class BattleModule
 
     public WarBanner Banner => warBanner;
 
+    /// <summary>The outcome decided is a defeat (the first word stands; cleared by a reset). Enemy Control acts only from
+    /// then on: Control killer takes over the killer, Drag control lets the bodies be dragged (either or both).</summary>
+    public bool BattleLost => battleLost;
+
     private IBattleModuleSettings config => m.Config;
     private IPluginLog log => m.Log;
     private CombatEngine combatEngine => m.Combat.Engine;

@@ -48,7 +48,8 @@ public partial class MainWindow
             config.Save();
         }
         HelpMarker("Open the Enemy Control window: after the battle is lost, take over the enemy that defeated you " +
-                   "(set On death to Control killer there). Only that one enemy; everyone else carries on.");
+                   "(set On death to Control killer there; only that one enemy, everyone else carries on), " +
+                   "and/or drag the fallen bodies with the mouse (Drag control there).");
     }
 
     private static readonly (string Name, int Key)[] EnemyControlAttackKeys =
@@ -99,6 +100,17 @@ public partial class MainWindow
                              "Your fall alone is not the end: while your side can still win (or raise you), nothing happens.\n" +
                              "Only that one enemy; every other enemy keeps fighting or patrolling as before.\n" +
                              "Warring States with Retreat: if your body is carried off, you control the enemy that took it.");
+
+        var dragControl = config.EnemyControlDragControl;
+        if (ImGui.Checkbox("Drag control##EnemyControl", ref dragControl))
+        {
+            config.EnemyControlDragControl = dragControl;
+            config.Save();
+        }
+        if (ImGui.IsItemHovered())
+            ImGui.SetTooltip("After the battle is lost while you are down, drag any ragdoll (yours or anyone's) with the\n" +
+                             "left mouse button, by the part under the cursor; the wheel moves it nearer or farther while held.\n" +
+                             "Works alongside Control killer.");
 
         ImGui.BeginDisabled(!active);
         if (ImGui.Button("Release##EnemyControl")) ctrl.Despawn();

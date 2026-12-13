@@ -177,6 +177,23 @@ within 3 cm on the first physics frame; after 1 s it is within 1 cm in 38 record
 and the final pose class agrees in 67 of 85. It is a tool for comparing profiles under the same conditions, not a
 predictor of one particular death.
 
+### Drag control (`--drag`)
+
+```
+... RagdollReplay.dll <file | folder> --drag [--max 12] [--only text] [--no-drag]
+```
+
+Enemy Control's "On death: Drag control" (`docs/ENEMY_CONTROL_GRAB.md` §5), on the "what if" re-simulation (profile
+limp, physics from the recorded start) with the plugin's own Drag control code (`Npcs/DragControlMath.cs`,
+`Npcs/DragControlPhysics.cs`) driving it (`DragCheck.cs`). First the screen-to-plane maths against an exact pinhole camera
+(2000 random cameras); then per recording: 2.5 s of settling; a pick aimed at the centre of every pickable body from a
+camera 2.5 m off must take the body a one-body-at-a-time brute force finds nearest, at the same distance, and the hit
+point must lie on that body's surface; then a body part (hand, forearm, head, calf or pelvis, by recording) is taken
+and the cursor moves up 220 px, right 260 px, holds (the wheel two notches nearer), and lets go; 3.4 s more. It prints
+the held point's distance to the cursor's point, the fastest body, and how far any joint opened (the written pose: each
+simulated bone's distance to its nearest simulated ancestor, against the press). `--no-drag` runs the same frames
+without the hold (the baseline). Exit code 0 when every check passed.
+
 ## The saved "Death guidance" setting (`--config-migration`)
 
 ```

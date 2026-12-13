@@ -17,6 +17,7 @@ using RagdollReplay;
 //   RagdollReplay <file.rgdrec | folder> --export-trajectories [outFolder]   (read-only, see TrajectoryExport.cs)
 //   RagdollReplay <file.rgdrec | folder> --what-if <profile> [--start-at 0..100] ...   (re-simulation, see WhatIf.cs)
 //   RagdollReplay --config-migration [saved config.json]   (the "Death guidance" setting, see ConfigMigrationCheck.cs)
+//   RagdollReplay <file.rgdrec | folder> --drag [--max N] [--only text] [--no-drag]   (Enemy Control's Drag control, see DragCheck.cs)
 // Replays each recording through the plugin's RagdollController and reports, per file, "identical" or the
 // first difference. Exit code 0 when every file replayed identically.
 
@@ -31,6 +32,8 @@ if (args.Contains("--extensions")) return ExtensionCheck.Run(args[0]);
 // Not a replay: re-simulates a recording from a chosen point of its death animation with a chosen guidance profile
 // (WhatIf.cs).
 if (args.Contains("--what-if")) return WhatIf.Run(args);
+// Enemy Control's Drag control: picking and dragging on re-simulated recordings (DragCheck.cs).
+if (args.Contains("--drag")) return DragCheck.Run(args);
 // Read-only: writes pose trajectories for the death-shot camera check (TrajectoryExport.cs); nothing is replayed.
 var exportAt = Array.IndexOf(args, "--export-trajectories");
 if (exportAt >= 0)

@@ -31,7 +31,8 @@ public readonly record struct KitSkill(int Potency, float Cooldown, int MpCost, 
 ///     skills hits harder, from either side.
 ///   - A skill costs everyone the same share of their own MP (<see cref="EnemySkillMpCost"/>).
 ///   - What sets characters apart is HP. An enemy's tier is how many seconds the player needs to kill it
-///     at reference output; a Normal one has about the player's HP, so it is an even duel.
+///     at reference output; a Normal one has about the player's HP, so it is an even duel. The one
+///     exception: an enemy Boss also deals <see cref="BossDamageFactor"/> times the damage.
 ///   - Level is the game's: a level gap scales an enemy's HP and its damage by what the gap is worth.
 /// </summary>
 public static class CombatBudgetModel
@@ -138,6 +139,18 @@ public static class CombatBudgetModel
     public static EnemyTier ClampTier(int tier) => (EnemyTier)Math.Clamp(tier, 0, Tiers.Length - 1);
 
     public static float SecondsToKill(EnemyTier tier) => Tiers[(int)ClampTier((int)tier)];
+
+    /// <summary>
+    /// Times the damage a Boss-tier enemy deals, on every hit it lands (auto-attacks, skills, extra
+    /// targets, ranged hits). The only exception to "tiers change HP only" (2026-12-13, user decision).
+    /// Allies and the player are never scaled by it, whatever their tier.
+    /// </summary>
+    public const float BossDamageFactor = 2f;
+
+    /// <summary>Times the damage an attacker of this tier deals: <see cref="BossDamageFactor"/> for an
+    /// enemy Boss, 1 for everyone else.</summary>
+    public static float TierDamageFactor(EnemyTier tier, bool isEnemy)
+        => isEnemy && tier == EnemyTier.Boss ? BossDamageFactor : 1f;
 
     public static float ReferenceOutput(bool actionMode) => actionMode ? ActionModeOutput : ClassicOutput;
 

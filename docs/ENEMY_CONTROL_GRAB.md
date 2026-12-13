@@ -83,3 +83,22 @@
 | `Gui/MainWindow.EnemyControl.cs` | Enemy Control 窗口：抓取对行、Pick/Clear、拾取覆盖层、标记 |
 | `Configuration.EnemyControl.cs` | 抓取设置（含手臂姿势）、内置档案、配置去重 |
 | 库 `Ragdoll.Grab.cs` | `CreateGrabConstraint` / `CreateGrabConstraintAt`、伺服 |
+| `Npcs/DragControlMath.cs` | Drag control：屏幕到拖动平面、目标限速与牵绳（纯数学） |
+| `Npcs/DragControlPhysics.cs` | Drag control：对刚体的射线拾取、抓住 / 移动目标 / 放开（无游戏类型） |
+| `Npcs/DragControlController.cs` | Drag control：鼠标下的 ImGui 窗口、标记、日志；生效条件在 `PresentationModule.CreateOverlays`，`PresentationModule.OnDraw` 每帧调用 |
+
+## 5. Drag control（独立勾选框，2026-12-13，待游戏内验证）
+
+用户要求：加 “Drag control”，可以拖动当前所有布娃娃；左键抓；抓哪根骨骼完全自动判定。用户裁决（同日）：它和 Control killer 不该互斥，做成两个可同时打开的开关（附加功能，风险用户自担）。
+
+- **设置**：On death 下拉恢复原样（Nothing / Control killer，存 `EnemyControlControlKiller`）；下面一个勾选框 “Drag control”（`EnemyControlDragControl`，新装关）。同日开发版曾把两者存成一个数字 `EnemyControlOnDeath`（0/1/2，并退役了 `EnemyControlControlKiller`；用户的配置已被那版写成 1），`MigrateEnemyControlOnDeathNumber` 读回：1 → Control killer，2 → Nothing + Drag control，其余 → Nothing，该键退役。检查：`Tests/RagdollReplay --config-migration`。
+- **何时生效**：与 Control killer 同一时刻——战斗判负（`OutcomeDecided(false)`，`BattleModule.BattleLost`）且玩家倒着；直到被救起、Reset / Stop（`ResetWar` 清掉判负）、换区（会停战）。模拟仍在进行（`combatEngine.IsActive`）。开关每帧读，倒地后再勾 / 取消立即生效。两个都开时：凶手照常被接管，同时可以拖。Enemy Control 自己不用鼠标（抓取键是 Y/F/R/C/X/Space 或手柄 Cross，移动 WASD/QE），所以没有按键冲突：左键按下时光标在布娃娃上就抓，否则左键照常归游戏。
+- **能拖谁**：`CorpseModule.GetActiveCorpseRagdolls()`：玩家自己的布娃娃 + 所有正在模拟的敌人 / 队友尸体。
+- **拾取**（`DragControlPicker`）：从镜头过鼠标的射线（`ScreenRay`，以游戏自己的投影为准）对每个布娃娃自己的 BEPU 刚体做精确射线检测（经库的 `ExtensionContext`：胶囊、盒、拟合凸包、网格体都按实际形状），取最近的命中；抓点 = 射线与形状的交点（不是骨骼原点）。人形骨架上的软组织（`j_mune_*`、骨架上额外发现的软组织体）和布料（`j_sk_*`）刚体不参与，射线穿过它们打到后面承重的身体（软弹簧扛不起全身，抓了只会被拉长）；非人形骨架全部刚体都可抓。
+- **抓住**（`DragControlGrab`）：库的 `CreateGrabConstraintAt(骨骼, 交点, 交点)`（抓点固定在该刚体的局部坐标里，身体绕它悬挂、转动），之后每帧 `UpdateGrabTarget`；伺服是库的有限力伺服：力下限 = 全身重量 × 3.5，接近速度上限 4 m/s，弹簧 30 Hz（`ServoMaxSpeed` / `ServoSpringFrequency`，先定的，可调）。关节、重量、地面和其它物体照常作用，不瞬移。
+- **目标怎么跟鼠标**（`DragControlPlane` / `DragControlTarget`，纯数学）：按下时读一次镜头：鼠标处和鼠标右 40 px、下 40 px 三条精确射线；之后鼠标在一个过抓点、垂直于视线的平面上移动目标（针孔相机 + 垂直于视线的平面，屏幕到平面严格仿射，三条射线定全屏）。镜头在拖动中自己动（死亡镜头跟随身体）不会把身体的运动反馈回目标、把它越带越远。目标每秒最多移动 4 m（同 30 份录制：8 m/s 时滚轮一跳把手指、脚甩到最快 11.4 m/s，4 m/s 时 9.0 m/s），且离抓点当前位置不超过 0.8 m（卡住时是拉，不是扯）。滚轮（按住时）把平面沿视线移近 / 移远，每格 8% 距离，最近 0.75 m、最远比按下时远 6 m。
+- **放开**：松开左键即移除约束；身体保留当时的速度（受伺服限速约束）自然落下。
+- **鼠标归属**：只有鼠标在可抓的刚体上时，鼠标下才有一个 48 px 的透明 ImGui 窗口（`NoBringToFrontOnFocus`，总在 ImGui 窗口顺序最底层），所以左键被 ImGui 拿走，游戏不转镜头、不选目标；其它 ImGui 窗口在鼠标上方时它不被悬停，点击归那个窗口。按住期间窗口铺满屏幕，滚轮归拖动。代价：鼠标停在身体上时，右键转镜头和滚轮缩放也被 ImGui 拿走（只在 Drag control 生效期间）。
+- **反馈**：悬停时命中点一个小圆点，按住时抓点一个圆点；无调试叠加层。
+- **日志**：`DragControl: holding '<骨骼>' of your body|another body at (x,y,z), D m along the ray.`、`DragControl: let go of '<骨骼>' (<原因>) after T s; the held point moved M m, top body speed S m/s, target lead up to L m.`
+- **离线检查**：`Tests/RagdollReplay --drag`（README），`--no-drag` 是同帧不抓的基线。2026-12-13，97 份可回放录制（14 份玩家、83 份敌人，全是人形；8 份私有模块录制跳过；非人形骨架离线没有覆盖）：拾取 3104/3104 与逐个刚体的穷举最近一致、命中点都在表面上（胶囊上离半径 ≤0.04 mm）；屏幕到平面 2000 个随机相机最坏 0.08 mm/m；抓手、前臂、头、小腿、骨盆（射线先碰到的是拇指、大腿时就抓那里），鼠标上移 220 px、右移 260 px、滚轮两格：抓点到鼠标点的距离结束时中位 0、最大 7 cm；拖动中最快刚体最大 12.36 m/s（1/97，滚轮一跳时甩动的手指，即库自己的 12 m/s 速度上限；其余 ≤10 m/s；不抓的基线 ≤2.2 m/s），放开后 ≤6.1 m/s，结束时中位 0.02 m/s（基线 0.01）；关节张开（写回姿势里骨骼到最近模拟祖先的距离变化）拖动中中位 1.5 cm、最大 4.9 cm，放开后最大 4.4 cm、结束时最大 0.83 cm（基线全程 ≤0.57 cm）——吊起全身重量时库的关节软约束被拉开的量，与现有抓取同一机制。无非有限值。目标速度 8 m/s、伺服 6 m/s 时最快刚体 11.4 m/s（30 份）；伺服弹簧 15 Hz 时拉不动（抓拇指的那份只移动 4 cm），所以取 4 m/s、30 Hz。

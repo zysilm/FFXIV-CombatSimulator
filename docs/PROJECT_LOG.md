@@ -32,7 +32,7 @@
 
 ### 战斗数值
 
-- 一套数值：玩家、队友、敌人同威力同伤害，技能按自己 MP 池同比例扣蓝；强度档位只管血量（2026-11-13，用户裁决，`47f0a69`）→ [COMBAT_BUDGET_MODEL.md](COMBAT_BUDGET_MODEL.md)。
+- 一套数值：玩家、队友、敌人同威力同伤害，技能按自己 MP 池同比例扣蓝；强度档位管血量，唯一例外是 Boss 档的**敌人**造成的伤害 ×2（2026-11-13，用户裁决，`47f0a69`；Boss ×2 为 2026-12-13 用户裁决）→ [COMBAT_BUDGET_MODEL.md](COMBAT_BUDGET_MODEL.md)。×2 只在 `DamageCalculator.Deal` 一处乘（常量 `CombatBudgetModel.BossDamageFactor = 2f`，按攻击者状态上的 `Tier` 判断），所以普攻、技能、多目标、远程/延后命中全部覆盖；技能、出手节奏、血量、招架/反击规则不变；Boss 档的队友（`IsCompanion`）和玩家不翻倍；无界面选项。所有生成路径（`NpcSpawner` 的 War Generator/配方/任务与副本阵容、`NpcSelector` 的地图敌人）都把档位写进状态。守护：`Tests/CombatBalance` 的配对测试。
 - 伤害按每秒威力计，装备/属性不参与；等级只按与玩家的差距，用“等级价值”曲线放大且不封顶（2026-11-11，`848bf39`、`ef0e0e8`）。
 - 强度下拉默认 Auto（读 `BNpcBase.Rank`）；HP 倍率选项已删（2026-11-11，`697f2bb`）。
 - 配方里的敌人也用同一组强度和等级，不再各自一套（2026-11-11，`83621e9`）。
@@ -180,6 +180,7 @@
 - Enemy Control 只做“控制一个敌人”：附身、移动、镜头跟随、放开、抓住尸体（grab）。Swarm（选中的敌人跟随、爬上尸体踩踏、阵型）已删除，用户用过、效果不好（2026-11-15，用户裁决）；退役键见 `Configuration.cs` 的 `RetiredOptionNames`。
 - 更正（2026-11-21）：2026-11-15 那次（`1e61073`）只该删 Swarm 和 Swarm 踩尸体；手臂姿势覆盖（抓取时手动转动敌人上臂/前臂骨骼）是误删，用户的抓取档案依赖它，已按 `a712651` 原样恢复（设置、档案 13 个字段、界面、运行时），13 个键移出 `RetiredOptionNames`（2026-11-21，用户要求）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §2 第 9 条。误删期间载入并保存过的配置已把档案里的手臂字段丢掉（用户的配置就是这样；2026-10-25 的备份 `CombatSimulator.json.fluids-fix3-20261025-191958.bak` 里还在）。
 - 精确抓取点（anchor）：抓取对两端可在 3D 画面里点模型选点（不做部位列表），存为拥有那块皮肤的骨骼 + 骨骼局部偏移/法线；敌人点的骨骼在别的生物上不存在时退回手/后备骨骼链并丢掉偏移；两点开始时相距远照样用现有拉入；第一版只约束位置；库 0.1.0-beta.4 的 `CreateGrabConstraintAt`（2026-11-15，用户裁决）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §3。没设点的对行为不变。
+- Drag control 是 Enemy Control 窗口里 On death 下拉下面的独立勾选框（`EnemyControlDragControl`），可与 Control killer 同时开（用户裁决：两者不互斥，附加功能风险自担）；On death 下拉仍是 Nothing / Control killer（`EnemyControlControlKiller`）。同日开发版存过的数字 `EnemyControlOnDeath`（0/1/2）迁移回两个开关后退役。Drag control：与 Control killer 同一时刻（判负且玩家倒着）起，鼠标左键拖动任意正在模拟的身体；抓哪根骨骼由射线对刚体实际形状的精确命中决定（人形骨架的软组织、布料刚体被穿过），用库现有的 `CreateGrabConstraintAt` + `UpdateGrabTarget`，库不改（2026-12-13，用户要求，方案由协调者定）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §5。
 - 生成点、岗位、巡逻点都吸到我方能走到的网格块上（从候选点向外逐圈搜，首次进人群最远 96 m，重新进人群 20 m/12 m）。
 
 ### 相机 / 过场镜头（2026-11-15）
@@ -312,6 +313,8 @@
 
 ### 2026-12-13 批次
 
+- [ ] **Enemy Control → Drag control**（工作区改动）→ [ENEMY_CONTROL_GRAB.md](ENEMY_CONTROL_GRAB.md) §5：Effects 页签 → Enemy Control 折叠栏 → 勾 Show Enemy Control GUI → “Enemy Control” 窗口，On death 下拉下面勾 Drag control。On death 应仍是 Control killer（用户配置里现存 `EnemyControlOnDeath: 1`，迁回开关）。两者都开时战败后凶手照常被接管，同时可以拖；倒地后再勾选也立即生效。战败且自己倒地后：① 鼠标移到自己或任意尸体上出现小圆点，按住左键拖动，被点中的部位（手、头、脚……）跟着鼠标走，身体其余部分靠关节跟着、有重量、碰地面；② 按住时滚轮把它拉近 / 推远；③ 松手自然落下，不弹飞、不抽搐；④ 鼠标不在身体上时左键照常（转镜头、选目标），鼠标在插件窗口上时点击归窗口；⑤ 被救起、Reset / Stop、换区后不再能拖。已知代价：Drag control 生效期间鼠标停在身体上时右键转镜头和滚轮缩放也被插件拿走；拖动中死亡镜头自己移动时，身体不再正好在鼠标下（鼠标到拖动平面的换算用的是按下那一刻的镜头，防止跟随镜头把身体越带越远）。日志：`DragControl: holding '…'` / `DragControl: let go of '…' (…) after … s; … top body speed … m/s`。数值先定、可调：伺服 4 m/s、30 Hz，目标 4 m/s、牵绳 0.8 m，滚轮每格 8%。
+- [ ] **Boss 档敌人伤害 ×2**（工作区改动）：副本/讨伐 Fight Only 里的 Boss（`QuestProfiles` 强制 Boss）、War Generator 选 Strength = Boss 的敌人、Auto 下 `BNpcBase.Rank` = 2 的敌人，打人的数字应是同技能普通敌人的两倍；Boss 档队友不变。离线：Boss 职业套路不还手时每 10 s 造成玩家血量的 117%（动作）/ 305%（classic 测试档），镜像 Boss 3 s 击杀玩家（原 7 s）。看难度是否合适。
 - [ ] **Fight Only 两个按钮**（工作区改动）：War Selector 页签 → Fight Only 卡片，原来的一个按钮换成 “Fight on normal map”（普通色）和 “Fight on event map”（红色），没有弹窗；能用事件地图时上方显示红字。606 场全部有事件地图：旧表任务 144 场两种都有、14 场只有事件地图；单人任务副本 9 场两种都有、39 场只有事件地图；副本 301、讨伐 104 只有事件地图。要看：① 两种都有的任务（例：Chasing Shadows、Naadam）分别点两个按钮，落点都站得住，日志 `Scene: Fight Only … map=normal` / `map=event`；② 9 场单人任务副本的事件地图用的是野外锚点的同一坐标（同一套地形），没在游戏里试过；③ Hyperborea 不可用时只剩一个 “Fight Only” 按钮，原地开打（`map=here`）。
 
 - [ ] **玩家攻击在接触时刻结算（工作区改动，`dev/integration`）**：① 近战普攻和技能：敌人掉血、伤害数字、受击动作、火花/顿帧/镜头抖动应在武器碰到的同一刻（按键后 0.38 s），不再是数字先出、火花后到；② 弓/枪/舞者普攻与物理技能：数字、火花、受击和箭插上身体在同一刻（0.6 s + 飞行时间，越远越晚），法系技能仍是 0.38 s；③ 最后一击：现在有火花和镜头抖动，敌人随后倒下（死亡比以前晚 0.38 s 开始）；④ 连按普攻打一个残血敌人：它死后还在路上的那一击不应再跳数字或火花；⑤ 范围技能打一群：各自的数字同时出现；⑥ 挥空（没有目标）只播动作；⑦ 关闭 Combat 页签 → Hit feedback → “Enable hit feedback” 时伤害和技能命中特效也在 0.38 s 出现（以前是按键当帧），只是没有火花/顿帧/抖动；⑧ 0.38 s 是沿用的固定值，若某些职业的动作碰到敌人明显更早或更晚，记下职业和技能（后续可改为读动画时间线）。

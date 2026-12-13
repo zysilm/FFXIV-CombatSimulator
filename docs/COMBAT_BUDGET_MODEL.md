@@ -15,13 +15,22 @@ enemies. This replaces the per-tier damage budget described further down (kept f
   harder, from either side.
 - **MP**: a skill costs everyone the same share of their own pool as it costs the player of theirs
   (`EnemySkillMpCost` = price / 10 000 of the pool). Allies pay MP now too.
-- **Tier = HP only**: an enemy's tier is how long the player needs to kill it (Weak 4 s, Normal 10 s,
-  about the player's HP, Strong 20, Elite 35, Boss 90). It no longer changes how hard it hits.
+- **Tier = HP, and a Boss hits twice as hard**: an enemy's tier is how long the player needs to kill it
+  (Weak 4 s, Normal 10 s, about the player's HP, Strong 20, Elite 35, Boss 90). Below Boss it does not
+  change how hard it hits. Since 2026-12-13 (user decision) an **enemy** in the Boss tier deals
+  `CombatBudgetModel.BossDamageFactor` = 2 times the damage, on every hit: it is applied once, in
+  `DamageCalculator.Deal`, from the attacker's `SimulatedEntityState.Tier`, so auto-attacks, skills,
+  extra targets and ranged/deferred hits are all covered. Its skills, cadence, HP and the guard/counter
+  rules are unchanged. An ally (`IsCompanion`) in the Boss tier and the player are never doubled. No
+  option. The tier reaches the state on every spawn path: `NpcSpawner` (War Generator, profiles, quest
+  and duty rosters, whose bosses `QuestProfiles` forces to Boss) and `NpcSelector` (map enemies), both
+  through `EnemyStrength.ResolveTier`.
 
 Measured with `Tests/CombatBalance` (classic play, 180 000 HP player): a Normal enemy fighting with the
 player's own weaponskill is an even duel (the player wins with 24% HP left; two of them win every time);
-a Boss with that kit kills the player in 7 s. An enemy with a full job kit (big skills on cooldowns) deals
-152% of the player's HP per 10 s if unanswered, an auto-attack-only one 26%. In Action Mode the player's
+a Boss with that kit kills the player in 3 s (7 s before the Boss factor). A Boss hit is 2n or 2n + 1 of
+the identical Normal hit n (the doubling is exact before the floor). An enemy with a full job kit (big skills on cooldowns) deals
+152% of the player's HP per 10 s if unanswered (305% as a Boss), an auto-attack-only one 26%. In Action Mode the player's
 potency is worth a third (they swing every 0.4 s), and so is everyone's: 58% and 12%.
 
 ## Why

@@ -111,6 +111,33 @@ internal static class ConfigMigrationCheck
             Check($"both NPC flags, saved {mode} -> {expectedMode}", NpcMode(both, mode) == expectedMode);
         }
 
+        // Enemy Control: the On death switch (EnemyControlControlKiller) and the Drag control switch (EnemyControlDragControl).
+        // A development build of 2026-12-13 stored both as one number, EnemyControlOnDeath (0/1/2), and retired the switch.
+        void EnemyControlCase(string name, string fields, bool killer, bool drag)
+        {
+            var c = Load(Head + fields + " }");
+            Check(name, c.EnemyControlControlKiller == killer && c.EnemyControlDragControl == drag,
+                $"killer {c.EnemyControlControlKiller}, drag {c.EnemyControlDragControl}");
+        }
+        EnemyControlCase("old switch true -> Control killer, no drag", ", \"EnemyControlControlKiller\": true", true, false);
+        EnemyControlCase("old switch false -> Nothing, no drag", ", \"EnemyControlControlKiller\": false", false, false);
+        EnemyControlCase("number 0 -> Nothing, no drag", ", \"EnemyControlOnDeath\": 0", false, false);
+        EnemyControlCase("number 1 -> Control killer, no drag", ", \"EnemyControlOnDeath\": 1", true, false);
+        EnemyControlCase("number 2 -> Nothing + Drag control", ", \"EnemyControlOnDeath\": 2", false, true);
+        EnemyControlCase("number that is no choice -> Nothing, no drag", ", \"EnemyControlOnDeath\": 7", false, false);
+        EnemyControlCase("both switches on are kept", ", \"EnemyControlControlKiller\": true, \"EnemyControlDragControl\": true", true, true);
+        EnemyControlCase("Drag control alone is kept", ", \"EnemyControlDragControl\": true", false, true);
+        Check("a new install -> Nothing, no drag", !fresh.EnemyControlControlKiller && !fresh.EnemyControlDragControl);
+        var number = Load(Head + ", \"EnemyControlOnDeath\": 1 }");
+        Check("the number's key is gone after the migration", number.PrivateConfigFields?.ContainsKey("EnemyControlOnDeath") != true);
+        var numberResaved = JsonConvert.SerializeObject(number, Formatting.Indented, DalamudSettings);
+        Check("saved again: the two switches, no number",
+            !numberResaved.Contains("EnemyControlOnDeath", StringComparison.Ordinal) &&
+            numberResaved.Contains("\"EnemyControlControlKiller\": true", StringComparison.Ordinal) &&
+            numberResaved.Contains("\"EnemyControlDragControl\": false", StringComparison.Ordinal));
+        var numberAgain = Load(numberResaved);
+        Check("read again: Control killer, no drag", numberAgain.EnemyControlControlKiller && !numberAgain.EnemyControlDragControl);
+
         var at = Array.IndexOf(args, "--config-migration");
         var file = at >= 0 && at + 1 < args.Length ? args[at + 1] : null;
         if (file != null)
@@ -122,7 +149,9 @@ internal static class ConfigMigrationCheck
             new ConfigRagdollSettings(saved).Refresh(host);
             Console.WriteLine($"{Path.GetFileName(file)}: GuidedCollapse {had} -> RagdollDeathGuidance {saved.RagdollDeathGuidance}, " +
                               $"library profile {host.GuidedCollapse.TensionProfile}, Enabled {host.GuidedCollapse.Enabled}; " +
-                              $"old key left: {saved.PrivateConfigFields?.ContainsKey("GuidedCollapse") == true}");
+                              $"old key left: {saved.PrivateConfigFields?.ContainsKey("GuidedCollapse") == true}; " +
+                              $"EnemyControlControlKiller {Newtonsoft.Json.Linq.JObject.Parse(text)["EnemyControlControlKiller"]?.ToString(Formatting.None) ?? "(absent)"} " +
+                              $"-> Control killer {saved.EnemyControlControlKiller}, Drag control {saved.EnemyControlDragControl}");
         }
 
         Console.WriteLine(failures == 0 ? "== config migration: all passed" : $"== config migration: {failures} FAILED");

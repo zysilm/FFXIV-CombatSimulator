@@ -309,7 +309,7 @@ var cases = new (string, Action)[]
                 Check(Within(o.Seconds, reference.Seconds, 0.08f) && MathF.Abs(o.CostShare - reference.CostShare) < 0.05f, $"max HP {hp} changed the fight");
             }
     }),
-    ("one set of numbers: the same potency does the same damage from the player, an ally or an enemy", () => {
+    ("one set of numbers: the same potency does the same damage from the player, an ally or an enemy (an enemy Boss: twice)", () => {
         foreach (var mode in new[] { false, true })
         {
             var calculator = new DamageCalculator(new Random(5)) { IsActionMode = () => mode, PlayerMaxHp = () => 180_000f };
@@ -322,20 +322,23 @@ var cases = new (string, Action)[]
             }
             var player = Mean(new SimulatedEntityState { IsPlayer = true, MaxHp = 180_000 });
             var ally = Mean(new SimulatedEntityState { IsCompanion = true, MaxHp = 400_000 });   // a tougher ally: HP does not change its hits
-            var enemy = Mean(new SimulatedEntityState { MaxHp = 1_500_000, Tier = EnemyTier.Boss });
+            var enemy = Mean(new SimulatedEntityState { MaxHp = 1_500_000, Tier = EnemyTier.Elite });
+            var boss = Mean(new SimulatedEntityState { MaxHp = 1_500_000, Tier = EnemyTier.Boss });
+            var bossAlly = Mean(new SimulatedEntityState { IsCompanion = true, MaxHp = 1_500_000, Tier = EnemyTier.Boss });
             var higher = Mean(new SimulatedEntityState { MaxHp = 180_000, LevelFactor = 2f });
-            Console.WriteLine($"      {(mode ? "action " : "classic")}: 500 potency hits for {player:F0} from the player, {ally:F0} from an ally, {enemy:F0} from a boss, {higher:F0} from an enemy worth twice the player's level");
-            Check(Within((float)ally, (float)player, 0.01f) && Within((float)enemy, (float)player, 0.01f), "the same potency did different damage");
+            Console.WriteLine($"      {(mode ? "action " : "classic")}: 500 potency hits for {player:F0} from the player, {ally:F0} from an ally, {bossAlly:F0} from a Boss-tier ally, {enemy:F0} from an elite, {boss:F0} from a boss, {higher:F0} from an enemy worth twice the player's level");
+            Check(Within((float)ally, (float)player, 0.01f) && Within((float)bossAlly, (float)player, 0.01f) && Within((float)enemy, (float)player, 0.01f), "the same potency did different damage");
+            Check(Within((float)boss, CombatBudgetModel.BossDamageFactor * (float)player, 0.01f), "an enemy boss did not deal the boss factor");
             Check(Within((float)higher, 2f * (float)player, 0.01f), "a level gap did not scale the damage");
         }
     }),
-    ("a tier is HP: every tier takes its intended time to kill", () => {
+    ("a tier is HP: every tier takes its intended time to kill; only a Boss also hits harder", () => {
         foreach (var mode in new[] { true, false })
             foreach (var tier in tiers)
             {
                 var ttk = Average(new Setup(180_000, mode, new[] { ((Func<NpcBehavior>)JobKit, tier) }) { PlayerSkill = meleeSkill, PlayerCanDie = false, MaxSeconds = 400f });
                 var pressure = Average(new Setup(180_000, mode, new[] { ((Func<NpcBehavior>)JobKit, tier) }) { PlayerAttacks = false, PlayerCanDie = false, MaxSeconds = 20f });
-                Console.WriteLine($"      {(mode ? "action " : "classic")} {tier,-6}: killed in {ttk.Seconds,5:F1} s (target {CombatBudgetModel.SecondsToKill(tier),2:F0}); a job kit deals {pressure.CostShare / pressure.Seconds * 10f,5:P0} of the player's HP per 10 s, whatever the tier");
+                Console.WriteLine($"      {(mode ? "action " : "classic")} {tier,-6}: killed in {ttk.Seconds,5:F1} s (target {CombatBudgetModel.SecondsToKill(tier),2:F0}); a job kit deals {pressure.CostShare / pressure.Seconds * 10f,5:P0} of the player's HP per 10 s{(tier == EnemyTier.Boss ? $" (x{CombatBudgetModel.BossDamageFactor:F0}: Boss)" : ", the same below Boss")}");
                 // The bot never misses and opens with a full MP pool, so it may be up to twice as fast; it must not be slower.
                 // Classic play runs out of MP in a long fight, so its long tiers take longer than the reference says.
                 var slowest = CombatBudgetModel.SecondsToKill(tier) * (mode ? 1.1f : 1.8f);
@@ -343,7 +346,57 @@ var cases = new (string, Action)[]
             }
         var weak = Average(new Setup(180_000, false, new[] { ((Func<NpcBehavior>)JobKit, EnemyTier.Weak) }) { PlayerAttacks = false, PlayerCanDie = false, MaxSeconds = 20f });
         var boss = Average(new Setup(180_000, false, new[] { ((Func<NpcBehavior>)JobKit, EnemyTier.Boss) }) { PlayerAttacks = false, PlayerCanDie = false, MaxSeconds = 20f });
-        Check(Within(boss.CostShare, weak.CostShare, 0.1f), "the tier changed how hard an enemy hits");
+        var elite = Average(new Setup(180_000, false, new[] { ((Func<NpcBehavior>)JobKit, EnemyTier.Elite) }) { PlayerAttacks = false, PlayerCanDie = false, MaxSeconds = 20f });
+        Console.WriteLine($"      classic, unanswered for 20 s: weak costs {weak.CostShare:P0}, elite {elite.CostShare:P0}, boss {boss.CostShare:P0} of the player's HP");
+        Check(Within(elite.CostShare, weak.CostShare, 0.1f), "a tier below Boss changed how hard an enemy hits");
+        Check(Within(boss.CostShare, CombatBudgetModel.BossDamageFactor * weak.CostShare, 0.1f), "a boss does not hit twice as hard");
+    }),
+    ("an enemy Boss's hit is exactly twice an otherwise identical Normal hit; allies and the player are untouched", () => {
+        // The same seed for both calculators: the same rolls, so the only difference is the tier.
+        // Doubling is exact in floating point, so the damage before the floor is exactly twice; the
+        // floor makes the shown number 2n or 2n+1 where n is the Normal one.
+        foreach (var mode in new[] { false, true })
+            foreach (var kind in new[] { "enemy", "ally", "player" })
+            {
+                var normalCalc = new DamageCalculator(new Random(11)) { IsActionMode = () => mode, PlayerMaxHp = () => 180_000f };
+                var bossCalc = new DamageCalculator(new Random(11)) { IsActionMode = () => mode, PlayerMaxHp = () => 180_000f };
+                SimulatedEntityState Make(EnemyTier tier) => new()
+                {
+                    IsPlayer = kind == "player", IsCompanion = kind == "ally", MaxHp = 180_000, LevelFactor = 1.37f, Tier = tier,
+                };
+                var normal = Make(EnemyTier.Normal);
+                var bossTier = Make(EnemyTier.Boss);
+                var target = new SimulatedEntityState { MaxHp = 1_000_000_000, IncomingDamageScale = 1.3f };
+                var skill = new ActionData { Potency = 380, DamageType = SimDamageType.Magical };
+                int exact = 0, total = 0;
+                for (var i = 0; i < 5_000; i++)
+                {
+                    int a, b;
+                    switch (i % 3)
+                    {
+                        case 0: a = normalCalc.CalculateNpcAutoAttack(normal, target).Damage; b = bossCalc.CalculateNpcAutoAttack(bossTier, target).Damage; break;
+                        case 1: a = normalCalc.CalculateNpcAutoAttack(normal, target, 260, SimDamageType.Magical).Damage; b = bossCalc.CalculateNpcAutoAttack(bossTier, target, 260, SimDamageType.Magical).Damage; break;
+                        default: a = normalCalc.Calculate(normal, target, skill).Damage; b = bossCalc.Calculate(bossTier, target, skill).Damage; break;
+                    }
+                    total++;
+                    if (kind == "enemy")
+                    {
+                        Check(b == 2 * a || b == 2 * a + 1, $"{kind}: boss {b} is not twice normal {a}");
+                        if (b == 2 * a) exact++;
+                    }
+                    else
+                        Check(a == b, $"{kind}: a Boss tier changed its damage ({a} -> {b})");
+                }
+                Console.WriteLine(kind == "enemy"
+                    ? $"      {(mode ? "action " : "classic")} enemy: {total} paired hits, boss = 2 x normal ({exact}) or 2 x normal + 1 from the floor ({total - exact})"
+                    : $"      {(mode ? "action " : "classic")} {kind}: {total} paired hits, identical with Boss tier");
+            }
+        Check(CombatBudgetModel.TierDamageFactor(EnemyTier.Boss, true) == 2f, "boss factor");
+        foreach (var tier in tiers)
+        {
+            Check(CombatBudgetModel.TierDamageFactor(tier, false) == 1f, $"a {tier} ally is scaled");
+            if (tier != EnemyTier.Boss) Check(CombatBudgetModel.TierDamageFactor(tier, true) == 1f, $"a {tier} enemy is scaled");
+        }
     }),
     ("a bigger kit hits harder, from either side", () => {
         foreach (var mode in new[] { false, true })

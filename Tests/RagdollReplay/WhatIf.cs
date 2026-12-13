@@ -122,7 +122,11 @@ internal static class WhatIf
         f.SetValue(null, f.FieldType == typeof(bool) ? bool.Parse(value) : float.Parse(value, Inv));
     }
 
-    private static string RunOne(string path, string profile, int startPercent, float seconds, bool recordedDt, string folder)
+    /// <summary>--drag (DragCheck.cs): called after every render frame from physics start on, with the controller, the
+    /// target's skeleton (holding the pose the controller just wrote) and the physics seconds so far; false ends the run.</summary>
+    internal static Func<RagdollController, ReplaySkeleton?, float, bool>? AfterFrame;
+
+    internal static string RunOne(string path, string profile, int startPercent, float seconds, bool recordedDt, string folder)
     {
         var source = new ReplaySource(path);
         var header = source.Header;
@@ -275,6 +279,7 @@ internal static class WhatIf
                 {
                     physicsFrames++;
                     if (frame > startFrame) physicsSeconds += dt;
+                    if (AfterFrame != null && !AfterFrame(controller, skeletons.Target, physicsSeconds)) break;
                 }
             }
             if (controller.PhysicsStarted)
