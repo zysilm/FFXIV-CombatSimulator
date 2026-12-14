@@ -178,6 +178,41 @@ public partial class MainWindow
             config.ResetArmorDetachmentDefaults();
     }
 
+    // Choices for an HP line, as DrawDataContainer.EquipmentSlot values; None leaves the line unused.
+    private static readonly int[] ArmorDetachmentHpSlots = { HitStripLines.NoSlot, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+    private static readonly string[] ArmorDetachmentHpSlotLabels =
+    {
+        "None", "Head", "Body", "Hands", "Legs", "Feet", "Earrings", "Necklace", "Bracelets", "Right ring", "Left ring",
+    };
+
+    private void DrawArmorDetachmentByHpSection()
+    {
+        if (!ImGui.CollapsingHeader("Armor Detachment: Activate by HP"))
+            return;
+
+        ArmorDetachmentHpLine(0, () => config.ArmorDetachSlotAt75, v => config.ArmorDetachSlotAt75 = v);
+        ArmorDetachmentHpLine(1, () => config.ArmorDetachSlotAt50, v => config.ArmorDetachSlotAt50 = v);
+        ArmorDetachmentHpLine(2, () => config.ArmorDetachSlotAt25, v => config.ArmorDetachSlotAt25 = v);
+        HelpMarker("Your character only.\n" +
+                   "When your HP drops through a line in a fight, that piece slides off with the armor physics.\n" +
+                   "Several lines at once come off one by one. Each line works once per fight;\n" +
+                   "starting a fight, Reset and a revive arm the lines again.\n" +
+                   "Works on its own, even while \"Detach armor\" is Off. At KO the Armor Detachment\n" +
+                   "settings above take over for the pieces still on.");
+    }
+
+    private void ArmorDetachmentHpLine(int line, Func<int> get, Action<int> set)
+    {
+        var index = Math.Max(0, Array.IndexOf(ArmorDetachmentHpSlots, get()));
+        ImGui.SetNextItemWidth(ArmorDetachmentItemWidth());
+        if (ImGui.Combo($"{HitStripLines.Percents[line]}% HP##armordetachhp{line}", ref index,
+                ArmorDetachmentHpSlotLabels, ArmorDetachmentHpSlotLabels.Length))
+        {
+            set(ArmorDetachmentHpSlots[index]);
+            config.Save();
+        }
+    }
+
     private void DrawArmorDetachmentOthersSection()
     {
         if (!ImGui.CollapsingHeader("Armor Detachment: Allies and Enemies"))

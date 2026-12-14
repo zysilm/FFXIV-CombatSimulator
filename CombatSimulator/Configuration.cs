@@ -143,6 +143,13 @@ public partial class Configuration : IPluginConfiguration
     public bool KoStripAllies { get; set; } = false;
     public bool KoStripEnemies { get; set; } = false;
 
+    // Armor Detachment: Activate by HP (Ragdoll tab), the player only: when your HP first drops through 75% / 50% /
+    // 25% in a fight, that line's piece slides off (Dev.HitStripLines, KoStripController.SlideOffSlot).
+    // DrawDataContainer.EquipmentSlot values; -1 = None. Independent of "Detach armor" and the KO slot ticks.
+    public int ArmorDetachSlotAt75 { get; set; } = Dev.HitStripLines.NoSlot;
+    public int ArmorDetachSlotAt50 { get; set; } = Dev.HitStripLines.NoSlot;
+    public int ArmorDetachSlotAt25 { get; set; } = Dev.HitStripLines.NoSlot;
+
     // Auto-recycle: despawn a physics-dropped piece a fixed time after it settles, rather than letting
     // it linger until reset/zone-change. Off by default — a stale dropped piece surviving into a zone
     // transition is the known crash exposure this exists to reduce.
@@ -227,6 +234,7 @@ public partial class Configuration : IPluginConfiguration
     public bool ShowShortcuts { get; set; } = false;
     public bool ShowProfessionalWindow { get; set; } = false;
     public bool ShowFastCombatToolbar { get; set; } = false;
+    public bool ShowRagdollNowBar { get; set; } = false;
     public bool ShowDefeatRevivePopup { get; set; } = true;
     public string FastCombatRecipeName { get; set; } = "";
 
@@ -268,6 +276,10 @@ public partial class Configuration : IPluginConfiguration
     // When physics takes over from the death animation: index into RagdollTrigger.Labels. 0 waits
     // RagdollActivationDelay seconds; the others find the moment from the animation or the fall.
     public int RagdollTriggerMode { get; set; } = 5; // When the body has stopped moving
+    // Ragdoll tab > Ragdoll Trigger Profiles (2026-12-14): saved death animation mod/option + trigger pairs, and the
+    // one in use (its Id; empty: None, the user's own Penumbra settings). New lists: no migration needed.
+    public List<Animation.RagdollTriggerProfile> RagdollTriggerProfiles { get; set; } = new();
+    public string ActiveRagdollTriggerProfile { get; set; } = "";
     // Extend terrain detection: also build ground collision patches under nearby
     // enemies (not just the death spot) so a victory-sequence grab that drags the
     // body onto an enemy doesn't fall through the floor on release. Costs extra
@@ -608,6 +620,9 @@ public partial class Configuration : IPluginConfiguration
         "KoStripClothHoldPreset",
         // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
         "EnemyControlOnDeath",
+        // A development build's per-hit slot list and its HP lines, replaced by Armor Detachment: Activate by HP
+        // (ArmorDetachSlotAt75/50/25, 2026-12-14); the saved values are dropped.
+        "HitStripOrderEnabled", "HitStripOrder", "HitStripSlotAt75", "HitStripSlotAt50", "HitStripSlotAt25",
         // Enemy skills' "Game omens" area markers and "Outline over omen", removed (2026-12-13, user's decision: the
         // game's omen never lined up with the area). A saved Game omens choice keeps real shapes, i.e. Drawn outlines.
         "EnemyNativeOmenVfx", "EnemyAreaOverlayWithOmen",
@@ -855,6 +870,9 @@ public partial class Configuration : IPluginConfiguration
         nameof(NpcRagdollFineDetail),
         nameof(WeaponBodyMeshContacts),
         nameof(EnableMountRagdoll),
+        nameof(ArmorDetachSlotAt75),
+        nameof(ArmorDetachSlotAt50),
+        nameof(ArmorDetachSlotAt25),
     };
 
     /// <summary>

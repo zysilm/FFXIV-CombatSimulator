@@ -48,7 +48,7 @@ public unsafe partial class DismembermentController
         {
             var scale = Math.Clamp(c.SourceScale.X, .1f, 10f);
             var limit = .08f * scale;
-            if (c.GearKeepModelSlot == 3)
+            if (c.GearKind == GearKind.Lower)
             {
                 limit = float.MaxValue;
                 foreach (var side in new[] { "l", "r" })
@@ -64,14 +64,14 @@ public unsafe partial class DismembermentController
                 if (!float.IsFinite(limit) || limit == float.MaxValue) limit = .15f * scale;
             }
             c.RealAttachment = new RealAttachmentState { SkeletonSignature = signature, Scale = scale, TravelLimit = limit };
-            if (c.GearKeepModelSlot == 1)
+            if (c.GearKind == GearKind.Top)
             {
                 c.RealAttachment.TiltSign = Random.Shared.Next(2) == 0 ? -1f : 1f;
                 c.RealAttachment.TiltPivot = FindBoneIndexByName(source, "j_sebo_b");
                 c.RealAttachment.LeftShoulder = FindBoneIndexByName(source, "j_ude_a_l");
                 c.RealAttachment.RightShoulder = FindBoneIndexByName(source, "j_ude_a_r");
             }
-            if (c.GearKeepModelSlot == 3)
+            if (c.GearKind == GearKind.Lower)
             {
                 var created = c.RealAttachment;
                 created.LeftHip = FindBoneIndexByName(source, "j_asi_a_l");
@@ -89,15 +89,15 @@ public unsafe partial class DismembermentController
             }
         }
         var state = c.RealAttachment;
-        var direction = ResolveGarmentSlipDirection(source, origin, rotation, c.GearKeepModelSlot);
+        var direction = ResolveGarmentSlipDirection(source, origin, rotation, c.GearKind);
         var localDirection = Vector3.Transform(direction, Quaternion.Inverse(rotation));
         var travelLimit = MathF.Min(
-            Math.Clamp(c.GearKeepModelSlot == 3 ? config.KoStripLowerSlideDistance : config.KoStripTopSlideDistance, 0f, 3f)
+            Math.Clamp(c.GearKind == GearKind.Lower ? config.KoStripLowerSlideDistance : config.KoStripTopSlideDistance, 0f, 3f)
                 * state.Scale, state.TravelLimit);
         state.Motion.Advance(attachmentFrameDt, localDirection, WholeGarmentSlide.Drive(direction), travelLimit,
             GarmentSlideSpeedLimit * state.Scale, GarmentSlideBodyFriction, GarmentSlideDamping);
         state.Offset = Vector3.Transform(state.Motion.Offset, rotation);
-        if (c.GearKeepModelSlot == 3)
+        if (c.GearKind == GearKind.Lower)
             state.Waist.Advance(attachmentFrameDt, AttachmentThigh(source, state.LeftHip, state.LeftKnee),
                 AttachmentThigh(source, state.RightHip, state.RightKnee));
 
@@ -134,7 +134,7 @@ public unsafe partial class DismembermentController
             {
                 ref var bone = ref dst->ModelPose.Data[i];
                 bone = src->ModelPose.Data[i];
-                if (c.GearKeepModelSlot != 3) continue;
+                if (c.GearKind != GearKind.Lower) continue;
                 var name = src->Skeleton->Bones[i].Name.String;
                 var mainIndex = name == null ? -1 : FindBoneIndexByName(source, name);
                 if (mainIndex >= 0 && mainIndex < state.WaistWeights.Length)

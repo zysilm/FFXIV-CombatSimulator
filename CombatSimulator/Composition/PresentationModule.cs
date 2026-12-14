@@ -87,6 +87,9 @@ internal sealed class PresentationModule
         mainWindow.ArrowImpacts = arrowImpactController;
         mainWindow.HideResultBanner = warBanner.Hide;
         mainWindow.ArmorDetachment = armorDetachmentController;
+        mainWindow.WaitingRagdollSeconds = m.Corpse.WaitingRagdollSeconds;
+        mainWindow.StartWaitingRagdollNow = m.Corpse.StartWaitingRagdollNow;
+        mainWindow.TriggerProfiles = m.Corpse.TriggerProfiles;
         mainWindow.CutsceneShots = m.Camera.CutsceneShots;
         mainWindow.DuelCameraStatus = () => m.Camera.Duel?.Status ?? "off";
         mainWindow.ForgetDuelDeathShotAngle = () => m.Camera.DeathShots.ForgetAngle();
@@ -183,6 +186,9 @@ internal sealed class PresentationModule
 
         if (config.ShowFastCombatToolbar)
             mainWindow.DrawFastCombatToolbar();
+
+        if (config.ShowRagdollNowBar)
+            mainWindow.DrawRagdollNowBar();
 
         if (config.ShowActiveCamToolbar)
             mainWindow.DrawActiveCamToolbar();

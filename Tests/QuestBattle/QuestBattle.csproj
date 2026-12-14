@@ -4,6 +4,7 @@
   <ItemGroup>
     <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" />
     <Compile Include="../../CombatSimulator/QuestBattleCatalog.cs" /><Compile Include="../../CombatSimulator/QuestMapCatalog.cs" />
+    <Compile Include="../../CombatSimulator/BattleNames.cs" />
     <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
     <!-- The game data checks read the same sheet definitions as the plugin. -->

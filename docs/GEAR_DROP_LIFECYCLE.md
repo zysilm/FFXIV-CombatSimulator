@@ -67,16 +67,32 @@ rig in the controller's own simulation. Log: `GearDrop: clone idx=... lost the b
   `RevertState`. Log: `KoStrip: outfit of 0x... (idx=N) put back: A slot(s), B left as changed since`.
 - A zone change, a logout and unloading the plugin write nothing.
 
-## One slot per hit (2026-12-13)
+## Activate by HP (2026-12-14)
 
-`KoStripController.StripNextOnHit` takes one slot off the player per landed attack, in an order the caller gives
-(a Dev option). The first listed slot that is still worn (`HasEquipmentInSlot`), not being prepared and not already
-removed (`StillRemoved`) goes through the same preparation, commit and record as any other slot, with
-`SpawnGearDrop(slideOff: true)`: a top or lower garment does not wait for the body to rest, and its held segments
-slide off past the feet (slip mode 4, "Slide off"), whatever Hold slip is set to. Accessories drop as usual.
-An attacker's hits closer than 1.0 s apart are one attack (only its first hit counts); two slots are at least
-0.4 s apart. A knockout skips slots already removed and still as left; Detach Now does not skip them.
-Log: `HitStrip: slot Neck (1/3) after hit by …`.
+Ragdoll tab → **Armor Detachment: Activate by HP** (below "Armor Detachment"): three dropdowns, "75% HP", "50% HP",
+"25% HP", each None / Head / Body / Hands / Legs / Feet / Earrings / Necklace / Bracelets / Right ring / Left ring
+(settings `ArmorDetachSlotAt75/50/25`, `DrawDataContainer.EquipmentSlot` values, -1 = None; all None by default).
+The player only. It replaced a development build's per-hit slot list ("Hit strip order", then "Hit strip by HP" in
+the private Dev tab); those keys are retired.
+
+- Decision (`Dev/HitStripLines.cs`, game-free): while a fight runs, the player's HP falling from above a line to at
+  or below it queues that line's piece, once per line per fight. A line counts only if HP was seen above it since
+  the last re-arm, so a fight started or a revive at 30 % leaves 75 % and 50 % dormant until HP has been above them.
+  Healing back above a fired line does not arm it again. Several lines crossed at once come off one at a time,
+  75 → 50 → 25, at least 0.4 s apart; a piece that is not worn or already off is skipped without holding up the next.
+- Re-arm: a fight start (`SimulationStarted`), a combat reset (Reset and Stop), a zone change, and a revive (the
+  player alive again after being down). At KO what is still queued is dropped: the knockout belongs to the normal
+  Armor Detachment, which skips slots already removed and still as left (Detach Now does not skip them).
+- Driver (`Dev/ArmorDetachmentByHp.cs`, ticked after `KoStripController.Tick`, paused with it during an area
+  change) reads `CombatEngine.State.PlayerState` and calls `KoStripController.SlideOffSlot`: the slot goes through
+  the same preparation, commit and record as any other, with `SpawnGearDrop(slideOff: true)` (a top or lower garment
+  does not wait for the body to rest; its held segments slide off past the feet, slip mode 4, whatever Hold slip is
+  set to). Accessories drop as usual. Reset / Stop put the pieces back like any other.
+- Independent of "Detach armor" (it works while that is Off) and of the KO slot ticks: each line names its own piece,
+  as Detach Now works with the trigger Off. The Ragdoll page's "Reset All to Defaults" sets the lines to None.
+- Log: `HitStrip: slot Neck at 48% HP (line 50%)` (or `… skipped: not worn or already off`), then the usual
+  `KoStrip: preparing slot …` / `committed slot …`.
+- Test: `Tests/HitStripLines` (`dotnet run -c Release`, 12 cases).
 
 ## Validation and limits
 
@@ -92,3 +108,40 @@ It requires the local Dalamud development FFXIVClientStructs assembly and a runn
 The Release build succeeds with the five existing CS0618 warnings. The changed native appearance
 bootstrap and end-to-end rendered result still require a reload of the newly built plugin and an
 in-game repeat test; the lifecycle tests do not emulate Glamourer/Penumbra or certify that path.
+
+## What a piece is: by what it covers, not by its slot (2026-12-14)
+
+A dropped piece takes its physics from what its model covers, not from the equipment slot it is worn in
+(`GearCoverage`, `DismembermentController.ClassifyGear`). The visible meshes of the rendered model (enabled
+attributes, skin materials left out) are read with the cloth's decoder; each triangle's area goes to the bones its
+corners are skinned to, summed per body region. Kinds (`GearKind`), checked in this order:
+
+| Kind | Rule (shares of the covered surface) | Path |
+| --- | --- | --- |
+| Top | chest/collar/breasts ≥ 1.5 % and belly + breasts + arms + hips/legs/skirt + hands ≥ 30 % | body-garment cloth rig, hangs and slides (old slot 1) |
+| Hands | hand + fingers ≥ 10 %, with the arm ≥ 60 %, and ≥ 2 fingers (or 1 finger and ≥ 10 % arm) | one cloth piece per side (old slot 2) |
+| Feet | foot + toes ≥ 10 %, hips < 5 %, both sides | one cloth piece per side (old slot 4) |
+| Lower | hips + legs ≥ 35 % | lower-garment cloth rig, hangs and slides (old slot 3) |
+| Hat | head ≥ 50 %, ears < 25 % of it | rigid hat (old slot 0) |
+| Earrings / Necklace / Bracelets / Ring | the rest, by the region carrying most of it | rigid trinket with that trinket's proxy shape (old slots 5–9) |
+
+A piece that covers the torso and a skirt is a Top: a dress, a coat, or a mod that puts a whole outfit in the
+necklace slot (the user's "Miqo'te Armour (Necklace)": chest 24 %, skirt/legs 76 % → Top). The slot remains only to
+name the model kept on the clone, its file (`ModelFileSuffix` for Penumbra isolation) and the item put back. The
+paired split (left/right clones, `HiddenOppositeRootBone`) and hiding skin materials follow the kind
+(`KoStripController.PiecesFor`). A model that cannot be read drops as a small rigid piece at the waist (warning).
+Log: `GearDrop: coverage slot=6 -> Top anchor=j_kosi torso=… bones=[…]`, `KoStrip: preparing slot 10 as Top (1 piece(s))`.
+
+Gloves and boots are cloth now: the per-side rig (forearm+hand, shin+foot) carries the piece and its mesh, the
+hidden side's triangles removed (`KeepVisibleSide`), runs `GarmentMeshConstraints` every frame against the ground
+only (no body capsules, no body surface). Bones the rig does not carry (fingers, toes, a boot shaft, helpers) get
+mobility `PairedClothLimpMobility` = 0.75 (0.95 settled more but stretched edges up to 71 %; 0.75 keeps ≤ 11 %).
+
+Offline checks (`Tests/GearDropLifecycle`, needs `COMBATSIM_PLUGIN_DIR` set to a plugin build for the MDL parser):
+- `coverage-scan c0201` / `c0101`: every vanilla model of the slot against the kind the slot had. 2026-12-14: tops
+  2224/2224 Top, legs 1790/1790 Lower, feet 1124/1126, gloves 1162/1164, hats 2135/2137, earrings 167/169, necklaces,
+  bracelets and rings 100 %. The few others are what they cover (a "glove" model on hips and thighs → Lower, a "hat"
+  on the chest → Necklace, thigh boots with no foot → Lower, an earring skinned only to the head → Hat).
+- `coverage <mdl…>`: classify given files (e.g. a mod's).
+- `cloth-pieces <mdl…>`: 3 s of the production cloth at rest on the ground, rigid vs cloth (bounds height, mean
+  drop, worst edge stretch).

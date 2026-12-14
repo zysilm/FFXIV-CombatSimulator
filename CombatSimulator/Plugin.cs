@@ -126,6 +126,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private WeaponDropController weaponDropController => corpseModule.WeaponDrop;
     private DismembermentController dismembermentController => corpseModule.Dismemberment;
     private Dev.KoStripController armorDetachmentController => corpseModule.ArmorDetachment;
+    private Dev.ArmorDetachmentByHp armorDetachmentByHp => corpseModule.ArmorDetachmentByHp;
     private Effects.ArrowImpactController arrowImpactController => corpseModule.ArrowImpacts;
     private Effects.PlayerWeaponVisibilityController playerWeaponVisibilityController => corpseModule.PlayerWeaponVisibility;
     private IReadOnlyDictionary<nint, RagdollController> npcRagdolls => corpseModule.NpcRagdolls;
@@ -245,6 +246,9 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         combatEvents.SimulationReset += hitFeedbackController.Clear;
         // Super-armor enemies during their telegraph windup (no flinch from player hits).
         combatEngine.IsTargetSuperArmored = telegraphSystem.IsWindingUp;
+        // Armor Detachment: Activate by HP reads the player's HP from the engine.
+        corpseModule.CreateArmorDetachmentByHp();
+        corpseModule.CreateTriggerProfiles();
 
         actorsModule.CreateEnemyControl(keyState, gamepadState, framework);
 
@@ -359,6 +363,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             // across the reset, enemies that are not regenerated). After the despawns above, so nothing is
             // written to an actor that is being removed.
             armorDetachmentController.Reset(restoreOutfits: true);
+            armorDetachmentByHp.Rearm();
         };
 
         combatEvents.EnemyDied = corpseModule.OnNpcDeathRagdoll;
@@ -538,6 +543,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         devExperimental.Dispose();
         corpseModule.MountRagdolls.Dispose();
         enemyControlController.Dispose();
+        armorDetachmentByHp.Dispose();
+        corpseModule.TriggerProfiles.Dispose();
         armorDetachmentController.Dispose();
         ragdollController.Dispose();
         weaponDropController.Dispose();
@@ -853,8 +860,14 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             animationController.Tick(deltaTime);
             // Committing a detachment writes the source's equipment and spawns clones; the game frees actors during an
             // area change while the local player is still there, so it waits (Core.AreaChange).
-            if (!Core.AreaChange.InProgress) armorDetachmentController.Tick(deltaTime);
+            if (!Core.AreaChange.InProgress)
+            {
+                armorDetachmentController.Tick(deltaTime);
+                armorDetachmentByHp.Tick(deltaTime); // the player's HP lines; same pause as the detachment
+            }
             else if (armorDetachmentController.HasWork) Core.AreaChange.NoteSkipped("armour detachment paused");
+            // Ragdoll Trigger Profiles: Penumbra temporary settings + the player's redraw, only at a safe moment.
+            corpseModule.TriggerProfiles.Tick(deltaTime);
 
             // Camera controllers run independently of combat. Submitters tick first,
             // then the coordinator resolves priority and writes the camera once, and
@@ -964,6 +977,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         weaponDropController.RemoveAll();
         dismembermentController.RemoveAll();
         armorDetachmentController.Reset(restoreOutfits: false);
+        armorDetachmentByHp.Rearm();
         npcScaleController.Reset();
         spectatorController.DespawnAll();
         devExperimental.ResetWorldState();
@@ -1016,6 +1030,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             weaponDropController.RemoveAll();
             dismembermentController.RemoveAll();
             armorDetachmentController.Reset(restoreOutfits: false);
+            armorDetachmentByHp.Rearm();
+            corpseModule.TriggerProfiles.OnLoggedOut();
             npcScaleController.Reset();
             spectatorController.DespawnAll();
             devExperimental.ResetWorldState();

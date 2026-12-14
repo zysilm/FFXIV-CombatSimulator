@@ -62,8 +62,13 @@ unsafe class Program
         if (args.Length > 0 && args[0] == "cloth-body") { foreach (var path in args.Skip(1)) Seams.BodyModel(path); return; }
         if (args.Length > 0 && args[0] == "cloth-remesh") { Seams.Remesh(args); return; }
         if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
+        if (args.Length > 0 && args[0] == "coverage") { Seams.CoverageFiles(args.Skip(1)); return; }
+        if (args.Length > 1 && args[0] == "coverage-scan") { foreach (var race in args.Skip(1)) Seams.CoverageScan(race); return; }
+        if (args.Length > 0 && args[0] == "cloth-pieces") { Seams.ClothPieces(args.Skip(1).ToArray()); return; }
+        if (args.Length > 2 && args[0] == "extract") { Seams.Extract(args[1], args.Skip(2)); return; }
         var tests = new (string, Action)[]
         {
+            ("dropped gear is classified by the bones it covers, not by its slot", Seams.CoverageRules),
             ("body skinning and final seam contact", Seams.BodyContact),
             ("torn panels sag, stay attached and settle on contact", Seams.TornCloth),
             ("fully held clothing follows without solver bodies until a release is required", () => {
@@ -111,6 +116,34 @@ unsafe class Program
                 Check(f.Glamour.Removes == 0 && f.Drops.Calls == 12, "unexpected immediate removal or clone count");
                 for (int i = 0; i < 10; i++)
                     Check(f.Drops.Spawns.Count(s => s.Slot == i) == (i is 2 or 4 ? 2 : 1), "wrong piece count");
+                // Ordinary items take the path their slot always had (same kind, bone, skin hiding, sides).
+                var expected = new (int Slot, GearKind Kind, string Bone, string? Hidden)[]
+                {
+                    (0, GearKind.Hat, "j_kao", null), (1, GearKind.Top, "j_kosi", null), (3, GearKind.Lower, "j_asi_b_l", null),
+                    (2, GearKind.Hands, "j_te_l", "j_ude_a_r"), (2, GearKind.Hands, "j_te_r", "j_ude_a_l"),
+                    (4, GearKind.Feet, "j_asi_d_l", "j_asi_a_r"), (4, GearKind.Feet, "j_asi_d_r", "j_asi_a_l"),
+                    (5, GearKind.Earrings, "j_kao", null), (6, GearKind.Necklace, "j_kubi", null),
+                    (7, GearKind.Bracelets, "j_te_l", null), (8, GearKind.Ring, "j_te_r", null), (9, GearKind.Ring, "j_te_l", null),
+                };
+                foreach (var (slot, kind, bone, hidden) in expected)
+                    Check(f.Drops.SpawnKinds.Contains((slot, kind, GearCoverage.IsClothing(kind), hidden)) &&
+                          f.Drops.Spawns.Contains((slot, bone)), $"slot {slot} not dropped as {kind} from {bone}");
+            }),
+            ("a necklace model that covers the torso and a skirt drops as a top", () => {
+                using var f = new Fixture(); f.Config.KoStripBody = false; f.Config.KoStripNeck = true;
+                f.Drops.Covers[6] = new() { ["j_kosi"] = 28, ["j_sebo_b"] = 17, ["j_sebo_c"] = 4, ["j_sk_f_a_l"] = 8,
+                    ["j_sk_f_a_r"] = 8, ["j_sk_b_a_l"] = 7, ["j_sk_b_a_r"] = 7, ["j_asi_a_l"] = 3, ["j_asi_a_r"] = 3 };
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.SpawnKinds.SequenceEqual(new[] { (6, GearKind.Top, true, (string?)null) }) &&
+                      f.Drops.Spawns.SequenceEqual(new[] { (6, "j_kosi") }), "torso-skinned necklace not dropped as a top");
+                Check(f.Log.Lines.Exists(l => l.Contains("as Top")), "no log of the kind");
+            }),
+            ("a glove model in the ring slot drops as a pair of gloves", () => {
+                using var f = new Fixture(); f.Config.KoStripBody = false; f.Config.KoStripRFinger = true;
+                f.Drops.Covers[8] = f.Drops.Covers[2];
+                f.Controller.StripNow(f.Address);
+                Check(f.Drops.SpawnKinds.Count == 2 && f.Drops.SpawnKinds.All(s => s.Slot == 8 && s.Kind == GearKind.Hands && s.HideSkin),
+                      "glove model in an accessory slot not split into two cloth pieces");
             }),
             ("original remains until rendered clone is ready", () => {
                 using var f = new Fixture(); f.Controller.StripNow(f.Address); f.Controller.Tick(.1f);
@@ -428,72 +461,50 @@ unsafe class Program
                 f.Controller.Reset(restoreOutfits: true);
                 Check(f.Worn(f.Actor, DrawDataContainer.EquipmentSlot.Body) == Fixture.PlayerBody && f.Glamour.Restores.Count == 0, "not put back directly");
             }),
-            // One slot per attack on the player, in a given order (StripNextOnHit).
-            ("hits take the listed slots in order, skipping what is not worn", () => {
+            // One slot on request on the player (SlideOffSlot).
+            ("a requested slot slides off, skipping what is not worn or already off", () => {
                 using var f = new Fixture(); f.Glamour.Worn["Neck"] = (3001, 0, 0);
-                var order = new List<int> { 5, 6, 3, 1 }; // Ears (not worn), Neck, Legs, Body
                 f.Drops.Bare.Add(5);
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 6, "necklace not first");
+                Check(!f.Controller.SlideOffSlot(f.Address, 5), "took an empty slot");
+                Check(f.Controller.SlideOffSlot(f.Address, 6), "necklace not taken");
                 Check(f.Drops.Spawns.Count == 1 && f.Drops.Spawns[0] == (6, "j_kubi") && f.Drops.SpawnModes[0].SlideOff,
                     "necklace not dropped as an accessory, or not sliding off");
-                Check(f.Log.Lines.Contains("HitStrip: slot Neck (2/4) after hit by A"), "no log line");
                 f.Commit();
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f) == 3, "legs not second");
+                Check(f.Controller.SlideOffSlot(f.Address, 3), "legs not taken");
                 f.Commit();
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 4f) == 1, "body not third");
-                f.Commit();
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 6f) == -1 && f.Drops.Calls == 3,
-                    "took a slot again once the list was done");
-                Check(f.Glamour.PersistentRemoves == 3, "not removed like a knockout's slots");
+                Check(!f.Controller.SlideOffSlot(f.Address, 6) && f.Drops.Calls == 2, "took a removed slot again");
+                Check(f.Glamour.PersistentRemoves == 2, "not removed like a knockout's slots");
             }),
             ("a slot still coming off is not taken again", () => {
-                using var f = new Fixture(); var order = new List<int> { 1, 3 };
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "body not first");
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 2, "B", 1f) == 3, "legs not next while body loads");
+                using var f = new Fixture();
+                Check(f.Controller.SlideOffSlot(f.Address, 1), "body not taken");
+                Check(!f.Controller.SlideOffSlot(f.Address, 1), "body taken twice while loading");
+                Check(f.Controller.SlideOffSlot(f.Address, 3), "legs not taken while body loads");
                 Check(f.Drops.Spawns.Count(s => s.Slot == 1) == 1, "body prepared twice");
             }),
-            ("a multi-hit attack takes one slot", () => {
-                using var f = new Fixture(); var order = new List<int> { 1, 3, 4 };
-                foreach (var t in new[] { 0f, .3f, .6f, .9f, 1.5f })
-                    f.Controller.StripNextOnHit(f.Address, true, order, 7, "A", t);
-                Check(f.Drops.Spawns.Count == 1, $"one attack took {f.Drops.Spawns.Count} slot(s)");
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 7, "A", 1.5f + KoStripController.HitAttackGapSeconds + .1f) == 3,
-                    "the attacker's next attack took nothing");
-            }),
-            ("hits from several attackers are spaced by the minimum interval", () => {
-                using var f = new Fixture(); var order = new List<int> { 1, 3, 4 };
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "first hit took nothing");
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 2, "B", KoStripController.HitMinIntervalSeconds - .1f) == -1,
-                    "a second attacker's hit inside the interval took a slot");
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 3, "C", KoStripController.HitMinIntervalSeconds + .1f) == 3,
-                    "a hit after the interval took nothing");
-            }),
-            ("off, an empty list or another actor take nothing", () => {
-                using var f = new Fixture(); var order = new List<int> { 1 };
-                Check(f.Controller.StripNextOnHit(f.Address, false, order, 1, "A", 0f) == -1, "took a slot while off");
-                Check(f.Controller.StripNextOnHit(f.Address, true, new List<int>(), 2, "B", 5f) == -1, "empty list took a slot");
-                Check(f.Controller.StripNextOnHit(f.OtherAddress, true, order, 3, "C", 10f) == -1, "took a slot off another actor");
+            ("another actor or an unknown slot take nothing", () => {
+                using var f = new Fixture();
+                Check(!f.Controller.SlideOffSlot(f.OtherAddress, 1), "took a slot off another actor");
+                Check(!f.Controller.SlideOffSlot(f.Address, 42), "took an unknown slot");
                 Check(f.Drops.Calls == 0 && f.Glamour.Calls == 0, "touched anything");
             }),
-            ("a combat reset puts back slots taken on hits", () => {
-                using var f = new Fixture(); var order = new List<int> { 1, 3 };
-                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f); f.Commit();
-                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f); f.Commit();
+            ("a combat reset puts back requested slots", () => {
+                using var f = new Fixture();
+                f.Controller.SlideOffSlot(f.Address, 1); f.Commit();
+                f.Controller.SlideOffSlot(f.Address, 3); f.Commit();
                 f.Controller.Reset(restoreOutfits: true);
                 Check(f.Glamour.Restores.Contains((0, "Body", 2002UL, (byte)7, (byte)9, false)) &&
                       f.Glamour.Restores.Contains((0, "Legs", 2004UL, (byte)3, (byte)0, false)) && f.Glamour.Restores.Count == 2,
-                    "hit-taken slots not put back");
-                // A new fight (its clock starts over) takes them again.
-                Check(f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f) == 1, "nothing taken after the reset");
+                    "requested slots not put back");
+                Check(f.Controller.SlideOffSlot(f.Address, 1), "nothing taken after the reset");
             }),
-            ("a knockout does not take slots already taken on hits", () => {
+            ("a knockout does not take slots already requested", () => {
                 using var f = new Fixture(); f.Config.KoStripLegs = f.Config.KoStripFeet = true;
-                var order = new List<int> { 1, 3 };
-                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 0f); f.Commit();       // body off
-                f.Controller.StripNextOnHit(f.Address, true, order, 1, "A", 2f);                   // legs still loading
+                f.Controller.SlideOffSlot(f.Address, 1); f.Commit();       // body off
+                f.Controller.SlideOffSlot(f.Address, 3);                   // legs still loading
                 f.Controller.StripOnKo(f.Address);
                 Check(f.Drops.Spawns.Count(s => s.Slot == 1) == 1 && f.Drops.Spawns.Count(s => s.Slot == 3) == 1,
-                    "the knockout took a hit-taken slot again");
+                    "the knockout took a requested slot again");
                 Check(f.Drops.SpawnModes.Count(s => s.Slot == 4 && !s.SlideOff) == 2, "the knockout did not take the rest as configured");
                 f.Commit();
                 Check(f.Glamour.PersistentRemoves == 3, "wrong removals");

@@ -43,6 +43,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     private Effects.ArrowImpactController arrowImpactController = null!;
     private DismembermentController dismembermentController = null!;
     private Dev.KoStripController armorDetachmentController = null!;
+    private Dev.ArmorDetachmentByHp armorDetachmentByHp = null!;
     private MountRagdolls mountRagdolls = null!;
 
     // NPC ragdoll controllers (multiple concurrent, persist until sim stop/reset/zone change)
@@ -58,6 +59,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public Effects.ArrowImpactController ArrowImpacts => arrowImpactController;
     public DismembermentController Dismemberment => dismembermentController;
     public Dev.KoStripController ArmorDetachment => armorDetachmentController;
+    /// <summary>Armor Detachment: Activate by HP (the player's HP lines).</summary>
+    public Dev.ArmorDetachmentByHp ArmorDetachmentByHp => armorDetachmentByHp;
     /// <summary>Mounted death: the player's mount ragdolls (Ragdoll tab > Mounts & NPCs).</summary>
     public MountRagdolls MountRagdolls => mountRagdolls;
     /// <summary>The NPC ragdolls kept, by character address (the FrameCost line counts them).</summary>
@@ -128,6 +131,60 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
         armorDetachmentController.RagdollPhysicsStarted = address =>
             dismembermentController.RagdollFor?.Invoke(address)?.PhysicsStarted == true;
     }
+
+    // Ragdoll Trigger > "Now": the bodies waiting for their fixed delay, found again on every ask.
+    private readonly List<(bool Player, float Waited)> waitingRagdolls = new();
+    private readonly List<RagdollController> waitingRagdollControllers = new();
+
+    private int FindWaitingRagdoll()
+    {
+        waitingRagdolls.Clear();
+        waitingRagdollControllers.Clear();
+        if (RagdollStartNow.IsWaiting(ragdollController, out var waited))
+        {
+            waitingRagdolls.Add((true, waited));
+            waitingRagdollControllers.Add(ragdollController);
+        }
+        foreach (var controller in npcRagdolls.Values)
+        {
+            if (!RagdollStartNow.IsWaiting(controller, out waited)) continue;
+            waitingRagdolls.Add((false, waited));
+            waitingRagdollControllers.Add(controller);
+        }
+        return RagdollStartNow.Choose(waitingRagdolls);
+    }
+
+    /// <summary>Seconds the body "Now" would start has waited since its death (the player's first, else the most
+    /// recent death), or null when no ragdoll waits for a fixed delay.</summary>
+    public float? WaitingRagdollSeconds()
+    {
+        var index = FindWaitingRagdoll();
+        return index < 0 ? null : waitingRagdolls[index].Waited;
+    }
+
+    /// <summary>Starts that body's ragdoll now, by its normal start on its next frame; the seconds it waited, or null.</summary>
+    public float? StartWaitingRagdollNow()
+    {
+        var index = FindWaitingRagdoll();
+        if (index < 0) return null;
+        var controller = waitingRagdollControllers[index];
+        var waited = waitingRagdolls[index].Waited;
+        if (!RagdollStartNow.Start(controller)) return null;
+        log.Info($"Ragdoll: started now on 0x{controller.TargetCharacterAddress:X} " +
+                 $"({(waitingRagdolls[index].Player ? "player's ragdoll" : "ally/enemy")}) after waiting {waited:F2}s");
+        return waited;
+    }
+
+    /// <summary>Armor Detachment: Activate by HP. After the combat engine: it reads the player's HP.</summary>
+    public void CreateArmorDetachmentByHp()
+        => armorDetachmentByHp = new Dev.ArmorDetachmentByHp(m.Config, armorDetachmentController, combatEngine, log);
+
+    /// <summary>Ragdoll tab > Ragdoll Trigger Profiles. After the combat engine and the armour detachment.</summary>
+    public RagdollTriggerProfileController TriggerProfiles { get; private set; } = null!;
+
+    public void CreateTriggerProfiles()
+        => TriggerProfiles = new RagdollTriggerProfileController(m.Config, dismembermentController,
+            armorDetachmentController, combatEngine, log);
 
     public void OnNpcDeathRagdoll(nint address)
     {

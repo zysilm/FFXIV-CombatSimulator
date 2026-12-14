@@ -18,6 +18,7 @@
     <Compile Include="../../CombatSimulator/Animation/GarmentRemesh.cs" Link="Production/GarmentRemesh.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentMeshConstraints.cs" Link="Production/GarmentMeshConstraints.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentBodySurface.cs" Link="Production/GarmentBodySurface.cs" />
+    <Compile Include="../../CombatSimulator/Animation/GearCoverage.cs" Link="Production/GearCoverage.cs" />
     <Compile Include="../RagdollHullFit/Skeleton.cs" Link="Shared/Skeleton.cs" />
     <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>
     <Reference Include="InteropGenerator.Runtime"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/InteropGenerator.Runtime.dll</HintPath></Reference>

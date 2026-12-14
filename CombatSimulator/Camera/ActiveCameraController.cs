@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Numerics;
 using System.Runtime.InteropServices;
+using System.Threading;
 using Dalamud.Hooking;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
@@ -53,6 +54,12 @@ public unsafe class ActiveCameraController : IDisposable
 
     /// <summary>True while <see cref="PoseOverride"/> may move the eye close to a character: models are kept drawn.</summary>
     public Func<bool>? PoseOverrideActive { get; set; }
+
+    /// <summary>True while camera mode Directed is selected and a simulation runs: every character except the local
+    /// player (and their mount) is kept drawn through the same ShouldDrawGameObject gate the pose hand-over uses. The
+    /// game hides a character once the camera comes inside its own radius, so a large monster vanished as soon as the
+    /// over-the-shoulder camera came near it; the player keeps the game's own close-camera fade in this mode.</summary>
+    public Func<bool>? KeepOthersDrawn { get; set; }
     // Hypostasis-known signature for Camera::SetCameraLookAt — getCameraPosition lives at vtable[setLookAtIdx + 1]
     private const string SetCameraLookAtSig = "40 53 48 83 EC 30 44 8B 89 ?? ?? ?? ?? 48 8B DA";
 
@@ -72,6 +79,12 @@ public unsafe class ActiveCameraController : IDisposable
     // True while keep-visible is wanted: the detour answers true. While the hook is on only for an observer
     // (ShouldDrawObserveRequested) it answers what the game's own function answers.
     private volatile bool shouldDrawForceTrue;
+    // True while every character but the local player and their mount is kept drawn (KeepOthersDrawn); those two game
+    // objects get the game's own answer. Refreshed every frame on the framework thread.
+    private volatile bool shouldDrawForceOthers;
+    private nint shouldDrawOwnPlayer;
+    private nint shouldDrawOwnMount;
+    private string keepVisibleState = "off";
 
     /// <summary>Read-only diagnostic (Camera/MountProbe.cs): told every ShouldDrawGameObject call the detour sees, as
     /// (game object, the answer returned, true when the answer was the forced keep-visible one). Must not throw.</summary>
@@ -181,7 +194,22 @@ public unsafe class ActiveCameraController : IDisposable
             return true;
         }
 
-        // On only for the mount probe: the game's own answer, unchanged.
+        // Directed camera: every character but the player and their mount.
+        if (shouldDrawForceOthers && gameObject != null)
+        {
+            var address = (nint)gameObject;
+            if (address != Volatile.Read(ref shouldDrawOwnPlayer) && address != Volatile.Read(ref shouldDrawOwnMount))
+            {
+                if (ShouldDrawObserver is { } othersObserver)
+                {
+                    try { othersObserver(address, true, true); }
+                    catch { }
+                }
+                return true;
+            }
+        }
+
+        // The game's own answer, unchanged (the player and their mount under the Directed camera; the mount probe).
         var result = shouldDrawHook!.Original(thisPtr, gameObject, sceneCameraPos, lookAtVector);
         if (ShouldDrawObserver is { } observer)
         {
@@ -403,6 +431,27 @@ public unsafe class ActiveCameraController : IDisposable
         return pos;
     }
 
+    /// <summary>The local player's game object and their mount's, left to the game's own answer by the Directed
+    /// keep-visible gate (zero for none).</summary>
+    private void UpdateOwnObjects()
+    {
+        nint player = nint.Zero, mount = nint.Zero;
+        try
+        {
+            if (CombatSimulator.Core.Services.ObjectTable.LocalPlayer is { } local && local.Address != nint.Zero)
+            {
+                player = local.Address;
+                var character = (FFXIVClientStructs.FFXIV.Client.Game.Character.Character*)local.Address;
+                mount = (nint)character->Mount.MountObject;
+            }
+        }
+        catch
+        {
+        }
+        Volatile.Write(ref shouldDrawOwnPlayer, player);
+        Volatile.Write(ref shouldDrawOwnMount, mount);
+    }
+
     /// <summary>
     /// Called each frame. Manages collision patch and vertical angle lock.
     /// </summary>
@@ -425,11 +474,22 @@ public unsafe class ActiveCameraController : IDisposable
         // mount (CullingBoundsKeepVisible).
         bool wantPreventFade = (IsActive && config.ActiveCameraPreventFade) || (PoseOverrideActive?.Invoke() ?? false);
         bool keepVisible = wantPreventFade || (RiderRagdollActive?.Invoke() ?? false);
+        // Camera mode Directed during a simulation: the same gate for every character but the player and their mount.
+        bool keepOthers = !keepVisible && (KeepOthersDrawn?.Invoke() ?? false);
+        if (keepOthers) UpdateOwnObjects();
         KeepVisibleWanted = keepVisible;
         shouldDrawForceTrue = keepVisible;
+        shouldDrawForceOthers = keepOthers;
         UpdateCullingBounds(keepVisible);
+        var keepState = keepVisible ? "every character"
+            : keepOthers ? "every character but the player and their mount (Directed)" : "off";
+        if (keepState != keepVisibleState)
+        {
+            log.Info($"ActiveCamera: keep-visible {keepVisibleState} -> {keepState} (camera owner {owner})");
+            keepVisibleState = keepState;
+        }
         // The mount probe keeps the hook on as a pass-through (the game's own answer) while it observes.
-        bool wantHook = keepVisible || ShouldDrawObserveRequested;
+        bool wantHook = keepVisible || keepOthers || ShouldDrawObserveRequested;
         if (wantHook && !shouldDrawHookActive && shouldDrawHook != null)
         {
             shouldDrawHook.Enable();

@@ -70,10 +70,28 @@ namespace CombatSimulator.Animation
         public bool SourceUnchanged = true, Detachable = true, Equipped = true;
         // Model slots that render nothing (in addition to Equipped = false for all).
         public readonly HashSet<int> Bare = new();
-        internal GearDropOperation? SpawnGearDrop(nint address, string bone, int slot, string? state, bool hideSkin,
-            string? hiddenOppositeRootBone, bool slideOff = false)
+        internal readonly List<(int Slot, GearKind Kind, bool HideSkin, string? Hidden)> SpawnKinds = new();
+        // What each model slot's mesh covers. Defaults are the skin weights of ordinary items of that slot;
+        // a test replaces one (e.g. a necklace model that is really a top with a skirt).
+        internal readonly Dictionary<int, Dictionary<string, float>> Covers = new()
+        {
+            [0] = new() { ["j_kao"] = 1 },
+            [1] = new() { ["j_sebo_b"] = 3, ["j_sebo_c"] = 2, ["j_ude_a_l"] = 1, ["j_ude_a_r"] = 1, ["j_kosi"] = 1 },
+            [2] = new() { ["j_te_l"] = 3, ["j_te_r"] = 3, ["j_hito_a_l"] = 1, ["j_hito_a_r"] = 1, ["j_naka_a_l"] = 1, ["j_naka_a_r"] = 1, ["j_oya_a_l"] = 1, ["j_oya_a_r"] = 1 },
+            [3] = new() { ["j_kosi"] = 2, ["j_asi_a_l"] = 2, ["j_asi_a_r"] = 2, ["j_asi_c_l"] = 1, ["j_asi_c_r"] = 1 },
+            [4] = new() { ["j_asi_d_l"] = 2, ["j_asi_d_r"] = 2, ["j_asi_e_l"] = 1, ["j_asi_e_r"] = 1 },
+            [5] = new() { ["j_mimi_l"] = 1, ["j_mimi_r"] = 1 },
+            [6] = new() { ["j_kubi"] = 2, ["j_sebo_c"] = 1 },
+            [7] = new() { ["j_te_l"] = 1, ["j_te_r"] = 1, ["j_ude_b_l"] = 1, ["j_ude_b_r"] = 1 },
+            [8] = new() { ["j_kusu_a_r"] = 1 },
+            [9] = new() { ["j_kusu_a_l"] = 1 },
+        };
+        internal GearCoverage.Result ClassifyGear(nint address, int modelSlot) => GearCoverage.Classify(Covers[modelSlot]);
+        internal GearDropOperation? SpawnGearDrop(nint address, string bone, int slot, GearKind kind, string? state,
+            bool hideSkin, string? hiddenOppositeRootBone, bool slideOff = false)
         {
             Spawns.Add((slot, bone));
+            SpawnKinds.Add((slot, kind, hideSkin, hiddenOppositeRootBone));
             SpawnModes.Add((slot, slideOff));
             if (++Calls == FailCall) return null;
             var operation = new GearDropOperation(); Operations.Add(operation); return operation;

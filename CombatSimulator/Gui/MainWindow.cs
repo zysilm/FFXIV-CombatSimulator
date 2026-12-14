@@ -42,6 +42,10 @@ public partial class MainWindow : IDisposable
     private readonly VNavmeshIpc vnavmeshIpc;
     private readonly AnimationController animationController;
     private readonly RagdollController ragdollController;
+    /// <summary>Ragdoll Trigger > "Now": seconds the waiting body has waited (null: none waits for a fixed delay),
+    /// and starting it (the seconds it waited, or null).</summary>
+    public Func<float?>? WaitingRagdollSeconds { get; set; }
+    public Func<float?>? StartWaitingRagdollNow { get; set; }
     private readonly DismembermentController dismembermentController;
     private readonly ActiveCameraController activeCameraController;
     private readonly DynamicCameraController dynamicCameraController;
@@ -412,6 +416,7 @@ public partial class MainWindow : IDisposable
                 DrawRagdollSection();
                 DrawNpcCollisionSection();
                 DrawArmorDetachmentEntrySection();
+                DrawArmorDetachmentByHpSection();
                 DrawArmorDetachmentOthersSection();
                 ImGui.Separator();
                 if (ImGui.Button("Reset All to Defaults##ragdollpage"))
@@ -3025,6 +3030,16 @@ public partial class MainWindow : IDisposable
 
             DrawFastToolbarToggle();
 
+            var showRagdollNowBar = config.ShowRagdollNowBar;
+            if (ImGui.Checkbox("Show Ragdoll Now Bar", ref showRagdollNowBar))
+            {
+                config.ShowRagdollNowBar = showRagdollNowBar;
+                config.Save();
+            }
+            HelpMarker("Show a small floating bar with the ragdoll \"Now\" button: it starts a body that is waiting for\n" +
+                       "its fixed delay and keeps the time it waited as the delay. Works when Ragdoll starts is\n" +
+                       "\"After a fixed delay\" (Ragdoll tab > Ragdoll Trigger).");
+
             var showDefeatPopup = config.ShowDefeatRevivePopup;
             if (ImGui.Checkbox("Show Defeat Revive Popup", ref showDefeatPopup))
             {
@@ -3253,8 +3268,11 @@ public partial class MainWindow : IDisposable
                         config.Save();
                     }
                     ImGui.SameLine();
+                    DrawRagdollNowButton("Now##ragdoll_delay_now");
+                    ImGui.SameLine();
                     ImGui.TextUnformatted("Activation Delay (s)");
                     HelpMarker("Seconds after death before ragdoll physics take over.");
+                    DrawRagdollNowKeptHint();
                 }
 
                 var guidance = Math.Max(0, Array.IndexOf(RagdollDeathGuidances.DropdownOrder, config.RagdollDeathGuidance));
@@ -3272,6 +3290,8 @@ public partial class MainWindow : IDisposable
                 ImGui.Unindent();
             }
         }
+
+        DrawRagdollTriggerProfilesSection();
 
         // The rest of the ragdoll settings live in sibling headers — one giant "Ragdoll"
         // header had accreted five unrelated groups and become unscannable.
@@ -3559,6 +3579,53 @@ public partial class MainWindow : IDisposable
             config.Save();
         }
         HelpMarker("When you die while mounted, your mount falls as a ragdoll and you come off it. Needs Enable Ragdoll.");
+    }
+
+    /// <summary>
+    /// The ragdoll "Now" button (Ragdoll tab > Ragdoll Trigger, and the Ragdoll Now bar): starts the body waiting for
+    /// its fixed delay and keeps the time it waited as Activation Delay. Disabled when nothing waits, or when
+    /// "Ragdoll starts" is not "After a fixed delay".
+    /// </summary>
+    private void DrawRagdollNowButton(string label, Vector2 size = default)
+    {
+        var fixedDelay = config.RagdollTriggerMode == (int)RagdollTriggerMode.FixedDelay;
+        ImGui.BeginDisabled(!fixedDelay || WaitingRagdollSeconds?.Invoke() == null);
+        if (ImGui.Button(label, size) && StartWaitingRagdollNow?.Invoke() is { } waited)
+        {
+            config.RagdollActivationDelay = RagdollStartNow.DelayFor(waited, RagdollTrigger.MaximumWait);
+            config.Save();
+            ragdollNowKeptAt = DateTime.UtcNow;
+        }
+        ImGui.EndDisabled();
+        if (ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled))
+            ImGui.SetTooltip("Start the ragdoll now on a body that is waiting for its delay,\n" +
+                             "and keep the time it waited as the delay.\n" +
+                             "Your character first, otherwise the most recent death." +
+                             (fixedDelay ? "" : "\nNeeds Ragdoll starts: After a fixed delay (Ragdoll tab > Ragdoll Trigger)."));
+    }
+
+    /// <summary>Settings > "Show Ragdoll Now Bar": a slim floating bar holding only the ragdoll "Now" button.</summary>
+    public void DrawRagdollNowBar()
+    {
+        using var toolbarStyle = PushCompactToolbarStyle();
+        var show = config.ShowRagdollNowBar;
+        var visible = ImGui.Begin("Ragdoll Now", ref show,
+            ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse | ImGuiWindowFlags.AlwaysAutoResize);
+        if (config.ShowRagdollNowBar != show)
+        {
+            config.ShowRagdollNowBar = show;
+            config.Save();
+        }
+        if (!visible)
+        {
+            ImGui.End();
+            return;
+        }
+        RestoreToolbarFontScale();
+
+        DrawRagdollNowButton("Now##ragdoll_now_bar", new Vector2(70, 0));
+
+        ImGui.End();
     }
 
     public void DrawShortcutsBar()

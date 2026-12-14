@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
+using CombatSimulator.Camera;
 using CombatSimulator.Simulation;
 using Dalamud.Bindings.ImGui;
 using Dalamud.Plugin.Services;
@@ -19,7 +20,9 @@ namespace CombatSimulator.Gui;
 /// the player, is much larger than the rest of the battle's, so the player's own fight reads at a
 /// glance in a crowd. Drawn by the plugin itself, since the game's own flytext does not show for
 /// client-side actors. A hit that carries a word (<see cref="DamageResult.Label"/>: a counter) has it over the
-/// number, slanted, as wide as the number and a third of its height, one unit with it.
+/// number, slanted, as wide as the number and a third of its height, one unit with it. A camera close enough to
+/// put the float point out of the frame (the duel camera) slides the number back onto the screen near its actor,
+/// and sizes are capped against the screen (<see cref="DamageNumberLayout"/>).
 /// </summary>
 public sealed unsafe class DamageNumberOverlay
 {
@@ -116,7 +119,10 @@ public sealed unsafe class DamageNumberOverlay
         var now = (float)clock.Elapsed.TotalSeconds;
         var drawList = ImGui.GetBackgroundDrawList();
         var font = ImGui.GetFont();
+        var fontSize = ImGui.GetFontSize();
         var shadow = new Vector4(0f, 0f, 0f, 0.8f);
+        var viewport = ImGui.GetMainViewport();
+        var camera = GameCameraView.TryRead(out var view) ? view.Position : (Vector3?)null;
 
         for (var i = numbers.Count - 1; i >= 0; i--)
         {
@@ -129,18 +135,25 @@ public sealed unsafe class DamageNumberOverlay
             }
 
             var t = age / LifeSeconds;
+            var rise = 1f - (1f - t) * (1f - t);
             // The actor may have moved (or fallen): follow it while it is there.
             var head = TryHead(n.Address, out var live) ? live : n.Anchor;
-            var world = head + new Vector3(0f, RiseMeters * (1f - (1f - t) * (1f - t)) - n.Lower, 0f);
-            if (!gameGui.WorldToScreen(world, out var screen))
-                continue;
+            var world = head + new Vector3(0f, RiseMeters * rise - n.Lower, 0f);
 
-            // Pop in, hold, fade out.
+            // Pop in, hold, fade out. A principal number shrinks a little when the camera is right on it, and no
+            // number grows past a share of the screen (DamageNumberLayout).
             var pop = t < 0.12f ? 1f + 0.35f * (1f - t / 0.12f) : 1f;
             var alpha = t < 0.7f ? 1f : 1f - (t - 0.7f) / 0.3f;
-            var size = ImGui.GetFontSize() * n.Scale * pop;
-            var extent = ImGui.CalcTextSize(n.Text) * (n.Scale * pop);
-            var pos = screen + new Vector2(n.Drift * 28f - extent.X / 2f, -extent.Y / 2f);
+            var distance = camera is { } eye ? Vector3.Distance(eye, world) : float.PositiveInfinity;
+            var size = DamageNumberLayout.FontSize(fontSize * n.Scale * pop, n.Own, distance, viewport.Size.Y);
+            var extent = ImGui.CalcTextSize(n.Text) * (size / fontSize);
+            var labelHeight = n.Label != null ? MathF.Max(8f, size * LabelHeightShare) - size * LabelOverlap : 0f;
+
+            // Kept on screen when a close camera puts the float point above the frame or behind the camera.
+            var number = Project(world);
+            var body = Project(head - new Vector3(0f, BodyBelowHead, 0f));
+            if (!DamageNumberLayout.Place(number, body, extent, labelHeight, n.Drift, rise, viewport.Pos, viewport.Size, out var pos))
+                continue;
 
             var shadowColor = ImGui.ColorConvertFloat4ToU32(shadow with { W = shadow.W * alpha });
             var color = ImGui.ColorConvertFloat4ToU32(n.Color with { W = alpha });
@@ -224,6 +237,17 @@ public sealed unsafe class DamageNumberOverlay
             var x = pos.X + (v.Pos.X - pos.X) * squeeze + MathF.Round(i / 4 * gap);
             v.Pos = new Vector2(x + (bottom - v.Pos.Y) * LabelSlant - lean + offset.X, v.Pos.Y + offset.Y);
         }
+    }
+
+    // The actor's upper body under its anchor (0.3 m over the head's top): where a number goes when its own point
+    // is behind the camera, and what must be in the frame for it to be drawn at all.
+    private const float BodyBelowHead = 0.8f;
+
+    private DamageNumberLayout.Projected Project(Vector3 world)
+    {
+        // The two-out overload fills the position off screen too; false only behind the camera.
+        var inFront = gameGui.WorldToScreen(world, out var screen, out var inView);
+        return new DamageNumberLayout.Projected(screen, inFront, inView);
     }
 
     private static bool TryHead(nint address, out Vector3 head)

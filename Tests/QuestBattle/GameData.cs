@@ -122,6 +122,44 @@ internal static class GameData
             if (QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) is var id and not 0)
                 counts[QuestCategory.Classify(quests.GetRow(id))]++;
         Check(counts[0] == 0 && counts.Skip(1).All(c => c > 0), "empty category");
+
+        // Shown names come from the sheets by row id. English shows exactly the catalogue's
+        // literals; Japanese resolves every title and every character.
+        BattleNames Names(Lumina.Data.Language l) => BattleNames.Build(QuestRosterMap.Profiles,
+            game.GetExcelSheet<Quest>(l)!, game.GetExcelSheet<QuestBattle>(l)!, game.GetExcelSheet<ContentFinderCondition>(l)!,
+            game.GetExcelSheet<BNpcName>(l)!, game.GetExcelSheet<ENpcResident>(l)!);
+        var english = Names(Lumina.Data.Language.English);
+        var japanese = Names(Lumina.Data.Language.Japanese);
+        int shownActors = 0;
+        foreach (var roster in QuestRosterMap.Profiles)
+        {
+            Check(english.Title(roster) == roster.Title, $"{roster.Title}: English title shows '{english.Title(roster)}'");
+            var ja = japanese.Title(roster);
+            Check(ja.Length > 0 && ja != roster.Title, $"{roster.Title}: Japanese title '{ja}'");
+            foreach (var actor in roster.Enemies.Concat(roster.Allies))
+            {
+                shownActors++;
+                Check(english.Actor(actor) == actor.Name, $"{roster.Title}: {actor.Name} shows '{english.Actor(actor)}' in English");
+                var name = japanese.Actor(actor);
+                Check(name.Length > 0 && name != actor.Name, $"{roster.Title}: {actor.Name} has no Japanese name");
+            }
+        }
+        var room = DutyBattle.Intermediate[0].Roster;
+        Console.WriteLine($"  Japanese: {japanese.Title(QuestRosterMap.All[0])} / {japanese.Title(room)} / {japanese.Actors(QuestRosterMap.All[0].Allies, ", ")}");
+        Check(japanese.Title(room).Contains(" - Boss 1: ") && japanese.Title(room).StartsWith(japanese.Title(DutyBattle.All.Single(d => d.Instance == DutyBattle.Intermediate[0].Instance).Roster)),
+            "boss room title");
+        // Filter labels and the death emote, read by row id.
+        Check(game.GetExcelSheet<Addon>(Lumina.Data.Language.English)!.GetRow(13357).Text.ExtractText() == "Main Scenario" &&
+            game.GetExcelSheet<Addon>(Lumina.Data.Language.Japanese)!.GetRow(13357).Text.ExtractText().Length > 0 &&
+            game.GetExcelSheet<JournalSection>(Lumina.Data.Language.Japanese)!.GetRow(3).Name.ExtractText().Length > 0 &&
+            game.GetExcelSheet<ExVersion>(Lumina.Data.Language.English)!.Select(v => v.Name.ExtractText()).Take(6)
+                .SequenceEqual(new[] { "A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail" }),
+            "filter label rows moved");
+        var playDead = game.GetExcelSheet<Emote>(Lumina.Data.Language.English)!.GetRow(143);
+        Check(playDead.Name.ExtractText() == "Play Dead" &&
+            playDead.ActionTimeline[0].Value.Key.ExtractText() == "emote/loop_emot07_loop" &&
+            playDead.ActionTimeline[1].Value.Key.ExtractText() == "emote/loop_emot07_start", "Play Dead emote row moved");
+        Console.WriteLine($"  Shown names: {QuestRosterMap.Profiles.Length} titles and {shownActors} characters, English unchanged, Japanese all resolved.");
         Console.WriteLine($"Passed {checks} game data checks: {added.Length} added battles, " +
             string.Join(", ", QuestCategory.Names.Skip(1).Select((n, i) => $"{n} {counts[i + 1]}")) + ".");
     }

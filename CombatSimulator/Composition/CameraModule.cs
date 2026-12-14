@@ -65,6 +65,11 @@ internal sealed unsafe class CameraModule
             boneTransformService, log);
         dynamicCameraController.GetCurrentOwner = () => cameraModeCoordinator.CurrentOwner;
         gameCameraUpdateHook.PreCameraUpdate = _ => activeCameraController.UpdateCollisionPolicy();
+        // Camera mode Directed while a simulation runs (as the duel camera, which runs only then): characters near the
+        // camera stay drawn; the player and their mount keep the game's close-camera fade. Not tied to the combat
+        // framing owning the camera: with "combat framing" off, Directed never claims the coordinator.
+        activeCameraController.KeepOthersDrawn = () =>
+            m.Config.EnableDynamicCamera && !m.Config.EnableActiveCamera && combatEngine.IsActive;
     }
 
     /// <summary>

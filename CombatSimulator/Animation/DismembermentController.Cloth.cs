@@ -199,8 +199,11 @@ public unsafe partial class DismembermentController
         Span<GarmentMeshConstraints.Capsule> body = stackalloc GarmentMeshConstraints.Capsule[rig.Bodies.Count];
         int count=0;
         // The capsules of the ragdoll that hosts the rig, else of the ragdoll driving the body the garment
-        // follows (the player's, an ally's or an enemy's own).
-        var ragdoll = c.GearRagdollRig != null ? PlayerRagdollController
+        // follows (the player's, an ally's or an enemy's own). A glove or a boot comes off the body at once:
+        // it only meets the ground (its rig bodies collide with the body).
+        bool paired = IsPairedGearPiece(c);
+        var ragdoll = paired ? null
+            : c.GearRagdollRig != null ? PlayerRagdollController
             : rig.DirectFollow && FollowedSource(c) != nint.Zero ? RagdollFor?.Invoke(c.SourceAddress)
             : null;
         if (ragdoll != null && (c.GearRagdollRig != null ||
@@ -211,7 +214,7 @@ public unsafe partial class DismembermentController
                     var axis = Vector3.Transform(Vector3.UnitY,cap.Orientation)*cap.HalfLength;
                     body[count++] = new(cap.Center-axis,cap.Center+axis,cap.Radius+.004f);
                 }
-        if (count==0)
+        if (count==0 && !paired)
         {
             Span<GarmentFlatten.Segment> segments = stackalloc GarmentFlatten.Segment[body.Length];
             count = CollectSourceBodySegments(c,rig,segments);

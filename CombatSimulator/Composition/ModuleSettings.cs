@@ -82,6 +82,7 @@ internal interface IPresentationModuleSettings :
 {
     bool ShowShortcuts { get; }
     bool ShowFastCombatToolbar { get; }
+    bool ShowRagdollNowBar { get; }
     bool ShowActiveCamToolbar { get; }
     bool ShowEnemyControlGui { get; }
     /// <summary>Enemy Control's "Drag control" (its overlay is drawn here).</summary>

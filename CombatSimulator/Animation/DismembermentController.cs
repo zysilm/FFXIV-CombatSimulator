@@ -234,6 +234,9 @@ public unsafe partial class DismembermentController : IDisposable
         // foot slots additionally isolate one skeleton side. The result is driven as its own body.
         // -1 = limb mode.
         public int GearKeepModelSlot = -1;
+        // What the kept model physically is (GearCoverage, from the bones its mesh covers); every physics choice
+        // reads this, the model slot only names the model to keep and restore.
+        public GearKind GearKind;
         public GearDropOperation? GearOperation;
         public System.Threading.Tasks.Task<ModelGeometryData?>? GarmentInput;
         public System.Threading.Tasks.Task<GarmentModelCache.Entry?>? ModelTask;
@@ -462,6 +465,7 @@ public unsafe partial class DismembermentController : IDisposable
         // and similar tools leave untouched. Null when the source does not draw a human model.
         public RenderedHumanAppearance? SourceRenderedHuman;
         public int GearKeepModelSlot = -1;
+        public GearKind GearKind;
         public string? GearExpectedAppearanceSignature;
         public bool GearHideSkin;
         public string? GearHiddenOppositeRootBone;
@@ -798,9 +802,10 @@ public unsafe partial class DismembermentController : IDisposable
     /// For paired Hands/Feet models, <paramref name="hiddenOppositeRootBone"/> hides the other side so two calls
     /// can create independent left/right clones. The caller unequips the real slot afterward.
     /// <paramref name="slideOff"/>: a top / lower garment does not wait for the body to rest and its held
-    /// segments slide off past the feet, as with the "Slide off" hold slip.</summary>
-    internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, string? glamourBase64,
-        bool hideSkin = false, string? hiddenOppositeRootBone = null, bool slideOff = false)
+    /// segments slide off past the feet, as with the "Slide off" hold slip.
+    /// <paramref name="kind"/> is what the model covers (<see cref="ClassifyGear"/>); it alone picks the physics.</summary>
+    internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, GearKind kind,
+        string? glamourBase64, bool hideSkin = false, string? hiddenOppositeRootBone = null, bool slideOff = false)
     {
         if (sourceAddress == nint.Zero || string.IsNullOrEmpty(attachBone) || keepModelSlot < 0) return null;
 
@@ -833,12 +838,13 @@ public unsafe partial class DismembermentController : IDisposable
             LimbRootBone = attachBone,
             GlamourBase64 = glamourBase64,
             GearKeepModelSlot = keepModelSlot,
-            // Body / legs: "half off, hanging on the body", the limp rig with the held segments left on the
-            // body (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
+            GearKind = kind,
+            // Top / lower garment: "half off, hanging on the body", the limp rig with the held segments left on
+            // the body (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
             // while the tethered version is being evaluated in game.
-            GearRealAttachmentRequested = !StayOnBodyUsesTether && keepModelSlot is 1 or 3,
-            GearTethered = StayOnBodyUsesTether && keepModelSlot is 1 or 3 && hiddenOppositeRootBone == null &&
-                GarmentWillHang(keepModelSlot),
+            GearRealAttachmentRequested = !StayOnBodyUsesTether && IsGarmentKind(kind),
+            GearTethered = StayOnBodyUsesTether && IsGarmentKind(kind) && hiddenOppositeRootBone == null &&
+                GarmentWillHang(kind),
             GearSlideOff = slideOff,
             // CharacterSetup.CopyFromCharacter copies the actor's game-side setup, not necessarily
             // the model currently rendered by Glamourer. Remember the live rendered garment so the
@@ -1175,6 +1181,7 @@ public unsafe partial class DismembermentController : IDisposable
             ExpectedSkeletonParentCount = p.SourceSkeletonParentCount,
             ExpectedSkeletonSignature = p.SourceSkeletonSignature,
             GearKeepModelSlot = p.GearKeepModelSlot,
+            GearKind = p.GearKind,
             GearRealAttachmentRequested = p.GearRealAttachmentRequested,
             GearTethered = p.GearTethered,
             GearSlideOff = p.GearSlideOff,
@@ -1668,7 +1675,7 @@ public unsafe partial class DismembermentController : IDisposable
     private void ApplyGearDropImpulse(Clone c)
     {
         if (simulation == null || c.Body == null) return;
-        if (c.GearKeepModelSlot == 1) return; // clothing: gravity only
+        if (c.GearKind == GearKind.Top) return; // clothing: gravity only
         var impulse = MathF.Max(0f, DismemberActivationImpulse);
         if (impulse <= 0f) return;
         var dir = c.OutwardWorldDir;
@@ -1699,7 +1706,7 @@ public unsafe partial class DismembermentController : IDisposable
         var linear = seed?.Linear ?? Vector3.Zero;
         var angular = seed?.Angular ?? Vector3.Zero;
 
-        if (c.GearKeepModelSlot != 1)
+        if (c.GearKind != GearKind.Top)
         {
             var impulse = MathF.Max(0f, DismemberActivationImpulse);
             if (impulse > 0f)
@@ -1747,12 +1754,12 @@ public unsafe partial class DismembermentController : IDisposable
         if (TryFollowGarmentDirectly(c, rig, bodySpecs)) return true;
 
         if (!ragdoll.TryCreateExternalRig(bodySpecs, joints, out var handle,
-                collideWithRagdoll: c.GearKeepModelSlot != 1 && !c.GearTethered))
+                collideWithRagdoll: c.GearKind != GearKind.Top && !c.GearTethered))
             return false;
 
         c.GearRagdollRig = handle;
         c.GearGarmentRig = rig;
-        log.Info($"GearDrop: clone idx={c.ObjectIndex} created garment rig slot={c.GearKeepModelSlot} bodies={bodySpecs.Count}");
+        log.Info($"GearDrop: clone idx={c.ObjectIndex} created garment rig slot={c.GearKeepModelSlot} kind={c.GearKind} bodies={bodySpecs.Count}");
         return true;
     }
 
@@ -1799,11 +1806,16 @@ public unsafe partial class DismembermentController : IDisposable
         {
             ResolvePairedGearReleaseVelocity(c, baseLinear, baseAngular,
                 out var releaseLinear, out var releaseAngular);
-            return TryBuildPairedGearRigSpecs(skel, c, spec, rig, bodySpecs, joints, indexByName,
-                skelPos, skelRot, mass, releaseLinear, releaseAngular);
+            if (!TryBuildPairedGearRigSpecs(skel, c, spec, rig, bodySpecs, joints, indexByName,
+                    skelPos, skelRot, mass, releaseLinear, releaseAngular))
+                return false;
+            // A glove or a boot is cloth too: the rig carries the forearm/hand (shin/foot) and the mesh around
+            // it crumples under its own weight and onto the ground (DriveCloth, every frame after the rig).
+            rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
+            return true;
         }
 
-        if (c.GearKeepModelSlot == 3)
+        if (c.GearKind == GearKind.Lower)
         {
             var hipHalf = new Vector3(
                 MathF.Max(0.045f, spec.Half.X * 0.75f),
@@ -1826,7 +1838,7 @@ public unsafe partial class DismembermentController : IDisposable
             AddGarmentRigJoint(skel, skelPos, skelRot, indexByName, joints, "j_kosi", "j_asi_a_r", "j_asi_a_r", 2.35f);
             AddGarmentRigJoint(skel, skelPos, skelRot, indexByName, joints, "j_asi_a_r", "j_asi_b_r", "j_asi_b_r", 2.15f);
         }
-        else if (c.GearKeepModelSlot == 1)
+        else if (c.GearKind == GearKind.Top)
         {
             AddGarmentRigBody(skel, c, rig, bodySpecs, indexByName, "j_kosi", "j_sebo_a",
                 skelPos, skelRot, new Vector3(
@@ -1934,8 +1946,8 @@ public unsafe partial class DismembermentController : IDisposable
         for (var i = 0; i < rig.Bodies.Count && c.GearTethered; i++)
         {
             var rb = rig.Bodies[i];
-            if (!GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, c.GearKeepModelSlot, rb.BoneName,
-                    c.GearKeepModelSlot == 1 ? config.KoStripTopHolds : config.KoStripLowerHolds)) continue;
+            if (!GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(c.GearKind), rb.BoneName,
+                    c.GearKind == GearKind.Top ? config.KoStripTopHolds : config.KoStripLowerHolds)) continue;
             rb.Pinned = true;
             rig.Bodies[i] = rb;
             pinCenter += bodySpecs[i].Position;
@@ -1952,7 +1964,7 @@ public unsafe partial class DismembermentController : IDisposable
         rig.DirectFollow = GarmentSlide.CanFollowDirectly(rig.SlipMode, pinned, rig.Bodies.Count);
         if (pinned > 0)
             rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
-        var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKeepModelSlot);
+        var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKind);
         var lift = GarmentTether.LiftDirection(towardFeet, ResolveGarmentLateral(skel, c, skelPos, skelRot),
             Vector3.Transform(Vector3.UnitZ, skelRot));
         for (var i = 0; i < rig.Bodies.Count; i++)
@@ -2009,8 +2021,21 @@ public unsafe partial class DismembermentController : IDisposable
                 RenderedGeometryDecoder.Append(data, 0, m, c.GearKeepModelSlot, model->EnabledAttributeIndexMask,
                     shapes, map, identity, null, Matrix4x4.Identity, vertices, indices);
             }
+            var paired = IsPairedGearPiece(c);
+            if (paired) KeepVisibleSide(skel, c, names, vertices, indices);
             if (indices.Count == 0) return null;
             var mobility = BindCloth(skel, rig, names);
+            if (paired)
+            {
+                // The rig's forearm/hand (shin/foot) keep the usual cloth mobility; everything they carry
+                // (fingers, toes, a boot's shaft, helper bones) is limp and folds under its own weight.
+                for (int i = 0; i < names.Length; i++)
+                {
+                    int bone = rig.ClothBones[i].Index;
+                    if (bone >= 0 && rig.ClothBones[i].Part == 0 && !rig.Bodies.Exists(rb => rb.BoneIndex == bone))
+                        mobility[i] = PairedClothLimpMobility;
+                }
+            }
             if(c.Override is { } binding)
             {
                 if(names.Length!=binding.First+binding.Controls.Length) throw new InvalidOperationException("Unexpected binding palette");
@@ -2022,10 +2047,38 @@ public unsafe partial class DismembermentController : IDisposable
                 }
             }
             var result = new GarmentMeshConstraints(vertices, indices, mobility, c.Override?.First ?? int.MaxValue, c.Override?.Pairs);
-            log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
+            log.Info($"GearDrop: cloth slot={c.GearKeepModelSlot} kind={c.GearKind} triangles={indices.Count/3} particles={result.Count} edges={result.EdgeCount} channels={Array.FindAll(rig.ClothBones, b => b.Index>=0).Length}/{names.Length}");
             return result;
         }
         catch (Exception ex) { log.Warning(ex, $"GearDrop: cloth constraints unavailable for {path}"); return null; }
+    }
+
+    /// <summary>Cloth mobility of what a glove's or boot's rig does not carry itself (fingers, toes, a shaft).</summary>
+    internal const float PairedClothLimpMobility = 0.75f;
+
+    // A glove/boot clone shows one side of a model that holds both: drop every triangle touching a bone of the
+    // hidden side (collapsed by IsolatePairedGearPiece), so the cloth is only the visible piece.
+    private void KeepVisibleSide(SkeletonAccess skel, Clone c, string[] names,
+        List<AdvancedRagdoll.RenderedGeometryVertex> vertices, List<int> indices)
+    {
+        if (c.GearHiddenOppositeRootIndex < 0) return;
+        var hidden = new bool[names.Length];
+        for (int i = 0; i < names.Length; i++)
+        {
+            int bone = boneService.ResolveBoneIndex(skel, names[i]);
+            hidden[i] = bone >= 0 && IsDescendantOrSelf(skel, bone, c.GearHiddenOppositeRootIndex);
+        }
+        var kept = new List<int>(indices.Count);
+        for (int t = 0; t + 2 < indices.Count; t += 3)
+        {
+            bool touches = false;
+            for (int k = 0; k < 3 && !touches; k++)
+                foreach (var w in vertices[indices[t + k]].Influences)
+                    if ((uint)w.BoneIndex < hidden.Length && hidden[w.BoneIndex] && w.Weight > 0) { touches = true; break; }
+            if (!touches) kept.AddRange(new[] { indices[t], indices[t + 1], indices[t + 2] });
+        }
+        indices.Clear();
+        indices.AddRange(kept);
     }
 
     private const int MaxSourceUnreadableFrames = 30;
@@ -2138,7 +2191,7 @@ public unsafe partial class DismembermentController : IDisposable
             c.GearTethered = false;
             return;
         }
-        bool lower = c.GearKeepModelSlot == 3;
+        bool lower = c.GearKind == GearKind.Lower;
         if (rig.SlipMode == 4 &&
             TryGetBoneWorldPosition(source, sourcePos, sourceRot, lower ? "j_kosi" : "j_sebo_c", out var start) &&
             TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var hip, "j_asi_a_l", "j_asi_a_r") &&
@@ -2164,7 +2217,7 @@ public unsafe partial class DismembermentController : IDisposable
             {
                 var segment = rig.Bodies[i];
                 if (!segment.Pinned) continue;
-                var axis = HoldSlideAxis(source, sourcePos, sourceRot, c.GearKeepModelSlot, segment.BoneName);
+                var axis = HoldSlideAxis(source, sourcePos, sourceRot, c.GearKind, segment.BoneName);
                 offsets[i] = GarmentSlide.Advance(axis, rig.SlipMode, rig.SlipPull, frameDt,
                     ref segment.SlipFraction, ref segment.SlipSpeed);
                 rig.Bodies[i] = segment;
@@ -2255,7 +2308,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (side == null)
             return false;
 
-        if (c.GearKeepModelSlot == 2)
+        if (c.GearKind == GearKind.Hands)
         {
             var forearm = $"j_ude_b_{side}";
             var hand = $"j_te_{side}";
@@ -2275,7 +2328,7 @@ public unsafe partial class DismembermentController : IDisposable
             AddGarmentRigJoint(skel, skelPos, skelRot, indexByName, joints,
                 forearm, hand, hand, 1.55f);
         }
-        else if (c.GearKeepModelSlot == 4)
+        else if (c.GearKind == GearKind.Feet)
         {
             var shin = $"j_asi_b_{side}";
             var foot = $"j_asi_d_{side}";
@@ -2329,10 +2382,10 @@ public unsafe partial class DismembermentController : IDisposable
         if (side == null)
             return null;
 
-        return c.GearKeepModelSlot switch
+        return c.GearKind switch
         {
-            2 => $"j_ude_b_{side}",
-            4 => $"j_asi_b_{side}",
+            GearKind.Hands => $"j_ude_b_{side}",
+            GearKind.Feet => $"j_asi_b_{side}",
             _ => null,
         };
     }
@@ -2379,7 +2432,7 @@ public unsafe partial class DismembermentController : IDisposable
                 rig.Bodies[i] = rb;
                 rig.Shapes.AddRange(shapeList);
                 gearRigDynamicBodyHandles.Add(handle.Value);
-                if (c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
+                if (IsGarmentKind(c.GearKind) && !IsPairedGearPiece(c))
                     gearNoBodyContactHandles.Add(handle.Value);
             }
 
@@ -2390,7 +2443,7 @@ public unsafe partial class DismembermentController : IDisposable
 
             c.GearRagdollRig = null;
             c.GearGarmentRig = rig;
-            log.Info($"GearDrop: clone idx={c.ObjectIndex} created LOCAL garment rig slot={c.GearKeepModelSlot} bodies={rig.Bodies.Count}");
+            log.Info($"GearDrop: clone idx={c.ObjectIndex} created LOCAL garment rig slot={c.GearKeepModelSlot} kind={c.GearKind} bodies={rig.Bodies.Count}");
             return true;
         }
         catch (Exception ex)
@@ -2502,13 +2555,13 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     private static int GarmentSwingRelaxFrameCount(Clone c)
-        => c.GearKeepModelSlot == 1 ? BodyGarmentSwingRelaxFrames : GarmentSwingRelaxFrames;
+        => c.GearKind == GearKind.Top ? BodyGarmentSwingRelaxFrames : GarmentSwingRelaxFrames;
 
     private static int GarmentSwingHoldFrameCount(Clone c)
-        => c.GearKeepModelSlot == 1 ? BodyGarmentSwingHoldFrames : 0;
+        => c.GearKind == GearKind.Top ? BodyGarmentSwingHoldFrames : 0;
 
     private static float GarmentInitialSwingFactor(Clone c)
-        => c.GearKeepModelSlot == 1 ? BodyGarmentInitialSwingFactor : RagdollController.GarmentRigInitialSwingFactor;
+        => c.GearKind == GearKind.Top ? BodyGarmentInitialSwingFactor : RagdollController.GarmentRigInitialSwingFactor;
 
     // Swing-limit relaxation multiplier (initial .. 1) for a garment rig this many frames after handoff.
     // Body garments keep a short tight hold and then relax slower than pants, reducing the first-frame
@@ -2524,11 +2577,11 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     private static int GarmentPoseGuideFrameCount(Clone c)
-        => c.GearKeepModelSlot == 1 ? BodyGarmentPoseGuideHoldFrames + BodyGarmentPoseGuideFadeFrames : 0;
+        => c.GearKind == GearKind.Top ? BodyGarmentPoseGuideHoldFrames + BodyGarmentPoseGuideFadeFrames : 0;
 
     private static float GarmentPoseGuideStrength(Clone c)
     {
-        if (c.GearKeepModelSlot != 1)
+        if (c.GearKind != GearKind.Top)
             return 0f;
 
         var elapsed = c.GearArmedFrames - BodyGarmentPoseGuideHoldFrames;
@@ -2779,13 +2832,19 @@ public unsafe partial class DismembermentController : IDisposable
         { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c", "j_sako_l", "j_sako_r", "j_ude_a_l", "j_ude_b_l", "j_ude_a_r", "j_ude_b_r" };
     private static readonly string[] LowerRigBones = { "j_kosi", "j_asi_a_l", "j_asi_b_l", "j_asi_a_r", "j_asi_b_r" };
 
-    private bool GarmentWillHang(int slot)
+    private bool GarmentWillHang(GearKind kind)
     {
-        var holds = slot == 1 ? config.KoStripTopHolds : config.KoStripLowerHolds;
-        foreach (var bone in slot == 1 ? TopRigBones : LowerRigBones)
-            if (GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, slot, bone, holds)) return true;
+        var holds = kind == GearKind.Top ? config.KoStripTopHolds : config.KoStripLowerHolds;
+        foreach (var bone in kind == GearKind.Top ? TopRigBones : LowerRigBones)
+            if (GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(kind), bone, holds)) return true;
         return false;
     }
+
+    /// <summary>A top or a lower garment: the articulated cloth rig that hangs on the body and slides off.</summary>
+    private static bool IsGarmentKind(GearKind kind) => kind is GearKind.Top or GearKind.Lower;
+
+    /// <summary>Gloves and boots: one model for both sides, dropped as one piece per side.</summary>
+    private static bool IsPairedKind(GearKind kind) => kind is GearKind.Hands or GearKind.Feet;
 
     private void AddGarmentRigJoint(
         SkeletonAccess skel,
@@ -2941,7 +3000,7 @@ public unsafe partial class DismembermentController : IDisposable
     private bool HasLocalGarmentRig()
     {
         foreach (var c in clones)
-            if (c.GearGarmentRig is { IsLocal: true } && c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
+            if (c.GearGarmentRig is { IsLocal: true } && IsGarmentKind(c.GearKind) && !IsPairedGearPiece(c))
                 return true;
         return false;
     }
@@ -3704,7 +3763,7 @@ public unsafe partial class DismembermentController : IDisposable
 
             // Equipment with bone-driven rendering: cache the rest pose by index so the settle/rig
             // drives can read captured anchors without searching the snapshot list each frame.
-            if (c.GearKeepModelSlot is 0 or 1 or 2 or 3 or 4)
+            if (!GearCoverage.IsTrinket(c.GearKind))
             {
                 c.GearCapById = new Dictionary<int, (Vector3, Quaternion)>(c.GearPoseSnapshot.Count);
                 foreach (var s in c.GearPoseSnapshot)
@@ -3771,7 +3830,7 @@ public unsafe partial class DismembermentController : IDisposable
                 }
             }
             c.Armed = true;
-            log.Info($"GearDrop: clone idx={c.ObjectIndex} armed (slot={c.GearKeepModelSlot}, bone={c.LimbRootBone}, hanging={c.GearTethered})");
+            log.Info($"GearDrop: clone idx={c.ObjectIndex} armed (slot={c.GearKeepModelSlot}, kind={c.GearKind}, bone={c.LimbRootBone}, hanging={c.GearTethered})");
             return true;
         }
 
@@ -3860,7 +3919,7 @@ public unsafe partial class DismembermentController : IDisposable
 
         // Clothing: actively drive the skirt cloth chain to hang straight down (agreeing with gravity, so
         // it doesn't fight the game cloth sim like a static pin does), clamped above the ground.
-        if (c.GearKeepModelSlot == 1) DriveSkirtHang(skel, c);
+        if (c.GearKind == GearKind.Top) DriveSkirtHang(skel, c);
         return true;
     }
 
@@ -3985,9 +4044,9 @@ public unsafe partial class DismembermentController : IDisposable
             return true;
 
         DriveGarmentRigBones(skel, c, rig, skelPos, skelRot);
-        if (c.GearKeepModelSlot == 1)
+        if (c.GearKind == GearKind.Top)
             DriveSkirtHang(skel, c);
-        if (c.GearKeepModelSlot is 1 or 3 && !IsPairedGearPiece(c))
+        if (IsGarmentKind(c.GearKind) && !IsPairedGearPiece(c))
         {
             if (!rig.DirectFollow) ApplyGarmentFlatten(skel, c, rig, skelPos, skelRot);
             LogGarmentRelease(c, rig, avgLinear);
@@ -4008,8 +4067,10 @@ public unsafe partial class DismembermentController : IDisposable
         bool attempted = false;
         foreach (var c in clones)
         {
+            // Gloves and boots are free cloth from the start: they never hang on the body.
+            bool paired = IsPairedGearPiece(c);
             if (!c.Armed || c.Chara == null || c.GearGarmentRig is not { TetherLost: false } rig ||
-                (!c.GearTethered && !rig.SlidOff)) continue;
+                (!c.GearTethered && !rig.SlidOff && !paired)) continue;
             try
             {
                 if (boneService.TryGetSkeleton((nint)c.Chara) is not { } skel) continue;
@@ -4017,7 +4078,7 @@ public unsafe partial class DismembermentController : IDisposable
                 if(c.Override is { } binding && !PoseOverride(skel,binding)) { HideEntireBody(c); continue; }
                 if (rig.MeshConstraints is { } cloth)
                 {
-                    bool player = objectTable.LocalPlayer?.Address == c.SourceAddress;
+                    bool player = !paired && objectTable.LocalPlayer?.Address == c.SourceAddress;
                     if (player && !attempted)
                     {
                         attempted = true;
@@ -4174,7 +4235,7 @@ public unsafe partial class DismembermentController : IDisposable
     // (lower garment). Bone-local axes are not a reliable front/side reference, joint positions are.
     private Vector3 ResolveGarmentLateral(SkeletonAccess skel, Clone c, Vector3 skelPos, Quaternion skelRot)
     {
-        var (left, right) = c.GearKeepModelSlot is 3 or 4 ? ("j_asi_a_l", "j_asi_a_r") : ("j_ude_a_l", "j_ude_a_r");
+        var (left, right) = c.GearKind is GearKind.Lower or GearKind.Feet ? ("j_asi_a_l", "j_asi_a_r") : ("j_ude_a_l", "j_ude_a_r");
         if (TryGetBoneWorldPosition(skel, skelPos, skelRot, left, out var l) &&
             TryGetBoneWorldPosition(skel, skelPos, skelRot, right, out var r) &&
             (r - l).LengthSquared() > 1e-4f)
@@ -4189,7 +4250,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (TryGetBoneWorldPosition(skel, skelPos, skelRot, "j_kosi", out var waist))
         {
             var sum = Vector3.Zero;
-            foreach (var name in c.GearKeepModelSlot is 3 or 4 ? new[] { "j_asi_b_l", "j_asi_b_r" } : new[] { "j_sebo_c" })
+            foreach (var name in c.GearKind is GearKind.Lower or GearKind.Feet ? new[] { "j_asi_b_l", "j_asi_b_r" } : new[] { "j_sebo_c" })
                 if (TryGetBoneWorldPosition(skel, skelPos, skelRot, name, out var p)) sum += p - waist;
             if (sum.LengthSquared() > 1e-4f) return Vector3.Normalize(sum);
         }
@@ -4244,7 +4305,7 @@ public unsafe partial class DismembermentController : IDisposable
                         GarmentFlatten.CollapsedHalfExtents(rb.HalfExtents, depthAxis));
                     // The top is created without corpse contacts because it is born around the torso. A
                     // segment that has left the body and gone flat can rest on the corpse like cloth.
-                    if (rig.FlattenShapeApplied[b] && (c.GearKeepModelSlot == 1 || c.GearTethered || rig.SlidOff) && c.GearRagdollRig != null)
+                    if (rig.FlattenShapeApplied[b] && (c.GearKind == GearKind.Top || c.GearTethered || rig.SlidOff) && c.GearRagdollRig != null)
                         PlayerRagdollController?.SetExternalRigBodyRagdollContact(c.GearRagdollRig, rb.ExternalIndex, true);
                     else if (rig.FlattenShapeApplied[b] && rb.LocalBody.HasValue)
                         gearNoBodyContactHandles.Remove(rb.LocalBody.Value.Value);
@@ -4376,7 +4437,7 @@ public unsafe partial class DismembermentController : IDisposable
         // the waist rigid body tumbles, those two influence groups pull apart into long thin strips.
         // Reconstruct the clone root from the live waist body and the captured waist model rotation.
         // Upper garments retain their established handoff frame.
-        if (c.GearKeepModelSlot == 3 &&
+        if (c.GearKind == GearKind.Lower &&
             TryGetGarmentRigBoneWorldTransform(c, rig, "j_kosi", out _, out var waistWorldRot) &&
             TryCapturedModelRot(skel, c, "j_kosi", out var waistModelRot))
         {
@@ -4407,7 +4468,7 @@ public unsafe partial class DismembermentController : IDisposable
             }
         }
 
-        if (c.GearKeepModelSlot is not (1 or 3) ||
+        if (!IsGarmentKind(c.GearKind) ||
             !TryGetGarmentRigBoneWorldPosition(c, rig, "j_kosi", out var waistWorld))
         {
             return fallback;
@@ -4543,18 +4604,18 @@ public unsafe partial class DismembermentController : IDisposable
 
         // Some equipment slots are paired meshes. Anchoring them to the waist makes the rigid body feel
         // torso-bound; use a virtual center from the bones that actually carry the visible slot.
-        if (c.GearKeepModelSlot == 2 &&
+        if (c.GearKind == GearKind.Hands &&
             TryAverageModelBonePositions(skel, out var hands, "j_te_l", "j_te_r"))
             return hands;
 
-        if (c.GearKeepModelSlot == 3 &&
+        if (c.GearKind == GearKind.Lower &&
             TryAverageModelBonePositions(skel, out var legs,
                 "j_asi_a_l", "j_asi_a_r",
                 "j_asi_b_l", "j_asi_b_r",
                 "j_asi_c_l", "j_asi_c_r"))
             return legs;
 
-        if (c.GearKeepModelSlot == 4)
+        if (c.GearKind == GearKind.Feet)
         {
             if (TryAverageModelBonePositions(skel, out var toes, "j_asi_e_l", "j_asi_e_r"))
                 return toes;
@@ -4585,18 +4646,18 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     private static Quaternion ResolveGearInitialRotation(Clone c, Quaternion skeletonRotation)
-        => c.GearKeepModelSlot is 2 or 3 or 4 || (c.GearKeepModelSlot == 1 && c.GearVisualBindStarted)
+        => c.GearKind is GearKind.Hands or GearKind.Lower or GearKind.Feet || (c.GearKind == GearKind.Top && c.GearVisualBindStarted)
             ? skeletonRotation
             : c.SeveranceWorldRot;
 
     // Which dropped pieces flatten like cloth once they settle. Body/Legs/Hands/Feet normally ride an
     // equipment rig and skip deflate entirely (ShouldSkipGarmentDeflate); this only decides the hat and
-    // the single-body fallback when a rig cannot be built. Gloves and accessories keep their rigid shape.
+    // the single-body fallback when a rig cannot be built. Small rigid pieces (trinkets) keep their shape.
     private static bool IsDeflatableGear(Clone c)
-        => c.GearKeepModelSlot is 0 or 1 or 3 or 4;
+        => c.GearKind is GearKind.Hat or GearKind.Top or GearKind.Lower or GearKind.Feet;
 
     private static bool IsPairedGearPiece(Clone c)
-        => !string.IsNullOrEmpty(c.GearHiddenOppositeRootBone) && c.GearKeepModelSlot is 2 or 4;
+        => !string.IsNullOrEmpty(c.GearHiddenOppositeRootBone) && IsPairedKind(c.GearKind);
 
     private void IsolatePairedGearPiece(SkeletonAccess skel, Clone c)
     {
@@ -4637,10 +4698,10 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     private static bool IsGarmentHandoffGear(Clone c)
-        => c.GearKeepModelSlot is 1 or 3;
+        => IsGarmentKind(c.GearKind);
 
-    // Gloves/boots are rigid, but they use the same host-ragdoll/local-rig lifecycle and bone drive as
-    // body/legs. Each side is a one-body rig, which guarantees a real dynamic collider without deflating.
+    // Gloves/boots use the same host-ragdoll/local-rig lifecycle and bone drive as top/lower garments: per side a
+    // forearm+hand (shin+foot) rig carries the piece, and its mesh is cloth (ReadGarmentConstraints, DriveCloth).
     private bool UseEquipmentRig(Clone c)
         => IsGarmentHandoffGear(c) || IsPairedGearPiece(c);
 
@@ -4767,7 +4828,7 @@ public unsafe partial class DismembermentController : IDisposable
         releaseAngularVelocity = Vector3.Zero;
         liveMirrorRoot = false;
 
-        var bones = c.GearKeepModelSlot == 1 ? BodyGearVisualBindBones : LegsGearHandoffBones;
+        var bones = c.GearKind == GearKind.Top ? BodyGearVisualBindBones : LegsGearHandoffBones;
         var sourceRootPos = Vector3.Zero;
         var sourceRootRot = Quaternion.Identity;
         var anchorWorld = Vector3.Zero;
@@ -4856,8 +4917,9 @@ public unsafe partial class DismembermentController : IDisposable
         return -1;
     }
 
-    private Vector3 HoldSlideAxis(SkeletonAccess source, Vector3 pos, Quaternion rot, int slot, string bone)
+    private Vector3 HoldSlideAxis(SkeletonAccess source, Vector3 pos, Quaternion rot, GearKind kind, string bone)
     {
+        var slot = GearCoverage.GarmentCode(kind);
         var bit = GarmentTether.HoldBit(FfxivHumanoidProfile.Profile, slot, bone);
         var (from, to) = (slot, bit) switch
         {
@@ -4874,10 +4936,10 @@ public unsafe partial class DismembermentController : IDisposable
         return TryBoneDelta(source, pos, rot, from, to, out var delta) ? delta : Vector3.Zero;
     }
 
-    private Vector3 ResolveGarmentSlipDirection(SkeletonAccess skel, Vector3 skelPos, Quaternion skelRot, int slot)
+    private Vector3 ResolveGarmentSlipDirection(SkeletonAccess skel, Vector3 skelPos, Quaternion skelRot, GearKind kind)
     {
         Vector3 axis;
-        if (slot == 3)
+        if (kind == GearKind.Lower)
         {
             if (TryPelvisUpAxis(skel, skelPos, skelRot, out axis) ||
                 TryBoneDelta(skel, skelPos, skelRot, "j_asi_b_l", "j_asi_a_l", out axis) ||
@@ -4886,7 +4948,7 @@ public unsafe partial class DismembermentController : IDisposable
                 return NormalizeOrFallback(-axis, -Vector3.UnitY);
             }
         }
-        else if (slot == 1)
+        else if (kind == GearKind.Top)
         {
             if (TryBoneDelta(skel, skelPos, skelRot, "j_kosi", "j_sebo_c", out axis) ||
                 TryBoneDelta(skel, skelPos, skelRot, "j_kosi", "j_sebo_b", out axis) ||
@@ -4903,14 +4965,14 @@ public unsafe partial class DismembermentController : IDisposable
     {
         rotation = Quaternion.Identity;
         var followed = FollowedSource(c);
-        if (TryBuildSourceGarmentFrame(followed, c.GearKeepModelSlot == 3, out rotation))
+        if (TryBuildSourceGarmentFrame(followed, c.GearKind == GearKind.Lower, out rotation))
             return true;
 
-        var primary = c.GearKeepModelSlot == 1 ? "j_sebo_b" : "j_kosi";
+        var primary = c.GearKind == GearKind.Top ? "j_sebo_b" : "j_kosi";
         if (TryGetSourceBoneWorldRotation(followed, primary, out rotation))
             return true;
 
-        return c.GearKeepModelSlot == 1 &&
+        return c.GearKind == GearKind.Top &&
                TryGetSourceBoneWorldRotation(followed, "j_kosi", out rotation);
     }
 
@@ -5115,11 +5177,11 @@ public unsafe partial class DismembermentController : IDisposable
         targetPos = Vector3.Zero;
         targetVelocity = Vector3.Zero;
 
-        var bones = c.GearKeepModelSlot == 1 ? BodyGearHandoffBones : LegsGearHandoffBones;
+        var bones = c.GearKind == GearKind.Top ? BodyGearHandoffBones : LegsGearHandoffBones;
         if (!TryAverageSourceBoneWorldPositions(FollowedSource(c), bones, out targetPos))
             return false;
 
-        var slip = (c.GearKeepModelSlot == 1 ? GearBodyHandoffSlip : GearLegsHandoffSlip) *
+        var slip = (c.GearKind == GearKind.Top ? GearBodyHandoffSlip : GearLegsHandoffSlip) *
                    Math.Clamp(c.GearArmedFrames / (float)GearGarmentHandoffFrames, 0f, 1f);
         targetPos.Y -= slip;
 
@@ -5304,7 +5366,11 @@ public unsafe partial class DismembermentController : IDisposable
     // Slots whose deflate "flatten" component follows gravity. Hats/accessories are symmetric enough
     // that this is a pure axis remap; body and pants opt in because an authored local crush axis can
     // leave the garment standing upright after it comes to rest on its side/end.
-    private static readonly HashSet<int> GravitySquashAxisSlots = new() { 0, 1, 3, 5, 6, 7, 8, 9 };
+    private static readonly HashSet<GearKind> GravitySquashAxisSlots = new()
+    {
+        GearKind.Hat, GearKind.Top, GearKind.Lower,
+        GearKind.Earrings, GearKind.Necklace, GearKind.Bracelets, GearKind.Ring,
+    };
 
     // Lock (once, at deflate onset) which LOCAL axis the crush follows so a piece lying on its side
     // flattens toward the ground instead of always along local-Y. An upright piece resolves to Y and is
@@ -5312,7 +5378,7 @@ public unsafe partial class DismembermentController : IDisposable
     private void LockGearSquashAxisIfNeeded(Clone c, Quaternion renderRot)
     {
         if (c.GearSquashAxis >= 0 || c.GearDeflateFrames <= 0) return;
-        if (!GravitySquashAxisSlots.Contains(c.GearKeepModelSlot)) return;
+        if (!GravitySquashAxisSlots.Contains(c.GearKind)) return;
         var up = Vector3.Transform(Vector3.UnitY, Quaternion.Inverse(renderRot)); // world-up in local frame
         var ax = MathF.Abs(up.X);
         var ay = MathF.Abs(up.Y);
@@ -5324,7 +5390,7 @@ public unsafe partial class DismembermentController : IDisposable
     // slots where the authored axis is still preferred.
     private Vector3 ApplyGravitySquashAxis(Clone c, Vector3 factor)
     {
-        if (c.GearSquashAxis < 0 || !GravitySquashAxisSlots.Contains(c.GearKeepModelSlot))
+        if (c.GearSquashAxis < 0 || !GravitySquashAxisSlots.Contains(c.GearKind))
             return factor;
         var flat = MathF.Min(factor.X, MathF.Min(factor.Y, factor.Z));
         var spread = MathF.Max(factor.X, MathF.Max(factor.Y, factor.Z));
@@ -5373,7 +5439,7 @@ public unsafe partial class DismembermentController : IDisposable
     {
         if (c.GearCollapsedPhysicsApplied ||
             ShouldSkipGarmentDeflate(c) ||
-            c.GearKeepModelSlot == 1 ||
+            c.GearKind == GearKind.Top ||
             !IsDeflatableGear(c) ||
             c.GearDeflateFrames < GearPhysicsCollapseFrame ||
             c.GearShapeParts == null ||
@@ -5409,17 +5475,17 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     private static Vector3 ResolveGearFinalSquashFactor(Clone c)
-        => c.GearKeepModelSlot switch
+        => c.GearKind switch
         {
-            0 => new Vector3(1.16f, 0.42f, 1.16f),
-            1 => new Vector3(1.16f, 1.04f, 0.30f),
-            2 => new Vector3(1.04f, 0.72f, 0.78f),
-            3 => new Vector3(1.10f, 0.96f, 0.34f),
-            4 => new Vector3(1.06f, 0.68f, 0.88f),
-            5 => new Vector3(1.08f, 0.55f, 1.08f),
-            6 => new Vector3(1.06f, 0.52f, 1.06f),
-            7 => new Vector3(1.05f, 0.58f, 1.05f),
-            8 or 9 => new Vector3(1.04f, 0.54f, 1.04f),
+            GearKind.Hat => new Vector3(1.16f, 0.42f, 1.16f),
+            GearKind.Top => new Vector3(1.16f, 1.04f, 0.30f),
+            GearKind.Hands => new Vector3(1.04f, 0.72f, 0.78f),
+            GearKind.Lower => new Vector3(1.10f, 0.96f, 0.34f),
+            GearKind.Feet => new Vector3(1.06f, 0.68f, 0.88f),
+            GearKind.Earrings => new Vector3(1.08f, 0.55f, 1.08f),
+            GearKind.Necklace => new Vector3(1.06f, 0.52f, 1.06f),
+            GearKind.Bracelets => new Vector3(1.05f, 0.58f, 1.05f),
+            GearKind.Ring => new Vector3(1.04f, 0.54f, 1.04f),
             _ => new Vector3(1.04f, 0.70f, 0.92f),
         };
 
@@ -5489,13 +5555,13 @@ public unsafe partial class DismembermentController : IDisposable
         => new(v.X * scale.X, v.Y * scale.Y, v.Z * scale.Z);
 
     private static float ResolveGearGroundClearance(Clone c)
-        => c.GearKeepModelSlot == 0 ? GearHatGroundClearance : GearGroundClearance;
+        => c.GearKind == GearKind.Hat ? GearHatGroundClearance : GearGroundClearance;
 
     private static float ResolveGearGroundVisualDropLimit(Clone c)
-        => c.GearKeepModelSlot switch
+        => c.GearKind switch
         {
-            0 => 0.006f,
-            1 => 0.025f,
+            GearKind.Hat => 0.006f,
+            GearKind.Top => 0.025f,
             _ => 0.018f,
         };
 
@@ -5592,7 +5658,7 @@ public unsafe partial class DismembermentController : IDisposable
             return;
 
         var restBlend = Math.Clamp(c.GearRestFrames / 12f, 0f, 1f);
-        var targetHorizontal = c.GearKeepModelSlot == 1 ? 0.74f : 0.82f;
+        var targetHorizontal = c.GearKind == GearKind.Top ? 0.74f : 0.82f;
         var horizontalScale = 0.96f + (targetHorizontal - 0.96f) * restBlend;
         var angularScale = 0.94f + (0.78f - 0.94f) * restBlend;
         DampenGearBodyVelocity(c, horizontalScale, 1f, angularScale);
@@ -5675,11 +5741,11 @@ public unsafe partial class DismembermentController : IDisposable
         var strength = t * t * (3f - 2f * t); // smoothstep
         if (strength <= 0f) return;
 
-        if (c.GearKeepModelSlot == 0)
+        if (c.GearKind == GearKind.Hat)
             ApplyHatGearDeflate(skel, c, strength);
-        else if (c.GearKeepModelSlot == 1)
+        else if (c.GearKind == GearKind.Top)
             ApplyBodyGearDeflate(skel, c, strength);
-        else if (c.GearKeepModelSlot == 3)
+        else if (c.GearKind == GearKind.Lower)
             ApplyPantsGearDeflate(skel, c, strength);
     }
 
@@ -6389,10 +6455,10 @@ public unsafe partial class DismembermentController : IDisposable
     {
         var scale = c.SourceScale.X > 0f ? c.SourceScale.X : 1f;
         var pairedPiece = IsPairedGearPiece(c);
-        var (parts, off) = BuildGearShapeParts(c.GearKeepModelSlot, pairedPiece);
+        var (parts, off) = BuildGearShapeParts(c.GearKind, pairedPiece);
         // The model bounds cover both gloves/boots, so they cannot size a single-side proxy. Paired
         // pieces use their authored single-piece shape; all ordinary rigid slots retain bounds fitting.
-        if (c.GearKeepModelSlot != 1 && !pairedPiece &&
+        if (c.GearKind != GearKind.Top && !pairedPiece &&
             TryBuildGearShapeSpecFromModelBounds(c, parts, off, scale, out var modelSpec))
             return modelSpec;
 
@@ -6409,10 +6475,10 @@ public unsafe partial class DismembermentController : IDisposable
             return false;
 
         var templateHalf = ComputeGearShapeHalf(templateParts);
-        if (!TryResolveGearModelTargetHalf(c.GearKeepModelSlot, bounds.Half, templateHalf, out var targetHalf))
+        if (!TryResolveGearModelTargetHalf(c.GearKind, bounds.Half, templateHalf, out var targetHalf))
             return false;
 
-        var fittedParts = BuildModelDrivenGearShapeParts(c.GearKeepModelSlot, targetHalf, templateParts, templateHalf);
+        var fittedParts = BuildModelDrivenGearShapeParts(c.GearKind, targetHalf, templateParts, templateHalf);
         var half = ComputeGearShapeHalf(fittedParts) * scale;
         spec = new GearShapeSpec(fittedParts, scale, half, templateOffset * scale,
             c.GearHideSkin ? 0.8f : GearPieceMass);
@@ -6548,7 +6614,7 @@ public unsafe partial class DismembermentController : IDisposable
                bounds.Volume > 1e-8f;
     }
 
-    private static bool TryResolveGearModelTargetHalf(int slot, Vector3 modelHalf, Vector3 templateHalf,
+    private static bool TryResolveGearModelTargetHalf(GearKind kind, Vector3 modelHalf, Vector3 templateHalf,
         out Vector3 targetHalf)
     {
         targetHalf = default;
@@ -6556,39 +6622,39 @@ public unsafe partial class DismembermentController : IDisposable
             templateHalf.X <= 1e-5f || templateHalf.Y <= 1e-5f || templateHalf.Z <= 1e-5f)
             return false;
 
-        targetHalf = slot switch
+        targetHalf = kind switch
         {
             // Hats visually deflate vertically; keep the contact hull closer to that eventual silhouette.
-            0 => new Vector3(
+            GearKind.Hat => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.70f, 1.60f),
                 ClampModelAxis(modelHalf.Y * 0.55f, templateHalf.Y, 0.55f, 1.10f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.70f, 1.60f)),
-            2 => new Vector3(
+            GearKind.Hands => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.60f, 1.90f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.60f, 1.65f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.55f, 1.75f)),
             // Pants flatten mostly in local thickness. Let height/width follow the item, but keep thickness thin.
-            3 => new Vector3(
+            GearKind.Lower => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.65f, 1.45f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.65f, 1.35f),
                 ClampModelAxis(modelHalf.Z * 0.55f, templateHalf.Z, 0.55f, 1.10f)),
-            4 => new Vector3(
+            GearKind.Feet => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.60f, 1.90f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.50f, 1.45f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.60f, 1.90f)),
-            5 => new Vector3(
+            GearKind.Earrings => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.45f, 2.40f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.45f, 1.85f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.45f, 2.10f)),
-            6 => new Vector3(
+            GearKind.Necklace => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.55f, 2.20f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.45f, 1.45f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.55f, 2.20f)),
-            7 => new Vector3(
+            GearKind.Bracelets => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.50f, 2.35f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.45f, 1.65f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.50f, 2.10f)),
-            8 or 9 => new Vector3(
+            GearKind.Ring => new Vector3(
                 ClampModelAxis(modelHalf.X, templateHalf.X, 0.50f, 2.00f),
                 ClampModelAxis(modelHalf.Y, templateHalf.Y, 0.45f, 1.45f),
                 ClampModelAxis(modelHalf.Z, templateHalf.Z, 0.50f, 2.00f)),
@@ -6601,56 +6667,56 @@ public unsafe partial class DismembermentController : IDisposable
         return targetHalf.X > 1e-5f && targetHalf.Y > 1e-5f && targetHalf.Z > 1e-5f;
     }
 
-    private static GearShapePart[] BuildModelDrivenGearShapeParts(int slot, Vector3 targetHalf,
+    private static GearShapePart[] BuildModelDrivenGearShapeParts(GearKind kind, Vector3 targetHalf,
         GearShapePart[] templateParts, Vector3 templateHalf)
     {
         var x = MathF.Max(targetHalf.X, 0.01f);
         var y = MathF.Max(targetHalf.Y, 0.008f);
         var z = MathF.Max(targetHalf.Z, 0.008f);
 
-        return slot switch
+        return kind switch
         {
-            0 => new[]
+            GearKind.Hat => new[]
             {
                 new GearShapePart(new Vector3(x, MathF.Max(0.006f, y * 0.18f), z),
                     new Vector3(0f, -y * 0.34f, 0f)),
                 new GearShapePart(new Vector3(x * 0.56f, MathF.Max(0.008f, y * 0.44f), z * 0.56f),
                     new Vector3(0f, y * 0.18f, 0f)),
             },
-            2 => new[]
+            GearKind.Hands => new[]
             {
                 new GearShapePart(new Vector3(x * 0.36f, y, z * 0.82f), new Vector3(-x * 0.54f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.36f, y, z * 0.82f), new Vector3( x * 0.54f, 0f, 0f)),
             },
-            3 => new[]
+            GearKind.Lower => new[]
             {
                 new GearShapePart(new Vector3(x * 0.36f, y * 0.82f, z), new Vector3(-x * 0.36f, -y * 0.06f, 0f)),
                 new GearShapePart(new Vector3(x * 0.36f, y * 0.82f, z), new Vector3( x * 0.36f, -y * 0.06f, 0f)),
                 new GearShapePart(new Vector3(x, MathF.Max(0.010f, y * 0.22f), z), new Vector3(0f, y * 0.58f, 0f)),
             },
-            4 => new[]
+            GearKind.Feet => new[]
             {
                 new GearShapePart(new Vector3(x * 0.42f, y, z), new Vector3(-x * 0.40f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.42f, y, z), new Vector3( x * 0.40f, 0f, 0f)),
             },
-            5 => new[]
+            GearKind.Earrings => new[]
             {
                 new GearShapePart(new Vector3(x * 0.24f, y * 0.78f, z * 0.58f), new Vector3(-x * 0.62f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.24f, y * 0.78f, z * 0.58f), new Vector3( x * 0.62f, 0f, 0f)),
             },
-            6 => new[]
+            GearKind.Necklace => new[]
             {
                 new GearShapePart(new Vector3(x * 0.28f, y, z * 0.32f), new Vector3(-x * 0.58f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.28f, y, z * 0.32f), new Vector3( x * 0.58f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.55f, y, z * 0.18f), new Vector3(0f, 0f, -z * 0.58f)),
                 new GearShapePart(new Vector3(x * 0.55f, y, z * 0.18f), new Vector3(0f, 0f,  z * 0.58f)),
             },
-            7 => new[]
+            GearKind.Bracelets => new[]
             {
                 new GearShapePart(new Vector3(x * 0.30f, y, z * 0.72f), new Vector3(-x * 0.58f, 0f, 0f)),
                 new GearShapePart(new Vector3(x * 0.30f, y, z * 0.72f), new Vector3( x * 0.58f, 0f, 0f)),
             },
-            8 or 9 => new[]
+            GearKind.Ring => new[]
             {
                 new GearShapePart(new Vector3(x * 0.76f, y, z * 0.76f), Vector3.Zero),
             },
@@ -6759,9 +6825,9 @@ public unsafe partial class DismembermentController : IDisposable
         return compound;
     }
 
-    private static (GearShapePart[] Parts, Vector3 Offset) BuildGearShapeParts(int slot, bool pairedPiece = false)
+    private static (GearShapePart[] Parts, Vector3 Offset) BuildGearShapeParts(GearKind kind, bool pairedPiece = false)
     {
-        if (pairedPiece && slot == 2)
+        if (pairedPiece && kind == GearKind.Hands)
         {
             return (new[]
             {
@@ -6769,7 +6835,7 @@ public unsafe partial class DismembermentController : IDisposable
             }, Vector3.Zero);
         }
 
-        if (pairedPiece && slot == 4)
+        if (pairedPiece && kind == GearKind.Feet)
         {
             return (new[]
             {
@@ -6777,50 +6843,50 @@ public unsafe partial class DismembermentController : IDisposable
             }, new Vector3(0f, 0.035f, 0f));
         }
 
-        return slot switch
+        return kind switch
         {
-            0 => (new[]
+            GearKind.Hat => (new[]
             {
                 new GearShapePart(new Vector3(0.135f, 0.010f, 0.145f), new Vector3(0f, -0.012f, 0f)),
                 new GearShapePart(new Vector3(0.078f, 0.020f, 0.080f), new Vector3(0f,  0.014f, 0f)),
             }, new Vector3(0f, 0.075f, 0f)),
-            1 => (new[]
+            GearKind.Top => (new[]
             {
                 new GearShapePart(new Vector3(0.135f, 0.155f, 0.030f), Vector3.Zero),
                 new GearShapePart(new Vector3(0.175f, 0.035f, 0.032f), new Vector3(0f,  0.105f, 0f)),
                 new GearShapePart(new Vector3(0.120f, 0.035f, 0.026f), new Vector3(0f, -0.120f, 0f)),
             }, new Vector3(0f, 0.14f, 0f)),
-            2 => (new[]
+            GearKind.Hands => (new[]
             {
                 new GearShapePart(new Vector3(0.075f, 0.075f, 0.055f), new Vector3(-0.18f, 0f, 0f)),
                 new GearShapePart(new Vector3(0.075f, 0.075f, 0.055f), new Vector3( 0.18f, 0f, 0f)),
             }, Vector3.Zero),
-            3 => (new[]
+            GearKind.Lower => (new[]
             {
                 new GearShapePart(new Vector3(0.055f, 0.205f, 0.034f), new Vector3(-0.055f, -0.020f, 0f)),
                 new GearShapePart(new Vector3(0.055f, 0.205f, 0.034f), new Vector3( 0.055f, -0.020f, 0f)),
                 new GearShapePart(new Vector3(0.135f, 0.055f, 0.038f), new Vector3(0f,  0.145f, 0f)),
             }, Vector3.Zero),
-            4 => (new[]
+            GearKind.Feet => (new[]
             {
                 new GearShapePart(new Vector3(0.075f, 0.035f, 0.125f), new Vector3(-0.080f, 0f, 0f)),
                 new GearShapePart(new Vector3(0.075f, 0.035f, 0.125f), new Vector3( 0.080f, 0f, 0f)),
             }, new Vector3(0f, 0.035f, 0f)),
-            6 => (new[]
+            GearKind.Necklace => (new[]
             {
                 new GearShapePart(new Vector3(0.070f, 0.025f, 0.050f), Vector3.Zero),
             }, new Vector3(0f, -0.045f, 0f)),
-            5 => (new[]
+            GearKind.Earrings => (new[]
             {
                 new GearShapePart(new Vector3(0.020f, 0.030f, 0.018f), new Vector3(-0.055f, 0f, 0f)),
                 new GearShapePart(new Vector3(0.020f, 0.030f, 0.018f), new Vector3( 0.055f, 0f, 0f)),
             }, Vector3.Zero),
-            7 => (new[]
+            GearKind.Bracelets => (new[]
             {
                 new GearShapePart(new Vector3(0.028f, 0.020f, 0.030f), new Vector3(-0.050f, 0f, 0f)),
                 new GearShapePart(new Vector3(0.028f, 0.020f, 0.030f), new Vector3( 0.050f, 0f, 0f)),
             }, Vector3.Zero),
-            8 or 9 => (new[]
+            GearKind.Ring => (new[]
             {
                 new GearShapePart(new Vector3(0.024f, 0.014f, 0.024f), Vector3.Zero),
             }, Vector3.Zero),

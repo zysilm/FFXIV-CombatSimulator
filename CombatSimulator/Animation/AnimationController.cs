@@ -88,6 +88,7 @@ public unsafe class AnimationController : IDisposable
     private uint globalSequence = 0x10000000;
 
     // Cached "Play Dead" emote timeline IDs (resolved at init)
+    internal const uint PlayDeadEmote = 143;
     private ushort playDeadLoopTimeline;
     private ushort playDeadIntroTimeline;
     private bool playDeadResolved;
@@ -373,15 +374,15 @@ public unsafe class AnimationController : IDisposable
                 return;
             }
 
-            // Auto-detect: search for "Play Dead" emote by name
-            foreach (var emote in emoteSheet)
+            // "Play Dead" is Emote row 143 (loop emote/loop_emot07_loop, intro emote/loop_emot07_start).
+            // Looked up by row id: the name is in the client's language.
+            if (emoteSheet.GetRowOrDefault(PlayDeadEmote) is { } emote)
             {
-                var name = emote.Name.ToString();
-                if (name.Equals("Play Dead", StringComparison.OrdinalIgnoreCase))
+                playDeadLoopTimeline = (ushort)emote.ActionTimeline[0].RowId;
+                playDeadIntroTimeline = (ushort)emote.ActionTimeline[1].RowId;
+                playDeadResolved = playDeadLoopTimeline != 0 || playDeadIntroTimeline != 0;
+                if (playDeadResolved)
                 {
-                    playDeadLoopTimeline = (ushort)emote.ActionTimeline[0].RowId;
-                    playDeadIntroTimeline = (ushort)emote.ActionTimeline[1].RowId;
-                    playDeadResolved = playDeadLoopTimeline != 0 || playDeadIntroTimeline != 0;
                     log.Info($"AnimationController: Resolved 'Play Dead' emote (id={emote.RowId}) -> loop={playDeadLoopTimeline}, intro={playDeadIntroTimeline}");
                     return;
                 }

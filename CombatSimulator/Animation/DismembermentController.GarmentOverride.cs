@@ -34,7 +34,7 @@ public unsafe partial class DismembermentController
     // Return false only while an off-thread, managed-only conversion is pending.
     private bool PrepareGarment(Clone c)
     {
-        if (c.GearKeepModelSlot is not (1 or 3) || !c.GearTethered ||
+        if (!IsGarmentKind(c.GearKind) || !c.GearTethered ||
             objectTable.LocalPlayer is not { } player || c.SourceAddress != player.Address ||
             c.GearExpectedAppearanceSignature is not { } signature) return true;
         try
@@ -90,7 +90,7 @@ public unsafe partial class DismembermentController
                     .Select(a => a.GetType("Penumbra.GameData.Files.MdlFile")).FirstOrDefault(t => t != null);
                 if (writer == null) { log.Verbose("GearDrop: no loaded model writer"); return true; }
                 string cache = Path.Combine(pi.GetPluginConfigDirectory(), "garment-cache");
-                bool lower = c.GearKeepModelSlot == 3;
+                bool lower = c.GearKind == GearKind.Lower;
                 bool tear = lower ? config.KoStripLowerTearing : config.KoStripTearing;
                 // Resolve names on the game thread. MDL order need not match runtime bit indices.
                 bool straight = config.KoStripStraightTear;
@@ -148,7 +148,9 @@ public unsafe partial class DismembermentController
             var resources = pi.GetIpcSubscriber<Dictionary<ushort, Dictionary<string, HashSet<string>>>>("Penumbra.GetPlayerResourcePaths.V5").InvokeFunc();
             if (!resources.TryGetValue((ushort)source, out var paths)) return;
             var redirects = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-            var suffix = c.GearKeepModelSlot == 1 ? "_top.mdl" : "_dwn.mdl";
+            // The kept model's file, by the slot it is worn in (a top-like necklace is still a _nek model).
+            var suffix = ModelFileSuffix(c.GearKeepModelSlot);
+            if (suffix == null) return;
             string? path = null;
             foreach (var (actual, keys) in paths)
                 foreach (var key in keys)

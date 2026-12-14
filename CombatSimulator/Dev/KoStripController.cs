@@ -149,14 +149,12 @@ public unsafe class KoStripController : IDisposable
     private readonly struct GearDropSpec
     {
         public readonly string Bone;
-        public readonly int KeepSlot;
-        public readonly bool Clothing;
+        public readonly GearKind Kind;
         public readonly string? HiddenOppositeRootBone;
-        public GearDropSpec(string bone, int keepSlot, bool clothing, string? hiddenOppositeRootBone = null)
+        public GearDropSpec(string bone, GearKind kind, string? hiddenOppositeRootBone = null)
         {
             Bone = bone;
-            KeepSlot = keepSlot;
-            Clothing = clothing;
+            Kind = kind;
             HiddenOppositeRootBone = hiddenOppositeRootBone;
         }
     }
@@ -175,31 +173,16 @@ public unsafe class KoStripController : IDisposable
         new(14, DrawDataContainer.EquipmentSlot.LFinger, c => c.KoStripLFinger, 9),
     };
 
-    // Slots with physical drops.
-    // Hands and Feet are paired equipment models, so each produces TWO clones. HiddenOppositeRootBone
-    // identifies only the other arm/leg subtree to hide; the visible side keeps its complete bind pose.
-    // Clothing hides baked-in skin materials.
-    private static readonly Dictionary<byte, GearDropSpec[]> Droppable = new()
+    // The physical pieces a slot drops as, from what its rendered model covers (GearCoverage), not from the
+    // slot: a necklace model that is really a top with a skirt drops as a top. Gloves and boots (a pair in one
+    // model) produce TWO clones; HiddenOppositeRootBone identifies only the other arm/leg subtree to hide, so
+    // the visible side keeps its complete bind pose. Clothing hides baked-in skin materials.
+    private static GearDropSpec[] PiecesFor(GearCoverage.Result coverage)
     {
-        [3]  = new[] { new GearDropSpec("j_kao", 0, false) }, // Head / hat
-        [9]  = new[] { new GearDropSpec("j_kao", 5, false) }, // Ears
-        [10] = new[] { new GearDropSpec("j_kubi", 6, false) }, // Neck
-        [11] = new[] { new GearDropSpec("j_te_l", 7, false) }, // Wrists
-        [12] = new[] { new GearDropSpec("j_te_r", 8, false) }, // R.Finger
-        [14] = new[] { new GearDropSpec("j_te_l", 9, false) }, // L.Finger
-        [4]  = new[] { new GearDropSpec("j_kosi", 1, true) }, // Body / top
-        [5]  = new[]
-        {
-            new GearDropSpec("j_te_l", 2, true, "j_ude_a_r"), // Left glove / gauntlet; hide right arm
-            new GearDropSpec("j_te_r", 2, true, "j_ude_a_l"), // Right glove / gauntlet; hide left arm
-        },
-        [7]  = new[] { new GearDropSpec("j_asi_b_l", 3, true) }, // Legs / pants
-        [8]  = new[]
-        {
-            new GearDropSpec("j_asi_d_l", 4, true, "j_asi_a_r"), // Left shoe / boot; hide right leg
-            new GearDropSpec("j_asi_d_r", 4, true, "j_asi_a_l"), // Right shoe / boot; hide left leg
-        },
-    };
+        var sides = GearCoverage.PairedSides(coverage.Kind);
+        if (sides.Length == 0) return new[] { new GearDropSpec(coverage.Anchor, coverage.Kind) };
+        return Array.ConvertAll(sides, s => new GearDropSpec(s.Attach, coverage.Kind, s.HiddenOppositeRoot));
+    }
 
     /// <summary>
     /// The player was knocked out. "On KO": the selected pieces come off now, at the knockout. "On ragdoll
@@ -343,7 +326,7 @@ public unsafe class KoStripController : IDisposable
         foreach (var slot in Slots)
         {
             if (!slot.Enabled(config)) continue;
-            // A knockout leaves alone a slot already off (one at a time on hits, StripNextOnHit) and still
+            // A knockout leaves alone a slot already off (one at a time, SlideOffSlot) and still
             // as it was left. Detach Now still takes every selected slot.
             if (knockout && StillRemoved(characterAddress, slot, glamState))
             {
@@ -370,63 +353,30 @@ public unsafe class KoStripController : IDisposable
                !GlamourStateItems.TryRead(state, SlotName(slot), out var now, out _, out _) || now == since;
     }
 
-    // ── One slot per hit, in a given order (the player only) ──────────────────────────────────────
-
-    /// <summary>Hits of one attacker that follow each other this closely are one attack (the shares of a multi-hit attack).</summary>
-    internal const float HitAttackGapSeconds = 1.0f;
-    /// <summary>At least this long between two slots coming off on hits, whoever strikes.</summary>
-    internal const float HitMinIntervalSeconds = 0.4f;
-    private readonly Dictionary<uint, float> lastHitByAttacker = new();
-    private float lastHitStrip = float.NegativeInfinity;
+    // ── One slot on request (the player only) ──────────────────────────────────────────────────────
 
     /// <summary>
-    /// A hit landed on the living player (HP taken, not guarded). With <paramref name="enabled"/>, the first
-    /// slot of <paramref name="order"/> (equipment slots, <see cref="DrawDataContainer.EquipmentSlot"/> values)
-    /// that is still worn, not already coming off and not already removed comes off with the usual physical
-    /// drop, garments sliding off the body. At most one slot per attack: only an attacker's first hit after
-    /// a pause longer than <see cref="HitAttackGapSeconds"/> counts, and only once
-    /// <see cref="HitMinIntervalSeconds"/> has passed since the last slot taken this way. Slots taken here are
-    /// remembered like any other (put back on reset; the knockout does not take them again).
-    /// Returns the slot started, or -1.
+    /// The player's <paramref name="equipmentSlot"/> (a <see cref="DrawDataContainer.EquipmentSlot"/> value)
+    /// comes off now with the usual physical drop, garments sliding off the body, if it is still worn, not
+    /// already coming off and not already removed. A slot taken here is remembered like any other (put back
+    /// on reset; the knockout does not take it again). Returns whether it started coming off.
     /// </summary>
-    public int StripNextOnHit(nint playerAddress, bool enabled, IReadOnlyList<int> order,
-        uint attackerId, string attackerName, float now)
+    public bool SlideOffSlot(nint playerAddress, int equipmentSlot)
     {
-        if (!enabled || playerAddress == nint.Zero || order.Count == 0) return -1;
+        if (playerAddress == nint.Zero) return false;
         var player = Core.Services.ObjectTable.LocalPlayer;
-        if (player == null || player.Address != playerAddress) return -1;
-
-        // A clock that went back (a new fight) starts every count over.
-        if (now < lastHitStrip) lastHitStrip = float.NegativeInfinity;
-        var newAttack = !lastHitByAttacker.TryGetValue(attackerId, out var last) ||
-                        now < last || now - last > HitAttackGapSeconds;
-        lastHitByAttacker[attackerId] = now;
-        if (!newAttack || now - lastHitStrip < HitMinIntervalSeconds) return -1;
+        if (player == null || player.Address != playerAddress) return false;
+        var index = Array.FindIndex(Slots, s => (int)s.GameSlot == equipmentSlot);
+        if (index < 0) return false;
+        var slot = Slots[index];
 
         var gameObj = (GameObject*)playerAddress;
-        if (gameObj->DrawObject == null) return -1;
-        string? glamState = null;
-        var stateRead = false;
-        for (var position = 0; position < order.Count; position++)
-        {
-            var index = Array.FindIndex(Slots, s => (int)s.GameSlot == order[position]);
-            if (index < 0) continue;
-            var slot = Slots[index];
-            if (preparedStrips.Exists(p => p.Address == playerAddress && p.Slot.ApiSlot == slot.ApiSlot)) continue;
-            if (!dismemberment.HasEquipmentInSlot(playerAddress, slot.ModelSlot)) continue;
-            if (!stateRead)
-            {
-                stateRead = true;
-                glamState = glamourer.GetStateBase64((int)gameObj->ObjectIndex);
-            }
-            if (StillRemoved(playerAddress, slot, glamState)) continue;
-            if (!PrepareSlot(playerAddress, gameObj->ObjectIndex, slot, glamState, other: false, slideOff: true))
-                continue;
-            lastHitStrip = now;
-            log.Info($"HitStrip: slot {SlotName(slot)} ({position + 1}/{order.Count}) after hit by {attackerName}");
-            return order[position];
-        }
-        return -1;
+        if (gameObj->DrawObject == null) return false;
+        if (preparedStrips.Exists(p => p.Address == playerAddress && p.Slot.ApiSlot == slot.ApiSlot)) return false;
+        if (!dismemberment.HasEquipmentInSlot(playerAddress, slot.ModelSlot)) return false;
+        var glamState = glamourer.GetStateBase64((int)gameObj->ObjectIndex);
+        if (StillRemoved(playerAddress, slot, glamState)) return false;
+        return PrepareSlot(playerAddress, gameObj->ObjectIndex, slot, glamState, other: false, slideOff: true);
     }
 
     /// <summary>
@@ -443,8 +393,6 @@ public unsafe class KoStripController : IDisposable
         stripped.Clear();
         awaitingRagdoll.Clear();
         others.Clear();
-        lastHitByAttacker.Clear();
-        lastHitStrip = float.NegativeInfinity;
         if (restoreOutfits)
             foreach (var outfit in removedOutfits) RestoreOutfit(outfit);
         removedOutfits.Clear();
@@ -570,7 +518,8 @@ public unsafe class KoStripController : IDisposable
             Address = characterAddress, ObjectIndex = objectIndex, Slot = slot, Other = other,
             EntityId = ((GameObject*)characterAddress)->EntityId, GlamourState = glamourBase64,
         };
-        var drops = Droppable[slot.ApiSlot];
+        var coverage = dismemberment.ClassifyGear(characterAddress, slot.ModelSlot);
+        var drops = PiecesFor(coverage);
         if (other)
         {
             var retired = dismemberment.RetireOldestOthersGearPieces(MaxOthersDroppedPieces - drops.Length);
@@ -579,9 +528,9 @@ public unsafe class KoStripController : IDisposable
         }
         foreach (var drop in drops)
         {
-            var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, drop.KeepSlot,
-                glamourBase64, hideSkin: drop.Clothing, hiddenOppositeRootBone: drop.HiddenOppositeRootBone,
-                slideOff: slideOff);
+            var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, slot.ModelSlot, drop.Kind,
+                glamourBase64, hideSkin: GearCoverage.IsClothing(drop.Kind),
+                hiddenOppositeRootBone: drop.HiddenOppositeRootBone, slideOff: slideOff);
             if (operation == null)
             {
                 foreach (var piece in preparation.Pieces) piece.Cancel();
@@ -591,7 +540,7 @@ public unsafe class KoStripController : IDisposable
             preparation.Pieces.Add(operation);
         }
         preparedStrips.Add(preparation);
-        log.Info($"KoStrip: preparing slot {slot.ApiSlot} ({drops.Length} piece(s)); waiting for rendered appearance");
+        log.Info($"KoStrip: preparing slot {slot.ApiSlot} as {coverage.Kind} ({drops.Length} piece(s)); waiting for rendered appearance");
         return true;
     }
 

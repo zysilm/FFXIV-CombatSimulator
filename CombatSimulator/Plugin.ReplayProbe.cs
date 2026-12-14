@@ -227,8 +227,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         {
             DrawReplayActions(e, link);
             ImGui.Separator();
-            ImGui.TextWrapped("Enemies: " + string.Join(", ", roster.Enemies.Select(a => a.Name)));
-            if (roster.Allies.Length > 0) ImGui.TextWrapped("Allies: " + string.Join(", ", roster.Allies.Select(a => a.Name)));
+            ImGui.TextWrapped("Enemies: " + Names.Actors(roster.Enemies, ", "));
+            if (roster.Allies.Length > 0) ImGui.TextWrapped("Allies: " + Names.Actors(roster.Allies, ", "));
         }
         else
         {
@@ -284,9 +284,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var button = unit->GetComponentButtonById(id);
         if (button == null || !button->IsEnabled) return false;
         var node = &button->AtkComponentBase.OwnerNode->AtkResNode;
+        // Identified by node id only: the button's text is in the client's language.
         if (!node->IsVisible() || !node->IsEventRegistered(AtkEventType.ButtonClick)) return false;
-        if (id == 49 && (button->ButtonTextNode == null || button->ButtonTextNode->NodeText.ToString() != "Play"))
-            return false;
         AtkEventDispatcher.Event click = default;
         click.State.EventType = AtkEventType.ButtonClick;
         return node->DispatchEvent(&click);
