@@ -97,7 +97,11 @@ Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.Ordin
     QuestRosterMap.Profiles.Length - 3);
 Check(DutyBattle.Find(0x80000000u | 100) is { Zone: 1242, Anchor: 0, LayoutPoint: { Y: -87.9f } });
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
-Check(DutyBattle.All.Count(d => !d.Dungeon) == 104);
+Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);
+Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71);
+Check(DutyBattle.All.All(d => d.Kind == d.Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" }));
+// The kind no longer follows the instance range: every raid is a 30000 row, every earlier entry keeps its kind.
+Check(DutyBattle.All.All(d => d.Type == (d.Instance < 20000 ? DutyType.Dungeon : d.Instance < 30000 || d.Instance == 64013 ? DutyType.Trial : DutyType.Raid)));
 Check(QuestRosterMap.Profiles.Select(p => p.Battle).Distinct().Count() == QuestRosterMap.Profiles.Length);
 Check(DutyBattle.All.Select(d => d.Cut).Distinct().Count() == DutyBattle.All.Length);
 Check(DutyBattle.All.Select(d => d.Journal).Distinct().Count() == DutyBattle.All.Length);
@@ -114,12 +118,15 @@ foreach (var duty in DutyBattle.All)
     Check(duty.Zone > 0 && (duty.Anchor > 0) != duty.LayoutPoint.HasValue);
     Check(duty.Bosses.Length > 0 && duty.Bosses.All(a => a.Boss && a.NameId > 0 && a.BaseId > 0));
 }
-Check(DutyBattle.Intermediate.Length == 198);
-Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 101);
+Check(DutyBattle.Intermediate.Length == 229);
+Check(DutyBattle.Intermediate.Count(d => d.Dungeon) == 204 && DutyBattle.Intermediate.Count(d => d.Type == DutyType.Raid) == 25);
+Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 111);
+Check(DutyBattle.Intermediate.Select(d => d.Key).Distinct().Count() == DutyBattle.Intermediate.Length);
+Check(DutyBattle.Intermediate.All(d => DutyBattle.HasRooms(d.Instance)) && !DutyBattle.HasRooms(68) && DutyBattle.HasRooms(30058));
 foreach (var room in DutyBattle.Intermediate)
 {
     var opening = DutyBattle.All.Single(d => d.Instance == room.Instance);
-    Check(room.Dungeon && room.RoomNumber is 1 or 2 && room.Zone == opening.Zone);
+    Check(room.Type == opening.Type && room.Type != DutyType.Trial && room.RoomNumber is >= 1 and <= 3 && room.Zone == opening.Zone);
     Check(room.Cut == opening.Cut && room.Journal == opening.Journal);
     Check(DutyBattle.Find(room.Key) == room && DutyBattle.Find(opening.Key) == opening);
     Check(room.Anchor == 0 && room.LandingY == null && room.LayoutPoint is { } p && float.IsFinite(p.X + p.Y + p.Z));

@@ -39,7 +39,12 @@ public partial class CombatEngine
         public void RaiseHit(SimulatedEntityState source, SimulatedEntityState target, int damage) => engine.targeting.RegisterHit(source, target, damage);
         public void RaiseDamageLanded(SimulatedEntityState target, DamageResult damage, SimulatedEntityState? source) => engine.OnDamageLanded?.Invoke(target, damage, source);
         public void RaisePlayerDamagedByNpc() => engine.OnPlayerDamagedByNpc?.Invoke();
-        public void RaisePlayerHitByNpc(uint npcId) => engine.OnPlayerHitByNpc?.Invoke(npcId);
+        public void RaisePlayerHitByNpc(uint npcId)
+        {
+            // Hit and still standing: the weapon comes out for the rest of the fight.
+            engine.DrawPlayerWeaponForFight("hit by an enemy", instant: false);
+            engine.OnPlayerHitByNpc?.Invoke(npcId);
+        }
         public void TakeCaptive(SimulatedEntityState friend) => engine.TakeCaptive(friend);
         public void AddLogEntry(string message, CombatLogType type) => engine.AddLogEntry(message, type);
         public void OnEntityDeath(SimulatedEntityState entity) => engine.OnEntityDeath(entity);

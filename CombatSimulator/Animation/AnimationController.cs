@@ -16,6 +16,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Object;
 using Lumina.Excel.Sheets;
 // Alias only the VfxObject type so we don't pull in Graphics.Scene.Object (clashes with System.Object).
 using VfxObject = FFXIVClientStructs.FFXIV.Client.Graphics.Scene.VfxObject;
+using GameUIState = FFXIVClientStructs.FFXIV.Client.Game.UI.UIState;
 
 // ActorVfxCreate spawns a .avfx on an actor (same function VFXEditor / Brio use)
 // Signature from VFXEditor: scans the function body directly
@@ -113,10 +114,11 @@ public unsafe class AnimationController : IDisposable
     // as success feedback. Direct replay via the play function doesn't work (it needs the caller's
     // finalize step), so we re-trigger the timeline instead.
     private bool allowGuardTingOnce;
-    private bool guardVisualRestorePending;
-    private bool guardSavedWeaponDrawn;
-    private byte guardSavedModelState;
-    private float guardVisualRestoreTimer;
+    // A game draw of the player's weapon asked for during a fight (DrawPlayerWeaponForFight) that has not shown on
+    // the model yet, and how long ago.
+    private bool weaponDrawPending;
+    private float weaponDrawWaited;
+    private float weaponKeepOutTimer;
     private bool playerSessionVisualCaptured;
     private bool playerSessionWeaponDrawn;
     private byte playerSessionModelState;
@@ -782,7 +784,7 @@ public unsafe class AnimationController : IDisposable
     public void Tick(float deltaTime)
     {
         swingRates.Clear();
-        TickGuardVisualRestore(deltaTime);
+        TickWeaponDraw(deltaTime);
         TickPendingTargetVfx(deltaTime);
         TickPendingNpcTimelineVfx(deltaTime);
 
@@ -1805,6 +1807,15 @@ public unsafe class AnimationController : IDisposable
             else if (player != null && player.Address != nint.Zero)
             {
                 var character = (Character*)player.Address;
+                // Drawn during the fight through the game (DrawPlayerWeaponForFight): sheathed through the game too,
+                // so the game and the server do not go on holding it out while the model shows it sheathed.
+                var ui = GameUIState.Instance();
+                if (ui != null && ActionCombat.PlayerWeaponDraw.SheatheOnRestore(playerSessionWeaponDrawn, ui->WeaponState.IsUnsheathed))
+                {
+                    ui->WeaponState.SetUnsheathed(false, true, false);
+                    log.Info("WeaponDraw: the weapon was sheathed before the fight; sheathed through the game.");
+                }
+                weaponDrawPending = false;
                 character->Timeline.IsWeaponDrawn = playerSessionWeaponDrawn;
                 character->Timeline.ModelState = playerSessionModelState;
                 character->CharacterData.InCombat = playerSessionInCombat;
@@ -1818,32 +1829,6 @@ public unsafe class AnimationController : IDisposable
         finally
         {
             playerSessionVisualCaptured = false;
-        }
-    }
-
-    public void RestorePlayerGuardVisualState()
-    {
-        if (!guardVisualRestorePending)
-            return;
-
-        try
-        {
-            var player = Core.Services.ObjectTable.LocalPlayer;
-            if (player != null && player.Address != nint.Zero)
-            {
-                var character = (Character*)player.Address;
-                character->Timeline.IsWeaponDrawn = guardSavedWeaponDrawn;
-                character->Timeline.ModelState = guardSavedModelState;
-            }
-        }
-        catch (Exception ex)
-        {
-            log.Warning(ex, "Failed to restore player guard visual state.");
-        }
-        finally
-        {
-            guardVisualRestorePending = false;
-            guardVisualRestoreTimer = 0f;
         }
     }
 
@@ -1885,9 +1870,7 @@ public unsafe class AnimationController : IDisposable
                 character, CharacterSetupContainer.CopyFlags.None);
             character->SetMode(CharacterModes.Normal, 0);
             emotePlayer.ResetEmote(character);
-
-            guardVisualRestorePending = false;
-            guardVisualRestoreTimer = 0f;
+            weaponDrawPending = false;
         }
         catch (Exception ex)
         {
@@ -1940,6 +1923,7 @@ public unsafe class AnimationController : IDisposable
     /// </summary>
     public void PlayPlayerDeath(bool forceCombatDeath = false)
     {
+        weaponDrawPending = false;
         try
         {
             var player = Core.Services.ObjectTable.LocalPlayer;
@@ -2474,17 +2458,9 @@ public unsafe class AnimationController : IDisposable
         if (player == null || player.Address == nint.Zero)
             return;
 
+        // The guard has drawn the weapon for the rest of the fight just before (PlayerGuardController ->
+        // DrawPlayerWeaponForFight); nothing is put back when the pose ends.
         var character = (Character*)player.Address;
-        if (!guardVisualRestorePending)
-        {
-            guardSavedWeaponDrawn = character->Timeline.IsWeaponDrawn;
-            guardSavedModelState = character->Timeline.ModelState;
-            guardVisualRestorePending = true;
-        }
-
-        guardVisualRestoreTimer = GuardAnimationDuration;
-        character->Timeline.IsWeaponDrawn = true;
-        character->Timeline.ModelState = 1;
         character->Timeline.PlayActionTimeline(GuardTimelineInUse);
     }
 
@@ -2533,14 +2509,119 @@ public unsafe class AnimationController : IDisposable
         }
     }
 
-    private void TickGuardVisualRestore(float deltaTime)
+    /// <summary>
+    /// Bring the local player's weapon out for the rest of the fight (a guard, an attack or a hit; rules in
+    /// <see cref="ActionCombat.PlayerWeaponDraw"/>): the game's own draw, the one the Draw/Sheathe command uses and
+    /// tells the server about, so the stance changes and the game keeps it out. <paramref name="instant"/> for a
+    /// guard or attack, whose own animation plays at once; a hit gets the draw animation. <paramref name="canDraw"/>:
+    /// a fight is running and the player is up (alive, not captive, not a ragdoll), which the caller (CombatEngine)
+    /// knows. Nothing when it is already out, or while the game owns the player's state (mounted, sitting, ...).
+    /// </summary>
+    public void DrawPlayerWeaponForFight(string cause, bool instant, bool canDraw)
     {
-        if (!guardVisualRestorePending)
-            return;
+        try
+        {
+            var player = Core.Services.ObjectTable.LocalPlayer;
+            if (player == null || player.Address == nint.Zero)
+                return;
+            var character = (Character*)player.Address;
+            var ui = GameUIState.Instance();
+            if (ui == null)
+                return;
+            var step = ActionCombat.PlayerWeaponDraw.Decide(
+                canDraw, canDraw ? PlayerBusyReason() : null, character->Timeline.IsWeaponDrawn,
+                ui->WeaponState.IsUnsheathed, weaponDrawPending);
+            switch (step)
+            {
+                case ActionCombat.WeaponDrawStep.ShowDrawn:
+                    ShowPlayerWeaponDrawn(character);
+                    log.Info($"WeaponDraw: {cause}; the game already holds the weapon out, shown drawn.");
+                    break;
+                case ActionCombat.WeaponDrawStep.GameDraw:
+                    ui->WeaponState.SetUnsheathed(true, true, instant);
+                    var shown = character->Timeline.IsWeaponDrawn;
+                    if (ActionCombat.PlayerWeaponDraw.ShowAfterGameDraw(instant, shown, 0f))
+                        ShowPlayerWeaponDrawn(character);
+                    else if (!shown)
+                    {
+                        weaponDrawPending = true;
+                        weaponDrawWaited = 0f;
+                    }
+                    log.Info($"WeaponDraw: {cause}; drawing the weapon for the rest of the fight " +
+                             $"({(instant ? "instant" : "with the draw animation")}; on the model {(shown ? "at once" : instant ? "set by hand" : "pending")}).");
+                    break;
+            }
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, "WeaponDraw: failed to draw the player's weapon.");
+        }
+    }
 
-        guardVisualRestoreTimer = MathF.Max(0f, guardVisualRestoreTimer - deltaTime);
-        if (guardVisualRestoreTimer <= 0f)
-            RestorePlayerGuardVisualState();
+    /// <summary>
+    /// Once a second during a fight while the player's weapon is out: hold off the game's auto-sheathe (when the
+    /// player has it on), as the game does itself when the player acts, so the weapon stays out between blows.
+    /// </summary>
+    public void KeepPlayerWeaponOutForFight(float deltaTime)
+    {
+        weaponKeepOutTimer -= deltaTime;
+        if (weaponKeepOutTimer > 0f)
+            return;
+        weaponKeepOutTimer = 1f;
+        try
+        {
+            var ui = GameUIState.Instance();
+            if (ui == null || !ui->WeaponState.IsUnsheathed || PlayerBusyReason() != null)
+                return;
+            if (ui->WeaponState.CanAutoSheathe())
+                ui->WeaponState.ExtendAutoSheatheTimer();
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, "WeaponDraw: failed to hold off the auto-sheathe.");
+        }
+    }
+
+    // The weapon drawn on the model, in the combat stance (as SetBattleStance does for an NPC).
+    private static void ShowPlayerWeaponDrawn(Character* character)
+    {
+        character->Timeline.IsWeaponDrawn = true;
+        character->Timeline.ModelState = 1;
+    }
+
+    // A game draw that has not shown on the model yet: shown by hand once it has had its time.
+    private void TickWeaponDraw(float deltaTime)
+    {
+        if (!weaponDrawPending)
+            return;
+        weaponDrawWaited += deltaTime;
+        try
+        {
+            var player = Core.Services.ObjectTable.LocalPlayer;
+            if (player == null || player.Address == nint.Zero)
+            {
+                weaponDrawPending = false;
+                return;
+            }
+            var character = (Character*)player.Address;
+            if (character->Timeline.IsWeaponDrawn)
+            {
+                weaponDrawPending = false;
+                return;
+            }
+            if (!ActionCombat.PlayerWeaponDraw.ShowAfterGameDraw(false, false, weaponDrawWaited))
+                return;
+            weaponDrawPending = false;
+            if (PlayerBusyReason() != null)
+                return;
+            ShowPlayerWeaponDrawn(character);
+            log.Info($"WeaponDraw: the game's draw had not shown after {weaponDrawWaited:F1}s; shown drawn by hand.");
+        }
+        catch (Exception ex)
+        {
+            weaponDrawPending = false;
+            log.Warning(ex, "WeaponDraw: failed to check the draw.");
+        }
     }
 
     public void PlayEnemyTelegraphWarning(SimulatedNpc npc)

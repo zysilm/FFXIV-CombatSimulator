@@ -10,18 +10,24 @@ namespace CombatSimulator;
 
 public sealed unsafe partial class CombatSimulatorPlugin
 {
-    // Chapter and Kind index Chapters and FightKinds; chapter -1 is "Other".
+    // Chapter and Kind index Chapters and FightKinds; chapter -1 is "Other". Story and Duty are
+    // BattleOrder ranks: story order for everything, Duty Finder order for dungeons, trials and raids.
     private sealed record FightEntry(QuestRoster Roster, BattleLink Link, QuestMap? Normal, QuestMap? Event,
-        int Chapter, int Kind, string Label, string Search);
+        int Chapter, int Kind, string Label, string Search, int Story, int Duty);
 
     private FightEntry[]? fights;
     private FightEntry[] matches = [];
     private FightEntry? selectedFight;
     private static readonly string[] ChapterNames = ["All chapters", "A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
     // Quests are listed by journal group, so every choice can match something.
-    private static readonly string[] FightKindNames = [.. QuestCategory.Names, "Dungeon", "Trial"];
+    private static readonly string[] FightKindNames = [.. QuestCategory.Names, "Dungeon", "Trial", "Raid"];
+    private static int DutyKind(DutyBattle duty) => QuestCategory.Names.Length + duty.Type switch
+    {
+        DutyType.Dungeon => 0, DutyType.Trial => 1, _ => 2,
+    };
     private static string[]? chapters, fightKinds;
     private static BattleNames? battleNames;
+    private static BattleOrder? battleOrder;
     private string fightSearch = "";
     private int chapterFilter, kindFilter;
 
@@ -30,6 +36,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
         Services.DataManager.GetExcelSheet<Quest>(), Services.DataManager.GetExcelSheet<QuestBattle>(),
         Services.DataManager.GetExcelSheet<ContentFinderCondition>(), Services.DataManager.GetExcelSheet<BNpcName>(),
         Services.DataManager.GetExcelSheet<ENpcResident>());
+
+    private static BattleOrder Order => battleOrder ??= BattleOrder.Build(QuestRosterMap.Profiles,
+        Services.DataManager.GetExcelSheet<Quest>(), Services.DataManager.GetExcelSheet<QuestBattle>(),
+        Services.DataManager.GetExcelSheet<ScenarioTree>(), Services.DataManager.GetExcelSheet<ContentFinderCondition>(),
+        Services.DataManager.GetExcelSheet<CompleteJournal>());
 
     // Filter labels: the game's own words by row id on other clients, our English on English ones.
     private static void LoadFilterNames()
@@ -61,7 +72,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
             id => Services.DataManager.GetExcelSheet<Level>().GetRowOrDefault(id));
         var map = normal ?? special;
         var duty = DutyBattle.Find(roster.Battle);
-        var kind = duty == null ? 2 : duty.Dungeon ? QuestCategory.Names.Length : QuestCategory.Names.Length + 1;
+        var kind = duty == null ? 2 : DutyKind(duty);
         var zone = FieldBattle.Find(roster.Battle)?.EventZone ?? map?.Zone ?? 0;
         var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
         // A quest belongs to its own expansion and journal group, wherever it is fought.
@@ -76,19 +87,22 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var names = Names;
         var title = names.Title(roster);
         var actors = names.Actors(roster.Enemies.Concat(roster.Allies), " ");
-        var label = duty is { Dungeon: true, RoomNumber: 0 }
+        var label = duty is { RoomNumber: 0 } && (duty.Dungeon || DutyBattle.HasRooms(duty.Instance))
             ? $"{title} - Final Boss: {names.Actors(roster.Enemies, " & ")}"
             : title;
         // The English title stays searchable on every client.
         var english = title == roster.Title ? "" : " " + roster.Title;
-        return new(roster, link, normal, special, chapter, kind, label, $"{label} {map?.Name} {actors}{english}");
+        var order = Order;
+        return new(roster, link, normal, special, chapter, kind, label, $"{label} {map?.Name} {actors}{english}",
+            order.Story(roster), order.Duty(roster));
     }
 
     private string? FightBlocked()
     {
         if (!InReplayInn()) return "Available in an inn room.";
-        if (combatEngine.IsActive || bailStarted != 0 || mapRequest != null || Services.Condition[ConditionFlag.InCombat])
-            return "Battle or transfer in progress.";
+        if (SceneTravelGuard.StartBlocked(TravelNow(), ReadHyper(out _)) is { } travel) return travel;
+        if (combatEngine.IsActive || Services.Condition[ConditionFlag.InCombat])
+            return "Battle in progress.";
         var journal = Services.GameGui.GetAddonByName("CutSceneReplay", 1);
         if (replayStarted != 0 || !journal.IsNull && journal.IsVisible || Services.Condition[ConditionFlag.OccupiedInQuestEvent])
             return "Close the journal or finish the event.";
@@ -103,7 +117,9 @@ public sealed unsafe partial class CombatSimulatorPlugin
         if (fights == null)
         {
             LoadFilterNames();
-            fights = QuestRosterMap.Profiles.Select(MakeFightEntry).OrderBy(f => f.Label).ToArray();
+            // Expansion first ("Other" last), then story order. Stable for equal ranks.
+            fights = QuestRosterMap.Profiles.Select(MakeFightEntry)
+                .OrderBy(f => f.Chapter < 0 ? int.MaxValue : f.Chapter).ThenBy(f => f.Story).ToArray();
         }
         var chapterNames = chapters!;
         var kindNames = fightKinds!;
@@ -119,14 +135,22 @@ public sealed unsafe partial class CombatSimulatorPlugin
         if (changed)
         {
             var term = fightSearch.Trim();
-            matches = fights.Where(f => (chapterFilter == 0 || f.Chapter == chapterFilter) &&
+            var found = fights.Where(f => (chapterFilter == 0 || f.Chapter == chapterFilter) &&
                 (kindFilter == 0 || f.Kind == kindFilter) &&
-                f.Search.Contains(term, StringComparison.OrdinalIgnoreCase)).ToArray();
+                f.Search.Contains(term, StringComparison.OrdinalIgnoreCase));
+            // A duty kind lists in Duty Finder order; everything else keeps story order.
+            matches = (kindFilter >= QuestCategory.Names.Length
+                ? found.OrderBy(f => f.Chapter < 0 ? int.MaxValue : f.Chapter).ThenBy(f => f.Duty)
+                : found).ToArray();
             selectedFight = matches.FirstOrDefault();
         }
-        // Reserve room for the selection, destination, event warning and launch row.
+        // Why the last transfer stopped, or what is still on and how to clear it.
+        var leftover = ReadHyper(out _) is { Leftover: true } && mapRequest == null && bailStarted == 0 && sceneTrip == null
+            ? "Hyperborea is still on from an earlier trip. Bail out resets it." : null;
+        var notice = travelNotice ?? leftover;
+        // Reserve room for the selection, notice, destination, event warning and launch row.
         var line = ImGui.GetTextLineHeightWithSpacing();
-        var footer = line * 3 + ImGui.GetFrameHeightWithSpacing() + 16f;
+        var footer = line * (notice != null ? 5 : 3) + ImGui.GetFrameHeightWithSpacing() + 16f;
         var listHeight = MathF.Max(line * 7, ImGui.GetContentRegionAvail().Y - footer);
         if (ImGui.BeginListBox("##fights", new Vector2(width, listHeight)))
         {
@@ -138,6 +162,12 @@ public sealed unsafe partial class CombatSimulatorPlugin
         if (selectedFight is not { } entry) { ImGui.TextDisabled("No matches"); return; }
         ImGui.TextDisabled($"{matches.Length} matches  /  {(entry.Chapter < 0 ? "Other" : chapterNames[entry.Chapter])}  /  {kindNames[entry.Kind]}");
         var blocked = FightBlocked();
+        if (notice != null)
+        {
+            ImGui.PushStyleColor(ImGuiCol.Text, new Vector4(1f, .72f, .25f, 1f));
+            ImGui.TextWrapped(notice);
+            ImGui.PopStyleColor();
+        }
         var state = CheckMapPlugin(out _, statusOnly: true);
         bool travel = (entry.Normal ?? entry.Event) != null && state is MapPlugin.Enabled or MapPlugin.Disabled;
         void Launch(QuestMap? map, SceneMode mode)
@@ -169,8 +199,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         {
             ImGui.SameLine();
             // Same action and colour as the toolbar's Bail.
-            if (Button("Bail out", new Vector4(.75f, .12f, .12f, 1), CanBailScene() ? null : "No scene to leave.",
-                "Stop the scene, return to the inn and disable Hyperborea.")) BeginBail();
+            if (Button("Bail out", new Vector4(.75f, .12f, .12f, 1), CanBailScene() ? null : "No scene, transfer or Hyperborea session to leave.",
+                "Stop the scene or a pending transfer, return to the inn and disable Hyperborea.")) BeginBail();
         }
         if (!travel)
         {

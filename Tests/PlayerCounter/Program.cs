@@ -191,6 +191,25 @@ Check(Near(GuardRing.CounterMultiplier(GuardRing.ShrinkSpeed(0.39f, 1f)), 3.321f
 Check(Near(GuardRing.CounterMultiplier(GuardRing.ShrinkSpeed(0.6f, 1f)), 2.529f, 2e-3f), "uncued strike, Easy (0.6 s): x2.53");
 Check(Near(GuardRing.CounterMultiplier(GuardRing.ShrinkSpeed(0.3f, 1f)), 4.0f), "uncued strike, Hard (0.3 s): x4.0");
 
+// ---- The weapon comes out during a fight and stays out (CombatSimulator/Action/PlayerWeaponDraw.cs) ----
+Check(PlayerWeaponDraw.Decide(true, null, drawnOnModel: false, gameHoldsDrawn: false, drawPending: false) == WeaponDrawStep.GameDraw,
+    "sheathed in a fight: the game's own draw");
+Check(PlayerWeaponDraw.Decide(true, null, true, true, false) == WeaponDrawStep.None, "already out: nothing (every later guard, attack or hit)");
+Check(PlayerWeaponDraw.Decide(true, null, false, false, drawPending: true) == WeaponDrawStep.None, "a draw on its way is not asked for twice");
+Check(PlayerWeaponDraw.Decide(true, null, false, gameHoldsDrawn: true, false) == WeaponDrawStep.ShowDrawn,
+    "the game holds it out but the model shows it sheathed: only the model is brought in line, no second draw");
+Check(PlayerWeaponDraw.Decide(canDraw: false, null, false, false, false) == WeaponDrawStep.None, "no fight, dead, captive or a ragdoll: never");
+Check(PlayerWeaponDraw.Decide(true, "mounted", false, false, false) == WeaponDrawStep.None, "mounted (or sitting, in an event...): never");
+// The user sheathes by hand mid-fight: the model and the game both say sheathed again, so the next blow draws again.
+Check(PlayerWeaponDraw.Decide(true, null, false, false, false) == WeaponDrawStep.GameDraw, "sheathed by hand: the next guard, attack or hit draws again");
+Check(PlayerWeaponDraw.ShowAfterGameDraw(instant: true, drawnOnModel: false, waited: 0f), "a guard or attack shows the weapon at once if the game's draw has not");
+Check(!PlayerWeaponDraw.ShowAfterGameDraw(true, drawnOnModel: true, 0f), "nothing to show when the game's draw already shows");
+Check(!PlayerWeaponDraw.ShowAfterGameDraw(false, false, PlayerWeaponDraw.DrawShowsWithin - 0.01f), "a hit's draw animation is given its time");
+Check(PlayerWeaponDraw.ShowAfterGameDraw(false, false, PlayerWeaponDraw.DrawShowsWithin), "then shown by hand if it never showed");
+Check(PlayerWeaponDraw.SheatheOnRestore(drawnBeforeFight: false, gameHoldsDrawn: true), "sheathed before the fight, drawn by it: sheathed through the game at the end");
+Check(!PlayerWeaponDraw.SheatheOnRestore(drawnBeforeFight: true, gameHoldsDrawn: true), "drawn before the fight: left out");
+Check(!PlayerWeaponDraw.SheatheOnRestore(false, gameHoldsDrawn: false), "already sheathed: nothing sent");
+
 if (args.Contains("--table"))
     foreach (var frame in new[] { 9, 10, 12, 15, 20, 25, 30, 35, 40, 45, 50, 60 })
         Console.WriteLine($"frame {frame,2}  {frame / 30f:F2} s  {GuardRing.ShrinkSpeed(frame / 30f, 1f):F2} closes/s  x{GuardRing.CounterMultiplier(GuardRing.ShrinkSpeed(frame / 30f, 1f)):F2}");

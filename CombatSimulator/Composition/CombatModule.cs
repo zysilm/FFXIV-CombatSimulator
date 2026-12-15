@@ -122,6 +122,7 @@ internal sealed class CombatModule
             animationController,
             config,
             () => combatEngine.State.PlayerState.IsAlive,
+            () => combatEngine.DrawPlayerWeaponForFight("guard", instant: true),
             log);
         playerGuardController.OnChainGuardResolved += combatEngine.RestorePlayerGuardMp;
         telegraphSystem = new CombatSimulator.ActionCombat.TelegraphSystem(

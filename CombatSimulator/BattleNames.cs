@@ -19,6 +19,9 @@ internal sealed class BattleNames
     internal string Actor(QuestActor actor) =>
         actors.TryGetValue((actor.BaseId, actor.NameId), out var shown) ? Keep(shown, actor.Name) : actor.Name;
     internal string Actors(IEnumerable<QuestActor> list, string separator) => string.Join(separator, list.Select(Actor));
+    // Whether the sheets supplied the shown text (otherwise the English literal is shown).
+    internal bool HasTitle(QuestRoster roster) => titles.ContainsKey(roster.Battle);
+    internal bool HasActor(QuestActor actor) => actors.ContainsKey((actor.BaseId, actor.NameId));
 
     // The same name in other letter case keeps the catalogue's capitalisation (English only).
     private static string Keep(string shown, string literal) =>

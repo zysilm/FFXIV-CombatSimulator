@@ -10,10 +10,13 @@ namespace CombatSimulator;
 
 public sealed unsafe partial class CombatSimulatorPlugin
 {
-    private sealed record SceneTrip(uint Inn, uint Zone, nint Player, WeakReference<object> Origin);
+    // Reset: a trip made up from Hyperborea's own return point (Bail on a left-over session), not one we started.
+    private sealed record SceneTrip(uint Inn, uint Zone, nint Player, WeakReference<object> Origin, bool Reset = false);
     // A weak reference to Hyperborea's actual return record survives a simulator reload
     // without retaining either plugin or accepting an unrelated manual trip.
     private const string TripKey = "CombatSimulator.SceneTrip.v1";
+    // Set when the plugin unloads while Bail is returning: the next instance finishes it.
+    private const string BailKey = "CombatSimulator.SceneTrip.Bail.v1";
     private SceneTrip? sceneTrip;
     private bool triedRecovery;
 
@@ -24,17 +27,67 @@ public sealed unsafe partial class CombatSimulatorPlugin
         AppDomain.CurrentDomain.SetData(TripKey, (trip.Inn, trip.Zone, trip.Player, trip.Origin));
     }
 
+    // Once after load: adopt a trip the previous instance left (so Bail can revert it), finish its Bail,
+    // or point at Bail when Hyperborea was left on some other way.
     private void RecoverTrip()
     {
-        if (triedRecovery || AreaChange.InProgress || Services.ObjectTable.LocalPlayer == null) return;
+        if (triedRecovery || AreaChange.InProgress || Services.ObjectTable.LocalPlayer is not { } player) return;
         triedRecovery = true;
-        if (AppDomain.CurrentDomain.GetData(TripKey) is not ValueTuple<uint, uint, nint, WeakReference<object>> data ||
-            data.Item3 != Services.ObjectTable.LocalPlayer.Address || clientState.TerritoryType != data.Item2 ||
-            !data.Item4.TryGetTarget(out var saved) ||
-            CheckMapPlugin(out var assembly, inTransit: true) != MapPlugin.Enabled || assembly == null ||
-            !ReferenceEquals(saved, assembly.GetType("Hyperborea.Gui.UI")?.GetField("SavedZoneState")?.GetValue(null))) return;
-        sceneTrip = new(data.Item1, data.Item2, data.Item3, data.Item4);
-        log.Info($"QuestMap: recovered Bail for zone={data.Item2} after reload");
+        bool bailing = AppDomain.CurrentDomain.GetData(BailKey) is true;
+        AppDomain.CurrentDomain.SetData(BailKey, null);
+        var hyper = ReadHyper(out var assembly);
+        var stored = AppDomain.CurrentDomain.GetData(TripKey) as ValueTuple<uint, uint, nint, WeakReference<object>>?;
+        bool matches = stored is { } r && r.Item3 == player.Address && r.Item4.TryGetTarget(out var saved) && assembly != null &&
+            ReferenceEquals(saved, assembly.GetType("Hyperborea.Gui.UI")?.GetField("SavedZoneState")?.GetValue(null));
+        var territory = clientState.TerritoryType;
+        var action = SceneTravelGuard.OnLoad(hyper, matches, bailing, territory, stored?.Item1 ?? 0, stored?.Item2 ?? 0);
+        switch (action)
+        {
+            case LoadAction.AdoptTrip:
+            case LoadAction.ResumeBail:
+                var data = stored!.Value;
+                sceneTrip = new(data.Item1, data.Item2, data.Item3, data.Item4);
+                if (action == LoadAction.AdoptTrip)
+                {
+                    travelNotice = "A map trip from before the plugin reloaded is still open. Bail out returns to the inn.";
+                    log.Info($"QuestMap: recovered Bail for zone={data.Item2} after reload (in zone={territory})");
+                }
+                else
+                {
+                    log.Info($"QuestMap: resuming Bail after reload zone={data.Item2} inn={data.Item1} now in={territory} hyperborea={hyper}");
+                    QueueReturn();
+                }
+                break;
+            case LoadAction.OfferReset:
+                travelNotice = "Hyperborea was left on before the plugin loaded. Bail out resets it.";
+                log.Warning($"QuestMap: Hyperborea left on at load ({hyper}, zone={territory}, our record={(stored != null ? "stale" : "none")}); Bail out resets it");
+                break;
+        }
+    }
+
+    // Plugin unload: switch off what a wait switched on, or leave the trip for the next instance to adopt.
+    private void DisposeSceneTravel()
+    {
+        if (Services.ObjectTable.LocalPlayer == null) return;
+        try
+        {
+            var hyper = ReadHyper(out var assembly);
+            switch (SceneTravelGuard.OnDispose(TravelNow(), hyper))
+            {
+                case DisposeAction.SwitchOffOwnEnable when assembly != null:
+                    new HyperControl(assembly).Disable();
+                    log.Info("QuestMap: unloading while waiting; switched Hyperborea back off");
+                    break;
+                case DisposeAction.ResumeBailOnNextLoad:
+                    AppDomain.CurrentDomain.SetData(BailKey, true);
+                    log.Info($"QuestMap: unloading during Bail (revert sent={revertSent}); the next load finishes it");
+                    break;
+                case DisposeAction.AdoptOnNextLoad:
+                    log.Info($"QuestMap: unloading during a trip ({hyper}); the next load adopts it for Bail");
+                    break;
+            }
+        }
+        catch (Exception ex) { log.Warning($"QuestMap: unload cleanup failed: {ex.GetBaseException().Message}"); }
     }
     private bool localScene, autoAttempted, linkedCombat;
     private long bailStarted, returnedAt;
@@ -161,20 +214,67 @@ public sealed unsafe partial class CombatSimulatorPlugin
         }
     }
 
-    private bool CanBailScene() => bailStarted == 0 && (mapRequest == null || loadingMap) && clientState.IsLoggedIn &&
-        !AreaChange.InProgress && (localScene || sceneTrip is { } trip &&
-            (clientState.TerritoryType == trip.Zone || clientState.TerritoryType == trip.Inn) &&
-            (!combatEngine.IsActive || linkedCombat));
+    private TravelState TravelNow() => new(
+        Waiting: mapRequest != null && !loadingMap,
+        Loading: mapRequest != null && loadingMap,
+        Trip: sceneTrip is { } trip && (clientState.TerritoryType == trip.Zone || clientState.TerritoryType == trip.Inn),
+        Bailing: bailStarted != 0,
+        LocalScene: localScene,
+        Combat: combatEngine.IsActive,
+        LinkedCombat: linkedCombat,
+        OwnEnable: enabledForRequest);
+
+    // Bail works from every state: a pending wait, a load, a trip, a local scene, or Hyperborea left on.
+    private bool CanBailScene() => clientState.IsLoggedIn && !AreaChange.InProgress &&
+        SceneTravelGuard.Bail(TravelNow(), ReadHyper(out _)) != BailSteps.None;
 
     private void BeginBail()
     {
-        if (!CanBailScene()) return;
-        if (mapRequest != null) { CancelMap(); return; }
-        mainWindow.StopFastCombat(false);
-        ReleaseSceneClimate();
-        localScene = false;
-        if (sceneTrip == null) return;
-        QueueReturn();
+        if (!clientState.IsLoggedIn || AreaChange.InProgress) return;
+        var hyper = ReadHyper(out _);
+        var steps = SceneTravelGuard.Bail(TravelNow(), hyper);
+        if (steps == BailSteps.None) return;
+        travelNotice = null;
+        log.Info($"QuestMap: Bail steps={steps} hyperborea={hyper}");
+        if (steps.HasFlag(BailSteps.CancelTravel)) CancelMap();
+        if (steps.HasFlag(BailSteps.StopScene))
+        {
+            mainWindow.StopFastCombat(false);
+            ReleaseSceneClimate();
+            localScene = false;
+        }
+        if (steps.HasFlag(BailSteps.ReturnTrip) && sceneTrip != null) QueueReturn();
+        if (steps.HasFlag(BailSteps.ResetHyperborea)) ResetHyperborea();
+    }
+
+    // Hyperborea is on without a trip of ours. In a map it loaded: Revert to its return point, then switch it
+    // off (the trip path below). At its return point or without one: switch it off now.
+    private void ResetHyperborea()
+    {
+        var hyper = ReadHyper(out var assembly);
+        if (!hyper.Active || assembly == null) return;
+        try
+        {
+            var control = new HyperControl(assembly);
+            var territory = clientState.TerritoryType;
+            if (control.Origin is { } origin && hyper.HasReturn && hyper.ReturnZone != territory &&
+                Services.ObjectTable.LocalPlayer is { } player)
+            {
+                sceneTrip = new(hyper.ReturnZone, territory, player.Address, new(origin), Reset: true);
+                log.Info($"QuestMap: Bail resets Hyperborea from zone={territory} to its return point {hyper.ReturnZone}");
+                QueueReturn();
+                return;
+            }
+            control.Disable();
+            control.CloseWindow();
+            AppDomain.CurrentDomain.SetData(TripKey, null);
+            log.Info($"QuestMap: Bail switched Hyperborea off in zone={territory} (was {hyper})");
+        }
+        catch (Exception ex)
+        {
+            log.Warning($"QuestMap: Bail could not reset Hyperborea: {ex.GetBaseException().Message}");
+            chatGui.PrintError("[CombatSim] Check Hyperborea and Revert manually.");
+        }
     }
 
     private void QueueReturn()
@@ -224,7 +324,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 log.Info("QuestMap: Bail requested Revert");
                 return;
             }
-            if (layout != trip.Inn || !InReplayInn()) { returnedAt = 0; return; }
+            if (layout != trip.Inn || !trip.Reset && !InReplayInn()) { returnedAt = 0; return; }
             if (returnedAt == 0) returnedAt = now;
             if (now - returnedAt < 750) return;
             // Never block Revert on jumping. Bound the wait for physics after returning.
@@ -243,7 +343,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         catch (Exception ex)
         {
             bailStarted = 0;
-            log.Warning($"QuestMap: Bail failed: {ex.GetBaseException().Message}");
+            log.Warning($"QuestMap: Bail failed: {ex.GetBaseException().Message} hyperborea={ReadHyper(out _)}");
+            travelNotice = $"Bail stopped: {ex.GetBaseException().Message}. Press Bail out again, or untick Hyperborea in its window.";
             chatGui.PrintError("[CombatSim] Check Hyperborea and Revert manually.");
         }
     }

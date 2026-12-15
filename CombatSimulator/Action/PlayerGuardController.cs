@@ -22,6 +22,8 @@ public sealed class PlayerGuardController
     private readonly IPluginLog log;
     private readonly IPlayerGuardSettings config;
     private readonly Func<bool> playerCanGuard;
+    // Brings the weapon out for the rest of the fight (CombatEngine.DrawPlayerWeaponForFight) before the guard pose.
+    private readonly Action drawWeapon;
 
     private readonly GuardTimers timers = new();
 
@@ -37,11 +39,13 @@ public sealed class PlayerGuardController
         AnimationController animationController,
         IPlayerGuardSettings config,
         Func<bool> playerCanGuard,
+        Action drawWeapon,
         IPluginLog log)
     {
         this.animationController = animationController;
         this.config = config;
         this.playerCanGuard = playerCanGuard;
+        this.drawWeapon = drawWeapon;
         this.log = log;
     }
 
@@ -56,6 +60,7 @@ public sealed class PlayerGuardController
         switch (timers.Press(playerCanGuard(), config.GuardActiveWindow, animationController.GuardAnimationDuration))
         {
             case GuardPress.Opened:
+                drawWeapon();
                 animationController.PlayPlayerGuardAnimation();
                 return true;
             case GuardPress.Buffered:
@@ -89,6 +94,7 @@ public sealed class PlayerGuardController
         if (player == null || player.Address == nint.Zero)
             return;
         timers.Open(config.GuardActiveWindow, animationController.GuardAnimationDuration);
+        drawWeapon();
         animationController.PlayPlayerGuardAnimation();
         log.Info("Guard: buffered press opens the guard.");
     }

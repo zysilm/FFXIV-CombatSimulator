@@ -445,6 +445,10 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
 
         State.SimulationTime += deltaTime;
 
+        // A weapon out during the fight stays out: the game's auto-sheathe is held off.
+        if (CanDrawPlayerWeapon)
+            animationController.KeepPlayerWeaponOutForFight(deltaTime);
+
         // Track player's current target for victory sequence
         VictorySequence?.TrackTarget(npcSelector.SelectedNpcs);
 
@@ -487,6 +491,18 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
     public void ClearQueuedActions()
     {
     }
+
+    /// <summary>A fight is running and the player is up: alive, not held captive, not a ragdoll.</summary>
+    private bool CanDrawPlayerWeapon
+        => State.IsActive && State.PlayerState.IsAlive && !State.PlayerState.IsCaptive && !playerDeathTriggered && !ragdollController.IsActive;
+
+    /// <summary>
+    /// The player guards, attacks or is hit: their weapon comes out, through the game's own draw, and stays out for
+    /// the rest of the fight (<see cref="AnimationController.DrawPlayerWeaponForFight"/>). <paramref name="instant"/>
+    /// for a guard or attack (its own animation plays now); a hit plays the draw animation.
+    /// </summary>
+    public void DrawPlayerWeaponForFight(string cause, bool instant)
+        => animationController.DrawPlayerWeaponForFight(cause, instant, CanDrawPlayerWeapon);
 
     public bool TryReplacePlayerAttack(uint actionId, ulong targetEntityId)
     {

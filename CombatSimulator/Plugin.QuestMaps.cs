@@ -73,6 +73,28 @@ public sealed unsafe partial class CombatSimulatorPlugin
         catch { return MapPlugin.Unavailable; }
     }
 
+    // Hyperborea's switch, saved position and saved return point, for the travel guard (SceneTravelGuard).
+    private static HyperState ReadHyper(out Assembly? assembly)
+    {
+        assembly = null;
+        try
+        {
+            if (!Services.PluginInterface.InstalledPlugins.Any(p => p.IsLoaded && p.InternalName == "Hyperborea"))
+                return HyperState.Missing;
+            var a = AppDomain.CurrentDomain.GetAssemblies().SingleOrDefault(x => x.GetName().Name == "Hyperborea");
+            if (a == null || a.GetName().Version != new Version(1, 0, 1, 3)) return HyperState.Missing;
+            var type = a.GetType("Hyperborea.Hyperborea")!;
+            var instance = type.GetField("P")!.GetValue(null);
+            if (instance == null) return HyperState.Missing;
+            var ui = a.GetType("Hyperborea.Gui.UI")!;
+            var saved = ui.GetField("SavedZoneState")!.GetValue(null);
+            var zone = saved?.GetType().GetField("ZoneId")?.GetValue(saved) is uint z ? z : saved != null ? uint.MaxValue : 0;
+            assembly = a;
+            return new(true, type.GetField("Enabled")!.GetValue(instance) is true, ui.GetField("SavedPos")!.GetValue(null) != null, zone);
+        }
+        catch { return HyperState.Missing; }
+    }
+
     private static readonly Guid VerifiedHyperborea = new("9142a09c-13ff-4b7b-a40d-db0d35c79e77");
 
     private static void DrawTaskWarning()
@@ -143,6 +165,16 @@ public sealed unsafe partial class CombatSimulatorPlugin
 
     private void QueueMap(BattleLink link, uint inn, QuestMap map, nint player)
     {
+        // Never queue behind a pending, stuck or left-over trip: say why and leave Bail to clear it.
+        if (SceneTravelGuard.StartBlocked(TravelNow(), ReadHyper(out _)) is { } blocked)
+        {
+            travelNotice = blocked;
+            log.Warning($"QuestMap: not starting battle={link.Battle} zone={map.Zone}: {blocked} hyperborea={ReadHyper(out _)}");
+            chatGui.PrintError($"[CombatSim] {blocked}");
+            return;
+        }
+        travelNotice = null;
+        waitClock.Start(Environment.TickCount64);
         enabledForRequest = false;
         mapBlocker = null;
         nextLandingLog = 0;
@@ -185,6 +217,21 @@ public sealed unsafe partial class CombatSimulatorPlugin
         chatGui.Print($"[CombatSim] {message}");
     }
 
+    // Shown on the Fight Only card: why the last transfer stopped or can't start. Cleared by a new start or Bail.
+    private string? travelNotice;
+    private WaitClock waitClock;
+
+    // A wait before the load call that makes no progress stops instead of blocking every later click.
+    private void WaitFor(long now, string reason)
+    {
+        if (!waitClock.Expired(now, reason) || mapRequest is not { } request) return;
+        var message = SceneTravelGuard.TimeoutMessage(reason);
+        log.Warning($"QuestMap: wait timed out battle={request.Link.Battle} zone={request.Zone} after {(now - request.Started) / 1000.0:0.0}s: {reason} hyperborea={ReadHyper(out _)}");
+        CancelMap();
+        travelNotice = message;
+        chatGui.PrintError($"[CombatSim] {message}");
+    }
+
     private void TickQuestMap()
     {
         if (mapRequest is not { } request) return;
@@ -192,7 +239,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         {
             var now = Environment.TickCount64;
             if (!clientState.IsLoggedIn || combatEngine.IsActive ||
-                now - request.Started > (loadingMap ? 30000 : 180000))
+                loadingMap && now - request.Started > SceneTravelGuard.LoadLimitMs)
             {
                 CancelMap();
                 return;
@@ -213,7 +260,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
             {
                 if (clientState.TerritoryType != request.Inn || layout != request.Inn || !InReplayInn())
                 { CancelMap(); return; }
-                if (Animation.AnimationController.PlayerBusyReason() != null) return;
+                if (Animation.AnimationController.PlayerBusyReason() is { } busy)
+                { WaitFor(now, $"waiting for player control ({busy})"); return; }
                 var state = CheckMapPlugin(out var assembly);
                 if (fightHere || state is MapPlugin.Missing or MapPlugin.Unsupported)
                 { StartLinkedBattle(request.Link); return; }
@@ -223,10 +271,20 @@ public sealed unsafe partial class CombatSimulatorPlugin
                     if (!mainWindow.StartQuestBattle(request.Link.Battle, request.Link.Cut, checkOnly: true, solo: request.Link.Mode == SceneMode.Solo))
                     { CancelMap(); return; }
                     TryEnableSceneMap(assembly, request);
-                    if (!enabledForRequest) return;
+                    if (!enabledForRequest)
+                    {
+                        WaitFor(now, mapBlocker != null ? $"Hyperborea could not be switched on ({mapBlocker})" : "switching Hyperborea on");
+                        return;
+                    }
                     state = CheckMapPlugin(out assembly);
                 }
-                if (state != MapPlugin.Enabled || assembly == null) return;
+                if (state != MapPlugin.Enabled || assembly == null)
+                {
+                    WaitFor(now, Services.Condition[ConditionFlag.OccupiedInQuestEvent] ? "waiting for the journal event to end"
+                        : state == MapPlugin.Disabled && mapBlocker != null ? $"Hyperborea could not be switched on ({mapBlocker})"
+                        : SceneTravelGuard.Describe(ReadHyper(out _)));
+                    return;
+                }
                 if (!mainWindow.StartQuestBattle(request.Link.Battle, request.Link.Cut, checkOnly: true, solo: request.Link.Mode == SceneMode.Solo))
                 { CancelMap(); return; }
 
@@ -348,7 +406,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
                 if (ImGui.Button("Fight here")) fightHere = true;
                 ImGui.SameLine();
             }
-            if (ImGui.Button(loadingMap ? "Bail" : "Cancel battle")) CancelMap();
+            if (ImGui.Button(loadingMap ? "Bail" : "Cancel battle"))
+            {
+                if (loadingMap) CancelMap();
+                else BeginBail();
+            }
         }
         ImGui.End();
     }

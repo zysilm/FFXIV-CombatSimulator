@@ -1,0 +1,99 @@
+using CombatSimulator;
+using Lumina.Excel.Sheets;
+
+// Fight Only's list order (BattleOrder) against the game's own orders.
+internal static class Ordering
+{
+    internal static void Run(Lumina.GameData game, Action<bool, string> check)
+    {
+        var quests = game.GetExcelSheet<Quest>()!;
+        var battles = game.GetExcelSheet<QuestBattle>()!;
+        var scenario = game.GetExcelSheet<ScenarioTree>()!;
+        var order = BattleOrder.Build(QuestRosterMap.Profiles, quests, battles, scenario,
+            game.GetExcelSheet<ContentFinderCondition>()!, game.GetExcelSheet<CompleteJournal>()!);
+        var profiles = QuestRosterMap.Profiles;
+        QuestRoster Duty(uint instance, uint room = 0) => DutyBattle.Find(instance | 0x80000000u | room << 16)!.Roster;
+        bool Before(Func<QuestRoster, int> rank, params QuestRoster[] list) =>
+            list.Zip(list.Skip(1)).All(p => rank(p.First) < rank(p.Second));
+
+        // Every entry has a rank in both orders it can be listed in; ranks are unique.
+        check(profiles.All(r => order.Story(r) != int.MaxValue) && profiles.Select(order.Story).Distinct().Count() == profiles.Length, "story ranks");
+        var duties = profiles.Where(r => DutyBattle.Find(r.Battle) != null).ToArray();
+        check(duties.All(r => order.Duty(r) != int.MaxValue) && duties.Select(order.Duty).Distinct().Count() == duties.Length, "duty ranks");
+
+        // Duty Finder order and room order, in both orders.
+        foreach (var rank in new Func<QuestRoster, int>[] { order.Duty, order.Story })
+        {
+            check(Before(rank, Duty(4), Duty(2), Duty(3)), "Sastasha, Tam-Tara, Copperbell");
+            check(Before(rank, Duty(4, 1), Duty(4, 2), Duty(4)), "Sastasha boss 1, boss 2, final");
+            check(Before(rank, Duty(38, 1), Duty(38, 2), Duty(38, 3), Duty(38)), "Aetherochemical Research Facility rooms");
+            check(Before(rank, Duty(30058, 1), Duty(30058, 2), Duty(30058, 3), Duty(30058)), "Rabanastre rooms");
+            check(Before(rank, Duty(30017), Duty(30018), Duty(30019)), "Final Coil turns 2, 3, 4");
+            check(Before(rank, Duty(30030), Duty(30031), Duty(30032), Duty(30033)), "Alexander Midas turns");
+            check(Before(rank, Duty(30078), Duty(30082), Duty(30080), Duty(30084)), "Eden's Gate turns");
+            check(Before(rank, Duty(20001), Duty(20002), Duty(20003)), "Ifrit, Titan, Garuda");
+            // Round 4 rooms and turns.
+            check(Before(rank, Duty(17, 1), Duty(17, 2), Duty(17, 3), Duty(17)), "Pharos Sirius Symond, Zu, Tyrant, siren");
+            check(Before(rank, Duty(8, 1), Duty(8, 2), Duty(8, 3), Duty(8)), "Brayflox's Longstop rooms");
+            check(Before(rank, Duty(45, 1), Duty(45)), "Hullbreaker Isle (Hard) Sanguine Sirens, final");
+            check(Before(rank, Duty(30011, 1), Duty(30011, 2), Duty(30011, 3), Duty(30011)), "Syrcus Tower Scylla, Glasya Labolas, Amon, Xande");
+            check(Before(rank, Duty(30115, 1), Duty(30115, 2), Duty(30115, 3), Duty(30115)), "Aglaia rooms");
+            check(Before(rank, Duty(30087, 1), Duty(30087, 2), Duty(30087, 3), Duty(30087)), "Copied Factory rooms");
+            check(Before(rank, Duty(30134, 1), Duty(30134, 2), Duty(30134, 3), Duty(30134)), "Thaleia rooms");
+            check(Before(rank, Duty(30002), Duty(30003)), "Binding Coil turns 1, 2");
+            check(Before(rank, Duty(30016), Duty(30017)), "Final Coil turns 1, 2");
+        }
+        check(Before(order.Duty, Duty(30003), Duty(30007)), "Binding Coil before Second Coil");
+        check(Before(order.Duty, Duty(30007), Duty(30017)), "Second Coil before Final Coil");
+
+        // The duty finder order is ContentFinderCondition.SortKey within each kind.
+        var sortKey = game.GetExcelSheet<ContentFinderCondition>()!.Where(c => c.ContentLinkType == 1 && c.Content.RowId != 0)
+            .GroupBy(c => c.Content.RowId).ToDictionary(g => g.Key, g => (int)g.First().SortKey);
+        foreach (var kind in new[] { DutyType.Dungeon, DutyType.Trial, DutyType.Raid })
+        {
+            var listed = DutyBattle.All.Where(d => d.Type == kind).Select(d => d.Roster).OrderBy(order.Duty).ToArray();
+            check(listed.Select(r => sortKey[DutyBattle.Find(r.Battle)!.Instance]).Zip(listed.Select(r => sortKey[DutyBattle.Find(r.Battle)!.Instance]).Skip(1))
+                .All(p => p.First < p.Second), $"{kind} duty finder order");
+        }
+
+        // Main scenario battles follow the scenario guide (ScenarioTree) order.
+        uint QuestId(QuestRoster r) => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id));
+        var msq = profiles.Select(r => (Roster: r, Quest: QuestId(r)))
+            .Where(x => x.Quest != 0 && scenario.GetRowOrDefault(x.Quest) != null)
+            .OrderBy(x => order.Story(x.Roster)).ToArray();
+        check(msq.Length > 40, "main scenario sample");
+        check(msq.Zip(msq.Skip(1)).All(p => scenario.GetRow(p.First.Quest).Unknown0 <= scenario.GetRow(p.Second.Quest).Unknown0),
+            "main scenario order");
+        // Across expansions too (the list groups by expansion; the scenario order agrees).
+        var firsts = msq.GroupBy(x => quests.GetRow(x.Quest).Expansion.RowId).OrderBy(g => g.Key).Select(g => g.First()).ToArray();
+        check(firsts.Length == 6 && firsts.Zip(firsts.Skip(1)).All(p => order.Story(p.First.Roster) < order.Story(p.Second.Roster)),
+            "main scenario ARR to Dawntrail");
+        Console.WriteLine("  First main scenario battle per expansion: " + string.Join(" / ", firsts.Select(x => x.Roster.Title)));
+
+        // A quest's battle comes after the battles of every quest it requires.
+        var prereq = new Dictionary<uint, HashSet<uint>>();
+        HashSet<uint> Before2(uint id, int depth)
+        {
+            if (prereq.TryGetValue(id, out var known)) return known;
+            var set = prereq[id] = new HashSet<uint>();
+            if (depth > 400 || quests.GetRowOrDefault(id) is not { } q) return set;
+            foreach (var p in q.PreviousQuest)
+                if (p.RowId != 0 && set.Add(p.RowId)) set.UnionWith(Before2(p.RowId, depth + 1));
+            return set;
+        }
+        var questBattles = profiles.Select(r => (Roster: r, Quest: QuestId(r))).Where(x => x.Quest != 0).ToArray();
+        int pairs = 0;
+        foreach (var later in questBattles)
+            foreach (var earlier in questBattles)
+                if (earlier.Quest != later.Quest && Before2(later.Quest, 0).Contains(earlier.Quest))
+                {
+                    pairs++;
+                    check(order.Story(earlier.Roster) < order.Story(later.Roster), $"{earlier.Roster.Title} before {later.Roster.Title}");
+                }
+        var territories = game.GetExcelSheet<TerritoryType>()!;
+        uint Expansion(QuestRoster r) => DutyBattle.Find(r.Battle) is { } d ? territories.GetRow(d.Zone).ExVersion.RowId
+            : quests.GetRowOrDefault(QuestId(r))?.Expansion.RowId ?? 99;
+        Console.WriteLine("  A Realm Reborn in story order begins: " + string.Join(" / ", profiles.Where(r => Expansion(r) == 0).OrderBy(order.Story).Take(30).Select(r => r.Title)));
+        Console.WriteLine($"  Ordering: {msq.Length} main scenario battles in scenario order, {pairs} prerequisite pairs in order.");
+    }
+}

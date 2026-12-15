@@ -1,8 +1,12 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
 
 namespace CombatSimulator;
+
+// ContentFinderCondition.ContentType of the duty: the row ids the game uses.
+internal enum DutyType : byte { Dungeon = 2, Trial = 4, Raid = 5 }
 
 // InstanceContent and QuestBattle row IDs overlap. The high bit only belongs
 // to the simulator key. Never send it to the game or to Hyperborea.
@@ -39,14 +43,17 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
     // room. Zero preserves existing journal keys and saved final boss profiles.
     internal uint RoomNumber { get; private init; }
     internal uint Key => Instance | 0x80000000u | (RoomNumber << 16);
-    internal bool Dungeon => Instance < 20000;
-    internal string Kind => Dungeon ? "Dungeon" : "Trial";
+    // Set per list below and checked against ContentFinderCondition.ContentType by Tests/QuestBattle.
+    internal DutyType Type { get; private init; }
+    internal bool Dungeon => Type == DutyType.Dungeon;
+    // English kind word. Part of saved "[CutScene] <Kind> - <Title>" profile names, so never localized.
+    internal string Kind => Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" };
     internal QuestRoster Roster => new(Key, RoomNumber == 0 ? Cut : 0, Title, Bosses, []);
 
     // One representative encounter per unique journal opening. Anchor is the
     // arena's Level marker, sometimes shared by difficulties on the same layout.
     // Where absent or below ground, use an explicit planmap PopRange position.
-    internal static readonly DutyBattle[] All =
+    private static readonly DutyBattle[] Dungeons =
     [
         new(4, 7341, 1036, 4217161, 174, "Sastasha",
             [new(417, 1206, "Denn the Orcatoothed", true)]),
@@ -255,6 +262,10 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(19045, 14288, "thundergust griffin", true)], new Vector3(280.9f, -115.0f, -619.9f)),
         new(104, 7738, 1345, 12533066, 3936, "the Clyteum",
             [new(19496, 14758, "Malphas", true)]),
+    ];
+
+    private static readonly DutyBattle[] Trials =
+    [
         new(20001, 7392, 1045, 4333228, 86, "the Bowl of Embers",
             [new(207, 1185, "Ifrit", true)]),
         new(20002, 7393, 1046, 4333809, 244, "the Navel",
@@ -465,6 +476,236 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(19905, 14749, "Enuo", true)]),
     ];
 
+    // Normal raids: one entry per turn (each is its own arena). Alliance raids: the final boss here,
+    // earlier bosses in Intermediate. Generated from the game data (round 3, see docs/PROJECT_LOG.md):
+    // anchor = the arena's Level marker (type 51) when it stands on the navmesh, otherwise that marker
+    // or the planmap "LVD_boss<N>" marker moved onto the cached navmesh. Bosses come from the duty's
+    // "Defeat X" objective text or InstanceContent's boss name id; the alliance raids marked "named by hand" name none in
+    // the client, so their boss names were supplied by hand and resolved to ids through BNpcName.
+    // Savage turns share the normal turn's arena and boss and are not listed.
+    // "Round 4" entries (here and in Intermediate) are reviewed picks from a wider planmap layer
+    // classification (mboss/middleboss/boss layers, arena walls, PC PopRanges): the probe's "emit" mode
+    // printed them from round4\emit.tsv, landing points moved onto the cached navmesh the same way.
+    private static readonly DutyBattle[] Raids =
+    [
+        // Level 4797420 score 36; bosses: objective text
+        new(30011, 7373, 372, 4797420, 550, "Syrcus Tower",
+            [new(3035, 2824, "Xande", true)]),
+        // Round 4: planmap LVD_gimmick_boss EventObject moved to floor, score 34; bosses: boss name id
+        new(30002, 7375, 241, 0, 375, "the Binding Coil of Bahamut - Turn 1",
+            [new(2007, 1466, "Caduceus", true)], new Vector3(-24f, 0.46f, -402.1f)),
+        // Round 4: planmap LVD_BNPC_boss_07 PopRange moved to floor (boss_01..06 are the node rooms), score 34; bosses: boss name id
+        new(30003, 7376, 242, 0, 380, "the Binding Coil of Bahamut - Turn 2",
+            [new(2009, 1459, "ADS", true)], new Vector3(6f, -65.75f, 82.6f)),
+        // planmap boss1 layer, score 36; bosses: boss name id
+        new(30007, 7380, 355, 0, 476, "the Second Coil of Bahamut - Turn 1",
+            [new(2726, 2609, "rafflesia", true)], new Vector3(-272.64f, 10.41f, 32.57f)),
+        // Round 4: planmap LVD_gimmick_Boss PopRange moved to floor, score 36; bosses: boss name id
+        new(30016, 7384, 193, 0, 631, "the Final Coil of Bahamut - Turn 1",
+            [new(3285, 3192, "Imdugud", true)], new Vector3(0f, 0.04f, -281.1f)),
+        // planmap boss1 layer, score 36; bosses: boss name id
+        new(30017, 7385, 194, 0, 658, "the Final Coil of Bahamut - Turn 2",
+            [new(3289, 3197, "Kaliya", true)], new Vector3(0.01f, -4.75f, 0.75f)),
+        // planmap boss1 layer, score 36; bosses: boss name id
+        new(30018, 7386, 195, 0, 634, "the Final Coil of Bahamut - Turn 3",
+            [new(3295, 3204, "Phoenix", true)], new Vector3(-2f, -53.5f, -160f)),
+        // planmap boss1 layer, score 36; bosses: boss name id
+        new(30019, 7387, 196, 0, 638, "the Final Coil of Bahamut - Turn 4",
+            [new(3304, 3210, "Bahamut Prime", true)], new Vector3(450f, 0f, -2f)),
+        // Level 5910916 moved to floor, score 36; bosses: boss name id
+        new(30021, 7453, 442, 0, 998, "Alexander - The Fist of the Father",
+            [new(3776, 3747, "oppressor", true)], new Vector3(-0.04f, -24f, -146.51f)),
+        // Level 6211078 score 36; bosses: boss name id
+        new(30030, 7457, 520, 6211078, 1120, "Alexander - The Fist of the Son",
+            [new(5353, 4687, "Ratfinx Twinkledinks", true)]),
+        // Level 6211080 score 33; bosses: boss name id
+        new(30031, 7458, 521, 6211080, 1123, "Alexander - The Cuff of the Son",
+            [new(5409, 4706, "Vortexer", true)]),
+        // Level 6211083 score 36; bosses: boss name id
+        new(30032, 7459, 522, 6211083, 1126, "Alexander - The Arm of the Son",
+            [new(5381, 3376, "Quickthinx Allthoughts", true)]),
+        // Level 6211085 score 36; bosses: boss name id
+        new(30033, 7460, 523, 6211085, 1129, "Alexander - The Burden of the Son",
+            [new(5413, 4707, "Onslaughter", true)]),
+        // Level 6446122 moved to floor, score 34; bosses: boss name id
+        new(30039, 7461, 580, 0, 1282, "Alexander - The Eyes of the Creator",
+            [new(6105, 5170, "Refurbisher 0", true)], new Vector3(10.23f, -250.25f, -249.86f)),
+        // Level 6446127 score 30; bosses: boss name id
+        new(30040, 7462, 581, 6446127, 1285, "Alexander - The Breath of the Creator",
+            [new(6115, 5180, "Lamebrix Strikebocks", true)]),
+        // Level 6446129 score 36; bosses: boss name id
+        new(30041, 7463, 582, 6446129, 1288, "Alexander - The Heart of the Creator",
+            [new(6053, 5186, "Cruise Chaser", true)]),
+        // Level 6446130 score 36; bosses: boss name id
+        new(30042, 7464, 583, 6446130, 1338, "Alexander - The Soul of the Creator",
+            [new(6076, 5193, "Alexander Prime", true)]),
+        // Level 7078813 score 36; bosses: objective text
+        new(30058, 7527, 734, 7078813, 1646, "the Royal City of Rabanastre",
+            [new(8087, 6925, "Argath Thadalfus", true)]),
+        // Level 7393809 moved to floor, score 36; bosses: objective text
+        new(30068, 7528, 776, 0, 1778, "the Ridorana Lighthouse",
+            [new(8787, 7070, "Yiazmat", true)], new Vector3(803.25f, -815.5f, -400.31f)),
+        // Level 7747574 score 36; bosses: named by hand
+        new(30077, 7529, 826, 7747574, 1918, "the Orbonne Monastery",
+            [new(9732, 7657, "Ultima, the High Seraph", true)]),
+        // Level 6939113 moved to floor, score 36; bosses: boss name id
+        new(30049, 7530, 691, 0, 1579, "Deltascape V1.0",
+            [new(6767, 5629, "Alte Roite", true)], new Vector3(0f, 0f, 2f)),
+        // Level 6939118 moved to floor, score 36; bosses: boss name id
+        new(30051, 7532, 693, 0, 1583, "Deltascape V3.0",
+            [new(7396, 5633, "Halicarnassus", true)], new Vector3(0f, 0f, 2f)),
+        // Level 7230768 moved to floor, score 34; bosses: boss name id
+        new(30059, 7534, 748, 0, 1717, "Sigmascape V1.0",
+            [new(8510, 7127, "Phantom Train", true)], new Vector3(0.14f, 0.25f, 7.85f)),
+        // Level 7230780 score 36; bosses: boss name id
+        new(30060, 7535, 749, 7230780, 1719, "Sigmascape V2.0",
+            [new(8459, 7097, "Demon Chadarnook", true)]),
+        // Level 7230790 score 36; bosses: boss name id
+        new(30061, 7536, 750, 7230790, 1721, "Sigmascape V3.0",
+            [new(8395, 7107, "Guardian", true)]),
+        // Level 7230792 score 36; bosses: boss name id
+        new(30062, 7537, 751, 7230792, 1723, "Sigmascape V4.0",
+            [new(8528, 7131, "Kefka", true)]),
+        // Level 7630137 score 36; bosses: boss name id
+        new(30069, 7538, 798, 7630137, 1835, "Alphascape V1.0",
+            [new(9269, 7691, "Chaos", true)]),
+        // Level 7630291 score 36; bosses: boss name id
+        new(30070, 7539, 799, 7630291, 1837, "Alphascape V2.0",
+            [new(9288, 7641, "Midgardsormr", true)]),
+        // Level 7630394 score 36; bosses: boss name id
+        new(30071, 7540, 800, 7630394, 1839, "Alphascape V3.0",
+            [new(9329, 7695, "Omega", true)]),
+        // Level 7848804 score 36; bosses: boss name id
+        new(30072, 7541, 801, 7848804, 1841, "Alphascape V4.0",
+            [new(9340, 7635, "Omega", true)]),
+        // Level 8144740 score 36; bosses: named by hand
+        new(30087, 7601, 882, 8144740, 2217, "the Copied Factory",
+            [new(11380, 9153, "9S-operated walking fortress", true)]),
+        // Level 8372227 score 36; bosses: named by hand
+        new(30096, 7602, 917, 8372227, 2372, "the Puppets' Bunker",
+            [new(11974, 9644, "Compound 2P", true)]),
+        // Level 8688767 score 36; bosses: named by hand
+        new(30105, 7603, 966, 8688767, 2513, "the Tower at Paradigm's Breach",
+            [new(12688, 9949, "Her Inflorescence", true)]),
+        // Level 7935428 score 36; bosses: objective text
+        new(30078, 7604, 849, 7935428, 2158, "Eden's Gate: Resurrection",
+            [new(9365, 8345, "Eden Prime", true)]),
+        // Level 7946212 score 36; bosses: objective text
+        new(30082, 7605, 850, 7946212, 2160, "Eden's Gate: Descent",
+            [new(10508, 8382, "Voidwalker", true)]),
+        // Level 7946217 moved to floor, score 36; bosses: objective text
+        new(30080, 7606, 851, 0, 2162, "Eden's Gate: Inundation",
+            [new(10603, 8486, "Leviathan", true)], new Vector3(100.01f, 0f, 100.07f)),
+        // Level 7946222 score 36; bosses: objective text
+        new(30084, 7607, 852, 7946222, 2164, "Eden's Gate: Sepulture",
+            [new(10636, 8350, "Titan", true)]),
+        // Level 8306875 score 36; bosses: objective text
+        new(30088, 7608, 902, 8306875, 2278, "Eden's Verse: Fulmination",
+            [new(11522, 9281, "Ramuh", true)]),
+        // Level 8306878 score 36; bosses: objective text
+        new(30090, 7609, 903, 8306878, 2280, "Eden's Verse: Furor",
+            [new(11534, 9287, "Garuda", true), new(11535, 9288, "Ifrit", true)]),
+        // Level 8306903 moved to floor, score 34; bosses: objective text
+        new(30092, 7610, 904, 0, 2282, "Eden's Verse: Iconoclasm",
+            [new(11565, 9298, "the Idol of Darkness", true)], new Vector3(102f, 0f, 98f)),
+        // Level 8306907 score 36; bosses: objective text
+        new(30094, 7611, 905, 8306907, 2284, "Eden's Verse: Refulgence",
+            [new(11627, 9353, "Shiva", true)]),
+        // Level 8548041 score 36; bosses: objective text
+        new(30097, 7612, 942, 8548041, 2409, "Eden's Promise: Umbra",
+            [new(12374, 9764, "Cloud of Darkness", true)]),
+        // Level 8548101 score 36; bosses: objective text
+        new(30099, 7613, 943, 8548101, 2411, "Eden's Promise: Litany",
+            [new(12386, 9769, "Shadowkeeper", true)]),
+        // Level 8548181 score 36; bosses: objective text
+        new(30101, 7614, 944, 8548181, 2413, "Eden's Promise: Anamorphosis",
+            [new(12400, 9707, "Fatebreaker", true)]),
+        // Level 8548209 moved to floor, score 36; bosses: objective text
+        new(30103, 7615, 945, 0, 2415, "Eden's Promise: Eternity",
+            [new(12450, 9832, "Oracle of Darkness", true)], new Vector3(-2f, 75f, -75f)),
+        // planmap boss4 layer, score 36; bosses: named by hand
+        new(30115, 7662, 1054, 0, 2848, "Aglaia",
+            [new(14496, 11286, "Nald'thal", true)], new Vector3(750f, -932f, -750f)),
+        // Level 9614763 moved to floor, score 36; bosses: named by hand
+        new(30125, 7663, 1118, 0, 3000, "Euphrosyne",
+            [new(15728, 12063, "Menphina", true)], new Vector3(800.07f, -950f, 749.65f)),
+        // Round 4: planmap Boss4_common MapRange (the Level type 51 marker is 16 m below the floor), score 36; bosses: named by hand
+        new(30134, 7664, 1178, 0, 3192, "Thaleia",
+            [new(16518, 11301, "Eulogia", true)], new Vector3(945f, -950f, -945f)),
+        // Level 8980490 score 36; bosses: objective text
+        new(30111, 7665, 1002, 8980490, 2772, "Asphodelos: The First Circle",
+            [new(13601, 10345, "Erichthonios", true)]),
+        // Level 8980512 score 36; bosses: objective text
+        new(30113, 7666, 1004, 8980512, 2774, "Asphodelos: The Second Circle",
+            [new(13721, 10348, "hippokampos", true)]),
+        // Level 8980513 score 36; bosses: objective text
+        new(30109, 7667, 1006, 8980513, 2776, "Asphodelos: The Third Circle",
+            [new(13627, 10720, "phoinix", true)]),
+        // Level 8980517 score 36; bosses: objective text
+        new(30107, 7668, 1008, 8980517, 2778, "Asphodelos: The Fourth Circle",
+            [new(13824, 10744, "Hesperos", true)]),
+        // Level 9342601 score 36; bosses: objective text
+        new(30116, 7669, 1081, 9342601, 2916, "Abyssos: The Fifth Circle",
+            [new(14822, 11440, "proto-Carbuncle", true)]),
+        // Level 9342625 score 36; bosses: objective text
+        new(30120, 7670, 1083, 9342625, 2918, "Abyssos: The Sixth Circle",
+            [new(14901, 11381, "Hegemone", true)]),
+        // Level 9342652 score 36; bosses: objective text
+        new(30118, 7671, 1085, 9342652, 2920, "Abyssos: The Seventh Circle",
+            [new(14888, 11374, "Agdistis", true)]),
+        // Level 9342201 score 36; bosses: objective text
+        new(30122, 7672, 1087, 9342201, 2922, "Abyssos: The Eighth Circle",
+            [new(15077, 11402, "Hephaistos", true)]),
+        // Level 9830258 moved to floor, score 36; bosses: objective text
+        new(30126, 7673, 1147, 0, 3091, "Anabaseios: The Ninth Circle",
+            [new(16085, 12369, "Kokytos", true)], new Vector3(100.01f, 0f, 99.93f)),
+        // Level 9830259 moved to floor, score 36; bosses: objective text
+        new(30130, 7675, 1151, 0, 3095, "Anabaseios: The Eleventh Circle",
+            [new(16108, 12388, "Themis", true)], new Vector3(99.99f, 0f, 100f)),
+        // Level 9830260 moved to floor, score 36; bosses: objective text
+        new(30132, 7676, 1153, 0, 3097, "Anabaseios: The Twelfth Circle",
+            [new(16163, 12377, "Athena", true)], new Vector3(100.03f, 0f, 99.99f)),
+        // Level 11004255 score 36; bosses: named by hand
+        new(30144, 7739, 1248, 11004255, 3544, "Jeuno: The First Walk",
+            [new(18007, 13653, "Shadow Lord", true)]),
+        // Level 10501272 score 36; bosses: objective text
+        new(30137, 7743, 1227, 10501272, 3491, "AAC Light-heavyweight M2",
+            [new(16938, 12685, "Honey B. Lovely", true)]),
+        // Level 10501287 score 36; bosses: objective text
+        new(30139, 7744, 1229, 10501287, 3493, "AAC Light-heavyweight M3",
+            [new(17090, 13356, "Brute Bomber", true)]),
+        // Level 10501300 score 36; bosses: objective text
+        new(30141, 7745, 1231, 10501300, 3495, "AAC Light-heavyweight M4",
+            [new(17326, 13058, "Wicked Thunder", true)]),
+        // Level 11535230 score 36; bosses: objective text
+        new(30145, 7746, 1256, 11535230, 3605, "AAC Cruiserweight M1",
+            [new(18358, 13778, "Dancing Green", true)]),
+        // Level 11535472 score 36; bosses: objective text
+        new(30147, 7747, 1258, 11535472, 3607, "AAC Cruiserweight M2",
+            [new(18329, 13822, "Sugar Riot", true)]),
+        // Level 11536103 score 36; bosses: objective text
+        new(30149, 7748, 1260, 11536103, 3609, "AAC Cruiserweight M3",
+            [new(18305, 13756, "Brute Abombinator", true)]),
+        // Level 11536150 score 36; bosses: objective text
+        new(30151, 7749, 1262, 11536150, 3611, "AAC Cruiserweight M4",
+            [new(18210, 13843, "Howling Blade", true)]),
+        // Level 12132971 score 36; bosses: objective text
+        new(30154, 7750, 1320, 12132971, 3823, "AAC Heavyweight M1",
+            [new(19164, 14300, "Vamp Fatale", true)]),
+        // Level 12132987 score 36; bosses: objective text
+        new(30156, 7751, 1322, 12132987, 3825, "AAC Heavyweight M2",
+            [new(19422, 14470, "the Xtremes", true)]),
+        // Level 12133358 score 36; bosses: objective text
+        new(30158, 7752, 1324, 12133358, 3827, "AAC Heavyweight M3",
+            [new(19176, 14305, "the Tyrant", true)]),
+        // Level 12133462 score 36; bosses: objective text
+        new(30160, 7753, 1326, 12133462, 3829, "AAC Heavyweight M4",
+            [new(19191, 14378, "Lindwurm", true)]),
+    ];
+
+    private static DutyBattle[] Of(DutyType type, DutyBattle[] list) => Array.ConvertAll(list, d => d with { Type = type });
+    internal static readonly DutyBattle[] All = [.. Of(DutyType.Dungeon, Dungeons), .. Of(DutyType.Trial, Trials), .. Of(DutyType.Raid, Raids)];
+
     private static readonly Dictionary<uint, DutyBattle> Openings = All.ToDictionary(d => d.Instance);
 
     // Keep the original Instance and Cut for territory and BGM validation.
@@ -503,6 +744,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Brayflox's Longstop
         Room(8, 1, new(113.96f, -2.52f, -20f), [new(423, 1280, "great yellow pelican", true)]),
         Room(8, 2, new(-10.62f, 6f, -83.51f), [new(990, 1284, "inferno drake", true)]),
+        // Round 4: arena wall b0118 + PC PopRange (LVD_gimmick_01); the rank-6 name next to the inferno drake.
+        Room(8, 3, new(-104.6f, -2f, -20.8f), [new(427, 1286, "hellbender", true)]),
         // the Sunken Temple of Qarn
         Room(9, 1, new(-61f, -11.75f, -61f), [new(18298, 1567, "teratotaur", true)]),
         Room(9, 2, new(50f, -48.07f, 14f), [new(18300, 1569, "temple guardian", true)]),
@@ -533,6 +776,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Pharos Sirius
         Room(17, 1, new(42f, 30.25f, -56f), [new(2299, 2259, "Symond the Unsinkable", true)]),
         Room(17, 2, new(0f, 90.29f, 2f), [new(2292, 2261, "zu", true)]),
+        // Round 4: arena walls sgvf_w_lvd_b0118 (LVD_Gimmick_01) + PC PopRange; the rank-6 name next to Zu and the siren.
+        Room(17, 3, new(-2f, 140.22f, 0f), [new(2328, 2264, "Tyrant", true)]),
         // Copperbell Mines (Hard)
         Room(18, 1, new(48.37f, -8.36f, -147.02f), [new(2375, 2282, "hecatoncheir mastermind", true)]),
         Room(18, 2, new(32.98f, -37.27f, 100.89f), [new(2381, 2285, "Gogmagolem", true)]),
@@ -590,9 +835,10 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // the Great Gubal Library
         Room(31, 1, new(-9.93f, 0f, 0.12f), [new(3714, 3923, "demon tome", true)]),
         Room(31, 2, new(177.79f, -8f, 40.95f), [new(3715, 3925, "Byblos", true)]),
-        // the Aetherochemical Research Facility
+        // the Aetherochemical Research Facility (Lahabrea has no catalogued model; Igeyorhm alone)
         Room(38, 1, new(-124.08f, 395.21f, -295.61f), [new(3735, 3818, "Regula van Hydrus", true)]),
         Room(38, 2, new(241.67f, 225.25f, 272.19f), [new(3738, 3821, "Harmachis", true)]),
+        Room(38, 3, new(230f, -96.25f, -168.42f), [new(15779, 3822, "Igeyorhm", true)]),
         // Neverreap
         Room(33, 1, new(55.78f, 38.25f, 221.03f), [new(3947, 3726, "Nunyenunc", true)]),
         Room(33, 2, new(172.04f, 64.13f, -10.5f), [new(3970, 3734, "Canu Vanu", true)]),
@@ -614,7 +860,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Sohr Khai
         Room(44, 1, new(-400.06f, 8f, -159.03f), [new(5627, 4943, "Chieftain Moglin", true)]),
         Room(44, 2, new(394.22f, 25.5f, 99.61f), [new(5468, 4952, "Poqhiraj", true)]),
-        // Hullbreaker Isle (Hard)
+        // Hullbreaker Isle (Hard). Room 1 (round 4): planmap LVD_mboss_01 PopRange; objective text "Defeat the Sanguine Sirens".
+        Room(45, 1, new(220.2f, 64.92f, 5f), [new(5689, 4907, "Sanguine Sirens targirl", true), new(5691, 4908, "Sanguine Sirens lodeswoman", true), new(5694, 4909, "Sanguine Sirens gunner", true)]),
         Room(45, 2, new(-71.79f, 44.34f, -123.91f), [new(5699, 4911, "Ymir", true)]),
         // Xelphatol
         Room(46, 1, new(-79.2f, 28f, -61.23f), [new(6043, 5265, "Nuzal Hueloc", true)]),
@@ -636,6 +883,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         Room(50, 2, new(0.09f, 27.25f, -196.56f), [new(6926, 6241, "Ruby Princess", true)]),
         // Bardam's Mettle
         Room(53, 1, new(4.81f, -0.31f, 265.66f), [new(6814, 6173, "Garula", true)]),
+        Room(53, 2, new(-30.78f, -45f, 4.76f), [new(6821, 6180, "hunter of Bardam", true)]),
         // Doma Castle
         Room(54, 1, new(138.04f, 40.75f, 20.69f), [new(7116, 6200, "magitek rearguard", true)]),
         Room(54, 2, new(-227.61f, 45.5f, 130.49f), [new(7120, 6203, "magitek hexadrone", true)]),
@@ -732,6 +980,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         Room(87, 1, new(124f, 303.5f, -85f), [new(14457, 11241, "ambujam", true)]),
         Room(87, 2, new(-0.19f, -16f, -182f), [new(14444, 11239, "armored chariot", true)]),
         // the Fell Court of Troia
+        Room(88, 1, new(170f, -700f, 103f), [new(14694, 11382, "evil dreamer", true)]),
         Room(88, 2, new(2f, -697.83f, -139f), [new(14701, 11384, "Beatrice", true)]),
         // Lapis Manalis
         Room(89, 1, new(24f, 386.25f, -734f), [new(15614, 11992, "Albion", true)]),
@@ -781,8 +1030,49 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // the Clyteum
         Room(104, 1, new(-615f, 0f, 574f), [new(19500, 14716, "eye of the scorpion", true)]),
         Room(104, 2, new(660f, -15f, -141f), [new(19519, 14734, "chort", true)]),
+        // Alliance raids: planmap "LVD_boss<N>" markers moved onto the cached navmesh; N is the boss number.
+        // Syrcus Tower. Round 4: planmap LVD_mboss_0<N> PopRanges, names from the objective text. Room 1 stood in
+        // Xande's arena before round 4; it keeps its key (saved profiles), only the position changed.
+        Room(30011, 1, new(0f, -589.76f, -156f), [new(3009, 2809, "Scylla", true)]),
+        Room(30011, 2, new(2.1f, 0.23f, -179.6f), [new(3031, 2815, "Glasya Labolas", true)]),
+        Room(30011, 3, new(14.2f, 600f, -178.6f), [new(3040, 2821, "Amon", true)]),
+        // the Royal City of Rabanastre
+        Room(30058, 1, new(-310f, 1.5f, 265f), [new(8091, 6929, "Mateus, the Corrupt", true)]),
+        Room(30058, 2, new(-320f, 10.46f, -20f), [new(8067, 6922, "Hashmal, Bringer of Order", true)]),
+        Room(30058, 3, new(106f, -694f, -169f), [new(8111, 6941, "Rofocale", true)]),
+        // the Ridorana Lighthouse
+        Room(30068, 1, new(-199.94f, 5f, 98.59f), [new(8794, 7245, "Famfrit, the Darkening Cloud", true)]),
+        // the Orbonne Monastery
+        Room(30077, 1, new(601.93f, 0f, 321.83f), [new(9655, 7919, "Mustadio", true)]),
+        Room(30077, 2, new(600f, -31f, -40.27f), [new(9759, 7931, "Agrias", true)]),
+        Room(30077, 3, new(-598f, -586f, -574f), [new(9687, 7899, "the Thunder God", true)]),
+        // the Copied Factory
+        Room(30087, 1, new(-490f, 401f, 20.51f), [new(11361, 9141, "serial-jointed command model", true)]),
+        Room(30087, 2, new(-831f, 0.25f, -225f), [new(11307, 9143, "Hobbes", true)]),
+        // Round 4: planmap LVD_2P_BOSS_03 PC PopRange (the LVD_BOSS_03 pop is in the air); named by hand.
+        Room(30087, 3, new(900f, -686f, 630.4f), [new(9559, 9147, "Engels", true)]),
+        // the Puppets' Bunker
+        Room(30096, 1, new(-230f, 30f, 209.51f), [new(11938, 9642, "813P-operated aegis unit", true)]),
+        Room(30096, 2, new(-228.12f, -150.38f, -171.81f), [new(11792, 9364, "724P-operated superior flight unit (A-lpha)", true)]),
+        Room(30096, 3, new(204f, -500f, -76.43f), [new(11972, 9646, "the Compound", true)]),
+        // the Tower at Paradigm's Breach
+        Room(30105, 1, new(-799.97f, -800f, -705.51f), [new(12728, 9955, "Knave of Hearts", true)]),
+        // Aglaia
+        Room(30115, 1, new(8f, 20f, 716.85f), [new(14603, 11281, "Byregot", true)]),
+        // Round 4: planmap LVD_boss_02 MapRange (the arena platform); named by hand.
+        Room(30115, 2, new(-18.1f, 475.11f, 267.5f), [new(14550, 11302, "Rhalgr", true)]),
+        Room(30115, 3, new(-750f, -932f, -750f), [new(14545, 11277, "Azeyma", true)]),
+        // Euphrosyne
+        Room(30125, 1, new(-2f, 90f, -236f), [new(15745, 12065, "Nophica", true)]),
+        Room(30125, 2, new(50f, 210f, -734.49f), [new(15583, 12062, "Althyk", true), new(15584, 12061, "Nymeia", true)]),
+        // Thaleia. Round 4: planmap LVD_Boss1_Base MapRange, Boss2_Common PopRange, Boss3_base_down PopRange; named by hand.
+        Room(30134, 1, new(-945f, -842f, 945f), [new(16460, 11298, "Thaliak", true)]),
+        Room(30134, 2, new(-4f, -163.5f, -885f), [new(16420, 11299, "Llymlaen", true)]),
+        Room(30134, 3, new(-2f, 50f, 765f), [new(16493, 11300, "Oschon", true)]),
     ];
 
     private static readonly Dictionary<uint, DutyBattle> ByKey = All.Concat(Intermediate).ToDictionary(d => d.Key);
     internal static DutyBattle? Find(uint key) => ByKey.GetValueOrDefault(key);
+    private static readonly HashSet<uint> WithRooms = Intermediate.Select(d => d.Instance).ToHashSet();
+    internal static bool HasRooms(uint instance) => WithRooms.Contains(instance);
 }

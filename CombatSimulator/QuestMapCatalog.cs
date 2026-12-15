@@ -42,7 +42,7 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
         if (DutyBattle.Find(battle) is { } duty)
         {
             if (territory(duty.Zone) is not { } zoneRow || zoneRow.RowId != duty.Zone ||
-                zoneRow.TerritoryIntendedUse.RowId is not (3 or 10) || !zoneRow.IsInUse || zoneRow.IsPvpZone ||
+                zoneRow.TerritoryIntendedUse.RowId is not (3 or 8 or 10 or 16 or 17) || !zoneRow.IsInUse || zoneRow.IsPvpZone ||
                 zoneRow.ContentFinderCondition.ValueNullable is not { } content ||
                 content.ContentLinkType != 1 || content.Content.RowId != duty.Instance ||
                 content.TerritoryType.RowId != duty.Zone || zoneRow.Bg.ExtractText().Length == 0) return null;

@@ -4,11 +4,19 @@
   <ItemGroup>
     <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" />
     <Compile Include="../../CombatSimulator/QuestBattleCatalog.cs" /><Compile Include="../../CombatSimulator/QuestMapCatalog.cs" />
-    <Compile Include="../../CombatSimulator/BattleNames.cs" />
+    <Compile Include="../../CombatSimulator/BattleNames.cs" /><Compile Include="../../CombatSimulator/BattleOrder.cs" />
     <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
     <!-- The game data checks read the same sheet definitions as the plugin. -->
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
     <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
+  </ItemGroup>
+  <!-- Landing checks read vnavmesh's mesh cache when the plugin is installed; skipped otherwise. -->
+  <PropertyGroup><VnavmeshPath Condition="'$(VnavmeshPath)' == ''">$(AppData)\XIVLauncher\installedPlugins\vnavmesh\1.2.3.15\</VnavmeshPath></PropertyGroup>
+  <PropertyGroup Condition="Exists('$(VnavmeshPath)vnavmesh.dll')"><DefineConstants>$(DefineConstants);VNAVMESH</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('$(VnavmeshPath)vnavmesh.dll')">
+    <Reference Include="vnavmesh"><HintPath>$(VnavmeshPath)vnavmesh.dll</HintPath></Reference>
+    <Reference Include="DotRecast.Detour"><HintPath>$(VnavmeshPath)DotRecast.Detour.dll</HintPath></Reference>
+    <Reference Include="DotRecast.Core"><HintPath>$(VnavmeshPath)DotRecast.Core.dll</HintPath></Reference>
   </ItemGroup>
 </Project>

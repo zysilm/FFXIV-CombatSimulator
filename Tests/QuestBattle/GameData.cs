@@ -1,3 +1,4 @@
+using System.Numerics;
 using System.Reflection;
 using CombatSimulator;
 using CombatSimulator.Npcs;
@@ -107,7 +108,47 @@ internal static class GameData
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
         Check(kinds["Quest battle"].SequenceEqual(new[] { 144, 0, 14, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 9, 0, 39, 0 }) &&
-            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 301, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }), "map kind counts");
+            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
+            kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
+
+        // Duty kind = the duty finder's ContentType (2 dungeon, 4 trial, 5 raid), never the id range.
+        var finder = game.GetExcelSheet<ContentFinderCondition>()!.Where(c => c.ContentLinkType == 1 && c.Content.RowId != 0)
+            .GroupBy(c => c.Content.RowId).ToDictionary(g => g.Key, g => g.First());
+        foreach (var d in DutyBattle.All.Concat(DutyBattle.Intermediate))
+            Check(finder.TryGetValue(d.Instance, out var cfc) && cfc.ContentType.RowId == (uint)d.Type &&
+                cfc.TerritoryType.RowId == d.Zone, $"{d.Title}: content type {(uint)d.Type}");
+        // Round 4 additions (instance, room; 0 = final): dungeon and raid rooms, four raid openings, and
+        // Syrcus Tower boss 1, whose position moved out of Xande's arena under the same key.
+        static uint KeyOf(uint instance, uint room) => instance | 0x80000000u | room << 16;
+        var round4Keys = new HashSet<uint>
+        {
+            KeyOf(17, 3), KeyOf(8, 3), KeyOf(45, 1), KeyOf(30011, 1), KeyOf(30011, 2), KeyOf(30011, 3), KeyOf(30115, 2),
+            KeyOf(30087, 3), KeyOf(30134, 0), KeyOf(30134, 1), KeyOf(30134, 2), KeyOf(30134, 3), KeyOf(30002, 0),
+            KeyOf(30003, 0), KeyOf(30016, 0),
+        };
+        var round4 = round4Keys.Select(k => DutyBattle.Find(k)!).ToArray();
+        Check(round4.All(d => d != null), "round 4 entries listed");
+        Check(DutyBattle.Find(KeyOf(30011, 1))!.LayoutPoint is { } scylla && scylla.Y < -500f &&
+            Vector3.Distance(scylla, new Vector3(0f, -590f, -156f)) < 1f, "Syrcus Tower boss 1 stands at Scylla's marker");
+        // Round 3 additions: raids, their rooms and three dungeon rooms.
+        var newRooms = new HashSet<uint> { 38 | 3u << 16, 53 | 2u << 16, 88 | 1u << 16 };
+        var round3 = DutyBattle.All.Where(d => d.Type == DutyType.Raid)
+            .Concat(DutyBattle.Intermediate.Where(d => d.Type == DutyType.Raid || newRooms.Contains(d.Key & 0xFFFFFFu)))
+            .Where(d => d.Key == KeyOf(30011, 1) || !round4Keys.Contains(d.Key)).ToArray();
+        Check(round3.Length == 67 + 18 + 3, "round 3 entry count");
+        foreach (var d in round3.Concat(round4).Distinct())
+        {
+            Check(Map(d.Key) is { TaskMap: true } m && m.Zone == d.Zone, $"{d.Title}: map");
+            foreach (var actor in d.Bosses) Actor(d.Roster, actor);
+            // A raid opening's title is its duty finder name.
+            if (d.RoomNumber == 0) Check(finder[d.Instance].Name.ExtractText() == d.Title, $"{d.Title}: duty finder name");
+        }
+#if VNAVMESH
+        int landed = Landing.CheckAll(round3.Concat(round4).Distinct(), d => (territories.GetRow(d.Zone).Bg.ExtractText(), Map(d.Key)!.Position), Check);
+        Console.WriteLine($"  Landing: {landed} round 3 and round 4 entries stand on the cached navmesh.");
+#else
+        Console.WriteLine("  Landing: vnavmesh not installed, navmesh checks skipped.");
+#endif
 
         // The filter reads the journal's own grouping.
         var sections = game.GetExcelSheet<JournalSection>()!;
@@ -130,18 +171,30 @@ internal static class GameData
             game.GetExcelSheet<BNpcName>(l)!, game.GetExcelSheet<ENpcResident>(l)!);
         var english = Names(Lumina.Data.Language.English);
         var japanese = Names(Lumina.Data.Language.Japanese);
+        // Every client language reads the same rows: all titles and characters come from the sheets.
+        foreach (var language in new[] { Lumina.Data.Language.Japanese, Lumina.Data.Language.German, Lumina.Data.Language.French })
+        {
+            var shown = language == Lumina.Data.Language.Japanese ? japanese : Names(language);
+            foreach (var roster in QuestRosterMap.Profiles)
+            {
+                Check(shown.HasTitle(roster) && shown.Title(roster).Length > 0, $"{roster.Title}: no {language} title");
+                foreach (var actor in roster.Enemies.Concat(roster.Allies))
+                    Check(shown.HasActor(actor) && shown.Actor(actor).Length > 0, $"{roster.Title}: {actor.Name} has no {language} name");
+            }
+        }
         int shownActors = 0;
         foreach (var roster in QuestRosterMap.Profiles)
         {
             Check(english.Title(roster) == roster.Title, $"{roster.Title}: English title shows '{english.Title(roster)}'");
             var ja = japanese.Title(roster);
-            Check(ja.Length > 0 && ja != roster.Title, $"{roster.Title}: Japanese title '{ja}'");
+            // The sheet's own text counts, even where it matches the English (e.g. 'Shadow Lord').
+            Check(japanese.HasTitle(roster) && ja.Length > 0, $"{roster.Title}: Japanese title '{ja}'");
             foreach (var actor in roster.Enemies.Concat(roster.Allies))
             {
                 shownActors++;
                 Check(english.Actor(actor) == actor.Name, $"{roster.Title}: {actor.Name} shows '{english.Actor(actor)}' in English");
                 var name = japanese.Actor(actor);
-                Check(name.Length > 0 && name != actor.Name, $"{roster.Title}: {actor.Name} has no Japanese name");
+                Check(japanese.HasActor(actor) && name.Length > 0, $"{roster.Title}: {actor.Name} has no Japanese name");
             }
         }
         var room = DutyBattle.Intermediate[0].Roster;
@@ -159,7 +212,8 @@ internal static class GameData
         Check(playDead.Name.ExtractText() == "Play Dead" &&
             playDead.ActionTimeline[0].Value.Key.ExtractText() == "emote/loop_emot07_loop" &&
             playDead.ActionTimeline[1].Value.Key.ExtractText() == "emote/loop_emot07_start", "Play Dead emote row moved");
-        Console.WriteLine($"  Shown names: {QuestRosterMap.Profiles.Length} titles and {shownActors} characters, English unchanged, Japanese all resolved.");
+        Console.WriteLine($"  Shown names: {QuestRosterMap.Profiles.Length} titles and {shownActors} characters, English unchanged, Japanese, German and French all resolved.");
+        Ordering.Run(game, Check);
         Console.WriteLine($"Passed {checks} game data checks: {added.Length} added battles, " +
             string.Join(", ", QuestCategory.Names.Skip(1).Select((n, i) => $"{n} {counts[i + 1]}")) + ".");
     }

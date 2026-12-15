@@ -170,6 +170,7 @@ public sealed class ActionModeController
         if (primary != null && combatEngine.TryReplacePlayerAttack(AutoAttackId, primary.State.EntityId))
             return;
 
+        combatEngine.DrawPlayerWeaponForFight("auto-attack", instant: true);
         var potency = PlayerHitboxResolver.IsRangedBasicAttackJob()
             ? Math.Max(1, (int)MathF.Round(config.LightAttackPotency * PhysicalRangedBasicPotencyRatio))
             : config.LightAttackPotency;
@@ -254,6 +255,7 @@ public sealed class ActionModeController
         if (!combatEngine.TrySpendPlayerActionMp(actionId, duration, out _, out _))
             return;
 
+        combatEngine.DrawPlayerWeaponForFight($"action {actionId}", instant: true);
         attackLockoutTimer = MathF.Max(attackLockoutTimer, duration);
         swingCooldown = config.LightSwingInterval;
         // The skill is in progress from this press to the end of its animation, hit or miss.

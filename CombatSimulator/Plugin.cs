@@ -485,6 +485,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
     public void Dispose()
     {
+        // First, while the travel state is intact: leave Hyperborea recoverable (Plugin.SceneTravel).
+        DisposeSceneTravel();
         ReleaseSceneClimate();
         ReleaseBattleMusic();
         DisposePrivateDirectors();

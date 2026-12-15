@@ -174,7 +174,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
             if (title.Length == 0 || !index.TryAdd(title, new(duty.Key, duty.Cut, BattleSceneKind.Opening))) continue;
             dutyCount++;
         }
-        log.Info($"Scene: {dutyCount} dungeon and trial openings linked");
+        log.Info($"Scene: {dutyCount} dungeon, trial and raid openings linked");
         battleIndex = index;
         log.Info($"QuestBattle: {index.Count} linked titles, {index.Values.Count(x => x.Kind == BattleSceneKind.Opening)} explicit openings");
     }
