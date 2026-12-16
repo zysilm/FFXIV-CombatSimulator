@@ -36,20 +36,28 @@ internal sealed class GarmentMeshConstraints
     public int SurfaceHits { get; private set; }
     public int SeamPushes { get; private set; }
     public int SeamSamples => seamSamples.Count;
+    // How far the tear has opened: exactly 1 once every patch of it is fully open, null without a tear.
+    public float? SeamProgress { get; private set; }
 
     // Apply the same control translation to simulation and rendering. Skin is
     // rebuilt from the live pose before each call, so the offset never accumulates.
-    public void OpenSeam(GarmentRemesh.Control[] controls, float time, float high, float low)
+    public void OpenSeam(GarmentRemesh.Control[] controls, float time, float high, float low, float width = 1)
     {
+        float progress = 1;
+        bool tears = false, open = true;
         for (int k = 0; k < controls.Length; k++)
         {
             var control = controls[k];
             if (control.Side == 0) continue;
             int i = firstControl + k;
             opening[i] = GarmentRemesh.OpeningFraction(control, time, high, low);
-            OpeningOffset[i] = Vector3.TransformNormal(GarmentRemesh.Opening(control, opening[i]), Skin[i]);
+            OpeningOffset[i] = Vector3.TransformNormal(GarmentRemesh.Opening(control, opening[i], width), Skin[i]);
             Skin[i].Translation += OpeningOffset[i];
+            tears = true;
+            open &= opening[i] >= 1;
+            progress = Math.Min(progress, GarmentRemesh.OpeningProgress(control, time, high, low));
         }
+        if (tears) SeamProgress = open ? 1 : Math.Min(progress, MathF.BitDecrement(1));
     }
     public int Count => nodes.Count;
     public int EdgeCount => edges.Count;
@@ -68,6 +76,7 @@ internal sealed class GarmentMeshConstraints
     public GarmentMeshConstraints(List<RenderedGeometryVertex> vertices, List<int> indices, float[] mobility, int firstControl = int.MaxValue, GarmentRemesh.Control[]? controls=null)
     {
         this.firstControl=firstControl;
+        if (controls != null && Array.Exists(controls, control => control.Side != 0)) SeamProgress = 0;
         opening = new float[mobility.Length];
         OpeningOffset = new Vector3[mobility.Length];
         SeamCorrection = new Vector3[mobility.Length];

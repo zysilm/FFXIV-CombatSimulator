@@ -191,18 +191,35 @@ internal static partial class GarmentRemesh
     internal static float OpeningFraction(Control control, float time, float high, float low)
     {
         if (control.Side == 0) return default;
-        float phase = (high - control.Center.Y) / Math.Max(.05f, high - low);
-        int kind = Math.Abs(control.Side);
-        if (kind is 2 or 6) phase = 1 - phase;
-        float t = Math.Clamp((time - phase * .42f) / .3f, 0, 1);
+        float t = Math.Clamp((time - OpeningStart(control, high, low)) / .3f, 0, 1);
         return t * t * (3 - 2 * t);
     }
 
-    internal static Vector3 Opening(Control control, float fraction)
+    // The seam runs open from one end to the other.
+    private static float OpeningStart(Control control, float high, float low)
+    {
+        float phase = (high - control.Center.Y) / Math.Max(.05f, high - low);
+        int kind = Math.Abs(control.Side);
+        if (kind is 2 or 6) phase = 1 - phase;
+        return phase * .42f;
+    }
+
+    // Even progress (0..1) of a control toward fully open, its wait for the seam to reach it included.
+    internal static float OpeningProgress(Control control, float time, float high, float low) =>
+        Math.Clamp(time / (OpeningStart(control, high, low) + .3f), 0, 1);
+
+    // "Tear width" (Configuration.KoStripTearWidth): how far the lips are pulled apart, times the Normal opening.
+    private static readonly float[] TearWidths = [.5f, 1, 1.5f, 2];
+    internal static readonly string[] TearWidthLabels = ["Narrow", "Normal", "Wide", "Very wide"];
+    internal static float TearWidth(int step) => TearWidths[Math.Clamp(step, 0, TearWidths.Length - 1)];
+
+    // The lift off the body does not grow with the width: measured, it neither widens the gap nor keeps the lips
+    // out of the skin (Tests/GearDropLifecycle, tear-width).
+    internal static Vector3 Opening(Control control, float fraction, float width = 1)
     {
         if (control.Side == 0) return default;
         int kind = Math.Abs(control.Side);
-        float spread = Math.Sign(control.Side) * .19f;
+        float spread = Math.Sign(control.Side) * .19f * width;
         var offset = kind switch
         {
             3 => new Vector3(.045f, 0, spread),

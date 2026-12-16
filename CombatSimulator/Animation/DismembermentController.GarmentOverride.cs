@@ -14,7 +14,7 @@ namespace CombatSimulator.Animation;
 
 public unsafe partial class DismembermentController
 {
-    private sealed class GarmentOverride(GarmentModelCache.Entry model, Guid id)
+    private sealed class GarmentOverride(GarmentModelCache.Entry model, Guid id, float width)
     {
         public readonly Guid Collection = id;
         public readonly string File = model.File;
@@ -22,6 +22,7 @@ public unsafe partial class DismembermentController
         public readonly GarmentRemesh.Control[] Pairs = model.Controls;
         public readonly (int Index, int Host, Matrix4x4 Relative, string Name, string Driver)[] Controls =
             new (int, int, Matrix4x4, string, string)[model.Controls.Length];
+        public readonly float Width = width;
         public float TearTime;
         public readonly float High=model.Controls.Where(c=>c.Side!=0).Select(c=>c.Center.Y).DefaultIfEmpty().Max();
         public readonly float Low=model.Controls.Where(c=>c.Side!=0).Select(c=>c.Center.Y).DefaultIfEmpty().Min();
@@ -94,6 +95,7 @@ public unsafe partial class DismembermentController
                 bool tear = lower ? config.KoStripLowerTearing : config.KoStripTearing;
                 // Resolve names on the game thread. MDL order need not match runtime bit indices.
                 bool straight = config.KoStripStraightTear;
+                c.TearWidth = GarmentRemesh.TearWidth(config.KoStripTearWidth); // applied as it opens, never baked into the model
                 var protectedShapes = new bool[input.Shapes.Length];
                 uint enabled = source->EnabledShapeKeyIndexMask;
                 for (int i = 0; tear && i < input.Shapes.Length; i++)
@@ -103,7 +105,7 @@ public unsafe partial class DismembermentController
                     protectedShapes[i] = key is < 0 or >= 32 || (enabled & (1u << key)) != 0;
                 }
                 var preferred = (TearLocation)Math.Clamp(config.KoStripTearLocations, 1, 15);
-                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear} preferred={preferred} straight={straight} shapes={enabled:X} protected={protectedShapes.Count(x=>x)}/{protectedShapes.Length}");
+                log.Verbose($"GearDrop: preparing slot={c.GearKeepModelSlot} mask={attributes:X} hidden={hidden.Count} tear={tear} preferred={preferred} straight={straight} width={c.TearWidth} shapes={enabled:X} protected={protectedShapes.Count(x=>x)}/{protectedShapes.Length}");
                 c.ModelTask = Task.Run(() =>
                 {
                     try
@@ -182,7 +184,7 @@ public unsafe partial class DismembermentController
                 !string.Equals(resolve.InvokeFunc(path, target), file, StringComparison.OrdinalIgnoreCase) ||
                 get.InvokeFunc(source) != original || resolve.InvokeFunc(path, source) != playerPath)
             { log.Warning($"GarmentOverride: isolation failed idx={target} slot={c.GearKeepModelSlot} assign={assign}"); return; }
-            c.Override = new GarmentOverride(model, id);
+            c.Override = new GarmentOverride(model, id, c.TearWidth);
             id = Guid.Empty;
             log.Info($"GarmentOverride: isolated idx={target} paths={redirects.Count}");
         }

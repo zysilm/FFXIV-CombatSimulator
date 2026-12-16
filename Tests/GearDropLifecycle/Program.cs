@@ -61,6 +61,7 @@ unsafe class Program
     {
         if (args.Length > 0 && args[0] == "cloth-body") { foreach (var path in args.Skip(1)) Seams.BodyModel(path); return; }
         if (args.Length > 0 && args[0] == "cloth-remesh") { Seams.Remesh(args); return; }
+        if (args.Length > 1 && args[0] == "tear-width") { Seams.TearWidthModels(args.Skip(1)); return; }
         if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
         if (args.Length > 0 && args[0] == "coverage") { Seams.CoverageFiles(args.Skip(1)); return; }
         if (args.Length > 1 && args[0] == "coverage-scan") { foreach (var race in args.Skip(1)) Seams.CoverageScan(race); return; }
@@ -71,6 +72,7 @@ unsafe class Program
             ("dropped gear is classified by the bones it covers, not by its slot", Seams.CoverageRules),
             ("body skinning and final seam contact", Seams.BodyContact),
             ("torn panels sag, stay attached and settle on contact", Seams.TornCloth),
+            ("each tear width opens the cloth wider and finishes, Normal as before", Seams.TearWidths),
             ("fully held clothing follows without solver bodies until a release is required", () => {
                 foreach (int count in new[] { 5, 10 })
                 foreach (int mode in new[] { 0, 1, 2, 4 })
@@ -107,6 +109,22 @@ unsafe class Program
                     Check(progress == 1 && Vector3.Distance(p,target)<.0001f, "wrong slide endpoint");
                 }
             }),
+            ("a garment with nothing ticked starts fully worn, any tick keeps exactly the ticked holds", () => {
+                string[] top = { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c", "j_sako_l", "j_ude_a_l", "j_ude_b_l", "j_sako_r", "j_ude_a_r", "j_ude_b_r" };
+                string[] lower = { "j_kosi", "j_asi_a_l", "j_asi_b_l", "j_asi_a_r", "j_asi_b_r" };
+                foreach (var (kind, all, bones) in new[] { (GearKind.Top, 255, top), (GearKind.Lower, 31, lower) })
+                for (int ticked = 0; ticked <= all; ticked++)
+                {
+                    var (holds, nothing) = GarmentSlide.Holds(ticked, all);
+                    Check(nothing == (ticked == 0) && holds == (ticked == 0 ? all : ticked), "wrong holds");
+                    int pinned = bones.Count(b => AdvancedRagdoll.Attachment.GarmentTether.IsPinned(
+                        FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(kind), b, holds));
+                    Check(nothing ? pinned == bones.Length : pinned > 0, "garment does not start on the body");
+                }
+                Check(GarmentSlide.Holds(1 << 12, 255) == (255, true), "an unknown bit counted as a hold");
+            }),
+            ("a garment with nothing ticked comes off when its effects have really finished", Seams.ReleaseAfterEffects),
+            ("a garment with nothing ticked still comes off when an effect cannot run", Seams.ReleaseWhenBroken),
             ("every selected slot waits for physical drops, with pairs only for hands and feet", () => {
                 using var f = new Fixture();
                 f.Config.KoStripHead = f.Config.KoStripLegs = f.Config.KoStripHands = f.Config.KoStripFeet = true;

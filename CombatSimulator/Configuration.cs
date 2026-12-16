@@ -159,7 +159,7 @@ public partial class Configuration : IPluginConfiguration
     // Body / legs garments always come off "half off, hanging on the body" (the "Body / Legs" choice and its
     // "Drop when the body settles" were removed 2026-12-07; MigrateArmorDetachmentGarmentHolds): which parts
     // of the top / lower garment stay on the body (sums of the GarmentTether.Top* / Lower* bits; none ticked:
-    // it slides straight off) and how hard the rest is pulled down (index into GarmentTether.PullLabels).
+    // it starts fully worn and comes off once Hold slip and Tearing have played, GarmentRelease).
     // Every part in the two "stays on at" tables, and nothing else.
     internal const int AllTopHolds =
         GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
@@ -170,11 +170,11 @@ public partial class Configuration : IPluginConfiguration
         GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
     public int KoStripTopHolds { get; set; } = AllTopHolds;
     public int KoStripLowerHolds { get; set; } = AllLowerHolds;
-    public int KoStripHangPull { get; set; } = 2;
     public bool KoStripTearing { get; set; } = true;
     [JsonProperty("KoStripTearLocation")]
     private int LegacyTearLocation { set => KoStripTearLocations = 1 << Math.Clamp(value, 0, 3); }
     public bool KoStripStraightTear { get; set; }
+    public int KoStripTearWidth { get; set; } = 1; // GarmentRemesh.TearWidthLabels; clamped on read
     public int KoStripTearLocations { get; set; } = 1;
     public bool KoStripLowerTearing { get; set; } = true;
 
@@ -618,6 +618,8 @@ public partial class Configuration : IPluginConfiguration
         "KoStripEnabled", "KoStripOnHitEnabled",
         // "Body / Legs" removed, 2026-12-07 (MigrateArmorDetachmentGarmentHolds).
         "KoStripClothHoldPreset",
+        // Armor Detachment's "Pull", removed (2026-12-15, user's decision): always the Normal strength.
+        "KoStripHangPull",
         // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
         "EnemyControlOnDeath",
         // A development build's per-hit slot list and its HP lines, replaced by Armor Detachment: Activate by HP

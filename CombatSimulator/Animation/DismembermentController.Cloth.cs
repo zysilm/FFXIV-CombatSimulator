@@ -227,7 +227,7 @@ public unsafe partial class DismembermentController
         if (c.Override is { } active)
         {
             active.TearTime += frameDt;
-            cloth.OpenSeam(active.Pairs, active.TearTime, active.High, active.Low);
+            cloth.OpenSeam(active.Pairs, active.TearTime, active.High, active.Low, active.Width);
         }
         cloth.Advance(frameDt,body[..count],c.GearGroundY,surface);
         // Compare frame-to-frame motion of the source bones with the solver's

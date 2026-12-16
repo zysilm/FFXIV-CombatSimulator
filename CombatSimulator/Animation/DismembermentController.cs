@@ -81,9 +81,11 @@ public unsafe partial class DismembermentController : IDisposable
     private const float GearBodyHandoffSlip = 0.10f;
     private const float GearLegsHandoffSlip = 0.06f;
     // Body / legs garments always come off "half off, hanging on the body" (GarmentTether): a garment with
-    // held parts waits on the body until it has come to rest, one with nothing held slides straight off.
+    // held parts waits on the body until it has come to rest, one with nothing ticked comes off once
+    // Hold slip and Tearing have played (GarmentRelease).
     // All frame counts are 60fps-equivalent.
     private const bool StayOnBodyUsesTether = true;
+    private static readonly float GarmentPull = GarmentTether.PullScale(GarmentTether.DefaultPull);
     private const int ClothHoldMinFrames = 18;             // always attach at least ~0.3s
     private const float ClothHoldRestSpeed = 0.15f;        // anchor speed (m/s) below which the body is "settled"
     private const int MdlStringTableHeaderSize = 8;
@@ -240,6 +242,7 @@ public unsafe partial class DismembermentController : IDisposable
         public GearDropOperation? GearOperation;
         public System.Threading.Tasks.Task<ModelGeometryData?>? GarmentInput;
         public System.Threading.Tasks.Task<GarmentModelCache.Entry?>? ModelTask;
+        public float TearWidth = 1;                          // read with the other tear options when the model is prepared
         public GarmentOverride? Override;
         public string? GearExpectedAppearanceSignature;
         // Paired model slots (Hands/Feet) use one clone per side. Only this opposite arm/leg subtree is
@@ -282,6 +285,8 @@ public unsafe partial class DismembermentController : IDisposable
         public RealAttachmentState? RealAttachment;
         public bool GearTethered;                             // half off: some rig segments stay on the body
         public bool GearSlideOff;                             // held segments slide off at once ("Slide off"), whatever the setting
+        public bool GearNothingTicked;                        // no hold ticked: starts fully worn, off when the effects are done (GarmentRelease)
+        public int GearHolds;                                 // GarmentTether bits that stay on, decided when queued
         public float GearGroundSampleX;                       // last horizontal position the ground was sampled at
         public float GearGroundSampleZ;
         public bool GearGroundHasSample;
@@ -354,7 +359,8 @@ public unsafe partial class DismembermentController : IDisposable
         public int SlipMode;
         public GarmentMeshConstraints? MeshConstraints;
         public ClothBinding[] ClothBones = Array.Empty<ClothBinding>();
-        public float SlipPull, SlideProgress;
+        public float SlideProgress;
+        public readonly GarmentRelease Release = new();
         public bool SlidOff;
         public float[] Flatten = Array.Empty<float>();
         public bool[] FlattenShapeApplied = Array.Empty<bool>();
@@ -472,6 +478,8 @@ public unsafe partial class DismembermentController : IDisposable
         public bool GearRealAttachmentRequested;
         public bool GearTethered;
         public bool GearSlideOff;
+        public bool GearNothingTicked;
+        public int GearHolds;
     }
 
     private sealed class RenderedHumanAppearance
@@ -803,6 +811,7 @@ public unsafe partial class DismembermentController : IDisposable
     /// can create independent left/right clones. The caller unequips the real slot afterward.
     /// <paramref name="slideOff"/>: a top / lower garment does not wait for the body to rest and its held
     /// segments slide off past the feet, as with the "Slide off" hold slip.
+    /// With no hold ticked a garment never waits and plays the configured hold slip instead (GarmentRelease).
     /// <paramref name="kind"/> is what the model covers (<see cref="ClassifyGear"/>); it alone picks the physics.</summary>
     internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, GearKind kind,
         string? glamourBase64, bool hideSkin = false, string? hiddenOppositeRootBone = null, bool slideOff = false)
@@ -832,6 +841,12 @@ public unsafe partial class DismembermentController : IDisposable
             clones.RemoveAt(i);
         }
 
+        var tethered = StayOnBodyUsesTether && IsGarmentKind(kind) && hiddenOppositeRootBone == null;
+        var (holds, nothingTicked) = kind == GearKind.Top
+            ? GarmentSlide.Holds(config.KoStripTopHolds, Configuration.AllTopHolds)
+            : GarmentSlide.Holds(config.KoStripLowerHolds, Configuration.AllLowerHolds);
+        nothingTicked &= tethered;
+
         var p = new Pending
         {
             SourceAddress = sourceAddress,
@@ -843,8 +858,9 @@ public unsafe partial class DismembermentController : IDisposable
             // the body (GarmentTether). The earlier whole-garment slide (RealAttachment) is kept but not selected
             // while the tethered version is being evaluated in game.
             GearRealAttachmentRequested = !StayOnBodyUsesTether && IsGarmentKind(kind),
-            GearTethered = StayOnBodyUsesTether && IsGarmentKind(kind) && hiddenOppositeRootBone == null &&
-                GarmentWillHang(kind),
+            GearTethered = tethered,
+            GearHolds = holds,
+            GearNothingTicked = nothingTicked,
             GearSlideOff = slideOff,
             // CharacterSetup.CopyFromCharacter copies the actor's game-side setup, not necessarily
             // the model currently rendered by Glamourer. Remember the live rendered garment so the
@@ -1185,6 +1201,8 @@ public unsafe partial class DismembermentController : IDisposable
             GearRealAttachmentRequested = p.GearRealAttachmentRequested,
             GearTethered = p.GearTethered,
             GearSlideOff = p.GearSlideOff,
+            GearNothingTicked = p.GearNothingTicked,
+            GearHolds = p.GearHolds,
             GearExpectedAppearanceSignature = p.GearExpectedAppearanceSignature,
             GearHideSkin = p.GearHideSkin,
             GearHiddenOppositeRootBone = p.GearHiddenOppositeRootBone,
@@ -1934,8 +1952,8 @@ public unsafe partial class DismembermentController : IDisposable
     }
 
     // Half off: keep the pinned segments on the body, give every other segment the pull that folds it
-    // down over them, and open the joints fully with no worn-shape hold. With nothing pinned (nothing
-    // ticked) every segment gets the same pull: the garment slides straight off.
+    // down over them, and open the joints fully with no worn-shape hold. With nothing pinned (a glove, a
+    // boot, a garment that lost its body) every segment gets the same pull.
     private void ApplyGarmentTether(SkeletonAccess skel, Clone c, GarmentRig rig,
         List<RagdollController.ExternalRigBodySpec> bodySpecs,
         List<RagdollController.ExternalRigJointSpec> joints, Vector3 skelPos, Quaternion skelRot)
@@ -1946,8 +1964,7 @@ public unsafe partial class DismembermentController : IDisposable
         for (var i = 0; i < rig.Bodies.Count && c.GearTethered; i++)
         {
             var rb = rig.Bodies[i];
-            if (!GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(c.GearKind), rb.BoneName,
-                    c.GearKind == GearKind.Top ? config.KoStripTopHolds : config.KoStripLowerHolds)) continue;
+            if (!GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(c.GearKind), rb.BoneName, c.GearHolds)) continue;
             rb.Pinned = true;
             rig.Bodies[i] = rb;
             pinCenter += bodySpecs[i].Position;
@@ -1958,12 +1975,12 @@ public unsafe partial class DismembermentController : IDisposable
             pinCenter /= pinned;
         else
             c.GearTethered = false;
-        var pullStrength = GarmentTether.PullScale(config.KoStripHangPull);
-        rig.SlipMode = c.GearSlideOff ? 4 : config.KoStripHoldSlip;
-        rig.SlipPull = pullStrength;
-        rig.DirectFollow = GarmentSlide.CanFollowDirectly(rig.SlipMode, pinned, rig.Bodies.Count);
         if (pinned > 0)
             rig.MeshConstraints = ReadGarmentConstraints(skel, c, rig);
+        rig.SlipMode = c.GearNothingTicked ? GarmentRelease.Mode(config.KoStripHoldSlip, rig.MeshConstraints?.SeamProgress != null)
+            : c.GearSlideOff ? 4 : config.KoStripHoldSlip;
+        // With nothing ticked the whole garment is let go later, which takes solver bodies.
+        rig.DirectFollow = !c.GearNothingTicked && GarmentSlide.CanFollowDirectly(rig.SlipMode, pinned, rig.Bodies.Count);
         var towardFeet = ResolveGarmentSlipDirection(skel, skelPos, skelRot, c.GearKind);
         var lift = GarmentTether.LiftDirection(towardFeet, ResolveGarmentLateral(skel, c, skelPos, skelRot),
             Vector3.Transform(Vector3.UnitZ, skelRot));
@@ -1974,7 +1991,7 @@ public unsafe partial class DismembermentController : IDisposable
             bodySpecs[i] = new RagdollController.ExternalRigBodySpec(spec.Name, spec.Parts, spec.Mass,
                 spec.Position, spec.Orientation,
                 spec.LinearVelocity + GarmentTether.PullVelocity(towardFeet, lift,
-                    pinned > 0 ? Vector3.Distance(spec.Position, pinCenter) : GarmentTether.ReferenceDistance, pullStrength),
+                    pinned > 0 ? Vector3.Distance(spec.Position, pinCenter) : GarmentTether.ReferenceDistance, GarmentPull),
                 spec.AngularVelocity);
         }
 
@@ -2181,17 +2198,12 @@ public unsafe partial class DismembermentController : IDisposable
         if (rig.SlipMode == 4 && rig.SlideProgress >= 1)
         {
             // The final pin update supplied the exit velocity. Leave the dynamic bodies free.
-            for (int i = 0; i < rig.Bodies.Count; i++)
-            {
-                var rb = rig.Bodies[i];
-                rb.Pinned = false;
-                rig.Bodies[i] = rb;
-            }
-            rig.SlidOff = true;
-            c.GearTethered = false;
+            UnpinGarment(c, rig);
             return;
         }
         bool lower = c.GearKind == GearKind.Lower;
+        var seam = rig.MeshConstraints?.SeamProgress;
+        var slip = new GarmentRelease.Slip();
         if (rig.SlipMode == 4 &&
             TryGetBoneWorldPosition(source, sourcePos, sourceRot, lower ? "j_kosi" : "j_sebo_c", out var start) &&
             TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var hip, "j_asi_a_l", "j_asi_a_r") &&
@@ -2199,7 +2211,7 @@ public unsafe partial class DismembermentController : IDisposable
             TryAverageBoneWorldPos(source, sourcePos, sourceRot, out var ankle, "j_asi_c_l", "j_asi_c_r"))
         {
             var offset = GarmentSlide.AlongBody(start, hip, knee, ankle,
-                rig.SlipPull, frameDt, ref rig.SlideProgress);
+                GarmentPull, frameDt, ref rig.SlideProgress, c.GearNothingTicked ? seam ?? 1 : 1);
             offset.Y = Math.Max(offset.Y, c.GearGroundY + .025f - start.Y);
             for (int i = 0; i < rig.Bodies.Count; i++)
             {
@@ -2218,8 +2230,10 @@ public unsafe partial class DismembermentController : IDisposable
                 var segment = rig.Bodies[i];
                 if (!segment.Pinned) continue;
                 var axis = HoldSlideAxis(source, sourcePos, sourceRot, c.GearKind, segment.BoneName);
-                offsets[i] = GarmentSlide.Advance(axis, rig.SlipMode, rig.SlipPull, frameDt,
+                float before = segment.SlipFraction;
+                offsets[i] = GarmentSlide.Advance(axis, rig.SlipMode, GarmentPull, frameDt,
                     ref segment.SlipFraction, ref segment.SlipSpeed);
+                slip.Add(axis, before, segment.SlipFraction, frameDt);
                 rig.Bodies[i] = segment;
             }
             for (int i = 0; i < rig.Bodies.Count; i++)
@@ -2229,6 +2243,10 @@ public unsafe partial class DismembermentController : IDisposable
                 rig.Bodies[i] = segment;
             }
         }
+        // Nothing ticked: this frame's pin update is the last one once every configured effect has finished.
+        var release = c.GearNothingTicked
+            ? rig.Release.Advance(rig.SlipMode, rig.SlideProgress, slip, seam, frameDt) : GarmentRelease.State.Running;
+        bool releasing = release != GarmentRelease.State.Running;
         for (int index = 0; index < rig.Bodies.Count; index++)
         {
             var rb = rig.Bodies[index];
@@ -2254,7 +2272,25 @@ public unsafe partial class DismembermentController : IDisposable
                 rb.FollowVelocity.Angular = angular;
                 rig.Bodies[index] = rb;
             }
-            else if (c.GearRagdollRig != null)
+            else if (c.GearNothingTicked)
+            {
+                // The solver has already carried the body along since the last pin, so the speed it is let go
+                // with is that of the pin itself, over the last whole step (the final one is cut short).
+                if (releasing)
+                {
+                    linear = rb.FollowVelocity.Linear;
+                    angular = rb.FollowVelocity.Angular;
+                }
+                else
+                {
+                    rb.FollowVelocity.Linear = GarmentTether.FollowVelocity(rb.FollowPose.Position, position, frameDt);
+                    rb.FollowVelocity.Angular = GarmentTether.FollowAngularVelocity(rb.FollowPose.Orientation, rotation, frameDt);
+                    rb.FollowPose = new RigidPose(position, rotation);
+                    rig.Bodies[index] = rb;
+                }
+            }
+            if (rig.DirectFollow) continue;
+            if (c.GearRagdollRig != null)
             {
                 PlayerRagdollController?.TrySetExternalRigBodyPose(c.GearRagdollRig, rb.ExternalIndex, position, rotation, linear, angular);
             }
@@ -2272,6 +2308,25 @@ public unsafe partial class DismembermentController : IDisposable
                 catch { }
             }
         }
+        if (!releasing) return;
+        UnpinGarment(c, rig);
+        log.Info($"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot} nothing ticked, released " +
+                 $"{(release == GarmentRelease.State.Finished ? "with every effect finished" : "from a BROKEN state (no progress)")} " +
+                 $"after {rig.Release.Elapsed:F2} s: slip mode={rig.SlipMode} (Hold slip={config.KoStripHoldSlip}) slide={rig.SlideProgress:F2}, " +
+                 $"tear={(seam is { } opened ? $"{opened:P0} open" : "none")}");
+    }
+
+    // Let every held segment go where it is, with the velocity of its last pin update.
+    private static void UnpinGarment(Clone c, GarmentRig rig)
+    {
+        for (int i = 0; i < rig.Bodies.Count; i++)
+        {
+            var rb = rig.Bodies[i];
+            rb.Pinned = false;
+            rig.Bodies[i] = rb;
+        }
+        rig.SlidOff = true;
+        c.GearTethered = false;
     }
 
     // Joint friction of a garment segment, as a fraction of the torque its own weight exerts on the joint.
@@ -2826,18 +2881,6 @@ public unsafe partial class DismembermentController : IDisposable
         rig.MaxHalfExtent = MathF.Max(rig.MaxHalfExtent, MathF.Max(half.X, MathF.Max(half.Y, half.Z)));
         indexByName[boneName] = bodyIndex;
         return true;
-    }
-
-    private static readonly string[] TopRigBones =
-        { "j_kosi", "j_sebo_a", "j_sebo_b", "j_sebo_c", "j_sako_l", "j_sako_r", "j_ude_a_l", "j_ude_b_l", "j_ude_a_r", "j_ude_b_r" };
-    private static readonly string[] LowerRigBones = { "j_kosi", "j_asi_a_l", "j_asi_b_l", "j_asi_a_r", "j_asi_b_r" };
-
-    private bool GarmentWillHang(GearKind kind)
-    {
-        var holds = kind == GearKind.Top ? config.KoStripTopHolds : config.KoStripLowerHolds;
-        foreach (var bone in kind == GearKind.Top ? TopRigBones : LowerRigBones)
-            if (GarmentTether.IsPinned(FfxivHumanoidProfile.Profile, GearCoverage.GarmentCode(kind), bone, holds)) return true;
-        return false;
     }
 
     /// <summary>A top or a lower garment: the articulated cloth rig that hangs on the body and slides off.</summary>
@@ -3829,6 +3872,8 @@ public unsafe partial class DismembermentController : IDisposable
                     ApplyGearDropImpulse(c);
                 }
             }
+            // Without a rig there is no effect to play: a garment with nothing ticked is a free piece already.
+            if (c.GearNothingTicked && c.GearGarmentRig == null) c.GearTethered = false;
             c.Armed = true;
             log.Info($"GearDrop: clone idx={c.ObjectIndex} armed (slot={c.GearKeepModelSlot}, kind={c.GearKind}, bone={c.LimbRootBone}, hanging={c.GearTethered})");
             return true;
@@ -4713,7 +4758,7 @@ public unsafe partial class DismembermentController : IDisposable
 
     // Before it is released the garment sits exactly where it was worn (the live body pose). A piece that
     // will hang on the body waits there until the body has come to rest, then its free part is pulled off
-    // while the held parts ride the body. With no holds it slides off immediately.
+    // while the held parts ride the body. With nothing ticked it starts without that wait.
     private bool TryUpdateGarmentVisualBind(SkeletonAccess skel, Clone c)
     {
         if (!IsGarmentHandoffGear(c))
@@ -4767,8 +4812,8 @@ public unsafe partial class DismembermentController : IDisposable
         if (c.GearBindElapsedFrames < ClothHoldMinFrames)
             return false;
 
-        // Sliding off does not wait for the body to come to rest.
-        return c.GearSlideOff || c.GearBindElapsedFrames >= ClothHoldNaturalCapFrames ||
+        // Sliding off, or with nothing ticked, it does not wait for the body to come to rest.
+        return c.GearSlideOff || c.GearNothingTicked || c.GearBindElapsedFrames >= ClothHoldNaturalCapFrames ||
                c.GearBindRestFrames >= ClothHoldRestDwellFrames;
     }
 

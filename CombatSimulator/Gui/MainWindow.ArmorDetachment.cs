@@ -5,6 +5,7 @@
 using System;
 using System.Linq;
 using AdvancedRagdoll.Attachment;
+using CombatSimulator.Animation;
 using CombatSimulator.Dev;
 using Dalamud.Bindings.ImGui;
 
@@ -79,7 +80,7 @@ public partial class MainWindow
                 config.Save();
             }
             HelpMarker("Checked parts stay on the body while the rest of the garment hangs loose.\n" +
-                       "Clear all holds to let the whole garment slide off.");
+                       "Nothing ticked: the whole garment comes off once Hold slip and Tearing have finished.");
 
             if (config.KoStripBody)
             {
@@ -100,7 +101,7 @@ public partial class MainWindow
                     ImGui.EndTable();
                 }
                 if (config.KoStripTopHolds == 0)
-                    ImGui.TextDisabled("Nothing ticked: the top falls free without Tearing or Hold slip.");
+                    ImGui.TextDisabled("Nothing ticked: the top comes off once Hold slip and Tearing have finished.");
                 ImGui.Spacing();
             }
 
@@ -119,14 +120,14 @@ public partial class MainWindow
                     ImGui.EndTable();
                 }
                 if (config.KoStripLowerHolds == 0)
-                    ImGui.TextDisabled("Nothing ticked: the lower garment falls free without Tearing or Hold slip.");
+                    ImGui.TextDisabled("Nothing ticked: the lower garment comes off once Hold slip and Tearing have finished.");
                 ImGui.Spacing();
             }
 
             ArmorDetachmentCombo("Tearing##armordetach", new[] { "Off", "Top", "Lower", "Both" },
                 () => (config.KoStripTearing ? 1 : 0) | (config.KoStripLowerTearing ? 2 : 0),
                 v => { config.KoStripTearing = (v & 1) != 0; config.KoStripLowerTearing = (v & 2) != 0; });
-            HelpMarker("Select at least one hold per garment. Applies to your next detachment.");
+            HelpMarker("Tears the garment open as it comes off. Applies to your next detachment.");
             var locations = new[] { "Front", "Back", "Left", "Right" };
             int mask = Math.Clamp(config.KoStripTearLocations, 1, 15);
             var preview = string.Join(" + ", locations.Where((_, i) => (mask & (1 << i)) != 0));
@@ -153,17 +154,16 @@ public partial class MainWindow
             ArmorDetachmentCombo("Tear style##armordetach", new[] { "Jagged", "Straight" },
                 () => config.KoStripStraightTear ? 1 : 0, v => config.KoStripStraightTear = v == 1);
             HelpMarker("Straight follows the nearest mesh edges without the added zigzag. Applies to the next detachment.");
-            ArmorDetachmentCombo("Pull##armordetach", GarmentTether.PullLabels,
-                () => config.KoStripHangPull, v => config.KoStripHangPull = v);
-            HelpMarker("How hard the loose part is pulled down and away from the body when it comes off.\n" +
-                       "Applies to the next detachment.");
+            ArmorDetachmentCombo("Tear width##armordetach", GarmentRemesh.TearWidthLabels,
+                () => config.KoStripTearWidth, v => config.KoStripTearWidth = v);
+            HelpMarker("How far the two edges of a tear are pulled apart. Applies to the next detachment.");
 
             ArmorDetachmentCombo("Hold slip##armordetach", new[] { "Fixed", "Loose", "Slide and catch", "Slide off" },
                 () => config.KoStripHoldSlip == 4 ? 3 : config.KoStripHoldSlip,
                 v => config.KoStripHoldSlip = v == 3 ? 4 : v);
-            HelpMarker("Select at least one hold. Loose and Slide and catch follow gravity and Pull.\n" +
-                       "Slide off releases past the feet.\n" +
-                       "Pull adjusts slide speed. Applies to the next detachment.");
+            HelpMarker("Loose and Slide and catch follow gravity.\n" +
+                       "Slide off releases past the feet. With nothing ticked, Fixed does the same if nothing tears.\n" +
+                       "Applies to the next detachment.");
 
         }
 
