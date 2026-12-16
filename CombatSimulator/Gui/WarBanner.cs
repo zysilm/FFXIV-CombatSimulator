@@ -6,6 +6,7 @@ using System;
 using System.Diagnostics;
 using System.Numerics;
 using Dalamud.Bindings.ImGui;
+using Dalamud.Interface.ManagedFontAtlas;
 
 namespace CombatSimulator.Gui;
 
@@ -23,6 +24,10 @@ public sealed class WarBanner
     private string title = string.Empty;
     private string reason = string.Empty;
     private Vector4 color;
+
+    /// <summary>Optional other words for the result on screen, asked every frame (null: the words given to Show),
+    /// with the font that has their characters (null: the current one).</summary>
+    internal Func<(string Title, string Reason, IFontHandle? Font)?>? Substitute { get; set; }
 
     public void Show(string message, string why, Vector4 tint)
     {
@@ -44,8 +49,24 @@ public sealed class WarBanner
         if (title.Length == 0 || !clock.IsRunning)
             return;
 
+        if (Substitute?.Invoke() is not { } other)
+        {
+            DrawWords(ImGui.GetForegroundDrawList(), title, reason);
+            return;
+        }
+        // Text in another font belongs in a window: the foreground list keeps the default font's texture.
+        using var font = other.Font?.Push();
+        ImGui.SetNextWindowPos(Vector2.Zero);
+        ImGui.SetNextWindowSize(ImGui.GetIO().DisplaySize);
+        if (ImGui.Begin("##resultBanner", ImGuiWindowFlags.NoDecoration | ImGuiWindowFlags.NoBackground | ImGuiWindowFlags.NoInputs |
+                ImGuiWindowFlags.NoSavedSettings | ImGuiWindowFlags.NoFocusOnAppearing | ImGuiWindowFlags.NoBringToFrontOnFocus))
+            DrawWords(ImGui.GetWindowDrawList(), other.Title, other.Reason);
+        ImGui.End();
+    }
+
+    private void DrawWords(ImDrawListPtr drawList, string title, string reason)
+    {
         var alpha = Math.Clamp((float)clock.Elapsed.TotalSeconds / FadeInSeconds, 0f, 1f);
-        var drawList = ImGui.GetForegroundDrawList();
         var font = ImGui.GetFont();
         var display = ImGui.GetIO().DisplaySize;
         var shadow = ImGui.ColorConvertFloat4ToU32(new Vector4(0f, 0f, 0f, 0.75f * alpha));

@@ -97,6 +97,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
             order.Story(roster), order.Duty(roster));
     }
 
+    // Optional start options of this card; calls are elided when nothing implements them. HoldLaunch may keep
+    // the start (held) and run it later: it checks again by itself whether the battle can still start.
+    partial void DrawLaunchOptions();
+    partial void HoldLaunch(QuestRoster roster, uint zone, System.Action start, ref bool held);
+
     private string? FightBlocked()
     {
         if (!InReplayInn()) return "Available in an inn room.";
@@ -123,6 +128,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         }
         var chapterNames = chapters!;
         var kindNames = fightKinds!;
+        DrawLaunchOptions();
         var width = ImGui.GetContentRegionAvail().X - 8;
         ImGui.SetNextItemWidth(width);
         changed |= ImGui.InputTextWithHint("##fightSearch", "Battle, map or character", ref fightSearch, 128);
@@ -171,6 +177,13 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var state = CheckMapPlugin(out _, statusOnly: true);
         bool travel = (entry.Normal ?? entry.Event) != null && state is MapPlugin.Enabled or MapPlugin.Disabled;
         void Launch(QuestMap? map, SceneMode mode)
+        {
+            if (FightBlocked() != null) return;
+            var held = false;
+            HoldLaunch(entry.Roster, (entry.Event ?? entry.Normal)?.Zone ?? 0, () => Go(map, mode), ref held);
+            if (!held) Go(map, mode);
+        }
+        void Go(QuestMap? map, SceneMode mode)
         {
             if (FightBlocked() != null || Services.ObjectTable.LocalPlayer is not { } player) return;
             var link = entry.Link with { Mode = mode };
