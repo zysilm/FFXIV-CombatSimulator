@@ -3,6 +3,7 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
+using System.Collections.Generic;
 using System.Numerics;
 using CombatSimulator.ActionCombat;
 using Dalamud.Bindings.ImGui;
@@ -63,6 +64,11 @@ public sealed class OsuParryOverlay
     private uint rewardSeed = 0x2545F491;
     private double lastDrawTime = double.NegativeInfinity;
 
+    // Each telegraph's ring opacity factor (ParryRingLayout.ThreatFade): it fades out over 0.1 s when the
+    // telegraph stops threatening the player and back in when it threatens again.
+    private readonly Dictionary<ActiveTelegraph, float> fades = new();
+    private readonly List<ActiveTelegraph> fadesGone = new();
+
     public OsuParryOverlay(TelegraphSystem telegraphs, IGameGui gameGui, IActionOverlaySettings config, PlayerGuardController guard)
     {
         this.telegraphs = telegraphs;
@@ -83,6 +89,7 @@ public sealed class OsuParryOverlay
         var rewardT = (float)(now - rewardStart);
         var rewardShown = rewardT >= 0f && rewardT < ParryRewardLayout.End(rewardCounter);
         var list = telegraphs.Active;
+        UpdateFades(list, ImGui.GetIO().DeltaTime);
         // Keep drawing while guarding (chain window open), while the count lingers or a guard's reward plays,
         // even with no active telegraph — the guard-active ring/count must show between/without incoming attacks.
         if (list.Count == 0 && !guard.IsGuardActive && countFade <= 0f && !rewardShown)
@@ -109,27 +116,34 @@ public sealed class OsuParryOverlay
         if (config.OsuCircleBacking)
         {
             var outermost = guard.IsGuardActive ? ParryRingLayout.ChainGuardRadius(innerR, absorbPop) : 0f;
+            var opacity = guard.IsGuardActive ? 1f : 0f;
             foreach (var t in list)
-                if (IsShown(t))
-                    outermost = MathF.Max(outermost, OutermostRadius(t, innerR, outerStart));
+            {
+                var fade = FadeOf(t);
+                if (!IsShown(t, fade))
+                    continue;
+                outermost = MathF.Max(outermost, OutermostRadius(t, innerR, outerStart));
+                opacity = MathF.Max(opacity, t.Resolved && t.PlayerOutcome == TelegraphOutcome.Hit ? 1f : fade);
+            }
             if (outermost > 0f)
             {
                 var (r, g, b, a) = ParryRingLayout.BackingColor;
                 drawList.AddCircleFilled(center, ParryRingLayout.BackingRadius(outermost),
-                    ImGui.ColorConvertFloat4ToU32(new Vector4(r, g, b, a)), Segments);
+                    ImGui.ColorConvertFloat4ToU32(new Vector4(r, g, b, a * opacity)), Segments);
             }
         }
 
-        // Every attack that threatens the player: aimed at them, or with the player standing in its area.
+        // Every attack whose strike reaches the player (aimed at them or not), fading out as it stops reaching them.
         foreach (var t in list)
         {
-            if (!IsShown(t))
+            var fade = FadeOf(t);
+            if (!IsShown(t, fade))
                 continue;
 
             if (!t.Resolved)
-                DrawApproach(drawList, center, innerR, outerStart, t, time);
+                DrawApproach(drawList, center, innerR, outerStart, t, time, fade);
             else
-                DrawResolved(drawList, center, innerR, t);
+                DrawResolved(drawList, center, innerR, t, fade);
         }
 
         if (rewardShown)
@@ -176,22 +190,56 @@ public sealed class OsuParryOverlay
     }
 
     /// <summary>
-    /// Whether the telegraph draws a ring on the player: while pending, when it threatens the player
-    /// (<see cref="ActiveTelegraph.PlayerThreatened"/>, live); once resolved, its outcome for the player while that
-    /// still shows (<see cref="ActiveTelegraph.PlayerOutcome"/>).
+    /// Step each ring's fade toward whether its telegraph threatens the player now
+    /// (<see cref="ActiveTelegraph.PlayerThreatened"/>, live); forget telegraphs that are gone.
     /// </summary>
-    private static bool IsShown(ActiveTelegraph t)
+    private void UpdateFades(IReadOnlyList<ActiveTelegraph> list, float dt)
+    {
+        foreach (var t in list)
+        {
+            if (!t.IsApproachActive)
+                continue;
+            fades[t] = ParryRingLayout.ThreatFade(fades.TryGetValue(t, out var f) ? f : null, t.PlayerThreatened, dt);
+        }
+
+        if (fades.Count == 0)
+            return;
+        fadesGone.Clear();
+        foreach (var t in fades.Keys)
+            if (!Contains(list, t))
+                fadesGone.Add(t);
+        foreach (var t in fadesGone)
+            fades.Remove(t);
+    }
+
+    private float FadeOf(ActiveTelegraph t) => fades.TryGetValue(t, out var f) ? f : 0f;
+
+    private static bool Contains(IReadOnlyList<ActiveTelegraph> list, ActiveTelegraph item)
+    {
+        for (var i = 0; i < list.Count; i++)
+            if (ReferenceEquals(list[i], item)) return true;
+        return false;
+    }
+
+    /// <summary>
+    /// Whether the telegraph draws a ring on the player: while pending, while its ring has not faded out
+    /// (<paramref name="fade"/>: it threatens the player, or stopped doing so under 0.1 s ago); once resolved, its
+    /// outcome for the player while that still shows (<see cref="ActiveTelegraph.PlayerOutcome"/>). A dodge's quiet
+    /// ring only finishes the fade: stepping out shows nothing more.
+    /// </summary>
+    private static bool IsShown(ActiveTelegraph t, float fade)
     {
         if (!t.IsApproachActive)
             return false;
         if (!t.Resolved)
-            return t.PlayerThreatened;
+            return fade > 0f;
         return t.PlayerOutcome switch
         {
             TelegraphOutcome.Pending => false,
             // A guard's outcome is the reward (DrawReward), which outlives the telegraph's recovery.
             TelegraphOutcome.Guarded => false,
-            _ => t.RecoveryRemaining > 0f,
+            TelegraphOutcome.Hit => t.RecoveryRemaining > 0f,
+            _ => t.RecoveryRemaining > 0f && fade > 0f,
         };
     }
 
@@ -245,7 +293,8 @@ public sealed class OsuParryOverlay
         }
     }
 
-    private void DrawApproach(ImDrawListPtr drawList, Vector2 center, float innerR, float outerStart, ActiveTelegraph t, float time)
+    // fade: the ring's opacity factor (ParryRingLayout.ThreatFade); the rings keep the telegraph's real progress.
+    private void DrawApproach(ImDrawListPtr drawList, Vector2 center, float innerR, float outerStart, ActiveTelegraph t, float time, float fade)
     {
         var progress = t.Progress;
         var pulse = 1f + 0.10f * MathF.Sin(time * 18f); // subtle "press now" pulse
@@ -256,8 +305,8 @@ public sealed class OsuParryOverlay
             // let the outer ring overshoot inward toward the centre as the grace runs out.
             var graceFrac = t.GraceTotal > 0f ? Math.Clamp(t.GraceRemaining / t.GraceTotal, 0f, 1f) : 0f;
             var overshoot = innerR * (0.35f + 0.65f * graceFrac);
-            DrawRingGlow(drawList, center, innerR * pulse, WindowColor, 0.95f, 2.4f);
-            DrawRingGlow(drawList, center, overshoot, WindowColor, 0.9f, 2.6f);
+            DrawRingGlow(drawList, center, innerR * pulse, WindowColor, 0.95f * fade, 2.4f);
+            DrawRingGlow(drawList, center, overshoot, WindowColor, 0.9f * fade, 2.6f);
             return;
         }
 
@@ -278,15 +327,16 @@ public sealed class OsuParryOverlay
         var innerAlpha = inWindow ? 0.95f : Lerp(0.35f, 0.6f, progress);
         var pop = inWindow ? pulse : 1f;
 
-        DrawRingGlow(drawList, center, innerR * pop, innerColor, innerAlpha, 2.2f);
+        DrawRingGlow(drawList, center, innerR * pop, innerColor, innerAlpha * fade, 2.2f);
 
         if (inWindow)
-            DrawRingGlow(drawList, center, MathF.Max(outerR, innerR), WindowColor, 0.95f, 2.6f);
+            DrawRingGlow(drawList, center, MathF.Max(outerR, innerR), WindowColor, 0.95f * fade, 2.6f);
         else
-            DrawRingGlow(drawList, center, outerR, approach, outerAlpha, 2.6f);
+            DrawRingGlow(drawList, center, outerR, approach, outerAlpha * fade, 2.6f);
     }
 
-    private void DrawResolved(ImDrawListPtr drawList, Vector2 center, float innerR, ActiveTelegraph t)
+    // threatFade: the ring's opacity factor; only a dodge's quiet ring follows it (a hit's flash is unaffected).
+    private void DrawResolved(ImDrawListPtr drawList, Vector2 center, float innerR, ActiveTelegraph t, float threatFade)
     {
         var fade = Math.Clamp(t.RecoveryRemaining / RecoveryDuration, 0f, 1f); // 1→0
         var k = 1f - fade; // 0→1 over the recovery
@@ -301,7 +351,7 @@ public sealed class OsuParryOverlay
 
             default:
                 // Dodge / no-op: quiet fade of the target ring.
-                DrawRingGlow(drawList, center, innerR, RestColor, fade * 0.5f, 1.8f);
+                DrawRingGlow(drawList, center, innerR, RestColor, fade * 0.5f * threatFade, 1.8f);
                 break;
         }
     }

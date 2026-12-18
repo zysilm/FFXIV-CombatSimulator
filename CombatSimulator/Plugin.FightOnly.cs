@@ -212,7 +212,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         if (!travel)
         {
             ImGui.TextUnformatted("Fight here (no map transfer)");
-            if (Button("Fight Only", null, blocked, (entry.Normal ?? entry.Event) == null
+            if (Button("Fight here", null, blocked, (entry.Normal ?? entry.Event) == null
                 ? "Start this battle where you stand. It has no map to travel to."
                 : $"Start this battle where you stand. Map travel needs Hyperborea (now: {state})."))
                 Launch(null, SceneMode.Normal);

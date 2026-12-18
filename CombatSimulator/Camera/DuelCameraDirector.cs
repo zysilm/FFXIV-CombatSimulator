@@ -648,7 +648,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     }
 
     /// <summary>
-    /// The telegraphs threatening the player (aimed at them, or with the player in the area,
+    /// The telegraphs threatening the player (the strike reaches the player where they stand,
     /// <see cref="ActiveTelegraph.PlayerThreatened"/>): one the player guarded, and a big one about to land.
     /// </summary>
     private void PollTelegraphs()

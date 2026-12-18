@@ -1301,7 +1301,7 @@ public partial class MainWindow : IDisposable
 
         ImGui.Spacing();
         WarCard("Optional plugins", DrawScenePlugins);
-        if (DrawFightOnly != null) WarCard("Fight Only", DrawFightOnly);
+        if (DrawFightOnly != null) WarCard("Start a Battle", DrawFightOnly);
     }
 
     private static void DrawScenePlugins()

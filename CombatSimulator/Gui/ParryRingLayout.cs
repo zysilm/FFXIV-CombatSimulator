@@ -64,4 +64,21 @@ public static class ParryRingLayout
 
     /// <summary>The backing disk's radius behind rings whose outermost is <paramref name="outermostR"/>.</summary>
     public static float BackingRadius(float outermostR) => outermostR + BackingMarginPx;
+
+    /// <summary>How long a telegraph's ring takes to fade out when it stops threatening the player, and back in.</summary>
+    public const float ThreatFadeSeconds = 0.1f;
+
+    /// <summary>
+    /// A telegraph's ring opacity factor after <paramref name="dt"/> seconds (<see cref="OsuParryOverlay"/>): it moves
+    /// linearly toward 1 while the telegraph threatens the player and toward 0 while it does not, over
+    /// <see cref="ThreatFadeSeconds"/>. <paramref name="previous"/> null is the first frame the ring could show:
+    /// it starts where it stands (shown at once when threatening, hidden when not), as rings always appeared.
+    /// </summary>
+    public static float ThreatFade(float? previous, bool threatened, float dt)
+    {
+        if (previous is not { } alpha)
+            return threatened ? 1f : 0f;
+        var step = (float.IsFinite(dt) ? MathF.Max(0f, dt) : 0f) / ThreatFadeSeconds;
+        return Math.Clamp(threatened ? alpha + step : alpha - step, 0f, 1f);
+    }
 }

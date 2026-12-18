@@ -33,27 +33,24 @@ public enum TelegraphStrikeStep
 
 /// <summary>
 /// Who an enemy telegraph threatens and how it resolves against the player's guard, free of the game so it
-/// tests offline (<c>Tests/ParryGuard</c>). An attack aimed at the player is the player's to guard, as it always
-/// was. An attack aimed at someone else (a companion) reaches the player only through its area
-/// (<see cref="EnemyAttackArea.HitArea"/>: a skill's area, a borrowed row's, a melee swing's frontal cone):
-/// while the player stands in it (the centre point, <see cref="TelegraphShape.Contains"/>) the player gets its
-/// guard ring and may guard it, on the same window and grace. A guard protects the player alone: the primary and
+/// tests offline (<c>Tests/ParryGuard</c>). One rule decides the ring, the guard and the damage alike: the strike
+/// reaches the player while the player's centre point stands in its snapshotted shape
+/// (<see cref="TelegraphShape.Contains"/>, <see cref="PlayerInStrike"/>, live every tick). A ring means the strike
+/// will reach the player and a guard in its window works; no ring means it cannot reach the player. An attack aimed
+/// at the player reaches them in its drawn shape (stepping out of it dodges, and hides the ring); one aimed at
+/// someone else (a companion) reaches the player only through its area (<see cref="EnemyAttackArea.HitArea"/>: a
+/// skill's area, a borrowed row's, a melee swing's frontal cone), on the same window and grace. A guard protects the player alone: the primary and
 /// everyone else in the area are still struck. A ranged or magic single-target attack on someone else has no area,
 /// so it never reaches the player.
 /// </summary>
 public static class TelegraphGuardRules
 {
-    /// <summary>Whether the strike, as the player stands now, reaches the player (so a guard of it counts).</summary>
+    /// <summary>
+    /// Whether the strike, as the player stands now, reaches the player: the player is threatened and shown its
+    /// guard ring, a guard of it counts, and unguarded it damages the player. Nothing else decides any of the three.
+    /// </summary>
     public static bool PlayerInStrike(bool targetIsPlayer, in TelegraphShape shape, bool playerAlive, Vector3 player)
         => playerAlive && (targetIsPlayer || EnemyAttackArea.HitArea(shape) != null) && shape.Contains(player);
-
-    /// <summary>
-    /// Whether the player is threatened by this telegraph and is shown its guard ring: it is aimed at the
-    /// player (the ring shows even while the player stands outside, to step out of), or the player stands in its
-    /// area (<paramref name="playerInStrike"/>).
-    /// </summary>
-    public static bool PlayerThreatened(bool targetIsPlayer, bool playerInStrike)
-        => targetIsPlayer || playerInStrike;
 
     /// <summary>
     /// The perfect moment (the outer ring has closed): guard if the player is in the strike with the guard up;

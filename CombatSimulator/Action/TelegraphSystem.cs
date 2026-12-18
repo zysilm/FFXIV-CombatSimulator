@@ -35,14 +35,14 @@ public sealed class ActiveTelegraph
     public bool TargetIsPlayer;
     /// <summary>The attack's own outcome, for its primary target.</summary>
     public TelegraphOutcome Outcome;
-    /// <summary>
-    /// The player is threatened by this attack and shown its guard ring (<see cref="TelegraphGuardRules.PlayerThreatened"/>):
-    /// aimed at the player, or the player stands in its area. Live while pending (stepping out hides the ring);
-    /// as it stood at the strike once resolved.
-    /// </summary>
-    public bool PlayerThreatened;
     /// <summary>The strike reaches the player as the player stands now (<see cref="TelegraphGuardRules.PlayerInStrike"/>).</summary>
     public bool PlayerInStrike;
+    /// <summary>
+    /// The player is threatened by this attack and shown its guard ring: exactly when the strike reaches them
+    /// (<see cref="PlayerInStrike"/>), aimed at the player or not. Live while pending (stepping out hides the ring);
+    /// as it stood at the strike once resolved; never for an attack that never struck.
+    /// </summary>
+    public bool PlayerThreatened => PlayerInStrike;
     /// <summary>
     /// How the attack ended for the player, for the ring's resolve flash and the duel camera
     /// (<see cref="TelegraphGuardRules.PlayerOutcome"/>): <see cref="TelegraphOutcome.Pending"/> while pending and
@@ -228,7 +228,6 @@ public sealed class TelegraphSystem
             {
                 // The attack never strikes: nothing reached the player.
                 t.PlayerInStrike = false;
-                t.PlayerThreatened = t.TargetIsPlayer;
                 Finish(t, TelegraphOutcome.Dodged);
                 continue;
             }
@@ -334,7 +333,6 @@ public sealed class TelegraphSystem
         var player = combatEngine.State.PlayerState;
         t.PlayerInStrike = TelegraphGuardRules.PlayerInStrike(
             t.TargetIsPlayer, t.Shape, player.IsAlive, combatEngine.GetSimulatedEntityPosition(player));
-        t.PlayerThreatened = TelegraphGuardRules.PlayerThreatened(t.TargetIsPlayer, t.PlayerInStrike);
     }
 
     /// <summary>Areas (skills, borrowed rows, melee swings) resolve everyone standing in them, not just the primary.</summary>

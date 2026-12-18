@@ -43,8 +43,8 @@ Check(Ranged(front).Contains(nearTarget), "the drawn single-target circle covers
     var targetId = targetIsPlayer ? PlayerId : CompanionId;
     var inGrace = false;
     var remaining = 0f;
-    var threatenedAtStart = Rules.PlayerThreatened(targetIsPlayer,
-        Rules.PlayerInStrike(targetIsPlayer, shape, playerAlive, player(0)));
+    // The ring shows exactly while the strike reaches the player (ActiveTelegraph.PlayerThreatened => PlayerInStrike).
+    var threatenedAtStart = Rules.PlayerInStrike(targetIsPlayer, shape, playerAlive, player(0));
     for (var f = 0; f < 600; f++)
     {
         var pp = player(f);
@@ -107,8 +107,8 @@ Check(r.Frame >= (int)(LateTolerance / Dt) - 1, $"the hit waits out the late-gua
 r = Contact(Swing(front), true, At(front), At(front), From(4));
 Check(r.Guarded && r.Outcome == TelegraphOutcome.Guarded && r.Frame == 4, "player primary, guard in the grace: guarded");
 r = Contact(Swing(front), true, At(behind), At(behind), Always);
-Check(r.Threatened && !r.Guarded && r.Outcome == TelegraphOutcome.Dodged && r.Player == TelegraphOutcome.Dodged && r.Frame == 0,
-    "player primary stepped out: ring still shown, dodged at once, a raised guard does not count");
+Check(!r.Threatened && !r.Guarded && r.Outcome == TelegraphOutcome.Dodged && r.Player == TelegraphOutcome.Dodged && r.Frame == 0 &&
+      r.Struck.Count == 0, "player primary stepped out: no ring, dodged at once, a raised guard does not count, nobody struck");
 r = Contact(Ranged(front), true, At(front), At(front), Always);
 Check(r.Threatened && r.Guarded && r.Outcome == TelegraphOutcome.Guarded && r.Struck.Count == 0,
     "ranged single-target on the player: the player's to guard, nobody struck");
@@ -213,7 +213,108 @@ Check(Rules.PlayerOutcome(TelegraphOutcome.Dodged, false, true, false) == Telegr
 Check(Rules.PlayerOutcome(TelegraphOutcome.Hit, true, false, true) == TelegraphOutcome.Guarded, "a guard shows as the guard");
 Check(Rules.PlayerOutcome(TelegraphOutcome.Dodged, false, false, false) == TelegraphOutcome.Pending,
     "companion primary died before the strike (nothing struck): nothing shown");
-Check(Rules.PlayerThreatened(true, false) && Rules.PlayerThreatened(false, true) && !Rules.PlayerThreatened(false, false), "threatened = aimed at the player, or in the strike");
+
+// ---- 7b. One rule: ring shown ⇔ a guard in the window succeeds ⇔ unguarded, the strike damages the player ----
+{
+    var shapes = new (string Name, TelegraphShape Shape)[]
+    {
+        ("swing", Swing(front)), ("ranged", Ranged(front)), ("caster circle", CasterCircle(front)),
+        ("swing behind", Swing(new Vector3(0f, 0f, -2f))),
+    };
+    var spots = new[] { front, beside, behind, nearTarget, new Vector3(0f, 0f, 9f), new Vector3(2.2f, 0f, 2.2f), new Vector3(-1f, 0f, 0.5f) };
+    var cases = 0; var ringsShown = 0; var ringsHidden = 0;
+    foreach (var (name, shape) in shapes)
+    foreach (var targetIsPlayer in new[] { true, false })
+    foreach (var spot in spots)
+    foreach (var alive in new[] { true, false })
+    {
+        // Aimed at the player, the primary is the player; else the companion stands on the snapshotted target.
+        var guarded = Contact(shape, targetIsPlayer, At(front), At(spot), Always, playerAlive: alive);
+        var unguarded = Contact(shape, targetIsPlayer, At(front), At(spot), Never, playerAlive: alive);
+        var ring = guarded.Threatened;
+        if (alive) { if (ring) ringsShown++; else ringsHidden++; }
+        Check(ring == unguarded.Threatened, "the ring does not depend on the guard");
+        if (!alive)
+        {
+            // A dead player: no ring, nothing to guard. (An attack aimed at a dead player never strikes in
+            // TelegraphSystem.Tick; this harness does not model that path, so damage is not checked here.)
+            Check(!ring && !guarded.Guarded, $"{name}, dead player at {spot}: no ring, no guard");
+            cases++;
+            continue;
+        }
+        Check(ring == guarded.Guarded && (guarded.Player == TelegraphOutcome.Guarded) == ring,
+            $"{name}, aimed at the player {targetIsPlayer}, player at {spot}, alive {alive}: ring {ring} ⇔ guard succeeds");
+        Check(ring == unguarded.Struck.Contains(PlayerId) && (unguarded.Player == TelegraphOutcome.Hit) == ring,
+            $"{name}, aimed at the player {targetIsPlayer}, player at {spot}, alive {alive}: ring {ring} ⇔ unguarded it damages the player");
+        Check(!guarded.Struck.Contains(PlayerId), "a ring guarded never damages the player");
+        cases++;
+    }
+    Check(cases == shapes.Length * 2 * spots.Length * 2 && ringsShown >= 8 && ringsHidden >= 8, $"every case ran ({ringsShown} with a ring, {ringsHidden} without)");
+}
+
+// ---- 7c. Aimed at the player, the player steps out mid-windup and back in ----
+{
+    // A 1 s windup at 60 fps, frame by frame as TelegraphSystem.Tick updates PlayerInStrike and the overlay steps the
+    // ring's fade (ParryRingLayout.ThreatFade) on what it reads.
+    const int Windup = 60;
+    var shape = Swing(front);
+    float? fade = null;
+    var fades = new float[Windup];
+    var rings = new bool[Windup];
+    Vector3 Path(int f) => f < 20 ? front : f < 40 ? behind : front; // out at frame 20, back in at frame 40
+    for (var f = 0; f < Windup; f++)
+    {
+        rings[f] = Rules.PlayerInStrike(true, shape, true, Path(f));
+        fade = ParryRingLayout.ThreatFade(fade, rings[f], Dt);
+        fades[f] = fade.Value;
+    }
+    Check(rings[19] && !rings[20] && !rings[39] && rings[40], "threatened while in, not threatened once stepped out, threatened again back in");
+    Check(fades[0] == 1f && fades[19] == 1f, "the ring shows at once and stays while the player is in");
+    var outFrames = Enumerable.Range(20, 20).First(f => fades[f] == 0f) - 20 + 1;
+    Check(outFrames is >= 5 and <= 7, $"stepping out fades the ring out over ~0.1 s ({outFrames} frames)");
+    var inFrames = Enumerable.Range(40, 20).First(f => fades[f] == 1f) - 40 + 1;
+    Check(inFrames is >= 5 and <= 7, $"stepping back in fades it back in over ~0.1 s ({inFrames} frames)");
+    var mono = true;
+    for (var f = 21; f < 40; f++) mono &= fades[f] <= fades[f - 1];
+    for (var f = 41; f < Windup; f++) mono &= fades[f] >= fades[f - 1];
+    Check(mono && fades[20] < 1f && fades[20] > 0f && fades[40] > 0f && fades[40] < 1f, "fade out and in are monotonic and gradual");
+
+    // Out at the strike: no ring, a guard does nothing, no damage.
+    var outGuard = Contact(shape, true, At(behind), At(behind), Always);
+    var outNoGuard = Contact(shape, true, At(behind), At(behind), Never);
+    Check(!outGuard.Threatened && !outGuard.Guarded && outGuard.Player == TelegraphOutcome.Dodged && outGuard.Struck.Count == 0 &&
+          !outNoGuard.Struck.Contains(PlayerId), "stepped out at the strike: not threatened, a guard press does nothing, no damage");
+    // Back in at the strike: ring, the guard works; unguarded, hit.
+    var inGuard = Contact(shape, true, At(Path(Windup - 1)), At(Path(Windup - 1)), Always);
+    var inNoGuard = Contact(shape, true, At(Path(Windup - 1)), At(Path(Windup - 1)), Never);
+    Check(inGuard.Threatened && inGuard.Guarded && inGuard.Player == TelegraphOutcome.Guarded && !inGuard.Struck.Contains(PlayerId) &&
+          inNoGuard.Struck.Contains(PlayerId), "stepped back in: threatened, the guard works, unguarded it hits");
+}
+
+// ---- 7d. The ring fade helper ----
+{
+    Check(ParryRingLayout.ThreatFade(null, true, Dt) == 1f && ParryRingLayout.ThreatFade(null, false, Dt) == 0f,
+        "first frame: shown at once when threatening, hidden when not");
+    Check(Near(ParryRingLayout.ThreatFade(1f, false, 0.05f), 0.5f) && ParryRingLayout.ThreatFade(1f, false, 0.1f) == 0f &&
+          ParryRingLayout.ThreatFade(0f, true, 0.1f) == 1f && Near(ParryRingLayout.ThreatFade(0f, true, 0.025f), 0.25f), "linear over 0.1 s");
+    Check(ParryRingLayout.ThreatFade(0f, false, 1f) == 0f && ParryRingLayout.ThreatFade(1f, true, 1f) == 1f, "clamped to 0…1");
+    Check(Near(ParryRingLayout.ThreatFade(0.4f, true, 0f), 0.4f) && Near(ParryRingLayout.ThreatFade(0.4f, true, -1f), 0.4f) &&
+          Near(ParryRingLayout.ThreatFade(0.4f, true, float.NaN), 0.4f), "no time, negative or NaN dt: unchanged");
+    // Reversing mid-fade resumes from where it stands.
+    var a = ParryRingLayout.ThreatFade(1f, false, 0.03f);
+    var b = ParryRingLayout.ThreatFade(a, true, 0.03f);
+    Check(Near(a, 0.7f) && Near(b, 1f), "a fade reversed mid-way resumes from where it stood");
+    // At 144 fps and 30 fps, monotonic and done within 0.1 s (+1 frame).
+    foreach (var fps in new[] { 30f, 60f, 144f })
+    {
+        float? v = 1f; var t = 0f; var ok = true;
+        while (v > 0f) { var n = ParryRingLayout.ThreatFade(v, false, 1f / fps); ok &= n <= v; v = n; t += 1f / fps; }
+        Check(ok && t <= ParryRingLayout.ThreatFadeSeconds + 1f / fps + 1e-4f, $"fade out at {fps} fps monotonic, {t:F3} s");
+        v = 0f; t = 0f; ok = true;
+        while (v < 1f) { var n = ParryRingLayout.ThreatFade(v, true, 1f / fps); ok &= n >= v; v = n; t += 1f / fps; }
+        Check(ok && t <= ParryRingLayout.ThreatFadeSeconds + 1f / fps + 1e-4f, $"fade in at {fps} fps monotonic, {t:F3} s");
+    }
+}
 
 // ---- 8. Ring sizes on screen ----
 // Old: inner = max(6, 0.18 y × px/y), 2.2–2.6 px strokes, glow at 28 % and no outline.
