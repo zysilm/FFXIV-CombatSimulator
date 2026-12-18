@@ -35,6 +35,13 @@ public sealed class PlayerGuardController
     /// <summary>Fired when a guard chain ends, with how many attacks it absorbed (always &gt; 0).</summary>
     public event Action<int>? OnChainGuardResolved;
 
+    /// <summary>Counts every attack a guard has absorbed (the parry circle's reward restarts on each new one).</summary>
+    public int GuardSuccessSerial { get; private set; }
+    /// <summary>Counts every counter that landed; <see cref="LastCounter"/> is the latest.</summary>
+    public int CounterSerial { get; private set; }
+    /// <summary>The latest counter that landed: its multiplier and the countered enemy's chest in the world (null: no streak).</summary>
+    public (float Multiplier, System.Numerics.Vector3? Target)? LastCounter { get; private set; }
+
     public PlayerGuardController(
         AnimationController animationController,
         IPlayerGuardSettings config,
@@ -116,8 +123,19 @@ public sealed class PlayerGuardController
         var absorbed = timers.ChainCount + 1;
         var ended = timers.Absorb(config.GuardMaxChain, config.ChainGuardWindow, animationController.GuardAnimationDuration);
         animationController.PlayPlayerGuardSuccess();
+        GuardSuccessSerial++;
         log.Debug($"Chain guard absorbed attack #{absorbed}.");
         ChainEnded(ended);
+    }
+
+    /// <summary>
+    /// The guard just absorbed has landed a counter (<c>ActionModeController.OnGuardSucceeded</c>): the parry
+    /// circle draws that guard's reward as the counter's.
+    /// </summary>
+    public void NotifyCounter(float multiplier, System.Numerics.Vector3? target)
+    {
+        LastCounter = (multiplier, target);
+        CounterSerial++;
     }
 
     // Output the count of a chain that has just ended (-1: none ended).

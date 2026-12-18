@@ -5,6 +5,7 @@ using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Rules = CombatSimulator.ActionCombat.TelegraphGuardRules;
 using Step = CombatSimulator.ActionCombat.TelegraphStrikeStep;
+using L = CombatSimulator.Gui.ParryRewardLayout;
 
 // Offline checks of the parry circle: who an enemy telegraph threatens and how it resolves against the player's
 // guard (CombatSimulator/Action/TelegraphGuardRules.cs), and the ring's sizes on screen (Gui/ParryRingLayout.cs).
@@ -241,6 +242,120 @@ Check(Near(ParryRingLayout.OutlineStroke(4f), 9f) && Near(ParryRingLayout.Outlin
 var widest = ParryRingLayout.Stroke(3.0f) + ParryRingLayout.GlowExtraPx;
 Check(ParryRingLayout.BackingRadius(100f) - 100f >= widest * 0.5f, "the backing disk reaches past the outermost ring's glow");
 Check(ParryRingLayout.BackingColor.A is > 0.5f and < 0.7f, "backing ≈ 60 % dark");
+
+// ---- 9. The guard / counter reward (Gui/ParryRewardLayout.cs) ----
+{
+    // Every phase sampled each 1/240 s up to the end; returns whether everything is zero at/after `end`.
+    bool AllGoneFrom(float end, bool counter, float mult)
+    {
+        for (var t = end; t < end + 1f; t += 1f / 240f)
+        {
+            if (L.FlashAlpha(t, counter) > 0f || L.InnerRingAlpha(t, counter) > 0f || L.Shockwave(t, counter, mult) != null ||
+                L.Shockwave(t, counter, mult, second: true) != null || L.Shard(t, counter, mult) != null || L.Text(t, counter).Alpha > 0f)
+                return false;
+            if (counter && (L.Streak(t) != null || L.Burst(t) != null || L.EdgeFlash(t, mult).Alpha > 0f))
+                return false;
+        }
+        return true;
+    }
+    // A shape's opacity never rises after it starts fading (sampled from `from`).
+    bool Monotonic(Func<float, float> alpha, float from, float to)
+    {
+        var prev = float.MaxValue;
+        for (var t = from; t <= to; t += 1f / 240f)
+        {
+            var a = alpha(t);
+            if (a > prev + 1e-5f) return false;
+            prev = a;
+        }
+        return true;
+    }
+
+    // Guard at the mock times.
+    Check(Near(L.FlashAlpha(0f, false), 0.55f) && L.FlashAlpha(0.1f, false) == 0f, "guard flash 0.55 → 0 by 0.1 s");
+    Check(Near(L.InnerRingAlpha(0f, false), 1f) && L.InnerRingAlpha(0.35f, false) == 0f, "inner ring 1 → 0 by 0.35 s");
+    var w0 = L.Shockwave(0f, false, 0f)!.Value;
+    Check(Near(w0.Radius, 1f) && Near(w0.Stroke, 5f) && Near(w0.Alpha, 0.95f), "shockwave starts on the ring, 5 px, 0.95");
+    var w1 = L.Shockwave(0.249f, false, 0f)!.Value;
+    Check(w1.Radius > 2.05f && w1.Radius <= 2.1f && w1.Stroke < 2.1f && w1.Alpha < 0.01f, $"shockwave → R×2.1, 2 px, 0 by 0.25 s (got {w1.Radius:F3}, {w1.Stroke:F2}, {w1.Alpha:F3})");
+    Check(L.Shockwave(0.25f, false, 0f) == null, "shockwave gone at 0.25 s");
+    Check(L.Shockwave(0.1f, false, 0f, second: true) == null, "a guard has one shockwave");
+    var s0 = L.Shard(0f, false, 0f)!.Value;
+    var s1 = L.Shard(0.249f, false, 0f)!.Value;
+    Check(L.ShardCount(false, 0f) == 10 && Near(s0.Outer, 1.15f) && s1.Outer > 2.35f && s1.Outer <= 2.4f && L.Shard(0.25f, false, 0f) == null,
+        "10 shards fly from R×1.15 to R×2.4, gone by 0.25 s");
+    var rising = true; var prevOuter = 0f;
+    for (var t = 0f; t < 0.25f; t += 1f / 240f) { var o = L.Shard(t, false, 0f)!.Value; rising &= o.Outer >= prevOuter && o.Inner <= o.Outer; prevOuter = o.Outer; }
+    Check(rising, "shards move outward, inner end never past the outer");
+    var tx0 = L.Text(0.05f, false); var tx1 = L.Text(0.12f, false);
+    Check(tx0.Scale > 1.1f && Near(tx1.Scale, 1f) && L.Text(0.2f, false).Alpha > 0.99f && L.Text(0.34f, false).Alpha < 0.1f && L.Text(0.35f, false).Alpha == 0f,
+        "GUARD pops (peak at 0.05 s, settled by 0.12 s), held to 0.2 s, gone by 0.35 s");
+    Check(L.Text(0.3f, false).Rise > L.Text(0.1f, false).Rise, "GUARD rises a little");
+    Check(AllGoneFrom(L.GuardEnd, false, 0f) && Near(L.GuardEnd, 0.35f), "guard: everything gone by 0.35 s");
+    Check(Monotonic(t => L.FlashAlpha(t, false), 0f, 0.4f) && Monotonic(t => L.InnerRingAlpha(t, false), 0f, 0.4f) &&
+          Monotonic(t => L.Shockwave(t, false, 0f)?.Alpha ?? 0f, 0f, 0.4f) && Monotonic(t => L.Shard(t, false, 0f)?.Alpha ?? 0f, 0f, 0.4f) &&
+          Monotonic(t => L.Text(t, false).Alpha, 0.03f, 0.4f), "guard fades are monotonic");
+
+    // Counter.
+    foreach (var m in new[] { 1.5f, 2.4f, 3.0f, 4.0f })
+    {
+        Check(AllGoneFrom(L.CounterEnd, true, m), $"counter ×{m}: everything gone by 0.5 s");
+        for (var t = L.CounterShapesEnd; t < 0.5f; t += 1f / 240f)
+            Check(L.InnerRingAlpha(t, true) == 0f && L.Shockwave(t, true, m) == null && L.Shard(t, true, m) == null && L.Streak(t) == null &&
+                  L.Burst(t) == null && L.EdgeFlash(t, m).Alpha == 0f, $"counter ×{m}: only the text past 0.35 s");
+        Check(Monotonic(t => L.Streak(t)?.Alpha ?? 0f, 0f, 0.5f) && Monotonic(t => L.EdgeFlash(t, m).Alpha, 0f, 0.5f) &&
+              Monotonic(t => L.Shockwave(t, true, m)?.Alpha ?? 0f, 0f, 0.5f) && Monotonic(t => L.Burst(t)?.RayAlpha ?? 0f, L.StreakTravel, 0.5f) &&
+              Monotonic(t => L.Text(t, true).Alpha, 0.03f, 0.5f), $"counter ×{m}: fades are monotonic");
+    }
+    Check(Near(L.FlashAlpha(0f, true), 0.70f) && L.Shockwave(0.02f, true, 2f, second: true) == null && L.Shockwave(0.05f, true, 2f, second: true) != null,
+        "counter: gold flash; the white second wave starts 0.04 s behind");
+    Check(L.Streak(0.035f)!.Value.Head is > 0.5f and < 1f && Near(L.Streak(0.07f)!.Value.Head, 1f) && Near(L.Streak(0f)!.Value.Stroke, 6f) &&
+          L.Streak(0.299f)!.Value.Alpha < 0.01f && L.Burst(0.069f) == null && L.Burst(0.07f) != null,
+        "streak reaches the enemy at 0.07 s (6 → 2 px), gone by 0.3 s; burst on arrival");
+    Check(L.Text(0.3f, true).Alpha > 0.99f && L.Text(0.49f, true).Alpha < 0.1f, "COUNTER text held 0.3 s, gone by 0.5 s");
+    Check(L.CounterText(2.38f) == "COUNTER \u00D72.4" && L.CounterText(4f) == "COUNTER \u00D74.0", "COUNTER ×N to one decimal");
+
+    // Scaling with the multiplier: ×1.5 / ×3.0 / ×4.0.
+    Check(Near(L.Intensity(1.5f), 0f) && Near(L.Intensity(3f), 0.6f) && Near(L.Intensity(4f), 1f) && L.Intensity(9f) == 1f && L.Intensity(1f) == 0f && L.Intensity(float.NaN) == 0f,
+        "intensity 0 at ×1.5, 0.6 at ×3.0, 1 at ×4.0, clamped");
+    Check(Near(L.WaveReach(true, 1.5f), 2.4f) && Near(L.WaveReach(true, 3f), 2.88f) && Near(L.WaveReach(true, 4f), 3.2f) && L.WaveReach(true, 1.5f) > L.WaveReach(false, 0f),
+        "counter wave reach R×2.4 / 2.88 / 3.2, beyond the guard's 2.1");
+    Check(L.ShardCount(true, 1.5f) == 14 && L.ShardCount(true, 3f) == 19 && L.ShardCount(true, 4f) == 22, "counter shards 14 / 19 / 22");
+    Check(Near(L.ShardReach(true, 1.5f), 2.8f) && Near(L.ShardReach(true, 4f), 3.2f), "counter shards reach R×2.8 … 3.2");
+    var e15 = L.EdgeFlash(0f, 1.5f); var e29 = L.EdgeFlash(0f, 2.99f); var e30 = L.EdgeFlash(0f, 3f); var e40 = L.EdgeFlash(0f, 4f);
+    Check(Near(e15.Alpha, 0.30f) && Near(e15.Width, 8f) && Near(e30.Alpha, 0.68f) && Near(e40.Alpha, 0.80f) && Near(e40.Width, 24f),
+        $"edge flash 0.30/8 px at ×1.5, 0.68 at ×3.0, 0.80/24 px at ×4.0 (got {e15}, {e30}, {e40})");
+    Check(e30.Alpha - e29.Alpha > 0.15f && e30.Width > e29.Width * 1.4f, "at ×3.0 the edge flash steps clearly up");
+    Check(L.EdgeFlash(0.249f, 4f).Alpha < 0.01f && L.EdgeFlash(0.25f, 4f).Alpha == 0f, "edge flash gone by 0.25 s");
+
+    // The countered enemy's hitstop and camera punch: × (1 + 0.25·(N − 1.5)), capped.
+    Check(Near(L.CounterFeedbackScale(1.5f), 1f) && Near(L.CounterFeedbackScale(3f), 1.375f) && Near(L.CounterFeedbackScale(4f), 1.625f) && Near(L.CounterFeedbackScale(6f), 1.625f),
+        "feedback scale 1 / 1.375 / 1.625, held at ×4.0");
+    Check(Near(L.CounterHitstopMs(81.53f, 1.5f), 81.53f, 0.01f) && Near(L.CounterHitstopMs(81.53f, 3f), 112.10f, 0.01f) && Near(L.CounterHitstopMs(81.53f, 4f), 132.49f, 0.01f),
+        "Normal impact (81.53 ms): counter hitstop 82 / 112 / 132 ms");
+    Check(Near(L.CounterHitstopMs(120f, 4f), 195f, 0.01f) && Near(L.CounterHitstopMs(150f, 4f), 200f) && Near(L.CounterHitstopMs(300f, 4f), 300f) && L.CounterHitstopMs(0f, 4f) == 0f,
+        "Strong (120 ms) ×4.0 → 195 ms; capped at 200 ms; never below the configured; off stays off");
+    Check(Near(L.CounterShake(0.1f, 4f), 0.1625f) && Near(L.CounterShake(0.18f, 4f), 0.2925f) && Near(L.CounterShake(0.3f, 4f), 0.4f) && L.CounterShake(0f, 4f) == 0f,
+        "camera punch 0.1 → 0.16, 0.18 → 0.29 at ×4.0; capped at 0.4; off stays off");
+
+    // Shards are spread round the ring whatever the seed.
+    var spread = true;
+    foreach (var seed in new uint[] { 0, 1, 0xDEADBEEF, 12345 })
+    {
+        var n = 14;
+        var angles = Enumerable.Range(0, n).Select(i => L.ShardAngle(i, n, seed)).OrderBy(a => a).ToArray();
+        for (var i = 1; i < n; i++) spread &= angles[i] - angles[i - 1] > 0.4f * MathF.Tau / n;
+    }
+    Check(spread, "shards never bunch (neighbours at least 40 % of the even spacing apart)");
+
+    Console.WriteLine("| reward | wave reach R | shards | shard reach R | edge alpha/width | hitstop ms (81.5 cfg) | shake (0.1 cfg) |");
+    Console.WriteLine($"| guard  | {L.WaveReach(false, 0f):0.00} | {L.ShardCount(false, 0f)} | {L.ShardReach(false, 0f):0.00} | - | 81.5 | 0.100 |");
+    foreach (var m in new[] { 1.5f, 2.4f, 3.0f, 4.0f })
+    {
+        var e = L.EdgeFlash(0f, m);
+        Console.WriteLine($"| x{m:0.0}   | {L.WaveReach(true, m):0.00} | {L.ShardCount(true, m)} | {L.ShardReach(true, m):0.00} | {e.Alpha:0.00}/{e.Width:0} px | {L.CounterHitstopMs(81.53f, m):0.0} | {L.CounterShake(0.1f, m):0.000} |");
+    }
+}
 
 Console.WriteLine($"ParryGuard: {checks} checks passed.");
 return 0;

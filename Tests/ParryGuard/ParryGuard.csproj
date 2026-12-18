@@ -9,5 +9,6 @@
     <Compile Include="../../CombatSimulator/Npcs/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
     <Compile Include="../../CombatSimulator/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
     <Compile Include="../../CombatSimulator/Gui/ParryRingLayout.cs" Link="Production/ParryRingLayout.cs" />
+    <Compile Include="../../CombatSimulator/Gui/ParryRewardLayout.cs" Link="Production/ParryRewardLayout.cs" />
   </ItemGroup>
 </Project>

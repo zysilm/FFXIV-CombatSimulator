@@ -15,8 +15,10 @@ namespace CombatSimulator.Gui;
 /// A steady inner "target" ring marks where to aim the timing; an outer ring starts wide
 /// and faint and shrinks onto the inner ring over the enemy windup. When the two align
 /// (the guard window) both rings flash — that's the moment to guard. On resolve the rings
-/// briefly show the outcome: a cyan burst for a perfect guard, a red collapse on a hit,
-/// a quiet fade on a dodge. Screen-space (the rings keep a clean circular shape regardless
+/// briefly show the outcome: a red collapse on a hit, a quiet fade on a dodge; a guard plays its
+/// reward (flash, cyan shockwave, shards, "GUARD"), upgraded to gold with a streak to the enemy,
+/// a screen-edge flash and "COUNTER ×N" when it also lands a counter (<see cref="ParryRewardLayout"/>,
+/// all gone within 0.35 s but the counter's text). Screen-space (the rings keep a clean circular shape regardless
 /// of camera angle), but anchored to a world point so they track the character and scale
 /// with distance. Action Mode only; nothing draws in normal mode (no telegraphs exist).
 /// </summary>
@@ -24,8 +26,9 @@ public sealed class OsuParryOverlay
 {
     private const int Segments = 64;
     private const float RecoveryDuration = 0.3f; // mirrors TelegraphSystem recovery
-    private const float GuardConfirmDuration = 0.055f;
     private const float FallbackPixelsPerYalm = 180f;
+    /// <summary>A counter reported this soon after a guard upgrades that guard's reward (both come in one frame).</summary>
+    private const double CounterJoinsGuardSeconds = 0.1;
 
     // Colour language: calm at rest → warm as it approaches → gold-white flash at the
     // window → red on a hit → cyan on a perfect guard.
@@ -34,6 +37,11 @@ public sealed class OsuParryOverlay
     private static readonly Vector3 WindowColor = new(1.00f, 0.96f, 0.78f);
     private static readonly Vector3 HitColor = new(1.00f, 0.27f, 0.20f);
     private static readonly Vector3 GuardColor = new(0.55f, 1.00f, 0.92f);
+    // The guard / counter reward.
+    private static readonly Vector3 White = new(1f, 1f, 1f);
+    private static readonly Vector3 ShardColor = new(0.85f, 1.00f, 0.97f);
+    private static readonly Vector3 Gold = new(1.00f, 0.78f, 0.22f);
+    private static readonly Vector3 GoldWhite = new(1.00f, 0.95f, 0.75f);
 
     private readonly TelegraphSystem telegraphs;
     private readonly IGameGui gameGui;
@@ -45,23 +53,39 @@ public sealed class OsuParryOverlay
     private float absorbPop;     // 1→0 burst on each absorb
     private float countFade;     // keeps the count visible briefly after the chain ends
 
+    // The reward of the latest guard (restarted by each absorbed attack), gold when it landed a counter.
+    private int seenGuardSerial;
+    private int seenCounterSerial;
+    private double rewardStart = double.NegativeInfinity;
+    private bool rewardCounter;
+    private float rewardMultiplier;
+    private Vector3? rewardTarget;
+    private uint rewardSeed = 0x2545F491;
+    private double lastDrawTime = double.NegativeInfinity;
+
     public OsuParryOverlay(TelegraphSystem telegraphs, IGameGui gameGui, IActionOverlaySettings config, PlayerGuardController guard)
     {
         this.telegraphs = telegraphs;
         this.gameGui = gameGui;
         this.config = config;
         this.guard = guard;
+        seenGuardSerial = guard.GuardSuccessSerial;
+        seenCounterSerial = guard.CounterSerial;
     }
 
     public void Draw()
     {
+        var now = ImGui.GetTime();
+        UpdateReward(now);
         if (!config.OsuCircleEnabled)
             return;
 
+        var rewardT = (float)(now - rewardStart);
+        var rewardShown = rewardT >= 0f && rewardT < ParryRewardLayout.End(rewardCounter);
         var list = telegraphs.Active;
-        // Keep drawing while guarding (chain window open) or while the count lingers, even with no
-        // active telegraph — the guard-active ring/count must show between/without incoming attacks.
-        if (list.Count == 0 && !guard.IsGuardActive && countFade <= 0f)
+        // Keep drawing while guarding (chain window open), while the count lingers or a guard's reward plays,
+        // even with no active telegraph — the guard-active ring/count must show between/without incoming attacks.
+        if (list.Count == 0 && !guard.IsGuardActive && countFade <= 0f && !rewardShown)
             return;
 
         var player = Core.Services.ObjectTable.LocalPlayer;
@@ -108,7 +132,47 @@ public sealed class OsuParryOverlay
                 DrawResolved(drawList, center, innerR, t);
         }
 
+        if (rewardShown)
+            DrawReward(drawList, center, innerR, rewardT);
+
         DrawChainGuard(drawList, center, innerR, time);
+    }
+
+    // Each attack a guard absorbs starts the reward again; the counter it lands (reported in the same frame) turns
+    // that reward gold. A counter with no guard reward just before it starts its own.
+    private void UpdateReward(double now)
+    {
+        // Not drawn for a while (no fight on): what happened meanwhile is old news, not a reward to play now.
+        var stale = now - lastDrawTime > 0.25;
+        lastDrawTime = now;
+        if (stale)
+        {
+            seenGuardSerial = guard.GuardSuccessSerial;
+            seenCounterSerial = guard.CounterSerial;
+            return;
+        }
+
+        if (guard.GuardSuccessSerial != seenGuardSerial)
+        {
+            seenGuardSerial = guard.GuardSuccessSerial;
+            rewardStart = now;
+            rewardCounter = false;
+            rewardTarget = null;
+            rewardSeed = rewardSeed * 1664525u + 1013904223u;
+        }
+
+        if (guard.CounterSerial != seenCounterSerial)
+        {
+            seenCounterSerial = guard.CounterSerial;
+            if (guard.LastCounter is { } counter)
+            {
+                if (now - rewardStart > CounterJoinsGuardSeconds)
+                    rewardStart = now;
+                rewardCounter = true;
+                rewardMultiplier = counter.Multiplier;
+                rewardTarget = counter.Target;
+            }
+        }
     }
 
     /// <summary>
@@ -125,7 +189,8 @@ public sealed class OsuParryOverlay
         return t.PlayerOutcome switch
         {
             TelegraphOutcome.Pending => false,
-            TelegraphOutcome.Guarded => RecoveryDuration - t.RecoveryRemaining <= GuardConfirmDuration,
+            // A guard's outcome is the reward (DrawReward), which outlives the telegraph's recovery.
+            TelegraphOutcome.Guarded => false,
             _ => t.RecoveryRemaining > 0f,
         };
     }
@@ -228,17 +293,6 @@ public sealed class OsuParryOverlay
 
         switch (t.PlayerOutcome)
         {
-            case TelegraphOutcome.Guarded:
-                // Hit-confirm ticks only: no full ring, no outer-ring jump, no lingering shape
-                // that can be mistaken for another incoming telegraph.
-                var elapsed = RecoveryDuration - t.RecoveryRemaining;
-                if (elapsed <= GuardConfirmDuration)
-                {
-                    var flash = 1f - Math.Clamp(elapsed / GuardConfirmDuration, 0f, 1f);
-                    DrawGuardConfirmTicks(drawList, center, innerR, flash);
-                }
-                break;
-
             case TelegraphOutcome.Hit:
                 // Red flash that collapses inward.
                 var hitR = innerR * (1f - 0.4f * k);
@@ -266,52 +320,151 @@ public sealed class OsuParryOverlay
         drawList.AddCircle(center, radius, Col(color, alpha), Segments, stroke);
     }
 
-    private static void DrawGuardConfirmTicks(ImDrawListPtr drawList, Vector2 center, float radius, float alpha)
+    // The guard's reward, t seconds in (ParryRewardLayout holds every phase); gold and bigger on a counter.
+    private void DrawReward(ImDrawListPtr drawList, Vector2 center, float innerR, float t)
     {
-        if (radius <= 1f || alpha <= 0.01f)
-            return;
+        var counter = rewardCounter;
+        var mult = rewardMultiplier;
 
-        const float arcLen = 0.34f;
-        var tickRadius = radius;
-        var tickAlpha = MathF.Min(1f, alpha * 1.25f);
-        var glowAlpha = alpha * 0.22f;
-        var stroke = ParryRingLayout.Stroke(2.8f);
-        for (var i = 0; i < 4; i++)
+        var flash = ParryRewardLayout.FlashAlpha(t, counter);
+        if (flash > 0.01f)
+            drawList.AddCircleFilled(center, innerR, Col(counter ? Gold : White, flash), Segments);
+
+        DrawRingGlow(drawList, center, innerR, counter ? GoldWhite : White, ParryRewardLayout.InnerRingAlpha(t, counter), 2.4f);
+
+        if (ParryRewardLayout.Shockwave(t, counter, mult) is { } wave)
+            DrawStrokeRing(drawList, center, innerR * wave.Radius, counter ? Gold : GuardColor, wave.Alpha, wave.Stroke);
+        if (ParryRewardLayout.Shockwave(t, counter, mult, second: true) is { } second)
+            DrawStrokeRing(drawList, center, innerR * second.Radius, White, second.Alpha, second.Stroke);
+
+        if (ParryRewardLayout.Shard(t, counter, mult) is { } shard)
         {
-            var mid = i * MathF.PI * 0.5f;
-            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, GuardColor, glowAlpha, stroke + ParryRingLayout.GlowExtraPx);
-            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, Vector3.Zero,
-                ParryRingLayout.OutlineOpacity(tickAlpha), ParryRingLayout.OutlineStroke(stroke));
-            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, WindowColor, tickAlpha, stroke);
+            var count = ParryRewardLayout.ShardCount(counter, mult);
+            for (var i = 0; i < count; i++)
+            {
+                var a = ParryRewardLayout.ShardAngle(i, count, rewardSeed);
+                var dir = new Vector2(MathF.Cos(a), MathF.Sin(a));
+                DrawStrokeLine(drawList, center + dir * innerR * shard.Inner, center + dir * innerR * shard.Outer,
+                    counter ? Gold : ShardColor, shard.Alpha, ParryRewardLayout.ShardStroke);
+            }
+        }
+
+        if (counter)
+        {
+            DrawCounterStreak(drawList, center, innerR, t);
+            DrawEdgeFlash(drawList, t, mult);
+        }
+
+        var (scale, rise, alpha) = ParryRewardLayout.Text(t, counter);
+        if (alpha > 0.01f)
+        {
+            var text = counter ? ParryRewardLayout.CounterText(mult) : "GUARD";
+            var size = Math.Clamp(innerR * (counter ? 0.6f : 0.5f), counter ? 22f : 20f, counter ? 54f : 44f) * scale;
+            var dim = ImGui.CalcTextSize(text) * (size / ImGui.GetFontSize());
+            var mid = new Vector2(center.X, center.Y - innerR * (1.35f + rise));
+            DrawRewardText(drawList, mid - dim * 0.5f, size, dim, text, counter ? Gold : GuardColor, alpha);
         }
     }
 
-    private static void DrawArc(
-        ImDrawListPtr drawList,
-        Vector2 center,
-        float radius,
-        float a0,
-        float a1,
-        Vector3 color,
-        float alpha,
-        float thickness)
+    // The gold streak from the ring's edge to the countered enemy's chest, and the burst there when it arrives.
+    private void DrawCounterStreak(ImDrawListPtr drawList, Vector2 center, float innerR, float t)
     {
-        if (alpha <= 0.01f || radius <= 1f)
+        if (rewardTarget is not { } world || !gameGui.WorldToScreen(world, out var enemy))
             return;
+        var toEnemy = enemy - center;
+        var distance = toEnemy.Length();
+        if (distance <= innerR * 1.05f)
+            return;
+        var dir = toEnemy / distance;
+        var start = center + dir * innerR;
 
-        const int steps = 8;
-        Span<Vector2> pts = stackalloc Vector2[steps + 1];
-        for (var i = 0; i <= steps; i++)
+        if (ParryRewardLayout.Streak(t) is { } streak && streak.Alpha > 0.01f)
+            DrawStrokeLine(drawList, start, Vector2.Lerp(start, enemy, streak.Head), Gold, streak.Alpha, streak.Stroke);
+
+        if (ParryRewardLayout.Burst(t) is { } burst)
         {
-            var t = i / (float)steps;
-            var a = Lerp(a0, a1, t);
-            pts[i] = center + new Vector2(MathF.Cos(a), MathF.Sin(a)) * radius;
+            var size = MathF.Max(26f, innerR * 0.7f);
+            if (burst.FlashAlpha > 0.01f)
+                drawList.AddCircleFilled(enemy, size * 0.6f, Col(GoldWhite, burst.FlashAlpha), Segments);
+            for (var i = 0; i < ParryRewardLayout.BurstRays; i++)
+            {
+                var a = (i + 0.5f) * MathF.Tau / ParryRewardLayout.BurstRays;
+                var ray = new Vector2(MathF.Cos(a), MathF.Sin(a));
+                DrawStrokeLine(drawList, enemy + ray * size * burst.RayInner, enemy + ray * size * burst.RayOuter, Gold, burst.RayAlpha, 2.5f);
+            }
         }
+    }
 
-        unsafe
+    // A thin glowing gold border round the main viewport, brighter and wider for a bigger counter.
+    private static void DrawEdgeFlash(ImDrawListPtr drawList, float t, float multiplier)
+    {
+        var (alpha, width) = ParryRewardLayout.EdgeFlash(t, multiplier);
+        if (alpha <= 0.01f || width <= 0f)
+            return;
+        var viewport = ImGui.GetMainViewport();
+        const int bands = 4;
+        var band = width / bands;
+        for (var i = 0; i < bands; i++)
         {
-            fixed (Vector2* ptr = pts)
-                drawList.AddPolyline(ref ptr[0], pts.Length, Col(color, alpha), ImDrawFlags.None, thickness);
+            // Brightest at the edge, fading inward.
+            var inset = band * (i + 0.5f);
+            var min = viewport.Pos + new Vector2(inset, inset);
+            var max = viewport.Pos + viewport.Size - new Vector2(inset, inset);
+            drawList.AddRect(min, max, Col(Gold, alpha * (1f - i / (float)bands)), 0f, ImDrawFlags.None, band + 0.5f);
+        }
+    }
+
+    // A ring of an exact pixel stroke over the dark outline the other rings use.
+    private static void DrawStrokeRing(ImDrawListPtr drawList, Vector2 center, float radius, Vector3 color, float alpha, float stroke)
+    {
+        if (radius <= 1f || alpha <= 0.01f)
+            return;
+        drawList.AddCircle(center, radius, Col(Vector3.Zero, ParryRingLayout.OutlineOpacity(alpha)), Segments, ParryRingLayout.OutlineStroke(stroke));
+        drawList.AddCircle(center, radius, Col(color, alpha), Segments, stroke);
+    }
+
+    // A line over the same dark outline.
+    private static void DrawStrokeLine(ImDrawListPtr drawList, Vector2 a, Vector2 b, Vector3 color, float alpha, float stroke)
+    {
+        if (alpha <= 0.01f || Vector2.DistanceSquared(a, b) < 1f)
+            return;
+        drawList.AddLine(a, b, Col(Vector3.Zero, ParryRingLayout.OutlineOpacity(alpha)), ParryRingLayout.OutlineStroke(stroke));
+        drawList.AddLine(a, b, Col(color, alpha), stroke);
+    }
+
+    private const float RewardTextSlant = 0.2f; // sideways lean per unit of height (the font has no italic face)
+
+    // Bold slanted text with a dark outline all round (like the player's damage numbers). Bold: the fill is
+    // drawn twice a pixel apart (the font has no bold face).
+    private static void DrawRewardText(ImDrawListPtr drawList, Vector2 pos, float size, Vector2 dim, string text, Vector3 color, float alpha)
+    {
+        var font = ImGui.GetFont();
+        var outline = Col(Vector3.Zero, 0.85f * alpha);
+        var thick = MathF.Max(2f, size * 0.07f);
+        for (var k = 0; k < 8; k++)
+        {
+            var a = k * MathF.PI / 4f;
+            AddSlantedText(drawList, font, size, pos + new Vector2(MathF.Cos(a), MathF.Sin(a)) * thick, dim.Y, outline, text);
+        }
+        var fill = Col(color, alpha);
+        AddSlantedText(drawList, font, size, pos, dim.Y, fill, text);
+        AddSlantedText(drawList, font, size, pos + new Vector2(1f, 0f), dim.Y, fill, text);
+    }
+
+    private static unsafe void AddSlantedText(ImDrawListPtr drawList, ImFontPtr font, float size, Vector2 pos, float height, uint color, string text)
+    {
+        var first = drawList.VtxBuffer.Size;
+        drawList.AddText(font, size, pos, color, text);
+        var count = drawList.VtxBuffer.Size - first;
+        if (count <= 0)
+            return;
+        var vertices = drawList.VtxBuffer.Data + first;
+        var bottom = pos.Y + height;
+        var lean = height * RewardTextSlant * 0.5f; // keep the word centred
+        for (var i = 0; i < count; i++)
+        {
+            ref var v = ref vertices[i];
+            v.Pos = new Vector2(v.Pos.X + (bottom - v.Pos.Y) * RewardTextSlant - lean, v.Pos.Y);
         }
     }
 

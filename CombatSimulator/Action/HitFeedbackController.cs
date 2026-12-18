@@ -56,6 +56,14 @@ public sealed class HitFeedbackController
     /// </summary>
     internal void OnPlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed)
     {
+        // A counter (CombatEngine.CounterPlayerAttack: named, scaled by its multiplier) lands at once through this
+        // same settlement; its hitstop and camera punch are heavier with the multiplier (Gui/ParryRewardLayout.cs).
+        var counter = hit.Label == GuardRing.CounterLabel;
+        var hitstopMs = counter ? Gui.ParryRewardLayout.CounterHitstopMs(config.HitstopMs, hit.DamageScale) : config.HitstopMs;
+        var shake = counter ? Gui.ParryRewardLayout.CounterShake(config.HitCameraShake, hit.DamageScale) : config.HitCameraShake;
+        if (counter)
+            LogCounterReward(hit.DamageScale, hitstopMs, shake);
+
         if (!config.EnableHitFeedback)
             return;
 
@@ -65,13 +73,27 @@ public sealed class HitFeedbackController
                 continue;
             var npc = resolveNpc(struck.Target.EntityId);
             if (npc != null)
-                FireHit(npc);
+                FireHit(npc, hitstopMs, shake);
             return;
         }
     }
 
+    private void LogCounterReward(float multiplier, float hitstopMs, float shake)
+    {
+        if (!config.EnableHitFeedback)
+        {
+            hitstopMs = 0f;
+            shake = 0f;
+        }
+        var edge = Gui.ParryRewardLayout.EdgeFlash(0f, multiplier);
+        log.Info($"Counter: reward x{multiplier:F2} (hitstop {hitstopMs:F0}ms, shake {shake:F3}" +
+                 (config.EnableHitFeedback ? "" : ", hit feedback off") +
+                 $"; ring wave {Gui.ParryRewardLayout.WaveReach(true, multiplier):F2}R, " +
+                 $"{Gui.ParryRewardLayout.ShardCount(true, multiplier)} shards, edge flash {edge.Alpha:F2}/{edge.Width:F0}px).");
+    }
+
     /// <summary>Actually apply the feedback (camera + spark + hitstop) on the target now.</summary>
-    private void FireHit(SimulatedNpc target)
+    private void FireHit(SimulatedNpc target, float hitstopMs, float shake)
     {
         var addr = target.Address;
         if (addr == 0)
@@ -80,17 +102,17 @@ public sealed class HitFeedbackController
         if (config.EnableHitSparkVfx)
             anim.SpawnHitSpark(addr);
 
-        if (config.HitCameraShake > 0f)
+        if (shake > 0f)
         {
-            shakeMagnitude = config.HitCameraShake;
+            shakeMagnitude = shake;
             shakeDuration = MathF.Max(0.02f, config.HitCameraShakeDuration);
             shakeTime = shakeDuration;
         }
 
-        if (config.HitstopMs > 0f && target.IsAlive)
+        if (hitstopMs > 0f && target.IsAlive)
         {
             anim.SetActorAnimationSpeed(addr, 0f);          // freeze the struck target
-            hitstop[target.State.EntityId] = config.HitstopMs / 1000f;
+            hitstop[target.State.EntityId] = hitstopMs / 1000f;
         }
     }
 

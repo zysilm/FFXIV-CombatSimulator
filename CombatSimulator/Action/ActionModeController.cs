@@ -314,8 +314,20 @@ public sealed class ActionModeController
             return;
         }
         skillWindow.TakeCounter();
+        // The parry circle draws this guard's reward as the counter's, with a streak to the countered enemy.
+        guard.NotifyCounter(multiplier, CounterAimPoint(enemy));
         log.Info($"Counter: skill {skillWindow.ActionId} '{hit.Action.Name}' on '{enemy.Name}' x{multiplier:F2} " +
                  $"(ring {ringSpeed:F2} closes/s, {1f / MathF.Max(ringSpeed, 0.001f):F2}s), {hit.LandedCount} target(s).");
+    }
+
+    // The countered enemy's chest (60 % of its height, at least 1.2 m tall) where the counter streak ends; null with no model.
+    private static unsafe System.Numerics.Vector3? CounterAimPoint(SimulatedNpc enemy)
+    {
+        var obj = (FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)enemy.Address;
+        if (obj == null)
+            return null;
+        var p = obj->Position;
+        return new System.Numerics.Vector3(p.X, p.Y + MathF.Max(1.2f, obj->Height) * 0.6f, p.Z);
     }
 
     private void SuppressGuardGamepadInputIfNeeded()
