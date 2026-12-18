@@ -647,19 +647,21 @@ public sealed unsafe class DuelCameraDirector : IDisposable
         }
     }
 
-    /// <summary>The telegraphs on the player: one that was guarded, and a big one about to land.</summary>
+    /// <summary>
+    /// The telegraphs threatening the player (aimed at them, or with the player in the area,
+    /// <see cref="ActiveTelegraph.PlayerThreatened"/>): one the player guarded, and a big one about to land.
+    /// </summary>
     private void PollTelegraphs()
     {
         var active = telegraphs.Active;
         for (var i = 0; i < active.Count; i++)
         {
             var t = active[i];
-            if (!t.TargetIsPlayer) continue;
-            if (t.Outcome == TelegraphOutcome.Guarded)
+            if (t.PlayerOutcome == TelegraphOutcome.Guarded)
             {
                 if (guarded.Add(t)) Beat(DuelBeat.Guard);
             }
-            else if (!t.Resolved && t.IsApproachActive && !t.Request.IsAutoAttack &&
+            else if (!t.Resolved && t.PlayerThreatened && t.IsApproachActive && !t.Request.IsAutoAttack &&
                      (t.WindupTotal >= BigWindup || (t.Shape.IsArea && !t.Shape.IsSwing && t.Shape.Radius >= BigRadius)) &&
                      t.WindupTotal - t.WindupElapsed <= ThreatLead && threatened.Add(t))
             {
@@ -686,7 +688,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     {
         var active = telegraphs.Active;
         for (var i = 0; i < active.Count; i++)
-            if (ReferenceEquals(active[i].Source, npc) && active[i].TargetIsPlayer && !active[i].Resolved) return true;
+            if (ReferenceEquals(active[i].Source, npc) && active[i].PlayerThreatened && !active[i].Resolved) return true;
         return false;
     }
 

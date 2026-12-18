@@ -2307,6 +2307,14 @@ public partial class MainWindow : IDisposable
         }
         HelpMarker("Approach circle on the player that shrinks onto a target ring; aligned = the guard window.");
 
+        var osuBacking = config.OsuCircleBacking;
+        if (ImGui.Checkbox("Dark backing behind parry circle", ref osuBacking))
+        {
+            config.OsuCircleBacking = osuBacking;
+            config.Save();
+        }
+        HelpMarker("A dark disk behind the parry circle, so it stays readable over bright skill effects.");
+
         if (ImGui.Button("Reset Action Mode Defaults"))
         {
             config.ResetActionModeDefaults();

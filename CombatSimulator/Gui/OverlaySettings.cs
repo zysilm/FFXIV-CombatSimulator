@@ -46,6 +46,7 @@ public interface IActionOverlaySettings
     float GuardActiveWindow { get; }
     float OsuAnchorHeight { get; }
     bool OsuCircleEnabled { get; }
+    bool OsuCircleBacking { get; }
     float OsuInnerRadius { get; }
     float OsuOuterStartScale { get; }
 }

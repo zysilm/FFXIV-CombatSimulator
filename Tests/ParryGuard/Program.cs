@@ -1,0 +1,246 @@
+using System.Numerics;
+using CombatSimulator.ActionCombat;
+using CombatSimulator.Gui;
+using CombatSimulator.Npcs;
+using CombatSimulator.Simulation;
+using Rules = CombatSimulator.ActionCombat.TelegraphGuardRules;
+using Step = CombatSimulator.ActionCombat.TelegraphStrikeStep;
+
+// Offline checks of the parry circle: who an enemy telegraph threatens and how it resolves against the player's
+// guard (CombatSimulator/Action/TelegraphGuardRules.cs), and the ring's sizes on screen (Gui/ParryRingLayout.cs).
+int checks = 0;
+void Check(bool ok, string message) { checks++; if (!ok) throw new Exception("Check failed: " + message); }
+bool Near(float a, float b, float eps = 1e-4f) => MathF.Abs(a - b) <= eps;
+
+const float Dt = 1f / 60f;
+const float LateTolerance = 0.12f; // Normal's GuardLateTolerance order of size; any positive grace works the same.
+const ulong PlayerId = 1, CompanionId = 2, OtherId = 3;
+
+// An enemy at the origin facing +Z, its target 2 m in front.
+var enemy = Vector3.Zero;
+var front = new Vector3(0f, 0f, 2f);
+var beside = new Vector3(0.8f, 0f, 2f);       // next to the target, inside a 90° swing
+var behind = new Vector3(0f, 0f, -3f);        // behind the enemy: outside any frontal area
+var nearTarget = new Vector3(1.5f, 0f, 2f);   // within the 2.5 m single-target circle on the target
+
+TelegraphShape Swing(Vector3 target) => EnemyAttackArea.Snapshot(null, 0f, enemy, 0.5f, target, meleeSwing: true, swingReach: 3f);
+TelegraphShape Ranged(Vector3 target) => EnemyAttackArea.Snapshot(null, 0f, enemy, 0.5f, target, meleeSwing: false, swingReach: 3f);
+TelegraphShape CasterCircle(Vector3 target) => EnemyAttackArea.Snapshot(
+    new ActionArea(AoeShape.CircleSelf, 2, 6f, 0f, 0f, 0f), 0f, enemy, 0.5f, target, meleeSwing: false, swingReach: 3f);
+
+Check(Swing(front).IsArea && EnemyAttackArea.HitArea(Swing(front)) != null, "a melee swing is an area (frontal cone)");
+Check(EnemyAttackArea.HitArea(Ranged(front)) == null, "a ranged single-target attack has no area");
+Check(Ranged(front).Contains(nearTarget), "the drawn single-target circle covers a body beside the target");
+
+// One contact, frame by frame, as TelegraphSystem.Tick plays it from the strike moment: the primary's and the
+// player's positions and the guard per frame; the grace; who stands in the area. Returns what the strike did.
+(TelegraphOutcome Outcome, TelegraphOutcome Player, HashSet<ulong> Struck, bool Guarded, bool Threatened, int Frame) Contact(
+    TelegraphShape shape, bool targetIsPlayer,
+    Func<int, Vector3> primary, Func<int, Vector3> player, Func<int, bool> guardUp,
+    float grace = LateTolerance, bool playerAlive = true, (ulong Id, Vector3 Pos)[]? others = null)
+{
+    var targetId = targetIsPlayer ? PlayerId : CompanionId;
+    var inGrace = false;
+    var remaining = 0f;
+    var threatenedAtStart = Rules.PlayerThreatened(targetIsPlayer,
+        Rules.PlayerInStrike(targetIsPlayer, shape, playerAlive, player(0)));
+    for (var f = 0; f < 600; f++)
+    {
+        var pp = player(f);
+        var inStrike = Rules.PlayerInStrike(targetIsPlayer, shape, playerAlive, pp);
+        var primaryInside = shape.Contains(targetIsPlayer ? pp : primary(f));
+        var guard = inStrike && guardUp(f);
+        Step step;
+        if (!inGrace)
+        {
+            step = Rules.AtStrike(primaryInside, inStrike, guard, grace);
+            if (step == Step.OpenGrace) { inGrace = true; remaining = grace; continue; }
+        }
+        else
+        {
+            if (!guard) remaining -= Dt;
+            step = Rules.InGrace(primaryInside, inStrike, guard, remaining <= 0f);
+            if (step == Step.Wait) continue;
+        }
+
+        // The strike, as HitSettlement resolves it: a real area takes everyone standing in it (the primary only if
+        // it stayed inside) but the one a guard spares; with no area only the primary, and only on a hit.
+        var guarded = step == Step.PlayerGuards;
+        var spared = guarded ? Rules.GuardSpares(targetIsPlayer, targetId, PlayerId) : 0UL;
+        var struck = new HashSet<ulong>();
+        var bodies = new List<(ulong Id, Vector3 Pos)>();
+        if (playerAlive) bodies.Add((PlayerId, pp));
+        if (!targetIsPlayer) bodies.Add((CompanionId, primary(f)));
+        if (others != null) bodies.AddRange(others);
+        if (EnemyAttackArea.HitArea(shape) is { } area)
+        {
+            foreach (var (id, pos) in bodies)
+                if (id != spared && area.Contains(pos)) struck.Add(id);
+        }
+        else if (step == Step.Hit)
+            struck.Add(targetId);
+
+        var outcome = step switch
+        {
+            Step.PlayerGuards => Rules.GuardedOutcome(targetIsPlayer, primaryInside),
+            Step.Hit => TelegraphOutcome.Hit,
+            _ => TelegraphOutcome.Dodged,
+        };
+        return (outcome, Rules.PlayerOutcome(outcome, guarded, targetIsPlayer, inStrike), struck, guarded, threatenedAtStart, f);
+    }
+    throw new Exception("contact never resolved");
+}
+Func<int, Vector3> At(Vector3 p) => _ => p;
+Func<int, bool> Never = _ => false, Always = _ => true;
+Func<int, bool> From(int frame) => f => f >= frame;
+
+// ---- 1. Aimed at the player: as before ----
+var r = Contact(Swing(front), true, At(front), At(front), Always, others: new[] { (CompanionId, beside) });
+Check(r.Guarded && r.Outcome == TelegraphOutcome.Guarded && r.Player == TelegraphOutcome.Guarded && r.Frame == 0,
+    "player primary, guard up at the strike: guarded at once");
+Check(!r.Struck.Contains(PlayerId) && r.Struck.Contains(CompanionId), "the guard spares the player; a companion beside still takes the swing");
+r = Contact(Swing(front), true, At(front), At(front), Never);
+Check(!r.Guarded && r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Hit && r.Struck.SetEquals(new[] { PlayerId }),
+    "player primary, no guard: hit after the grace");
+Check(r.Frame >= (int)(LateTolerance / Dt) - 1, $"the hit waits out the late-guard grace ({r.Frame} frames)");
+r = Contact(Swing(front), true, At(front), At(front), From(4));
+Check(r.Guarded && r.Outcome == TelegraphOutcome.Guarded && r.Frame == 4, "player primary, guard in the grace: guarded");
+r = Contact(Swing(front), true, At(behind), At(behind), Always);
+Check(r.Threatened && !r.Guarded && r.Outcome == TelegraphOutcome.Dodged && r.Player == TelegraphOutcome.Dodged && r.Frame == 0,
+    "player primary stepped out: ring still shown, dodged at once, a raised guard does not count");
+r = Contact(Ranged(front), true, At(front), At(front), Always);
+Check(r.Threatened && r.Guarded && r.Outcome == TelegraphOutcome.Guarded && r.Struck.Count == 0,
+    "ranged single-target on the player: the player's to guard, nobody struck");
+r = Contact(Ranged(front), true, At(front), At(front), Never);
+Check(r.Outcome == TelegraphOutcome.Hit && r.Struck.SetEquals(new[] { PlayerId }), "ranged single-target on the player, no guard: the player alone is hit");
+
+// The new decision equals the old one (TelegraphSystem before) for every attack aimed at the player, and for every
+// attack aimed at someone else while the player is not in its area.
+foreach (var inside in new[] { false, true })
+foreach (var guard in new[] { false, true })
+foreach (var grace in new[] { 0f, 0.1f })
+{
+    var old = inside && guard ? Step.PlayerGuards : !inside ? Step.Dodge : grace <= 0f ? Step.Hit : Step.OpenGrace;
+    Check(Rules.AtStrike(inside, inside, inside && guard, grace) == old, $"player primary: unchanged at the strike (inside {inside}, guard {guard}, grace {grace})");
+    var oldOther = !inside ? Step.Dodge : grace <= 0f ? Step.Hit : Step.OpenGrace;
+    Check(Rules.AtStrike(inside, false, false, grace) == oldOther, $"companion primary, player not in the area: unchanged (inside {inside}, grace {grace})");
+    foreach (var over in new[] { false, true })
+    {
+        var oldGrace = inside && guard ? Step.PlayerGuards : !over ? Step.Wait : inside ? Step.Hit : Step.Dodge;
+        Check(Rules.InGrace(inside, inside, inside && guard, over) == oldGrace, $"player primary: unchanged in the grace (inside {inside}, guard {guard}, over {over})");
+    }
+}
+
+// ---- 2. Aimed at a companion, the player in its area ----
+r = Contact(Swing(front), false, At(front), At(beside), Always);
+Check(r.Threatened, "companion primary, player in the swing: the player is shown the ring");
+Check(r.Guarded && r.Frame == 0, "...and guards it at the strike");
+Check(r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Guarded,
+    "the attack's own outcome stays a hit on the companion; the player's is the guard");
+Check(r.Struck.SetEquals(new[] { CompanionId }), "the guard protects the player alone: the companion is still struck");
+r = Contact(Swing(front), false, At(front), At(beside), Always, others: new[] { (OtherId, new Vector3(-0.8f, 0f, 2f)) });
+Check(r.Struck.SetEquals(new[] { CompanionId, OtherId }), "everyone else in the area is struck too");
+r = Contact(Swing(front), false, At(front), At(beside), Never);
+Check(!r.Guarded && r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Hit &&
+      r.Struck.SetEquals(new[] { PlayerId, CompanionId }), "player in the area, no guard: hit with the companion, as before");
+Check(r.Frame >= (int)(LateTolerance / Dt) - 1, "...after the same late-guard grace");
+r = Contact(Swing(front), false, At(front), At(beside), From(5));
+Check(r.Guarded && r.Frame == 5 && r.Outcome == TelegraphOutcome.Hit && r.Struck.SetEquals(new[] { CompanionId }),
+    "guard in the grace: guarded, the companion still struck");
+r = Contact(CasterCircle(front), false, At(front), At(behind), Always);
+Check(r.Threatened && r.Guarded && r.Struck.SetEquals(new[] { CompanionId }), "a skill's caster circle reaches the player behind the enemy: guardable");
+
+// The companion stepped out but the player stands in it: the grace still opens for the player.
+r = Contact(Swing(front), false, At(new Vector3(0f, 0f, 9f)), At(beside), Never);
+Check(r.Frame > 0 && r.Outcome == TelegraphOutcome.Dodged && r.Player == TelegraphOutcome.Hit && r.Struck.SetEquals(new[] { PlayerId }),
+    "companion out, player in, no guard: the companion dodges, the player is hit after the grace");
+r = Contact(Swing(front), false, At(new Vector3(0f, 0f, 9f)), At(beside), From(3));
+Check(r.Guarded && r.Outcome == TelegraphOutcome.Dodged && r.Player == TelegraphOutcome.Guarded && r.Struck.Count == 0,
+    "companion out, player guards in the grace: nobody struck, the companion's outcome a dodge");
+
+// ---- 3. The player outside the area: no ring, no guard ----
+r = Contact(Swing(front), false, At(front), At(behind), Always);
+Check(!r.Threatened && !r.Guarded && r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Pending &&
+      r.Struck.SetEquals(new[] { CompanionId }), "player behind the enemy: no ring, a raised guard does nothing, nothing shown at the end");
+// Stepping out during the grace: the ring goes, the strike misses the player, a guard after does not count.
+r = Contact(Swing(front), false, At(front), f => f < 3 ? beside : behind, From(5));
+Check(!r.Guarded && r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Pending && r.Struck.SetEquals(new[] { CompanionId }),
+    "player steps out in the grace: not struck, a late guard outside does not count");
+// Stepping in during the grace: the ring comes, and a guard counts.
+r = Contact(Swing(front), false, At(front), f => f < 3 ? behind : beside, From(4));
+Check(!r.Threatened && r.Guarded && r.Struck.SetEquals(new[] { CompanionId }), "player steps in during the grace and guards: guarded");
+Check(!Rules.PlayerInStrike(false, Swing(front), playerAlive: false, beside), "a dead player is not in any strike");
+
+// ---- 4. Ranged / magic single-target on a companion: never reaches the player ----
+r = Contact(Ranged(front), false, At(front), At(nearTarget), Always);
+Check(!r.Threatened && !r.Guarded && r.Outcome == TelegraphOutcome.Hit && r.Player == TelegraphOutcome.Pending &&
+      r.Struck.SetEquals(new[] { CompanionId }), "ranged on a companion, player inside its drawn circle: no ring, no guard, the companion alone hit");
+Check(!Rules.PlayerInStrike(false, Ranged(front), true, front), "even standing on the companion");
+
+// ---- 5. Multi-hit bursts: the grace is cut to the next contact; every contact is its own guard ----
+r = Contact(Swing(front), false, At(front), At(beside), Never, grace: 0f);
+Check(r.Frame == 0 && r.Outcome == TelegraphOutcome.Hit && r.Struck.SetEquals(new[] { PlayerId, CompanionId }),
+    "burst contact with no grace left: lands at once on both");
+r = Contact(Swing(front), false, At(front), At(beside), Always, grace: 0f);
+Check(r.Guarded && r.Struck.SetEquals(new[] { CompanionId }), "burst contact with no grace: a raised guard still guards it");
+r = Contact(Swing(front), false, At(new Vector3(0f, 0f, 9f)), At(beside), Never, grace: 0f);
+Check(r.Frame == 0 && r.Outcome == TelegraphOutcome.Dodged && r.Struck.SetEquals(new[] { PlayerId }),
+    "burst contact, no grace, companion out: the player in the area is hit");
+// A three-hit swing on the companion, the player guarding the second contact only: one guard success (one counter
+// chance raised, as PlayerGuardSucceeded is raised per guarded contact), the companion struck by all three.
+var successes = 0;
+var companionHits = 0;
+var playerHits = 0;
+for (var contact = 0; contact < 3; contact++)
+{
+    var c = Contact(Swing(front), false, At(front), At(beside), contact == 1 ? Always : Never, grace: contact < 2 ? 0.05f : LateTolerance);
+    if (c.Guarded) successes++;
+    if (c.Struck.Contains(CompanionId)) companionHits++;
+    if (c.Struck.Contains(PlayerId)) playerHits++;
+}
+Check(successes == 1 && companionHits == 3 && playerHits == 2, $"burst: 1 guard, companion struck 3×, player 2× (got {successes}/{companionHits}/{playerHits})");
+
+// ---- 6. Two attacks pending at once: each judged on its own ----
+var onPlayer = Contact(Swing(front), true, At(front), At(front), Always);
+var onCompanion = Contact(CasterCircle(beside), false, At(beside), At(front), Always);
+var elsewhere = Contact(Swing(new Vector3(0f, 0f, -2f)), false, At(new Vector3(0f, 0f, -2f)), At(front), Always);
+Check(onPlayer.Guarded && onCompanion.Guarded && !elsewhere.Guarded && onPlayer.Threatened && onCompanion.Threatened && !elsewhere.Threatened,
+    "two telegraphs reach the player (both rings drawn, both guarded); one aimed elsewhere does not");
+
+// ---- 7. The player's outcome on the ring ----
+Check(Rules.PlayerOutcome(TelegraphOutcome.Dodged, false, true, false) == TelegraphOutcome.Dodged, "player primary: the attack's outcome");
+Check(Rules.PlayerOutcome(TelegraphOutcome.Hit, true, false, true) == TelegraphOutcome.Guarded, "a guard shows as the guard");
+Check(Rules.PlayerOutcome(TelegraphOutcome.Dodged, false, false, false) == TelegraphOutcome.Pending,
+    "companion primary died before the strike (nothing struck): nothing shown");
+Check(Rules.PlayerThreatened(true, false) && Rules.PlayerThreatened(false, true) && !Rules.PlayerThreatened(false, false), "threatened = aimed at the player, or in the strike");
+
+// ---- 8. Ring sizes on screen ----
+// Old: inner = max(6, 0.18 y × px/y), 2.2–2.6 px strokes, glow at 28 % and no outline.
+float OldInner(float ppy) => MathF.Max(6f, 0.18f * ppy);
+const float OuterStart = 3.2f;
+Console.WriteLine("| px per yalm | camera | old inner px | new inner px | new outer start px |");
+foreach (var (ppy, label) in new[] { (20f, "very far"), (40f, "far"), (90f, "default"), (180f, "close"), (400f, "very close") })
+{
+    var inner = ParryRingLayout.InnerRadius(0.18f, ppy);
+    Console.WriteLine($"| {ppy,5:0} | {label,-10} | {OldInner(ppy),6:0.0} | {inner,6:0.0} | {ParryRingLayout.OuterRadius(inner, OuterStart, 0f),6:0.0} |");
+    Check(inner >= ParryRingLayout.MinInnerRadiusPx && inner >= OldInner(ppy), $"inner ring never smaller than 46 px nor than before ({ppy} px/y)");
+}
+Check(Near(ParryRingLayout.InnerRadius(0.18f, 400f), 72f), "up close it keeps growing with the character (0.18 y × 400 px/y = 72 px)");
+Check(Near(ParryRingLayout.InnerRadius(0.18f, 20f), 46f), "far away it holds at 46 px");
+var innerR = 46f;
+Check(Near(ParryRingLayout.OuterRadius(innerR, OuterStart, 0f), innerR * OuterStart) && Near(ParryRingLayout.OuterRadius(innerR, OuterStart, 1f), innerR) &&
+      ParryRingLayout.OuterRadius(innerR, OuterStart, 0.5f) < ParryRingLayout.OuterRadius(innerR, OuterStart, 0.4f),
+    "the outer ring keeps its start scale and shrinks linearly onto the inner");
+Check(Near(ParryRingLayout.OuterRadius(innerR, OuterStart, 2f), innerR), "progress past 1 stays on the inner ring");
+Check(Near(ParryRingLayout.ChainGuardRadius(innerR, 0f) / innerR, 1.25f) && Near(ParryRingLayout.CountOffset(innerR) / innerR, 2.1f),
+    "chain-guard ring and xN count keep their proportions to the inner ring");
+Check(Near(ParryRingLayout.Stroke(2.4f), 4f) && ParryRingLayout.Stroke(2.2f) > 3.5f && ParryRingLayout.Stroke(2.6f) < 4.5f,
+    "strokes ~4 px (2.2–2.6 authored → 3.7–4.3 px)");
+Check(Near(ParryRingLayout.OutlineStroke(4f), 9f) && Near(ParryRingLayout.OutlineOpacity(1f), 0.8f) && Near(ParryRingLayout.OutlineOpacity(0.5f), 0.4f),
+    "dark outline = stroke + 5 px at 0.8 opacity, fading with the ring");
+var widest = ParryRingLayout.Stroke(3.0f) + ParryRingLayout.GlowExtraPx;
+Check(ParryRingLayout.BackingRadius(100f) - 100f >= widest * 0.5f, "the backing disk reaches past the outermost ring's glow");
+Check(ParryRingLayout.BackingColor.A is > 0.5f and < 0.7f, "backing ≈ 60 % dark");
+
+Console.WriteLine($"ParryGuard: {checks} checks passed.");
+return 0;

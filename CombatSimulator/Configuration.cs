@@ -560,6 +560,8 @@ public partial class Configuration : IPluginConfiguration
     // osu-style parry-timing circle drawn on the player. A steady inner ring + an outer
     // ring that shrinks onto it over the windup; aligned = the guard window.
     public bool OsuCircleEnabled { get; set; } = true;
+    // A dark translucent disk behind the parry circle, for reading it over bright skill effects.
+    public bool OsuCircleBacking { get; set; } = false;
     [JsonIgnore] public float OsuAnchorHeight => 1.1f;     // anchor height above feet (yalms; chest≈1.1)
     [JsonIgnore] public float OsuInnerRadius => 0.18f;     // inner ring radius in world units (~1.5× head)
     [JsonIgnore] public float OsuOuterStartScale => 3.2f;  // outer ring starts at inner × this
@@ -954,6 +956,7 @@ public partial class Configuration : IPluginConfiguration
         ShowTelegraphs = defaults.ShowTelegraphs;
         TelegraphThickness = defaults.TelegraphThickness;
         OsuCircleEnabled = defaults.OsuCircleEnabled;
+        OsuCircleBacking = defaults.OsuCircleBacking;
     }
 
     private void MigrateActionGuardDefaultButton()

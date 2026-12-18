@@ -69,22 +69,37 @@ public sealed class OsuParryOverlay
             return;
 
         // Anchor at chest height; derive a world→pixel scale from a 0.5y reference so the
-        // rings stay proportional to the character on screen at any camera distance.
+        // rings stay proportional to the character on screen at any camera distance (never smaller
+        // than ParryRingLayout.MinInnerRadiusPx, so they read at a far camera).
         if (!TryResolveAnchor(player.Position, out var center, out var pixelsPerYalm))
             return;
 
-        var innerR = MathF.Max(6f, config.OsuInnerRadius * pixelsPerYalm);
+        var innerR = ParryRingLayout.InnerRadius(config.OsuInnerRadius, pixelsPerYalm);
         var outerStart = MathF.Max(1.2f, config.OsuOuterStartScale);
 
         var drawList = ImGui.GetBackgroundDrawList();
         var time = (float)ImGui.GetTime();
+        UpdateChainState();
 
+        // The optional dark backing goes under everything, out to the outermost ring drawn this frame.
+        if (config.OsuCircleBacking)
+        {
+            var outermost = guard.IsGuardActive ? ParryRingLayout.ChainGuardRadius(innerR, absorbPop) : 0f;
+            foreach (var t in list)
+                if (IsShown(t))
+                    outermost = MathF.Max(outermost, OutermostRadius(t, innerR, outerStart));
+            if (outermost > 0f)
+            {
+                var (r, g, b, a) = ParryRingLayout.BackingColor;
+                drawList.AddCircleFilled(center, ParryRingLayout.BackingRadius(outermost),
+                    ImGui.ColorConvertFloat4ToU32(new Vector4(r, g, b, a)), Segments);
+            }
+        }
+
+        // Every attack that threatens the player: aimed at them, or with the player standing in its area.
         foreach (var t in list)
         {
-            if (!t.TargetIsPlayer)
-                continue;
-
-            if (!t.IsApproachActive)
+            if (!IsShown(t))
                 continue;
 
             if (!t.Resolved)
@@ -96,9 +111,35 @@ public sealed class OsuParryOverlay
         DrawChainGuard(drawList, center, innerR, time);
     }
 
-    // Chain-guard indicator: a steady bright ring while the guard window is open (absorbing), a
-    // quick outward pop on each absorbed attack, and an "xN" count for a chain of 2+.
-    private void DrawChainGuard(ImDrawListPtr drawList, Vector2 center, float innerR, float time)
+    /// <summary>
+    /// Whether the telegraph draws a ring on the player: while pending, when it threatens the player
+    /// (<see cref="ActiveTelegraph.PlayerThreatened"/>, live); once resolved, its outcome for the player while that
+    /// still shows (<see cref="ActiveTelegraph.PlayerOutcome"/>).
+    /// </summary>
+    private static bool IsShown(ActiveTelegraph t)
+    {
+        if (!t.IsApproachActive)
+            return false;
+        if (!t.Resolved)
+            return t.PlayerThreatened;
+        return t.PlayerOutcome switch
+        {
+            TelegraphOutcome.Pending => false,
+            TelegraphOutcome.Guarded => RecoveryDuration - t.RecoveryRemaining <= GuardConfirmDuration,
+            _ => t.RecoveryRemaining > 0f,
+        };
+    }
+
+    /// <summary>The outermost ring a shown telegraph draws this frame (pulses included), for the backing.</summary>
+    private static float OutermostRadius(ActiveTelegraph t, float innerR, float outerStart)
+    {
+        var pulsed = innerR * 1.1f;
+        if (t.Resolved || t.InGrace)
+            return pulsed;
+        return MathF.Max(pulsed, ParryRingLayout.OuterRadius(innerR, outerStart, t.Progress));
+    }
+
+    private void UpdateChainState()
     {
         var dt = ImGui.GetIO().DeltaTime;
         var live = guard.ChainCount;
@@ -108,21 +149,25 @@ public sealed class OsuParryOverlay
         if (absorbPop > 0f)
             absorbPop = MathF.Max(0f, absorbPop - dt * 4.5f);
 
-        var guarding = guard.IsGuardActive;
-        if (guarding)
+        if (guard.IsGuardActive)
             countFade = 1f;
         else if (countFade > 0f)
             countFade = MathF.Max(0f, countFade - dt * 1.6f);
+    }
 
+    // Chain-guard indicator: a steady bright ring while the guard window is open (absorbing), a
+    // quick outward pop on each absorbed attack, and an "xN" count for a chain of 2+.
+    private void DrawChainGuard(ImDrawListPtr drawList, Vector2 center, float innerR, float time)
+    {
+        var guarding = guard.IsGuardActive;
         if (guarding)
         {
             // "Guard up, absorbing" ring — pulses, and pops outward briefly on each absorb.
             var pulse = 0.7f + 0.3f * MathF.Sin(time * 12f);
-            var r = innerR * (1.25f + 0.18f * absorbPop);
-            DrawRingGlow(drawList, center, r, GuardColor, 0.9f * pulse, 2.6f);
+            DrawRingGlow(drawList, center, ParryRingLayout.ChainGuardRadius(innerR, absorbPop), GuardColor, 0.9f * pulse, 2.6f);
         }
 
-        var count = guarding ? live : guard.LastChainGuardCount;
+        var count = guarding ? guard.ChainCount : guard.LastChainGuardCount;
         if (count >= 2 && (guarding || countFade > 0f))
         {
             var alpha = guarding ? 1f : countFade;
@@ -130,7 +175,7 @@ public sealed class OsuParryOverlay
             var scale = 1.8f * (1f + 0.25f * absorbPop);
             var size = ImGui.GetFontSize() * scale;
             var dim = ImGui.CalcTextSize(label) * scale;
-            var pos = new Vector2(center.X - dim.X * 0.5f, center.Y - innerR * 2.1f - dim.Y * 0.5f);
+            var pos = new Vector2(center.X - dim.X * 0.5f, center.Y - ParryRingLayout.CountOffset(innerR) - dim.Y * 0.5f);
             drawList.AddText(ImGui.GetFont(), size, pos, Col(WindowColor, alpha), label);
         }
     }
@@ -159,7 +204,7 @@ public sealed class OsuParryOverlay
         var inWindow = progress >= 1f - windowFrac;
 
         // Outer ring shrinks linearly (osu-style — predictable timing) from outerStart→1.
-        var outerR = innerR * (outerStart - (outerStart - 1f) * progress);
+        var outerR = ParryRingLayout.OuterRadius(innerR, outerStart, progress);
         var outerAlpha = Lerp(0.10f, 0.92f, progress);
         var approach = Vector3.Lerp(RestColor, ApproachColor, progress);
 
@@ -181,7 +226,7 @@ public sealed class OsuParryOverlay
         var fade = Math.Clamp(t.RecoveryRemaining / RecoveryDuration, 0f, 1f); // 1→0
         var k = 1f - fade; // 0→1 over the recovery
 
-        switch (t.Outcome)
+        switch (t.PlayerOutcome)
         {
             case TelegraphOutcome.Guarded:
                 // Hit-confirm ticks only: no full ring, no outer-ring jump, no lingering shape
@@ -207,14 +252,18 @@ public sealed class OsuParryOverlay
         }
     }
 
-    // A crisp ring with a soft wider glow behind it for a bit of depth / premium feel.
+    // A crisp ring over a dark outline (reads over bright skill effects), with a soft wider glow behind it.
+    // Thickness is the authored one; ParryRingLayout.Stroke scales it.
     private static void DrawRingGlow(ImDrawListPtr drawList, Vector2 center, float radius, Vector3 color, float alpha, float thickness)
     {
         if (radius <= 1f || alpha <= 0.01f)
             return;
 
-        drawList.AddCircle(center, radius, Col(color, alpha * 0.28f), Segments, thickness + 3.5f);
-        drawList.AddCircle(center, radius, Col(color, alpha), Segments, thickness);
+        var stroke = ParryRingLayout.Stroke(thickness);
+        drawList.AddCircle(center, radius, Col(color, alpha * 0.28f), Segments, stroke + ParryRingLayout.GlowExtraPx);
+        drawList.AddCircle(center, radius, Col(Vector3.Zero, ParryRingLayout.OutlineOpacity(alpha)), Segments,
+            ParryRingLayout.OutlineStroke(stroke));
+        drawList.AddCircle(center, radius, Col(color, alpha), Segments, stroke);
     }
 
     private static void DrawGuardConfirmTicks(ImDrawListPtr drawList, Vector2 center, float radius, float alpha)
@@ -226,11 +275,14 @@ public sealed class OsuParryOverlay
         var tickRadius = radius;
         var tickAlpha = MathF.Min(1f, alpha * 1.25f);
         var glowAlpha = alpha * 0.22f;
+        var stroke = ParryRingLayout.Stroke(2.8f);
         for (var i = 0; i < 4; i++)
         {
             var mid = i * MathF.PI * 0.5f;
-            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, GuardColor, glowAlpha, 6.0f);
-            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, WindowColor, tickAlpha, 2.8f);
+            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, GuardColor, glowAlpha, stroke + ParryRingLayout.GlowExtraPx);
+            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, Vector3.Zero,
+                ParryRingLayout.OutlineOpacity(tickAlpha), ParryRingLayout.OutlineStroke(stroke));
+            DrawArc(drawList, center, tickRadius, mid - arcLen, mid + arcLen, WindowColor, tickAlpha, stroke);
         }
     }
 

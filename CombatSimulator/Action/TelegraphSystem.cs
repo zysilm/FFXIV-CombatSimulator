@@ -12,14 +12,6 @@ using Dalamud.Plugin.Services;
 
 namespace CombatSimulator.ActionCombat;
 
-public enum TelegraphOutcome
-{
-    Pending,
-    Guarded,
-    Hit,
-    Dodged,
-}
-
 /// <summary>
 /// A live enemy attack telegraph: the attack's area snapshotted when committed (<see cref="Shape"/>). The
 /// osu-style approach circle reads off <see cref="Progress"/> and the grace state. The enemy's real attack
@@ -41,7 +33,22 @@ public sealed class ActiveTelegraph
     public bool Resolved;
     public float RecoveryRemaining;
     public bool TargetIsPlayer;
+    /// <summary>The attack's own outcome, for its primary target.</summary>
     public TelegraphOutcome Outcome;
+    /// <summary>
+    /// The player is threatened by this attack and shown its guard ring (<see cref="TelegraphGuardRules.PlayerThreatened"/>):
+    /// aimed at the player, or the player stands in its area. Live while pending (stepping out hides the ring);
+    /// as it stood at the strike once resolved.
+    /// </summary>
+    public bool PlayerThreatened;
+    /// <summary>The strike reaches the player as the player stands now (<see cref="TelegraphGuardRules.PlayerInStrike"/>).</summary>
+    public bool PlayerInStrike;
+    /// <summary>
+    /// How the attack ended for the player, for the ring's resolve flash and the duel camera
+    /// (<see cref="TelegraphGuardRules.PlayerOutcome"/>): <see cref="TelegraphOutcome.Pending"/> while pending and
+    /// when the player was not involved.
+    /// </summary>
+    public TelegraphOutcome PlayerOutcome;
     internal int[] Frames = Array.Empty<int>();
     internal NpcStrikeBudget? Burst;
     internal NpcModelActionSelection? PreparedSwing;
@@ -191,6 +198,7 @@ public sealed class TelegraphSystem
             ModelTimelineOwnsVfx = modelTimelineOwnsVfx,
             CastVfxPlayed = castVfxPlayed,
         };
+        UpdatePlayerThreat(telegraph);
         AddMarker(telegraph);
         active.Add(telegraph);
     }
@@ -218,9 +226,13 @@ public sealed class TelegraphSystem
             var target = combatEngine.State.GetEntity(t.Request.TargetId);
             if (target == null || !target.IsAlive || !t.Source.State.IsAlive)
             {
+                // The attack never strikes: nothing reached the player.
+                t.PlayerInStrike = false;
+                t.PlayerThreatened = t.TargetIsPlayer;
                 Finish(t, TelegraphOutcome.Dodged);
                 continue;
             }
+            UpdatePlayerThreat(t);
 
             var windupDt = dt;
             if (!t.IsApproachActive)
@@ -253,51 +265,57 @@ public sealed class TelegraphSystem
                 if (t.WindupElapsed < t.WindupTotal)
                     continue;
 
-                // Perfect moment — the outer ring has closed onto the inner ring.
-                var inside = IsInside(t, target);
-                if (inside && target.IsPlayer && playerGuardActive())
-                {
-                    DoGuard(t);
-                    continue;
-                }
-                if (!inside)
-                {
-                    DoDodge(t);
-                    continue;
-                }
-                // Inside but not guarding — open the late-guard grace before the strike lands.
+                // Perfect moment — the outer ring has closed onto the inner ring. Whoever the strike reaches
+                // decides: the primary, and the player when it is the primary or stands in the area.
+                var primaryInside = IsInside(t, target);
+                var guardActive = t.PlayerInStrike && playerGuardActive();
                 var grace = lateTol;
                 if (t.Burst is { } burst && burst.Index + 1 < t.Frames.Length && speed > 0f)
                 {
                     var next = (t.Frames[burst.Index + 1] - t.Frames[burst.Index]) / 30f;
                     grace = MathF.Min(grace, (next - (t.WindupElapsed - t.WindupTotal)) / speed);
                 }
-                if (grace <= 0f)
+                switch (TelegraphGuardRules.AtStrike(primaryInside, t.PlayerInStrike, guardActive, grace))
                 {
-                    DoHit(t);
-                    continue;
+                    case TelegraphStrikeStep.PlayerGuards:
+                        DoGuard(t, primaryInside, target);
+                        break;
+                    case TelegraphStrikeStep.Hit:
+                        DoHit(t);
+                        break;
+                    case TelegraphStrikeStep.Dodge:
+                        DoDodge(t);
+                        break;
+                    default:
+                        // In the strike but not guarding — open the late-guard grace before the strike lands.
+                        t.InGrace = true;
+                        t.GraceTotal = grace;
+                        t.GraceRemaining = grace;
+                        break;
                 }
-                t.InGrace = true;
-                t.GraceTotal = grace;
-                t.GraceRemaining = grace;
             }
             else
             {
-                if (IsInside(t, target) && target.IsPlayer && playerGuardActive())
+                var primaryInside = IsInside(t, target);
+                var guardActive = t.PlayerInStrike && playerGuardActive();
+                if (!guardActive)
                 {
-                    DoGuard(t);
-                    continue;
+                    t.GraceRemaining -= dt;
+                    if (t.Burst is { } sequence && sequence.Index + 1 < t.Frames.Length &&
+                        t.WindupElapsed >= t.WindupTotal + (t.Frames[sequence.Index + 1] - t.Frames[sequence.Index]) / 30f)
+                        t.GraceRemaining = 0f;
                 }
-                t.GraceRemaining -= dt;
-                if (t.Burst is { } sequence && sequence.Index + 1 < t.Frames.Length &&
-                    t.WindupElapsed >= t.WindupTotal + (t.Frames[sequence.Index + 1] - t.Frames[sequence.Index]) / 30f)
-                    t.GraceRemaining = 0f;
-                if (t.GraceRemaining <= 0f)
+                switch (TelegraphGuardRules.InGrace(primaryInside, t.PlayerInStrike, guardActive, t.GraceRemaining <= 0f))
                 {
-                    if (IsInside(t, target))
+                    case TelegraphStrikeStep.PlayerGuards:
+                        DoGuard(t, primaryInside, target);
+                        break;
+                    case TelegraphStrikeStep.Hit:
                         DoHit(t);
-                    else
+                        break;
+                    case TelegraphStrikeStep.Dodge:
                         DoDodge(t);
+                        break;
                 }
             }
         }
@@ -306,6 +324,18 @@ public sealed class TelegraphSystem
     /// <summary>Whether the target stands in the snapshotted area (its centre point, as before).</summary>
     private bool IsInside(ActiveTelegraph t, SimulatedEntityState target)
         => t.Shape.Contains(combatEngine.GetSimulatedEntityPosition(target));
+
+    /// <summary>
+    /// Whether the strike reaches the player as the player stands now, and so whether the player is shown its
+    /// guard ring (<see cref="TelegraphGuardRules"/>): live, every tick while the telegraph is pending.
+    /// </summary>
+    private void UpdatePlayerThreat(ActiveTelegraph t)
+    {
+        var player = combatEngine.State.PlayerState;
+        t.PlayerInStrike = TelegraphGuardRules.PlayerInStrike(
+            t.TargetIsPlayer, t.Shape, player.IsAlive, combatEngine.GetSimulatedEntityPosition(player));
+        t.PlayerThreatened = TelegraphGuardRules.PlayerThreatened(t.TargetIsPlayer, t.PlayerInStrike);
+    }
 
     /// <summary>Areas (skills, borrowed rows, melee swings) resolve everyone standing in them, not just the primary.</summary>
     private static bool HasArea(ActiveTelegraph t) => EnemyAttackArea.HitArea(t.Shape) != null;
@@ -368,19 +398,26 @@ public sealed class TelegraphSystem
             area: EnemyAttackArea.HitArea(t.Shape),
             excludeTargetId: excludeTargetId, burst: t.Burst);
 
-    private void DoGuard(ActiveTelegraph t)
+    /// <summary>
+    /// The player guards the strike (aimed at the player, or at someone else with the player in its area). The
+    /// guard protects the player alone: the primary, when it is someone else, and everyone else still standing in
+    /// the area (a melee swing's included) take the hit (the full swing then plays through the strike).
+    /// </summary>
+    private void DoGuard(ActiveTelegraph t, bool primaryInside, SimulatedEntityState target)
     {
         playerPerfectGuard();
-        // The guard protects the player, not the whole party: companions still standing in the
-        // area (a melee swing's included) take the hit (the full swing then plays through the strike).
-        var struckOthers = HasArea(t) && ResolveStrike(t, t.Request.TargetId).Success;
+        var playerId = TelegraphGuardRules.GuardSpares(t.TargetIsPlayer, t.Request.TargetId, combatEngine.State.PlayerState.EntityId);
+        var struckOthers = HasArea(t) && ResolveStrike(t, playerId).Success;
         if (!t.WindupAnimationPlayed && !struckOthers)
             PlayWhiffSwing(t);
+        if (!t.TargetIsPlayer)
+            log.Info($"Guard: guarded {t.Source.Name}'s strike aimed at {target.Name}; " +
+                     (primaryInside ? "companion still struck." : "companion was out of the area."));
         // The ring the player has just read: this strike's windup at the enemy's animation speed (read
         // before Finish, which moves a multi-hit swing on to its next contact).
         var ringSpeed = GuardRing.ShrinkSpeed(t.WindupTotal,
             t.Frames.Length > 0 && t.WindupAnimationPlayed ? animationController.SwingRate(t.Source.SimulatedEntityId) : 1f);
-        Finish(t, TelegraphOutcome.Guarded);
+        Finish(t, TelegraphGuardRules.GuardedOutcome(t.TargetIsPlayer, primaryInside), playerGuarded: true);
         PlayerGuardSucceeded?.Invoke(t.Source, ringSpeed);
     }
 
@@ -447,7 +484,12 @@ public sealed class TelegraphSystem
                    out modelTimelineOwnsVfx, prepared);
     }
 
-    private void Finish(ActiveTelegraph t, TelegraphOutcome outcome)
+    /// <summary>
+    /// End the contact: a multi-hit swing moves on to its next contact; otherwise the attack resolves with
+    /// <paramref name="outcome"/> for its primary and, for the player, the guard or whether the strike reached them
+    /// (<see cref="TelegraphGuardRules.PlayerOutcome"/>).
+    /// </summary>
+    private void Finish(ActiveTelegraph t, TelegraphOutcome outcome, bool playerGuarded = false)
     {
         markers.Remove(t.MarkerId);
         t.MarkerId = 0;
@@ -465,6 +507,7 @@ public sealed class TelegraphSystem
             return;
         }
         t.Outcome = outcome;
+        t.PlayerOutcome = TelegraphGuardRules.PlayerOutcome(outcome, playerGuarded, t.TargetIsPlayer, t.PlayerInStrike);
         t.InGrace = false;
         t.Resolved = true;
         t.RecoveryRemaining = RecoveryDuration;
