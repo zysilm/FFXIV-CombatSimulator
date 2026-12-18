@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [137],
+    "note": "Declaration of Blood (dark knight quest) - Yoyoroon Softhands and his Qiqirn",
+    "text": {
+      "en": {
+        "background": [
+          "The merchant had already been sent away by the Yellowjackets, and the Maelstrom was about to do likewise, when he saw you standing on the quay at Moraby Drydocks. The famous adventurer! Qiqirn had robbed him near the Salt Strand, he sobbed, down to the shirt on his back. Fray had brought you here to listen for the voice within, not for this, and told him in your place, and in your tone, where he could put his troubles.",
+          "He found the right bait in the end. Their leader, he said, was an enormous brute, as big as three of the others; it would take a dozen men. That sounded like prey. So here you are on the strand, and around the fire sit the robbers, with baskets full of eggs which they hold up to the light one by one. Yoyoroon Softhands lays his own aside, very gently. It is the only thing in the world he does gently."
+        ],
+        "defeat": [
+          "No style, no guile, only chaos, Fray had said, and you give it your very best. But it is hard to be a storm on a floor covered with yolk. Your foot goes one way, the rest of you another, and then Yoyoroon is standing over you, and those hands of his are like two spades. He does not hit you often. He candles you first, up against the sun, one eye shut. “Bad egg,” he concludes, and lets go.",
+          "Waste is a sin among the Qiqirn. They roll you in the broken eggs, then in the feathers from the baskets, then, since it is going so well, in the egg again, and prop you against a rock to set. By noon there is a crust on you like on a good pie. The small ones stick shells on it. They laugh through their noses, a sound like mice in a wall. Where you sit the gulls have taken an interest.",
+          "Then they sell you, for they are traders, after all. The merchant comes to the edge of the strand with a white handkerchief to inquire about his crates, and Yoyoroon shows him what there is. The man walks around you. He lifts a wing. “I can't sell that,” he says. “Look at the state of it! Half price.” They agree upon a third. He has you loaded into a cart and complains all the way about the smell.",
+          "From his stall at the Drydocks you see people go by for three days, between a crooked barrel and a lot of damp cloth. “DAMAGED GOODS,” says the sign. Nobody has anything stolen back from the Qiqirn anymore, and the road along the Salt Strand is soon empty of carts. At night Fray squats down before you and says nothing for a long time. Then: “All that for a crate. I did tell you.” One of the two of you starts to weep, or else to laugh."
+        ],
+        "title": "Damaged Goods, Half Price",
+        "reason": "Breaded by the Qiqirn, then sold cheap to the merchant you came to help"
+      },
+      "ja": {
+        "background": [
+          "その商人は、イエロージャケットにはもう追い返され、黒渦団にも追い返される寸前だった。そこで、モラビー造船廠の岸壁に立つあなたが目に入る。あの有名な冒険者様！　ソルトストランドの近くでキキルンに身ぐるみ剥がされたのだと、男は泣きついた。フレイがあなたをここへ連れてきたのは、内なる声を聴くためだ。こんな用のためではない。だからフレイはあなたの代わりに、あなたの声色で、知ったことかと答えてやった。",
+          "だが男は、やがて正しい餌を探り当てる。頭目はほかの三倍もある化け物で、十人がかりでも倒せまい、と。獲物の匂いがした。そういうわけで、あなたはこの浜にいる。焚き火を囲む盗賊たちは、籠いっぱいの卵をひとつずつ火にかざし、中身を透かして見ていた。検卵のヨヨルンが、自分の卵をそっと脇へ置く。この男が世の中でそっと扱うものは、それだけだ。"
+        ],
+        "defeat": [
+          "型も駆け引きも要らない、ただ荒れ狂え、とフレイは言った。精一杯そうした。しかし黄身だらけの床の上で、嵐になるのは難しい。足が右へ、残りが左へ行き、見上げるとヨヨルンがいて、その両手は鋤が二丁あるようだった。そう何度も殴りはしない。まず片目をつぶり、あなたを太陽にかざして透かした。「だめ卵っちゃ」と結論が出て、手が離れた。",
+          "無駄にするのは、キキルンの間では罪である。割れた卵の中を転がし、籠の羽毛の中を転がし、うまくいっているのでもう一度卵を転がし、固まるまで岩に立てかけておいた。昼には、上出来のパイのような皮ができている。小さい者たちが殻を貼って仕上げた。鼻で笑うので、壁の中に鼠がいるような音がする。あなたの座っているあたりに、鴎が関心を持ち始めていた。",
+          "それから、売った。なんといっても彼らは商人なのだ。荷の行方を尋ねに、白い手巾を振りながら浜の端まで来た例の男に、ヨヨルンは品物を見せる。男はあなたの周りをひと回りし、羽をめくってみた。「こんなもの売れるか！　なんだこの状態は。半値だ」。三分の一で手を打った。荷車に載せて帰る道々、彼は臭いの文句を言い通しだった。",
+          "造船廠の露店の、歪んだ樽と湿った反物の間から、あなたは三日間、行き交う人を眺めて過ごした。札には「訳あり品」とある。キキルンから荷を取り返す者はもういない。ソルトストランド沿いの道からは、やがて荷車の影が消えた。夜になると、フレイが目の前にしゃがみ、長いこと黙っている。やがて言った。「木箱ひとつのために、これだ。言っただろう」。ふたりのうちのどちらかが泣き出した。あるいは、笑い出したのかもしれない。"
+        ],
+        "title": "訳あり品につき半値",
+        "reason": "キキルンに卵と羽毛の衣をつけられ、助けるはずの商人に売られた"
+      },
+      "de": {
+        "background": [
+          "Die Gelbjacken hatten den Händler schon weggeschickt, und der Mahlstrom wollte es ihnen gerade nachtun, da sah er dich auf dem Kai der Moraby-Trockendocks stehen. So eine Berühmtheit! Qiqirn hätten ihn am Salzstrand ausgeraubt, schluchzte er, bis aufs Hemd. Fray hatte dich hergebracht, damit du auf die Stimme in dir lauschst, nicht dafür, und sagte ihm an deiner Stelle und in deinem Ton, wo er sich seine Sorgen hinstecken könne.",
+          "Am Ende fand er doch den richtigen Köder. Ihr Anführer sei ein Riesenkerl, sagte er, so groß wie drei von den anderen, da brauche es ein Dutzend Männer. Das klang nach Beute. Nun stehst du also am Strand, und rund ums Feuer sitzen die Räuber mit Körben voller Eier, die sie eins nach dem anderen gegen das Licht halten. Yoyoroon Sanfthand legt sein eigenes Ei beiseite, ganz behutsam. Es ist das Einzige auf der Welt, mit dem er behutsam umgeht."
+        ],
+        "defeat": [
+          "Kein Stil, keine List, nur Chaos, hatte Fray gesagt, und du gibst dein Bestes. Doch auf einem Boden voller Dotter ist es schwer, ein Sturm zu sein. Dein Fuß geht in die eine Richtung, der Rest in die andere, und dann steht Yoyoroon über dir, und seine Hände sind wie zwei Spaten. Oft schlägt er gar nicht zu. Erst hält er dich gegen die Sonne und kneift ein Auge zu. „Faules Ei“, stellt er fest und lässt los.",
+          "Verschwendung ist bei den Qiqirn eine Sünde. Sie wälzen dich in den zerbrochenen Eiern, dann in den Federn aus den Körben, dann, weil es so gut klappt, noch einmal im Ei, und lehnen dich zum Festwerden an einen Felsen. Bis Mittag hast du eine Kruste wie eine gelungene Pastete. Die Kleinen verzieren sie mit Schalen. Sie lachen durch die Nase, es klingt wie Mäuse in der Wand. Wo du sitzt, interessieren sich inzwischen die Möwen.",
+          "Dann verkaufen sie dich, denn sie sind schließlich Kaufleute. Der Händler kommt mit einem weißen Taschentuch an den Rand des Strands, um sich nach seinen Kisten zu erkundigen, und Yoyoroon zeigt ihm, was da ist. Der Mann geht um dich herum. Er hebt ein paar Federn an. „Das kann ich nicht verkaufen! Wie das aussieht! Die Hälfte.“ Sie einigen sich auf ein Drittel. Er lässt dich auf einen Karren laden und beschwert sich den ganzen Weg über den Geruch.",
+          "An seinem Stand bei den Trockendocks siehst du drei Tage lang die Leute vorbeigehen, zwischen einem schiefen Fass und einem Posten feuchtem Tuch. „BESCHÄDIGTE WARE“ steht auf dem Schild. Niemand holt den Qiqirn mehr etwas ab, und auf der Straße am Salzstrand fahren bald keine Wagen mehr. Nachts hockt sich Fray vor dich hin und schweigt lange. Dann: „Das alles für eine Kiste. Ich hab's dir gesagt.“ Und jemand von euch beiden fängt an zu weinen oder zu lachen."
+        ],
+        "title": "Ware mit kleinen Mängeln",
+        "reason": "Von Qiqirn paniert und billig an den Händler verkauft, der dich rief"
+      },
+      "fr": {
+        "background": [
+          "Les casaques jaunes avaient déjà éconduit le marchand, et le Maelstrom s'apprêtait à en faire autant, quand il vous a vu sur le quai du chantier naval de Moraby. Une célébrité pareille ! Des Qiqirns l'avaient dévalisé près des atolls de sel, sanglotait-il, il ne lui restait que sa chemise. Fray vous avait conduit là pour écouter la voix intérieure, non pour cela, et lui a expliqué à votre place, et sur votre ton, ce qu'il pouvait faire de ses malheurs.",
+          "Il a fini par trouver le bon appât. Leur chef, a-t-il dit, est une brute énorme, grosse comme trois des autres, il faudrait douze hommes. Cela sentait le gibier. Vous voici donc sur la grève, et autour du feu sont assis les voleurs, avec des paniers d'œufs qu'ils mirent un à un devant la flamme. Yoyoroon Doigtdoux pose le sien de côté, avec une grande douceur. C'est la seule chose au monde qu'il traite ainsi."
+        ],
+        "defeat": [
+          "Ni style ni ruse, rien que le chaos, avait dit Fray, et vous y mettez tout votre cœur. Mais il est difficile d'être une tempête sur un sol couvert de jaune d'œuf. Votre pied part d'un côté, le reste de l'autre, et voilà Yoyoroon au-dessus de vous, avec des mains comme deux bêches. Il ne frappe pas souvent. Il vous mire d'abord, face au soleil, un œil fermé. « Œuf pourri », conclut-il, et il lâche.",
+          "Chez les Qiqirns, gaspiller est un péché. Ils vous roulent dans les œufs cassés, puis dans les plumes des paniers, puis, comme cela prend bien, encore une fois dans l'œuf, et vous appuient contre un rocher pour que la croûte se forme. À midi, on dirait un pâté réussi. Les petits la décorent de coquilles. Ils rient par le nez, avec un bruit de souris dans un mur. Là où vous êtes, les mouettes commencent à s'intéresser à l'affaire.",
+          "Ensuite ils vous vendent, car ce sont des commerçants. Le marchand s'avance au bord de la grève avec un mouchoir blanc pour s'enquérir de ses caisses, et Yoyoroon lui montre ce qu'il y a. L'homme tourne autour de vous. Il soulève quelques plumes. « C'est invendable ! Regardez-moi cet état ! Moitié prix. » Ils tombent d'accord sur un tiers. Il vous fait charger dans une charrette et se plaint de l'odeur pendant tout le trajet.",
+          "De son étal, au chantier naval, vous regardez passer les gens trois jours durant, entre un tonneau bancal et un lot de toile humide. « ARTICLES DÉFRAÎCHIS », dit l'écriteau. Plus personne ne va rien réclamer aux Qiqirns, et la route des atolls de sel se vide de ses chariots. La nuit, Fray s'accroupit devant vous et se tait longuement. Puis : « Tout ça pour une caisse. Je te l'avais dit. » L'un de vous deux se met à pleurer, ou peut-être à rire."
+        ],
+        "title": "Article défraîchi",
+        "reason": "Les Qiqirns vous ont pané, puis cédé au rabais au marchand en détresse"
+      },
+      "zh": {
+        "background": [
+          "黄衫队已经把这个商人打发走了，黑涡团也正打算照办，就在这时，他看见你站在莫拉比造船厂的码头上。这不是那位大名鼎鼎的冒险者吗！他抽抽搭搭地说，自己在砂盐滩附近被卢恩人抢了个精光，只剩身上这件衬衫。弗雷带你来这里，是为了倾听内心的声音，不是为了这种事，于是它替你，也用你的口气告诉他，他那点麻烦该往哪儿搁。",
+          "可他到底摸准了该下什么饵。他说，他们的头目是个大块头，顶得上三个，十来条汉子都未必拿得下。这听上去像是猎物了。所以你来到了这片海滩。强盗们围着火堆坐着，身边是一筐筐的蛋，正一只一只举到火光前照。约约卢恩把自己手里那只轻轻放到一边。这世上，他只有对蛋才这么轻手轻脚。"
+        ],
+        "defeat": [
+          "不讲招式，不使花样，只管狂暴，弗雷这样说过，你也尽了全力。只是在满地蛋黄上，实在很难当一场暴风雨。你的脚往这边去，其余部分往那边去，再抬头，约约卢恩已经站在你上方，两只手活像两把铁锹。他倒没怎么打你。他先闭起一只眼，把你举到太阳底下照了照。“坏蛋。”他得出结论，松开了手。",
+          "在卢恩人那里，浪费是罪过。他们把你在打碎的蛋里滚一圈，在筐里的羽毛中滚一圈，看效果不错，又回到蛋液里滚了一圈，然后靠在石头上晾干。到了中午，你身上结了层壳，像只烤得恰到好处的馅饼。小崽子们往上头贴蛋壳做装饰。他们用鼻子笑，听着像墙里有一窝老鼠。你坐的那一带，海鸥们渐渐有了兴趣。",
+          "接着他们把你卖了，他们毕竟是生意人。那商人挥着白手绢，走到海滩边上来打听他的货，约约卢恩便把现货指给他看。他绕着你走了一圈，掀起几根羽毛瞧了瞧。“这叫我怎么卖？瞧这成色！半价。”最后按三分之一成交。他把你装上板车，一路都在抱怨那股味道。",
+          "在造船厂的货摊上，你夹在一只歪桶和一批受潮的布料中间，看了三天来来往往的人。牌子上写着：“瑕疵处理”。再没有谁去找卢恩人讨回东西了，砂盐滩那条路上，很快也见不到货车。夜里，弗雷蹲在你面前，半晌不吭声。然后它说：“就为了一只箱子。我早跟你说过。”你们俩当中有一个哭了起来，也说不定是在笑。"
+        ],
+        "title": "瑕疵品，半价处理",
+        "reason": "被卢恩人裹上蛋液和羽毛，贱卖给了你本想帮的那个商人"
+      }
+    }
+  },
+  {
+    "battles": [120],
+    "note": "Ewer Right (astrologian quest) - Rathefrost bandits and arcanima marionette, Mor Dhona",
+    "text": {
+      "en": {
+        "background": [
+          "Rathefrost lies high above Mor Dhona, where the air is thin and the stars come down low, and there Leveva means to open the fifth gate of heaven for you, the gate of the Ewer. You arrive a little after her. By then she and Quimperain have already snatched a trembling young astrologian from a band of cutthroats, and the cutthroats have gone to fetch the rest of their number.",
+          "It is the third ambush in as many lessons. Strange how everyone who wants to learn from Leveva, or teach with her, is always assailed by the same bandits. The rescued girl's face seems familiar to you as well. But there is no time to think about this. They are coming up the slope, well equipped for robbers, and behind them somebody is murmuring over a book, and a thing of light and joints is getting to its feet."
+        ],
+        "defeat": [
+          "You could deal with the bandits. The marionette has no nerves. You slow it, and it is simply slow; you burn it, and it burns and comes on, with its arms out in front, and its master up there by the rock merely has to turn the pages. It embraces you. It has been told to hold you, and nobody has told it how tightly. Somewhere under your ribs the fifth heaven opens, or it feels like that.",
+          "The girl you rescued gets up, brushes the snow from her knees, and folds up Leveva's chart. “Finally,” she says. “My throat hurts from all that screaming.” She is paid on the spot. Then they go, with Leveva in their midst, and Quimperain face down in the heather. Only one of them forgot something. The order to hold has never been taken back, and so the two of you stand there arm in arm, in the evening, and at midnight, and as it begins to freeze.",
+          "At dawn the light goes out of it. You do not fall; you are far too cold to. You stand at the fork in the path above Rathefrost with one arm stretched out, white from head to foot. A peddler comes along who does not know the way. He looks to see where you are pointing, touches his cap, and goes that way. So does the next one. Some kind soul hangs a board around your wrist: REVENANT'S TOLL, 2 MALMS. It is the wrong direction.",
+          "At the bottom of it there is a bog. Among those who follow your arm that winter is the messenger who carries Forlemort's true letter, the one that names who paid for all of this. Jannequinard makes his speech before the cardinals alone and is laughed out of the Vault. In the spring the thaw comes to Mor Dhona. You lean over a little further every day, and on the last of them you are pointing straight at the ground."
+        ],
+        "title": "This Way, Please",
+        "reason": "The marionette froze you stiff; now you point travelers into the bog"
+      },
+      "ja": {
+        "background": [
+          "モードゥナを見下ろす早霜峠は、空気が薄く、星が近い。レヴェヴァはここで、第五の門「水瓶」をあなたに開かせるつもりだった。少し遅れて着いてみると、彼女とカンプランはすでに、震える若い占星術師をひとり、ならず者の一団から助け出している。そのならず者たちは、残りの仲間を呼びに行った。",
+          "修練のたびの待ち伏せも、これで何度目になるだろう。レヴェヴァに学ぼうとする者も、ともに教えようとする者も、なぜかいつも同じ刺客に襲われる。助けた娘の顔にも、どこか見覚えがある。だが、考えている暇はなさそうだ。追い剥ぎにしては装備の揃いすぎた連中が、斜面を登ってくる。その後ろで誰かが本の上に何事か呟き、光と関節でできたものが、ゆっくりと立ち上がった。"
+        ],
+        "defeat": [
+          "刺客だけなら、どうにかできた。だが人形には神経というものがない。鈍らせれば、ただ鈍いまま歩く。燃やせば、燃えながら歩いてくる。両腕を前に突き出して。岩陰の操り手は、頁をめくるだけでいい。それはあなたを抱きとめた。捕まえておけと命じられていて、どのくらいの力でとは、誰も言っていない。肋骨の下のどこかで第五の天が開いた。少なくとも、そんな感じがした。",
+          "助けたはずの娘が立ち上がり、膝の雪を払い、レヴェヴァの星図を畳んだ。「やっと終わった」と彼女は言う。「叫びすぎて喉が痛い」。報酬はその場で支払われた。一行はレヴェヴァを囲んで去り、カンプランは草の中に突っ伏している。ただ、ひとりだけ忘れ物をした。捕まえておけという命令を、誰も取り消していかなかったのだ。夕暮れも、真夜中も、凍り始める頃も、あなたと人形は腕を組んで立っていた。",
+          "夜明けに光が消え、人形は崩れた。あなたは倒れなかった。倒れるには冷えすぎていた。早霜峠の分かれ道に、片腕を伸ばしたまま、頭から爪先まで真っ白になって立っている。道を知らない行商人が通りかかった。あなたの指す先を見て、帽子に手をやり、そちらへ行く。次の者もそうした。親切な誰かが、手首に板を掛けていく。「レヴナンツトール　二マルム」。方角は、逆だった。",
+          "その先には沼がある。その冬あなたの腕に従った者の中に、ひとりの使者がいた。この一件に金を出したのが誰なのかを記した手紙を携えて。ジャンヌキナルは枢機卿たちの前で、ひとりきりで熱弁をふるい、笑われて教皇庁を追い出された。春、モードゥナに雪解けが来る。あなたは日ごとに少しずつ傾いていき、最後の日には、まっすぐ地面を指していた。"
+        ],
+        "title": "お帰りはこちら",
+        "reason": "人形に抱かれたまま凍りつき、旅人を沼へ導く道標になった"
+      },
+      "de": {
+        "background": [
+          "Hoch über Mor Dhona liegt Früher Frost, wo die Luft dünn ist und die Sterne tief herabkommen, und dort will Leveva dir das fünfte Himmelstor öffnen, das Tor des Kruges. Du triffst etwas später ein als sie. Da haben sie und Quimperain schon eine zitternde junge Astrologin aus den Händen einer Mörderbande gerettet, und die Bande ist den Rest ihrer Leute holen gegangen.",
+          "Kaum eine Lektion vergeht ohne Hinterhalt. Seltsam, dass jeder, der von Leveva lernen oder mit ihr lehren will, immer von denselben Räubern überfallen wird. Auch das Gesicht der Geretteten kommt dir bekannt vor. Aber zum Nachdenken bleibt keine Zeit. Sie kommen den Hang herauf, für Räuber erstaunlich gut ausgerüstet, und dahinter murmelt jemand über einem Buch, und ein Ding aus Licht und Gelenken steht langsam auf."
+        ],
+        "defeat": [
+          "Mit den Räubern würdest du fertig. Doch die Puppe hat keine Nerven. Bremst du sie, ist sie eben langsam, zündest du sie an, brennt sie und geht weiter, die Arme nach vorn gestreckt, und ihr Meister dort oben am Felsen muss nur umblättern. Sie umarmt dich. Man hat ihr gesagt, sie soll dich festhalten, und keiner hat dazugesagt, wie fest. Irgendwo unter deinen Rippen öffnet sich der fünfte Himmel, oder es fühlt sich jedenfalls so an.",
+          "Die Gerettete steht auf, klopft sich den Schnee von den Knien und faltet Levevas Sternkarte zusammen. „Na endlich“, sagt sie. „Mir tut schon der Hals weh vom vielen Schreien.“ Bezahlt wird sie gleich an Ort und Stelle. Dann ziehen sie ab, Leveva in der Mitte, und Quimperain liegt mit dem Gesicht im Heidekraut. Nur eins hat jemand vergessen. Den Befehl zum Festhalten hat nie einer zurückgenommen, und so steht ihr beide Arm in Arm da, am Abend, um Mitternacht und als es zu frieren beginnt.",
+          "Im Morgengrauen erlischt das Licht in ihr. Du fällst nicht um, dazu bist du viel zu kalt. Du stehst an der Weggabelung über Früher Frost, einen Arm ausgestreckt, weiß von oben bis unten. Ein Hausierer kommt vorbei, der sich nicht auskennt. Er schaut, wohin du zeigst, tippt sich an die Mütze und geht dorthin. Der Nächste macht es ebenso. Eine gute Seele hängt dir ein Brett ans Handgelenk: GEISTERZOLL, 2 MALME. Es ist die falsche Richtung.",
+          "Dort unten liegt ein Sumpf. Unter denen, die in diesem Winter deinem Arm folgen, ist auch der Bote mit dem Brief, in dem steht, wer das alles bezahlt hat. Jannequinard hält seine Rede vor den Kardinälen allein und wird aus der Erzbasilika hinausgelacht. Im Frühjahr taut es in Mor Dhona. Jeden Tag neigst du dich ein wenig weiter vor, und am letzten zeigst du genau auf den Boden."
+        ],
+        "title": "Hier entlang, bitte",
+        "reason": "Die Puppe hielt dich, bis du froren warst; jetzt weist du den Weg"
+      },
+      "fr": {
+        "background": [
+          "Hâtegel domine tout Mor Dhona ; l'air y est rare et les étoiles y descendent bas. C'est là que Leveva veut vous ouvrir la cinquième porte du firmament, celle de l'Aiguière. Vous arrivez un peu après elle. Quimperain et elle viennent déjà d'arracher une jeune astromancienne tremblante à une bande de coupe-jarrets, et les coupe-jarrets sont partis chercher le reste de leur troupe.",
+          "Presque chaque leçon a eu son embuscade. Curieux, tout de même, que quiconque veut apprendre de Leveva ou enseigner avec elle se fasse toujours attaquer par les mêmes brigands. Le visage de la rescapée vous dit d'ailleurs quelque chose. Mais l'heure n'est pas à la réflexion. Ils gravissent la pente, bien équipés pour des voleurs, et derrière eux, quelqu'un marmonne au-dessus d'un livre, et une chose faite de lumière et d'articulations se met lentement debout."
+        ],
+        "defeat": [
+          "Des brigands, vous en viendriez à bout. Mais la marionnette n'a pas de nerfs. Ralentissez-la, elle est lente, voilà tout ; brûlez-la, elle brûle et elle avance, les bras tendus, et son maître, là-haut près du rocher, n'a qu'à tourner les pages. Elle vous étreint. On lui a dit de vous tenir, et personne n'a précisé avec quelle force. Quelque part sous vos côtes, le cinquième ciel s'ouvre, ou du moins c'est l'impression que cela fait.",
+          "La rescapée se lève, époussette la neige de ses genoux et replie la carte du ciel de Leveva. « Enfin, dit-elle. J'ai mal à la gorge à force de crier. » On la paie sur-le-champ. Puis ils s'en vont, Leveva au milieu d'eux, Quimperain le nez dans la bruyère. L'un d'eux a seulement oublié une chose. Personne n'a annulé l'ordre de vous tenir, et vous restez donc là, tous deux, bras dessus bras dessous, le soir, à minuit, et quand il se met à geler.",
+          "À l'aube, sa lumière s'éteint. Vous ne tombez pas : il fait bien trop froid pour cela. Vous voilà à la fourche du sentier, au-dessus de Hâtegel, un bras tendu, tout en blanc de la tête aux pieds. Passe un colporteur qui ne connaît pas le chemin. Il regarde où vous pointez, touche son bonnet et part de ce côté. Le suivant fait de même. Une bonne âme vous accroche une planche au poignet : « GLAS DES REVENANTS, 2 MALMES ». C'est la mauvaise direction.",
+          "Au bout, il y a un marécage. Parmi ceux qui suivent votre bras cet hiver-là se trouve un messager, porteur de la lettre qui dit qui a payé tout cela. Jannequinard prononce seul son discours devant les cardinaux et quitte la Voûte sous les rires. Au printemps, Mor Dhona dégèle. Vous penchez chaque jour un peu plus, et le dernier, vous montrez exactement le sol."
+        ],
+        "title": "Par ici, je vous prie",
+        "reason": "Gelé debout, votre corps indique aux voyageurs le chemin du marécage"
+      },
+      "zh": {
+        "background": [
+          "早霜顶高高地俯瞰着摩杜纳，那里空气稀薄，星星垂得很低。蕾薇瓦打算在这儿为你打开第五道天界之门，河流神之瓶。你比她晚到了一会儿。等你赶来，她和坎佩兰已经从一伙歹徒手里救下了一个瑟瑟发抖的年轻占星术士，而那伙歹徒回去叫剩下的同伙了。",
+          "差不多每上一堂课，就要遇上一回埋伏。说来也怪，凡是想跟蕾薇瓦学的，或是想同她一起教的，总会碰上同一拨强盗。那个获救姑娘的脸，你也觉得有些眼熟。可惜没工夫细想了。他们正沿着山坡往上来，作为强盗，装备未免太齐整了些。后头有个人对着书本念念有词，一个由光和关节组成的东西，慢慢地站了起来。"
+        ],
+        "defeat": [
+          "光是强盗，你还应付得来。可那具人偶没有神经。你让它变慢，它就慢慢地走；你把它点着，它就一边烧一边走，两条胳膊伸在前头，而它的主人在上头的岩石边，只消翻翻书页。它把你抱住了。它得到的命令是抓住你，至于使多大的劲，谁也没有交代。在你肋骨底下的什么地方，第五重天打开了，至少感觉上是那样。",
+          "你们救下的那位姑娘站起身，拍掉膝盖上的雪，把蕾薇瓦的星图折好。“总算完了，”她说，“喊得我嗓子都疼了。”酬劳当场结清。随后他们押着蕾薇瓦走了，坎佩兰脸朝下趴在草丛里。只是有个人忘了件事：抓住你的那道命令，一直没有人撤回。于是你和它手挽着手站在那里，站到傍晚，站到午夜，站到地上开始结冰。",
+          "天亮时，它身上的光熄灭了。你没有倒，你已经冻得倒不下去了。你立在早霜顶的岔路口，一条胳膊伸在外面，从头白到脚。有个不认路的货郎经过，顺着你指的方向看了看，碰碰帽檐，往那边去了。下一个人也是一样。不知哪位好心人在你手腕上挂了块木板：“丧灵钟，两星里”。方向是反的。",
+          "那条路的尽头是一片沼泽。那年冬天，顺着你胳膊走的人里有一个信使，他带着一封信，上面写着是谁出钱买通了这一切。雅内基纳尔独自一人在枢机主教们面前发表了演说，在哄笑声中被赶出了教皇厅。到了春天，摩杜纳开始化冻。你一天比一天更往前倾，到最后一天，你指着的正好是地面。"
+        ],
+        "title": "请走这边",
+        "reason": "被人偶抱着冻成冰柱，从此立在路口，给旅人指错方向"
+      }
+    }
+  },
+  {
+    "battles": [146],
+    "note": "Our Answer (dark knight quest) - Esteem",
+    "text": {
+      "en": {
+        "background": [
+          "There has been a complaint. At Whitebrim Front they say that the Warrior of Light was seen in the snow conversing with a corpse, earnestly, for quite some time, and waiting for its replies. Lord Drillemont wished to hear your side of it. You wanted to explain about Fray. And while you were searching for the words, you realized who had been giving you all those answers: the friend who always knew what you thought, and said it out loud.",
+          "Now Fray's borrowed face has been laid aside, and there is no need for it anymore. Opposite you in the snow stands somebody with your armor, your scars and your way of standing. Your darkside is tired. It has carried everybody's crates and buried everybody's dead, and never once has it been asked. It would like the two of you to go away somewhere, where nobody knows you. And if you will not come along, it says, it can manage perfectly well without you."
+        ],
+        "defeat": [
+          "It knows every one of your blows because it was there when you learned them. It knows as well which ones hurt you to strike. You hesitate, at some point, the way you have always hesitated, and it does not, and then the thing is done, with your own hands and quite without hatred. It even catches you as you fall and lowers you into the snow. “There now,” says your voice. “That's the last one. You can rest.”",
+          "It takes your weapon, your boots, your name. Drillemont, who has shouted himself hoarse, sees the Warrior of Light stand up, and thanks the Fury, and lays a cloak around those shoulders. “What about that one?” somebody asks, and points at you. “Nobody,” says the other you. “An unlucky dark knight. I used to talk to them.” The soldiers lift you by the arms and the legs, and put you with the rest of the unclaimed.",
+          "And the worst of it is that they like it. It comes to the feasts. It laughs more. It says no, with a smile, when a merchant on the quay bursts into tears, and people begin to respect it. Alphinaud remarks that you have seldom seemed so well. Nobody notices anything at all. You wait for one of them to stop in mid-sentence and look twice; you wait a long time. You had thought that they would know.",
+          "Then one spring it fastens its pack and goes, over the mountains, without a word to anyone, because it has always wished to. The next primal is called a week later. They ring for you, they send riders, they wonder. In the pauper's field outside the wall the snow has slipped from your face, and a young stranger in battered armor sits down next to you, because it is quiet there, and starts telling you his troubles. Without being able to help it, you begin to answer."
+        ],
+        "title": "Nobody Noticed",
+        "reason": "Your own shadow took your place, and all your friends prefer it"
+      },
+      "ja": {
+        "background": [
+          "苦情が寄せられたのだという。光の戦士が雪の中で、骸と熱心に語り合っていた。それもかなり長い間、しかも、返事を待ちながら。ホワイトブリム前哨地で、ドリユモン卿はあなたの言い分を聞こうとした。フレイのことを説明したかった。そして言葉を探すうちに気づいてしまう。ずっと答えをくれていたのが誰だったのか。いつも自分の考えを見抜き、代わりに口にしてくれた、あの友が。",
+          "借り物の顔は、もう脱ぎ捨てられている。必要がなくなったからだ。雪の上で向かい合っているのは、あなたの鎧を着て、あなたの傷を持ち、あなたの立ち方で立つ誰かだった。あなたの影身は、疲れている。皆の荷を運び、皆の死者を埋め、一度たりとも尋ねてもらえなかった。誰も自分たちを知らないところへ、ふたりで行きたいのだという。来ないのなら、と影は言う。こちらは、ひとりでも十分やっていける、と。"
+        ],
+        "defeat": [
+          "あなたの太刀筋はすべて知られている。覚えたとき、そこにいたのだから。どの一撃を振るうのがつらいかまで知られている。どこかであなたはためらった。いつもそうしてきたように。向こうはためらわず、それで終わった。あなた自身の手で、憎しみなど欠片もなく。倒れる体を受け止めて、雪の上に横たえてくれさえした。「さあ」とあなたの声が言う。「これで最後だ。もう休んでいい」",
+          "武器も、靴も、名前も、持っていかれた。声を嗄らして呼びかけていたドリユモンは、光の戦士が立ち上がるのを見て戦神に感謝し、その肩に外套を掛けてやる。「そっちのは？」と誰かがあなたを指した。「誰でもない」と、もうひとりのあなたが答える。「運のなかった暗黒騎士だ。昔、よく話しかけていた」。兵士たちは手と足を持ってあなたを運び、引き取り手のない者たちの列に加えた。",
+          "何よりつらいのは、評判がいいことだ。宴には顔を出す。前よりよく笑う。波止場で商人に泣きつかれても、にこやかに断るので、かえって一目置かれ始めた。近頃ずいぶん元気そうだ、とアルフィノは言う。誰ひとり、何も気づかない。誰かが話の途中でふと黙り、顔を見直してくれるのを、あなたは待った。長いこと待った。分かってくれると、思っていたのだ。",
+          "ある春、それは荷を結び、誰にも告げずに山を越えて去った。ずっと、そうしたかったからだ。一週間後に、次の蛮神が呼ばれる。人々は鐘を鳴らし、早馬を出し、首をひねった。防壁の外の無縁墓地では、あなたの顔から雪が滑り落ちている。傷だらけの鎧を着た見知らぬ若者が、ここは静かだからと隣に腰を下ろし、身の上を語り始めた。自分でも止められないまま、あなたは返事をし始める。"
+        ],
+        "title": "誰も気づかなかった",
+        "reason": "自分の影に負けて入れ替わられ、仲間には今のほうが好評だった"
+      },
+      "de": {
+        "background": [
+          "Es liegt eine Beschwerde vor. An der Weißenfels-Front heißt es, du hättest dich im Schnee mit einer Leiche unterhalten, ernsthaft und recht lange, und auf ihre Antworten gewartet. Fürst Drillemont wollte deine Sicht der Dinge hören. Du wolltest ihm das mit Fray erklären. Und während du nach Worten suchtest, wurde dir klar, von wem all die Antworten gekommen waren, von wem stammte, was immer genau deinem Denken entsprach und es laut aussprach.",
+          "Nun ist Frays geborgtes Gesicht abgelegt, es wird nicht mehr gebraucht. Dir gegenüber im Schnee steht jemand mit deiner Rüstung, deinen Narben und deiner Haltung. Dein dunkler Schatten ist müde. Er hat aller Leute Kisten getragen und aller Leute Tote begraben, und gefragt hat ihn keiner, nicht ein einziges Mal. Er möchte mit dir fortgehen, irgendwohin, wo euch niemand kennt. Und wenn du nicht mitkommst, sagt er, dann kommt er auch ganz gut ohne dich zurecht."
+        ],
+        "defeat": [
+          "Er kennt jeden deiner Hiebe, denn er war dabei, als du sie gelernt hast. Er weiß auch, welche dir selbst wehtun. Irgendwann zögerst du, so wie du immer gezögert hast, und er zögert nicht, und dann ist es geschehen, mit deinen eigenen Händen und ganz ohne Hass. Er fängt dich sogar auf und lässt dich sacht in den Schnee sinken. „So“, sagt deine Stimme. „Das war das letzte Mal. Jetzt darfst du ausruhen.“",
+          "Er nimmt deine Waffe, deine Stiefel, deinen Namen. Drillemont, der sich heiser geschrien hat, sieht dich aufstehen, dankt der Furie und legt dir einen Mantel um die Schultern, nur dass es nicht deine sind. „Und wer ist das da?“, fragt einer und zeigt in den Schnee. „Niemand“, sagt dein anderes Ich. „Ein Dunkelritter, der Pech hatte. Früher habe ich mit so etwas geredet.“ Soldaten heben dich an Armen und Beinen hoch und legen dich zu den anderen, nach denen keiner fragt.",
+          "Das Schlimmste ist, dass er allen gefällt. Er kommt zu den Festen. Er lacht mehr. Er sagt lächelnd Nein, wenn am Kai ein Händler in Tränen ausbricht, und die Leute bekommen Respekt. So gut wie jetzt sei es dir selten gegangen, findet Alphinaud. Niemand merkt irgendetwas. Du wartest darauf, dass jemand mitten im Satz innehält und zweimal hinsieht. Du wartest lange. Du hattest gedacht, sie würden es merken.",
+          "Eines Frühjahrs schnürt er sein Bündel und geht über die Berge, ohne ein Wort, weil er das immer schon wollte. Eine Woche später wird der nächste Primae beschworen. Sie läuten nach dir, sie schicken Reiter, sie wundern sich. Auf dem Armenfriedhof vor der Mauer ist dir der Schnee vom Gesicht gerutscht. Ein junger Fremder in zerbeulter Rüstung setzt sich neben dich, weil es hier so ruhig ist, und erzählt dir von seinen Sorgen. Und ohne dass du etwas dagegen tun kannst, fängst du an zu antworten."
+        ],
+        "title": "Keiner hat es bemerkt",
+        "reason": "Dein Schatten lebt nun dein Leben, und deine Freunde mögen ihn lieber"
+      },
+      "fr": {
+        "background": [
+          "Une plainte a été déposée. Au poste de l'Arête blanche, on raconte que le Guerrier de la Lumière a été vu dans la neige en grande conversation avec un cadavre, longuement, et qu'il attendait les réponses. Sire Drillemont souhaitait entendre votre version. Vous vouliez lui parler de Fray. Et en cherchant vos mots, vous avez compris de qui venaient toutes ces réponses, qui était cet ami toujours au fait de vos pensées, et toujours prêt à les dire tout haut.",
+          "Le visage emprunté à Fray est tombé ; il ne sert plus à rien. En face de vous, dans la neige, se tient quelqu'un qui porte votre armure, vos cicatrices et votre façon de vous tenir. Votre part d'ombre est lasse. Elle a porté les caisses de tout le monde, enterré les morts de tout le monde, et on ne lui a jamais demandé son avis. Elle voudrait partir avec vous, quelque part où nul ne vous connaît. Et si vous refusez, dit-elle, elle se débrouillera très bien sans vous."
+        ],
+        "defeat": [
+          "Elle connaît chacun de vos coups, car elle était là quand vous les avez appris. Elle sait même lesquels il vous coûte de porter. À un moment, vous hésitez, comme vous avez toujours hésité ; elle non, et c'est fait, de vos propres mains et sans la moindre haine. Elle vous retient même dans votre chute et vous allonge dans la neige. « Voilà, dit votre voix. C'était le dernier. Tu peux te reposer. »",
+          "Elle prend votre arme, vos bottes, votre nom. Drillemont, qui s'est égosillé, voit le Guerrier de la Lumière se relever, rend grâce à la Conquérante et jette un manteau sur ces épaules-là. « Et ça, qui est-ce ? » demande quelqu'un en vous montrant du doigt. « Personne, répond l'autre vous. Un chevalier noir qui n'a pas eu de chance. Avant, je leur parlais. » Des soldats vous soulèvent par les bras et les jambes, et vous déposent parmi ceux que nul ne réclame.",
+          "Le pire, c'est qu'elle plaît. Elle vient aux fêtes. Elle rit davantage. Elle dit non, avec un sourire, quand un marchand fond en larmes sur un quai, et on se met à la respecter. Alphinaud trouve que vous avez rarement eu si bonne mine. Personne ne remarque rien. Vous attendez que l'un d'eux s'arrête au milieu d'une phrase et regarde mieux. Vous attendez longtemps. Vous pensiez qu'ils sauraient.",
+          "Un printemps, elle boucle son sac et s'en va par-delà les montagnes, sans un mot, parce qu'elle en avait toujours eu envie. Une semaine plus tard, on invoque le primordial suivant. On sonne pour vous, on envoie des cavaliers, on s'étonne. Dans le cimetière des pauvres, au pied du mur, la neige a glissé de votre visage. Un jeune inconnu à l'armure cabossée s'assied à côté de vous, parce que l'endroit est calme, et commence à vous conter ses peines. Et sans pouvoir vous en empêcher, vous vous mettez à répondre."
+        ],
+        "title": "Personne n'a rien vu",
+        "reason": "Votre ombre a pris votre place, et vos amis la trouvent bien mieux"
+      },
+      "zh": {
+        "background": [
+          "有人告了你一状。白云崖前哨的人说，看见光之战士在雪地里跟一具尸体说话，说得很认真，说了很久，还停下来等对方答话。德里耶蒙想听听你的说法。你本想解释弗雷的事。可就在你寻找字句的时候，你忽然明白了，一直以来给你答案的到底是谁：那个总能看穿你在想什么，再替你大声说出来的朋友。",
+          "如今，借来的那张脸已经摘下，用不着了。雪地上，站在你对面的那个人，穿着你的铠甲，带着你的伤疤，连站姿都和你一模一样。你的影子累了。所有人的箱子都是它扛的，所有人的死者都是它埋的，却从来没有人问过它一句。它想和你一起离开，去一个谁也不认识你们的地方。它说，要是你不肯走，它一个人也能过得很好。"
+        ],
+        "defeat": [
+          "你的每一招它都清楚，因为你学会的时候它也在场。它甚至清楚哪一招会让你自己心疼。到了某一刻，你犹豫了，就像你一向会犹豫的那样，而它没有，事情就这么结束了，用的是你自己的手，不带一点恨意。它还接住了倒下的你，把你轻轻放在雪地上。“好了，”你的声音说，“这是最后一个了。你可以歇着了。”",
+          "它拿走了你的武器、你的靴子、你的名字。喊哑了嗓子的德里耶蒙看见光之战士站了起来，连声感谢战争神，把斗篷披在那副肩膀上。“那这个呢？”有人指着你问。“谁也不是，”另一个你说，“一个不走运的暗黑骑士罢了。我以前常跟他们说话。”士兵们抬起你的手脚，把你和那些无人认领的摆在了一起。",
+          "最难受的是，大家都喜欢它。它会去赴宴，笑得也比从前多。商人在码头上哭哭啼啼，它微笑着说不行，人们反倒开始敬重它了。阿尔菲诺说，很少见你气色这么好。没有一个人发觉任何异样。你等着他们当中有谁话说到一半忽然停住，再仔细看一眼。你等了很久很久。你原以为，他们会认得出来的。",
+          "有一年春天，它捆好行囊，翻过群山走了，跟谁也没说，因为它一直就想这么做。一个星期后，又有一尊蛮神被召唤出来。人们为你敲钟，派快马去找你，百思不得其解。城墙外的乱葬岗上，雪从你脸上滑落下来。一个盔甲破旧的陌生青年觉得这里安静，便在你身边坐下，说起了自己的烦恼。而你身不由己地，开始回答他。"
+        ],
+        "title": "没有人发现",
+        "reason": "影子顶替你活了下去，朋友们都觉得，你比从前好相处多了"
+      }
+    }
+  },
+  {
+    "battles": [117],
+    "note": "Blood on the Sands (machinist quest) - the Thing from the Deep at Bloodshore",
+    "text": {
+      "en": {
+        "background": [
+          "The tourney is drawing near, and Stephanivien's machinists have one weakness: as soon as a knight is close enough to strike, they are lost. So Rostnsthal has devised an exercise. He has put a box of something dreadful, red and dripping in the middle of the beach at Bloodshore, right beside the holiday guests of Costa del Sol, and everything that has a nose and claws is to come and fetch it. You are to see to it that nothing arrives.",
+          "The snippers came, then the jellies, then more snippers. Joye shot slowly today, her mind was elsewhere. You held the line, the box is untouched, and Rostnsthal has just declared the day over. He is already taking off his boots. But blood travels a long way in the water. Out beyond the bathing floats a ridge has risen from the sea, dark and as long as a street, and it is moving toward the box, and you are standing in front of it."
+        ],
+        "defeat": [
+          "“Reload!” yells Rostnsthal, and you do, and there is nothing left to reload with. The Thing from the Deep comes up the beach on its belly like a wave that has forgotten how to go back. It goes round you once, twice, and draws tight, and squeezes out a sort of whistling noise you did not know you could make. Then it discovers that you are not from the box, and unrolls with a jerk, and you spin away across the sand like a top.",
+          "You come to rest head first, right up to the waist, near the third row of parasols. The serpent eats the box, the exercise plan and Stephanivien's picnic, and departs, satisfied. After it come the crabs. They are disappointed that nothing is left. They take your buckles and your gloves instead and carry them in a long procession past the deck chairs, claws aloft, and the guests applaud and ask at what time this takes place tomorrow.",
+          "Nobody pulls you out. They think you are part of the decorations. Children have discovered that two legs make excellent towers, pile wet sand around them, and crown each with a shell; by evening it is quite a castle, with a moat, and a bucket on your left boot for a flag. A gentleman from Ul'dah has his portrait painted in front of it. “Charming,” says his wife. “One can almost believe it twitched.”",
+          "Meanwhile there is blood in the water from the bathing floats, for the thing has learned what lies to be had on this shore. By the end of the week Costa del Sol is nailed up. Stephanivien enters the tourney without you and with a Joye who no longer looks up, and House Haillenarte is out in the first charge. As for the castle, the tide takes it. It does so politely, from the bottom up, starting with the moat, and leaves the towers until the last."
+        ],
+        "title": "A Castle with Two Towers",
+        "reason": "The serpent drilled you into the beach, and children built a castle on you"
+      },
+      "ja": {
+        "background": [
+          "模擬戦が近い。ステファニヴィアンの機工士たちには弱点がひとつあった。騎士に間合いへ入られたら、もうどうにもならないのだ。そこでロスティンスタルが訓練を考えた。赤くて滴る、ひどい代物の詰まった箱を、ブラッドショアの砂浜の真ん中に置く。行楽客で賑わうコスタ・デル・ソルの、すぐ隣にだ。鼻と鋏のあるものなら何でも寄ってくる。あなたの役目は、何ひとつ箱まで行かせないことだ。",
+          "蟹が来て、海月が来て、また蟹が来た。今日のジョイは撃つのが遅い。心がどこかよそにある。それでも守りきり、箱は無傷で、ロスティンスタルは訓練の終わりを告げた。もう靴まで脱ぎかけている。だが、血の匂いは水の中を遠くまで届くものだ。遊泳客の浮き台の向こうで、海から黒い背が盛り上がった。通りひとつぶんもある長さで、箱に向かって動いてくる。その手前に、あなたが立っている。"
+        ],
+        "defeat": [
+          "「弾込めろ！」とロスティンスタルが怒鳴り、込めようとして、もう一発もないことに気づく。深海の怪物は、引き方を忘れた波のように腹で浜を上がってきた。あなたの周りを一周、二周、そしてぎゅっと締まる。自分に出せるとは知らなかった笛のような音が、口から漏れた。そこで向こうは、箱の中身ではないと気づいたらしい。勢いよく体をほどき、あなたは独楽のように砂の上を回っていった。",
+          "止まったのは三列目の日傘のそばで、頭から腰まで砂に刺さっていた。大海蛇は箱と、訓練の計画書と、ステファニヴィアンの弁当を平らげ、満足して帰っていく。入れ替わりに蟹が来て、何も残っていないのでがっかりした。代わりに留め金と手袋をもらい受け、鋏を高々と掲げて寝椅子の前を延々と行進していく。客たちは拍手を送り、明日は何時からですか、と尋ねた。",
+          "引き抜いてくれる者はいない。飾りの一部だと思われているのだ。二本の足は塔にちょうどいい、と子供たちが気づき、濡れた砂を盛り上げて、てっぺんに貝殻を載せた。夕方には堀までついた立派な城になり、左の靴には旗の代わりに桶が被せてある。ウルダハの紳士がその前で肖像画を描かせた。「素敵だこと」と奥方が言う。「いま、ぴくっとしたような気がするわ」",
+          "その頃、浮き台のあたりの海には血が混じり始めていた。この岸に何があるか、あれは覚えてしまったのだ。週末までに、コスタ・デル・ソルの窓には板が打ちつけられた。ステファニヴィアンは、あなた抜きで、そしてもう顔を上げないジョイを連れて模擬戦に臨み、アインハルト家は最初の突撃で敗退した。城のほうは、潮が引き取ってくれた。堀から始めて礼儀正しく少しずつ。塔は、最後まで残しておいて。"
+        ],
+        "title": "塔が二本ある砂の城",
+        "reason": "海蛇に頭から砂浜へ刺され、突き出た足を子供が城に仕立てた"
+      },
+      "de": {
+        "background": [
+          "Das Turnier rückt näher, und Stephaniviens Maschinisten haben eine Schwäche: Sobald ein Ritter nah genug zum Zuschlagen ist, sind sie verloren. Also hat Rostnsthal sich eine Übung ausgedacht. Mitten auf den Strand, gleich neben den Feriengästen der Sonnenküste, hat er eine Kiste mit etwas Grässlichem gestellt, rot und triefend, und alles, was Nase und Scheren hat, soll kommen und sie holen. Du sollst dafür sorgen, dass nichts ankommt.",
+          "Es kamen die Krabben, dann die Quallen, dann wieder Krabben. Joye schoss heute langsam, sie war mit den Gedanken woanders. Ihr habt die Stellung gehalten, die Kiste ist unberührt, und Rostnsthal hat die Übung soeben für beendet erklärt. Er zieht sich schon die Stiefel aus. Doch Blut kommt im Wasser weit herum. Draußen hinter den Badeflößen hat sich ein Rücken aus dem Meer gehoben, dunkel und lang wie eine Straße. Er bewegt sich auf die Kiste zu, und davor stehst du."
+        ],
+        "defeat": [
+          "„Nachladen!“, brüllt Rostnsthal, und das würdest du gern, nur ist nichts mehr da. Das Ding aus der Tiefe kommt auf dem Bauch den Strand herauf wie eine Welle, die vergessen hat, wie man zurückläuft. Es legt sich einmal um dich, zweimal, zieht sich zusammen und presst einen Pfeifton aus dir heraus, von dem du gar nicht wusstest, dass du ihn kannst. Dann merkt es, dass du nicht aus der Kiste stammst, rollt sich mit einem Ruck auf, und du kreiselst davon wie ein Brummkreisel.",
+          "Kopfüber kommst du zum Stehen, bis zur Hüfte im Sand, neben der dritten Reihe Sonnenschirme. Die Schlange frisst die Kiste, den Übungsplan und Stephaniviens Picknick und zieht zufrieden ab. Nach ihr kommen die Krabben. Sie sind enttäuscht, dass nichts übrig ist. Stattdessen nehmen sie deine Schnallen und Handschuhe und tragen sie in langer Prozession an den Liegestühlen vorbei, die Scheren hoch erhoben. Die Gäste klatschen und fragen, um wie viel Uhr das morgen stattfindet.",
+          "Keiner zieht dich heraus. Man hält dich für einen Teil der Dekoration. Kinder haben entdeckt, dass zwei Beine ganz hervorragende Türme abgeben. Sie klopfen nassen Sand darum fest und setzen auf jeden eine Muschel, und am Abend ist es eine richtige Burg, mit Graben und einem Eimer auf deinem linken Stiefel als Fahne. Ein Herr aus Ul'dah lässt sich davor malen. „Entzückend“, sagt seine Frau. „Man könnte meinen, es hätte gezuckt.“",
+          "Derweil färbt sich bei den Badeflößen das Wasser, denn das Ding weiß nun, was es an dieser Küste zu holen gibt. Ende der Woche sind die Läden der Sonnenküste vernagelt. Stephanivien tritt ohne dich zum Turnier an, mit einer Joye, die nicht mehr aufblickt, und das Haus Haillenarte scheidet beim ersten Ansturm aus. Die Burg aber holt sich die Flut. Sie tut es höflich, von unten nach oben, erst den Graben, und die Türme hebt sie sich bis zuletzt auf."
+        ],
+        "title": "Burg mit zwei Türmen",
+        "reason": "Die Seeschlange bohrte dich in den Strand, Kinder bauten eine Burg drum"
+      },
+      "fr": {
+        "background": [
+          "Le tournoi approche, et les machinistes de Stephanivien ont une faiblesse : dès qu'un chevalier est assez près pour frapper, ils sont perdus. Rostnsthal a donc imaginé un exercice. Au milieu de la plage des Rives sanglantes, juste à côté des vacanciers de Costa del Sol, il a posé une caisse remplie de quelque chose d'affreux, de rouge et de dégoulinant, et tout ce qui a un nez et des pinces est censé venir la chercher. À vous de faire en sorte que rien n'arrive.",
+          "Les crabes sont venus, puis les méduses, puis d'autres crabes. Joye tirait lentement aujourd'hui, l'esprit ailleurs. Vous avez tenu, la caisse est intacte, et Rostnsthal vient de déclarer la journée terminée. Il retire déjà ses bottes. Mais le sang voyage loin dans l'eau. Derrière les pontons de baignade, une échine est sortie de la mer, sombre et longue comme une rue. Elle se dirige vers la caisse, et devant la caisse, il y a vous."
+        ],
+        "defeat": [
+          "« Rechargez ! » hurle Rostnsthal. Vous voudriez bien, mais il ne reste rien. La créature des profondeurs remonte la plage sur le ventre, comme une vague qui aurait oublié comment on se retire. Elle fait un tour autour de vous, puis deux, se resserre et vous arrache une sorte de sifflement dont vous ne vous saviez pas capable. Puis elle s'aperçoit que vous ne venez pas de la caisse, se déroule d'un coup sec, et vous partez sur le sable en tournant comme une toupie.",
+          "Vous vous arrêtez la tête en bas, dans le sable jusqu'à la taille, près du troisième rang de parasols. Le serpent mange la caisse, le plan d'exercice et le pique-nique de Stephanivien, et s'en va satisfait. Après lui viennent les crabes. Ils sont déçus qu'il ne reste rien. Ils prennent donc vos boucles et vos gants et les portent en longue procession devant les chaises longues, pinces en l'air. Les vacanciers applaudissent et demandent à quelle heure cela recommence demain.",
+          "Personne ne vous déterre. On vous croit là pour le décor. Des enfants ont découvert que deux jambes font d'excellentes tours ; ils tassent du sable mouillé autour et coiffent chacune d'un coquillage. Le soir, c'est un vrai château, avec des douves et un seau sur votre botte gauche en guise de drapeau. Un monsieur d'Ul'dah se fait peindre devant. « Ravissant, dit sa femme. On jurerait que ça a bougé. »",
+          "Pendant ce temps, l'eau rougit autour des pontons, car la créature sait désormais ce qu'on trouve sur ce rivage. À la fin de la semaine, Costa del Sol a cloué ses volets. Stephanivien se présente au tournoi sans vous, avec une Joye qui ne lève plus les yeux, et la maison Haillenarte est éliminée à la première charge. Quant au château, la marée l'emporte. Elle le fait poliment, de bas en haut, en commençant par les douves, et garde les tours pour la fin."
+        ],
+        "title": "Le château aux deux tours",
+        "reason": "Le serpent vous a vissé dans la plage, les enfants ont bâti autour"
+      },
+      "zh": {
+        "background": [
+          "模拟战的日子快到了，可斯特凡尼维安的机工士们有个弱点：一旦让骑士近了身，他们就完了。于是罗斯特恩斯塔尔想出了一套训练法。他在鲜血滨的沙滩正中央放了一只箱子，里头的东西又红又黏，还往下滴，旁边就是太阳海岸的度假客。凡是长着鼻子和钳子的，都会跑来抢。而你要做的，就是一只都别让它们靠近。",
+          "先来的是螃蟹，接着是水母，然后又是螃蟹。乔伊今天开枪很慢，心思不知飞到哪儿去了。你们总算守住了，箱子完好无损，罗斯特恩斯塔尔刚刚宣布收工，连靴子都脱了一半。可血腥味在水里能传得很远。浴场的浮台外面，海里隆起了一道脊背，黑黝黝的，足有一条街那么长，正朝箱子游过来。而箱子前面，站着你。"
+        ],
+        "defeat": [
+          "“装弹！”罗斯特恩斯塔尔大吼。你也想装，只是已经没有东西可装了。深海的怪物贴着肚皮涌上沙滩，像一道忘了怎么退回去的浪。它绕着你缠了一圈，又一圈，然后一收，从你身体里挤出一声哨音，你从不知道自己还能发出这种声音。随后它发现你不是箱子里的东西，猛地一抖松开身子，你便像只陀螺似的，在沙滩上转着圈飞了出去。",
+          "等停下来，你已经头朝下栽进沙里，一直埋到腰，就在第三排遮阳伞旁边。海蛇吃掉了箱子，吃掉了训练计划书，还有斯特凡尼维安的野餐，心满意足地走了。后面跟来的螃蟹见什么也没剩下，很是失望，便拿走了你的扣环和手套，高举着钳子，排成长队从躺椅前列队走过。度假客们纷纷鼓掌，还打听明天几点开始。",
+          "没有人把你拔出来，大家都以为你是布景的一部分。孩子们发现，两条腿正好可以当塔楼，就往上面拍湿沙子，顶上各放一只贝壳。到了傍晚，已经是一座像模像样的城堡了，有护城河，你左脚的靴子上还扣着个小桶，算是旗子。一位乌尔达哈来的先生请人在前面给自己画像。“真可爱，”他夫人说，“刚才好像还动了一下呢。”",
+          "与此同时，浮台那边的海水开始发红，因为那东西已经知道，这片海岸上有什么好吃的了。不到周末，太阳海岸家家户户的窗子都钉上了木板。斯特凡尼维安没有了你，带着再也不肯抬头的乔伊去参加模拟战，艾因哈特家在第一轮冲锋里就出了局。至于那座城堡，潮水把它收走了，收得很有礼貌，从护城河开始，一点一点往上，把两座塔楼留到了最后。"
+        ],
+        "title": "有两座塔楼的沙堡",
+        "reason": "海蛇把你倒栽进沙滩，孩子们用你露出来的腿堆了座城堡"
+      }
+    }
+  },
+  {
+    "battles": [119],
+    "note": "Spearheading Initiatives (astrologian quest) - false Temple Knights, Leveva",
+    "text": {
+      "en": {
+        "background": [
+          "They came to Camp Dragonhead in full Temple Knight regalia, with a warrant, and accused Leveva of having attacked an astrologian in Rathefrost, the same one she had rescued there. Leveva went with them quite willingly. She had reasons of her own. Only when they were out of sight did Quimperain strike his brow: he knew the face under one of those helmets. It belonged to the victim.",
+          "Since then the three of you have been creeping after them through the snow of the central highlands, you and Quimperain in silence, Jannequinard less so. Beyond the last ridge waits an airship, and beside it a thaumaturge from Sharlayan, who wants Leveva alive and everybody else dead. Once it has taken off, no one will ever see her again. The false knights are drawing steel. They wear the blue very well. From a distance, nobody could tell the difference."
+        ],
+        "defeat": [
+          "Nobody can tell the difference up close, either. You spare one because he shouts “In the name of the Holy See!”, and the old reflex makes you lower your weapon; it is the lancer who makes use of that. Then you are lying on your back, and the sky above you is full of propellers. Leveva calls down something to you, very loud and very precise, presumably how you should have done it. You cannot hear it. It is the last lesson.",
+          "The leader remains behind with two men to tidy up. He is a craftsman in his way. He unstraps his own armor, gives it a wipe, and puts it on you, piece after piece, the blue tabard, the winged helm, down to the warrant, which he tucks into your belt with the seal facing outward. Then he dresses in your things, smears a little blood on his forehead, stumbles into Camp Dragonhead, and gasps that he has killed one of them.",
+          "They fetch you that same evening. All of Dragonhead turns out. “So that's what the swine looks like,” say soldiers who shared their soup with you yesterday, and tear the insignia from your shoulders, and each of them spits. Your rescuer is given a medal, and a seat by the fire. You are laid across the gate, so that the patrols may wipe their boots, and on the third day somebody at last thinks to bury you, out on the heap, face down, as befits impostors.",
+          "Jannequinard could have told them, if he had gotten back. The letter with Forlemort's signature lies in a pocket the man is now wearing. No one in Ishgard will ever again ask who it was that came from Sharlayan and for what. In the summer a collection is taken up, and the brave adventurer gets a statue by the road. It bears your name, and his face. He comes by once a year and lays some flowers down."
+        ],
+        "title": "Buried as the Enemy",
+        "reason": "He swapped armor with you; they spat on you and gave him the medal"
+      },
+      "ja": {
+        "background": [
+          "彼らは神殿騎士の正装に身を固め、令状を携えて、キャンプ・ドラゴンヘッドに現れた。罪状は、早霜峠で占星術師を襲ったこと。レヴェヴァが助けたはずの、あの娘を、だ。レヴェヴァはおとなしくついていった。考えがあってのことらしい。一行の姿が消えてから、カンプランが額を打つ。兜のひとつの下に、知った顔があった。被害者本人の顔が。",
+          "それから三人で、中央高地の雪の中を尾けてきた。あなたとカンプランは息を殺して。ジャンヌキナルは、それなりに。最後の尾根の向こうには飛空艇が待ち、その傍らにはシャーレアンの呪術士がいる。レヴェヴァは生け捕り、ほかは皆殺しというのが彼の注文だ。艇が浮かべば、彼女の姿を見る者は二度とない。偽の騎士たちが剣を抜く。青の似合う連中だ。遠目には、本物と見分けがつくまい。"
+        ],
+        "defeat": [
+          "近くで見ても、見分けはつかなかった。「教皇庁の名において！」と叫ばれ、あなたは昔からの癖で、つい武器を下ろしてしまう。それを逃さなかったのは槍騎兵だった。気づけば仰向けに倒れ、頭上の空で推進翼が回っている。レヴェヴァがこちらへ何か叫んでいた。とても大きな声で、とても的確に。おそらく、どうすべきだったかを。聞こえなかった。それが最後の講義になった。",
+          "頭目は後始末のため、ふたりを連れて残った。仕事の丁寧な男だった。自分の鎧を外し、ひと拭きして、一枚ずつあなたに着せていく。青い陣羽織、翼飾りの兜、そして最後に令状を、印章が表に来るよう帯へ挟む。それから彼はあなたの装備を身につけ、額に少し血を塗り、よろめきながらドラゴンヘッドに駆け込んで、息も絶え絶えに告げた。ひとり、討ち取った、と。",
+          "あなたはその日の夕方に運び込まれた。砦じゅうの者が見に出てくる。「これがその外道の面か」。昨日あなたと汁物を分け合った兵たちが、肩の徽章をむしり取り、ひとりずつ唾を吐いていった。彼のほうは勲章と、火のそばの席をもらった。巡回の兵が長靴を拭えるようにと、あなたは門の敷居に渡して置かれ、三日目に誰かがようやく埋めることを思いつく。塵捨て場の脇に、偽者にふさわしく、顔を下にして。",
+          "ジャンヌキナルなら話せただろう。戻ってさえいれば。フォルルモルの署名がある手紙は、あの男がいま着ている服の隠しの中だ。誰が何のためにシャーレアンから来たのか、イシュガルドで問う者はもういない。夏になると寄付が募られ、勇敢な冒険者の像が街道に建った。刻まれたのはあなたの名で、顔は彼だ。男は年に一度立ち寄り、花を手向けていく。"
+        ],
+        "title": "敵として葬られて",
+        "reason": "鎧を取り替えられ、あなたは唾を吐かれ、偽者は勲章をもらった"
+      },
+      "de": {
+        "background": [
+          "Sie kamen in vollem Ornat der Tempelritter nach Camp Drachenkopf, mit Haftbefehl, und beschuldigten Leveva, bei Früher Frost eine Astrologin überfallen zu haben, und zwar genau die, die sie dort gerettet hatte. Leveva ging ohne Widerstand mit. Sie hatte ihre Gründe. Erst als sie außer Sicht waren, schlug sich Quimperain an die Stirn: Unter einem der Helme hatte er ein Gesicht erkannt. Es gehörte dem Opfer.",
+          "Seitdem schleicht ihr zu dritt durch den Schnee des Hochlands hinter ihnen her, du und Quimperain lautlos, Jannequinard weniger. Hinter dem letzten Kamm wartet ein Luftschiff und daneben ein Thaumaturg aus Sharlayan, der Leveva lebend haben will und alle anderen tot. Hebt es ab, sieht sie niemand jemals wieder. Die falschen Ritter ziehen blank. Das Blau steht ihnen ausgezeichnet. Aus der Ferne würde niemand den Unterschied bemerken."
+        ],
+        "defeat": [
+          "Aus der Nähe auch nicht. Einer brüllt „Im Namen des Heiligen Stuhls!“, und aus alter Gewohnheit lässt du die Waffe sinken. Der Bannerherr weiß damit etwas anzufangen. Dann liegst du auf dem Rücken, und der Himmel über dir ist voller Propeller. Leveva ruft dir etwas zu, sehr laut und sehr präzise, vermutlich, wie du es hättest machen müssen. Du verstehst es nicht. Es war die letzte Lektion.",
+          "Der Anführer bleibt mit zwei Leuten zurück, um aufzuräumen. Auf seine Art ist er ein Könner. Er schnallt die eigene Rüstung ab, wischt einmal darüber und legt sie dir an, Stück für Stück, den blauen Waffenrock, den geflügelten Helm und zuletzt den Haftbefehl, den er dir mit dem Siegel nach außen in den Gürtel steckt. Dann zieht er deine Sachen an, schmiert sich etwas Blut auf die Stirn, taumelt ins Camp Drachenkopf und keucht, einen von ihnen habe er erwischt.",
+          "Noch am selben Abend holt man dich. Das ganze Lager läuft zusammen. „So sieht das Schwein also aus“, sagen Soldaten, die gestern noch ihre Suppe mit dir geteilt haben, reißen dir die Abzeichen von den Schultern, und jeder spuckt einmal aus. Er bekommt einen Orden und einen Platz am Feuer. Dich legt man quer vor das Tor, damit sich die Patrouillen die Stiefel abputzen können, und am dritten Tag denkt endlich jemand daran, dich zu verscharren, draußen beim Abfall, mit dem Gesicht nach unten, wie es sich für Betrüger gehört.",
+          "Jannequinard hätte es ihnen sagen können, wäre er denn zurückgekommen. Der Brief mit Forlemorts Unterschrift steckt in einer Tasche, die jetzt dieser Mann trägt. In Ishgard wird nie mehr jemand fragen, wer da aus Sharlayan kam und wozu. Im Sommer sammelt man Geld, und an der Straße wird ein Denkmal für besondere Tapferkeit errichtet. Es trägt deinen Namen und sein Gesicht. Einmal im Jahr kommt er vorbei und legt ein paar Blumen hin."
+        ],
+        "title": "Begraben als Feind",
+        "reason": "Er tauschte mit dir die Rüstung: dir galt die Spucke, ihm der Orden"
+      },
+      "fr": {
+        "background": [
+          "Ils se sont présentés au camp de la Tête du dragon en grande tenue de templiers, munis d'un mandat, et ont accusé Leveva d'avoir agressé une astromancienne à Hâtegel, celle-là même qu'elle y avait secourue. Leveva les a suivis sans résister. Elle avait ses raisons. Ils étaient déjà hors de vue quand Quimperain s'est frappé le front : il avait reconnu un visage sous l'un des casques. C'était celui de la victime.",
+          "Depuis, vous les filez à trois dans la neige des hautes terres, Quimperain et vous en silence, Jannequinard un peu moins. Derrière la dernière crête attend un aéronef, et à côté, un occultiste de Sharlayan, qui veut Leveva vivante et tous les autres morts. Une fois l'appareil en l'air, nul ne la reverra jamais. Les faux chevaliers dégainent. Le bleu leur va à ravir. De loin, personne ne ferait la différence."
+        ],
+        "defeat": [
+          "De près non plus. L'un d'eux crie « Au nom du Saint-Siège ! » et, par vieille habitude, vous baissez votre arme ; le lancier en fait bon usage. Vous voilà sur le dos, et le ciel au-dessus de vous est plein d'hélices. Leveva vous crie quelque chose, très fort et très précisément, sans doute la manière dont il fallait s'y prendre. Vous n'entendez pas. C'était la dernière leçon.",
+          "Le chef reste en arrière avec deux hommes, pour ranger. C'est un artisan, à sa façon. Il déboucle sa propre armure, y passe un coup de chiffon et vous la met pièce par pièce, le tabard bleu, le casque ailé, et pour finir le mandat, qu'il glisse dans votre ceinture, le sceau bien en vue. Puis il enfile vos affaires, se barbouille le front d'un peu de sang, entre en titubant au camp et souffle qu'il a réussi à en abattre un.",
+          "On vous ramène le soir même. Tout le camp accourt. « Voilà donc la tête de l'ordure », disent des soldats qui partageaient hier leur soupe avec vous ; ils arrachent les insignes de vos épaules, et chacun crache. Lui reçoit une médaille et une place près du feu. Vous, on vous couche en travers de la porte pour que les patrouilles s'essuient les bottes, et le troisième jour, quelqu'un pense enfin à vous enterrer, du côté des ordures, face contre terre, comme il sied aux imposteurs.",
+          "Jannequinard aurait pu tout leur dire, s'il était revenu. La lettre signée de Forlemort est dans une poche que cet homme porte à présent. Plus personne à Ishgard ne demandera qui est venu de Sharlayan, ni pourquoi. L'été, on fait une collecte et l'on dresse au bord de la route une statue à la bravoure. Elle porte votre nom et son visage. Il passe une fois l'an y déposer quelques fleurs."
+        ],
+        "title": "Aux ordures, en ennemi",
+        "reason": "Il a échangé vos armures : à vous les crachats, à lui la médaille"
+      },
+      "zh": {
+        "background": [
+          "他们穿着全套神殿骑士的礼装，带着逮捕令来到巨龙首营地，指控蕾薇瓦在早霜顶袭击了一名占星术士，而那正是她亲手救下的姑娘。蕾薇瓦二话不说就跟他们走了，她自有她的道理。等那些人走得没了影，坎佩兰才一拍脑门：有一顶头盔底下的脸他认识。那就是“被害人”本人。",
+          "从那时起，你们三个就在中央高地的雪地里一路尾随，你和坎佩兰悄无声息，雅内基纳尔则未必。最后一道山脊后面停着飞空艇，旁边站着一个萨雷安来的咒术师，他要活的蕾薇瓦，其他人一概要死的。飞空艇一旦升空，就再也没有人能见到她了。假骑士们拔出了武器。那身蓝色他们穿着倒很合身，远远看去，谁也分不出真假。"
+        ],
+        "defeat": [
+          "凑近了看，也分不出来。有人大喊一声“以教皇厅之名！”，你出于老习惯，不由自主地把武器放低了，枪骑兵便没跟你客气。接着你仰面躺在地上，头顶的天空里满是螺旋桨。蕾薇瓦冲着你喊了些什么，声音很大，而且条理分明，大概是在讲你刚才应该怎么做。你没有听清。那就是最后一课了。",
+          "头目带着两个人留下来善后。他也算是个讲究的手艺人。他解下自己的铠甲，擦了擦，一件一件地给你穿上，蓝色的罩袍，带翅膀的头盔，最后是那张逮捕令，他把它掖进你的腰带，特意让印章朝外。然后他换上你的装备，往额头上抹了点血，跌跌撞撞地冲进巨龙首营地，上气不接下气地说：我干掉了他们一个。",
+          "当天傍晚，你就被抬了回来。整个营地的人都跑出来看。“原来这畜生长这副德行。”昨天还和你分着喝汤的士兵们这样说着，扯掉你肩上的徽章，一人啐了一口。他得了一枚勋章，还有火炉边的座位。你则被横放在营门口，好让巡逻的人蹭蹭靴子。到了第三天，总算有人想起来该把你埋了，就埋在垃圾堆旁边，脸朝下，冒牌货就该这么埋。",
+          "雅内基纳尔本来可以告诉他们真相，要是他回得来的话。那封有福勒莫尔签名的信，正揣在那人如今穿着的衣兜里。在伊修加德，再也不会有人追问，从萨雷安来的是谁，又是为了什么。到了夏天，大家凑了笔钱，在大路边给那位勇敢的冒险者立了座雕像。刻的是你的名字，雕的是他的脸。他每年都来一趟，放上几枝花。"
+        ],
+        "title": "当成敌人埋了",
+        "reason": "他跟你换了铠甲，于是你挨了唾沫，冒牌货领了勋章"
+      }
+    }
+  },
+  {
+    "battles": [129],
+    "note": "The Power of a Tourney (machinist quest) - Hardheel Marcheterre and Rochedalaix",
+    "text": {
+      "en": {
+        "background": [
+          "It is only a tourney. The weapons are blunted, the healers stand ready, and whoever tears down the other side's standard has won. But half the Holy See has driven out to Camp Dragonhead to see it, and all of them know what is being decided: whether a commoner with a firearm may stand on the same field as a knight. For Dzemael and Durendaire the idea is an insult. Lord Tedalgrinche has already composed his remarks.",
+          "Stephanivien's plan is a good one. Joye attacks, he himself holds the black standard, Celestaux lies hidden near the crimson one, and you go wherever there is a fire. You have the mortar, too, and shall give the signal as soon as the enemy captain leaves his camp. Hardheel Marcheterre is guarding it at present. He has never yet been moved from a spot on which he had decided to stand. It is said that at home he sleeps that way."
+        ],
+        "defeat": [
+          "You give the signal too early. The flare goes up, beautiful and green, Celestaux leaps out of his bush, and Marcheterre has not left at all. “A flanking maneuver,” he observes. “How sweet.” He deals with Celestaux and then with you, without taking a single step, and that is what the people in the stands will describe later on. You run into his shield four times. After the fourth he says quite kindly that you may stop now.",
+          "Nobody has died, and the surgeon puts a cold cloth on your head and says you need only rest. So it is an unfortunate misunderstanding that the stretcher is set down in the kitchen tent. House Dzemael is giving a victory banquet. The cooks are from Ul'dah and do not know anybody here. When you come to yourself again you are lying on an enormous silver platter, on a bed of cress, at the center of the table, with an apple in your mouth.",
+          "It is quiet for a moment. Then Lord Tedalgrinche puts down his fork. “Ah,” he says. “The machinists have been served.” You have never heard people laugh like that. A bishop has to be thumped on the back. You would like to get up with dignity, but there is a garnish, and you slip on it twice. Marcheterre alone does not laugh; he offers you his arm, and tells you, again quite kindly, that everybody begins somewhere.",
+          "At the far end sits Count Baurendouin, who came because his son had asked him to. He folds his napkin. He does not speak on the way home. On the next day the Skysteel Manufactory is let to a maker of candlesticks, and the dragons who come to Ishgard that winter find upon its walls the same lances as ever. But the dish has caught on. In good houses it is called Machinist in the Cress, and it is served cold."
+        ],
+        "title": "Served on a Bed of Cress",
+        "reason": "Beaten at the tourney, then carried in at the banquet, apple and all"
+      },
+      "ja": {
+        "background": [
+          "たかが模擬戦である。武器の刃は潰してあり、治癒師も控え、相手の旗を倒したほうが勝ちになる。だが、皇都の半分がキャンプ・ドラゴンヘッドまで馬車を連ねて見に来ていて、何が決まるのかは誰もが知っていた。銃を持った平民が、騎士と同じ戦場に立ってよいものかどうか。ゼーメル家とデュランデル家にとっては、考えること自体が侮辱だ。テダルグランシュ卿は、勝ったあとの皮肉をもう用意している。",
+          "ステファニヴィアンの作戦はよくできていた。ジョイが攻め、本人は黒の旗を守り、セレストは紅の旗の近くに潜む。あなたは火の手の上がったところへ駆けつける役だ。信号弾も任されている。敵の隊長が陣を離れた隙に打ち上げるのだ。いまは堅守のマルシュテールが、その陣に立っている。ここと決めた場所から動かされたことが、生まれてから一度もない。家では立ったまま眠る、という噂だ。"
+        ],
+        "defeat": [
+          "合図が早すぎた。信号弾が緑に美しく弾け、セレストが茂みから飛び出す。マルシュテールは、まだそこにいた。「側面からの奇襲か」と彼は言った。「可愛らしい」。セレストを片づけ、次にあなたを片づけ、その間、一歩も動かない。観客たちが後々まで語り草にするのは、そこだ。あなたは彼の盾に四回ぶつかった。四回目のあと、彼はごく穏やかに、もうやめていいのだよ、と言った。",
+          "死人は出ていない。治癒師は額に冷たい布を載せ、休めば治ると請け合った。だから担架が厨房の天幕に下ろされたのは、不幸な行き違いにすぎない。ゼーメル家は戦勝の宴を開いていた。料理人はウルダハから呼ばれ、ここの誰の顔も知らない。我に返ると、あなたは巨大な銀の皿の上、クレソンを敷き詰めた真ん中に、林檎を咥えて横たわっていた。食卓の、いちばんいい場所に。",
+          "一瞬、静まり返った。それからテダルグランシュ卿がフォークを置く。「おや」と彼は言った。「機工士が焼き上がったようだ」。人があんなふうに笑うのを、あなたは聞いたことがない。司教がひとり、背中を叩いてもらっている。威厳をもって立ち上がりたかったが、付け合わせで二度滑った。笑わなかったのはマルシュテールだけだ。腕を貸し、今度もごく穏やかに、誰にでも初めはあるものだ、と言ってくれた。",
+          "食卓の端には、息子に請われて足を運んだボランドゥアン伯爵が座っていた。彼は布巾を畳む。帰り道では、ひとことも口をきかなかった。翌日、スカイスチール機工房は燭台職人に貸し出される。その冬イシュガルドに来た竜たちは、城壁の上に、昔と少しも変わらない槍の列を見つけた。ただ、あの料理だけは流行した。名家では「機工士のクレソン添え」と呼ばれている。冷製である。"
+        ],
+        "title": "機工士のクレソン添え",
+        "reason": "模擬戦で惨敗し、祝宴の大皿に林檎を咥えて載せられた"
+      },
+      "de": {
+        "background": [
+          "Es ist ja nur ein Turnier. Die Waffen sind stumpf, die Heiler stehen bereit, und wer die Standarte der Gegenseite umreißt, hat gewonnen. Doch halb Ishgard ist nach Camp Drachenkopf hinausgefahren, um zuzusehen, und alle wissen, was hier entschieden wird: ob jemand aus dem Volk mit einer Feuerwaffe auf demselben Feld stehen darf wie ein Ritter. Für die Häuser Dzemael und Durendaire ist schon der Gedanke eine Beleidigung. Tedalgrinche hat seine Bemerkungen bereits vorbereitet.",
+          "Stephaniviens Plan ist gut. Joye greift an, er selbst hält die schwarze Standarte, Celestaux liegt bei der roten im Versteck, und du gehst dorthin, wo es brennt. Du hast auch den Signalmörser und sollst ihn abfeuern, sobald der feindliche Hauptmann sein Lager verlässt. Noch steht Marcheterre dort Wache. Von einem Fleck, auf dem er stehen wollte, hat ihn noch nie jemand wegbekommen. Zu Hause, heißt es, schläft er auch so."
+        ],
+        "defeat": [
+          "Du gibst das Signal zu früh. Die Leuchtkugel steigt auf, grün und wunderschön, Celestaux springt aus seinem Busch, und Marcheterre ist gar nicht weg. „Ein Flankenmanöver“, stellt er fest. „Wie reizend.“ Er erledigt erst Celestaux, dann dich, und macht dabei keinen einzigen Schritt. Davon werden die Leute auf den Rängen später erzählen. Viermal rennst du gegen seinen Schild. Nach dem vierten Mal sagt er sehr freundlich, du dürftest jetzt aufhören.",
+          "Niemand ist gestorben. Der Wundarzt legt dir ein kaltes Tuch auf die Stirn und sagt, du brauchst bloß Ruhe. Es ist also nur ein bedauerliches Missverständnis, dass man die Trage im Küchenzelt abstellt. Das Haus Dzemael gibt ein Siegesbankett. Die Köche sind aus Ul'dah und kennen hier keinen. Als du wieder zu dir kommst, liegst du auf einer riesigen Silberplatte, auf einem Bett aus Kresse, mitten auf der Tafel, und hast einen Apfel im Mund.",
+          "Einen Augenblick lang ist es still. Dann legt Tedalgrinche die Gabel hin. „Ah“, sagt er. „Die Maschinisten sind gar.“ So hast du noch nie Menschen lachen hören. Einem Bischof muss man auf den Rücken klopfen. Du möchtest gern mit Würde aufstehen, aber da ist die Garnitur, und du rutschst zweimal darauf aus. Nur Marcheterre lacht nicht. Er bietet dir den Arm und sagt, wieder sehr freundlich, jeder fange einmal klein an.",
+          "Ganz am Ende der Tafel sitzt Graf Baurendouin, der gekommen ist, weil sein Sohn ihn darum gebeten hatte. Er faltet seine Serviette zusammen. Auf dem Heimweg sagt er kein Wort. Am nächsten Tag wird die Himmelsstahl-Werkstätte an einen Hersteller von Kerzenleuchtern vermietet, und die Drachen, die in diesem Winter kommen, finden auf den Mauern dieselben Lanzen vor wie eh und je. Das Gericht aber hat sich durchgesetzt. In besseren Häusern heißt es „Maschinist im Kressebett“ und wird kalt serviert."
+        ],
+        "title": "Im Kressebett serviert",
+        "reason": "Erst Niederlage im Turnier, dann Hauptgang beim Bankett, mit Apfel"
+      },
+      "fr": {
+        "background": [
+          "Ce n'est qu'un tournoi. Les armes sont émoussées, les soigneurs se tiennent prêts, et qui abat l'étendard adverse a gagné. Mais la moitié d'Ishgard s'est déplacée jusqu'au camp de la Tête du dragon pour y assister, et chacun sait ce qui se décide : si un roturier muni d'une arme à feu peut se tenir sur le même champ qu'un chevalier. Pour les Dzemael et les Durendaire, l'idée même est une insulte. Le seigneur Tedalgrinche a déjà préparé ses bons mots.",
+          "Le plan de Stephanivien est bon. Joye attaque, lui-même garde l'étendard noir, Celestaux se cache près du rouge, et vous allez là où il y a le feu. Vous avez aussi le mortier, et vous donnerez le signal dès que le capitaine ennemi aura quitté son camp. Pour l'heure, c'est Marcheterre l'impénétrable qui le garde. Personne ne l'a jamais délogé d'un endroit où il avait décidé de se tenir. On dit que chez lui, il dort debout."
+        ],
+        "defeat": [
+          "Vous donnez le signal trop tôt. La fusée monte, verte et superbe, Celestaux bondit de son buisson, et Marcheterre n'est pas parti du tout. « Une manœuvre de flanc, constate-t-il. Comme c'est mignon. » Il règle le compte de Celestaux, puis le vôtre, sans faire un seul pas, et c'est cela que les tribunes raconteront. Quatre fois, vous foncez dans son bouclier. Après la quatrième, il vous dit très gentiment que vous pouvez arrêter.",
+          "Il n'y a pas mort d'homme. Le chirurgien vous pose un linge froid sur le front et prescrit du repos. C'est donc par un regrettable malentendu que la civière est déposée dans la tente des cuisines. La maison Dzemael donne un banquet pour fêter sa victoire. Les cuisiniers viennent d'Ul'dah et ne connaissent personne ici. Quand vous reprenez vos esprits, vous êtes sur un immense plat d'argent, sur un lit de cresson, au milieu de la table, une pomme dans la bouche.",
+          "Il y a un instant de silence. Puis le seigneur Tedalgrinche pose sa fourchette. « Ah, dit-il. Les machinistes sont cuits. » Jamais vous n'avez entendu des gens rire ainsi. Il faut taper dans le dos d'un évêque. Vous voudriez vous lever avec dignité, mais il y a la garniture, sur laquelle vous glissez deux fois. Seul Marcheterre ne rit pas. Il vous offre son bras et vous dit, toujours très gentiment, qu'il faut bien commencer quelque part.",
+          "Tout au bout de la table est assis le comte Baurendouin, venu parce que son fils l'en avait prié. Il plie sa serviette. Sur le chemin du retour, il ne dit pas un mot. Le lendemain, la manufacture de Cielacier est louée à un fabricant de chandeliers, et les dragons qui viennent cet hiver-là trouvent sur les remparts les mêmes lances que toujours. Le plat, en revanche, a fait fortune. Dans les bonnes maisons, on l'appelle « machiniste sur lit de cresson », et on le sert froid."
+        ],
+        "title": "Sur lit de cresson",
+        "reason": "Le tournoi perdu, on vous a servi au banquet, une pomme dans la bouche"
+      },
+      "zh": {
+        "background": [
+          "不过是一场模拟战而已。武器都没开刃，治疗师就在场边候着，谁先推倒对方的旗帜谁就赢。可半个皇都的人都坐着马车赶到巨龙首营地来看，而且人人心里有数，今天要见分晓的是什么：拿火枪的平民，到底配不配和骑士站在同一片战场上。对泽梅尔家和狄兰达尔家来说，光是有人这么想，就已经是侮辱了。提达尔格兰什连获胜后的俏皮话都准备好了。",
+          "斯特凡尼维安的计划很不错。乔伊主攻，他自己守住黑旗，塞莱斯特埋伏在红旗附近，哪里起火，你就往哪里去。信号炮也归你管，等敌方队长一离开营地，你就发信号。眼下守在那儿的是坚盾马尔什泰尔。凡是他决定要站的地方，从来没有人能让他挪动半步。据说他在家里睡觉也是站着的。"
+        ],
+        "defeat": [
+          "你的信号发早了。照明弹升上天，绿莹莹的，漂亮极了，塞莱斯特从灌木丛里跳出来，而马尔什泰尔根本就没走。“侧翼偷袭，”他评论道，“真可爱。”他收拾了塞莱斯特，又收拾了你，自始至终一步也没挪，看台上的人日后讲起来，讲的就是这一段。你往他的盾牌上撞了四回。第四回之后，他十分和气地对你说，可以了，不用再撞了。",
+          "谁也没死。医师在你额头上敷了块冷毛巾，说歇歇就好。所以担架被放进了厨房的帐篷，纯粹是一场令人遗憾的误会。泽梅尔家正在办庆功宴，厨师们是从乌尔达哈请来的，在这儿一个人也不认识。等你醒过神来，你正躺在一只巨大的银盘上，身下铺着一层水芹，摆在长桌正中央，嘴里还塞着一只苹果。",
+          "席间静了一瞬。然后提达尔格兰什放下叉子。“哦，”他说，“机工士这道菜，熟了。”你从没听过人笑成那样，有位主教还得让人帮着拍背。你很想体面地站起来，可底下有配菜，你滑倒了两回。唯独马尔什泰尔没有笑，他伸出胳膊扶了你一把，依旧十分和气地说，谁都是这么过来的。",
+          "长桌的末端坐着博朗杜安伯爵，他来，是因为儿子求他来看看。他把餐巾折好，回去的路上一句话也没说。第二天，天钢机工房租给了一个做烛台的。那年冬天，龙族飞到伊修加德，看见城墙上还是从前那一排长枪，一点也没变。倒是那道菜流行了起来，体面人家管它叫“机工士配水芹”，是一道冷盘。"
+        ],
+        "title": "机工士配水芹",
+        "reason": "模拟战输了个精光，还被当成主菜，叼着苹果端上了庆功宴"
+      }
+    }
+  }
+]

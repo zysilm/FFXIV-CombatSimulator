@@ -1,0 +1,158 @@
+[
+  {
+    "battles": [
+      2147549202
+    ],
+    "note": "Copperbell Mines (Hard), boss 1 - hecatoncheir mastermind on the bridge with darkfire and flambeau bombs; the miners' last knock was 'ON SCHEDULE. HELP HEC-'",
+    "text": {
+      "en": {
+        "background": [
+          "The last message from the engineers of Amajina & Sons came up the shaft in knocks on a pipe, the way miners talk through rock. It said that all was on schedule. It then said help, and the first syllable of a word that everyone in Copperbell knows. It said nothing after that, and the Stone Torches who insisted for days that nothing had happened have finally had to send for you.",
+          "The first giant you meet is not the largest, but it is the cleverest. The hecatoncheir mastermind stands at the end of a long wooden bridge across the shaft, with flames at its back and little round bombs waddling about its feet like ducklings. It has listened to the miners for a long time through the rock. It has learned how they talk to each other. And it has learned how people come when they think somebody needs help."
+        ],
+        "defeat": [
+          "It sets the bridge on fire behind you, and then in front, and the bombs toddle into the burning planks. You can kill a bomb. You cannot kill eight while the floor is going. The last one goes up right under your feet, and you come down, smoking, on what remains of the bridge, and the mastermind picks you up between two fingers and looks at you the way a fisherman looks at good bait.",
+          "It takes your helmet off and keeps it. A good, ringing helm, Ul'dahn make. Then it hangs you upside down beside the pipe, in the shaft, where the voices from above come down, and begins to knock. Your helmet on the pipe, very neatly, in the miners' code it has learned from listening: ON SCHEDULE. ALL WELL. SEND MORE HANDS.",
+          "And they send them. The Stone Torches are only too glad to hear that all is well. A relief crew comes down the ladders with lanterns and sandwiches, then a second, then the surveyors. Each finds you first, swinging gently beside the pipe, and has just time to recognize you before the bridge catches. The mastermind has learned a new word from the newcomers. When it knocks now, it adds: HURRY.",
+          "By the end of the month Amajina & Sons has lost forty men and still believes, on the evidence of the pipe, that its mine is in fine working order. Shares are up. Ul'dah drinks to the reopening of Copperbell. Deep below, the giants have stopped bothering to fight. They simply wait beside the bridge, and every now and then, from the shaft, there comes the sound of your helmet, cheerfully reporting that all is well."
+        ],
+        "title": "All Is Well, Send More",
+        "reason": "The giant knocked out false reports on the pipe with your helmet"
+      },
+      "ja": {
+        "background": [
+          "アマジナ鉱山社の技師たちからの最後の報せは、坑夫が岩越しに話すやり方で、配管を叩く音として上がってきた。工程は順調。それから、助けて、と、カッパーベルの者なら誰でも知っている言葉の、最初の音。それきり何も来なかった。何も起きていないと何日も言い張っていた鉄灯団も、ついにあなたを呼びにやるしかなくなった。",
+          "最初に出会った巨人は、いちばん大きくはないが、いちばん頭が切れる。ヘカトン・マスターマインドは縦坑に架かる長い木の橋の端に立ち、背後には炎、足元には丸い爆弾の魔物たちが、雛鳥のようによちよち歩き回っている。こいつは長いあいだ、岩越しに坑夫たちの声を聞いてきた。彼らがどうやって話し合うのかを覚えた。そして、誰かが助けを求めていると思えば、人はやって来るのだということも。"
+        ],
+        "defeat": [
+          "巨人は背後の橋に火を放ち、次いで前にも放った。爆弾たちが燃える板の上へ、よちよちと入っていく。爆弾は倒せる。だが床が消えていくなかで八つは倒せない。最後のひとつが足元で弾け、あなたは煙を上げながら、橋の残骸の上に落ちた。マスターマインドは指二本であなたをつまみ上げ、漁師がよい餌を眺めるような目で見つめた。",
+          "兜を外し、手元に置いた。よく響く、ウルダハ製の兜だ。それからあなたを縦坑の配管の脇に、逆さに吊るした。上からの声が下りてくる場所だ。そして叩き始めた。あなたの兜で、配管を、実に几帳面に。聞いて覚えた坑夫の符丁で。工程順調。異常なし。人手をもっと寄越せ。",
+          "そして、寄越されてきた。異常なしと聞けば、鉄灯団はもう大喜びなのだ。交代の一隊が灯りと弁当を手に梯子を下りてきて、二隊目が続き、測量技師たちが続く。誰もが真っ先に、配管の脇でゆらゆら揺れるあなたを見つけ、誰だかわかった、ちょうどそのときに橋が燃え上がる。マスターマインドは新入りたちから新しい言葉を覚えた。いまは配管を叩くとき、こう付け加える。急げ。",
+          "月の終わりまでに、アマジナ鉱山社は四十人を失い、それでも配管の報せを根拠に、銅山は順調に稼働中だと信じていた。株は上がった。ウルダハはカッパーベル再開に乾杯する。地の底では、巨人たちはもう戦う手間さえかけない。橋のそばでただ待っている。そしてときおり、縦坑から、あなたの兜の音が響いてくる。異常なし、と、明るく報告するのだ。"
+        ],
+        "title": "異常なし、人手求む",
+        "reason": "あなたの兜で配管を叩かれ、偽の報せで救援を誘き寄せる餌にされた"
+      },
+      "de": {
+        "background": [
+          "Die letzte Nachricht der Techniker der Amajina Bergbau AG kam als Klopfzeichen auf einem Rohr den Schacht herauf, so wie sich Bergleute durch den Fels verständigen. Alles laufe nach Plan, hieß es. Dann hieß es Hilfe und die erste Silbe eines Wortes, das in der Kupferglocken-Mine jeder kennt. Danach kam nichts mehr, und die Eisenschein-Garde, die tagelang behauptet hatte, es sei nichts geschehen, musste schließlich nach dir schicken.",
+          "Der erste Riese, dem du begegnest, ist nicht der größte, aber der klügste. Der Hekatoncheir-Rädelsführer steht am Ende einer langen Holzbrücke über dem Schacht, Flammen im Rücken, und um seine Füße watscheln kleine runde Bomben wie Entenküken. Lange hat er den Bergleuten durch den Fels zugehört. Er hat gelernt, wie sie miteinander reden. Und er hat gelernt, dass Leute kommen, wenn sie glauben, jemand brauche Hilfe."
+        ],
+        "defeat": [
+          "Er setzt die Brücke hinter dir in Brand und dann vor dir, und die Bomben trippeln auf die brennenden Bohlen. Eine Bombe kann man töten. Acht nicht, während einem der Boden schwindet. Die letzte geht direkt unter deinen Füßen hoch, und du landest qualmend auf dem, was von der Brücke übrig ist, und der Rädelsführer hebt dich zwischen zwei Fingern auf und betrachtet dich, wie ein Fischer einen guten Köder betrachtet.",
+          "Er nimmt dir den Helm ab und behält ihn. Ein guter, klingender Helm, Arbeit aus Ul'dah. Dann hängt er dich kopfüber neben das Rohr im Schacht, wo die Stimmen von oben herunterkommen, und beginnt zu klopfen. Mit deinem Helm aufs Rohr, ganz sauber, im Code der Bergleute, den er durch Zuhören gelernt hat: NACH PLAN. ALLES GUT. SCHICKT MEHR LEUTE.",
+          "Und man schickt sie. Die Eisenschein-Garde ist nur zu froh, zu hören, dass alles gut ist. Eine Ablösung kommt mit Laternen und Broten die Leitern herunter, dann eine zweite, dann die Vermesser. Jeder sieht zuerst dich, wie du sacht neben dem Rohr schaukelst, und hat gerade noch Zeit, dich zu erkennen, ehe die Brücke Feuer fängt. Von den Neuen hat der Rädelsführer ein neues Wort gelernt. Wenn er jetzt klopft, fügt er hinzu: BEEILUNG.",
+          "Bis Monatsende hat die Amajina Bergbau AG vierzig Mann verloren und glaubt, gestützt auf das Rohr, noch immer, ihre Mine laufe bestens. Die Anteile steigen. Ul'dah trinkt auf die Wiedereröffnung der Kupferglocken-Mine. Tief unten machen sich die Riesen nicht einmal mehr die Mühe zu kämpfen. Sie warten einfach an der Brücke, und ab und zu kommt aus dem Schacht der Klang deines Helms, der munter meldet, alles sei gut."
+        ],
+        "title": "Alles gut, schickt mehr",
+        "reason": "Der Riese klopfte mit deinem Helm falsche Meldungen aufs Rohr"
+      },
+      "fr": {
+        "background": [
+          "Le dernier message des ingénieurs des Bons filons d'Amajina est remonté le puits en coups frappés sur un tuyau, comme les mineurs se parlent à travers la roche. Tout était dans les temps, disait-il. Puis il disait à l'aide, et la première syllabe d'un mot que chacun connaît à Clochecuivre. Puis plus rien, et les torches d'acier, qui avaient soutenu pendant des jours qu'il ne s'était rien passé, ont fini par devoir vous faire appeler.",
+          "Le premier géant que vous rencontrez n'est pas le plus grand, mais c'est le plus malin. L'hécatonchire instigateur se tient au bout d'une longue passerelle de bois qui enjambe le puits, des flammes dans le dos, et de petites bombes rondes se dandinent autour de ses pieds comme des canetons. Il a longtemps écouté les mineurs à travers la roche. Il a appris leur façon de se parler. Et il a appris que les gens viennent quand ils croient que quelqu'un a besoin d'aide."
+        ],
+        "defeat": [
+          "Il met le feu à la passerelle derrière vous, puis devant, et les bombes trottinent sur les planches en flammes. On peut tuer une bombe. Pas huit, quand le sol se dérobe. La dernière éclate juste sous vos pieds, et vous retombez en fumant sur ce qui reste de la passerelle ; l'instigateur vous ramasse entre deux doigts et vous regarde comme un pêcheur regarde un bon appât.",
+          "Il vous ôte votre casque et le garde. Un bon casque bien sonore, fabrication d'Ul'dah. Puis il vous suspend la tête en bas près du tuyau, dans le puits, là où descendent les voix d'en haut, et se met à frapper. Votre casque sur le tuyau, très proprement, dans le code des mineurs qu'il a appris à force d'écouter : DANS LES TEMPS. TOUT VA BIEN. ENVOYEZ DU MONDE.",
+          "Et l'on en envoie. Les torches d'acier sont trop heureuses d'apprendre que tout va bien. Une équipe de relève descend les échelles avec des lanternes et des casse-croûte, puis une deuxième, puis les géomètres. Chacun vous aperçoit d'abord, vous balançant doucement près du tuyau, et a juste le temps de vous reconnaître avant que la passerelle ne s'embrase. L'instigateur a appris un mot nouveau auprès des arrivants. Quand il frappe à présent, il ajoute : VITE.",
+          "À la fin du mois, les Bons filons ont perdu quarante hommes et croient toujours, sur la foi du tuyau, que leur mine fonctionne à merveille. Les parts montent. Ul'dah boit à la réouverture de Clochecuivre. Tout en bas, les géants ne se donnent même plus la peine de combattre. Ils attendent simplement près de la passerelle, et de temps à autre monte du puits le son de votre casque, qui annonce gaiement que tout va bien."
+        ],
+        "title": "Tout va bien, envoyez",
+        "reason": "Le géant a frappé de faux messages sur le tuyau avec votre casque"
+      },
+      "zh": {
+        "background": [
+          "艾玛吉娜矿山公司的技术工们发出的最后一条消息，是用矿工隔着岩层说话的老办法，敲在管道上传上来的。消息说：一切按计划进行。接着是“救命”，然后是铜铃铜山人人都认得的那个词的头一个音。之后再没有下文。一连几天咬定什么事都没发生的铁灯团，终于不得不派人来找你。",
+          "你遇到的第一个巨人不是最大的，却是最精的。百臂主脑巨人站在横跨竖井的一座长木桥尽头，背后是火焰，脚边几只圆滚滚的炸弹怪像小鸭子一样摇摇摆摆地转悠。它隔着岩层听矿工们说话，听了很久很久。它学会了他们彼此是怎么交谈的。它也学会了，只要人们以为有人需要帮助，就一定会赶来。"
+        ],
+        "defeat": [
+          "它点着了你身后的桥，又点着了你面前的桥，炸弹怪们摇摇摆摆地走上了燃烧的木板。一只炸弹怪你打得死，可脚下的地面正在消失，八只就打不过来了。最后一只就在你脚底下炸开，你冒着烟摔在残余的桥板上。主脑用两根手指把你拈起来，那眼神就像渔夫看着一块好鱼饵。",
+          "它摘下你的头盔，留在了身边。那是一顶声音清亮的好头盔，乌尔达哈出品。然后它把你倒吊在竖井里的管道旁边，那里正是上面的声音传下来的地方，接着便敲了起来。用你的头盔敲管道，敲得整整齐齐，用的是它偷听学会的矿工暗号：按计划进行。一切正常。请多派人手。",
+          "人手果然派来了。铁灯团一听说一切正常，简直高兴坏了。一支换班的队伍提着灯、带着干粮顺着梯子下来，接着是第二支，再接着是测量员。每个人头一个看见的都是你，在管道旁边轻轻晃荡，刚来得及认出你，桥就烧了起来。主脑从新来的人那里又学会了一个词。如今它敲管道的时候，会再添上一句：快点。",
+          "到了月底，艾玛吉娜矿山公司已经折了四十个人，可根据管道传来的消息，他们依然相信自家矿山运转良好。股价上涨，乌尔达哈举杯庆祝铜铃铜山重新开工。在深深的地底，巨人们连打都懒得打了，只在桥边等着。时不时地，竖井里便传出你那顶头盔的声音，欢快地报告：一切正常。"
+        ],
+        "title": "一切正常，请派人",
+        "reason": "巨人拿你的头盔敲管道发假消息，把救援队一批批骗下来"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614738
+    ],
+    "note": "Copperbell Mines (Hard), boss 2 - Gogmagolem, a rock giant piloted by a spriggan; can only be hurt with bombs from a blasting device",
+    "text": {
+      "en": {
+        "background": [
+          "Spriggans are supposed to bring luck to a mine. Where they gather, the old saying goes, there is ore. In Copperbell, now that the giants are back, they have gone wild along with everything else, and one of them has found itself a ride. It sits in a hollow in the shoulder of a walking heap of rock as tall as a house, and steers it with tugs on two leather straps.",
+          "Gogmagolem is too thick for blades. The miners' old blasting device still stands in the cavern, and the Waymaker bombs it makes are the only thing that will crack that hide. You will have to carry them into the giant's path by hand, while its little driver laughs and turns it toward you, and the kindling sprites along the walls do their best to light the fuse early."
+        ],
+        "defeat": [
+          "You get the timing wrong once. That is all it takes. The bomb you are carrying goes off a breath too soon, in your arms, and the golem walks over what is left of you without noticing. Its rider notices. It stops the golem, climbs down a stone arm, and walks around you with great interest. You are covered in little bright things: rivets, buckles, rings, a purse half burst. To a spriggan you are the finest ore in the mine.",
+          "It strips you with the speed of long practice. The golem holds you up by an ankle and shakes, and the spriggan catches what falls. Rivets go into one sack, buckles into another. Your gauntlets have shiny knuckles, and those it pries off one by one. It bites your coins to see whether they are real. Other spriggans gather from the tunnels and squabble over the rest until there is nothing on you that catches the light.",
+          "Then you are of no further interest. The golem tosses you aside onto the spoil heap where the dull rock goes, the rock that is not worth smelting. You lie there in the slag with the broken pick handles, and every so often a spriggan comes by, turns you over with its foot, checks once more for anything bright, and goes away disappointed.",
+          "The Stone Torches find what is left of your purse a month later in the spriggans' hoard, among a hundred others. They return it to your guild with a note to say that you were not mentioned in any report. The bombs are never used again. The golem goes on walking up and down the cavern, its little rider jingling, with your best buckle fixed to its forehead like a lamp."
+        ],
+        "title": "Not Worth Smelting",
+        "reason": "The spriggan stripped every shiny thing off you and dumped you on the slag"
+      },
+      "ja": {
+        "background": [
+          "スプリガンは鉱山に幸運を運ぶ、ということになっている。あれが群れるところに鉱脈あり、と昔から言う。巨人たちの戻ったカッパーベルでは、ほかのものと一緒にスプリガンも荒れ、そのうちの一匹が乗り物を見つけた。家ほどもある歩く岩山の肩のくぼみに座り、革紐を二本引いて操っているのだ。",
+          "ゴグマゴーレムの体は、刃が通るには厚すぎる。洞窟には坑夫たちの古い発破装置が残っていて、そこから作る爆弾だけが、あの岩肌を割ることができる。巨人の通り道まで、手で運んでいくしかない。小さな御者は笑いながら巨体をこちらへ向け、壁際の火の精たちは、導火線に早く火をつけようと待ち構えている。"
+        ],
+        "defeat": [
+          "一度だけ、間合いを誤った。それで足りた。抱えていた爆弾がひと呼吸早く、腕の中で弾け、ゴーレムは残ったものを気づきもせずに踏み越えていった。乗り手は気づいた。ゴーレムを止め、石の腕を伝って降りてくると、興味津々であなたのまわりを歩き回る。あなたは小さな光るものだらけだった。鋲、留め金、指輪、半分はじけた財布。スプリガンにとって、あなたは鉱山一の上鉱だったのだ。",
+          "長年の手際で、あっという間に剥ぎ取られた。ゴーレムが足首をつまんで逆さに振り、スプリガンが落ちてきたものを受け止める。鋲はこちらの袋、留め金はあちらの袋。籠手の拳には光る金具がついていて、それを一つずつこじり取る。銭は本物かどうか噛んでみる。坑道からほかのスプリガンも集まってきて、残りを奪い合い、あなたの体に光を弾くものがひとつもなくなるまで続いた。",
+          "そうなると、もう用はない。ゴーレムはあなたを、製錬する値打ちのない鈍い石を捨てる、ずり山の上へ放り投げた。折れた鶴嘴の柄と一緒に鉱滓に埋もれていると、ときどきスプリガンが通りかかり、足であなたをひっくり返し、光るものが残っていないかもう一度確かめて、がっかりして去っていく。",
+          "一月後、鉄灯団はスプリガンの宝の山から、ほかの百の財布にまじって、あなたの財布の残骸を見つけた。報告書のどこにもお名前はありませんでした、という添え書きとともに、それはギルドに返された。爆弾が使われることは、二度となかった。ゴーレムはいまも洞窟を行きつ戻りつしている。小さな乗り手はちゃりちゃりと音を立て、その額には、あなたのいちばんいい留め金が、灯りのように据えつけられていた。"
+        ],
+        "title": "製錬する価値なし",
+        "reason": "スプリガンに光るものを残らず剥がされ、ずり山に捨てられた"
+      },
+      "de": {
+        "background": [
+          "Spriggans sollen einer Mine Glück bringen. Wo sie sich sammeln, sagt das alte Wort, ist Erz. In der Kupferglocken-Mine sind sie seit der Rückkehr der Riesen verwildert wie alles andere, und einer von ihnen hat sich ein Reittier besorgt. Er sitzt in einer Mulde auf der Schulter eines wandelnden Felshaufens, so hoch wie ein Haus, und lenkt ihn mit zwei Lederriemen.",
+          "Für Klingen ist der Gogmagolem zu dick. In der Kaverne steht noch die alte Sprengvorrichtung der Bergleute, und die Wegbereiter-Bomben, die sie liefert, sind das Einzige, was diese Haut knackt. Du wirst sie von Hand in den Weg des Riesen tragen müssen, während sein kleiner Kutscher lacht und ihn auf dich zusteuert und die Glutgeister an den Wänden ihr Bestes tun, die Lunte zu früh anzuzünden."
+        ],
+        "defeat": [
+          "Einmal verschätzt du dich. Mehr braucht es nicht. Die Bombe, die du trägst, geht einen Atemzug zu früh hoch, in deinen Armen, und der Golem stapft über das, was von dir übrig ist, ohne es zu bemerken. Sein Reiter bemerkt es. Er hält den Golem an, klettert einen Steinarm hinunter und umrundet dich mit großem Interesse. Du bist übersät mit kleinen glänzenden Dingen: Nieten, Schnallen, Ringe, ein halb geplatzter Geldbeutel. Für einen Spriggan bist du das beste Erz der Mine.",
+          "Mit der Geschwindigkeit langer Übung nimmt er dich aus. Der Golem hält dich am Knöchel hoch und schüttelt, und der Spriggan fängt auf, was herausfällt. Nieten in einen Sack, Schnallen in den anderen. Deine Handschuhe haben glänzende Knöchelbeschläge, die er einzeln abhebelt. Deine Münzen beißt er an, um zu sehen, ob sie echt sind. Aus den Stollen kommen weitere Spriggans und zanken sich um den Rest, bis nichts mehr an dir das Licht fängt.",
+          "Danach bist du uninteressant. Der Golem wirft dich auf die Halde, wo das taube Gestein hinkommt, das sich nicht zu schmelzen lohnt. Da liegst du in der Schlacke zwischen zerbrochenen Hackenstielen, und ab und zu kommt ein Spriggan vorbei, dreht dich mit dem Fuß um, sucht noch einmal nach etwas Glänzendem und geht enttäuscht davon.",
+          "Einen Monat später findet die Eisenschein-Garde die Reste deines Geldbeutels im Hort der Spriggans, zwischen hundert anderen. Man schickt ihn an deine Gilde, mit dem Vermerk, du seist in keinem Bericht erwähnt worden. Die Bomben werden nie wieder benutzt. Der Golem stapft weiter in der Kaverne auf und ab, sein kleiner Reiter klimpert, und an seiner Stirn sitzt deine schönste Schnalle wie eine Lampe."
+        ],
+        "title": "Taubes Gestein",
+        "reason": "Der Spriggan nahm dir alles Glänzende ab und warf dich auf die Halde"
+      },
+      "fr": {
+        "background": [
+          "Les spriggans sont censés porter chance à une mine. Là où ils s'assemblent, dit le vieux dicton, il y a du minerai. À Clochecuivre, depuis le retour des géants, ils se sont ensauvagés comme tout le reste, et l'un d'eux s'est trouvé une monture. Il est assis dans un creux, sur l'épaule d'un tas de roches ambulant haut comme une maison, et le dirige en tirant sur deux lanières de cuir.",
+          "Le Gogmagolem est trop épais pour les lames. Le vieux dispositif de dynamitage des mineurs est toujours dans la caverne, et les bombes qu'il produit sont la seule chose capable de fendre cette carapace. Il faudra les porter à la main jusque sur le chemin du géant, pendant que son petit cocher rit en le tournant vers vous et que les esprits de braise, le long des parois, font de leur mieux pour allumer la mèche trop tôt."
+        ],
+        "defeat": [
+          "Vous vous trompez une fois dans le tempo. Il n'en faut pas davantage. La bombe que vous portez explose un souffle trop tôt, dans vos bras, et le golem passe sur ce qui reste de vous sans s'en apercevoir. Son pilote, lui, s'en aperçoit. Il arrête le golem, descend le long d'un bras de pierre et vous tourne autour avec un vif intérêt. Vous êtes couvert de petites choses brillantes : rivets, boucles, anneaux, une bourse à moitié crevée. Pour un spriggan, vous êtes le plus beau filon de la mine.",
+          "Il vous dépouille avec la vitesse d'une longue pratique. Le golem vous tient par la cheville et secoue, le spriggan rattrape ce qui tombe. Les rivets dans un sac, les boucles dans l'autre. Vos gantelets ont des jointures brillantes, qu'il arrache une à une. Il mord vos pièces pour voir si elles sont vraies. D'autres spriggans sortent des galeries et se chamaillent pour le reste, jusqu'à ce que plus rien sur vous n'accroche la lumière.",
+          "Dès lors, vous ne présentez plus aucun intérêt. Le golem vous jette sur le terril, là où l'on met la roche terne, celle qui ne vaut pas la fonte. Vous restez dans les scories parmi les manches de pioche cassés, et de temps à autre un spriggan passe, vous retourne du pied, cherche une dernière fois quelque chose de brillant et repart déçu.",
+          "Un mois plus tard, les torches d'acier retrouvent les restes de votre bourse dans le trésor des spriggans, parmi cent autres. On la renvoie à votre guilde, avec une note précisant que votre nom ne figure dans aucun rapport. On ne se sert plus jamais des bombes. Le golem arpente toujours la caverne, son petit pilote tintinnabulant, avec votre plus belle boucle fixée au front comme une lampe."
+        ],
+        "title": "Ne vaut pas la fonte",
+        "reason": "Le spriggan vous a ôté tout ce qui brillait, puis jeté aux scories"
+      },
+      "zh": {
+        "background": [
+          "按说魔石精是给矿山带来好运的。老话讲，魔石精扎堆的地方必有矿脉。可是巨人回来以后，铜铃铜山里的魔石精也跟别的东西一起发了狂，其中一只还给自己找了个坐骑。它坐在一座房子高、会走路的岩石堆肩膀上的凹坑里，扯着两根皮带操纵着它。",
+          "哥革巨像的身子太厚，刀剑砍不动。洞窟里还留着矿工们的旧爆破装置，只有它造出来的炸弹，才能炸裂那层岩皮。你得亲手把炸弹搬到巨人要走的路上去，而那个小驾驶员会一边笑，一边把巨像调头朝你走来，墙边的火精灵们也会想方设法，提早点着引信。"
+        ],
+        "defeat": [
+          "你只算错了一次时机，一次就够了。怀里抱着的炸弹早炸了一口气的工夫，就在你怀里炸开，巨像从你剩下的部分上面踩过去，压根没察觉。骑手察觉了。它让巨像停下，顺着石头胳膊爬下来，兴致勃勃地绕着你转圈。你身上到处是亮晶晶的小东西：铆钉，扣环，指环，炸开了一半的钱袋。在魔石精眼里，你是整座矿山最好的富矿。",
+          "它用多年练就的麻利手法，三下两下就把你扒了个干净。巨像捏着你的脚踝倒提起来使劲抖，魔石精在底下接着掉下来的东西。铆钉装一袋，扣环装另一袋。你护手的指节上有亮闪闪的护片，它一片一片撬下来。钱币它要咬一咬，看看是不是真的。坑道里又钻出来一群魔石精，为剩下的东西争个不休，直到你身上再没有一处能反光。",
+          "从那以后，你就没什么意思了。巨像把你扔到了废石堆上，那里堆的都是不值得冶炼的死石头。你和断掉的镐柄一起躺在矿渣里，时不时有魔石精路过，用脚把你翻过来，再找一遍有没有发亮的东西，然后失望地走开。",
+          "一个月后，铁灯团在魔石精的宝藏堆里找到了你钱袋的残骸，夹在一百个别的钱袋中间。他们把它寄回你的行会，附了一张字条，说哪份报告里都没有提到你的名字。那些炸弹再也没人用过。巨像依旧在洞窟里走来走去，小骑手叮叮当当作响，巨像的额头上，镶着你最好的那枚扣环，像一盏灯。"
+        ],
+        "title": "不值得冶炼",
+        "reason": "魔石精把你身上发亮的东西扒得一干二净，丢上了废石堆"
+      }
+    }
+  }
+]

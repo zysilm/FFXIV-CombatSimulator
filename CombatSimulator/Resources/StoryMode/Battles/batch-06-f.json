@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [2147488650],
+    "note": "A Bloody Reunion (The Fate of Stars) - Regula van Hydrus in the Aetherochemical Research Facility",
+    "text": {
+      "en": {
+        "background": [
+          "Two of the Warring Triad still sleep under Azys Lla, and the Empire has not forgotten them. The VIth Legion has broken into the Aetherochemical Research Facility, through a ward that Urianger swore would hold for months, and is making for the tomelith where the Allagans kept the formula on which every primal's chains are reckoned. Whoever holds it can bind a god. Garlemald would like very much to bind a god.",
+          "You go in after them with Krile and Unukalhai, while Y'shtola holds back the soldiers who keep coming. Krile is hurt, though she says it is nothing. At the last door, a few steps from the tomelith, stands Regula van Hydrus, bleeding, his gunblade in his hand and the data already half in his grasp. He has met you before and been beaten. He seems almost glad to see you. He means to bring his Emperor the prize, he says, and your head beside it."
+        ],
+        "defeat": [
+          "He is wounded and it makes no difference. Regula fights like a man with a deadline, without ornament, without a word wasted, and each time you think you have him, he is somewhere else. Krile's ward breaks under the second shot. Unukalhai throws himself in front of her and is struck aside. Then the legatus has you by the collar against the tomelith, and he looks at you for a moment as one looks at a lock one has finally opened.",
+          "Regula is a man of his word, after a fashion. Your head he leaves where it is, since the Emperor prefers his gifts whole. You are laid in an Allagan cargo case beside the stolen data, the lid is sealed with the Legion's wax, and a label is written in a clear soldier's hand: FOR HIS RADIANCE. WITH THE COMPLIMENTS OF THE VIth. On the voyage the case is opened twice, by curious officers, and closed again.",
+          "In Garlemald it is carried into the long hall of trophies, between a primal's horn and the banner of a city that no longer exists. Varis zos Galvus glances at it on his way to the council. He reads the label. He does not have it opened. He says that he has seen what is inside, in a sense, and goes on.",
+          "With the formula the Empire chains its first god before the year is out. The Scions hear of it from Unukalhai, who knew this would happen, who brought the Legion here on purpose, and who now has to tell Krile why the trap closed on the wrong person."
+        ],
+        "title": "With the Compliments of the VIth",
+        "reason": "Regula crated you with the stolen data and sent you to the Emperor"
+      },
+      "ja": {
+        "background": [
+          "三闘神のうち二柱は、まだアジス・ラーの地下に眠っている。帝国はそれを忘れていなかった。数か月はもつとウリエンジェが請け合った結界を破り、第VI軍団が魔科学研究所に侵入したのだ。目指すは端末の最奥、アラグが蛮神の鎖を計算するために用いた式の眠る場所。それを手にした者は、神を縛ることができる。ガレマールは、神を縛りたくてたまらない。",
+          "あなたはクルルとウヌクアルハイを伴って後を追い、絶え間なく湧く兵はヤ・シュトラが食い止める。クルルは怪我をしているが、何でもないと言い張っている。最後の扉、端末まであと数歩のところに、レグラ・ヴァン・ヒュドルスが立っていた。血を流し、ガンブレードを手に、データをすでに半ば掌中に収めて。一度あなたに敗れた男だ。会えたことを、ほとんど喜んでいるようにさえ見えた。この戦果を陛下に献上する、と男は言う。貴様の首を添えてな。"
+        ],
+        "defeat": [
+          "手負いであることは、何の違いももたらさなかった。レグラは期限を抱えた男のように戦う。飾りも無駄口もなく、仕留めたと思ったときには、もう別の場所にいる。二発目でクルルの障壁が砕け、彼女の前に身を投げたウヌクアルハイが弾き飛ばされた。気づけばあなたは襟首を掴まれ、端末に押しつけられている。軍団長は一瞬、ようやく開いた錠前でも眺めるように、あなたを見た。",
+          "レグラは、彼なりに約束を守る男だ。首はそのままにしておいた。陛下は献上品を欠けのない姿で受け取るのを好まれる。あなたは盗まれたデータと並んでアラグの輸送箱に納められ、蓋は軍団の封蝋で閉ざされ、兵士らしいきちんとした字で札が書かれた。「陛下へ。第VI軍団より、謹んで」。航海の途中、物好きな士官が二度蓋を開け、また閉じた。",
+          "ガレマールに着くと、箱は戦利品の長い回廊へ運び込まれた。蛮神の角と、もう存在しない都の軍旗との間だ。会議へ向かうヴァリス・ゾス・ガルヴァスが、ちらりと目をやる。札を読む。開けさせはしなかった。ある意味では中身はもう見た、と言い、歩み去った。",
+          "その式を得た帝国は、年が明ける前に最初の神を鎖に繋いだ。暁の面々はそれをウヌクアルハイから聞く。こうなることを知っていた、わざと軍団をここへ招き入れた少年は、罠がなぜ違う者の上で閉じたのかを、これからクルルに話さねばならない。"
+        ],
+        "title": "第VI軍団より謹んで",
+        "reason": "レグラに盗んだデータと共に箱詰めされ、皇帝への献上品にされた"
+      },
+      "de": {
+        "background": [
+          "Zwei Götter der Kriegstriade schlafen noch unter Azys Lla, und das Kaiserreich hat sie nicht vergessen. Die VI. Legion ist in das Ätherochemische Forschungslabor eingedrungen, durch einen Bann, von dem Urianger schwor, er halte monatelang, und strebt zu dem Speicher, in dem die Allager die Transformationsgleichung aufbewahrten, mit der sich die Ketten jedes Primae berechnen lassen. Wer sie hat, kann einen Gott binden. Garlemald möchte sehr gern einen Gott binden.",
+          "Du folgst ihnen mit Krile und Unukalhai, während Y'shtola die Soldaten aufhält, die immer weiter nachrücken. Krile ist verletzt, sagt aber, es sei nichts. An der letzten Tür, wenige Schritte vom Speicher entfernt, steht Regula van Hydrus, blutend, die Revolverklinge in der Hand und die Daten schon halb in seiner Gewalt. Er ist dir schon einmal begegnet und hat verloren. Er wirkt beinahe froh, dich zu sehen. Er werde seinem Kaiser die Beute bringen, sagt er, und deinen Kopf dazu."
+        ],
+        "defeat": [
+          "Er ist verwundet, und es spielt keine Rolle. Regula kämpft wie ein Mann mit einer Frist, ohne Verzierungen, ohne ein überflüssiges Wort, und jedes Mal, wenn du glaubst, ihn zu haben, ist er woanders. Kriles Schutzschild bricht beim zweiten Schuss. Unukalhai wirft sich vor sie und wird beiseitegeschleudert. Dann hat der Legat dich am Kragen gegen den Speicher gedrückt und betrachtet dich einen Moment lang wie ein Schloss, das er endlich aufbekommen hat.",
+          "Regula hält sein Wort, auf seine Art. Den Kopf lässt er dir, denn der Kaiser bekommt seine Geschenke lieber in einem Stück. Man legt dich neben die gestohlenen Daten in eine allagische Frachtkiste, versiegelt den Deckel mit dem Wachs der Legion und beschriftet sie in sauberer Soldatenschrift: FÜR SEINE ERLAUCHTHEIT. MIT EMPFEHLUNG DER VI. LEGION. Auf der Fahrt wird die Kiste zweimal von neugierigen Offizieren geöffnet und wieder geschlossen.",
+          "In Garlemald trägt man sie in die lange Trophäenhalle, zwischen das Horn eines Primae und das Banner einer Stadt, die es nicht mehr gibt. Varis zos Galvus wirft auf dem Weg zum Rat einen Blick darauf. Er liest die Aufschrift. Er lässt sie nicht öffnen. Er sagt, er habe den Inhalt gewissermaßen schon gesehen, und geht weiter.",
+          "Mit der Gleichung legt das Kaiserreich noch vor Jahresende seinen ersten Gott in Ketten. Der Bund erfährt es von Unukalhai, der es kommen sah, der die Legion absichtlich hierhergelockt hat und der Krile nun erklären muss, warum die Falle über dem Falschen zugeschnappt ist."
+        ],
+        "title": "Mit Empfehlung der VI. Legion",
+        "reason": "Regula verpackte dich mit den Daten und schickte dich dem Kaiser"
+      },
+      "fr": {
+        "background": [
+          "Deux dieux de la Triade dorment encore sous Azys Lla, et l'Empire ne les a pas oubliés. La VIe légion a forcé l'entrée du Laboratoire de magismologie, à travers une barrière qu'Urianger jurait solide pour des mois, et marche vers l'archive où les Allagois conservaient la Formule de conversion, celle qui sert à calculer les chaînes de tout Primordial. Qui la détient peut lier un dieu. Garlemald aimerait beaucoup lier un dieu.",
+          "Vous les suivez avec Krile et Unukalhai, pendant qu'Y'shtola retient les soldats qui ne cessent d'affluer. Krile est blessée, mais dit que ce n'est rien. À la dernière porte, à quelques pas de l'archive, se tient Regula van Hydrus, en sang, la lame-pistolet à la main, les données déjà à moitié entre ses doigts. Vous l'avez déjà battu une fois. Il semble presque content de vous voir. Il apportera ce trophée à son empereur, dit-il, et votre tête avec."
+        ],
+        "defeat": [
+          "Il est blessé, et cela ne change rien. Regula se bat comme un homme pressé par le temps, sans ornement ni mot de trop, et chaque fois que vous croyez le tenir, il est ailleurs. La barrière de Krile cède au deuxième tir. Unukalhai se jette devant elle et se fait balayer. Puis le légat vous tient par le col contre l'archive, et vous regarde un instant comme on regarde une serrure enfin crochetée.",
+          "Regula tient parole, à sa manière. Votre tête, il vous la laisse, car l'Empereur préfère ses cadeaux entiers. On vous couche dans une caisse de fret allagoise à côté des données volées, on scelle le couvercle de la cire de la légion, et l'on écrit dessus, d'une belle main de soldat : POUR SA RADIANCE. AVEC LES HOMMAGES DE LA VIe. Pendant le voyage, des officiers curieux ouvrent la caisse deux fois, puis la referment.",
+          "À Garlemald, on la porte dans la longue galerie des trophées, entre la corne d'un Primordial et la bannière d'une cité qui n'existe plus. Varis zos Galvus y jette un œil en se rendant au conseil. Il lit l'étiquette. Il ne la fait pas ouvrir. Il dit qu'il a déjà vu le contenu, en un sens, et passe son chemin.",
+          "Grâce à la formule, l'Empire enchaîne son premier dieu avant la fin de l'année. Les Héritiers l'apprennent d'Unukalhai, qui savait que cela arriverait, qui a attiré la légion ici exprès, et qui doit maintenant expliquer à Krile pourquoi le piège s'est refermé sur la mauvaise personne."
+        ],
+        "title": "Hommages de la VIe",
+        "reason": "Regula vous a mis en caisse avec les données, en cadeau à l'Empereur"
+      },
+      "zh": {
+        "background": [
+          "三斗神中还有两柱沉睡在阿济兹拉的地下，帝国并没有忘记它们。第六军团攻进了魔科学研究所，于里昂热曾担保能撑上好几个月的结界被打破了。他们直奔存储终端，那里保存着亚拉戈人用来计算蛮神锁链的公式。谁掌握了它，谁就能束缚神明。而加雷马非常想束缚一位神明。",
+          "你带着可露儿和蛇心追了进去，雅·修特拉在后面拦截源源不断的士兵。可露儿受了伤，却一直说不要紧。在最后一道门前，离终端只有几步远的地方，站着雷古拉·范·休著斯。他浑身是血，手握枪刃，数据已有一半到手。他曾经败在你手下一次，此刻见到你，似乎几乎有些高兴。他说，他要把这份战利品献给皇帝，再附上你的首级。"
+        ],
+        "defeat": [
+          "他负了伤，却毫无影响。雷古拉打起来像一个被期限追着的人，没有花招，没有一句废话，每当你以为得手，他已经到了别处。第二枪打碎了可露儿的护盾，扑到她身前的蛇心被一下撞飞。接着军团长揪住你的衣领，把你按在终端上，看了你一眼，那眼神就像在看一把终于撬开了的锁。",
+          "雷古拉是个守信用的人，以他自己的方式。你的头他没有动，因为陛下喜欢收到完整的礼物。你被放进一只亚拉戈的货箱，躺在偷来的数据旁边，箱盖用军团的火漆封好，上面用工整的军人字体写着：“呈皇帝陛下。第六军团敬献。”途中，好奇的军官们打开过两次，又盖上了。",
+          "到了加雷马，箱子被抬进长长的战利品回廊，摆在一只蛮神的角和一面已经不存在的城市的军旗之间。瓦厉斯·佐·加尔乌斯去议会的路上瞥了一眼，读了标签。他没有叫人打开。他说，从某种意义上讲，里面的东西他已经见过了，然后径自走了过去。",
+          "凭着那道公式，帝国在年底之前就锁住了第一位神。拂晓的众人是从蛇心口中得知的。这个少年早就料到会这样，是他故意把军团引了进来，而现在，他得去向可露儿解释，为什么陷阱夹住的是不该夹住的人。"
+        ],
+        "title": "第六军团敬献",
+        "reason": "雷古拉把你和偷来的数据一起装箱，献给了皇帝"
+      }
+    }
+  },
+  {
+    "battles": [2147503686, 2147503685],
+    "note": "Containment Bay S1T7 (normal/Extreme) - Sephirot, the Fiend",
+    "text": {
+      "en": {
+        "background": [
+          "Long before Allag, the tree-folk of Meracydia prayed to a god of roots and branches, and their god answered them, and went to war for them. The Allagans fought him for years, and when they finally won, they did not kill him. They carried him to Azys Lla, bound him in the shackles of their research facility, and kept him as a battery. Sephirot, they called him: the Fiend. He has been dreaming ever since, badly.",
+          "Now he is stirring. Unukalhai, the masked boy who appeared at the Rising Stones with more knowledge than any boy should have, says that he must be struck down before the Empire learns to harness him, and the Scions have come to the Flagship to do it. Krile has taken the shackles in hand. When they open, you will have a short time to finish what the Allagans left half done. The containment bay is groaning. Through the floor grilles, something green is already growing up toward the light."
+        ],
+        "defeat": [
+          "He grows. That is the whole of his fighting, and it is enough. At first he is a giant with roots for legs, and you are making headway. Then the light of the bay feeds him, and he is a tree you are fighting, and then a forest, and you are no longer fighting at all, only climbing, while the ground under you becomes bark.",
+          "It is not an attack that takes you. It is growth. A root curls around your ankle the way ivy curls around a fence post, without malice, and the next season of a god passes in an hour. Bark rises over your boots, your knees, your belt. You can still move your arms for a while, and then you can only move your fingers, and then the god's sap is in the cracks of your armor, and your armor is the inside of a knot.",
+          "By evening he has reached the ceiling of the containment bay and broken through it into the open sky of Azys Lla. You are carried up with him, set into his trunk at the height of a man's shoulder, your face turned outward. Meracydian voices that have been silent for five thousand years begin to sing again from somewhere in the branches, and in the song, if you could understand it, there would be a word for what you have become. Krile can understand it. She is the one who has to translate it for the others.",
+          "The tree grows over the Flagship within the month. The Empire's survey airships circle it at a cautious distance, measuring. Their reports note a curious knot at the base of the trunk, shaped almost like a face, and suggest it might be worth cutting out for study."
+        ],
+        "title": "A Knot in the Bark",
+        "reason": "Sephirot grew over you until you were only a knot in his trunk"
+      },
+      "ja": {
+        "background": [
+          "アラグよりも遠い昔、メラシディアの樹人たちは根と枝の神に祈った。神は応え、彼らのために戦った。アラグは何年もかけてこれと戦い、ついに勝ったが、殺しはしなかった。アジス・ラーへ運び、研究所の拘束具に繋ぎ、動力源として使ったのだ。彼らはそれを魔神セフィロトと呼んだ。以来ずっと、神は悪い夢を見ている。",
+          "その神が身じろぎを始めた。少年の身に余る知識を携えて石の家に現れた仮面の少年ウヌクアルハイは、帝国に利用される前に討たねばならないと言う。暁の面々は、そのために旗艦島へ来た。拘束具はクルルが受け持つ。それが開けば、アラグがやり残したことを終わらせる時間は、わずかしかない。封鎖区画が軋んでいる。床の格子の隙間から、緑のものがもう、光へ向かって伸びてきていた。"
+        ],
+        "defeat": [
+          "神は、育つ。戦い方はそれだけで、それで足りた。初めは根を脚にした巨人で、あなたは押していた。それから区画の光を吸い、あなたが戦う相手は一本の樹になり、やがて森になる。あなたはもう戦っておらず、ただよじ登っていた。足の下の地面が、樹皮に変わっていく。",
+          "あなたを捕らえたのは攻撃ではない。成長だ。蔦が垣根の杭に巻きつくように、根が一本、悪意もなく足首に巻く。神の一季節が、一時間で過ぎていった。樹皮が長靴を、膝を、帯を越えて上ってくる。しばらくは腕が動いた。やがて指だけになり、それから神の樹液が鎧の継ぎ目に入り込み、鎧は節の内側になった。",
+          "夕方には、神は封鎖区画の天井に届き、それを突き破ってアジス・ラーの空へ出た。あなたも一緒に持ち上げられ、人の肩ほどの高さで幹に嵌め込まれる。顔を外へ向けて。五千年黙していたメラシディアの声が、枝のどこかからまた歌い始めた。その歌のなかに、あなたが何になったかを表す言葉がある。分かればの話だが。クルルには分かった。皆にそれを訳して聞かせるのは、彼女の役目になった。",
+          "ひと月のうちに、樹は旗艦島を覆った。帝国の測量艇が用心深く距離をとって周りを回り、寸法を取っていく。報告書には、幹の根元に顔のような形をした奇妙な節があると記され、切り出して調べる価値があるかもしれない、と添えられていた。"
+        ],
+        "title": "樹皮の節",
+        "reason": "セフィロトの成長に呑まれ、幹に顔の形の節として残された"
+      },
+      "de": {
+        "background": [
+          "Lange vor Allag beteten die Baumwesen Meracydias zu einem Gott der Wurzeln und Zweige, und ihr Gott antwortete und zog für sie in den Krieg. Die Allager kämpften jahrelang gegen ihn, und als sie endlich siegten, töteten sie ihn nicht. Sie brachten ihn nach Azys Lla, legten ihn in die Fesseln ihres Forschungslabors und benutzten ihn als Kraftquelle. Sephirot nannten sie ihn, den Unhold. Seitdem träumt er, und zwar schlecht.",
+          "Nun regt er sich. Unukalhai, der maskierte Junge, der mit mehr Wissen im Sonnenstein auftauchte, als ein Junge haben sollte, sagt, man müsse ihn niederstrecken, ehe das Kaiserreich lernt, ihn zu nutzen, und der Bund ist dazu aufs Flaggschiff gekommen. Krile hat die Fesseln übernommen. Wenn sie sich öffnen, bleibt dir kurze Zeit, um zu vollenden, was die Allager halb getan haben. Die Arretur ächzt. Durch die Bodengitter wächst schon etwas Grünes dem Licht entgegen."
+        ],
+        "defeat": [
+          "Er wächst. Das ist sein ganzes Kämpfen, und es genügt. Erst ist er ein Riese mit Wurzeln als Beinen, und du kommst voran. Dann nährt ihn das Licht der Kammer, und was du bekämpfst, ist ein Baum, dann ein Wald, und du kämpfst gar nicht mehr, du kletterst nur noch, während der Boden unter dir zu Rinde wird.",
+          "Es ist kein Angriff, der dich holt, es ist Wachstum. Eine Wurzel legt sich um deinen Knöchel, wie sich Efeu um einen Zaunpfahl legt, ohne Bosheit, und die nächste Jahreszeit eines Gottes vergeht in einer Stunde. Rinde steigt über deine Stiefel, deine Knie, deinen Gürtel. Eine Weile kannst du noch die Arme bewegen, dann nur noch die Finger, dann sickert der Saft des Gottes in die Fugen deiner Rüstung, und deine Rüstung ist das Innere eines Astlochs.",
+          "Am Abend hat er die Decke der Arretur erreicht und bricht hinaus in den offenen Himmel von Azys Lla. Du wirst mit hinaufgetragen, in Schulterhöhe in seinen Stamm gesetzt, das Gesicht nach außen. Meracydische Stimmen, die fünftausend Jahre geschwiegen haben, beginnen irgendwo in den Zweigen wieder zu singen, und im Lied gäbe es, wenn du es verstündest, ein Wort für das, was aus dir geworden ist. Krile versteht es. Sie muss es den anderen übersetzen.",
+          "Binnen eines Monats wächst der Baum über das ganze Flaggschiff. Die Vermessungsschiffe des Kaiserreichs umkreisen ihn in vorsichtigem Abstand und nehmen Maß. Ihre Berichte vermerken am Fuß des Stammes einen sonderbaren Knoten, beinahe wie ein Gesicht geformt, und regen an, ihn zu Studienzwecken herauszuschneiden."
+        ],
+        "title": "Ein Knoten im Holz",
+        "reason": "Sephirot wuchs über dich, bis du nur noch ein Knoten in seinem Stamm warst"
+      },
+      "fr": {
+        "background": [
+          "Bien avant Allag, les peuples arbres de Méracydia priaient un dieu de racines et de branches, et leur dieu leur répondait et partait en guerre pour eux. Les Allagois l'ont combattu des années durant, et quand enfin ils l'ont vaincu, ils ne l'ont pas tué. Ils l'ont porté sur Azys Lla, enchaîné dans leur laboratoire et utilisé comme source d'énergie. Sephirot, l'appelaient-ils : le Démon. Depuis, il rêve, et mal.",
+          "Le voici qui remue. Unukalhai, le garçon masqué apparu au Refuge des roches avec plus de savoir qu'un enfant ne devrait en avoir, dit qu'il faut l'abattre avant que l'Empire n'apprenne à s'en servir, et les Héritiers sont venus au Navire amiral pour cela. Krile s'est chargée des entraves. Quand elles s'ouvriront, vous aurez peu de temps pour achever ce que les Allagois ont laissé à moitié fait. L'unité de contention craque de partout. Par les grilles du sol, quelque chose de vert pousse déjà vers la lumière."
+        ],
+        "defeat": [
+          "Il pousse. C'est là tout son combat, et cela suffit. D'abord, c'est un géant aux jambes de racines, et vous gagnez du terrain. Puis la lumière de l'unité le nourrit : c'est un arbre que vous combattez, puis une forêt, et vous ne combattez plus du tout, vous grimpez, tandis que le sol devient écorce sous vos pieds.",
+          "Ce n'est pas une attaque qui vous prend, c'est la croissance. Une racine s'enroule autour de votre cheville comme le lierre autour d'un piquet, sans malice, et la saison suivante d'un dieu passe en une heure. L'écorce monte sur vos bottes, vos genoux, votre ceinture. Un moment, vous pouvez encore bouger les bras, puis seulement les doigts, puis la sève du dieu s'insinue dans les jointures de votre armure, et votre armure devient l'intérieur d'un nœud du bois.",
+          "Le soir, il a atteint le plafond de l'unité et le crève pour gagner le ciel d'Azys Lla. On vous emporte avec lui, serti dans son tronc à hauteur d'épaule, le visage tourné vers le dehors. Des voix de Méracydia, muettes depuis cinq mille ans, se remettent à chanter quelque part dans les branches, et dans ce chant, si vous pouviez le comprendre, il y aurait un mot pour ce que vous êtes devenu. Krile le comprend. C'est à elle de le traduire aux autres.",
+          "En un mois, l'arbre recouvre tout le Navire amiral. Les aéronefs d'arpentage de l'Empire tournent autour à distance prudente et prennent des mesures. Leurs rapports signalent au pied du tronc un nœud curieux, presque en forme de visage, et suggèrent qu'il vaudrait peut-être la peine de le découper pour l'étudier."
+        ],
+        "title": "Un nœud dans l'écorce",
+        "reason": "Sephirot a poussé sur vous jusqu'à faire de vous un nœud de son tronc"
+      },
+      "zh": {
+        "background": [
+          "早在亚拉戈之前，梅拉西迪亚的树人们便向一位根与枝的神明祈祷，而他们的神回应了他们，为他们出战。亚拉戈人与他鏖战多年，终于取胜，却没有杀死他。他们把他运到阿济兹拉，锁进研究所的拘束装置，拿来当动力源。他们称他为魔神萨菲洛特。从那以后，他一直在做梦，做的都是噩梦。",
+          "如今他开始翻动了。戴面具的少年蛇心出现在石之家时，懂得的东西远远超出一个孩子该懂的。他说，必须赶在帝国学会利用萨菲洛特之前将他讨伐，拂晓的众人为此来到了旗舰岛。拘束装置交给可露儿负责。等它打开，你只有很短的时间去完成亚拉戈人做了一半的事。抑制区在嘎吱作响。透过地板的格栅，已经有绿色的东西朝着光往上长了。"
+        ],
+        "defeat": [
+          "他在生长。他的战斗方式就只有这一种，而这就够了。起初他是一个以根为腿的巨人，你还占着上风。接着抑制区的光喂养了他，你面对的变成一棵树，又变成一片森林，你已经不是在战斗，只是在攀爬，而脚下的地面渐渐变成了树皮。",
+          "抓住你的不是攻击，是生长。一条根缠上了你的脚踝，就像常春藤缠上篱笆桩，毫无恶意，而一位神明的一个季节，在一小时之内便过去了。树皮漫过你的靴子、膝盖、腰带。有一阵子你还能动胳膊，后来只能动手指，再后来，神的树液渗进铠甲的缝隙，你的铠甲成了一个树节的内部。",
+          "到傍晚，他已经长到抑制区的天花板，破顶而出，伸进了阿济兹拉的天空。你也被一起抬了上去，嵌在他树干上齐肩高的地方，脸朝外。沉默了五千年的梅拉西迪亚的声音，在枝叶间的某处重新唱了起来。那首歌里有一个词，说的正是你变成了什么，如果你听得懂的话。可露儿听得懂，于是翻译给大家听的差事，落在了她身上。",
+          "不到一个月，大树便覆盖了整座旗舰岛。帝国的测量飞空艇在小心翼翼的距离外绕着它飞，测量尺寸。报告里记着，树干底部有一个奇怪的树节，形状几乎像一张人脸，并建议或许值得把它切下来研究。"
+        ],
+        "title": "树皮上的节",
+        "reason": "萨菲洛特不断生长，把你包进树干，只剩一个人脸形状的树节"
+      }
+    }
+  },
+  {
+    "battles": [2147503690, 2147503689],
+    "note": "Containment Bay P1T6 (normal/Extreme) - Sophia, the Goddess",
+    "text": {
+      "en": {
+        "background": [
+          "The second of the Warring Triad is the cleverest. Sophia was the goddess of the Meracydians, who, as the Allagans recorded with some respect, weighed every choice and knew how to wait. Her faithful left behind a plan for the day of her waking, and her day is close. The thralls who served her have stirred in the facility, and Unukalhai has quietly made sure that they will not stir again, which Y'shtola has not forgiven him for.",
+          "The Scions are at their posts on the Flagship. Krile and the Archons will hold the shackles; you and a handpicked company will go into the containment bay. Waiting there is a woman of light and stone with a crown of thorns of thought, and before her floats a great pair of scales, gold on one side and shadow on the other. She has been told why you have come. She tilts her head, without anger, and lets the scales settle."
+        ],
+        "defeat": [
+          "Everything you do lands on her scales, and the scales always tip against you. Your strength she sets on one side; on the other her clones appear, one after another, until the floor of the bay itself tilts and you slide across it into her quasar light. She does not strike to kill. She strikes to finish weighing.",
+          "When you can no longer stand she lifts you with two fingers and lays you on the golden pan, quite gently. On the other she places a single feather from one of her dead thralls. The pan with you on it rises. She considers this a long time. Then she adds more to your side, since judgment must be fair: your weapon, your armor piece by piece, your purse, your name, which she draws out of you as if it were a thread. The pan goes on rising. The feather remains, low and heavy and certain.",
+          "So she lets you hang there. The scales float above the Flagship at the height of a tower, and you lie in the golden pan in the wind, high over the island, and every day the Goddess weighs you again, and every day she finds the same thing. Sometimes she adds something to your side to be sure. It never helps.",
+          "She does not go to war. She has no need. Meracydia's goddess has woken in an age that does not know how to choose, and the Empire's envoys come to her within the month to learn how. They look up at the scales as they pass. They have been told what lies in the golden pan, and they take note of the lesson: on her scale, a hero weighs less than a feather."
+        ],
+        "title": "Lighter Than a Feather",
+        "reason": "Sophia weighed you against a thrall's feather and found you lighter"
+      },
+      "ja": {
+        "background": [
+          "三闘神の二柱目は、もっとも賢い。ソフィアはメラシディアの民の女神であり、アラグの記録は一目置いてこう記している。あらゆる選択を量り、待つことを知っていた、と。彼女の信徒たちは目覚めの日のための計画を遺し、その日はもう近い。研究所で女神に仕えるテンパードが蠢き出し、ウヌクアルハイはそれが二度と蠢かぬよう、ひそかに手を打った。ヤ・シュトラは、まだそれを許していない。",
+          "暁の面々は旗艦島の持ち場に着いた。拘束具はクルルと賢人たちが押さえる。あなたは選び抜いた仲間と封鎖区画へ入る。待っていたのは、光と石でできた女。思索の棘の冠をいただき、前には大きな天秤が浮いている。片方の皿は黄金、もう片方は影だ。あなたが何をしに来たか、彼女は聞かされていた。怒りもせず首を傾け、天秤が落ち着くのを待った。"
+        ],
+        "defeat": [
+          "あなたの為すことは、すべて天秤に載る。そして天秤は、いつもあなたに不利に傾く。あなたの力を片方に載せれば、もう片方に彼女の分身がひとり、またひとりと現れ、区画の床そのものが傾いて、あなたはクエーサーの光の中へ滑り込んだ。殺すために打つのではない。量り終えるために打つのだ。",
+          "立てなくなったあなたを、彼女は指二本でつまみ上げ、黄金の皿へそっと横たえた。もう片方の皿には、死んだテンパードの羽を一枚。あなたの載った皿が、上がっていく。女神は長いこと考えた。それから、裁きは公平でなくてはならないので、あなたの側に重みを足していく。武器、鎧を一枚ずつ、財布、そして名前。糸でも引き出すように、あなたの中から名前を抜き取って載せた。皿はなおも上がる。羽は低く、重く、揺るがない。",
+          "だから、あなたはそこに吊られている。天秤は塔ほどの高さで旗艦島の上に浮かび、あなたは黄金の皿の上で風に吹かれている。女神は毎日あなたを量り直し、毎日同じ答えを見る。念のため、ときどき何かを足してみる。役に立ったことはない。",
+          "女神は戦を起こさない。起こす必要がない。選ぶことを知らない時代に、メラシディアの女神が目を覚ましたのだ。ひと月も経たぬうちに、帝国の使者が選び方を学びにやって来た。通り過ぎるとき、彼らは天秤を見上げる。黄金の皿に何が載っているかは聞いていて、その教訓を心に留める。女神の秤の上では、英雄は羽一枚より軽い。"
+        ],
+        "title": "羽一枚より軽く",
+        "reason": "女神ソフィアの天秤で、死んだ信徒の羽一枚より軽いと量られた"
+      },
+      "de": {
+        "background": [
+          "Die zweite der Kriegstriade ist die klügste. Sophia war die Göttin der Meracydier, die, wie die Allager mit einigem Respekt vermerkten, jede Entscheidung abwogen und zu warten wussten. Ihre Gläubigen hinterließen einen Plan für den Tag ihres Erwachens, und dieser Tag ist nah. Ihre Diener im Forschungslabor haben sich geregt, und Unukalhai hat stillschweigend dafür gesorgt, dass sie sich nicht noch einmal regen, was Y'shtola ihm nicht verziehen hat.",
+          "Der Bund ist auf dem Flaggschiff auf seinen Posten. Krile und die Archonten halten die Fesseln, du gehst mit einer ausgewählten Truppe in die Arretur. Dort wartet eine Frau aus Licht und Stein mit einer Dornenkrone aus Gedanken, und vor ihr schwebt eine große Waage, eine Schale golden, die andere aus Schatten. Man hat ihr gesagt, warum du kommst. Sie neigt ohne Zorn den Kopf und lässt die Waage zur Ruhe kommen."
+        ],
+        "defeat": [
+          "Alles, was du tust, landet auf ihrer Waage, und die Waage neigt sich immer gegen dich. Deine Kraft legt sie auf die eine Seite, auf der anderen erscheinen ihre Abbilder, eines nach dem anderen, bis der Boden der Arretur selbst kippt und du hinüberrutschst in ihr Quasarlicht. Sie schlägt nicht zu, um zu töten. Sie schlägt zu, um fertig zu wiegen.",
+          "Als du nicht mehr stehen kannst, hebt sie dich mit zwei Fingern auf und legt dich ganz sanft in die goldene Schale. In die andere legt sie eine einzige Feder eines ihrer toten Diener. Die Schale mit dir steigt. Sie denkt lange darüber nach. Dann legt sie dir etwas dazu, denn das Urteil muss gerecht sein: deine Waffe, deine Rüstung Stück für Stück, deinen Geldbeutel, deinen Namen, den sie aus dir herauszieht wie einen Faden. Die Schale steigt weiter. Die Feder bleibt unten, schwer und gewiss.",
+          "Also lässt sie dich hängen. Die Waage schwebt turmhoch über dem Flaggschiff, und du liegst im Wind in der goldenen Schale, hoch über der Insel, und jeden Tag wiegt die Göttin dich von Neuem und findet jeden Tag dasselbe. Manchmal legt sie dir zur Sicherheit noch etwas dazu. Es hilft nie.",
+          "Sie zieht nicht in den Krieg. Das hat sie nicht nötig. Meracydias Göttin ist in einer Zeit erwacht, die nicht zu wählen weiß, und noch im selben Monat kommen die Gesandten des Kaiserreichs, um es von ihr zu lernen. Im Vorbeigehen sehen sie zur Waage hinauf. Man hat ihnen gesagt, was in der goldenen Schale liegt, und sie merken sich die Lektion: Auf ihrer Waage wiegt ein Held weniger als eine Feder."
+        ],
+        "title": "Leichter als eine Feder",
+        "reason": "Sophia wog dich gegen die Feder eines Dieners und fand dich zu leicht"
+      },
+      "fr": {
+        "background": [
+          "La deuxième de la Triade est la plus sage. Sophia était la déesse des Méracydiens, qui, comme les Allagois l'ont noté avec un certain respect, pesaient chaque choix et savaient attendre. Ses fidèles ont laissé un plan pour le jour de son réveil, et ce jour est proche. Ses serviteurs se sont agités dans le laboratoire, et Unukalhai a discrètement fait en sorte qu'ils ne s'agitent plus jamais, ce qu'Y'shtola ne lui a pas pardonné.",
+          "Les Héritiers sont à leurs postes sur le Navire amiral. Krile et les Archontes tiendront les entraves ; vous entrerez dans l'unité de contention avec une troupe choisie. Vous y attend une femme de lumière et de pierre, couronnée d'épines de pensée, et devant elle flotte une grande balance, un plateau d'or, l'autre d'ombre. On lui a dit pourquoi vous êtes là. Elle penche la tête, sans colère, et laisse la balance s'immobiliser."
+        ],
+        "defeat": [
+          "Tout ce que vous faites tombe sur sa balance, et la balance penche toujours contre vous. Elle pose votre force d'un côté ; de l'autre apparaissent ses doubles, l'un après l'autre, jusqu'à ce que le sol de l'unité lui-même bascule et que vous glissiez dans la lumière de son quasar. Elle ne frappe pas pour tuer. Elle frappe pour achever la pesée.",
+          "Quand vous ne tenez plus debout, elle vous soulève de deux doigts et vous couche, tout doucement, sur le plateau d'or. Sur l'autre, elle pose une seule plume, prise à l'un de ses serviteurs morts. Votre plateau monte. Elle réfléchit longtemps. Puis elle ajoute de votre côté, car le jugement doit être juste : votre arme, votre armure pièce par pièce, votre bourse, votre nom, qu'elle tire de vous comme un fil. Le plateau monte encore. La plume reste en bas, lourde et certaine.",
+          "Alors elle vous laisse là. La balance flotte au-dessus du Navire amiral à la hauteur d'une tour, et vous gisez dans le plateau d'or, dans le vent, très haut au-dessus de l'île. Chaque jour, la Déesse vous pèse de nouveau, et chaque jour, elle trouve la même chose. Parfois, elle ajoute quelque chose de votre côté, pour s'en assurer. Cela n'aide jamais.",
+          "Elle ne part pas en guerre. Elle n'en a pas besoin. La déesse de Méracydia s'est éveillée dans un âge qui ne sait pas choisir, et avant la fin du mois, les envoyés de l'Empire viennent apprendre d'elle. En passant, ils lèvent les yeux vers la balance. On leur a dit ce que contient le plateau d'or, et ils retiennent la leçon : sur sa balance, un héros pèse moins qu'une plume."
+        ],
+        "title": "Plus léger qu'une plume",
+        "reason": "Sophia vous a pesé contre la plume d'un serviteur, et vous a jugé léger"
+      },
+      "zh": {
+        "background": [
+          "三斗神中的第二柱，是最聪明的一位。女神索菲娅是梅拉西迪亚之民的神。亚拉戈的记载不无敬意地写道，那个民族会权衡每一个抉择，也懂得等待。她的信徒为她苏醒的那一天留下了计划，而那一天已经近了。研究所里侍奉女神的信徒们曾蠢蠢欲动，蛇心悄悄确保了他们再也动不了。这件事，雅·修特拉至今没有原谅他。",
+          "拂晓的众人已在旗舰岛上各就各位。拘束装置由可露儿和贤人们控制，你则带着精选的队伍进入抑制区。等在里面的，是一个由光与石构成的女人，头戴思索的荆棘之冠，面前悬浮着一架巨大的天平，一边是金色的托盘，一边是影子。她已经知道你为何而来。她并不愤怒，只是歪了歪头，等天平静止下来。"
+        ],
+        "defeat": [
+          "你做的每一件事，都落在她的天平上，而天平总是朝对你不利的那边倾斜。她把你的力量放在一边，另一边便出现她的分身，一个接一个，直到抑制区的地面本身倾斜起来，你顺着地面滑进了她类星体的光芒里。她出手不是为了杀你，而是为了把你称完。",
+          "你站不起来了，她便用两根手指把你拈起，轻轻放进金色的托盘。另一边，她只放了一根羽毛，取自她一个已死的信徒。载着你的托盘升了起来。她想了很久。然后，因为审判必须公正，她往你这边添了些分量：你的武器，你的铠甲一件一件，你的钱袋，还有你的名字，她像抽丝一样把它从你身上抽了出来。托盘还在上升。那根羽毛留在下面，沉重而笃定。",
+          "于是她就让你挂在那里。天平悬在旗舰岛上空，有一座塔那么高，你躺在金色的托盘里，在风中，远远俯瞰着岛屿。女神每天都把你重新称一遍，每天得出的结论都一样。有时为了保险，她会往你这边再添一点东西。从来没有用过。",
+          "她并没有发动战争。她用不着。梅拉西迪亚的女神醒在了一个不懂如何抉择的时代，不到一个月，帝国的使者就来向她求教了。经过时，他们会抬头望一望那架天平。他们听说过金色托盘里躺着的是什么，也记住了这个教训：在她的天平上，一个英雄比一根羽毛还轻。"
+        ],
+        "title": "轻过一根羽毛",
+        "reason": "索菲娅用信徒的一根羽毛称你，结果你比羽毛还轻"
+      }
+    }
+  },
+  {
+    "battles": [2147503692, 2147503691],
+    "note": "Containment Bay Z1T9 (normal/Extreme) - Zurvan, the Demon",
+    "text": {
+      "en": {
+        "background": [
+          "The last of the Warring Triad is the Demon. Zurvan was a god of the Meracydian beasts, of fire and ice and conquest, and he has woken twice as angry as his brother and sister, for he has slept twice as long. His thralls were feeding him aether when you arrived. You smashed the devices and put him back into a fitful sleep, but not without a price.",
+          "Regula van Hydrus came to the facility this time to fight beside you, a legatus of the Empire, because some things are worse than Eorzea. He died there, standing between the Demon's thralls and Unukalhai, a boy he had every reason to hate, and with his last breath asked you to finish the job. Now the Scions hold the shackles, and the Demon, weakened, opens his eyes in the containment bay. He has four arms, a halberd of frost and flame, and he remembers you."
+        ],
+        "defeat": [
+          "Zurvan fights the way his people hunted, with roars and long silences. He freezes you to the floor, then melts the floor beneath you, then laughs as you fall through to the level below and comes after you. In the end he holds you up in one of his four hands, by the cloak, turning you to the light, as a hunter turns a catch to see what it will fetch at market.",
+          "And then he does something worse than killing you. He makes you a subject. There is another one already, he says, who bowed to him today, and he has Regula carried in, still in the uniform of the VIth, his face covered with his own cloak. The Demon kneels the two of you side by side at the foot of his throne, heads bowed, hands on the floor, the hero of Eorzea and the legatus of Garlemald, the first two subjects of a new Meracydia. Ice binds your knees to the stone.",
+          "There you stay, while he receives the others. Thralls come out of the walls, the old, the waking, the newly bent, and every one of them passes before the two of you and bows to their god and not to you. When the Scions finally fight their way into the bay, the first thing they see is the pair of you kneeling.",
+          "Unukalhai sees it too. He takes off his mask there, in front of everyone, for the only time. He had wanted to say something about the boy he once was, the world he lost and the hero he did not become. Now there is no one he can say it to. Above Azys Lla the sky turns red and white by turns, and the Demon goes out to find a world that will kneel."
+        ],
+        "title": "Two New Subjects",
+        "reason": "Zurvan made you kneel beside Regula's body as his first subjects"
+      },
+      "ja": {
+        "background": [
+          "三闘神の最後の一柱は、鬼神だ。ズルワーンはメラシディアの獣人たちの神で、炎と氷と征服を司る。兄妹の二倍長く眠った分、二倍怒って目覚めた。あなたが着いたとき、テンパードたちが神にエーテルを注いでいた。装置を壊し、神をもう一度浅い眠りに押し戻した。代償なしには済まなかった。",
+          "今回、レグラ・ヴァン・ヒュドルスは、あなたと並んで戦うために研究所へ来た。帝国の軍団長でありながら、エオルゼアより悪いものがあると知っていたからだ。彼は死んだ。鬼神の信徒と、憎む理由ならいくらでもあったはずの少年ウヌクアルハイとの間に立ちはだかって。最後の息で、あとを頼むと言い残した。いま、暁の面々が拘束具を押さえ、弱った鬼神が封鎖区画で目を開ける。四本の腕に、霜と炎の戟。あなたのことを、覚えていた。"
+        ],
+        "defeat": [
+          "ズルワーンは、彼の民が狩りをしたように戦う。咆哮と、長い沈黙で。あなたを床ごと凍りつかせ、その床を溶かし、下の階へ落ちていくのを笑いながら追ってくる。最後には四本の腕の一本で外套をつまんで掲げ、灯りに向けて回してみせた。狩人が獲物を、市でいくらになるか確かめるように。",
+          "それから、殺すよりも悪いことをした。あなたを臣下にしたのだ。今日、もうひとり膝をついた者がいる、と鬼神は言い、レグラを運び込ませた。第VI軍団の軍装のまま、顔は自分の外套で覆われている。鬼神は玉座の足元に、ふたりを並べて跪かせた。頭を垂れ、両手を床につけて。エオルゼアの英雄とガレマールの軍団長。新しきメラシディアの、最初の臣下ふたりである。膝は氷で石に縫いとめられた。",
+          "そこに、あなたは留め置かれた。鬼神がほかの者たちを迎える間も。テンパードが壁から現れる。古い者、目覚めたばかりの者、新たに膝を折った者。皆があなたたちふたりの前を通り、あなたたちにではなく、神に頭を下げていった。暁の面々がようやく区画へ斬り込んだとき、最初に目にしたのは、跪いたふたりの姿だった。",
+          "ウヌクアルハイもそれを見た。皆の前で、ただ一度だけ、仮面を外した。かつての自分のことを、失った世界のことを、なれなかった英雄のことを、話したかったのだ。もう、話す相手はいない。アジス・ラーの空が赤と白に交互に染まり、鬼神は、跪く世界を探しに出ていった。"
+        ],
+        "title": "ふたりの臣下",
+        "reason": "ズルワーンにレグラの亡骸と並べて跪かされ、最初の臣下にされた"
+      },
+      "de": {
+        "background": [
+          "Der Letzte der Kriegstriade ist der Dämon. Zurvan war ein Gott der meracydischen Tierwesen, ein Gott von Feuer, Eis und Eroberung, und er ist doppelt so zornig erwacht wie Bruder und Schwester, weil er doppelt so lange geschlafen hat. Seine Diener speisten ihn mit Äther, als du kamst. Du hast die Apparate zerschlagen und ihn zurück in einen unruhigen Schlaf gezwungen, doch nicht ohne Preis.",
+          "Regula van Hydrus war diesmal ins Forschungslabor gekommen, um an deiner Seite zu kämpfen, ein Legat des Kaiserreichs, weil manche Dinge schlimmer sind als Eorzea. Er starb dort, zwischen den Dienern des Dämons und Unukalhai, einem Jungen, den zu hassen er allen Grund hatte, und bat dich mit seinem letzten Atemzug, die Sache zu Ende zu bringen. Nun hält der Bund die Fesseln, und der Dämon öffnet geschwächt die Augen in der Arretur. Er hat vier Arme, eine Hellebarde aus Frost und Flamme, und er erinnert sich an dich."
+        ],
+        "defeat": [
+          "Zurvan kämpft, wie sein Volk jagte, mit Gebrüll und langen Pausen. Er friert dich am Boden fest, dann schmilzt er den Boden unter dir, dann lacht er, als du ins Stockwerk darunter fällst, und kommt dir nach. Am Ende hält er dich in einer seiner vier Hände am Umhang hoch und dreht dich im Licht, wie ein Jäger seine Beute dreht, um zu sehen, was sie auf dem Markt bringt.",
+          "Und dann tut er etwas Schlimmeres, als dich zu töten. Er macht dich zu seinem Untertan. Einen gebe es schon, sagt er, der heute vor ihm niedergesunken sei, und lässt Regula hereintragen, noch in der Uniform der VI., das Gesicht mit dem eigenen Umhang bedeckt. Der Dämon lässt euch beide nebeneinander am Fuß seines Throns knien, die Köpfe gesenkt, die Hände auf dem Boden, Eorzeas Held und Garlemalds Legat, die ersten beiden Untertanen eines neuen Meracydia. Eis bindet deine Knie an den Stein.",
+          "Dort bleibst du, während er die anderen empfängt. Diener kommen aus den Wänden, alte, erwachende, frisch gebeugte, und jeder zieht an euch beiden vorbei und verneigt sich vor seinem Gott, nicht vor euch. Als sich der Bund endlich in die Arretur durchkämpft, sieht er als Erstes euch zwei knien.",
+          "Unukalhai sieht es auch. Er nimmt dort vor allen die Maske ab, das einzige Mal. Er hatte etwas erzählen wollen, von dem Jungen, der er einmal war, von der Welt, die er verlor, und dem Helden, der er nicht wurde. Nun gibt es niemanden mehr, dem er es erzählen könnte. Über Azys Lla färbt sich der Himmel abwechselnd rot und weiß, und der Dämon zieht hinaus, um eine Welt zu suchen, die kniet."
+        ],
+        "title": "Zwei neue Untertanen",
+        "reason": "Zurvan ließ dich neben Regulas Leichnam knien, als seine ersten Untertanen"
+      },
+      "fr": {
+        "background": [
+          "Le dernier de la Triade est le Démon. Zurvan était un dieu des peuples bêtes de Méracydia, dieu du feu, de la glace et de la conquête, et il s'est éveillé deux fois plus furieux que son frère et sa sœur, ayant dormi deux fois plus longtemps. Ses serviteurs le gorgeaient d'éther à votre arrivée. Vous avez brisé les appareils et l'avez renvoyé à un sommeil agité, mais non sans y perdre quelqu'un.",
+          "Regula van Hydrus était venu cette fois au laboratoire pour se battre à vos côtés, légat de l'Empire, parce que certaines choses sont pires qu'Éorzéa. Il y est mort, dressé entre les serviteurs du Démon et Unukalhai, un garçon qu'il avait toutes les raisons de haïr, et de son dernier souffle, il vous a demandé de finir le travail. Les Héritiers tiennent maintenant les entraves, et le Démon, affaibli, ouvre les yeux dans l'unité de contention. Il a quatre bras, une hallebarde de givre et de flamme, et il se souvient de vous."
+        ],
+        "defeat": [
+          "Zurvan se bat comme chassait son peuple, avec des rugissements et de longs silences. Il vous fige au sol dans la glace, puis fait fondre le sol sous vous, puis rit de vous voir tomber à l'étage inférieur et vous suit. Pour finir, il vous tient en l'air par la cape, dans l'une de ses quatre mains, et vous fait tourner dans la lumière, comme un chasseur retourne sa prise pour juger de son prix au marché.",
+          "Et il fait alors pire que vous tuer. Il fait de vous un sujet. Il y en a déjà un, dit-il, qui s'est incliné devant lui aujourd'hui, et il fait apporter Regula, toujours dans l'uniforme de la VIe, le visage couvert de sa propre cape. Le Démon vous agenouille tous deux côte à côte au pied de son trône, tête basse, mains au sol, le héros d'Éorzéa et le légat de Garlemald, premiers sujets d'une nouvelle Méracydia. La glace soude vos genoux à la pierre.",
+          "Vous y restez pendant qu'il reçoit les autres. Des serviteurs sortent des murs, les anciens, les éveillés, ceux qu'il vient de faire plier, et chacun passe devant vous deux pour s'incliner devant son dieu, et non devant vous. Quand les Héritiers parviennent enfin dans l'unité, la première chose qu'ils voient, c'est vous deux à genoux.",
+          "Unukalhai le voit aussi. Il ôte son masque, là, devant tout le monde, pour la seule fois. Il voulait parler du garçon qu'il avait été, du monde qu'il avait perdu et du héros qu'il n'était pas devenu. Il n'y a plus personne à qui le dire. Au-dessus d'Azys Lla, le ciel vire au rouge, puis au blanc, puis au rouge, et le Démon part chercher un monde qui sache s'agenouiller."
+        ],
+        "title": "Deux nouveaux sujets",
+        "reason": "Zurvan vous a agenouillé près du corps de Regula, ses premiers sujets"
+      },
+      "zh": {
+        "background": [
+          "三斗神的最后一柱，是鬼神。祖尔宛是梅拉西迪亚兽人们信奉的神，掌管火焰、寒冰与征服。他比哥哥和姐姐多睡了一倍的时间，醒来时也就多了一倍的怒火。你赶到时，他的信徒们正在给他灌注以太。你砸毁了装置，把他重新压回不安的浅眠，可这一切并非没有代价。",
+          "这一次，雷古拉·范·休著斯是来研究所与你并肩作战的。身为帝国的军团长，他明白有些东西比艾欧泽亚更可怕。他死在了那里，挡在鬼神的信徒与蛇心之间，而那个少年，他本有一百个理由去恨。咽气前，他托你把事情做完。如今拂晓的众人控制着拘束装置，虚弱的鬼神在抑制区里睁开了眼睛。他有四条手臂，一柄冰火交织的长戟，而且，他记得你。"
+        ],
+        "defeat": [
+          "祖尔宛战斗的方式，和他的子民狩猎时一样，咆哮，然后长久地沉默。他把你冻在地上，再把你身下的地面融化，笑着看你跌进下一层，然后追下来。最后，他用四只手中的一只拎着你的斗篷把你提起来，对着光转了转，像猎人翻看猎物，估量它在集市上能卖几个钱。",
+          "随后他做了一件比杀死你更糟的事：他让你成了他的臣民。今天已经有一个人跪在了他面前，他说，叫人把雷古拉抬了进来。那人还穿着第六军团的军服，脸上盖着自己的斗篷。鬼神让你们俩并排跪在王座脚下，低着头，双手撑地：艾欧泽亚的英雄，加雷马的军团长，新梅拉西迪亚的头两位臣民。寒冰把你的膝盖冻在了石头上。",
+          "你就一直跪在那里，看他接见其他人。信徒们从墙里走出来，有古老的，有刚醒的，也有新近屈服的，个个从你们俩面前经过，向他们的神鞠躬，而不是向你们。当拂晓的众人终于杀进抑制区时，他们最先看到的，就是跪着的你们俩。",
+          "蛇心也看到了。他当着所有人的面，摘下了面具，那是唯一的一次。他本想讲一讲从前的自己，讲一讲他失去的那个世界，和他没能成为的那个英雄。现在，已经没有可以讲给谁听的人了。阿济兹拉上空一会儿染成赤红，一会儿变作惨白，鬼神出发了，去寻找一个肯下跪的世界。"
+        ],
+        "title": "两位新臣民",
+        "reason": "祖尔宛让你跪在雷古拉的遗体旁，成了他的头两位臣民"
+      }
+    }
+  },
+  {
+    "battles": [2147503688, 2147503687],
+    "note": "the Minstrel's Ballad: Nidhogg's Rage / the Final Steps of Faith - Nidhogg on the Steps of Faith",
+    "text": {
+      "en": {
+        "background": [
+          "You killed him once, at the Aery. It did not take. Estinien carried both his eyes home as trophies, and Nidhogg was waiting in them. Now the great wyrm wears the Azure Dragoon like a suit of armor, scales grown over the man's face, and the Horde has come behind him to the Steps of Faith, the long bridge that leads to the gates of Ishgard.",
+          "The city's knights have fallen back to the last barricade. Hraesvelgr has lent you what he could. Alphinaud has gone to look for some way to reach the man inside the dragon. And on the bridge before you, where the snow is already black with soot, Nidhogg spreads his wings. When he speaks, he speaks with two voices, and one of them belongs to your friend."
+        ],
+        "defeat": [
+          "It is Estinien's voice that mocks you. That is the cruelty of it. “Too slow,” it says, as it used to in the training yard, and then the great claw comes down. “Your guard, friend. Always your guard.” When you fall, the dragon leans down until his breath steams on your face, and for a moment you think you see the man behind the eyes. Then the eyes laugh.",
+          "He does not leave you on the bridge. He picks you up in his jaws, gently, as a hound carries a bird, and walks with you the whole length of the Steps toward the city. The Horde parts for him. At the great gate he stops, lifts you, and knocks. Once. Twice. A third time, so that the bronze rings with it and the knights behind the barricade hear every blow. It is your armor that strikes the door. Then your helm. Then you.",
+          "When the gate does not open, he sets you down against it, propped upright, facing the city, like a messenger waiting for an answer. He settles on the bridge with his chin on his claws. He will wait, his two voices tell the walls. He has learned patience in a thousand years. Through the slit in the gate the defenders can see you there, all night, in the snow.",
+          "In the morning the gate opens. It is not opened by force. The Archbishop's men have gone, Ser Aymeric is not yet strong enough, and there are people in Ishgard who decide that a city whose champion is used as a knocker had better negotiate. Nidhogg walks in on foot, in the body of the Azure Dragoon, and the crowd that cheered Estinien a hundred times bows its head as he passes."
+        ],
+        "title": "Knocking at the Gate",
+        "reason": "Nidhogg knocked on Ishgard's gate with your body and they let him in"
+      },
+      "ja": {
+        "background": [
+          "一度はドラゴンズエアリーで倒した。だが、それで終わりではなかった。エスティニアンが戦利品として持ち帰った両の眼の中で、ニーズヘッグは待っていたのだ。いま邪竜は蒼の竜騎士を鎧のようにまとい、男の顔には鱗が生えている。その背後に眷属を従え、皇都の門へ続く長い橋、雲廊へとやって来た。",
+          "皇都の騎士たちは最後のバリケードまで退いた。フレースヴェルグは、与えられるだけの力をあなたに与えた。アルフィノは、竜の中の男に届く手立てを探しに行った。そして、煤で雪が黒く染まった橋の上で、ニーズヘッグが翼を広げる。語る声はふたつ。そのひとつは、あなたの友のものだった。"
+        ],
+        "defeat": [
+          "あなたを嘲るのは、エスティニアンの声だった。それこそが残酷だった。「遅い」と、かつての稽古場と同じように言い、それから巨大な爪が振り下ろされる。「構えだ、相棒。いつも構えだ」。倒れたあなたの顔に息が湯気となってかかるほど、竜が首を下ろす。一瞬、眼の奥に男の姿が見えた気がした。それから、眼が笑った。",
+          "橋に置き去りにはしなかった。猟犬が鳥を運ぶように、そっと顎でくわえ上げ、雲廊を端から端まで歩いて皇都へ向かう。眷属が道を開けた。大門の前で立ち止まると、あなたを持ち上げ、叩いた。一度。二度。三度目は青銅が鳴り響くほどに強く、バリケードの陰の騎士たちに一打ごとが聞こえるように。門を打ったのは、あなたの鎧だった。次に兜。そして、あなた自身。",
+          "門が開かないので、竜はあなたを門に立てかけて座らせた。都のほうを向かせて。返事を待つ使者のように。それから橋の上に寝そべり、前足に顎を載せる。待とう、とふたつの声が城壁に告げた。千年で辛抱は覚えた、と。門の覗き窓から、守り手たちは夜通し、雪の中のあなたを見ていた。",
+          "朝になって、門は開いた。力ずくでではない。教皇の兵はもういない。アイメリクはまだ力を取り戻していない。そして皇都には、英雄が門叩きに使われるような都は交渉したほうがよいと決める者たちがいた。ニーズヘッグは蒼の竜騎士の体で、徒歩で入城した。エスティニアンに百度も喝采を送った群衆が、その前で頭を垂れた。"
+        ],
+        "title": "門を叩く者",
+        "reason": "ニーズヘッグがあなたの体で皇都の門を叩き、門は内から開かれた"
+      },
+      "de": {
+        "background": [
+          "Einmal hast du ihn schon getötet, im Nest des Drachen. Es hielt nicht. Estinien trug seine beiden Augen als Trophäen heim, und Nidhogg wartete darin. Nun trägt der große Drache den Azur-Drachenreiter wie eine Rüstung, Schuppen sind dem Mann übers Gesicht gewachsen, und die Drachenbrut ist ihm zum Schicksalsweg gefolgt, der langen Brücke vor den Toren Ishgards.",
+          "Die Ritter der Stadt haben sich hinter die letzte Barrikade zurückgezogen. Hraesvelgr hat dir geliehen, was er konnte. Alphinaud sucht nach einem Weg, den Mann im Drachen zu erreichen. Und auf der Brücke vor dir, wo der Schnee schon schwarz von Ruß ist, breitet Nidhogg die Schwingen aus. Wenn er spricht, spricht er mit zwei Stimmen, und eine davon gehört deinem Freund."
+        ],
+        "defeat": [
+          "Es ist Estiniens Stimme, die dich verhöhnt. Das ist das Grausame daran. „Zu langsam“, sagt sie, wie früher auf dem Übungsplatz, und dann fährt die große Klaue herab. „Deine Deckung, Freund. Immer deine Deckung.“ Als du fällst, beugt sich der Drache herunter, bis sein Atem dir ins Gesicht dampft, und einen Augenblick glaubst du den Mann hinter den Augen zu sehen. Dann lachen die Augen.",
+          "Er lässt dich nicht auf der Brücke liegen. Er hebt dich behutsam mit dem Maul auf, wie ein Hund einen Vogel trägt, und geht mit dir die ganze Länge des Schicksalswegs bis zur Stadt. Die Brut weicht vor ihm zurück. Am großen Tor bleibt er stehen, hebt dich und klopft. Einmal. Zweimal. Ein drittes Mal, dass die Bronze dröhnt und die Ritter hinter der Barrikade jeden Schlag hören. Erst schlägt deine Rüstung gegen das Tor. Dann dein Helm. Dann du.",
+          "Als das Tor sich nicht öffnet, setzt er dich davor ab, aufrecht angelehnt, das Gesicht zur Stadt, wie einen Boten, der auf Antwort wartet. Er legt sich auf die Brücke, das Kinn auf den Krallen. Er werde warten, sagen seine zwei Stimmen den Mauern. In tausend Jahren lerne man Geduld. Durch den Spalt im Tor sehen die Verteidiger dich die ganze Nacht dort sitzen, im Schnee.",
+          "Am Morgen öffnet sich das Tor. Nicht mit Gewalt. Die Männer des Papstes sind fort, Aymeric ist noch nicht stark genug, und es gibt Leute in Ishgard, die beschließen, eine Stadt, deren Held als Türklopfer dient, solle lieber verhandeln. Nidhogg geht zu Fuß hinein, im Leib des Azur-Drachenreiters, und die Menge, die Estinien hundertmal zugejubelt hat, senkt die Köpfe, als er vorbeigeht."
+        ],
+        "title": "Es klopft am Tor",
+        "reason": "Nidhogg klopfte mit dir an Ishgards Tor, und man ließ ihn herein"
+      },
+      "fr": {
+        "background": [
+          "Vous l'avez déjà tué une fois, dans L'Aire. Cela n'a pas suffi. Estinien a rapporté ses deux yeux en trophées, et Nidhogg attendait dedans. Le grand dragon porte maintenant le Dragon d'azur comme une armure, des écailles ont poussé sur le visage de l'homme, et la horde l'a suivi jusqu'à l'Avancée de la Foi, le long pont qui mène aux portes d'Ishgard.",
+          "Les chevaliers de la ville se sont repliés derrière la dernière barricade. Hraesvelgr vous a prêté ce qu'il a pu. Alphinaud cherche un moyen d'atteindre l'homme enfermé dans le dragon. Et sur le pont, devant vous, là où la neige est déjà noire de suie, Nidhogg déploie ses ailes. Quand il parle, c'est avec deux voix, et l'une d'elles est celle de votre ami."
+        ],
+        "defeat": [
+          "C'est la voix d'Estinien qui se moque de vous. Voilà la cruauté. « Trop lent », dit-elle, comme autrefois dans la cour d'entraînement, puis la grande griffe s'abat. « Ta garde, l'ami. Toujours ta garde. » Quand vous tombez, le dragon se penche jusqu'à ce que son souffle fume sur votre visage, et l'espace d'un instant, vous croyez voir l'homme derrière les yeux. Puis les yeux rient.",
+          "Il ne vous laisse pas sur le pont. Il vous prend dans sa gueule, doucement, comme un chien rapporte un oiseau, et marche avec vous sur toute la longueur de l'Avancée jusqu'à la ville. La horde s'écarte devant lui. À la grande porte, il s'arrête, vous soulève et frappe. Une fois. Deux fois. Une troisième, si fort que le bronze résonne et que les chevaliers derrière la barricade entendent chaque coup. C'est votre armure qui heurte la porte. Puis votre casque. Puis vous.",
+          "La porte ne s'ouvrant pas, il vous dépose contre elle, assis, tourné vers la ville, comme un messager qui attend une réponse. Il s'installe sur le pont, le menton sur les griffes. Il attendra, disent ses deux voix aux murailles. En mille ans, on apprend la patience. Par la fente de la porte, les défenseurs vous voient là toute la nuit, dans la neige.",
+          "Au matin, la porte s'ouvre. Pas de force. Les hommes de l'Archevêque sont partis, Aymeric n'est pas encore assez fort, et il se trouve des gens à Ishgard pour décider qu'une ville dont le champion sert de heurtoir ferait mieux de négocier. Nidhogg entre à pied, dans le corps du Dragon d'azur, et la foule qui a acclamé Estinien cent fois baisse la tête à son passage."
+        ],
+        "title": "Le heurtoir",
+        "reason": "Nidhogg a frappé à la porte d'Ishgard avec votre corps, et on a ouvert"
+      },
+      "zh": {
+        "background": [
+          "你在龙巢神殿杀过他一次，可那并没有用。埃斯蒂尼安把他的两只眼睛当作战利品带回了家，而尼德霍格就在那两只眼睛里等着。如今，邪龙像穿铠甲一样穿着苍天之龙骑士，鳞片爬满了那个男人的脸。他身后跟着眷属大军，来到了云廊，那座通往伊修加德城门的长桥。",
+          "皇都的骑士们已经退守到最后一道路障之后。赫拉斯瓦尔格把能借的力量都借给了你。阿尔菲诺去寻找办法，想触及龙体之中的那个人。而在你面前的桥上，积雪早已被烟灰染黑，尼德霍格展开了双翼。他开口时有两个声音，其中一个，是你朋友的声音。"
+        ],
+        "defeat": [
+          "嘲笑你的，正是埃斯蒂尼安的声音，这才是最残忍的地方。“太慢了。”它说，就像从前在练武场上那样，接着巨爪落了下来。“架势，伙计。永远是你的架势。”你倒下后，龙低下头来，近得吐息在你脸上蒸腾。有那么一瞬间，你以为看见了眼睛后面的那个人。然后，那双眼睛笑了。",
+          "他没有把你丢在桥上。他用嘴轻轻衔起你，像猎犬叼着一只鸟，衔着你走完了整座云廊，直到城下。眷属们为他让开道路。在大门前，他停下来，把你举起，敲门。一下。两下。第三下敲得青铜嗡嗡作响，让路障后面的骑士每一下都听得清清楚楚。先撞上门的是你的铠甲，然后是头盔，然后是你。",
+          "门没有开，他就把你靠在门上放好，让你坐直，面朝城里，像一个等着回音的信使。他在桥上趴下，下巴搁在爪子上。他会等的，他的两个声音对着城墙说。一千年，足够学会耐心了。整整一夜，守城的人透过门缝都能看见你坐在那里，坐在雪中。",
+          "早上，城门开了。不是被攻破的。教皇的人已经走了，艾默里克还没有恢复元气，而伊修加德有人认定，一座自家英雄被拿来当门环的城市，还是谈判为好。尼德霍格以苍天之龙骑士的身躯，徒步走进了城。曾经上百次为埃斯蒂尼安欢呼的人群，在他经过时低下了头。"
+        ],
+        "title": "叩门的人",
+        "reason": "尼德霍格拿你的身体叩响伊修加德的城门，城门从里面打开了"
+      }
+    }
+  },
+  {
+    "battles": [2147488652],
+    "note": "The Carteneau Flats: Heliodrome (Fly Free, My Pretty) - Grynewaht at Omega's resting place",
+    "text": {
+      "en": {
+        "background": [
+          "Under the Carteneau Flats lies Omega, an ancient war machine that Allag dug up and never understood, and the dreadwyrm that Bahamut's followers have called down is loose over Gyr Abania. Nero tol Scaeva, a Garlean engineer with a high opinion of himself and no loyalty to anyone, says the machine was made to hunt exactly such a beast. Cid has agreed to wake it, for want of anything better.",
+          "So the Excelsior has brought you to the Heliodrome with Cid, Nero, Yda, Yugiri and Gosetsu, the loud Doman samurai who has been with you for three days and already seems like a fixture. But the Empire knew about Omega long before you. A squad of imperial soldiers is waiting at the entrance, and in front of them stands a big Roegadyn in Garlean plate, delighted with his numbers. His name is Grynewaht, and he would like you to surrender."
+        ],
+        "defeat": [
+          "Nero, true to form, slips away through a teleporter the moment the shooting starts, and Cid runs after him. Gosetsu holds a doorway against six men. Yda fights like someone with nothing left to lose. That leaves you facing Grynewaht, who has never once in his life been the best at anything, and who cannot believe his luck. When you go down, he stands over you for a full minute, breathing hard, as though waiting for someone to tell him it does not count.",
+          "Nobody does, and he becomes very busy. He has a medicus fetched who can draw. Then he sits down on you, comfortably, as one sits on a log, one fist on his hip, the other raised, and orders the scene to be sketched for his application for promotion. The first drawing does not show his best side. The second shows too little of you. They do it four times. In between he makes his men line up and file past, so that each can swear afterward to have seen it.",
+          "Meanwhile, under the Flats, Omega wakes. Nero, who has never cared whose flag he serves as long as somebody admires his work, finds that Grynewaht's commanders admire it a great deal. Omega flies that evening, as planned. It flies under imperial colors.",
+          "Grynewaht has the sketch framed. It hangs in the officers' mess of the XIIth Legion with a little brass plate, misspelled, and he tells the story at every dinner, longer each time. When the Empire's newest weapon burns its first Alliance camp in Gyr Abania, it is he who gets the medal. He sits on that too, for the portrait."
+        ],
+        "title": "Grynewaht's Finest Hour",
+        "reason": "Grynewaht sat on you to have his portrait sketched while Omega was taken"
+      },
+      "ja": {
+        "background": [
+          "カルテノー平原の地下には、アラグが掘り出したものの理解しきれなかった古代の兵器、オメガが眠っている。そしてバハムートの信奉者が呼び降ろした竜神は、ギラバニアの空に放たれたままだ。自信過剰で誰にも忠誠を持たぬガレアンの技師、ネロ・トル・スカエウァによれば、あの兵器はまさにそういう獣を狩るために造られたという。ほかに手もなく、シドは起動を引き受けた。",
+          "こうしてエンタープライズ・エクセルシオは、シド、ネロ、イダ、ユウギリ、そしてゴウセツを乗せて平原へやって来た。ゴウセツは声の大きいドマの侍で、合流してまだ三日なのに、もうすっかり一行の一部になっている。だが帝国は、あなたたちよりずっと前からオメガを知っていた。入口では帝国兵の一隊が待ち受け、その先頭に、ガレアンの鎧を着た大柄なルガディンが、数の優位にご満悦で立っている。名はグリーンワート。降伏をご所望だ。"
+        ],
+        "defeat": [
+          "撃ち合いが始まるや、ネロはいつものごとく転送装置で姿を消し、シドがそれを追った。ゴウセツは戸口で六人を食い止める。イダは失うものを持たぬ者の戦い方をしている。残ったのは、生まれてこのかた何ひとつ一番になったことがなく、自分の幸運が信じられないグリーンワートと、あなただった。あなたが倒れると、彼はまるまる一分、肩で息をしながら見下ろしていた。今のは無しだと、誰かが言い出すのを待つように。",
+          "誰も言わなかったので、彼はたいそう忙しくなった。絵の描ける衛生兵を呼びにやる。それからあなたの上に、丸太にでも座るように悠々と腰を下ろし、片手を腰に、片手を振り上げ、この場面を昇進願いのために描けと命じた。一枚目は自分のよい側が描けていない。二枚目はあなたの映りが小さすぎる。四度描き直させた。その合間には部下を整列させて前を行進させた。あとで全員が、確かに見たと証言できるように。",
+          "その間に、平原の地下でオメガが目を覚ました。自分の仕事を褒めてくれさえすれば、どの旗の下で働こうと気にしないネロは、グリーンワートの上官たちが大いに褒めてくれることに気づいた。オメガはその晩、予定どおりに飛び立った。帝国の旗印を掲げて。",
+          "グリーンワートは絵を額に入れさせた。第XII軍団の士官食堂に、綴りを間違えた小さな真鍮の札とともに掛かっている。彼は晩餐のたびにその話をし、話は毎回長くなる。帝国の新兵器がギラバニアで同盟軍の最初の野営地を焼いたとき、勲章を受けたのも彼だった。肖像画のために、それにも腰掛けた。"
+        ],
+        "title": "グリーンワート一世一代",
+        "reason": "グリーンワートに腰掛けにされ肖像画を描かれる間、オメガを奪われた"
+      },
+      "de": {
+        "background": [
+          "Unter der Carteneauer Heide liegt Omega, eine uralte Kriegsmaschine, die Allag ausgrub und nie verstand, und der Drachengott, den Bahamuts Anhänger herbeigerufen haben, ist über Gyr Abania frei. Nero tol Scaeva, ein garleischer Ingenieur mit hoher Meinung von sich und keinerlei Treue zu irgendwem, sagt, die Maschine sei genau für die Jagd auf so ein Biest gebaut. Mangels besserer Ideen hat Cid zugestimmt, sie zu wecken.",
+          "Also hat die Enterprise Excelsior dich mit Cid, Nero, Yda, Yugiri und Gosetsu zum Heliodrom gebracht, Gosetsu, dem lauten Samurai aus Doma, der erst seit drei Tagen dabei ist und schon zum Inventar zu gehören scheint. Doch das Kaiserreich wusste lange vor euch von Omega. Am Eingang wartet ein Trupp garleischer Soldaten, und davor steht ein großer Roegadyn in garleischer Rüstung, hoch erfreut über seine Überzahl. Er heißt Grynewaht, und er hätte gern, dass ihr euch ergebt."
+        ],
+        "defeat": [
+          "Nero verschwindet, wie es seine Art ist, beim ersten Schuss durch einen Teleporter, und Cid rennt ihm nach. Gosetsu hält eine Tür gegen sechs Mann. Yda kämpft wie jemand, der nichts mehr zu verlieren hat. Bleibt Grynewaht, der in seinem ganzen Leben noch nie in irgendetwas der Beste war und sein Glück nicht fassen kann. Als du fällst, steht er eine volle Minute schwer atmend über dir, als warte er darauf, dass jemand sagt, das gelte nicht.",
+          "Niemand sagt es, und er hat plötzlich viel zu tun. Er lässt einen Medicus holen, der zeichnen kann. Dann setzt er sich bequem auf dich, wie auf einen Baumstamm, eine Faust in die Hüfte gestemmt, die andere erhoben, und befiehlt, die Szene für sein Beförderungsgesuch festzuhalten. Auf der ersten Zeichnung ist seine Schokoladenseite nicht zu sehen. Auf der zweiten zu wenig von dir. Sie machen es viermal. Zwischendurch lässt er seine Leute antreten und an euch vorbeimarschieren, damit jeder später schwören kann, es gesehen zu haben.",
+          "Unterdessen erwacht unter der Heide Omega. Nero, dem es noch nie wichtig war, unter wessen Flagge er dient, solange jemand seine Arbeit bewundert, stellt fest, dass Grynewahts Vorgesetzte sie sehr bewundern. Omega fliegt an diesem Abend, wie geplant. Unter garleischen Farben.",
+          "Grynewaht lässt die Zeichnung rahmen. Sie hängt in der Offiziersmesse der XII. Legion, mit einem kleinen Messingschild, falsch geschrieben, und er erzählt die Geschichte bei jedem Essen, jedes Mal länger. Als die neueste Waffe des Kaiserreichs in Gyr Abania das erste Lager der Allianz niederbrennt, bekommt er den Orden. Für das Porträt setzt er sich auch darauf."
+        ],
+        "title": "Grynewahts große Stunde",
+        "reason": "Grynewaht ließ sich auf dir sitzend zeichnen, während Omega verloren ging"
+      },
+      "fr": {
+        "background": [
+          "Sous la plaine de Carteneau repose Oméga, une machine de guerre antique qu'Allag avait exhumée sans jamais la comprendre, et le dragon que les fidèles de Bahamut ont invoqué rôde au-dessus de Gyr Abania. Nero tol Scaeva, un ingénieur garlemaldais qui se tient en haute estime et n'est fidèle à personne, assure que la machine a été conçue pour chasser exactement ce genre de bête. Faute de mieux, Cid a accepté de la réveiller.",
+          "L'Entreprise Excelsior vous a donc déposé à l'Héliodrome avec Cid, Nero, Yda, Yugiri et Gosetsu, ce samouraï doman tonitruant qui ne vous accompagne que depuis trois jours et semble déjà faire partie des meubles. Mais l'Empire connaissait Oméga bien avant vous. Une escouade impériale attend à l'entrée, et devant elle se tient un grand Roegadyn en armure garlemaldaise, ravi de sa supériorité numérique. Il s'appelle Grynewaht, et il aimerait bien que vous vous rendiez."
+        ],
+        "defeat": [
+          "Fidèle à lui-même, Nero s'éclipse par un téléporteur dès les premiers tirs, et Cid court après lui. Gosetsu tient une porte contre six hommes. Yda se bat comme quelqu'un qui n'a plus rien à perdre. Reste Grynewaht, qui n'a jamais été le meilleur en quoi que ce soit et n'en croit pas sa chance. Quand vous tombez, il reste une bonne minute au-dessus de vous, haletant, comme s'il attendait qu'on lui dise que cela ne compte pas.",
+          "Personne ne le dit, et le voilà fort occupé. Il fait venir un medicus qui sait dessiner. Puis il s'assied sur vous, confortablement, comme sur une bûche, un poing sur la hanche, l'autre levé, et ordonne qu'on croque la scène pour sa demande de promotion. Le premier dessin ne montre pas son meilleur profil. Le deuxième montre trop peu de vous. On recommence quatre fois. Entre deux esquisses, il fait défiler ses hommes devant vous, pour que chacun puisse jurer plus tard l'avoir vu.",
+          "Pendant ce temps, sous la plaine, Oméga s'éveille. Nero, qui s'est toujours moqué du drapeau qu'il sert pourvu qu'on admire son travail, découvre que les supérieurs de Grynewaht l'admirent énormément. Oméga s'envole le soir même, comme prévu. Sous les couleurs de l'Empire.",
+          "Grynewaht fait encadrer le dessin. Il est accroché au mess des officiers de la XIIe légion, avec une petite plaque de laiton mal orthographiée, et il raconte l'histoire à chaque dîner, un peu plus longue chaque fois. Quand la nouvelle arme de l'Empire incendie son premier camp de l'Alliance à Gyr Abania, c'est lui qui reçoit la médaille. Pour le portrait, il s'assied dessus aussi."
+        ],
+        "title": "La grande heure de Grynewaht",
+        "reason": "Grynewaht s'est fait portraiturer assis sur vous, et l'on a pris Oméga"
+      },
+      "zh": {
+        "background": [
+          "加尔提诺平原的地下，沉睡着欧米茄，一台古老的战争兵器，亚拉戈人把它挖了出来，却始终没有弄懂。而巴哈姆特的信徒召唤下来的龙神，正在基拉巴尼亚上空肆虐。尼禄·托尔·斯卡艾瓦，一个自视甚高、对谁都谈不上忠诚的加雷马工程师说，那台兵器正是为猎杀这种怪物而造的。西德想不出更好的办法，只好同意唤醒它。",
+          "于是企业号埃克塞尔西奥载着你，以及西德、尼禄、伊达、夕雾和豪雪，来到了平原。豪雪是个嗓门很大的多玛武士，才跟你们走了三天，就好像一直都在队伍里似的。然而帝国早在你们之前就知道了欧米茄。入口处，一队帝国兵已经等候多时，领头的是一个穿加雷马铠甲的高大鲁加族，正为自己人多势众得意洋洋。他叫格林瓦特，希望你们乖乖投降。"
+        ],
+        "defeat": [
+          "枪声一响，尼禄就一如既往地钻进传送装置溜了，西德追了上去。豪雪一个人守着一道门挡住六个敌兵，伊达打得像个什么都不剩可输的人。剩下的，就是你和格林瓦特。这个人这辈子从来没在任何事上拿过第一，此刻简直不敢相信自己的好运。你倒下后，他喘着粗气在你上方站了整整一分钟，像是在等谁跳出来说这次不算。",
+          "谁也没这么说，于是他忙碌了起来。他叫人找来一个会画画的医护兵，然后舒舒服服地坐到你身上，像坐在一截木头上，一只拳头叉着腰，另一只高高举起，命令把这一幕画下来，好附在他的晋升申请里。第一张没画出他最上相的那一面，第二张又把你画得太小。一共画了四遍。间隙里，他还让部下列队从你们面前走过，好让每个人日后都能发誓亲眼见过。",
+          "就在这时，平原地下的欧米茄醒了。尼禄向来不在乎替谁的旗帜干活，只要有人欣赏他的作品就行，而他发现，格林瓦特的上司们非常欣赏。欧米茄当晚按计划起飞了，挂的是帝国的旗号。",
+          "格林瓦特把那张画装进了画框，挂在第十二军团的军官食堂里，下面钉着一块拼错了字的小铜牌。每次吃饭他都要把这个故事讲一遍，一次比一次长。当帝国的这件最新兵器在基拉巴尼亚烧毁同盟军的第一座营地时，领勋章的也是他。为了画像，他把勋章也坐在了屁股底下。"
+        ],
+        "title": "格林瓦特的高光时刻",
+        "reason": "格林瓦特坐在你身上让人画像，欧米茄就这样落入了帝国手中"
+      }
+    }
+  }
+]

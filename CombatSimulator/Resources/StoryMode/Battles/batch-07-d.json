@@ -1,0 +1,158 @@
+[
+  {
+    "battles": [
+      2147513688
+    ],
+    "note": "Alexander - The Breath of the Creator (A10) - Lamebrix Strikebocks, goblin mercenary in heavy gear, trap fighter, guarding the lift to Central Control",
+    "text": {
+      "en": {
+        "background": [
+          "So it is true: Alexander can move through time. Whoever holds the controls can go back and win every battle he ever lost. All that Quickthinx lacks is for a small girl to read one sentence aloud, and Roundrox is sitting in Central Control at this moment, bound to a chair of iron. Cid and the others are cutting their way up through Midas. Your road is shorter and dirtier. It leads in by the nose.",
+          "At the end of the passage there is a moving platform that goes straight to her. In front of it stands the one goblin in the Illuminati who does not care about the future at all. Lamebrix Strikebocks fights for coin, by the day, in advance. He has had the whole night to prepare this room. Somewhere there are spikes, somewhere there is ice, and he is leaning on a lever and inquiring who is going to pay for the overtime."
+        ],
+        "defeat": [
+          "You watch his weapon, as one does. You ought to have watched the floor. He hops left, and a plate sinks under your boot; he hops right, and there is a saw. He does not hate you. He whistles as he works, and once, as you hang in a net, he corrects the position of a spring with a tiny screwdriver. “Nice and steady. Lamebrix is paid by piece, not by hour!”",
+          "Afterward he sits down on you, licks his pencil and writes the bill. Item: one uplander, defeated. Item: spikes, sixteen, blunted on same. Item: insults, two, half price. Since you cannot pay, he collects what is there. He weighs your armor on a hand scale. He bites your coins, and gives one back, out of pity, because it is false.",
+          "Then he holds an auction on the lift. Your boots go to a tunnel guard, your weapon to a cook, who needs a spit. At the end there is only you, and no bids. He lowers the price, he throws in a net, he lowers it again. A cleaner finally takes you for half a gil, to wedge open a door that has always slammed.",
+          "It is the door to Central Control. You lie in it with your cheek on the sill while they go in and out, and you can hear every word. It is a short sentence, and Roundrox reads it very nicely. Then there is a jolt, and you have never existed at all, and the door slams."
+        ],
+        "title": "Sold for Half a Gil",
+        "reason": "Lamebrix billed you, auctioned your gear and sold you as a doorstop"
+      },
+      "ja": {
+        "background": [
+          "本当だったのだ。アレキサンダーは時を渡る。操る者は過去へ戻り、負けた戦いをひとつ残らず勝ちに変えられる。クイックシンクスに足りないのは、小さな女の子がある一文を読み上げることだけ。そのラウンドロクスは今この瞬間も中央管制室で、鉄の椅子に縛られている。シドたちはミダースの側から斬り上がっている。あなたの道はもっと短く、もっと汚い。鼻の穴から入るのだ。",
+          "通路の果てに、彼女のもとへまっすぐ届く昇降機がある。その前に立つのは、「青の手」でただひとり、未来などどうでもいいと思っているゴブリンだ。傭兵のレイムプリクスは金で戦う。日払い、しかも前払いで。この部屋に仕掛けを施す時間は、ひと晩たっぷりあった。どこかに棘があり、どこかに氷がある。彼はレバーに寄りかかり、残業代は誰が払うのかと訊いてきた。"
+        ],
+        "defeat": [
+          "戦いの常として、あなたは相手の武器を見ていた。見るべきは床だった。彼が左へ跳ねれば足元の板が沈み、右へ跳ねれば、そこには鋸がある。恨みはないらしい。口笛を吹きながら働き、あなたが網に吊られているあいだに、小さなねじ回しでばねの位置を直しさえした。「そのまま、動くナヨ。こっちは出来高払いなんダ！」",
+          "済むと、あなたに腰を下ろし、鉛筆を舐めて請求書を書き始めた。ひとつ、ウエビト一名撃破。ひとつ、同人により棘十六本刃こぼれ。ひとつ、悪口二回、半額。あなたに払えるはずもないので、あるもので取り立てる。鎧は手秤で量った。硬貨は一枚ずつ噛み、うち一枚は、気の毒がって返してくれた。偽物だったからだ。",
+          "それから昇降機の上で競りが始まった。靴は坑道の番人へ、武器は焼き串を探していた料理人へ。最後に残ったのはあなたで、声はひとつもかからない。値を下げ、網をおまけにつけ、また下げた。とうとう掃除係が半ギルで引き取った。いつもひとりでに閉まる扉があって、つっかえ棒が欲しかったのだ。",
+          "それは中央管制室の扉だった。敷居に頬をつけて転がるあなたを、皆が跨いで出入りする。話し声はすべて聞こえた。短い一文だ。ラウンドロクスは、とても上手に読んだ。がくんと世界が揺れ、あなたは初めからいなかったことになり、扉がばたんと閉まった。"
+        ],
+        "title": "半ギルの値打ち",
+        "reason": "傭兵に装備を競り売りされ、本人は扉のつっかえ棒として売られた"
+      },
+      "de": {
+        "background": [
+          "Es stimmt also: Alexander kann durch die Zeit reisen. Wer an den Hebeln sitzt, kehrt um und gewinnt jede Schlacht, die er je verloren hat. Denkfix fehlt nur noch, dass ein kleines Mädchen einen Satz vorliest, und in diesem Moment sitzt Rundblox im zentralen Steuerraum, an einen eisernen Stuhl gefesselt. Cid und die anderen schlagen sich durch Midas nach oben. Dein Weg ist kürzer und schmutziger. Er führt durch die Nase.",
+          "Am Ende des Gangs wartet ein Lift, der geradewegs zu ihr fährt. Davor steht der einzige Goblin der Indigohand, dem die Zukunft vollkommen gleichgültig ist. Wüterix kämpft für Geld, tageweise und im Voraus. Er hatte die ganze Nacht, um diesen Raum vorzubereiten. Irgendwo sind Stacheln, irgendwo ist Eis, und er lehnt an einem Hebel und erkundigt sich, wer die Überstunden bezahlt."
+        ],
+        "defeat": [
+          "Du achtest auf seine Waffe, wie man das so macht. Du hättest auf den Boden achten sollen. Er hüpft nach links, und unter deinem Stiefel sinkt eine Platte ein. Er hüpft nach rechts, und da ist eine Säge. Er hasst dich nicht. Er pfeift bei der Arbeit, und während du im Netz hängst, rückt er mit einem winzigen Schraubenzieher eine Feder gerade. „Schön stillhalten! Wüterix kriegzu Geld pro Stück, nicht pro Stunde!“",
+          "Danach setzt er sich auf dich, leckt am Bleistift und schreibt die Rechnung. Posten: ein Großwachsener, besiegt. Posten: Stacheln, sechzehn, an selbigem stumpf geworden. Posten: Beleidigungen, zwei, halber Preis. Da du nicht zahlen kannst, nimmt er, was da ist. Deine Rüstung wiegt er mit der Handwaage. In deine Münzen beißt er hinein, und eine gibt er dir aus Mitleid zurück, weil sie falsch ist.",
+          "Dann hält er auf dem Lift eine Versteigerung ab. Deine Stiefel gehen an eine Tunnelwache, deine Waffe an einen Koch, der einen Bratspieß braucht. Zum Schluss bist nur noch du übrig, und niemand bietet. Er geht mit dem Preis herunter, er legt ein Netz dazu, er geht noch einmal herunter. Schließlich nimmt dich ein Putzgoblin für einen halben Gil, weil es eine Tür gibt, die immer zuschlägt.",
+          "Es ist die Tür zum Steuerraum. Du liegst darin, die Wange auf der Schwelle, während sie über dich hinweg ein und aus gehen, und hörst jedes Wort. Es ist ein kurzer Satz, und Rundblox liest ihn sehr schön vor. Dann gibt es einen Ruck, dich hat es nie gegeben, und die Tür schlägt zu."
+        ],
+        "title": "Für einen halben Gil",
+        "reason": "Wüterix versteigerte deine Rüstung und verkaufte dich als Türstopper"
+      },
+      "fr": {
+        "background": [
+          "C'est donc vrai : Alexander voyage dans le temps. Qui tient les commandes peut revenir en arrière et gagner toutes les batailles qu'il a perdues. Il ne manque plus à Quickthinx qu'une phrase lue à voix haute par une petite fille, et Roundrox se trouve en ce moment même dans la salle de contrôle, attachée à une chaise de fer. Cid et les autres se fraient un chemin depuis Midas. Le vôtre est plus court et plus sale : il passe par le nez.",
+          "Au bout du conduit, un monte-charge va droit jusqu'à elle. Devant se tient le seul Gobelin de la Main indigo qui se moque éperdument de l'avenir. Lamebrix se bat pour de l'argent, à la journée, payable d'avance. Il a eu toute la nuit pour préparer cette pièce. Il y a des pointes quelque part, de la glace quelque part, et lui, accoudé à un levier, voudrait savoir qui va régler les heures supplémentaires."
+        ],
+        "defeat": [
+          "Vous surveillez son arme, comme tout le monde. C'était le sol qu'il fallait surveiller. Il saute à gauche, et une dalle s'enfonce sous votre botte ; il saute à droite, et voici une scie. Il ne vous en veut pas. Il siffle en travaillant, et pendant que vous pendez dans un filet, il rectifie un ressort avec un minuscule tournevis. « Pshhh, on ne bouge plus ! Lamebrix est payé à la pièce, pas à l'heure ! »",
+          "Ensuite, il s'assied sur vous, lèche son crayon et rédige la facture. Un humain, vaincu. Seize pointes, émoussées sur ledit humain. Deux insultes, à moitié prix. Comme vous ne pouvez pas payer, il se sert. Votre armure passe à la balance. Il mord vos pièces une à une et vous en rend une, par pitié, parce qu'elle est fausse.",
+          "Puis il organise des enchères sur le monte-charge. Vos bottes vont à un garde des tunnels, votre arme à un cuisinier qui cherchait une broche. À la fin, il ne reste que vous, et personne ne lève la main. Il baisse le prix, il ajoute un filet, il baisse encore. Un balayeur finit par vous prendre pour un demi-gil : il y a une porte qui claque tout le temps.",
+          "C'est celle de la salle de contrôle. Couché en travers, la joue sur le seuil, vous les sentez vous enjamber, et vous entendez tout. La phrase est courte, et Roundrox la lit très joliment. Alors vient une secousse, vous n'avez jamais existé, et la porte claque."
+        ],
+        "title": "Adjugé pour un demi-gil",
+        "reason": "Lamebrix a bradé votre armure et vous a cédé comme cale-porte"
+      },
+      "zh": {
+        "background": [
+          "原来是真的，亚历山大能够穿越时间。谁握住操纵杆，谁就能回到过去，把输过的仗全部赢回来。奎克辛克斯只差一步：让一个小女孩念出一句话。此时此刻，朗德洛克斯就在中央管制室里，被绑在一把铁椅子上。西德他们正从弥达斯那边往上杀，你的路更短，也更脏，要从鼻孔里进去。",
+          "通道尽头有一台升降机，直通她所在的地方。守在前面的，是青蓝之手里唯一一个对未来毫无兴趣的哥布林。佣兵雷姆普里克斯为钱打仗，按天算，先付款。他有整整一晚上来布置这个房间。某处有尖刺，某处有寒冰，而他正靠在一根拉杆上，打听加班费该找谁结。"
+        ],
+        "defeat": [
+          "你盯着他的武器，打架嘛，都是这样。可你该盯的是地板。他往左一蹦，你脚下的板子陷了下去；他往右一蹦，那边有把锯子。他并不恨你，一边干活一边吹口哨，趁你挂在网里的工夫，还拿小螺丝刀把一根弹簧拧正了。“别动，别动！雷姆普里克斯按件收费，不按钟点！”",
+          "完事之后，他往你身上一坐，舔了舔铅笔，开起账单来。一项，大个子一名，已击败。一项，尖刺十六根，因该名大个子磨钝。一项，骂人两句，半价。你付不出来，他便有什么拿什么。铠甲用手秤称了重，钱币逐个咬过，其中一枚他看你可怜，又还给了你，因为那是假的。",
+          "随后，他在升降机上办了场拍卖。靴子归了地道守卫，武器归了一个正缺烤肉叉的厨子。最后只剩下你，没有人出价。他降了价，搭上一张网，又降了一次。终于有个清洁工花半个金币把你买走了，因为有一扇门老是自己砰地关上。",
+          "那是中央管制室的门。你躺在门口，脸贴着门槛，他们从你身上跨进跨出，说的每一句话你都听得见。那句话很短，朗德洛克斯念得非常好听。接着天地猛地一震，你从来就不曾存在过，门砰地关上了。"
+        ],
+        "title": "半个金币成交",
+        "reason": "雷姆普里克斯拍卖了你的装备，又把你当门挡卖给了清洁工"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513689
+    ],
+    "note": "Alexander - The Heart of the Creator (A11) - Cruise Chaser, a flying fighter machine guarding the core",
+    "text": {
+      "en": {
+        "background": [
+          "You have been to the past and back, and it was you who broke it. Three years ago Mide and her companions called upon Alexander, and the disaster that destroyed them came out of the very machine in which you were sitting. Quickthinx finds that only natural. Time is a ring, he says, everything has already happened, and your defeat is written in his book on a page he has read. Mide did not come back with you.",
+          "Roundrox at least is safe in the Shortstop, under three blankets. What remains is the third heart. The shortest way to it crosses a round platform high in Alexander's chest, open to the wind of the turbines. There is a howling overhead that comes closer, passes, turns. The Cruise Chaser folds its wings, lands on two feet, and draws its sword. It is the fastest thing the Illuminati have ever built, and it has been looking for something to chase."
+        ],
+        "defeat": [
+          "It gives you a head start. That is not courtesy; it needs the distance. You are halfway across the platform when the number one appears above your head, very small and neat, and then there is a bang, and you are on the other side. Two. Three. It cuts past so fast that you hear each stroke only when the next has already landed. You never once see its front.",
+          "After that it clips a cable to your belt and opens the throttle. You leave the platform without your boots. It does the full test course, through the ribs, around the neck, twice about the head and down along the arm over the river, while goblins with stopwatches lean out of every hatch. “New record!” they shriek. “New record! And this one has uplander on!” On the straights you fly. In the turns you knock on things.",
+          "In Idyllshire they run out into the street at the noise. A silver streak crosses the sky with something flapping behind it, and Biggs, who has good eyes, takes off his cap. By noon they can tell the time by you: you pass the aetheryte at every quarter of the hour. Roundrox waves with both arms, since she does not understand that you are not waving.",
+          "Toward evening the cable frays. No one finds out where you come down. The third heart has drunk its fill, and Quickthinx turns the page, and everything is just as he read it."
+        ],
+        "title": "New Record, Uplander in Tow",
+        "reason": "The Cruise Chaser towed you round Alexander while goblins timed the laps"
+      },
+      "ja": {
+        "background": [
+          "過去へ行き、戻ってきた。そして、過去を壊したのはあなたたちだった。三年前、ミーデと仲間たちがアレキサンダーに呼びかけたとき、彼らを滅ぼした災いは、あなたたちの乗っていたその機体から放たれたのだ。クイックシンクスは、当然だと言う。時は環であり、すべては既に起きている。お前たちの敗北も、我が書物の、とうに読み終えた頁にある、と。ミーデは一緒には戻らなかった。",
+          "ラウンドロクスだけは、毛布を三枚掛けられて野営地で無事にしている。残るは三つ目の心臓だ。そこへの近道は、タービンの風が吹き抜ける、巨人の胸の高みの円い足場を横切る。頭上で甲高い唸りが近づき、過ぎ、向きを変えた。クルーズチェイサーが翼を畳み、二本の脚で降り立ち、剣を抜く。「青の手」が造った中で最も速いものであり、追いかける相手をずっと探していた。"
+        ],
+        "defeat": [
+          "先に走らせてくれた。礼儀ではない。助走の距離が要るのだ。足場の半ばまで来たとき、頭上に「1」という、小さくて端正な数字が浮かぶ。どん、と音がして、あなたは反対側にいた。2。3。斬撃の音が届く頃には、もう次の斬撃が済んでいる。とうとう一度も、相手の正面を見なかった。",
+          "それから腰帯に鋼索が掛けられ、推力が全開になる。靴を残して、あなたは足場を離れた。試験用の周回路を端から端まで。肋骨を抜け、首をひと巻き、頭を二周、腕に沿って川の上へ。どのハッチからも、時計を握ったゴブリンが身を乗り出していた。「新記録！」と甲高い声が上がる。「新記録ダ！　しかもウエビト付きで！」直線では飛んだ。曲がり角では、いろいろなものに当たった。",
+          "音に驚いたイディルシャイアの人々が通りへ出てくる。銀の筋が空を横切り、後ろで何かがはためいていた。目のいいビッグスが帽子を取る。昼にはもう、皆があなたで時刻を知るようになった。十五分に一度、正確にエーテライトの上を通るからだ。ラウンドロクスは両腕を大きく振った。あなたが振り返しているのではないと、まだ分からずに。",
+          "日暮れ近く、鋼索が擦り切れた。どこに落ちたのかは、誰も知らない。三つ目の心臓は存分に飲み終え、クイックシンクスは頁をめくる。すべては、読んだとおりに運んでいた。"
+        ],
+        "title": "新記録、ウエビト付き",
+        "reason": "鋼索で曳かれて巨人を周回し、時計代わりに空を飛び続けた"
+      },
+      "de": {
+        "background": [
+          "Ihr wart in der Vergangenheit und seid zurück, und ihr wart es, die sie zerbrochen haben. Als Mide und ihre Gefährten vor drei Jahren Alexander riefen, kam das Unheil, das sie vernichtete, aus eben der Maschine, in der ihr saßt. Denkfix findet das ganz natürlich. Die Zeit ist ein Ring, sagt er, alles ist längst geschehen, und deine Niederlage steht in seinem Buch, auf einer Seite, die er schon gelesen hat. Mide ist nicht mit euch zurückgekehrt.",
+          "Wenigstens liegt Rundblox sicher an der Kurzrast, unter drei Decken. Bleibt das dritte Herz. Der kürzeste Weg dorthin führt über eine runde Plattform hoch oben in Alexanders Brust, durch die der Wind der Turbinen fegt. Über dir heult etwas, kommt näher, zieht vorbei, wendet. Der Chaser-Mecha klappt die Flügel ein, landet auf zwei Beinen und zieht sein Schwert. Er ist das Schnellste, was die Indigohand je gebaut hat, und er sucht schon lange etwas zum Jagen."
+        ],
+        "defeat": [
+          "Er gibt dir Vorsprung. Das ist keine Höflichkeit, er braucht den Anlauf. Du bist halb über die Plattform, da erscheint über deinem Kopf eine Eins, klein und säuberlich, dann knallt es, und du bist auf der anderen Seite. Zwei. Drei. Er schneidet so schnell vorbei, dass du jeden Hieb erst hörst, wenn der nächste schon gesessen hat. Von vorn bekommst du ihn kein einziges Mal zu sehen.",
+          "Danach hakt er dir ein Drahtseil an den Gürtel und gibt Schub. Du verlässt die Plattform ohne deine Stiefel. Er fliegt die ganze Teststrecke, zwischen den Rippen hindurch, um den Hals, zweimal um den Kopf und den Arm hinunter über den Fluss, und aus jeder Luke lehnen Goblins mit Stoppuhren. „Neuer Rekord!“, kreischen sie. „Neuer Rekord! Und noch mit Großwachsene hintendran!“ Auf den Geraden fliegst du. In den Kurven klopfst du irgendwo an.",
+          "In Frohehalde rennen sie wegen des Lärms auf die Straße. Ein silberner Strich zieht über den Himmel, und dahinter flattert etwas. Biggs, der gute Augen hat, nimmt die Mütze ab. Gegen Mittag stellen sie schon die Uhren nach dir, denn alle Viertelstunde kommst du am Ätheryten vorbei. Rundblox winkt mit beiden Armen. Sie versteht nicht, dass du gar nicht winkst.",
+          "Gegen Abend reißt das Seil. Wo du herunterkommst, erfährt niemand. Das dritte Herz hat sich satt getrunken, Denkfix blättert um, und alles steht genau so da, wie er es gelesen hat."
+        ],
+        "title": "Neuer Rekord mit Anhang",
+        "reason": "Der Chaser-Mecha schleppte dich um Alexander, die Goblins stoppten mit"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes allés dans le passé, vous en êtes revenus, et c'est vous qui l'avez brisé. Quand Mide et ses compagnons ont appelé Alexander, il y a trois ans, le malheur qui les a anéantis est sorti de la machine même où vous aviez pris place. Quickthinx trouve cela tout naturel. Le temps est un anneau, dit-il, tout a déjà eu lieu, et votre défaite figure dans son livre, à une page qu'il a lue. Mide n'est pas revenue avec vous.",
+          "Roundrox, au moins, est à l'abri au bivouac, sous trois couvertures. Reste le troisième cœur. Le plus court chemin passe par une plateforme ronde, très haut dans la poitrine d'Alexander, balayée par le vent des turbines. Quelque chose hurle là-haut, approche, passe, fait demi-tour. Le Croiseur-chasseur replie ses ailes, se pose sur ses deux jambes et tire son épée. C'est l'engin le plus rapide que la Main indigo ait jamais construit, et il cherchait justement qui poursuivre."
+        ],
+        "defeat": [
+          "Il vous laisse de l'avance. Ce n'est pas de la courtoisie : il a besoin d'élan. Vous en êtes à la moitié de la plateforme quand un petit « 1 » très soigné s'affiche au-dessus de votre tête. Il y a une détonation, et vous êtes de l'autre côté. Deux. Trois. Il passe si vite que vous entendez chaque coup alors que le suivant a déjà porté. Pas une seule fois vous ne le voyez de face.",
+          "Après quoi il accroche un câble à votre ceinture et met les gaz. Vous quittez la plateforme sans vos bottes. Il fait le circuit d'essai complet, entre les côtes, autour du cou, deux fois le tour de la tête, puis le long du bras au-dessus du fleuve, et à chaque écoutille se penche un Gobelin muni d'un chronomètre. « Nouveau record ! piaillent-ils. Nouveau record ! Et avec humain au bout ! » Dans les lignes droites, vous volez. Dans les virages, vous toquez un peu partout.",
+          "À Idyllée, le vacarme fait sortir tout le monde dans la rue. Un trait d'argent barre le ciel, quelque chose claque au vent derrière, et Biggs, qui a de bons yeux, retire son bonnet. Dès midi, on règle les pendules sur vous : vous passez au-dessus de l'éthérite tous les quarts d'heure. Roundrox agite les deux bras, sans comprendre que vous, vous ne les agitez pas.",
+          "Vers le soir, le câble s'effiloche et lâche. Nul ne saura où votre course a pris fin. Le troisième cœur a bu tout son soûl, Quickthinx tourne la page, et tout est exactement comme il l'avait lu."
+        ],
+        "title": "Record battu, en remorque",
+        "reason": "Le Croiseur-chasseur vous a tracté autour d'Alexander, chronomètre en main"
+      },
+      "zh": {
+        "background": [
+          "你们去了一趟过去，又回来了，而毁掉过去的正是你们自己。三年前，米黛和同伴们呼唤亚历山大时，毁灭他们的灾祸，恰恰出自你们当时乘坐的那台机器。奎克辛克斯觉得这再自然不过。他说，时间是一个环，一切早已发生，你的败北就写在他那本书里，是他已经读过的一页。米黛没有同你们一起回来。",
+          "至少朗德洛克斯平安地躺在野营地里，盖着三条毯子。剩下的就是第三颗心脏了。最近的路要横穿一座圆形平台，它高悬在亚历山大的胸腔里，涡轮的狂风呼呼地往上灌。头顶有尖啸声逼近、掠过、掉头。巡航驱逐者收拢双翼，用两条腿落地，拔出了剑。它是青蓝之手造过的最快的东西，而且一直在找可以追的对象。"
+        ],
+        "defeat": [
+          "它让你先跑。这不是讲礼貌，它需要助跑的距离。你刚跑到平台中间，头顶就浮出一个小巧工整的“1”，接着砰的一声，你已经在平台另一头了。2。3。它掠过得太快，等你听见这一剑的声音，下一剑早就落下了。从头到尾，你一次也没看清它的正面。",
+          "随后，它把一根钢索扣在你的腰带上，推力全开。你离开了平台，靴子留在了原地。它把整条试飞航线跑了一遍：穿过肋骨，绕过脖颈，围着脑袋转两圈，再顺着手臂掠过河面。每个舱口都探出一个攥着秒表的哥布林。“新纪录！”他们尖叫，“新纪录！而且还拖着个大个子！”直道上你在飞，弯道上你到处敲门。",
+          "田园郡的人听见响声，纷纷跑到街上。一道银光划过天空，后面有什么东西在扑棱。眼神好的比格斯摘下了帽子。到了中午，大家已经学会拿你看钟点了，因为你每隔一刻钟就会准时从以太之光上空经过。朗德洛克斯使劲挥着两只手，她还不明白，你那并不是在朝她挥手。",
+          "傍晚时分，钢索磨断了。没有人知道你落在了哪里。第三颗心脏已经喝得饱饱的，奎克辛克斯翻过一页，一切都和他读到的一模一样。"
+        ],
+        "title": "新纪录，附带拖挂",
+        "reason": "巡航驱逐者拖着你绕巨人一圈圈地飞，哥布林在旁边掐表"
+      }
+    }
+  }
+]

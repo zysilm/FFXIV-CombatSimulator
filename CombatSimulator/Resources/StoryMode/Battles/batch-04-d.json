@@ -1,0 +1,626 @@
+[
+  {
+    "battles": [
+      2147503669
+    ],
+    "note": "Battle on the Big Bridge - Gilgamesh on Griffin Crossing (Hildibrand story)",
+    "text": {
+      "en": {
+        "background": [
+          "Somebody in Coerthas has been stopping armed travelers, beating them fairly, and walking off with their weapons. Inspector Hildibrand came here to unmask the villain together with his new friend Gilgamesh, a warm-hearted giant who travels with a rooster painted green and has lost a spear to a demon bird. Hildibrand has an excellent nose for mysteries. It took him only most of the day to learn that the villain was Gilgamesh.",
+          "There were tears. There was shouting about trophies honestly won. Now the inspector lies in the snow at the gate of Griffin Crossing with his legs in the air, begging you to save his friend from himself, and the friend stands on the broken bridge over the chasm, more arms than a man should have, a blade in each. He was starting to worry that you had lost your way. He proposes a duel, and you may bring whomever you like. If you win, he gives up the spear. If you lose, he takes everything that has an edge. “Fair?” cries Gilgamesh. The rooster crows."
+        ],
+        "defeat": [
+          "He is the politest man who ever beat you senseless. He bows first. He cries “Marvelous!” when you get through his guard, and shows you, beaming, how it ought to have been done. Then all the arms come down at once and the bridge is very cold against your cheek. “A splendid bout!” booms Gilgamesh. “I shall treasure it always!” By which he means your weapon, which he is already polishing with your scarf.",
+          "His friends' weapons come next, and the little knife you use for bread. But a collector has his worries. The demon birds have robbed him once already, and here he stands on an open bridge with a mountain of good steel. He looks at the sky. He looks at you. He props you against the parapet, runs a broomstick through your sleeves from one wrist to the other, hangs a pot lid around your neck to flash in the wind, and steps back. “Look fierce!” he tells you, and goes off to sleep.",
+          "You are not a good scarecrow. By noon there is a crow on each arm and one in your hood. The rooster Enkidu, who takes the matter seriously, flies up onto your head at first light every day and announces you to the whole ravine.",
+          "The sellswords of the Observatorium come out to look and go home with empty scabbards. Lady Durilda has a blade to be carried through these hills, and nobody left who could guard it with anything but a ladle. Hildibrand salutes you each time he passes. He is under the impression that you have found work."
+        ],
+        "title": "Gilgamesh's Scarecrow",
+        "reason": "He took every weapon and stood you on the bridge to frighten off the birds"
+      },
+      "ja": {
+        "background": [
+          "クルザスに、武装した旅人を呼び止めては正々堂々と打ち負かし、武器を持ち去る者がいる。事件屋ヒルディブランドがその正体を暴きに来たとき、傍らには新しい友がいた。緑に塗った鶏を連れた心優しい大男、ギルガメッシュ。怪鳥に槍を盗まれ、捜しているのだという。事件屋の鼻はよく利く。犯人がその友だと突き止めるまで、ほぼ一日しかかからなかった。",
+          "涙があった。勝って得た品の何が悪いかという怒号もあった。そして今、事件屋はグリフィン大橋の門前の雪に埋もれて両足を突き出し、友を止めてくれとあなたに頼んでいる。当の友は、谷にかかる壊れた橋の上に立っていた。人にしては多すぎる腕に、ひと振りずつ得物を握って。道に迷ったかと心配したぜ、と彼は言う。勝負だ、助っ人は何人呼んでもいい。お前が勝てば槍はやる。オレが勝てば、刃のついたものは全部もらう。「文句はねぇな！」。鶏が、時をつくった。"
+        ],
+        "defeat": [
+          "これほど行儀よく人を叩きのめす男もいない。まず一礼する。守りを抜かれれば「見事！」と叫び、本当はこうやるのだと、満面の笑みで手本を見せてくれる。それから全部の腕が一度に振り下ろされ、頬に当たる橋の石はひどく冷たかった。「いい勝負だったぜ！　こいつは一生の宝だ！」。宝とは、あなたの武器のことである。もうあなたの襟巻きで磨きはじめている。",
+          "仲間の武器も、パンを切る小刀まで持っていかれた。だが、蒐集家には蒐集家の悩みがある。怪鳥どもには一度やられているのだ。それなのに吹きさらしの橋の上に、上物の鋼が山と積んである。ギルガメッシュは空を見た。それから、あなたを見た。欄干にもたせかけ、袖から袖へ箒の柄を通し、風できらきら光るよう鍋の蓋を首に掛け、一歩下がって眺める。「よーし、怖い顔してろよ！」。そう言い残して、彼は昼寝に行った。",
+          "案山子としては、出来が悪かった。昼には両腕に一羽ずつ、頭巾の中にも一羽、烏が止まっている。生真面目な鶏のエンキドゥは、毎朝、空が白むとあなたの頭に飛び乗り、谷じゅうに向かって、ここにおりますと告げるのだった。",
+          "占星台の傭兵たちは見物に出てきて、空の鞘で帰っていった。この丘を越えて運ばれるはずの宝剣があるというのに、お玉のほかに守る得物を持つ者が、もういない。ヒルディブランドは、通りかかるたびに敬礼をしてくれる。あなたがいい勤め口を見つけたのだと、思い込んでいるらしい。"
+        ],
+        "title": "大橋の案山子",
+        "reason": "武器を残らず奪われ、鳥よけの案山子として橋の上に立たされた"
+      },
+      "de": {
+        "background": [
+          "Irgendwer hält in Coerthas bewaffnete Reisende an, schlägt sie ehrlich im Zweikampf und geht mit ihren Waffen davon. Hildibrand, der Kriminologe, wollte den Schurken entlarven, zusammen mit seinem neuen Freund Gilgamesch, einem herzensguten Riesen, der mit einem grün angemalten Hahn reist und dem ein diebischer Vogel die Lieblingswaffe gestohlen hat. Hildibrand hat einen ausgezeichneten Riecher. Er hat nur den größten Teil des Tages gebraucht, um herauszufinden, dass der Schurke Gilgamesch ist.",
+          "Es gab Tränen. Es gab Gebrüll über ehrlich gewonnene Trophäen. Nun steckt der Kriminologe am Tor zur Greifenbrücke mit den Beinen nach oben im Schnee und fleht dich an, seinen Freund vor sich selbst zu retten, und der Freund steht auf der zerbrochenen Brücke über der Schlucht, mit mehr Armen, als einem Mann zustehen, und in jedem eine Klinge. Er hatte schon Sorge, du hättest dich verlaufen. Ein Duell schlägt er vor, und du darfst mitbringen, wen du willst. Gewinnst du, bekommst du die Waffe. Verlierst du, nimmt er alles, was eine Schneide hat. „Abgemacht?“, ruft Gilgamesch. Der Hahn kräht."
+        ],
+        "defeat": [
+          "Höflicher hat dich noch niemand bewusstlos geprügelt. Erst verbeugt er sich. Wenn du durch seine Deckung kommst, ruft er „Fabelhaft!“ und zeigt dir strahlend, wie es richtig gegangen wäre. Dann kommen alle Arme auf einmal herunter, und die Brücke liegt sehr kalt an deiner Wange. „Ein herrlicher Kampf!“, dröhnt Gilgamesch. „Den halte ich für immer in Ehren!“ Er meint damit deine Waffe, die er bereits mit deinem Schal poliert.",
+          "Dann sind die Waffen deiner Gefährten dran und das kleine Messer, mit dem du Brot schneidest. Doch ein Sammler hat Sorgen. Die Vögel haben ihn schon einmal bestohlen, und nun steht er mit einem Berg aus gutem Stahl auf einer offenen Brücke. Er blickt zum Himmel. Er blickt zu dir. Er lehnt dich ans Geländer, schiebt dir einen Besenstiel durch die Ärmel, von einem Handgelenk zum anderen, hängt dir einen Topfdeckel um, der im Wind blitzt, und tritt zurück. „Schön grimmig gucken!“, sagt er und geht schlafen.",
+          "Als Vogelscheuche taugst du nichts. Mittags sitzt auf jedem Arm eine Krähe und eine in deiner Kapuze. Enkidu, der Hahn, nimmt die Sache ernster. Jeden Morgen flattert er beim ersten Licht auf deinen Kopf und kräht der ganzen Schlucht zu, dass du da bist.",
+          "Die Söldner vom Observatorium kommen schauen und gehen mit leeren Scheiden heim. Durch diese Berge soll noch ein kostbares Schwert gebracht werden, und niemand ist übrig, der es mit etwas Besserem als einer Suppenkelle bewachen könnte. Hildibrand salutiert jedes Mal, wenn er vorbeikommt. Er glaubt, du hättest eine Anstellung gefunden."
+        ],
+        "title": "Gilgameschs Vogelscheuche",
+        "reason": "Er nahm alle Waffen und stellte dich als Vogelscheuche auf die Brücke"
+      },
+      "fr": {
+        "background": [
+          "Au Coerthas, quelqu'un arrête les voyageurs armés, les bat à la loyale et s'en va avec leurs armes. Le détective Hildibrand est venu démasquer ce gredin en compagnie de son nouvel ami Gilgamesh, un géant au grand cœur qui voyage avec un coq peint en vert et à qui un oiseau de malheur a volé son arme préférée. Hildibrand a beaucoup de flair. Il ne lui a fallu que le plus clair de la journée pour découvrir que le gredin, c'était Gilgamesh.",
+          "Il y a eu des larmes. Il y a eu des cris, à propos de trophées honnêtement gagnés. À présent, le détective est planté dans la neige à l'entrée de la Traversée du Griffon, les jambes en l'air, et vous supplie de sauver son ami de lui-même. L'ami, lui, se dresse sur le pont brisé, au-dessus du gouffre, avec plus de bras qu'il n'est permis et une lame dans chacun. Il commençait à craindre que vous n'ayez perdu votre chemin. Il propose un duel ; amenez qui vous voudrez. Si vous gagnez, l'arme est à vous. Si vous perdez, il prend tout ce qui coupe. « Ça marche ? » crie Gilgamesh. Le coq chante."
+        ],
+        "defeat": [
+          "Jamais personne ne vous a assommé avec tant de politesse. D'abord, il salue. Quand vous passez sa garde, il s'écrie « Magnifique ! » et vous montre, rayonnant, comment il aurait fallu s'y prendre. Puis tous les bras s'abattent à la fois, et la pierre du pont est très froide contre votre joue. « Quel combat ! tonne Gilgamesh. Je le chérirai toujours ! » Il parle de votre arme, qu'il astique déjà avec votre écharpe.",
+          "Viennent ensuite les armes de vos compagnons, et le petit couteau qui vous sert pour le pain. Mais un collectionneur a ses soucis. Les oiseaux l'ont déjà volé une fois, et le voilà sur un pont ouvert à tous les vents avec une montagne de bon acier. Il regarde le ciel. Il vous regarde. Il vous adosse au parapet, vous passe un manche à balai dans les manches, d'un poignet à l'autre, vous suspend au cou un couvercle de marmite qui brille au vent, et recule d'un pas. « Prenez un air féroce ! » recommande-t-il, et il va dormir.",
+          "Comme épouvantail, vous ne valez rien. À midi, il y a une corneille sur chaque bras et une autre dans votre capuche. Enkidu, le coq, prend la chose plus à cœur. Chaque matin, à la première lueur, il s'envole sur votre tête et annonce votre présence à tout le ravin.",
+          "Les mercenaires de l'Observatoire viennent voir et repartent le fourreau vide. Une épée de grand prix doit encore traverser ces collines, et il ne reste plus personne pour la garder avec autre chose qu'une louche. Hildibrand vous salue chaque fois qu'il passe. Il croit que vous avez trouvé un emploi."
+        ],
+        "title": "L'épouvantail du pont",
+        "reason": "Gilgamesh a pris toutes vos armes et vous a planté là contre les oiseaux"
+      },
+      "zh": {
+        "background": [
+          "库尔札斯有个人，专门拦下带兵器的旅客，堂堂正正把人打败，再把兵器拿走。侦探希尔迪布兰德特地赶来揭穿这个恶徒，同行的还有他新交的朋友吉尔伽美什，一个热心肠的大个子，带着一只涂成绿色的公鸡，正在寻找被怪鸟叼走的宝贝长枪。侦探的嗅觉相当灵敏，只用了大半天工夫，就查出恶徒正是吉尔伽美什。",
+          "接下来有眼泪，也有吼叫，说那些都是光明正大赢来的战利品。此刻，侦探倒栽在狮鹫大桥门口的雪地里，两腿朝天，哀求你去拦住他的朋友；而那位朋友就站在深谷上方的断桥上，手臂多得不像个人，每只手里都攥着一件家伙。他说，他正担心你迷了路呢。他要跟你决斗，帮手随便你带几个。你赢了，长枪归你；你输了，凡是带刃的全归他。“公平吧！”吉尔伽美什大喊。公鸡喔喔叫了一声。"
+        ],
+        "defeat": [
+          "把你打得不省人事的人里头，数他最有礼貌。开打前先鞠躬；你突破了他的防守，他便高呼“漂亮”，再满面笑容地示范一遍正确的做法。随后，所有手臂一齐落下，桥面的石头贴着你的脸颊，凉得很。“打得痛快！”吉尔伽美什声如洪钟，“我会珍藏一辈子！”他指的是你的武器，这会儿已经在拿你的围巾擦它了。",
+          "接着是同伴们的武器，连你切面包的小刀也没放过。可是收藏家也有收藏家的烦恼。那些怪鸟已经偷过他一回，如今他守着一大堆好钢，站在一座四面透风的桥上。他看看天，又看看你。他让你靠着桥栏站好，用一根扫帚杆从这只袖口穿到那只袖口，脖子上再挂个锅盖，好迎着风闪光，然后退后一步端详端详。“表情凶一点啊！”他嘱咐完，就睡觉去了。",
+          "你是个不称职的稻草人。到了中午，两条胳膊上各停着一只乌鸦，兜帽里还有一只。公鸡恩奇都倒是尽职尽责，每天天刚蒙蒙亮就扑棱棱飞到你头顶上，向整条山谷通报你的存在。",
+          "占星台的佣兵们出来看热闹，个个带着空鞘回去。有一把宝剑还等着从这片山里护送过去，可如今除了汤勺，再没有人拿得出像样的家伙来守它了。希尔迪布兰德每次路过，都要向你敬个礼。他还以为，你是找到了一份正经差事。"
+        ],
+        "title": "大桥上的稻草人",
+        "reason": "武器全被没收，人被支在桥上替吉尔伽美什赶鸟"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503674
+    ],
+    "note": "the Dragon's Neck - Ultros and Typhon, replayed final of the Mythril Cup at Halatali (Hildibrand story)",
+    "text": {
+      "en": {
+        "background": [
+          "The final of the Mythril Cup had to be stopped on account of a nose. The celebrated Tempest Blade of the gladiatrix Avila, which had blown every rival off the sand, turned out to be a very large purple creature hiding behind the gate and being made to sneeze. The sneezer is Typhon. The one who held the truffles under his nostrils is Ultros, an octopus with debts.",
+          "Dour Meadow knows an attraction when he sees one. He has thrown out the result, rented Halatali, and built a special ring on it called the Dragon's Neck, with no railing and a long way down. The prize is a relic that the phantom thief has announced he will steal, so Inspector Briardien would very much like it to be in your hands by then. Ultros would like it in his, and he has eight. “No hard feelings, chum!” he calls across the ring. Beside him Typhon draws in his breath. He goes on drawing it in for quite some time."
+        ],
+        "defeat": [
+          "“FUNGAAAAH!” You are in the air before you have understood the word. You go over the edge, over the bookmakers, over the stand where the rich people sit, and into the awning, and the awning throws you back. Typhon's nose is running. He looks around for something. What he sees, dropping gently toward him with its arms spread, is about the right size and made of cloth.",
+          "He blows his nose in you. There is no finer way to put it. It is a long, rolling, heartfelt sound, and it ends in a squelch, and twenty thousand people say “Eurgh” as one. He folds you over and uses the other side. Then, being a tidy creature, he tucks you into the crook of his arm for later. “Seafood soup, was it? Who's soup now?” crows Ultros, going round the ring with his tentacles in the air, and he collects hats, coins and one wreath of flowers that had been ordered with your name on the ribbon.",
+          "At the award ceremony you are still there, a corner of you hanging out. Typhon needs you twice during the speeches. Ultros has himself painted with the cup, with the relic, and with his foot on your boots. The boots are empty. They stayed behind in the ring at the first sneeze.",
+          "The relic is gone within the hour, for Ultros has sold it to a pleasant gentleman in a white mask. The bookmakers of Ul'dah have added a new kind of wager, which they call by your name: it pays out on anyone who leaves the ring without touching the ground. Halatali asks whether you would consider a rematch. They want to sell umbrellas."
+        ],
+        "title": "Typhon's Handkerchief",
+        "reason": "Sneezed out of the ring, caught on the way down, and used twice"
+      },
+      "ja": {
+        "background": [
+          "アマジナ杯闘技会の決勝は、鼻のせいで中断された。女剣闘士アヴィラが並みいる相手を吹き飛ばしてきた剣風の正体は、門の裏に隠れた紫色の巨大な生き物に、くしゃみをさせたものだったのである。くしゃみをしていたのがテュポーン先生。その鼻先にトリュフを突きつけていたのがオルトロス、借金のある蛸だ。",
+          "客を呼べるものを見逃すダワー・メドーではない。結果を白紙に戻し、ハラタリ修練所を借り切って、特別闘技場をこしらえた。手すりはなく、落ちればだいぶ下まで何もない。賞品の秘宝は、怪盗が盗むと予告してきた品で、ブリアルディアン警部はどうしてもあなたの手に渡しておきたい。オルトロスは自分の手に入れたい。手なら八本ある。「恨みっこなしやで！」と蛸が向こうから叫んだ。その隣で、テュポーン先生が息を吸い込みはじめる。いつまでも、いつまでも、吸い込みつづけている。"
+        ],
+        "defeat": [
+          "「ふんがああああ！」。意味を理解する前に、あなたは空にいた。場外を越え、賭け屋を越え、金持ちの座る桟敷を越えて、日除けの布に突っ込み、布に投げ返された。テュポーン先生は鼻が垂れている。何かないかと、あたりを見回した。すると、両腕を広げてふわりと落ちてくるものがある。大きさもちょうどよく、布で出来ていた。",
+          "先生は、あなたで鼻をかんだ。ほかに言いようがない。長く、朗々と、心のこもった音が、最後にぐちゅりと鳴って終わると、二万の客が声を揃えて「うへえ」と言った。先生はあなたを二つに折り、裏側も使う。それから、几帳面な性格なので、あとでまた使えるよう脇の下に挟んだ。「誰が海鮮汁やて？　汁まみれはどっちや！」。オルトロスは八本の足を振り回して場内を一周し、帽子と小銭と、あなたの名をリボンに入れて注文されていた花輪とを、残らず頂戴していった。",
+          "表彰式のときも、あなたはまだそこにいて、端のほうがはみ出していた。祝辞の間に、先生は二度、あなたを必要とした。オルトロスは賞杯と並び、秘宝と並び、さらにあなたの靴を踏んづけて、記念の絵を描かせている。靴は空だった。最初のくしゃみのとき、闘技場に置いていかれたのだ。",
+          "秘宝は一刻と経たずに消えた。オルトロスが、白い仮面をつけた感じのいい紳士に売ったのである。ウルダハの賭け屋は新しい賭けを始め、あなたの名をつけた。地面に足をつけずに場外へ出た者が当たりとなる。ハラタリからは再戦の打診が来た。今度は、傘を売りたいのだという。"
+        ],
+        "title": "テュポーン先生のちり紙",
+        "reason": "くしゃみで場外へ飛ばされ、落ちてきたところで鼻をかまれた。二度も"
+      },
+      "de": {
+        "background": [
+          "Das Finale um den Mithril-Pokal musste wegen einer Nase abgebrochen werden. Der berühmte Wirbelsturm der Gladiatorin Avila, der bisher jeden Gegner aus der Arena gefegt hat, war in Wahrheit ein sehr großes lila Wesen, das hinter dem Tor versteckt saß und zum Niesen gebracht wurde. Geniest hat Typhon. Die Trüffel unter die Nase gehalten hat ihm Ultros, ein Krake mit Schulden.",
+          "Mürrische Aue erkennt eine Attraktion, wenn er sie sieht. Er hat das Ergebnis gestrichen, Halatali gemietet und dort einen eigenen Ring bauen lassen, das Drachenhals-Kolosseum, ohne Geländer und mit viel Luft darunter. Der Preis ist ein Kleinod, dessen Diebstahl das Phantom bereits angekündigt hat, und Briardien sähe es deshalb gern in deinen Händen. Ultros sähe es gern in seinen, und er hat acht Arme. „Nichts für ungut, ja?“, ruft er herüber. Neben ihm holt Typhon Luft. Er holt noch immer Luft. Er hört gar nicht mehr damit auf."
+        ],
+        "defeat": [
+          "„HUNGAAAAA!“ Du bist in der Luft, bevor du das Wort verstanden hast. Es trägt dich über den Rand, über die Buchmacher, über die Tribüne der reichen Leute und in eine Markise, und die Markise wirft dich zurück. Typhon läuft die Nase. Er sieht sich nach etwas um. Was da mit ausgebreiteten Armen sacht auf ihn herabsinkt, hat ungefähr die richtige Größe und ist aus Stoff.",
+          "Er schnäuzt sich in dich. Feiner lässt es sich nicht sagen. Es ist ein langer, rollender, von Herzen kommender Ton, der mit einem Schmatzer endet, und zwanzigtausend Leute sagen wie aus einem Mund „Iiih“. Er faltet dich einmal und nimmt die andere Seite. Dann klemmt er dich, ordentlich, wie er ist, für später in die Armbeuge. „Na, wer ist hier jetzt die Suppe?“, kräht Ultros, dreht mit hochgereckten Tentakeln eine Runde und sammelt Hüte ein, Münzen und einen Blumenkranz, auf dessen Schleife schon dein Name stand.",
+          "Bei der Siegerehrung bist du immer noch da, ein Zipfel von dir hängt heraus. Während der Reden braucht Typhon dich noch zweimal. Ultros lässt sich malen, mit dem Pokal, mit dem Kleinod und mit einem Fuß auf deinen Stiefeln. Die Stiefel sind leer. Sie sind beim ersten Niesen im Ring stehen geblieben.",
+          "Nach einer Stunde ist das Kleinod weg, denn Ultros hat es an einen freundlichen Herrn mit weißer Maske verkauft. Die Buchmacher von Ul'dah haben eine neue Wette im Angebot, die deinen Namen trägt: Sie gilt als gewonnen, wenn jemand den Ring verlässt, ohne den Boden zu berühren. Halatali fragt an, ob du zu einer Revanche bereit wärst. Man würde gern Schirme verkaufen."
+        ],
+        "title": "Typhons Taschentuch",
+        "reason": "Aus dem Ring geniest, aufgefangen und gleich zweimal benutzt"
+      },
+      "fr": {
+        "background": [
+          "La finale du championnat d'Amajina a dû être interrompue à cause d'un nez. La fameuse technique de l'ouragan de la gladiatrice Avila, qui avait soufflé tous ses rivaux hors de la piste, n'était autre qu'une très grosse créature violette cachée derrière la porte et que l'on faisait éternuer. Celui qui éternue, c'est Typhon. Celui qui lui tenait les truffes sous les narines, c'est Orthros, un poulpe endetté.",
+          "Dour Meadow sait reconnaître une attraction. Il a annulé le résultat, loué Halatali et fait bâtir exprès une arène, le Col du dragon, sans garde-fou et avec beaucoup de vide autour. Le prix est une relique dont le voleur masqué a déjà annoncé le vol, et Briardien aimerait fort qu'elle se trouve d'ici là entre vos mains. Orthros la préférerait entre ses tentacules, et il en a huit. « Sans rancune, hein ? » vous lance-t-il de l'autre bord. À côté de lui, Typhon prend sa respiration. Il la prend encore. Il n'en finit pas de la prendre."
+        ],
+        "defeat": [
+          "« FUNGAAAAH ! » Vous voilà dans les airs avant d'avoir compris le mot. Vous passez le bord, les preneurs de paris, la tribune des riches, et vous finissez dans un vélum qui vous renvoie. Typhon a le nez qui coule. Il cherche autour de lui. Ce qui descend doucement dans sa direction, les bras écartés, a à peu près la bonne taille et se trouve être en tissu.",
+          "Il se mouche dans vous. On ne saurait le dire avec plus d'élégance. C'est un son long, roulant, venu du cœur, qui s'achève en clapotis, et vingt mille personnes font « beurk » d'une seule voix. Il vous plie en deux et utilise l'autre côté. Puis, comme il est soigneux, il vous glisse au creux de son bras pour plus tard. « Alors, qui c'est, la soupe de poisson, maintenant ? » claironne Orthros, qui fait le tour de l'arène les tentacules au ciel et ramasse des chapeaux, des pièces et une couronne de fleurs dont le ruban portait déjà votre nom.",
+          "À la remise des prix, vous y êtes toujours, un coin de vous dépasse. Typhon a besoin de vous deux fois pendant les discours. Orthros se fait peindre avec la coupe, avec la relique et avec un pied sur vos bottes. Les bottes sont vides. Elles sont restées dans l'arène au premier éternuement.",
+          "Une heure après, la relique a disparu : Orthros l'a vendue à un monsieur charmant qui portait un masque blanc. Les preneurs de paris d'Ul'dah proposent un nouveau pari, qui porte votre nom et rapporte chaque fois que quelqu'un quitte la piste sans toucher terre. Halatali demande si une revanche vous tenterait. On voudrait vendre des parapluies."
+        ],
+        "title": "Le mouchoir de Typhon",
+        "reason": "Un éternuement vous a chassé de l'arène ; Typhon s'est mouché avec vous"
+      },
+      "zh": {
+        "background": [
+          "艾玛吉娜杯斗技大会的决赛，因为一只鼻子中止了。女剑斗士阿薇拉那招把对手统统刮出场外的剑风，原来是有个紫色的大家伙躲在门后头，被人逗得打喷嚏。打喷嚏的是提丰老师，把松露凑到他鼻孔底下的是奥尔特罗斯，一只欠了一屁股债的章鱼。",
+          "什么东西能卖座，达沃·梅斗一眼就看得出来。他宣布成绩作废，包下日影地修炼所，专门搭了座龙颈斗技场，没有栏杆，底下空得很。奖品是一件秘宝，怪盗已经放话要来偷，所以布里亚迪安非常希望它能先落进你手里。奥尔特罗斯则希望落进自己手里，他有八只手。“打归打，别记仇啊！”章鱼隔着场子喊道。在他身旁，提丰老师开始吸气。他吸了又吸，吸了又吸，怎么也吸不完。"
+        ],
+        "defeat": [
+          "“呼嘎啊啊啊！”你还没听明白这是什么意思，人已经在天上了。你飞过场边，飞过庄家，飞过有钱人坐的看台，一头扎进遮阳篷，又被篷布弹了回来。提丰老师流鼻涕了，正四下里找东西。这时有个玩意儿张着两条胳膊，轻飘飘地朝他落下来，大小刚好，还是布做的。",
+          "他拿你擤了鼻涕。这事实在没有更文雅的说法。那声音悠长、浑厚、发自肺腑，末了咕叽一响，两万名观众异口同声地“噫”了一下。他把你对折，又用了另一面。他是个爱整洁的，用完便把你夹在胳肢窝里，留着待会儿再用。“谁是海鲜汤啊？现在到底谁是汤？”奥尔特罗斯高举触手绕场一周，帽子、铜板照单全收，还有一只花环，缎带上原本早已绣好了你的名字。",
+          "颁奖的时候，你还夹在那儿，露着一个角。致辞期间，提丰老师又用了你两回。奥尔特罗斯请人画像留念，一张抱着奖杯，一张捧着秘宝，一张踩着你的靴子。靴子是空的。打第一个喷嚏的时候，它们就留在场上了。",
+          "不出一个钟头，秘宝就没了，奥尔特罗斯把它卖给了一位和蔼可亲、戴白面具的绅士。乌尔达哈的庄家新开了一种赌法，用的是你的名字：谁要是脚不沾地地出了场，就算中。修炼所来信问你肯不肯再比一场，他们这回想卖伞。"
+        ],
+        "title": "提丰老师的手帕",
+        "reason": "一个喷嚏把你喷出场外，落下来正好给他擤鼻涕，还用了两面"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503678
+    ],
+    "note": "Battle in the Big Keep - Gilgamesh and Enkidu in Amdapor Keep (Hildibrand story)",
+    "text": {
+      "en": {
+        "background": [
+          "The case was closed. Ellie, who had wanted to avenge her ruined homeland on all of Ul'dah, had laid down her zombie powder; Hildibrand had risen from the dead, or at least from his bed. People were embracing. It was at this point that Gilgamesh cleared his throat. He had waited patiently through all of it, and he had the Treaty-Blade under his arm.",
+          "He has also found company. While he was carrying a crate of crystals for Hildibrand's mother, he happened to wish very hard that his dear old friend could be with him, and the crystals granted it. Enkidu stands at his side again, vast and green and winged, and it has not yet been explained to Gilgamesh what a primal is. Beaten once, on the bridge, he wants you now in the halls of Amdapor Keep, two against you and your comrades. Outside the gate the inspector who was to hold him up is stuck headfirst in the forest floor. Win, and you get the sword. He has sworn it on their friendship, and that is the one thing he never jokes about."
+        ],
+        "defeat": [
+          "It is hard to fight against two people who are so happy. They finish one another's blows. “Remember this one?” shouts Gilgamesh, and Enkidu remembers it, with both feet, on you. “And the one with the ogre!” They act it out, and you are the ogre. When you have been quiet for a time they notice it, a little sheepishly, and sit down among the rubble, side by side, out of breath. They have not seen each other for ages and there is so much to tell.",
+          "You make a good table. Gilgamesh spreads your cloak over you and lays out bread, cheese and a melon, and all through that long afternoon the mugs are set down on your back. Your blade slices the melon, and then goes into the collection. Once your arm slides off the stone and knocks over the salt. “Careful, friend!” says Gilgamesh, and puts it back, for he bears no grudges.",
+          "On the way out they see Hildibrand, his legs still sticking up out of the moss, and Gilgamesh is touched. Nobody should have to be alone. So he takes you by the ankles and plants you next to him with one good thrust, up to the belt, and firms the earth around you with his heel. Nashu comes back with a rope, studies the four legs for a while, and starts with the wrong pair.",
+          "The Treaty-Blade has set off for other worlds with the two of them. Where Enkidu sat, a circle of forest has turned grey, for a god has to eat something; and as the friends mean to visit every place they ever loved, it will not be the last. Mushrooms grow on your soles by autumn. The inspector, underground, has deduced that you are there, and is telling you about the case."
+        ],
+        "title": "Planted Beside Hildibrand",
+        "reason": "Gilgamesh and Enkidu picnicked on you, then stuck you in the forest floor"
+      },
+      "ja": {
+        "background": [
+          "事件は解決したのだ。滅んだ故郷の仇をウルダハじゅうに討とうとしたエリーは捕らえられ、ヒルディブランドは死の淵から、少なくとも寝床からは蘇った。人々は抱き合っていた。そこで、ギルガメッシュが咳払いをした。込み入った話が終わるまで辛抱強く待っていた彼は、小脇に契約の剣を抱えていたのである。",
+          "連れもできていた。ヒルディブランドの母に頼まれてクリスタルの木箱を運ぶ道すがら、あの懐かしい友が来てくれたらなあ、と強く願ったら、クリスタルが叶えてしまったのだ。巨大な緑の翼を広げ、エンキドウがふたたび隣に立っている。蛮神とは何かを、ギルガメッシュに説明した者はまだいない。大橋での借りを返そうと、今度は古城アムダプールで、ふたり揃ってあなたを待っている。門の外では、彼を引き止めるはずだった事件屋が、頭から森の地面に突き刺さっていた。勝てば剣は返す。友情にかけて誓う、と彼は言った。それだけは、決して冗談にしない男だ。"
+        ],
+        "defeat": [
+          "これほど楽しそうなふたりを相手に戦うのは、難しい。互いの技の続きを、互いが引き取るのだ。「覚えてるか、あれ！」とギルガメッシュが叫べば、エンキドウは覚えていた。両足で、あなたの上で。「それから、鬼をやっつけたときの！」。ふたりは再現し、鬼の役はあなただった。しばらく物音がしないことに気づくと、少しきまり悪そうに顔を見合わせ、息を切らして瓦礫に腰を下ろす。久しぶりに会ったのだ。積もる話があった。",
+          "あなたは、いい食卓になった。ギルガメッシュはあなたの外套をあなたの上に広げ、パンとチーズと瓜を並べる。長い午後の間、背中の上で杯が置かれ、また上げられた。あなたの刃は瓜を切り、そのあと収集品に加えられた。一度、腕が石からずり落ちて塩壺を倒した。「おっと、気をつけろよ！」。根に持たない男なので、腕は元に戻してくれた。",
+          "帰り道、ふたりはヒルディブランドを見つけた。苔の中から、まだ両足を突き出している。ギルガメッシュは胸を打たれた。独りぼっちは、つらいものだ。そこで足首を掴み、気合い一閃、あなたを隣に植えてやった。帯のあたりまで埋め、踵で土を固めておく。綱を持って戻ってきたナシュは、四本の足をしばらく見比べ、間違ったほうから引っ張りはじめた。",
+          "契約の剣は、ふたりと一緒に別の世界へ旅立った。エンキドウの座っていたところは、森が丸く灰色に枯れている。神も何かを食べねばならないのだ。思い出の地を残らず巡ると張り切っていたから、枯れるのはそこだけでは済むまい。秋には、あなたの靴の裏に茸が生えた。土の中では、あなたの存在を見事に推理した事件屋が、事件の一部始終を語って聞かせている。"
+        ],
+        "title": "事件屋の隣に植わる",
+        "reason": "再会を喜ぶふたりの食卓にされた後、森の地面に頭から植えられた"
+      },
+      "de": {
+        "background": [
+          "Der Fall war gelöst. Ellie, die ihre zerstörte Heimat an ganz Ul'dah rächen wollte, war gefasst, und Hildibrand war von den Toten auferstanden oder wenigstens aus dem Bett. Man fiel sich in die Arme. In diesem Augenblick räusperte sich Gilgamesch. Er hatte alles geduldig abgewartet, und unter dem Arm trug er das Schwert des Paktes.",
+          "Gesellschaft hat er inzwischen auch. Als er für Hildibrands Mutter eine Kiste Kristalle schleppte, wünschte er sich ganz fest seinen alten Freund herbei, und die Kristalle erhörten ihn. Nun steht Enkidu wieder an seiner Seite, riesig, grün und geflügelt, und was ein Primae ist, hat Gilgamesch noch niemand erklärt. Er will Revanche für die Brücke, hier in den Ruinen von Amdapor, zu zweit gegen dich und deine Gefährten. Draußen steckt der Kriminologe, der ihn aufhalten sollte, kopfüber im Waldboden. Gewinnst du, bekommst du das Schwert zurück. Er hat es bei ihrer Freundschaft geschworen, und damit macht er niemals Witze."
+        ],
+        "defeat": [
+          "Es ist schwer, gegen zwei zu kämpfen, die so glücklich sind. Jeder führt die Hiebe des anderen zu Ende. „Weißt du das noch?“, ruft Gilgamesch, und Enkidu weiß es noch, mit beiden Füßen, auf dir. „Und das mit dem Oger!“ Sie spielen es nach, und du bist der Oger. Als du schon eine Weile still bist, fällt es ihnen auf. Ein wenig verlegen setzen sie sich nebeneinander in den Schutt, ganz außer Atem. Sie haben sich ewig nicht gesehen, und es gibt so viel zu erzählen.",
+          "Du gibst einen guten Tisch ab. Gilgamesch breitet deinen Umhang über dich und deckt Brot, Käse und eine Melone auf, und den ganzen langen Nachmittag hindurch werden Krüge auf deinem Rücken abgestellt. Mit deiner Klinge schneidet er die Melone, danach kommt sie zur Sammlung. Einmal rutscht dein Arm vom Stein und wirft das Salz um. „Vorsicht, Freundchen!“, sagt Gilgamesch und legt ihn zurück, denn nachtragend ist er nicht.",
+          "Beim Hinausgehen sehen sie Hildibrand, dessen Beine noch immer aus dem Moos ragen, und Gilgamesch ist gerührt. Niemand sollte allein sein müssen. Also nimmt er dich an den Knöcheln, pflanzt dich mit einem kräftigen Stoß daneben, bis zum Gürtel, und tritt die Erde fest. Nashu kommt mit einem Seil zurück, betrachtet eine Weile die vier Beine und fängt beim falschen Paar an.",
+          "Das Schwert des Paktes ist mit den beiden in andere Welten aufgebrochen. Wo Enkidu saß, ist der Wald in einem weiten Kreis grau geworden, denn auch ein Gott muss etwas essen, und weil die Freunde vorher noch jeden Ort besuchen wollen, den sie je geliebt haben, wird es nicht der letzte Kreis sein. Im Herbst wachsen Pilze auf deinen Sohlen. Der Kriminologe hat unter der Erde messerscharf geschlossen, dass du da bist, und erzählt dir von dem Fall."
+        ],
+        "title": "Neben Hildibrand gepflanzt",
+        "reason": "Erst Picknicktisch für zwei alte Freunde, dann kopfüber im Waldboden"
+      },
+      "fr": {
+        "background": [
+          "L'affaire était close. Ellie, qui voulait venger sa patrie détruite sur tout Ul'dah, était arrêtée, et Hildibrand s'était relevé d'entre les morts, ou du moins de son lit. On s'embrassait. C'est alors que Gilgamesh s'est éclairci la gorge. Il avait patiemment attendu la fin de tout cela, et il tenait sous le bras l'Épée du Pacte.",
+          "Il n'est plus seul, d'ailleurs. Comme il portait une caisse de cristaux pour la mère de Hildibrand, il a souhaité très fort que son vieil ami soit là, et les cristaux l'ont exaucé. Enkidu est de nouveau à ses côtés, immense, vert, ailé, et personne n'a encore expliqué à Gilgamesh ce qu'est un Primordial. Il veut sa revanche du pont, dans les salles du Château d'Amdapor, à deux contre vous et les vôtres. Devant la porte, le détective qui devait le retenir est planté la tête la première dans le sol de la forêt. Si vous gagnez, l'épée vous revient. Il l'a juré sur leur amitié, et c'est la seule chose dont il ne plaisante jamais."
+        ],
+        "defeat": [
+          "Il est difficile de se battre contre deux êtres aussi heureux. Chacun termine les coups de l'autre. « Tu te souviens de celle-là ? » crie Gilgamesh, et Enkidu s'en souvient, des deux pieds, sur vous. « Et celle avec l'ogre ! » Ils la rejouent, et l'ogre, c'est vous. Au bout d'un moment, ils remarquent que vous ne faites plus de bruit. Un peu gênés, ils s'asseyent côte à côte dans les gravats, hors d'haleine. Ils ne s'étaient pas vus depuis une éternité et ont tant de choses à se raconter.",
+          "Vous faites une bonne table. Gilgamesh étend votre cape sur vous, dispose le pain, le fromage et un melon, et tout ce long après-midi, les chopes se posent sur votre dos. Votre lame coupe le melon, puis rejoint la collection. À un moment, votre bras glisse de la pierre et renverse le sel. « Attention, l'ami ! » dit Gilgamesh, qui le remet en place, car il n'est pas rancunier.",
+          "En sortant, ils aperçoivent Hildibrand, les jambes toujours dressées hors de la mousse, et Gilgamesh en est ému. Nul ne devrait rester seul. Il vous prend donc par les chevilles, vous plante à côté de lui d'une bonne poussée, jusqu'à la ceinture, et tasse la terre du talon. Nashu revient avec une corde, examine longuement les quatre jambes et commence par la mauvaise paire.",
+          "L'Épée du Pacte est partie pour d'autres mondes avec les deux amis. Là où Enkidu s'était assis, la forêt est devenue grise en un large rond, car il faut bien qu'un dieu mange quelque chose ; et comme ils veulent d'abord revoir tous les lieux qu'ils ont aimés, ce ne sera pas le dernier. À l'automne, des champignons poussent sur vos semelles. Sous terre, le détective a déduit votre présence et vous raconte l'affaire."
+        ],
+        "title": "À côté de Hildibrand",
+        "reason": "Vous avez servi de table à deux vieux amis, qui vous ont ensuite planté là"
+      },
+      "zh": {
+        "background": [
+          "案子本来已经破了。为了替覆灭的故乡向整个乌尔达哈复仇的埃莉落了网，希尔迪布兰德死而复生，至少是从床上爬了起来。大家正抱成一团。就在这时，吉尔伽美什清了清嗓子。这些啰唆事他一直耐着性子等到讲完，而他的胳膊底下，夹着那把契约之剑。",
+          "他还有了伴儿。那天他替希尔迪布兰德的母亲搬一箱水晶，路上心心念念，想着老朋友要是在这儿该多好，水晶就替他实现了。恩奇都又站在他身旁，庞大，碧绿，长着翅膀。至于什么叫蛮神，还没有人跟吉尔伽美什解释过。大桥上的那笔账，他要在无限城古堡里跟你算清，这回是他们俩对你和你的同伴。古堡门外，本该拦住他的侦探正倒插在森林的地里。你赢了，剑就还你。这是他拿他俩的交情起的誓，只有这件事，他从来不开玩笑。"
+        ],
+        "defeat": [
+          "要跟这么开心的两个人打架，实在不容易。他们的招式你起头、我收尾。“还记得这招吗！”吉尔伽美什大喊。恩奇都记得，用两只脚，在你身上记得。“还有打食人魔那回！”他们当场重演了一遍，食人魔由你来当。过了好一会儿，他们才发觉你没动静了，有点不好意思地对望一眼，肩并肩在碎石堆里坐下，气喘吁吁。多少年没见了，攒了一肚子的话要说。",
+          "你这张桌子挺合用。吉尔伽美什把你的斗篷铺在你身上，摆上面包、奶酪和一只甜瓜。那个漫长的下午，酒杯就在你背上端起来，又放下去。你的刀切了瓜，然后进了收藏。有一回，你的胳膊从石头上滑下来，碰翻了盐罐。“小心点啊，朋友！”吉尔伽美什替你摆了回去，他这人从不记仇。",
+          "出门的时候，他们看见了希尔迪布兰德，两条腿还竖在苔藓外头。吉尔伽美什心头一酸：谁也不该孤零零的。于是他抓住你的脚踝，一鼓作气，把你栽在了侦探旁边，一直埋到腰带，又拿脚跟把土踩实。娜修拿着绳子回来，对着四条腿琢磨了半天，从不对的那一双开始拔起。",
+          "契约之剑跟着那两位去了别的世界。恩奇都坐过的地方，森林枯成了灰扑扑的一大圈，毕竟神也是要吃东西的；而两个老朋友打算先把从前喜欢的地方挨个逛一遍，所以枯掉的不会只有这一处。到了秋天，你的鞋底长出了蘑菇。地底下，侦探凭着过人的推理，断定你就在隔壁，正把案情从头到尾讲给你听。"
+        ],
+        "title": "栽在侦探旁边",
+        "reason": "先给两位老友当了一下午饭桌，再被倒栽进森林的地里"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483663
+    ],
+    "note": "Castrum Meridianum, final fight - Livia sas Junius (not in the current version of the duty); the magitek field protecting the Praetorium",
+    "text": {
+      "en": {
+        "background": [
+          "Out on the plain the Immortal Flames are dying loudly, so that you can be quiet. That is the plan. While Raubahn's host hammers on the front gate of Castrum Meridianum, you and your comrades have crept through yards and hangars to the generators, and the great magitek field over the Praetorium has flickered and gone out. The road to the Ultima Weapon is open, or it would be, if somebody were not standing in it.",
+          "Livia sas Junius has come down in person. She lost her home and her kin as a child, and Gaius van Baelsar gave her another life; since then there has been one thing in it, and it is he. She led the raid on the Waking Sands. She knows your name, for he has spoken it, with interest, at table, and not once but several times. She has thought about that a good deal. It is why she has come without an escort. She does not want this to be quick, and she does not want to share it."
+        ],
+        "defeat": [
+          "She talks to you the whole time, and none of it is for your ears. “He called you remarkable. This. He called this remarkable.” You have long since stopped answering, with your weapon or otherwise, and she still goes on, hauling you up by the straps of your breastplate to look for what he might have meant, and letting you drop when it is not there. At last she wipes her gauntlets, smooths her hair, and is calm again. A good idea has come to her.",
+          "She makes a present of you. Two soldiers are told to wash the soot from your face. She has your arms folded, your boots blackened, a strip of red cloth tied around you, and she carries you before him herself, across the yards where the Flames who gave themselves up are kneeling in rows. They see who it is. There is a sound like wind in a field.",
+          "Gaius van Baelsar is reading. He looks up, at the bundle on his floor, and for a moment his face shows something, and it is not joy. “A waste,” he says. “I had hoped for better use of that one.” Then he looks at her. “The field is down, Livia. You left your post for this?” And he goes back to his dispatch.",
+          "She drags you out by the red cloth. On every step of that long stair she tells you that it was your fault. By the time she reaches the bottom the generators are running again, the gate has held, and on the plain it has at last gone quiet. She has you put away in a storeroom, behind the spare banners, so that he will not have to see you; and she forbids anyone to speak your name, which she herself says every night."
+        ],
+        "title": "An Unwanted Gift",
+        "reason": "Livia tied you up in ribbon for Gaius, and he barely raised his eyes"
+      },
+      "ja": {
+        "background": [
+          "外の平原では、不滅隊が派手な音を立てて死んでいる。あなたが静かに動けるように。それが作戦だった。ラウバーンの本隊がカストルム・メリディアヌムの正門を叩いている隙に、あなたと仲間は広場と格納庫を抜けて発生装置に忍び寄り、魔導城を覆う巨大な障壁は、瞬いて消えた。アルテマウェポンへの道は開いた。そこに、ひとり立っている者がいなければの話だが。",
+          "リウィア・サス・ユニウスが、自ら下りてきたのだ。幼くして故郷も肉親も失い、ガイウス・ヴァン・バエサルに次の人生をもらった。以来、その人生には彼しかいない。砂の家を襲ったのもこの女である。あなたの名は知っている。彼が食卓で口にしたからだ。興味深げに、一度ならず。彼女はそのことを、ずいぶん考えた。供も連れずに来たのは、そのためだ。手早く済ませる気も、誰かと分け合う気もなかった。"
+        ],
+        "defeat": [
+          "彼女は終始あなたに話しかけていたが、あなたに聞かせる言葉はひとつもなかった。「閣下はお前を非凡だと仰った。これを。こんなものを、非凡だと」。あなたはとうに、武器でも声でも答えなくなっている。それでも彼女は胸当ての革帯を掴んで引き起こし、あの方の言う何かがどこにあるのかを探しては、見つからないので落とした。やがて籠手を拭い、髪を整えると、落ち着きが戻る。いいことを思いついたのだ。",
+          "あなたを、贈り物にするのである。兵士ふたりに顔の煤を拭かせ、両腕を組ませ、靴を磨かせ、赤い布を結ばせた。そして自ら抱えて運んでいった。投降した不滅隊の兵たちが列をなしてひざまずく、その前を通って。誰なのかは、皆に分かった。麦畑を風が渡るような声が上がった。",
+          "ガイウス・ヴァン・バエサルは書面を読んでいた。目を上げ、床に置かれた包みを見る。一瞬、その顔に何かがよぎった。喜びではなかった。「惜しいことをした」と彼は言う。「その者には、別の使い道を考えていたのだが」。それから、彼女を見た。「障壁が落ちているぞ、リウィア。これのために持ち場を離れたのか」。そして、書面に目を戻した。",
+          "彼女は赤い布を掴んで、あなたを引きずり出した。長い階段の一段ごとに、お前のせいだと言い聞かせながら。下に着く頃には発生装置がふたたび回り、門は持ちこたえ、平原はようやく静かになっていた。あなたは予備の軍旗の奥、倉庫の暗がりにしまわれる。あの方の目に触れないように。お前の名を口にすることは何人にも許さない、と彼女は命じた。毎晩、自分だけが口にしている。"
+        ],
+        "title": "喜ばれぬ贈り物",
+        "reason": "リウィアが赤い布で飾って捧げたが、ガイウスは一瞥して書面に戻った"
+      },
+      "de": {
+        "background": [
+          "Draußen auf der Ebene sterben die Unsterblichen mit viel Lärm, damit du leise sein kannst. So will es der Plan. Während Raubahns Heer gegen das Haupttor von Castrum Meridianum hämmert, seid ihr durch Höfe und Hangars zu den Generatoren geschlichen, und das gewaltige Magitek-Feld über dem Praetorium hat geflackert und ist erloschen. Der Weg zur Ultima-Waffe ist frei, oder er wäre es, stünde da nicht jemand.",
+          "Livia sas Junius ist selbst heruntergekommen. Als Kind verlor sie Heimat und Familie, und Gaius van Baelsar schenkte ihr ein anderes Leben. Darin gibt es seither nur eines, und das ist er. Den Überfall auf Sonnenwind hat sie geführt. Deinen Namen kennt sie, denn er hat ihn ausgesprochen, bei Tisch, mit Interesse und nicht nur einmal. Darüber hat sie viel nachgedacht. Deshalb ist sie ohne Eskorte da. Es soll nicht schnell gehen, und teilen will sie es auch nicht."
+        ],
+        "defeat": [
+          "Sie redet die ganze Zeit mit dir, und nichts davon ist für dich bestimmt. „Bemerkenswert hat er dich genannt. Das da. Das da hat er bemerkenswert genannt.“ Du antwortest längst nicht mehr, weder mit der Waffe noch sonst, und sie macht immer noch weiter, zerrt dich an den Riemen deines Harnischs hoch, um zu suchen, was er gemeint haben könnte, und lässt dich fallen, weil es nicht da ist. Endlich wischt sie sich die Handschuhe ab, streicht sich das Haar glatt und ist wieder ruhig. Ihr ist etwas Schönes eingefallen.",
+          "Sie macht dich zum Geschenk. Zwei Soldaten müssen dir den Ruß vom Gesicht waschen. Man kreuzt dir die Arme, wichst dir die Stiefel, bindet dir ein rotes Tuch um, und sie selbst trägt dich zu ihm, quer über die Höfe, wo in Reihen die Unsterblichen knien, die sich ergeben haben. Sie sehen, wer es ist. Es klingt, als ginge Wind durch ein Feld.",
+          "Gaius van Baelsar liest. Er sieht auf, zu dem Bündel auf seinem Boden, und einen Augenblick lang zeigt sein Gesicht etwas, und Freude ist es nicht. „Schade darum“, sagt er. „Dafür hatte ich eine bessere Verwendung.“ Dann sieht er sie an. „Das Feld ist ausgefallen, Livia. Und dafür hast du deinen Posten verlassen?“ Und er liest weiter.",
+          "An dem roten Tuch schleift sie dich hinaus, und auf jeder Stufe der langen Treppe sagt sie dir, dass es deine Schuld ist. Als sie unten ankommt, laufen die Generatoren wieder, das Tor hat gehalten, und auf der Ebene ist es endlich still. Sie lässt dich in einer Kammer verstauen, hinter den Ersatzfahnen, damit er dich nicht sehen muss. Deinen Namen auszusprechen, hat sie allen verboten. Sie selbst sagt ihn jede Nacht."
+        ],
+        "title": "Ein unerwünschtes Geschenk",
+        "reason": "Livia brachte dich Gaius mit roter Schleife, und er las einfach weiter"
+      },
+      "fr": {
+        "background": [
+          "Dans la plaine, les Immortels meurent bruyamment pour que personne ne vous entende. C'est le plan. Pendant que l'armée de Raubahn martèle la grande porte de Castrum Meridianum, vos compagnons et vous avez gagné les générateurs par les cours et les hangars, et l'immense champ magitek qui couvrait le Praetorium a vacillé, puis s'est éteint. La route de l'Ultima Arma est ouverte ; du moins le serait-elle si quelqu'un ne s'y tenait pas.",
+          "Livia sas Junius est descendue en personne. Enfant, elle a perdu son pays et les siens, et Gaius van Baelsar lui a donné une autre vie. Depuis, il n'y a dans cette vie qu'une seule chose, et c'est lui. C'est elle qui a mené l'assaut contre le Refuge des sables. Elle connaît votre nom, car il l'a prononcé, à table, avec intérêt, et pas qu'une fois. Elle y a beaucoup réfléchi. Voilà pourquoi elle vient sans escorte. Elle ne veut pas que ce soit rapide, et elle ne veut pas partager."
+        ],
+        "defeat": [
+          "Elle vous parle sans arrêt, et rien de ce qu'elle dit ne vous est destiné. « Remarquable, voilà comment il vous a appelé. Ça. Il trouve ça remarquable. » Il y a longtemps que vous ne répondez plus, ni par les armes ni autrement, et elle continue, vous redresse par les sangles de la cuirasse pour chercher ce qu'il a bien pu vouloir dire, et vous lâche parce que cela n'y est pas. Enfin elle essuie ses gantelets, lisse ses cheveux et retrouve son calme. Il lui est venu une bonne idée.",
+          "Elle fait de vous un cadeau. Deux soldats ont ordre de laver la suie de votre visage. On vous croise les bras, on cire vos bottes, on noue autour de vous une bande d'étoffe rouge, et c'est elle qui vous porte jusqu'à lui, à travers les cours où les Immortels qui se sont rendus sont agenouillés en rangs. Ils voient qui c'est. On croirait entendre le vent passer sur un champ.",
+          "Gaius van Baelsar lit. Il lève les yeux sur le paquet posé à même le sol, et son visage exprime un instant quelque chose, qui n'est pas de la joie. « Quel gâchis, dit-il. J'espérais en faire meilleur usage. » Puis il la regarde. « Le champ est tombé, Livia. Et c'est pour cela que tu as quitté ton poste ? » Et il reprend sa dépêche.",
+          "Elle vous traîne dehors par l'étoffe rouge. À chaque marche du long escalier, elle vous répète que c'est votre faute. Quand elle arrive en bas, les générateurs tournent de nouveau, la porte a tenu, et la plaine s'est enfin tue. Elle vous fait ranger dans une réserve, derrière les étendards de rechange, pour qu'il n'ait pas à vous voir. Elle a interdit à quiconque de prononcer votre nom. Elle, elle le dit toutes les nuits."
+        ],
+        "title": "Un cadeau dont il ne veut pas",
+        "reason": "Livia vous a offert à Gaius, ruban compris ; il a repris sa lecture"
+      },
+      "zh": {
+        "background": [
+          "外面的平原上，恒辉队正轰轰烈烈地送死，好让你能悄无声息地行动。计划就是这样。趁着劳班的大军猛攻南方堡正门，你和同伴穿过一座座院子和机库，摸到了发生装置跟前，笼罩魔导城的巨大结界闪了几闪，熄灭了。通往究极神兵的路就此敞开，或者说本该敞开，要不是路上还站着一个人的话。",
+          "莉维亚·萨斯·尤尼乌斯亲自下来了。她幼年失去了故乡和亲人，是盖乌斯·范·巴埃萨给了她另一段人生，从那以后，这段人生里便只有他。当初带兵血洗沙之家的也是她。她知道你的名字，因为他在饭桌上提起过，饶有兴致，而且不止一回。这件事，她想了很久。所以她没有带随从。她不想快快了结，也不想跟别人分。"
+        ],
+        "defeat": [
+          "她从头到尾都在跟你说话，却没有一句是说给你听的。“大人说你不同凡响。就这个。他说这种东西不同凡响。”你早就不再回应了，不管是用武器还是用别的什么，她却仍不停手，揪着你胸甲的皮带把你提起来，想找出大人看中的究竟是什么，找不到，便松手让你掉下去。末了，她擦了擦护手，理了理头发，又平静了下来。她想到了一个好主意。",
+          "她要拿你当礼物。她命两个士兵擦掉你脸上的煤灰，把你的双臂交叠摆好，擦亮靴子，再系上一条红布。然后她亲自抱着你去见他，从那些投降后一排排跪在院子里的恒辉队士兵面前走过。他们都看清了那是谁。那一片声音，像风吹过麦田。",
+          "盖乌斯·范·巴埃萨正在看文书。他抬起眼，看了看搁在地上的那一包东西，脸上有一瞬间露出了点什么，但那不是高兴。“可惜了。”他说，“此人我本来另有用处。”接着他看向她：“结界已经熄了，莉维亚。你擅离职守，就为了这个？”说完，他又低头去看他的文书。",
+          "她扯着那条红布把你拖了出去。长长的台阶，她每下一级，就对你说一遍，这都怪你。等她走到底下，发生装置重新转了起来，大门守住了，平原上也总算安静了。她叫人把你收进库房，塞在备用军旗的后面，免得他看见。她下令谁也不许再提你的名字。只有她自己，每天夜里都要念上一遍。"
+        ],
+        "title": "没人要的礼物",
+        "reason": "莉维亚给你系上红布献给盖乌斯，他却只瞥了一眼"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549199
+    ],
+    "note": "Castrum Meridianum, first boss - the Black Eft, a modified magitek reaper in the yard",
+    "text": {
+      "en": {
+        "background": [
+          "Operation Archon has reached the wall of the last fortress. General Raubahn and the Immortal Flames are throwing themselves at the front of Castrum Meridianum with everything that burns, and every gun in the place is turned their way. Nobody is looking at the side gate, and you have just walked in through it.",
+          "Behind the wall lies a yard full of crates, searchlights and parked war machines. One of them is not parked. The Black Eft is a reaper that the workshops of the XIVth Legion rebuilt to be faster, better armed and more unpleasant than the others, and it was held back from the front for the case that somebody might be clever. Its pilot has been sitting in there since morning, listening to other people win glory over the linkshell. The searchlight swings around. It finds you. “At LAST,” says the loudspeaker."
+        ],
+        "defeat": [
+          "It is over between two crates marked FRAGILE. The reaper's cannon puts you through the first and into the second, and the pilot climbs out to make sure, whistling. He has got his glory after all. What he does not have is a target, and the battle out front will go on for hours; and there behind the hangar stand eleven recruits who have never been allowed to drive.",
+          "They set you up in the middle of the yard, with a red lamp on your chest. You are the cone. “Round to the left, back on the right, and mind the cone,” the Black Eft's pilot calls. The first one minds it. The second comes a little close. The third has his eyes shut. After each lap somebody runs out, straightens you, hangs the lamp on again and dusts off the glass. Whoever hits you loses a point and has to buy a round, and by the time it grows dark there will be a great deal to drink in that barracks.",
+          "Around midnight the noise beyond the wall dies down. The recruits look up from their reversing. “Did we win?” asks one of them. It appears so.",
+          "The generators were never touched. The magitek field holds over the Praetorium like a lid, and beneath it the Ultima Weapon is being filled with power in all tranquility. Raubahn asks for your body under a flag of truce, and gets, after some searching, a lamp with a cracked glass. All eleven have passed. In the spring they drive in the victory parade through Ul'dah, in a beautifully straight line."
+        ],
+        "title": "Mind the Cone",
+        "reason": "The reaper won in moments; then you marked the turn for its driving school"
+      },
+      "ja": {
+        "background": [
+          "マーチ・オブ・アルコンズは、最後の砦の壁まで来た。ラウバーン率いる不滅隊が、カストルム・メリディアヌムの正面に持てる火力のすべてを叩きつけ、砦じゅうの砲がそちらを向いている。脇門を見ている者はいない。あなたが今、そこをくぐったところだ。",
+          "壁の内側は、木箱と探照灯と、停めてある兵器でいっぱいの広場だった。ただし一機だけ、停まっていないものがある。第XIV軍団の工廠が、より速く、より重武装に、より底意地悪く組み直した魔導リーパー改。誰かが賢い真似をしたときのために、前線から外されていた機体だ。操縦士は朝からずっと中に座り、よその連中が手柄を立てるのをリンクシェルで聞かされていた。探照灯がぐるりと回り、あなたを捉える。「やっと、来たあ！」と拡声器が言った。"
+        ],
+        "defeat": [
+          "「割れ物注意」と書かれた木箱と木箱の間で、勝負は終わった。砲撃はあなたにひとつ目を突き抜けさせ、二つ目に叩き込み、操縦士は口笛を吹きながら確かめに降りてくる。念願の手柄は立てた。だが、もう的がない。表の戦いはまだ何時間も続くだろう。そして格納庫の裏には、一度も運転させてもらえない新兵が十一人、立っていた。",
+          "あなたは広場の真ん中に据えられ、胸に赤い灯を載せられた。目印である。「左から回って、右へ戻る。目印に気をつけろよ！」。ひとり目は気をつけた。二人目は少し寄りすぎた。三人目は、目をつぶっていた。一周ごとに誰かが走ってきて、あなたを真っ直ぐに直し、灯を載せ直し、硝子の埃を払う。ぶつけた者は減点のうえ、皆に一杯おごらねばならない。日が暮れる頃には、今夜の兵舎は酒に困らないことになっていた。",
+          "真夜中近く、壁の向こうの音がやんだ。後退の練習をしていた新兵たちが顔を上げる。「……勝ったのか？」。どうやら、そうらしい。",
+          "発生装置には、誰も手を触れなかった。障壁は蓋のように魔導城を覆い、その下でアルテマウェポンは、心静かに力を満たされていく。ラウバーンは白旗を掲げてあなたの亡骸を求め、さんざん捜した末に、硝子にひびの入った灯をひとつ渡された。十一人は全員合格である。春、彼らはウルダハの戦勝行進で、見事に真っ直ぐな列を組んで機体を走らせた。"
+        ],
+        "title": "目印に注意",
+        "reason": "一瞬で敗れ、新兵の運転教習で折り返しの目印にされた"
+      },
+      "de": {
+        "background": [
+          "Die große Gegenoffensive steht vor der Mauer der letzten Festung. General Raubahn und die Unsterblichen werfen sich mit allem, was brennt, gegen die Front von Castrum Meridianum, und jedes Geschütz der Anlage zielt auf sie. Auf die Seitenpforte achtet keiner, und durch die bist du soeben hineinspaziert.",
+          "Hinter der Mauer liegt ein Hof voller Kisten, Scheinwerfer und abgestellter Kriegsmaschinen. Eine davon ist nicht abgestellt. Diesen Magitek-Schnitter haben die Werkstätten der XIV. Legion umgebaut, schneller, besser bewaffnet und unangenehmer als die anderen, und man hat ihn zurückgehalten für den Fall, dass jemand schlau sein will. Der Pilot sitzt seit dem Morgen darin und hört über die Kontaktmuschel zu, wie andere Leute Ruhm ernten. Der Scheinwerfer schwenkt herum. Er findet dich. „ENDLICH!“, sagt der Lautsprecher."
+        ],
+        "defeat": [
+          "Zwischen zwei Kisten mit der Aufschrift ZERBRECHLICH ist es vorbei. Die Kanone schießt dich durch die erste in die zweite, und der Pilot steigt pfeifend aus, um nachzusehen. Seinen Ruhm hat er nun. Was er nicht mehr hat, ist ein Ziel, und die Schlacht da vorn wird noch Stunden dauern. Hinter dem Hangar aber stehen elf Rekruten, die noch nie ans Steuer durften.",
+          "Sie stellen dich mitten in den Hof, mit einer roten Lampe auf der Brust. Du bist das Hütchen. „Links herum, rechts zurück, und Vorsicht mit dem Hütchen!“, ruft der Pilot. Der Erste ist vorsichtig. Der Zweite kommt ein bisschen nah. Der Dritte hat die Augen zu. Nach jeder Runde rennt einer herbei, rückt dich gerade, hängt die Lampe wieder auf und wischt das Glas ab. Wer dich erwischt, verliert einen Punkt und muss eine Runde ausgeben, und als es dunkel wird, ist klar, dass es in dieser Kaserne heute viel zu trinken gibt.",
+          "Gegen Mitternacht wird es jenseits der Mauer still. Die Rekruten blicken vom Rückwärtsfahren auf. „Haben wir gewonnen?“, fragt einer. Es sieht so aus.",
+          "Die Generatoren hat niemand angerührt. Das Magitek-Feld liegt wie ein Deckel über dem Praetorium, und darunter wird in aller Seelenruhe die Ultima-Waffe mit Kraft gefüllt. Raubahn bittet unter weißer Fahne um deinen Leichnam und bekommt nach längerem Suchen eine Lampe mit gesprungenem Glas. Bestanden haben alle elf. Im Frühling fahren sie bei der Siegesparade durch Ul'dah, in einer wunderbar geraden Linie."
+        ],
+        "title": "Vorsicht mit dem Hütchen",
+        "reason": "Im Handumdrehen besiegt, dann Wendemarke für Magitek-Fahrschüler"
+      },
+      "fr": {
+        "background": [
+          "La marche des Preux est parvenue au mur de la dernière forteresse. Le général Raubahn et ses Immortels jettent tout ce qui brûle contre la façade de Castrum Meridianum, et tous les canons de la place sont braqués sur eux. Personne ne surveille la porte latérale, et vous venez de la franchir.",
+          "Derrière le mur s'étend une cour pleine de caisses, de projecteurs et d'engins de guerre à l'arrêt. L'un d'eux n'est pas à l'arrêt. C'est une faucheuse magitek que les ateliers de la XIVe légion ont remontée pour la rendre plus rapide, mieux armée et plus désagréable que les autres, et qu'on a gardée loin du front, au cas où quelqu'un ferait le malin. Son pilote y est assis depuis le matin, à écouter par linkperle les autres récolter la gloire. Le projecteur pivote. Il vous trouve. « ENFIN ! » dit le haut-parleur."
+        ],
+        "defeat": [
+          "Cela se termine entre deux caisses marquées FRAGILE. Le canon vous fait traverser la première et entrer dans la seconde, et le pilote descend vérifier en sifflotant. Il l'a, sa gloire. Ce qu'il n'a plus, c'est une cible, et la bataille durera encore des heures là-devant. Or derrière le hangar se trouvent onze recrues qu'on n'a jamais laissées conduire.",
+          "On vous installe au milieu de la cour, une lampe rouge sur la poitrine. Vous êtes le plot. « On contourne par la gauche, on revient par la droite, et attention au plot ! » crie le pilote. Le premier fait attention. Le deuxième passe un peu près. Le troisième a les yeux fermés. Après chaque tour, quelqu'un accourt, vous redresse, raccroche la lampe et essuie le verre. Qui vous touche perd un point et paie sa tournée ; à la tombée du soir, il est certain qu'on boira beaucoup dans cette caserne.",
+          "Vers minuit, le bruit s'éteint de l'autre côté du mur. Les recrues lèvent le nez de leur marche arrière. « On a gagné ? » demande l'une d'elles. Il semble que oui.",
+          "Nul n'a touché aux générateurs. Le champ magitek repose sur le Praetorium comme un couvercle, et dessous, en toute sérénité, on gorge l'Ultima Arma de puissance. Raubahn vient réclamer votre corps sous un drapeau blanc, et reçoit, après de longues recherches, une lampe au verre fêlé. Les onze ont été reçus. Au printemps, ils conduisent au défilé de la victoire, à Ul'dah, sur une ligne admirablement droite."
+        ],
+        "title": "Attention au plot !",
+        "reason": "Après une défaite éclair, vous avez servi de plot aux apprentis pilotes"
+      },
+      "zh": {
+        "background": [
+          "“贤者行军行动”打到了最后一座要塞的墙根下。劳班总帅带着恒辉队，把所有烧得着的东西都砸向帝国南方堡的正面，堡里每一门炮都朝着那边。没有人留意侧门，而你刚刚从那里走了进来。",
+          "墙后是一片场院，堆满木箱、探照灯和停放着的兵器。只有一台不是停着的。那是第十四军团工坊改装出来的魔导死神，比别的更快，火力更猛，也更招人厌，特意从前线抽下来，专等有人耍小聪明。驾驶员从早上坐到现在，光听别人在通讯贝里立功。探照灯转了过来，照住了你。“可算来了！”扩音器说。"
+        ],
+        "defeat": [
+          "胜负是在两只写着“小心轻放”的木箱之间分出来的。一炮把你轰穿了第一只，嵌进了第二只。驾驶员吹着口哨爬下来查看。功劳，他总算捞到了；靶子，却没有了。前头的仗还得打上好几个钟头，而机库后面，正站着十一个从来没人肯让他们摸操纵杆的新兵。",
+          "他们把你摆在场院正中央，胸口放上一盏红灯。你就是那根标桩。“从左边绕过去，从右边绕回来，当心标桩！”驾驶员喊道。第一个很当心。第二个靠得近了点。第三个是闭着眼睛开的。每跑完一圈，就有人跑过来把你扶正，把灯挂好，再擦擦玻璃上的灰。撞着你的扣一分，外加请大伙儿喝一轮。天黑的时候已经可以断定，今晚营房里的酒是喝不完了。",
+          "快到半夜，墙外的动静渐渐停了。正在练倒车的新兵们抬起头来。“咱们赢了？”有人问。看样子是的。",
+          "发生装置根本没有人碰过。魔导结界像只锅盖似的扣在魔导城上，底下，究极神兵正从从容容地灌注着力量。劳班打着白旗来讨你的遗体，对方找了好半天，交给他一盏玻璃裂了缝的灯。十一个新兵全部及格。来年春天，乌尔达哈的凯旋阅兵式上，他们开过街头，队列笔直，漂亮极了。"
+        ],
+        "title": "当心标桩",
+        "reason": "转眼就败下阵来，随后成了帝国新兵练车用的标桩"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614735
+    ],
+    "note": "Castrum Meridianum, second boss - magitek vanguard F-1, an assault machine near the generators",
+    "text": {
+      "en": {
+        "background": [
+          "The yard is behind you, and the alarm bells have finally understood that the attack on the front gate is not the one that matters. Steel doors are coming down one after another. Between you and the generators of the magitek field there is now a single loading hall, where the XIVth Legion keeps what it brings in and what it ships home.",
+          "In the middle of it a machine straightens up. The magitek vanguard F-1 was not built to guard anything. It is an assault model, half again as heavy as the ordinary kind, with a lance on it that was designed for city gates. It has no pilot to lose patience or courage. On a gallery overhead stands a quartermaster with a clipboard, who has been told to keep the hall clear, and who takes such orders seriously. He looks at you, makes a tick, and reads out a number. The thing begins to run."
+        ],
+        "defeat": [
+          "The lance was meant for gates, and you are not as sturdy as a gate. The vanguard carries you through a stack of barrels, a partition wall and a notice about safety at work, stops exactly on the yellow line, and lowers you to the floor. Its task is completed. The quartermaster comes down the steps and walks around you twice. “That cannot stay here,” he says.",
+          "Regulations provide for everything. Whatever is taken in the field is to be crated, labeled and sent to the capital in triplicate. The machine, which is good with loads, folds you into a box of planed boards. You are too long for it. It tries you diagonally. Your weapon goes in alongside, and straw, and the lid, and two soldiers sit on the lid. Then you cross the sea between a shipment of pickled popotoes and a broken boiler, the wrong way up, in spite of the arrow.",
+          "In Garlemald a clerk with cold fingers pries you open, consults a list, and finds no heading. So you are given to the school museum. You stand there in a glass case behind the stuffed coblyns, in somebody else's hat, and the card reads: Eorzean, common. Classes come on Thursdays. They are told not to lean against the glass, and they eat their sandwiches in front of you.",
+          "Nobody puts out the field, nobody reaches the Ultima Weapon, and by the summer the case is out of date. The teacher crosses out the word “Eorzean,” since there is no such country, and writes over it in a neat hand: “provincial.”"
+        ],
+        "title": "Eorzean, Common",
+        "reason": "Run down, crated, shipped to Garlemald and shown to school classes"
+      },
+      "ja": {
+        "background": [
+          "広場を抜けた。警鐘も、正門の攻撃は見せかけだったとようやく気づいたらしい。鉄の扉が次々に下りてくる。魔導障壁の発生装置まで、残るは荷捌き場がひとつ。第XIV軍団が、運び込んだものと、本国へ送り出すものとを置いておく場所だ。",
+          "その真ん中で、一機の兵器が身を起こした。魔導ヴァンガード強襲型。何かを守るために造られたものではない。並の機体の一倍半の目方があり、城門を破るための槍を備えている。苛立ちも怯えもする操縦士は、乗っていない。頭上の通路に、書類挟みを抱えた補給係の士官がひとり立っていた。荷捌き場に物を置かせるなと命じられており、その種の命令を重く受け止める男である。彼はあなたを見て、印をひとつ付け、番号を読み上げた。機械が、走りだす。"
+        ],
+        "defeat": [
+          "槍は城門のためのもので、あなたは城門ほど頑丈ではなかった。機体はあなたを穂先に引っかけたまま、樽の山と、間仕切りの壁と、作業安全の貼り紙を突き破り、黄色い線の上でぴたりと止まって、床に下ろした。任務は完了である。補給係が階段を下りてきて、あなたの周りを二周した。「ここに置かれては困る」。",
+          "何事にも規定はある。戦地で得た物品は梱包し、札をつけ、書類三通を添えて本国へ送ること。荷扱いの上手な機械は、鉋をかけた板の箱にあなたを畳み込んだ。丈が余る。斜めにしてみる。武器を脇に差し、藁を詰め、蓋をし、兵士がふたり蓋の上に座った。それから海を渡る。酢漬けのポポトと壊れた汽缶の間で、天地無用の矢印とは逆さまのまま。",
+          "ガレマルドで、指のかじかんだ役人が箱をこじ開け、目録をめくり、当てはまる項目がないことを知った。そこで学校の標本室に回される。あなたは剥製のコブランの後ろ、硝子の中に、誰かの帽子をかぶって立っている。札にはこうある。「エオルゼア人、普通種」。木曜日には生徒たちが来る。硝子に寄りかからないようにと注意され、あなたの前で弁当を広げる。",
+          "障壁を消す者はなく、アルテマウェポンのもとへ行き着く者もない。夏には、札は古くなっていた。エオルゼアという国はもうないので、教師はその字に線を引き、几帳面な手で上に書いた。「属州産」。"
+        ],
+        "title": "エオルゼア人、普通種",
+        "reason": "箱詰めにされてガレマルドへ送られ、学校の標本室に並べられた"
+      },
+      "de": {
+        "background": [
+          "Der Hof liegt hinter dir, und die Alarmglocken haben endlich begriffen, dass es auf den Angriff am Haupttor gar nicht ankommt. Eine Stahltür nach der anderen fällt herab. Zwischen dir und den Generatoren des Magitek-Felds liegt jetzt nur noch eine Verladehalle, in der die XIV. Legion lagert, was sie hereinholt und was sie nach Hause schickt.",
+          "In der Mitte richtet sich eine Maschine auf. Der Magitek-Frontbrecher F-I wurde nicht gebaut, um etwas zu bewachen. Er ist ein Sturmmodell, anderthalbmal so schwer wie das gewöhnliche, mit einer Lanze, die für Stadttore gedacht ist. Einen Piloten, der Geduld oder Mut verlieren könnte, hat er nicht. Oben auf der Galerie steht ein Quartiermeister mit Klemmbrett, der die Halle freihalten soll und solche Befehle ernst nimmt. Er sieht dich an, setzt ein Häkchen und liest eine Nummer vor. Das Ding fängt an zu rennen."
+        ],
+        "defeat": [
+          "Die Lanze ist für Tore gemacht, und so stabil wie ein Tor bist du nicht. Der Frontbrecher nimmt dich mit durch einen Stapel Fässer, eine Trennwand und ein Plakat zur Arbeitssicherheit, hält genau auf der gelben Linie und legt dich ab. Auftrag erledigt. Der Quartiermeister kommt die Treppe herunter und geht zweimal um dich herum. „Das kann hier nicht liegen bleiben“, sagt er.",
+          "Die Vorschrift regelt alles. Was im Feld erbeutet wird, ist zu verpacken, zu beschriften und mit drei Durchschlägen in die Hauptstadt zu senden. Die Maschine, die mit Lasten umgehen kann, faltet dich in eine Kiste aus gehobelten Brettern. Du bist zu lang. Sie versucht es diagonal. Deine Waffe kommt daneben, dann Stroh, dann der Deckel, dann zwei Soldaten, die sich daraufsetzen. So fährst du übers Meer, zwischen eingelegten Toffeln und einem kaputten Kessel, verkehrt herum, trotz des Pfeils.",
+          "In Garlemald stemmt dich ein Beamter mit kalten Fingern auf, schlägt in einer Liste nach und findet keine Rubrik. Also bekommt dich die Schulsammlung. Dort stehst du im Glasschrank hinter den ausgestopften Kobalos, mit einem fremden Hut auf, und auf dem Kärtchen steht: Eorzeer, gemein. Donnerstags kommen die Klassen. Man sagt ihnen, sie sollen sich nicht an die Scheibe lehnen, und sie essen vor dir ihre Pausenbrote.",
+          "Niemand löscht das Feld, niemand gelangt zur Ultima-Waffe, und im Sommer stimmt das Kärtchen nicht mehr. Da es ein Eorzea nicht mehr gibt, streicht der Lehrer das Wort durch und schreibt in ordentlicher Schrift darüber: „Provinzler“."
+        ],
+        "title": "Eorzeer, gemein",
+        "reason": "In eine Kiste gefaltet, nach Garlemald verschifft, im Schulmuseum gelandet"
+      },
+      "fr": {
+        "background": [
+          "La cour est derrière vous, et les cloches d'alarme ont fini par comprendre que l'assaut de la grande porte n'est pas celui qui compte. Les vantaux d'acier tombent l'un après l'autre. Entre vous et les générateurs du champ magitek, il ne reste qu'un hall de chargement, où la XIVe légion entrepose ce qu'elle fait venir et ce qu'elle renvoie au pays.",
+          "Au milieu, une machine se redresse. L'avant-garde magitek d'assaut n'a pas été construite pour garder quoi que ce soit. Elle pèse une fois et demie le modèle ordinaire et porte une lance conçue pour les portes des villes. Aucun pilote à bord qui puisse perdre patience ou courage. Sur la galerie se tient un intendant avec son écritoire. Il a reçu l'ordre de laisser le hall dégagé, et prend ce genre d'ordre au sérieux. Il vous regarde, coche une case et lit un numéro à voix haute. La chose se met à courir."
+        ],
+        "defeat": [
+          "La lance était faite pour des portes, et vous n'êtes pas aussi solide qu'une porte. L'engin vous emporte à travers une pile de barils, une cloison et une affiche sur la sécurité au travail, s'arrête exactement sur la ligne jaune et vous dépose. Tâche accomplie. L'intendant descend l'escalier et fait deux fois le tour de vous. « Ça ne peut pas rester là », dit-il.",
+          "Le règlement prévoit tout. Ce qui est pris sur le terrain doit être mis en caisse, étiqueté et envoyé à la capitale en trois exemplaires. La machine, qui a la main sûre avec les charges, vous plie dans une boîte de planches rabotées. Vous dépassez. Elle essaie en diagonale. On ajoute votre arme, de la paille, le couvercle, et deux soldats assis sur le couvercle. Vous traversez ainsi la mer entre un lot de popotos au vinaigre et une chaudière en panne, la tête en bas, malgré la flèche.",
+          "À Garlemald, un employé aux doigts gourds vous ouvre au pied-de-biche, consulte une liste et n'y trouve pas de rubrique. On vous cède donc au musée scolaire. Vous y êtes debout dans une vitrine, derrière les coblyns empaillés, coiffé d'un chapeau qui n'est pas à vous, et le carton dit : « Éorzéen, espèce commune ». Les classes viennent le jeudi. On leur défend de s'appuyer à la vitre, et elles mangent leur goûter devant vous.",
+          "Nul n'a éteint le champ, nul n'a atteint l'Ultima Arma, et dès l'été le carton n'est plus à jour. Comme il n'existe plus d'Éorzéa, le maître raye le mot et écrit au-dessus, d'une main appliquée : « provincial »."
+        ],
+        "title": "Éorzéen, espèce commune",
+        "reason": "En caisse jusqu'à Garlemald, puis en vitrine dans un musée scolaire"
+      },
+      "zh": {
+        "background": [
+          "场院已经甩在身后，警钟也总算明白过来，正门那场进攻只是幌子。一道道铁门接连落下。你和魔导结界的发生装置之间，只剩下一间装卸大厅，第十四军团运进来的和要运回国的货物，都堆在这里。",
+          "大厅中央，一台兵器直起了身。魔导先锋强袭型，它造出来不是为了看守什么的。它比普通型号重上一半，装着一杆专门用来破城门的长枪。里头没有驾驶员，所以既不会急躁，也不会胆怯。上方的廊台上站着一名军需官，手里夹着记事板。上头命他保持大厅畅通，而他对这类命令向来很当真。他看看你，打了个勾，念出一个编号。那东西便跑了起来。"
+        ],
+        "defeat": [
+          "那杆枪是给城门预备的，而你没有城门那么结实。它挑着你，撞穿一堆木桶、一道隔墙和一张安全生产的告示，不偏不倚停在黄线上，把你放了下来。任务完成。军需官走下楼梯，绕着你转了两圈。“这个不能搁在这儿。”他说。",
+          "凡事都有章程。战场所获物品，须装箱、贴签，附单据一式三份，发往首都。那台机器搬惯了货，把你叠进一只刨光的木板箱里。你太长了，它便斜着再试一次。武器塞在旁边，填上稻草，盖上盖子，再由两个士兵坐上去压实。就这样，你夹在一批醋渍新薯和一台坏锅炉中间漂洋过海，箱上画着箭头也没用，一路都是倒着的。",
+          "在加雷马，一个手指冻僵了的办事员撬开箱子，翻了翻目录，找不到对应的条目，于是把你拨给了学校的标本室。如今你立在玻璃柜里，前面是剥制的矿爬虫，头上戴着不知谁的帽子，卡片上写着：艾欧泽亚人，常见种。每逢星期四，学生们排着队来参观。老师吩咐他们不要靠在玻璃上，他们就在你面前吃起了点心。",
+          "没有人关掉结界，也没有人走到究极神兵跟前。到了夏天，那张卡片已经过时了，因为世上不再有艾欧泽亚这个地方。老师把那几个字划掉，用工整的笔迹在上面改写道：行省产。"
+        ],
+        "title": "艾欧泽亚人，常见种",
+        "reason": "被装箱运回加雷马，摆进学校标本室供学生参观"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513665
+    ],
+    "note": "the Final Coil of Bahamut - Turn 2 - Kaliya, in the regeneration grid",
+    "text": {
+      "en": {
+        "background": [
+          "At a depth of 6,835 yalms there hangs a second moon. Alphinaud needs some time before he can say it aloud: the Allagans built a likeness of Dalamud into the heart of the hulk, and everything that keeps Bahamut alive is measured out from there, drop by drop. The lightning beast on the deck above was only a watchdog. This is the kitchen.",
+          "The bridge lies beyond, and there is no way around, only through, along catwalks on which the lesser moon's old defenders are still making their rounds. In the innermost sector waits the one the Allagans trusted with the valves. Kaliya has a woman's form above, a serpent's below, and more heads than she has patience, and she was grown for this place and has never left it. Something in the walls beats, slowly. The twins have noticed that their own hearts have begun to keep time with it. Alisaie draws her sword, mostly in order to think about something else."
+        ],
+        "defeat": [
+          "It is the gas in the end, not the fangs. First your fingers are asleep and then your knees, and you see quite clearly how she comes toward you across the grid, in no hurry, with a cable in each hand. Kaliya does not hate you. She examines you as a cook examines what has been delivered. One head is doubtful. Another shrugs.",
+          "She lifts you into a frame in the wall, between two thousand others, and does up the clips. Everything that was ever captured on Dalamud hangs in such frames, dragons of Meracydia for the most part, and beside them you look like something that has fallen out of a pocket. A lamp goes on above you, quite a small one. Your boots do not reach the rest. Somewhere far below, the great beat changes by so little that only a machine could know it.",
+          "Alphinaud can read the panel. He reads it for longer than he needs to. “How much is it?” asks his sister. He tells her what share you have in the dragon's recovery, and there are a great many noughts in it, and they all come before the number. They try to get you down until the defenders drive them off.",
+          "Kaliya comes by on her rounds and taps your lamp, which flickers. After nine days it is hardly worth the wiring. She takes you out, drops you down the shaft, and hangs up something stronger: a captain of the Maelstrom, then a whole patrol. The bridge is never reached. One evening the beating stops, and the twins look at each other, and for one breath they hope. Then they understand that he has merely stood up."
+        ],
+        "title": "A Very Small Lamp",
+        "reason": "Kaliya wired you into Bahamut's grid, then found you not worth the clips"
+      },
+      "ja": {
+        "background": [
+          "深度六千八百三十五ヤルム。そこに、もうひとつの月が吊られている。アルフィノがそれを口に出せるまで、少し間があった。アラグの民は拘束艦の心臓部にダラガブの似姿を造り込み、バハムートの命をつなぐものをすべて、そこから一滴ずつ量り出しているのだ。上の甲板にいた雷の獣は番犬にすぎない。ここは、厨房である。",
+          "艦橋はこの先だ。回り道はなく、かつての月の衛兵たちが今も巡回する通路を突っ切るしかない。最奥で待つのは、弁の開け閉めを任された者である。カーリアは上半身が女、下半身が蛇で、頭の数は堪忍の数より多い。この場所のために育てられ、一度もここを出たことがなかった。壁の中で、何かがゆっくりと脈打っている。自分たちの心臓がいつの間にかそれに拍子を合わせていることに、双子は気がついた。アリゼーが剣を抜く。半分は、ほかのことを考えるために。"
+        ],
+        "defeat": [
+          "結局、牙ではなく毒気だった。指が痺れ、膝が痺れ、それでも目だけはよく見えている。両手に一本ずつ管を持った彼女が、急ぐでもなく格子の上を渡ってくる。カーリアはあなたを憎んでいない。届いた品を検める料理人の目で、あなたを見た。頭のひとつは首をかしげ、別のひとつは、まあいいか、という顔をした。",
+          "壁の枠にあなたを持ち上げ、二千あまりの先客の間にはめ込んで、留め金をかける。ダラガブに捕らわれたものは、皆こうした枠に掛けられてきた。大方はメラシディアの竜である。その隣では、あなたは誰かの懐からこぼれ落ちた何かにしか見えない。頭上に灯がともった。ごく小さな灯だ。靴の先は、足置きに届いてもいない。はるか下で、巨大な鼓動が、機械にしか分からないほどわずかに変わった。",
+          "アルフィノには表示盤が読める。必要よりも長く、それを読んでいた。「どのくらいなの」と妹が訊く。竜の回復にあなたが占める割合を、彼は告げた。零がたくさん並んでいて、その全部が、数字の前についていた。ふたりは、衛兵に追い払われるまで、あなたを下ろそうと手を尽くした。",
+          "見回りに来たカーリアが、あなたの灯を指で弾く。ちらついた。九日もすると、もう管をつないでおくほどのこともない。枠から外して縦穴に落とし、もっと精のつくものを掛けた。黒渦団の隊長をひとり、次いで巡察隊をまるごと。艦橋にたどり着く者は、ついになかった。ある晩、鼓動がやんだ。双子は顔を見合わせ、ひと息の間だけ、望みを抱く。それから悟った。彼は、起き上がっただけなのだと。"
+        ],
+        "title": "いちばん小さな灯",
+        "reason": "竜を養う壁に繋がれたが、足しにもならず九日で外された"
+      },
+      "de": {
+        "background": [
+          "In 6.835 Yalmen Tiefe hängt ein zweiter Mond. Alphinaud braucht eine Weile, bis er es aussprechen kann: Die Allager haben mitten in den Hulk ein Ebenbild Dalamuds gebaut, und von dort aus wird alles, was Bahamut am Leben hält, Tropfen für Tropfen abgemessen. Das Blitztier auf den Decks darüber war nur der Hofhund. Das hier ist die Küche.",
+          "Die Brücke liegt dahinter, und es führt kein Weg außen herum, nur mitten hindurch, über Stege, auf denen die alten Wächter des Mondes noch immer ihre Runden drehen. Im innersten Sektor wartet die, der die Allager die Ventile anvertraut haben. Kaliya hat oben die Gestalt einer Frau, unten die einer Schlange, und mehr Köpfe als Geduld. Sie wurde für diesen Ort gezüchtet und hat ihn nie verlassen. In den Wänden schlägt etwas, langsam. Den Zwillingen ist aufgefallen, dass ihre eigenen Herzen angefangen haben, sich danach zu richten. Alisaie zieht das Schwert, hauptsächlich um an etwas anderes zu denken."
+        ],
+        "defeat": [
+          "Am Ende ist es das Gas, nicht die Zähne. Erst schlafen dir die Finger ein, dann die Knie, und du siehst ganz deutlich, wie sie über das Gitter auf dich zukommt, ohne Eile, in jeder Hand ein Kabel. Kaliya hasst dich nicht. Sie mustert dich wie eine Köchin eine Lieferung. Einer der Köpfe hat Zweifel. Ein anderer zuckt sozusagen mit den Schultern.",
+          "Sie hebt dich in einen Rahmen an der Wand, zwischen zweitausend andere, und schließt die Klammern. Alles, was auf Dalamud je gefangen war, hängt in solchen Rahmen, zumeist Drachen aus Meracydia, und daneben siehst du aus wie etwas, das jemandem aus der Tasche gefallen ist. Über dir geht eine Lampe an, eine recht kleine. Deine Stiefel reichen nicht bis zur Fußstütze. Weit unten ändert sich der große Herzschlag um so wenig, dass nur eine Maschine es bemerkt.",
+          "Alphinaud kann die Tafel lesen. Er liest sie länger als nötig. „Wie viel ist es?“, fragt seine Schwester. Er sagt ihr, welchen Anteil du an der Genesung des Drachen hast. Es sind viele Nullen dabei, und sie stehen alle vor der Zahl. Sie versuchen, dich herunterzuholen, bis die Wächter sie vertreiben.",
+          "Auf ihrem Rundgang tippt Kaliya gegen deine Lampe. Sie flackert. Nach neun Tagen lohnt sich die Verkabelung kaum noch. Sie hakt dich aus, wirft dich in den Schacht und hängt etwas Kräftigeres auf: einen Hauptmann des Mahlstroms, dann einen ganzen Spähtrupp. Die Brücke erreicht niemand. Eines Abends hört das Pochen auf, die Zwillinge sehen einander an, und einen Atemzug lang hoffen sie. Dann begreifen sie, dass er bloß aufgestanden ist."
+        ],
+        "title": "Eine recht kleine Lampe",
+        "reason": "An Bahamuts Versorgung gehängt und wegen zu wenig Leistung aussortiert"
+      },
+      "fr": {
+        "background": [
+          "À 6 835 yalms de profondeur est suspendue une seconde lune. Alphinaud met un moment à pouvoir le dire à voix haute : au cœur du vaisseau, les Allagois ont bâti une réplique de Dalamud, et c'est de là qu'est dosé, goutte à goutte, tout ce qui maintient Bahamut en vie. La bête de foudre, sur le pont du dessus, n'était que le chien de garde. Ici, c'est la cuisine.",
+          "La passerelle est au-delà. On ne peut contourner, il faut traverser, par des coursives où les vieux défenseurs de la lune font encore leur ronde. Dans le dernier secteur attend celle à qui les Allagois ont confié les vannes. Kaliya est femme par le haut, serpent par le bas, et a plus de têtes que de patience. On l'a cultivée pour cet endroit, et elle n'en est jamais sortie. Quelque chose bat dans les murs, lentement. Les jumeaux ont remarqué que leurs propres cœurs se mettent à en suivre la mesure. Alisaie tire son épée, surtout pour penser à autre chose."
+        ],
+        "defeat": [
+          "C'est le gaz, finalement, et non les crocs. Vos doigts s'endorment, puis vos genoux, et vous la voyez très nettement venir à vous sur la grille, sans hâte, un câble dans chaque main. Kaliya ne vous hait pas. Elle vous examine comme une cuisinière examine une livraison. L'une de ses têtes a des doutes. Une autre fait la moue : va pour cette fois.",
+          "Elle vous hisse dans un cadre fixé au mur, parmi deux mille autres, et referme les attaches. Tout ce que Dalamud a jamais capturé est pendu dans de pareils cadres, des dragons de Méracydia pour la plupart, et à côté d'eux vous avez l'air d'une chose tombée d'une poche. Une lampe s'allume au-dessus de vous, une assez petite lampe. Vos bottes n'atteignent pas le repose-pieds. Très loin en bas, le grand battement change, de si peu que seule une machine s'en aperçoit.",
+          "Alphinaud sait lire le tableau. Il le lit plus longtemps que nécessaire. « Combien ? » demande sa sœur. Il lui dit quelle part vous prenez au rétablissement du dragon. Il y a beaucoup de zéros, et ils sont tous placés avant le chiffre. Ils s'efforcent de vous décrocher jusqu'à ce que les gardiens les chassent.",
+          "Pendant sa ronde, Kaliya tapote votre lampe, qui vacille. Au bout de neuf jours, elle ne vaut plus le câblage. Kaliya vous décroche, vous laisse tomber dans le puits et suspend quelque chose de plus nourrissant : un capitaine du Maelstrom, puis toute une patrouille. Nul n'atteindra la passerelle. Un soir, le battement cesse ; les jumeaux se regardent et, le temps d'un souffle, ils espèrent. Puis ils comprennent qu'il s'est simplement levé."
+        ],
+        "title": "Une assez petite lampe",
+        "reason": "Kaliya vous a relié à Bahamut, puis décroché faute de rendement"
+      },
+      "zh": {
+        "background": [
+          "地下六千八百三十五星码，悬着第二个月亮。阿尔菲诺过了好一会儿才说得出口：亚拉戈人在拘束舰的心脏里造了一个卫月的复制品，维系巴哈姆特性命的一切，都是从那里一滴一滴量出来的。上头甲板上那只雷兽，不过是条看门狗。这里才是厨房。",
+          "舰桥就在前面，没有路可绕，只能沿着栈桥硬闯过去，而当年卫月上的守卫们，至今还在上面巡逻。最深处等着的，是亚拉戈人托付阀门的那一位。卡利亚上半身是女人，下半身是蛇，脑袋比耐性还多。她是专为这个地方培育出来的，从来没有离开过。墙壁里有什么东西在跳动，很慢。双胞胎发觉，自己的心跳不知不觉跟上了它的拍子。阿莉塞拔出剑来，多半是为了让自己想点别的事。"
+        ],
+        "defeat": [
+          "到头来，放倒你的不是毒牙，是毒气。先是手指麻了，接着是膝盖，可你看得清清楚楚：她不慌不忙，从格栅上朝你滑过来，一手提着一根管线。卡利亚并不恨你。她打量你的样子，就像厨子在验刚送到的货。有个脑袋面露怀疑，另一个撇了撇嘴，意思是凑合吧。",
+          "她把你举进墙上的一个框子里，夹在两千来个框子中间，扣上了卡扣。凡是被卫月抓来的，都挂在这样的框子里，大半是美拉西迪亚的龙。跟它们一比，你像是从谁的口袋里掉出来的什么小玩意儿。你头顶上亮起一盏灯，相当小的一盏。你的靴子够不着脚踏。在很深很深的地方，那巨大的心跳变了一变，微小得只有机器才察觉得到。",
+          "表盘上的字，阿尔菲诺看得懂。他看了很久，其实用不着那么久。“有多少？”妹妹问。他告诉她，在那条龙的康复里，你占了多大一份。零很多，而且全都排在数字的前面。两个人拼命想把你解下来，直到被守卫赶走。",
+          "卡利亚巡视时弹了弹你那盏灯，灯光闪了几下。九天之后，已经不值得为你接那根线了。她把你摘下来，扔进竖井，换上更补的：先是黑涡团的一名队长，然后是整整一支巡逻队。始终没有人走到舰桥。有天晚上，心跳停了。双胞胎对望一眼，有那么一口气的工夫，他们心里燃起了希望。随后他们明白过来，他只不过是站起来了。"
+        ],
+        "title": "最小的一盏灯",
+        "reason": "被卡利亚接进供养巴哈姆特的墙里，又因功率不足被淘汰"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483734
+    ],
+    "note": "the Praetorium, final fight - Gaius van Baelsar, on the great lift down to the Ultima Weapon",
+    "text": {
+      "en": {
+        "background": [
+          "The colossus is broken, Nero has been beaten and has vanished, and Cid's voice in your ear has fallen silent. There is only the lift now, a steel platform as wide as a market square, going down and down into the workshop where the Ultima Weapon stands. On it, with his arms folded, waits the man who conquered Ala Mhigo and has been meaning to add the rest.",
+          "Gaius van Baelsar, legatus of the XIVth Legion, has offered you his hand already. He was quite serious. He despises the lords of Eorzea, who run to their gods for help and let the crystals bleed dry, and he respects exactly one thing, which is strength. The people have a right to a ruler who possesses it. You have declined to be his sword, and so you must be the proof of his argument. He draws the gunblade without haste. “Come, then,” says the Black Wolf. “Show me what they have staked their realm on.”"
+        ],
+        "defeat": [
+          "He gives you an honest fight, and that is what hurts. No trick, no poison, no second man. You are simply not enough. When you fall he waits for you to get up, as one waits for a person to finish a sentence, and after a decent while he puts away the blade. “Such was their strength,” he says. There is no scorn in his voice. He sounds like someone who has checked a sum and found it correct.",
+          "He leaves you lying where you are, and where you are is the only way out. Two hours later the great doors are opened, and the XIVth Legion marches for Eorzea. A tribune hurries up to have the thing removed. “No,” says Gaius. “Let them see what we have defeated. And let no man break step.” So no man breaks step. Seven cohorts pass over you in columns of six. The boots come down, left, right. Behind them come the wagons, and behind the wagons the drummer boys, who take care not to look.",
+          "Your armor is flat by noon and a part of the road by evening. Cid is led out in chains and made to stand at the side until the last man has gone by. He keeps count, because he has to do something. Four thousand, three hundred and twelve.",
+          "Ul'dah opens its gates. Limsa burns its ships, then surrenders what is left. In Gridania the Elder Seedseer lays her staff before his feet so that the forest may be spared. He is a just ruler, people tell each other later, in low voices. He has had the spot marked with a plate in the ground, and has given orders that it is not to be walked around."
+        ],
+        "title": "Let No Man Break Step",
+        "reason": "Gaius won fairly, then marched the XIVth Legion out over your body"
+      },
+      "ja": {
+        "background": [
+          "巨兵は砕き、ネロは敗れて姿を消し、耳元のシドの声も途絶えた。あとは、昇降機だけである。市の広場ほどもある鋼の床が、アルテマウェポンの眠る工房へ、どこまでも下りていく。その上で、腕を組んで待つ男がいた。アラミゴを征服し、残りもそろそろ、と考えてきた男だ。",
+          "第XIV軍団長ガイウス・ヴァン・バエサルは、すでに一度、あなたに手を差し伸べている。本気の誘いだった。神にすがり、クリスタルが涸れるに任せるエオルゼアの君主たちを、彼は軽蔑する。敬うものはただひとつ、力だけだ。民には、力ある者に治められる権利がある。あなたは彼の剣となることを断った。ならば、彼の論の証しとなるほかない。急ぐ様子もなく、彼はガンブレードを抜いた。「来るがよい」と漆黒の狼は言う。「彼らが国を賭けたものを、見せてもらおう」。"
+        ],
+        "defeat": [
+          "正々堂々たる勝負だった。それが、こたえた。策も、毒も、加勢もない。ただ、あなたが足りなかったのだ。倒れると、彼は、人が話し終えるのを待つように、あなたが立つのを待った。しかるべき間をおいて、剣を収める。「これが、彼らの力か」。声に嘲りはない。検算をして、答えが合っていた者の声だった。",
+          "あなたは倒れた場所に残された。そして、そこが唯一の出口だった。二時間後、大扉が開き、第XIV軍団がエオルゼアへ進発する。片づけさせようと走ってきた幕僚に、ガイウスは言った。「ならぬ。我らが何に勝ったのかを見せてやれ。何人も、歩調を乱すな」。だから、誰も歩調を乱さなかった。七個大隊が六列縦隊で、あなたの上を通っていく。左、右、と軍靴が下りる。続いて輜重の車が、その後から、目をやらぬよう気をつけている鼓手の少年たちが。",
+          "昼には鎧は平らになり、夕方には道の一部になっていた。鎖に繋がれたシドは、最後のひとりが通り過ぎるまで脇に立たされた。何かせずにはいられず、彼は数えていた。四千三百十二人。",
+          "ウルダハは門を開いた。リムサは船を焼き、残ったものを差し出した。グリダニアでは幻術皇が、森だけは助けてほしいと、彼の足元に杖を置いた。公正な方だ、と人々は後になって小声で言い合う。彼はあの場所に銘板を埋めさせ、命令を出していた。これを避けて歩くことを禁ず、と。"
+        ],
+        "title": "歩調を乱すな",
+        "reason": "正面から敗れ、出陣する第XIV軍団が列を崩さず踏み越えていった"
+      },
+      "de": {
+        "background": [
+          "Der Koloss ist zerschlagen, Nero besiegt und verschwunden, und Cids Stimme in deinem Ohr ist verstummt. Es gibt nur noch den Aufzug, eine Stahlplatte, breit wie ein Marktplatz, die tiefer und tiefer sinkt, zum Dock, in dem die Ultima-Waffe steht. Darauf wartet mit verschränkten Armen der Mann, der Ala Mhigo erobert hat und schon lange vorhat, sich den Rest dazuzuholen.",
+          "Gaius van Baelsar, Legatus der XIV. Legion, hat dir bereits die Hand geboten. Er meinte es ernst. Er verachtet die Herren Eorzeas, die zu ihren Göttern um Hilfe laufen und die Kristalle verbluten lassen, und achtet nur eines, nämlich Stärke. Das Volk hat ein Recht auf einen Herrscher, der sie besitzt. Du wolltest nicht sein Schwert sein, also musst du sein Beweis werden. Ohne Hast zieht er die Gunblade. „Dann komm“, sagt der Schwarze Wolf. „Zeig mir, worauf sie ihr Land verwettet haben.“"
+        ],
+        "defeat": [
+          "Er liefert dir einen ehrlichen Kampf, und das ist es, was wehtut. Keine List, kein Gift, kein zweiter Mann. Du reichst einfach nicht. Als du fällst, wartet er, ob du aufstehst, so wie man wartet, bis jemand seinen Satz beendet hat, und nach einer angemessenen Weile steckt er die Klinge ein. „Das also war ihre Stärke“, sagt er. Es liegt kein Hohn in seiner Stimme. Er klingt wie jemand, der nachgerechnet hat, und es stimmte.",
+          "Er lässt dich liegen, wo du liegst, und dort ist der einzige Weg hinaus. Zwei Stunden später öffnen sich die großen Tore, und die XIV. Legion marschiert nach Eorzea. Ein Tribun eilt herbei, um das da wegschaffen zu lassen. „Nein“, sagt Gaius. „Sie sollen sehen, was wir besiegt haben. Und niemand fällt aus dem Tritt.“ Also fällt niemand aus dem Tritt. Sieben Kohorten ziehen in Sechserreihen über dich hinweg. Die Stiefel kommen herunter, links, rechts. Dahinter die Wagen, und hinter den Wagen die Trommlerjungen, die sich Mühe geben, nicht hinzusehen.",
+          "Mittags ist deine Rüstung flach, abends gehört sie zur Straße. Cid führt man in Ketten heraus, und er muss am Rand stehen, bis der Letzte vorüber ist. Er zählt mit, weil er irgendetwas tun muss. Viertausenddreihundertzwölf.",
+          "Ul'dah öffnet die Tore. Limsa verbrennt seine Schiffe und übergibt, was übrig ist. In Gridania legt ihm Kan-E-Senna ihren Stab vor die Füße, damit der Wald verschont bleibt. Er sei ein gerechter Herrscher, sagen sich die Leute später mit gesenkter Stimme. Die Stelle hat er mit einer Platte im Boden kennzeichnen lassen, und es ist Befehl, nicht um sie herumzugehen."
+        ],
+        "title": "Niemand aus dem Tritt",
+        "reason": "Gaius siegte ehrlich und ließ die XIV. Legion über dich hinwegmarschieren"
+      },
+      "fr": {
+        "background": [
+          "Le colosse est en pièces, Nero est battu et s'est éclipsé, et la voix de Cid s'est tue à votre oreille. Il n'y a plus que le monte-charge, une plateforme d'acier vaste comme une place de marché, qui descend, descend vers l'atelier où se dresse l'Ultima Arma. L'homme qui vous y attend, les bras croisés, a conquis Ala Mhigo et compte bien depuis longtemps y ajouter le reste.",
+          "Gaius van Baelsar, légat de la XIVe légion, vous a déjà tendu la main. Il était sérieux. Il méprise les seigneurs d'Éorzéa, qui courent implorer leurs dieux et laissent les cristaux se vider, et ne respecte qu'une seule chose, la force. Le peuple a droit à un souverain qui la possède. Vous avez refusé d'être son épée ; vous serez donc la preuve de son raisonnement. Il dégaine sa pistolame sans se presser. « Venez, dit le Loup noir. Montrez-moi sur quoi ils ont parié leur royaume. »"
+        ],
+        "defeat": [
+          "Il vous livre un combat loyal, et c'est cela qui fait mal. Ni ruse, ni poison, ni renfort. Simplement, vous ne suffisez pas. Quand vous tombez, il attend que vous vous releviez, comme on attend que quelqu'un finisse sa phrase, puis, après un délai convenable, il rengaine. « Telle était donc leur force », dit-il. Il n'y a pas de mépris dans sa voix. On croirait un homme qui a refait un calcul et l'a trouvé juste.",
+          "Il vous laisse là où vous êtes, et là où vous êtes se trouve l'unique sortie. Deux heures plus tard, on ouvre les grandes portes, et la XIVe légion se met en marche. Un tribun accourt pour faire enlever la chose. « Non, dit Gaius. Qu'ils voient ce que nous avons vaincu. Et que nul ne rompe le pas. » Nul ne rompt donc le pas. Sept cohortes vous passent dessus, en colonnes par six. Les bottes tombent, gauche, droite. Viennent ensuite les chariots, et après les chariots les petits tambours, qui s'appliquent à ne pas regarder.",
+          "À midi, votre armure est plate ; le soir, elle fait partie de la route. On a sorti Cid, enchaîné, et il doit rester sur le bas-côté jusqu'au passage du dernier homme. Il compte, parce qu'il faut bien faire quelque chose. Quatre mille trois cent douze.",
+          "Ul'dah ouvre ses portes. Limsa brûle ses navires et livre ce qui reste. À Gridania, Kan-E-Senna dépose son bâton aux pieds du vainqueur pour que la forêt soit épargnée. C'est un souverain juste, se disent les gens plus tard, à voix basse. Il a fait marquer l'endroit d'une plaque scellée dans le sol, et ordre est donné de ne pas la contourner."
+        ],
+        "title": "Que nul ne rompe le pas",
+        "reason": "Gaius a vaincu loyalement, puis sa XIVe légion a défilé sur votre corps"
+      },
+      "zh": {
+        "background": [
+          "巨兵碎了，尼禄落败后不见踪影，耳边西德的声音也断了。只剩下那座升降台，一块有集市广场那么大的钢板，不停地往下降，降向究极神兵所在的工坊。台上有个人抱着双臂等你。他征服了阿拉米格，剩下的部分，他也惦记很久了。",
+          "第十四军团军团长盖乌斯·范·巴埃萨已经向你伸过一次手，那是真心的。他瞧不起艾欧泽亚的君主们，瞧不起他们遇事便求神，任由水晶一天天枯竭。他只敬重一样东西，就是力量。百姓理应由拥有力量的人来统治。你不肯做他的剑，那就只好做他的论据了。他不紧不慢地拔出枪刃。“来吧。”漆黑的狼说，“让我看看，他们把国家押在了什么上面。”"
+        ],
+        "defeat": [
+          "他堂堂正正地跟你打了一场，而让人难受的正是这一点。没有诡计，没有毒，没有帮手，只是你还不够格。你倒下后，他等着你站起来，就像等别人把一句话说完。等了一段合乎礼数的工夫，他收起了剑。“这就是他们的力量。”他说。话里并没有嘲讽，倒像是一个人验算了一遍，发现结果没错。",
+          "他让你留在原地，而你躺的地方，是唯一的出口。两个钟头后，大门敞开，第十四军团向艾欧泽亚进发。一名幕僚急忙跑来，要叫人把这东西搬走。“不必。”盖乌斯说，“让他们看清楚，我们战胜的是什么。任何人不得乱了步伐。”于是没有一个人乱了步伐。七个大队排成六列纵队，从你身上走过去。军靴落下，左，右，左，右。后面是辎重车，再后面是少年鼓手们，他们小心地不往下看。",
+          "到中午，你的铠甲已经踩平；到傍晚，它成了路的一部分。西德戴着锁链被押出来，被迫站在路边，直到最后一个人走完。他总得做点什么，于是就数着。四千三百一十二。",
+          "乌尔达哈开了城门。利姆萨烧掉了船，再把剩下的交了出来。在格里达尼亚，嘉恩·艾·神纳把法杖放在他脚边，求他放过森林。他是个公正的统治者，后来人们压低了声音这样说。他叫人在那个地方嵌了一块铜牌，并下令：经过此处，不得绕行。"
+        ],
+        "title": "不得乱了步伐",
+        "reason": "正面败给盖乌斯，第十四军团列队从你身上开拔"
+      }
+    }
+  }
+]

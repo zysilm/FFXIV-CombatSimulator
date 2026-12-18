@@ -1,0 +1,392 @@
+[
+  {
+    "battles": [
+      2147549207
+    ],
+    "note": "Hullbreaker Isle, first boss - the sasquatch in the jungle (it eats bananas)",
+    "text": {
+      "en": {
+        "background": [
+          "The fog has lifted from Hullbreaker Isle, and every treasure hunter between Limsa and the Cieldalaes has heard where Mistbeard's flagship lies. You were quicker than most. The boat that brought you is pulled up on the beach between three others, all empty, all with their oars still in the locks.",
+          "Their crews did not get far. Beyond the beach the jungle begins, steaming and loud, and in a clearing among the fruit trees lives the reason why. The sasquatch is the size of a hut, white-furred, broad as a door, and the clearing is carpeted with banana skins and with the things that treasure hunters carry: lanterns, shovels, a hat with a feather. It is sitting on a heap of these, peeling a banana with great care, and watching you through the leaves. It has eaten. It is in a good mood. It would like something to play with."
+        ],
+        "defeat": [
+          "It beats its chest once and you cannot hear anything for a while. When your ears come back you are hanging upside down by one ankle, swinging gently, and the sasquatch is looking at you with the absorbed face of a child who has found an interesting beetle. It sniffs your boot. It offers you a banana. When you do not take it, it seems hurt, and it peels the banana and pushes it into your hand and folds your fingers around it.",
+          "That is how the afternoon goes. It sits you up against a tree, and you slide down. It sits you up again, with more bananas to keep you company, and you slide down. It finds that if it thumps the ground beside you, you bounce, and it thumps the ground beside you until the treetops shake and every bird on the island has gone. It puts on your helmet, which perches on its head like a thimble. It drums on your breastplate with both fists and hoots at the sound.",
+          "Late in the day the next boat lands. Five hunters creep into the clearing and find the beast asleep with its arm around you and your face full of banana skins. They take a long look. Then one of them sets down a single coin beside you, for luck, and they go back to the beach on tiptoe.",
+          "Nobody reaches the Haar that season. The hunters who come back to Limsa tell it in the taverns as the funniest thing they ever saw, and the story spreads, and no one else bothers to try. The isle sinks back into its fog with the hoard untouched, and in the clearing the sasquatch has a friend who never runs away."
+        ],
+        "title": "The Ape's New Friend",
+        "reason": "The sasquatch kept you as a pet, fed you bananas and drummed on you"
+      },
+      "ja": {
+        "background": [
+          "ハルブレーカー・アイルの霧が晴れ、霧髭の旗艦の在りかは、リムサからシェルダレー諸島まで、あらゆる宝探しの耳に入った。あなたは大方の連中より早かった。乗ってきた小舟を引き上げた浜には、ほかに三艘、どれも空で、櫂は櫂受けに収まったままだった。",
+          "その乗り手たちは、遠くまで行けなかった。浜の向こうに湯気を上げる騒がしい密林があり、果樹の間の空き地に、その理由が住んでいる。サスカッチ。小屋ほどの背丈に白い毛並み、肩幅は戸口ほどもある。空き地にはバナナの皮と、宝探しの持ち物が敷き詰められていた。角灯、鋤、羽根飾りのついた帽子。獣はそれらの山に腰を下ろし、ひどく丁寧にバナナの皮を剥きながら、葉の隙間からあなたを見ている。腹は膨れている。機嫌もいい。遊び相手が、欲しいのだ。"
+        ],
+        "defeat": [
+          "獣が胸をひとつ叩くと、しばらく何も聞こえなくなった。耳が戻ってきたとき、あなたは片足首を掴まれて逆さに吊られ、ゆらゆら揺れていた。サスカッチは、珍しい甲虫を見つけた子供のような夢中な顔で、あなたを見ている。靴の匂いを嗅ぐ。バナナを差し出す。受け取らないと傷ついたような顔をし、皮を剥いてあなたの手に押し込み、指を一本ずつ握らせた。",
+          "午後は、そうして過ぎた。木にもたせかけて座らせると、あなたはずり落ちる。お供にバナナを増やしてまた座らせると、またずり落ちる。すぐ横の地面を叩くとあなたが跳ねることに気づき、梢が揺れ、島じゅうの鳥が逃げ出すまで、横の地面を叩きつづけた。あなたの兜をかぶってみる。頭の上で、指貫のようにちょこんと載った。両の拳で胸当てを太鼓のように叩き、その音に、ほうほうと喜んだ。",
+          "日暮れ近く、次の舟が着いた。忍び足で空き地へ入ってきた五人の宝探しは、あなたに腕を回して眠る獣と、バナナの皮だらけのあなたの顔を見つけた。長いこと見ていた。それからひとりが、験担ぎだと言って金貨を一枚あなたの脇に置き、皆、爪先立ちで浜へ戻っていった。",
+          "その季節、ハール号にたどり着いた者はいない。リムサへ戻った宝探したちは、酒場でこれを生涯いちばんの笑い話として語り、話は広まり、誰も挑もうとしなくなった。島は財宝を手つかずのまま霧の中へ沈んでいく。空き地では、サスカッチが、決して逃げない友達と暮らしている。"
+        ],
+        "title": "大猿の新しい友達",
+        "reason": "サスカッチに気に入られ、バナナを握らされて太鼓代わりに叩かれた"
+      },
+      "de": {
+        "background": [
+          "Der Nebel über der Schiffbrecher-Insel hat sich gehoben, und jeder Schatzsucher zwischen Limsa und den Cieldaläen weiß, wo Rauschebarts Flaggschiff liegt. Du warst schneller als die meisten. Das Boot, das dich gebracht hat, liegt am Strand zwischen drei anderen, alle leer, die Ruder noch in den Dollen.",
+          "Weit sind ihre Mannschaften nicht gekommen. Hinter dem Strand beginnt der Dschungel, dampfend und laut, und auf einer Lichtung zwischen den Obstbäumen lebt der Grund dafür. Der Sasquatch ist so groß wie eine Hütte, weißpelzig und breit wie ein Tor, und die Lichtung ist ausgelegt mit Bananenschalen und mit allem, was Schatzsucher so bei sich tragen: Laternen, Schaufeln, ein Hut mit Feder. Er sitzt auf einem Haufen davon, schält mit großer Sorgfalt eine Banane und beobachtet dich durch die Blätter. Er hat gegessen. Er ist guter Laune. Er hätte gern etwas zum Spielen."
+        ],
+        "defeat": [
+          "Er schlägt sich einmal auf die Brust, und eine Weile hörst du gar nichts mehr. Als dein Gehör zurückkommt, hängst du an einem Knöchel kopfüber und schaukelst sanft, und der Sasquatch betrachtet dich mit dem versunkenen Gesicht eines Kindes, das einen interessanten Käfer gefunden hat. Er schnuppert an deinem Stiefel. Er bietet dir eine Banane an. Als du sie nicht nimmst, wirkt er gekränkt, schält sie, drückt sie dir in die Hand und schließt dir die Finger darum.",
+          "So vergeht der Nachmittag. Er setzt dich an einen Baum, und du rutschst herunter. Er setzt dich wieder hin, mit mehr Bananen zur Gesellschaft, und du rutschst herunter. Er findet heraus, dass du hüpfst, wenn er neben dir auf den Boden haut, und haut neben dir auf den Boden, bis die Baumkronen zittern und jeder Vogel der Insel fort ist. Er setzt deinen Helm auf, der auf seinem Kopf sitzt wie ein Fingerhut. Er trommelt mit beiden Fäusten auf deinen Brustpanzer und johlt über den Klang.",
+          "Spät am Tag legt das nächste Boot an. Fünf Schatzsucher schleichen auf die Lichtung und finden das Tier schlafend, einen Arm um dich gelegt, dein Gesicht voller Bananenschalen. Sie sehen lange hin. Dann legt einer eine einzelne Münze neben dich, für das Glück, und sie gehen auf Zehenspitzen zurück zum Strand.",
+          "In dieser Saison erreicht niemand die Küstennebel. Die Schatzsucher, die nach Limsa zurückkehren, erzählen es in den Schenken als das Komischste, was sie je gesehen haben, die Geschichte macht die Runde, und kein anderer gibt sich noch die Mühe. Die Insel versinkt mit dem unberührten Schatz wieder im Nebel, und auf der Lichtung hat der Sasquatch einen Freund, der nie wegläuft."
+        ],
+        "title": "Der neue Freund des Affen",
+        "reason": "Der Sasquatch hielt dich als Haustier, gab dir Bananen und trommelte auf dir"
+      },
+      "fr": {
+        "background": [
+          "Le brouillard s'est levé sur l'Île de Crèvecarène, et tous les chasseurs de trésor entre Limsa et les Cieldalaes savent où gît le vaisseau amiral de Barbe-Brume. Vous avez été plus rapide que la plupart. La barque qui vous a amené est tirée sur la plage entre trois autres, toutes vides, les rames encore dans les tolets.",
+          "Leurs équipages ne sont pas allés loin. Derrière la plage commence la jungle, fumante et bruyante, et dans une clairière entre les arbres fruitiers vit la raison de cela. Le sasquatch est grand comme une hutte, couvert de poils blancs, large comme une porte, et la clairière est tapissée de peaux de banane et de tout ce que transportent les chasseurs de trésor : lanternes, pelles, un chapeau à plume. Il est assis sur un tas de ces objets, épluche une banane avec grand soin et vous observe à travers les feuilles. Il a mangé. Il est de bonne humeur. Il aimerait un jouet."
+        ],
+        "defeat": [
+          "Il se frappe une fois la poitrine, et pendant un moment vous n'entendez plus rien. Quand l'ouïe vous revient, vous pendez la tête en bas par une cheville, en vous balançant doucement, et le sasquatch vous regarde avec l'air absorbé d'un enfant qui a trouvé un scarabée intéressant. Il renifle votre botte. Il vous offre une banane. Comme vous ne la prenez pas, il a l'air vexé ; il la pèle, vous la met dans la main et vous referme les doigts dessus.",
+          "Ainsi passe l'après-midi. Il vous assied contre un arbre, et vous glissez. Il vous rassied, avec davantage de bananes pour vous tenir compagnie, et vous glissez. Il découvre que si l'on frappe le sol à côté de vous, vous rebondissez, et il frappe le sol à côté de vous jusqu'à faire trembler la cime des arbres et fuir tous les oiseaux de l'île. Il met votre casque, qui tient sur sa tête comme un dé à coudre. Il tambourine des deux poings sur votre cuirasse et pousse des cris ravis à chaque son.",
+          "En fin de journée, une autre barque accoste. Cinq chasseurs se glissent dans la clairière et trouvent la bête endormie, un bras passé autour de vous, votre visage couvert de peaux de banane. Ils regardent longuement. Puis l'un d'eux pose une pièce à côté de vous, pour la chance, et ils regagnent la plage sur la pointe des pieds.",
+          "Personne n'atteint le Frimas cette saison-là. Les chasseurs qui rentrent à Limsa racontent l'affaire dans les tavernes comme la chose la plus drôle qu'ils aient jamais vue, l'histoire fait le tour, et plus personne ne se donne la peine d'essayer. L'île s'enfonce de nouveau dans son brouillard, le trésor intact, et dans la clairière, le sasquatch a un ami qui ne s'enfuit jamais."
+        ],
+        "title": "Le nouvel ami du singe",
+        "reason": "Le sasquatch vous a gardé comme jouet, gavé de bananes et tambouriné"
+      },
+      "zh": {
+        "background": [
+          "破舰岛上的雾散了，从利姆萨到谢尔达莱群岛，每个寻宝猎人都听说了雾须王的旗舰停在哪里。你比大多数人都快。你搭来的小船拖上沙滩时，旁边已经停着三条，全都空着，桨还搁在桨架上。",
+          "那些船上的人没走多远。沙滩后面是热气蒸腾、吵吵嚷嚷的丛林，果树间的一片空地上，住着他们没走远的原因。大脚巨猿有一座小屋那么高，一身白毛，肩膀宽得像扇门。空地上铺满了香蕉皮，还有寻宝猎人们随身带的家伙：提灯、铁锹、一顶插着羽毛的帽子。它坐在这堆东西上，正小心翼翼地剥一根香蕉，隔着叶子打量你。它吃饱了，心情很好，想找个东西玩玩。"
+        ],
+        "defeat": [
+          "它捶了一下胸口，你好一阵子什么也听不见。等耳朵恢复过来，你已经被它捏着一只脚踝倒吊在半空，轻轻晃荡，而巨猿正专心致志地看着你，那神情就像孩子发现了一只有趣的甲虫。它嗅嗅你的靴子，递给你一根香蕉。你不接，它好像有点伤心，便把香蕉剥好，塞进你手里，再把你的手指一根根合拢。",
+          "整个下午就是这么过的。它让你靠着树坐好，你滑下去。它又让你坐好，还多放了几根香蕉陪着你，你又滑下去。它发现在你身边捶地，你就会弹起来，于是一下一下地捶，捶得树梢乱颤，岛上的鸟全飞光了。它戴上你的头盔，那头盔顶在它脑袋上，像只顶针。它用两只拳头在你的胸甲上擂鼓，听着那声音乐得直叫。",
+          "傍晚时分，又一条船靠了岸。五个寻宝猎人蹑手蹑脚地摸进空地，看见那野兽搂着你睡得正香，你脸上盖满了香蕉皮。他们看了很久。然后其中一个在你身边放下一枚金币，说是讨个吉利，大家便踮着脚尖回沙滩去了。",
+          "那一季，没有人走到海雾号。回到利姆萨的寻宝猎人在酒馆里把这事当作平生见过最好笑的事来讲，故事越传越广，再也没有人愿意费那个劲了。宝藏原封不动，岛又沉回了雾里。而在那片空地上，大脚巨猿有了一个永远不会跑掉的朋友。"
+        ],
+        "title": "巨猿的新朋友",
+        "reason": "被大脚巨猿当宠物养着，喂香蕉，还拿你当鼓敲"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614743
+    ],
+    "note": "Hullbreaker Isle, second boss - Sjoorm, a sea serpent in the flooded caves",
+    "text": {
+      "en": {
+        "background": [
+          "Past the jungle the path drops into the island, through caves the sea has flooded. Treasure hunters' ropes hang from the walls, cut, and the water is black and smells of old salt. Somewhere ahead, in the dark beneath the rock, lies the way to Mistbeard's flagship, and the tide is rising.",
+          "Sjoorm lives here. The sailors' name means simply sea-serpent, and they say it as if it were a curse. It is long beyond guessing, with a head like a horse's skull, and it knows every channel of these caves as a fisherman knows his nets. It has learned something else from the hunters who came before you. Every boat that lands brings more of them, and they all come down the same passage, carrying lamps. The water in front of you stirs and rises in a slow hump. Two eyes open in it, and they are looking at your lamp."
+        ],
+        "defeat": [
+          "It pulls you under in one movement, and the last thing you see is your lamp, still burning on the ledge where you set it down. When it lets you surface again you are no longer fighting, and it seems to be thinking. Sjoorm turns you over in the water, nose to nose, as a fisherman turns a fly in his fingers. Then it has an idea.",
+          "It hangs you by the belt from a rock in the middle of the main channel, where a beam of daylight comes down through a crack, and sets your lamp beside you, still lit. It sinks out of sight. Hours pass. Then voices come down the passage, a second boat's crew, and one of them points and shouts your name, and they wade toward you, calling to you to hold on.",
+          "It works very well. Sjoorm takes the first two before the others understand, and the rest run, and the serpent puts you back on your rock, straightens the lamp, and sinks again. Each crew that lands that season sees the light from the passage, and sees the familiar face, and comes. The lamp oil is changed when it runs low. The serpent has a sense of order.",
+          "In Limsa they stop selling passage to the isle, and the fishermen of the Cieldalaes tell their children about the light in the cave that calls for help in a voice you know. The treasure stays where it is. Sjoorm grows longer."
+        ],
+        "title": "Bait",
+        "reason": "Sjoorm hung you in the light with your lamp and ate everyone who came"
+      },
+      "ja": {
+        "background": [
+          "密林を抜けると、道は島の内部へ下っていく。海が流れ込んだ洞窟だ。壁には宝探しの綱が垂れているが、どれも切れている。水は黒く、古い潮の匂いがした。この先の岩の下の闇に、霧髭の旗艦へ至る道がある。そして、潮が満ちはじめていた。",
+          "ここに、ショールムが棲んでいる。船乗りの言葉で、ただ「海の大蛇」を意味する名だが、彼らはそれを呪いの言葉のように口にする。長さは見当もつかず、頭は馬の頭骨に似て、この洞窟の水路という水路を、漁師が網を知るように知り尽くしている。先に来た宝探したちから、もうひとつ学んだこともあった。舟が着くたびに人が増える。そして皆、角灯を提げて同じ通路を下りてくる。前方の水がざわめき、ゆっくりと盛り上がった。そこにふたつの目が開く。見ているのは、あなたの角灯だった。"
+        ],
+        "defeat": [
+          "ひと息に水の底へ引き込まれた。最後に見えたのは、岩棚に置いた角灯が、まだ燃えているところだった。ふたたび水面へ浮かばされたとき、あなたはもう戦っておらず、大蛇は何か考えているようだった。漁師が指先で毛鉤を回すように、ショールムは鼻先を突き合わせて、水の中であなたをくるりと返す。それから、思いついた。",
+          "大蛇はあなたの帯を、本流の真ん中の岩に引っかけた。天井の割れ目から日の光がひと筋差し込む場所だ。角灯も、灯したまま傍らに据える。そして、姿を沈めた。何時間も経った。やがて通路に声が響き、二艘目の舟の連中が下りてくる。ひとりが指さして、あなたの名を叫んだ。今行くぞ、しっかりしろと呼びかけながら、皆で水を渡ってくる。",
+          "実にうまくいった。何が起きたのかを残りの者が悟るより先に、ショールムは最初のふたりを攫い、残りは逃げた。大蛇はあなたを元の岩に戻し、角灯をまっすぐに直して、また沈む。その季節に着いた舟は、どれも通路から灯りを見つけ、見覚えのある顔を見つけ、やって来た。油が少なくなると、注ぎ足されていた。大蛇は、物事をきちんとしておくたちなのだ。",
+          "リムサでは、島への渡しが売られなくなった。シェルダレーの漁師たちは子供に話して聞かせる。洞窟の灯りが、聞き覚えのある声で、助けを呼んでいるのだと。財宝は、そのままそこにある。ショールムは、少しずつ長くなっていく。"
+        ],
+        "title": "撒き餌",
+        "reason": "ショールムに灯りと一緒に吊るされ、助けに来た者を呼び寄せる餌にされた"
+      },
+      "de": {
+        "background": [
+          "Hinter dem Dschungel führt der Weg hinab ins Innere der Insel, durch Höhlen, die das Meer geflutet hat. Von den Wänden hängen die Seile von Schatzsuchern, durchgeschnitten, und das Wasser ist schwarz und riecht nach altem Salz. Irgendwo dort vorn, im Dunkel unter dem Fels, liegt der Weg zu Rauschebarts Flaggschiff, und die Flut steigt.",
+          "Hier lebt Sjoorm. Der Name der Seeleute bedeutet schlicht Seeschlange, doch sie sprechen ihn aus wie einen Fluch. Das Tier ist unabsehbar lang, mit einem Kopf wie ein Pferdeschädel, und es kennt jeden Kanal dieser Höhlen wie ein Fischer seine Netze. Von den Schatzsuchern, die vor dir kamen, hat es noch etwas gelernt: Mit jedem Boot kommen mehr, und alle kommen sie denselben Gang herab, mit Laternen. Vor dir regt sich das Wasser und hebt sich zu einem langsamen Buckel. Darin öffnen sich zwei Augen, und sie sehen deine Laterne an."
+        ],
+        "defeat": [
+          "Mit einer einzigen Bewegung zieht es dich hinunter, und das Letzte, was du siehst, ist deine Laterne, die noch auf dem Sims brennt, wo du sie abgestellt hast. Als es dich wieder auftauchen lässt, kämpfst du nicht mehr, und es scheint nachzudenken. Sjoorm dreht dich im Wasser, Nase an Nase, wie ein Fischer eine Fliege zwischen den Fingern dreht. Dann hat es eine Idee.",
+          "Es hängt dich am Gürtel an einen Felsen mitten im Hauptkanal, wo ein Strahl Tageslicht durch einen Spalt herabfällt, und stellt die Laterne neben dich, noch brennend. Es sinkt außer Sicht. Stunden vergehen. Dann kommen Stimmen den Gang herab, die Mannschaft eines zweiten Bootes, und einer zeigt auf dich und ruft deinen Namen, und sie waten auf dich zu und rufen dir zu, du sollst durchhalten.",
+          "Es funktioniert sehr gut. Sjoorm holt sich die ersten zwei, bevor die anderen begreifen, der Rest flieht, und die Schlange setzt dich zurück auf deinen Felsen, rückt die Laterne gerade und sinkt wieder ab. Jede Mannschaft, die in dieser Saison anlegt, sieht das Licht vom Gang aus, sieht das bekannte Gesicht und kommt. Wenn das Öl zur Neige geht, wird es nachgefüllt. Die Schlange hat Sinn für Ordnung.",
+          "In Limsa verkauft man keine Überfahrten mehr zur Insel, und die Fischer der Cieldaläen erzählen ihren Kindern von dem Licht in der Höhle, das mit einer bekannten Stimme um Hilfe ruft. Der Schatz bleibt, wo er ist. Sjoorm wird länger."
+        ],
+        "title": "Der Köder",
+        "reason": "Sjoorm hängte dich samt Laterne ins Licht und fraß alle, die kamen"
+      },
+      "fr": {
+        "background": [
+          "Passé la jungle, le chemin descend au cœur de l'île, par des grottes que la mer a envahies. Des cordes de chasseurs de trésor pendent aux parois, tranchées, et l'eau est noire et sent le vieux sel. Quelque part là-devant, dans l'obscurité sous la roche, se trouve le passage vers le vaisseau de Barbe-Brume, et la marée monte.",
+          "C'est ici que vit Sjoorm. Le nom que lui donnent les marins veut simplement dire serpent de mer, mais ils le prononcent comme une malédiction. La bête est d'une longueur qu'on ne devine pas, avec une tête pareille à un crâne de cheval, et elle connaît chaque chenal de ces grottes comme un pêcheur connaît ses filets. Des chasseurs qui vous ont précédé, elle a appris autre chose : chaque barque en amène d'autres, et tous descendent par le même passage, une lanterne à la main. Devant vous, l'eau frémit et se soulève en une lente bosse. Deux yeux s'y ouvrent, et ils regardent votre lanterne."
+        ],
+        "defeat": [
+          "Elle vous entraîne au fond d'un seul mouvement, et la dernière chose que vous voyez, c'est votre lanterne, qui brûle encore sur la corniche où vous l'avez posée. Quand elle vous laisse remonter, vous ne vous battez plus, et elle semble réfléchir. Sjoorm vous retourne dans l'eau, museau contre nez, comme un pêcheur fait tourner une mouche entre ses doigts. Puis une idée lui vient.",
+          "Elle vous accroche par la ceinture à un rocher au milieu du chenal principal, là où un rai de jour tombe par une fissure, et pose votre lanterne à côté, toujours allumée. Elle s'enfonce hors de vue. Des heures passent. Puis des voix descendent le passage, l'équipage d'une deuxième barque, et l'un d'eux tend le doigt et crie votre nom, et ils avancent dans l'eau vers vous en vous criant de tenir bon.",
+          "Cela marche très bien. Sjoorm prend les deux premiers avant que les autres ne comprennent, le reste s'enfuit, et le serpent vous remet sur votre rocher, redresse la lanterne et replonge. Chaque équipage qui accoste cette saison-là voit la lumière depuis le passage, voit le visage connu, et vient. Quand l'huile baisse, on la remet. Le serpent a le sens de l'ordre.",
+          "À Limsa, on cesse de vendre la traversée vers l'île, et les pêcheurs des Cieldalaes racontent à leurs enfants l'histoire de la lumière dans la grotte, qui appelle à l'aide avec une voix connue. Le trésor reste où il est. Sjoorm s'allonge."
+        ],
+        "title": "L'appât",
+        "reason": "Sjoorm vous a suspendu dans la lumière pour attirer les sauveteurs"
+      },
+      "zh": {
+        "background": [
+          "穿过丛林，路便往岛的腹地里下去，钻进一串被海水灌满的洞窟。洞壁上垂着寻宝猎人的绳子，全都断了，水是黑的，泛着一股陈年的咸味。前方岩石底下的黑暗里，有一条通往雾须王旗舰的路，而潮水正在上涨。",
+          "肖鲁姆就住在这里。水手们给它起的这个名字，意思不过是“海蛇”，可他们说出口时，就像在念一句咒语。它长得没法估量，脑袋像一具马的头骨，熟悉洞里的每一条水道，就像渔夫熟悉自己的网。从先前来过的寻宝猎人身上，它还学会了一件事：每来一条船，就会多来一批人，而且他们都提着灯，从同一条通道走下来。你面前的水动了，慢慢隆起一个包。包上睁开了两只眼睛，盯着的是你手里的灯。"
+        ],
+        "defeat": [
+          "它一下就把你拖进了水底。你最后看见的，是搁在岩架上的那盏灯，还亮着。等它再让你浮上来时，你已经不再挣扎了，它似乎在琢磨什么。肖鲁姆在水里把你翻过来，鼻子对着鼻子，就像渔夫在指间转动一只假饵。然后，它有了主意。",
+          "它把你的腰带挂在主水道正中的一块岩石上，那里有一缕天光从岩缝里漏下来。它把你的灯也摆在旁边，还亮着。然后它沉了下去，不见了。过了几个钟头，通道里传来人声，是第二条船上的人。有人指着你，喊出了你的名字，他们蹚着水朝你过来，喊你撑住。",
+          "效果好极了。其余的人还没回过神，肖鲁姆就拖走了最前面的两个，剩下的人逃了。海蛇把你放回那块岩石，把灯摆正，又沉了下去。那一季靠岸的每一条船，都从通道里看见了这盏灯，看见了那张熟悉的脸，然后走了过来。灯油快烧完时，会有人添上。这条蛇，做事很有条理。",
+          "利姆萨从此不再卖去那座岛的船票。谢尔达莱的渔夫们给孩子讲起洞里的那盏灯，说它会用一个你认得的声音喊救命。宝藏还在原处。肖鲁姆又长了一截。"
+        ],
+        "title": "诱饵",
+        "reason": "被肖鲁姆连灯一起挂在光里，引来一批又一批救你的人"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483672
+    ],
+    "note": "the Tam-Tara Deepcroft (Hard), final fight - Avere Bravearm, raised by his grieving fiancée Edda for their wedding",
+    "text": {
+      "en": {
+        "background": [
+          "The invitation came on good paper. Edda, a conjurer you once met near Sastasha, is getting married, and she would be so glad if you came. The groom is Avere Bravearm. Avere died in this very crypt some while ago, and his old comrade Paiyo Reiyo, holding the letter in shaking hands, was the one who told you so. Then Liavinne's grave in the lichyard of Saint Adama Landama turned out to be empty.",
+          "So you came to Tam-Tara after all. The guard at the gate saw a maiden in white go down, all smiles, and a Lalafell behind her, stiff as a post. You have fought through the crypt, through the witness and the leftovers of what Edda tried, and here at the bottom there are candles, an altar, and a groom who stands up when the bride tells him to. She has dressed him in his best. She looks at you with shining eyes. You were always the one she admired, and she so wanted you to see this."
+        ],
+        "defeat": [
+          "The groom fights the way he fought in life, Paiyo will say later, which is to say bravely and too long. When you go down, Edda claps her hands. Not out of cruelty. Out of relief: now everyone is here. She takes your arm, as one guest takes another's at a party, and leads you, dragging, to the front bench, and sits you down in the place of honor, and props your head against the pillar so you will have a good view.",
+          "The ceremony takes the whole night. There is nobody to perform it, so Edda does every part herself, asking and answering. Paiyo Reiyo sits at your side, because she has asked him to, and does not dare stand up. When the vows come, she turns to the benches and asks whether anyone knows a reason why the two should not be joined. Nobody says anything. She smiles at you particularly. Then there is cake, which she has brought down from Gridania, and she cuts you a slice and sets it on your knee.",
+          "After that she does not let the guests go. It would not be fitting, she says, to leave before the bride. And the bride does not leave.",
+          "Paiyo gets out a week later, on hands and knees, and is never the same; he will not go near any crypt or any wedding again. Up above the guard wonders about the light that burns down there night after night. In the deepest chamber, the guest of honor sits in the front row and does not complain. There are crumbs on your knee, and a glass at your elbow, and Edda is happy."
+        ],
+        "title": "Guest of Honor",
+        "reason": "Edda seated you in the front pew of her wedding, and you may not leave"
+      },
+      "ja": {
+        "background": [
+          "招待状は上等の紙だった。以前サスタシャの近くで知り合った幻術士のエッダが、結婚するのだという。来てくれたらとても嬉しい、と。新郎の名は勇壮のアヴィール。アヴィールは少し前、ほかならぬこの墓所で死んでいる。それを教えてくれたのは、震える手で手紙を握っていた昔の仲間、パイヨ・レイヨだった。それから、聖アダマ・ランダマ教会の墓地で、リアヴィヌの墓が空になっているのが見つかった。",
+          "だから結局、あなたはタムタラへ来た。門の衛士は、満面の笑みを浮かべた白い服の娘と、杭のように固くなったララフェルが下りていくのを見ていた。墓所を戦い抜き、立会人を越え、エッダが試みたものの残りを越えてきた。そしていちばん底には、蝋燭と祭壇と、花嫁に言われて立ち上がる花婿がいる。晴れ着を着せられている。彼女は、目を輝かせてあなたを見た。ずっと憧れていた人なのだ。この姿を、どうしても見てほしかった。"
+        ],
+        "defeat": [
+          "花婿の戦い方は生きていた頃のままだった、と後にパイヨは言う。つまり、勇敢で、引き際を知らなかった。あなたが倒れると、エッダは手を叩いた。残酷さからではない。安堵からだ。これで、皆が揃った。宴で客が客の腕を取るようにあなたの腕を取り、引きずって最前列の長椅子まで連れていき、上座に座らせ、よく見えるように頭を柱にもたせかけた。",
+          "式は一晩じゅう続いた。執り行う者がいないので、問いも答えも、エッダがひとりで全部こなす。パイヨ・レイヨは頼まれてあなたの隣に座り、立ち上がる勇気もない。誓いの段になると、彼女は長椅子のほうを振り向いて、ふたりの結びつきに異を唱える者はいないかと訊いた。誰も何も言わない。彼女は、とりわけあなたに微笑んだ。それから、グリダニアから運んできたという菓子が出た。彼女はひと切れ取り分けて、あなたの膝に載せた。",
+          "そのあとも、客は帰してもらえない。花嫁より先に帰るのは礼儀に反する、と彼女は言う。そして、花嫁は帰らない。",
+          "一週間後、パイヨは這うようにして外へ出た。人が変わったようになり、もう二度と、墓所にも婚礼にも近づかない。地上では衛士が、夜ごと地の底にともる灯を怪しんでいる。最も深い広間では、主賓が最前列に座り、何ひとつ文句を言わない。膝の上には菓子屑、肘のそばには杯。そしてエッダは、幸せそうだ。"
+        ],
+        "title": "婚礼の主賓",
+        "reason": "エッダの婚礼の最前列に座らされ、主賓として帰してもらえない"
+      },
+      "de": {
+        "background": [
+          "Die Einladung kam auf gutem Papier. Edda, eine Druidin, die du einst bei Sastasha kennengelernt hast, heiratet, und sie würde sich so freuen, wenn du kämst. Der Bräutigam ist Avere Haudegen. Avere ist vor einiger Zeit genau in diesem Totenacker gestorben, und sein alter Gefährte Paiyo Reiyo, der den Brief mit zitternden Händen hielt, hat es dir erzählt. Dann stellte sich heraus, dass Liavinnes Grab auf dem Friedhof von Sankt Adama Landama leer war.",
+          "Also bist du doch nach Tam-Tara gekommen. Der Wächter am Tor hat eine junge Frau in Weiß hinabsteigen sehen, ganz Lächeln, und hinter ihr einen Lalafell, steif wie ein Pfahl. Du hast dich durch die Gruft gekämpft, an der Trauzeugin vorbei und an dem, was von Eddas Versuchen übrig war, und hier unten gibt es Kerzen, einen Altar und einen Bräutigam, der aufsteht, wenn die Braut es ihm sagt. Sie hat ihn in seine besten Sachen gekleidet. Sie sieht dich mit leuchtenden Augen an. Du warst immer ihr Vorbild, und sie wollte so gern, dass du das hier siehst."
+        ],
+        "defeat": [
+          "Der Bräutigam kämpft, wie er im Leben gekämpft hat, wird Paiyo später sagen, also tapfer und zu lange. Als du fällst, klatscht Edda in die Hände. Nicht aus Grausamkeit. Aus Erleichterung: Jetzt sind alle da. Sie nimmt deinen Arm, wie ein Gast den eines anderen nimmt, führt dich schleifend zur vordersten Bank, setzt dich auf den Ehrenplatz und lehnt deinen Kopf an die Säule, damit du gut siehst.",
+          "Die Trauung dauert die ganze Nacht. Es ist niemand da, der sie vollziehen könnte, also spricht Edda alle Rollen selbst, Frage und Antwort. Paiyo Reiyo sitzt neben dir, weil sie ihn darum gebeten hat, und traut sich nicht aufzustehen. Bei den Gelübden wendet sie sich zu den Bänken um und fragt, ob jemand einen Grund kenne, weshalb die beiden nicht verbunden werden sollten. Niemand sagt etwas. Sie lächelt dich besonders an. Dann gibt es Kuchen, den sie aus Gridania mitgebracht hat, und sie schneidet dir ein Stück ab und legt es dir aufs Knie.",
+          "Danach lässt sie die Gäste nicht gehen. Es gehöre sich nicht, sagt sie, vor der Braut aufzubrechen. Und die Braut bricht nicht auf.",
+          "Paiyo kommt eine Woche später auf allen vieren heraus und wird nie wieder der Alte; keiner Gruft und keiner Hochzeit nähert er sich je wieder. Oben wundert sich der Wächter über das Licht, das Nacht für Nacht dort unten brennt. In der tiefsten Kammer sitzt der Ehrengast in der ersten Reihe und beklagt sich nicht. Auf deinem Knie liegen Krümel, neben deinem Ellbogen steht ein Glas, und Edda ist glücklich."
+        ],
+        "title": "Der Ehrengast",
+        "reason": "Edda setzte dich in die erste Reihe ihrer Hochzeit und lässt dich nie gehen"
+      },
+      "fr": {
+        "background": [
+          "L'invitation est arrivée sur du beau papier. Edda, une élémentaliste rencontrée jadis près de Sastasha, se marie, et elle serait si heureuse que vous veniez. Le marié s'appelle Avere. Avere est mort il y a quelque temps dans cet hypogée même, et c'est son ancien compagnon Paiyo Reiyo, la lettre tremblant entre ses mains, qui vous l'a appris. Puis on a découvert que la tombe de Liavinne, au cimetière de l'église Saint-Adama-Landama, était vide.",
+          "Vous êtes donc venu à Tam-Tara, malgré tout. Le garde de l'entrée a vu descendre une jeune femme en blanc, tout sourire, suivie d'un Lalafell raide comme un piquet. Vous vous êtes frayé un chemin à travers la crypte, au-delà de la dame d'honneur et des restes de ce qu'Edda a tenté, et ici, tout au fond, il y a des cierges, un autel et un marié qui se lève quand la mariée le lui demande. Elle l'a vêtu de ses plus beaux habits. Elle vous regarde, les yeux brillants. Vous avez toujours été son modèle, et elle tenait tant à ce que vous voyiez cela."
+        ],
+        "defeat": [
+          "Le marié se bat comme il se battait de son vivant, dira plus tard Paiyo, c'est-à-dire bravement et trop longtemps. Quand vous tombez, Edda bat des mains. Pas par cruauté. Par soulagement : à présent, tout le monde est là. Elle vous prend le bras comme un invité prend celui d'un autre, vous mène en vous traînant jusqu'au premier banc, vous installe à la place d'honneur et cale votre tête contre le pilier pour que vous voyiez bien.",
+          "La cérémonie dure toute la nuit. Il n'y a personne pour l'officier, alors Edda tient tous les rôles, questions et réponses. Paiyo Reiyo est assis près de vous parce qu'elle le lui a demandé, et n'ose pas se lever. Au moment des vœux, elle se tourne vers les bancs et demande si quelqu'un connaît une raison de s'opposer à cette union. Personne ne dit rien. Elle vous adresse un sourire tout particulier. Puis vient le gâteau, qu'elle a fait venir de Gridania ; elle vous en coupe une part et la pose sur votre genou.",
+          "Ensuite, elle ne laisse pas partir les invités. Il serait inconvenant, dit-elle, de s'en aller avant la mariée. Et la mariée ne s'en va pas.",
+          "Paiyo ressort une semaine plus tard, à quatre pattes, et ne s'en remet jamais ; il n'approchera plus ni d'une crypte ni d'un mariage. En haut, le garde s'interroge sur la lumière qui brûle là-dessous nuit après nuit. Dans la salle la plus profonde, l'invité d'honneur est assis au premier rang et ne se plaint pas. Il y a des miettes sur votre genou, un verre près de votre coude, et Edda est heureuse."
+        ],
+        "title": "L'invité d'honneur",
+        "reason": "Edda vous a assis au premier rang de ses noces, et nul ne doit partir"
+      },
+      "zh": {
+        "background": [
+          "请柬是用上好的纸写的。从前在沙斯塔夏附近认识的幻术师艾达要结婚了，说你要是能来，她会非常高兴。新郎叫雄壮的阿维尔。阿维尔不久前就死在这座墓园里，告诉你这件事的，是他当年的同伴帕伊尤·雷伊尤，捏着信的两只手直发抖。后来，圣阿达玛·兰达玛教会墓地里莉亚维娜的坟，被发现是空的。",
+          "所以你终究还是来了塔姆·塔拉。门口的卫兵看见一个穿白衣的姑娘笑盈盈地走了下去，后面跟着一个僵得像根木桩的拉拉菲尔。你一路杀穿墓园，越过了证婚人，越过了艾达那些尝试留下的东西。在最底下，有蜡烛，有祭坛，还有一个新郎，新娘叫他站起来，他就站起来。她给他穿上了最好的衣裳。她两眼放光地望着你。你一直是她仰慕的人，她多么希望你能看到这一切。"
+        ],
+        "defeat": [
+          "帕伊尤后来说，新郎打起来跟他活着的时候一模一样，也就是说，勇敢，而且不知道什么时候该收手。你倒下的时候，艾达拍起了手。不是出于残忍，而是松了一口气：这下，大家都到齐了。她像宴会上的客人挽着另一位客人那样，挽起你的胳膊，把你拖到第一排长椅前，让你坐在上座，又把你的头靠在柱子上，好让你看得清楚。",
+          "婚礼进行了一整夜。没有人主持，艾达便一个人包揽了所有角色，自己问，自己答。帕伊尤·雷伊尤坐在你身旁，因为她请他坐那儿，他连站都不敢站起来。到了宣誓的时候，她转向长椅，问有没有人知道这两人不该结合的理由。没有人说话。她特意对你笑了笑。然后是蛋糕，她说是从格里达尼亚带下来的。她切了一块，放在你的膝盖上。",
+          "之后，她不让客人走。她说，赶在新娘前头离席，是不合礼数的。而新娘，是不会离开的。",
+          "一个星期后，帕伊尤手脚并用地爬了出来，从此像换了个人，再也不肯靠近任何墓园，也不肯去任何婚礼。地面上，卫兵一直纳闷，地底那盏灯为什么夜夜都亮着。在最深的那间厅里，主宾坐在第一排，没有一句怨言。你膝头有蛋糕屑，手肘边有一杯酒，而艾达很幸福。"
+        ],
+        "title": "婚礼上的主宾",
+        "reason": "被艾达安排在婚礼头排上座，从此不许离席"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549208
+    ],
+    "note": "the Tam-Tara Deepcroft (Hard), first boss - Liavinne, Edda's dead comrade, raised to be the wedding witness",
+    "text": {
+      "en": {
+        "background": [
+          "Liavinne was the sensible one of the four. When Avere died down here and the little party fell apart, she went her own way, joined the Scions, and was killed in the imperial raid on the Waking Sands, and buried in the lichyard of Saint Adama Landama. Paiyo Reiyo found her grave turned over and empty. Edda's letter had said that Liavinne had already agreed to come.",
+          "She has kept her word, after a fashion. Edda needed a witness for the wedding, someone who knew them both, and so Liavinne stands in the upper vault of the Deepcroft in a pale gown, with a bouquet of dried flowers in her hands, barring the stair down to the ceremony. She does not know you. She does not know anything but the order she was given: no one comes late, and no one comes unbidden. Paiyo whispers her name. She turns toward the sound, and the candles along the walls flare all at once."
+        ],
+        "defeat": [
+          "She sweeps you down as one sweeps dust from a step, without anger and without hurry. Then she stands over you with her head tilted, the dried bouquet held at her waist, and she seems to remember a duty. There is a long aisle to the altar below, and it is dirty, and the bride is coming.",
+          "So she takes you by the collar and walks backward down the aisle with you, sweeping. All the way down, then back up, then down again, with that slow, measured step brides like their attendants to have. Dust gathers in your cloak, and old leaves, and the bones of rats. At each turn she stops, shakes you out a little, and begins again. Paiyo Reiyo follows at a distance for two lengths of the aisle, sobbing, and then he can follow no longer, and sits on a step and covers his face.",
+          "By the time the bride's footsteps sound on the stairs, the floor shines. Liavinne lays you along the edge of the aisle, straightened, as a broom is leaned in a corner, and takes her place by the altar with her flowers. Edda, coming in, stops to admire the clean floor.",
+          "Nobody now stands between Edda and her wedding. The Scions in Mor Dhona learn that one of their dead has been seen walking, and do not know whom to send. In the lichyard of Saint Adama Landama a second grave is dug, very neatly, beside the first, and left open, just in case."
+        ],
+        "title": "Sweeping the Aisle",
+        "reason": "Liavinne swept the wedding aisle clean with you before the bride came"
+      },
+      "ja": {
+        "background": [
+          "四人の中で、リアヴィヌはいちばん分別があった。アヴィールがこの墓所で死に、仲間がばらばらになったとき、彼女は自分の道を選んで「暁」に加わり、帝国の砂の家襲撃で命を落とし、聖アダマ・ランダマ教会の墓地に葬られた。パイヨ・レイヨが見つけたのは、掘り返されて空になったその墓だった。エッダの手紙には、リアヴィヌはもう出席を約束してくれた、と書いてあった。",
+          "彼女は約束を守った。ある意味では。婚礼には、ふたりをよく知る立会人が要る。そこでリアヴィヌは、白っぽい衣装を着て、干からびた花束を手に、墓所の上層に立ち、式場へ下りる階段を塞いでいる。あなたのことは分からない。分かっているのは、与えられた言いつけだけだ。遅れてくる者も、招かれざる者も、通すな。パイヨが彼女の名を囁いた。リアヴィヌがその声のほうを向き、壁沿いの蝋燭が一斉に燃え上がった。"
+        ],
+        "defeat": [
+          "階段の埃を払うように、彼女はあなたを払い落とした。怒りもなく、急ぎもせずに。それから首をかしげ、干からびた花束を腰に添えて、あなたを見下ろす。何かの務めを思い出したらしい。祭壇までの通路は長く、汚れていて、そして花嫁が来る。",
+          "そこで彼女はあなたの襟を掴み、後ろ向きに通路を下りていった。掃きながら。端まで下り、引き返し、また下りる。花嫁が付き添いに望む、あのゆっくりと拍子を取った歩みで。外套には埃が、古い落ち葉が、鼠の骨が溜まっていく。折り返すたびに立ち止まって軽くはたき、また歩きだす。パイヨ・レイヨは泣きながら、通路を二往復ほど離れてついてきたが、それ以上はついていけず、段に座り込んで顔を覆った。",
+          "花嫁の足音が階段に響く頃、床は光っていた。リアヴィヌは、箒を隅に立てかけるように、あなたを通路の端にまっすぐ横たえ、花束を持って祭壇の脇の持ち場についた。入ってきたエッダは、きれいな床に足を止めて感心した。",
+          "エッダと婚礼の間に立つ者は、もう誰もいない。モードゥナの「暁」は、仲間の死者が歩いているのを見たと聞き、誰を送ればいいのか分からずにいる。聖アダマ・ランダマ教会の墓地には、最初の墓の隣に、二つ目の墓がひどく丁寧に掘られ、念のため、開けたままにしてある。"
+        ],
+        "title": "花嫁の通る道を掃く",
+        "reason": "立会人リアヴィヌに襟を掴まれ、式場の通路を掃く箒にされた"
+      },
+      "de": {
+        "background": [
+          "Liavinne war die Vernünftige unter den vieren. Als Avere hier unten starb und die kleine Gruppe zerbrach, ging sie ihren eigenen Weg, trat dem Bund der Morgenröte bei, kam beim kaiserlichen Überfall auf Sonnenwind ums Leben und wurde auf dem Friedhof von Sankt Adama Landama begraben. Paiyo Reiyo fand ihr Grab aufgewühlt und leer. In Eddas Brief hatte gestanden, Liavinne habe schon zugesagt.",
+          "Sie hat Wort gehalten, auf ihre Weise. Edda brauchte für die Hochzeit eine Trauzeugin, jemanden, der beide kannte, und so steht Liavinne im oberen Gewölbe des Totenackers, in einem blassen Kleid, einen Strauß getrockneter Blumen in den Händen, und versperrt die Treppe hinab zur Zeremonie. Dich kennt sie nicht. Sie kennt nichts außer dem Befehl, den sie bekommen hat: Niemand kommt zu spät, und niemand kommt ungeladen. Paiyo flüstert ihren Namen. Sie dreht sich nach dem Laut um, und die Kerzen an den Wänden flammen alle zugleich auf."
+        ],
+        "defeat": [
+          "Sie fegt dich hinunter, wie man Staub von einer Stufe fegt, ohne Zorn und ohne Eile. Dann steht sie mit schräg gelegtem Kopf über dir, den trockenen Strauß in Hüfthöhe, und scheint sich an eine Pflicht zu erinnern. Unten führt ein langer Gang zum Altar, und er ist schmutzig, und die Braut kommt bald.",
+          "Also packt sie dich am Kragen und geht mit dir rückwärts den Gang hinab, fegend. Ganz hinunter, wieder hinauf und wieder hinunter, in diesem langsamen, abgemessenen Schritt, den Bräute an ihrem Gefolge schätzen. In deinem Umhang sammeln sich Staub, altes Laub und Rattenknochen. An jeder Wende bleibt sie stehen, schüttelt dich ein wenig aus und beginnt von vorn. Paiyo Reiyo folgt schluchzend in einigem Abstand, zwei Ganglängen lang, dann kann er nicht mehr, setzt sich auf eine Stufe und schlägt die Hände vors Gesicht.",
+          "Als die Schritte der Braut auf der Treppe erklingen, glänzt der Boden. Liavinne legt dich ordentlich ausgestreckt an den Rand des Ganges, so wie man einen Besen in die Ecke lehnt, und nimmt mit ihren Blumen ihren Platz neben dem Altar ein. Edda bleibt beim Hereinkommen stehen und bewundert den sauberen Boden.",
+          "Nun steht niemand mehr zwischen Edda und ihrer Hochzeit. Der Bund in Mor Dhona erfährt, dass eine seiner Toten gesehen wurde, wie sie umherging, und weiß nicht, wen er schicken soll. Auf dem Friedhof von Sankt Adama Landama wird neben dem ersten ein zweites Grab ausgehoben, sehr ordentlich, und offen gelassen, für alle Fälle."
+        ],
+        "title": "Den Gang gefegt",
+        "reason": "Liavinne fegte mit dir den Hochzeitsgang, bevor die Braut kam"
+      },
+      "fr": {
+        "background": [
+          "Des quatre, Liavinne était la raisonnable. Quand Avere est mort ici et que la petite troupe s'est dispersée, elle a suivi son propre chemin, a rejoint les Héritiers, a péri lors de l'attaque impériale contre le Refuge des sables et a été enterrée au cimetière de l'église Saint-Adama-Landama. Paiyo Reiyo a trouvé sa tombe retournée et vide. La lettre d'Edda disait que Liavinne avait déjà accepté de venir.",
+          "Elle a tenu parole, d'une certaine façon. Il fallait à Edda une dame d'honneur, quelqu'un qui les avait connus tous les deux, et Liavinne se tient donc dans la voûte supérieure de l'hypogée, en robe pâle, un bouquet de fleurs séchées entre les mains, barrant l'escalier qui descend vers la cérémonie. Elle ne vous connaît pas. Elle ne connaît rien d'autre que l'ordre reçu : personne n'arrive en retard, et personne n'entre sans invitation. Paiyo murmure son nom. Elle se tourne vers le son, et tous les cierges des murs s'embrasent à la fois."
+        ],
+        "defeat": [
+          "Elle vous balaie comme on balaie la poussière d'une marche, sans colère et sans hâte. Puis elle se tient au-dessus de vous, la tête penchée, le bouquet séché à hauteur de la taille, et paraît se souvenir d'un devoir. En bas, une longue allée mène à l'autel, elle est sale, et la mariée va venir.",
+          "Elle vous saisit donc par le col et descend l'allée à reculons avec vous, en balayant. Jusqu'en bas, puis de nouveau en haut, puis en bas encore, de ce pas lent et mesuré que les mariées apprécient chez leur cortège. Votre cape se remplit de poussière, de vieilles feuilles, d'os de rats. À chaque demi-tour, elle s'arrête, vous secoue un peu et recommence. Paiyo Reiyo suit à distance en sanglotant pendant deux longueurs d'allée, puis il ne peut plus, s'assied sur une marche et se cache le visage.",
+          "Quand les pas de la mariée résonnent dans l'escalier, le sol brille. Liavinne vous étend bien droit au bord de l'allée, comme on range un balai dans un coin, et prend sa place près de l'autel avec ses fleurs. En entrant, Edda s'arrête pour admirer la propreté du sol.",
+          "Plus rien ne sépare Edda de ses noces. Les Héritiers du Mor Dhona apprennent qu'on a vu marcher l'une de leurs mortes, et ne savent qui envoyer. Au cimetière de Saint-Adama-Landama, on creuse une seconde fosse à côté de la première, très soigneusement, et on la laisse ouverte, à tout hasard."
+        ],
+        "title": "Un coup de balai",
+        "reason": "Liavinne a balayé l'allée nuptiale avec vous avant l'arrivée de la mariée"
+      },
+      "zh": {
+        "background": [
+          "四个人里，莉亚维娜是最懂事的那一个。阿维尔死在这底下、小队散伙之后，她走了自己的路，加入了拂晓，在帝国突袭沙之家时丧命，葬在了圣阿达玛·兰达玛教会的墓地。帕伊尤·雷伊尤去看时，她的坟被翻开了，里面是空的。而艾达的信上写着：莉亚维娜已经答应会来。",
+          "她守了约，以某种方式。婚礼需要一位证婚人，一个认识他们俩的人，于是莉亚维娜穿着一身苍白的礼服，手捧一束干花，站在墓园的上层，挡住了通往仪式的台阶。她不认得你。她什么都不认得，只记得交代给她的话：谁也不许迟到，谁也不许不请自来。帕伊尤轻声唤了她的名字。她朝那声音转过头去，沿墙的蜡烛一齐蹿起了火苗。"
+        ],
+        "defeat": [
+          "她把你扫倒，就像扫掉台阶上的灰，不恼，也不急。然后她歪着头站在你跟前，那束干花捧在腰间，像是想起了一件该办的事。底下通往祭坛的走道很长，很脏，而新娘就要来了。",
+          "于是她揪住你的领口，倒退着沿走道往下走，边走边扫。一直扫到底，再扫上来，再扫下去，迈的是新娘最喜欢伴娘迈的那种步子，又慢又稳。你的斗篷里积满了灰尘、陈年的落叶和老鼠骨头。每到一头，她就停下来把你抖一抖，然后接着扫。帕伊尤·雷伊尤远远地跟着，一边抽泣，跟了两个来回，再也跟不动了，坐在台阶上捂住了脸。",
+          "等新娘的脚步声在台阶上响起时，地面已经锃亮。莉亚维娜把你直直地摆在走道边上，就像把扫帚靠在墙角，然后捧着花，站到祭坛旁她该站的位置。艾达走进来，停下脚步，夸这地扫得真干净。",
+          "如今，艾达和她的婚礼之间，再没有任何阻拦了。摩杜纳的拂晓众人听说，有人看见他们死去的一位同伴在走动，却不知道该派谁去。在圣阿达玛·兰达玛教会的墓地里，第一座坟旁边又挖了第二座，挖得非常整齐，一直敞着，以防万一。"
+        ],
+        "title": "清扫婚礼的走道",
+        "reason": "被证婚人莉亚维娜揪着领口，当扫帚扫干净了婚礼走道"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614744
+    ],
+    "note": "the Tam-Tara Deepcroft (Hard), second boss - the spare body Edda assembled for Avere",
+    "text": {
+      "en": {
+        "background": [
+          "What was left of Avere was not enough. Paiyo Reiyo says it in a whisper and will not say more: when the party broke apart, they left Edda alone down here with very little of her betrothed. A wedding needs a groom who can stand. So she has been busy, in the long dark, with what the crypt could offer.",
+          "You find her workshop on the middle level. There are tables, and candles, and a sewing basket, and a great many careful notes in a round hand. One attempt she gave up on stands in the middle of the floor. It was not good enough to be the groom. It was too good to throw away. It has been waiting here for someone to need it, and when the door opens it lurches up and turns toward you. Paiyo backs into the corridor. “That,” he says, “was meant to be the spare.”"
+        ],
+        "defeat": [
+          "It is clumsy and strong and not at all in a hurry, and in the end it simply leans on you until you stop. Then the room is quiet again, and after a while Edda comes up the stairs with her sewing basket, humming, to see what the noise was. She looks at you, lying among her tables. Her face lights up. A visitor! And so tall.",
+          "She lays you out straight on the long table, smooths your hair, takes the tape measure from her basket, and measures. Shoulders. Arm from shoulder to wrist. Length from heel to crown. She writes the numbers down and compares them, frowning, with a sheet of paper on which she has drawn Avere, from memory, very lovingly. She tries his wedding coat against you, holding it up by the shoulders. Then she sighs.",
+          "“No,” Edda says, kindly, as one turns down a suitor. “No, I'm sorry. You're nothing like him.” She folds the coat away, and rolls you off the table, and puts you on the heap in the corner with the other things that did not fit.",
+          "Paiyo Reiyo hears it all from the corridor and does not go in. He goes down instead, alone, to the wedding, because he promised, and you do not hear how that ends. The workshop stays as it is. Your name, in the round hand, is in her notebook still, with a line drawn neatly through it."
+        ],
+        "title": "Nothing Like Him",
+        "reason": "Edda measured you against her dead groom and put you on the reject heap"
+      },
+      "ja": {
+        "background": [
+          "アヴィールの残したものでは、足りなかった。パイヨ・レイヨは囁くようにそう言い、それ以上は語ろうとしない。仲間が散り散りになったとき、エッダはこの墓所に、婚約者のほんのわずかなものだけと一緒に置き去りにされたのだ。婚礼には、立っていられる花婿が要る。だから彼女は、長い暗闇の中で、墓所が差し出すものを使って、せっせと手を動かしてきた。",
+          "中層で、彼女の作業部屋を見つけた。台がいくつもあり、蝋燭があり、裁縫籠があり、丸い字で丁寧に書かれた覚え書きがたくさんある。諦めた試みのひとつが、部屋の真ん中に立っていた。花婿にするには出来が足りず、捨てるには惜しかったもの。誰かに入り用とされるのを、ここでずっと待っていたのだ。扉が開くと、それはよろめくように身を起こし、あなたのほうを向いた。パイヨは廊下へ後ずさる。「あれは……予備のつもりだったんだ」。"
+        ],
+        "defeat": [
+          "不器用で、力が強く、まるで急がない。結局それは、あなたが動かなくなるまで、ただのしかかっていた。部屋がまた静かになって、しばらくすると、鼻歌まじりに裁縫籠を提げたエッダが、何の音かと階段を上ってきた。台の間に倒れているあなたを見る。顔がぱっと明るくなった。お客さまだわ。それに、背も高い。",
+          "あなたを長い台の上にまっすぐ寝かせ、髪を撫でつけ、籠から巻き尺を取り出して、測った。肩幅。肩から手首まで。踵から頭のてっぺんまで。数字を書き留め、眉を寄せて、紙と見比べる。記憶を頼りに、ひどく愛おしげに描いたアヴィールの絵だ。婚礼の上着を肩のところで持ち上げて、あなたに当ててみる。それから、ため息をついた。",
+          "「だめ」と、エッダは優しく言った。求婚を断るときのように。「ごめんなさいね。あの人とは、ちっとも似てないわ」。上着を畳んでしまい、あなたを台から転がし落とし、部屋の隅の山に載せた。寸法の合わなかったほかのものたちと一緒に。",
+          "パイヨ・レイヨは廊下ですべてを聞き、中へは入らなかった。代わりにひとりで、下の婚礼へ向かった。行くと約束したからだ。それがどう終わったのか、あなたは聞かない。作業部屋はそのままになっている。丸い字で書かれたあなたの名は、今も彼女の帳面に残っている。きれいな線を一本、引かれて。"
+        ],
+        "title": "あの人とは似てない",
+        "reason": "エッダに亡き婚約者と寸法を比べられ、合わない物の山に捨てられた"
+      },
+      "de": {
+        "background": [
+          "Was von Avere übrig war, reichte nicht. Paiyo Reiyo sagt es flüsternd und will nicht mehr sagen: Als die Gruppe zerbrach, ließen sie Edda hier unten allein, mit sehr wenig von ihrem Verlobten. Eine Hochzeit braucht einen Bräutigam, der stehen kann. Also war sie fleißig, in der langen Dunkelheit, mit dem, was die Gruft zu bieten hatte.",
+          "Auf der mittleren Ebene findest du ihre Werkstatt. Da sind Tische, Kerzen, ein Nähkorb und viele sorgfältige Notizen in runder Schrift. Ein Versuch, den sie aufgegeben hat, steht mitten im Raum. Für den Bräutigam war er nicht gut genug. Zum Wegwerfen war er zu gut. Er wartet hier darauf, dass ihn jemand braucht, und als die Tür aufgeht, richtet er sich schwankend auf und wendet sich dir zu. Paiyo weicht in den Gang zurück. „Das“, sagt er, „sollte der Ersatz sein.“"
+        ],
+        "defeat": [
+          "Er ist plump und stark und hat es kein bisschen eilig, und am Ende lehnt er sich einfach auf dich, bis du aufhörst. Dann ist es wieder still im Raum, und nach einer Weile kommt Edda summend mit ihrem Nähkorb die Treppe herauf, um nachzusehen, was der Lärm war. Sie sieht dich zwischen ihren Tischen liegen. Ihr Gesicht leuchtet auf. Besuch! Und so groß.",
+          "Sie legt dich gerade auf den langen Tisch, streicht dir das Haar glatt, nimmt das Maßband aus dem Korb und misst. Schultern. Arm von der Schulter bis zum Handgelenk. Länge von der Ferse bis zum Scheitel. Sie notiert die Zahlen und vergleicht sie stirnrunzelnd mit einem Blatt, auf das sie Avere gezeichnet hat, aus dem Gedächtnis, sehr liebevoll. Sie hält dir seinen Hochzeitsrock an, an den Schultern hochgehoben. Dann seufzt sie.",
+          "„Nein“, sagt Edda freundlich, wie man einen Bewerber abweist. „Nein, tut mir leid. Du bist ihm kein bisschen ähnlich.“ Sie legt den Rock zusammen, rollt dich vom Tisch und legt dich auf den Haufen in der Ecke, zu den anderen Dingen, die nicht gepasst haben.",
+          "Paiyo Reiyo hört alles vom Gang aus und geht nicht hinein. Stattdessen steigt er allein hinunter zur Hochzeit, weil er es versprochen hat, und wie das endet, erfährst du nicht. Die Werkstatt bleibt, wie sie ist. Dein Name steht noch in ihrem Notizbuch, in runder Schrift, säuberlich durchgestrichen."
+        ],
+        "title": "Ihm kein bisschen ähnlich",
+        "reason": "Edda maß dich an ihrem toten Bräutigam und warf dich zum Ausschuss"
+      },
+      "fr": {
+        "background": [
+          "Ce qui restait d'Avere ne suffisait pas. Paiyo Reiyo le dit à voix basse et n'en dira pas plus : quand la troupe s'est séparée, on a laissé Edda seule ici, avec bien peu de chose de son fiancé. Un mariage demande un marié qui tienne debout. Alors elle s'est occupée, dans la longue obscurité, avec ce que la crypte pouvait offrir.",
+          "Vous trouvez son atelier au niveau intermédiaire. Il y a des tables, des cierges, un panier à ouvrage, et quantité de notes soigneuses d'une écriture ronde. Un essai abandonné se tient au milieu de la pièce. Il n'était pas assez bien pour faire le marié. Il était trop bien pour être jeté. Il attend ici que quelqu'un en ait l'usage, et quand la porte s'ouvre, il se redresse en titubant et se tourne vers vous. Paiyo recule dans le couloir. « Ça, dit-il, c'était censé être le corps de rechange. »"
+        ],
+        "defeat": [
+          "Il est maladroit, fort, et pas pressé du tout, et à la fin il se contente de peser sur vous jusqu'à ce que vous cessiez. Puis la pièce redevient silencieuse, et au bout d'un moment Edda monte l'escalier en fredonnant, son panier à la main, pour voir d'où venait le bruit. Elle vous voit étendu entre ses tables. Son visage s'illumine. Une visite ! Et si grande.",
+          "Elle vous allonge bien droit sur la longue table, vous lisse les cheveux, sort le mètre de son panier et mesure. Les épaules. Le bras, de l'épaule au poignet. La taille, du talon au sommet du crâne. Elle note les chiffres et les compare, sourcils froncés, avec une feuille où elle a dessiné Avere de mémoire, avec beaucoup d'amour. Elle présente devant vous sa veste de noces, tenue par les épaules. Puis elle soupire.",
+          "« Non, dit Edda avec gentillesse, comme on éconduit un prétendant. Non, je suis désolée. Vous ne lui ressemblez pas du tout. » Elle replie la veste, vous fait rouler hors de la table et vous dépose sur le tas, dans le coin, avec les autres choses qui n'allaient pas.",
+          "Paiyo Reiyo entend tout depuis le couloir et n'entre pas. Il descend plutôt, seul, jusqu'au mariage, parce qu'il l'a promis, et vous ne saurez pas comment cela finit. L'atelier reste tel quel. Votre nom figure toujours dans son carnet, de son écriture ronde, proprement rayé."
+        ],
+        "title": "Rien à voir avec lui",
+        "reason": "Edda vous a mesuré d'après son fiancé mort, puis mis au rebut"
+      },
+      "zh": {
+        "background": [
+          "阿维尔留下的东西，不够用。帕伊尤·雷伊尤压低声音说了这一句，便不肯再往下说。当年小队散伙时，他们把艾达一个人撇在这底下，陪着她的，只有未婚夫极少的一点东西。婚礼需要一个站得住的新郎。所以在漫长的黑暗里，她一直没闲着，用的是墓园能提供的东西。",
+          "你在中层找到了她的工作间。有几张长台，有蜡烛，有针线篮，还有许多用圆滚滚的字工工整整写下的笔记。一件被她放弃的作品立在屋子正中。当新郎，它还不够好；扔掉，又嫌可惜。它一直在这里等着有谁用得上它。门一开，它便摇摇晃晃地站起来，转向了你。帕伊尤退回了走廊。“那个，”他说，“本来是备用的。”"
+        ],
+        "defeat": [
+          "它笨手笨脚，力气很大，一点也不着急，最后干脆就压在你身上，压到你不动为止。屋里又安静下来。过了一会儿，艾达提着针线篮，哼着歌走上楼来，想看看刚才是什么动静。她看见你躺在长台之间，脸一下子亮了。有客人！而且个子真高。",
+          "她把你在长台上摆直，替你理顺头发，从篮子里拿出软尺，开始量。肩宽。从肩膀到手腕。从脚跟到头顶。她把数字记下来，皱着眉头，跟一张纸上的数字比对。那张纸上画着阿维尔，是她凭记忆画的，画得满怀爱意。她拎着他那件婚礼外套的肩头，往你身上比了比。然后叹了口气。",
+          "“不行。”艾达温柔地说，就像在回绝一位求婚者，“不行，对不起，你跟他一点都不像。”她把外套叠好收起，把你从台上滚下来，搁在墙角那一堆尺寸不合的东西上面。",
+          "帕伊尤·雷伊尤在走廊里听见了一切，没有进去。他独自往下走，去参加那场婚礼，因为他答应过。那场婚礼是怎么收场的，你没有听到。工作间维持原样。你的名字还留在她的本子上，用圆滚滚的字写着，上面整整齐齐地划了一道线。"
+        ],
+        "title": "跟他一点都不像",
+        "reason": "被艾达拿去跟亡故的新郎比尺寸，扔进了不合用的那一堆"
+      }
+    }
+  }
+]

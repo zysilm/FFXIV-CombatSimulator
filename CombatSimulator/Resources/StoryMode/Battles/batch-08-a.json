@@ -1,0 +1,382 @@
+[
+  {
+    "battles": [157],
+    "note": "Master Musosai (samurai quest) - Musosai, public duel in Ul'dah",
+    "text": {
+      "en": {
+        "background": [
+          "An old man from Hingashi has been turning Ul'dah upside down. Musosai takes on any comer before a paying crowd, with the showmaster Momozigo to sell the seats, and so far nobody has made him breathe hard. The gladiator Beroald, who had the loudest mouth of them all, was swatted like a fly and has been sulking ever since.",
+          "You asked for more than a ticket. You asked to learn, and Musosai gave you a katana, looked you over with those needle eyes, and told you to come back when you were ready to use it on him. Now you are standing on the stones with half the city pressed around the ring. He has not said what he is really looking for in all these bouts. He has only said: “Show me.”"
+        ],
+        "defeat": [
+          "He never draws. You come at him with everything you practiced, and he answers with the sheath: wrist, knee, crown of the head, each tap announced in a mild voice before it lands, as if he were reading you a shopping list. The crowd laughs at the first, groans at the second, and by the tenth has begun to count along with him. On “twelve” your legs stop asking your opinion.",
+          "Musosai bends over you, not unkindly, and takes the katana out of your fingers. “I had hoped,” he says, to himself more than to you. He bows to the stones, not to what is lying on them, and walks off to see about a ship. He had crossed the world in search of someone to teach. Now he believes he has searched everywhere.",
+          "That leaves you to Beroald. He has waited all day for somebody he can beat, and unconscious will do. He plants a foot on your chest, flexes for the cheap seats, and has three friends hoist you up and lower you again while he roars his own name. Momozigo, faced with a riot of customers who were promised a duel, refunds half the price and lets them have your boots, your gloves and your belt for the other half.",
+          "The outline of your body is chalked on the stones, and for a week vendors sell skewers beside it. Musosai's ship sails for the east with his art still in his own two hands and nobody else's. He is an old man. When he goes, the last of it goes with him, and the thugs of Ul'dah, who had briefly been afraid of a sheath, go back to their rounds."
+        ],
+        "title": "Half the Price Refunded",
+        "reason": "Musosai beat you with his sheath, and Beroald posed on what was left"
+      },
+      "ja": {
+        "background": [
+          "ひんがしの国から来た老人が、ウルダハを騒がせている。名はムソウサイ。興行師モモジゴに客席を売らせ、誰の挑戦でも受けて立ち、いまだ息ひとつ乱したことがない。いちばん威勢のよかった剣術士ベロアルドは蠅のように払いのけられ、それ以来ずっとふてくされている。",
+          "あなたが求めたのは見物席ではない。教えだった。ムソウサイは刀を一振り寄越し、針のような目で値踏みすると、これを自分に向ける覚悟ができたら戻ってこいと言った。そしていま、あなたは街の半分が押しかけた人垣の真ん中に立っている。幾度も勝負を重ねて本当は何を探しているのか、老人は明かさない。口にしたのは、ただ一言。「見せてみよ」"
+        ],
+        "defeat": [
+          "老人は最後まで刀を抜かなかった。稽古の成果を残らず叩きつけるあなたに、鞘だけで応じる。手首、膝、脳天。打つ前に穏やかな声で場所を告げるさまは、まるで買い物の品書きを読み上げるようだ。観客は一打目で笑い、二打目で呻き、十を数える頃には声を揃えて唱和していた。「十二」の声とともに、脚はあなたの言うことを聞かなくなった。",
+          "ムソウサイは身をかがめ、意地悪くもない手つきで、あなたの指から刀を抜き取った。「あるいは、と思うたが」。あなたにではなく、自分に言い聞かせる声だった。倒れているものにではなく石畳に一礼すると、船の手配をしに去っていく。教えるに足る誰かを探して海を渡った男は、これで世界の果てまで探し尽くしたと思い込んでしまった。",
+          "残ったのはベロアルドである。自分に倒せる相手を一日中待っていたこの男にとって、気絶していようと構いはしない。胸を踏みつけ、安い席に向かって力こぶを見せ、仲間三人にあなたを担ぎ上げては下ろさせながら、自分の名を吠え立てた。真剣勝負を約束された客が騒ぎ出すと、モモジゴは木戸銭の半分を返し、残り半分はあなたの靴と手袋と帯で勘弁してもらった。",
+          "石畳には倒れた姿の輪郭が白墨でなぞられ、一週間のあいだ、その脇で串焼きの屋台が繁盛した。ムソウサイの船は、誰にも継がれぬ剣技を乗せたまま東へ向かう。もう若くはない。老人が逝けば、技もともに絶えるだろう。束の間とはいえ一本の鞘に怯えていたウルダハの悪党どもは、またいつもの縄張りへ戻っていった。"
+        ],
+        "title": "木戸銭、半額返し",
+        "reason": "ムソウサイに鞘だけで打ちのめされ、ベロアルドの踏み台にされた"
+      },
+      "de": {
+        "background": [
+          "Ein alter Mann aus Hingashi stellt Ul'dah auf den Kopf. Musosai nimmt vor zahlendem Publikum jede Herausforderung an, der Veranstalter Momozigo verkauft die Plätze, und bisher hat ihn noch niemand außer Atem gebracht. Den Gladiator Beroald, der das größte Maul von allen hatte, wischte er beiseite wie eine Fliege. Seitdem schmollt der Mann.",
+          "Du wolltest mehr als einen Sitzplatz. Du wolltest lernen. Musosai gab dir ein Katana, musterte dich mit seinen Nadelaugen und sagte, du sollst wiederkommen, wenn du bereit bist, es gegen ihn zu führen. Nun stehst du auf dem Pflaster, und die halbe Stadt drängt sich um den Ring. Wonach er in all diesen Kämpfen eigentlich sucht, hat er nicht verraten. Er sagt nur: „Zeig es mir.“"
+        ],
+        "defeat": [
+          "Er zieht nicht ein einziges Mal blank. Du wirfst ihm alles entgegen, was du geübt hast, und er antwortet mit der Scheide: Handgelenk, Knie, Scheitel. Jeden Schlag kündigt er vorher mit milder Stimme an, als läse er dir eine Einkaufsliste vor. Beim ersten lacht die Menge, beim zweiten zieht sie die Luft ein, beim zehnten zählt sie im Chor mit. Bei „zwölf“ fragen dich deine Beine nicht mehr nach deiner Meinung.",
+          "Musosai beugt sich über dich, gar nicht unfreundlich, und nimmt dir das Katana aus den Fingern. „Ich hatte gehofft“, sagt er, mehr zu sich selbst als zu dir. Er verneigt sich vor dem Pflaster, nicht vor dem, was darauf liegt, und geht, um sich nach einem Schiff zu erkundigen. Er hat die halbe Welt durchquert, um jemanden zu finden, den er unterrichten kann. Jetzt glaubt er, überall gesucht zu haben.",
+          "So bleibst du Beroald überlassen. Den ganzen Tag hat er auf jemanden gewartet, den er schlagen kann, und bewusstlos ist ihm gerade recht. Er stellt dir den Fuß auf die Brust, lässt für die billigen Plätze die Muskeln spielen und brüllt seinen eigenen Namen, während drei Freunde dich hochstemmen und wieder ablegen. Momozigo steht vor einer Meute, der man ein Duell versprochen hatte. Er erstattet den halben Preis und überlässt ihr für die andere Hälfte deine Stiefel, deine Handschuhe und deinen Gürtel.",
+          "Jemand zieht den Umriss deines Körpers mit Kreide nach, und eine Woche lang verkaufen Händler daneben Fleischspieße. Musosais Schiff segelt nach Osten, und seine Kunst reist mit ihm, in seinen Händen und in keinen anderen. Er ist alt. Wenn er geht, geht sie mit. Und das Gesindel von Ul'dah, das sich kurz vor einer Schwertscheide gefürchtet hat, dreht wieder seine Runden."
+        ],
+        "title": "Halber Preis zurück",
+        "reason": "Musosai schlug dich mit der Scheide, und Beroald posierte auf dem Rest"
+      },
+      "fr": {
+        "background": [
+          "Un vieil homme venu de Hingashi met Ul'dah sens dessus dessous. Musosai relève tous les défis devant un public payant, l'imprésario Momozigo se charge de vendre les places, et nul n'a encore réussi à l'essouffler. Le gladiateur Beroald, la plus grande gueule de tous, s'est fait chasser comme une mouche et boude depuis lors.",
+          "Vous vouliez mieux qu'un billet. Vous vouliez apprendre. Musosai vous a remis un katana, vous a jaugé de ses yeux pareils à des aiguilles et vous a dit de revenir le jour où vous oseriez vous en servir contre lui. Vous voici sur les pavés, et la moitié de la ville se presse autour du cercle. Ce qu'il cherche vraiment, de duel en duel, il ne l'a pas révélé. Il a simplement dit : « Montre-moi. »"
+        ],
+        "defeat": [
+          "Pas une fois il ne dégaine. Vous lui jetez tout ce que vous avez répété, et il répond avec le fourreau : poignet, genou, sommet du crâne. Il annonce chaque coup d'une voix douce avant de le porter, comme s'il vous lisait la liste des courses. Au premier, la foule rit. Au deuxième, elle grimace. Au dixième, elle compte en chœur avec lui. À « douze », vos jambes cessent de vous demander votre avis.",
+          "Musosai se penche, sans méchanceté, et vous retire le katana des doigts. « J'avais espéré », dit-il, pour lui-même plus que pour vous. Il s'incline devant les pavés, non devant ce qui gît dessus, et s'en va se renseigner sur les départs de navires. Il avait traversé le monde pour trouver à qui enseigner. À présent, il croit avoir cherché partout.",
+          "Reste Beroald. Il attend depuis le matin quelqu'un qu'il puisse battre, et l'inconscience de son adversaire ne le dérange pas. Il vous pose un pied sur la poitrine, gonfle les biceps pour les places bon marché et rugit son propre nom, tandis que trois amis vous soulèvent et vous reposent en cadence. Face à un public furieux à qui l'on avait promis un duel, Momozigo rembourse la moitié du prix et abandonne vos bottes, vos gants et votre ceinture pour l'autre moitié.",
+          "On trace à la craie le contour de votre corps, et pendant une semaine les marchands vendent des brochettes juste à côté. Le bateau de Musosai cingle vers l'est, emportant un art que personne d'autre ne possède. C'est un vieillard. Quand il partira, tout partira avec lui. Et les crapules d'Ul'dah, qui avaient un instant tremblé devant un fourreau, reprennent leurs tournées."
+        ],
+        "title": "Remboursement à moitié",
+        "reason": "Rossé par le fourreau de Musosai, puis piétiné par Beroald qui posait"
+      },
+      "zh": {
+        "background": [
+          "一位来自远东之国的老人，把乌尔达哈搅得沸沸扬扬。他叫无双斋，由活动策划莫莫吉格替他张罗卖票，当着观众的面来者不拒，至今没有一个人能让他喘一口粗气。嗓门最大的剑术师贝罗阿尔德被他像赶苍蝇一样打发了，从那以后就一直在生闷气。",
+          "你想要的不是一张看台票，而是一身本领。无双斋给了你一把刀，用针尖般的目光打量你一番，说等你有胆量把它对准他的时候再来。此刻你站在石板地上，半座城的人围得水泄不通。他打了这么多场，究竟在找什么，他从没说过。他只说了一句：“让老夫瞧瞧。”"
+        ],
+        "defeat": [
+          "他自始至终没有拔刀。你把练过的招数一股脑儿全使了出来，他只用刀鞘应付：手腕、膝盖、头顶。每一下落下之前，他都先用平和的声音报出位置，就像在念一张买菜的单子。第一下，观众笑了；第二下，观众倒吸一口气；到了第十下，全场已经齐声帮他数数。数到“十二”，你的两条腿便不再征求你的意见了。",
+          "无双斋俯下身，动作并不刻薄，从你的指间取走了那把刀。“老夫还以为……”这话与其说是讲给你听，不如说是讲给他自己听。他朝石板地行了一礼，却不是朝躺在上面的东西，然后便去打听船期了。他漂洋过海，只为找一个可以传授的人。如今他认定自己已经找遍了天下。",
+          "于是你落到了贝罗阿尔德手里。他等了一整天，就想等一个自己打得过的人，昏过去的也行。他一脚踏在你胸口，冲着便宜座位鼓起胳膊上的肌肉，让三个同伙把你抬起来又放下去，自己则扯着嗓子大喊自己的名字。花钱来看决斗的观众闹了起来，莫莫吉格只好退还一半票钱，另一半就用你的靴子、手套和腰带抵了。",
+          "有人用粉笔在石板上描出了你倒下的轮廓，整整一个星期，烤串摊子就支在旁边，生意红火。无双斋的船向东驶去，那一身剑术还在他自己手里，也只在他手里。他已经老了。等他撒手的那天，剑术也就跟着断了。乌尔达哈的恶棍们曾经短暂地怕过一把刀鞘，如今又照旧巡视起自己的地盘来。"
+        ],
+        "title": "票价退一半",
+        "reason": "无双斋用刀鞘把你打趴下，贝罗阿尔德踩着你摆起了威风"
+      }
+    }
+  },
+  {
+    "battles": [2147488657],
+    "note": "Blood on the Deck (samurai quest) - Gurumi Borlumi and Ostyrgrein aboard the banquet ship",
+    "text": {
+      "en": {
+        "background": [
+          "Somebody has been cutting people down on the piers of Limsa Lominsa in the dead of night: a traveler, a regular patron, a Qiqirn. They had nothing in common except that they were alone and unarmed. Momozigo played the bait, shrieked, and scared the killer off, but not before Musosai had recognized the blade. It once lay on a shelf in Kugane, and a rich Lalafell bought it.",
+          "The trail led past Gegeruju to his rival Gurumi Borlumi, a merchant besotted with the Far East. With a borrowed invitation and Momozigo stuffed into a lord's costume, you have boarded his banquet ship, a floating pile of paper lanterns and bad taste. He does not even deny it. He smiles, claps his hands, and calls up his hired shinobi, his Yanxian beast and Ostyrgrein, the bodyguard who wishes he were a samurai."
+        ],
+        "defeat": [
+          "Ostyrgrein fights like a man who learned it from woodcuts, but he is twice your weight and the deck is wet. The vanara drops out of the rigging onto your shoulders, a sham shinobi throws pepper instead of smoke, and the great blade comes round while you are still sneezing. Gurumi Borlumi applauds from his cushion. “Marvelous! Again, but fall toward the lantern this time, the light is better.”",
+          "They do it again. They do it four times, with you held up by the collar and let go on his signal, until he is content with the composition. Then he remembers that he is a collector. He has you laid out on black velvet in the long cabin between a cracked tea bowl and a suit of armor that was never worn, your own gear polished and fanned out around you, with a card in his tidy hand: Western adventurer, imitation samurai, slight damage.",
+          "The banquet goes on until morning. Merchants stroll by with cups in their hands and lean over the rope. One lady asks whether it is real. A gentleman pokes you with his fan and finds the price too high. The vanara, who is allowed everything, has put on your helm and sits on your stomach cracking nuts.",
+          "Musosai fought his way to the rail alone, coughing, and went over it with Momozigo on his back. Nobody in Limsa Lominsa will take the word of a wheezing foreigner against a man who pays his harbor dues a year in advance. The lanterns are put out one by one. Gurumi Borlumi chooses a blade from the wall, tests it with his thumb, and orders a boat to the piers, where it is a lovely dark night."
+        ],
+        "title": "Slight Damage, Not for Sale",
+        "reason": "Laid out on velvet among Gurumi Borlumi's curios, with a card"
+      },
+      "ja": {
+        "background": [
+          "リムサ・ロミンサの桟橋で、真夜中に人を斬る者がいる。旅人、酒場の常連、キキルン。犠牲者に共通するのは、ひとりきりで丸腰だったことだけだ。囮役のモモジゴが悲鳴を上げたせいで犯人には逃げられたが、ムソウサイはその刀に見覚えがあった。かつてクガネの店先に並び、裕福なララフェルが買い求めた一振りだ。",
+          "手がかりはゲゲルジュのもとを経て、その商売敵グルミ・ボルルミへ行き着いた。東方にのぼせ上がった豪商である。借り物の招待状と、殿様の衣装を着せたモモジゴを頼りに乗り込んだ宴の船は、提灯と悪趣味で今にも沈みそうだ。問い詰めても、男は否定すらしない。にんまり笑って手を叩き、雇われの忍者もどき、ヤンサの獣、そして侍気取りの用心棒オスティルグレインを呼び寄せた。"
+        ],
+        "defeat": [
+          "オスティルグレインの剣は、錦絵を見て覚えたような代物だった。だが目方はあなたの倍、しかも甲板は濡れている。帆綱からヴァナラが肩へ飛び降り、偽忍者は煙玉の代わりに胡椒を投げ、くしゃみの止まらぬうちに大太刀が回ってきた。座布団の上で、グルミ・ボルルミが手を打つ。「お見事！　もう一度頼むよ。今度は提灯のほうへ倒れておくれ、明かりの加減がいい」",
+          "もう一度が、四度続いた。襟を掴んで立たせ、合図とともに手を放す。構図が気に入るまで、それは終わらない。やがて男は、自分が蒐集家であることを思い出した。あなたは長い船室の黒天鵞絨の上へ寝かされる。片側にはひびの入った茶碗、もう片側には一度も着られたことのない具足。磨き上げたあなたの装備を扇のように並べ、几帳面な字の札が添えられた。「西方の冒険者　侍の模造品　小傷あり」",
+          "宴は朝まで続いた。杯を手にした商人たちが縄越しに覗き込む。ある婦人は、本物かしらと尋ねた。ある紳士は扇子の先でつつき、値が高いと首を振った。何をしても叱られないヴァナラは、あなたの兜をかぶって腹の上に座り込み、木の実を割っている。",
+          "ムソウサイは咳き込みながら独りで船べりまで斬り抜け、モモジゴを背負って海へ飛び込んだ。だが港湾税を一年分前払いする男に対し、息の荒い異国の老人の言い分を信じる者は、この街にはいない。提灯がひとつずつ消されていく。グルミ・ボルルミは壁から一振りを選び、親指で刃を確かめ、桟橋へ小舟を出すよう命じた。今夜は、うっとりするほど暗い。"
+        ],
+        "title": "小傷あり、非売品",
+        "reason": "グルミ・ボルルミの蒐集品に加えられ、札つきで客に眺められた"
+      },
+      "de": {
+        "background": [
+          "Auf den Piers von Limsa Lominsa schlägt jemand in tiefer Nacht Leute nieder: erst einen Reisenden, dann einen Stammgast, dann einen Qiqirn. Gemeinsam hatten sie nur, dass sie allein und unbewaffnet waren. Momozigo spielte den Köder, kreischte und verscheuchte den Mörder, doch Musosai erkannte die Klinge. Sie lag einmal in einem Laden in Kugane, und ein reicher Lalafell hat sie gekauft.",
+          "Die Spur führte über Gegeruju zu dessen Rivalen Gurumi Borlumi, einem Kaufmann, der in alles Fernöstliche vernarrt ist. Mit einer geliehenen Einladung und Momozigo im Gewand eines reichen Herrn seid ihr auf sein Bankettschiff gelangt, einen schwimmenden Haufen aus Papierlaternen und schlechtem Geschmack. Er leugnet nicht einmal. Er lächelt, klatscht in die Hände und ruft seine gemieteten Ninja, seine Bestie aus Yanxia und Ostyrgrein, den Leibwächter, der so gern ein Samurai wäre."
+        ],
+        "defeat": [
+          "Ostyrgrein kämpft, als hätte er es von Holzschnitten gelernt, aber er wiegt doppelt so viel wie du, und das Deck ist nass. Der Vanara springt dir aus der Takelage auf die Schultern, ein falscher Ninja wirft Pfeffer statt Rauch, und die große Klinge kommt herum, während du noch niest. Gurumi Borlumi applaudiert von seinem Kissen aus. „Großartig! Gleich noch einmal, aber fall diesmal zur Laterne hin, da ist das Licht besser.“",
+          "Sie tun es noch einmal. Viermal insgesamt halten sie dich am Kragen hoch und lassen auf sein Zeichen los, bis ihm die Komposition zusagt. Dann fällt ihm ein, dass er ja Sammler ist. In der langen Kajüte bettet man dich auf schwarzen Samt, zwischen eine gesprungene Teeschale und eine Rüstung, die nie jemand getragen hat. Deine eigene Ausrüstung liegt poliert und aufgefächert um dich herum, dazu ein Kärtchen in säuberlicher Schrift: Abenteurer aus dem Westen, Samurai-Imitat, leichte Schäden.",
+          "Das Bankett dauert bis zum Morgen. Kaufleute schlendern mit Bechern vorbei und beugen sich über das Absperrseil. Eine Dame fragt, ob das echt sei. Ein Herr stupst dich mit dem Fächer an und findet den Preis überzogen. Der Vanara, dem hier alles erlaubt ist, hat sich deinen Helm aufgesetzt, hockt auf deinem Bauch und knackt Nüsse.",
+          "Musosai hat sich allein und hustend bis zur Reling durchgeschlagen und ist mit Momozigo auf dem Rücken ins Wasser gesprungen. Doch niemand in Limsa Lominsa glaubt einem keuchenden Fremden, wenn sein Wort gegen einen Mann steht, der die Hafengebühren ein Jahr im Voraus bezahlt. Eine Laterne nach der anderen erlischt. Gurumi Borlumi wählt eine Klinge von der Wand, prüft sie mit dem Daumen und bestellt ein Boot zu den Piers. Es ist eine herrlich dunkle Nacht."
+        ],
+        "title": "Leicht beschädigt",
+        "reason": "Auf Samt gebettet, mit Kärtchen, mitten in Gurumi Borlumis Sammlung"
+      },
+      "fr": {
+        "background": [
+          "Quelqu'un abat les passants sur les pontons de Limsa Lominsa, au plus noir de la nuit : un voyageur, un habitué, un Qiqirn. Leur seul point commun était d'être seuls et sans arme. Momozigo a servi d'appât, poussé un hurlement et fait fuir le tueur, mais Musosai a eu le temps de reconnaître la lame. Elle était jadis en vente à Kugane, et c'est un riche Lalafell qui l'a achetée.",
+          "La piste passait par Gegeruju et menait à son rival, Gurumi Borlumi, un marchand entiché de l'Extrême-Orient. Grâce à une invitation d'emprunt et à Momozigo déguisé en grand seigneur, vous voilà à bord de son navire de banquet, un amas flottant de lanternes en papier et de mauvais goût. Il ne nie même pas. Il sourit, frappe dans ses mains et appelle ses ninjas de louage, sa bête de Yanxia et Ostyrgrein, le garde du corps qui se rêve samouraï."
+        ],
+        "defeat": [
+          "Ostyrgrein se bat comme s'il avait appris dans des estampes, mais il pèse deux fois votre poids et le pont est mouillé. Le vanara vous tombe du gréement sur les épaules, un faux ninja lance du poivre en guise de fumée, et la grande lame arrive pendant que vous éternuez encore. Gurumi Borlumi applaudit sur son coussin. « Merveilleux ! Encore une fois, mais tombez donc vers la lanterne, la lumière y est meilleure. »",
+          "On recommence. On recommence quatre fois, en vous tenant par le col et en vous lâchant à son signal, jusqu'à ce que la composition lui plaise. Puis il se rappelle qu'il est collectionneur. On vous étend sur du velours noir dans la grande cabine, entre un bol à thé fêlé et une armure que personne n'a jamais portée, votre équipement astiqué et disposé en éventail autour de vous. Une étiquette, d'une écriture appliquée, précise : aventurier d'Occident, imitation de samouraï, légers défauts.",
+          "Le banquet dure jusqu'au matin. Des marchands flânent, la coupe à la main, et se penchent par-dessus le cordon. Une dame demande si c'est authentique. Un monsieur vous tapote du bout de l'éventail et trouve le prix exagéré. Le vanara, à qui l'on passe tout, a coiffé votre casque et casse des noix, assis sur votre ventre.",
+          "Musosai s'est frayé un chemin jusqu'au bastingage, seul et toussant, et a sauté à l'eau avec Momozigo sur le dos. Mais à Limsa Lominsa, qui croirait un étranger hors d'haleine contre un homme qui règle ses droits de port un an à l'avance ? On souffle les lanternes une à une. Gurumi Borlumi décroche une lame du mur, l'éprouve du pouce et commande une barque pour les pontons. La nuit est délicieusement noire."
+        ],
+        "title": "Légers défauts",
+        "reason": "Gurumi Borlumi vous a mis sous étiquette, entre un bol et une armure"
+      },
+      "zh": {
+        "background": [
+          "有人在利姆萨·罗敏萨的栈桥上趁着深夜砍人：一个旅客，一个酒馆常客，一个奇奇伦族。受害者之间唯一的共同点，是都落了单，手里都没有武器。莫莫吉格去当诱饵，一声尖叫把凶手吓跑了，但无双斋已经认出了那把刀。它曾经摆在黄金港的店里，被一位有钱的拉拉菲尔买走。",
+          "线索经由格格鲁玖，指向了他的对头古鲁弥·波尔鲁弥，一个对远东着了魔的豪商。你们凭着借来的请柬，把莫莫吉格打扮成阔老爷，混上了他的宴会船。船上到处是纸灯笼和拙劣的品味，几乎要把船压沉。面对质问，他连否认都懒得否认，只是笑眯眯地拍拍手，叫出雇来的假忍者、延夏的猛兽，还有一心想当武士的保镖奥斯提尔古雷因。"
+        ],
+        "defeat": [
+          "奥斯提尔古雷因的刀法像是照着浮世绘学来的，可他足有你两个重，甲板又湿又滑。婆那罗从帆索上跳到你肩头，假忍者扔出来的不是烟雾弹，而是胡椒粉，你的喷嚏还没打完，那把大太刀就抡了过来。古鲁弥·波尔鲁弥坐在软垫上鼓掌：“妙极了！再来一遍，这回往灯笼那边倒，那边光线好。”",
+          "于是又来了一遍。前前后后来了四遍，他们拎着你的领子把你提起来，听他的手势再松开，直到画面合了他的意。接着他想起自己是个收藏家。他叫人把你摆进长舱里的黑丝绒上，一边是只开裂的茶碗，另一边是套从没人穿过的铠甲。你的装备擦得锃亮，在你身旁铺成扇形，还配了一张字迹工整的卡片：“西方冒险者，仿制武士，略有破损。”",
+          "宴会一直开到天亮。商人们端着酒杯踱过来，隔着绳子探头探脑。有位太太问，这是真的吗。有位先生用扇子戳了戳你，嫌价钱开高了。那只婆那罗干什么都没人管，它戴上你的头盔，坐在你肚子上嗑起了坚果。",
+          "无双斋一边咳嗽，一边独自杀到船舷，背着莫莫吉格跳进了海里。可是在利姆萨·罗敏萨，一个气喘吁吁的异乡老头，说的话哪里比得上一位提前一年缴清港口税的老爷。灯笼一盏接一盏地熄灭。古鲁弥·波尔鲁弥从墙上挑了一把刀，用拇指试了试刃，吩咐备好小船，送他去栈桥。今晚的夜色，黑得真叫人舒心。"
+        ],
+        "title": "略有破损，概不出售",
+        "reason": "被古鲁弥·波尔鲁弥摆上黑丝绒，配好卡片供宾客赏玩"
+      }
+    }
+  },
+  {
+    "battles": [2147488658],
+    "note": "The Face of True Evil (samurai quest) - Musosai, who is Kogarashi, at Twinpools",
+    "text": {
+      "en": {
+        "background": [
+          "Your last trial was supposed to have a name: Kogarashi, a samurai from Hingashi whose pupil murdered one dignitary after another. Under Hingan law the master shared the guilt. He should have paid with his life, but he fled across the sea instead, and Musosai has hunted him ever since, too weak of late to finish it. He sent you to Twinpools in his place.",
+          "There is no one at Twinpools but Musosai. He slipped out of the inn without his medicine, and he stands in the snow with his blade already drawn. He is Kogarashi. All those lessons, the whole long road through Eorzea righting wrongs, were meant to make a pupil good enough to deliver the sentence he ran away from. He coughs, wipes his mouth, and comes at you in earnest."
+        ],
+        "defeat": [
+          "You hold back, and he feels it at once. “Is that mercy? I did not teach you mercy!” He beats the sword aside, beats you down, waits for you to stand, beats you down again. He is dying on his feet, he has to stop between blows to cough red into the snow, and still you cannot touch him. When you stay down he stands over you shaking, and it is not from the cold. He wanted an executioner. He has trained another disappointment.",
+          "So he takes it all back. He unties the sash he once knotted for you with his own hands, and he breaks the katana over a stone. He recites every lesson in order, from the first day in the Quicksand onward, and after each one he says, “Wasted.” You hear it through one ear, the other being full of snow. Then he sits down beside you, because he has no strength left to go anywhere else.",
+          "A patrol of Temple Knights finds you at dusk. They take the old man for a pilgrim and you for his baggage, and it takes them some time to notice that the baggage is breathing. They load you onto a sledge on top of the firewood, feet trailing, and crack jokes about the fine samurai all the way down to the road. Momozigo runs alongside, holding the pieces of your sword in his hat, and cries so loudly that the chocobos shy.",
+          "Musosai lives until spring, and that is your doing. He lies facing the wall in a rented room and asks every morning whether Kogarashi has been punished, and no one dares to answer. The evil he carried goes into the ground with him, unexcised. In Hingashi the families of the dead are still waiting for word that somebody paid."
+        ],
+        "title": "Every Lesson Wasted",
+        "reason": "You spared him, he broke your sword, and Kogarashi died unpunished"
+      },
+      "ja": {
+        "background": [
+          "最後の試練には、名前があるはずだった。コガラシ。弟子が要人を次々と斬り殺した、ひんがしの国の侍である。かの国の法では、師も同罪。命で償うべきところを海の向こうへ逃げた男を、ムソウサイは長く追ってきたが、もう自分で決着をつける力がない。だから代わりに、あなたをツインプールズへ向かわせた。",
+          "ツインプールズにいたのは、ムソウサイただひとりだった。薬も持たずに宿を抜け出し、雪の中で、すでに刀を抜いている。コガラシとは、この人のことだ。あの稽古のすべても、悪を正してエオルゼアを巡った長い旅も、かつて自分が逃げ出した裁きを下せる弟子を育てるためだった。老人は咳をひとつし、口元を拭うと、本気で斬りかかってきた。"
+        ],
+        "defeat": [
+          "あなたの太刀には迷いがあり、師はそれを即座に見抜いた。「情けか。そんなものを教えた覚えはない！」刀を打ち払い、打ち倒し、立つのを待って、また打ち倒す。立ったまま死にかけている老人だ。一太刀ごとに手を止めては、雪を赤く染めて咳き込む。それでも、あなたの刃は届かない。ついに起き上がれなくなったあなたの前で、老人は震えていた。寒さのせいではない。欲しかったのは介錯人だ。育ててしまったのは、二人目の過ちだった。",
+          "だから、すべてを取り上げた。かつて自らの手で結んでやった帯を解き、刀は岩に打ちつけて折る。それから教えをひとつずつ、クイックサンドでの初日から順に唱え、そのたびに「無駄であった」と付け加えた。片耳は雪に埋もれ、もう片方の耳でそれを聞く。唱え終えると、老人は隣に腰を下ろした。よそへ行く力が、もう残っていなかったからだ。",
+          "日暮れどき、神殿騎士の巡回が通りかかった。老人は巡礼、あなたはその荷物だと思われたらしく、荷物が息をしていると気づくまでにしばらくかかった。薪の上に積まれ、足を引きずったまま橇で運ばれる道すがら、騎士たちは「立派なお侍」を肴に笑い合う。モモジゴは折れた刀を帽子に入れて抱え、チョコボが怯えるほどの大声で泣きながら並んで走った。",
+          "ムソウサイは春まで生きた。それが、あなたの招いた結果である。借りた部屋で壁のほうを向いて横たわり、毎朝、コガラシは裁かれたかと尋ねる。答えられる者はいない。その胸に巣くう悪は、断ち切られぬまま土に還った。ひんがしの国では、斬られた者たちの家族が今も、誰かが償ったという報せを待っている。"
+        ],
+        "title": "教えはすべて無駄",
+        "reason": "情けをかけて敗れ、刀を折られ、コガラシは裁かれぬまま世を去った"
+      },
+      "de": {
+        "background": [
+          "Deine letzte Prüfung sollte einen Namen haben: Kogarashi, ein Samurai aus Hingashi, dessen Schüler einen Würdenträger nach dem anderen ermordete. Nach dem Gesetz seiner Heimat trug der Meister die gleiche Schuld. Er hätte mit dem Leben büßen müssen, doch er floh übers Meer. Seitdem jagt Musosai ihn, und in letzter Zeit fehlt ihm die Kraft, es zu Ende zu bringen. Also hat er dich zu den Zwillingsteichen geschickt.",
+          "An den Zwillingsteichen ist niemand außer Musosai. Er hat sich ohne seine Medizin aus dem Gasthaus geschlichen und steht mit blanker Klinge im Schnee. Er ist Kogarashi. Jede Lektion, der ganze lange Weg durch Eorzea, all das getilgte Unrecht, sollte jemanden hervorbringen, der gut genug ist, das Urteil zu vollstrecken, vor dem er einst davonlief. Er hustet, wischt sich den Mund ab und greift dich an, in vollem Ernst."
+        ],
+        "defeat": [
+          "Du hältst dich zurück, und er spürt es sofort. „Soll das Gnade sein? Gnade habe ich dich nicht gelehrt!“ Er schlägt deine Klinge beiseite, schlägt dich nieder, wartet, bis du stehst, und schlägt dich wieder nieder. Er stirbt im Stehen, er muss zwischen den Hieben innehalten und Rot in den Schnee husten, und trotzdem kommst du nicht an ihn heran. Als du liegen bleibst, steht er zitternd über dir, und es liegt nicht an der Kälte. Er wollte einen Henker. Er hat sich die nächste Enttäuschung herangezogen.",
+          "Also nimmt er alles zurück. Er löst die Schärpe, die er dir einst mit eigenen Händen gebunden hat, und zerschlägt dein Katana an einem Stein. Dann sagt er jede Lektion auf, der Reihe nach, vom ersten Tag im Treibsand an, und nach jeder sagt er: „Vergeudet.“ Du hörst es mit einem Ohr, denn das andere ist voll Schnee. Danach setzt er sich neben dich, weil ihm die Kraft fehlt, irgendwo anders hinzugehen.",
+          "In der Dämmerung findet euch eine Patrouille der Tempelritter. Sie halten den Alten für einen Pilger und dich für sein Gepäck, und es dauert eine Weile, bis jemand merkt, dass das Gepäck atmet. Sie laden dich auf einen Schlitten, oben auf das Brennholz, mit schleifenden Füßen, und reißen bis hinunter zur Straße Witze über den stolzen Samurai. Momozigo rennt nebenher, die Stücke deines Schwerts im Hut, und heult so laut, dass die Chocobos scheuen.",
+          "Musosai lebt noch bis zum Frühling, und das ist deine Schuld. Er liegt mit dem Gesicht zur Wand in einem gemieteten Zimmer und fragt jeden Morgen, ob Kogarashi bestraft sei, und niemand wagt zu antworten. Das Böse in ihm geht ungetilgt mit in die Erde. In Hingashi warten die Familien der Toten noch immer auf die Nachricht, dass jemand bezahlt hat."
+        ],
+        "title": "Jede Lektion vergeudet",
+        "reason": "Du hast ihn geschont, und Kogarashi starb ohne seine Strafe"
+      },
+      "fr": {
+        "background": [
+          "Votre dernière épreuve devait porter un nom : Kogarashi, un samouraï de Hingashi dont le disciple assassina des dignitaires les uns après les autres. Là-bas, la loi veut que le maître partage la faute. Il aurait dû la payer de sa vie ; il a préféré fuir par-delà les mers. Musosai le traque depuis, mais la force lui manque pour en finir. Il vous a donc donné rendez-vous aux Jumeaux, à sa place.",
+          "Aux Jumeaux, il n'y a que Musosai. Il a quitté l'auberge en cachette, sans ses remèdes, et se tient dans la neige, le sabre déjà tiré. Kogarashi, c'est lui. Toutes ces leçons, ce long voyage à travers Éorzéa pour redresser les torts, devaient former quelqu'un d'assez fort pour exécuter la sentence devant laquelle il s'était dérobé. Il tousse, s'essuie la bouche et vous attaque pour de bon."
+        ],
+        "defeat": [
+          "Vous retenez vos coups, et il le sent aussitôt. « De la pitié ? Je ne t'ai jamais enseigné la pitié ! » Il écarte votre lame, vous jette à terre, attend que vous vous releviez, recommence. Il se meurt debout, il doit s'arrêter entre deux assauts pour tousser rouge dans la neige, et vous ne parvenez toujours pas à l'atteindre. Quand vous restez au sol, il vous domine, tremblant, et le froid n'y est pour rien. Il voulait un bourreau. Il a formé une déception de plus.",
+          "Alors il reprend tout. Il dénoue la ceinture qu'il vous avait nouée de ses propres mains et brise le katana sur une pierre. Puis il récite chaque leçon, dans l'ordre, depuis le premier jour aux Sables mouvants, et après chacune il ajoute : « Perdue. » Vous n'entendez que d'une oreille, l'autre est pleine de neige. Ensuite il s'assied à côté de vous, parce qu'il n'a plus la force d'aller ailleurs.",
+          "À la tombée du jour, une patrouille de templiers vous découvre. On prend le vieillard pour un pèlerin et vous pour son bagage, et il faut un moment avant que quelqu'un remarque que le bagage respire. On vous charge sur un traîneau, par-dessus le bois de chauffage, les pieds raclant la neige, et l'on plaisante sur le fier samouraï jusqu'à la route. Momozigo court à côté, les morceaux du sabre dans son chapeau, et pleure si fort que les chocobos font des écarts.",
+          "Musosai vit jusqu'au printemps, et c'est bien là votre œuvre. Tourné vers le mur d'une chambre louée, il demande chaque matin si Kogarashi a été puni, et personne n'ose répondre. Le mal qu'il portait descend en terre avec lui, intact. À Hingashi, les familles des morts attendent toujours qu'on leur annonce que quelqu'un a payé."
+        ],
+        "title": "Des leçons perdues",
+        "reason": "Votre pitié lui a fait horreur, et Kogarashi est mort impuni"
+      },
+      "zh": {
+        "background": [
+          "你的最后一道考验，原本有个名字：木枯。他是远东之国的武士，弟子接连斩杀朝中要人，按照那里的律法，师父与之同罪。他本该以命抵偿，却渡海逃走了。无双斋追了他很久，近来却已没有力气亲手了结，于是让你替他去一趟双子池。",
+          "双子池边，除了无双斋，再没有别人。他没带药就溜出了旅馆，站在雪地里，刀已出鞘。他就是木枯。那些日子的教诲，那一路在艾欧泽亚惩恶扬善的长途，全是为了教出一个足够好的弟子，来执行当年他逃掉的那份判决。他咳了一声，擦擦嘴角，认真地朝你砍了过来。"
+        ],
+        "defeat": [
+          "你手下留情，他立刻就察觉了。“这算什么，慈悲？老夫可没教过你慈悲！”他荡开你的刀，把你打倒，等你站起来，再打倒。他是个站着等死的老人，每出一刀就得停下来，把一口红咳在雪上。即便如此，你仍然碰不到他。等你终于爬不起来，他站在你面前发抖，却不是因为冷。他想要的是行刑人，教出来的却是又一个过错。",
+          "于是他把一切都收了回去。他解下当年亲手替你系上的腰带，把你的刀在石头上砸断。接着，他从流沙屋的第一天起，把每一课按顺序背了一遍，每背完一课，就添上一句：“白费了。”你只能用一只耳朵听，另一只耳朵里灌满了雪。背完之后，他在你旁边坐了下来，因为他已经没有力气去别的地方了。",
+          "黄昏时分，一队神殿骑士巡逻经过。他们以为老人是朝圣者，而你是他的行李，过了好一阵才有人发现行李还在喘气。他们把你撂在雪橇的柴堆上头，两只脚拖在地上，一路拿这位“威风的武士”说笑，直到下了山道。莫莫吉格跟在旁边跑，帽子里兜着你的断刀，哭得连陆行鸟都受了惊。",
+          "无双斋活到了春天，这都是拜你所赐。他躺在租来的房间里，面朝着墙，每天早上都要问一句，木枯受到惩罚了没有。没有人敢回答。他身上背负的恶，未曾斩断，就这样跟着他入了土。而在远东之国，那些死者的家人还在等一个消息，等人告诉他们，终于有人偿了这笔债。"
+        ],
+        "title": "一身教诲尽白费",
+        "reason": "你手下留情，反被折断佩刀，木枯至死没有等到制裁"
+      }
+    }
+  },
+  {
+    "battles": [2147488659],
+    "note": "Matsuba Mayhem (samurai quest) - Shiden and the traitorous Sekiseigumi, Matsuba Square, Kugane",
+    "text": {
+      "en": {
+        "background": [
+          "Captain Kongo of the Sekiseigumi is dead by his own hand, or so the report goes, and there is no time to bury him. The Tairo is in Kugane, and every blade of the watch is needed to keep him alive. Patrolling the Short Pier, you and Makoto found Kongo's charm, caked with blood. Captains who choose their own death do not leave a trail along a pier.",
+          "Makoto ran to warn the acting captain, Shiden. You caught up with him outside the gates of Sanjo Hanamachi, where the Tairo is enjoying his evening, and Shiden's katana was already out of its sheath. He belongs to Ugetsu and those who would drive every foreigner out of Hingashi. He suggested, politely, that matters be settled on Matsuba Square. His fellow traitors are coming out of the alleys now, still wearing the watch's colors."
+        ],
+        "defeat": [
+          "Lightning has a sound, and it is the last thing you hear properly that night. Shiden cuts between two of your heartbeats, steps past you, and wipes his blade before you have finished falling. Makoto goes down under five men. “This is what she brought to save the realm,” Shiden tells his followers, nudging your cheek with the tip of his sandal. “A souvenir from overseas. Leave it there. We are expected.”",
+          "They leave you lying across the lane. Around midnight the Tairo comes home, very drunk, on the arm of his musicians, and treads square on your back. He complains loudly about the state of the streets. He has got as far as demanding the name of the street-sweeper when Shiden steps out of the gate and bows to him, and then there are two of you lying in the lane, and only one who mattered.",
+          "In the morning the square fills. The physicians step over you to reach the Tairo. The scribes set their ink pots on you, since the ground is wet. A crier reads out what happened, and you do not appear in it, so a boy asks who that is, and the crier looks at his paper and says: “Nobody. Rubbish from the ships.” Two porters roll you into a handcart among the fish baskets, with your sword gone, your purse gone, and someone's wet umbrella on top.",
+          "By noon Shiden commands the Sekiseigumi in name as well. By evening the port is closed. Foreign captains are given until the tide to leave, Makoto is in a cell for a murder she tried to prevent, and Ugetsu walks in through the front gate, unhurried, with his hands in his sleeves."
+        ],
+        "title": "Nobody, Says the Crier",
+        "reason": "The Tairo tripped over you on the way to his murderer"
+      },
+      "ja": {
+        "background": [
+          "赤誠組の局長コンゴウが切腹した。報せはそう告げたが、弔う暇もない。大老がクガネに来ており、警固には隊士のひとり残らずが要る。小波止場を見回っていたあなたとマコトは、血のこびりついたお守りを拾った。コンゴウのものだ。自ら死を選んだ男が、波止場に血の跡を残すはずがない。",
+          "局長代理のシデンに知らせねばとマコトは走った。追いついた先は、大老が今宵を楽しむ三条花街の門前。シデンの刀は、すでに鞘を離れていた。彼はウゲツの、ひんがしの国から異人をひとり残らず追い払おうとする一派の人間だったのだ。決着は松葉門外の広場で、とシデンは礼儀正しく持ちかけた。路地のあちこちから、隊の羽織を着たままの裏切り者たちが姿を現す。"
+        ],
+        "defeat": [
+          "雷には音がある。その夜、まともに聞こえた最後の音がそれだった。シデンは鼓動と鼓動の隙間を斬り、あなたの脇を抜け、倒れきる前に刃を拭い終えていた。マコトは五人がかりで組み伏せられる。「国を救うために、あれが連れてきたのがこれだ」。シデンは草履の先であなたの頬をつつき、同志に言った。「海の向こうの土産物よ。捨て置け。人を待たせている」",
+          "あなたは路地を塞ぐ格好で放置された。真夜中近く、したたかに酔った大老が囃子方の腕にすがって戻ってきて、あなたの背中をまともに踏みつけた。なんと汚い往来だ、と大声で文句を垂れる。掃除番の名を言えと喚いているところへ、門からシデンが進み出て、一礼した。路地に横たわる者はふたりになり、そのうち値打ちがあったのはひとりだけだった。",
+          "朝、広場は人で埋まった。医師たちはあなたをまたいで大老へ駆け寄る。書役は、地面が濡れているからと、あなたの上に硯を置いた。触れ役が昨夜の一部始終を読み上げたが、あなたは出てこない。あれは誰、と子供が訊く。触れ役は紙に目を落とし、「誰でもない。船から出た塵芥だ」と答えた。人足がふたり、あなたを魚籠と一緒に荷車へ転がし込む。刀も財布もとうになく、誰かの濡れた傘が載せられていた。",
+          "昼には、シデンが名実ともに赤誠組を率いていた。夕方には港が閉ざされた。異国の船長たちは潮が変わるまでに立ち去れと命じられ、マコトは止めようとした殺しの下手人として牢にいる。そしてウゲツは懐手のまま、急ぐでもなく、正門から入ってきた。"
+        ],
+        "title": "名もなき塵芥",
+        "reason": "斬られて路地に転がり、暗殺される直前の大老に踏みつけられた"
+      },
+      "de": {
+        "background": [
+          "Wachtmeister Kongo von den Sekiseigumi hat sich das Leben genommen, so heißt es, und es bleibt keine Zeit, ihn zu begraben. Der Tairo ist in Kugane, und jede Klinge der Wache wird gebraucht, um ihn zu schützen. Auf dem Kleinen Pier haben Makoto und du Kongos Talisman gefunden, verkrustet mit Blut. Wer freiwillig aus dem Leben scheidet, hinterlässt keine Spur quer über einen Pier.",
+          "Makoto rannte los, um Shiden zu warnen, der nun die Wache führt. Ihr habt ihn vor den Toren von Sanjo Hanamachi eingeholt, wo der Tairo seinen Abend genießt, und Shidens Katana war schon gezogen. Er gehört zu Ugetsu und zu denen, die alle Fremden aus Hingashi jagen wollen. Höflich schlug er vor, die Sache auf dem Matsuba-Platz zu klären. Nun treten die anderen Verräter aus den Gassen, noch immer in den Farben der Wache."
+        ],
+        "defeat": [
+          "Der Blitz hat einen Klang, und es ist das Letzte, was du in dieser Nacht richtig hörst. Shiden schneidet zwischen zwei Herzschlägen hindurch, geht an dir vorbei und hat die Klinge abgewischt, bevor du zu Ende gefallen bist. Makoto verschwindet unter fünf Männern. „Das hat sie mitgebracht, um das Reich zu retten“, erklärt Shiden seinen Leuten und stupst mit der Sandalenspitze deine Wange an. „Ein Andenken aus Übersee. Lasst es liegen. Wir werden erwartet.“",
+          "Sie lassen dich quer in der Gasse liegen. Gegen Mitternacht kommt der Tairo, sturzbetrunken und auf seine Musikanten gestützt, und tritt dir mitten auf den Rücken. Laut beschwert er sich über den Zustand der Straßen. Er verlangt gerade den Namen des Straßenkehrers, als Shiden aus dem Tor tritt und sich vor ihm verneigt. Danach liegt ihr zu zweit in der Gasse, und nur auf einen von euch kam es an.",
+          "Am Morgen füllt sich der Platz. Die Ärzte steigen über dich hinweg, um zum Tairo zu gelangen. Die Schreiber stellen ihre Tintenfässer auf dir ab, weil der Boden nass ist. Ein Ausrufer verliest, was geschehen ist, und du kommst darin nicht vor. Wer das sei, will ein Junge wissen. Der Ausrufer sieht auf seinem Zettel nach und sagt: „Niemand. Abfall von den Schiffen.“ Zwei Träger rollen dich in einen Karren zwischen die Fischkörbe, ohne Schwert, ohne Geldbeutel, mit einem fremden nassen Schirm obenauf.",
+          "Mittags befehligt Shiden die Sekiseigumi auch dem Namen nach. Abends ist der Hafen geschlossen. Fremde Kapitäne haben bis zur Flut Zeit zu verschwinden, Makoto sitzt in einer Zelle wegen eines Mordes, den sie verhindern wollte, und Ugetsu kommt durch das Haupttor herein, ohne Eile, die Hände in den Ärmeln."
+        ],
+        "title": "Abfall von den Schiffen",
+        "reason": "Der Tairo stolperte noch über dich, dann fand ihn sein Mörder"
+      },
+      "fr": {
+        "background": [
+          "Le commandant Kongo du Sekiseigumi s'est donné la mort, dit-on, et l'on n'a même pas le temps de l'enterrer. Le Tairo est à Kugane, et il faut toutes les lames de la garde pour veiller sur lui. En patrouillant sur la petite jetée, Makoto et vous avez trouvé le porte-bonheur de Kongo, croûté de sang. Un homme qui choisit sa mort ne laisse pas de traces le long d'un quai.",
+          "Makoto a couru prévenir Shiden, qui commande désormais la garde. Vous l'avez rattrapé aux portes de Sanjo Hanamachi, où le Tairo passe la soirée, et son katana était déjà hors du fourreau. Shiden est à Ugetsu, à ceux qui veulent chasser tous les étrangers de Hingashi. Il a proposé, fort poliment, de régler l'affaire au square Matsuba. Les autres traîtres sortent à présent des ruelles, portant encore les couleurs de la garde."
+        ],
+        "defeat": [
+          "La foudre a un son, et c'est la dernière chose que vous entendez clairement cette nuit-là. Shiden tranche entre deux battements de votre cœur, vous dépasse et a déjà essuyé sa lame quand vous finissez de tomber. Makoto disparaît sous cinq hommes. « Voilà ce qu'elle a ramené pour sauver le pays, explique Shiden aux siens en poussant votre joue du bout de la sandale. Un souvenir d'outre-mer. Laissez ça là. On nous attend. »",
+          "On vous laisse en travers de la ruelle. Vers minuit, le Tairo rentre, ivre mort, au bras de ses musiciens, et vous marche en plein sur le dos. Il se plaint bruyamment de l'état des rues. Il en est à exiger le nom du balayeur lorsque Shiden sort du porche et s'incline devant lui. Après quoi vous êtes deux à terre dans la ruelle, dont un seul qui comptait.",
+          "Au matin, la place se remplit. Les médecins vous enjambent pour atteindre le Tairo. Les scribes posent leurs encriers sur vous, car le sol est mouillé. Un crieur lit le récit des événements, et vous n'y figurez pas. Un enfant demande qui c'est, là. Le crieur consulte sa feuille : « Personne. Un déchet des bateaux. » Deux portefaix vous roulent dans une charrette parmi les paniers à poisson, sans sabre, sans bourse, le parapluie trempé d'un inconnu posé dessus.",
+          "À midi, Shiden commande le Sekiseigumi en titre. Le soir, le port est fermé. Les capitaines étrangers ont jusqu'à la marée pour partir, Makoto est au cachot pour un meurtre qu'elle voulait empêcher, et Ugetsu entre par la grande porte, sans se presser, les mains dans les manches."
+        ],
+        "title": "Un déchet des bateaux",
+        "reason": "Le Tairo a trébuché sur vous juste avant de croiser son assassin"
+      },
+      "zh": {
+        "background": [
+          "据说赤诚组局长金刚切腹自尽了，可谁也抽不出空来替他料理后事。大老正在黄金港，每一把刀都得用来保他平安。你和真琴在小防波堤巡逻时，捡到了金刚的护身符，上面结着一层血痂。自己选择死亡的人，是不会把血迹洒在码头上的。",
+          "真琴赶去向代理局长紫电报信。你们在三条花街门口追上他时，大老正在里头享乐，而紫电的刀已经出了鞘。他是雨月的人，是那帮要把异邦人统统赶出远东之国的攘夷派。他彬彬有礼地提议，到松叶门外广场去把事情了结。此刻，一个个叛徒正从巷子里走出来，身上还穿着赤诚组的羽织。"
+        ],
+        "defeat": [
+          "雷是有声音的，那是你当晚清清楚楚听见的最后一个声音。紫电从你两次心跳之间斩过，与你擦身而去，你还没倒稳，他已经擦净了刀。真琴被五个人按在地上。“她就带了这么个东西来救国。”紫电用草鞋尖拨了拨你的脸颊，对同伙说，“海外来的土产。扔在那儿吧，还有人在等我们。”",
+          "他们就让你横躺在巷子中间。将近午夜，大老喝得烂醉，由乐师搀扶着回来，结结实实一脚踩在你背上。他大声抱怨这街面脏得不成体统，正嚷着要问扫街的叫什么名字，紫电从门里走出来，朝他鞠了一躬。于是巷子里躺了两个人，其中只有一个是要紧的。",
+          "早上，广场上挤满了人。大夫们从你身上跨过去，奔向大老。地上湿，书吏便把砚台搁在你身上。差役当众宣读昨夜的经过，里头没有提到你。有个孩子问，那是谁呀？差役低头看看纸，说：“谁也不是。船上掉下来的垃圾。”两个脚夫把你滚进手推车，塞在鱼篓中间。刀没了，钱袋没了，上头还压着一把不知是谁的湿雨伞。",
+          "正午时分，紫电名正言顺地当上了赤诚组的首领。到了傍晚，港口关闭，外国船长们被勒令在涨潮前离开。真琴蹲在牢里，罪名是她拼命想要阻止的那桩谋杀。而雨月揣着双手，不慌不忙，从正门走了进来。"
+        ],
+        "title": "船上掉下的垃圾",
+        "reason": "紫电一刀将你放倒，大老踩着你的背，走向了自己的刺客"
+      }
+    }
+  },
+  {
+    "battles": [172],
+    "note": "Release the Hounds (machinist quest) - the bandit leader and his torama, Boulder Downs",
+    "text": {
+      "en": {
+        "background": [
+          "Somebody stole Hrunting, a sacred blade in the keeping of the Temple Knights, and the theft was handed to Hilda's new watch to solve. Her Hounds are commoners with firearms, the first Ishgard has ever trusted with such a thing, and half the nobility is waiting for them to trip. Lucia said it without honey: if they botch this, the Hounds are finished before they begin.",
+          "A burnt scrap of a contract led to a merchant from Limsa Lominsa, and the merchant has led you here, to the rocks of Boulder Downs. You and Symme lay in the snow and listened while he haggled with a bandit chief over the price of the sword. Now Hilda has given the word, Rostnsthal is cursing cheerfully behind a boulder, and the chief whistles for his boys. There are more of them than anyone counted."
+        ],
+        "defeat": [
+          "You could have handled the boys. Nobody told you about the cat. “I've a new playmate for ye!” the chief bawls, and a torama the size of a hay wagon comes down off the rocks and lands on you with all four paws. It has no interest in finishing anything quickly. It lets you crawl three steps, hooks you back, turns you over to see whether the other side is more fun, and finally carries you about by the collar the way its mother once carried it.",
+          "The bandits have not laughed so hard all winter. When the cat lies down for a nap with its chin on your back, they dig you out and find that you slide well. They go down the long slope past the watchtower on you, two and three at a time, whooping, and haul you up again by the ankles. The merchant is a man of business and waits for them to finish. The chief tries to add you to the bargain: buy the sword, get the hero free. The merchant turns up your eyelid, looks at your teeth, and declines.",
+          "They leave you at the bottom of the run with your gloves and your purse gone and a paw print on your back. Some patrol from Camp Dragonhead scrapes you off the ice. In the Brume, Hilda stands in front of a table of lords, with Symme bandaged and Rostnsthal on a crutch behind her, and listens to the laughter.",
+          "The Hounds hand in their firearms that same evening. Nobody in Ishgard will speak of arming commoners again for a generation, least of all the commoners. Hrunting hangs over a pirate's bed in Limsa Lominsa, where he uses it to open bottles."
+        ],
+        "title": "The Cat's New Playmate",
+        "reason": "A torama wore you out, then the bandits went sledding on you"
+      },
+      "ja": {
+        "background": [
+          "神殿騎士団の預かる宝剣フルンティングが盗まれ、その行方を追う役目が、ヒルダの率いる発足したばかりの銃士隊に回ってきた。銃を手にした平民の隊。イシュガルドがそんな者たちを信用するのは史上初めてのことで、貴族の半分は彼らが転ぶのを待っている。しくじれば、銃士隊は歩き出す前に終わりだ。ルキアはそれを包み隠さず告げたという。",
+          "焼け残った契約書の切れ端がリムサ・ロミンサの商人を指し、その商人が、あなたたちを巨石の丘の岩場へ導いた。雪に伏せたあなたとシムの耳に、宝剣の値を巡って野盗の頭目と言い争う声が届く。いま、ヒルダの号令が下った。ロスティンスタルは岩陰で楽しげに悪態をつき、頭目は指笛で子分を呼ぶ。出てくる数は、誰の勘定よりも多い。"
+        ],
+        "defeat": [
+          "子分どもだけなら、どうにかなった。猫がいるとは聞いていない。「お前に新しい遊び相手をくれてやる！」頭目が喚くと、干し草の荷車ほどもあるトラマが岩の上から降ってきて、四本の足すべてであなたの上に着地した。さっさと片づける気は毛頭ないらしい。三歩ほど這わせては爪で引き戻し、裏側のほうが面白いかもしれないとひっくり返し、しまいには、仔猫だった頃に母親がそうしてくれたように、襟首をくわえて運び回った。",
+          "野盗どもがこれほど笑ったのは、この冬で初めてだ。猫があなたの背に顎を乗せて昼寝を始めると、子分たちはあなたを引っ張り出し、よく滑ることに気づいた。物見櫓の脇の長い斜面を、二人乗り、三人乗りで歓声を上げながら滑り降り、足首を掴んでまた引き上げる。商人は商売人らしく、終わるのを待っていた。剣を買えば英雄をおまけにつける、と頭目が持ちかける。商人はあなたのまぶたをめくり、歯並びを確かめ、丁重に断った。",
+          "手袋も財布も奪われ、背中に肉球の跡をつけたまま、あなたは斜面の下に捨てられた。氷から剥がしてくれたのは、キャンプ・ドラゴンヘッドの巡回兵である。皇都では、包帯を巻いたシムと松葉杖のロスティンスタルを後ろに従え、ヒルダが居並ぶ貴族の前で笑い声を浴びていた。",
+          "銃士隊はその晩のうちに銃を返納した。平民に武器を、などと口にする者は、これから一世代は現れまい。誰より、当の平民たちが言わなくなる。フルンティングはいま、リムサ・ロミンサのとある海賊の寝床の上に掛かっている。酒瓶の栓を飛ばすのに、重宝しているそうだ。"
+        ],
+        "title": "大猫の遊び相手",
+        "reason": "トラマに散々じゃれつかれ、野盗どもには雪橇にされた"
+      },
+      "de": {
+        "background": [
+          "Jemand hat das Hrunting gestohlen, eine heilige Klinge in der Obhut der Tempelritter, und die Suche fiel Hildas neuer Bürgerwehr zu. Ihre Himmelhunde sind einfache Leute mit Feuerwaffen, die ersten, denen Ishgard so etwas je anvertraut hat, und der halbe Adel wartet nur darauf, dass sie stolpern. Lucia hat es nicht beschönigt: Geht das hier schief, ist es mit den Himmelhunden vorbei, ehe es angefangen hat.",
+          "Ein verkohlter Fetzen Vertrag führte zu einem Händler aus Limsa Lominsa, und der Händler hat euch hierher geführt, zwischen die Felsen von Rothbruch. Mit Symme hast du im Schnee gelegen und zugehört, wie er mit einem Banditenanführer um den Preis des Schwerts feilschte. Jetzt hat Hilda das Zeichen gegeben, Rostnsthal flucht vergnügt hinter einem Felsblock, und der Anführer pfeift nach seinen Jungs. Es sind mehr, als irgendwer gezählt hat."
+        ],
+        "defeat": [
+          "Mit den Jungs wärst du fertig geworden. Von der Katze hat dir niemand etwas gesagt. „Ich hab 'nen neuen Spielkameraden für dich!“, brüllt der Anführer, und ein Torama, groß wie ein Heuwagen, springt von den Felsen und landet mit allen vier Pfoten auf dir. Er hat kein Interesse daran, schnell fertig zu werden. Er lässt dich drei Schritte kriechen, angelt dich zurück, dreht dich um, ob die andere Seite mehr hergibt, und trägt dich schließlich am Kragen umher, wie ihn einst seine Mutter getragen hat.",
+          "So haben die Banditen den ganzen Winter nicht gelacht. Als die Katze sich mit dem Kinn auf deinem Rücken schlafen legt, graben sie dich aus und stellen fest, dass du gut rutschst. Zu zweit und zu dritt sausen sie auf dir johlend den langen Hang am Wachturm hinunter und ziehen dich an den Knöcheln wieder hinauf. Der Händler ist Geschäftsmann und wartet, bis sie fertig sind. Der Anführer will dich ihm als Dreingabe andrehen: ein Schwert kaufen, den Helden gratis dazu. Der Händler hebt dein Augenlid an, begutachtet deine Zähne und lehnt dankend ab.",
+          "Am Fuß der Rutschbahn lassen sie dich liegen, ohne Handschuhe, ohne Geldbeutel, mit einem Pfotenabdruck auf dem Rücken. Eine Patrouille aus Camp Drachenkopf kratzt dich vom Eis. In Ishgard steht Hilda vor einem Tisch voller Edelleute, hinter ihr Symme im Verband und Rostnsthal auf einer Krücke, und hört sich das Gelächter an.",
+          "Noch am selben Abend geben die Himmelhunde ihre Feuerwaffen ab. Davon, einfache Leute zu bewaffnen, spricht in Ishgard eine Generation lang niemand mehr, am wenigsten die einfachen Leute. Das Hrunting hängt in Limsa Lominsa über dem Bett eines Piraten. Er macht damit Flaschen auf."
+        ],
+        "title": "Spielzeug für den Torama",
+        "reason": "Erst spielte der Torama mit dir, dann rodelten die Banditen auf dir"
+      },
+      "fr": {
+        "background": [
+          "On a volé Hrunting, une lame sacrée confiée à la garde des templiers, et l'affaire est échue à la toute nouvelle milice de Hilda. Ses Tirailleurs sont des gens du peuple armés de fusils, les premiers à qui Ishgard ait jamais accordé cette confiance, et la moitié de la noblesse attend qu'ils trébuchent. Lucia n'a pas mâché ses mots : un échec, et c'en est fini d'eux avant même d'avoir commencé.",
+          "Un lambeau de contrat à demi brûlé a mené à un négociant de Limsa Lominsa, et le négociant vous a menés ici, parmi les blocs des Coteaux rocheux. À plat ventre dans la neige avec Symme, vous l'avez écouté marchander le prix de l'épée avec un chef de bandits. Hilda vient de donner le signal, Rostnsthal jure gaiement derrière un rocher, et le chef siffle ses gars. Il y en a plus que personne n'en avait compté."
+        ],
+        "defeat": [
+          "Des gars, vous auriez fait votre affaire. Personne ne vous avait parlé du chat. « J'te présente ton nouveau copain d'jeu ! » braille le chef, et un torama gros comme une charrette de foin bondit des rochers et vous atterrit dessus des quatre pattes. Il n'est pas pressé d'en finir. Il vous laisse ramper sur trois pas, vous ramène d'un coup de griffe, vous retourne pour voir si l'autre côté est plus amusant, et finit par vous promener par le col, comme sa mère le promenait jadis.",
+          "Les bandits n'avaient pas autant ri de tout l'hiver. Quand le fauve s'endort, le menton posé sur votre dos, ils vous dégagent et constatent que vous glissez bien. Ils dévalent sur vous la grande pente de la tour de guet, à deux, à trois, en hurlant de joie, et vous remontent par les chevilles. Le négociant, homme d'affaires, attend qu'ils aient fini. Le chef essaie de vous glisser dans la transaction : pour une épée achetée, un héros offert. L'autre vous soulève une paupière, examine vos dents et décline.",
+          "Ils vous abandonnent au bas de la piste, sans gants, sans bourse, une empreinte de patte dans le dos. Une patrouille du Camp de la Tête du dragon vous décolle de la glace. À Ishgard, Hilda se tient devant une tablée de seigneurs, Symme bandée et Rostnsthal sur une béquille derrière elle, et elle écoute les rires.",
+          "Le soir même, les Tirailleurs rendent leurs fusils. Pendant une génération, plus personne à Ishgard ne parlera d'armer le peuple, et le peuple moins que quiconque. Hrunting est accrochée au-dessus du lit d'un pirate, à Limsa Lominsa. Il s'en sert pour ouvrir les bouteilles."
+        ],
+        "title": "Le jouet du torama",
+        "reason": "Un fauve s'est amusé de vous, puis les bandits ont fait de la luge"
+      },
+      "zh": {
+        "background": [
+          "神殿骑士团保管的宝剑赫伦汀失窃了，追查的差事落到了希尔达新成立的火枪队头上。这是一支拿着火枪的平民队伍，伊修加德有史以来头一次信任这样的人，半数贵族都在等着看他们栽跟头。露琪亚把话说得很明白：这回要是办砸了，火枪队还没起步就得解散。",
+          "一片烧剩的合同残页指向了利姆萨·罗敏萨的一名商人，而商人又把你们带到了巨石丘的乱石之间。你和西姆趴在雪地里，听着他跟盗贼头领为宝剑的价钱讨价还价。此刻希尔达已经发令，罗斯特恩斯塔尔躲在石头后面兴高采烈地骂着粗话，盗贼头领吹起口哨招呼弟兄们。冒出来的人，比谁数的都多。"
+        ],
+        "defeat": [
+          "只有那帮小喽啰的话，你还应付得来。可没人告诉过你还有只猫。“给你找了个新玩伴！”头领大吼一声，一头有干草车那么大的豹子从岩石上扑下来，四只爪子全落在你身上。它压根不急着收场。它让你往前爬三步，再一爪子勾回来，又把你翻个面，看看另一边是不是更好玩，最后叼住你的后领到处走，就像当年它妈妈叼着它那样。",
+          "盗贼们一整个冬天都没笑得这么痛快过。等大猫把下巴搁在你背上打起盹来，他们把你刨了出来，发现你滑起来挺顺溜。于是他们两个一组、三个一伙，骑在你身上从瞭望塔旁的长坡一路欢呼着滑下去，再拽着你的脚踝拖上来。商人是做买卖的，耐着性子等他们玩完。头领想把你也搭进去：买宝剑，送英雄。商人翻开你的眼皮，瞧了瞧你的牙口，婉言谢绝了。",
+          "他们把你扔在坡底，手套没了，钱袋也没了，背上还印着一只爪印。是巨龙首营地的巡逻兵把你从冰面上抠下来的。皇都里，希尔达站在一桌子贵族老爷面前，身后是缠着绷带的西姆和拄着拐杖的罗斯特恩斯塔尔，一声不吭地听着他们哄笑。",
+          "当天晚上，火枪队就交还了全部火枪。今后整整一代人，伊修加德再不会有谁提起让平民拿武器的事，平民自己更不会提。至于赫伦汀，如今挂在利姆萨·罗敏萨某个海盗的床头，他拿它来撬酒瓶盖。"
+        ],
+        "title": "大猫的新玩伴",
+        "reason": "先被盗贼头领的大猫玩了个够，又被盗贼们当雪橇骑下了山坡"
+      }
+    }
+  }
+]

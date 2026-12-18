@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147483652
+    ],
+    "note": "Unknown adventurer; Sastasha lagoon, last chamber; Denn the Orcatoothed, giant sahagin allied with the pirates",
+    "text": {
+      "en": {
+        "title": "Salted with the Fish",
+        "reason": "Denn hung you on the pirates’ fish line and had you salted with seawater",
+        "background": [
+          "You are a young adventurer, new to Limsa Lominsa. Pirates called the Serpent Reavers raid the villages inland and carry off women and children. Their hideout is Sastasha, a sea cave on the coast. You have fought past the pirates to the lagoon at the very back of the cave. There their ally waits in the water: Denn the Orcatoothed, a giant sahagin, a fish-man. If you lose, the captives in the cave stay with the pirates."
+        ],
+        "defeat": [
+          "Denn fights from the water. His tail throws a wave over you, and you slip on the wet stones. He grabs you with one webbed hand and holds you under the water. When he lets go, you lie on the rocks coughing and cannot get up.",
+          "Denn looks at you, and then at the lines along the cave wall where the pirates dry their fish. Rows of split fish hang there in the sea wind. “Land food dries badly,” he says. “We will see.” He hooks your belt on the line between two fish and pushes the line up. Your feet leave the ground. Your arms and head hang down.",
+          "Fish are salted before they are dried. Two pirates throw buckets of seawater over you. Each time you start to dry, Denn has them do it again. Gulls fly in and peck at the fish on both sides of you, and then at your hair. When you try to pull your belt off the line, Denn turns you around with one finger so that your other side faces the wind. In the evening he pokes you with a claw, says you are not dry yet, and leaves you on the line for the night. The pirates take the captives deeper into the cave."
+        ]
+      },
+      "ja": {
+        "title": "魚と一緒に干される",
+        "reason": "デェンはあなたを海賊の干し魚の縄にかけ、海水で塩をさせた",
+        "background": [
+          "あなたはリムサ・ロミンサに来たばかりの若い冒険者だ。海賊団「海蛇の舌」が内陸の村を襲い、女や子どもをさらっている。彼らの隠れ家は海辺の洞窟、サスタシャ浸食洞だ。あなたは海賊を倒しながら進み、洞窟のいちばん奥の入り江にたどり着いた。水の中では海賊の仲間、巨大なサハギン族の鯱牙のデェンが待っている。負ければ、さらわれた人たちは海賊のもとに残される。"
+        ],
+        "defeat": [
+          "デェンは水の中から戦い、あなたは岩の上で戦う。デェンが尾で波を起こし、あなたは濡れた岩で足を滑らせる。デェンは水かきのある手であなたをつかみ、水の中に沈める。手が離れたとき、あなたは岩の上で咳きこみ、もう起き上がれない。",
+          "デェンはあなたを見て、それから洞窟の壁ぎわにある縄を見る。海賊が魚を干す縄で、開いた魚がずらりと下がっている。「陸のものはうまく干せない。試してみる」とデェンは言う。デェンはあなたのベルトを二匹の魚の間の縄にかけ、縄を押し上げる。あなたの足は地面から離れ、腕と頭が下に垂れる。",
+          "魚は干す前に塩をする。二人の海賊が桶で海水をくんできて、あなたにかける。あなたが乾きかけるたびに、デェンはもう一度かけさせる。カモメが飛んできて、両側の魚をつつき、それからあなたの髪をつつく。あなたがベルトを縄から外そうとすると、デェンは指一本であなたを回し、反対側を風に向ける。夕方、デェンは爪であなたをつつき、まだ乾いていないと言って、縄にかけたまま夜を越させる。海賊たちはさらった人たちを洞窟の奥へ連れていく。"
+        ]
+      },
+      "de": {
+        "title": "Mit den Fischen gesalzen",
+        "reason": "Denn hängte dich zu den Fischen und ließ dich mit Meerwasser salzen",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Limsa Lominsa. Eine Piratenbande überfällt die Dörfer im Landesinneren und verschleppt Frauen und Kinder. Ihr Versteck ist Sastasha, eine Meereshöhle an der Küste. Du hast dich bis zur Lagune ganz hinten in der Höhle durchgekämpft. Dort wartet ihr Verbündeter im Wasser: Denn Walhauer, ein riesiger Sahagin, ein Fischmensch. Wenn du verlierst, bleiben die Gefangenen bei den Piraten."
+        ],
+        "defeat": [
+          "Denn kämpft aus dem Wasser heraus. Sein Schwanz wirft eine Welle über dich, und du rutschst auf den nassen Steinen aus. Er packt dich mit seiner Schwimmhand und drückt dich unter Wasser. Als er loslässt, liegst du hustend auf den Felsen und kommst nicht mehr hoch.",
+          "Denn sieht dich an und dann die Leinen an der Höhlenwand, an denen die Piraten ihre Fische trocknen. „Landfutter trocknet schlecht“, sagt er. „Wir werden sehen.“ Er hängt dich mit dem Gürtel zwischen zwei Fische an die Leine und schiebt sie hoch. Deine Füße verlieren den Boden. Arme und Kopf hängen nach unten.",
+          "Fisch wird vor dem Trocknen gesalzen. Zwei Piraten schütten eimerweise Meerwasser über dich. Sobald du trocken wirst, lässt Denn sie noch einmal schütten. Möwen picken an den Fischen neben dir und dann an deinen Haaren. Als du den Gürtel von der Leine ziehen willst, dreht Denn dich mit einem Finger um, damit die andere Seite im Wind hängt. Am Abend stupst er dich mit der Kralle an, sagt, du seist noch nicht trocken, und lässt dich über Nacht hängen. Die Piraten bringen die Gefangenen tiefer in die Höhle."
+        ]
+      },
+      "fr": {
+        "title": "Salée avec les poissons",
+        "reason": "Denn vous a pendue avec les poissons et fait saler à l’eau de mer",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu à Limsa Lominsa. Une bande de pirates attaque les hameaux de l’intérieur et enlève les femmes et les enfants. Leur repaire est Sastasha, une grotte marine sur la côte. Vous avez vaincu les pirates jusqu’au lagon, tout au fond de la grotte. Leur allié vous y attend dans l’eau : Denn dent-d’orque, un sahuagin géant, un homme-poisson. Si vous perdez, les captifs restent aux mains des pirates."
+        ],
+        "defeat": [
+          "Denn se bat depuis l’eau. Sa queue soulève une vague, et vous glissez sur les pierres mouillées. Il vous attrape de sa main palmée et vous maintient sous l’eau. Quand il vous lâche, vous restez sur les rochers à tousser, incapable de vous relever.",
+          "Denn vous regarde, puis il regarde les cordes où les pirates font sécher le poisson, le long de la paroi. « La nourriture de la terre sèche mal, dit-il. On va voir. » Il accroche votre ceinture à la corde, entre deux poissons, et soulève la corde. Vos pieds quittent le sol. Vos bras et votre tête pendent.",
+          "On sale le poisson avant de le sécher. Deux pirates vous jettent des seaux d’eau de mer. Dès que vous commencez à sécher, Denn leur fait recommencer. Des mouettes piquent les poissons à côté de vous, puis vos cheveux. Quand vous essayez de décrocher votre ceinture, Denn vous fait tourner d’un doigt pour mettre l’autre côté au vent. Le soir, il vous pique d’une griffe, dit que vous n’êtes pas encore sèche et vous laisse pendue pour la nuit. Les pirates emmènent les captifs au fond de la grotte."
+        ]
+      },
+      "zh": {
+        "title": "和鱼一起晒",
+        "reason": "邓恩把你挂在海盗晒鱼的绳子上，叫人泼海水腌你",
+        "background": [
+          "你是刚到利姆萨·罗敏萨不久的年轻冒险者。海盗团“海蛇之舌”袭击内陆的村子，抓走妇女和孩子。他们的据点是海边的沙斯塔夏溶洞。你一路打倒海盗，来到了洞穴最深处的海湖边。海盗的盟友在水里等着你，他是巨大的鱼人海虎牙邓恩。你要是输了，被抓的人就留在海盗手里。"
+        ],
+        "defeat": [
+          "邓恩在水里打，你在石头上打。他用尾巴掀起一个浪，你在湿石头上滑倒了。他用带蹼的手抓住你，把你按进水里。他松手的时候，你躺在石头上咳嗽，爬不起来了。",
+          "邓恩看了看你，又看了看洞壁边的绳子。海盗在那里晒鱼，绳子上挂着一排排剖开的鱼。“陆上的东西晒不好，”他说，“试试看。”他把你的腰带挂在两条鱼中间的绳子上，把绳子往上一推。你的脚离了地，手和头往下垂着。",
+          "鱼晒之前要先腌。两个海盗提来海水，泼在你身上。你身上一干，邓恩就叫他们再泼。海鸥飞进来，啄你两边的鱼，又啄你的头发。你想把腰带从绳子上拽下来，邓恩就用一根手指把你转过去，让另一边对着风。到了晚上，他用爪子戳了戳你，说还没晒干，把你留在绳子上过夜。海盗们把被抓的人带进了洞的更深处。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549188
+    ],
+    "note": "Unknown adventurer; Sastasha, first chamber past the entrance; Chopper, the pirates’ coeurl",
+    "text": {
+      "en": {
+        "title": "The Cat’s Mouse",
+        "reason": "The coeurl let you crawl for the exit and pulled you back",
+        "background": [
+          "You are a young adventurer, new to Limsa Lominsa. A shepherd has seen painted pirates carry sacks and crates into Sastasha, a sea cave on the coast. The city guard asks adventurers to look inside. Just past the entrance, the pirates keep a big coeurl, a cat-like beast with long whiskers that crackle with lightning. They call it Chopper. If you lose, nobody learns what the pirates are hiding in the cave."
+        ],
+        "defeat": [
+          "Chopper’s whiskers crackle, and a shock runs through your arms. You drop your guard. A paw as big as a shield knocks you down on the stones. You try to stand and fall again.",
+          "Chopper does not bite you. It lies down and watches you with half-closed eyes, purring. You start to crawl toward the light at the entrance. When you are halfway there, its paw comes down on your leg and pulls you back across the stones to where you started. It lets go and waits.",
+          "You crawl again. Chopper lets you get a little farther this time, then pulls you back again. Three pirates come in with their sacks, put them down and watch. They bet on how far you will get before the paw comes. Once Chopper lets you reach the very edge of the light. Then it hooks your belt, flips you into the air and catches you between its front paws. The pirates cheer and pay each other. In the end Chopper lies down with one paw on your back and goes to sleep. The pirates pick up their sacks and carry them deeper into the cave."
+        ]
+      },
+      "ja": {
+        "title": "猫のネズミ",
+        "reason": "海賊のクァールは、出口へ這うあなたを何度も前足で引き戻した",
+        "background": [
+          "あなたはリムサ・ロミンサに来たばかりの若い冒険者だ。体に色を塗った海賊たちが、海辺の洞窟サスタシャ浸食洞に袋や箱を運びこむのを、羊飼いが見た。街の衛兵は冒険者に中を調べてほしいと頼んでいる。入り口を少し入った所で、海賊は大きなクァールを飼っている。長いひげから雷が走る猫のような獣で、名前はチョッパーだ。負ければ、海賊が洞窟に何を隠しているのか、誰にもわからない。"
+        ],
+        "defeat": [
+          "チョッパーのひげがぱちぱちと鳴り、あなたの腕にしびれが走る。構えが下がる。盾ほどもある前足があなたを石の上に叩き倒す。立とうとして、また倒れる。",
+          "チョッパーはあなたをかまない。寝そべって、目を半分閉じてあなたを見ながら、のどを鳴らしている。あなたは入り口の光に向かって這い始める。半分ほど進んだとき、前足があなたの足を押さえ、石の上を引きずって元の場所まで戻す。チョッパーは足を離して待つ。",
+          "あなたはまた這う。今度は少し先まで行かせてから、チョッパーはまた引き戻す。袋をかついだ海賊が三人入ってきて、袋を下ろして見物を始める。前足が来る前にあなたがどこまで行けるか、彼らは賭けをする。一度だけ、チョッパーはあなたを光のすぐ手前まで行かせる。それからベルトに爪を引っかけてあなたを宙に放り上げ、両方の前足で受け止める。海賊たちは歓声を上げ、金をやり取りする。最後にチョッパーは片方の前足をあなたの背中にのせたまま眠ってしまう。海賊たちは袋を持ち上げ、洞窟の奥へ運んでいく。"
+        ]
+      },
+      "de": {
+        "title": "Die Maus der Katze",
+        "reason": "Der Coeurl ließ dich zum Ausgang kriechen und zog dich zurück",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Limsa Lominsa. Ein Hirte hat bemalte Piraten gesehen, die Säcke und Kisten nach Sastasha tragen, in eine Meereshöhle an der Küste. Die Stadtwache bittet Abenteurer, nachzusehen. Gleich hinter dem Eingang halten die Piraten einen großen Coeurl, ein katzenartiges Tier mit langen Schnurrhaaren, die vor Blitzen knistern. Sie nennen ihn Chopper. Wenn du verlierst, erfährt niemand, was die Piraten in der Höhle verstecken."
+        ],
+        "defeat": [
+          "Choppers Schnurrhaare knistern, und ein Schlag fährt dir durch die Arme. Deine Deckung sinkt. Eine Pfote, groß wie ein Schild, wirft dich auf die Steine. Du versuchst aufzustehen und fällst wieder hin.",
+          "Chopper beißt dich nicht. Er legt sich hin, sieht dich mit halb geschlossenen Augen an und schnurrt. Du kriechst auf das Licht am Eingang zu. Auf halbem Weg legt sich seine Pfote auf dein Bein und zieht dich über die Steine zurück an den Anfang. Er lässt los und wartet.",
+          "Du kriechst wieder los. Diesmal lässt Chopper dich etwas weiter kommen und zieht dich dann zurück. Drei Piraten kommen mit ihren Säcken herein, stellen sie ab und sehen zu. Sie wetten, wie weit du kommst, bevor die Pfote kommt. Einmal lässt Chopper dich bis an den Rand des Lichts. Dann hakt er sich in deinen Gürtel, wirft dich in die Luft und fängt dich mit beiden Vorderpfoten. Die Piraten jubeln und zahlen einander aus. Zuletzt schläft Chopper ein, eine Pfote auf deinem Rücken. Die Piraten tragen ihre Säcke tiefer in die Höhle."
+        ]
+      },
+      "fr": {
+        "title": "La souris du chat",
+        "reason": "Le coeurl vous laissait ramper vers la sortie et vous ramenait",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu à Limsa Lominsa. Un berger a vu des pirates peints porter des sacs et des caisses dans Sastasha, une grotte marine sur la côte. La garde de la cité demande à des aventuriers d’aller voir. Juste après l’entrée, les pirates gardent un grand coeurl, une bête pareille à un chat, aux longues moustaches qui crépitent d’éclairs. Ils l’appellent Trancheur. Si vous perdez, personne ne saura ce que les pirates cachent dans la grotte."
+        ],
+        "defeat": [
+          "Les moustaches de Trancheur crépitent et une décharge vous traverse les bras. Votre garde tombe. Une patte grande comme un bouclier vous jette sur les pierres. Vous essayez de vous lever et vous retombez.",
+          "Trancheur ne vous mord pas. Il se couche et vous regarde, les yeux mi-clos, en ronronnant. Vous rampez vers la lumière de l’entrée. À mi-chemin, sa patte se pose sur votre jambe et vous ramène sur les pierres jusqu’au point de départ. Il vous lâche et attend.",
+          "Vous rampez de nouveau. Cette fois, Trancheur vous laisse aller un peu plus loin, puis vous ramène encore. Trois pirates entrent avec leurs sacs, les posent et regardent. Ils parient sur la distance que vous ferez avant que la patte arrive. Une fois, Trancheur vous laisse atteindre le bord de la lumière. Puis il accroche votre ceinture, vous lance en l’air et vous rattrape entre ses pattes avant. Les pirates crient de joie et se paient entre eux. À la fin, Trancheur s’endort, une patte sur votre dos. Les pirates reprennent leurs sacs et les portent au fond de la grotte."
+        ]
+      },
+      "zh": {
+        "title": "猫爪下的老鼠",
+        "reason": "海盗养的长须豹一次次让你爬向出口，再用爪子把你拖回来",
+        "background": [
+          "你是刚到利姆萨·罗敏萨不久的年轻冒险者。一个牧羊人看见身上涂着颜料的海盗把一袋袋、一箱箱东西搬进海边的沙斯塔夏溶洞。城里的卫兵请冒险者进去看看。刚进洞口不远，海盗养着一头大长须豹。它像一只大猫，长长的胡须上会冒出电光，名字叫锐牙长须豹。你要是输了，就没人知道海盗在洞里藏了什么。"
+        ],
+        "defeat": [
+          "长须豹的胡须噼啪作响，一股电流穿过你的双臂。你的兵器垂了下来。一只像盾牌那么大的爪子把你拍倒在石头上。你想站起来，又摔倒了。",
+          "长须豹没有咬你。它趴下来，眯着眼睛看你，喉咙里呼噜呼噜地响。你开始朝洞口的光亮爬。爬到一半，它的爪子按住你的腿，把你从石头上拖回原来的地方。然后它松开爪子，等着。",
+          "你又往前爬。这次它让你多爬了一段，然后又把你拖了回来。三个海盗扛着袋子走进来，把袋子放下，站着看。他们打赌你能爬多远，爪子才会落下来。有一次，长须豹让你一直爬到光亮的边上。然后它用爪子勾住你的腰带，把你抛到半空，再用两只前爪接住。海盗们欢呼，互相付钱。最后，长须豹把一只爪子搭在你背上，睡着了。海盗们扛起袋子，往洞的深处走去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483650
+    ],
+    "note": "Unknown adventurer, Gridania; Tam-Tara Deepcroft, lowest hall, the opened king’s grave; Galvanth the Dominator, voidsent",
+    "text": {
+      "en": {
+        "title": "Every Order Obeyed",
+        "reason": "Galvanth ordered your body to kneel, crawl and lie down in the king’s coffin",
+        "background": [
+          "You are a young adventurer in Gridania, the city of the forest. Under the forest lies the Tam-Tara Deepcroft, an old graveyard. A group of cultists has gone down there to call demons out of the void. You have passed through all the crypts and reached the lowest hall. There the cultists have opened the grave of an ancient king, and a demon named Galvanth the Dominator has risen from it. If you lose, Galvanth climbs up into the forest."
+        ],
+        "defeat": [
+          "Galvanth does not strike you. He looks at you, and you cannot remember why you raised your weapon. “Kneel,” he says. Your knees bend before you decide anything. Your weapon falls from your hand.",
+          "“Bow,” says Galvanth. Your forehead goes down to the stone floor. The cultists come out from behind the pillars to watch. “Crawl to me.” You crawl across the hall on your hands and knees and stop at his feet. “Go around the hall.” You crawl along the walls, past every pillar, and come back to his feet. The cultists laugh each time you pass them. He makes you do it twice more.",
+          "Then he points at the open coffin of the old king. The king’s bones lie on the floor beside it. “Lie down.” You climb into the stone coffin and lie on your back. “Cross your arms.” Your arms cross on your chest. “Stay.” Two cultists push the heavy lid until it covers you up to the chin. Galvanth turns away and climbs the stairs toward the forest, and the cultists follow him."
+        ]
+      },
+      "ja": {
+        "title": "言われるまま",
+        "reason": "ガルヴァンスはあなたの体に、ひざまずけ、這え、王の棺に寝ろと命じた",
+        "background": [
+          "あなたは森の都グリダニアにいる若い冒険者だ。森の下にはタムタラの墓所という古い墓地がある。邪教の信者たちがそこへ下り、ヴォイドから妖異を呼び出そうとしている。あなたはいくつもの墓室を抜け、いちばん下の広間にたどり着いた。信者たちは古い王の墓を開けていて、その中から絶対王ガルヴァンスという妖異が起き上がった。負ければ、ガルヴァンスは地上の森へ上っていく。"
+        ],
+        "defeat": [
+          "ガルヴァンスはあなたを打たない。彼があなたを見ると、なぜ武器を構えたのか思い出せなくなる。「ひざまずけ」と彼は言う。あなたが何も決めないうちに、ひざが曲がる。武器が手から落ちる。",
+          "「頭を下げよ」とガルヴァンスは言う。あなたの額が石の床につく。信者たちが柱の陰から出てきて見物する。「這って来い」。あなたは四つんばいで広間を横切り、彼の足もとで止まる。「広間を回れ」。あなたは柱を一本ずつ過ぎながら壁ぞいに這い、また彼の足もとに戻る。あなたが前を通るたびに、信者たちは笑う。彼はそれをあと二回やらせる。",
+          "それから彼は、開いたままの古い王の棺を指さす。王の骨はその横の床に転がっている。「寝ろ」。あなたは石の棺に入り、あおむけになる。「腕を組め」。あなたの腕が胸の上で組まれる。「そのままでいろ」。信者が二人で重いふたを押し、あなたのあごの下まで閉める。ガルヴァンスは背を向けて森へ続く階段を上り、信者たちがそのあとに続く。"
+        ]
+      },
+      "de": {
+        "title": "Jeder Befehl befolgt",
+        "reason": "Galvanth ließ dich knien, kriechen und in den Königssarg liegen",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania, der Stadt im Wald. Unter dem Wald liegt Totenacker Tam-Tara, ein alter Friedhof. Eine Gruppe von Kultisten ist hinabgestiegen, um Dämonen aus der Leere zu rufen. Du hast alle Grabkammern durchquert und die unterste Halle erreicht. Dort haben die Kultisten das Grab eines alten Königs geöffnet, und ein Dämon namens Großkönig Galvanth ist daraus aufgestanden. Wenn du verlierst, steigt Galvanth hinauf in den Wald."
+        ],
+        "defeat": [
+          "Galvanth schlägt dich nicht. Er sieht dich an, und du weißt nicht mehr, warum du die Waffe gehoben hast. „Knie“, sagt er. Deine Knie beugen sich, bevor du etwas entscheidest. Die Waffe fällt dir aus der Hand.",
+          "„Verneige dich“, sagt Galvanth. Deine Stirn sinkt auf den Steinboden. Die Kultisten kommen hinter den Säulen hervor und sehen zu. „Kriech zu mir.“ Du kriechst auf Händen und Knien durch die Halle und hältst vor seinen Füßen. „Kriech um die Halle.“ Du kriechst an den Wänden entlang, an jeder Säule vorbei, und kommst zurück. Jedes Mal lachen die Kultisten. Er lässt es dich noch zweimal tun.",
+          "Dann zeigt er auf den offenen Sarg des alten Königs. Die Knochen des Königs liegen daneben auf dem Boden. „Leg dich hin.“ Du steigst in den Steinsarg und legst dich auf den Rücken. „Kreuze die Arme.“ Deine Arme kreuzen sich auf der Brust. „Bleib.“ Zwei Kultisten schieben den schweren Deckel bis zu deinem Kinn. Galvanth wendet sich ab und steigt die Treppe zum Wald hinauf, und die Kultisten folgen ihm."
+        ]
+      },
+      "fr": {
+        "title": "Tous les ordres suivis",
+        "reason": "Galvanth vous a fait ramper puis coucher dans le cercueil du roi",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania, la cité de la forêt. Sous la forêt se trouve l’Hypogée de Tam-Tara, un vieux cimetière. Un groupe de fidèles d’un culte y est descendu pour appeler des démons du néant. Vous avez traversé toutes les cryptes et atteint la salle la plus profonde. Les fidèles y ont ouvert la tombe d’un roi ancien, et un démon nommé Galvanth le Tyran en est sorti. Si vous perdez, Galvanth monte jusqu’à la forêt."
+        ],
+        "defeat": [
+          "Galvanth ne vous frappe pas. Il vous regarde, et vous ne savez plus pourquoi vous avez levé votre arme. « À genoux », dit-il. Vos genoux plient avant que vous ayez rien décidé. Votre arme tombe de votre main.",
+          "« Incline-toi », dit Galvanth. Votre front descend jusqu’à la dalle. Les fidèles sortent de derrière les piliers pour regarder. « Rampe jusqu’à moi. » Vous traversez la salle à quatre pattes et vous vous arrêtez à ses pieds. « Fais le tour de la salle. » Vous rampez le long des murs, devant chaque pilier, et vous revenez. Les fidèles rient chaque fois que vous passez. Il vous le fait faire encore deux fois.",
+          "Puis il montre le cercueil ouvert du vieux roi. Les os du roi sont posés par terre à côté. « Couche-toi. » Vous montez dans le cercueil de pierre et vous vous allongez sur le dos. « Croise les bras. » Vos bras se croisent sur votre poitrine. « Reste. » Deux fidèles poussent le lourd couvercle jusqu’à votre menton. Galvanth se détourne et monte l’escalier vers la forêt, et les fidèles le suivent."
+        ]
+      },
+      "zh": {
+        "title": "每道命令都照做",
+        "reason": "加尔梵斯命令你的身体下跪、爬行，最后躺进国王的石棺",
+        "background": [
+          "你是森林之都格里达尼亚的年轻冒险者。森林底下有一片古老的墓地，叫塔姆·塔拉墓园。一群邪教徒下到那里，想从虚无界召唤妖异。你穿过了一间间墓室，来到最底层的大厅。邪教徒在这里打开了一位古代国王的坟墓，一个叫主宰者加尔梵斯的妖异从里面站了起来。你要是输了，加尔梵斯就会走上地面，进入森林。"
+        ],
+        "defeat": [
+          "加尔梵斯没有打你。他看着你，你就忘了自己为什么举着兵器。“跪下。”他说。你还没想好，膝盖就弯了下去。兵器从你手里掉了下来。",
+          "“低头。”加尔梵斯说。你的额头碰到了石头地面。邪教徒们从柱子后面走出来看。“爬过来。”你用手和膝盖爬过大厅，停在他脚边。“绕着大厅爬。”你贴着墙爬，经过每一根柱子，又爬回他脚边。你每次从邪教徒面前经过，他们都笑。他又让你爬了两圈。",
+          "然后他指着古代国王那口打开的石棺。国王的骨头扔在旁边的地上。“躺进去。”你爬进石棺，仰面躺下。“手交叉。”你的两只手交叉放在胸前。“别动。”两个邪教徒推动沉重的棺盖，一直推到你的下巴。加尔梵斯转过身，走上通往森林的台阶，邪教徒们跟在他后面。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549186
+    ],
+    "note": "Unknown adventurer, Gridania; Tam-Tara Deepcroft, first floor of the crypt; void soulcounter",
+    "text": {
+      "en": {
+        "title": "One More in the Row",
+        "reason": "The soulcounter laid you in a row of skeletons and counted you with them",
+        "background": [
+          "You are a young adventurer in Gridania, and a few people there have begun to know your name. The forest guards ask you to go into the Tam-Tara Deepcroft, an old graveyard under the forest, where cultists are calling demons. You go down the first stairs into a long crypt full of old bones. A void soulcounter floats there, a demon that counts the souls of the dead. If you lose, nobody stops the cultists below."
+        ],
+        "defeat": [
+          "The soulcounter murmurs numbers while it fights. Each time it reaches a new number, a cold blow hits you. At thirty you drop your weapon. At forty you fall on the floor and stay there.",
+          "On the floor of the crypt lies a long row of skeletons, laid out side by side with their arms crossed. The soulcounter takes you by the collar and drags you to the end of the row. It lays you on your back next to the last skeleton. It crosses your arms on your chest, the same as theirs. Then it floats back to the first skeleton and begins to count aloud.",
+          "At thirty-nine it reaches you. Your hand moves. The soulcounter stops, floats over, pushes your hand back into place and goes back to the first skeleton. It counts again from one. Again your fingers twitch when it reaches you, and again it starts from one. It does this many times. Each time it puts your arms back a little more firmly. At last you lie still while it counts you. It says “forty”, scratches a mark on the wall, and floats down the stairs toward the cultists."
+        ]
+      },
+      "ja": {
+        "title": "列にもう一体",
+        "reason": "ソウルカウンターはあなたを骸骨の列に並べ、一緒に数えた",
+        "background": [
+          "あなたはグリダニアの若い冒険者で、街では少しずつ名前を知られ始めている。森の衛兵に頼まれ、あなたは森の下の古い墓地、タムタラの墓所に入る。そこでは邪教の信者たちが妖異を呼び出している。最初の階段を下りると、古い骨でいっぱいの長い墓室がある。そこにヴォイド・ソウルカウンターが浮かんでいる。死者の魂を数える妖異だ。負ければ、下にいる信者たちを止める者はいない。"
+        ],
+        "defeat": [
+          "ソウルカウンターは戦いながら小声で数を唱える。新しい数になるたびに、冷たい一撃があなたに当たる。三十で武器が落ちる。四十であなたは床に倒れ、そのまま動けなくなる。",
+          "墓室の床には、腕を組んだ骸骨が横一列に長く並べられている。ソウルカウンターはあなたの襟をつかみ、列の端まで引きずっていく。最後の骸骨の隣に、あなたをあおむけに寝かせる。骸骨と同じように、あなたの腕を胸の上で組ませる。それから最初の骸骨まで戻り、声に出して数え始める。",
+          "三十九で、数があなたに届く。あなたの手が動く。ソウルカウンターは数えるのをやめて飛んできて、あなたの手を元の位置に戻し、最初の骸骨まで戻る。また一から数え直す。数があなたに届くと、また指がぴくりと動き、また一からやり直しになる。それが何度も続く。そのたびに、あなたの腕は少しずつ強く押さえつけられる。最後にあなたは数えられる間じっとしている。ソウルカウンターは「四十」と言い、壁に印を刻み、信者たちのいる下の階段へ浮かんでいく。"
+        ]
+      },
+      "de": {
+        "title": "Eine mehr in der Reihe",
+        "reason": "Der Seelensammler legte dich in eine Reihe von Skeletten und zählte dich mit",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania, und einige Leute kennen schon deinen Namen. Die Waldwachen bitten dich, in Totenacker Tam-Tara zu gehen, einen alten Friedhof unter dem Wald, wo Kultisten Dämonen rufen. Du steigst die erste Treppe hinab in eine lange Gruft voller alter Knochen. Dort schwebt ein Nichts-Seelensammler, ein Dämon, der die Seelen der Toten zählt. Wenn du verlierst, hält niemand die Kultisten weiter unten auf."
+        ],
+        "defeat": [
+          "Der Seelensammler murmelt beim Kämpfen Zahlen. Bei jeder neuen Zahl trifft dich ein kalter Schlag. Bei dreißig fällt dir die Waffe aus der Hand. Bei vierzig stürzt du zu Boden und bleibst liegen.",
+          "Auf dem Boden der Gruft liegt eine lange Reihe von Skeletten, Seite an Seite, die Arme gekreuzt. Der Seelensammler packt dich am Kragen und schleift dich an das Ende der Reihe. Er legt dich neben das letzte Skelett auf den Rücken und kreuzt deine Arme auf der Brust, genau wie ihre. Dann schwebt er zurück zum ersten Skelett und zählt laut.",
+          "Bei neununddreißig ist er bei dir. Deine Hand bewegt sich. Der Seelensammler hört auf, schwebt herüber, drückt die Hand zurück und fängt beim ersten Skelett wieder bei eins an. Wieder zucken deine Finger, als er bei dir ist, und wieder beginnt er von vorn. So geht es viele Male. Jedes Mal drückt er deine Arme fester zurück. Endlich liegst du still, während er dich zählt. Er sagt „vierzig“, ritzt einen Strich in die Wand und schwebt die Treppe hinab zu den Kultisten."
+        ]
+      },
+      "fr": {
+        "title": "Une de plus dans la rangée",
+        "reason": "Le compteur d’âmes vous a comptée parmi ses squelettes",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania, et quelques personnes commencent à connaître votre nom. Les gardes de la forêt vous demandent d’entrer dans l’Hypogée de Tam-Tara, un vieux cimetière sous la forêt, où des fidèles d’un culte appellent des démons. Vous descendez le premier escalier jusqu’à une longue crypte pleine de vieux os. Un compteur d’âmes du néant y flotte, un démon qui compte les âmes des morts. Si vous perdez, personne n’arrête les fidèles en bas."
+        ],
+        "defeat": [
+          "Le compteur d’âmes murmure des nombres en se battant. À chaque nouveau nombre, un coup glacé vous frappe. À trente, votre arme tombe. À quarante, vous tombez par terre et vous y restez.",
+          "Sur le sol de la crypte est couchée une longue rangée de squelettes, côte à côte, les bras croisés. Le compteur d’âmes vous prend par le col et vous traîne au bout de la rangée. Il vous couche sur le dos à côté du dernier squelette. Il croise vos bras sur votre poitrine, comme les leurs. Puis il retourne au premier squelette et se met à compter à voix haute.",
+          "À trente-neuf, il arrive à vous. Votre main bouge. Le compteur s’arrête, vient remettre votre main en place et retourne au premier squelette. Il recommence à un. Encore une fois, vos doigts tressaillent quand il arrive à vous, et encore une fois il recommence. Cela se répète de nombreuses fois. À chaque fois, il appuie un peu plus fort sur vos bras. Enfin, vous restez immobile pendant qu’il vous compte. Il dit « quarante », grave une marque sur le mur et descend l’escalier vers les fidèles."
+        ]
+      },
+      "zh": {
+        "title": "队列里又多一具",
+        "reason": "虚无魂魔把你摆进一排骷髅里，和它们一起数",
+        "background": [
+          "你是格里达尼亚的年轻冒险者，城里已经有几个人知道你的名字。森林的卫兵请你进入塔姆·塔拉墓园，那是森林底下的一片古老墓地，邪教徒正在里面召唤妖异。你走下第一段台阶，来到一间堆满旧骨头的长墓室。这里飘着一只虚无魂魔，它是专门清点死者灵魂的妖异。你要是输了，就没人去阻止下面的邪教徒了。"
+        ],
+        "defeat": [
+          "虚无魂魔一边打一边小声数数。它每数到一个新数，就有一记冰冷的打击落在你身上。数到三十，你的兵器掉了。数到四十，你倒在地上，再也起不来。",
+          "墓室的地上躺着长长一排骷髅，一具挨着一具，双手交叉在胸前。虚无魂魔抓住你的衣领，把你拖到这一排的最后面。它让你仰面躺在最后一具骷髅旁边，把你的双手交叉放在胸前，和骷髅们一样。然后它飘回第一具骷髅那里，开始大声数。",
+          "数到三十九，轮到了你。你的手动了一下。虚无魂魔停下来，飘过来把你的手按回原处，又回到第一具骷髅，从一开始重新数。数到你的时候，你的手指又抽动了一下，它又从一开始。就这样重来了很多次。每一次，它都把你的手臂按得更紧一些。最后，它数到你的时候，你一动也没有动。它说了声“四十”，在墙上刻了一道记号，然后朝着下面的邪教徒飘了下去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614722
+    ],
+    "note": "Unknown adventurer, Gridania; Tam-Tara Deepcroft, middle crypt before the cultists’ altar; second void soulcounter",
+    "text": {
+      "en": {
+        "title": "Floor Cloth",
+        "reason": "The soulcounter dragged you by the ankle to sweep the floor",
+        "background": [
+          "You are a young adventurer in Gridania. In the Tam-Tara Deepcroft, the old graveyard under the forest, cultists are calling demons out of the void. You have already beaten one demon on the floor above. Now you are in the middle crypt, a dark corridor of graves that leads to the cultists’ altar. A second void soulcounter guards it. If you lose, the cultists finish their ritual undisturbed."
+        ],
+        "defeat": [
+          "The soulcounter drives you back along the wall of graves. It strikes the light out of your lantern. In the dark, its cold hand closes around your ankle and pulls your feet out from under you. You hit the floor and do not get up.",
+          "The floor before the altar is grey with dust from centuries of bones. Two cultists stand there with candles and complain that they cannot set them down in that dirt. The soulcounter holds your ankle and drags you across the floor on your back, from one wall to the other. Behind you there is a clean stripe of stone.",
+          "It turns and drags you back the other way, one stripe next to the last. Your hair and your clothes gather the dust. When you are too dirty to clean anything, the soulcounter turns you over and drags you on your front. A cultist points at a corner it has missed, and it drags you there too, twice. When the floor is clean, it drops you by the wall, grey from head to foot. The cultists set their candles on the clean stone and begin their ritual."
+        ]
+      },
+      "ja": {
+        "title": "床ぞうきん",
+        "reason": "ソウルカウンターはあなたの足首をつかみ、信者たちの床のほこりをふかせた",
+        "background": [
+          "あなたはグリダニアの若い冒険者だ。森の下の古い墓地、タムタラの墓所では、邪教の信者たちがヴォイドから妖異を呼び出している。あなたは上の階で一体の妖異をもう倒した。いまいるのは中ほどの墓室で、墓の並ぶ暗い通路が信者たちの祭壇へ続いている。そこを二体目のヴォイド・ソウルカウンターが守っている。負ければ、信者たちは邪魔されずに儀式を終える。"
+        ],
+        "defeat": [
+          "ソウルカウンターは墓の並ぶ壁ぞいにあなたを押し戻す。あなたのランタンの火が打ち消される。暗闇の中で、冷たい手があなたの足首をつかみ、足をすくう。あなたは床に倒れ、起き上がれない。",
+          "祭壇の前の床は、何百年分もの骨のほこりで灰色だ。ろうそくを持った信者が二人立っていて、こんな汚い床には置けないと文句を言っている。ソウルカウンターはあなたの足首を持ち、あおむけのあなたを床の端から端まで引きずる。あなたが通った後には、きれいな石の筋ができる。",
+          "向きを変えて、ソウルカウンターはあなたを反対側へ引きずる。最初の筋のすぐ隣に、次の筋ができる。あなたの髪と服にほこりがたまっていく。あなたが汚れすぎて何もふけなくなると、ソウルカウンターはあなたをうつぶせに返して引きずる。信者の一人がふき残した隅を指さすと、そこへも二回引きずっていく。床がきれいになると、ソウルカウンターは頭から足まで灰色になったあなたを壁ぎわに放り出す。信者たちはきれいな石の上にろうそくを置き、儀式を始める。"
+        ]
+      },
+      "de": {
+        "title": "Der Wischlappen",
+        "reason": "Der Seelensammler wischte mit dir den staubigen Boden",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania. In Totenacker Tam-Tara, dem alten Friedhof unter dem Wald, rufen Kultisten Dämonen aus der Leere. Einen Dämon hast du im oberen Stockwerk schon besiegt. Jetzt bist du in der mittleren Gruft, einem dunklen Gang voller Gräber, der zum Altar der Kultisten führt. Ein zweiter Nichts-Seelensammler bewacht ihn. Wenn du verlierst, beenden die Kultisten ungestört ihr Ritual."
+        ],
+        "defeat": [
+          "Der Seelensammler treibt dich an der Gräberwand entlang zurück. Er schlägt das Licht aus deiner Laterne. Im Dunkeln schließt sich seine kalte Hand um deinen Knöchel und reißt dir die Füße weg. Du schlägst auf dem Boden auf und stehst nicht mehr auf.",
+          "Der Boden vor dem Altar ist grau vom Staub jahrhundertealter Knochen. Zwei Kultisten stehen mit Kerzen da und beschweren sich, dass sie sie nicht in den Dreck stellen können. Der Seelensammler hält deinen Knöchel und schleift dich auf dem Rücken über den Boden, von einer Wand zur anderen. Hinter dir bleibt ein sauberer Streifen Stein.",
+          "Er dreht um und schleift dich zurück, Streifen neben Streifen. Dein Haar und deine Kleider sammeln den Staub. Als du zu schmutzig bist, um noch etwas sauber zu machen, dreht er dich auf den Bauch und schleift weiter. Ein Kultist zeigt auf eine vergessene Ecke, und der Seelensammler schleift dich auch dorthin, zweimal. Als der Boden sauber ist, lässt er dich grau von Kopf bis Fuß an der Wand liegen. Die Kultisten stellen ihre Kerzen auf den sauberen Stein und beginnen ihr Ritual."
+        ]
+      },
+      "fr": {
+        "title": "La serpillière",
+        "reason": "Le compteur d’âmes vous a traînée pour balayer la poussière",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania. Dans l’Hypogée de Tam-Tara, le vieux cimetière sous la forêt, des fidèles d’un culte appellent des démons du néant. Vous avez déjà vaincu un démon à l’étage du dessus. Vous êtes maintenant dans la crypte du milieu, un couloir sombre bordé de tombes qui mène à l’autel des fidèles. Un second compteur d’âmes du néant le garde. Si vous perdez, les fidèles achèvent leur rituel en paix."
+        ],
+        "defeat": [
+          "Le compteur d’âmes vous repousse le long du mur des tombes. Il éteint votre lanterne d’un coup. Dans le noir, sa main froide se referme sur votre cheville et vous fauche les jambes. Vous heurtez le sol et vous ne vous relevez pas.",
+          "Le sol devant l’autel est gris de la poussière d’os vieux de plusieurs siècles. Deux fidèles attendent avec des bougies et se plaignent de ne pas pouvoir les poser dans cette saleté. Le compteur d’âmes tient votre cheville et vous traîne sur le dos d’un mur à l’autre. Derrière vous reste une bande de pierre propre.",
+          "Il se retourne et vous traîne dans l’autre sens, une bande à côté de la précédente. Vos cheveux et vos vêtements ramassent la poussière. Quand vous êtes trop sale pour nettoyer quoi que ce soit, il vous retourne sur le ventre et continue. Un fidèle montre un coin oublié, et le compteur vous y traîne aussi, deux fois. Quand le sol est propre, il vous laisse contre le mur, grise de la tête aux pieds. Les fidèles posent leurs bougies sur la pierre propre et commencent leur rituel."
+        ]
+      },
+      "zh": {
+        "title": "擦地布",
+        "reason": "虚无魂魔抓着你的脚踝在地上拖，替邪教徒擦掉灰尘",
+        "background": [
+          "你是格里达尼亚的年轻冒险者。在森林底下的古老墓地塔姆·塔拉墓园里，邪教徒正在从虚无界召唤妖异。你已经在上一层打倒了一只妖异。现在你来到中层的墓室，这是一条两边都是坟墓的黑暗通道，通向邪教徒的祭坛。第二只虚无魂魔守在这里。你要是输了，邪教徒就能安安稳稳地做完他们的仪式。"
+        ],
+        "defeat": [
+          "虚无魂魔顺着坟墓的墙把你一步步逼退。它一下打灭了你灯笼里的火。黑暗中，它冰冷的手握住你的脚踝，把你的腿拽了起来。你摔在地上，起不来了。",
+          "祭坛前的地面上积着几百年的骨灰，一片灰白。两个邪教徒拿着蜡烛站在那里，抱怨这么脏的地方放不了蜡烛。虚无魂魔抓着你的脚踝，让你仰面朝天，把你从这边墙拖到那边墙。你拖过的地方露出一条干净的石头。",
+          "它转过身，又把你拖回去，紧挨着刚才那一条。你的头发和衣服上沾满了灰。等你脏得什么都擦不干净了，它就把你翻过来，让你脸朝下接着拖。一个邪教徒指着一个没擦到的角落，虚无魂魔就把你拖过去，擦了两遍。地面干净以后，它把从头到脚一身灰的你扔在墙边。邪教徒们把蜡烛放在干净的石头上，开始做仪式。"
+        ]
+      }
+    }
+  }
+]

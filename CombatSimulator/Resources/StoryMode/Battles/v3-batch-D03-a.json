@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549216
+    ],
+    "note": "Warrior of Light; the Keeper of the Lake, lower deck; Einhander",
+    "text": {
+      "en": {
+        "title": "Waiting for the Transport",
+        "reason": "A Garlean machine cuffed you to wait for a transport that never comes",
+        "background": [
+          "You are the Warrior of Light, and people in Eorzea know your name. Fifteen years ago, the great dragon Midgardsormr and the Garlean flagship Agrius fell together into Silvertear Lake. Their tangled wreck is called the Keeper of the Lake. Now people say the dragon is waking up. You climb into the wreck to find the truth. On the lower deck, an old Garlean flying machine named Einhander still keeps guard. If you lose, nobody learns what is waking in the lake."
+        ],
+        "defeat": [
+          "Einhander flies in circles above the deck. It fires its guns and swings down its single metal claw. The claw hits your back, and you fall on the rusted deck. You cannot get up.",
+          "The machine lands beside you. A voice speaks from it in the Garlean language, recorded fifteen years ago. “Enemy captured. Hold for transport.” Two metal cuffs come out of its body. They close on your wrists and pull your arms behind your back. Then the machine sets its claw on your shoulder and holds you down.",
+          "“Transport arriving,” the voice says. Nothing comes. A minute later it says it again. The Garlean legion left this place fifteen years ago, and no transport will ever come. When you try to roll away, the claw pushes you back onto the deck. When you try to speak, the voice says, “Prisoner, be silent.” Hours pass. The machine says “Transport arriving” hundreds of times. The claw does not leave your shoulder. The machine will hold you on the deck until someone comes to take you away."
+        ]
+      },
+      "ja": {
+        "title": "輸送艇を待つ",
+        "reason": "帝国の機械があなたに手かせをはめ、来ない輸送艇を待って押さえ続けた",
+        "background": [
+          "あなたは光の戦士だ。エオルゼアの人々はあなたの名前を知っている。十五年前、古い竜ミドガルズオルムとガレマール帝国の旗艦アグリウスが、いっしょに銀泪湖に落ちた。からみ合った残骸は黙約の塔と呼ばれている。いま、竜が目を覚ますといううわさが流れている。あなたは真実を確かめるため、残骸の中を登っていく。下の甲板では、アインハンダーという帝国の古い飛行機械が、今も見張りを続けている。負ければ、湖で何が目覚めるのか、だれにもわからない。"
+        ],
+        "defeat": [
+          "アインハンダーは甲板の上を回りながら銃を撃ち、一本しかない鉄の爪を振り下ろす。爪があなたの背中に当たり、あなたはさびた甲板に倒れる。もう起き上がれない。",
+          "機械があなたの横に降りる。中から声がする。十五年前に録音された帝国の言葉だ。「敵を捕獲。輸送を待て」。機械の体から二つの鉄の輪が出てきて、あなたの手首にはまる。腕が背中に引っぱられる。それから機械は爪をあなたの肩にのせ、あなたを押さえつける。",
+          "「輸送艇、まもなく到着」と声が言う。何も来ない。一分後、声はまた同じことを言う。帝国の軍団は十五年前にここを去った。輸送艇は二度と来ない。あなたが転がって逃げようとすると、爪があなたを甲板に押し戻す。何か言おうとすると、声が「捕虜は黙れ」と言う。何時間もたつ。機械は「輸送艇、まもなく到着」を何百回もくり返す。爪はあなたの肩から一度も離れない。だれかがあなたを連れに来るまで、機械はあなたを甲板に押さえ続ける。"
+        ]
+      },
+      "de": {
+        "title": "Warten auf den Transport",
+        "reason": "Eine Maschine fesselte dich und wartet auf einen Transport, der nie kommt",
+        "background": [
+          "Du bist die Kriegerin des Lichts, und man kennt deinen Namen in Eorzea. Vor fünfzehn Jahren stürzten der große Drache Midgardsormr und das garleische Flaggschiff Agrius zusammen in den Silbertränensee. Ihr verkeiltes Wrack heißt der Hüter des Sees. Nun sagen die Leute, der Drache erwache. Du kletterst in das Wrack, um die Wahrheit zu finden. Auf dem unteren Deck hält eine alte garleische Flugmaschine namens Einhänder noch Wache. Wenn du verlierst, erfährt niemand, was im See erwacht."
+        ],
+        "defeat": [
+          "Einhänder kreist über dem Deck. Er schießt und schlägt mit seiner einzigen Metallklaue zu. Die Klaue trifft deinen Rücken, und du fällst auf das rostige Deck. Du kommst nicht mehr hoch.",
+          "Die Maschine landet neben dir. Eine Stimme spricht aus ihr, vor fünfzehn Jahren auf Garleisch aufgenommen. „Feind gefangen. Auf Transport warten.“ Zwei Metallschellen kommen aus ihrem Körper. Sie schließen sich um deine Handgelenke und ziehen deine Arme auf den Rücken. Dann legt die Maschine ihre Klaue auf deine Schulter und drückt dich nach unten.",
+          "„Transport trifft gleich ein“, sagt die Stimme. Nichts kommt. Eine Minute später sagt sie es wieder. Die garleische Legion hat diesen Ort vor fünfzehn Jahren verlassen, und es wird nie ein Transport kommen. Wenn du dich wegrollen willst, drückt die Klaue dich zurück auf das Deck. Wenn du sprechen willst, sagt die Stimme: „Gefangene, schweig.“ Stunden vergehen. Die Maschine sagt Hunderte Male „Transport trifft gleich ein“. Die Klaue bleibt auf deiner Schulter. Die Maschine wird dich auf dem Deck festhalten, bis jemand kommt und dich holt."
+        ]
+      },
+      "fr": {
+        "title": "En attendant le transport",
+        "reason": "Une machine vous a menottée pour un transport qui ne viendra jamais",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et on connaît votre nom en Éorzéa. Il y a quinze ans, le grand dragon Midgardsormr et le vaisseau amiral garlemaldais Agrius sont tombés ensemble dans un lac. Leur épave emmêlée s’appelle le Gardien du lac. Aujourd’hui, on dit que le dragon se réveille. Vous montez dans l’épave pour savoir la vérité. Sur le pont inférieur, une vieille machine volante garlemaldaise, l’Einhänder, monte encore la garde. Si vous perdez, personne ne saura ce qui se réveille dans le lac."
+        ],
+        "defeat": [
+          "L’Einhänder tourne au-dessus du pont. Il tire et frappe avec son unique pince de métal. La pince vous touche dans le dos, et vous tombez sur le pont rouillé. Vous ne pouvez plus vous relever.",
+          "La machine se pose à côté de vous. Une voix en sort, enregistrée en garlemaldais il y a quinze ans. « Ennemi capturé. Attendre le transport. » Deux anneaux de métal sortent de son corps. Ils se ferment sur vos poignets et tirent vos bras dans votre dos. Puis la machine pose sa pince sur votre épaule et vous tient au sol.",
+          "« Transport en approche », dit la voix. Rien ne vient. Une minute plus tard, elle le répète. La légion garlemaldaise a quitté cet endroit il y a quinze ans, et aucun transport ne viendra jamais. Quand vous essayez de rouler sur le côté, la pince vous remet sur le pont. Quand vous essayez de parler, la voix dit : « Prisonnière, silence. » Les heures passent. La machine répète des centaines de fois « Transport en approche ». La pince ne quitte pas votre épaule. La machine vous tiendra sur le pont jusqu’à ce que quelqu’un vienne vous chercher."
+        ]
+      },
+      "zh": {
+        "title": "等运输船",
+        "reason": "帝国机器铐住你，按着你等一艘永远不会来的运输船",
+        "background": [
+          "你是光之战士，艾欧泽亚的人都知道你的名字。十五年前，古老的巨龙尘世幻龙和加雷马帝国的旗舰阿格里俄斯号一起坠进了银泪湖。缠在一起的残骸被人叫作密约之塔。现在有人说巨龙要醒过来了。你爬进残骸去查明真相。在下层甲板上，一台叫独爪妖禽的帝国旧飞行机器还在守卫。你要是输了，就没有人知道湖里醒来的是什么。"
+        ],
+        "defeat": [
+          "独爪妖禽在甲板上空盘旋，一边开枪一边挥下它唯一的铁爪。铁爪打在你背上，你倒在生锈的甲板上，爬不起来。",
+          "机器落在你旁边。它身上传出一个声音，是十五年前录下的帝国话：“俘获敌人。等待运输。”它身上伸出两个铁环，扣住你的手腕，把你的胳膊拉到背后。然后它把铁爪放在你的肩膀上，把你按住。",
+          "“运输船即将到达。”那个声音说。什么也没有来。一分钟后，它又说了一遍。帝国军团十五年前就离开了这里，永远不会有运输船来。你想滚开，铁爪就把你按回甲板上。你想说话，那个声音就说：“俘虏，保持安静。”几个小时过去了，机器说了几百遍“运输船即将到达”，铁爪一直没有离开你的肩膀。它会一直把你按在甲板上，直到有人来把你带走。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614752
+    ],
+    "note": "Warrior of Light; the Keeper of the Lake, upper deck of the Agrius; magitek gunship",
+    "text": {
+      "en": {
+        "title": "The Shell That Did Not Fit",
+        "reason": "The gunship tried five times to load you into its cannon",
+        "background": [
+          "You are the Warrior of Light. You are climbing through the wreck of the Garlean flagship Agrius, which fell into Silvertear Lake fifteen years ago with the dragon Midgardsormr. You have passed the lower deck. On the upper deck, a magitek gunship still sits in its dock, and its cannons still turn toward anyone who comes near. You must get past it to reach the top of the wreck. If you lose, the way up stays closed."
+        ],
+        "defeat": [
+          "The gunship fires its cannons across the deck. The shells explode around you and throw you against a broken railing. A second volley knocks you flat. You lie on the deck and cannot lift your weapon.",
+          "A loading arm comes out of the gunship. It is made to pick up shells from the deck and push them into the cannon. Its sensor passes over you. “Shell found,” says the machine. The arm grips you around the waist and lifts you up to the cannon.",
+          "It pushes you head first into the loading chamber. Your shoulders do not fit. “Shell jammed,” says the machine. The arm pulls you out, turns you around and tries again feet first. Your hips stick in the opening. “Shell jammed.” It tries a third time, a fourth time and a fifth time. Each time it says the same words. Then the arm carries you to a box at the side of the dock. Rusted shells that never exploded lie in it. “Defective shell,” says the machine, and it drops you in among them. It loads a real shell and turns its cannons back toward the stairs."
+        ]
+      },
+      "ja": {
+        "title": "入らない砲弾",
+        "reason": "ガンシップはあなたを大砲に五回詰めようとし、不発弾の箱に捨てた",
+        "background": [
+          "あなたは光の戦士だ。十五年前、竜ミドガルズオルムといっしょに銀泪湖に落ちた帝国の旗艦アグリウスの残骸を、あなたは登っている。下の甲板はもう越えた。上の甲板では、魔導ガンシップが今も発着場に止まっていて、近づく者に大砲を向ける。残骸のてっぺんに行くには、ここを通らなければならない。負ければ、上への道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "ガンシップが甲板の向こうから大砲を撃つ。砲弾があなたのまわりで爆発し、あなたは壊れた手すりにたたきつけられる。二度目の砲撃で、あなたは甲板に倒れる。もう武器を持ち上げられない。",
+          "ガンシップから装填用の腕が出てくる。甲板の砲弾を拾い、大砲に押しこむための腕だ。センサーの光があなたの上を通る。「砲弾を発見」と機械が言う。腕はあなたの腰をつかみ、大砲の口まで持ち上げる。",
+          "腕はあなたを頭から装填口に押しこむ。肩が入らない。「砲弾詰まり」と機械が言う。腕はあなたを引き出し、向きを変えて、今度は足から押しこむ。腰が口に引っかかる。「砲弾詰まり」。三回目、四回目、五回目も同じだ。そのたびに機械は同じ言葉を言う。それから腕は、あなたを発着場のすみの箱まで運ぶ。中には、爆発しなかったさびた砲弾が入っている。「不良砲弾」と機械が言い、あなたをその中に落とす。そして本物の砲弾を詰め、大砲を階段のほうへ向け直す。"
+        ]
+      },
+      "de": {
+        "title": "Die Granate, die nicht passte",
+        "reason": "Das Kanonenschiff wollte dich fünfmal in seine Kanone laden",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du kletterst durch das Wrack des garleischen Flaggschiffs Agrius, das vor fünfzehn Jahren mit dem Drachen Midgardsormr in den Silbertränensee stürzte. Das untere Deck liegt hinter dir. Auf dem oberen Deck steht noch ein Magitek-Kanonenschiff in seinem Dock, und seine Kanonen drehen sich zu jedem, der näher kommt. Du musst daran vorbei, um die Spitze des Wracks zu erreichen. Wenn du verlierst, bleibt der Weg nach oben verschlossen."
+        ],
+        "defeat": [
+          "Das Kanonenschiff feuert über das Deck. Die Granaten explodieren um dich herum und werfen dich gegen ein zerbrochenes Geländer. Eine zweite Salve wirft dich zu Boden. Du liegst auf dem Deck und kannst deine Waffe nicht heben.",
+          "Ein Ladearm kommt aus dem Kanonenschiff. Er ist dafür gebaut, Granaten vom Deck aufzuheben und in die Kanone zu schieben. Sein Sensor gleitet über dich. „Granate gefunden“, sagt die Maschine. Der Arm packt dich um die Taille und hebt dich zur Kanone.",
+          "Er schiebt dich mit dem Kopf voran in die Ladekammer. Deine Schultern passen nicht hinein. „Granate klemmt“, sagt die Maschine. Der Arm zieht dich heraus, dreht dich um und versucht es mit den Füßen zuerst. Deine Hüften bleiben in der Öffnung stecken. „Granate klemmt.“ Er versucht es ein drittes, viertes und fünftes Mal. Jedes Mal sagt die Maschine dieselben Worte. Dann trägt der Arm dich zu einer Kiste am Rand des Docks. Darin liegen rostige Blindgänger. „Fehlerhafte Granate“, sagt die Maschine und lässt dich zwischen sie fallen. Sie lädt eine echte Granate und dreht die Kanonen wieder zur Treppe."
+        ]
+      },
+      "fr": {
+        "title": "L’obus qui n’entrait pas",
+        "reason": "Le vaisseau a tenté cinq fois de vous charger dans son canon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous montez dans l’épave du vaisseau amiral garlemaldais Agrius, tombé dans un lac il y a quinze ans avec le dragon Midgardsormr. Vous avez passé le pont inférieur. Sur le pont supérieur, un vaisseau magitek est encore à quai, et ses canons se tournent vers quiconque approche. Vous devez le passer pour atteindre le haut de l’épave. Si vous perdez, le chemin vers le haut reste fermé."
+        ],
+        "defeat": [
+          "Le vaisseau tire ses canons à travers le pont. Les obus explosent autour de vous et vous jettent contre une rambarde cassée. Une deuxième salve vous plaque au sol. Vous êtes étendue sur le pont et vous ne pouvez plus lever votre arme.",
+          "Un bras de chargement sort du vaisseau. Il sert à ramasser les obus sur le pont et à les pousser dans le canon. Son capteur passe sur vous. « Obus trouvé », dit la machine. Le bras vous saisit par la taille et vous soulève jusqu’au canon.",
+          "Il vous pousse la tête la première dans la chambre de chargement. Vos épaules n’entrent pas. « Obus coincé », dit la machine. Le bras vous retire, vous retourne et essaie par les pieds. Vos hanches restent bloquées dans l’ouverture. « Obus coincé. » Il essaie une troisième, une quatrième, une cinquième fois. Chaque fois, la machine dit les mêmes mots. Puis le bras vous porte jusqu’à une caisse au bord du quai. Des obus rouillés qui n’ont jamais explosé sont dedans. « Obus défectueux », dit la machine, et elle vous laisse tomber parmi eux. Elle charge un vrai obus et tourne de nouveau ses canons vers l’escalier."
+        ]
+      },
+      "zh": {
+        "title": "塞不进去的炮弹",
+        "reason": "炮艇想把你装进大炮里，试了五次，最后把你扔进了哑弹箱",
+        "background": [
+          "你是光之战士。十五年前，帝国旗舰阿格里俄斯号和巨龙尘世幻龙一起坠进了银泪湖，你正在它的残骸里往上爬。下层甲板已经过去了。上层甲板上，一艘魔导炮艇还停在船坞里，谁走近，它的大炮就转向谁。你要到残骸顶上去，就得从它这里过去。你要是输了，往上的路就一直关着。"
+        ],
+        "defeat": [
+          "炮艇从甲板那头开炮。炮弹在你身边爆炸，把你撞到一根断掉的栏杆上。第二轮炮击把你打倒在甲板上。你躺在那里，举不起武器。",
+          "炮艇里伸出一条装弹臂。这条机械臂是用来从甲板上捡起炮弹、塞进大炮的。它的探测光从你身上扫过。“发现炮弹。”机器说。机械臂抓住你的腰，把你举到大炮口。",
+          "它把你头朝前往装弹口里塞。你的肩膀塞不进去。“炮弹卡住。”机器说。机械臂把你拉出来，把你转过来，换成脚朝前再塞。你的胯卡在了口上。“炮弹卡住。”它试了第三次、第四次、第五次，每次都说同样的话。然后机械臂把你搬到船坞边上的一个箱子前。箱子里装着从来没有炸响的生锈炮弹。“不合格炮弹。”机器说，把你丢进它们中间。它装上一颗真炮弹，把大炮重新对准了楼梯。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483680
+    ],
+    "note": "Warrior of Light; the Keeper of the Lake, the top of the wreck; Midgardsormr",
+    "text": {
+      "en": {
+        "title": "Hatchling",
+        "reason": "Midgardsormr put you in a dragon nest like a hatchling",
+        "background": [
+          "You are the Warrior of Light. You have climbed through the whole wreck of the airship Agrius in Silvertear Lake, past its old machines. At the top, where the airship and the dead dragon are tangled together, the great dragon Midgardsormr appears to you. He is the oldest of all dragons. He wants to see if mortals are strong enough for what is coming. You must prove it to him. If you lose, he will judge all mortals weak."
+        ],
+        "defeat": [
+          "Midgardsormr fills the air with fire and light. His wings throw you across the top of the wreck. His tail strikes you down onto the twisted metal. You lie still. You cannot lift your arms.",
+          "He looks down at you for a long time. “You fight like a hatchling,” he says. “Then you shall rest like one.” Near the top of the wreck there is an old dragon nest. Broken eggshells from long ago lie in it. Midgardsormr picks you up by your cloak with two claws. He carries you over the nest and lays you down among the eggshells.",
+          "You try to climb over the edge. He pushes you back with the tip of one claw. “Not yet, little one.” You try again on the other side. He pushes you back again. He curls his long tail around the nest so that you cannot see out. Then he begins to hum a slow old song, the song that dragon mothers sing to their young. When you lift your head, he presses it down gently with his claw. “Sleep,” he says. “Come out when you have grown.” He lies down beside the nest and watches it."
+        ]
+      },
+      "ja": {
+        "title": "ひな竜",
+        "reason": "ミドガルズオルムはあなたを古い竜の巣に入れ、ひなのように外へ出さなかった",
+        "background": [
+          "あなたは光の戦士だ。あなたは銀泪湖に沈む飛空戦艦アグリウスの残骸を、古い機械を倒しながら登りきった。戦艦と竜の死体がからみ合うてっぺんで、竜ミドガルズオルムがあなたの前に現れる。すべての竜の中でもっとも古い竜だ。彼は、これから来るものに人間が耐えられるかどうかを見たいと言う。あなたはそれを示さなければならない。負ければ、彼は人間を弱いものと決めてしまう。"
+        ],
+        "defeat": [
+          "ミドガルズオルムは炎と光で空を満たす。翼の風があなたを残骸の上から吹き飛ばす。尾があなたをねじれた鉄の上にたたき落とす。あなたは動けない。腕も上がらない。",
+          "彼は長いあいだあなたを見下ろす。「おまえの戦い方はひなのようだ。ならば、ひなのように休むがいい」。残骸のてっぺん近くに、古い竜の巣がある。中には、ずっと昔に割れた卵のからが残っている。ミドガルズオルムは二本の爪であなたのマントをつまみ上げる。そして巣の上まで運び、卵のからの間にあなたを寝かせる。",
+          "あなたは巣のふちを越えようとする。彼は爪の先であなたを押し戻す。「まだだ、小さき者よ」。反対側から出ようとしても、また押し戻される。彼は長い尾で巣をぐるりと囲み、あなたから外が見えないようにする。それから、ゆっくりした古い歌を口ずさみはじめる。竜の母が子に歌う歌だ。あなたが頭を上げると、彼は爪でそっとその頭を押さえる。「眠れ。大きくなったら出てくるがいい」。彼は巣のそばに体を横たえ、巣を見張る。"
+        ]
+      },
+      "de": {
+        "title": "Das Drachenjunge",
+        "reason": "Midgardsormr legte dich wie ein Junges in ein Drachennest",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist durch das ganze Wrack der Agrius im Silbertränensee geklettert, vorbei an seinen alten Maschinen. Ganz oben, wo das Luftschiff und der tote Drache ineinander verkeilt sind, erscheint dir der große Drache Midgardsormr. Er ist der älteste aller Drachen. Er will sehen, ob die Sterblichen stark genug sind für das, was kommt. Du musst es ihm beweisen. Wenn du verlierst, wird er alle Sterblichen für schwach halten."
+        ],
+        "defeat": [
+          "Midgardsormr füllt die Luft mit Feuer und Licht. Seine Flügel schleudern dich über die Spitze des Wracks. Sein Schwanz schlägt dich auf das verbogene Metall. Du liegst still. Du kannst die Arme nicht heben.",
+          "Er sieht lange auf dich herab. „Du kämpfst wie ein Junges“, sagt er. „Dann sollst du auch ruhen wie eines.“ Nahe der Spitze liegt ein altes Drachennest. Darin liegen zerbrochene Eierschalen von vor langer Zeit. Midgardsormr hebt dich mit zwei Klauen an deinem Umhang hoch. Er trägt dich über das Nest und legt dich zwischen die Eierschalen.",
+          "Du versuchst, über den Rand zu klettern. Er schiebt dich mit der Spitze einer Klaue zurück. „Noch nicht, Kleine.“ Du versuchst es auf der anderen Seite. Er schiebt dich wieder zurück. Er legt seinen langen Schwanz um das Nest, sodass du nicht hinaussehen kannst. Dann summt er ein langsames altes Lied, das Lied, das Drachenmütter ihren Jungen singen. Wenn du den Kopf hebst, drückt er ihn mit der Klaue sanft nach unten. „Schlaf“, sagt er. „Komm heraus, wenn du groß bist.“ Er legt sich neben das Nest und bewacht es."
+        ]
+      },
+      "fr": {
+        "title": "Le petit dragon",
+        "reason": "Midgardsormr vous a mise dans un nid comme un petit dragon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé toute l’épave de l’Agrius, au milieu du lac, en passant ses vieilles machines. Tout en haut, là où le vaisseau et le dragon mort sont emmêlés, le grand dragon Midgardsormr vous apparaît. C’est le plus ancien de tous les dragons. Il veut voir si les mortels sont assez forts pour ce qui arrive. Vous devez le lui prouver. Si vous perdez, il jugera tous les mortels faibles."
+        ],
+        "defeat": [
+          "Midgardsormr remplit l’air de feu et de lumière. Ses ailes vous projettent au-dessus de l’épave. Sa queue vous abat sur le métal tordu. Vous restez immobile. Vous ne pouvez plus lever les bras.",
+          "Il vous regarde longtemps. « Tu te bats comme un petit, dit-il. Alors tu te reposeras comme un petit. » Près du sommet de l’épave se trouve un vieux nid de dragon. Des coquilles d’œufs cassées depuis longtemps y sont restées. Midgardsormr vous soulève par votre cape avec deux griffes. Il vous porte au-dessus du nid et vous couche parmi les coquilles.",
+          "Vous essayez de passer par-dessus le bord. Il vous repousse du bout d’une griffe. « Pas encore, petite. » Vous essayez de l’autre côté. Il vous repousse encore. Il enroule sa longue queue autour du nid, et vous ne voyez plus dehors. Puis il fredonne un vieux chant lent, le chant que les mères dragons chantent à leurs petits. Quand vous levez la tête, il la rabaisse doucement avec sa griffe. « Dors, dit-il. Tu sortiras quand tu auras grandi. » Il se couche à côté du nid et le surveille."
+        ]
+      },
+      "zh": {
+        "title": "雏龙",
+        "reason": "尘世幻龙把你放进一个旧龙巢，像对待雏龙一样不让你爬出来",
+        "background": [
+          "你是光之战士。你一路打倒旧机器，爬完了银泪湖里阿格里俄斯号的整座残骸。在战舰和死去的巨龙缠在一起的顶端，巨龙尘世幻龙出现在你面前。他是所有龙里最古老的一条。他想看看凡人是不是强大到能面对将要到来的东西。你必须向他证明。你要是输了，他就会认定凡人都很弱小。"
+        ],
+        "defeat": [
+          "尘世幻龙让空中充满了火焰和光。他的翅膀把你扫过残骸顶端，他的尾巴把你砸在扭曲的铁板上。你躺着不动，抬不起胳膊。",
+          "他低头看了你很久。“你打起仗来像一条雏龙，”他说，“那你就像雏龙一样休息吧。”残骸顶端附近有一个旧龙巢，里面还有很久以前破掉的蛋壳。尘世幻龙用两只爪子捏住你的披风，把你提起来，带到龙巢上方，把你放在蛋壳中间。",
+          "你想从巢边爬出去。他用一只爪尖把你推了回去。“还不行，小家伙。”你从另一边爬，他又把你推回去。他用长长的尾巴把龙巢围起来，你看不到外面了。然后他开始哼一首缓慢的古老歌曲，那是母龙唱给幼龙听的歌。你一抬头，他就用爪子轻轻把你的头按下去。“睡吧，”他说，“等你长大了再出来。”他在龙巢旁边趴下，看守着它。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483678
+    ],
+    "note": "Warrior of Light; the Wanderer's Palace, deepest hall; Manxome Molaa Ja Ja, tonberry leader",
+    "text": {
+      "en": {
+        "title": "The Book of Grudges",
+        "reason": "You had to say sorry to every tonberry you killed, one by one",
+        "background": [
+          "You are the Warrior of Light. Deep in the wilds of La Noscea stands the Wanderer's Palace, an old temple where small creatures called tonberries live. Each tonberry carries a lantern and a knife. They have armed themselves and plan to attack the villages outside. You go in to stop them. You have fought through to the deepest hall. There their leader, Manxome Molaa Ja Ja, waits with his lantern raised. If you lose, the tonberries march out."
+        ],
+        "defeat": [
+          "Molaa Ja Ja walks toward you slowly and never stops. His lantern burns your eyes. He calls the ghosts of every tonberry you killed on the way in, and they strike you together. His knife cuts your leg. You fall on the cold stone.",
+          "Tonberries never forget a killing. Molaa Ja Ja opens a thick book with a green cover. “Every one you killed is written here,” he says. “You will say sorry to each of them.” The other tonberries come and sit in a circle around you with their lanterns.",
+          "He reads the first name. “Pukka Ja.” You do not answer. He presses the tip of his knife on the back of your hand. “Say it.” You say, “I am sorry, Pukka Ja.” He reads the next name, and the next. If your voice is too quiet, the knife presses again and he makes you repeat it. There are forty-three names. Your voice grows hoarse. When you reach the last one, Molaa Ja Ja turns the page. “These are the ones your friends killed,” he says. He reads the first name of the new page. The tonberries settle down to listen."
+        ]
+      },
+      "ja": {
+        "title": "恨みの帳面",
+        "reason": "モラージャジャはあなたが倒したトンベリの名を読み上げ、一人ずつ謝らせた",
+        "background": [
+          "あなたは光の戦士だ。ラノシアの奥地に、ワンダラーパレスという古い神殿がある。トンベリという小さな魔物が住んでいる場所だ。トンベリはみな、ランタンと包丁を持っている。彼らは武器をそろえ、外の村を襲おうとしている。あなたはそれを止めるために中に入る。あなたは一番奥の大広間まで戦い抜いた。そこでは、トンベリの頭、光鱗のモラージャジャがランタンをかかげて待っている。負ければ、トンベリたちは村へ向かう。"
+        ],
+        "defeat": [
+          "モラージャジャはゆっくりと、止まらずに近づいてくる。ランタンの光があなたの目を焼く。彼は、あなたが道中で倒したトンベリたちの霊を呼び、霊たちがいっせいにあなたを打つ。包丁があなたの足を切る。あなたは冷たい石の上に倒れる。",
+          "トンベリは殺された仲間のことを決して忘れない。モラージャジャは、緑の表紙の厚い帳面を開く。「おまえが殺した者は、みなここに書いてある。一人ずつ謝ってもらう」。ほかのトンベリたちが集まり、ランタンを持ってあなたのまわりに輪になって座る。",
+          "彼は最初の名前を読む。「プッカジャ」。あなたは答えない。彼は包丁の先をあなたの手の甲に当てる。「言え」。あなたは言う。「ごめんなさい、プッカジャ」。彼は次の名前を読み、また次の名前を読む。声が小さいと包丁がまた当たり、言い直させられる。名前は四十三ある。あなたの声はかすれていく。最後の名前まで言い終わると、モラージャジャは帳面をめくる。「こちらは、おまえの仲間が殺した者たちだ」。彼は新しいページの最初の名前を読む。トンベリたちは座り直し、耳をすます。"
+        ]
+      },
+      "de": {
+        "title": "Das Buch des Grolls",
+        "reason": "Du musstest dich bei jedem getöteten Tonberry entschuldigen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Tief in der Wildnis von La Noscea steht der Palast des Wanderers, ein alter Tempel, in dem kleine Wesen namens Tonberrys leben. Jeder Tonberry trägt eine Laterne und ein Messer. Sie haben sich bewaffnet und wollen die Dörfer draußen angreifen. Du gehst hinein, um sie aufzuhalten. Du hast dich bis in die tiefste Halle gekämpft. Dort wartet ihr Anführer Molaa Ja Ja mit erhobener Laterne. Wenn du verlierst, ziehen die Tonberrys los."
+        ],
+        "defeat": [
+          "Molaa Ja Ja geht langsam auf dich zu und bleibt nie stehen. Seine Laterne brennt dir in den Augen. Er ruft die Geister aller Tonberrys, die du auf dem Weg getötet hast, und sie schlagen dich gemeinsam. Sein Messer schneidet dein Bein. Du fällst auf den kalten Stein.",
+          "Tonberrys vergessen nie einen Toten. Molaa Ja Ja schlägt ein dickes Buch mit grünem Einband auf. „Jeder, den du getötet hast, steht hier“, sagt er. „Du wirst dich bei jedem entschuldigen.“ Die anderen Tonberrys kommen und setzen sich mit ihren Laternen im Kreis um dich.",
+          "Er liest den ersten Namen. „Pukka Ja.“ Du antwortest nicht. Er drückt die Messerspitze auf deinen Handrücken. „Sag es.“ Du sagst: „Es tut mir leid, Pukka Ja.“ Er liest den nächsten Namen und den nächsten. Ist deine Stimme zu leise, drückt das Messer wieder, und du musst es wiederholen. Es sind dreiundvierzig Namen. Deine Stimme wird heiser. Als du beim letzten bist, blättert Molaa Ja Ja um. „Das sind die, die deine Freunde getötet haben“, sagt er. Er liest den ersten Namen der neuen Seite. Die Tonberrys machen es sich bequem und hören zu."
+        ]
+      },
+      "fr": {
+        "title": "Le livre des rancunes",
+        "reason": "Vous avez dû vous excuser auprès de chaque Tomberry tué",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Au fond des terres sauvages de Noscea se dresse le Palais du Vagabond, un vieux temple où vivent de petites créatures appelées Tomberrys. Chaque Tomberry porte une lanterne et un couteau. Ils se sont armés et veulent attaquer les villages voisins. Vous entrez pour les arrêter. Vous avez combattu jusqu’à la salle la plus profonde. Là, leur chef Molaa Ja Ja attend, la lanterne levée. Si vous perdez, les Tomberrys sortiront."
+        ],
+        "defeat": [
+          "Molaa Ja Ja marche vers vous lentement et ne s’arrête jamais. Sa lanterne vous brûle les yeux. Il appelle les fantômes de tous les Tomberrys que vous avez tués en chemin, et ils vous frappent ensemble. Son couteau vous entaille la jambe. Vous tombez sur la pierre froide.",
+          "Les Tomberrys n’oublient jamais un mort. Molaa Ja Ja ouvre un gros livre à couverture verte. « Tous ceux que tu as tués sont écrits ici, dit-il. Tu vas t’excuser auprès de chacun. » Les autres Tomberrys viennent s’asseoir en cercle autour de vous avec leurs lanternes.",
+          "Il lit le premier nom. « Pukka Ja. » Vous ne répondez pas. Il pose la pointe de son couteau sur le dos de votre main. « Dis-le. » Vous dites : « Pardon, Pukka Ja. » Il lit le nom suivant, puis le suivant. Si votre voix est trop faible, le couteau appuie de nouveau et vous devez répéter. Il y a quarante-trois noms. Votre voix devient rauque. Quand vous arrivez au dernier, Molaa Ja Ja tourne la page. « Voici ceux que tes amis ont tués », dit-il. Il lit le premier nom de la nouvelle page. Les Tomberrys s’installent pour écouter."
+        ]
+      },
+      "zh": {
+        "title": "记仇的本子",
+        "reason": "莫拉加加念出你杀死的每一个冬贝利的名字，让你一个一个道歉",
+        "background": [
+          "你是光之战士。拉诺西亚的荒野深处有一座古神殿，叫放浪神古神殿，里面住着一种叫冬贝利的小魔物。每个冬贝利都提着一盏灯笼，拿着一把菜刀。他们拿起了武器，打算去袭击外面的村子。你进去阻止他们。你一路打到了最深处的大厅，冬贝利的首领光鳞兄弟莫拉加加举着灯笼在那里等着你。你要是输了，冬贝利就会出发。"
+        ],
+        "defeat": [
+          "莫拉加加慢慢地朝你走过来，一步也不停。他的灯笼刺得你睁不开眼。他叫来你一路上杀死的冬贝利的鬼魂，鬼魂们一起打你。他的刀划破了你的腿。你倒在冰冷的石头上。",
+          "冬贝利从来不忘记被杀的同伴。莫拉加加打开一本绿色封面的厚本子。“你杀的每一个都写在这里，”他说，“你要向他们一个一个道歉。”其他冬贝利走过来，提着灯笼围着你坐成一圈。",
+          "他念出第一个名字：“普卡加。”你没有回答。他把刀尖按在你的手背上。“说。”你说：“对不起，普卡加。”他念下一个名字，又念下一个。你的声音太小，刀尖就再按一下，让你重说。一共有四十三个名字。你的嗓子哑了。你说完最后一个，莫拉加加翻了一页。“这一页是你的同伴杀的，”他说。他念出新一页的第一个名字。冬贝利们坐好，听着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549214
+    ],
+    "note": "Warrior of Light; the Wanderer's Palace, middle of the temple; Frumious Koheel Ja, tonberry with a broken horn",
+    "text": {
+      "en": {
+        "title": "The Speaker’s Step",
+        "reason": "Koheel Ja stood on your back to give a speech to his tribe",
+        "background": [
+          "You are the Warrior of Light. You have just entered the Wanderer's Palace, the old temple where the tonberries live. The tonberries here are getting ready to march on the villages of La Noscea. In a hall with high windows, Frumious Koheel Ja, a tonberry with a broken horn, stands among his warriors. He is the shortest of them all. If you lose, he leads them out."
+        ],
+        "defeat": [
+          "Koheel Ja's warriors surround you, and their knives come from every side. He swings his lantern and the light knocks you down. His knife stabs your shoulder. You fall on your hands and cannot rise.",
+          "The hall fills with tonberries who have come to see. Koheel Ja wants to speak to them, but he is too short, and the ones in the back cannot see him. He looks at you. “Kneel,” he says. Two tonberries push you onto your hands and knees. Koheel Ja climbs onto your back and stands there.",
+          "Now everyone can see him. He raises his lantern and begins a long speech about the march to the villages. When your arms shake and your back sinks, he kicks your side with his heel. “Hold still, step.” You hold still. The tonberries cheer at each line. When he wants to point at the windows, he walks to your shoulders. When he wants to point at the door, he walks back to your hips. The speech goes on until the windows grow dark. Then he gives the order to march, still standing on your back."
+        ]
+      },
+      "ja": {
+        "title": "演台",
+        "reason": "コヘージャはあなたをひざまずかせ、その背中に立って一族に演説した",
+        "background": [
+          "あなたは光の戦士だ。あなたはトンベリの住む古い神殿、ワンダラーパレスに入ったところだ。ここのトンベリたちは、ラノシアの村へ攻めこむ準備をしている。高い窓のある広間に、角が折れたトンベリ、角折のコヘージャが兵たちと立っている。彼は一族のだれよりも背が低い。負ければ、彼が兵を率いて外へ出る。"
+        ],
+        "defeat": [
+          "コヘージャの兵たちがあなたを囲み、四方から包丁が来る。彼がランタンを振ると、その光があなたを打ち倒す。包丁があなたの肩に刺さる。あなたは両手をついて倒れ、起き上がれない。",
+          "見物に来たトンベリたちで広間がいっぱいになる。コヘージャは彼らに話をしたいが、背が低すぎて、後ろの者たちからは見えない。彼はあなたを見る。「ひざまずけ」。二人のトンベリがあなたを押して、四つんばいにさせる。コヘージャはあなたの背中によじ登り、その上に立つ。",
+          "これでだれからも彼が見える。彼はランタンをかかげ、村への進軍について長い演説を始める。あなたの腕がふるえ、背中が下がると、彼はかかとであなたの脇腹をける。「動くな、台」。あなたは動かずにいる。トンベリたちは一言ごとに歓声を上げる。窓を指さしたいとき、彼はあなたの肩のほうへ歩く。扉を指さしたいときは、腰のほうへ戻る。窓が暗くなるまで演説は続く。それから彼は、あなたの背中に立ったまま、進軍の命令を出す。"
+        ]
+      },
+      "de": {
+        "title": "Das Rednerpult",
+        "reason": "Koheel Ja stand auf deinem Rücken und hielt eine Rede",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast gerade den Palast des Wanderers betreten, den alten Tempel, in dem die Tonberrys leben. Die Tonberrys hier machen sich bereit, gegen die Dörfer von La Noscea zu ziehen. In einer Halle mit hohen Fenstern steht Koheel Ja, ein Tonberry mit abgebrochenem Horn, unter seinen Kriegern. Er ist der kleinste von allen. Wenn du verlierst, führt er sie hinaus."
+        ],
+        "defeat": [
+          "Koheel Jas Krieger umringen dich, und ihre Messer kommen von allen Seiten. Er schwingt seine Laterne, und das Licht wirft dich um. Sein Messer sticht in deine Schulter. Du fällst auf die Hände und kommst nicht mehr hoch.",
+          "Die Halle füllt sich mit Tonberrys, die zusehen wollen. Koheel Ja will zu ihnen sprechen, aber er ist zu klein, und die hinteren sehen ihn nicht. Er sieht dich an. „Knie“, sagt er. Zwei Tonberrys drücken dich auf Hände und Knie. Koheel Ja klettert auf deinen Rücken und stellt sich darauf.",
+          "Jetzt sehen ihn alle. Er hebt seine Laterne und beginnt eine lange Rede über den Marsch zu den Dörfern. Wenn deine Arme zittern und dein Rücken einsinkt, tritt er dir mit der Ferse in die Seite. „Stillhalten, Pult.“ Du hältst still. Die Tonberrys jubeln bei jedem Satz. Will er auf die Fenster zeigen, geht er zu deinen Schultern. Will er auf die Tür zeigen, geht er zurück zu deinen Hüften. Die Rede dauert, bis die Fenster dunkel werden. Dann gibt er den Befehl zum Abmarsch, noch immer auf deinem Rücken stehend."
+        ]
+      },
+      "fr": {
+        "title": "L’estrade",
+        "reason": "Koheel Ja a fait un discours debout sur votre dos",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous venez d’entrer dans le Palais du Vagabond, le vieux temple où vivent les Tomberrys. Les Tomberrys d’ici se préparent à marcher sur les villages de Noscea. Dans une salle aux hautes fenêtres, Koheel Ja, un Tomberry à la corne cassée, se tient parmi ses guerriers. C’est le plus petit de tous. Si vous perdez, il les mènera dehors."
+        ],
+        "defeat": [
+          "Les guerriers de Koheel Ja vous entourent, et leurs couteaux viennent de tous les côtés. Il balance sa lanterne, et la lumière vous renverse. Son couteau vous perce l’épaule. Vous tombez sur les mains et vous ne pouvez plus vous relever.",
+          "La salle se remplit de Tomberrys venus regarder. Koheel Ja veut leur parler, mais il est trop petit, et ceux du fond ne le voient pas. Il vous regarde. « À genoux », dit-il. Deux Tomberrys vous poussent à quatre pattes. Koheel Ja grimpe sur votre dos et s’y tient debout.",
+          "Maintenant, tout le monde le voit. Il lève sa lanterne et commence un long discours sur la marche vers les villages. Quand vos bras tremblent et que votre dos s’affaisse, il vous donne un coup de talon dans le flanc. « Ne bouge pas, estrade. » Vous ne bougez pas. Les Tomberrys applaudissent à chaque phrase. Quand il veut montrer les fenêtres, il marche vers vos épaules. Quand il veut montrer la porte, il revient vers vos hanches. Le discours dure jusqu’à ce que les fenêtres s’assombrissent. Puis il donne l’ordre de marcher, toujours debout sur votre dos."
+        ]
+      },
+      "zh": {
+        "title": "讲台",
+        "reason": "寇黑加让你跪趴在地上，站在你背上向族人发表演讲",
+        "background": [
+          "你是光之战士。你刚刚走进放浪神古神殿，那是冬贝利住的古神殿。这里的冬贝利正在准备进攻拉诺西亚的村子。在一座有高窗的大厅里，一个角断了的冬贝利，折角骑士寇黑加，站在他的战士中间。他是族里个子最矮的一个。你要是输了，他就会带着战士们出发。"
+        ],
+        "defeat": [
+          "寇黑加的战士们围住你，菜刀从四面八方砍过来。他挥动灯笼，那道光把你打倒。他的刀刺进了你的肩膀。你两手撑在地上，起不来了。",
+          "来看热闹的冬贝利挤满了大厅。寇黑加想对他们讲话，可是他太矮了，后面的冬贝利看不见他。他看了看你。“跪下。”他说。两个冬贝利把你按成两手两膝撑地的样子。寇黑加爬上你的背，站在上面。",
+          "现在大家都看得见他了。他举起灯笼，开始讲一篇很长的话，讲怎么去进攻村子。你的胳膊发抖、背往下塌的时候，他就用脚后跟踢你的腰。“别动，讲台。”你不敢动。冬贝利们每听一句就欢呼一次。他想指窗户，就走到你的肩膀那头；想指大门，就走回你的腰那头。他一直讲到窗外天黑。然后他站在你的背上，下令出发。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614750
+    ],
+    "note": "Warrior of Light; the Wanderer's Palace, a flooded hall; Slithy Zolool Ja, wet-skinned tonberry mage",
+    "text": {
+      "en": {
+        "title": "The Towel",
+        "reason": "Zolool Ja dried himself on your hair, then used you as a mop",
+        "background": [
+          "You are the Warrior of Light. You have beaten Koheel Ja and gone deeper into the Wanderer's Palace. In a flooded hall, the tonberry mage Slithy Zolool Ja gives orders for the attack on the villages of La Noscea. His skin is always wet and slimy, and he must keep it that way. Water drips from him everywhere he walks. If you lose, nothing stops the tonberries from marching."
+        ],
+        "defeat": [
+          "Zolool Ja casts spells of water and ice. A wave of cold water knocks you off your feet. Ice closes over your boots. His knife cuts across your arm. You fall in a puddle and cannot get up.",
+          "Zolool Ja walks over to you. Slime drips from his arms and his face. He picks up the end of your cloak and wipes his face with it. Then he wipes his arms. He lifts a handful of your hair and rubs the back of his neck with it. “Soft,” he says. “Better than moss.” He dries every part of himself, slowly, until your cloak and hair are full of slime.",
+          "He looks at the floor. Puddles of slime lie wherever he has walked. “Now the floor,” he says. Two tonberries take you by the ankles. They pull you across the hall on your back, through every puddle, from one wall to the other. Then they turn and pull you back. Zolool Ja points to places they have missed. They pull you over those too. When the floor is clean, he sends them to fetch a bucket of water. He wets his skin again and walks across the hall, leaving new puddles. The tonberries take your ankles again."
+        ]
+      },
+      "ja": {
+        "title": "手ぬぐい",
+        "reason": "ゾルージャはあなたのマントと髪でぬれた肌をふき、あなたを床のモップにした",
+        "background": [
+          "あなたは光の戦士だ。あなたはコヘージャを倒し、ワンダラーパレスのさらに奥へ進んだ。水びたしの広間で、トンベリの魔道士、濡肌のゾルージャが、ラノシアの村への攻撃の命令を出している。彼の肌はいつもぬれていて、ぬるぬるしている。そうしておかなければならないのだ。彼が歩く所には、どこにでもしずくが落ちる。負ければ、トンベリの進軍を止める者はいない。"
+        ],
+        "defeat": [
+          "ゾルージャは水と氷の魔法を使う。冷たい水の波があなたの足をすくう。氷があなたのブーツを閉じこめる。彼の包丁があなたの腕を切る。あなたは水たまりに倒れ、起き上がれない。",
+          "ゾルージャがあなたのそばに来る。腕からも顔からも、ぬめりがしたたっている。彼はあなたのマントのはしを拾い、それで顔をふく。次に腕をふく。あなたの髪をひとつかみ持ち上げ、それで首の後ろをこする。「やわらかい。こけよりいい」。彼はゆっくりと、体のすみずみまでふいていく。あなたのマントと髪は、ぬめりでいっぱいになる。",
+          "彼は床を見る。彼が歩いた所には、ぬめりの水たまりができている。「次は床だ」。二人のトンベリがあなたの足首をつかむ。彼らはあなたをあおむけのまま広間の床の上で引きずる。水たまりを一つ残らず通り、壁から壁まで。そして向きを変え、また引きずって戻る。ゾルージャはふき残した場所を指さす。彼らはそこにもあなたを通す。床がきれいになると、彼は水をくんでこさせる。彼は肌をぬらし直し、広間を横切って歩く。新しい水たまりができる。トンベリたちはまたあなたの足首をつかむ。"
+        ]
+      },
+      "de": {
+        "title": "Das Handtuch",
+        "reason": "Zolool Ja trocknete sich an dir ab und nahm dich als Mopp",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast Koheel Ja besiegt und bist tiefer in den Palast des Wanderers gegangen. In einer überfluteten Halle gibt der Tonberry-Magier Zolool Ja Befehle für den Angriff auf die Dörfer von La Noscea. Seine Haut ist immer nass und schleimig, und sie muss es bleiben. Wo er geht, tropft Wasser von ihm. Wenn du verlierst, hält niemand den Marsch der Tonberrys auf."
+        ],
+        "defeat": [
+          "Zolool Ja wirkt Zauber aus Wasser und Eis. Eine Welle kalten Wassers reißt dich von den Füßen. Eis schließt sich um deine Stiefel. Sein Messer schneidet über deinen Arm. Du fällst in eine Pfütze und kommst nicht hoch.",
+          "Zolool Ja kommt zu dir. Schleim tropft von seinen Armen und seinem Gesicht. Er nimmt das Ende deines Umhangs und wischt sich damit das Gesicht ab. Dann die Arme. Er hebt eine Handvoll deines Haars und reibt sich damit den Nacken. „Weich“, sagt er. „Besser als Moos.“ Er trocknet sich langsam überall ab, bis dein Umhang und dein Haar voller Schleim sind.",
+          "Er sieht auf den Boden. Überall, wo er gegangen ist, liegen Schleimpfützen. „Jetzt der Boden“, sagt er. Zwei Tonberrys packen dich an den Knöcheln. Sie ziehen dich auf dem Rücken durch die Halle, durch jede Pfütze, von einer Wand zur anderen. Dann drehen sie um und ziehen dich zurück. Zolool Ja zeigt auf Stellen, die sie vergessen haben. Sie ziehen dich auch darüber. Als der Boden sauber ist, schickt er sie nach einem Eimer Wasser. Er macht seine Haut wieder nass und geht durch die Halle. Neue Pfützen entstehen. Die Tonberrys packen wieder deine Knöchel."
+        ]
+      },
+      "fr": {
+        "title": "La serviette",
+        "reason": "Zolool Ja s’est essuyé sur vous, puis vous a prise pour serpillière",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu Koheel Ja et vous êtes allée plus loin dans le Palais du Vagabond. Dans une salle inondée, le mage tomberry Zolool Ja donne des ordres pour l’attaque des villages de Noscea. Sa peau est toujours mouillée et gluante, et elle doit le rester. De l’eau tombe de lui partout où il marche. Si vous perdez, rien n’arrêtera la marche des Tomberrys."
+        ],
+        "defeat": [
+          "Zolool Ja lance des sorts d’eau et de glace. Une vague d’eau froide vous fait tomber. La glace se referme sur vos bottes. Son couteau vous entaille le bras. Vous tombez dans une flaque et vous ne pouvez plus vous relever.",
+          "Zolool Ja s’approche de vous. Une matière gluante coule de ses bras et de son visage. Il prend le bout de votre cape et s’essuie le visage avec. Puis les bras. Il soulève une poignée de vos cheveux et se frotte la nuque avec. « Doux, dit-il. Mieux que la mousse. » Il s’essuie partout, lentement, jusqu’à ce que votre cape et vos cheveux soient pleins de bave.",
+          "Il regarde le sol. Des flaques gluantes sont partout où il a marché. « Maintenant, le sol », dit-il. Deux Tomberrys vous prennent par les chevilles. Ils vous tirent sur le dos à travers la salle, dans chaque flaque, d’un mur à l’autre. Puis ils font demi-tour et vous tirent dans l’autre sens. Zolool Ja montre les endroits oubliés. Ils vous font passer dessus aussi. Quand le sol est propre, il les envoie chercher un seau d’eau. Il mouille de nouveau sa peau et traverse la salle. De nouvelles flaques apparaissent. Les Tomberrys reprennent vos chevilles."
+        ]
+      },
+      "zh": {
+        "title": "擦布",
+        "reason": "佐尔加用你的披风和头发擦干自己湿滑的皮肤，然后拿你当拖把拖地",
+        "background": [
+          "你是光之战士。你打倒了寇黑加，往放浪神古神殿深处走去。在一座积满水的大厅里，冬贝利的魔法师湿皮妖师佐尔加正在下达进攻拉诺西亚村子的命令。他的皮肤一直湿漉漉、黏糊糊的，必须一直这样。他走到哪里，水就滴到哪里。你要是输了，就没有人能阻止冬贝利出发了。"
+        ],
+        "defeat": [
+          "佐尔加放出水和冰的魔法。一道冰冷的水浪把你冲倒，冰把你的靴子冻住了。他的刀划过你的胳膊。你倒在一滩水里，起不来了。",
+          "佐尔加走到你身边。黏液从他的胳膊和脸上往下滴。他捡起你披风的一角，擦了擦脸，又擦了擦胳膊。他抓起一把你的头发，用它擦自己的后脖子。“软的，”他说，“比青苔好用。”他慢慢地把全身都擦了一遍，你的披风和头发上沾满了黏液。",
+          "他低头看看地板。他走过的地方都留下了一滩滩黏液。“现在擦地。”他说。两个冬贝利抓住你的脚踝，让你仰面躺着，把你从大厅一头拖到另一头，每一滩黏液都拖过去。然后他们转过身，再把你拖回来。佐尔加指出没擦到的地方，他们就把你再拖过去。地板干净了，他叫他们去打一桶水来。他把皮肤重新弄湿，从大厅里走过去，地上又出现了新的水滩。冬贝利们又抓起了你的脚踝。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483677
+    ],
+    "note": "Warrior of Light; Amdapor Keep, the deepest courtyard; Ferdiad, voidsent jester",
+    "text": {
+      "en": {
+        "title": "The New Jester",
+        "reason": "Ferdiad put his belled hat on you and showed you to the demons",
+        "background": [
+          "You are the Warrior of Light. Amdapor Keep is the ruin of an ancient city, and long ago its people sealed demons from the void beneath it. The seal has broken again, and the demons are coming up into the ruins. You go in to drive them back. You have fought through to the deepest courtyard, right above the broken seal. There the demon Ferdiad waits. He dresses like a court jester and fights with tricks. If you lose, the demons spread beyond the ruins."
+        ],
+        "defeat": [
+          "Ferdiad throws spinning blades and laughs. He vanishes and appears behind you. A blade cuts your back, and a burst of dark fire knocks you down onto the courtyard stones. You cannot rise.",
+          "The other demons come out of the shadows to watch. Ferdiad bows to them. “The hero of Eorzea, ladies and gentlemen!” He takes off his jester's hat, with little bells on its points, and pushes it down onto your head. Then he dips his finger in ash and paints a wide smile on your face, from one cheek to the other.",
+          "He grabs the back of your collar and sits you up so that the demons can see you. He shakes your head from side to side. The bells ring. The demons laugh. “Say something funny,” he tells you. You say nothing. He shakes your head again, and the bells ring again, and the demons laugh again. He does it until they stop laughing at it. Then he lets go, and you fall over on your side with the hat still on. Ferdiad walks off without a hat, whistling. The demons step around you on their way out of the ruins."
+        ]
+      },
+      "ja": {
+        "title": "新しい道化",
+        "reason": "フェルディアは鈴のついた帽子をあなたにかぶせ、顔に笑みを描いて妖異に見せた",
+        "background": [
+          "あなたは光の戦士だ。古城アムダプールは古い都の廃墟で、昔の人々は妖異をその下に封じた。その封印がまた破れ、妖異たちが廃墟にはい上がってきている。あなたは彼らを押し返すために中に入る。あなたは破れた封印の真上にある、一番奥の中庭まで戦い抜いた。そこでは、妖異フェルディアが待っている。彼は宮廷の道化のような服を着て、手品のような技で戦う。負ければ、妖異は廃墟の外へ広がる。"
+        ],
+        "defeat": [
+          "フェルディアは回る刃を投げながら笑う。彼は消えて、あなたの後ろに現れる。刃があなたの背中を切り、黒い炎があなたを中庭の石畳に打ち倒す。あなたは起き上がれない。",
+          "ほかの妖異たちが影から出てきて見物する。フェルディアは彼らにおじぎをする。「皆さま、エオルゼアの英雄でございます！」。彼は先に小さな鈴のついた道化の帽子を脱ぎ、あなたの頭に押しこむ。それから指を灰につけ、あなたの顔に、片方のほおからもう片方のほおまで、大きな笑みを描く。",
+          "彼はあなたのえりの後ろをつかんで座らせ、妖異たちから見えるようにする。彼があなたの頭を左右に振る。鈴が鳴る。妖異たちが笑う。「何かおもしろいことを言え」。あなたは何も言わない。彼はまたあなたの頭を振る。鈴が鳴り、妖異たちがまた笑う。彼は妖異たちが笑わなくなるまでそれを続ける。それから手を離す。あなたは帽子をかぶったまま横に倒れる。フェルディアは帽子なしで、口笛を吹きながら去っていく。妖異たちはあなたをよけて、廃墟の外へ出ていく。"
+        ]
+      },
+      "de": {
+        "title": "Die neue Närrin",
+        "reason": "Ferdiad setzte dir seine Schellenkappe auf und zeigte dich herum",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Die Ruinen von Amdapor sind die Reste einer uralten Stadt, und ihre Bewohner haben einst Dämonen aus der Leere darunter versiegelt. Das Siegel ist wieder gebrochen, und die Dämonen steigen in die Ruinen hinauf. Du gehst hinein, um sie zurückzudrängen. Du hast dich bis in den innersten Hof gekämpft, direkt über dem gebrochenen Siegel. Dort wartet der Dämon Ferdiad. Er kleidet sich wie ein Hofnarr und kämpft mit Tricks. Wenn du verlierst, breiten sich die Dämonen über die Ruinen hinaus aus."
+        ],
+        "defeat": [
+          "Ferdiad wirft wirbelnde Klingen und lacht. Er verschwindet und erscheint hinter dir. Eine Klinge schneidet deinen Rücken, und ein Stoß dunklen Feuers wirft dich auf die Steine des Hofes. Du kommst nicht hoch.",
+          "Die anderen Dämonen kommen aus den Schatten, um zuzusehen. Ferdiad verbeugt sich vor ihnen. „Meine Damen und Herren, die Heldin von Eorzea!“ Er nimmt seine Narrenkappe mit den kleinen Schellen ab und drückt sie dir auf den Kopf. Dann taucht er den Finger in Asche und malt dir ein breites Lächeln ins Gesicht, von einer Wange zur anderen.",
+          "Er packt dich hinten am Kragen und setzt dich auf, damit die Dämonen dich sehen. Er schüttelt deinen Kopf hin und her. Die Schellen klingeln. Die Dämonen lachen. „Bring sie zum Lachen“, sagt er. Du sagst nichts. Er schüttelt wieder deinen Kopf, die Schellen klingeln, und die Dämonen lachen wieder. Er macht weiter, bis sie nicht mehr lachen. Dann lässt er los, und du kippst mit der Kappe auf dem Kopf zur Seite. Ferdiad geht ohne Kappe davon und pfeift. Die Dämonen steigen über dich hinweg auf ihrem Weg aus den Ruinen."
+        ]
+      },
+      "fr": {
+        "title": "La nouvelle bouffonne",
+        "reason": "Ferdiad vous a mis son bonnet à grelots et vous a montrée aux démons",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Le Château d’Amdapor est la ruine d’une cité très ancienne, et ses habitants ont scellé autrefois des démons du Néant sous ses murs. Le sceau s’est brisé de nouveau, et les démons remontent dans les ruines. Vous entrez pour les repousser. Vous avez combattu jusqu’à la cour la plus profonde, juste au-dessus du sceau brisé. Là attend le démon Ferdiad. Il s’habille comme un bouffon de cour et se bat avec des tours. Si vous perdez, les démons se répandront hors des ruines."
+        ],
+        "defeat": [
+          "Ferdiad lance des lames qui tournent et il rit. Il disparaît et réapparaît derrière vous. Une lame vous entaille le dos, et un jet de feu noir vous jette sur les pierres de la cour. Vous ne pouvez plus vous relever.",
+          "Les autres démons sortent de l’ombre pour regarder. Ferdiad s’incline devant eux. « Mesdames et messieurs, l’héroïne d’Éorzéa ! » Il retire son bonnet de bouffon aux petits grelots et vous l’enfonce sur la tête. Puis il trempe son doigt dans la cendre et vous peint un grand sourire, d’une joue à l’autre.",
+          "Il vous prend par le col et vous assoit pour que les démons vous voient. Il secoue votre tête de droite à gauche. Les grelots sonnent. Les démons rient. « Dis quelque chose de drôle », dit-il. Vous ne dites rien. Il secoue encore votre tête, les grelots sonnent, et les démons rient encore. Il continue jusqu’à ce qu’ils ne rient plus. Puis il vous lâche, et vous tombez sur le côté avec le bonnet sur la tête. Ferdiad s’en va sans bonnet en sifflant. Les démons passent à côté de vous pour sortir des ruines."
+        ]
+      },
+      "zh": {
+        "title": "新来的小丑",
+        "reason": "弗迪亚把他挂铃铛的帽子戴在你头上，在你脸上画了笑脸，拿你给妖异们看",
+        "background": [
+          "你是光之战士。无限城古堡是一座古代城市的废墟，很久以前，城里的人把妖异封印在了它的下面。现在封印又破了，妖异正往废墟里爬上来。你进去要把它们打回去。你一路打到了最深处的院子，破掉的封印就在它下面。妖异弗迪亚在那里等着。他穿得像宫廷里的小丑，打起仗来全靠花招。你要是输了，妖异就会跑出废墟。"
+        ],
+        "defeat": [
+          "弗迪亚一边笑，一边扔出旋转的刀刃。他突然消失，又出现在你背后。一把刀划破了你的背，一团黑火把你打倒在院子的石板上。你起不来了。",
+          "其他妖异从阴影里走出来看。弗迪亚向它们鞠了一躬。“各位，这位就是艾欧泽亚的英雄！”他摘下自己那顶尖上挂着小铃铛的小丑帽，压在你头上。然后他用手指蘸了灰，在你脸上画了一个大大的笑，从一边脸颊画到另一边。",
+          "他抓住你的后领，让你坐起来，好让妖异们看见你。他把你的头左右摇晃，铃铛响了，妖异们笑了。“说点好笑的。”他说。你什么也没说。他又摇你的头，铃铛又响，妖异们又笑。他一直摇到妖异们不再笑为止。然后他松开手，你戴着帽子倒向一边。弗迪亚没戴帽子，吹着口哨走了。妖异们从你身边绕过去，走出了废墟。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549213
+    ],
+    "note": "Warrior of Light; Amdapor Keep, the inner ward; Anchag, huge voidsent beast",
+    "text": {
+      "en": {
+        "title": "Saved for Later",
+        "reason": "Anchag was not hungry and buried you like a bone for later",
+        "background": [
+          "You are the Warrior of Light. You have just entered Amdapor Keep, the ruined city where demons from the void are rising. Just inside the ruins, in an old walled yard of soft black earth, lives the demon Anchag. It is a huge beast with a heavy head and long claws, and it guards the way to the inner keep. You must get past it. If you lose, the demons keep the inner keep."
+        ],
+        "defeat": [
+          "Anchag charges across the yard. Its head hits your chest and throws you into the wall. Its claws pin you to the ground. You stop moving.",
+          "Anchag lowers its nose and sniffs you from your boots to your hair. It snorts. It is not hungry now. It looks around the yard, then walks to a corner where the earth is soft. It digs a long hole with its front claws, throwing dirt behind it. Then it takes your belt in its teeth, drags you to the hole and drops you in.",
+          "It pushes the dirt back over you with its nose. It covers your legs, your body and your arms, and leaves only your face uncovered. Then it presses the earth flat with its paws and turns around twice on top of it. When you try to move, the dirt holds you, and Anchag growls and presses harder. It lies down on top of the place where you are buried, with its head on its paws. It will dig you up when it is hungry."
+        ]
+      },
+      "ja": {
+        "title": "あとで食べる",
+        "reason": "アンクハガーは腹がへっていなかったので、骨のようにあなたを中庭に埋めた",
+        "background": [
+          "あなたは光の戦士だ。あなたは妖異がはい上がってくる古い都の廃墟、古城アムダプールに入ったところだ。入ってすぐの、黒くやわらかい土の囲い庭に、妖異アンクハガーが住んでいる。重い頭と長い爪を持つ巨大な獣で、内側の城への道を守っている。あなたはここを通らなければならない。負ければ、内側の城は妖異のものになる。"
+        ],
+        "defeat": [
+          "アンクハガーが庭を突進してくる。その頭があなたの胸に当たり、あなたは壁にたたきつけられる。爪があなたを地面に押さえつける。あなたは動かなくなる。",
+          "アンクハガーは鼻を下げ、ブーツから髪まであなたのにおいをかぐ。鼻を鳴らす。今は腹がへっていないのだ。獣は庭を見回し、土のやわらかいすみへ歩いていく。前足の爪で長い穴を掘り、土を後ろへはね飛ばす。それからあなたのベルトをくわえて穴まで引きずり、中に落とす。",
+          "獣は鼻で土を押し戻し、あなたにかぶせる。足を、体を、腕をおおい、顔だけを出しておく。それから前足で土を平らにおさえ、その上で二回まわる。あなたが動こうとしても、土が重くて動けない。アンクハガーはうなり、さらに強くおさえる。獣はあなたが埋まっている場所の上に寝そべり、前足にあごをのせる。腹がへったら、あなたを掘り出すつもりだ。"
+        ]
+      },
+      "de": {
+        "title": "Für später",
+        "reason": "Anchag hatte keinen Hunger und vergrub dich wie einen Knochen im Hof",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast gerade die Ruinen von Amdapor betreten, wo Dämonen aus der Leere aufsteigen. Gleich hinter dem Eingang, in einem ummauerten Hof mit weicher schwarzer Erde, lebt der Dämon Anchag. Er ist ein riesiges Tier mit schwerem Kopf und langen Klauen und bewacht den Weg zur inneren Burg. Du musst an ihm vorbei. Wenn du verlierst, bleibt die innere Burg in der Hand der Dämonen."
+        ],
+        "defeat": [
+          "Anchag stürmt über den Hof. Sein Kopf trifft deine Brust und schleudert dich gegen die Mauer. Seine Klauen drücken dich auf den Boden. Du bewegst dich nicht mehr.",
+          "Anchag senkt die Nase und beschnüffelt dich von den Stiefeln bis zu den Haaren. Er schnaubt. Er hat jetzt keinen Hunger. Er sieht sich im Hof um und geht in eine Ecke, wo die Erde weich ist. Mit den Vorderklauen gräbt er ein langes Loch und wirft die Erde hinter sich. Dann nimmt er deinen Gürtel ins Maul, schleift dich zum Loch und lässt dich hineinfallen.",
+          "Mit der Nase schiebt er die Erde über dich. Er bedeckt deine Beine, deinen Körper und deine Arme und lässt nur dein Gesicht frei. Dann drückt er die Erde mit den Pfoten flach und dreht sich zweimal darauf. Wenn du dich bewegen willst, hält dich die Erde fest, und Anchag knurrt und drückt fester. Er legt sich auf die Stelle, wo du begraben bist, und legt den Kopf auf die Pfoten. Er wird dich ausgraben, wenn er Hunger hat."
+        ]
+      },
+      "fr": {
+        "title": "Pour plus tard",
+        "reason": "Anchag n’avait pas faim et vous a enterrée dans la cour comme un os",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous venez d’entrer dans le Château d’Amdapor, où remontent des démons du Néant. Juste après l’entrée, dans une vieille cour fermée à la terre noire et molle, vit le démon Anchag. C’est une bête énorme à la tête lourde et aux longues griffes, et elle garde le chemin du donjon. Vous devez la passer. Si vous perdez, le donjon reste aux démons."
+        ],
+        "defeat": [
+          "Anchag charge à travers la cour. Sa tête frappe votre poitrine et vous jette contre le mur. Ses griffes vous clouent au sol. Vous ne bougez plus.",
+          "Anchag baisse le museau et vous renifle des bottes jusqu’aux cheveux. Il souffle. Il n’a pas faim maintenant. Il regarde la cour, puis va dans un coin où la terre est molle. Il creuse un long trou avec ses griffes de devant et jette la terre derrière lui. Puis il prend votre ceinture entre ses dents, vous traîne jusqu’au trou et vous laisse tomber dedans.",
+          "Il repousse la terre sur vous avec son museau. Il couvre vos jambes, votre corps et vos bras, et ne laisse que votre visage à l’air. Puis il tasse la terre avec ses pattes et tourne deux fois dessus. Quand vous essayez de bouger, la terre vous retient, et Anchag grogne et appuie plus fort. Il se couche sur l’endroit où vous êtes enterrée, la tête sur les pattes. Il vous déterrera quand il aura faim."
+        ]
+      },
+      "zh": {
+        "title": "留着以后吃",
+        "reason": "安可哈格还不饿，就像埋骨头一样把你埋在了院子里",
+        "background": [
+          "你是光之战士。你刚刚走进无限城古堡，妖异正从这片废墟下面爬上来。一进废墟，就有一个围着墙的院子，地上是松软的黑土，妖异安可哈格就住在那里。它是一头巨大的野兽，头很重，爪子很长，守着通往内城的路。你必须从它这里过去。你要是输了，内城就会留在妖异手里。"
+        ],
+        "defeat": [
+          "安可哈格冲过院子，用头撞在你胸口上，把你撞到墙上。它的爪子把你按在地上。你不动了。",
+          "安可哈格低下鼻子，从你的靴子一直闻到你的头发。它打了个响鼻。它现在不饿。它在院子里看了一圈，走到一个土很软的角落，用前爪挖了一个长长的坑，把土往身后刨。然后它用牙叼住你的腰带，把你拖到坑边，丢了进去。",
+          "它用鼻子把土拱回来盖在你身上。它盖住了你的腿、身子和胳膊，只露出你的脸。然后它用爪子把土拍平，在上面转了两圈。你想动，土压得你动不了，安可哈格就低吼一声，压得更用力。它趴在埋着你的地方上面，把头搁在爪子上。等它饿了，它就会把你挖出来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614749
+    ],
+    "note": "Warrior of Light; Amdapor Keep, the dark hall of the inner keep; boogyman, voidsent of darkness",
+    "text": {
+      "en": {
+        "title": "One More Scream",
+        "reason": "The boogyman jumped out at you in the dark until you screamed",
+        "background": [
+          "You are the Warrior of Light. You have passed the beast Anchag and reached the inner keep of Amdapor Keep. Here, in a hall where the torches burn low, the demon called the boogyman lives. It hides in the dark and feeds on fear. Its hall is the only way to the broken seal. If you lose, you never reach the seal."
+        ],
+        "defeat": [
+          "The boogyman puts out the torches one by one. In the dark it strikes you from places you cannot see. Its claws hit your back, then your side, then your face. You fall to the floor and cannot find your weapon.",
+          "It lights one torch beside you. You see its wide yellow eyes. “I eat fear,” it says. “Brave people taste best when they scream.” It puts the torch out. For a while there is no sound. Then its face appears right next to yours with a roar. You flinch and cry out. The boogyman laughs. “Too small. Again.”",
+          "It lights the torch and puts it out. It waits. It roars from behind your head. You cry out. “Louder.” It waits longer this time. You try not to make a sound, but it grabs your ankle in the dark, and you scream. “Better,” it says. It does it again from your left, then from your right, then from above. Each time it tells you how loud you were. It does not hurt you any more. It only waits and jumps out. It puts out the last torch and tells you it will keep doing this until morning."
+        ]
+      },
+      "ja": {
+        "title": "もう一回叫べ",
+        "reason": "ボギーマンは明かりを消し、何度もあなたをおどかして悲鳴を上げさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたは獣アンクハガーを越え、古城アムダプールの内側の城にたどり着いた。たいまつの火が弱くなった広間に、ボギーマンという妖異が住んでいる。暗やみに隠れ、人の恐怖を食べる妖異だ。破れた封印へ行くには、この広間を通るしかない。負ければ、封印にはたどり着けない。"
+        ],
+        "defeat": [
+          "ボギーマンはたいまつを一本ずつ消していく。暗やみの中で、見えない所からあなたを打つ。爪が背中に、次に脇腹に、次に顔に当たる。あなたは床に倒れ、武器がどこにあるのかもわからない。",
+          "ボギーマンはあなたのそばのたいまつを一本だけつける。大きな黄色い目が見える。「わしは恐怖を食う。勇ましい者ほど、叫んだときにうまい」。それはたいまつを消す。しばらく何の音もしない。それから、うなり声といっしょに、その顔があなたのすぐ横に現れる。あなたはびくっとして声を上げる。ボギーマンが笑う。「小さい。もう一回だ」。",
+          "それはたいまつをつけ、また消す。待つ。あなたの頭の後ろでうなる。あなたは声を上げる。「もっと大きく」。今度はもっと長く待つ。あなたは声を出さないようにするが、暗やみで足首をつかまれ、悲鳴を上げる。「いいぞ」。それは左から、右から、上から、同じことをくり返す。そのたびに、あなたの声がどれだけ大きかったかを言う。もうあなたを傷つけはしない。ただ待って、飛び出すだけだ。それは最後のたいまつを消し、朝までこれを続けると言う。"
+        ]
+      },
+      "de": {
+        "title": "Noch ein Schrei",
+        "reason": "Der Butzemann sprang dich im Dunkeln an, bis du schriest",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist an dem Tier Anchag vorbei und hast die innere Burg der Ruinen von Amdapor erreicht. Hier, in einer Halle mit schwach brennenden Fackeln, lebt der Dämon, den man den Butzemann nennt. Er versteckt sich im Dunkeln und nährt sich von Angst. Der einzige Weg zum gebrochenen Siegel führt durch seine Halle. Wenn du verlierst, erreichst du das Siegel nie."
+        ],
+        "defeat": [
+          "Der Butzemann löscht die Fackeln eine nach der anderen. Im Dunkeln schlägt er dich von Stellen, die du nicht siehst. Seine Klauen treffen deinen Rücken, dann deine Seite, dann dein Gesicht. Du fällst zu Boden und findest deine Waffe nicht.",
+          "Er zündet eine Fackel neben dir an. Du siehst seine großen gelben Augen. „Ich fresse Angst“, sagt er. „Mutige schmecken am besten, wenn sie schreien.“ Er löscht die Fackel. Eine Weile ist kein Laut zu hören. Dann taucht sein Gesicht mit einem Brüllen direkt neben deinem auf. Du zuckst zusammen und schreist auf. Der Butzemann lacht. „Zu leise. Noch mal.“",
+          "Er zündet die Fackel an und löscht sie. Er wartet. Er brüllt hinter deinem Kopf. Du schreist auf. „Lauter.“ Diesmal wartet er länger. Du versuchst, keinen Laut zu machen, aber im Dunkeln packt er deinen Knöchel, und du schreist. „Besser“, sagt er. Er macht es wieder, von links, dann von rechts, dann von oben. Jedes Mal sagt er dir, wie laut du warst. Er verletzt dich nicht mehr. Er wartet nur und springt hervor. Er löscht die letzte Fackel und sagt dir, dass er das bis zum Morgen so weitermacht."
+        ]
+      },
+      "fr": {
+        "title": "Encore un cri",
+        "reason": "Le croque-mitaine a surgi dans le noir jusqu’à vous faire crier",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé la bête Anchag et atteint le donjon du Château d’Amdapor. Ici, dans une salle où les torches brûlent faiblement, vit le démon qu’on appelle le croque-mitaine. Il se cache dans le noir et se nourrit de peur. Le seul chemin vers le sceau brisé passe par sa salle. Si vous perdez, vous n’atteindrez jamais le sceau."
+        ],
+        "defeat": [
+          "Le croque-mitaine éteint les torches une à une. Dans le noir, il vous frappe depuis des endroits que vous ne voyez pas. Ses griffes touchent votre dos, puis votre flanc, puis votre visage. Vous tombez au sol et vous ne trouvez plus votre arme.",
+          "Il allume une torche à côté de vous. Vous voyez ses grands yeux jaunes. « Je mange la peur, dit-il. Les braves ont meilleur goût quand ils crient. » Il éteint la torche. Pendant un moment, il n’y a aucun bruit. Puis son visage apparaît juste à côté du vôtre avec un rugissement. Vous sursautez et vous criez. Le croque-mitaine rit. « Trop faible. Encore. »",
+          "Il allume la torche et l’éteint. Il attend. Il rugit derrière votre tête. Vous criez. « Plus fort. » Cette fois, il attend plus longtemps. Vous essayez de ne faire aucun bruit, mais il vous attrape la cheville dans le noir, et vous hurlez. « Mieux », dit-il. Il recommence par la gauche, puis par la droite, puis par en haut. Chaque fois, il vous dit à quel point vous avez crié fort. Il ne vous blesse plus. Il attend seulement et il surgit. Il éteint la dernière torche et vous dit qu’il continuera jusqu’au matin."
+        ]
+      },
+      "zh": {
+        "title": "再叫一声",
+        "reason": "夜魔人熄掉灯火，一次又一次跳出来吓你，让你尖叫",
+        "background": [
+          "你是光之战士。你过了野兽安可哈格，到了无限城古堡的内城。这里有一座火把快要烧尽的大厅，一个叫夜魔人的妖异住在里面。它躲在黑暗里，靠吃人的恐惧活着。要去破掉的封印那里，只能穿过这座大厅。你要是输了，就永远到不了封印那里。"
+        ],
+        "defeat": [
+          "夜魔人把火把一根一根熄灭。在黑暗里，它从你看不见的地方打你。它的爪子打在你背上，又打在你腰上，又打在你脸上。你倒在地上，找不到你的武器。",
+          "它在你旁边点亮了一根火把。你看见它又大又黄的眼睛。“我吃恐惧，”它说，“勇敢的人尖叫的时候最好吃。”它熄灭了火把。有一阵子什么声音也没有。然后它的脸大吼一声，突然出现在你的脸旁边。你一抖，叫了出来。夜魔人笑了。“太小声了。再来。”",
+          "它点亮火把，又熄灭。它等着。它在你脑后大吼。你叫了出来。“再大声点。”这一次它等得更久。你忍着不出声，可它在黑暗里一把抓住你的脚踝，你尖叫了起来。“好多了。”它说。它从左边、右边、上面一次又一次地这样做，每次都告诉你刚才叫得有多大声。它不再打你了，只是等着，然后跳出来。它熄灭了最后一根火把，告诉你它会一直这样玩到天亮。"
+        ]
+      }
+    }
+  }
+]

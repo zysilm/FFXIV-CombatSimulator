@@ -1,0 +1,158 @@
+[
+  {
+    "battles": [
+      53
+    ],
+    "note": "Sinking Doesmaga (arcanist quest) - Doesmaga Poisonheart aboard the Morningstar",
+    "text": {
+      "en": {
+        "background": [
+          "Doesmaga Poisonheart has been the shape of K'lyhia's nightmares since the day she was found in his hold among the other children he meant to sell. The Admiral exiled him for it. He came back anyway, threw her grimoire into the sea, and laughed. Now the Morningstar lies off the coast with a cargo bound for the East, and if she sails, he will be gone for years and the foreseer will never be rid of him.",
+          "So K'lyhia drew up the plan of her life, and you have walked every step of it: a herring for a cook, a pie for a rich man, a purse for a dancer, a bottle of rare wine for the Morningstar's thirsty crew. The bottle bought you an invitation on board. She came along in disguise, and now she has thrown off the disguise on Doesmaga's own deck. “Today's lecture,” she announces, “concerns strategy.” The captain draws his blade and calls her a rabid cur. His topman and his sailmaker are already behind you."
+        ],
+        "defeat": [
+          "Every move of hers he has already made himself. Her plan ran to the moment where he flees to the starboard rail. He does not flee. He walks straight through the place where you were meant to be standing, and the first thing the foreseer sees when she looks up from her calculations is you, folded over the capstan.",
+          "Doesmaga has a sense of tradition. A ship that leaves port owes the sea something, he says, and old sailors used to tie it to the anchor. They lash you to the shank with the same knots they use for cargo. Then they let go. The chain roars out, you strike the water, the water closes, and a little later the windlass groans and you come up again, streaming weed, for the crew to cheer. At the first harbor they do it again. And at the second. A ship's boy keeps count with chalk on the rail.",
+          "K'lyhia has to watch every time. Doesmaga sees to that. He gives her back her robe, which she had disguised herself to leave behind, and sits her on a coil of rope beside the windlass with the satchel of her plans on her knees. “Go on, lass. Calculate.” She works out how long you can stay down. She is right every time. It is all she can still do.",
+          "Off the Bloodshore the Yellowjackets she had summoned arrive two bells too late, and find only the wake. The Morningstar goes east with a new figure on her anchor and an old passenger in her hold, back where she began. At Mealvaan's Gate they keep K'lyhia's desk as it was. Her last tally lies on it, worked out to the decimal, and no one has the heart to check the sum."
+        ],
+        "title": "Weighed with the Anchor",
+        "reason": "Doesmaga lashed you to his anchor and dropped you at every port"
+      },
+      "ja": {
+        "background": [
+          "毒心のデュースマガは、ク・リヒャの悪夢そのものだ。売り飛ばされるはずの子供たちと一緒に、この男の船倉で見つかったあの日から。提督は男を追放した。それでも男は戻ってきて、彼女の魔導書を海へ投げ捨て、笑った。いま、モーニングスター号は東方行きの荷を積んで沖に停まっている。出航を許せば何年も戻らず、先読の査定官は二度とこの男から逃れられない。",
+          "だからク・リヒャは、生涯で最大の策を練り上げた。その一歩一歩を、あなたは歩いてきた。料理人に鰊を、金持ちにパイを、踊り子に財布を、そしてモーニングスター号の喉の渇いた水夫たちに上等の葡萄酒を。その一本が、乗船の招待状になった。彼女は変装してついてきて、いまデュースマガの甲板の上でその変装を脱ぎ捨てた。「本日の講義は、戦術についてです」。船長は剣を抜き、狂犬めと吐き捨てる。檣楼員と縫帆員は、もうあなたの背後に回っていた。"
+        ],
+        "defeat": [
+          "彼女の打つ手は、どれも男が先に打っていた。策は、男が右舷の船べりへ逃げる場面まで書かれていた。男は逃げなかった。あなたが立っているはずだった場所を、まっすぐ踏み越えてきた。計算から顔を上げた先読が最初に見たのは、巻き上げ機に二つ折りで引っかかったあなただった。",
+          "デュースマガは古いしきたりを重んじる男だった。港を出る船は海に借りがある、昔の船乗りはそれを錨に結んだものだ、と言う。あなたは積み荷と同じ結び目で錨の柄に縛りつけられ、そして手が離された。鎖が唸りを上げて走り、水面を打ち、水が閉じる。しばらくして巻き上げ機が軋み、海藻を垂らしたあなたが上がってくると、水夫たちが歓声を上げた。最初の港でもう一度。次の港でも。見習いの少年が、船べりに白墨で回数を書きつけていく。",
+          "ク・リヒャは毎回それを見ていなければならない。男がそう計らったからだ。変装のために脱ぎ置いてきた彼女の法衣を返し、巻き上げ機の脇の縄束に座らせ、策を詰めた鞄を膝に載せてやる。「ほれ、計算してみな」。彼女は、あなたが水の中にいられる時間を割り出した。毎回、正しかった。それしか、もうできることがなかった。",
+          "彼女が呼んでおいたイエロージャケットは、ブラッドショアの沖に二刻遅れて着き、航跡だけを見つけた。モーニングスター号は錨に新しい飾りをつけ、船倉に古い客を乗せて東へ向かう。客は、始まりの場所に戻ったのだ。メルヴァン税関公社では、ク・リヒャの机がそのまま残されている。小数点まで書き込まれた最後の計算が載っているが、検算する気になれる者はいない。"
+        ],
+        "title": "錨と一緒に",
+        "reason": "デュースマガの錨に縛られ、港に着くたび海へ沈められた"
+      },
+      "de": {
+        "background": [
+          "Doesmaga Giftherz ist die Gestalt von K'lyhias Albträumen, seit man sie in seinem Laderaum fand, zwischen anderen Kindern, die er verkaufen wollte. Die Admiralin hat ihn dafür verbannt. Er ist trotzdem zurückgekehrt, hat ihren Folianten ins Meer geworfen und gelacht. Jetzt liegt die Morgenstern mit einer Ladung für den Osten vor der Küste, und wenn sie ausläuft, ist er für Jahre fort, und K'lyhia wird ihn nie mehr los.",
+          "Also hat sie den Plan ihres Lebens entworfen, und du bist jeden Schritt davon gegangen: ein Hering für eine Köchin, eine Pastete für einen reichen Mann, ein Geldbeutel für eine Tänzerin, eine Flasche erlesenen Weins für die durstige Mannschaft der Morgenstern. Die Flasche hat euch eine Einladung an Bord eingebracht. K'lyhia kam verkleidet mit, und eben hat sie auf Doesmagas eigenem Deck die Verkleidung abgeworfen. „Die heutige Vorlesung“, verkündet sie, „behandelt die Strategie.“ Der Kapitän zieht die Klinge und nennt sie eine tollwütige Töle. Sein Mastmatrose und sein Segelmacher stehen schon hinter dir."
+        ],
+        "defeat": [
+          "Jeden ihrer Züge hat er schon selbst gemacht. Ihr Plan reichte bis zu dem Moment, in dem er zur Steuerbordreling flieht. Er flieht nicht. Er geht geradewegs durch die Stelle, an der du hättest stehen sollen, und das Erste, was K'lyhia sieht, als sie von ihren Berechnungen aufschaut, bist du, über das Ankerspill geklappt.",
+          "Doesmaga hält etwas auf Überlieferung. Ein Schiff, das ausläuft, schulde dem Meer etwas, sagt er, und früher hätten die alten Seeleute es an den Anker gebunden. Sie zurren dich mit denselben Knoten an den Ankerschaft, mit denen sie Fracht sichern. Dann lassen sie los. Die Kette rasselt hinaus, du schlägst aufs Wasser, das Wasser schließt sich, und etwas später ächzt die Winde, und du kommst Tang triefend wieder hoch, unter dem Jubel der Mannschaft. Im ersten Hafen noch einmal. Im zweiten auch. Ein Schiffsjunge führt mit Kreide auf der Reling Strichliste.",
+          "K'lyhia muss jedes Mal zusehen. Dafür sorgt Doesmaga. Er gibt ihr die Robe zurück, die sie für die Verkleidung abgelegt hatte, und setzt sie neben der Winde auf eine Taurolle, die Tasche mit ihren Plänen auf den Knien. „Na los, Mädchen. Rechne.“ Sie rechnet aus, wie lange du unten bleiben kannst. Sie hat jedes Mal recht. Mehr kann sie nicht mehr tun.",
+          "Die Gelbjacken, die sie herbeigerufen hatte, erreichen die Küste zwei Glocken zu spät und finden nur noch das Kielwasser. Die Morgenstern segelt nach Osten, mit einer neuen Zier am Anker und einem alten Fahrgast im Laderaum, dort, wo alles angefangen hat. Am Mealvaan-Tor lässt man K'lyhias Pult, wie es war. Ihre letzte Rechnung liegt darauf, bis auf die Nachkommastelle ausgeführt, und niemand bringt es übers Herz, die Summe nachzuprüfen."
+        ],
+        "title": "Am Anker",
+        "reason": "Doesmaga band dich an den Anker und warf dich in jedem Hafen aus"
+      },
+      "fr": {
+        "background": [
+          "Doesmaga hante les cauchemars de K'lyhia depuis le jour où on l'a trouvée dans sa cale, parmi d'autres enfants qu'il comptait vendre. L'Amirale l'a exilé pour cela. Il est revenu malgré tout, a jeté son grimoire à la mer et a ri. L'Étoile du matin mouille maintenant au large, chargée pour l'Orient, et si elle appareille, il disparaîtra pour des années, et l'inspectrice ne sera jamais délivrée de lui.",
+          "K'lyhia a donc conçu le plan de sa vie, et vous en avez suivi chaque étape : un hareng pour une cuisinière, une tourte pour un homme riche, une bourse pour une danseuse, une bouteille de grand vin pour l'équipage assoiffé de l'Étoile du matin. La bouteille vous a valu une invitation à bord. Elle est venue déguisée, et elle vient de jeter son déguisement sur le pont même de Doesmaga. « La leçon d'aujourd'hui, annonce-t-elle, porte sur la stratégie. » Le capitaine dégaine et la traite de chienne enragée. Sa vigie et son gabier sont déjà dans votre dos."
+        ],
+        "defeat": [
+          "Chacun de ses coups, il l'a déjà joué lui-même. Son plan allait jusqu'au moment où il fuit vers le bastingage de tribord. Il ne fuit pas. Il passe droit par l'endroit où vous auriez dû vous trouver, et la première chose que voit K'lyhia en levant les yeux de ses calculs, c'est votre corps plié en deux sur le cabestan.",
+          "Doesmaga a le sens de la tradition. Un navire qui quitte le port doit quelque chose à la mer, dit-il, et les vieux marins l'attachaient à l'ancre. On vous amarre à la verge avec les nœuds qui servent pour la cargaison. Puis on lâche tout. La chaîne file en rugissant, vous frappez l'eau, l'eau se referme, et un peu plus tard, le guindeau grince et vous remontez, ruisselant d'algues, sous les vivats de l'équipage. Au premier port, on recommence. Au second aussi. Un mousse tient le compte à la craie sur le bastingage.",
+          "K'lyhia doit regarder chaque fois. Doesmaga y veille. Il lui rend la robe qu'elle avait quittée pour se déguiser et l'installe sur un rouleau de cordage près du guindeau, la sacoche de ses plans sur les genoux. « Vas-y, ma belle. Calcule. » Elle calcule combien de temps vous pouvez rester en bas. Elle a raison chaque fois. C'est tout ce qu'il lui reste à faire.",
+          "Les casaques jaunes qu'elle avait fait prévenir arrivent avec deux cloches de retard et ne trouvent que le sillage. L'Étoile du matin file vers l'est, avec un nouvel ornement à son ancre et une ancienne passagère dans sa cale, revenue à son point de départ. À la Douane de Mealvaan, on a laissé le pupitre de K'lyhia tel quel. Son dernier calcul y repose, poussé jusqu'à la décimale, et personne n'a le cœur de vérifier la somme."
+        ],
+        "title": "Au bout de l'ancre",
+        "reason": "Doesmaga vous amarre à son ancre et vous jette à l'eau à chaque port"
+      },
+      "zh": {
+        "background": [
+          "从克·莉霞在杜斯玛伽的船舱里被人发现的那天起，这个男人就成了她噩梦的形状。那时她和其他几个孩子挤在一起，都是他打算卖掉的货。提督为此流放了他。可他还是回来了，把她的魔导书扔进海里，哈哈大笑。现在，启明星号满载着运往东方的货物停在近海，要是让它起航，他就会一去好几年，而这位先知永远也摆脱不了他。",
+          "于是克·莉霞拟定了此生最大的一个计策，你一步不落地走完了全程：给厨娘一条鲱鱼，给富翁一块馅饼，给舞娘一袋金币，再给启明星号上那些口渴的水手一瓶好酒。那瓶酒为你们换来了登船的邀请。她乔装跟了上来，此刻就在杜斯玛伽自己的甲板上抛开了伪装。“今天的讲题，”她宣布，“是战术。”船长拔出刀，骂她是条疯狗。他的瞭望员和补帆员已经绕到了你的身后。"
+        ],
+        "defeat": [
+          "她的每一步，他都早已走过。她的计策写到了他逃向右舷船舷的那一刻。他没有逃。他径直穿过了你本该站着的地方。先知从算式里抬起头，第一眼看见的，就是对折着挂在绞盘上的你。",
+          "杜斯玛伽很讲究老规矩。他说，船出港欠着大海一份情，老水手们都会把它拴在锚上。他们用捆货的绳结把你绑在锚杆上，然后松了手。铁链轰隆隆地往外窜，你砸进水里，海水合拢；过了一会儿，绞盘嘎吱作响，你挂着满身海藻又被拉了上来，水手们一片欢呼。到第一个港口，再来一次。到第二个港口，也是一样。一个见习水手用粉笔在船舷上记着次数。",
+          "每一次，克·莉霞都得看着。杜斯玛伽特意这样安排。他把她为了乔装脱下的长袍还给她，让她坐在绞盘边的一卷缆绳上，膝头放着装满计策的挎包。“来吧，丫头，算算看。”她算出你在水下能待多久。每一次都算对了。这已经是她唯一还能做的事。",
+          "她事先叫来的黄衫队晚到了两个钟头，只看见船尾的航迹。启明星号向东驶去，锚上多了一件新饰物，船舱里载着一位旧乘客，回到了一切开始的地方。梅尔凡海关里，克·莉霞的桌子一直原样留着。上面摆着她最后一道算式，算到了小数点后面，却没有人忍心去核对那个得数。"
+        ],
+        "title": "随锚沉浮",
+        "reason": "杜斯玛伽把你绑在锚上，每到一个港口就沉一次"
+      }
+    }
+  },
+  {
+    "battles": [
+      95
+    ],
+    "note": "Cloying Victory (rogue quest) - Aisibhir Badwind and the Black Sarcophagus at the Mizzenmast",
+    "text": {
+      "en": {
+        "background": [
+          "The last of the three treasures is no jewel. The Black Sarcophagus is a weapon, a mine of new design, and the Reformists of the Bloody Executioners mean to use it on the Admiral. Jacke put rogues on every approach to the Mizzenmast and you on the Aftcastle. The fog came in thick. Somewhere in it a pistol fired once, and the rogues found Captain Milala lying in a lane with a hole in her, who had begged a drunk to carry a message and been laughed at.",
+          "What she had learned was worse than anyone had guessed. Captain Aisibhir Badwind does not want the command room. He wants the whole tower down, and with it the bridges, and half the city into the sea, so that he can raise the old flag over the ruins. Milala, who has spent the whole contest calling you pirates, asked you to save Limsa Lominsa. Now the mine sits primed at the foot of the Mizzenmast, its detonators scattered along the ramps, and Aisibhir is counting down the minutes aloud."
+        ],
+        "defeat": [
+          "“Only three minutes until the show begins!” You smash two detonators and are reaching for the third when the deck gunner remembers he has a deck gun. After that you lie across the mine itself, in the soft red glow of its last light, and Aisibhir crouches beside you and checks that you are not lying on the fuse.",
+          "He has a minute to spare, and a pirate never wastes an audience. He has you propped up against the sarcophagus with your arms spread over the lid like someone guarding treasure, and invites the crowd that has gathered on the bridges to look closely. “There's yer rogues! There's yer protection!” Jacke, held down on the ramp by three men, shouts something you cannot hear. V'kebbe stops shouting. Perimu is not moving at all.",
+          "Then, because there is room on the mast and an empty pole, they run up the old colors of the Executioners, and you after them, on the same halyard, as a pennant. You hang there in the fog above Limsa, high enough to see all of it, the decks and the bridges and the Admiral's windows and the people looking up. Aisibhir salutes you. Then he walks away, quite slowly.",
+          "What happens next is not to be described. It is enough to say that the flag was found the following week, floating off Moraby, and that there was not much else to find. The Yellowjackets who survive list the dead by district. Milala is on the list. In the taverns at Aleport they still raise their cups to Aisibhir Badwind, and to the rogue who flew his colors for him on the last morning of the city."
+        ],
+        "title": "Pennant over Limsa",
+        "reason": "The detonators beat you, and Aisibhir flew you from the Mizzenmast"
+      },
+      "ja": {
+        "background": [
+          "三つ目の秘宝は宝石ではない。「黒の棺」は新式の機雷、つまり兵器であり、断罪党の急進派は、それを提督に使うつもりでいる。ジャックはミズンマストに通じるすべての道に双剣士を配し、あなたにはアフトカースルを任せた。霧が濃く立ち込める。その中のどこかで銃声が一発だけ響き、駆けつけた双剣士たちは、路地に倒れたミリララを見つけた。撃たれた体で酔っ払いに伝言を頼み、笑われていたのだ。",
+          "彼女の掴んだ真相は、誰の想像よりも悪かった。逆風のアイシービルが狙っているのは司令室ではない。塔ごと倒し、橋を落とし、街の半分を海の底へ沈め、その廃墟に昔の旗を立てようというのだ。勝負の間じゅう双剣士を海賊呼ばわりしてきたミリララが、リムサ・ロミンサを救ってほしいと頼んだ。いま、ミズンマストの足元には起爆を待つ機雷が据えられ、坂道のあちこちに起爆装置が散らばっている。アイシービルは、残りの分数を声に出して数えていた。"
+        ],
+        "defeat": [
+          "「開演まで、あと三分！」起爆装置を二つ叩き壊し、三つ目に手を伸ばしたところで、甲板砲手が自分の大砲の存在を思い出した。そのあと、あなたは機雷の上に横たわっていた。最後の灯りがほの赤く光っている。アイシービルがそばにしゃがみ込み、導火線を下敷きにしていないか確かめた。",
+          "一分の余裕がある。海賊は、客を前にして時間を無駄にしない。男はあなたを棺に寄りかからせ、宝を守るように蓋の上で両腕を広げさせると、橋の上に集まった群衆によく見ろと呼びかけた。「見な、これがお前らの双剣士だ！　これがお前らの守り手だ！」坂道で三人がかりで押さえつけられたジャックが何か叫んでいるが、聞こえない。ヴァ・ケビは叫ぶのをやめた。ペリムは、まるで動かない。",
+          "それから、帆柱に空いた竿があったので、断罪党の古い旗を揚げ、同じ揚げ索の続きにあなたを吊るして、吹き流しの代わりにした。霧のリムサの上空に、あなたはぶら下がる。何もかもが見える高さだった。甲板層も、橋も、提督の窓も、見上げる人々も。アイシービルはあなたに敬礼し、それから、ひどくゆっくりと歩み去った。",
+          "そのあとに起きたことは、語るまでもない。翌週、旗はモラビーの沖で浮いているのを見つかり、ほかに見つかるものはあまりなかった、とだけ言えば足りる。生き残ったイエロージャケットが、死者の名を街区ごとに書き出していく。ミリララの名もそこにあった。エールポートの酒場では今も、逆風のアイシービルのために杯が上がる。それから、街の最後の朝、彼の旗の下で翻ってみせた双剣士のためにも。"
+        ],
+        "title": "リムサに翻る吹き流し",
+        "reason": "起爆装置を壊しきれず、アイシービルの旗と一緒に帆柱に揚げられた"
+      },
+      "de": {
+        "background": [
+          "Der letzte der drei Schätze ist kein Schmuckstück. Der Schwarze Sarkophag ist eine Waffe, eine Mine neuer Bauart, und die Radikalen unter den Galgenvögeln wollen sie gegen die Admiralin einsetzen. Jack hat jeden Zugang zum Gaffelschoner mit Schurken besetzt und dich auf die Achterburg gestellt. Der Nebel zog dicht herein. Irgendwo darin fiel ein einziger Pistolenschuss, und die Schurken fanden Milala in einer Gasse, mit einem Loch im Leib. Sie hatte einen Betrunkenen gebeten, eine Nachricht zu überbringen, und war ausgelacht worden.",
+          "Was sie herausgefunden hatte, war schlimmer, als irgendwer geahnt hatte. Kapitän Aisibhir Gegenwind will nicht den Kommandoraum. Er will den ganzen Turm zum Einsturz bringen, mit ihm die Brücken und die halbe Stadt im Meer versenken, um auf den Trümmern die alte Flagge zu hissen. Milala, die den ganzen Wettstreit über von Piraten gesprochen hat, bat euch, Limsa Lominsa zu retten. Nun liegt die Mine scharf am Fuß des Gaffelschoners, ihre Zünder sind über die Rampen verteilt, und Aisibhir zählt laut die Minuten herunter."
+        ],
+        "defeat": [
+          "„Noch drei Minuten bis zur Vorstellung!“ Zwei Zünder zerschlägst du, und als du nach dem dritten greifst, fällt dem Kanonier ein, dass er eine Kanone hat. Danach liegst du quer auf der Mine selbst, im weichen roten Schein ihres letzten Lichts, und Aisibhir hockt sich neben dich und prüft, dass du nicht auf der Lunte liegst.",
+          "Er hat eine Minute übrig, und ein Pirat verschwendet kein Publikum. Er lässt dich gegen den Sarkophag lehnen, die Arme über den Deckel gebreitet wie jemand, der einen Schatz bewacht, und lädt die Menge auf den Brücken ein, genau hinzusehen. „Da habt ihr eure Schurken! Da habt ihr euren Schutz!“ Jack, auf der Rampe von drei Männern niedergedrückt, schreit etwas, das du nicht hörst. V'kebbe hört auf zu schreien. Perimu rührt sich gar nicht mehr.",
+          "Dann, weil am Mast eine leere Stange ist, hissen sie die alte Flagge der Galgenvögel, und dich hinterher, an derselben Leine, als Wimpel. Du hängst im Nebel über Limsa, hoch genug, um alles zu sehen, die Decks, die Brücken, die Fenster der Admiralin und die Leute, die hinaufschauen. Aisibhir salutiert dir. Dann geht er davon, sehr langsam.",
+          "Was danach geschieht, muss man nicht beschreiben. Es genügt zu sagen, dass man die Flagge in der Woche darauf vor Moraby treibend fand und sonst nicht viel. Die Gelbjacken, die übrig sind, führen die Toten nach Vierteln auf. Milala steht auf der Liste. In den Schenken von Bierhafen erhebt man noch heute die Krüge auf Aisibhir Gegenwind und auf den Schurken, der am letzten Morgen der Stadt für ihn die Fahne geschmückt hat."
+        ],
+        "title": "Wimpel über Limsa",
+        "reason": "Die Zünder waren schneller, und Aisibhir hisste dich am Gaffelschoner"
+      },
+      "fr": {
+        "background": [
+          "Le dernier des trois trésors n'est pas un bijou. Le Cercueil noir est une arme, une mine d'un modèle nouveau, et les Progressistes des Bourreaux comptent s'en servir contre l'Amirale. Jacke a posté des surineurs à chaque approche de L'Artimon, et vous à La Dunette. La brume est montée, épaisse. Quelque part dedans, un unique coup de pistolet a claqué, et les surineurs ont trouvé Milala étendue dans une ruelle, un trou dans le flanc, après avoir supplié un ivrogne de porter un message et s'être fait rire au nez.",
+          "Ce qu'elle avait appris était pire que tout ce qu'on imaginait. Le capitaine Aisibhir ne vise pas la salle de commandement. Il veut abattre la tour entière, et avec elle les ponts, et envoyer la moitié de la ville par le fond, pour hisser l'ancien pavillon sur les ruines. Milala, qui a passé tout le concours à vous traiter de pirates, vous a demandé de sauver Limsa Lominsa. La mine est à présent amorcée au pied de L'Artimon, ses détonateurs disséminés le long des rampes, et Aisibhir compte les minutes à voix haute."
+        ],
+        "defeat": [
+          "« Plus que trois minutes avant le spectacle ! » Vous brisez deux détonateurs et tendez la main vers le troisième quand le canonnier se souvient qu'il a un canon. Ensuite, votre corps gît en travers de la mine elle-même, dans la douce lueur rouge de sa dernière lampe, et Aisibhir s'accroupit près de vous pour vérifier que vous n'êtes pas couché sur la mèche.",
+          "Il lui reste une minute, et un pirate ne gâche jamais un public. Il vous fait adosser au cercueil, les bras étendus sur le couvercle comme pour garder un trésor, et invite la foule massée sur les ponts à bien regarder. « Les voilà, vos surineurs ! La voilà, votre protection ! » Jacke, plaqué sur la rampe par trois hommes, crie quelque chose que vous n'entendez pas. V'kebbe cesse de crier. Perimu ne bouge plus du tout.",
+          "Puis, parce qu'il y a de la place au mât et une drisse libre, ils hissent les vieilles couleurs des Bourreaux, et vous à leur suite, sur la même drisse, en guise de flamme. Vous pendez dans la brume au-dessus de Limsa, assez haut pour tout voir : les tillacs, les ponts, les fenêtres de l'Amirale et les gens qui lèvent la tête. Aisibhir vous salue. Puis il s'éloigne, très lentement.",
+          "Ce qui suit n'a pas besoin d'être décrit. Il suffit de dire qu'on a retrouvé le pavillon la semaine suivante, flottant au large de Moraby, et pas grand-chose d'autre. Les casaques jaunes survivantes dressent la liste des morts quartier par quartier. Milala y figure. Dans les tavernes de Port-aux-Ales, on lève encore sa chope à Aisibhir, et au surineur qui a servi de flamme à son pavillon, le dernier matin de la ville."
+        ],
+        "title": "La flamme du mât",
+        "reason": "Les détonateurs ont gagné, et Aisibhir vous hisse au mât de L'Artimon"
+      },
+      "zh": {
+        "background": [
+          "三件秘宝的最后一件，不是珠宝。黑之棺是一件武器，一种新式水雷，断罪党的激进派打算用它对付提督。贾可在后桅塔的每一条通道上都布了双剑师，把你安排在舰尾楼。浓雾涌了进来。雾里某处只响了一声枪，双剑师们赶过去，发现米莉拉拉倒在一条小巷里，身上多了个洞。她求过一个醉汉替她送信，却被当成了笑话。",
+          "她查到的真相，比谁想的都要糟。邪风艾斯比尔要的不是指挥室。他要把整座塔炸塌，连带桥梁一起，让半座城沉进海底，然后在废墟上升起旧日的旗帜。整场比赛里一直骂你们是海盗的米莉拉拉，开口求你们救救利姆萨·罗敏萨。现在，水雷已经在后桅塔脚下装好了引信，起爆装置散布在各条坡道上，艾斯比尔正大声地倒数着剩下的分钟。"
+        ],
+        "defeat": [
+          "“离开演只剩三分钟啦！”你砸毁了两个起爆装置，正伸手去够第三个，那个炮手想起来自己还有门炮。再往后，你横躺在水雷上面，它最后一盏灯泛着柔和的红光。艾斯比尔蹲到你身边，确认你没有压着引线。",
+          "他还有一分钟的空闲，而海盗从不浪费观众。他叫人把你靠在黑之棺上，两臂张开搭在棺盖上，像个守着宝藏的人，再招呼桥上聚拢来的人群好好看清楚。“瞧瞧，这就是你们的双剑师！这就是保护你们的人！”贾可被三个人按在坡道上，喊了句什么，你听不见。维·凯碧不喊了。佩利姆一动也不动。",
+          "接着，因为桅杆上空着一根旗杆，他们升起了断罪党的旧旗，又把你系在同一根升旗索上，跟在后面当三角旗。你挂在雾中的利姆萨上空，高得能看见一切：一层层甲板，一座座桥，提督的窗户，还有仰着头的人们。艾斯比尔向你敬了个礼，然后转身离开，走得非常慢。",
+          "后来发生的事，无须描述。只消说，那面旗第二个星期在莫拉比外海被人捞到，除此之外没找到多少东西。幸存的黄衫队按街区登记死者，米莉拉拉也在名单上。小麦酒港的酒馆里，至今还有人为邪风艾斯比尔举杯，也为那个在这座城市最后一个早晨，替他的旗帜飘扬的双剑师。"
+        ],
+        "title": "利姆萨上空的旗",
+        "reason": "你没能砸完起爆装置，被艾斯比尔连同旧旗一起升上了桅杆"
+      }
+    }
+  }
+]

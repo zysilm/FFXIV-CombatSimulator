@@ -1,0 +1,158 @@
+[
+  {
+    "battles": [
+      2147488708
+    ],
+    "note": "Cape Westwind - Rhitahtyn sas Arvina, praefectus of the XIVth Legion. Phase one of Operation Archon. Non-Garlean, raised by Gaius on merit.",
+    "text": {
+      "en": {
+        "background": [
+          "Operation Archon has to begin somewhere, and it begins on the rainy western coast of Thanalan. If the Alliance is ever to reach the Ultima Weapon, the Black Wolf's legion must first lose its best heads, and the best of them on the field is Rhitahtyn sas Arvina, who commands at Castrum Occidens. Today he is out inspecting the post at Cape Westwind. Out at sea the ships of the Maelstrom wait for word that he is dead.",
+          "The Immortal Flames are making a noise at the gates so that you can slip inside. He has seen through that in a moment. He sends away his guards, as they would only get hurt, and passes a warning to his fortress. Then he explains himself to you, courteously. He is no Garlean. His homeland was a ruin until Gaius van Baelsar conquered it and judged its sons by their worth. He would not see you throw your life away. He lifts his shield."
+        ],
+        "defeat": [
+          "He lets you tire yourself out on the shield, as one lets a child run. When you slow down, the gunblades built into it open up, and he drives you step by step back along the quay, reminding you twice to mind your footing. At the edge he catches you by the collar, so that you should not drown, and knocks you senseless. “It was bravely tried,” he says to his staff. “Write that down.” That may be the worst of it.",
+          "No one kicks you. No one laughs. The legionaries, from six conquered lands, form up bareheaded, and the praefectus gives a lecture over you about what becomes of brave people who are badly led. He has your gear cleaned, has it listed and shares it out among the youngest recruits, who need boots. It is all done with receipts. Your purse is sent to a soldiers' widow in your name.",
+          "Then a white flag goes up, and four men carry you out to Lieutenant Adalbert on a door, washed, with your hands folded and a letter pinned to your chest. The whole camp of the Immortal Flames has to stand and hear it read. He returns to them, with his compliments, the hope of Eorzea. He regrets that they thought one person would be enough. Should they wish to send another, he asks them to choose someone who has slept.",
+          "Out at sea the signal does not come, and the garrison at Occidens has had an hour's warning. The Maelstrom turns back with three ships fewer. There is no second phase. The leaders of the three cities sit up for a long time over that letter, and nobody finds a word in it to be angry about. Gaius van Baelsar gives them one more day to surrender. The politeness, they say in Ul'dah, was what broke them."
+        ],
+        "title": "Returned with Compliments",
+        "reason": "Rhitahtyn beat you, praised you, and sent you back on a door with a letter"
+      },
+      "ja": {
+        "background": [
+          "反攻作戦は、どこかから始めねばならない。始まりは、雨に煙る西ザナラーンの海辺だった。アルテマウェポンへ辿り着くには、まず黒狼の軍団から優れた頭をもいでいく必要があり、なかでも戦場に立てば随一なのが、カストルム・オクシデンスを預かるリットアティン・サス・アルヴィナである。今日、彼はウエストウインド岬の拠点を視察に訪れている。沖では黒渦団の船団が、その死の報せを待っていた。",
+          "不滅隊が門前で騒ぎを起こし、その隙にあなたは潜り込んだ。彼は一目でそれを見抜く。巻き添えにするだけだと護衛を下がらせ、本拠へ警告を送り、それから礼儀正しく、あなたに語りかけた。自分はガレマールの生まれではない。荒れ果てた故郷はガイウスに征服されて救われ、あの方は生まれではなく力量で人を量ってくださった、と。命を粗末にするのは見たくない。そう言って、彼は盾を構えた。"
+        ],
+        "defeat": [
+          "子供を走らせて疲れさせるように、彼はあなたに好きなだけ盾を打たせた。動きが鈍ると、盾に仕込まれた銃口が火を噴き、埠頭を一歩ずつ後ろへ追い立てていく。足元に気をつけろ、と二度も注意しながら。縁まで来ると、溺れてはいけないと襟首を掴み、それから気を失わせた。「勇敢な試みだった」と幕僚に言う。「記録しておけ」。いちばん堪えたのは、それだったかもしれない。",
+          "蹴る者はいない。笑う者もいない。六つの征服地から集まった兵たちが兜を脱いで整列し、軍団長はあなたを前にして、優れた勇者が愚かな指揮官に使われるとどうなるかを講義した。装備は磨かれ、目録が作られ、靴を必要としている若い新兵から順に配られる。すべてに受領書がついた。財布は、あなたの名義で、兵士の未亡人のもとへ送られた。",
+          "やがて白旗が揚がり、四人の兵が戸板に載せたあなたを、アダルベルトのもとへ運んできた。体は清められ、両手は組まれ、胸には書状が留められている。不滅隊の陣営は総員起立して、それが読み上げられるのを聞かねばならなかった。エオルゼアの希望を、敬意を込めてお返しする。ひとりで足りると思われたことは、遺憾である。次を送られるなら、よく眠った者を選ばれたい。",
+          "沖に合図は届かず、オクシデンスの守りは一刻前から固められていた。黒渦団は船を三隻減らして引き返す。第二段階は、ない。三都市の盟主たちは夜更けまでその書状を囲んだが、腹を立てるべき言葉は、一語も見つからなかった。ガイウスは、降伏までにもう一日の猶予を与えた。とどめになったのはあの丁寧さだ、とウルダハでは言われている。"
+        ],
+        "title": "謹んでお返しする",
+        "reason": "リットアティンに褒められながら敗れ、書状つきの戸板で返された"
+      },
+      "de": {
+        "background": [
+          "Irgendwo muss die große Gegenoffensive beginnen, und sie beginnt an der verregneten Küste des westlichen Thanalan. Will die Allianz je zur Ultima-Waffe vordringen, müssen der Legion des Schwarzen Wolfs erst die besten Köpfe genommen werden, und der beste im Feld ist Rhitahtyn sas Arvina, der in Castrum Occidens das Kommando führt. Heute inspiziert er den Posten am Kap Westwind. Draußen auf See warten die Schiffe des Mahlstroms auf die Nachricht von seinem Tod.",
+          "Die Legion der Unsterblichen macht am Tor Lärm, damit du hineinschlüpfen kannst. Er durchschaut das sofort. Seine Wachen schickt er fort, sie kämen nur zu Schaden, und seine Festung lässt er warnen. Dann erklärt er sich dir, in aller Höflichkeit. Garlear ist er keiner. Seine Heimat lag in Trümmern, bis Gaius van Baelsar sie eroberte und ihre Söhne nach ihrem Wert beurteilte. Er sähe es ungern, wenn du dein Leben wegwirfst. Er hebt den Schild."
+        ],
+        "defeat": [
+          "Er lässt dich am Schild müde werden, so wie man ein Kind rennen lässt. Als du langsamer wirst, öffnen sich die Läufe, die darin stecken, und er treibt dich Schritt für Schritt den Kai entlang zurück, wobei er dich zweimal ermahnt, auf deine Füße zu achten. An der Kante packt er dich am Kragen, damit du nicht ertrinkst, und schlägt dich bewusstlos. „Das war tapfer versucht“, sagt er zu seinem Stab. „Schreibt das auf.“ Vielleicht ist das schon das Schlimmste.",
+          "Niemand tritt nach dir. Niemand lacht. Die Legionäre, aus sechs eroberten Ländern, treten mit entblößtem Haupt an, und der Praefectus hält an deinem Beispiel einen Vortrag darüber, was aus tapferen Leuten wird, die schlecht geführt werden. Deine Ausrüstung lässt er putzen, verzeichnen und an die jüngsten Rekruten verteilen, die Stiefel brauchen. Alles gegen Quittung. Dein Geldbeutel geht in deinem Namen an eine Soldatenwitwe.",
+          "Dann steigt eine weiße Fahne auf, und vier Mann tragen dich auf einer Tür zu Adalbert hinaus, gewaschen, die Hände gefaltet, einen Brief an die Brust geheftet. Das ganze Lager der Unsterblichen muss strammstehen, während er verlesen wird. Mit den besten Empfehlungen erstatte er die Hoffnung Eorzeas zurück. Er bedaure, dass man geglaubt habe, eine Person werde genügen. Wolle man noch jemanden schicken, bitte er um jemanden, der ausgeschlafen ist.",
+          "Auf See bleibt das Zeichen aus, und in Occidens hatte man eine Stunde Vorwarnung. Der Mahlstrom dreht ab, um drei Schiffe ärmer. Einen zweiten Teil der Operation gibt es nicht. Bis tief in die Nacht sitzen die Oberhäupter der drei Städte über dem Brief, und keiner findet darin ein Wort, über das man sich empören könnte. Gaius van Baelsar lässt ihnen noch einen Tag, um sich zu ergeben. Die Höflichkeit, sagt man in Ul'dah, hat ihnen den Rest gegeben."
+        ],
+        "title": "Mit besten Empfehlungen",
+        "reason": "Rhitahtyn lobte dich, schlug dich und schickte dich mit Brief zurück"
+      },
+      "fr": {
+        "background": [
+          "Il faut bien que la contre-offensive commence quelque part, et elle commence sur la côte pluvieuse du Thanalan occidental. Pour que l'Alliance atteigne un jour Ultima Arma, la légion du Loup noir doit d'abord perdre ses meilleures têtes, et la meilleure sur un champ de bataille est Rhitahtyn sas Arvina, qui commande à Castrum Occidens. Il inspecte aujourd'hui l'avant-poste du Cap Vendouest. Au large, les navires du Maelstrom attendent la nouvelle de sa mort.",
+          "Les Immortels font du vacarme aux portes pour que vous puissiez vous glisser à l'intérieur. Il l'a compris d'un coup d'œil. Il renvoie ses gardes, qui n'y gagneraient que des blessures, et fait prévenir sa forteresse. Puis il s'explique avec courtoisie. Il n'est pas garlemaldais. Sa patrie n'était que ruines avant que Gaius van Baelsar ne la conquière et ne juge ses enfants sur leur valeur. Il serait désolé de vous voir gâcher votre vie. Il lève son bouclier."
+        ],
+        "defeat": [
+          "Il vous laisse vous épuiser contre le bouclier, comme on laisse courir un enfant. Quand vous ralentissez, les canons qui y sont logés s'ouvrent, et il vous fait reculer pas à pas le long du quai, en vous rappelant deux fois de regarder où vous mettez les pieds. Au bord, il vous rattrape par le col, pour vous éviter la noyade, et vous assomme. « C'était une belle tentative », dit-il à son état-major. « Notez-le. » C'est peut-être bien le pire.",
+          "Personne ne vous frappe à terre. Personne ne rit. Les légionnaires, venus de six pays conquis, s'alignent tête découverte, et le préfet donne sur votre cas une leçon : ce qu'il advient des braves quand ils sont mal commandés. Il fait nettoyer votre équipement, en fait dresser la liste et le distribue aux plus jeunes recrues, qui ont besoin de bottes. Le tout contre reçu. Votre bourse part, en votre nom, chez une veuve de soldat.",
+          "Puis un drapeau blanc s'élève, et quatre hommes vous portent sur une porte jusqu'à Adalbert, toilette faite, mains jointes, une lettre épinglée sur la poitrine. Tout le camp des Immortels doit se tenir au garde-à-vous pour en entendre la lecture. Avec ses compliments, il leur restitue l'espoir d'Éorzéa. Il regrette qu'on ait cru une seule personne suffisante. S'ils souhaitent en envoyer une autre, il les prie d'en choisir une qui ait dormi.",
+          "En mer, le signal ne vient pas, et à Occidens, on a eu une heure pour se préparer. Le Maelstrom rebrousse chemin avec trois navires de moins. Il n'y aura pas de deuxième phase. Les dirigeants des trois cités veillent tard autour de cette lettre, sans y trouver un mot dont on puisse s'indigner. Gaius van Baelsar leur accorde un jour de plus pour se rendre. C'est la politesse, dit-on à Ul'dah, qui les a achevés."
+        ],
+        "title": "Avec ses compliments",
+        "reason": "Rhitahtyn vous a vaincu, félicité, puis renvoyé sur une porte avec un mot"
+      },
+      "zh": {
+        "background": [
+          "大反攻总得从什么地方开始，而它始于西萨纳兰阴雨连绵的海岸。同盟军想要接近究极神兵，就得先摘掉黑狼军团里最好的几颗脑袋。论野战指挥，其中最好的便是坐镇帝国西方堡的里塔提恩·萨斯·阿维纳。今天，他正在西风岬的据点视察。海面上，黑涡团的舰队在等他的死讯。",
+          "不灭队在大门口大张旗鼓，好让你趁机溜进来。他一眼就看穿了。他把卫兵都打发走，免得他们白白受伤，又派人去给要塞报信，然后彬彬有礼地跟你解释起来。他不是加雷马人。他的故乡原本一片废墟，是盖乌斯征服了那里，论本事而不论出身地任用那里的人。他不愿看你白白送命。说完，他举起了盾。"
+        ],
+        "defeat": [
+          "他由着你在盾牌上耗尽力气，就像由着孩子跑累为止。等你慢了下来，藏在盾里的枪口便一齐开火，逼着你沿码头一步步后退，其间他还提醒了你两次，当心脚下。退到边上，他一把揪住你的衣领，免得你掉进海里淹死，随后才把你打昏。“勇气可嘉。”他对幕僚说，“记下来。”说不定，这才是最难受的一句。",
+          "没有人踢你，也没有人笑。来自六个被征服国度的士兵们脱帽列队，军团长就拿你当例子，给大家讲了一课：勇敢的人若是跟错了指挥官，会落得怎样的下场。他命人把你的装备擦洗干净，登记造册，分给最年轻、最缺靴子的新兵，件件都开了收据。你的钱袋以你的名义寄给了一位阵亡士兵的遗孀。",
+          "随后升起一面白旗，四名士兵用一块门板把你抬到了阿达尔伯特面前。你被洗得干干净净，双手交叠，胸前别着一封信。不灭队全营都得立正站好，听人把信念完。信上说，谨此奉还艾欧泽亚的希望。诸位竟以为派一个人便已足够，他深表遗憾。倘若还要再派，恳请挑一位睡足了觉的。",
+          "海上始终没有等到信号，而西方堡提前一个钟头就做好了准备。黑涡团少了三条船，掉头返航。没有什么第二阶段了。三国首脑围着那封信坐到深夜，硬是找不出一个值得发火的字。盖乌斯又宽限了他们一天投降。乌尔达哈人说，真正压垮他们的，是那份客气。"
+        ],
+        "title": "谨此奉还",
+        "reason": "里塔提恩夸着你把你打败，附信一封，用门板抬了回去"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488709
+    ],
+    "note": "Devastation - Lahabrea in Thancred's body, in the burning Praetorium after the fall of the Ultima Weapon",
+    "text": {
+      "en": {
+        "background": [
+          "The Ultima Weapon is scrap, and Gaius van Baelsar lies somewhere beneath it. You ought to be running. The Praetorium is coming down around your ears, the ceruleum is burning, and outside half of Eorzea is cheering already. But someone is standing in the middle of the flames, and the flames step aside for him.",
+          "Lahabrea found the Garlean, flattered him, and put the spell into the machine's heart; he needed neither the man nor the Empire, only the havoc that calls his god back. Now he means to see to you himself. He wears a black robe and a red mask, and beneath them he wears Thancred, whose body he took, whose hands he uses. Strike too softly and you lose. Strike too hard, and you will have killed your friend. He knows that, and he spreads those hands in welcome."
+        ],
+        "defeat": [
+          "He need only take off the mask. For the blink of an eye it is Thancred's face, tired and surprised, and he says your name just as he used to say it. Your arm stops. That is all Lahabrea was waiting for. Darkness comes up through the floor, and the crystals that the Mother lent you go out one by one, with the small sound of lamps being pinched. “Thank you,” he says. “He was so sure you would hesitate.”",
+          "He walks once around you, as if around a purchase. Then he picks through what is left: a shard of a spent crystal, your insignia of the Scions, one glove with a burn across the palm, as a man would want who had dug for his friend with his bare hands. The rest he leaves to the ceiling. It takes the Immortal Flames two days to reach you, and they lift you out on a gun carriage, through a crowd that had come for the victory parade.",
+          "At your funeral in Ul'dah it is Thancred who speaks. People weep to see him alive. He leans on a stick, he holds up your glove, his voice breaks in the right places. He tells how you died: a little rashly, he says, against advice, but with the best of intentions. He asks for a minute's silence, and through the whole of it he looks over the bowed heads at Minfilia and smiles. She knows. She opens her mouth, and no one has an ear for her.",
+          "He is everyone's friend after that. He advises the Alliance, he sits with the council, he comforts cities in mourning. Wherever he has been, some beast tribe finds crystals by the cartload. Within the year there are four primals abroad and nobody left whom they cannot temper, and each year, on the anniversary, he lays a single flower on your stone, in front of witnesses."
+        ],
+        "title": "He Gave the Eulogy",
+        "reason": "Lahabrea killed you, then mourned you in public with Thancred's face"
+      },
+      "ja": {
+        "background": [
+          "アルテマウェポンは鉄屑となり、ガイウスはその下のどこかに埋まっている。走って逃げるべきときだ。魔導城は頭の上から崩れ、青燐水が燃え、外ではもう勝利の歓声が上がっている。だが炎のただ中に、誰かが立っていた。炎のほうが、道を譲っている。",
+          "ラハブレアはあの男を見出し、おだて、兵器の心核に魔法を仕込んだ。欲しかったのは帝国でも将軍でもない。神を呼び戻すための混沌だけだ。いま、邪魔者の始末は自分の手でつけるという。黒い法衣に赤い仮面、そしてその下に、サンクレッドを着ている。奪ったのは彼の体、使っているのは彼の手だ。手加減すれば負ける。本気で打てば、友を殺す。それを承知のうえで、男は歓迎するように両手を広げた。"
+        ],
+        "defeat": [
+          "仮面を外すだけでよかった。瞬きひとつのあいだ、そこにあったのは、疲れて、驚いたようなサンクレッドの顔だった。いつもの呼び方で、あなたの名を呼ぶ。腕が止まった。ラハブレアが待っていたのは、それだけだ。床から闇が噴き上がり、星の母に託された光のクリスタルが、灯芯をつまむような小さな音を立てて、ひとつずつ消えていく。「礼を言おう」と彼は言った。「この男は確信していたよ。お前なら、必ずためらうと」",
+          "買ったばかりの品を見るように、あなたのまわりを一周した。それから、要るものだけを拾い上げる。光を失ったクリスタルの欠片、暁の血盟の徽章、そして掌の焼けた手袋を片方。素手で友を掘り出そうとした男なら、持っていそうな品だった。残りは天井に任せた。不滅隊があなたに辿り着くまでに二日かかり、亡骸は砲車に載せられ、凱旋を見に集まった群衆のあいだを通っていった。",
+          "ウルダハの葬儀で弔辞を述べたのは、サンクレッドだった。生きていた彼を見て、人々は泣いた。杖に寄りかかり、あなたの手袋を掲げ、しかるべきところで声を詰まらせる。最期の様子も語られた。いささか無謀で、止めるのも聞かずに、しかし善意から出たことだった、と。一分間の黙祷を求め、そのあいだじゅう、垂れた頭の列の向こうからミンフィリアを見つめ、微笑んでいた。彼女は知っている。口を開いた。耳を貸す者は、いなかった。",
+          "それから彼は、皆の友となった。同盟軍に助言し、会議に席を占め、喪に服す街々を慰めて回る。彼の立ち寄った土地では、決まって蛮族が、山のようなクリスタルを手に入れた。一年と経たぬうちに四柱の蛮神が歩き回り、信徒にされずに立ち向かえる者は、もうひとりもいない。命日には毎年、証人たちの前で、あなたの墓に花が一輪、供えられる。"
+        ],
+        "title": "弔辞を読んだ男",
+        "reason": "サンクレッドの顔をしたラハブレアに殺され、その口で弔われた"
+      },
+      "de": {
+        "background": [
+          "Die Ultima-Waffe ist Schrott, und irgendwo darunter liegt Gaius van Baelsar. Eigentlich müsstest du rennen. Über dir bricht das Praetorium zusammen, das Erdseim brennt, und draußen jubelt schon halb Eorzea. Doch mitten in den Flammen steht jemand, und die Flammen machen ihm Platz.",
+          "Lahabrea hat den Garlear gefunden, ihm geschmeichelt und den Zauber ins Herz der Maschine gelegt. Er brauchte weder den Mann noch das Kaiserreich, nur das Chaos, das seinen Gott zurückruft. Um dich will er sich nun persönlich kümmern. Er trägt eine schwarze Robe und eine rote Maske, und darunter trägt er Thancred, dessen Körper er sich genommen hat, dessen Hände er benutzt. Schlägst du zu sacht, verlierst du. Schlägst du zu hart, hast du deinen Freund getötet. Das weiß er, und er breitet die Hände zum Willkommen aus."
+        ],
+        "defeat": [
+          "Er braucht nur die Maske abzunehmen. Einen Wimpernschlag lang ist es Thancreds Gesicht, müde und überrascht, und er sagt deinen Namen so, wie er ihn immer gesagt hat. Dein Arm hält inne. Auf mehr hat Lahabrea nicht gewartet. Finsternis bricht durch den Boden, und die Kristalle, die dir die Mutter geliehen hat, gehen einer nach dem anderen aus, mit dem kleinen Laut, mit dem man einen Docht ausdrückt. „Ich danke dir“, sagt er. „Er war sich so sicher, dass du zögern würdest.“",
+          "Er geht einmal um dich herum wie um eine Anschaffung. Dann sucht er sich heraus, was er braucht: den Splitter eines erloschenen Kristalls, dein Abzeichen der Morgenröte und einen Handschuh mit verbrannter Innenfläche, wie ihn jemand bei sich hätte, der mit bloßen Händen nach einem Freund gegraben hat. Den Rest überlässt er der Decke. Zwei Tage braucht die Legion der Unsterblichen bis zu dir. Auf einer Lafette fährt man dich durch die Menge, die zur Siegesparade gekommen war.",
+          "Bei deiner Trauerfeier in Ul'dah spricht Thancred. Die Leute weinen, weil er lebt. Er stützt sich auf einen Stock, er hält deinen Handschuh hoch, an den richtigen Stellen bricht ihm die Stimme. Er erzählt, wie du gestorben bist: ein wenig unbesonnen, gegen jeden Rat, doch in bester Absicht. Er bittet um eine Schweigeminute, und die ganze Minute lang sieht er über die gesenkten Köpfe hinweg Minfilia an und lächelt. Sie weiß es. Sie öffnet den Mund, und niemand hat ein Ohr für sie.",
+          "Danach ist er jedermanns Freund. Er berät die Allianz, er sitzt in den Versammlungen, er tröstet die trauernden Städte. Wo er gewesen ist, findet bald ein Stamm der Wilden karrenweise Kristalle. Binnen eines Jahres ziehen vier Primae umher, und keiner ist mehr da, der ihnen widersteht. Jedes Jahr aber legt er am Todestag eine einzelne Blume auf deinen Stein, stets vor Zeugen."
+        ],
+        "title": "Er hielt die Trauerrede",
+        "reason": "Lahabrea tötete dich und beweinte dich dann mit Thancreds Gesicht"
+      },
+      "fr": {
+        "background": [
+          "Ultima Arma n'est plus que ferraille, et Gaius van Baelsar gît quelque part dessous. Vous devriez courir. Le Praetorium s'effondre sur votre tête, le céruleum brûle, et dehors, la moitié d'Éorzéa crie déjà victoire. Mais quelqu'un se tient au milieu des flammes, et les flammes s'écartent devant lui.",
+          "Lahabrea a trouvé l'Impérial, l'a flatté et a logé le sortilège dans le cœur de la machine. Il n'avait besoin ni de l'homme ni de l'Empire, seulement du chaos qui rappellera son dieu. Il entend maintenant s'occuper de vous en personne. Il porte une robe noire, un masque rouge et, dessous, il porte Thancred, dont il a pris le corps, dont il emploie les mains. Frappez trop doucement, et vous perdez. Trop fort, et vous aurez tué votre ami. Il le sait, et il ouvre ces mains en signe de bienvenue."
+        ],
+        "defeat": [
+          "Il lui suffit d'ôter le masque. Le temps d'un battement de cils, c'est le visage de Thancred, las, étonné, et il prononce votre nom comme il l'a toujours fait. Votre bras s'arrête. Lahabrea n'attendait que cela. Les ténèbres percent le sol, et les cristaux que la Mère vous avait prêtés s'éteignent un à un, avec le petit bruit d'une mèche que l'on pince. « Merci », dit-il. « Il était si certain que vous hésiteriez. »",
+          "Il fait une fois le tour de votre corps, comme autour d'une acquisition. Puis il prélève ce qu'il lui faut : un éclat de cristal mort, votre insigne des Héritiers, un gant brûlé à la paume, tel qu'en aurait un homme qui a creusé sans outil, de ses doigts, pour retrouver son ami. Le reste, il le laisse au plafond. Les Immortels mettent deux jours à vous atteindre. On vous ramène sur un affût de canon, à travers la foule venue pour le défilé de la victoire.",
+          "À vos funérailles, à Ul'dah, c'est Thancred qui prend la parole. Les gens pleurent de le voir en vie. Il s'appuie sur une canne, il brandit votre gant, sa voix se brise aux bons endroits. Il raconte votre mort : un peu téméraire, contre tous les avis, mais pleine de bonnes intentions. Il demande une minute de silence et, d'un bout à l'autre, par-dessus les têtes baissées, il regarde Minfilia en souriant. Elle sait. Elle ouvre la bouche, et personne n'a d'oreille pour elle.",
+          "Après cela, il est l'ami de tous. Il conseille l'Alliance, siège aux assemblées, console les villes en deuil. Partout où il passe, une tribu barbare met la main sur des charretées de cristaux. Avant un an, quatre Primordiaux parcourent le pays, et il n'y a plus personne pour leur résister sans leur céder son âme. Chaque année, au jour anniversaire, il dépose une fleur unique sur votre pierre, toujours devant témoins."
+        ],
+        "title": "L'éloge funèbre",
+        "reason": "Lahabrea vous a tué, puis pleuré en public sous les traits de Thancred"
+      },
+      "zh": {
+        "background": [
+          "究极神兵成了一堆废铁，盖乌斯就埋在底下的某个地方。你本该拔腿就跑。魔导城正在你头顶崩塌，青磷水四处燃烧，而外面，半个艾欧泽亚已经在欢呼胜利了。可是火海正中站着一个人，火焰还纷纷给他让路。",
+          "是拉哈布雷亚找上了那个帝国人，奉承他，又把魔法藏进了兵器的核心。他要的既不是那个人，也不是帝国，只是能把他的神唤回来的混沌。现在，他打算亲手料理你。他穿着黑色长袍，戴着红色面具，而在这底下，他还穿着桑克瑞德：身体是夺来的，用的是他的手。你出手轻了，会输；出手重了，就等于杀了自己的朋友。他很清楚这一点，所以张开那双手，像在欢迎你。"
+        ],
+        "defeat": [
+          "他只需要摘下面具。一眨眼的工夫，那是桑克瑞德的脸，疲惫，带着点惊讶，用从前一贯的口气叫了你的名字。你的手臂停住了。拉哈布雷亚等的就是这个。黑暗从地底涌了上来，母亲借给你的水晶一颗接一颗地熄灭，发出指尖掐灭灯芯似的轻响。“多谢。”他说，“他一直很有把握，说你一定会犹豫。”",
+          "他绕着你走了一圈，像在验看一件刚买到手的东西。然后他挑了几样用得上的：一块熄灭的水晶碎片，你的拂晓血盟徽章，还有一只掌心烧焦的手套，一个赤手空拳刨过废墟寻找朋友的人，身上就该有这么一只。剩下的，他留给了天花板。不灭队花了两天才挖到你，把你放在炮车上运出来，从前来观看凯旋游行的人群中间穿过。",
+          "你在乌尔达哈的葬礼上，致悼词的是桑克瑞德。人们看见他还活着，都哭了。他拄着拐杖，举起你的手套，该哽咽的地方便哽咽。他讲述了你是怎么死的：有些鲁莽，谁的劝告也不听，但出发点总归是好的。他请大家默哀一分钟，而在这整整一分钟里，他越过一片低垂的头，望着敏菲利亚，微笑着。她知道。她张开了嘴，没有一个人听她说话。",
+          "从那以后，他成了所有人的朋友。他为同盟军出谋划策，在议事席上占着一个位子，去各座服丧的城市慰问。他去过的地方，总有哪一支蛮族忽然得到成车的水晶。不出一年，就有四位蛮神在大地上行走，而能与之对抗又不沦为信徒的人，一个也不剩了。每年到了忌日，他都会当着证人的面，在你的墓前放上一枝花。"
+        ],
+        "title": "致悼词的人",
+        "reason": "拉哈布雷亚杀了你，又顶着桑克瑞德的脸在葬礼上哭你"
+      }
+    }
+  }
+]

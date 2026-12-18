@@ -1,0 +1,470 @@
+[
+  {
+    "battles": [
+      142
+    ],
+    "note": "Dragoon's Fate (dragoon quest) - Graoully near the Dreaming Dragon",
+    "text": {
+      "en": {
+        "background": [
+          "Heustienne Truethrust was one of Ishgard's finest lances until a dragon named Graoully destroyed what she had sworn to guard. Then she drank dragon's blood to become strong enough to kill him. Now scales creep over her skin, the inquisition would burn her for them, and every day the thirst is a little louder.",
+          "The Observatorium has worked out where Graoully will pass next, close to the Dreaming Dragon in the western highlands. Ser Alberic wants her back alive and has asked you to help. You followed her by the dead she left behind, one heretic after another, and a single line of footprints that never once stepped aside. It ends here. She nods to you without turning her head, because above the ridge a great pair of wings has blotted out the snow."
+        ],
+        "defeat": [
+          "Graoully ignores you for as long as he can. He has come for the woman with his blood on her breath, and you are something that keeps getting between his teeth. At last he pins you beneath one wing, turns you over to see whether you bear scales as well, finds none, and snorts. The steam freezes on your face. “This one is only itself,” he says. “How sad. Let us find it an occupation.”",
+          "He takes you by the cloak and drags you, not far up, not fast, in wide loops across the snowfield, so that your body writes a furrow nobody could miss. Wherever the slope is steep he lets go and watches you slide. Pieces of your gear mark the way like pebbles in a fairy tale: a boot, a glove, a buckle, the other boot. He is laying a trail for her, as she laid one for you.",
+          "And she follows it. Lame, her lance broken, she collects the pieces one by one and carries them in her arms. At the end of the furrow you sit against a rock with a hollow stone in your lap, and in the hollow there is dragon's blood, still warm. She has only to drink, and she will be strong enough to avenge you. Graoully lies down on the ridge, crosses his claws, and waits.",
+          "Ser Alberic and her father arrive the next day and find two sets of tracks, one of them no longer human. The inquisition adds her name to its books beside the word it always had ready. In Ishgard they say the Azure Dragoon was sent out to bring her home, and delivered her."
+        ],
+        "title": "A Furrow in the Snow",
+        "reason": "Graoully dragged you through the snow to lay a trail for Heustienne"
+      },
+      "ja": {
+        "background": [
+          "ウスティエヌは、イシュガルドでも指折りの槍の使い手だった。守ると誓ったものを、血竜グラウリーに滅ぼされるまでは。彼女は仇を討つ力を得るために竜の血を口にした。今では肌に鱗が浮き、異端審問官に見つかれば火刑は免れない。渇きの声は、日ごとに大きくなっている。",
+          "アドネール占星台が、グラウリーの次の飛来先を割り出した。クルザス西部高地、臥竜島のあたりだという。アルベリクは彼女を生きて連れ戻したいと願い、あなたに助力を求めた。道しるべは、点々と転がる異端者の骸と、一度も脇へ逸れない一筋の足跡だった。それがここで終わっている。彼女は振り返らずに頷いた。稜線の上で、大きな翼が降る雪を遮ったからだ。"
+        ],
+        "defeat": [
+          "グラウリーは、できるかぎりあなたを無視した。目当ては自分の血の匂いをさせる女であり、あなたは歯の間に何度も挟まる何かでしかない。ついには片翼の下に押さえ込み、鱗があるかと裏返し、ひとつもないと知ると鼻を鳴らした。その湯気が顔で凍りつく。『こやつは、ただのこやつか。哀れな。仕事をくれてやろう』。",
+          "外套を咥え、引きずる。高くも速くもなく、雪原に大きな輪を描きながら、誰の目にもとまる溝をあなたの体で刻んでいく。斜面が急になると口を離し、滑り落ちるのを眺めた。装備は、童話に出てくる小石のように点々と道に残る。長靴、手袋、留め金、もう片方の長靴。彼女があなたに残したように、今度は竜が、彼女のために道しるべを置いているのだった。",
+          "彼女は追ってきた。折れた槍を杖に、落ちた物をひとつずつ拾い、腕に抱えて。溝の果てで、あなたは岩にもたれて座っている。膝には窪んだ石、窪みには、まだ温かい竜の血。飲みさえすれば、仇を討てるだけの力が手に入る。グラウリーは稜線に寝そべり、前足を組んで待った。",
+          "翌日、アルベリクと彼女の父が見つけたのは二筋の足跡で、片方はもう人のものではなかった。異端審問官は、前から用意してあった言葉の隣に彼女の名を書き入れる。皇都ではこう語られている。蒼の竜騎士は彼女を連れ戻しに遣わされ、竜のもとへ届けてきたのだ、と。"
+        ],
+        "title": "雪に刻んだ溝",
+        "reason": "グラウリーに雪原を引きずられ、ウスティエヌを誘う道しるべにされた"
+      },
+      "de": {
+        "background": [
+          "Heustienne war eine der besten Lanzen Ishgards, bis der Drache Graoully vernichtete, was sie zu schützen geschworen hatte. Um stark genug für die Rache zu werden, trank sie Drachenblut. Nun kriechen ihr Schuppen über die Haut, die Inquisition würde sie dafür verbrennen, und mit jedem Tag wird der Durst ein wenig lauter.",
+          "Das Observatorium hat berechnet, wo Graoully als Nächstes vorbeizieht, nahe dem Träumenden Drachen im westlichen Hochland. Alberic will sie lebend zurück und hat dich um Hilfe gebeten. Gefolgt bist du ihr anhand der Toten, ein Häretiker nach dem anderen, und einer einzelnen Fußspur, die kein einziges Mal ausweicht. Hier endet sie. Heustienne nickt dir zu, ohne den Kopf zu wenden, denn über dem Grat hat ein gewaltiges Flügelpaar den Schnee verdunkelt."
+        ],
+        "defeat": [
+          "Graoully übersieht dich, solange es geht. Er will die Frau, deren Atem nach seinem Blut riecht, und du bist nur etwas, das ihm ständig zwischen die Zähne gerät. Schließlich klemmt er dich unter einen Flügel, dreht dich um, sucht nach Schuppen, findet keine und schnaubt. Der Dampf gefriert dir auf dem Gesicht. „Das hier ist bloß es selbst“, sagt er. „Wie traurig. Geben wir ihm eine Aufgabe.“",
+          "Er packt dich am Umhang und schleift dich fort, nicht hoch und nicht schnell, in weiten Bögen über das Schneefeld, bis dein Körper eine Furche gezogen hat, die niemand übersehen kann. Wo der Hang steil ist, lässt er los und sieht dir beim Rutschen zu. Teile deiner Ausrüstung säumen den Weg wie Kieselsteine im Märchen: ein Stiefel, ein Handschuh, eine Schnalle, der andere Stiefel. Er legt ihr eine Spur, so wie sie dir eine gelegt hat.",
+          "Und sie folgt ihr. Hinkend, die Lanze gebrochen, sammelt sie Stück um Stück ein und trägt alles in den Armen. Am Ende der Furche lehnst du an einem Felsen, einen hohlen Stein im Schoß, und in der Höhlung steht Drachenblut, noch warm. Sie braucht nur zu trinken, dann ist sie stark genug, dich zu rächen. Graoully legt sich auf den Grat, kreuzt die Krallen und wartet.",
+          "Am nächsten Tag finden Alberic und ihr Vater zwei Spuren, und eine davon ist nicht mehr menschlich. Die Inquisition schreibt Heustiennes Namen neben das Wort, das sie schon immer bereithielt. In Ishgard erzählt man sich, der Azur-Drachenreiter sei ausgeschickt worden, sie heimzuholen, und habe sie geliefert."
+        ],
+        "title": "Eine Furche im Schnee",
+        "reason": "Graoully zog mit dir eine Spur durch den Schnee, um Heustienne zu locken"
+      },
+      "fr": {
+        "background": [
+          "Heustienne était l'une des meilleures lances d'Ishgard, jusqu'à ce que le dragon Graoully détruise ce qu'elle avait juré de protéger. Pour devenir assez forte et le tuer, elle a bu du sang de dragon. Des écailles lui gagnent maintenant la peau, l'Inquisition la brûlerait pour cela, et chaque jour, la soif parle un peu plus fort.",
+          "Les astrologues ont calculé où Graoully passerait ensuite, près de l'île de Rêvedragon, dans les Hautes terres. Alberic veut la ramener vivante et a demandé votre aide. Vous avez suivi la jeune femme à ses morts, un hérétique après l'autre, et à une seule ligne d'empreintes qui ne fait jamais le moindre détour. Elle s'arrête ici. Heustienne vous salue sans tourner la tête, car au-dessus de la crête, une immense paire d'ailes vient d'effacer la neige."
+        ],
+        "defeat": [
+          "Graoully vous ignore aussi longtemps qu'il le peut. Il est venu pour la femme dont l'haleine sent son propre sang, et vous n'êtes qu'une chose qui ne cesse de se loger entre ses dents. Il finit par vous coincer sous une aile, vous retourne pour voir si vous avez des écailles, n'en trouve aucune et souffle du nez. La vapeur gèle sur votre visage. « Celui-là n'est que lui-même, dit-il. Quelle tristesse. Donnons-lui un emploi. »",
+          "Il vous prend par la cape et vous traîne, sans hâte, en larges boucles à travers le champ de neige, si bien que votre corps y trace un sillon que nul ne saurait manquer. Là où la pente est raide, il vous lâche et vous regarde glisser. Votre équipement jalonne le chemin comme les cailloux d'un conte : une botte, un gant, une boucle, l'autre botte. Il prépare une piste pour elle, comme elle en avait laissé une pour vous.",
+          "Et elle la suit. Boitant, la lance brisée, elle ramasse les morceaux un à un et les porte dans ses bras. Au bout du sillon, votre corps est adossé à un rocher, une pierre creuse sur les genoux, et dans ce creux fume encore du sang de dragon. Qu'elle boive, et elle aura la force de vous venger. Graoully se couche sur la crête, croise les griffes et attend.",
+          "Le lendemain, Alberic et le père de la jeune femme trouvent deux pistes, dont l'une n'est plus humaine. L'Inquisition inscrit son nom à côté du mot qu'elle tenait prêt depuis toujours. À Ishgard, on raconte que le Dragon d'azur devait la ramener chez elle, et qu'il l'a livrée à domicile."
+        ],
+        "title": "Un sillon dans la neige",
+        "reason": "Graoully vous a traîné dans la neige pour attirer Heustienne à lui"
+      },
+      "zh": {
+        "background": [
+          "厄丝蒂安曾是伊修加德数一数二的枪手，直到血龙格劳利毁掉了她发誓守护的一切。为了得到足以复仇的力量，她喝下了龙血。如今鳞片正爬上她的皮肤，异端审问官若是知道，必定会把她送上火刑架。而那股渴意，一天比一天更响亮。",
+          "占星台推算出了格劳利下一次出没的地方，就在西部高地的卧龙岛附近。雅伯里克想让她活着回来，于是请你相助。你循着她留下的尸体一路追来，一个又一个异端者，还有一行从不绕道的孤零零的脚印。脚印到这里为止。她没有回头，只朝你点了点头，因为山脊上方，一双巨大的翅膀遮住了漫天的雪。"
+        ],
+        "defeat": [
+          "格劳利尽可能地不理睬你。他要找的是那个呼吸里带着他血味的女人，而你只是一样老往他牙缝里钻的东西。他终于不耐烦了，用一只翅膀把你压住，翻过来看看你身上有没有鳞片，一片也没找着，便哼了一声，鼻息在你脸上结成了冰。“这一个，不过就是它自己。”他说，“真可怜。给它找点事做吧。”",
+          "他叼住你的斗篷，拖着你走，飞得不高，也不快，在雪原上绕着大圈，用你的身体犁出一道谁也不会看漏的沟。碰上陡坡，他就松开嘴，看着你往下滑。你的装备一路散落，像童话里的小石子：一只靴子，一只手套，一枚搭扣，另一只靴子。他在给她留路标，就像她给你留的一样。",
+          "她真的跟来了。她一瘸一拐，长枪断了，把东西一件件捡起来抱在怀里。沟的尽头，你靠着岩石坐着，膝上搁着一块凹陷的石头，凹处盛着龙血，还是温的。只要喝下去，她就有力气替你报仇。格劳利在山脊上趴下，交叠起两只前爪，等着。",
+          "第二天，雅伯里克和她的父亲赶到时，雪地上有两行足迹，其中一行已经不是人的了。异端审问官把她的名字，写在了早就备好的那个词旁边。皇都里的人说，苍天之龙骑士奉命去接她回家，结果把她送到了龙的门口。"
+        ],
+        "title": "雪地上的一道沟",
+        "reason": "格劳利拖着你在雪原上犁出一道沟，引厄丝蒂安自投罗网"
+      }
+    }
+  },
+  {
+    "battles": [
+      134
+    ],
+    "note": "Hands of Healing (white mage quest) - Alaqa's zombie dragon in Mourn",
+    "text": {
+      "en": {
+        "background": [
+          "Alaqa's tribe harmed no one, and for that they were spat upon and driven off from one pasture to the next. She is the one who decided to repay it. Out of the taint, the filth that gathers where aether goes stagnant, she has learned to feed dead flesh, and the Twelveswood was only where she practiced.",
+          "The Seedseers Raya-O and A-Ruhn have left their forest for the first time to stop her, and Eschiva, who had nearly given up on both of them, has come along. A-Ruhn felt the sickness in the water as far off as Tailfeather. You traced it to the cavern of Mourn, deep among the dragons, and came minutes too late. Behind Alaqa, something with a broken spine and no eyes is trying out its legs. It can live only where the taint is, she explains to you. So she is going to put it everywhere."
+        ],
+        "defeat": [
+          "You heal the ground and it sours again. You heal it once more, and by now the dragon has understood whom it has to thank for that itch. It does not bite, it leans on you. A rotting flank as heavy as a barn settles over your legs, then your chest, with a long wet sigh, and the last clean spot of earth in the cavern disappears beneath it, and you along with it.",
+          "When her pet has finally been coaxed off, Alaqa kneels beside you with a slate. She is not cruel. She is busy. She raises your arm, notes how long it stays up, drips some taint on your sleeve, waits, writes, shakes her head. “Too much light in it. It will not take.” Two soulless pages carry you to the shelf with the failures, between a karakul and half a wyvern, and a soulless knight, whose orders nobody ever cancelled, salutes you each time he passes.",
+          "Your staff of office, or whatever it was that you were so proud of, she uses to stir the basin. Raya-O's horns, she remarks, are far more interesting, and her gaze stays on the girl.",
+          "The dragon leaves Mourn within the week, trotting after a cart of barrels like a calf after a pail. Where the barrels drip, the grass goes gray, and where the grass is gray, it can walk. The Elder Seedseer waits at Camp Tranquil for a brother and sister, until the spring beside the camp begins to smell."
+        ],
+        "title": "Failed Specimen",
+        "reason": "Alaqa's dead dragon sat on you, and she shelved you with the rejects"
+      },
+      "ja": {
+        "background": [
+          "アラカの部族は誰も傷つけなかった。それなのに唾を吐かれ、牧草地から牧草地へと追い立てられた。その借りを返すと決めたのが彼女である。エーテルの淀みに溜まる「不浄なるもの」で、死んだ肉を養う術を覚えた。黒衣森は、ほんの練習場にすぎなかった。",
+          "彼女を止めるため、角尊ラヤ・オとア・ルンは初めて森を出た。ふたりを見限りかけていたエシヴァも一緒だ。ア・ルンは、テイルフェザーにいるうちから水の病を感じ取っていた。たどり着いたのは、竜の棲みかの奥、モーン大岩窟。だが、数分だけ遅かった。アラカの背後で、背骨の折れた、目のない何かが、脚の具合を試している。あれは不浄のある場所でしか生きられない、と彼女は説明した。だから、どこもかしこも不浄にするのだ、と。"
+        ],
+        "defeat": [
+          "地を癒せば、また濁る。もう一度癒したところで、竜は、このむず痒さが誰の仕業なのかを理解した。噛みはしない。もたれかかってきたのだ。納屋ほども重い腐った横腹が、湿った長いため息とともに、脚へ、胸へと乗ってくる。岩窟に残った最後の清い土が隠れ、あなたもその下に消えた。",
+          "竜をなだめて退かせると、アラカは石板を手に傍らへ膝をついた。残酷なのではない。忙しいのだ。あなたの腕を持ち上げ、落ちるまでの間を数え、袖に不浄を一滴垂らし、待ち、書き、首を振る。「光が強すぎる。根づかない」。魂のない侍従がふたり、失敗作の棚へあなたを運んだ。羊と、飛竜の半身の間だ。命令を取り消してくれる者のない魂なき騎士が、通るたびに律儀な敬礼をしていく。",
+          "あなたがあれほど誇りにしていた得物は、水盤をかき混ぜる棒になった。ラヤ・オの角のほうがずっと面白い、と彼女はつぶやき、その目は幼い角尊から離れなかった。",
+          "一週間と経たずに、竜はモーンを出た。桶を積んだ荷車のあとを、乳桶を追う仔牛のようについていく。桶から滴れば草が灰色になり、草が灰色になれば、竜はそこを歩ける。キャンプ・トランキルではカヌ・エが弟と妹の帰りを待っていた。そばの泉が、臭い始めるまで。"
+        ],
+        "title": "失敗作の棚",
+        "reason": "腐った竜にのしかかられ、アラカに不良標本として棚へ片付けられた"
+      },
+      "de": {
+        "background": [
+          "Alaqas Stamm hat niemandem etwas getan, und trotzdem spuckte man sie an und jagte sie von einer Weide zur nächsten. Sie hat beschlossen, das heimzuzahlen. Mit der Verderbnis, dem Schmutz, der sich sammelt, wo Äther stockt, kann sie inzwischen totes Fleisch ernähren. Der Finsterwald war nur ihr Übungsplatz.",
+          "Um sie aufzuhalten, haben Raya-O und A-Ruhn zum ersten Mal ihren Wald verlassen. Eschiva, die beide fast schon aufgegeben hatte, ist mitgekommen. A-Ruhn spürte die Krankheit im Wasser schon in Fiederhag. Die Spur führte euch nach Mourn, mitten ins Gebiet der Drachen, und ihr kommt ein paar Minuten zu spät. Hinter Alaqa probiert etwas mit gebrochenem Rückgrat und ohne Augen seine Beine aus. Es kann nur dort leben, wo Verderbnis ist, erklärt sie. Darum wird sie sie überall hinbringen."
+        ],
+        "defeat": [
+          "Du heilst den Boden, und er kippt wieder um. Du heilst ihn noch einmal, und nun hat der Drache begriffen, wem er das Jucken verdankt. Er beißt nicht, er lehnt sich an. Eine faulende Flanke, schwer wie eine Scheune, senkt sich mit einem langen, feuchten Seufzer auf deine Beine, dann auf deine Brust. Das letzte saubere Fleckchen Erde in der Höhle verschwindet darunter und du gleich mit.",
+          "Als sie ihr Tierchen endlich heruntergelockt hat, kniet Alaqa mit einer Schiefertafel neben dir. Sie ist nicht grausam, sie hat zu tun. Sie hebt deinen Arm, notiert, wie lange er oben bleibt, träufelt dir Verderbnis auf den Ärmel, wartet, schreibt, schüttelt den Kopf. „Zu viel Licht darin. Es schlägt nicht an.“ Zwei seelenlose Pagen tragen dich ins Regal zu den Fehlversuchen, zwischen ein Karakul und einen halben Wyvern. Ein seelenloser Ritter, dessen Befehle nie jemand aufgehoben hat, salutiert jedes Mal, wenn er an dir vorbeikommt.",
+          "Mit der Waffe, auf die du so stolz warst, rührt sie das Becken um. Raya-Os Hörner seien viel interessanter, bemerkt sie, und ihr Blick bleibt an dem Mädchen hängen.",
+          "Noch in derselben Woche verlässt der Drache Mourn. Er trottet einem Karren voller Fässer hinterher wie ein Kalb dem Eimer. Wo die Fässer tropfen, wird das Gras grau, und wo das Gras grau ist, kann er gehen. In Camp Seelenruhe wartet man auf die Geschwister, bis die Quelle neben dem Lager zu riechen beginnt."
+        ],
+        "title": "Fehlversuch im Regal",
+        "reason": "Alaqas toter Drache lag auf dir, dann kamst du zu den Fehlversuchen"
+      },
+      "fr": {
+        "background": [
+          "La tribu d'Alaqa n'avait fait de mal à personne. On lui a craché dessus tout de même, et on l'a chassée de pâturage en pâturage. C'est elle qui a décidé de rendre la monnaie. Avec la souillure, cette crasse qui s'amasse là où l'éther croupit, elle a appris à nourrir les chairs mortes. La forêt de Sombrelinceul ne lui a servi que de terrain d'essai.",
+          "Pour l'arrêter, Raya-O et A-Ruhn ont quitté leur forêt, et Eschiva, qui avait presque renoncé à eux, les accompagne. A-Ruhn a senti le mal dans l'eau dès La Penne. Vous l'avez suivi jusqu'à la caverne de Morne, en plein territoire des dragons, et vous arrivez quelques minutes trop tard. Derrière Alaqa, une chose à l'échine brisée, sans yeux, essaie ses pattes. Elle ne peut vivre que dans la souillure, vous explique-t-elle. Elle compte donc en mettre partout."
+        ],
+        "defeat": [
+          "Vous purifiez le sol, il tourne de nouveau. Vous recommencez, et cette fois, le dragon a compris à qui il doit ces démangeaisons. Il ne mord pas, il s'appuie. Un flanc pourri, lourd comme une grange, s'affaisse sur vos jambes, puis sur votre poitrine, avec un long soupir mouillé, et le dernier coin de terre propre de la caverne disparaît dessous. Vous aussi.",
+          "Quand elle a enfin persuadé son animal de se lever, Alaqa s'agenouille près de vous, une ardoise à la main. Elle n'est pas cruelle, elle est occupée. Elle soulève votre bras, note combien de temps il reste en l'air, verse une goutte de souillure sur votre manche, attend, écrit, secoue la tête. « Trop de lumière là-dedans. Cela ne prendra pas. » Deux pages sans âme vous portent sur l'étagère des essais manqués, entre un karakul et une moitié de wyverne. Un chevalier sans âme, dont personne n'a jamais levé les ordres, vous salue à chaque passage.",
+          "De cette arme dont vous étiez si fier de prendre soin, elle se sert pour remuer la cuve. Les cornes de Raya-O, remarque-t-elle, sont bien plus intéressantes, et son regard s'attarde sur la jeune fille.",
+          "Dans la semaine, le dragon quitte Morne. Il trottine derrière une charrette de tonneaux comme un veau derrière un seau. Là où les tonneaux gouttent, l'herbe devient grise, et là où l'herbe est grise, il peut marcher. Au camp des Sentes tranquilles, on attend le frère et la sœur jusqu'à ce que la source voisine commence à sentir."
+        ],
+        "title": "Un essai manqué",
+        "reason": "Un dragon mort s'est couché sur vous, puis Alaqa vous a mis au rebut"
+      },
+      "zh": {
+        "background": [
+          "阿拉嘉的部族从没伤害过谁，却处处遭人唾弃，被从一片草场赶到另一片草场。决心要讨回这笔账的人是她。以太淤积之处会生出“不净之物”，她学会了用这种污秽去喂养死去的血肉。黑衣森林，不过是她练手的地方。",
+          "为了阻止她，角尊拉雅·奥和阿·卢恩第一次离开了森林，差点对他们死心的艾希娃也一同前来。还在尾羽集落时，阿·卢恩就感觉到水里有病。你们循迹来到龙族盘踞之地深处的大岩窟，却迟了几分钟。阿拉嘉身后，一个断了脊梁、没有眼睛的东西，正在试自己的腿脚。它只能在有不净之物的地方活着，她向你解释说。所以，她打算让不净之物无处不在。"
+        ],
+        "defeat": [
+          "你净化了地面，它又变浊；你再净化一次，这时龙终于弄明白，身上这股痒劲是拜谁所赐。它没有咬你，只是靠了过来。一整面腐烂的、谷仓般沉重的侧腹，伴着一声又长又湿的叹息，先压上你的腿，再压上你的胸口。岩窟里最后一块干净的土不见了，你也跟着不见了。",
+          "好不容易哄开了宠物，阿拉嘉拿着石板在你身边跪下。她并不残忍，只是很忙。她抬起你的胳膊，数它过多久才落下去，往你袖子上滴一滴不净之物，等一等，记一笔，摇摇头。“光太多了，养不活。”两名无魂侍从把你搬上放失败品的架子，左边是一头绵羊，右边是半条飞龙。还有一名无魂骑士，从来没有人替他撤销命令，每次经过都向你敬个礼。",
+          "你曾经那么引以为傲的武器，被她拿去搅池子了。拉雅·奥的角倒有意思得多，她自言自语道，目光一直停在那位小角尊身上。",
+          "不到一个星期，龙就离开了岩窟。它跟在一车木桶后面，像小牛跟着奶桶一样颠颠地走。木桶滴到哪里，哪里的草就变灰；草灰到哪里，它就能走到哪里。恬静路营地里，人们还在等那对姐弟回来，直到营地边的泉水开始发臭。"
+        ],
+        "title": "架子上的失败品",
+        "reason": "腐烂的龙躺在你身上，阿拉嘉嫌你没用，把你摆上了废品架"
+      }
+    }
+  },
+  {
+    "battles": [
+      148
+    ],
+    "note": "A Flare for the Dramatic (summoner quest) - the four black-masked Ascians before the Great Gubal Library",
+    "text": {
+      "en": {
+        "background": [
+          "Ascians are said to be immortal. Y'mhitra thinks that depends on the mask. The ones in black, she argues, cannot simply flee into the rift and return. They need an empty body close at hand. Corner one where there are no dead lying about, strike him hard enough, and he may stay dead.",
+          "So she has spread the tale that the three of you are off to the Great Gubal Library for a forbidden tome, and walked you out into the empty hinterlands with Captain Dancing Wolf, who has a whole patrol to avenge. The bait has been taken a little too well. The Ascian of the Twelfth Chalice is waiting on the library steps, and he has brought the Sword, the Staff and the Pentacle. They served Lahabrea. You slew him. They would like a word about that."
+        ],
+        "defeat": [
+          "Four suits, and you have nothing in your hand. The Sword cuts off your retreat, the Staff breaks your guard, the Pentacle pulls stars out of the afternoon sky, and the Chalice waits until you finally gather your last great flare, and then pours it out on the steps like stale wine. “Was that the trick?” he asks Y'mhitra. “All this way, and that was the trick?”",
+          "They have time, so they play for you. The four sit down on the stairs with your body laid across two of them as a table. Your weapon is the first stake, your boots the second, then your cloak, your purse, the letters from your coat pocket, which the Staff reads aloud with feeling before he raises. The Pentacle cheats. Nobody minds. Dancing Wolf has been left alive and upright so there is somebody to hold the cards that are out of play.",
+          "At the end all that remains to be won is you. They look at their hands, they look at you, and one after the other they pass.",
+          "One detail of Y'mhitra's theory was correct, however. A black mask needs an empty body nearby, and now there is one. Some days later someone with your face comes through the gates of Ul'dah and waves to the guards. Friends remark that you have become so quiet. You are invited everywhere, shown everything, and the Scions save you a seat at the table."
+        ],
+        "title": "Stakes of the Game",
+        "reason": "Four Ascians gambled for your gear, and not one wanted to win you"
+      },
+      "ja": {
+        "background": [
+          "アシエンは不死だという。ヤ・ミトラに言わせれば、それは仮面の色による。黒い仮面の者は、次元の狭間へ逃げ込んで戻ってくることができない。すぐそばに、空の器が要るのだ。骸ひとつない場所に誘い出し、ありったけの力で撃てば、死んだままにしておけるかもしれない。",
+          "そこで彼女は、三人で禁書を求めてグブラ幻想図書館へ向かうと噂を流し、人気のない低地ドラヴァニアへあなたを連れ出した。部下を殺されたダンシング・ウルフも一緒だ。餌は少々、効きすぎた。図書館の階段で待っていたのは十二杯のアシエン。それに、剣と杖と貨の三人も連れている。彼らはラハブレアに仕えていた。そのラハブレアを倒したのは、あなただ。その件で話があるという。"
+        ],
+        "defeat": [
+          "四つの組札が揃い、あなたの手札は空だった。剣が退路を断ち、杖が守りを砕き、貨が昼の空から星を引き落とす。杯は、あなたが最後の大技を練り上げるまで待ち、気の抜けた酒でも捨てるように、それを石段にこぼしてみせた。「今のが秘策か」と、彼はヤ・ミトラに尋ねる。「はるばるここまで来て、今のが？」",
+          "時間はある。四人は、あなたを賭けて遊ぶことにした。石段に腰を下ろし、その体を渡して卓にする。最初の賭け金は武器、次が長靴、外套、財布、それから胸の手紙。杖が感情たっぷりに読み上げてから、賭け金を吊り上げた。貨がいかさまをしたが、誰も気にしない。ダンシング・ウルフは立ったまま生かされていた。捨て札を持っている係が要るからだ。",
+          "最後に、賭けるものはあなた自身だけになった。四人は手札を見て、あなたを見て、順番に下りた。",
+          "もっとも、ヤ・ミトラの説にはひとつ、正しいところがあった。黒い仮面には、近くに空の器が要る。それがいま、そこにある。数日後、あなたの顔をした誰かがウルダハの門をくぐり、衛兵に手を振った。ずいぶん無口になったね、と友人たちは言う。どこへでも招かれ、何でも見せてもらえる。「暁」の卓には、今夜もあなたの席が空けてある。"
+        ],
+        "title": "賭け札の卓",
+        "reason": "四人のアシエンに装備を賭けられ、最後のあなたは誰も欲しがらなかった"
+      },
+      "de": {
+        "background": [
+          "Ascians gelten als unsterblich. Y'mhitra meint, das komme auf die Maske an. Die mit den schwarzen, glaubt sie, können nicht einfach in den Dimensionsspalt fliehen und wiederkehren. Sie brauchen eine leere Hülle in der Nähe. Stellt man einen von ihnen dort, wo weit und breit keine Toten liegen, und trifft ihn hart genug, dann bleibt er vielleicht tot.",
+          "Also hat sie das Gerücht gestreut, ihr wolltet in der Großen Gubal-Bibliothek eine verbotene Schrift holen, und dich ins menschenleere Hinterland geführt, zusammen mit Tanzender Wolf, der eine ganze Patrouille zu rächen hat. Der Köder hat etwas zu gut gewirkt. Auf der Treppe wartet der Ascian des Zwölften Kelchs, und er hat Schwert, Stab und Pentakel mitgebracht. Sie dienten Lahabrea. Du hast ihn besiegt. Darüber möchten sie reden."
+        ],
+        "defeat": [
+          "Vier Farben, und du hast kein einziges Blatt auf der Hand. Das Schwert schneidet dir den Rückweg ab, der Stab bricht deine Deckung, das Pentakel zieht Sterne aus dem Nachmittagshimmel, und der Kelch wartet, bis du deine letzte große Flamme beisammenhast, und gießt sie dann auf die Stufen wie abgestandenen Wein. „War das der Trick?“, fragt er Y'mhitra. „Der ganze weite Weg, und das war der Trick?“",
+          "Sie haben Zeit, also spielen sie um dich. Die vier setzen sich auf die Treppe und legen dich als Tisch dazwischen. Der erste Einsatz ist deine Waffe, der zweite sind die Stiefel, dann Umhang, Geldbeutel und die Briefe aus deiner Brusttasche, die der Stab mit viel Gefühl vorliest, bevor er erhöht. Das Pentakel schummelt, niemanden stört es. Tanzender Wolf hat man am Leben und auf den Beinen gelassen, weil jemand die abgelegten Karten halten muss.",
+          "Am Ende ist nur noch eines zu gewinnen, und das bist du. Sie sehen auf ihre Karten, sie sehen dich an, und einer nach dem anderen passt.",
+          "In einem Punkt hatte Y'mhitra allerdings recht. Eine schwarze Maske braucht eine leere Hülle in der Nähe, und jetzt gibt es eine. Einige Tage später kommt jemand mit deinem Gesicht durch das Tor von Ul'dah und winkt den Wachen zu. Du seist so still geworden, sagen deine Freunde. Man lädt dich überall ein, man zeigt dir alles, und der Bund der Morgenröte hält dir am Tisch einen Platz frei."
+        ],
+        "title": "Der letzte Einsatz",
+        "reason": "Vier Ascians spielten um deine Habe, und dich wollte keiner gewinnen"
+      },
+      "fr": {
+        "background": [
+          "On dit les Asciens immortels. D'après Y'mhitra, cela dépend du masque. Ceux qui le portent noir ne peuvent pas s'enfuir entre les dimensions et revenir à leur guise. Il leur faut un corps vide à proximité. Qu'on en accule un là où ne traîne aucun mort, qu'on le frappe assez fort, et il pourrait bien le rester.",
+          "Elle a donc fait courir le bruit que vous partiez tous trois chercher un manuscrit interdit à la Grande bibliothèque de Gubal, et vous a conduit dans l'Arrière-pays désert, avec Dancing Wolf, qui a toute une patrouille à venger. L'appât a un peu trop bien marché. L'Ascien de la douzième coupe attend sur les marches, et il a amené l'épée, le bâton et le denier. Ils servaient Lahabrea. Vous l'avez abattu. Ils aimeraient vous en toucher un mot."
+        ],
+        "defeat": [
+          "Quatre couleurs, et vous n'avez rien en main. L'épée vous coupe la retraite, le bâton brise votre garde, le denier décroche des étoiles en plein après-midi, et la coupe attend que vous ayez rassemblé votre dernier grand brasier pour le renverser sur les marches comme un vin éventé. « C'était cela, l'astuce ? demande-t-il à Y'mhitra. Tout ce chemin, et c'était cela ? »",
+          "Comme ils ont le temps, ils vous jouent. Les quatre s'asseyent sur l'escalier, votre corps couché entre eux en guise de table. La première mise est votre arme, la deuxième vos bottes, puis viennent la cape, la bourse et les lettres de votre poche, que le bâton lit avec beaucoup de sentiment avant de relancer. Le denier triche, et personne ne s'en formalise. On a laissé Dancing Wolf en vie et debout, car il faut bien quelqu'un pour tenir la défausse.",
+          "À la fin, il ne reste plus à gagner que vous. Ils regardent leurs cartes, ils vous regardent, et l'un après l'autre, ils passent.",
+          "Sur un point, pourtant, Y'mhitra avait raison. Un masque noir a besoin d'un corps vide à proximité, et maintenant, il y en a un. Quelques jours plus tard, quelqu'un qui porte votre visage franchit la porte d'Ul'dah et salue les gardes de la main. Vos amis vous trouvent bien silencieux depuis quelque temps. On vous invite partout, on vous montre tout, et les Héritiers vous gardent une place à table."
+        ],
+        "title": "La mise dont nul ne veut",
+        "reason": "Quatre Asciens ont joué vos affaires, et aucun n'a voulu vous gagner"
+      },
+      "zh": {
+        "background": [
+          "都说无影不死不灭。雅·蜜特拉却认为，那得看面具的颜色。戴黑面具的，没法随意逃进次元的缝隙再回来，他们需要近处有一具空的躯壳。把这样一个无影引到没有尸体的地方，狠狠给他一下，说不定他就真的死透了。",
+          "于是她放出风声，说你们三人要去迦巴勒幻想图书馆找一本禁书，把你带进了荒无人烟的龙堡内陆低地，同行的还有要替整队部下报仇的丹兴·伍尔夫。只是这饵撒得太香了些。图书馆的台阶上，十二圣杯无影已经等在那里，还带来了宝剑、权杖和星币。他们侍奉的是拉哈布雷亚，而拉哈布雷亚是你打倒的。他们想就这件事，和你谈谈。"
+        ],
+        "defeat": [
+          "四种花色齐了，你手里却一张牌也没有。宝剑断了你的退路，权杖砸开你的防守，星币从大白天的空中往下拽星星，圣杯则耐心地等你把最后那记大招蓄满，然后像倒掉一杯走了味的酒那样，把它泼在台阶上。“这就是你们的妙计？”他问雅·蜜特拉，“走这么远的路，就为了这个？”",
+          "他们有的是时间，于是拿你赌了起来。四个人在台阶上坐下，把你横在中间当牌桌。头一注是你的武器，第二注是靴子，接着是斗篷、钱袋，还有你胸前口袋里的信。权杖声情并茂地朗读了一遍，然后加注。星币出老千，谁也不计较。丹兴·伍尔夫还活着，还站着，因为总得有个人拿着弃牌。",
+          "到最后，能赢的只剩下你本人了。四个人看看手里的牌，又看看你，一个接一个地说：不跟。",
+          "不过，雅·蜜特拉的推论有一点没错。黑面具需要近处有一具空的躯壳，而现在正好有了。几天后，一个长着你的脸的人走进乌尔达哈的城门，朝卫兵挥了挥手。朋友们都说，你最近话变少了。人人邀请你，什么都拿给你看，而拂晓的餐桌旁，始终为你留着一个位子。"
+        ],
+        "title": "没人要的赌注",
+        "reason": "四个无影拿你的行头打牌，赌到最后，谁也不想把你赢走"
+      }
+    }
+  },
+  {
+    "battles": [
+      135
+    ],
+    "note": "Forward, the Royal Marines (scholar quest) - the voidsent Bitoso at Camp Bronze Lake",
+    "text": {
+      "en": {
+        "background": [
+          "Fifteen hundred years ago a plague out of Mhach turned the people of Nym into tonberries. It was carried by a voidsent, and that voidsent is loose again. It is called Bitoso, it feeds at leisure, and nobody has ever seen it, because it has the good sense to be invisible.",
+          "Surito Carito, a tonberry who was once a scholar of Nym, has found the way to hunt it: your faerie can see the crumbs it leaves when it eats. The trail has led from the floating ruins by way of Zelma's Run to Camp Bronze Lake, the worst of all places, full of bathers, peddlers and old sailors with their feet in the hot springs. Alka Zolka and his newly founded Royal Marines are herding people to the gates. In the midst of the steam, your faerie stops, trembles, and begins to shine."
+        ],
+        "defeat": [
+          "For one moment everybody sees it. Then the light goes out, because the one it obeyed is lying on the ground, and Bitoso folds itself back into nothing with a sound like a wet cloth being wrung. From then on the marines are fencing with the steam. They do hit something. It is usually each other.",
+          "What the bathers of Camp Bronze Lake see next they will tell their grandchildren, in the language that is left to them. You get up. Rather, you are got up, by the collar, with your toes dragging, and you go through the camp without anyone beside you. You bow to the innkeeper. You are dipped in the big pool, taken out, held to the light, dipped again. A shoe is drawn from your foot and floats away toward the kitchens. Somebody laughs, thinking it is a performance, and throws a coin. The thing nobody can see throws it back, hard.",
+          "Then you are set on the edge of the spring with your arms spread, like a guest who means to stay, and over your head somebody who is not there opens a mouth, and it begins to snow green.",
+          "By evening the towels are too long for those who wear them. Surito Carito goes from pool to pool in the dark with his lantern, greets the newcomers in the old tongue of Nym, and shows them how to hold a knife. He had wished so much for his people to be many again. Alka Zolka follows him a few paces behind, one step at a time, and does not yet understand why his boots have become so large."
+        ],
+        "title": "Led About by Nobody",
+        "reason": "Bitoso walked you through the baths unseen, then let the plague fall"
+      },
+      "ja": {
+        "background": [
+          "千五百年前、マハから放たれた病が、ニームの民をトンベリに変えた。運んだのは一体の妖異であり、その妖異が、いままた野に放たれている。名はビトソ。好きなときに喰らい、誰にも姿を見られたことがない。透明でいるという分別を持ち合わせているからだ。",
+          "かつてニームの学者であったトンベリ、スリト・カリトが、狩る方法を見つけた。喰い散らかした跡のエーテルが、あなたの妖精には見えるのだ。痕跡は浮遊遺跡からゼルマ渓谷を経て、よりにもよってキャンプ・ブロンズレイクへ続いていた。湯治客、行商人、温泉に足を浸した老水夫でごった返す場所だ。アルカ・ゾルカと新生「海兵団」が、人々を門へ誘導している。湯けむりのただ中で妖精が止まり、震え、光を放ち始める。"
+        ],
+        "defeat": [
+          "ほんの一瞬、全員がそれを見た。だが光は消える。従うべき主が、地面に倒れていたからだ。ビトソは濡れ布巾を絞るような音をたてて、また無へと折り畳まれた。それからの海兵たちは、湯気を相手に剣を振るうことになる。手応えはあった。たいていは、味方だった。",
+          "次に湯治客たちが目にしたものは、孫の代まで語り継がれるだろう。彼らに残された言葉で。あなたが立ち上がったのだ。正しくは、立たされた。襟首を吊られ、爪先を引きずり、隣に誰もいないまま、キャンプを歩いていく。宿の主人にお辞儀をする。大浴場に浸けられ、引き上げられ、灯りにかざされ、また浸けられる。片方の靴が脱げ、ひとりでに厨房のほうへ漂っていった。芸だと思った誰かが笑って小銭を投げる。見えない何かが、それを力いっぱい投げ返した。",
+          "やがてあなたは湯の縁に、両腕を広げて座らされた。長逗留の客のように。その頭の上で、そこにいない誰かが口を開け、緑色の雪が降り始めた。",
+          "夕方には、浴布の丈が、それを巻く者たちに長すぎるようになっていた。スリト・カリトは角灯を提げ、暗い湯から湯へと巡り、新入りたちにニームの古い言葉で挨拶をし、包丁の握り方を教えている。民がまた増えることを、あれほど願っていたのに。数歩遅れて、アルカ・ゾルカが一歩ずつついていく。なぜ長靴がこんなに大きくなったのか、彼はまだ分かっていない。"
+        ],
+        "title": "見えざる者に連れられて",
+        "reason": "姿なきビトソに湯治場を引き回され、緑の病を降らされた"
+      },
+      "de": {
+        "background": [
+          "Vor fünfzehnhundert Jahren machte eine Seuche aus Mhach die Bewohner von Nym zu Tomberrys. Ein Nichtsgesandter trug sie ins Land, und dieser Nichtsgesandte läuft wieder frei herum. Er heißt Bitoso, er frisst, wann er mag, und gesehen hat ihn noch niemand, denn er ist so klug, unsichtbar zu sein.",
+          "Surito Carito, ein Tomberry, der einst Gelehrter in Nym war, weiß nun, wie man ihn jagt: Deine Fee sieht die Krümel, die er beim Fressen hinterlässt. Von den schwebenden Ruinen hat die Spur bis nach Camp Bronzesee geführt, an den denkbar schlechtesten Ort, voller Badegäste, Händler und alter Matrosen mit den Füßen in der heißen Quelle. Alka Zolka und seine neu gegründeten Seesoldaten treiben die Leute zu den Toren. Mitten im Dampf bleibt deine Fee stehen, zittert und beginnt zu leuchten."
+        ],
+        "defeat": [
+          "Einen Augenblick lang sehen ihn alle. Dann erlischt das Licht, weil am Boden liegt, wem es gehorcht hat, und Bitoso faltet sich mit einem Geräusch wie ein ausgewrungener Lappen ins Nichts zurück. Von da an fechten die Seesoldaten mit dem Dampf. Sie treffen durchaus etwas. Meistens einander.",
+          "Was die Badegäste als Nächstes erleben, werden sie noch ihren Enkeln erzählen, in der Sprache, die ihnen dann geblieben ist. Du stehst auf. Vielmehr wirst du aufgestanden, am Kragen, mit schleifenden Zehen, und gehst durch das Lager, ohne dass jemand neben dir ist. Du verbeugst dich vor dem Wirt. Du wirst ins große Becken getunkt, herausgeholt, gegen das Licht gehalten und wieder eingetunkt. Ein Schuh löst sich von deinem Fuß und schwebt in Richtung Küche. Jemand hält es für eine Vorführung, lacht und wirft eine Münze. Was niemand sehen kann, wirft sie zurück, und zwar kräftig.",
+          "Dann sitzt du am Rand der Quelle, die Arme ausgebreitet wie ein Gast, der länger bleiben will. Über deinem Kopf öffnet jemand, der nicht da ist, den Mund, und es fängt an, grün zu schneien.",
+          "Am Abend sind die Badetücher zu lang für die, die sie tragen. Surito Carito geht mit seiner Laterne im Dunkeln von Becken zu Becken, begrüßt die Neuen in der alten Sprache Nyms und zeigt ihnen, wie man ein Messer hält. So sehr hatte er sich gewünscht, dass sein Volk wieder größer wird. Alka Zolka folgt ihm Schritt für Schritt und begreift noch nicht, warum seine Stiefel so weit geworden sind."
+        ],
+        "title": "Geführt von niemandem",
+        "reason": "Bitoso führte dich unsichtbar durchs Bad, dann ließ er die Seuche regnen"
+      },
+      "fr": {
+        "background": [
+          "Il y a quinze siècles, une peste venue de Mhach a changé le peuple de Nym en Tomberries. Un démon du néant la portait, et ce démon court de nouveau. Il s'appelle Bitoso, il mange quand bon lui semble, et nul ne l'a jamais vu, car il a le bon goût d'être invisible.",
+          "Surito Carito, un Tomberry qui fut jadis érudit à Nym, a trouvé comment le chasser : votre fée voit les miettes d'éther qu'il laisse en mangeant. Depuis les ruines flottantes, la piste vous a conduits au camp du lac d'Airain, le pire endroit possible, plein de curistes, de colporteurs et de vieux marins qui trempent leurs pieds dans les sources. Alka Zolka et ses nouveaux marins-soldats poussent les gens vers les portes. Au milieu de la vapeur, votre fée s'arrête, tremble et se met à briller."
+        ],
+        "defeat": [
+          "L'espace d'un instant, tout le monde le voit. Puis la lumière s'éteint, car la voix à laquelle elle obéissait s'est tue, et Bitoso se replie dans le néant avec un bruit de linge qu'on essore. Dès lors, les marins-soldats croisent le fer avec la vapeur. Ils touchent bel et bien quelque chose. C'est en général un collègue.",
+          "Ce que les curistes voient ensuite, ils le raconteront à leurs petits-enfants, dans la langue qui leur restera. Vous vous levez. Ou plutôt, on vous lève, par le col, les orteils traînant au sol, et vous traversez le camp sans personne à vos côtés. Vous saluez l'aubergiste. On vous trempe dans le grand bassin, on vous en sort, on vous examine à contre-jour, on vous y replonge. Une chaussure quitte votre pied et s'en va flotter vers les cuisines. Quelqu'un croit à un numéro, rit et lance une pièce. La chose que nul ne voit la lui renvoie, très fort.",
+          "Puis on vous installe au bord de la source, les bras écartés, comme un client décidé à rester. Au-dessus de votre tête, quelqu'un qui n'est pas là ouvre la bouche, et il se met à neiger vert.",
+          "Au soir, les serviettes sont devenues trop longues pour ceux qui les portent. Surito Carito va de bassin en bassin, sa lanterne à la main, salue les nouveaux venus dans la vieille langue de Nym et leur montre comment tenir un couteau. Il avait tant souhaité que son peuple redevienne nombreux. Alka Zolka le suit à petits pas, et ne comprend pas encore pourquoi ses bottes sont devenues si grandes."
+        ],
+        "title": "Au bras de personne",
+        "reason": "Invisible, Bitoso vous a promené aux thermes avant d'y semer la peste"
+      },
+      "zh": {
+        "background": [
+          "一千五百年前，一场来自玛哈的瘟疫把尼姆的子民变成了冬贝利。带来疫病的是一只妖异，而它如今又跑出来了。它叫毕托所，想什么时候吃就什么时候吃，从来没有人见过它，因为它很识趣地让自己隐了形。",
+          "斯里托·卡里托，一位曾是尼姆学者的冬贝利，想出了追踪它的办法：它进食后留下的以太碎屑，你的小仙女看得见。线索从浮空遗迹一路延伸到石绿湖营地。偏偏是这里，挤满了泡温泉的客人、小贩，还有把脚泡在热水里的老水手。阿尔卡·佐尔卡带着新生的海兵团，正把人群往大门外疏散。就在蒸汽中央，小仙女停了下来，浑身一颤，开始发光。"
+        ],
+        "defeat": [
+          "有那么一瞬间，所有人都看见了它。随后光灭了，因为那光所听命的人已经倒在地上。毕托所发出一阵拧湿抹布似的声响，重新把自己折进了虚空。从这时起，海兵们就在和蒸汽比剑。倒也不是没砍中过什么，只不过多半是自己人。",
+          "接下来的一幕，温泉客们日后会讲给孙辈听，用他们那时还剩下的语言。你站起来了。准确地说，是被拎起来的，提着衣领，脚尖拖地，身边空无一人地穿过营地。你向旅馆老板鞠了一躬。你被按进大池子里，捞出来，对着光照了照，再按进去。一只鞋从你脚上脱下来，自个儿飘向了厨房。有人以为是杂耍，笑着扔了枚硬币。那个谁也看不见的东西，狠狠地把硬币砸了回去。",
+          "最后你被安置在泉边，双臂摊开，像个打算长住的客人。在你头顶上，一个并不在那里的东西张开了嘴，于是天上开始下绿色的雪。",
+          "到了傍晚，浴巾对裹着它的人来说都太长了。斯里托·卡里托提着灯笼，在黑暗中从一个池子走到另一个池子，用尼姆的古语向新来的同胞问好，教他们怎样握刀。他曾经多么盼望自己的族人能再多起来。阿尔卡·佐尔卡一步一步跟在后面，还没想明白，靴子怎么突然变得这么大。"
+        ],
+        "title": "看不见的牵线人",
+        "reason": "隐形的毕托所牵着你逛遍温泉，然后降下了绿色的瘟疫"
+      }
+    }
+  },
+  {
+    "battles": [
+      124
+    ],
+    "note": "Ninja Assassin (ninja quest) - Redway the Relinquished on the Salt Strand",
+    "text": {
+      "en": {
+        "background": [
+          "Princess Yuki will not be protected. She has gone off alone again to steal back an heirloom of her clan, and now she sits in hiding with the jade jewel in her sleeve and a camp full of guards between her and the way out. Her retainer Akagi begged for help, and Oboro had an idea: make thunder, as loudly as you can, and lead the guards off in the wrong direction.",
+          "It has worked splendidly. They have followed your noise all the way down to the Salt Strand. But on the sand a man is waiting who was expecting a princess and is now looking at you with disappointment, and then with something worse. He knows a shinobi when he sees one. He knew Gekkai. He knew Karasu. He says that you are looking at him in the same way they did, and you have not even opened your mouth."
+        ],
+        "defeat": [
+          "He wins and cannot believe it. Redway stands over you, breathing hard, waiting for you to get up and turn out to be better after all. You do not get up. “No?” He prods you. “No! Ha! Yes!” And then, since nobody has ever listened to him before, he sits down cross-legged beside you in the wet sand and tells you everything.",
+          "It takes two hours. He tells you what Gekkai said about his footwork in front of the others. He tells you what Karasu's eyebrows did. He props your head up on a piece of driftwood so you will attend better, and when the wind tips it to one side, he takes it for contempt and starts again from the beginning. He makes you his witnesses, one after another: you are Gekkai and must apologize, you are Karasu and must applaud, and he claps your hands together for you. Shadow bats hang along the wreck and wait for it to be over.",
+          "In the end he remembers that he has been hired by someone. He goes through your pockets for anything about Yuki, finds Oboro's note, and reads the address of the dock storehouse with his lips moving. Your gear he sells to a crab fisher on the way. He gets eleven gil and a crab. He keeps the receipt, because it is the first proof he has ever had of beating anybody.",
+          "Oboro, held up on the road, reaches the strand at high tide and finds only a driftwood pillow. That night, at the storehouse, somebody knocks politely, the way only a friend would know how to."
+        ],
+        "title": "Eleven Gil and a Crab",
+        "reason": "Redway told your body his life story, then sold your gear for a crab"
+      },
+      "ja": {
+        "background": [
+          "ユキ姫は、おとなしく守られてくれない。またひとりで家宝を盗み返しに行き、今は「翡翠蘭」を袖に入れて隠れている。出口との間には、陣営いっぱいの見張り。泣きついてきたのは家臣のアカギで、策を出したのはオボロだった。できるだけ派手に雷遁を鳴らし、見張りをあさっての方角へ連れ出せ、と。",
+          "策は見事に当たった。敵は轟音を追って、ソルトストランドの浜までついてきた。だが、砂の上でひとりの男が待っている。姫を待っていたその男は、あなたを見て落胆し、それから、もっと嫌な顔をした。忍びは見れば分かるらしい。ゲッカイを知っている。カラスを知っている。お前もあいつらと同じ目で俺を見る、と男は言う。あなたはまだ、口を開いてもいないのに。"
+        ],
+        "defeat": [
+          "勝っておきながら、本人が信じられないようだった。レッドウェイは肩で息をして見下ろし、あなたが立ち上がって、やはり格上だったと分かるのを待っている。立ち上がらない。「……ち、違うのか？」爪先でつつく。「違うのか！　は、はは……ウン！」そして、これまで話を聞いてくれた者などいなかったので、濡れた砂にあぐらをかき、あなたにすべてを打ち明け始めた。",
+          "二時間かかった。足さばきのことで、ゲッカイが皆の前で何と言ったか。そのときカラスの眉がどう動いたか。よく聞けるようにと流木を枕にしてくれたが、風で首が傾くたび、馬鹿にされたと思い込み、最初から話し直す。役も割り振られた。ゲッカイになって詫びろ。カラスになって褒めろ。拍手はあなたの両手を取って、彼が代わりに打った。難破船の梁に並んだ影蝙蝠が、早く終わるのを待っている。",
+          "やがて雇い主がいたことを思い出し、ユキの手がかりを求めて懐を探る。オボロの書き付けが見つかり、男は唇を動かしながら、船着場の平屋の場所を読んだ。装備は道すがら、蟹漁師に売り払った。十一ギルと蟹一匹。受け取りは大事にしまっている。誰かに勝ったという証拠を、生まれて初めて手に入れたのだから。",
+          "足止めを食っていたオボロが浜に着いたのは満潮の頃で、残っていたのは流木の枕だけだった。その夜、平屋の戸を礼儀正しく叩く音がする。仲間しか知らないはずの、あの叩き方で。"
+        ],
+        "title": "十一ギルと蟹一匹",
+        "reason": "レッドウェイに二時間の身の上話を聞かされ、装備は蟹と交換された"
+      },
+      "de": {
+        "background": [
+          "Prinzessin Yuki lässt sich nicht beschützen. Wieder einmal ist sie allein losgezogen, um ein Erbstück ihres Clans zurückzustehlen, und nun sitzt sie mit dem Jade-Juwel im Ärmel in einem Versteck, zwischen sich und dem Ausgang ein Lager voller Wachen. Ihr Gefolgsmann Akagi flehte um Hilfe, und Oboro hatte eine Idee: Lass es donnern, so laut du kannst, und lock sie in die falsche Richtung.",
+          "Es hat großartig funktioniert. Sie sind deinem Lärm bis an den Salzstrand gefolgt. Doch im Sand wartet ein Mann, der eine Prinzessin erwartet hat und dich nun erst enttäuscht ansieht und dann mit etwas Schlimmerem im Blick. Ninja erkennt er auf Anhieb. Er kannte Gekkai. Er kannte Karasu. Du siehst ihn genauso an wie die beiden, sagt er, dabei hast du noch nicht einmal den Mund aufgemacht."
+        ],
+        "defeat": [
+          "Er gewinnt und kann es selbst nicht glauben. Schwer atmend steht Redway über dir und wartet, dass du aufstehst und am Ende doch besser bist. Du stehst nicht auf. „Nein?“ Er stupst dich an. „Nein! Ha! Ja!“ Und weil ihm noch nie jemand zugehört hat, setzt er sich im Schneidersitz neben dich in den nassen Sand und erzählt dir alles.",
+          "Es dauert zwei Stunden. Er erzählt, was Gekkai vor allen anderen über seine Beinarbeit gesagt hat. Er erzählt, was Karasus Augenbrauen dabei machten. Er schiebt dir ein Stück Treibholz unter den Kopf, damit du besser zuhörst, und als der Wind ihn zur Seite kippt, hält er das für Verachtung und fängt von vorn an. Er verteilt auch Rollen: Du bist Gekkai und musst dich entschuldigen, du bist Karasu und musst Beifall klatschen, und dafür schlägt er dir die Hände zusammen. Am Wrack hängen die Schattenfledermäuse und warten, dass es vorbei ist.",
+          "Schließlich fällt ihm ein, dass ihn jemand bezahlt. Er durchsucht deine Taschen nach einem Hinweis auf Yuki, findet Oboros Zettel und liest mit bewegten Lippen, wo das Bootshaus liegt. Deine Ausrüstung verkauft er unterwegs einem Krabbenfischer, für elf Gil und eine Krabbe. Die Quittung hebt er auf. Sie ist der erste Beweis seines Lebens, dass er jemanden besiegt hat.",
+          "Oboro, den man unterwegs aufgehalten hat, erreicht den Strand bei Flut und findet nur ein Kissen aus Treibholz. In derselben Nacht klopft es am Bootshaus, sehr höflich, und genau so, wie nur Freunde es wissen können."
+        ],
+        "title": "Elf Gil und eine Krabbe",
+        "reason": "Redway erzählte dir sein Leben und verkaufte deine Sachen"
+      },
+      "fr": {
+        "background": [
+          "La princesse Yuki ne se laisse pas protéger. Elle est encore partie seule voler un trésor que l'on avait volé à son clan, et la voilà terrée avec le joyau de jade dans la manche, un camp entier de gardes entre elle et la sortie. Akagi, son vassal, a imploré votre aide, et Oboro a eu une idée : faites tonner le plus fort possible, et entraînez-les du mauvais côté.",
+          "Cela a marché à merveille. Ils ont suivi votre vacarme jusqu'aux Atolls de sel. Mais sur le sable attend un homme qui espérait une princesse, et qui vous regarde avec déception, puis avec quelque chose de pire. Les shinobi, il les reconnaît au premier coup d'œil. Il a connu Gekkai. Il a connu Karasu. Vous le regardez exactement comme eux, dit-il, alors que vous n'avez pas encore ouvert la bouche."
+        ],
+        "defeat": [
+          "Il gagne et n'en revient pas. Haletant, Redway se tient au-dessus de vous et attend que vous vous releviez pour prouver votre supériorité. Vous ne vous relevez pas. « Non ? » Il vous pousse du pied. « Non ! Ha ! Oui ! » Et comme personne ne l'a jamais écouté, il s'assied en tailleur à côté de vous, dans le sable mouillé, et vous raconte tout.",
+          "Cela prend deux heures. Il raconte ce que Gekkai a dit de son jeu de jambes devant les autres. Il raconte ce que faisaient, pendant ce temps, les sourcils de Karasu. Il vous cale la tête sur un bout de bois flotté pour que vous suiviez mieux, et quand le vent la fait pencher, il y voit du mépris et reprend depuis le début. Il distribue aussi les rôles : vous êtes Gekkai, présentez vos excuses ; vous êtes Karasu, applaudissez. Et il frappe vos mains l'une contre l'autre. Pendues à l'épave, les noctules attendent que cela finisse.",
+          "Il se souvient enfin qu'on le paie. Il fouille vos poches en quête d'un indice sur Yuki, trouve le billet d'Oboro et lit, en remuant les lèvres, où se trouve l'entrepôt du quai. Votre équipement, il le vend en chemin à un pêcheur de crabes : onze gils et un crabe. Il garde le reçu. C'est la première preuve qu'il ait jamais eue d'avoir battu quelqu'un.",
+          "Oboro, qu'on a retardé en route, atteint la plage à marée haute et n'y trouve qu'un oreiller de bois flotté. Cette nuit-là, à l'entrepôt, on frappe très poliment, de cette façon que seul un ami peut connaître."
+        ],
+        "title": "Onze gils et un crabe",
+        "reason": "Redway vous a conté sa vie, puis a cédé vos affaires contre un crabe"
+      },
+      "zh": {
+        "background": [
+          "雪公主从不肯让人保护。她又一个人跑去偷回家传的宝物，如今袖子里揣着翡翠兰，躲在藏身处出不来，外面满营都是守卫。家臣赤城跑来求援，胧想出了一个主意：把雷遁之术放得越响越好，把守卫引到相反的方向去。",
+          "计策大获成功。敌人追着你的雷声，一路追到了砂盐滩。可是沙滩上等着一个男人，他等的本是公主，看见是你，先是失望，随后露出了更糟糕的神情。他一眼就认得出忍者。他认识月海，也认识鸦。他说，你看他的眼神和那两个人一模一样。可你连嘴都还没张开过。"
+        ],
+        "defeat": [
+          "他赢了，自己却不敢相信。雷德韦喘着粗气站在你面前，等着你爬起来，证明你终究还是比他强。你没有爬起来。“不起来？”他拿脚尖捅了捅你，“真不起来！哈！对，对！”从来没有谁肯听他说话，于是他在湿漉漉的沙子上盘腿坐下，把一切都讲给你听。",
+          "这一讲就是两个小时。他讲月海当着众人的面怎样评价他的步法，讲当时鸦的眉毛是怎么动的。为了让你听得专心，他拿一截漂流木给你垫着头。风把你的头吹歪了，他就当你是在鄙视他，又从头讲起。他还给你派了角色：你现在是月海，给我道歉；你现在是鸦，给我鼓掌。然后抓起你的两只手替你拍。影蝙蝠在破船的横梁上挂成一排，盼着这事早点结束。",
+          "最后他总算想起自己是收了钱的。他翻你的口袋找雪的下落，翻出了胧写的字条，嘴唇一动一动地念出了码头平房的位置。你的装备，他在半路卖给了一个捕蟹人，换来十一金币和一只螃蟹。收据他仔细收好了，那是他这辈子头一回有证据证明自己赢过谁。",
+          "胧在路上被人拖住，赶到沙滩时正值涨潮，只剩下那截垫过头的漂流木。当天夜里，码头的平房响起了敲门声，彬彬有礼，用的正是只有自己人才知道的敲法。"
+        ],
+        "title": "十一金币加一只螃蟹",
+        "reason": "雷德韦对你倾诉了两小时身世，又把你的装备换了只螃蟹"
+      }
+    }
+  },
+  {
+    "battles": [
+      131
+    ],
+    "note": "In Her Defense (ninja quest) - Redway and the Truehounds on Hullbreaker Isle",
+    "text": {
+      "en": {
+        "background": [
+          "The Truehounds hold the vassals of the Yatsurugi clan in chains on Hullbreaker Isle, and Captain Rosalinde has offered Princess Yuki a bargain: the treasures of her house against their lives. The princess, who has sold everything except her pride, brought the treasures. Rosalinde put them in a chest and the princess in irons.",
+          "Oboro walked into the hands of her hireling Redway so that you could slip across the channel in Jacke's boat with Akagi. Nobody noticed you. You are standing among the palms when Yuki, who never in her life asked a shinobi for anything, says the words at last: save us. So you do what you came for. Oboro's ropes fall, Redway screams that you are not supposed to be here, and on the beach twenty pirates put down their cups."
+        ],
+        "defeat": [
+          "Oboro goes down under three of them, Akagi under four. For you they need only one. Redway has waited for this since the Salt Strand, and when your knees meet the planks of the jetty he looks round to make sure the captain saw it. “There! Yes! A real one! I beat a real one!” Rosalinde, counting emeralds, does not raise her eyes.",
+          "He has always said that he would found a school. Now he has the facilities. He sits you up in the front row on a powder keg with your hands on your knees, and behind you, with a rope around each neck, the last retainers of the Yatsurugi. Then he teaches. Today's subject is everything that you did wrong. He takes your stance, exaggerates it, falls over, and waits until they laugh. The gunners laugh at him, not with him, but he has never been able to tell. The ship's surgeon holds up your eyelid at the end and certifies that the pupil has paid attention.",
+          "Rosalinde lets him play until the tide is right. Then she has the treasures loaded, and the vassals, whom she has never meant to let go, and the princess, for whom a mine owner has made an offer. Yuki looks at the keg as she is led past. She had commanded a shinobi once in her life.",
+          "You are handed a diploma. It is nailed to the jetty above your head, with the spelling mistakes: FIRST PUPIL OF THE NEW WAY. In the village of the shinobi the elders receive a copy with the next post, and an invitation to come and discuss the future."
+        ],
+        "title": "First Pupil of the New Way",
+        "reason": "Redway sat you in the front row and taught pirates all you did wrong"
+      },
+      "ja": {
+        "background": [
+          "ハルブレーカー・アイルでは、灰犬一家がヤツルギ家の家臣たちを鎖に繋いでいる。船長ロサリンデは、ユキ姫に取引を持ちかけた。家宝を渡せば、命は返してやる、と。誇りのほかは何もかも手放した姫は、家宝を持って現れた。ロサリンデは宝を櫃にしまい、姫には枷を嵌めた。",
+          "オボロは、雇われ忍びのレッドウェイにわざと捕まった。その隙に、あなたとアカギはジャックの舟で海峡を渡った。誰にも気づかれていない。椰子の陰に立つあなたの耳に、生まれてこのかた忍びに何ひとつ頼んだことのない姫の声が届く。助けてくれ、と。ならば務めを果たすまでだ。オボロの縄が落ち、なぜお前がいるとレッドウェイが悲鳴を上げ、浜では二十人の海賊が盃を置いた。"
+        ],
+        "defeat": [
+          "オボロには三人、アカギには四人がかりだった。あなたには、ひとりで足りた。ソルトストランド以来この日を待っていたレッドウェイは、あなたの膝が桟橋の板を打つと、船長が見ていたかどうか、まず振り返って確かめた。「ほ、本物だ！　本物に勝った……ウン！」宝石を数えるロサリンデは、目も上げない。",
+          "いつか流派を興すのだと、彼はずっと言っていた。いま、設備が整った。あなたは最前列の火薬樽に、両手を膝に置いた姿勢で座らされる。うしろには、首に縄をかけられたヤツルギ家の家臣たち。講義が始まった。本日の題目は、あなたの間違いのすべてである。構えを真似し、大げさに崩し、転んでみせ、笑いが起きるのを待つ。砲員たちは彼を笑っているのだが、本人に区別がついたためしはない。最後に船医があなたの瞼をめくり、この生徒は熱心に聴いていたと証明した。",
+          "潮が満ちるまで、ロサリンデは好きにさせておいた。それから宝を積み、初めから返すつもりのなかった家臣たちを積み、鉱山主から買値のついた姫を積んだ。引かれていくユキが、樽の上に目をやる。忍びに命じたのは、生涯でただ一度きりだった。",
+          "修了証も出た。誤字だらけの板が、あなたの頭上の杭に打ちつけられている。「新流派 門下第一号」。忍びの里には写しが届いた。今後のことを語り合いたいので、長老方にはぜひお越し願いたい、との招待状を添えて。"
+        ],
+        "title": "新流派、門下第一号",
+        "reason": "レッドウェイの講義で火薬樽に座らされ、海賊たちの笑い物になった"
+      },
+      "de": {
+        "background": [
+          "Auf der Schiffbrecher-Insel halten die Ascheköter die Gefolgsleute des Yatsurugi-Clans in Ketten, und Kapitänin Rosalinde hat Prinzessin Yuki einen Handel angeboten: die Schätze ihres Hauses gegen deren Leben. Die Prinzessin, die außer ihrem Stolz alles hergegeben hat, brachte die Schätze. Rosalinde legte sie in eine Truhe und die Prinzessin in Eisen.",
+          "Oboro ließ sich von ihrem Söldner Redway fangen, damit du mit Akagi in Jacks Boot unbemerkt übersetzen konntest. Keiner hat euch gesehen. Ihr steht zwischen den Palmen, als Yuki, die noch nie im Leben einen Ninja um etwas gebeten hat, es endlich ausspricht: Rettet uns. Also tust du, wozu du gekommen bist. Oboros Fesseln fallen, Redway kreischt, du dürftest gar nicht hier sein, und am Strand stellen zwanzig Piraten ihre Becher ab."
+        ],
+        "defeat": [
+          "Für Oboro braucht es drei, für Akagi vier. Für dich genügt einer. Redway hat seit dem Salzstrand darauf gewartet, und als deine Knie auf die Planken des Stegs schlagen, dreht er sich zuerst um, ob die Kapitänin es auch gesehen hat. „Da! Ja! Echt! Echte Ninja-Schule, und ich hab gewonnen!“ Rosalinde zählt Smaragde und blickt nicht auf.",
+          "Er hat immer gesagt, er werde eine eigene Schule gründen. Nun hat er die Räumlichkeiten. Dich setzt er in die erste Reihe auf ein Pulverfass, die Hände auf den Knien, und hinter dich, einen Strick um jeden Hals, die letzten Getreuen der Yatsurugi. Dann unterrichtet er. Thema des Tages ist alles, was du falsch gemacht hast. Er macht deine Haltung nach, übertreibt sie, fällt um und wartet auf Lacher. Die Kanoniere lachen über ihn, aber diesen Unterschied hat er noch nie bemerkt. Am Ende hebt der Schiffsarzt dein Augenlid und bescheinigt dir rege Aufmerksamkeit.",
+          "Rosalinde lässt ihn spielen, bis die Flut passt. Dann lässt sie die Schätze verladen, dazu die Gefolgsleute, die sie nie freigeben wollte, und die Prinzessin, für die ein Minenbesitzer geboten hat. Als man Yuki vorbeiführt, sieht sie zu dem Fass hinüber. Ein einziges Mal im Leben hat sie Ninja um Hilfe gebeten.",
+          "Ein Zeugnis bekommst du auch. Es hängt mitsamt den Schreibfehlern über deinem Kopf am Pfosten: SCHULE DES NEUEN WEGES, NUMMER EINS. Die Ältesten im Dorf der Ninja erhalten mit der nächsten Post eine Abschrift und eine Einladung, über die Zukunft zu sprechen."
+        ],
+        "title": "Klasse des neuen Weges",
+        "reason": "Redway setzte dich aufs Pulverfass und lehrte, was du falsch machtest"
+      },
+      "fr": {
+        "background": [
+          "Sur l'île de Crèvecarène, les Molosses cendrés tiennent enchaînés les vassaux du clan Yatsurugi, et la capitaine Rosalinde a proposé un marché à la princesse Yuki : les trésors de sa maison contre leurs vies. La princesse, qui a tout cédé sauf sa fierté, a apporté les trésors. Rosalinde les a mis dans un coffre, et la princesse aux fers.",
+          "Oboro s'est laissé prendre par son mercenaire Redway pour que vous puissiez traverser avec Akagi, dans la barque de Jacke. Personne ne vous a remarqués. Vous êtes entre les palmiers quand Yuki, qui n'a jamais rien demandé à un shinobi, finit par le dire : sauvez-nous. Vous faites donc ce pour quoi vous êtes là. Les cordes d'Oboro tombent, Redway hurle que vous n'avez rien à faire ici, et sur la plage, vingt pirates posent leur gobelet."
+        ],
+        "defeat": [
+          "Il en faut trois pour Oboro et quatre pour Akagi. Pour vous, un seul suffit. Redway attendait cela depuis les Atolls de sel, et quand vos genoux heurtent les planches du ponton, il se retourne d'abord pour vérifier que la capitaine a bien vu. « Là ! Oui ! Un vrai shinobi ! J'en ai battu un vrai ! » Rosalinde compte des émeraudes et ne lève pas les yeux.",
+          "Il a toujours dit qu'il fonderait une école. Il dispose à présent des locaux. On vous installe au premier rang, sur un baril de poudre, les mains sur les genoux, et derrière vous, la corde au cou, les derniers fidèles des Yatsurugi. Puis il enseigne. La leçon du jour porte sur toutes vos erreurs. Il imite votre garde, l'exagère, tombe et attend les rires. Les canonniers rient de lui et non avec lui, mais il n'a jamais su faire la différence. À la fin, le toubib du bord soulève votre paupière et certifie que l'élève a été très attentif.",
+          "Rosalinde le laisse jouer jusqu'à la marée. Elle fait ensuite charger les trésors, les vassaux, qu'elle n'a jamais eu l'intention de libérer, et la princesse, pour laquelle un propriétaire de mines a fait une offre. En passant, Yuki regarde le baril. Elle n'aura donné d'ordre à un shinobi qu'une seule fois dans sa vie.",
+          "On vous délivre un diplôme, cloué avec ses fautes d'orthographe au-dessus de votre tête : ÉLÈVE NUMÉRO UN DE LA VOIE NOUVELLE. Au village des shinobi, les anciens en reçoivent une copie par le courrier suivant, avec une invitation à venir discuter de l'avenir."
+        ],
+        "title": "L'école de Redway",
+        "reason": "Redway vous a mis au premier rang pour enseigner toutes vos erreurs"
+      },
+      "zh": {
+        "background": [
+          "破舰岛上，灰犬家族用锁链拴着八剑家的家臣。船长罗莎琳德向雪公主开出了条件：拿家宝来，换他们的命。除了骄傲什么都舍弃了的公主，真的带着家宝来了。罗莎琳德把宝物收进箱子，给公主戴上了镣铐。",
+          "胧故意落入她雇来的雷德韦手里，好让你和赤城乘着杰克的小船悄悄渡海。谁也没有发现你们。你站在棕榈树影里，听见那位从不肯求忍者帮忙的公主，终于把话说出了口：救救我们。那就该办正事了。胧身上的绳子落了地，雷德韦尖叫着说你不该在这里，沙滩上二十个海盗放下了酒杯。"
+        ],
+        "defeat": [
+          "按倒胧用了三个人，按倒赤城用了四个人。对付你，一个就够了。雷德韦从砂盐滩那天起就在等这一刻，你的膝盖一磕在栈桥木板上，他先回头看船长瞧见了没有。“看！对！真忍者！我打赢了一个真忍者！”罗莎琳德正在数祖母绿，眼皮都没抬。",
+          "他老说将来要自立一派，开门授徒。如今场地总算齐备了。他让你坐在第一排的火药桶上，双手放在膝头，身后是脖子上套着绳索的八剑家家臣。然后他开讲了。今日课题：你都错在哪里。他模仿你的架势，夸张地一歪，摔倒在地，等着大家笑。炮手们笑的是他，不是你，可他从来分不清这个区别。下课时，船医翻了翻你的眼皮，证明这位学生听讲十分专心。",
+          "罗莎琳德由着他玩到涨潮。随后她叫人把宝物装船，把从没打算放走的家臣装船，也把已有矿主出价的公主装船。雪被押着走过时，朝火药桶上望了一眼。她这辈子，只向忍者下过这么一次命令。",
+          "你还得了一张结业证书，连同错别字一起钉在你头顶的木桩上：新派忍术第一号门生。忍者之里的长老们很快也收到了一份抄本，附着请帖，邀他们前来共商未来。"
+        ],
+        "title": "新派第一号门生",
+        "reason": "雷德韦让你坐在火药桶上，当着海盗细数你错在哪里"
+      }
+    }
+  }
+]

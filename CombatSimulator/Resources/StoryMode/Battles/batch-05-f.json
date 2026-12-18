@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [138],
+    "note": "Kindred Spirits (dark knight quest) - Temple Knights on the road to the Observatorium, escorting Rielle",
+    "text": {
+      "en": {
+        "background": [
+          "Rielle spent most of her life in a cell without a window, with walls so thick she could not hear the rain. Her mother put her there, and the Temple Knights want her back. Sidurgu, who swore to protect her, hopes the conjurers of Gridania can tell him what she is, and why a Vanu shaman thought he could feel a great spirit in her. The road south is long, and every mile of it belongs to the Holy See.",
+          "Sidurgu has gone ahead to scout the way to the Observatorium. You are to follow with Rielle at a distance and see her safe inside the walls, whatever it takes. She walks beside you without a word, looking at the snow as if she had never seen it fall. Then the archers rise out of the drifts, the cavalry comes round the bend, and a knight with very good manners asks you to hand over the abomination."
+        ],
+        "defeat": [
+          "They do not hurry, for there are many of them and they have all day. The light infantry keeps you busy, the archers keep you moving, and every time you strike down one man two others step into his place and bow politely before they begin. Rielle's conjury keeps you on your feet far longer than you deserve. Then her voice gives out. The well-trained knight steps over you, takes her gently by the wrist, and tells her it is better this way.",
+          "You are brought along as well. Sedition is a crime, and the Holy See likes to keep its criminals tidy. They do not trouble with a trial. They lead Rielle back down the steps into the cell she came from, and open the door of the one beside it for you. Your armor is hung on a hook in the corridor, so that the guards can look at it while they eat. The walls are as thick as she said. You cannot hear the rain either.",
+          "But you can hear her. On the first night something taps on the stone, three times, very softly. You tap back. After that it becomes a kind of language, slow and patient, the only one either of you has left. The guards find it charming. They bring visitors down to listen: there is the girl who spoke to no one, and now she has a friend, and the friend is the hero who was going to save her.",
+          "Sidurgu waits at the Forgotten Knight until the landlord asks him to pay for the chair. He goes back to the Temple Knights alone, as he always meant to, and does not come back. Two cells, then three. Ishgard sleeps well. And in the dark, under the snow, under the stone, the tapping goes on, three knocks and an answer, three knocks and an answer, a little slower every winter."
+        ],
+        "title": "The Cell Next Door",
+        "reason": "The knights took Rielle back, and gave you the cell beside hers"
+      },
+      "ja": {
+        "background": [
+          "リエルは人生の大半を、窓のない独房で過ごしてきた。壁は厚く、雨の音さえ聞こえなかったという。そこへ入れたのは実の母で、いま神殿騎士団が彼女を取り戻そうとしている。守ると誓ったシドゥルグは、グリダニアの幻術士なら、彼女が何者なのか、なぜヴァヌヴァヌの呪術師がその内に大いなる霊を感じたのか、教えてくれるのではないかと考えた。南への道は長く、その一里一里が教皇庁のものだ。",
+          "シドゥルグは占星台への道を偵察しに先へ行った。あなたはリエルを連れて距離を置いてついていき、何があっても壁の内まで送り届ける手はずだ。彼女は黙って隣を歩き、降る雪を初めて見るような目で眺めている。そのとき雪の吹きだまりから射手が立ち上がり、曲がり角から騎兵が現れて、やけに礼儀正しい騎士が、その化け物を引き渡すようにと言った。"
+        ],
+        "defeat": [
+          "向こうは急がなかった。数は多く、時間はいくらでもある。軽騎兵があなたを足止めし、射手があなたを走らせ、ひとり倒せばふたりが進み出て、丁寧に会釈してから剣を構える。リエルの幻術が、あなたの身の丈に余るほど長く立たせてくれた。やがて、その声が途切れる。手練れの騎士はあなたをまたぎ、彼女の手首をそっと取って、このほうがいいのだ、と言い聞かせた。",
+          "あなたも一緒に連れていかれた。反逆は罪であり、教皇庁は罪人をきちんと揃えておくのを好む。裁判の手間はかけない。リエルは元いた独房への階段を下ろされ、その隣の扉が、あなたのために開けられた。鎧は廊下の鉤に掛けられ、看守が食事の間に眺められるようになっている。壁は彼女の言った通り厚かった。あなたにも、雨の音は聞こえない。",
+          "だが、彼女の音は聞こえる。最初の夜、石の向こうから、こつ、こつ、こつと三度、ごく小さく。あなたも叩き返した。それはやがて言葉のようなものになった。ゆっくりと辛抱強い、ふたりに残されたただひとつの言葉だ。看守たちはそれを微笑ましがり、客を連れて聞かせに下りてくる。誰とも口をきかなかった娘に、友達ができたのですよ。助けに来るはずだった英雄様がね。",
+          "シドゥルグは忘れられた騎士亭で待ち続け、やがて店主に椅子代を払えと言われた。彼はもとよりそのつもりだったように、ひとりで神殿騎士団へ向かい、戻らなかった。独房はふたつから、みっつになった。イシュガルドはよく眠っている。そして雪の下、石の下の闇では、叩く音が続いている。三度叩いて、返事がひとつ。三度叩いて、返事がひとつ。冬ごとに、少しずつ間遠になりながら。"
+        ],
+        "title": "隣の独房",
+        "reason": "騎士団にリエルを連れ戻され、あなたには隣の独房があてがわれた"
+      },
+      "de": {
+        "background": [
+          "Rielle hat fast ihr ganzes Leben in einer Zelle ohne Fenster verbracht, mit Wänden so dick, dass sie nicht einmal den Regen hörte. Ihre eigene Mutter hat sie dort eingesperrt, und die Tempelritter wollen sie zurückhaben. Sidurgu, der geschworen hat, sie zu schützen, hofft, dass die Druiden von Gridania ihm sagen können, was sie ist und warum ein Schamane der Vanu einen großen Geist in ihr spürte. Der Weg nach Süden ist lang, und jede Meile davon gehört dem Heiligen Stuhl.",
+          "Sidurgu ist vorausgegangen, um den Weg zum Observatorium zu erkunden. Du sollst mit Rielle in einigem Abstand folgen und sie sicher hinter die Mauern bringen, koste es, was es wolle. Sie geht schweigend neben dir und betrachtet den Schnee, als hätte sie ihn noch nie fallen sehen. Dann erheben sich die Bogenschützen aus den Wehen, die Reiter kommen um die Biegung, und ein Ritter mit ausgezeichneten Manieren bittet dich, die Missgeburt herauszugeben."
+        ],
+        "defeat": [
+          "Sie haben es nicht eilig, denn sie sind viele und haben den ganzen Tag. Die leichte Infanterie hält dich beschäftigt, die Schützen halten dich in Bewegung, und für jeden, den du niederstreckst, treten zwei andere vor und verneigen sich höflich, bevor sie anfangen. Rielles Heilzauber hält dich weit länger auf den Beinen, als du verdienst. Dann versagt ihre Stimme. Der geschickte Tempelritter steigt über dich hinweg, nimmt sie sanft beim Handgelenk und sagt ihr, es sei besser so.",
+          "Dich nehmen sie gleich mit. Aufruhr ist ein Verbrechen, und der Heilige Stuhl hält seine Verbrecher gern ordentlich beisammen. Einen Prozess sparen sie sich. Rielle wird die Stufen hinab in die Zelle geführt, aus der sie kam, und die Tür der Zelle daneben wird für dich geöffnet. Deine Rüstung hängt im Gang an einem Haken, damit die Wachen sie beim Essen ansehen können. Die Wände sind so dick, wie sie gesagt hat. Den Regen hörst du auch nicht.",
+          "Aber sie hörst du. In der ersten Nacht klopft etwas an den Stein, dreimal, ganz leise. Du klopfst zurück. Mit der Zeit wird daraus eine Art Sprache, langsam und geduldig, die einzige, die euch beiden geblieben ist. Die Wachen finden das rührend. Sie bringen Besucher herunter, die zuhören sollen: Da ist das Mädchen, das mit niemandem sprach, und nun hat es einen Freund, und der Freund ist die Rettung, die zu ihr unterwegs war.",
+          "Sidurgu wartet im Vergessenen Ritter, bis der Wirt ihn bittet, den Stuhl zu bezahlen. Er geht allein zu den Tempelrittern, wie er es immer vorhatte, und kommt nicht wieder. Zwei Zellen, dann drei. Ishgard schläft gut. Und im Dunkeln, unter dem Schnee, unter dem Stein, geht das Klopfen weiter, dreimal und eine Antwort, dreimal und eine Antwort, jeden Winter ein wenig langsamer."
+        ],
+        "title": "Die Zelle nebenan",
+        "reason": "Die Ritter holten Rielle zurück und gaben dir die Zelle nebenan"
+      },
+      "fr": {
+        "background": [
+          "Rielle a passé presque toute sa vie dans une cellule sans fenêtre, aux murs si épais qu'elle n'entendait même pas la pluie. C'est sa propre mère qui l'y a mise, et les templiers veulent la reprendre. Sidurgu, qui a juré de la protéger, espère que les élémentalistes de Gridania sauront lui dire ce qu'elle est, et pourquoi un chaman vanu a cru sentir en elle un grand esprit. La route du sud est longue, et chaque malme en appartient au Saint-Siège.",
+          "Sidurgu est parti en éclaireur sur le chemin de l'Observatoire. Vous devez suivre à distance avec Rielle et la mettre à l'abri des murs, coûte que coûte. Elle marche à vos côtés sans un mot et regarde la neige comme si elle ne l'avait jamais vue tomber. Puis les archers se dressent dans les congères, les cavaliers débouchent du virage, et un chevalier aux manières exquises vous prie de lui remettre l'abomination."
+        ],
+        "defeat": [
+          "Ils ne se pressent pas : ils sont nombreux et ont toute la journée. Les cavaliers légers vous occupent, les archers vous font courir, et pour chaque homme abattu, deux autres s'avancent et saluent poliment avant de commencer. La magie de Rielle vous maintient debout bien plus longtemps que vous ne le méritez. Puis sa voix se brise. Le templier chevronné vous enjambe, la prend doucement par le poignet et lui dit que c'est mieux ainsi.",
+          "On vous emmène aussi. La sédition est un crime, et le Saint-Siège aime ranger ses criminels avec soin. On se passe de procès. Rielle redescend les marches vers la cellule d'où elle venait, et l'on ouvre pour vous la porte de la cellule voisine. Votre armure pend à un crochet dans le couloir, pour que les gardes puissent la regarder en mangeant. Les murs sont aussi épais qu'elle l'avait dit. Vous non plus, vous n'entendez pas la pluie.",
+          "Mais vous l'entendez, elle. La première nuit, quelque chose frappe contre la pierre, trois fois, très doucement. Vous frappez en retour. Avec le temps, cela devient une sorte de langue, lente et patiente, la seule qui vous reste à tous les deux. Les gardes trouvent cela touchant. Ils amènent des visiteurs pour écouter : voici la fille qui ne parlait à personne, et maintenant elle a de la compagnie, et cette compagnie, c'est le héros qui devait la sauver.",
+          "Sidurgu attend au Chevalier oublié jusqu'à ce que l'aubergiste lui demande de payer la chaise. Il retourne seul chez les templiers, comme il l'avait toujours prévu, et ne revient pas. Deux cellules, puis trois. Ishgard dort bien. Et dans le noir, sous la neige, sous la pierre, les coups continuent, trois coups et une réponse, trois coups et une réponse, un peu plus lents chaque hiver."
+        ],
+        "title": "La cellule voisine",
+        "reason": "Les templiers ont repris Rielle et vous ont logé dans la cellule d'à côté"
+      },
+      "zh": {
+        "background": [
+          "莉艾勒这辈子大半时间都关在一间没有窗户的牢房里，墙厚得连雨声都听不见。把她关进去的是她的亲生母亲，如今神殿骑士团又想把她抓回去。发誓要保护她的希德勒格，指望格里达尼亚的幻术师能告诉他，她到底是什么，为什么瓦努族的巫师说在她身上感觉到了伟大的灵魂。往南的路很长，而路上的每一星里都归教皇厅管。",
+          "希德勒格先走一步，去探通往阿德内尔占星台的路。你要带着莉艾勒远远跟在后面，无论如何把她平安送进城墙。她一言不发地走在你身边，望着雪花，好像从没见过雪落下来似的。就在这时，弓箭手从雪堆里站了起来，骑兵从拐角处转了出来，一个举止十分得体的骑士请你把那个怪物交出来。"
+        ],
+        "defeat": [
+          "他们一点也不着急，他们人多，有的是时间。轻骑兵缠住你，射手逼着你跑动，你每砍倒一个，就有两个走上前来，客客气气地行个礼，再动手。莉艾勒的幻术让你撑了远比你应得的更久。后来她的声音哑了。那名老练的骑士从你身上跨过去，轻轻握住她的手腕，告诉她这样对她更好。",
+          "你也被一起带走了。煽动叛乱是重罪，而教皇厅喜欢把犯人收拾得整整齐齐。审判就省了。莉艾勒被带下台阶，回到她原来那间牢房，隔壁的门则为你打开。你的铠甲挂在走廊的钩子上，看守们吃饭时可以看着解闷。墙确实像她说的那么厚。你也听不见雨声了。",
+          "可你听得见她。头一天夜里，石头那边传来敲击声，三下，很轻很轻。你也敲了回去。后来，那成了一种语言，缓慢而耐心，是你们俩仅剩的语言。看守们觉得这很感人，还领着访客下来听：瞧，那个谁也不搭理的姑娘交上朋友了，那朋友就是本来要来救她的英雄。",
+          "希德勒格在忘忧骑士亭一直等，等到老板请他把椅子钱结了。他像早就打算好的那样，独自去找神殿骑士团，再也没有回来。牢房从两间变成了三间。伊修加德睡得很安稳。而在黑暗里，在积雪下，在石头下，敲击声还在继续，敲三下，回一声，敲三下，回一声，一个冬天比一个冬天慢一些。"
+        ],
+        "title": "隔壁那间牢房",
+        "reason": "骑士团抓回了莉艾勒，又把她隔壁的牢房分给了你"
+      }
+    }
+  },
+  {
+    "battles": [147],
+    "note": "The Flame in the Abyss (dark knight quest) - the moogles of Moghome, with Sidurgu",
+    "text": {
+      "en": {
+        "background": [
+          "Sidurgu wanted to learn the secret of the flame in the abyss, and the old dragon had spoken of tiny beings in the clouds who knew a better way. You had a fair idea who that meant. So you brought him and Rielle to Moghome, to Moggie, the second-best-informed moogle in the village, and you spent a day picking pomwort and culling tulihands on the road to Asah for reasons that nobody would explain.",
+          "Then the moogles announced that they had taken Rielle, and that Sidurgu would never see her again. Sidurgu has drawn his sword. A ring of moogles has drawn whatever moogles draw, and is jeering, and one of them is already shouting at him to cry. You know, more or less, that this is some sort of lesson. You do not know what sort. Sidurgu's face says that he does not care in the least."
+        ],
+        "defeat": [
+          "It turns out that moogles fight dirty. They fly at eye level, they pull hair, and the fat one in front takes every blow you land on his round belly and laughs. Sidurgu goes down roaring under a pile of white fur. You go down under a second pile, and somebody sits on your face, and it is very soft and smells of pom, and that is the last thing you remember clearly. “Too easy, kupo!”",
+          "You wake up dressed. Not in your own things: those are stacked on the village notice board as a monument, with a little flag. You wear a knitted hood with two holes cut for ears, a pair of tiny bat wings fastened to your back, and on your forehead, on a wire, a red pom that bobs when you move. The moogles have decided that you are a moogle now. A very large and stupid one, but a moogle, and they are thrilled.",
+          "Moggie gives you a job, since every moogle has one. You carry the mail. The bag is made for a creature a third your size, and you must fly, so they tell you, so you flap your arms and run between the houses while they count your laps and shout encouragement. At the evening song you stand in the back row and are made to sing the high part. Rielle laughs for the first time anyone can remember. Not with you, exactly.",
+          "Sidurgu stays two days. On the third he leaves with Rielle without a word, and you understand from the set of his back that he will never mention this, and never forgive it. The flame in the abyss remains a mystery. The moogles keep your pom on a nail for the next time you come. In Ishgard, somewhere, there is a drawing of you going round, with the wings. Nobody knows who made it. It is very good."
+        ],
+        "title": "The Largest Moogle in Moghome",
+        "reason": "The moogles won, gave you a pom, and made you carry the mail"
+      },
+      "ja": {
+        "background": [
+          "シドゥルグは「深淵の炎」の秘密を知りたがっていた。老竜は、雲の上に棲む小さな者たちが、よりよい道を知っていると語った。誰のことか、あなたにはおおよそ見当がついた。そこで彼とリエルをモグモグホームへ連れていき、村で二番目に物知りなモーグリ、モグッチに引き合わせた。そして誰も理由を教えてくれないまま、一日がかりでモグモグ草を摘み、アサー天空廊への道でトゥリハンドを狩った。",
+          "するとモーグリたちが、リエルはもらった、二度と会わせない、と宣言した。シドゥルグは剣を抜いた。モーグリの輪のほうも、モーグリなりの何かを抜いて囃し立て、一匹はもう、泣け、泣いてみろ、と叫んでいる。これが何かの教えであることは、あなたにもなんとなく分かる。何の教えかは分からない。シドゥルグの顔は、そんなことはどうでもいいと言っていた。"
+        ],
+        "defeat": [
+          "モーグリは汚い戦い方をする。目の高さを飛び回り、髪を引っ張り、先頭の太った一匹は、丸い腹で一撃一撃を受けては笑う。シドゥルグは白い毛玉の山の下へ吼えながら沈んだ。あなたも二つ目の山の下に沈み、誰かが顔の上に座った。とても柔らかく、ポンポンの匂いがした。はっきり覚えているのは、そこまでだ。「楽勝クポ！」",
+          "目を覚ますと、服を着せられていた。自分の装備ではない。そちらは村の掲示板の上に記念碑として積み上げられ、小さな旗まで立っている。あなたが着ているのは、耳の穴を二つ開けた編み物の頭巾。背中には小さな蝙蝠の羽。額には針金で赤いポンポンが留めてあり、動くたびに揺れた。モーグリたちは、あなたがモーグリになったと決めたのだ。とても大きくて間の抜けたモーグリだが、モーグリには違いない。皆、大喜びだった。",
+          "モーグリには必ず仕事がある、とモグッチはあなたに役目をくれた。郵便配達だ。鞄はあなたの三分の一ほどの者に合わせて作られていて、しかも飛ばねばならないと言われたので、腕をばたつかせて家々の間を走る。皆が周回を数え、声援を送った。夕べの歌の時間には後ろの列に立たされ、高い声の部分を歌わされた。リエルが、誰の記憶にもないほど久しぶりに笑った。一緒に笑ってくれた、とは言いがたい。",
+          "シドゥルグは二日いた。三日目、ひとことも言わずにリエルを連れて去っていった。その背中を見れば分かる。彼はこのことを一生口にしないし、一生許さないだろう。深淵の炎は謎のまま残った。モーグリたちはあなたのポンポンを、次に来たときのために釘に掛けている。イシュガルドのどこかで、羽のついたあなたの絵が出回っているらしい。誰が描いたのかは分からない。とてもよく描けている。"
+        ],
+        "title": "村でいちばん大きなモーグリ",
+        "reason": "モーグリに負けてポンポンを付けられ、郵便配達をさせられた"
+      },
+      "de": {
+        "background": [
+          "Sidurgu wollte das Geheimnis der Flamme in der Abyss ergründen, und der alte Drache hatte von kleinen Geschöpfen in den Wolken gesprochen, die einen besseren Weg kennen. Wen er meinte, konntest du dir denken. Also hast du ihn und Rielle nach Moglingen gebracht, zu Moggie, dem zweitbest informierten Mogry im Dorf, und einen Tag lang Pompomkraut gepflückt und auf dem Weg nach Asah Tulihands erlegt, aus Gründen, die niemand erklären wollte.",
+          "Dann verkündeten die Mogrys, sie hätten Rielle entführt, und Sidurgu werde sie nie wiedersehen. Sidurgu hat sein Schwert gezogen. Ein Kreis von Mogrys hat gezogen, was Mogrys eben ziehen, und johlt, und einer ruft ihm schon zu, er solle doch weinen. Dass dies irgendeine Lektion ist, ahnst du. Welche, weißt du nicht. Sidurgus Gesicht sagt, dass ihm das herzlich egal ist."
+        ],
+        "defeat": [
+          "Es stellt sich heraus, dass Mogrys unfair kämpfen. Sie fliegen auf Augenhöhe, sie ziehen an den Haaren, und der Dicke vorn fängt jeden Hieb mit seinem runden Bauch ab und lacht. Sidurgu geht brüllend unter einem Haufen weißen Fells zu Boden. Du gehst unter einem zweiten Haufen zu Boden, jemand setzt sich auf dein Gesicht, es ist sehr weich und riecht nach Pompom, und das ist das Letzte, woran du dich deutlich erinnerst. „Viel zu leicht, kupo!“",
+          "Als du aufwachst, bist du angezogen. Nicht mit deinen Sachen, die liegen als Denkmal auf dem Anschlagbrett des Dorfes, mit einem Fähnchen obendrauf. Du trägst eine gestrickte Haube mit zwei Löchern für die Ohren, ein Paar winzige Fledermausflügel auf dem Rücken und auf der Stirn, an einem Draht, einen roten Pompom, der wippt, wenn du dich bewegst. Die Mogrys haben beschlossen, dass du jetzt ein Mogry bist. Ein sehr großer und sehr dummer, aber ein Mogry, und sie sind begeistert.",
+          "Moggie gibt dir eine Aufgabe, denn jeder Mogry hat eine. Du trägst die Post aus. Die Tasche ist für jemanden gemacht, der ein Drittel so groß ist wie du, und fliegen musst du auch, sagen sie, also flatterst du mit den Armen und rennst zwischen den Häusern hin und her, während sie deine Runden zählen und dich anfeuern. Beim Abendlied stehst du in der letzten Reihe und musst die hohe Stimme singen. Rielle lacht, zum ersten Mal, seit irgendwer denken kann. Nicht direkt mit dir.",
+          "Sidurgu bleibt zwei Tage. Am dritten geht er mit Rielle, ohne ein Wort, und an seinem Rücken siehst du, dass er nie darüber sprechen und es dir nie verzeihen wird. Die Flamme in der Abyss bleibt ein Rätsel. Die Mogrys haben deinen Pompom an einen Nagel gehängt, für das nächste Mal. Irgendwo in Ishgard geht eine Zeichnung von dir herum, mit den Flügeln. Keiner weiß, wer sie gemacht hat. Sie ist sehr gut getroffen."
+        ],
+        "title": "Der größte Mogry im Dorf",
+        "reason": "Die Mogrys siegten, gaben dir einen Pompom und die Post zum Austragen"
+      },
+      "fr": {
+        "background": [
+          "Sidurgu voulait percer le secret de la flamme de l'abîme, et la vieille dragonne avait parlé de petits êtres dans les nuages qui connaissaient une meilleure voie. Vous vous doutiez de qui il s'agissait. Vous l'avez donc conduit avec Rielle au Nid-Mog, chez Moggie, le deuxième mog le mieux informé du village, et vous avez passé une journée à cueillir de l'herbe à pompon et à abattre des tulihands sur la route d'Asah, pour des raisons que personne n'a voulu expliquer.",
+          "Puis les mogs ont annoncé qu'ils avaient enlevé Rielle, et que Sidurgu ne la reverrait jamais. Sidurgu a tiré l'épée. Un cercle de mogs a tiré ce que tirent les mogs, et ricane, et l'un d'eux lui crie déjà de pleurer. Vous devinez vaguement qu'il s'agit d'une leçon. Laquelle, vous l'ignorez. Le visage de Sidurgu dit qu'il s'en moque éperdument."
+        ],
+        "defeat": [
+          "Il s'avère que les mogs se battent salement. Ils volent à hauteur des yeux, tirent les cheveux, et le gros, devant, encaisse chaque coup sur son ventre rond en riant. Sidurgu s'effondre en rugissant sous un tas de fourrure blanche. Vous vous effondrez sous un second tas, quelqu'un s'assied sur votre visage, c'est très doux et ça sent le pompon, et c'est la dernière chose dont vous vous souveniez clairement. « Trop facile, kupo ! »",
+          "Au réveil, vous portez des habits neufs. Pas les vôtres : vos affaires sont empilées sur le panneau d'affichage du village, en monument, avec un petit drapeau. Vous portez une cagoule tricotée percée de deux trous pour les oreilles, une paire de minuscules ailes de chauve-souris dans le dos et, sur le front, au bout d'un fil de fer, un pompon rouge qui tressaute à chaque mouvement. Les mogs ont décidé que vous étiez un mog. Très grand et très bête, mais un mog, et ils sont aux anges.",
+          "Moggie vous confie un travail, car chaque mog en a un. Vous portez le courrier. La sacoche est faite pour quelqu'un trois fois plus petit, et il faut voler, paraît-il ; vous battez donc des bras en courant entre les maisons pendant qu'ils comptent vos tours et vous encouragent. Au chant du soir, on vous place au dernier rang et l'on vous fait chanter la partie aiguë. Rielle rit, pour la première fois de mémoire d'homme. Pas vraiment avec vous.",
+          "Sidurgu reste deux jours. Le troisième, il part avec Rielle sans un mot, et vous comprenez à son dos qu'il n'en parlera jamais et ne vous le pardonnera jamais. La flamme de l'abîme reste un mystère. Les mogs gardent votre pompon accroché à un clou pour votre prochaine visite. Quelque part à Ishgard circule un dessin de vous, avec les ailes. Personne ne sait qui l'a fait. Il est très ressemblant."
+        ],
+        "title": "Le plus grand mog du Nid",
+        "reason": "Vaincu par les mogs, coiffé d'un pompon et nommé facteur du village"
+      },
+      "zh": {
+        "background": [
+          "希德勒格想弄清“深渊之火”的奥秘，那头老龙说过，云端住着一群小东西，知道更好的路。说的是谁，你心里大概有数。于是你带他和莉艾勒去了莫古力之家，见了村里消息第二灵通的莫古琪。接着你们花了一整天，采莫古草，又去赎罪天廊的路上猎杀图利手，为什么要这么干，谁也不肯解释。",
+          "然后莫古力们宣布，莉艾勒被他们抓走了，希德勒格再也见不到她了。希德勒格拔出了剑。一圈莫古力也亮出了莫古力会亮的家伙，起着哄，有一只已经在冲他喊：哭啊，你倒是哭啊。这大概是某种课，你隐约明白；什么课，你不明白。希德勒格的表情则写着：老子才不管。"
+        ],
+        "defeat": [
+          "原来莫古力打架不讲规矩。他们贴着眼睛飞，揪头发，打头的那只胖子拿圆滚滚的肚子接下你每一下，还咯咯直笑。希德勒格吼叫着被一堆白毛压了下去。你也被另一堆压了下去，有谁一屁股坐在你脸上，软乎乎的，一股绒球味儿，那是你清楚记得的最后一件事。“太简单了库啵！”",
+          "醒来时，你已经被换了一身衣服。不是你自己的，你的装备摞在村口的告示板上，成了一座纪念碑，顶上还插着面小旗。你身上是一顶开了两个耳朵洞的毛线头套，背上缝着一对小小的蝙蝠翅膀，额头上用铁丝固定着一个红绒球，一动就晃。莫古力们认定，你现在也是莫古力了。个头很大，脑子很笨，但总归是莫古力，他们高兴坏了。",
+          "莫古琪给你安排了差事，每只莫古力都有差事。你负责送信。邮包是照着三分之一个你的尺寸做的，而且他们说送信得飞，于是你扑扇着两条胳膊在房子之间跑来跑去，他们在一旁数圈数、喊加油。晚上唱歌，你站在最后一排，被派去唱高声部。莉艾勒笑了，那是谁也记不起来的头一回。只是不太算和你一起笑。",
+          "希德勒格待了两天。第三天，他一声不吭地带着莉艾勒走了。看他的背影你就明白，这件事他这辈子都不会提，也这辈子都不会原谅。深渊之火始终是个谜。莫古力们把你的绒球挂在钉子上，等你下次再来。听说伊修加德有张画在私下流传，画的是你，带着翅膀。不知道是谁画的，画得非常像。"
+        ],
+        "title": "村里最大的莫古力",
+        "reason": "输给了莫古力，被戴上红绒球，留在村里当邮差"
+      }
+    }
+  },
+  {
+    "battles": [118],
+    "note": "A Joye-ful Reunion (machinist quest) - Dravanians on the Black Iron Bridge",
+    "text": {
+      "en": {
+        "background": [
+          "House Dzemael asked House Haillenarte for help in holding Falcon's Nest, and Stephanivien was glad to give it. Then none of his machinists came. Joye had left the manufactory, Rostnsthal was wounded, and the knights who rode out with the count were few. You spent the morning in the Brume freeing Joye's father from a cellar where Lord Tedalgrinche's men had kept him, and now she is back, and so are you.",
+          "The Dravanians have gathered on the Black Iron Bridge, the great span that once carried the road west from Ishgard and now carries mostly snow. Aevis and dragonflies are tearing at its girders. If the bridge falls, Falcon's Nest is cut off; if they cross it, Falcon's Nest is gone. Joye has loaded her gun with a look on her face that nobody wants to be on the other end of. Celestaux has found a good spot. Rostnsthal shouts from the rear to take down the big one first."
+        ],
+        "defeat": [
+          "The big one takes you down first. An aevis catches you on the open span with nowhere to step, knocks you off your feet with its wing, and its friends close in. You hear Joye's gun click on an empty chamber. You hear Rostnsthal swear at someone. Then a claw hooks your collar, and the railing goes by, and the gorge opens beneath you, and the creature, being clever, drops you onto a chain.",
+          "It is one of the bridge's great iron chains, hanging under the deck where an old pulley used to be. You hang from it by your belt, swinging. The aevis watch you swing for a while, heads tilted. Then one of them pushes you. You strike a girder, and the girder rings like a temple bell. They are delighted. From then on you are pushed every hour, and the whole western highland hears the bridge toll.",
+          "The Dravanians learn to use it. One stroke, and the wyverns gather. Three, and they attack. The knights at Falcon's Nest learn it too, and so do the refugees in their tents, who wake at every ring and count. Your gear has long since fallen into the gorge, piece by piece. The patrol boats would come for you, but no one in their right mind goes out on a bridge that is ringing.",
+          "House Dzemael pulls back from Falcon's Nest before the month is out and blames the machinists in a long letter. Joye stops speaking to anyone. When the bridge finally gives way in the spring thaw, it goes all at once, and the chain with it, and for one last moment, all the way down, you ring."
+        ],
+        "title": "The Bell Under the Bridge",
+        "reason": "The aevis hung you under the bridge and rang you like a bell"
+      },
+      "ja": {
+        "background": [
+          "ファルコンネストの防衛に、ゼーメル家がアインハルト家の助けを求めた。ステファニヴィアンは喜んで引き受けた。ところが機工士は誰ひとり来なかった。ジョイは工房を去り、ロスティンスタルは負傷し、伯爵とともに出陣した騎兵もわずかだった。あなたは朝のうちに雲霧街へ行き、テダルグランシュの手の者が閉じ込めていたジョイの父親を地下室から救い出した。いま、彼女は戻ってきた。あなたもいる。",
+          "ドラゴン族は、ブラックアイアン・ブリッジに集まっていた。かつて皇都から西へ道を通していた大橋は、いまでは主に雪を渡している。エイビスとドラゴンフライが、その鉄骨に爪を立てている。橋が落ちればファルコンネストは孤立し、渡られれば、ファルコンネストは消える。ジョイは誰も銃口の先に立ちたくないような顔で弾を込め、セレストはいい場所を見つけた。後ろからロスティンスタルが、まずでかいのをやれ、と怒鳴る。"
+        ],
+        "defeat": [
+          "でかいのに、先にやられた。踏み場のない橋の真ん中で、エイビスの翼に足を払われ、仲間が寄ってくる。ジョイの銃が空の弾倉を叩く音が聞こえた。ロスティンスタルが誰かを罵る声も。やがて爪が襟首に掛かり、欄干が流れ過ぎ、足の下に谷が口を開ける。賢い生き物だった。落とした先は、鎖の上だ。",
+          "橋の床の下に、昔は滑車があったあたりから垂れ下がる、大きな鉄の鎖のひとつだ。あなたは帯で引っかかり、ぶらぶらと揺れた。エイビスたちは首を傾げて、しばらく揺れるのを眺めていた。それから一頭が、あなたを押した。鉄骨にぶつかると、鉄骨は寺院の鐘のように鳴った。大喜びだった。それ以来、あなたは一刻ごとに押され、クルザス西部高地じゅうに橋の鐘が響くようになった。",
+          "ドラゴン族はそれを使うことを覚えた。一打ちで、ワイバーンが集まる。三打ちで、襲いかかる。ファルコンネストの騎兵たちも覚えた。天幕の避難民たちも覚え、鐘が鳴るたびに目を覚まして数を数える。装備はとうに一枚ずつ谷底へ落ちていった。助けに行こうにも、鳴っている橋に出ていく正気の者はいない。",
+          "月が変わる前にゼーメル家はファルコンネストから兵を引き、長い手紙で機工士たちのせいにした。ジョイは誰とも口をきかなくなった。春の雪解けで、橋はついに崩れた。一度に、鎖ごと。そして谷底まで落ちていくその最後の間じゅう、あなたは鳴り続けていた。"
+        ],
+        "title": "黒鉄の橋の鐘",
+        "reason": "エイビスに橋の下へ吊るされ、一刻ごとに鐘として鳴らされた"
+      },
+      "de": {
+        "background": [
+          "Das Haus Dzemael hat das Haus Haillenarte um Hilfe bei der Verteidigung von Falkenhorst gebeten, und Stephanivien hat sie gern zugesagt. Dann kam keiner seiner Maschinisten. Joye hatte die Werkstätte verlassen, Rostnsthal ist verwundet, und die Ritter, die mit dem Grafen ausrückten, sind wenige. Den Morgen hast du in den Schwaden verbracht, wo du Joyes Vater aus einem Keller befreit hast, in dem Tedalgrinches Leute ihn festhielten. Jetzt ist sie zurück, und du auch.",
+          "Die Dravanier haben sich auf der Schwarzeisen-Brücke gesammelt, dem großen Bogen, der einst die Straße von Ishgard nach Westen trug und heute vor allem Schnee trägt. Avis und Drachyceren reißen an ihren Trägern. Fällt die Brücke, ist Falkenhorst abgeschnitten, kommen sie hinüber, ist Falkenhorst verloren. Joye hat mit einem Gesichtsausdruck geladen, an dessen anderem Ende niemand stehen möchte. Celestaux hat einen guten Platz gefunden. Von hinten brüllt Rostnsthal, man solle zuerst den Großen erledigen."
+        ],
+        "defeat": [
+          "Der Große erledigt dich zuerst. Ein Avis erwischt dich mitten auf der Brücke, wo es keinen Platz zum Ausweichen gibt, fegt dich mit dem Flügel von den Füßen, und seine Freunde rücken heran. Du hörst Joyes Waffe auf eine leere Kammer klicken. Du hörst Rostnsthal jemanden verfluchen. Dann hakt sich eine Kralle in deinen Kragen, das Geländer zieht vorbei, unter dir öffnet sich die Schlucht, und das Biest, das klug ist, lässt dich auf eine Kette fallen.",
+          "Es ist eine der großen Eisenketten der Brücke, die unter der Fahrbahn hängt, wo früher einmal eine alte Winde saß. Du hängst mit dem Gürtel daran und schaukelst. Die Avis sehen dir eine Weile beim Schaukeln zu, die Köpfe schief. Dann gibt dir einer einen Stoß. Du schlägst gegen einen Träger, und der Träger klingt wie eine Tempelglocke. Sie sind entzückt. Von da an wirst du jede Stunde angestoßen, und das ganze westliche Hochland hört die Brücke läuten.",
+          "Die Dravanier lernen, sie zu benutzen. Ein Schlag, und die Wyvern sammeln sich. Drei, und sie greifen an. Die Ritter in Falkenhorst lernen es auch, und die Flüchtlinge in ihren Zelten, die bei jedem Läuten aufwachen und mitzählen. Deine Ausrüstung ist längst Stück für Stück in die Schlucht gefallen. Man würde dich holen, aber kein vernünftiger Mensch geht auf eine Brücke, die läutet.",
+          "Noch bevor der Monat um ist, zieht sich das Haus Dzemael aus Falkenhorst zurück und gibt in einem langen Brief den Maschinisten die Schuld. Joye spricht mit niemandem mehr. Als die Brücke bei der Schneeschmelze im Frühjahr endlich nachgibt, geht sie auf einmal, die Kette mit ihr, und einen letzten Augenblick lang, den ganzen Weg hinunter, läutest du."
+        ],
+        "title": "Die Brückenglocke",
+        "reason": "Die Avis hängten dich unter die Brücke und läuteten dich stündlich"
+      },
+      "fr": {
+        "background": [
+          "La maison Dzemael a demandé l'aide de la maison Haillenarte pour tenir le Nid du faucon, et Stephanivien l'a promise avec joie. Puis aucun de ses machinistes n'est venu. Joye avait quitté la manufacture, Rostnsthal est blessé, et les chevaliers partis avec le comte sont peu nombreux. Vous avez passé la matinée à la Brouillasse à tirer le père de Joye d'une cave où les hommes de Tedalgrinche le retenaient. La voilà revenue, et vous aussi.",
+          "Les Dravaniens se sont massés sur le pont du Fer noir, la grande arche qui portait jadis la route d'Ishgard vers l'ouest et ne porte plus guère que de la neige. Eibis et draguêpes arrachent ses poutrelles. Si le pont tombe, le Nid du faucon est coupé du monde ; s'ils le franchissent, il n'y a plus de Nid du faucon. Joye a chargé son arme avec une expression que personne ne voudrait voir de l'autre côté du canon. Celestaux a trouvé un bon poste. À l'arrière, Rostnsthal hurle d'abattre d'abord le gros."
+        ],
+        "defeat": [
+          "C'est le gros qui vous abat d'abord. Un eibis vous surprend au milieu du tablier, là où l'on ne peut pas s'écarter, vous fauche d'un coup d'aile, et ses compagnons se rapprochent. Vous entendez l'arme de Joye claquer à vide. Vous entendez Rostnsthal maudire quelqu'un. Puis une griffe s'accroche à votre col, la rambarde défile, le gouffre s'ouvre sous vous, et la créature, qui est maligne, vous lâche sur une chaîne.",
+          "C'est l'une des grosses chaînes de fer qui pendent sous le tablier, là où se trouvait autrefois une poulie. Vous y restez accroché par la ceinture, à vous balancer. Les eibis vous regardent un moment, la tête penchée. Puis l'un d'eux vous pousse. Vous heurtez une poutrelle, et la poutrelle sonne comme une cloche de temple. Ils sont ravis. Désormais, on vous pousse toutes les heures, et toutes les hautes terres de l'ouest entendent sonner le pont.",
+          "Les Dravaniens apprennent à s'en servir. Un coup, et les wyvernes se rassemblent. Trois, et elles attaquent. Les chevaliers du Nid du faucon l'apprennent aussi, et les réfugiés sous leurs tentes, qui se réveillent à chaque coup et comptent. Votre équipement est tombé depuis longtemps dans le gouffre, pièce par pièce. On viendrait bien vous chercher, mais personne de sensé ne s'aventure sur un pont qui sonne.",
+          "Avant la fin du mois, la maison Dzemael abandonne le Nid du faucon et en rejette la faute sur les machinistes dans une longue lettre. Joye ne parle plus à personne. Quand le pont cède enfin au dégel du printemps, il part d'un seul coup, la chaîne avec lui, et un dernier instant, tout au long de la chute, vous sonnez."
+        ],
+        "title": "La cloche du pont du Fer noir",
+        "reason": "Les eibis vous ont pendu sous le pont et vous sonnent toutes les heures"
+      },
+      "zh": {
+        "background": [
+          "泽梅尔家请艾因哈特家帮忙守卫隼巢，斯特凡尼维安满口答应。结果他手下的机工士一个也没来。乔伊离开了工房，罗斯特恩斯塔尔受了伤，随伯爵出征的骑兵也寥寥无几。上午你去了一趟云雾街，从一间地窖里救出了被提达尔格兰什的人关押的乔伊的父亲。现在她回来了，你也在。",
+          "龙族聚集在黑铁大桥上。这座大桥当年承载着从皇都向西的大道，如今上面多半只有积雪。龙鸟和蜻蜓飞蜥正撕扯着桥梁的钢架。桥一塌，隼巢就成了孤岛；让它们过了桥，隼巢就没了。乔伊装弹时的那副神情，谁都不想站在她枪口的另一头。塞莱斯特找好了位置。罗斯特恩斯塔尔在后头吼：先干掉那个大家伙！"
+        ],
+        "defeat": [
+          "那个大家伙先干掉了你。在桥面正中央，连个闪身的地方都没有，一只龙鸟用翅膀把你扫倒，同伴们围了上来。你听见乔伊的枪在空膛上咔哒一响，听见罗斯特恩斯塔尔在骂人。接着一只爪子钩住了你的衣领，栏杆从眼前掠过，脚下张开了峡谷。那东西很聪明，它把你丢在了一根铁链上。",
+          "那是大桥的一根粗铁链，垂在桥面底下，从前那里装着一只旧滑轮。你的腰带挂在链子上，晃来晃去。龙鸟们歪着脑袋看你晃了一会儿，然后有一只推了你一把。你撞在钢梁上，钢梁像寺庙里的钟一样响了起来。它们高兴极了。从那以后，每过一个钟头你就会被推一次，整个库尔札斯西部高地都听得见大桥在敲钟。",
+          "龙族学会了怎么用它。敲一下，双足飞龙聚集；敲三下，发起进攻。隼巢的骑兵们也学会了，帐篷里的难民们也学会了，钟一响就醒，跟着数。你的装备早就一件一件掉进了峡谷。他们倒是想来救你，可没有哪个神志清醒的人，会走上一座正在敲钟的桥。",
+          "不到月底，泽梅尔家就从隼巢撤了兵，还写了一封长信，把责任全推给了机工士。乔伊再也不跟任何人说话。开春化雪的时候，大桥终于塌了，一下子全塌了，铁链也跟着落下去。在一路坠向谷底的最后那一刻，你还在响。"
+        ],
+        "title": "黑铁大桥的钟",
+        "reason": "龙鸟把你挂在桥下，每个钟头推一下，把你当钟来敲"
+      }
+    }
+  },
+  {
+    "battles": [121],
+    "note": "Feather in the Cap (astrologian quest) - Celie and the Sharlayan mercenaries near Tailfeather",
+    "text": {
+      "en": {
+        "background": [
+          "The hunters of Tailfeather were tired of having their broken arms set with bone saws, so they sent for the astrologians who had patched up the Convictors. Leveva came and healed them, one after another, with your help, and that evening she stepped out of the hamlet for a breath of air. Jannequinard had read something ugly in the morning's stars and asked you and Quimperain to go with her.",
+          "He was right. Out of the trees steps Celie, the mercenary from the Old World who has dogged Leveva since the South Shroud, and this time she has not come alone. A whole company of Sharlayan assassins fans out behind her. She speaks of Leveva's father, who died on foreign soil among barbarians, and says that she has no intention of dying the same way. The hunters you healed are back in the hamlet, asleep."
+        ],
+        "defeat": [
+          "There are too many of them, and they are too good. The assassins come in pairs, one to strike and one to wait, and Celie stands back and lets them work, as if she were taking notes. Quimperain falls first. Leveva calls the stars down until her voice cracks. You fall at her feet, and the last thing you see is her looking down at you, not afraid, only very disappointed, as one is with a pupil.",
+          "They take her north before dawn. You they leave, but they leave you with care, for Celie has a sense of humor. The hunters of Tailfeather keep a trophy wall at the edge of the village, antlers and skulls and the stuffed heads of things they are proud of. When the hunters wake, there is a new one, between a coeurl and a great horned beast, nailed up by the belt and the collar, with a neat label tied to the boot: EORZEAN ASTROLOGIAN. RARE.",
+          "The hunters stare for a long time. Then one of them says that it is a fine specimen. The joke goes round the hamlet before noon. Children are lifted up to see. A trader from Idyllshire offers to buy you, mount and all, and is refused, because the hunters have grown fond of you. Your star globe sits on a shelf beside the skull of a dhalmel. Nobody remembers how to make it turn.",
+          "Jannequinard comes in person, eventually. He looks at you for a while, says nothing, and goes back to Ishgard to tell the Vault that Sharlayan astrology was a passing fashion. In the Old World, a girl is taught to hold her tongue. In Tailfeather they still bring visitors to the wall, and the hunters always say the same thing. You should have seen the one that got away."
+        ],
+        "title": "Rare Specimen",
+        "reason": "Celie took Leveva, and nailed you to Tailfeather's trophy wall"
+      },
+      "ja": {
+        "background": [
+          "テイルフェザーの猟師たちは、折れた腕を骨鋸で接がれるのにうんざりして、聖フィネア連隊を手当てした占星術師たちを呼んだ。レヴェヴァは来て、あなたの手を借りながら、ひとりずつ癒していった。その夕方、彼女は気晴らしに集落の外へ出た。朝の星にいやなものを読み取ったジャンヌキナルが、あなたとカンプランに付き添いを頼んだ。",
+          "彼の読みは当たっていた。木々の間から現れたのは追尋のセリ。南部森林以来レヴェヴァをつけ回してきた北洋の刺客だ。今度はひとりではない。シャーレアンの刺客がひと部隊、彼女の背後に広がっていく。セリはレヴェヴァの父の話をした。異国の地で、蛮族に囲まれて死んだ男の話を。自分は同じ死に方をするつもりはない、と。あなたが癒した猟師たちは、集落で眠っている。"
+        ],
+        "defeat": [
+          "数が多すぎ、腕が立ちすぎた。刺客はふたりひと組で来る。ひとりが打ち、ひとりが待つ。セリは一歩下がって、記録でも取るように仕事ぶりを眺めていた。まずカンプランが倒れる。レヴェヴァは声がかすれるまで星を降らせた。あなたはその足元に倒れ、最後に見たのは、見下ろす彼女の顔だった。怯えてはいない。ただ、教え子を見るように、ひどく失望していた。",
+          "夜明け前、彼女は北へ連れ去られた。あなたは置いていかれた。ただし、念入りに。セリには諧謔の心があるのだ。テイルフェザーの猟師たちは、集落の外れに戦利品の壁を設けている。角に頭骨、自慢の獲物の剥製の首。目を覚ました猟師たちは、新しいひとつを見つけた。クァールと大角の獣の間に、帯と襟で釘打ちされ、長靴にきちんと札が結んである。「エオルゼアの占星術師。希少種」",
+          "猟師たちは長いこと見つめていた。やがてひとりが、いい標本だ、と言った。その冗談は昼前には集落じゅうに広まり、子供たちが抱き上げられて見物に来る。イディルシャイアの商人が台座ごと買いたいと申し出たが、断られた。猟師たちは、あなたに愛着が湧いてしまったのだ。天球儀はドーマルの頭骨の隣の棚に置かれている。どうすれば回るのか、もう誰も覚えていない。",
+          "やがてジャンヌキナルが自ら足を運んできた。しばらくあなたを見つめ、何も言わずに皇都へ戻り、教皇庁に報告する。シャーレアンの占星術は、一時の流行にすぎませんでした、と。旧世界では、ひとりの娘が口をつぐむことを教え込まれている。テイルフェザーでは今も客を壁に案内し、猟師たちは決まって同じことを言う。逃がした獲物を見せてやりたかったよ。"
+        ],
+        "title": "希少種の標本",
+        "reason": "レヴェヴァを奪われ、テイルフェザーの戦利品の壁に飾られた"
+      },
+      "de": {
+        "background": [
+          "Die Jäger von Fiederhag hatten es satt, sich gebrochene Arme mit der Knochensäge richten zu lassen, und baten die Astrologen zu sich, die schon Finneas Vollstrecker zusammengeflickt hatten. Leveva kam und heilte sie, einen nach dem anderen, mit deiner Hilfe, und am Abend ging sie vor das Dorf, um Luft zu schöpfen. Jannequinard hatte morgens etwas Hässliches in den Sternen gelesen und dich und Quimperain gebeten, sie zu begleiten.",
+          "Er hatte recht. Aus den Bäumen tritt Celie, die Söldnerin aus der Alten Welt, die Leveva seit dem Südwald verfolgt, und diesmal ist sie nicht allein. Hinter ihr schwärmt eine ganze Truppe sharlayanischer Attentäter aus. Sie spricht von Levevas Vater, der in der Fremde unter Barbaren starb, und sagt, dass sie nicht vorhabe, ebenso zu sterben. Die Jäger, die du geheilt hast, liegen im Dorf und schlafen."
+        ],
+        "defeat": [
+          "Es sind zu viele, und sie sind zu gut. Die Attentäter kommen zu zweit, einer schlägt zu, einer wartet, und Celie hält sich zurück und lässt sie arbeiten, als würde sie mitschreiben. Quimperain fällt als Erster. Leveva ruft die Sterne herab, bis ihr die Stimme bricht. Du fällst ihr vor die Füße, und das Letzte, was du siehst, ist ihr Blick von oben, nicht ängstlich, nur sehr enttäuscht, wie über einen Schüler.",
+          "Vor dem Morgengrauen bringen sie sie nach Norden. Dich lassen sie zurück, aber mit Sorgfalt, denn Celie hat Humor. Die Jäger von Fiederhag haben am Dorfrand eine Trophäenwand, Geweihe und Schädel und die ausgestopften Köpfe von allem, worauf sie stolz sind. Als die Jäger aufwachen, hängt dort ein neues Stück, zwischen einem Coeurl und einem großen Horntier, an Gürtel und Kragen festgenagelt, am Stiefel ein ordentliches Schildchen: EORZÄISCHE ASTROLOGIE-KUNDIGE PERSON. SELTEN.",
+          "Die Jäger starren lange hinauf. Dann sagt einer, es sei ein prächtiges Exemplar. Bis Mittag ist der Witz im ganzen Dorf herum. Kinder werden hochgehoben, damit sie etwas sehen. Ein Händler aus Frohehalde will dich samt Brett kaufen und wird abgewiesen, denn die Jäger haben dich liebgewonnen. Dein Sternenglobus steht im Regal neben dem Schädel eines Dhalmels. Wie man ihn zum Drehen bringt, weiß keiner mehr.",
+          "Irgendwann kommt Jannequinard selbst. Er sieht dich eine Weile an, sagt nichts und kehrt nach Ishgard zurück, um der Erzbasilika zu melden, die sharlayanische Astrologie sei eine vorübergehende Mode gewesen. In der Alten Welt lernt ein Mädchen zu schweigen. In Fiederhag führt man Besucher noch immer zur Wand, und die Jäger sagen jedes Mal dasselbe. Ihr hättet den sehen sollen, der uns entwischt ist."
+        ],
+        "title": "Seltenes Exemplar",
+        "reason": "Celie nahm Leveva mit und nagelte dich an Fiederhags Trophäenwand"
+      },
+      "fr": {
+        "background": [
+          "Les chasseurs de La Penne en avaient assez de se faire remettre les bras cassés à la scie à os ; ils ont fait venir les astromanciens qui avaient soigné le Convictoire. Leveva est venue et les a guéris un à un, avec votre aide, et le soir, elle est sortie du hameau prendre l'air. Jannequinard avait lu quelque chose de vilain dans les étoiles du matin et vous avait prié, Quimperain et vous, de l'accompagner.",
+          "Il avait raison. Des arbres surgit Celie, la mercenaire de l'Ancien Monde qui traque Leveva depuis la Forêt du sud, et cette fois, elle n'est pas seule. Toute une compagnie d'assassins sharlayanais se déploie derrière elle. Elle parle du père de Leveva, mort en terre étrangère parmi les barbares, et dit qu'elle n'a pas l'intention de mourir de la même façon. Les chasseurs que vous avez soignés dorment au hameau."
+        ],
+        "defeat": [
+          "Ils sont trop nombreux, et trop bons. Les assassins vont par deux, l'un frappe, l'autre attend, et Celie reste en retrait à les regarder travailler, comme si elle prenait des notes. Quimperain tombe le premier. Leveva fait pleuvoir les étoiles jusqu'à ce que sa voix se brise. Vous tombez à ses pieds, et la dernière chose que vous voyez est son regard posé sur vous, sans peur, seulement très déçu, comme on l'est d'un élève.",
+          "Avant l'aube, on l'emmène vers le nord. Vous, on vous laisse, mais avec soin, car Celie a de l'humour. Les chasseurs de La Penne ont un mur de trophées à l'orée du hameau : bois, crânes, têtes empaillées de tout ce dont ils sont fiers. À leur réveil, il y a une nouvelle pièce, entre un coeurl et une grande bête à cornes, clouée par la ceinture et le col, avec une étiquette bien nouée à la botte : « ASTROMANCIE ÉORZÉENNE. SPÉCIMEN RARE. »",
+          "Les chasseurs regardent longtemps. Puis l'un d'eux déclare que c'est un beau spécimen. Avant midi, la plaisanterie a fait le tour du hameau. On soulève les enfants pour qu'ils voient. Un marchand d'Idyllée propose de vous acheter avec la planche et essuie un refus, car les chasseurs se sont attachés à vous. Votre planisphère trône sur une étagère, à côté d'un crâne de dhalmel. Plus personne ne sait le faire tourner.",
+          "Jannequinard finit par venir en personne. Il vous regarde un moment, ne dit rien, et retourne à Ishgard annoncer à la Voûte que l'astromancie sharlayanaise n'était qu'une mode passagère. Dans l'Ancien Monde, une jeune fille apprend à se taire. À La Penne, on mène encore les visiteurs devant le mur, et les chasseurs disent toujours la même chose. Il aurait fallu voir celle qui s'est échappée."
+        ],
+        "title": "Spécimen rare",
+        "reason": "Celie a pris Leveva et vous a cloué au mur des trophées de La Penne"
+      },
+      "zh": {
+        "background": [
+          "尾羽集落的猎人们受够了用骨锯接断胳膊，便请来了曾给圣菲内雅连队疗伤的占星术士。蕾薇瓦来了，在你的帮助下一个接一个地治好了他们。傍晚，她走到村外透透气。雅内基纳尔早上从星象里读出了不祥之兆，托你和坎佩兰陪着她。",
+          "他读得没错。从树林里走出来的是追踪者塞莉，那个打从黑衣森林起就一直缠着蕾薇瓦的旧世界佣兵，而这一回，她不是一个人来的。一整队萨雷安刺客在她身后散开。她提起蕾薇瓦的父亲，说他死在异国他乡，死在野蛮人中间，而她可不打算落得同样的下场。你治好的那些猎人，此刻正在村里睡觉。"
+        ],
+        "defeat": [
+          "他们人太多，身手也太好。刺客两人一组，一个出手，一个候着，塞莉退在后面看他们干活，像在做笔记。坎佩兰先倒下了。蕾薇瓦召唤星辰，直到嗓子都哑了。你倒在她的脚边，最后看见的，是她低头望着你的眼神，并不害怕，只是非常失望，就像看着一个不争气的学生。",
+          "天亮之前，她被带往北方。你被留了下来，不过留得很讲究，因为塞莉是有幽默感的。尾羽集落的猎人们在村边有一面战利品墙，挂着鹿角、头骨，还有他们引以为傲的猎物标本。猎人们醒来时，墙上多了一件新的，就在一头长须豹和一头大角兽中间，腰带和衣领都钉在了墙上，靴子上还整整齐齐地系着一张标签：“艾欧泽亚占星术士。稀有。”",
+          "猎人们盯着看了很久。然后有一个人说，这标本真不错。不到中午，这个笑话就传遍了全村，大人们把孩子举起来看。一个田园郡来的商人想连木板一起把你买下，被拒绝了，因为猎人们已经对你有了感情。你的星球仪摆在架子上，挨着一只大角鹿的头骨，再也没有人记得怎么让它转起来。",
+          "后来雅内基纳尔亲自来了一趟。他看了你一会儿，什么也没说，回到伊修加德向教皇厅禀报：萨雷安占星术，不过是一阵风尚罢了。在旧世界，一个姑娘正在学着闭嘴。在尾羽集落，人们至今还会领客人去看那面墙，猎人们说的总是同一句话：可惜你们没见着跑掉的那个。"
+        ],
+        "title": "稀有标本",
+        "reason": "塞莉带走了蕾薇瓦，把你钉上了尾羽集落的战利品墙"
+      }
+    }
+  },
+  {
+    "battles": [139],
+    "note": "Absolution (dark knight quest) - Countess Ystride at Twinpools, with Sidurgu and Rielle",
+    "text": {
+      "en": {
+        "background": [
+          "Countess Ystride de Caulignont has agreed to a trial by combat, far from prying eyes, in the western highlands. Her husband drank dragon's blood for years before he died, and passed it to their daughter; she locked the child away for fear of what she might become, and now she means to finish what the cell began. Rielle has grown since you first met her. She wants to look her mother in the face once.",
+          "At Twinpools the countess is waiting with a whole company of Temple Knights. So much for single combat. She looks at Rielle and sees only her husband's eyes, his nose, his mouth, and it sickens her, she says. She bore the monster into the world, and by the Fury she will send it out again, and anyone who loves it so much may follow. Sidurgu draws. Rielle stands behind you both. Halone, it seems, is about to decide."
+        ],
+        "defeat": [
+          "Halone decides against you. The heavy infantry breaks through your guard on the third wave, the light infantry goes round you on the fourth, and Sidurgu is down in the snow with two knights kneeling on his arms. You do not see what happens to Rielle. You hear it. Ystride is not cruel about it; that is the terrible thing. She is brisk, the way one is with a household chore long put off.",
+          "Afterward the countess wants to pray, and the snow is cold, and there is a body handy. She has her knights lay you face down before the little shrine at the edge of the pools, and spreads her cloak over your back, and kneels on you. She prays for an hour, for her husband's soul and for Ishgard, but not for her daughter. Then she rises, brushes her knees, and tells her men to bring the kneeler along.",
+          "You go into the chapel of House Caulignont, at the foot of the altar. It is the custom now. The countess kneels on you every morning, and her ladies after her, and on feast days the whole household. They say that the penance of standing on a sinner brings one nearer to the Fury. Your armor hangs above the door, with Sidurgu's sword, beneath a plaque which thanks Halone for justice done.",
+          "Sidurgu lives, though no one hears him speak again. The Forgotten Knight closes its doors in the spring. In Ishgard the story is told as a miracle: a mother who did what had to be done, and a dark knight who learned humility at last. Pilgrims come from the lower city to see the kneeler. It has worn smooth, in two places, about the size of knees."
+        ],
+        "title": "The Countess's Kneeler",
+        "reason": "Ystride won, and now kneels on your back each morning to pray"
+      },
+      "ja": {
+        "background": [
+          "イストリド・ド・コーリニョン伯爵夫人は、人目のないクルザス西部高地での決闘裁判に応じた。夫は死ぬ前に何年も竜の血を飲み、それを娘に受け継がせた。夫人は娘が何になるかを恐れて閉じ込め、いま独房が始めたことを、自分の手で終わらせようとしている。初めて会った頃から、リエルはずいぶん変わった。一度でいいから、母の顔をまっすぐ見たいのだという。",
+          "ツインプールズで伯爵夫人は、神殿騎士の一隊を従えて待っていた。一騎打ちとは名ばかりだ。夫人はリエルを見て、そこに夫の目と鼻と口しか見ず、吐き気がすると言った。この化け物を世に産み落としたのは自分だ。ならば戦神にかけて送り返す。それほど愛しいのなら、ついて逝けばいい。シドゥルグが剣を抜く。リエルはふたりの後ろに立つ。ハルオーネが裁きを下す時が来たらしい。"
+        ],
+        "defeat": [
+          "ハルオーネの裁きは、あなたに不利だった。三波目で重装騎兵に守りを破られ、四波目で軽装騎兵に回り込まれる。シドゥルグは雪に倒れ、両腕に騎士がひとりずつ膝をついていた。リエルがどうなったかは見えなかった。聞こえただけだ。イストリドは残酷ではなかった。それがいちばん恐ろしい。長く後回しにしていた家事でも片づけるように、きびきびとしていた。",
+          "終わると、伯爵夫人は祈りたくなった。雪は冷たく、手頃な体がある。騎士に命じてあなたを泉の端の小さな祠の前に俯せに寝かせ、背に外套を広げ、その上に膝をついた。一時間、彼女は祈った。夫の魂のために、イシュガルドのために。娘のためには祈らなかった。それから立ち上がって膝を払い、その膝つきも持ってくるように、と部下に言った。",
+          "あなたはコーリニョン家の礼拝堂、祭壇の足元に置かれた。それがいまの習わしだ。伯爵夫人は毎朝あなたの上に跪き、侍女たちがそれに続き、祝祭日には家じゅうの者が続く。罪人の上に膝をつく苦行は、戦神へ近づく道なのだそうだ。鎧はシドゥルグの剣とともに戸口の上に掛けられ、その下の銘板には、正義をなしたまえるハルオーネへの感謝が刻まれている。",
+          "シドゥルグは生きている。ただ、彼の声を聞いた者はもういない。忘れられた騎士亭は春に店を閉めた。皇都ではこの話が奇跡として語られている。為すべきことを為した母と、ついに謙虚を学んだ暗黒騎士の話として。下層から巡礼が膝つきを見に来る。それは二箇所だけ、膝ほどの大きさに、すべすべとすり減っている。"
+        ],
+        "title": "伯爵夫人の膝つき台",
+        "reason": "イストリドが勝ち、毎朝あなたの背に跪いて祈るようになった"
+      },
+      "de": {
+        "background": [
+          "Gräfin Ystride Caulignont hat einem Gottesurteil zugestimmt, fern neugieriger Blicke, im westlichen Hochland. Ihr Gatte trank vor seinem Tod jahrelang Drachenblut und gab es an die gemeinsame Tochter weiter. Sie sperrte das Kind ein, aus Angst vor dem, was aus ihm werden könnte, und nun will sie beenden, was die Zelle begonnen hat. Rielle ist gewachsen, seit du sie kennengelernt hast. Sie will ihrer Mutter ein einziges Mal ins Gesicht sehen.",
+          "An den Zwillingsteichen wartet die Gräfin mit einer ganzen Kompanie Tempelritter. So viel zum Zweikampf. Sie sieht Rielle an und sieht nur die Augen ihres Mannes, seine Nase, seinen Mund, und es widert sie an, sagt sie. Sie hat dieses Ungeheuer in die Welt gesetzt, und bei der Furie wird sie es wieder hinausbefördern, und wer es so sehr liebt, darf ihm folgen. Sidurgu zieht blank. Rielle steht hinter euch beiden. Halone, so scheint es, wird gleich entscheiden."
+        ],
+        "defeat": [
+          "Halone entscheidet gegen dich. Bei der dritten Welle durchbricht die schwere Kavallerie deine Deckung, bei der vierten geht die leichte Infanterie um dich herum, und Sidurgu liegt im Schnee, auf jedem Arm kniet ein Ritter. Was mit Rielle geschieht, siehst du nicht. Du hörst es. Ystride ist dabei nicht grausam, und das ist das Furchtbare. Sie ist zügig, wie bei einer lange aufgeschobenen Hausarbeit.",
+          "Danach möchte die Gräfin beten, und der Schnee ist kalt, und ein Körper ist zur Hand. Sie lässt dich von ihren Rittern bäuchlings vor den kleinen Schrein am Rand der Teiche legen, breitet ihren Mantel über deinen Rücken und kniet sich darauf. Eine Stunde lang betet sie, für die Seele ihres Mannes und für Ishgard, nicht für ihre Tochter. Dann steht sie auf, klopft sich die Knie ab und befiehlt ihren Leuten, die Kniebank mitzunehmen.",
+          "Du kommst in die Kapelle des Hauses Caulignont, vor die Stufen des Altars. So ist es jetzt Brauch. Jeden Morgen kniet die Gräfin auf dir, nach ihr die Hofdamen, an Feiertagen der ganze Haushalt. Es heißt, wer auf einem Sünder knie, komme der Furie näher. Deine Rüstung hängt mit Sidurgus Schwert über der Tür, unter einer Tafel, die Halone für die gerechte Strafe dankt.",
+          "Sidurgu lebt, doch niemand hört ihn je wieder sprechen. Der Vergessene Ritter schließt im Frühjahr. In Ishgard erzählt man die Geschichte als Wunder: von einer Mutter, die tat, was getan werden musste, und von einem Dunkelritter, der endlich Demut lernte. Aus der Unterstadt kommen Pilger, um die Kniebank zu sehen. Sie ist an zwei Stellen glatt gewetzt, ungefähr so groß wie Knie."
+        ],
+        "title": "Die Kniebank der Gräfin",
+        "reason": "Ystride siegte und kniet nun jeden Morgen zum Beten auf deinem Rücken"
+      },
+      "fr": {
+        "background": [
+          "La comtesse Ystride de Caulignont a accepté un jugement par les armes, loin des regards, dans les hautes terres de l'ouest. Son époux a bu du sang de dragon pendant des années avant de mourir et l'a transmis à leur fille ; elle a enfermé l'enfant par peur de ce qu'elle deviendrait, et veut maintenant achever ce que la cellule avait commencé. Rielle a grandi depuis votre première rencontre. Elle veut regarder sa mère en face, une fois.",
+          "Aux Jumeaux, la comtesse attend avec toute une compagnie de templiers. Voilà pour le combat singulier. Elle regarde Rielle et n'y voit que les yeux de son mari, son nez, sa bouche, et cela l'écœure, dit-elle. Elle a mis ce monstre au monde, et par la Conquérante, elle l'en fera sortir, et quiconque l'aime tant pourra le suivre. Sidurgu dégaine. Rielle se tient derrière vous deux. Halone, semble-t-il, va trancher."
+        ],
+        "defeat": [
+          "Halone tranche contre vous. À la troisième vague, les cuirassiers enfoncent votre garde ; à la quatrième, les fantassins vous contournent, et Sidurgu est à terre dans la neige, un chevalier agenouillé sur chacun de ses bras. Vous ne voyez pas ce qu'il advient de Rielle. Vous l'entendez. Ystride n'y met aucune cruauté, et c'est bien le plus terrible. Elle est expéditive, comme pour une corvée longtemps remise.",
+          "Ensuite, la comtesse veut prier, la neige est froide, et il y a un corps sous la main. Elle fait coucher le vôtre face contre terre devant le petit oratoire au bord des étangs, étend son manteau sur votre dos et s'y agenouille. Elle prie une heure, pour l'âme de son mari et pour Ishgard, pas pour sa fille. Puis elle se relève, époussette ses genoux, et ordonne à ses hommes d'emporter le prie-Dieu.",
+          "On vous installe dans la chapelle de la maison Caulignont, au pied de l'autel. C'est l'usage désormais. Chaque matin, la comtesse s'agenouille sur vous, ses dames après elle, et les jours de fête, toute la maisonnée. On dit que la pénitence de s'agenouiller sur un pécheur rapproche de la Conquérante. Votre armure pend au-dessus de la porte, avec l'épée de Sidurgu, sous une plaque qui remercie Halone pour la justice rendue.",
+          "Sidurgu vit, mais personne ne l'entend plus jamais parler. Le Chevalier oublié ferme ses portes au printemps. À Ishgard, on raconte l'histoire comme un miracle : une mère qui fit ce qui devait être fait, et un chevalier noir qui apprit enfin l'humilité. Des pèlerins viennent de la ville basse voir le prie-Dieu. Il est usé, poli, à deux endroits, à peu près de la taille de deux genoux."
+        ],
+        "title": "Le prie-Dieu de la comtesse",
+        "reason": "Ystride a gagné ; chaque matin, elle prie à genoux sur votre dos"
+      },
+      "zh": {
+        "background": [
+          "伊斯特里德·德·科里尼翁伯爵夫人答应了以决斗定是非，地点在库尔札斯西部高地，远离众人的耳目。她的丈夫生前喝了多年龙血，又把这血传给了女儿。她怕女儿变成什么东西，便把孩子关了起来，而现在，她要亲手了结那间牢房开了头的事。莉艾勒比你初见她时长大了许多。她想正视母亲的脸，哪怕只有一次。",
+          "在双子池，伯爵夫人带着整整一队神殿骑士在等。所谓的单打独斗，不过如此。她看着莉艾勒，只看见丈夫的眼睛、鼻子和嘴，她说这让她恶心。这个怪物是她生到世上来的，她以战神的名义，也要亲手把它送走，谁那么爱它，尽可以跟着去。希德勒格拔出了剑，莉艾勒站在你们俩身后。看来，哈罗妮就要作出裁决了。"
+        ],
+        "defeat": [
+          "哈罗妮判你输。第三波，重装骑兵冲破了你的防线；第四波，轻装骑兵绕到了你身后。希德勒格倒在雪里，两条胳膊上各跪着一个骑士。莉艾勒怎么样了，你没有看见，只是听见了。伊斯特里德并不残忍，这才是最可怕的。她干脆利落，就像在处理一件拖了很久的家务。",
+          "事后，伯爵夫人想祷告，可雪地太冷，正好手边有一副身子。她叫骑士们把你脸朝下放在池边的小神龛前，把斗篷铺在你背上，跪了上去。她祷告了一个钟头，为丈夫的灵魂，为伊修加德，却没有为女儿。然后她站起身，拍了拍膝盖，吩咐手下把这张跪垫也带上。",
+          "你被安放在科里尼翁家的礼拜堂里，就在祭坛脚下。如今这已成了规矩：伯爵夫人每天早晨跪在你身上，侍女们跟着跪，逢节日全家都跪。据说，跪在罪人身上苦修，能离战争神更近一些。你的铠甲和希德勒格的剑一起挂在门楣上，下面的铭牌感谢哈罗妮伸张了正义。",
+          "希德勒格还活着，只是再也没有人听他开过口。忘忧骑士亭在开春时关了门。在伊修加德，这件事被当作奇迹传颂：一位母亲做了不得不做的事，一个暗黑骑士终于学会了谦卑。下层的朝圣者专程来看那张跪垫。它有两处被磨得光溜溜的，差不多正是两个膝盖的大小。"
+        ],
+        "title": "伯爵夫人的跪垫",
+        "reason": "伊斯特里德赢了，从此每天早晨跪在你背上祷告"
+      }
+    }
+  },
+  {
+    "battles": [141],
+    "note": "The Hands of Fate (astrologian quest) - Sevestre in the Answering Quarter",
+    "text": {
+      "en": {
+        "background": [
+          "Sevestre has held Leveva's grandfather in the Old World for months, and has promised to let him go if she returns quietly. But Leveva has her father's diary now, and in it, perhaps, proof that Sevestre had Rufin killed. Your plan is a bluff: pretend there is a second copy, and make him bargain. You meet him in the Answering Quarter, the abandoned Sharlayan colony where her father grew up, under the same stars he once watched with Jannequinard.",
+          "Sevestre arrives on time and alone, as a man does who has no need of company. He thanks Leveva for bringing all her friends, since it saves him finding each of them later. Then he tells you, almost gently, that the copy in the diary is the last one, because he has destroyed all the others. The bluff is over before it began. He lifts his hand, and the stars above the ruins stop moving."
+        ],
+        "defeat": [
+          "He fights as if he had already read the ending. Every time you strike, he is somewhere else; every time you step back, the step is not quite finished when he arrives. Then he does it properly. Time stops between one breath and the next, with you in the middle of a stumble, one foot off the ground, your mouth open on a word, your arms out like a scarecrow's. He walks round you once, looking. He decides that he likes it.",
+          "He leaves you like that. Not dead, not moving, simply paused, at the worst moment you have ever had, under the sky of the Answering Quarter. Leveva he takes with him. Jannequinard and Quimperain he does not bother with. Your weapon hangs in the air a hand's breadth from your fingers, and stays there, and the dust of the abandoned colony begins, very slowly, to settle on your eyes.",
+          "The goblins of Idyllshire find you within the month, and they are practical people. They put a fence round you and charge two gil to look. Children come from Idyllshire to stand in front of you and copy the pose, foot up, mouth open, and fall over laughing. Scholars come to measure the spell, and cannot. Someone hangs a lantern from your outstretched arm, since it is there. Birds will not land on you. Nothing touches you. That is the spell.",
+          "Leveva is tried in Sharlayan and silenced. Jannequinard grows old trying to open the last gates alone. Years later a young astrologian visits the fence, pays her two gil, and stands looking at you for a long time. She says that she thinks the hero was about to say something important. The goblin at the gate agrees. He tells everyone that. It is good for business."
+        ],
+        "title": "Paused Mid-Stumble",
+        "reason": "Sevestre stopped time with you in mid-fall, and goblins sell tickets"
+      },
+      "ja": {
+        "background": [
+          "セヴェスターはレヴェヴァの祖父を何か月も旧世界に留め置き、彼女がおとなしく帰るなら解放すると約束していた。だがいま、レヴェヴァの手には父の日記がある。そこにはおそらく、ルフィンを殺させたのがセヴェスターだという証拠がある。作戦ははったりだ。写しがもう一通あると見せかけ、取引に持ち込む。会う場所はシャーレアン学士街。彼女の父が育った、いまは打ち捨てられた入植地で、かつて父がジャンヌキナルと眺めたのと同じ星の下だ。",
+          "セヴェスターは時間通り、ひとりで現れた。供など要らない者の来方だった。友人をみな連れてきてくれて礼を言う、あとで一人ずつ捜す手間が省けた、と彼はレヴェヴァに言う。それから、ほとんど優しい声で告げた。日記の中の写しが最後の一通だ、ほかは残らず始末したのだから、と。はったりは、始まる前に終わった。彼が手を上げると、遺跡の上で星が止まった。"
+        ],
+        "defeat": [
+          "彼は、結末をもう読み終えた者のように戦った。打てば、そこにはもういない。退けば、その一歩を終える前に向こうが来ている。それから本気を出した。ひと呼吸と次の呼吸の間で時間が止まる。あなたはつまずきかけた姿勢のまま、片足を浮かせ、何か言いかけて口を開け、案山子のように両腕を広げていた。彼はあなたの周りを一度歩いて眺め、気に入った、と決めた。",
+          "そして、そのまま置いていった。死んでもいない。動きもしない。ただ、生涯で最悪の瞬間のまま、学士街の空の下で止まっている。レヴェヴァは連れていかれた。ジャンヌキナルとカンプランは相手にもされなかった。武器は指先から手のひらひとつ分のところで宙に浮いたまま動かず、打ち捨てられた入植地の埃が、ゆっくり、ゆっくりと、あなたの目の上に積もり始めた。",
+          "ひと月と経たずに、イディルシャイアのゴブリン族があなたを見つけた。実際的な連中だ。周りに柵を巡らせ、見物料を二ギル取る。イディルシャイアから子供たちが来て、あなたの前で同じ格好を真似した。片足を上げ、口を開け、笑い転げる。学者たちが術を測りに来て、測れずに帰った。腕が伸びているのだからと、誰かが角灯を掛けていった。鳥はあなたに止まらない。何ものもあなたに触れない。それが、その術なのだ。",
+          "レヴェヴァはシャーレアンで裁かれ、口を封じられた。ジャンヌキナルは残りの門をひとりで開こうとして年老いた。何年も経って、若い占星術師が柵を訪れ、二ギルを払って、長いことあなたを見つめていた。この英雄は何か大切なことを言いかけていたのだと思う、と彼女は言った。門番のゴブリンは頷いた。彼は誰にでもそう言う。商売に効くのだ。"
+        ],
+        "title": "つまずいたまま、停止中",
+        "reason": "セヴェスターに転ぶ途中で時を止められ、ゴブリンの見世物になった"
+      },
+      "de": {
+        "background": [
+          "Seit Monaten hält Sevestre Levevas Großvater in der Alten Welt fest und hat versprochen, ihn freizulassen, wenn sie still zurückkehrt. Doch Leveva besitzt jetzt das Tagebuch ihres Vaters und darin vielleicht den Beweis, dass Sevestre Rufin hat töten lassen. Euer Plan ist ein Bluff: so tun, als gäbe es eine zweite Abschrift, und ihn zum Handeln zwingen. Ihr trefft ihn im Akademie-Viertel, der verlassenen sharlayanischen Siedlung, in der ihr Vater aufwuchs, unter denselben Sternen, die er einst mit Jannequinard betrachtete.",
+          "Sevestre kommt pünktlich und allein, wie jemand, der keine Begleitung nötig hat. Er dankt Leveva dafür, dass sie alle ihre Freunde mitgebracht hat, das erspare ihm, jeden einzeln aufzuspüren. Dann sagt er dir, fast sanft, dass die Abschrift im Tagebuch die letzte ist, weil er alle anderen vernichtet hat. Der Bluff ist vorbei, bevor er begonnen hat. Er hebt die Hand, und über den Ruinen halten die Sterne an."
+        ],
+        "defeat": [
+          "Er kämpft, als hätte er den Schluss schon gelesen. Jedes Mal, wenn du zuschlägst, ist er woanders, jedes Mal, wenn du zurückweichst, ist der Schritt noch nicht ganz getan, da ist er schon heran. Dann macht er es richtig. Zwischen einem Atemzug und dem nächsten bleibt die Zeit stehen, mit dir mitten im Stolpern, einen Fuß in der Luft, den Mund offen über einem Wort, die Arme ausgebreitet wie eine Vogelscheuche. Er geht einmal um dich herum und sieht dich an. Er beschließt, dass es ihm gefällt.",
+          "So lässt er dich zurück. Nicht tot, nicht in Bewegung, einfach angehalten, im schlimmsten Augenblick, den du je hattest, unter dem Himmel des Akademie-Viertels. Leveva nimmt er mit. Mit Jannequinard und Quimperain gibt er sich gar nicht erst ab. Deine Waffe schwebt eine Handbreit vor deinen Fingern in der Luft und bleibt dort, und der Staub der verlassenen Siedlung beginnt sich ganz langsam auf deine Augen zu legen.",
+          "Die Goblins von Frohehalde finden dich noch im selben Monat, und sie sind praktisch veranlagt. Sie ziehen einen Zaun um dich und verlangen zwei Gil fürs Anschauen. Kinder kommen aus Frohehalde, stellen sich vor dich und machen die Haltung nach, Fuß hoch, Mund auf, und kippen vor Lachen um. Gelehrte kommen, um den Zauber zu vermessen, und können es nicht. Jemand hängt eine Laterne an deinen ausgestreckten Arm, weil er nun mal da ist. Vögel setzen sich nicht auf dich. Nichts berührt dich. Das ist der Zauber.",
+          "Leveva wird in Sharlayan der Prozess gemacht, und sie schweigt fortan. Jannequinard wird alt bei dem Versuch, die letzten Tore allein zu öffnen. Jahre später besucht eine junge Astrologin den Zaun, bezahlt ihre zwei Gil und betrachtet dich lange. Sie glaube, sagt sie, da habe jemand gerade etwas Wichtiges sagen wollen. Der Goblin am Eingang nickt. Das sagt er allen. Es ist gut fürs Geschäft."
+        ],
+        "title": "Mitten im Stolpern angehalten",
+        "reason": "Sevestre hielt die Zeit mitten im Sturz an, Goblins verkaufen Eintritt"
+      },
+      "fr": {
+        "background": [
+          "Depuis des mois, Sevestre retient le grand-père de Leveva dans l'Ancien Monde et promet de le libérer si elle rentre sans faire d'histoires. Mais Leveva possède à présent le journal de son père, et peut-être, dedans, la preuve que Sevestre a fait tuer Rufin. Votre plan est un coup de bluff : laisser croire qu'il existe une seconde copie et l'obliger à négocier. Le rendez-vous est au Quartier académique, la colonie sharlayanaise abandonnée où son père a grandi, sous les étoiles qu'il contemplait jadis avec Jannequinard.",
+          "Sevestre arrive à l'heure et seul, comme quelqu'un qui n'a besoin de personne. Il remercie Leveva d'avoir amené tous ses amis : cela lui évitera de les retrouver un par un. Puis il vous apprend, presque avec douceur, que la copie du journal est la dernière, puisqu'il a détruit toutes les autres. Le bluff est terminé avant d'avoir commencé. Il lève la main, et au-dessus des ruines, les étoiles s'arrêtent."
+        ],
+        "defeat": [
+          "Il se bat comme s'il avait déjà lu la fin. Chaque fois que vous frappez, il est ailleurs ; chaque fois que vous reculez, le pas n'est pas fini qu'il est déjà là. Puis il s'y met pour de bon. Le temps s'arrête entre deux respirations, vous en plein trébuchement, un pied en l'air, la bouche ouverte sur un mot, les bras écartés comme un épouvantail. Il fait une fois le tour de votre personne en vous regardant. Il décide que cela lui plaît.",
+          "Il vous laisse ainsi. Ni mort ni en mouvement, simplement suspendu, au pire instant de votre existence, sous le ciel du Quartier académique. Leveva, il l'emmène. Jannequinard et Quimperain, il ne s'en soucie même pas. Votre arme flotte dans l'air à une main de vos doigts, et y reste, et la poussière de la colonie abandonnée commence, très lentement, à se déposer sur vos yeux.",
+          "Les gobelins d'Idyllée vous trouvent avant la fin du mois, et ce sont des gens pratiques. Ils posent une clôture autour de vous et font payer deux gils la visite. Des enfants viennent d'Idyllée se planter devant vous pour imiter la pose, pied levé, bouche ouverte, et tombent de rire. Des érudits viennent mesurer le sort et n'y parviennent pas. Quelqu'un accroche une lanterne à votre bras tendu, puisqu'il est là. Les oiseaux ne se posent pas sur vous. Rien ne vous touche. C'est cela, le sort.",
+          "Leveva est jugée à Sharlayan et réduite au silence. Jannequinard vieillit à tenter d'ouvrir seul les dernières portes. Des années plus tard, une jeune astromancienne vient à la clôture, paie ses deux gils et vous contemple longuement. Elle dit qu'à son avis, on allait dire là quelque chose d'important. Le gobelin de l'entrée approuve. Il dit cela à tout le monde. C'est bon pour les affaires."
+        ],
+        "title": "Arrêt sur trébuchement",
+        "reason": "Sevestre a figé le temps en pleine chute ; des gobelins font payer l'entrée"
+      },
+      "zh": {
+        "background": [
+          "塞维斯塔把蕾薇瓦的祖父扣在旧世界已经好几个月了，答应只要她乖乖回去，就放老人自由。可如今蕾薇瓦手里有了父亲的日记，日记里或许就有证据，证明是塞维斯塔派人杀了鲁凡。你们的计划是诈他：假装还有第二份副本，逼他坐下来谈。会面的地点在萨雷安治学区，那是她父亲长大的地方，如今已经荒废，头顶还是当年父亲和雅内基纳尔一起仰望过的那片星空。",
+          "塞维斯塔准时到了，独自一人，那是不需要随从的人的来法。他谢谢蕾薇瓦把朋友们都带来了，省得他以后一个一个去找。然后他几乎是温和地告诉你们：日记里那份就是最后一份，别的他早已全部销毁。诈局还没开始就结束了。他抬起手，废墟上空的星星停住了。"
+        ],
+        "defeat": [
+          "他打起来，就像早已读过结局。你出手，他已经不在那里；你后退，脚还没落地，他已经到了跟前。接着他认真起来了。时间停在一次呼吸与下一次呼吸之间，而你正好踉跄到一半，一只脚悬在空中，嘴张着，一句话说到一半，两条胳膊像稻草人一样张开。他绕着你走了一圈，打量了一番，决定他很喜欢。",
+          "他就这样把你留下了。没死，也不动，只是暂停着，停在你这辈子最糟糕的那一瞬间，在治学区的天空下。蕾薇瓦被他带走了，雅内基纳尔和坎佩兰他连理都懒得理。你的武器悬在离手指一掌远的半空，一动不动，荒废聚落的灰尘开始一点一点，极慢极慢地落在你的眼睛上。",
+          "不到一个月，田园郡的哥布林们就发现了你。他们是务实的人，在你四周围了一圈栅栏，看一眼收两个金币。田园郡的孩子们跑来站在你面前学你的姿势，抬一只脚，张开嘴，然后笑得东倒西歪。学者们来测量那个法术，什么也没测出来。有人在你伸出的胳膊上挂了盏灯笼，反正它伸在那儿。鸟儿不会落在你身上，什么都碰不到你，这就是那个法术。",
+          "蕾薇瓦在萨雷安受审，从此闭口不言。雅内基纳尔想独自打开剩下的几道门，一直到老。很多年以后，一个年轻的占星术士来到栅栏前，付了两个金币，望了你很久。她说，她觉得这位英雄当时正要说一句很重要的话。门口的哥布林点头称是。他对每个人都这么说，这对生意有好处。"
+        ],
+        "title": "踉跄到一半，暂停中",
+        "reason": "塞维斯塔让时间停在你摔倒的半途，哥布林收钱供人参观"
+      }
+    }
+  }
+]

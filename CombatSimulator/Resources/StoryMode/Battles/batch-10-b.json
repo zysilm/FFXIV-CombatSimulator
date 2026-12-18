@@ -1,0 +1,316 @@
+[
+  {
+    "battles": [
+      2147503705,
+      2147503706
+    ],
+    "note": "Hells' Kier (and Extreme) - Suzaku",
+    "text": {
+      "en": {
+        "background": [
+          "Of the Four Lords, Suzaku took Tenzen's death the hardest. She was no beast to him, she says, and he was no mere master to her. For centuries she has sat in a cavern of molten rock, singing the same songs to a man who cannot hear them, and whoever comes to console her is told to leave. The aramitama feeds on such grief. By now it sings louder than she does.",
+          "Byakko is himself again, but Koryu's return is drawing close, and three lords will not be enough to hold him. Genbu has asked you to try with her what you did for the tiger. So you stand in Hells' Kier, where the air shakes with heat, and the red wings open. She looks at you for a long moment, searching for another face in yours. She does not find it, and she will not forgive you for that."
+        ],
+        "defeat": [
+          "She sings while she beats you. It is a lullaby, rather a pretty one, and every note arrives as fire. You are driven across the rock to a measure you cannot follow, and whenever you miss a step she breaks off, corrects you, and begins the verse again. “He would have known this one.” At the last refrain a wing sweeps your weapon into the lava, and you with your face to the stone, and the song goes on over you as though you were a rug.",
+          "But she has made a mistake, and it takes her only a moment. You are lying the way he once lay. She folds herself around you, tucks you into ash and scarlet down, and for an hour the bird of Hells' Kier broods over a stranger and calls you by his name. She tells you about the cherry trees. Then you fail to answer at the place where he always laughed, and she leans closer, and looks.",
+          "The scream can be heard on Onokoro. She flings you out of the nest like a cuckoo's egg. Your gear follows piece by piece, since none of it smells right. You tumble down the steps of Hells' Lid in a trail of soot and fetch up at Genbu's feet with one red feather stuck in your collar, and Soroban, who tries to put you on your back, burns his hands.",
+          "No one will go up there again. The songs no longer have words. At night a red glow stands over the Ruby Sea, and the Kojin carry their children and their treasures to the deepest halls they have. When Koryu wakes at last, the first voice to welcome him is hers."
+        ],
+        "title": "Out of the Nest",
+        "reason": "Suzaku took you for Tenzen for an hour, then saw her mistake"
+      },
+      "ja": {
+        "background": [
+          "四聖獣の中で、テンゼンの死を誰よりも受け入れられなかったのが朱雀だった。彼にとって自分はただの獣ではなく、自分にとって彼はただの主ではなかった。そう言って彼女は数百年、溶岩の煮える洞に籠もり、もう聞くことのない男へ同じ歌を歌い続けている。慰めに来た者は皆、追い返された。荒魂は、そういう悲しみをこそ餌にする。今では、彼女自身よりも大きな声で歌っていた。",
+          "白虎は己を取り戻した。だが黄龍の復活は近く、三柱ではとても抑えきれない。虎にしてやったことを、朱雀にも。玄武にそう頼まれて、あなたは獄之底に立っている。熱で空気が揺れ、赤い翼が開く。彼女はあなたの顔の中に、別の顔を長いこと探していた。見つからない。それは、あなたの罪になった。"
+        ],
+        "defeat": [
+          "彼女は歌いながら、あなたを打ち据えた。子守唄だった。なかなか美しい旋律で、音のひとつひとつが炎になって届く。ついていけない拍子に追われ、岩の上を右へ左へと走らされる。足を踏み外すたびに歌は止まり、間違いを正され、また頭から始まった。「あの方なら、この歌をご存じでしたのに」。最後の一節で、翼が武器を溶岩へ払い落とし、あなたを石の床へ伏せさせる。敷物の上で歌うように、歌は続いた。",
+          "ところが、彼女はひとつ思い違いをした。倒れ方が、かつての彼に似ていたのだ。朱雀は身を丸めてあなたを包み、灰と緋色の羽毛を掛けてやる。それから一刻、獄之底の鳥は見知らぬ者を抱いて、彼の名で呼びかけた。桜の話をした。いつも彼が笑ったくだりに差しかかっても、あなたは笑わない。彼女は顔を寄せ、よく見た。",
+          "その叫びは、オノコロ島まで届いたという。郭公の卵のように、あなたは巣から投げ捨てられた。匂いが違うというので、装備もひとつ残らず後を追う。煤の筋を引きながら獄之蓋の石段を転げ落ち、玄武の足元でようやく止まったあなたの襟には、赤い羽根が一本刺さっていた。背負おうとしたソロバンが、手のひらに火傷をした。",
+          "もう誰もあそこへは登らない。歌からは言葉が消えた。夜になると紅玉海の上に赤い光が立ち、コウジン族は子供と宝を、いちばん深い広間へ運び込んでいる。いつか黄龍が目を覚ますとき、真っ先に迎えの声を上げるのは、彼女なのだろう。"
+        ],
+        "title": "巣から落とされたもの",
+        "reason": "朱雀にひと時テンゼンと間違われ、人違いと知れて投げ捨てられた"
+      },
+      "de": {
+        "background": [
+          "Von den vier Tierheiligen hat Suzaku Tenzens Tod am schwersten genommen. Für ihn sei sie kein Tier gewesen, sagt sie, und er für sie nicht bloß ein Herr. Seit Jahrhunderten sitzt sie in einer Höhle voll geschmolzenem Gestein und singt dieselben Lieder für einen Mann, der sie nicht hört, und wer kommt, um sie zu trösten, wird fortgeschickt. Von solcher Trauer nährt sich die Aramitama. Inzwischen singt sie lauter als Suzaku selbst.",
+          "Byakko ist wieder bei Sinnen, doch Koryus Rückkehr rückt näher, und drei Tierheilige halten ihn nicht auf. Was du für den Tiger getan hast, sollst du nun bei ihr versuchen, so hat Genbu dich gebeten. Also stehst du im Höllengrund, die Luft flirrt vor Hitze, und die roten Schwingen öffnen sich. Lange sucht sie in deinem Gesicht nach einem anderen. Sie findet es nicht, und das verzeiht sie dir nicht."
+        ],
+        "defeat": [
+          "Sie singt, während sie dich schlägt. Es ist ein Wiegenlied, ein recht hübsches, und jeder Ton kommt als Feuer bei dir an. In einem Takt, dem du nicht folgen kannst, treibt sie dich über den Fels, und sooft du dich vertrittst, bricht sie ab, verbessert dich und fängt die Strophe von vorn an. „Er hätte dieses Lied gekannt.“ Beim letzten Kehrreim fegt ein Flügel deine Waffe in die Lava und dich mit dem Gesicht auf den Stein, und das Lied geht über dich hinweg, als wärst du ein Teppich.",
+          "Dann unterläuft ihr ein Irrtum, ganz kurz nur. Du liegst da, wie er einst dalag. Sie legt sich um dich, deckt dich mit Asche und scharlachroten Daunen zu, und eine Stunde lang brütet der Vogel des Höllengrunds über jemand Fremdem und nennt dich bei seinem Namen. Sie erzählt von den Kirschbäumen. An der Stelle, an der er immer gelacht hat, bleibst du stumm. Da beugt sie sich näher und sieht hin.",
+          "Den Schrei hört man bis Onokoro. Wie ein Kuckucksei wirft sie dich aus dem Nest. Deine Ausrüstung fliegt hinterher, Stück für Stück, denn nichts davon riecht richtig. In einer Rußspur polterst du die Stufen des Höllenspunds hinab, bis vor Genbus Füße, eine rote Feder im Kragen, und Soroban, der dich auf den Rücken nehmen will, verbrennt sich die Hände.",
+          "Dort hinauf geht niemand mehr. Die Lieder haben keine Worte mehr. Nachts steht ein roter Schein über der Rubinsee, und die Kojin tragen ihre Kinder und ihre Schätze in die tiefsten Hallen. Wenn Koryu eines Tages erwacht, wird die erste Stimme, die ihn begrüßt, ihre sein."
+        ],
+        "title": "Aus dem Nest geworfen",
+        "reason": "Suzaku hielt dich eine Stunde für Tenzen, dann sah sie genauer hin"
+      },
+      "fr": {
+        "background": [
+          "Des quatre animaux sacrés, c'est Suzaku que la mort de Tenzen a le plus brisée. Pour lui, dit-elle, elle n'était pas une bête, et lui n'était pas pour elle un simple maître. Depuis des siècles, au fond d'une caverne de roche en fusion, elle chante les mêmes chansons à un homme qui ne l'entend plus, et congédie quiconque vient la consoler. L'aramitama se nourrit de ces chagrins-là. À présent, elle chante plus fort que Suzaku elle-même.",
+          "Byakko a retrouvé ses esprits, mais le retour d'Ôryû approche, et trois gardiens ne suffiront pas à le contenir. Genbu vous a demandé de tenter avec elle ce que vous aviez fait pour le tigre. Vous voici donc au Fond des enfers, où l'air tremble de chaleur, et les ailes rouges se déploient. Longuement, elle cherche un autre visage dans le vôtre. Elle ne l'y trouve pas, et cela, elle ne vous le pardonnera pas."
+        ],
+        "defeat": [
+          "Elle chante en vous frappant. C'est une berceuse, plutôt jolie, dont chaque note vous parvient sous forme de feu. Elle vous fait courir sur la roche à une cadence que vous ne pouvez suivre, et à chaque faux pas elle s'interrompt, vous corrige et reprend le couplet au début. « Lui, il l'aurait connue, celle-ci. » Au dernier refrain, une aile balaie votre arme dans la lave et vous plaque la face contre la pierre. Le chant continue au-dessus de vous, comme au-dessus d'un tapis.",
+          "C'est alors qu'elle se trompe, un instant seulement. Vous êtes là comme il était autrefois. Elle s'enroule autour de vous, vous couvre de cendre et de duvet écarlate, et pendant une heure, l'oiseau des enfers couve une personne inconnue en l'appelant par son nom à lui. Elle parle des cerisiers. À l'endroit où il riait toujours, vous ne riez pas. Elle se penche, et elle regarde mieux.",
+          "Le cri s'entend jusqu'à Onokoro. Elle vous jette hors du nid comme un œuf de coucou. Votre équipement suit, pièce par pièce, puisque rien n'a la bonne odeur. Vous dégringolez les marches du Couvercle des enfers dans une traînée de suie, jusqu'aux pieds de Genbu, une plume rouge fichée dans le col, et Soroban, qui veut vous prendre sur son dos, s'y brûle les mains.",
+          "Plus personne n'y monte. Les chansons n'ont plus de paroles. La nuit, une lueur rouge se dresse sur la mer de Rubis, et les Kojins portent leurs enfants et leurs trésors dans les salles les plus profondes. Le jour où Ôryû s'éveillera, la première voix à lui souhaiter la bienvenue sera la sienne."
+        ],
+        "title": "Hors du nid",
+        "reason": "Suzaku vous a pris une heure pour Tenzen, puis a regardé de plus près"
+      },
+      "zh": {
+        "background": [
+          "四圣兽里，最放不下典膳之死的是朱雀。她说，在他眼里她不是野兽，在她心里他也不只是主人。几百年来，她守在熔岩翻滚的洞窟里，一遍遍唱着同样的歌，唱给一个再也听不见的人。来劝慰她的，统统被她赶走。荒魂最爱吃的就是这样的悲伤，如今它唱得比她自己还响。",
+          "白虎已经清醒过来，可是黄龙复活的日子越来越近，光靠三位圣兽压不住它。玄武请你把为老虎做过的事，再为她做一次。于是你站在了狱之底，热浪烤得空气直晃，赤红的双翼缓缓张开。她盯着你的脸看了许久，想从上面找出另一张脸来。没有找到。这笔账，她算在了你头上。"
+        ],
+        "defeat": [
+          "她一边唱，一边打你。那是一支摇篮曲，调子还挺好听，每个音符落到你身上都是火。她用你跟不上的拍子赶着你在岩石上东奔西跑，你踩错一步，她就停下来，纠正你，再从头唱起。“换作是他，这首歌早就听熟了。”唱到最后一句，翅膀一挥，你的武器掉进熔岩，你的脸贴上石头，而歌声从你身上飘过去，仿佛你只是一块地毯。",
+          "可她忽然认错了人，只错了一小会儿。你倒在那里的样子，太像当年的他。朱雀蜷起身子围住你，替你盖上灰烬和绯红的绒羽。整整半个时辰，狱之底的神鸟守着一个陌生人，唤着他的名字，讲起那些樱花树。讲到他每次都会笑出来的地方，你没有笑。她俯下身，仔细看了看。",
+          "据说那一声尖叫，连自凝岛上都听得见。她把你扔出了巢，像扔掉一枚杜鹃蛋。你的装备也一件接一件跟着飞出来，因为没有一件是对的气味。你拖着一道煤灰滚下狱之盖的石阶，一直滚到玄武脚边，领口上插着一根红羽毛。算盘想把你背起来，烫伤了双手。",
+          "再没有人肯上去了。她的歌里已经没有了词。入夜后，红玉海上空总立着一片红光，甲人族把孩子和宝贝都搬进了最深的大厅。等到黄龙醒来的那一天，第一个出声迎接它的，大概会是她。"
+        ],
+        "title": "被扔出巢的杜鹃蛋",
+        "reason": "朱雀把你错认成典膳，守了半个时辰才看清，随手扔了出去"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503708,
+      2147503709
+    ],
+    "note": "the Wreath of Snakes (and Extreme) - Seiryu",
+    "text": {
+      "en": {
+        "background": [
+          "Two of the Four Lords have been won back. The last, Seiryu, does not want to be. The blue serpent made a promise to Tenzen a thousand years ago, and to keep it he has let his aramitama grow on purpose, feeding it, because rage makes him strong and Koryu will have to be met with strength. If he goes mad in the end, he reckons, that is a fair price, and his own to pay.",
+          "Genbu calls this noble, and also stupid. A mad lord is one more enemy, not one more shield. So you have come to the Wreath of Snakes to argue the point in the only manner Seiryu respects. He does not receive you alone. Paper rustles among the pillars, and out of every slip of it steps a shikigami: ogres, imps, spiders, all that he has ever bound. Seiryu bids you welcome and apologizes in advance."
+        ],
+        "defeat": [
+          "He has warned you, and he keeps his word in everything. You cut down the first rank of paper servants, and the second, and behind those the serpent is waiting with the patience of deep water. A coil goes round your waist. “I had hoped to be proven wrong,” Seiryu says, with real regret, and brings you down on the shrine floor hard enough to ring the bell.",
+          "Then the madness comes up in him like a tide, and the regret goes under. There is no one left to give the shikigami orders, so they do what they like. They have never had a festival of their own. Two ogres tear a door from its frame, throw you on top, hoist it on their shoulders, and off they go around the precinct with drums and fifes, heave-ho, heave-ho, with you as the holy object. Whenever you roll off they cheer and load you up again.",
+          "Every guest must bring a gift, so they take turns sticking charms on you, on your forehead, your knees, the soles of your feet: for rain, for good harvests, for easy childbirth. Your gear is hung on the votive rack among the wooden plaques. An imp wears your gauntlet as a hat. In the third hour the spiders are given leave to carry, and it all goes round the other way.",
+          "Soroban sees the procession from the far bank and at first takes it for a good sign. Byakko and Suzaku cross the water to hold their comrade down, and cannot. Koryu has not even risen yet, and the Four Lords are already fighting each other, with the last oath made to Tenzen floating between them on the waves, gone soft and no longer legible."
+        ],
+        "title": "Guest of the Paper Festival",
+        "reason": "Seiryu's shikigami bore you round the shrine as their holy object"
+      },
+      "ja": {
+        "background": [
+          "四聖獣のうち、二柱は己を取り戻した。最後の青龍は、取り戻すことを望んでいない。千年前、青き蛇はテンゼンとひとつの約束を交わした。それを守るため、彼は荒魂をあえて抑えず、むしろ育ててきたのだ。怒りは力になる。黄龍には力で当たるしかない。その果てに狂うのなら、安い代償だ。払うのは自分なのだから、と。",
+          "見上げた覚悟だが、愚かでもある、と玄武は言う。狂った聖獣は盾にはならず、敵がひとつ増えるだけだ。だからあなたは、青龍が認める唯一のやり方で説き伏せに、蛇神大社へ来た。迎えは彼ひとりではない。柱の間で紙が鳴り、札の一枚一枚から式鬼が歩み出る。鬼、小鬼、蜘蛛、これまでに従えたもののすべて。青龍は丁重に歓迎の言葉を述べ、あらかじめ詫びた。"
+        ],
+        "defeat": [
+          "警告はしてあった。この蛇は、何事においても約束を守る。紙の従者の一陣を斬り、二陣を斬った先に、深い水のような辛抱強さで青龍が待っていた。胴に尾が巻きつく。「この見立て、外れてほしかったのですが」。心から残念そうに言うと、彼は社の鐘が鳴るほどの勢いで、あなたを床へ打ちつけた。",
+          "やがて狂気が潮のように満ち、その残念そうな顔も沈んだ。命じる者のいなくなった式鬼たちは、好きにやることにした。考えてみれば、自分たちの祭りというものを一度もしたことがない。二匹の鬼が戸板を外し、あなたを載せ、肩に担ぎ上げる。太鼓と笛がつき、わっしょい、わっしょいと境内を練り歩いた。御神体は、あなただ。転げ落ちるたびに歓声が上がり、また載せられる。",
+          "客は供え物をするものだ。そこで代わる代わる、札を貼った。額に、膝に、足の裏に。雨乞い、五穀豊穣、安産祈願。装備は絵馬掛けに吊るされ、小鬼があなたの籠手を帽子にしている。三刻目には蜘蛛にも担ぎ手の番が回り、行列は逆回りになった。",
+          "対岸から行列を見つけたソロバンは、初めのうち、良い兆しだと思ったらしい。白虎と朱雀が水を渡って友を押さえにかかったが、押さえきれない。黄龍はまだ目覚めてもいないのに、四聖獣は互いに牙を剥いている。その間の波間に、テンゼンと交わした最後の誓いが、ふやけた紙になって、もう読めない字を浮かべていた。"
+        ],
+        "title": "紙の祭りの御神体",
+        "reason": "青龍の式鬼に戸板で担がれ、札だらけにされて境内を練り歩いた"
+      },
+      "de": {
+        "background": [
+          "Zwei der Tierheiligen sind wieder bei sich. Der letzte, Seiryu, will es gar nicht sein. Vor tausend Jahren gab die blaue Schlange Tenzen ein Versprechen, und um es zu halten, hat Seiryu seine Aramitama mit Absicht wachsen lassen. Zorn macht stark, und gegen Koryu wird man Stärke brauchen. Wenn er darüber den Verstand verliert, findet er den Preis angemessen. Es ist ja seiner.",
+          "Genbu nennt das edel und obendrein dumm. Ein wahnsinniger Tierheiliger ist kein Schild mehr, sondern ein Feind mehr. Darum bist du ins Heiligtum der Schlange gekommen, um die Sache auf die einzige Art zu erörtern, die Seiryu gelten lässt. Er empfängt dich nicht allein. Zwischen den Säulen raschelt Papier, und aus jedem Zettel tritt ein Shikigami: Oger, Kobolde, Spinnen, alles, was er je gebunden hat. Seiryu heißt dich willkommen und bittet vorab um Verzeihung."
+        ],
+        "defeat": [
+          "Er hat dich gewarnt, und er hält in allem Wort. Du schlägst die erste Reihe papierner Diener nieder, dann die zweite, und dahinter wartet die Schlange mit der Geduld tiefen Wassers. Eine Windung legt sich um deine Hüfte. „Ich hatte gehofft, mich zu irren“, sagt Seiryu mit ehrlichem Bedauern und schmettert dich auf den Boden des Heiligtums, dass die Glocke anschlägt.",
+          "Dann steigt der Wahnsinn in ihm wie die Flut, und das Bedauern geht unter. Niemand gibt den Shikigami mehr Befehle, also tun sie, was ihnen gefällt. Ein eigenes Fest hatten sie noch nie. Zwei Oger heben eine Tür aus den Angeln, werfen dich darauf, nehmen sie auf die Schultern, und los geht es mit Trommeln und Pfeifen rund um den Schrein, hau ruck, hau ruck, und das Heiligtum obendrauf bist du. Rollst du herunter, jubeln sie und laden dich wieder auf.",
+          "Gäste bringen Gaben, und so kleben sie dir reihum Zauberzettel auf, an die Stirn, an die Knie, unter die Sohlen: für Regen, für gute Ernte, für leichte Geburt. Deine Ausrüstung hängt am Gestell bei den Votivtafeln. Ein Kobold trägt deinen Handschuh als Hut. In der dritten Stunde dürfen die Spinnen tragen, und das Ganze geht andersherum.",
+          "Soroban sieht den Umzug vom anderen Ufer und hält ihn zuerst für ein gutes Zeichen. Byakko und Suzaku kommen über das Wasser, um ihren Gefährten festzuhalten, und schaffen es nicht. Koryu ist noch nicht einmal erwacht, da bekämpfen die Tierheiligen schon einander, und zwischen ihnen treibt der letzte Schwur an Tenzen auf den Wellen, aufgeweicht und nicht mehr zu lesen."
+        ],
+        "title": "Fest der Papierdiener",
+        "reason": "Seiryus Shikigami trugen dich auf einer Tür um den Schrein"
+      },
+      "fr": {
+        "background": [
+          "Deux des quatre animaux sacrés ont retrouvé leurs esprits. Le dernier, Seiryû, n'y tient pas. Il y a mille ans, le serpent bleu fit une promesse à Tenzen, et pour la tenir il a laissé croître son aramitama, exprès, en la nourrissant : la colère donne de la force, et il en faudra contre Ôryû. S'il finit par sombrer dans la folie, il juge le prix honnête, puisque c'est lui qui le paie.",
+          "Genbu trouve cela noble, et stupide. Un gardien fou n'est pas un bouclier de plus, c'est un ennemi de plus. Vous venez donc au Sanctuaire du Grand Serpent pour en débattre de la seule manière que Seiryû respecte. Il ne vous reçoit pas seul. Du papier bruisse entre les piliers, et de chaque feuillet sort un shikigami : ogres, diablotins, araignées, tout ce qu'il a jamais lié. Seiryû vous souhaite la bienvenue et vous présente d'avance ses excuses."
+        ],
+        "defeat": [
+          "Il vous avait prévenu, et il tient toujours parole. Vous abattez le premier rang de ses serviteurs de papier, puis le deuxième, et derrière eux le serpent attend avec la patience des eaux profondes. Un anneau vous prend la taille. « J'espérais avoir tort », dit Seiryû avec un regret sincère, et il vous abat sur le sol du sanctuaire si fort que la cloche en sonne.",
+          "Puis la folie monte en lui comme une marée, et le regret coule à pic. Plus personne ne commande aux shikigami, alors ils font ce qui leur plaît. Jamais ils n'avaient eu de fête à eux. Deux ogres dégondent une porte, vous jettent dessus, la hissent sur leurs épaules, et les voilà partis autour de l'enceinte au son des tambours et des fifres, oh hisse, oh hisse, l'objet sacré, c'est vous. Quand vous roulez par terre, ils acclament et vous rechargent.",
+          "Un invité apporte son offrande. Ils viennent donc, chacun à son tour, vous coller des talismans sur le front, sur les genoux, sous les semelles : pour la pluie, pour la moisson, pour un accouchement facile. Vos affaires pendent au râtelier des ex-voto. Un diablotin s'est fait un chapeau de votre gantelet. À la troisième heure, on laisse porter les araignées, et tout repart dans l'autre sens.",
+          "De la rive opposée, Soroban aperçoit le cortège et y voit d'abord un bon présage. Byakko et Suzaku traversent l'eau pour maîtriser leur compagnon, et n'y parviennent pas. Ôryû n'est même pas réveillé que les quatre gardiens s'entre-déchirent déjà. Entre eux, sur les vagues, flotte le dernier serment fait à Tenzen, détrempé, désormais illisible."
+        ],
+        "title": "La fête de papier",
+        "reason": "Les shikigami de Seiryû vous ont promené autour du sanctuaire sur une porte"
+      },
+      "zh": {
+        "background": [
+          "四圣兽里有两位已经找回了自己，剩下的青龙却并不想被找回来。千年以前，这条青蛇与典膳有过一个约定。为了守约，他故意不压制荒魂，反倒一直养着它。愤怒能生出力量，而对付黄龙，只能靠力量。若是最后发了疯，他认为这代价很公道，反正付账的是他自己。",
+          "玄武说，这份觉悟可敬，也够蠢的。发了疯的圣兽当不了盾牌，只会多出一个敌人。所以你来到蛇神大社，用青龙唯一认可的方式同他讲道理。出来迎客的不止他一个。柱子之间纸片沙沙作响，每一张符里都走出一个式鬼，大鬼、小鬼、蜘蛛，他收服过的全到齐了。青龙彬彬有礼地表示欢迎，并且提前道了歉。"
+        ],
+        "defeat": [
+          "他警告过你，而他向来说话算话。你砍倒了第一排纸仆从，又砍倒第二排，后面等着的是青龙，耐心得像一潭深水。尾巴缠上了你的腰。“我本来盼着是自己看错了。”他的遗憾是真心的，说完便把你砸在神社的地板上，震得大钟嗡地响了一声。",
+          "接着疯狂像潮水一样涨上来，把那点遗憾也淹没了。没有人再给式鬼下命令，它们便想干什么就干什么。说起来，它们还从来没有办过自己的祭典。两个大鬼卸下一扇门板，把你往上一扔，扛上肩头，吹吹打打，嘿哟嘿哟地绕着神社游行。供在上头的神体，就是你。你每滚下来一回，它们就欢呼一回，再把你抬上去。",
+          "来做客总得有所表示，于是它们轮流往你身上贴符，额头、膝盖、脚底，一处不落：求雨的，求丰收的，保佑顺产的。你的装备挂上了绘马架，有只小鬼把你的护手当帽子戴。到了第三个时辰，蜘蛛们也获准来抬，整支队伍便掉了个头，反着又转了起来。",
+          "算盘在对岸望见了游行的队伍，起初还以为是好兆头。白虎和朱雀渡水过来，想按住这位老友，却怎么也按不住。黄龙都还没有醒，四圣兽自己先打成了一团。在他们中间的浪头上，漂着对典膳立下的最后一道誓约，纸已经泡软，字也认不出来了。"
+        ],
+        "title": "纸人祭典上的神体",
+        "reason": "青龙的式鬼给你贴满符纸，用门板抬着你绕神社游行"
+      }
+    }
+  },
+  {
+    "battles": [
+      188
+    ],
+    "note": "Gamboling for Gil (dancer quest) - Ranaa Mihgo and a Falsiam warrior, on stage. Disgrace, nobody dies.",
+    "text": {
+      "en": {
+        "background": [
+          "Troupe Falsiam wants to dance its way across Eorzea and cannot afford the first inn. What it needs is a patron, and the likeliest one lives in Costa del Sol: Master Gegeruju, who is rich, easily bored, and proud of both. He has agreed to pay for the whole tour on one condition. He wants to see something that he has never seen before.",
+          "Mistress Nashmeira has an idea, and the idea is you. You joined the troupe only days ago and have never stood on a stage. In the grand finale you are to play a young fighter who learns to dance in the thick of battle, against costumed warriors and the troupe's own rising star, Ranaa Mihgo. It is only a play. But Ranaa has waited all her life for an audience like this, and she has no intention of holding back. The drums begin."
+        ],
+        "defeat": [
+          "The script says that you turn the tide in the third verse. By the third verse you have lost the beat, your footing and one shoe. Ranaa whirls past, hisses “Left! Your other left!” and then the Falsiam warrior, who was told to swing at the place where you would no longer be, swings at it, and you are still there. The music stops on a wrong note. You lie on your back beneath the paper moon and listen to the sea.",
+          "Nashmeira does not stop a show for anything. She snaps her fingers, the drums strike up again, and the finale goes on without its hero, or rather around you. Ranaa turns your fall into a victory dance and does the last twelve bars on one foot, with the other resting on your chest. When the warriors take their bows, they lift you by the arms and bend you at the waist, and somebody's wig falls off into your face.",
+          "Master Gegeruju is weeping with laughter. Then he wipes his eyes and becomes a merchant again. “Magnificent! As a comedy. I do not finance comedies.” He keeps the purse. His guests, who do like a comedy, throw fruit. For the rest of the week the children of Costa del Sol play a game on the beach in which one of them falls over and the others have to bow him.",
+          "Ranaa brings your shoe back in the evening and cannot look at you, which is worse than shouting. The troupe has no coin for Ul'dah, nor for the boat home. They will dance for soup in the harbor taverns until the costumes are sold. And Nashmeira, who has never in her life misjudged a pupil, sits on the costume trunk and asks herself when it was that she started to grow old."
+        ],
+        "title": "One Comedy, Not for Sale",
+        "reason": "Ranaa danced her finale with a foot on you, and the patron kept his purse"
+      },
+      "ja": {
+        "background": [
+          "ファルシャム一座は、踊りながらエオルゼアを巡るつもりでいる。だが、最初の宿代がない。必要なのは後援者で、いちばん見込みのある相手がコスタ・デル・ソルに住んでいた。富豪ゲゲルジュ。金があり、すぐ退屈し、その両方を自慢にしている男だ。旅の費用はすべて持とう、と彼は言った。ただし、これまで一度も見たことのないものを見せてくれるなら。",
+          "座長ナシュメラには考えがあった。あなたである。一座に入って間もなく、舞台に立ったことさえないあなたが、戦のただ中で踊りに目覚める若者を演じるのだ。大詰めの相手は、扮装した戦士と、一座の新星ラナー・ミーゴ。たかが芝居だ。だがラナーは、こんな客の前で踊る日をずっと夢見てきた。手加減するつもりなど、かけらもない。太鼓が鳴り始めた。"
+        ],
+        "defeat": [
+          "台本では、三番であなたが形勢をひっくり返すことになっていた。三番に入る頃、あなたは拍子と、足場と、靴の片方を失っている。回りながらすれ違ったラナーが「左！　そっちじゃないほうの左！」と囁いた。あなたがもういないはずの場所へ剣を振れ、と言われていたファルシャム・バイキングが、言われたとおりに剣を振る。あなたは、まだそこにいた。音楽が外れた音で止まる。紙の月の下に仰向けになって、あなたは波の音を聞いた。",
+          "ナシュメラは、何があっても幕を下ろさない。指を鳴らすと太鼓が息を吹き返し、大詰めは主役抜きで、というより主役のまわりで続いた。ラナーはあなたの転倒を勝利の舞に仕立て直し、最後の十二小節を片足で踊りきる。もう片方の足は、あなたの胸の上だ。お辞儀の段になると、戦士たちが両腕を取ってあなたを起こし、腰のところで折り曲げた。誰かのかつらが、顔に落ちてきた。",
+          "ゲゲルジュは涙を流して笑っていた。それから涙を拭き、商人の顔に戻る。「見事じゃった！　喜劇としてはな。わしは喜劇に金は出さん」。財布は懐にしまわれた。喜劇の好きな招待客たちは、果物を投げてくれた。それから一週間、浜辺では子供たちの間で新しい遊びが流行る。ひとりが倒れ、残りの皆で、その子にお辞儀をさせるのだ。",
+          "日暮れに靴を届けに来たラナーは、あなたと目を合わせられない。怒鳴られるほうがましだった。ウルダハへ行く金も、故郷へ帰る船賃もない。衣装を売り尽くすまで、一座は港の酒場で汁物のために踊ることになるだろう。弟子を見誤ったことなど一度もなかったナシュメラは、衣装箱に腰を下ろし、自分はいつから老い始めていたのだろうと考えている。"
+        ],
+        "title": "喜劇につき支援お断り",
+        "reason": "初舞台で倒れ、ラナーの決めの足場にされ、後援の話も消えた"
+      },
+      "de": {
+        "background": [
+          "Die Falsiam-Truppe will sich quer durch Eorzea tanzen und kann sich nicht einmal die erste Herberge leisten. Sie braucht einen Gönner, und der aussichtsreichste wohnt an der Sonnenküste: Meister Gegeruju, der reich ist, sich schnell langweilt und auf beides stolz ist. Er bezahlt die ganze Reise, unter einer Bedingung. Er will etwas sehen, was er noch nie gesehen hat.",
+          "Nashmeira hat eine Idee, und die Idee bist du. Erst seit wenigen Tagen gehörst du zur Truppe, auf einer Bühne hast du noch nie gestanden. Im großen Finale sollst du jemanden spielen, der mitten im Kampf das Tanzen lernt, gegen kostümierte Krieger und gegen Ranaa Mihgo, den aufgehenden Stern der Truppe. Es ist nur ein Stück. Aber auf ein solches Publikum hat Ranaa ihr Leben lang gewartet, und sie denkt nicht daran, sich zurückzuhalten. Die Trommeln setzen ein."
+        ],
+        "defeat": [
+          "Laut Textbuch wendest du in der dritten Strophe das Blatt. In der dritten Strophe hast du den Takt verloren, das Gleichgewicht und einen Schuh. Ranaa wirbelt vorbei und zischt: „Links! Das andere Links!“ Der Falsiam-Krieger soll dorthin schlagen, wo du dann nicht mehr stehst. Er schlägt dorthin, und du stehst noch da. Die Musik bricht auf einem falschen Ton ab. Du liegst unter dem Papiermond auf dem Rücken und hörst das Meer.",
+          "Nashmeira bricht keine Vorstellung ab, für nichts auf der Welt. Sie schnippt, die Trommeln fangen sich, und das Finale geht ohne seine Hauptrolle weiter, oder vielmehr um dich herum. Ranaa macht aus deinem Sturz einen Siegestanz und bestreitet die letzten zwölf Takte auf einem Bein, das andere stellt sie auf deiner Brust ab. Beim Schlussapplaus ziehen dich die Krieger an den Armen hoch und knicken dich in der Mitte ein, damit du dich auch verbeugst. Irgendjemandes Perücke fällt dir ins Gesicht.",
+          "Meister Gegeruju weint vor Lachen. Dann trocknet er sich die Augen und ist wieder Kaufmann. „Großartig! Als Posse. Possen finanziere ich nicht.“ Den Beutel behält er. Seine Gäste, die Possen mögen, werfen Obst. Den Rest der Woche spielen die Kinder der Sonnenküste am Strand ein neues Spiel: Einer fällt um, und die anderen müssen ihn verbeugen.",
+          "Am Abend bringt Ranaa dir deinen Schuh zurück und kann dich nicht ansehen, und das ist schlimmer als Geschrei. Für Ul'dah fehlt der Truppe das Geld, für die Heimfahrt auch. Sie werden in den Hafenschenken für Suppe tanzen, bis die Kostüme verkauft sind. Und Nashmeira, die sich noch nie in einem Talent getäuscht hat, sitzt auf der Kleiderkiste und fragt sich, seit wann sie eigentlich alt wird."
+        ],
+        "title": "Posse ohne Gönner",
+        "reason": "Ranaa tanzte das Finale mit einem Fuß auf dir, das Geld blieb aus"
+      },
+      "fr": {
+        "background": [
+          "La troupe Falsiam veut traverser Éorzéa en dansant et n'a pas de quoi payer la première auberge. Il lui faut un mécène, et le plus prometteur habite Costa del Sol : maître Gegeruju, riche, vite lassé, et fier de l'un comme de l'autre. Il veut bien financer toute la tournée, à une condition. Qu'on lui montre une chose qu'il n'a encore jamais vue.",
+          "Nashmeira a une idée, et cette idée, c'est vous. Vous avez rejoint la troupe depuis quelques jours à peine et la scène vous est tout à fait inconnue. Au grand final, vous jouerez une jeune recrue qui apprend la danse en pleine bataille, face à des guerriers costumés et à Ranaa Mihgo, l'étoile montante de la compagnie. Ce n'est que du théâtre. Mais Ranaa attend un tel public depuis toujours, et n'a nullement l'intention de retenir ses coups. Les tambours commencent."
+        ],
+        "defeat": [
+          "D'après le livret, vous renversez la situation au troisième couplet. Au troisième couplet, vous avez perdu la mesure, l'équilibre et une chaussure. Ranaa passe en tournoyant et souffle : « À gauche ! L'autre gauche ! » Le viking de Falsiam a pour consigne de frapper à l'endroit que vous aurez quitté. Il y frappe, et vous y êtes encore. La musique s'arrête sur une fausse note. Sur le dos, sous la lune en papier, vous écoutez la mer.",
+          "Nashmeira n'interrompt jamais un spectacle, quoi qu'il arrive. Un claquement de doigts, les tambours repartent, et le final continue sans son premier rôle, ou plutôt autour. Ranaa fait de votre chute une danse de victoire et achève les douze dernières mesures sur un pied, l'autre posé sur votre poitrine. Au salut, les guerriers vous relèvent par les bras et vous plient à la taille pour que vous vous incliniez aussi. La perruque de quelqu'un vous tombe sur le visage.",
+          "Maître Gegeruju pleure de rire. Puis il s'essuie les yeux et redevient marchand. « Magnifique ! Pour une farce. Je ne finance pas les farces. » Il garde sa bourse. Ses invités, qui aiment bien les farces, lancent des fruits. Toute la semaine, sur la plage, les enfants jouent à un nouveau jeu : l'un d'eux tombe, et les autres doivent le faire saluer.",
+          "Le soir, Ranaa vous rapporte votre chaussure sans oser vous regarder, et c'est pire que des cris. La troupe n'a pas de quoi gagner Ul'dah, ni rentrer au pays. Elle dansera pour une soupe dans les tavernes du port, jusqu'à ce que les costumes soient vendus. Et Nashmeira, qui ne s'était jamais trompée sur un élève, reste assise sur la malle et se demande depuis quand elle vieillit."
+        ],
+        "title": "Une farce sans mécène",
+        "reason": "Ranaa a fini sa danse un pied sur vous, et le mécène a gardé sa bourse"
+      },
+      "zh": {
+        "background": [
+          "法尔夏姆舞团打算一路跳遍艾欧泽亚，却连第一晚的住店钱都掏不出来。他们需要一位金主，最有希望的那位就住在太阳海岸：富豪格格鲁玖，有钱，爱腻烦，并且对这两点都颇为得意。他答应包下整趟巡演的开销，条件只有一个，得让他看到从来没看过的东西。",
+          "团长娜休梅拉有个主意，这个主意就是你。你入团才几天，连舞台都没有站过，却要在压轴戏里扮演一个在战场上学会跳舞的新兵，对手是扮成战士的演员，还有舞团的新星拉娜·米果。不过是演戏罢了。可拉娜盼这样的观众盼了一辈子，压根儿没打算手下留情。鼓声响了。"
+        ],
+        "defeat": [
+          "按照剧本，你该在第三段扭转战局。可到了第三段，你先后丢了拍子、重心和一只鞋。拉娜旋转着从你身边掠过，压低声音喊：“左边！另外那个左边！”那位维京战士得到的指示，是朝你已经不在的地方挥剑。他照做了，而你还在那里。音乐在一个走调的音上断掉。你仰面躺在纸糊的月亮底下，听着海浪声。",
+          "天塌下来，娜休梅拉也不会让演出停下。她打了个响指，鼓点重新响起，压轴戏在没有主角的情况下继续进行，确切地说，是围着主角继续进行。拉娜把你的摔倒改编成了胜利之舞，用一只脚跳完最后十二小节，另一只脚就踩在你胸口上。谢幕时，战士们架起你的胳膊，把你从腰那儿折下去，替你鞠了一躬。不知是谁的假发掉下来，盖在了你脸上。",
+          "格格鲁玖笑出了眼泪。然后他擦擦眼睛，又变回了商人：“精彩！当滑稽戏看的话。滑稽戏，老夫是不掏钱的。”钱袋收了回去。客人们倒是很爱看滑稽戏，纷纷朝台上扔水果。之后整整一个星期，海滩上的孩子们都在玩一个新游戏：一个人倒下，其他人负责让他鞠躬。",
+          "傍晚，拉娜把你的鞋送了回来，眼睛却不敢看你，这比挨骂还难受。舞团没有钱去乌尔达哈，也没有钱坐船回家。在把戏服全部卖掉之前，他们只能在港口的酒馆里跳舞换口汤喝。娜休梅拉挑徒弟从没看走眼过。此刻她坐在戏服箱子上，心里琢磨着，自己究竟是从什么时候开始老的。"
+        ],
+        "title": "滑稽戏概不赞助",
+        "reason": "拉娜踩着你跳完了压轴舞，金主笑够了，钱袋也收回去了"
+      }
+    }
+  },
+  {
+    "battles": [
+      195
+    ],
+    "note": "The Soul of Temperance (healer role quest) - Sophrosyne, with Giott",
+    "text": {
+      "en": {
+        "background": [
+          "When the heroes of the First died, something grew out of what they left behind. One of these sin eaters is Sophrosyne, whom people call a Virtue, and it does what no other eater does: it heals. It was once Lamitt, a dwarf who took off her helm for the sake of her friends and was cast out of Tomra for it. Kill its followers and it raises them again, so long as their heads are bare, as hers was.",
+          "Giott, the loudest drinker in Kholusia, thinks this can be solved with a sack of helmets. Put one on a fallen eater, and the Virtue no longer knows it. So far it has worked so well that it is embarrassing. But the spare helms are running out, the Scree is littered with white bodies, and Sophrosyne itself is coming down the slope to see who has been tampering with its patients. Giott has stopped drinking. That is not a good sign."
+        ],
+        "defeat": [
+          "The last spare helm is blown to scrap in Giott's hands, and the light turns toward you. It does not hurt at first. The Virtue strikes you down and then, because it cannot help itself, heals you, and since you are then on your feet and still holding a weapon, it strikes you down again. Temperance in all things: a blow, a blessing, a blow. You have never been in such good health as when you give up.",
+          "Its patients have been watching. They are up again too, a dozen helmless heads, and they have learned a thing or two from you about helmets. One picks up a dented dwarven pot and rams it over your ears back to front. Then they play the game from the other side. A hammer on the helm, dong, and it heals you. Dong. Giott, pinned under a rock, curses them in a language that nobody has ever translated, and is hoisted up to get a better view.",
+          "When they let you drop, Sophrosyne bends down and tries to raise you. The helm confuses it. It strokes the dented metal, finds no face it knows, and drifts off with its flock behind it, leaving you as it would leave any stranger. Your own trick, and it works perfectly.",
+          "Dwarves from Tomra find the two of you, and they stare a good deal harder at Giott, whose helm was split in the fall and who now has a face in front of everybody. The elders turn their backs, one after another. So there is one more exile on the road to the Crystarium, carrying a body with its helmet on the wrong way round, and up on the Scree Lamitt's ghost goes on healing the wrong people, forever, with great care."
+        ],
+        "title": "Temperance in All Things",
+        "reason": "Sophrosyne healed you after every blow, so there could be another"
+      },
+      "ja": {
+        "background": [
+          "第一世界の英雄たちが死んだとき、あとに残ったものから何かが育った。その一体がソープロシュネー、「節制」の名で呼ばれる罪喰いだ。他の罪喰いにはできないことをする。癒やすのだ。元をたどれば、ラミット。仲間のために兜を脱ぎ、トメラの村を追われたドワーフである。配下を倒しても、頭がむき出しである限り、それは何度でも起き上がらせる。かつての自分と同じ、兜のない仲間だと思って。",
+          "コルシア島一の大酒呑み、ジオットに言わせれば、こんなものは兜ひと袋で片がつく。倒した罪喰いに被せれば、もう仲間とは見なされない。ここまでは、恥ずかしくなるほどうまくいっていた。だが予備の兜は底をつきかけ、スクリー山地は白い骸だらけで、患者に細工をしたのは誰かと、ソープロシュネー自身が斜面を下りてくる。ジオットが酒を呑んでいない。いい兆しではなかった。"
+        ],
+        "defeat": [
+          "最後の兜がジオットの手の中で鉄屑になり、光があなたに向き直った。初めは痛くもない。それはあなたを打ち倒し、それから、そうせずにはいられないのだろう、癒やした。するとあなたは立ち上がり、まだ武器を握っているので、また打ち倒される。何事も節度を守って。一打、一癒、一打。あなたの体は、生涯でいちばん健やかな状態で、音を上げた。",
+          "患者たちはそれを見ていた。十あまりの兜のない頭が、また揃って起き上がっている。兜の使い道なら、あなたから教わったばかりだ。一体が凹んだドワーフの兜を拾い、前後ろに、あなたの耳まで押し込んだ。そして同じ遊びを、逆の側から始める。槌で兜を、ごおん。癒やされる。ごおん。岩の下敷きになったジオットが、誰も訳したことのない言葉で罵ると、もっとよく見えるところへ運んでくれた。",
+          "ようやく放り出されたあなたに、ソープロシュネーが身をかがめ、起こそうとした。兜が邪魔をする。凹んだ鉄を撫で、知った顔ではないと判じると、群れを連れて漂い去っていった。よその者は、置いていくのだ。あなたたちの編み出した策は、完璧に効いた。",
+          "ふたりを見つけたのはトメラの村のドワーフだった。彼らの目は、あなたよりもジオットに釘づけになる。落ちた拍子に兜が割れ、皆の前で顔が出ていたのだ。長老たちはひとり、またひとりと背を向けた。こうしてクリスタリウムへの道を、またひとりの追放者が行く。兜を前後ろに被った骸を背負って。そしてスクリー山地では、ラミットの影が、癒やす相手を間違えたまま、いつまでも、心を込めて癒やし続けている。"
+        ],
+        "title": "何事も節度を守って",
+        "reason": "ソープロシュネーに殴られては癒やされ、また殴られた"
+      },
+      "de": {
+        "background": [
+          "Als die Helden der Ersten Welt starben, wuchs etwas aus dem, was von ihnen übrig blieb. Eines dieser Wesen ist Sophrosyne, benannt nach der Mäßigung, und es kann, was kein anderer Sündenvertilger kann: heilen. Einst war es Lamitt, eine Zwergin, die für ihre Freunde den Helm abnahm und dafür aus Tomra verstoßen wurde. Wer seine Gefolgschaft erschlägt, sieht sie wieder aufstehen, solange die Köpfe unbedeckt sind, wie ihrer es war.",
+          "Giott, trinkfest wie sonst niemand in Kholusia, meint, das lasse sich mit einem Sack Helme regeln. Setzt man einem erschlagenen Vertilger einen auf, erkennt Sophrosyne ihn nicht mehr. Bisher klappt das so gut, dass es schon peinlich ist. Doch die Ersatzhelme gehen aus, das Schotterfeld ist mit weißen Leibern übersät, und Sophrosyne selbst kommt den Hang herab, um nachzusehen, wer an ihren Kranken herumpfuscht. Giott trinkt nicht mehr. Das ist kein gutes Zeichen."
+        ],
+        "defeat": [
+          "Der letzte Ersatzhelm zerspringt Giott unter den Händen, und das Licht wendet sich dir zu. Erst tut es nicht einmal weh. Sophrosyne schlägt dich nieder, und dann heilt sie dich, sie kann nicht anders. Da du nun wieder stehst und noch immer eine Waffe hältst, schlägt sie dich abermals nieder. Maß in allen Dingen: ein Hieb, ein Segen, ein Hieb. So kerngesund wie in dem Augenblick, in dem du aufgibst, warst du noch nie.",
+          "Ihre Kranken haben zugesehen. Auch sie stehen wieder, ein Dutzend Köpfe ohne Helm, und über Helme haben sie von dir einiges gelernt. Einer hebt einen verbeulten Zwergentopf auf und rammt ihn dir verkehrt herum über die Ohren. Dann spielen sie das Spiel von der anderen Seite. Ein Hammer auf den Helm, dong, und du wirst geheilt. Dong. Giott liegt unter einem Felsblock, flucht in einer Sprache, die noch niemand übersetzt hat, und wird an einen Platz mit besserer Aussicht getragen.",
+          "Als sie dich fallen lassen, beugt Sophrosyne sich herab und will dich aufrichten. Der Helm verwirrt sie. Sie streicht über das verbeulte Blech, findet kein bekanntes Gesicht und schwebt mit ihrer Schar davon. Fremde lässt sie liegen. Es war eure eigene List, und sie funktioniert tadellos.",
+          "Zwerge aus Tomra finden euch, und sie starren weit länger auf Giott als auf dich, denn beim Sturz ist der Helm zerborsten, und nun ist da vor aller Augen ein Gesicht. Die Ältesten wenden sich ab, einer nach dem anderen. So zieht wieder jemand aus Tomra verstoßen nach Crystarium, auf dem Rücken ein Leichnam mit verkehrt herum sitzendem Helm, und oben auf dem Schotterfeld heilt Lamitts Schatten weiter die Falschen, für alle Zeit und mit großer Sorgfalt."
+        ],
+        "title": "Maß in allen Dingen",
+        "reason": "Sophrosyne heilte dich nach jedem Hieb, damit noch einer folgen konnte"
+      },
+      "fr": {
+        "background": [
+          "Quand les héros du Premier Monde sont morts, quelque chose a poussé sur ce qu'ils laissaient. L'un de ces purgateurs est Sophrosyne, qui porte le nom de la tempérance, et il fait ce qu'aucun autre ne fait : il guérit. Il fut autrefois Lamitt, une naine qui ôta son casque pour ses amis et que Tomra bannit pour cela. Tuez ses suivants, il les relève, tant qu'ils ont la tête découverte, comme elle.",
+          "Giott, la plus solide descente de Kholusia, pense que cela se règle avec un sac de casques. On en coiffe un purgateur abattu, et Sophrosyne ne le reconnaît plus. Jusqu'ici, la ruse marche si bien que c'en est gênant. Mais les casques de rechange s'épuisent, le plateau aux Rocs est jonché de corps blancs, et Sophrosyne en personne descend la pente voir qui touche à ses malades. Giott a cessé de boire. Ce n'est pas bon signe."
+        ],
+        "defeat": [
+          "Le dernier casque de rechange vole en éclats entre les mains de Giott, et la lumière se tourne vers vous. Au début, cela ne fait même pas mal. Sophrosyne vous abat puis, c'est plus fort que lui, vous guérit. Comme vous voilà debout, l'arme encore au poing, il vous abat de nouveau. De la tempérance en toute chose : un coup, une bénédiction, un coup. Jamais vous n'aurez eu meilleure santé qu'à l'instant où vous renoncez.",
+          "Ses malades ont bien regardé. Ils se sont relevés aussi, une douzaine de têtes sans casque, et vous leur avez appris deux ou trois choses sur les casques. L'un d'eux ramasse une marmite naine toute cabossée et vous l'enfonce jusqu'aux oreilles, à l'envers. Puis ils jouent au même jeu, de l'autre côté. Un marteau sur le casque, dong, et l'on vous guérit. Dong. Sous un rocher, Giott jure dans une langue que nul n'a jamais traduite, et se voit porter à un endroit d'où l'on voit mieux.",
+          "Quand ils vous lâchent, Sophrosyne se penche et veut vous relever. Le casque le trouble. Il passe la main sur le métal bosselé, n'y trouve aucun visage connu et s'éloigne avec son troupeau. Les étrangers, il les laisse où ils sont. C'était votre ruse, et elle fonctionne à la perfection.",
+          "Des nains de Tomra vous découvrent, et c'est Giott qu'ils fixent le plus longtemps : son casque s'est fendu dans la chute, et voilà un visage offert à la vue de tous. Les anciens tournent le dos, l'un après l'autre. Un exil de plus commence donc sur la route de Cristarium, avec un corps coiffé à l'envers sur les épaules. Et là-haut, sur le plateau, l'ombre de Lamitt continue de guérir ceux qu'il ne faut pas, à jamais, avec le plus grand soin."
+        ],
+        "title": "Tempérance en toute chose",
+        "reason": "Sophrosyne vous a guéri après chaque coup pour pouvoir en donner un autre"
+      },
+      "zh": {
+        "background": [
+          "第一世界的英雄们死去之后，他们留下的东西里长出了别的东西。其中一只食罪灵叫作“节德”，它会做一件别的食罪灵都不会的事：治疗。它原本是拉蜜图，一个为了同伴摘下头盔，因此被图姆拉村赶出来的矮人。你杀了它的手下，它就再把它们救活，只要那些脑袋是光着的，就像当年的她一样。",
+          "珂露西亚岛头号酒鬼吉奥图认为，这种事一口袋头盔就能解决。给倒下的食罪灵扣上一顶，节德就认不出它了。到目前为止，这法子灵得叫人有点不好意思。可是备用的头盔快用完了，碎石山地上躺满了白花花的尸体，节德正亲自走下山坡，要看看是谁在动它的病人。吉奥图没在喝酒。这可不是什么好兆头。"
+        ],
+        "defeat": [
+          "最后一顶头盔在吉奥图手里炸成了废铁，那道光转向了你。一开始甚至不觉得疼。它把你打倒，然后治好你，因为它忍不住。你于是又站了起来，手里还握着武器，它便再次把你打倒。凡事都要有节制：打一下，治一下，再打一下。你认输的那一刻，身体好得前所未有。",
+          "它的病人们都在旁边看着。十几个没戴头盔的脑袋也全站了起来，关于头盔的用法，它们刚刚从你这里学到不少。有一只捡起一顶坑坑洼洼的矮人头盔，前后颠倒地扣下来，一直压到你的耳朵。然后它们换了个位置，玩起同一个游戏。锤子敲在头盔上，当！你被治好了。当！压在石头底下的吉奥图破口大骂，骂的是从来没人翻译过的话，于是它们好心地把吉奥图抬到了看得更清楚的地方。",
+          "等它们终于把你扔下，节德俯下身，想要扶你起来。头盔让它糊涂了。它摸了摸坑洼的铁皮，没有找到熟悉的脸，便带着那群病人飘走了。陌生人，它是不管的。你们自己想出来的妙计，灵验极了。",
+          "发现你们的是图姆拉村的矮人。比起你，他们盯着吉奥图看得更久，因为那顶头盔在跌倒时裂开，一张脸就这么露在了大伙儿面前。长老们一个接一个地转过身去。于是通往水晶都的路上又多了一个被放逐的人，背着一具反戴头盔的尸体。而在碎石山地上，拉蜜图的影子还在继续治疗着不该治的人，永远治下去，尽心尽力。"
+        ],
+        "title": "凡事要有节制",
+        "reason": "节德打你一下，治你一下，只为了能再打一下"
+      }
+    }
+  }
+]

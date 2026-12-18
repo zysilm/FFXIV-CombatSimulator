@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147503661],
+    "note": "the Minstrel's Ballad: Ultima's Bane - the Ultima Weapon",
+    "text": {
+      "en": {
+        "background": [
+          "There is a minstrel at Revenant's Toll, a stranger who pays for his drinks in verses. He has coaxed out of you the story of the Praetorium: how the Black Wolf sat behind his iron, how the Ultima Weapon burned with the stolen strength of three primals, how you stood before it all the same. You told it modestly. He frowned, tuned his strings, and remarked that modesty does not scan.",
+          "Now the taproom has gone quiet, and he begins. In his song the machine is twice as tall, its blows fall twice as fast, and what lay dormant in its heart is wide awake. You shut your eyes for a moment, and there is heat on your face, and the steel floor of the Porta Decumana under your boots. It is only a ballad. Everyone here knows how it ends. The minstrel has just told you, winking, that he has not quite decided on the last verse."
+        ],
+        "defeat": [
+          "In the fourth stanza you miss your footing. It was never like that, you want to say, but the rhyme has already been struck, and the great fist comes down along with it. In the song you do not die like a hero in one line. He has found that the crowd enjoys the falling, so there is a refrain. Ultima lifts you and drops you. Everybody sing! Ultima lifts you and drops you. They thump their mugs on the tables in time.",
+          "When it is over you open your eyes on the floor of the tavern. No one has noticed. They are on their feet, weeping with laughter, throwing coins, and calling for the bit with the cannon again. The minstrel bows. He plays the bit with the cannon again, and your back arches, and your heels drum on the boards in four-four time. “Look at that,” somebody says. “They've even got a dancer.”",
+          "It is a catchy tune. The caravans carry it to Ul'dah within the week, ships to Limsa Lominsa, and nobody sings the old version anymore, the one in which you won; it has no refrain. Children skip rope to it. Wherever it is struck up, in whatever alehouse, in the middle of the night, you are lifted and dropped. Your armor lies in a pawnshop. Nobody believes that it was yours, since everyone knows what became of that one.",
+          "In the autumn the Empire's envoys ride into the cities of the Alliance, and at the gates the sentries are humming. They have heard how it goes. They know that there once was a champion, and that it made no difference, and by the time the first cannon is rolled up most of them have joined in the chorus. The minstrel follows behind the column. He is still looking for a word that rhymes with “surrender.”"
+        ],
+        "title": "Everybody Sing!",
+        "reason": "The minstrel changed the last verse, and the whole realm knows the tune"
+      },
+      "ja": {
+        "background": [
+          "レヴナンツトールに、酒代を詩で払う異邦の詩人がいる。男はあなたから、魔導城プラエトリウムの話をすっかり聞き出した。黒狼が鉄の奥に座っていたこと。アルテマウェポンが三柱の蛮神から奪った力で燃えていたこと。それでもその前に立ったこと。控えめに話したつもりだった。詩人は眉を寄せ、弦を締め直し、謙遜は韻を踏まないのです、と言った。",
+          "酒場が静まり、歌が始まる。歌の中で兵器の背丈は倍になり、拳は倍の速さで降り、その心臓で眠っていたものは、はっきりと目を開けている。思わず瞼を閉じると、頬に熱を感じた。足の裏にあるのは、ポルタ・デクマーナの鋼の床だ。ただの歌である。結末なら、ここにいる誰もが知っている。詩人はついさっき、片目をつぶってこう言った。実は最後の一節を、まだ決めかねておりまして。"
+        ],
+        "defeat": [
+          "四節目で足を踏み外した。あんなふうではなかった、と言いたかったが、韻はもう鳴らされ、巨大な拳が節に合わせて降ってくる。歌の中のあなたは、英雄らしく一行で死なせてはもらえない。落ちるところが客に受けると気づいた詩人は、そこを繰り返しにしたのだ。アルテマが持ち上げ、落っことす。さあご一緒に！　アルテマが持ち上げ、落っことす。杯の底が、拍子を取って卓を打つ。",
+          "歌が終わると、あなたは酒場の床で目を開けた。気づいた者はいない。皆は立ち上がって涙が出るほど笑い、小銭を投げ、大砲のところをもう一度、と叫んでいる。詩人は一礼し、大砲のところをもう一度弾いた。あなたの背が反り、踵が四拍子で床板を叩く。「見ろよ」と誰かが言った。「踊り手まで雇ってるぞ」",
+          "耳に残る節だった。隊商が一週間でウルダハへ運び、船がリムサ・ロミンサへ運ぶ。あなたが勝つほうの古い歌は、もう誰も歌わない。繰り返しがないからだ。子供たちはそれに合わせて縄を跳ぶ。どこの酒場であろうと、真夜中であろうと、一節始まるたびに、あなたは持ち上げられては落とされる。鎧は質屋にある。あなたの物だったと言っても信じてもらえない。あの英雄がどうなったか、知らぬ者はいないからだ。",
+          "秋、帝国の使者が同盟の都市に乗り込むと、門の歩哨は鼻歌を歌っていた。どういう筋かは、もう聞いて知っている。昔、英雄がいて、いても変わらなかったのだ。最初の大砲が引き出される頃には、ほとんどの者が声を合わせていた。隊列の後ろを、詩人がついていく。「降伏」と韻を踏む言葉を、まだ探しながら。"
+        ],
+        "title": "さあ、ご一緒に！",
+        "reason": "詩人が最後の一節を変え、あなたが落ちる歌が大流行した"
+      },
+      "de": {
+        "background": [
+          "In Geisterzoll gibt es einen fahrenden Sänger, einen Fremden, der seine Getränke mit Versen bezahlt. Er hat dir die ganze Geschichte vom Praetorium entlockt: wie der Schwarze Wolf hinter seinem Eisen saß, wie die Ultima-Waffe von der geraubten Kraft dreier Primae glühte, und wie du dich trotzdem vor sie gestellt hast. Du hast bescheiden erzählt. Er runzelte die Stirn, stimmte seine Saiten und bemerkte, Bescheidenheit gehe leider nicht ins Versmaß.",
+          "Nun ist es still in der Schankstube, und er fängt an. In seinem Lied ist die Maschine doppelt so hoch, ihre Schläge fallen doppelt so schnell, und was in ihrem Herzen schlief, ist hellwach. Du schließt kurz die Augen und spürst Hitze im Gesicht und unter den Stiefeln den Stahlboden der Porta Decumana. Es ist nur ein Heldenlied. Jeder hier weiß, wie es ausgeht. Der Sänger hat dir eben zugezwinkert und gesagt, bei der letzten Strophe sei er sich noch nicht ganz schlüssig."
+        ],
+        "defeat": [
+          "In der vierten Strophe trittst du daneben. So war das nie, willst du sagen, aber der Reim ist schon angeschlagen, und die große Faust kommt pünktlich mit ihm herunter. Im Lied darfst du nicht einfach in einer Zeile fallen. Der Sänger hat gemerkt, dass den Leuten das Fallen gefällt, also gibt es einen Refrain. Ultima hebt dich hoch und lässt dich fallen. Und alle! Ultima hebt dich hoch und lässt dich fallen. Die Krüge hauen den Takt auf die Tische.",
+          "Als es vorbei ist, öffnest du auf dem Boden der Schenke die Augen. Keiner hat etwas bemerkt. Sie sind aufgesprungen, wischen sich Lachtränen ab, werfen Münzen und rufen nach der Stelle mit der Kanone. Der Sänger verneigt sich. Er spielt die Stelle mit der Kanone noch einmal, und dein Rücken biegt sich durch, und deine Fersen trommeln im Viervierteltakt auf die Dielen. „Schau an“, sagt jemand, „getanzt wird auch.“",
+          "Die Melodie geht ins Ohr. Binnen einer Woche tragen die Karawanen sie nach Ul'dah und die Schiffe nach Limsa Lominsa, und die alte Fassung, in der du gewinnst, singt niemand mehr, denn sie hat keinen Refrain. Kinder springen dazu Seil. Wo immer jemand sie anstimmt, in welcher Kneipe auch immer, mitten in der Nacht, wirst du hochgehoben und fallen gelassen. Deine Rüstung liegt im Pfandhaus. Dass sie dir gehört hat, glaubt dir keiner, denn jeder weiß ja, wie es mit dieser Geschichte ausging.",
+          "Im Herbst reiten die Gesandten des Kaiserreichs in die Städte der Allianz ein, und die Wachen an den Toren summen. Sie haben gehört, wie es läuft. Es gab einmal jemanden, der sich dem Reich entgegenstellte, und geholfen hat es nichts. Als die erste Kanone vorgefahren wird, singen die meisten schon mit. Hinter der Kolonne geht der Sänger. Er sucht noch immer einen Reim auf „Kapitulation“."
+        ],
+        "title": "Und jetzt alle!",
+        "reason": "Der Sänger änderte den Schluss, und ganz Eorzea kennt den Refrain"
+      },
+      "fr": {
+        "background": [
+          "Il y a au Glas des revenants un ménestrel venu d'ailleurs qui paie ses verres en vers. Il vous a soutiré toute l'histoire du Praetorium : le Loup noir assis derrière son blindage, Ultima Arma brûlant de la force volée à trois primordiaux, et vous, debout malgré tout devant elle. Vous avez raconté cela avec modestie. Il a froncé les sourcils, retendu ses cordes et fait remarquer que la modestie ne rime à rien.",
+          "La salle s'est tue, il commence. Dans sa chanson, la machine est deux fois plus haute, ses coups tombent deux fois plus vite, et ce qui dormait dans son cœur a les yeux grands ouverts. Vous fermez les paupières un instant, et vous sentez la chaleur sur votre visage, et l'acier de la Porta Decumana sous vos bottes. Ce n'est qu'une ballade. Tout le monde ici en connaît la fin. Le ménestrel vient justement de vous glisser, avec un clin d'œil, qu'il hésite encore sur le dernier couplet."
+        ],
+        "defeat": [
+          "Au quatrième couplet, votre pied glisse. Cela ne s'est jamais passé ainsi, voudriez-vous dire, mais la rime est lancée, et le poing énorme s'abat avec elle. Dans la chanson, on ne vous accorde pas une mort héroïque en un seul vers. Il a remarqué que le public aimait la chute ; il en a donc fait un refrain. Ultima vous prend et vous laisse tomber. Tous en chœur ! Ultima vous prend et vous laisse tomber. Les chopes battent la mesure sur les tables.",
+          "Quand c'est fini, vous rouvrez les yeux sur le plancher de la taverne. Personne n'a rien remarqué. Debout, pleurant de rire, ils jettent des pièces et réclament le passage du canon. Le ménestrel salue. Il rejoue le passage du canon, et votre dos se cambre, et vos talons tambourinent sur les planches à quatre temps. « Regardez-moi ça, dit quelqu'un. Il y a même de la danse. »",
+          "C'est un air qui reste en tête. En une semaine, les caravanes le portent à Ul'dah, les navires à Limsa Lominsa, et plus personne ne chante l'ancienne version, celle de votre victoire : elle n'a pas de refrain. Les enfants sautent à la corde dessus. Partout où l'on entonne la chanson, dans n'importe quel estaminet, au milieu de la nuit, vous voilà en l'air, puis par terre. Votre armure est au mont-de-piété. On refuse de croire qu'elle était à vous : chacun sait comment cette histoire s'est terminée.",
+          "À l'automne, les envoyés de l'Empire entrent dans les cités de l'Alliance, et aux portes, les sentinelles fredonnent. Elles savent comment cela finit. Il y eut une fois quelqu'un pour résister, et cela n'a rien changé. Quand on amène le premier canon, la plupart ont déjà repris en chœur. Le ménestrel suit la colonne. Il cherche encore une rime à « capituler »."
+        ],
+        "title": "Tous en chœur !",
+        "reason": "Le ménestrel a changé la fin, et tout Éorzéa connaît le refrain"
+      },
+      "zh": {
+        "background": [
+          "丧灵钟有位异国的诗人，喝酒从来用诗来付账。他从你嘴里套出了天幕魔导城的全部经过：漆黑之狼怎样坐在钢铁后面，究极神兵怎样燃烧着从三尊蛮神那里夺来的力量，而你又怎样照样站到了它面前。你讲得很谦虚。他皱了皱眉，紧了紧琴弦，说谦虚这东西不押韵。",
+          "酒馆里安静下来，他开始唱了。在他的歌里，那台兵器高了一倍，拳头快了一倍，而沉睡在它心脏里的东西，眼睛睁得大大的。你不过闭了一下眼，脸上便感到了热浪，靴底下已经是后营门的钢铁地面。这只是首歌而已，结局在座的人人都知道。只是诗人方才还冲你眨了眨眼，说最后一段，他其实还没想好。"
+        ],
+        "defeat": [
+          "唱到第四段，你一脚踩空了。当时根本不是这样的，你想说，可韵脚已经落下，巨大的拳头也合着拍子落了下来。在歌里，你连一句话就英勇战死的待遇都没有。他发现听众爱听你摔倒，于是把它编成了副歌。究极神兵把你拎起来，又丢下去。大家一起来！究极神兵把你拎起来，又丢下去。酒杯在桌上敲得整整齐齐。",
+          "一曲终了，你在酒馆的地板上睁开眼睛。谁也没留意。他们都站着，笑出了眼泪，扔着铜板，嚷着要再听一遍大炮那一段。诗人鞠了一躬，把大炮那段又弹了一遍，你的背便弓了起来，脚后跟在地板上咚咚咚咚地打着四拍子。“快看，”有人说，“还请了伴舞的。”",
+          "这调子太好记了。不出一个星期，商队就把它带到了乌尔达哈，商船把它带到了利姆萨·罗敏萨。你打赢了的那个老版本再也没人唱，因为没有副歌。孩子们唱着它跳绳。不管在哪家酒馆，哪怕是深更半夜，只要有人起了头，你就会被拎起来，再丢下去。你的铠甲躺在当铺里。你说那是你的，谁也不信，那位英雄后来怎么样了，难道还有人不知道吗？",
+          "到了秋天，帝国的使者骑马进了同盟的城门，站岗的哨兵正哼着歌。他们早就听过是怎么回事了：从前有过一位英雄，有也跟没有一样。等第一门大炮推出来的时候，大多数人已经跟着合唱了。诗人走在队伍的最后头，还在琢磨着，有什么字能和“投降”押上韵。"
+        ],
+        "title": "大家一起来！",
+        "reason": "诗人改了最后一段，如今全大陆都会唱你摔倒的那句副歌"
+      }
+    }
+  },
+  {
+    "battles": [145],
+    "note": "Ishgardian Justice (dark knight quest) - Temple Knights",
+    "text": {
+      "en": {
+        "background": [
+          "It began with a collision. An old woman from the Brume did not see a Temple Knight standing in her way; he made a scene, her granddaughter told him what she thought of him, and now the girl is being marched to the Tribunal. People who are poor do not come back from there with all they went in with. Their neighbors know it. They advised the grandmother to go home.",
+          "Fray, your companion and teacher in the dark arts, put it as a question. Would you like to be someone who deplores this, or someone who does something about it? In the Pillars, beneath the facades of the great houses, you have caught up with them. The knight in charge has the girl by the arm and the law on his side. He has told his men to seize you. Fray laughs, very near your ear, and tells you to look down into yourself, where the fire is."
+        ],
+        "defeat": [
+          "You look down too long. The fire is there, sure enough, and you are still warming your hands at it when the heavy infantryman's shield takes you under the chin. The bannerets do the rest with the butts of their lances, not hurrying, beside the fountain, while a few ladies on the balcony inquire what the noise is. “A lunatic, my lady. Talking to somebody who isn't there.” It is true. You call for Fray, and all along the street there is no one.",
+          "But this is Ishgard, and here everything has to be in order. You are entitled to a trial. Since you are in no condition to stand, they tie you upright in the dock with two belts, and when the inquisitor asks whether you plead guilty a sergeant takes you by the hair and nods your head for you. He does it at “assault,” at “heresy,” and at “the attempted theft of a prisoner.” At “Do you repent?” he forgets, and that counts against you.",
+          "The sentence is a fine. It is set at a sum that not even a count has lying about, and as the accused has no purse, it passes to the party for whose benefit the crime was committed. So the Temple Knights walk down into the Brume next morning with a bill, two witnesses, and you, in irons, as evidence. The old woman cannot read. They read it to her. Her pot, her blanket and her bed go out into the snow.",
+          "You remain chained to the pump at the corner for a month, with the verdict about your neck. Nobody does you any harm. They draw their water and look past you, and when a knight comes down the lane they step aside well ahead of time, and the next girl who wants to say something has a hand laid over her mouth. It is the hand of her mother. From somewhere a voice still laughs sometimes, but not close to your ear, and not at them."
+        ],
+        "title": "Guilty on Every Count",
+        "reason": "The Temple Knights tried you, nodded your head for you, and sent the bill"
+      },
+      "ja": {
+        "background": [
+          "始まりは、肩が触れたことだった。雲霧街の老婆が、立っていた神殿騎士に気づかずぶつかった。騎士が騒ぎ立て、孫娘がその騎士に思ったことを言い、いま娘は神聖裁判所へ引き立てられている。貧しい者があそこへ行けば、入ったときと同じ姿では帰ってこない。隣人たちはそれを知っていて、老婆に、家へお帰りと勧めた。",
+          "暗黒の業の師にして道連れのフレイは、こう問いかけた。嘆くだけの人間でいたいか、それとも手を下す人間になりたいか。名家の屋敷が並ぶ上層で、あなたは一行に追いついた。指揮官は片手に娘の腕を、背中に法を握っている。捕らえよ、と部下に命じる声が響いた。すぐ耳元でフレイが笑い、自分の底を覗け、そこに火がある、と囁く。"
+        ],
+        "defeat": [
+          "覗き込むのが長すぎた。火は確かにあった。手をかざして温まっているところへ、重騎兵の盾が顎の下に入る。あとは槍騎兵たちが噴水の脇で、石突きを使い、急ぐでもなく片づけた。露台の貴婦人が、あの音は何かしらと尋ねる。「狂人でございます。誰もいない宙に話しかけておりまして」。本当のことだった。あなたはフレイを呼んだが、通りの端から端まで、そこには誰もいない。",
+          "とはいえ、ここはイシュガルドだ。何事も手続きを踏まねばならない。あなたにも裁判を受ける権利がある。立てないので、帯二本で被告席に括りつけられた。罪を認めるかと異端審問官が問うたび、下士官が髪を掴み、代わりに頷かせてくれる。「暴行」で頷き、「異端」で頷き、「囚人強奪未遂」で頷いた。「悔いているか」のところで彼は頷かせ忘れ、心証を悪くした。",
+          "判決は罰金だった。伯爵でさえ手元にはない額である。被告に財布がないため、支払いの義務は、犯行によって利益を受けるはずだった者に移る。翌朝、神殿騎士たちは請求書と証人ふたりと、証拠品として鎖につないだあなたを連れ、雲霧街へ下りてきた。老婆は字が読めない。読み上げてやった。鍋と毛布と寝台が、雪の上へ運び出されていく。",
+          "あなたはひと月の間、判決文を首に下げて、角の井戸に繋がれていた。誰も石を投げない。水を汲み、目を合わせずに去っていく。騎士の姿が見えれば、ずっと手前から道を空ける。何か言おうとした娘の口は、すぐに手で塞がれた。母親の手だった。どこかで、あの声がまだ時折笑っている。もう耳元ではない。そして笑われているのは、騎士たちではなかった。"
+        ],
+        "title": "すべての罪状につき有罪",
+        "reason": "神殿騎士に頭を掴まれて罪を認め、罰金は老婆に回された"
+      },
+      "de": {
+        "background": [
+          "Angefangen hat es mit einem Zusammenstoß. Eine alte Frau aus den Schwaden hatte einen Tempelritter übersehen, der ihr im Weg stand. Er machte ein großes Theater daraus, ihre Enkelin sagte ihm die Meinung, und jetzt wird das Mädchen zum Hochtribunal abgeführt. Arme Leute kommen von dort nicht so zurück, wie sie hineingegangen sind. Die Nachbarn wissen das. Sie haben der Großmutter geraten, nach Hause zu gehen.",
+          "Fray, dein Geleit und dein Lehrmeister in den dunklen Künsten, hat es als Frage formuliert. Willst du jemand sein, der so etwas bedauert, oder jemand, der etwas dagegen tut? Im Strebewerk, unter den Fassaden der großen Häuser, hast du sie eingeholt. Der Anführer hat das Mädchen am Arm und das Gesetz auf seiner Seite. Er hat seinen Leuten befohlen, dich zu ergreifen. Fray lacht, ganz nah an deinem Ohr, und rät dir, in dich hinabzusehen. Da unten brennt ein Feuer."
+        ],
+        "defeat": [
+          "Du siehst zu lange hinab. Das Feuer ist wirklich da, und du wärmst dir noch die Hände daran, als dich der Schild des schweren Ritters unterm Kinn trifft. Den Rest besorgen die Bannerherren mit dem stumpfen Ende ihrer Lanzen, ohne Eile, gleich neben dem Brunnen, während eine Dame auf dem Balkon fragt, was das für ein Lärm sei. „Jemand ist verrückt geworden, gnädige Frau. Redet mit einem, der nicht da ist.“ Es stimmt. Du rufst nach Fray, und die ganze Straße entlang ist da niemand.",
+          "Aber wir sind in Ishgard, hier muss alles seine Ordnung haben. Dir steht ein Prozess zu. Da du nicht stehen kannst, schnallt man dich mit zwei Gürteln auf der Anklagebank fest, und wenn der Inquisitor fragt, ob du dich schuldig bekennst, packt dich ein Feldwebel beim Schopf und nickt für dich. Er nickt bei „tätlicher Angriff“, er nickt bei „Ketzerei“ und bei „versuchter Gefangenenraub“. Bei „Bereust du es?“ vergisst er es, und das wird dir strafverschärfend ausgelegt.",
+          "Das Urteil ist eine Geldbuße, in einer Höhe, die selbst ein Graf nicht im Hause hat. Da du keinen Beutel mehr besitzt, geht sie auf die Person über, zu deren Gunsten die Tat begangen wurde. Also steigen die Tempelritter am nächsten Morgen mit einer Rechnung, zwei Zeugen und dir, in Ketten, als Beweisstück, in die Schwaden hinab. Die alte Frau kann nicht lesen. Man liest es ihr vor. Ihr Topf, ihre Decke und ihr Bett wandern in den Schnee.",
+          "Einen Monat bleibst du an der Pumpe an der Ecke angekettet, das Urteil um den Hals. Niemand tut dir etwas. Sie holen ihr Wasser und sehen an dir vorbei, und wenn ein Ritter die Gasse herunterkommt, machen sie schon von Weitem Platz. Dem nächsten Mädchen, das etwas sagen will, legt sich eine Hand auf den Mund. Es ist die Hand der Mutter. Irgendwo lacht manchmal noch diese Stimme, aber nicht mehr an deinem Ohr, und nicht über die Ritter."
+        ],
+        "title": "Schuldig in allen Punkten",
+        "reason": "Die Tempelritter nickten vor Gericht für dich; die Alte zahlt die Buße"
+      },
+      "fr": {
+        "background": [
+          "Tout est parti d'une bousculade. Une vieille femme de la Brouillasse n'avait pas vu le templier planté sur son chemin ; il en a fait une affaire, la petite-fille lui a dit son fait, et voilà qu'on l'emmène au Tribunal. Les pauvres ne ressortent pas de là comme ils y sont entrés. Les voisins le savent. Ils ont conseillé à la grand-mère de rentrer chez elle.",
+          "Fray, qui vous accompagne et vous initie aux arts des ténèbres, a posé la chose sous forme de question. Préférez-vous être de ceux qui déplorent, ou de ceux qui agissent ? Dans les Contreforts, sous les façades des grandes maisons, vous les avez rattrapés. Leur chef tient la jeune fille par le bras et la loi dans sa poche. Il a ordonné à ses hommes de vous saisir. Fray rit, tout près de votre oreille, et vous dit de regarder au fond de vous. Il y a là un feu."
+        ],
+        "defeat": [
+          "Vous regardez trop longtemps. Le feu est bien là, et vous vous y chauffez encore les mains quand le bouclier du cuirassier vous cueille sous le menton. Les lanciers font le reste du talon de leurs armes, sans se presser, à côté de la fontaine, tandis qu'une dame, au balcon, s'enquiert de ce tapage. « Un cas de folie, madame. Ça parle à quelqu'un qui n'est pas là. » C'est vrai. Vous appelez Fray, et d'un bout à l'autre de la rue, il n'y a personne.",
+          "Mais on est à Ishgard, et les choses doivent se faire dans les formes. Vous avez droit à un procès. Comme vous ne tenez pas debout, on vous attache au banc des accusés avec deux ceintures, et chaque fois que l'inquisiteur demande si vous plaidez coupable, un sergent vous prend par les cheveux et hoche votre tête à votre place. Il la hoche à « voies de fait », il la hoche à « hérésie » et à « tentative d'enlèvement d'un détenu ». À « Vous repentez-vous ? », il oublie, et cela vous est compté.",
+          "La peine est une amende, d'un montant qu'un comte lui-même n'a pas sous la main. Votre bourse ayant disparu, la dette passe à la personne au profit de qui le crime fut commis. Le lendemain matin, les templiers descendent donc dans la Brouillasse avec une facture, deux témoins et vous, dans les fers, à titre de pièce à conviction. La vieille femme ne sait pas lire. On lui fait la lecture. Sa marmite, sa couverture et son lit sortent dans la neige.",
+          "Vous restez un mois à la chaîne, contre la pompe du coin, le verdict autour du cou. Personne ne vous fait de mal. Ils tirent leur eau et regardent ailleurs ; quand un templier paraît au bout de la ruelle, ils s'écartent bien à l'avance, et la prochaine fille qui veut dire quelque chose sent une main se poser sur sa bouche. C'est celle de sa mère. Quelque part, une voix rit encore de temps en temps, mais plus à votre oreille, et pas d'eux."
+        ],
+        "title": "Coupable sur toute la ligne",
+        "reason": "Un sergent a hoché votre tête au procès, et la vieille a reçu l'amende"
+      },
+      "zh": {
+        "background": [
+          "事情是从撞了一下开始的。云雾街的一位老婆婆没看见前面站着个神殿骑士，撞了上去。骑士借题发挥，她的孙女当面说了几句公道话，于是这会儿，姑娘正被押往神圣裁判所。穷人进了那个地方，出来时就不再是原来的样子了。街坊们都清楚，所以他们劝老婆婆回家去。",
+          "弗雷，你在暗黑之道上的同伴兼导师，把这事当成一个问题来问你：你想做一个叹口气的人，还是一个动手的人？在砥柱层，在名门望族的高墙底下，你追上了他们。领头的骑士一手抓着姑娘的胳膊，背后还有法律撑腰。他下令把你拿下。弗雷紧贴着你的耳朵笑了，叫你往自己心底看，说那里有一团火。"
+        ],
+        "defeat": [
+          "你看得太久了。火确实在那儿，你还伸着手烤火呢，重骑兵的盾牌就顶上了你的下巴。剩下的活儿归枪骑兵，他们用枪尾，不紧不慢，就在喷泉旁边办完了。阳台上有位夫人问，外头怎么这么吵。“回夫人，是个疯子，在跟空气说话呢。”这倒是实话。你喊着弗雷的名字，而整条街从头到尾，一个人影也没有。",
+          "不过这里是伊修加德，凡事都得合乎规矩。你有受审的权利。你站不起来，他们便用两条皮带把你捆在被告席上。审判官每问一次认不认罪，就有个军士揪着你的头发，替你点一点头。“袭击骑士”，点头；“异端”，点头；“劫夺囚犯未遂”，点头。问到“是否悔过”时他忘了点，于是罪加一等。",
+          "判的是罚金，数目大得连伯爵家里也没有现钱。既然被告的钱袋已经没了，这笔账便转给了“本案的受益人”。第二天早晨，神殿骑士们带着账单、两名证人，还有戴着镣铐当物证的你，走进了云雾街。老婆婆不识字，他们就念给她听。她的锅，她的毯子，她的床，一样样被搬到了雪地里。",
+          "你脖子上挂着判决书，被锁在街角的水泵旁，锁了一个月。没有人伤害你。大家打了水就走，目光从你旁边绕过去。远远看见有骑士来，人们早早就让开了道。后来又有个姑娘想说点什么，一只手立刻捂住了她的嘴，那是她母亲的手。不知从哪儿，那个声音偶尔还会笑两声，只是不再贴着你的耳朵，笑的也不是那些骑士。"
+        ],
+        "title": "诸项罪名，一概成立",
+        "reason": "神殿骑士按着你的头替你认了罪，罚金记在老婆婆账上"
+      }
+    }
+  },
+  {
+    "battles": [127],
+    "note": "Master of Marksmanship (machinist quest) - Rostnsthal",
+    "text": {
+      "en": {
+        "background": [
+          "Stephanivien de Haillenarte dreams of an Ishgard in which a commoner with a firearm is worth as much as a knight with a pedigree. For that he needs somebody who can teach shooting. He had one, until Rostnsthal quit. The old pirate claims he cannot bear any more talentless noblemen, and has only been talked into one last wager: if you pass his test, he will return to the Skysteel Manufactory. If you fail, he is free, and the dream is over.",
+          "So you have hunted across the hills of outer La Noscea, with Joye at your side and one eye on your powder. He changed the rules twice. Two skins became four, and Joye, who cannot stand cheats, began to help you in broad daylight. Now you stand before him at the Hermit's Hovel with the whole collection. Rostnsthal yawns, reaches behind him, and picks up his own gun. “Right then. One target left, innit?”"
+        ],
+        "defeat": [
+          "His first bullet shoots away your hat. The second takes the buckle off your belt, the third the heel off your boot, and while you are still hopping about and looking for him he has finished a bottle. He is not cross with you. He is merely showing you the difference. You sit down, rather suddenly, when the fourth clips the stone you were leaning on, and stay sitting, because it turns out that your legs have handed in their notice.",
+          "“Don't move,” says Rostnsthal, and puts the empty bottle on your head. You do not move. He calls the goatherds over, and the two fishermen from the creek, and each may have a go for a gil. They stand bottles on your shoulders too, and one in each outstretched hand. “Nice and steady, this one. Best stand I've 'ad in years.” When the bottles are gone they use your cartridges, one by one, upright, like skittles.",
+          "Joye walks beside you all the way to the aetheryte and does not say a word, and that is worse than the goatherds. Glass keeps falling out of your collar. In Foundation, Stephanivien has had a cake baked. It says WELCOME BACK, with Rostnsthal's name beneath. He looks past you at the door for a while, to see if anybody is coming after, and then he thanks you, sincerely, for your trouble.",
+          "Without an instructor there is no guild, and without a guild no one in the Holy See will pay for the powder. Count Baurendouin has the forge put out before the first snow. The next time the Horde comes down on Ishgard, the sons of the great houses meet it with lances, as their grandfathers did. In a tavern in Limsa Lominsa there is a bottle behind the bar with your name on it. It is the only one he missed, and he says that he was laughing."
+        ],
+        "title": "The Bottle Stand",
+        "reason": "Rostnsthal sat you down, put bottles on you, and charged a gil a shot"
+      },
+      "ja": {
+        "background": [
+          "ステファニヴィアン・ド・アインハルトが夢見るのは、銃を持った平民が、家柄のある騎士と同じだけの価値を持つイシュガルドだ。それには射撃の教官がいる。いるにはいたのだが、ロスティンスタルが辞めてしまった。才能のない貴族のお守りはもう御免だという元海賊は、最後の賭けにだけは乗った。あなたが試験に受かれば、スカイスチール機工房へ戻る。落ちれば彼は自由の身で、夢はそこで終わる。",
+          "ジョイに付き添われ、弾薬の残りを気にしながら、外地ラノシアの丘を狩りして回った。規則は二度変えられた。毛皮は二枚のはずが四枚になり、いかさま嫌いのジョイは、白昼堂々あなたに手を貸し始めた。いま、隠者の庵の前に、揃えるものは残らず揃っている。ロスティンスタルはあくびをひとつして、後ろ手に自分の銃を取った。「よし。的なら、あとひとつ残ってるだろ？」"
+        ],
+        "defeat": [
+          "一発目で帽子が飛んだ。二発目で帯の留め金、三発目で靴の踵。片足で跳ね回りながら相手を探している間に、向こうは酒を一本空けていた。怒っているわけではない。違いというものを見せているだけだ。四発目が寄りかかっていた岩の角を削り、あなたは急に座り込んで、そのまま立たなかった。どうやら足のほうが、先に辞表を出したらしい。",
+          "「動くなよ」と言って、ロスティンスタルは空き瓶をあなたの頭に載せた。あなたは動かなかった。山羊飼いが呼ばれ、沢の釣り人もふたり呼ばれて、一発一ギルで撃たせてもらう。両肩にも、広げた両手にも瓶が並んだ。「こいつは揺れねえ。こんないい台は久しぶりだ」。瓶がなくなると、あなたの弾薬を一発ずつ立てて、九柱戯のように並べて使った。",
+          "エーテライトまでの道を、ジョイは並んで歩き、ひとことも喋らなかった。山羊飼いよりも、それが堪えた。襟元からは、いつまでも硝子がこぼれる。イシュガルドの下層では、ステファニヴィアンが菓子を焼かせて待っていた。「お帰りなさい」の文字の下に、ロスティンスタルの名が入っている。あとから誰か来ないかと、彼はしばらくあなたの肩越しに扉を見ていた。それから心をこめて、ご苦労様でしたと礼を言った。",
+          "教官がいなければ機工房は成り立たず、機工房がなければ火薬代を出す者は皇都にいない。初雪を待たず、アインハルト伯爵は炉の火を落とさせた。次にドラゴン族が襲ってきたとき、名家の子弟は祖父の代と同じ槍で迎え撃つ。リムサ・ロミンサのある酒場には、あなたの名を書いた瓶が一本、棚に飾られている。あの日、彼が唯一撃ち損じた瓶だ。笑っていたからだ、と本人は言っている。"
+        ],
+        "title": "動かない瓶の台",
+        "reason": "試験に落ちて瓶を載せられ、一発一ギルの射的の台にされた"
+      },
+      "de": {
+        "background": [
+          "Stephanivien Haillenarte träumt von einem Ishgard, in dem jemand aus dem einfachen Volk mit einer Feuerwaffe so viel gilt wie ein Ritter mit Stammbaum. Dafür braucht er jemanden, der das Schießen lehrt. Er hatte einen, bis Rostnsthal kündigte. Talentlose Edelleute ertrage er nicht länger, sagt der alte Pirat und lässt sich nur noch auf eine letzte Wette ein: Bestehst du seine Prüfung, kehrt er in die Himmelsstahl-Werkstätte zurück. Fällst du durch, ist er frei, und der Traum ist aus.",
+          "Also hast du dich mit Joye durch die Hügel des Äußeren La Noscea gejagt, immer mit einem Auge auf dem Pulver. Zweimal hat er die Regeln geändert. Aus zwei Fellen wurden vier, und Joye, die Betrüger nicht ausstehen kann, half dir daraufhin am helllichten Tag. Nun stehst du mit der kompletten Sammlung vor der Einsiedlerhütte. Rostnsthal gähnt, greift hinter sich und nimmt die eigene Waffe zur Hand. „Na schön. Ein Ziel wär ja noch übrig, was?“"
+        ],
+        "defeat": [
+          "Seine erste Kugel holt dir den Hut vom Kopf. Die zweite nimmt die Gürtelschnalle mit, die dritte den Stiefelabsatz, und während du noch auf einem Bein herumhüpfst und ihn suchst, hat er eine Flasche ausgetrunken. Er ist dir nicht böse. Er zeigt dir bloß den Unterschied. Als die vierte ein Stück von dem Felsen sprengt, an dem du lehnst, setzt du dich recht plötzlich hin und bleibst sitzen, denn deine Beine haben offenbar ebenfalls gekündigt.",
+          "„Nich bewegen“, sagt Rostnsthal und stellt dir die leere Flasche auf den Kopf. Du bewegst dich nicht. Er winkt die Ziegenhirten heran und die beiden Angler vom Bach, jeder darf einmal für einen Gil. Auch auf deine Schultern kommen Flaschen und eine in jede ausgestreckte Hand. „Schön ruhig, das Stück. So 'nen guten Ständer hatt ich seit Jahren nich.“ Als die Flaschen aus sind, stellen sie deine Patronen auf, eine nach der anderen, wie Kegel.",
+          "Joye geht den ganzen Weg bis zum Ätheryten neben dir und sagt kein Wort, und das ist schlimmer als die Ziegenhirten. Aus deinem Kragen fallen immer noch Scherben. In den Fundamenten hat Stephanivien einen Kuchen backen lassen. WILLKOMMEN ZURÜCK steht darauf und darunter Rostnsthals Name. Er blickt eine Weile an dir vorbei zur Tür, ob noch jemand nachkommt, und dankt dir dann, ganz aufrichtig, für deine Mühe.",
+          "Ohne Ausbilder keine Werkstätte, und ohne Werkstätte bezahlt in Ishgard niemand das Pulver. Noch vor dem ersten Schnee lässt Graf Baurendouin die Esse löschen. Als die Horde das nächste Mal kommt, reiten ihr die Söhne der großen Häuser mit Lanzen entgegen, wie schon die Großväter. In einer Schenke in Limsa Lominsa steht eine Flasche hinter dem Tresen, auf der dein Name steht. Es ist die einzige, die er verfehlt hat, und er sagt, das lag am Lachen."
+        ],
+        "title": "Der Flaschenhalter",
+        "reason": "Rostnsthal stellte dir Flaschen auf den Kopf, ein Gil pro Schuss"
+      },
+      "fr": {
+        "background": [
+          "Stephanivien de Haillenarte rêve d'un Ishgard où un roturier muni d'une arme à feu vaudrait un chevalier muni d'un arbre généalogique. Il lui faut pour cela quelqu'un qui enseigne le tir. Il avait Rostnsthal, et Rostnsthal a démissionné. Le vieux pirate ne supporte plus, dit-il, les nobliaux sans talent, et n'a accepté qu'un dernier pari : si vous passez son épreuve, il revient à la manufacture de Cielacier. Si vous échouez, il est libre, et le rêve s'arrête là.",
+          "Vous avez donc chassé à travers les collines de la Noscea extérieure, Joye à vos côtés, en surveillant votre poudre. Il a changé les règles deux fois. Deux peaux sont devenues quatre, et Joye, qui ne supporte pas les tricheurs, s'est mise à vous aider au grand jour. Vous voici devant la masure de l'ermite avec la collection complète. Rostnsthal bâille, tend le bras derrière lui et ramasse sa propre arme. « Bon. Reste une cible, pas vrai ? »"
+        ],
+        "defeat": [
+          "Sa première balle emporte votre chapeau. La deuxième prend la boucle de votre ceinture, la troisième le talon de votre botte, et pendant que vous sautillez sur un pied en le cherchant des yeux, il a vidé une bouteille. Il ne vous en veut pas. Il vous montre la différence, rien de plus. La quatrième écorne le rocher où vous vous appuyiez ; vous vous asseyez assez brusquement et vous en restez là, car vos jambes, semble-t-il, ont aussi donné leur démission.",
+          "« Bouge pas », dit Rostnsthal en posant la bouteille vide sur votre tête. Vous ne bougez pas. Il appelle les chevriers, puis les deux pêcheurs du ruisseau, et chacun peut tirer pour un gil. On en met aussi sur vos épaules, et une dans chaque main tendue. « C'est bien stable, ça. Des années que j'avais pas eu un si bon support. » Quand il n'y a plus de bouteilles, ils prennent vos cartouches et les alignent debout, une par une, comme des quilles.",
+          "Joye marche à côté de vous jusqu'à l'éthérite sans dire un mot, et c'est pire que les chevriers. Du verre tombe encore de votre col. À L'Assise, Stephanivien a fait préparer un gâteau. On y lit « BON RETOUR », et dessous, le nom de Rostnsthal. Il regarde un moment la porte par-dessus votre épaule, au cas où quelqu'un suivrait, puis il vous remercie, sincèrement, de vous être donné cette peine.",
+          "Sans instructeur, pas de manufacture, et sans manufacture, personne dans la sainte Cité ne paiera la poudre. Le comte Baurendouin fait éteindre la forge avant les premières neiges. Quand la horde revient, les fils des grandes maisons l'attendent à la lance, comme leurs grands-pères. Dans une taverne de Limsa Lominsa, il y a derrière le comptoir une bouteille à votre nom. C'est la seule qu'il ait manquée, et il jure que c'est parce qu'il riait."
+        ],
+        "title": "Le porte-bouteilles",
+        "reason": "Rostnsthal a posé des bouteilles sur vous, à un gil le coup de feu"
+      },
+      "zh": {
+        "background": [
+          "斯特凡尼维安·德·艾因哈特有一个梦想：在他的伊修加德，拿着火枪的平民，应当和拿着家谱的骑士一样值钱。为此他需要一位射击教官。本来有一位，可罗斯特恩斯塔尔不干了。这个老海盗说，他受够了没天分的贵族少爷，只肯再打最后一个赌：你若通过他的考验，他就回天钢机工房；你若通不过，他便自由了，那个梦也就到头了。",
+          "于是你在乔伊的陪同下，一边数着剩下的弹药，一边猎遍了拉诺西亚外地的山丘。他中途改了两回规矩，两张皮变成了四张，最恨人耍赖的乔伊索性光天化日地帮起你来。如今你带着全套猎物，站在了隐者庵前。罗斯特恩斯塔尔打了个哈欠，反手从身后摸出自己的枪。“行吧。靶子嘛，不是还剩一个吗？”"
+        ],
+        "defeat": [
+          "第一枪打飞了你的帽子，第二枪打掉了腰带扣，第三枪打没了你的靴跟。你还单脚蹦跶着找他在哪儿，他已经喝完了一瓶酒。他并没有生气，只是让你见识一下差距。第四枪削掉了你靠着的那块石头的一角，你一屁股坐了下去，就再也没起来，看来你的两条腿也跟着辞职了。",
+          "“别动啊。”罗斯特恩斯塔尔说着，把空酒瓶搁在你头顶上。你没有动。他把牧羊人叫了过来，又叫来溪边两个钓鱼的，一金币打一枪。你的两边肩膀上也摆了酒瓶，伸出去的两只手里各托一个。“稳当，真稳当，好多年没碰上这么好的架子了。”瓶子打完了，他们就把你的子弹一颗颗竖起来，排成一排当保龄球瓶打。",
+          "从那儿到以太之光，乔伊一路走在你旁边，一句话也没说，这比那些牧羊人更让你难受。你的领口里还在往外掉玻璃碴子。在伊修加德基础层，斯特凡尼维安特意叫人烤了个蛋糕，上面写着“欢迎回来”，下面是罗斯特恩斯塔尔的名字。他越过你的肩膀望了一会儿门口，看后面还有没有人，然后真心诚意地对你说了声辛苦了。",
+          "没有教官就没有机工房，没有机工房，皇都里就没人肯掏钱买火药。初雪还没落，艾因哈特伯爵便下令熄了炉火。等龙族下一次来袭，名门子弟们迎战时握着的，还是祖父那一辈用的长枪。在利姆萨·罗敏萨的某家酒馆，吧台后面摆着一只写了你名字的瓶子。那是他当天唯一打偏的一只，据他说，是因为笑得手抖。"
+        ],
+        "title": "稳当的酒瓶架子",
+        "reason": "考验没过，被教官顶上酒瓶当靶架，一金币打一枪"
+      }
+    }
+  },
+  {
+    "battles": [143],
+    "note": "Fortune Favors the Bole (astrologian quest) - bandits in the South Shroud, Leveva",
+    "text": {
+      "en": {
+        "background": [
+          "Leveva has come all the way from Sharlayan to teach Ishgard how to read the stars. Her grandfather was to join her. Instead his carriage stands empty in the South Shroud, and what she holds out to you is his soul crystal, which he was clever enough to lose on purpose. It answered to you. An hour later you can draw a card and feel a constellation turn over in its sleep, and that will have to do, for he has been gone since morning.",
+          "He has left a trail. Here and there between the roots lies a card from his own deck, placed so that only an astrologian would think anything of it. Leveva gathers them up, her lips pressed together. Her manservant Quimperain goes ahead with his sword drawn. Where the trail ends there is a campfire, with masked figures around it, and a leader who does not behave like a common highwayman. She looks at Leveva, and not at anybody's purse."
+        ],
+        "defeat": [
+          "The stars are in favor of you, as far as you can tell. You draw a card; it is upside down. You draw another and drop the deck, and while you are on your knees picking the heavens out of the leaf mold, a boot comes down on your hand. The fight goes on for a while above you. You can hear Quimperain. Then you can hear only Leveva, very clear and very angry, and then not her either. A carriage door slams.",
+          "The rest of them have orders to wait until it is out of sight. It is a long evening, and there are cards lying about. What they lack is a table. So they roll you over, put a plank across your back, and somebody deals. They play for your boots, your cloak and the rings of your star globe, and they complain that you breathe. “Keep still, table.” Wax from the candle runs down your neck, hand after hand.",
+          "None of them knows the rules of this deck, so they make some up. The Bole is worth two. The Spear beats everything. They find your own card, the one you drew with such high hopes, and when the game breaks up before dawn they tuck it into your collar as a tip. In passing the leader glances at it, and then at you, and laughs out loud. She would have had to draw that one too.",
+          "At the Athenaeum, Jannequinard waits in his best coat with a speech of welcome. It is Quimperain who comes, on foot, after four days, and asks for a chair. A ship is already making for the north. The old man will be put on trial there, and his granddaughter will be taught to hold her tongue, and Ishgard will go on asking the sky about dragons and nothing else. In the South Shroud, mushroom pickers find a plank on four short legs. It is only on a second look that it has knees."
+        ],
+        "title": "Keep Still, Table",
+        "reason": "The bandits took Leveva, then played cards on your back until dawn"
+      },
+      "ja": {
+        "background": [
+          "星の読み方をイシュガルドに教えるため、レヴェヴァははるばるシャーレアンから来た。祖父も合流するはずだった。だが南部森林に残っていたのは空の馬車で、彼女があなたに差し出しているのは、祖父がわざと落としていったソウルクリスタルだ。石はあなたに応えた。一時間後には、カードを引けば眠れる星座が寝返りを打つのを感じられるようになった。それで足りるはずもないが、足りてもらうしかない。祖父がさらわれたのは、もう朝のことなのだ。",
+          "手がかりは残されていた。木の根の間に、祖父の手札が一枚、また一枚。占星術師でなければ気にも留めない置き方だ。レヴェヴァは唇を引き結んで拾い集め、従者のカンプランが剣を抜いて先を行く。途切れた先には焚き火があり、覆面の一団と、ただの追い剥ぎとは思えない指揮官がいた。女は誰の財布にも目をくれず、レヴェヴァだけを見ている。"
+        ],
+        "defeat": [
+          "星はあなたに味方している。少なくとも、あなたの読みではそうだ。引いたカードは逆さまだった。もう一枚引こうとして、束ごと落とした。膝をつき、腐葉土の中から天の星々を拾い集めていると、その手を靴が踏みつける。頭の上では、しばらく戦いが続いていた。カンプランの声がする。やがてレヴェヴァの声だけになる。澄んで、ひどく怒った声だった。それも聞こえなくなり、馬車の扉が閉まった。",
+          "残った連中は、馬車が見えなくなるまで待てと言われている。夜は長く、カードなら散らばっている。足りないのは卓だった。そこであなたを俯せに転がし、背中に板を渡し、誰かが札を配り始めた。賭けるのは、あなたの靴と外套と、天球儀の輪だ。息をするな、と文句が出る。「動くなよ、卓」。一勝負ごとに、蝋燭の蝋が首筋を伝い落ちていった。",
+          "この札の遊び方を、誰も知らない。だから勝手に決めた。「世界樹」は二点。「槍」は何にでも勝つ。そのうち、あなたが望みをかけて引いたあの一枚も見つかった。夜明け前にお開きになると、彼らはそれを心付けとして襟元に挟んでいく。通りすがりに指揮官が札を見て、あなたを見て、声を上げて笑った。自分が占っても、きっとこれを引いただろう、と。",
+          "占星院では、ジャンヌキナルが一張羅を着込み、歓迎の辞を用意して待っていた。四日後、歩いて現れたのはカンプランひとりで、椅子を貸してくれと言った。船はもう北へ向かっている。老人はそこで裁かれ、孫娘は口をつぐむことを教え込まれ、イシュガルドは空に、竜のことだけを尋ね続けるだろう。南部森林では茸採りが、短い脚の四本ついた板を見つけた。よく見れば、脚には膝があった。"
+        ],
+        "title": "動くなよ、卓",
+        "reason": "レヴェヴァを奪われ、夜明けまで賭け札の卓にされた"
+      },
+      "de": {
+        "background": [
+          "Den weiten Weg von Sharlayan ist Leveva gekommen, um Ishgard das Lesen der Sterne beizubringen. Ihr Großvater sollte nachkommen. Stattdessen steht seine Kutsche leer im Südwald, und was sie dir entgegenhält, ist sein Seelenkristall, den er klugerweise mit Absicht verloren hat. Der Stein hat dir geantwortet. Eine Stunde später kannst du eine Karte ziehen und spüren, wie sich ein Sternbild im Schlaf umdreht. Das muss reichen, denn der alte Mann ist seit dem Morgen verschwunden.",
+          "Eine Spur hat er hinterlassen. Hier und da liegt zwischen den Wurzeln eine Karte aus seinem eigenen Blatt, so hingelegt, dass sich nur ein Sternkundiger etwas dabei denkt. Leveva sammelt sie mit zusammengepressten Lippen auf. Ihr Diener Quimperain geht mit gezogener Klinge voraus. Am Ende der Spur brennt ein Lagerfeuer, Vermummte sitzen darum, und ihre Anführerin benimmt sich nicht wie eine gewöhnliche Straßenräuberin. Sie schaut auf keinen einzigen Geldbeutel. Sie schaut nur Leveva an."
+        ],
+        "defeat": [
+          "Die Sterne sind auf deiner Seite, soweit du das beurteilen kannst. Du ziehst eine Karte, sie steht auf dem Kopf. Du ziehst noch eine, und das ganze Blatt fällt dir hin, und während du auf den Knien den Himmel aus dem Laub klaubst, stellt sich ein Stiefel auf deine Hand. Über dir geht der Kampf noch eine Weile weiter. Du hörst Quimperain. Dann hörst du nur noch Leveva, sehr klar und sehr zornig, und dann auch sie nicht mehr. Eine Kutschentür schlägt zu.",
+          "Die Übrigen sollen warten, bis die Kutsche außer Sicht ist. Der Abend ist lang, und Karten liegen ja genug herum. Was fehlt, ist ein Tisch. Also drehen sie dich auf den Bauch, legen dir ein Brett quer über den Rücken, und jemand gibt. Gespielt wird um deine Stiefel, deinen Umhang und die Ringe deines Sternenglobus, und sie beschweren sich, dass du atmest. „Halt still, Tisch.“ Runde um Runde läuft dir das Kerzenwachs den Nacken hinunter.",
+          "Die Regeln für dieses Blatt kennt keiner, also denken sie sich welche aus. Der Weltenbaum zählt zwei. Der Speer sticht alles. Sie finden auch deine eigene Karte, die du mit so großen Hoffnungen gezogen hast, und als die Runde sich vor Morgengrauen auflöst, stecken sie sie dir als Trinkgeld in den Kragen. Die Anführerin wirft im Vorbeigehen einen Blick darauf, dann einen auf dich, und lacht laut. Die hätte sie auch gezogen.",
+          "In der Akademie wartet Jannequinard im besten Rock mit einer Begrüßungsrede. Es kommt aber nur Quimperain, nach vier Tagen, zu Fuß, und bittet um einen Stuhl. Ein Schiff fährt bereits nach Norden. Dort wird man dem Alten den Prozess machen und der Enkelin das Schweigen beibringen, und Ishgard wird den Himmel weiterhin nach Drachen fragen und nach sonst nichts. Im Südwald finden Pilzsammler ein Brett auf vier kurzen Beinen. Erst beim zweiten Hinsehen haben sie Knie."
+        ],
+        "title": "Halt still, Tisch",
+        "reason": "Sie holten Leveva und spielten bis zum Morgen Karten auf deinem Rücken"
+      },
+      "fr": {
+        "background": [
+          "Leveva est venue de la lointaine Sharlayan pour apprendre à Ishgard à lire les étoiles. Son grand-père devait la rejoindre. Au lieu de quoi sa voiture est vide, au milieu de la Forêt du sud, et ce qu'elle vous tend est le cristal d'âme du vieil homme, qu'il a eu la finesse de perdre exprès. La pierre vous a répondu. Une heure plus tard, vous savez tirer une carte et sentir une constellation se retourner dans son sommeil. Il faudra s'en contenter : il a disparu depuis le matin.",
+          "Il a laissé une piste. Çà et là, entre les racines, une carte de son propre jeu, posée de telle sorte que seul un astromancien y trouverait à penser. Leveva les ramasse, les lèvres serrées. Son serviteur Quimperain ouvre la marche, l'épée au clair. Au bout de la piste brûle un feu de camp, entouré de gens masqués, et leur commanditaire n'a pas les manières d'une simple détrousseuse. Elle ne regarde la bourse de personne. Elle regarde Leveva."
+        ],
+        "defeat": [
+          "Les étoiles sont avec vous, pour autant que vous puissiez en juger. Vous tirez une carte : elle est à l'envers. Vous en tirez une autre et tout le jeu vous échappe, et pendant qu'à genoux vous ramassez le firmament dans les feuilles mortes, une botte se pose sur votre main. Au-dessus, le combat dure encore un peu. Vous entendez Quimperain. Puis vous n'entendez plus que Leveva, très claire, très en colère, et bientôt plus elle non plus. Une portière claque.",
+          "Les autres ont ordre d'attendre que la voiture soit hors de vue. La soirée est longue, et ce ne sont pas les cartes qui manquent. Ce qui manque, c'est une table. On vous met donc à plat ventre, une planche en travers du dos, et quelqu'un distribue. On joue vos bottes, votre cape et les anneaux de votre planisphère, et l'on se plaint que vous respiriez. « Bouge pas, la table. » La cire de la bougie vous coule dans le cou, donne après donne.",
+          "Personne ne connaît les règles de ce jeu-là, alors ils en inventent. L'Arbre-Monde vaut deux points. La Lance l'emporte sur tout. Ils retrouvent même votre carte, celle que vous aviez tirée avec tant d'espoir, et quand la partie se défait, avant l'aube, ils la glissent dans votre col en guise de pourboire. En passant, la chef y jette un coup d'œil, vous en jette un autre, et éclate de rire. Elle aurait tiré la même.",
+          "Au collège d'astromancie, Jannequinard attend dans son plus bel habit, un discours de bienvenue à la main. C'est Quimperain qui arrive, seul, à pied, au bout de quatre jours, et demande une chaise. Un navire fait déjà route vers le nord. Là-bas, on jugera le vieillard, on apprendra le silence à sa petite-fille, et Ishgard continuera d'interroger le ciel sur les dragons et sur rien d'autre. Dans la Forêt du sud, des cueilleurs de champignons découvrent une planche sur quatre pieds courts. Il faut y regarder à deux fois pour voir qu'ils ont des genoux."
+        ],
+        "title": "Bouge pas, la table",
+        "reason": "Leveva enlevée, ils ont joué aux cartes sur votre dos jusqu'à l'aube"
+      },
+      "zh": {
+        "background": [
+          "蕾薇瓦千里迢迢从萨雷安来，是为了教伊修加德人怎样读星星。她的祖父本该随后赶到，可在黑衣森林南部林区，只剩下他那辆空马车。她递到你面前的，是祖父故意遗落下来的灵魂水晶，老人家真是聪明。水晶回应了你。一个小时之后，你抽一张牌，已经能感觉到某个星座在睡梦里翻了个身。只能凑合着用了，因为老人从早上起就不见了踪影。",
+          "他留下了线索。树根之间，东一张西一张，是他自己牌组里的牌，摆放的方式只有占星术士才会留心。蕾薇瓦抿紧嘴唇，一张张捡起来，仆人坎佩兰提着剑走在前头。线索尽头有一堆篝火，围着一群蒙面人，领头的女人怎么看都不像寻常劫匪。她没看任何人的钱袋，她只看着蕾薇瓦。"
+        ],
+        "defeat": [
+          "星星是站在你这边的，至少据你解读是这样。你抽了一张牌，是倒着的。你又抽一张，整副牌都撒了。你跪在腐叶堆里一颗颗地捡着天上的星辰，一只靴子踩住了你的手。头顶上的打斗还持续了一阵，你听得见坎佩兰的声音。后来只剩蕾薇瓦的声音，又清亮又愤怒，再后来，连她的声音也没有了。马车门“砰”地关上。",
+          "剩下的人奉命等到马车走远。长夜漫漫，反正满地都是牌，缺的只是一张桌子。于是他们把你翻过来趴好，在背上横了块木板，有人开始发牌。赌注是你的靴子、你的斗篷，还有你星球仪上的圆环。他们还抱怨你喘气。“桌子，别乱动。”一局接着一局，蜡烛油顺着你的脖子往下淌。",
+          "这副牌怎么玩，谁也不知道，他们就自己编。世界树算两分，战争神之枪通吃。他们还翻出了你满怀希望抽出来的那张牌，天亮前散局时，把它塞进你的衣领，权当小费。领头的女人路过时瞥了一眼牌，又瞥了一眼你，放声大笑。换作她来占，抽到的也会是这一张。",
+          "占星院里，雅内基纳尔穿着最体面的外套，拿着欢迎辞在等。四天后，坎佩兰一个人走着来了，开口要了把椅子。船已经向北开了。老人将在那边受审，他的孙女会学会怎么闭嘴，而伊修加德仍旧只会向天空打听龙的事，别的一概不问。在南部林区，采蘑菇的人发现了一块带着四条短腿的木板。再仔细一看，那几条腿居然有膝盖。"
+        ],
+        "title": "桌子，别乱动",
+        "reason": "蕾薇瓦被劫走，你被垫上木板当牌桌，一直用到天亮"
+      }
+    }
+  },
+  {
+    "battles": [136],
+    "note": "Heroic Reprise (dark knight quest) - the Gore Horde (Amalj'aa)",
+    "text": {
+      "en": {
+        "background": [
+          "It was to have been a quiet hour. Fray had asked you to Camp Drybone, to shut your eyes, hold out your hand and listen for the voice that comes from below. Then Isembard came running. The Amalj'aa had attacked a caravan and taken the pilgrims; the Brass Blades could spare nobody, the Immortal Flames could spare nobody, and how lucky that you should be here! Nobody asked whether you could be spared.",
+          "“There's no one else,” says Fray, in exactly his tone of voice. “There never is.” And you went, of course. Now you stand in the encampment of the Gore Horde in eastern Thanalan, and from the tents people are calling whom you have never met. The lancers have picked up their weapons. Bloodshower Atabb Chah has come out to see what all the shouting is about, and by his side, straining at its chain, sits a battle drake with an old boot in its mouth."
+        ],
+        "defeat": [
+          "The first you put down, and the second, and then they simply keep coming, and your arm does not. Atabb Chah makes a sign, and the chain is let go. The drake has been trained not to kill. It has been trained to bring. It seizes you by the pauldron, gallops three times round the camp in triumph, and lays you, slobbered from head to foot, at the thaumaturge's feet. Then it lies down, quivers, and looks at him hopefully.",
+          "He throws you. One has to say that he has a good arm. You sail over two tents, and it has you again before you have stopped rolling, and its tail knocks over the cooking pots for joy. Everyone wants a try. The lancers throw for distance, the young ones throw for height, and they have a name for you by now, a short one that you can call across a field. “Fetch!” You are brought back every single time. There is something almost comforting about that.",
+          "The pilgrims are led past to the fire, two by two. One of them, an old man, recognizes you and begins to pray aloud that the Warrior of Light may save him, and then watches the Warrior of Light come flying through the air and be laid in the dust in front of him, and stops in mid-sentence. When Ifrit breathes on them they are already quite empty. It hardly takes a moment.",
+          "In the evening the drake runs off with its favorite toy, as dogs will, all the way down the road to Camp Drybone, and scratches at the gate. Isembard looks through the slot. He sees you, and what is holding you, and you see him think about it. “We're fine!” he calls at last. “No need to linger on our account!” The slot closes. Beside you, quite softly, Fray's voice says that this is what it has been trying to tell you the whole time."
+        ],
+        "title": "Fetch!",
+        "reason": "The Amalj'aa threw you, and their battle drake brought you back every time"
+      },
+      "ja": {
+        "background": [
+          "静かなひとときになるはずだった。フレイに呼ばれてキャンプ・ドライボーンへ来て、目を閉じ、手を伸ばし、底から響く声に耳を澄ます。そこへイセムバードが駆け込んできた。アマルジャ族が隊列を襲い、巡礼たちをさらっていった。銅刃団は手が離せず、不滅隊も手が離せない。あなたがいてくれて、なんという幸運だろう。あなたの手が空いているかどうかは、誰も尋ねなかった。",
+          "「ほかに誰もいないんです、か」とフレイが口真似をする。「いたためしがないな」。それでも、もちろん来た。いま立っているのは、東ザナラーンにあるゴアホードの陣屋だ。会ったこともない人々が、天幕の中から助けを呼んでいる。槍兵たちが武器を取った。騒ぎは何事かと、血祭のアタブ・チャーが姿を見せる。その傍らで鎖をぴんと張っている戦闘用のドレイクは、古い長靴を咥えていた。"
+        ],
+        "defeat": [
+          "ひとり倒し、ふたり倒した。それから先も向こうは尽きず、尽きたのはあなたの腕だった。アタブ・チャーが合図し、鎖が解かれる。このドレイクは、殺すようには仕込まれていない。持ってくるように仕込まれている。肩当てを咥えると、得意満面で陣屋を三周し、頭から爪先まで涎まみれのあなたを呪術士の足元へそっと置いた。それから伏せて、尾の先を震わせ、期待に満ちた目で見上げる。",
+          "彼は投げた。いい肩をしている、とは認めざるをえない。天幕をふたつ越え、転がり終わらないうちにもう咥えられている。嬉しさのあまり振り回した尾が、煮炊きの鍋を薙ぎ倒した。誰もがやりたがる。槍兵は距離を競い、若い者は高さを競った。いつの間にか、遠くからでも呼びやすい短い名前までつけられている。「取ってこい！」何度投げても、必ず拾われて戻ってくる。それだけは、少し慰めになった。",
+          "巡礼たちは、ふたりずつ炎の前へ引かれていく。ひとりの老人があなたに気づき、どうか光の戦士様がお救いくださいますようにと声に出して祈り始めた。そこへその光の戦士が宙を飛んできて、目の前の砂に置かれる。祈りは途中で止まった。イフリートの息がかかったとき、彼らはもう空っぽだった。ほとんど手間はかからなかったという。",
+          "夕方、ドレイクはお気に入りの玩具を咥えて駆け出した。街道を下り、キャンプ・ドライボーンの門を前足で掻く。覗き窓からイセムバードの目が見えた。その目があなたを見て、あなたを咥えているものを見て、考えているのが分かる。「こちらは大丈夫です！」と彼は言った。「どうぞお構いなく！」窓が閉まった。すぐ隣で、フレイの声がひどく穏やかに言う。ずっと、これを教えようとしていたんだ、と。"
+        ],
+        "title": "取ってこい！",
+        "reason": "アマルジャ族に何度も投げられ、ドレイクが必ず拾って戻ってきた"
+      },
+      "de": {
+        "background": [
+          "Es hätte eine stille Stunde werden sollen. Fray hatte dich nach Camp Knochenbleich bestellt, um die Augen zu schließen, die Hand auszustrecken und auf die Stimme zu lauschen, die von unten kommt. Da kam Isembard gerannt. Die Amalj'aa hätten eine Karawane überfallen und die Pilger verschleppt, die Messingklingen könnten niemanden entbehren, die Legion könne niemanden entbehren, und welch ein Glück, dass du hier bist! Ob man dich entbehren kann, hat keiner gefragt.",
+          "„Es gibt sonst niemanden“, sagt Fray, genau in seinem Tonfall. „Es gibt nie jemanden.“ Und natürlich bist du gegangen. Nun stehst du im Lager der Bluthorde im Östlichen Thanalan, und aus den Zelten rufen Leute, denen du nie begegnet bist. Die Pikeniere haben zu den Waffen gegriffen. Atabb Chah Blutrausch ist herausgekommen, um nachzusehen, was das Geschrei soll, und neben ihm zerrt ein Kampfdrakon an der Kette, einen alten Stiefel im Maul."
+        ],
+        "defeat": [
+          "Den Ersten streckst du nieder und den Zweiten auch, und dann kommen einfach immer noch welche, nur dein Arm kommt nicht mehr mit. Atabb Chah gibt ein Zeichen, und die Kette fällt. Der Drakon ist nicht aufs Töten abgerichtet. Er ist aufs Bringen abgerichtet. Er packt dich an der Schulterplatte, galoppiert im Triumph dreimal um das Lager und legt dich, von Kopf bis Fuß vollgesabbert, dem Thaumaturgen vor die Füße. Dann duckt er sich, zittert und schaut hoffnungsvoll zu ihm auf.",
+          "Er wirft dich. Einen guten Wurfarm hat er, das muss man ihm lassen. Du segelst über zwei Zelte, und noch bevor du ausgerollt bist, hat der Drakon dich wieder, und sein Schwanz räumt vor Freude die Kochtöpfe ab. Jeder will einmal. Die Pikeniere werfen auf Weite, die Jungen auf Höhe, und einen Namen hast du inzwischen auch, einen kurzen, den man gut über ein Feld rufen kann. „Hol's!“ Du wirst jedes einzelne Mal zurückgebracht. Das hat beinahe etwas Tröstliches.",
+          "Zu zweit werden die Pilger an dir vorbei zum Feuer geführt. Ein alter Mann erkennt dich und fängt an, laut um Rettung zu beten, und dann sieht er, wie seine Rettung durch die Luft geflogen kommt und vor ihm in den Staub gelegt wird, und bricht mitten im Satz ab. Als Ifrit sie anhaucht, sind sie schon ganz leer. Es dauert kaum einen Augenblick.",
+          "Am Abend rennt der Drakon mit seinem Lieblingsspielzeug davon, die ganze Straße hinunter bis Camp Knochenbleich, und kratzt am Tor. Isembard schaut durch den Schlitz. Er sieht dich, er sieht, was dich im Maul hat, und du siehst ihn nachdenken. „Uns geht es gut!“, ruft er schließlich. „Unseretwegen musst du nicht bleiben!“ Der Schlitz geht zu. Und neben dir sagt Frays Stimme ganz leise, genau das habe sie dir die ganze Zeit beibringen wollen."
+        ],
+        "title": "Hol's!",
+        "reason": "Die Amalj'aa warfen dich, und ihr Drakon brachte dich immer zurück"
+      },
+      "fr": {
+        "background": [
+          "Ce devait être une heure tranquille. Fray vous avait donné rendez-vous au camp des Os desséchés pour fermer les yeux, tendre la main et guetter la voix qui monte d'en bas. Puis Isembard est arrivé en courant. Les Amalj'aa avaient attaqué un convoi et enlevé des pèlerins ; les lames de cuivre n'avaient personne, les Immortels n'avaient personne, et quelle chance que vous soyez là ! Nul n'a demandé si vous aviez mieux à faire.",
+          "« Il n'y a personne d'autre », dit Fray en l'imitant à s'y méprendre. « Il n'y a jamais personne d'autre. » Et vous avez accepté quand même, bien sûr. Vous voici dans le campement de la horde sanglante, dans le Thanalan oriental, et des tentes s'élèvent les appels de gens que vous n'avez jamais rencontrés. Les lanciers ont pris leurs armes. Atabb Chah le sanguinaire est sorti voir d'où venait ce vacarme, et à ses côtés, tirant sur sa chaîne, un draconide de combat tient dans sa gueule une vieille botte."
+        ],
+        "defeat": [
+          "Vous en couchez un, puis deux, puis ils continuent de venir, et c'est votre bras qui ne vient plus. Atabb Chah fait un signe, et la chaîne tombe. Le draconide n'est pas dressé à tuer. Il est dressé à rapporter. Il vous happe par l'épaulière, fait trois fois le tour du camp au galop, en triomphe, et vous dépose, avec de la bave de la tête aux pieds, devant l'occultiste. Puis il se couche, frémissant, et lève vers lui des yeux pleins d'espoir.",
+          "Il vous lance. Le bras est bon, il faut le reconnaître. Vous passez par-dessus deux tentes, l'animal vous a déjà repris avant que vous ayez fini de rouler, et sa queue renverse les marmites de bonheur. Chacun veut essayer. Les lanciers jouent la distance, les jeunes la hauteur, et vous avez maintenant un nom, un nom court, facile à crier à travers champs. « Va chercher ! » On vous rapporte à chaque fois. Il y a presque là quelque chose de réconfortant.",
+          "Les pèlerins défilent deux par deux vers le feu. L'un d'eux, un vieillard, vous reconnaît et se met à prier tout haut pour que le Guerrier de la Lumière le délivre ; puis il voit le Guerrier de la Lumière arriver par les airs et atterrir devant lui dans la poussière, et il s'arrête au milieu de sa phrase. Quand Ifrit souffle sur eux, ils sont déjà vides. Cela ne prend qu'un instant.",
+          "Le soir, le draconide s'échappe avec son jouet préféré, descend la route jusqu'au camp des Os desséchés et gratte à la porte. Isembard regarde par le judas. Il vous voit, il voit ce qui vous tient, et vous le voyez réfléchir. « Tout va bien ici ! finit-il par crier. Ne vous attardez pas pour nous ! » Le judas se referme. Et tout près de vous, très doucement, la voix de Fray dit que c'est exactement ce qu'elle essayait de vous apprendre depuis le début."
+        ],
+        "title": "Va chercher !",
+        "reason": "Les Amalj'aa vous ont lancé, et leur draconide vous a toujours rapporté"
+      },
+      "zh": {
+        "background": [
+          "本来该是一段清静的时光。弗雷约你到枯骨营地，闭上眼睛，伸出手，倾听从心底传来的声音。就在这时，伊桑巴德跑了过来。蜥蜴人袭击了商队，掳走了朝圣的人，铜刃团抽不出人手，恒辉队也抽不出人手，幸好有你在，真是谢天谢地！至于你抽不抽得出手，没有人问。",
+          "“再没有别人了。”弗雷学着他的腔调说，学得惟妙惟肖，“从来就没有过别人。”你当然还是去了。此刻你站在东萨纳兰血群的营地里，帐篷里有人在呼救，都是你素不相识的人。枪兵们已经抄起家伙。血祭师阿塔布·春走出来，想看看外头吵什么，他身边有头战斗火蛟，把链子绷得笔直，嘴里叼着一只旧靴子。"
+        ],
+        "defeat": [
+          "你放倒了一个，又放倒了一个，可他们还是源源不断地来，而你的胳膊跟不上了。阿塔布·春打了个手势，链子松开了。这头火蛟受的训练不是杀，是捡。它叼起你的肩甲，得意洋洋地绕着营地跑了三圈，把从头到脚沾满口水的你，轻轻放在了主人脚边。然后它趴下来，浑身发抖，满怀期待地抬头望着他。",
+          "他把你扔了出去。不得不说，臂力真好。你飞过了两顶帐篷，还没滚完，又被它叼住了，它高兴得尾巴乱甩，把煮饭的锅全扫翻了。人人都想试一把。枪兵们比谁扔得远，小崽子们比谁扔得高，你连名字都有了，短短的，隔着一片空地也好喊。“去，捡回来！”每一次，你都被捡了回来。这么一想，倒有几分安慰。",
+          "朝圣的人两个两个地被押往火堆。有个老人认出了你，大声祈祷光之战士来救他，随即便看见光之战士从天上飞过来，被放在了他面前的尘土里。祈祷停在了半句上。等伊弗利特朝他们吐息的时候，他们早已空空如也，没费多少工夫。",
+          "傍晚，火蛟叼着最心爱的玩具跑了，沿着大路一直跑到枯骨营地，拿爪子挠门。伊桑巴德从窥孔里往外瞧。他看见了你，也看见了叼着你的东西，你看得出他在掂量。“我们这儿都好！”他终于喊道，“不用为我们耽搁了！”窥孔关上了。就在你身旁，弗雷的声音轻轻地说，它一直想教会你的，就是这个。"
+        ],
+        "title": "去，捡回来！",
+        "reason": "蜥蜴人把你扔出去，他们的火蛟每一次都乐颠颠地叼了回来"
+      }
+    }
+  },
+  {
+    "battles": [128],
+    "note": "Securing the Locks (machinist quest) - Svara at Skyfire Locks",
+    "text": {
+      "en": {
+        "background": [
+          "The dragon Svara is leading her brood against Skyfire Locks, and for once House Haillenarte has not asked the Temple Knights for help. Stephanivien has talked his father into letting him try it his own way: a handful of commoners, trained at the Skysteel Manufactory, their firearms, and three great cannon of the Bertha type. Count Baurendouin gave his consent as one gives a child leave to keep a frog.",
+          "There has been unpleasantness beforehand. Strangers prowled round the workshop, rumors were spread about Rostnsthal, and what is worse, most of them turned out to be true. None of that matters now. Joye has loaded the gun in the northwest, you have the southern one. The wyverns and dragonflies come first, dozens of them, to swarm the cannon. Behind them, unhurried, over the white ridge, comes the one for whom the big shells have been saved."
+        ],
+        "defeat": [
+          "You have three cannon, and then two, and then you are running from one to the other with a shell in your arms like somebody who has been left holding the baby. The wyvern takes you from behind. You are still clinging to the southern gun when Svara lands, so gently that the snow hardly stirs, and she looks at the thing, and at you, and inquires of no one in particular whether this was the surprise.",
+          "Then she breathes. She does it slowly, as a glassblower does, walking round the carriage, and Big Bertha grows soft and bows her head. Bronze is patient stuff. It runs down over the wheels, the rammer and the shell crate, and over you, up to the armpits, and there it makes up its mind and sets. It is warm for a whole night. Her young ones come to sleep against it, and find your face, and lick it for the salt.",
+          "In the morning Lord Tedalgrinche rides out from House Dzemael to view the field. He has brought friends. He walks around the lump with his hands behind his back, as one does in galleries. “The Haillenarte school,” he says. “Late period.” One may touch it. One of the ladies hangs her gloves on your fingers while she writes down the joke. Joye, who has been digging since dawn, is told by a groom not to stand in the light.",
+          "It proves too heavy to move and too expensive to melt, so there it stays. Skyfire Locks is lost, the pass behind it soon after. Count Baurendouin signs the order to close the manufactory without sitting down. And he lets his son keep one thing, for the desk, so that he may remember: a small bronze drop that came off at the elbow, in which, if you hold it to the lamp, there is a bit of sleeve."
+        ],
+        "title": "Cast in Bronze",
+        "reason": "Svara melted the cannon over you, and nobles came to admire the piece"
+      },
+      "ja": {
+        "background": [
+          "竜スヴァラが一族を率いてアートボルグ砦群へ押し寄せてくる。アインハルト家は今度ばかりは神殿騎士団に助けを求めなかった。ステファニヴィアンが、自分のやり方で守らせてほしいと父を説き伏せたのだ。スカイスチール機工房で鍛えた平民が数人と、彼らの銃と、対竜カノン砲が三門。ボランドゥアン伯爵は、子供に蛙を飼わせてやるときの顔で許しを出した。",
+          "出陣の前から、嫌なことは続いていた。見知らぬ男たちが工房の周りをうろつき、ロスティンスタルの悪い噂が流され、しかも噂の大半は本当だった。だが、もうどうでもいい。北西の砲はジョイが装填を終え、南の砲はあなたが受け持つ。まずワイバーンとドラゴンフライが、砲を目がけて群れでやって来る。その後ろから急ぐでもなく、白い尾根を越えてくる一頭。大きな砲弾は、彼女のために取ってある。"
+        ],
+        "defeat": [
+          "砲は三門あった。それが二門になり、気づけばあなたは、押しつけられた赤ん坊のように砲弾を抱えて、一門からもう一門へと走っていた。背中からワイバーンが来る。南の砲にしがみついたところへ、スヴァラが降り立った。雪も舞わないほど、そっと。彼女は砲を眺め、あなたを眺め、誰にともなく尋ねた。とっておきというのは、これのことか、と。",
+          "それから息を吐いた。硝子職人のようにゆっくりと、砲架の周りを歩きながら。大砲は柔らかくなり、お辞儀をするように頭を垂れる。青銅は気の長い金属だ。車輪を伝い、込め矢と弾薬箱を伝い、あなたの脇の下まで流れてきて、そこで心を決め、固まった。一晩じゅう温かかった。幼い竜たちが寄り添って眠りに来て、あなたの顔を見つけ、塩気があるので舐めていった。",
+          "翌朝、ゼーメル家のテダルグランシュ卿が、友人たちを連れて戦場の見物にやって来た。画廊でするように手を後ろに組み、塊の周りをひと回りする。「アインハルト派だな」と彼は言った。「末期の作だ」。お手を触れてもよいらしい。貴婦人のひとりは、その冗談を書き留める間、手袋をあなたの指に掛けておいた。夜明けから雪を掘り続けていたジョイは、馬丁に、そこに立つと光が遮られると叱られた。",
+          "動かすには重すぎ、溶かすには高くつくので、いまもそこにある。アートボルグ砦群は落ち、その奥の峠もほどなく落ちた。ボランドゥアン伯爵は、腰も下ろさずに工房の閉鎖に署名する。忘れぬようにと、息子が机に置くのを許されたものがひとつだけあった。肘のあたりから取れた、小さな青銅の雫だ。灯りに透かすと、中に袖の切れ端が見える。"
+        ],
+        "title": "青銅製、作者スヴァラ",
+        "reason": "溶けた大砲に脇まで埋まって固まり、貴族の鑑賞に供された"
+      },
+      "de": {
+        "background": [
+          "Die Drachin Svara führt ihre Brut gegen die Himmelswehr, und ausnahmsweise hat das Haus Haillenarte nicht die Tempelritter zu Hilfe gerufen. Stephanivien hat seinem Vater abgerungen, es auf seine Weise versuchen zu dürfen: mit einer Handvoll einfacher Leute aus der Himmelsstahl-Werkstätte, ihren Feuerwaffen und drei großen Drachenhaubitzen. Graf Baurendouin erteilte die Erlaubnis wie jemand, der einem Kind gestattet, einen Frosch zu behalten.",
+          "Ärger gab es schon vorher. Fremde schlichen um die Werkstätte, über Rostnsthal wurden Gerüchte gestreut, und schlimmer noch, die meisten davon stimmten. Das alles zählt jetzt nicht. Joye hat das Geschütz im Nordwesten geladen, du hast das im Süden. Zuerst kommen die Wyvern und Drachyceren, Dutzende, um über die Haubitzen herzufallen. Dahinter kommt ohne jede Eile über den weißen Kamm die eine, für die man die großen Granaten aufgespart hat."
+        ],
+        "defeat": [
+          "Ihr habt drei Haubitzen, dann zwei, und dann läufst du mit einer Granate im Arm von einer zur anderen wie jemand, dem man ein fremdes Kind in die Hand gedrückt hat. Der Wyvern erwischt dich von hinten. Du klammerst dich noch an das südliche Geschütz, als Svara landet, so sacht, dass der Schnee kaum aufstäubt. Sie betrachtet erst das Ding, dann dich, und fragt niemand Bestimmten, ob das jetzt die Überraschung gewesen sei.",
+          "Dann haucht sie. Sie tut es langsam wie ein Glasbläser und geht dabei um die Lafette herum, und die Haubitze wird weich und senkt den Kopf. Bronze hat Geduld. Sie läuft über die Räder, den Ladestock und die Granatenkiste und über dich, bis unter die Achseln, und dort besinnt sie sich und wird fest. Eine ganze Nacht lang bleibt sie warm. Die Jungen kommen und schlafen daran, entdecken dein Gesicht und lecken es ab, des Salzes wegen.",
+          "Am Morgen reitet Tedalgrinche aus dem Hause Dzemael heraus, um das Schlachtfeld zu besichtigen. Er hat Freunde mitgebracht. Die Hände auf dem Rücken, wie man es in Galerien tut, geht er um den Klumpen herum. „Haillenarte-Schule“, sagt er. „Spätwerk.“ Anfassen ist gestattet. Eine Dame hängt ihre Handschuhe an deine Finger, während sie sich den Scherz notiert. Joye, die seit dem Morgengrauen gräbt, wird von einem Stallknecht ermahnt, nicht im Licht zu stehen.",
+          "Zum Fortschaffen ist es zu schwer und zum Einschmelzen zu teuer, also bleibt es dort. Die Himmelswehr ist verloren und bald auch der Pass dahinter. Graf Baurendouin unterschreibt die Schließung der Werkstätte im Stehen. Eines darf sein Sohn behalten, für den Schreibtisch, damit er sich erinnert: einen kleinen Bronzetropfen, der am Ellbogen abgebrochen ist. Hält man ihn gegen die Lampe, sieht man darin ein Stück Ärmel."
+        ],
+        "title": "In Bronze gegossen",
+        "reason": "Svara schmolz die Haubitze über dir, und der Adel kam zur Besichtigung"
+      },
+      "fr": {
+        "background": [
+          "La dragonne Svara mène sa nichée contre les Cadenas, et pour une fois, la maison Haillenarte n'a pas appelé les templiers au secours. Stephanivien a obtenu de son père de s'y prendre à sa façon : une poignée de roturiers formés à la manufacture de Cielacier, leurs armes à feu et trois gros canons anti-dragon. Le comte Baurendouin a donné sa permission comme on laisse un enfant garder une grenouille.",
+          "Il y a eu des désagréments avant l'heure. Des inconnus rôdaient autour de l'atelier, des rumeurs couraient sur Rostnsthal, et pire encore, la plupart étaient vraies. Tout cela n'importe plus. Joye a chargé la pièce du nord-ouest, vous tenez celle du sud. D'abord arrivent les wyvernes et les draguêpes, par dizaines, pour submerger les canons. Derrière, sans se presser, par-dessus la crête blanche, vient celle à qui l'on a réservé les gros obus."
+        ],
+        "defeat": [
+          "Vous avez trois canons, puis deux, puis vous courez de l'un à l'autre avec un obus dans les bras, comme quelqu'un à qui l'on aurait confié un nourrisson. La wyverne vous prend par-derrière. Vous vous cramponnez encore à la pièce du sud quand Svara se pose, si délicatement que la neige s'envole à peine. Elle regarde l'engin, vous regarde, et demande à la cantonade si c'était cela, la surprise.",
+          "Puis elle souffle. Elle le fait lentement, en verrier, tout en contournant l'affût, et le canon mollit et baisse la tête. Le bronze est un métal patient. Il coule le long des roues, du refouloir et de la caisse d'obus, il coule sur vous jusqu'aux aisselles, et là, il prend sa décision et durcit. Il reste tiède toute une nuit. Les petits viennent dormir contre lui, découvrent votre visage et le lèchent, à cause du sel.",
+          "Au matin, le seigneur Tedalgrinche, de la maison Dzemael, vient à cheval visiter le champ de bataille. Il a amené des amis. Il fait le tour du bloc, les mains derrière le dos, comme on fait dans les galeries. « École Haillenarte, dit-il. Période tardive. » Il est permis de toucher. Une dame accroche ses gants à vos doigts le temps de noter le bon mot. Joye, qui creuse depuis l'aube, se fait prier par un palefrenier de ne pas se tenir dans la lumière.",
+          "L'ensemble étant trop lourd à déplacer et trop cher à fondre, il est resté sur place. Les Cadenas sont perdus, et bientôt le col qu'ils gardaient. Le comte Baurendouin signe la fermeture de la manufacture sans même s'asseoir. Il laisse à son fils une seule chose, pour son bureau, afin qu'il se souvienne : une petite goutte de bronze, détachée à hauteur du coude. Si on la tient devant la lampe, on y voit un bout de manche."
+        ],
+        "title": "Un bronze signé Svara",
+        "reason": "Svara a fondu le canon sur vous, et les nobles sont venus admirer"
+      },
+      "zh": {
+        "background": [
+          "巨龙斯瓦拉正率领族群扑向天火要塞群，而艾因哈特家这一回没有向神殿骑士团求援。斯特凡尼维安说服了父亲，让他用自己的办法试一次：几个在天钢机工房练出来的平民，他们的火枪，再加上三门对龙加农炮。博朗杜安伯爵点头时的那副神情，就像答应孩子养一只青蛙。",
+          "开战前就有不少不痛快的事。有陌生人在工房周围转悠，有人到处散布罗斯特恩斯塔尔的坏话，更糟的是，那些坏话大半是真的。不过现在都顾不上了。西北那门炮，乔伊已经装填完毕；南边这门归你。先来的是双足飞龙和蜻蜓飞蜥，几十只一拥而上，直扑大炮。而在它们后面，不慌不忙越过白色山脊的那一头，才是大号炮弹真正要招待的对象。"
+        ],
+        "defeat": [
+          "本来有三门炮，后来剩两门，再后来你抱着一枚炮弹在两门炮之间来回跑，活像被人硬塞了个孩子抱着。双足飞龙从背后扑倒了你。你还死死抱着南边那门炮时，斯瓦拉落了下来，轻得连雪都没扬起多少。她看看那东西，又看看你，也不知是在问谁：所谓的惊喜，就是这个？",
+          "然后她开始吐息。她吐得很慢，像吹玻璃的匠人，一边绕着炮架走，一边吹，大炮便软了下来，垂下了头。青铜是很有耐心的。它淌过车轮，淌过推弹杆和弹药箱，也淌过你，一直淌到腋下，在那儿拿定了主意，凝住了。它暖了整整一夜。小龙们跑来挨着它睡觉，发现了你的脸，因为有咸味，便舔了又舔。",
+          "第二天早晨，泽梅尔家的提达尔格兰什骑马来参观战场，还带了几位朋友。他背着手，像逛画廊一样绕着那一大块转了一圈。“艾因哈特派，”他说，“晚期作品。”可以用手摸。有位女士要记下这句俏皮话，便把手套暂时挂在了你的手指上。从天亮就一直在挖雪的乔伊，被马夫数落了一句：别站在那儿挡光。",
+          "搬走嫌太重，熔掉又嫌太贵，所以它就一直留在那儿。天火要塞群丢了，后面的山口不久也丢了。博朗杜安伯爵连坐都没坐下，便签了关闭工房的命令。他只准儿子留一样东西放在书桌上，好长长记性：从胳膊肘那儿断下来的一小滴青铜。拿到灯前照一照，能看见里头有一小截袖子。"
+        ],
+        "title": "青铜雕塑，晚期作品",
+        "reason": "斯瓦拉把大炮熔了浇在你身上，贵族们第二天便来参观"
+      }
+    }
+  },
+  {
+    "battles": [144],
+    "note": "Slings and Arrows (astrologian quest) - pirates at Limsa Lominsa, Leveva and Quimperain",
+    "text": {
+      "en": {
+        "background": [
+          "Leveva wished to open the next gate of heaven under the sky of Limsa Lominsa, above the sea. But first she wished to look around, and Quimperain lost sight of her at a fish stall. Since then you have been searching the city, and you have found her three times. The first had a beard coming through. The second swore like a bosun. They were pirates in white robes and straw-colored wigs, sent out to keep you busy while others hunted for the real one.",
+          "The real one was standing at Anchor Yard among the false ones, with perfect composure, and was mistaken by them for a colleague. Now the masquerade is over. Round about the crates the Serpent Reavers have shut the circle, and their captain, whom you seem to have met somewhere before, names her terms: the lady shall be tied and gagged, and her friends shall be left lying in the gutter. It is past midnight. The last watch went by a while ago."
+        ],
+        "defeat": [
+          "You count on help arriving. It is the sort of night for it. You hold out with your back to a stack of barrels, and listen for boots on the stairs, and what comes down the stairs is eight more pirates. The tail trips you, the claw gets hold of your weapon, the fang and the fin take one arm each. By the time the first window opens above the yard, Leveva is in a sack and the sack is in a boat.",
+          "They have one costume left over. It would be a shame to waste it, and the watch may still come by and count. So over your armor goes the white robe, on your head the straw-colored wig, a little crooked, and in your arms they place a star globe made of a fishing float and two barrel hoops. “Milady,” says the claw, and curtsies. “Yer carriage.” It is a herring barrel. They put you in it up to the neck and give it a kick.",
+          "Limsa Lominsa consists of stairs. You take every one of them, from the upper decks to the fish market, and at each landing people jump aside, and the wig goes round and round, and you can be heard from quite a distance on account of the hoops. At Hawkers' Round a crowd has already gathered at the bottom. “There's another one!” somebody yells. “That's the fourth Leveva tonight!” They set you on your feet, and you fall over, and they set you up again.",
+          "And so when Commodore Reyner comes running at last, you are the one who gets arrested. Impersonating a foreign scholar, disturbing the peace, damage to a herring stall. By the time Quimperain has found a voice with which to explain, the sail is below the horizon. Jannequinard never hears another word about the six gates. At carnival that year, half the town goes as Leveva. The prize is awarded to somebody in a barrel."
+        ],
+        "title": "The Fourth Leveva",
+        "reason": "The pirates gave you a wig and rolled you down Limsa in a herring barrel"
+      },
+      "ja": {
+        "background": [
+          "次の天の門を開くなら、海の上に広がるリムサ・ロミンサの空の下がいい、とレヴェヴァは言った。けれどその前に少し見物をしたいとも言い、カンプランは魚屋の前で主人を見失った。以来、あなたは街じゅうを捜し、すでに三度も見つけている。ひとり目は髭が生えかけていた。ふたり目は甲板長のような口の利き方をした。白い衣と藁色の鬘をつけた海賊たちが、時間稼ぎに放たれていたのだ。その間に、別の者たちが本物を追っていた。",
+          "本物は、アンカーヤードで偽者たちの間に平然と立っていて、仲間だと思われていた。仮装大会はそこで終わりだ。積み荷の周りで、海賊どもの輪が閉じる。どこかで会った覚えのある女頭目が、条件を告げた。お嬢様は縛って猿轡を噛ませて連れていく。お供の衆は溝に転がしておく。真夜中は過ぎた。夜回りが通ったのは、もうずいぶん前のことだ。"
+        ],
+        "defeat": [
+          "助けが来ると踏んでいた。そういう夜というものがある。樽の山を背にして持ちこたえ、階段を駆け下りてくる靴音に耳を澄ませた。下りてきたのは、海賊がさらに八人だった。「尾」に足を払われ、「爪」に武器を奪われ、「牙」と「鰭」に腕を一本ずつ押さえられる。波止場を見下ろす窓がようやくひとつ開いたとき、レヴェヴァはもう袋の中で、袋は小舟の中だった。",
+          "衣装が一着余っている。使わないのは惜しいし、夜回りが来て人数を数えるかもしれない。そこで鎧の上から白い衣を着せられ、藁色の鬘を少し斜めに載せられ、漁の浮きと樽のたがで拵えた天球儀を腕に抱かされた。「お嬢様」と「爪」が膝を折ってお辞儀をする。「お車でございます」。鰊の樽だった。首まで詰め込まれ、ひと蹴りされる。",
+          "リムサ・ロミンサは階段でできた街だ。あなたはそのすべてを、上甲板から魚市場まで、一段も飛ばさずに下りた。踊り場ごとに人が飛び退き、鬘がくるくると回り、たがのせいで、ずいぶん遠くからでもよく聞こえる。国際街広場の下では、もう人だかりができていた。「またいたぞ！」と誰かが叫ぶ。「今夜四人目のレヴェヴァだ！」立たせてもらっては倒れ、また立たせてもらった。",
+          "だから、ようやくレイナー提督が駆けつけたとき、捕まったのはあなたのほうだった。外国の学者へのなりすまし、騒乱、鰊の屋台の損壊。カンプランが事情を説明できるだけの声を取り戻した頃には、帆は水平線の下に沈んでいた。占星院のジャンヌキナルのもとに、六つの門の話が届くことは二度とない。その年の仮装祭りでは、街の半分がレヴェヴァの格好をした。一等賞は、樽に入った誰かがさらっていった。"
+        ],
+        "title": "四人目のレヴェヴァ",
+        "reason": "海賊に鬘を被せられ、鰊の樽でリムサの階段を転がり落ちた"
+      },
+      "de": {
+        "background": [
+          "Das nächste Himmelstor wollte Leveva unter dem Himmel von Limsa Lominsa öffnen, hoch über dem Meer. Vorher aber wollte sie sich umsehen, und vor einem Fischstand verlor Quimperain sie aus den Augen. Seitdem durchsuchst du die Stadt und hast sie schon dreimal gefunden. Der Ersten wuchs ein Bart. Die Zweite fluchte wie ein Bootsmann. Es waren Piraten in weißen Roben und strohblonden Perücken, ausgeschickt, um dich zu beschäftigen, während andere nach der Echten jagten.",
+          "Die Echte stand am Ankerplatz seelenruhig zwischen den Falschen und wurde von ihnen für eine Kollegin gehalten. Nun ist der Maskenball vorbei. Rings um die Kisten haben die Plünderschlangen den Kreis geschlossen, und ihre Anführerin, die du irgendwoher zu kennen glaubst, nennt ihre Bedingungen: Die Dame wird gefesselt und geknebelt, die Freunde bleiben in der Gosse liegen. Mitternacht ist vorbei. Die letzte Streife kam schon vor einer ganzen Weile durch."
+        ],
+        "defeat": [
+          "Du rechnest damit, dass Hilfe kommt. Es ist genau so eine Nacht. Du hältst mit dem Rücken zu einem Fässerstapel aus und lauschst auf Stiefel auf der Treppe, und was die Treppe herunterkommt, sind acht weitere Piraten. Der „Schwanz“ stellt dir ein Bein, die „Klaue“ schnappt sich deine Waffe, „Fang“ und „Flosse“ nehmen je einen Arm. Als über dem Platz das erste Fenster aufgeht, steckt Leveva in einem Sack, und der Sack liegt in einem Boot.",
+          "Ein Kostüm ist noch übrig. Es wäre schade darum, und vielleicht kommt ja die Streife und zählt nach. Also ziehen sie dir die weiße Robe über die Rüstung, setzen dir die strohblonde Perücke auf, ein wenig schief, und legen dir einen Sternenglobus in den Arm, gebastelt aus einer Netzboje und zwei Fassreifen. „Gnädigste“, sagt die Klaue und knickst. „Ihr Wagen.“ Es ist ein Heringsfass. Sie stecken dich bis zum Hals hinein und geben ihm einen Tritt.",
+          "Limsa Lominsa besteht aus Treppen. Du nimmst sie alle, von den oberen Decks bis zum Fischmarkt, auf jedem Absatz springen Leute zur Seite, die Perücke dreht und dreht sich, und der Reifen wegen hört man dich schon von Weitem. Unten am Kaufmannsplatz hat sich bereits eine Menge versammelt. „Da ist noch eine!“, brüllt jemand. „Die vierte Leveva heute Nacht!“ Sie stellen dich auf die Füße, du fällst um, und sie stellen dich wieder hin.",
+          "Und als endlich Kommodore Reyner angerannt kommt, wirst folglich du verhaftet. Amtsanmaßung als fremde Gelehrte, Ruhestörung, Sachschaden an einem Heringsstand. Bis Quimperain wieder genug Stimme hat, um die Sache zu erklären, ist das Segel hinter dem Horizont. Von den sechs Toren hört Jannequinard nie wieder ein Wort. Im Karneval geht in diesem Jahr die halbe Stadt als Leveva. Den ersten Preis gewinnt jemand im Fass."
+        ],
+        "title": "Die vierte Leveva",
+        "reason": "Mit Perücke im Heringsfass rolltest du Limsas Treppen hinunter"
+      },
+      "fr": {
+        "background": [
+          "Leveva souhaitait ouvrir la prochaine porte du firmament sous le ciel de Limsa Lominsa, au-dessus de la mer. Mais elle voulait d'abord visiter un peu, et Quimperain l'a perdue de vue devant un étal de poissons. Depuis, vous fouillez la ville, et vous l'avez déjà trouvée trois fois. La première avait la barbe qui repoussait. La deuxième jurait comme un maître d'équipage. C'étaient des pirates en robe blanche et perruque couleur paille, chargés de vous occuper pendant que d'autres traquaient la vraie.",
+          "La vraie se tenait à l'Ancrage, parmi les fausses, d'un calme parfait, et elles la prenaient pour une collègue. La mascarade est finie à présent. Autour des caisses, les pirates du serpent ont refermé le cercle, et leur capitaine, une femme que vous avez déjà vue quelque part, annonce ses conditions : la demoiselle partira ficelée et bâillonnée, ses amis resteront dans le caniveau. Il est minuit passé. La dernière ronde est loin."
+        ],
+        "defeat": [
+          "Vous comptez sur du renfort. C'est une nuit à cela. Dos à une pile de tonneaux, vous tenez bon en guettant des bottes dans l'escalier, et ce qui descend l'escalier, ce sont huit pirates de plus. La « queue » vous fait trébucher, la « griffe » s'empare de votre arme, le « croc » et la « nageoire » prennent chacun un bras. Quand la première fenêtre s'ouvre au-dessus de la place, Leveva est dans un sac, et le sac dans une barque.",
+          "Il reste un costume. Ce serait dommage de le perdre, et la ronde pourrait repasser et compter. On enfile donc la robe blanche par-dessus votre armure, on vous coiffe de la perruque paille, un peu de travers, et l'on vous met dans les bras un planisphère fait d'un flotteur de filet et de deux cerceaux de barrique. « Milady, dit la griffe avec une révérence, votre carrosse. » C'est un tonneau de harengs. On vous y enfonce jusqu'au cou et l'on donne un coup de pied.",
+          "Limsa Lominsa est faite d'escaliers. Vous les prenez tous, du Tillac au marché aux poissons ; à chaque palier, les gens sautent de côté, la perruque tourne, tourne, et les cerceaux vous annoncent de très loin. Au bas de la place des Camelots, un attroupement s'est déjà formé. « En voilà encore une ! braille quelqu'un. C'est la quatrième Leveva de la nuit ! » On vous remet debout, vous tombez, on vous remet debout.",
+          "Aussi, quand le commodore Reyner accourt enfin, c'est vous que l'on arrête. Usurpation d'identité savante, tapage nocturne, dégradation d'un étal de harengs. Le temps que Quimperain retrouve assez de voix pour s'expliquer, la voile a passé l'horizon. Jannequinard n'entendra plus jamais parler des six portes. Au carnaval, cette année-là, la moitié de la ville se déguise en Leveva. Le premier prix revient à quelqu'un dans un tonneau."
+        ],
+        "title": "La quatrième Leveva",
+        "reason": "Une perruque, un tonneau de harengs, et tous les escaliers de Limsa"
+      },
+      "zh": {
+        "background": [
+          "蕾薇瓦想在利姆萨·罗敏萨的天空下，在大海之上，打开下一道天界之门。不过在那之前，她还想四处逛逛，于是坎佩兰在一个鱼摊前把她跟丢了。从那时起你找遍全城，已经找到她三回了。第一个正冒着胡茬，第二个骂起人来像个水手长。那都是穿白袍、戴稻草色假发的海盗，派出来拖住你们，好让另外一拨人去追真正的她。",
+          "真正的她就站在锚场，混在一群冒牌货中间，神色自若，被他们当成了自己人。现在，化装舞会结束了。货箱四周，海盗们合拢了包围圈。那个你总觉得在哪儿见过的女头目开出了条件：小姐要绑起来，堵上嘴带走，至于她的朋友们，就留在阴沟里。午夜已过，上一班巡逻早就走远了。"
+        ],
+        "defeat": [
+          "你指望会有人来救，今晚正是那种该有人来救的夜晚。你背靠着一堆木桶苦撑，竖着耳朵等楼梯上响起靴子声，结果从楼梯上下来的，是另外八个海盗。“尾”绊倒了你，“爪”夺了你的武器，“牙”和“鳍”一人按住一条胳膊。等锚场上头第一扇窗户打开时，蕾薇瓦已经进了麻袋，麻袋已经上了小船。",
+          "戏服还多出来一套。扔了可惜，再说万一巡逻的回来点人头呢。于是他们在你的铠甲外面套上白袍，头上扣一顶稻草色的假发，戴得有点歪，又往你怀里塞了个星球仪，是用渔网浮子和两道桶箍做的。“小姐，”“爪”屈膝行了个礼，“您的马车到了。”那是一只腌鲱鱼的桶。他们把你塞进去，只露个脑袋，然后抬腿就是一脚。",
+          "利姆萨·罗敏萨是一座楼梯之城。你一级也没落下，从上层甲板一直滚到鱼市，每到一处平台，人们就往两边跳开，假发一圈一圈地转，因为有那两道桶箍，老远就听得见你来了。到了国际广场，底下已经围了一大群人。“又来一个！”有人喊，“这是今晚的第四个蕾薇瓦了！”他们把你扶起来，你倒下去，他们再扶起来。",
+          "所以等雷纳终于带人赶到的时候，被抓走的是你。冒充外国学者，扰乱治安，毁坏鲱鱼摊一处。坎佩兰好不容易缓过气来能解释了，那片帆早已没入了海平线。占星院的雅内基纳尔，再也没听到过六道门的消息。那一年的化装节上，半座城的人都扮成了蕾薇瓦。头奖颁给了一个坐在桶里的人。"
+        ],
+        "title": "今晚第四个蕾薇瓦",
+        "reason": "海盗给你戴上假发，塞进鲱鱼桶，从利姆萨的楼梯顶上踹了下去"
+      }
+    }
+  }
+]

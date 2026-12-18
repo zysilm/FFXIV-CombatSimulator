@@ -1,0 +1,682 @@
+[
+  {
+    "battles": [
+      2147549218
+    ],
+    "note": "Warrior of Light; the Vault, the first sanctum; Ser Adelphel of the Heavens' Ward",
+    "text": {
+      "en": {
+        "title": "The Signed Confession",
+        "reason": "Ser Adelphel moved your hand to sign a heretic’s confession",
+        "background": [
+          "You are the Warrior of Light, and many in Ishgard now follow you. Archbishop Thordan rules Ishgard from the Vault, its great church, and he has lied to his people for a thousand years about the war with the dragons. Now he is planning something worse. You storm the Vault to stop him. In the first sanctum, Ser Adelphel, one of his twelve holy knights, stands in your way. If you lose, the archbishop goes on unchecked."
+        ],
+        "defeat": [
+          "Ser Adelphel's sword shines with holy light. He strikes, steps aside and strikes again. A pillar of light falls on you and burns your skin. His blade knocks your weapon away, and the next blow drops you to the marble floor.",
+          "He kneels beside you and lays a sheet of paper on the floor in front of your face. It is already written. “I, the one they call the Warrior of Light, confess that I am a heretic,” it says. “I confess that I serve the dragons. I ask the church for its mercy.” A priest brings him a pen and an inkwell.",
+          "Ser Adelphel puts the pen into your hand. Your fingers will not close. He closes them around the pen with his own gauntlet and holds them there. “Sign,” he says. You pull your hand away. He takes it again and presses it to the paper. He moves your hand himself, letter by letter, and writes your name at the bottom. Then he holds up the paper so that the priests can see it. “She has confessed,” he says. The priests nod. He gives the paper to one of them to read aloud in the city. Then he leaves you on the floor and goes back to his post."
+        ]
+      },
+      "ja": {
+        "title": "署名した自白書",
+        "reason": "アデルフェルはあなたの手をにぎり、自分は異端者だという自白書に署名させた",
+        "background": [
+          "あなたは光の戦士だ。今ではイシュガルドの多くの人があなたについてくる。教皇トールダンは大聖堂のあるイシュガルド教皇庁から国を治めている。彼は竜との戦いについて、千年も民にうそをついてきた。そして今、もっと悪いことをたくらんでいる。あなたは彼を止めるため、教皇庁に攻めこむ。最初の聖堂で、教皇の十二人の聖騎士の一人、アデルフェルが立ちふさがる。負ければ、教皇を止める者はいなくなる。"
+        ],
+        "defeat": [
+          "アデルフェルの剣は聖なる光で輝いている。彼は打ちこみ、横にかわし、また打ちこむ。光の柱があなたの上に落ち、肌を焼く。彼の刃があなたの武器をはじき飛ばし、次の一撃であなたは大理石の床に倒れる。",
+          "彼はあなたのそばにひざをつき、あなたの顔の前の床に一枚の紙を置く。文はもう書いてある。「光の戦士と呼ばれる私は、自分が異端者であることを認めます。私は竜に仕えていることを認めます。教会の慈悲を願います」。司祭がペンとインクつぼを持ってくる。",
+          "アデルフェルはペンをあなたの手に持たせる。指がにぎれない。彼は手甲で、あなたの指をペンのまわりに閉じさせ、そのまま押さえる。「署名しろ」。あなたは手を引く。彼はまたその手を取り、紙に押しつける。そして自分であなたの手を動かし、一字ずつ、下のほうにあなたの名前を書く。それから紙をかかげ、司祭たちに見せる。「この者は自白した」。司祭たちがうなずく。彼は紙を一人の司祭にわたし、街で読み上げるように言う。それからあなたを床に残し、自分の持ち場へ戻っていく。"
+        ]
+      },
+      "de": {
+        "title": "Das Geständnis",
+        "reason": "Adelphel führte deine Hand und ließ dich gestehen, eine Ketzerin zu sein",
+        "background": [
+          "Du bist die Kriegerin des Lichts, und viele in Ishgard folgen dir jetzt. Erzbischof Thordan regiert Ishgard von der Erzbasilika aus, seiner großen Kirche, und er hat sein Volk tausend Jahre lang über den Krieg mit den Drachen belogen. Nun plant er etwas Schlimmeres. Du stürmst die Erzbasilika, um ihn aufzuhalten. Im ersten Heiligtum stellt sich dir Adelphel in den Weg, einer seiner zwölf heiligen Ritter. Wenn du verlierst, hält niemand den Erzbischof auf."
+        ],
+        "defeat": [
+          "Adelphels Schwert leuchtet in heiligem Licht. Er schlägt, tritt zur Seite und schlägt wieder. Eine Säule aus Licht fällt auf dich und verbrennt deine Haut. Seine Klinge schlägt dir die Waffe aus der Hand, und der nächste Hieb wirft dich auf den Marmorboden.",
+          "Er kniet sich neben dich und legt ein Blatt Papier vor dein Gesicht. Es ist schon beschrieben. „Ich, die man die Kriegerin des Lichts nennt, gestehe, dass ich eine Ketzerin bin“, steht darauf. „Ich gestehe, dass ich den Drachen diene. Ich bitte die Kirche um Gnade.“ Ein Priester bringt ihm Feder und Tintenfass.",
+          "Adelphel steckt dir die Feder in die Hand. Deine Finger schließen sich nicht. Er schließt sie mit seinem Panzerhandschuh um die Feder und hält sie fest. „Unterschreib“, sagt er. Du ziehst die Hand weg. Er nimmt sie wieder und drückt sie auf das Papier. Er bewegt deine Hand selbst, Buchstabe für Buchstabe, und schreibt deinen Namen unten hin. Dann hält er das Blatt hoch, damit die Priester es sehen. „Sie hat gestanden“, sagt er. Die Priester nicken. Er gibt das Blatt einem von ihnen, damit er es in der Stadt vorliest. Dann lässt er dich auf dem Boden liegen und kehrt auf seinen Posten zurück."
+        ]
+      },
+      "fr": {
+        "title": "La confession signée",
+        "reason": "Sire Adelphel vous a tenu la main pour signer que vous étiez une hérétique",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et beaucoup à Ishgard vous suivent maintenant. L’archevêque Thordan gouverne Ishgard depuis la Voûte, sa grande église, et il ment à son peuple depuis mille ans sur la guerre contre les dragons. Maintenant, il prépare quelque chose de pire. Vous attaquez la Voûte pour l’arrêter. Dans le premier sanctuaire, sire Adelphel, l’un de ses douze chevaliers saints, vous barre la route. Si vous perdez, rien n’arrêtera l’archevêque."
+        ],
+        "defeat": [
+          "L’épée de sire Adelphel brille d’une lumière sainte. Il frappe, fait un pas de côté et frappe encore. Une colonne de lumière tombe sur vous et vous brûle la peau. Sa lame fait sauter votre arme, et le coup suivant vous jette sur le sol de marbre.",
+          "Il s’agenouille près de vous et pose une feuille de papier devant votre visage. Elle est déjà écrite. « Moi, celle qu’on appelle la Guerrière de la Lumière, j’avoue que je suis une hérétique, dit le texte. J’avoue que je sers les dragons. Je demande la pitié de l’Église. » Un prêtre lui apporte une plume et un encrier.",
+          "Sire Adelphel met la plume dans votre main. Vos doigts ne se ferment pas. Il les referme sur la plume avec son gantelet et les tient. « Signe », dit-il. Vous retirez votre main. Il la reprend et l’appuie sur le papier. Il bouge votre main lui-même, lettre par lettre, et écrit votre nom en bas. Puis il lève la feuille pour que les prêtres la voient. « Elle a avoué », dit-il. Les prêtres hochent la tête. Il donne la feuille à l’un d’eux pour qu’il la lise à voix haute dans la ville. Puis il vous laisse sur le sol et retourne à son poste."
+        ]
+      },
+      "zh": {
+        "title": "签了名的供词",
+        "reason": "阿代尔斐尔抓着你的手，让你在承认自己是异端的供词上签了名",
+        "background": [
+          "你是光之战士，现在伊修加德有很多人跟着你。教皇托尔丹在伊修加德教皇厅统治着这个国家。关于和龙的战争，他骗了人民一千年。现在他又在谋划更坏的事。你攻进教皇厅去阻止他。在第一座圣堂里，他的十二名圣骑士之一，圣骑士阿代尔斐尔，挡住了你的路。你要是输了，就没有人能阻止教皇了。"
+        ],
+        "defeat": [
+          "阿代尔斐尔的剑闪着神圣的光。他砍一剑，闪到一边，再砍一剑。一道光柱落在你身上，烧痛了你的皮肤。他的剑把你的武器打飞了，下一剑把你打倒在大理石地板上。",
+          "他在你身边跪下，在你脸前的地板上放了一张纸。上面已经写好了字：“我，被称为光之战士的人，承认我是异端。我承认我侍奉龙。我请求教会的宽恕。”一个神父给他送来一支笔和一瓶墨水。",
+          "阿代尔斐尔把笔放进你手里。你的手指握不住。他用铁手套把你的手指合在笔上，按住不放。“签名。”他说。你把手抽了回来。他又抓起你的手，按在纸上，自己动着你的手，一个字一个字地在下面写上了你的名字。然后他举起那张纸给神父们看。“她招供了。”他说。神父们点点头。他把纸交给其中一个神父，让他拿到城里去大声念。然后他把你留在地板上，回到了自己的岗位。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614754
+    ],
+    "note": "Warrior of Light; the Vault, the great stairway; Ser Grinnaux of the Heavens' Ward",
+    "text": {
+      "en": {
+        "title": "Down the Stairs",
+        "reason": "Ser Grinnaux dragged you by the ankle down the stairs and back",
+        "background": [
+          "You are the Warrior of Light. You have beaten Ser Adelphel in the first sanctum of the Vault, the great church of Ishgard, and you are climbing toward Archbishop Thordan. On the great stairway, Ser Grinnaux blocks your way. He is the biggest of the archbishop's holy knights, and they call him the Bull. He likes to hurt people more than he likes to pray. If you lose, you never reach the archbishop."
+        ],
+        "defeat": [
+          "Ser Grinnaux swings his heavy blade with both hands. It breaks your guard. He drives his shoulder into you, and you fly back against the stone rail of the stairway. His fist hits your helmet, and you fall onto the steps.",
+          "He laughs. “The heroine of Ishgard,” he says. “Look at her. The saint who cannot stand.” He grabs your left ankle in one hand and lifts your leg. Then he turns and starts down the stairway, pulling you behind him on your back.",
+          "Your head and shoulders hit each step. Your armor clatters on the stone, all the way down. The priests on the stairway step aside and watch. At the bottom, Ser Grinnaux turns around. “Once more,” he says. He drags you back up the stairway, one step at a time, and then down again. Your cloak catches and tears. Your weapon is left lying on a step halfway up. When he is tired of it, he drops your foot at the bottom of the stairway. He wipes his hand on his cloak and goes up the steps alone to guard the archbishop's door."
+        ]
+      },
+      "ja": {
+        "title": "階段を下へ",
+        "reason": "グリノーはあなたの片足首をつかみ、教皇庁の大階段を引きずって上り下りした",
+        "background": [
+          "あなたは光の戦士だ。あなたはイシュガルドの大聖堂、教皇庁の最初の聖堂でアデルフェルを倒し、教皇トールダンのもとへ向かって登っている。大階段で、聖騎士グリノーが道をふさぐ。教皇の聖騎士の中で一番大きな男で、雄牛と呼ばれている。彼は祈るよりも、人を痛めつけるほうが好きだ。負ければ、あなたは教皇のもとにたどり着けない。"
+        ],
+        "defeat": [
+          "グリノーは重い剣を両手で振る。その一撃があなたの守りをくずす。彼は肩からあなたにぶつかり、あなたは階段の石の手すりまで飛ばされる。彼のこぶしがあなたのかぶとを打ち、あなたは段の上に倒れる。",
+          "彼は笑う。「イシュガルドの英雄さまか。見ろよ。立てもしない聖女さまだ」。彼はあなたの左の足首を片手でつかみ、足を持ち上げる。それから向きを変え、あおむけのあなたを引きずって階段を下りはじめる。",
+          "あなたの頭と肩が一段ごとに当たる。よろいが石の上で、下までずっと音を立てる。階段にいた司祭たちはわきへよけて見ている。下に着くと、グリノーは振り返る。「もう一回だ」。彼はあなたを一段ずつ引きずって階段を上がり、また下りる。マントが引っかかって破れる。武器は階段のとちゅうの段に置き去りになる。あきると、彼は階段の下であなたの足を放す。手をマントでふき、教皇の扉を守るために一人で階段を上っていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Treppe hinunter",
+        "reason": "Grinnaux schleifte dich am Knöchel die Treppe hinab und hinauf",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast Adelphel im ersten Heiligtum der Erzbasilika besiegt, der großen Kirche Ishgards, und steigst weiter zu Erzbischof Thordan hinauf. Auf der großen Treppe versperrt dir Grinnaux den Weg. Er ist der größte der heiligen Ritter des Erzbischofs, und man nennt ihn den Stier. Er tut lieber Menschen weh, als zu beten. Wenn du verlierst, erreichst du den Erzbischof nie."
+        ],
+        "defeat": [
+          "Grinnaux schwingt seine schwere Klinge mit beiden Händen. Sie bricht deine Deckung. Er rammt dir die Schulter in den Leib, und du fliegst gegen das steinerne Geländer der Treppe. Seine Faust trifft deinen Helm, und du fällst auf die Stufen.",
+          "Er lacht. „Die Heldin von Ishgard“, sagt er. „Seht sie euch an. Die Heilige, die nicht stehen kann.“ Er packt deinen linken Knöchel mit einer Hand und hebt dein Bein an. Dann dreht er sich um und geht die Treppe hinunter und zieht dich auf dem Rücken hinter sich her.",
+          "Dein Kopf und deine Schultern schlagen auf jede Stufe. Deine Rüstung klappert auf dem Stein, den ganzen Weg hinunter. Die Priester auf der Treppe treten zur Seite und sehen zu. Unten dreht Grinnaux sich um. „Noch einmal“, sagt er. Er schleift dich Stufe um Stufe wieder hinauf und dann wieder hinunter. Dein Umhang bleibt hängen und reißt. Deine Waffe bleibt auf halber Höhe auf einer Stufe liegen. Als er genug hat, lässt er deinen Fuß unten an der Treppe fallen. Er wischt sich die Hand am Umhang ab und geht allein die Stufen hinauf, um die Tür des Erzbischofs zu bewachen."
+        ]
+      },
+      "fr": {
+        "title": "En bas des marches",
+        "reason": "Grinnaux vous a traînée par la cheville en bas des marches et retour",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu sire Adelphel dans le premier sanctuaire de la Voûte, la grande église d’Ishgard, et vous montez vers l’archevêque Thordan. Dans le grand escalier, sire Grinnaux vous barre la route. C’est le plus grand des chevaliers saints de l’archevêque, et on l’appelle le Taureau. Il aime faire mal plus qu’il n’aime prier. Si vous perdez, vous n’atteindrez jamais l’archevêque."
+        ],
+        "defeat": [
+          "Sire Grinnaux balance sa lourde lame à deux mains. Elle brise votre garde. Il vous percute de l’épaule, et vous êtes projetée contre la rampe de pierre de l’escalier. Son poing frappe votre casque, et vous tombez sur les marches.",
+          "Il rit. « L’héroïne d’Ishgard, dit-il. Regardez-la. La sainte qui ne tient pas debout. » Il attrape votre cheville gauche d’une main et soulève votre jambe. Puis il se retourne et descend l’escalier en vous traînant sur le dos derrière lui.",
+          "Votre tête et vos épaules heurtent chaque marche. Votre armure claque sur la pierre jusqu’en bas. Les prêtres dans l’escalier s’écartent et regardent. En bas, sire Grinnaux se retourne. « Encore une fois », dit-il. Il vous remonte marche par marche, puis vous redescend. Votre cape s’accroche et se déchire. Votre arme reste sur une marche, à mi-hauteur. Quand il en a assez, il lâche votre pied au pied de l’escalier. Il s’essuie la main sur sa cape et remonte seul les marches pour garder la porte de l’archevêque."
+        ]
+      },
+      "zh": {
+        "title": "拖下楼梯",
+        "reason": "格里诺抓着你一只脚踝，把你沿着教皇厅的大楼梯拖下去，又拖上来",
+        "background": [
+          "你是光之战士。你在伊修加德的大教堂教皇厅的第一座圣堂打倒了阿代尔斐尔，正往上去找教皇托尔丹。在大楼梯上，圣骑士格里诺挡住了你的路。他是教皇的圣骑士里个子最大的一个，人们叫他公牛。比起祈祷，他更喜欢折磨人。你要是输了，就永远到不了教皇面前。"
+        ],
+        "defeat": [
+          "格里诺双手挥起沉重的大剑，一下就打破了你的防守。他用肩膀撞你，你飞出去撞在楼梯的石栏杆上。他的拳头打在你的头盔上，你倒在了台阶上。",
+          "他笑了起来。“伊修加德的英雄，”他说，“你们看看她。连站都站不起来的圣女。”他一只手抓住你的左脚踝，把你的腿提起来。然后他转过身，拖着仰面躺着的你往楼梯下面走。",
+          "你的头和肩膀一级一级地磕在台阶上，铠甲在石头上一路哐哐响到底。楼梯上的神父们让到一边看着。到了下面，格里诺转过身来。“再来一次。”他说。他把你一级一级拖上楼梯，再拖下来。你的披风挂住了，撕破了。你的武器落在了楼梯半中间的一级台阶上。他玩够了，就在楼梯底下松开了你的脚。他在披风上擦了擦手，一个人走上台阶，去守教皇的大门。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483682
+    ],
+    "note": "Warrior of Light; the Vault, the archbishop's upper hall; Ser Charibert of the Heavens' Ward, fire knight and inquisitor",
+    "text": {
+      "en": {
+        "title": "The Heretic’s Cap",
+        "reason": "Ser Charibert put a heretic’s cap on you and rang the bell",
+        "background": [
+          "You are the Warrior of Light. You have fought up through the Vault, the great church of Ishgard, past two of Archbishop Thordan's holy knights. In the upper hall before the archbishop's rooms, Ser Charibert waits. He is the knight who judged heretics for the church, and he fights with fire. Thordan has already left the Vault for a place far away. If you lose, you cannot follow him."
+        ],
+        "defeat": [
+          "Ser Charibert sets the floor on fire around you. Chains of fire wrap your arms. He strikes with burning blades from both sides. The heat drives you to your knees, and his last blow throws you down on the scorched floor.",
+          "He looks down at you. “In the old days we burned heretics,” he says. “My lord has ordered that you live. So we will use the other way.” A priest brings him a tall cap of white paper. Words are painted on it in red: “Heretic. Friend of dragons.” Ser Charibert puts it on your head and ties it under your chin.",
+          "He sits you up against a pillar so that the cap stands straight. A priest gives him a small bronze bell. He rings it over your head. “Heretic,” he says. The priests in the hall answer him: “Heretic.” He rings it again. “Heretic.” They answer again. When your head falls to one side, he straightens the cap and rings again. He does this one hundred times, as the old church law says. Then he gives the bell to the priests. “Ring it every hour until the archbishop returns,” he says. He leaves to join Thordan. The first priest rings the bell."
+        ]
+      },
+      "ja": {
+        "title": "異端者の帽子",
+        "reason": "シャリベルは異端者の紙の帽子をあなたにかぶせ、頭の上で恥の鐘を鳴らした",
+        "background": [
+          "あなたは光の戦士だ。あなたはイシュガルドの大聖堂、教皇庁を戦いながら登り、教皇トールダンの聖騎士を二人倒した。教皇の部屋の前の上の広間で、聖騎士シャリベルが待っている。教会のために異端者を裁いてきた騎士で、炎で戦う。トールダンはもう教皇庁を出て、遠い場所へ向かった。負ければ、あなたは彼を追えない。"
+        ],
+        "defeat": [
+          "シャリベルはあなたのまわりの床に火をつける。炎の鎖があなたの腕に巻きつく。彼は両側から燃える刃で打ちこむ。熱であなたはひざをつき、最後の一撃で焦げた床に倒れる。",
+          "彼はあなたを見下ろす。「昔は異端者を火あぶりにしたものだ。だが我が主は、おまえを生かせと命じられた。だから、もう一つのやり方を使う」。司祭が白い紙でできた背の高い帽子を持ってくる。赤い字が書いてある。「異端者。竜の友」。シャリベルはそれをあなたの頭にかぶせ、あごの下でひもを結ぶ。",
+          "彼はあなたを柱にもたれさせて座らせ、帽子がまっすぐ立つようにする。司祭が小さな青銅の鐘をわたす。彼はあなたの頭の上で鐘を鳴らす。「異端者」。広間の司祭たちが答える。「異端者」。また鳴らす。「異端者」。また答える。あなたの頭が横にたおれると、彼は帽子を直し、また鳴らす。古い教会の法にあるとおり、彼はこれを百回くり返す。それから鐘を司祭たちにわたす。「教皇さまが戻られるまで、一時間ごとに鳴らせ」。彼はトールダンのもとへ去っていく。最初の司祭が鐘を鳴らす。"
+        ]
+      },
+      "de": {
+        "title": "Die Ketzerhaube",
+        "reason": "Charibert setzte dir die Ketzerhaube auf und läutete die Glocke",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich durch die Erzbasilika, die große Kirche Ishgards, nach oben gekämpft, vorbei an zwei heiligen Rittern von Erzbischof Thordan. In der oberen Halle vor den Räumen des Erzbischofs wartet Charibert. Er ist der Ritter, der für die Kirche über Ketzer richtete, und er kämpft mit Feuer. Thordan hat die Erzbasilika schon verlassen und ist an einen fernen Ort gegangen. Wenn du verlierst, kannst du ihm nicht folgen."
+        ],
+        "defeat": [
+          "Charibert setzt den Boden um dich in Brand. Ketten aus Feuer legen sich um deine Arme. Er schlägt mit brennenden Klingen von beiden Seiten zu. Die Hitze zwingt dich auf die Knie, und sein letzter Hieb wirft dich auf den verbrannten Boden.",
+          "Er sieht auf dich herab. „Früher haben wir Ketzer verbrannt“, sagt er. „Mein Herr hat befohlen, dass du lebst. Also nehmen wir den anderen Weg.“ Ein Priester bringt ihm eine hohe Haube aus weißem Papier. Darauf stehen rote Worte: „Ketzerin. Freundin der Drachen.“ Charibert setzt sie dir auf den Kopf und bindet sie unter deinem Kinn fest.",
+          "Er setzt dich an eine Säule, damit die Haube gerade steht. Ein Priester gibt ihm eine kleine Bronzeglocke. Er läutet sie über deinem Kopf. „Ketzerin“, sagt er. Die Priester in der Halle antworten: „Ketzerin.“ Er läutet wieder. „Ketzerin.“ Sie antworten wieder. Fällt dein Kopf zur Seite, richtet er die Haube und läutet wieder. Er tut es hundertmal, wie das alte Kirchengesetz es sagt. Dann gibt er den Priestern die Glocke. „Läutet jede Stunde, bis der Erzbischof zurückkehrt“, sagt er. Er geht, um sich Thordan anzuschließen. Der erste Priester läutet die Glocke."
+        ]
+      },
+      "fr": {
+        "title": "Le bonnet d’hérétique",
+        "reason": "Charibert vous a mis le bonnet d’hérétique et a sonné la cloche",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez monté la Voûte, la grande église d’Ishgard, en battant deux des chevaliers saints de l’archevêque Thordan. Dans la salle haute devant les appartements de l’archevêque, sire Charibert vous attend. C’est le chevalier qui jugeait les hérétiques pour l’Église, et il se bat avec le feu. Thordan a déjà quitté la Voûte pour un endroit lointain. Si vous perdez, vous ne pourrez pas le suivre."
+        ],
+        "defeat": [
+          "Sire Charibert met le feu au sol autour de vous. Des chaînes de feu s’enroulent autour de vos bras. Il frappe avec des lames brûlantes des deux côtés. La chaleur vous fait tomber à genoux, et son dernier coup vous jette sur le sol brûlé.",
+          "Il vous regarde. « Autrefois, nous brûlions les hérétiques, dit-il. Mon maître a ordonné que tu vives. Alors nous prendrons l’autre manière. » Un prêtre lui apporte un grand bonnet de papier blanc. Des mots y sont peints en rouge : « Hérétique. Amie des dragons. » Sire Charibert vous le met sur la tête et le noue sous votre menton.",
+          "Il vous assoit contre un pilier pour que le bonnet tienne droit. Un prêtre lui donne une petite cloche de bronze. Il la sonne au-dessus de votre tête. « Hérétique », dit-il. Les prêtres de la salle répondent : « Hérétique. » Il sonne encore. « Hérétique. » Ils répondent encore. Quand votre tête tombe sur le côté, il redresse le bonnet et sonne de nouveau. Il le fait cent fois, comme le dit la vieille loi de l’Église. Puis il donne la cloche aux prêtres. « Sonnez-la toutes les heures jusqu’au retour de l’archevêque », dit-il. Il part rejoindre Thordan. Le premier prêtre sonne la cloche."
+        ]
+      },
+      "zh": {
+        "title": "异端的高帽",
+        "reason": "沙里贝尔给你戴上写着异端的纸高帽，在你头顶敲响羞辱的铃",
+        "background": [
+          "你是光之战士。你在伊修加德的大教堂教皇厅里一路打上来，打倒了教皇托尔丹的两名圣骑士。在教皇房间前面的上层大厅里，圣骑士沙里贝尔在等着。他是替教会审判异端的骑士，用火战斗。托尔丹已经离开教皇厅，去了很远的地方。你要是输了，就追不上他了。"
+        ],
+        "defeat": [
+          "沙里贝尔把你身边的地面点着了。火焰做的锁链缠住了你的胳膊。他从两边用燃烧的刀砍你。热浪逼得你跪了下来，他最后一下把你打倒在烧焦的地板上。",
+          "他低头看着你。“以前我们会烧死异端，”他说，“可我的主人命令留你一条命，那就用另一种办法。”一个神父给他拿来一顶白纸做的高帽子，上面用红字写着：“异端。龙的朋友。”沙里贝尔把帽子戴在你头上，在你下巴下面系紧。",
+          "他让你靠着一根柱子坐起来，好让帽子立得直直的。一个神父递给他一只青铜小铃。他在你头顶摇响铃。“异端。”他说。大厅里的神父们跟着说：“异端。”他又摇一下。“异端。”他们又跟着说。你的头一歪，他就把帽子扶正，再摇。按照教会的老规矩，他这样做了一百遍。然后他把铃交给神父们。“每个钟头摇一次，直到教皇大人回来。”他说完，就去追随托尔丹了。第一个神父摇响了铃。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549215
+    ],
+    "note": "Warrior of Light; the Great Gubal Library, the first reading hall; demon tome, a living wall of books",
+    "text": {
+      "en": {
+        "title": "Pressed Like a Flower",
+        "reason": "The wall of books pressed you flat like a dried flower",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. In the misty hills of Dravania stands the Great Gubal Library, an old library full of books that are forbidden because they are dangerous. You need a book from it that tells how to reach a city hidden in the sky. Many of its books have come alive with magic and attack visitors. In the first reading hall, a whole wall of shelves has come alive. If you lose, you never find the book."
+        ],
+        "defeat": [
+          "The wall of books shoots heavy volumes at you like stones. Pages fly at your face and cut your skin. A great book falls from the top shelf onto your back. You fall flat on the floor among the scattered books.",
+          "The wall bends down over you. Two giant books come off the shelves, each as tall as a man. One opens and lies flat on the floor beside you. Shelves push you onto its open pages. Then the second giant book lowers itself on top of you.",
+          "The books close on you like a press. The weight pushes the air out of your chest. Your arms are pressed flat at your sides. Then more books slide off the shelves and stack themselves on top, one after another, to make it heavier. The wall waits. After a long time, the top book opens a crack to look at you, and then closes again. It is how the library dries flowers to keep between the pages. When it decides you are flat enough, it will put you back on the shelf with the other books."
+        ]
+      },
+      "ja": {
+        "title": "押し花",
+        "reason": "本の壁は巨大な二冊の本の間にあなたをはさみ、押し花のように平らにした",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。ドラヴァニアの霧の丘に、グブラ幻想図書館がある。危険なために禁じられた本でいっぱいの古い図書館だ。あなたは、空に隠された都へ行く方法が書かれた本をここで探さなければならない。中の多くの本は魔法で動きだし、来る者を襲う。最初の閲覧室では、棚の壁がまるごと生きている。負ければ、本は見つからない。"
+        ],
+        "defeat": [
+          "本の壁が、重い本を石のようにあなたに撃ちつけてくる。ページが顔に飛んできて肌を切る。一番上の棚から大きな本があなたの背中に落ちる。あなたは散らばった本の間にうつぶせに倒れる。",
+          "壁があなたの上にかがみこむ。人の背たけほどもある巨大な本が二冊、棚から出てくる。一冊が開いて、あなたの横の床に平らに置かれる。棚があなたをその開いたページの上に押しやる。それから、もう一冊の巨大な本があなたの上に下りてくる。",
+          "本は締め木のようにあなたをはさむ。重さで胸の息が押し出される。腕は体のわきにぺたりと押さえつけられる。それから棚からさらに本がすべり出て、一冊、また一冊と上に積み重なり、重さを増していく。壁は待つ。長い時間のあと、一番上の本が少しだけ開いてあなたをのぞき、また閉じる。これは、この図書館がページの間にはさむ押し花を作るやり方だ。あなたが十分に平らになったら、図書館はあなたをほかの本といっしょに棚に戻す。"
+        ]
+      },
+      "de": {
+        "title": "Gepresst wie eine Blume",
+        "reason": "Die Bücherwand presste dich flach wie eine getrocknete Blume",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. In den nebligen Hügeln Dravaniens steht die Große Gubal-Bibliothek, eine alte Bibliothek voller Bücher, die verboten sind, weil sie gefährlich sind. Du brauchst ein Buch daraus, das zeigt, wie man eine im Himmel versteckte Stadt erreicht. Viele ihrer Bücher sind durch Magie lebendig geworden und greifen Besucher an. Im ersten Lesesaal ist eine ganze Regalwand lebendig. Wenn du verlierst, findest du das Buch nie."
+        ],
+        "defeat": [
+          "Die Bücherwand schießt schwere Bände wie Steine auf dich. Seiten fliegen dir ins Gesicht und schneiden deine Haut. Ein großes Buch fällt vom obersten Regal auf deinen Rücken. Du fällst flach zwischen die verstreuten Bücher.",
+          "Die Wand beugt sich über dich. Zwei riesige Bücher, jedes so hoch wie ein Mann, lösen sich aus den Regalen. Eines öffnet sich und legt sich flach neben dich auf den Boden. Regale schieben dich auf seine offenen Seiten. Dann senkt sich das zweite Riesenbuch auf dich.",
+          "Die Bücher schließen sich um dich wie eine Presse. Das Gewicht drückt dir die Luft aus der Brust. Deine Arme werden flach an deine Seiten gedrückt. Dann rutschen weitere Bücher aus den Regalen und stapeln sich obendrauf, eines nach dem anderen, damit es schwerer wird. Die Wand wartet. Nach langer Zeit öffnet sich das oberste Buch einen Spalt, um dich anzusehen, und schließt sich wieder. So trocknet die Bibliothek Blumen, die sie zwischen den Seiten aufbewahrt. Wenn sie findet, dass du flach genug bist, stellt sie dich zu den anderen Büchern ins Regal."
+        ]
+      },
+      "fr": {
+        "title": "Pressée comme une fleur",
+        "reason": "Le mur de livres vous a pressée comme une fleur séchée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Dans les collines brumeuses de Dravania se dresse la Grande bibliothèque de Gubal, une vieille bibliothèque pleine de livres interdits parce qu’ils sont dangereux. Il vous faut un de ses livres, qui explique comment atteindre une cité cachée dans le ciel. Beaucoup de ses livres sont devenus vivants par magie et attaquent les visiteurs. Dans la première salle de lecture, tout un mur d’étagères est vivant. Si vous perdez, vous ne trouverez jamais le livre."
+        ],
+        "defeat": [
+          "Le mur de livres vous lance de lourds volumes comme des pierres. Des pages volent vers votre visage et vous coupent la peau. Un grand livre tombe de l’étagère du haut sur votre dos. Vous tombez à plat ventre parmi les livres éparpillés.",
+          "Le mur se penche sur vous. Deux livres géants, chacun aussi grand qu’un homme, sortent des étagères. L’un s’ouvre et se pose à plat sur le sol à côté de vous. Des étagères vous poussent sur ses pages ouvertes. Puis le second livre géant descend sur vous.",
+          "Les livres se referment sur vous comme une presse. Le poids chasse l’air de votre poitrine. Vos bras sont collés à plat contre vos flancs. Puis d’autres livres glissent des étagères et s’empilent dessus, l’un après l’autre, pour rendre le tout plus lourd. Le mur attend. Après longtemps, le livre du dessus s’entrouvre pour vous regarder, puis se referme. C’est ainsi que la bibliothèque sèche les fleurs qu’elle garde entre ses pages. Quand elle jugera que vous êtes assez plate, elle vous remettra sur l’étagère avec les autres livres."
+        ]
+      },
+      "zh": {
+        "title": "压花",
+        "reason": "活过来的书墙把你夹在两本巨书中间，像压干花一样把你压平",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。在龙堡多雾的山丘上，有一座迦巴勒幻想图书馆，那是一座古老的图书馆，里面全是因为危险而被禁止的书。你要在这里找一本书，书里写着怎么去一座藏在天上的城市。馆里很多书被魔法弄得活了过来，会攻击进来的人。在第一间阅览室里，一整面书架墙都活了。你要是输了，就永远找不到那本书。"
+        ],
+        "defeat": [
+          "书墙把厚重的书像石头一样朝你砸过来。书页飞到你脸上，划破了你的皮肤。最上层的书架上掉下一本大书，砸在你背上。你趴倒在散落一地的书中间。",
+          "书墙朝你弯下身来。两本和人一样高的巨书从书架上滑出来。其中一本打开，平放在你旁边的地上。书架把你推到它摊开的书页上。然后另一本巨书朝你压了下来。",
+          "两本书像压榨机一样把你夹住。重量把你胸口的气全挤了出去，你的胳膊被压得平贴在身体两边。接着更多的书从书架上滑下来，一本接一本地叠在上面，让它更重。书墙等着。过了很久，最上面那本书打开一条缝看看你，又合上了。这座图书馆就是这样压干花，夹在书页里保存的。等它觉得你已经够平了，它就会把你和别的书一起放回书架上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614751
+    ],
+    "note": "Warrior of Light; the Great Gubal Library, the copying room; Byblos, creature of paper",
+    "text": {
+      "en": {
+        "title": "Margin Notes",
+        "reason": "Byblos covered you with ink corrections like a bad draft",
+        "background": [
+          "You are the Warrior of Light. You have beaten the living wall of books in the first reading hall of the Great Gubal Library, the forbidden library in Dravania. You go deeper to find the book about the city in the sky. In the old copying room, where scribes once copied books by hand, lives Byblos. It is a creature made of paper and ink. It corrects everything it reads. If you lose, you cannot go further into the library."
+        ],
+        "defeat": [
+          "Byblos throws sheets of paper that cut like knives. It splashes black ink into your eyes. Paper wraps around your legs and pulls you down. You fall on the floor of the copying room and cannot see clearly.",
+          "Byblos leans over you and studies you, the way a teacher studies a page full of mistakes. It dips a long pen in its ink. “Wrong,” it says, and it draws a line across your cheek. “Wrong.” It draws a circle around your eye. It writes a word on your forehead: “Weak.”",
+          "It goes on. It writes notes all over your armor, on your arms and on your breastplate. “Too slow.” “Bad guard.” “Why here?” “See page forty.” When it runs out of space on your armor, it writes on your hands. It draws arrows from one note to another. At the end it writes one large word across your back: “Rewrite.” Then it calls small paper creatures from the shelves. They carry you to the corner where the old drafts are thrown away, and they drop you on the pile of crumpled pages."
+        ]
+      },
+      "ja": {
+        "title": "書きこみ",
+        "reason": "ビブロスはあなたを下書きのように扱い、顔とよろいにインクで直しを書きこんだ",
+        "background": [
+          "あなたは光の戦士だ。あなたはドラヴァニアの禁じられた図書館、グブラ幻想図書館の最初の閲覧室で、生きた本の壁を倒した。あなたは空の都についての本を探して、さらに奥へ進む。昔、写字生が手で本を書き写した古い写本室に、ビブロスがいる。紙とインクでできた魔物だ。読んだものは何でも直さずにはいられない。負ければ、図書館の奥へは進めない。"
+        ],
+        "defeat": [
+          "ビブロスは刃物のように切れる紙を投げつける。黒いインクがあなたの目に飛びこむ。紙があなたの足に巻きつき、あなたを引き倒す。あなたは写本室の床に倒れ、目がよく見えない。",
+          "ビブロスはあなたの上にかがみこみ、まちがいだらけのページを見る先生のように、あなたをじっと見る。長いペンをインクにひたす。「ちがう」と言って、あなたのほおに線を引く。「ちがう」。あなたの目のまわりに丸をつける。ひたいに一言書く。「弱い」。",
+          "それは続ける。あなたのよろいのいたる所に、腕に、胸当てに、書きこみをしていく。「おそすぎる」「守りが悪い」「なぜここで？」「四十ページを見よ」。よろいに書く場所がなくなると、あなたの手に書く。書きこみから書きこみへ矢印を引く。最後に、あなたの背中に大きく一言書く。「書き直し」。それから、棚から小さな紙の魔物たちを呼ぶ。彼らはあなたを、古い下書きを捨てるすみまで運び、丸めた紙の山の上に落とす。"
+        ]
+      },
+      "de": {
+        "title": "Randnotizen",
+        "reason": "Byblos schrieb dich voller Korrekturen wie einen Entwurf",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die lebende Bücherwand im ersten Lesesaal der Großen Gubal-Bibliothek besiegt, der verbotenen Bibliothek in Dravanien. Du gehst tiefer hinein, um das Buch über die Stadt im Himmel zu finden. Im alten Schreibsaal, wo einst Schreiber Bücher von Hand abschrieben, lebt Byblos. Es ist ein Wesen aus Papier und Tinte. Es verbessert alles, was es liest. Wenn du verlierst, kommst du nicht weiter in die Bibliothek."
+        ],
+        "defeat": [
+          "Byblos wirft Papierbögen, die wie Messer schneiden. Es spritzt dir schwarze Tinte in die Augen. Papier wickelt sich um deine Beine und zieht dich zu Boden. Du fällst auf den Boden des Schreibsaals und kannst nicht klar sehen.",
+          "Byblos beugt sich über dich und betrachtet dich, wie ein Lehrer eine Seite voller Fehler betrachtet. Es taucht eine lange Feder in seine Tinte. „Falsch“, sagt es und zieht einen Strich über deine Wange. „Falsch.“ Es zieht einen Kreis um dein Auge. Es schreibt ein Wort auf deine Stirn: „Schwach.“",
+          "Es macht weiter. Es schreibt Notizen überall auf deine Rüstung, auf deine Arme und deinen Brustpanzer. „Zu langsam.“ „Schlechte Deckung.“ „Warum hier?“ „Siehe Seite vierzig.“ Als auf der Rüstung kein Platz mehr ist, schreibt es auf deine Hände. Es zieht Pfeile von einer Notiz zur anderen. Am Ende schreibt es ein großes Wort quer über deinen Rücken: „Neu schreiben.“ Dann ruft es kleine Papierwesen aus den Regalen. Sie tragen dich in die Ecke, wo die alten Entwürfe weggeworfen werden, und lassen dich auf den Haufen zerknüllter Seiten fallen."
+        ]
+      },
+      "fr": {
+        "title": "Notes dans la marge",
+        "reason": "Byblos vous a couverte de corrections comme un mauvais brouillon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu le mur de livres vivant dans la première salle de lecture de la Grande bibliothèque de Gubal, la bibliothèque interdite de Dravania. Vous allez plus loin pour trouver le livre sur la cité du ciel. Dans la vieille salle des copistes, où l’on recopiait autrefois les livres à la main, vit Byblos. C’est une créature faite de papier et d’encre. Il corrige tout ce qu’il lit. Si vous perdez, vous n’irez pas plus loin dans la bibliothèque."
+        ],
+        "defeat": [
+          "Byblos lance des feuilles de papier qui coupent comme des couteaux. Il vous projette de l’encre noire dans les yeux. Du papier s’enroule autour de vos jambes et vous fait tomber. Vous tombez sur le sol de la salle des copistes et vous ne voyez plus clairement.",
+          "Byblos se penche sur vous et vous étudie, comme un maître étudie une page pleine de fautes. Il trempe une longue plume dans son encre. « Faux », dit-il, et il trace un trait sur votre joue. « Faux. » Il entoure votre œil d’un cercle. Il écrit un mot sur votre front : « Faible. »",
+          "Il continue. Il écrit des notes partout sur votre armure, sur vos bras et sur votre plastron. « Trop lente. » « Mauvaise garde. » « Pourquoi ici ? » « Voir page quarante. » Quand il n’y a plus de place sur l’armure, il écrit sur vos mains. Il trace des flèches d’une note à l’autre. À la fin, il écrit un grand mot en travers de votre dos : « À réécrire. » Puis il appelle de petites créatures de papier depuis les étagères. Elles vous portent dans le coin où l’on jette les vieux brouillons, et elles vous laissent tomber sur le tas de pages froissées."
+        ]
+      },
+      "zh": {
+        "title": "批注",
+        "reason": "比布鲁斯把你当成一份写坏的草稿，在你脸上和铠甲上写满了墨水批改",
+        "background": [
+          "你是光之战士。你在龙堡的禁书馆迦巴勒幻想图书馆的第一间阅览室里，打倒了活过来的书墙。你继续往里走，去找那本写着天上城市的书。在过去抄写员手抄书本的旧抄写室里，住着比布鲁斯。它是一个用纸和墨水做成的怪物，读到什么都要改一改。你要是输了，就没法再往图书馆深处走了。"
+        ],
+        "defeat": [
+          "比布鲁斯扔出像刀一样锋利的纸片。它把黑墨水溅进你的眼睛里。纸缠住你的腿，把你拽倒。你倒在抄写室的地板上，眼前模模糊糊。",
+          "比布鲁斯俯下身来打量你，就像老师看一张满是错误的作业纸。它把一支长笔伸进墨水里蘸了蘸。“错。”它说着，在你脸颊上划了一道。“错。”它在你的眼睛周围画了个圈。它在你的额头上写了一个词：“弱。”",
+          "它接着写。它在你的铠甲上、胳膊上、胸甲上写满了批注：“太慢。”“防守太差。”“为什么在这里？”“见第四十页。”铠甲上写不下了，它就写在你的手上。它在一条条批注之间画上箭头。最后它在你背上写了两个大字：“重写。”然后它从书架上叫来一群小纸怪。它们把你抬到丢旧草稿的角落里，扔在一堆揉皱的纸上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483679
+    ],
+    "note": "Warrior of Light; the Great Gubal Library, the forbidden vault; the Everliving Bibliotaph, keeper of forbidden books",
+    "text": {
+      "en": {
+        "title": "The Better Copies",
+        "reason": "Paper copies of you stood and saluted while you lay on the floor",
+        "background": [
+          "You are the Warrior of Light. You have fought through the reading hall and the copying room of the Great Gubal Library. Now you have reached its deepest vault, where the most dangerous books are kept. The book about the city in the sky is here. Its keeper is the Everliving Bibliotaph, a demon that guards the forbidden books and can make copies of anything it reads. If you lose, the book stays locked away."
+        ],
+        "defeat": [
+          "The Bibliotaph opens its great books, and copies of itself step out of the pages. They strike you from every side. Dark magic bursts under your feet and throws you against a bookcase. You fall to the floor of the vault and cannot rise.",
+          "The Bibliotaph holds an open book over you. Your face and body appear on the empty page, drawn in ink line by line. “Let us see what you are,” it says. It tears out the page. The page folds, grows and stands up. It is you, made of paper, with your face and your armor. The Bibliotaph makes two more.",
+          "The three paper copies stand straight beside you. They do not bleed. They do not shake. They salute the Bibliotaph together. You try to lift your head, and you cannot. “Look at them,” it says. “They do not fall. They do not tire. They are better heroes than the one I copied.” It sends the copies to stand guard at the door of the vault, holding paper swords. It puts the book with your picture back on the shelf. You stay on the floor. The copies at the door do not look back at you."
+        ]
+      },
+      "ja": {
+        "title": "よくできた写し",
+        "reason": "ビブリオタフはあなたの紙の写しを作り、写しが敬礼するそばであなたは床に倒れていた",
+        "background": [
+          "あなたは光の戦士だ。あなたはグブラ幻想図書館の閲覧室と写本室を戦い抜いた。そしてついに、もっとも危険な本がしまわれた一番奥の書庫にたどり着いた。空の都についての本はここにある。番人はビブリオタフ。禁じられた本を守る妖魔で、読んだものは何でも写しを作ることができる。負ければ、本は閉じこめられたままになる。"
+        ],
+        "defeat": [
+          "ビブリオタフが大きな本を開くと、ページから自分の写しが出てくる。写しは四方からあなたを打つ。黒い魔法が足もとで弾け、あなたを本棚にたたきつける。あなたは書庫の床に倒れ、起き上がれない。",
+          "ビブリオタフはあなたの上で一冊の本を開く。白いページに、あなたの顔と体が一本ずつ線でインクで描かれていく。「おまえが何者か見てみよう」。それはページを破り取る。ページは折れ、大きくなって立ち上がる。紙でできたあなただ。顔もよろいも同じだ。ビブリオタフはさらに二体作る。",
+          "三体の紙の写しが、あなたのそばにまっすぐ立つ。血も流さない。ふるえもしない。写したちはそろってビブリオタフに敬礼する。あなたは頭を上げようとするが、上がらない。「見よ。こいつらは倒れない。疲れもしない。写した元よりよほどましな英雄だ」。それは写しに紙の剣を持たせ、書庫の扉の番をさせる。あなたの絵がのった本を棚に戻す。あなたは床に倒れたままだ。扉の写したちは、あなたのほうを振り返りもしない。"
+        ]
+      },
+      "de": {
+        "title": "Die besseren Kopien",
+        "reason": "Papierkopien von dir salutierten, während du am Boden lagst",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich durch den Lesesaal und den Schreibsaal der Großen Gubal-Bibliothek gekämpft. Nun hast du ihr tiefstes Gewölbe erreicht, wo die gefährlichsten Bücher liegen. Das Buch über die Stadt im Himmel ist hier. Sein Hüter ist der Bibliotaph, ein Dämon, der die verbotenen Bücher bewacht und von allem, was er liest, Kopien machen kann. Wenn du verlierst, bleibt das Buch verschlossen."
+        ],
+        "defeat": [
+          "Der Bibliotaph öffnet seine großen Bücher, und Kopien von ihm treten aus den Seiten. Sie schlagen dich von allen Seiten. Dunkle Magie platzt unter deinen Füßen und wirft dich gegen ein Bücherregal. Du fällst auf den Boden des Gewölbes und kommst nicht hoch.",
+          "Der Bibliotaph hält ein offenes Buch über dich. Dein Gesicht und dein Körper erscheinen auf der leeren Seite, Linie für Linie in Tinte gezeichnet. „Sehen wir, was du bist“, sagt er. Er reißt die Seite heraus. Die Seite faltet sich, wächst und steht auf. Es bist du, aus Papier, mit deinem Gesicht und deiner Rüstung. Der Bibliotaph macht noch zwei.",
+          "Die drei Papierkopien stehen aufrecht neben dir. Sie bluten nicht. Sie zittern nicht. Sie salutieren gemeinsam vor dem Bibliotaph. Du versuchst, den Kopf zu heben, und kannst es nicht. „Sieh sie dir an“, sagt er. „Sie fallen nicht. Sie werden nicht müde. Sie sind bessere Heldinnen als die, die ich abgeschrieben habe.“ Er schickt die Kopien mit Papierschwertern an die Tür des Gewölbes, um Wache zu stehen. Das Buch mit deinem Bild stellt er zurück ins Regal. Du bleibst am Boden. Die Kopien an der Tür sehen sich nicht nach dir um."
+        ]
+      },
+      "fr": {
+        "title": "Les meilleures copies",
+        "reason": "Vos copies en papier saluaient pendant que vous gisiez au sol",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé la salle de lecture et la salle des copistes de la Grande bibliothèque de Gubal. Vous voici dans sa réserve la plus profonde, où sont gardés les livres les plus dangereux. Le livre sur la cité du ciel est ici. Son gardien est le bibliotaphe éternel, un démon qui garde les livres interdits et peut copier tout ce qu’il lit. Si vous perdez, le livre reste enfermé."
+        ],
+        "defeat": [
+          "Le bibliotaphe ouvre ses grands livres, et des copies de lui-même sortent des pages. Elles vous frappent de tous les côtés. Une magie noire éclate sous vos pieds et vous jette contre une bibliothèque. Vous tombez sur le sol de la réserve et vous ne pouvez plus vous relever.",
+          "Le bibliotaphe tient un livre ouvert au-dessus de vous. Votre visage et votre corps apparaissent sur la page blanche, dessinés à l’encre trait par trait. « Voyons ce que tu es », dit-il. Il arrache la page. La page se plie, grandit et se lève. C’est vous, en papier, avec votre visage et votre armure. Le bibliotaphe en fait deux autres.",
+          "Les trois copies de papier se tiennent droites à côté de vous. Elles ne saignent pas. Elles ne tremblent pas. Elles saluent ensemble le bibliotaphe. Vous essayez de lever la tête, et vous ne pouvez pas. « Regarde-les, dit-il. Elles ne tombent pas. Elles ne se fatiguent pas. Ce sont de meilleures héroïnes que celle que j’ai copiée. » Il envoie les copies monter la garde à la porte de la réserve, avec des épées de papier. Il remet sur l’étagère le livre qui porte votre image. Vous restez au sol. Les copies à la porte ne se retournent pas vers vous."
+        ]
+      },
+      "zh": {
+        "title": "更好的复制品",
+        "reason": "永世珍本用纸复制出几个你，复制品向它敬礼，你自己却倒在地上",
+        "background": [
+          "你是光之战士。你打穿了迦巴勒幻想图书馆的阅览室和抄写室，终于来到最深处的书库，最危险的书都锁在这里。写着天上城市的那本书就在这里。看守它的是永世珍本，一个守护禁书的妖魔，它读过的任何东西都能复制出来。你要是输了，那本书就会一直锁在这里。"
+        ],
+        "defeat": [
+          "永世珍本打开它的大书，和它一模一样的复制品从书页里走了出来。它们从四面八方打你。黑魔法在你脚下炸开，把你撞到书架上。你倒在书库的地板上，起不来了。",
+          "永世珍本在你头顶打开一本书。你的脸和身体一笔一笔地用墨水画在了空白的书页上。“让我们看看你是什么。”它说。它把那一页撕下来。纸页折起来，变大，站了起来。那是用纸做的你，有你的脸，有你的铠甲。永世珍本又做了两个。",
+          "三个纸做的复制品直直地站在你旁边。它们不流血，也不发抖。它们一起向永世珍本敬礼。你想抬起头，可是抬不起来。“看看它们，”它说，“它们不会倒下，也不会累。它们比我复制的那个原本更像英雄。”它让复制品拿着纸剑去书库门口站岗，又把画着你的那本书放回了书架。你一直躺在地上。门口的复制品一次也没有回头看你。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549222
+    ],
+    "note": "Warrior of Light; the Aetherochemical Research Facility, entrance hall; Regula van Hydrus, legatus of the Garlean VIth Legion",
+    "text": {
+      "en": {
+        "title": "The Bench",
+        "reason": "Regula sat on your back like a bench to write his report",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. Archbishop Thordan of Ishgard has flown to Azys Lla, a land hidden in the sky by the ancient Allagan Empire. In its Aetherochemical Research Facility, he plans to turn himself and his knights into a god. You go in after him. But the Garlean VIth Legion has come for the same secrets, and its commander, Regula van Hydrus, holds the entrance hall. If you lose, both the archbishop and the Empire go ahead of you."
+        ],
+        "defeat": [
+          "Regula's gunblade fires and cuts in one smooth motion. His soldiers fire from the walls and keep you moving. A shot hits your leg. His blade strikes your back, and you fall forward onto the metal floor. You cannot rise.",
+          "Regula looks at the hall. There are no chairs. He has a report to write for the Empire. He looks at you lying face down on the floor. “That will do,” he says. He sits down on your back, takes out a small book and a pen, and starts to write. His full weight presses you flat on the cold floor.",
+          "He writes slowly and carefully. When he wants to think, he shifts his weight. When he needs a fact, he asks a soldier and goes on writing. You try to push up with your hands. He presses you down by leaning his elbow on your shoulder, and he does not look up from the page. Once he taps his pen on the back of your head while he thinks of a word. When the report is finished, he reads it through, signs it and gives it to a runner. Then he stands up, brushes off his coat and leads his soldiers into the facility."
+        ]
+      },
+      "ja": {
+        "title": "長いす",
+        "reason": "レグラは戦いの報告書を書くあいだ、長いすのようにあなたの背中に座った",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。イシュガルドの教皇トールダンは、古代アラグ帝国が空に隠した土地、アジス・ラーへ飛んだ。そこの魔科学研究所で、彼は自分と騎士たちを神に変えようとしている。あなたは彼を追って中に入る。だが、ガレマール帝国の第VI軍団も同じ秘密を狙って来ていて、軍団長レグラ・ヴァン・ヒュドルスが入口の広間を押さえている。負ければ、教皇も帝国もあなたの先を行く。"
+        ],
+        "defeat": [
+          "レグラのガンブレードは、撃つのと切るのを一つのなめらかな動きでこなす。兵士たちが壁ぎわから撃ち、あなたを走り回らせる。弾があなたの足に当たる。刃が背中を打ち、あなたは金属の床にうつぶせに倒れる。起き上がれない。",
+          "レグラは広間を見回す。いすがない。彼は帝国に送る報告書を書かなければならない。床にうつぶせに倒れたあなたを見る。「これでいい」。彼はあなたの背中に腰を下ろし、小さな帳面とペンを取り出して書きはじめる。彼の体重がすべてかかり、あなたは冷たい床に押しつけられる。",
+          "彼はゆっくり、ていねいに書く。考えるときは体重をずらす。事実を確かめたいときは兵士にたずね、また書き続ける。あなたは両手で体を押し上げようとする。彼はページから目を上げずに、あなたの肩にひじをついて押し戻す。言葉を考えるあいだ、一度ペンであなたの後頭部をこつこつとたたく。報告書を書き終えると、彼は読み返し、署名して伝令にわたす。それから立ち上がり、上着のほこりを払って、兵士を率いて研究所の奥へ入っていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Bank",
+        "reason": "Regula saß auf deinem Rücken wie auf einer Bank und schrieb",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Erzbischof Thordan von Ishgard ist nach Azys Lla geflogen, einem Land, das das alte allagische Reich im Himmel versteckt hat. In seinem Ätherochemischen Forschungslabor will er sich und seine Ritter in einen Gott verwandeln. Du folgst ihm hinein. Aber die garleische VI. Legion ist wegen derselben Geheimnisse gekommen, und ihr Befehlshaber Regula van Hydrus hält die Eingangshalle. Wenn du verlierst, sind der Erzbischof und das Kaiserreich dir voraus."
+        ],
+        "defeat": [
+          "Regulas Revolverklinge schießt und schneidet in einer einzigen glatten Bewegung. Seine Soldaten feuern von den Wänden und halten dich in Bewegung. Ein Schuss trifft dein Bein. Seine Klinge trifft deinen Rücken, und du fällst nach vorn auf den Metallboden. Du kommst nicht hoch.",
+          "Regula sieht sich in der Halle um. Es gibt keine Stühle. Er muss einen Bericht für das Kaiserreich schreiben. Er sieht dich an, wie du mit dem Gesicht nach unten auf dem Boden liegst. „Das geht“, sagt er. Er setzt sich auf deinen Rücken, nimmt ein kleines Buch und eine Feder heraus und beginnt zu schreiben. Sein ganzes Gewicht drückt dich flach auf den kalten Boden.",
+          "Er schreibt langsam und sorgfältig. Wenn er nachdenkt, verlagert er sein Gewicht. Braucht er eine Angabe, fragt er einen Soldaten und schreibt weiter. Du versuchst, dich mit den Händen hochzudrücken. Er drückt dich nieder, indem er den Ellbogen auf deine Schulter stützt, ohne von der Seite aufzusehen. Einmal klopft er mit der Feder auf deinen Hinterkopf, während er nach einem Wort sucht. Als der Bericht fertig ist, liest er ihn durch, unterschreibt und gibt ihn einem Boten. Dann steht er auf, klopft seinen Mantel ab und führt seine Soldaten ins Labor."
+        ]
+      },
+      "fr": {
+        "title": "Le banc",
+        "reason": "Regula s’est assis sur votre dos comme sur un banc pour écrire son rapport",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. L’archevêque Thordan d’Ishgard s’est envolé vers Azys Lla, une terre que l’ancien Empire d’Allag a cachée dans le ciel. Dans son Laboratoire de magismologie, il veut faire de lui et de ses chevaliers un dieu. Vous le suivez à l’intérieur. Mais la 6e légion garlemaldaise est venue pour les mêmes secrets, et son chef, Regula van Hydrus, tient la salle d’entrée. Si vous perdez, l’archevêque et l’Empire passeront devant vous."
+        ],
+        "defeat": [
+          "La lame-pistolet de Regula tire et tranche d’un seul geste. Ses soldats tirent depuis les murs et vous obligent à bouger. Une balle vous touche à la jambe. Sa lame frappe votre dos, et vous tombez en avant sur le sol de métal. Vous ne pouvez plus vous relever.",
+          "Regula regarde la salle. Il n’y a pas de chaise. Il doit écrire un rapport pour l’Empire. Il vous regarde, couchée face contre le sol. « Ça ira », dit-il. Il s’assoit sur votre dos, sort un petit carnet et une plume, et commence à écrire. Tout son poids vous écrase contre le sol froid.",
+          "Il écrit lentement et avec soin. Quand il réfléchit, il déplace son poids. Quand il lui faut un détail, il demande à un soldat et reprend l’écriture. Vous essayez de vous relever sur les mains. Il vous remet à plat en s’accoudant sur votre épaule, sans lever les yeux de la page. Une fois, il tapote l’arrière de votre tête avec sa plume pendant qu’il cherche un mot. Quand le rapport est fini, il le relit, le signe et le donne à un messager. Puis il se lève, époussette son manteau et mène ses soldats dans le laboratoire."
+        ]
+      },
+      "zh": {
+        "title": "长凳",
+        "reason": "雷古拉把你的背当长凳坐着，写完了他的战报",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。伊修加德的教皇托尔丹飞去了魔大陆阿济兹拉，那是古代亚拉戈帝国藏在天上的土地。他打算在那里的魔科学研究所，把自己和他的骑士变成神。你跟着他走了进去。可是加雷马帝国的第六军团也为了同样的秘密来了，军团长雷古拉·范·休著斯守着研究所的入口大厅。你要是输了，教皇和帝国都会走在你前面。"
+        ],
+        "defeat": [
+          "雷古拉的枪刃开枪和砍击连成一个流畅的动作。他的士兵从墙边开枪，逼得你不停地跑。一颗子弹打中了你的腿。他的刀砍在你背上，你朝前扑倒在金属地板上，起不来了。",
+          "雷古拉看了看大厅。这里没有椅子。他还要给帝国写一份战报。他看了看脸朝下趴在地上的你。“这个就行。”他说。他在你背上坐下，拿出一个小本子和一支笔，开始写。他全身的重量把你压得紧贴在冰冷的地板上。",
+          "他写得又慢又仔细。想事情的时候，他就挪一挪身子。需要什么情况，他就问一个士兵，然后接着写。你想用手把身子撑起来。他头也不抬，把胳膊肘往你肩膀上一靠，就把你压了回去。有一次他想不出一个词，就用笔在你后脑勺上敲了敲。战报写完了，他从头读了一遍，签上名，交给一个传令兵。然后他站起来，拍了拍外套，带着士兵走进了研究所。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614758
+    ],
+    "note": "Warrior of Light; the Aetherochemical Research Facility, the inner gate; Harmachis, Allagan machine sphinx",
+    "text": {
+      "en": {
+        "title": "Wrong Answer",
+        "reason": "Harmachis pressed you down with its paw for each wrong answer",
+        "background": [
+          "You are the Warrior of Light. You have passed the entrance hall of the Aetherochemical Research Facility on Azys Lla, where Regula's legion fought you. Archbishop Thordan is somewhere ahead. At the inner gate stands Harmachis, an ancient Allagan machine shaped like a sphinx: a lion's body with a human face. It was built to test anyone who wants to pass. If you lose, the gate stays shut."
+        ],
+        "defeat": [
+          "Harmachis changes its shape in battle. It fires beams, then turns into a beast and charges. Its paws knock you across the floor. A beam hits your chest, and you fall at the foot of the gate. You cannot rise.",
+          "Harmachis walks to you and lowers its human face. “Visitor,” it says in a flat voice. “The test is not finished. Answer, and you may pass.” It places one heavy metal paw on your back. “What walks on four legs in the morning, two at noon, and lies on the floor at night?”",
+          "You do not answer. “Incorrect,” it says. The paw presses down, and your breath goes out. “Next question.” It asks about Allagan numbers, about stars and about old kings. You do not know any of the answers. After each one, it says “Incorrect,” and the paw presses down. It counts out loud: “Zero correct. Twenty incorrect.” Then it gives the answer to its first riddle: “You.” It writes your score into the gate's memory. The gate's lights show the score to everyone who passes after. Harmachis keeps its paw on your back and begins the test again from the first question."
+        ]
+      },
+      "ja": {
+        "title": "不正解",
+        "reason": "ハルマキスはあなたになぞを出し、まちがえるたびに前足で押しつぶした",
+        "background": [
+          "あなたは光の戦士だ。あなたはアジス・ラーの魔科学研究所の入口の広間を越えた。そこではレグラの軍団があなたと戦った。教皇トールダンは、この先のどこかにいる。奥の門には、ハルマキスが立っている。スフィンクスの形をした古代アラグの機械だ。ししの体に人間の顔を持つ。通ろうとする者を試すために作られた。負ければ、門は閉じたままになる。"
+        ],
+        "defeat": [
+          "ハルマキスは戦いの中で形を変える。光線を撃ち、次は獣の形になって突進してくる。前足があなたを床の上ではね飛ばす。光線が胸に当たり、あなたは門の下に倒れる。起き上がれない。",
+          "ハルマキスはあなたのところへ歩いてきて、人間の顔を下げる。「訪問者よ」と平たい声で言う。「試験はまだ終わっていない。答えよ。そうすれば通してやる」。それは重い鉄の前足を一本、あなたの背中にのせる。「朝は四本足で歩き、昼は二本足で歩き、夜は床に倒れているものは何か」。",
+          "あなたは答えない。「不正解」。前足が押しつけられ、あなたの息がぬける。「次の問題」。それはアラグの数について、星について、昔の王たちについてたずねる。あなたはどの答えも知らない。一問ごとに「不正解」と言い、前足が押しつけられる。それは声に出して数える。「正解ゼロ。不正解二十」。それから最初のなぞの答えを言う。「おまえだ」。それはあなたの点数を門の記録に書きこむ。門の明かりは、あとから通るすべての者にその点数を見せる。ハルマキスは前足をあなたの背中にのせたまま、最初の問題からまた試験を始める。"
+        ]
+      },
+      "de": {
+        "title": "Falsche Antwort",
+        "reason": "Harmachis drückte dich bei jeder falschen Antwort nieder",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Eingangshalle des Ätherochemischen Forschungslabors auf Azys Lla hinter dir, wo Regulas Legion gegen dich kämpfte. Erzbischof Thordan ist irgendwo vor dir. Am inneren Tor steht Harmachis, eine uralte allagische Maschine in Gestalt einer Sphinx: ein Löwenkörper mit einem Menschengesicht. Sie wurde gebaut, um jeden zu prüfen, der passieren will. Wenn du verlierst, bleibt das Tor geschlossen."
+        ],
+        "defeat": [
+          "Harmachis wechselt im Kampf seine Gestalt. Er schießt Strahlen, dann wird er zu einem Tier und stürmt los. Seine Pranken schleudern dich über den Boden. Ein Strahl trifft deine Brust, und du fällst am Fuß des Tores. Du kommst nicht hoch.",
+          "Harmachis kommt zu dir und senkt sein Menschengesicht. „Besucherin“, sagt er mit flacher Stimme. „Die Prüfung ist nicht beendet. Antworte, dann darfst du passieren.“ Er legt eine schwere Metallpranke auf deinen Rücken. „Was geht morgens auf vier Beinen, mittags auf zwei und liegt abends auf dem Boden?“",
+          "Du antwortest nicht. „Falsch“, sagt er. Die Pranke drückt nach unten, und dir geht die Luft aus. „Nächste Frage.“ Er fragt nach allagischen Zahlen, nach Sternen und alten Königen. Du kennst keine Antwort. Nach jeder sagt er „Falsch“, und die Pranke drückt nach unten. Er zählt laut: „Null richtig. Zwanzig falsch.“ Dann nennt er die Antwort auf sein erstes Rätsel: „Du.“ Er schreibt dein Ergebnis in das Gedächtnis des Tores. Die Lichter des Tores zeigen es jedem, der später vorbeikommt. Harmachis lässt die Pranke auf deinem Rücken und beginnt die Prüfung wieder mit der ersten Frage."
+        ]
+      },
+      "fr": {
+        "title": "Mauvaise réponse",
+        "reason": "Horemakhet vous écrasait de sa patte à chaque mauvaise réponse",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé la salle d’entrée du Laboratoire de magismologie d’Azys Lla, où la légion de Regula vous a combattue. L’archevêque Thordan est quelque part devant. À la porte intérieure se tient Horemakhet, une ancienne machine allagienne en forme de sphinx : un corps de lion avec un visage humain. Elle a été construite pour mettre à l’épreuve tous ceux qui veulent passer. Si vous perdez, la porte reste fermée."
+        ],
+        "defeat": [
+          "Horemakhet change de forme pendant le combat. Il tire des rayons, puis devient une bête et charge. Ses pattes vous projettent sur le sol. Un rayon vous frappe la poitrine, et vous tombez au pied de la porte. Vous ne pouvez plus vous relever.",
+          "Horemakhet marche vers vous et baisse son visage humain. « Visiteuse, dit-il d’une voix plate. L’épreuve n’est pas finie. Réponds, et tu pourras passer. » Il pose une lourde patte de métal sur votre dos. « Qu’est-ce qui marche à quatre pattes le matin, à deux pattes à midi, et qui est couché par terre le soir ? »",
+          "Vous ne répondez pas. « Incorrect », dit-il. La patte appuie, et votre souffle sort. « Question suivante. » Il vous interroge sur les nombres d’Allag, sur les étoiles et sur les anciens rois. Vous ne connaissez aucune réponse. Après chacune, il dit « Incorrect », et la patte appuie. Il compte à voix haute : « Zéro juste. Vingt faux. » Puis il donne la réponse à sa première énigme : « Toi. » Il écrit votre résultat dans la mémoire de la porte. Les lumières de la porte le montrent à tous ceux qui passent ensuite. Horemakhet garde sa patte sur votre dos et recommence l’épreuve à la première question."
+        ]
+      },
+      "zh": {
+        "title": "答错了",
+        "reason": "赫鲁玛奇斯给你出谜题，你每答错一题，它就用爪子压你一下",
+        "background": [
+          "你是光之战士。你过了阿济兹拉魔科学研究所的入口大厅，雷古拉的军团在那里和你打过一仗。教皇托尔丹就在前面某个地方。内门前站着赫鲁玛奇斯，一台古代亚拉戈的机器，样子像斯芬克斯：狮子的身体，人的脸。它是造来考验每一个想通过的人的。你要是输了，门就一直关着。"
+        ],
+        "defeat": [
+          "赫鲁玛奇斯在战斗中不断变换形状。它先射出光线，又变成野兽冲过来。它的爪子把你在地板上掀了出去。一道光线打中你的胸口，你倒在了门下，起不来了。",
+          "赫鲁玛奇斯走到你面前，把它那张人脸低下来。“来访者，”它用平平的声音说，“考试还没有结束。回答问题，你就可以通过。”它把一只沉重的铁爪放在你的背上。“什么东西早上用四条腿走路，中午用两条腿走路，晚上躺在地板上？”",
+          "你没有回答。“错误。”它说。铁爪往下一压，你的气一下子被挤了出来。“下一题。”它问亚拉戈的数字，问星星，问古代的国王。你一个答案也不知道。每问完一题，它就说“错误”，铁爪就往下压一次。它大声数着：“答对零题，答错二十题。”然后它说出第一道谜题的答案：“你。”它把你的分数写进了大门的记录里，大门的灯会把这个分数显示给以后经过的每一个人看。赫鲁玛奇斯的爪子一直放在你背上，又从第一题开始考你。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147680294
+    ],
+    "note": "Warrior of Light; the Aetherochemical Research Facility, the hall before the last chamber; Igeyorhm, Ascian of ice",
+    "text": {
+      "en": {
+        "title": "Under the Ice",
+        "reason": "Igeyorhm froze you in ice and wrote your title on it",
+        "background": [
+          "You are the Warrior of Light. You have passed Harmachis at the inner gate of the Aetherochemical Research Facility on Azys Lla. In the hall before the last chamber, a woman in a black robe and a red mask steps out of the air. She is Igeyorhm, one of the Ascians, the ancient beings who work in secret to bring back a dark god. She has helped Archbishop Thordan become what he is. If you lose, no one reaches the last chamber."
+        ],
+        "defeat": [
+          "Igeyorhm fills the hall with frost. Spears of ice rise from the floor and strike your legs. A storm of ice hits you from above. Your arms grow stiff with cold, and you fall onto the frozen floor.",
+          "Igeyorhm walks to you. Her steps make no sound. “Hydaelyn's champion,” she says. “You are warm, and you are weak.” She lifts her hand. Water rises from the floor around you and turns to ice. It closes over your boots, then your legs, then your body. You try to pull your arms out, but the ice holds them. It stops at your chin. Only your face is left free.",
+          "She kneels and looks at you through the clear ice. Then she writes on the ice above your chest with one fingertip, and the letters freeze white: “The Champion of Hydaelyn.” She stands up and looks at her work. “The ones who come after you will read it,” she says. She turns the block so that the words face the door. Then she walks into the last chamber. Your breath makes small clouds above the ice."
+        ]
+      },
+      "ja": {
+        "title": "氷の下で",
+        "reason": "イゲオルムはあなたを氷のかたまりに閉じこめ、その上に指で称号を書いた",
+        "background": [
+          "あなたは光の戦士だ。あなたはアジス・ラーの魔科学研究所の奥の門で、ハルマキスを越えた。最後の部屋の前の広間で、黒い衣に赤い仮面の女が、空中から現れる。アシエン・イゲオルムだ。アシエンは、闇の神をよみがえらせるために陰で動く古代の者たちだ。彼女は教皇トールダンが今の姿になるのを助けた。負ければ、だれも最後の部屋にたどり着けない。"
+        ],
+        "defeat": [
+          "イゲオルムは広間を霜で満たす。氷の槍が床から生えて、あなたの足を打つ。上からは氷の嵐が降ってくる。寒さで腕がこわばり、あなたはこおった床に倒れる。",
+          "イゲオルムがあなたのところへ歩いてくる。足音はしない。「ハイデリンの使徒。おまえは温かくて、弱い」。彼女が手を上げる。あなたのまわりの床から水がわき上がり、氷に変わる。氷はブーツを、足を、体をおおっていく。腕を引きぬこうとするが、氷が放さない。氷はあなたのあごのところで止まる。顔だけが外に残される。",
+          "彼女はひざをつき、すきとおった氷ごしにあなたを見る。それから、あなたの胸の上の氷に指先で字を書く。文字は白くこおりつく。「ハイデリンの使徒」。彼女は立ち上がり、できばえをながめる。「おまえのあとに来る者が、これを読むだろう」。彼女は文字が扉のほうを向くように、氷のかたまりの向きを変える。それから最後の部屋へ入っていく。あなたの息が、氷の上で小さな白い雲になる。"
+        ]
+      },
+      "de": {
+        "title": "Unter dem Eis",
+        "reason": "Igeyorhm fror dich in Eis ein und schrieb deinen Titel darauf",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist an Harmachis am inneren Tor des Ätherochemischen Forschungslabors auf Azys Lla vorbeigekommen. In der Halle vor der letzten Kammer tritt eine Frau in schwarzer Robe und roter Maske aus der Luft. Es ist Igeyorhm, eine der Ascians, uralte Wesen, die im Geheimen einen dunklen Gott zurückbringen wollen. Sie hat Erzbischof Thordan geholfen, zu werden, was er ist. Wenn du verlierst, erreicht niemand die letzte Kammer."
+        ],
+        "defeat": [
+          "Igeyorhm füllt die Halle mit Frost. Speere aus Eis steigen aus dem Boden und treffen deine Beine. Ein Eissturm trifft dich von oben. Deine Arme werden steif vor Kälte, und du fällst auf den gefrorenen Boden.",
+          "Igeyorhm geht zu dir. Ihre Schritte machen keinen Laut. „Hydaelyns Streiterin“, sagt sie. „Du bist warm, und du bist schwach.“ Sie hebt die Hand. Wasser steigt um dich aus dem Boden und wird zu Eis. Es schließt sich über deinen Stiefeln, dann deinen Beinen, dann deinem Körper. Du versuchst, die Arme herauszuziehen, aber das Eis hält sie fest. Es endet an deinem Kinn. Nur dein Gesicht bleibt frei.",
+          "Sie kniet sich hin und sieht dich durch das klare Eis an. Dann schreibt sie mit einer Fingerspitze auf das Eis über deiner Brust, und die Buchstaben frieren weiß: „Die Streiterin Hydaelyns.“ Sie steht auf und betrachtet ihr Werk. „Die, die nach dir kommen, werden es lesen“, sagt sie. Sie dreht den Block, sodass die Worte zur Tür zeigen. Dann geht sie in die letzte Kammer. Dein Atem macht kleine Wolken über dem Eis."
+        ]
+      },
+      "fr": {
+        "title": "Sous la glace",
+        "reason": "Igeyorhm vous a prise dans la glace et y a écrit votre titre",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé Horemakhet à la porte intérieure du Laboratoire de magismologie d’Azys Lla. Dans la salle avant la dernière chambre, une femme en robe noire et masque rouge sort de l’air. C’est Igeyorhm, une des Ascians, des êtres anciens qui agissent en secret pour ramener un dieu noir. Elle a aidé l’archevêque Thordan à devenir ce qu’il est. Si vous perdez, personne n’atteindra la dernière chambre."
+        ],
+        "defeat": [
+          "Igeyorhm remplit la salle de givre. Des lances de glace sortent du sol et frappent vos jambes. Une tempête de glace vous tombe dessus. Vos bras deviennent raides de froid, et vous tombez sur le sol gelé.",
+          "Igeyorhm marche vers vous. Ses pas ne font aucun bruit. « La championne d’Hydaelyn, dit-elle. Tu es chaude, et tu es faible. » Elle lève la main. De l’eau monte du sol autour de vous et devient de la glace. Elle se referme sur vos bottes, puis sur vos jambes, puis sur votre corps. Vous essayez de retirer vos bras, mais la glace les tient. Elle s’arrête à votre menton. Seul votre visage reste libre.",
+          "Elle s’agenouille et vous regarde à travers la glace claire. Puis elle écrit sur la glace, au-dessus de votre poitrine, du bout d’un doigt, et les lettres gèlent en blanc : « La Championne d’Hydaelyn. » Elle se relève et regarde son travail. « Ceux qui viendront après toi le liront », dit-elle. Elle tourne le bloc pour que les mots fassent face à la porte. Puis elle entre dans la dernière chambre. Votre souffle fait de petits nuages au-dessus de la glace."
+        ]
+      },
+      "zh": {
+        "title": "冰下",
+        "reason": "以格约姆把你冻进一块冰里，用指尖在冰上写下你的称号",
+        "background": [
+          "你是光之战士。你在阿济兹拉魔科学研究所的内门过了赫鲁玛奇斯这一关。在最后一个房间前面的大厅里，一个穿黑袍、戴红面具的女人从空中走了出来。她是无影以格约姆。无影是一群古老的存在，暗中想让一个黑暗之神复活。她帮助教皇托尔丹变成了现在的样子。你要是输了，就没有人能走进最后的房间。"
+        ],
+        "defeat": [
+          "以格约姆让大厅里结满了霜。冰枪从地上长出来，刺在你腿上。一场冰暴从上面砸下来。你的胳膊冻僵了，你倒在了结冰的地板上。",
+          "以格约姆朝你走过来，脚步一点声音也没有。“海德林的使徒，”她说，“你是温暖的，也是弱小的。”她抬起手。水从你身边的地上涌出来，变成了冰。冰盖住了你的靴子，然后是腿，然后是身子。你想把胳膊抽出来，可冰紧紧地冻住了它们。冰一直冻到你的下巴才停下，只留下你的脸。",
+          "她跪下来，隔着透明的冰看着你。然后她用一根指尖在你胸口上方的冰面上写字，字一写出来就冻成了白色：“海德林的使徒”。她站起来看了看自己写的字。“后来的人会读到它的。”她说。她把冰块转过来，让字对着门口。然后她走进了最后的房间。你呼出的气在冰面上变成一小团一小团的白雾。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483686
+    ],
+    "note": "Warrior of Light; the Aetherochemical Research Facility, the last chamber; Ascian Prime (Lahabrea and Igeyorhm joined)",
+    "text": {
+      "en": {
+        "title": "The Hem of the Robe",
+        "reason": "Ascian Prime made you kiss the hem of its robe",
+        "background": [
+          "You are the Warrior of Light. You have reached the last chamber of the Aetherochemical Research Facility on Azys Lla. Here the two Ascians, Lahabrea and Igeyorhm, have joined their power into one great being called Ascian Prime. The Ascians serve Zodiark, a dark god they want to bring back. They have always hated you, because you serve the goddess Hydaelyn, Zodiark's enemy. If you lose, the Ascians win the day."
+        ],
+        "defeat": [
+          "Ascian Prime speaks with two voices at once. Fire and ice fall on you together. Dark shapes rise from the floor and hold your legs. A great blast of power throws you across the chamber, and you fall at the foot of the dais.",
+          "Ascian Prime stands over you. Its long black robe touches the floor beside your face. “Hydaelyn's champion,” it says in both voices. “For ten thousand years your goddess has fought ours. Today you will learn whom you should have served.” Dark hands of shadow take your arms and pull you up to your knees.",
+          "The shadows bend you forward until your face is near the hem of its robe. “Kiss it,” says Ascian Prime. “In the name of Zodiark.” You turn your face away. The shadows turn it back and push it down. Your lips touch the cold black cloth. “Again,” it says. They push you down again. It makes you do it three times, once for each of the old Ascian vows. Then it lifts its robe away from you as if you had made it dirty. The shadows let go, and you fall on your face. Ascian Prime turns its back on you and goes on with its work."
+        ]
+      },
+      "ja": {
+        "title": "衣のすそ",
+        "reason": "アシエン・プライムは闇の神の名において、あなたに自分の衣のすそに口づけさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたはアジス・ラーの魔科学研究所の最後の部屋にたどり着いた。ここでは、二人のアシエン、ラハブレアとイゲオルムが力を一つに合わせ、アシエン・プライムという大きな存在になっている。アシエンは、よみがえらせたい闇の神ゾディアークに仕えている。彼らはずっとあなたを憎んできた。あなたがゾディアークの敵である女神ハイデリンに仕えているからだ。負ければ、アシエンの勝ちとなる。"
+        ],
+        "defeat": [
+          "アシエン・プライムは二つの声で同時に話す。炎と氷がいっしょにあなたの上に降ってくる。黒い影が床から立ち上がり、あなたの足をつかむ。大きな力の爆発があなたを部屋の向こうまで吹き飛ばし、あなたは壇の下に倒れる。",
+          "アシエン・プライムがあなたの前に立つ。長い黒い衣のすそが、あなたの顔の横の床にふれる。「ハイデリンの使徒よ」と二つの声が言う。「一万年のあいだ、おまえの女神は我らの神と戦ってきた。今日、おまえは本当はだれに仕えるべきだったかを知る」。影の黒い手があなたの腕をつかみ、ひざ立ちに引き起こす。",
+          "影はあなたを前にかがませ、顔が衣のすそに近づくまで押す。「口づけよ。ゾディアークの名において」。あなたは顔をそむける。影があなたの顔を戻し、下へ押す。あなたのくちびるが冷たい黒い布にふれる。「もう一度」。影がまた押し下げる。古いアシエンの誓いの数に合わせて、それはこれを三回させる。それから、よごれたものを避けるように、あなたから衣のすそを引く。影が手を放し、あなたはうつぶせに倒れる。アシエン・プライムはあなたに背を向け、自分の仕事を続ける。"
+        ]
+      },
+      "de": {
+        "title": "Der Saum der Robe",
+        "reason": "Der Prim-Ascian ließ dich den Saum seiner Robe küssen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die letzte Kammer des Ätherochemischen Forschungslabors auf Azys Lla erreicht. Hier haben die beiden Ascians Lahabrea und Igeyorhm ihre Kraft zu einem großen Wesen vereint, dem Prim-Ascian. Die Ascians dienen Zodiark, einem dunklen Gott, den sie zurückbringen wollen. Sie haben dich immer gehasst, denn du dienst der Göttin Hydaelyn, Zodiarks Feindin. Wenn du verlierst, gewinnen die Ascians."
+        ],
+        "defeat": [
+          "Der Prim-Ascian spricht mit zwei Stimmen zugleich. Feuer und Eis fallen zusammen auf dich. Dunkle Gestalten steigen aus dem Boden und halten deine Beine fest. Ein gewaltiger Kraftstoß schleudert dich durch die Kammer, und du fällst am Fuß des Podests.",
+          "Der Prim-Ascian steht über dir. Seine lange schwarze Robe berührt den Boden neben deinem Gesicht. „Hydaelyns Streiterin“, sagt er mit beiden Stimmen. „Zehntausend Jahre hat deine Göttin gegen unseren Gott gekämpft. Heute lernst du, wem du hättest dienen sollen.“ Dunkle Schattenhände packen deine Arme und ziehen dich auf die Knie.",
+          "Die Schatten beugen dich nach vorn, bis dein Gesicht nahe am Saum seiner Robe ist. „Küss ihn“, sagt der Prim-Ascian. „Im Namen Zodiarks.“ Du drehst das Gesicht weg. Die Schatten drehen es zurück und drücken es hinunter. Deine Lippen berühren den kalten schwarzen Stoff. „Noch einmal“, sagt er. Sie drücken dich wieder hinunter. Er lässt es dich dreimal tun, einmal für jedes der alten Gelübde der Ascians. Dann zieht er seine Robe von dir weg, als hättest du sie beschmutzt. Die Schatten lassen los, und du fällst aufs Gesicht. Der Prim-Ascian wendet dir den Rücken zu und setzt seine Arbeit fort."
+        ]
+      },
+      "fr": {
+        "title": "L’ourlet de la robe",
+        "reason": "Le Primo-Ascien vous a fait embrasser l’ourlet de sa robe",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez atteint la dernière chambre du Laboratoire de magismologie d’Azys Lla. Ici, les deux Ascians Lahabrea et Igeyorhm ont uni leur pouvoir en un seul grand être, le Primo-Ascien. Les Ascians servent Zordiarche, un dieu noir qu’ils veulent ramener. Ils vous ont toujours haïe, parce que vous servez la déesse Hydaelyn, l’ennemie de Zordiarche. Si vous perdez, les Ascians l’emportent."
+        ],
+        "defeat": [
+          "Le Primo-Ascien parle avec deux voix à la fois. Le feu et la glace tombent ensemble sur vous. Des formes sombres sortent du sol et vous tiennent les jambes. Une grande explosion de pouvoir vous projette à travers la chambre, et vous tombez au pied de l’estrade.",
+          "Le Primo-Ascien se tient au-dessus de vous. Sa longue robe noire touche le sol à côté de votre visage. « Championne d’Hydaelyn, dit-il de ses deux voix. Depuis dix mille ans, ta déesse combat notre dieu. Aujourd’hui, tu vas apprendre qui tu aurais dû servir. » Des mains d’ombre vous prennent les bras et vous mettent à genoux.",
+          "Les ombres vous penchent en avant jusqu’à ce que votre visage soit près de l’ourlet de sa robe. « Embrasse-le, dit le Primo-Ascien. Au nom de Zordiarche. » Vous détournez le visage. Les ombres le ramènent et le poussent vers le bas. Vos lèvres touchent le tissu noir et froid. « Encore », dit-il. Elles vous poussent encore. Il vous le fait faire trois fois, une fois pour chacun des anciens vœux des Ascians. Puis il retire sa robe de vous comme si vous l’aviez salie. Les ombres vous lâchent, et vous tombez face contre le sol. Le Primo-Ascien vous tourne le dos et reprend son travail."
+        ]
+      },
+      "zh": {
+        "title": "袍角",
+        "reason": "至尊无影以黑暗之神的名义，逼你亲吻自己的袍角",
+        "background": [
+          "你是光之战士。你来到了阿济兹拉魔科学研究所的最后一个房间。在这里，两个无影拉哈布雷亚和以格约姆把力量合在一起，变成了一个叫至尊无影的巨大存在。无影侍奉一个叫佐迪亚克的黑暗之神，想让它复活。他们一直恨你，因为你侍奉佐迪亚克的敌人，女神海德林。你要是输了，就是无影赢了。"
+        ],
+        "defeat": [
+          "至尊无影用两个声音同时说话。火焰和冰一起朝你落下来。黑影从地上升起来，抓住你的腿。一股巨大的力量爆开，把你从房间这头甩到那头，你倒在了高台下面。",
+          "至尊无影站在你面前，它长长的黑袍垂在你脸旁边的地上。“海德林的使徒，”它用两个声音说，“一万年来，你的女神一直在和我们的神作对。今天你就会知道，你本该侍奉的是谁。”影子做的黑手抓住你的胳膊，把你拉起来跪着。",
+          "影子把你往前按，直到你的脸凑到它的袍角前。“亲吻它，”至尊无影说，“以佐迪亚克的名义。”你把脸转开。影子把你的脸扳回来，往下按。你的嘴唇碰到了冰冷的黑布。“再来。”它说。影子又把你按下去。它让你亲了三次，无影的古老誓言有几条，就亲几次。然后它把袍角从你面前拉开，像是被你弄脏了一样。影子松开了手，你脸朝下倒在地上。至尊无影转过身去，继续做它的事。"
+        ]
+      }
+    }
+  }
+]

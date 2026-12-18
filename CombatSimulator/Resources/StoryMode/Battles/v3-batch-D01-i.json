@@ -1,0 +1,274 @@
+[
+  {
+    "battles": [
+      2147483665
+    ],
+    "note": "Famous adventurer; Pharos Sirius, the lamp room at the top of the lighthouse; siren and her drowned",
+    "text": {
+      "en": {
+        "title": "In the Siren’s Choir",
+        "reason": "The siren made you sing in her choir of the drowned, out of tune, for hours",
+        "background": [
+          "You are an adventurer whose name is known in every city now. Pharos Sirius is a great old lighthouse on the coast of La Noscea. Workers came to repair it, but a siren has taken it, and her song calls up the drowned from the sea. The foreman of the workers asked you to silence her. You have climbed the whole tower to the lamp room at the top. If you lose, the work on the lighthouse never begins."
+        ],
+        "defeat": [
+          "Her song comes in through the floor and through the bones of your feet. First it makes you strike at shadows. Then it makes you sit down. The drowned crawl up the stairs and take hold of your arms.",
+          "The siren turns to you. The drowned stand in a row behind her, swaying. She sings one line and points at you. Your mouth opens, and the line comes out of you, because the song moves your throat. You sing it badly. The siren stops, frowns and sings the line again. You sing it again. It is still wrong.",
+          "She makes you sing with the drowned, line after line, and she leads with her hand. When your voice cracks, she makes you sing that line once more, alone, while the drowned wait. When you try to close your mouth, the song opens it again. Hours pass. Your voice goes hoarse and thin. Down on the shore, the workers hear it coming from the top of the tower. The siren keeps you singing in her choir, and the work on the lighthouse does not begin."
+        ]
+      },
+      "ja": {
+        "title": "セイレーンの合唱隊",
+        "reason": "セイレーンはあなたを溺れ死んだ者たちの合唱に加え、何時間も音を外したまま歌わせた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。シリウス大灯台は、ラノシアの海岸に立つ大きな古い灯台だ。修理のために職人たちが来たが、セイレーンが灯台を占め、その歌で海から溺れ死んだ者たちを呼び出している。職人の親方は、彼女を黙らせてほしいとあなたに頼んだ。あなたは塔をすべて登り、いちばん上の灯室にたどり着いた。負ければ、灯台の工事は始まらない。"
+        ],
+        "defeat": [
+          "彼女の歌は、床を通り、足の骨を通って入ってくる。まず歌はあなたに影を斬らせる。次に座らせる。溺れ死んだ者たちが階段を這い上がってきて、あなたの腕をつかむ。",
+          "セイレーンはあなたの方を向く。溺れ死んだ者たちが彼女の後ろに一列に並び、体を揺らしている。彼女は一節を歌い、あなたを指さす。あなたの口が開き、その一節があなたから出てくる。歌があなたののどを動かしているのだ。あなたは下手に歌う。セイレーンは歌をやめ、顔をしかめ、もう一度その一節を歌う。あなたもまた歌う。まだ違う。",
+          "彼女はあなたを溺れ死んだ者たちと一緒に、一節また一節と歌わせ、手で拍子をとる。あなたの声が裏返ると、溺れ死んだ者たちを待たせて、その一節をあなた一人にもう一度歌わせる。口を閉じようとすると、歌がまた口を開かせる。何時間もたつ。声はかすれて細くなる。下の海岸で、職人たちは塔のてっぺんからその声が聞こえてくるのを耳にする。セイレーンはあなたを合唱隊で歌わせ続け、灯台の工事は始まらない。"
+        ]
+      },
+      "de": {
+        "title": "Im Chor der Sirene",
+        "reason": "Die Sirene ließ dich stundenlang falsch in ihrem Chor der Ertrunkenen singen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Pharos Sirius ist ein großer alter Leuchtturm an der Küste von La Noscea. Handwerker kamen, um ihn zu reparieren, aber eine Sirene hat ihn eingenommen, und ihr Lied ruft die Ertrunkenen aus dem Meer. Der Meister der Handwerker hat dich gebeten, sie zum Schweigen zu bringen. Du bist den ganzen Turm hinauf bis zum Lampenraum gestiegen. Wenn du verlierst, beginnt die Arbeit am Leuchtturm nie."
+        ],
+        "defeat": [
+          "Ihr Lied kommt durch den Boden und durch die Knochen deiner Füße. Zuerst lässt es dich nach Schatten schlagen. Dann lässt es dich niedersitzen. Die Ertrunkenen kriechen die Treppe herauf und packen deine Arme.",
+          "Die Sirene wendet sich dir zu. Die Ertrunkenen stehen in einer Reihe hinter ihr und schwanken. Sie singt eine Zeile und zeigt auf dich. Dein Mund öffnet sich, und die Zeile kommt aus dir heraus, weil das Lied deine Kehle bewegt. Du singst sie schlecht. Die Sirene hält inne, runzelt die Stirn und singt die Zeile noch einmal. Du singst sie wieder. Sie ist immer noch falsch.",
+          "Sie lässt dich mit den Ertrunkenen singen, Zeile um Zeile, und gibt mit der Hand den Takt. Wenn deine Stimme bricht, lässt sie dich die Zeile allein wiederholen, während die Ertrunkenen warten. Wenn du den Mund schließen willst, öffnet das Lied ihn wieder. Stunden vergehen. Deine Stimme wird heiser und dünn. Unten am Ufer hören die Handwerker sie von der Turmspitze kommen. Die Sirene lässt dich weiter in ihrem Chor singen, und die Arbeit am Leuchtturm beginnt nicht."
+        ]
+      },
+      "fr": {
+        "title": "Dans le chœur de la sirène",
+        "reason": "La sirène vous a fait chanter faux dans son chœur de noyés",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Le Phare de Sirius est un grand vieux phare sur la côte de La Noscea. Des ouvriers sont venus le réparer, mais une sirène l’a pris, et son chant fait monter les noyés de la mer. Le contremaître des ouvriers vous a demandé de la faire taire. Vous avez gravi toute la tour jusqu’à la salle de la lanterne, au sommet. Si vous perdez, les travaux du phare ne commencent jamais."
+        ],
+        "defeat": [
+          "Son chant entre par le sol et par les os de vos pieds. D’abord il vous fait frapper des ombres. Puis il vous fait vous asseoir. Les noyés montent l’escalier en rampant et vous prennent par les bras.",
+          "La sirène se tourne vers vous. Les noyés se tiennent en rang derrière elle et se balancent. Elle chante un vers et vous montre du doigt. Votre bouche s’ouvre, et le vers sort de vous, parce que le chant fait bouger votre gorge. Vous le chantez mal. La sirène s’arrête, fronce les sourcils et chante le vers encore. Vous le chantez encore. Il est toujours faux.",
+          "Elle vous fait chanter avec les noyés, vers après vers, en battant la mesure de la main. Quand votre voix se casse, elle vous fait reprendre le vers seule, pendant que les noyés attendent. Quand vous essayez de fermer la bouche, le chant la rouvre. Les heures passent. Votre voix devient rauque et mince. En bas, sur le rivage, les ouvriers l’entendent venir du haut de la tour. La sirène vous garde dans son chœur, et les travaux du phare ne commencent pas."
+        ]
+      },
+      "zh": {
+        "title": "塞壬的合唱队",
+        "reason": "塞壬让你加入溺死者的合唱，跑着调唱了好几个小时",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。天狼星灯塔是拉诺西亚海岸上一座古老的大灯塔。工匠们来修灯塔，可是一个塞壬占了这里，她的歌声把溺死的人从海里唤了上来。工匠的工头请你让她闭嘴。你爬完了整座塔，来到最顶上的灯室。你要是输了，灯塔的工程就永远开不了工。"
+        ],
+        "defeat": [
+          "她的歌声从地板里、从你脚上的骨头里钻进来。歌声先让你对着影子乱砍。接着让你坐下。溺死的人从楼梯上爬上来，抓住了你的胳膊。",
+          "塞壬转向你。溺死的人在她身后站成一排，摇来摇去。她唱了一句，然后指着你。你的嘴张开了，这一句从你嘴里唱了出来，因为歌声在牵动你的喉咙。你唱得很难听。塞壬停下来，皱起眉头，又唱了一遍这一句。你又唱了一遍。还是不对。",
+          "她让你和溺死的人一起唱，一句接一句，她用手打着拍子。你的声音一破，她就让溺死的人等着，叫你一个人把这一句再唱一遍。你想闭上嘴，歌声又把它打开。几个小时过去了。你的嗓子哑了，声音越来越细。下面海岸上，工匠们听见这声音从塔顶传下来。塞壬让你一直在她的合唱队里唱下去，灯塔的工程开不了工。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549201
+    ],
+    "note": "Famous adventurer; Pharos Sirius, the flood cellar and lower floors; Symond the Unsinkable and his hounds",
+    "text": {
+      "en": {
+        "title": "Target Practice",
+        "reason": "Symond used you for target practice",
+        "background": [
+          "You are an adventurer whose name is known in every city now. A siren has taken Pharos Sirius, the old lighthouse on the coast of La Noscea, and filled it with the dead. A guard outside told you to go in through the flood cellar to surprise her. In the lower floors you meet Symond the Unsinkable, a dead sailor with a gun whose shots grow crystals. His hounds run beside him. If you lose, you never climb higher than the cellar."
+        ],
+        "defeat": [
+          "His shots take root. One crystal sits in your shoulder, then a second in your hip. They hum to each other, and when the third arrives there is a bang that blows you down the steps.",
+          "Symond’s hounds bring you back up the steps in their teeth. They stand you against the wall and hold your arms until you stop sliding down. Symond walks back ten paces and loads. “The shoulder,” he says, and shoots. A crystal grows in your shoulder. He nods.",
+          "“The knee.” He shoots, and a crystal grows in your knee. You fall. The hounds set you up against the wall again. “The other shoulder.” Each time three crystals hum together, the bang throws you down the steps, and the hounds fetch you back. Symond scratches a mark on the wall for each good shot. When his powder runs out, he sits on the steps with his hounds and cleans his gun. You are left standing against the wall, covered in humming crystals."
+        ]
+      },
+      "ja": {
+        "title": "射撃の的",
+        "reason": "サイモンドはあなたを壁に立たせて水晶の弾を撃ちこみ、猟犬に何度も連れ戻させた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。ラノシアの海岸の古い灯台、シリウス大灯台はセイレーンに奪われ、死者であふれている。外の見張りの男は、不意をつくために浸水した地下室から入れと教えてくれた。下の階で、あなたは不沈のサイモンドに出会う。撃った弾から水晶が生える銃を持った、死んだ船乗りだ。そばには猟犬たちが走っている。負ければ、あなたは地下室より上へ登れない。"
+        ],
+        "defeat": [
+          "彼の弾は根を張る。一つ目の水晶があなたの肩に、二つ目が腰に生える。水晶は互いに鳴り合い、三つ目が来たとき、破裂音とともにあなたは階段の下へ吹き飛ばされる。",
+          "サイモンドの猟犬たちが、あなたをくわえて階段の上へ連れ戻す。あなたを壁ぎわに立たせ、ずり落ちなくなるまで腕を押さえる。サイモンドは十歩下がり、弾をこめる。「肩」と言って撃つ。あなたの肩に水晶が生える。彼はうなずく。",
+          "「ひざ」。撃つと、あなたのひざに水晶が生える。あなたは倒れる。猟犬たちがまたあなたを壁に立たせる。「反対の肩」。三つの水晶が鳴り合うたびに破裂音があなたを階段の下へ投げ落とし、猟犬が連れ戻す。サイモンドは、うまく当たるたびに壁に印を刻む。火薬がなくなると、彼は猟犬たちと階段に座り、銃の手入れをする。あなたは鳴り続ける水晶にまみれ、壁ぎわに立たされたままだ。"
+        ]
+      },
+      "de": {
+        "title": "Zielübung",
+        "reason": "Symond benutzte dich als Zielscheibe",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Eine Sirene hat Pharos Sirius eingenommen, den alten Leuchtturm an der Küste von La Noscea, und ihn mit Toten gefüllt. Eine Wache draußen riet dir, durch den Flutkeller einzudringen, um sie zu überraschen. In den unteren Stockwerken triffst du auf den unsinkbaren Symond, einen toten Seemann mit einer Flinte, deren Schüsse Kristalle wachsen lassen. Seine Hunde laufen neben ihm. Wenn du verlierst, kommst du nie höher als bis zum Keller."
+        ],
+        "defeat": [
+          "Seine Schüsse schlagen Wurzeln. Ein Kristall sitzt in deiner Schulter, dann ein zweiter in deiner Hüfte. Sie summen einander zu, und als der dritte kommt, wirft dich ein Knall die Treppe hinunter.",
+          "Symonds Hunde tragen dich mit den Zähnen die Treppe wieder hinauf. Sie stellen dich an die Wand und halten deine Arme fest, bis du nicht mehr hinunterrutschst. Symond geht zehn Schritte zurück und lädt. „Die Schulter“, sagt er und schießt. In deiner Schulter wächst ein Kristall. Er nickt.",
+          "„Das Knie.“ Er schießt, und in deinem Knie wächst ein Kristall. Du fällst. Die Hunde stellen dich wieder an die Wand. „Die andere Schulter.“ Jedes Mal, wenn drei Kristalle zusammen summen, wirft dich der Knall die Treppe hinab, und die Hunde holen dich zurück. Für jeden guten Schuss ritzt Symond einen Strich in die Wand. Als sein Pulver aufgebraucht ist, setzt er sich mit seinen Hunden auf die Stufen und putzt seine Flinte. Du bleibst an der Wand stehen, voller summender Kristalle."
+        ]
+      },
+      "fr": {
+        "title": "Exercice de tir",
+        "reason": "Symond s’est servi de vous comme cible",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Une sirène a pris le Phare de Sirius, le vieux phare de la côte de La Noscea, et l’a rempli de morts. Un garde dehors vous a conseillé d’entrer par la cave inondée pour la surprendre. Dans les étages du bas, vous rencontrez Symond l’insubmersible, un marin mort armé d’un fusil dont les balles font pousser des cristaux. Ses chiens courent à ses côtés. Si vous perdez, vous ne monterez jamais plus haut que la cave."
+        ],
+        "defeat": [
+          "Ses balles prennent racine. Un cristal se fixe dans votre épaule, puis un deuxième dans votre hanche. Ils bourdonnent ensemble, et quand le troisième arrive, une détonation vous projette en bas des marches.",
+          "Les chiens de Symond vous remontent l’escalier dans leurs crocs. Ils vous adossent au mur et vous tiennent les bras jusqu’à ce que vous ne glissiez plus. Symond recule de dix pas et recharge. « L’épaule », dit-il, et il tire. Un cristal pousse dans votre épaule. Il hoche la tête.",
+          "« Le genou. » Il tire, et un cristal pousse dans votre genou. Vous tombez. Les chiens vous remettent contre le mur. « L’autre épaule. » Chaque fois que trois cristaux bourdonnent ensemble, la détonation vous jette en bas des marches, et les chiens vous rapportent. Symond grave une marque sur le mur pour chaque bon tir. Quand sa poudre est épuisée, il s’assoit sur les marches avec ses chiens et nettoie son fusil. Vous restez debout contre le mur, couverte de cristaux qui bourdonnent."
+        ]
+      },
+      "zh": {
+        "title": "打靶",
+        "reason": "西蒙德让你靠墙站着往你身上打水晶弹，猎犬一次次把你叼回来",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。一个塞壬占领了拉诺西亚海岸上的古老灯塔天狼星灯塔，让里面挤满了死人。外面的守卫告诉你，从被水淹的地下室进去，可以打她个措手不及。在下面几层，你遇到了不沉者西蒙德，一个死去的水手，他的枪打出的子弹会长出水晶。他的猎犬跑在他身边。你要是输了，就永远爬不出地下室。"
+        ],
+        "defeat": [
+          "他的子弹会生根。一块水晶长在你的肩膀上，又一块长在你的腰上。它们互相嗡嗡作响，第三块一到，就“砰”的一声把你炸下了台阶。",
+          "西蒙德的猎犬用牙叼着你，把你拖回台阶上面。它们让你靠墙站好，按住你的胳膊，直到你不再往下滑。西蒙德往后退了十步，装上子弹。“肩膀。”他说，开了一枪。你的肩膀上长出一块水晶。他点了点头。",
+          "“膝盖。”他开枪，你的膝盖上长出一块水晶。你倒了。猎犬又把你架回墙边。“另一边肩膀。”每次三块水晶一起响，那一声爆炸就把你掀下台阶，猎犬再把你叼回来。西蒙德每打中一枪好的，就在墙上刻一道。火药用完了，他就和猎犬们坐在台阶上擦枪。你被留在墙边站着，身上长满了嗡嗡作响的水晶。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614737
+    ],
+    "note": "Famous adventurer; Pharos Sirius, the open floor with the zu’s nest halfway up the tower; zu, giant bird",
+    "text": {
+      "en": {
+        "title": "Kept Warm with the Eggs",
+        "reason": "The zu pushed you into its nest and sat on you as it sits on its eggs",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You are climbing Pharos Sirius, the old lighthouse on the coast of La Noscea, to stop the siren at the top. Halfway up, the wall of the tower is broken open to the sky. A zu has built its nest there, a giant bird with a hooked beak. Its eggs lie in the nest. If you lose, you never get past the middle of the tower."
+        ],
+        "defeat": [
+          "You know the rule: do not touch the eggs. Your swing goes wide and cracks one shell. A shriek makes the window frames ring. The zu lands on you with its whole weight.",
+          "The zu looks at you and at the cracked egg. Then it pushes you with its beak into the nest, among the eggs. It turns you onto your side and pushes you into the place where the broken egg lay. Then it lowers itself and sits on you. Its feathers are hot and heavy and smell of the sea. You can hardly breathe.",
+          "Each time you try to crawl out, its beak pushes you back. Every hour it stands up and turns the eggs over with its beak so that they warm evenly. It turns you over too, from one side to the other. When an egg begins to crack, the zu chirps to it softly. It does not chirp to you. It pecks at you once to see if you will hatch, and then it settles down on the nest again, with you underneath among the eggs."
+        ]
+      },
+      "ja": {
+        "title": "卵と一緒に温められる",
+        "reason": "ズーはあなたを巣に押しこみ、卵を温めるようにあなたの上に座った",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。頂上のセイレーンを止めるため、ラノシアの海岸の古い灯台、シリウス大灯台を登っている。塔の中ほどで、壁が空に向かって崩れ落ちている。そこに、かぎ形のくちばしを持つ巨大な鳥、ズーが巣を作っている。巣には卵が並んでいる。負ければ、あなたは塔の中ほどから先へ進めない。"
+        ],
+        "defeat": [
+          "決まりは知っている。卵に触るな。だが振った武器がそれ、卵の殻が一つ割れる。叫び声が窓わくを鳴らす。ズーが全身の重みであなたの上に降りてくる。",
+          "ズーはあなたを見て、割れた卵を見る。それからくちばしであなたを巣の中、卵の間へ押しこむ。あなたを横向きにして、割れた卵があった場所に押しこむ。それから体を下ろし、あなたの上に座る。羽根は熱く重く、海のにおいがする。あなたはほとんど息ができない。",
+          "あなたが這い出そうとするたびに、くちばしが押し戻す。一時間ごとにズーは立ち上がり、卵が均等に温まるよう、くちばしで卵を転がす。あなたも転がされ、片側から反対側へ向けられる。卵の一つが割れ始めると、ズーはそれに優しくさえずる。あなたにはさえずらない。あなたがかえるかどうか確かめるために一度つつき、それからまた巣の上に座る。あなたは卵の間で、その下にいる。"
+        ]
+      },
+      "de": {
+        "title": "Mit den Eiern gewärmt",
+        "reason": "Der Montisaurus brütete auf dir wie auf seinen Eiern",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du steigst Pharos Sirius hinauf, den alten Leuchtturm an der Küste von La Noscea, um die Sirene oben aufzuhalten. Auf halber Höhe ist die Turmwand zum Himmel hin aufgebrochen. Dort hat ein Montisaurus sein Nest gebaut, ein riesiger Vogel mit Hakenschnabel. Seine Eier liegen im Nest. Wenn du verlierst, kommst du nie über die Mitte des Turms hinaus."
+        ],
+        "defeat": [
+          "Du kennst die Regel: Die Eier nicht berühren. Dein Schlag geht daneben und knackt eine Schale. Ein Schrei lässt die Fensterrahmen klirren. Der Montisaurus landet mit seinem ganzen Gewicht auf dir.",
+          "Der Montisaurus sieht dich an und das gesprungene Ei. Dann schiebt er dich mit dem Schnabel ins Nest, zwischen die Eier. Er dreht dich auf die Seite und schiebt dich an die Stelle, wo das zerbrochene Ei lag. Dann lässt er sich nieder und setzt sich auf dich. Seine Federn sind heiß und schwer und riechen nach Meer. Du kannst kaum atmen.",
+          "Jedes Mal, wenn du hinauskriechen willst, schiebt sein Schnabel dich zurück. Jede Stunde steht er auf und wendet die Eier mit dem Schnabel, damit sie gleichmäßig warm werden. Dich wendet er auch, von einer Seite auf die andere. Als ein Ei zu springen beginnt, zwitschert er ihm leise zu. Dir zwitschert er nicht zu. Er pickt einmal nach dir, um zu sehen, ob du schlüpfst, und dann setzt er sich wieder aufs Nest, mit dir darunter zwischen den Eiern."
+        ]
+      },
+      "fr": {
+        "title": "Couvée avec les œufs",
+        "reason": "Le zu vous a poussée dans son nid et s’est assis sur vous comme sur ses œufs",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous gravissez le Phare de Sirius, le vieux phare de la côte de La Noscea, pour arrêter la sirène au sommet. À mi-hauteur, le mur de la tour s’ouvre sur le ciel. Un zu y a bâti son nid, un oiseau géant au bec crochu. Ses œufs reposent dans le nid. Si vous perdez, vous ne dépasserez jamais le milieu de la tour."
+        ],
+        "defeat": [
+          "Vous connaissez la règle : ne pas toucher aux œufs. Votre coup dévie et fêle une coquille. Un cri fait trembler les cadres des fenêtres. Le zu s’abat sur vous de tout son poids.",
+          "Le zu vous regarde, puis regarde l’œuf fêlé. Puis il vous pousse avec son bec dans le nid, parmi les œufs. Il vous tourne sur le côté et vous pousse à la place où était l’œuf cassé. Puis il s’abaisse et s’assoit sur vous. Ses plumes sont chaudes et lourdes et sentent la mer. Vous pouvez à peine respirer.",
+          "Chaque fois que vous essayez de sortir en rampant, son bec vous repousse. Toutes les heures, il se lève et retourne les œufs avec son bec pour qu’ils chauffent également. Il vous retourne aussi, d’un côté à l’autre. Quand un œuf commence à se fendre, le zu lui pépie doucement. Il ne vous pépie pas. Il vous donne un coup de bec pour voir si vous allez éclore, puis il se réinstalle sur le nid, et vous restez dessous, parmi les œufs."
+        ]
+      },
+      "zh": {
+        "title": "和蛋一起孵",
+        "reason": "祖把你推进巢里，像孵蛋一样坐在你身上",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你正在往上爬拉诺西亚海岸上的古老灯塔天狼星灯塔，要去塔顶阻止塞壬。爬到一半，塔墙破开了一个大口子，露出天空。一只叫祖的巨鸟在那里筑了巢，它长着钩子一样的嘴。巢里躺着它的蛋。你要是输了，就永远过不了灯塔的中间。"
+        ],
+        "defeat": [
+          "你知道规矩：别碰那些蛋。你一刀砍偏了，敲裂了一个蛋壳。一声尖叫，震得窗框嗡嗡响。祖用全身的重量压在了你身上。",
+          "祖看看你，又看看那个裂开的蛋。然后它用嘴把你推进巢里，推到蛋中间。它把你翻成侧躺，推进那个碎蛋原来的位置。然后它低下身子，坐在了你身上。它的羽毛又热又沉，有一股海的味道。你几乎喘不过气来。",
+          "你每次想爬出来，它的嘴都把你推回去。每过一个小时，它就站起来，用嘴把蛋翻一翻，让蛋受热均匀。它也把你翻过来，从这一面翻到那一面。一个蛋开始裂开了，祖就对着它轻轻地叫。它没有对你叫。它啄了你一下，看看你会不会孵出来，然后又在巢上坐了下来，把你压在底下，和蛋放在一起。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147680273
+    ],
+    "note": "Famous adventurer; Pharos Sirius, the great hall over the flooded shaft; Tyrant, dead pirate captain, and his dead crew",
+    "text": {
+      "en": {
+        "title": "Walking the Plank",
+        "reason": "The dead crew made you walk the plank again and again",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You are climbing Pharos Sirius, the old lighthouse on the coast of La Noscea, to stop the siren at the top. You have passed the zu’s nest. In the great hall above it, the floor is broken over a flooded shaft that goes down to the sea. The Tyrant waits there, a dead pirate captain, with his dead crew. If you lose, you never reach the top of the tower."
+        ],
+        "defeat": [
+          "His crew hold you while he hits you. For every one of them you put down, three get up again, because they are already dead. When it is over, you hang between two of them with your feet dragging.",
+          "“A pirate’s ship needs a plank,” says the Tyrant. His crew push a long board out over the edge of the broken floor, above the dark water of the shaft. Two of them sit on the inner end. The others set you on the board and poke you forward with the points of their cutlasses. You step, and step, and the board bends. You fall into the water.",
+          "The crew fish you out with boat hooks, by your belt and your collar, and set you on the board again. The cutlasses poke you forward. You fall again. The Tyrant counts each fall aloud, and the crew cheer. When you stop walking, they push the board up and tip you off. When you hold on to the edge, they tap your fingers until you let go. After many falls, the Tyrant tells them to leave you lying on the end of the plank, and they go up the stairs to the siren."
+        ]
+      },
+      "ja": {
+        "title": "板の上を歩かされる",
+        "reason": "暴君の死んだ船員たちは、あなたに板を歩かせて水の穴へ落とし、また引き上げた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。頂上のセイレーンを止めるため、ラノシアの海岸の古い灯台、シリウス大灯台を登っている。ズーの巣はもう過ぎた。その上の大広間では、床が崩れ、海まで続く水びたしの縦穴が口を開けている。そこには死んだ海賊の船長、タイラントが、死んだ船員たちと一緒に待っている。負ければ、塔の頂上にはたどり着けない。"
+        ],
+        "defeat": [
+          "船員たちがあなたを押さえ、その間に船長が殴る。あなたが一人倒すたびに、三人が起き上がる。彼らはもう死んでいるからだ。それが終わったとき、あなたは二人の船員の間にぶら下がり、足を引きずっている。",
+          "「海賊の船には板がいる」とタイラントは言う。船員たちは長い板を、崩れた床のふちから縦穴の暗い水の上へ突き出す。二人が内側の端に座る。ほかの者たちがあなたを板にのせ、カトラスの先でつついて前へ進ませる。あなたが一歩、また一歩と進むと、板がしなる。あなたは水に落ちる。",
+          "船員たちは鉤ざおであなたのベルトと襟を引っかけて引き上げ、また板の上にのせる。カトラスがあなたをつつく。あなたはまた落ちる。タイラントは落ちるたびに数を声に出して数え、船員たちは歓声を上げる。あなたが歩かなくなると、板を持ち上げてあなたを振り落とす。ふちにしがみつくと、指を叩いて放させる。何度も落としたあと、タイラントはあなたを板の端に寝かせておけと言い、船員たちはセイレーンのいる上の階へ上がっていく。"
+        ]
+      },
+      "de": {
+        "title": "Über die Planke",
+        "reason": "Die tote Mannschaft ließ dich immer wieder über die Planke gehen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du steigst Pharos Sirius hinauf, den alten Leuchtturm an der Küste von La Noscea, um die Sirene oben aufzuhalten. Das Nest des Montisaurus hast du hinter dir. In der großen Halle darüber ist der Boden über einem gefluteten Schacht eingebrochen, der bis zum Meer hinabführt. Dort wartet der Tyrann, ein toter Piratenkapitän, mit seiner toten Mannschaft. Wenn du verlierst, erreichst du die Turmspitze nie."
+        ],
+        "defeat": [
+          "Seine Mannschaft hält dich fest, während er zuschlägt. Für jeden, den du niederschlägst, stehen drei wieder auf, denn sie sind schon tot. Als es vorbei ist, hängst du zwischen zweien von ihnen, die Füße schleifen am Boden.",
+          "„Ein Piratenschiff braucht eine Planke“, sagt der Tyrann. Seine Mannschaft schiebt ein langes Brett über den Rand des eingebrochenen Bodens hinaus, über das dunkle Wasser des Schachts. Zwei setzen sich auf das innere Ende. Die anderen stellen dich auf das Brett und stoßen dich mit den Spitzen ihrer Säbel vorwärts. Du gehst Schritt für Schritt, und das Brett biegt sich. Du fällst ins Wasser.",
+          "Die Mannschaft fischt dich mit Bootshaken an Gürtel und Kragen heraus und stellt dich wieder auf das Brett. Die Säbel stoßen dich vorwärts. Du fällst wieder. Der Tyrann zählt jeden Sturz laut, und die Mannschaft jubelt. Wenn du nicht mehr gehst, kippen sie das Brett und lassen dich hinabrutschen. Wenn du dich am Rand festhältst, klopfen sie dir auf die Finger, bis du loslässt. Nach vielen Stürzen sagt der Tyrann, sie sollen dich am Ende der Planke liegen lassen, und sie steigen die Treppe hinauf zur Sirene."
+        ]
+      },
+      "fr": {
+        "title": "Sur la planche",
+        "reason": "L’équipage mort vous a fait marcher sur la planche, encore",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous gravissez le Phare de Sirius, le vieux phare de la côte de La Noscea, pour arrêter la sirène au sommet. Vous avez passé le nid du zu. Dans la grande salle au-dessus, le sol est effondré sur un puits inondé qui descend jusqu’à la mer. Le Tyran vous y attend, un capitaine pirate mort, avec son équipage mort. Si vous perdez, vous n’atteindrez jamais le sommet."
+        ],
+        "defeat": [
+          "Son équipage vous tient pendant qu’il vous frappe. Pour chacun que vous abattez, trois se relèvent, car ils sont déjà morts. Quand c’est fini, vous pendez entre deux d’entre eux, les pieds traînant au sol.",
+          "« Un navire pirate a besoin d’une planche », dit le Tyran. Son équipage pousse une longue planche au-delà du bord du sol effondré, au-dessus de l’eau noire du puits. Deux s’assoient sur le bout intérieur. Les autres vous posent sur la planche et vous poussent en avant de la pointe de leurs sabres. Vous avancez d’un pas, puis d’un autre, et la planche plie. Vous tombez dans l’eau.",
+          "L’équipage vous repêche avec des gaffes, par la ceinture et par le col, et vous remet sur la planche. Les sabres vous poussent en avant. Vous tombez encore. Le Tyran compte chaque chute à voix haute, et l’équipage applaudit. Quand vous ne marchez plus, ils soulèvent la planche pour vous faire glisser. Quand vous vous accrochez au bord, ils vous tapent sur les doigts jusqu’à ce que vous lâchiez. Après de nombreuses chutes, le Tyran leur dit de vous laisser couchée au bout de la planche, et ils montent l’escalier vers la sirène."
+        ]
+      },
+      "zh": {
+        "title": "走跳板",
+        "reason": "暴君的死人船员逼你走跳板掉进水井，再把你捞上来接着走",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你正在往上爬拉诺西亚海岸上的古老灯塔天狼星灯塔，要去塔顶阻止塞壬。祖的巢你已经过了。再往上的大厅里，地板塌了，露出一口灌满水、一直通到海里的竖井。暴君在那里等着，他是一个死去的海盗船长，身边带着他死去的船员。你要是输了，就永远到不了塔顶。"
+        ],
+        "defeat": [
+          "他的船员按住你，他来打你。你每打倒一个，就有三个爬起来，因为他们本来就是死人。打完以后，你被两个船员架在中间，脚拖在地上。",
+          "“海盗船要有跳板。”暴君说。他的船员把一块长木板从塌掉的地板边上推出去，伸到竖井黑黑的水面上。两个船员坐在木板靠里的一头。其他人把你放到木板上，用弯刀的刀尖戳你往前走。你走一步，又走一步，木板弯了下去。你掉进了水里。",
+          "船员们用船钩勾住你的腰带和领子，把你捞上来，又放回木板上。弯刀又戳着你往前走。你又掉了下去。暴君大声数着你掉下去的次数，船员们一片欢呼。你不肯走了，他们就把木板一抬，把你滑下去。你抓住木板的边，他们就敲你的手指，直到你松手。掉了很多次以后，暴君叫他们把你扔在跳板的那一头，然后船员们走上楼梯，去找塞壬。"
+        ]
+      }
+    }
+  }
+]

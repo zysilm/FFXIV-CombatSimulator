@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549274
+    ],
+    "note": "Warrior of Light; the Aetherfont, Isle of Haam, first boss Lyngbakr",
+    "text": {
+      "en": {
+        "title": "The Whale's Fountain",
+        "reason": "Lyngbakr sucked you in and blew you out of its spout, again and again",
+        "background": [
+          "You are the Warrior of Light, a young woman whose name every land now knows. You and your friends need a great amount of aether to open a gate to the Thirteenth, a world swallowed by darkness. The Isle of Haam, north of Sharlayan, has wells full of visible aether. At the first lake on the island, a huge sea beast called Lyngbakr guards the water. If you lose, the gate stays closed and your friends must turn back."
+        ],
+        "defeat": [
+          "Lyngbakr lifts its great body out of the lake and crashes down. A wave knocks you off your feet. Its tail sweeps you across the stones, and the next wave pulls you into the water. You cannot get up again.",
+          "Lyngbakr opens its mouth and draws in the lake. You are pulled in with the water, between its huge teeth. It shuts its mouth and holds you inside. Then it pushes the water up through the hole on its back. You fly out of the spout with the water and land on the surface of the lake. It swims over and draws you in again.",
+          "It does this again and again. Each time you go higher. Each time you land in a different place: on the shore, on a rock, once on its own back. When you land on the shore, it slides out of the water and pulls you back in with its lips. Your friends call your name from the far bank, but the waves keep them away. In the end Lyngbakr grows tired of the game. It blows you out one last time onto the moss by the shore and sinks to the bottom of the lake. Your friends must carry you back to the boat, and the gate stays closed."
+        ]
+      },
+      "ja": {
+        "title": "クジラの噴水",
+        "reason": "リングバークはあなたを口に吸いこみ、背中の穴から何度も噴き上げた",
+        "background": [
+          "あなたは光の戦士だ。若い女性で、その名はどの国でも知られている。あなたと仲間たちは、闇に呑まれた第十三世界への門を開くため、大量のエーテルを必要としている。シャーレアンの北にあるハーム島には、目に見えるほど濃いエーテルの泉がある。島の最初の湖で、リングバークという巨大な海の獣が水を守っている。負ければ、門は開かず、仲間たちは引き返すしかない。"
+        ],
+        "defeat": [
+          "リングバークが大きな体を湖から持ち上げ、たたきつける。波があなたの足をさらう。尾があなたを石の上に払いのけ、次の波があなたを水の中へ引きこむ。あなたはもう立ち上がれない。",
+          "リングバークが口を開け、湖の水を吸いこむ。あなたも水といっしょに、大きな歯の間へ吸いこまれる。リングバークは口を閉じ、あなたを中に閉じこめる。それから背中の穴から水を噴き上げる。あなたは水といっしょに噴き出し、湖の上に落ちる。リングバークは泳いで来て、またあなたを吸いこむ。",
+          "それが何度もくり返される。そのたびに、あなたは前より高く飛ぶ。落ちる場所も毎回ちがう。岸の上、岩の上、一度はリングバーク自身の背中の上。岸に落ちると、リングバークは水から体をすべらせ、唇であなたを引きもどす。仲間たちが向こう岸からあなたの名を呼ぶが、波にはばまれて近づけない。やがてリングバークは遊びに飽きる。最後にもう一度あなたを岸の苔の上へ噴き上げ、湖の底へ沈んでいく。仲間たちはあなたを舟まで運ぶしかなく、門は閉じたままになる。"
+        ]
+      },
+      "de": {
+        "title": "Die Fontäne des Wals",
+        "reason": "Lyngbakr sog dich ein und blies dich immer wieder aus seinem Rückenloch",
+        "background": [
+          "Du bist die Kriegerin des Lichts, eine junge Frau, deren Namen jedes Land kennt. Du und deine Freunde braucht sehr viel Äther, um ein Tor zum Dreizehnten zu öffnen, einer Welt, die die Dunkelheit verschluckt hat. Die Insel Haam nördlich von Sharlayan hat Quellen voller sichtbarem Äther. Am ersten See der Insel bewacht ein riesiges Meerestier namens Lyngbakr das Wasser. Wenn du verlierst, bleibt das Tor geschlossen, und deine Freunde müssen umkehren."
+        ],
+        "defeat": [
+          "Lyngbakr hebt seinen gewaltigen Körper aus dem See und lässt ihn niederkrachen. Eine Welle reißt dich von den Füßen. Sein Schwanz fegt dich über die Steine, und die nächste Welle zieht dich ins Wasser. Du kommst nicht mehr hoch.",
+          "Lyngbakr öffnet das Maul und saugt den See ein. Du wirst mit dem Wasser zwischen seine riesigen Zähne gezogen. Es schließt das Maul und hält dich darin fest. Dann drückt es das Wasser durch das Loch auf seinem Rücken nach oben. Du fliegst mit dem Wasser hinaus und landest auf dem See. Es schwimmt herüber und saugt dich wieder ein.",
+          "Das geschieht wieder und wieder. Jedes Mal fliegst du höher. Jedes Mal landest du woanders: am Ufer, auf einem Felsen, einmal auf seinem eigenen Rücken. Landest du am Ufer, gleitet es aus dem Wasser und holt dich mit den Lippen zurück. Deine Freunde rufen vom anderen Ufer deinen Namen, aber die Wellen halten sie fern. Schließlich wird Lyngbakr des Spiels müde. Es bläst dich ein letztes Mal auf das Moos am Ufer und sinkt auf den Grund des Sees. Deine Freunde müssen dich zum Boot tragen, und das Tor bleibt geschlossen."
+        ]
+      },
+      "fr": {
+        "title": "La fontaine de la baleine",
+        "reason": "Lyngbakr vous a aspirée puis recrachée par son évent, encore et encore",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, une jeune femme dont tous les pays connaissent le nom. Vos amis et vous avez besoin d'une grande quantité d'éther pour ouvrir une porte vers le Treizième, un monde avalé par les ténèbres. L'île de Haam, au nord de Sharlayan, possède des sources d'éther si dense qu'on le voit. Au premier lac de l'île, une immense bête marine appelée Lyngbakr garde l'eau. Si vous perdez, la porte reste fermée et vos amis doivent rebrousser chemin."
+        ],
+        "defeat": [
+          "Lyngbakr soulève son énorme corps hors du lac et le laisse retomber. Une vague vous fait tomber. Sa queue vous balaie sur les pierres, et la vague suivante vous entraîne dans l'eau. Vous ne pouvez plus vous relever.",
+          "Lyngbakr ouvre la gueule et aspire le lac. Vous êtes entraînée avec l'eau entre ses dents immenses. Il ferme la gueule et vous garde à l'intérieur. Puis il pousse l'eau vers le haut par le trou de son dos. Vous jaillissez de l'évent avec l'eau et retombez à la surface du lac. Il nage jusqu'à vous et vous aspire de nouveau.",
+          "Il recommence encore et encore. Chaque fois, vous montez plus haut. Chaque fois, vous retombez ailleurs : sur la rive, sur un rocher, une fois sur son propre dos. Quand vous tombez sur la rive, il glisse hors de l'eau et vous ramène avec ses lèvres. Vos amis crient votre nom depuis l'autre rive, mais les vagues les tiennent à l'écart. À la fin, Lyngbakr se lasse du jeu. Il vous projette une dernière fois sur la mousse du rivage et s'enfonce au fond du lac. Vos amis doivent vous porter jusqu'au bateau, et la porte reste fermée."
+        ]
+      },
+      "zh": {
+        "title": "鲸鱼的喷泉",
+        "reason": "林巴克尔把你吸进嘴里，再从背上的喷孔里一次又一次喷出去",
+        "background": [
+          "你是光之战士，一个名字传遍各国的年轻女子。你和同伴们要打开通往第十三世界的门，那是一个被黑暗吞没的世界，开门需要大量的以太。萨雷安北边的哈姆岛上，有浓到肉眼可见的以太泉。在岛上的第一个湖边，一头叫林巴克尔的巨大海兽守着湖水。你要是输了，门就打不开，同伴们只能回去。"
+        ],
+        "defeat": [
+          "林巴克尔把巨大的身体抬出湖面，再重重砸下。一道浪把你冲倒。它的尾巴把你扫过石头，下一道浪又把你卷进水里。你再也爬不起来。",
+          "林巴克尔张开嘴，把湖水吸进去。你和水一起被吸进它巨大的牙齿中间。它闭上嘴，把你关在里面。然后它把水从背上的孔里喷出去。你跟着水从喷孔里飞出来，落在湖面上。它游过来，又把你吸进去。",
+          "它一次又一次这样做。每一次你都飞得更高。每一次你落的地方都不一样：岸上，石头上，有一次落在它自己的背上。你落到岸上，它就从水里滑出来，用嘴唇把你拖回去。同伴们在对岸喊你的名字，可是浪把他们挡在外面。最后林巴克尔玩腻了。它最后一次把你喷到岸边的青苔上，然后沉到湖底去了。同伴们只能把你抬回船上，门没有打开。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614810
+    ],
+    "note": "Warrior of Light; the Aetherfont, second boss Arkas",
+    "text": {
+      "en": {
+        "title": "Stored in the Tree",
+        "reason": "Arkas hung you over a high branch to eat later, then forgot you",
+        "background": [
+          "You are the Warrior of Light, known in every land. You have come to the Isle of Haam to gather aether for the gate to the Thirteenth. You have passed the first lake and reached a clearing of great trees full of aether. Here lives Arkas, a huge beast that throws lightning from its body. It hunts everything that walks into the clearing. If you lose, it will hunt your friends next."
+        ],
+        "defeat": [
+          "Arkas moves faster than a beast that size should. Lightning runs over its fur and jumps to your armor. Its claws knock your weapon away. It leaps on you, and its weight presses you into the roots. You cannot move.",
+          "Arkas sniffs you from head to foot. It is not hungry yet. It takes your collar in its teeth and carries you to the tallest tree in the clearing. It climbs the trunk with you hanging from its mouth. On a high branch it lays you down over the wood, so your arms hang on one side and your legs on the other. It pushes you with its nose until you balance. This is where it keeps food for later.",
+          "Arkas lies on the branch next to you and watches. Every time you start to slide, it pulls you back with one claw. Birds land on the branch and peck at your hair. Then Arkas sees a deer below, jumps down and runs after it into the forest. It does not come back. You hang over the branch all night, too weak to climb down. Your friends search the clearing until morning before one of them looks up."
+        ]
+      },
+      "ja": {
+        "title": "木の上の保存食",
+        "reason": "アルカスはあなたを高い枝にかけて後で食べるつもりでいたが、そのまま忘れた",
+        "background": [
+          "あなたは光の戦士で、どの国でも名を知られている。第十三世界への門のため、エーテルを集めにハーム島へ来た。最初の湖を越え、エーテルに満ちた大木の広場にたどり着いた。ここにはアルカスという巨大な獣が住んでいて、体から雷を放つ。広場に入ってくるものは何でも狩る。負ければ、次は仲間たちが狩られる。"
+        ],
+        "defeat": [
+          "アルカスは、あの大きさの獣とは思えないほど速い。雷が毛皮を走り、あなたの鎧に飛び移る。爪があなたの武器をはじき飛ばす。アルカスが飛びかかり、その重さであなたを木の根の間に押しつける。あなたは動けない。",
+          "アルカスはあなたの頭から足までにおいをかぐ。まだ腹は減っていない。アルカスはあなたの襟を歯でくわえ、広場でいちばん高い木へ運ぶ。あなたを口からぶら下げたまま、幹を登っていく。高い枝の上で、あなたを枝にかける。腕が片側に、脚が反対側に垂れる。釣り合いがとれるまで、鼻であなたを押す。ここは後で食べるものをしまっておく場所なのだ。",
+          "アルカスはあなたの隣の枝に寝そべり、見張る。あなたがずり落ちそうになるたびに、爪一本で引きもどす。鳥たちが枝に止まり、あなたの髪をつつく。そのとき、アルカスは下に鹿を見つける。飛び降りて、鹿を追って森の中へ走っていく。もどっては来ない。あなたは力が入らず、降りることもできないまま、一晩じゅう枝にかかっている。仲間たちは朝まで広場を探し回り、やっと一人が上を見上げる。"
+        ]
+      },
+      "de": {
+        "title": "Vorrat im Baum",
+        "reason": "Arkas hängte dich für später über einen hohen Ast und vergaß dich",
+        "background": [
+          "Du bist die Kriegerin des Lichts, bekannt in jedem Land. Du bist auf die Insel Haam gekommen, um Äther für das Tor zum Dreizehnten zu sammeln. Du hast den ersten See hinter dir und eine Lichtung mit riesigen Bäumen voller Äther erreicht. Hier lebt Arkas, ein gewaltiges Tier, das Blitze aus seinem Körper schleudert. Es jagt alles, was die Lichtung betritt. Wenn du verlierst, jagt es als Nächstes deine Freunde."
+        ],
+        "defeat": [
+          "Arkas ist schneller, als ein so großes Tier sein dürfte. Blitze laufen über sein Fell und springen auf deine Rüstung. Seine Krallen schlagen dir die Waffe weg. Es springt auf dich, und sein Gewicht drückt dich zwischen die Wurzeln. Du kannst dich nicht bewegen.",
+          "Arkas beschnuppert dich von Kopf bis Fuß. Es hat noch keinen Hunger. Es nimmt deinen Kragen zwischen die Zähne und trägt dich zum höchsten Baum der Lichtung. Mit dir im Maul klettert es den Stamm hinauf. Auf einem hohen Ast legt es dich über das Holz, sodass deine Arme auf der einen Seite hängen und deine Beine auf der anderen. Es schiebt dich mit der Nase, bis du nicht mehr kippst. Hier bewahrt es Futter für später auf.",
+          "Arkas legt sich neben dich auf den Ast und wacht. Jedes Mal, wenn du abzurutschen beginnst, zieht es dich mit einer Kralle zurück. Vögel setzen sich auf den Ast und picken an deinen Haaren. Dann sieht Arkas unten einen Hirsch, springt hinab und jagt ihm in den Wald nach. Es kommt nicht zurück. Du hängst die ganze Nacht über dem Ast, zu schwach, um hinunterzuklettern. Deine Freunde suchen die Lichtung bis zum Morgen ab, bevor einer von ihnen nach oben sieht."
+        ]
+      },
+      "fr": {
+        "title": "La réserve dans l'arbre",
+        "reason": "Arkas vous a pendue à une branche pour plus tard, puis vous a oubliée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, connue dans tous les pays. Vous êtes venue sur l'île de Haam pour réunir de l'éther pour la porte du Treizième. Vous avez passé le premier lac et atteint une clairière d'arbres immenses remplis d'éther. Ici vit Arkas, une bête énorme qui lance des éclairs avec son corps. Il chasse tout ce qui entre dans la clairière. Si vous perdez, il chassera ensuite vos amis."
+        ],
+        "defeat": [
+          "Arkas est plus rapide qu'une bête de cette taille ne devrait l'être. Des éclairs courent sur sa fourrure et sautent sur votre armure. Ses griffes font voler votre arme. Il bondit sur vous, et son poids vous écrase entre les racines. Vous ne pouvez plus bouger.",
+          "Arkas vous renifle de la tête aux pieds. Il n'a pas encore faim. Il prend votre col entre ses dents et vous porte jusqu'au plus grand arbre de la clairière. Il grimpe le long du tronc, vous pendue à sa gueule. Sur une haute branche, il vous pose en travers du bois, les bras d'un côté et les jambes de l'autre. Il vous pousse du museau jusqu'à ce que vous teniez en équilibre. C'est là qu'il garde la nourriture pour plus tard.",
+          "Arkas se couche sur la branche à côté de vous et surveille. Chaque fois que vous commencez à glisser, il vous ramène d'une griffe. Des oiseaux se posent sur la branche et vous picorent les cheveux. Puis Arkas voit un cerf en bas, saute et le poursuit dans la forêt. Il ne revient pas. Vous restez toute la nuit pendue à la branche, trop faible pour descendre. Vos amis fouillent la clairière jusqu'au matin avant que l'un d'eux lève les yeux."
+        ]
+      },
+      "zh": {
+        "title": "挂在树上的存粮",
+        "reason": "阿尔卡斯把你挂在高高的树枝上留着以后吃，然后忘了你",
+        "background": [
+          "你是光之战士，各国都知道你的名字。你来到哈姆岛，为通往第十三世界的门收集以太。你已经过了第一个湖，来到一片长满大树、充满以太的空地。这里住着阿尔卡斯，一头能从身上放出雷电的巨兽。走进空地的东西，它都要猎杀。你要是输了，下一个被它猎杀的就是你的同伴。"
+        ],
+        "defeat": [
+          "阿尔卡斯的身子那么大，动作却快得出奇。雷电在它的毛皮上流动，跳到你的盔甲上。它的爪子打飞了你的武器。它扑到你身上，用身体的重量把你压在树根中间。你动不了了。",
+          "阿尔卡斯从头到脚闻了闻你。它还不饿。它用牙叼住你的衣领，把你带到空地上最高的那棵树下。它嘴里吊着你，爬上树干。在一根高高的树枝上，它把你横搭在树枝上，两条胳膊垂在一边，两条腿垂在另一边。它用鼻子推你，直到你不再往下滑。这是它存放留着以后吃的东西的地方。",
+          "阿尔卡斯趴在你旁边的树枝上看着。你一开始往下滑，它就伸出一只爪子把你勾回来。鸟落在树枝上，啄你的头发。后来阿尔卡斯看见树下有一头鹿，跳下去追着鹿跑进了树林。它没有再回来。你浑身没有力气，爬不下去，就这样在树枝上挂了一整夜。同伴们在空地上找了你一夜，到了早上才有一个人抬起头来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483738
+    ],
+    "note": "Warrior of Light; the Aetherfont, last boss Octomammoth",
+    "text": {
+      "en": {
+        "title": "Eight Arms, One Toy",
+        "reason": "The Octomammoth passed you from arm to arm all afternoon",
+        "background": [
+          "You are the Warrior of Light, the most famous adventurer of the age. You and your friends have crossed the Isle of Haam to its deepest aether well. The aether you need for the gate to the Thirteenth rises from this water. In the well lives the Octomammoth, a giant creature with eight long arms. It does not let anyone near the water. If you lose, you leave the island without the aether."
+        ],
+        "defeat": [
+          "The Octomammoth rises from the well. Its arms come at you from every side. You cut one, and two more grab your legs. One arm hits your back and throws you onto the stones at the edge of the water. You cannot lift your weapon anymore.",
+          "An arm wraps around your waist and lifts you over the water. The Octomammoth looks at you with one huge eye. Then it passes you to the next arm. That arm turns you upside down and passes you to the third. Each arm holds you in a different way: by the ankle, by the hair, by the belt. Each arm squeezes you once, as if to see what you are, and gives you away.",
+          "When you reach the eighth arm, the first one asks for you back. The Octomammoth passes you around the circle again, faster now, and then the other way. Sometimes two arms pull at you at the same time, one at each wrist. Your boots fall off into the well. Your friends try to reach the edge, but the arms push them back. The game goes on all afternoon. At sunset the Octomammoth drops you in the shallow water at the edge and sinks to the bottom of the well. You leave the island without the aether."
+        ]
+      },
+      "ja": {
+        "title": "八本の腕のおもちゃ",
+        "reason": "オクトマンモスは泉の上で、あなたを午後じゅう腕から腕へ回し続けた",
+        "background": [
+          "あなたは光の戦士で、この時代でいちばん名高い冒険者だ。あなたと仲間たちはハーム島を横切り、いちばん奥のエーテルの泉に来た。第十三世界への門に必要なエーテルは、この水から湧いている。泉にはオクトマンモスという、長い腕が八本ある巨大な生き物が住んでいる。誰も水に近づけさせない。負ければ、エーテルを持たずに島を去ることになる。"
+        ],
+        "defeat": [
+          "オクトマンモスが泉から姿を現す。腕があらゆる方向からあなたに向かってくる。一本を斬ると、別の二本があなたの脚をつかむ。一本の腕があなたの背中を打ち、水ぎわの石の上に投げ出す。あなたはもう武器を持ち上げられない。",
+          "一本の腕があなたの腰に巻きつき、水の上へ持ち上げる。オクトマンモスは大きな目一つであなたを見る。それからあなたを隣の腕に渡す。その腕はあなたを逆さにして、三本目の腕に渡す。腕はそれぞれちがう持ち方をする。足首を持つ腕、髪を持つ腕、ベルトを持つ腕。どの腕もあなたを一度しめつけて、何なのかを確かめるようにしてから、次へ渡す。",
+          "八本目の腕まで来ると、一本目の腕があなたを返せと伸びてくる。オクトマンモスはまたあなたを輪の中で回す。今度はもっと速く、それから逆向きに。ときどき二本の腕が同時にあなたを引っぱる。片方の手首ずつを持って。あなたのブーツが脱げて泉に落ちる。仲間たちが水ぎわに近づこうとするが、腕に押しもどされる。遊びは午後じゅう続く。日が沈むと、オクトマンモスはあなたを水ぎわの浅瀬に落とし、泉の底へ沈んでいく。あなたはエーテルを持たずに島を去る。"
+        ]
+      },
+      "de": {
+        "title": "Acht Arme, ein Spielzeug",
+        "reason": "Das Oktomammut reichte dich den Nachmittag lang von Arm zu Arm",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmteste Abenteurerin der Zeit. Du und deine Freunde habt die Insel Haam bis zu ihrer tiefsten Ätherquelle durchquert. Der Äther für das Tor zum Dreizehnten steigt aus diesem Wasser auf. In der Quelle lebt das Oktomammut, ein riesiges Wesen mit acht langen Armen. Es lässt niemanden an das Wasser heran. Wenn du verlierst, verlässt du die Insel ohne den Äther."
+        ],
+        "defeat": [
+          "Das Oktomammut steigt aus der Quelle. Seine Arme kommen von allen Seiten auf dich zu. Du schlägst einen ab, und zwei andere packen deine Beine. Ein Arm trifft deinen Rücken und wirft dich auf die Steine am Rand des Wassers. Du kannst deine Waffe nicht mehr heben.",
+          "Ein Arm legt sich um deine Hüfte und hebt dich über das Wasser. Das Oktomammut sieht dich mit einem riesigen Auge an. Dann reicht es dich an den nächsten Arm weiter. Dieser Arm dreht dich kopfüber und reicht dich an den dritten weiter. Jeder Arm hält dich anders: am Knöchel, an den Haaren, am Gürtel. Jeder Arm drückt dich einmal, als wolle er herausfinden, was du bist, und gibt dich weiter.",
+          "Als du beim achten Arm ankommst, will der erste dich zurück. Das Oktomammut reicht dich wieder im Kreis herum, jetzt schneller, und dann in die andere Richtung. Manchmal ziehen zwei Arme gleichzeitig an dir, jeder an einem Handgelenk. Deine Stiefel fallen in die Quelle. Deine Freunde versuchen, den Rand zu erreichen, aber die Arme stoßen sie zurück. Das Spiel geht den ganzen Nachmittag. Bei Sonnenuntergang lässt das Oktomammut dich ins flache Wasser am Rand fallen und sinkt auf den Grund. Du verlässt die Insel ohne den Äther."
+        ]
+      },
+      "fr": {
+        "title": "Huit bras, un jouet",
+        "reason": "L'octomammouth vous a passée de bras en bras tout l'après-midi",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'aventurière la plus célèbre de l'époque. Vos amis et vous avez traversé l'île de Haam jusqu'à sa source d'éther la plus profonde. L'éther nécessaire à la porte du Treizième monte de cette eau. Dans la source vit l'octomammouth, une créature géante aux huit longs bras. Il ne laisse personne approcher de l'eau. Si vous perdez, vous quittez l'île sans l'éther."
+        ],
+        "defeat": [
+          "L'octomammouth sort de la source. Ses bras arrivent de tous les côtés. Vous en tranchez un, et deux autres vous saisissent les jambes. Un bras vous frappe dans le dos et vous jette sur les pierres au bord de l'eau. Vous ne pouvez plus lever votre arme.",
+          "Un bras s'enroule autour de votre taille et vous soulève au-dessus de l'eau. L'octomammouth vous regarde avec un œil immense. Puis il vous passe au bras suivant. Ce bras vous retourne la tête en bas et vous passe au troisième. Chaque bras vous tient d'une autre façon : par la cheville, par les cheveux, par la ceinture. Chaque bras vous serre une fois, comme pour savoir ce que vous êtes, puis vous donne au suivant.",
+          "Quand vous arrivez au huitième bras, le premier vous réclame. L'octomammouth vous fait de nouveau passer dans le cercle, plus vite, puis dans l'autre sens. Parfois deux bras tirent sur vous en même temps, chacun par un poignet. Vos bottes tombent dans la source. Vos amis essaient d'atteindre le bord, mais les bras les repoussent. Le jeu dure tout l'après-midi. Au coucher du soleil, l'octomammouth vous laisse tomber dans l'eau peu profonde du bord et s'enfonce au fond de la source. Vous quittez l'île sans l'éther."
+        ]
+      },
+      "zh": {
+        "title": "八条胳膊的玩具",
+        "reason": "八足巨妖在泉水上方把你从一条腕传到另一条腕，传了整整一个下午",
+        "background": [
+          "你是光之战士，这个时代最有名的冒险者。你和同伴们穿过哈姆岛，来到岛上最深处的以太泉。打开通往第十三世界的门所需要的以太，就是从这片水里涌出来的。泉里住着八足巨妖，一个长着八条长腕的巨大生物。它不让任何人靠近泉水。你要是输了，就只能空手离开这座岛。"
+        ],
+        "defeat": [
+          "八足巨妖从泉里升起来。它的长腕从四面八方向你打来。你砍断一条，另外两条就缠住了你的腿。一条长腕打在你背上，把你甩到水边的石头上。你再也举不起武器。",
+          "一条长腕缠住你的腰，把你举到水面上。八足巨妖用一只巨大的眼睛看着你。然后它把你交给旁边的那条腕。那条腕把你倒过来，又交给第三条。每条腕抓你的地方都不一样：有的抓脚踝，有的抓头发，有的抓腰带。每条腕都把你捏一下，好像要弄清楚你是什么东西，然后再传下去。",
+          "你传到第八条腕的时候，第一条腕又伸过来要你。八足巨妖又把你沿着圈子传了一遍，这次更快，然后又反着传。有时两条腕同时拉你，一条拉一只手腕。你的靴子掉进了泉里。同伴们想冲到水边，可是长腕把他们推了回去。这个游戏玩了整整一个下午。太阳落山的时候，八足巨妖把你丢在水边的浅滩上，沉回了泉底。你没有拿到以太，离开了这座岛。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549275
+    ],
+    "note": "Warrior of Light; the Lunar Subterrane, first boss dark elf",
+    "text": {
+      "en": {
+        "title": "Stuck to the Iron",
+        "reason": "The dark elf's magnet held you upside down on an iron pillar",
+        "background": [
+          "You are the Warrior of Light, a legend on every continent. You and your friends have crossed into the Thirteenth and landed on its red moon, in Golbez's underground domain. You must reach the heart of the moon to stop his plan to break the wall between worlds. In the first cavern a dark elf waits. He makes the cave pull at iron with an invisible force. If you lose, Golbez's plan goes on without anyone to stop it."
+        ],
+        "defeat": [
+          "The dark elf raises his hand, and the whole cave begins to pull. Your weapon tears out of your grip and flies to the ceiling. Your armor drags you across the floor. His spells hit you while you slide. You crash into an iron pillar and cannot move.",
+          "The dark elf laughs. “Humans and their iron. You wear it everywhere.” He makes the pull stronger. Your armor lifts you off the floor. It slides you up the iron pillar, buckle by buckle, until your boots stick to the top and your head hangs down. Your arms hang loose below you. Your hair hangs past your face.",
+          "The dark elf walks around the pillar and looks up at you. He knocks on your breastplate with his knuckles. It rings like a bell. He sits down under you and reads from a book. Every time you try to open a buckle, he turns the pull up, and the metal presses harder against the pillar. Your friends are held to the walls of the cavern by their own weapons. When the elf grows bored, he walks deeper into the cave. He leaves the pull on. You stay hanging from the pillar, and Golbez's plan goes on."
+        ]
+      },
+      "ja": {
+        "title": "鉄にはりついて",
+        "reason": "ダークエルフは洞窟を磁石に変え、あなたを鎧ごと逆さにはりつけた",
+        "background": [
+          "あなたは光の戦士で、どの大陸でも伝説として語られている。あなたと仲間たちは第十三世界へ渡り、その赤い月にあるゴルベーザの地下の領域に降り立った。世界と世界の壁を壊すという彼の計画を止めるため、月の中心まで行かなければならない。最初の洞窟でダークエルフが待っている。彼は洞窟に、目に見えない力で鉄を引きよせさせる。負ければ、ゴルベーザの計画を止める者はいなくなる。"
+        ],
+        "defeat": [
+          "ダークエルフが手を上げると、洞窟全体が引っぱりはじめる。武器があなたの手からもぎとられ、天井へ飛んでいく。鎧があなたを床の上で引きずる。すべっていくあなたに、彼の呪文が当たる。あなたは鉄の柱にぶつかり、動けなくなる。",
+          "ダークエルフが笑う。「人間は鉄が好きだな。どこにでも身につけている」。彼は引く力をさらに強める。鎧があなたを床から持ち上げる。鉄の柱にそって、留め金ひとつずつ、上へすべらせていく。やがてブーツが柱のてっぺんにはりつき、頭が下に垂れる。腕はだらりと下がり、髪が顔の前に垂れる。",
+          "ダークエルフは柱のまわりを歩き、あなたを見上げる。拳であなたの胸当てをたたく。鐘のような音がする。彼はあなたの下に座り、本を読む。あなたが留め金を外そうとするたびに、彼は力を強め、金属がいっそう柱に押しつけられる。仲間たちは自分の武器のせいで洞窟の壁にはりつけられている。退屈になると、ダークエルフは洞窟の奥へ歩いていく。力はそのままだ。あなたは柱に逆さにはりついたままで、ゴルベーザの計画は進んでいく。"
+        ]
+      },
+      "de": {
+        "title": "Am Eisen kleben",
+        "reason": "Der Magnet des Dunkelelfen hielt dich kopfüber an einer Eisensäule",
+        "background": [
+          "Du bist die Kriegerin des Lichts, eine Legende auf jedem Kontinent. Du und deine Freunde seid in den Dreizehnten übergetreten und auf seinem roten Mond gelandet, in Golbez' unterirdischem Reich. Ihr müsst das Herz des Mondes erreichen, um seinen Plan aufzuhalten, die Wand zwischen den Welten zu brechen. In der ersten Höhle wartet ein Dunkelelf. Er lässt die Höhle mit unsichtbarer Kraft an Eisen ziehen. Wenn du verlierst, hält niemand Golbez' Plan auf."
+        ],
+        "defeat": [
+          "Der Dunkelelf hebt die Hand, und die ganze Höhle beginnt zu ziehen. Deine Waffe reißt sich aus deinem Griff und fliegt an die Decke. Deine Rüstung schleift dich über den Boden. Seine Zauber treffen dich, während du rutschst. Du prallst gegen eine Eisensäule und kannst dich nicht bewegen.",
+          "Der Dunkelelf lacht. „Menschen und ihr Eisen. Ihr tragt es überall.“ Er macht den Zug stärker. Deine Rüstung hebt dich vom Boden. Sie schiebt dich Schnalle um Schnalle die Eisensäule hinauf, bis deine Stiefel oben kleben und dein Kopf nach unten hängt. Deine Arme hängen locker unter dir. Deine Haare hängen dir übers Gesicht.",
+          "Der Dunkelelf geht um die Säule herum und sieht zu dir hinauf. Er klopft mit den Knöcheln an deinen Brustpanzer. Er klingt wie eine Glocke. Er setzt sich unter dich und liest in einem Buch. Jedes Mal, wenn du eine Schnalle öffnen willst, verstärkt er den Zug, und das Metall drückt sich fester an die Säule. Deine Freunde werden von ihren eigenen Waffen an die Höhlenwände gedrückt. Als dem Elf langweilig wird, geht er tiefer in die Höhle. Den Zug lässt er an. Du hängst weiter an der Säule, und Golbez' Plan geht weiter."
+        ]
+      },
+      "fr": {
+        "title": "Collée au fer",
+        "reason": "L'aimant de l'elfe noir vous a collée tête en bas à un pilier",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, une légende sur tous les continents. Vos amis et vous êtes passés dans le Treizième et avez atterri sur sa lune rouge, dans le domaine souterrain de Golbez. Vous devez atteindre le cœur de la lune pour arrêter son plan de briser le mur entre les mondes. Dans la première caverne attend un elfe noir. Il fait attirer le fer par la grotte avec une force invisible. Si vous perdez, personne n'arrêtera le plan de Golbez."
+        ],
+        "defeat": [
+          "L'elfe noir lève la main, et toute la grotte se met à attirer. Votre arme s'arrache de votre main et vole jusqu'au plafond. Votre armure vous traîne sur le sol. Ses sorts vous frappent pendant que vous glissez. Vous heurtez un pilier de fer et ne pouvez plus bouger.",
+          "L'elfe noir rit. « Les humains et leur fer. Vous en portez partout. » Il rend la force plus puissante. Votre armure vous soulève du sol. Elle vous fait monter le long du pilier, boucle après boucle, jusqu'à ce que vos bottes collent au sommet et que votre tête pende vers le bas. Vos bras pendent sous vous. Vos cheveux tombent devant votre visage.",
+          "L'elfe noir fait le tour du pilier et lève les yeux vers vous. Il frappe votre plastron de ses phalanges. Il sonne comme une cloche. Il s'assoit sous vous et lit un livre. Chaque fois que vous essayez d'ouvrir une boucle, il augmente la force, et le métal se colle plus fort au pilier. Vos amis sont plaqués aux murs de la caverne par leurs propres armes. Quand l'elfe s'ennuie, il s'enfonce dans la grotte. Il laisse la force en marche. Vous restez pendue au pilier, et le plan de Golbez continue."
+        ]
+      },
+      "zh": {
+        "title": "吸在铁上",
+        "reason": "暗黑精灵把洞窟变成磁石，让你靠身上的盔甲倒吸在铁柱上",
+        "background": [
+          "你是光之战士，每片大陆都流传着你的故事。你和同伴们来到第十三世界，落在它的红月上，进入了高贝扎的地下领域。你们必须到达月亮的中心，阻止他打破世界之间壁垒的计划。第一个洞窟里有一个暗黑精灵在等着。他能让整个洞窟用看不见的力量吸住铁器。你要是输了，就再没有人能阻止高贝扎的计划。"
+        ],
+        "defeat": [
+          "暗黑精灵抬起手，整个洞窟开始往外吸。你的武器从手里被扯出去，飞到了洞顶上。盔甲拖着你在地上滑。你一边滑，他的咒语一边打在你身上。你撞上一根铁柱，动不了了。",
+          "暗黑精灵笑了起来。“人类就是喜欢铁，浑身都穿着。”他把吸力调得更强。盔甲把你从地上抬了起来。它带着你沿着铁柱往上滑，一个搭扣接一个搭扣，直到你的靴子吸在柱顶上，头朝下垂着。你的两条胳膊在下面晃，头发挡在脸前。",
+          "暗黑精灵绕着铁柱走了一圈，抬头看你。他用指节敲了敲你的胸甲，响声像一口钟。他在你下面坐下来看书。你一想解开搭扣，他就把吸力加大，金属就更紧地贴在柱子上。同伴们也被自己的武器吸在洞壁上。暗黑精灵看腻了，就往洞窟深处走去。他没有关掉吸力。你继续倒挂在铁柱上，高贝扎的计划照常进行。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614811
+    ],
+    "note": "Warrior of Light; the Lunar Subterrane, second boss Damcyan antlion",
+    "text": {
+      "en": {
+        "title": "Only Your Head",
+        "reason": "The antlion buried you to the neck and kicked sand in your face",
+        "background": [
+          "You are the Warrior of Light, a legend in every land. You have passed the dark elf's cave in Golbez's domain inside the red moon. The path now crosses a sea of grey sand. Under the sand lives the Damcyan antlion, a huge insect that digs a pit and waits at the bottom for anything that slides in. Your friends are behind you on the sand. If you lose, the path to the heart of the moon stays shut."
+        ],
+        "defeat": [
+          "The sand under your feet starts to move. It turns in a slow circle and pulls you down the slope. You try to climb, but the antlion throws sand into your eyes. Its jaws catch your leg and pull you to the bottom. It hits you against the hard ground until you stop fighting.",
+          "The antlion digs fast with its front legs. Sand flies over its back and falls on you. It pushes you into the hole it has dug and pulls the sand back over you. The sand covers your legs, then your arms, then your chest. When it stops, only your head is out of the sand. You cannot move your fingers.",
+          "The antlion walks around your head in a circle. When you try to speak, it kicks a spray of sand into your mouth. When you try to call your friends, it does it again. Your friends slide down the slope toward you, but the sand keeps carrying them back up. The antlion settles down in front of you with its jaws open and waits. By evening the sand is up to your chin, and your friends are still on the slope."
+        ]
+      },
+      "ja": {
+        "title": "頭だけ",
+        "reason": "アントリオンはあなたを巣穴の底に首まで埋め、顔に砂をかけ続けた",
+        "background": [
+          "あなたは光の戦士で、どの国でも伝説だ。赤い月の中にあるゴルベーザの領域で、ダークエルフの洞窟を越えた。道は今、灰色の砂の海を横切っている。砂の下にはダムシアン・アントリオンが住んでいる。穴を掘り、すべり落ちてくるものを底で待つ巨大な虫だ。仲間たちはあなたの後ろの砂の上にいる。負ければ、月の中心への道は閉ざされたままだ。"
+        ],
+        "defeat": [
+          "足もとの砂が動きはじめる。ゆっくりと渦を巻き、あなたを斜面の下へ引きこむ。登ろうとするが、アントリオンがあなたの目に砂を投げつける。あごがあなたの脚をはさみ、底まで引きずりこむ。あなたが抵抗をやめるまで、硬い地面にたたきつける。",
+          "アントリオンは前脚ですばやく砂を掘る。砂がその背中をこえて飛び、あなたの上に落ちる。アントリオンはあなたを掘った穴に押しこみ、砂をかぶせていく。砂が脚をおおい、腕をおおい、胸をおおう。止まったとき、砂から出ているのはあなたの頭だけだ。指一本動かせない。",
+          "アントリオンはあなたの頭のまわりをぐるりと歩く。あなたが何か言おうとすると、砂をけって口の中に入れる。仲間を呼ぼうとすると、またけりこむ。仲間たちが斜面をすべり降りてくるが、砂がそのたびに彼らを上へ運びもどしてしまう。アントリオンはあごを開いたまま、あなたの前に腰を落ちつけて待つ。夕方には砂があなたのあごまで来ている。仲間たちはまだ斜面にいる。"
+        ]
+      },
+      "de": {
+        "title": "Nur dein Kopf",
+        "reason": "Der Ameisenlöwe grub dich bis zum Hals ein und warf dir Sand zu",
+        "background": [
+          "Du bist die Kriegerin des Lichts, eine Legende in jedem Land. In Golbez' Reich im roten Mond hast du die Höhle des Dunkelelfen hinter dir gelassen. Der Weg führt jetzt über ein Meer aus grauem Sand. Unter dem Sand lebt der damcyanische Ameisenlöwe, ein riesiges Insekt, das eine Grube gräbt und unten auf alles wartet, was hineinrutscht. Deine Freunde sind hinter dir auf dem Sand. Wenn du verlierst, bleibt der Weg zum Herzen des Mondes verschlossen."
+        ],
+        "defeat": [
+          "Der Sand unter deinen Füßen beginnt sich zu bewegen. Er dreht sich in einem langsamen Kreis und zieht dich den Hang hinab. Du willst hinaufklettern, aber der Ameisenlöwe wirft dir Sand in die Augen. Seine Kiefer packen dein Bein und ziehen dich auf den Grund. Er schlägt dich gegen den harten Boden, bis du dich nicht mehr wehrst.",
+          "Der Ameisenlöwe gräbt schnell mit den Vorderbeinen. Sand fliegt über seinen Rücken und fällt auf dich. Er schiebt dich in das Loch, das er gegraben hat, und zieht den Sand über dich. Der Sand bedeckt deine Beine, dann deine Arme, dann deine Brust. Als er aufhört, schaut nur noch dein Kopf aus dem Sand. Du kannst deine Finger nicht bewegen.",
+          "Der Ameisenlöwe geht im Kreis um deinen Kopf. Wenn du sprechen willst, tritt er dir Sand in den Mund. Wenn du deine Freunde rufen willst, tut er es wieder. Deine Freunde rutschen den Hang zu dir hinab, aber der Sand trägt sie immer wieder nach oben. Der Ameisenlöwe lässt sich vor dir nieder, die Kiefer offen, und wartet. Am Abend reicht dir der Sand bis zum Kinn, und deine Freunde sind noch immer am Hang."
+        ]
+      },
+      "fr": {
+        "title": "Rien que votre tête",
+        "reason": "Le fourmilion vous a enterrée jusqu'au cou et vous a jeté du sable",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, une légende dans tous les pays. Dans le domaine de Golbez au cœur de la lune rouge, vous avez passé la grotte de l'elfe noir. Le chemin traverse maintenant une mer de sable gris. Sous le sable vit le fourmilion de Damcyan, un insecte géant qui creuse un trou et attend au fond tout ce qui y glisse. Vos amis sont derrière vous sur le sable. Si vous perdez, le chemin vers le cœur de la lune reste fermé."
+        ],
+        "defeat": [
+          "Le sable se met à bouger sous vos pieds. Il tourne lentement en cercle et vous entraîne au bas de la pente. Vous essayez de remonter, mais le fourmilion vous jette du sable dans les yeux. Ses mâchoires attrapent votre jambe et vous tirent au fond. Il vous frappe contre le sol dur jusqu'à ce que vous cessiez de vous débattre.",
+          "Le fourmilion creuse vite avec ses pattes avant. Le sable vole par-dessus son dos et retombe sur vous. Il vous pousse dans le trou qu'il a creusé et ramène le sable sur vous. Le sable couvre vos jambes, puis vos bras, puis votre poitrine. Quand il s'arrête, seule votre tête sort du sable. Vous ne pouvez pas bouger les doigts.",
+          "Le fourmilion tourne autour de votre tête. Quand vous essayez de parler, il vous envoie du sable dans la bouche d'un coup de patte. Quand vous essayez d'appeler vos amis, il recommence. Vos amis glissent sur la pente vers vous, mais le sable les remonte chaque fois. Le fourmilion s'installe devant vous, mâchoires ouvertes, et attend. Le soir, le sable vous arrive au menton, et vos amis sont toujours sur la pente."
+        ]
+      },
+      "zh": {
+        "title": "只剩一颗头",
+        "reason": "蚁狮把你埋在坑底，只露出脑袋，还往你脸上踢沙子",
+        "background": [
+          "你是光之战士，各国都有你的传说。在红月里面高贝扎的领域中，你已经走过了暗黑精灵的洞窟。现在的路要穿过一片灰色的沙海。沙子下面住着达姆希安蚁狮，一只巨大的虫子，它挖出一个坑，在坑底等着滑下来的东西。同伴们在你身后的沙地上。你要是输了，通往月亮中心的路就打不开。"
+        ],
+        "defeat": [
+          "你脚下的沙子动了起来。它慢慢打着旋，把你往坡下拉。你想往上爬，蚁狮却往你眼睛里扬沙子。它的大颚夹住你的腿，把你拖到坑底。它把你往硬地上摔，一直摔到你不再挣扎。",
+          "蚁狮用前腿飞快地挖沙。沙子从它背上飞过去，落在你身上。它把你推进挖好的坑里，再把沙子扒回来盖住你。沙子盖住了你的腿，又盖住了你的胳膊，然后是胸口。它停下来的时候，沙子外面只剩下你的头。你连手指都动不了。",
+          "蚁狮绕着你的头走了一圈。你想说话，它就踢一脚沙子到你嘴里。你想喊同伴，它又踢一脚。同伴们顺着斜坡往下滑，想到你身边来，可是沙子每一次都把他们带回坡上。蚁狮张着大颚，在你面前趴下来等着。到了傍晚，沙子已经埋到你的下巴，同伴们还在坡上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483739
+    ],
+    "note": "Warrior of Light; the Lunar Subterrane, last boss Durante of Golbez's Four",
+    "text": {
+      "en": {
+        "title": "Say It Properly",
+        "reason": "Durante made you say “I yield” thirty times until it pleased him",
+        "background": [
+          "You are the Warrior of Light, the hero whom whole armies follow. You have crossed the sand sea in Golbez's domain and reached a hall of stone near the heart of the red moon. Durante, one of Golbez's four archfiends, waits there. He was a nobleman once and still cares about manners above everything. He bows before he fights. If you lose, nothing stands between Golbez and the heart of the moon."
+        ],
+        "defeat": [
+          "Durante fights with a cane and dark magic. He strikes from places you do not expect, and every strike is precise. His magic throws you against a pillar. His cane knocks your feet out from under you. You fall on the stone floor and cannot rise.",
+          "Durante walks over and stops beside you. “A proper duel ends with proper words,” he says. “Say ‘I yield.’” You whisper it. He shakes his head. “Too quiet. Again.” You say it louder. “You did not look at me. Again.” You lift your head and say it. “You forgot my name. Again.”",
+          "It goes on and on. He makes you say it on your knees, and you fall over. He makes you say it with your hand on your heart. He makes you say it slowly, then without a breath in the middle. Each time he finds something wrong and taps your head with his cane. Your friends lie on the floor under his magic and hear every word. After the thirtieth time Durante nods. “Acceptable.” He bows to you, turns, and walks toward the heart of the moon, where Golbez waits."
+        ]
+      },
+      "ja": {
+        "title": "正しく言いなさい",
+        "reason": "ドゥランテは気に入るまで、あなたに「降参します」と何度も言わせた",
+        "background": [
+          "あなたは光の戦士で、軍勢がまるごとついてくる英雄だ。ゴルベーザの領域で砂の海を越え、赤い月の中心に近い石の広間にたどり着いた。そこにはゴルベーザの四人の妖異の一人、ドゥランテが待っている。かつては貴族で、今も何より礼儀を重んじる。戦う前には一礼する。負ければ、ゴルベーザと月の中心の間に立つ者はいなくなる。"
+        ],
+        "defeat": [
+          "ドゥランテは杖と闇の魔法で戦う。思いもよらない場所から打ってきて、どの一撃も正確だ。魔法があなたを柱にたたきつける。杖があなたの足をすくう。あなたは石の床に倒れ、起き上がれない。",
+          "ドゥランテが歩いてきて、あなたのそばで止まる。「正しい決闘は、正しい言葉で終わるものです」と彼は言う。「『降参します』と言いなさい」。あなたはささやく。彼は首を横にふる。「小さすぎる。もう一度」。あなたは大きな声で言う。「私を見ていなかった。もう一度」。あなたは顔を上げて言う。「私の名を忘れている。もう一度」。",
+          "それはいつまでも続く。ひざをついて言わせ、あなたは倒れる。胸に手を当てて言わせる。ゆっくり言わせ、それから途中で息をつがずに言わせる。そのたびに彼はどこかまちがいを見つけ、杖であなたの頭をこつんとたたく。仲間たちは彼の魔法で床に倒れたまま、一言残らず聞いている。三十回目のあと、ドゥランテはうなずく。「よろしい」。彼はあなたに一礼し、向きを変えて、ゴルベーザの待つ月の中心へ歩いていく。"
+        ]
+      },
+      "de": {
+        "title": "Sag es richtig",
+        "reason": "Durante ließ dich dreißigmal „Ich gebe auf“ sagen, bis es ihm gefiel",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin, der ganze Armeen folgen. Du hast das Sandmeer in Golbez' Reich überquert und eine Halle aus Stein nahe dem Herzen des roten Mondes erreicht. Dort wartet Durante, einer von Golbez' vier Erzdämonen. Er war einst ein Edelmann, und gute Manieren sind ihm noch immer das Wichtigste. Er verbeugt sich, bevor er kämpft. Wenn du verlierst, steht niemand mehr zwischen Golbez und dem Herzen des Mondes."
+        ],
+        "defeat": [
+          "Durante kämpft mit einem Stock und dunkler Magie. Er schlägt von Stellen aus zu, die du nicht erwartest, und jeder Schlag sitzt genau. Seine Magie wirft dich gegen eine Säule. Sein Stock fegt dir die Füße weg. Du fällst auf den Steinboden und kannst nicht aufstehen.",
+          "Durante kommt herüber und bleibt neben dir stehen. „Ein ordentliches Duell endet mit ordentlichen Worten“, sagt er. „Sag: ‚Ich gebe auf.‘“ Du flüsterst es. Er schüttelt den Kopf. „Zu leise. Noch einmal.“ Du sagst es lauter. „Du hast mich nicht angesehen. Noch einmal.“ Du hebst den Kopf und sagst es. „Du hast meinen Namen vergessen. Noch einmal.“",
+          "Es geht immer weiter. Er lässt es dich auf den Knien sagen, und du kippst um. Er lässt es dich mit der Hand auf dem Herzen sagen. Er lässt es dich langsam sagen, dann ohne Atemzug in der Mitte. Jedes Mal findet er einen Fehler und tippt dir mit dem Stock auf den Kopf. Deine Freunde liegen unter seiner Magie am Boden und hören jedes Wort. Nach dem dreißigsten Mal nickt Durante. „Annehmbar.“ Er verbeugt sich vor dir, dreht sich um und geht zum Herzen des Mondes, wo Golbez wartet."
+        ]
+      },
+      "fr": {
+        "title": "Dites-le correctement",
+        "reason": "Durante vous a fait dire « je me rends » trente fois",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne que suivent des armées entières. Vous avez traversé la mer de sable du domaine de Golbez et atteint une salle de pierre près du cœur de la lune rouge. Durante, l'un des quatre archidémons de Golbez, vous y attend. Il était noble autrefois, et les bonnes manières comptent toujours plus que tout pour lui. Il salue avant de se battre. Si vous perdez, plus rien ne se dresse entre Golbez et le cœur de la lune."
+        ],
+        "defeat": [
+          "Durante se bat avec une canne et de la magie noire. Il frappe depuis des endroits que vous n'attendez pas, et chaque coup est précis. Sa magie vous projette contre un pilier. Sa canne vous fauche les pieds. Vous tombez sur le sol de pierre et ne pouvez plus vous relever.",
+          "Durante s'approche et s'arrête à côté de vous. « Un vrai duel finit par de vraies paroles, dit-il. Dites : “Je me rends.” » Vous le murmurez. Il secoue la tête. « Trop bas. Encore. » Vous le dites plus fort. « Vous ne m'avez pas regardé. Encore. » Vous levez la tête et le dites. « Vous avez oublié mon nom. Encore. »",
+          "Cela continue sans fin. Il vous le fait dire à genoux, et vous tombez. Il vous le fait dire la main sur le cœur. Il vous le fait dire lentement, puis sans reprendre votre souffle au milieu. Chaque fois, il trouve une faute et vous tapote la tête avec sa canne. Vos amis sont étendus au sol sous sa magie et entendent chaque mot. Après la trentième fois, Durante hoche la tête. « Acceptable. » Il vous salue, se retourne et marche vers le cœur de la lune, où Golbez attend."
+        ]
+      },
+      "zh": {
+        "title": "好好说",
+        "reason": "杜兰特让你一遍又一遍地说“我认输”，直到他满意为止",
+        "background": [
+          "你是光之战士，整支整支的军队都愿意追随你。你穿过了高贝扎领域里的沙海，来到红月中心附近的一座石头大厅。高贝扎手下四个妖异之一的杜兰特在那里等着。他从前是个贵族，到现在还把礼节看得比什么都重。他开战之前要先行礼。你要是输了，高贝扎和月亮中心之间就再没有人阻挡。"
+        ],
+        "defeat": [
+          "杜兰特用手杖和黑暗魔法战斗。他总是从你想不到的地方出手，每一下都打得很准。他的魔法把你甩到柱子上。他的手杖扫倒了你的双腿。你倒在石头地上，站不起来了。",
+          "杜兰特走过来，停在你身边。“正式的决斗，要用正式的话来结束，”他说，“说‘我认输’。”你小声说了。他摇摇头。“太小声了。再说一遍。”你大声说了。“你没有看着我。再说一遍。”你抬起头说了。“你忘了说我的名字。再说一遍。”",
+          "就这样一直说下去。他让你跪着说，你倒了下去。他让你把手放在胸口上说。他让你慢慢地说，又让你中间不许换气地说。每一次他都能挑出毛病，用手杖在你头上敲一下。同伴们被他的魔法压在地上，每一个字都听得清清楚楚。说到第三十遍，杜兰特点了点头。“可以了。”他向你行了个礼，转过身，朝高贝扎等着的月亮中心走去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549278
+    ],
+    "note": "Warrior of Light; Ihuykatumu river, Yok Tural; first boss prime punutiy; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "A Warm Rock",
+        "reason": "The prime punutiy lay on you in the river to sun itself",
+        "background": [
+          "You are the Warrior of Light, a legend who has crossed the sea to the new continent of Tural. You travel with Wuk Lamat, a young princess who is competing for her father's throne. A storm broke the great stairs, so you are going up the river Ihuykatumu on a boat pulled by a gentle punutiy, a huge river beast. At the first bend the herd's leader, the prime punutiy, blocks the river and attacks. If you lose, the boat cannot go on."
+        ],
+        "defeat": [
+          "The prime punutiy is as big as a house. It rolls through the shallow water and the waves knock you off the sandbank. Its tail hits you in the back. You fall into the river and the water fills your boots. You cannot stand up.",
+          "The punutiy swims to you and pushes you with its nose onto a flat place where the water is only knee deep. The sun is hot here. It looks at you for a moment. Then it lies down on top of you, the way it lies on a warm rock. Its belly covers you from your knees to your shoulders. Only your face is out of the water. It closes its eyes and sighs.",
+          "The punutiy sleeps in the sun all afternoon. When you try to slide out, it moves a little to get more comfortable and you are pressed back into the sand. Small fish swim around your face. Wuk Lamat shouts from the boat and pulls at its tail, but it does not wake. At sunset the punutiy rolls off you and swims away up the river. Wuk Lamat pulls you onto the boat, and the journey up the river starts again a day late."
+        ]
+      },
+      "ja": {
+        "title": "あたたかい岩",
+        "reason": "アルファ・プヌティーは日なたの浅瀬で、あなたの上に寝そべって体を温めた",
+        "background": [
+          "あなたは光の戦士で、海を渡って新大陸トラルへ来た伝説の英雄だ。父の王位を争う若い王女ウクラマトと旅をしている。嵐で大きな階段がこわれたので、おとなしい川の巨獣プヌティーが引く舟で、イフイカ・トゥムの川をさかのぼっている。最初の曲がり角で、群れの長アルファ・プヌティーが川をふさぎ、襲ってくる。負ければ、舟は先へ進めない。"
+        ],
+        "defeat": [
+          "アルファ・プヌティーは家ほどの大きさだ。浅い水の中を転がり、その波があなたを中州から突き落とす。尾があなたの背中を打つ。あなたは川に落ち、ブーツに水が入る。立ち上がれない。",
+          "プヌティーはあなたのところまで泳いできて、鼻であなたを水がひざまでしかない平らな場所へ押していく。ここは日ざしが強い。プヌティーはしばらくあなたを見る。それから、あたたかい岩の上でそうするように、あなたの上に寝そべる。腹があなたのひざから肩までをおおう。水から出ているのはあなたの顔だけだ。プヌティーは目を閉じ、ため息をつく。",
+          "プヌティーは午後じゅう日なたで眠る。あなたがはい出そうとすると、少し体を動かして寝心地をよくし、あなたはまた砂に押しつけられる。小魚があなたの顔のまわりを泳ぐ。ウクラマトが舟から叫び、プヌティーの尾を引っぱるが、目を覚まさない。日が沈むと、プヌティーはあなたの上から転がり降り、川上へ泳いでいく。ウクラマトがあなたを舟に引き上げる。川の旅は一日遅れでまた始まる。"
+        ]
+      },
+      "de": {
+        "title": "Ein warmer Stein",
+        "reason": "Das Alpha-Punutiy legte sich im Fluss auf dich, um sich zu sonnen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, eine Legende, die über das Meer zum neuen Kontinent Tural gekommen ist. Du reist mit Wuk Lamat, einer jungen Prinzessin, die um den Thron ihres Vaters kämpft. Ein Sturm hat die große Treppe zerstört, also fahrt ihr den Fluss Ihuykatumu auf einem Boot hinauf, das ein sanftes Punutiy zieht, ein riesiges Flusstier. An der ersten Biegung versperrt das Leittier der Herde, das Alpha-Punutiy, den Fluss und greift an. Wenn du verlierst, kann das Boot nicht weiter."
+        ],
+        "defeat": [
+          "Das Alpha-Punutiy ist so groß wie ein Haus. Es wälzt sich durch das flache Wasser, und die Wellen stoßen dich von der Sandbank. Sein Schwanz trifft deinen Rücken. Du fällst in den Fluss, und Wasser läuft in deine Stiefel. Du kannst nicht aufstehen.",
+          "Das Punutiy schwimmt zu dir und schiebt dich mit der Nase an eine flache Stelle, wo das Wasser nur knietief ist. Hier ist die Sonne heiß. Es sieht dich einen Moment an. Dann legt es sich auf dich, wie es sich auf einen warmen Stein legt. Sein Bauch bedeckt dich von den Knien bis zu den Schultern. Nur dein Gesicht schaut aus dem Wasser. Es schließt die Augen und seufzt.",
+          "Das Punutiy schläft den ganzen Nachmittag in der Sonne. Wenn du hinausrutschen willst, bewegt es sich ein wenig, um bequemer zu liegen, und drückt dich wieder in den Sand. Kleine Fische schwimmen um dein Gesicht. Wuk Lamat ruft vom Boot und zieht an seinem Schwanz, aber es wacht nicht auf. Bei Sonnenuntergang rollt das Punutiy von dir herunter und schwimmt flussaufwärts davon. Wuk Lamat zieht dich ins Boot, und die Fahrt flussaufwärts beginnt einen Tag zu spät von Neuem."
+        ]
+      },
+      "fr": {
+        "title": "Un rocher chaud",
+        "reason": "Le punutiy alpha s'est couché sur vous pour se chauffer au soleil",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, une légende qui a traversé la mer jusqu'au nouveau continent du Tural. Vous voyagez avec Wuk Lamat, une jeune princesse qui se dispute le trône de son père. Une tempête a détruit le grand escalier, alors vous remontez la rivière Ihuykatumu sur un bateau tiré par un punutiy paisible, une énorme bête de rivière. Au premier virage, le chef du troupeau, le punutiy alpha, bloque la rivière et attaque. Si vous perdez, le bateau ne peut pas continuer."
+        ],
+        "defeat": [
+          "Le punutiy alpha est aussi gros qu'une maison. Il roule dans l'eau peu profonde et les vagues vous font tomber du banc de sable. Sa queue vous frappe dans le dos. Vous tombez dans la rivière et l'eau remplit vos bottes. Vous ne pouvez pas vous relever.",
+          "Le punutiy nage jusqu'à vous et vous pousse du museau vers un endroit plat où l'eau n'arrive qu'aux genoux. Le soleil y est brûlant. Il vous regarde un instant. Puis il se couche sur vous, comme il se couche sur un rocher chaud. Son ventre vous couvre des genoux aux épaules. Seul votre visage sort de l'eau. Il ferme les yeux et soupire.",
+          "Le punutiy dort au soleil tout l'après-midi. Quand vous essayez de glisser dehors, il bouge un peu pour mieux s'installer et vous êtes de nouveau écrasée dans le sable. De petits poissons nagent autour de votre visage. Wuk Lamat crie depuis le bateau et tire sur sa queue, mais il ne se réveille pas. Au coucher du soleil, le punutiy roule de côté et s'éloigne vers l'amont. Wuk Lamat vous hisse sur le bateau, et le voyage reprend avec un jour de retard."
+        ]
+      },
+      "zh": {
+        "title": "一块温暖的石头",
+        "reason": "首领海牛趴在浅水里的你身上，晒了一下午太阳",
+        "background": [
+          "你是光之战士，一个渡海来到新大陆图拉尔的传奇英雄。你和年轻的公主乌克·拉玛特同行，她正在争夺父亲的王位。暴风雨冲毁了大阶梯，所以你们坐着一艘由性情温顺的巨大河兽海牛拉着的船，沿着河逆流而上。在第一个河湾，海牛群的首领首领海牛挡住了河道，向你们发起攻击。你要是输了，船就没法再往前走。"
+        ],
+        "defeat": [
+          "首领海牛有一栋房子那么大。它在浅水里翻滚，掀起的浪把你冲下了沙洲。它的尾巴打在你背上。你掉进河里，靴子里灌满了水。你站不起来了。",
+          "海牛游到你身边，用鼻子把你推到一处水只到膝盖的平地上。这里的太阳很晒。它看了你一会儿。然后它在你身上趴了下来，就像趴在一块晒热的石头上一样。它的肚子从你的膝盖一直盖到你的肩膀。水面上只露出你的脸。它闭上眼睛，叹了一口气。",
+          "海牛在太阳底下睡了一下午。你想从底下滑出来，它就挪一挪身子，找个更舒服的姿势，又把你压回沙子里。小鱼在你脸边游来游去。乌克·拉玛特在船上大喊，跑过来拉它的尾巴，可它就是不醒。太阳落山的时候，海牛从你身上翻下来，往上游游走了。乌克·拉玛特把你拉上船，逆流而上的旅程晚了一天才重新开始。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614814
+    ],
+    "note": "Warrior of Light; Ihuykatumu river, second boss Drowsie; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Handkerchief",
+        "reason": "Drowsie kept you asleep and sneezed on you all afternoon",
+        "background": [
+          "You are the Warrior of Light, the famous hero who travels with Princess Wuk Lamat on the new continent of Tural. Your boat has passed the punutiy herd and is moving up the river Ihuykatumu. Halfway up, the river runs through a thick, warm marsh full of flowers. Here a big, sleepy beast called Drowsie lives. Its yawns make anything nearby fall asleep. If you lose, the boat will be stuck in the marsh."
+        ],
+        "defeat": [
+          "Drowsie opens its mouth wide and yawns. Your eyes close by themselves. You wake up when its tail hits you, and it yawns again. Each time you fall asleep in a different place. The last time you fall into the mud of the bank and do not wake up for a long time.",
+          "When you open your eyes, Drowsie is sitting next to you. The flower pollen of the marsh is in its nose. It looks at you, its face starts to twitch, and it sneezes on you. A wet cloud covers your face and hair. It sniffs, looks around, and wipes its nose on your cloak. Then it yawns at you, and you fall asleep again.",
+          "This goes on until the evening. You wake, it sneezes on you, it wipes its nose on your cloak or your sleeve, and it yawns you back to sleep. Your hair sticks to your face. Wuk Lamat tries to come ashore to help you, but she falls asleep on the bank, too. In the evening Drowsie curls up next to you and sleeps, still sneezing. Your boat stays tied to a tree in the marsh until the next morning."
+        ]
+      },
+      "ja": {
+        "title": "ハンカチ",
+        "reason": "ドラウジーはあくびであなたを眠らせ続け、午後じゅうあなたにくしゃみをした",
+        "background": [
+          "あなたは光の戦士で、新大陸トラルで王女ウクラマトと旅をする名高い英雄だ。舟はプヌティーの群れを越え、イフイカ・トゥムの川をさかのぼっている。川の中ほどで、流れは花の多い、しめった暖かい沼地を通る。ここにはドラウジーという、大きくて眠そうな獣が住んでいる。そのあくびを浴びると、近くにいるものはみな眠ってしまう。負ければ、舟は沼地で立ち往生する。"
+        ],
+        "defeat": [
+          "ドラウジーが大きく口を開けてあくびをする。あなたの目が勝手に閉じる。尾に打たれて目を覚ますと、またあくびをされる。そのたびに、ちがう場所で眠りこむ。最後には岸の泥の中に倒れ、長いあいだ目を覚まさない。",
+          "目を開けると、ドラウジーがあなたの隣に座っている。沼地の花粉が鼻に入っている。ドラウジーはあなたを見て、顔をぴくぴくさせ、あなたにくしゃみをする。しめった霧があなたの顔と髪をおおう。ドラウジーは鼻をすすり、あたりを見回して、あなたのマントで鼻をふく。それからあなたにあくびをして、あなたはまた眠る。",
+          "それが夕方まで続く。あなたが目を覚ますと、ドラウジーがくしゃみをし、あなたのマントか袖で鼻をふき、あくびであなたを眠りにもどす。髪が顔にはりつく。ウクラマトが助けに岸へ上がろうとするが、彼女も岸で眠りこんでしまう。夕方、ドラウジーはあなたの隣で丸くなり、くしゃみをしながら眠る。舟は次の朝まで、沼地の木につながれたままだ。"
+        ]
+      },
+      "de": {
+        "title": "Das Taschentuch",
+        "reason": "Schläfrich hielt dich im Schlaf und nieste dich stundenlang an",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin, die mit Prinzessin Wuk Lamat über den neuen Kontinent Tural reist. Euer Boot hat die Punutiy-Herde hinter sich gelassen und fährt den Fluss Ihuykatumu hinauf. Auf halber Strecke fließt der Fluss durch einen dichten, warmen Sumpf voller Blumen. Hier lebt ein großes, verschlafenes Tier namens Schläfrich. Sein Gähnen lässt alles in der Nähe einschlafen. Wenn du verlierst, bleibt das Boot im Sumpf stecken."
+        ],
+        "defeat": [
+          "Schläfrich reißt das Maul auf und gähnt. Deine Augen fallen von selbst zu. Du wachst auf, als sein Schwanz dich trifft, und es gähnt wieder. Jedes Mal schläfst du an einer anderen Stelle ein. Beim letzten Mal fällst du in den Schlamm am Ufer und wachst lange nicht auf.",
+          "Als du die Augen öffnest, sitzt Schläfrich neben dir. Der Blütenstaub des Sumpfs ist in seiner Nase. Es sieht dich an, sein Gesicht beginnt zu zucken, und es niest dich an. Eine nasse Wolke bedeckt dein Gesicht und deine Haare. Es schnieft, sieht sich um und wischt sich die Nase an deinem Umhang ab. Dann gähnt es dich an, und du schläfst wieder ein.",
+          "So geht es bis zum Abend. Du wachst auf, es niest dich an, es wischt sich die Nase an deinem Umhang oder deinem Ärmel ab, und es gähnt dich wieder in den Schlaf. Deine Haare kleben dir im Gesicht. Wuk Lamat will an Land kommen, um dir zu helfen, aber auch sie schläft am Ufer ein. Am Abend rollt sich Schläfrich neben dir zusammen und schläft, noch immer niesend. Euer Boot bleibt bis zum nächsten Morgen an einem Baum im Sumpf festgebunden."
+        ]
+      },
+      "fr": {
+        "title": "Le mouchoir",
+        "reason": "Somnolent vous a endormie et vous a éternué dessus tout l'après-midi",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne qui voyage avec la princesse Wuk Lamat sur le nouveau continent du Tural. Votre bateau a dépassé le troupeau de punutiys et remonte la rivière Ihuykatumu. À mi-chemin, la rivière traverse un marais épais et chaud, plein de fleurs. Ici vit Somnolent, une grosse bête endormie. Ses bâillements font dormir tout ce qui est proche. Si vous perdez, le bateau restera bloqué dans le marais."
+        ],
+        "defeat": [
+          "Somnolent ouvre grand la gueule et bâille. Vos yeux se ferment tout seuls. Vous vous réveillez quand sa queue vous frappe, et il bâille encore. Chaque fois, vous vous endormez à un autre endroit. La dernière fois, vous tombez dans la boue de la rive et ne vous réveillez pas avant longtemps.",
+          "Quand vous ouvrez les yeux, Somnolent est assis à côté de vous. Le pollen des fleurs du marais est dans son nez. Il vous regarde, son visage se met à trembler, et il vous éternue dessus. Un nuage humide couvre votre visage et vos cheveux. Il renifle, regarde autour de lui et s'essuie le nez sur votre cape. Puis il vous bâille au visage, et vous vous rendormez.",
+          "Cela dure jusqu'au soir. Vous vous réveillez, il vous éternue dessus, il s'essuie le nez sur votre cape ou votre manche, et il vous rendort d'un bâillement. Vos cheveux collent à votre visage. Wuk Lamat essaie de venir à terre pour vous aider, mais elle s'endort elle aussi sur la rive. Le soir, Somnolent se roule en boule à côté de vous et dort, en éternuant toujours. Votre bateau reste attaché à un arbre du marais jusqu'au lendemain matin."
+        ]
+      },
+      "zh": {
+        "title": "手帕",
+        "reason": "瞌睡怪用哈欠让你一直昏睡，一下午都对着你打喷嚏",
+        "background": [
+          "你是光之战士，和乌克·拉玛特公主一起在新大陆图拉尔旅行的著名英雄。你们的船已经过了海牛群，正沿着河往上游走。到了半路，河水流进一片又湿又热、开满了花的沼泽。这里住着一头又大又爱睡觉的野兽，叫瞌睡怪。它一打哈欠，附近的东西都会睡着。你要是输了，船就会困在沼泽里。"
+        ],
+        "defeat": [
+          "瞌睡怪张大嘴打了个哈欠。你的眼睛自己闭上了。它的尾巴把你打醒，它又打了个哈欠。每一次你都在不同的地方睡着。最后一次，你倒在岸边的泥里，很久都没有醒过来。",
+          "你睁开眼睛的时候，瞌睡怪坐在你旁边。沼泽里的花粉钻进了它的鼻子。它看着你，脸开始抽动，对着你打了一个喷嚏。一团湿乎乎的雾喷满了你的脸和头发。它吸了吸鼻子，四下看看，在你的披风上擦了擦鼻子。然后它对着你打了个哈欠，你又睡着了。",
+          "就这样一直到傍晚。你一醒，它就对着你打喷嚏，在你的披风或者袖子上擦鼻子，再打个哈欠让你睡过去。你的头发粘在脸上。乌克·拉玛特想上岸来帮你，结果她也在岸边睡着了。傍晚，瞌睡怪在你身边蜷成一团睡下，睡着了还在打喷嚏。你们的船拴在沼泽里的一棵树上，一直到第二天早上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483742
+    ],
+    "note": "Warrior of Light; Ihuykatumu river, last boss Apollyon; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Haircut",
+        "reason": "Apollyon cut your hair short and sliced your armor straps",
+        "background": [
+          "You are the Warrior of Light, the famous hero at Princess Wuk Lamat's side. Your boat has crossed the marsh and reached the foot of the great waterfalls of Kozama'uka. Above them is the Moblin village you want to visit. On the rocks by the falls lives Apollyon, a huge flying insect with arms like long blades. It cuts down anything that climbs toward its nest. If you lose, you will never reach the village above the falls."
+        ],
+        "defeat": [
+          "Apollyon flies faster than your eyes can follow. Its blade arms cut the air around you. The wind from its wings pushes you against the wet rocks. One blade knocks your weapon into the river, and the other hits your side. You fall on the stones by the water.",
+          "Apollyon lands next to you. It tilts its head and looks at your hair. Then it lifts one blade and cuts a lock off, close to your head. It looks at the lock, drops it, and cuts another one. It works slowly and carefully, the way it cleans the branches near its nest. Hair falls around your face. When it has finished one side, it turns your head with the back of its blade and starts on the other.",
+          "Then it looks at the straps of your armor. It cuts them one by one. Your shoulder pieces fall off, then your breastplate, then your belt, until you lie on the stones in your padded underclothes. Your hair is short and uneven, longer in some places than others. Wuk Lamat shouts from the boat, but Apollyon's wind keeps the boat away from the rocks. Apollyon flies back to its nest and leaves you there. The boat must turn back without reaching the village."
+        ]
+      },
+      "ja": {
+        "title": "散髪",
+        "reason": "アポリオンは刃の腕で、あなたの髪を刈り、鎧の留め紐を切り落とした",
+        "background": [
+          "あなたは光の戦士で、王女ウクラマトのそばにいる名高い英雄だ。舟は沼地を抜け、コザマル・カの大きな滝のふもとに着いた。その上には、あなたたちが訪ねたいモブリンの村がある。滝のそばの岩場には、アポリオンが住んでいる。長い刃のような腕を持つ、空を飛ぶ巨大な虫だ。巣に向かって登ってくるものは何でも斬り落とす。負ければ、滝の上の村には決してたどり着けない。"
+        ],
+        "defeat": [
+          "アポリオンは目で追えないほど速く飛ぶ。刃の腕があなたのまわりの空気を切る。羽の風があなたをぬれた岩に押しつける。一方の刃があなたの武器を川へはじき飛ばし、もう一方があなたの脇腹を打つ。あなたは水ぎわの石の上に倒れる。",
+          "アポリオンがあなたの隣に降りる。首をかしげて、あなたの髪を見る。それから片方の刃を上げ、根もと近くで髪をひとふさ切る。そのふさを見て、落とし、また一ふさ切る。巣の近くの枝を払うときのように、ゆっくりと丁寧に作業する。あなたの顔のまわりに髪が落ちる。片側が終わると、刃の背であなたの頭を向けかえ、反対側にとりかかる。",
+          "それからアポリオンは、あなたの鎧の留め紐を見る。一本ずつ切っていく。肩当てが落ち、胸当てが落ち、ベルトが落ちて、あなたは詰め物をした下着姿で石の上に横たわる。髪は短く、ふぞろいで、ところによって長さがちがう。ウクラマトが舟から叫ぶが、アポリオンの風が舟を岩場に近づけない。アポリオンは巣へ飛びもどり、あなたをそこに残していく。舟は村に着けないまま、引き返すしかない。"
+        ]
+      },
+      "de": {
+        "title": "Der Haarschnitt",
+        "reason": "Apollyon schnitt dir die Haare und die Rüstungsriemen ab",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin an Prinzessin Wuk Lamats Seite. Euer Boot hat den Sumpf durchquert und den Fuß der großen Wasserfälle von Kozama'uka erreicht. Über ihnen liegt das Moblin-Dorf, das ihr besuchen wollt. Auf den Felsen an den Fällen lebt Apollyon, ein riesiges fliegendes Insekt mit Armen wie lange Klingen. Es schneidet alles nieder, was zu seinem Nest hinaufklettert. Wenn du verlierst, erreichst du das Dorf über den Fällen nie."
+        ],
+        "defeat": [
+          "Apollyon fliegt schneller, als deine Augen folgen können. Seine Klingenarme zerschneiden die Luft um dich herum. Der Wind seiner Flügel drückt dich gegen die nassen Felsen. Eine Klinge schlägt deine Waffe in den Fluss, die andere trifft deine Seite. Du fällst auf die Steine am Wasser.",
+          "Apollyon landet neben dir. Es neigt den Kopf und betrachtet deine Haare. Dann hebt es eine Klinge und schneidet eine Strähne ab, dicht am Kopf. Es sieht die Strähne an, lässt sie fallen und schneidet die nächste ab. Es arbeitet langsam und sorgfältig, so wie es die Zweige nahe seinem Nest säubert. Haare fallen um dein Gesicht. Als es mit einer Seite fertig ist, dreht es deinen Kopf mit dem Rücken seiner Klinge und beginnt mit der anderen.",
+          "Dann betrachtet es die Riemen deiner Rüstung. Es schneidet sie einen nach dem anderen durch. Deine Schulterstücke fallen ab, dann dein Brustpanzer, dann dein Gürtel, bis du in deinem gepolsterten Unterzeug auf den Steinen liegst. Deine Haare sind kurz und ungleich, an manchen Stellen länger als an anderen. Wuk Lamat ruft vom Boot, aber Apollyons Wind hält das Boot von den Felsen fern. Apollyon fliegt zu seinem Nest zurück und lässt dich liegen. Das Boot muss umkehren, ohne das Dorf zu erreichen."
+        ]
+      },
+      "fr": {
+        "title": "La coupe de cheveux",
+        "reason": "L'apollyon vous a coupé les cheveux et les sangles d'armure",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne aux côtés de la princesse Wuk Lamat. Votre bateau a traversé le marais et atteint le pied des grandes chutes du Kozama'uka. Au-dessus se trouve le village moblin que vous voulez visiter. Sur les rochers près des chutes vit l'apollyon, un immense insecte volant aux bras comme de longues lames. Il abat tout ce qui grimpe vers son nid. Si vous perdez, vous n'atteindrez jamais le village au-dessus des chutes."
+        ],
+        "defeat": [
+          "L'apollyon vole plus vite que vos yeux ne peuvent le suivre. Ses bras-lames tranchent l'air autour de vous. Le vent de ses ailes vous plaque contre les rochers mouillés. Une lame envoie votre arme dans la rivière, l'autre vous frappe au flanc. Vous tombez sur les pierres au bord de l'eau.",
+          "L'apollyon se pose à côté de vous. Il penche la tête et regarde vos cheveux. Puis il lève une lame et coupe une mèche, tout près de votre tête. Il regarde la mèche, la laisse tomber et en coupe une autre. Il travaille lentement et avec soin, comme quand il nettoie les branches près de son nid. Les cheveux tombent autour de votre visage. Quand il a fini un côté, il vous tourne la tête avec le dos de sa lame et commence l'autre.",
+          "Ensuite il regarde les sangles de votre armure. Il les coupe une par une. Vos épaulières tombent, puis votre plastron, puis votre ceinture, jusqu'à ce que vous soyez étendue sur les pierres dans vos sous-vêtements rembourrés. Vos cheveux sont courts et inégaux, plus longs à certains endroits qu'à d'autres. Wuk Lamat crie depuis le bateau, mais le vent de l'apollyon tient le bateau loin des rochers. L'apollyon retourne à son nid et vous laisse là. Le bateau doit faire demi-tour sans atteindre le village."
+        ]
+      },
+      "zh": {
+        "title": "剪头发",
+        "reason": "亚波伦用刀一样的前臂剪掉了你的头发，又割断了你盔甲的绑带",
+        "background": [
+          "你是光之战士，跟在乌克·拉玛特公主身边的著名英雄。你们的船穿过了沼泽，来到克扎玛乌卡大瀑布脚下。瀑布上面就是你们要去的莫布林村落。瀑布边的岩石上住着亚波伦，一只会飞的巨大虫子，两条前臂像长长的刀刃。凡是朝它的巢爬上去的东西，它都会砍下来。你要是输了，就永远到不了瀑布上的村子。"
+        ],
+        "defeat": [
+          "亚波伦飞得太快，你的眼睛跟不上。它的刀臂在你周围划开空气。它翅膀扇起的风把你按在湿漉漉的岩石上。一条刀臂把你的武器打进了河里，另一条打中了你的腰侧。你倒在水边的石头上。",
+          "亚波伦落在你旁边。它歪着头，看着你的头发。然后它抬起一条刀臂，贴着头皮剪下一绺头发。它看了看那绺头发，扔掉，又剪下一绺。它干得又慢又仔细，就像平时清理巢边的树枝一样。头发落在你脸的四周。剪完一边，它用刀背把你的头转过去，开始剪另一边。",
+          "然后它看着你盔甲上的绑带。它一根一根地割断。护肩掉了，胸甲掉了，腰带也掉了，最后你只穿着带衬垫的内衣躺在石头上。你的头发又短又乱，有的地方长，有的地方短。乌克·拉玛特在船上大喊，可是亚波伦扇起的风让船靠不了岸。亚波伦飞回了巢里，把你留在那里。船没能到达村子，只好掉头回去。"
+        ]
+      }
+    }
+  }
+]

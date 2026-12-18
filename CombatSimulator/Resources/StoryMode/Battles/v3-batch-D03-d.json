@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549217
+    ],
+    "note": "Warrior of Light; Neverreap, the outer cliffs; Nunyenunc, giant bird",
+    "text": {
+      "en": {
+        "title": "The Shiny Pieces",
+        "reason": "Nunyenunc pecked every shiny piece off your armor for its hoard",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. Above the clouds of Dravania float the islands of the Vanu Vanu, a tribe of tall people with the heads and wings of birds. On the island of Neverreap, one Vanu Vanu tribe holds the crew of an Ishgardian airship prisoner. You land on the outer cliffs to free them. There a giant bird called Nunyenunc nests. It collects anything that shines. If you lose, the crew stays prisoner."
+        ],
+        "defeat": [
+          "Nunyenunc dives from the sky and its wings throw you off your feet. Its claws drag you along the cliff. Its beak strikes your helmet, and the helmet flies off. You fall on the rocks near the edge and cannot rise.",
+          "The bird lands beside you and tilts its head. The sun shines on your armor. Its eyes follow every bright place. It pecks at a metal buckle on your shoulder and pulls until the buckle comes off. It flies the buckle to a pile of shiny things behind its nest: coins, broken blades, pieces of glass. Then it comes back.",
+          "It pecks off the buckles of your belt. It pulls the metal plates from your arms one at a time. It works the shiny plate off your chest with its beak and claws, and it flies each piece to its pile. When the metal is gone, you lie in your padded undershirt and leggings on the cold rock. Nunyenunc pokes at you once more, finds nothing that shines and loses interest. It sits on its pile of treasure and turns your breastplate in the sun. You are left at the edge of the cliff in the wind."
+        ]
+      },
+      "ja": {
+        "title": "光るもの",
+        "reason": "ヌニエヌンクはあなたのよろいの光る金具と板を一つずつつつき取り、宝の山へ運んだ",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。ドラヴァニアの雲の上には、バヌバヌ族の島々が浮かんでいる。バヌバヌ族は、鳥の頭と翼を持つ背の高い種族だ。ネバーリープの島では、バヌバヌ族の一つの部族が、イシュガルドの飛空艇の乗組員をとらえている。あなたは彼らを助けるため、島の外のがけに降りる。そこには、ヌニエヌンクという巨大な鳥が巣を作っている。光るものなら何でも集める鳥だ。負ければ、乗組員はとらわれたままになる。"
+        ],
+        "defeat": [
+          "ヌニエヌンクが空から急降下し、翼であなたを吹き飛ばす。爪があなたをがけの上で引きずる。くちばしがかぶとを打ち、かぶとが飛んでいく。あなたはがけのふち近くの岩の上に倒れ、起き上がれない。",
+          "鳥はあなたの横に降り、首をかしげる。日の光があなたのよろいに当たる。鳥の目は、光る場所を一つ一つ追う。鳥はあなたの肩の金具をつつき、外れるまで引っぱる。そして金具を巣の後ろの光るものの山へ運ぶ。硬貨、折れた刃、ガラスのかけら。それからまた戻ってくる。",
+          "鳥はベルトの金具をつつき取る。腕の金属の板を一枚ずつ引きはがす。くちばしと爪で胸の光る板を外し、一つずつ山へ運んでいく。金属がなくなると、あなたは綿入れの下着とタイツだけで冷たい岩の上に倒れている。ヌニエヌンクはもう一度あなたをつつくが、光るものは何も見つからず、興味をなくす。鳥は宝の山の上に座り、あなたの胸当てを日の光の中でくるくる回す。あなたは風の吹くがけのふちに残される。"
+        ]
+      },
+      "de": {
+        "title": "Die glänzenden Stücke",
+        "reason": "Nunyenunc pickte alles Glänzende von deiner Rüstung ab",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Über den Wolken Dravaniens schweben die Inseln der Vanu Vanu, eines Volkes großer Wesen mit Vogelköpfen und Flügeln. Auf der Insel Nimmerreich hält ein Stamm der Vanu Vanu die Mannschaft eines ishgardischen Luftschiffs gefangen. Du landest auf den äußeren Klippen, um sie zu befreien. Dort nistet ein Riesenvogel namens Nunyenunc. Er sammelt alles, was glänzt. Wenn du verlierst, bleibt die Mannschaft gefangen."
+        ],
+        "defeat": [
+          "Nunyenunc stößt aus dem Himmel herab, und seine Flügel werfen dich von den Füßen. Seine Krallen schleifen dich über die Klippe. Sein Schnabel trifft deinen Helm, und der Helm fliegt davon. Du fällst nahe der Kante auf die Felsen und kommst nicht hoch.",
+          "Der Vogel landet neben dir und neigt den Kopf. Die Sonne scheint auf deine Rüstung. Seine Augen folgen jeder hellen Stelle. Er pickt an einer Metallschnalle auf deiner Schulter und zieht, bis sie abgeht. Er fliegt die Schnalle zu einem Haufen glänzender Dinge hinter seinem Nest: Münzen, zerbrochene Klingen, Glasscherben. Dann kommt er zurück.",
+          "Er pickt die Schnallen deines Gürtels ab. Er zieht die Metallplatten einzeln von deinen Armen. Mit Schnabel und Krallen löst er die glänzende Platte von deiner Brust und fliegt jedes Stück zu seinem Haufen. Als das Metall weg ist, liegst du in deinem gepolsterten Unterhemd und deinen Beinlingen auf dem kalten Fels. Nunyenunc pickt noch einmal nach dir, findet nichts Glänzendes mehr und verliert das Interesse. Er sitzt auf seinem Schatz und dreht deinen Brustpanzer in der Sonne. Du bleibst im Wind an der Kante der Klippe liegen."
+        ]
+      },
+      "fr": {
+        "title": "Les morceaux brillants",
+        "reason": "Nunyenunc a arraché tout ce qui brillait sur votre armure",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Au-dessus des nuages de Dravania flottent les îles des Vanu Vanu, un peuple de grands êtres à tête et ailes d’oiseau. Sur l’île de Nalloncques, une tribu vanu vanu retient l’équipage d’un aéronef ishgardais. Vous vous posez sur les falaises extérieures pour les libérer. Là niche un oiseau géant appelé Nunyenunc. Il ramasse tout ce qui brille. Si vous perdez, l’équipage reste prisonnier."
+        ],
+        "defeat": [
+          "Nunyenunc plonge du ciel, et ses ailes vous renversent. Ses serres vous traînent sur la falaise. Son bec frappe votre casque, et le casque s’envole. Vous tombez sur les rochers près du bord et vous ne pouvez plus vous relever.",
+          "L’oiseau se pose à côté de vous et penche la tête. Le soleil brille sur votre armure. Ses yeux suivent chaque point brillant. Il pique une boucle de métal sur votre épaule et tire jusqu’à ce qu’elle se détache. Il porte la boucle sur un tas d’objets brillants derrière son nid : des pièces, des lames cassées, des morceaux de verre. Puis il revient.",
+          "Il arrache les boucles de votre ceinture. Il retire les plaques de métal de vos bras une à une. Avec son bec et ses serres, il détache la plaque brillante de votre poitrine, et il porte chaque morceau sur son tas. Quand le métal est parti, vous êtes étendue sur la roche froide dans votre chemise rembourrée et vos jambières. Nunyenunc vous pique encore une fois, ne trouve plus rien qui brille et se désintéresse de vous. Il s’assoit sur son trésor et fait tourner votre plastron au soleil. Vous restez au bord de la falaise, dans le vent."
+        ]
+      },
+      "zh": {
+        "title": "亮晶晶的东西",
+        "reason": "奴涅努克怪鸟把你铠甲上每一个发亮的扣子和甲片都啄下来，叼回了自己的宝堆",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。在龙堡的云海上面，飘着瓦努族的浮岛。瓦努族是一个个子很高、长着鸟头和翅膀的种族。在不获岛上，有一支瓦努族部落抓住了一艘伊修加德飞空艇上的船员。你降落在岛外围的悬崖上，要去救他们。一只叫奴涅努克怪鸟的巨鸟在那里筑巢，它什么亮晶晶的东西都要收集。你要是输了，船员们就会一直被关着。"
+        ],
+        "defeat": [
+          "奴涅努克怪鸟从天上俯冲下来，翅膀把你掀翻在地。它的爪子拖着你在悬崖上走，它的嘴啄在你的头盔上，头盔飞了出去。你倒在悬崖边的岩石上，起不来了。",
+          "怪鸟落在你旁边，歪着头。阳光照在你的铠甲上，它的眼睛跟着每一个亮的地方转。它啄住你肩膀上的一个金属扣子，一直拽到扣子掉下来。它把扣子叼到巢后面的一堆亮东西上，那里有硬币、断掉的刀刃和碎玻璃。然后它又飞了回来。",
+          "它啄掉了你腰带上的扣子。它把你胳膊上的铁片一片一片扯下来。它用嘴和爪子把你胸前那块发亮的甲板撬下来，每一块都叼到它的宝堆上。铁的东西都没有了，你只穿着带衬垫的内衣和紧身裤，躺在冰冷的岩石上。奴涅努克怪鸟又啄了你一下，没找到任何发亮的东西，就不再理你了。它坐在宝堆上，在阳光下转着你的胸甲玩。你被留在了风很大的悬崖边上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614753
+    ],
+    "note": "Warrior of Light; Neverreap, the Vanu Vanu village; Canu Vanu, Vanu Vanu war chief",
+    "text": {
+      "en": {
+        "title": "The Fledgling",
+        "reason": "Canu Vanu’s warriors covered you in down and made you peep",
+        "background": [
+          "You are the Warrior of Light. You have passed the cliffs of Neverreap, the floating island of the Vanu Vanu bird people, where the giant bird Nunyenunc nests. Now you enter their village of rope bridges and huts. The prisoners from the Ishgardian airship are kept here. Canu Vanu, the war chief of the tribe, stands before the huts with his spear and his warriors. If you lose, the prisoners are not set free."
+        ],
+        "defeat": [
+          "Canu Vanu calls the wind, and it lifts you off the bridge and drops you hard. His warriors throw spears from both sides. His own spear strikes your shield and then your leg. You fall on the planks of the village and cannot rise.",
+          "The Vanu Vanu gather around you. Canu Vanu looks at you and laughs, a high bird laugh. “No wings,” he says. “Falls down. Like a chick from the egg.” He calls for a pot of sticky tree sap and a basket of soft grey down, the first feathers of baby birds. His warriors paint the sap on your face, your arms and your hair.",
+          "They press the grey down onto the sap until you are covered with it, like a bird just out of its shell. Canu Vanu sticks two small feathers on top of your head. “Now chick,” he says. “Chick says peep.” You say nothing. He taps your head with the end of his spear. “Peep.” You say it. The warriors laugh and flap their wings. He makes you say it again for the women and again for the old ones. Then he sets you in an empty basket at the edge of the village, where the young birds of the tribe are kept, and goes back to his hut."
+        ]
+      },
+      "ja": {
+        "title": "ひな鳥",
+        "reason": "カヌバヌの戦士たちはあなたに産毛を貼りつけてひな鳥にし、ピイと鳴かせた",
+        "background": [
+          "あなたは光の戦士だ。あなたは鳥の種族バヌバヌ族の浮島ネバーリープで、巨鳥ヌニエヌンクのいるがけを越えた。今、あなたは縄の橋と小屋の村に入る。イシュガルドの飛空艇の捕虜たちは、ここにとらわれている。部族の戦士長カヌバヌが、槍を持って戦士たちと小屋の前に立っている。負ければ、捕虜たちは解き放たれない。"
+        ],
+        "defeat": [
+          "カヌバヌが風を呼ぶと、風があなたを橋から持ち上げ、強く落とす。戦士たちが両側から槍を投げる。カヌバヌ自身の槍があなたの盾を打ち、次に足を打つ。あなたは村の板の上に倒れ、起き上がれない。",
+          "バヌバヌ族があなたのまわりに集まる。カヌバヌはあなたを見て、鳥の高い声で笑う。「翼ない。落ちる。卵から出たひなと同じ」。彼はねばねばした木のやにのつぼと、やわらかい灰色の産毛のかごを持ってこさせる。ひな鳥の最初の羽だ。戦士たちはやにをあなたの顔に、腕に、髪にぬる。",
+          "彼らはやにの上に灰色の産毛を押しつけていく。やがてあなたは、からから出たばかりの鳥のように産毛だらけになる。カヌバヌはあなたの頭のてっぺんに小さな羽を二本さす。「これで、ひな。ひなは、ピイと鳴く」。あなたは何も言わない。彼は槍の石突きであなたの頭をこつんとたたく。「ピイ」。あなたは言う。戦士たちは笑い、翼をばたつかせる。彼は女たちの前でもう一度、年寄りたちの前でもう一度、それを言わせる。それから、部族のひな鳥を入れておく村はずれの空のかごにあなたを入れ、自分の小屋へ帰っていく。"
+        ]
+      },
+      "de": {
+        "title": "Das Küken",
+        "reason": "Canu Vanus Krieger beklebten dich mit Flaum und ließen dich piepen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Klippen von Nimmerreich hinter dir, der schwebenden Insel des Vogelvolks der Vanu Vanu, wo der Riesenvogel Nunyenunc nistet. Nun betrittst du ihr Dorf aus Seilbrücken und Hütten. Die Gefangenen aus dem ishgardischen Luftschiff werden hier festgehalten. Canu Vanu, der Kriegshäuptling des Stammes, steht mit seinem Speer und seinen Kriegern vor den Hütten. Wenn du verlierst, kommen die Gefangenen nicht frei."
+        ],
+        "defeat": [
+          "Canu Vanu ruft den Wind, und er hebt dich von der Brücke und lässt dich hart fallen. Seine Krieger werfen Speere von beiden Seiten. Sein eigener Speer trifft deinen Schild und dann dein Bein. Du fällst auf die Planken des Dorfes und kommst nicht hoch.",
+          "Die Vanu Vanu versammeln sich um dich. Canu Vanu sieht dich an und lacht, ein hohes Vogellachen. „Keine Flügel“, sagt er. „Fällt hin. Wie Küken aus dem Ei.“ Er lässt einen Topf mit klebrigem Baumharz holen und einen Korb mit weichem grauem Flaum, den ersten Federn junger Vögel. Seine Krieger streichen das Harz auf dein Gesicht, deine Arme und deine Haare.",
+          "Sie drücken den grauen Flaum auf das Harz, bis du ganz damit bedeckt bist, wie ein Vogel, der gerade aus der Schale kommt. Canu Vanu steckt dir zwei kleine Federn oben auf den Kopf. „Jetzt Küken“, sagt er. „Küken sagt piep.“ Du sagst nichts. Er klopft dir mit dem Speerende auf den Kopf. „Piep.“ Du sagst es. Die Krieger lachen und schlagen mit den Flügeln. Er lässt dich es noch einmal für die Frauen sagen und noch einmal für die Alten. Dann setzt er dich in einen leeren Korb am Rand des Dorfes, wo die Jungvögel des Stammes gehalten werden, und geht zurück in seine Hütte."
+        ]
+      },
+      "fr": {
+        "title": "L’oisillon",
+        "reason": "Canu Vanu vous a couverte de duvet et vous a fait dire piou",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé les falaises de Nalloncques, l’île flottante du peuple-oiseau vanu vanu, où niche l’oiseau géant Nunyenunc. Vous entrez maintenant dans leur village de ponts de corde et de huttes. Les prisonniers de l’aéronef ishgardais sont gardés ici. Canu Vanu, le chef de guerre de la tribu, se tient devant les huttes avec sa lance et ses guerriers. Si vous perdez, les prisonniers ne seront pas libérés."
+        ],
+        "defeat": [
+          "Canu Vanu appelle le vent, qui vous soulève du pont et vous laisse retomber durement. Ses guerriers lancent des javelots des deux côtés. Sa propre lance frappe votre bouclier, puis votre jambe. Vous tombez sur les planches du village et vous ne pouvez plus vous relever.",
+          "Les Vanu Vanu se rassemblent autour de vous. Canu Vanu vous regarde et rit d’un rire d’oiseau aigu. « Pas d’ailes, dit-il. Tombe. Comme petit sorti de l’œuf. » Il fait apporter un pot de résine collante et un panier de duvet gris et doux, les premières plumes des oisillons. Ses guerriers étalent la résine sur votre visage, vos bras et vos cheveux.",
+          "Ils pressent le duvet gris sur la résine jusqu’à ce que vous en soyez couverte, comme un oiseau qui vient de sortir de sa coquille. Canu Vanu vous plante deux petites plumes sur le haut de la tête. « Maintenant oisillon, dit-il. Oisillon dit piou. » Vous ne dites rien. Il vous tape la tête avec le bout de sa lance. « Piou. » Vous le dites. Les guerriers rient et battent des ailes. Il vous le fait redire pour les femmes, puis pour les anciens. Puis il vous pose dans un panier vide au bord du village, là où l’on garde les petits de la tribu, et il retourne dans sa hutte."
+        ]
+      },
+      "zh": {
+        "title": "雏鸟",
+        "reason": "卡努瓦努的战士们给你粘满绒毛，把你当成刚出壳的雏鸟，让你叽叽叫",
+        "background": [
+          "你是光之战士。你过了鸟族瓦努族的浮岛不获岛外围的悬崖，那里住着巨鸟奴涅努克。现在你走进了他们用绳桥和小屋搭成的村子。伊修加德飞空艇上的俘虏就关在这里。部落的战士首领卡努瓦努拿着长枪，和他的战士们站在小屋前面。你要是输了，俘虏们就放不出来。"
+        ],
+        "defeat": [
+          "卡努瓦努召来一阵风，把你从桥上卷起来，又狠狠摔下去。他的战士从两边扔来长矛。他自己的长枪打在你的盾上，又刺中了你的腿。你倒在村子的木板上，起不来了。",
+          "瓦努族人围到你身边。卡努瓦努看着你，用鸟一样的尖声笑了。“没有翅膀，”他说，“会摔倒。跟刚出蛋的小鸟一样。”他叫人拿来一罐黏黏的树脂和一篮软软的灰色绒毛，那是小鸟最早长出来的毛。战士们把树脂抹在你的脸上、胳膊上和头发上。",
+          "他们把灰色绒毛一把一把按在树脂上，直到你全身都是绒毛，像一只刚破壳的小鸟。卡努瓦努在你头顶插了两根小羽毛。“现在是小鸟了，”他说，“小鸟要叫叽叽。”你什么也没说。他用枪尾敲了敲你的头。“叽叽。”你叫了。战士们笑着扑打翅膀。他让你对着女人们再叫一遍，对着老人们再叫一遍。然后他把你放进村边一个空篮子里，那是部落放小鸟的地方，自己回小屋去了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483681
+    ],
+    "note": "Warrior of Light; Neverreap, the holy summit of the island; waukkeon, lightning serpent",
+    "text": {
+      "en": {
+        "title": "In the Coils",
+        "reason": "The waukkeon coiled around you and slept all day",
+        "background": [
+          "You are the Warrior of Light. You have beaten the war chief Canu Vanu in the village of Neverreap, the floating island of the Vanu Vanu. The airship crew is free, but the tribe's last guardian waits on the holy summit above the village. It is the waukkeon, a giant serpent that calls lightning out of the clouds. The Vanu Vanu say it will chase anyone who leaves. You must beat it so that the crew can fly home. If you lose, no one leaves the island."
+        ],
+        "defeat": [
+          "The waukkeon calls lightning down from the clouds onto the summit. The bolts strike around you, and one strikes you. Its tail sweeps you off your feet. It rises above you and falls on you with its whole long body. You cannot get up.",
+          "The serpent coils its body around you. It wraps you from your knees to your shoulders, one loop above another, and pulls the coils tight. Your arms are pressed to your sides. You can breathe only a little. Its scales are warm from the sun. It lays its great head on top of the coils, near your face, and closes its eyes.",
+          "It falls asleep. Its body rises and falls slowly with its breath, and the coils squeeze and loosen with it. When you try to pull an arm free, the coils tighten in its sleep. The sun moves across the sky. Small sparks of lightning run along its scales and sting your skin. The Vanu Vanu come up to the summit, look at you and leave offerings of fish beside the serpent's head. In the evening the serpent wakes, yawns and looks at you. Then it pulls the coils tight again and goes back to sleep for the night."
+        ]
+      },
+      "ja": {
+        "title": "とぐろの中",
+        "reason": "ワウッケオンはあなたの体にとぐろを巻き、その中にあなたを入れたまま一日中眠った",
+        "background": [
+          "あなたは光の戦士だ。あなたはバヌバヌ族の浮島ネバーリープの村で、戦士長カヌバヌを倒した。飛空艇の乗組員は自由になったが、部族の最後の守り神が、村の上の聖なる頂で待っている。雲から雷を呼ぶ巨大なへび、ワウッケオンだ。バヌバヌ族は、島を出る者をこのへびが追いかけると言う。乗組員が国へ飛んで帰れるように、あなたはこれを倒さなければならない。負ければ、だれも島から出られない。"
+        ],
+        "defeat": [
+          "ワウッケオンが雲から頂へ雷を呼び落とす。雷はあなたのまわりを打ち、一つがあなたを打つ。尾があなたの足をすくう。へびはあなたの上に体を持ち上げ、長い体ごとあなたの上に倒れこむ。あなたは起き上がれない。",
+          "へびはあなたの体にとぐろを巻く。ひざから肩まで、輪を一つずつ重ねて巻きつき、しめつける。腕は体のわきに押しつけられる。息は少ししかできない。うろこは日の光で温かい。へびは大きな頭を、あなたの顔の近く、とぐろの上にのせ、目を閉じる。",
+          "へびは眠りこむ。息に合わせて体がゆっくりとふくらみ、しぼみ、とぐろもいっしょにしまったりゆるんだりする。腕を引きぬこうとすると、眠ったままとぐろがしまる。太陽が空を動いていく。小さな雷の火花がうろこの上を走り、あなたの肌をちくりと刺す。バヌバヌ族が頂に上がってきてあなたを見て、へびの頭のそばに魚の供え物を置いていく。夕方、へびは目を覚まし、あくびをしてあなたを見る。それからまたとぐろをしめ直し、夜のあいだも眠り続ける。"
+        ]
+      },
+      "de": {
+        "title": "In den Windungen",
+        "reason": "Der Waukkeon wickelte sich um dich und schlief den ganzen Tag",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Kriegshäuptling Canu Vanu im Dorf von Nimmerreich besiegt, der schwebenden Insel der Vanu Vanu. Die Mannschaft des Luftschiffs ist frei, aber der letzte Wächter des Stammes wartet auf dem heiligen Gipfel über dem Dorf. Es ist der Waukkeon, eine riesige Schlange, die Blitze aus den Wolken ruft. Die Vanu Vanu sagen, er jagt jeden, der die Insel verlässt. Du musst ihn besiegen, damit die Mannschaft heimfliegen kann. Wenn du verlierst, verlässt niemand die Insel."
+        ],
+        "defeat": [
+          "Der Waukkeon ruft Blitze aus den Wolken auf den Gipfel. Sie schlagen um dich herum ein, und einer trifft dich. Sein Schwanz reißt dich von den Füßen. Er erhebt sich über dich und fällt mit seinem ganzen langen Körper auf dich. Du kommst nicht hoch.",
+          "Die Schlange windet ihren Körper um dich. Sie wickelt dich von den Knien bis zu den Schultern ein, eine Windung über der anderen, und zieht sie fest. Deine Arme werden an deine Seiten gedrückt. Du kannst nur wenig atmen. Ihre Schuppen sind warm von der Sonne. Sie legt ihren großen Kopf oben auf die Windungen, nahe an dein Gesicht, und schließt die Augen.",
+          "Sie schläft ein. Ihr Körper hebt und senkt sich langsam mit ihrem Atem, und die Windungen ziehen sich mit zusammen und lockern sich. Versuchst du, einen Arm herauszuziehen, ziehen sich die Windungen im Schlaf fester. Die Sonne wandert über den Himmel. Kleine Blitzfunken laufen über ihre Schuppen und stechen deine Haut. Die Vanu Vanu kommen auf den Gipfel, sehen dich an und legen Fische als Opfergabe neben den Kopf der Schlange. Am Abend wacht sie auf, gähnt und sieht dich an. Dann zieht sie die Windungen wieder fest und schläft weiter, die ganze Nacht."
+        ]
+      },
+      "fr": {
+        "title": "Dans les anneaux",
+        "reason": "Le waukkeon s’est enroulé autour de vous et a dormi tout le jour",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu le chef de guerre Canu Vanu dans le village de Nalloncques, l’île flottante des Vanu Vanu. L’équipage de l’aéronef est libre, mais le dernier gardien de la tribu attend sur le sommet sacré au-dessus du village. C’est le waukkeon, un serpent géant qui appelle la foudre des nuages. Les Vanu Vanu disent qu’il poursuit quiconque quitte l’île. Vous devez le battre pour que l’équipage rentre. Si vous perdez, personne ne quitte l’île."
+        ],
+        "defeat": [
+          "Le waukkeon fait tomber la foudre des nuages sur le sommet. Les éclairs frappent autour de vous, et l’un d’eux vous frappe. Sa queue vous fait tomber. Il se dresse au-dessus de vous et retombe sur vous de tout son long corps. Vous ne pouvez plus vous relever.",
+          "Le serpent s’enroule autour de vous. Il vous serre des genoux aux épaules, un anneau au-dessus de l’autre, et tire les anneaux bien serrés. Vos bras sont collés contre vos flancs. Vous ne pouvez respirer qu’un peu. Ses écailles sont chaudes de soleil. Il pose sa grande tête sur ses anneaux, près de votre visage, et ferme les yeux.",
+          "Il s’endort. Son corps monte et descend lentement avec son souffle, et les anneaux se serrent et se desserrent avec lui. Quand vous essayez de dégager un bras, les anneaux se resserrent dans son sommeil. Le soleil traverse le ciel. De petites étincelles de foudre courent sur ses écailles et vous piquent la peau. Les Vanu Vanu montent au sommet, vous regardent et laissent des poissons en offrande près de la tête du serpent. Le soir, il se réveille, bâille et vous regarde. Puis il resserre ses anneaux et se rendort pour la nuit."
+        ]
+      },
+      "zh": {
+        "title": "盘在里面",
+        "reason": "招雷巨蛇把身子盘在你身上，就这样把你盘在里面睡了一整天",
+        "background": [
+          "你是光之战士。你在瓦努族的浮岛不获岛的村子里打倒了战士首领卡努瓦努。飞空艇的船员们自由了，可是部落最后的守护者还在村子上方的圣地山顶等着。那是招雷巨蛇，一条能从云里召下雷电的巨蛇。瓦努族说，谁离开这座岛，它就会去追谁。你必须打倒它，船员们才能飞回家。你要是输了，谁也离不开这座岛。"
+        ],
+        "defeat": [
+          "招雷巨蛇从云里把雷电召到山顶上。雷电打在你身边，其中一道打中了你。它的尾巴把你扫倒。它在你上方抬起身子，用整条长长的身体砸在你身上。你起不来了。",
+          "巨蛇把身子盘在你身上。它从你的膝盖一直盘到肩膀，一圈叠着一圈，然后收紧。你的胳膊被压在身体两边，只能喘一点点气。它的鳞片被太阳晒得暖暖的。它把大脑袋搁在盘起来的身子上面，就在你的脸旁边，闭上了眼睛。",
+          "它睡着了。它的身体随着呼吸慢慢地一起一伏，盘在你身上的身子也跟着一紧一松。你想把一只胳膊抽出来，它在睡梦里就盘得更紧。太阳在天上慢慢移动。小小的电火花沿着它的鳞片跑，刺得你的皮肤发麻。瓦努族人爬上山顶，看看你，在巨蛇的头旁边放下几条鱼当供品。到了傍晚，巨蛇醒了，打了个哈欠，看了看你。然后它又把身子收紧，接着睡了一整夜。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549219
+    ],
+    "note": "Warrior of Light; the Fractal Continuum, the first gallery; phantom ray",
+    "text": {
+      "en": {
+        "title": "Replay",
+        "reason": "The phantom ray replayed your fall on every wall, slower each time",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. On Azys Lla, the land of the ancient Allagan Empire, the Fractal Continuum has woken up. It is an Allagan museum, a huge ship of halls where living creatures were kept for show. Now it has begun to take new creatures from the world for its collection. You go in to shut it down. In the first gallery, a being of light called the phantom ray guards the way. It can make pictures out of light. If you lose, the museum goes on taking creatures."
+        ],
+        "defeat": [
+          "The phantom ray fills the gallery with beams and false images of itself. You strike at the images, and the real one strikes you from behind. A beam throws you across the floor. Another hits your back, and you fall and cannot rise.",
+          "The phantom ray turns its light onto the walls of the gallery. A picture appears on every wall: you, falling, at the moment the last beam hit you. It shows the fall from the front, then from the side, then from above. The pictures are large and clear. You can see your own face as you go down.",
+          "Then it shows the fall again, more slowly. Your arms open. Your weapon leaves your hand. Your knees bend. You hit the floor. Then again, slower still. It stops the picture at the moment your face hits the floor and holds it there. Then it starts again from the beginning. When you close your eyes, it makes a sound until you open them. When you turn your head away, a new picture appears on the wall you are facing. It has stored the fall in the museum's memory. The walls keep showing it, and the phantom ray floats above you and watches it with you."
+        ]
+      },
+      "ja": {
+        "title": "くり返し",
+        "reason": "ファントムレイはあなたが倒れる姿を回廊の壁すべてに映し、何度も、だんだん遅く見せた",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。古代アラグ帝国の土地アジス・ラーで、フラクタル・コンティニアムが目を覚ました。生き物を展示するために使われた、いくつもの広間を持つ巨大な船の博物館だ。今、それは自分の収蔵品にするために、世界から新しい生き物を取りはじめた。あなたはそれを止めるために中に入る。最初の展示室では、ファントムレイという光の存在が道を守っている。光で絵を作ることができる。負ければ、博物館は生き物を取り続ける。"
+        ],
+        "defeat": [
+          "ファントムレイは展示室を光線と自分のにせの姿でいっぱいにする。あなたがにせの姿を打つと、本物が後ろからあなたを打つ。光線があなたを床の上にはね飛ばす。次の光線が背中に当たり、あなたは倒れて起き上がれない。",
+          "ファントムレイは自分の光を展示室の壁に向ける。すべての壁に絵が映る。最後の光線が当たった瞬間の、倒れていくあなただ。前から、横から、上から、倒れる姿を見せる。絵は大きく、はっきりしている。倒れていく自分の顔まで見える。",
+          "それから、また倒れる姿を見せる。今度はもっとゆっくりだ。腕が開く。武器が手からはなれる。ひざが曲がる。床に当たる。もう一度、さらにゆっくり。あなたの顔が床に当たる瞬間で絵を止め、そのままにする。それからまた最初から始める。あなたが目を閉じると、目を開けるまで音を鳴らす。顔をそむけると、あなたが向いた壁に新しい絵が出てくる。それは倒れる姿を博物館の記録にしまった。壁はそれを映し続け、ファントムレイはあなたの上にうかんで、いっしょにそれをながめている。"
+        ]
+      },
+      "de": {
+        "title": "Wiederholung",
+        "reason": "Der Phantomschimmer zeigte deinen Sturz immer wieder, immer langsamer",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Auf Azys Lla, dem Land des alten allagischen Reiches, ist das Fraktal-Kontinuum erwacht. Es ist ein allagisches Museum, ein riesiges Schiff aus Hallen, in denen lebende Wesen zur Schau gestellt wurden. Nun hat es begonnen, neue Wesen aus der Welt für seine Sammlung zu holen. Du gehst hinein, um es abzuschalten. In der ersten Galerie bewacht ein Lichtwesen, der Phantomschimmer, den Weg. Er kann Bilder aus Licht machen. Wenn du verlierst, holt das Museum weiter Wesen."
+        ],
+        "defeat": [
+          "Der Phantomschimmer füllt die Galerie mit Strahlen und falschen Bildern von sich. Du schlägst nach den Bildern, und der echte trifft dich von hinten. Ein Strahl schleudert dich über den Boden. Ein weiterer trifft deinen Rücken, und du fällst und kommst nicht hoch.",
+          "Der Phantomschimmer richtet sein Licht auf die Wände der Galerie. Auf jeder Wand erscheint ein Bild: du, wie du fällst, im Augenblick, als der letzte Strahl dich traf. Er zeigt den Sturz von vorn, dann von der Seite, dann von oben. Die Bilder sind groß und klar. Du siehst dein eigenes Gesicht, während du fällst.",
+          "Dann zeigt er den Sturz noch einmal, langsamer. Deine Arme öffnen sich. Deine Waffe verlässt deine Hand. Deine Knie knicken ein. Du schlägst auf dem Boden auf. Dann noch einmal, noch langsamer. Er hält das Bild in dem Moment an, in dem dein Gesicht den Boden trifft, und lässt es stehen. Dann beginnt er wieder von vorn. Schließt du die Augen, macht er einen Ton, bis du sie öffnest. Drehst du den Kopf weg, erscheint ein neues Bild auf der Wand vor dir. Er hat den Sturz im Gedächtnis des Museums gespeichert. Die Wände zeigen ihn weiter, und der Phantomschimmer schwebt über dir und sieht ihn mit dir an."
+        ]
+      },
+      "fr": {
+        "title": "La rediffusion",
+        "reason": "Le rayon fantomatique a rejoué votre chute sur tous les murs",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Sur Azys Lla, la terre de l’ancien Empire d’Allag, le Continuum fractal s’est réveillé. C’est un musée allagien, un immense vaisseau de salles où l’on exposait des créatures vivantes. Il a commencé à prendre de nouvelles créatures dans le monde pour sa collection. Vous y entrez pour l’arrêter. Dans la première galerie, un être de lumière appelé le rayon fantomatique garde le passage. Il peut faire des images avec la lumière. Si vous perdez, le musée continuera à prendre des créatures."
+        ],
+        "defeat": [
+          "Le rayon fantomatique remplit la galerie de rayons et de fausses images de lui-même. Vous frappez les images, et le vrai vous frappe par-derrière. Un rayon vous projette sur le sol. Un autre vous touche dans le dos, et vous tombez sans pouvoir vous relever.",
+          "Le rayon fantomatique tourne sa lumière vers les murs de la galerie. Une image apparaît sur chaque mur : vous, en train de tomber, au moment où le dernier rayon vous a touchée. Il montre la chute de face, puis de côté, puis d’en haut. Les images sont grandes et nettes. Vous voyez votre propre visage pendant que vous tombez.",
+          "Puis il montre la chute encore une fois, plus lentement. Vos bras s’ouvrent. Votre arme quitte votre main. Vos genoux plient. Vous touchez le sol. Puis encore, plus lentement. Il arrête l’image au moment où votre visage touche le sol et la garde ainsi. Puis il recommence au début. Quand vous fermez les yeux, il fait un bruit jusqu’à ce que vous les rouvriez. Quand vous tournez la tête, une nouvelle image apparaît sur le mur en face de vous. Il a enregistré la chute dans la mémoire du musée. Les murs continuent à la montrer, et le rayon fantomatique flotte au-dessus de vous et la regarde avec vous."
+        ]
+      },
+      "zh": {
+        "title": "重放",
+        "reason": "幻影光把你倒下的样子投在展厅的每一面墙上，一遍又一遍，一次比一次慢",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。在古代亚拉戈帝国的土地阿济兹拉上，无限回廊醒了过来。那是一座亚拉戈的博物馆，一艘由许多大厅组成的巨船，过去用来展出活着的生物。现在它开始从世界各地抓新的生物来充实收藏。你进去要把它关掉。在第一间展厅里，一个叫幻影光的光之存在守着路，它能用光做出图像。你要是输了，博物馆就会一直抓下去。"
+        ],
+        "defeat": [
+          "幻影光让展厅里充满了光线和它自己的假影子。你去打那些影子，真的幻影光就从背后打你。一道光线把你掀翻在地上，又一道打在你背上，你倒下了，起不来。",
+          "幻影光把它的光转向展厅的墙壁。每一面墙上都出现了一幅图像：正在倒下的你，就是最后一道光线打中你的那一刻。它从前面、侧面、上面给你看你倒下的样子。图像又大又清楚，你连自己倒下时的脸都看得见。",
+          "然后它又放了一遍，更慢。你的胳膊张开，武器从手里飞出去，膝盖弯下，摔在地上。再来一遍，更慢。它把图像停在你的脸撞到地板的那一刻，就这样停着。然后又从头开始放。你闭上眼睛，它就发出声音，直到你睁开眼睛。你把头转开，你面前的墙上就出现一幅新的图像。它把你倒下的样子存进了博物馆的记录里。墙上一直放着，幻影光浮在你上方，和你一起看着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614755
+    ],
+    "note": "Warrior of Light; the Fractal Continuum, the creature hall; minotaur",
+    "text": {
+      "en": {
+        "title": "Training Weight",
+        "reason": "The minotaur lifted you over his head like a training weight",
+        "background": [
+          "You are the Warrior of Light. You have passed the first gallery of the Fractal Continuum, the waking Allagan museum on Azys Lla, where the phantom ray guarded the way. Now you enter the hall where the museum keeps its strongest creatures. A minotaur stands in the middle, a huge man with the head of a bull. The museum made him to show the strength of living things. He is proud of his strength. If you lose, you cannot reach the museum's control room."
+        ],
+        "defeat": [
+          "The minotaur swings his great axe and the floor cracks. He charges with his horns down and throws you into a glass case. His fist strikes your chest, and you fall among the broken glass. You cannot rise.",
+          "The minotaur looks at you, then at the case where he keeps his training stones. He is due for his exercise. He picks you up by your belt and your collar, the way he lifts his stones. “Light,” he says. “Good for warming up.” He lifts you over his head with both arms.",
+          "He lowers you to his chest and lifts you up again. “One,” he says. “Two.” He counts out loud in a deep voice. At ten, he moves you to one hand and lifts you with that arm alone, then the other arm. At thirty, he squats down with you on his shoulders and stands up again. Your head swings with every lift. At fifty, he throws you up into the air and catches you. At one hundred, he puts you down on the floor beside his training stones. He stretches his arms and breathes deeply. He will train again in the evening."
+        ]
+      },
+      "ja": {
+        "title": "トレーニング用の重り",
+        "reason": "ミノタウロスはあなたを重りのように何度も頭上に持ち上げ、声に出して数えた",
+        "background": [
+          "あなたは光の戦士だ。あなたはアジス・ラーで目覚めたアラグの博物館、フラクタル・コンティニアムの最初の展示室で、ファントムレイを越えた。今、あなたは博物館が一番強い生き物をしまっている広間に入る。真ん中に、ミノタウロスが立っている。雄牛の頭を持つ巨大な男だ。博物館は生き物の力を見せるために彼を作った。彼は自分の力が自慢だ。負ければ、博物館の制御室にはたどり着けない。"
+        ],
+        "defeat": [
+          "ミノタウロスが大きな斧を振ると、床がわれる。彼は角を下げて突進し、あなたをガラスのケースに投げこむ。こぶしがあなたの胸を打ち、あなたはわれたガラスの間に倒れる。起き上がれない。",
+          "ミノタウロスはあなたを見て、それから自分のトレーニング用の石が入ったケースを見る。運動の時間だ。彼は石を持ち上げるときと同じように、あなたのベルトとえりをつかんで持ち上げる。「軽い。準備運動にちょうどいい」。彼は両腕であなたを頭の上まで持ち上げる。",
+          "彼はあなたを胸まで下ろし、また持ち上げる。「一」。「二」。低い声で数を数える。十になると、あなたを片手に移し、片腕だけで持ち上げる。次は反対の腕だ。三十になると、あなたを肩にのせてしゃがみ、また立ち上がる。持ち上げられるたびに、あなたの頭がぶらぶらゆれる。五十になると、あなたを空中に放り上げて受け止める。百になると、あなたをトレーニング用の石の横の床に置く。彼は腕をのばし、深く息をする。夕方には、またトレーニングをする。"
+        ]
+      },
+      "de": {
+        "title": "Das Trainingsgewicht",
+        "reason": "Der Minotaurus stemmte dich wie ein Gewicht über den Kopf",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die erste Galerie des Fraktal-Kontinuums hinter dir, des erwachten allagischen Museums auf Azys Lla, wo der Phantomschimmer den Weg bewachte. Nun betrittst du die Halle, in der das Museum seine stärksten Wesen hält. In der Mitte steht ein Minotaurus, ein riesiger Mann mit dem Kopf eines Stiers. Das Museum hat ihn gemacht, um die Kraft lebender Wesen zu zeigen. Er ist stolz auf seine Kraft. Wenn du verlierst, erreichst du den Kontrollraum des Museums nicht."
+        ],
+        "defeat": [
+          "Der Minotaurus schwingt seine große Axt, und der Boden reißt. Er stürmt mit gesenkten Hörnern los und wirft dich in einen Glaskasten. Seine Faust trifft deine Brust, und du fällst zwischen die Scherben. Du kommst nicht hoch.",
+          "Der Minotaurus sieht dich an, dann den Kasten mit seinen Trainingssteinen. Es ist Zeit für seine Übungen. Er hebt dich an Gürtel und Kragen hoch, so wie er seine Steine hebt. „Leicht“, sagt er. „Gut zum Aufwärmen.“ Er stemmt dich mit beiden Armen über den Kopf.",
+          "Er senkt dich zur Brust und stemmt dich wieder hoch. „Eins“, sagt er. „Zwei.“ Er zählt laut mit tiefer Stimme. Bei zehn nimmt er dich in eine Hand und stemmt dich mit einem Arm, dann mit dem anderen. Bei dreißig geht er mit dir auf den Schultern in die Hocke und steht wieder auf. Dein Kopf schwingt bei jedem Heben. Bei fünfzig wirft er dich in die Luft und fängt dich. Bei hundert legt er dich neben seine Trainingssteine auf den Boden. Er streckt die Arme und atmet tief. Am Abend wird er wieder trainieren."
+        ]
+      },
+      "fr": {
+        "title": "Le poids d’entraînement",
+        "reason": "Le minotaure vous a soulevée comme un poids d’entraînement",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé la première galerie du Continuum fractal, le musée allagien réveillé d’Azys Lla, où le rayon fantomatique gardait le passage. Vous entrez maintenant dans la salle où le musée garde ses créatures les plus fortes. Un minotaure se tient au milieu, un homme énorme à tête de taureau. Le musée l’a créé pour montrer la force des êtres vivants. Il est fier de sa force. Si vous perdez, vous n’atteindrez pas la salle de contrôle du musée."
+        ],
+        "defeat": [
+          "Le minotaure balance sa grande hache, et le sol se fend. Il charge les cornes baissées et vous jette dans une vitrine. Son poing frappe votre poitrine, et vous tombez parmi le verre brisé. Vous ne pouvez plus vous relever.",
+          "Le minotaure vous regarde, puis il regarde la vitrine où il garde ses pierres d’entraînement. C’est l’heure de ses exercices. Il vous soulève par la ceinture et le col, comme il soulève ses pierres. « Léger, dit-il. Bon pour s’échauffer. » Il vous lève au-dessus de sa tête à deux bras.",
+          "Il vous descend jusqu’à sa poitrine et vous relève. « Un », dit-il. « Deux. » Il compte à voix haute, d’une voix grave. À dix, il vous passe dans une main et vous soulève d’un seul bras, puis de l’autre. À trente, il s’accroupit avec vous sur les épaules et se relève. Votre tête se balance à chaque levée. À cinquante, il vous lance en l’air et vous rattrape. À cent, il vous pose par terre à côté de ses pierres d’entraînement. Il s’étire les bras et respire profondément. Il s’entraînera de nouveau ce soir."
+        ]
+      },
+      "zh": {
+        "title": "练力气的重物",
+        "reason": "弥诺陶洛斯把你当成举重的石头，一次又一次举过头顶，大声数着数",
+        "background": [
+          "你是光之战士。你过了阿济兹拉上醒来的亚拉戈博物馆无限回廊的第一间展厅，幻影光在那里守过路。现在你走进了博物馆关着最强生物的大厅。大厅中间站着弥诺陶洛斯，一个长着牛头的巨人。博物馆造出他来，是为了展示生物的力量。他对自己的力气很得意。你要是输了，就到不了博物馆的控制室。"
+        ],
+        "defeat": [
+          "弥诺陶洛斯挥起大斧，地板裂开了。他低着角冲过来，把你撞进一个玻璃展柜里。他的拳头打在你胸口上，你倒在碎玻璃中间，起不来了。",
+          "弥诺陶洛斯看了看你，又看了看放他练力气用的石头的柜子。到他锻炼的时间了。他像举石头一样，抓住你的腰带和衣领，把你提了起来。“轻，”他说，“正好热热身。”他用两条胳膊把你举过头顶。",
+          "他把你放低到胸前，又举上去。“一，”他说，“二。”他用低沉的声音大声数着。数到十，他把你换到一只手上，只用一条胳膊举，然后换另一条胳膊。数到三十，他把你扛在肩上蹲下去，再站起来。每举一次，你的头就晃一下。数到五十，他把你往空中一抛，再接住。数到一百，他把你放在练力气的石头旁边的地上。他伸了伸胳膊，深深吸了一口气。到了傍晚，他还要再练一次。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483683
+    ],
+    "note": "Warrior of Light; the Fractal Continuum, the control room; the Curator, Allagan machine keeper of the museum",
+    "text": {
+      "en": {
+        "title": "Not Worth Keeping",
+        "reason": "The Curator judged you worthless and threw you out as waste",
+        "background": [
+          "You are the Warrior of Light. You have fought through the galleries of the Fractal Continuum, the Allagan museum ship on Azys Lla. You have reached its control room. Its keeper is the Curator, an Allagan machine that chooses which creatures the museum takes and keeps. It is the one taking creatures from the world. You must stop it here. If you lose, the museum keeps taking them."
+        ],
+        "defeat": [
+          "The Curator fires beams across the control room. It calls up copies of creatures from the collection to fight for it. A beam strikes your legs, and a great claw of light throws you against the wall. You fall to the floor and cannot rise.",
+          "The Curator floats over to you. A thin light passes over you from head to foot. “New specimen,” it says. “Begin assessment.” It reads out what it sees. “Human. Female. Young. Strength: average. Magic: average. Rarity: none. Several thousand similar specimens on record.”",
+          "It thinks for a moment. “Value to the collection: none.” A small arm comes out of its body and presses a stamp on the back of your hand. The stamp leaves a mark: a red circle with a line through it. “Rejected,” it says. A door opens in the floor beside you. Below it, a chute runs down to where the museum throws its waste. The Curator's arm pushes you over the edge. You slide down the chute in the dark and land on a pile of broken parts and old straw. Above you, the door closes. The Curator turns back to its work and chooses the next creature."
+        ]
+      },
+      "ja": {
+        "title": "収蔵の価値なし",
+        "reason": "キュレーターは収蔵品としてあなたを調べ、価値なしと判定してごみの穴に落とした",
+        "background": [
+          "あなたは光の戦士だ。あなたはアジス・ラーのアラグの博物館船、フラクタル・コンティニアムの展示室を戦い抜き、制御室にたどり着いた。番人はキュレーター。博物館がどの生き物を取り、しまっておくかを選ぶアラグの機械だ。世界から生き物を取っているのはこの機械だ。あなたはここで止めなければならない。負ければ、博物館は生き物を取り続ける。"
+        ],
+        "defeat": [
+          "キュレーターは制御室に光線を撃ちまくる。収蔵品の生き物の写しを呼び出し、自分のために戦わせる。光線があなたの足を打ち、光の大きな爪があなたを壁にたたきつける。あなたは床に倒れ、起き上がれない。",
+          "キュレーターがあなたのところへうかんでくる。細い光が頭から足まであなたの上を通る。「新しい標本。査定を開始」。それは見たものを読み上げる。「人間。女性。若い。力、平均。魔力、平均。めずらしさ、なし。類似の標本、記録に数千」。",
+          "それは少し考える。「収蔵品としての価値、なし」。体から小さな腕が出てきて、あなたの手の甲に判をおす。赤い丸に線が一本入った印が残る。「不採用」。あなたの横の床で扉が開く。その下には、博物館がごみを捨てる場所へ続く穴がある。キュレーターの腕があなたをふちから押し出す。あなたは暗い穴をすべり落ち、こわれた部品と古いわらの山の上に落ちる。上で扉が閉まる。キュレーターは仕事に戻り、次の生き物を選ぶ。"
+        ]
+      },
+      "de": {
+        "title": "Nicht sammelwürdig",
+        "reason": "Der Kurator fand dich wertlos und warf dich in den Abfallschacht",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich durch die Galerien des Fraktal-Kontinuums gekämpft, des allagischen Museumsschiffs auf Azys Lla. Du hast seinen Kontrollraum erreicht. Sein Hüter ist der Kurator, eine allagische Maschine, die auswählt, welche Wesen das Museum holt und behält. Er ist es, der Wesen aus der Welt holt. Du musst ihn hier aufhalten. Wenn du verlierst, holt das Museum weiter Wesen."
+        ],
+        "defeat": [
+          "Der Kurator feuert Strahlen durch den Kontrollraum. Er ruft Kopien von Wesen aus der Sammlung, die für ihn kämpfen. Ein Strahl trifft deine Beine, und eine große Klaue aus Licht wirft dich gegen die Wand. Du fällst zu Boden und kommst nicht hoch.",
+          "Der Kurator schwebt zu dir. Ein dünnes Licht gleitet über dich, vom Kopf bis zu den Füßen. „Neues Exemplar“, sagt er. „Bewertung beginnt.“ Er liest vor, was er sieht. „Mensch. Weiblich. Jung. Kraft: durchschnittlich. Magie: durchschnittlich. Seltenheit: keine. Mehrere Tausend ähnliche Exemplare verzeichnet.“",
+          "Er denkt einen Moment nach. „Wert für die Sammlung: keiner.“ Ein kleiner Arm kommt aus seinem Körper und drückt einen Stempel auf deinen Handrücken. Der Stempel hinterlässt ein Zeichen: einen roten Kreis mit einem Strich hindurch. „Abgelehnt“, sagt er. Neben dir öffnet sich eine Klappe im Boden. Darunter führt ein Schacht hinab, dorthin, wo das Museum seinen Abfall hinwirft. Der Arm des Kurators schiebt dich über die Kante. Du rutschst im Dunkeln den Schacht hinunter und landest auf einem Haufen kaputter Teile und altem Stroh. Über dir schließt sich die Klappe. Der Kurator wendet sich wieder seiner Arbeit zu und wählt das nächste Wesen."
+        ]
+      },
+      "fr": {
+        "title": "Sans valeur",
+        "reason": "Le Conservateur vous a jugée sans valeur et jetée aux déchets",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé les galeries du Continuum fractal, le musée-vaisseau allagien d’Azys Lla. Vous avez atteint sa salle de contrôle. Son gardien est le Conservateur, une machine allagienne qui choisit les créatures que le musée prend et garde. C’est lui qui prend les créatures du monde. Vous devez l’arrêter ici. Si vous perdez, le musée continuera à en prendre."
+        ],
+        "defeat": [
+          "Le Conservateur tire des rayons à travers la salle de contrôle. Il fait apparaître des copies de créatures de la collection pour se battre à sa place. Un rayon frappe vos jambes, et une grande griffe de lumière vous jette contre le mur. Vous tombez au sol et vous ne pouvez plus vous relever.",
+          "Le Conservateur flotte jusqu’à vous. Une fine lumière passe sur vous de la tête aux pieds. « Nouveau spécimen, dit-il. Début de l’évaluation. » Il lit ce qu’il voit. « Humaine. Femelle. Jeune. Force : moyenne. Magie : moyenne. Rareté : aucune. Plusieurs milliers de spécimens semblables enregistrés. »",
+          "Il réfléchit un moment. « Valeur pour la collection : aucune. » Un petit bras sort de son corps et appuie un tampon sur le dos de votre main. Le tampon laisse une marque : un cercle rouge barré d’un trait. « Refusée », dit-il. Une trappe s’ouvre dans le sol à côté de vous. Dessous, un conduit descend vers l’endroit où le musée jette ses déchets. Le bras du Conservateur vous pousse par-dessus le bord. Vous glissez dans le conduit, dans le noir, et vous tombez sur un tas de pièces cassées et de vieille paille. Au-dessus de vous, la trappe se referme. Le Conservateur retourne à son travail et choisit la créature suivante."
+        ]
+      },
+      "zh": {
+        "title": "不值得收藏",
+        "reason": "博物总管把你当藏品检查了一遍，判定你毫无价值，把你扔进了垃圾道",
+        "background": [
+          "你是光之战士。你打穿了阿济兹拉上的亚拉戈博物馆船无限回廊的一间间展厅，来到了它的控制室。看守这里的是博物总管，一台亚拉戈机器，博物馆抓哪些生物、留下哪些生物，都是它来挑。从世界各地抓生物的就是它。你必须在这里阻止它。你要是输了，博物馆就会一直抓下去。"
+        ],
+        "defeat": [
+          "博物总管在控制室里四处发射光线。它召出藏品里生物的复制品替它战斗。一道光线打在你腿上，一只巨大的光爪把你甩到墙上。你倒在地上，起不来了。",
+          "博物总管飘到你面前。一道细细的光从你的头扫到脚。“新标本，”它说，“开始评估。”它把看到的东西念出来：“人类。女性。年轻。力量：普通。魔力：普通。稀有程度：无。记录中有几千个相似的标本。”",
+          "它想了一会儿。“收藏价值：无。”它身上伸出一只小机械臂，在你的手背上盖了一个章。章留下一个记号：一个红圈，中间画了一道杠。“不予收藏。”它说。你身边的地板上打开了一扇门，下面是一条通道，一直通到博物馆扔垃圾的地方。博物总管的机械臂把你推下了边缘。你在黑暗里顺着通道滑下去，落在一堆坏零件和旧稻草上。头顶的门关上了。博物总管回去继续工作，挑选下一个生物。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549225
+    ],
+    "note": "Warrior of Light; Saint Mocianne's Arboretum, the entrance garden; Rose Garden, giant rose plant",
+    "text": {
+      "en": {
+        "title": "The Trellis",
+        "reason": "The giant rose tied you to a post and grew along you",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. In the green forests of Dravania lies Saint Mocianne's Arboretum, a great garden made long ago by a holy woman of Ishgard. Since then its plants have grown wild and strong, and they now kill anyone who comes in. A farmer's daughter went in to pick herbs and did not come out. You go in to find her. At the entrance garden, a giant rose plant called the Rose Garden blocks the path with its thorns. If you lose, the girl is not found."
+        ],
+        "defeat": [
+          "The Rose Garden whips its long thorny stems at you. The thorns tear your cloak and cut your arms. A stem wraps around your legs and pulls you down. You fall among the roses and cannot get up.",
+          "Thorny stems wind around your arms and pull them up and apart. More stems wrap your body and lift you until you stand upright with your back against an old wooden post. The plant ties you to the post from your ankles to your neck, the way a gardener ties a young plant to a stake.",
+          "Then it begins to grow along you. New green stems creep up your legs and around your waist. Leaves open on your shoulders. Small buds form along your arms. The thorns hold you tight to the post and you cannot move without cutting yourself. A rose opens beside your ear, and then another above your head. Bees come to the flowers and crawl over your face. The Rose Garden pulls the stems a little tighter. By the end of the season, it will cover you completely, and you will hold it up."
+        ]
+      },
+      "ja": {
+        "title": "支柱",
+        "reason": "巨大なバラはとげのある茎であなたをしばり、庭の支柱のようにあなたにそって育った",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。ドラヴァニアの緑の森に、聖モシャーヌ植物園がある。昔、イシュガルドの聖女が作った大きな庭だ。その後、植物は荒れて強くなり、今では入ってくる者をだれでも殺してしまう。農家の娘が薬草をつみに入り、出てこなかった。あなたは彼女を探しに行く。入口の庭では、ローズガーデンという巨大なバラが、とげで道をふさいでいる。負ければ、娘は見つからない。"
+        ],
+        "defeat": [
+          "ローズガーデンは、とげのある長い茎をあなたに打ちつける。とげがマントを破り、腕を切る。茎があなたの足に巻きつき、あなたを引き倒す。あなたはバラの中に倒れ、起き上がれない。",
+          "とげのある茎があなたの両腕に巻きつき、腕を引き上げて広げる。さらに茎が体に巻きつき、あなたを持ち上げて、古い木の柱に背中をつけて立たせる。庭師が若い木を支柱にしばるように、植物はあなたを足首から首まで柱にしばりつける。",
+          "それから、植物はあなたにそって育ちはじめる。新しい緑の茎が足をはい上がり、腰に巻きつく。肩の上で葉が開く。腕にそって小さなつぼみができる。とげがあなたを柱にきつく押さえつけ、動けば自分の体が切れる。耳のそばでバラが一つ開き、次に頭の上でもう一つ開く。ハチが花に来て、あなたの顔の上をはう。ローズガーデンは茎を少しだけきつくする。季節が終わるころには、バラはあなたをすっかりおおい、あなたがそれを支えることになる。"
+        ]
+      },
+      "de": {
+        "title": "Das Rankgitter",
+        "reason": "Die Riesenrose band dich an einen Pfahl und wuchs an dir hoch",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. In den grünen Wäldern Dravaniens liegt das Sankt Mocianne-Arboretum, ein großer Garten, den vor langer Zeit eine heilige Frau aus Ishgard angelegt hat. Seitdem sind seine Pflanzen wild und stark geworden und töten jeden, der hineingeht. Die Tochter eines Bauern ging hinein, um Kräuter zu pflücken, und kam nicht heraus. Du gehst hinein, um sie zu finden. Im Eingangsgarten versperrt eine riesige Rosenpflanze, die Garten-Rosi, den Weg mit ihren Dornen. Wenn du verlierst, wird das Mädchen nicht gefunden."
+        ],
+        "defeat": [
+          "Die Garten-Rosi peitscht ihre langen, dornigen Stiele nach dir. Die Dornen zerreißen deinen Umhang und schneiden deine Arme. Ein Stiel schlingt sich um deine Beine und zieht dich zu Boden. Du fällst zwischen die Rosen und kommst nicht hoch.",
+          "Dornige Stiele winden sich um deine Arme und ziehen sie hoch und auseinander. Weitere Stiele umschlingen deinen Körper und heben dich, bis du aufrecht stehst, den Rücken an einem alten Holzpfahl. Die Pflanze bindet dich von den Knöcheln bis zum Hals an den Pfahl, so wie ein Gärtner eine junge Pflanze an einen Stab bindet.",
+          "Dann beginnt sie, an dir entlangzuwachsen. Neue grüne Stiele kriechen deine Beine hinauf und um deine Taille. Blätter öffnen sich auf deinen Schultern. Kleine Knospen bilden sich an deinen Armen. Die Dornen halten dich fest am Pfahl, und du kannst dich nicht bewegen, ohne dich zu schneiden. Eine Rose öffnet sich neben deinem Ohr, dann eine weitere über deinem Kopf. Bienen kommen zu den Blüten und krabbeln über dein Gesicht. Die Garten-Rosi zieht die Stiele ein wenig fester. Am Ende der Jahreszeit wird sie dich ganz bedecken, und du wirst sie tragen."
+        ]
+      },
+      "fr": {
+        "title": "Le tuteur",
+        "reason": "Le rosier vous a attachée à un poteau et a poussé sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Dans les forêts vertes de Dravania se trouve l’Arboretum Sainte-Mocianne, un grand jardin créé autrefois par une sainte femme d’Ishgard. Depuis, ses plantes sont devenues sauvages et fortes, et elles tuent quiconque y entre. La fille d’un fermier y est allée cueillir des herbes et n’est pas ressortie. Vous y entrez pour la retrouver. Dans le jardin d’entrée, un rosier géant barre le chemin avec ses épines. Si vous perdez, la jeune fille ne sera pas retrouvée."
+        ],
+        "defeat": [
+          "Le rosier fouette vers vous ses longues tiges épineuses. Les épines déchirent votre cape et coupent vos bras. Une tige s’enroule autour de vos jambes et vous fait tomber. Vous tombez parmi les roses et vous ne pouvez plus vous relever.",
+          "Des tiges épineuses s’enroulent autour de vos bras, les lèvent et les écartent. D’autres tiges entourent votre corps et vous soulèvent jusqu’à ce que vous teniez debout, le dos contre un vieux poteau de bois. La plante vous attache au poteau des chevilles jusqu’au cou, comme un jardinier attache une jeune plante à un tuteur.",
+          "Puis elle commence à pousser sur vous. De nouvelles tiges vertes montent le long de vos jambes et autour de votre taille. Des feuilles s’ouvrent sur vos épaules. De petits boutons se forment le long de vos bras. Les épines vous serrent contre le poteau, et vous ne pouvez pas bouger sans vous couper. Une rose s’ouvre près de votre oreille, puis une autre au-dessus de votre tête. Des abeilles viennent aux fleurs et marchent sur votre visage. Le rosier serre un peu plus ses tiges. À la fin de la saison, il vous couvrira entièrement, et c’est vous qui le porterez."
+        ]
+      },
+      "zh": {
+        "title": "花架",
+        "reason": "巨大的玫瑰用带刺的茎把你绑起来，像攀着花架一样顺着你往上长",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。在龙堡绿色的森林里，有一座圣茉夏娜植物园，那是很久以前伊修加德的一位圣女建起来的大花园。后来园里的植物长野了，长得很凶，现在谁进去就杀死谁。一个农夫的女儿进去采药，没有出来。你进去找她。在入口的花园里，一株叫玫瑰园的巨大玫瑰用刺挡住了路。你要是输了，就找不到那个女孩了。"
+        ],
+        "defeat": [
+          "玫瑰园朝你抽来带刺的长茎。刺撕破了你的披风，划伤了你的胳膊。一根茎缠住你的腿，把你拽倒。你倒在玫瑰丛里，起不来了。",
+          "带刺的茎缠住你的两条胳膊，把它们拉高、拉开。更多的茎缠住你的身子，把你提起来，让你背靠着一根旧木桩直直地站着。这株植物把你从脚踝一直绑到脖子，就像园丁把小树苗绑在支柱上一样。",
+          "然后它开始顺着你往上长。新的绿茎爬上你的腿，绕着你的腰。叶子在你的肩膀上展开，小花苞沿着你的胳膊长出来。刺把你紧紧地扎在木桩上，你一动就会被划伤。一朵玫瑰在你耳边开了，又一朵在你头顶开了。蜜蜂飞来采花，在你的脸上爬来爬去。玫瑰园把茎又收紧了一点。到这个季节结束的时候，它会把你整个盖住，由你来撑着它。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614761
+    ],
+    "note": "Warrior of Light; Saint Mocianne's Arboretum, the old greenhouse; queen hawk, giant wasp queen",
+    "text": {
+      "en": {
+        "title": "The Wrong Cell",
+        "reason": "The wasp queen had you stuffed into a hive cell far too small",
+        "background": [
+          "You are the Warrior of Light. You have passed the rose garden at the entrance of Saint Mocianne's Arboretum, the wild garden in Dravania. You are still looking for the farmer's daughter who went in to pick herbs. In the old greenhouse, giant wasps have built a huge hive. Their queen, the queen hawk, rules it. She is as big as a horse, and her workers obey every sound she makes. If you lose, you cannot go further into the garden."
+        ],
+        "defeat": [
+          "The queen hawk sends her workers at you in a cloud. Their stings burn your arms and neck. The queen dives at you herself, and her sting strikes your shoulder. Your arm goes numb. You fall on the greenhouse floor and cannot rise.",
+          "The queen lands beside you and touches you with her feelers. She buzzes. The workers seize your arms, your legs and your cloak, and lift you up into the air. They carry you to the great hive that hangs from the glass roof. Its wall is made of hundreds of six-sided cells, each one the size of a bucket.",
+          "They push you head first into an empty cell. Your head and shoulders go in, and then you stick. The workers push harder. They push your hips. The wax walls creak, but you go no further. Your legs hang out of the cell and kick in the air. The queen buzzes again. The workers seal the edge of the cell around your waist with fresh wax so that you cannot slide out. Then they go back to their work. Now and then a worker comes, taps your boot with its feelers and leaves. You stay stuck in the cell, upside down."
+        ]
+      },
+      "ja": {
+        "title": "まちがった巣穴",
+        "reason": "ハチの女王は働きバチに命じ、小さすぎる巣穴にあなたを押しこませた",
+        "background": [
+          "あなたは光の戦士だ。あなたはドラヴァニアの荒れた庭、聖モシャーヌ植物園の入口のバラ園を越えた。あなたは今も、薬草をつみに入った農家の娘を探している。古い温室では、巨大なハチが大きな巣を作っている。その巣を治めているのが女王、クィーンホークだ。馬ほどの大きさがあり、働きバチは女王の羽音一つ一つに従う。負ければ、庭の奥へは進めない。"
+        ],
+        "defeat": [
+          "クィーンホークは働きバチの雲をあなたに向ける。針があなたの腕と首を焼く。女王自身もあなたに飛びかかり、その針があなたの肩に刺さる。腕がしびれる。あなたは温室の床に倒れ、起き上がれない。",
+          "女王はあなたの横に降り、触角であなたにふれる。羽音を立てる。働きバチたちがあなたの腕と足とマントをつかみ、空中に持ち上げる。彼らはあなたを、ガラスの屋根からぶら下がる大きな巣へ運ぶ。巣の壁は何百もの六角形の穴でできている。一つ一つがバケツほどの大きさだ。",
+          "彼らはあなたを頭から空の穴に押しこむ。頭と肩は入るが、そこで引っかかる。働きバチはもっと強く押す。腰を押す。ろうの壁がきしむが、それ以上は入らない。あなたの足は穴の外にぶら下がり、空中でばたつく。女王がまた羽音を立てる。働きバチたちは、あなたがぬけ落ちないように、腰のまわりの穴のふちを新しいろうでふさぐ。それから仕事に戻る。ときどき働きバチが来て、触角であなたのブーツをつつき、去っていく。あなたはさかさまのまま、穴にはまっている。"
+        ]
+      },
+      "de": {
+        "title": "Die falsche Wabe",
+        "reason": "Die Wespenkönigin ließ dich in eine viel zu kleine Wabe stopfen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Rosengarten am Eingang des Sankt Mocianne-Arboretums hinter dir, des wilden Gartens in Dravanien. Du suchst noch immer die Bauerntochter, die zum Kräuterpflücken hineinging. Im alten Gewächshaus haben Riesenwespen ein gewaltiges Nest gebaut. Ihre Königin, die Falkenkönigin, herrscht darüber. Sie ist so groß wie ein Pferd, und ihre Arbeiterinnen gehorchen jedem Laut, den sie macht. Wenn du verlierst, kommst du nicht weiter in den Garten."
+        ],
+        "defeat": [
+          "Die Falkenkönigin schickt ihre Arbeiterinnen in einer Wolke auf dich. Ihre Stiche brennen an deinen Armen und deinem Hals. Die Königin stößt selbst auf dich herab, und ihr Stachel trifft deine Schulter. Dein Arm wird taub. Du fällst auf den Boden des Gewächshauses und kommst nicht hoch.",
+          "Die Königin landet neben dir und berührt dich mit ihren Fühlern. Sie summt. Die Arbeiterinnen packen deine Arme, deine Beine und deinen Umhang und heben dich in die Luft. Sie tragen dich zu dem großen Nest, das vom Glasdach hängt. Seine Wand besteht aus Hunderten sechseckiger Waben, jede so groß wie ein Eimer.",
+          "Sie schieben dich mit dem Kopf voran in eine leere Wabe. Kopf und Schultern gehen hinein, dann steckst du fest. Die Arbeiterinnen schieben fester. Sie schieben an deinen Hüften. Die Wachswände knarren, aber du kommst nicht weiter. Deine Beine hängen aus der Wabe und strampeln in der Luft. Die Königin summt wieder. Die Arbeiterinnen versiegeln den Rand der Wabe um deine Taille mit frischem Wachs, damit du nicht herausrutschst. Dann kehren sie zu ihrer Arbeit zurück. Ab und zu kommt eine Arbeiterin, tippt mit den Fühlern an deinen Stiefel und fliegt davon. Du steckst kopfüber in der Wabe fest."
+        ]
+      },
+      "fr": {
+        "title": "La mauvaise alvéole",
+        "reason": "La reine des guêpes vous a fait enfoncer dans une alvéole trop petite",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé la roseraie à l’entrée de l’Arboretum Sainte-Mocianne, le jardin sauvage de Dravania. Vous cherchez toujours la fille du fermier, entrée pour cueillir des herbes. Dans la vieille serre, des guêpes géantes ont construit un énorme nid. Leur reine, la reine des guêpes, y règne. Elle est grande comme un cheval, et ses ouvrières obéissent à chaque bruit qu’elle fait. Si vous perdez, vous n’irez pas plus loin dans le jardin."
+        ],
+        "defeat": [
+          "La reine envoie ses ouvrières sur vous en nuage. Leurs piqûres brûlent vos bras et votre cou. La reine plonge elle-même sur vous, et son dard vous pique à l’épaule. Votre bras s’engourdit. Vous tombez sur le sol de la serre et vous ne pouvez plus vous relever.",
+          "La reine se pose près de vous et vous touche avec ses antennes. Elle bourdonne. Les ouvrières saisissent vos bras, vos jambes et votre cape, et vous soulèvent dans les airs. Elles vous portent jusqu’au grand nid suspendu au toit de verre. Sa paroi est faite de centaines d’alvéoles à six côtés, chacune de la taille d’un seau.",
+          "Elles vous poussent la tête la première dans une alvéole vide. Votre tête et vos épaules entrent, puis vous restez coincée. Les ouvrières poussent plus fort. Elles poussent vos hanches. Les parois de cire craquent, mais vous n’avancez plus. Vos jambes pendent hors de l’alvéole et battent dans le vide. La reine bourdonne encore. Les ouvrières scellent le bord de l’alvéole autour de votre taille avec de la cire fraîche, pour que vous ne glissiez pas dehors. Puis elles retournent à leur travail. De temps en temps, une ouvrière vient, touche votre botte de ses antennes et repart. Vous restez coincée dans l’alvéole, la tête en bas."
+        ]
+      },
+      "zh": {
+        "title": "塞错的蜂房",
+        "reason": "鹰蜂女王让工蜂把你塞进一个小得多的蜂房格子里",
+        "background": [
+          "你是光之战士。你过了龙堡那座荒废花园圣茉夏娜植物园入口的玫瑰园，还在找那个进来采药的农夫女儿。在旧温室里，巨大的胡蜂筑了一个大蜂巢。统治蜂巢的是它们的女王鹰蜂女王，她有一匹马那么大，工蜂们听从她发出的每一个声音。你要是输了，就没法再往花园深处走了。"
+        ],
+        "defeat": [
+          "鹰蜂女王派出一大群工蜂扑向你。它们的刺蜇得你的胳膊和脖子火辣辣地疼。女王自己也朝你扑下来，她的毒刺扎进了你的肩膀。你的胳膊麻了。你倒在温室的地上，起不来了。",
+          "女王落在你身边，用触角碰了碰你，嗡嗡地叫了一声。工蜂们抓住你的胳膊、腿和披风，把你抬到空中。它们把你搬到挂在玻璃屋顶下的大蜂巢前。蜂巢的墙是几百个六角形的格子，每一个都有水桶那么大。",
+          "它们把你头朝前塞进一个空格子里。你的头和肩膀塞进去了，然后就卡住了。工蜂们使劲推，推你的腰。蜡做的格子墙咯吱咯吱响，可你再也进不去了。你的两条腿挂在格子外面，在空中乱蹬。女王又嗡嗡叫了一声。工蜂们用新的蜂蜡把你腰周围的格子边封住，让你滑不出来。然后它们回去干活了。时不时有一只工蜂飞过来，用触角碰碰你的靴子，又飞走了。你就这样倒挂着，卡在格子里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483689
+    ],
+    "note": "Warrior of Light; Saint Mocianne's Arboretum, the inner garden by the pond; Belladonna, giant poison flower",
+    "text": {
+      "en": {
+        "title": "Which Is Lovelier",
+        "reason": "Belladonna had the garden vote: your face or its bloom",
+        "background": [
+          "You are the Warrior of Light. You have fought through Saint Mocianne's Arboretum, the wild garden in Dravania, past its roses and its wasps. In the inner garden by a still pond, you find the farmer's daughter asleep under a spell. Above her grows Belladonna, the largest and most beautiful flower in the garden. Its scent puts people to sleep, and its leaves carry poison. It is very proud of its beauty. If you lose, the girl never wakes."
+        ],
+        "defeat": [
+          "Belladonna sends its sweet scent over you, and your eyes grow heavy. Its poisoned leaves cut your arms. Its vines pull your legs out from under you. You fall at the edge of the pond and cannot rise.",
+          "Belladonna bends its great purple bloom down to you. A vine lifts your chin and turns your face toward the pond. In the still water you see your face, with dirt on your cheek, next to its bloom. “Look,” it says in a soft voice. “Which of us is lovelier?” The small flower creatures of the garden come out from the beds to watch.",
+          "“Let the garden choose,” says Belladonna. “Who thinks the girl is lovelier?” No flower creature raises a leaf. “Who thinks I am?” Every one raises its leaves. The vine holds your face to the water and Belladonna asks again. Then again. Each time, the garden chooses the flower. “Look at her hair,” it says. “Look at the dirt.” The vine tilts your head left and right so that the flowers can see. At last Belladonna lets go of your chin, and your face drops toward the water. It turns its bloom to the sun. The flower creatures go back to their beds."
+        ]
+      },
+      "ja": {
+        "title": "どちらが美しい",
+        "reason": "ベラドンナはあなたの顔を自分の花の横に並べ、どちらが美しいかを庭に投票させた",
+        "background": [
+          "あなたは光の戦士だ。あなたはドラヴァニアの荒れた庭、聖モシャーヌ植物園を、バラとハチを越えて戦い抜いた。静かな池のそばの奥の庭で、魔法で眠らされた農家の娘を見つける。その上に、ベラドンナが咲いている。庭で一番大きく、一番美しい花だ。その香りは人を眠らせ、葉には毒がある。ベラドンナは自分の美しさがとても自慢だ。負ければ、娘は目を覚まさない。"
+        ],
+        "defeat": [
+          "ベラドンナが甘い香りをあなたに送り、まぶたが重くなる。毒のある葉があなたの腕を切る。つるがあなたの足をすくう。あなたは池のふちに倒れ、起き上がれない。",
+          "ベラドンナは大きな紫の花をあなたのほうへかがめる。つるがあなたのあごを持ち上げ、顔を池へ向ける。静かな水面に、ほおに泥のついたあなたの顔が、ベラドンナの花と並んで映る。「ごらんなさい」とやわらかい声で言う。「わたしたちのどちらが美しいかしら」。庭の小さな花の魔物たちが、花だんから出てきて見物する。",
+          "「庭に選んでもらいましょう」とベラドンナが言う。「この娘のほうが美しいと思う者は？」。葉を上げる花の魔物は一人もいない。「わたしだと思う者は？」。みなが葉を上げる。つるはあなたの顔を水に向けたまま押さえ、ベラドンナはもう一度たずねる。さらにもう一度。毎回、庭は花のほうを選ぶ。「この髪をごらん。この泥をごらん」。花たちによく見えるように、つるはあなたの頭を左右にかたむける。ついにベラドンナはあなたのあごを放し、あなたの顔は水のほうへ落ちる。花は太陽のほうへ向き直る。花の魔物たちは花だんへ帰っていく。"
+        ]
+      },
+      "de": {
+        "title": "Wer ist schöner",
+        "reason": "Belladonna ließ den Garten wählen: dein Gesicht oder die Blüte",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich durch das Sankt Mocianne-Arboretum gekämpft, den wilden Garten in Dravanien, vorbei an seinen Rosen und Wespen. Im inneren Garten an einem stillen Teich findest du die Bauerntochter, von einem Zauber in Schlaf versetzt. Über ihr wächst Belladonna, die größte und schönste Blume des Gartens. Ihr Duft lässt Menschen einschlafen, und ihre Blätter tragen Gift. Sie ist sehr stolz auf ihre Schönheit. Wenn du verlierst, wacht das Mädchen nie auf."
+        ],
+        "defeat": [
+          "Belladonna schickt ihren süßen Duft über dich, und deine Augen werden schwer. Ihre giftigen Blätter schneiden deine Arme. Ihre Ranken ziehen dir die Beine weg. Du fällst am Rand des Teiches und kommst nicht hoch.",
+          "Belladonna neigt ihre große lila Blüte zu dir hinunter. Eine Ranke hebt dein Kinn und dreht dein Gesicht zum Teich. Im stillen Wasser siehst du dein Gesicht mit Schmutz auf der Wange, neben ihrer Blüte. „Sieh hin“, sagt sie mit sanfter Stimme. „Wer von uns ist schöner?“ Die kleinen Blumenwesen des Gartens kommen aus den Beeten, um zuzusehen.",
+          "„Der Garten soll wählen“, sagt Belladonna. „Wer findet das Mädchen schöner?“ Kein Blumenwesen hebt ein Blatt. „Wer findet mich schöner?“ Alle heben ihre Blätter. Die Ranke hält dein Gesicht zum Wasser, und Belladonna fragt noch einmal. Und noch einmal. Jedes Mal wählt der Garten die Blume. „Seht euch ihr Haar an“, sagt sie. „Seht euch den Schmutz an.“ Die Ranke neigt deinen Kopf nach links und rechts, damit die Blumen sehen können. Endlich lässt Belladonna dein Kinn los, und dein Gesicht sinkt zum Wasser. Sie dreht ihre Blüte zur Sonne. Die Blumenwesen kehren in ihre Beete zurück."
+        ]
+      },
+      "fr": {
+        "title": "Laquelle est la plus belle",
+        "reason": "Belladone a fait voter le jardin : votre visage ou sa fleur",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé l’Arboretum Sainte-Mocianne, le jardin sauvage de Dravania, en passant ses roses et ses guêpes. Dans le jardin intérieur, près d’un étang calme, vous trouvez la fille du fermier endormie par un sort. Au-dessus d’elle pousse Belladone, la plus grande et la plus belle fleur du jardin. Son parfum endort les gens, et ses feuilles portent du poison. Elle est très fière de sa beauté. Si vous perdez, la jeune fille ne se réveillera jamais."
+        ],
+        "defeat": [
+          "Belladone répand sur vous son parfum sucré, et vos yeux deviennent lourds. Ses feuilles empoisonnées coupent vos bras. Ses lianes vous fauchent les jambes. Vous tombez au bord de l’étang et vous ne pouvez plus vous relever.",
+          "Belladone penche vers vous sa grande fleur violette. Une liane soulève votre menton et tourne votre visage vers l’étang. Dans l’eau calme, vous voyez votre visage, de la terre sur la joue, à côté de sa fleur. « Regarde, dit-elle d’une voix douce. Laquelle de nous deux est la plus belle ? » Les petites créatures-fleurs du jardin sortent des massifs pour regarder.",
+          "« Que le jardin choisisse, dit Belladone. Qui trouve la fille plus belle ? » Aucune créature ne lève une feuille. « Qui me trouve plus belle ? » Toutes lèvent leurs feuilles. La liane tient votre visage vers l’eau, et Belladone demande encore. Puis encore. Chaque fois, le jardin choisit la fleur. « Regardez ses cheveux, dit-elle. Regardez la terre. » La liane penche votre tête à gauche et à droite pour que les fleurs voient bien. Enfin, Belladone lâche votre menton, et votre visage retombe vers l’eau. Elle tourne sa fleur vers le soleil. Les créatures-fleurs retournent dans leurs massifs."
+        ]
+      },
+      "zh": {
+        "title": "谁更美",
+        "reason": "剧毒美人把你的脸和自己的花并排放着，让整个花园投票谁更美",
+        "background": [
+          "你是光之战士。你打穿了龙堡那座荒废的花园圣茉夏娜植物园，过了玫瑰和胡蜂。在内园一个平静的池塘边，你找到了那个农夫的女儿，她被魔法弄睡着了。她头顶上长着剧毒美人，那是花园里最大、最美的一朵花。它的香气能让人睡着，它的叶子带着毒。它对自己的美貌非常得意。你要是输了，那个女孩就永远醒不过来了。"
+        ],
+        "defeat": [
+          "剧毒美人把甜甜的香气吹到你身上，你的眼皮变得沉重。它带毒的叶子划伤了你的胳膊，它的藤把你的腿绊倒。你倒在池塘边上，起不来了。",
+          "剧毒美人把它巨大的紫色花朵弯到你面前。一根藤托起你的下巴，把你的脸转向池塘。平静的水面上，映出你脸颊上沾着泥的脸，旁边就是它的花。“你看，”它用温柔的声音说，“我们两个谁更美？”花园里的小花精们从花坛里钻出来看。",
+          "“让花园来选吧，”剧毒美人说，“觉得这个女孩更美的，举起来。”没有一个花精举起叶子。“觉得我更美的呢？”所有花精都举起了叶子。藤一直让你的脸对着水面，剧毒美人又问了一遍，又问了一遍。每一次，花园都选了花。“看看她的头发，”它说，“看看这些泥。”藤把你的头左右歪来歪去，好让花精们看清楚。最后剧毒美人松开了你的下巴，你的脸垂向水面。它把花朵转向太阳。花精们回到了花坛里。"
+        ]
+      }
+    }
+  }
+]

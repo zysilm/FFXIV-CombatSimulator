@@ -1,0 +1,81 @@
+[
+  {
+    "battles": [
+      2147503684,
+      2147503683
+    ],
+    "note": "the Minstrel's Ballad: Thordan's Reign / the Singularity Reactor - King Thordan and the Knights of the Round",
+    "text": {
+      "en": {
+        "background": [
+          "Under the Aetherochemical Research Facility on Azys Lla, in the Singularity Reactor where the Allagans once held their gods prisoner, Archbishop Thordan VII has done what the founders of Ishgard did a thousand years ago, only better. He has made himself into a god, and his twelve knights of the Heavens' Ward into its saints. They call themselves the Knights of the Round, and they believe they are the Fury's answer to everything.",
+          "Haurchefant died to protect you from them. Now you stand where the reactor's light pours up from below, and the king on his invisible throne rises to his feet. Around him the twelve take up their places, shining, every one of them someone you have already beaten once as a man. In the Seventh Heaven, years later, a wandering minstrel will sing of this hour with a great deal of exaggeration. For now it is quite large enough as it is."
+        ],
+        "defeat": [
+          "The saints take turns. Adelphel, then Grinnaux, then Charibert with his chains, each of them stepping down from the circle to strike, and stepping back, as in a dance at court. Thordan himself does not move until the end, when the light of the whole reactor gathers in his sword and comes down on the floor where you are kneeling. When it fades, the floor is cracked and you are still there. It is meant as a mercy. It does not feel like one.",
+          "“Kneel,” says the king, and since you are kneeling already, he is pleased. He makes a knight of you. That is his jest. The twelve form a circle, and each lays a blade on your shoulder in turn, and each pronounces a title. Ser Nobody of the Floor. Ser Warrior of Nothing. Ser Haurchefant's Debt. Zephirin reads the oath to you and answers for you, since you have nothing to say. Your arms are taken down and your shield turned over and given back, empty, as is done for the dishonored.",
+          "Then they leave for Ishgard, all thirteen, in a light so bright that it can be seen from the Pillars, and the city goes out to greet its god. You are left behind on Azys Lla, in the empty reactor, with your new title and the guidance node, which waits politely for you to ask the way.",
+          "In the Seventh Heaven the minstrel has made a song of it all the same. He sings the defeat as he heard it, with too many verses and too high a voice, and when he reaches the line with the titles, Alys stops wiping the bar. Nobody laughs. Nobody asks him to sing it again."
+        ],
+        "title": "Ser Nobody of the Floor",
+        "reason": "Thordan's knights dubbed you with mocking titles and left you behind"
+      },
+      "ja": {
+        "background": [
+          "アジス・ラーの魔科学研究所の地下、かつてアラグが神々を幽閉したシンギュラリティ・リアクターで、教皇トールダン7世は、千年前に皇都の建国者たちがしたことを、もっとうまくやってのけた。自らを神とし、十二人の蒼天騎士をその聖人としたのだ。ナイツ・オブ・ラウンドと名乗る彼らは、自分たちこそが戦神の答えだと信じている。",
+          "オルシュファンは、彼らからあなたを守って死んだ。いま、リアクターの光が下から溢れ出すこの場所で、見えざる玉座の王が立ち上がる。周りに十二人が並ぶ。光り輝き、そのひとりひとりが、人であったときにすでに一度あなたが打ち破った者たちだ。何年ものち、セブンスヘブンで、異邦の詩人がこのときを大げさに歌うことになる。今のところは、歌わずとも十分に大きい。"
+        ],
+        "defeat": [
+          "聖人たちは順番に来た。アデルフェル、グリノー、鎖を連れたシャリベル。宮廷の踊りのように、ひとりずつ輪から下りて打ち込み、また輪へ戻る。トールダン自身は最後まで動かなかった。最後に、リアクターじゅうの光が剣に集まり、あなたが膝をつく床へ振り下ろされる。光が消えたとき、床は割れ、あなたはまだそこにいた。慈悲のつもりだったのだろう。慈悲には感じられなかった。",
+          "「跪け」と王は言い、あなたがすでに跪いているのを見て満足した。そして騎士に叙した。それが彼の冗談だった。十二人が輪になり、順に刃をあなたの肩に当て、それぞれ称号を授ける。「床のなにがし卿」「無の戦士卿」「オルシュファンの借りの卿」。ゼフィランが誓いの言葉を読み上げ、あなたに言うべきことがないので、代わりに答えてやった。紋章は外され、盾は裏返して返された。空のまま。名誉を失った騎士への作法である。",
+          "それから、十三人はイシュガルドへ発った。皇都の上層からも見えるほどまばゆい光に包まれて。都は神を迎えに出た。あなたはアジス・ラーの、空になったリアクターに残された。新しい称号と、道を尋ねられるのを礼儀正しく待つ誘導システムとともに。",
+          "それでも、セブンスヘブンの詩人は歌にした。聞いたとおりの敗北を、節を多すぎるほどつけ、声を高すぎるほど張り上げて。称号のくだりに差しかかると、アリスはカウンターを拭く手を止めた。誰も笑わない。もう一度とせがむ者もいなかった。"
+        ],
+        "title": "床のなにがし卿",
+        "reason": "騎神の騎士たちに嘲りの称号で叙任され、空のリアクターに捨て置かれた"
+      },
+      "de": {
+        "background": [
+          "Unter dem Ätherochemischen Forschungslabor auf Azys Lla, im Singularitäts-Reaktor, wo die Allager einst ihre Götter gefangen hielten, hat Papst Thordan VII. getan, was die Gründer Ishgards vor tausend Jahren taten, nur besser. Er hat sich selbst zum Gott gemacht und seine zwölf Ritter der Azurgarde zu dessen Heiligen. Sie nennen sich die Ritter der Runde und halten sich für Halones Antwort auf alles.",
+          "Haurchefant starb, um dich vor ihnen zu schützen. Nun stehst du dort, wo das Licht des Reaktors von unten heraufquillt, und der König auf seinem unsichtbaren Thron erhebt sich. Um ihn nehmen die Zwölf ihre Plätze ein, leuchtend, und jeden von ihnen hast du schon einmal besiegt, als er noch ein Mensch war. Im Siebten Himmel wird ein fahrender Sänger Jahre später von dieser Stunde singen, mit gewaltigen Übertreibungen. Vorerst ist sie auch so groß genug."
+        ],
+        "defeat": [
+          "Die Heiligen wechseln sich ab. Adelphel, dann Grinnaux, dann Charibert mit seinen Ketten, jeder tritt aus dem Kreis, schlägt zu und tritt zurück, wie bei einem höfischen Tanz. Thordan selbst rührt sich erst am Ende, als sich das Licht des ganzen Reaktors in seinem Schwert sammelt und auf den Boden niederfährt, auf dem du kniest. Als es verblasst, ist der Boden gesprungen, und du bist noch da. Es ist als Gnade gedacht. Es fühlt sich nicht so an.",
+          "„Knie nieder“, sagt der König, und da du schon kniest, ist er zufrieden. Er schlägt dich zum Ritter. Das ist sein Scherz. Die Zwölf bilden einen Kreis, und jeder legt dir der Reihe nach die Klinge auf die Schulter und verleiht dir einen Titel. Ritter Niemand vom Boden. Ritter Krieger des Nichts. Ritter Haurchefants Schuld. Zephirin liest dir den Eid vor und antwortet an deiner Stelle, da du nichts zu sagen hast. Dein Wappen wird abgenommen, dein Schild umgedreht und leer zurückgegeben, wie man es mit Ehrlosen macht.",
+          "Dann brechen sie nach Ishgard auf, alle dreizehn, in einem Licht so hell, dass man es vom Strebewerk aus sieht, und die Stadt zieht hinaus, um ihren Gott zu begrüßen. Du bleibst auf Azys Lla zurück, im leeren Reaktor, mit deinem neuen Titel und dem Wegleitsystem, das höflich darauf wartet, dass du nach dem Weg fragst.",
+          "Im Siebten Himmel hat der Sänger trotzdem ein Lied daraus gemacht. Er singt die Niederlage, wie er sie gehört hat, mit zu vielen Strophen und zu hoher Stimme, und als er bei der Zeile mit den Titeln ankommt, hört Alys auf, die Theke abzuwischen. Niemand lacht. Niemand bittet um eine Zugabe."
+        ],
+        "title": "Ritter Niemand vom Boden",
+        "reason": "Thordans Ritter schlugen dich zum Spott zum Ritter und ließen dich zurück"
+      },
+      "fr": {
+        "background": [
+          "Sous le Laboratoire de magismologie d'Azys Lla, dans le Réacteur de singularité où les Allagois tenaient jadis leurs dieux captifs, l'Archevêque Thordan VII a fait ce qu'avaient fait les fondateurs d'Ishgard il y a mille ans, en mieux. Il s'est fait dieu, et de ses douze chevaliers de l'Azur, ses saints. Ils se nomment les chevaliers de la Table ronde et se croient la réponse de Halone à toute chose.",
+          "Haurchefant est mort pour vous protéger d'eux. Vous voici à l'endroit où la lumière du réacteur jaillit d'en bas, et le roi sur son trône invisible se lève. Autour de lui, les douze prennent place, resplendissants, et chacun d'eux, vous l'avez déjà vaincu une fois quand il n'était qu'un homme. Au Septième Ciel, des années plus tard, un ménestrel errant chantera cette heure avec force exagérations. Pour l'instant, elle est bien assez grande comme cela."
+        ],
+        "defeat": [
+          "Les saints se relaient. Adelphel, puis Grinnaux, puis Charibert et ses chaînes, chacun quittant le cercle pour frapper avant d'y reprendre sa place, comme dans une danse de cour. Thordan lui-même ne bouge qu'à la fin, quand toute la lumière du réacteur se concentre dans son épée et s'abat sur le sol où vous êtes à genoux. Quand elle s'éteint, le sol est fendu, et vous êtes toujours là. C'est une grâce, dans son esprit. Cela n'en a pas l'air.",
+          "« À genoux », dit le roi, et comme vous l'êtes déjà, il est satisfait. Il vous adoube. C'est sa plaisanterie. Les douze font cercle, chacun pose à son tour sa lame sur votre épaule et vous confère un titre. Sire Personne du Dallage. Sire Guerrier du Néant. Sire Dette de Haurchefant. Zéphirin vous lit le serment et répond à votre place, puisque vous n'avez rien à dire. On vous retire vos armes, on retourne votre écu et on vous le rend, vide, comme il se fait pour ceux qui ont perdu l'honneur.",
+          "Puis ils partent pour Ishgard, tous les treize, dans une lumière si vive qu'on la voit depuis les Contreforts, et la cité sort accueillir son dieu. Vous restez sur Azys Lla, dans le réacteur vide, avec votre nouveau titre et la sphère de guidage, qui attend poliment que vous lui demandiez le chemin.",
+          "Au Septième Ciel, le ménestrel en a tout de même fait une chanson. Il chante la défaite telle qu'on la lui a racontée, avec trop de couplets et une voix trop haute, et quand il arrive au vers des titres, Alys cesse d'essuyer le comptoir. Personne ne rit. Personne ne demande de bis."
+        ],
+        "title": "Sire Personne",
+        "reason": "Les chevaliers de Thordan vous ont adoubé par moquerie et abandonné"
+      },
+      "zh": {
+        "background": [
+          "在阿济兹拉魔科学研究所的地下，在亚拉戈人曾经囚禁众神的奇点反应堆里，教皇托尔丹七世做成了一千年前伊修加德建国者们做过的事，而且做得更好。他让自己成了神，让他的十二名苍天骑士成了神的圣人。他们自称圆桌骑士，坚信自己就是战争神对一切问题的回答。",
+          "奥尔什方为了保护你，死在了他们手下。此刻，你站在反应堆的光从下方奔涌而出的地方，无形王座上的君王站了起来。十二骑士在他四周各就其位，光芒万丈，而他们当中的每一个，你在他们还是人的时候都已经打败过一次。许多年后，在第七天堂，一位异国的诗人会用极尽夸张的歌词来唱这一刻。不过眼下，它不加夸张，就已经够庞大了。"
+        ],
+        "defeat": [
+          "圣人们轮流上场。阿代尔斐尔，接着是格里诺，再是带着锁链的沙里贝尔，每人从圆环中走出来出手，再退回原位，像宫廷里的舞蹈。托尔丹本人直到最后才动。整座反应堆的光汇聚到他的剑上，劈向你跪着的那块地面。光芒散去，地面裂开，你却还在原处。在他看来，这是开恩。在你感觉起来，并不是。",
+          "“跪下。”王说，见你本来就跪着，他很满意。他册封你为骑士，这就是他开的玩笑。十二骑士围成一圈，依次把剑刃搭在你肩上，各赐你一个封号：“地板上的无名卿”、“虚无之战士卿”、“奥尔什方之债卿”。泽菲兰为你宣读誓词，因为你无话可说，便由他代你作答。你的纹章被摘下，盾牌被翻过来，空着还给你，这是对付失去荣誉者的规矩。",
+          "随后，十三位一同启程前往伊修加德，光芒耀眼，连砥柱层都看得见，全城都出门迎接自己的神。你被留在阿济兹拉，留在空荡荡的反应堆里，陪着你的只有新的封号，和一个彬彬有礼、等着你问路的导航系统。",
+          "第七天堂的那位诗人，到底还是把它编成了歌。他按照听来的样子唱这场败仗，段落太多，嗓门太高。唱到封号那一句时，阿莉丝擦吧台的手停了下来。没有人笑，也没有人请他再唱一遍。"
+        ],
+        "title": "地板上的无名卿",
+        "reason": "托尔丹的骑士们用嘲弄的封号册封了你，把你丢在反应堆里"
+      }
+    }
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [77],
+    "note": "Doing It the Bard Way (bard quest) - Ixali sabreur and watchwolves at the Gelmorra Ruins",
+    "text": {
+      "en": {
+        "background": [
+          "Jehantel teaches through ballads, and his latest was about a vainglorious fool: an archer who left his post to win glory and came back to a camp full of dead. He would not say who the man was. He only asked you to walk with him to the Gelmorra Ruins in the North Shroud, where some of those dead lie buried, and to bring a bouquet of Nymeia lilies.",
+          "You have laid the flowers down. The old man stands beside you with his famous bow on his back, the strongest in Gridania once, and his lips move without a sound. That is when the wolves begin to howl. The Ixal hold these woods for theirs and the mourners for trespassers, and a sabreur drops from the ruined wall with a pair of beasts on a chain. Jehantel reaches for his bow. His hand stops halfway and starts to shake. He whispers something about the van, years too late. The chain falls to the ground, and you are alone with a Godsbow who cannot draw."
+        ],
+        "defeat": [
+          "The wolves take an arm each and pull, and between them the sabreur dances. He is vain about his footwork and has seldom had an audience that cannot leave. Over his shoulder you see Jehantel with the bow half raised and tears running into his beard. He could end it with a single arrow. He has been able to for twenty years. You are still looking at him when the flat of the blade puts out the light.",
+          "“No wings!” the Ixal croaks, prodding your shoulder blades, and his comrades who come flapping out of the undergrowth think that is very funny. They cannot fly either, and nobody is allowed to mention it. But they build balloons. One of them is tethered behind the ruins, and it is short of a figure for the prow of the basket. They glue crow feathers to your sleeves with pitch and lash you on with your arms spread wide, the lilies between your teeth.",
+          "So you fly after all. All day long you hang over the North Shroud, flapping in every gust, while the Ixal bellow from the basket that here comes the great bird of Gridania. Below you the lancers of the Twelveswood stand with their heads tilted back. Whoever throws, hits you first. Nobody throws. When they tire of it they cut you off over the Hyrstmill, and the water wheel takes you around twice before the miller finds the lever.",
+          "Jehantel is still standing at the graves when evening falls. He sings the ballad again and adds a verse, since the fool has now done it twice. Then he breaks his bow over the headstone. The next time the Ixal come by air, no one in Gridania will know the song that would have given the archers courage."
+        ],
+        "title": "The Great Bird of Gridania",
+        "reason": "The Ixal glued feathers on you and flew you about beneath a balloon"
+      },
+      "ja": {
+        "background": [
+          "ジェアンテルの稽古は歌で行われる。このあいだの歌は、罪深き愚者の話だった。手柄欲しさに持ち場を離れ、戻ってみれば野営地が屍で埋まっていた弓兵。それが誰のことか、老詩人は言おうとしない。ただ、その死者たちの眠る北部森林のゲルモラ遺跡まで、ニメーヤリリーの花束を持って付き合ってほしいと言った。",
+          "花はもう手向けた。隣に立つ老人は、かつてグリダニア一の強弓と謳われた弓を背負い、声もなく唇を動かしている。狼の遠吠えが上がったのは、そのときだ。イクサル族はこの森を自分たちのものと思い、墓参りの者を侵入者と見なしている。崩れた壁の上から、獣を二頭鎖につないだサーベラーが飛び降りた。ジェアンテルが弓に手を伸ばす。その手が途中で止まり、震え出した。敵の先鋒が、と何十年も遅れて彼は呟く。鎖が地面に落ちた。傍らにいるのは、弓の引けない強弓ひとりだった。"
+        ],
+        "defeat": [
+          "狼たちが腕を一本ずつくわえて引っ張り、その間でサーベラーが舞った。足さばきが自慢で、途中で帰らない観客には飢えていたのだ。その肩越しに、ジェアンテルが見える。弓を半ばまで上げ、涙を髭に伝わせている。矢の一本で終わらせられる。二十年前から、ずっとそうだった。あなたはその姿を見つめたまま、刀の腹で目の前の灯りを消された。",
+          "「羽ガ、ナイ！」サーベラーがあなたの肩甲骨をつつくと、茂みから羽ばたき出てきた仲間がどっと笑った。彼らも飛べないのだが、それは言わない約束になっている。代わりに彼らは気球を造る。遺跡の裏に一機つないであって、籠の舳先に飾りが足りなかった。あなたの袖に松脂で烏の羽を貼りつけ、両腕を大きく広げさせて括りつける。口には、あの花束がくわえさせられた。",
+          "こうして、あなたは空を飛んだ。丸一日、北部森林の上に吊られ、風が吹くたびにぱたぱたと羽ばたく。籠の上では、グリダニアの大鳥様のお通りだとイクサルたちが喚いていた。下では森の槍兵が顔を上に向けて並んでいる。投げれば、まずあなたに当たる。誰も投げなかった。飽きた彼らがハーストミルの上で縄を切ると、水車があなたを二回りさせ、そこでようやく粉挽きが止め棒を見つけた。",
+          "日が暮れても、ジェアンテルは墓の前に立っていた。もう一度あの歌を歌い、一節を書き足す。愚者は、同じ罪を二度犯したのだから。それから弓を墓石に打ちつけて折った。次にイクサルが空から来るとき、弓兵たちを奮い立たせる歌を知る者は、グリダニアにひとりもいない。"
+        ],
+        "title": "グリダニアの大鳥",
+        "reason": "イクサル族に羽を貼りつけられ、気球の飾りとして森の上を飛んだ"
+      },
+      "de": {
+        "background": [
+          "Jehantel unterrichtet mit Balladen, und seine letzte handelte vom hochmütigen Narren: einem Schützen, der seinen Posten verließ, um Ruhm zu ernten, und in ein Lager voller Toter zurückkehrte. Wer der Mann war, wollte er nicht sagen. Er bat dich nur, ihn zu den Ruinen von Gelmorra im Nordwald zu begleiten, wo einige dieser Toten liegen, und einen Strauß Lilien mitzubringen.",
+          "Die Blumen sind niedergelegt. Der Alte steht neben dir, auf dem Rücken den Bogen, der einst der stärkste von Gridania war, und seine Lippen bewegen sich ohne Laut. Da heulen die Wölfe. Die Ixal halten diesen Wald für ihren und Trauernde für Eindringlinge, und von der zerfallenen Mauer springt ein Säbelfechter mit zwei Bestien an der Kette. Jehantel greift nach dem Bogen. Auf halbem Weg bleibt seine Hand stehen und fängt an zu zittern. Er flüstert etwas von der feindlichen Vorhut, um Jahre zu spät. Die Kette fällt zu Boden, und du stehst allein da mit einem Götterbogen, der nicht spannen kann."
+        ],
+        "defeat": [
+          "Die Wölfe nehmen je einen Arm und ziehen, und dazwischen tanzt der Säbelfechter. Er ist stolz auf seine Beinarbeit und hatte selten ein Publikum, das nicht gehen kann. Über seine Schulter siehst du Jehantel, den Bogen halb erhoben, Tränen im Bart. Ein einziger Pfeil würde genügen. Das gilt seit zwanzig Jahren. Du siehst ihn noch immer an, als dir die flache Klinge das Licht ausmacht.",
+          "„Keine Flügel!“, krächzt der Ixal und pikt dich zwischen die Schulterblätter, und seine Kameraden, die aus dem Unterholz geflattert kommen, finden das sehr komisch. Fliegen können sie zwar auch nicht, aber das darf niemand erwähnen. Dafür bauen sie Ballons. Einer liegt hinter den Ruinen vertäut, und am Bug des Korbs fehlt noch eine Figur. Mit Pech kleben sie dir Krähenfedern an die Ärmel und binden dich mit weit ausgebreiteten Armen fest, die Lilien zwischen den Zähnen.",
+          "So fliegst du also doch. Den ganzen Tag hängst du über dem Nordwald und flatterst in jeder Böe, während die Ixal aus dem Korb brüllen, hier komme der große Vogel von Gridania. Unten stehen die Pikeniere mit den Köpfen im Nacken. Wer wirft, trifft zuerst dich. Niemand wirft. Als es ihnen langweilig wird, schneiden sie dich über einer Mühle los, und das Wasserrad dreht zwei Runden mit dir, bis der Müller den Hebel findet.",
+          "Jehantel steht am Abend noch immer bei den Gräbern. Er singt die Ballade noch einmal und dichtet eine Strophe dazu, denn der Narr hat es nun zum zweiten Mal getan. Dann zerbricht er den Bogen am Grabstein. Wenn die Ixal das nächste Mal durch die Luft kommen, kennt in Gridania niemand mehr das Lied, das den Schützen Mut gemacht hätte."
+        ],
+        "title": "Gridanias großer Vogel",
+        "reason": "Die Ixal klebten dir Federn an und flogen dich unterm Ballon spazieren"
+      },
+      "fr": {
+        "background": [
+          "Jehantel enseigne par les ballades, et la dernière parlait de celui qui pécha par orgueil : un archer qui quitta son poste pour se couvrir de gloire et revint dans un camp jonché de morts. Qui était cet homme, il n'a pas voulu le dire. Il vous a seulement prié de l'accompagner aux Ruines de Gelmorra, dans la Forêt du nord, où reposent quelques-uns de ces morts, avec un bouquet de lys.",
+          "Les fleurs sont déposées. Le vieil homme se tient près de vous, portant dans le dos l'arc qui fut le plus puissant de Gridania, et ses lèvres remuent sans bruit. C'est alors que les loups se mettent à hurler. Les Ixali tiennent ces bois pour les leurs et les gens en deuil pour des intrus. Du mur en ruine bondit un sabreur avec deux bêtes au bout d'une chaîne. Jehantel porte la main à son arc. Elle s'arrête à mi-chemin et se met à trembler. Il murmure quelque chose à propos de l'avant-garde ennemie, avec des années de retard. La chaîne tombe à terre, et il n'y a plus que vous, à côté d'un maître archer incapable de bander son arc."
+        ],
+        "defeat": [
+          "Les loups prennent chacun un bras et tirent, et entre les deux, le sabreur danse. Il est très fier de son jeu de jambes et a rarement eu un public qui ne puisse pas s'en aller. Par-dessus son épaule, vous voyez Jehantel, l'arc à demi levé, des larmes plein la barbe. Une seule flèche suffirait. Elle suffirait depuis vingt ans. Vous le regardez encore quand le plat de la lame éteint la lumière.",
+          "« Pas d'ailes ! » croasse l'Ixal en vous piquant entre les omoplates, et ses compagnons, sortis des fourrés à grands battements, trouvent cela très drôle. Ils ne volent pas non plus, mais il est interdit d'en parler. En revanche, ils construisent des ballons. Il y en a un d'amarré derrière les ruines, et il lui manque une figure à l'avant de la nacelle. Ils vous collent des plumes de corbeau sur les manches avec de la poix et vous ligotent là, bras grands ouverts, les lys entre les dents.",
+          "Ainsi donc, vous volez. Toute la journée, vous planez au-dessus de la Forêt du nord et battez des ailes à chaque rafale, tandis que les Ixali annoncent à tue-tête le passage du grand oiseau de Gridania. En bas, les lanciers ont la tête renversée en arrière. Celui qui lancerait vous toucherait d'abord. Personne ne lance. Quand ils s'en lassent, ils coupent la corde au-dessus d'un moulin, et la roue vous fait faire deux tours avant que le meunier ne trouve le levier.",
+          "Le soir, Jehantel est encore debout devant les tombes. Il reprend la ballade et lui ajoute un couplet, puisque l'orgueilleux vient de recommencer. Puis il brise son arc sur la pierre. Le jour où les Ixali reviendront par les airs, plus personne à Gridania ne connaîtra le chant qui aurait donné du courage aux archers."
+        ],
+        "title": "L'oiseau de Gridania",
+        "reason": "Les Ixali vous collent des plumes et vous promènent sous leur ballon"
+      },
+      "zh": {
+        "background": [
+          "让泰尔教人的法子是唱歌。他最近唱的那一首讲的是个罪孽深重的愚者：一名弓箭手为了争功擅离岗位，回来时营地里已经躺满了死人。那个人是谁，他不肯说，只请你陪他走一趟北部林区的格尔莫拉遗迹，当年的死者有几位就葬在那里，再带上一束妮美雅百合。",
+          "花已经献上了。老人站在你身旁，背着那张曾经号称格里达尼亚第一强弓的弓，嘴唇在动，却没有声音。就在这时，狼嗥叫起来。鸟人族把这片林子当作自己的，把扫墓的人当作入侵者。一名击杀剑士从断墙上跃下，手里的铁链拴着两头黑狼。让泰尔伸手去取弓，手到半途停住，发起抖来。他喃喃说着敌军的前锋，迟了好多年。铁链落在地上。你身边只剩下一位拉不开弓的“强弓”。"
+        ],
+        "defeat": [
+          "两头狼一边叼住你一条胳膊往外扯，剑士就在中间翩翩起舞。他对自己的步法颇为得意，又难得遇上一位中途走不掉的观众。越过他的肩头，你看见让泰尔举着半张弓，眼泪淌进了胡子。只要一箭就能了结。二十年来，始终都只差这一箭。你还望着他，刀面就拍灭了你眼前的光。",
+          "“没翅膀！”鸟人戳着你的肩胛骨嘎嘎直叫，从灌木里扑腾出来的同伴觉得好笑极了。其实他们自己也飞不起来，只是这话谁都不许提。不过他们会造气球。遗迹后头就拴着一只，吊篮前头正缺个装饰。他们拿松脂把乌鸦毛一根根粘到你袖子上，让你张开双臂绑了上去，嘴里还给你叼上了那束百合。",
+          "于是，你到底还是飞起来了。整整一天，你挂在北部林区上空，来一阵风就扑腾两下，吊篮里的鸟人扯着嗓子大喊：格里达尼亚的大鸟驾到！底下的枪兵们仰着脖子站成一排。谁要是掷出长枪，先扎中的一定是你。没有人掷。等他们玩腻了，就在一座磨坊上空割断绳子，水车带着你转了整整两圈，磨坊主才摸到刹车的把手。",
+          "入夜时分，让泰尔依然站在墓前。他把那首歌又唱了一遍，还添上了一段，因为那个愚者如今已是第二次犯下同样的罪。随后他在墓碑上折断了弓。下回鸟人族再从天上来的时候，格里达尼亚已经没有一个人会唱那首能给弓箭手壮胆的歌了。"
+        ],
+        "title": "格里达尼亚的大鸟",
+        "reason": "鸟人族给你粘上羽毛，绑在气球底下满林子飞"
+      }
+    }
+  },
+  {
+    "battles": [73],
+    "note": "The Voidgate Breathes Gloomy (black mage quest) - planebreaker, void echo, void tyrant at Urth's Gift",
+    "text": {
+      "en": {
+        "background": [
+          "Somewhere a gate to the void stands ajar, and what seeps through it is called the Gloom. It smells of wet ash, it speaks to you in your sleep, and it has begun to grow since the power in you awoke. An unlikely company wants to help you shut it out: Kazagg Chah, an Amalj'aa; Dozol Meloc, an Ixal; and Da Za, a kobold who prefers to say everything three times. Their own peoples have cast them out for their studies.",
+          "Dozol Meloc knows of a pillar in Urth's Gift, in the depths of the South Shroud, where an ancient spell against the Gloom lies sealed. He could not come, since the Wood Wailers shoot at Ixal, and so Da Za is standing next to you. You have scraped off the moss and laid your hand upon the stone. A voice spoke from it: prove yourself first. Now the fog is thickening between the trees, and shapes are stepping out of it. “Careful,” whispers Da Za. “Cautious, wary, careful.”"
+        ],
+        "defeat": [
+          "You hold the first wave, and the second costs you your breath. Then the tyrant comes through, the ground tilts, and you hear yourself shout something, no spell, only “Wait!” That is the last thing you say. But the void echo has heard it and has found it to its liking. “Wait!” it calls in your voice as the planebreaker swings you by the legs against the pillar. “Wait! Wait!” it calls, and the moss comes down in patches.",
+          "Da Za runs. One must not blame him: he runs, flees, runs. Behind him the fiends try you out as a tool. The breaker uses you to hammer at the seal, since something in you seems to fit the lock, and with each blow the runes fade a little more. The tyrant has set itself on a stump and beats time. Then the stone splits from top to bottom. The spell that was written there for you alone goes up in smoke, and the Gloom inhales it like the scent of a good meal.",
+          "They leave you where the lock used to be, wedged into the crack up to the chest. The echo stays with you. It has discovered that people come when one calls in this voice. A woodcutter follows it that same evening. Two children follow it in the morning. “Wait!” it calls deep in the forest, quite desperate, quite like you, and the Wood Wailers look at one another and know that voice by now.",
+          "From then on nobody in the South Shroud turns around when someone calls for help. At Burgundy Falls three outcasts sit by a fire with a fourth place laid. The gate is open a hand's width more, and what speaks from it at night speaks like you."
+        ],
+        "title": "Wait! Wait! Wait!",
+        "reason": "Used as a hammer by one fiend, while another made off with your voice"
+      },
+      "ja": {
+        "background": [
+          "どこかで、ヴォイドへの門がわずかに開いている。そこから染み出すものを、彼らは妖霧と呼ぶ。濡れた灰の匂いがして、眠っている耳元で囁き、あなたの内の力が目覚めてからというもの、日ごとに濃くなっていた。閉め出す手伝いをしようという顔ぶれは、まず想像がつかない。アマルジャ族のカザグ・チャー、イクサル族のドゾル・メロック、そして何でも三度言わないと気が済まないコボルド族のダ・ザ。いずれも、学問のために一族を追われた者たちだ。",
+          "南部森林の奥、ウルズの恵みに、霧を祓う古の術を封じた石柱があると、ドゾル・メロックは知っていた。だがイクサル族が行けば、鬼哭隊の槍が待っている。代わりに隣に立っているのがダ・ザだ。苔を剥がし、石に手を置くと、声が響いた。まず己の力を示せ、と。木々の間で霧が濃くなり、その中からいくつもの影が歩み出てくる。「注意だ」とダ・ザが囁いた。「用心、警戒、注意だ」。"
+        ],
+        "defeat": [
+          "第一波はしのぎ、第二波で息が切れた。そこへ暴君が霧を割って現れ、地面が傾き、あなたは自分が何か叫ぶのを聞いた。呪文ではない。ただの「待て！」だった。それが最後の言葉になる。だがヴォイド・エコーが聞きつけ、いたく気に入った。「待て！」あなたの声で叫ぶ。その間にヴォイド・ブレイカーは、足を持ってあなたを石柱に叩きつけている。「待て！　待て！」。苔がぼろぼろと剥がれ落ちた。",
+          "ダ・ザは逃げた。責めてはいけない。走って、逃げて、走ったのだ。残った妖異たちは、あなたが道具になるかどうか試し始めた。あなたの中の何かが錠前に合うらしく、ブレイカーが槌代わりに封印へ打ちつけるたび、文字が薄れていく。切り株に腰かけた暴君が拍子を取った。やがて石は上から下まで真っ二つに割れる。あなただけのために刻まれていた術は煙になり、霧はそれを、うまい料理の匂いのように深々と吸い込んだ。",
+          "錠前のあった割れ目に、あなたは胸まで差し込まれたまま置いていかれた。エコーだけが残った。この声で呼べば人が来ると、知ってしまったからだ。その日の夕方には、木こりがひとり。翌朝には、子供がふたり。森の奥で「待て！」と声がする。必死で、どう聞いてもあなたの声だ。鬼哭隊の者たちは顔を見合わせる。もう、あの声は知っている。",
+          "それ以来、南部森林では、助けを呼ぶ声に振り返る者がいない。バーガンディ滝では、はぐれ者が三人、四人目の席を空けたまま火を囲んでいる。門は手のひらひとつ分、広く開いた。夜ごとそこから囁くものは、あなたそっくりに喋る。"
+        ],
+        "title": "待て、待て、待て！",
+        "reason": "妖異に槌代わりに振るわれ、最後の悲鳴まで声ごと奪われた"
+      },
+      "de": {
+        "background": [
+          "Irgendwo steht eine Pforte zum Nichts einen Spaltbreit offen, und was hindurchsickert, riecht nach nasser Asche und redet im Schlaf mit dir. Sie nennen es den Dunst. Seit die Kraft in dir erwacht ist, wird er dichter. Wer dir helfen will, ihn auszusperren, ist eine unwahrscheinliche Gesellschaft: Kazagg Chah, ein Amalj'aa, Dozol Meloc, ein Ixal, und Da Za, ein Kobold, der alles am liebsten dreimal sagt. Ihre eigenen Völker haben sie wegen ihrer Studien verstoßen.",
+          "Dozol Meloc weiß von einer Säule in Urths Segen, tief im Südwald, in der ein uralter Zauber gegen den Dunst versiegelt liegt. Er selbst konnte nicht mit, denn auf Ixal wartet dort das Klageregiment mit spitzen Piken, und so steht jetzt Da Za neben dir. Du hast das Moos abgekratzt und die Hand auf den Stein gelegt. Eine Stimme sprach daraus: Beweise dich erst. Nun verdichtet sich der Nebel zwischen den Bäumen, und Gestalten treten heraus. „Vorsicht“, flüstert Da Za. „Achtung, Obacht, Vorsicht.“"
+        ],
+        "defeat": [
+          "Der ersten Welle hältst du stand, die zweite kostet dich den Atem. Dann kommt der Tyrann durch den Nebel, der Boden kippt, und du hörst dich etwas rufen, keinen Zauber, nur: „Wartet!“ Mehr sagst du nicht mehr. Doch das Nichts-Echo hat es gehört und Gefallen daran gefunden. „Wartet!“, ruft es mit deiner Stimme, während der Nichts-Brecher dich an den Beinen gegen die Säule schwingt. „Wartet! Wartet!“, und das Moos fällt in Fladen herunter.",
+          "Da Za rennt. Man darf es ihm nicht verübeln: Er rennt, flieht, rennt. Hinter ihm probieren die Nichtsgesandten aus, ob du als Werkzeug taugst. Etwas in dir scheint zum Schloss zu passen, also hämmert der Brecher mit dir auf das Siegel ein, und mit jedem Schlag verblassen die Runen. Der Tyrann sitzt auf einem Baumstumpf und schlägt den Takt. Dann reißt der Stein von oben bis unten. Der Zauber, der dort allein für dich geschrieben stand, geht in Rauch auf, und der Dunst saugt ihn ein wie den Duft eines guten Essens.",
+          "Sie lassen dich dort, wo das Schloss war, bis zur Brust in den Spalt gezwängt. Das Echo bleibt. Es hat entdeckt, dass Leute kommen, wenn man mit dieser Stimme ruft. Noch am selben Abend folgt ihr ein Holzfäller. Am Morgen folgen ihr zwei Kinder. „Wartet!“, ruft es tief im Wald, ganz verzweifelt, ganz wie du, und die Männer vom Klageregiment sehen einander an. Sie kennen die Stimme inzwischen.",
+          "Seither dreht sich im Südwald niemand mehr um, wenn jemand um Hilfe ruft. Am Rothfall sitzen drei Ausgestoßene am Feuer und haben für vier gedeckt. Die Pforte steht eine Handbreit weiter offen, und was nachts daraus spricht, spricht wie du."
+        ],
+        "title": "Wartet! Wartet!",
+        "reason": "Der eine nahm dich als Hammer, der andere stahl dir die Stimme"
+      },
+      "fr": {
+        "background": [
+          "Quelque part, une porte du néant est entrebâillée, et ce qui suinte par la fente sent la cendre mouillée et vous parle dans votre sommeil. Ils l'appellent la brume. Depuis l'éveil de votre pouvoir, elle épaissit. Ceux qui veulent vous aider à la refouler forment une compagnie peu banale : Kazagg Chah, un Amalj'aa, Dozol Meloc, un Ixal, et Da Za, un Kobold qui aime mieux dire les choses trois fois. Leurs études les ont fait bannir de leurs propres peuples.",
+          "Dozol Meloc connaît un pilier, au Don d'Urth, au fond de la Forêt du sud, où dort un sort ancien contre la brume. Comme les vigiles sombres accueillent les Ixali à la pointe de la lance, c'est Da Za qui se tient à vos côtés. Vous avez gratté la mousse et posé la main sur la pierre. Une voix en est sortie : d'abord, faites vos preuves. Le brouillard s'épaissit maintenant entre les arbres, et des formes s'en détachent. « Prudence, souffle Da Za. Méfiance, vigilance, prudence. »"
+        ],
+        "defeat": [
+          "Vous tenez devant la première vague, et la deuxième vous coupe le souffle. Puis le tyran fend le brouillard, le sol bascule, et vous vous entendez crier quelque chose, pas un sort, juste : « Attendez ! » Ce sera votre dernier mot. Mais l'écho du néant l'a entendu, et il lui plaît. « Attendez ! » lance-t-il avec votre voix, tandis que l'ébrécheur vous balance par les jambes contre le pilier. « Attendez ! Attendez ! » Et la mousse tombe par plaques.",
+          "Da Za court. Il ne faut pas lui en vouloir : il court, il fuit, il court. Derrière lui, les démons essaient de voir si vous feriez un bon outil. Quelque chose en vous semble convenir à la serrure ; l'ébrécheur se sert donc de vous pour marteler le sceau, et à chaque coup, les runes pâlissent. Assis sur une souche, le tyran bat la mesure. Puis la pierre se fend de haut en bas. Le sort qui n'y était gravé que pour vous part en fumée, et la brume l'aspire comme le fumet d'un bon repas.",
+          "Ils vous laissent à la place de la serrure, coincé jusqu'à la poitrine dans la fissure. L'écho, lui, reste. Il a découvert que les gens viennent quand on appelle avec cette voix. Le soir même, un bûcheron la suit. Le lendemain matin, deux enfants. « Attendez ! » entend-on au fond des bois, un cri désespéré, tout à fait le vôtre, et les vigiles sombres se regardent. Cette voix, ils la connaissent, maintenant.",
+          "Depuis, dans la Forêt du sud, personne ne se retourne quand on appelle au secours. Aux Chutes bordeaux, trois bannis veillent autour d'un feu où l'on a mis le couvert pour quatre. La porte s'est ouverte d'une main de plus, et ce qui en parle, la nuit, parle comme vous."
+        ],
+        "title": "Attendez ! Attendez !",
+        "reason": "L'un vous prend pour marteau, l'autre s'enfuit avec votre voix"
+      },
+      "zh": {
+        "background": [
+          "某个地方，一扇通往虚无界的门开了一道缝，从缝里渗出来的东西有股湿灰的气味，会在你睡着时跟你说话。他们把它叫作妖雾。自从你体内的力量觉醒，雾就一天比一天浓。愿意帮你把它挡在外头的，是一伙叫人意想不到的家伙：蜥蜴人族的卡扎古·春，鸟人族的德佐尔·梅罗克，还有凡事都爱说上三遍的地灵族鞑札。他们都因为钻研学问，被自己的族人赶了出来。",
+          "德佐尔·梅罗克知道，南部林区深处的兀尔德恩惠地有一座石塔，里面封着克制妖雾的古老法术。可鸟人要是去了，等着他的是鬼哭队的长枪，所以此刻站在你身边的是鞑札。你刮掉苔藓，把手按在石头上，石中传出一个声音：先证明你自己。此刻，雾气正在林间聚拢，一个个影子从里头走了出来。“当心。”鞑札低声说，“小心，留神，当心。”"
+        ],
+        "defeat": [
+          "第一波你顶住了，第二波耗尽了你的气力。接着暴君穿雾而出，大地一歪，你听见自己喊了一声，不是咒文，只是一句“等等！”。那是你说的最后一句话。可虚无回声听见了，而且十分中意。“等等！”它用你的嗓音喊着，与此同时，破坏魔正拎着你的双腿往石塔上抡。“等等！等等！”苔藓一片片往下掉。",
+          "鞑札跑了。这不能怪他，他跑了，逃了，跑了。剩下的妖异开始试验你能不能当工具使。你身上似乎有什么东西跟那把锁正对得上，于是破坏魔拿你当锤子，一下下砸在封印上，每砸一下，符文就淡去一分。暴君坐在树桩上打着拍子。最后，石塔从头到脚裂成两半。那道专为你一个人刻下的法术化成了青烟，妖雾深吸一口，像闻到了一顿好饭。",
+          "他们把你留在原本是锁的地方，齐胸卡在裂缝里。回声没有走。它发现只要用这副嗓子一喊，就会有人过来。当天傍晚来了一个樵夫，第二天早上来了两个孩子。森林深处又响起一声“等等！”，绝望极了，也像极了你。鬼哭队的人面面相觑，那个声音，他们已经认得了。",
+          "从此以后，南部林区再没有人会因为一声呼救而回头。紫红瀑布边，三个被放逐的家伙围着火堆，摆了四副碗筷。那扇门又敞开了一掌宽，夜里从门缝中说话的东西，说起话来跟你一模一样。"
+        ],
+        "title": "等等！等等！",
+        "reason": "被一只妖异当锤子使，最后一声呼喊又被另一只偷了去"
+      }
+    }
+  },
+  {
+    "battles": [68],
+    "note": "Parley in the Sagolii (paladin quest) - Jenlyns Straightblade and his Sultansworn",
+    "text": {
+      "en": {
+        "background": [
+          "Jenlyns Straightblade is the youngest captain the Sultansworn have ever had, and the most honest. He inherited the post from Solkzagyl, the man who is said to have stolen the sacred sword Oathkeeper for the Monetarists and fled. To get it back, Jenlyns has offered the traitor a parley in the Sagolii Desert, south of Forgotten Springs, and has asked you to come along as someone he can trust. You were to travel separately and tell nobody.",
+          "You told nobody. You have arrived, and there is no Solkzagyl. There is only Jenlyns, standing in the glare with a handful of his own men, and he has already drawn his sword. Comrades have informed him, he says, that you are in the pay of the Monetarists. Comrades do not lie. You could explain it all in three sentences, but he is an upright man, and upright men hear only the first. “Confess,” he says. Behind him some of the Sultansworn are smiling, which would strike anyone as odd except their captain."
+        ],
+        "defeat": [
+          "He fences by the book, and he knows the book by heart. At every exchange he demands your confession, and when you get enough breath to deny it, he strikes again because you have lied. In the end you are kneeling in the sand without a weapon. He waits for an honorable word from you. You fall over sideways. He takes that for an evasion.",
+          "Since he is a just man, there must be a trial. It is held on the spot. You are propped against a saddle as the accused, a squire is appointed to your defense and has nothing to say, and Jenlyns reads out the charges until the sun stands low. Does the accused wish to speak? The wind moves your head, and it looks like a nod. So it is entered: guilty, by own admission. Your insignia are cut off, your shield is hung upside down around your neck, and each of the knights files past and turns his back to you, as the old rule prescribes. Two of them do it with a great deal of enjoyment.",
+          "They leave you seated there, upright, for the crows, with the verdict pinned to your collar. A merchant on the road to Forgotten Springs reads it, and by evening all Ul'dah knows that there was one more traitor. No one questions it. The captain of the Sultansworn has given his word.",
+          "He does not give it again. Half a malm farther on, the two who smiled fall back behind him, and a knife comes out from under a silver cloak. Solkzagyl, who had been hurrying through the dunes to warn you both, finds one honest man dead beside another. From that day the sultana is guarded by people whom the Monetarists have chosen for her."
+        ],
+        "title": "Guilty by Nodding",
+        "reason": "Tried as a traitor after you fell; the wind nodded your head for you"
+      },
+      "ja": {
+        "background": [
+          "秋水のジェンリンスは、銀冑団の総長としては史上もっとも若く、もっとも正直な男だ。先代はソルクザギル。砂蠍衆の共和派と通じ、聖剣を盗んで逃げたとされる騎士である。聖剣を取り戻すため、ジェンリンスはサゴリー砂漠、忘れられたオアシスの南で裏切り者と交渉する段取りをつけ、信頼できる者としてあなたに同行を求めた。目立たぬよう別々に向かい、誰にも話すな、と言い添えて。",
+          "誰にも話さなかった。着いてみると、ソルクザギルの姿はない。照り返しの中に立っているのは、数人の部下を連れたジェンリンスだけで、その剣はもう抜かれていた。お前は共和派に雇われていると、同志が教えてくれたのだという。同志は嘘をつかない。三言もあれば説明できる話だ。だが相手はまっすぐな男で、まっすぐな男は一言目までしか聞かない。「白状しろ」。その背後で、騎士の何人かが薄笑いを浮かべている。おかしいと思わないのは、総長ただひとりだった。"
+        ],
+        "defeat": [
+          "彼の剣は教本どおりで、しかも教本をすべて暗記している。一合ごとに白状しろと迫り、違うと言うだけの息をあなたが取り戻すたび、嘘をついたと言ってまた打ち込んだ。しまいにあなたは武器を失くし、砂に膝をついていた。彼は、誇りある一言を待った。あなたは横に倒れた。言い逃れと受け取られた。",
+          "公正な男だから、裁判はしなければならない。法廷はその場で開かれた。被告のあなたは鞍にもたせかけられ、従騎士が弁護人に任じられたが、言うべきことを思いつかない。罪状の朗読は、日が傾くまで続いた。被告に申し開きはあるか。風があなたの頭を揺らし、それは頷いたように見えた。記録にはこう残る。被告、罪を認む。徽章は切り取られ、盾は逆さに首から掛けられ、騎士たちはひとりずつ進み出て、古い作法のとおりにあなたへ背を向けた。そのうちふたりは、ずいぶん楽しそうだった。",
+          "判決文を襟に留められ、座らされたまま、あなたは烏に委ねられた。忘れられたオアシスへ向かう商人がそれを読み、日暮れにはウルダハじゅうが、裏切り者がもうひとりいたことを知っていた。疑う者はない。銀冑団の総長が、誓って言ったのだから。",
+          "彼が誓うのは、それが最後になった。半マルムほど進んだところで、笑っていたふたりがすっと後ろに下がり、銀の外套の下から短剣が出てくる。危険を知らせに砂丘を急いでいたソルクザギルが見つけたのは、正直者がひとりと、その先に、もうひとりだった。この日からナナモ女王陛下の身辺は、共和派の選んだ者たちが守っている。"
+        ],
+        "title": "頷いたので有罪",
+        "reason": "倒れたまま裏切り者として裁かれ、風に揺れた首が自白とされた"
+      },
+      "de": {
+        "background": [
+          "Jenlyns ist der jüngste Hauptmann, den die Palastwache je hatte, und der ehrlichste. Er hat das Amt von Solkzagyl übernommen, der die heilige Eidklinge für die Republikaner gestohlen haben soll und geflohen ist. Um sie zurückzubekommen, hat Jenlyns dem Verräter Verhandlungen in der Sagolii-Wüste angeboten, südlich der Vergessenen Oase, und dich gebeten mitzukommen, weil er dir vertraut. Ihr solltet getrennt reisen und mit niemandem darüber reden.",
+          "Du hast mit niemandem geredet. Du bist da, aber Solkzagyl ist es nicht. Da ist nur Jenlyns, der mit einer Handvoll seiner Leute in der Gluthitze steht, und er hat das Schwert bereits gezogen. Kameraden hätten ihm berichtet, sagt er, dass du im Sold der Republikaner stehst. Kameraden lügen nicht. In drei Sätzen ließe sich alles erklären, doch er ist ein aufrechter Mann, und aufrechte Männer hören nur den ersten. „Gestehe“, sagt er. Hinter ihm lächeln einige der Palastwachen, und jedem außer ihrem Hauptmann käme das seltsam vor."
+        ],
+        "defeat": [
+          "Er ficht nach dem Lehrbuch, und das Lehrbuch kann er auswendig. Bei jedem Schlagwechsel verlangt er dein Geständnis, und sobald du genug Luft hast, um es zu bestreiten, schlägt er wieder zu, weil du gelogen hast. Am Ende kniest du ohne Waffe im Sand. Er wartet auf ein ehrenhaftes Wort. Du kippst zur Seite. Das hält er für eine Ausflucht.",
+          "Da er ein gerechter Mann ist, muss es einen Prozess geben. Er findet auf der Stelle statt. Dich lehnt man als Beklagten an einen Sattel, ein Knappe wird zum Verteidiger ernannt und weiß nichts zu sagen, und Jenlyns verliest die Anklage, bis die Sonne tief steht. Wird dazu das Wort gewünscht? Der Wind bewegt deinen Kopf, und es sieht aus wie ein Nicken. So kommt es ins Protokoll: schuldig, laut eigenem Geständnis. Man schneidet dir die Abzeichen ab, hängt dir einen Schild verkehrt herum um den Hals, und die Ritter treten einzeln vor und kehren dir den Rücken zu, wie es die alte Regel verlangt. Zweien von ihnen macht es sichtlich Freude.",
+          "So lassen sie dich sitzen, aufrecht, für die Krähen, das Urteil am Kragen. Ein Händler auf dem Weg zur Oase liest es, und am Abend weiß ganz Ul'dah, dass es noch einen Verrat gab. Niemand zweifelt daran. Der Hauptmann der Palastwache hat sein Wort gegeben.",
+          "Er gibt es kein zweites Mal. Eine halbe Malme weiter lassen sich die beiden, die gelächelt haben, hinter ihn zurückfallen, und unter einem silbernen Umhang kommt ein Messer hervor. Solkzagyl, der durch die Dünen geeilt war, um euch beide zu warnen, findet erst einen ehrlichen Menschen und dann den zweiten. Seit diesem Tag wird die Sultana von Leuten bewacht, die ihr die Republikaner ausgesucht haben."
+        ],
+        "title": "Schuldig genickt",
+        "reason": "Als Verräter verurteilt, weil der Wind deinen Kopf nicken ließ"
+      },
+      "fr": {
+        "background": [
+          "Jenlyns est le plus jeune capitaine qu'aient jamais eu les Casques d'argent, et le plus honnête. Il tient sa charge de Solkzagyl, l'homme qui aurait volé l'Épée sacrée pour le compte des monétaristes avant de prendre la fuite. Afin de la récupérer, Jenlyns a proposé au traître une rencontre dans le désert de Sagolii, au sud de l'Oasis oubliée, et vous a demandé de venir, parce qu'il a confiance en vous. Vous deviez voyager séparément et n'en parler à personne.",
+          "Vous n'en avez parlé à personne. Vous voici au rendez-vous, mais de Solkzagyl, point. Il n'y a que Jenlyns, debout en plein soleil avec une poignée de ses hommes, et il a déjà tiré l'épée. Des camarades l'ont averti, dit-il, que vous êtes à la solde des monétaristes. Des camarades ne mentent pas. Trois phrases suffiraient à tout expliquer, mais c'est un homme droit, et les hommes droits n'écoutent que la première. « Avouez », dit-il. Derrière lui, quelques-uns des siens sourient, ce qui paraîtrait étrange à n'importe qui, sauf à leur capitaine."
+        ],
+        "defeat": [
+          "Il se bat selon le manuel, et le manuel, il le sait par cœur. À chaque échange, il exige vos aveux, et dès que vous avez assez de souffle pour nier, il frappe de nouveau, parce que vous avez menti. Vous finissez à genoux dans le sable, sans arme. Il attend de vous une parole d'honneur. Vous basculez sur le côté. Il y voit une dérobade.",
+          "Comme c'est un homme juste, il faut un procès. Il se tient sur-le-champ. On vous cale contre une selle au banc des accusés, un écuyer commis d'office à votre défense ne trouve rien à dire, et Jenlyns lit l'acte d'accusation jusqu'à ce que le soleil décline. L'accusation est-elle contestée ? Le vent remue votre tête, et l'on croirait un hochement. Cela est donc consigné : coupable, de son propre aveu. On découpe vos insignes, on vous pend un bouclier au cou, à l'envers, et les chevaliers s'avancent un à un pour vous tourner le dos, comme le veut l'ancienne règle. Deux d'entre eux y prennent un plaisir évident.",
+          "Ils vous laissent là, sur votre séant, pour les corbeaux, la sentence épinglée au col. Un marchand en route vers l'oasis la lit, et le soir même, tout Ul'dah sait qu'il y avait une trahison de plus. Personne n'en doute. Le capitaine des Casques d'argent a donné sa parole.",
+          "Il ne la donnera plus. Un demi-malm plus loin, les deux qui souriaient se laissent distancer, passent derrière lui, et un couteau sort de sous une cape argentée. Solkzagyl, qui accourait à travers les dunes pour vous prévenir tous deux, découvre un cœur honnête, puis un second. Depuis ce jour, la sultane est gardée par des gens que les monétaristes ont choisis pour elle."
+        ],
+        "title": "Coupable, dit le vent",
+        "reason": "Jenlyns vous juge pour trahison : le vent a hoché la tête à votre place"
+      },
+      "zh": {
+        "background": [
+          "秋水剑杰林斯是银胄团有史以来最年轻的总长，也是最正直的一位。他的前任是索尔克扎吉尔，据说此人勾结共和派，盗走圣剑后潜逃。为了讨回圣剑，杰林斯安排在撒沟厉沙漠、遗忘绿洲以南与叛徒谈判，并请你同行，因为他信得过你。你们说好分头前往，对谁都不提。",
+          "你对谁都没提。你到了，索尔克扎吉尔却不在。烈日底下只有杰林斯和他的几个部下，他的剑已经出鞘。他说，有同伴向他告发，你收了共和派的钱。同伴是不会撒谎的。这件事三句话就能解释清楚，可他为人太过耿直，而耿直的人只听得进第一句。“招认吧。”他说。在他身后，有几名骑士正在微笑。换了谁都会觉得蹊跷，唯独他们的总长没有察觉。"
+        ],
+        "defeat": [
+          "他的剑法完全照着教本来，而整本教本他倒背如流。每过一招，他就要你招认一次；你好不容易攒够了气说声不是，他便又一剑劈来，因为你撒了谎。到头来，你两手空空跪在沙子里。他等着你说一句有骨气的话。你往旁边一歪，倒了。在他看来，这是在逃避问题。",
+          "他是个公正的人，所以审判必不可少，当场开庭。你作为被告，被支在一副马鞍上；一名侍从骑士奉命替你辩护，却想不出一句可说的；杰林斯宣读罪状，一直念到日头偏西。被告可有话说？一阵风吹动了你的脑袋，看上去像是点了点头。于是记录在案：被告供认不讳。他们割下你的徽记，把一面盾牌倒挂在你脖子上，骑士们依照古老的规矩，一个个走上前来，转身用后背对着你。其中有两个，显然乐在其中。",
+          "他们让你就那么坐着，留给乌鸦，判决书别在领口。一个前往绿洲的商人读到了它，当天傍晚，整个乌尔达哈都知道又出了一名叛徒。没有人怀疑，毕竟银胄团总长都以名誉担保了。",
+          "这是他最后一次替人担保。走出半里地，那两个微笑的人渐渐落到他身后，银色披风底下抽出了一把匕首。索尔克扎吉尔正翻过沙丘赶来给你们两人报信，他先找到一个老实人，走了一段，又找到了另一个。从那天起，守在女王身边的，都是共和派替她挑选的人了。"
+        ],
+        "title": "点头即认罪",
+        "reason": "倒地之后被当成叛徒审判，风吹得你点了点头，罪名就此成立"
+      }
+    }
+  },
+  {
+    "battles": [97],
+    "note": "Once Upon a Time in Doma (ninja quest) - Karasu Redbeak at Fool Falls",
+    "text": {
+      "en": {
+        "background": [
+          "A waterfall is the proper place for a shinobi to find peace of mind, Oboro says, and since he does all things properly, he has led you up to Fool Falls in upper La Noscea. You have mastered a second pair of signs. You were to stand under the cold water until you no longer thought of anything.",
+          "Someone applauds. On a rock above the cascade sits a man in black with a red beak for a mask, his legs dangling. This is Karasu Redbeak, who grew up in the same village as Oboro, and who, as Oboro tells it, opened Doma to the Garleans and has the dead of that day on his conscience. He speaks of himself as “our hero.” He has put off two assassinations to be here, he complains, and nobody has so much as brought tea. But he would like to see the dim one's new pupil. Shadows in imperial black step out from behind the water. The first lesson, he calls down merrily, begins now."
+        ],
+        "defeat": [
+          "He gives you marks as he goes along. “Stance: four out of ten! Oh, behind you. Three!” You strike at him, and he is sitting on the rock again. You strike at the rock, and he is on your shoulders with his hands over your eyes, asking who it is. At some point he yawns. “Dear me, the bell.” A kick sends you under the falls, the water does the rest, and Oboro lies unconscious among the stones with a feather behind his ear.",
+          "The imperial shadows would like to kill you and be back for supper. Karasu will not hear of it. One does not throw away homework, one hands it back. He has you fished out, dried off, and sat against a tree with a book on your knees, and then he corrects you in red ink. The mistakes are circled. There are a good many circles. On your forehead he writes the mark, underlines it twice, and draws a small unhappy bird beside it.",
+          "It is a three-day walk to the docks, and he has you carried the whole way through every village by the shadows, on a school bench, with a pointed cap on your head. At each well he halts and lectures on the Doman educational system. Children are allowed to ask questions. “Will it get better?” asks one. Karasu tilts his head and looks at you for a long time. “No,” he says with something like regret.",
+          "He sets the bench down in front of the storehouse and knocks politely. When Tsubame opens, there is nobody there but you. On your lap lies a letter to Oboro: this one will not do, please send better. Oboro burns it, and with it his hope of surprising the traitor. Karasu will now be rid of the two in his own good time, and behind him someone who has no face anymore is already drawing up the next list."
+        ],
+        "title": "See Me After Class",
+        "reason": "Karasu marked you in red ink and paraded you from village to village"
+      },
+      "ja": {
+        "background": [
+          "忍びが心を静めるなら滝に限る、とオボロは言う。何ごとも作法どおりの男だから、彼はあなたを高地ラノシアの愚か者の滝まで連れてきた。ふたつ目の印はもう身についた。あとは冷たい水に打たれ、何も考えなくなるまで立っていればいい、はずだった。",
+          "誰かが拍手をしている。滝の上の岩に、紅い嘴の面をつけた黒装束の男が腰かけ、足をぶらぶらさせていた。紅嘴のカラス。オボロと同じ里で育ち、オボロの話では、ドマを帝国に売り渡し、あの日の死者すべてに責めを負う男だ。己のことを「我らが主役」と呼ぶ。暗殺をふたつも先延ばしにして来てやったのに、茶の一杯も出ないのかと嘆いてみせた。だが、オボロの新しい弟子とやらは見ておきたい。滝の裏から、帝国の黒をまとった影たちが滑り出る。一時間目を始めまーす、と楽しげな声が降ってきた。"
+        ],
+        "defeat": [
+          "彼は戦いながら点をつけた。「構え、十点満点で四点！　あっ、後ろ。じゃあ三点！」斬りかかれば、もう岩の上に座っている。岩へ斬りかかれば、肩車の格好であなたに乗り、両手で目隠しをして、だーれだ、と訊いてくる。そのうち、あくびをした。「おやおや、終わりの鐘だ」。蹴り一発で滝つぼへ落とされ、残りは水がやってくれた。オボロは耳に黒い羽を挿されて、石の間で気を失っている。",
+          "帝国の影たちは、さっさと殺して夕飯までに帰りたがった。カラスは聞き入れない。宿題は捨てるものではなく、返すものだ。あなたは引き上げられ、拭かれ、膝に帳面を載せて木にもたせかけられた。それから、赤い墨で添削が始まる。間違いには丸がつく。丸は、ずいぶんな数になった。最後に額へ点数を書き込み、下に線を二本引き、隣にしょんぼりした小鳥を描き添えた。",
+          "船着場までは歩いて三日。その間じゅう、あなたは三角帽子をかぶせられ、寺子屋の長椅子に座ったまま、影たちに担がれて村という村を回った。井戸のあるところで必ず止まり、カラスがドマの教育制度について一席ぶつ。子供の質問も受け付けた。「この人、これからうまくなる？」カラスは首を傾げ、長いことあなたを見つめた。「ならないね」。その声には、惜しむような響きさえあった。",
+          "長椅子は平屋の前に下ろされ、戸が行儀よく叩かれた。ツバメが開けると、いたのはあなただけだった。膝の上にオボロ宛ての文がある。この子では話にならない、もっとましなのを頼む。オボロはそれを焼いた。裏切り者の意表を突くという望みも、一緒に燃えた。カラスは気が向いたときに、ふたりを片づけるだろう。その背後では、もう顔を持たない誰かが、次の名簿を書き始めている。"
+        ],
+        "title": "赤点につき居残り",
+        "reason": "カラスに赤い墨で添削され、三角帽子で村々を引き回された"
+      },
+      "de": {
+        "background": [
+          "Für einen Shinobi sei ein Wasserfall der rechte Ort, um zur Ruhe zu kommen, sagt Oboro, und weil er alles so macht, wie es sich gehört, hat er dich zum Narrenfall im oberen La Noscea geführt. Das zweite Paar Zeichen beherrschst du bereits. Du solltest dich nur noch unter das kalte Wasser stellen, bis du an gar nichts mehr denkst.",
+          "Da klatscht jemand Beifall. Auf einem Felsen über dem Wasser sitzt ein Mann in Schwarz, einen roten Schnabel als Maske vor dem Gesicht, und lässt die Beine baumeln. Karasu Rotschnabel ist im selben Dorf aufgewachsen wie Oboro, und wenn es nach Oboro geht, hat er Doma an die Garlear verraten und die Toten jenes Tages auf dem Gewissen. Von sich selbst spricht er als „unser Held“. Zwei Meuchelmorde habe er verschoben, klagt er, und nicht einmal Tee stehe bereit. Aber den neuen Schützling des lieben Oboro wolle er doch gesehen haben. Hinter dem Wasser treten Schatten in kaiserlichem Schwarz hervor. Die erste Stunde, ruft er vergnügt herunter, beginnt jetzt."
+        ],
+        "defeat": [
+          "Er benotet dich im Laufen. „Haltung: vier von zehn! Oh, hinter dir. Drei!“ Du schlägst nach ihm, und er sitzt wieder auf dem Felsen. Du schlägst nach dem Felsen, und er hockt dir auf den Schultern, hält dir die Augen zu und fragt, wer da sei. Irgendwann gähnt er. „Ach herrje, es klingelt.“ Ein Tritt befördert dich unter den Wasserfall, den Rest erledigt das Wasser, und Oboro liegt bewusstlos zwischen den Steinen, eine Feder hinterm Ohr.",
+          "Die kaiserlichen Schatten würden dich gern umbringen und zum Abendessen zurück sein. Davon will Karasu nichts hören. Hausaufgaben wirft man nicht weg, man gibt sie zurück. Er lässt dich herausfischen, abtrocknen und mit einem Heft auf den Knien an einen Baum setzen, und dann korrigiert er dich mit roter Tusche. Fehler werden eingekreist. Es werden viele Kreise. Auf deine Stirn schreibt er die Note, unterstreicht sie doppelt und malt ein trauriges Vögelchen daneben.",
+          "Bis zu den Docks sind es drei Tage zu Fuß, und die ganze Strecke lässt er dich von den Schatten auf einer Schulbank durch jedes Dorf tragen, eine spitze Mütze auf dem Kopf. An jedem Brunnen hält er an und spricht über das domanische Bildungswesen. Kinder dürfen Fragen stellen. „Wird das noch besser?“, will eines wissen. Karasu legt den Kopf schief und betrachtet dich lange. „Nein“, sagt er, und es klingt beinahe bedauernd.",
+          "Vor dem Bootshaus setzt er die Bank ab und klopft höflich an. Als Tsubame öffnet, ist außer dir niemand da. Auf deinem Schoß liegt ein Brief an Oboro: Das hier genügt leider nicht, bitte etwas Besseres schicken. Oboro verbrennt ihn und mit ihm die Hoffnung, den Verräter je zu überraschen. Karasu wird die beiden beseitigen, wann immer es ihm passt, und hinter ihm schreibt jemand, der kein Gesicht mehr hat, schon die nächste Liste."
+        ],
+        "title": "Nachsitzen",
+        "reason": "Karasu korrigierte dich mit roter Tusche und zeigte dich in jedem Dorf vor"
+      },
+      "fr": {
+        "background": [
+          "Pour un shinobi, rien ne vaut une cascade quand il s'agit d'apaiser son esprit, dit Oboro, et comme il fait toujours les choses dans les règles, il vous a conduit aux Cascades des Idiots, en Haute-Noscea. Vous maîtrisez déjà la deuxième série de signes. Il ne restait qu'à se tenir sous l'eau froide jusqu'à ne plus penser à rien.",
+          "Quelqu'un applaudit. Sur un rocher au-dessus de la chute est assis un homme en noir, un bec rouge en guise de masque, les jambes ballantes. Karasu le bec pourpre a grandi dans le même village qu'Oboro et, à en croire celui-ci, il a livré Doma aux Garlemaldais et porte sur la conscience tous les morts de ce jour-là. Il parle de lui-même en disant « notre héros ». Il a repoussé deux assassinats pour venir, se plaint-il, et personne n'a seulement préparé le thé. Mais il tenait à voir la nouvelle recrue de ce cher Oboro. De derrière le rideau d'eau sortent des ombres vêtues du noir impérial. La première leçon, lance-t-il gaiement, commence maintenant."
+        ],
+        "defeat": [
+          "Il vous note au fur et à mesure. « Posture : quatre sur dix ! Oh, derrière vous. Trois ! » Vous frappez, il est de nouveau assis sur son rocher. Vous frappez le rocher, il est juché sur vos épaules, les mains sur vos yeux, et demande qui c'est. Au bout d'un moment, il bâille. « Mon Dieu, la cloche. » D'un coup de pied, il vous expédie sous la cascade, l'eau se charge du reste, et Oboro gît sans connaissance entre les pierres, une plume derrière l'oreille.",
+          "Les ombres impériales aimeraient vous tuer et rentrer pour le souper. Karasu ne veut pas en entendre parler. Un devoir, cela ne se jette pas, cela se rend. Il vous fait repêcher, sécher, asseoir contre un arbre avec un cahier sur les genoux, puis il vous corrige à l'encre rouge. Chaque faute est entourée. Il y a beaucoup de ronds. Sur votre front, il inscrit la note, la souligne deux fois et dessine à côté un petit oiseau tout triste.",
+          "Il y a trois jours de marche jusqu'aux quais, et pendant tout ce trajet, il vous fait porter par les ombres de village en village, sur un banc d'école, un bonnet pointu sur la tête. À chaque puits, il s'arrête et disserte sur l'enseignement à Doma. Les enfants ont le droit de poser des questions. « Ça va s'améliorer ? » demande l'un d'eux. Karasu penche la tête et vous contemple longuement. « Non », dit-il, presque à regret.",
+          "Devant l'entrepôt, il dépose le banc et frappe poliment. Quand Tsubame ouvre, il n'y a plus que vous. Sur vos genoux, une lettre pour Oboro : cet exemplaire ne convient pas, prière d'en envoyer un meilleur. Oboro la brûle, et avec elle l'espoir de surprendre un jour le traître. Karasu les éliminera tous deux quand l'envie lui en prendra, et derrière lui, quelqu'un qui n'a plus de visage rédige déjà la liste suivante."
+        ],
+        "title": "Au coin !",
+        "reason": "Karasu vous corrige à l'encre rouge et vous montre de village en village"
+      },
+      "zh": {
+        "background": [
+          "胧说，忍者要静心，最合适的地方就是瀑布。他这个人凡事都照规矩来，所以把你带到了拉诺西亚高地的愚者瀑布。第二组结印你已经学会了，剩下的就是站到冷水底下，一直站到脑子里什么都不想为止。",
+          "有人鼓起掌来。瀑布上方的岩石上坐着一个黑衣男子，戴着红嘴面具，两条腿晃来晃去。红嘴之鸦，他和胧在同一个村子里长大；按胧的说法，正是他把多玛出卖给了帝国，那天死去的人全都要算在他头上。他称呼自己为“咱们的大主角”，抱怨说为了走这一趟推掉了两桩暗杀，结果连杯茶都没人泡。不过嘛，胧新收的小徒弟，他还是很想见识见识的。身披帝国黑衣的影子从水帘后面鱼贯而出。他兴高采烈地朝下面喊：第一课，现在开始！"
+        ],
+        "defeat": [
+          "他边打边给你打分。“架势，满分十分，给四分！哎呀，看后面。那就三分！”你朝他砍过去，他已经坐回了石头上；你朝石头砍过去，他却骑在你肩上，双手捂住你的眼睛，问你猜猜他是谁。后来他打了个哈欠：“哎哟，下课铃响了。”一脚把你踹到瀑布底下，剩下的事交给了水。胧昏倒在乱石之间，耳朵后头别着一根黑羽毛。",
+          "帝国的影子们只想赶紧杀了你，好回去吃晚饭。鸦坚决不答应。作业是不能扔的，批完了得发回去。他叫人把你捞上来，擦干，靠着树摆好，膝上搁一本练习册，然后用红墨水开始批改。错的地方画圈，圈画了很多很多。最后他在你额头上写下分数，底下划了两道杠，旁边还添了一只垂头丧气的小鸟。",
+          "从这里走到码头要三天。这一路上，你头戴尖纸帽，坐在一条学堂的长凳上，由影子们抬着走村串镇。每逢水井他必定停下，就多玛的教育制度发表一通演讲，还允许小朋友提问。“这个人以后会变厉害吗？”有个孩子问。鸦歪着头，端详了你好久。“不会了。”他说，语气里竟有几分惋惜。",
+          "长凳在小屋门前放下，他彬彬有礼地敲了敲门。燕打开门，外面只剩下你一个。你膝上放着给胧的一封信：这个不行，请换个好点的送来。胧烧了那封信，连同出其不意拿下叛徒的希望一起烧了。往后鸦什么时候高兴，就什么时候来收拾他们俩。而在鸦的身后，某个早已没有了面孔的人，正在拟下一份名单。"
+        ],
+        "title": "不及格，留堂",
+        "reason": "被鸦用红墨水批改了一通，戴着尖纸帽抬去各村示众"
+      }
+    }
+  },
+  {
+    "battles": [81],
+    "note": "Austerities of Wind (summoner quest) - Garuda-Egi at the Floating City of Nym",
+    "text": {
+      "en": {
+        "background": [
+          "Fire walks at your heel, and stone. For the third rite Y'mhitra has chosen a place where there is nothing but wind: the Floating City of Nym in outer La Noscea, whose towers have been hanging over the abyss since a war that ended fifteen centuries ago. One must not look down here. One must not drop anything either.",
+          "There is a reason for her haste. The dark mage who attacked you has a name by now, Tristan, and she suspects that he will not be content with threats the next time. With a third egi you might be a match for him. So you stand on a tilted slab of marble with the sky on all sides, and let go of every firm thought, until the aether in you blows this way and that. First your hair lifts, then your sleeves, and then somebody laughs, high up and very close. Garuda-Egi has her original's wings and her original's temper. Feathers sharp as glass come down with the rain. Y'mhitra ties herself to a column."
+        ],
+        "defeat": [
+          "She does not touch you, for that she is much too proud. She only breathes in, and the ground is gone. You go up past the towers like a page torn from a book, turn over, see the sea where the sky should be, and bounce off a balcony on which no one has stood for fifteen hundred years. When you go limp she becomes more attentive. Things that struggle fly badly. You fly beautifully now.",
+          "She arranges you. The topmost spire of Nym has a spike that once carried a vane, and there she hooks you by the belt, balances you, gives you a push, and finds that you turn well. Head: north. Boots: south. With each change of weather you swing around, one arm stretched out, and creak a little. She does this for hours on end, makes it blow from the east, makes it blow from the west, and shrieks with delight whenever you point correctly.",
+          "Below in the bay the fishermen soon learn to use you. When your head is toward the cliffs they stay in port. When you spin, they pray. “Reliable,” says one of them, squinting. “More than you could say of it before.” It takes Y'mhitra two days to untie her own knots. She calls up to you for a while. You turn your back on her, since the wind has shifted.",
+          "Tristan comes before the week is out. He takes the two crystals that she was carrying for you, and has only to look up for an explanation. The primals keep their thrones, the summoner keeps his madness, and on the floating city a gale now blows that never lies down. Kobolds and pirates alike set their clocks by how fast you go around."
+        ],
+        "title": "The Weathercock of Nym",
+        "reason": "Garuda-Egi hung you on a spire, where you show which way the wind blows"
+      },
+      "ja": {
+        "background": [
+          "炎はもう足元に従え、岩もそうだ。三つ目の儀式のために、ヤ・ミトラは風のほか何もない場所を選んだ。外地ラノシアのニーム浮遊遺跡。千五百年前に終わった戦からこのかた、塔という塔が奈落の上に浮いたままの都である。ここでは下を見てはならない。物を落としてもならない。",
+          "急ぐのには理由があった。あなたたちを襲った黒い魔道士には、いまや名前がある。トリスタン。次は脅しだけでは済むまい、と彼女は見ている。三体目のエギを得れば、渡り合えるかもしれない。だからあなたは、四方を空に囲まれた傾いた大理石の上に立ち、確かな考えをひとつずつ手放していく。やがて体のエーテルがあちらへこちらへと吹き始めた。まず髪が浮き、次に袖が浮き、それから誰かが笑った。高いところで、けれどすぐ耳元で。ガルーダ・エギは、翼も気性も本物譲りだった。硝子のような羽根が雨に混じって降ってくる。ヤ・ミトラは、自分の体を柱に縛りつけた。"
+        ],
+        "defeat": [
+          "手は触れない。それには気位が高すぎるのだ。ただ息を吸い込んだだけで、足元が消えた。あなたは破り取られた頁のように塔の脇を舞い上がり、裏返り、空があるはずのところに海を見て、千五百年誰も立ったことのない露台に当たって跳ね返った。力が抜けると、彼女は少し熱心になった。もがくものは飛び方が下手だ。いまのあなたは、実に美しく飛ぶ。",
+          "気に入ったので、飾ることにした。ニームでいちばん高い尖塔には、かつて風見を支えていた心棒が残っている。そこにあなたの帯を引っかけ、釣り合いを取り、ひと押しすると、よく回った。頭が北、靴が南。風向きが変わるたび、片腕を伸ばしたままぐるりと向きを変え、きい、と鳴る。彼女は何時間もそれで遊んだ。東から吹かせ、西から吹かせ、あなたが正しく指すたびに、甲高い歓声を上げた。",
+          "眼下の湾の漁師たちは、じきにあなたの使い方を覚えた。頭が崖を向いたら舟を出さない。回り始めたら祈る。「当たるな」と、ひとりが目を細めて言う。「前はさっぱりだったのにな」。ヤ・ミトラが自分の結び目をほどくのに二日かかった。しばらく下からあなたを呼んでいたが、あなたは背中を向けた。風が変わったのだ。",
+          "その週のうちにトリスタンが来た。彼女があなたの代わりに持っていたふたつの結晶を取り上げ、事情を知るには上を見るだけで足りた。蛮神たちは玉座にとどまり、召喚士は狂気にとどまり、浮遊遺跡には、決して凪ぐことのない嵐が吹いている。コボルド族も海賊も、あなたの回る速さを見てその日の予定を決めている。"
+        ],
+        "title": "ニームの風見鶏",
+        "reason": "ガルーダ・エギに尖塔へ引っかけられ、風向きを示すものになった"
+      },
+      "de": {
+        "background": [
+          "Feuer folgt dir bereits auf dem Fuß, und Stein. Für das dritte Ritual hat Y'mhitra einen Ort gewählt, an dem es nichts gibt als Wind: die Schwebende Stadt Nym im äußeren La Noscea, deren Türme seit einem Krieg vor fünfzehnhundert Jahren über dem Abgrund hängen. Man darf hier nicht nach unten sehen. Man darf auch nichts fallen lassen.",
+          "Ihre Eile hat einen Grund. Der dunkle Magier, der euch überfallen hat, besitzt inzwischen einen Namen, Tristan, und beim nächsten Mal wird er es wohl nicht bei Drohungen belassen. Mit einem dritten Egi könntest du ihm gewachsen sein. Also stehst du auf einer schiefen Marmorplatte, Himmel auf allen Seiten, und lässt jeden festen Gedanken los, bis der Äther in dir hierhin und dorthin weht. Erst hebt sich dein Haar, dann heben sich deine Ärmel, und dann lacht jemand, hoch oben und ganz nah. Garuda-Egi hat die Flügel ihres Vorbilds und auch dessen Gemüt. Mit dem Regen kommen Federn herab, scharf wie Glas. Y'mhitra bindet sich an einer Säule fest."
+        ],
+        "defeat": [
+          "Anfassen tut sie dich nicht, dafür ist sie viel zu stolz. Sie holt nur Luft, und der Boden ist weg. Wie eine herausgerissene Buchseite wirbelst du an den Türmen vorbei nach oben, drehst dich, siehst das Meer, wo der Himmel sein sollte, und prallst von einem Balkon ab, auf dem seit fünfzehnhundert Jahren niemand gestanden hat. Als du erschlaffst, wird sie aufmerksamer. Was zappelt, fliegt schlecht. Jetzt fliegst du wunderschön.",
+          "Sie möchte dich behalten. Auf der höchsten Turmspitze von Nym ragt ein Dorn auf, der einst eine Wetterfahne trug. Dort hakt sie dich am Gürtel ein, balanciert dich aus, gibt dir einen Schubs und stellt fest, dass du dich gut drehst. Kopf: Norden. Stiefel: Süden. Bei jedem Wetterwechsel schwenkst du herum, einen Arm ausgestreckt, und quietschst ein wenig. Stundenlang treibt sie das, lässt es von Osten wehen, lässt es von Westen wehen, und kreischt vor Entzücken, wenn du richtig zeigst.",
+          "Unten in der Bucht lernen die Fischer bald, dich abzulesen. Weist dein Kopf zu den Klippen, bleiben sie im Hafen. Kreiselst du, beten sie. „Zuverlässig“, sagt einer und kneift die Augen zusammen. „War ja vorher nicht so.“ Y'mhitra braucht zwei Tage, um ihre eigenen Knoten zu lösen. Sie ruft eine Weile zu dir hinauf. Du kehrst ihr den Rücken zu, denn der Wind hat gedreht.",
+          "Noch in derselben Woche kommt Tristan. Er nimmt ihr die zwei Kristalle ab, die sie für dich verwahrt hat, und um zu erfahren, was geschehen ist, muss er nur nach oben sehen. Die Primae behalten ihre Throne, er behält seinen Wahnsinn, und um die Schwebende Stadt weht ein Sturm, der sich nicht mehr legt. Kobolde und Piraten richten gleichermaßen ihren Tag danach ein, wie schnell du dich drehst."
+        ],
+        "title": "Wetterfahne von Nym",
+        "reason": "Garuda-Egi hängte dich auf eine Turmspitze, wo du den Wind anzeigst"
+      },
+      "fr": {
+        "background": [
+          "Le feu marche déjà sur vos talons, et la pierre aussi. Pour le troisième rite, Y'mhitra a choisi un lieu où il n'y a que du vent : la Cité flottante de Nym, en Noscea extérieure, dont les tours pendent au-dessus du vide depuis une guerre achevée voilà quinze siècles. Ici, il ne faut pas regarder en bas. Il ne faut rien laisser tomber non plus.",
+          "Sa hâte a une raison. Le mage noir qui vous a attaqués a désormais un nom, Tristan, et elle soupçonne que, la prochaine fois, il ne s'en tiendra pas aux menaces. Avec un troisième egi, vous pourriez lui tenir tête. Vous voilà donc sur une dalle de marbre penchée, du ciel de tous les côtés, à lâcher une à une toutes vos pensées solides, jusqu'à ce que l'éther en vous souffle de-ci, de-là. D'abord vos cheveux se soulèvent, puis vos manches, puis quelqu'un rit, très haut et tout près. Garuda-Egi a les ailes de son modèle, et son caractère. Des plumes tranchantes comme du verre tombent avec la pluie. Y'mhitra s'attache à une colonne."
+        ],
+        "defeat": [
+          "Vous toucher ? Elle est bien trop fière pour cela. Elle inspire seulement, et le sol n'est plus là. Vous montez le long des tours comme une page arrachée, vous vous retournez, vous voyez la mer à la place du ciel et rebondissez sur un balcon où nul n'a mis le pied depuis quinze cents ans. Quand votre corps se relâche, elle se fait plus attentive. Ce qui se débat vole mal. À présent, vous volez à merveille.",
+          "Elle décide de vous garder. Au sommet de la plus haute flèche de Nym se dresse une tige qui portait autrefois une girouette. Elle vous y accroche par la ceinture, vous équilibre, vous donne une poussée et constate que vous tournez bien. La tête au nord, les bottes au sud. À chaque saute de vent, vous pivotez, un bras tendu, avec un léger grincement. Elle y passe des heures, fait souffler de l'est, fait souffler de l'ouest, et pousse des cris de ravissement chaque fois que vous indiquez la bonne direction.",
+          "En bas, dans la baie, les pêcheurs apprennent vite à vous lire. Votre tête pointe vers la falaise, ils restent au port. Vous tournoyez, ils prient. « Fiable, dit l'un d'eux en plissant les yeux. On n'aurait pas dit ça avant. » Y'mhitra met deux jours à défaire ses propres nœuds. Elle vous appelle un moment. Vous lui tournez le dos : le vent a changé.",
+          "Tristan arrive avant la fin de la semaine. Il prend les deux cristaux qu'elle gardait pour vous et, en guise d'explication, n'a qu'à lever les yeux. Les Primordiaux conservent leurs trônes, l'invocateur sa folie, et sur la cité flottante souffle désormais une tempête qui ne se couche jamais. Kobolds et pirates règlent également leur journée sur la vitesse à laquelle vous tournez."
+        ],
+        "title": "La girouette de Nym",
+        "reason": "Garuda-Egi vous accroche à une flèche, où vous indiquez le vent"
+      },
+      "zh": {
+        "background": [
+          "火已经跟在你脚边，石头也是。第三场仪式，雅·蜜特拉选了一个除了风什么都没有的地方：拉诺西亚外地的尼姆浮游遗迹。自从一千五百年前那场战争结束，这座城的塔楼便一直悬在深渊上空。在这里不能往下看，也不能失手掉东西。",
+          "她这么着急是有缘故的。上回袭击你们的黑衣魔法师如今有了名字，叫特里斯坦。她估计，下一次他恐怕不会只是嘴上威胁了。要是有了第三只蛮神之灵，你或许能跟他较量一番。于是你站在一块倾斜的大理石板上，四面都是天空，把脑子里一切稳当的念头逐个松开，直到体内的以太开始东吹西荡。先是头发飘起来，然后是袖子，接着有人笑了，声音高高在上，却又近在耳边。迦楼罗之灵的翅膀跟本尊一样，脾气也跟本尊一样。玻璃般锋利的羽毛夹着雨点落下来。雅·蜜特拉把自己绑在了一根柱子上。"
+        ],
+        "defeat": [
+          "她没有碰你，她太高傲了，不屑于碰。她只是吸了一口气，地面就没了。你像一张撕下来的书页，贴着塔楼打着旋往上飞，翻了个身，在本该是天空的地方看见了大海，又撞上一座一千五百年没人站过的阳台，弹了出去。等你浑身软下来，她反倒来了兴致。会挣扎的东西飞得难看，你现在飞得漂亮极了。",
+          "她决定把你留下。尼姆最高的塔尖上有一根铁轴，从前是安风标用的。她勾住你的腰带把你挂上去，摆平衡，轻轻一推，发现你转得很顺溜。头朝北，靴朝南。风向一变，你就伸着一条胳膊慢悠悠地转过去，嘎吱响一声。她这样玩了好几个钟头，一会儿叫风从东边吹，一会儿叫风从西边吹，每次你指对了方向，她就高兴得尖叫。",
+          "下面海湾里的渔夫很快就学会了看你。你的头冲着悬崖，他们就不出海；你滴溜溜打转，他们就祈祷。“挺准的。”一个渔夫眯着眼说，“以前可没见这么靠得住。”雅·蜜特拉花了两天才解开自己打的绳结。她在底下喊了你好一阵，你却把后背转了过去，因为风向变了。",
+          "那一周还没过完，特里斯坦就来了。他拿走了她替你保管的两颗结晶，至于这里发生过什么，他抬头看一眼便明白了。蛮神们继续坐在宝座上，召唤师继续沉在疯狂里，而浮游遗迹从此刮着一场永不停歇的大风。地灵族也好，海盗也好，每天出门前都要先看看你转得有多快。"
+        ],
+        "title": "尼姆的风向标",
+        "reason": "迦楼罗之灵把你挂上塔尖，从此专门替人指示风向"
+      }
+    }
+  },
+  {
+    "battles": [69],
+    "note": "Keeping the Oath (paladin quest) - Death's Embrace master at Snowcloak",
+    "text": {
+      "en": {
+        "background": [
+          "For years the Monetarists have used the Sultansworn as one uses a guard dog that has learned to bark at the wrong people. Captain Jenlyns has understood that at last, and he has understood too that they will now have him killed. He has chosen the place himself: Snowcloak in Coerthas, a wall of ice at the end of the world, where nobody else can come to harm. He told you goodbye and forbade you to follow.",
+          "Solkzagyl, the old captain, has followed all the same, and so have you. The three of you have fought your way through the first wave of voidsent, back to back, and for a moment it was almost merry. But voidsent do not come by themselves. Someone has called them, someone is taking notes. Up there on the ice a grimoire hangs open in the air, glowing, and behind it a hooded man folds his hands. It is the master of Death's Embrace, whose people are paid by the head. “How disappointing,” he says. He had hoped to be finished by noon."
+        ],
+        "defeat": [
+          "The first needle you do not even feel. It sits in the gap below your shoulder, hardly longer than a thorn, and you go on fighting for another eleven breaths because nobody has told you. Then your knees fold. You see Jenlyns fall, and Solkzagyl bending over him with his shield raised, for precisely as long as it takes to count three men off a list. The master closes the grimoire. Never has he worked with so little noise.",
+          "Death's Embrace is a business with rules. You are laid out on the ice beside the other two, and an assassin goes from one to the next with a form. Two of you were ordered. You were not. “Surplus,” notes the executioner, and they talk it over over their heads: no contract, no fee; on the other hand, one cannot leave a thing like that lying around. In the end the master decides to send you along at no charge, as a courtesy to a valued customer.",
+          "Wrapped in oilcloth and tied with a neat bow, you ride to Ul'dah among the winter cabbages. Delivery is made during dinner. The gentlemen of the cabal put down their forks, count two, find a third, and are charmed. They have your armor polished for the staircase. Someone uses you, still tied up, to keep the dining room door from slamming, and the guests step over you with their glasses in hand, for there is a great deal to celebrate.",
+          "The next captain of the Sultansworn is chosen between the cheese and the pears. He is young and pliant and swears on a sword that has long been sold. In the palace a small sultana asks after Jenlyns, and is told that he has gone on a long journey."
+        ],
+        "title": "Complimentary Extra",
+        "reason": "Nobody had ordered your death, so the assassins threw it in for free"
+      },
+      "ja": {
+        "background": [
+          "共和派は何年もの間、銀冑団を、吠える相手を間違えるよう仕込んだ番犬として使ってきた。総長ジェンリンスはようやくそれを悟り、同時に、次は自分が消されることも悟った。場所は自分で選んだ。クルザスのスノークローク大氷壁。誰も巻き添えにせずに済む、世界の果てのような氷の壁である。彼はあなたに別れを告げ、ついて来るなと命じた。",
+          "先代総長のソルクザギルは、それでもついて行った。あなたもだ。三人は背中を合わせて妖異の第一波を切り抜け、ほんのひととき、ほとんど愉快でさえあった。だが妖異はひとりでには湧かない。喚び出した者がいて、どこかで見物している。見上げれば氷の上に、一冊の魔書が開いたまま浮かび、妖しく光っていた。その後ろで、頭巾の男が両手を組む。毒尾のアサシンマスター。人の首に値をつける、隠れた殺し屋どもの頭だ。「拍子抜けだな」と男は言った。昼までには片づくと思っていたのだ。"
+        ],
+        "defeat": [
+          "一本目の針には気づきもしなかった。肩当ての隙間に刺さった、棘ほどの長さのもの。誰も教えてくれないので、あなたはそれから十一度息をする間、戦い続けた。それから膝が畳まれる。ジェンリンスが倒れ、盾を掲げたソルクザギルがその上に覆いかぶさるのが見えた。名簿から三人の名を消すのにかかる、ちょうどそれだけの時間。マスターは魔書を閉じた。これほど静かな仕事は初めてだった。",
+          "毒尾には商いの決まりがある。あなたはほかのふたりと並べて氷の上に寝かされ、暗殺者が書きつけを手に順に見て回った。注文は、ふたり分。あなたの分はない。「余りが出ました」と惨殺者が書き込み、頭越しに相談が始まる。契約がなければ代金はもらえない。かといって、こんなものを置いて帰るわけにもいかない。結局マスターは、お得意様への心づけとして、無料でつけることに決めた。",
+          "油紙に包まれ、きれいに紐を掛けられて、あなたは冬キャベツに混じってウルダハへ運ばれた。届いたのは晩餐の最中である。共和派のお歴々は肉叉を置き、二つ数え、三つ目を見つけて、たいそう喜んだ。鎧は磨かれて階段の飾りになった。包みのままのあなたは、食堂の扉がばたんと閉まらないよう、足元に据えられる。祝うことの多い夜だった。客たちは杯を手に、あなたをまたいで行き来した。",
+          "次の銀冑団総長は、乾酪と梨の間に決まった。若くて物分かりがよく、とうに売り払われた剣にかけて誓いを立てた。王宮では小さな女王がジェンリンスはどこかと尋ね、長い旅に出ましたと告げられていた。"
+        ],
+        "title": "粗品進呈",
+        "reason": "注文になかったので、暗殺者たちに無料のおまけとして届けられた"
+      },
+      "de": {
+        "background": [
+          "Jahrelang haben die Republikaner die Palastwache benutzt wie einen Wachhund, der gelernt hat, die Falschen anzubellen. Hauptmann Jenlyns hat das endlich begriffen, und er hat auch begriffen, dass sie ihn jetzt umbringen lassen. Den Ort hat er selbst gewählt: Schneekleid in Coerthas, eine Wand aus Eis am Ende der Welt, wo sonst niemand zu Schaden kommt. Er hat sich von dir verabschiedet und dir verboten, ihm zu folgen.",
+          "Solkzagyl, der alte Hauptmann, ist ihm trotzdem gefolgt, und du auch. Rücken an Rücken habt ihr euch zu dritt durch die erste Welle der Nichtsgesandten geschlagen, und für einen Augenblick war es beinahe eine Freude. Doch Nichtsgesandte kommen nicht von allein. Jemand hat sie gerufen, und jemand sieht zu. Oben auf dem Eis schwebt ein aufgeschlagenes Grimoire und glüht, und dahinter faltet ein Mann mit Kapuze die Hände. Es ist der Meister des Skorpionstachels, dessen Leute nach Köpfen bezahlt werden. „Wie enttäuschend“, sagt er. Er hatte gehofft, bis Mittag fertig zu sein."
+        ],
+        "defeat": [
+          "Die erste Nadel spürst du nicht einmal. Sie steckt in der Lücke unter deiner Schulter, kaum länger als ein Dorn, und du kämpfst noch elf Atemzüge weiter, weil es dir niemand gesagt hat. Dann knicken deine Knie ein. Du siehst Jenlyns fallen und Solkzagyl, wie er sich mit erhobenem Schild über ihn beugt, genau so lange, wie es dauert, drei Namen abzuhaken. Der Meister klappt das Grimoire zu. So leise hat er noch nie gearbeitet.",
+          "Der Skorpionstachel ist ein Geschäft mit festen Regeln. Man legt dich neben die beiden anderen aufs Eis, und ein Assassine geht mit einem Formular die Reihe entlang. Bestellt waren zwei. Du warst nicht dabei. „Überzählig“, notiert der Henker, und über eure Köpfe hinweg wird beraten: kein Auftrag, kein Honorar. Andererseits kann man so etwas nicht einfach liegen lassen. Schließlich entscheidet der Meister, dich kostenlos dazuzulegen, als Aufmerksamkeit für einen guten Kunden.",
+          "In Wachstuch gewickelt und mit einer hübschen Schleife versehen, reist du zwischen Winterkohl nach Ul'dah. Geliefert wird während des Abendessens. Die Herren legen die Gabeln hin, zählen zwei, entdecken ein drittes und sind entzückt. Deine Rüstung lassen sie für das Treppenhaus polieren. Dich selbst schiebt jemand, noch verschnürt, vor die Tür des Speisesaals, damit sie nicht zuschlägt, und die Gäste steigen mit dem Glas in der Hand über dich hinweg, denn es gibt viel zu feiern.",
+          "Der nächste Hauptmann der Palastwache wird zwischen Käse und Birnen bestimmt. Er ist jung und fügsam und schwört auf ein Schwert, das längst verkauft ist. Im Palast fragt eine kleine Sultana nach Jenlyns, und man sagt ihr, er sei auf eine lange Reise gegangen."
+        ],
+        "title": "Gratisbeigabe",
+        "reason": "Deinen Tod hatte keiner bestellt, also legten ihn die Mörder gratis bei"
+      },
+      "fr": {
+        "background": [
+          "Des années durant, les monétaristes se sont servis des Casques d'argent comme d'un chien de garde dressé à aboyer contre les mauvaises personnes. Le capitaine Jenlyns l'a enfin compris, et il a compris aussi qu'on allait maintenant le faire tuer. Il a choisi l'endroit lui-même : Manteneige, au Coerthas, un mur de glace au bout du monde, où personne d'autre n'aura à souffrir. Il vous a fait ses adieux et interdit de le suivre.",
+          "Solkzagyl, l'ancien capitaine, l'a suivi quand même, et vous aussi. Dos à dos, vous avez traversé tous trois la première vague de créatures du néant, et l'espace d'un instant, c'était presque joyeux. Mais ces créatures ne viennent pas toutes seules. Quelqu'un les appelle, quelqu'un regarde. Là-haut, sur la glace, un grimoire ouvert flotte et rougeoie, et derrière lui, un homme encapuchonné joint les mains. C'est le maître des Dards invisibles, dont les gens sont payés à la tête. « Quelle déception », dit-il. Il espérait avoir terminé avant midi."
+        ],
+        "defeat": [
+          "La première aiguille, vous ne la sentez même pas. Elle s'est logée dans l'interstice sous votre épaule, guère plus longue qu'une épine, et vous combattez encore l'espace de onze respirations, puisque personne ne vous a rien dit. Puis vos genoux plient. Vous voyez Jenlyns tomber et Solkzagyl se pencher sur lui, bouclier levé, juste le temps de rayer trois noms sur une liste. Le maître referme le grimoire. Jamais il n'a travaillé dans un tel silence.",
+          "Les Dards invisibles sont une maison de commerce, avec ses règles. On vous allonge sur la glace à côté des deux autres, et un assassin passe de l'un à l'autre, un formulaire à la main. La commande portait sur deux têtes. Pas sur la vôtre. « Excédent », note l'exécuteur, et l'on délibère au-dessus de vous : pas de contrat, pas d'honoraires ; d'un autre côté, on ne peut pas laisser traîner cela. Le maître décide enfin de vous joindre à l'envoi à titre gracieux, en remerciement à un bon client.",
+          "Dans une toile cirée fermée par un joli nœud, vous voyagez jusqu'à Ul'dah parmi les choux d'hiver. La livraison a lieu pendant le dîner. Ces messieurs posent leur fourchette, en comptent deux, en découvrent un troisième et sont ravis. Votre armure est astiquée pour orner l'escalier. Quant à vous, toujours sous emballage, on vous glisse contre la porte de la salle à manger pour l'empêcher de claquer, et les convives vous enjambent, un verre à la main, car il y a beaucoup à fêter.",
+          "Le prochain capitaine des Casques d'argent est désigné entre le fromage et les poires. Il est jeune, docile, et prête serment sur une épée vendue depuis longtemps. Au palais, une petite sultane demande où est Jenlyns, et on lui répond qu'il est parti pour un long voyage."
+        ],
+        "title": "Offert par la maison",
+        "reason": "Nul n'avait commandé votre mort : les assassins l'ont offerte en prime"
+      },
+      "zh": {
+        "background": [
+          "多年以来，共和派一直把银胄团当看门狗使唤，还教会了它专咬错的人。总长杰林斯终于明白了这一点，也明白他们接下来就要取他的性命。地方是他自己挑的：库尔札斯的披雪大冰壁，天涯海角的一堵冰墙，在那里不会连累旁人。他向你道了别，并且不准你跟来。",
+          "前任总长索尔克扎吉尔照样跟来了，你也一样。你们三人背靠着背杀穿了第一波妖异，有那么一瞬间，几乎算得上痛快。可是妖异不会自己冒出来，总有人在召唤，也总有人在旁观。抬头看去，冰崖上悬着一本摊开的魔导书，幽幽发光，书后面有个戴兜帽的男人，双手交握。那是毒尾的刺客首领，他手下的人向来按人头收钱。“真叫人失望。”他说。他本以为中午之前就能收工。"
+        ],
+        "defeat": [
+          "第一根针，你根本没有察觉。它扎在肩甲下面的缝隙里，比荆棘的刺长不了多少。没有人告诉你，所以你又打了十一口气的工夫，然后膝盖就软了。你看见杰林斯倒下，看见索尔克扎吉尔举着盾护在他身上，前后正好是在名单上划掉三个名字所需的时间。刺客首领合上魔导书。他还从来没有干过这么安静的一单。",
+          "毒尾做的是买卖，买卖有买卖的规矩。他们把你和另外两人并排摆在冰面上，一名暗杀者拿着单子逐个核对。订的是两位，里头没有你。“多出来一个。”惨杀者记下一笔，众人便隔着你们的脑袋商量起来：没有契约就收不了钱，可这么个东西扔在这儿也不像话。最后首领拍板，免费附赠，算是答谢老主顾。",
+          "你被油布裹好，扎上一个漂亮的蝴蝶结，跟过冬的卷心菜一道运往乌尔达哈。送达时正赶上晚宴。老爷们放下叉子，数了数，两个，又发现了第三个，高兴得不得了。你的铠甲被擦得锃亮，拿去装点楼梯。至于你本人，连包装都没拆，就被人塞到餐厅门边，免得门砰的一声关上。客人们端着酒杯从你身上跨来跨去，那天晚上值得庆祝的事情实在很多。",
+          "银胄团的下一任总长，是在上奶酪和上梨子之间定下来的。此人年轻、听话，对着一把早已卖掉的剑宣了誓。王宫里，年幼的女王问起杰林斯，得到的回答是：他出远门去了。"
+        ],
+        "title": "买二赠一",
+        "reason": "没有人花钱买你的命，刺客们便把你当赠品送上了门"
+      }
+    }
+  },
+  {
+    "battles": [71],
+    "note": "Five Easy Pieces (monk quest) - Widargelt the Watcher at Silvertear Falls",
+    "text": {
+      "en": {
+        "background": [
+          "Widargelt is the man who called you friend before he knew your name. He is a monk of the Fist of Rhalgr, one of very few who lived through the mad king and the Empire that came after him, and he has shown you how the chakra open, one after the other, up to the sixth. The seventh, he told you, has been closed to everybody for ages.",
+          "Professor Erik has found where it can be opened. He read his discovery aloud to a hall of scholars, received a great deal of applause, and noticed only afterward that one listener was gone. You have followed him to the northern shore of Silvertear Falls in Mor Dhona, where a dragon lies coiled around a dead airship and the aether stands so dense that it hums. A few imperial soldiers are lying in the frost. Widargelt stands over them and looks at his fists. They are not strong enough yet, he says. For Ala Mhigo something greater has to be given. He is very calm, he asks for your forgiveness, and he raises his guard."
+        ],
+        "defeat": [
+          "He does not hate you, and that makes it worse. With every blow he thanks you. You feel it open, the last gate, a light at the crown of your head, yours and no one else's, and he sees it too and reaches into it with both hands. “Only one can,” he says. Then it is his light. You lie on your back at the lakeshore and are no more than the rung he has just stepped off.",
+          "His joy is terrible to see. He laughs, he strikes the water, and the water stays open. He tries out on you what he can do now, as one tries a new hammer on the nearest stone, and you slide over the ice, spin, come to rest, and are fetched back. At last he sits you up opposite him with crossed legs, lays your hands on your knees, and corrects your back, for that is how he used to teach you. You tip over. He sets you up again. He explains the seven gates to you until nightfall.",
+          "Then he goes east. From the trail that he leaves one can see that he no longer walks around anything. Professor Erik comes with two assistants, slips on the ice, and finds you sitting there before an empty place, with a monk's hood laid over your shoulders against the cold. He has an answer to everything and takes a long time to find one now. “A pupil,” he says. “I had two of them.” He closes his treatise and throws it into the lake.",
+          "Word comes from the Wall a few weeks later. One single man has gone through the garrison like a storm. He did not stop at soldiers. The villages of Ala Mhigo had prayed for a liberator for twenty years, and now they bar their doors when they hear him laughing."
+        ],
+        "title": "The Last Rung",
+        "reason": "Widargelt took the seventh gate from you and thanked you for it"
+      },
+      "ja": {
+        "background": [
+          "紫電のウィダルゲルトは、名前を聞くより先に、あなたを同志と呼んだ男だ。ラールガー星導教のモンクで、狂王の弾圧とそれに続く帝国の支配を生き延びた、数少ないひとりである。チャクラがひとつずつ開いていくさまを、彼はあなたに教えてきた。六つ目まで。七つ目は、遥か昔から誰にも開かれたことがないのだ、と。",
+          "それを開ける場所を、エリック博士が突き止めた。学者で埋まった広間で発見を読み上げ、盛大な拍手を浴び、聴衆がひとり消えたことにはあとから気づいた。あなたはその男を追って、モードゥナの銀泪湖北岸へやって来た。死んだ飛空戦艦に竜が巻きつき、空気が唸るほどエーテルの濃い場所である。霜の上に帝国兵が数人転がっていた。傍らに立つウィダルゲルトが、自分の拳を見つめている。まだ足りない、と彼は言う。アラミゴのためには、もっと大きなものを捧げねばならない。その声はひどく静かだった。彼は許しを乞い、構えを取った。"
+        ],
+        "defeat": [
+          "憎まれてはいない。だからこそ、なお悪かった。彼は一撃ごとに礼を言った。最後の門が開くのが分かる。頭の頂に灯った光。あなたの、あなただけの光だ。彼にもそれが見えた。そして、両手を差し入れた。「開けるのは、ひとりだけです」。光は彼のものになった。湖岸に仰向けに倒れたあなたは、彼がたったいま足を離した、梯子の段にすぎなかった。",
+          "その喜びようは、見るに堪えなかった。笑い、湖面を打つと、水は割れたまま戻らない。新しい槌を手近な石で試すように、いまの自分に何ができるのかをあなたで試した。氷の上を滑り、回り、止まり、また連れ戻される。しまいに彼は、あなたを向かいに座らせた。足を組ませ、膝に手を置かせ、背筋を直してやる。教えていた頃、いつもそうしていたように。あなたは倒れた。彼は起こした。七つの門の話は、日が暮れるまで続いた。",
+          "それから彼は東へ発った。残された跡を見れば、もう何ものも避けずに歩いていることが分かる。助手をふたり連れたエリック博士は、氷で足を滑らせながらやって来て、空の席と向き合って座るあなたを見つけた。肩には、寒くないようにとモンクの頭巾が掛けてある。何にでも答えを持つこの人が、ひとつ見つけるのに長くかかった。「教え子だよ。ふたり、いたのだがな」。論文を閉じ、湖へ投げ込んだ。",
+          "数週間して、長城から報せが届く。たったひとりの男が、守備隊を嵐のように抜けていった。兵だけでは、止まらなかったという。アラミゴの村々は二十年、解放者を祈り続けてきた。いまはその笑い声が聞こえると、戸に閂を掛ける。"
+        ],
+        "title": "最後の踏み段",
+        "reason": "第七の門を奪われ、礼まで言われて踏み台にされた"
+      },
+      "de": {
+        "background": [
+          "Widargelt nannte dich schon Freund, bevor er deinen Namen kannte. Er ist ein Mönch vom Orden „Rhalgrs Faust“, einer der wenigen, die den wahnsinnigen König und danach das Kaiserreich überlebt haben, und er hat dir gezeigt, wie sich die Chakren öffnen, eines nach dem anderen, bis zum sechsten. Das siebte, sagte er, sei seit Menschengedenken für alle verschlossen.",
+          "Professor Erik hat herausgefunden, wo es sich öffnen lässt. Er trug seine Entdeckung einem Saal voller Gelehrter vor, erntete viel Applaus und bemerkte erst hinterher, dass ein Zuhörer fehlte. Du bist ihm ans Nordufer des Silbertränensees in Mor Dhona gefolgt, wo sich ein Drache um ein totes Luftschiff windet und der Äther so dicht steht, dass er summt. Im Reif liegen ein paar kaiserliche Soldaten. Widargelt steht über ihnen und betrachtet seine Fäuste. Sie seien noch nicht stark genug, sagt er. Für Ala Mhigo müsse etwas Größeres gegeben werden. Er ist ganz ruhig, er bittet dich um Verzeihung, und er hebt die Deckung."
+        ],
+        "defeat": [
+          "Er hasst dich nicht, und das macht es schlimmer. Bei jedem Schlag dankt er dir. Du spürst, wie es sich öffnet, das letzte Tor, ein Licht auf deinem Scheitel, deines und sonst keines, und auch er sieht es und greift mit beiden Händen hinein. „Nur einer kann es“, sagt er. Dann ist es sein Licht. Du liegst am Seeufer auf dem Rücken und bist nur noch die Sprosse, von der er eben den Fuß genommen hat.",
+          "Seine Freude ist furchtbar anzusehen. Er lacht, er schlägt ins Wasser, und das Wasser bleibt offen. An dir probiert er aus, was er jetzt kann, wie man einen neuen Hammer am nächstbesten Stein probiert, und du rutschst übers Eis, kreiselst, bleibst liegen und wirst zurückgeholt. Schließlich setzt er dich sich gegenüber, kreuzt dir die Beine, legt dir die Hände auf die Knie und richtet dir den Rücken gerade, so wie er dich früher unterrichtet hat. Du kippst um. Er setzt dich wieder auf. Bis zum Einbruch der Nacht erklärt er dir die sieben Tore.",
+          "Dann geht er nach Osten. An der Spur sieht man, dass er um nichts mehr herumgeht. Professor Erik kommt mit zwei Gehilfen, rutscht auf dem Eis aus und findet dich vor einem leeren Platz sitzen, eine Mönchskutte um die Schultern, gegen die Kälte. Er weiß auf alles eine Antwort, und diesmal sucht er lange danach. „Schüler“, sagt er. „Ich hatte zwei davon.“ Er klappt seine Abhandlung zu und wirft sie in den See.",
+          "Wochen später kommt Nachricht vom Wall. Ein einziger Mann ist durch die Besatzung gegangen wie ein Sturm. Bei den Soldaten hat er nicht aufgehört. Zwanzig Jahre lang haben die Dörfer von Ala Mhigo um einen Befreier gebetet. Jetzt verriegeln sie die Türen, wenn sie ihn lachen hören."
+        ],
+        "title": "Die letzte Sprosse",
+        "reason": "Widargelt nahm dir das siebte Tor und bedankte sich dafür"
+      },
+      "fr": {
+        "background": [
+          "Widargelt vous appelait déjà son frère d'armes avant de connaître votre nom. C'est un moine du Poing de Rhalgr, l'un des rares à avoir survécu au roi fou, puis à l'Empire, et il vous a montré comment s'ouvrent les chakras, l'un après l'autre, jusqu'au sixième. Le septième, disait-il, est fermé à tous depuis des temps immémoriaux.",
+          "Le professeur Erik a découvert où l'ouvrir. Il a lu sa trouvaille devant une salle pleine de savants, récolté beaucoup d'applaudissements, et remarqué trop tard qu'il manquait un auditeur. Vous l'avez suivi jusqu'à la rive nord du lac de Pleurargent, au Mor Dhona, où un dragon enlace un vaisseau mort et où l'éther est si dense qu'il bourdonne. Quelques soldats impériaux gisent dans le givre. Debout au-dessus d'eux, Widargelt regarde ses poings. Ils ne sont pas encore assez forts, dit-il. Pour Ala Mhigo, il faut une offrande plus grande. Il est très calme, il vous demande pardon, et il se met en garde."
+        ],
+        "defeat": [
+          "Il ne vous hait pas, et c'est bien pire. À chaque coup, il vous remercie. Vous la sentez s'ouvrir, la dernière porte, une lumière au sommet du crâne, la vôtre et celle de personne d'autre, et il la voit aussi, et il y plonge les deux mains. « Un seul le peut », dit-il. La lumière est à lui. Vous gisez sur le dos au bord du lac, simple barreau d'échelle dont il vient d'ôter le pied.",
+          "Sa joie fait peur à voir. Il rit, il frappe l'eau, et l'eau reste ouverte. Il essaie sur vous ce dont il est désormais capable, comme on essaie un marteau neuf sur la première pierre venue, et vous glissez sur la glace, tournoyez, vous immobilisez, et il vient vous rechercher. Enfin il vous assoit en face de lui, vous croise les jambes, pose vos mains sur vos genoux et redresse votre dos, car c'est ainsi qu'il vous donnait ses leçons. Vous basculez. Il vous rassoit. Jusqu'à la nuit, il vous explique les sept portes.",
+          "Puis il part vers l'est. À sa trace, on voit qu'il ne contourne plus rien. Le professeur Erik arrive avec deux assistants, glisse sur la glace et vous découvre là, devant une place vide, une capuche de moine jetée sur vos épaules contre le froid. Lui qui a réponse à tout en cherche une bien longtemps. « Des élèves, dit-il. J'en avais deux. » Il referme sa thèse et la jette dans le lac.",
+          "Quelques semaines plus tard, des nouvelles arrivent de la Muraille. Un homme seul a traversé la garnison comme une tempête. Il ne s'est pas arrêté aux soldats. Vingt ans durant, les villages d'Ala Mhigo ont prié pour un libérateur. Maintenant, ils barrent leurs portes quand ils l'entendent rire."
+        ],
+        "title": "Le dernier barreau",
+        "reason": "Widargelt vous prend la septième porte et vous en remercie"
+      },
+      "zh": {
+        "background": [
+          "维达盖尔特还不知道你的名字时，就已经把你当作同道。他是拉尔戈星导教的武僧，熬过了疯王的镇压，又熬过了后来的帝国，像他这样的人所剩无几。脉轮如何一个接一个地打开，是他教给你的，一直教到第六个。至于第七个，他说，自古以来就没有谁打开过。",
+          "能打开它的地方，艾里克博士找到了。他当着满堂学者宣读了这项发现，赢得掌声无数，事后才发觉少了一位听众。你追着那个人来到摩杜纳的银泪湖北岸，一条龙盘踞在坠毁的飞空战舰上，以太浓得嗡嗡作响。几个帝国兵倒在霜地里。维达盖尔特站在他们身旁，凝视着自己的双拳。还不够强，他说，为了阿拉米格，必须献上更重要的东西。他的神情非常平静。他请你原谅他，然后摆开了架势。"
+        ],
+        "defeat": [
+          "他并不恨你，这反而更糟。每打一拳，他就向你道一声谢。你感觉到最后那道门正在打开，头顶亮起一点光，那是你的，只属于你的光。他也看见了，于是伸出双手探了进去。“只有一个人能打开。”他说。那光便归了他。你仰面倒在湖岸上，不过是他刚刚抬脚离开的一级梯子。",
+          "他高兴的样子叫人不忍去看。他大笑着一拳打向湖面，水分开了，再也没有合拢。他要在你身上试试自己如今的本事，就像拿新锤子随便找块石头敲敲。你滑过冰面，打着转，停住，又被拎了回来。最后他把你扶起来，坐在自己对面，替你盘好双腿，把手摆在膝上，又扶正你的后背，从前他教你的时候一向如此。你歪倒了，他再把你扶正。七道门的道理，他给你一直讲到天黑。",
+          "之后他往东去了。看那一路的痕迹，他走路已经不再绕开任何东西。艾里克博士带着两个助手赶来，在冰上滑了一跤，看见你端坐在一个空位子对面，肩上披着一件武僧的头巾，怕你冷。这个凡事都有答案的人，这一回找了很久。“学生。”他说，“我本来有两个。”他合上论文，扔进了湖里。",
+          "几周以后，长城那边传来消息：有个人单枪匹马，像暴风一样穿过了守军。他并没有停在士兵那里。二十年来，阿拉米格的村子一直祈求着一位解放者。如今听见他的笑声，家家户户都把门闩上了。"
+        ],
+        "title": "最后一级梯子",
+        "reason": "维达盖尔特夺走你的第七道门，还郑重其事地向你道了谢"
+      }
+    }
+  }
+]

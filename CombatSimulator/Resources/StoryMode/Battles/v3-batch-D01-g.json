@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147483661
+    ],
+    "note": "Known adventurer; Dzemael Darkhold, the great hall at the heart of the keep; Batraal, voidsent fed by wall crystals",
+    "text": {
+      "en": {
+        "title": "In Place of the Crystal",
+        "reason": "Batraal set you in the wall in place of his crystal",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. Dzemael Darkhold is the unfinished keep of a noble house of Ishgard, in the snows of Coerthas. Demons from the void have filled it. A knight of the house meets you at the gate and asks you to drive them out. You have reached the great hall at its heart. Batraal waits there, a winged demon fed by violet crystals set in the walls. If you lose, the demons keep the Darkhold."
+        ],
+        "defeat": [
+          "You cut at Batraal, and he smiles. A violet thread runs from a crystal in the wall into his back. You find the crystal and break it. While you look for the second one, lightning strikes you down.",
+          "Batraal looks at the empty hole in the wall where the broken crystal was. He takes you by the neck and carries you there. He pushes your back into the hole, so that you stand in the wall with your arms out to the sides. A violet thread grows from the stone into your back. Your strength begins to flow along it into him.",
+          "You grow weak and cold. Batraal’s wings spread wider. When you try to pull away, the thread pulls you back into the wall. Small demons come into the hall, touch the thread and drink from it too, one after the other. Your arms drop. Your head hangs. Batraal stretches, stronger than before. He leaves you in the wall in place of the crystal and goes out to the yard to meet the knights."
+        ]
+      },
+      "ja": {
+        "title": "水晶の代わり",
+        "reason": "バトラールは壊れた水晶の穴にあなたをはめこみ、その力を吸った",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。ゼーメル要塞は、クルザスの雪の中にある、イシュガルドの名家の未完成の城だ。そこはヴォイドから来た妖異で満ちている。門で家の騎士があなたを迎え、妖異を追い出してほしいと頼む。あなたは城の中心の大広間にたどり着いた。そこには、壁にはめこまれた紫の水晶から力を受ける、翼のある妖異バトラールが待っている。負ければ、要塞は妖異のものになる。"
+        ],
+        "defeat": [
+          "あなたが斬りつけると、バトラールは笑う。壁の水晶から紫の糸が伸び、彼の背中につながっている。あなたは水晶を見つけて砕く。二つ目を探しているうちに、雷があなたを打ち倒す。",
+          "バトラールは、砕けた水晶があった壁の穴を見る。あなたの首をつかみ、そこへ運ぶ。あなたの背中を穴に押しこみ、両腕を横に広げたまま壁にはめる。石から紫の糸が伸び、あなたの背中につながる。あなたの力がその糸を通って彼に流れこみ始める。",
+          "あなたは弱り、冷たくなっていく。バトラールの翼が大きく広がる。あなたが体を離そうとすると、糸があなたを壁に引き戻す。小さな妖異たちが広間に入ってきて、一匹ずつ糸に触れ、そこから力を吸っていく。あなたの腕が下がる。頭が垂れる。バトラールは前よりも強くなって伸びをする。彼はあなたを水晶の代わりに壁に残し、騎士たちを迎え撃ちに中庭へ出ていく。"
+        ]
+      },
+      "de": {
+        "title": "Anstelle des Kristalls",
+        "reason": "Batraal setzte dich anstelle seines Kristalls in die Wand",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Die Feste Dzemael ist die unvollendete Burg eines Adelshauses von Ishgard im Schnee von Coerthas. Dämonen aus der Leere haben sie gefüllt. Eine Ritterin des Hauses empfängt dich am Tor und bittet dich, sie zu vertreiben. Du hast die große Halle im Herzen der Burg erreicht. Dort wartet Batraal, ein geflügelter Dämon, den violette Kristalle in den Wänden nähren. Wenn du verlierst, behalten die Dämonen die Feste."
+        ],
+        "defeat": [
+          "Du schlägst nach Batraal, und er lächelt. Ein violetter Faden führt von einem Kristall in der Wand in seinen Rücken. Du findest den Kristall und zerbrichst ihn. Während du den zweiten suchst, wirft dich ein Blitz nieder.",
+          "Batraal betrachtet das leere Loch in der Wand, wo der zerbrochene Kristall war. Er packt dich am Hals und trägt dich hin. Er drückt deinen Rücken in das Loch, sodass du mit seitlich ausgestreckten Armen in der Wand stehst. Ein violetter Faden wächst aus dem Stein in deinen Rücken. Deine Kraft beginnt, an ihm entlang in ihn zu fließen.",
+          "Du wirst schwach und kalt. Batraals Flügel breiten sich weiter aus. Wenn du dich losreißen willst, zieht dich der Faden in die Wand zurück. Kleine Dämonen kommen in die Halle, berühren den Faden und trinken ebenfalls daraus, einer nach dem anderen. Deine Arme sinken. Dein Kopf hängt. Batraal streckt sich, stärker als zuvor. Er lässt dich anstelle des Kristalls in der Wand und geht hinaus in den Hof, den Rittern entgegen."
+        ]
+      },
+      "fr": {
+        "title": "À la place du cristal",
+        "reason": "Batraal vous a mise dans le mur à la place de son cristal",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. La Forteresse de Dzemael est le château inachevé d’une maison noble d’Ishgard, dans les neiges du Coerthas. Des démons du néant l’ont envahie. Une chevalière de la maison vous accueille à la porte et vous demande de les chasser. Vous avez atteint la grande salle, au cœur du château. Batraal vous y attend, un démon ailé nourri par des cristaux violets enchâssés dans les murs. Si vous perdez, les démons gardent la forteresse."
+        ],
+        "defeat": [
+          "Vous frappez Batraal, et il sourit. Un fil violet va d’un cristal du mur jusqu’à son dos. Vous trouvez le cristal et le brisez. Pendant que vous cherchez le second, la foudre vous abat.",
+          "Batraal regarde le trou vide dans le mur, là où était le cristal brisé. Il vous prend par le cou et vous y porte. Il pousse votre dos dans le trou, si bien que vous restez dans le mur, les bras écartés. Un fil violet pousse de la pierre jusque dans votre dos. Votre force se met à couler le long du fil jusqu’à lui.",
+          "Vous devenez faible et froide. Les ailes de Batraal s’ouvrent plus grandes. Quand vous essayez de vous dégager, le fil vous ramène dans le mur. De petits démons entrent dans la salle, touchent le fil et y boivent à leur tour, l’un après l’autre. Vos bras retombent. Votre tête pend. Batraal s’étire, plus fort qu’avant. Il vous laisse dans le mur à la place du cristal et sort dans la cour au-devant des chevaliers."
+        ]
+      },
+      "zh": {
+        "title": "替代水晶",
+        "reason": "巴特拉尔把你嵌进碎水晶留下的墙洞里，吸你的力量",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。泽梅尔要塞是伊修加德一个贵族世家在库尔札斯雪原上没有建完的城堡。里面挤满了从虚无界来的妖异。家族的一位女骑士在门口迎接你，请你把妖异赶出去。你来到了城堡正中的大厅。巴特拉尔在那里等着，它是一只长着翅膀的妖异，靠墙上嵌着的紫色水晶给它力量。你要是输了，要塞就归妖异所有。"
+        ],
+        "defeat": [
+          "你砍向巴特拉尔，他笑了。一条紫色的线从墙上的水晶连到他背上。你找到那块水晶，把它打碎了。你还在找第二块，一道雷电就把你劈倒了。",
+          "巴特拉尔看着墙上的空洞，那是碎水晶原来的地方。他掐住你的脖子，把你提到那里。他把你的背塞进洞里，让你张着两臂嵌在墙上。一条紫色的线从石头里长出来，连进你的背。你的力量开始顺着这条线流进他的身体。",
+          "你越来越虚弱，越来越冷。巴特拉尔的翅膀张得更开了。你想挣开，那条线就把你拉回墙里。几只小妖异走进大厅，一只接一只地摸着那条线，也从里面吸。你的手臂垂了下去。你的头耷拉着。巴特拉尔伸了个懒腰，比刚才更强了。他把你留在墙上，代替那块水晶，然后走到院子里去迎击骑士们。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549197
+    ],
+    "note": "Known adventurer; Dzemael Darkhold, the crystal-lit hall near the entrance; All-seeing Eye, voidsent",
+    "text": {
+      "en": {
+        "title": "Everything Said Aloud",
+        "reason": "The Eye read out all your small secrets to the demons",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. A knight of a noble house of Ishgard has asked you to drive the demons out of Dzemael Darkhold, the house’s unfinished keep in the snows of Coerthas. At the gate you told her you were not afraid of anything. In the first hall, crystals give a little cover. Above them floats the All-seeing Eye, a great eye that sees everything. If you lose, nobody gets deeper into the keep."
+        ],
+        "defeat": [
+          "The crystal you are hiding behind goes out, and then there is nowhere that is not being looked at. A beam from the Eye knocks you down, and your legs will not lift you.",
+          "The Eye floats over you and looks. It reads everything: how tired you are, which knee is bad, what you told the knight at the gate. Then it speaks, in a voice that rings through the whole keep. “She said she was afraid of nothing. She is afraid of the dark.” Demons come out of every room to listen.",
+          "The Eye goes on. “Her boots are too big. She stuffs them with cloth.” The demons laugh. “She practices her speeches when she is alone.” They laugh louder. “She cried after her first fight. She still sleeps with a candle burning.” It reads out one small thing after another, and the demons repeat each one to each other. You cover your ears, and it only speaks louder. At last the Eye closes. The demons go back to their rooms, still repeating what they heard."
+        ]
+      },
+      "ja": {
+        "title": "すべて声に出して",
+        "reason": "オールシーイングアイはあなたの小さな秘密をすべて読み、妖異たちに言いふらした",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。イシュガルドの名家の騎士に頼まれ、クルザスの雪の中にある家の未完成の城、ゼーメル要塞から妖異を追い出しに来た。門のところで、あなたは彼女に、何も怖くないと言った。最初の広間では、水晶が少しだけ身を隠してくれる。その上には、すべてを見る大きな目、オールシーイングアイが浮かんでいる。負ければ、誰も要塞の奥へ進めない。"
+        ],
+        "defeat": [
+          "あなたが隠れていた水晶の光が消え、見られていない場所はどこにもなくなる。目から放たれた光線があなたを打ち倒し、足があなたを持ち上げてくれない。",
+          "目はあなたの上に浮かび、あなたを見る。すべてを読み取る。あなたがどれほど疲れているか、どちらのひざが悪いか、門で騎士に何と言ったか。それから要塞じゅうに響く声で話す。「この女は何も怖くないと言った。だが暗闇が怖い」。妖異たちが、あらゆる部屋から聞きに出てくる。",
+          "目は続ける。「長靴が大きすぎる。布を詰めている」。妖異たちが笑う。「一人のとき、演説の練習をしている」。笑い声が大きくなる。「初めての戦いのあと泣いた。今もろうそくをつけたまま眠る」。目は小さなことを一つ、また一つと読み上げ、妖異たちはそれを互いに言い合う。あなたが耳をふさぐと、目はもっと大きな声で話すだけだ。ようやく目が閉じる。妖異たちは聞いたことを繰り返しながら、自分の部屋へ戻っていく。"
+        ]
+      },
+      "de": {
+        "title": "Alles laut gesagt",
+        "reason": "Das Auge las den Dämonen all deine kleinen Geheimnisse vor",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Eine Ritterin eines Adelshauses von Ishgard hat dich gebeten, die Dämonen aus der Feste Dzemael zu vertreiben, der unvollendeten Burg des Hauses im Schnee von Coerthas. Am Tor hast du ihr gesagt, du hättest vor nichts Angst. In der ersten Halle bieten Kristalle ein wenig Deckung. Über ihnen schwebt das allsehende Auge. Wenn du verlierst, kommt niemand tiefer in die Burg."
+        ],
+        "defeat": [
+          "Der Kristall, hinter dem du dich versteckst, erlischt, und dann gibt es keinen Ort mehr, der nicht angesehen wird. Ein Strahl aus dem Auge wirft dich nieder, und deine Beine tragen dich nicht mehr.",
+          "Das Auge schwebt über dir und sieht hin. Es liest alles: wie müde du bist, welches Knie schlecht ist, was du der Ritterin am Tor gesagt hast. Dann spricht es, mit einer Stimme, die durch die ganze Burg hallt. „Sie sagte, sie habe vor nichts Angst. Sie hat Angst im Dunkeln.“ Aus jedem Raum kommen Dämonen, um zuzuhören.",
+          "Das Auge spricht weiter. „Ihre Stiefel sind zu groß. Sie stopft sie mit Stoff aus.“ Die Dämonen lachen. „Sie übt ihre Reden, wenn sie allein ist.“ Sie lachen lauter. „Sie hat nach ihrem ersten Kampf geweint. Sie schläft noch immer bei brennender Kerze.“ Es liest eine kleine Sache nach der anderen vor, und die Dämonen sagen sie einander weiter. Du hältst dir die Ohren zu, und es spricht nur lauter. Endlich schließt sich das Auge. Die Dämonen kehren in ihre Räume zurück und wiederholen, was sie gehört haben."
+        ]
+      },
+      "fr": {
+        "title": "Tout dit à voix haute",
+        "reason": "L’œil omniscient a lu tous vos petits secrets et les a annoncés aux démons",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Une chevalière d’une maison noble d’Ishgard vous a demandé de chasser les démons de la Forteresse de Dzemael, le château inachevé de sa maison dans les neiges du Coerthas. À la porte, vous lui avez dit que vous n’aviez peur de rien. Dans la première salle, des cristaux offrent un peu d’abri. Au-dessus flotte l’œil omniscient, un grand œil qui voit tout. Si vous perdez, personne n’ira plus loin."
+        ],
+        "defeat": [
+          "Le cristal derrière lequel vous vous cachez s’éteint, et il n’y a plus aucun endroit qui ne soit pas regardé. Un rayon de l’œil vous abat, et vos jambes ne vous portent plus.",
+          "L’œil flotte au-dessus de vous et regarde. Il lit tout : votre fatigue, quel genou vous fait mal, ce que vous avez dit à la chevalière à la porte. Puis il parle, d’une voix qui résonne dans tout le château. « Elle a dit qu’elle n’avait peur de rien. Elle a peur du noir. » Des démons sortent de toutes les pièces pour écouter.",
+          "L’œil continue. « Ses bottes sont trop grandes. Elle les bourre de chiffons. » Les démons rient. « Elle répète ses discours quand elle est seule. » Ils rient plus fort. « Elle a pleuré après son premier combat. Elle dort encore avec une bougie allumée. » Il lit une petite chose après l’autre, et les démons se les répètent entre eux. Vous vous bouchez les oreilles, et il parle seulement plus fort. Enfin, l’œil se ferme. Les démons retournent dans leurs pièces en répétant ce qu’ils ont entendu."
+        ]
+      },
+      "zh": {
+        "title": "全都大声说出来",
+        "reason": "全视之眼看穿了你所有的小秘密，大声讲给妖异们听",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。伊修加德一个贵族世家的女骑士请你去泽梅尔要塞赶走妖异，那是她家族在库尔札斯雪原上没有建完的城堡。在门口，你对她说你什么都不怕。第一间大厅里，水晶能挡住一点身子。水晶上面飘着全视之眼，一只什么都看得见的大眼睛。你要是输了，就没人能走进要塞深处。"
+        ],
+        "defeat": [
+          "你躲着的那块水晶熄灭了，从此再没有一处地方不被它看着。全视之眼射出一道光，把你打倒，你的腿撑不起你了。",
+          "全视之眼飘到你上方，看着你。它什么都看穿了：你有多累，你哪条腿的膝盖不好，你在门口对女骑士说了什么。然后它开口了，声音响遍整座要塞。“她说她什么都不怕。她怕黑。”妖异们从每一个房间里走出来听。",
+          "全视之眼接着说。“她的靴子太大，里面塞着布。”妖异们笑了。“她一个人的时候会练习讲话。”它们笑得更响了。“她第一次打完仗以后哭了。她到现在睡觉还要点着蜡烛。”它把一件件小事接连念出来，妖异们一句句互相传着说。你捂住耳朵，它就说得更大声。最后，全视之眼闭上了。妖异们回到各自的房间，嘴里还在重复它们听到的话。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614733
+    ],
+    "note": "Known adventurer; Dzemael Darkhold, the long hall before the knights’ barricade; Taulurd and his small servants",
+    "text": {
+      "en": {
+        "title": "Thrown Like a Rock",
+        "reason": "Taulurd threw you at the targets his servants picked",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. You are driving the demons out of Dzemael Darkhold, an unfinished keep of Ishgard in the snows of Coerthas. You have passed the hall of the great eye. In the long hall beyond, Taulurd stands, a huge, slow creature who throws rocks. Small demon servants run around his feet, picking targets and bringing him stones. The knights of the house have built a barricade at the far end. If you lose, Taulurd breaks through it."
+        ],
+        "defeat": [
+          "A rock drives you out from behind your cover. A jar bursts beside you. Then two great fists come down side by side, and you fly the length of the hall.",
+          "Taulurd’s servants run to you. They lift you by the arms and legs and carry you back to him, as they carry rocks. Taulurd takes you in one hand and weighs you. One servant points at a barrel at the end of the hall. Taulurd throws you. You hit the barrel and break it. The servants clap.",
+          "The servants run after you, pick you up and bring you back. This time one points at an old door. Taulurd throws you again, and you hit the door. Then a column, then a stack of crates. A servant marks each hit on the wall with chalk. When you miss, they bring you back and Taulurd throws again at the same place. At last a servant points at the knights’ barricade. Taulurd throws you hard. The barricade breaks, and the servants climb through it toward the knights."
+        ]
+      },
+      "ja": {
+        "title": "岩のように投げられる",
+        "reason": "タウラードの召使いがあなたを手に渡し、タウラードは的に向かってあなたを投げた",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。クルザスの雪の中にあるイシュガルドの未完成の城、ゼーメル要塞から妖異を追い出している。大きな目のいた広間はもう抜けた。その先の長い広間には、岩を投げる大きくのろい生き物、タウラードが立っている。足もとでは小さな妖異の召使いたちが走り回り、的を選び、石を運んでくる。広間の奥には、家の騎士たちがバリケードを築いている。負ければ、タウラードはそれを破る。"
+        ],
+        "defeat": [
+          "岩があなたを物陰から追い出す。横でかめが割れる。それから二つの大きな拳が並んで振り下ろされ、あなたは広間の端まで飛ばされる。",
+          "タウラードの召使いたちがあなたのところへ走ってくる。腕と足を持って、岩を運ぶようにタウラードのもとへ運び戻す。タウラードはあなたを片手で持ち、重さを確かめる。召使いの一人が、広間の奥のたるを指さす。タウラードはあなたを投げる。あなたはたるに当たり、たるが壊れる。召使いたちは手を叩く。",
+          "召使いたちはあなたを追いかけて拾い上げ、また運んでくる。今度は一人が古い扉を指さす。タウラードはまたあなたを投げ、あなたは扉に当たる。次は柱、次は積んだ木箱だ。召使いの一人が、当たるたびに壁にチョークで印をつける。外れると、召使いたちはあなたを持ち帰り、タウラードは同じ所にもう一度投げる。最後に召使いが騎士たちのバリケードを指さす。タウラードはあなたを力いっぱい投げる。バリケードが壊れ、召使いたちはそこを乗り越えて騎士たちの方へ向かう。"
+        ]
+      },
+      "de": {
+        "title": "Geworfen wie ein Stein",
+        "reason": "Taulurds Diener luden dich ihm in die Hand, und er warf dich auf ihre Ziele",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Du vertreibst die Dämonen aus der Feste Dzemael, einer unvollendeten Burg Ishgards im Schnee von Coerthas. Die Halle des großen Auges hast du hinter dir. In der langen Halle dahinter steht Taulurd, ein riesiges, langsames Wesen, das Steine wirft. Kleine dämonische Diener rennen um seine Füße, suchen Ziele aus und bringen ihm Steine. Am anderen Ende haben die Ritter des Hauses eine Barrikade gebaut. Wenn du verlierst, bricht Taulurd hindurch."
+        ],
+        "defeat": [
+          "Ein Stein treibt dich aus deiner Deckung. Neben dir zerplatzt ein Krug. Dann kommen zwei große Fäuste nebeneinander herab, und du fliegst durch die ganze Halle.",
+          "Taulurds Diener rennen zu dir. Sie heben dich an Armen und Beinen hoch und tragen dich zu ihm zurück, wie sie Steine tragen. Taulurd nimmt dich in eine Hand und wiegt dich. Ein Diener zeigt auf ein Fass am Ende der Halle. Taulurd wirft dich. Du triffst das Fass und zerschlägst es. Die Diener klatschen.",
+          "Die Diener rennen dir nach, heben dich auf und bringen dich zurück. Diesmal zeigt einer auf eine alte Tür. Taulurd wirft dich wieder, und du triffst die Tür. Dann eine Säule, dann einen Kistenstapel. Ein Diener markiert jeden Treffer mit Kreide an der Wand. Wenn du danebengehst, bringen sie dich zurück, und Taulurd wirft noch einmal auf dieselbe Stelle. Zuletzt zeigt ein Diener auf die Barrikade der Ritter. Taulurd wirft dich mit aller Kraft. Die Barrikade bricht, und die Diener klettern hindurch auf die Ritter zu."
+        ]
+      },
+      "fr": {
+        "title": "Lancée comme une pierre",
+        "reason": "Taulurd vous a lancée sur les cibles de ses serviteurs",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Vous chassez les démons de la Forteresse de Dzemael, un château inachevé d’Ishgard dans les neiges du Coerthas. Vous avez passé la salle du grand œil. Dans la longue salle suivante se tient Taulurd, une créature énorme et lente qui lance des pierres. De petits serviteurs démoniaques courent à ses pieds, choisissent les cibles et lui apportent des pierres. Au fond, les chevaliers de la maison ont élevé une barricade. Si vous perdez, Taulurd la brise."
+        ],
+        "defeat": [
+          "Une pierre vous chasse de votre abri. Une jarre éclate à côté de vous. Puis deux grands poings s’abattent côte à côte, et vous traversez toute la salle en volant.",
+          "Les serviteurs de Taulurd courent vers vous. Ils vous soulèvent par les bras et les jambes et vous rapportent à lui, comme ils rapportent les pierres. Taulurd vous prend dans une main et vous soupèse. Un serviteur montre un tonneau au bout de la salle. Taulurd vous lance. Vous heurtez le tonneau et le brisez. Les serviteurs applaudissent.",
+          "Les serviteurs courent vous chercher et vous ramènent. Cette fois, l’un d’eux montre une vieille porte. Taulurd vous lance encore, et vous heurtez la porte. Puis une colonne, puis une pile de caisses. Un serviteur marque chaque coup à la craie sur le mur. Quand vous manquez la cible, ils vous ramènent et Taulurd relance au même endroit. Enfin, un serviteur montre la barricade des chevaliers. Taulurd vous lance de toutes ses forces. La barricade cède, et les serviteurs l’escaladent vers les chevaliers."
+        ]
+      },
+      "zh": {
+        "title": "像石头一样被扔",
+        "reason": "陶拉德的仆从把你递到他手里，他就照着它们指的目标扔你",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。你正在把妖异赶出泽梅尔要塞，那是伊修加德在库尔札斯雪原上一座没有建完的城堡。你已经过了大眼睛所在的大厅。再往前的长厅里站着陶拉德，一个又大又慢、会扔石头的怪物。一群小妖异仆从在它脚边跑来跑去，帮它挑目标、搬石头。长厅的另一头，家族的骑士们筑起了一道路障。你要是输了，陶拉德就会把路障砸开。"
+        ],
+        "defeat": [
+          "一块石头把你从掩体后面逼了出来。一个陶罐在你身边炸开。接着两只大拳头并排砸下来，你被打得飞过了整个长厅。",
+          "陶拉德的仆从们朝你跑过来。它们抓着你的手脚把你抬起来，像搬石头一样把你搬回陶拉德面前。陶拉德用一只手拿起你，掂了掂分量。一个仆从指着长厅尽头的一只木桶。陶拉德把你扔了出去。你撞在木桶上，把它撞碎了。仆从们拍起手来。",
+          "仆从们追过去，把你捡起来搬回来。这次一个仆从指着一扇旧门。陶拉德又把你扔出去，你撞在门上。接着是一根柱子，再接着是一堆木箱。每打中一次，就有一个仆从用粉笔在墙上画一道。扔偏了，它们就把你搬回来，陶拉德再朝同一个地方扔。最后，一个仆从指着骑士们的路障。陶拉德用尽力气把你扔了出去。路障被撞开了，仆从们从缺口爬过去，朝骑士们冲去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483653
+    ],
+    "note": "Known adventurer; Aurum Vale, the poisoned grove at the end of the vale; Miser’s Mistress, great morbol",
+    "text": {
+      "en": {
+        "title": "Planted in the Vale",
+        "reason": "The morbol planted you up to the neck in its poisoned bed and watered you",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. The Aurum Vale is a valley in Coerthas full of poisoned mist. Golden fruits grow there that clear the poison. A guard at the entrance let you in to train, though he warned you about the fumes. You have crossed the whole vale to the grove at its end. The Miser’s Mistress lives there, a great morbol, a plant monster with a mouth full of teeth and a terrible breath. If you lose, the grove stays hers."
+        ],
+        "defeat": [
+          "The morbol breathes on you. Your eyes close, your ears ring, and your knees give way. You are poisoned, blinded and slowed all at once, and you fall into the soft black earth.",
+          "Her vines take you around the waist. She lifts you, turns you upright and pushes you feet first into the soft earth of her bed, among her young shoots. She pushes until the earth comes up to your chest. Then she pulls earth over your shoulders with her vines and presses it down. Only your head sticks out of the ground.",
+          "The morbol leans over you and lets slime drip from her mouth onto your head, the way a gardener waters a new plant. It runs down your face. She waits, and waters you again. Small morbol shoots grow on either side of you. One of them turns toward you and breathes into your face. When you move your head, a vine pats the earth down around your neck again. The morbol settles back in her grove. You stay planted in the bed among her shoots."
+        ]
+      },
+      "ja": {
+        "title": "谷に植えられる",
+        "reason": "モルボルはあなたを毒の苗床に首まで植え、水をやった",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。オーラムヴェイルは、毒の霧に満ちたクルザスの谷だ。そこには毒を消す金色の実がなる。入り口の番人は、毒気に気をつけろと言いながらも、修行のためにあなたを通してくれた。あなたは谷を通り抜け、いちばん奥の林にたどり着いた。そこには巨大なモルボル、マイザーズミストレスが住んでいる。歯だらけの口とひどい息を持つ植物の魔物だ。負ければ、林は彼女のものになる。"
+        ],
+        "defeat": [
+          "モルボルがあなたに息を吹きかける。目が閉じ、耳が鳴り、ひざが崩れる。毒と暗闇とのろさが一度にやってきて、あなたは柔らかい黒い土の上に倒れる。",
+          "モルボルのつるがあなたの胴に巻きつく。あなたを持ち上げ、まっすぐ立たせ、足から苗床の柔らかい土に押しこむ。そこには彼女の若い芽が並んでいる。土が胸まで来るまで押しこむ。それからつるで肩の上まで土をかけ、押し固める。地面から出ているのは、あなたの頭だけだ。",
+          "モルボルはあなたの上にかがみこみ、口から粘液をあなたの頭にしたたらせる。庭師が新しい苗に水をやるのと同じだ。粘液があなたの顔を流れ落ちる。彼女は待ち、またあなたに水をやる。あなたの両側で、小さなモルボルの芽が育っている。その一本があなたの方を向き、顔に息を吹きかける。あなたが頭を動かすと、つるがまたあなたの首のまわりの土をとんとんと固める。モルボルは林の奥に戻る。あなたは彼女の芽の間に植えられたままだ。"
+        ]
+      },
+      "de": {
+        "title": "In der Klamm gepflanzt",
+        "reason": "Der Morbol pflanzte dich bis zum Hals in sein giftiges Beet und goss dich",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Die Goldklamm ist ein Tal in Coerthas voller giftigem Nebel. Dort wachsen goldene Früchte, die das Gift vertreiben. Ein Wächter am Eingang hat dich zum Üben hineingelassen und vor den Dämpfen gewarnt. Du hast das ganze Tal durchquert bis zum Hain an seinem Ende. Dort lebt Knausers Mätresse, ein großer Morbol, ein Pflanzenungeheuer mit einem Maul voller Zähne und schrecklichem Atem. Wenn du verlierst, bleibt der Hain ihr."
+        ],
+        "defeat": [
+          "Die Mätresse haucht dich an. Deine Augen schließen sich, deine Ohren dröhnen, deine Knie geben nach. Du bist vergiftet, blind und verlangsamt zugleich und fällst in die weiche schwarze Erde.",
+          "Ihre Ranken packen dich um die Mitte. Sie hebt dich hoch, stellt dich aufrecht und drückt dich mit den Füßen voran in die weiche Erde ihres Beetes, zwischen ihre jungen Triebe. Sie drückt, bis dir die Erde bis zur Brust reicht. Dann zieht sie mit den Ranken Erde über deine Schultern und drückt sie fest. Nur dein Kopf ragt aus dem Boden.",
+          "Die Mätresse beugt sich über dich und lässt Schleim aus ihrem Maul auf deinen Kopf tropfen, wie ein Gärtner eine neue Pflanze gießt. Er läuft dir übers Gesicht. Sie wartet und gießt dich wieder. Neben dir wachsen kleine Morboltriebe. Einer dreht sich zu dir und haucht dir ins Gesicht. Wenn du den Kopf bewegst, klopft eine Ranke die Erde um deinen Hals wieder fest. Die Mätresse zieht sich in ihren Hain zurück. Du bleibst zwischen ihren Trieben im Beet gepflanzt."
+        ]
+      },
+      "fr": {
+        "title": "Plantée dans le val",
+        "reason": "Le morbol vous a plantée jusqu’au cou et arrosée",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Le Val d’Aurum est une vallée du Coerthas pleine de brume empoisonnée. Il y pousse des fruits dorés qui chassent le poison. Un garde à l’entrée vous a laissée entrer pour vous entraîner, en vous mettant en garde contre les vapeurs. Vous avez traversé toute la vallée jusqu’au bosquet du fond. La maîtresse du Grigou y vit, un grand morbol, un monstre végétal à la gueule pleine de dents et à l’haleine terrible. Si vous perdez, le bosquet reste à elle."
+        ],
+        "defeat": [
+          "La maîtresse vous souffle dessus. Vos yeux se ferment, vos oreilles bourdonnent, vos genoux cèdent. Vous êtes empoisonnée, aveuglée et ralentie à la fois, et vous tombez dans la terre noire et molle.",
+          "Ses lianes vous prennent par la taille. Elle vous soulève, vous redresse et vous enfonce les pieds devant dans la terre molle de sa plate-bande, parmi ses jeunes pousses. Elle pousse jusqu’à ce que la terre vous arrive à la poitrine. Puis elle tire de la terre sur vos épaules avec ses lianes et la tasse. Seule votre tête dépasse du sol.",
+          "La maîtresse se penche sur vous et laisse couler de la bave de sa gueule sur votre tête, comme un jardinier arrose une plante nouvelle. Elle coule sur votre visage. Elle attend, et vous arrose encore. De petites pousses de morbol grandissent de chaque côté de vous. L’une d’elles se tourne vers vous et vous souffle au visage. Quand vous bougez la tête, une liane tasse de nouveau la terre autour de votre cou. La maîtresse se retire dans son bosquet. Vous restez plantée parmi ses pousses."
+        ]
+      },
+      "zh": {
+        "title": "种在山谷里",
+        "reason": "守财夫人把你种进有毒的苗床，只露出脑袋，还给你浇水",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。黄金谷是库尔札斯的一条山谷，里面满是有毒的雾。谷里长着金色的果子，吃了能解毒。谷口的守卫提醒你小心毒气，还是放你进去修炼了。你穿过整条山谷，来到了最深处的树林。这里住着守财夫人，一株巨大的魔界花，它是一种植物怪物，满嘴尖牙，呼出的气极其难闻。你要是输了，这片树林就归它所有。"
+        ],
+        "defeat": [
+          "魔界花朝你呼了一口气。你的眼睛闭上了，耳朵嗡嗡响，膝盖一软。毒、失明和迟缓一起找上了你，你倒在松软的黑土上。",
+          "它的藤蔓缠住你的腰。它把你举起来，竖直放好，脚朝下塞进它苗床松软的土里，塞在它的嫩芽中间。它一直往下塞，直到土没到你的胸口。然后它用藤蔓把土拢到你的肩膀上，压实。只有你的头露在地面上。",
+          "魔界花俯下身来，让黏液从它嘴里滴到你头上，就像园丁给新栽的苗浇水。黏液顺着你的脸往下流。它等一会儿，又给你浇一次。你两边长着小小的魔界花嫩芽。其中一棵转向你，朝你脸上呼了一口气。你一动脑袋，就有一根藤蔓过来把你脖子周围的土再拍实。魔界花退回树林深处。你被种在苗床上，夹在它的嫩芽中间。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549189
+    ],
+    "note": "Known adventurer; Aurum Vale, the first grove of golden fruit; Locksmith, a root-and-spore plant",
+    "text": {
+      "en": {
+        "title": "Just Out of Reach",
+        "reason": "The plant held you in roots and dangled the cure before you",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. You have come to train in the Aurum Vale, a valley in Coerthas full of poisoned mist. Golden fruits grow in its groves, and eating one clears the poison. In the first grove, a plant called the Locksmith guards the fruit trees. It throws clouds of poisoned dust and lashes with roots. If you lose, you never get farther into the vale."
+        ],
+        "defeat": [
+          "The dust settles on your tongue and in the joints of your armor. You cut your way to one of the golden fruits and have it in your hand. A whip of root knocks it away and takes your feet from under you.",
+          "The poison works in you. Your hands shake and your sight blurs. The Locksmith’s roots wrap around your arms and legs and hold you on your knees. Then a root picks up the golden fruit and holds it in front of your face, one hand’s breadth away. You reach for it. The root lifts it a little higher.",
+          "You lean forward, and the roots hold you back. You try with your mouth, and the fruit moves to the side. The Locksmith shakes more dust over you to keep the poison strong. Once it lets the fruit touch your lips, then pulls it away. It does this many times. When you stop reaching, it brings the fruit close again until you try once more. At last the root drops the fruit into the pool of poisoned water beside you. The roots keep holding you on your knees."
+        ]
+      },
+      "ja": {
+        "title": "あと少しで届かない",
+        "reason": "毒に冒されたあなたを根で押さえ、植物は解毒の実を目の前で揺らした",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。毒の霧に満ちたクルザスの谷、オーラムヴェイルへ修行に来た。谷の林には金色の実がなっていて、それを食べると毒が消える。最初の林では、ロックスミスという植物が実の木を守っている。毒のほこりを雲のように吐き、根でむちのように打つ。負ければ、谷の奥へは進めない。"
+        ],
+        "defeat": [
+          "ほこりがあなたの舌に、鎧の継ぎ目に積もる。あなたは金色の実の一つまで斬り進み、それを手にする。むちのような根がそれをはじき飛ばし、あなたの足をすくう。",
+          "毒があなたの体に回る。手が震え、目がかすむ。ロックスミスの根があなたの腕と足に巻きつき、ひざをついた姿勢で押さえる。それから根の一本が金色の実を拾い、あなたの顔の前、手のひら一つ分の所に差し出す。あなたは手を伸ばす。根は実を少しだけ高く上げる。",
+          "あなたが身を乗り出すと、根があなたを引き戻す。口で取ろうとすると、実は横へ動く。ロックスミスは毒が弱まらないように、さらにほこりを振りかける。一度は実をあなたの唇に触れさせ、それから引き離す。それが何度も繰り返される。あなたが手を伸ばすのをやめると、また実を近づけ、あなたがもう一度試すまで待つ。最後に根は、あなたの横の毒の水たまりに実を落とす。根はあなたをひざまずかせたまま押さえ続ける。"
+        ]
+      },
+      "de": {
+        "title": "Knapp außer Reichweite",
+        "reason": "Die Pflanze hielt dir das Heilmittel knapp vor das Gesicht",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Du bist zum Üben in die Goldklamm gekommen, ein Tal in Coerthas voller giftigem Nebel. In seinen Hainen wachsen goldene Früchte, und wer eine isst, ist das Gift los. Im ersten Hain bewacht eine Pflanze namens Schlosser die Fruchtbäume. Sie wirft Wolken aus giftigem Staub und peitscht mit Wurzeln. Wenn du verlierst, kommst du nicht weiter ins Tal."
+        ],
+        "defeat": [
+          "Der Staub legt sich auf deine Zunge und in die Fugen deiner Rüstung. Du kämpfst dich zu einer der goldenen Früchte vor und hast sie in der Hand. Eine Wurzelpeitsche schlägt sie weg und reißt dir die Füße weg.",
+          "Das Gift wirkt in dir. Deine Hände zittern, dein Blick verschwimmt. Die Wurzeln des Schlossers wickeln sich um deine Arme und Beine und halten dich auf den Knien. Dann hebt eine Wurzel die goldene Frucht auf und hält sie dir vors Gesicht, eine Handbreit entfernt. Du greifst danach. Die Wurzel hebt sie ein wenig höher.",
+          "Du beugst dich vor, und die Wurzeln halten dich zurück. Du versuchst es mit dem Mund, und die Frucht weicht zur Seite. Der Schlosser schüttelt mehr Staub über dich, damit das Gift stark bleibt. Einmal lässt er die Frucht deine Lippen berühren und zieht sie dann weg. Das tut er viele Male. Wenn du nicht mehr greifst, bringt er die Frucht wieder nah, bis du es noch einmal versuchst. Zuletzt lässt die Wurzel die Frucht in die Giftpfütze neben dir fallen. Die Wurzeln halten dich weiter auf den Knien."
+        ]
+      },
+      "fr": {
+        "title": "Juste hors de portée",
+        "reason": "La plante agitait le remède juste hors de votre portée",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Vous êtes venue vous entraîner au Val d’Aurum, une vallée du Coerthas pleine de brume empoisonnée. Des fruits dorés poussent dans ses bosquets, et en manger un chasse le poison. Dans le premier bosquet, une plante nommée le Serrurier garde les arbres fruitiers. Elle lance des nuages de poussière empoisonnée et fouette avec ses racines. Si vous perdez, vous n’irez pas plus loin."
+        ],
+        "defeat": [
+          "La poussière se dépose sur votre langue et dans les jointures de votre armure. Vous vous frayez un chemin jusqu’à un fruit doré et vous le tenez en main. Un fouet de racine le fait sauter et vous fauche les jambes.",
+          "Le poison agit en vous. Vos mains tremblent et votre vue se brouille. Les racines du Serrurier s’enroulent autour de vos bras et de vos jambes et vous tiennent à genoux. Puis une racine ramasse le fruit doré et le tient devant votre visage, à une main de distance. Vous tendez la main. La racine le lève un peu plus haut.",
+          "Vous vous penchez en avant, et les racines vous retiennent. Vous essayez avec la bouche, et le fruit s’écarte. Le Serrurier secoue encore de la poussière sur vous pour que le poison reste fort. Une fois, il laisse le fruit toucher vos lèvres, puis le retire. Il le fait de nombreuses fois. Quand vous cessez de tendre la main, il rapproche le fruit jusqu’à ce que vous essayiez encore. À la fin, la racine laisse tomber le fruit dans la flaque empoisonnée à côté de vous. Les racines continuent de vous tenir à genoux."
+        ]
+      },
+      "zh": {
+        "title": "差一点够得着",
+        "reason": "中了毒的你被根须按住，植物把解毒的果子在你眼前晃来晃去",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。你来到库尔札斯满是毒雾的山谷黄金谷修炼。谷里的树林中长着金色的果子，吃一个就能解毒。第一片树林里，一株叫锁匠花的植物守着果树。它会喷出一团团有毒的粉尘，还会用根须抽人。你要是输了，就再也走不进山谷深处。"
+        ],
+        "defeat": [
+          "粉尘落在你的舌头上，钻进你盔甲的缝里。你一路砍到一个金色的果子前，把它拿在了手里。一条鞭子一样的根须把果子打飞，又把你的腿扫倒。",
+          "毒在你身体里发作了。你的手在抖，眼睛看不清。锁匠花的根须缠住你的手脚，让你跪在地上起不来。然后一条根须捡起那个金色的果子，举在你脸前面，只差一个手掌的距离。你伸手去够。根须把果子往上抬了一点。",
+          "你往前探身，根须就把你拉回来。你想用嘴去咬，果子就挪到一边。锁匠花又往你身上抖了些粉尘，好让毒一直那么重。有一次，它让果子碰到了你的嘴唇，然后又拿开了。它这样做了很多次。你不再伸手了，它就把果子凑得更近，等你再试一次。最后，根须把果子丢进你身边的一滩毒水里。根须还是按着你，让你跪在那里。"
+        ]
+      }
+    }
+  }
+]

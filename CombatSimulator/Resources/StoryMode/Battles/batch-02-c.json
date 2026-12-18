@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [70],
+    "note": "Brother from Another Mother (monk quest) - Rabisu at the Sil'dih excavation site",
+    "text": {
+      "en": {
+        "background": [
+          "Professor Erik knows everything about the wars of Eorzea and nothing about good manners. The Goldsmiths' Guild has lent him a great deal of money and would like to have him alive until he has paid it back. His last bodyguard, an Ala Mhigan monk, wandered off one day without a word. The next one is you.",
+          "The professor wants to measure the aether that old battles have left in the ground. So you have walked ahead of him to the ruins of Sil'dih in central Thanalan, the city that Ul'dah destroyed, and set up his aetherometer on the spot where an army once died. It hums. It ticks. It also draws company: imps that ran away from the void, and spriggans that have eaten Sil'dihn stone for generations. Erik takes out his notebook and orders you to beat them quickly, for the data is flowing. Then the needle jumps to the end of the scale. What comes now is no imp."
+        ],
+        "defeat": [
+          "“Fascinating!” cries Professor Erik, and means Rabisu, not you. The fiend has fed for centuries on what soaks into a battlefield, and it fights with the weight of everyone who ever lost here. You are shoved into the ground by blows that have the patience of an army. With every fall the aetherometer ticks a little more slowly, and the professor bends over it and frowns.",
+          "The imps play war with what is left. You are the fortress. They storm you from two sides, plant a spoon on your forehead as a banner, and are thrown back by the spriggans, who are Sil'dih and have a score to settle. By evening you have fallen eleven times, and twice by treachery. Rabisu squats on the parapet above, lets its tail hang down, and prods you with a claw whenever your garrison grows drowsy.",
+          "“Dead data!” says Erik. He has reached the entry that concerns you. Duration of combat: negligible. Discharge of aether: negligible. Remarks: the subject left behind less of an impression on the site than the horse did in the third war. He steps over you, pulls the aetherometer out of the ground, and is so absorbed in his table that he forgets to be afraid. This is the last note in the book, and it breaks off in the middle of a word.",
+          "The guild writes off the loan, and then the professor. No one will ever read what he was about to prove, that Ul'dah went to war over a lie. And the monk who comes looking for his teacher a few days later finds your body among the toy ramparts and shakes his head. There was nothing here to awaken."
+        ],
+        "title": "A Negligible Reading",
+        "reason": "Rabisu flattened you, and the professor noted it under wasted data"
+      },
+      "ja": {
+        "background": [
+          "エリック博士は、エオルゼアの戦のことなら何でも知っているが、礼儀については何も知らない。彫金師ギルドはこの男に大金を貸していて、返し終わるまでは生きていてほしいと願っている。前の護衛だったアラミゴの修道僧は、ある日ふらりと姿を消した。その後釜が、あなたである。",
+          "博士は、古戦場の地に残るエーテルを測りたいのだという。そこであなたは一足先に、中央ザナラーンのシラディハ遺跡へやって来た。ウルダハが滅ぼした都の跡だ。かつて一軍が死に絶えた場所に測定器を据えると、ぶうんと唸り、かちかちと時を刻み、ついでに客まで呼び寄せた。妖異の群れからはぐれたインプと、代々シラディハの石を食ってきたスプリガン。博士は手帳を開き、早く片づけろ、データが流れているのだと急き立てる。そのとき、針が目盛りの端まで跳ね上がった。次に現れたのは、インプなどではない。"
+        ],
+        "defeat": [
+          "「実に興味深い！」とエリック博士は叫んだ。ラビスのことであって、あなたのことではない。戦場に染み込んだものを何百年も啜ってきたその妖異は、ここで敗れたすべての者の重みで殴りつけてきた。軍勢のように根気よく、一撃ごとにあなたを地面へ埋めていく。倒れるたびに測定器の音は間延びし、博士はその上にかがみ込んで眉をひそめた。",
+          "残ったあなたで、インプたちは戦争ごっこを始めた。役どころは、砦だ。二手から攻め寄せ、額に匙を旗印として突き立てたところで、スプリガンの軍に押し返される。こちらはシラディハ方で、積年の恨みがあるらしい。日暮れまでにあなたは十一回陥落し、うち二回は裏切りによるものだった。ラビスは石垣の上にしゃがんで尾を垂らし、守備兵がうとうとすると爪の先で突いた。",
+          "「死んだデータだ！」と博士。ちょうど、あなたの項に差しかかったところだった。戦闘時間、僅少。エーテル放出量、僅少。備考、被験者が当地に残した痕跡は、三度目の戦における馬一頭にも及ばず。彼はあなたをまたいで測定器を引き抜き、表に夢中になるあまり、怖がるのを忘れた。それが手帳の最後の書き込みになった。単語の途中で切れている。",
+          "ギルドはまず貸金を、次に博士を帳簿から消した。ウルダハの戦が嘘から始まったのかもしれないと、彼が証明しかけていたことを、読む者はもう現れない。数日して師を探しに来た修道僧は、おもちゃの塁壁の中にあなたを見つけ、静かに首を振った。ここには、目覚めるものなど何もなかった、と。"
+        ],
+        "title": "測定値、僅少",
+        "reason": "ラビスに叩き伏せられ、博士の手帳に無駄なデータと記された"
+      },
+      "de": {
+        "background": [
+          "Professor Erik weiß alles über die Kriege Eorzeas und nichts über gute Manieren. Die Goldschmiedegilde hat ihm sehr viel Geld geliehen und sähe ihn gern am Leben, bis er es zurückgezahlt hat. Sein letzter Leibwächter, ein Mönch aus Ala Mhigo, ist eines Tages ohne ein Wort davonspaziert. Die Nachfolge hast du angetreten.",
+          "Der Professor will den Äther messen, den alte Schlachten im Boden hinterlassen haben. Also bist du ihm in die Ruinen von Sil'dih im zentralen Thanalan vorausgegangen, in die Stadt, die Ul'dah zerstört hat, und hast sein Messgerät dort aufgestellt, wo einst ein Heer gestorben ist. Es summt. Es tickt. Es zieht auch Gäste an: Imps, die dem Nichts davongelaufen sind, und Spriggans, die seit Generationen sil'dhisches Gestein fressen. Erik zückt sein Notizbuch und befiehlt dir, dich zu beeilen, die Daten flössen gerade so schön. Dann springt der Zeiger ans Ende der Skala. Was jetzt kommt, ist kein Imp."
+        ],
+        "defeat": [
+          "„Faszinierend!“, ruft Professor Erik, und er meint Rabisu, nicht dich. Der Nichtsgesandte hat sich jahrhundertelang von dem genährt, was in ein Schlachtfeld sickert, und er schlägt mit dem Gewicht all derer zu, die hier je verloren haben. Mit der Geduld eines ganzen Heeres stampft er dich in den Boden. Bei jedem Sturz tickt das Messgerät etwas langsamer, und der Professor beugt sich darüber und runzelt die Stirn.",
+          "Mit dem, was übrig ist, spielen die Imps Krieg. Du bist die Festung. Sie stürmen dich von zwei Seiten, pflanzen dir einen Löffel als Banner auf die Stirn und werden von den Spriggans zurückgeschlagen, die Sil'dih spielen und noch eine Rechnung offen haben. Bis zum Abend bist du elfmal gefallen, davon zweimal durch Verrat. Rabisu hockt auf der Mauer, lässt den Schwanz baumeln und piekt dich mit der Kralle, sobald deine Besatzung schläfrig wird.",
+          "„Tote Daten!“, sagt Erik. Er ist bei dem Eintrag angelangt, der dich betrifft. Dauer des Kampfes: vernachlässigbar. Ätherabgabe: vernachlässigbar. Bemerkung: Das Subjekt hat am Ort geringere Spuren hinterlassen als im dritten Krieg das Pferd. Er steigt über dich hinweg, zieht das Gerät aus dem Boden und ist so in seine Tabelle vertieft, dass er vergisst, Angst zu haben. Es ist die letzte Notiz in dem Buch, und sie endet mitten im Wort.",
+          "Die Gilde schreibt erst das Darlehen ab und dann den Professor. Niemand wird je lesen, was er beweisen wollte, dass nämlich Ul'dah seinen Krieg auf eine Lüge gebaut hat. Und der Mönch, der einige Tage später nach seinem Lehrer sucht, findet dich zwischen den Spielzeugwällen und schüttelt den Kopf. Hier gab es nichts zu erwecken."
+        ],
+        "title": "Vernachlässigbar",
+        "reason": "Rabisu walzte dich platt, und der Professor verbuchte dich als Datenmüll"
+      },
+      "fr": {
+        "background": [
+          "Le professeur Erik sait tout des guerres d'Éorzéa et rien des bonnes manières. La Guilde des orfèvres lui a prêté beaucoup d'argent et souhaite qu'il reste en vie jusqu'au dernier remboursement. Son précédent garde du corps, un moine d'Ala Mhigo, s'en est allé un beau jour sans un mot. La place vous revient.",
+          "Le professeur veut mesurer l'éther que les anciennes batailles ont laissé dans le sol. Vous l'avez donc précédé dans les ruines de Sil'dih, au Thanalan central, la cité qu'Ul'dah a détruite, et vous avez planté son éthéromètre là où mourut jadis une armée. L'appareil bourdonne. Il cliquette. Il attire aussi du monde : des imps échappés du néant et des spriggans qui se nourrissent depuis des générations de la pierre de Sil'dih. Erik sort son carnet et vous ordonne de faire vite, car les données affluent. Puis l'aiguille bondit au bout du cadran. Ce qui vient maintenant n'est pas un imp."
+        ],
+        "defeat": [
+          "« Fascinant ! » s'écrie le professeur Erik, et il parle de Rabisu, pas de vous. Le démon se repaît depuis des siècles de ce qui s'infiltre dans les champs de bataille, et il cogne avec le poids de tous ceux qui ont perdu ici. Avec la patience d'une armée, il vous enfonce dans le sol coup après coup. À chaque chute, l'éthéromètre ralentit un peu, et le professeur se penche dessus en fronçant les sourcils.",
+          "Avec ce qui reste, les imps jouent à la guerre. Vous êtes la forteresse. Ils vous prennent d'assaut sur deux flancs, vous plantent une cuillère sur le front en guise d'étendard, puis se font repousser par les spriggans, qui jouent Sil'dih et ont un vieux compte à régler. Le soir, vous avez capitulé onze fois, dont deux par trahison. Rabisu, accroupi sur le muret, laisse pendre sa queue et vous pique de la griffe dès que votre garnison s'assoupit.",
+          "« Des données mortes ! » dit Erik. Il en est à la ligne qui vous concerne. Durée du combat : négligeable. Dégagement d'éther : négligeable. Remarque : le sujet laisse moins de traces sur le site que le cheval de la troisième guerre. Il vous enjambe, arrache l'appareil du sol et se plonge si bien dans son tableau qu'il en oublie d'avoir peur. C'est la dernière note du carnet, et elle s'arrête au milieu d'un mot.",
+          "La guilde passe le prêt par pertes et profits, puis le professeur. Nul ne lira ce qu'il allait démontrer, à savoir qu'Ul'dah a bâti sa guerre sur un mensonge. Et le moine venu chercher son maître quelques jours plus tard vous découvre au milieu des remparts de jouet et secoue la tête. Il n'y avait rien à éveiller ici."
+        ],
+        "title": "Valeur négligeable",
+        "reason": "Rabisu vous aplatit, et le professeur vous classe parmi les données mortes"
+      },
+      "zh": {
+        "background": [
+          "艾里克博士对艾欧泽亚的战史无所不知，对礼貌一无所知。雕金匠行会借给他一大笔钱，所以很希望他能活到把债还清的那一天。上一任护卫是个阿拉米格武僧，有天一声不吭就走了。接替他的人是你。",
+          "博士想测量古代战役残留在地里的以太，于是你先行一步，来到中萨纳兰的希拉狄哈遗迹，也就是被乌尔达哈灭掉的那座城。你把测量仪架在当年一支大军覆没的地方。它嗡嗡地响，滴答滴答地走，顺便还招来了客人：从虚无里逃出来的小魔精，以及世世代代啃着希拉狄哈石头过活的魔石精。艾里克掏出笔记本，催你赶紧解决，说数据正哗哗地流进来呢。就在这时，指针猛地弹到了刻度尽头。接下来要登场的，可不是什么小魔精了。"
+        ],
+        "defeat": [
+          "“太有意思了！”艾里克博士高喊，他说的是拉比苏，不是你。几百年来，这只妖异一直吮吸着渗进战场泥土里的东西，出手时带着所有在此战败之人的分量。它拿出一支大军的耐心，一拳一拳把你往地里夯。你每倒一次，测量仪的滴答声就慢一拍，博士俯身盯着它，眉头越皱越紧。",
+          "剩下来的你，被小魔精们拿去玩打仗，你扮演的是要塞。它们兵分两路攻上来，在你脑门上插了把勺子当军旗，随即又被魔石精杀退。魔石精演的是希拉狄哈一方，旧账还没算完呢。到傍晚为止，你一共沦陷了十一回，其中两回是因为出了内奸。拉比苏蹲在石墙上，尾巴垂下来晃荡，只要你的守军打起瞌睡，它就伸出爪尖戳你一下。",
+          "“废数据！”艾里克说。他正写到关于你的那一条。战斗时长：可忽略。以太释放量：可忽略。备注：受试者在此地留下的痕迹，尚不如第三次战争中的那匹马。他从你身上跨过去，拔起测量仪，看表格看得太入神，竟忘了害怕。那是笔记本里的最后一条记录，断在一个字的中间。",
+          "行会先勾销了贷款，再勾销了博士。他正要证明乌尔达哈当年的战争起于一个谎言，这件事从此再没有人会读到。几天后，那个武僧来找他的老师，却在玩具似的壁垒中间发现了你。他摇了摇头：这里没有什么可以唤醒的。"
+        ],
+        "title": "可忽略不计",
+        "reason": "被拉比苏打趴在地，博士把你记进了“废数据”一栏"
+      }
+    }
+  },
+  {
+    "battles": [66],
+    "note": "Pride and Duty (Will Take You from the Mountain) (warrior quest) - crazed archelon and its horde at Costa del Sol",
+    "text": {
+      "en": {
+        "background": [
+          "Costa del Sol is the place where rich people come to be left alone, and Master Gegeruju pays well to keep it so. When one of his guards writes to Axemaster Wyrnzoen for help, then, something must have gone badly wrong. What has gone wrong is turtles.",
+          "They climb out of the surf on the northern shore in ever greater numbers, as large as rowing boats, foaming at the beak, and they do not stop for shouts, spears, or fences. Solkwyb, your contact here, does not believe in coincidence. You have followed the tracks up the beach with her and caught sight of a hooded figure among the rocks, with both arms raised to the sea. It is gone now. The sea remains, and it is boiling with shells. Solkwyb curses and plants her feet in the sand. Behind you, guests are still lying in the sun with cold drinks, and not one of them has turned around."
+        ],
+        "defeat": [
+          "There is a special disgrace in being overrun by something that slow. You see it coming. You have time to strike the archelon four times on the same spot and watch your weapon bounce, time to hear Solkwyb shout for a retreat, and time to reflect. Then it walks over you, without malice and without so much as looking down, and behind it walk the others. There are thirty-eight of them. You are awake for the first nineteen.",
+          "The last one has a hooked shell, and you are hooked on it by the belt when the horde plods on toward the resort. So it happens that you make your entrance in Costa del Sol on your stomach, arms dangling, at the speed of a funeral. Gentlefolk sit up on their mats. A lady asks if this is the afternoon entertainment. Master Gegeruju, on his balcony, claps before he understands.",
+          "The turtles graze down the buffet, bury the bathing huts, and settle wherever it is warm. Yours picks the middle of the dance floor, digs itself in, and falls asleep. The big Roegadyn who came down from the cliffs with a monstrous axe to settle the affair has seen you ride by. He had been looking for someone with a beast inside, he growls to Solkwyb, and not for someone underneath one. He shoulders his axe and walks off toward the mountains, and nobody will hear of the old warriors' art again.",
+          "The resort stays closed this season, and after the season the fishing villages close as well. On the rocks in the north a hood is thrown back, and someone smiles and raises both arms to the sea once more."
+        ],
+        "title": "Overtaken by Turtles",
+        "reason": "Trampled in slow motion by thirty-eight turtles and carried in by the last"
+      },
+      "ja": {
+        "background": [
+          "コスタ・デル・ソルは、金持ちがそっとしておいてもらうために来る場所で、ゲゲルジュはそのために惜しみなく金を払っている。だから、そこの護衛から斧術士ギルドのヴィルンズーンへ助けを求める手紙が届いたなら、よほどのことが起きたに違いない。起きたのは、亀だった。",
+          "北の浜の波間から、日ごとに数を増して這い上がってくる。手漕ぎ舟ほどもある図体で、嘴に泡を吹き、怒鳴っても、槍を向けても、柵を立てても止まらない。現地で待っていたソルクウィブは、偶然だとは思っていなかった。彼女と足跡をたどっていったあなたは、岩場に頭巾の人影を見た。海に向かって両腕を掲げている。人影はもう消えた。残った海は、甲羅で煮え立っていた。ソルクウィブが毒づき、砂に足を踏ん張る。背後では、冷たい飲み物を手にした客たちがまだ日向に寝そべっていて、誰ひとり振り返ろうとしない。"
+        ],
+        "defeat": [
+          "これほど遅いものに踏み越えられるのは、また格別の屈辱である。来るのは見えていた。アーケロンの同じ場所を四度殴って、四度とも武器が跳ね返るのを眺める時間があった。退けと叫ぶソルクウィブの声を聞く時間も、来し方を振り返る時間もあった。それから亀は、悪意もなく、足元を見ることさえなく、あなたの上を歩いていった。後ろの亀も歩いていった。全部で三十八匹。あなたに意識があったのは、十九匹目までだ。",
+          "しんがりの一匹は、甲羅に鉤のような突起があった。そこに帯が引っかかったまま、群れは保養地へと進んでいく。こうしてあなたは、うつ伏せに両腕を垂らし、葬列の速さでコスタ・デル・ソルに入場した。敷物の上で紳士淑女が身を起こす。午後の余興かしら、と貴婦人が尋ねた。露台のゲゲルジュは、事態を呑み込むより先に拍手をしていた。",
+          "亀たちは立食の卓を食べ尽くし、浴場の小屋を押し潰し、暖かいところを見つけては居座った。あなたを載せた一匹は踊り場の真ん中を選び、穴を掘って眠り込む。騒ぎを収めに、化け物じみた斧を担いで崖を下りてきた大柄なルガディンは、運ばれていくあなたを見送った。内に獣を飼う者を探していたのだ、獣の下敷きになる者ではない。ソルクウィブにそう唸ると、斧を担ぎ直し、山のほうへ去っていく。古の戦士の技を伝える者は、これで誰もいなくなった。",
+          "保養地は、この夏を閉めたまま終えた。夏が過ぎると、漁村もひとつずつ閉じていった。北の岩場で誰かが頭巾を脱ぎ、にやりと笑って、また海へ両腕を掲げる。"
+        ],
+        "title": "亀に追い越された者",
+        "reason": "三十八匹の亀にのろのろと踏まれ、最後の一匹の甲羅で運ばれた"
+      },
+      "de": {
+        "background": [
+          "An die Sonnenküste kommen reiche Leute, um ihre Ruhe zu haben, und Gegeruju bezahlt gut dafür, dass sie sie bekommen. Wenn einer seiner Wächter bei Gildenmeister Wyrnzoen um Hilfe bittet, muss also etwas gründlich schiefgegangen sein. Schiefgegangen sind Schildkröten.",
+          "Am Nordstrand steigen sie aus der Brandung, jeden Tag mehr, groß wie Ruderboote und mit Schaum vor dem Schnabel, und weder Geschrei noch Speere noch Zäune halten sie auf. Solkwyb, die dich hier erwartet hat, glaubt nicht an Zufall. Ihr seid den Spuren gefolgt und habt zwischen den Felsen eine Gestalt mit Kapuze gesehen, beide Arme zum Meer erhoben. Sie ist verschwunden. Das Meer ist noch da, und es kocht vor Panzern. Solkwyb flucht und stemmt die Füße in den Sand. Hinter euch liegen die Gäste noch immer mit kühlen Getränken in der Sonne, und kein einziger hat sich umgedreht."
+        ],
+        "defeat": [
+          "Es ist eine besondere Schande, von etwas so Langsamem überrannt zu werden. Du siehst es kommen. Dir bleibt Zeit, den Archelon viermal an derselben Stelle zu treffen und deiner Waffe beim Abprallen zuzusehen, Zeit, Solkwyb zum Rückzug rufen zu hören, und Zeit, über manches nachzudenken. Dann geht er über dich hinweg, ohne Bosheit und ohne auch nur nach unten zu sehen, und hinter ihm gehen die anderen. Es sind achtunddreißig. Bei den ersten neunzehn bist du noch wach.",
+          "Die letzte hat einen Haken am Panzer, und daran hängst du mit dem Gürtel, als die Herde weiter zum Badeort trottet. So kommt es, dass du deinen Einzug an der Sonnenküste bäuchlings hältst, mit baumelnden Armen und im Tempo eines Leichenzugs. Herrschaften setzen sich auf ihren Matten auf. Eine Dame fragt, ob das die Nachmittagsunterhaltung sei. Gegeruju klatscht auf seinem Balkon, bevor er begreift.",
+          "Die Schildkröten fressen das Büfett leer, drücken die Badehütten platt und lassen sich nieder, wo es warm ist. Deine wählt die Mitte der Tanzfläche, gräbt sich ein und schläft. Der gewaltige Roegadyn, der mit einer ungeheuren Axt von den Klippen kam, um die Sache zu regeln, hat dich vorüberreiten sehen. Er suche jemanden mit einer Bestie in sich, knurrt er Solkwyb zu, nicht jemanden unter einer. Er schultert die Axt und stapft davon, zurück in die Berge, und von der Kunst der alten Krieger hört niemand je wieder.",
+          "Der Badeort bleibt diese Saison geschlossen, und danach schließen auch die Fischerdörfer. Auf den Felsen im Norden streift jemand die Kapuze ab, lächelt und hebt noch einmal beide Arme zum Meer."
+        ],
+        "title": "Überholt",
+        "reason": "Achtunddreißig Schildkröten trabten über dich, die letzte nahm dich mit"
+      },
+      "fr": {
+        "background": [
+          "Les gens riches viennent à Costa del Sol pour qu'on les laisse tranquilles, et maître Gegeruju paie fort cher pour qu'ils le soient. Si l'une de ses gardes appelle à l'aide Wyrnzoen, le maître de la Guilde des maraudeurs, c'est donc que quelque chose va très mal. Ce qui va très mal, ce sont les tortues.",
+          "Sur la plage du nord, elles sortent des vagues, plus nombreuses chaque jour, grosses comme des barques, l'écume au bec, et ni les cris, ni les lances, ni les clôtures ne les arrêtent. Solkwyb, qui vous attendait sur place, ne croit pas au hasard. En remontant les traces avec elle, vous avez aperçu parmi les rochers une silhouette encapuchonnée, les deux bras levés vers le large. Elle a disparu. La mer, elle, est restée, et elle bouillonne de carapaces. Solkwyb jure et plante ses pieds dans le sable. Derrière vous, les vacanciers sont toujours allongés au soleil, un verre frais à la main, et pas un ne s'est retourné."
+        ],
+        "defeat": [
+          "Il y a une honte particulière à se faire submerger par quelque chose d'aussi lent. Vous la voyez venir. Vous avez le temps de frapper l'archelon quatre fois au même endroit et de regarder votre arme rebondir, le temps d'entendre Solkwyb crier la retraite, et le temps de repenser à votre vie. Puis la tortue vous marche dessus, sans méchanceté, sans même baisser les yeux, et les autres à sa suite. Elles sont trente-huit. Vous en comptez dix-neuf avant de perdre le fil.",
+          "La dernière a un crochet à la carapace, et votre ceinture s'y est prise quand le troupeau se remet en route vers la station. Voilà comment vous faites votre entrée à Costa del Sol, à plat ventre, les bras ballants, à l'allure d'un enterrement. Sur les nattes, le beau monde se redresse. Une dame demande si c'est l'animation de l'après-midi. Sur son balcon, Gegeruju applaudit avant de comprendre.",
+          "Les tortues broutent le buffet, aplatissent les cabines et s'installent là où il fait chaud. La vôtre choisit le milieu de la piste de danse, s'y enterre et s'endort. Le grand Roegadyn descendu des falaises avec une hache monstrueuse pour régler l'affaire a assisté à votre passage. Il cherchait quelqu'un qui ait une bête en soi, grogne-t-il à Solkwyb, pas quelqu'un qui se trouve dessous. Il remet sa hache à l'épaule et repart vers ses montagnes, et plus personne n'entendra parler de l'art des anciens guerriers.",
+          "La station reste fermée toute la saison ; après elle, ce sont les villages de pêcheurs qui ferment. Au nord, sur les rochers, quelqu'un rabat sa capuche, sourit, et lève une fois encore les deux bras vers la mer."
+        ],
+        "title": "Doublé par des tortues",
+        "reason": "Piétiné au ralenti par trente-huit tortues ; la dernière vous emporte"
+      },
+      "zh": {
+        "background": [
+          "有钱人去太阳海岸，图的就是没人打扰，格格鲁玖也很舍得为这份清静花钱。所以，当他的护卫写信向斧术师行会的威尔恩兹恩求援时，必定是出了大乱子。这个乱子，是乌龟。",
+          "它们从北岸的浪里爬上来，一天比一天多，个头有小划艇那么大，嘴边冒着白沫，吆喝、长枪、篱笆，什么都拦不住。在当地接应你的索尔克维布不信这是巧合。你们俩顺着爬痕一路查过去，在礁石间看见一个戴兜帽的人影，正对着大海高举双臂。人影眨眼就不见了，海却还在，海面上密密麻麻的龟壳翻滚得像开了锅。索尔克维布骂了一声，两脚扎进沙里。在你们身后，客人们还端着冰饮躺着晒太阳，没有一个回过头来。"
+        ],
+        "defeat": [
+          "被这么慢的东西碾过去，丢人丢得格外彻底。你眼睁睁看着它来。你有工夫朝恐龟的同一个地方连打四下，看着武器弹开四次；有工夫听见索尔克维布大喊撤退；还有工夫回顾一下自己的人生。然后它从你身上走了过去，没有恶意，连低头看一眼都没有，后头的也跟着走了过去。一共三十八只。走到第十九只的时候，你还醒着。",
+          "最后那只的壳上长了个弯钩，正好勾住你的腰带，龟群便这么慢吞吞地朝度假地开拔了。于是你趴在龟背上，两条胳膊耷拉着，以出殡的速度驾临太阳海岸。贵客们从垫子上坐起身。一位夫人问，这是下午的助兴节目吗？阳台上的格格鲁玖还没弄明白怎么回事，就先鼓起了掌。",
+          "乌龟啃光了自助餐桌，压塌了更衣棚，哪儿暖和就在哪儿安家。驮着你的那只相中了舞池正中央，刨个坑，睡着了。一个魁梧的鲁加族汉子扛着骇人的巨斧从崖上下来，本想收拾这场乱子，正好目送你骑龟经过。他对索尔克维布粗声说，他要找的是心里有头野兽的人，不是被野兽压在底下的人。说完扛起斧子，往山里去了。古代战士的技艺，从此再没有人听说过。",
+          "度假地关了一整季。这一季过后，渔村也一个接一个地关了门。北边的礁石上，有人摘下兜帽，微微一笑，又朝大海举起了双臂。"
+        ],
+        "title": "被乌龟超车",
+        "reason": "三十八只乌龟慢悠悠踩过去，最后一只还把你驮进了度假地"
+      }
+    }
+  },
+  {
+    "battles": [75],
+    "note": "Seer Folly (white mage quest) - banemite and enraged forest creatures near Everschade",
+    "text": {
+      "en": {
+        "background": [
+          "In the heart of the Twelveswood stands the Guardian Tree, and in it dwells the great one, oldest of the elementals. Gridania lives here only by its leave. Of late it has been in a fury, and when it is angry the whole forest grows teeth.",
+          "Two siblings of the Elder Seedseer have set out for Everschade to soothe it. Raya-O-Senna knew quite well that they ought to have brought guards. Her brother A-Ruhn-Senna knew quite well that a Padjal needs none. Brother E-Sumi-Yan knows the two of them, and so he has sent you after them. You find them back to back in a clearing, quarreling, while every bush around them moves. Slugs the size of hares ooze out of the moss, clouds of flies darken the light, and a banemite lifts its forelegs and tastes the air. Raya is relieved to see you. A-Ruhn asks you not to stand in the way."
+        ],
+        "defeat": [
+          "You do stand in the way, and that is the trouble. A-Ruhn steps aside for a spell, treads on your foot, and the two of you go down together in front of the banemite. It ignores him. The wood knows a Seedseer when it bites one. You, on the other hand, are a stranger with a weapon in your hand, and after two stings in the neck the weapon is all that still moves, because the arm that holds it twitches.",
+          "Everything living in the wood now has its turn. The mite drags you off under the leaf litter, as one puts something by for the winter, and the lindwurm digs you up again. They tug at you, one at each end, until each has a boot. The slugs take their time. They cross you slowly from below to above, and where they have been everything shines. Flies hold a meeting on your face. By evening moss has been stamped down around you, seedlings have been stuck into your collar, and you look like something that has been lying there for a hundred years.",
+          "“Common adventurers,” says A-Ruhn, who is limping back toward Camp Tranquil on his sister's arm. “I told you so.” Raya says nothing. She looks back for a long time, at a hand sticking out of the ferns with a butterfly on it.",
+          "The ritual needed a third. No third will be found now, and the great one sees no reason to calm down. The paths close, the mills stand still, and roots begin to lift the paving in New Gridania. The city had been a guest of the forest for a long time. Now the forest wants its house to itself."
+        ],
+        "title": "Moss and Slug Trails",
+        "reason": "The banemite buried you, the lindwurm dug you up, and the slugs did the rest"
+      },
+      "ja": {
+        "background": [
+          "黒衣森の奥深くに長老の木があり、そこには最も古い大精霊が宿っている。グリダニアは、その許しを得て森に住まわせてもらっているにすぎない。近頃その大精霊が荒れている。そして大精霊が怒れば、森じゅうが牙を剥く。",
+          "鎮めるために、角尊カヌ・エ・センナの妹と弟が、ふたりきりでエバーシェイドへ向かった。護衛を連れてくるべきだったと、姉のラヤ・オ・センナは重々承知している。角尊に護衛など要らぬと、弟のア・ルン・センナは固く信じている。そんなふたりを重々承知しているエ・スミ・ヤンが、あなたに後を追わせた。見つけたとき、姉弟は森の空き地で背中合わせになり、口喧嘩をしていた。まわりの茂みという茂みが揺れている。兎ほどもあるナメクジが苔から滲み出し、羽虫の雲が光を遮り、ベーンマイトが前脚をもたげて空気を味わう。ラヤはあなたを見て胸を撫で下ろした。ア・ルンは、邪魔なところに立たないでくれと言った。"
+        ],
+        "defeat": [
+          "ところが、あなたは邪魔なところに立っていた。術のために下がったア・ルンがあなたの足を踏み、ふたりはもつれてベーンマイトの前に転がった。魔物は彼には見向きもしない。噛みつく前に角尊だと分かるのだ。だがあなたは、武器を手にしたよそ者だった。首筋を二度刺されたあと、まだ動いているのは武器だけになる。握った腕が、ひくひくと痙攣しているからだ。",
+          "森に住むものすべてに順番が回ってきた。ベーンマイトは冬の蓄えのようにあなたを落ち葉の下へ引き込み、リンドヴルムがそれを掘り返す。両端から引っ張り合い、それぞれ靴を片方ずつ手に入れて決着した。ナメクジたちは急がない。下から上へゆっくりとあなたを横断し、通ったあとは何もかもが光った。顔の上では羽虫が寄り合いを開いている。夕方には体のまわりに苔が踏み固められ、襟元には芽生えが挿され、百年前からそこにあったもののように見えた。",
+          "「だから言ったのだ。ただの冒険者など」。姉の肩を借り、足を引きずってキャンプ・トランキルへ引き返しながら、ア・ルンが言う。ラヤは答えなかった。長いこと振り返って見ていた。羊歯の間から突き出た片手と、その指先に止まる蝶を。",
+          "儀式には三人目が要る。三人目はもう見つからず、大精霊に怒りを収める理由はない。道は塞がり、水車は止まり、新市街の敷石が根に持ち上げられていく。都は長い間、森の客だった。森は、そろそろ家を空けてほしいらしい。"
+        ],
+        "title": "苔と粘液の寝床",
+        "reason": "ベーンマイトに埋められ、掘り返され、仕上げにナメクジが這った"
+      },
+      "de": {
+        "background": [
+          "Im Herzen des Waldes steht der Wächterbaum, und in ihm wohnt der älteste und mächtigste der Elementare. Nur mit seiner Erlaubnis darf Gridania hier leben. In letzter Zeit tobt er, und wenn er zornig ist, wachsen dem ganzen Wald Zähne.",
+          "Um ihn zu besänftigen, sind zwei Geschwister der Saatseherin Kan-E-Senna nach Immerschatten aufgebrochen. Raya-O-Senna weiß genau, dass sie Wachen hätten mitnehmen sollen. Ihr Bruder A-Ruhn-Senna weiß genau, dass ein Padjal keine braucht. E-Sumi-Yan kennt die beiden, und darum hat er dich hinterhergeschickt. Du findest sie Rücken an Rücken auf einer Lichtung, im schönsten Streit, während sich ringsum jeder Busch bewegt. Schnecken, groß wie Hasen, quellen aus dem Moos, Fliegenwolken verdunkeln das Licht, und eine Terrormilbe hebt die Vorderbeine und kostet die Luft. Raya ist froh, dich zu sehen. A-Ruhn bittet dich, nicht im Weg zu stehen."
+        ],
+        "defeat": [
+          "Du stehst aber im Weg, das ist das Unglück. A-Ruhn weicht für einen Zauber zurück, tritt dir auf den Fuß, und ihr stürzt gemeinsam vor die Terrormilbe. Ihn beachtet sie nicht. Der Wald weiß, wie ein Saatseher schmeckt. Du dagegen bist hier fremd und hältst eine Waffe in der Hand, und nach zwei Stichen in den Nacken ist sie das Einzige, was sich noch bewegt, weil der Arm daran zuckt.",
+          "Nun kommt alles an die Reihe, was im Wald lebt. Die Milbe zerrt dich unters Laub, wie man etwas für den Winter beiseitelegt, und der Lindwurm gräbt dich wieder aus. Sie ziehen an dir, jeder an einem Ende, bis beide einen Stiefel haben. Die Schnecken lassen sich Zeit. Gemächlich überqueren sie dich von unten nach oben, und wo sie waren, glänzt alles. Auf deinem Gesicht halten die Fliegen eine Versammlung ab. Am Abend ist das Moos um dich festgetrampelt, in deinem Kragen stecken Keimlinge, und du siehst aus, als lägst du seit hundert Jahren da.",
+          "„Gewöhnliche Abenteurer“, sagt A-Ruhn, der am Arm seiner Schwester nach Camp Seelenruhe zurückhumpelt. „Ich habe es ja gesagt.“ Raya schweigt. Sie sieht sich lange um, nach einer Hand, die zwischen den Farnen hervorragt, mit einem Schmetterling darauf.",
+          "Das Ritual verlangt drei. Ein Dritter wird sich nun nicht mehr finden, und der große Elementar sieht keinen Grund, sich zu beruhigen. Die Wege wachsen zu, die Mühlen stehen still, und in Neu-Gridania heben Wurzeln das Pflaster. Die Stadt war lange zu Gast im Wald. Jetzt möchte der Wald sein Haus für sich."
+        ],
+        "title": "Moos und Schleim",
+        "reason": "Die Milbe vergrub dich, der Lindwurm grub dich aus, den Rest taten Schnecken"
+      },
+      "fr": {
+        "background": [
+          "Au cœur de la forêt se dresse l'Arbre gardien, demeure du plus ancien et du plus puissant des élémentaires. Gridania ne vit ici qu'avec sa permission. Or, depuis quelque temps, il enrage, et lorsqu'il est en colère, c'est toute la forêt qui montre les dents.",
+          "Pour l'apaiser, la sœur et le frère de l'Oracle Kan-E-Senna ont pris la route du Breuil de l'Ombre éternelle. Raya-O-Senna sait très bien qu'ils auraient dû emmener des gardes. Son frère A-Ruhn-Senna sait très bien qu'un Padjal n'en a nul besoin. E-Sumi-Yan, qui les connaît tous les deux, vous a envoyé à leur suite. Vous les trouvez dos à dos dans une clairière, en pleine dispute, tandis qu'alentour chaque buisson remue. Des limaces grosses comme des lièvres suintent de la mousse, des nuages de mouches mangent la lumière, et un sarcopte lève ses pattes avant pour goûter l'air. Raya respire en vous voyant. A-Ruhn vous prie de ne pas rester dans le passage."
+        ],
+        "defeat": [
+          "Or vous êtes dans le passage, et c'est bien le malheur. A-Ruhn recule pour lancer un sort, vous marche sur le pied, et vous roulez tous deux devant le sarcopte. Lui, la bête l'ignore. La forêt reconnaît un Oracle au goût. Vous, en revanche, vous venez d'ailleurs, une arme à la main, et après deux piqûres dans la nuque, cette arme est la seule chose qui remue encore, parce que le bras qui la tient tressaute.",
+          "Tout ce qui vit dans ces bois a maintenant droit à son tour. Le sarcopte vous tire sous les feuilles mortes, comme une réserve pour l'hiver, et le lindwurm vous déterre. Chacun tire de son côté jusqu'à ce que tous deux aient une botte. Les limaces prennent leur temps. Elles vous traversent lentement, de bas en haut, et partout où elles passent, tout reluit. Les mouches tiennent une assemblée sur votre visage. Le soir, la mousse est tassée autour de vous, des pousses sont plantées dans votre col, et vous avez l'air d'être là depuis un siècle.",
+          "« De vulgaires aventuriers, dit A-Ruhn, qui regagne en boitant le Camp des Sentes tranquilles au bras de sa sœur. Je l'avais bien dit. » Raya ne répond pas. Elle se retourne longtemps sur une main qui dépasse des fougères, un papillon posé dessus.",
+          "Le rite exigeait trois officiants. Le troisième ne viendra plus, et le grand élémentaire ne voit aucune raison de se calmer. Les sentiers se referment, les moulins s'arrêtent, et les racines soulèvent les pavés de la Nouvelle Gridania. La cité était l'invitée de la forêt depuis longtemps. La forêt aimerait maintenant rester seule chez elle."
+        ],
+        "title": "Mousse et limaces",
+        "reason": "Le sarcopte vous enfouit, le lindwurm vous déterre, les limaces finissent"
+      },
+      "zh": {
+        "background": [
+          "黑衣森林的中心有一棵长老树，树里住着最古老的大元灵。格里达尼亚能在林中安身，全凭它点头。近来它怒气冲冲，而它一发怒，整座森林便都露出了牙。",
+          "为了安抚它，幻术皇嘉恩·艾·神纳的妹妹和弟弟动身去了常影区。姐姐拉雅·奥·神纳心里清楚，他们本该带上护卫；弟弟阿·卢恩·神纳心里也清楚，角尊根本用不着护卫。艾·斯密·雅恩则对这两位清楚得很，所以派你追了上来。你在一片林间空地上找到他们时，姐弟俩正背靠着背拌嘴，而四周的每一丛灌木都在动。兔子那么大的蛞蝓从苔藓里渗出来，飞蝇遮暗了光线，一只祸蛛蝎抬起前肢，品了品空气。拉雅见到你，松了口气。阿·卢恩则请你别站在碍事的地方。"
+        ],
+        "defeat": [
+          "糟就糟在，你恰恰站在了碍事的地方。阿·卢恩为了施法往后一退，踩中你的脚，两人一块儿滚到了祸蛛蝎面前。它对他理都不理，森林里的东西咬一口就认得出角尊。可你是个手持武器的外人。脖子上挨了两下之后，你全身还在动的只剩那件武器，因为握着它的胳膊正在抽搐。",
+          "接下来，林子里有生命的全都轮了一遍。祸蛛蝎把你拖到落叶底下，像是存起来过冬；森疾龙又把你刨了出来。它们一头一个扯着你不放，直到各得一只靴子才算完。蛞蝓们从不着急，慢慢地由下往上横穿了你，走过的地方样样闪闪发亮。飞蝇在你脸上开起了大会。傍晚时分，你身边的苔藓已经踩得结结实实，衣领里插着几株嫩芽，看上去像在那儿躺了一百年。",
+          "“我早说过，区区冒险者。”阿·卢恩扶着姐姐的胳膊，一瘸一拐地往恬静路营地走。拉雅没有答话。她回过头看了很久，看着蕨丛里伸出来的一只手，上面停着一只蝴蝶。",
+          "仪式需要三个人。第三个人再也找不到了，而大元灵看不出有什么理由要消气。道路合拢，水车停转，树根拱起了新街的石板。这座城在森林里做客做了很久，如今，森林想一个人清静清静了。"
+        ],
+        "title": "苔藓与黏液",
+        "reason": "祸蛛蝎埋你，森疾龙刨你，剩下的活儿归了蛞蝓"
+      }
+    }
+  },
+  {
+    "battles": [79],
+    "note": "Austerities of Flame (summoner quest) - Ifrit-Egi in the Sagolii Desert",
+    "text": {
+      "en": {
+        "background": [
+          "The Sons of Saint Coinach have dug up an old secret in Mor Dhona. There were mages in the Allagan Empire who could draw off the essence of a defeated primal and give it a small, obedient body. Such a body was called an egi. Y'mhitra has read every line about it and needs only one thing more: somebody who has actually beaten a primal. You have Ifrit to your name.",
+          "So the two of you are standing in the Sagolii Desert, west of Byregot's Strike, at the hottest hour of the day, because the old texts recommend it. You have done as they say. You have pictured the aether in your body as fire until sweat ran into your eyes, and then something stepped out of the shimmering air that has Ifrit's horns, Ifrit's claws, and Ifrit's temper. Y'mhitra mentions now that a newborn egi acknowledges no master. It must be persuaded first. It looks you up and down and does not seem convinced."
+        ],
+        "defeat": [
+          "There was a small passage in the Allagan text that Y'mhitra could not translate with certainty. It concerned the question of who, in the end, belongs to whom. Ifrit-Egi drives its crimson nails into the sand around you, and each one draws the strength out of your legs. Then it lowers its horns and tosses you from one to the next, in the manner of somebody trying out a new toy. When you no longer get up, it comes to a decision. It puts one claw on your chest. You have been bound.",
+          "It is a strict master. It points, and you are to walk. Since you do not, it takes you by the back of the collar and walks you, legs trailing, around the camp and up the dune. It hurls you at a sandworm. It picks you up, waits as if to see what you have learned, and hurls you again. When it is dissatisfied it dismisses you with a wave of the claw, and when it remembers you it drags you back. “Remarkable,” whispers Y'mhitra behind her rock. Her pen flies. “It has an adventurer-egi.”",
+          "The Amalj'aa find you on the second day. They see a small god wreathed in flame, and at its feet a child of man that rolls over whenever it is kicked, and they drop to their knees. From now on you are part of the procession. They carry the egi on a litter, and it has you trot behind on a chain, face to the ground, as a sign of what all the others may expect.",
+          "Y'mhitra's treatise on summoning is complete by the autumn. Her colleagues seal it in an iron chest and lose the key on purpose. One age of conflict might have ended here in the sand. Instead there is one god more."
+        ],
+        "title": "The Egi's Egi",
+        "reason": "Ifrit-Egi was to obey you; it summoned and dismissed you instead"
+      },
+      "ja": {
+        "background": [
+          "聖コイナク財団が、モードゥナの遺跡から古い秘密を掘り出した。古代アラグ帝国には、倒した蛮神の力を抜き取り、小さく従順な体を与える魔道士がいたという。その体を「エギ」と呼ぶ。ヤ・ミトラは関わる記述を一行残らず読み終え、足りないものはあとひとつだった。実際に蛮神を倒した人間である。あなたには、イフリートを下した実績があった。",
+          "そんなわけで、ふたりはサゴリー砂漠、ビエルゴズ・ストライクの西に立っている。一日でいちばん暑い刻限に。古文書がそう勧めているのだ。あなたは書かれているとおりにした。体を巡るエーテルを炎だと思い描き、汗が目に流れ込むまで念じ続けたすえに、揺らめく空気の中から何かが歩み出てきた。イフリートの角、イフリートの爪、イフリートの気性を備えた何かが。生まれたてのエギは主を認めないのだと、ヤ・ミトラは今になって言い添える。まず力で納得させなければならない。それはあなたを上から下まで眺め、納得した様子を見せなかった。"
+        ],
+        "defeat": [
+          "アラグの文書には、ヤ・ミトラにも訳しきれない短い一節があった。つまるところ、どちらがどちらのものになるのか、という箇所である。イフリート・エギは砂に紅い楔をぐるりと打ち込み、そのひとつひとつがあなたの足から力を吸い上げた。それから角を下げ、新しい玩具の具合を試すように、楔から楔へとあなたを放り投げる。もう起き上がらないと見るや、心を決めたらしい。あなたの胸に爪を置いた。契約は、成った。",
+          "厳しい主人だった。指し示すのは、歩けということだ。歩かないので後ろ襟を掴み、足を引きずらせたまま歩かせる。野営地を一周し、砂丘を上る。サンドウォームめがけて投げつけ、拾い上げ、覚えたかどうか様子を見て、また投げる。気に入らなければ爪のひと振りで下がらせ、思い出せばまた引きずり出した。「すごいわ」と、岩陰でヤ・ミトラが囁く。筆が走る。「冒険者・エギよ……」",
+          "二日目、アマルジャ族が通りかかった。炎をまとう小さな神と、蹴られるたびに足元で転がる人の子を見て、彼らはいっせいにひざまずいた。その日からあなたも行列の一員だ。エギは輿に担がれ、あなたは顔を地につけたまま、鎖で後ろを引かれていく。ほかの人間が何を覚悟すべきか、ひと目で分かるように。",
+          "ヤ・ミトラの召喚論は、秋には書き上がった。同僚たちはそれを鉄の箱に封じ、鍵をわざと失くした。この砂の上で、争いの時代がひとつ終わるかもしれなかったのだ。代わりに、神がひとつ増えた。"
+        ],
+        "title": "冒険者・エギ",
+        "reason": "従えるはずのイフリート・エギに、逆に召喚獣として使役された"
+      },
+      "de": {
+        "background": [
+          "Die Sankt Coinach-Stiftung hat in Mor Dhona ein altes Geheimnis ausgegraben. Im Allagischen Reich gab es Magier, die einem besiegten Primae die Essenz entziehen und ihr einen kleinen, gehorsamen Körper geben konnten. So einen Körper nannte man Egi. Y'mhitra hat jede Zeile darüber gelesen, es fehlte ihr nur noch jemand, der wirklich einen Primae bezwungen hat. Du kannst Ifrit vorweisen.",
+          "Darum steht ihr nun zu zweit in der Sagolii-Wüste, westlich von Byregots Schlag, zur heißesten Stunde des Tages, weil die alten Texte das empfehlen. Du hast alles befolgt. Du hast dir den Äther in deinem Körper als Feuer vorgestellt, bis dir der Schweiß in die Augen lief, und dann trat aus der flimmernden Luft etwas mit Ifrits Hörnern, Ifrits Krallen und Ifrits Laune. Ein neugeborener Egi erkenne übrigens niemanden als Herrn an, erwähnt Y'mhitra jetzt. Man müsse ihn erst überzeugen. Er mustert dich von oben bis unten und wirkt nicht überzeugt."
+        ],
+        "defeat": [
+          "Im allagischen Text gab es eine kurze Stelle, die Y'mhitra nicht sicher übersetzen konnte. Es ging um die Frage, wer am Ende wem gehört. Der Ifrit-Egi rammt rings um dich seine roten Pfeiler in den Sand, und jeder zieht dir die Kraft aus den Beinen. Dann senkt er die Hörner und wirft dich von einem zum nächsten, wie man ein neues Spielzeug ausprobiert. Als du nicht mehr aufstehst, fasst er einen Entschluss. Er setzt dir eine Kralle auf die Brust. Der Bund ist geschlossen.",
+          "Er ist ein strenger Gebieter. Er zeigt, und du sollst laufen. Da du nicht läufst, nimmt er dich hinten am Kragen und lässt dich laufen, mit schleifenden Beinen, rund ums Lager und die Düne hinauf. Er schleudert dich auf einen Sandwurm. Er hebt dich auf, wartet, als wollte er sehen, was du gelernt hast, und schleudert dich wieder. Ist er unzufrieden, entlässt er dich mit einem Wink, und fällst du ihm wieder ein, schleift er dich zurück. „Bemerrrkenswert“, flüstert Y'mhitra hinter ihrem Felsen, und ihre Feder fliegt. „Ein Abenteurer-Egi!“",
+          "Am zweiten Tag kommen Amalj'aa vorbei. Sie sehen einen kleinen Gott in Flammen und zu seinen Füßen ein Menschenkind, das sich bei jedem Tritt einmal überschlägt, und fallen auf die Knie. Von da an gehörst du zur Prozession. Den Egi tragen sie auf einer Sänfte, und du wirst an einer Kette hinterhergezogen, das Gesicht am Boden, damit alle sehen, was sie erwartet.",
+          "Im Herbst ist Y'mhitras Abhandlung über das Beschwören fertig. Ihre Kollegen schließen sie in eine eiserne Truhe und verlieren absichtlich den Schlüssel. Hier im Sand hätte ein Zeitalter der Kämpfe enden können. Stattdessen gibt es nun einen Gott mehr."
+        ],
+        "title": "Der Egi des Egi",
+        "reason": "Ifrit-Egi sollte dir gehorchen; nun beschwört und entlässt er dich"
+      },
+      "fr": {
+        "background": [
+          "La Fondation de Saint-Coinach a exhumé au Mor Dhona un très vieux secret. Il existait dans l'empire d'Allag des mages capables de prélever l'essence d'un Primordial vaincu et de lui donner un petit corps obéissant. On appelait ce corps un egi. Y'mhitra a lu tout ce qui s'y rapporte, jusqu'à la dernière ligne, et il ne lui manquait plus qu'une personne ayant réellement terrassé un Primordial. Vous avez vaincu Ifrit.",
+          "Voilà pourquoi vous vous trouvez tous deux dans le désert de Sagolii, à l'ouest de la Foreuse de Byregot, à l'heure la plus chaude du jour, puisque les textes le recommandent. Vous avez suivi la marche à suivre. Vous avez imaginé que l'éther, dans votre corps, était du feu, jusqu'à ce que la sueur vous coule dans les yeux, et de l'air tremblant est sorti quelque chose qui possède les cornes d'Ifrit, les griffes d'Ifrit et l'humeur d'Ifrit. Y'mhitra précise maintenant qu'un egi nouveau-né ne reconnaît aucun maître. Il faut d'abord le convaincre. Il vous toise de la tête aux pieds et n'a pas l'air convaincu."
+        ],
+        "defeat": [
+          "Il y avait dans le texte allagois un court passage qu'Y'mhitra ne savait pas traduire avec certitude. Il portait sur la question de savoir qui, au bout du compte, appartient à qui. Ifrit-Egi plante autour de vous ses pics incandescents, et chacun aspire la force de vos jambes. Puis il baisse les cornes et vous lance de l'un à l'autre, comme on essaie un jouet neuf. Quand vous ne vous relevez plus, il prend sa décision. Il pose une griffe sur votre poitrine. Le pacte est scellé.",
+          "C'est un maître sévère. Il montre du doigt, et vous devez marcher. Comme vous ne marchez pas, il vous empoigne par le col et vous fait marcher, les jambes traînantes, autour du camp et jusqu'en haut de la dune. Il vous jette sur un ver des sables. Il vous ramasse, attend de voir si la leçon est comprise, et recommence. Mécontent, il vous congédie d'un revers de griffe ; quand il repense à vous, il vous ramène de force. « Extrrraordinaire, murmure Y'mhitra derrière son rocher, la plume au galop. Un aventurier-egi ! »",
+          "Le deuxième jour, des Amalj'aa passent par là. Ils voient un petit dieu ceint de flammes et, à ses pieds, un enfant des hommes qui roule sur lui-même à chaque coup de patte, et ils tombent à genoux. Vous faites désormais partie de la procession. Ils portent l'egi sur une litière, et l'on vous tire derrière au bout d'une chaîne, le visage au ras du sol, pour que tous sachent à quoi s'attendre.",
+          "À l'automne, le traité d'Y'mhitra sur l'invocation est achevé. Ses confrères l'enferment dans un coffre de fer et en perdent la clé exprès. Une ère de conflits aurait pu prendre fin ici, dans le sable. Il n'y a qu'un dieu de plus."
+        ],
+        "title": "L'egi de l'egi",
+        "reason": "Ifrit-Egi devait vous obéir ; c'est lui qui vous invoque et vous renvoie"
+      },
+      "zh": {
+        "background": [
+          "圣寇伊纳克财团在摩杜纳挖出了一个古老的秘密。古代亚拉戈帝国曾有一种魔法师，能把战败蛮神的精华抽取出来，给它一副小巧听话的身体，称作“蛮神之灵”。雅·蜜特拉把相关的记载一字不漏地读完了，只差最后一样东西：一个真正打败过蛮神的人。而你的战绩里，恰好有个伊弗利特。",
+          "于是你们俩站在撒沟厉沙漠，工艺神击的西边，一天当中最热的时辰，因为古书上是这么推荐的。你一一照做，把体内的以太想象成火焰，一直想到汗水流进眼睛。接着，从晃动的热浪里走出来一个东西，长着伊弗利特的角、伊弗利特的爪，脾气也是伊弗利特的。直到这时雅·蜜特拉才补充说，刚出生的蛮神之灵不认任何主人，得先用实力说服它。它把你从头打量到脚，看上去并没有被说服。"
+        ],
+        "defeat": [
+          "亚拉戈的文献里有一小段，雅·蜜特拉一直不敢确定该怎么翻译。那一段讲的是，到头来究竟谁归谁所有。伊弗利特之灵绕着你往沙地里打下一圈火狱之楔，每一根都在抽走你腿上的力气。然后它低下头，拿角把你从这根挑到那根，像在试玩一件新玩具。见你再也起不来了，它拿定了主意，把一只爪子按在你胸口。契约就此成立。",
+          "这位主人相当严厉。它伸爪一指，意思是让你走。你不走，它便揪住你的后领替你走，拖着两条腿绕营地一圈，再爬上沙丘。它把你朝一条沙虫扔过去，捡回来，等一等，看你学会了没有，然后再扔。不满意的时候，爪子一挥就叫你退下；过一会儿想起来了，又把你拖回来。“太惊人了……”雅·蜜特拉躲在岩石后面喃喃自语，笔走如飞，“这是一只冒险者之灵！”",
+          "第二天，一群蜥蜴人路过此地。他们看见一位烈焰缠身的小小神明，脚边有个人类，每挨一脚就翻一个滚，当即齐刷刷跪了下去。从此你也成了巡行队伍的一员。他们用轿子抬着蛮神之灵，你则被铁链拴在后面拖着走，脸贴着地，好叫所有人都明白自己将来是什么下场。",
+          "到了秋天，雅·蜜特拉的召唤术论文写完了。同事们把它锁进铁箱，又故意弄丢了钥匙。一个纷争的时代，本来也许可以在这片沙地上终结。结果只是世上又多了一尊神。"
+        ],
+        "title": "冒险者之灵",
+        "reason": "本该收服伊弗利特之灵，却反被它收作召唤兽呼来喝去"
+      }
+    }
+  },
+  {
+    "battles": [80],
+    "note": "Austerities of Earth (summoner quest) - Titan-Egi in the North Shroud",
+    "text": {
+      "en": {
+        "background": [
+          "One primal's essence walks at your side already. Y'mhitra would like to make it two. Somewhere southwest of Alder Springs, where the North Shroud stands on old, heavy rock, she has found ground that the Allagan texts call suitable, and she has brought a folding stool, for this may take a while.",
+          "The Austerities of Earth demand the opposite of the first rite. Nothing blazes here. You are to think of stone until you are as slow as stone, and of the mountain that you once saw topple when Titan fell. When the birds fall silent you know that it has worked. The moss rises. Boulders roll uphill to keep an appointment, fit themselves together into shoulders and fists, and something squat and very heavy opens its eyes. Y'mhitra says in a small voice that it feels as if a mountain were sitting on her chest. Titan-Egi has not sat down anywhere yet. It is looking around for a place."
+        ],
+        "defeat": [
+          "It chooses you. There is nothing cruel in it. You have been struck into the ground to the knees, then to the belt, then to the armpits, as one drives in a fence post, and when nothing more of you will go in, the egi turns around and sits. A rock has no reason to get up. Evening comes, and then morning.",
+          "From time to time it remembers that it is supposed to be fighting. Then it rises, plucks you out like a turnip, and bowls you down the slope. You roll well. You knock over saplings, jump a brook, and come to rest against an oak, and the earth sprites bring you back, pushing with their little stone hands, for another throw. They set up mushrooms as pins. Y'mhitra has stopped taking notes at the third round, and at the fifth she has put her hands over her eyes.",
+          "On the second day a stranger in dark robes comes out of the trees. He has been looking for relics of Allag and is delighted at what he finds. “Dabblers,” he says to the one corner of you that is visible. “What jest of fate gave such power to you?” He bends down and takes the soul crystal from your belt with two fingers, wipes it clean, and drops it into a pouch in which others are clinking already. He puts his foot on your head to lace up his boot. Then he turns to Y'mhitra.",
+          "The Sons of Saint Coinach find a stool, a trampled notebook, and a new hill. They put the hill on their maps. Nobody knows who the man was, or what he is collecting, until it is far too late for the beast tribes and for everyone else. Schoolchildren from Gridania come out to the hill on feast days. It has a fine view, and a little weathered hand sticks out at the bottom, which is supposed to bring luck."
+        ],
+        "title": "Paperweight",
+        "reason": "Titan-Egi drove you into the ground like a post and sat down on you"
+      },
+      "ja": {
+        "background": [
+          "蛮神の力は、すでにひとつ、あなたの傍らを歩いている。ヤ・ミトラはこれをふたつにしたいらしい。北部森林のアルダースプリングスの南西、古く重い岩盤の上に、アラグの文書が適地と呼ぶ場所を見つけ、折りたたみの腰掛けまで持ってきた。長くなりそうだから、と。",
+          "大地の召喚は、最初の儀式とは正反対のものを求めた。ここで燃えるものは何もない。石のように鈍くなるまで石を思い、かつてタイタンが倒れたとき、山が崩れるように傾いでいったさまを思い浮かべる。鳥たちが黙り込み、あなたは成功を知った。苔が盛り上がる。大岩が約束に遅れまいとするように坂を転がり上がり、肩の形に、拳の形に組み合わさって、ずんぐりとした、途方もなく重いものが目を開けた。山が胸の上に座っているみたい、とヤ・ミトラが小さな声で言う。タイタン・エギは、まだどこにも座っていない。ちょうどいい場所を探して、見回しているところだ。"
+        ],
+        "defeat": [
+          "選ばれたのは、あなただった。残酷な気持ちなど、ひとかけらもない。柵の杭でも打つように、あなたは膝まで、帯まで、脇の下まで地面に打ち込まれ、それ以上は入らないと分かると、エギは後ろを向いて腰を下ろした。岩に、立ち上がる理由はない。日が暮れ、また夜が明けた。",
+          "ときおり、自分は戦っている最中なのだと思い出すらしい。すると立ち上がり、蕪のようにあなたを引き抜いて、斜面を転がした。あなたはよく転がった。若木をなぎ倒し、小川を飛び越え、樫の木に当たって止まる。すると土の精霊たちが小さな石の手で押し戻してくる。次の一投だ。的には茸が並べてあった。ヤ・ミトラは三投目で筆を置き、五投目で顔を覆った。",
+          "二日目、木立から黒い長衣の男が現れた。アラグの遺物を探していたというその男は、見つけたものに目を細める。「紛い物め」と、岩の下からはみ出たあなたの一角に向かって言った。「運命の悪ふざけか、これほどの力を貴様らに授けるとは」。かがんで、あなたの帯から二本の指で魂の結晶をつまみ上げ、汚れを拭い、小袋へ落とす。中では先客たちがちりんと鳴った。男はあなたの頭に足を載せて靴紐を結び直すと、ヤ・ミトラのほうへ向き直った。",
+          "財団の仲間が見つけたのは、腰掛けと、踏みにじられた手帳と、新しい丘だった。丘は地図に書き加えられた。あの男が何者で、何を集めているのか、知れたときにはもう遅すぎた。獣人たちにとっても、ほかの誰にとっても。祭りの日になると、グリダニアの子供たちが丘へ遊びに来る。眺めがよく、麓に突き出た小さな手の形の石に触れると、いいことがあるそうだ。"
+        ],
+        "title": "丘の重し石",
+        "reason": "タイタン・エギに杭のように打ち込まれ、そのまま腰を下ろされた"
+      },
+      "de": {
+        "background": [
+          "Die Essenz eines Primae geht bereits an deiner Seite. Y'mhitra hätte gern zwei. Südwestlich der Erlenbrunnen, wo der Nordwald auf altem, schwerem Fels steht, hat sie einen Ort gefunden, den die allagischen Texte geeignet nennen, und sie hat einen Klappstuhl mitgebracht, denn es könnte dauern.",
+          "Das Ritual der Erde verlangt das Gegenteil des ersten. Hier lodert nichts. Du sollst an Stein denken, bis du träge bist wie Stein, und an den Berg, den du einst hast stürzen sehen, als Titan fiel. Als die Vögel verstummen, weißt du, dass es gelungen ist. Das Moos hebt sich. Felsbrocken rollen bergauf, als hätten sie eine Verabredung, fügen sich zu Schultern und Fäusten, und etwas Gedrungenes, sehr Schweres öffnet die Augen. Es fühle sich an, als säße ihr ein Berg auf der Brust, sagt Y'mhitra mit dünner Stimme. Titan-Egi hat sich noch nirgendwo hingesetzt. Er sieht sich gerade nach einem Platz um."
+        ],
+        "defeat": [
+          "Er entscheidet sich für dich. Es ist keine Grausamkeit dabei. Erst steckst du bis zu den Knien im Boden, dann bis zum Gürtel, dann bis unter die Achseln, eingeschlagen wie ein Zaunpfahl, und als es nicht mehr weitergeht, dreht sich der Egi um und setzt sich. Ein Fels hat keinen Grund, wieder aufzustehen. Es wird Abend und dann Morgen.",
+          "Ab und zu fällt ihm ein, dass er eigentlich kämpft. Dann erhebt er sich, zieht dich heraus wie eine Rübe und kegelt dich den Hang hinunter. Du rollst gut. Du mähst junge Bäume um, springst über einen Bach und bleibst an einer Eiche liegen, und die Erd-Exergone schieben dich mit ihren kleinen Steinhänden zurück, für den nächsten Wurf. Als Kegel haben sie Pilze aufgestellt. Y'mhitra hört nach der dritten Runde auf zu schreiben, und bei der fünften hält sie sich die Augen zu.",
+          "Am zweiten Tag tritt ein Fremder in dunkler Robe zwischen den Bäumen hervor. Er sucht allagische Relikte und ist entzückt über seinen Fund. „Stümper“, sagt er zu der einen Ecke von dir, die noch herausschaut. „Welche Laune des Schicksals gab ausgerechnet euch solche Macht?“ Er bückt sich, zieht mit zwei Fingern den Seelenkristall aus deinem Gürtel, wischt ihn sauber und lässt ihn in einen Beutel fallen, in dem schon andere klirren. Er stellt den Fuß auf deinen Kopf, um sich den Stiefel zu schnüren. Dann wendet er sich Y'mhitra zu.",
+          "Die Leute der Stiftung finden einen Stuhl, ein zertretenes Notizbuch und einen neuen Hügel. Den Hügel tragen sie in ihre Karten ein. Wer der Mann war und was er sammelt, erfährt man erst, als es für die Stammesvölker und für alle anderen zu spät ist. An Feiertagen machen Kinder aus Gridania Ausflüge dorthin. Die Aussicht ist schön, und unten ragt etwas heraus, das aussieht wie eine kleine Hand aus Stein. Sie zu berühren, soll Glück bringen."
+        ],
+        "title": "Briefbeschwerer",
+        "reason": "Titan-Egi rammte dich wie einen Zaunpfahl ein und setzte sich auf dich"
+      },
+      "fr": {
+        "background": [
+          "L'essence d'un Primordial marche déjà à vos côtés. Y'mhitra en voudrait une deuxième. Au sud-ouest des Sources de l'Aulne, là où la Forêt du nord repose sur une roche ancienne et lourde, elle a repéré un lieu que les textes allagois disent propice, et elle a apporté un tabouret pliant, car cela risque d'être long.",
+          "Le rite de la terre réclame tout le contraire du premier. Rien ne flamboie ici. Il faut penser à la pierre jusqu'à devenir lent comme elle, et à cette montagne que vous avez vue s'effondrer le jour où Titan est tombé. Quand les oiseaux se taisent, vous savez que c'est réussi. La mousse se soulève. Des rochers remontent la pente en roulant, comme s'ils avaient rendez-vous, s'emboîtent en épaules et en poings, et une chose trapue, très lourde, ouvre les yeux. Y'mhitra avoue d'une petite voix qu'elle a l'impression d'avoir une montagne assise sur la poitrine. Titan-Egi ne s'est encore assis nulle part. Il cherche justement une place."
+        ],
+        "defeat": [
+          "Il vous choisit. Il n'y met aucune cruauté. Vous voilà dans le sol jusqu'aux genoux, puis jusqu'à la ceinture, puis jusqu'aux aisselles, à la manière d'un piquet de clôture, et quand plus rien ne veut entrer, l'egi se retourne et s'assoit. Un rocher n'a pas de raison de se relever. Vient le soir, puis le matin.",
+          "De temps à autre, il se rappelle qu'il est censé se battre. Alors il se lève, vous arrache comme un navet et vous lance dans la pente. Vous roulez bien. Vous fauchez de jeunes arbres, sautez un ruisseau et finissez contre un chêne, et les élémentaires de terre vous ramènent en poussant de leurs petites mains de pierre, pour le lancer suivant. En guise de quilles, ils ont aligné des champignons. Y'mhitra a cessé d'écrire au troisième tour. Au cinquième, elle se cache les yeux.",
+          "Le deuxième jour, un inconnu en robe sombre sort du couvert des arbres. Il cherche des reliques d'Allag et se dit ravi de la trouvaille. « Des amateurs, lance-t-il à la seule partie de vous qui dépasse encore. Par quelle farce du destin un tel pouvoir vous est-il échu ? » Il se baisse, retire de votre ceinture, entre deux doigts, le cristal de l'âme, l'essuie et le laisse tomber dans une bourse où d'autres tintent déjà. Il pose le pied sur votre tête pour relacer sa botte. Puis il se tourne vers Y'mhitra.",
+          "Les gens de la Fondation retrouvent un tabouret, un carnet piétiné et une colline nouvelle. Ils portent la colline sur leurs cartes. Quant à cet homme et à sa collection, on n'en saura rien avant qu'il soit trop tard, pour les tribus barbares comme pour tous les autres. Les jours de fête, les enfants de Gridania viennent y jouer. La vue est belle, et tout en bas dépasse une sorte de petite main de pierre. Il paraît que la toucher porte bonheur."
+        ],
+        "title": "Presse-papiers",
+        "reason": "Titan-Egi vous plante en terre comme un piquet, puis s'assoit dessus"
+      },
+      "zh": {
+        "background": [
+          "你身边已经跟着一只蛮神之灵了，雅·蜜特拉希望能凑成一双。桤木泉西南，北部林区坐落在古老沉重的岩层之上，她在那里找到了亚拉戈文献中所说的合适地点，还带了一张折叠凳，因为这回可能要等上好一阵子。",
+          "大地的仪式跟头一回恰恰相反，这里没有什么可烧的。你得一直想着石头，想到自己也跟石头一样迟钝；再想想当初泰坦倒下时，那如同山崩的一幕。鸟儿忽然都不叫了，你便知道成了。苔藓隆起，大石头像赶赴约会一般往坡上滚，拼成肩膀，拼成拳头，一个矮墩墩、沉甸甸的东西睁开了眼睛。雅·蜜特拉小声说，她觉得好像有座山坐在自己胸口上。泰坦之灵还没有坐下，它正四下张望，想找个合适的地方。"
+        ],
+        "defeat": [
+          "它挑中了你。这里头没有半点恶意。你像一根篱笆桩似的被敲进地里，先到膝盖，再到腰带，再到胳肢窝，等到实在敲不下去了，蛮神之灵便转过身，坐了下来。石头坐下了，就没有理由再站起来。天黑了，天又亮了。",
+          "偶尔它会想起自己是来打架的，于是站起身，把你像萝卜一样拔出来，顺着山坡滚下去。你滚得相当不错，撞倒几棵小树，蹦过一条溪，最后靠在橡树上停住。土元精们用小石头手把你推回坡顶，接着来下一球，球瓶是它们摆好的一排蘑菇。雅·蜜特拉在第三局时搁下了笔，到第五局便捂住了眼睛。",
+          "第二天，一个身穿黑袍的陌生人从林中走来。他在寻找亚拉戈的遗物，对眼前的收获十分满意。“一群半吊子。”他冲着你还露在外面的那一角说，“命运开的什么玩笑，竟把这样的力量给了你们？”他弯下腰，用两根手指从你腰带里拈出灵魂水晶，擦干净，丢进小袋，里头早有几颗在叮当作响。他把脚踩在你头上系好鞋带，然后转向了雅·蜜特拉。",
+          "财团的人后来找到一张凳子、一本踩烂的笔记和一座新的小山。他们把小山画进了地图。那个人是谁，在收集什么，等大家弄清楚的时候，对蛮族、对所有人来说都已经太迟了。逢年过节，格里达尼亚的孩子们会来这座山上玩。山上风景很好，山脚还露着一块小手模样的石头，据说摸一摸会有好运。"
+        ],
+        "title": "压在山下的桩子",
+        "reason": "被泰坦之灵像打桩一样敲进地里，然后它一屁股坐了下来"
+      }
+    }
+  },
+  {
+    "battles": [96],
+    "note": "My First Mudra (ninja quest) - sparring with Oboro Moonrise",
+    "text": {
+      "en": {
+        "background": [
+          "A storehouse stands by the docks in eastern La Noscea, and nobody pays it any attention, which is precisely why two shinobi from Doma have taken up residence in it. Oboro Moonrise is serious, dutiful, and at war with Eorzean food. His companion Tsubame laughs for both of them. The two are hunting a traitor and have discovered in you a talent that they did not expect on foreign soil.",
+          "Today you have formed your first mudra and struck a wooden training dummy with it. The dummy took it well. Now Oboro wants to know what you can do against something that hits back. First come the onibi, ghost fires that drift out of nowhere. Then he will call the ogama, a toad with the build of a tavern. If you are still on your feet after that, he will face you himself. “Presence of mind,” he reminds you, and folds his fingers. Out on the quay the first dockhands sit down on their crates to watch."
+        ],
+        "defeat": [
+          "You lose your presence of mind at the toad. One does not know, until it happens, how long such a tongue is. It takes you off your feet from twelve yalms away, and then it is dark, close, and damp, and you hear Oboro's voice from outside, asking you to concentrate. The ogama thinks it over, makes a face, and spits you into the harbor. It is sent home with an apology from Oboro. To the toad.",
+          "You insist on the final bout, dripping. It lasts as long as it takes Oboro to walk past you. He has not even drawn the second blade. He looks back at you lying there, opens his mouth, closes it again, and finally says: “...I see.” On the quay they laugh until a crate gives way. Tsubame, who means it well, calls out that everyone has bad days, and then spoils it by asking whether that had been one.",
+          "In Oboro's village there is a rule for such cases. Whoever falls behind the mokujin takes the mokujin's place. So you stand outside the storehouse for the rest of the week, with a sack of straw on your back and a target chalked on it, while the dummy is allowed inside out of the rain. Dockhands throw herrings. A cat learns to use you as a ladder. Nobody is unkind. Oboro corrects your posture every morning, with great patience, and then he throws.",
+          "On the seventh day a letter goes to Lady Yugiri, polite and very short. The Domans will hunt their traitor alone. And at dusk a man with a crimson beak for a mask sits on the storehouse roof, looks from the dummy to you and back again, and cannot decide which of the two is the disciple."
+        ],
+        "title": "Mokujin Number Two",
+        "reason": "Spat out by a toad, floored by Oboro, and posted in the dummy's place"
+      },
+      "ja": {
+        "background": [
+          "東ラノシアの船着場に、誰も気に留めない平屋がある。誰も気に留めないからこそ、ドマから来たふたりの忍びが住み着いていた。月夜のオボロは生真面目で任務に忠実、そしてエオルゼアの食べ物と交戦中だ。相方のツバメが、ふたり分笑っている。裏切り者を追って海を渡ってきたふたりは、異郷の地で思いがけず、あなたという素質を見つけた。",
+          "今日、あなたは初めての印を結び、木人に一撃を当てた。木人は潔く受けてくれた。次は、殴り返してくる相手にどこまでやれるかだ、とオボロは言う。まずは鬼火。どこからともなく漂ってくる亡霊の火だ。それから、酒場ほどもある大蝦蟇を喚び出す。それでもまだ立っていられたら、オボロ自身が相手をする。「平常心だ」と念を押し、彼は指を組んだ。波止場では、暇な荷役夫たちが木箱に腰を下ろし、見物の支度を始めている。"
+        ],
+        "defeat": [
+          "平常心は、蝦蟇のところで失われた。ああいう舌がどれほど長いものか、人は食らうまで知らない。十二ヤルム先から足をすくわれ、気がつけば暗く、狭く、湿っていた。外からオボロの声がする。集中しろ、と。大蝦蟇はしばらく考え、顔をしかめ、あなたを海へ吐き出した。オボロは頭を下げ、丁重に詫びてから帰した。詫びた相手は、蝦蟇である。",
+          "ずぶ濡れのまま、あなたは最後の立ち合いを願い出た。終わるまでにかかったのは、オボロがあなたの横を通り過ぎるだけの時間だった。二本目の刃は抜いてもいない。倒れたあなたを振り返り、何か言いかけて口を閉じ、ようやくこう言った。「……そうか」。波止場では笑いすぎて木箱がひとつ潰れた。誰にだって調子の悪い日はあるわ、とツバメが声をかけ、それから、今日がそうだったのよね、と訊いて台無しにした。",
+          "オボロの里には、こういうときの掟がある。木人に劣る者は、木人の代わりに立つべし。残りの七日を、あなたは藁束を背負い、白墨で的を描かれて、平屋の外に立って過ごした。木人のほうは、雨の当たらない中へ入れてもらっている。荷役夫は鰊を投げ、猫はあなたを梯子として使うことを覚えた。誰も意地悪ではない。オボロは毎朝、根気よくあなたの姿勢を直し、それから手裏剣を投げた。",
+          "七日目、ユウギリのもとへ書状が一通出された。礼儀正しく、とても短い。裏切り者は、ドマの者だけで追うことになった。そして夕暮れ、平屋の屋根に、紅い嘴の面をつけた男が腰を下ろしている。木人とあなたを交互に眺めて、どちらが弟子なのか、どうしても決めかねていた。"
+        ],
+        "title": "二号木人",
+        "reason": "大蝦蟇に吐き出され、オボロに一瞬で敗れ、木人の代わりに立たされた"
+      },
+      "de": {
+        "background": [
+          "An der Anlegestelle im östlichen La Noscea steht ein altes Bootshaus, das niemand beachtet, und genau darum sind zwei Shinobi aus Doma dort eingezogen. Oboro Mondschatten ist ernst und pflichtbewusst und liegt im Krieg mit der eorzäischen Küche. Seine Gefährtin Tsubame lacht für beide. Die zwei jagen einen Verräter, und in dir haben sie eine Begabung entdeckt, mit der sie in der Fremde nicht gerechnet hatten.",
+          "Heute hast du dein erstes Mudra geformt und damit einen Mokujin getroffen, eine Übungspuppe aus Holz. Die Puppe hat es mit Fassung getragen. Nun will Oboro wissen, was du gegen etwas ausrichtest, das zurückschlägt. Zuerst kommen die Onibi, Geisterflammen, die aus dem Nichts heranschweben. Dann ruft er die Ogama, eine Kröte vom Umfang einer Schenke. Und wenn du danach noch stehst, tritt er selbst gegen dich an. „Geistesgegenwart“, mahnt er und verschränkt die Finger. Auf dem Kai setzen sich die ersten Hafenarbeiter auf ihre Kisten, um zuzusehen."
+        ],
+        "defeat": [
+          "Die Geistesgegenwart verlierst du bei der Kröte. Man ahnt ja nicht, wie lang so eine Zunge ist, bis es so weit ist. Auf zwölf Yalme reißt sie dich von den Füßen, dann ist es dunkel, eng und feucht, und von draußen hörst du Oboro, der dich bittet, dich zu konzentrieren. Die Ogama denkt nach, verzieht das Gesicht und spuckt dich ins Hafenbecken. Oboro entlässt sie mit einer förmlichen Entschuldigung. Er entschuldigt sich bei der Kröte.",
+          "Triefend bestehst du auf dem letzten Kampf. Er dauert so lange, wie Oboro braucht, um an dir vorbeizugehen. Die zweite Klinge hat er gar nicht gezogen. Er sieht sich nach dir um, wie du da liegst, öffnet den Mund, schließt ihn wieder und sagt endlich: „… Verstehe.“ Auf dem Kai lachen sie, bis eine Kiste zusammenbricht. Tsubame meint es gut und ruft, jeder habe mal einen schlechten Tag. Dann verdirbt sie es mit der Frage, ob das einer gewesen sei.",
+          "In Oboros Dorf gibt es für solche Fälle eine Regel. Wer schlechter ist als der Mokujin, nimmt den Platz des Mokujin ein. Also stehst du den Rest der Woche vor dem Bootshaus, einen Strohsack auf dem Rücken und darauf eine Zielscheibe aus Kreide, während die Puppe drinnen im Trockenen stehen darf. Hafenarbeiter werfen Heringe. Eine Katze lernt, dich als Leiter zu benutzen. Niemand ist gemein zu dir. Oboro korrigiert jeden Morgen mit viel Geduld deine Haltung, und dann wirft er.",
+          "Am siebten Tag geht ein Brief an Yugiri ab, höflich und sehr kurz. Die Domaner werden ihren Verräter allein jagen. Und in der Dämmerung sitzt auf dem Dach des Bootshauses ein Mann mit rotem Schnabel vor dem Gesicht, schaut von der Puppe zu dir und wieder zurück und kann sich nicht entscheiden, wer von beiden der Schüler ist."
+        ],
+        "title": "Mokujin Nummer zwei",
+        "reason": "Von der Kröte ausgespuckt, von Oboro gefällt, als Holzpuppe aufgestellt"
+      },
+      "fr": {
+        "background": [
+          "Il y a sur le quai, en Noscea orientale, un entrepôt auquel nul ne prête attention, et c'est précisément pour cela que deux shinobis de Doma s'y sont installés. Oboro l'astre de la nuit est sérieux, dévoué, et en guerre contre la cuisine éorzéenne. Sa compagne Tsubame rit pour deux. Ils traquent un traître et ont découvert en vous un talent qu'ils n'espéraient pas trouver en terre étrangère.",
+          "Aujourd'hui, vous avez formé votre premier mudra et touché un mokujin, un mannequin d'entraînement en bois. Le mannequin l'a pris avec philosophie. Oboro veut maintenant savoir ce que vous valez contre quelque chose qui rend les coups. D'abord les onibi, des feux fantômes venus de nulle part. Ensuite l'ogama, un crapaud bâti comme une taverne. Et si vous êtes encore debout après cela, il se mesurera à vous en personne. « Présence d'esprit », rappelle-t-il en croisant les doigts. Sur le quai, les premiers débardeurs s'assoient sur leurs caisses pour regarder."
+        ],
+        "defeat": [
+          "La présence d'esprit, vous la perdez au crapaud. On ne soupçonne pas la longueur d'une telle langue avant d'en faire l'expérience. Elle vous cueille à douze yalms, puis il fait noir, étroit et humide, et vous entendez dehors la voix d'Oboro qui vous prie de vous concentrer. L'ogama réfléchit, fait la grimace et vous recrache dans le port. Oboro le renvoie chez lui en présentant ses excuses. Au crapaud.",
+          "L'eau vous coule encore des manches que vous exigez le dernier combat. Il dure le temps qu'il faut à Oboro pour passer à côté de vous. Il n'a même pas tiré sa seconde lame. Il se retourne, vous regarde étalé là, ouvre la bouche, la referme, et dit enfin : « … Je vois. » Sur le quai, on rit si fort qu'une caisse s'effondre. Tsubame, qui veut bien faire, lance que tout le monde a ses mauvais jours, puis gâche tout en demandant si c'en était un.",
+          "Le village d'Oboro a une règle pour ces cas-là. Qui vaut moins que le mokujin prend la place du mokujin. Vous passez donc le reste de la semaine devant l'entrepôt, un sac de paille sur le dos et une cible à la craie dessus, tandis que le mannequin a le droit de rentrer au sec. Les débardeurs lancent des harengs. Un chat apprend à se servir de vous comme d'une échelle. Personne n'est méchant. Chaque matin, Oboro corrige votre posture avec une grande patience, et ensuite il lance.",
+          "Le septième jour, une lettre part pour dame Yugiri, polie et très courte. Les Domiens traqueront seuls leur traître. Et au crépuscule, sur le toit de l'entrepôt, un homme masqué d'un bec rouge regarde le mannequin, puis vous, puis le mannequin, sans parvenir à décider lequel des deux est le disciple."
+        ],
+        "title": "Mokujin numéro deux",
+        "reason": "Recraché par un crapaud, balayé par Oboro, planté là en mannequin"
+      },
+      "zh": {
+        "background": [
+          "东拉诺西亚的码头边有间小屋，从来没有人多看它一眼，正因如此，两个来自多玛的忍者才在这里落了脚。月夜之胧为人严肃，恪尽职守，目前正与艾欧泽亚的饮食交战。同伴天道之燕把两个人份的笑都包了。他们渡海而来是为了追捕一名叛徒，却没料到在异国他乡发现了你这样一块材料。",
+          "今天，你结出了生平第一个印，打中了一具木人。木人表现得很有风度。接下来，胧想看看你对付会还手的东西有几分本事。先来的是鬼火，不知从什么地方飘出来的幽灵之火；然后他会召出大蟾蜍，块头足有一间酒馆那么大；要是你到那时还站得住，就由他亲自上场。“保持平常心。”他叮嘱了一句，十指交叠。码头上，几个没活儿干的搬运工已经坐在木箱上，等着看戏了。"
+        ],
+        "defeat": [
+          "平常心，丢在了蟾蜍那一关。那种舌头到底有多长，不挨上一回是想不到的。隔着十二亚尔姆，它一下子把你卷离地面，随后四周又黑又挤又潮，外头传来胧的声音，请你集中精神。大蟾蜍琢磨了片刻，皱起脸，把你吐进了港口。胧恭恭敬敬地道了歉，送它回去。他道歉的对象，是蟾蜍。",
+          "你浑身滴着水，坚持要打完最后一场。这一场的长度，等于胧从你身旁走过去的工夫。第二把刀他压根没拔。他回头看看躺在地上的你，张了张嘴，又闭上，最后说了一句：“……原来如此。”码头上的人笑得坐塌了一只木箱。燕出于好心，喊了声谁都有状态不好的日子，接着又画蛇添足地问：今天就是那种日子，对吧？",
+          "胧的村子里，对这种情形有条规矩：不如木人者，代木人而立。于是这一周剩下的日子，你就站在小屋外头，背上捆着草袋，草袋上用粉笔画了靶子，木人反倒被请进屋里避雨。搬运工朝你扔鲱鱼，一只猫学会了拿你当梯子。没有谁存心刁难你。胧每天早上都极有耐心地替你纠正站姿，然后开始投掷。",
+          "第七天，一封信寄往夕雾处，措辞客气，篇幅极短。多玛人决定自己去追捕叛徒。黄昏时分，小屋的屋顶上坐着一个戴红嘴面具的男人，看看木人，又看看你，怎么也拿不准，这两位里头究竟哪一个才是徒弟。"
+        ],
+        "title": "二号木人",
+        "reason": "被大蟾蜍吐了出来，又被胧一招放倒，最后顶替木人站了岗"
+      }
+    }
+  },
+  {
+    "battles": [84],
+    "note": "The Consequences of Anger (scholar quest) - tonberry wanderer at Bronze Lake",
+    "text": {
+      "en": {
+        "background": [
+          "Fifteen centuries ago the marines of Nym went to war in pairs, an axe in front and a book behind, and no enemy ever found a remedy for it. Alka Zolka has read all about that. He is the only member of the Marauders' Guild who reads at all, and he has talked you into bringing the old partnership back to life, together with the faerie who remembers more of it than she can say.",
+          "He has found a worthy test. Travelers have seen a tonberry by Bronze Lake, a small green creature in a hood with a lantern in one hand and a kitchen knife in the other. Outside the Wanderer's Palace you wait until dark. Then a light appears at the top of the old steps and starts to come down, one step at a time. It is in no hurry. It mumbles something about a sun, very gently, and then about rancor, not gently at all. Your faerie has stopped moving. Alka Zolka lifts his axe and asks you for support."
+        ],
+        "defeat": [
+          "You can outrun a tonberry. A child can. That is why nobody ever understands how it happens. Alka Zolka charges, and is asleep under a heap of slime that was not there a moment ago. You step back, and the lantern is nearer. You step back again and it is nearer still. All the while it walks at the same pace, step, step, step, and all the while you are explaining to yourself that there is plenty of time. The knife is quite short. It only has to reach once.",
+          "Its rancor is not satisfied with that. It takes you by the toe of your boot and sets off for the palace. It is perhaps three hundred yalms. The journey takes until the following noon. Step. Drag. Step. Drag. An entire caravan from Camp Bronze Lake comes past, stops, and has time to eat lunch. Anyone could have walked over and taken you away from it, at a stroll. But it turned its head and lifted the lantern, and they all remembered urgent business.",
+          "At each stair it lifts your head and lets it down on the next one, not out of cruelty but because that is how stairs work. Your faerie flutters along beside it. She does not once look at you. She looks at the creature in the hood as if she were trying to remember a name.",
+          "Alka Zolka wakes to empty steps. He tells the guild that the art of Nym is dead and had better stay so, and shuts the book for good. In the flooded halls below, small lanterns have gathered in a circle to see what their brother has brought home. None of them remembers being human. With you there, they remember why they hate it."
+        ],
+        "title": "The Slow Way Down",
+        "reason": "Caught by the slowest thing in Vylbrand and dragged off until noon"
+      },
+      "ja": {
+        "background": [
+          "千五百年の昔、ニームの海兵は二人一組で戦に臨んだ。前に斧、後ろに書。これを破る手立てを見つけた敵はついに現れなかった。アルカ・ゾルカは、そのすべてを本で読んでいる。斧術士ギルドで本を読むのは彼ひとりだ。そしてあなたを口説き落とし、いにしえの連携を蘇らせようとしていた。語りきれないほど多くを覚えているらしい、小さなフェアリーとともに。",
+          "試すのにうってつけの相手も見つけてきた。ブロンズレイクのほとりに、トンベリが出たという。頭巾をかぶった緑の小さな生き物で、片手に灯り、片手に包丁を提げている。ワンダラーパレスの外で日暮れを待つ。やがて古い階段の上に灯りがともり、一段、また一段と下りてきた。急ぐ様子はない。太陽がどうのと、ひどく優しく呟き、次いで怨みがどうのと、少しも優しくない声で呟く。フェアリーがぴたりと動きを止めた。アルカ・ゾルカが斧を構え、援護を頼むと言った。"
+        ],
+        "defeat": [
+          "トンベリからは逃げられる。子供でも逃げられる。だから、なぜそうなるのかは、いつも誰にも分からない。突っ込んだアルカ・ゾルカは、ついさっきまではなかった粘液の山の下で伸びていた。あなたが一歩下がると、灯りは近くなっていた。もう一歩下がると、もっと近い。その間もずっと、足取りは変わらない。ひたり、ひたり、ひたり。その間もずっと、あなたはまだ時間はあると自分に言い聞かせていた。包丁はごく短い。届くのは、一度でいいのだ。",
+          "怨みは、それでは晴れなかった。トンベリは靴の爪先を掴み、遺跡へ向かって歩き出す。せいぜい三百ヤルムの道のりに、翌日の昼までかかった。ひたり。ずるり。ひたり。ずるり。キャンプ・ブロンズレイクの隊商が通りかかり、足を止め、弁当を食べ終えるほどの時間があった。誰だろうと、散歩のついでに歩み寄って取り返せたはずである。だがトンベリが振り向いて灯りを掲げると、全員が急ぎの用を思い出した。",
+          "階段では一段ごとに、あなたの頭が持ち上がり、次の段に下ろされた。意地が悪いのではない。階段とはそういうものだ。フェアリーはその傍らをふわふわとついていく。あなたのほうは一度も見ない。頭巾の生き物を、思い出せない名前を探すような目で、ただ見つめている。",
+          "目を覚ましたアルカ・ゾルカの前には、誰もいない階段があった。ニームの技は死んだ、死なせておくのがいい。ギルドにそう告げて、彼は本を閉じた。水に沈んだ広間では、小さな灯りが輪になって、兄弟の持ち帰ったものを覗き込んでいる。自分が人間だったことを、もう誰も覚えていない。ただ、あなたを見ていると、なぜ人間が憎いのかだけは思い出せるのだった。"
+        ],
+        "title": "ひたり、ずるり",
+        "reason": "世にも歩みの遅いトンベリに捕まり、翌日の昼まで引きずられた"
+      },
+      "de": {
+        "background": [
+          "Vor fünfzehnhundert Jahren zogen die Seesoldaten von Nym paarweise in den Krieg, vorn eine Axt, dahinter ein Buch, und kein Feind fand je ein Mittel dagegen. Alka Zolka hat alles darüber gelesen. Er ist der Einzige in der Marodeurgilde, der überhaupt liest, und er hat dich überredet, die alte Partnerschaft wiederzubeleben, gemeinsam mit der Fee, die mehr davon weiß, als sie sagen kann.",
+          "Eine würdige Probe hat er auch gefunden. Am Bronzesee wurde ein Tomberry gesehen, ein kleines grünes Wesen mit Kapuze, in der einen Hand eine Laterne, in der anderen ein Küchenmesser. Vor dem Palast des Wanderers wartet ihr, bis es dunkel ist. Dann erscheint oben auf der alten Treppe ein Licht und kommt herunter, Stufe für Stufe. Es hat keine Eile. Es murmelt etwas von einer Sonne, sehr sanft, und dann etwas von Groll, gar nicht mehr sanft. Deine Fee rührt sich nicht mehr. Alka Zolka hebt die Axt und bittet dich um Beistand."
+        ],
+        "defeat": [
+          "Einem Tomberry kann man davonlaufen. Jedes Kind kann das. Darum versteht auch nie jemand, wie es passiert. Alka Zolka stürmt los und liegt gleich darauf unter einem Haufen Schleim, der eben noch nicht da war. Du weichst zurück, und die Laterne ist näher. Du weichst noch einmal zurück, und sie ist noch näher. Die ganze Zeit geht er im selben Tempo, tapp, tapp, tapp, und die ganze Zeit erklärst du dir, dass du noch reichlich Zeit hast. Das Messer ist recht kurz. Es muss nur ein einziges Mal reichen.",
+          "Seinem Groll genügt das nicht. Er packt dich an der Stiefelspitze und macht sich auf den Weg zum Palast. Es sind vielleicht dreihundert Yalme. Die Reise dauert bis zum nächsten Mittag. Tapp. Schleif. Tapp. Schleif. Eine ganze Karawane aus Camp Bronzesee kommt vorbei, hält an und hat Zeit, zu Mittag zu essen. Jeder hätte hinübergehen und dich ihm wegnehmen können, im Spazierschritt. Aber er drehte den Kopf und hob die Laterne, und da fielen allen dringende Geschäfte ein.",
+          "Auf jeder Stufe hebt sich dein Kopf und kommt auf der nächsten wieder auf, nicht aus Grausamkeit, sondern weil Treppen so sind. Deine Fee flattert nebenher. Kein einziges Mal sieht sie dich an. Sie sieht das Wesen unter der Kapuze an, als suchte sie nach einem Namen.",
+          "Alka Zolka erwacht vor leeren Stufen. Der Gilde sagt er, die Kunst von Nym sei tot und bleibe es besser auch, und klappt das Buch für immer zu. Unten in den gefluteten Hallen stehen kleine Laternen im Kreis und betrachten, was ihr Bruder nach Hause gebracht hat. Dass sie einmal Menschen waren, weiß keiner mehr. Bei deinem Anblick fällt ihnen nur wieder ein, warum sie Menschen hassen."
+        ],
+        "title": "Tapp, schleif",
+        "reason": "Vom langsamsten Geschöpf Vylbrands erwischt und bis Mittag fortgeschleift"
+      },
+      "fr": {
+        "background": [
+          "Il y a quinze cents ans, les marins-soldats de Nym partaient en guerre deux par deux, une hache devant, un livre derrière, et aucun ennemi n'y trouva jamais de parade. Alka Zolka a tout lu là-dessus. Il est d'ailleurs le seul à lire, à la Guilde des maraudeurs, et il a réussi à vous entraîner dans la résurrection de ce vieux partenariat, en compagnie de la fée qui s'en souvient mieux qu'elle ne sait le dire.",
+          "Il a aussi trouvé l'épreuve idéale. On a vu un tomberry près du lac d'Airain, une petite créature verte à capuche, une lanterne dans une main, un couteau de cuisine dans l'autre. Devant le Palais du Vagabond, vous attendez la nuit. Alors une lumière paraît en haut du vieil escalier et commence à descendre, une marche à la fois. Elle n'est pas pressée. Elle murmure quelque chose à propos d'un soleil, très doucement, puis à propos de rancune, plus du tout doucement. Votre fée ne bouge plus. Alka Zolka lève sa hache et vous demande de le soutenir."
+        ],
+        "defeat": [
+          "On peut distancer un tomberry. Un enfant le peut. C'est pourquoi nul ne comprend jamais comment cela arrive. Alka Zolka charge et se retrouve étendu sous un amas visqueux qui n'était pas là l'instant d'avant. Vous reculez, et la lanterne est plus près. Vous reculez encore, elle l'est davantage. Pendant tout ce temps, elle avance du même pas, pat, pat, pat, et pendant tout ce temps, vous vous répétez que rien ne presse. Le couteau est assez court. Il suffit qu'il porte une fois.",
+          "Sa rancune ne s'en contente pas. La créature vous saisit par le bout de la botte et se met en route vers le palais. Il y a peut-être trois cents yalms. Le voyage dure jusqu'au lendemain midi. Pat. Frrt. Pat. Frrt. Toute une caravane du Camp du lac d'Airain passe, s'arrête et a le temps de déjeuner. N'importe qui aurait pu aller vous reprendre, en flânant. Mais la capuche s'est tournée, la lanterne s'est levée, et chacun s'est souvenu d'une affaire urgente.",
+          "À chaque marche, votre tête se soulève et retombe sur la suivante, non par cruauté, mais parce que les escaliers sont ainsi faits. Votre fée voltige à côté. Pas une fois elle ne vous regarde. Elle regarde l'être à capuche, comme si elle cherchait un nom.",
+          "Alka Zolka se réveille devant un escalier vide. À la guilde, il déclare que l'art de Nym est mort et qu'il vaut mieux l'y laisser, puis il referme le livre pour toujours. En bas, dans les salles noyées, de petites lanternes font cercle autour de ce que leur frère a rapporté. Aucune ne se rappelle avoir été humaine. En vous voyant, elles se rappellent seulement pourquoi elles détestent les hommes."
+        ],
+        "title": "À pas de tomberry",
+        "reason": "La créature la plus lente de Vylbrand vous rattrape et vous traîne au palais"
+      },
+      "zh": {
+        "background": [
+          "一千五百年前，尼姆的海兵总是两人一组上战场，前面一把斧头，后面一本书，从来没有哪个敌人想出过破解的办法。这些事，阿尔卡·佐尔卡全在书上读过。斧术师行会里会看书的也只有他一个。他说动了你，要一起让这套古老的配合重见天日，同行的还有那只小仙女，她记得的远比她说得出来的多。",
+          "合适的试炼对象他也找好了。有人在石绿湖边看见一只冬贝利，小小的，绿绿的，戴着兜帽，一手提灯，一手拎着菜刀。你们在放浪神古神殿外等到天黑。古老的石阶顶上亮起一点灯光，开始往下走，一次一级，一点也不着急。它嘟囔着什么太阳，语气温柔极了；接着又嘟囔起怨恨，语气一点也不温柔了。你的小仙女忽然一动不动。阿尔卡·佐尔卡举起斧头，请你在后面支援。"
+        ],
+        "defeat": [
+          "冬贝利是跑得过的，连小孩都跑得过。所以从来没有人弄得懂，事情到底是怎么发生的。阿尔卡·佐尔卡冲了上去，转眼就躺在了一堆黏液底下，而那堆黏液刚才分明还不在那儿。你退一步，灯光近了一些；再退一步，又近了一些。它始终是同样的步子，啪嗒，啪嗒，啪嗒；你也始终在对自己说，时间还多得很。那把菜刀相当短。不过，够得着一次就行了。",
+          "它的怨恨并没有因此消解。它攥住你的靴尖，动身回神殿去。总共也就三百来亚尔姆，却一直走到第二天中午。啪嗒，拖。啪嗒，拖。石绿湖营地的一整支商队从旁边经过，停下来，甚至有工夫吃完一顿午饭。随便哪个人散着步走过去，就能把你从它手里抢回来。可是它扭过头，举了举灯，大家便都想起自己还有急事。",
+          "上台阶的时候，你的脑袋每抬起来一次，就在下一级落下去一次。这不是残忍，楼梯就是这个样子的。小仙女在旁边扑扇着翅膀跟着走，一次也没有看你。她一直看着兜帽底下的那个小东西，仿佛在努力想起一个名字。",
+          "阿尔卡·佐尔卡醒来时，石阶上已经空了。他对行会的人说，尼姆的技艺死了，还是让它死着比较好，然后把书永远合上了。在水淹的大厅里，一盏盏小灯围成一圈，打量着兄弟带回家来的东西。它们谁也不记得自己曾经是人，只是一看见你，就想起了自己为什么憎恨人。"
+        ],
+        "title": "慢慢走，不着急",
+        "reason": "被全岛走得最慢的冬贝利追上，一路拖到了第二天中午"
+      }
+    }
+  }
+]

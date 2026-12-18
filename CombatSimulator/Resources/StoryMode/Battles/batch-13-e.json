@@ -1,0 +1,314 @@
+[
+  {
+    "battles": [
+      2147488728
+    ],
+    "note": "Dreams of a New Day (tank role quest) - Leophyne the Unchivalrous with the Cradle of the Sleepless, Sea of Clouds",
+    "text": {
+      "en": {
+        "background": [
+          "In a village in Tural they used to keep an artifact that let one warrior go without sleep for ever, as long as another slept in his stead. Tentoawa was the one awake. Loazenikwe was the one who slept. Then the Cradle of the Sleepless was stolen, and it turned up in Ishgard in the hands of Leophyne, once a knight, and now a woman with a grudge against everything that wears the uniform.",
+          "She can put a man to sleep at a hundred paces, and take his strength for herself. The Temple Knights and the Zundu had meant to lure her out with a friendly visit. She was quicker. The first airship has come down out of a clear sky beside the dancers, its pilot snoring at the wheel. Now she stands on the wreck with the Cradle under her arm and asks if you liked her present. Tentoawa and Loazenikwe are at your side, both awake. You have come to shield them."
+        ],
+        "defeat": [
+          "You have stopped lances, claws and cannonballs. You cannot stop a yawn. It starts somewhere behind the jaw, a little one, and Leophyne laughs out loud. “Oh, do go on, hold the line! Don't mind me!” The shield arm sinks. The knees consider sitting down for a moment, only for a moment. She taps you on the forehead with one finger, and you go over, and the whole of your strength runs out along that finger into her.",
+          "You do not die, you snore. She has them fetch the ship's mattress, and lays you on it with your hands folded and a boot under your head. Your armor she takes off you with no hurry, tries on, and finds too big. She hangs it on the figurehead of the wreck. When the second ship with the rest of the knights arrives, its crew sees you lying at your post, smiling, while Loazenikwe screams your name, until she too is told good night.",
+          "It is a week before you are found by someone willing to carry you. In Ishgard they put your bed up in the Congregation so that physicians may look at it, and later in the corridor, because it is in the way, and at last in the market, where it costs a gil to try and wake you. Pans are tried, and trumpets, and cold water. Guards who nod off on duty are brought in front of your bed and made to apologize to it.",
+          "Of the Zundu and their guests it is said that each has murdered the other, and nobody is awake who knows better. Fog lies over the Pillars, or what they take for fog. One by one the lamps go out, the bells fall silent in the middle of the hour, and somewhere above the sleeping city there is one set of footsteps, very lively, which has all the night to itself."
+        ],
+        "title": "Asleep at the Post",
+        "reason": "Leophyne put you out with one finger, and Ishgard sold tickets"
+      },
+      "ja": {
+        "background": [
+          "トラルのある里に、戦士ひとりが永久に眠らずにいられる祭器が伝わっていた。代わりに誰かが眠り続けるなら、である。眠らぬ者がテントーワで、眠る者がローデニケだった。そのイッカクの祭器が盗まれ、現れた先がイシュガルドだ。手にしていたのはレオフィーヌ。かつての騎士で、今は制服を着たものすべてを恨む女である。",
+          "彼女は離れた相手を眠らせ、その力を自分のものにしてしまう。神殿騎士団とズンド族は、親善訪問を装っておびき出すつもりだった。だが向こうのほうが早かった。雲ひとつない空から、最初の飛空艇が踊り手たちのそばへ落ちてきた。操舵士は舵輪にもたれて鼾をかいている。残骸の上に祭器を抱えて立ち、彼女は、贈り物は気に入ったかと訊いた。両脇にはテントーワとローデニケ。今日はふたりとも起きている。あなたは、ふたりの盾になるために来た。"
+        ],
+        "defeat": [
+          "槍も、爪も、砲弾も止めてきた。だが、あくびは止められない。顎の奥に小さいのがひとつ生まれ、レオフィーヌが声を上げて笑った。「ほらほら、守ってみなよ。あたしのことは気にせずにさ！」。盾を持つ腕が下がる。膝が、ほんの少しだけ座ろうかと考える。額を指一本でつつかれて、あなたは倒れた。力はそっくり、その指を伝って彼女に流れ込んでいった。",
+          "死んだのではない。鼾をかいていた。彼女は船の寝具を運ばせ、あなたを寝かせて両手を組ませ、頭の下に長靴を敷いてやった。鎧はゆっくり外して自分で着てみて、大きすぎるとわかると、残骸の船首に引っかけた。残りの騎士を乗せた二隻目が着いたとき、乗員が見たのは、持ち場で微笑んで眠るあなたと、その名を叫び続けるローデニケだった。彼女もやがて、おやすみ、と言われた。",
+          "運んでやろうという者に見つかるまで、一週間かかった。イシュガルドでは医者に診せるため神殿騎士団本部に寝台を置き、邪魔なので廊下へ出し、最後は市場に置いた。一ギルで誰でも起こしてみてよい。鍋が試され、喇叭が試され、冷水が試された。当番中に舟を漕いだ衛兵は、あなたの寝台の前へ連れてこられ、頭を下げさせられる決まりになった。",
+          "ズンド族と客人とは、互いに殺し合ったことにされた。そうでないと知る者で、起きている者はひとりもいない。霧が皇都の上層を覆った。皆が霧だと思っているものが。明かりがひとつずつ消え、鐘は時を告げる途中で黙った。眠る都のどこか高いところで、足音がひとつだけ、やけに軽やかに響いている。長い夜をまるごと独り占めして。"
+        ],
+        "title": "当番中の居眠り",
+        "reason": "レオフィーヌの指一本で眠らされ、一ギルの見世物になった"
+      },
+      "de": {
+        "background": [
+          "In einem Dorf in Tural hütete man ein Artefakt, dank dem ein Krieger niemals schlafen musste, solange ein anderer Mensch an seiner Stelle schlief. Tentoawa war der Wache. Loazenikwe war die Schlafende. Dann wurde die Wiege der Schlaflosen gestohlen und tauchte in Ishgard wieder auf, in den Händen von Leophyne, die einmal eine Ritterin war und nun gegen alles einen Groll hegt, was Uniform trägt.",
+          "Auf hundert Schritt schläfert sie einen ein und nimmt sich dessen Kraft. Die Tempelritter und die Zundo wollten sie mit einem Freundschaftsbesuch aus der Reserve locken. Sie war schneller. Das erste Luftschiff ist aus heiterem Himmel neben den Tänzern niedergegangen, der Steuermann schnarcht am Ruder. Nun steht sie auf dem Wrack, die Wiege unter dem Arm, und fragt, ob euch ihr Geschenk gefällt. Neben dir stehen Tentoawa und Loazenikwe, beide wach. Du bist hier, um sie zu beschützen."
+        ],
+        "defeat": [
+          "Lanzen hast du schon aufgehalten, Klauen und Kanonenkugeln. Ein Gähnen kannst du nicht aufhalten. Es beginnt irgendwo hinter dem Kiefer, ein ganz kleines, und Leophyne lacht laut heraus. „Nur zu, halt die Stellung! Lass dich von mir nicht stören!“ Dein Schildarm sinkt. Die Knie erwägen, sich kurz zu setzen, wirklich nur kurz. Sie tippt dir mit einem Finger an die Stirn, du kippst um, und deine ganze Kraft läuft an diesem Finger entlang zu ihr hinüber.",
+          "Du stirbst nicht, du schnarchst. Sie lässt die Schiffsmatratze holen und bettet dich darauf, die Hände gefaltet, einen Stiefel unter dem Kopf. Deine Rüstung nimmt sie dir in aller Ruhe ab, probiert sie an, findet sie zu groß und hängt sie an die Galionsfigur des Wracks. Als das zweite Schiff mit den übrigen Rittern eintrifft, sieht die Besatzung dich auf deinem Posten liegen und lächeln, während Loazenikwe deinen Namen schreit, bis man auch ihr eine gute Nacht wünscht.",
+          "Eine Woche vergeht, bis dich jemand findet, der dich tragen mag. In Ishgard stellt man dein Bett erst ins Hauptquartier der Tempelritter, damit die Ärzte es begutachten, dann in den Gang, weil es stört, und zuletzt auf den Markt, wo man für einen Gil versuchen darf, dich zu wecken. Man versucht es mit Pfannen, mit Trompeten und mit kaltem Wasser. Wer auf Wache einnickt, wird vor dein Bett geführt und muss sich bei ihm entschuldigen.",
+          "Von den Zundo und ihren Gästen heißt es, sie hätten einander umgebracht, und wer es besser wüsste, der schläft. Über der Oberstadt liegt Nebel, oder was man dort für Nebel hält. Eine Lampe nach der anderen erlischt, die Glocken verstummen mitten in der Stunde, und irgendwo hoch über der schlafenden Stadt geht noch jemand umher, sehr munteren Schrittes, und hat die ganze Nacht für sich."
+        ],
+        "title": "Auf Posten eingenickt",
+        "reason": "Ein Fingertipp von Leophyne, und Ishgard zahlte, um dich zu wecken"
+      },
+      "fr": {
+        "background": [
+          "Dans un village du Tural, on gardait un totem qui permettait à un guerrier de ne jamais dormir, pourvu qu'une autre personne dorme à sa place. Tentoawa était celui qui veillait, Loazenikwe celle qui dormait. Puis le totem du Narval fut volé, et il reparut à Ishgard entre les mains de Leophyne, jadis templière, aujourd'hui fâchée avec tout ce qui porte l'uniforme.",
+          "À cent pas, elle vous endort son monde et s'approprie sa force. Les templiers et les Zundu comptaient l'attirer par une visite de courtoisie. Elle a été plus rapide. Le premier aéronef est tombé d'un ciel sans nuage à côté des danseurs, le pilote ronflant sur la barre. La voici debout sur l'épave, le totem sous le bras, qui demande si son cadeau vous plaît. À vos côtés, Tentoawa et Loazenikwe, éveillés l'un et l'autre. Vous êtes là pour leur servir de rempart."
+        ],
+        "defeat": [
+          "Vous avez arrêté des lances, des griffes et des boulets. Un bâillement ne s'arrête pas. Il naît quelque part derrière la mâchoire, tout petit, et Leophyne éclate de rire. « Mais je t'en prie, tiens la ligne ! Fais comme si je n'étais pas là ! » Votre bras s'abaisse. Vos genoux envisagent de s'asseoir un instant, juste un instant. Elle vous touche le front du bout d'un doigt, vous basculez, et toute votre force s'écoule le long de ce doigt, jusqu'à elle.",
+          "Vous ne mourez pas, vous ronflez. Elle fait apporter le matelas du bord et vous y installe, les mains jointes, une botte sous la tête. Votre armure, elle la retire sans se presser, l'essaie, la trouve trop grande et l'accroche à la proue de l'épave. Quand le second navire arrive avec le reste des templiers, l'équipage vous découvre à votre poste, un sourire aux lèvres, tandis que Loazenikwe hurle votre nom, jusqu'à ce qu'on lui souhaite bonne nuit à elle aussi.",
+          "Il faut une semaine pour qu'une bonne âme accepte de vous porter. À Ishgard, on dresse votre lit au quartier général, pour que les médecins l'examinent, puis dans le couloir, parce qu'il gêne, et enfin au marché, où l'on paie un gil pour tenter de vous réveiller. On essaie les casseroles, les trompettes, l'eau froide. Tout garde qui pique du nez pendant son service est amené devant votre lit et doit lui présenter ses excuses.",
+          "Des Zundu et de leurs invités, on raconte qu'ils se sont entre-tués, et qui saurait le contraire dort à poings fermés. Une brume couvre les hauts quartiers, ou ce qu'on prend pour de la brume. Les lampes s'éteignent une à une, les cloches se taisent au milieu de l'heure, et quelque part au-dessus de la ville endormie résonne un pas, un seul, très alerte, qui a toute la nuit pour lui."
+        ],
+        "title": "Sommeil de plomb",
+        "reason": "Leophyne vous a endormi d'un doigt ; au marché, l'essai coûte un gil"
+      },
+      "zh": {
+        "background": [
+          "图拉尔的某个村子里，从前供奉着一件祭器。它能让一位战士永远不必睡觉，只要有另一个人替他一直睡着。醒着的是特恩托瓦，睡着的是洛泽尼凯。后来祭器被偷走，在伊修加德重新露面时，握在一个叫莱奥菲娜的女人手里。她曾是骑士，如今对一切穿制服的人都怀恨在心。",
+          "隔着老远，她就能让人倒头大睡，再把对方的力气据为己有。神殿骑士团和尊杜族本想借一次友好访问引她现身，可她快了一步。第一艘飞空艇从万里无云的天上掉下来，落在跳舞的人们旁边，舵手趴在舵轮上打着呼噜。此刻她抱着祭器站在残骸上，问你们喜不喜欢这份礼物。特恩托瓦和洛泽尼凯就在你身旁，今天两个人都醒着。你来，是为了做他们的盾。"
+        ],
+        "defeat": [
+          "你挡下过长枪，挡下过利爪，也挡下过炮弹。可是哈欠你挡不住。它从腮帮子后面冒出来，小小的一个，莱奥菲娜当场大笑：“继续守啊！不用管我！”持盾的胳膊沉了下去。膝盖在考虑要不要坐一会儿，真的只坐一小会儿。她伸出一根手指，在你额头上点了点，你就倒了，全身的力气顺着那根手指，统统流进了她的身体。",
+          "你没有死，你在打呼噜。她叫人搬来船上的床垫，让你躺好，双手交叠，脑袋底下垫了只靴子。她不紧不慢地卸下你的铠甲，自己试了试，嫌大，便挂在了残骸的船头上。载着其余骑士的第二艘船赶到时，船员们看见你躺在岗位上，面带微笑，洛泽尼凯正拼命喊着你的名字，直到也有人对她说了声晚安。",
+          "过了一个星期，才有人发现你，并且愿意把你抬回去。在伊修加德，你的床先摆在骑士团总部，供医师们会诊；后来嫌碍事，挪到了走廊；最后摆到了集市上，花一个金币，谁都可以试着叫醒你。有人敲锅，有人吹号，有人泼凉水。站岗时打瞌睡的卫兵，会被押到你的床前，向这张床赔礼道歉。",
+          "外面都传说尊杜族和他们的客人自相残杀，知道实情的人，没有一个醒着。皇都上层笼罩着一片雾，至少人们以为那是雾。灯一盏接一盏地熄了，钟声敲到一半没了下文。在这座沉睡的城市上方，还有一个脚步声，精神抖擞，独占着整个漫漫长夜。"
+        ],
+        "title": "站岗时睡着了",
+        "reason": "莱奥菲娜一根手指把你点睡，全城花一金币来叫你起床"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488719
+    ],
+    "note": "An Antidote for Anarchy (healer role quest) - Ellerete Venomheart at Brayflox's Longstop, with Kokonowa; ally Loashkana",
+    "text": {
+      "en": {
+        "background": [
+          "The Heartsting is an heirloom of Loashkana's people, a scorpion's gift that can cure any poison there is. It can also make any poison there is, and this interested Ellerete more. She stole it, crossed the ocean with it, and has since been improving the drinking water of Vylbrand, for a joke. First it was elixirs that gave you hiccups. Then it was a lake.",
+          "Today she has taken over Brayflox's Longstop with an army of mammets, because it has the spring from which half the island drinks. Her companion Kokonowa has tasted the new mixture, as he tastes all of them, and advises against it. Brayflox is hopping mad outside the gate. Loashkana, with her bow drawn, walks in front of you and trusts you to keep her alive. Ellerete is beaming. She had hoped so much that somebody would come and try it."
+        ],
+        "defeat": [
+          "You are good at undoing things. You undo the first poison, and the second, and the one that comes disguised as the cure for the second. Ellerete squeals with pleasure at every one. “Ooh, quick! Now this! Now both!” She has more colors than you have breath. When at last you reach for the remedy of your own stupor you find that you cannot remember how it goes, and you sit down in the spring with a splash and the politest of hiccups.",
+          "“Subject one,” says Kokonowa, licking his pencil. They prop you up against the pump. For three days you are given a spoonful of everything, and you turn green, then plaid, your hair stands on end, and for an entire afternoon you bark. He writes it down and compares it with his own experiences, almost wistfully. Your robe they cut up for filters. Your staff turns out to be excellent for stirring.",
+          "When nothing you do is new anymore, she has the mammets carry you round the camp in a litter, with a label on your chest like a bottle: SHAKE WELL. They do so at every corner. The goblins have been locked in the larder and must look on through the slats. Brayflox covers the eyes of the little ones, but one can hear the sloshing.",
+          "Then Ellerete tips the big vat into the spring, and throws you in after it, for the aroma. By evening it has reached the wells of Limsa Lominsa. Nobody dies, for that would spoil the fun. A whole city barks at the moon. Ships run onto the rocks because the pilots are seeing double, and the two of them sit hand in hand up on the cliff with a picnic. Loashkana's people wait at home for a chest that will not come, and have begun to be careful of scorpions."
+        ],
+        "title": "Shake Well Before Use",
+        "reason": "Ellerete tried every poison on you, then steeped you in the spring"
+      },
+      "ja": {
+        "background": [
+          "サソリの祭器は、ローシュカナの一族に伝わる宝だ。どんな毒でも消すことができる。そして、どんな毒でも作ることができる。エルレットが心惹かれたのは後のほうだった。彼女はそれを盗んで海を渡り、以来、バイルブランド島の飲み水をせっせと改良している。イタズラのために。初めは、しゃっくりの出る薬だった。次は、湖だった。",
+          "今日は魔法人形の群れを率いてブレイフロクスの野営地を乗っ取った。島の半分が飲む水源がここにあるからだ。相棒のココノワはいつもどおり新作の味見を済ませ、おすすめはしないと言っている。門の外ではブレイフロクスが跳ねて怒っていた。弓を引き絞ったローシュカナが、命はあなたに預けたとばかりに前を歩く。エルレットは満面の笑みだった。誰か試しに来てくれないかと、楽しみに待っていたのである。"
+        ],
+        "defeat": [
+          "打ち消すことなら得意だ。ひとつ目の毒を消し、ふたつ目を消し、ふたつ目の解毒薬に化けた三つ目も消した。そのたびにエルレットが嬉しい悲鳴を上げる。「早く早く！　次これ！　今度は両方～！」。彼女の持つ色の数は、あなたの息より多かった。自分の痺れを治す番になって、手順がどうしても思い出せない。あなたは水源に尻もちをつき、たいへん礼儀正しいしゃっくりをひとつした。",
+          "「被験者一号」とココノワが鉛筆を舐めた。ポンプに寄りかからされ、三日の間、あらゆるものをひと匙ずつ飲まされた。緑になり、格子柄になり、髪が残らず逆立ち、ある日の午後はずっと犬のように吠えていた。彼はそれを書き留め、自分の経験と比べて、どこか懐かしそうにしている。ローブは濾し布に切り分けられた。杖は、かき混ぜるのに具合がよかった。",
+          "もう目新しい症状が出なくなると、あなたは人形たちの担ぐ輿に載せられて野営地を回った。瓶のように、胸に札が貼ってある。『よく振ってからお使いください』。人形たちは角を曲がるたび、律儀にそうした。食料庫に閉じ込められたゴブリンたちは、板の隙間からそれを見せられた。ブレイフロクスが小さい者の目を覆ったが、ちゃぷちゃぷという音までは隠せなかった。",
+          "それからエルレットは大樽を水源に空け、香りづけだと言ってあなたも放り込んだ。夕方には、リムサ・ロミンサの井戸に届いていた。誰も死なない。死んだらつまらないからだ。街中が月に向かって吠えた。操舵士には灯台が二つ見え、船は岩に乗り上げていく。ふたりは弁当を広げ、崖の上からそれを眺めていた。ローシュカナの故郷では、戻らない宝を待つ人々が、サソリを怖がり始めている。"
+        ],
+        "title": "よく振ってお飲みください",
+        "reason": "エルレットの新作毒を全種類試飲させられ、水源に漬け込まれた"
+      },
+      "de": {
+        "background": [
+          "Herzstich ist ein Erbstück von Loashkanas Volk, das Geschenk eines Skorpions, und heilt jedes Gift, das es gibt. Es kann auch jedes Gift herstellen, das es gibt, und das fand Ellerete spannender. Sie hat es gestohlen, ist damit übers Meer gefahren und verbessert seither zum Spaß das Trinkwasser von Vylbrand. Erst waren es Tränke, von denen man Schluckauf bekam. Dann war es ein See.",
+          "Heute hat sie mit einem Heer von Marionetten Brüllvolx' Langrast besetzt, denn hier entspringt das Wasser, aus dem die halbe Insel trinkt. Ihr Gefährte Kokonowa hat wie immer vorgekostet und rät von der neuen Mischung ab. Vor dem Tor hüpft Brüllvolx vor Wut. Loashkana geht mit gespanntem Bogen vor dir her und verlässt sich darauf, dass du sie am Leben hältst. Ellerete strahlt. Sie hatte so gehofft, dass jemand zum Probieren vorbeikommt."
+        ],
+        "defeat": [
+          "Im Rückgängigmachen bist du gut. Du hebst das erste Gift auf, das zweite und auch das dritte, das sich als Gegengift zum zweiten verkleidet hat. Ellerete quietscht jedes Mal vor Vergnügen. „Schnell, schnell! Jetzt das! Jetzt beide!“ Sie hat mehr Farben als du Atem. Als du schließlich dich selbst von der Benommenheit heilen willst, fällt dir nicht mehr ein, wie das geht. Mit einem Platsch setzt du dich in die Quelle und hickst, ausgesprochen höflich.",
+          "„Versuch Nummer eins“, sagt Kokonowa und leckt seinen Bleistift an. Sie lehnen dich an die Pumpe. Drei Tage lang bekommst du von allem einen Löffel. Du wirst grün, dann kariert, dir stehen alle Haare zu Berge, und einen ganzen Nachmittag lang bellst du. Er notiert es und vergleicht es beinahe gerührt mit seinen eigenen Erfahrungen. Deine Robe zerschneiden sie zu Filtern. Dein Stab eignet sich vorzüglich zum Umrühren.",
+          "Als an dir nichts Neues mehr zu entdecken ist, lässt sie dich von den Marionetten auf einer Sänfte durchs Lager tragen, mit einem Etikett auf der Brust wie eine Flasche: VOR GEBRAUCH SCHÜTTELN. Das tun sie auch, an jeder Ecke. Die Goblins sitzen eingesperrt in der Speisekammer und müssen durch die Ritzen zusehen. Brüllvolx hält den Kleinen die Augen zu. Das Gluckern hört man trotzdem.",
+          "Dann kippt Ellerete den großen Bottich in die Quelle und wirft dich hinterher, fürs Aroma. Am Abend ist es in den Brunnen von Limsa Lominsa angekommen. Niemand stirbt, das verdürbe ja den Spaß. Eine ganze Stadt bellt den Mond an. Schiffe laufen auf Grund, weil die Lotsen zwei Leuchttürme sehen, und die beiden sitzen oben auf der Klippe beim Picknick. Daheim wartet Loashkanas Volk auf ein Erbstück, das nicht kommt, und fängt an, sich vor Skorpionen zu fürchten."
+        ],
+        "title": "Vorher gut schütteln",
+        "reason": "Ellerete probierte jedes Gift an dir aus und kippte dich in die Quelle"
+      },
+      "fr": {
+        "background": [
+          "Le totem du Scorpion est l'héritage du peuple de Loashkana. Il guérit n'importe quel poison. Il fabrique aussi n'importe quel poison, et c'est ce qui a séduit Ellerete. Elle l'a volé, elle a passé l'océan avec lui, et depuis, pour rire, elle améliore l'eau potable de Vylbrand. Ce furent d'abord des potions qui donnaient le hoquet. Puis ce fut un lac.",
+          "Aujourd'hui, à la tête d'une armée de pantins, elle occupe le Bivouac de Brayflox, car la moitié de l'île boit à cette source. Son compère Kokonowa a goûté le nouveau mélange, comme il les goûte tous, et le déconseille. Devant l'entrée, Brayflox trépigne de rage. Loashkana avance, l'arc bandé, et compte sur vous pour la garder en vie. Ellerete est aux anges. Elle espérait tellement que quelqu'un viendrait essayer."
+        ],
+        "defeat": [
+          "Défaire, vous savez faire. Vous défaites le premier poison, et le deuxième, et le troisième, qui s'était déguisé en antidote du deuxième. Chaque fois, Ellerete pousse un petit cri de joie. « Vite, vite ! Celui-là ! Et maintenant les deux ! » Elle a plus de couleurs que vous n'avez de souffle. Quand vient le moment de dissiper votre propre torpeur, la formule vous échappe. Vous vous asseyez dans la source avec un grand plouf et un hoquet des plus polis.",
+          "« Sujet numéro un », dit Kokonowa en léchant son crayon. On vous adosse à la pompe. Trois jours durant, vous recevez une cuillerée de tout. Vous virez au vert, puis à l'écossais, vos cheveux se dressent, et tout un après-midi, vous aboyez. Il prend des notes et compare avec ses propres expériences, non sans attendrissement. On découpe votre robe pour en faire des filtres. Votre bâton se révèle excellent pour touiller.",
+          "Quand vous n'avez plus rien de nouveau à offrir, elle vous fait porter par les pantins en litière à travers le camp, une étiquette sur la poitrine comme sur un flacon : BIEN AGITER. Ils s'y appliquent à chaque tournant. Les gobelins, enfermés dans le cellier, doivent regarder entre les planches. Brayflox cache les yeux des petits, mais on entend le clapotis.",
+          "Puis Ellerete vide la grande cuve dans la source et vous y jette à la suite, pour l'arôme. Le soir même, cela atteint les puits de Limsa Lominsa. Personne ne meurt, ce serait gâcher le plaisir. Une ville entière aboie à la lune. Les navires s'échouent parce que les pilotes voient deux phares, et nos deux compères pique-niquent en haut de la falaise. Chez Loashkana, on attend un trésor qui ne reviendra pas, et l'on commence à se méfier des scorpions."
+        ],
+        "title": "Bien agiter",
+        "reason": "Ellerete a testé tous ses poisons sur vous, puis infusé le reste"
+      },
+      "zh": {
+        "background": [
+          "洛苏卡纳的族人世代守护着一件蝎子的祭器。世上的任何毒，它都能解；世上的任何毒，它也都能造，而艾尔蕾特感兴趣的是后一样。她偷走祭器，漂洋过海，从此孜孜不倦地改良着拉诺西亚的饮用水，纯粹为了好玩。起初是喝了会打嗝的药水，后来是一整座湖。",
+          "今天，她带着一大群魔法人偶占领了布雷福洛克斯野营地，因为半座岛喝的水都从这里流出去。搭档可可诺瓦照例尝过了新配方，他的意见是不推荐。大门外，布雷福洛克斯气得直蹦。洛苏卡纳拉满了弓走在前面，把性命交给了你。艾尔蕾特笑得合不拢嘴，她一直盼着有人来试喝呢。"
+        ],
+        "defeat": [
+          "解毒是你的拿手好戏。第一种毒你解了，第二种你也解了，连伪装成第二种解药的第三种都解了。每解一种，艾尔蕾特就开心地尖叫一声：“快快快！现在是这个！现在两个一起！”她的颜色比你的气息还多。等轮到给自己驱散昏沉的时候，你怎么也想不起该怎么做，扑通一声坐进了泉水里，非常有礼貌地打了个嗝。",
+          "“一号受试者。”可可诺瓦舔了舔铅笔尖。他们让你靠着水泵坐好，一连三天，每样都喂你一勺。你变绿了，又变成了格子花纹，头发根根竖起，有一整个下午你都在学狗叫。他一一记下，还拿自己当年的经历来比较，神情颇为怀念。你的长袍被剪开做了滤布，你的法杖用来搅拌，顺手极了。",
+          "等你身上再也出不了新花样，她就让人偶们用轿子抬着你在营地里转圈，胸口像药瓶一样贴着标签：“服用前请摇匀”。每到转弯处，它们都会照办。哥布林们被锁在粮仓里，只能从木板缝里看着。布雷福洛克斯捂住了小家伙们的眼睛，可是那咣当咣当的水声还是听得见。",
+          "然后，艾尔蕾特把大桶倒进泉眼，又把你也扔了进去，说是提提味。到了傍晚，它已经流进利姆萨·罗敏萨的水井。没有人死，死了就不好玩了。一整座城市对着月亮汪汪叫。舵手们看见了两座灯塔，船一艘接一艘地撞上礁石，而那两个人正坐在悬崖上野餐。在洛苏卡纳的故乡，族人还在等着一件回不来的宝物，并且渐渐开始害怕蝎子了。"
+        ],
+        "title": "服用前请摇匀",
+        "reason": "艾尔蕾特拿你试遍了所有新毒药，最后把你泡进了水源"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488721
+    ],
+    "note": "A Hunter True (melee role quest) - Samidare the shapeshifter in Bardam's Mettle, with Kuiyki, Magnai",
+    "text": {
+      "en": {
+        "background": [
+          "Samidare owns no face that anyone has seen. He owns a stolen cocoon from the forests of Tural, and with it he can be whoever he likes. He has been a friend, a lord, and several times you, and wherever he had been there was soon a war. Kuiyki has been hunting him across the sea, for he killed I'toca, the finest hunter of her village. She was a poor shot, until somebody thought to buy her a pair of spectacles.",
+          "The trail leads to Bardam's Mettle on the Azim Steppe. There you find Magnai of the Oronir, scarlet to the ears, while Sadu of all people whispers that she has always loved him and that he really ought to march on Doma. It is a fine performance, but Sadu would sooner eat her own horse. Once unmasked, the thing in Sadu's shape knocks Magnai cold and sighs. Then it looks at Kuiyki, and smiles with I'toca's mouth."
+        ],
+        "defeat": [
+          "You fight a huntress, a samurai, a warlord, and whatever comes next, and each of them knows your habits, for he has been you for weeks at a time. “I always did find the left side awkward,” he remarks, and strikes it. Kuiyki has an arrow on the string and does not let fly, because there are two of you now. One is on the ground. One is standing over it, out of breath, saying, “It's all right. It's over. I got him.” Her spectacles are fogged. She lowers her bow.",
+          "That is the last time she makes that mistake, or any. Samidare rolls you over with his foot, which is your foot, and tuts. He takes your weapon and your armor, since a costume should be complete, buckles on your belt, and corrects the parting of your hair. “You slouch, did you know? I've been told I do you much better.” You he wraps in a sheepskin, sews up down the front with a few quick stitches, and pushes out into the flock.",
+          "So you are present when the hero of the Steppe rides into Reunion that evening, with poor Kuiyki's bow across the saddle, and weeps before the assembled tribes. Doma has done this, says the hero. Doma has broken faith. You lie between two ewes with your face in the grass. A dog pushes you in from the edge now and then. Cirina steps over you on her way to the front, so that she may hear better.",
+          "Nobody doubts you. That is what you have spent all those years for. Magnai, who wakes with a headache and a broken heart, is the first to shout for war, and the horses go down toward the Yanxian plain like a flood. Hien rides out alone to meet you, with his arms spread wide. In autumn the shepherds count their sheep and find there is one too many. It has not grown any wool."
+        ],
+        "title": "Better Than the Original",
+        "reason": "Samidare took your face, your gear and your war, and left you as a sheep"
+      },
+      "ja": {
+        "background": [
+          "サミダレの素顔を見た者はいない。持っているのは、トラルの森から盗んだアゲハの祭器だけだ。それさえあれば、誰にでもなれる。友にも、領主にも、そして何度かは、あなたにもなった。彼の去ったあとには、いつも戦が起きる。海を越えて彼を追うのはクイーキ。里一番の狩人イットカを殺された仇討ちである。矢のまるで当たらない狩人だったが、それも誰かが眼鏡を思いつくまでのことだった。",
+          "足跡は、アジムステップのバルダム覇道へ続いていた。そこではオロニル族のマグナイが耳まで赤くなっていて、よりによってサドゥが、昔から好きだった、だから一緒にドマを攻めてくれ、と囁いている。見事な芝居だったが、本物のサドゥなら自分の馬を食うほうを選ぶ。見破られると、サドゥの形をしたものはマグナイを殴って眠らせ、ため息をついた。それからクイーキに目をやり、イットカの口で、微笑んだ。"
+        ],
+        "defeat": [
+          "女狩人と戦い、侍と戦い、将軍と戦い、その次とも戦った。どの相手も、あなたの癖を知り尽くしている。幾週間もあなただったことがあるのだから。「この左側、俺も使いにくかったんだよな」と言いながら、そこを打ってくる。クイーキは矢をつがえたまま、放てずにいた。あなたがふたりいるのだ。ひとりは倒れている。もうひとりは肩で息をしながら見下ろし、こう言った。「大丈夫、終わった。仕留めたよ」。眼鏡が曇っていた。彼女は弓を下ろした。",
+          "彼女がその間違いを、いや、どんな間違いであれ、犯すのはそれが最後になった。サミダレは足で、つまりあなたの足で、あなたを転がして舌打ちする。衣装は揃っていてこそだと、武器を取り、鎧を取り、帯を締め、髪の分け目まで直した。「お前、猫背なの知ってたか？　俺がやるほうが評判いいんだぜ」。あなたには羊の皮を着せ、前をざくざくと縫い合わせて、群れの中へ押し出した。",
+          "だから、あなたはその場に居合わせた。その夕べ、草原の英雄が、哀れなクイーキの弓を鞍に載せて再会の市へ乗り込み、集まった部族の前で涙を流す場面に。ドマの仕業だ、と英雄は言う。ドマが裏切ったのだ、と。あなたは二頭の雌羊に挟まれ、草に顔を埋めていた。はみ出すたびに犬が押し戻す。もっとよく聞こうと前へ急ぐシリナが、あなたをまたいでいった。",
+          "誰も、あなたの言葉を疑わなかった。長い年月をかけて築いた信用である。頭痛と失恋を抱えて目を覚ましたマグナイが真っ先に鬨の声を上げ、馬の群れは洪水のように南へなだれ込んだ。ヒエンは供も連れず、両腕を広げてあなたを迎えに出てくる。秋になって羊飼いたちが数を数えると、一頭多かった。そいつだけ、毛が伸びていなかった。"
+        ],
+        "title": "本人より評判がいい",
+        "reason": "サミダレに顔も装備も名声も取られ、羊の群れに混ぜられた"
+      },
+      "de": {
+        "background": [
+          "Ein Gesicht, das je einer gesehen hätte, besitzt Samidare nicht. Er besitzt einen gestohlenen Kokon aus den Wäldern von Tural, und damit kann er sein, wer er will. Er war schon ein Freund, ein Fürst und mehrere Male du, und wo er gewesen war, gab es bald darauf Krieg. Übers Meer hinweg jagt ihn Kuiyki, denn er hat I'toca getötet, die beste Jägerin ihres Dorfs. Kuiyki schoss immer daneben, bis jemand auf die Idee kam, ihr eine Brille zu besorgen.",
+          "Die Spur führt nach Bardams Probe in der Azim-Steppe. Dort findet ihr Magnai von den Oronir, rot bis über die Ohren, während ausgerechnet Sadu ihm zuflüstert, sie habe ihn schon immer geliebt, und er solle doch bitte gegen Doma marschieren. Eine großartige Vorstellung, nur würde die echte Sadu eher ihr Pferd verspeisen. Als der Schwindel auffliegt, schlägt das Wesen in Sadus Gestalt Magnai bewusstlos und seufzt. Dann sieht es Kuiyki an und lächelt mit I'tocas Mund."
+        ],
+        "defeat": [
+          "Du kämpfst gegen eine Jägerin, einen Samurai, einen Kriegsherrn und was danach kommt, und jeder von ihnen kennt deine Angewohnheiten, denn er war schon wochenlang du. „Mit der linken Seite bin ich auch nie zurechtgekommen“, bemerkt er und trifft sie. Kuiyki hat den Pfeil auf der Sehne und schießt nicht, denn jetzt gibt es dich zweimal. Einmal liegst du am Boden. Einmal stehst du keuchend daneben und sagst: „Schon gut. Es ist vorbei. Ich hab ihn.“ Ihre Brille ist beschlagen. Sie lässt den Bogen sinken.",
+          "Es ist das letzte Mal, dass sie diesen Fehler macht oder irgendeinen. Samidare dreht dich mit dem Fuß um, also mit deinem Fuß, und schnalzt mit der Zunge. Er nimmt deine Waffe und deine Rüstung, denn ein Kostüm muss vollständig sein, schnallt sich deinen Gürtel um und richtet den Scheitel. „Du hältst dich krumm, weißt du das? Man sagt mir, als du bin ich viel besser.“ Dich näht er mit ein paar raschen Stichen in ein Schaffell ein und schiebt dich hinaus zur Herde.",
+          "So bist du also dabei, als am Abend die Heldengestalt der Steppe in Reunion einreitet, den Bogen der armen Kuiyki quer über dem Sattel, und vor den versammelten Stämmen weint. Doma war das, hört man sie sagen. Doma hat uns verraten. Du liegst zwischen zwei Mutterschafen mit dem Gesicht im Gras. Gelegentlich schiebt dich ein Hund vom Rand zurück in die Mitte. Cirina steigt über dich hinweg, weil sie weiter vorn besser hört.",
+          "Niemand zweifelt an deinem Wort. Dafür hast du dich all die Jahre angestrengt. Magnai, der mit Kopfweh und gebrochenem Herzen aufwacht, ruft als Erster nach Krieg, und die Pferde ergießen sich wie eine Flut nach Süden. Hien reitet dir ganz allein entgegen, mit ausgebreiteten Armen. Im Herbst zählen die Hirten ihre Schafe und haben eines zu viel. Wolle ist ihm keine gewachsen."
+        ],
+        "title": "Besser als das Original",
+        "reason": "Samidare nahm dein Gesicht und deinen Ruhm, du kamst zu den Schafen"
+      },
+      "fr": {
+        "background": [
+          "Nul n'a jamais vu le vrai visage de Samidare. Il possède un totem volé dans les forêts du Tural, et grâce à lui, il est qui il veut. Il a été un ami, un seigneur, et plusieurs fois vous, et partout où il passait, la guerre suivait. Kuiyki le traque par-delà les mers, car il a tué I'toca, la meilleure chasseuse de son village. Elle ratait toutes ses cibles, jusqu'au jour où quelqu'un a pensé à lui offrir des lunettes.",
+          "La piste mène à la Force de Bardam, dans la Steppe d'Azim. Vous y trouvez Magnai, des Oronir, rouge jusqu'aux oreilles, pendant que Sadu, oui, Sadu, lui murmure qu'elle l'a toujours aimé et qu'il devrait vraiment marcher sur Doma. La scène est bien jouée, mais la véritable Sadu mangerait plutôt son cheval. Une fois démasquée, la chose qui lui ressemble assomme Magnai et soupire. Puis elle regarde Kuiyki, et sourit avec la bouche d'I'toca."
+        ],
+        "defeat": [
+          "Vous combattez une chasseresse, un samouraï, un chef de guerre, et la suite, et tous connaissent vos manies, car il a été vous des semaines durant. « Moi non plus, je n'ai jamais su quoi faire de ce côté gauche », observe-t-il en y frappant. Kuiyki a une flèche encochée et ne tire pas : il y a maintenant deux fois vous. L'un est à terre. L'autre, debout, hors d'haleine, dit : « C'est bon. C'est fini. Je l'ai eu. » Elle a les lunettes embuées. Elle baisse son arc.",
+          "C'est la dernière fois qu'elle commet cette erreur, ou aucune autre. Samidare vous retourne du pied, c'est-à-dire du vôtre, avec un claquement de langue. Il prend votre arme et votre armure, car un costume doit être complet, boucle votre ceinture et rectifie votre raie. « Tu te tiens voûté, tu le savais ? Il paraît que je te fais bien mieux. » Vous, il vous enveloppe dans une peau de mouton, la coud devant à grands points et vous pousse dans le troupeau.",
+          "Vous êtes donc là quand, ce soir-là, la légende de la Steppe entre au Ralliement, l'arc de la pauvre Kuiyki en travers de la selle, et pleure devant les tribus assemblées. C'est Doma, entend-on. Doma nous a trahis. Vous gisez entre deux brebis, le nez dans l'herbe. De temps en temps, un chien vous repousse vers le milieu. Cirina vous enjambe pour mieux entendre, de devant.",
+          "Personne ne met votre parole en doute. Voilà à quoi ont servi toutes ces années. Magnai, qui se réveille avec une migraine et le cœur brisé, est le premier à réclamer la guerre, et les chevaux déferlent vers le sud comme une crue. Hien chevauche seul à votre rencontre, les bras grands ouverts. À l'automne, les bergers comptent leurs bêtes et en trouvent une de trop. Sa laine n'a pas poussé."
+        ],
+        "title": "Mieux que l'original",
+        "reason": "Samidare a pris votre visage et votre gloire, et vous a laissé aux moutons"
+      },
+      "zh": {
+        "background": [
+          "没有人见过五月雨的真面目。他只有一件从图拉尔森林里偷来的祭器，靠着它，他想当谁就能当谁。他当过朋友，当过领主，还当过好几次你，而他走过的地方，不久便会打起仗来。渡海追捕他的是库伊奇，因为他杀了她们村里最出色的猎人伊陶喀。库伊奇从前射什么都射不中，直到有人想起来给她配一副眼镜。",
+          "踪迹通向太阳神草原的巴儿达木霸道。你们在那里看见了奥罗尼部的玛格奈，他的脸一直红到耳根，因为纱都，没错，偏偏是纱都，正在他耳边低语，说自己一直爱着他，说他真该出兵去打多玛。戏演得不错，只可惜真正的纱都宁可把自己的马吃了。被识破以后，那个顶着纱都模样的东西一拳打晕玛格奈，叹了口气。然后它望向库伊奇，用伊陶喀的嘴笑了一笑。"
+        ],
+        "defeat": [
+          "你和女猎手打，和武士打，和大将打，又和接下来不知是谁的家伙打，他们每一个都熟悉你的习惯，毕竟他一连几个星期都是你。“左边这一侧，我用着也一直别扭。”他一边评论，一边朝那里打来。库伊奇的箭搭在弦上，却迟迟没有放，因为现在有两个你。一个倒在地上，另一个站在旁边喘着粗气说：“没事了，结束了，我把他解决了。”她的镜片上蒙着一层雾气。她放下了弓。",
+          "这是她最后一次犯这种错，也是最后一次犯错。五月雨用脚，也就是你的脚，把你翻过来，啧了一声。戏服总得配齐，于是他拿走你的武器和铠甲，系上你的腰带，还把头发的分缝理了理。“你有点驼背，自己知道吗？人家都说，我演你比你强多了。”至于你，他拿一张羊皮裹上，前襟草草缝了几针，推进了羊群里。",
+          "所以那天傍晚，你也在场。草原的英雄骑马走进重逢集市，鞍上横放着可怜的库伊奇的弓，在各部族面前流下眼泪。英雄说，这是多玛干的，多玛背弃了我们。你夹在两只母羊中间，脸埋在草里，偶尔滚到外边，就被狗拱回来。其日娜想到前面去听得清楚些，从你身上跨了过去。",
+          "没有一个人怀疑你的话，你花了那么多年，挣来的就是这份信任。玛格奈头痛欲裂、心碎欲绝地醒来，头一个喊着要开战，马群像洪水一样向南涌去。飞燕独自骑马出来迎接你，张开了双臂。到了秋天，牧羊人清点羊群，发现多出来一只。那一只，怎么也不长毛。"
+        ],
+        "title": "比本人演得更好",
+        "reason": "五月雨拿走了你的脸、装备和名声，把你缝进羊皮赶进羊群"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488724
+    ],
+    "note": "The Mightiest Shield (physical ranged role quest) - Chalteaufite Cravenscreed before the palace of Ala Mhigo; allies Ceetol Ja, Kaqool Ja",
+    "text": {
+      "en": {
+        "background": [
+          "All his life Chalteaufite was afraid. He was afraid of bullies, of dogs, and of being looked at, and then he got hold of the Steelhog Vessel, an heirloom of Ceetol Ja's village that lays a shield around its bearer which nothing can pierce. He is not afraid anymore. He has discovered instead that he has a very long list.",
+          "Now he is in Ala Mhigo with a gang and a caravan full of magitek, on his way to the Royal Palace, where he means to found a utopia on the ruins and be in charge of it. The wagons had to go the long way round on account of the stairs, and so you have overtaken him, with Ceetol Ja, who has never fought before, and the mercenary Kaqool Ja, who has been on the wrong side long enough. In her village they say that even the mightiest shield cracks. It would be good to know where."
+        ],
+        "defeat": [
+          "You do not find out where. You hit the shield from the front, from behind, and from a rooftop, and it goes “ding.” Chalteaufite flinches at the first shot. He flinches at the second. At about the tenth he opens one eye, and then the other, and over his face there comes a slow and wonderful smile. “It doesn't hurt,” he says. “You can't do a thing to me!” From then on it is no longer a fight, it is his birthday.",
+          "He has never in his life knocked anyone down. He does it by walking, for the shield simply pushes you along in front of it, over the square, up the steps, and into a wall. He backs up and does it again. When you no longer get up he at last dares to come quite close and poke you with a toe. Then he jumps back, waits, and pokes once more. His men, who had thought that this was all about freedom, look at the ground.",
+          "He takes your weapon and wears it, the wrong way round. He has you hoisted onto the plinth of a fallen statue, and since that seems to him not quite enough, he climbs up himself and stands on you, so as to be taller, and delivers the speech he has been composing since he was eleven. There are names in it. One is a baker. You have to be shifted twice because he keeps losing his balance.",
+          "By noon he is sitting in the palace of the griffins behind three locked doors, with the shield up. He does not put it down to eat. The magitek patrols arrest anybody who laughs, then anybody who whispers. The city that outlasted Theodoric and the Empire shuts its windows for the third time. Ceetol Ja gets away over the roofs. She keeps telling people about the crack, but you were the one who was supposed to look for it."
+        ],
+        "title": "A Coward's Pedestal",
+        "reason": "Chalteaufite found you harmless and gave his victory speech on your back"
+      },
+      "ja": {
+        "background": [
+          "シャルトフィットは、生まれてこのかた怯えてきた。いじめっ子が怖く、犬が怖く、人に見られるのが怖かった。だがセートジャの里に伝わるアルマジロの祭器を手に入れて、それが変わる。持つ者を、何をもってしても貫けない護りで包む宝だ。もう怖くはない。その代わり、自分には仕返しをしたい相手がずいぶん大勢いることに気がついた。",
+          "いま彼はアラミゴにいる。盗賊団と、魔導兵器を満載した荷車の列を率いて王宮を目指し、瓦礫の上に理想郷を築いて、自分がその頭に収まるつもりだ。荷車は階段を上れず遠回りをしたので、あなたたちが先回りできた。隣にいるのは、戦うのは初めてだというセートジャと、間違った側に長く居すぎた傭兵カクージャ。どんなに強い盾にも罅は入る、と彼女の里では言うらしい。どこに入るのかも、教えておいてほしかった。"
+        ],
+        "defeat": [
+          "どこなのかは、わからずじまいだった。正面から当て、背後から当て、屋根の上から当てたが、そのたびに「ちん」と鳴るだけだ。一発目で、シャルトフィットは身をすくめた。二発目でもすくめた。十発目あたりで片目を開け、もう片方も開け、その顔にゆっくりと、すばらしい笑みが広がっていく。「痛く……ない。お前、おれに何もできないんだ！」。そこから先は戦いではなかった。彼の誕生日だった。",
+          "人を倒したことなど一度もない男である。やり方は、ただ歩くことだった。護りの壁があなたを前へ前へと押していく。広場を横切り、階段を上り、壁に突き当たるまで。下がって、もう一度やる。あなたが起き上がらなくなると、ようやくそばまで寄ってきて、爪先でつついた。跳びのいて、様子を見て、またつつく。自由のための戦いだと聞かされていた手下たちは、地面を見つめていた。",
+          "奪った武器を身につけたが、前後が逆だった。倒れた像の台座にあなたを担ぎ上げさせ、それでもまだ物足りなかったらしく、自分も登り、背を高く見せるためにあなたの上に立った。そして十一歳の頃から練ってきた演説を披露した。人の名前がいくつも出てくる。ひとりはパン屋だった。ぐらつくので、あなたは二度、置き直された。",
+          "昼には、グリフィンの王宮の、三重に鍵をかけた扉の奥に座っていた。護りは張ったままで、食事の間も解かない。魔導兵器の見回りは、笑った者を捕らえ、次に、囁いた者を捕らえた。暴君にも帝国にも耐え抜いた都が、三度目に窓を閉ざす。屋根伝いに逃げ延びたセートジャは、罅のことを人に話し続けている。だが、それを見つけるのは、あなたの役目だったのだ。"
+        ],
+        "title": "臆病者の踏み台",
+        "reason": "まるで歯が立たず、シャルトフィットの演説の足場にされた"
+      },
+      "de": {
+        "background": [
+          "Sein Leben lang hatte Chalteaufite Angst. Vor Raufbolden, vor Hunden und davor, dass ihn jemand ansah. Dann bekam er Stahlschwein in die Finger, ein Artefakt aus Ceetol Jas Dorf, das seinen Träger mit einem Schild umgibt, den nichts durchdringt. Angst hat er nun keine mehr. Dafür hat er festgestellt, dass er eine sehr lange Liste besitzt.",
+          "Jetzt ist er in Ala Mhigo, mit einer Bande und einer Karawane voller Magitek, unterwegs zum Königlichen Palast, wo er auf den Trümmern eine bessere Welt gründen und ihr vorstehen will. Die Wagen mussten wegen der Treppen einen Umweg nehmen, so habt ihr ihn überholt: du, Ceetol Ja, die noch nie gekämpft hat, und der Söldner Kaqool Ja, der lange genug auf der falschen Seite stand. Auch der mächtigste Schild bekommt irgendwann Risse, heißt es in ihrem Dorf. Man wüsste gern, wo."
+        ],
+        "defeat": [
+          "Wo, findest du nicht heraus. Du triffst den Schild von vorn, von hinten und von einem Dach aus, und er macht „pling“. Beim ersten Treffer zuckt Chalteaufite zusammen. Beim zweiten auch. Etwa beim zehnten öffnet er ein Auge, dann das andere, und über sein Gesicht breitet sich langsam ein wunderbares Lächeln. „Es tut gar nicht weh“, sagt er. „Du kannst mir überhaupt nichts!“ Ab da ist es kein Kampf mehr, sondern sein Geburtstag.",
+          "Noch nie in seinem Leben hat er jemanden umgeworfen. Er macht es, indem er losgeht, denn der Schild schiebt dich einfach vor sich her, über den Platz, die Stufen hinauf und gegen eine Mauer. Er geht zurück und macht es noch mal. Als du nicht mehr aufstehst, traut er sich endlich ganz nah heran und stupst dich mit der Fußspitze. Dann springt er weg, wartet und stupst erneut. Seine Leute hatten gedacht, es gehe um die Freiheit. Sie schauen zu Boden.",
+          "Er nimmt deine Waffe und trägt sie verkehrt herum. Er lässt dich auf den Sockel eines gestürzten Standbilds hieven, und weil ihm das noch nicht genügt, steigt er selbst hinauf und stellt sich auf dich, damit er größer ist. So hält er die Rede, an der er feilt, seit er elf war. Es kommen Namen darin vor. Einer ist Bäcker. Zweimal muss man dich zurechtrücken, weil er das Gleichgewicht verliert.",
+          "Mittags sitzt er im Palast der Greifen hinter drei verriegelten Türen, den Schild um sich. Selbst zum Essen lässt er ihn nicht sinken. Die Magitek-Streifen verhaften erst jeden, der lacht, dann jeden, der flüstert. Die Stadt, die einen irren König und das Kaiserreich überstanden hat, schließt zum dritten Mal die Fensterläden. Ceetol Ja entkommt über die Dächer. Sie erzählt den Leuten immer wieder von dem Riss. Aber danach suchen solltest eigentlich du."
+        ],
+        "title": "Podest für Feiglinge",
+        "reason": "Chalteaufite merkte, dass du ihm nichts tust, und hielt auf dir Reden"
+      },
+      "fr": {
+        "background": [
+          "Toute sa vie, Chalteaufite a eu peur. Peur des brutes, peur des chiens, peur qu'on le regarde. Puis il a mis la main sur le totem du Tatou, trésor du village de Ceetol Ja, qui entoure son porteur d'un bouclier que rien ne perce. Il n'a plus peur. Il s'est aperçu, en revanche, qu'il avait une très longue liste.",
+          "Le voici à Ala Mhigo avec une bande et un convoi bourré de magitek, en route vers le palais royal, où il entend fonder un monde meilleur sur des ruines, et le diriger. Les chariots ont dû contourner les escaliers, ce qui vous a permis de le devancer avec Ceetol Ja, qui ne s'est jamais battue, et le mercenaire Kaqool Ja, resté bien assez longtemps du mauvais côté. Le plus puissant des boucliers finit par se fendre, dit-on au village. On aimerait savoir où."
+        ],
+        "defeat": [
+          "Où, vous ne le saurez pas. Vous frappez le bouclier de face, de dos et depuis un toit, et il fait « ding ». Au premier coup, Chalteaufite sursaute. Au deuxième aussi. Vers le dixième, il ouvre un œil, puis l'autre, et un sourire merveilleux se répand lentement sur son visage. « Ça ne fait pas mal, dit-il. Tu ne peux rien me faire ! » À partir de là, ce n'est plus un combat, c'est son anniversaire.",
+          "Jamais de sa vie il n'a fait tomber quelqu'un. Il s'y prend en marchant : le bouclier vous pousse devant lui, tout bonnement, à travers la place, en haut des marches, contre un mur. Il recule et recommence. Quand vous ne vous relevez plus, il ose enfin s'approcher et vous tâte du bout du pied. Il bondit en arrière, attend, tâte encore. Ses hommes, qui croyaient qu'il s'agissait de liberté, regardent par terre.",
+          "Il prend votre arme et la porte à l'envers. Il vous fait hisser sur le socle d'une statue renversée et, comme cela ne lui suffit pas, il y grimpe aussi et se met debout sur vous, pour être plus grand. Il prononce alors le discours qu'il peaufine depuis ses onze ans. On y entend des noms. L'un est celui d'un boulanger. Il faut vous recaler deux fois, parce qu'il perd l'équilibre.",
+          "À midi, il siège au palais des griffons, derrière trois portes verrouillées, bouclier levé. Il ne l'abaisse pas pour manger. Les patrouilles magitek arrêtent quiconque rit, puis quiconque chuchote. La ville qui a survécu à un roi fou et à l'Empire ferme ses volets pour la troisième fois. Ceetol Ja s'est enfuie par les toits. Elle parle de la fissure à qui veut l'entendre. Mais c'était à vous de la chercher."
+        ],
+        "title": "Piédestal",
+        "reason": "Chalteaufite, hors d'atteinte, a fait son grand discours debout sur vous"
+      },
+      "zh": {
+        "background": [
+          "沙尔托菲特这辈子一直活在害怕里。怕恶霸，怕狗，怕别人看他。后来他弄到了西托加村里的传世祭器，它能在持有者周围撑起一道什么都打不穿的护盾。他不再害怕了。取而代之的是，他发现自己心里有一份很长很长的名单。",
+          "如今他带着一伙人和满满一车队的魔导兵器进了阿拉米格，正往王宫去，打算在废墟上建一个理想国，由他自己来当家。车队上不了台阶，只好绕远路，你们这才抄到了前头。和你同来的，有从没打过仗的西托加，还有在错误的那一边待得太久的佣兵卡库加。她的村里有句老话：再强的盾也会有裂缝。要是能顺便告诉你裂缝在哪儿就好了。"
+        ],
+        "defeat": [
+          "在哪儿，你到底没找着。你从正面打，从背后打，又从屋顶上打，那盾只是“叮”的一声。第一下，沙尔托菲特缩了缩脖子。第二下，他又缩了缩。大约到第十下，他睁开一只眼，接着睁开另一只，脸上慢慢漾开一个无比灿烂的笑容。“不疼。”他说，“你根本拿我没办法！”从这一刻起，这不再是战斗，而是他的生日。",
+          "他从来没有打倒过任何人。他的办法就是往前走，护盾自会推着你，推过广场，推上台阶，一直推到墙上。他退回去，再来一遍。等你不再爬起来了，他总算敢走到跟前，拿脚尖戳了戳你，立刻跳开，等了等，又上来戳一下。他的手下们原以为这一切是为了自由，此刻全都盯着地面。",
+          "他拿走你的武器背在身上，背反了。他叫人把你抬到一座倒塌雕像的底座上，觉得还差点意思，便自己也爬上去，站在你身上，好显得高一些。然后他发表了那篇从十一岁起就在打腹稿的演说。里面点到了不少名字，其中一位是面包师。他老是站不稳，你被重新摆了两回。",
+          "到了中午，他已经坐在狮鹫王宫里，锁了三道门，护盾还开着，连吃饭都舍不得收。魔导兵器满街巡逻，先抓发笑的人，后来连说悄悄话的人也抓。这座熬过了疯王、又熬过了帝国的城市，第三次关上了窗户。西托加从屋顶上逃了出去。她逢人就讲裂缝的事，可本来应该由你去找到它的。"
+        ],
+        "title": "胆小鬼的垫脚石",
+        "reason": "沙尔托菲特发现你伤不了他，踩着你发表了胜利演说"
+      }
+    }
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "battles": [
+      2147483687
+    ],
+    "note": "the Aery - Nidhogg",
+    "text": {
+      "en": {
+        "background": [
+          "For a thousand years Nidhogg has sent his brood against Ishgard, and for a thousand years he has savored it. He could have ended the city long ago. He would rather it bled, generation after generation, for the sister its founders murdered. Now you have slain Tioman, his consort, and the great wyrm has wrapped his lair in a howling wall of wind.",
+          "Cid's manacutter carries you through the storm with the Azure Dragoon Estinien at your side. Behind that wall the Aery waits, and behind you waits a city that has bet its last hope on the second wyrm hunt in its history. Nidhogg feels you coming. He is not afraid. He has been waiting for someone to punish."
+        ],
+        "defeat": [
+          "He swats you out of your leap as one swats a moth, then pins you under a single claw and lowers his head until his breath fogs the stone around you. “THIS is what they send? A thousand years of hatred, and they send me THIS?” His laughter shakes rubble from the spires. He could end it there. Instead he closes his jaws on your arm, lifts you, and shakes you like a hound with a rag, until nothing in you resists anymore.",
+          "Dying would be too quick an answer for Tioman. He flings you up into the gale and lets it carry you, catches you, and flings you again, and when he tires of the game his brood takes it over. Young dragons snatch you from each other in midair and drop you from spire to spire. They peel off your armor plate by plate, because it glitters, and line their nests with it.",
+          "On the third day a shadow crosses Ishgard. What falls from it lands on the cathedral steps in the middle of the morning prayers: you, with Estinien's broken lance thrust through your belt. No horn sounds and no flame follows. The wyrm only circles once, so that everyone can look. Knights lay down their shields. The gates are barred, the poor are left outside them, and the war that was to end today begins its second thousand years."
+        ],
+        "title": "The Wyrm's Plaything",
+        "reason": "Nidhogg let his brood play with you, then dropped you on Ishgard"
+      },
+      "ja": {
+        "background": [
+          "邪竜ニーズヘッグは千年の間、眷属をイシュガルドへ差し向け、千年の間、それを味わってきた。滅ぼそうと思えば、とうに滅ぼせた。だが、建国の者どもに殺された妹のため、幾世代にもわたって血を流させるほうを選んだのだ。いま、伴侶ティオマンをあなたに屠られ、邪竜は巣を吼え猛る暴風の壁で包み込んだ。",
+          "シドのマナカッターが、蒼の竜騎士エスティニアンとあなたを乗せて嵐を突き抜ける。風の向こうにはドラゴンズエアリー。背後には、史上二度目の邪竜狩りに最後の望みを賭けた皇都。ニーズヘッグはあなたの接近に気づいている。恐れてはいない。罰を与える相手を、待ちわびていたのだ。"
+        ],
+        "defeat": [
+          "跳び上がったあなたは蛾のように叩き落とされ、爪一本で押さえ込まれた。巨大な頭が、吐息で石が曇るほど近くまで下りてくる。『これか？　千年の憎しみに、奴らが寄越した答えが、これなのか？』笑い声に尖塔から瓦礫が降った。そこで終わらせることもできた。だが邪竜は腕を咥えて持ち上げ、ぼろ布をくわえた猟犬のように振り回した。あなたの中に、抗うものが何ひとつ残らなくなるまで。",
+          "ティオマンの報いとしては、死は早すぎる。暴風の中へ放り上げ、風に弄ばせ、受け止めてはまた放る。飽きれば、遊びは眷属が引き継いだ。若い竜たちが空中であなたを奪い合い、尖塔から尖塔へと落として回る。鎧は光るからという理由で一枚ずつ剥がされ、巣の敷物になった。",
+          "三日目、イシュガルドに影が差した。朝の祈りのさなか、大聖堂の階段に落ちてきたのは、折れたエスティニアンの槍を帯に突き込まれたあなただった。鐘も鳴らず、炎も降らない。邪竜は一度だけ、誰もが見られるようゆっくりと旋回した。騎士たちは盾を置いた。門は閉ざされ、貧しい者はその外に取り残される。今日終わるはずだった戦争が、二度目の千年を数え始めた。"
+        ],
+        "title": "邪竜の玩具",
+        "reason": "ニーズヘッグの眷属に弄ばれ、イシュガルドの空から投げ落とされた"
+      },
+      "de": {
+        "background": [
+          "Seit tausend Jahren schickt Nidhogg seine Brut gegen Ishgard, und seit tausend Jahren kostet er es aus. Er hätte die Stadt längst vernichten können. Lieber lässt er sie bluten, Generation um Generation, für die Schwester, die ihre Gründer ermordet haben. Nun hast du Tioman erschlagen, seine Gefährtin, und der große Drache hat sein Nest in eine heulende Wand aus Wind gehüllt.",
+          "Cids Manaschnitter trägt dich durch den Sturm, an deiner Seite Estinien, der Azur-Drachenreiter. Vor dir liegt das Nest des Drachen, hinter dir eine Stadt, die ihre letzte Hoffnung auf die zweite Drachenjagd ihrer Geschichte gesetzt hat. Nidhogg spürt dich kommen. Er hat keine Angst. Er hat darauf gewartet, jemanden zu bestrafen."
+        ],
+        "defeat": [
+          "Er schlägt dich aus dem Sprung wie eine Motte, nagelt dich mit einer einzigen Kralle fest und senkt den Kopf, bis sein Atem den Stein um dich beschlägt. „DAS schicken sie? Tausend Jahre Hass, und sie schicken mir DAS?“ Sein Gelächter bricht Geröll aus den Felsnadeln. Er könnte es hier beenden. Stattdessen schließt er die Kiefer um deinen Arm, hebt dich hoch und schüttelt dich wie ein Jagdhund einen Lumpen, bis sich nichts mehr in dir wehrt.",
+          "Der Tod wäre eine zu schnelle Antwort auf Tioman. Er schleudert dich in den Sturm, lässt dich treiben, fängt dich und schleudert dich wieder, und als ihn das Spiel langweilt, übernimmt es seine Brut. Junge Drachen reißen dich einander in der Luft aus den Krallen und lassen dich von Fels zu Fels fallen. Deine Rüstung schälen sie Platte für Platte ab, weil sie glitzert, und polstern damit ihre Nester.",
+          "Am dritten Tag zieht ein Schatten über Ishgard. Was daraus herabfällt, landet mitten im Morgengebet auf den Stufen der Kathedrale: du, mit Estiniens zerbrochener Lanze im Gürtel. Kein Horn ertönt, kein Feuer folgt. Der Drache kreist nur einmal, damit alle hinsehen können. Ritter legen ihre Schilde nieder. Die Tore werden verriegelt, die Armen bleiben draußen, und der Krieg, der heute enden sollte, beginnt sein zweites Jahrtausend."
+        ],
+        "title": "Spielzeug des Drachen",
+        "reason": "Nidhogg überließ dich seiner Brut und warf dich dann über Ishgard ab"
+      },
+      "fr": {
+        "background": [
+          "Depuis mille ans, Nidhogg lance sa horde contre Ishgard, et depuis mille ans, il s'en délecte. Il aurait pu raser la cité depuis longtemps. Il préfère la voir saigner, génération après génération, pour la sœur que ses fondateurs ont assassinée. Vous venez d'abattre Tioman, sa compagne, et le grand dragon a enveloppé son antre d'un mur de vents hurlants.",
+          "Le Manacutter de Cid vous emporte à travers la tempête aux côtés d'Estinien, le Dragon d'azur. Devant vous, L'Aire. Derrière vous, une cité qui a misé son dernier espoir sur la seconde chasse au dragon de son histoire. Nidhogg vous sent venir. Il n'a pas peur. Il attendait quelqu'un à punir."
+        ],
+        "defeat": [
+          "Il vous cueille en plein saut comme un papillon de nuit, vous cloue au sol d'une seule griffe et baisse la tête jusqu'à ce que son souffle embue la pierre. « C'est ÇA qu'ils envoient ? Mille ans de haine, et ils m'envoient ÇA ? » Son rire fait tomber des gravats des aiguilles rocheuses. Il pourrait en finir là. Il referme plutôt les mâchoires sur votre bras, vous soulève et vous secoue comme un chien secoue un chiffon, jusqu'à ce que plus rien en vous ne résiste.",
+          "La mort serait une réponse trop rapide pour Tioman. Il vous lance dans la tourmente, vous y laisse flotter, vous rattrape, vous relance, et quand le jeu le lasse, sa horde prend la relève. De jeunes dragons se disputent votre corps en plein vol et le lâchent d'une aiguille à l'autre. Ils arrachent votre armure plaque par plaque, parce qu'elle brille, et en tapissent leurs nids.",
+          "Le troisième jour, une ombre passe sur Ishgard. Ce qui en tombe s'écrase sur les marches de la cathédrale en pleine prière du matin : vous, la lance brisée d'Estinien passée dans la ceinture. Aucun cor ne sonne, aucune flamme ne suit. Le dragon décrit un seul cercle, pour que chacun puisse regarder. Des chevaliers posent leurs boucliers. On barre les portes, on laisse les pauvres dehors, et la guerre qui devait finir aujourd'hui entame son deuxième millénaire."
+        ],
+        "title": "Le jouet du dragon",
+        "reason": "Nidhogg vous a livré à sa horde, puis lâché du ciel sur Ishgard"
+      },
+      "zh": {
+        "background": [
+          "一千年来，邪龙尼德霍格不断驱使眷属袭击伊修加德；一千年来，他一直在细细品味这件事。他若想毁掉这座城，早就毁掉了。但他宁愿让它一代又一代地流血，来偿还建国者们杀害他妹妹的血债。如今你斩杀了他的伴侣刁曼，邪龙便用咆哮的暴风裹住了自己的巢穴。",
+          "西德的破魔艇载着你，与苍天之龙骑士埃斯蒂尼安一同冲过风暴。前方是龙巢神殿，身后是一座把最后的希望押在史上第二次邪龙讨伐上的皇都。尼德霍格察觉到了你的到来。他并不害怕。他一直在等一个可以惩罚的人。"
+        ],
+        "defeat": [
+          "你刚刚跃起，就像飞蛾一样被他一掌拍落，随即被一根利爪按在地上。巨大的头颅低下来，近得连吐息都在石面上蒙了一层雾。“就派来这个？一千年的仇恨，他们就派来这个？”他的笑声震得尖塔碎石纷飞。他本可以就此了结你，却偏偏叼起你的胳膊，像猎犬甩一块破布那样甩个不停，直到你身上再没有一丝力气反抗。",
+          "要替刁曼报仇，死得痛快未免太便宜你了。他把你抛进暴风里任它卷着，接住，再抛出去。等他玩腻了，眷属们便接着玩。年轻的龙在半空中争抢你，让你从一座尖塔摔到另一座尖塔。你的铠甲被一片一片扒下来，只因为它闪闪发亮，正好拿去垫窝。",
+          "第三天，一道阴影掠过伊修加德。晨祷正进行到一半，有什么东西从天上掉下来，砸在大圣堂的台阶上：那是你，腰带里还插着埃斯蒂尼安折断的长枪。没有号角，也没有烈焰。邪龙只是慢慢盘旋了一圈，好让每个人都看清楚。骑士们放下了盾牌。城门紧闭，穷人被关在门外。本该在今天结束的战争，开始了它的第二个千年。"
+        ],
+        "title": "邪龙的玩物",
+        "reason": "尼德霍格让眷属把你玩弄够了，再从伊修加德上空丢了下来"
+      }
+    }
+  }
+]

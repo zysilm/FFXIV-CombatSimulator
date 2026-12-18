@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [2147503737, 2147503738],
+    "note": "the Voidcast Dais - Golbez",
+    "text": {
+      "en": {
+        "background": [
+          "You found her. After all the false trails, after four archfiends and a gate torn open on the moon, Azdaja lay before you in a crater of the red moon of the Thirteenth, chained and alive. Vrtra spoke her name. She knew his voice. For the space of one breath it seemed that a brother and sister would go home together.",
+          "That breath was all Golbez allowed. The knight in black has fed her to the Darkness before your eyes, and what rose up in her place does not know anybody's name. He takes no pleasure in it. To him it is a step in a plan: voidsent cannot die, and so he means to lead them all through into the Source, where there is still such a thing as an ending. Around you the floor folds itself into a black cube of sorcery. He raises his sword, quite without hatred, as one raises it in a duty."
+        ],
+        "defeat": [
+          "There is a kind of swordsmanship that does not waste anything. Cold fixes your feet, shadow takes your sight, and the blade comes exactly once for each mistake. You make a good many. When you can no longer stand, the dragon that was Azdaja coils down at his signal and pins you to the dais. A thread of something runs out of her eye onto your face. Golbez notices. “She will stop doing that,” he says.",
+          "He does not mock you. It would not occur to him that you are worth it. He calls for a scribe, and one with too many elbows comes scuttling up and dips his pen. A letter to the lords of the Source is dictated over your head: the hour of the crossing, the places, the request that they offer no resistance, since it only lengthens matters. The scribe finds no table and spreads the parchment on your back.",
+          "Then the army marches. Rank upon rank of the dead who cannot die ascends to the gate, and the way leads across the dais. Golbez has seen no reason to have you moved. Iron shoes, hooves, claws, the wheels of siege engines: for half a day the Thirteenth walks over you into its new home, and not one of them looks down. The last is a small fiend with a broom, who sees the letter still pinned to you and takes the whole bundle along, as post.",
+          "You are delivered to Radz-at-Han at sunset. Vrtra reads the letter through to the end, and then the part that is not written, in the claw marks on your shoulder, for he knows that hand. He orders the gardens opened, so that the children may sleep outdoors one more time. Above the sea the sky is getting dark rather early."
+        ],
+        "title": "By Special Delivery",
+        "reason": "Golbez's army marched over you, and you were sent home as his letter"
+      },
+      "ja": {
+        "background": [
+          "見つけた。空振りの手がかりをいくつも追い、四天王を退け、月に巨大な門までこじ開けた末に、第十三世界の赤き月の大穴で、アジュダヤは鎖につながれて生きていた。ヴリトラが名を呼ぶ。彼女はその声を覚えていた。ひと呼吸の間だけ、姉と弟が揃って故郷へ帰れるように思えた。",
+          "ゴルベーザが許したのは、そのひと呼吸だけだった。黒い甲冑の騎士はあなたたちの目の前で彼女を闇に沈め、代わりに起き上がったものは、もう誰の名も知らない。楽しんでいる様子はなかった。計画の一手にすぎないのだ。妖異は死ねない。ならば全員を、まだ終わりというもののある原初世界へ連れていく。床が折り重なって黒い魔法の立方体となり、あなたを囲む。彼は剣を上げた。憎しみはなく、務めを果たす者の手つきで。"
+        ],
+        "defeat": [
+          "何ひとつ無駄にしない剣というものがある。冷気が足を縫い止め、影が目を奪い、刃は過ちひとつにつき一度だけ、きっちり訪れた。過ちはいくつもあった。立てなくなったところで合図が出て、アジュダヤだった竜がとぐろを解き、あなたを台座に押さえつける。その眼から、何かがひとすじ、顔の上に落ちてきた。ゴルベーザは気づいていた。「そのうち、止まる」",
+          "嘲りはしなかった。そうするに値する相手だとは、思いつきもしなかったのだろう。書記を呼ぶと、肘の多すぎるのが這い寄ってきて筆を浸す。原初世界の諸王へ宛てた文が、あなたの頭越しに口述された。渡る刻限、渡る場所。抵抗は事を長引かせるだけなので控えられたい、とのこと。机が見当たらなかったので、書記はあなたの背中に羊皮紙を広げた。",
+          "それから軍が動いた。死ねない死者たちが幾重もの列をなして門へ昇っていき、道は台座を横切っている。ゴルベーザは、あなたをどけさせる理由を認めなかった。鉄の靴、蹄、爪、攻城櫓の車輪。半日の間、第十三世界はあなたを踏んで新しい家へ引っ越していき、下を見た者はひとりもいなかった。しんがりは、箒を持った小さな妖異だった。背に留まったままの文を見つけると、届け物だと思い、丸ごと担いでいった。",
+          "日の沈む頃、あなたはラザハンに配達された。ヴリトラは文を最後まで読み、それから、書かれていないほうの便りを読んだ。あなたの肩に残る爪痕である。その筆跡を、彼は知っていた。庭園を開け、と竜は命じた。子供たちがもう一晩だけ、外で眠れるように。海の上の空が、いつもより早く暗くなり始めている。"
+        ],
+        "title": "宣戦布告、配達済み",
+        "reason": "ゴルベーザの軍勢に踏み越えられ、書状ごと故郷へ届けられた"
+      },
+      "de": {
+        "background": [
+          "Ihr habt sie gefunden. Nach all den falschen Spuren, nach vier Erzdämonen und einem Tor, das ihr auf dem Mond aufgerissen habt, lag Azdaja in einem Krater des roten Mondes der dreizehnten Welt, in Ketten und am Leben. Vrtra rief ihren Namen. Sie erkannte seine Stimme. Einen Atemzug lang sah es so aus, als würden Bruder und Schwester zusammen heimkehren.",
+          "Mehr als diesen Atemzug gestand Golbez ihnen nicht zu. Vor euren Augen hat der schwarze Ritter sie der Dunkelheit überlassen, und was sich an ihrer Stelle erhob, kennt niemandes Namen mehr. Freude macht es ihm nicht. Es ist ein Schritt in seinem Plan: Die Wesen des Nichts können nicht sterben, also will er sie allesamt dorthin führen, wo es so etwas wie ein Ende noch gibt. Um dich faltet sich der Boden zu einem schwarzen Würfel. Er hebt das Schwert, ohne Hass, wie man es zum Dienst hebt."
+        ],
+        "defeat": [
+          "Es gibt eine Schwertkunst, die nichts verschwendet. Kälte bannt deine Füße, Schatten nimmt dir die Sicht, und die Klinge kommt für jeden Fehler genau ein Mal. Du machst eine ganze Menge. Als du nicht mehr stehen kannst, senkt sich auf sein Zeichen der Drache herab, der Azdaja war, und drückt dich auf das Podest. Aus ihrem Auge rinnt etwas auf dein Gesicht. Golbez bemerkt es. „Das legt sich“, sagt er.",
+          "Er verspottet dich nicht. Dass du es wert wärst, käme ihm gar nicht in den Sinn. Er ruft nach einem Schreiber, und einer mit zu vielen Ellbogen krabbelt herbei und taucht die Feder ein. Über deinen Kopf hinweg diktiert er einen Brief an die Herrscher deiner Welt: die Stunde des Übertritts, die Orte, die Bitte, von Widerstand abzusehen, da er die Sache nur verlängere. Ein Tisch ist nicht zur Hand. Der Schreiber breitet das Pergament auf deinem Rücken aus.",
+          "Dann marschiert das Heer. Reihe um Reihe steigen die Toten, die nicht sterben können, zum Tor hinauf, und der Weg führt über das Podest. Golbez hat keinen Anlass gesehen, dich wegräumen zu lassen. Eisenschuhe, Hufe, Krallen, die Räder der Belagerungstürme: Einen halben Tag lang zieht die dreizehnte Welt über dich hinweg in ihr neues Zuhause, und niemand sieht nach unten. Als Letzter kommt ein kleiner Dämon mit Besen. Er entdeckt den Brief, der noch an dir steckt, hält dich für die Post und nimmt dich mit.",
+          "Bei Sonnenuntergang wirst du in Radz-at-Han zugestellt. Vrtra liest den Brief zu Ende und danach den anderen, ungeschriebenen: die Krallenspuren auf deiner Schulter. Diese Handschrift kennt er. Er lässt die Gärten öffnen, damit die Kinder noch einmal im Freien schlafen können. Über dem Meer wird der Himmel heute recht früh dunkel."
+        ],
+        "title": "Per Eilboten",
+        "reason": "Golbez' Heer zog über dich hinweg, dann kamst du als sein Brief heim"
+      },
+      "fr": {
+        "background": [
+          "Vous l'avez trouvée. Après tant de fausses pistes, après quatre archidémons et une porte arrachée à la lune, Azdaja était là, dans un cratère de la lune rouge du treizième monde, enchaînée, vivante. Vrtra a prononcé son nom. Elle a reconnu sa voix. Le temps d'un souffle, on a pu croire qu'un frère et une sœur allaient rentrer ensemble.",
+          "Golbez n'a accordé que ce souffle. Sous vos yeux, le chevalier noir l'a livrée aux Ténèbres, et ce qui s'est levé à sa place ne connaît plus le nom de personne. Il n'y prend aucun plaisir. C'est une étape de son plan : les êtres du néant ne peuvent pas mourir, il les conduira donc tous dans votre monde, où il existe encore une fin. Autour de vous, le sol se replie en un cube noir. Il lève son épée sans haine, comme on prend son service."
+        ],
+        "defeat": [
+          "Il existe une escrime qui ne gaspille rien. Le froid vous cloue les pieds, l'ombre vous prend la vue, et la lame vient exactement une fois par erreur. Vous en commettez beaucoup. Quand vous ne tenez plus debout, la dragonne qui fut Azdaja descend à son signal et vous plaque sur l'estrade. De son œil, quelque chose coule sur votre visage. Golbez le remarque. « Cela lui passera », dit-il.",
+          "Il ne se moque pas de vous. L'idée que vous en vaudriez la peine ne lui viendrait pas. Il appelle un scribe, et il en arrive un, pourvu de trop de coudes, qui trempe sa plume. Par-dessus votre tête, il dicte une lettre aux souverains de votre monde : l'heure du passage, les lieux, la prière de n'opposer aucune résistance, car cela ne fait qu'allonger les choses. Faute de table, le scribe étale le parchemin sur votre dos.",
+          "Puis l'armée se met en marche. Rang après rang, les morts qui ne peuvent mourir montent vers la porte, et le chemin passe par l'estrade. Golbez n'a pas vu de raison de vous faire déplacer. Semelles de fer, sabots, griffes, roues des tours de siège : une demi-journée durant, le treizième monde vous marche dessus pour gagner son nouveau foyer, et nul ne baisse les yeux. En dernier vient un petit démon avec un balai. Il voit la lettre épinglée sur vous, vous prend pour le courrier et emporte le tout.",
+          "On vous livre à Radz-at-Han au coucher du soleil. Vrtra lit la lettre jusqu'au bout, puis l'autre, celle qui n'est pas écrite : les marques de griffes sur votre épaule. Il connaît cette main. Il fait ouvrir les jardins, pour que les enfants dorment dehors une dernière fois. Au-dessus de la mer, le ciel s'assombrit un peu tôt."
+        ],
+        "title": "Pli recommandé",
+        "reason": "L'armée de Golbez vous a piétiné, puis vous avez servi de courrier"
+      },
+      "zh": {
+        "background": [
+          "找到了。追过一条又一条落空的线索，打败了四天王，又在月亮上撕开一道巨门之后，你们终于在第十三世界红月的大坑里看见了阿珠达雅。她戴着锁链，还活着。弗栗多呼唤她的名字，她认出了他的声音。有那么一次呼吸的工夫，姐弟俩似乎真的可以一同回家了。",
+          "高贝扎只给了他们这一次呼吸。黑甲骑士当着你们的面，把她推入黑暗，从原地站起来的那个东西，再也不认得任何人的名字。他并不以此为乐，这只是计划中的一步：妖异是不会死的，所以他要带它们全体前往原初世界，那里还存在着终结。地面在你四周层层折起，合成一座漆黑的魔法立方。他举起了剑，没有憎恨，像是在履行职责。"
+        ],
+        "defeat": [
+          "世上有一种剑术，一分力气都不浪费。寒气钉住你的双脚，阴影夺走你的视线，而剑刃严格地按照一次失误来一次。你失误了很多次。等你再也站不起来，他做了个手势，曾是阿珠达雅的那条龙盘旋而下，把你按在祭坛上。有什么东西从她眼里流下来，落在你脸上。高贝扎注意到了。“以后就不会这样了。”他说。",
+          "他没有嘲笑你，他压根儿不会想到你值得嘲笑。他叫来书记，一个胳膊肘长得太多的家伙窸窸窣窣地爬上前，蘸好了笔。一封致原初世界各国君主的信就在你头顶上口述完毕：几时渡界，在何处渡界，并恳请诸位不要抵抗，那样只会拖延时间。书记找不到桌子，便把羊皮纸铺在了你的背上。",
+          "然后大军开拔。一排又一排死不了的死者登上台阶，走向大门，而路正好从祭坛上穿过。高贝扎看不出有什么必要把你挪开。铁靴，马蹄，利爪，攻城塔的轮子，整整半天，第十三世界踩着你搬进了新家，没有一个低头看过。走在最后的是个拿扫帚的小妖异。它看见那封信还别在你身上，以为是待寄的邮件，便把你连人带信一起扛走了。",
+          "日落时分，你被投递到了拉札罕。弗栗多把信从头读到尾，又去读另一封没有写在纸上的信，就是你肩头的那些爪痕。那笔迹他认得。他下令打开所有的花园，好让孩子们能再在户外睡上一晚。海面上的天空，今天黑得格外早。"
+        ],
+        "title": "战书已送达",
+        "reason": "高贝扎的大军从你身上踏过，你被连同战书一起寄回了家"
+      }
+    }
+  },
+  {
+    "battles": [2147503739, 2147503740],
+    "note": "the Abyssal Fracture - Zeromus",
+    "text": {
+      "en": {
+        "background": [
+          "The man in black armor was never Golbez. His name was Durante, and Golbez was the friend he had to seal away when the Darkness took him. He put on his friend's name along with his friend's dream of saving this world, and in its service he has done something past forgiving. He took a dragon's longing for home, poured the ashes of a dead god around it, and called the result Zeromus.",
+          "It lies in the innermost pit of the red moon, still half asleep, and presses against the wall between worlds the way a child presses its face against a window. It does not want to conquer anything. It wants to go home. When it does, everything on the other side will drown in Darkness. Zero has gone down with you, and she, who was never taught to hope, says that Azdaja can still be reached in there. You need only keep the thing from waking."
+        ],
+        "defeat": [
+          "It wakes. It opens one eye, and the pit grows too small. There is no enmity in what follows, any more than in a landslide. Stars fall on you that it has made up in its sleep. A dark mouth opens and draws you in together with the rubble, the pillars, and your own cry for help, and everything goes round and round, until you and three boulders and half a staircase have been kneaded into a single lump.",
+          "Zeromus examines the lump. It rolls it under its palm and finds that it rolls well. And as it is restless, and has waited a very long time, it begins to throw it against the wall that will not let it through. It catches it and throws it again. Each time a little plaster comes down from the sky. Zero clings to a ledge and calls your name. From inside the lump, where a glove sticks out, there is no reply.",
+          "You are the one who gets it open, then. History ought to mention that. At the thousandth throw there is a sound like ice on a lake in spring, a crack of blue appears, and something falls through it, turning, past the clouds. Fishermen off Thavnair see a black stone drop into the bay. They row out to it. They recognize the buckles.",
+          "Behind you comes a hand that covers the sun. It feels its way over the island, over roofs and gardens, very carefully, looking for something that it remembers from long ago. Vrtra flies to meet it. He can feel her in there, and he does not raise a claw against it, not even when the light goes out. “Welcome home,” says the last of the great wyrms' brood. Whatever is inside it has no ears left to hear."
+        ],
+        "title": "Through the Window",
+        "reason": "Zeromus rolled you into a ball and broke the sky open with you"
+      },
+      "ja": {
+        "background": [
+          "黒い甲冑の男は、ゴルベーザではなかった。名はドゥランテ。ゴルベーザとは、闇に呑まれたために彼自身の手で封じなければならなかった友の名である。その名と、この世界を救うという友の夢を一緒に着込んで、彼は取り返しのつかないことをした。故郷を恋うる竜の心に、滅びた神の残り滓を注ぎ、できあがったものをゼロムスと呼んだのだ。",
+          "それは赤き月のいちばん深い穴で、まだ半ば眠ったまま、窓に顔を押しつける子供のように世界の壁を押している。何かを征服したいわけではない。帰りたいのだ。だが帰れば、壁の向こうのすべてが闇に沈む。共に降りてきたゼロは、希望というものを誰にも教わらなかった身でありながら、アジュダヤにはまだ声が届くと言った。あなたは、あれを目覚めさせなければいい。"
+        ],
+        "defeat": [
+          "目覚めた。片目が開いただけで、大穴は手狭になった。そこから先に敵意はない。山崩れに敵意がないのと同じである。眠りの中でこしらえた星が降ってきた。暗い口が開き、瓦礫も、柱も、助けを呼ぶあなたの声も、一緒くたに吸い込んだ。ぐるぐると回り、回り続け、やがてあなたと岩三つと階段の半分は、ひとつの塊にこね上げられていた。",
+          "ゼロムスはその塊を眺めた。掌で転がすと、よく転がる。落ち着かないところへもってきて、気の遠くなるほど待たされてもいた。だから、どうしても通してくれない壁に向かって、それを投げ始めた。跳ね返れば受け止め、また投げる。そのたびに、空から少しずつ漆喰が落ちた。岩棚にしがみついたゼロが名を呼ぶ。塊からは手袋がひとつ突き出ていたが、返事はなかった。",
+          "というわけで、壁を開けたのはあなたである。歴史はそのことに触れるべきだろう。千回目に、春の湖の氷が鳴るような音がして、青い裂け目が走り、何かがくるくると雲を抜けて落ちていった。サベネアの沖にいた漁師たちは、黒い石が湾に落ちるのを見た。舟を漕いで近づいていき、留め金に見覚えがあることに気づいた。",
+          "あとから、太陽を覆うほどの手が現れた。島の上を、屋根の上を、庭の上を、そっと、とても注意深く探っていく。遠い昔に覚えた何かを探しているのだ。ヴリトラが迎えに飛び立った。中に姉がいるのがわかる。だから光が消えていくときも、彼は爪を上げなかった。「おかえりなさい」と、七大天竜の末弟は言った。それの中に、聞く耳はもう残っていなかった。"
+        ],
+        "title": "割れた窓",
+        "reason": "ゼロムスに丸めて投げられ、空の壁を破る石つぶてにされた"
+      },
+      "de": {
+        "background": [
+          "Der Mann in der schwarzen Rüstung war nie Golbez. Er heißt Durante, und Golbez war der Freund, den er eigenhändig versiegeln musste, als die Dunkelheit ihn holte. Mit dem Namen hat er auch den Traum des Freundes angelegt, diese Welt zu retten, und dafür hat er etwas Unverzeihliches getan. Er nahm das Heimweh einer Drachin, goss die Überreste eines toten Gottes darum und nannte das Ergebnis Zeromus.",
+          "Es liegt in der tiefsten Grube des roten Mondes, noch halb im Schlaf, und drückt gegen die Wand zwischen den Welten wie ein Kind sein Gesicht gegen ein Fenster. Erobern will es nichts. Es will nach Hause. Kommt es dort an, ertrinkt auf der anderen Seite alles in Finsternis. Zero ist mit dir hinabgestiegen, und ausgerechnet sie, der nie jemand das Hoffen beigebracht hat, sagt, Azdaja sei darin noch zu erreichen. Du musst nur verhindern, dass es aufwacht."
+        ],
+        "defeat": [
+          "Es wacht auf. Es öffnet ein Auge, und schon ist die Grube zu eng. Feindselig ist nichts an dem, was folgt, so wenig wie an einem Erdrutsch. Sterne stürzen auf dich herab, die es sich im Schlaf ausgedacht hat. Ein dunkler Schlund tut sich auf und saugt dich ein, mitsamt Geröll, Säulen und deinem eigenen Hilferuf, und alles dreht sich und dreht sich, bis du mit drei Felsen und einer halben Treppe zu einem einzigen Klumpen geknetet bist.",
+          "Zeromus betrachtet den Klumpen. Er rollt ihn unter der Hand, und siehe da, er rollt gut. Und weil er unruhig ist und sehr lange gewartet hat, fängt er an, ihn gegen die Wand zu werfen, die ihn nicht durchlässt. Er fängt ihn auf und wirft wieder. Jedes Mal rieselt ein wenig Putz vom Himmel. Zero klammert sich an einen Vorsprung und ruft deinen Namen. Aus dem Klumpen ragt ein Handschuh. Antwort kommt keine.",
+          "Wer die Wand geöffnet hat, das bist also du. Die Geschichtsschreiber sollten es erwähnen. Beim tausendsten Wurf knackt es wie Eis auf einem See im Frühling, ein blauer Riss springt auf, und etwas fällt hindurch und trudelt durch die Wolken. Fischer vor Thavnair sehen einen schwarzen Stein in die Bucht stürzen. Sie rudern hin. Die Schnallen kommen ihnen bekannt vor.",
+          "Hinter dir kommt eine Hand, die die Sonne verdeckt. Ganz behutsam tastet sie über die Insel, über Dächer und Gärten, und sucht etwas, woran sie sich von früher erinnert. Vrtra fliegt ihr entgegen. Er spürt seine Schwester darin und erhebt keine Kralle, auch nicht, als das Licht ausgeht. „Willkommen daheim“, sagt der Jüngste der ersten Brut. Was darin steckt, hat keine Ohren mehr, um es zu hören."
+        ],
+        "title": "Fenster kaputt",
+        "reason": "Zeromus knetete dich zur Kugel und warf mit dir den Himmel ein"
+      },
+      "fr": {
+        "background": [
+          "L'homme à l'armure noire n'a jamais été Golbez. Il s'appelle Durante, et Golbez était l'ami qu'il dut sceller de ses propres mains quand les Ténèbres l'emportèrent. Avec le nom, il a endossé le rêve de son ami, sauver ce monde, et pour ce rêve il a commis l'impardonnable. Il a pris le mal du pays d'une dragonne, l'a enrobé des restes d'un dieu mort, et a nommé le résultat Zeromus.",
+          "Cela repose dans la fosse la plus profonde de la lune rouge, à demi endormi, et pousse contre la paroi entre les mondes comme un enfant colle son visage à une vitre. Cela ne veut rien conquérir. Cela veut rentrer chez soi. Et si cela rentre, tout ce qui vit de l'autre côté se noiera dans les Ténèbres. Zero est descendue avec vous. Elle à qui nul n'a jamais appris l'espoir affirme qu'on peut encore atteindre Azdaja. Il suffit que la chose ne se réveille pas."
+        ],
+        "defeat": [
+          "Elle se réveille. Elle ouvre un œil, et déjà la fosse est trop petite. Il n'y a pas d'hostilité dans ce qui suit, pas plus que dans un éboulement. Des astres vous tombent dessus, qu'elle a inventés en dormant. Une bouche sombre s'ouvre et vous aspire avec les gravats, les colonnes et votre propre appel à l'aide, et tout tourne, tourne encore, jusqu'à ce que vous, trois rochers et un demi-escalier ne formiez plus qu'une seule boule.",
+          "Zeromus examine la boule. Il la fait rouler sous sa paume : elle roule bien. Et comme il ne tient pas en place, et qu'il attend depuis fort longtemps, il se met à la lancer contre la paroi qui refuse de le laisser passer. Il la rattrape, il la relance. Chaque fois, un peu de plâtre tombe du ciel. Zero, cramponnée à une corniche, crie votre nom. Un gant dépasse de la boule. Rien ne répond.",
+          "C'est donc vous qui avez ouvert la brèche. L'histoire devrait en faire mention. Au millième lancer retentit un bruit de lac qui dégèle, une fissure bleue apparaît, et quelque chose la traverse en tournoyant à travers les nuages. Au large de Thavnair, des pêcheurs voient une pierre noire tomber dans la baie. Ils s'approchent à la rame. Les boucles leur disent quelque chose.",
+          "Derrière vous vient une main qui cache le soleil. Elle tâtonne sur l'île, sur les toits, sur les jardins, avec d'infinies précautions, en quête d'une chose dont elle se souvient vaguement. Vrtra s'envole à sa rencontre. Il sent sa sœur à l'intérieur, et il ne lève pas une griffe, même quand la lumière s'éteint. « Bienvenue à la maison », dit le dernier-né de la première couvée. Ce qui est là n'a plus d'oreilles pour l'entendre."
+        ],
+        "title": "Carreau cassé",
+        "reason": "Zeromus vous a roulé en boule et s'est servi de vous pour briser le ciel"
+      },
+      "zh": {
+        "background": [
+          "身穿黑甲的那个人从来就不是高贝扎。他叫杜兰特，高贝扎是他的挚友，被黑暗吞噬之后，由他亲手封印。他把朋友的名字，连同朋友拯救这个世界的梦想，一起穿在了身上，并且为此做下了不可饶恕的事。他取来一条龙思念故乡的心，浇上一位死去的神的残渣，把做出来的东西叫作泽罗姆斯。",
+          "它就躺在红月最深的坑底，还半睡半醒，身子抵着两个世界之间的墙，像小孩把脸贴在窗玻璃上。它不想征服什么，它只想回家。可它一旦到家，墙那边的一切都会淹没在黑暗里。零跟你一起下来了。从来没有人教过她什么是希望，偏偏是她说，阿珠达雅还听得见我们的声音。你要做的，只是别让那东西醒过来。"
+        ],
+        "defeat": [
+          "它醒了。才睁开一只眼，大坑就显得窄了。接下来的事谈不上敌意，正如山崩谈不上敌意。它在梦里编造出来的星星，一颗颗朝你砸下。一张漆黑的嘴张开，把碎石、石柱和你的呼救声一起吸了进去，转啊转，转个不停，直到你和三块大石头、半截楼梯被揉成了一个团。",
+          "泽罗姆斯端详着这个团子，放在掌心底下滚了滚，滚得挺顺。它正烦躁不安，又已经等了太久太久，便拿团子去砸那堵怎么也不放它过去的墙。弹回来，接住，再砸。每砸一下，天上就掉点墙灰。零攀在岩架上喊你的名字。团子里伸出一只手套，没有人应声。",
+          "所以说，墙是你打开的，史书上应当提一笔。砸到第一千下，响起了春天湖面开冰似的声音，裂开一道蓝色的缝，有个东西打着转从缝里掉了出去，穿过云层。萨维奈岛外海的渔民看见一块黑石头落进海湾，便划着船过去瞧。那几枚搭扣，他们越看越眼熟。",
+          "在你身后，伸进来一只遮住太阳的手。它小心翼翼地在岛上摸索，摸过屋顶，摸过花园，寻找着很久以前记得的某样东西。弗栗多飞上去迎接。他感觉得到姐姐就在里面，所以直到光芒熄灭，他也没有举起爪子。“欢迎回家。”初代龙族最小的孩子说。而它里面，已经没有能听见这句话的耳朵了。"
+        ],
+        "title": "打破的窗户",
+        "reason": "泽罗姆斯把你揉成一团，当石头砸穿了世界的天空"
+      }
+    }
+  },
+  {
+    "battles": [2147503736],
+    "note": "the Gilded Araya - Asura, summoned in Vanhudi's treasure pagoda",
+    "text": {
+      "en": {
+        "background": [
+          "Vanhudi is the merchant of whom all Thavnair is talking, young, courteous, and richer than seems quite possible. He has invited you to view his collection. The Gilded Araya is a pagoda crammed with wonders to the roof, and you would have enjoyed it, had you not noticed the machinery on the side of the building. You have seen such devices before, in the Tower of Babil, and you know what they squeeze out of the people inside.",
+          "There are people inside. Their devotion is drawn off like water from a well, and poured into the image of a Manusya goddess of battle and strife. Asura opens three pairs of eyes. She has three faces, more arms than you can keep count of, and a blade for each. She has not been told what she is for. She sees an armed stranger standing in front of her, and that is explanation enough."
+        ],
+        "defeat": [
+          "You parry the first sword. You parry the second, and that is something to be proud of, for there are six. The rest arrive at leisure. The wrathful face does the fighting, the thoughtful one calls out where you are open, and the gentle one tells you to breathe. After the fall the arms go on for a while by themselves, like a mill when the wind has dropped. You are bounced from hand to hand, and there is always one free.",
+          "At last the goddess holds you up, and there is a dispute. Wrath finds that it was no fight and wants to begin again. Insight points out that beginning again requires two. Mercy suggests you have a lie-down. They cannot turn to look at one another, so they talk past your head, and whenever one wishes to stress a point, she shakes you. In the end they settle it by letting go.",
+          "Vanhudi has watched from the gallery, applauding in gloves. He steps over your arm to get to the light, and considers. “Provenance: first rate. Condition: alas.” He is after all a collector. Your weapon goes into a case of sandalwood, your armor onto a stand with a lamp beneath it. You yourself are put behind a velvet rope, between a stuffed yol and a clock that does not run, and there is a small brass plate with the date. He got it slightly wrong.",
+          "On the first of every month the Araya is open to guests. Among the curiosities there is talk of business: goddesses to order, any size, delivery in all ports of the Near East. The first customers are already standing by your rope with a glass in their hands. “Is it real?” one lady asks. Vanhudi smiles modestly and lets her touch the sleeve. The prisoners in the walls go on praying. They do not know that anyone ever came."
+        ],
+        "title": "Please Do Not Touch",
+        "reason": "Asura beat you with six swords, and Vanhudi added you to his collection"
+      },
+      "ja": {
+        "background": [
+          "ヴァンフディは、いまサベネア中が噂する商人だ。若く、物腰が柔らかく、少々ありえないほど裕福である。その彼から、蒐集品を見にきませんかと招かれた。アラヤの宝塔は屋根裏まで珍品が詰まった塔で、外壁の装置に気づきさえしなければ、楽しい一日になっただろう。あれと同じものを、バブイルの塔で見たことがある。中にいる人間から何を搾り取る機械なのかも、知っている。",
+          "中には、人がいた。彼らの信仰は井戸水のように汲み上げられ、争いを司る人趣の女神の似姿に注がれていく。アスラが六つの目を開いた。顔は三つ、腕は数え切れず、そのすべてに刃がある。何のために呼ばれたのかは、誰も教えてくれなかった。だが目の前に、武器を持った見知らぬ者が立っている。説明はそれで足りた。"
+        ],
+        "defeat": [
+          "一本目の剣を受けた。二本目も受けた。これは自慢していい。六本あるのだから。残りは悠々と届いた。怒りの顔が戦い、思慮の顔が隙のある場所を読み上げ、慈しみの顔が、息を吸って、と声をかけてくれる。あなたが倒れたあとも、風がやんでも回る風車のように、腕だけがしばらく動き続けた。手から手へ渡され、どこかに必ず空いた手があった。",
+          "やがて女神はあなたを持ち上げ、そこで揉め始めた。怒りは、これでは戦いのうちに入らぬ、初めからだと言う。思慮は、初めからやるには二人要ると指摘する。慈しみは、少し横にしてあげたらと言う。互いの顔が見えないので、三人ともあなたの頭越しに話し、念を押したい者があなたを振った。結局、手を離すことで話がついた。",
+          "ヴァンフディは桟敷から見物し、手袋をはめた手で拍手を送っていた。あなたの腕をまたいで灯りのほうへ回り、品定めをする。「来歴は申し分なし。状態は、惜しいですねえ」。何といっても蒐集家である。武器は白檀の箱に納められ、鎧は台に飾られて下から照らされた。あなた自身は天鵞絨の綱の向こう、剥製のヨルと動かない時計の間に据えられた。小さな真鍮の札に日付が彫ってある。一日、間違っていた。",
+          "毎月一日、宝塔は客を迎える。珍品を眺めながら、商談が弾む。女神、承ります。寸法はお好みで、近東の港ならどこへでもお届けします。最初の買い手たちはもう、杯を片手にあなたの綱の前に立っていた。「これ、本物ですの？」と貴婦人が訊く。ヴァンフディは控えめに微笑み、袖を触らせてやった。壁の中の囚われ人たちは、今日も祈り続けている。助けに来た者がいたことを、彼らは知らない。"
+        ],
+        "title": "お手を触れずに",
+        "reason": "アスラの六本の剣に敗れ、ヴァンフディの蒐集品に加えられた"
+      },
+      "de": {
+        "background": [
+          "Vanhudi ist der Kaufmann, von dem ganz Thavnair spricht: jung, zuvorkommend und reicher, als es eigentlich sein kann. Er hat dich eingeladen, seine Sammlung zu besichtigen. Arayas Palast ist eine Pagode, bis unters Dach mit Wundern vollgestopft, und es wäre ein schöner Tag geworden, hättest du nicht die Maschinen an der Außenwand bemerkt. Solche Geräte kennst du aus dem Turm von Babil. Du weißt, was sie aus den Leuten im Inneren herauspressen.",
+          "Es sind Leute im Inneren. Ihre Andacht wird heraufgepumpt wie Wasser aus einem Brunnen und in das Abbild einer Göttin des Kampfes gegossen. Asura schlägt drei Augenpaare auf. Drei Gesichter hat sie, mehr Arme, als du im Blick behalten kannst, und für jeden eine Klinge. Wozu sie da ist, hat ihr niemand gesagt. Aber vor ihr steht eine bewaffnete Gestalt, die sie nicht kennt, und das erklärt ihr genug."
+        ],
+        "defeat": [
+          "Du parierst das erste Schwert. Du parierst auch das zweite, und darauf darfst du stolz sein, denn es sind sechs. Die übrigen kommen in aller Ruhe an. Das zornige Gesicht kämpft, das kluge ruft ihm zu, wo du offen bist, und das sanfte erinnert dich ans Atmen. Nach deinem Sturz machen die Arme noch eine Weile allein weiter wie eine Mühle, wenn der Wind schon abgeflaut ist. Du wanderst von Hand zu Hand. Eine ist immer frei.",
+          "Schließlich hält die Göttin dich hoch, und es kommt zum Streit. Der Zorn findet, das sei kein Kampf gewesen, man solle von vorn beginnen. Die Klugheit wendet ein, dass dazu zwei gehören. Die Sanftmut schlägt vor, dich erst einmal hinzulegen. Da sie einander nicht ansehen können, reden sie an deinem Kopf vorbei, und wer etwas betonen möchte, schüttelt dich. Am Ende einigen sie sich, indem sie loslassen.",
+          "Vanhudi hat von der Galerie aus zugeschaut und in Handschuhen applaudiert. Er steigt über deinen Arm, um besseres Licht zu haben, und begutachtet dich. „Herkunft: erstklassig. Zustand: leider, leider.“ Er ist eben Sammler. Deine Waffe kommt in einen Kasten aus Sandelholz, deine Rüstung auf einen Ständer mit Lämpchen. Dich stellt man hinter eine Samtkordel, zwischen einen ausgestopften Yol und eine Uhr, die nicht geht, mit einem Messingschild samt Datum. Es stimmt nicht ganz.",
+          "An jedem Monatsersten empfängt der Palast Gäste, und zwischen den Kuriositäten spricht man übers Geschäft: Göttinnen auf Bestellung, jede Größe, Lieferung in alle Häfen des Nahen Ostens. Die ersten Kunden stehen schon mit dem Glas in der Hand vor deiner Kordel. „Ist das echt?“, fragt eine Dame. Vanhudi lächelt bescheiden und lässt sie den Ärmel anfassen. In den Wänden beten die Gefangenen weiter. Dass jemand gekommen ist, um sie zu holen, haben sie nie erfahren."
+        ],
+        "title": "Nicht berühren!",
+        "reason": "Asura schlug dich mit sechs Schwertern, Vanhudi stellte dich aus"
+      },
+      "fr": {
+        "background": [
+          "Vanhudi est le marchand dont tout Thavnair parle : jeune, courtois, et plus riche qu'il n'est vraisemblable. Il vous a convié à voir sa collection. Le temple d'Araya est une pagode bourrée de merveilles jusqu'au toit, et la journée aurait été charmante si vous n'aviez pas remarqué les machines fixées au mur extérieur. Vous en avez vu de semblables dans la Tour de Babil. Vous savez ce qu'elles pressent hors de ceux qui sont dedans.",
+          "Il y a des gens dedans. Leur ferveur est puisée comme l'eau d'un puits et versée dans l'image d'une déesse des combats. Asura ouvre trois paires d'yeux. Elle a trois visages, plus de bras que vous ne pouvez en surveiller, et une lame pour chacun. Personne ne lui a dit à quoi elle sert. Mais elle voit devant elle une silhouette inconnue, et armée, et cela suffit comme explication."
+        ],
+        "defeat": [
+          "Vous parez la première épée. Vous parez la deuxième, et il y a de quoi être fier, car il y en a six. Les autres arrivent sans se presser. Le visage furieux se bat, le visage sage lui signale vos ouvertures, et le visage doux vous rappelle de respirer. Après votre chute, les bras continuent quelque temps tout seuls, comme un moulin quand le vent est tombé. On vous renvoie de main en main. Il y en a toujours une de libre.",
+          "La déesse finit par vous tenir en l'air, et la discussion s'engage. La colère estime que ce n'était pas un combat et veut recommencer. La sagesse objecte qu'il faut être deux. La douceur propose de vous allonger un peu. Comme elles ne peuvent pas se regarder, elles se parlent par-dessus votre tête, et celle qui veut insister vous secoue. Elles tombent finalement d'accord pour lâcher.",
+          "Vanhudi a tout suivi de la galerie en applaudissant de ses mains gantées. Il enjambe votre bras pour avoir plus de lumière et réfléchit. « Provenance : irréprochable. État : hélas. » Il est collectionneur, après tout. Votre arme va dans un coffret de santal, votre armure sur un présentoir éclairé par en dessous. Vous, on vous place derrière un cordon de velours, entre un yol empaillé et une horloge arrêtée, avec une plaque de cuivre portant la date. Elle n'est pas tout à fait exacte.",
+          "Le premier de chaque mois, le temple reçoit. Entre deux curiosités, on parle affaires : des déesses sur commande, toutes tailles, livraison dans tous les ports du Proche-Orient. Les premiers clients sont déjà devant votre cordon, un verre à la main. « C'est un vrai ? » demande une dame. Vanhudi sourit avec modestie et lui laisse toucher la manche. Dans les murs, les captifs prient toujours. Ils ne savent pas que quelqu'un était venu."
+        ],
+        "title": "Ne pas toucher",
+        "reason": "Six épées d'Asura, puis une place dans la collection de Vanhudi"
+      },
+      "zh": {
+        "background": [
+          "梵胡狄是如今整个萨维奈岛都在谈论的商人，年轻，谦和，而且富得有点不合常理。他邀请你去参观他的收藏。阿赖耶宝塔从地板到屋顶塞满了奇珍异宝，这一天本该很愉快，要不是你注意到了塔身外侧的那些装置。同样的东西你在巴别塔里见过，也知道它们会从里面的人身上榨出什么来。",
+          "里面有人。他们的信仰像井水一样被抽上来，灌进一尊人趣斗神的形象里。阿修罗睁开了三双眼睛。她有三张面孔，手臂多得你顾不过来，每一条都握着利刃。没有谁告诉过她，召唤她是为了什么。她只看见面前站着一个带武器的陌生人，这就足够说明一切了。"
+        ],
+        "defeat": [
+          "第一把剑，你挡住了。第二把剑，你也挡住了，这很值得骄傲，因为一共有六把。其余的不慌不忙地到了。愤怒的那张脸负责打，睿智的那张脸负责报出你哪里有破绽，温柔的那张脸提醒你别忘了呼吸。你倒下以后，那些手臂还自顾自地挥舞了一阵子，像风停了仍在转的风车。你从一只手被抛到另一只手，总有一只是空着的。",
+          "最后女神把你举了起来，三张脸吵开了。愤怒说这哪算打架，要从头再来。睿智指出，从头再来需要两个人。温柔建议先让你躺一会儿。她们互相看不见，只好隔着你的脑袋说话，谁想强调自己的观点，谁就把你晃几下。吵到后来，她们一致同意松手。",
+          "梵胡狄一直在楼座上观看，戴着手套鼓掌。他跨过你的胳膊，凑到亮处打量：“来历，一流。品相嘛，唉。”他毕竟是位收藏家。你的武器收进了檀木匣，铠甲架在展台上，底下还打着灯。至于你自己，被摆在天鹅绒绳子后面，左边是一只胡鹰标本，右边是一座不走的钟，旁边钉着小铜牌，刻有日期。日期刻错了一天。",
+          "每月初一，宝塔开门迎客，赏玩之余也谈谈生意：女神承接定做，大小不拘，近东各港包送到家。头一批主顾已经端着酒杯，站在你的绳子前面了。“这是真的吗？”一位夫人问。梵胡狄谦虚地笑笑，允许她摸一摸袖子。墙里的囚徒们仍在祈祷，他们并不知道，曾经有人来救过他们。"
+        ],
+        "title": "展品请勿触摸",
+        "reason": "阿修罗用六把剑打败了你，梵胡狄把你摆进了收藏室"
+      }
+    }
+  },
+  {
+    "battles": [2147488720],
+    "note": "Fangs of the Viper (viper quest) - wandering gowrow at Spineless Basin, with Keshkwa",
+    "text": {
+      "en": {
+        "background": [
+          "Keshkwa crossed an ocean with little more than a grudge. He is a viper, one of those hunters of Tural who learn from the snake how small things bring down large ones, and he has just put the soul crystal of his art into your hand. What it may be worth there, he would like to see before he tells you about the prey he has really come for.",
+          "So, a first hunt, nothing fancy. Something has moved into Spineless Basin that does not belong in Thanalan. It comes in packs, it kills whatever moves, and the adventurers who were paid to deal with it are sitting under a cactus while Keshkwa bandages them. Near the great tree a gowrow lifts its horned head and grunts to the others. “Ain't nothing compared to a tural vidraal,” says your teacher, and folds his arms. “Go on. Show me.”"
+        ],
+        "defeat": [
+          "You show him. You show him how not to change stance in loose sand, how not to lunge at a thing with that much neck, and, with your back against the great tree, how a novice runs out of room. The gowrow is not even angry. It tramples you in passing, turns around because something has squeaked, and tramples you again. The bandaged adventurers wince all together.",
+          "Beasts of that kind have itchy hides. This one has not found a decent rock since it came to Thanalan, and you, jammed between two roots with your buckles and studs outward, are just the right height. It rubs its left flank on you. It rubs its right. It shuts its eyes and groans with bliss, and when it has finished a queue has formed. By noon the whole pack has been, your armor is polished to a mirror, and one by one the straps give way.",
+          "The youngest cannot reach up that far. They make do with your boots, and have a tug-of-war, and in the evening they drag you off to the wallow by the scarf, because the mud there has a hole that needs filling. “I told the kid they ain't nowhere near as fearsome,” says Keshkwa to nobody. He has got his own blades out now, but there are many of them, and he is tired, and he is not as young as the disciple he lost at home.",
+          "He buries the second one beside the road to Ul'dah and puts the crystal back in his pocket. He does not offer it to anyone again. Somewhere over Eorzea great wings are beating, and the thing they belong to has noticed with satisfaction that nobody here knows its name. Merchants now go round by way of the Basin only in daylight. Then they do not go at all."
+        ],
+        "title": "The Scratching Post",
+        "reason": "A pack of gowrows found you just the right height for an itchy flank"
+      },
+      "ja": {
+        "background": [
+          "ケシュカは、恨みのほかにほとんど何も持たずに海を渡ってきた。蛇の戦士。小さなものが大きなものを倒す術を蛇に学んだ、トラルの狩人である。その技を封じたソウルクリスタルを、彼はついさっき、あなたの手に載せた。値打ちのほどを確かめてから、本当に追っている獲物の話をするつもりらしい。",
+          "だから、まずは肩慣らしだ。刺抜盆地に、ザナラーンのものではない魔物が棲みついた。群れで動き、動くものなら何でも殺す。退治に雇われた冒険者たちはサボテンの陰に座り込み、ケシュカに包帯を巻かれている。大木のそばで、角の生えた頭がひとつ持ち上がり、仲間に唸ってみせた。ガウロウだ。「トラルヴィドラールに比べりゃ、どうってことはない」。師匠は腕を組んだ。「行ってこい。見ててやる」"
+        ],
+        "defeat": [
+          "見せてやった。崩れる砂の上で構えを替えるとどうなるか。あんなに首の太いものに正面から突っ込むとどうなるか。そして大木を背にして、新米というものがどんなふうに逃げ場をなくすかを。ガウロウは怒ってさえいなかった。通りすがりに踏んづけ、何か鳴ったなと引き返して、もう一度踏んだ。包帯の冒険者たちが、揃って顔をしかめる。",
+          "この手の獣は、皮がかゆい。ザナラーンに来てからというもの、ろくな岩がなかったのだ。根と根の間に挟まり、留め金や鋲を外に向けたあなたは、高さも具合もちょうどよかった。左の脇腹をこすりつける。右もこすりつける。目を細め、うっとりと唸る。終わって振り向けば、後ろには列ができていた。昼までに群れの全員が済ませ、鎧は鏡のように磨き上げられ、革紐が一本ずつ切れていった。",
+          "子供たちには、そこまで届かない。代わりに靴で我慢して綱引きをし、日暮れにはあなたの襟巻きを引いて沼田場へ運んでいった。泥に穴が空いていて、ちょうど何かで塞ぎたかったのである。「どうってことはない、って言ったんだがな」。ケシュカは誰にともなくつぶやき、自分の刃を抜いた。だが数が多く、彼は疲れていて、故郷で死なせた弟子ほど若くもなかった。",
+          "ふたり目の弟子をウルダハへ続く街道の脇に埋め、彼はクリスタルを懐に戻した。もう誰にも渡すことはない。エオルゼアのどこかの空で、巨大な翼が羽ばたいている。その持ち主は、ここでは誰も自分の名を知らないことに気づき、満足していた。商人たちは盆地を日中にだけ通るようになり、やがて、まったく通らなくなった。"
+        ],
+        "title": "ちょうどいい爪とぎ柱",
+        "reason": "かゆがりのガウロウの群れに、一頭残らず脇腹をこすられた"
+      },
+      "de": {
+        "background": [
+          "Keshkwa ist mit wenig mehr als einem Groll übers Meer gekommen. Er ist eine Viper, einer jener Jäger aus Tural, die sich von der Schlange abschauen, wie Kleines Großes zu Fall bringt. Soeben hat er dir den Seelenkristall seiner Kunst in die Hand gelegt. Was er dort wert ist, will er sehen, bevor er dir von der Beute erzählt, hinter der er wirklich her ist.",
+          "Also eine erste Jagd, nichts Großes. In der Kakteenmulde hat sich etwas eingenistet, das nicht nach Thanalan gehört. Es kommt im Rudel und tötet alles, was sich regt. Die Abenteurer, die dafür bezahlt wurden, es zu beseitigen, sitzen unter einem Kaktus, und Keshkwa verbindet sie. Bei dem großen Baum hebt ein Gowrow den gehörnten Schädel und grunzt den anderen zu. „Gegen einen Tural Vidraal ist das gar nichts“, sagt dein Lehrer und verschränkt die Arme. „Na los. Zeig mal.“"
+        ],
+        "defeat": [
+          "Du zeigst es ihm. Du zeigst ihm, wie man in losem Sand nicht die Haltung wechseln sollte, wie man etwas mit so viel Nacken nicht anspringt und wie, den großen Baum im Rücken, einem Neuling der Platz ausgeht. Der Gowrow ist nicht einmal wütend. Er trampelt im Vorbeigehen über dich hinweg, dreht um, weil etwas gequiekt hat, und trampelt noch einmal. Die verbundenen Abenteurer zucken alle gleichzeitig zusammen.",
+          "Solche Tiere juckt das Fell. Dieses hier hat in Thanalan noch keinen anständigen Felsen gefunden, und du, zwischen zwei Wurzeln geklemmt, Schnallen und Nieten nach außen, hast genau die richtige Höhe. Es scheuert sich die linke Flanke an dir. Es scheuert sich die rechte. Es schließt die Augen und brummt vor Wohlbehagen, und als es fertig ist, hat sich eine Schlange gebildet. Bis Mittag war das ganze Rudel dran. Deine Rüstung glänzt wie ein Spiegel, und ein Riemen nach dem anderen gibt nach.",
+          "Die Jüngsten reichen nicht so hoch hinauf. Sie begnügen sich mit deinen Stiefeln, spielen Tauziehen damit und zerren dich gegen Abend am Schal zur Suhle, weil dort im Schlamm ein Loch ist, das gefüllt werden muss. „Und ich sag noch, das ist gar nichts“, murmelt Keshkwa vor sich hin. Jetzt hat er die eigenen Klingen gezogen, aber es sind viele, und er ist müde und nicht mehr so jung wie der Schüler, den er daheim verloren hat.",
+          "Den zweiten begräbt er am Straßenrand vor Ul'dah, und den Kristall steckt er wieder ein. Er bietet ihn niemandem mehr an. Irgendwo über Eorzea schlagen große Schwingen, und das Wesen, dem sie gehören, stellt zufrieden fest, dass hier keiner seinen Namen kennt. Die Händler ziehen nur noch bei Tag durch die Mulde. Dann ziehen sie gar nicht mehr."
+        ],
+        "title": "Der Kratzbaum",
+        "reason": "Ein ganzes Rudel Gowrows hat sich an dir die juckenden Flanken gerieben"
+      },
+      "fr": {
+        "background": [
+          "Keshkwa a traversé un océan avec une rancune pour tout bagage. C'est un rôdeur vipère, un de ces chasseurs du Tural qui ont appris du serpent comment le petit abat le grand. Il vient de déposer dans votre main le cristal d'âme de son art. Ce qu'il y vaudra, il veut le voir avant de vous parler de la proie pour laquelle il est vraiment venu.",
+          "Une première chasse, donc, sans prétention. Quelque chose s'est installé au bassin des Désépinés, qui n'a rien à faire au Thanalan. Cela vit en meute et tue tout ce qui bouge. Les aventuriers payés pour s'en occuper sont assis sous un cactus, et Keshkwa leur fait des bandages. Près du grand arbre, un gowrow lève sa tête cornue et grogne à l'intention des autres. « À côté d'un Tural vidraal, c'est rien du tout », dit votre maître en croisant les bras. « Vas-y. Montre-moi. »"
+        ],
+        "defeat": [
+          "Vous lui montrez. Vous lui montrez comment ne pas changer de garde dans le sable mou, comment ne pas se jeter sur une chose dotée d'un cou pareil et, adossé au grand arbre, comment on manque de place quand on débute. Le gowrow n'est même pas en colère. Il vous piétine en passant, fait demi-tour parce que quelque chose a couiné, et vous piétine encore. Les aventuriers bandés grimacent en chœur.",
+          "Ces bêtes ont la peau qui démange. Celle-ci n'a pas trouvé un rocher correct depuis son arrivée au Thanalan, et vous, entre deux racines, boucles et rivets tournés vers l'extérieur, vous êtes pile à la bonne hauteur. Elle se frotte le flanc gauche. Elle se frotte le flanc droit. Elle ferme les yeux et grogne de bonheur, et quand elle a fini, une file d'attente s'est formée. À midi, toute la meute y est passée. Votre armure brille comme un miroir, et les sangles cèdent l'une après l'autre.",
+          "Les plus jeunes n'arrivent pas si haut. Ils se contentent de vos bottes, qu'ils se disputent à la corde, puis vous tirent le soir par l'écharpe jusqu'à la bauge, où il y avait justement un trou à boucher. « Rien du tout, que je disais », murmure Keshkwa pour lui seul. Il a tiré ses propres lames à présent, mais ils sont nombreux, il est fatigué, et il n'a plus l'âge de l'élève qu'il a perdu au pays.",
+          "Il enterre le second au bord de la route d'Ul'dah et remet le cristal dans sa poche. Il ne le proposera plus à personne. Quelque part au-dessus d'Éorzéa battent de grandes ailes, et la chose à qui elles appartiennent constate avec satisfaction qu'ici, nul ne connaît son nom. Les marchands ne traversent plus le bassin que de jour. Puis ils ne le traversent plus."
+        ],
+        "title": "Le grattoir",
+        "reason": "Vous étiez à la bonne hauteur, et toute la meute s'est frottée à vous"
+      },
+      "zh": {
+        "background": [
+          "克苏夸漂洋过海来到这里，身上除了一腔怨恨，几乎什么也没带。他是蝰蛇剑士，图拉尔的猎人，从蛇的身上学来了以小搏大的本事。就在刚才，他把封存着这门技艺的灵魂水晶放进了你手里。它在你手里值多少，他想先看看，然后才肯告诉你他真正在追的猎物。",
+          "所以先来一场小试身手的狩猎。无刺盆地里搬来了一些不属于萨纳兰的东西，成群结队，见活物就杀。拿了钱去清剿它们的冒险者们，这会儿正坐在仙人掌底下，由克苏夸给他们缠绷带。大树旁边，一头高牢怪龙抬起长角的脑袋，冲同伴们哼了一声。“跟图拉尔威爪比起来，这算不了什么。”你的师父抱起胳膊，“去吧，让我瞧瞧。”"
+        ],
+        "defeat": [
+          "你让他瞧了。你让他瞧见了为什么不能在松软的沙地上变换架势，为什么不能迎头扑向脖子那么粗的家伙，以及一个新手背靠大树的时候，是怎样把退路走完的。高牢怪龙甚至没有生气。它路过时顺脚踩了你一下，听见什么东西吱了一声，便转回来又踩了一下。缠着绷带的冒险者们齐刷刷地皱起了脸。",
+          "这种野兽，皮是会痒的。自从来到萨纳兰，它就没找到过一块像样的石头。而你卡在两条树根之间，搭扣和铆钉全都朝外，高度正合适。它拿左边蹭了蹭你，又拿右边蹭了蹭，闭着眼睛，舒服得直哼哼。等它蹭完，后面已经排起了队。到了中午，整群都轮过了一遍，你的铠甲被磨得像镜子一样亮，皮带一根接一根地断掉。",
+          "小崽子们够不着那么高，就拿你的靴子凑合，玩起了拔河。傍晚时分，它们叼着你的围巾把你拖去泥塘，因为那儿的烂泥里有个坑，正缺东西填上。“我还说这算不了什么呢。”克苏夸自言自语道。他已经拔出了自己的双刀，可是对方数量太多，他又累了，也不像在故乡失去的那个徒弟一样年轻了。",
+          "他把第二个徒弟埋在通往乌尔达哈的路边，把水晶揣回了怀里，从此再没有拿出来给过谁。艾欧泽亚某处的天空上，一对巨大的翅膀正在拍打，翅膀的主人满意地发现，这里没有一个人知道它的名字。商人们先是只敢在大白天穿过盆地，后来，便再也不走那条路了。"
+        ],
+        "title": "高度正合适的蹭痒桩",
+        "reason": "一整群高牢怪龙排着队，在你身上把痒蹭了个痛快"
+      }
+    }
+  },
+  {
+    "battles": [2147488727],
+    "note": "Vengeance of the Viper (viper quest) - Iq Soq Xmajun in the Sagolii Desert, with Innocent Stork, Keshkwa, Golias",
+    "text": {
+      "en": {
+        "background": [
+          "Iq Soq Xmajun is what becomes of a great cat of the jungle when it lives too long and learns too much. It has wings now, and it has a sense of humor. Keshkwa's best pupil died because the two of them had thought it beaten. It has crossed the sea since then and found itself a patroness: Innocent Stork, a wealthy lady who is bored, and who likes to see things killed.",
+          "Golias of the Twin Adders had been passing her secrets, until he sent you a letter with a warning between the lines. She read the lines, and what was between them, and let it go out, because an invitation is an invitation. So here you are in the Sagolii Desert. Golias lies in the sand. The lady holds a pouch of herbs to keep her darling at arm's length. And the beast looks at Keshkwa, and remembers him."
+        ],
+        "defeat": [
+          "As long as the herbs befuddled it you had a chance. Then the wind turns. Iq Soq Xmajun shakes its head clear, yawns, and is in the air with you before Keshkwa can shout. It does not kill you up there. It lets you go, dives past you for the pleasure of seeing your face, is sitting below when you arrive, and takes you up once more. “Higher!” cries Innocent Stork from beneath her parasol, clapping. “You let go too low! One could not see a thing!”",
+          "She has brought a folding chair, and chilled wine, and opinions. The landing was dull, the second one had charm. She has a servant fetch your weapon, for the mantelpiece at home, and your breastplate, to keep the wine in. When you no longer stir she sends Golias a smile, and bids the beast do the one with the sand again. It has laid you down on the dune in front of her like a cat that brings something home. It does not look at you anymore. It looks at her.",
+          "She holds up the pouch. There is a short pause, in which the lady understands that the wind is still blowing from behind her. Then the folding chair is empty. The vidraal drinks the wine, sneezes, and lies down for the night, with its chin on your back, since the sand is cool by then and you are the only pillow there is. Keshkwa, with one arm, crawls up to within a few yalms. It watches him come. It lets him get that close, and then spreads its wings, taking its pillow with it.",
+          "For Gridania the hunters have no plan. Golias had warned them about the menagerie, but there was no one left alive to say that the keeper had been the harmless one. It has been taught by now where the people are, and at what hour they leave their doors open. On the gate of the Adders' Nest there hangs a bent breastplate that smells of wine."
+        ],
+        "title": "Matinee",
+        "reason": "Iq Soq Xmajun dropped you for its lady's amusement, until she was next"
+      },
+      "ja": {
+        "background": [
+          "密林の猛獣が長く生きすぎ、知恵をつけすぎると、イクソク・シュマジュンになる。今では翼があり、冗談まで解する。ケシュカの一番弟子が死んだのは、仕留めたとふたりが思い込んだからだった。海を渡ったそれは、ここで後援者を見つけた。イノセント・ストーク。金があって、退屈していて、何かが殺されるのを見るのが好きな婦人である。",
+          "双蛇党のゴリアスは彼女に情報を流していたが、ついに行間に警告を忍ばせた手紙を寄越した。婦人は行も、行間も読み、そのまま出させた。招待状には違いないからだ。こうしてあなたはサゴリー砂漠に立っている。ゴリアスは砂の上に倒れ、婦人は愛獣を寄せつけないための香草の袋を握り、獣はケシュカを見て、思い出したという顔をした。"
+        ],
+        "defeat": [
+          "香草で朦朧としている間は、勝ち目があった。そこで風向きが変わった。イクソク・シュマジュンは頭を振って欠伸をひとつし、ケシュカが叫ぶより早く、あなたを掴んで空にいた。上では殺さない。放し、落ちていく顔を見るためにすぐ脇を急降下し、地面に着く頃には先に座って待っていて、また連れて昇る。「もっと高く！」と、日傘の下でイノセント・ストークが手を叩いた。「放すのが低すぎます。よく見えなかったではありませんか！」",
+          "折り畳みの椅子と、冷えた葡萄酒と、ご意見が用意されていた。最初の落ち方は平凡、二度目には味があった、と。召使いがあなたの武器を拾う。屋敷の暖炉の上に飾るのだ。胸当ては酒を冷やす桶になった。あなたが動かなくなると、婦人はゴリアスに微笑みかけ、砂煙の上がるのをもう一度、と所望した。獣は、獲物を持ち帰った猫のようにあなたを彼女の前の砂丘へ置いた。もうあなたは見ていない。見ているのは、婦人だった。",
+          "彼女は袋を掲げた。短い間があった。風が自分の背中から吹き続けていることを、彼女が理解するだけの間だ。それから、椅子は空になった。ヴィドラールは葡萄酒を舐め、くしゃみをし、夜に備えて横になった。砂はもう冷えていて、枕になるものはほかになかったので、あごはあなたの背に載せた。片腕になったケシュカが、あと数ヤルムのところまで這ってくる。獣はそれを見ていた。そこまで来させておいて翼を広げ、枕ごと飛び去った。",
+          "グリダニアに備えはない。ゴリアスが警告していたのは飼い主のことで、無害なのは飼い主のほうだったと告げられる者は、もう生きていなかった。獣はすでに教わっている。人のいる場所も、彼らが戸を開け放しておく時刻も。双蛇党本部の門には、酒の匂いのする、歪んだ胸当てが掛かっている。"
+        ],
+        "title": "空中落下ショー",
+        "reason": "有閑夫人の余興に何度も空から落とされ、最後は枕にされた"
+      },
+      "de": {
+        "background": [
+          "Wenn eine große Katze des Dschungels zu lange lebt und zu viel lernt, wird daraus so etwas wie Iq Soq Xmajun. Inzwischen hat er Flügel, und er hat Humor. Keshkwas bester Schüler starb, weil die beiden ihn für besiegt gehalten hatten. Dann flog er übers Meer und fand eine Gönnerin: Unschuldiger Storch, eine vermögende Dame, die sich langweilt und gern zusieht, wenn etwas getötet wird.",
+          "Golias von der Bruderschaft der Morgenviper hat ihr Geheimnisse zugetragen, bis er euch einen Brief mit einer Warnung zwischen den Zeilen schickte. Sie las die Zeilen, sie las auch das dazwischen, und sie ließ ihn abgehen, denn Einladung ist Einladung. Nun stehst du in der Sagolii-Wüste. Golias liegt im Sand. Die Dame hält einen Beutel Kräuter, der ihren Liebling auf Abstand hält. Und das Tier sieht Keshkwa an und erinnert sich."
+        ],
+        "defeat": [
+          "Solange die Kräuter ihn benebelten, hattest du eine Aussicht. Dann dreht der Wind. Iq Soq Xmajun schüttelt den Kopf frei, gähnt und ist mit dir in der Luft, ehe Keshkwa rufen kann. Er tötet dich dort oben nicht. Er lässt dich los, stürzt an dir vorbei, um dein Gesicht zu sehen, sitzt schon unten, wenn du ankommst, und nimmt dich wieder mit hinauf. „Höher!“, ruft Unschuldiger Storch unter ihrem Sonnenschirm und klatscht. „Du lässt viel zu tief los! So sieht man ja gar nichts!“",
+          "Sie hat einen Klappstuhl mitgebracht, gekühlten Wein und ein Urteil. Die erste Landung sei fad gewesen, die zweite habe Charme gehabt. Ein Diener muss deine Waffe holen, für den Kaminsims daheim, und deinen Brustpanzer, um den Wein darin kalt zu stellen. Als du dich nicht mehr rührst, lächelt sie Golias zu und wünscht noch einmal das mit dem aufspritzenden Sand. Doch das Tier hat dich vor ihr auf die Düne gelegt, wie eine Katze, die etwas heimbringt. Dich sieht es nicht mehr an. Es sieht sie an.",
+          "Sie hält den Beutel hoch. Es entsteht eine kurze Pause, in der die Dame begreift, dass ihr der Wind noch immer in den Rücken weht. Dann ist der Klappstuhl leer. Iq Soq Xmajun trinkt den Wein, niest und legt sich schlafen, das Kinn auf deinem Rücken, denn der Sand ist inzwischen kühl und ein anderes Kissen nicht da. Keshkwa, der nur noch einen Arm gebrauchen kann, kriecht bis auf wenige Yalme heran. Das Tier sieht ihm zu. So weit lässt es ihn kommen, dann breitet es die Schwingen aus und nimmt sein Kissen mit.",
+          "In Gridania ist man auf nichts gefasst. Gewarnt worden war man vor der Besitzerin. Dass sie die Harmlose war, kann niemand mehr ausrichten. Inzwischen hat das Tier gelernt, wo die Leute wohnen und zu welcher Stunde sie die Türen offen lassen. Am Tor des Abaton hängt ein verbeulter Brustpanzer, der nach Wein riecht."
+        ],
+        "title": "Matinee",
+        "reason": "Iq Soq Xmajun ließ dich zur Unterhaltung seiner Gönnerin abstürzen"
+      },
+      "fr": {
+        "background": [
+          "Quand un grand fauve de la jungle vit trop vieux et apprend trop de choses, cela donne Iq Soq Xmajun. Il a des ailes, à présent, et le sens de l'humour. Le meilleur élève de Keshkwa est mort parce qu'ils l'avaient cru vaincu. Depuis, la bête a passé la mer et s'est trouvé une protectrice : Innocent Storck, une dame fortunée qui s'ennuie et qui aime voir mourir.",
+          "Golias, des Deux Vipères, lui livrait des secrets, jusqu'au jour où il vous a écrit une lettre avec un avertissement entre les lignes. Elle a lu les lignes, elle a lu entre les lignes, et elle l'a laissée partir, car une invitation reste une invitation. Vous voici donc dans le désert de Sagolii. Golias gît dans le sable. La dame tient un sachet d'herbes pour garder son chéri à distance. Et la bête regarde Keshkwa, et le reconnaît."
+        ],
+        "defeat": [
+          "Tant que les herbes l'abrutissaient, vous aviez une chance. Puis le vent tourne. Iq Soq Xmajun s'ébroue, bâille, et le voilà en l'air avec vous avant que Keshkwa ait pu crier. Il ne vous tue pas là-haut. Il vous lâche, pique à côté de vous pour le plaisir de voir votre tête, vous attend en bas, bien assis, et vous remonte. « Plus haut ! » s'écrie Innocent Storck sous son ombrelle en battant des mains. « Tu lâches beaucoup trop bas ! On n'y voit rien ! »",
+          "Elle a apporté une chaise pliante, du vin frais et des avis. La première chute manquait de relief, la deuxième avait du charme. Un domestique va chercher votre arme, pour la cheminée du salon, et votre plastron, pour tenir le vin au froid. Quand vous ne bougez plus, elle sourit à Golias et réclame encore une fois celle avec la gerbe de sable. Mais la bête vous a déposé devant elle sur la dune, comme un chat rapporte quelque chose. Vous, elle ne vous regarde plus. Elle regarde la dame.",
+          "La dame lève son sachet. Il y a un court silence, le temps pour elle de comprendre que le vent souffle toujours dans son dos. Puis la chaise est vide. Iq Soq Xmajun boit le vin, éternue et se couche pour la nuit, le menton sur votre dos, car le sable a refroidi et il n'y a pas d'autre oreiller. Keshkwa, qui n'a plus qu'un bras valide, rampe jusqu'à quelques yalms. La bête le regarde venir. Elle lui accorde cette distance, pas un pas de plus, ouvre les ailes et emporte son oreiller.",
+          "À Gridania, rien n'est prêt. On y avait été prévenu contre la propriétaire. Que c'était elle, l'inoffensive, il ne reste personne pour aller le dire. La bête a eu le temps d'apprendre où sont les gens, et à quelle heure ils laissent leur porte ouverte. Au portail des Deux Vipères pend un plastron tordu qui sent le vin."
+        ],
+        "title": "Représentation privée",
+        "reason": "Iq Soq Xmajun vous a lâché du ciel pour amuser une dame qui s'ennuie"
+      },
+      "zh": {
+        "background": [
+          "密林里的大猫活得太久、学得太多，就会变成伊可·索可·休玛玖恩这样的东西。如今它长了翅膀，还长了幽默感。克苏夸最好的徒弟之所以丧命，是因为师徒俩都以为它已经不行了。后来它飞过大海，在这边给自己找了个靠山：尹诺森特·斯托克，一位有钱、无聊、爱看杀戮的夫人。",
+          "双蛇党的歌利亚一直在给她通风报信，直到有一天，他给你们寄来一封信，把警告藏在了字里行间。夫人读了字，也读了行间，然后照样让它寄了出去，毕竟请柬就是请柬。于是你站在了撒沟厉沙漠里。歌利亚倒在沙地上，夫人手里攥着一袋香草，好让她的宝贝别靠得太近。而那头野兽望着克苏夸，认出了他。"
+        ],
+        "defeat": [
+          "只要香草还熏得它昏昏沉沉，你就有胜算。可是风向变了。伊可·索可·休玛玖恩甩甩脑袋，打了个哈欠，克苏夸还没喊出声，它已经抓着你上了天。它并不在空中杀你。它松开爪子，从你身边俯冲而下，就为了看看你的表情，等你落地时，它早已坐在下面等着了，然后再带你上去一趟。“再高一点！”尹诺森特·斯托克在阳伞下拍着手，“你放得太低啦，什么都看不清！”",
+          "她带了折叠椅，带了冰镇的酒，还带了一肚子评语：第一次摔得平淡，第二次倒有几分韵味。仆人替她捡来你的武器，打算挂在家里的壁炉上方；又捡来你的胸甲，正好拿来冰酒。等你不再动弹，她朝歌利亚微微一笑，吩咐把沙子溅起来的那一招再演一遍。可野兽把你放在了她面前的沙丘上，就像猫往家里叼东西一样。它不再看你了，它看着她。",
+          "她举起了香草袋。有那么短短一阵停顿，够这位夫人明白，风仍旧是从她背后吹来的。然后，折叠椅空了。威爪舔干了酒，打个喷嚏，躺下过夜，把下巴搁在你的背上，因为沙子这时已经凉了，而附近再没有别的枕头。克苏夸只剩一条胳膊能动，爬到了离它几步远的地方。它看着他爬过来，就让他爬到那里为止，随后张开翅膀，连枕头一起带走了。",
+          "格里达尼亚毫无防备。歌利亚提醒大家当心的是那位主人，至于主人其实才是无害的那个，已经没有活着的人能去转告了。它早就学会了人都住在哪里，几点钟会敞着门。双蛇党总部的大门上，挂着一副变了形的胸甲，闻起来有股酒味。"
+        ],
+        "title": "贵妇人的午后消遣",
+        "reason": "为了给有钱夫人解闷，你被一次次从天上扔下来"
+      }
+    }
+  },
+  {
+    "battles": [2147488722],
+    "note": "Somewhere Only She Knows (pictomancer quest) - the illusion of Janquetilaque inside the painting, with Kupopo and Beruru",
+    "text": {
+      "en": {
+        "background": [
+          "Beruru has not left the world. She has left it for a painting. Her teacher Janquetilaque, who raised her, died defending the other patients of a sanatorium, days before she came home from her first journey without him. She has never forgiven herself those days. Such is her gift that whatever she imagines comes to life, and so, in her grief, she imagined herself into the last picture he left behind.",
+          "The moogle Kupopo, who once told her that she ought to stand on her own feet and has regretted it ever since, has brought you in after her. You walk through a palace that an old man saw in a dream. Beruru sits at its heart and does not want to be found. Before her stands the master himself, brush in hand, exactly as she remembers him, only without the kindness. You carry his soul crystal. He calls you an imitation."
+        ],
+        "defeat": [
+          "In here only what is imagined is real, and he has had more practice. You conjure a hammer, he paints it soft. You conjure a wall, and he adds a door and steps through it. He takes the color out of your boots, and you slip. He takes the color out of your arm. “The line is hesitant,” says the portrait, stepping back with one eye closed. “The proportions are an embarrassment. Did nobody ever teach you how to fall?” Then he shows you how, with a wide brush.",
+          "When you lie still he is not yet content, for the composition is wrong. He lifts you by the collar between two fingers and tries you on the stairs, and by the fountain, and head down behind a curtain. He turns you into a sketch, scratches you out, and starts over. Your armor is scraped from you with a palette knife. It contains a good brown, he says, for the shadows under the furniture.",
+          "Kupopo tugs at his sleeve and begs, and the master draws a birdcage, in passing, around the moogle. In the end he finds the right place for you, quite far back, on the left. The old hall had a worn spot on the carpet there that always bothered him. He lays you over it, flat, in thin even strokes, and paints a pattern on top. Beruru walks across it as she goes to sit at his feet again. “That's better,” she says. “Now everything is as it was.”",
+          "The priest at the Ossuary hangs the picture back on its nail, and visitors praise the warm light in it. If you look for a long time you can see a small girl, and an old man, and something in a cage. No one has ever noticed the carpet. At the Jadeite Flood there is an easel standing in the grass, with the paint dried on, and the first snow falls on the empty stool."
+        ],
+        "title": "Background Detail",
+        "reason": "The painted master corrected you, then used you to patch his carpet"
+      },
+      "ja": {
+        "background": [
+          "ベルルはこの世を去ったのではない。絵の中へ去ったのだ。育ての親でもある師ジャンクティラクは、療養院のほかの患者を守って命を落とした。彼女が師を伴わない初めての旅から戻る、ほんの数日前のことだった。その数日を、彼女は自分に許していない。思い描いたものに命を与える才の持ち主は、悲しみのあまり、師の遺した絵の中に自分自身を思い描いてしまった。",
+          "ひとりで立つべきだと言ってしまったことを悔やみ続けるモーグリのクポポが、あなたを連れて後を追った。老いた画家が夢に見たという宮殿を、あなたは進む。いちばん奥にベルルは座っていて、見つけてほしいとは思っていない。その前に、筆を持った師その人が立ちはだかる。彼女の記憶のままの姿で、優しさだけが抜け落ちていた。あなたが持つのは彼のソウルクリスタルだ。紛い物め、と彼は言った。"
+        ],
+        "defeat": [
+          "ここでは思い描いたものだけが本物で、彼のほうが場数を踏んでいた。槌を描けば、柔らかく塗り直される。壁を描けば、扉を描き足して通り抜けてくる。靴から色を抜かれて、足が滑った。腕からも色が抜けた。「線に迷いがある」。肖像は片目をつぶり、一歩下がって言う。「比率も見るに堪えん。倒れ方を、誰にも習わなかったのか？」。そして幅広の筆で、手本を見せてくれた。",
+          "動かなくなっても、まだ満足しない。構図がよくないのだ。襟を二本の指でつまみ上げ、階段に置いてみる。噴水の脇に置いてみる。幕の陰に逆さにもしてみる。下描きに戻し、線で消し、初めから描き直す。鎧はパレットナイフで削ぎ落とされた。いい褐色が採れる、家具の下の影に使える、と言って。",
+          "袖にすがって頼み込むクポポの周りに、巨匠はついでのように鳥籠を描いた。やがて、あなたにふさわしい場所が見つかった。画面の左の、ずっと奥。広間の絨毯に擦り切れたところがあり、前から気になっていたのだという。そこにあなたを平らに重ね、薄くむらなく塗り延ばし、上から模様を描き入れた。師の足元へ座り直しに行くベルルが、その上を歩いていく。「よかった」と彼女は言った。「これで、みんな元どおり」",
+          "アルダネス聖櫃堂の司祭は絵を元の釘に戻し、訪れる人は光の温かさを褒めた。長く見つめていれば、小さな女の子と、老人と、籠の中の何かが見えてくる。絨毯に気づいた者は、ひとりもいない。翡翠湖のほとりでは、絵具の乾いた画架が草の中に立っている。誰も座っていない椅子に、初雪が降り始めた。"
+        ],
+        "title": "絨毯の繕い",
+        "reason": "肖像の巨匠に散々直された末、絵の中の絨毯の継ぎ当てにされた"
+      },
+      "de": {
+        "background": [
+          "Beruru ist nicht gestorben. Sie ist in ein Gemälde gegangen. Ihr Lehrer Janquetilaque, der sie großgezogen hat, kam ums Leben, als er die anderen Patienten eines Sanatoriums beschützte, wenige Tage bevor sie von ihrer ersten Reise ohne ihn heimkehrte. Diese Tage hat sie sich nie verziehen. Was sie sich vorstellt, wird lebendig, das ist ihre Gabe. Und so stellte sie sich in ihrer Trauer selbst in das letzte Bild hinein, das er hinterlassen hat.",
+          "Der Mogry Kupopo hat ihr einmal gesagt, sie müsse auf eigenen Füßen stehen, und bereut es seither. Er hat dich mit hineingenommen. Du gehst durch einen Palast, den ein alter Mann im Traum gesehen hat. In seinem Herzen sitzt Beruru und will nicht gefunden werden. Vor ihr steht der Meister persönlich, den Pinsel in der Hand, genau wie sie ihn in Erinnerung hat, nur ohne die Güte. Du trägst seinen Seelenkristall. Eine Nachahmung nennt er dich."
+        ],
+        "defeat": [
+          "Hier drin ist nur wirklich, was man sich vorstellt, und darin hat er mehr Übung. Du ersinnst einen Hammer, er malt ihn weich. Du ersinnst eine Mauer, er malt eine Tür hinein und tritt hindurch. Er nimmt deinen Stiefeln die Farbe, und du rutschst aus. Er nimmt deinem Arm die Farbe. „Der Strich ist zaghaft“, sagt das Gemälde, tritt zurück und kneift ein Auge zu. „Die Proportionen sind eine Schande. Hat dir nie jemand beigebracht, wie man fällt?“ Dann macht er es dir vor, mit dem breiten Pinsel.",
+          "Auch als du still liegst, ist er nicht zufrieden, denn die Komposition stimmt nicht. Mit zwei Fingern hebt er dich am Kragen hoch und probiert dich auf der Treppe aus, am Brunnen und kopfüber hinter einem Vorhang. Er macht eine Skizze aus dir, streicht sie durch und fängt von vorn an. Deine Rüstung schabt er mit dem Palettmesser ab. Darin stecke ein gutes Braun, meint er, für die Schatten unter den Möbeln.",
+          "Kupopo zerrt an seinem Ärmel und fleht, und im Vorübergehen malt der Meister einen Vogelkäfig um den Mogry herum. Schließlich findet er den richtigen Platz für dich, ziemlich weit hinten links. Dort hat der Teppich der großen Halle eine abgewetzte Stelle, die ihn schon immer gestört hat. Er legt dich darüber, flach, in dünnen, gleichmäßigen Strichen, und malt ein Muster darauf. Beruru geht darüber, als sie sich wieder zu seinen Füßen setzt. „So ist es besser“, sagt sie. „Jetzt ist alles wie früher.“",
+          "Der Priester im Arrzaneth-Ossarium hängt das Bild zurück an seinen Nagel, und die Besucher loben das warme Licht. Wer lange hinsieht, entdeckt ein kleines Mädchen, einen alten Mann und irgendetwas in einem Käfig. Der Teppich ist noch niemandem aufgefallen. Am Jadeweiher steht eine Staffelei im Gras, die Farbe ist eingetrocknet, und auf den leeren Hocker fällt der erste Schnee."
+        ],
+        "title": "Teil des Teppichs",
+        "reason": "Der gemalte Meister verbesserte dich und flickte dann den Teppich damit"
+      },
+      "fr": {
+        "background": [
+          "Beruru n'a pas quitté la vie. Elle l'a quittée pour un tableau. Son maître Janquetilaque, qui l'avait élevée, est mort en défendant les autres patients d'un sanatorium, quelques jours avant qu'elle ne rentre de son premier voyage sans lui. Ces quelques jours, elle ne se les est jamais pardonnés. Elle a le don de donner vie à ce qu'elle imagine. Dans son chagrin, elle s'est donc imaginée dans la dernière toile qu'il ait laissée.",
+          "Kupopo, le Mog, lui avait dit un jour qu'elle devait voler de ses propres ailes, et le regrette depuis. C'est lui qui vous a fait entrer. Vous traversez un palais qu'un vieil homme a vu en rêve. Au cœur de ce palais se tient Beruru, qui ne veut pas qu'on la trouve. Devant elle, le maître en personne, pinceau en main, tel qu'elle se le rappelle, la bonté en moins. Vous portez son cristal d'âme. Il vous traite de contrefaçon."
+        ],
+        "defeat": [
+          "Ici, n'est réel que ce qu'on imagine, et il a plus de pratique. Vous imaginez un marteau, il le repeint tout mou. Vous imaginez un mur, il y ajoute une porte et la franchit. Il retire la couleur de vos bottes, et vous glissez. Il retire la couleur de votre bras. « Le trait est hésitant », dit le portrait en reculant d'un pas, un œil fermé. « Les proportions sont une honte. Personne ne t'a donc appris à tomber ? » Et il vous montre comment, à la brosse large.",
+          "Une fois que vous ne bougez plus, il n'est toujours pas content : c'est la composition. Il vous soulève par le col entre deux doigts, vous essaie dans l'escalier, près de la fontaine, la tête en bas derrière un rideau. Il fait de vous une esquisse, la rature, recommence. Il racle votre armure au couteau à palette. On en tire un bon brun, dit-il, pour les ombres sous les meubles.",
+          "Kupopo s'accroche à sa manche et supplie. Le maître, en passant, dessine une cage autour du Mog. Il trouve enfin votre place, assez loin dans le fond, à gauche. Le tapis de la grande salle y était usé, et cela l'avait toujours agacé. Il vous étale dessus, bien à plat, en touches minces et régulières, et peint un motif par-dessus. Beruru le traverse pour retourner s'asseoir à ses pieds. « C'est mieux, dit-elle. Tout est comme avant. »",
+          "Le prêtre de l'Ossuaire d'Arrzaneth raccroche la toile à son clou, et les visiteurs vantent la chaleur de sa lumière. En regardant longtemps, on distingue une fillette, un vieillard et quelque chose dans une cage. Nul n'a jamais remarqué le tapis. Au bord du Bassin de Jade, un chevalet est resté dans l'herbe, la peinture a séché dessus, et la première neige tombe sur le tabouret vide."
+        ],
+        "title": "Détail du tapis",
+        "reason": "Le maître peint vous a corrigé, puis étalé pour ravauder son tapis"
+      },
+      "zh": {
+        "background": [
+          "贝露露并没有死，她只是离开人世，住进了一幅画里。抚养她长大的师父让克蒂拉克，为保护疗养院里的其他病人而丧命，就在她第一次独自旅行归来的几天之前。那几天，她始终没有原谅自己。她天赋异禀，想象什么，什么就会活过来。于是在悲痛之中，她把自己想象进了师父留下的最后一幅画。",
+          "莫古力库啵啵曾经劝她该自己站起来，从此一直后悔到今天。是它带着你追了进来。你走在一座老人梦见过的宫殿里，贝露露坐在最深处，并不希望有人找到她。站在她前面的，是手握画笔的师父本人，和她记忆中一模一样，唯独少了那份慈祥。你身上带着他的灵魂水晶，而他叫你赝品。"
+        ],
+        "defeat": [
+          "在这里，只有想象出来的东西才是真的，而他比你熟练得多。你想出一把锤子，他把它画软了。你想出一堵墙，他添上一扇门，走了过来。他抽走你靴子上的颜色，你就滑倒了；他又抽走你胳膊上的颜色。“线条犹犹豫豫。”画像退后一步，闭上一只眼睛说，“比例更是丢人。难道从来没有人教过你该怎么倒下？”说完，他用一支宽笔给你做了示范。",
+          "你躺着不动了，他还是不满意，因为构图不对。他用两根手指捏着你的领子，把你摆在楼梯上试试，摆在喷泉边试试，又倒挂在帷幕后面试试。他把你改成草稿，划掉，从头再来。你的铠甲被调色刀刮了下来，他说里头能提出一种很好的褐色，适合画家具底下的阴影。",
+          "库啵啵拽着他的袖子苦苦哀求，大师顺手在它周围画了一只鸟笼。最后，他终于给你找到了合适的位置，画面左边，很靠后的地方。大厅的地毯在那儿磨破了一块，他看着不顺眼已经很久了。他把你铺在上面，摊平，一笔一笔薄薄地抹匀，再画上花纹。贝露露从上面走过，回到他脚边坐好。“这样就好了，”她说，“一切又和从前一样了。”",
+          "阿达内斯圣柜堂的祭司把画挂回原来的钉子上，参观的人都夸画里的光线很温暖。看得久了，能看出一个小女孩，一位老人，还有笼子里的什么东西。从来没有人留意过那块地毯。翡翠湖边，一副画架立在草丛里，上面的颜料已经干透，今年的第一场雪落在了空荡荡的凳子上。"
+        ],
+        "title": "地毯上的一块补丁",
+        "reason": "画中的大师把你改了又改，最后拿你补了地毯上的破洞"
+      }
+    }
+  }
+]

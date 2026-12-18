@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147614727
+    ],
+    "note": "Unknown adventurer, Ul’dah; Halatali, the flooded pit; thunderclap guivre",
+    "text": {
+      "en": {
+        "title": "Caught by Lightning",
+        "reason": "The guivre shocked you in the water again and again, as one stuns fish",
+        "background": [
+          "You are a young adventurer from Ul’dah, training in Halatali, an old army training ground in eastern Thanalan. You have beaten the fire-maned horse in the first pit. The next pit is flooded. The recruits once learned here never to stand in the water. On the rocks above lies a thunderclap guivre, a winged serpent that calls down lightning. If you lose, you never reach the arena at the end."
+        ],
+        "defeat": [
+          "You step into the water to reach the guivre. Lightning strikes the pool. Every muscle in your body jerks at once. You fall backward into the water and float there, unable to move.",
+          "The guivre slides down from its rocks and looks at you, floating. It pushes you under the water with its tail and lets go. You come up again, coughing. The guivre raises its head, and lightning strikes the pool a second time. You float up on your back, stiff, your arms spread. The guivre watches you as a fisher watches a fish come up.",
+          "When you get your feet under you in the shallows, it pushes you back into the deep water with its tail. Then it calls the lightning again. It does this many times. Each time you float up a little more slowly. At last it takes your belt in its jaws, drags you out of the water and lays you on a flat rock. Beside you lie the fish it has stunned today, in a row. The guivre climbs back onto its rocks and goes to sleep."
+        ]
+      },
+      "ja": {
+        "title": "雷で獲られる",
+        "reason": "ギーヴルは魚を気絶させるように、水の中のあなたに何度も雷を落とした",
+        "background": [
+          "あなたはウルダハの若い冒険者で、東ザナラーンの古い軍の訓練場、ハラタリ修練所で修行している。最初の穴では、たてがみの燃える馬を倒した。次の穴は水びたしだ。昔の新兵は、ここで水の中に立つなと教わった。上の岩の上には、雷を呼ぶ翼のある大蛇、百雷のギーヴルが寝そべっている。負ければ、あなたは奥の闘技場までたどり着けない。"
+        ],
+        "defeat": [
+          "ギーヴルに近づこうと、あなたは水に足を入れる。雷が水たまりに落ちる。体じゅうの筋肉がいっせいにひきつる。あなたはあおむけに水へ倒れ、浮かんだまま動けない。",
+          "ギーヴルは岩から滑り下りてきて、浮かんでいるあなたを見る。しっぽであなたを水の中に押しこみ、放す。あなたは咳きこみながら浮かび上がる。ギーヴルが頭を上げると、二度目の雷が水たまりに落ちる。あなたは腕を広げ、こわばったまま、あおむけに浮かぶ。ギーヴルは、漁師が魚の浮いてくるのを見るように、あなたを見ている。",
+          "浅い所で足がつくと、ギーヴルはしっぽであなたを深い所へ押し戻す。そしてまた雷を呼ぶ。それが何度も繰り返される。そのたびに、あなたが浮かんでくるのは少しずつ遅くなる。最後にギーヴルはあなたのベルトをくわえ、水から引き上げ、平たい岩の上に置く。あなたの横には、今日ギーヴルが気絶させた魚が一列に並んでいる。ギーヴルは岩の上に戻り、眠ってしまう。"
+        ]
+      },
+      "de": {
+        "title": "Vom Blitz gefangen",
+        "reason": "Der Guivre betäubte dich im Wasser mit Blitzen wie einen Fisch",
+        "background": [
+          "Du bist eine junge Abenteurerin aus Ul’dah und übst in Halatali, einem alten Übungsplatz des Heeres im Östlichen Thanalan. Das Pferd mit der brennenden Mähne in der ersten Grube hast du besiegt. Die nächste Grube steht unter Wasser. Die Rekruten lernten hier einst, nie im Wasser zu stehen. Auf den Felsen darüber liegt ein Donnerhall-Guivre, eine geflügelte Schlange, die Blitze ruft. Wenn du verlierst, erreichst du die Arena am Ende nie."
+        ],
+        "defeat": [
+          "Du trittst ins Wasser, um an den Guivre heranzukommen. Ein Blitz schlägt in das Becken. Alle deine Muskeln zucken zugleich. Du fällst rückwärts ins Wasser und treibst dort, unfähig, dich zu rühren.",
+          "Der Guivre gleitet von seinen Felsen und betrachtet dich, wie du treibst. Er drückt dich mit dem Schwanz unter Wasser und lässt los. Hustend kommst du wieder hoch. Der Guivre hebt den Kopf, und ein zweiter Blitz schlägt in das Becken. Du treibst steif auf dem Rücken, die Arme ausgebreitet. Der Guivre sieht dir zu wie ein Fischer einem Fisch, der hochkommt.",
+          "Wenn du im Flachen Boden unter die Füße bekommst, schiebt er dich mit dem Schwanz zurück ins Tiefe. Dann ruft er wieder den Blitz. Das tut er viele Male. Jedes Mal kommst du etwas langsamer hoch. Zuletzt packt er deinen Gürtel mit dem Maul, zieht dich aus dem Wasser und legt dich auf einen flachen Stein. Neben dir liegen in einer Reihe die Fische, die er heute betäubt hat. Der Guivre klettert auf seine Felsen zurück und schläft ein."
+        ]
+      },
+      "fr": {
+        "title": "Prise par la foudre",
+        "reason": "La guivre vous a foudroyée dans l’eau comme on assomme un poisson",
+        "background": [
+          "Vous êtes une jeune aventurière d’Ul’dah, en entraînement à Halatali, un ancien terrain de l’armée dans le Thanalan oriental. Vous avez vaincu le cheval à la crinière de feu dans la première fosse. La fosse suivante est inondée. Les recrues y apprenaient jadis à ne jamais se tenir dans l’eau. Sur les rochers au-dessus est couchée une guivre foudroyante, un serpent ailé qui appelle la foudre. Si vous perdez, vous n’atteindrez jamais l’arène du fond."
+        ],
+        "defeat": [
+          "Vous entrez dans l’eau pour atteindre la guivre. La foudre frappe le bassin. Tous vos muscles se contractent en même temps. Vous tombez en arrière dans l’eau et vous flottez là, incapable de bouger.",
+          "La guivre descend de ses rochers et vous regarde flotter. Elle vous enfonce sous l’eau avec sa queue, puis vous lâche. Vous remontez en toussant. La guivre lève la tête, et la foudre frappe le bassin une deuxième fois. Vous remontez sur le dos, raide, les bras écartés. La guivre vous regarde comme un pêcheur regarde un poisson remonter.",
+          "Quand vous trouvez pied dans l’eau peu profonde, elle vous repousse vers le fond avec sa queue. Puis elle rappelle la foudre. Elle le fait de nombreuses fois. Chaque fois, vous remontez un peu plus lentement. À la fin, elle prend votre ceinture dans sa gueule, vous tire hors de l’eau et vous pose sur une pierre plate. À côté de vous sont alignés les poissons qu’elle a assommés aujourd’hui. La guivre remonte sur ses rochers et s’endort."
+        ]
+      },
+      "zh": {
+        "title": "被雷电捕获",
+        "reason": "霹雳雷蛟像电鱼一样，一次次往水里打雷电你",
+        "background": [
+          "你是乌尔达哈的年轻冒险者，正在东萨纳兰的旧军队训练场日影地修炼所里修炼。你在第一个兽坑里打倒了鬃毛着火的马。下一个兽坑灌满了水。从前新兵们在这里学到的第一条，就是别站在水里。上面的岩石上趴着一条霹雳雷蛟，那是一种长着翅膀、会招来雷电的大蛇。你要是输了，就到不了最里面的斗技场。"
+        ],
+        "defeat": [
+          "你踩进水里，想靠近雷蛟。一道雷电劈进水池。你全身的肌肉一下子都抽紧了。你仰面倒进水里，漂在那里，动不了。",
+          "雷蛟从岩石上滑下来，看着漂在水上的你。它用尾巴把你按到水底，再松开。你咳嗽着浮了上来。雷蛟抬起头，第二道雷电劈进水池。你僵硬地仰面浮起来，两只手张开。雷蛟看着你，就像渔夫看着鱼浮上水面。",
+          "你在浅水里刚站稳脚，它就用尾巴把你推回深水。然后它再招来雷电。就这样一次又一次。每一次，你都浮上来得更慢一些。最后，它用嘴叼住你的腰带，把你拖出水，放在一块平平的石头上。你旁边整整齐齐地摆着它今天电晕的鱼。雷蛟爬回岩石上，睡着了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483649
+    ],
+    "note": "Unknown adventurer, Gridania; Thousand Maws of Toto-Rak, the nest at the bottom of the prison; Graffias, scorpion-spider queen with brood",
+    "text": {
+      "en": {
+        "title": "Wrapped for Later",
+        "reason": "Graffias wrapped you in silk and hung you up with her food",
+        "background": [
+          "You are a young adventurer in Gridania. Under the forest lies the Thousand Maws of Toto-Rak, an old prison that was abandoned. Beasts have made their nests in its cells. The forest guards ask you to clear it. You have reached the lowest level, where the cells open into one great cave. Graffias lives there, a huge creature, half scorpion and half spider, with her brood. If you lose, her brood spreads through the prison and up into the forest."
+        ],
+        "defeat": [
+          "Graffias’s sting goes into your shoulder. Your arms and legs grow heavy and far away. Her tail lifts you off the floor and drops you, and you cannot move at all.",
+          "Graffias turns you over with her legs. Silk comes from the end of her body, and she rolls you in it, around and around, from your boots up to your chin. Only your face stays free. Then she climbs the wall with you and hangs you from the ceiling of an old cell by a thick thread. Other bundles hang there too: a rat, a fox, a deer. You turn slowly in the air between them.",
+          "Her young come out of the nest. They are as big as dogs. They climb the thread and walk over your bundle. They tap it with their small stings and listen to the sound. One of them pinches your cheek through the silk to see if you are soft. Graffias clicks at them, and they climb down again. She will eat later. She goes back to her nest, and you hang there with the other food."
+        ]
+      },
+      "ja": {
+        "title": "あとで食べる分",
+        "reason": "グラフィアスはあなたを糸で巻き、ほかの食べ物と一緒に天井からつるした",
+        "background": [
+          "あなたはグリダニアの若い冒険者だ。森の下には、打ち捨てられた古い監獄、トトラクの千獄がある。その牢屋には獣たちが巣を作っている。森の衛兵に頼まれ、あなたはそこを片づけに来た。あなたは牢屋が一つの大きな洞窟につながる最下層にたどり着いた。そこには半分サソリで半分クモの巨大な生き物、グラフィアスが子どもたちと住んでいる。負ければ、その子どもたちは監獄じゅうに広がり、森にまで出ていく。"
+        ],
+        "defeat": [
+          "グラフィアスの毒針があなたの肩に刺さる。腕と足が重くなり、遠くに感じられる。しっぽがあなたを持ち上げて床に落とし、あなたはまったく動けなくなる。",
+          "グラフィアスは脚であなたをひっくり返す。体の端から糸が出てきて、グラフィアスはあなたをその糸で巻く。何度も何度も、長靴からあごまで巻く。顔だけが出ている。それからあなたを抱えて壁を登り、古い牢屋の天井から太い糸でつるす。そこにはほかの包みも下がっている。ネズミ、キツネ、シカだ。あなたはその間で、ゆっくりと宙を回る。",
+          "巣から子どもたちが出てくる。犬ほどの大きさがある。子どもたちは糸を登って、あなたの包みの上を歩く。小さな針で包みを叩いて、その音を聞く。一匹が糸の上からあなたの頬をつまんで、柔らかいかどうか確かめる。グラフィアスがカチカチと鳴くと、子どもたちはまた下りていく。食べるのはあとだ。グラフィアスは巣に戻り、あなたはほかの食べ物と一緒にそこに下がっている。"
+        ]
+      },
+      "de": {
+        "title": "Für später eingewickelt",
+        "reason": "Graffias wickelte dich in Seide und hängte dich zu ihren Vorräten",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania. Unter dem Wald liegen die Tausend Löcher von Toto-Rak, ein altes, verlassenes Gefängnis. In seinen Zellen haben Tiere ihre Nester gebaut. Die Waldwachen bitten dich, es zu säubern. Du hast die unterste Ebene erreicht, wo die Zellen in eine große Höhle münden. Dort lebt Graffias, halb Skorpion, halb Spinne, mit ihrer Brut. Wenn du verlierst, breitet sich ihre Brut im Gefängnis und bis in den Wald aus."
+        ],
+        "defeat": [
+          "Graffias’ Stachel fährt dir in die Schulter. Arme und Beine werden schwer und fern. Ihr Schwanz hebt dich hoch und lässt dich fallen, und du kannst dich gar nicht mehr rühren.",
+          "Graffias dreht dich mit den Beinen um. Aus ihrem Hinterleib kommt Seide, und sie rollt dich darin ein, immer rundherum, von den Stiefeln bis zum Kinn. Nur dein Gesicht bleibt frei. Dann klettert sie mit dir die Wand hinauf und hängt dich an einem dicken Faden an die Decke einer alten Zelle. Dort hängen schon andere Bündel: eine Ratte, ein Fuchs, ein Hirsch. Du drehst dich langsam zwischen ihnen.",
+          "Ihre Jungen kommen aus dem Nest. Sie sind so groß wie Hunde. Sie klettern den Faden hinab und laufen über dein Bündel. Sie klopfen mit ihren kleinen Stacheln darauf und horchen. Eines kneift dich durch die Seide in die Wange, um zu sehen, ob du weich bist. Graffias klickt, und die Jungen klettern wieder hinunter. Gefressen wird später. Sie kehrt in ihr Nest zurück, und du hängst bei den anderen Vorräten."
+        ]
+      },
+      "fr": {
+        "title": "Emballée pour plus tard",
+        "reason": "Graffias vous a emballée de soie et pendue avec ses provisions",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania. Sous la forêt se trouvent les Mille Gueules de Toto-Rak, une vieille prison abandonnée. Des bêtes ont fait leurs nids dans ses cellules. Les gardes de la forêt vous demandent de la nettoyer. Vous avez atteint le niveau le plus bas, où les cellules s’ouvrent sur une grande caverne. Graffias y vit avec sa couvée, une créature énorme, moitié scorpion, moitié araignée. Si vous perdez, sa couvée envahit la prison et monte jusqu’à la forêt."
+        ],
+        "defeat": [
+          "Le dard de Graffias s’enfonce dans votre épaule. Vos bras et vos jambes deviennent lourds et lointains. Sa queue vous soulève et vous laisse retomber, et vous ne pouvez plus bouger du tout.",
+          "Graffias vous retourne avec ses pattes. De la soie sort du bout de son corps, et elle vous y enroule, tour après tour, des bottes jusqu’au menton. Seul votre visage reste libre. Puis elle grimpe au mur avec vous et vous suspend au plafond d’une vieille cellule par un gros fil. D’autres paquets y pendent déjà : un rat, un renard, un cerf. Vous tournez lentement entre eux.",
+          "Ses petits sortent du nid. Ils sont grands comme des chiens. Ils descendent le fil et marchent sur votre paquet. Ils le tapotent de leurs petits dards et écoutent le son. L’un d’eux vous pince la joue à travers la soie pour voir si vous êtes tendre. Graffias claque des mandibules, et ils redescendent. Elle mangera plus tard. Elle retourne à son nid, et vous restez pendue avec les autres provisions."
+        ]
+      },
+      "zh": {
+        "title": "留着以后吃",
+        "reason": "霸星蛛蝎用丝把你裹起来，和别的食物一起吊在天花板上",
+        "background": [
+          "你是格里达尼亚的年轻冒险者。森林底下有一座废弃的旧监狱，叫托托·拉克千狱。野兽在它的牢房里筑了巢。森林的卫兵请你去清理。你来到了最底层，这里的牢房都通向一个大洞穴。霸星蛛蝎和它的孩子们住在这里，它是一只半像蝎子、半像蜘蛛的巨大怪物。你要是输了，它的孩子们就会爬满整座监狱，一直爬到森林里。"
+        ],
+        "defeat": [
+          "霸星蛛蝎的毒刺扎进了你的肩膀。你的手脚变得又沉又远。它的尾巴把你挑起来，又扔下去，你一点也动不了了。",
+          "霸星蛛蝎用腿把你翻过来。它的身体末端吐出丝来，它用丝把你一圈一圈地裹起来，从靴子一直裹到下巴。只有你的脸露在外面。然后它带着你爬上墙，用一根粗丝把你吊在一间旧牢房的天花板上。那里已经吊着别的包裹：一只老鼠，一只狐狸，一头鹿。你在它们中间慢慢转着。",
+          "它的孩子们从巢里爬出来。它们有狗那么大。它们顺着丝爬下来，在你的包裹上走来走去。它们用小小的毒刺敲敲包裹，听听声音。有一只隔着丝捏了捏你的脸，看你软不软。霸星蛛蝎咔咔叫了几声，孩子们就爬了下去。要等以后再吃。霸星蛛蝎回到巢里，你和别的食物一起吊在那里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549185
+    ],
+    "note": "Unknown adventurer, Gridania; Thousand Maws of Toto-Rak, the old prison yard by the drain; Coeurl o’ Nine Tails, whip-tailed plant",
+    "text": {
+      "en": {
+        "title": "In the Stocks",
+        "reason": "The plant locked you in the stocks and lashed you nine at a time",
+        "background": [
+          "You are a young adventurer in Gridania. The forest guards have sent you into the Thousand Maws of Toto-Rak, an abandoned prison under the forest, to clear out the beasts. You have just come down into the old prison yard. Beside the drain stands a wooden pillory, where prisoners were once locked and whipped. In the drain lives the Coeurl o’ Nine Tails, a great plant with nine long tails like whips. If you lose, nobody goes deeper into the prison."
+        ],
+        "defeat": [
+          "The nine tails come at you from every side. They whip your arms, your legs and your back. One of them wraps your ankle and pulls you down onto the wet stones.",
+          "The tails lift you off the ground. They carry you to the old wooden pillory in the yard. One tail lifts the top board. The others push your neck and your two wrists into the holes and close the board on them. A tail winds around the board and holds it shut like a lock. You stand bent forward, with your head and hands sticking out of the wood.",
+          "On the wall beside the pillory, the old gaolers’ rule is carved: nine lashes for theft. The plant does not read, but it has nine tails. All nine strike your back, one after the other. Then it waits. Then nine more. Rats come out of the drain, sit on the board beside your hands and watch. When night comes, the plant pulls its tails back into the drain. You stay locked in the pillory in the empty yard."
+        ]
+      },
+      "ja": {
+        "title": "さらし台",
+        "reason": "植物はあなたを古い監獄のさらし台に固定し、九回ずつむちで打った",
+        "background": [
+          "あなたはグリダニアの若い冒険者だ。森の衛兵に頼まれ、森の下の打ち捨てられた監獄、トトラクの千獄へ獣を片づけに来た。あなたは古い監獄の中庭に下りてきたところだ。排水溝のそばには木のさらし台がある。昔、囚人をはめてむちで打った台だ。排水溝には、むちのような長いしっぽを九本持つ大きな植物、クァール・オ・ナインテイルが住んでいる。負ければ、監獄の奥へ進む者はいなくなる。"
+        ],
+        "defeat": [
+          "九本のしっぽがあらゆる方向から襲ってくる。あなたの腕を、足を、背中を打つ。一本があなたの足首に巻きつき、ぬれた石の上に引き倒す。",
+          "しっぽたちはあなたを地面から持ち上げる。中庭の古い木のさらし台まで運ぶ。一本が上の板を持ち上げる。ほかのしっぽが、あなたの首と両手首を穴に押しこみ、板を閉じる。一本のしっぽが板に巻きつき、錠前のように押さえる。あなたは前かがみに立たされ、頭と手だけが木から突き出ている。",
+          "さらし台の横の壁には、昔の看守の決まりが刻まれている。盗みはむち九回。植物は字を読めないが、しっぽは九本ある。九本全部が、次々にあなたの背中を打つ。それから待つ。それからまた九回。排水溝からネズミが出てきて、板の上のあなたの手の横に座り、見物する。夜になると、植物はしっぽを排水溝に引っこめる。あなたは誰もいない中庭で、さらし台にはめられたまま残される。"
+        ]
+      },
+      "de": {
+        "title": "Im Pranger",
+        "reason": "Die Pflanze sperrte dich in den alten Pranger und gab dir jeweils neun Hiebe",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania. Die Waldwachen haben dich in die Tausend Löcher von Toto-Rak geschickt, ein verlassenes Gefängnis unter dem Wald, um es von Tieren zu säubern. Du bist gerade in den alten Gefängnishof hinabgestiegen. Neben dem Abfluss steht ein hölzerner Pranger, in dem einst Gefangene gepeitscht wurden. Im Abfluss lebt die neunschwänzige Coeurl-Ranke, eine große Pflanze mit neun Ranken wie Peitschen. Wenn du verlierst, dringt niemand tiefer vor."
+        ],
+        "defeat": [
+          "Die neun Ranken kommen von allen Seiten. Sie peitschen deine Arme, deine Beine und deinen Rücken. Eine schlingt sich um deinen Knöchel und reißt dich auf die nassen Steine.",
+          "Die Ranken heben dich hoch. Sie tragen dich zum alten hölzernen Pranger im Hof. Eine hebt das obere Brett. Die anderen drücken deinen Hals und deine Handgelenke in die Löcher und schließen das Brett darüber. Eine Ranke wickelt sich um das Brett und hält es zu wie ein Schloss. Du stehst vornübergebeugt, Kopf und Hände ragen aus dem Holz.",
+          "An der Wand neben dem Pranger steht die Regel der alten Wärter: neun Hiebe für Diebstahl. Die Pflanze kann nicht lesen, aber sie hat neun Ranken. Alle neun schlagen dir nacheinander auf den Rücken. Dann wartet sie. Dann wieder neun. Ratten kommen aus dem Abfluss, setzen sich neben deine Hände aufs Brett und sehen zu. Als es Nacht wird, zieht die Pflanze ihre Ranken in den Abfluss zurück. Du bleibst im leeren Hof im Pranger."
+        ]
+      },
+      "fr": {
+        "title": "Au pilori",
+        "reason": "La plante vous a mise au pilori et frappée neuf coups à la fois",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania. Les gardes de la forêt vous ont envoyée dans les Mille Gueules de Toto-Rak, une prison abandonnée sous la forêt, pour en chasser les bêtes. Vous venez de descendre dans la vieille cour de la prison. Près de l’égout se dresse un pilori de bois, où l’on fouettait autrefois les prisonniers. Dans l’égout vit le flagellotyugh, une grande plante aux neuf longues queues pareilles à des fouets. Si vous perdez, personne n’ira plus loin."
+        ],
+        "defeat": [
+          "Les neuf queues arrivent de tous côtés. Elles fouettent vos bras, vos jambes et votre dos. L’une d’elles s’enroule autour de votre cheville et vous tire sur les pierres mouillées.",
+          "Les queues vous soulèvent du sol. Elles vous portent jusqu’au vieux pilori de la cour. Une queue lève la planche du haut. Les autres poussent votre cou et vos deux poignets dans les trous et referment la planche. Une queue s’enroule autour de la planche et la tient fermée comme un cadenas. Vous restez penchée en avant, la tête et les mains sortant du bois.",
+          "Sur le mur près du pilori est gravée la règle des anciens geôliers : neuf coups pour un vol. La plante ne sait pas lire, mais elle a neuf queues. Toutes les neuf frappent votre dos, l’une après l’autre. Puis elle attend. Puis neuf autres. Des rats sortent de l’égout, s’assoient sur la planche à côté de vos mains et regardent. À la nuit, la plante retire ses queues dans l’égout. Vous restez enfermée au pilori dans la cour vide."
+        ]
+      },
+      "zh": {
+        "title": "枷上的人",
+        "reason": "豹尾花把你锁进监狱的旧木枷，每次抽你九鞭",
+        "background": [
+          "你是格里达尼亚的年轻冒险者。森林的卫兵派你进入托托·拉克千狱，那是森林底下一座废弃的监狱，你要把里面的野兽清理干净。你刚走下来，到了监狱的旧院子。排水沟旁边立着一副木枷，从前犯人就被锁在这里挨鞭子。排水沟里住着豹尾花，一株长着九条鞭子一样长尾巴的大植物。你要是输了，就没人再往监狱深处走了。"
+        ],
+        "defeat": [
+          "九条尾巴从四面八方抽过来。它们抽你的手臂，抽你的腿，抽你的背。一条尾巴缠住你的脚踝，把你拽倒在湿石头上。",
+          "尾巴们把你从地上举起来，抬到院子里那副旧木枷前面。一条尾巴掀起上面的木板。其他尾巴把你的脖子和两只手腕塞进洞里，再把木板合上。一条尾巴缠在木板上，像锁一样把它扣住。你弯着腰站在那里，只有头和手露在木头外面。",
+          "木枷旁边的墙上刻着旧时狱卒的规矩：偷窃，鞭打九下。豹尾花不识字，可它正好有九条尾巴。九条尾巴一条接一条地抽在你背上。然后它停一会儿。然后又是九下。老鼠从排水沟里钻出来，坐在木板上你的手旁边看着。天黑以后，豹尾花把尾巴收回了排水沟。你被锁在木枷里，留在空荡荡的院子里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614721
+    ],
+    "note": "Unknown adventurer, Gridania; Thousand Maws of Toto-Rak, the deep drains; second Coeurl o’ Nine Tails, a tasting plant",
+    "text": {
+      "en": {
+        "title": "Not to Its Taste",
+        "reason": "The plant tasted you from head to foot and spat you out with the rubbish",
+        "background": [
+          "You are a young adventurer in Gridania, clearing beasts out of the Thousand Maws of Toto-Rak, an abandoned prison under the forest. You have beaten the whip-tailed plant in the prison yard. Now you follow the drains deeper, toward the bottom of the prison. A second Coeurl o’ Nine Tails grows here, bigger than the first, with a thorny mouth in the middle of its tails. If you lose, the way to the bottom stays closed."
+        ],
+        "defeat": [
+          "Its tails take your arms and legs and pull you off your feet. You cut one of them. Three more wrap around you and hold you in the air over the drain.",
+          "The plant brings you to its mouth. The thorny lips close over your head and shoulders. It is warm and green inside. The plant does not bite. It holds you there and tastes you, slowly, as one tastes the first fruit of the season. Then it pulls you out, turns you upside down and tastes your boots.",
+          "It does not like the taste. It spits you out onto the stones. It wipes its lips on the wall, then tries once more, with your other arm, to be sure. It spits again. Then its tails push you across the floor to the corner where it throws what it does not eat: old boots, a broken bucket, bones, a rotten basket. It pushes you into the pile and covers you with a basket. Then it turns back to the drain and waits for something better."
+        ]
+      },
+      "ja": {
+        "title": "お口に合わない",
+        "reason": "植物はあなたを頭から足まで味見し、ごみと一緒に吐き捨てた",
+        "background": [
+          "あなたはグリダニアの若い冒険者で、森の下の打ち捨てられた監獄、トトラクの千獄で獣を片づけている。中庭では、むちのしっぽを持つ植物をもう倒した。あなたは排水溝をたどって、監獄の底へ向かう。ここには二株目のクァール・オ・ナインテイルが生えている。一株目より大きく、しっぽの真ん中にとげのある口がある。負ければ、監獄の底への道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "しっぽがあなたの腕と足をつかみ、足をすくう。あなたは一本を切る。さらに三本が体に巻きつき、あなたを排水溝の上の空中に持ち上げる。",
+          "植物はあなたを口もとへ運ぶ。とげのある唇が、あなたの頭と肩を包む。中は温かく、緑色だ。植物はかまない。あなたをそこにくわえたまま、季節の最初の果物を味わうように、ゆっくり味見する。それからあなたを引き出し、さかさまにして長靴を味見する。",
+          "植物はその味が気に入らない。あなたを石の上に吐き出す。唇を壁でぬぐい、念のため、反対の腕でもう一度味見する。また吐き出す。それからしっぽで、あなたを床の上の隅へ押していく。そこは食べない物を捨てる場所だ。古い長靴、壊れた桶、骨、腐ったかごがある。植物はあなたをその山に押しこみ、上からかごをかぶせる。それから排水溝の方へ向き直り、もっとおいしいものを待つ。"
+        ]
+      },
+      "de": {
+        "title": "Nicht nach ihrem Geschmack",
+        "reason": "Die Pflanze kostete dich von Kopf bis Fuß und spuckte dich zum Abfall",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania und säuberst die Tausend Löcher von Toto-Rak, ein verlassenes Gefängnis unter dem Wald, von Tieren. Die peitschende Pflanze im Gefängnishof hast du besiegt. Jetzt folgst du den Abflüssen tiefer hinab. Hier wächst eine zweite neunschwänzige Coeurl-Ranke, größer als die erste, mit einem dornigen Maul zwischen den Ranken. Wenn du verlierst, bleibt der Weg nach unten verschlossen."
+        ],
+        "defeat": [
+          "Ihre Ranken packen deine Arme und Beine und reißen dich von den Füßen. Du schneidest eine durch. Drei weitere wickeln sich um dich und halten dich über dem Abfluss in der Luft.",
+          "Die Pflanze führt dich zu ihrem Maul. Die dornigen Lippen schließen sich um deinen Kopf und deine Schultern. Innen ist es warm und grün. Die Pflanze beißt nicht. Sie hält dich fest und kostet dich langsam, wie man die erste Frucht der Saison kostet. Dann zieht sie dich heraus, dreht dich um und kostet deine Stiefel.",
+          "Der Geschmack gefällt ihr nicht. Sie spuckt dich auf die Steine. Sie wischt sich die Lippen an der Wand ab und versucht es zur Sicherheit noch einmal mit deinem anderen Arm. Wieder spuckt sie. Dann schieben dich ihre Ranken in die Ecke, wo sie hinwirft, was sie nicht frisst: alte Stiefel, einen kaputten Eimer, Knochen, einen faulen Korb. Sie schiebt dich in den Haufen und stülpt den Korb über dich. Dann wendet sie sich wieder dem Abfluss zu und wartet auf etwas Besseres."
+        ]
+      },
+      "fr": {
+        "title": "Pas à son goût",
+        "reason": "La plante vous a goûtée puis recrachée avec les déchets",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania, occupée à chasser les bêtes des Mille Gueules de Toto-Rak, une prison abandonnée sous la forêt. Vous avez vaincu la plante à fouets de la cour. Vous suivez maintenant les égouts vers le fond de la prison. Un second flagellotyugh pousse ici, plus grand que le premier, avec une bouche épineuse au milieu de ses queues. Si vous perdez, le chemin du fond reste fermé."
+        ],
+        "defeat": [
+          "Ses queues saisissent vos bras et vos jambes et vous font tomber. Vous en tranchez une. Trois autres s’enroulent autour de vous et vous tiennent en l’air au-dessus de l’égout.",
+          "La plante vous porte à sa bouche. Les lèvres épineuses se referment sur votre tête et vos épaules. À l’intérieur, il fait tiède et vert. La plante ne mord pas. Elle vous tient là et vous goûte lentement, comme on goûte le premier fruit de la saison. Puis elle vous retire, vous retourne et goûte vos bottes.",
+          "Le goût ne lui plaît pas. Elle vous recrache sur les pierres. Elle s’essuie les lèvres contre le mur, puis essaie encore une fois avec votre autre bras, pour être sûre. Elle recrache encore. Puis ses queues vous poussent jusqu’au coin où elle jette ce qu’elle ne mange pas : de vieilles bottes, un seau cassé, des os, un panier pourri. Elle vous pousse dans le tas et vous couvre du panier. Puis elle se tourne de nouveau vers l’égout et attend quelque chose de meilleur."
+        ]
+      },
+      "zh": {
+        "title": "不合胃口",
+        "reason": "豹尾花把你从头到脚尝了一遍，吐出来扔进了垃圾堆",
+        "background": [
+          "你是格里达尼亚的年轻冒险者，正在清理森林底下的废弃监狱托托·拉克千狱。你已经打倒了院子里那株鞭子一样的植物。现在你顺着排水沟往监狱的最底层走。这里长着第二株豹尾花，比第一株更大，尾巴中间有一张长满尖刺的嘴。你要是输了，通往底层的路就一直堵着。"
+        ],
+        "defeat": [
+          "它的尾巴缠住你的手脚，把你拽倒。你砍断了一条。又有三条缠到你身上，把你举到排水沟上方的半空中。",
+          "豹尾花把你送到嘴边。带刺的嘴唇合拢，包住了你的头和肩膀。里面又暖又绿。它没有咬你。它就这样含着你，慢慢地尝，就像人尝当季的第一个果子。然后它把你拔出来，倒过来，又尝了尝你的靴子。",
+          "它不喜欢这个味道。它把你吐在石头上。它在墙上擦了擦嘴，又拿你的另一只胳膊尝了一次，想确认一下。它又吐了出来。然后它用尾巴把你推到墙角，那里是它扔不吃的东西的地方：旧靴子，破水桶，骨头，烂筐子。它把你推进那堆东西里，又拿一只筐子扣在你身上。然后它转回排水沟那边，等着更好吃的东西。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483654
+    ],
+    "note": "Known adventurer, Gridania; Haukke Manor, Lady Amandine’s chamber at the top; Lady Amandine, voidsent-possessed noblewoman",
+    "text": {
+      "en": {
+        "title": "The Lady’s Mirror Stand",
+        "reason": "Lady Amandine made you kneel and hold up the mirror",
+        "background": [
+          "You are a young adventurer, and Gridania has begun to know your name. Haukke Manor, the house of a noble family in the forest, has been taken over by demons. Its lady, Lady Amandine, called them in herself. You have fought through the halls and the servants’ rooms and reached her chamber at the top of the house. She waits there among her mirrors, all covered with cloth but one. If you lose, the demons stay in the manor and the lady keeps calling more."
+        ],
+        "defeat": [
+          "Lady Amandine fights as if she were dancing. The demons she calls do the rest. A mist rises from the hem of her dress, and you fall on her carpet and cannot rise.",
+          "Lady Amandine does not look at you. She looks at her one uncovered mirror. “It is too low,” she says. Two of her demons lift you to your knees. She puts the heavy silver mirror in your hands. “Higher.” The demons push your arms up until the mirror is in front of her face. She fixes her hair.",
+          "She tries on one necklace, and then another. “To the left,” she says, and the demons turn your arms. Your arms begin to shake. When the mirror sinks, a demon pushes your elbows up again. When your head falls forward, another lifts it by the hair, because it is in the way. She tries on gloves, a hat, a fan. This goes on for hours. At last she is pleased with herself. She sends her demons down the stairs and out into the forest, and she tells you to keep holding the mirror until she comes back."
+        ]
+      },
+      "ja": {
+        "title": "奥様の鏡台",
+        "reason": "レディ・アマンディヌはあなたをひざまずかせ、自分の姿を見るための鏡を持たせた",
+        "background": [
+          "あなたは若い冒険者で、グリダニアでは名前が知られ始めている。森にある名家の屋敷、ハウケタ御用邸が妖異に占められた。妖異を呼びこんだのは、屋敷の女主人レディ・アマンディヌ自身だ。あなたは広間や使用人の部屋を抜けて戦い、屋敷の最上階にある彼女の部屋にたどり着いた。彼女はそこで、一枚を残して布をかけた鏡に囲まれて待っている。負ければ、妖異は屋敷に残り、女主人はさらに呼び続ける。"
+        ],
+        "defeat": [
+          "レディ・アマンディヌは踊るように戦う。あとは彼女の呼んだ妖異たちがやる。ドレスのすそから霧が立ちのぼり、あなたは彼女のじゅうたんに倒れ、起き上がれない。",
+          "レディ・アマンディヌはあなたを見ない。布をかけていないただ一枚の鏡を見ている。「低すぎるわ」と彼女は言う。二体の妖異があなたをひざ立ちにさせる。彼女はあなたの手に重い銀の鏡を持たせる。「もっと上よ」。妖異があなたの腕を押し上げ、鏡を彼女の顔の前に持ってくる。彼女は髪を直す。",
+          "彼女は首飾りを一つ着け、また別のを着ける。「左へ」と言うと、妖異があなたの腕を回す。あなたの腕が震え始める。鏡が下がると、妖異があなたのひじをまた押し上げる。あなたの頭が前に垂れると、じゃまになるので、別の妖異が髪をつかんで持ち上げる。彼女は手袋を試し、帽子を試し、扇を試す。それが何時間も続く。ようやく彼女は自分の姿に満足する。妖異たちを階段の下へ、そして森へ送り出し、あなたには、自分が戻るまで鏡を持っていなさいと言う。"
+        ]
+      },
+      "de": {
+        "title": "Der Spiegelständer der Dame",
+        "reason": "Lady Amandine ließ dich knien und den Spiegel halten",
+        "background": [
+          "Du bist eine junge Abenteurerin, und in Gridania kennt man langsam deinen Namen. Das Haukke-Herrenhaus, das Haus einer adligen Familie im Wald, ist von Dämonen besetzt. Die Herrin, Lady Amandine, hat sie selbst gerufen. Du hast dich durch die Säle und die Dienerzimmer gekämpft und ihre Kammer oben im Haus erreicht. Dort wartet sie zwischen ihren Spiegeln, die alle verhängt sind bis auf einen. Wenn du verlierst, bleiben die Dämonen im Haus."
+        ],
+        "defeat": [
+          "Lady Amandine kämpft, als würde sie tanzen. Den Rest erledigen die Dämonen, die sie ruft. Nebel steigt vom Saum ihres Kleides auf, und du fällst auf ihren Teppich und kommst nicht mehr hoch.",
+          "Lady Amandine sieht dich nicht an. Sie sieht in ihren einzigen unverhängten Spiegel. „Er ist zu niedrig“, sagt sie. Zwei ihrer Dämonen heben dich auf die Knie. Sie drückt dir den schweren Silberspiegel in die Hände. „Höher.“ Die Dämonen schieben deine Arme hoch, bis der Spiegel vor ihrem Gesicht ist. Sie richtet ihr Haar.",
+          "Sie probiert eine Halskette und dann eine andere. „Nach links“, sagt sie, und die Dämonen drehen deine Arme. Deine Arme beginnen zu zittern. Wenn der Spiegel sinkt, schiebt ein Dämon deine Ellbogen wieder hoch. Wenn dein Kopf nach vorn fällt, hebt ihn ein anderer an den Haaren, weil er im Weg ist. Sie probiert Handschuhe, einen Hut, einen Fächer. Das dauert Stunden. Endlich ist sie zufrieden. Sie schickt ihre Dämonen die Treppe hinab und hinaus in den Wald und sagt dir, du sollst den Spiegel halten, bis sie zurückkommt."
+        ]
+      },
+      "fr": {
+        "title": "Le porte-miroir de Madame",
+        "reason": "Dame Amandine vous a fait tenir le miroir à genoux",
+        "background": [
+          "Vous êtes une jeune aventurière, et Gridania commence à connaître votre nom. Le Manoir des Haukke, la maison d’une famille noble de la forêt, a été pris par des démons. Sa maîtresse, dame Amandine, les a appelés elle-même. Vous avez traversé les salles et les chambres des domestiques jusqu’à sa chambre, en haut de la maison. Elle vous y attend parmi ses miroirs, tous voilés sauf un. Si vous perdez, les démons restent au manoir."
+        ],
+        "defeat": [
+          "Dame Amandine se bat comme si elle dansait. Les démons qu’elle appelle font le reste. Une brume monte de l’ourlet de sa robe, et vous tombez sur son tapis sans pouvoir vous relever.",
+          "Dame Amandine ne vous regarde pas. Elle regarde son seul miroir découvert. « Il est trop bas », dit-elle. Deux de ses démons vous mettent à genoux. Elle vous met le lourd miroir d’argent dans les mains. « Plus haut. » Les démons poussent vos bras jusqu’à ce que le miroir soit devant son visage. Elle arrange ses cheveux.",
+          "Elle essaie un collier, puis un autre. « À gauche », dit-elle, et les démons tournent vos bras. Vos bras se mettent à trembler. Quand le miroir baisse, un démon vous relève les coudes. Quand votre tête tombe en avant, un autre la relève par les cheveux, parce qu’elle gêne. Elle essaie des gants, un chapeau, un éventail. Cela dure des heures. Enfin, elle est contente d’elle. Elle envoie ses démons en bas de l’escalier, puis dans la forêt, et vous dit de tenir le miroir jusqu’à son retour."
+        ]
+      },
+      "zh": {
+        "title": "夫人的镜架",
+        "reason": "阿芒迪娜女士让你跪着举起镜子，好欣赏自己",
+        "background": [
+          "你是一位年轻的冒险者，格里达尼亚已经开始有人知道你的名字。森林里一个贵族世家的宅邸静语庄园被妖异占据了。把妖异招进来的，正是宅邸的女主人阿芒迪娜女士。你一路打过大厅和仆人的房间，来到宅邸顶层她的卧室。她在那里等你，四周都是镜子，除了一面以外都盖着布。你要是输了，妖异就会留在庄园里，女主人还会招来更多。"
+        ],
+        "defeat": [
+          "阿芒迪娜女士打起来像在跳舞。剩下的事交给她召来的妖异。她的裙摆下升起一阵雾，你倒在她的地毯上，起不来了。",
+          "阿芒迪娜女士不看你。她看着唯一没盖布的那面镜子。“太低了。”她说。两只妖异把你架起来跪着。她把沉重的银镜子放进你手里。“再高点。”妖异把你的手臂往上推，直到镜子正对着她的脸。她理了理头发。",
+          "她戴上一条项链，又换一条。“往左。”她说，妖异就把你的手臂转过去。你的手臂开始发抖。镜子一往下沉，一只妖异就把你的手肘往上推。你的头往前垂下来挡住了镜子，另一只妖异就揪着你的头发把头提起来。她试手套，试帽子，试扇子。这样过了好几个小时。最后她对自己满意了。她让妖异们走下楼梯，到森林里去，然后叫你举着镜子，等她回来。"
+        ]
+      }
+    }
+  }
+]

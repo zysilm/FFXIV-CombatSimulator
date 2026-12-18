@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      58
+    ],
+    "note": "Known in all three cities; Zanr'ak, Southern Thanalan; Hemozz Teh, Amalj'aa, battle drake; allies Wilred and friends",
+    "text": {
+      "en": {
+        "title": "The Drake's Collar",
+        "reason": "Hemozz Teh put the drake's collar on you and led you on its chain",
+        "background": [
+          "You are an adventurer known in all three cities. Little Ala Mhigo is a refugee camp in Southern Thanalan. Some young men from the camp, led by Wilred, crept into a stronghold of the Amalj'aa lizardmen to steal crystals. A stranger told them the crystals would bring their god down to free their country. You were sent to stop them, but you are too late. The lizardmen chase them across the sand. Their leader, Hemozz Teh, has a battle drake, a fire-breathing beast. If you lose, the young men will be killed or taken."
+        ],
+        "defeat": [
+          "The battle drake breathes fire across the sand. You roll away, and Hemozz Teh's blade cuts your arm. The drake's tail knocks you flat. Two lizardmen hold you down with their spears across your back.",
+          "Hemozz Teh laughs. He takes the heavy iron collar off his drake's neck. The drake shakes its head and lies down in the sand. “My drake is tired,” he says. “Today I will walk a new pet.” He puts the collar around your neck and locks it. The chain hangs down to the ground. He gives it a pull.",
+          "You have to get up on your hands and knees, or the collar drags you. He walks you in a circle around the drake, slowly, so that every lizardman can see. When you stop, he jerks the chain. When you fall, he waits until you get up again. The lizardmen hiss with laughter. He makes you sit by the drake's head, the way the drake used to sit by his feet. Then he ties the chain to a rock and leaves you there. The lizardmen go after Wilred and his friends across the sand."
+        ]
+      },
+      "ja": {
+        "title": "火竜の首輪",
+        "reason": "ヘモズ・テーはあなたに火竜の首輪をはめ、鎖で引いて歩かせた",
+        "background": [
+          "あなたは三つの国で知られた冒険者だ。リトルアラミゴは南ザナラーンにある難民の集落だ。ウィルレッドを中心に、集落の若者たちがアマルジャ族の砦に忍びこみ、クリスタルを盗んだ。クリスタルがあれば神が降りてきて国を取り戻してくれる、と見知らぬ男に言われたのだ。あなたは彼らを止めるよう頼まれたが、間に合わなかった。蜥蜴人たちが砂の上で若者たちを追ってくる。率いるのは熱牙のヘモズ・テー。火を吐く獣、バトルドレイクを連れている。負ければ、若者たちは殺されるか連れ去られる。"
+        ],
+        "defeat": [
+          "バトルドレイクが砂の上に炎を吐く。あなたは転がってよけるが、ヘモズ・テーの刃があなたの腕を斬る。ドレイクの尾があなたを打ち倒す。二人のトカゲ人が槍をあなたの背中に当てて押さえつける。",
+          "ヘモズ・テーが笑う。彼はドレイクの首から重い鉄の首輪を外す。ドレイクは頭を振って砂の上に寝そべる。「俺のドレイクは疲れている。今日は新しいペットを散歩させよう」。彼はその首輪をあなたの首にはめ、錠をかける。鎖が地面まで垂れる。彼はそれを一度引く。",
+          "首輪に引きずられないように、あなたは四つんばいにならなければならない。彼はあなたを連れて、ドレイクの周りをゆっくり一周する。トカゲ人たちみんなに見えるようにだ。あなたが止まると、彼は鎖をぐいと引く。あなたが倒れると、起き上がるまで待つ。トカゲ人たちが、しゅうしゅうと音を立てて笑う。彼はあなたをドレイクの頭のそばに座らせる。ドレイクが前に彼の足もとに座っていたのと同じようにだ。それから鎖を岩に結びつけ、あなたをそこに残していく。トカゲ人たちは砂の上を、ウィルレッドとその仲間たちを追って走っていく。"
+        ]
+      },
+      "de": {
+        "title": "Das Halsband des Drachen",
+        "reason": "Hemozz Teh führte dich im Halsband des Drachen an der Kette",
+        "background": [
+          "Du bist eine Abenteurerin, die man in allen drei Städten kennt. Klein-Ala-Mhigo ist ein Flüchtlingslager im Südlichen Thanalan. Ein paar junge Männer aus dem Lager, angeführt von Wilred, haben sich in eine Festung der Amalj'aa geschlichen, um Kristalle zu stehlen. Ein Fremder hat ihnen gesagt, die Kristalle holen ihren Gott herab, damit er ihr Land befreit. Du solltest sie aufhalten, aber du kommst zu spät. Die Echsenmenschen jagen sie über den Sand. Ihr Anführer Hemozz Teh hat einen Kampf-Drakon dabei, ein Feuer speiendes Tier. Wenn du verlierst, werden die jungen Männer getötet oder verschleppt."
+        ],
+        "defeat": [
+          "Der Kampfdrache speit Feuer über den Sand. Du rollst dich weg, und Hemozz Tehs Klinge schneidet dir in den Arm. Der Schwanz des Drachen wirft dich flach hin. Zwei Echsenmenschen halten dich mit ihren Speeren quer über deinem Rücken am Boden.",
+          "Hemozz Teh lacht. Er nimmt seinem Drachen das schwere eiserne Halsband ab. Der Drache schüttelt den Kopf und legt sich in den Sand. „Mein Drache ist müde“, sagt er. „Heute führe ich ein neues Haustier aus.“ Er legt dir das Halsband um den Hals und schließt es ab. Die Kette hängt bis auf den Boden. Er zieht einmal daran.",
+          "Du musst auf Hände und Knie, sonst schleift dich das Halsband. Er führt dich langsam im Kreis um den Drachen herum, damit jeder Echsenmensch es sieht. Wenn du stehen bleibst, reißt er an der Kette. Wenn du fällst, wartet er, bis du wieder hochkommst. Die Echsenmenschen zischen vor Lachen. Er lässt dich neben dem Kopf des Drachen sitzen, so wie der Drache früher neben seinen Füßen saß. Dann bindet er die Kette an einen Felsen und lässt dich dort. Die Echsenmenschen jagen Wilred und seinen Freunden über den Sand nach."
+        ]
+      },
+      "fr": {
+        "title": "Le collier du drake",
+        "reason": "Hemozz Teh vous a mis le collier du drake et vous a menée à la chaîne",
+        "background": [
+          "Vous êtes une aventurière connue dans les trois cités. Petite Ala Mhigo est un camp de réfugiés du Thanalan méridional. Quelques jeunes hommes du camp, menés par Wilred, se sont glissés dans une forteresse des Amalj'aa pour voler des cristaux. Un inconnu leur a dit que les cristaux feraient descendre leur dieu pour libérer leur pays. On vous a envoyée les arrêter, mais vous arrivez trop tard. Les hommes-lézards les poursuivent dans le sable. Leur chef, Hemozz Teh, a avec lui un draconide de combat, une bête qui crache du feu. Si vous perdez, les jeunes hommes seront tués ou emmenés."
+        ],
+        "defeat": [
+          "Le drake de combat crache du feu sur le sable. Vous roulez sur le côté, et la lame de Hemozz Teh vous entaille le bras. La queue du drake vous jette à plat. Deux hommes-lézards vous maintiennent au sol avec leurs lances en travers de votre dos.",
+          "Hemozz Teh rit. Il retire le lourd collier de fer du cou de son drake. Le drake secoue la tête et se couche dans le sable. « Mon drake est fatigué, dit-il. Aujourd’hui, je promène un nouvel animal. » Il vous passe le collier autour du cou et le ferme à clé. La chaîne pend jusqu’au sol. Il tire une fois dessus.",
+          "Vous devez vous mettre à quatre pattes, sinon le collier vous traîne. Il vous fait faire lentement le tour du drake, pour que chaque homme-lézard puisse voir. Quand vous vous arrêtez, il tire sur la chaîne. Quand vous tombez, il attend que vous vous releviez. Les hommes-lézards sifflent de rire. Il vous fait asseoir près de la tête du drake, comme le drake s’asseyait autrefois à ses pieds. Puis il attache la chaîne à un rocher et vous laisse là. Les hommes-lézards partent sur le sable à la poursuite de Wilred et de ses amis."
+        ]
+      },
+      "zh": {
+        "title": "火蛟的项圈",
+        "reason": "海莫兹·地把火蛟的项圈套在你脖子上，牵着铁链遛你",
+        "background": [
+          "你是三国都知道名字的冒险者。小阿拉米格是南萨纳兰的一个难民营。营里几个年轻人跟着威尔雷德，偷偷钻进蜥蜴人族的据点去偷水晶。一个陌生人告诉他们，有了水晶，他们的神就会降临，帮他们夺回祖国。你被派去拦住他们，可是晚了一步。蜥蜴人在沙地上追着他们。带头的是熔岩牙海莫兹·地，他还带着一头会喷火的野兽战斗火蛟。你要是输了，这些年轻人会被杀死或者抓走。"
+        ],
+        "defeat": [
+          "战斗火蛟在沙地上喷火。你滚到一边，海莫兹·地的刀划破了你的胳膊。火蛟的尾巴把你扫倒在地。两个蜥蜴人把长矛横压在你背上，按住了你。",
+          "海莫兹·地哈哈大笑。他从火蛟脖子上取下沉重的铁项圈。火蛟甩了甩头，趴在沙子上。“我的火蛟累了，”他说，“今天我遛一只新宠物。”他把项圈套在你脖子上，锁好。铁链一直垂到地上。他拉了一下。",
+          "你只好用手和膝盖撑起身子，不然项圈就会拖着你走。他牵着你绕着火蛟慢慢走了一圈，让每个蜥蜴人都看得见。你停下来，他就猛拉铁链。你摔倒了，他就等你再爬起来。蜥蜴人们笑得嘶嘶作响。他让你坐在火蛟的头边，就像火蛟以前坐在他脚边那样。然后他把铁链拴在一块岩石上，把你留在那里。蜥蜴人们穿过沙地，去追威尔雷德和他的朋友们。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      59
+    ],
+    "note": "Known in all three cities; Grey Fleet windmills, Lower La Noscea; Trachtoum and his bomb",
+    "text": {
+      "en": {
+        "title": "Trachtoum's Trophy",
+        "reason": "Trachtoum stood with his foot on you and told every passer-by he beat you",
+        "background": [
+          "You are an adventurer known in all three cities. Trachtoum guards the windmills of a farm in Lower La Noscea. He says he was a great hero long ago, but he lies. He claimed a goobbue that you killed. The miller has had enough, and the matter will be settled with a contest. Each of you must smash a boulder, and the first to break theirs wins. Killing is forbidden. Trachtoum has found out that there are no other rules. He has brought a bomb. If you lose, everybody will believe Trachtoum."
+        ],
+        "defeat": [
+          "You swing at your boulder. Trachtoum throws his bomb at your feet instead of at his. The blast throws you into your own boulder. Your head hits the stone. You slide down and lie in the grass. The miller says the contest is over.",
+          "Trachtoum walks over and puts his foot on your back. He puts his hands on his hips. “Like the goobbue,” he says. “Another one for Trachtoum.” Farmhands come up the road to see what the noise was. He does not move his foot. “I beat her,” he tells them. “The famous adventurer. One blow.”",
+          "More people come. Each time, Trachtoum tells the story again, and each time it is longer. First he beat you with one blow. Then he beat you with his bare hands. Then you begged him to stop. He lifts your arm and drops it to show how weak you are. He asks the miller to remember the scene for the songs. The bomb floats next to him and nods along. When the road is empty, he takes his foot off you and says, “Tell them it was a fair fight.” He goes to the tavern to tell it there. Everybody believes him."
+        ]
+      },
+      "ja": {
+        "title": "風車番の戦利品",
+        "reason": "風車番はあなたに足をのせ、通る人みんなに自分が倒したと話した",
+        "background": [
+          "あなたは三つの国で知られた冒険者だ。トラッハトゥームは低地ラノシアの農場で風車の番をしている。昔は偉大な英雄だったと言っているが、それは嘘だ。あなたが倒したグゥーブーを、自分が倒したと言い張った。粉屋はもう我慢できず、勝負で決めることになった。二人がそれぞれ大岩を割り、先に割ったほうの勝ちだ。殺すことは禁止だ。トラッハトゥームは、それ以外の決まりが何もないことに気づいた。彼は爆弾を持ってきている。負ければ、みんながトラッハトゥームの言うことを信じる。"
+        ],
+        "defeat": [
+          "あなたは自分の岩に打ちかかる。風車番のトラッハトゥームは、自分の岩ではなく、あなたの足もとに爆弾を投げる。爆風であなたは自分の岩に叩きつけられる。頭が石に当たる。あなたはずり落ちて草の上に横たわる。粉屋が勝負はついたと言う。",
+          "トラッハトゥームがやって来て、あなたの背中に片足をのせる。両手を腰に当てる。「あのゴブリュと同じだ。またひとつ、トラッハトゥーム様の手柄だ」。何の音かと、農場の働き手たちが道を上がってくる。彼は足をどけない。「俺が倒した。あの有名な冒険者をな。一撃だ」と彼は言う。",
+          "人がさらに集まってくる。そのたびに、トラッハトゥームは話をくり返し、そのたびに話は長くなる。最初は一撃で倒したと言う。次は素手で倒したと言う。その次は、あなたがやめてくれと泣いて頼んだと言う。彼はあなたの腕を持ち上げて落とし、あなたがどれほど弱いかを見せる。この場面を歌にするために覚えておけ、と粉屋に言う。爆弾が彼の横に浮かび、うなずくように揺れている。道に人がいなくなると、彼はあなたから足を下ろして言う。「正々堂々の勝負だったと言っておけ」。彼は酒場へ話しに行く。誰もが彼の話を信じる。"
+        ]
+      },
+      "de": {
+        "title": "Trachtoums Trophäe",
+        "reason": "Trachtoum stellte den Fuß auf dich und erzählte jedem, er habe dich besiegt",
+        "background": [
+          "Du bist eine Abenteurerin, die man in allen drei Städten kennt. Trachtoum bewacht die Windmühlen eines Hofs im Unteren La Noscea. Er sagt, er war vor langer Zeit ein großer Held, aber er lügt. Er hat behauptet, einen Goobbue getötet zu haben, den du getötet hast. Der Müller hat genug, und die Sache wird mit einem Wettkampf entschieden. Jeder von euch muss einen Felsbrocken zerschlagen, und wer zuerst fertig ist, gewinnt. Töten ist verboten. Trachtoum hat herausgefunden, dass es sonst keine Regeln gibt. Er hat eine Bombe mitgebracht. Wenn du verlierst, glauben alle Trachtoum."
+        ],
+        "defeat": [
+          "Du schlägst auf deinen Felsbrocken. Trachtoum wirft seine Bombe nicht auf seinen Felsen, sondern vor deine Füße. Die Explosion schleudert dich gegen deinen eigenen Felsen. Dein Kopf schlägt auf den Stein. Du rutschst hinunter und bleibst im Gras liegen. Der Müller sagt, der Wettkampf ist vorbei.",
+          "Trachtoum kommt herüber und stellt seinen Fuß auf deinen Rücken. Er stemmt die Hände in die Hüften. „Wie der Goobbue“, sagt er. „Noch einer für Trachtoum.“ Knechte kommen den Weg herauf, um zu sehen, was der Lärm war. Er nimmt den Fuß nicht weg. „Ich habe sie besiegt“, erzählt er ihnen. „Die berühmte Abenteurerin. Ein Schlag.“",
+          "Es kommen mehr Leute. Jedes Mal erzählt Trachtoum die Geschichte neu, und jedes Mal wird sie länger. Erst hat er dich mit einem Schlag besiegt. Dann mit bloßen Händen. Dann hast du ihn angefleht aufzuhören. Er hebt deinen Arm hoch und lässt ihn fallen, um zu zeigen, wie schwach du bist. Er bittet den Müller, sich das Bild für die Lieder zu merken. Die Bombe schwebt neben ihm und nickt mit. Als der Weg leer ist, nimmt er den Fuß von dir und sagt: „Sag ihnen, es war ein fairer Kampf.“ Er geht in die Schenke, um es dort zu erzählen. Alle glauben ihm."
+        ]
+      },
+      "fr": {
+        "title": "Le trophée de Trachtoum",
+        "reason": "Trachtoum a posé le pied sur vous et dit à tous qu’il vous avait battue",
+        "background": [
+          "Vous êtes une aventurière connue dans les trois cités. Trachtoum garde les moulins d'une ferme de Basse-Noscea. Il dit qu'il était un grand héros autrefois, mais il ment. Il a prétendu avoir tué un goobbue que vous aviez tué. Le meunier en a assez, et l'affaire sera réglée par un concours. Chacun de vous doit briser un rocher, et le premier qui y arrive a gagné. Il est interdit de tuer. Trachtoum a découvert qu'il n'y a aucune autre règle. Il a apporté une bombe. Si vous perdez, tout le monde croira Trachtoum."
+        ],
+        "defeat": [
+          "Vous frappez votre rocher. Trachtoum lance sa bombe, non pas sur son rocher, mais à vos pieds. L’explosion vous projette contre votre propre rocher. Votre tête heurte la pierre. Vous glissez et restez étendue dans l’herbe. Le meunier dit que le concours est terminé.",
+          "Trachtoum s’approche et pose le pied sur votre dos. Il met les mains sur les hanches. « Comme le goobbue, dit-il. Encore une pour Trachtoum. » Des ouvriers de la ferme montent le chemin pour voir d’où venait le bruit. Il n’enlève pas son pied. « Je l’ai battue, leur dit-il. La célèbre aventurière. Un seul coup. »",
+          "D’autres gens arrivent. Chaque fois, Trachtoum raconte l’histoire de nouveau, et chaque fois elle est plus longue. D’abord, il vous a battue d’un seul coup. Puis sans arme. Puis vous l’avez supplié d’arrêter. Il soulève votre bras et le laisse retomber pour montrer combien vous êtes faible. Il demande au meunier de se souvenir de la scène pour les chansons. La bombe flotte à côté de lui et hoche la tête. Quand le chemin est vide, il retire son pied et dit : « Dis-leur que c’était un combat loyal. » Il va le raconter à la taverne. Tout le monde le croit."
+        ]
+      },
+      "zh": {
+        "title": "特拉哈涂姆的战利品",
+        "reason": "特拉哈涂姆把脚踩在你身上，对每个路过的人说是他打倒了你",
+        "background": [
+          "你是三国都知道名字的冒险者。特拉哈涂姆在拉诺西亚低地的一个农场看守风车。他说自己从前是大英雄，其实是在吹牛。他把你打死的一只古菩猩猩说成是他打死的。磨坊主再也忍不下去了，决定用比赛来分个高低：你们两个各砸一块大石头，先砸碎的人赢。比赛不许杀人。特拉哈涂姆发现，除此之外就没有别的规矩了。他带来了一颗炸弹。你要是输了，大家都会相信特拉哈涂姆。"
+        ],
+        "defeat": [
+          "你挥手砸向你的大石头。特拉哈涂姆没把炸弹扔向他自己的石头，而是扔到了你的脚下。爆炸把你掀到了你自己的石头上。你的头撞在石头上。你滑下来，躺在草地上。磨坊主说比赛结束了。",
+          "特拉哈涂姆走过来，把一只脚踩在你背上，两手叉着腰。“跟那只古菩猩猩一样，”他说，“又是特拉哈涂姆的功劳。”农场的帮工们沿着路走上来，想看看刚才是什么声音。他的脚没有挪开。“是我打倒她的，”他对他们说，“那个有名的冒险者。一下就倒了。”",
+          "人越来越多。每来一批人，特拉哈涂姆就再讲一遍，每一遍都比上一遍长。一开始他说一下就打倒了你。后来说是赤手空拳打倒的。再后来说你求他住手。他抓起你的胳膊再松开，让大家看你有多软弱。他叫磨坊主记住这个场面，好编成歌。炸弹飘在他身边，一上一下地点头。路上没人了，他才把脚从你身上挪开，说：“就说是公平的比赛。”他去酒馆接着讲了。所有人都相信了他。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      60
+    ],
+    "note": "Known across Eorzea; Witchdrop, Coerthas Central Highlands; Temple Knights, Alderique, chirurgeon, archer; allies Hourlinet, Haurchefant",
+    "text": {
+      "en": {
+        "title": "Over the Edge",
+        "reason": "The inquisitor held you over the cliff edge and asked if you were a heretic",
+        "background": [
+          "You are an adventurer known across Eorzea for defeating the gods of the beast tribes. In Ishgard, a person accused of heresy must jump from a cliff to prove their innocence. A young lord stands at the edge of such a cliff in Coerthas, because someone hid dragon prayer beads among his people. You and Ser Hourlinet, a knight, ask the inquisitor to wait. Lord Haurchefant arrives with proof, but the inquisitor sends his Temple Knights against all of you. If you lose, the young lord will have to jump."
+        ],
+        "defeat": [
+          "The Temple Knights come at you in a line. The archer shoots you in the leg. The chirurgeon heals every knight you cut. A knight's shield strikes your face, and you fall in the snow near the edge of the cliff.",
+          "The inquisitor walks over. “You wanted to stop a trial,” he says. “Then you will have one.” Two Temple Knights lift you by the arms and carry you to the edge. They push you out over the drop. Your feet hang over nothing. Far below are rocks and snow. The young lord cries out. Haurchefant is held back by knights.",
+          "“Are you a heretic?” the inquisitor asks. You cannot speak. “No answer,” he says. The knights let you slip down a little, until only your wrists are held. “Are you a heretic?” he asks again. They pull you up, then let you drop again. Each time, the knights laugh. Each time, the inquisitor writes something in his book. At last he tells them to throw you down in the snow behind them. “The Fury has not decided about her yet,” he says. Then he turns to the young lord and points at the edge."
+        ]
+      },
+      "ja": {
+        "title": "崖の上で",
+        "reason": "異端審問官はあなたを崖の外につり下げ、異端者かと問いつづけた",
+        "background": [
+          "あなたは、蛮族の神々を倒したことでエオルゼア中に知られた冒険者だ。イシュガルドでは、異端の疑いをかけられた者は崖から飛び降りて、潔白を示さなければならない。クルザスのそんな崖のふちに、若い貴族が立っている。誰かが彼の家の者たちの間に、竜を拝む数珠を隠したからだ。あなたと騎士ウルリネは、異端審問官に待ってほしいと頼む。オルシュファンが証拠を持って駆けつけるが、審問官は神殿騎士たちをあなたたち全員に差し向ける。負ければ、若い貴族は飛び降りさせられる。"
+        ],
+        "defeat": [
+          "神殿騎士たちが列を作って迫ってくる。弓兵があなたの足を射る。斬ったそばから、医師が騎士たちの傷を治してしまう。騎士の盾があなたの顔を打ち、あなたは崖のふち近くの雪の上に倒れる。",
+          "異端審問官がやって来る。「審判を止めたかったのだな。では、おまえが審判を受けるがいい」。二人の神殿騎士があなたの腕をつかんで持ち上げ、崖のふちまで運ぶ。そして崖の外へあなたを突き出す。あなたの足は宙に浮いている。はるか下には岩と雪がある。若い貴族が叫び声を上げる。オルシュファンは騎士たちに押さえられている。",
+          "「おまえは異端者か？」と審問官が聞く。あなたは口がきけない。「答えなしか」。騎士たちはあなたを少しずり下げ、手首だけをつかんだ状態にする。「おまえは異端者か？」と審問官はまた聞く。騎士たちはあなたを引き上げ、また下ろす。そのたびに騎士たちは笑う。そのたびに審問官は本に何かを書きこむ。最後に彼は、あなたを後ろの雪の上に放り投げろと命じる。「戦神はこの女についてまだお決めになっていない」。それから彼は若い貴族の方を向き、崖のふちを指さす。"
+        ]
+      },
+      "de": {
+        "title": "Über dem Abgrund",
+        "reason": "Der Inquisitor hielt dich über die Klippe und fragte nach Ketzerei",
+        "background": [
+          "Du bist eine Abenteurerin, die man in ganz Eorzea kennt, weil du die Götter der Stämme besiegt hast. In Ishgard muss jemand, der der Ketzerei beschuldigt wird, von einer Klippe springen, um seine Unschuld zu beweisen. Ein junger Adliger steht am Rand einer solchen Klippe in Coerthas, weil jemand Drachen-Gebetsketten bei seinen Leuten versteckt hat. Du und der Ritter Hourlinet bittet den Inquisitor zu warten. Haurchefant kommt mit Beweisen, aber der Inquisitor schickt seine Tempelritter gegen euch alle. Wenn du verlierst, muss der junge Adlige springen."
+        ],
+        "defeat": [
+          "Die Tempelritter kommen in einer Reihe auf dich zu. Der Bogenschütze trifft dein Bein. Der Heiler heilt jeden Ritter, den du verwundest. Der Schild eines Ritters trifft dein Gesicht, und du fällst nahe am Rand der Klippe in den Schnee.",
+          "Der Inquisitor kommt herüber. „Du wolltest ein Urteil verhindern“, sagt er. „Dann bekommst du selbst eines.“ Zwei Tempelritter heben dich an den Armen hoch und tragen dich an den Rand. Sie schieben dich über den Abgrund hinaus. Deine Füße hängen über dem Nichts. Tief unten liegen Felsen und Schnee. Der junge Lord schreit. Haurchefant wird von Rittern festgehalten.",
+          "„Bist du eine Ketzerin?“, fragt der Inquisitor. Du kannst nicht sprechen. „Keine Antwort“, sagt er. Die Ritter lassen dich ein Stück hinunterrutschen, bis sie dich nur noch an den Handgelenken halten. „Bist du eine Ketzerin?“, fragt er wieder. Sie ziehen dich hoch und lassen dich wieder sinken. Jedes Mal lachen die Ritter. Jedes Mal schreibt der Inquisitor etwas in sein Buch. Zuletzt befiehlt er, dich hinter ihnen in den Schnee zu werfen. „Die Göttin hat über sie noch nicht entschieden“, sagt er. Dann dreht er sich zum jungen Lord um und zeigt auf den Rand."
+        ]
+      },
+      "fr": {
+        "title": "Au-dessus du vide",
+        "reason": "L’inquisiteur vous a tenue au-dessus du vide pour vous interroger",
+        "background": [
+          "Vous êtes une aventurière connue dans toute l'Éorzéa pour avoir vaincu les dieux des tribus. À Ishgard, une personne accusée d'hérésie doit sauter d'une falaise pour prouver son innocence. Un jeune seigneur se tient au bord d'une telle falaise, au Coerthas, parce que quelqu'un a caché des chapelets de dragon parmi ses gens. Avec Hourlinet, un chevalier, vous demandez à l'inquisiteur d'attendre. Haurchefant arrive avec des preuves, mais l'inquisiteur envoie ses templiers contre vous tous. Si vous perdez, le jeune seigneur devra sauter."
+        ],
+        "defeat": [
+          "Les chevaliers du Temple avancent sur vous en ligne. L’archer vous touche à la jambe. Le chirurgien soigne chaque chevalier que vous blessez. Le bouclier d’un chevalier vous frappe au visage, et vous tombez dans la neige près du bord de la falaise.",
+          "L’inquisiteur s’approche. « Tu voulais arrêter un jugement, dit-il. Alors tu vas en avoir un. » Deux chevaliers du Temple vous soulèvent par les bras et vous portent jusqu’au bord. Ils vous poussent au-dessus du vide. Vos pieds pendent dans le vide. Tout en bas, il y a des rochers et de la neige. Le jeune seigneur pousse un cri. Haurchefant est retenu par des chevaliers.",
+          "« Es-tu hérétique ? » demande l’inquisiteur. Vous ne pouvez pas parler. « Pas de réponse », dit-il. Les chevaliers vous laissent glisser un peu, jusqu’à ne plus tenir que vos poignets. « Es-tu hérétique ? » demande-t-il encore. Ils vous remontent, puis vous laissent redescendre. Chaque fois, les chevaliers rient. Chaque fois, l’inquisiteur écrit quelque chose dans son livre. À la fin, il leur dit de vous jeter dans la neige derrière eux. « La Déesse n’a pas encore décidé pour elle », dit-il. Puis il se tourne vers le jeune seigneur et montre le bord."
+        ]
+      },
+      "zh": {
+        "title": "悬在崖边",
+        "reason": "异端审问官把你悬在悬崖外面，一遍遍问你是不是异端",
+        "background": [
+          "你是因为打倒蛮族之神而闻名艾欧泽亚的冒险者。在伊修加德，被指控为异端的人要从悬崖上跳下去，证明自己清白。库尔札斯的一处悬崖边上站着一位年轻贵族，因为有人在他家的人中间藏了拜龙的念珠。你和骑士乌尔利内请异端审问官等一等。奥尔什方带着证据赶到了，但审问官还是让神殿骑士向你们所有人动手。你要是输了，年轻贵族就得跳下去。"
+        ],
+        "defeat": [
+          "神殿骑士排成一排向你逼过来。弓箭手射中了你的腿。你砍伤一个骑士，医师就治好一个。一个骑士的盾牌砸在你脸上，你倒在悬崖边的雪地里。",
+          "异端审问官走过来。“你想阻止审判，”他说，“那就让你也受一次审判。”两个神殿骑士架起你的胳膊，把你抬到悬崖边上，推到悬崖外面。你的脚悬在半空。下面很远的地方是岩石和积雪。年轻贵族大叫起来。奥尔什方被骑士们拦住了。",
+          "“你是异端吗？”审问官问。你说不出话。“不回答，”他说。骑士们让你往下滑了一点，只抓着你的手腕。“你是异端吗？”他又问。骑士们把你拉上来，又放下去。每一次骑士们都笑。每一次审问官都在本子上写点什么。最后，他叫他们把你扔到身后的雪地上。“战神还没有对她作出裁决，”他说。然后他转向年轻贵族，指了指悬崖边。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      61
+    ],
+    "note": "Known across Eorzea; Snowcloak, Coerthas; false Inquisitor Guillaime, wyrmhound, wyvern; allies Drillemont, Durendaire knights",
+    "text": {
+      "en": {
+        "title": "Buried Like a Bone",
+        "reason": "The wyrmhound dragged you off and buried you in the snow like a bone",
+        "background": [
+          "You are an adventurer known across Eorzea. The man who calls himself Inquisitor Guillaime is a heretic in disguise. He has been sending innocent Ishgardians over cliffs in the name of the Church. You and Lord Drillemont have found him out. You catch up with him at a great wall of ice in Coerthas. He does not deny it. He calls out, and a wyrmhound and a wyvern, two dragon beasts, come out from behind the ice. If you lose, he will escape and go on killing."
+        ],
+        "defeat": [
+          "The wyvern dives from above while the wyrmhound bites at your legs. You strike the hound, but the wyvern's claws catch your shoulder. Guillaime's spell freezes your feet to the ice. The hound knocks you down.",
+          "Guillaime watches. “He has not eaten today,” he says about the hound. “But he is not hungry. He likes to keep things.” The wyrmhound sniffs you from head to foot. It takes the edge of your armor in its teeth and drags you across the snow, away from the others, to a drift by the ice wall.",
+          "It starts to dig. It digs a hole in the snow with its front claws, throwing snow over its shoulder. Then it pushes you into the hole with its nose. It pushes snow over you with its paws until only your face is uncovered. It sniffs your face and pushes snow over that too. Then it stamps the snow down and lies on top of it, guarding its bone. You hear Guillaime laugh. Drillemont shouts your name. Then Guillaime calls the hound, and you hear them leave over the ice."
+        ]
+      },
+      "ja": {
+        "title": "骨のように埋められて",
+        "reason": "ドラゴンハウンドはあなたを引きずっていき、骨のように雪に埋めた",
+        "background": [
+          "あなたはエオルゼア中に知られた冒険者だ。異端審問官ギイェームを名乗る男は、正体を隠した異端者だ。彼は教会の名のもとに、罪のないイシュガルドの人々を崖から突き落としてきた。あなたとドリユモンはそれを見抜いた。クルザスの大きな氷の壁で、あなたは彼に追いつく。男は否定もしない。彼が呼ぶと、氷の向こうから竜の獣、ウィルムハウンドとワイバーンが現れる。負ければ、彼は逃げ、人を殺し続ける。"
+        ],
+        "defeat": [
+          "ワイバーンが上から襲いかかり、ドラゴンハウンドがあなたの足にかみつく。あなたはハウンドを斬るが、ワイバーンの鉤爪が肩をとらえる。ギヨームの魔法があなたの足を氷に凍りつかせる。ハウンドがあなたを押し倒す。",
+          "ギヨームが見ている。「こいつは今日まだ何も食べていない」と彼はハウンドについて言う。「だが腹はへっていない。物をしまっておくのが好きなのだ」。ドラゴンハウンドはあなたの頭から足までにおいをかぐ。鎧のふちをくわえ、雪の上をずるずると引きずっていく。ほかの者たちから離れた、氷の壁のそばの吹きだまりまで。",
+          "ハウンドは掘りはじめる。前足の爪で雪に穴を掘り、雪を肩ごしに後ろへ飛ばす。それから鼻であなたを穴に押しこむ。前足で雪をかけていき、あなたの顔だけが出ている状態にする。あなたの顔のにおいをかぎ、顔にも雪をかぶせる。それから雪を踏み固め、その上に寝そべって、自分の骨の番をする。ギヨームが笑う声が聞こえる。ドリユモンがあなたの名を叫ぶ。それからギヨームがハウンドを呼び、氷の上を去っていく音が聞こえる。"
+        ]
+      },
+      "de": {
+        "title": "Wie ein Knochen vergraben",
+        "reason": "Der Drachenhund vergrub dich wie einen Knochen im Schnee",
+        "background": [
+          "Du bist eine Abenteurerin, die man in ganz Eorzea kennt. Der Mann, der sich Inquisitor Guillaime nennt, ist ein verkleideter Ketzer. Im Namen der Kirche hat er unschuldige Leute aus Ishgard von Klippen springen lassen. Du und Drillemont habt ihn durchschaut. An einer großen Eiswand in Coerthas holst du ihn ein. Er streitet nichts ab. Er ruft, und ein Drachenhund und ein Wyvern, zwei Drachentiere, kommen hinter dem Eis hervor. Wenn du verlierst, entkommt er und tötet weiter."
+        ],
+        "defeat": [
+          "Der Wyvern stößt von oben herab, während der Drachenhund nach deinen Beinen schnappt. Du triffst den Hund, aber die Krallen des Wyvern packen deine Schulter. Guillaimes Zauber friert deine Füße am Eis fest. Der Hund wirft dich um.",
+          "Guillaime sieht zu. „Er hat heute noch nichts gefressen“, sagt er über den Hund. „Aber er hat keinen Hunger. Er hebt die Dinge gern auf.“ Der Drachenhund beschnüffelt dich von Kopf bis Fuß. Er nimmt den Rand deiner Rüstung zwischen die Zähne und schleift dich über den Schnee, weg von den anderen, zu einer Schneewehe an der Eiswand.",
+          "Er fängt an zu graben. Mit den Vorderkrallen gräbt er ein Loch in den Schnee und wirft den Schnee hinter sich. Dann schiebt er dich mit der Nase in das Loch. Er schiebt mit den Pfoten Schnee über dich, bis nur noch dein Gesicht frei ist. Er schnüffelt an deinem Gesicht und schiebt auch darüber Schnee. Dann stampft er den Schnee fest und legt sich oben darauf, um seinen Knochen zu bewachen. Du hörst Guillaime lachen. Drillemont ruft deinen Namen. Dann ruft Guillaime den Hund, und du hörst sie über das Eis davongehen."
+        ]
+      },
+      "fr": {
+        "title": "Enterrée comme un os",
+        "reason": "Le chien-dragon vous a enterrée dans la neige comme un os",
+        "background": [
+          "Vous êtes une aventurière connue dans toute l'Éorzéa. L'homme qui se fait appeler l'inquisiteur Guillaime est un hérétique déguisé. Au nom de l'Église, il a fait sauter d'innocents Ishgardais du haut des falaises. Avec Drillemont, vous l'avez démasqué. Vous le rattrapez devant un grand mur de glace, au Coerthas. Il ne nie rien. Il appelle, et un chien-wyrm et une wyverne, deux bêtes dragons, sortent de derrière la glace. Si vous perdez, il s'enfuira et continuera à tuer."
+        ],
+        "defeat": [
+          "La wyverne plonge d’en haut pendant que le chien-dragon vous mord les jambes. Vous frappez le chien, mais les griffes de la wyverne vous saisissent l’épaule. Le sort de Guillaime gèle vos pieds sur la glace. Le chien vous renverse.",
+          "Guillaime regarde. « Il n’a pas mangé aujourd’hui, dit-il en parlant du chien. Mais il n’a pas faim. Il aime garder les choses. » Le chien-dragon vous renifle de la tête aux pieds. Il prend le bord de votre armure entre ses dents et vous traîne sur la neige, loin des autres, jusqu’à une congère au pied du mur de glace.",
+          "Il se met à creuser. Avec ses griffes de devant, il creuse un trou dans la neige et jette la neige derrière lui. Puis il vous pousse dans le trou avec son museau. Il pousse la neige sur vous avec ses pattes jusqu’à ce que seul votre visage reste découvert. Il renifle votre visage et le recouvre aussi. Puis il tasse la neige et se couche dessus pour garder son os. Vous entendez Guillaime rire. Drillemont crie votre nom. Puis Guillaime appelle le chien, et vous les entendez partir sur la glace."
+        ]
+      },
+      "zh": {
+        "title": "像骨头一样被埋",
+        "reason": "龙蜥蜴把你拖走，像埋骨头一样埋进了雪里",
+        "background": [
+          "你是闻名艾欧泽亚的冒险者。那个自称异端猎人吉耶姆的人，其实是一个伪装起来的异端者。他一直打着教会的名义，把无辜的伊修加德人逼下悬崖。你和德里耶蒙识破了他。你在库尔札斯的一面巨大冰墙前追上了他。他一点也不否认。他一声呼唤，冰墙后面钻出了龙蜥蜴和双足飞龙两头龙兽。你要是输了，他就会逃走，继续害人。"
+        ],
+        "defeat": [
+          "双足飞龙从上面俯冲下来，龙蜥蜴咬你的腿。你砍中了龙蜥蜴，飞龙的爪子却抓住了你的肩膀。吉耶姆的魔法把你的脚冻在冰上。龙蜥蜴把你扑倒了。",
+          "吉耶姆在一旁看着。“它今天还什么都没吃，”他说的是那头龙蜥蜴，“不过它不饿。它喜欢把东西藏起来。”龙蜥蜴从头到脚闻了闻你。它咬住你盔甲的边，把你拖过雪地，离开其他人，一直拖到冰墙边的一个雪堆旁。",
+          "它开始挖。它用前爪在雪里挖了一个坑，把雪往身后甩。然后它用鼻子把你拱进坑里，再用爪子往你身上扒雪，直到只露出你的脸。它闻了闻你的脸，把脸也盖上了雪。接着它把雪踩实，趴在上面，守着自己的骨头。你听见吉耶姆在笑。德里耶蒙喊着你的名字。然后吉耶姆叫走了龙蜥蜴，你听见他们踩着冰走远了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      86
+    ],
+    "note": "Known across Eorzea; Ship Graveyard, Western La Noscea; siren and charmed sailors; ally Mimidoa (not in battle list)",
+    "text": {
+      "en": {
+        "title": "Waiting for the Tide",
+        "reason": "The siren laid you in the surf and waited for you to drown and join her crew",
+        "background": [
+          "You are an adventurer known across Eorzea. Sailors have been walking into the sea in Western La Noscea. A siren, a sea creature with a beautiful voice, sings to them. Those she drowns get up again and obey her. You need a crystal from this shore, and an old sailor named Mimidoa needs your help. The two of you wait all night by a fire among old shipwrecks. He gives you his spare earplugs. Then the siren's song comes over the water, and the drowned sailors walk out of the sea. If you lose, the old man will join them."
+        ],
+        "defeat": [
+          "The drowned sailors walk out of the sea and grab at you with cold hands. You push two of them back. The siren's song gets past your earplug, and your arms grow weak. A sailor pulls your legs, and you fall in the wet sand at the edge of the water.",
+          "The siren swims close. She looks at you with her head above the waves. “Another sailor for my crew,” she says. She tells the drowned sailors to carry you into the surf. They lay you on your back where the waves come in. Each wave goes over your face, and then it goes out again.",
+          "The siren waits. Each time a wave goes out, she looks at you to see if you are still breathing. When you cough, she sings softly, and the sailors push you a little deeper. The water comes higher each time. The drowned sailors stand around you in a ring and wait with her. They have done this before. The siren tells you it does not hurt for long, and that you will stand up again afterward and obey her. Then she turns to the fire, where Mimidoa, the old sailor, is calling for you. The sailors walk toward him."
+        ]
+      },
+      "ja": {
+        "title": "潮を待つ",
+        "reason": "セイレーンはあなたを波打ちぎわに寝かせ、溺れて手下になるのを待った",
+        "background": [
+          "あなたはエオルゼア中に知られた冒険者だ。西ラノシアで、船乗りたちが自分から海へ歩いて入っていく。美しい声を持つ海の魔物、セイレーンが歌っているのだ。彼女に溺れさせられた者は、また起き上がって彼女に従う。あなたはこの浜のクリスタルが必要で、年老いた船乗りミミドアはあなたの助けが必要だ。二人は古い難破船の間で火をたき、一晩中待った。彼は予備の耳栓をあなたにくれた。やがて海の向こうからセイレーンの歌が聞こえ、溺れた船乗りたちが海から歩いて出てくる。負ければ、老人も彼らの仲間になる。"
+        ],
+        "defeat": [
+          "溺れ死んだ水夫たちが海から歩いてきて、冷たい手であなたをつかもうとする。あなたは二人を押し返す。セイレーンの歌が耳栓を通り抜け、あなたの腕から力が抜けていく。水夫の一人があなたの足を引き、あなたは水ぎわのぬれた砂の上に倒れる。",
+          "セイレーンが泳いで近づいてくる。波の上に頭を出して、あなたを見る。「わたしの船員がまた一人」と彼女は言う。彼女は溺れた水夫たちに、あなたを波の中へ運ばせる。水夫たちは、波が打ち寄せる場所にあなたをあおむけに寝かせる。波が来るたびにあなたの顔をおおい、そしてまた引いていく。",
+          "セイレーンは待っている。波が引くたびに、あなたがまだ息をしているか確かめる。あなたがせきこむと、彼女は小さな声で歌い、水夫たちがあなたを少し深いところへ押す。水は来るたびに高くなる。溺れた水夫たちはあなたを輪になって囲み、彼女と一緒に待つ。彼らは前にもこれをやったことがある。セイレーンは、苦しいのは少しの間だけで、そのあとはまた立ち上がって自分に従うのだと言う。それから彼女はたき火の方を向く。そこでは老水夫のミミドアがあなたを呼んでいる。水夫たちは彼の方へ歩いていく。"
+        ]
+      },
+      "de": {
+        "title": "Warten auf die Flut",
+        "reason": "Die Sirene legte dich in die Brandung und wartete, dass du ertrinkst",
+        "background": [
+          "Du bist eine Abenteurerin, die man in ganz Eorzea kennt. Im Westlichen La Noscea laufen Seeleute ins Meer. Eine Sirene, ein Meereswesen mit einer schönen Stimme, singt für sie. Wen sie ertränkt, der steht wieder auf und gehorcht ihr. Du brauchst einen Kristall von dieser Küste, und ein alter Seemann namens Mimidoa braucht deine Hilfe. Ihr wartet die ganze Nacht an einem Feuer zwischen alten Schiffswracks. Er gibt dir seine Ersatz-Ohrstöpsel. Dann kommt der Gesang der Sirene über das Wasser, und die ertrunkenen Seeleute steigen aus dem Meer. Wenn du verlierst, wird der alte Mann einer von ihnen."
+        ],
+        "defeat": [
+          "Die ertrunkenen Seeleute kommen aus dem Meer und greifen mit kalten Händen nach dir. Zwei stößt du zurück. Das Lied der Sirene dringt an deinem Ohrstöpsel vorbei, und deine Arme werden schwach. Ein Seemann zieht an deinen Beinen, und du fällst am Rand des Wassers in den nassen Sand.",
+          "Die Sirene schwimmt heran. Sie sieht dich an, den Kopf über den Wellen. „Noch eine für meine Mannschaft“, sagt sie. Sie lässt die ertrunkenen Seeleute dich in die Brandung tragen. Sie legen dich auf den Rücken, dort wo die Wellen hereinkommen. Jede Welle geht über dein Gesicht, und dann läuft sie wieder ab.",
+          "Die Sirene wartet. Jedes Mal, wenn eine Welle abläuft, sieht sie nach, ob du noch atmest. Wenn du hustest, singt sie leise, und die Seeleute schieben dich ein Stück tiefer. Das Wasser kommt jedes Mal höher. Die ertrunkenen Seeleute stehen im Kreis um dich und warten mit ihr. Sie haben das schon öfter gemacht. Die Sirene sagt dir, dass es nicht lange wehtut und dass du danach wieder aufstehst und ihr gehorchst. Dann dreht sie sich zum Feuer um, wo Mimidoa, der alte Seemann, nach dir ruft. Die Seeleute gehen auf ihn zu."
+        ]
+      },
+      "fr": {
+        "title": "En attendant la marée",
+        "reason": "La sirène vous a couchée dans les vagues en attendant que vous vous noyiez",
+        "background": [
+          "Vous êtes une aventurière connue dans toute l'Éorzéa. En Noscea occidentale, des marins entrent d'eux-mêmes dans la mer. Une sirène, une créature marine à la voix magnifique, chante pour eux. Ceux qu'elle noie se relèvent et lui obéissent. Vous avez besoin d'un cristal de ce rivage, et un vieux marin nommé Mimidoa a besoin de votre aide. Tous les deux, vous attendez toute la nuit près d'un feu, parmi de vieilles épaves. Il vous donne ses bouchons d'oreilles de rechange. Puis le chant de la sirène arrive sur l'eau, et les marins noyés sortent de la mer. Si vous perdez, le vieil homme deviendra l'un d'eux."
+        ],
+        "defeat": [
+          "Les marins noyés sortent de la mer et vous attrapent de leurs mains froides. Vous en repoussez deux. Le chant de la sirène passe à travers votre bouchon d’oreille, et vos bras s’affaiblissent. Un marin vous tire les jambes, et vous tombez dans le sable mouillé au bord de l’eau.",
+          "La sirène s’approche à la nage. Elle vous regarde, la tête au-dessus des vagues. « Encore un marin pour mon équipage », dit-elle. Elle fait porter votre corps dans les vagues par les marins noyés. Ils vous couchent sur le dos, là où les vagues arrivent. Chaque vague passe sur votre visage, puis se retire.",
+          "La sirène attend. Chaque fois qu’une vague se retire, elle regarde si vous respirez encore. Quand vous toussez, elle chante doucement, et les marins vous poussent un peu plus loin. L’eau monte plus haut à chaque fois. Les marins noyés se tiennent en cercle autour de vous et attendent avec elle. Ils ont déjà fait cela. La sirène vous dit que cela ne fait pas mal longtemps, et qu’ensuite vous vous relèverez pour lui obéir. Puis elle se tourne vers le feu, où Mimidoa, le vieux marin, vous appelle. Les marins marchent vers lui."
+        ]
+      },
+      "zh": {
+        "title": "等着潮水",
+        "reason": "塞壬把你放在浪里，等你淹死后加入自己的船员",
+        "background": [
+          "你是闻名艾欧泽亚的冒险者。西拉诺西亚的水手们一个个自己走进了海里。一种声音很美的海中怪物塞壬在对他们唱歌。被她淹死的人会重新站起来，听她的命令。你需要这片海岸上的一块水晶，一个叫弥弥德亚的老水手也需要你帮忙。你们俩在旧沉船之间生了一堆火，等了一整夜。他把自己备用的耳塞给了你。后来，塞壬的歌声从海上传来，被淹死的水手们从海里走了出来。你要是输了，老人也会变成他们中的一个。"
+        ],
+        "defeat": [
+          "淹死的水手们从海里走出来，用冰冷的手抓你。你推开了两个。塞壬的歌声穿过了你的耳塞，你的胳膊没了力气。一个水手拉住你的腿，你倒在水边的湿沙子上。",
+          "塞壬游了过来，把头露出浪花看着你。“我的船上又多了一个水手，”她说。她叫淹死的水手们把你抬进浪里。他们让你仰面躺在浪打上来的地方。每一个浪都盖过你的脸，然后又退下去。",
+          "塞壬在等。每次浪退下去，她都看看你还有没有呼吸。你一咳嗽，她就轻轻唱歌，水手们就把你往深处推一点。水一次比一次高。淹死的水手们围成一圈站在你身边，和她一起等着。他们以前做过这种事。塞壬告诉你，难受的时候不会太长，过后你会重新站起来，听她的命令。然后她转向火堆那边，老水手弥弥德亚正在那里喊你。水手们朝他走了过去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      63
+    ],
+    "note": "Slayer of four primals; Mor Dhona outside Castrum Centri; 5th Cohort patrol and magitek reaper; ally Cid",
+    "text": {
+      "en": {
+        "title": "Stripped of Rank",
+        "reason": "The imperial patrol tore the insignia off your stolen uniform one by one",
+        "background": [
+          "You are an adventurer who has defeated four gods of the beast tribes. Your friends are held prisoner in an imperial fortress in Mor Dhona. To get in, you need a suit of magitek armor, a war machine of the Empire. You put on a stolen imperial uniform and lead a patrol away from the fortress with a false report. Cid, an engineer, comes with you. When the patrol is out of sight of the walls, you attack. If you lose, there is no way into the fortress."
+        ],
+        "defeat": [
+          "The patrol is bigger than you thought. Cid fights beside you, but the soldiers push him away. A shot hits your back. The patrol leader knocks you down with the butt of his gunblade. You lie in the purple grass of Mor Dhona.",
+          "The patrol leader turns you over with his boot. He sees the imperial uniform you stole. “Look at this,” he says. “She wears our colors.” He calls his soldiers into a line. “We will do this properly,” he says. “A soldier who shames the uniform loses her rank.” He kneels beside you.",
+          "He tears the rank badge off your chest and throws it in the mud. He reads out a charge: “Lying to a superior.” He tears the badge off your left shoulder. “Desertion.” Then the right shoulder. “Cowardice.” Each time, the soldiers say “Guilty” all together. He cuts the buttons off your coat one by one and drops them on you. Last, he takes the cap off your head and puts it under his arm. “Now you are nothing,” he says. The soldiers walk back to the fortress. Cid lies tied up beside you."
+        ]
+      },
+      "ja": {
+        "title": "階級をはがされて",
+        "reason": "帝国の巡回兵は、あなたが盗んだ軍服から記章を一つずつはぎ取った",
+        "background": [
+          "あなたは蛮族の神を四柱倒した冒険者だ。仲間たちはモードゥナにある帝国の砦に捕らえられている。中に入るには、帝国の兵器である魔導アーマーが必要だ。あなたは盗んだ帝国の軍服を着て、うその報告で巡回の一隊を砦から引き離した。技師のシドも一緒だ。巡回兵が城壁から見えない所まで来たところで、あなたは攻めかかる。負ければ、砦に入る手段はなくなる。"
+        ],
+        "defeat": [
+          "巡回隊は思っていたより大人数だ。シドがあなたの横で戦うが、兵士たちに押しのけられる。弾があなたの背中に当たる。隊長がガンブレードの柄尻であなたを打ち倒す。あなたはモードゥナの紫色の草の上に倒れる。",
+          "隊長がブーツであなたを裏返す。彼はあなたが盗んだ帝国の軍服を見る。「見ろ。この女は我々の軍服を着ている」。彼は兵士たちを一列に並ばせる。「きちんとやろう。軍服を汚した兵は階級を失う」。彼はあなたの横にひざをつく。",
+          "彼はあなたの胸から階級章をはぎ取り、泥の中に投げる。そして罪状を読み上げる。「上官への虚偽報告」。左肩の記章をはぎ取る。「脱走」。次に右肩。「臆病」。そのたびに兵士たちが声をそろえて「有罪」と言う。彼は上着のボタンを一つずつ切り取り、あなたの上に落とす。最後に、あなたの頭から帽子を取り、自分のわきに抱える。「これでおまえは何者でもない」。兵士たちは要塞へ歩いて帰っていく。シドは縛られて、あなたの横に倒れている。"
+        ]
+      },
+      "de": {
+        "title": "Den Rang verloren",
+        "reason": "Die Patrouille riss dir die Abzeichen einzeln von der gestohlenen Uniform",
+        "background": [
+          "Du bist eine Abenteurerin, die vier Götter der Stämme besiegt hat. Deine Freunde sind in einer kaiserlichen Festung in Mor Dhona gefangen. Um hineinzukommen, brauchst du eine Magitek-Rüstung, eine Kriegsmaschine des Kaiserreichs. Du ziehst eine gestohlene kaiserliche Uniform an und lockst mit einer falschen Meldung eine Streife von der Festung weg. Cid, ein Ingenieur, kommt mit. Als die Streife von den Mauern aus nicht mehr zu sehen ist, greifst du an. Wenn du verlierst, gibt es keinen Weg in die Festung."
+        ],
+        "defeat": [
+          "Die Patrouille ist größer, als du dachtest. Cid kämpft neben dir, aber die Soldaten drängen ihn weg. Ein Schuss trifft deinen Rücken. Der Anführer der Patrouille schlägt dich mit dem Griff seiner Revolverklinge nieder. Du liegst im violetten Gras von Mor Dhona.",
+          "Der Anführer dreht dich mit dem Stiefel um. Er sieht die gestohlene kaiserliche Uniform. „Seht euch das an“, sagt er. „Sie trägt unsere Farben.“ Er ruft seine Soldaten in eine Reihe. „Wir machen das ordentlich“, sagt er. „Wer die Uniform entehrt, verliert den Rang.“ Er kniet sich neben dich.",
+          "Er reißt dir das Rangabzeichen von der Brust und wirft es in den Schlamm. Er liest eine Anklage vor: „Lüge gegenüber einem Vorgesetzten.“ Er reißt das Abzeichen von deiner linken Schulter. „Fahnenflucht.“ Dann von der rechten Schulter. „Feigheit.“ Jedes Mal sagen die Soldaten zusammen: „Schuldig.“ Er schneidet die Knöpfe einzeln von deinem Rock und lässt sie auf dich fallen. Zuletzt nimmt er dir die Mütze vom Kopf und klemmt sie unter den Arm. „Jetzt bist du nichts“, sagt er. Die Soldaten gehen zur Festung zurück. Cid liegt gefesselt neben dir."
+        ]
+      },
+      "fr": {
+        "title": "Dégradée",
+        "reason": "La patrouille a arraché un à un les insignes de votre uniforme volé",
+        "background": [
+          "Vous êtes une aventurière qui a vaincu quatre dieux des tribus. Vos amis sont prisonniers dans une forteresse impériale de Mor Dhona. Pour y entrer, il vous faut une armure magitek, une machine de guerre de l'Empire. Vous mettez un uniforme impérial volé et vous éloignez une patrouille de la forteresse avec un faux rapport. Cid, un ingénieur, vient avec vous. Quand la patrouille est hors de vue des murs, vous attaquez. Si vous perdez, il n'y aura aucun moyen d'entrer dans la forteresse."
+        ],
+        "defeat": [
+          "La patrouille est plus nombreuse que vous ne le pensiez. Cid se bat à côté de vous, mais les soldats le repoussent. Un tir vous touche dans le dos. Le chef de patrouille vous assomme avec la crosse de sa lame-pistolet. Vous restez étendue dans l’herbe violette de Mor Dhona.",
+          "Le chef vous retourne avec sa botte. Il voit l’uniforme impérial que vous avez volé. « Regardez ça, dit-il. Elle porte nos couleurs. » Il met ses soldats en ligne. « Faisons les choses dans les règles, dit-il. Un soldat qui fait honte à l’uniforme perd son grade. » Il s’agenouille près de vous.",
+          "Il arrache l’insigne de grade sur votre poitrine et le jette dans la boue. Il lit une accusation : « Mensonge à un supérieur. » Il arrache l’insigne de votre épaule gauche. « Désertion. » Puis celui de l’épaule droite. « Lâcheté. » Chaque fois, les soldats disent ensemble : « Coupable. » Il coupe les boutons de votre veste un par un et les laisse tomber sur vous. Enfin, il vous retire le calot et le met sous son bras. « Maintenant, tu n’es plus rien », dit-il. Les soldats retournent vers la forteresse. Cid est étendu à côté de vous, ligoté."
+        ]
+      },
+      "zh": {
+        "title": "当场撤销军衔",
+        "reason": "帝国巡逻兵把你偷来的军装上的徽章一个个扯了下来",
+        "background": [
+          "你是打倒过四位蛮神的冒险者。你的伙伴们被关在摩杜纳的一座帝国要塞里。要进去，你需要一台魔导装甲，那是帝国的战争机器。你穿上偷来的帝国军装，用假报告把一支巡逻队从要塞引开。技师西德和你一起去。巡逻队走到城墙看不见的地方时，你发起了攻击。你要是输了，就再也没有办法进入要塞了。"
+        ],
+        "defeat": [
+          "巡逻队的人比你想的多。西德在你身边战斗，可是士兵们把他挤开了。一枪打中了你的后背。巡逻队长用枪刃的柄把你打倒。你倒在摩杜纳紫色的草地上。",
+          "巡逻队长用靴子把你翻过来。他看见了你偷来的帝国军装。“看看这个，”他说，“她穿着我们的军装。”他叫士兵们排成一排。“我们按规矩来，”他说，“给军装丢脸的兵，要撤销军衔。”他在你身边跪下。",
+          "他扯下你胸前的军衔章，扔进泥里。他念出一条罪名：“欺骗上级。”他扯下你左肩的肩章。“逃兵。”再扯下右肩的。“懦弱。”每一次，士兵们都齐声说：“有罪。”他把你外衣上的扣子一颗一颗割下来，丢在你身上。最后，他摘下你头上的军帽，夹在自己腋下。“现在你什么都不是了，”他说。士兵们走回要塞去了。西德被绑着，躺在你身边。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      64
+    ],
+    "note": "Slayer of four primals; Mor Dhona; imperial squad vs the stolen reaper Maggie; allies Cid, Wedge",
+    "text": {
+      "en": {
+        "title": "Testing the Claw",
+        "reason": "The soldiers tested the reaper's repaired claw on you, again and again",
+        "background": [
+          "You are an adventurer who has defeated four gods of the beast tribes. You and your friends stole a magitek reaper, an imperial war machine, in Mor Dhona. The engineers Cid and Wedge repaired it and named it Maggie. You take it for its first walk. An imperial squad comes out of the mist with orders to take the machine back or destroy it. Wedge stands in front of Maggie with his arms spread. If you lose, you lose the machine you need to free your friends."
+        ],
+        "defeat": [
+          "The imperial squad fires at Maggie from three sides. You jump down to protect Wedge. A soldier's blade cuts your leg, and another hits your head with his shield. You fall in front of the machine.",
+          "The squad leader climbs into Maggie's seat. He looks at the controls Cid changed. “Let us see if their repairs work,” he says. He moves a lever. Maggie's big metal claw comes down and closes around your waist. It lifts you off the ground. Wedge shouts at him to stop.",
+          "The leader opens the claw, and you fall. He closes it on you again and lifts you. He tries it tighter, then looser. He tries lifting you high and putting you down slowly. He tries turning the claw so that you hang upside down. Each time, he calls out what works and what does not, and a soldier writes it down. “The left joint sticks,” he says, and tries it again on you. When he is done, he drops you in the mud. “Good work, little engineer,” he tells Wedge. Then he walks Maggie back toward the fortress."
+        ]
+      },
+      "ja": {
+        "title": "爪の試験",
+        "reason": "兵士たちは修理されたリーパーの爪を、あなたで何度も試した",
+        "background": [
+          "あなたは蛮族の神を四柱倒した冒険者だ。あなたと仲間たちは、モードゥナで帝国の兵器、魔導リーパーを盗んだ。技師のシドとウェッジがそれを修理し、マギーと名づけた。あなたはマギーを初めて歩かせに出る。そこへ霧の中から帝国の一隊が現れる。命令は、機械を取り戻すか、壊すかだ。ウェッジが両腕を広げてマギーの前に立つ。負ければ、仲間を助けるのに必要な機械を失う。"
+        ],
+        "defeat": [
+          "帝国の小隊が三方からマギーを撃つ。あなたはウェッジを守るために飛び降りる。兵士の刃があなたの足を斬り、別の兵士が盾であなたの頭を打つ。あなたは機械の前に倒れる。",
+          "小隊長がマギーの座席に乗りこむ。彼はシドが手を加えた操縦装置を眺める。「連中の修理がちゃんと効いているか見てやろう」。彼はレバーを動かす。マギーの大きな鉄の爪が下りてきて、あなたの腰をつかむ。爪はあなたを地面から持ち上げる。ウェッジがやめろと叫ぶ。",
+          "隊長が爪を開くと、あなたは落ちる。彼はまた爪であなたをつかみ、持ち上げる。強くつかんだり、ゆるめたりして試す。高く持ち上げてから、ゆっくり下ろしてみる。爪を回して、あなたを逆さにぶら下げてみる。そのたびに、どこがうまく動き、どこが動かないかを声に出し、兵士の一人がそれを書きとめる。「左の関節が引っかかる」と言って、彼はまたあなたで試す。終わると、彼はあなたを泥の中に落とす。「いい仕事だ、ちびの技師」と彼はウェッジに言う。それから彼はマギーを要塞の方へ歩かせていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Klaue getestet",
+        "reason": "Die Soldaten testeten die reparierte Klaue der Maschine immer wieder an dir",
+        "background": [
+          "Du bist eine Abenteurerin, die vier Götter der Stämme besiegt hat. Du und deine Freunde habt in Mor Dhona einen Magitek-Schnitter gestohlen, eine kaiserliche Kriegsmaschine. Die Ingenieure Cid und Wedge haben ihn repariert und Maggie genannt. Du nimmst ihn auf seinen ersten Spaziergang mit. Ein kaiserlicher Trupp kommt aus dem Nebel. Sein Befehl: die Maschine zurückholen oder zerstören. Wedge stellt sich mit ausgebreiteten Armen vor Maggie. Wenn du verlierst, verlierst du die Maschine, die du brauchst, um deine Freunde zu befreien."
+        ],
+        "defeat": [
+          "Der kaiserliche Trupp feuert von drei Seiten auf Maggie. Du springst hinunter, um Wedge zu schützen. Die Klinge eines Soldaten schneidet dein Bein, und ein anderer trifft deinen Kopf mit dem Schild. Du fällst vor der Maschine zu Boden.",
+          "Der Truppführer klettert auf Maggies Sitz. Er sieht sich die Hebel an, die Cid umgebaut hat. „Mal sehen, ob ihre Reparatur funktioniert“, sagt er. Er bewegt einen Hebel. Maggies große Metallklaue senkt sich und schließt sich um deine Hüfte. Sie hebt dich vom Boden hoch. Wedge schreit, er soll aufhören.",
+          "Der Führer öffnet die Klaue, und du fällst. Er schließt sie wieder um dich und hebt dich hoch. Er versucht es fester, dann lockerer. Er hebt dich hoch und setzt dich langsam ab. Er dreht die Klaue, sodass du kopfüber hängst. Jedes Mal ruft er, was funktioniert und was nicht, und ein Soldat schreibt es auf. „Das linke Gelenk klemmt“, sagt er und probiert es noch einmal an dir. Als er fertig ist, lässt er dich in den Schlamm fallen. „Gute Arbeit, kleiner Techniker“, sagt er zu Wedge. Dann lässt er Maggie zur Festung zurücklaufen."
+        ]
+      },
+      "fr": {
+        "title": "L’essai de la pince",
+        "reason": "Les soldats ont essayé sur vous la pince réparée, encore et encore",
+        "background": [
+          "Vous êtes une aventurière qui a vaincu quatre dieux des tribus. Avec vos amis, vous avez volé une faucheuse magitek, une machine de guerre impériale, à Mor Dhona. Les ingénieurs Cid et Wedge l'ont réparée et l'ont appelée Maggie. Vous l'emmenez pour sa première promenade. Une escouade impériale sort de la brume avec l'ordre de reprendre la machine ou de la détruire. Wedge se met devant Maggie, les bras écartés. Si vous perdez, vous perdrez la machine dont vous avez besoin pour libérer vos amis."
+        ],
+        "defeat": [
+          "L’escouade impériale tire sur Maggie de trois côtés. Vous sautez à terre pour protéger Wedge. La lame d’un soldat vous entaille la jambe, et un autre vous frappe la tête avec son bouclier. Vous tombez devant la machine.",
+          "Le chef d’escouade monte sur le siège de Maggie. Il regarde les commandes que Cid a modifiées. « Voyons si leurs réparations marchent », dit-il. Il pousse un levier. La grosse pince de métal de Maggie descend et se referme autour de votre taille. Elle vous soulève du sol. Wedge lui crie d’arrêter.",
+          "Le chef ouvre la pince, et vous tombez. Il la referme sur vous et vous soulève encore. Il essaie plus serré, puis moins serré. Il essaie de vous lever très haut et de vous reposer lentement. Il essaie de tourner la pince pour que vous pendiez la tête en bas. Chaque fois, il dit à voix haute ce qui marche et ce qui ne marche pas, et un soldat le note. « L’articulation gauche coince », dit-il, et il essaie encore sur vous. Quand il a fini, il vous laisse tomber dans la boue. « Beau travail, petit mécanicien », dit-il à Wedge. Puis il fait marcher Maggie vers la forteresse."
+        ]
+      },
+      "zh": {
+        "title": "试验铁爪",
+        "reason": "士兵们用修好的魔导死神铁爪在你身上一遍遍试验",
+        "background": [
+          "你是打倒过四位蛮神的冒险者。你和伙伴们在摩杜纳偷来了一台帝国的战争机器魔导死神。技师西德和魏吉把它修好，给它起名叫玛吉。你带它出去第一次走路。一队帝国兵从雾里走了出来，他们的命令是把机器夺回去，或者把它毁掉。魏吉张开双臂挡在玛吉前面。你要是输了，就会失去救伙伴必需的这台机器。"
+        ],
+        "defeat": [
+          "帝国小队从三个方向朝玛吉开火。你跳下来保护魏吉。一个士兵的刀划破了你的腿，另一个用盾牌砸中你的头。你倒在机器前面。",
+          "小队长爬上玛吉的座位，看了看西德改过的操纵杆。“看看他们修得怎么样，”他说。他拉动一根操纵杆。玛吉巨大的铁爪落下来，夹住了你的腰，把你从地上提了起来。魏吉大喊着叫他住手。",
+          "队长松开铁爪，你掉了下去。他又用铁爪夹住你，提起来。他试着夹紧一点，又松一点。他试着把你举得高高的，再慢慢放下。他试着转动铁爪，让你倒挂着。每试一次，他就大声说哪里好用，哪里不好用，一个士兵把它记下来。“左边的关节卡住了，”他说，又在你身上试了一次。试完以后，他把你丢进泥里。“干得好，小技师，”他对魏吉说。然后他开着玛吉朝要塞走回去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      65
+    ],
+    "note": "Slayer of four primals; inside Castrum Centri, Mor Dhona; imperial decurion, eques, signifer; allies Biggs, Wedge, Urianger",
+    "text": {
+      "en": {
+        "title": "The Salute",
+        "reason": "The imperial soldiers lined up and saluted you as you lay beaten",
+        "background": [
+          "You are an adventurer who has defeated four gods of the beast tribes. Wearing an imperial helmet and robe, you walked into an imperial fortress in Mor Dhona. The soldiers saluted you and did not look at your face. You found your friends, the Scions, locked in a tower. You took off the helmet so that they would know you. Now the alarm sounds. Biggs, Wedge and Urianger fight beside you. A decurion and his soldiers come down the corridor. If you lose, your friends stay prisoners."
+        ],
+        "defeat": [
+          "The decurion's soldiers come down the corridor in a tight line. Biggs and Wedge are pushed back. Urianger's spell holds two of them, but the decurion reaches you. His sword knocks yours aside, and his shield slams you into the wall. You fall on the stone floor.",
+          "The decurion looks down at you. He sees the imperial robe. “Ah,” he says. “The officer my men saluted at the gate.” He picks up your imperial helmet from the floor and puts it back on your head, crooked. “An officer must be saluted,” he says, and calls his men into a line.",
+          "One by one, the soldiers step up to you. Each one stands straight, clicks his heels and salutes. “Sir,” each one says. Then he steps back and the next one comes. When your head rolls to one side, the decurion straightens the helmet so they can salute properly. The Scions watch through the bars of the tower. The last soldier salutes, and the decurion salutes too. “Dismissed,” he says. Then he takes the helmet off you and throws it down the corridor. The soldiers lock the Scions back in their cells."
+        ]
+      },
+      "ja": {
+        "title": "敬礼",
+        "reason": "帝国兵たちは一列に並び、倒れたあなたにふざけて敬礼した",
+        "background": [
+          "あなたは蛮族の神を四柱倒した冒険者だ。帝国の兜とローブを身につけ、あなたはモードゥナにある帝国の砦に入りこんだ。兵士たちはあなたに敬礼し、顔を見ようともしなかった。あなたは塔に閉じこめられた仲間たち、暁の血盟を見つけた。仲間にわかるように、あなたは兜を脱いだ。今、警報が鳴り響いている。ビッグス、ウェッジ、ウリエンジェがあなたの横で戦う。廊下の向こうから、デクリオンと兵士たちがやって来る。負ければ、仲間たちは捕らわれたままだ。"
+        ],
+        "defeat": [
+          "十人隊長の兵士たちが、すき間なく並んで廊下を進んでくる。ビッグスとウェッジが押し返される。ウリエンジェの魔法が二人を止めるが、十人隊長があなたのもとにたどり着く。彼の剣があなたの剣を払いのけ、盾があなたを壁に叩きつける。あなたは石の床に倒れる。",
+          "十人隊長があなたを見下ろす。彼は帝国のローブに目をとめる。「ほう。門で部下が敬礼した士官殿か」。彼は床からあなたの帝国の兜を拾い、あなたの頭にななめにかぶせる。「士官には敬礼せねばならん」と言って、部下たちを一列に並ばせる。",
+          "兵士たちが一人ずつあなたの前に出る。それぞれ背筋を伸ばし、かかとを鳴らして敬礼する。「上官殿」と一人ずつ言う。そして下がり、次の者が来る。あなたの頭が横に転がると、十人隊長は兜をまっすぐに直し、兵士たちがきちんと敬礼できるようにする。暁の仲間たちは塔の格子ごしにそれを見ている。最後の兵士が敬礼し、十人隊長も敬礼する。「解散」と彼は言う。それから兜をあなたから取り、廊下の先へ投げる。兵士たちは暁の仲間たちを牢に閉じこめなおす。"
+        ]
+      },
+      "de": {
+        "title": "Der Salut",
+        "reason": "Die kaiserlichen Soldaten stellten sich auf und salutierten vor dir",
+        "background": [
+          "Du bist eine Abenteurerin, die vier Götter der Stämme besiegt hat. Mit einem kaiserlichen Helm und Gewand bist du in eine kaiserliche Festung in Mor Dhona gegangen. Die Soldaten haben dir salutiert und dir nicht ins Gesicht gesehen. Du hast deine Freunde, die Sonnenwind-Leute, in einem Turm eingesperrt gefunden. Du hast den Helm abgenommen, damit sie dich erkennen. Jetzt geht der Alarm los. Biggs, Wedge und Urianger kämpfen neben dir. Ein Decurio und seine Soldaten kommen den Gang entlang. Wenn du verlierst, bleiben deine Freunde gefangen."
+        ],
+        "defeat": [
+          "Die Soldaten des Decurio kommen in einer dichten Reihe den Gang herunter. Biggs und Wedge werden zurückgedrängt. Uriangers Zauber hält zwei von ihnen fest, aber der Decurio erreicht dich. Sein Schwert schlägt deines zur Seite, und sein Schild schmettert dich gegen die Wand. Du fällst auf den Steinboden.",
+          "Der Decurio sieht auf dich herab. Er sieht die kaiserliche Robe. „Ah“, sagt er. „Der Offizier, vor dem meine Männer am Tor salutiert haben.“ Er hebt deinen kaiserlichen Helm vom Boden auf und setzt ihn dir schief auf den Kopf. „Vor einem Offizier wird salutiert“, sagt er und ruft seine Männer in eine Reihe.",
+          "Einer nach dem anderen treten die Soldaten vor dich. Jeder steht gerade, schlägt die Hacken zusammen und salutiert. „Herr Offizier“, sagt jeder. Dann tritt er zurück, und der nächste kommt. Wenn dein Kopf zur Seite rollt, rückt der Decurio den Helm gerade, damit sie richtig salutieren können. Die Mitglieder der Sonnenwind-Gesellschaft sehen durch die Gitter des Turms zu. Der letzte Soldat salutiert, und auch der Decurio salutiert. „Wegtreten“, sagt er. Dann nimmt er dir den Helm ab und wirft ihn den Gang hinunter. Die Soldaten sperren die Gefangenen wieder in ihre Zellen."
+        ]
+      },
+      "fr": {
+        "title": "Le salut",
+        "reason": "Les soldats impériaux se sont alignés pour vous saluer, à terre",
+        "background": [
+          "Vous êtes une aventurière qui a vaincu quatre dieux des tribus. Avec un casque et une robe impériaux, vous êtes entrée dans une forteresse impériale de Mor Dhona. Les soldats vous ont saluée sans regarder votre visage. Vous avez trouvé vos amis, les Héritiers, enfermés dans une tour. Vous avez enlevé le casque pour qu'ils vous reconnaissent. Maintenant, l'alarme sonne. Biggs, Wedge et Urianger se battent à vos côtés. Un décurion et ses soldats arrivent par le couloir. Si vous perdez, vos amis resteront prisonniers."
+        ],
+        "defeat": [
+          "Les soldats du décurion descendent le couloir en rang serré. Biggs et Wedge sont repoussés. Le sort d’Urianger en retient deux, mais le décurion arrive jusqu’à vous. Son épée écarte la vôtre, et son bouclier vous projette contre le mur. Vous tombez sur le sol de pierre.",
+          "Le décurion vous regarde de haut. Il voit la robe impériale. « Ah, dit-il. L’officier que mes hommes ont salué à la porte. » Il ramasse votre casque impérial sur le sol et vous le remet sur la tête, de travers. « On salue un officier », dit-il, et il met ses hommes en ligne.",
+          "Un par un, les soldats s’avancent vers vous. Chacun se tient droit, claque des talons et salue. « Mon officier », dit chacun. Puis il recule, et le suivant arrive. Quand votre tête roule sur le côté, le décurion redresse le casque pour qu’ils puissent saluer correctement. Les Héritiers regardent à travers les barreaux de la tour. Le dernier soldat salue, et le décurion salue aussi. « Rompez », dit-il. Puis il vous retire le casque et le lance au bout du couloir. Les soldats enferment de nouveau les Héritiers dans leurs cellules."
+        ]
+      },
+      "zh": {
+        "title": "敬礼",
+        "reason": "帝国士兵排成一排，向倒在地上的你敬礼",
+        "background": [
+          "你是打倒过四位蛮神的冒险者。你戴着帝国的头盔，穿着帝国的长袍，走进了摩杜纳的一座帝国要塞。士兵们向你敬礼，没有人看你的脸。你在一座塔里找到了被关着的伙伴们，拂晓血盟的成员。为了让他们认出你，你摘下了头盔。现在警报响了。比格斯、魏吉和于里昂热在你身边战斗。一个十夫长带着士兵从走廊那头冲过来。你要是输了，伙伴们就还得被关着。"
+        ],
+        "defeat": [
+          "十夫长的士兵排成密密的一排，从走廊那头压过来。比格斯和魏吉被逼退了。于里昂热的魔法定住了两个人，可十夫长还是冲到了你面前。他的剑拨开你的剑，盾牌把你撞到墙上。你倒在石头地板上。",
+          "十夫长低头看着你，看见了那件帝国长袍。“啊，”他说，“原来是我的部下在门口敬过礼的那位长官。”他从地上捡起你的帝国头盔，歪歪地戴回你头上。“长官是要敬礼的，”他说，叫部下们排成一排。",
+          "士兵们一个接一个走到你面前。每个人都站得笔直，靴跟一碰，敬一个礼。“长官，”每个人都这样说。然后他退回去，下一个走上来。你的头歪向一边，十夫长就把头盔扶正，好让他们敬礼敬得标准。拂晓的伙伴们隔着塔里的铁栏杆看着。最后一个士兵敬完礼，十夫长也敬了一个礼。“解散，”他说。然后他摘下你的头盔，扔到走廊那头。士兵们把拂晓的伙伴们重新锁回牢房。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      89
+    ],
+    "note": "Warrior of Light after the Ultima Weapon; field east of Revenant's Toll, Mor Dhona; friendly match with Hoary Boulder and Coultenet; Doman children watch",
+    "text": {
+      "en": {
+        "title": "The Lesson",
+        "reason": "Hoary Boulder used you as a dummy to show the children where to strike",
+        "background": [
+          "You are the Warrior of Light, the hero who destroyed the Empire's great weapon. Letters of thanks come from all over Eorzea. At a town in Mor Dhona, some refugee children from far-off Doma want a lesson from a real hero. Hoary Boulder, a big man who trains them every morning, offers a friendly match against you so that they can watch and learn. He has always wanted to test himself against you. His friend Coultenet joins him. If you lose, the children will see their hero beaten."
+        ],
+        "defeat": [
+          "Hoary Boulder is big and slow, but he never stops. Coultenet's quick attacks keep you busy. You block one of Hoary's punches, and the next one lands in your stomach. You sit down hard on the grass. The children cheer. You try to get up, and your legs give way.",
+          "Hoary Boulder kneels beside you. “Good,” he says. “Now, children, come here. This is the best time to learn.” The Doman children run over and sit in a circle around you. He takes your arm and lifts it. “When a fighter's arm is up like this,” he says, “strike here, under it.” He taps your ribs.",
+          "He goes on. He shows them where to hit a knee, where to push a shoulder, how to trip a fighter who stands like you did. He calls each child up to try it on you, gently. A little boy pokes your side with a stick. A girl pulls your foot to see how you fall. Coultenet points out every mistake you made in the fight, and the children nod. When the lesson ends, they thank you politely and bow, and run home to tell everyone how their hero was beaten."
+        ]
+      },
+      "ja": {
+        "title": "授業",
+        "reason": "ホーリー・ボルダーはあなたを人形がわりにして、子どもたちに急所を教えた",
+        "background": [
+          "あなたは光の戦士。帝国の巨大兵器を倒した英雄だ。エオルゼア中から感謝の手紙が届いている。モードゥナの町で、遠いドマから逃れてきた子供たちが、本物の英雄に稽古をつけてほしいと言う。毎朝子供たちを鍛えている大柄な男ホーリー・ボルダーが、子供たちが見て学べるように、あなたとの手合わせを申し出る。彼はずっと、あなたと腕比べをしてみたかったのだ。友人のクルトゥネも加わる。負ければ、子供たちは自分たちの英雄が負けるところを見る。"
+        ],
+        "defeat": [
+          "ホーリー・ボルダーは大きくて動きは遅いが、決して止まらない。クルトゥネのすばやい攻撃に、あなたは手いっぱいになる。ホーリーのこぶしを一つ受け止めるが、次のこぶしが腹に入る。あなたは草の上にどさりと座りこむ。子どもたちが歓声を上げる。立とうとするが、足に力が入らない。",
+          "ホーリー・ボルダーがあなたの横にひざをつく。「よし。さあ、みんな、こっちへおいで。今がいちばん学べるときだ」。ドマの子どもたちが駆けよってきて、あなたを囲んで輪になって座る。彼はあなたの腕を取って持ち上げる。「戦う者の腕がこう上がっていたら、ここ、腕の下を打つんだ」。彼はあなたのあばらを軽くたたく。",
+          "彼は続ける。ひざのどこを打つか、肩のどこを押すか、さっきのあなたのように立っている相手をどうやって転ばせるかを見せる。子どもたちを一人ずつ呼んで、あなたの体で、やさしく試させる。小さな男の子が棒であなたの脇腹をつつく。女の子があなたの足を引っぱって、どう倒れるかを見る。クルトゥネは、あなたが試合でした失敗を一つ残らず指摘し、子どもたちはうなずく。授業が終わると、子どもたちは礼儀正しくお礼を言っておじぎをし、英雄がどうやって負けたかをみんなに話すために家へ走っていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Lektion",
+        "reason": "Hoary Boulder zeigte den Kindern an dir, wohin man schlägt",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin, die die große Waffe des Kaiserreichs zerstört hat. Aus ganz Eorzea kommen Dankesbriefe. In einer Stadt in Mor Dhona wollen ein paar Flüchtlingskinder aus dem fernen Doma eine Lektion von einer echten Heldin. Hoary Boulder, ein großer Mann, der sie jeden Morgen trainiert, schlägt einen freundschaftlichen Kampf gegen dich vor, damit sie zusehen und lernen. Er wollte sich schon immer mit dir messen. Sein Freund Coultenet macht mit. Wenn du verlierst, sehen die Kinder ihre Heldin verlieren."
+        ],
+        "defeat": [
+          "Hoary Boulder ist groß und langsam, aber er hört nie auf. Coultenets schnelle Angriffe halten dich beschäftigt. Einen von Hoarys Schlägen blockst du, der nächste landet in deinem Magen. Du setzt dich hart ins Gras. Die Kinder jubeln. Du versuchst aufzustehen, und deine Beine knicken ein.",
+          "Hoary Boulder kniet sich neben dich. „Gut“, sagt er. „Jetzt, Kinder, kommt her. Jetzt lernt man am besten.“ Die Kinder aus Doma rennen herbei und setzen sich im Kreis um dich. Er nimmt deinen Arm und hebt ihn hoch. „Wenn der Arm eines Kämpfers so oben ist“, sagt er, „schlagt hierhin, darunter.“ Er tippt auf deine Rippen.",
+          "Er macht weiter. Er zeigt ihnen, wo man ein Knie trifft, wo man eine Schulter stößt und wie man jemanden zu Fall bringt, der so steht wie du vorhin. Er ruft jedes Kind nach vorn, damit es das vorsichtig an dir ausprobiert. Ein kleiner Junge stupst dich mit einem Stock in die Seite. Ein Mädchen zieht an deinem Fuß, um zu sehen, wie du fällst. Coultenet zählt jeden Fehler auf, den du im Kampf gemacht hast, und die Kinder nicken. Am Ende der Lektion bedanken sie sich höflich, verbeugen sich und rennen nach Hause, um allen zu erzählen, wie ihre Heldin besiegt wurde."
+        ]
+      },
+      "fr": {
+        "title": "La leçon",
+        "reason": "Hoary Boulder s’est servi de vous pour montrer aux enfants où frapper",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne qui a détruit la grande arme de l'Empire. Des lettres de remerciement arrivent de toute l'Éorzéa. Dans une ville de Mor Dhona, des enfants réfugiés venus de la lointaine Doma veulent une leçon d'une vraie héroïne. Hoary Boulder, un grand gaillard qui les entraîne tous les matins, propose un combat amical contre vous, pour qu'ils regardent et apprennent. Il a toujours voulu se mesurer à vous. Son ami Coultenet se joint à lui. Si vous perdez, les enfants verront leur héroïne battue."
+        ],
+        "defeat": [
+          "Hoary Boulder est grand et lent, mais il ne s’arrête jamais. Les attaques rapides de Coultenet vous occupent. Vous bloquez un coup de poing de Hoary, et le suivant vous atteint au ventre. Vous tombez assise dans l’herbe. Les enfants applaudissent. Vous essayez de vous lever, et vos jambes cèdent.",
+          "Hoary Boulder s’agenouille près de vous. « Bien, dit-il. Maintenant, les enfants, venez ici. C’est le meilleur moment pour apprendre. » Les enfants de Doma accourent et s’assoient en cercle autour de vous. Il prend votre bras et le lève. « Quand le bras d’un combattant est levé comme ça, dit-il, frappez ici, en dessous. » Il tapote vos côtes.",
+          "Il continue. Il leur montre où frapper un genou, où pousser une épaule, comment faire tomber quelqu’un qui se tient comme vous tout à l’heure. Il appelle chaque enfant pour essayer sur vous, doucement. Un petit garçon vous pique le flanc avec un bâton. Une fille tire votre pied pour voir comment vous tombez. Coultenet montre chaque erreur que vous avez faite pendant le combat, et les enfants hochent la tête. À la fin de la leçon, ils vous remercient poliment, s’inclinent et rentrent en courant raconter à tout le monde comment leur héroïne a été battue."
+        ]
+      },
+      "zh": {
+        "title": "示范课",
+        "reason": "赫利·博尔达拿你当木人，教孩子们往哪里打",
+        "background": [
+          "你是光之战士，摧毁了帝国巨大兵器的英雄。感谢信从艾欧泽亚各地寄来。摩杜纳的一个小镇上，几个从遥远的多玛逃难来的孩子，想让真正的英雄给他们上一课。每天早上训练他们的大个子赫利·博尔达提出和你友好切磋一场，让孩子们看着学。他一直想和你比试一下。他的朋友库尔特内也一起上场。你要是输了，孩子们就会看见他们的英雄被打败。"
+        ],
+        "defeat": [
+          "赫利·博尔达个子大，动作慢，可是从不停手。库尔特内的快攻让你应接不暇。你挡住了赫利的一拳，下一拳打进了你的肚子。你一屁股坐在草地上。孩子们欢呼起来。你想站起来，腿却软了。",
+          "赫利·博尔达在你身边跪下。“好，”他说，“孩子们，过来。现在是学东西最好的时候。”多玛的孩子们跑过来，围着你坐成一圈。他抓起你的胳膊举起来。“对手的胳膊像这样举着的时候，”他说，“就打这里，胳膊底下。”他轻轻敲了敲你的肋骨。",
+          "他接着讲。他教孩子们膝盖该打哪里，肩膀该推哪里，像你刚才那样站着的人该怎么绊倒。他叫孩子们一个一个上来，在你身上轻轻试。一个小男孩用木棍戳你的腰。一个小女孩拉你的脚，看你怎么倒。库尔特内把你在比赛里犯的每一个错都指了出来，孩子们一边听一边点头。课上完了，孩子们很有礼貌地向你道谢、鞠躬，然后跑回家，告诉大家他们的英雄是怎么被打败的。"
+        ]
+      }
+    }
+  }
+]

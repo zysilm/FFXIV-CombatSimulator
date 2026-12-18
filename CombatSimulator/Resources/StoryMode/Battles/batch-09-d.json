@@ -1,0 +1,236 @@
+[
+  {
+    "battles": [
+      2147579261
+    ],
+    "note": "The Orbonne Monastery - Mustadio Bunansa, machinist, first of the dead Zodiac Braves who guard the way to Ultima",
+    "text": {
+      "en": {
+        "background": [
+          "Fran of Lente's Tears does not like it here, and she was born in this jungle. The last time she stood before the ruins of Orbonne there was nothing in them but silence. Now harpies nest in the trees her sisters are sworn to keep clean, a mist that is no mist creeps out between the roots, and somewhere below, young Ramza Lexentale is in the hands of a being that calls itself a god.",
+          "The first hall smells of machine oil. Tools hang neatly on the walls of a workshop that cannot have been used for a thousand years, yet the lathe is still turning. A man with a gun steps out from behind it, wiping his fingers on a rag, and he looks young, and tired, and friendly. He was one of those who went down with Ramza Beoulve to seal the High Seraph in, and he has stayed at his post ever since. He introduces himself politely. Mustadio Bunansa. No one gets past him who cannot survive what lies behind him."
+        ],
+        "defeat": [
+          "He is very fair about it. A light runs over you, and he calls out where you are open: left side, right side, back. You have time to turn. You turn the wrong way. “Pity,” says Mustadio, and he means it, and the shot takes you off your feet. He shoots the weapon from your hand, then the second one from your belt, then, after some thought, your hat.",
+          "His machines come to clean the floor. They are good, conscientious machines, and he has taught them never to waste anything. They unscrew your buckles and drop them into a box marked M4. They roll up your straps. Your breastplate becomes a drip tray. When there is nothing left on you that could be used again, they confer, beeping, and one of them fetches a label from a drawer and ties it to your toe cap. SCRAP, it says. UNSUITABLE FOR REPAIR.",
+          "He carries you outside himself, over his shoulder, and sits you on the steps against the gate, where there are others already. He has put a hat on you again. It isn't yours. “They always send someone,” he explains to Fran, who holds an arrow on him the whole time. “I keep hoping for a better one. You understand, if I let this one through, it would only have died farther down, and *she* would have had a use for it.”",
+          "Fran waits for a better one too, as long as she can. She sends word to Ishgard, to Doma, to Limsa, and the answers are kind. But the mist grows thicker, and the hands of the workshop clock, which have stood still for a millennium, begin to move. Somewhere below somebody is singing with the voice of a sixteen-year-old boy. Mustadio hears it, sits down at his lathe, and loads his gun with the last cartridge he has left."
+        ],
+        "title": "Unsuitable for Repair",
+        "reason": "Mustadio shot you, and his machines stripped you for parts"
+      },
+      "ja": {
+        "background": [
+          "レンテの涙のフランは、この場所を好まない。この密林で生まれた身でありながら、だ。前にオーボンヌの遺跡の前に立ったとき、中にあったのは静寂だけだった。いまは、姉妹たちが清らかに保つと誓った木々にハーピーが巣をかけ、霧とも言えぬ霧が根の間から這い出してくる。そして地の底では、若いラムザ・レクセンテールが、神を名乗るものの手の内にある。",
+          "最初の広間には、機械油の匂いがした。千年は使われていないはずの工房の壁に、工具が整然と掛かっている。それでいて旋盤は回っていた。銃を提げた男が、ぼろ布で指を拭きながら陰から出てくる。若く、疲れていて、人がよさそうだった。ラムザ・ベオルブとともに降り、聖天使を封じた者の一人。それからずっと、この持ち場を離れていない。男は丁寧に名乗った。機工士ムスタディオ。この奥にいるものに勝てない者は、誰ひとり通すわけにいかないのだ、と。"
+        ],
+        "defeat": [
+          "やり口は、実に公平だった。光があなたの上を走り、隙のある場所を声に出して教えてくれる。左だ、右だ、背中だ。向きを変える時間はあった。あなたは逆を向いた。「惜しいな」とムスタディオは言った。本心からそう言った。そして、あなたは吹き飛んだ。銃弾は手の武器を弾き、腰の予備を弾き、少し考えてから、帽子も弾いた。",
+          "床の掃除には機械たちが来た。働き者のいい機械で、物を粗末にするなと教え込まれている。留め金を外しては「ム-四」と書いた箱に落とし、革帯はくるくると巻いた。胸当ては油の受け皿になった。もう使い回せるものがなくなると、額を寄せて電子音で相談し、一台が引き出しから札を取ってきて、あなたの爪先に結んだ。「廃材。修理不適」とある。",
+          "外へは、彼自身が担いで運んだ。門の前の石段に座らせる。先客が何人もいた。帽子をかぶせ直してくれたが、あなたの帽子ではない。「いつも誰かが寄越されてくるんだ」。片時も矢先を逸らさないフランに、彼は説明した。「次こそは、と思うんだけどな。わかってくれ。通したところで、もっと下で死ぬだけだ。そうなれば、あいつに使われちまう」",
+          "フランも、次の誰かを待てるだけ待った。イシュガルドへ、ドマへ、リムサ・ロミンサへ使いを出し、丁重な返事を受け取った。霧は濃くなっていく。千年止まっていた工房の時計の針が動きだす。ずっと下のほうで、十六歳の少年の声をした誰かが歌っている。ムスタディオはそれを聴くと旋盤の前に腰を下ろし、残った最後の一発を銃に込めた。"
+        ],
+        "title": "修理不適",
+        "reason": "ムスタディオに撃ち抜かれ、機械たちに部品取りされて札を付けられた"
+      },
+      "de": {
+        "background": [
+          "Fran von Lentes Träne ist nicht gern hier, und dabei wurde sie in diesem Dschungel geboren. Als sie zuletzt vor den Ruinen von Orbonne stand, war darin nichts als Stille. Jetzt nisten Harpyien in den Bäumen, die ihre Schwestern rein zu halten geschworen haben, ein Nebel, der kein Nebel ist, kriecht zwischen den Wurzeln hervor, und irgendwo dort unten ist der junge Ramza Lexentale in der Gewalt eines Wesens, das sich Gott nennt.",
+          "Im ersten Saal riecht es nach Maschinenöl. An den Wänden einer Werkstatt, die seit tausend Jahren niemand benutzt haben kann, hängen säuberlich die Werkzeuge, und doch dreht sich die Drehbank. Dahinter tritt ein Mann mit einer Schusswaffe hervor, wischt sich die Finger an einem Tuch ab und sieht jung aus, müde und freundlich. Er gehört zu denen, die mit Ramza Beoulve hinabstiegen, um den Cherub einzuschließen, und hat seinen Posten seither nicht verlassen. Er stellt sich höflich vor. Mustadio Bunansa. An ihm kommt niemand vorbei, der nicht überleben kann, was hinter ihm liegt."
+        ],
+        "defeat": [
+          "Er ist dabei sehr anständig. Ein Licht läuft über dich, und er ruft dir zu, wo du offen bist: links, rechts, hinten. Du hast Zeit, dich zu drehen. Du drehst dich falsch herum. „Schade“, sagt Mustadio und meint es so, und der Schuss holt dich von den Füßen. Er schießt dir die Waffe aus der Hand, dann die zweite vom Gürtel, dann, nach kurzem Überlegen, den Hut vom Kopf.",
+          "Zum Saubermachen kommen seine Maschinen. Es sind brave, gewissenhafte Maschinen, und er hat ihnen beigebracht, nie etwas zu verschwenden. Sie schrauben deine Schnallen ab und werfen sie in einen Kasten mit der Aufschrift M4. Sie rollen deine Riemen auf. Deine Brustplatte wird eine Ölwanne. Als an dir nichts mehr ist, das man wiederverwenden könnte, beraten sie sich piepsend, und eine holt ein Schildchen aus der Schublade und bindet es dir an die Stiefelspitze. SCHROTT, steht darauf. NICHT REPARATURFÄHIG.",
+          "Hinaus trägt er dich selbst, über der Schulter, und setzt dich auf die Stufen vor dem Tor, wo schon andere sitzen. Er hat dir wieder einen Hut aufgesetzt. Es ist nicht deiner. „Sie schicken immer jemanden“, erklärt er Fran, deren Pfeil die ganze Zeit auf ihn zeigt. „Und ich hoffe immer auf jemand Besseren. Versteh doch: Ließe ich so eine Gestalt durch, dann stürbe sie bloß weiter unten, und dann hätte *sie* Verwendung dafür.“",
+          "Auch Fran wartet auf jemand Besseren, solange sie kann. Sie schickt nach Ishgard, nach Doma, nach Limsa Lominsa und bekommt freundliche Antworten. Doch der Nebel wird dichter, und die Zeiger der Werkstattuhr, die ein Jahrtausend stillstanden, setzen sich in Bewegung. Tief unten singt jemand mit der Stimme eines sechzehnjährigen Jungen. Mustadio hört es, setzt sich an seine Drehbank und lädt die Waffe mit der letzten Patrone, die er noch hat."
+        ],
+        "title": "Nicht reparaturfähig",
+        "reason": "Mustadio erschoss dich, und seine Maschinen nahmen dich als Ersatzteillager"
+      },
+      "fr": {
+        "background": [
+          "Fran, des Larmes de Lenté, n'aime pas cet endroit, elle qui est pourtant née dans cette jungle. La dernière fois qu'elle s'est tenue devant les ruines d'Orbonne, il n'y avait là que du silence. Aujourd'hui, des harpies nichent dans les arbres que ses sœurs ont juré de garder purs, une brume qui n'en est pas une rampe entre les racines, et quelque part en dessous, le jeune Ramza Lexentale est aux mains d'un être qui se dit dieu.",
+          "La première salle sent l'huile de machine. Aux murs d'un atelier qui n'a pas pu servir depuis mille ans, les outils sont accrochés en bon ordre, et pourtant le tour tourne. Un homme armé d'un fusil en surgit, s'essuyant les doigts dans un chiffon. Il a l'air jeune, las et aimable. Il fut de ceux qui descendirent avec Ramza Beoulve pour enfermer la Grande Séraphine, et n'a plus quitté son poste depuis. Il se présente poliment. Mustadio Bunansa. Nul ne passera, s'il ne peut survivre à ce qui se trouve derrière lui."
+        ],
+        "defeat": [
+          "Il se montre très loyal. Une lumière court sur vous, et il annonce à voix haute où votre garde est ouverte : à gauche, à droite, dans le dos. Vous avez le temps de vous tourner. Vous vous tournez du mauvais côté. « Dommage », dit Mustadio, et il le pense, et la balle vous fauche. Il fait sauter l'arme de votre main, puis celle de rechange à votre ceinture, puis, après réflexion, votre chapeau.",
+          "Ses machines viennent nettoyer. Ce sont de bonnes machines, consciencieuses, à qui il a appris à ne rien gaspiller. Elles dévissent vos boucles et les laissent tomber dans une boîte marquée M4. Elles enroulent vos sangles. Votre plastron devient un bac à huile. Quand il ne reste plus sur vous rien de réutilisable, elles se concertent à petits bips, et l'une d'elles va prendre une étiquette dans un tiroir pour la nouer au bout de votre botte. REBUT, lit-on. IRRÉPARABLE.",
+          "C'est lui qui vous porte dehors, sur l'épaule, et vous assoit sur les marches, contre la porte, où il y a déjà du monde. Il vous a remis un chapeau. Ce n'est pas le vôtre. « Ils envoient toujours quelqu'un, explique-t-il à Fran, qui n'a pas cessé de le tenir en joue. Et moi, j'espère toujours mieux. Comprenez bien : ici ou plus bas, c'était la mort de toute façon, et plus bas, *elle* en aurait fait usage. »",
+          "Fran aussi attend mieux, aussi longtemps qu'elle le peut. Elle écrit à Ishgard, à Doma, à Limsa Lominsa, et reçoit des réponses aimables. Mais la brume s'épaissit, et les aiguilles de l'horloge de l'atelier, arrêtées depuis un millénaire, se remettent à bouger. Tout en bas, quelqu'un chante avec la voix d'un garçon de seize ans. Mustadio l'entend, s'assoit à son tour et charge son fusil avec la dernière cartouche qui lui reste."
+        ],
+        "title": "Irréparable",
+        "reason": "Mustadio vous a abattu, et ses machines vous ont désossé pour les pièces"
+      },
+      "zh": {
+        "background": [
+          "“莲天之泪”的芙兰不喜欢这个地方，尽管她就生在这片密林里。上一次她站在瓯博讷的废墟前，里头除了寂静什么也没有。而现在，她的姐妹们发誓要保持洁净的树上住满了哈比鸟，一种似雾非雾的东西从树根之间爬出来，年轻的拉姆萨·雷克森提尔则在地底深处，落在一个自称为神的东西手里。",
+          "第一座大厅里有股机油味。这间作坊少说也有一千年没人用过，工具却整整齐齐挂在墙上，车床还在转。一个带枪的男人从车床后面走出来，拿破布擦着手指，看上去很年轻，很疲惫，人也很和气。当年跟着拉姆萨·贝奥尔甫下来封印圣天使的人里就有他，从那以后他再也没有离开过岗位。他客客气气地自报家门：机工士姆斯塔迪奥。凡是敌不过他身后那个东西的人，一个也别想从他这里过去。"
+        ],
+        "defeat": [
+          "他打得非常公道。一道光从你身上扫过，他把你的破绽大声报出来：左边，右边，后背。你来得及转身，却转反了方向。“可惜了。”姆斯塔迪奥说。他是真心觉得可惜。紧接着那一枪把你掀翻在地。他打飞了你手里的武器，又打飞了你腰间备用的那件，想了想，把你的帽子也打飞了。",
+          "来打扫地面的是他的机器。都是些勤恳本分的好机器，他教过它们，什么都不许浪费。它们拧下你的搭扣，丢进标着“四号”的盒子里，把你的皮带一条条卷好。你的胸甲成了接油盘。等你身上再没有一样能回收的东西，它们凑在一起哔哔地商量了一阵，其中一台从抽屉里取来一块牌子，系在你的靴尖上。上面写着：废料，无修理价值。",
+          "他亲自把你扛出去，放在大门前的台阶上靠好，那里已经坐着不少人了。他又给你戴上一顶帽子，不是你原来那顶。“他们总会派人来，”他向芙兰解释，而芙兰的箭头始终没有离开过他，“我也总盼着下一个能强一点。你要明白，我要是放这一位过去，无非是死在更底下，到那时候，她就用得上了。”",
+          "芙兰也在等下一个，能等多久就等多久。她派人去伊修加德，去多玛，去利姆萨·罗敏萨，收到的回信都很客气。可雾越来越浓，作坊里停了一千年的时钟，指针动了起来。底下很深的地方，有谁在用一个十六岁少年的嗓音唱歌。姆斯塔迪奥听见了，在车床边坐下，把仅剩的最后一颗子弹压进枪膛。"
+        ],
+        "title": "无修理价值",
+        "reason": "姆斯塔迪奥一枪放倒你，他的机器把你拆成了零件"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147644797
+    ],
+    "note": "The Orbonne Monastery - Agrias, the holy knight, second guardian",
+    "text": {
+      "en": {
+        "background": [
+          "“You have earned the name of Brave,” Mustadio said, and with a glance upward he was gone, like a man released at the end of a long shift. His gate stands open. Behind it the workshop turns into a church. Nothing has been plundered here. White light falls through windows that look out on solid rock, and in the pews, row after row, there are souls.",
+          "At the altar kneels a woman in armor, her sword upright before her. Agrias was a knight who broke with her order, her country and her good name because a princess was in danger and no one else would lift a hand. Faith, to her, is not something one says. She knows what is waiting for you below. It does not conquer people; it offers them something, and those who are hollow accept. She rises, and the blade begins to shine. Ramza sent you, she can see that. But can you carry what he carried? She will find out, and there is just one way."
+        ],
+        "defeat": [
+          "It is a trial, and you do not pass it. She names the virtue, then she strikes: courage, constancy, humility, and each time the sword finds the place where there should have been something to stop it. Great shields crash down around you, and you choose the wrong side of them. The last stroke falls from the dome itself. “No,” says Agrias quietly, when the light has faded. She sounds as though she had been struck herself.",
+          "There is a rite for knights who are found wanting, and she performs it to the letter. She calls the congregation to rise. The spectral squires hold you up by the arms, as you can no longer stand, and she takes your weapon, breaks it across the altar step, and lays the halves at your feet. She cuts your straps. Each piece of your armor is held up, its failing read aloud, and thrown on the stones so that it rings. “Not a knight. Not a Brave. Not a shield to anyone.” And after every line the dead murmur their amen.",
+          "When it is over you are turned about and led down the aisle backward, in stocking feet, past all the pews. No one spits. They look at you with pity. Your own comrades stand at the doors, and one after another they lower their eyes, because it was read out so clearly and it was all true.",
+          "The doors close behind you and no strength in the world can open them. Agrias kneels again. She can feel the thing below pressing upward, with the dear face of young Ramza and a thousand promises, and her light is not what it was. She had hoped to be relieved today. Ovelia has been waiting for her so long. She props her chin on the hilt so that she will not fall asleep, and begins the prayer from the beginning."
+        ],
+        "title": "Weighed and Found Wanting",
+        "reason": "Agrias judged you unworthy and broke your weapon before the dead"
+      },
+      "ja": {
+        "background": [
+          "お前はブレイブの名に値する。ムスタディオはそう言うと、ふと上を見て消えた。長い当番を終えて、ようやく帰宅を許された男のように。彼の門は開いている。その奥で工房は教会に変わった。ここには略奪の跡がない。岩盤に面しているはずの窓から白い光が落ち、長椅子には、列また列と、魂たちが座っている。",
+          "祭壇の前に、剣を立てて跪く鎧の女がいた。聖騎士アグリアス。王女が危うく、ほかに手を差し伸べる者がいないというそれだけの理由で、騎士団を捨て、国を捨て、名誉を捨てた人だ。彼女にとって信仰とは、口にするものではない。下で待つものを、彼女は知っている。あれは人を征服しない。何かを差し出すのだ。そして中身のない者は、受け取ってしまう。彼女は立ち上がり、刃が輝き始める。ラムザに導かれてきたことは見れば分かる。だが、彼が負ったものを負えるのか。確かめる方法はひとつしかなかった。"
+        ],
+        "defeat": [
+          "これは審問であり、あなたは通らなかった。彼女は徳の名を告げてから打つ。勇気。貞節。謙譲。そのたびに剣は、止めるものがあるべき場所に何もないのを見つけ出した。巨大な盾がまわりに降り立ち、あなたは間違った側に立っていた。最後の一撃は、円蓋そのものから落ちてきた。「……違う」。光が薄れたあと、アグリアスは静かに言った。打たれたのは自分のほうだというような声だった。",
+          "資格なしとされた騎士のためには儀式がある。彼女はそれを一字一句違えずに執り行った。会衆を起立させる。もう立てないあなたは、亡霊の従者たちに両腕を支えられた。武器は祭壇の段で折られ、二つになって足元に置かれた。革帯が断たれる。鎧は一つずつ掲げられ、その落ち度を読み上げられ、石の床に投げられて高く鳴った。「騎士にあらず。ブレイブにあらず。何人の盾にもあらず」。一節ごとに、死者たちが小さく唱和した。",
+          "終わると後ろ向きにされ、靴もないまま、長椅子の間を戸口まで歩かされた。唾を吐く者はいない。みな、憐れみの目で見ていた。扉のそばには仲間たちが立っている。一人、また一人と目を伏せた。あまりに明瞭に読み上げられ、すべて本当のことだったからだ。",
+          "背後で扉は閉じ、この世のどんな力でも開かなかった。アグリアスはふたたび跪く。下のものが、若いラムザの優しい顔と千の約束を携えて押し上げてくるのを感じる。彼女の光も、昔のようではない。今日こそは、代わりが来ると思っていたのだ。オヴェリアを、もう長いこと待たせている。眠り込まぬよう柄頭に顎を載せ、彼女は祈りを最初から始めた。"
+        ],
+        "title": "騎士にあらず",
+        "reason": "アグリアスに資格なしと裁かれ、死者たちの前で武器を折られた"
+      },
+      "de": {
+        "background": [
+          "„Den Namen eines Streiters hast du dir verdient“, sagte Mustadio, warf einen Blick nach oben und war fort, wie jemand, der nach einer langen Schicht heimgehen darf. Sein Tor steht offen. Dahinter wird aus der Werkstatt eine Kirche. Hier hat niemand geplündert. Weißes Licht fällt durch Fenster, hinter denen massiver Fels liegt, und in den Bänken sitzen, Reihe um Reihe, die Seelen.",
+          "Vor dem Altar kniet eine Frau in Rüstung, das Schwert aufrecht vor sich. Agrias war eine Ritterin, die mit ihrem Orden, ihrem Land und ihrem guten Namen brach, weil eine Prinzessin in Gefahr war und sonst niemand einen Finger rührte. Glaube ist für sie nichts, was man hersagt. Sie weiß, was dort unten auf dich wartet. Es erobert die Menschen nicht, es bietet ihnen etwas an, und wer hohl ist, greift zu. Sie steht auf, und die Klinge beginnt zu leuchten. Dass Ramza dich herführt, sieht sie. Aber kannst du tragen, was er trug? Sie wird es herausfinden, und dafür gibt es nur einen Weg."
+        ],
+        "defeat": [
+          "Es ist eine Prüfung, und du bestehst sie nicht. Sie nennt die Tugend, dann schlägt sie zu: Mut, Treue, Demut, und jedes Mal findet das Schwert die Stelle, an der etwas hätte sein müssen, das es aufhält. Gewaltige Schilde krachen rings um dich nieder, und du stehst auf der falschen Seite. Der letzte Hieb fällt aus der Kuppel selbst. „Nein“, sagt Agrias leise, als das Licht verblasst. Es klingt, als wäre sie selbst getroffen worden.",
+          "Für Ritter, die für zu leicht befunden werden, gibt es einen Ritus, und sie vollzieht ihn Wort für Wort. Sie lässt die Gemeinde aufstehen. Geisterhafte Knappen halten dich an den Armen, denn stehen kannst du nicht mehr. Sie nimmt deine Waffe, zerbricht sie auf der Altarstufe und legt dir die Hälften vor die Füße. Sie durchtrennt deine Riemen. Jedes Stück deiner Rüstung wird hochgehalten, sein Versagen verlesen, dann wirft man es auf die Steine, dass es klingt. „Kein Ritter. Kein Streiter. Keines Menschen Schild.“ Und nach jedem Satz murmeln die Toten ihr Amen.",
+          "Danach dreht man dich um und führt dich rückwärts den Mittelgang hinunter, auf Strümpfen, an allen Bänken vorbei. Niemand spuckt. Sie sehen dich voller Mitleid an. An der Tür stehen deine Gefährten, und einer nach dem anderen senkt den Blick, denn es wurde so deutlich verlesen, und es war alles wahr.",
+          "Die Türen schließen sich hinter dir, und keine Kraft der Welt bekommt sie wieder auf. Agrias kniet von Neuem nieder. Sie spürt, wie es von unten drängt, mit dem lieben Gesicht des jungen Ramza und tausend Versprechen, und ihr Licht ist nicht mehr, was es war. Sie hatte gehofft, heute abgelöst zu werden. Ovelia wartet schon so lange auf sie. Sie stützt das Kinn auf den Schwertknauf, um nicht einzuschlafen, und beginnt das Gebet von vorn."
+        ],
+        "title": "Gewogen und zu leicht",
+        "reason": "Agrias erkannte dir alle Ehre ab und zerbrach deine Waffe vor den Toten"
+      },
+      "fr": {
+        "background": [
+          "« Vous méritez le nom de brave », a dit Mustadio, puis, levant les yeux, il s'est effacé, comme un homme qu'on relève enfin après une très longue garde. Sa porte est ouverte. Au-delà, l'atelier devient église. Rien n'a été pillé ici. Une lumière blanche tombe de vitraux qui donnent sur la roche pleine, et dans les bancs, rangée après rangée, sont assises des âmes.",
+          "Devant l'autel, une femme en armure est à genoux, l'épée droite devant elle. Agrias fut une chevalière qui rompit avec son ordre, son pays et sa réputation parce qu'une princesse était en danger et que nul autre ne levait le petit doigt. La foi, pour elle, n'est pas une chose que l'on récite. Elle sait ce qui vous attend en bas. Cela ne conquiert pas les gens, cela leur offre quelque chose, et ceux qui sont creux acceptent. Elle se relève, et la lame se met à luire. Que Ramza vous guide, elle le voit. Mais sauriez-vous porter ce qu'il a porté ? Elle va l'apprendre, et il n'y a pour cela qu'un moyen."
+        ],
+        "defeat": [
+          "C'est une épreuve, et vous y échouez. Elle nomme la vertu, puis elle frappe : courage, constance, humilité, et chaque fois l'épée trouve l'endroit où il aurait dû y avoir quelque chose pour l'arrêter. D'immenses boucliers s'abattent autour de vous, et vous voilà du mauvais côté. Le dernier coup tombe de la coupole elle-même. « Non », dit doucement Agrias quand la lumière pâlit. On croirait que c'est elle qui l'a reçu.",
+          "Il existe un rite pour les chevaliers jugés indignes, et elle l'accomplit à la lettre. Elle fait lever l'assemblée. Des écuyers fantômes vous tiennent par les bras, puisque vos jambes ne vous portent plus. Elle prend votre arme, la brise sur la marche de l'autel et en dépose les moitiés à vos pieds. Elle tranche vos sangles. On élève chaque pièce de votre armure, on lit tout haut sa faute, et on la jette sur les dalles pour qu'elle sonne. « Ni chevalier. Ni brave. Ni bouclier pour personne. » Et à chaque phrase, les morts murmurent leur amen.",
+          "Ensuite on vous retourne et l'on vous reconduit à reculons dans l'allée, sans bottes, devant tous les bancs. Personne ne crache. On vous regarde avec pitié. Vos compagnons se tiennent près des portes et, l'un après l'autre, ils baissent les yeux, car la lecture était claire, et tout y était vrai.",
+          "Les portes se referment derrière vous, et aucune force au monde ne les rouvrira. Agrias s'agenouille de nouveau. Elle sent la chose pousser d'en bas, avec le doux visage du jeune Ramza et mille promesses, et sa propre lumière n'est plus ce qu'elle était. Elle espérait qu'aujourd'hui on viendrait la relever. Ovelia l'attend depuis si longtemps. Elle pose le menton sur le pommeau pour ne pas s'endormir, et reprend sa prière au commencement."
+        ],
+        "title": "Ni chevalier ni brave",
+        "reason": "Agrias vous a jugé indigne et a brisé votre arme devant les morts"
+      },
+      "zh": {
+        "background": [
+          "“你配得上勇士之名。”姆斯塔迪奥说完，抬头看了一眼，便消失了，像个值完长班终于可以回家的人。他的门敞开着。走进去，作坊变成了教堂。这里没有遭过洗劫。窗外分明是实心的岩壁，却有白光从窗里洒落，长椅上一排又一排，坐着的都是灵魂。",
+          "祭坛前跪着一名身披铠甲的女子，剑直直立在身前。圣骑士阿格莉亚丝，当年为了一位身陷险境、却无人肯伸手相救的公主，舍弃了骑士团，舍弃了祖国，也舍弃了自己的名声。对她来说，信仰不是挂在嘴上的东西。她知道下面等着你的是什么。那东西不征服人，它只是拿出些什么来送给你，而心里空荡荡的人就会伸手去接。她站起身，剑刃开始发光。是拉姆萨引你来的，这一点她看得出来。可他当年担起的东西，你担得起吗？她要弄清楚，而办法只有一个。"
+        ],
+        "defeat": [
+          "这是一场审判，你没有通过。她先念出美德的名字，然后挥剑：勇气，坚贞，谦卑。每一次，剑都找到了那个本该有什么东西来挡住它的地方。巨大的盾牌轰然落在你四周，而你站到了错的那一侧。最后一击从穹顶直落而下。“不是。”光芒散去之后，阿格莉亚丝轻声说。听那声音，倒像是她自己挨了一剑。",
+          "对于被判定不合格的骑士，自有一套仪式，她一字不差地主持完了。她让会众起立。你已经站不住了，幽灵侍从们架着你的双臂。她取过你的武器，在祭坛的台阶上折断，把两截放在你脚前。她割断你的皮带。铠甲一件一件被高高举起，当众宣读它的过失，再掷到石板上，铿然作响。“非骑士。非勇士。非任何人之盾。”每念一句，死者们便低声应和一句。",
+          "仪式结束，他们把你转过身，让你倒退着走过中间的过道，脚上没有靴子，从一排排长椅前经过。没有人啐你。他们都用怜悯的目光看着你。你的同伴们站在门边，一个接一个垂下了眼睛，因为宣读得那样清楚，而且句句是真。",
+          "大门在你身后合拢，世上再没有什么力量能把它打开。阿格莉亚丝重新跪下。她感觉得到底下那东西正往上顶，带着年轻的拉姆萨那张可亲的脸，带着一千个许诺，而她的光已经不如从前了。她原以为，今天会有人来换岗。奥薇莉亚等了她那么久。她把下巴搁在剑柄上，免得自己睡着，然后从头念起了祷文。"
+        ],
+        "title": "非骑士，非勇士",
+        "reason": "阿格莉亚丝判你不合格，当着满堂亡者折断了你的武器"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147710333
+    ],
+    "note": "The Orbonne Monastery - the Thunder God, Count Cidolfus Orlandeau, third guardian",
+    "text": {
+      "en": {
+        "background": [
+          "There is a game soldiers play in every army: who was the best that ever lived? In old Ivalice they did not play it. They had Count Cidolfus Orlandeau, who won battles by arriving. When his own side turned to treason, he left titles and lands behind and followed a young outlaw named Beoulve down into the dark, and no one ever learned what it was that could keep him there.",
+          "You know now. Mustadio has gone to his rest, Agrias to her princess, and with each of them the mist has grown denser, as if you were pulling corks out of a dam. The last one is the largest. In an open field of cloud, beneath a storm that never breaks, an old man stands with his sword planted before him. Cid the Thunder God does not ask about your faith or your aim. He says that he will now show you approximately half of what she can do. After that, if you are still standing, you may go on."
+        ],
+        "defeat": [
+          "You do not see a single stroke. You see only results. The helm goes first, split and spinning away, and the count announces it like a man ticking off a list. Then the armor, from collar to hem. Then your weapon, which comes apart in your hands into a surprising number of pieces. Then rings, amulet, belt. All that takes as long as it takes to count to four. He has not moved, he has only, at some point, shifted his grip.",
+          "Now you stand there in your padding among the wreckage, and he puts you on the scales. They are real, great bronze pans hanging out of the clouds. Onto one he lays you. Onto the other, for lack of a suitable weight, he lays his glove. The glove sinks. You go up with a jerk, so fast that you keep going. “Hm,” says Orlandeau.",
+          "Lightning has never liked an empty field. Whatever flies highest it will have, and for an hour that is you. It tosses you from cloud to cloud, lets go, finds you again before you have landed, and the Ephemeral Knights on their misty horses, who have had no entertainment since the War of the Lions, lean on their lances and place wagers. The old man finally holds up a hand. Then it lets you drop.",
+          "He steps over you, because the road must be kept clear. There is no malice in it, and that is hardest for your comrades to bear, gathering up your things in a cloak. He looks past them, down the stair, where the darkness has begun to breathe. Three were set here to hold the gate until somebody better should come. He had thought that was today. He draws again, turns his back on you, and for the first time in a thousand years the Thunder God goes down himself."
+        ],
+        "title": "Lighter Than a Glove",
+        "reason": "The Thunder God broke your gear bit by bit and weighed you against a glove"
+      },
+      "ja": {
+        "background": [
+          "史上最強は誰か。どの軍隊でも、兵はこの話で夜を明かす。昔のイヴァリースでは誰もしなかった。オルランドゥ伯がいたからだ。到着するだけで戦に勝つ男である。味方が裏切りに傾いたとき、爵位も領地も捨て、ベオルブという名の若いお尋ね者を追って闇に降りた。それほどの男を地の底に留めたものは何だったのか、ついに誰も知らなかった。",
+          "いまは、あなたが知っている。ムスタディオは安らぎへ、アグリアスは王女のもとへ去り、一人去るごとに霧は濃くなった。堰の栓を、一つずつ抜いているかのように。最後の栓が、いちばん大きい。雲の広がる野に、決して落ちない雷を頭上にいただき、老人が剣を突いて立っている。雷神シドは、信仰のことも腕前のことも尋ねない。これから、あの女の力のおよそ半分を見せよう、と言う。それでまだ立っていたら、先へ進むがよい、と。"
+        ],
+        "defeat": [
+          "太刀筋は一つも見えなかった。見えたのは結果だけだ。まず兜が二つに割れ、回りながら飛んでいく。伯は、目録に印をつけるようにその名を告げた。次に鎧が、襟から裾まで。次に武器が、あなたの手の中で、呆れるほど細かく分かれた。次に指輪、護符、ベルト。四つ数えるほどの間だった。彼は動いていない。いつの間にか、柄を握り直しただけだ。",
+          "鎧下のまま残骸の中に立つあなたを、彼は秤にかけた。比喩ではない。雲間から、巨大な青銅の皿が二枚下がっている。片方にあなたを載せ、もう片方には、手頃な錘がなかったので、自分の手袋を載せた。手袋が沈んだ。あなたは跳ね上がり、勢いがつきすぎて、そのまま飛んでいった。「ふむ」とオルランドゥは言った。",
+          "雷は、何もない野原を嫌う。いちばん高く飛ぶものを欲しがり、それは半刻のあいだ、あなただった。雲から雲へと投げ渡し、手を離し、落ちきる前にまた見つける。霧の馬にまたがった幻の騎士たちは、獅子戦争このかた娯楽というものがなかったから、槍にもたれて賭けを始めた。やがて老人が片手を上げた。雷は、あなたを落とした。",
+          "彼はあなたを跨いでいった。道は空けておかねばならない。悪意はどこにもなかった。外套を広げて持ち物を拾い集める仲間には、それがいちばん堪えた。老人の目は仲間たちを通り越し、闇が息をし始めた階段の下を見ている。ましな誰かが来るまで門を守れと、三人はここに置かれた。今日がその日だと思ったのだ。剣を抜き直し、あなたに背を向ける。そして千年ぶりに、雷神は自ら階段を降りていった。"
+        ],
+        "title": "手袋より軽い",
+        "reason": "雷神シドに装備を端から砕かれ、秤にかけられて手袋に負けた"
+      },
+      "de": {
+        "background": [
+          "In jedem Heer gibt es ein Spiel: Wer war der Beste, der je gelebt hat? Im alten Ivalice spielte man es nicht. Dort hatte man Graf Cidolfus Orlandeau, der Schlachten gewann, indem er eintraf. Als seine eigene Seite zum Verrat überging, ließ er Titel und Ländereien zurück und folgte einem jungen Geächteten namens Beoulve hinab in die Finsternis. Was es war, das so einen Mann dort unten halten konnte, hat nie jemand erfahren.",
+          "Jetzt weißt du es. Mustadio ist zur Ruhe gegangen, Agrias zu ihrer Prinzessin, und mit jedem von beiden wurde der Nebel dichter, als zögest du Pfropfen aus einem Damm. Der letzte ist der größte. Auf einem Feld aus Wolken, unter einem Gewitter, das sich nie entlädt, steht ein alter Mann, das Schwert vor sich in den Boden gestemmt. Der Donnergott fragt weder nach deinem Glauben noch nach deinem Können. Er werde dir nun ungefähr die Hälfte dessen zeigen, sagt er, wozu sie imstande sei. Wenn du danach noch stehst, darfst du weitergehen."
+        ],
+        "defeat": [
+          "Du siehst keinen einzigen Hieb. Du siehst nur Ergebnisse. Zuerst der Helm, gespalten und kreiselnd, und der Graf sagt es an wie jemand, der eine Liste abhakt. Dann die Rüstung, vom Kragen bis zum Saum. Dann deine Waffe, die dir in den Händen in erstaunlich viele Teile zerfällt. Dann Ringe, Amulett, Gürtel. Das alles dauert, bis man auf vier gezählt hat. Er hat sich nicht bewegt, nur irgendwann umgegriffen.",
+          "Nun stehst du im Steppwams zwischen den Trümmern, und er legt dich auf die Waage. Es gibt sie wirklich, zwei gewaltige Bronzeschalen, die aus den Wolken hängen. In die eine legt er dich. In die andere legt er, weil gerade kein passendes Gewicht zur Hand ist, seinen Handschuh. Der Handschuh sinkt. Du schnellst so heftig in die Höhe, dass du gleich weiterfliegst. „Hm“, sagt Orlandeau.",
+          "Blitze mögen kein leeres Feld. Was am höchsten fliegt, das wollen sie haben, und eine Stunde lang bist das du. Sie werfen dich einander von Wolke zu Wolke zu, lassen los und finden dich wieder, bevor du gelandet bist. Die Geisterritter auf ihren Nebelpferden, die seit dem Löwenkrieg keine Unterhaltung mehr hatten, stützen sich auf ihre Lanzen und schließen Wetten ab. Endlich hebt der alte Mann die Hand. Dann darfst du fallen.",
+          "Er steigt über dich hinweg, denn der Weg muss frei bleiben. Bosheit ist nicht dabei, und gerade das ertragen deine Gefährten am schlechtesten, während sie deine Sachen in einen Umhang sammeln. Er blickt an ihnen vorbei die Treppe hinab, wo die Finsternis zu atmen begonnen hat. Drei wurden hier aufgestellt, um das Tor zu halten, bis jemand Besseres kommt. Er hatte geglaubt, das wäre heute. Er zieht von Neuem, kehrt dir den Rücken, und zum ersten Mal seit tausend Jahren geht der Donnergott selbst hinunter."
+        ],
+        "title": "Leichter als ein Handschuh",
+        "reason": "Der Donnergott zerlegte deine Ausrüstung und wog dich gegen seinen Handschuh"
+      },
+      "fr": {
+        "background": [
+          "Dans toutes les armées, les soldats jouent au même jeu : qui fut le meilleur de tous les temps ? Dans l'ancienne Ivalice, on n'y jouait pas. On avait le comte Cidolfus Orlandeau, qui gagnait les batailles en arrivant. Quand son propre camp versa dans la trahison, il abandonna titres et terres et suivit dans les ténèbres un jeune hors-la-loi nommé Beoulve. Ce qui pouvait retenir là-dessous un homme pareil, personne ne l'a jamais su.",
+          "À présent, vous le savez. Mustadio a trouvé le repos, Agrias sa princesse, et à chaque départ la brume s'est faite plus dense, comme si vous retiriez les bouchons d'un barrage. Le dernier est le plus gros. Sur un champ de nuages, sous un orage qui n'éclate jamais, un vieil homme se tient debout, l'épée plantée devant lui. Cid le Dieu de la Foudre ne s'enquiert ni de votre foi ni de votre adresse. Il va, dit-il, vous montrer environ la moitié de ce dont elle est capable. Si vos jambes vous portent encore après cela, vous pourrez poursuivre."
+        ],
+        "defeat": [
+          "Vous ne voyez pas un seul coup. Vous ne voyez que les résultats. Le casque d'abord, fendu, qui s'envole en toupie, et le comte l'annonce comme on coche une liste. Puis l'armure, du col à l'ourlet. Puis votre arme, qui se défait entre vos mains en un nombre surprenant de morceaux. Puis les bagues, l'amulette, la ceinture. Le tout en comptant jusqu'à quatre. Il n'a pas bougé. Il a seulement, à un moment, changé de prise.",
+          "Vous voilà en gambison au milieu des débris, et il vous met sur la balance. Elle existe bel et bien, deux immenses plateaux de bronze suspendus aux nuages. Sur l'un, il vous pose. Sur l'autre, faute de poids convenable, il pose son gant. Le gant descend. Vous montez d'un coup, si vite que vous continuez. « Hum », dit Orlandeau.",
+          "La foudre n'aime pas les champs vides. Ce qui vole le plus haut, elle le veut, et pendant une heure, c'est vous. Elle vous lance de nuage en nuage, vous lâche, vous retrouve avant que vous ayez touché terre. Les chevaliers fantômes, sur leurs montures de brume, n'ont pas eu de distraction depuis la guerre des Lions. Appuyés sur leurs lances, ils prennent des paris. Enfin le vieil homme lève une main. Alors on vous laisse tomber.",
+          "Il vous enjambe, car la voie doit rester libre. Il n'y met aucune méchanceté, et c'est ce que vos compagnons supportent le plus mal, tandis qu'ils ramassent vos affaires dans une cape. Son regard les traverse et descend l'escalier, où l'obscurité s'est mise à respirer. On en a posté trois ici pour tenir la porte jusqu'à ce que vienne quelqu'un de meilleur. Il avait cru que c'était aujourd'hui. Il dégaine de nouveau, vous tourne le dos, et pour la première fois depuis mille ans, le Dieu de la Foudre descend lui-même."
+        ],
+        "title": "Plus léger qu'un gant",
+        "reason": "Cid a brisé tout votre équipement, puis vous a pesé contre son gant"
+      },
+      "zh": {
+        "background": [
+          "每支军队里的士兵都爱争一个问题：古往今来谁最强？古时候的伊瓦利斯没有人争这个，因为他们有奥尔兰多伯爵。这个人只要到场，仗就打赢了。当自己人走上背叛之路时，他抛下爵位与领地，跟着一个姓贝奥尔甫的年轻逃犯走进了黑暗。究竟是什么东西能把这样一个人留在地底下，从来没有人知道。",
+          "现在你知道了。姆斯塔迪奥安息了，阿格莉亚丝去见她的公主了。每走一个，雾就浓上一层，仿佛你在从一道堤坝上往外拔塞子。最后这一个塞子最大。云海铺成的原野上，一场永远不落的雷雨底下，一位老人拄剑而立。雷神西德不问你的信仰，也不问你的身手。他说，接下来给你看的，大约是那女人一半的本事。看完之后你要是还站着，就可以往前走。"
+        ],
+        "defeat": [
+          "你一剑也没看清，看清的只有结果。头一样是头盔，裂成两半打着转飞走，伯爵在一旁报出名目，像是在清单上打勾。接着是铠甲，从领口一直开到下摆。接着是武器，在你手里散成数目惊人的碎块。接着是戒指，护符，腰带。前后不过数四下的工夫。他动都没动，只是不知什么时候换了个握剑的手势。",
+          "你穿着铠甲底下的衬衣站在一地碎片当中，他把你放上了天平。真有天平，两只巨大的青铜托盘从云里垂下来。一边放上你，另一边，手头没有合适的砝码，他就放上了自己的手套。手套沉了下去。你猛地弹起来，势头太猛，索性就这么飞走了。“嗯。”奥尔兰多说。",
+          "雷电向来不喜欢空旷的原野，谁飞得最高它就要谁，而在这半个时辰里，飞得最高的是你。它把你从这片云抛到那片云，松开手，又赶在你落地之前把你找回来。跨着雾马的幻影骑士们自打狮子战争以来就没看过什么热闹，这会儿倚着长枪下起注来。最后老人抬了抬手，雷电这才放你掉下来。",
+          "他从你身上跨了过去，因为路得空出来。他没有半点恶意，而你的同伴们摊开披风收拾你的遗物时，最受不了的正是这一点。他的目光越过他们，望向楼梯底下，那里的黑暗已经开始呼吸。当初留下三个人守门，守到有更强的人来为止。他原以为就是今天。他重新拔剑，背过身去。一千年来头一次，雷神亲自走下了台阶。"
+        ],
+        "title": "不敌一只手套",
+        "reason": "雷神西德把你的装备一件件击碎，上秤一称还没手套重"
+      }
+    }
+  }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "battles": [94],
+    "note": "Sweet Sorrows (rogue quest) - security mammets and sellswords guarding the deal at Costa del Sol",
+    "text": {
+      "en": {
+        "background": [
+          "The contest with the Yellowjackets has reached its second treasure, and it has dangerous owners. The Silver Sorrows, a pair of earrings that once belonged to a sultana, are in the hands of the Reformists, the most ruthless faction of the Bloody Executioners, and they are about to sell them. V'kebbe the Stray wanted to steal them alone and leave no trace, so that nobody would come and cut the throats of her friends. Jacke has come after her all the same. The guild works together or not at all, he says.",
+          "The buyer has rented Costa del Sol for the day, beach, pools and all, and the master of the house has taken his dancers elsewhere. On the platform to the southeast they are haggling. Between you and that platform stand her sellswords, sweating in their good armor, and two mammets that do not sweat. Jacke likes the mammets least. Creep up behind them, he whispers, and clout them hard before they notice. Then their heads turn, all the way around, with a small and friendly click."
+        ],
+        "defeat": [
+          "“This is a private function. Please leave by the gate,” says the mammet, and throws you through it. You come back, because Jacke is counting on you. “This is a private function,” says the other one, in the same cheerful tone, and throws you farther. They do not get angry. They do not get tired. On the fourth visit you can no longer walk, so they fetch you from where you landed, carry you to the entrance, and evict you again for the sake of completeness.",
+          "Nobody has told them when to stop. Whenever the tide rolls you back over the property line, they come clicking down the beach. “Please leave by the gate.” The sellswords have pulled up chairs. Their captain keeps count with shells, and has won eleven gil on you since lunch. “Come on, one more!” he shouts, and nudges you across the line with his toe.",
+          "Upstairs the deal is closed with a toast. The buyer has the Silver Sorrows on before the wine is poured. Jacke, with six blades at his neck, is allowed to watch you fly past the window while the Reformists' accountant writes his name and the name of the guild into a ledger, in red ink. He does not joke. V'kebbe down by the docks sees the signal that never comes, and knows which of her fears was the right one.",
+          "Toward evening Master Gegeruju returns with his guests, who find something on the sand at just the right height. Two wet towels are spread over you, and a tray with melon. Late that night there is a fire down in Limsa, where the Dutiful Sisters stood. The people on the beach agree that it looks very pretty over the water, and one of them moves the melon to see better."
+        ],
+        "title": "Please Use the Gate",
+        "reason": "Thrown out by two polite mammets, over and over, until sundown"
+      },
+      "ja": {
+        "background": [
+          "イエロージャケットとの勝負は二つ目の秘宝に移った。今度の持ち主は物騒だ。かつてウルダハの女王の耳を飾った「銀の涙」。断罪党の中でもとりわけ血の気の多い急進派がそれを握り、売りに出そうとしている。ヴァ・ケビは、ひとりで盗み出して跡を残さないつもりだった。仕返しに来た連中に、仲間の喉を掻き切られたくなかったのだ。それでもジャックは追ってきた。うちの仕事は全員でやる、でなければやらない、と。",
+          "買い手はコスタ・デル・ソルを、砂浜もプールもまるごと一日借り切っている。館の主は踊り子たちを連れてよそへ出かけた。南東の桟敷では値段の交渉が始まっている。そこまでの間に立つのは、上等な鎧の下で汗を流す傭兵たちと、汗をかかないマメットが二体。ジャックが嫌がっているのは人形のほうだ。後ろから忍び寄って、気づかれる前に思いきり殴れ、と囁く。そのとき、二つの首が後ろへ、ぐるりと回った。かちり、と愛想のいい音を立てて。"
+        ],
+        "defeat": [
+          "「ただいま貸し切りでございます。門よりお引き取りください」。マメットはそう言って、あなたを門の外へ放り投げた。ジャックが当てにしているので、あなたは戻る。「ただいま貸し切りでございます」。もう一体が同じ明るい声で言い、もっと遠くへ投げた。怒りもしなければ、疲れもしない。四度目にはもう歩けなかった。すると二体は落ちた場所まで迎えに来て、入り口まで運び、念のため、もう一度つまみ出した。",
+          "いつやめるのか、誰も命じていなかった。波があなたを敷地の内側へ転がし戻すたび、かちかちと砂浜を下りてくる。「門よりお引き取りください」。傭兵たちは椅子を並べて見物を始めた。隊長は貝殻で回数を数え、昼からもう十一ギル勝っている。「ほら、もう一丁！」そう叫んで、爪先であなたを境界線の内側へ押しやった。",
+          "階上では、乾杯とともに商談がまとまった。葡萄酒が注がれるより先に、買い手の耳には銀の涙が揺れている。首に六本の刃を当てられたジャックは、窓の外をあなたが飛んでいくのを眺めていた。急進派の会計係が、彼の名とギルドの名を、赤いインクで帳面に書きつけている。軽口は出なかった。船着場のヴァ・ケビは、いつまでも来ない合図を待ち、自分の恐れのうちどれが当たったのかを悟った。",
+          "夕方、客を連れて戻ったゲゲルジュは、砂の上にちょうどいい高さのものを見つけた。濡れた手拭いが二枚、あなたの上に広げられ、メロンの皿が載せられる。その夜更け、海の向こうのリムサに火の手が上がった。エーデルワイス商会のあったあたりだ。水に映ってなんとも綺麗だと砂浜の客は口を揃え、ひとりがよく見えるように、メロンを脇へどけた。"
+        ],
+        "title": "門よりお引き取りを",
+        "reason": "礼儀正しいマメット二体に、日が暮れるまで何度もつまみ出された"
+      },
+      "de": {
+        "background": [
+          "Der Wettstreit mit den Gelbjacken ist beim zweiten Schatz angelangt, und der hat gefährliche Besitzer. Die Silbertränen, ein Paar Ohrringe, das einst einer Sultana gehörte, sind in den Händen der Radikalen unter den Galgenvögeln, und die wollen sie gerade verkaufen. V'kebbe wollte sie allein stehlen und keine Spur hinterlassen, damit niemand kommt und ihren Freunden die Kehle durchschneidet. Jack ist ihr trotzdem nachgereist. Die Gilde arbeitet zusammen oder gar nicht, sagt er.",
+          "Die Käuferin hat für einen Tag die ganze Sonnenküste gemietet, mit Strand und Becken, und der Hausherr ist mit seinen Tänzerinnen ausgeflogen. Auf der Plattform im Südosten wird gefeilscht. Zwischen dir und dieser Plattform stehen ihre Söldner, die in ihrer guten Rüstung schwitzen, und zwei Marionetten, die nicht schwitzen. Die gefallen Jack am wenigsten. Von hinten anschleichen, flüstert er, und kräftig zuschlagen, bevor sie etwas merken. Da drehen sich ihre Köpfe einmal ganz herum, mit einem leisen, freundlichen Klicken."
+        ],
+        "defeat": [
+          "„Geschlossene Gesellschaft. Bitte benutzen Sie das Tor“, sagt die Marionette und wirft dich hindurch. Du kommst wieder, denn Jack zählt auf dich. „Geschlossene Gesellschaft“, sagt die andere im selben munteren Ton und wirft dich weiter. Sie werden nicht böse. Sie werden nicht müde. Beim vierten Mal kannst du nicht mehr laufen. Also holen sie dich dort ab, wo du gelandet bist, tragen dich zum Eingang und setzen dich der Vollständigkeit halber noch einmal vor die Tür.",
+          "Wann sie aufhören sollen, hat ihnen niemand gesagt. Sooft die Flut dich über die Grundstücksgrenze zurückrollt, kommen sie den Strand heruntergeklickt. „Bitte benutzen Sie das Tor.“ Die Söldner haben sich Stühle geholt. Ihr Hauptmann zählt mit Muscheln mit und hat seit Mittag elf Gil an dir verdient. „Na los, einer geht noch!“, ruft er und schiebt dich mit der Stiefelspitze über die Linie.",
+          "Oben wird das Geschäft mit einem Trinkspruch besiegelt. Noch ehe der Wein eingeschenkt ist, trägt die Käuferin die Silbertränen. Jack, sechs Klingen am Hals, darf zusehen, wie du am Fenster vorbeifliegst, während der Buchhalter der Galgenvögel seinen Namen und den der Gilde in ein Heft einträgt, mit roter Tinte. Er macht keinen Witz. V'kebbe wartet unten am Anleger auf ein Zeichen, das nicht kommt, und weiß nun, welche ihrer Befürchtungen die richtige war.",
+          "Gegen Abend kehrt Gegeruju mit seinen Gästen zurück, und die finden im Sand etwas von genau der richtigen Höhe. Zwei nasse Handtücher werden über dich gebreitet, darauf kommt ein Tablett mit Melone. Spät in der Nacht brennt es drüben in Limsa, dort, wo die Schwestern von Edelweiß ihr Kontor hatten. Die Leute am Strand sind sich einig, dass es überm Wasser sehr hübsch aussieht, und jemand schiebt die Melone beiseite, um besser zu sehen."
+        ],
+        "title": "Bitte das Tor benutzen",
+        "reason": "Zwei höfliche Marionetten warfen dich hinaus, wieder und wieder"
+      },
+      "fr": {
+        "background": [
+          "Le concours avec les casaques jaunes en est au deuxième trésor, et ses propriétaires sont dangereux. Les Larmes d'argent, des boucles d'oreilles qui ont appartenu à une sultane, sont aux mains des Progressistes, la faction la plus impitoyable des Bourreaux, et ceux-ci s'apprêtent à les vendre. V'kebbe voulait les voler seule, sans laisser de trace, pour que personne ne vienne égorger ses amis. Jacke l'a suivie malgré tout. La guilde travaille ensemble ou pas du tout, dit-il.",
+          "L'acheteuse a loué Costa del Sol pour la journée, plage et bassins compris, et le maître des lieux a emmené ses danseuses ailleurs. Sur la plate-forme du sud-est, on marchande. Entre cette plate-forme et vous, il y a ses mercenaires, qui transpirent dans leurs belles armures, et deux pantins, qui ne transpirent pas. Ce sont eux qui déplaisent le plus à Jacke. Approchez-vous par-derrière, souffle-t-il, et cognez dur avant qu'ils vous remarquent. C'est alors que leurs têtes font un tour complet, avec un petit déclic plein d'amabilité."
+        ],
+        "defeat": [
+          "« Réception privée. Veuillez emprunter le portail », dit le pantin, et il vous jette au travers. Vous revenez, puisque Jacke compte sur vous. « Réception privée », dit l'autre du même ton enjoué, et il vous jette plus loin. Ils ne se fâchent pas. Ils ne se fatiguent pas. À la quatrième visite, vous ne tenez plus sur vos jambes : ils vont donc vous chercher là où vous êtes, vous portent jusqu'à l'entrée et vous expulsent encore une fois, par acquit de conscience.",
+          "Personne ne leur a dit quand s'arrêter. Chaque fois que la marée vous roule du mauvais côté de la limite, ils redescendent la plage en cliquetant. « Veuillez emprunter le portail. » Les mercenaires ont apporté des chaises. Leur capitaine tient les comptes avec des coquillages et a gagné onze gils sur vous depuis midi. « Allez, encore un ! » crie-t-il, et de la pointe du pied, il vous pousse par-dessus la ligne.",
+          "Là-haut, l'affaire se conclut par un toast. L'acheteuse porte les Larmes d'argent avant même qu'on ait servi le vin. Jacke, six lames sous le menton, a le droit de vous regarder passer devant la fenêtre, en vol, pendant que le comptable des Progressistes inscrit son nom et celui de la guilde dans un registre, à l'encre rouge. Il ne plaisante pas. Près des quais, V'kebbe attend un signal qui ne vient pas, et sait désormais laquelle de ses craintes était la bonne.",
+          "Vers le soir, Gegeruju revient avec ses invités, qui trouvent sur le sable quelque chose d'exactement la bonne hauteur. On étend sur vous deux serviettes mouillées, puis un plateau de melon. Tard dans la nuit, il y a un incendie du côté de Limsa, là où se trouvait la Société de négoce de l'Edelweiss. Sur la plage, on s'accorde à trouver cela ravissant, au-dessus de l'eau, et quelqu'un pousse le melon pour mieux voir."
+        ],
+        "title": "Veuillez sortir",
+        "reason": "Deux pantins fort polis vous expulsent, encore et encore, jusqu'au soir"
+      },
+      "zh": {
+        "background": [
+          "跟黄衫队的比赛到了第二件秘宝，这回的物主可不好惹。“银之泪”，一对曾经属于乌尔达哈女王的耳环，如今落在断罪党最心狠手辣的激进派手里，正要脱手卖掉。维·凯碧本想一个人去偷，不留半点痕迹，免得有人找上门来割她同伴的喉咙。可贾可还是追来了。他说，行会的活，要么大家一起干，要么就不干。",
+          "买家把太阳海岸整个包了一天，沙滩、水池全算在内，庄主带着舞娘们到别处去了。东南边的露台上正在讨价还价。你和那座露台之间，站着她的佣兵，正在上好的铠甲里流汗；还站着两个人偶，它们不流汗。贾可最不喜欢的就是人偶。他悄声说，从后面摸过去，趁它们没发觉，狠狠来一下。就在这时，它们的脑袋整个儿转到了背后，咔嗒一声，又轻又和气。"
+        ],
+        "defeat": [
+          "“本场地今日包场，请由大门离开。”人偶说着，把你扔出了大门。你又回来了，因为贾可还指望着你。“本场地今日包场。”另一个用同样欢快的语调说，把你扔得更远。它们不会生气，也不会累。到了第四回，你已经走不动了，它们便到你落地的地方来接你，把你抬回入口，为了手续完备，再请出去一次。",
+          "没有人交代过它们什么时候该停。每当潮水把你冲回地界以内，它们就咔嗒咔嗒地走下沙滩。“请由大门离开。”佣兵们搬来椅子坐下看。队长拿贝壳记数，从中午到现在已经靠你赢了十一个金币。“来来，再来一个！”他喊道，用脚尖把你拨过了线。",
+          "楼上，买卖在碰杯声中谈成了。酒还没倒好，银之泪已经戴在了买家耳朵上。贾可的脖子上架着六把刀，眼睁睁看着你从窗外飞过，而激进派的账房正用红墨水，把他的名字和行会的名字写进账簿。他没有说俏皮话。守在码头边的维·凯碧等着一个始终没有来的信号，终于知道自己那么多担忧里，哪一个是对的。",
+          "傍晚，格格鲁玖带着客人们回来了。客人们发现沙滩上有件东西，高矮正合适，便在你身上铺了两条湿毛巾，又摆上一盘甜瓜。深夜里，对岸的利姆萨起了火，就在雪绒花商会那一带。沙滩上的人一致认为，火光映在水面上漂亮极了，还有人把甜瓜往旁边挪了挪，好看得更清楚些。"
+        ],
+        "title": "请由大门离开",
+        "reason": "两个彬彬有礼的人偶把你一次次扔出门外，直到日落"
+      }
+    }
+  },
+  {
+    "battles": [23],
+    "note": "The Rematch (gladiator quest) - Leavold and the Alacran on Highbridge during Aldis's execution",
+    "text": {
+      "en": {
+        "background": [
+          "Aldis, Sword of Nald, is to lose his head today for a murder that never took place. Poison meant for the sultana was found on him. You have been down in the robbers' den where it was brewed, and you have the receipt: sold to the Alacran, paid in full. It made no difference. The priest at Highbridge listened to you politely and told the headsman to proceed, for Leavold had spent a fortune on this verdict and wished to see it carried out.",
+          "So Mylla carried it out of their hands instead, with her shield in the headsman's face. Now Aldis is free, the priest is begging, and the man who arranged all this has come in person, because he could not resist. Leavold once stood beside Aldis in the Coliseum. Together they were the twin swords of Nald'thal, and neither has ever forgiven the other for how it ended. “A rematch,” says Aldis. Overhead boots are drumming on the planks. The Alacran hold the bridge, and Mylla is calling for you."
+        ],
+        "defeat": [
+          "You hold your end of the bridge until one of the Alacran, whom they call Charity, is good enough to give you his shield, edge first. You fall the full height of the arch and land on the scaffold. It is well built. The block is still in its place, and your head comes to rest on it as if it had been measured.",
+          "Aldis looks round. It is only for an instant, and he has lost a match in this way before. When it is over Leavold stands alone in the sand with both swords, the twin of Nald and the twin of Thal, and does not look the least bit happy. “I wanted him to beg,” he says to no one. His eye falls on you. “Who is that supposed to be?” Nobody knows. He sits down on your back, lays the two blades across his knees, and stays there for a time, the way one sits on a wall.",
+          "The priest has come out from under the cart. He has an execution in his papers and no one to show for it, and Thal keeps strict accounts. He asks, with many apologies, whether he might have the use of you. He crosses out a name on the warrant and writes: one gladiator. The poison is tucked into your belt. The verdict is read aloud again from the beginning to a crowd that has paid for its places, and a child is lifted up so that it can see the traitor who wanted to kill the sultana.",
+          "That is how you are entered in the rolls of Ul'dah, and your guild along with you. The bloodsands are closed to every pupil of Mylla's, for who would share a ring with poisoners? She could prove the truth. She has the receipt. She has learned by now what a receipt is worth, and she lays it on her father's grave, beneath a stone, so that it will not blow away."
+        ],
+        "title": "The Name on the Warrant",
+        "reason": "Fell from Highbridge onto the block and was executed on paper"
+      },
+      "ja": {
+        "background": [
+          "ナルの剣アルディスは今日、起きてもいない殺しの罪で首を落とされる。女王に盛るはずの毒が、彼のもとから見つかったのだ。あなたはその毒を煎じた盗賊の巣に潜り込み、証文を手に入れてきた。買い手はアラクラン、代金は支払い済み。だが何も変わらなかった。ハイブリッジの司祭は丁寧に耳を傾け、それから首切り役人に、続けなさいと言った。リーヴォルドがこの判決に大枚をはたき、執行されるところを見たがっていたからだ。",
+          "そこでミラが、役人の顔に盾を叩き込み、判決のほうを執行した。アルディスは自由になり、司祭は命乞いをし、すべてを仕組んだ男が、こらえきれずにみずから姿を現した。リーヴォルド。かつてコロセウムでアルディスと並び立ち、ふたりでナルザルの双剣と謳われた男だ。その終わり方を、どちらもいまだに許していない。「再戦といこうか」とアルディスが言う。頭上では、橋板を長靴が踏み鳴らしている。橋を押さえたのはアラクラン。ミラがあなたを呼んでいる。"
+        ],
+        "defeat": [
+          "持ち場の橋を守れたのは、アラクランの剣術士が、ご親切にも盾を縁のほうから食らわせてくれるまでだった。あなたは橋の高さをそっくり落ち、処刑台の上に着いた。しっかりした造りだ。首置きの台もまだそこにあり、頭は、あつらえたようにぴたりと載った。",
+          "アルディスが振り返る。ほんの一瞬だった。だが彼は前にも、そうして大切なものを失っている。決着がついたとき、砂の上にはリーヴォルドがひとり、ナルの剣とザルの剣を両手に立っていた。少しも嬉しそうではない。「命乞いが聞きたかったのだ」と、誰にともなく言う。その目があなたに落ちた。「こいつは何者だ」。誰も知らない。男は塀にでも腰かけるようにあなたの背に座り、二振りの剣を膝に渡し、しばらくそのままでいた。",
+          "荷車の下から司祭が這い出してきた。書類には処刑が一件、なのに差し出す首がない。ザル神は帳簿にうるさいのだ。司祭は平身低頭して、こちらを使わせていただけまいかと尋ねた。令状の名を線で消し、「剣術士一名」と書き込む。毒の小瓶があなたの帯に挟まれた。席代を払った見物人のために、判決は初めから読み上げ直される。女王様を殺そうとした謀反人がよく見えるようにと、子供がひとり抱き上げられた。",
+          "ウルダハの記録に、あなたはそう記された。ギルドの名も一緒に。ミラの弟子は、ひとり残らず闘技場から締め出される。毒使いと同じ砂を踏みたがる者などいない。彼女には真実を証明することができた。証文がある。だが証文というものにどれほどの値打ちがあるかを、もう学んでいた。彼女はそれを父の墓に供え、風に飛ばされないよう、石をひとつ載せた。"
+        ],
+        "title": "令状の名",
+        "reason": "橋から処刑台へ落ち、書類の上で代わりに処刑された"
+      },
+      "de": {
+        "background": [
+          "Aldis Nald-Klinge soll heute den Kopf verlieren, für einen Mord, der nie geschehen ist. Man hat bei ihm Gift gefunden, das für die Sultana bestimmt war. Du warst unten in der Räuberhöhle, in der es gebraut wurde, und hast den Lieferschein: verkauft an die Alacran, bezahlt. Geändert hat das nichts. Der Priester in Hohenbrück hörte dich höflich an und bat den Scharfrichter fortzufahren, denn Leavold hat für dieses Urteil ein Vermögen ausgegeben und möchte sehen, wie es vollstreckt wird.",
+          "Da nahm Mylla ihnen die Vollstreckung aus der Hand, mit dem Schild im Gesicht des Scharfrichters. Nun ist Aldis frei, der Priester bettelt, und der Mann, der alles eingefädelt hat, ist persönlich erschienen, weil er nicht widerstehen konnte. Leavold stand einst im Kolosseum an Aldis' Seite. Gemeinsam waren sie die Zwillingsschwerter von Nald'thal, und keiner hat dem anderen je verziehen, wie es endete. „Eine Revanche also“, sagt Aldis. Über euch trommeln Stiefel auf die Bohlen. Die Alacran halten die Brücke, und Mylla ruft nach dir."
+        ],
+        "defeat": [
+          "Du hältst dein Ende der Brücke, bis ein Gladiator der Alacran so freundlich ist, dir seinen Schild zu überlassen, mit der Kante voran. Du stürzt die ganze Höhe des Bogens hinab und landest auf dem Schafott. Es ist solide gebaut. Der Richtblock steht noch da, und dein Kopf kommt darauf zu liegen, als hätte man Maß genommen.",
+          "Aldis dreht sich um. Nur einen Augenblick lang, aber so hat er schon einmal alles verloren. Als es vorbei ist, steht Leavold allein im Sand, in den Händen beide Schwerter, das von Nald und das von Thal, und sieht kein bisschen glücklich aus. „Ich wollte, dass er bettelt“, sagt er zu niemandem. Sein Blick fällt auf dich. „Wer soll das sein?“ Keiner weiß es. Er setzt sich auf deinen Rücken wie auf ein Mäuerchen, legt die beiden Klingen über die Knie und bleibt eine Weile so.",
+          "Der Priester ist unter dem Karren hervorgekrochen. In seinen Papieren steht eine Hinrichtung, aber vorzuweisen hat er niemanden, und Thal führt genau Buch. Unter vielen Entschuldigungen fragt er, ob er dich wohl verwenden dürfe. Auf dem Haftbefehl streicht er einen Namen durch und schreibt: ein Stück Gladiator. Das Gift steckt man dir in den Gürtel. Vor einer Menge, die für ihre Plätze bezahlt hat, wird das Urteil noch einmal von vorn verlesen, und ein Kind wird hochgehoben, damit es das Ungeheuer sieht, das die Sultana töten wollte.",
+          "So stehst du nun in den Akten von Ul'dah, und deine Gilde mit dir. Wer bei Mylla gelernt hat, darf das Kolosseum nicht mehr betreten, denn wer stünde schon gern mit Giftmischern im Sand? Sie könnte die Wahrheit beweisen. Sie hat den Lieferschein. Aber inzwischen weiß sie, was ein Schein wert ist, und legt ihn auf das Grab ihres Vaters, unter einen Stein, damit ihn der Wind nicht fortträgt."
+        ],
+        "title": "Der Name im Haftbefehl",
+        "reason": "Von der Brücke aufs Schafott gestürzt und auf dem Papier hingerichtet"
+      },
+      "fr": {
+        "background": [
+          "Aldis, la Lame de Nald, doit perdre la tête aujourd'hui pour un meurtre qui n'a jamais eu lieu. On a trouvé sur lui un poison destiné à la sultane. Vous avez fouillé jusqu'au repaire des brigands qui l'ont distillé, et vous en avez rapporté la facture : vendu aux Alacrán, payé comptant. Cela n'a rien changé. Au Viaduc, le prêtre a écouté poliment vos explications, puis a prié le bourreau de continuer, car Leavold a dépensé une fortune pour ce verdict et tient à le voir exécuté.",
+          "C'est Mylla qui a exécuté quelque chose, en l'occurrence une charge au bouclier dans la figure du bourreau. Aldis est libre, le prêtre supplie, et l'homme qui a tout manigancé est venu en personne, faute d'avoir pu résister. Leavold se tenait autrefois aux côtés d'Aldis dans le Colisée. À eux deux, ils étaient les lames jumelles de Nald'thal, et aucun n'a jamais pardonné à l'autre la façon dont cela s'est terminé. « Une revanche, donc », dit Aldis. Au-dessus de vous, des bottes martèlent les planches. Les Alacrán tiennent le pont, et Mylla vous appelle."
+        ],
+        "defeat": [
+          "Vous tenez votre bout du pont jusqu'à ce qu'un épéiste des Alacrán ait l'amabilité de vous céder son bouclier, la tranche en avant. Vous tombez de toute la hauteur de l'arche et atterrissez sur l'échafaud. C'est du solide. Le billot est encore en place, et votre tête vient s'y poser comme si l'on avait pris ses mesures.",
+          "Aldis se retourne. Cela ne dure qu'un instant, mais c'est ainsi qu'il a déjà tout perdu une fois. Quand c'est fini, Leavold reste seul sur le sable, les deux épées en main, celle de Nald et celle de Thal, et il n'a pas l'air heureux du tout. « Je voulais qu'il supplie », dit-il à personne. Son regard tombe sur vous. « Et ça, qui est-ce ? » Nul ne le sait. Il s'assied sur votre dos comme sur un muret, pose les deux lames en travers de ses genoux et demeure ainsi un moment.",
+          "Le prêtre est sorti de sous la charrette. Il a une exécution dans ses papiers et personne à présenter, or Thal tient ses comptes avec rigueur. Il demande, en s'excusant beaucoup, s'il pourrait disposer de vous. Sur le mandat, il raye un nom et inscrit : gladiateur, un. On glisse le poison dans votre ceinture. Devant une foule qui a payé sa place, on relit la sentence depuis le début, et l'on soulève un enfant pour qu'il voie le monstre qui voulait tuer la sultane.",
+          "C'est ainsi que vous figurez dans les registres d'Ul'dah, et votre guilde avec vous. Le Colisée ferme ses portes à tous les élèves de Mylla, car qui voudrait partager le sable avec des empoisonneurs ? Elle pourrait prouver la vérité. Elle a la facture. Mais elle sait désormais ce que vaut une facture, et elle la dépose sur la tombe de son père, sous une pierre, pour que le vent ne l'emporte pas."
+        ],
+        "title": "Le nom sur le mandat",
+        "reason": "Une chute du pont sur l'échafaud, puis une exécution sur le papier"
+      },
+      "zh": {
+        "background": [
+          "纳尔之剑阿尔迪斯今天要掉脑袋了，罪名是一桩从未发生过的谋杀。有人从他身上搜出了准备用来毒害女王的毒药。你钻进了熬制那种毒药的贼窝，带回了账单：买主是钳蝎帮，货款两清。可是什么也没有改变。跨天桥上的司祭客客气气地听你说完，便请刽子手继续，因为利沃尔德为这份判决花了一大笔钱，想亲眼看着它执行。",
+          "结果是密拉抢先执行了点别的：她一盾牌砸在了刽子手脸上。现在阿尔迪斯重获自由，司祭在讨饶，而布下这一切的男人到底没能忍住，亲自来了。利沃尔德当年在斗技场上与阿尔迪斯并肩而立，两人合称纳尔札尔双剑。后来的事是怎么收场的，谁也没有原谅过谁。“那就重赛一场吧。”阿尔迪斯说。头顶上，靴子把桥板踏得咚咚响。桥已经被钳蝎帮占住，密拉正在喊你。"
+        ],
+        "defeat": [
+          "你守住了自己那一段桥，直到钳蝎帮的一名剑术师好心把盾牌送给了你，用的是盾沿。你从整座桥拱的高度摔了下去，落在行刑台上。台子搭得很结实。断头用的木墩还摆在原处，你的脑袋不偏不倚地枕了上去，像是量好了尺寸似的。",
+          "阿尔迪斯回了一下头。只是一瞬间，可他从前就是这样输掉一切的。等一切结束，沙地上只剩下利沃尔德一个人，纳尔之剑和札尔之剑都在他手里，他却没有半点高兴的样子。“我本想听他求饶的。”他不知对谁说。他的目光落到了你身上。“这又是谁？”没有人知道。他像坐在一堵矮墙上似的，在你背上坐了下来，把两把剑横在膝头，就这么坐了好一会儿。",
+          "司祭从板车底下钻了出来。他的文书上写着今天有一场处决，眼下却交不出人来，而札尔神记账一向严格。他再三道歉，问能不能借你用一用。他把令状上的名字划掉，写上：剑术师一名。那瓶毒药塞进了你的腰带。观众是付过座位钱的，于是判决从头又念了一遍，还有人把孩子高高举起，好让他看清那个想杀女王的叛徒。",
+          "乌尔达哈的案卷里就是这么记载你的，连同你的行会一起。密拉的学生统统被赶出了斗技场，谁愿意跟下毒的人站在同一片沙地上呢？她本可以证明真相，账单就在她手里。可她如今已经明白一张账单值多少分量了，便把它放在父亲的坟前，压上一块石头，免得被风吹走。"
+        ],
+        "title": "令状上的名字",
+        "reason": "你从桥上摔到行刑台，在文书里替人受了刑"
+      }
+    }
+  },
+  {
+    "battles": [34],
+    "note": "Return of the Holyfist (pugilist quest) - Weggfarr Wideaxe, drugged, on Emerald Avenue",
+    "text": {
+      "en": {
+        "background": [
+          "Today was supposed to be Weggfarr Wideaxe's great day. He had called Hamon Holyfist out onto Emerald Avenue, in front of half of Ul'dah, to take the last thing the old man owned. He offered him mercy first, loudly. What he did not know is what you know, having paid for the knowledge with your ribs: that out in the desert, between sandworms and bad jokes, Hamon has remembered everything.",
+          "It was over before Weggfarr had his axe off his shoulder. The crowd did not even see the blow. They saw the big man sit down. For about three breaths it was the most beautiful day in the history of the guild. Then Weggfarr called his hounds out of the side streets, pulled out something wrapped in paper, and breathed it in. His veins have gone black, his skin has gone hard as iron, and he has begun to laugh. Hamon rolls up his sleeves. Chuchuto is at his side. And from the rooftops someone drops down beside you who was not expected at all."
+        ],
+        "defeat": [
+          "You hit him with everything Hamon ever taught you, and break two fingers on his chin. He looks down. He has mislaid his axe somewhere, and he needs something long to hold. He takes you by the ankles.",
+          "It must be said that you are effective. With you he knocks down Rurukuta, who does not dare to parry. With you he clears a fruit stall, a lamp post, and eleven spectators. “Gahahaha! Best axe I ever 'ad!” Your friends cannot strike without striking you, and each time one of them hesitates he swings again. Hamon is the only one who stands still. He could have dodged. He sees your face coming toward him, upside down, and opens his arms to catch you instead.",
+          "When the drug wears off the big man is as tired as a child. He props his elbow on you and surveys the avenue, where nobody is cheering. Then he collects. From Hamon he takes the guild, from Chuchuto the keys, and from you, since a champion needs a weapon, nothing at all: he keeps you. You hang from two nails above the bar of his new tavern, which used to be a training hall, under a brass plate that says WIDEAXE. On feast days he takes you down and shows people how it was done.",
+          "Rurukuta has sworn to fetch you back. He says so every night at the bar, where he works off his master's debts. The story of the Holyfist's return is still told in Ul'dah, for it is a good story and lasts three breaths. People always ask for it to be told only up to there."
+        ],
+        "title": "Weggfarr's New Axe",
+        "reason": "Swung by the ankles as a weapon until none of your friends were standing"
+      },
+      "ja": {
+        "background": [
+          "今日は大斧のヴェッグファルの晴れ舞台になるはずだった。ウルダハ市民の半分が見守るエメラルドアベニューに拳聖のハモンを呼び出し、老人に残った最後のものを奪う。手始めに、聞こえよがしの情けまでかけてみせた。この男が知らず、あなたが肋骨と引き換えに知っていることが、ひとつある。砂漠で、サンドウォームと下手な冗談の合間に、ハモンはすべてを思い出していた。",
+          "ヴェッグファルが肩から斧を下ろすより早く、決着はついた。拳は、群衆の目には映りもしなかった。見えたのは、大男が尻餅をつくところだけだ。三つ息をする間、それはギルドの歴史でいちばん美しい日だった。それからヴェッグファルは路地の猟犬を呼び、紙に包んだ何かを取り出して、吸い込んだ。血管が黒く浮き、肌は鉄のように硬くなり、笑い声が止まらない。ハモンが袖をまくる。隣にはチュチュト。そして屋根の上から、誰も待っていなかった人影がひとつ、あなたの隣に降り立った。"
+        ],
+        "defeat": [
+          "ハモンに教わったすべてを叩き込み、相手の顎で自分の指を二本折った。大男が見下ろしてくる。斧はどこかへやってしまった。何か長くて、握れるものが欲しい。男は、あなたの両足首を掴んだ。",
+          "認めざるを得ないが、あなたは役に立った。あなたを一振りすると、受け止めるに受け止められないルルクタが吹き飛んだ。二振り目で果物の屋台が、三振り目で街灯が、その次に見物人が十一人。「ぎゃはははは！　こんないい斧は初めてだぜ！」仲間の拳は、あなたを殴らずには届かない。ためらうたびに、次の一振りが来る。じっと立っているのは、ハモンだけだった。避けることはできた。だが逆さまのあなたの顔が飛んでくるのを見て、彼は受け止めようと両腕を広げた。",
+          "薬が切れると、大男は子供のようにくたびれていた。あなたに肘をついて、静まりかえった大通りを眺め回す。それから取り立てにかかった。ハモンからはギルドを、チュチュトからは鍵を。あなたからは何も取らない。王者には得物が要るので、あなたごと取っておくことにしたのだ。稽古場を潰して開いた酒場の壁に、あなたは釘二本で掛けられている。真鍮の札には「大斧」とある。祭りの日には下ろして、あのときの振り方を客に披露する。",
+          "必ず取り返す、とルルクタは誓った。毎晩、その酒場の帳場で誓っている。師匠の借金を返すため、そこで働いているのだ。拳聖復活の物語は、ウルダハで今も語られている。いい話で、息を三つする間に終わる。聞き手は決まって、そこまででいい、と言う。"
+        ],
+        "title": "大斧の新しい斧",
+        "reason": "足首を掴まれて武器代わりに振り回され、仲間を残らずなぎ倒した"
+      },
+      "de": {
+        "background": [
+          "Heute sollte Weggfarr Breitaxts großer Tag werden. Er hatte Hamon Götterfaust auf die Smaragdstraße gefordert, vor halb Ul'dah, um dem alten Mann das Letzte zu nehmen, was er noch besaß. Zuerst bot er ihm Gnade an, schön laut. Was er nicht wusste, weißt du, und du hast mit deinen Rippen dafür bezahlt: Draußen in der Wüste, zwischen Sandwürmern und schlechten Witzen, ist Hamon alles wieder eingefallen.",
+          "Es war vorbei, bevor Weggfarr die Axt von der Schulter hatte. Den Schlag hat die Menge gar nicht gesehen. Sie sah nur, wie sich der große Mann hinsetzte. Ungefähr drei Atemzüge lang war es der schönste Tag in der Geschichte der Gilde. Dann rief Weggfarr seine Hunde aus den Seitengassen, zog etwas in Papier Gewickeltes hervor und atmete es ein. Seine Adern sind schwarz geworden, seine Haut hart wie Eisen, und er hat angefangen zu lachen. Hamon krempelt die Ärmel hoch. Chuchuto steht neben ihm. Und vom Dach springt jemand an deine Seite, mit dem keiner gerechnet hat."
+        ],
+        "defeat": [
+          "Du triffst ihn mit allem, was Hamon dir beigebracht hat, und brichst dir an seinem Kinn zwei Finger. Er schaut an sich hinunter. Seine Axt hat er irgendwo verlegt, und er braucht etwas Langes zum Anfassen. Er nimmt dich bei den Knöcheln.",
+          "Man muss sagen, du bist wirkungsvoll. Mit dir fegt er Rurukuta um, der nicht zu parieren wagt. Mit dir räumt er einen Obststand ab, eine Laterne und elf Zuschauer. „Hahaha! So eine gute Axt hatte ich noch nie!“ Deine Freunde können ihn nicht treffen, ohne dich zu treffen, und sooft einer zögert, holt er wieder aus. Nur Hamon steht still. Er hätte ausweichen können. Aber er sieht dein Gesicht auf sich zukommen, verkehrt herum, und breitet stattdessen die Arme aus, um dich aufzufangen.",
+          "Als die Droge nachlässt, ist der Riese müde wie ein Kind. Er stützt den Ellbogen auf dich und betrachtet die Straße, auf der niemand jubelt. Dann kassiert er. Von Hamon nimmt er die Gilde, von Chuchuto die Schlüssel, und von dir gar nichts: Ein Champion braucht eine Waffe, also behält er dich. Du hängst an zwei Nägeln über dem Tresen seiner neuen Schenke, die einmal ein Übungssaal war, über einem Messingschild mit der Aufschrift BREITAXT. An Feiertagen nimmt er dich herunter und zeigt den Leuten, wie es damals ging.",
+          "Rurukuta hat geschworen, dich zurückzuholen. Er schwört es jeden Abend hinter dem Tresen, wo er die Schulden seines Meisters abarbeitet. Die Geschichte von der Rückkehr der Götterfaust erzählt man sich in Ul'dah noch immer, denn sie ist gut und dauert nur drei Atemzüge. Weiter will sie nie jemand hören."
+        ],
+        "title": "Weggfarrs neue Axt",
+        "reason": "An den Knöcheln gepackt und geschwungen, bis kein Freund mehr stand"
+      },
+      "fr": {
+        "background": [
+          "Ce devait être le grand jour de Weggfarr. Il avait convoqué Hamon sur l'avenue de l'Émeraude, devant la moitié d'Ul'dah, pour prendre au vieil homme la dernière chose qu'il possédait. Il lui a d'abord proposé sa clémence, bien fort. Ce qu'il ignorait, vous le savez, et vous l'avez payé de vos côtes : là-bas, dans le désert, entre les vers des sables et les mauvaises plaisanteries, Hamon s'est souvenu de tout.",
+          "C'était fini avant que Weggfarr ait ôté la hache de son épaule. La foule n'a même pas vu le coup. Elle a vu le colosse s'asseoir. Le temps de trois respirations, ce fut le plus beau jour de l'histoire de la guilde. Puis Weggfarr a fait sortir ses chiens des ruelles, a tiré de sa poche quelque chose enveloppé de papier et l'a respiré. Ses veines ont noirci, sa peau est devenue dure comme le fer, et il s'est mis à rire. Hamon retrousse ses manches. Chuchuto est près de lui. Et des toits, quelqu'un que personne n'attendait vient de sauter à vos côtés."
+        ],
+        "defeat": [
+          "Vous le frappez avec tout ce que Hamon vous a enseigné, et vous vous cassez deux doigts sur son menton. Il baisse les yeux. Il a égaré sa hache quelque part, et il lui faut quelque chose de long à empoigner. Il vous prend par les chevilles.",
+          "Il faut avouer que vous êtes efficace. Grâce à vous, il renverse Rurukuta, qui n'ose pas parer. Grâce à vous, il balaie un étal de fruits, un réverbère et onze spectateurs. « Bouahahaha ! J'ai jamais eu une aussi bonne hache ! » Vos amis ne peuvent pas l'atteindre sans vous atteindre, et chaque fois que l'un d'eux hésite, il prend un nouvel élan. Seul Hamon ne bouge pas. Il aurait pu esquiver. Il voit votre visage arriver sur lui, à l'envers, et il ouvre plutôt les bras pour vous rattraper.",
+          "Quand la drogue se dissipe, le géant est fatigué comme un enfant. Il s'accoude sur vous et contemple l'avenue, où personne n'applaudit. Puis il encaisse. À Hamon, il prend la guilde, à Chuchuto les clés, et à vous, rien du tout : un champion a besoin d'une arme, il garde donc l'ensemble. Vous pendez à deux clous au-dessus du comptoir de sa nouvelle taverne, jadis salle d'entraînement, sur une plaque de cuivre où l'on lit « LA GRANDE HACHE ». Les jours de fête, il vous décroche pour montrer aux gens comment il s'y est pris.",
+          "Rurukuta a juré de vous reprendre. Il le jure tous les soirs derrière ce comptoir, où il rembourse les dettes de son maître. On raconte encore à Ul'dah le retour de Hamon, car c'est une belle histoire et elle dure trois respirations. On demande toujours au conteur de s'arrêter là."
+        ],
+        "title": "La nouvelle hache",
+        "reason": "Weggfarr vous prend par les chevilles et fauche tous vos amis avec vous"
+      },
+      "zh": {
+        "background": [
+          "今天本该是大战斧维格法尔的大日子。他把拳圣哈蒙叫到翠玉大街上，当着半个乌尔达哈的面，准备拿走老人手里最后的一样东西。动手之前，他还故意扯着嗓子大发慈悲了一番。他不知道的事，你知道，而且是拿肋骨换来的：在那片沙漠里，在沙虫和蹩脚的笑话之间，哈蒙把一切都想起来了。",
+          "维格法尔还没把斧头从肩上卸下来，胜负就分出来了。围观的人根本没看见那一拳，只看见大块头一屁股坐在了地上。有三次呼吸的工夫，那是行会有史以来最美好的一天。然后维格法尔把猎狗从巷子里叫了出来，掏出一个纸包，凑到鼻子底下吸了进去。他的血管发黑，皮肤硬得像铁，笑声再也停不下来。哈蒙卷起了袖子，秋秋拓站在他身旁。而屋顶上跳下来一个谁都没料到的人，落在了你的身边。"
+        ],
+        "defeat": [
+          "你把哈蒙教的全部本事都招呼在他身上，结果在他下巴上折断了自己的两根手指。他低头看了看。斧头不知道丢在哪儿了，他得找件长点的东西拿在手里。他一把抓住了你的两只脚踝。",
+          "不得不承认，你相当好使。他用你扫倒了不敢招架的鲁鲁库塔，用你掀翻了一个水果摊，一根路灯，外加十一个看热闹的。“哈哈哈哈哈！老子从来没使过这么趁手的斧头！”你的朋友们要打他，就得先打到你，谁稍一迟疑，他就又抡了过来。只有哈蒙站着没动。他本来躲得开。可他看见你倒悬的脸迎面飞来，便张开双臂，想把你接住。",
+          "药劲过去之后，大块头累得像个孩子。他把胳膊肘撑在你身上，望着鸦雀无声的大街。接着他开始收账：从哈蒙那里收走行会，从秋秋拓那里收走钥匙，从你这里什么也没收，因为冠军总得有件兵器，他把你整个儿留下了。练功房改成了他的新酒馆，你就用两颗钉子挂在吧台上方，底下的铜牌写着“大战斧”。逢年过节，他就把你取下来，给客人们演示当年是怎么抡的。",
+          "鲁鲁库塔发过誓，一定要把你抢回来。他每天晚上都在那个吧台后面发誓，他在那里打工，替师父还债。拳圣归来的故事，乌尔达哈至今还有人讲，因为那是个好故事，三次呼吸就讲完了。听的人总是说，讲到这儿就行。"
+        ],
+        "title": "大战斧的新斧头",
+        "reason": "维格法尔抓着你的脚踝当兵器，把你的朋友全抡倒了"
+      }
+    }
+  },
+  {
+    "battles": [28],
+    "note": "Bringing Down the Mountain (marauder quest) - Kujata the aurochs near the Red Rooster Stead",
+    "text": {
+      "en": {
+        "background": [
+          "They call him the Stampeding Mountain. Kujata has walked over La Noscea for years as though nobody lived there, and whatever he leaves standing is eaten by the jackals behind him. Two of those he walked over were a farmer and his wife. Their son Sighard is lying in bed at the Red Rooster Stead with a bandage around his head. He has apologized to you for running off. He has made you promise.",
+          "You do not go alone. Broenbhar, who taught you to split stones, has brought his axe, and Solkwyb has brought everything she knows about closing wounds. The trail was easy to follow: a broken pot, a burst barrel, a cart that is now a pile of kindling. At the end of it the hillside moves. The beast lifts his head from the crushed fence, with a farm gate hanging from one horn like a ribbon, and the jackals sit down around him to wait, as people sit down before a play they have seen before."
+        ],
+        "defeat": [
+          "You strike him squarely between the eyes, with all the strength of which Wyrnzoen was so proud. Kujata blinks. Then he lowers his head, and the farm gate is no longer the only thing hanging there. The tip of the left horn goes in at your collar and out at your belt, through leather and buckles, without scratching you, and when he straightens up, the ground is two fulms below your boots and stays there.",
+          "He does not notice you. That is what one has to understand. For three days you are part of him, like the burrs in his coat. He walks, and you swing. He scratches himself against a windmill, and you are between. He drinks, and you go under. At night the jackals stand on their hind legs and pull at your bootlaces. Broenbhar follows as long as he can, then as long as he can limp, calling your name from farther and farther off.",
+          "The road leads past all the farms, since he prefers farms. People stand behind their shutters and see first the dust, then the beast, then you, nodding to them from on high with every step, as a lord nods from his carriage. “Wasn't that the one the guild had sent?” On the third morning he crosses the yard of the Red Rooster Stead. Sighard has been carried to the window, so that he will not miss the victory. He looks for a long time. He does not cry. He raises his hand a little, and you nod.",
+          "Behind Moraby the belt gives way, and he leaves you lying in a ditch without having known that you were there. Neddard sells what is left of the Stead. In the Marauders' Guild the trophy hook, freshly polished, stays bare, and Wyrnzoen hangs his own axe on it. The boy can walk again in the spring. He no longer speaks of heroes. He asks people what the highest cliff in the region is, and how fast an aurochs can turn."
+        ],
+        "title": "A Ribbon on the Horn",
+        "reason": "Kujata wore you on his horn for three days and never noticed"
+      },
+      "ja": {
+        "background": [
+          "人は「動く山」と呼ぶ。クジャタは何年もの間、誰も住んでいないかのようにラノシアを踏み歩き、倒れ残ったものは、あとに続くジャッカルが食べた。踏み越えられた者の中に、ある農夫とその妻がいた。息子のシガードは今、頭に包帯を巻いてレッドルースター農場の寝床にいる。勝手に飛び出したことを、あなたに謝った。そして、約束をさせた。",
+          "ひとりで行くのではない。岩の割り方を教えてくれたブルーンバルが斧を担ぎ、ソルクウィブは傷を塞ぐ術をありったけ携えてきた。足跡をたどるのはたやすかった。割れた壺、弾けた樽、薪の山になった荷車。その先で、丘の斜面が動いた。踏み潰した柵の間から獣が頭をもたげる。片方の角には農家の木戸が、リボンのようにぶら下がっていた。ジャッカルたちがまわりに腰を下ろし、待ち始める。筋を知っている芝居が始まるのを待つ客のように。"
+        ],
+        "defeat": [
+          "ヴィルンズーンが誇らしげに語ってくれた力のすべてで、あなたは獣の眉間を打った。クジャタは瞬きをした。それから頭を下げ、ぶら下がっているのは木戸だけではなくなった。左の角の先が襟から入り、帯のところへ抜けていく。革と留め金を貫いて、体には傷ひとつつけずに。獣が頭を上げると、地面は靴の二フルム下にあり、そのまま戻ってこなかった。",
+          "獣は、あなたに気づいていない。そこが肝心なところだ。三日の間、あなたは毛に絡んだひっつき虫と同じく、獣の一部だった。歩けば揺れる。風車に体を擦りつければ、その間に挟まる。水を飲めば沈む。夜にはジャッカルが後ろ足で立ち、靴紐を引っ張った。ブルーンバルは歩ける限り追い、足を引きずれる限り追い、あなたの名を呼ぶ声はだんだん遠くなっていった。",
+          "農家を好む獣なので、道はあらゆる農家の前を通る。人々は鎧戸の陰から、まず土煙を、次に獣を、それからあなたを見た。一歩ごとに、馬車の上の領主のように高いところから会釈をしていく。「あれ、ギルドがよこした人じゃないのかい」。三日目の朝、獣はレッドルースター農場の庭を横切った。勝利を見逃さないようにと、シガードは窓辺まで抱いてきてもらっていた。長いこと見ていた。泣きはしない。小さく手を上げると、あなたは頷いた。",
+          "モラビーを過ぎたあたりで帯が切れ、獣はあなたを溝に残していった。いたことも知らないままに。ネッダードは農場の残りを売り払う。斧術士ギルドでは、磨き上げた獲物掛けが空いたままで、ヴィルンズーンはそこに自分の斧を掛けた。春になると、少年は歩けるようになった。もう英雄の話はしない。このあたりでいちばん高い崖はどこか、巨牛はどれくらいの速さで曲がれるのか、と人に訊いて回っている。"
+        ],
+        "title": "角のリボン",
+        "reason": "クジャタの角に引っかかったまま三日間、気づかれもせず運ばれた"
+      },
+      "de": {
+        "background": [
+          "Man nennt ihn den wandelnden Berg. Seit Jahren läuft Kujata über La Noscea, als wohnte dort niemand, und was er stehen lässt, fressen die Schakale hinter ihm. Unter denen, über die er hinweggelaufen ist, waren ein Bauer und seine Frau. Ihr Sohn Sighard liegt mit einem Verband um den Kopf in der Gockelburg. Er hat sich bei dir entschuldigt, dass er weggelaufen ist. Und er hat dir ein Versprechen abgenommen.",
+          "Du gehst nicht allein. Broenbhar, der dir das Steinespalten beigebracht hat, bringt seine Axt mit, und Solkwyb alles, was sie über das Schließen von Wunden weiß. Die Spur war leicht zu finden: ein zerbrochener Krug, ein geborstenes Fass, ein Wagen, der jetzt ein Haufen Kleinholz ist. An ihrem Ende bewegt sich der Hang. Das Tier hebt den Kopf aus dem zertretenen Zaun, an einem Horn hängt wie ein Schleifchen ein Gatter, und die Schakale setzen sich ringsum hin und warten, wie man sich vor ein Stück setzt, das man schon kennt."
+        ],
+        "defeat": [
+          "Du triffst ihn genau zwischen die Augen, mit all der Kraft, auf die Wyrnzoen so stolz war. Kujata blinzelt. Dann senkt er den Kopf, und das Gatter ist nicht mehr das Einzige, was dort hängt. Die Spitze des linken Horns fährt dir am Kragen hinein und am Gürtel wieder heraus, durch Leder und Schnallen, ohne dich auch nur zu ritzen, und als er sich aufrichtet, ist der Boden zwei Fulm unter deinen Stiefeln und bleibt dort.",
+          "Er bemerkt dich nicht. Das muss man verstehen. Drei Tage lang gehörst du zu ihm wie die Kletten in seinem Fell. Er geht, und du schaukelst. Er scheuert sich an einer Windmühle, und du bist dazwischen. Er trinkt, und du tauchst unter. Nachts stellen sich die Schakale auf die Hinterbeine und zupfen an deinen Schnürsenkeln. Broenbhar folgt, solange er laufen kann, und dann, solange er humpeln kann, und ruft deinen Namen aus immer größerer Ferne.",
+          "Der Weg führt an allen Höfen vorbei, denn Höfe mag er. Die Leute stehen hinter den Fensterläden und sehen erst den Staub, dann das Tier und dann dich, wie du ihnen bei jedem Schritt von hoch oben zunickst, so wie Herrschaften aus der Kutsche nicken. „War das nicht unsere Hilfe von der Gilde?“ Am dritten Morgen durchquert er den Hof der Gockelburg. Man hat Sighard ans Fenster getragen, damit er den Sieg nicht verpasst. Er schaut lange. Er weint nicht. Er hebt ein wenig die Hand, und du nickst.",
+          "Hinter Moraby reißt der Gürtel, und er lässt dich in einem Graben zurück, ohne je gewusst zu haben, dass du da warst. Neddard verkauft, was von der Gockelburg übrig ist. In der Marodeurgilde bleibt der frisch polierte Trophäenhaken leer, und Wyrnzoen hängt seine eigene Axt daran. Im Frühjahr kann der Junge wieder laufen. Von Helden spricht er nicht mehr. Er fragt die Leute, wo hier die höchste Klippe ist und wie schnell ein Auerochse wenden kann."
+        ],
+        "title": "Schleifchen am Horn",
+        "reason": "Drei Tage trug dich Kujata am Horn umher und merkte es nicht einmal"
+      },
+      "fr": {
+        "background": [
+          "On l'appelle la montagne qui marche. Depuis des années, Kujata traverse Noscea comme si personne n'y habitait, et ce qu'il laisse debout, les chacals qui le suivent le dévorent. Parmi ceux qu'il a piétinés, il y avait un fermier et sa femme. Leur fils Sighard est alité à la Métairie du Coq rouge, la tête bandée. Il vous a demandé pardon d'avoir fugué. Il vous a fait promettre.",
+          "Vous n'y allez pas sans compagnie. Broenbhar, qui vous a appris à fendre les pierres, a pris sa hache, et Solkwyb, tout ce qu'elle sait de l'art de refermer les plaies. La piste était facile à suivre : un pot cassé, un tonneau éventré, un chariot réduit en petit bois. Au bout, c'est le flanc de la colline qui bouge. La bête lève la tête de la clôture écrasée, une barrière de ferme accrochée à une corne comme un ruban, et les chacals s'assoient tout autour pour attendre, comme on s'assied devant une pièce que l'on connaît déjà."
+        ],
+        "defeat": [
+          "Vous le frappez en plein entre les deux yeux, de toute cette force dont Wyrnzoen était si fier. Kujata cligne des paupières. Puis il baisse la tête, et la barrière n'est plus la seule chose à pendre là. La pointe de la corne gauche entre par votre col et ressort à la ceinture, à travers cuir et boucles, sans vous égratigner, et quand il se redresse, le sol est deux fulms sous vos bottes, et il y reste.",
+          "Il ne vous remarque pas. C'est cela qu'il faut comprendre. Pendant trois jours, vous faites partie de lui, comme les bardanes dans son poil. Il marche, vous vous balancez. Il se gratte contre un moulin, vous êtes entre les deux. Il boit, vous plongez. La nuit, les chacals se dressent sur leurs pattes arrière pour tirer sur vos lacets. Broenbhar suit tant qu'il peut marcher, puis tant qu'il peut boiter, en criant votre nom de plus en plus loin.",
+          "Le chemin passe devant toutes les fermes, car il aime les fermes. Derrière leurs volets, les gens voient d'abord la poussière, puis la bête, puis vous, qui les saluez de là-haut d'un signe de tête à chaque pas, comme un seigneur dans son carrosse. « Ce n'était pas notre renfort de la guilde, ça ? » Le troisième matin, il traverse la cour du Coq rouge. On a porté Sighard à la fenêtre pour qu'il ne manque pas la victoire. Il regarde longtemps. Il ne pleure pas. Il lève un peu la main, et vous hochez la tête.",
+          "Passé Moraby, la ceinture cède, et il vous laisse dans un fossé sans avoir jamais su que vous étiez là. Neddard vend ce qui reste de la métairie. À la Guilde des maraudeurs, le crochet à trophées, fraîchement astiqué, demeure vide, et Wyrnzoen y suspend sa propre hache. Au printemps, le garçon remarche. Il ne parle plus de héros. Il demande aux gens où se trouve la plus haute falaise de la région, et en combien de temps un aurochs peut tourner."
+        ],
+        "title": "Le ruban sur la corne",
+        "reason": "Kujata vous promène trois jours au bout d'une corne sans le remarquer"
+      },
+      "zh": {
+        "background": [
+          "人们管它叫“会走的山”。多年来，库加塔在拉诺西亚的土地上走来走去，就像那里根本没住着人，它没踩倒的东西，全进了身后那群黑豺的肚子。在它踩过去的人当中，有一个农夫和他的妻子。他们的儿子西盖尔德头上缠着绷带，躺在赤血雄鸡农场的床上。他为自己偷跑出去向你道了歉，还要你答应他一件事。",
+          "你不是独自去的。教你劈石头的布伦巴尔扛来了他的斧头，索尔克维布带来了她所有的疗伤本领。踪迹很好找：一只打碎的陶罐，一只爆开的木桶，一辆变成了柴火堆的马车。踪迹尽头，山坡动了。巨兽从踩烂的篱笆里抬起头来，一只角上挂着农家的栅栏门，像系了条缎带。黑豺们在四周坐下来等着，就像观众坐在一出早已看过的戏跟前。"
+        ],
+        "defeat": [
+          "你用上了威尔恩兹恩引以为傲的全部力气，正正地劈在它的两眼之间。库加塔眨了眨眼。接着它低下头，角上挂着的便不只是那扇栅栏门了。左角的角尖从你的领口进去，从腰带那儿出来，穿过了皮革和带扣，却没有划破你一点皮。等它抬起头，地面已经在你靴底两尺以下，并且一直待在那里。",
+          "它没有发现你。这一点必须弄明白。整整三天，你就像粘在它毛上的苍耳，成了它身上的一部分。它走，你就晃。它靠着风车蹭痒，你就夹在中间。它喝水，你就沉下去。夜里，黑豺们用后腿站起来，拉扯你的鞋带。布伦巴尔能走的时候跟着走，走不动了便一瘸一拐地跟，喊你名字的声音一天比一天远。",
+          "它喜欢农庄，所以一路经过了所有的农庄。人们躲在百叶窗后面，先看见尘土，再看见巨兽，然后看见你，高高在上，它走一步，你就朝大家点一下头，像坐在马车上的老爷。“那不是行会派来的人吗？”第三天早晨，它穿过了赤血雄鸡农场的院子。为了不让西盖尔德错过胜利，大人们把他抱到了窗前。他看了很久。他没有哭，只是微微抬了抬手，而你点了点头。",
+          "过了莫拉比，腰带断了，它把你留在一条水沟里，从头到尾都不知道你来过。内达尔德卖掉了农场剩下的一切。斧术师行会里，那只擦得锃亮的战利品挂钩一直空着，后来威尔恩兹恩把自己的斧头挂了上去。开春以后，那孩子又能走路了。他不再提什么英雄，只是逢人就问，这一带最高的悬崖在哪里，一头巨牛转弯能有多快。"
+        ],
+        "title": "牛角上的缎带",
+        "reason": "库加塔把你挂在角上走了三天，自始至终都没有发觉"
+      }
+    }
+  },
+  {
+    "battles": [10],
+    "note": "Proof of Might (lancer quest) - Foulques of the Mist, last duel in the North Shroud",
+    "text": {
+      "en": {
+        "background": [
+          "Foulques was once a member of the Lancers' Guild. He and his friends stole from the guild's chest, out of hunger, and agreed to confess together. He stepped forward first. The others looked at their boots. Of course it was the Duskwight, people said. In his cell he swore that he would never be weak again, and he has kept his word so thoroughly that today he set a nest of wurms on a party of novices, in order to improve their characters.",
+          "You pulled one of them out alive. Ywain, who has been patient with the man for longer than anyone else would have been, sent you off with the saddest order he ever gave: do what must be done. Now Foulques is waiting for you in the mist of the North Shroud, wet through and perfectly calm. “What kept you?” he asks. He is not waiting for an apology. In all Gridania you are the only one he considers a lancer, and therefore he needs to kill you. After that nobody will be able to say that he was wrong."
+        ],
+        "defeat": [
+          "He wins, and he is the first to be surprised by it. He stands over you with a raised spear, listening, as if somewhere a bell ought to ring. Nothing rings. A frog resumes its evening. “You see?” says Foulques. “You do see?” You do not answer, and it occurs to him that this is the first time anyone has heard him out.",
+          "So he lights a fire and sits you down on the other side of it, with your back against a stump, your hands on your knees and your head tilted as though you were paying attention. He explains everything. He goes through the duel thrust by thrust and shows you where you hesitated, using a twig. He tells you the names of the friends who looked at their boots. Toward midnight your head sinks, and he taps it up again with the butt of his spear, quite gently, for he has waited a long time for such a pupil. “Now repeat it,” he says, and then he repeats it for you.",
+          "In the morning he carries you to Gridania on his back, through the middle of the town, talking over his shoulder the whole way. The Wood Wailers reach for their spears and see your face and let them sink. He walks into the guild and puts you down in the front row of the training hall, among the novices. “This one has understood,” he tells them. “This one did not run.” One boy begins to sob. Foulques corrects his posture.",
+          "Ywain offers him the chair himself. He does so in order that no one else will have to step forward, and nobody looks up from his boots. From now on, the lessons are held in the woods at night. You are brought along each time, for as long as that is possible, and are praised as an example. By the end of the winter there are more pupils like you than of the other kind."
+        ],
+        "title": "The Perfect Pupil",
+        "reason": "Foulques sat you by his fire and lectured you until dawn"
+      },
+      "ja": {
+        "background": [
+          "フールクは昔、槍術士ギルドの一員だった。飢えに負けて仲間とギルドの金に手をつけ、皆で名乗り出ようと決めた。真っ先に前へ出たのは彼だった。残りの者は、自分の靴を見ていた。やっぱりシェーダーか、と人々は言った。二度と弱くはなるまいと、彼は牢の中で誓った。その誓いを守り抜いた果てに、今日はワームの群れを新米たちにけしかけている。根性を鍛えてやるためだそうだ。",
+          "あなたはそのうちのひとりを生きて連れ出した。誰よりも長くこの男に辛抱してきたイウェインは、生涯でいちばん悲しい命令を下す。なすべきことをなせ、と。フールクは今、北部森林の霧の中であなたを待っていた。ずぶ濡れで、落ち着き払っている。「遅かったな」と彼は言う。詫びを待っているのではない。グリダニアでただひとり、槍術士と認めたのがあなたなのだ。だから、殺さなければならない。そうすれば、自分が間違っていたと言える者は、もう誰もいなくなる。"
+        ],
+        "defeat": [
+          "彼は勝った。そして、それにいちばん驚いたのは彼自身だった。槍を振り上げたまま、どこかで鐘が鳴るはずだというように、耳を澄ましている。何も鳴らない。蛙が一匹、また鳴き始めた。「わかったか」とフールクは言う。「わかっただろう？」あなたは答えない。最後まで話を聞いてもらえたのは初めてだと、彼はふと気がついた。",
+          "そこで火を熾し、向かいにあなたを座らせた。切り株に背をもたせ、手は膝に、首は聞き入っているように少し傾けて。彼はすべてを説いた。決闘を一突きずつおさらいし、どこで迷ったかを小枝で示してみせる。靴を見ていた仲間の名も、ひとりずつ教えてくれた。夜半、あなたの首が落ちると、石突きで軽く持ち上げた。じつに優しい手つきだった。こういう弟子を、ずっと待っていたのだから。「繰り返してみろ」と彼は言い、代わりに自分で繰り返した。",
+          "朝になると、彼はあなたを背負ってグリダニアの町の真ん中を歩いた。道すがら、ずっと肩越しに話しかけている。鬼哭隊は槍に手を伸ばし、あなたの顔を見て、その手を下ろした。彼はギルドへ入り、稽古場の最前列、新米たちの間にあなたを座らせる。「こいつは理解した」と彼は言った。「こいつは逃げなかった」。少年がひとり、しゃくり上げた。フールクはその背筋を直してやる。",
+          "イウェインは、みずから席を譲った。これ以上、誰も前へ出なくて済むように。靴から目を上げる者はいなかった。稽古は、夜の森で行われることになる。できなくなる日まで、あなたは毎回連れていかれ、手本として褒められた。冬が終わる頃には、あなたと同じような弟子のほうが、そうでない弟子よりも多くなっていた。"
+        ],
+        "title": "理想の弟子",
+        "reason": "フールクに焚き火の前へ座らされ、夜明けまで説教を聞かされた"
+      },
+      "de": {
+        "background": [
+          "Foulques gehörte einst selbst zur Pikeniergilde. Er und seine Freunde bestahlen die Gildenkasse, weil sie hungerten, und beschlossen, es gemeinsam zu gestehen. Er trat als Erster vor. Die anderen betrachteten ihre Stiefel. Natürlich, der Dunkelalb, sagten die Leute. In der Zelle schwor er sich, nie wieder schwach zu sein, und er hat so gründlich Wort gehalten, dass er heute ein Nest Würmer auf eine Schar Neulinge losgelassen hat, um ihren Charakter zu festigen.",
+          "Einen von ihnen hast du lebend herausgeholt. Ywain, der mit diesem Mann länger Geduld hatte als irgendwer sonst, gab dir den traurigsten Befehl seines Lebens: Tu, was getan werden muss. Nun wartet Foulques im Nebel des Nordwalds auf dich, nass bis auf die Haut und vollkommen ruhig. „Was hat dich aufgehalten?“, fragt er. Auf eine Entschuldigung wartet er nicht. In ganz Gridania nimmt er nur dich als Lanzenkämpfer ernst, und deshalb muss er dich töten. Danach kann niemand mehr behaupten, er hätte sich geirrt."
+        ],
+        "defeat": [
+          "Er siegt, und keiner ist davon überraschter als er. Mit erhobenem Spieß steht er über dir und lauscht, als müsste irgendwo eine Glocke läuten. Es läutet nichts. Ein Frosch quakt weiter. „Siehst du?“, sagt Foulques. „Du siehst es doch ein?“ Du antwortest nicht, und ihm fällt auf, dass ihn zum ersten Mal jemand hat ausreden lassen.",
+          "Also macht er ein Feuer und setzt dich auf die andere Seite, den Rücken an einem Baumstumpf, die Hände auf den Knien, den Kopf geneigt, als würdest du zuhören. Er erklärt dir alles. Er geht das Duell Stoß für Stoß durch und zeigt dir mit einem Zweig, wo du gezögert hast. Er nennt dir die Namen der Freunde, die ihre Stiefel betrachtet haben. Gegen Mitternacht sinkt dein Kopf herab, und er hebt ihn mit dem Schaftende wieder an, ganz sanft, denn auf so jemanden hat er lange gewartet. „Und nun wiederhole“, sagt er und wiederholt es dann für dich.",
+          "Am Morgen trägt er dich auf dem Rücken nach Gridania, mitten durch die Stadt, und redet die ganze Zeit über die Schulter mit dir. Die Wachen des Klageregiments greifen nach den Spießen, sehen dein Gesicht und lassen sie sinken. Er betritt die Gilde und setzt dich im Übungssaal in die erste Reihe, mitten unter die Neulinge. „Hier sitzt jemand, der verstanden hat“, sagt er. „Hier sitzt jemand, der nicht weggelaufen ist.“ Ein Junge fängt an zu schluchzen. Foulques korrigiert seine Haltung.",
+          "Ywain bietet ihm den Platz selbst an, damit kein anderer mehr vortreten muss, und niemand hebt den Blick von den Stiefeln. Von nun an findet der Unterricht nachts im Wald statt. Dich nimmt man jedes Mal mit, solange es geht, und lobt dich als Vorbild. Als der Winter zu Ende geht, hat Foulques mehr Schüler von deiner Sorte als von der anderen."
+        ],
+        "title": "Vorbildlich still",
+        "reason": "Foulques setzte dich an sein Feuer und hielt dir Vorträge bis zum Morgen"
+      },
+      "fr": {
+        "background": [
+          "Foulques fut jadis membre de la Guilde des maîtres d'hast. Poussés par la faim, ses amis et lui avaient puisé dans la caisse, et ils avaient décidé de l'avouer ensemble. Il s'est avancé le premier. Les autres ont regardé leurs bottes. « Évidemment, le Crépusculaire », a-t-on dit. Dans sa cellule, il s'est juré de ne plus jamais être faible, et il a si bien tenu parole qu'aujourd'hui, il a lâché un nid de vers sur un groupe de novices, afin de leur forger le caractère.",
+          "Vous en avez tiré un de là, vivant. Ywain, qui a eu avec cet homme plus de patience que quiconque, vous a donné l'ordre le plus triste de sa vie : faites ce qui doit être fait. Foulques vous attend maintenant dans la brume de la Forêt du nord, trempé jusqu'aux os et parfaitement calme. « Qu'est-ce qui vous a retardé ? » demande-t-il. Il n'attend pas d'excuses. Dans tout Gridania, il n'y a que vous qu'il juge digne de tenir une lance, et c'est pourquoi il doit vous tuer. Après cela, plus personne ne pourra dire qu'il avait tort."
+        ],
+        "defeat": [
+          "Il gagne, et il est le premier surpris. Debout au-dessus de vous, la lance levée, il tend l'oreille, comme si une cloche devait sonner quelque part. Rien ne sonne. Une grenouille reprend sa soirée. « Vous voyez ? dit Foulques. Vous voyez bien ? » Vous ne répondez pas, et il s'aperçoit que, pour la première fois, on l'a laissé parler jusqu'au bout.",
+          "Alors il allume un feu et vous installe de l'autre côté, le dos contre une souche, les mains sur les genoux, la tête penchée comme si vous écoutiez. Il vous explique tout. Il reprend le duel coup par coup et vous montre avec une brindille à quel moment vous avez hésité. Il vous dit le nom des amis qui regardaient leurs bottes. Vers minuit, votre tête retombe, et il la relève du talon de sa lance, très doucement, car il attendait depuis longtemps quelqu'un comme vous. « Répétez, maintenant », dit-il, et il répète à votre place.",
+          "Le matin, il vous porte sur son dos jusqu'à Gridania, en pleine ville, sans cesser de vous parler par-dessus l'épaule. Les vigiles sombres empoignent leurs lances, voient votre visage et les abaissent. Il entre à la guilde et vous assied au premier rang de la salle d'exercice, parmi les novices. « Voici quelqu'un qui a compris, leur dit-il. Voici quelqu'un qui n'a pas fui. » Un garçon éclate en sanglots. Foulques rectifie sa posture.",
+          "Ywain lui cède la place de lui-même, pour que nul autre n'ait à s'avancer, et personne ne lève les yeux de ses bottes. Désormais, les leçons ont lieu la nuit, dans les bois. On vous y emmène chaque fois, aussi longtemps que c'est possible, et l'on vous cite en exemple. À la fin de l'hiver, les élèves de votre espèce sont plus nombreux que les autres."
+        ],
+        "title": "L'élève modèle",
+        "reason": "Foulques vous assied près du feu et vous fait la leçon jusqu'à l'aube"
+      },
+      "zh": {
+        "background": [
+          "富尔克从前也是枪术师行会的人。他和几个朋友饿得没办法，动了行会的钱箱，后来说好了一起去认罪。他第一个站了出来，其他人都低头看着自己的靴子。大家说，果然是黑影之民干的。他在牢里发誓，再也不要软弱下去。这个誓言他守得实在彻底，以至于今天放出一窝虫子去咬一队新人，说是为了磨炼他们的心性。",
+          "你救出了其中一个。伊维因对这个人的耐心比谁都长，这一次，他下了此生最悲伤的一道命令：该做什么，就去做吧。现在，富尔克正在北部林区的雾里等你，浑身湿透，平静得出奇。“怎么才来？”他问。他等的不是道歉。在整个格里达尼亚，他只承认你一个人是枪术师，所以他必须杀了你。在那之后，就再也没有人能说他错了。"
+        ],
+        "defeat": [
+          "他赢了，而最感到意外的是他自己。他高举着枪站在你跟前，侧耳细听，仿佛什么地方该敲响一口钟。什么也没有响。一只青蛙接着叫了起来。“你看见了吧？”富尔克说，“你总该明白了吧？”你没有回答，而他忽然想到，这还是头一回有人从头到尾听他把话说完。",
+          "于是他生了一堆火，让你坐在对面，背靠树桩，双手放在膝上，脑袋微微歪着，像在认真听讲。他把一切都讲给你听。他一枪一枪地复盘这场决斗，用小树枝指出你在哪里犹豫了。他告诉你那些低头看靴子的朋友都叫什么名字。将近半夜，你的头垂了下去，他就用枪尾轻轻把它托起来，动作十分温和，因为这样的徒弟，他已经等了很久很久。“来，复述一遍。”他说，然后替你复述了一遍。",
+          "天亮以后，他背着你走回格里达尼亚，从城中心穿过，一路上不停地扭头跟你说话。鬼哭队的人抓起长枪，看见你的脸，又把枪放了下去。他走进行会，把你安置在练功场的第一排，坐在新人们中间。“这位已经领悟了。”他对他们说，“这位没有逃跑。”有个男孩抽泣起来。富尔克走过去，纠正了他的坐姿。",
+          "伊维因主动让出了自己的位置，好让别人都不必再站出来，而所有人都低头看着自己的靴子。从此，课都安排在夜里的森林。只要还办得到，他们每次都会带上你，拿你当榜样来夸。到冬天快过完的时候，像你这样的徒弟，已经比另一种徒弟多了。"
+        ],
+        "title": "最理想的徒弟",
+        "reason": "富尔克让你坐在火堆前，给你讲课一直讲到天亮"
+      }
+    }
+  },
+  {
+    "battles": [3],
+    "note": "The One That Got Away (archer quest) - Pawah Mujuuk the Ghost and her falconer near Issom-Har",
+    "text": {
+      "en": {
+        "background": [
+          "When Silvairre was a young sentry, a captured poacher looked him in the eye and begged to be let go to her wounded comrade. There was no comrade. It cost him his place in the Gods' Quiver, and he has been polite to no one since. Now he has found her trail again. He went after her alone, naturally, and told you and Leih not to follow. He covers his mouth when he lies, so you followed.",
+          "He has taken a bone whistle from a band of poachers. Pawah Mujuuk's people call each other with such things. Not far from Issom-Har, through a hollow trunk, lies a clearing where two streams meet, and in the middle of it stands the bait: you. On his honor as an archer, Silvairre has sworn that you will not be harmed. You have blown the whistle. A falcon answers from somewhere overhead. Then they step out between the trees, white face paint and drawn bows, and their leader looks at you, and sighs, and says that she should have trusted her gut."
+        ],
+        "defeat": [
+          "“Oiled arrows!” Silvairre shouts, a moment after you have discovered it. You beat out your sleeve, and while you are busy with that, the falconer whistles, and the rest is feathers. Pawah strolls over. She plucks the bone whistle from between your teeth, wipes it on your collar, and blows three notes that nobody had taught you. “That's how ye do it, darlin'.” All around the clearing more of them stand up.",
+          "A young falcon has to learn to stoop on a lure. Usually that is a bundle of feathers on a string. The falconer has three young ones, and her bundle is worn out, so they stick a few pigeon wings under your straps, run a line over a branch, and haul you up. She makes you swing, and calls, and the birds come down one after another and hit you in the chest at full speed. They are rewarded each time with a strip of meat. By the second hour they come of their own accord.",
+          "Leih and Silvairre are tied back to back with a good view. “Look me in the eye an' beg,” says Pawah to the Elezen. He does. He does it at once, for you, without a hand before his mouth, and he does it badly, because he has no practice. She studies him for a long while. “D'ye know,” she says, “I almost believed ye.” And she nods to the girl with the rope to go again.",
+          "They leave you turning above the water. Luciane sends out everyone she has, and the forest sends back an occasional hat. In autumn the stags are gone from the South Shroud, then the bears. Travelers learn to stand quite still when they hear three notes on a bone whistle. The falcons of the Coeurlclaws have become famous. It is said that they will stoop on an archer all by themselves."
+        ],
+        "title": "The Falconer's Lure",
+        "reason": "Strung from a branch so Pawah's falcons could learn to strike"
+      },
+      "ja": {
+        "background": [
+          "若い見張りだった頃、シルヴェルは捕らえた密猟者に、怪我をした仲間のもとへ行かせてほしいと、目を見て懇願された。仲間などいなかった。彼は神勇隊の席を失い、以来、誰にも愛想よくしたことがない。その女の足取りを、ついに掴んだのだ。当然のようにひとりで追い、あなたとレイには、ついてくるなと言った。嘘をつくとき、彼は口元を手で覆う。だから、ついてきた。",
+          "彼は密猟者の一団から骨笛を奪っていた。パワ・ムジュークの一味は、これで呼び合う。イソム・ハーの穴蔵からほど近く、洞になった倒木をくぐった先に、ふたつの流れが出会う空き地がある。その真ん中に、囮が立っている。あなただ。弓術士の誇りにかけて指一本触れさせない、とシルヴェルは誓った。あなたは笛を吹いた。頭上のどこかで鷹が答える。やがて木々の間から、白い化粧と引き絞った弓が現れた。頭目の女はあなたを見て、ため息をつき、やっぱり勘を信じりゃよかったと言った。"
+        ],
+        "defeat": [
+          "「火矢だ！」とシルヴェルが叫んだのは、あなたが身をもって知ったすぐあとだった。袖の火を叩いているうちに、鷹使いの笛が鳴り、あとは羽ばたきばかりになる。パワがぶらりと歩いてきた。あなたの歯の間から骨笛を抜き取り、襟で拭い、誰も教えてくれなかった三つの音を吹いてみせる。「こうやるんだよ、かわいこちゃん」。空き地のぐるりで、さらに多くの影が立ち上がった。",
+          "若い鷹には、囮へ舞い降りることを覚えさせねばならない。普通は紐の先に羽根の束をつける。鷹使いには若鳥が三羽いて、羽根束はもう擦り切れていた。そこであなたの革帯に鳩の翼を二、三枚挟み、枝に綱をかけて吊り上げる。揺らし、呼ぶ。鳥は一羽ずつ急降下し、全速で胸当てにぶつかってきた。当たるたびに肉を一切れもらう。二時間目には、呼ばれなくても来るようになった。",
+          "レイとシルヴェルは、よく見える場所に背中合わせで縛られている。「あたしの目を見て、お願いしてごらん」とパワがエレゼンに言った。彼は、した。ためらいもせず、あなたのために、口元を手で覆いもせずに。慣れていないので、へたくそだった。女は長いことその顔を眺めていた。「ねえ」と彼女は言う。「もうちょっとで信じるところだったよ」。そして綱を持つ娘に、もう一度、と頷いた。",
+          "あなたは水の上で回り続けるまま置いていかれた。ルシアヌは動ける者を残らず送り出し、森はときおり帽子をひとつ返してきた。秋には南部森林から鹿が消え、それから熊が消えた。旅人たちは、骨笛の三つの音を聞いたら身動きひとつしないことを覚える。豹爪団の鷹は名高くなった。弓術士と見れば、命じられなくても舞い降りるのだという。"
+        ],
+        "title": "鷹の稽古",
+        "reason": "枝から吊るされ、パワの若い鷹たちの囮にされた"
+      },
+      "de": {
+        "background": [
+          "Als Silvairre ein junger Posten war, sah ihm eine gefangene Wilderin in die Augen und flehte, er möge sie zu ihrer verwundeten Gefährtin lassen. Es gab keine Gefährtin. Das kostete ihn seinen Platz in Nophicas Schar, und seither ist er zu niemandem mehr höflich gewesen. Nun hat er ihre Spur wiedergefunden. Natürlich zog er allein los und verbot Leih und dir, ihm zu folgen. Beim Lügen hält er sich die Hand vor den Mund. Also seid ihr ihm gefolgt.",
+          "Er hat einer Bande von Wilderern eine Knochenpfeife abgenommen. Mit so etwas rufen Pawah Mujuuks Leute einander. Unweit von Issom-Har, durch einen hohlen Stamm hindurch, liegt eine Lichtung, auf der sich zwei Bäche treffen, und mittendrin steht der Köder: du. Bei seiner Ehre als Waldläufer hat Silvairre geschworen, dass dir nichts geschieht. Du hast die Pfeife geblasen. Irgendwo oben antwortet ein Falke. Dann treten sie zwischen den Bäumen hervor, weiß bemalte Gesichter und gespannte Bögen, und ihre Anführerin sieht dich an, seufzt und sagt, sie hätte auf ihr Bauchgefühl hören sollen."
+        ],
+        "defeat": [
+          "„Brandpfeile!“, ruft Silvairre, kurz nachdem du es selbst herausgefunden hast. Du schlägst deinen Ärmel aus, und während du damit beschäftigt bist, pfeift die Falknerin, und der Rest sind Federn. Pawah kommt herübergeschlendert. Sie zieht dir die Knochenpfeife zwischen den Zähnen hervor, wischt sie an deinem Kragen ab und bläst drei Töne, die dir keiner beigebracht hatte. „So geht das, Schätzchen.“ Rund um die Lichtung stehen noch mehr von ihnen auf.",
+          "Ein junger Falke muss lernen, auf das Federspiel zu stoßen. Gewöhnlich ist das ein Bündel Federn an einer Schnur. Die Falknerin hat drei Jungvögel, und ihr Bündel ist zerschlissen. Also stecken sie dir ein paar Taubenflügel unter die Riemen, werfen ein Seil über einen Ast und ziehen dich hoch. Sie lässt dich schwingen und ruft, und die Vögel stürzen einer nach dem anderen herab und prallen in voller Fahrt gegen deinen Brustpanzer. Jedes Mal gibt es zur Belohnung einen Streifen Fleisch. In der zweiten Stunde kommen sie schon ganz von allein.",
+          "Leih und Silvairre sitzen Rücken an Rücken gefesselt, mit bester Sicht. „Schau mir in die Augen und bettle“, sagt Pawah zu dem Elezen. Er tut es. Er tut es sofort, für dich, ohne die Hand vor dem Mund, und er macht es schlecht, weil ihm die Übung fehlt. Sie betrachtet ihn lange. „Weißt du was?“, sagt sie. „Fast hätte ich dir geglaubt.“ Und sie nickt dem Mädchen am Seil zu, noch einmal.",
+          "Sie lassen dich über dem Wasser kreiseln. Luciane schickt alle aus, die sie hat, und der Wald schickt ab und zu einen Hut zurück. Im Herbst sind die Hirsche aus dem Südwald verschwunden, dann die Bären. Reisende lernen, ganz still zu stehen, wenn sie drei Töne auf einer Knochenpfeife hören. Die Falken der Coeurlklauen sind berühmt geworden. Es heißt, auf Waldläufer stoßen sie ganz ohne Befehl."
+        ],
+        "title": "Das Federspiel",
+        "reason": "An einen Ast gehängt, damit Pawahs junge Falken das Zustoßen lernen"
+      },
+      "fr": {
+        "background": [
+          "Du temps où Silvairre était une jeune sentinelle, une braconnière captive l'a regardé dans les yeux et l'a supplié de la laisser rejoindre sa compagne blessée. Il n'y avait pas de compagne. Cela lui a coûté sa place parmi les flèches divines, et il n'a plus été poli avec personne depuis. Or il vient de retrouver sa trace. Il est parti seul, évidemment, et vous a interdit, à Leih et à vous, de le suivre. Quand il ment, il se couvre la bouche. Vous l'avez donc suivi.",
+          "Il a pris à une bande de braconniers un sifflet en os. C'est avec cela que s'appellent les gens de Pawah Mujuuk. Non loin d'Issom-Har, au bout d'un tronc creux, il y a une clairière où deux ruisseaux se rejoignent, et au beau milieu se tient l'appât : vous. Sur son honneur d'archer, Silvairre a juré qu'il ne vous arriverait rien. Vous avez sifflé. Un faucon répond, quelque part là-haut. Puis elles sortent d'entre les arbres, visages peints en blanc, arcs bandés, et leur meneuse vous regarde, soupire, et dit qu'elle aurait dû écouter son instinct."
+        ],
+        "defeat": [
+          "« Flèches enflammées ! » crie Silvairre, juste après que vous en avez fait la découverte. Vous étouffez le feu de votre manche, et pendant ce temps, la fauconnière siffle, et le reste n'est que plumes. Pawah s'approche en flânant. Elle cueille le sifflet entre vos dents, l'essuie sur votre col et souffle trois notes que personne ne vous avait apprises. « C'est comme ça qu'on fait, mon chou. » Tout autour de la clairière, d'autres se lèvent.",
+          "Un jeune faucon doit apprendre à fondre sur le leurre. D'ordinaire, c'est un bouquet de plumes au bout d'une ficelle. La fauconnière a trois jeunes oiseaux, et son bouquet est usé. On vous glisse donc quelques ailes de pigeon sous les sangles, on passe une corde sur une branche et l'on vous hisse. Elle vous balance, elle appelle, et les oiseaux tombent l'un après l'autre pour vous percuter le plastron à pleine vitesse. Chaque fois, ils reçoivent une lanière de viande. Dès la deuxième heure, ils viennent d'eux-mêmes.",
+          "Leih et Silvairre sont attachés dos à dos, aux premières loges. « Regarde-moi dans les yeux et supplie », dit Pawah à l'Élézen. Il le fait. Il le fait aussitôt, pour vous, sans porter la main à sa bouche, et il le fait mal, par manque d'habitude. Elle l'observe longuement. « Tu sais quoi ? dit-elle. J'ai failli te croire. » Et elle fait signe à la fille qui tient la corde de recommencer.",
+          "Elles vous laissent tournoyer au-dessus de l'eau. Luciane envoie tous ceux qu'elle a, et la forêt lui renvoie de temps en temps un chapeau. À l'automne, les cerfs ont disparu de la Forêt du sud, puis les ours. Les voyageurs apprennent à ne plus bouger d'un cil quand ils entendent trois notes sur un sifflet en os. Les faucons des Griffecoeurls sont devenus célèbres. On dit qu'ils fondent sur les archers sans même qu'on le leur demande."
+        ],
+        "title": "Le leurre",
+        "reason": "Au bout d'une corde, pour apprendre aux faucons de Pawah à frapper"
+      },
+      "zh": {
+        "background": [
+          "西尔瓦尔年轻时当过哨兵。有一回，一个被捕的偷猎者望着他的眼睛，哀求他放自己去救受伤的同伴。根本没有什么同伴。他因此丢了在神勇队的位置，从那以后就没对谁客气过。如今，他又找到了那女人的踪迹。他当然是独自去追的，还叫你和蕾伊别跟来。他撒谎的时候会用手捂住嘴，所以你们跟来了。",
+          "他从一伙偷猎者那里夺来一只骨哨，帕瓦·姆茱克的手下就靠这个互相招呼。离空居不远的地方，钻过一截空心的树干，有一片两条小溪汇合的空地。空地正中央站着诱饵，也就是你。西尔瓦尔以弓箭手的名誉发誓，不会让你伤到一根头发。你吹响了骨哨。一只鹰在头顶某处应了一声。接着，她们从树木之间走了出来，脸上抹着白粉，弓已经拉开。领头的女人看看你，叹了口气，说早知道就该相信自己的直觉。"
+        ],
+        "defeat": [
+          "“是火箭！”西尔瓦尔喊出来的时候，你刚刚亲身验证过这一点。你忙着拍灭袖子上的火，鹰枪手的口哨响了，接下来眼前就全是羽毛。帕瓦慢悠悠地踱过来，从你牙缝里抽走骨哨，在你领子上擦了擦，吹出三个谁也没有教过你的音。“要这么吹，宝贝儿。”空地四周，又有更多的人站了起来。",
+          "小鹰得先学会扑诱饵。平常用的是绳子一头拴着的一束羽毛。鹰枪手有三只小鹰，那束羽毛却已经磨秃了。于是她们往你的皮带底下塞了几片鸽子翅膀，把绳子搭过树枝，将你吊了起来。她把你荡开，一声呼唤，鸟儿们就一只接一只地俯冲下来，全速撞在你的胸甲上。每撞中一次，就赏一条肉。到第二个钟头，不用叫它们也会自己来了。",
+          "蕾伊和西尔瓦尔被背靠背绑着，位置正好看得清清楚楚。“看着我的眼睛，求我。”帕瓦对那个精灵族说。他求了。他立刻就求了，为了你，没有用手捂嘴，只是求得很笨拙，因为从来没有练习过。她端详了他很久。“你知道吗，”她说，“我差一点就信了。”然后她朝拉绳子的姑娘点点头，意思是再来一次。",
+          "她们走了，留你在水面上方慢慢打转。吕西安娜派出了手下所有的人，森林只是偶尔还回来一顶帽子。到了秋天，南部林区先是没了鹿，后来又没了熊。行人们学会了，只要听见骨哨吹出三个音，就站住一动也不动。豹爪团的鹰出了名。据说它们一见弓箭手，用不着下令就会扑下来。"
+        ],
+        "title": "驯鹰的诱饵",
+        "reason": "你被吊在树枝上，给帕瓦的小鹰练习扑击"
+      }
+    }
+  },
+  {
+    "battles": [17],
+    "note": "In Nature's Embrace (conjurer quest) - Akoman, voidsent eye, in the South Shroud with Sylphie",
+    "text": {
+      "en": {
+        "background": [
+          "The Twelveswood is sick. Wounds have opened in the ground all over the South Shroud, black and wet, and Brother E-Sumi-Yan believes that someone is making them. He sent you to look for the cause, and he let Sylphie come along, because she can hear the forest better than any of his Hearers. He gave her two rules. Do not go near the corruption alone, and do not under any circumstances provoke whatever is behind it. She promised. She meant it at the time.",
+          "You have cleansed three patches of rotten earth, and each time the girl tilted her head, listened, and pointed farther on. The last one is the largest, she says, and it feels wrong in a different way, as though something were holding its breath. Now you are standing before it. Nothing moves. Then the air above the black soil folds open like an eyelid, and behind it is an eye. “Don't look at it!” Sylphie cries. It is the sort of advice that always comes a little late."
+        ],
+        "defeat": [
+          "You looked. Everybody looks. It begins in the neck, runs down your back, and stops at your heels, and then you are standing there with one hand raised and your mouth half open, like someone who has forgotten a name. Akoman drifts closer until its eye is all there is. It has nothing to say. It would simply like to know who blinks first.",
+          "You do not blink, because you cannot. This pleases it enormously. In a thousand years nobody has held out so long. It flaps once around you, comes back, and stares again. It tips you over with a wing to find out whether that counts, stands you up, finds that you are facing the wrong way, and turns you round by the head. Birds drop stunned out of the branches. You stay in the game. Your eyes have long since dried, and the creature leans in and, quite considerately, breathes on them.",
+          "Sylphie pulls at your sleeve. She has laid her hands on the ground and called, as you taught her, and something did answer, but it was very faint, for the whole soil here is black already. She looks at you for help. You are looking at something else. “Please,” she says. “I can't do this by myself.” Then she makes the mistake of seeing what you see.",
+          "The Hearers find two statues at the edge of a swamp where there used to be a wood, a tall one and a small one, hand on sleeve. The eye has gone on to Quarrymill, where there are more people to look at. They try to close your lids, and the lids open again. E-Sumi-Yan has a shed built around the two of you. He goes in with his back to the door, sits down beside the child, and tells her that he was never angry. Every evening he comes out again a bit stiffer."
+        ],
+        "title": "Who Blinks First",
+        "reason": "Akoman froze you and made you its partner in an endless staring match"
+      },
+      "ja": {
+        "background": [
+          "黒衣森は病んでいる。南部森林の至るところで地面が裂け、黒く湿った傷が口を開けた。誰かの仕業だ、とエ・スミ・ヤンは考えている。彼はあなたに原因を探らせ、シルフィーの同行を許した。森の声を聞くことにかけては、どの道士も彼女に敵わないからだ。ただし、決まりをふたつ与えた。穢れにひとりで近づかないこと。その元凶を、決して、決して刺激しないこと。彼女は約束した。そのときは本気だった。",
+          "腐った土を三か所清めるたび、少女は首を傾げて耳を澄まし、さらに先を指差した。最後のひとつがいちばん大きく、ほかとは違う嫌な感じがするという。何かが息を潜めているような。その前に、あなたは立っている。動くものはない。すると黒い土の上の空気が、瞼のように開いた。その奥に、目があった。「見ちゃだめ！」シルフィーが叫ぶ。いつだって、少しだけ遅れて届く類の忠告だった。"
+        ],
+        "defeat": [
+          "あなたは見た。誰でも見る。痺れは首筋に始まり、背中を下り、踵で止まった。あとに立っているのは、片手を上げて口を半開きにした、人の名前を度忘れしたような姿だった。アコーマンが寄ってくる。やがて視界は目玉でいっぱいになった。言いたいことがあるわけではない。ただ、どちらが先に瞬きをするか、知りたいだけなのだ。",
+          "あなたは瞬きをしない。できないからだ。これが、たいそうお気に召した。千年の間、ここまで持ちこたえた者はいない。羽ばたいてあなたのまわりを一周し、戻ってきて、また見つめる。翼で突き倒し、これは負けになるのかと考え、立て直し、向きが逆だと気づいて、頭を持ってくるりと回す。枝からは気を失った鳥がぽとぽと落ちてくる。あなたはまだ勝負を降りない。目がすっかり乾いた頃、怪物は身を乗り出し、親切にも息を吹きかけて湿らせてくれた。",
+          "シルフィーが袖を引いている。あなたに教わったとおり大地に手を当て、呼びかけたのだ。応えるものは、確かにあった。けれど、ひどくかすかだった。このあたりの土は、もう全部黒いのだから。少女は助けを求めてあなたを見る。あなたは別のものを見ている。「お願い」と彼女は言った。「ひとりじゃ、できないよ」。そして、あなたの見ているものを、自分も見てしまった。",
+          "道士たちは、かつて林だった沼の縁で、二体の像を見つけた。大きいのと小さいの。小さいほうの手は、袖を掴んでいる。目玉はもっと見る相手の多いクォーリーミルへ移っていった。瞼を閉じてやろうとしても、また開いてしまう。エ・スミ・ヤンは、ふたりを囲む小屋を建てさせた。彼は背中から戸をくぐり、子供の隣に座り、怒ってなどいなかったのだよと話しかける。夕方、出てくる姿は、日に日に少しずつ強張っていった。"
+        ],
+        "title": "先に瞬きしたほうが負け",
+        "reason": "アコーマンの眼光で固まり、終わらないにらめっこの相手にされた"
+      },
+      "de": {
+        "background": [
+          "Der Finsterwald ist krank. Überall im Südwald haben sich Wunden im Boden aufgetan, schwarz und feucht, und E-Sumi-Yan glaubt, dass jemand sie schlägt. Er hat dich ausgeschickt, die Ursache zu suchen, und Sylphie durfte mit, weil sie den Wald besser hört als alle seine Seher. Zwei Regeln hat er ihr mitgegeben: Geh nie allein an die Fäulnis heran. Und reize unter keinen Umständen, was dahintersteckt. Sie hat es versprochen. In dem Moment meinte sie es auch so.",
+          "Drei Flecken verdorbener Erde hast du gereinigt, und jedes Mal legte das Mädchen den Kopf schief, lauschte und zeigte weiter voraus. Der letzte ist der größte, sagt sie, und er fühlt sich anders falsch an, als hielte dort etwas den Atem an. Nun stehst du davor. Nichts rührt sich. Dann klappt die Luft über der schwarzen Erde auf wie ein Lid, und dahinter ist ein Auge. „Nicht hinsehen!“, ruft Sylphie. Es ist einer jener Ratschläge, die immer ein wenig zu spät kommen."
+        ],
+        "defeat": [
+          "Du hast hingesehen. Alle sehen hin. Es fängt im Nacken an, läuft dir den Rücken hinunter und macht an den Fersen halt, und dann stehst du da, eine Hand erhoben, den Mund halb offen, wie jemand, dem ein Name entfallen ist. Akoman schwebt heran, bis es nur noch dieses Auge gibt. Zu sagen hat es nichts. Es möchte nur wissen, wer zuerst blinzelt.",
+          "Du blinzelst nicht, denn du kannst nicht. Das gefällt ihm außerordentlich. In tausend Jahren hat niemand so lange durchgehalten. Es flattert einmal um dich herum, kommt zurück und starrt weiter. Es stößt dich mit dem Flügel um, weil es wissen will, ob das zählt, stellt dich wieder auf, merkt, dass du in die falsche Richtung schaust, und dreht dich am Kopf herum. Betäubte Vögel fallen aus den Zweigen. Du bleibst im Spiel. Deine Augen sind längst ausgetrocknet, da beugt sich das Wesen vor und haucht sie an, sehr aufmerksam.",
+          "Sylphie zieht an deinem Ärmel. Sie hat die Hände auf den Boden gelegt und gerufen, wie sie es von dir gelernt hat, und es kam auch eine Antwort, aber eine ganz leise, denn die Erde ist hier schon überall schwarz. Hilfe suchend sieht sie dich an. Du siehst etwas anderes an. „Bitte“, sagt sie. „Allein schaffe ich das nicht.“ Dann macht sie den Fehler, deinem Blick zu folgen.",
+          "Am Rand eines Sumpfes, der einmal ein Wald war, finden die Druiden zwei Statuen, eine große und eine kleine, die Hand am Ärmel. Das Auge ist nach Mühlenbruch weitergezogen, dort gibt es mehr Leute zum Anschauen. Man versucht, dir die Lider zu schließen, und sie gehen wieder auf. E-Sumi-Yan lässt einen Schuppen um euch beide bauen. Rückwärts tritt er ein, setzt sich neben das Kind und erzählt ihm, dass er nie böse war. Jeden Abend kommt er ein wenig steifer wieder heraus."
+        ],
+        "title": "Wer zuerst blinzelt",
+        "reason": "Akoman ließ dich erstarren und spielte mit dir endlos Wettstarren"
+      },
+      "fr": {
+        "background": [
+          "Le Sombrelinceul est malade. Partout dans la Forêt du sud, des plaies noires et humides se sont ouvertes dans le sol, et E-Sumi-Yan pense que quelqu'un les provoque. Il vous a confié le soin d'en trouver la cause et a laissé venir Sylphie, qui entend la forêt mieux qu'aucun de ses élémentalistes. Il lui a donné deux règles : ne jamais approcher seule de la souillure, et ne provoquer sous aucun prétexte ce qui se cache derrière. Elle a promis. Sur le moment, elle était sincère.",
+          "Vous avez purifié trois étendues de terre pourrie, et chaque fois, la fillette a penché la tête, écouté et montré plus loin. La dernière est la plus grande, dit-elle, et elle sonne faux d'une autre manière, comme si quelque chose y retenait son souffle. Vous y voilà. Rien ne bouge. Puis, au-dessus du sol noir, l'air se relève comme une paupière, et derrière, il y a un œil. « Ne le regardez pas ! » crie Sylphie. C'est le genre de conseil qui arrive toujours un peu trop tard."
+        ],
+        "defeat": [
+          "Vous avez regardé. Tout le monde regarde. Cela commence dans la nuque, descend le long du dos et s'arrête aux talons, et vous voilà là, une main levée, la bouche entrouverte, avec l'air de chercher un nom. Akoman dérive vers vous jusqu'à ce qu'il n'y ait plus que son œil. Il n'a rien à dire. Il aimerait simplement savoir qui clignera le premier.",
+          "Vous ne clignez pas, faute de pouvoir le faire. Cela lui plaît infiniment. En mille ans, personne n'a tenu si longtemps. Il fait une fois le tour de votre corps à grands battements d'ailes, revient et fixe de plus belle. Il vous renverse d'un coup d'aile pour voir si cela compte, vous redresse, s'aperçoit que vous êtes à l'envers et vous fait pivoter par la tête. Des oiseaux tombent des branches, foudroyés. Vous restez en jeu. Vos yeux sont secs depuis longtemps ; la créature se penche et, pleine de prévenance, souffle dessus.",
+          "Sylphie tire sur votre manche. Elle a posé les mains sur le sol et appelé, comme vous le lui avez montré, et quelque chose a répondu, mais si faiblement, car ici, toute la terre est déjà noire. Elle cherche votre regard. Vous regardez ailleurs. « S'il vous plaît, dit-elle. Toute seule, je n'y arriverai pas. » Puis elle commet l'erreur de regarder ce que vous regardez.",
+          "Au bord d'un marais qui fut un bois, les élémentalistes trouvent deux statues, une grande et une petite, la main sur la manche. L'œil est parti pour le Moulin de la Carrière, où il y a plus de monde à regarder. On essaie de vous fermer les paupières, et elles se rouvrent. E-Sumi-Yan fait bâtir une cabane autour de vous deux. Il y entre à reculons, s'assied près de l'enfant et lui dit qu'il n'a jamais été fâché. Chaque soir, il en ressort un peu plus raide."
+        ],
+        "title": "Le premier qui cligne",
+        "reason": "Akoman vous fige sur place et joue avec vous à qui baissera les yeux"
+      },
+      "zh": {
+        "background": [
+          "黑衣森林病了。南部林区到处都裂开了伤口，又黑又湿，艾·斯密·雅恩认为是有谁在作祟。他派你去查明原因，也准许希尔菲同行，因为论倾听森林的声音，他手下哪个法师都比不上她。他给她定了两条规矩：不许独自靠近污秽；无论如何，绝对不许去招惹它背后的东西。她答应了。答应的那一刻，她是真心的。",
+          "你净化了三处腐坏的土地，每一次，女孩都歪着头听一听，然后指向更远的地方。她说，最后这一处最大，而且不对劲得跟别处不一样，就好像有什么东西正屏着呼吸。现在你就站在它面前。没有一点动静。接着，黑土上方的空气像眼皮一样掀开了，后面是一只眼睛。“别看它！”希尔菲大喊。这一类忠告，总是来得稍微晚了一点。"
+        ],
+        "defeat": [
+          "你看了。谁都会看的。麻痹从后颈开始，顺着脊背往下走，到脚跟才停住。于是你就那么站着，举着一只手，半张着嘴，像个一时想不起别人名字的人。病邪之眼飘了过来，近得你眼前除了它再没有别的。它并没有什么话要说，只是想知道，谁会先眨眼。",
+          "你没有眨，因为你眨不了。这叫它高兴极了。一千年来，还没有谁坚持过这么久。它扑扇着翅膀绕你飞上一圈，回来接着瞪。它用翅膀把你推倒，看看这样算不算输；再把你扶起来，发现脸朝错了方向，便捧着脑袋把你转回来。震晕的鸟儿一只只从枝头掉下来。你仍然没有退出比赛。你的眼睛早就干透了，那怪物便凑近些，十分体贴地朝上面哈了口气。",
+          "希尔菲在拉你的袖子。她照你教的，把手贴在地上呼唤过了，也确实有什么回应了她，只是太微弱了，因为这一带的土已经全黑了。她看着你，想求你帮忙，你却在看别的东西。“求求你，”她说，“我一个人不行的。”然后她犯了个错，也朝你看的地方看了过去。",
+          "那里曾经是一片树林，如今成了沼泽。法师们在沼泽边找到了两尊雕像，一大一小，小的那尊手里攥着大的那尊的袖子。那只眼睛到石场水车去了，那儿有更多人可以看。大家想替你合上眼皮，可它又睁开了。艾·斯密·雅恩叫人盖了间小屋，把你们俩罩在里面。他总是背对着门退进去，坐在孩子身旁，告诉她自己从来没有生过气。每天傍晚他出来的时候，动作都比前一天更僵硬一点。"
+        ],
+        "title": "谁先眨眼",
+        "reason": "病邪之眼把你定在原地，拉着你没完没了地比瞪眼"
+      }
+    }
+  },
+  {
+    "battles": [43],
+    "note": "Facing Your Demons (thaumaturge quest) - Mormo in the caverns of Moondrip, with the guildmaster brothers",
+    "text": {
+      "en": {
+        "background": [
+          "Mormo has been seen at Vesper Bay, wearing the body of little Cocobusi and spending other people's money in the tavern. Since then a thaumaturge has gone missing, and several young women of the town as well. The trail leads north into the caves of Moondrip, past a marauder who crawled out with his head bleeding and cannot say what happened to his friend.",
+          "Cocobuki has a bargain to propose to her. He will let her drink his magic, all of it, if she leaves his brother's body in return. It is the first brave thing any of the family has ever done, and he is shaking so hard that the beads on his robe rattle. If it works, Mormo will stand there in her true form, with her true power, and the others must be ready. They are lined up behind you. Cocobani has had too much ether. Cocoboha asks if it is normal to feel this way. From the depth of the cave comes a giggle, and then a voice that picks out certain words as one picks the raisins from a cake. “Well, WELL. The COWARDS.”"
+        ],
+        "defeat": [
+          "Her missionary begins the sermon before you have finished falling. It is a decent sermon. It deals with courage, and with how much aether there is in it. “Four and a half mages!” cries Mormo. “A FEAST!” Cocobygo trips over you as he runs, Cocobani over Cocobygo. She plucks the brothers up one at a time by the hood, like a guest at a buffet, and puts each of them back down a good deal thinner.",
+          "You she has left for last. “And YOU smashed my urn. I had lived in it for CENTURIES. I HATED it, but it was MINE.” She thinks about it, one claw against her cheek. Then she sends an imp to the tavern at Vesper Bay, and the imp comes back with a pickle jar. “I used to grant WISHES, you know. Go on. Wish yourself SMALL.” You say nothing, and she takes this for shyness, and helps.",
+          "It is a tight fit, and it smells of vinegar. She screws down the lid, holds you up to the candle, and shakes you to see if you glow. You do, a little. The missionary blesses the jar. The imps press their noses flat against the glass from outside, pull faces, and roll you down the longest passage in Moondrip until they are sick with laughing, then carry you up and roll you again.",
+          "These days the jar stands on the mantelpiece in the Arrzaneth Ossuary, between two others of the same sort, and visitors take it for a night-light. The new mistress of the guild is fond of showing it to the students. If one leans close, she says, one can hear it ask to be let out, in a small, sweet voice, and promise to grant a wish. “You must NEVER open it,” says Mormo, and laughs until the candles flicker. “That is how it STARTS.”"
+        ],
+        "title": "Mormo's Pickle Jar",
+        "reason": "Mormo shrank you into a pickle jar and kept you as a night-light"
+      },
+      "ja": {
+        "background": [
+          "ベスパーベイで、モルモーの姿が目撃された。小さなココブシの体をまとい、他人の金で酒場を賑わせているという。それからというもの、呪術士がひとり、町の若い女も何人か、行方が知れない。足取りは北のムーンドリップ洞窟へ続いていた。途中で出会った斧術士は、頭から血を流して這い出してきたところで、相棒がどうなったのかは言えなかった。",
+          "ココブキには、妖異に持ちかける取引がある。自分の魔力を残らず飲ませるから、代わりに弟の体から出ていけ、と。この一家がしでかした、初めての勇敢なことだった。震えがひどくて、法衣の飾り玉がかちかちと鳴っている。うまくいけば、モルモーは真の姿と真の力を取り戻して立ち現れる。そのとき、残りの者が備えていなければならない。兄弟たちは、あなたの後ろに一列に並んでいた。ココバニはエーテルを飲みすぎている。ココボハは、こんな気分になるのは普通のことかと訊く。洞窟の奥から忍び笑いが漏れ、続いて、干し葡萄だけをつまみ出すように言葉を選り分けて響かせる声がした。「あらあら、マア。オクビョウモノが揃って」"
+        ],
+        "defeat": [
+          "あなたが倒れきらないうちに、伝道師が説教を始めた。なかなか立派な説教だった。勇気について、そして、そこにどれほどのエーテルが含まれているかについて。「魔道士が四人と半分！」とモルモーが叫ぶ。「ゴチソウだわ！」逃げ出したココビゴがあなたにつまずき、ココバニがココビゴにつまずいた。彼女は立食の客のように、兄弟をひとりずつ頭巾でつまみ上げ、ずいぶん薄くなったところで床に戻していく。",
+          "あなたは、最後に取ってあった。「アナタ、あたしの壺を割ったわね。何百年も住んでいたのよ。ダイキライだったけど、あたしのモノだったの」。頬に爪を当てて考え込む。それから小悪魔をベスパーベイの酒場へ使いにやり、小悪魔は漬物の瓶を抱えて戻ってきた。「昔はね、ネガイゴトを叶えてあげていたの。さあ、小さくなりたいってネガッテごらんなさい」。あなたが黙っているのを、彼女は恥ずかしがっているのだと受け取り、手伝ってやった。",
+          "中は窮屈で、酢の匂いがした。蓋をきっちり閉め、蝋燭にかざし、光るかどうか振ってみる。少しだけ、光った。伝道師が瓶を祝福する。小悪魔たちは外から硝子に鼻を押しつけ、変な顔をしてみせ、ムーンドリップでいちばん長い坂道を転がし、笑いすぎて気分が悪くなると、担いで登ってまた転がした。",
+          "瓶は今、アルダネス聖櫃堂の暖炉の上に、同じような瓶ふたつに挟まれて置かれている。客はみな常夜灯だと思う。ギルドの新しい女主人は、門下生たちにこれを見せるのが好きだ。耳を寄せると、出してくれと頼む小さな声が聞こえるのよ、と彼女は言う。願いをひとつ叶えてあげるから、って。「ゼッタイに開けちゃ駄目よ」。モルモーは、蝋燭が揺れるほど笑う。「そうやってハジマルんだから」"
+        ],
+        "title": "モルモーの漬物瓶",
+        "reason": "モルモーに縮められて漬物の瓶に詰められ、常夜灯にされた"
+      },
+      "de": {
+        "background": [
+          "Mormo ist in der Bucht des Abendsterns gesehen worden, im Körper des kleinen Cocobusi, wie sie in der Schenke das Geld anderer Leute ausgab. Seitdem fehlt ein Thaumaturg, und mehrere junge Frauen aus dem Ort fehlen auch. Die Spur führt nach Norden in die Mondtropfen-Höhle, vorbei an einem Marodeur, der mit blutendem Kopf herausgekrochen ist und nicht sagen kann, was aus seinem Freund wurde.",
+          "Cocobuki will ihr einen Handel vorschlagen. Sie darf seine Magie trinken, und zwar alle, wenn sie dafür den Körper seines Bruders verlässt. Es ist das erste Mutige, was irgendwer in dieser Familie je getan hat, und er zittert so sehr, dass die Perlen an seiner Robe klappern. Gelingt es, steht Mormo in ihrer wahren Gestalt und mit ihrer wahren Macht vor euch, und dann müssen die anderen bereit sein. Sie stehen hinter dir in einer Reihe. Cocobani hat zu viel Äther getrunken. Cocoboha fragt, ob man sich dabei immer so fühlt. Aus der Tiefe der Höhle kommt ein Kichern und dann eine Stimme, die sich manche Wörter herauspickt wie Rosinen aus einem Kuchen. „Sieh an, SIEH an. Die FEIGLINGE.“"
+        ],
+        "defeat": [
+          "Ihr Missionar beginnt mit der Predigt, noch ehe du zu Ende gefallen bist. Es ist eine ordentliche Predigt. Sie handelt vom Mut und davon, wie viel Äther darin steckt. „Viereinhalb Magier!“, ruft Mormo. „Ein FESTMAHL!“ Cocobygo stolpert auf der Flucht über dich, Cocobani über Cocobygo. Wie ein Gast am Büfett zupft sie sich die Brüder einen nach dem anderen an der Kapuze hoch und setzt jeden ein gutes Stück dünner wieder ab.",
+          "Dich hat sie sich bis zuletzt aufgehoben. „Und DU hast meine Urne zerschlagen. JAHRHUNDERTE habe ich darin gewohnt. Ich habe sie GEHASST, aber es war MEINE.“ Sie denkt nach, eine Kralle an der Wange. Dann schickt sie einen Imp in die Schenke, und er kommt mit einem Gurkenglas zurück. „Früher habe ich WÜNSCHE erfüllt, weißt du? Na los. Wünsch dich KLEIN.“ Du sagst nichts, und sie hält das für Schüchternheit und hilft nach.",
+          "Es ist eng darin und riecht nach Essig. Sie schraubt den Deckel zu, hält dich vor die Kerze und schüttelt dich, um zu sehen, ob du leuchtest. Ein bisschen leuchtest du. Der Missionar segnet das Glas. Die Imps drücken sich von außen die Nasen daran platt, schneiden Grimassen und rollen dich den längsten Gang der Mondtropfen-Höhle hinunter, bis ihnen vor Lachen schlecht ist. Dann tragen sie dich hinauf und rollen dich noch einmal.",
+          "Heute steht das Glas im Arrzaneth-Ossarium auf dem Kaminsims, zwischen zwei anderen derselben Sorte, und Besucher halten es für ein Nachtlicht. Die neue Herrin der Gilde zeigt es den Schülern gern. Wenn man ganz nah herangeht, sagt sie, hört man mit einem süßen Stimmchen darum bitten, herausgelassen zu werden, und einen Wunsch verspricht es auch. „Ihr dürft es NIEMALS aufmachen“, sagt Mormo und lacht, bis die Kerzen flackern. „So FÄNGT es nämlich an.“"
+        ],
+        "title": "Im Gurkenglas",
+        "reason": "Mormo schrumpfte dich, steckte dich ins Gurkenglas und hat nun Nachtlicht"
+      },
+      "fr": {
+        "background": [
+          "On a vu Mormo à la baie des Vêpres, dans le corps du petit Cocobusi, en train de dépenser à la taverne l'argent des autres. Depuis, un occultiste a disparu, et plusieurs jeunes femmes du bourg également. La piste mène au nord, dans les grottes de Gouttelune, et passe devant un maraudeur qui en est sorti à quatre pattes, le crâne en sang, incapable de dire ce qu'est devenu son ami.",
+          "Cocobuki a un marché à lui proposer. Elle pourra boire sa magie, toute sa magie, si elle quitte en échange le corps de son frère. C'est la première chose courageuse que quiconque ait faite dans cette famille, et il tremble si fort que les perles de sa robe s'entrechoquent. Si cela réussit, Mormo apparaîtra sous sa vraie forme, avec sa vraie puissance, et il faudra que les autres soient prêts. Ils sont alignés derrière vous. Cocobani a bu trop d'éther. Cocoboha demande s'il est normal de se sentir ainsi. Du fond de la grotte monte un petit rire, puis une voix qui choisit certains mots comme on picore les raisins d'un gâteau. « Tiens, TIENS. Les FROUSSARDS. »"
+        ],
+        "defeat": [
+          "Son missionnaire entame le sermon avant même que vous ayez fini de tomber. C'est un sermon fort convenable. Il y est question du courage, et de la quantité d'éther qu'il contient. « Quatre mages et demi ! s'écrie Mormo. Un FESTIN ! » Dans sa fuite, Cocobygo trébuche sur vous, et Cocobani sur Cocobygo. Comme une invitée devant un buffet, elle cueille les frères un par un, par la capuche, et repose chacun d'eux nettement plus mince.",
+          "Vous, c'était pour la fin. « Et c'est VOUS qui avez brisé mon urne. J'y habitais depuis des SIÈCLES. Je la DÉTESTAIS, mais elle était à MOI. » Elle réfléchit, une griffe contre la joue. Puis elle envoie un imp à la taverne, et l'imp revient avec un bocal à cornichons. « Autrefois, j'exauçais des VŒUX, vous savez. Allez-y. Souhaitez devenir TOUT PETIT. » Vous ne dites rien, ce qu'elle prend pour de la timidité, et elle vous donne un coup de main.",
+          "On y est à l'étroit, et cela sent le vinaigre. Elle visse le couvercle, vous tient devant la bougie et vous secoue pour voir si vous brillez. Vous brillez, un peu. Le missionnaire bénit le bocal. Les imps s'écrasent le nez contre le verre, font des grimaces et vous font rouler dans la plus longue galerie de Gouttelune jusqu'à en être malades de rire, puis ils vous remontent et recommencent.",
+          "Le bocal trône aujourd'hui sur la cheminée de l'Ossuaire d'Arrzaneth, entre deux autres du même genre, et les visiteurs le prennent pour une veilleuse. La nouvelle maîtresse de la guilde aime le montrer aux élèves. Si l'on approche l'oreille, dit-elle, on entend une toute petite voix suave demander qu'on ouvre, et promettre un vœu. « Il ne faut JAMAIS l'ouvrir », dit Mormo, et elle rit à en faire vaciller les bougies. « C'est comme ça que tout COMMENCE. »"
+        ],
+        "title": "Le bocal à cornichons",
+        "reason": "Mormo vous met en bocal et vous garde sur la cheminée comme veilleuse"
+      },
+      "zh": {
+        "background": [
+          "有人在黄昏湾看见了茉门。她披着小个子可可布希的身体，在酒馆里大把地花着别人的钱。从那以后，一个咒术师不见了，镇上的几个年轻姑娘也不见了。踪迹往北通向月滴洞，路上遇到一个斧术师，满头是血地从洞里爬了出来，却说不出他的同伴到底怎么样了。",
+          "可可布奇要跟她做一笔交易：她可以喝光他的魔力，一滴不剩，条件是离开弟弟的身体。这是这一家子有生以来做过的第一件勇敢的事，他抖得太厉害，长袍上的珠子都咔咔作响。如果成功，茉门就会带着真正的模样和真正的力量现身，到那时，其余的人必须准备好。他们在你身后站成一排。可可巴尼以太药喝多了。可可博哈问，有这种感觉正不正常。洞窟深处传来一阵窃笑，接着是一个声音，她挑着字眼咬重音，就像从蛋糕里专挑葡萄干吃。“哎哟，“哎哟”。原来是那群“胆小鬼”呀。”"
+        ],
+        "defeat": [
+          "你还没倒利索，她的传教魔就已经开始布道了。那是一篇挺像样的布道词，讲的是勇气，以及勇气里头含有多少以太。“四个半法师！”茉门叫道，“简直是“大餐”！”可可比格逃跑时绊在了你身上，可可巴尼又绊在了可可比格身上。她像个赴宴的客人，拎着兜帽把几兄弟一个一个提起来，再一个一个放回去，每个都瘦了一大圈。",
+          "你是她特意留到最后的。“就是“你”砸了我的壶。我在里面住了“好几百年”。我“恨透”了它，可那是“我的”。”她用爪子抵着脸颊想了想，然后打发小魔精去了趟黄昏湾的酒馆，小魔精抱回来一只泡菜坛子，玻璃的。“我从前可是替人“实现愿望”的哦。来，许个愿，说你想“变小”。”你一声不吭，她只当你是害羞，便帮了你一把。",
+          "里面很挤，一股子醋味。她拧紧盖子，把你举到蜡烛前面，晃了晃，看你会不会发光。亮了那么一点点。传教魔为坛子赐了福。小魔精们在外面把鼻子压扁在玻璃上，冲你做鬼脸，又把你顺着月滴洞里最长的那条坡道滚下去，笑得肚子都疼了，再抬上来滚一遍。",
+          "如今，那只坛子摆在阿达内斯圣柜堂的壁炉台上，左右各有一只差不多的，来客都以为是盏小夜灯。行会的新女主人最爱拿它给学生们看。她说，把耳朵凑近些，就能听见里头有个又细又甜的声音求人放它出去，还答应替你实现一个愿望。“你们可“千万”不能打开哦。”茉门笑得连烛火都晃了起来，“一切就是这么“开始”的。”"
+        ],
+        "title": "茉门的泡菜坛",
+        "reason": "茉门把你变小塞进泡菜坛，摆在壁炉上当小夜灯"
+      }
+    }
+  }
+]

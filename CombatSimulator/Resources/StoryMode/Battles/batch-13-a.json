@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147513773],
+    "note": "Euphrosyne - Menphina (final)",
+    "text": {
+      "en": {
+        "background": [
+          "The last of the goddesses in Euphrosyne has kept the moon for herself. You have crossed Nophica's fields, outrun time with Althyk and fate with Nymeia, and withstood Halone's spears, and each of them has repeated the same strange thing: that the Twelve want nothing from mankind but a fight, given with all your heart.",
+          "Now the air turns to frost and a pale disc fills the sky. Menphina the Lover stands before it, and at her heel stands Dalamud, the great hound who is her lesser moon. She loves every living soul, she says, and will therefore hold nothing back. Snoegeim and Deryk are waiting below for the words that will complete the epigraph on the Omphalos. Behind you lies the long stair. Ahead, the dog has already begun to wag its tail."
+        ],
+        "defeat": [
+          "The frost takes your footing, the moonlight takes your sight, and then the hound takes you. Dalamud catches you out of a leap, trots a circle with you dangling from his jaws, and lays you at his mistress's feet, immensely pleased. Menphina looks at you with real sorrow. “Is that all the strength you brought to me? Oh, dear one.” She nudges you with the tip of her staff to see whether you will rise. The dog takes it as a signal.",
+          "So begins a long evening. A push of the staff sends you skidding over the ice, and Dalamud bounds after and brings you back. Another push, another bound. He shakes you when you slide too slowly. Once he forgets what you are and tries to bury you in a snowdrift, then digs you up again by one boot. The boot he keeps. The goddess scolds him so gently that he only wags harder.",
+          "When the moon has crossed the sky she has him carry you home. He pads down the whole stair of Euphrosyne, past fields and spinning wheel and spears, and the gods you defeated that morning step aside and watch what is left of their hope go by. He drops you at the foot of the Omphalos in front of Snoegeim, sits, and waits for someone to throw you.",
+          "Nobody does. The epigraph stays broken off in the middle of its line. The Twelve withdraw behind their gate, still carrying a wish that no mortal was strong enough to grant, and they do not invite anyone again. On clear nights a howl comes down from the moon, and Deryk, who never explains why, gets up and stands at the window until it stops."
+        ],
+        "title": "Fetch!",
+        "reason": "Menphina's hound played fetch with you and left you at the Omphalos"
+      },
+      "ja": {
+        "background": [
+          "エウプロシュネの最奥で待つ女神は、月をひとり占めにしていた。あなたはノフィカの畑を越え、アルジクの時とニメーヤの運命を振り切り、ハルオーネの槍の雨を凌いできた。そして神々は皆、同じ不思議な言葉を口にした。人に望むのはただひとつ、全身全霊の戦いだけだ、と。",
+          "空気が霜に変わり、青白い円が天を埋める。その前に月神メネフィナが立ち、足元には彼女の小さな月、巨犬ダラガブが控えている。すべての命を愛しているから、決して手は抜かない。女神はそう微笑んだ。下ではスノーゲイムとデリックが、オムファロスの碑文を埋める言葉を待っている。背後には長い階段。そして前では、犬がもう尻尾を振り始めていた。"
+        ],
+        "defeat": [
+          "霜に足を取られ、月明かりに目を奪われ、最後に犬に捕まった。跳び上がったところを咥え取ったダラガブは、あなたをぶら下げたまま得意げに一周し、主の足元へそっと置いた。メネフィナは心から悲しそうに見下ろす。「これが、あなたの力のすべてなの？　まあ、かわいそうに」。起き上がれるかどうか、杖の先でそっと押してみた。犬はそれを合図だと思った。",
+          "長い夜が始まった。杖に押されて氷の上を滑れば、ダラガブが跳ねて追い、咥えて戻る。押されては滑り、滑っては戻される。滑りが悪ければ振り回された。途中で何を咥えているのか忘れたらしく、雪だまりに埋め、靴を引っ張って掘り返したりもした。靴は気に入って返さない。女神の叱る声があまりに優しいので、尻尾はますます激しく揺れた。",
+          "月が空を渡り終えると、女神は犬に送り届けるよう命じた。ダラガブはエウプロシュネの階段を降りていく。畑を抜け、糸車の前を過ぎ、槍の林を横切って。今朝あなたに敗れた神々が道を空け、咥えられて運ばれていく自分たちの望みを、黙って見送った。オムファロスの前でスノーゲイムの足元にあなたを落とすと、犬は座り込み、誰かが投げてくれるのを待った。",
+          "誰も投げなかった。碑文は一行の途中で途切れたままだ。叶えられる者のいない願いを抱えて十二神は門の奥へ退き、二度と人を招かなかった。晴れた夜には、月から遠吠えが聞こえる。そのたびにデリックは何も言わずに立ち上がり、声がやむまで窓辺に佇んでいる。"
+        ],
+        "title": "月の犬の取ってこい",
+        "reason": "メネフィナの愛犬に夜通し遊ばれ、オムファロスの前に置いていかれた"
+      },
+      "de": {
+        "background": [
+          "Die letzte Göttin in Euphrosyne hat den Mond für sich behalten. Du hast Nophicas Felder durchquert, bist Althyks Zeit und Nymeias Schicksal entkommen und hast Halones Speeren getrotzt, und alle sagten dir dasselbe: Die Zwölf wollen von den Menschen nichts als einen Kampf, geführt mit ganzem Herzen.",
+          "Nun wird die Luft zu Reif, und eine bleiche Scheibe füllt den Himmel. Davor steht Menphina, die Liebende, und bei Fuß ihr kleiner Mond, der riesige Hund Dalamud. Sie liebe jede lebende Seele, sagt sie, und deshalb werde sie nichts zurückhalten. Unten warten Snoegeim und Deryk auf die Worte, die der Inschrift auf dem Omphalos noch fehlen. Hinter dir liegt die lange Treppe. Vor dir hat der Hund bereits angefangen, mit dem Schwanz zu wedeln."
+        ],
+        "defeat": [
+          "Der Reif nimmt dir den Halt, das Mondlicht die Sicht, und dann nimmt dich der Hund. Dalamud pflückt dich aus dem Sprung, trabt mit dir im Maul eine Ehrenrunde und legt dich hochzufrieden seiner Herrin vor die Füße. Menphina ist aufrichtig betrübt. „Ist das alle Kraft, die du mir mitgebracht hast? Ach, du Armes.“ Mit der Spitze ihres Stabs stupst sie dich an, um zu sehen, ob du aufstehst. Der Hund versteht das als Zeichen.",
+          "So beginnt ein langer Abend. Ein Schubs mit dem Stab, und du schlitterst übers Eis, Dalamud springt hinterher und bringt dich zurück. Noch ein Schubs, noch ein Sprung. Rutschst du zu langsam, schüttelt er dich. Einmal vergisst er, was du bist, verscharrt dich in einer Schneewehe und gräbt dich an einem Stiefel wieder aus. Den Stiefel behält er. Die Göttin schimpft so sanft, dass er nur noch heftiger wedelt.",
+          "Als der Mond über den Himmel gewandert ist, lässt sie dich heimbringen. Der Hund tappt die ganze Treppe von Euphrosyne hinab, vorbei an Feldern, Spinnrad und Speeren. Die Götter, die du am Morgen besiegt hast, treten beiseite und sehen zu, wie ihre Hoffnung vorübergetragen wird. Vor dem Omphalos lässt er dich Snoegeim vor die Füße fallen, setzt sich und wartet, dass dich jemand wirft.",
+          "Niemand tut es. Die Inschrift bricht weiter mitten in der Zeile ab. Die Zwölf ziehen sich hinter ihr Tor zurück, mit einem Wunsch, den kein Sterblicher erfüllen konnte, und laden nie wieder jemanden ein. In klaren Nächten hört man vom Mond ein Heulen. Dann steht Deryk auf, ohne zu erklären, warum, und bleibt am Fenster, bis es verstummt."
+        ],
+        "title": "Hol das Stöckchen!",
+        "reason": "Menphinas Hund hat mit dir gespielt und dich am Omphalos abgelegt"
+      },
+      "fr": {
+        "background": [
+          "La dernière déesse d'Euphrosyne a gardé la lune pour elle. Vous avez traversé les champs de Nophica, échappé au temps d'Althyk et au destin de Nymeia, tenu bon sous les lances de Halone, et chaque divinité vous a répété la même chose étrange : les Douze n'attendent des hommes qu'un combat, livré de tout leur cœur.",
+          "L'air se change en givre et un disque pâle emplit le ciel. Devant lui se tient Menphina, la Bien-aimante, avec à ses pieds Dalamud, l'immense chien qui est sa petite lune. Elle aime tout ce qui vit, dit-elle, et ne retiendra donc aucun coup. En bas, Snoegeim et Deryk attendent les mots qui manquent à l'épigraphe de l'Omphalos. Derrière vous, le long escalier. Devant vous, le chien remue déjà la queue."
+        ],
+        "defeat": [
+          "Le givre vous prend l'équilibre, le clair de lune vous prend la vue, et le chien prend le reste. Dalamud vous cueille en plein bond, fait un tour au petit trot avec vous dans la gueule et vous dépose, ravi, aux pieds de sa maîtresse. Menphina vous contemple avec un vrai chagrin. « C'est là toute la force que vous m'apportiez ? Oh, pauvre âme. » Du bout de son sceptre, elle vous pousse pour voir si vous vous relèverez. Le chien y voit un signal.",
+          "Une longue soirée commence. Une poussée, vous glissez sur la glace, Dalamud bondit et vous rapporte. Une autre poussée, un autre bond. Quand vous glissez mal, il vous secoue. Une fois, il oublie ce que vous êtes, vous enterre dans une congère, puis vous déterre par une botte. La botte, il la garde. La déesse le gronde si tendrement qu'il n'en remue la queue que plus fort.",
+          "Quand la lune a fini sa course, elle lui ordonne de vous ramener. Il descend tout l'escalier d'Euphrosyne, longe les champs, le rouet et les lances, et les dieux vaincus le matin même s'écartent pour regarder passer ce qui reste de leur espoir. Devant l'Omphalos, il vous lâche aux pieds de Snoegeim, s'assied et attend que quelqu'un vous lance.",
+          "Personne ne le fait. L'épigraphe reste interrompue au milieu de sa ligne. Les Douze se retirent derrière leur porte avec un vœu qu'aucun mortel n'a su exaucer, et n'invitent plus personne. Par nuit claire, un hurlement descend de la lune. Deryk se lève alors sans jamais dire pourquoi, et reste à la fenêtre jusqu'à ce qu'il cesse."
+        ],
+        "title": "Va chercher !",
+        "reason": "Le chien de Menphina a joué avec vous avant de vous rapporter"
+      },
+      "zh": {
+        "background": [
+          "守在欧芙洛绪涅最深处的女神，把月亮留给了自己。你穿过了诺菲卡的田野，挣脱了阿尔基克的时间与妮美雅的命运，又扛住了哈罗妮的枪雨，而每一位神明都对你说了同样一句奇怪的话：十二神对人类别无所求，只求一场倾尽全力的战斗。",
+          "空气凝成了霜，苍白的圆月占满天空。月亮神梅茵菲娜站在月前，脚边是她的小小月亮，巨犬卫月。她说她爱着世间每一个生命，所以绝不会手下留情。斯努盖姆和迪里克还在下面等着，等你带回能补全翁法洛斯碑文的词句。你身后是漫长的阶梯，而在你面前，那只狗已经摇起了尾巴。"
+        ],
+        "defeat": [
+          "霜夺走了你的脚步，月光夺走了你的视线，最后，狗把你整个人叼走了。卫月凌空咬住你，叼着你得意洋洋地小跑了一圈，轻轻放在主人脚下。梅茵菲娜看着你，是真的难过。“你带给我的力量，就只有这些吗？唉，可怜的孩子。”她用杖尖推了推你，想看看你还能不能起来。狗把这当成了信号。",
+          "漫长的一夜就这样开始了。杖尖一推，你在冰面上滑出去，卫月蹦跳着追上，再叼回来。再推，再追。你滑得慢了，它就叼着你甩上几下。有一回它忘了嘴里是什么，把你埋进雪堆，又咬着一只靴子把你刨了出来。那只靴子它留下了。女神责备它的语气实在太温柔，它的尾巴反倒摇得更欢。",
+          "月亮走完了夜空，女神让它送你回去。它一路走下欧芙洛绪涅的长阶，经过田野，经过纺车，经过枪林。今早败在你手下的神明们退到两旁，默默看着自己的希望被叼着走过。到了翁法洛斯前，它把你丢在斯努盖姆脚边，蹲坐下来，等着有人把你扔出去。",
+          "没有人扔。碑文依旧断在那一行的中间。十二神带着那个没有凡人能够实现的愿望退回门后，再也没有邀请过任何人。晴朗的夜里，月亮上会传来狗的长嚎。每到这时，迪里克总会一言不发地起身，在窗边站到那声音停下为止。"
+        ],
+        "title": "月神家的狗玩捡东西",
+        "reason": "梅茵菲娜的爱犬叼着你玩了一整夜，最后把你丢在翁法洛斯前"
+      }
+    }
+  },
+  {
+    "battles": [2147579309],
+    "note": "Euphrosyne - Nophica (boss 1)",
+    "text": {
+      "en": {
+        "background": [
+          "The monument at the heart of the Omphalos bears an epigraph, and the epigraph has holes in it. Nophica the Matron, goddess of the harvest, has offered to fill them. She did not ask for prayers in return, nor for offerings. She asked that you come to Euphrosyne and fight her.",
+          "So you stand at the gate of a garden where every season is in flower at once. Wheat ripens while you look at it. Wind moves over the furrows as a hand moves over fur. The goddess receives you like a farmer's wife receiving the hired hands, warm, broad of gesture, and with no doubt whatever about who runs the place. Mankind has eaten from her table since it first put seed in the ground. Today she means to find out what all that feeding was good for."
+        ],
+        "defeat": [
+          "You had prepared for wrath. What comes is farm work. The ground is turned, and you are turned with it. Rain waters you flat, the soil closes over your legs, and flowers burst open in your face with the force of mallets. Whenever you struggle free, Nophica smiles in encouragement and begins the next season. By the fourth autumn you no longer struggle, and she walks along the row and considers you, hands on hips. “Hm. This one did not take.”",
+          "She is a goddess who lets nothing go to waste. She pushes a pole through the back of your coat, ties your arms along a crossbar with good green vine, and stands you up in the middle of the wheat. A straw hat goes on your head. Your weapon is stuck in the ground for the beans to climb. Your boots make two very decent flowerpots, and she sets them by the gate where they will catch the morning light.",
+          "The crows are not deceived for a single day. They sit on your shoulders and quarrel, they pull threads from your collar for their nests, and the boldest sleeps in the hat. When the other gods come by to ask how the trial went, Nophica points over her shoulder without looking up from her planting. Halone laughs so hard that she has to lean on her spear.",
+          "Snoegeim waits at the Omphalos with her brush ready and her inkwell drying out. No key comes. The gate to Euphrosyne will not open for another mortal, since the Matron has seen what this year's crop amounts to, and sees no point in sowing again before the next age. In all Eorzea the harvest is excellent. No one knows that it has a guard."
+        ],
+        "title": "A Poor Harvest",
+        "reason": "Nophica had no use for you but to stand in the wheat and scare crows"
+      },
+      "ja": {
+        "background": [
+          "オムファロスの中心に立つ石碑には碑文があり、その碑文には穴がある。欠けた言葉を教えようと申し出たのは、豊穣を司る地神ノフィカだった。祈りも供物もいらない。その代わり、エウプロシュネまで来て自分と戦え、というのだ。",
+          "門の先には、あらゆる季節が一度に花開く庭があった。麦は見ている間に色づき、風は獣の毛並みを撫でるように畝の上を渡っていく。女神は、雇い人を迎える農家のおかみのようにあなたを出迎えた。温かく、大らかで、ここを仕切っているのが誰かについては一片の疑いも抱いていない。人は、初めて土に種を落とした日から、彼女の食卓で育ってきた。その甲斐がどれほどあったのか、今日、確かめるつもりらしい。"
+        ],
+        "defeat": [
+          "神の怒りに備えてきたのに、始まったのは野良仕事だった。土が起こされ、あなたも一緒に起こされる。雨に打たれて倒れ、脚は土に埋まり、花が木槌のような勢いで顔の前に咲く。もがいて抜け出すたび、ノフィカは励ますように微笑んで、次の季節を始めた。四度目の秋、あなたはもうもがかなかった。女神は畝を歩いてきて、腰に手を当てて首をかしげる。「あら。この子は根付かなかったわねえ」",
+          "何ひとつ無駄にしない女神である。上着の背に棒を通し、両腕を青い蔓で横木にくくりつけると、麦畑の真ん中に立てた。頭には麦わら帽子。武器は豆のつるを這わせる支柱になった。靴は植木鉢にちょうどいい大きさだったので、朝日のよく当たる門のそばに二つ並べて置かれた。",
+          "カラスは一日たりとも騙されなかった。肩に止まって喧嘩をし、襟の糸を抜いて巣に運び、いちばん図太いのは帽子の中で眠る。試練はどうなったかと神々が訪ねてくると、ノフィカは苗を植える手も止めず、肩越しに指をさした。ハルオーネは笑いすぎて、槍にすがらなければ立っていられなかった。",
+          "オムファロスでは、スノーゲイムが筆を構えて待ち続け、墨は壺の中で乾いていく。言葉は届かない。今年の人間の出来を見た女神は、次の時代まで種を蒔くまでもないと決め、エウプロシュネの門を閉ざした。エオルゼアはどこも豊作である。その実りに番人がいることを、誰も知らない。"
+        ],
+        "title": "麦畑の案山子",
+        "reason": "根付かなかったあなたは、ノフィカの畑でカラス除けにされた"
+      },
+      "de": {
+        "background": [
+          "Das Monument im Herzen des Omphalos trägt eine Inschrift, und die Inschrift hat Lücken. Nophica, die Göttin der Ernte, hat angeboten, sie zu füllen. Gebete will sie dafür nicht, Opfergaben auch nicht. Du sollst nach Euphrosyne kommen und gegen sie kämpfen.",
+          "Nun stehst du am Tor eines Gartens, in dem alle Jahreszeiten zugleich blühen. Der Weizen reift, während du hinsiehst, und der Wind streicht über die Furchen wie eine Hand über Fell. Die Göttin empfängt dich wie eine Bäuerin ihre Erntehelfer: herzlich, mit großen Gesten und ohne jeden Zweifel daran, wer hier das Sagen hat. Seit die Menschen das erste Korn in die Erde legten, essen sie an ihrem Tisch. Heute will sie wissen, wozu die ganze Fütterung gut war."
+        ],
+        "defeat": [
+          "Du warst auf göttlichen Zorn gefasst. Was kommt, ist Feldarbeit. Der Boden wird umgegraben und du mit ihm. Regen drückt dich platt, die Erde schließt sich um deine Beine, und Blüten platzen dir mit der Wucht von Holzhämmern ins Gesicht. Jedes Mal, wenn du dich herauswühlst, lächelt Nophica aufmunternd und beginnt die nächste Jahreszeit. Im vierten Herbst wühlst du nicht mehr. Sie kommt die Reihe entlang und stemmt die Hände in die Hüften. „Hm. Das hier ist nicht angegangen.“",
+          "Doch eine Erntegöttin lässt nichts verkommen. Sie schiebt eine Stange durch den Rücken deines Mantels, bindet dir die Arme mit frischen Ranken an ein Querholz und stellt dich mitten in den Weizen. Auf den Kopf kommt ein Strohhut. An deiner Waffe dürfen die Bohnen hochklettern. Deine Stiefel geben zwei ganz ordentliche Blumentöpfe ab und finden ihren Platz am Tor, wo morgens die Sonne hinscheint.",
+          "Die Krähen fallen keinen einzigen Tag darauf herein. Sie streiten auf deinen Schultern, zupfen dir für ihre Nester Fäden aus dem Kragen, und die frechste schläft im Hut. Als die anderen Götter fragen, wie die Prüfung ausgegangen sei, zeigt Nophica über die Schulter, ohne vom Pflanzen aufzusehen. Halone lacht so sehr, dass sie sich auf ihren Speer stützen muss.",
+          "Am Omphalos wartet Snoegeim mit gezücktem Pinsel, bis die Tinte eintrocknet. Der Schlüssel kommt nicht. Das Tor von Euphrosyne öffnet sich keinem Sterblichen mehr, denn die Göttin hat gesehen, was der Jahrgang taugt, und will vor dem nächsten Zeitalter nicht neu säen. In ganz Eorzea fällt die Ernte prächtig aus. Dass jemand sie bewacht, weiß niemand."
+        ],
+        "title": "Missernte",
+        "reason": "Bei Nophica taugst du nur noch dazu, im Weizen Krähen zu verscheuchen"
+      },
+      "fr": {
+        "background": [
+          "Le monument au cœur de l'Omphalos porte une épigraphe, et l'épigraphe a des trous. Nophica, déesse des moissons, propose de les combler. Elle ne demande en échange ni prières ni offrandes. Elle demande que vous veniez à Euphrosyne vous battre contre elle.",
+          "Vous voici à la porte d'un jardin où toutes les saisons fleurissent en même temps. Le blé mûrit sous vos yeux, le vent passe sur les sillons comme une main sur un pelage. La déesse vous reçoit comme une fermière reçoit ses journaliers : chaleureuse, le geste large, et sans le moindre doute sur qui commande ici. Depuis la première graine mise en terre, les hommes mangent à sa table. Elle compte découvrir aujourd'hui à quoi il a servi de les nourrir."
+        ],
+        "defeat": [
+          "Vous attendiez la colère d'une déesse, ce sont les travaux des champs. On retourne la terre, et vous avec. La pluie vous aplatit, le sol se referme sur vos jambes, des fleurs vous éclatent au visage avec la force d'un maillet. Chaque fois que vous vous dégagez, Nophica vous sourit pour vous encourager et passe à la saison suivante. Au quatrième automne, vous ne vous dégagez plus. Elle remonte le rang, les poings sur les hanches. « Tiens. Celui-là n'a pas pris, dans ce carré. »",
+          "Mais rien ne se perd chez elle. Elle glisse une perche dans le dos de votre manteau, attache vos bras à une traverse avec de bonnes lianes vertes et vous plante au milieu des blés. Un chapeau de paille sur la tête. Votre arme servira de tuteur aux haricots. Vos bottes font deux pots de fleurs fort convenables, qu'elle pose près du portail, au soleil du matin.",
+          "Les corbeaux ne s'y trompent pas un seul jour. Ils se chamaillent sur vos épaules, tirent des fils de votre col pour leurs nids, et le plus effronté dort dans le chapeau. Quand les autres dieux viennent demander comment s'est passée l'épreuve, Nophica montre l'endroit du pouce sans quitter ses semis des yeux. Halone rit si fort qu'elle doit s'appuyer sur sa lance.",
+          "Devant l'Omphalos, Snoegeim attend, le pinceau prêt, tandis que l'encre sèche. La clé ne vient pas. La porte d'Euphrosyne ne s'ouvrira plus à aucun mortel : la déesse a vu ce que valait la récolte et ne juge pas utile de resemer avant l'ère prochaine. Partout en Éorzéa, les moissons sont superbes. Nul ne sait qu'elles ont un gardien."
+        ],
+        "title": "Mauvaise récolte",
+        "reason": "Nophica vous a planté dans ses blés pour faire peur aux corbeaux"
+      },
+      "zh": {
+        "background": [
+          "翁法洛斯中央的石碑上刻着碑文，碑文却缺了好几处。掌管丰收的大地神诺菲卡表示愿意补上。她不要祈祷，也不要供品，只要你到欧芙洛绪涅来，和她打一场。",
+          "于是你站在了一座花园的门前。四季在这里同时开花，麦子就在你眼前转黄，风拂过田垄，像手掌抚过兽毛。女神迎接你的样子，活像农家主妇迎接来帮工的短工：热情，爽朗，至于这地方谁说了算，她心里没有半点疑问。自从人类把第一粒种子埋进土里，就一直在她的餐桌上吃饭。今天她打算看看，喂了这么多年，到底喂出了什么。"
+        ],
+        "defeat": [
+          "你做好了迎接神怒的准备，来的却是一场农活。地翻了一遍，你也跟着翻了一遍。雨水把你浇倒，泥土埋住你的双腿，花朵像木槌一样砸着你的脸绽开。每次你挣扎着爬出来，诺菲卡都鼓励地笑一笑，然后开始下一个季节。到第四个秋天，你不再挣扎了。她沿着田垄走过来，双手叉腰打量着你：“哎呀，这一棵没种活。”",
+          "她可是什么都不浪费的女神。她拿根杆子从你的外衣背后穿过去，用青藤把你的双臂绑在横木上，立在麦田正中央，再扣上一顶草帽。你的武器插进土里，给豆角爬藤。你的靴子大小正好当花盆，被她摆在门边，早上能晒到太阳。",
+          "乌鸦一天都没有上当。它们站在你肩上吵架，扯你领口的线去垫窝，胆子最大的那只干脆睡在草帽里。别的神明来问试炼结果如何，诺菲卡忙着插秧，头也不抬，只用拇指朝身后一指。哈罗妮笑得直不起腰，得扶着长枪才能站稳。",
+          "翁法洛斯前，斯努盖姆提着笔等着，墨都在壶里干了。钥匙没有来。大地神已经见识过今年这茬人类的收成，觉得下个时代之前都不必再播种，欧芙洛绪涅的大门从此不再为凡人打开。艾欧泽亚处处都是丰年，没有人知道，那片麦子还有个看守。"
+        ],
+        "title": "没种活的那一棵",
+        "reason": "诺菲卡把你立在麦田里赶乌鸦，可惜连乌鸦都没吓住"
+      }
+    }
+  },
+  {
+    "battles": [2147644845],
+    "note": "Euphrosyne - Althyk & Nymeia (boss 2)",
+    "text": {
+      "en": {
+        "background": [
+          "Beyond Nophica's garden the path leaves the ground behind. Here stand two of the Twelve who are seldom named apart. Althyk the Keeper weighs the hours and carries an axe to part them from each other. Nymeia the Spinner sits at her wheel, and what runs through her fingers is everything that will ever happen to anybody.",
+          "It is no small matter to fight time and fate on the same afternoon. The gods seem to find it rather festive. They have not stood side by side against a mortal in longer than even Althyk cares to count, and the Keeper, stern as he looks, has stopped the clock so as not to miss any of it. Win, and you may walk on towards the truth of the Omphalos. Nymeia already knows how this ends. She is smiling at her thread and will not tell."
+        ],
+        "defeat": [
+          "The axe comes down, and you fall. It happens simply, without any great drama, and Althyk frowns as a craftsman frowns at a crooked joint. He turns his hand. The blood runs back, the dust lies down, and you are standing again with your weapon raised and half a memory of what comes next. The axe comes down, and you fall. “No,” says the Keeper. “Again. Surely that cannot have been it.”",
+          "He is a patient god. He lets you lose in the morning and in the evening, slowly, and very slowly, so that Nymeia can point out the exact instant where you trip over your own foot. He holds you there in mid-fall, mouth open, arms flailing, and walks around you. Somewhere past the hundredth time they cease trying to find the version in which you win, and simply pick the one that amuses them most.",
+          "Nymeia draws your thread from the wheel and holds it to the light. It is short, rather lumpy, and ends in a knot. She ties it round the neck of a spindle that had been rattling, finds that it stops the noise, and is content. Your gear hangs forgotten in an hour that will not come round again. You yourself are left in the instant of the stumble, set at the edge of the road like a warning sign, and the stars of Euphrosyne pass over you without a sound.",
+          "To Snoegeim and Deryk, waiting at the Omphalos, no more than a moment has gone by since you left. It goes on being that moment. They look up whenever they think they hear a step. The water in the kettle is about to boil, the epigraph is about to be read, and you are about to come back through the gate."
+        ],
+        "title": "Once More From the Top",
+        "reason": "Althyk replayed your fall a hundred times until Nymeia picked a favorite"
+      },
+      "ja": {
+        "background": [
+          "ノフィカの庭を越えると、道は大地を離れていく。その先に、滅多に別々には語られない二柱が立っていた。時神アルジクは時の重さを量り、斧でそれを断ち分ける。星神ニメーヤは糸車の前に座り、その指の間を、誰かの身にいつか起こることのすべてが流れていく。",
+          "時と運命を一日のうちに相手取るのは、生易しいことではない。だが神々は祭りのように楽しげだった。二柱が並んで人の前に立つのは、アルジクでさえ数えるのが億劫になるほど久しぶりなのだ。厳めしい顔の時の神は、ひとつも見逃すまいと時計を止めている。勝てば、オムファロスの真実へまた一歩近づける。結末を、ニメーヤはもう知っている。糸を見つめて微笑むだけで、教えてはくれなかった。"
+        ],
+        "defeat": [
+          "斧が下り、あなたは倒れた。何の見せ場もない、あっけない終わりだった。歪んだ継ぎ目を見つけた職人のように、アルジクが眉をひそめ、手を返す。血が戻り、砂埃が伏せ、あなたは武器を構えて再び立っていた。この先を半分だけ覚えている。斧が下り、あなたは倒れた。「いや」と時の神が言う。「もう一度だ。まさか、今のがすべてではあるまい」",
+          "辛抱強い神だった。朝に負けさせ、夕べに負けさせ、ゆっくりと、さらにゆっくりと負けさせる。自分の足につまずく瞬間を、ニメーヤが指さしてみせた。口を開け、腕をばたつかせたまま宙に止め置かれたあなたの周りを、二柱がぐるりと歩いて眺める。百度を過ぎたあたりで、あなたが勝つ一度を探すのはやめになった。あとは、いちばん面白い負け方を選ぶだけである。",
+          "ニメーヤは糸車からあなたの糸を引き出し、光に透かした。短く、ところどころ玉になり、先は固く結ばれている。がたついていた紡錘の首に巻いてみると、音がやんだ。女神は満足した。装備は、二度と巡ってこない時刻の中に置き忘れられた。あなた自身はつまずいた瞬間のまま、道しるべのように道端に据えられ、その上をエウプロシュネの星が音もなく渡っていく。",
+          "オムファロスで待つスノーゲイムとデリックにとっては、見送ってからまだ一瞬しか経っていない。その一瞬が、ずっと続いている。足音がしたような気がして、ふたりは顔を上げる。湯はもうすぐ沸き、碑文はもうすぐ読み解かれ、あなたはもうすぐ門から戻ってくる。"
+        ],
+        "title": "百一回目のつまずき",
+        "reason": "アルジクに百度負け直させられ、ニメーヤが一番の傑作を選んだ"
+      },
+      "de": {
+        "background": [
+          "Hinter Nophicas Garten verlässt der Weg den Boden. Dort stehen zwei der Zwölf, die man selten getrennt nennt. Althyk, der Hüter der Zeit, wiegt die Stunden und trägt eine Axt, um sie voneinander zu scheiden. Nymeia, die Spinnerin, sitzt an ihrem Rad, und was ihr durch die Finger läuft, ist alles, was irgendwem je zustoßen wird.",
+          "Zeit und Schicksal an einem einzigen Nachmittag zu bekämpfen, ist keine Kleinigkeit. Die beiden scheinen es eher als Fest zu betrachten. Seite an Seite sind sie einem Sterblichen so lange nicht entgegengetreten, dass selbst Althyk ungern nachrechnet, und so streng er dreinblickt, hat er doch die Uhr angehalten, um nichts zu verpassen. Siegst du, bringt dich das der Wahrheit des Omphalos näher. Nymeia weiß schon, wie es ausgeht. Sie lächelt ihrem Faden zu und verrät nichts."
+        ],
+        "defeat": [
+          "Die Axt saust herab, und du fällst. Es geschieht ganz schlicht, ohne Dramatik, und Althyk runzelt die Stirn wie ein Schreiner über einer schiefen Fuge. Er dreht die Hand. Das Blut fließt zurück, der Staub legt sich, und du stehst wieder da, die Waffe erhoben, mit einer halben Erinnerung an das, was kommt. Die Axt saust herab, und du fällst. „Nein“, sagt der Hüter der Zeit. „Noch einmal. Das kann es doch nicht gewesen sein.“",
+          "Er ist ein geduldiger Gott. Er lässt dich am Morgen verlieren und am Abend, langsam und sehr langsam, damit Nymeia genau auf den Augenblick deuten kann, in dem du über den eigenen Fuß stolperst. Dort hält er dich mitten im Sturz fest, den Mund offen, die Arme rudernd, und sie gehen einmal um dich herum. Irgendwann nach dem hundertsten Mal suchen sie nicht mehr nach der Fassung, in der du gewinnst, sondern nur noch nach der komischsten.",
+          "Nymeia zieht deinen Faden vom Rad und hält ihn ins Licht. Er ist kurz, ziemlich knotig und endet abrupt. Sie wickelt ihn um eine Spindel, die geklappert hat, das Klappern hört auf, und sie ist zufrieden. Deine Ausrüstung bleibt in einer Stunde liegen, die nicht wiederkehrt. Dich selbst lassen sie im Moment des Stolperns stehen, am Wegrand, wie ein Warnschild, und die Sterne von Euphrosyne ziehen lautlos über dich hinweg.",
+          "Für Snoegeim und Deryk am Omphalos ist seit deinem Aufbruch nur ein Augenblick vergangen. Er dauert an. Immer wenn sie einen Schritt zu hören glauben, blicken sie auf. Gleich kocht das Wasser im Kessel, gleich ist die Inschrift entziffert, und gleich kommst du durch das Tor zurück."
+        ],
+        "title": "Und noch einmal!",
+        "reason": "Hundertmal ließ Althyk dich fallen, dann wählte Nymeia ihren Favoriten"
+      },
+      "fr": {
+        "background": [
+          "Passé le jardin de Nophica, le chemin quitte le sol. Là se tiennent deux des Douze que l'on nomme rarement l'un sans l'autre. Althyk, gardien du temps, pèse les heures et porte une hache pour les trancher. Nymeia, la fileuse, est assise à son rouet, et ce qui glisse entre ses doigts est tout ce qui arrivera jamais à qui que ce soit.",
+          "Affronter le temps et le destin dans le même après-midi n'est pas une mince affaire. Eux semblent y voir une fête. Voilà si longtemps qu'ils n'ont pas fait face ensemble à un mortel qu'Althyk lui-même renonce à compter, et malgré sa mine sévère, il a arrêté l'horloge pour n'en rien perdre. Gagnez, et vous approcherez de la vérité de l'Omphalos. Nymeia connaît déjà la fin. Elle sourit à son fil et ne dira rien."
+        ],
+        "defeat": [
+          "La hache s'abat, vous tombez. C'est tout simple, sans grandeur, et Althyk fronce les sourcils comme un menuisier devant un assemblage de travers. Il tourne la main. Le sang reflue, la poussière se recouche, et vous voilà debout, l'arme levée, avec un demi-souvenir de ce qui vous attend. La hache s'abat, vous tombez. « Non, dit le gardien du temps. Encore. Cela ne peut pas être tout. »",
+          "C'est un dieu patient. Il vous fait perdre le matin, il vous fait perdre le soir, lentement, puis très lentement, pour que Nymeia puisse montrer du doigt l'instant précis où vous trébuchez sur votre propre pied. Il vous fige là, en pleine chute, la bouche ouverte, les bras en moulinet, et tous deux font le tour. Passé la centième fois, ils ne cherchent plus la version où vous gagnez. Ils choisissent la plus drôle.",
+          "Nymeia tire votre fil du rouet et l'examine à la lumière. Il est court, plein de bourres, et finit sur un nœud. Elle l'enroule autour d'un fuseau qui cliquetait, le bruit cesse, la voilà contente. Votre équipement reste oublié dans une heure qui ne reviendra pas. Quant à vous, on vous laisse dans l'instant du faux pas, au bord du chemin, comme un panneau de mise en garde, et les étoiles d'Euphrosyne passent au-dessus sans un bruit.",
+          "Pour Snoegeim et Deryk, devant l'Omphalos, il ne s'est écoulé qu'un instant depuis votre départ. Cet instant dure. Ils lèvent la tête chaque fois qu'ils croient entendre un pas. L'eau va bientôt bouillir, l'épigraphe va bientôt être lue, et vous allez bientôt repasser la porte."
+        ],
+        "title": "On la refait !",
+        "reason": "Althyk a rejoué cent fois votre chute, Nymeia a gardé la plus drôle"
+      },
+      "zh": {
+        "background": [
+          "走出诺菲卡的花园，道路便离开了大地。站在那里的，是十二神中很少被分开提起的两位。光阴神阿尔基克称量光阴，手中的斧头用来把它们一段段劈开；行星神妮美雅坐在纺车前，从她指间流过的，是所有人身上将会发生的一切。",
+          "在同一个下午对付时间和命运，可不是件轻松的事。两位神明却像在过节。他们并肩站在凡人面前，已经是连阿尔基克都懒得去数的往事了。光阴神板着一张脸，却悄悄停住了钟，生怕错过一眼。打赢他们，你就离翁法洛斯的真相又近了一步。妮美雅早就知道结局，她只是望着手里的线微笑，什么也不肯说。"
+        ],
+        "defeat": [
+          "斧头落下，你倒了。事情简单得很，没有半点壮烈可言。阿尔基克皱起眉头，像木匠看见一道歪掉的榫缝。他把手一翻，血流了回去，尘土落了下来，你又举着武器站在原地，隐约记得接下来会发生什么。斧头落下，你倒了。“不对，”光阴神说，“再来一次。总不会就这点本事吧。”",
+          "他是位有耐心的神。他让你在早晨输，在傍晚输，慢慢地输，再更慢地输，好让妮美雅指出你被自己的脚绊倒的那一刻。他就把你定在那里，嘴张着，胳膊乱挥，两位神明绕着你走了一圈。过了一百次以后，他们不再找你能赢的那一回了，只挑输得最好笑的那一回。",
+          "妮美雅从纺车上抽出你的线，对着光看了看：短短一截，疙疙瘩瘩，末尾打着死结。她拿它缠在一支咔哒作响的纺锤上，响声没了，她很满意。你的装备遗落在一个再也不会轮到的时辰里。而你自己，就被留在绊倒的那一瞬间，摆在路边，像块“小心脚下”的牌子，欧芙洛绪涅的群星无声地从你头顶走过。",
+          "对等在翁法洛斯的斯努盖姆和迪里克来说，从送你离开到现在，才过了片刻。这片刻一直没有过完。他们总觉得听见了脚步声，一次次抬起头来。壶里的水马上就要开了，碑文马上就要读懂了，你马上就要从门里走出来了。"
+        ],
+        "title": "第一百零一次绊倒",
+        "reason": "阿尔基克让你重输了一百遍，由妮美雅挑出最好笑的一遍"
+      }
+    }
+  },
+  {
+    "battles": [2147513782],
+    "note": "Thaleia - Eulogia (final)",
+    "text": {
+      "en": {
+        "background": [
+          "Deryk is gone. The easygoing traveler who shared your campfires was Oschon all along, and he fell to your hand at the top of his own mountain, laughing. That was the last of them. One after another the Twelve have fought you, thanked you for it, and stepped back into the light.",
+          "Now the light is gathering. At the end of Thaleia, where no road goes on, all twelve have laid their strength together into a single form, and it has opened its eyes. Eulogia wears Rhalgr's fist and Menphina's moon, Byregot's hammer and Llymlaen's tide. What the gods have wished for since before there was an Eorzea to pray to them, they will have from you today, or not at all. Do not spare us, they told you. We shall not spare you either."
+        ],
+        "defeat": [
+          "To beat one god at a time is a feat. To be beaten by a dozen at once takes rather less effort. The fist drops you, the hammer flattens what the fist has missed, the tide rinses the place clean, and somewhere in the middle of it you understand that they have only now begun to fight in earnest. When the radiance clears you lie in the center of a ring of twelve sigils, like a coin that came down on its edge and then thought better of it.",
+          "Eulogia bends over you and speaks, and it is a whole family arguing through one mouth. “It slipped.” “It was slow.” “I told you, it wants more sleep.” “It wanted more training.” “It was always kind to my dog.” A hand that belongs to all of them picks you up by the collar and turns you this way and that. They pass you from opinion to opinion. None of them is angry. Every one of them is let down, which lasts longer.",
+          "Each takes a keepsake, since none of them expects to come this way again: a glove, a buckle, the left boot, the right, until twelve shrines in heaven hold something of yours, under a light that never goes out, with nothing written beneath it. The one who was Deryk takes nothing. He closes your fingers around a walking stick, changes his mind, and takes it back.",
+          "They set you down against the monument of the Omphalos, where the last lines were to have been carved. G'raha Tia finds you there, with a blank stone above your head. The gods do not die and they are not set free. They go on holding up the world, tired to the bone, while in the temples people bring them flowers and ask for more."
+        ],
+        "title": "Twelve Opinions",
+        "reason": "Twelve gods agreed on only one thing: they had expected more of you"
+      },
+      "ja": {
+        "background": [
+          "デリックはもういない。焚き火を囲んだ気のいい旅人の正体は旅神オシュオンで、自らの山の頂で、笑いながらあなたに敗れた。それが最後の一柱だった。十二神はひとりずつあなたと戦い、礼を述べ、光の中へ退いていった。",
+          "その光が、いま集まっていく。道の尽きるタレイアの果てで、十二の力がひとつの姿に重なり、目を開いた。エウロギア。ラールガーの拳とメネフィナの月、ビエルゴの槌とリムレーンの潮を併せ持つもの。エオルゼアという名すらなかった頃から神々が抱き続けた願いは、今日あなたの手で叶うか、永遠に叶わないかのどちらかだ。手加減は無用、と彼らは言った。こちらも、せぬ。"
+        ],
+        "defeat": [
+          "一柱ずつ倒すのは偉業だが、十二柱にまとめて倒されるのに大した苦労はいらなかった。拳に打ち落とされ、拳が外したところは槌が均し、潮がそれをきれいに洗い流す。その途中でようやく気づく。彼らが本気を出したのは、たった今からだったのだ。光が引いたとき、あなたは十二の紋章が描く輪の真ん中に、落とした硬貨のように転がっていた。",
+          "エウロギアが身をかがめて口を開くと、ひとつの口で一家全員が言い争い始めた。「足を滑らせたな」「遅かったのだ」「だから寝不足だと申したでしょう」「稽古不足だ」「わたしの犬には優しかったのに」。全員のものである手が襟首をつまみ上げ、右へ左へと裏返す。あなたは意見から意見へと回された。怒っている者はひとりもいない。誰もががっかりしていた。そちらのほうが、ずっと長く残る。",
+          "もう会うこともなかろうと、神々はひとつずつ形見を取った。手袋、留め金、左の靴、右の靴。こうして天の十二の祠に、消えることのない灯に照らされて、何の説明もないあなたの持ち物が並んだ。かつてデリックだった一柱だけは、何も取らなかった。旅の杖をあなたの手に握らせ、少し考えてから、やはり持って帰った。",
+          "あなたはオムファロスの石碑に寄りかからせて置かれた。最後の言葉が刻まれるはずだった、その場所に。グ・ラハ・ティアが見つけたとき、頭上の石は白紙のままだった。神々は死なず、解き放たれもしない。骨の髄まで疲れ果てたまま世界を支え続け、神殿では今日も人々が花を供えて、もっと、と願っている。"
+        ],
+        "title": "十二通りの落胆",
+        "reason": "十二神の意見が一致したのは、もう少しやると思っていた、の一点だけ"
+      },
+      "de": {
+        "background": [
+          "Deryk gibt es nicht mehr. Der gemütliche Wanderer, der an deinen Lagerfeuern saß, war die ganze Zeit Oschon, und er ist auf dem Gipfel seines eigenen Berges lachend gegen dich gefallen. Er war der Letzte. Alle Zwölf haben gegen dich gekämpft, dir dafür gedankt und sind ins Licht zurückgetreten.",
+          "Nun sammelt sich das Licht. Am Ende von Thaleia, wo kein Weg weiterführt, haben sie ihre Kräfte in eine einzige Gestalt gelegt, und die hat die Augen aufgeschlagen. Eulogia trägt Rhalgrs Faust und Menphinas Mond, Byregots Hammer und Llymlaens Flut. Was die Götter sich wünschen, seit es noch kein Eorzea gab, das zu ihnen betete, bekommen sie heute von dir oder nie. Schone uns nicht, haben sie gesagt. Wir schonen dich auch nicht."
+        ],
+        "defeat": [
+          "Einen Gott nach dem anderen zu besiegen, ist eine Heldentat. Von zwölf auf einmal besiegt zu werden, kostet deutlich weniger Mühe. Die Faust streckt dich nieder, der Hammer glättet, was die Faust verfehlt hat, die Flut spült nach, und irgendwo mittendrin begreifst du, dass sie erst jetzt ernst machen. Als der Glanz verfliegt, liegst du inmitten eines Rings aus zwölf Zeichen wie eine Münze, die jemandem aus der Tasche gefallen ist.",
+          "Eulogia beugt sich über dich, und aus einem einzigen Mund streitet eine ganze Familie. „Ausgerutscht.“ „Zu langsam.“ „Ich sagte doch, es fehlt an Schlaf.“ „An Übung fehlt es!“ „Zu meinem Hund war es immer nett.“ Eine Hand, die ihnen allen gehört, hebt dich am Kragen hoch und wendet dich hin und her. So wanderst du von Meinung zu Meinung. Zornig ist keiner. Enttäuscht sind sie alle, und das hält länger vor.",
+          "Jeder nimmt sich ein Andenken, denn niemand rechnet damit, noch einmal vorbeizukommen: ein Handschuh, eine Schnalle, der linke Stiefel, der rechte. Bald liegt in zwölf himmlischen Schreinen etwas von dir, unter ewigem Licht und ohne jede Erklärung. Nur der, der einmal Deryk war, nimmt nichts. Er schließt deine Finger um einen Wanderstab, überlegt es sich anders und steckt ihn wieder ein.",
+          "Dann lehnen sie dich an das Monument des Omphalos, wo die letzten Zeilen hätten stehen sollen. Dort findet dich G'raha Tia, den leeren Stein über deinem Kopf. Die Götter sterben nicht, und frei werden sie auch nicht. Todmüde tragen sie die Welt weiter, während man ihnen in den Tempeln Blumen bringt und um mehr bittet."
+        ],
+        "title": "Zwölf Meinungen",
+        "reason": "Nur in einem waren sich die Zwölf einig: Sie hatten mehr erwartet"
+      },
+      "fr": {
+        "background": [
+          "Deryk n'est plus. Le voyageur nonchalant qui partageait vos feux de camp était Oschon depuis le début, et il est tombé sous vos coups au sommet de sa propre montagne, en riant. C'était le dernier. L'un après l'autre, les Douze vous ont combattu, vous ont dit merci et sont rentrés dans la lumière.",
+          "Cette lumière se rassemble à présent. Au bout de Thalie, là où aucune route ne continue, ils ont réuni leurs forces en une seule forme, et elle vient d'ouvrir les yeux. Eulogie porte le poing de Rhalgr et la lune de Menphina, le marteau de Byregot et la marée de Llymlaen. Le vœu que les dieux nourrissent depuis un temps où nul ne priait encore en Éorzéa, vous l'exaucerez aujourd'hui, ou personne ne le fera. Ne nous ménagez pas, ont-ils dit. Nous ne vous ménagerons pas non plus."
+        ],
+        "defeat": [
+          "Vaincre les dieux un par un est un exploit. Se faire battre par les douze à la fois demande nettement moins d'efforts. Le poing vous abat, le marteau aplanit ce que le poing a manqué, la marée rince l'endroit, et c'est au beau milieu que vous comprenez : ils viennent seulement de commencer pour de bon. Quand l'éclat retombe, vous gisez au centre d'un cercle de douze emblèmes, comme une pièce tombée d'une poche.",
+          "Eulogie se penche, et c'est toute une famille qui se dispute par une seule bouche. « Un faux pas. » « Trop lent. » « Je l'avais dit, c'est le manque de sommeil. » « Le manque d'entraînement ! » « Mon chien l'aimait bien, pourtant. » Une main qui leur appartient à tous vous soulève par le col et vous tourne d'un côté, de l'autre. On vous passe d'avis en avis. Nul n'est en colère. Ils sont tous déçus, et cela dure plus longtemps.",
+          "Chacun emporte un souvenir, car aucun ne pense repasser par ici : un gant, une boucle, la botte gauche, la droite. Douze sanctuaires célestes abritent désormais quelque chose de vous, sous une lampe qui ne s'éteint jamais, sans un mot d'explication. Celui qui fut Deryk ne prend rien. Il referme vos doigts sur un bâton de marche, se ravise, et le reprend.",
+          "Ils vous adossent au monument de l'Omphalos, à l'endroit où devaient être gravées les dernières lignes. C'est là que G'raha Tia vous retrouve, sous une pierre restée vierge. Les dieux ne meurent pas et ne sont pas délivrés. Éreintés, ils continuent de soutenir le monde, et dans les temples, on leur apporte des fleurs en leur demandant davantage."
+        ],
+        "title": "Douze avis",
+        "reason": "Les Douze n'étaient d'accord que sur un point : ils espéraient mieux"
+      },
+      "zh": {
+        "background": [
+          "迪里克不在了。那个和你一起围着篝火的随和旅人，原来一直就是放浪神奥修昂。他在自己的山顶上败给了你，倒下时还在笑。他是最后一位。十二神一个接一个地与你交手，向你道谢，然后退回光芒之中。",
+          "如今，光芒正在汇聚。在塔利亚的尽头，再没有路可走的地方，十二份神力叠成了一个身影，睁开了眼睛。欧罗基亚，她有拉尔戈的拳头与梅茵菲娜的月亮，有比尔格的锤子与利姆莱茵的潮水。早在还没有人在艾欧泽亚祈祷的时候，众神就怀着同一个愿望。它要么今天由你来实现，要么永远无法实现。不必手下留情，他们说，我们也不会。"
+        ],
+        "defeat": [
+          "一个一个地打败神明，是壮举；被十二位神明一起打败，就费不了多少工夫了。拳头把你砸倒，锤子把拳头漏掉的地方敲平，潮水再冲洗一遍。到这时你才明白，他们刚刚开始认真。光芒散去，你躺在十二枚纹章围成的圆圈中央，像谁口袋里掉出来的一枚硬币。",
+          "欧罗基亚俯下身来，一张嘴里，一大家子吵成一团。“脚滑了。”“太慢了。”“我早说过，是没睡好。”“是欠练！”“可这孩子对我的狗一直很好呀。”一只属于他们所有人的手，拎着你的领子把你提起来，左看看，右看看，从一种意见传到另一种意见。没有谁生气，每一位都只是失望，而失望要难熬得多。",
+          "神明们觉得往后不会再来了，便各自取了一件纪念：一只手套，一枚搭扣，左脚的靴子，右脚的靴子。于是天上的十二座神龛里，各供着一样你的东西，照着永不熄灭的灯，底下一个字的说明都没有。曾经是迪里克的那一位什么也没拿。他把一根手杖塞进你手里，想了想，又抽了回去。",
+          "他们让你靠坐在翁法洛斯的石碑下，最后几行字本来要刻在那里。古·拉哈·提亚找到你时，你头顶的石面仍是一片空白。众神没有死去，也没有得到解脱。他们疲惫到了骨子里，却还得继续撑着这个世界，而神殿里，人们献上鲜花，求他们再多给一些。"
+        ],
+        "title": "十二份失望",
+        "reason": "十二神吵了半天，只在一件事上意见一致：本以为你能更强些"
+      }
+    }
+  },
+  {
+    "battles": [2147579318],
+    "note": "Thaleia - Thaliak (boss 1)",
+    "text": {
+      "en": {
+        "background": [
+          "Thaleia is the last of the heavenly realms, and it opens with water. Rivers run here that no map has ever held, climbing and falling between columns of white stone, and everything that has ever been known drifts in them like silt. This is the house of Thaliak the Scholar, god of rivers and of wisdom.",
+          "Oschon, whom you still catch yourself calling Deryk, has promised to tell you the truth at the far end. Between that promise and you stands a god with a staff in his hand and a question on his lips. Thaliak does not doubt that you are strong. Others have tested that. He wishes to know whether you can think while a river is falling on your head, and he has drawn his figures on the floor with great care. He would be obliged if you read them."
+        ],
+        "defeat": [
+          "You read the figures wrong. Not all of them, only one, at the second corner from the left, but the river is strict. It comes down on the very tile you have chosen. Thaliak clears his throat. “An interesting answer. Let us see it again from the beginning.” He draws the figures anew, and you, soaked and half blind, choose the same tile. This time even the water seems to hesitate before it falls.",
+          "By the end he no longer lifts the staff against you. He lets you go under in silence, as one lets a pupil stand at the board. When you drift up face down he makes a mark on a tablet, then another, then turns the tablet over because he has run out of room. Corrections are written along your sleeves in a neat hand. Where your armor is in the way, it is unbuckled and laid on the pile for the copyists, who need something to weigh down their scrolls.",
+          "He does not cast you out, as no text is ever cast out of that house. You are filed. The current carries you through the colonnades to a low shelf between two other works that nobody asks for, and there you float, tied to a stone with a ribbon. Now and then he leads a spirit of the stream past you, points out the second corner from the left, and the pupil gasps politely.",
+          "At the far end of Thaleia, Oschon sits with a truth no one is coming to hear. After a while he shoulders his pack. The Omphalos keeps its riddle, scholars in Sharlayan write quarrelsome books about what it may have meant, and in every one of them there is the same mistake."
+        ],
+        "title": "See Me After Class",
+        "reason": "Thaliak marked your answer wrong, twice, and filed you on a low shelf"
+      },
+      "ja": {
+        "background": [
+          "最後の神域タレイアは、水から始まる。どんな地図にも載ったことのない川が、白い柱の間を昇り、また落ちていく。かつて誰かが知ったことのすべてが、砂のようにその流れに溶けている。川と叡智の神、サリャクの館である。",
+          "真実はいちばん奥で話す。今でもついデリックと呼びそうになるオシュオンは、そう約束した。その約束とあなたの間に、杖を手にした神が立ち、問いを口にしようとしている。強いことは疑っていない。それなら他の神々が確かめた。頭の上に川が落ちてくる最中でも考えられるかどうか、サリャクが知りたいのはそこだ。床には図形が丁寧に描かれている。読んでもらえると、ありがたい。"
+        ],
+        "defeat": [
+          "図形を読み違えた。全部ではない。左から二番目の角、ただひとつだけだ。だが川は厳格で、あなたの選んだその升目に落ちてきた。サリャクが咳払いをする。「興味深い解答だ。では、初めからもう一度」。図形が描き直され、ずぶ濡れで目も開かないあなたは、また同じ升目を選んだ。今度は水でさえ、落ちる前に一瞬ためらったようだった。",
+          "終わりのほうでは、神は杖を上げることもしなかった。黒板の前に立たせた生徒を待つように、黙ってあなたが沈むのを見ている。うつ伏せで浮かんでくると、石板に印をひとつ、またひとつ付け、書く場所がなくなると裏返した。袖には几帳面な字で添削が書き込まれていく。邪魔になる鎧は外され、巻物の重しを欲しがっていた写字係の山に積まれた。",
+          "追い出されはしなかった。この館では、どんな文書も捨てられることはない。分類されるのだ。あなたは流れに乗って柱廊を抜け、誰も借りに来ない二冊の間、いちばん下の棚に収まった。リボンで石につながれ、そこに浮かんでいる。ときおりサリャクが流れの精を連れてきて、左から二番目の角を指し示す。生徒は礼儀正しく息を呑んだ。",
+          "タレイアの奥では、聞き手の来ない真実を抱えてオシュオンが座っている。やがて彼は荷を背負い、立ち去った。オムファロスの謎は解けず、シャーレアンの学者たちはその意味を巡って喧嘩腰の本を何冊も書いた。そしてどの本にも、同じ間違いがひとつある。"
+        ],
+        "title": "追試も不合格",
+        "reason": "サリャクの設問を二度続けて間違え、一番下の棚に分類された"
+      },
+      "de": {
+        "background": [
+          "Thaleia ist das letzte der göttlichen Reiche, und es beginnt mit Wasser. Flüsse, die auf keiner Karte stehen, steigen und fallen hier zwischen weißen Säulen, und alles, was je gewusst wurde, treibt darin wie feiner Schlick. Es ist das Haus von Thaliak, dem Gott der Flüsse und der Weisheit.",
+          "Oschon, den du in Gedanken immer noch Deryk nennst, will dir am anderen Ende die Wahrheit sagen. Zwischen diesem Versprechen und dir steht ein Gott mit einem Stab in der Hand und einer Frage auf den Lippen. Dass du stark bist, bezweifelt Thaliak nicht, das haben andere geprüft. Er will wissen, ob du denken kannst, während dir ein Fluss auf den Kopf fällt. Seine Figuren hat er mit großer Sorgfalt auf den Boden gezeichnet. Er wäre dir verbunden, wenn du sie lesen würdest."
+        ],
+        "defeat": [
+          "Du liest die Figuren falsch. Nicht alle, nur eine, die zweite Ecke von links, aber der Fluss ist streng. Er stürzt genau auf das Feld, das du gewählt hast. Thaliak räuspert sich. „Eine bemerkenswerte Antwort. Bitte noch einmal von vorn.“ Er zeichnet die Figuren neu, und du, triefend und halb blind, wählst dasselbe Feld. Diesmal scheint sogar das Wasser zu zögern, bevor es fällt.",
+          "Am Ende hebt er nicht einmal mehr den Stab. Er lässt dich schweigend untergehen, so wie man jemanden an der Tafel stehen lässt. Als du mit dem Gesicht nach unten auftauchst, macht er ein Zeichen auf seine Tafel, dann noch eins, dann dreht er sie um, weil vorn kein Platz mehr ist. Auf deine Ärmel schreibt er in sauberer Schrift die Verbesserungen. Wo die Rüstung stört, wird sie abgeschnallt und den Schreibern überlassen, die schon lange etwas zum Beschweren ihrer Rollen suchen.",
+          "Hinausgeworfen wirst du nicht. In diesem Haus wird keine Schrift weggeworfen, sie wird abgelegt. Die Strömung trägt dich durch die Säulengänge zu einem der unteren Regale, zwischen zwei Werke, nach denen nie jemand fragt. Dort treibst du, mit einem Band an einen Stein geknotet. Gelegentlich führt Thaliak einen Flussgeist vorbei und deutet auf die zweite Ecke von links, und der Schüler erschrickt, wie es sich gehört.",
+          "Am anderen Ende von Thaleia sitzt Oschon mit einer Wahrheit, die keiner abholt. Irgendwann schultert er sein Bündel. Der Omphalos behält sein Rätsel, in Alt-Sharlayan schreiben Gelehrte streitbare Bücher darüber, und in jedem einzelnen steht derselbe Fehler."
+        ],
+        "title": "Setzen, sechs!",
+        "reason": "Zweimal dieselbe falsche Antwort, und Thaliak legte dich zu den Akten"
+      },
+      "fr": {
+        "background": [
+          "Thalie est le dernier des domaines divins, et il s'ouvre sur l'eau. Des fleuves qu'aucune carte n'a jamais portés montent et retombent entre des colonnes blanches, et tout ce qui fut un jour su y flotte comme un limon. C'est la maison de Thaliak, dieu des rivières et de la sagesse.",
+          "Oschon, que vous appelez encore Deryk sans y penser, a promis de vous dire la vérité tout au bout. Entre cette promesse et vous se dresse un dieu, un bâton à la main et une question aux lèvres. Votre force, Thaliak n'en doute pas, d'autres l'ont éprouvée. Il veut savoir si vous êtes capable de réfléchir pendant qu'un fleuve vous tombe sur la tête. Il a tracé ses figures au sol avec le plus grand soin. Il vous saurait gré de les lire."
+        ],
+        "defeat": [
+          "Vous lisez mal les figures. Pas toutes, une seule, le deuxième angle en partant de la gauche, mais le fleuve est sévère. Il s'abat exactement sur la case que vous avez choisie. Thaliak toussote. « Réponse intéressante. Reprenons depuis le début. » Il retrace les figures, et vous, les yeux pleins d'eau, choisissez la même case. Cette fois, le fleuve lui-même semble hésiter avant de tomber.",
+          "À la fin, il ne lève même plus son bâton. Il vous laisse couler en silence, comme on laisse un élève au tableau. Quand vous remontez sur le ventre, il trace une marque sur sa tablette, puis une autre, puis retourne la tablette faute de place. Les corrections s'alignent sur vos manches, d'une écriture soignée. Là où l'armure gêne, on la déboucle, et elle va aux copistes, qui cherchaient justement de quoi lester leurs rouleaux.",
+          "On ne vous chasse pas. Dans cette maison, aucun texte n'est jeté : on le classe. Le courant vous mène à travers les colonnades jusqu'à un rayon du bas, entre deux ouvrages que personne ne demande, et vous y flottez, un ruban vous retenant à une pierre. De temps à autre, Thaliak y conduit un esprit des eaux, lui désigne le deuxième angle en partant de la gauche, et l'élève frémit poliment.",
+          "Au bout de Thalie, Oschon attend avec une vérité que personne ne vient entendre. Il finit par reprendre son sac. L'Omphalos garde son énigme, les érudits de Sharlayan écrivent sur elle des livres querelleurs, et dans chacun d'eux figure la même erreur."
+        ],
+        "title": "Zéro pointé",
+        "reason": "Deux fois la même faute, et Thaliak vous a classé au rayon du bas"
+      },
+      "zh": {
+        "background": [
+          "荣华神域塔利亚是最后一座神域，它从水开始。任何地图上都不曾有过的河流，在白石柱之间升起又落下，古往今来被人知晓过的一切，都像细沙一样在水里漂着。这里是河流与智慧之神沙利亚克的居所。",
+          "奥修昂答应过，到了最深处就把真相告诉你。直到现在，你还常常脱口叫他迪里克。挡在你和这个承诺之间的，是一位手持法杖、嘴边挂着问题的神明。沙利亚克并不怀疑你的强大，那已经有别的神试过了。他想知道的是，当一条河正朝你头顶砸下来的时候，你还能不能思考。图形他已经一笔一画地画在了地上，若你肯看上一眼，他将不胜感激。"
+        ],
+        "defeat": [
+          "你把图形看错了。不是全部，只错了一处，左起第二个角，但河水很严格，正正落在你选的那一格上。沙利亚克清了清嗓子：“有意思的答案。请从头再答一遍。”他重新画好图形，而你浑身湿透，眼睛都睁不开，又选了同一格。这一回，连水落下来之前都像是犹豫了一下。",
+          "到最后，他连法杖都不举了，只是默默看着你沉下去，就像先生让学生在黑板前罚站。等你脸朝下浮上来，他在石板上画了个记号，又画一个，写满了，就翻到背面接着写。批语工工整整地写在你的袖子上。碍事的铠甲被解下来，送给了抄书的书吏，他们正愁没东西压卷轴。",
+          "他没有赶你走。在这座殿堂里，任何文献都不会被丢掉，只会归档。水流带着你穿过一道道柱廊，把你送上最底层的架子，夹在两部从来没人借阅的书中间。一根丝带把你系在石头上，你就漂在那里。偶尔，沙利亚克会领着一只水中的精灵来到你面前，指一指左起第二个角，学生便很有礼貌地倒吸一口凉气。",
+          "塔利亚的尽头，奥修昂守着一个没有人来听的真相，坐了很久，终于背起行囊走了。翁法洛斯的谜团仍是谜团，萨雷安的学者们为它写了一本又一本互相攻讦的书，而每一本里，都有同一个错误。"
+        ],
+        "title": "补考依旧不及格",
+        "reason": "同一题连错两遍，沙利亚克把你归档到了最底层的书架上"
+      }
+    }
+  },
+  {
+    "battles": [2147644854],
+    "note": "Thaleia - Llymlaen (boss 2)",
+    "text": {
+      "en": {
+        "background": [
+          "Where Thaliak's rivers end, they end in a sea. A single deck of weathered timber lies on it, narrow as a gangplank, and there is no land in any direction. Llymlaen the Navigator has been expecting you since you first set foot in Thaleia, and from the look of her she has not enjoyed the wait. She is salt, squall and bright laughter, and sitting still does not suit her.",
+          "Every sailor of Limsa Lominsa pours out a cup for her before weighing anchor. You have drunk a few of those cups yourself. Now she walks the planks with her trident over her shoulder while two vast sea serpents coil under the hull, and she calls out, over a rising wind, that the tide is with you and the weather is foul, and what more could anyone ask? Somewhere beyond her horizon lie the last god and the truth. First you will have to stay on board."
+        ],
+        "defeat": [
+          "You do not stay on board. The first wave sweeps you to the rail, the second over it, and the goddess fishes you out with the trident through your belt, roaring with laughter. “Not yet, not yet! We have only just left harbor!” She sets you back on your feet. The deck tips. Over you go. After the ninth time she no longer laughs, and you no longer get your feet under you, and the deck is silent but for the dripping.",
+          "The serpents have been very good and very patient. Now she whistles, and they may. One flips you off the planks with its snout, the other rises out of the sea and catches you on its brow, and back you fly across the bow, high over the swell, spinning. They keep the count. Gulls gather. When one of them misses and you sink, there is a short, bitter quarrel under water about whose turn it was to fetch.",
+          "Your armor goes to the bottom for ballast. You she lashes to the prow, arms wide, with a sailor's knots that no storm can shake. The old figurehead was worm-eaten, and one must take what the sea gives. Weed grows in your collar, barnacles on your buckles, and every wave of every voyage goes over you first.",
+          "In Limsa Lominsa they swear that a ship with no flag passes the lighthouse on bad nights, and that the thing on its bow looks familiar. Admiral Merlwyb has the bell rung for you once, and not again, because bells make the crews uneasy. The cups are still poured out before sailing. They are poured rather quickly now."
+        ],
+        "title": "The New Figurehead",
+        "reason": "Nine times overboard, then lashed to the prow of Llymlaen's ship"
+      },
+      "ja": {
+        "background": [
+          "サリャクの川は、海で終わる。見渡す限り陸のない水面に、渡し板のように細長い、潮に焼けた甲板がひとつ浮かんでいた。航海の女神リムレーンは、あなたがタレイアに足を踏み入れたときから待っていた。そして顔を見れば、待つのが性に合わないことは明らかだった。潮と突風と、高らかな笑い声でできた女神である。",
+          "リムサ・ロミンサの船乗りは、錨を上げる前に必ず彼女に一杯捧げる。あなたもその杯を何度か干したことがある。いま女神は三叉槍を担いで板の上を歩き、船底では二頭の巨大な海蛇がとぐろを巻いている。潮はいい、天気は最悪、これ以上何を望む？　強まる風の中で、女神が叫んだ。水平線の向こうに、最後の神と真実が待つ。だがまずは、この船から落ちないことだ。"
+        ],
+        "defeat": [
+          "落ちた。最初の波で手すりまで押し流され、次の波で手すりを越え、女神は腹を抱えて笑いながら、三叉槍を帯に引っかけて釣り上げた。「まだまだ！　港を出たばかりじゃないか！」。立たせてもらったところで甲板が傾き、また落ちる。九度目を過ぎると、女神はもう笑わなかった。あなたももう足を踏みしめず、甲板には水の滴る音だけが残った。",
+          "海蛇たちは、それまでとても行儀よく待っていた。女神が口笛を吹く。よし、の合図だ。一頭が鼻先であなたを板から跳ね上げ、もう一頭が海から躍り出て額で受ける。あなたは舳先を越え、うねりの上を高々と、回りながら飛んでいく。二頭は回数を数えていた。カモメが見物に集まる。受け損なって沈むと、どちらが取りに行く番だったかで、水中で短く激しい口論があった。",
+          "鎧は重しとして海の底へ行った。あなた自身は、両腕を広げた格好で舳先に縛られた。どんな嵐でも解けない船乗りの結び方だ。前の船首像は虫に食われていたし、海のくれるものは文句を言わずに使うのが作法である。襟には海藻が生え、留め金にはフジツボが付き、すべての航海のすべての波を、誰よりも先にかぶることになった。",
+          "リムサ・ロミンサの者は言う。荒れた夜には旗のない船が灯台の前を通り、その舳先の像には見覚えがある、と。メルウィブ提督はあなたのために一度だけ鐘を鳴らさせ、二度とは鳴らさなかった。鐘は船乗りを不安にさせるからだ。出航前の杯は、今も捧げられている。ただ、誰もがそそくさと注ぐようになった。"
+        ],
+        "title": "新しい船首像",
+        "reason": "九度も海に落ちた末、リムレーンの船の舳先に縛りつけられた"
+      },
+      "de": {
+        "background": [
+          "Wo Thaliaks Flüsse enden, beginnt ein Meer. Darauf liegt ein einziges Deck aus verwittertem Holz, schmal wie eine Laufplanke, und in keiner Richtung ist Land. Llymlaen, die Göttin der Seefahrt, erwartet dich, seit du Thaleia betreten hast, und man sieht ihr an, dass Warten ihr nicht liegt. Sie besteht aus Salz, Böen und hellem Gelächter.",
+          "Jeder Seemann in Limsa Lominsa gießt ihr einen Becher aus, bevor er den Anker lichtet. Den einen oder anderen davon hast du selbst geleert. Nun schreitet sie mit geschultertem Dreizack über die Planken, unter dem Rumpf ringeln sich zwei gewaltige Seeschlangen, und sie ruft gegen den Wind: Die Flut ist günstig, das Wetter miserabel, was will man mehr? Irgendwo hinter ihrem Horizont warten der letzte Gott und die Wahrheit. Erst einmal musst du an Bord bleiben."
+        ],
+        "defeat": [
+          "Du bleibst nicht an Bord. Die erste Welle spült dich an die Reling, die zweite darüber, und die Göttin angelt dich mit dem Dreizack am Gürtel wieder heraus und brüllt vor Lachen. „Nicht doch! Wir sind ja gerade erst aus dem Hafen!“ Sie stellt dich auf die Füße, das Deck kippt, und schon liegst du wieder im Wasser. Nach dem neunten Mal lacht sie nicht mehr, du kommst nicht mehr hoch, und an Deck hört man es nur noch tropfen.",
+          "Die Seeschlangen waren die ganze Zeit sehr brav. Jetzt pfeift sie, und sie dürfen. Die eine schnippt dich mit der Schnauze von den Planken, die andere schießt aus dem Meer und fängt dich auf der Stirn, und in hohem Bogen fliegst du zurück über den Bug. Sie zählen mit. Möwen finden sich ein. Als eine danebengreift und du versinkst, gibt es unter Wasser einen kurzen, erbitterten Streit darüber, wer mit Holen dran ist.",
+          "Deine Rüstung geht als Ballast auf Grund. Dich selbst zurrt sie mit ausgebreiteten Armen am Bug fest, mit Seemannsknoten, die kein Sturm löst. Die alte Galionsfigur war wurmstichig, und man nimmt, was die See einem gibt. In deinem Kragen wächst Tang, auf den Schnallen sitzen Seepocken, und jede Welle jeder Reise geht zuerst über dich hinweg.",
+          "In Limsa Lominsa schwören sie, dass in üblen Nächten ein Schiff ohne Flagge am Leuchtturm vorbeizieht und dass einem das Ding an seinem Bug bekannt vorkommt. Admiralin Merlwyb lässt einmal die Glocke für dich läuten und dann nie wieder, denn Glocken machen die Mannschaften nervös. Den Becher vor der Ausfahrt gibt es noch. Man gießt ihn jetzt ziemlich hastig aus."
+        ],
+        "title": "Die Galionsfigur",
+        "reason": "Neunmal über Bord, dann an den Bug von Llymlaens Schiff gebunden"
+      },
+      "fr": {
+        "background": [
+          "Les fleuves de Thaliak finissent dans une mer. Un unique pont de bois délavé y flotte, étroit comme une passerelle, sans terre à l'horizon. Llymlaen, déesse de la navigation, vous attend depuis votre premier pas dans Thalie, et on voit bien qu'attendre n'est pas son fort. Elle est faite de sel, de bourrasques et de grands éclats de rire.",
+          "Pas un marin de Limsa Lominsa ne lève l'ancre sans lui verser un gobelet. Vous en avez vous-même vidé quelques-uns. La voici qui arpente les planches, le trident sur l'épaule, tandis que deux immenses serpents de mer s'enroulent sous la coque, et elle crie dans le vent qui forcit : la marée est bonne, le temps est affreux, que demander de plus ? Quelque part derrière l'horizon attendent le dernier dieu et la vérité. Il s'agit d'abord de rester à bord."
+        ],
+        "defeat": [
+          "Vous ne restez pas à bord. La première vague vous pousse contre le bastingage, la deuxième vous fait passer par-dessus, et la déesse vous repêche du bout du trident, par la ceinture, en hurlant de rire. « Pas déjà ! On vient à peine de quitter le port ! » Elle vous remet debout, le pont penche, et vous voilà de nouveau à l'eau. À la neuvième fois, elle ne rit plus, vous ne vous relevez plus, et l'on n'entend que l'eau qui goutte.",
+          "Les serpents ont été très sages. Elle siffle : ils peuvent y aller. L'un vous fait sauter des planches d'un coup de museau, l'autre jaillit des flots et vous reçoit sur le front, et vous repassez par-dessus la proue, très haut, en tournoyant. Ils comptent les points. Les mouettes s'attroupent. Quand l'un d'eux vous manque et que vous coulez, une brève et amère dispute éclate sous l'eau pour savoir à qui c'était d'aller vous chercher.",
+          "Votre armure part au fond en guise de lest. Vous, elle vous amarre à l'étrave, les bras écartés, avec des nœuds de marin qu'aucune tempête ne défait. L'ancienne figure de proue était vermoulue, et il faut prendre ce que la mer donne. Des algues poussent dans votre col, des coquillages sur vos boucles, et chaque vague de chaque voyage vous passe dessus en premier.",
+          "À Limsa Lominsa, on jure que les nuits de gros temps, un navire sans pavillon double le phare, et que la chose à sa proue a un air familier. L'amirale Merlwyb fait sonner la cloche pour vous une fois, une seule, car les cloches rendent les équipages nerveux. On verse toujours le gobelet avant d'appareiller. On le verse un peu vite, désormais."
+        ],
+        "title": "Figure de proue",
+        "reason": "Neuf fois à la mer, puis en ornement à l'étrave de Llymlaen"
+      },
+      "zh": {
+        "background": [
+          "沙利亚克的河流，尽头是一片海。海上只漂着一块被盐风磨旧的甲板，窄得像条跳板，四面八方望不见陆地。自打你踏进塔利亚，海洋神利姆莱茵就在等你了，看她的神色，等待实在不合她的性子。她是盐、狂风和响亮的笑声做成的。",
+          "利姆萨·罗敏萨的水手起锚之前，都要先敬她一杯。那种酒你自己也喝过几回。此刻女神扛着三叉戟在木板上来回踱步，两条巨大的海蛇盘绕在船底。风越来越大，她扯着嗓子喊：潮水正好，天气糟透了，还有什么可挑剔的？在她的海平线后面，最后一位神明和真相正等着你。不过首先，你得别掉下去。"
+        ],
+        "defeat": [
+          "你掉下去了。第一个浪把你冲到船舷，第二个浪把你掀了过去，女神用三叉戟勾住你的腰带，把你钓上来，笑得前仰后合：“急什么！我们才刚出港呢！”她扶你站好，甲板一斜，你又下了水。第九次之后，她不笑了，你也站不起来了，甲板上只剩滴滴答答的水声。",
+          "两条海蛇一直很乖，很有耐心。这时女神吹了声口哨，意思是：可以了。一条用鼻尖把你从木板上挑飞，另一条从海里蹿起来，拿额头接住，你便打着转高高飞过船头，掠过浪尖。它们还数着数。海鸥都聚过来看热闹。有一条没接住，你沉了下去，水底下立刻为该轮到谁去捡，爆发了一场短暂而激烈的争吵。",
+          "你的铠甲沉到海底做了压舱物。至于你，女神让你张开双臂，把你捆在船头，打的是水手的绳结，多大的风暴都松不开。原来的船首像早被虫蛀空了，大海给什么，就得用什么。你的领口长出了海草，搭扣上结满藤壶，每一次航行的每一个浪头，都先从你身上打过去。",
+          "利姆萨·罗敏萨的人赌咒发誓，说天气恶劣的夜里，会有一艘不挂旗的船从灯塔前驶过，船头那东西看着眼熟。梅尔维布提督为你敲过一次钟，之后再没敲过，因为钟声会让船员们心里发慌。出航前那杯酒如今还是照敬不误，只是人人都倒得飞快。"
+        ],
+        "title": "换了新的船首像",
+        "reason": "九次落水之后，利姆莱茵把你绑在了自己的船头"
+      }
+    }
+  },
+  {
+    "battles": [2147710390],
+    "note": "Thaleia - Oschon (boss 3)",
+    "text": {
+      "en": {
+        "background": [
+          "You have known this god for months. He has complained about your cooking, carried his share of the packs, and let his small opo-opo steal from your pockets. Deryk the explorer knew a surprising amount about the Twelve, and nobody asked him how. Now he stands among the peaks of Thaleia under his other name. He is Oschon the Wanderer, and he is sorry about the lie, though not very.",
+          "The rivers and the sea are behind you, and the wind up here smells of pine and far places. Beyond him there is only the last chamber, where everything is to be explained. He could simply step aside. But a friend who steps aside is no use to him, he says, and nocks an arrow. He has waited longer than you can imagine to see how you walk when the road is against you."
+        ],
+        "defeat": [
+          "It turns out that he has been holding back since the day you met. One arrow takes the weapon out of your hand, one your hat, and four more nail your coat to the cliff at the sleeves and hem, so neatly that the cloth hardly tears. You hang there kicking. “You always drop your left shoulder,” calls Oschon from the next peak over. “I've been meaning to tell you since Mor Dhona.” Then he shows you by letting down the mountain on it.",
+          "He is a long while climbing to where you lie. He sits down next to you, unpacks bread, and eats half. The other half he holds out of habit, and then puts away. The opo-opo goes through your pockets one final time, finds nothing it has not already taken, and moves on to your boots. They are good boots. The wanderer tries one against his own sole, nods, and ties the pair to his pack.",
+          "He cannot bear to leave you lying in the path, where someone might trip. So he heaps stones around you up to the chest, as travelers do where the way is easy to lose, stands you straight, and points your arm downhill. Every god who walks that ridge adds a pebble in passing. Some hang their wet gloves on your fingers. It is, all things considered, an extremely useful arm.",
+          "The last chamber of Thaleia stays dark, and what the Twelve wanted is never asked again. G'raha Tia comes back alone to a camp with one cup too many. That spring a traveler with an opo-opo takes the road north, whistling, and falls in with some other party. He is good company. He will not say where he got the boots."
+        ],
+        "title": "The Waymarker",
+        "reason": "Your old friend Oschon took your boots and made a cairn of you"
+      },
+      "ja": {
+        "background": [
+          "この神のことなら、もう何か月も知っている。あなたの料理に文句を言い、荷物は自分の分だけきちんと担ぎ、連れの小さなオポオポがあなたの懐を漁っても止めなかった。探検家デリックは十二神に妙に詳しかったが、そのわけを誰も尋ねなかった。いま彼はタレイアの峰々の間に、もうひとつの名で立っている。旅神オシュオン。嘘をついて悪かった、と言うが、あまり悪びれてはいない。",
+          "川も海も越えてきた。ここを渡る風は、松と遠い土地の匂いがする。彼の背後に残るのは、すべてが明かされるという最後の間だけだ。黙って道を譲ることもできる。だが、道を譲るような友では困るのだと笑い、弓に矢をつがえた。道が敵に回ったとき、あなたがどう歩くのか。それを見届けるため、彼は途方もない時間を待ってきた。"
+        ],
+        "defeat": [
+          "出会った日から、ずっと手加減されていたらしい。一の矢で武器が飛び、二の矢で帽子が飛び、続く四本が袖と裾を崖に縫いつけた。布がほとんど破れないほど見事な腕だった。宙で足をばたつかせるあなたに、隣の峰からオシュオンが声をかける。「君、いつも左肩が下がるんだよな。モードゥナの頃から言おうと思ってたんだ」。それから、その肩めがけて山をひとつ落としてみせた。",
+          "長い時間をかけて、彼はあなたの倒れている場所まで登ってきた。隣に腰を下ろし、パンを出して半分食べる。残りの半分をいつもの癖で差し出しかけ、しまった。オポオポは最後にもう一度だけ懐を探り、もう盗るものがないとわかると靴に移った。いい靴だった。旅人は自分の足裏に当ててみて、うなずき、両方とも荷物にくくりつけた。",
+          "道の真ん中に転がしておくのは忍びない。誰かがつまずくかもしれないからだ。迷いやすい場所で旅人がそうするように、彼は胸の高さまで石を積んであなたをまっすぐ立て、片腕を麓のほうへ向けた。尾根を通る神々は、通りすがりに小石をひとつ足していく。濡れた手袋を指に引っかけて乾かす者もいる。何かと便利な腕だった。",
+          "タレイアの最後の間は暗いままで、十二神の望みを尋ねる者はもういない。グ・ラハ・ティアは、杯がひとつ余る野営地へひとりで戻った。その春、オポオポを連れた旅人が口笛を吹きながら北の街道をゆき、別の一行と道連れになった。話の合う、気持ちのいい男だという。その靴はどこで、と訊かれたときだけ、笑ってごまかす。"
+        ],
+        "title": "旅人の道しるべ",
+        "reason": "旧友オシュオンに靴を持っていかれ、峠の石塚にされた"
+      },
+      "de": {
+        "background": [
+          "Diesen Gott kennst du seit Monaten. Er hat über dein Essen gemeckert, seinen Teil des Gepäcks getragen und zugesehen, wie sein kleiner Opo-Opo dir die Taschen ausräumte. Der Forscher Deryk wusste erstaunlich viel über die Zwölf, und niemand fragte, woher. Nun steht er zwischen den Gipfeln von Thaleia und trägt seinen anderen Namen. Er ist Oschon, der Wanderer, und die Lüge tut ihm leid, wenn auch nicht sehr.",
+          "Flüsse und Meer liegen hinter dir, und der Wind hier oben riecht nach Kiefern und fernen Ländern. Hinter ihm kommt nur noch die letzte Kammer, in der sich alles klären soll. Er könnte einfach beiseitetreten. Doch ein Freund, der beiseitetritt, nütze ihm nichts, sagt er und legt einen Pfeil auf. Länger, als du dir vorstellen kannst, hat er darauf gewartet, zu sehen, wie du gehst, wenn der Weg gegen dich ist."
+        ],
+        "defeat": [
+          "Wie sich zeigt, hat er sich seit eurer ersten Begegnung zurückgehalten. Ein Pfeil holt dir die Waffe aus der Hand, einer den Hut vom Kopf, und vier weitere nageln deinen Mantel an Ärmeln und Saum so sauber an die Felswand, dass der Stoff kaum reißt. Da hängst du und strampelst. „Du lässt immer die linke Schulter fallen!“, ruft Oschon vom Nachbargipfel. „Das wollte ich dir schon in Mor Dhona sagen.“ Dann verdeutlicht er es, indem er den Berg daraufwirft.",
+          "Er braucht lange, bis er zu dir heraufgestiegen ist. Er setzt sich neben dich, packt Brot aus und isst die Hälfte. Die andere streckt er dir aus Gewohnheit hin und steckt sie dann wieder ein. Der Opo-Opo durchsucht ein letztes Mal deine Taschen, findet nichts, was er nicht schon hätte, und widmet sich den Stiefeln. Es sind gute Stiefel. Der Wanderer hält sich einen an die eigene Sohle, nickt und bindet das Paar an sein Bündel.",
+          "Mitten im Weg liegen lassen mag er dich nicht, es könnte ja jemand stolpern. Also schichtet er Steine um dich auf, bis zur Brust, wie es Reisende dort tun, wo man sich leicht verläuft, richtet dich gerade und streckt deinen Arm talwärts. Jeder Gott, der über den Grat kommt, legt im Vorbeigehen einen Kiesel dazu. Manche hängen ihre nassen Handschuhe an deine Finger. Es ist ein äußerst nützlicher Arm.",
+          "Die letzte Kammer von Thaleia bleibt dunkel, und nach dem Wunsch der Zwölf fragt niemand mehr. G'raha Tia kehrt allein in ein Lager zurück, in dem ein Becher zu viel steht. Im Frühling zieht ein Reisender mit einem Opo-Opo pfeifend die Straße nach Norden und schließt sich einer anderen Gruppe an. Angenehme Gesellschaft, heißt es. Nur woher er die Stiefel hat, will er nicht sagen."
+        ],
+        "title": "Der Wegweiser",
+        "reason": "Dein alter Freund Oschon nahm die Stiefel und machte dich zum Steinmal"
+      },
+      "fr": {
+        "background": [
+          "Ce dieu, vous le connaissez depuis des mois. Il s'est plaint de votre cuisine, a porté sa part des bagages et laissé son petit opo-opo vous faire les poches. L'explorateur Deryk en savait étonnamment long sur les Douze, et personne ne lui a demandé pourquoi. Le voici parmi les cimes de Thalie, sous son autre nom. Il est Oschon le Vagabond, et il regrette son mensonge, mais pas trop.",
+          "Les fleuves et la mer sont derrière vous, et le vent sent ici le pin et les terres lointaines. Après lui, il ne reste que la dernière salle, où tout doit s'expliquer. Il pourrait s'écarter. Mais un ami qui s'écarte ne lui sert à rien, dit-il en encochant une flèche. Il attend depuis plus longtemps que vous ne sauriez l'imaginer de voir comment vous marchez quand la route est contre vous."
+        ],
+        "defeat": [
+          "Il se retenait, semble-t-il, depuis le jour de votre rencontre. Une flèche vous fait sauter l'arme des mains, une autre le chapeau, et quatre encore clouent votre manteau à la falaise par les manches et l'ourlet, si proprement que l'étoffe se déchire à peine. Vous gigotez dans le vide. « Vous baissez toujours l'épaule gauche ! lance Oschon du pic voisin. Je voulais vous le dire depuis Mor Dhona. » Puis il illustre son propos en vous faisant tomber la montagne dessus.",
+          "Il met longtemps à grimper jusqu'à vous. Il s'assied, sort du pain, en mange la moitié, vous tend l'autre par habitude, puis la range. L'opo-opo fouille vos poches une dernière fois, n'y trouve rien qu'il n'ait déjà pris et passe aux bottes. Ce sont de bonnes bottes. Le vagabond en compare une à sa propre semelle, hoche la tête et attache la paire à son sac.",
+          "Il n'a pas le cœur de vous laisser en travers du sentier, quelqu'un pourrait trébucher. Il empile donc des pierres autour de vous jusqu'à la poitrine, comme font les voyageurs là où l'on s'égare, vous redresse et tend votre bras vers la vallée. Chaque dieu qui suit la crête ajoute un caillou en passant. Certains font sécher leurs gants à vos doigts. C'est un bras extrêmement pratique.",
+          "La dernière salle de Thalie reste obscure, et nul ne demande plus ce que voulaient les Douze. G'raha Tia rentre seul à un campement où il y a un gobelet de trop. Au printemps, un voyageur accompagné d'un opo-opo prend la route du nord en sifflotant et se joint à un autre groupe. Un compagnon charmant, paraît-il. Il ne dit jamais d'où lui viennent ses bottes."
+        ],
+        "title": "Le cairn",
+        "reason": "Votre vieil ami Oschon a pris les bottes et fait de vous un repère"
+      },
+      "zh": {
+        "background": [
+          "这位神明，你已经认识好几个月了。他抱怨过你做的饭，老老实实背着自己那份行李，也任由他的小奥猴掏你的口袋。探险家迪里克对十二神的了解多得出奇，却从来没有人问过他是怎么知道的。如今他站在塔利亚的群峰之间，用的是另一个名字：放浪神奥修昂。骗了你，他很抱歉，但也没有太抱歉。",
+          "河流与大海都在你身后，这里的风带着松木和远方的气味。越过他，就只剩最后一间殿堂，一切都会在那里讲明。他本可以直接让开。可是会给你让路的朋友，对他没有用处，他说着，搭上了一支箭。他等了你无法想象的漫长岁月，只为看看当道路与你作对的时候，你会怎么走。"
+        ],
+        "defeat": [
+          "原来从相识那天起，他就一直在让着你。第一箭打飞你的武器，第二箭射掉你的帽子，接着四箭把你的袖子和衣摆钉在崖壁上，准得连布都没怎么撕破。你挂在那里，两脚乱蹬。“你老是塌左肩！”奥修昂在对面的山峰上喊，“在摩杜纳的时候我就想说了！”为了讲得更明白些，他把一座山朝那只肩膀砸了下来。",
+          "他爬了很久，才爬到你倒下的地方。他在你身旁坐下，掏出面包，吃了一半，另一半习惯性地朝你递过来，又收了回去。小奥猴最后一次翻遍你的口袋，发现能拿的早就拿光了，便打起了靴子的主意。那是双好靴子。放浪神拿一只比了比自己的脚底，点点头，把两只都系在了行囊上。",
+          "把你扔在路中间，他于心不忍，说不定会绊着谁。于是他像旅人在容易迷路的地方做的那样，在你周围垒起石头，一直垒到胸口，把你扶直，让你的一只胳膊指向山下。每位从山脊走过的神明，都顺手添上一颗小石子。有的还把湿手套挂在你的手指上晾。这条胳膊，真是再好用不过了。",
+          "塔利亚最后的殿堂始终没有亮起来，十二神究竟想要什么，再也没有人去问。古·拉哈·提亚独自回到营地，那里多出了一只杯子。那年春天，有个带着小奥猴的旅人吹着口哨走在北去的路上，和另一队人结了伴。大家都说他是个好旅伴，只是问起那双靴子的来历，他总是笑而不答。"
+        ],
+        "title": "山路上的石堆路标",
+        "reason": "老朋友奥修昂拿走了你的靴子，把你垒成了一座路标"
+      }
+    }
+  }
+]

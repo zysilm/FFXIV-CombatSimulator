@@ -1,0 +1,410 @@
+[
+  {
+    "battles": [
+      2147549224
+    ],
+    "note": "Warrior of Light; Pharos Sirius, the lower floors of the lighthouse; ghrah luminary, crystal being of light",
+    "text": {
+      "en": {
+        "title": "The Mirror",
+        "reason": "The ghrah luminary used your polished armor as a mirror",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. Pharos Sirius is a great lighthouse off the coast of La Noscea. The Sahagin, fish people of the sea, have taken it again. They have filled it with strange crystal creatures and use its light to call their god up from the sea. You go in to drive them out. On the lower floors, a crystal creature of light called the ghrah luminary floats among the broken lamps. If you lose, the Sahagin keep the lighthouse."
+        ],
+        "defeat": [
+          "The ghrah luminary fires beams of white light from its crystal body. The beams cross the room and strike you from every side. One burns your shoulder, and another throws you against the stone wall. You fall to the floor and cannot rise.",
+          "The luminary floats over you. Its light falls on your armor, and the polished metal throws the light back onto the wall. The luminary stops. It moves a little, and the bright spot on the wall moves with it. It turns its light onto your breastplate again and watches where the reflection goes.",
+          "It finds a use for you. It lifts you up with its power and holds you upright in the air in the middle of the room. Then it fires its beam onto your chest and turns you, slowly, so that the reflected light strikes a lamp across the room. It turns you the other way and strikes another lamp. It lights all the old lamps on the floor this way, one by one, turning you left, right, up and down. When the beam is too hot, your armor burns your skin, but it keeps you turning. When all the lamps are lit, it keeps you floating there, ready for the next time."
+        ]
+      },
+      "ja": {
+        "title": "鏡",
+        "reason": "ルミナリー・ゴラホはあなたのみがいたよろいを鏡にし、体を回して光線をねらった",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。シリウス大灯台は、ラノシアの沖に立つ大きな灯台だ。海の魚人サハギン族が、またそこを占領した。彼らは灯台を奇妙なクリスタルの魔物でいっぱいにし、その光で海から自分たちの神を呼ぼうとしている。あなたは彼らを追い出すために中に入る。下の階では、ルミナリー・ゴラホという光のクリスタルの魔物が、こわれたランプの間にうかんでいる。負ければ、サハギン族が灯台を持ち続ける。"
+        ],
+        "defeat": [
+          "ルミナリー・ゴラホはクリスタルの体から白い光線を撃つ。光線は部屋を横切り、四方からあなたを打つ。一本が肩を焼き、別の一本があなたを石の壁にたたきつける。あなたは床に倒れ、起き上がれない。",
+          "ルミナリーがあなたの上にうかぶ。その光があなたのよろいに当たり、みがかれた金属が光を壁にはね返す。ルミナリーは止まる。少し動くと、壁の明るい点もいっしょに動く。それはもう一度、あなたの胸当てに光を当て、反射がどこへ行くかをながめる。",
+          "それは、あなたの使い道を見つける。力であなたを持ち上げ、部屋の真ん中の空中にまっすぐ立たせて止める。それから、あなたの胸に光線を当て、ゆっくりとあなたを回す。反射した光が部屋の向こうのランプに当たる。今度は反対に回し、別のランプに当てる。こうして床の古いランプを、あなたを左へ、右へ、上へ、下へ回しながら、一つずつともしていく。光線が熱すぎると、よろいがあなたの肌を焼くが、それは回すのをやめない。すべてのランプがともると、次のときのために、あなたをそこにうかべたままにしておく。"
+        ]
+      },
+      "de": {
+        "title": "Der Spiegel",
+        "reason": "Das Ghrah-Luminion nahm deine polierte Rüstung als Spiegel",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Pharos Sirius ist ein großer Leuchtturm vor der Küste von La Noscea. Die Sahagin, Fischmenschen aus dem Meer, haben ihn wieder eingenommen. Sie haben ihn mit seltsamen Kristallwesen gefüllt und nutzen sein Licht, um ihren Gott aus dem Meer zu rufen. Du gehst hinein, um sie zu vertreiben. In den unteren Stockwerken schwebt ein Kristallwesen aus Licht, das Ghrah-Luminion, zwischen den zerbrochenen Lampen. Wenn du verlierst, behalten die Sahagin den Leuchtturm."
+        ],
+        "defeat": [
+          "Das Ghrah-Luminion feuert weiße Lichtstrahlen aus seinem Kristallkörper. Die Strahlen kreuzen den Raum und treffen dich von allen Seiten. Einer verbrennt deine Schulter, ein anderer wirft dich gegen die Steinwand. Du fällst zu Boden und kommst nicht hoch.",
+          "Das Luminion schwebt über dich. Sein Licht fällt auf deine Rüstung, und das polierte Metall wirft das Licht an die Wand. Das Luminion hält an. Es bewegt sich ein wenig, und der helle Fleck an der Wand bewegt sich mit. Es richtet sein Licht wieder auf deinen Brustpanzer und beobachtet, wohin der Widerschein geht.",
+          "Es findet eine Verwendung für dich. Mit seiner Kraft hebt es dich hoch und hält dich aufrecht in der Luft, mitten im Raum. Dann feuert es seinen Strahl auf deine Brust und dreht dich langsam, sodass das zurückgeworfene Licht eine Lampe auf der anderen Seite trifft. Es dreht dich anders herum und trifft eine weitere Lampe. So zündet es alle alten Lampen im Stockwerk an, eine nach der anderen, und dreht dich nach links, rechts, oben und unten. Wird der Strahl zu heiß, brennt deine Rüstung auf deiner Haut, aber es dreht dich weiter. Als alle Lampen brennen, lässt es dich dort schweben, bereit für das nächste Mal."
+        ]
+      },
+      "fr": {
+        "title": "Le miroir",
+        "reason": "Le ghrah virtuose s’est servi de votre armure comme miroir",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Le Phare de Sirius est un grand phare au large de la Noscea. Les Sahuagins, un peuple-poisson de la mer, l’ont repris. Ils l’ont rempli d’étranges créatures de cristal et se servent de sa lumière pour appeler leur dieu hors de la mer. Vous y entrez pour les chasser. Aux étages du bas, une créature de cristal faite de lumière, le ghrah virtuose, flotte parmi les lampes brisées. Si vous perdez, les Sahuagins gardent le phare."
+        ],
+        "defeat": [
+          "Le ghrah virtuose tire des rayons de lumière blanche depuis son corps de cristal. Les rayons traversent la salle et vous frappent de tous les côtés. L’un brûle votre épaule, un autre vous jette contre le mur de pierre. Vous tombez au sol et vous ne pouvez plus vous relever.",
+          "Le virtuose flotte au-dessus de vous. Sa lumière tombe sur votre armure, et le métal poli la renvoie sur le mur. Le virtuose s’arrête. Il bouge un peu, et la tache lumineuse sur le mur bouge avec lui. Il tourne de nouveau sa lumière vers votre plastron et regarde où va le reflet.",
+          "Il vous trouve un usage. Il vous soulève par son pouvoir et vous tient debout en l’air, au milieu de la salle. Puis il tire son rayon sur votre poitrine et vous fait tourner lentement, pour que la lumière renvoyée frappe une lampe de l’autre côté. Il vous tourne dans l’autre sens et frappe une autre lampe. Il allume ainsi toutes les vieilles lampes de l’étage, une à une, en vous tournant à gauche, à droite, en haut et en bas. Quand le rayon est trop chaud, votre armure vous brûle la peau, mais il continue à vous tourner. Quand toutes les lampes sont allumées, il vous laisse flotter là, prête pour la prochaine fois."
+        ]
+      },
+      "zh": {
+        "title": "镜子",
+        "reason": "流光晶片拿你擦亮的铠甲当镜子，转动你的身体来瞄准光线",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。天狼星灯塔是拉诺西亚海边的一座大灯塔。海里的鱼人族沙哈金族又一次占领了它。他们在灯塔里放满了奇怪的水晶怪物，想用它的光把他们的神从海里召唤出来。你进去要把他们赶走。在下面几层，一个叫流光晶片的光之水晶怪物飘在破碎的灯之间。你要是输了，沙哈金族就会一直占着灯塔。"
+        ],
+        "defeat": [
+          "流光晶片从水晶身体里射出白色的光线。光线交叉穿过房间，从四面八方打在你身上。一道烧伤了你的肩膀，另一道把你撞到石墙上。你倒在地上，起不来了。",
+          "流光晶片飘到你上方。它的光照在你的铠甲上，擦亮的金属把光反射到了墙上。流光晶片停住了。它稍微动一动，墙上的亮点也跟着动。它又把光照在你的胸甲上，看着反光落到哪里。",
+          "它为你找到了一个用处。它用力量把你举起来，让你直直地悬在房间中央的半空中。然后它把光线射在你的胸口上，慢慢地转动你，让反射的光打中房间另一头的一盏灯。它把你往另一边转，又打中一盏灯。它就这样把你往左转、往右转、往上转、往下转，把这一层的旧灯一盏一盏都点亮了。光线太烫的时候，你的铠甲烫得你的皮肤生疼，可它还是不停地转你。所有的灯都点亮以后，它就让你一直悬在那里，等下次再用。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614760
+    ],
+    "note": "Warrior of Light; Pharos Sirius, the sea gallery of the lighthouse; 8th Order Patriarch Be Gu, Sahagin priest",
+    "text": {
+      "en": {
+        "title": "Bait",
+        "reason": "Be Gu hung you from the pier as bait, and no fish wanted you",
+        "background": [
+          "You are the Warrior of Light. You have climbed past the crystal creatures on the lower floors of Pharos Sirius, the great lighthouse the Sahagin have taken. Now you reach the gallery that opens onto the sea, where a wooden pier hangs over the water. Here Be Gu, a high priest of the Sahagin, leads his warriors in prayers to their god. He is old, proud and fond of fishing. If you lose, the prayers go on."
+        ],
+        "defeat": [
+          "Be Gu strikes his staff on the floor, and a wave of water knocks you down. His warriors rush in with spears. His spell of water and wind lifts you up and throws you onto the pier. You lie on the wet planks and cannot rise.",
+          "Be Gu looks at you and then at the sea. “The big fish of the reef has not bitten all week,” he says. “Perhaps it wants something new.” His warriors tie a thick fishing line around your chest under your arms. They tie the other end to a pole at the end of the pier. Then they push you off the edge.",
+          "You hang over the water. Your boots touch the waves. The Sahagin sit along the pier with their own lines and make bets on what will bite. Small fish come and nose at your boots and swim away. A crab climbs up the line, looks at you and climbs back down. The big fish of the reef swims past once, slowly, and does not come back. Be Gu pulls you up a little, looks at you and lowers you again. “Even the fish do not want her,” he says. The Sahagin laugh. He ties the line tighter to the pole and leaves you there for the night tide."
+        ]
+      },
+      "ja": {
+        "title": "えさ",
+        "reason": "ベ・グはあなたを釣り糸で桟橋からつるしてえさにしたが、魚さえ食いつかなかった",
+        "background": [
+          "あなたは光の戦士だ。あなたはサハギン族に占領された大灯台、シリウス大灯台の下の階で、クリスタルの魔物を越えて登ってきた。今、あなたは海に開けた回廊に着く。そこでは木の桟橋が水の上につき出ている。ここでは、サハギン族の高位の祭司ベ・グが、戦士たちを率いて神に祈っている。年寄りで、ほこり高く、釣りが好きだ。負ければ、祈りは続く。"
+        ],
+        "defeat": [
+          "ベ・グが杖で床を打つと、水の波があなたを打ち倒す。戦士たちが槍を持ってかけこんでくる。ベ・グの水と風の魔法があなたを持ち上げ、桟橋の上に投げ落とす。あなたはぬれた板の上に倒れ、起き上がれない。",
+          "ベ・グはあなたを見て、それから海を見る。「岩場の大魚が、この一週間まったく食いつかん。新しいものが欲しいのかもしれん」。戦士たちは太い釣り糸を、あなたのわきの下を通して胸に巻きつける。もう一方のはしを、桟橋の先の柱に結ぶ。それからあなたをふちから押し出す。",
+          "あなたは水の上にぶら下がる。ブーツが波にふれる。サハギン族は自分の釣り糸を持って桟橋にずらりと座り、何が食いつくかをかける。小さな魚が来て、あなたのブーツを鼻でつつき、泳ぎ去る。カニが一匹、糸をよじ登ってきてあなたを見て、またおりていく。岩場の大魚が一度だけゆっくりとそばを通り、戻ってこない。ベ・グはあなたを少し引き上げてながめ、また下ろす。「魚もこいつはいらんらしい」。サハギン族が笑う。彼は糸を柱にきつく結び直し、夜の潮が来るまであなたをそこにつるしておく。"
+        ]
+      },
+      "de": {
+        "title": "Der Köder",
+        "reason": "Be Gu hängte dich als Köder vom Steg, und kein Fisch wollte dich",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist an den Kristallwesen in den unteren Stockwerken von Pharos Sirius vorbeigestiegen, dem großen Leuchtturm, den die Sahagin eingenommen haben. Nun erreichst du die Galerie, die sich zum Meer öffnet, wo ein Holzsteg über dem Wasser hängt. Hier führt Be Gu, ein Hohepriester der Sahagin, seine Krieger beim Gebet zu ihrem Gott. Er ist alt, stolz und angelt gern. Wenn du verlierst, gehen die Gebete weiter."
+        ],
+        "defeat": [
+          "Be Gu schlägt mit seinem Stab auf den Boden, und eine Welle aus Wasser wirft dich um. Seine Krieger stürmen mit Speeren heran. Sein Zauber aus Wasser und Wind hebt dich hoch und wirft dich auf den Steg. Du liegst auf den nassen Planken und kommst nicht hoch.",
+          "Be Gu sieht dich an und dann das Meer. „Der große Fisch vom Riff hat die ganze Woche nicht angebissen“, sagt er. „Vielleicht will er etwas Neues.“ Seine Krieger binden dir eine dicke Angelschnur unter den Armen um die Brust. Das andere Ende binden sie an einen Pfosten am Ende des Stegs. Dann stoßen sie dich über die Kante.",
+          "Du hängst über dem Wasser. Deine Stiefel berühren die Wellen. Die Sahagin sitzen mit ihren eigenen Schnüren am Steg und wetten, was anbeißen wird. Kleine Fische kommen, stupsen deine Stiefel an und schwimmen davon. Ein Krebs klettert die Schnur hinauf, sieht dich an und klettert wieder hinunter. Der große Fisch vom Riff schwimmt einmal langsam vorbei und kommt nicht zurück. Be Gu zieht dich ein Stück hoch, sieht dich an und lässt dich wieder hinunter. „Nicht einmal die Fische wollen sie“, sagt er. Die Sahagin lachen. Er bindet die Schnur fester an den Pfosten und lässt dich dort hängen, bis zur Nachtflut."
+        ]
+      },
+      "fr": {
+        "title": "L’appât",
+        "reason": "Be Gu vous a pendue comme appât, et aucun poisson n’a voulu de vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé les créatures de cristal des étages du bas du Phare de Sirius, le grand phare que les Sahuagins ont pris. Vous arrivez maintenant à la galerie qui s’ouvre sur la mer, où un ponton de bois avance au-dessus de l’eau. Ici, Be Gu, un grand prêtre sahuagin, mène ses guerriers dans leurs prières à leur dieu. Il est vieux, fier et il aime la pêche. Si vous perdez, les prières continuent."
+        ],
+        "defeat": [
+          "Be Gu frappe le sol de son bâton, et une vague d’eau vous renverse. Ses guerriers accourent avec des lances. Son sort d’eau et de vent vous soulève et vous jette sur le ponton. Vous êtes étendue sur les planches mouillées et vous ne pouvez plus vous relever.",
+          "Be Gu vous regarde, puis il regarde la mer. « Le gros poisson du récif n’a pas mordu de la semaine, dit-il. Il veut peut-être quelque chose de nouveau. » Ses guerriers vous attachent une grosse ligne de pêche autour de la poitrine, sous les bras. Ils attachent l’autre bout à un poteau au bout du ponton. Puis ils vous poussent par-dessus le bord.",
+          "Vous pendez au-dessus de l’eau. Vos bottes touchent les vagues. Les Sahuagins s’assoient le long du ponton avec leurs propres lignes et parient sur ce qui va mordre. De petits poissons viennent, poussent vos bottes du nez et s’en vont. Un crabe monte le long de la ligne, vous regarde et redescend. Le gros poisson du récif passe une fois, lentement, et ne revient pas. Be Gu vous remonte un peu, vous regarde et vous redescend. « Même les poissons ne veulent pas d’elle », dit-il. Les Sahuagins rient. Il serre la ligne au poteau et vous laisse là jusqu’à la marée du soir."
+        ]
+      },
+      "zh": {
+        "title": "鱼饵",
+        "reason": "孛罟用钓线把你从栈桥上吊下去当鱼饵，连鱼都不要你",
+        "background": [
+          "你是光之战士。你爬过了沙哈金族占领的大灯塔天狼星灯塔的下面几层，过了那些水晶怪物。现在你来到了朝着大海敞开的回廊，那里有一座木栈桥伸在水面上。沙哈金族的高级祭司第8团高级教士孛罟，正在这里带着他的战士向神祈祷。他年纪很大，很骄傲，喜欢钓鱼。你要是输了，祈祷就会继续。"
+        ],
+        "defeat": [
+          "孛罟用法杖往地上一敲，一道水浪把你冲倒。他的战士们拿着长矛冲过来。他的水和风的魔法把你卷起来，扔到了栈桥上。你躺在湿漉漉的木板上，起不来了。",
+          "孛罟看了看你，又看了看大海。“礁石那边的大鱼一个星期都没咬钩了，”他说，“也许它想吃点新鲜的。”他的战士们用一根粗钓线从你腋下绕过，绑在你的胸口上，另一头绑在栈桥尽头的一根柱子上。然后他们把你推下了栈桥。",
+          "你吊在水面上，靴子碰到了浪。沙哈金族人拿着自己的钓竿在栈桥上坐成一排，打赌什么会来咬。小鱼游过来，用鼻子碰碰你的靴子，又游走了。一只螃蟹顺着钓线爬上来，看了看你，又爬了下去。礁石那边的大鱼慢慢地游过去一次，再也没有回来。孛罟把你往上拉了一点，看了看，又放了下去。“连鱼都不要她。”他说。沙哈金族人都笑了。他把钓线在柱子上绑得更紧，让你一直在那里吊到夜里涨潮。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483688
+    ],
+    "note": "Warrior of Light; Pharos Sirius, the top of the lighthouse; Progenitor, father bomb",
+    "text": {
+      "en": {
+        "title": "Playground for Bomblings",
+        "reason": "The father bomb let his baby bombs play on you",
+        "background": [
+          "You are the Warrior of Light. You have fought your way up Pharos Sirius, the great lighthouse the Sahagin have taken, past the crystal creatures and the priest Be Gu. At the top, beside the great lamp, lives the Progenitor, a huge bomb. Bombs are floating creatures of fire that swell up and burst. This one is the father of all the bombs in the tower, and his many small children float around him. If you lose, the lamp stays in Sahagin hands."
+        ],
+        "defeat": [
+          "The Progenitor swells up and fills the top of the tower with heat. His children float at you and burst one after another. The blasts throw you across the floor. A wave of fire from the father knocks you down beside the great lamp. You cannot rise.",
+          "The Progenitor looks down at you. His little bombs float around him and make small happy sounds. He grunts at them. It is a signal. The little bombs drift down and land on you. They are warm, like stones from a fire. One sits on your chest. Two sit on your back. One lands on your head.",
+          "They begin to play. They roll up your arms and slide down your legs. They bounce on your back, one after another, and squeak with joy. One of them puffs a small cloud of hot smoke into your face, and the others copy it. When you try to brush them off, they float up and land again. The smallest one keeps falling off your helmet and climbing back on. The Progenitor floats above and watches his children, glowing warmly. When they are tired, they fall asleep on you in a warm pile. He lets them sleep."
+        ]
+      },
+      "ja": {
+        "title": "子ボムの遊び場",
+        "reason": "ファザーボムは子ボムたちをあなたの上で遊ばせ、顔に熱い煙をふきかけさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたはサハギン族に占領された大灯台、シリウス大灯台を、クリスタルの魔物と祭司ベ・グを越えて登りきった。てっぺんの大きな灯火のそばに、巨大なボム、ファザーボムがいる。ボムは空にうかぶ火の魔物で、ふくらんで爆発する。これは塔のすべてのボムの父親で、まわりにはたくさんの小さな子どもたちがうかんでいる。負ければ、灯火はサハギン族のものになる。"
+        ],
+        "defeat": [
+          "ファザーボムがふくらみ、塔のてっぺんを熱で満たす。子どもたちがあなたにうかんできて、次々に爆発する。爆風があなたを床の上にはね飛ばす。父親の炎の波があなたを大きな灯火の横に打ち倒す。あなたは起き上がれない。",
+          "ファザーボムはあなたを見下ろす。小さなボムたちがまわりにうかび、うれしそうな小さな声を出している。父親が子どもたちに向かってうなる。合図だ。小さなボムたちがふわりと下りてきて、あなたの上にとまる。火から出した石のように温かい。一つは胸の上に、二つは背中の上に、一つは頭の上にとまる。",
+          "子どもたちは遊びはじめる。あなたの腕を転がって上り、足をすべり下りる。一つずつ順番に背中の上ではね、うれしそうにキイキイ鳴く。一つがあなたの顔に熱い煙を小さくふきかけると、ほかの子もまねをする。あなたが払いのけようとすると、ふわりとうき上がって、またとまる。一番小さい子は、何度もかぶとから落ちては、またよじ登ってくる。ファザーボムは上にうかんで、温かく光りながら子どもたちをながめている。遊びつかれると、子どもたちはあなたの上で温かいかたまりになって眠る。父親は子どもたちを眠らせておく。"
+        ]
+      },
+      "de": {
+        "title": "Spielplatz der Bömbchen",
+        "reason": "Der Progenitor ließ seine Bombenkinder auf dir spielen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich Pharos Sirius hinaufgekämpft, den großen Leuchtturm, den die Sahagin eingenommen haben, vorbei an den Kristallwesen und dem Priester Be Gu. Ganz oben, neben der großen Lampe, lebt der Progenitor, eine riesige Bombe. Bomben sind schwebende Feuerwesen, die anschwellen und platzen. Diese hier ist der Vater aller Bomben im Turm, und seine vielen kleinen Kinder schweben um ihn herum. Wenn du verlierst, bleibt die Lampe in den Händen der Sahagin."
+        ],
+        "defeat": [
+          "Der Progenitor schwillt an und füllt die Turmspitze mit Hitze. Seine Kinder schweben auf dich zu und platzen eines nach dem anderen. Die Explosionen werfen dich über den Boden. Eine Feuerwelle des Vaters wirft dich neben der großen Lampe nieder. Du kommst nicht hoch.",
+          "Der Progenitor sieht auf dich herab. Seine kleinen Bomben schweben um ihn und machen kleine fröhliche Laute. Er brummt sie an. Es ist ein Zeichen. Die kleinen Bomben sinken herab und landen auf dir. Sie sind warm wie Steine aus dem Feuer. Eine setzt sich auf deine Brust. Zwei setzen sich auf deinen Rücken. Eine landet auf deinem Kopf.",
+          "Sie fangen an zu spielen. Sie rollen deine Arme hinauf und rutschen deine Beine hinunter. Sie hüpfen eine nach der anderen auf deinem Rücken und quieken vor Freude. Eine pustet dir eine kleine Wolke heißen Rauchs ins Gesicht, und die anderen machen es nach. Willst du sie abstreifen, schweben sie hoch und landen wieder. Die kleinste fällt immer wieder von deinem Helm und klettert wieder hinauf. Der Progenitor schwebt darüber, sieht seinen Kindern zu und glüht warm. Als sie müde sind, schlafen sie in einem warmen Haufen auf dir ein. Er lässt sie schlafen."
+        ]
+      },
+      "fr": {
+        "title": "Le terrain de jeu",
+        "reason": "Papa bombo a laissé ses petits jouer sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez gravi le Phare de Sirius, le grand phare pris par les Sahuagins, en passant les créatures de cristal et le prêtre Be Gu. Au sommet, à côté de la grande lampe, vit Papa bombo, une bombe énorme. Les bombos sont des créatures de feu qui flottent, gonflent et éclatent. Celui-ci est le père de tous les bombos de la tour, et ses nombreux petits flottent autour de lui. Si vous perdez, la lampe reste aux Sahuagins."
+        ],
+        "defeat": [
+          "Papa bombo gonfle et remplit le sommet de la tour de chaleur. Ses petits flottent vers vous et éclatent l’un après l’autre. Les explosions vous projettent sur le sol. Une vague de feu du père vous jette à terre près de la grande lampe. Vous ne pouvez plus vous relever.",
+          "Papa bombo vous regarde. Ses petits bombos flottent autour de lui et font de petits bruits joyeux. Il grogne vers eux. C’est un signal. Les petits bombos descendent et se posent sur vous. Ils sont chauds comme des pierres sorties du feu. Un s’assoit sur votre poitrine. Deux sur votre dos. Un se pose sur votre tête.",
+          "Ils commencent à jouer. Ils roulent le long de vos bras et glissent le long de vos jambes. Ils rebondissent sur votre dos, l’un après l’autre, en couinant de joie. L’un d’eux vous souffle un petit nuage de fumée chaude au visage, et les autres l’imitent. Quand vous essayez de les chasser, ils s’envolent et se reposent. Le plus petit tombe sans cesse de votre casque et remonte dessus. Papa bombo flotte au-dessus et regarde ses enfants en rougeoyant doucement. Quand ils sont fatigués, ils s’endorment sur vous en un tas chaud. Il les laisse dormir."
+        ]
+      },
+      "zh": {
+        "title": "小炸弹的游乐场",
+        "reason": "爆弹之父让他的小炸弹们在你身上爬来滚去，往你脸上喷热烟",
+        "background": [
+          "你是光之战士。你一路打上了沙哈金族占领的大灯塔天狼星灯塔，过了水晶怪物和祭司孛罟。塔顶的大灯旁边住着爆弹之父，一颗巨大的炸弹怪。炸弹怪是飘在空中的火焰怪物，会鼓起来爆炸。这一颗是塔里所有炸弹怪的父亲，它的一大群小孩子飘在它身边。你要是输了，大灯就会留在沙哈金族手里。"
+        ],
+        "defeat": [
+          "爆弹之父鼓起身子，让塔顶充满了热气。它的孩子们朝你飘过来，一个接一个地炸开。爆炸把你掀翻在地上。父亲的一道火浪把你打倒在大灯旁边。你起不来了。",
+          "爆弹之父低头看着你。小炸弹们在它身边飘着，发出开心的小声音。它冲它们哼了一声，那是一个信号。小炸弹们慢慢飘下来，落在你身上。它们暖暖的，像从火里拿出来的石头。一个坐在你胸口上，两个坐在你背上，一个落在你头上。",
+          "它们开始玩了。它们顺着你的胳膊滚上去，顺着你的腿滑下来。它们一个接一个地在你背上弹跳，高兴得吱吱叫。一个往你脸上喷了一小团热烟，其他的也跟着学。你想把它们拍下去，它们就飘起来，又落回来。最小的那个总是从你的头盔上掉下来，又爬上去。爆弹之父飘在上面，暖暖地发着光，看着它的孩子们。玩累了，它们就在你身上挤成暖暖的一堆睡着了。它让它们睡着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549227
+    ],
+    "note": "Warrior of Light; the Antitower, the upper floors; Zuro Roggo the Tenor, giant singer",
+    "text": {
+      "en": {
+        "title": "The Drum",
+        "reason": "Zuro Roggo beat the rhythm of his song on your breastplate",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. The Antitower is an upside-down tower that reaches down into the earth instead of up to the sky. Long ago, scholars built it to study the life of the star. An old witch named Matoya sends you to its bottom to learn how to fight the gods of the beast tribes. On its upper floors lives Zuro Roggo, called the Tenor, a huge creature that fights with his voice. If you lose, you cannot go down."
+        ],
+        "defeat": [
+          "Zuro Roggo opens his great mouth and sings. The sound strikes you like a wall. It shakes your bones and cracks the floor. A higher note throws you back against a pillar, and a deep one knocks you flat. You cannot rise.",
+          "Zuro Roggo comes to you, still humming. He listens to the sound his foot makes on your armor as he steps on your leg. He smiles. He kneels and knocks on your breastplate with his knuckles. It rings like a drum. “Good,” he says. “My song needs a beat.” He takes two thick sticks from his belt.",
+          "He begins his great song again, and with the sticks he beats the rhythm on your breastplate. Bang, bang, bang. Each blow shakes your chest. When the song grows loud, he beats faster. When it grows soft, he taps lightly. He tries your helmet for a higher sound, then goes back to your chest. The song has many verses. Small creatures of the tower gather on the stairs to listen. When the song is over, he bows to them and they clap. He puts the sticks back in his belt. He will sing again tomorrow, and he leaves his drum where it is."
+        ]
+      },
+      "ja": {
+        "title": "太鼓",
+        "reason": "ズロ・ロッゴは歌が終わるまで、あなたの胸当てをたたいて拍子をとった",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。逆さの塔は、空へではなく地の底へのびる、さかさまの塔だ。昔、学者たちが星の命を調べるために建てた。マトーヤという年老いた魔女が、獣人の神々と戦う方法を知るために、あなたを塔の底へ送り出した。上の階には、歌聖ズロ・ロッゴが住んでいる。声で戦う巨大な魔物だ。負ければ、下へは進めない。"
+        ],
+        "defeat": [
+          "ズロ・ロッゴは大きな口を開けて歌う。その音は壁のようにあなたを打つ。骨がふるえ、床がひびわれる。高い音があなたを柱まで吹き飛ばし、低い音があなたを床にたたきふせる。あなたは起き上がれない。",
+          "ズロ・ロッゴはまだ鼻歌を歌いながらやってくる。あなたの足をふんだとき、足とよろいが立てる音に耳をすます。彼はほほえむ。ひざをつき、あなたの胸当てを指の節でたたく。太鼓のような音がする。「いい。わたしの歌には拍子がいる」。彼はベルトから太いばちを二本取り出す。",
+          "彼は大きな歌をもう一度始め、ばちであなたの胸当てをたたいて拍子をとる。ドン、ドン、ドン。一打ちごとに胸がゆれる。歌が大きくなると、もっと速くたたく。小さくなると、軽くたたく。高い音を出すためにかぶとをためし、また胸に戻る。歌は何番もある。塔の小さな魔物たちが、聞くために階段に集まってくる。歌が終わると、彼は魔物たちにおじぎをし、魔物たちは手をたたく。彼はばちをベルトに戻す。あしたもまた歌う。だから太鼓はそのままにしていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Trommel",
+        "reason": "Zuro Roggo schlug den Takt seines Liedes auf deinem Panzer",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Der Antiturm ist ein umgedrehter Turm, der nicht zum Himmel, sondern hinab in die Erde reicht. Vor langer Zeit bauten Gelehrte ihn, um das Leben des Sterns zu erforschen. Eine alte Hexe namens Matoya schickt dich auf seinen Grund, damit du lernst, wie man gegen die Götter der Wildvölker kämpft. In seinen oberen Stockwerken lebt Zuro Roggo, ein riesiges Wesen, das mit seiner Stimme kämpft. Wenn du verlierst, kommst du nicht hinunter."
+        ],
+        "defeat": [
+          "Zuro Roggo öffnet sein großes Maul und singt. Der Klang trifft dich wie eine Wand. Er erschüttert deine Knochen und lässt den Boden reißen. Ein hoher Ton schleudert dich gegen eine Säule, und ein tiefer wirft dich flach hin. Du kommst nicht hoch.",
+          "Zuro Roggo kommt zu dir und summt noch. Er lauscht dem Klang, den sein Fuß auf deiner Rüstung macht, als er auf dein Bein tritt. Er lächelt. Er kniet sich hin und klopft mit den Knöcheln auf deinen Brustpanzer. Er klingt wie eine Trommel. „Gut“, sagt er. „Mein Lied braucht einen Takt.“ Er nimmt zwei dicke Stöcke von seinem Gürtel.",
+          "Er beginnt sein großes Lied von vorn und schlägt mit den Stöcken den Takt auf deinem Brustpanzer. Bumm, bumm, bumm. Jeder Schlag erschüttert deine Brust. Wird das Lied laut, schlägt er schneller. Wird es leise, tippt er sanft. Er versucht deinen Helm für einen höheren Klang und kehrt dann zu deiner Brust zurück. Das Lied hat viele Strophen. Kleine Wesen des Turms versammeln sich auf der Treppe, um zuzuhören. Als das Lied vorbei ist, verbeugt er sich vor ihnen, und sie klatschen. Er steckt die Stöcke zurück in den Gürtel. Morgen wird er wieder singen, und er lässt seine Trommel, wo sie ist."
+        ]
+      },
+      "fr": {
+        "title": "Le tambour",
+        "reason": "Zuro Roggo a battu le rythme de son chant sur votre plastron",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. L’Antitour est une tour à l’envers, qui descend dans la terre au lieu de monter vers le ciel. Il y a longtemps, des savants l’ont construite pour étudier la vie de l’étoile. Une vieille sorcière nommée Matoya vous envoie tout en bas pour apprendre à combattre les dieux des tribus primitives. À ses étages du haut vit Zuro Roggo le Ténor, une énorme créature qui se bat avec sa voix. Si vous perdez, vous ne pourrez pas descendre."
+        ],
+        "defeat": [
+          "Zuro Roggo ouvre sa grande bouche et chante. Le son vous frappe comme un mur. Il fait trembler vos os et fend le sol. Une note aiguë vous jette contre un pilier, et une note grave vous plaque au sol. Vous ne pouvez plus vous relever.",
+          "Zuro Roggo vient vers vous en fredonnant encore. Il écoute le bruit que fait son pied sur votre armure quand il marche sur votre jambe. Il sourit. Il s’agenouille et frappe votre plastron de ses jointures. Il sonne comme un tambour. « Bien, dit-il. Mon chant a besoin d’un rythme. » Il prend deux grosses baguettes à sa ceinture.",
+          "Il reprend son grand chant, et avec les baguettes il bat le rythme sur votre plastron. Boum, boum, boum. Chaque coup secoue votre poitrine. Quand le chant devient fort, il frappe plus vite. Quand il devient doux, il tapote. Il essaie votre casque pour un son plus aigu, puis revient à votre poitrine. Le chant a beaucoup de couplets. De petites créatures de la tour se rassemblent dans l’escalier pour écouter. Quand le chant est fini, il les salue et elles applaudissent. Il remet les baguettes à sa ceinture. Il chantera encore demain, et il laisse son tambour là où il est."
+        ]
+      },
+      "zh": {
+        "title": "鼓",
+        "reason": "兹罗·罗格把你的胸甲当鼓，一直敲着节拍，直到唱完他的歌",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。颠倒塔是一座倒过来的塔，它不是往天上长，而是往地下伸。很久以前，学者们建造它来研究星球的生命。一个叫玛托雅的老魔女把你送到塔底去，让你学会怎么和蛮族的神战斗。塔的上层住着歌圣兹罗·罗格，一个用声音战斗的巨大怪物。你要是输了，就下不去了。"
+        ],
+        "defeat": [
+          "兹罗·罗格张开大嘴唱起歌来。声音像一堵墙一样撞在你身上，震得你骨头发颤，地板都裂开了。一个高音把你甩到柱子上，一个低音把你压趴在地上。你起不来了。",
+          "兹罗·罗格哼着歌走过来。他一脚踩在你腿上，听着他的脚踩在你铠甲上发出的声音。他笑了。他跪下来，用指节敲了敲你的胸甲，声音像鼓一样。“好，”他说，“我的歌正缺一个节拍。”他从腰带上抽出两根粗粗的鼓槌。",
+          "他又从头唱起他的大歌，用鼓槌在你的胸甲上敲着节拍。咚，咚，咚。每敲一下，你的胸口就震一下。歌声变大，他就敲得更快；歌声变小，他就轻轻地敲。他试着敲了敲你的头盔，想要一个高一点的声音，然后又回到你的胸口。这首歌有很多段。塔里的小怪物们聚到楼梯上来听。歌唱完了，他向它们鞠躬，它们拍手。他把鼓槌插回腰带上。明天他还要唱，所以他把他的鼓留在了原地。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614763
+    ],
+    "note": "Warrior of Light; the Antitower, the middle floors; Ziggy, creature that turns the pull of the earth",
+    "text": {
+      "en": {
+        "title": "Upside Down",
+        "reason": "Ziggy left you stuck upside down on the ceiling",
+        "background": [
+          "You are the Warrior of Light. You have passed the singer Zuro Roggo on the upper floors of the Antitower, the upside-down tower that reaches into the earth. You are going down to its bottom for the witch Matoya. On the middle floors lives Ziggy, a small, round, strange creature. It can turn the pull of the earth around, so that things fall up instead of down. It plays with everything that comes into its rooms. If you lose, you never reach the bottom."
+        ],
+        "defeat": [
+          "Ziggy hops around the room and the floor tilts under you. Stones fall up, then fall down again. A blast of starlight from Ziggy hits your chest. You fall onto the floor and cannot rise.",
+          "Ziggy rolls over to you and looks at you with big eyes. It giggles. It waves its short arms. Suddenly the pull of the earth turns around for you alone. You fall up. You hit the ceiling with your back and stay there. Your cloak hangs down past your face. Your weapon stays on the floor below.",
+          "The pull is strong, and you cannot move away from the ceiling. Your arms hang down toward the floor. Your hair hangs down. Ziggy laughs and turns the pull off for a moment, and you drop halfway to the floor. Then it turns it on again, and you fall back up against the ceiling. It does this many times, and each time it laughs. Then it gets bored. It makes you stay against the ceiling, hanging like a bat, and rolls off to its bed in the corner. Before it sleeps, it says it will play with you again in the morning."
+        ]
+      },
+      "ja": {
+        "title": "さかさま",
+        "reason": "ズィギーは引力をさかさまにして、あなたを天井にさかさまにはりつけたままにした",
+        "background": [
+          "あなたは光の戦士だ。あなたは地の底へのびるさかさまの塔、逆さの塔の上の階で、歌うたいのズロ・ロッゴを越えた。あなたは魔女マトーヤのために、塔の底へ下りていく。真ん中の階には、ズィギーが住んでいる。小さくて丸い、奇妙な魔物だ。地面の引力をさかさまにして、物を下ではなく上へ落とすことができる。部屋に入ってくるものは何でもおもちゃにする。負ければ、塔の底にはたどり着けない。"
+        ],
+        "defeat": [
+          "ズィギーが部屋をぴょんぴょん跳ねると、足もとの床がかたむく。石が上へ落ち、また下へ落ちる。ズィギーの星の光の爆発があなたの胸に当たる。あなたは床に倒れ、起き上がれない。",
+          "ズィギーはころころ転がってあなたのところへ来て、大きな目であなたを見る。くすくす笑う。短い腕を振る。とつぜん、あなたにだけ、引力がさかさまになる。あなたは上へ落ちる。背中から天井にぶつかり、そのままはりつく。マントが顔の横をたれ下がる。武器は下の床に残っている。",
+          "引力は強く、あなたは天井からはなれられない。腕は床のほうへぶら下がる。髪もぶら下がる。ズィギーは笑い、少しのあいだ引力を止める。あなたは床まで半分落ちる。それからまた引力をさかさまにすると、あなたは天井へ落ち戻る。ズィギーはこれを何度もくり返し、そのたびに笑う。やがてあきる。それはコウモリのように天井にはりつけたままあなたを残し、すみの寝床へ転がっていく。眠る前に、朝になったらまた遊ぼうと言う。"
+        ]
+      },
+      "de": {
+        "title": "Kopfüber",
+        "reason": "Ziggy ließ dich kopfüber an der Decke hängen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Sänger Zuro Roggo in den oberen Stockwerken des Antiturms hinter dir, des umgedrehten Turms, der in die Erde reicht. Du steigst für die Hexe Matoya zu seinem Grund hinab. In den mittleren Stockwerken lebt Ziggy, ein kleines, rundes, seltsames Wesen. Es kann die Anziehung der Erde umdrehen, sodass Dinge nach oben fallen statt nach unten. Es spielt mit allem, was in seine Räume kommt. Wenn du verlierst, erreichst du den Grund nie."
+        ],
+        "defeat": [
+          "Ziggy hüpft durch den Raum, und der Boden kippt unter dir. Steine fallen nach oben und dann wieder nach unten. Ein Stoß aus Sternenlicht von Ziggy trifft deine Brust. Du fällst auf den Boden und kommst nicht hoch.",
+          "Ziggy rollt zu dir und sieht dich mit großen Augen an. Es kichert. Es wedelt mit seinen kurzen Armen. Plötzlich dreht sich die Anziehung der Erde nur für dich um. Du fällst nach oben. Du schlägst mit dem Rücken an die Decke und bleibst dort. Dein Umhang hängt an deinem Gesicht vorbei hinunter. Deine Waffe bleibt unten auf dem Boden.",
+          "Die Anziehung ist stark, und du kommst nicht von der Decke weg. Deine Arme hängen zum Boden. Deine Haare hängen hinunter. Ziggy lacht und schaltet die Anziehung für einen Moment ab, und du fällst halb zum Boden. Dann schaltet es sie wieder ein, und du fällst zurück an die Decke. Es macht das viele Male, und jedes Mal lacht es. Dann wird ihm langweilig. Es lässt dich an der Decke hängen wie eine Fledermaus und rollt zu seinem Bett in der Ecke. Bevor es einschläft, sagt es, dass es morgen früh wieder mit dir spielen wird."
+        ]
+      },
+      "fr": {
+        "title": "La tête en bas",
+        "reason": "Ziggy vous a laissée collée au plafond, à l’envers",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé le chanteur Zuro Roggo aux étages du haut de l’Antitour, la tour à l’envers qui descend dans la terre. Vous descendez jusqu’en bas pour la sorcière Matoya. Aux étages du milieu vit Ziggy, une petite créature ronde et étrange. Elle peut inverser l’attraction de la terre, pour que les choses tombent vers le haut. Elle joue avec tout ce qui entre dans ses salles. Si vous perdez, vous n’atteindrez jamais le fond."
+        ],
+        "defeat": [
+          "Ziggy sautille dans la salle, et le sol s’incline sous vous. Des pierres tombent vers le haut, puis retombent. Un jet de lumière d’étoile lancé par Ziggy vous frappe la poitrine. Vous tombez au sol et vous ne pouvez plus vous relever.",
+          "Ziggy roule jusqu’à vous et vous regarde avec de grands yeux. Elle glousse. Elle agite ses petits bras. Soudain, l’attraction de la terre s’inverse pour vous seule. Vous tombez vers le haut. Votre dos heurte le plafond et vous y restez. Votre cape pend à côté de votre visage. Votre arme reste sur le sol, en bas.",
+          "L’attraction est forte, et vous ne pouvez pas vous détacher du plafond. Vos bras pendent vers le sol. Vos cheveux pendent. Ziggy rit et coupe l’attraction un instant, et vous tombez à mi-chemin du sol. Puis elle la remet, et vous retombez contre le plafond. Elle le fait de nombreuses fois, et chaque fois elle rit. Puis elle s’ennuie. Elle vous laisse collée au plafond, suspendue comme une chauve-souris, et roule jusqu’à son lit dans le coin. Avant de dormir, elle dit qu’elle jouera encore avec vous demain matin."
+        ]
+      },
+      "zh": {
+        "title": "倒过来",
+        "reason": "瑞吉把大地的引力倒了过来，让你倒贴在天花板上下不来",
+        "background": [
+          "你是光之战士。你在伸向地底的颠倒塔上层过了歌手兹罗·罗格。你为了魔女玛托雅往塔底走。塔的中层住着瑞吉，一个又小又圆的奇怪怪物。它能把大地的引力倒过来，让东西往上掉而不是往下掉。什么东西进了它的房间，它都要拿来玩。你要是输了，就永远到不了塔底。"
+        ],
+        "defeat": [
+          "瑞吉在房间里蹦来蹦去，你脚下的地板倾斜了。石头往上掉，又往下掉。瑞吉射出一团星光，打在你胸口上。你倒在地上，起不来了。",
+          "瑞吉滚到你面前，睁着大眼睛看你。它咯咯地笑，挥着短短的胳膊。突然，只对你一个人，大地的引力倒了过来。你往上掉了下去，后背撞在天花板上，就贴在了那里。你的披风从脸边垂下去，你的武器留在下面的地板上。",
+          "引力很强，你离不开天花板。你的胳膊朝着地板垂下去，头发也垂下去。瑞吉笑着把引力关掉一会儿，你就往地板掉下去一半。然后它又把引力打开，你又掉回天花板上。它这样玩了很多次，每次都笑。后来它玩腻了。它让你像蝙蝠一样倒贴在天花板上，自己滚到角落里的床上去了。睡觉之前，它说明天早上还要再和你玩。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483691
+    ],
+    "note": "Warrior of Light; the Antitower, the bottom of the tower; Calcabrina, living doll (with Brina)",
+    "text": {
+      "en": {
+        "title": "Tea with the Doll",
+        "reason": "Calcabrina made you drink pretend tea and say thank you",
+        "background": [
+          "You are the Warrior of Light. You have gone all the way down the Antitower, the upside-down tower, past the singer Zuro Roggo and the strange Ziggy. At the bottom, where the witch Matoya sent you, lives Calcabrina, a doll that came alive long ago. She has two faces, one sweet and one cruel, and a smaller twin doll called Brina. She is lonely and wants someone to play with. If you lose, you do not learn what Matoya needs."
+        ],
+        "defeat": [
+          "Calcabrina dances around you and her heads spin. The sweet face laughs and the cruel face strikes. Brina throws dark magic at your back. A heavy blow from Calcabrina's arm throws you across the room. You fall beside a small table and cannot rise.",
+          "Calcabrina claps her wooden hands. “A guest!” she says with her sweet face. “Now we can have tea.” Brina pulls you up and sits you on a tiny chair at the tiny table, much too small for you. Your knees are up near your chin. Calcabrina sets a little cup in front of you and pours from an empty teapot.",
+          "“Drink,” she says. The cup is empty. You do not move. Her head turns, and the cruel face looks at you. “Drink.” Brina lifts the cup to your lips and tips it. “Now say it is delicious.” You say it. The sweet face comes back. “And say thank you.” You say thank you. She pours again from the empty pot, and you drink again, and you thank her again. Brina offers you a wooden cake on a plate and makes you pretend to eat it. Calcabrina tells you about her day. She says she will have tea with you every afternoon from now on."
+        ]
+      },
+      "ja": {
+        "title": "人形とお茶会",
+        "reason": "カルコブリーナはあなたにからのお茶を飲ませ、お礼を言わせた",
+        "background": [
+          "あなたは光の戦士だ。あなたはさかさまの塔、逆さの塔を、歌うたいのズロ・ロッゴと奇妙なズィギーを越えて、一番下まで下りてきた。魔女マトーヤがあなたを送り出した塔の底には、ずっと昔に命を持った人形、カルコブリーナが住んでいる。顔が二つあり、一つはやさしく、一つは意地悪だ。ブリーナという小さな双子の人形もいる。カルコブリーナはさびしくて、遊び相手を欲しがっている。負ければ、マトーヤが必要としていることはわからない。"
+        ],
+        "defeat": [
+          "カルコブリーナはあなたのまわりで踊り、頭がくるくる回る。やさしい顔が笑い、意地悪な顔が打ちかかる。ブリーナが黒い魔法をあなたの背中に投げる。カルコブリーナの腕の重い一撃が、あなたを部屋の向こうまで飛ばす。あなたは小さなテーブルのそばに倒れ、起き上がれない。",
+          "カルコブリーナは木の手をたたく。「お客さまだわ！」とやさしい顔で言う。「これでお茶会ができる」。ブリーナがあなたを引き起こし、小さなテーブルの小さないすに座らせる。あなたにはずっと小さすぎるいすで、ひざがあごのそばまで上がる。カルコブリーナはあなたの前に小さなカップを置き、からのティーポットからそそぐ。",
+          "「飲んで」。カップはからだ。あなたは動かない。彼女の頭が回り、意地悪な顔があなたを見る。「飲んで」。ブリーナがカップをあなたのくちびるに当ててかたむける。「おいしいって言って」。あなたは言う。やさしい顔が戻ってくる。「ありがとうも言って」。あなたはありがとうと言う。彼女はまたからのポットからそそぎ、あなたはまた飲み、またお礼を言う。ブリーナがお皿にのった木のケーキを出し、食べるふりをさせる。カルコブリーナは自分の一日の話をする。そして、これから毎日午後にあなたとお茶会をすると言う。"
+        ]
+      },
+      "de": {
+        "title": "Teestunde mit der Puppe",
+        "reason": "Calcobrina ließ dich leeren Tee trinken und danke sagen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist den ganzen Antiturm hinabgestiegen, den umgedrehten Turm, vorbei an dem Sänger Zuro Roggo und dem seltsamen Ziggy. Ganz unten, wohin die Hexe Matoya dich geschickt hat, lebt Calcobrina, eine Puppe, die vor langer Zeit lebendig wurde. Sie hat zwei Gesichter, ein süßes und ein grausames, und eine kleinere Zwillingspuppe namens Brina. Sie ist einsam und will jemanden zum Spielen. Wenn du verlierst, erfährst du nicht, was Matoya braucht."
+        ],
+        "defeat": [
+          "Calcobrina tanzt um dich herum, und ihre Köpfe drehen sich. Das süße Gesicht lacht, und das grausame schlägt zu. Brina wirft dunkle Magie auf deinen Rücken. Ein schwerer Schlag von Calcobrinas Arm schleudert dich durch den Raum. Du fällst neben einen kleinen Tisch und kommst nicht hoch.",
+          "Calcobrina klatscht in die Holzhände. „Ein Gast!“, sagt sie mit dem süßen Gesicht. „Jetzt können wir Tee trinken.“ Brina zieht dich hoch und setzt dich auf einen winzigen Stuhl an den winzigen Tisch, viel zu klein für dich. Deine Knie sind fast an deinem Kinn. Calcobrina stellt dir ein Tässchen hin und gießt aus einer leeren Teekanne ein.",
+          "„Trink“, sagt sie. Die Tasse ist leer. Du bewegst dich nicht. Ihr Kopf dreht sich, und das grausame Gesicht sieht dich an. „Trink.“ Brina hebt die Tasse an deine Lippen und kippt sie. „Jetzt sag, dass es köstlich ist.“ Du sagst es. Das süße Gesicht kommt zurück. „Und sag danke.“ Du sagst danke. Sie gießt wieder aus der leeren Kanne, und du trinkst wieder und dankst ihr wieder. Brina reicht dir einen Holzkuchen auf einem Teller und lässt dich so tun, als würdest du ihn essen. Calcobrina erzählt dir von ihrem Tag. Sie sagt, dass sie von jetzt an jeden Nachmittag mit dir Tee trinken wird."
+        ]
+      },
+      "fr": {
+        "title": "Le thé de la poupée",
+        "reason": "Calcabrina vous a fait boire un thé imaginaire et dire merci",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes descendue jusqu’en bas de l’Antitour, la tour à l’envers, en passant le chanteur Zuro Roggo et l’étrange Ziggy. Tout en bas, là où la sorcière Matoya vous a envoyée, vit Calcabrina, une poupée devenue vivante il y a longtemps. Elle a deux visages, un doux et un cruel, et une petite poupée jumelle appelée Brina. Elle est seule et veut quelqu’un avec qui jouer. Si vous perdez, vous n’apprendrez pas ce dont Matoya a besoin."
+        ],
+        "defeat": [
+          "Calcabrina danse autour de vous et ses têtes tournent. Le visage doux rit et le visage cruel frappe. Brina lance une magie noire dans votre dos. Un lourd coup du bras de Calcabrina vous projette à travers la salle. Vous tombez à côté d’une petite table et vous ne pouvez plus vous relever.",
+          "Calcabrina frappe dans ses mains de bois. « Une invitée ! dit-elle avec son visage doux. Maintenant, nous pouvons prendre le thé. » Brina vous relève et vous assoit sur une minuscule chaise, à la minuscule table, bien trop petite pour vous. Vos genoux remontent près de votre menton. Calcabrina pose une petite tasse devant vous et verse d’une théière vide.",
+          "« Bois », dit-elle. La tasse est vide. Vous ne bougez pas. Sa tête tourne, et le visage cruel vous regarde. « Bois. » Brina porte la tasse à vos lèvres et la penche. « Maintenant, dis que c’est délicieux. » Vous le dites. Le visage doux revient. « Et dis merci. » Vous dites merci. Elle verse encore de la théière vide, vous buvez encore, et vous la remerciez encore. Brina vous tend un gâteau de bois sur une assiette et vous fait faire semblant de le manger. Calcabrina vous raconte sa journée. Elle dit qu’à partir de maintenant, elle prendra le thé avec vous tous les après-midi."
+        ]
+      },
+      "zh": {
+        "title": "和人偶喝茶",
+        "reason": "卡尔克布莉娜让你坐在小小的茶桌前，喝空杯子里的茶，还要说谢谢",
+        "background": [
+          "你是光之战士。你一路走到了倒过来的颠倒塔的最底下，过了歌手兹罗·罗格和奇怪的瑞吉。魔女玛托雅让你来的塔底，住着卡尔克布莉娜，一个很久以前活过来的人偶。她有两张脸，一张甜甜的，一张凶凶的，还有一个叫布莉娜的小双胞胎人偶。她很孤单，想要有人陪她玩。你要是输了，就不知道玛托雅需要的东西了。"
+        ],
+        "defeat": [
+          "卡尔克布莉娜围着你跳舞，她的头一圈一圈地转。甜甜的脸在笑，凶凶的脸在打你。布莉娜把黑魔法扔到你背上。卡尔克布莉娜的胳膊重重一挥，把你甩到房间另一头。你倒在一张小桌子旁边，起不来了。",
+          "卡尔克布莉娜拍着木头手。“来客人了！”她用甜甜的脸说，“这下可以开茶会了。”布莉娜把你拉起来，让你坐在小桌子前的一把小椅子上。椅子对你来说太小了，你的膝盖都顶到了下巴。卡尔克布莉娜在你面前放了一只小杯子，用一把空茶壶往里倒。",
+          "“喝吧。”她说。杯子是空的。你没有动。她的头一转，凶凶的那张脸看着你。“喝。”布莉娜把杯子举到你嘴边，倾了倾。“现在说好喝。”你说了。甜甜的脸转回来了。“还要说谢谢。”你说了谢谢。她又用空茶壶倒了一杯，你又喝，又谢谢她。布莉娜端来一盘木头做的蛋糕，让你假装吃下去。卡尔克布莉娜给你讲她今天做了什么。她说从今以后，每天下午她都要和你一起喝茶。"
+        ]
+      }
+    }
+  }
+]

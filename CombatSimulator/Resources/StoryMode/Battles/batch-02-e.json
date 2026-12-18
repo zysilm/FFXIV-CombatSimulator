@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [67],
+    "note": "How to Quit You (warrior quest) - Curious Gorge, lost to his inner beast, at Wineport",
+    "text": {
+      "en": {
+        "background": [
+          "Wineport has the best wine in La Noscea and the worst luck. The beasts have come down from the cliffs for a second time, and behind them strides something that the villagers call a demon. Curious Gorge had gone ahead to stop it. You came after him, and alongside the captain of the militia and his two spearmen you have just thrown back the raptors and the cliffdivers.",
+          "Then you heard the roar from the vineyards, and it was no beast's. The demon is the elder brother of Curious Gorge, devoured by the rage that a warrior is supposed to master, and he is already lying on the ground. The one who is still standing is your teacher. He taught you that anger is a dog on a leash. The leash is gone. His eyes are red, his axe is red, and he shouts that he alone is master, that the armor of his ancestors belongs to him, and that he will have yours off you, one way or another. He is crying as he says it. It does not slow him down."
+        ],
+        "defeat": [
+          "He does hear you. That is the worst of it: somewhere deep inside the beast, Curious Gorge hears you call him by name, and the beast hits harder so as to drown it out. Three blows split your guard, the fourth splits the ground. Then his axe sticks fast in the trunk of an old vine, and he has no patience with it. He looks around for something else to strike with and takes hold of you by the ankle.",
+          "You make a passable club. He clears the front rank of the militia with you and stoves in a gate with you. The captain parries you with his shield, begs your pardon, and parries you again. You go through the window of the cooperage and come back out through the door. When at last you have gone quite limp and no longer lie well in the hand, he flings you over his shoulder in disgust, and you land in the treading vat among the first grapes of the year. He jumps in after you and tramples until everything in it is red and foaming.",
+          "He comes to himself toward evening, up to his knees in must, and wonders why it is so quiet. Nobody has ever heard a man of that size whimper like that. He fishes you out and wants to put your helmet straight, and it is in two pieces. His brother does not wake. There are no warriors left who could tell him how one lives with such a thing, so he walks off into the mountains without his axe.",
+          "Wineport puts up a sign at the harbor: no marauders. The vintage of that year is poured into the sea, all but one barrel, which the captain keeps. He says that it tastes of iron, and that whoever wants to hire a warrior should drink a cup of it first."
+        ],
+        "title": "A Passable Club",
+        "reason": "Your own mentor swung you at the militia, then trod you in with the grapes"
+      },
+      "ja": {
+        "background": [
+          "ワインポートには、ラノシアでいちばんの葡萄酒と、いちばんの不運がある。崖から獣の群れが下りてきたのは、これで二度目だ。その後ろから、村人が「魔人」と呼ぶ何かが歩いてくるという。止めに行ったキュリアス・ゴージのあとを追って、あなたも駆けつけた。自警団長とふたりの槍兵とともに、ラプトルとクリフダイバーを押し返したばかりである。",
+          "葡萄畑のほうから吼え声がした。獣のものではない。魔人の正体は、キュリアス・ゴージの兄だった。戦士ならば飼い慣らすべき怒りに、逆に食われてしまった男。その兄は、もう地に伏している。まだ立っているのは、あなたの師のほうだ。怒りは紐でつないだ犬だと教えてくれたのは、この人である。紐は切れていた。目が赤い。斧も赤い。俺こそが真の戦士だ、先祖の戦装束は俺のものだ、お前の着ているものも剥ぎ取ってやると喚く。喚きながら泣いていた。それで勢いが鈍るわけではない。"
+        ],
+        "defeat": [
+          "聞こえてはいるのだ。それがいちばんこたえた。獣のずっと奥で、キュリアス・ゴージは名を呼ぶあなたの声を聞いていて、獣はそれをかき消そうと、いっそう強く打ってくる。三撃で構えが割れ、四撃目で地面が割れた。そのとき、斧が古い葡萄の幹に食い込んで抜けなくなる。抜く辛抱など、もう残っていない。代わりに殴るものはないかと見回して、彼はあなたの足首を掴んだ。",
+          "棍棒としては、まずまずだった。自警団の前列をあなたで薙ぎ払い、門をあなたで打ち破る。団長は盾であなたを受け、すまんと言い、もう一度受けた。樽屋の窓から入り、戸口から出てくる。しまいにすっかり力が抜けて握り心地が悪くなると、彼は忌々しげにあなたを肩越しに放り捨てた。落ちた先は、その年の初摘みの葡萄で満ちた踏み桶だった。彼も飛び込んできて、桶の中が真っ赤に泡立つまで踏み続けた。",
+          "夕方、膝まで葡萄の汁に浸かって、彼は正気に返った。やけに静かだ、と思ったらしい。あの大男があんな声で泣くのを、聞いた者は誰もいない。彼はあなたを桶から掬い上げ、兜をまっすぐに直してやろうとした。兜はふたつに割れていた。兄は目を覚まさない。こんなものを抱えてどう生きればいいのか、教えてくれる戦士はもうこの世にいない。斧を置いたまま、彼は山へ消えた。",
+          "ワインポートの港には「斧使いお断り」の札が立った。その年の葡萄酒は海に捨てられた。一樽だけ、団長が手元に残している。鉄の味がするそうだ。戦士を雇いたいという者には、まずこれを一杯飲ませるのだという。"
+        ],
+        "title": "まずまずの棍棒",
+        "reason": "我を失った師に棍棒代わりに振り回され、葡萄と一緒に踏まれた"
+      },
+      "de": {
+        "background": [
+          "Weinhafen hat den besten Wein von La Noscea und das größte Pech. Zum zweiten Mal sind Bestien von den Klippen heruntergekommen, und hinter ihnen schreitet etwas, das die Leute einen Dämon nennen. Wissbegierige Klamm war vorausgeeilt, um ihn aufzuhalten. Du bist ihm gefolgt, und zusammen mit dem Wachhauptmann und seinen beiden Pikenieren hast du gerade die Raptoren und Klippentaucher zurückgeworfen.",
+          "Da kam aus den Weinbergen ein Gebrüll, und es war nicht das einer Bestie. Der Dämon ist der ältere Bruder von Wissbegierige Klamm, aufgefressen von der Wut, die ein Krieger eigentlich beherrschen soll, und er liegt schon am Boden. Wer noch steht, ist dein Lehrmeister. Von ihm weißt du, dass Zorn ein Hund an der Leine ist. Die Leine ist weg. Seine Augen sind rot, seine Axt ist rot, und er brüllt, er allein sei der Meister, die Rüstung der Ahnen gehöre ihm, und deine hole er sich auch. Er weint dabei. Langsamer wird er davon nicht."
+        ],
+        "defeat": [
+          "Er hört dich ja, das ist das Schlimmste daran. Irgendwo tief in der Bestie hört Wissbegierige Klamm, wie du seinen Namen rufst, und die Bestie schlägt fester zu, um es zu übertönen. Drei Hiebe spalten deine Deckung, der vierte spaltet den Boden. Dann steckt seine Axt in einem alten Weinstock fest, und Geduld hat er keine mehr. Er sieht sich nach etwas anderem zum Zuschlagen um und packt dich am Knöchel.",
+          "Du gibst eine brauchbare Keule ab. Er räumt mit dir die erste Reihe der Wache ab und schlägt mit dir ein Tor ein. Der Hauptmann pariert dich mit dem Schild, bittet um Entschuldigung und pariert dich noch einmal. In die Küferei geht es durchs Fenster hinein und durch die Tür wieder hinaus. Als du schließlich ganz schlaff bist und nicht mehr gut in der Hand liegst, wirft er dich angewidert über die Schulter, und du landest im Tretbottich zwischen den ersten Trauben des Jahres. Er springt hinterher und stampft, bis alles darin rot ist und schäumt.",
+          "Gegen Abend kommt er zu sich, knietief im Most, und wundert sich, dass es so still ist. Noch nie hat jemand einen Mann dieser Größe so wimmern hören. Er fischt dich heraus und will dir den Helm geraderücken, aber der Helm besteht aus zwei Teilen. Sein Bruder wacht nicht mehr auf. Es gibt keinen Krieger, der ihm sagen könnte, wie man mit so etwas lebt, und so geht er in die Berge, ohne seine Axt.",
+          "Am Hafen von Weinhafen steht nun ein Schild: KEINE AXTKÄMPFER. Der Jahrgang wird ins Meer geschüttet, bis auf ein Fass, das der Hauptmann behält. Es schmecke nach Eisen, sagt er, und wer je einen Krieger anheuern wolle, der solle erst einen Becher davon trinken."
+        ],
+        "title": "Brauchbare Keule",
+        "reason": "Dein Meister schlug mit dir um sich und trat dich mit den Trauben ein"
+      },
+      "fr": {
+        "background": [
+          "Port-aux-Vins a le meilleur vin de La Noscea et la pire des chances. Pour la deuxième fois, les bêtes sont descendues des falaises, et derrière elles marche quelque chose que les villageois appellent un démon. Curious Gorge était parti devant pour l'arrêter. Vous l'avez suivi, et avec le chef de la milice et ses deux lanciers, vous venez de repousser les raptors et les plonge-falaises.",
+          "Un rugissement est alors monté des vignes, et ce n'était pas celui d'une bête. Le démon, c'est le frère aîné de Curious Gorge, dévoré par cette rage qu'un guerrier est censé dompter, et il est déjà à terre. Celui qui tient encore debout, c'est votre maître. Il vous a enseigné que la colère est un chien que l'on tient en laisse. La laisse a cédé. Ses yeux sont rouges, sa hache est rouge, et il hurle qu'il est le seul maître, que l'armure des ancêtres lui appartient, et qu'il prendra la vôtre avec. Il pleure en le disant. Cela ne le ralentit pas."
+        ],
+        "defeat": [
+          "Le pire, c'est qu'il vous entend. Quelque part tout au fond de la bête, Curious Gorge vous entend l'appeler par son nom, et la bête frappe plus fort pour couvrir votre voix. Trois coups fendent votre garde, le quatrième fend le sol. Puis la hache se coince dans un vieux cep, et il n'a plus aucune patience. Il cherche des yeux autre chose avec quoi frapper, et vous attrape par la cheville.",
+          "Comme massue, vous faites l'affaire. Il fauche avec vous le premier rang de la milice, il enfonce avec vous un portail. Le chef vous pare de son bouclier, vous demande pardon et vous pare encore. Vous entrez dans la tonnellerie par la fenêtre et en ressortez par la porte. Quand enfin tout votre corps est mou et que la prise n'est plus bonne, il vous jette avec dégoût par-dessus son épaule, et vous atterrissez dans la cuve à fouler, parmi les premiers raisins de l'année. Il y saute à son tour et piétine jusqu'à ce que tout soit rouge et mousseux.",
+          "Vers le soir, il revient à lui, du moût jusqu'aux genoux, et s'étonne de tant de silence. Nul n'avait jamais entendu un homme de cette taille pleurer ainsi. Il vous repêche, veut remettre votre casque d'aplomb, et le casque est en deux morceaux. Son frère ne se réveille pas. Il n'existe plus de guerrier capable de lui dire comment on vit avec une chose pareille. Il part pour la montagne et laisse sa hache.",
+          "À l'entrée de Port-aux-Vins, un panneau interdit désormais l'accès aux porteurs de hache. On déverse la cuvée de l'année dans la mer, sauf un tonneau que garde le chef de la milice. Il lui trouve un goût de fer, et dit que quiconque veut engager un guerrier devrait d'abord en boire une coupe."
+        ],
+        "title": "Une bonne massue",
+        "reason": "Votre maître vous manie comme une massue, puis vous foule au raisin"
+      },
+      "zh": {
+        "background": [
+          "葡萄酒港有全拉诺西亚最好的酒，也有最坏的运气。兽群已经是第二回从山崖上冲下来了，后头还跟着个村民们称为“魔人”的家伙。居里斯·高吉先一步赶去阻拦，你随后也到了，和警备团团长以及他的两名枪兵一起，刚刚把盗龙和冲壁鸟打退。",
+          "这时，葡萄园里传来一声咆哮，那不是野兽的声音。所谓魔人，原来是居里斯·高吉的哥哥，一个本该驾驭怒火、却反被怒火吞掉的战士。他已经倒在地上了。还站着的那一个，是你的师父。他曾教导你，愤怒是一条拴着绳子的狗。如今绳子断了。他的眼睛是红的，斧头是红的，口口声声喊着只有他才是真正的战士，先祖的战装归他所有，你身上那套他也要扒下来。他一边喊一边流泪，出手却没有因此慢上半分。"
+        ],
+        "defeat": [
+          "最叫人难受的是，他其实听得见。在那头野兽心里很深的地方，居里斯·高吉听见你在喊他的名字，于是野兽打得更狠，好把那声音盖过去。三斧劈开你的架势，第四斧劈开了地面。接着斧头卡在了老葡萄藤的树干里，他半点耐心也不剩了，四下张望，想另找个趁手的家伙，随即一把攥住了你的脚踝。",
+          "作为一根棍棒，你还算合用。他抡着你扫倒了警备团的头一排，又抡着你砸开了一扇大门。团长举盾把你挡开，说了声对不住，又挡了一回。你从窗口飞进制桶铺，再从门口飞出来。最后你浑身软塌塌的，握着实在不顺手，他便嫌恶地把你往肩后一甩，你正好掉进踩酒的大桶，落在今年头一批葡萄上。他跟着跳了进来，一通猛踩，直踩到满桶通红，泡沫直冒。",
+          "傍晚时他清醒过来，站在齐膝深的葡萄浆里，纳闷四周为什么这么安静。从来没有人听过那么大的块头发出那样的呜咽声。他把你捞出来，想替你把头盔扶正，头盔却是两半的。他的哥哥没有再醒来。世上已经没有别的战士能告诉他，背着这样的事该怎么活下去。他撂下斧头，独自走进了山里。",
+          "葡萄酒港的码头上立起一块牌子：“使斧者免进”。那一年的酒全倒进了海里，只有一桶被团长留了下来。他说那酒有股铁锈味，谁要是打算雇战士，不妨先喝上一杯。"
+        ],
+        "title": "还算趁手的棍棒",
+        "reason": "发狂的师父抡着你当棍棒使，最后连同葡萄一起踩进了酒桶"
+      }
+    }
+  },
+  {
+    "battles": [72],
+    "note": "Into the Dragon's Maw (dragoon quest) - Estinien Wyrmblood at the Steel Vigil",
+    "text": {
+      "en": {
+        "background": [
+          "Estinien lost his village and his family to Nidhogg when he was a boy, and the man who took him in and taught him to fight was Ser Alberic, the Azure Dragoon of that time. What Ser Alberic never told him was that he might have prevented it. For twenty years he put off that conversation. Now Estinien has stolen the dragon's eye from under Ishgard's nose, and a message has come from him: he is about to strike at the great wyrm, and he asks you both to the Steel Vigil.",
+          "You have climbed up to the ruined fortress with the old man. There is no wyrm. There is only Estinien on the broken battlement, the eye glowing at his side like a hot coal, and he already knows everything. He had seen in you the one equal he ever had, he says, and you have come at the side of a coward. Ser Alberic begs him to stop. Something speaks in the wind, and it does not speak to you. Estinien lowers his lance. The eye can have only one chosen."
+        ],
+        "defeat": [
+          "You never see him come down. One jump, and before the snow has settled the courtyard caves in, and you with it. He gives you time to get up, because he wants to be sure. He leaps once more. After the third time he is sure, and the disappointment in his face is almost harder to bear than the lance. “For a while,” he says, “I was afraid that it was you.”",
+          "He carries nothing away. He drives the lance through your cloak and into the gate of the Vigil, high up, where the garrison used to fasten the heads of slain dragons, and leaves you hanging there by the shoulders. It is addressed to Ser Alberic, who kneels below in the snow. “You taught this one too. Look well. You cannot even raise successors.” The old man looks. He looks until his beard freezes to his armor.",
+          "The dragons come at dusk, in no hurry, the small ones first. For centuries that gate had been a horror to them. A young one lands on the ledge, sniffs at your boots, and tries whether you swing. Soon they are sitting in a row along the wall like starlings, and whenever the wind makes you turn, the whole row chatters. The largest bends down and, quite gently, breathes hoarfrost over your visor until there is no face anymore.",
+          "That night Estinien asks the voice in the wind for more strength, and receives it. He has no friend left who could tell him what it costs. In Ishgard they are still lighting candles for the Azure Dragoon when something with his lance and another's eyes descends on the city."
+        ],
+        "title": "A Gift for Ser Alberic",
+        "reason": "Estinien pinned you to the gate of the Vigil as a lesson for your teacher"
+      },
+      "ja": {
+        "background": [
+          "エスティニアンは幼い頃、ニーズヘッグに故郷の村と家族を奪われた。彼を引き取り、戦い方を教えたのが、当時の蒼の竜騎士アルベリクである。ただし師は、ひとつ黙っていた。あの惨劇は、自分に防げたかもしれないのだと。打ち明けるのを先延ばしにするうちに、二十年が過ぎた。やがてエスティニアンはイシュガルドから竜の眼を持ち出し、いま、その彼から便りが届いた。邪竜を討つ、ふたりともスチールヴィジルへ来い、と。",
+          "あなたは老師とともに、廃墟の砦へ登ってきた。竜の姿はない。崩れた胸壁に立っているのはエスティニアンひとりで、その傍らで眼が熾火のように光っている。彼はもう何もかも知っていた。お前だけは対等の相手だと思っていた、と彼は言う。そのお前が、臆病者と連れ立って来るとはな。やめてくれとアルベリクが懇願する。風の中で何かが喋った。あなたに向かってではない。エスティニアンが槍を低く構える。竜の眼が選ぶのは、ただひとりだ。"
+        ],
+        "defeat": [
+          "降ってくるところは、一度も見えなかった。跳んだ跡に雪が落ちきるより早く、中庭が陥没し、あなたも一緒に沈む。立つ時間はくれた。確かめたかったのだ。もう一度跳ぶ。三度目で、確かめ終わった。その顔に浮かんだ失望は、槍よりも堪えがたかった。「一時は恐れもした」と彼は言う。「選ばれたのは、お前のほうではないかとな」",
+          "何ひとつ奪っていかなかった。槍であなたの外套を貫き、砦の門の高いところへ縫い止めた。かつて守備兵が、仕留めた竜の首を掲げた場所だ。肩から吊られたあなたは、下の雪に膝をつくアルベリクへの贈り物だった。「こいつもあんたの弟子だろう。よく見るがいい。あんたは跡継ぎひとり育てられん」。老人は見た。髭が鎧に凍りつくまで、見続けた。",
+          "日暮れになると、急ぐでもなく竜たちがやって来た。小さいものからだ。何百年も、あの門は彼らにとって恐怖だった。幼い一匹が出っ張りに止まり、靴の匂いを嗅ぎ、揺れるかどうか試してみる。やがて椋鳥のように壁の上へずらりと並び、風であなたが向きを変えるたび、列が端から端までさえずった。いちばん大きな一頭が首を伸ばし、実に優しく息を吹きかけた。面頬は霜で白く埋まり、顔は、なくなった。",
+          "その夜、エスティニアンは風の中の声に、さらなる力を求めた。力は与えられた。その値段を教えてくれる友は、もういない。イシュガルドの人々がまだ蒼の竜騎士のために蝋燭を灯していたころ、彼の槍を持ち、彼のものではない眼をした何かが、皇都の空へ降りてきた。"
+        ],
+        "title": "老師への贈り物",
+        "reason": "エスティニアンに砦の門へ縫い止められ、師への見せしめとなった"
+      },
+      "de": {
+        "background": [
+          "Estinien verlor als Junge sein Dorf und seine Familie an Nidhogg, und der Mann, der ihn aufnahm und kämpfen lehrte, war Alberic, der damalige Azur-Drachenreiter. Was Alberic ihm nie sagte: Er hätte es vielleicht verhindern können. Zwanzig Jahre lang schob er dieses Gespräch auf. Nun hat Estinien den Ishgardern das Drachenauge gestohlen, und eine Botschaft von ihm ist gekommen. Er wolle den großen Drachen angreifen, ihr beide möget zur Stählernen Wacht kommen.",
+          "Du bist mit dem alten Mann zu der Festungsruine hinaufgestiegen. Ein Drache ist nicht da. Nur Estinien steht auf der zerbrochenen Zinne, neben ihm glimmt das Auge wie ein Stück Kohle, und er weiß bereits alles. In dir habe er den einzigen Menschen gesehen, der ihm ebenbürtig ist, sagt er, und nun kommst du an der Seite eines Feiglings. Alberic fleht ihn an aufzuhören. Im Wind spricht etwas, und es spricht nicht mit dir. Estinien senkt die Lanze. Das Auge erwählt nur einen."
+        ],
+        "defeat": [
+          "Herabkommen siehst du ihn nie. Ein Sprung, und noch ehe der Schnee sich gelegt hat, bricht der Hof ein und du mit ihm. Er lässt dir Zeit aufzustehen, denn er will sichergehen. Er springt noch einmal. Nach dem dritten Mal ist er sicher, und die Enttäuschung in seinem Gesicht ist fast schwerer zu ertragen als die Lanze. „Eine Zeit lang“, sagt er, „hatte ich Angst, du wärst es.“",
+          "Er nimmt dir nichts weg. Er treibt die Lanze durch deinen Umhang ins Tor der Wacht, hoch oben, wo die Besatzung früher die Köpfe erschlagener Drachen befestigte, und lässt dich dort an den Schultern hängen. Die Gabe ist für Alberic bestimmt, der unten im Schnee kniet. „Auch das ist dein Werk. Sieh es dir an. Nicht einmal Nachfolger kannst du heranziehen.“ Der alte Mann sieht hin. Er sieht hin, bis ihm der Bart an der Rüstung festfriert.",
+          "In der Dämmerung kommen die Drachen, ohne Eile, die kleinen zuerst. Jahrhundertelang war dieses Tor ihr Schrecken. Ein junger landet auf dem Sims, beschnuppert deine Stiefel und probiert, ob du schaukelst. Bald sitzen sie wie Stare in einer Reihe auf der Mauer, und jedes Mal, wenn der Wind dich dreht, schnattert die ganze Reihe. Der größte beugt sich vor und haucht dir, beinahe sanft, so lange Reif auf das Visier, bis da kein Gesicht mehr ist.",
+          "In dieser Nacht bittet Estinien die Stimme im Wind um mehr Kraft und erhält sie. Er hat keinen Freund mehr, der ihm sagen könnte, was sie kostet. In Ishgard zündet man noch Kerzen für den Azur-Drachenreiter an, als etwas mit seiner Lanze und fremden Augen auf die Stadt herabstößt."
+        ],
+        "title": "Geschenk für Alberic",
+        "reason": "Estinien heftete dich ans Tor der Wacht, als Lektion für deinen Meister"
+      },
+      "fr": {
+        "background": [
+          "Estinien était enfant quand Nidhogg lui prit son village et les siens, et l'homme qui le recueillit et lui apprit à se battre fut messire Alberic, le Dragon d'azur de l'époque. Ce qu'Alberic ne lui a jamais avoué, c'est qu'il aurait peut-être pu l'empêcher. Vingt ans durant, il a remis cette conversation à plus tard. Estinien a désormais dérobé l'œil du dragon au nez d'Ishgard, et un message est arrivé : il s'apprête à frapper le grand dragon et vous attend tous deux au Vigile d'Acier.",
+          "Vous êtes montés ensemble, le vieil homme et vous, jusqu'à la forteresse en ruine. De dragon, il n'y en a pas. Il n'y a qu'Estinien sur le créneau brisé, l'œil rougeoyant près de lui comme une braise, et il sait déjà tout. En vous, dit-il, il avait cru voir enfin son égal, et voilà que vous arrivez au côté d'un lâche. Alberic le supplie d'arrêter. Quelque chose parle dans le vent, et ce n'est pas à vous que cela parle. Estinien abaisse sa lance. L'œil n'a qu'un seul élu."
+        ],
+        "defeat": [
+          "Jamais vous ne le voyez redescendre. Un bond, et avant même que la neige soit retombée, la cour s'effondre, et vous avec. Il vous laisse le temps de vous relever, car il veut en avoir le cœur net. Il bondit encore. À la troisième fois, il l'a, et la déception sur son visage est presque plus pénible que la lance. « Un moment, dit-il, j'ai eu peur que ce soit vous. »",
+          "Il n'emporte rien. Il plante sa lance à travers votre cape dans la porte du Vigile, tout en haut, là où la garnison accrochait jadis la tête des dragons abattus, et vous laisse pendre par les épaules. Le présent est destiné à Alberic, à genoux plus bas dans la neige. « Encore une de vos œuvres. Regardez bien. Vous n'êtes même pas capable de former une relève. » Le vieil homme regarde. Il regarde jusqu'à ce que le gel lui colle la barbe à l'armure.",
+          "Au crépuscule viennent les dragons, sans se presser, les petits d'abord. Pendant des siècles, cette porte les a remplis d'horreur. Un jeune se pose sur la corniche, flaire vos bottes et vérifie si vous vous balancez. Bientôt ils sont en rang sur le mur comme des étourneaux, et chaque fois que le vent vous fait tourner, toute la rangée jacasse. Le plus grand se penche et, avec une sorte de douceur, souffle du givre sur votre visière jusqu'à ce qu'il n'y ait plus de visage.",
+          "Cette nuit-là, Estinien demande plus de force à la voix du vent, et l'obtient. Il n'a plus d'ami pour lui dire ce qu'elle coûte. À Ishgard, on allume encore des cierges pour le Dragon d'azur quand une chose qui porte sa lance, mais pas ses yeux, fond sur la cité."
+        ],
+        "title": "Un présent pour Alberic",
+        "reason": "Estinien vous cloue à la porte du Vigile, en leçon pour votre maître"
+      },
+      "zh": {
+        "background": [
+          "埃斯蒂尼安小时候，尼德霍格夺走了他的村子和家人。收养他、教他战斗的，是当时的苍天之龙骑士雅伯里克。只是有一件事，雅伯里克始终没有告诉他：那场惨剧，自己本来也许能够阻止。这番话他一拖就是二十年。如今埃斯蒂尼安从伊修加德盗走了龙眼，又捎来口信，说他即将对邪龙出手，请你们二人前往钢卫塔。",
+          "你陪着老人登上了这座荒废的要塞。这里没有龙，只有埃斯蒂尼安一个人站在残破的城垛上，龙眼在他身旁像炭火一样幽幽发红。他已经什么都知道了。他说，他曾以为你是此生唯一够格与他并肩的人，而你却陪着一个懦夫来了。雅伯里克苦苦劝他住手。风里有个声音在说话，不是对你说的。埃斯蒂尼安压低了长枪。龙眼选中的人，只能有一个。"
+        ],
+        "defeat": [
+          "他是怎么落下来的，你一次也没看清。他纵身一跃，溅起的雪还没落地，庭院就塌了下去，你也跟着陷了进去。他留出时间让你站起来，因为他想弄个明白。他又跃了一次。到第三次，他弄明白了，脸上的失望几乎比长枪还要难挨。“有一阵子，”他说，“我真怕龙眼选的是你。”",
+          "他什么都没有拿走，只用长枪穿过你的披风，把你高高钉在了要塞大门上。从前，守军就是在那个位置悬挂屠龙的战果。你就这样被吊着双肩，成了送给雅伯里克的一份礼物，而老人正跪在底下的雪地里。“这也是你教出来的。好好看看吧，你连个接班人都带不出来。”老人看着。他一直看到胡须和铠甲冻在了一起。",
+          "黄昏时分，龙来了，不慌不忙，小的在前头。几百年来，这扇门一直是它们的噩梦。一只幼龙落在横檐上，嗅了嗅你的靴子，又试了试你会不会晃。没过多久，它们便像椋鸟似的在墙头站成了一排，风每把你吹得转上一圈，整排便叽叽喳喳叫成一片。最大的那一头俯下身来，颇为温柔地朝你的面甲呵着寒气，呵到霜花盖住一切，再也看不出那里有一张脸。",
+          "当天夜里，埃斯蒂尼安向风中的声音索要更多的力量，如愿以偿。他已经没有一个朋友能告诉他，那要付出什么代价。伊修加德的人们还在为苍天之龙骑士点燃蜡烛，一个拿着他的长枪、却长着另一双眼睛的东西，已经朝皇都俯冲而下。"
+        ],
+        "title": "送给师父的礼物",
+        "reason": "埃斯蒂尼安把你钉在要塞大门上，好让师父看个清楚"
+      }
+    }
+  },
+  {
+    "battles": [78],
+    "note": "Requiem for the Fallen (bard quest) - Ixali sabreur, lostwing and watchwolves in Coerthas",
+    "text": {
+      "en": {
+        "background": [
+          "This is where it happened. West of the Observatorium, in the snow of the Coerthas highlands, a company of the Gods' Quiver once waited for its best archer to return to his post. Jehantel returned too late. He has sung about it ever since, in the third person, and has not drawn a bow in all that time.",
+          "He has asked one last thing of you: to come with him, and to lay lilies on the spot. You have pushed the stems into the snow, because the ground is frozen too hard to take them. Jehantel has taken off his hat. He is just about to begin the requiem that he has owed his comrades for half a lifetime when the first note is answered from the ridge, by wolves. The Ixal hold this valley today as they did then. A sabreur comes down the slope with two watchwolves, and at his side a lostwing, who has nothing left to lose and wants you to know it. Once again someone is counting on Jehantel, and once again the enemy is coming. His hands are shaking. “You must not fall,” he says to you. It sounds like an order."
+        ],
+        "defeat": [
+          "You fall. It is not even a great stroke that does it, only a wolf in the hollow of your knee and the lostwing with his full weight on top. Jehantel sees it and has the arrow on the string. He sees a face in the snow, and it has twenty faces, and he knows each of them by name. The bow slips from his hand. “No,” he says, quite politely, as one declines something, and sits down among the lilies.",
+          "The Ixal have work to do and a heavy load to move. They have been dragging stolen firewood over the pass since morning and have broken a sledge. You are about as long as a sledge. They turn you on your back, tie the firewood on top of you, put a strap around your ankles and harness the wolves. It goes very well. Your armor runs beautifully on the crust of the snow; the sabreur himself sits down on the load, crosses his legs, and cracks his whip. At the steep places the lostwing climbs on behind and whoops.",
+          "Four times you go over the pass and back. From the Observatorium the scholars follow it through their great telescope, since there is nothing to be seen of the stars. One of them reports a sledge with a face. After the fourth run the runners are worn out. They leave you at the wayside, where others of your kind already lie, and scatter ash on you, so that you shall at least be good against the ice.",
+          "The old man is found in spring, when the snow goes. The lilies in his hands are still white. There was no requiem. In Gridania they have stopped teaching the ballads, because all of them, people say, end the same way."
+        ],
+        "title": "A Good Run for a Sledge",
+        "reason": "The Ixal loaded you with firewood and had wolves pull you over the pass"
+      },
+      "ja": {
+        "background": [
+          "ここで、それは起きた。アドネール占星台の西、クルザス中央高地の雪の中で、神勇隊の一隊が、持ち場を離れた随一の弓兵の帰りを待っていた。ジェアンテルは戻ってきた。遅すぎた。以来、彼はそれを他人の話として歌い続け、その間、一度も弓を引いていない。",
+          "最後の頼みがある、と彼はあなたに言った。一緒に来て、あの場所に百合を手向けてほしい、と。地面は凍りついて茎を受けつけないので、あなたは雪に花を挿した。ジェアンテルは帽子を脱いだ。半生の間、仲間に借りたままだった鎮魂の歌を、いま歌い出そうとする。その最初の一音に、尾根から返事があった。狼だ。あの頃と同じく、この谷にはイクサル族がいる。サーベラーが二頭の狼を連れて斜面を下り、その脇にはロストウィング。失うもののない男で、それを相手に知らせたくてたまらないらしい。再び、彼を頼みにする者がいて、再び、敵が来る。老人の手が震えている。「倒れてはならんぞ」と彼は言った。命令のように聞こえた。"
+        ],
+        "defeat": [
+          "あなたは倒れた。大した一撃でさえない。膝の裏に狼が一頭、その上からロストウィングが全体重で乗ってきただけだ。ジェアンテルには見えていた。矢はもう番えてある。だが雪に沈んだひとつの顔が、彼には二十の顔に見えた。どの名も忘れたことがない。弓が手から滑り落ちる。「いや」と、勧められたものを断るように丁寧に言い、彼は百合の間に座り込んだ。",
+          "イクサルたちには仕事があり、荷は重かった。朝から盗んだ薪を峠越しに運んでいたのだが、そりが一台壊れてしまったのだ。あなたは、ちょうどそりくらいの長さである。仰向けにして薪を積み、足首に革紐を回し、狼を繋いだ。具合はすこぶるよかった。鎧は固く締まった雪の上を見事に滑る。サーベラーは自ら荷の上に座り、脚を組み、鞭を鳴らした。急な下りではロストウィングが後ろに飛び乗り、歓声を上げた。",
+          "峠を四往復した。星の見えない晩だったので、占星台の学者たちは大望遠鏡でその一部始終を追った。顔のついたそりが通る、とひとりが報告している。四往復目で底がすり減った。道端には、同じように使い終わったものがすでに何台か並んでいる。あなたもそこに降ろされ、上から灰を撒かれた。せめて滑り止めにはなるだろう、と。",
+          "老人は春になって、雪解けとともに見つかった。手の中の百合はまだ白かった。鎮魂の歌は歌われないままだ。グリダニアでは、もう詩歌を教えない。どれも終わりが同じだから、と人は言う。"
+        ],
+        "title": "よく滑るそり",
+        "reason": "イクサル族に薪を積まれ、狼に引かれて峠を四往復した"
+      },
+      "de": {
+        "background": [
+          "Hier ist es geschehen. Westlich des Observatoriums, im Schnee des Hochlands von Coerthas, wartete einst eine Truppe aus Nophicas Schar darauf, dass ihr bester Schütze auf seinen Posten zurückkehrt. Jehantel kehrte zu spät zurück. Seither singt er davon, in der dritten Person, und in all der Zeit hat er keinen Bogen mehr gespannt.",
+          "Um ein Letztes hat er dich gebeten: mit ihm zu kommen und an dieser Stelle Lilien niederzulegen. Du hast die Stiele in den Schnee gesteckt, weil der Boden zu hart gefroren ist. Jehantel hat den Hut abgenommen. Gerade will er das Requiem anstimmen, das er seinen Kameraden ein halbes Leben lang schuldet, da antwortet auf den ersten Ton der Bergkamm, mit Wolfsgeheul. Die Ixal halten dieses Tal heute wie damals. Ein Säbelfechter kommt mit zwei Wachwölfen den Hang herab, neben ihm eine Stutzschwinge, die nichts zu verlieren hat und Wert darauf legt, dass man es merkt. Wieder steht jemand vor Jehantel, der auf ihn zählt, und wieder kommt der Feind. Seine Hände zittern. „Du darfst nicht fallen“, sagt er zu dir. Es klingt wie ein Befehl."
+        ],
+        "defeat": [
+          "Du fällst. Es braucht dafür nicht einmal einen großen Hieb, nur einen Wolf in der Kniekehle und die Stutzschwinge mit vollem Gewicht obendrauf. Jehantel sieht es, der Pfeil liegt auf der Sehne. Er sieht ein Gesicht im Schnee, und es sind zwanzig Gesichter, und jedes kennt er beim Namen. Der Bogen gleitet ihm aus der Hand. „Nein“, sagt er, ganz höflich, wie man etwas ablehnt, und setzt sich zwischen die Lilien.",
+          "Die Ixal haben zu tun und eine schwere Last zu bewegen. Seit dem Morgen schleppen sie gestohlenes Brennholz über den Pass, und ein Schlitten ist ihnen zerbrochen. Du bist ungefähr so lang wie ein Schlitten. Sie drehen dich auf den Rücken, binden das Holz auf dich, legen dir einen Riemen um die Knöchel und spannen die Wölfe davor. Es geht ausgezeichnet. Auf dem Harsch gleitet deine Rüstung wunderbar. Der Säbelfechter setzt sich persönlich auf die Ladung, schlägt die Beine übereinander und knallt mit der Peitsche. An den steilen Stellen springt die Stutzschwinge hinten auf und juchzt.",
+          "Viermal geht es über den Pass und zurück. Im Observatorium verfolgt man es durch das große Fernrohr, da von den Sternen nichts zu sehen ist. Einer der Gelehrten vermerkt einen Schlitten mit Gesicht. Nach der vierten Fahrt sind die Kufen durch. Sie lassen dich am Wegrand, wo schon andere deinesgleichen liegen, und streuen Asche über dich, damit du wenigstens noch gegen die Glätte taugst.",
+          "Den Alten findet man im Frühling, als der Schnee geht. Die Lilien in seinen Händen sind noch weiß. Ein Requiem hat es nicht gegeben. In Gridania lehrt man die Balladen nicht mehr, denn sie enden, sagen die Leute, alle gleich."
+        ],
+        "title": "Ein guter Schlitten",
+        "reason": "Die Ixal luden dir Brennholz auf und ließen dich von Wölfen ziehen"
+      },
+      "fr": {
+        "background": [
+          "C'est ici que cela s'est passé. À l'ouest de l'Observatoire, dans la neige des hautes terres du Coerthas, une troupe des flèches divines attendit jadis que son meilleur archer regagne son poste. Jehantel est revenu trop tard. Depuis, il le raconte en chanson, à la troisième personne, et de tout ce temps il n'a plus bandé un arc.",
+          "Il vous a demandé une dernière chose : venir avec lui et déposer des lys à cet endroit. Vous avez planté les tiges dans la neige, car le sol gelé n'en voulait pas. Jehantel a ôté son chapeau. Il va entonner le requiem qu'il doit à ses camarades depuis une demi-vie, quand à la première note la crête répond, par des hurlements de loups. Les Ixali tiennent cette vallée aujourd'hui comme hier. Un sabreur dévale la pente avec deux loups de garde et, à son côté, un aile-perdue, qui n'a plus rien à perdre et tient à ce qu'on le sache. De nouveau, quelqu'un compte sur Jehantel, et de nouveau, l'ennemi arrive. Ses mains tremblent. « Vous ne devez pas tomber », dit-il. On croirait un ordre."
+        ],
+        "defeat": [
+          "Vous tombez. Il n'y faut même pas un grand coup, juste un loup au creux du genou et l'aile-perdue de tout son poids par-dessus. Jehantel le voit, la flèche est sur la corde. Il voit un visage dans la neige, et ce visage en est vingt, et il connaît le nom de chacun. L'arc lui glisse des doigts. « Non », dit-il très poliment, comme on refuse une offre, et il s'assoit parmi les lys.",
+          "Les Ixali ont du travail et une lourde charge à déplacer. Depuis le matin, ils traînent du bois volé par-dessus le col, et l'un de leurs traîneaux s'est brisé. Vous avez à peu près la longueur d'un traîneau. Ils vous retournent sur le dos, vous chargent de bûches, vous passent une sangle aux chevilles et attellent les loups. Cela marche à merveille. Sur la neige durcie, votre armure glisse admirablement. Le sabreur en personne s'installe sur le chargement, croise les jambes et fait claquer son fouet. Dans les pentes, l'aile-perdue saute à l'arrière en poussant des cris de joie.",
+          "Vous faites le col quatre fois, aller et retour. Comme on ne voit rien des étoiles, les savants de l'Observatoire suivent l'affaire à la grande lunette. L'un d'eux consigne un traîneau pourvu d'un visage. Au quatrième voyage, les patins sont usés. On vous laisse au bord du chemin, où gisent déjà d'autres traîneaux hors d'usage, et l'on vous couvre de cendre, pour que vous serviez au moins contre le verglas.",
+          "On retrouve le vieil homme au printemps, à la fonte. Dans ses mains, les lys sont encore blancs. Il n'y a pas eu de requiem. À Gridania, on n'enseigne plus les ballades, car, dit-on, elles finissent toutes de la même façon."
+        ],
+        "title": "Un fameux traîneau",
+        "reason": "Les Ixali vous chargent de bûches et vous font tirer par des loups"
+      },
+      "zh": {
+        "background": [
+          "事情就发生在这里。占星台以西，库尔札斯高地的雪原上，神勇队的一支部队曾经在此等候他们最出色的弓箭手归队。让泰尔回来了，回来得太迟。从那以后，他一直用第三人称唱着这件事，而这些年里，他再也没有拉开过弓。",
+          "他求你最后一件事：陪他走一趟，在那个地方献上百合。地面冻得太硬，花茎插不进去，你便把花插在雪里。让泰尔摘下帽子。那首安魂曲他欠了战友们半辈子，如今正要开口，才唱出第一个音，山脊上便有了回应，是狼。当年占着这片山谷的是鸟人族，今天依然是。一名击杀剑士带着两头黑狼冲下山坡，身旁跟着一个折翼勇士，此人已经没有什么可失去的，还很想让你知道这一点。又一次，有人指望着让泰尔；又一次，敌人来了。他的手在发抖。“你不能倒下。”他对你说，听着像是一道命令。"
+        ],
+        "defeat": [
+          "你倒下了。甚至用不着什么厉害的招数，一头狼咬住膝弯，折翼勇士再把全身重量压上来，就够了。让泰尔看见了，箭已经搭在弦上。他看见雪里有一张脸，可那张脸又是二十张脸，每一张他都叫得出名字。弓从他手里滑了下去。“不了。”他说，客客气气的，像在谢绝什么东西，然后在百合中间坐了下来。",
+          "鸟人们还有活儿要干，货又沉得很。从早上起，他们就在往山口那边运偷来的柴火，结果坏了一架雪橇。而你的长短，跟一架雪橇差不多。他们把你翻成仰面朝天，柴火捆在你身上，脚踝套上皮带，再把狼拴在前头。效果好极了。你的铠甲在硬邦邦的雪壳上滑得十分顺畅，剑士亲自坐上柴堆，跷起腿，甩响了鞭子。遇上陡坡，折翼勇士就跳到后面站着，一路欢呼。",
+          "你翻过山口，来回一共四趟。那天夜里看不见星星，占星台的学者们索性拿大望远镜全程观看，有一位还记录道：发现一架长着脸的雪橇。跑到第四趟，底板磨穿了。他们把你丢在路旁，那儿已经躺着好几架报废的雪橇，又往你身上撒了些炉灰，好歹还能给后来的人防防滑。",
+          "老人是开春雪化时才被发现的，手里的百合依然洁白。安魂曲终究没有唱成。格里达尼亚不再教人唱诗歌了，大家都说，反正每一首的结局都一样。"
+        ],
+        "title": "滑得很顺的雪橇",
+        "reason": "鸟人族把柴火捆在你身上，让狼拉着你翻了四趟山口"
+      }
+    }
+  },
+  {
+    "battles": [76],
+    "note": "Heart of the Forest (white mage quest) - treants and megalocrab at the Guardian Tree",
+    "text": {
+      "en": {
+        "background": [
+          "None of you was ready, and all three of you knew it. The vestments were not finished, the enchantment was missing, and A-Ruhn-Senna had for once refrained from saying that everything would be fine. But the great one who dwells in the Guardian Tree is no longer grumbling. It is raging, and if the Quieting is not performed today, there will be no Gridania tomorrow in which to prepare it any better.",
+          "So you stand in Everschade with the two young Seedseers, in a triangle around a trunk as wide as a church. The rite allows no pause and no step aside. Raya-O-Senna begins with the first words. The answer is a groan that passes through all the roots of the wood at once. Two trees at the edge of the clearing pull their feet out of the ground. Something with claws and a whole boulder for a back shoves itself out of the undergrowth. Nobody can reason with them. One can only hold them off until the last word has been spoken, and the last word is still very far away."
+        ],
+        "defeat": [
+          "A branch takes you in mid-sentence. It sweeps you out of the triangle, and the rite breaks like a thread. The first treant catches you, the second wants you as well, and for some time you hang between them and are pulled this way and that, with a creaking as of ships in a storm. Then they agree on something that trees consider a punishment, or perhaps a mercy. They plant you.",
+          "They do it properly. One digs a hole with its root, the other sets you in, feet first, presses the soil down around your chest, and bends your arms until they point upward. Rain falls on you. The megalocrab inspects the new growth, finds that it gives shade, and scrapes itself a hollow at your side. The next morning a thrush settles on your hand. They keep turning you a little toward the sun, and one must say that they are patient gardeners. You do not come up.",
+          "Raya and A-Ruhn carry the rite on with two voices until A-Ruhn's fails him. For the first time in his life he asks somebody for help. He asks you. You stand there with moss on your shoulders and a crab asleep against your back, and say nothing, and he understands now that there are trees one can speak to for a hundred years.",
+          "At midnight the great one turns over in its sleep, and Gridania is gone by daybreak. Where the amphitheater stood there are beeches. The refugees who pass Everschade on their way south see a clearing with a gnarled little stump that has almost something like a face, and tell their children not to touch it."
+        ],
+        "title": "It Did Not Take Root",
+        "reason": "The treants planted you like a sapling, and you failed at that as well"
+      },
+      "ja": {
+        "background": [
+          "準備は足りていなかった。三人とも分かっていた。装束は仕上がらず、込めるはずの力も欠けたまま。ア・ルン・センナでさえ、今度ばかりは心配ないとは言わなかった。だが長老の木に宿る大精霊は、もう唸っているのではない。荒れ狂っている。今日、鎮めの儀式をやらなければ、明日には、準備をやり直すためのグリダニアがなくなっているのだ。",
+          "だからあなたは、幼さの残る角尊ふたりと、エバーシェイドに立っている。聖堂ほどもある幹を囲む、三角形の一角である。儀式に中断は許されず、持ち場を離れることも許されない。ラヤ・オ・センナが最初の言葉を唱えた。返ってきたのは、森じゅうの根を一度に伝わる呻きだった。空き地の縁で、二本の木が地面から足を引き抜く。大岩を丸ごと背負った何かが、鋏を鳴らして下草を押し分けてきた。話の通じる相手ではない。最後の一語が唱えられるまで、食い止めるしかない。その最後の一語は、まだ遥か先だ。"
+        ],
+        "defeat": [
+          "唱えている途中で、枝に薙がれた。三角形から弾き出され、儀式は糸のようにぷつりと切れる。一本目のトレントがあなたを受け止め、二本目も欲しがったので、しばらくは嵐の船のような軋みの中、あちらへこちらへ引っ張られた。やがて両者は折り合いをつける。木にとって、それは罰なのか、それとも慈悲なのか。あなたを、植えることにしたのだ。",
+          "仕事は丁寧だった。一本が根で穴を掘り、もう一本が足から据え、胸のまわりの土を押し固め、両腕を曲げて上へ向ける。雨が降りかかった。メガロクラブが新しい植木を検分し、日陰ができることを認めて、傍らに窪みを掘って眠った。翌朝、手の上に小鳥が止まる。トレントたちはときどき、あなたを少しずつ日の射すほうへ回してやった。気の長い、よい庭師だったと言うべきだろう。芽は出なかった。",
+          "ラヤとア・ルンは、ふたりの声だけで儀式を続けた。先にア・ルンの声が尽きた。生まれて初めて、彼は人に助けを求めた。あなたにである。肩に苔を載せ、背中で蟹を眠らせたあなたは、何も言わずに立っていた。百年話しかけても返事をしない木というものがあるのだと、彼はそのとき知った。",
+          "真夜中、大精霊は眠ったまま寝返りを打つ。夜明けには、グリダニアはなかった。野外音楽堂のあったところには、ブナの林ができている。南へ逃れる人々は、エバーシェイドを通りかかって、顔のように見えなくもない節くれだった切り株に気づく。そして子供に、触ってはいけないよと言った。"
+        ],
+        "title": "根づかぬ苗木",
+        "reason": "トレントに苗木として植えられたが、ついに芽は出なかった"
+      },
+      "de": {
+        "background": [
+          "Ihr wart nicht bereit, und ihr wusstet es alle drei. Die Gewänder waren nicht fertig, die Weihe fehlte, und selbst A-Ruhn-Senna verzichtete ausnahmsweise auf die Bemerkung, es werde schon gehen. Aber der große Elementar im Wächterbaum grollt nicht mehr. Er tobt, und wenn der Besänftigungsritus nicht heute vollzogen wird, gibt es morgen kein Gridania mehr, in dem man ihn besser vorbereiten könnte.",
+          "So stehst du mit den beiden jungen Saatsehern in Immerschatten, im Dreieck um einen Stamm, der breit ist wie eine Kirche. Der Ritus duldet keine Pause und keinen Schritt zur Seite. Raya-O-Senna spricht die ersten Worte. Die Antwort ist ein Grollen, das durch alle Wurzeln des Waldes zugleich läuft. Am Rand der Lichtung ziehen zwei Bäume die Füße aus der Erde. Etwas mit Scheren und einem ganzen Felsblock auf dem Rücken schiebt sich aus dem Unterholz. Reden kann man mit ihnen nicht. Man kann sie nur aufhalten, bis das letzte Wort gesprochen ist, und bis dahin ist es noch sehr weit."
+        ],
+        "defeat": [
+          "Ein Ast erwischt dich mitten im Satz. Er fegt dich aus dem Dreieck, und der Ritus reißt wie ein Faden. Der erste Baumschrat fängt dich auf, der zweite will dich auch, und eine ganze Weile wirst du zwischen ihnen hin- und hergezerrt, dass es knarrt wie Schiffe im Sturm. Dann einigen sie sich auf etwas, das unter Bäumen als Strafe gilt oder vielleicht als Gnade. Sie pflanzen dich ein.",
+          "Sie machen es ordentlich. Der eine gräbt mit der Wurzel ein Loch, der andere setzt dich hinein, Füße voran, drückt rings um deine Brust die Erde fest und biegt dir die Arme nach oben. Es regnet auf dich. Die Megalokrabbe begutachtet den Neuwuchs, stellt fest, dass er Schatten spendet, und scharrt sich daneben eine Mulde. Am nächsten Morgen sitzt eine Drossel auf deiner Hand. Ab und zu drehen sie dich ein wenig zur Sonne, und man muss sagen: Es sind geduldige Gärtner. Du gehst nicht auf.",
+          "Raya und A-Ruhn führen den Ritus zu zweit weiter, bis A-Ruhn die Stimme versagt. Zum ersten Mal in seinem Leben bittet er jemanden um Hilfe. Er bittet dich. Du stehst da, Moos auf den Schultern, eine schlafende Krabbe im Rücken, und schweigst, und er begreift, dass es Bäume gibt, auf die man hundert Jahre lang einreden kann.",
+          "Um Mitternacht dreht sich der große Elementar im Schlaf um, und bei Tagesanbruch gibt es Gridania nicht mehr. Wo das Freilichttheater stand, stehen Buchen. Flüchtlinge, die auf dem Weg nach Süden an Immerschatten vorbeikommen, sehen auf der Lichtung einen knorrigen kleinen Stumpf, der beinahe ein Gesicht hat, und sagen ihren Kindern, sie sollen ihn nicht anfassen."
+        ],
+        "title": "Nicht angewachsen",
+        "reason": "Die Baumschrate pflanzten dich ein, und nicht einmal das gelang"
+      },
+      "fr": {
+        "background": [
+          "Rien n'était prêt, et tous trois, vous le saviez. Les vêtements n'étaient pas achevés, la bénédiction manquait, et même A-Ruhn-Senna, pour une fois, s'était abstenu de dire que tout irait bien. Mais le grand élémentaire de l'Arbre gardien ne gronde plus. Il se déchaîne, et si le rite de lénification n'a pas lieu aujourd'hui, il n'y aura plus demain de Gridania où mieux le préparer.",
+          "Vous voici donc au Breuil de l'Ombre éternelle avec les deux jeunes Oracles, en triangle autour d'un tronc large comme une église. Le rite ne tolère ni pause ni pas de côté. Raya-O-Senna prononce les premiers mots. En réponse, un grondement parcourt d'un coup toutes les racines de la forêt. Au bord de la clairière, deux arbres tirent leurs pieds de la terre. Une chose à pinces, un rocher entier sur le dos, s'extrait des fourrés. On ne raisonne pas ces créatures. On ne peut que les tenir à distance jusqu'au dernier mot, et le dernier mot est encore très loin."
+        ],
+        "defeat": [
+          "Une branche vous fauche au milieu d'une phrase. Elle vous balaie hors du triangle, et le rite casse comme un fil. Le premier tréant vous rattrape, le deuxième vous veut aussi, et un bon moment, ils vous tirent chacun de leur côté avec des craquements de navires dans la tempête. Puis ils s'accordent sur ce qui passe, chez les arbres, pour un châtiment, ou peut-être pour une grâce. Ils vous plantent.",
+          "C'est du travail soigné. L'un creuse un trou avec sa racine, l'autre vous y installe les pieds devant, tasse la terre autour de votre poitrine et recourbe vos bras vers le haut. La pluie vous arrose. Le mégalocrabe inspecte la jeune pousse, constate qu'elle donne de l'ombre et se creuse un lit à côté. Le lendemain matin, une grive se pose sur votre main. De temps en temps, ils vous tournent un peu vers le soleil, et il faut reconnaître que ce sont des jardiniers patients. Vous ne prenez pas.",
+          "Raya et A-Ruhn poursuivent le rite à deux voix, jusqu'à ce que celle d'A-Ruhn le trahisse. Pour la première fois de sa vie, il appelle quelqu'un à l'aide. C'est vous qu'il appelle. Vous restez là, de la mousse sur les épaules, un crabe endormi contre le dos, sans un mot, et il comprend qu'il existe des arbres auxquels on peut parler cent ans.",
+          "À minuit, le grand élémentaire se retourne dans son sommeil, et à l'aube, Gridania n'est plus. Des hêtres se dressent à la place de l'amphithéâtre. Les réfugiés qui passent par le breuil en fuyant vers le sud remarquent, dans la clairière, une petite souche noueuse qui a presque un visage, et disent à leurs enfants de ne pas y toucher."
+        ],
+        "title": "La pousse n'a pas pris",
+        "reason": "Les tréants vous plantent comme un arbrisseau, et même cela échoue"
+      },
+      "zh": {
+        "background": [
+          "你们还没有准备好，三个人心里都明白。装束没有完工，该注入的力量也还缺着，就连阿·卢恩·神纳这回也破例没说“不会有事的”。可是，长老树里的大元灵已经不是在发牢骚，而是在狂怒了。镇抚的仪式今天要是不办，明天就不会再有一个格里达尼亚，好让你们从容准备。",
+          "于是你和两位年轻的角尊站在常影区，围着那棵粗如教堂的大树，各占三角形的一角。仪式不许中断，也不许离开自己的位置。拉雅·奥·神纳念出了开头几个字。回答她的是一声低吼，一下子传遍了整座森林的根。空地边上，有两棵树把脚从土里拔了出来。一只挥着大螯、背上驮着整块巨岩的东西拨开灌木，挤了进来。跟它们是讲不通道理的，只能拦住它们，拦到最后一个字念完为止，而最后一个字，还远得很。"
+        ],
+        "defeat": [
+          "你的话才念到一半，就被一根树枝扫中了。你飞出了三角形，仪式也像线一样断了。头一棵树精接住了你，第二棵也想要，于是好一阵子，你被它们扯过来拽过去，四下嘎吱作响，像暴风雨里的船。后来它们谈妥了，决定的那件事，在树的眼里是惩罚，又或许是恩典：它们要把你种下去。",
+          "活儿干得很细致。一棵用树根刨坑，另一棵把你脚朝下放进去，把胸口周围的土压实，再把你的双臂弯成朝上的样子。雨水浇在你身上。巨型陆蟹过来验看了这株新苗，发现还能遮阴，便在旁边刨了个窝。第二天早上，一只画眉停在了你手上。它们还时不时把你朝太阳那边转一转，平心而论，真是一对有耐心的园丁。你没有发芽。",
+          "拉雅和阿·卢恩靠两个人的声音把仪式撑了下去，一直撑到阿·卢恩再也发不出声。他这辈子头一回开口向人求助，求的是你。你站在那里，肩上长着苔藓，背后靠着一只熟睡的螃蟹，一言不发。他这才懂得，世上有的树，你对它说上一百年的话也是没用的。",
+          "半夜里，大元灵在睡梦中翻了个身。天亮时，格里达尼亚已经不在了。露天音乐堂的位置上长着一片山毛榉。往南逃难的人们路过常影区，看见空地上有个疙疙瘩瘩的小树桩，瞧着竟有几分像人脸，便叮嘱自家孩子，别去碰它。"
+        ],
+        "title": "没能成活的树苗",
+        "reason": "树精们把你当树苗种进了地里，可惜连这你也没能做好"
+      }
+    }
+  },
+  {
+    "battles": [74],
+    "note": "Always Bet on Black (black mage quest) - Barbatos at Nald's Reflection",
+    "text": {
+      "en": {
+        "background": [
+          "The prophet Ququruka, whose words brought you together with Kazagg Chah, Dozol Meloc, and Da Za, has turned out to be no prophet. Lalai has found his name in the old files of Ul'dah: a criminal, condemned a hundred years ago for attempting to open a gate to the void. While you were gathering the relics for him, he was counting the days. Now he is out of his cell, and he has gone to finish it.",
+          "You have come after him to Nald's Reflection in southern Thanalan, where the air above the altar already hangs open like a torn curtain. The little old man stands in front of it with his staff raised. He does not flee. He only looks at you for a long time and tells you to show how far your power has come. Then he steps aside, and Barbatos climbs through. It is a thing that has waited behind that curtain for a century, and it has to duck, because the world is too low for it. At your side Kazagg Chah murmurs a prayer. Dozol Meloc says “Squaaawk.” It sounds like the end of something."
+        ],
+        "defeat": [
+          "Barbatos leans on you with a single hand, as one leans on a table, and you go down under it, spell, breath, and all. Dozol Meloc falls in the middle of a sentence. Kazagg Chah holds out a little longer, because he has waited all his life for friends and will not be parted from them so soon. Then it is quiet, and only the tear in the air is still hissing.",
+          "It is closing. That is how Ququruka had arranged it a hundred years ago, and for a moment there is hope. But Barbatos turns around, sees the edges creeping toward each other, and casts about for something of the right thickness. It picks you up by the belt, sizes you up with one eye shut, and jams you into the gap crosswise, head on this side, boots on the other. The gate closes, meets you, gives a kind of cough, and stays open.",
+          "One after another they come. Big ones step over you, small ones scramble across and hold on to your ears, and something with a great many knees apologizes in a language that has been dead for an age. They wipe their feet on you in both directions. A goggle-eyed imp has been posted beside you and says to each arrival: mind the step. “That was not how it was meant to be,” whispers the old man, who has sat down against the wall. “You were to close it. I had waited a hundred years for somebody who could close it.”",
+          "In the week that follows, Forgotten Springs no longer answers, and then Little Ala Mhigo, and then the lamps of Ul'dah go out from the south to the north, street by street. It would be so easy to end it. Somebody would only have to pull you out. But whoever comes near enough to try sees what is standing in line behind you."
+        ],
+        "title": "Mind the Step",
+        "reason": "Barbatos wedged you into the voidgate so that it would not fall shut"
+      },
+      "ja": {
+        "background": [
+          "あなたをカザグ・チャー、ドゾル・メロック、ダ・ザと引き合わせた預言者ククルカは、預言者ではなかった。ラライがウルダハの古い記録からその名を見つけ出したのだ。百年前、ヴォイドの門を開こうとした罪で裁かれた男。あなたが彼のために古の装束を集めている間、彼は日を数えていた。いまや牢は空で、彼は仕上げに向かっている。",
+          "追ってきた先は、南ザナラーンのナルの祠だ。祭壇の上の空気は、もう裂けた幕のように口を開けている。その前に、杖を掲げた小さな老人が立っていた。逃げようともしない。長いことあなたを見つめ、その力がどこまで来たか見せてみよ、と言っただけだ。老人が脇へ退くと、バルバトスが這い出てくる。あの幕の裏で一世紀待っていたものだ。この世は天井が低すぎるらしく、身をかがめている。隣でカザグ・チャーが祈りを呟いた。ドゾル・メロックが「クエエ」と鳴く。何かの終わりのように聞こえた。"
+        ],
+        "defeat": [
+          "机に手をつくように、バルバトスは片手であなたに寄りかかった。それだけで、呪文も息もまとめて潰れた。ドゾル・メロックは、言いかけた言葉の途中で倒れた。カザグ・チャーはもう少しだけ踏みとどまった。一生かかって、ようやくできた友である。そう簡単に別れてやるわけにはいかなかったのだ。やがて静かになり、裂け目だけがしゅうしゅうと鳴っていた。",
+          "裂け目は閉じかけている。百年前から、ククルカがそう仕組んであったのだ。一瞬、望みが見えた。だがバルバトスは振り返り、両側から寄ってくる縁に気づいて、厚みのちょうどいいものを探した。あなたを帯でつまみ上げ、片目をつぶって寸法を見ると、隙間に横向きに押し込む。頭はこちら側、靴は向こう側。門は閉まり、あなたにぶつかり、咳のような音を立て、開いたままになった。",
+          "次々にやって来る。大きいものはまたぎ、小さいものはあなたの耳に掴まって乗り越え、膝のやたらに多い何かは、とうに滅びた言葉で詫びを言っていった。行きも帰りも、あなたで足の泥を落としていく。傍らには目の大きなインプがひとり立ち、来る者ごとに、足元にお気をつけくださいと声をかけた。「違う、こうなるはずでは」。壁際に座り込んだ老人が呟く。「閉じてほしかったのだ。閉じられる者を、百年、待ったのだ」",
+          "その週のうちに、忘れられたオアシスから返事が来なくなり、リトルアラミゴが続き、やがてウルダハの灯りが、南から北へ、通りひとつずつ消えていった。終わらせるのは簡単なはずだ。あなたを引き抜けばいい。だが、手の届くところまで来た者には見えてしまう。あなたの向こうに、どんな列が並んでいるのかが。"
+        ],
+        "title": "足元にご注意",
+        "reason": "門が閉まらぬよう、バルバトスに挟み木として押し込まれた"
+      },
+      "de": {
+        "background": [
+          "Der Prophet Ququruka, dessen Worte dich mit Kazagg Chah, Dozol Meloc und Da Za zusammengebracht haben, ist gar kein Prophet. Lalai hat seinen Namen in den alten Akten von Ul'dah gefunden: ein Verbrecher, vor hundert Jahren verurteilt, weil er eine Pforte zum Nichts öffnen wollte. Während du für ihn die Relikte gesammelt hast, hat er die Tage gezählt. Jetzt ist die Zelle leer, und er ist unterwegs, um es zu Ende zu bringen.",
+          "Du bist ihm nach Nalds Besinnung im südlichen Thanalan gefolgt, wo die Luft über dem Altar schon offen hängt wie ein zerrissener Vorhang. Davor steht der kleine alte Mann mit erhobenem Stab. Er flieht nicht. Er sieht dich nur lange an und fordert dich auf zu zeigen, wie weit deine Kräfte gediehen sind. Dann tritt er beiseite, und Barbatos steigt hindurch. Ein Jahrhundert lang hat er hinter diesem Vorhang gewartet, und er muss sich bücken, weil ihm die Welt zu niedrig ist. Neben dir murmelt Kazagg Chah ein Gebet. Dozol Meloc sagt: „Kraaah.“ Es klingt nach dem Ende von etwas."
+        ],
+        "defeat": [
+          "Barbatos stützt sich mit einer Hand auf dich, wie man sich auf einen Tisch stützt, und du gehst darunter zu Boden mitsamt Zauber und Atem. Dozol Meloc fällt mitten im Satz. Kazagg Chah hält noch ein wenig länger stand, denn er hat sein Leben lang auf Freunde gewartet und will sich nicht so schnell von ihnen trennen. Dann ist es still, nur der Riss in der Luft zischt noch.",
+          "Er schließt sich. So hatte Ququruka es vor hundert Jahren eingerichtet, und für einen Moment gibt es Hoffnung. Doch Barbatos dreht sich um, sieht die Ränder aufeinander zukriechen und sucht nach etwas in passender Stärke. Er hebt dich am Gürtel auf, nimmt mit einem zugekniffenen Auge Maß und klemmt dich quer in den Spalt, den Kopf auf dieser Seite, die Stiefel auf der anderen. Die Pforte geht zu, stößt gegen dich, hustet gewissermaßen und bleibt offen.",
+          "Einer nach dem anderen kommen sie. Große steigen über dich weg, kleine klettern hinüber und halten sich an deinen Ohren fest, und etwas mit sehr vielen Knien entschuldigt sich in einer Sprache, die seit Äonen tot ist. In beide Richtungen treten sie sich die Füße an dir ab. Ein glotzäugiger Imp steht daneben und sagt zu jedem Ankömmling: Vorsicht, Stufe. „So war es nicht gedacht“, flüstert der Alte, der sich an die Wand gesetzt hat. „Du solltest sie schließen. Hundert Jahre habe ich auf jemanden gewartet, der sie schließen kann.“",
+          "In der Woche darauf antwortet die Vergessene Oase nicht mehr, dann Klein-Ala Mhigo, und dann erlöschen in Ul'dah die Lampen, von Süd nach Nord, Straße um Straße. Es wäre so leicht, dem ein Ende zu machen. Jemand müsste dich bloß herausziehen. Doch wer nahe genug herankommt, um es zu versuchen, der sieht, was hinter dir noch alles ansteht."
+        ],
+        "title": "Vorsicht, Stufe",
+        "reason": "Barbatos klemmte dich in die Pforte, damit sie nicht zufällt"
+      },
+      "fr": {
+        "background": [
+          "Le prophète Ququruka, dont les paroles vous ont réunis, Kazagg Chah, Dozol Meloc, Da Za et vous, n'est pas prophète du tout. Lalai a retrouvé son nom dans de vieux dossiers d'Ul'dah : un criminel, condamné il y a cent ans pour avoir voulu ouvrir une porte du néant. Pendant que vous rassembliez les reliques pour lui, il comptait les jours. Sa cellule est vide à présent, et il est parti achever son œuvre.",
+          "Vous l'avez suivi jusqu'à la Thébaïde de Nald, dans le Thanalan méridional, où l'air, au-dessus de l'autel, pend déjà comme un rideau déchiré. Le petit vieillard se tient devant, le bâton levé. Il ne fuit pas. Il vous regarde longuement et vous demande de montrer jusqu'où est allé votre pouvoir. Puis il s'écarte, et Barbatos enjambe l'ouverture. Voilà un siècle qu'il attendait derrière ce rideau, et il doit se baisser, car le monde est trop bas pour lui. À vos côtés, Kazagg Chah murmure une prière. Dozol Meloc dit « Squaaak ». On croirait entendre la fin de quelque chose."
+        ],
+        "defeat": [
+          "Barbatos s'appuie sur vous d'une seule main, comme on s'appuie sur une table, et tout s'écrase dessous, le sort, le souffle et vous. Dozol Meloc tombe au milieu d'une phrase. Kazagg Chah tient un peu plus longtemps, car il a attendu des amis toute sa vie et refuse de les quitter si vite. Puis tout se tait, et seule la déchirure siffle encore dans l'air.",
+          "Elle se referme. Ququruka l'avait réglée ainsi il y a cent ans, et pendant un instant, il y a de l'espoir. Mais Barbatos se retourne, voit les bords ramper l'un vers l'autre et cherche un objet de la bonne épaisseur. Il vous ramasse par la ceinture, vous jauge en fermant un œil et vous coince en travers de la fente, la tête de ce côté-ci, les bottes de l'autre. La porte se ferme, bute sur vous, tousse, si l'on peut dire, et reste ouverte.",
+          "Ils arrivent les uns après les autres. Les grands vous enjambent, les petits vous escaladent en s'accrochant à vos oreilles, et une chose pleine de genoux présente ses excuses dans une langue morte depuis des éons. On s'essuie les pieds sur vous dans les deux sens. Un imp aux yeux ronds, posté là, dit à chaque nouveau venu : attention à la marche. « Ce n'était pas prévu ainsi, souffle le vieillard, assis contre le mur. Vous deviez la fermer. J'ai attendu cent ans quelqu'un qui puisse la fermer. »",
+          "Dans la semaine, l'Oasis oubliée ne répond plus, puis c'est la Petite Ala Mhigo, puis les lampes d'Ul'dah s'éteignent du sud au nord, rue après rue. Il serait si simple d'y mettre fin. Il suffirait que quelqu'un vous retire de là. Mais quiconque s'approche assez pour essayer découvre ce qui fait encore la queue derrière vous."
+        ],
+        "title": "Attention à la marche",
+        "reason": "Barbatos vous coince dans la porte du néant pour qu'elle reste ouverte"
+      },
+      "zh": {
+        "background": [
+          "当初是预言者库库鲁卡的话，让你与卡扎古·春、德佐尔·梅罗克和鞑札走到了一起。可他根本不是什么预言者。菈菈伊在乌尔达哈的旧卷宗里查到了他的名字：一百年前，此人因为企图打开虚无界之门而被定罪。你替他搜集古代装束的时候，他一直在数日子。如今牢房空了，他动身去做完那件没做完的事。",
+          "你追到了南萨纳兰的纳尔神祠，祭坛上方的空气已经像撕破的帷幕一样敞开着。那个矮小的老人站在幕前，高举着法杖。他没有逃，只是久久地望着你，说，让我看看你的力量到了什么地步。接着他让到一旁，巴巴妥司便跨了过来。它在那道帷幕后头等了一个世纪，还得弯着腰，因为这个世界对它来说太矮了。在你身旁，卡扎古·春低声祷告。德佐尔·梅罗克“嘎”地叫了一声，听着像是有什么东西就要到头了。"
+        ],
+        "defeat": [
+          "巴巴妥司像撑桌子一样，单手往你身上一撑，你便连同咒文和呼吸一起被压垮了。德佐尔·梅罗克话说到一半就倒了下去。卡扎古·春多坚持了一会儿，他等朋友等了一辈子，实在不肯这么快就跟他们分开。然后四周安静下来，只剩空中那道裂口还在嘶嘶作响。",
+          "裂口正在合拢。一百年前，库库鲁卡就是这么安排好的，有那么一瞬间，似乎还有希望。可是巴巴妥司回过头，看见两边的边缘正慢慢靠近，便四下寻找一件厚薄合适的东西。它提着腰带把你拎起来，眯起一只眼量了量尺寸，横着塞进了裂缝里，脑袋在这边，靴子在那边。门关了过来，撞在你身上，咳嗽似的响了一声，就这么开着了。",
+          "它们一个接一个地来。大的从你身上跨过去，小的揪着你的耳朵爬过去，有个膝盖多得数不清的家伙还用一种早已灭绝的语言道了声歉。进进出出的，都在你身上蹭一蹭脚底。旁边站着一只瞪圆了眼睛的小魔精，对每一位来客说：请小心门槛。“不该是这样的。”老人靠墙坐着，喃喃自语，“我是要你把它关上啊。能关上它的人，我等了整整一百年。”",
+          "不出一周，遗忘绿洲没了回音，接着是小阿拉米格，再后来，乌尔达哈的灯火从南往北，一条街一条街地灭了。要结束这一切其实非常容易，只要有人把你拔出来就行。可是凡走到够近、伸手能及的地方的人，都会看见，在你后面还排着些什么。"
+        ],
+        "title": "请小心门槛",
+        "reason": "巴巴妥司怕虚无界之门关上，顺手把你塞进去当了门挡"
+      }
+    }
+  },
+  {
+    "battles": [82],
+    "note": "Primal Burdens (summoner quest) - Tristan Nightflicker with Belias-Egi at the Singing Shards",
+    "text": {
+      "en": {
+        "background": [
+          "At Saint Coinach's Find they have covered the dead with survey sheets, since there was nothing else. Researchers, every one of them, people with ink on their fingers. Tristan walked in among them with a smile, asked for an Allagan soul crystal that they had just recovered, and killed them before anyone had finished saying no. One survivor was able to tell Y'mhitra the rest.",
+          "You have followed his trail through the blue spikes of crystal to the Singing Shards. He has been waiting. The voices he serves, whom he calls Paragons, have kept their word, he says: he now commands the Demon King of Devouring Flame, a primal older than any you have ever met. With that he means to exterminate the beast tribes, every one of them, so that no god may ever be summoned again. He counts off on his fingers what he still lacks. It is one finger. “A fraud like you has no use for it anyway,” he says with a glance at the crystal on your belt, and behind him the flames stand up on two legs."
+        ],
+        "defeat": [
+          "Belias does not burn as other fires burn. It burns like an argument that one has lost. Your egi goes out like a match beside it, Y'mhitra's voice breaks off, and then Tristan comes strolling through the embers with his hands behind his back and explains to you what you did wrong. Wrong stance. Wrong tempo. Wrong person. He unfastens your soul crystal himself, breathes on it, and polishes it on your sleeve.",
+          "Now that he has them all, he must write it down. A man with a sacred duty owes posterity some notes. The ground here is nothing but splinters and spikes, and so he rolls you over, sits down cross-legged, and spreads out his book on your back. He writes for hours. The inkwell stands between your shoulder blades, and when he is thinking he drums with the pen on the back of your head. “How do you spell ‘inferior’?” he asks once, and laughs until he coughs. Belias-Egi has to hold the light for him.",
+          "He leaves you there with the blotting paper. On the back of your coat one can read half a chapter in mirror writing, if one wants: on the extermination of the sylphs, with a sketch. That is how the Sons of Saint Coinach find you, and for want of any other copy they cut out that piece of the coat, frame it, and file it. It is the only contribution to scholarship that is recorded under your name.",
+          "The first village to burn is a kobold village, and nobody sends help. The second belongs to the sylphs. When the beast tribes pray louder than ever in their fear, more gods come than there ever were before, and Tristan stands in the middle of it all and cannot understand why it does not stop. The voices tell him that he is doing splendidly."
+        ],
+        "title": "A Writing Desk",
+        "reason": "Tristan took your crystal, then wrote his great work on your back"
+      },
+      "ja": {
+        "background": [
+          "聖コイナク財団の調査地では、死者に測量図が掛けられていた。ほかに布がなかったのだ。誰もが研究者で、指にインクの染みがついた人々だった。トリスタンは笑顔で入ってきて、掘り出されたばかりの魂の結晶を渡せと言い、断りの言葉を誰かが言い終える前に殺した。残りのことは、ただひとりの生き残りがヤ・ミトラに語った。",
+          "足跡をたどり、青い結晶の棘の間を抜けて、あなたは唄う裂谷まで来た。彼は待っていた。彼が「天使様」と呼ぶ声の主たちは約束を守ったのだという。いまや自分は、豪炎で天を焼く魔神を従えている。あなたの会ったどの蛮神よりも古いものだ。この力で獣人を滅ぼす。ひとり残らず。そうすれば、神を喚ぶ者は二度と現れない。足りないものを、彼は指折り数えてみせた。指は一本だった。「紛い物には、どのみち過ぎた品だ」。あなたの帯の結晶をちらりと見て、彼は言う。その背後で、炎が二本の足で立ち上がった。"
+        ],
+        "defeat": [
+          "ベリアスの炎は、ほかの火とは燃え方が違った。言い負かされたときの悔しさのように燃える。あなたのエギは、その隣で付け木のように消えた。ヤ・ミトラの声が途切れる。後ろ手を組んだトリスタンが、熾火の中を散歩するように歩いてきて、あなたの間違いを説いて聞かせた。構えが違う。間合いが違う。そもそも、人選が違う。そして自分の手で結晶を外し、息を吹きかけ、あなたの袖で磨いた。",
+          "すべて揃ったからには、書き残さねばならない。聖なる使命を負う者には、後世への務めというものがある。だがこの谷の地面は、どこも棘と破片ばかりだ。そこで彼はあなたを裏返し、あぐらをかき、背中の上に帳面を広げた。何時間も書いた。墨壺は肩甲骨の間に置き、考えごとをするときは、ペンの尻であなたの後頭部をとんとんと叩く。「『劣等』とは、どう綴るのだったか」と一度だけ訊き、咳き込むまで笑った。ベリアス・エギは、手元を照らす役だった。",
+          "吸い取り紙と一緒に、あなたはそこに置いていかれた。外套の背には半章ぶんの文章が鏡文字で写っていて、読もうと思えば読める。シルフ族の根絶について。図解つきだ。財団の仲間があなたを見つけたとき、ほかに写しがなかったので、外套の背を切り取り、額に入れ、書庫に収めた。あなたの名で記録された、ただひとつの学術的貢献である。",
+          "最初に焼けたのはコボルド族の集落で、助けを送る国はなかった。次はシルフ族だった。怯えた獣人たちは、かつてないほど大きな声で祈る。すると、かつてないほど多くの神が降りてきた。その真ん中に立つトリスタンには、なぜ終わらないのかが分からない。声は、よくやっていると彼を褒めている。"
+        ],
+        "title": "書き物机",
+        "reason": "結晶を奪ったトリスタンに、背中を机にして大論文を書かれた"
+      },
+      "de": {
+        "background": [
+          "Im Sankt Coinach-Forschungslager hat man die Toten mit Vermessungskarten zugedeckt, weil es nichts anderes gab. Es waren Forscher, einer wie der andere, Leute mit Tinte an den Fingern. Tristan kam lächelnd herein, verlangte einen allagischen Seelenkristall, den sie gerade geborgen hatten, und tötete sie, ehe jemand sein Nein zu Ende gesprochen hatte. Den Rest konnte ein Überlebender Y'mhitra erzählen.",
+          "Zwischen blauen Kristallstacheln bist du seiner Spur bis zu den Singenden Scherben gefolgt. Er hat gewartet. Die Stimmen, denen er dient und die er Engel nennt, hätten Wort gehalten, sagt er: Er gebiete nun über den Dämonenkönig der verzehrenden Flamme, einen Primae, der älter ist als alle, denen du je begegnet bist. Damit will er die Stammesvölker auslöschen, jedes einzelne, auf dass nie wieder ein Gott beschworen werde. An den Fingern zählt er ab, was ihm noch fehlt. Es ist ein Finger. „Bei dir ist er ohnehin verschwendet“, sagt er mit einem Blick auf den Kristall an deinem Gürtel, und hinter ihm stellen sich die Flammen auf zwei Beine."
+        ],
+        "defeat": [
+          "Belias brennt nicht wie andere Feuer. Er brennt wie ein Streit, den man verloren hat. Dein Egi verlischt daneben wie ein Streichholz, Y'mhitras Stimme bricht ab, und dann schlendert Tristan durch die Glut, die Hände auf dem Rücken, und erklärt dir, was du falsch gemacht hast. Falsche Haltung. Falsches Tempo. Falsche Person. Den Seelenkristall löst er dir eigenhändig vom Gürtel, haucht ihn an und poliert ihn an deinem Ärmel.",
+          "Jetzt, da er alle beisammenhat, muss er es aufschreiben. Wer eine heilige Pflicht erfüllt, schuldet der Nachwelt ein paar Notizen. Der Boden hier besteht nur aus Splittern und Stacheln, also dreht er dich um, setzt sich im Schneidersitz hin und breitet sein Buch auf deinem Rücken aus. Stundenlang schreibt er. Das Tintenfass steht zwischen deinen Schulterblättern, und wenn er nachdenkt, trommelt er mit der Feder auf deinen Hinterkopf. „Wie schreibt man ‚minderwertig‘?“, fragt er einmal und lacht, bis er husten muss. Belias-Egi hält ihm das Licht.",
+          "Er lässt dich mitsamt dem Löschpapier liegen. Auf deinem Mantelrücken steht in Spiegelschrift ein halbes Kapitel, wer will, kann es lesen: Über die Ausrottung der Sylphen, mit Skizze. So finden dich die Leute der Stiftung, und weil es keine andere Abschrift gibt, schneiden sie das Stück Mantel heraus, rahmen es ein und legen es ab. Es ist der einzige Beitrag zur Wissenschaft, der unter deinem Namen verzeichnet ist.",
+          "Das erste Dorf, das brennt, ist ein Dorf der Kobolde, und niemand schickt Hilfe. Das zweite gehört den Sylphen. In ihrer Angst beten die Stammesvölker lauter denn je, und es kommen mehr Götter, als es je gegeben hat, und mittendrin steht Tristan und begreift nicht, warum es nicht aufhört. Die Stimmen sagen ihm, er mache das ganz wunderbar."
+        ],
+        "title": "Das Schreibpult",
+        "reason": "Tristan nahm deinen Kristall und schrieb sein Hauptwerk auf deinem Rücken"
+      },
+      "fr": {
+        "background": [
+          "À la Trouvaille de Saint-Coinach, on a recouvert les morts de cartes d'arpentage, faute de draps. Des chercheurs, tous autant qu'ils étaient, des gens aux doigts tachés d'encre. Tristan est entré avec un sourire, a réclamé un cristal de l'âme allagois qu'ils venaient d'exhumer, et les a tués avant qu'aucun ait fini de dire non. Un survivant a pu raconter le reste à Y'mhitra.",
+          "Vous avez suivi sa trace entre les aiguilles de cristal bleu, jusqu'aux Pierrechantantes. Il attendait. Les voix qu'il sert et qu'il appelle des anges ont tenu parole, dit-il : il commande désormais au roi démon des flammes dévorantes, un Primordial plus ancien que tous ceux que vous avez rencontrés. Avec lui, il compte exterminer les tribus barbares jusqu'à la dernière, afin que plus jamais un dieu ne soit invoqué. Il compte sur ses doigts ce qui lui manque encore. Cela fait un doigt. « De toute façon, entre vos mains, c'est du gâchis », dit-il en lorgnant le cristal à votre ceinture, et derrière lui, les flammes se dressent sur deux jambes."
+        ],
+        "defeat": [
+          "Belias ne brûle pas comme les autres feux. Il brûle comme une dispute que l'on a perdue. À côté, votre egi s'éteint comme une allumette, la voix d'Y'mhitra s'interrompt, et Tristan s'avance en flânant parmi les braises, les mains dans le dos, pour vous expliquer vos erreurs. Mauvaise posture. Mauvais rythme. Mauvaise personne. Il détache lui-même votre cristal de l'âme, souffle dessus et l'astique sur votre manche.",
+          "Maintenant qu'il les a tous, il faut que cela soit écrit. Qui accomplit un devoir sacré doit quelques notes à la postérité. Le sol, ici, n'est qu'éclats et pointes. Il vous retourne donc à plat ventre, s'assoit en tailleur et étale son livre sur votre dos. Il écrit des heures. L'encrier trône entre vos omoplates et, quand il réfléchit, il tambourine de la plume à l'arrière de votre crâne. « “Inférieur”, cela s'écrit comment ? » demande-t-il une fois, et il rit à s'en étouffer. Belias-Egi lui tient la lumière.",
+          "Il vous abandonne là avec le papier buvard. Au dos de votre manteau, on peut lire un demi-chapitre à l'envers, si l'on y tient : De l'extermination des Sylphes, avec croquis. C'est ainsi que les gens de la Fondation vous retrouvent, et comme il n'existe pas d'autre copie, ils découpent le morceau de manteau, l'encadrent et l'archivent. C'est la seule contribution à la science enregistrée sous votre nom.",
+          "Le premier village à brûler est un village kobold, et personne n'envoie de secours. Le deuxième est celui des Sylphes. Dans leur terreur, les tribus prient plus fort que jamais, et il vient plus de dieux qu'il n'y en eut jamais. Au milieu de tout cela, Tristan ne comprend pas pourquoi cela ne s'arrête pas. Les voix lui disent qu'il s'en sort à merveille."
+        ],
+        "title": "L'écritoire",
+        "reason": "Tristan prend votre cristal, puis rédige son grand œuvre sur votre dos"
+      },
+      "zh": {
+        "background": [
+          "圣寇伊纳克调查地的人们用测绘图盖住了死者，因为找不到别的布。死去的全是研究者，手指上沾着墨水的那种人。特里斯坦面带微笑走了进来，索要他们刚刚出土的灵魂水晶，没等有人把拒绝的话说完，就动了手。剩下的事，是唯一的幸存者讲给雅·蜜特拉听的。",
+          "你循着他的踪迹，穿过一根根蓝色的晶刺，来到了歌咏裂谷。他正等着你。他说，那些对他说话的声音，他称之为“天使大人”，果真信守了诺言：如今听他号令的，是以豪炎焚天的魔神，比你见过的任何蛮神都要古老。他要用这份力量灭绝蛮族，一个不留，从此世上便再也不会有神被召唤出来。他扳着指头计算还缺什么，只扳下了一根。“反正搁在你这冒牌货手里，也是糟蹋。”他瞥了一眼你腰间的水晶。在他身后，火焰用两条腿站了起来。"
+        ],
+        "defeat": [
+          "贝利亚斯的火跟别的火烧法不同，烧起来就像一场你吵输了的架。你的蛮神之灵在它旁边像根火柴似的灭了，雅·蜜特拉的声音戛然而止。特里斯坦背着手，踏着余烬踱过来，逐条给你讲解错在哪里：姿势不对，节奏不对，人选也不对。他亲手解下你的灵魂水晶，呵了口气，拿你的袖子擦得锃亮。",
+          "东西既然凑齐了，就该写下来。身负神圣使命的人，总得给后世留几页笔记。可是这里满地都是碎碴和尖刺，于是他把你翻了个身，盘腿坐下，在你背上摊开了本子。他一写就是好几个钟头，墨水瓶搁在你两块肩胛骨中间，思考的时候，就拿笔杆在你后脑勺上笃笃地敲。“‘低劣’两个字怎么写来着？”有一回他问，然后笑到咳嗽。贝利亚斯之灵负责给他掌灯。",
+          "他把你连同吸墨纸一起丢在了那里。你外套的后背上反着印了半章文字，谁有兴致都可以读一读：论妖精族之灭绝，附示意图。财团的人找到你的时候就是这副样子。因为别处没有抄本，他们便把那块衣料剪下来，装裱归档。那是记在你名下的唯一一项学术贡献。",
+          "第一个烧掉的是地灵族的村子，没有哪个国家派人去救。第二个是妖精族的。蛮族在恐惧中祈祷得比任何时候都响亮，于是降临的神也比任何时候都多。特里斯坦站在这一切的正中央，怎么也想不通，为什么还没有结束。那些声音告诉他，他干得好极了。"
+        ],
+        "title": "一张写字台",
+        "reason": "特里斯坦夺走你的水晶，又趴在你背上写完了他的大作"
+      }
+    }
+  },
+  {
+    "battles": [85],
+    "note": "The Beast Within (scholar quest) - three tonberry wanderers in the Wanderer's Palace",
+    "text": {
+      "en": {
+        "background": [
+          "The tonberry that got away has been seen again, and this time Alka Zolka is taking no chances. He has brought two more axes from the Marauders' Guild, a seasoned man and a sharp-eyed woman, and has made you promise to keep your faerie on a short rein. You have promised. You did not mention that she had said nothing to that.",
+          "At the old steps of Bronze Lake the creature stood as if asleep, then turned and fled. You have followed the bobbing light into the Wanderer's Palace, down halls where the water stands knee-deep and where nobody has come for fifteen hundred years. It is not alone here. Lanterns have lit up on the galleries, behind the pillars, at the end of the passage, small, yellow, and very patient. The one that you are after has its back to the wall. The marauders are out of breath. Your faerie flies ahead a little and hangs in the air between you and the knife, and three pairs of wet little feet set out toward you from three directions, all in step."
+        ],
+        "defeat": [
+          "Three times slow is not fast. But three times slow is everywhere. Wherever you turn there is already a light, and behind the light a hood. Alka Zolka hacks at one, the second takes his legs, and the two from the guild run for it, quite sensibly, and are not seen again. You are standing in the middle with nobody at your back. Then, one after the other and with a little bow, they each reach you.",
+          "They wait around you for a while. When one of their people falls, the others close his eyes, put his lantern back into his hand, and take him along, for in the procession no place may remain empty. They know no other custom, and nobody has ever told them how it goes with strangers. They pull a wet brown hood over your head. It stops at your eyebrows. They bend your fingers around the handle of a lantern and light it. Then four of them shoulder you, and as they are all so short, your arms and legs drag in the water.",
+          "Every night you go around. Up the great stairs, along the gallery, around the dry fountain, down again. At the corner by the mosaic you always bump your head, and then the whole procession stops, and somebody sighs. Adventurers who come looking for treasure count the lights and note that one of them hangs higher than the rest. Your faerie flies at the very end. She has found the one whom she was seeking, and he does not know her.",
+          "One word from you could have told him who he used to be. Now the rancor grows with each round, and the halls are getting crowded. At the new moon the procession turns left for the first time, out of the gate, toward the lights of Camp Bronze Lake. It is only a few malms. They have never been in a hurry."
+        ],
+        "title": "A Place in the Procession",
+        "reason": "The tonberries gave you a hood and a lantern and now carry you along"
+      },
+      "ja": {
+        "background": [
+          "取り逃がしたトンベリが、また現れた。アルカ・ゾルカは今度こそ抜かりなくやるつもりだ。斧術士ギルドから腕利きをふたり連れてきた。熟練の男と、気鋭の女である。そしてあなたには、フェアリーの手綱をしっかり握っておくよう約束させた。あなたは約束した。彼女のほうは何も言わなかったことを、あなたは黙っていた。",
+          "ブロンズレイクの古い階段で、トンベリは眠ったように立ち尽くし、それから踵を返した。揺れる灯りを追って、あなたたちはワンダラーパレスの奥へ下りていく。膝まで水に浸かった、千五百年誰も訪れていない広間から広間へ。ひとりではなかった。回廊に、柱の陰に、通路の果てに、灯りがともっていく。小さく、黄色く、ひどく気長な灯りだった。追ってきた一匹は壁を背にしている。斧使いたちは息が上がっていた。フェアリーがすっと前へ出て、あなたと包丁の間に浮かぶ。すると三つの方角から、濡れた小さな足が三組、ぴたりと歩調を揃えて歩き出した。"
+        ],
+        "defeat": [
+          "遅いものが三つ集まっても、速くはならない。ただ、どこにでもいる。振り向くたび、そこにはもう灯りがあり、灯りの向こうに頭巾がある。アルカ・ゾルカが一匹に斬りかかれば、二匹目が足をすくう。ギルドのふたりは賢明にも逃げ出し、それきり姿を見せない。あなたは真ん中に残された。背中を預ける相手は、いない。やがて三匹は順番に、小さくお辞儀をして、あなたのところへたどり着いた。",
+          "しばらく、まわりを囲んで待っていた。仲間が倒れると、彼らはその目を閉じてやり、灯りを手に握らせ直し、一緒に連れていく。行列に空きを作ってはならないのだ。ほかの作法は知らないし、よそ者の場合はどうするのか、誰も教えてくれなかった。濡れた茶色の頭巾が頭に被せられる。眉のところで止まった。指を曲げて提灯の柄を握らせ、火をともす。それから四匹がかりで担ぎ上げたが、みな背が低いので、手足は水に引きずられた。",
+          "毎晩、ひと回りする。大階段を上がり、回廊を進み、涸れた噴水を巡り、また下りる。壁画の角では決まってあなたの頭がぶつかり、行列全体が止まり、誰かがため息をつく。宝を探しに来た冒険者たちは灯りを数え、ひとつだけ位置が高いと手帳に記した。いちばん後ろを、フェアリーが飛んでいる。捜していた相手には会えたのだ。相手のほうは、彼女を覚えていない。",
+          "あなたのひと言で、彼は自分が誰だったのかを思い出せたかもしれない。いま、怨みはひと回りごとに深くなり、広間は混み合ってきた。新月の晩、行列は初めて左へ折れた。門を出て、キャンプ・ブロンズレイクの灯りのほうへ。ほんの数マルム。彼らが急いだことは、一度もない。"
+        ],
+        "title": "行列の空き",
+        "reason": "頭巾と灯りを持たされ、トンベリの行列の一員として担がれた"
+      },
+      "de": {
+        "background": [
+          "Der entkommene Tomberry ist wieder aufgetaucht, und diesmal überlässt Alka Zolka nichts dem Zufall. Er hat zwei weitere Äxte aus der Marodeurgilde mitgebracht, einen erfahrenen Mann und eine Frau mit scharfem Blick, und du musstest versprechen, deine Fee an der kurzen Leine zu halten. Du hast es versprochen. Dass sie dazu geschwiegen hat, hast du nicht erwähnt.",
+          "Auf der alten Treppe am Bronzesee stand das Wesen wie im Schlaf, dann drehte es sich um und floh. Ihr seid dem schaukelnden Licht in den Palast des Wanderers gefolgt, durch Säle, in denen das Wasser knietief steht und in die seit fünfzehnhundert Jahren niemand mehr gekommen ist. Es ist nicht allein. Auf den Galerien, hinter den Säulen, am Ende des Gangs sind Laternen angegangen, klein, gelb und sehr geduldig. Der, den ihr jagt, steht mit dem Rücken zur Wand. Die Marodeure sind außer Atem. Deine Fee fliegt ein Stück voraus und bleibt zwischen dir und dem Messer in der Luft stehen, und aus drei Richtungen setzen sich drei Paar nasse kleine Füße in Bewegung, alle im Gleichschritt."
+        ],
+        "defeat": [
+          "Dreimal langsam ist nicht schnell. Aber dreimal langsam ist überall. Wohin du dich auch drehst, da ist schon ein Licht und hinter dem Licht eine Kapuze. Alka Zolka hackt nach dem einen, der zweite holt ihn von den Beinen, und die beiden von der Gilde ergreifen vernünftigerweise die Flucht und werden nicht mehr gesehen. Du stehst in der Mitte, und niemand deckt dir den Rücken. Dann kommen sie bei dir an, einer nach dem anderen, jeder mit einer kleinen Verbeugung.",
+          "Eine Weile warten sie um dich herum. Wenn bei ihnen einer fällt, schließen ihm die anderen die Augen, legen ihm die Laterne wieder in die Hand und nehmen ihn mit, denn im Zug darf kein Platz leer bleiben. Einen anderen Brauch kennen sie nicht, und wie man es mit Fremden hält, hat ihnen nie jemand gesagt. Sie ziehen dir eine nasse braune Kapuze über. Sie reicht bis zu den Augenbrauen. Sie biegen deine Finger um den Griff einer Laterne und zünden sie an. Dann nehmen dich vier von ihnen auf die Schultern, und weil sie alle so klein sind, schleifen deine Arme und Beine im Wasser.",
+          "Jede Nacht geht es einmal herum. Die große Treppe hinauf, die Galerie entlang, um den trockenen Brunnen, wieder hinunter. An der Ecke beim Mosaik stößt du dir jedes Mal den Kopf, dann bleibt der ganze Zug stehen, und jemand seufzt. Abenteurer auf Schatzsuche zählen die Lichter und notieren, dass eines höher hängt als die anderen. Ganz am Ende fliegt deine Fee. Sie hat den gefunden, den sie suchte, und er erkennt sie nicht.",
+          "Ein Wort von dir hätte ihm sagen können, wer er einmal war. Nun wächst der Groll mit jeder Runde, und in den Sälen wird es eng. Bei Neumond biegt der Zug zum ersten Mal links ab, zum Tor hinaus, auf die Lichter von Camp Bronzesee zu. Es sind nur ein paar Malme. Eilig hatten sie es noch nie."
+        ],
+        "title": "Ein Platz im Zug",
+        "reason": "Die Tomberrys gaben dir Kapuze und Laterne und tragen dich nun mit"
+      },
+      "fr": {
+        "background": [
+          "Le tomberry qui vous avait échappé a reparu, et cette fois, Alka Zolka ne laisse rien au hasard. Il a amené deux haches de plus de la Guilde des maraudeurs, un homme d'expérience et une femme à l'œil vif, et il vous a fait promettre de tenir votre fée en bride. Vous avez promis. Vous n'avez pas précisé qu'elle, de son côté, n'avait rien dit.",
+          "Sur le vieil escalier du lac d'Airain, la créature semblait dormir debout. Puis elle a fait demi-tour et s'est enfuie. Vous avez suivi la lueur dansante dans le Palais du Vagabond, à travers des salles où l'eau monte aux genoux et où nul n'est venu depuis quinze cents ans. Elle n'est pas seule ici. Sur les galeries, derrière les colonnes, au bout du couloir, des lanternes se sont allumées, petites, jaunes et très patientes. Celle que vous poursuivez est dos au mur. Les maraudeurs sont hors d'haleine. Votre fée vole un peu en avant et s'immobilise entre vous et le couteau, et de trois côtés à la fois, trois paires de petits pieds mouillés se mettent en marche, toutes au pas."
+        ],
+        "defeat": [
+          "Trois fois lent, cela ne fait pas rapide. Mais trois fois lent, cela fait partout. Où que vous vous tourniez, il y a déjà une lumière, et derrière la lumière, une capuche. Alka Zolka s'acharne sur l'un, le deuxième lui fauche les jambes, et les deux de la guilde prennent la fuite, ce qui est fort sensé, et l'on ne les revoit plus. Vous voilà au milieu, sans personne pour couvrir vos arrières. Alors ils arrivent jusqu'à vous, l'un après l'autre, chacun avec une petite révérence.",
+          "Un moment, ils attendent autour de vous. Quand l'un des leurs tombe, les autres lui ferment les yeux, lui remettent sa lanterne dans la main et l'emmènent, car aucune place ne doit rester vide dans la procession. Ils ne connaissent pas d'autre usage, et personne ne leur a jamais dit ce que l'on fait des étrangers. Ils vous enfilent une capuche brune, trempée. Elle s'arrête aux sourcils. Ils replient vos doigts sur l'anse d'une lanterne et l'allument. Puis quatre d'entre eux vous chargent sur leurs épaules et, comme ils sont tous si petits, vos bras et vos jambes traînent dans l'eau.",
+          "Chaque nuit, on fait le tour. On monte le grand escalier, on longe la galerie, on contourne la fontaine tarie, on redescend. Au coin de la mosaïque, votre tête cogne à tous les coups, toute la procession s'arrête, et quelqu'un soupire. Les aventuriers en quête de trésors comptent les lumières et notent que l'une d'elles pend plus haut que les autres. Tout au bout vole votre fée. Elle a retrouvé celui qu'elle cherchait, et il ne la reconnaît pas.",
+          "Un mot de vous aurait pu lui rappeler qui il était. Désormais, la rancune grandit à chaque tour, et l'on commence à manquer de place dans les salles. À la nouvelle lune, pour la première fois, la procession tourne à gauche, franchit la porte et se dirige vers les lumières du Camp du lac d'Airain. Il n'y a que quelques malms. Ils n'ont jamais été pressés."
+        ],
+        "title": "Place dans le cortège",
+        "reason": "Les tomberrys vous donnent capuche et lanterne et vous emmènent en ronde"
+      },
+      "zh": {
+        "background": [
+          "上回逃掉的那只冬贝利又出现了。这一次，阿尔卡·佐尔卡不打算出半点差错，他从斧术师行会多请来两把斧头，一位老练的汉子，一位眼尖的女子，还让你保证管好自己的小仙女。你保证了。至于她本人当时一声没吭，这一点你没有提。",
+          "在石绿湖的古老石阶上，那只冬贝利像睡着了似的站着，忽然转身就逃。你们追着那点摇晃的灯光，进了放浪神古神殿，穿过一座又一座积水齐膝的大厅，这里已经一千五百年没人来过了。它并不是独自住在这里。回廊上，柱子后，走道尽头，一盏盏灯亮了起来，又小，又黄，又非常有耐心。你们追的那一只已经背靠着墙。斧手们上气不接下气。小仙女往前飞了一点，停在你和菜刀中间。就在这时，从三个方向，三双湿漉漉的小脚同时迈开，步伐整整齐齐。"
+        ],
+        "defeat": [
+          "三份的慢加起来也成不了快，可是三份的慢，哪里都有。不管你往哪边转，那里都已经有了一盏灯，灯后面有一顶兜帽。阿尔卡·佐尔卡朝一只砍过去，另一只就绊倒了他；行会那两位相当明智地跑掉了，从此再没露过面。只剩你站在中间，背后没有一个人。然后它们一个接一个，微微鞠了一躬，依次走到了你面前。",
+          "它们围着你等了一会儿。自己人倒下的时候，别的冬贝利会替他合上眼睛，把灯重新放回他手里，再带着他一起走，因为队伍里不能留空位。它们只懂这一种规矩，碰上外人该怎么办，从来没有人教过。它们给你套上一顶湿漉漉的褐色兜帽，帽檐只到眉毛。它们把你的手指弯过来握住灯把，点上了火。随后四只冬贝利把你扛上肩头，由于个个都矮，你的手脚全拖在水里。",
+          "每天夜里都要巡上一圈。登上大台阶，沿着回廊走，绕过干涸的喷泉，再走下来。走到镶嵌画的拐角处，你的头总要磕一下，整支队伍便停住，有谁叹一口气。来寻宝的冒险者们数着灯火，在笔记里写道，其中有一盏挂得比别的高。小仙女飞在队伍最末尾。她找到了她要找的那个人，可他已经不认得她了。",
+          "你本来只要说上一句话，也许就能让他想起自己是谁。如今每走一圈，怨恨便深上一分，大厅里也越来越挤。新月之夜，队伍头一次向左拐了弯，出了大门，朝着石绿湖营地的灯火走去。总共也就几里路。它们从来都不着急。"
+        ],
+        "title": "队伍里的空位",
+        "reason": "冬贝利给你戴上兜帽、塞了盏灯，从此扛着你夜夜巡行"
+      }
+    }
+  }
+]

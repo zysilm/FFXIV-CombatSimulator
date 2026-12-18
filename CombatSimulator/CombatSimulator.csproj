@@ -65,5 +65,7 @@
     <EmbeddedResource Include="Resources\VoicePersonas.json" />
     <!-- Curated cutscene follow shots: references and derived features only (docs/CUTSCENE_SHOTS.md). -->
     <EmbeddedResource Include="Resources\CutsceneShots.json" />
+    <!-- Story mode's texts (docs/STORY_MODE.md), read as CombatSimulator.Resources.StoryMode.<folder>.<file>. -->
+    <EmbeddedResource Include="Resources\StoryMode\**\*.json" />
   </ItemGroup>
 </Project>

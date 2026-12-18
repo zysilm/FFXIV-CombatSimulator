@@ -1,0 +1,570 @@
+[
+  {
+    "battles": [2147503728, 2147503729],
+    "note": "the Dark Inside / the Minstrel's Ballad: Zodiark's Fall - Zodiark, with Fandaniel inside him",
+    "text": {
+      "en": {
+        "background": [
+          "The dark god of the ancients has lain chained inside the moon since Hydaelyn struck him down. Hardly anyone still lives who would pray to him. But Fandaniel, an Ascian who threw away his order's cause and kept only its powers, has broken the last of the seals and taken the god for himself, as one takes the reins of a carriage.",
+          "He has no wish to restore the old world or to rule this one. He wants everything that lives to stop living, himself included, and he has decided to begin with you, who have been in his way so often. Deep under the gray plains of the Mare Lamentorum vast wings unfold, and out of them a tired, delighted voice bids you welcome to the end."
+        ],
+        "defeat": [
+          "A god's hand has no need to aim. It simply closes over the place where you happen to be. Fandaniel has never owned one this size and cannot stop trying it out. He flattens you, peels you off the ground, holds you up before that huge blank face. “Oh dear. I had prepared a speech, you know. Could you not stay alive until the middle of it?” You could not. He delivers it anyway, to you alone, with gestures.",
+          "Then he flicks you away. Nothing on the moon falls in a hurry. You turn over and over above the plain, your weapon drifting after you like a dog that has lost its master, and come down a malm farther on as gently as a leaf. He finds this so funny that he fetches you back and does it again, a dozen times, wagering against himself on which side you will land.",
+          "At last he leans you against your own pack on the rim of a crater, with your face toward the blue star in the black sky. “The best seat in the house. You have earned it!” Down there people are hanging out their washing and quarreling over the price of fish. One after another, the skies above their towns take on the color of embers. They look up to where their champion went, and from where they stand you are not even a speck."
+        ],
+        "title": "Best Seat in the House",
+        "reason": "Fandaniel flicked you across the moon, then sat you down to watch"
+      },
+      "ja": {
+        "background": [
+          "古代人の闇の神は、ハイデリンに討たれて以来、月の奥底に繋がれていた。祈りを捧げる者など、もうほとんど生き残ってはいない。だがファダニエル、使命を捨てて力だけを手元に残したアシエンが、最後の封印を破り、馬車の手綱でも取るように、神そのものを我が物にしてしまった。",
+          "古き世界の復活にも、今の世界の支配にも興味はない。望みは、生きとし生けるものすべてが、自分もろとも絶えること。その一人目に選ばれたのが、さんざん邪魔をしてきたあなただった。嘆きの海の灰色の平原のはるか下で、巨大な翼が開く。その奥から、疲れきった、それでいて嬉しくてたまらないという声が、終わりへようこそ、と告げた。"
+        ],
+        "defeat": [
+          "神の手に、狙いは要らない。たまたまあなたのいる場所を、上から塞げば済む。これほど大きな手を持つのは初めてとあって、ファダニエルは試すのをやめられない。叩き潰し、地面から剥がし、のっぺりとした巨大な顔の前へつまみ上げる。「おやおや。演説を用意していたんですがねえ。せめて真ん中あたりまで、生きていられませんでしたか？」無理だった。それでも彼は、あなたひとりに向けて、身振りまで交えて演説をやり遂げた。",
+          "それから、指で弾いた。月では、何もかもがゆっくりと落ちる。あなたは平原の上をくるくると回り続け、武器は主人を見失った犬のようにその後ろを漂い、ずっと先の砂地に、木の葉のようにふわりと着いた。これがよほどおかしかったらしい。連れ戻しては弾き、表か裏か、どちらを上にして落ちるかを自分相手に賭けながら、十数回も繰り返した。",
+          "最後に、クレーターの縁であなた自身の荷袋を背もたれに座らせ、黒い空に浮かぶ青い星のほうへ顔を向けさせた。「いちばんの特等席ですよ。あなたにこそふさわしい！」あの星では、人々が洗濯物を干し、魚の値段で言い争っている。その町々の空が、ひとつ、またひとつと熾火の色に染まっていく。人々は英雄の向かった月を見上げる。だが、そこからでは、あなたは点にすら見えない。"
+        ],
+        "title": "終末の特等席",
+        "reason": "ファダニエルに月面を弾き飛ばされ、星の終わりを見る席に座らされた"
+      },
+      "de": {
+        "background": [
+          "Seit Hydaelyn ihn bezwang, liegt der dunkle Gott der Alten im Inneren des Mondes in Ketten. Kaum jemand lebt noch, der zu ihm beten würde. Doch Fandaniel, ein Ascian, der die Sache seines Ordens fortgeworfen und nur dessen Kräfte behalten hat, brach das letzte Siegel und nahm sich den Gott, wie man die Zügel einer Kutsche nimmt.",
+          "Er will weder die alte Welt zurückholen noch die neue beherrschen. Alles Lebende soll aufhören zu leben, er selbst eingeschlossen, und anfangen möchte er mit dir, weil du ihm so oft im Weg warst. Tief unter den grauen Ebenen des Mare Lamentorum entfalten sich gewaltige Schwingen, und daraus heißt dich eine müde, entzückte Stimme am Ende der Welt willkommen."
+        ],
+        "defeat": [
+          "Die Hand eines Gottes braucht nicht zu zielen. Sie schließt sich einfach über der Stelle, an der du gerade stehst. Fandaniel hat noch nie eine so große besessen und kann nicht aufhören, sie auszuprobieren. Er drückt dich platt, schält dich vom Boden und hält dich vor das riesige leere Gesicht. „Ach je. Ich hatte doch eine Rede vorbereitet. Hättest du nicht wenigstens bis zur Mitte durchhalten können?“ Hättest du nicht. Er hält sie trotzdem, für dich allein und mit großen Gesten.",
+          "Dann schnippt er dich fort. Auf dem Mond fällt nichts in Eile. Du drehst dich über der Ebene um dich selbst, deine Waffe treibt hinter dir her wie ein Hund, der seinen Menschen verloren hat, und eine Meile weiter sinkst du sanft zu Boden wie ein Blatt. Das findet er so komisch, dass er dich zurückholt und es wiederholt, ein Dutzend Mal, und dabei mit sich selbst wettet, auf welcher Seite du landest.",
+          "Zuletzt lehnt er dich am Rand eines Kraters an dein eigenes Gepäck, das Gesicht dem blauen Stern am schwarzen Himmel zugewandt. „Der beste Platz im ganzen Haus. Den hast du dir verdient!“ Dort unten hängen die Leute ihre Wäsche auf und streiten über den Preis von Fisch. Über einer Stadt nach der anderen färbt sich der Himmel wie Glut. Sie blicken hinauf, dorthin, wo ihre Hoffnung hingeflogen ist, und von unten bist du nicht einmal ein Punkt."
+        ],
+        "title": "Der beste Platz im Haus",
+        "reason": "Fandaniel schnippte dich über den Mond und ließ dich dem Ende zusehen"
+      },
+      "fr": {
+        "background": [
+          "Depuis que Hydaelyn l'a terrassé, le dieu sombre des Anciens gît enchaîné au cœur de la lune. Il ne reste presque plus personne pour le prier. Mais Fandaniel, un Ascien qui a renié la cause des siens et n'en a gardé que les pouvoirs, a brisé le dernier sceau et s'est emparé du dieu comme on prend les rênes d'un attelage.",
+          "Il ne veut ni ressusciter l'ancien monde ni régner sur celui-ci. Il veut que tout ce qui vit cesse de vivre, lui compris, et il a décidé de commencer par vous, qui l'avez si souvent gêné. Loin sous les plaines grises de Mare Lamentorum, des ailes immenses se déploient, et une voix lasse et ravie vous souhaite la bienvenue à la fin de tout."
+        ],
+        "defeat": [
+          "La main d'un dieu n'a pas besoin de viser. Elle se referme sur l'endroit où vous vous trouvez, voilà tout. Fandaniel n'en a jamais possédé d'aussi grande et ne se lasse pas de l'essayer. Il vous aplatit, vous décolle du sol, vous présente à cet immense visage vide. « Quel dommage ! J'avais préparé un discours. Ne pouviez-vous pas survivre au moins jusqu'au milieu ? » Non. Il le prononce quand même, pour vous seul public, avec les gestes.",
+          "Puis, d'une chiquenaude, il vous envoie au loin. Sur la lune, rien ne tombe vite. Votre corps tournoie au-dessus de la plaine, votre arme dérive à sa suite comme un chien qui a perdu son maître, et vous touchez terre un malme plus loin avec la douceur d'une feuille. Il trouve cela si drôle qu'il va vous rechercher et recommence une douzaine de fois, en pariant contre lui-même sur le côté où vous retomberez.",
+          "Enfin, il vous adosse à votre propre sac, au bord d'un cratère, le visage tourné vers l'astre bleu dans le ciel noir. « La meilleure place de la salle. Vous l'avez bien méritée ! » Là-bas, on étend son linge, on se dispute sur le prix du poisson. L'un après l'autre, les ciels des villes prennent la couleur des braises. On lève les yeux vers la lune où s'en est allé tout espoir, et de si loin, vous n'êtes même pas un point."
+        ],
+        "title": "Aux premières loges",
+        "reason": "Fandaniel vous a fait voler sur la lune, puis asseoir devant la fin"
+      },
+      "zh": {
+        "background": [
+          "自从败给海德林，古代人的黑暗之神就一直被锁在月球深处。如今还会向他祈祷的人，几乎一个也不剩了。可是法丹尼尔，一个抛弃了使命、只把力量留在手里的无影，打碎了最后一道封印，像接过马车的缰绳一样，把神明据为己有。",
+          "他既不想复活旧世界，也不想统治新世界。他只盼着一切活着的东西统统死绝，连他自己也算在内，而第一个就选中了你，因为你实在碍了他太多次事。在叹息海灰色的平原下方，巨大的羽翼徐徐展开，里面传出一个疲惫却又喜不自胜的声音，欢迎你来到终结。"
+        ],
+        "defeat": [
+          "神的手不需要瞄准，只要往你碰巧站着的地方一盖就行了。法丹尼尔从没有过这么大的一只手，试起来没完没了。他把你拍扁，从地上揭下来，拎到那张硕大而空白的面孔跟前。“哎呀呀，人家还准备了一篇演说呢。您就不能至少活到一半吗？”不能。他还是把演说从头讲到了尾，听众只有你一个，手势一样不少。",
+          "然后他用手指轻轻一弹。月球上，什么东西都落得不慌不忙。你在平原上空一圈圈地翻着，武器像条走丢了主人的狗，慢悠悠地飘在后头，直到很远很远的地方，你才像片叶子似的落了地。他觉得这实在太好笑，便把你捡回来再弹一次，前后弹了十几回，还跟自己打赌，猜你落地时是脸朝上还是脸朝下。",
+          "最后，他让你靠着自己的行囊，坐在一座环形山的边上，脸正对着黑色天空里那颗蓝色的星球。“全场最好的位子，这是您应得的！”那颗星球上，人们正在晾衣服，正在为鱼价争得面红耳赤。一座又一座城市的天空，渐渐染上了炭火的颜色。他们抬头望向英雄前往的月亮，而从那里看过来，你连一个小点都算不上。"
+        ],
+        "title": "末日的头等席",
+        "reason": "法丹尼尔把你在月面上弹来弹去，再让你坐好，观看星球的终结"
+      }
+    }
+  },
+  {
+    "battles": [2147483731],
+    "note": "Vanaspati - Svarbhanu",
+    "text": {
+      "en": {
+        "background": [
+          "You have come through a forest that was a place of prayer until this morning. The shrines are burning, the monks are gone, and along the path lie sandals, pots and bedding dropped by people who ran. Others never got so far. Under the flaming sky despair alone was enough to turn them, and you have had to cut down what they became.",
+          "Svarbhanu is the worst of them, the one the Thavnairians call a blasphemy. It tore through Radz-at-Han and then made off northward, and wherever its shadow falls, more people change. Vrtra hunts it from the air, the Radiant Host on foot, and both have fallen behind. Only you stand between it and the villages at the jungle's edge. It has stopped at last, under the reddest part of the sky, and it has turned around."
+        ],
+        "defeat": [
+          "It calls down the sky, and the sky comes. Burning rock hammers the clearing until there is no ground left to stand on, and when the smoke thins you are lying in a pit with the great beast's foot on your chest. It does not kill you with any care. It worries you like a bone, lets go, sniffs, and cracks you against a tree trunk to hear whether something is still inside.",
+          "Then wings blot out the glare. Vrtra has found it, and stoops from above, and Svarbhanu snatches you up in its jaws and turns its head so that you hang between itself and the dragon's claws. Vrtra swerves. He comes round again, and again you are held out to him, arms swinging. A guardian who has never once harmed one of his own cannot strike through you. The third time he hesitates, and the beast drops you in order to bite.",
+          "The Radiant Host breaks out of the trees in time to see their guardian crash through the canopy, and you face down in the ash, with a footprint across your back. One of the soldiers begins to laugh, and cannot stop, and his hands are growing. By dusk the beast strolls into the first of the villages at the head of an army in scorched uniforms, and there is nobody left behind it to bury you."
+        ],
+        "title": "A Shield for a Blasphemy",
+        "reason": "Svarbhanu held you up against Vrtra, and the dragon could not strike"
+      },
+      "ja": {
+        "background": [
+          "抜けてきたのは、今朝まで祈りの場だった森だ。祠は燃え、僧の姿はなく、道端には逃げた者たちの落としていったサンダルや鍋や寝具が転がっている。逃げることすらできなかった者もいる。燃える空の下では、絶望ひとつで人は獣に転じた。あなたは、そうして成り果てたものを斬って進むしかなかった。",
+          "なかでも最悪の一体、サベネアの民が偽神獣と呼ぶものが、スヴァーバーヌだ。ラザハンを荒らし回って北へ逃れ、その影が落ちた先々で、また人が転じていく。空からはヴリトラが、地上からは星戦士団が追っていたが、どちらも引き離された。樹海の外れの里との間に残っているのは、あなただけ。空のもっとも赤いところで、獣はついに足を止め、こちらを振り向いた。"
+        ],
+        "defeat": [
+          "獣が呼ぶと、空が落ちてきた。燃える岩が立つ場所もなくなるまで降り注ぎ、煙が薄れたとき、あなたは窪みの底で、胸を巨大な足に押さえられていた。殺し方に丁寧さなどない。骨でもしゃぶるように振り回し、放し、匂いを嗅ぎ、まだ中に何か残っているか確かめるように、木の幹へ打ちつけた。",
+          "そのとき、翼が赤い光を遮った。ヴリトラが追いついたのだ。真上から襲いかかる竜を見るや、スヴァーバーヌはあなたを咥え上げ、自分と竜の爪の間にぶら下げた。ヴリトラの軌道が逸れる。旋回してもう一度。そのたびに、腕をだらりと揺らすあなたが突き出された。民をひとりも傷つけたことのない守護者に、あなたごと貫くことはできない。三度目に竜がためらった瞬間、獣はあなたを吐き捨て、代わりにその喉へ食らいついた。",
+          "木立を抜けた星戦士団が見たのは、樹冠を突き破って墜ちる守護者と、背に足跡をつけて灰に突っ伏すあなただった。兵のひとりが笑い出す。止まらない。その両手が、みるみる膨れ上がっていく。日暮れどき、獣は焼け焦げた軍装の群れを従え、散歩でもするように最初の里へ入っていった。後ろには、あなたを葬る者すら残っていなかった。"
+        ],
+        "title": "偽神獣の盾",
+        "reason": "スヴァーバーヌに咥えられて盾にされ、ヴリトラは爪を振るえなかった"
+      },
+      "de": {
+        "background": [
+          "Der Wald hinter dir war bis heute Morgen ein Ort des Gebets. Nun brennen die Schreine, die Mönche sind fort, und am Wegrand liegen Sandalen, Töpfe und Decken von Leuten, die gerannt sind. Andere kamen gar nicht so weit. Unter dem flammenden Himmel genügte die Verzweiflung, um sie zu verwandeln, und du musstest niederstrecken, was aus ihnen geworden war.",
+          "Svarbhanu ist das Schlimmste davon, eine Blasphemität, wie man auf Thavnair sagt. Das Ungeheuer hat Radz-at-Han verwüstet und ist nach Norden entwichen, und wo sein Schatten hinfällt, verwandeln sich weitere Menschen. Vrtra jagt es aus der Luft, das Himmelsheer zu Fuß, und beide hat es abgehängt. Zwischen ihm und den Dörfern am Dschungelrand stehst nur noch du. Dort, wo der Himmel am rötesten ist, bleibt es endlich stehen und dreht sich um."
+        ],
+        "defeat": [
+          "Es ruft den Himmel, und der Himmel kommt. Brennendes Gestein hämmert auf die Lichtung, bis kein Fleck zum Stehen mehr übrig ist, und als der Rauch sich verzieht, liegst du in einer Grube, den Fuß der Bestie auf der Brust. Sorgfalt kennt sie beim Töten nicht. Sie nagt an dir wie an einem Knochen, lässt los, schnüffelt und schlägt dich gegen einen Stamm, um zu hören, ob noch etwas drin ist.",
+          "Da verdunkeln Schwingen die Glut. Vrtra hat sie gefunden und stößt herab, und Svarbhanu packt dich mit den Zähnen und hält dich genau zwischen sich und die Klauen des Drachen. Vrtra dreht ab. Er kommt wieder, und wieder wirst du ihm entgegengestreckt, mit baumelnden Armen. Ein Beschützer, der nie einem der Seinen ein Haar gekrümmt hat, kann nicht durch dich hindurch zuschlagen. Beim dritten Mal zögert er, und die Bestie lässt dich fallen, um zuzubeißen.",
+          "Als das Himmelsheer aus den Bäumen bricht, sieht es seinen Drachen durch das Blätterdach stürzen und dich mit dem Gesicht in der Asche, einen Fußabdruck quer über dem Rücken. Ein Soldat beginnt zu lachen, er kann nicht aufhören, und seine Hände wachsen. In der Dämmerung schlendert die Bestie ins erste Dorf, hinter sich ein Heer in versengten Uniformen, und niemand ist mehr da, der dich begraben könnte."
+        ],
+        "title": "Schild der Blasphemität",
+        "reason": "Svarbhanu hielt dich Vrtra entgegen, und der Drache schlug nicht zu"
+      },
+      "fr": {
+        "background": [
+          "La forêt que vous venez de traverser était encore ce matin un lieu de prière. Les sanctuaires brûlent, les moines ont disparu, et le sentier est jonché de sandales, de marmites et de couvertures abandonnées par des gens qui couraient. D'autres n'ont pas eu cette chance. Sous le ciel en flammes, le désespoir a suffi à les transformer, et il vous a fallu abattre ce qu'ils étaient devenus.",
+          "Svarbhanu est le pire de tous, celui que les Thavnairois nomment un Hérésiarque. Il a ravagé Radz-at-Han avant de filer vers le nord, et partout où passe son ombre, d'autres se transforment. Vrtra le traque dans les airs, l'Ost rayonnant à pied, et il les a semés tous deux. Entre lui et les villages à la lisière, il n'y a plus que vous. Là où le ciel est le plus rouge, il s'arrête enfin et se retourne."
+        ],
+        "defeat": [
+          "Il appelle le ciel, et le ciel répond. Des rocs en feu martèlent la clairière jusqu'à ne plus laisser un pouce où se tenir, et quand la fumée se dissipe, vous gisez au fond d'un trou, la patte du monstre sur la poitrine. Il ne met aucun soin à tuer. Il vous ronge comme un os, lâche, renifle, puis vous cogne contre un tronc pour entendre s'il reste quelque chose à l'intérieur.",
+          "Alors des ailes voilent la lueur rouge. Vrtra l'a retrouvé et fond sur lui, et Svarbhanu vous saisit entre ses crocs pour vous suspendre juste devant les griffes du dragon. Vrtra dévie. Il revient, et on vous brandit encore, les bras ballants. Un gardien qui n'a jamais fait de mal à l'un des siens ne peut pas frapper à travers vous. La troisième fois, il hésite, et la bête vous lâche pour mordre à votre place.",
+          "L'Ost rayonnant surgit des arbres juste à temps pour voir son protecteur s'abattre à travers la canopée, et vous, face dans la cendre, une empreinte de patte en travers du dos. Un soldat se met à rire, il n'arrive plus à s'arrêter, et ses mains grandissent. Au crépuscule, la bête entre d'un pas tranquille dans le premier village, suivie d'une armée aux uniformes roussis, et il ne reste personne pour vous enterrer."
+        ],
+        "title": "Le bouclier de la bête",
+        "reason": "Svarbhanu vous a brandi devant Vrtra, et le dragon n'a pu frapper"
+      },
+      "zh": {
+        "background": [
+          "你身后这片森林，直到今天早上还是祈祷的地方。如今神龛在燃烧，僧侣不见踪影，路边散落着逃难的人丢下的凉鞋、锅子和被褥。还有些人连逃都没来得及。在燃烧的天空下，单凭绝望就足以让人变成怪物，而你只能一路砍倒他们变成的那些东西。",
+          "其中最可怕的，是萨维奈人称作“伪神兽”的斯伐婆奴。它在拉札罕大闹一场后向北逃窜，影子落到哪里，哪里就有更多的人异变。天上有弗栗多在追，地上有星战士团在赶，却都被它甩在了后头。在它和树海边缘的村落之间，只剩下你一个。在天空最红的地方，它终于停下脚步，转过身来。"
+        ],
+        "defeat": [
+          "它呼唤天空，天空便砸了下来。燃烧的岩石一阵猛砸，直到地上再没有一处可以立足。等烟尘散去，你躺在坑底，胸口压着一只巨足。它杀起人来可不讲究，像啃骨头一样叼着你甩，松开，闻一闻，再往树干上一磕，听听里头还有没有响动。",
+          "这时，一双翅膀遮住了红光。弗栗多追上来了，从高处直扑而下。斯伐婆奴一口叼起你，把头一偏，让你正好垂在自己和龙爪中间。弗栗多猛地转向。他绕回来，你又被举到他面前，两条胳膊晃来晃去。这位从未伤过一个子民的守护者，没法隔着你出手。到了第三次，他迟疑了，那畜生便把你吐掉，腾出嘴来咬住了他。",
+          "星战士团冲出树林时，正好看见他们的守护者砸穿树冠坠落，看见你脸埋在灰里，背上横着一个大脚印。有个士兵笑了起来，怎么也停不住，他的两只手正越胀越大。黄昏时分，那怪物带着一支身穿焦黑军服的队伍，散步似的走进了第一座村庄，而它身后，连个能替你收尸的人都没有了。"
+        ],
+        "title": "伪神兽的挡箭牌",
+        "reason": "斯伐婆奴叼着你去挡弗栗多的利爪，巨龙到底没能下手"
+      }
+    }
+  },
+  {
+    "battles": [2147549267],
+    "note": "Vanaspati - Boss 1: Terminus snatcher",
+    "text": {
+      "en": {
+        "background": [
+          "The boat put you ashore on the north side of the island, where the jungle of Vanaspati comes down to the water. You smelled it before you saw it. The smoke lies low between the trees, the sky above is the red of a forge, and from inside the forest come voices, a great many of them, and not one that is praying.",
+          "The satrap told you the truth before you sailed: the beasts are his own people. Anyone who gives up hope beneath this sky may be the next. The first that bars your way has hardly any shape left but hands and mouths, as though its last thought had been to hold on to something. The path behind it leads to those who are still hiding. It has not found them yet."
+        ],
+        "defeat": [
+          "It has more mouths than you can watch. One closes on your weapon and will not give it back, one has your boot, and while you pull, the others breathe in. Then you are off the ground and being passed along, from mouth to mouth, like a sweet among greedy children. It spits out your buckles. It chews your straps soft. When you cry for help, every mouth falls silent at once, as if it had heard something worth remembering.",
+          "After that it carries you with it. It has tucked you into a cheek, head outward, and will neither swallow you nor let you go. And as it shuffles along under the burning trees, it begins to call. It calls in your voice, your own last words, cracked and frightened, over and over, first from one mouth and then from twelve.",
+          "People come. Of course they come. Out from under roots and out of dry wells, monks and porters and a grandmother with a ladle, because somebody is in trouble out there and it sounds like the one who was sent to save them. They see your face between the teeth, they see what is holding it, and what they feel at that sight is exactly what the burning sky has been waiting for. By nightfall the forest has twice as many mouths, and every one of them can do you perfectly."
+        ],
+        "title": "Every Mouth Knows Your Cry",
+        "reason": "The snatcher kept you in its cheek and lured villagers with your voice"
+      },
+      "ja": {
+        "background": [
+          "舟を降りたのは島の北岸、ヴァナスパティの樹海が波打ち際まで迫る浜だった。目に入るより先に、匂いでわかった。煙は木々の間を低く這い、空は炉の中のように赤い。森の奥からは声が聞こえる。大勢の声だ。だが、祈っている声はひとつもない。",
+          "船出の前、太守は真実を明かしてくれた。あの獣どもは、自分の民なのだと。この空の下で望みを手放した者は、誰であれ次の獣になりうる。最初に行く手を塞いだものには、手と口のほか、形らしい形も残っていない。最期に願ったのが、何かにしがみつくことだったかのように。その後ろの小道の先には、まだ隠れている人々がいる。見つかっていないだけだ。"
+        ],
+        "defeat": [
+          "口の数が多すぎて、目が追いつかない。ひとつが武器に食いついて離さず、ひとつが靴を咥え、引き合っているうちに、残りの口が一斉に息を吸った。足が浮く。あとは、欲張りな子供たちが飴玉を回すように、口から口へと渡されていった。留め金は吐き出され、革帯はふやけるまで噛まれた。助けを求めて叫んだとき、すべての口がぴたりと静まった。覚えておく値打ちのあるものを聞いた、とでもいうように。",
+          "それからは、連れ歩かれた。頭だけを外へ出して頬に収め、飲み込みもせず、放しもしない。そして燃える木々の下をずるずると進みながら、獣は呼びかけ始めた。あなたの声で。掠れて怯えきった、あなたの最後の言葉を、はじめはひとつの口で、やがては十二の口で、何度も、何度も。",
+          "人が来る。来ないはずがない。木の根の陰から、涸れ井戸の底から、僧が、荷運びが、杓子を握った老婆が出てくる。誰かが助けを求めている。しかもそれは、自分たちを救いに遣わされた人の声なのだ。歯の間に挟まったあなたの顔を見る。それを咥えているものを見る。そのとき胸に湧いたものこそ、燃える空がずっと待っていたものだった。夜が来る頃、森の口は倍に増えていた。そのどれもが、あなたの真似をそっくりにこなす。"
+        ],
+        "title": "百の口が真似る声",
+        "reason": "頬に収められたまま、自分の悲鳴で隠れていた人々を誘い出された"
+      },
+      "de": {
+        "background": [
+          "Das Boot hat dich an der Nordküste der Insel abgesetzt, wo der Dschungel von Vanaspati bis ans Wasser reicht. Du hast ihn gerochen, bevor du ihn gesehen hast. Der Rauch liegt tief zwischen den Bäumen, der Himmel ist rot wie eine Esse, und aus dem Wald dringen Stimmen, sehr viele Stimmen, und keine einzige betet.",
+          "Vor der Abfahrt hat dir der Satrap die Wahrheit gesagt: Die Bestien sind sein eigenes Volk. Wer unter diesem Himmel die Hoffnung verliert, kann der Nächste sein. Das erste Ungetüm, das dir den Weg versperrt, besteht fast nur noch aus Händen und Mäulern, als wäre sein letzter Gedanke gewesen, sich irgendwo festzuhalten. Der Pfad dahinter führt zu denen, die sich noch verstecken. Gefunden hat es sie noch nicht."
+        ],
+        "defeat": [
+          "Es hat mehr Mäuler, als du im Auge behalten kannst. Eines beißt in deine Waffe und gibt sie nicht mehr her, eines hat deinen Stiefel, und während du zerrst, holen die anderen Luft. Dann verlierst du den Boden und wirst weitergereicht, von Maul zu Maul, wie ein Bonbon unter gierigen Kindern. Es spuckt deine Schnallen aus. Es kaut deine Riemen weich. Als du um Hilfe schreist, verstummen alle Mäuler zugleich, als hätten sie etwas gehört, das man sich merken sollte.",
+          "Von da an trägt es dich mit sich herum. Es hat dich in eine Backe gesteckt, den Kopf nach draußen, schluckt dich nicht und lässt dich nicht los. Und während es unter den brennenden Bäumen dahinschlurft, beginnt es zu rufen. Es ruft mit deiner Stimme, deine letzten Worte, brüchig und voller Angst, wieder und wieder, erst aus einem Maul, dann aus zwölf.",
+          "Die Leute kommen. Natürlich kommen sie. Unter Wurzeln und aus trockenen Brunnen kriechen Mönche, Träger und eine Großmutter mit Schöpfkelle hervor, denn da draußen ist jemand in Not, und es klingt nach der Hilfe, die man ihnen geschickt hat. Sie sehen dein Gesicht zwischen den Zähnen, sie sehen, was dich hält, und was sie dabei empfinden, ist genau das, worauf der brennende Himmel gewartet hat. Bei Einbruch der Nacht hat der Wald doppelt so viele Mäuler, und jedes einzelne macht dich täuschend echt nach."
+        ],
+        "title": "Ruf aus zwölf Mäulern",
+        "reason": "Der Häscher trug dich in der Backe und lockte Opfer mit deiner Stimme"
+      },
+      "fr": {
+        "background": [
+          "La barque vous a laissé au nord de l'île, là où la jungle de Vanaspati descend jusqu'à l'eau. L'odeur vous a atteint avant l'image. La fumée rampe entre les arbres, le ciel rougeoie comme une forge, et de la forêt montent des voix, un très grand nombre de voix, dont pas une ne prie.",
+          "Avant le départ, le satrape vous a dit la vérité : ces bêtes sont son propre peuple. Quiconque perd espoir sous ce ciel peut être le prochain. La première qui vous barre la route n'a presque plus d'autre forme que des mains et des bouches, comme si sa dernière pensée avait été de se raccrocher à quelque chose. Le sentier, derrière elle, mène à ceux qui se cachent encore. Elle ne les a pas trouvés. Pas encore."
+        ],
+        "defeat": [
+          "Elle a plus de bouches que vous ne pouvez en surveiller. L'une mord votre arme et refuse de la rendre, une autre tient votre botte, et pendant que vous tirez, toutes les autres aspirent. Vos pieds quittent le sol, et l'on se passe votre corps de bouche en bouche, comme un bonbon entre enfants gourmands. La bête recrache vos boucles. Elle mâchonne vos sangles. Quand vous appelez à l'aide, toutes les bouches se taisent d'un coup, comme si elles venaient d'entendre une chose à retenir.",
+          "Dès lors, elle vous emporte. Elle vous a calé dans une joue, la tête dehors, et ne veut ni avaler ni lâcher. Et tandis qu'elle se traîne sous les arbres en feu, elle se met à appeler. Elle appelle avec votre voix, avec vos derniers mots, éraillés, terrifiés, encore et encore, d'une seule bouche d'abord, puis de douze.",
+          "Des gens viennent. Bien sûr qu'ils viennent. De sous les racines, du fond des puits à sec sortent des moines, des porteurs, une grand-mère armée d'une louche, car quelqu'un est en détresse, et l'on dirait la voix de ceux qu'on a envoyés les sauver. Ils voient votre visage entre les dents, ils voient ce qui le tient, et ce qu'ils éprouvent alors est exactement ce que le ciel en feu attendait. À la nuit tombée, la forêt compte deux fois plus de bouches, et toutes vous imitent à la perfection."
+        ],
+        "title": "Douze bouches, votre voix",
+        "reason": "Le pillard attire les villageois avec vos cris, votre tête dans la joue"
+      },
+      "zh": {
+        "background": [
+          "小船把你们送到岛的北岸，万相森国的树海一直长到了水边。还没看见，你就先闻到了那股气味。浓烟贴着地面在林间游走，天空红得像炉膛，森林里传来许许多多的声音，却没有一个是在祈祷。",
+          "出发之前，太守把真相告诉了你们：那些怪物，就是他的子民。在这片天空下，谁失去了希望，谁就可能是下一个。第一个拦住去路的家伙，除了手和嘴，几乎已经没有别的形状，仿佛它最后的念头，就是想抓住点什么。它身后的小路通向那些还躲着的人。它只是还没找到他们而已。"
+        ],
+        "defeat": [
+          "它的嘴太多，你根本看不过来。一张咬住你的武器不肯松口，一张叼走了你的靴子，你还在拉扯，其余的嘴已经一齐吸气。你双脚离了地，从这张嘴传到那张嘴，就像一颗糖在一群馋孩子中间传来传去。它吐掉你的搭扣，把皮带嚼得稀软。当你喊出救命的时候，所有的嘴同时安静了下来，像是听到了什么值得记住的东西。",
+          "从那以后，它便走到哪儿都带着你。它把你塞在一边腮帮子里，只露出脑袋，既不咽下去，也不放开。它在燃烧的树下拖着步子，开始呼喊。用的是你的声音，是你最后那句沙哑而惊恐的话，一遍又一遍，起先是一张嘴，后来是十二张嘴。",
+          "人们来了。怎么会不来呢？僧侣、挑夫，还有一个手里攥着汤勺的老奶奶，从树根底下、从枯井里钻了出来，因为外头有人遇险，听上去还正是被派来救他们的那个人。他们看见了牙缝间你的脸，也看见了叼着这张脸的是什么。那一刻涌上他们心头的东西，正是燃烧的天空一直在等的。入夜时，森林里的嘴多了一倍，每一张都能把你学得惟妙惟肖。"
+        ],
+        "title": "人人会学的惨叫",
+        "reason": "怪物把你含在腮里，用你的呼救声把躲藏的人们一个个骗了出来"
+      }
+    }
+  },
+  {
+    "battles": [2147614803],
+    "note": "Vanaspati - Boss 2: Terminus wrecker",
+    "text": {
+      "en": {
+        "background": [
+          "Deeper in the jungle the trees give way to the stones of an old holy place, and here the monks of Vanaspati kept their quiet for generations. The quiet is over. Soldiers of the Radiant Host have tried to hold the spot so that the last of the refugees could get away to the north, and you find their shields before you find them.",
+          "The Terminus wrecker does not hunt. It has no interest in who lives and who flees. It goes from one thing to the next, shrine, wall, water jar, bridge, and breaks it, with the thoroughness of someone who has understood that nothing will be needed anymore. Beyond it lies the only road to the villages. It lifts its head from the rubble and discovers that you are still in one piece."
+        ],
+        "defeat": [
+          "It needs a moment to work out how you are broken best. Fire is too quick. So a globe of foul water closes about you, and you hang inside it, kicking, while the blows land dull and slow and the whole forest bends in the curved wall like a picture held to a candle. When you have stopped kicking, the globe bursts, and you are poured out over the temple steps along with your boots.",
+          "Then it has an idea, perhaps its last. It picks you up by the legs. There is a bell in this place that the monks have rung every morning for three hundred years, and the wrecker rings it with you until it cracks. It knocks down the gate with you. It drives in the doors of the pilgrims' hostel with you, one after the other, and behind the last door there are people. You were sent here to bring them out. You arrive first, through the planks.",
+          "It puts you aside like a worn-out mallet when there is nothing left standing that is taller than a knee. The few who got away tell it in the villages as they saw it: the monster had a club, and the club wore the colors of the Scions. Nobody waits for rescue after that. And those who have stopped waiting, under such a sky, do not stay human for long."
+        ],
+        "title": "The Wrecker's Mallet",
+        "reason": "It swung you by the legs until every door in Vanaspati was broken"
+      },
+      "ja": {
+        "background": [
+          "樹海の奥で木々が途切れ、古い聖域の石組みが現れる。ヴァナスパティの僧たちが、幾世代にもわたって静けさを守ってきた場所だ。その静けさは、もうない。星戦士団の兵たちが、最後の避難民を北へ逃がすためにここで踏みとどまろうとしていた。彼らより先に見つかったのは、彼らの盾だった。",
+          "ターミナス・レッカーは狩りをしない。誰が生きて誰が逃げようと、関心がない。祠、塀、水瓶、橋と、順番にひとつずつ壊していく。もう何ひとつ必要にはならないのだと悟った者の、あの念入りさで。里へ通じる唯一の道は、その向こうだ。瓦礫から頭を上げた獣は、あなたがまだ壊れていないことに気づいた。"
+        ],
+        "defeat": [
+          "どう壊すのがいちばんいいか、獣は少し考えた。火では早すぎる。そこで濁った水の球があなたを包んだ。足をばたつかせて浮かぶあなたに、鈍くゆっくりと打撃が届く。丸い水の壁の向こうで、森が蝋燭にかざした絵のように歪んでいた。足が動かなくなると球は弾け、あなたは靴もろとも、寺の石段にぶちまけられた。",
+          "それから獣は、ひとつ思いついた。おそらくは最後の思いつきだ。両脚を掴んで、あなたを持ち上げる。ここには、僧たちが三百年の間、毎朝欠かさず撞いてきた鐘がある。獣はあなたでそれを撞いた。ひびが入るまで。あなたで門を倒し、あなたで巡礼宿の扉を端から打ち破った。最後の扉の奥には、人がいた。連れ出すために遣わされたはずのあなたは、誰よりも先に、板を突き破ってそこへ着いた。",
+          "膝より高いものがなくなると、使い減りした槌のように脇へ放り出された。逃げ延びたわずかな者は、里で見たままを語った。化け物は棍棒を持っていた。その棍棒は、暁の仲間の格好をしていた、と。それきり、救いを待つ者はいなくなった。そしてこの空の下、待つことをやめた者は、長くは人の姿でいられない。"
+        ],
+        "title": "終末の槌",
+        "reason": "両脚を掴んで振り回され、聖域の鐘と扉を残らず打ち壊させられた"
+      },
+      "de": {
+        "background": [
+          "Tiefer im Dschungel weichen die Bäume den Steinen einer alten heiligen Stätte, und hier haben die Mönche von Vanaspati seit Generationen ihre Stille gehütet. Mit der Stille ist es vorbei. Soldaten des Himmelsheers wollten den Ort halten, damit die letzten Flüchtlinge nach Norden entkommen, und du findest ihre Schilde, bevor du sie selbst findest.",
+          "Der Terminus-Verwüster jagt nicht. Wer lebt und wer flieht, ist ihm gleich. Er geht von einem Ding zum nächsten, Schrein, Mauer, Wasserkrug, Brücke, und zerbricht es, so gründlich wie jemand, der begriffen hat, dass nichts davon je wieder gebraucht wird. Hinter ihm liegt die einzige Straße zu den Dörfern. Er hebt den Kopf aus den Trümmern und entdeckt, dass du noch ganz bist."
+        ],
+        "defeat": [
+          "Er überlegt einen Moment, wie man dich am besten zerbricht. Feuer ginge zu schnell. Also schließt sich eine Kugel aus fauligem Wasser um dich, und du hängst darin und strampelst, während die Schläge dumpf und langsam ankommen und der ganze Wald sich in der runden Wand krümmt wie ein Bild vor einer Kerze. Als du nicht mehr strampelst, platzt die Kugel und gießt dich samt deinen Stiefeln über die Tempelstufen.",
+          "Dann hat er einen Einfall, vielleicht seinen letzten. Er hebt dich an den Beinen hoch. Es gibt hier eine Glocke, die die Mönche seit dreihundert Jahren jeden Morgen läuten, und der Verwüster läutet sie mit dir, bis sie springt. Mit dir schlägt er das Tor um. Mit dir drischt er die Türen der Pilgerherberge ein, eine nach der anderen, und hinter der letzten sind Menschen. Du solltest sie herausholen. Du kommst als Erstes bei ihnen an, quer durch die Bretter.",
+          "Als nichts mehr steht, was höher wäre als ein Knie, legt er dich weg wie einen verschlissenen Hammer. Die wenigen, die entkommen, erzählen es in den Dörfern so, wie sie es gesehen haben: Das Ungeheuer hatte eine Keule, und die Keule trug die Farben des Bundes der Morgenröte. Danach wartet niemand mehr auf Rettung. Und wer unter so einem Himmel das Warten aufgibt, bleibt nicht mehr lange ein Mensch."
+        ],
+        "title": "Der Hammer des Endes",
+        "reason": "Er schwang dich an den Beinen, bis jede Tür im Heiligtum zerbrochen war"
+      },
+      "fr": {
+        "background": [
+          "Au plus profond de la jungle, les arbres s'écartent devant les pierres d'un vieux lieu saint où les moines de Vanaspati gardaient le silence depuis des générations. Ce silence n'est plus. Des soldats de l'Ost rayonnant ont voulu tenir la place, le temps que les derniers réfugiés s'échappent vers le nord, et vous trouvez leurs boucliers avant de les trouver, eux.",
+          "Le destructeur de l'apocalypse ne chasse pas. Peu lui importe qui vit et qui fuit. Il va d'une chose à l'autre, autel, mur, jarre, passerelle, et la casse, avec l'application de celui qui a compris que plus rien ne servira jamais. Derrière lui passe la seule route vers les villages. Il relève la tête des décombres et découvre que vous êtes encore en un seul morceau."
+        ],
+        "defeat": [
+          "Il lui faut un instant pour décider comment vous casser au mieux. Le feu serait trop rapide. Une sphère d'eau croupie se referme donc sur vous, et vous y flottez en battant des jambes, tandis que les coups arrivent sourds et lents et que la forêt entière se tord sur la paroi ronde, comme une image devant une bougie. Quand vos jambes ne battent plus, la sphère éclate et vous répand sur les marches du temple, bottes comprises.",
+          "Puis il lui vient une idée, la dernière peut-être. Il vous empoigne par les jambes. Il y a ici une cloche que les moines sonnent chaque matin depuis trois cents ans, et le destructeur la sonne avec vous jusqu'à ce qu'elle se fende. Avec vous, il abat le portail. Avec vous, il enfonce une à une les portes de l'hospice des pèlerins, et derrière la dernière, il y a des gens. On vous avait chargé de les faire sortir. Vous arrivez jusqu'à eux, oui, à travers les planches.",
+          "Quand plus rien ne dépasse la hauteur d'un genou, il vous pose de côté comme un maillet usé. Les rares rescapés le racontent dans les villages tel qu'ils l'ont vu : le monstre tenait une massue, et la massue portait les couleurs des Héritiers de la Septième Aube. Après cela, plus personne n'attend de secours. Et sous un ciel pareil, qui cesse d'attendre ne reste pas longtemps humain."
+        ],
+        "title": "Le maillet de la fin",
+        "reason": "Il vous a pris par les jambes pour briser les portes du sanctuaire"
+      },
+      "zh": {
+        "background": [
+          "树海深处，林木让位给一片古老圣地的石阶。世世代代，万相森国的僧侣在这里守着一份清静。如今清静没有了。星战士团的士兵曾想守住此地，好让最后一批难民逃往北边。你先找到了他们的盾牌，然后才找到他们。",
+          "这只终末之兽不追猎。谁活着，谁逃了，它毫不关心。它只是从一样东西走到下一样东西，神龛、围墙、水缸、小桥，挨个砸烂，砸得一丝不苟，就像一个终于想通了的人：这些东西，以后全都用不上了。通往村落的唯一一条路就在它身后。它从瓦砾中抬起头来，发现你居然还是完整的。"
+        ],
+        "defeat": [
+          "它想了一会儿，该怎么砸你最合适。用火未免太快。于是一团浑浊的水球把你裹了进去，你悬在里面乱蹬，一下下重击传进来又闷又慢，整片森林在圆圆的水壁上扭曲变形，像一张凑近烛火的画。等你不再蹬腿，水球砰地破开，把你连同靴子一起泼在了寺院的石阶上。",
+          "接着它有了个主意，说不定也是它这辈子最后一个主意。它抓住两条腿把你拎了起来。这里有一口钟，僧侣们三百年来每天清晨都要敲响，怪物便拿你去撞，直撞到钟身开裂。它拿你砸倒山门，拿你把香客客栈的门板一扇扇砸穿。最后一扇门后面有人。你本来就是被派来接他们出去的，现在你果然到了，比谁都快，从门板中间穿过来的。",
+          "等再也没有一样东西高过膝盖，它就把你像一把用秃了的木槌似的丢到一旁。侥幸逃脱的几个人，在村里照实讲了自己看到的：那怪物拿着一根大棒，大棒身上穿的是拂晓的衣裳。从此再没有人等待救援。而在这样的天空下，不再等待的人，也做不了多久的人了。"
+        ],
+        "title": "终末的木槌",
+        "reason": "怪物攥着你的双腿当大槌，把圣地的钟和门砸了个精光"
+      }
+    }
+  },
+  {
+    "battles": [2147488698],
+    "note": "A Path Unveiled (Endwalker healer role quest) - Gleipnir, once the Padjal Ea-Sura-Supin",
+    "text": {
+      "en": {
+        "background": [
+          "Gleipnir's poison has been creeping through the Twelveswood for weeks. The beast binds the sick in chains that only death undoes, and it was a person once: Ea-Sura-Supin, who in their youth taught Kan-E-Senna that the horns of a Padjal are a gift. His love for the forest turned to bitterness, and the bitterness turned into this.",
+          "Now branches of the Guardian Tree have been grafted onto trees in every corner of the wood, and the last one you set in place yourself. In Everschade, beneath the great tree, the Elder Seedseer begins the rite that will raise the Irmin Hedge and wash the poison out. It takes time, and she must not be disturbed. Something snarls between the trunks. Only you and the Keeper of the Entwined Serpents stand in its way."
+        ],
+        "defeat": [
+          "The chains come before the beast does. They grow out of the moss, loop about your knees, then your throat, and each breath you draw through them tastes of rotten leaves. Gleipnir circles while you weaken. It has seen this often, and knows there is no hurry. Behind you Kan-E-Senna's voice falters, takes up the verse again, falters once more, and the Keeper is thrown over your head like a stick.",
+          "It does not eat you. It hauls you to the Guardian Tree and runs round and round the trunk with the chain in its teeth, until you are lashed to the bark like a notice. Then it lies down to wait. The poison goes through you and into the tree. You can feel the wood shudder at your back. Far above, in a forest that a child of Gridania is taught never to wound, leaves begin to come down, black ones, in the middle of the day.",
+          "All of Gridania walks past in the end, since all of Gridania must pack up and leave, and the road leads by. This is the one who was allowed to set the last branch, they tell their children. The moogles hold a whispered council and report that the elementals will not even take you for compost, kupo. Kan-E-Senna is led away by the arm, the last horned one to speak with the wood, and the wood is not answering. The gate closes behind the carts, and the trees do the rest."
+        ],
+        "title": "Not Even Compost",
+        "reason": "Gleipnir chained you to the Guardian Tree and poisoned it through you"
+      },
+      "ja": {
+        "background": [
+          "グレイプニルの毒気が、もう幾週も黒衣森を蝕んでいる。病んだ者を、死ぬまで解けない鎖で縛りつける偽神獣。だがそれは、かつて人だった。エア・スラ・スピン。幼いカヌ・エ・センナに、角は特別な贈り物なのだと教えた角尊だ。森への愛が恨みに変わり、恨みがこの姿になった。",
+          "いま、長老の木の枝は森の隅々の大樹に接ぎ木され、最後の一本はあなた自身の手で納められた。エバーシェイド、その大樹の下で、カヌ・エ・センナが六合結界を広げる儀式を始める。毒気はこれで祓われるはずだ。だが時間がかかる。その間、誰にも邪魔をさせてはならない。幹の間から、唸り声がした。立ちはだかるのは、あなたと白蛇の守人だけだ。"
+        ],
+        "defeat": [
+          "獣より先に、鎖が来た。苔の中から生え出して膝に絡み、やがて喉に絡み、吸い込む息はどれも腐葉の味がした。弱っていくあなたのまわりを、グレイプニルはゆっくりと巡る。何度も見てきた光景だ。急ぐ必要などない。背後でカヌ・エ・センナの祝詞が途切れ、また続き、ふたたび途切れた。白蛇の守人が、棒切れのように頭上を飛んでいく。",
+          "喰らいはしなかった。長老の木まで引いていくと、鎖を咥えて幹のまわりをぐるぐると駆け、あなたを張り紙のように樹皮へ括りつける。そして寝そべり、待った。毒はあなたを通って、木へと流れ込んでいく。背中に、幹の震えが伝わってくる。傷つけてはならぬとグリダニアの子なら誰もが教わる森で、真昼だというのに、はるか頭上から、黒い葉が落ち始めた。",
+          "やがて、グリダニアの民がひとり残らず前を通っていった。荷をまとめて出ていくほかなく、道はここを通るしかないのだ。あれが最後の枝を任された人だよ、と親が子に教える。モーグリたちはひそひそと相談し、精霊は堆肥としても要らないと言っているクポ、と伝えた。カヌ・エ・センナは腕を引かれて去っていく。森の声を聞く最後の角尊に、森はもう何も答えない。荷車の列の後ろで門が閉じ、あとのことは、木々が片づけた。"
+        ],
+        "title": "堆肥にもならぬ者",
+        "reason": "長老の木に鎖で括られ、その身を通して森へ毒を流し込まれた"
+      },
+      "de": {
+        "background": [
+          "Seit Wochen kriecht Gleipnirs Gift durch den Finsterwald. Die Blasphemität legt die Kranken in Ketten, die nur der Tod löst, und sie war einmal ein Mensch: Ea-Sura-Supin, der einst der jungen Kan-E-Senna beibrachte, dass die Hörner der Padjal ein Geschenk sind. Seine Liebe zum Wald wurde zu Groll, und der Groll wurde zu diesem Tier.",
+          "Nun sind Zweige des Wächterbaums auf Bäume in jedem Winkel des Waldes gepfropft, den letzten hast du selbst eingesetzt. Im Immerschatten, unter dem großen Baum, beginnt die Älteste Saatseherin das Ritual, das den kosmischen Bannkreis errichten und das Gift auswaschen soll. Es braucht Zeit, und niemand darf sie stören. Zwischen den Stämmen knurrt etwas. Im Weg stehen ihm nur du und der Hüter der Weißen Viper."
+        ],
+        "defeat": [
+          "Die Ketten kommen vor der Bestie. Sie wachsen aus dem Moos, schlingen sich um deine Knie, dann um deinen Hals, und jeder Atemzug schmeckt nach faulem Laub. Gleipnir umkreist dich, während du schwächer wirst. Er hat das oft gesehen und weiß, dass es keine Eile hat. Hinter dir stockt Kan-E-Sennas Stimme, findet den Vers wieder, stockt erneut, und der Hüter fliegt über dich hinweg wie ein Stöckchen.",
+          "Er frisst dich nicht. Er zerrt dich zum Wächterbaum und läuft mit der Kette im Maul Runde um Runde um den Stamm, bis du an der Rinde klebst wie ein Aushang. Dann legt er sich hin und wartet. Das Gift geht durch dich hindurch in den Baum. Du spürst, wie das Holz in deinem Rücken schaudert. Und hoch oben, in einem Wald, den zu verletzen man in Gridania schon den Kindern verbietet, lösen sich am helllichten Tag schwarze Blätter.",
+          "Am Ende geht ganz Gridania an dir vorbei, denn ganz Gridania muss packen und fort, und die Straße führt hier entlang. Das da durfte den letzten Zweig einsetzen, erzählt man den Kindern. Die Mogrys halten flüsternd Rat und melden, die Gebieter wollten dich nicht einmal als Kompost, kupo. Kan-E-Senna wird am Arm davongeführt, die letzte Gehörnte, die mit dem Wald spricht, und der Wald gibt keine Antwort mehr. Hinter den Karren schließt sich das Tor, und den Rest erledigen die Bäume."
+        ],
+        "title": "Nicht mal als Kompost",
+        "reason": "Gleipnir kettete dich an den Wächterbaum und vergiftete ihn durch dich"
+      },
+      "fr": {
+        "background": [
+          "Depuis des semaines, le poison de Gleipnir s'insinue dans Sombrelinceul. L'Hérésiarque entrave les malades de chaînes que seule la mort défait, et il fut jadis quelqu'un : Ea-Sura-Supin, qui apprit à la jeune Kan-E-Senna que les cornes des Padjals sont un don. Son amour de la Sylve s'est changé en rancœur, et la rancœur en cette bête.",
+          "Les rameaux de l'Arbre gardien sont maintenant greffés aux quatre coins de la forêt, et vous avez posé le dernier de vos mains. Au Breuil de l'Ombre éternelle, sous le grand arbre, l'Oracle entame le rituel qui déploiera la Lice cardinale et lavera la forêt de son mal. Il faut du temps, et nul ne doit l'interrompre. Quelque chose gronde entre les troncs. Il n'y a, pour lui barrer la route, que vous et le gardien des Vipères enlacées."
+        ],
+        "defeat": [
+          "Les chaînes arrivent avant la bête. Elles poussent de la mousse, s'enroulent à vos genoux, puis à votre gorge, et chaque bouffée d'air a le goût des feuilles pourries. Gleipnir tourne autour de vous pendant que vos forces s'en vont. Il a souvent vu cela et sait que rien ne presse. Derrière vous, la voix de Kan-E-Senna vacille, reprend le verset, vacille encore, et le gardien passe au-dessus de votre tête comme un bout de bois qu'on lance.",
+          "Il ne vous dévore pas. Il vous tire jusqu'à l'Arbre gardien et court autour du tronc, la chaîne entre les crocs, jusqu'à vous plaquer contre l'écorce comme une affiche. Puis il se couche et attend. Le poison passe par vous pour entrer dans l'arbre. Vous sentez le bois frémir dans votre dos. Et tout là-haut, dans cette forêt qu'on apprend aux enfants de Gridania à ne jamais blesser, des feuilles se mettent à tomber, noires, en plein midi.",
+          "Pour finir, tout Gridania défile devant vous, car tout Gridania doit plier bagage, et la route passe par là. « C'est à ça qu'on avait confié le dernier rameau », explique-t-on aux petits. Les Mogs se concertent à voix basse et annoncent que les esprits ne veulent pas de vous, même comme compost, kupo. On emmène Kan-E-Senna par le bras, dernière à porter les cornes et à parler aux arbres, et les arbres ne répondent plus. La porte se referme derrière les charrettes. La Sylve se charge du reste."
+        ],
+        "title": "Même pas du compost",
+        "reason": "Gleipnir vous a lié à l'Arbre gardien pour l'empoisonner à travers vous"
+      },
+      "zh": {
+        "background": [
+          "格莱普尼尔的毒气在黑衣森林里蔓延了好几个星期。这头伪神兽用锁链捆住染病的人，唯有死亡才能解开。可它从前也是个人：艾阿·斯拉·斯皮恩，正是他当年告诉年幼的嘉恩·艾·神纳，头上的角是一份特别的礼物。他对森林的爱变成了怨，怨又变成了这副模样。",
+          "如今，长老树的枝条已经嫁接到森林各处的大树上，最后一枝是你亲手接上去的。在常影区的长老树下，幻术皇开始举行展开结界的仪式，要把毒气从森林里彻底洗净。仪式需要时间，容不得半点打扰。树干之间传来低吼。挡在它面前的，只有你和双蛇党的守护人。"
+        ],
+        "defeat": [
+          "锁链比野兽来得更早。它们从青苔里长出来，先缠上膝盖，再缠上喉咙，你吸进的每一口气都带着烂叶子的味道。格莱普尼尔绕着一点点虚弱下去的你踱步。这种场面它见得多了，知道用不着着急。身后，嘉恩·艾·神纳的祷词断了，接上，又断了，而那位守护人像根小树枝似的从你头顶飞了过去。",
+          "它没有吃你。它把你拖到长老树下，叼着锁链绕着树干一圈圈地跑，直到把你像张告示一样紧紧贴在树皮上。然后它趴下来，等着。毒穿过你的身体，流进了树里。你能感到背后的树干在发抖。这片森林，格里达尼亚的孩子从小就被教导绝不可以伤它分毫；此刻正当中午，高高的树冠上却开始飘落叶子，一片片，全是黑的。",
+          "到最后，全格里达尼亚的人都从你面前走过，因为全格里达尼亚的人都得收拾家当离开，而路只有这一条。大人指给孩子看：最后那根树枝，当初就是交给了这位。莫古力们凑在一起嘀咕了一阵，转告大家：精灵说了，拿来当堆肥都不要，库啵。嘉恩·艾·神纳被人搀着离去，她是最后一个能与森林说话的人，而森林已经不再回答。大车走远，城门关上，剩下的事，就交给树木了。"
+        ],
+        "title": "当堆肥都不要",
+        "reason": "格莱普尼尔把你锁在长老树上，让毒穿过你的身体流进森林"
+      }
+    }
+  },
+  {
+    "battles": [2147488706],
+    "note": "The Gift of Mercy (Endwalker melee role quest) - Charlet, Fordola's childhood friend",
+    "text": {
+      "en": {
+        "background": [
+          "Charlet was the gentle one. While Fordola and his brother Ansfrid joined the Crania Lupi to win a place in the world by force, he could not bring himself to hurt a fly, and they left him behind to keep him out of it. Then they died, one after another. He lived, called himself a coward for it, and in the end despair made him a blasphemy.",
+          "Even so he has killed nobody. He has hidden himself away in the mountains, as if something inside him still remembered. Now he has been found, and is fleeing toward Specula Imperatoris, where villages lie within reach. M'naago's unit is spent. Fordola means to stop him herself, whatever it costs her, and has asked for your help. Raubahn is at your side. Nobody here wants to do this."
+        ],
+        "defeat": [
+          "He does not want to fight you. He howls, and covers his face, and strikes out blindly with arms that have become far too strong, and one of those blows finds you. It is over before he looks. “Coward,” he mumbles, “coward,” and for a time you do not know which of you he means. Then he nudges you with one finger. He nudges you again. Nothing like this has ever happened to him before.",
+          "He thinks, perhaps, that you are Ansfrid. He drags you up the stairs of the old imperial watchtower by the collar and sits you against the parapet, where a sentry would sit. He puts your helmet on your head, the wrong way round. Whenever you tip over he sets you up again, a little harder each time, because you will not answer him. The soldiers in the yard below watch it for an hour. No one gives an order. What order would you give?",
+          "Fordola comes up the stairs alone. She looks at you with your crooked helmet and at her friend, and she lays down her sword, since she has nothing left to say to him. He had never killed anyone. That was all he had, the one thing that set him apart from the rest of them, and you have taken it from him by being too slow. At dawn he climbs down on the side where the lights of Ala Ghiri are. He has found out that it is easy."
+        ],
+        "title": "The Gentle Boy's First",
+        "reason": "Charlet never harmed a soul, until you were too slow to stop him"
+      },
+      "ja": {
+        "background": [
+          "チャーレットは優しい若者だった。兄のアンスフリッドやフォルドラが、力ずくで居場所を勝ち取ろうと髑髏連隊に入ったときも、虫一匹殺せない彼だけは、巻き込むまいとして置いていかれた。やがて仲間たちは次々と死んだ。生き残った彼は自分を臆病者と呼び、ついには絶望の底で、偽神獣へと転じた。",
+          "それでも彼は、まだ誰ひとり殺していない。内側の何かが覚えているのか、山深くに身を隠していたのだ。だが今、見つかった彼は、集落にも近いスペキュラ・インペラトリスへと逃げていく。メ・ナーゴの隊は、もう戦えない。フォルドラは己の手で止める覚悟を決め、あなたに力を貸してくれと頼んだ。隣にはラウバーンがいる。こんな戦いを望む者は、ここにはひとりもいない。"
+        ],
+        "defeat": [
+          "戦いたくなどないのだ。吼え、顔を覆い、強くなりすぎた腕をでたらめに振り回す。そのうちの一撃が、あなたに当たった。彼が目を開けたときには、もう終わっていた。「臆病者……臆病者……」その呟きがどちらに向けられたものか、しばらくはわからない。やがて、指先であなたをつつく。もう一度つつく。こんなことは、彼にとって生まれて初めてだった。",
+          "兄だと思っているのかもしれない。襟首を掴んで帝国の古い監視塔の階段を引きずり上げ、見張りが座るはずの胸壁に、あなたをもたせかけた。兜を拾って、前後を逆にかぶせる。倒れるたびに座り直させ、返事がないので、そのたびに少しずつ手荒になっていく。下の広場の兵たちは、一刻ほどもそれを見上げていた。号令をかける者はいない。いったい何と命じればいいというのか。",
+          "フォルドラがひとりで階段を上ってきた。兜の曲がったあなたを見て、友を見て、それから剣を置いた。かける言葉が、もう残っていなかったのだ。彼は誰も殺したことがなかった。仲間の誰とも違う、ただひとつの誇りだったそれを、あなたが遅すぎたせいで、あなたが奪ってしまった。夜明け、彼はアラギリの灯が見える側から塔を降りていく。やってみれば簡単なことだと、知ってしまったから。"
+        ],
+        "title": "優しき者の一人目",
+        "reason": "誰も傷つけなかったチャーレットに、初めての死を与えさせてしまった"
+      },
+      "de": {
+        "background": [
+          "Charlet war der Sanfte. Als Fordola und sein Bruder Ansfrid zu den Wolfsschädeln gingen, um sich mit Gewalt einen Platz in der Welt zu erkämpfen, ließen sie ihn zurück, denn er konnte keiner Fliege etwas zuleide tun. Dann starben sie, einer nach dem anderen. Er blieb am Leben, nannte sich dafür einen Feigling, und am Ende machte die Verzweiflung ihn zur Blasphemität.",
+          "Getötet hat er trotzdem noch niemanden. Er hat sich in den Bergen verkrochen, als würde sich etwas in ihm erinnern. Nun wurde er entdeckt und flieht zur Specula Imperatoris, und von dort sind es nur ein paar Schritte zu den Dörfern. M'naagos Trupp ist am Ende. Fordola will ihn selbst aufhalten, koste es, was es wolle, und hat dich um Hilfe gebeten. Raubahn steht neben dir. Niemand hier will das tun."
+        ],
+        "defeat": [
+          "Er will nicht gegen dich kämpfen. Er heult, hält sich das Gesicht zu und schlägt blind um sich, mit Armen, die viel zu stark geworden sind, und einer dieser Schläge trifft dich. Es ist vorbei, bevor er hinsieht. „Feigling“, murmelt er, „Feigling“, und eine Zeit lang ist nicht klar, wen von euch beiden er meint. Dann stupst er dich mit einem Finger an. Er stupst noch einmal. So etwas ist ihm noch nie passiert.",
+          "Vielleicht hält er dich für Ansfrid. Er schleift dich am Kragen die Treppe des alten kaiserlichen Wachturms hinauf und setzt dich an die Brüstung, dorthin, wo ein Posten sitzen würde. Er stülpt dir den Helm über, verkehrt herum. Wann immer du umkippst, richtet er dich wieder auf, jedes Mal ein wenig gröber, weil du ihm nicht antwortest. Die Soldaten im Hof sehen eine Stunde lang zu. Niemand gibt einen Befehl. Welchen denn auch?",
+          "Fordola kommt allein die Treppe herauf. Sie sieht dich mit deinem schiefen Helm, sie sieht ihren Freund, und sie legt das Schwert hin, denn sie hat ihm nichts mehr zu sagen. Er hatte nie jemanden getötet. Es war alles, was er besaß, das Einzige, was ihn von den anderen unterschied, und du hast es ihm genommen, weil du zu langsam warst. Im Morgengrauen klettert er auf der Seite hinunter, auf der die Lichter von Ala Ghiri liegen. Er weiß jetzt, dass es leicht ist."
+        ],
+        "title": "Sein erstes Opfer",
+        "reason": "Charlet tat nie jemandem etwas, bis du zu langsam warst"
+      },
+      "fr": {
+        "background": [
+          "Charlet était le doux de la bande. Quand Fordola et son frère Ansfrid ont rejoint les Crânes pour se tailler une place dans le monde par la force, ils l'ont laissé derrière eux, lui qui n'aurait pas fait de mal à une mouche. Puis ils sont morts, l'un après l'autre. Il a survécu, s'est traité de lâche, et le désespoir a fini par faire de lui un Hérésiarque.",
+          "Malgré tout, il n'a encore tué personne. Il se terrait dans la montagne, comme si quelque chose en lui se souvenait. On vient de le retrouver, et il fuit vers Specula Imperatoris, à deux pas des hameaux. L'escouade de M'naago n'en peut plus. Fordola veut l'arrêter elle-même, quoi qu'il lui en coûte, et vous a demandé votre aide. Raubahn est à vos côtés. Ici, personne n'a envie de faire ce qu'il y a à faire."
+        ],
+        "defeat": [
+          "Il ne veut pas se battre. Il hurle, se cache le visage et frappe à l'aveugle, avec des bras devenus beaucoup trop forts, et l'un de ces coups vous trouve. C'est fini avant qu'il ait regardé. « Lâche... lâche... », marmonne-t-il, et l'on ne sait pas bien de qui il parle. Puis il vous pousse du bout du doigt. Il pousse encore. Jamais une chose pareille ne lui était arrivée.",
+          "Peut-être vous prend-il pour son frère. Il vous traîne par le col dans l'escalier de la vieille tour de guet impériale et vous assied contre le parapet, à la place d'une sentinelle. Il vous remet votre casque, à l'envers. Chaque fois que vous basculez, il vous redresse, un peu plus brutalement, parce que vous ne lui répondez pas. Dans la cour, les soldats regardent cela pendant une heure. Personne ne donne d'ordre. Quel ordre donner ?",
+          "Fordola monte seule les marches. Elle vous voit, avec ce casque de travers, elle voit son ami, et elle pose son épée, car elle n'a plus rien à lui dire. Il n'avait jamais tué personne. C'était tout ce qu'il possédait, la seule chose qui le distinguait des autres, et votre lenteur la lui a volée. À l'aube, il descend du côté où brillent les lumières d'Ala Ghiri. Il sait, à présent, que c'est facile."
+        ],
+        "title": "La première fois du doux",
+        "reason": "Charlet n'avait jamais tué personne, avant que vous tardiez trop"
+      },
+      "zh": {
+        "background": [
+          "查莱特是他们当中最温和的一个。当年芙朵拉和他的哥哥安瑟弗里特加入骷髅连队，想凭武力在世上挣得一席之地，却把连只苍蝇都不忍心拍的他留了下来，不愿让他卷进去。后来，他们一个接一个地死了。他活了下来，为此骂自己是胆小鬼，最后在绝望中变成了伪神兽。",
+          "即便如此，他至今没有杀过一个人。他躲进深山，仿佛心底还有什么东西记得自己是谁。如今他被人发现，正逃向御制监望塔，而那附近就有村落。梅·娜格的小队已经筋疲力尽。芙朵拉决意不惜代价亲手拦住他，并请求你助她一臂之力。劳班站在你身旁。在场的人，没有一个愿意打这一仗。"
+        ],
+        "defeat": [
+          "他不想和你打。他嚎叫着，捂住脸，胡乱挥舞那双变得太过有力的手臂，其中一下偏偏打中了你。等他睁开眼，一切已经结束了。“胆小鬼……胆小鬼……”他喃喃地说，一时也分不清说的是你还是他自己。然后，他用一根手指推了推你。又推了推。这样的事，他这辈子还是头一回遇到。",
+          "也许他把你当成了哥哥。他揪着你的领子，一级一级拖上帝国留下的旧瞭望塔，让你靠着墙垛坐好，那本是哨兵的位置。他捡起头盔给你戴上，前后戴反了。你每歪倒一次，他就把你扶正一次，因为你总不答话，他的手一次比一次重。塔下院子里的士兵们看了足足一个钟头，没有人下令。可这种时候，又能下什么命令呢？",
+          "芙朵拉独自走上台阶。她看看头盔歪斜的你，又看看自己的朋友，把剑放在了地上，因为她已经没有话可以对他说了。他从来没有杀过人。那是他仅有的东西，是他与其他人唯一的不同，而你慢了一步，就让他连这个也丢了。天亮时，他从看得见阿拉基利灯火的那一侧爬下了塔。他现在知道了，原来这件事很容易。"
+        ],
+        "title": "老实人的第一条命",
+        "reason": "查莱特从没伤过人，直到你慢了一步，成了他手下的头一个"
+      }
+    }
+  },
+  {
+    "battles": [2147488696],
+    "note": "To Calmer Seas (Endwalker tank role quest) - the Indigo Beast, once the queen of the Sahagin",
+    "text": {
+      "en": {
+        "background": [
+          "The Sahagin queen was about to spawn when despair took her, and what she became has sunk ships and slain fishermen and her own brood alike. The Maelstrom's guns have driven the Indigo Beast into Sastasha, a grotto with one mouth and no villages near it. Merlwyb brought you here in person. She means to fire the last shot herself, so that no Sahagin need bear the guilt of killing a mother.",
+          "More hangs on this than one monster. If the Crushing Tide can be shown that their queen is cursed and not blessed, Sahagin and Lominsan may yet share one island in peace. But Speaker Doww, her most loyal priest, went in ahead of you to beg her mercy. You can hear, from the dark, that he did not get it."
+        ],
+        "defeat": [
+          "She fights as the sea fights, without anger and without pause. A wave picks you up and puts you into the wall. The backwash takes you out, and the next one puts you into it again, a little lower. Merlwyb's pistol cracks twice and is drowned. When the water finally lies still, you are floating in it, and the Indigo Beast lowers her great head and looks you over, one eye at a time, with something dreadfully like concern.",
+          "She has mistaken you for one of hers. She rolls you through the tide pools to where the eggs should have been and packs wet weed around you. She nudges you to swim. You do not swim. She nudges harder, and knocks you off the ledge, and fetches you back, and knocks you off again, as one teaches a slow hatchling, while your armor comes away on the barnacles. By the fifth lesson she has lost patience, and sweeps you out of the nest with the broken shells.",
+          "Two warriors of the Crushing Tide fish you out at the mouth of the cave. They had come full of doubt. Now they hold up a shorewalker who was judged by the queen mother and thrown out with the rubbish, and there is no more doubt. “Psssh! Even her ssspawn-water will not have it!” They carry you round the reefs on a net between two spears, from shoal to shoal. Merlwyb signs the order to man the batteries that same night. Nobody on Vylbrand speaks of one great ship again."
+        ],
+        "title": "The Worst of the Brood",
+        "reason": "The Sahagin queen gave you five lessons and swept you out with the shells"
+      },
+      "ja": {
+        "background": [
+          "サハギン族の女王は、産卵を間近に控えたまま絶望に呑まれた。成り果てた姿は船を沈め、漁師も、我が子であるはずのサハギン族も、見境なく殺していく。黒渦団の砲撃は、その蒼茫の獣をサスタシャ浸食洞へと追い込んだ。入口はひとつ、近くに集落はない。あなたを伴ってきたメルウィブは、最後の一発を自ら撃つつもりでいる。サハギン族の誰にも、母殺しの業を負わせないために。",
+          "懸かっているのは、獣一匹のことだけではない。女王の変貌が祝福ではなく呪いだと海嘯派に示せれば、人とサハギン族は、ひとつの島でともに生きられるかもしれない。だが、誰よりも女王に忠実だった司祭ドォウが、慈悲を乞おうと先に入っていった。慈悲が与えられなかったことは、闇の奥から聞こえた声でわかった。"
+        ],
+        "defeat": [
+          "海そのもののような戦い方だった。怒りもなく、休みもない。波があなたを持ち上げて岩壁へ叩きつけ、引き波がさらい、次の波が、さっきより少し低いところへまた叩きつける。メルウィブの銃声が二度響き、水音に呑まれた。ようやく水面が静まったとき、あなたはそこに浮かんでいた。蒼茫の獣は巨大な頭を下げ、片目ずつ、しげしげとあなたを眺める。恐ろしいことに、それは気遣いにしか見えなかった。",
+          "我が子と間違えたのだ。潮だまりを転がして、卵が並ぶはずだった場所まで運び、濡れた海藻で包み込む。泳げ、と鼻先で押す。泳がない。もっと強く押して岩棚から突き落とし、連れ戻してはまた突き落とす。呑み込みの悪い稚魚にそうするように。鎧はフジツボに引っかかって剥がれていった。五度目の稽古で、母はとうとう愛想を尽かし、割れた殻と一緒にあなたを巣から掃き出した。",
+          "洞窟の口で、海嘯派の戦士がふたり、あなたを網で掬い上げた。迷いを抱えてやって来た者たちだ。だが手の中にあるのは、母なる女王に裁かれ、屑と一緒に捨てられた陸の者。もう迷いはない。「フスィーッ！　母は、産湯にすら入れてくださらぬとよ！」槍と槍の間に網を張り、あなたを載せて、岩礁から岩礁へと見せて回った。その夜のうちに、メルウィブは砲台に兵を就ける命令書へ署名する。ひとつの大きな船の話は、バイルブランド島ではもう誰も口にしない。"
+        ],
+        "title": "出来損ないの稚魚",
+        "reason": "蒼茫の母に五度泳ぎを教わり、割れた卵の殻と一緒に掃き出された"
+      },
+      "de": {
+        "background": [
+          "Die Königin der Sahagin stand kurz vor dem Laichen, als die Verzweiflung sie holte, und was aus ihr wurde, versenkt Schiffe und tötet Fischer wie die eigene Brut. Die Geschütze des Mahlstroms haben die Indigo-Bestie in die Sastasha-Höhle getrieben, wo es nur einen Ausgang gibt und keine Dörfer. Merlwyb hat dich selbst hergebracht. Den letzten Schuss will sie abgeben, damit kein Sahagin die Schuld am Tod der Mutter tragen muss.",
+          "Es geht um mehr als ein Ungeheuer. Begreifen die Sturzsee-Sahagin, dass ihre Königin verflucht ist und nicht gesegnet, könnten beide Völker doch noch in Frieden auf einer Insel leben. Doch Doww, ihr treuester Priester, ist vorausgegangen, um sie um Gnade zu bitten. Aus der Dunkelheit hast du gehört, dass er keine bekam."
+        ],
+        "defeat": [
+          "Sie kämpft, wie das Meer kämpft, ohne Zorn und ohne Pause. Eine Welle hebt dich hoch und wirft dich an die Wand. Der Sog holt dich heraus, und die nächste wirft dich wieder dagegen, ein Stück tiefer. Merlwybs Pistole knallt zweimal und geht unter. Als das Wasser endlich stillliegt, treibst du darin, und die Indigo-Bestie senkt den gewaltigen Kopf und betrachtet dich, erst mit dem einen Auge, dann mit dem anderen, mit etwas, das furchtbar nach Sorge aussieht.",
+          "Sie hält dich für eines ihrer Kinder. Sie rollt dich durch die Gezeitenbecken dorthin, wo die Eier hätten liegen sollen, und packt dich in nassen Tang. Sie stupst dich an, du sollst schwimmen. Du schwimmst nicht. Sie stupst fester, stößt dich vom Sims, holt dich zurück und stößt dich wieder hinunter, wie man es einer begriffsstutzigen Larve beibringt, während deine Rüstung an den Seepocken hängen bleibt. Nach der fünften Stunde ist ihre Geduld zu Ende, und sie fegt dich mit den zerbrochenen Schalen aus dem Nest.",
+          "Vor der Höhle fischen dich zwei Krieger der Sturzsee-Sahagin heraus. Sie waren voller Zweifel gekommen. Nun halten sie eine flossenlose Kreatur in den Händen, über die ihre Mutter geurteilt und die sie zum Abfall geworfen hat, und der Zweifel ist fort. „Sssh! Nicht mal in ihrem Laichwasser will sie das haben!“ In einem Netz zwischen zwei Speeren tragen sie dich von Riff zu Riff. Noch in derselben Nacht lässt Merlwyb die Batterien bemannen. Von einem gemeinsamen Schiff spricht auf Vylbrand niemand mehr."
+        ],
+        "title": "Das dümmste der Brut",
+        "reason": "Die Königin gab dir fünf Schwimmstunden und fegte dich aus dem Nest"
+      },
+      "fr": {
+        "background": [
+          "La reine des Sahuagins allait pondre quand le désespoir l'a prise, et ce qu'elle est devenue coule les navires et massacre les pêcheurs autant que sa propre engeance. Les canons du Maelstrom ont rabattu l'abomination de l'Indigo dans Sastasha, une grotte à une seule issue, loin de tout hameau. Merlwyb a tenu à vous accompagner en personne. Elle tirera la dernière balle, pour qu'aucun Sahuagin n'ait à porter le meurtre d'une mère.",
+          "Il y va de bien plus que d'un monstre. Si les Fils du mascaret comprennent que leur reine est maudite et non bénie, les deux peuples pourront peut-être partager l'île en paix. Mais maître Doww, le plus fidèle de ses prêtres, est entré avant vous pour implorer sa pitié. Au cri qui est sorti des ténèbres, vous savez qu'il ne l'a pas obtenue."
+        ],
+        "defeat": [
+          "Elle se bat comme la mer se bat, sans colère et sans répit. Une vague vous soulève et vous plaque contre la paroi. Le ressac vous en arrache, et la suivante vous y remet, un peu plus bas. Le pistolet de Merlwyb claque deux fois, puis se noie. Quand l'eau redevient étale, vous y flottez, et l'abomination baisse son énorme tête et vous examine, un œil après l'autre, avec quelque chose qui ressemble affreusement à de la sollicitude.",
+          "Elle vous a pris pour l'un de ses petits. Elle vous roule de flaque en flaque jusqu'à l'endroit où auraient dû reposer les œufs et vous borde d'algues humides. Du museau, elle vous invite à nager. Vous ne nagez pas. Elle pousse plus fort, vous fait tomber de la corniche, vous rapporte et vous en pousse encore, comme on instruit un alevin un peu lent, pendant que votre armure reste accrochée aux balanes. À la cinquième leçon, elle perd patience et vous balaie hors du nid avec les coquilles brisées.",
+          "À l'entrée de la grotte, deux guerriers des Fils du mascaret vous repêchent. Ils étaient venus pleins de doutes. Ils tiennent maintenant une de ces créatures sans branchies que leur mère a jugées et jetées aux ordures, et ils ne doutent plus. « Fsshhh ! Même dans ssson eau de ponte, elle n'en veut pas ! » On vous promène de récif en récif, dans un filet tendu entre deux lances. Le soir même, Merlwyb fait armer les batteries. Sur Vylbrand, plus personne ne parle d'un seul et même navire."
+        ],
+        "title": "Le cancre de la couvée",
+        "reason": "Après cinq leçons de nage, la reine vous a balayé avec les coquilles"
+      },
+      "zh": {
+        "background": [
+          "鱼人族的女王临近产卵时，被绝望吞没了。变成怪物的她击沉船只，杀害渔民，也杀害自己的孩子。黑涡团的炮火把这头苍茫之兽赶进了沙斯塔夏溶洞，那里只有一个出口，附近也没有村落。梅尔维布亲自带你来到这里。最后一枪她打算自己来开，这样就没有哪个鱼人需要背负弑母的罪。",
+          "这一战关系到的不只是一头怪物。只要能让海啸派明白，女王的变化是诅咒而不是恩赐，鱼人族与利姆萨·罗敏萨的人或许就能在同一座岛上和平共处。可是对女王最忠心的祭司夺武抢先一步进了洞，去求她开恩。黑暗深处传来的声音已经告诉你，他没有求到。"
+        ],
+        "defeat": [
+          "她打起来就像大海本身，不动怒，也不停歇。一个浪头把你托起来拍在岩壁上，退潮把你卷下来，下一个浪头又把你拍回去，位置比刚才低一点。梅尔维布的枪响了两声，就被水声淹没了。等水面终于平静下来，你漂在上头，苍茫之兽垂下巨大的头，先用一只眼睛，再用另一只眼睛打量你，那神情可怕得很，竟像是在担心。",
+          "她把你错认成了自己的孩子。她推着你滚过一个个潮水坑，来到本该摆满鱼卵的地方，用湿漉漉的海草把你裹好，又用鼻尖顶顶你，叫你游。你不游。她顶得更重，把你从岩台上顶了下去，捞回来，再顶下去，就像教一条笨头笨脑的小鱼苗，而你的铠甲全挂在了藤壶上。上到第五堂课，她终于没了耐心，把你和碎卵壳一起扫出了窝。",
+          "洞口，两个海啸派的战士把你捞了起来。他们来的时候满心疑虑，现在手里却捧着一个陆上的家伙，母亲亲自裁断过，然后和垃圾一块儿丢了出来。疑虑一下子全没了。“嘶——！连她的产卵水都嫌你脏！”他们用两支长矛撑起一张网兜着你，一片礁石接一片礁石地展示过去。当天夜里，梅尔维布签下了炮台备战的命令。在这座岛上，再也没有人提起“同乘一条大船”的话了。"
+        ],
+        "title": "最笨的那条鱼苗",
+        "reason": "鱼人女王教了你五遍游泳，最后把你跟碎卵壳一起扫地出门"
+      }
+    }
+  },
+  {
+    "battles": [2147488705],
+    "note": "Laid to Rest (Endwalker physical ranged role quest) - Izanami, once Minato of Isari",
+    "text": {
+      "en": {
+        "background": [
+          "Today Doma buries those who never came home. Hien has gone from village to village collecting what the conscripts left behind, a brush, a plane, a wooden sword, and has learned every name by heart. The tokens are to be laid to rest in the Swallow's Compass, where otherwise only lords may lie. The mourners are already on the road.",
+          "One woman came early. Kisei, whose daughter-in-law Minato turned into the blasphemy they call Izanami, bowed before Hien, begged his pardon and drew a dagger. Yugiri cut her down, which was exactly what the old woman wanted. Izanami has always shunned a fight, but not this one, not with her mother's blood on the stones. The wailing comes closer between the pillars, and the procession is only a malm away."
+        ],
+        "defeat": [
+          "Grief has made her quicker than anything alive. You see a sleeve, or a wing, and you are on your back among the offering stands. She does not strike like a warrior. She slaps and tears and shakes you by the front of your coat, as you shake somebody who must know where a thing has been put, and then she lets you drop and takes hold of you again. Whatever she is asking, you are not the one who can tell her.",
+          "When she has finished with you she turns to the gifts. She lifts them one after another, the brush, the plane, the wooden sword, smells them, and puts them in your lap, for none of them is his. They fill your arms, they cover your boots. Your own weapon she lays on top of the heap with all the rest. Then she gathers up Kisei and is gone over the roofs, and it is very quiet.",
+          "So the mourners find it. They had washed their faces and put on their best. Before the altar of the kings someone sits bent under a hundred keepsakes, with a stranger's name card stuck to their forehead, and nobody can say which dead man is meant. A child puts a rice cake in front of you, to be polite. Hien tries to begin the first name, and cannot find its token, and starts again. In the third row a widow has stopped weeping. She is staring at the sky, and those beside her are edging away."
+        ],
+        "title": "Mourned by Mistake",
+        "reason": "Izanami heaped the relics of the dead on you, and the mourners came"
+      },
+      "ja": {
+        "background": [
+          "今日、ドマは帰らなかった者たちを弔う。ヒエンは村から村へと歩き、徴兵された者が残していった品を預かってきた。絵筆、鉋、木刀。そして、すべての名を覚えた。遺品が納められるのはガンエン廟、本来なら領主しか眠ることのない場所だ。参列者たちは、もう道の途中にいる。",
+          "ひとりだけ、早く着いた女がいた。キセイ。義理の娘ミナトは、イザナミと呼ばれる偽神獣に転じている。老女はヒエンの前にひれ伏して詫び、短刀を抜き、ユウギリに斬られた。それこそが狙いだった。いつも戦いを避けてきたイザナミも、母の血が石を濡らしているとなれば話は別だ。柱の間を、嘆く声が近づいてくる。弔いの列は、もうすぐそこまで来ている。"
+        ],
+        "defeat": [
+          "悲しみは、彼女を生きているどんなものより速くした。袖か、翼か、何かが見えたと思ったときには、供物台の間に仰向けに倒れていた。戦士の打ち方ではない。平手で打ち、掻きむしり、胸倉を掴んで揺さぶる。大事なものの在り処を知っているはずの相手にそうするように。手を離し、また掴む。何を尋ねているにせよ、答えられるのはあなたではなかった。",
+          "あなたに飽きると、彼女は遺品へ向き直った。絵筆、鉋、木刀。ひとつずつ持ち上げて匂いを嗅ぎ、あの人のものではないと知って、あなたの膝に置いていく。腕が埋まり、靴が隠れた。あなたの武器も、ほかの品と同じように山のてっぺんへ載せられた。それから彼女はキセイを抱き上げ、屋根の向こうへ消えた。あとには、ひどく静かな廟が残った。",
+          "参列者が目にしたのは、その光景だ。顔を洗い、いちばんいい着物を着てきた人々の前で、王たちの祭壇の下に、誰かが百もの形見に埋もれてうなだれている。額には知らない名を書いた札が貼りついていて、どの死者のつもりなのか、誰にもわからない。子供が行儀よく、あなたの前に餅をひとつ供えた。ヒエンは最初の名を読み上げようとし、その遺品を見つけられず、また始めからやり直す。三列目で、ひとりの寡婦が泣くのをやめた。じっと空を見つめている。隣の者たちが、少しずつ離れ始めた。"
+        ],
+        "title": "間違えられた弔い",
+        "reason": "イザナミに死者の形見を積み上げられ、その姿で参列者に拝まれた"
+      },
+      "de": {
+        "background": [
+          "Heute begräbt Doma alle, die nie heimkehrten. Hien ist von Dorf zu Dorf gegangen und hat eingesammelt, was die Zwangsrekruten zurückließen, einen Pinsel, einen Hobel, ein Holzschwert, und er hat jeden Namen auswendig gelernt. Die Andenken sollen im Kompass der Schwalbe ruhen, wo sonst nur Herrscher liegen. Die Trauernden sind schon unterwegs.",
+          "Eine Frau kam zu früh. Kisei, deren Schwiegertochter Minato zu der Blasphemität wurde, die man Izanami nennt, verneigte sich vor Hien, bat um Vergebung und zog einen Dolch. Yugiri streckte sie nieder, und genau das hatte die Alte gewollt. Izanami ist bisher jedem Kampf ausgewichen, diesem nicht, nicht mit dem Blut ihrer Mutter auf den Steinen. Das Klagen kommt zwischen den Säulen näher, und der Trauerzug ist keine Meile mehr entfernt."
+        ],
+        "defeat": [
+          "Die Trauer hat sie schneller gemacht als alles, was lebt. Du siehst einen Ärmel, vielleicht auch einen Flügel, und liegst schon auf dem Rücken zwischen den Opfertischen. Sie schlägt nicht zu wie eine Kriegerin. Sie ohrfeigt, sie reißt, sie packt dich am Kragen und schüttelt dich, wie man jemanden schüttelt, der doch wissen muss, wo etwas hingekommen ist. Dann lässt sie dich fallen und greift wieder zu. Was immer sie fragt, du kannst es ihr nicht sagen.",
+          "Als sie mit dir fertig ist, wendet sie sich den Andenken zu. Sie hebt eines nach dem anderen auf, den Pinsel, den Hobel, das Holzschwert, riecht daran und legt es dir in den Schoß, denn keines gehörte ihm. Bald sind deine Arme voll und deine Stiefel verschwunden. Deine eigene Waffe legt sie obenauf, zu allem anderen. Dann nimmt sie Kisei in die Arme und ist über die Dächer fort, und es wird sehr still.",
+          "So finden es die Trauernden vor. Sie haben sich die Gesichter gewaschen und ihre besten Kleider angezogen. Vor dem Altar der Könige sitzt eine Gestalt, gebeugt unter hundert Erinnerungsstücken, ein fremdes Namensschild an der Stirn, und niemand kann sagen, welcher Tote gemeint ist. Ein Kind stellt dir aus Höflichkeit einen Reiskuchen hin. Hien will den ersten Namen verlesen, findet das Andenken dazu nicht und fängt noch einmal an. In der dritten Reihe hat eine Witwe aufgehört zu weinen. Sie starrt in den Himmel, und wer neben ihr steht, rückt langsam ab."
+        ],
+        "title": "Irrtümlich betrauert",
+        "reason": "Izanami begrub dich unter den Andenken der Toten, dann kam der Trauerzug"
+      },
+      "fr": {
+        "background": [
+          "Aujourd'hui, Doma enterre ceux qui ne sont jamais rentrés. Hien est allé de village en village recueillir ce qu'avaient laissé les conscrits, un pinceau, un rabot, un sabre de bois, et il a appris chaque nom par cœur. Ces souvenirs doivent reposer au Compas de l'Hirondelle, où ne dorment d'ordinaire que les seigneurs. Le cortège est déjà en route.",
+          "Une femme est venue trop tôt. Kisei, dont la belle-fille Minato est devenue l'Hérésiarque qu'on appelle Izanami, s'est inclinée devant Hien, a imploré son pardon et tiré une dague. Yugiri l'a abattue, et c'était exactement ce que voulait la vieille femme. Izanami a toujours fui le combat, mais pas celui-ci, pas avec le sang de sa mère sur les dalles. Une plainte approche entre les piliers, et le cortège n'est plus bien loin."
+        ],
+        "defeat": [
+          "Le chagrin l'a rendue plus rapide que tout ce qui vit. Vous voyez une manche, ou peut-être une aile, et votre dos heurte déjà le sol, parmi les tables d'offrandes. Elle ne frappe pas comme une guerrière. Elle gifle, elle griffe, elle vous secoue par le col comme on secoue quelqu'un qui doit bien savoir où l'on a mis telle chose, puis vous lâche et vous reprend. Quelle que soit sa question, ce n'est pas vous qui avez la réponse.",
+          "Quand elle en a fini avec vous, elle se tourne vers les souvenirs. Elle les soulève l'un après l'autre, le pinceau, le rabot, le sabre de bois, les respire et les dépose sur vos genoux, car aucun n'était à lui. Vos bras s'emplissent, vos bottes disparaissent. Votre arme, elle la pose au sommet du tas, avec le reste. Puis elle prend Kisei contre elle, s'en va par-dessus les toits, et tout devient très silencieux.",
+          "C'est ainsi que le cortège découvre les lieux. Ils s'étaient lavé le visage, ils avaient mis leurs plus beaux habits. Devant l'autel des rois, une silhouette ploie sous cent reliques, une étiquette collée au front avec un nom inconnu, et nul ne sait de quel mort il s'agit. Une enfant, par politesse, pose devant vous une galette de riz. Hien veut lire le premier nom, ne trouve pas l'objet, recommence. Au troisième rang, une veuve a cessé de pleurer. Elle fixe le ciel, et ses voisins s'écartent doucement."
+        ],
+        "title": "Un deuil par erreur",
+        "reason": "Izanami vous a couvert des reliques des morts, et le cortège est venu"
+      },
+      "zh": {
+        "background": [
+          "今天，多玛要安葬那些再也没能回家的人。飞燕走遍一个个村子，收下被征走的人留下的东西：一支画笔，一把刨子，一柄木刀，也把每一个名字都背了下来。这些遗物将安放在岩燕庙，那里原本只有历代领主才能长眠。送葬的人们已经在路上了。",
+          "有一个女人来早了。祈请，她的儿媳港变成了被称作伊邪那美的伪神兽。老妇人向飞燕跪拜，请求宽恕，然后拔出了短刀。夕雾一刀将她斩倒，而这正是她想要的。伊邪那美向来回避战斗，可这一次不同，母亲的血正淌在石板上。哀哭声穿过廊柱，越来越近，而送葬的队伍离这里已经没有多远了。"
+        ],
+        "defeat": [
+          "悲痛让她快过了世上任何活物。你只看见一片衣袖，也可能是一片羽翼，人就已经仰面倒在供桌之间了。她不像战士那样出手。她扇你耳光，撕扯你，揪住你的前襟使劲摇晃，就像在逼问一个肯定知道东西放在哪儿的人。她松开手，又一把抓住。不管她问的是什么，能回答她的人都不是你。",
+          "她对你没了兴致，便转向那些遗物。画笔，刨子，木刀，她一件件拿起来，闻一闻，再放到你的膝上，因为没有一件是他的。你的胳膊堆满了，靴子也被埋住了。你自己的武器，也和别的东西一样，被搁在了最上头。然后她抱起祈请，越过屋顶走了，庙里变得异常安静。",
+          "送葬的人们看到的，就是这样一幅景象。他们洗净了脸，穿上了最好的衣裳。在历代君王的祭坛前，有个人埋在上百件遗物底下，低垂着头，额上粘着一张写着陌生名字的纸签，谁也说不清这究竟是哪一位亡者。一个孩子很懂礼貌，在你面前供了一块米糕。飞燕想念出第一个名字，却找不到对应的遗物，只好从头再来。第三排有个寡妇不哭了，直直地盯着天空。她身旁的人，正一点点往旁边挪开。"
+        ],
+        "title": "哭错了的丧",
+        "reason": "伊邪那美把亡者的遗物堆在你身上，送葬的人们都来拜你"
+      }
+    }
+  }
+]

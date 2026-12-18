@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549242
+    ],
+    "note": "Famous Warrior of Light after Ala Mhigo; the Drowned City of Skalla, first flooded hall; Kelpie",
+    "text": {
+      "en": {
+        "title": "The Kelpie's Rider",
+        "reason": "The kelpie tied you to its back and dived with you",
+        "background": [
+          "You are the Warrior of Light, famous since you helped free Ala Mhigo. Skalla is an old city that sank to the bottom of Loch Seld in Gyr Abania. You dive down into its ruins to look for its lost treasure. In the first flooded hall, a kelpie rises from the water. It is a water horse with a mane of weeds, and it drowns travellers. If you lose, it will take you down into the deep lake."
+        ],
+        "defeat": [
+          "The kelpie runs at you through the water. Its hooves knock your shield aside. A wave throws you off your feet, and the kelpie kicks you in the chest. You fall into the shallow water and cannot get up.",
+          "The kelpie bends its head and bites the back of your collar. It throws you onto its back. The long weeds of its mane wind around your wrists and ankles and tie you to it. “A rider at last,” it says. “Nobody has ridden me for a thousand years.”",
+          "The kelpie runs into the deep water of the hall and dives. You hold your breath. It comes up, lets you take one breath, and dives again. It swims around the hall, along the old walls and under the broken arches. Each time you cough, it neighs and dives deeper. After many rounds it climbs onto a stone step and stops. You hang across its back, wet and limp. It says it will keep you as its rider. Then it turns toward the deep lake beyond the hall and walks into the water with you."
+        ]
+      },
+      "ja": {
+        "title": "ケルピーの乗り手",
+        "reason": "ケルピーは水草であなたを背中に縛りつけ、何度も水に潜った",
+        "background": [
+          "あなたは光の戦士だ。アラミゴ解放を助けてから、名前は広く知られている。スカラはギラバニアのロッホ・セル湖の底に沈んだ古い都だ。あなたは失われた宝を探して、その遺跡に潜った。最初の水没した広間で、ケルピーが水から現れた。水草のたてがみを持つ水の馬で、旅人を溺れさせる魔物だ。負ければ、深い湖の底へ連れて行かれる。"
+        ],
+        "defeat": [
+          "ケルピーが水をはね上げて走ってくる。ひづめが盾をはじき飛ばす。波があなたの足をさらい、ケルピーが胸を蹴った。あなたは浅い水の中に倒れ、起き上がれない。",
+          "ケルピーは首を下げ、あなたの襟の後ろをくわえた。そしてあなたを自分の背中に放り上げた。たてがみの長い水草が手首と足首に巻きつき、あなたを背中に縛りつける。「やっと乗り手ができた」とケルピーは言った。「千年も誰も乗ってくれなかった」",
+          "ケルピーは広間の深い所へ走り込み、潜った。あなたは息を止める。ケルピーは水面に上がり、一回だけ息をさせて、また潜る。古い壁に沿って、崩れたアーチの下をくぐって、広間をぐるぐる泳ぐ。あなたが咳き込むたびに、ケルピーはいなないて、もっと深く潜った。何周もしたあと、ケルピーは石段に上がって止まった。あなたはびしょ濡れで、ぐったりと背中にぶら下がっている。ケルピーは、これからずっと自分の乗り手だと言った。そしてあなたを乗せたまま、広間の向こうの深い湖へ歩いて入っていった。"
+        ]
+      },
+      "de": {
+        "title": "Die Reiterin des Kelpie",
+        "reason": "Das Kelpie band dich auf seinen Rücken und tauchte",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Seit du geholfen hast, Ala Mhigo zu befreien, kennt man deinen Namen. Skalla ist eine alte Stadt, die auf den Grund des Loch Seld in Gyr Abania gesunken ist. Du tauchst in ihre Ruinen, um ihren verlorenen Schatz zu suchen. In der ersten überfluteten Halle steigt ein Kelpie aus dem Wasser. Es ist ein Wasserpferd mit einer Mähne aus Wasserpflanzen, und es ertränkt Reisende. Verlierst du, zieht es dich in den tiefen See."
+        ],
+        "defeat": [
+          "Das Kelpie rennt durch das Wasser auf dich zu. Seine Hufe schlagen deinen Schild zur Seite. Eine Welle reißt dich von den Füßen, und das Kelpie tritt dir gegen die Brust. Du fällst ins flache Wasser und kommst nicht mehr hoch.",
+          "Das Kelpie senkt den Kopf und beißt in deinen Kragen. Es wirft dich auf seinen Rücken. Die langen Pflanzen seiner Mähne wickeln sich um deine Handgelenke und Knöchel und binden dich fest. „Endlich eine Reiterin“, sagt es. „Seit tausend Jahren hat mich niemand geritten.“",
+          "Das Kelpie läuft ins tiefe Wasser der Halle und taucht. Du hältst die Luft an. Es kommt hoch, lässt dich einmal atmen und taucht wieder. Es schwimmt an den alten Mauern entlang und unter den zerbrochenen Bögen hindurch, Runde um Runde. Jedes Mal, wenn du hustest, wiehert es und taucht tiefer. Nach vielen Runden steigt es auf eine Steinstufe und bleibt stehen. Du hängst nass und schlaff über seinem Rücken. Es sagt, du bist jetzt seine Reiterin. Dann geht es mit dir in den tiefen See hinter der Halle."
+        ]
+      },
+      "fr": {
+        "title": "La cavalière du kelpie",
+        "reason": "Le kelpie vous a attachée sur son dos et a plongé",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Depuis que vous avez aidé à libérer Ala Mhigo, votre nom est connu partout. Skalla est une vieille cité engloutie au fond du Loch Seld, en Gyr Abania. Vous plongez dans ses ruines pour chercher son trésor perdu. Dans la première salle inondée, un kelpie sort de l'eau. C'est un cheval d'eau à la crinière d'algues, et il noie les voyageurs. Si vous perdez, il vous emportera au fond du lac."
+        ],
+        "defeat": [
+          "Le kelpie court vers vous dans l'eau. Ses sabots écartent votre bouclier. Une vague vous fait tomber, et le kelpie vous frappe la poitrine d'un coup de sabot. Vous tombez dans l'eau peu profonde et vous ne pouvez plus vous relever.",
+          "Le kelpie baisse la tête et mord le col de votre armure. Il vous jette sur son dos. Les longues algues de sa crinière s'enroulent autour de vos poignets et de vos chevilles et vous attachent à lui. « Enfin une cavalière, dit-il. Personne ne m'a monté depuis mille ans. »",
+          "Le kelpie entre dans l'eau profonde de la salle et plonge. Vous retenez votre souffle. Il remonte, vous laisse respirer une fois, puis plonge de nouveau. Il nage le long des vieux murs et sous les arches brisées, tour après tour. Chaque fois que vous toussez, il hennit et plonge plus profond. Après de nombreux tours, il monte sur une marche de pierre et s'arrête. Vous pendez sur son dos, trempée et inerte. Il dit que vous êtes maintenant sa cavalière. Puis il part vers le lac profond, derrière la salle, et entre dans l'eau avec vous."
+        ]
+      },
+      "zh": {
+        "title": "水马的骑手",
+        "reason": "凯尔派用水草把你绑在背上，一次又一次潜进水里",
+        "background": [
+          "你是光之战士，帮助解放阿拉米格之后，大家都知道你的名字。斯卡拉是一座古城，沉在基拉巴尼亚的盐湖湖底。你潜进遗迹，寻找失落的宝物。在第一座被水淹没的大厅里，凯尔派从水中升起。它是一匹鬃毛由水草长成的水马，会把旅人拖进水里淹死。你要是输了，它会把你带到深深的湖底。"
+        ],
+        "defeat": [
+          "凯尔派踏着水向你冲来，蹄子把你的盾牌踢到一边。一道浪把你冲倒，凯尔派又一蹄踢在你胸口。你倒在浅水里，爬不起来。",
+          "凯尔派低下头，咬住你后背的衣领，把你甩到它的背上。它鬃毛里的长水草缠住你的手腕和脚踝，把你绑在它身上。“终于有骑手了。”它说，“一千年都没有人骑过我。”",
+          "凯尔派跑进大厅深处，潜下水去。你屏住呼吸。它浮上水面，让你吸一口气，又潜下去。它沿着古老的墙壁，从倒塌的拱门下面穿过，一圈一圈地游。你每咳嗽一次，它就嘶叫一声，潜得更深。游了很多圈之后，它爬上一级石阶停下来。你浑身湿透，软软地挂在它背上。它说你以后就是它的骑手了。然后它驮着你，走进大厅外面深深的湖水里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614778
+    ],
+    "note": "Famous Warrior of Light; Skalla, the royal tomb deeper down; the Old One, ancient tomb guardian",
+    "text": {
+      "en": {
+        "title": "The Servant's Coffin",
+        "reason": "The Old One shut you in a servant's coffin",
+        "background": [
+          "You are the Warrior of Light. You have passed the flooded halls of drowned Skalla and swum deeper. Now you reach the tomb of the old kings of Skalla. The Old One stands among the coffins. It is an ancient figure of stone and magic, made to guard the dead kings and their servants. It raises its arms when you enter. If you lose, you will stay in this tomb."
+        ],
+        "defeat": [
+          "The Old One calls up dark circles of magic on the floor. You step out of one and into another. The magic throws you against a coffin. A stone fist strikes your back. You fall between the coffins and cannot get up.",
+          "The Old One looks at the rows of coffins. At the feet of the king's great coffin stand small, plain ones. They are for servants who were buried with the king. One of them is empty. “The king is missing a servant,” the Old One says. It lifts you by the belt and lays you in the empty coffin. Your knees bend because the coffin is too short.",
+          "The Old One takes a chisel and cuts a word into the lid: “Servant.” It says there is no room for a name. It slides the lid over you and leaves a small crack for air. Through the crack you see it push your coffin to the end of the row, behind the king's dog. “Serve well,” it says. Then it goes back to its place by the door, and the water slowly fills the tomb."
+        ]
+      },
+      "ja": {
+        "title": "召使いの棺",
+        "reason": "オールドワンはあなたを召使いの棺に入れ、古い王の足元に置いた",
+        "background": [
+          "あなたは光の戦士だ。沈んだ都スカラの水没した広間を抜け、さらに深く泳いできた。そしてスカラの古い王たちの墓所にたどり着いた。棺の間に、オールドワンが立っている。死んだ王と召使いたちを守るために作られた、石と魔法の古い番人だ。あなたが入ると、オールドワンは腕を上げた。負ければ、あなたはこの墓所から出られない。"
+        ],
+        "defeat": [
+          "オールドワンが床に黒い魔法の円を呼び出す。一つを避けると、次の円に入ってしまう。魔法があなたを棺に叩きつけた。石の拳が背中を打つ。あなたは棺と棺の間に倒れ、起き上がれない。",
+          "オールドワンは棺の列を見た。王の大きな棺の足元に、小さく粗末な棺が並んでいる。王と一緒に埋められた召使いたちの棺だ。そのうちの一つが空っぽだった。「王の召使いが一人足りない」とオールドワンは言った。そしてあなたのベルトをつかんで持ち上げ、空の棺に寝かせた。棺が短いので、あなたの膝は曲がったままだ。",
+          "オールドワンはのみを取り、ふたに一つの言葉を彫った。「召使い」。名前を彫る場所はないと言う。ふたをあなたの上に滑らせ、息ができるように小さなすき間だけを残した。すき間から、オールドワンがあなたの棺を列の一番端、王の犬の棺の後ろへ押していくのが見える。「よく仕えよ」とオールドワンは言った。それから扉のそばの自分の場所に戻った。墓所には、ゆっくりと水が満ちていく。"
+        ]
+      },
+      "de": {
+        "title": "Der Sarg der Dienerin",
+        "reason": "Der Altvordere schloss dich in einen Dienersarg",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die überfluteten Hallen der versunkenen Stadt Skalla hinter dir gelassen und bist tiefer geschwommen. Jetzt erreichst du das Grab der alten Könige von Skalla. Zwischen den Särgen steht der Altvordere. Er ist eine uralte Gestalt aus Stein und Magie, gemacht, um die toten Könige und ihre Diener zu bewachen. Als du eintrittst, hebt er die Arme. Verlierst du, bleibst du in diesem Grab."
+        ],
+        "defeat": [
+          "Der Altvordere ruft dunkle Kreise aus Magie auf den Boden. Du trittst aus einem heraus und in den nächsten hinein. Die Magie schleudert dich gegen einen Sarg. Eine Steinfaust trifft deinen Rücken. Du fällst zwischen die Särge und kommst nicht mehr hoch.",
+          "Der Altvordere betrachtet die Reihen der Särge. Zu Füßen des großen Königssargs stehen kleine, einfache Särge. Sie gehören Dienern, die mit dem König begraben wurden. Einer davon ist leer. „Dem König fehlt eine Dienerin“, sagt der Altvordere. Er hebt dich am Gürtel hoch und legt dich in den leeren Sarg. Deine Knie bleiben angewinkelt, weil der Sarg zu kurz ist.",
+          "Der Altvordere nimmt einen Meißel und schlägt ein Wort in den Deckel: „Dienerin.“ Für einen Namen ist kein Platz, sagt er. Er schiebt den Deckel über dich und lässt einen schmalen Spalt für die Luft. Durch den Spalt siehst du, wie er deinen Sarg ans Ende der Reihe schiebt, hinter den Sarg des Königshundes. „Diene gut“, sagt er. Dann geht er zurück an seinen Platz an der Tür, und das Wasser füllt langsam das Grab."
+        ]
+      },
+      "fr": {
+        "title": "Le cercueil de la servante",
+        "reason": "L'Ancien vous a enfermée dans un cercueil de servante",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé les salles inondées de Skalla l'engloutie et nagé plus profond. Vous arrivez maintenant au tombeau des anciens rois de Skalla. L'Ancien se tient parmi les cercueils. C'est une vieille figure de pierre et de magie, faite pour garder les rois morts et leurs serviteurs. Il lève les bras quand vous entrez. Si vous perdez, vous resterez dans ce tombeau."
+        ],
+        "defeat": [
+          "L'Ancien fait apparaître des cercles de magie noire sur le sol. Vous sortez de l'un et vous entrez dans un autre. La magie vous projette contre un cercueil. Un poing de pierre vous frappe dans le dos. Vous tombez entre les cercueils et vous ne pouvez plus vous relever.",
+          "L'Ancien regarde les rangées de cercueils. Aux pieds du grand cercueil du roi, il y a de petits cercueils simples. Ce sont ceux des serviteurs enterrés avec le roi. L'un d'eux est vide. « Il manque une servante au roi », dit l'Ancien. Il vous soulève par la ceinture et vous couche dans le cercueil vide. Vos genoux restent pliés, car le cercueil est trop court.",
+          "L'Ancien prend un ciseau et grave un mot sur le couvercle : « Servante ». Il n'y a pas de place pour un nom, dit-il. Il fait glisser le couvercle sur vous et laisse une petite fente pour l'air. Par la fente, vous le voyez pousser votre cercueil au bout de la rangée, derrière celui du chien du roi. « Servez bien », dit-il. Puis il retourne à sa place près de la porte, et l'eau remplit lentement le tombeau."
+        ]
+      },
+      "zh": {
+        "title": "仆人的棺材",
+        "reason": "旧日灵偶把你关进仆人的棺材，放在古代国王的脚下",
+        "background": [
+          "你是光之战士。你穿过沉没的斯卡拉遗迹里被水淹没的大厅，又往深处游去。现在你来到了斯卡拉古代国王们的墓室。旧日灵偶站在一排排棺材中间。它是用石头和魔法造成的古老守卫，专门看守死去的国王和他们的仆人。你一进去，它就举起了双臂。你要是输了，就会永远留在这座墓室里。"
+        ],
+        "defeat": [
+          "旧日灵偶在地上召出一个个黑色的魔法圈。你躲开一个，又踩进另一个。魔法把你撞到一口棺材上，一只石头拳头打在你背上。你倒在棺材之间，爬不起来。",
+          "旧日灵偶看了看一排排棺材。国王的大棺材脚下摆着一些又小又简陋的棺材，那是和国王一起下葬的仆人的。其中有一口是空的。“国王少了一个仆人。”旧日灵偶说。它抓着你的腰带把你提起来，放进那口空棺材里。棺材太短，你的膝盖只能弯着。",
+          "旧日灵偶拿起凿子，在棺材盖上刻了两个字：“仆人”。它说没有地方刻名字。它把盖子推到你身上，只留下一道透气的小缝。从缝里你看见它把你的棺材推到那一排的最末尾，排在国王的狗的棺材后面。“好好服侍。”它说。然后它回到门边自己的位置上，墓室里的水慢慢涨了起来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483706
+    ],
+    "note": "Famous Warrior of Light; Skalla, the throne hall at the bottom; Hrodric Poisontongue, undead courtier with a cruel tongue, and his ghosts",
+    "text": {
+      "en": {
+        "title": "Say It After Me",
+        "reason": "You had to repeat Hrodric's insults about yourself",
+        "background": [
+          "You are the Warrior of Light. You have passed the Old One and reached the throne hall at the very bottom of drowned Skalla. Hrodric Poisontongue waits on the throne. He was an adviser of the old kings, famous for his cruel words. He died long ago, but he still speaks, and ghosts of his court float around him. If you lose, you will belong to his dead court."
+        ],
+        "defeat": [
+          "Hrodric points at you, and his ghosts fly at you from every side. Cold hands pull at your arms. His dark magic hits you in the chest. You fall in front of the throne and cannot get up.",
+          "Hrodric leans forward on his throne. “So this is the hero of Ala Mhigo,” he says. “Lift her up.” Two ghosts hold you up on your knees by your arms. “Now say after me: I am not a hero.” You keep your mouth shut. A ghost presses its cold hand on your throat until you cough. “I am not a hero,” you say.",
+          "“I am a girl who got lost in the water,” Hrodric says. You say it. “I only won before because others fought for me.” You say it. When your voice is too quiet, the ghosts squeeze your arms and he makes you say it again, louder. The ghosts laugh at each sentence. He goes on for a long time, until your voice is almost gone. Then he tells the ghosts to keep you kneeling by the door. Every new visitor will hear you say these words first."
+        ]
+      },
+      "ja": {
+        "title": "あとに続けて言え",
+        "reason": "フロドリックは亡霊にあなたを支えさせ、自分をけなす言葉を言わせた",
+        "background": [
+          "あなたは光の戦士だ。オールドワンを越え、沈んだ都スカラの一番底にある玉座の間に着いた。玉座では直言のフロドリックが待っている。古い王たちの相談役で、ひどい言葉で人を傷つけることで有名だった。ずっと昔に死んだが、今も口をきく。周りには、彼の宮廷の亡霊たちが漂っている。負ければ、あなたは死者の宮廷のものになる。"
+        ],
+        "defeat": [
+          "フロドリックがあなたを指さすと、亡霊たちが四方から飛んできた。冷たい手があなたの腕を引っぱる。フロドリックの闇の魔法が胸に当たった。あなたは玉座の前に倒れ、起き上がれない。",
+          "フロドリックは玉座から身を乗り出した。「これがアラミゴの英雄か。起こせ」。二体の亡霊があなたの腕をつかみ、膝立ちにさせる。「さあ、あとに続けて言え。『わたしは英雄ではありません』」。あなたは口を閉じたままだ。亡霊が冷たい手であなたの喉を押さえ、あなたは咳き込んだ。「わたしは英雄ではありません」とあなたは言った。",
+          "「わたしは水の中で迷子になった娘です」とフロドリックが言う。あなたは同じことを言う。「前に勝てたのは、ほかの人が戦ってくれたからです」。あなたはそれも言う。声が小さいと、亡霊が腕を締めつけ、フロドリックはもっと大きな声でもう一度言わせる。一言ごとに、亡霊たちが笑った。それは長い間続き、あなたの声はほとんど出なくなった。フロドリックは亡霊たちに、あなたを扉のそばにひざまずかせておけと命じた。これから来る客はみな、最初にあなたのこの言葉を聞くことになる。"
+        ]
+      },
+      "de": {
+        "title": "Sprich mir nach",
+        "reason": "Du musstest Hrodrics Spott über dich nachsprechen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist am Altvorderen vorbeigekommen und hast den Thronsaal ganz unten in der versunkenen Stadt Skalla erreicht. Auf dem Thron wartet Hrodric Giftzunge. Er war ein Berater der alten Könige und berühmt für seine grausamen Worte. Er ist lange tot, aber er spricht noch, und die Geister seines Hofes schweben um ihn. Verlierst du, gehörst du zu seinem toten Hof."
+        ],
+        "defeat": [
+          "Hrodric zeigt auf dich, und seine Geister fliegen von allen Seiten auf dich zu. Kalte Hände ziehen an deinen Armen. Seine dunkle Magie trifft dich in die Brust. Du fällst vor dem Thron hin und kommst nicht mehr hoch.",
+          "Hrodric beugt sich auf seinem Thron vor. „Das ist also die Heldin von Ala Mhigo“, sagt er. „Hebt sie hoch.“ Zwei Geister halten dich an den Armen auf den Knien. „Jetzt sprich mir nach: Ich bin keine Heldin.“ Du hältst den Mund. Ein Geist drückt seine kalte Hand auf deinen Hals, bis du hustest. „Ich bin keine Heldin“, sagst du.",
+          "„Ich bin ein Mädchen, das sich im Wasser verlaufen hat“, sagt Hrodric. Du sagst es nach. „Ich habe früher nur gewonnen, weil andere für mich gekämpft haben.“ Du sagst es nach. Wenn deine Stimme zu leise ist, drücken die Geister deine Arme, und er lässt dich den Satz lauter wiederholen. Bei jedem Satz lachen die Geister. Das geht lange so, bis du fast keine Stimme mehr hast. Dann befiehlt er den Geistern, dich an der Tür knien zu lassen. Jeder neue Besucher wird zuerst diese Worte von dir hören."
+        ]
+      },
+      "fr": {
+        "title": "Répétez après moi",
+        "reason": "Vous avez dû répéter les insultes de Hrodric",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé l'Ancien et atteint la salle du trône, tout au fond de Skalla l'engloutie. Hrodric le Médisant attend sur le trône. Il était le conseiller des anciens rois, célèbre pour ses paroles cruelles. Il est mort depuis longtemps, mais il parle encore, et les fantômes de sa cour flottent autour de lui. Si vous perdez, vous appartiendrez à sa cour de morts."
+        ],
+        "defeat": [
+          "Hrodric vous montre du doigt, et ses fantômes volent vers vous de tous les côtés. Des mains froides tirent sur vos bras. Sa magie noire vous frappe en pleine poitrine. Vous tombez devant le trône et vous ne pouvez plus vous relever.",
+          "Hrodric se penche en avant sur son trône. « Voici donc l'héroïne d'Ala Mhigo, dit-il. Relevez-la. » Deux fantômes vous tiennent à genoux par les bras. « Maintenant, répétez après moi : je ne suis pas une héroïne. » Vous gardez la bouche fermée. Un fantôme serre votre gorge de sa main froide jusqu'à ce que vous toussiez. « Je ne suis pas une héroïne », dites-vous.",
+          "« Je suis une fille qui s'est perdue dans l'eau », dit Hrodric. Vous le répétez. « Je n'ai gagné avant que parce que d'autres se battaient pour moi. » Vous le répétez. Quand votre voix est trop faible, les fantômes serrent vos bras et il vous fait répéter plus fort. Les fantômes rient à chaque phrase. Cela dure longtemps, jusqu'à ce que vous n'ayez presque plus de voix. Alors il ordonne aux fantômes de vous garder à genoux près de la porte. Chaque nouveau visiteur entendra d'abord ces mots de votre bouche."
+        ]
+      },
+      "zh": {
+        "title": "跟着我说",
+        "reason": "赫罗德里克让亡灵架着你，逼你跟着说骂你自己的话",
+        "background": [
+          "你是光之战士。你打倒了旧日灵偶，来到沉没的斯卡拉遗迹最底层的王座大厅。王座上坐着“直言不讳”赫罗德里克。他是古代国王的谋臣，以说话恶毒出名。他早就死了，可是还能说话，他宫廷里的亡灵在他身边飘来飘去。你要是输了，就会成为他死人宫廷里的一员。"
+        ],
+        "defeat": [
+          "赫罗德里克指着你，他的亡灵从四面八方向你飞来。冰冷的手拉扯你的胳膊，他的黑魔法打中了你的胸口。你倒在王座前面，爬不起来。",
+          "赫罗德里克在王座上探出身子。“这就是阿拉米格的英雄啊。”他说，“把她扶起来。”两个亡灵抓着你的胳膊，让你跪着。“现在跟着我说：我不是英雄。”你闭着嘴不说。一个亡灵用冰冷的手掐住你的喉咙，直到你咳嗽起来。“我不是英雄。”你说。",
+          "“我是一个在水里迷路的女孩。”赫罗德里克说。你跟着说了。“我以前能赢，只是因为别人替我打。”你也跟着说了。你的声音一小，亡灵就掐紧你的胳膊，他就让你大声再说一遍。你每说一句，亡灵们就笑一阵。这样过了很久，你的嗓子几乎发不出声音。然后他命令亡灵让你跪在门边。以后每个来这里的人，都会先听到你说这些话。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549243
+    ],
+    "note": "Famous liberator of Doma and Ala Mhigo; Hells' Lid, volcanic island in the Ruby Sea; Otake-maru, oni chief, with oni",
+    "text": {
+      "en": {
+        "title": "Humans Out",
+        "reason": "The oni threw beans at you and threw you out",
+        "background": [
+          "You are the Warrior of Light who freed Doma and Ala Mhigo. Your friends are short of money. An unsigned letter asks the warrior who defeated the god Susano to come to Hells' Lid, a volcanic island in the Ruby Sea. Old stories say that oni, horned giants, live inside. In the first cave, the oni chief Otake-maru and his band step out of the smoke. If you lose, you will never learn who wrote the letter."
+        ],
+        "defeat": [
+          "Otake-maru swings his huge club. You block it, and your arms go numb. The other oni throw rocks at you from behind. The club hits your side. You fall on the hot stones and cannot get up.",
+          "Otake-maru takes a sack from his belt. It is full of roasted beans. “Every spring the humans throw beans at us and shout ‘Oni out!’” he says. “Today it is our turn.” He gives a handful of beans to every oni. They stand in a circle around you.",
+          "“Human out! Luck in!” they shout, and they throw the beans at you. The beans hit your face and your hands. You cover your head, and they throw harder. When the sack is empty, they pick the beans up from the ground and throw them again. Otake-maru counts out a bean for each year of his age and eats them. Then two oni take your arms and drag you to the mouth of the cave. They throw you out onto the rocks. The beans are swept out after you, and the oni close the cave with a stone."
+        ]
+      },
+      "ja": {
+        "title": "人は外",
+        "reason": "鬼たちは「人は外」と叫んであなたに炒り豆を投げ、洞窟から放り出した",
+        "background": [
+          "あなたはドマとアラミゴを解放した光の戦士だ。仲間たちはお金に困っている。差出人のない手紙が、スサノオを倒した戦士に紅玉海の火山島、獄之蓋へ来てほしいと頼んできた。古い話では、島には角のある大男、鬼が住んでいるという。最初の洞窟で、鬼の頭オオタケ丸と手下たちが煙の中から出てきた。負ければ、手紙を書いたのが誰なのか、もうわからない。"
+        ],
+        "defeat": [
+          "オオタケ丸が大きな金棒を振り回す。あなたが受け止めると、腕がしびれた。後ろからほかの鬼たちが石を投げてくる。金棒が脇腹に当たった。あなたは熱い石の上に倒れ、起き上がれない。",
+          "オオタケ丸は腰から袋を取った。中には炒った豆がいっぱい入っている。「毎年春になると、人間はおれたちに豆を投げて『鬼は外』と叫ぶ。今日はおれたちの番だ」。オオタケ丸は鬼たちに一つかみずつ豆を配った。鬼たちはあなたの周りに輪になって立った。",
+          "「人は外！福は内！」鬼たちは叫んで、あなたに豆を投げつけた。豆が顔や手に当たる。あなたが頭を抱えると、鬼たちはもっと強く投げた。袋が空になると、鬼たちは地面の豆を拾って、また投げた。オオタケ丸は自分の年の数だけ豆を数えて食べた。それから二人の鬼があなたの腕をつかみ、洞窟の入り口まで引きずっていった。鬼たちはあなたを外の岩の上に放り出した。豆もあなたの後から掃き出され、鬼たちは石で洞窟の入り口をふさいだ。"
+        ]
+      },
+      "de": {
+        "title": "Menschen raus",
+        "reason": "Die Oni bewarfen dich mit Bohnen und warfen dich raus",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Doma und Ala Mhigo befreit hat. Deine Freunde haben kein Geld mehr. Ein Brief ohne Namen bittet die Kriegerin, die den Gott Susano besiegt hat, zum Höllenspund zu kommen, einer Vulkaninsel im Rubinmeer. Alte Geschichten sagen, dass dort Oni wohnen, gehörnte Riesen. In der ersten Höhle treten der Oni-Anführer Otake-Maru und seine Bande aus dem Rauch. Verlierst du, erfährst du nie, wer den Brief geschrieben hat."
+        ],
+        "defeat": [
+          "Otake-Maru schwingt seine riesige Keule. Du fängst sie ab, und deine Arme werden taub. Die anderen Oni werfen von hinten Steine. Die Keule trifft deine Seite. Du fällst auf die heißen Steine und kommst nicht mehr hoch.",
+          "Otake-Maru nimmt einen Sack von seinem Gürtel. Er ist voller gerösteter Bohnen. „Jeden Frühling werfen die Menschen Bohnen nach uns und rufen ‚Oni raus!‘“, sagt er. „Heute sind wir dran.“ Er gibt jedem Oni eine Handvoll Bohnen. Sie stellen sich im Kreis um dich.",
+          "„Mensch raus! Glück herein!“, rufen sie und werfen die Bohnen nach dir. Die Bohnen treffen dein Gesicht und deine Hände. Du schützt deinen Kopf, und sie werfen fester. Als der Sack leer ist, heben sie die Bohnen vom Boden auf und werfen sie noch einmal. Otake-Maru zählt für jedes Jahr seines Alters eine Bohne ab und isst sie. Dann packen dich zwei Oni an den Armen und schleifen dich zum Höhleneingang. Sie werfen dich hinaus auf die Felsen. Die Bohnen werden hinter dir hergefegt, und die Oni verschließen die Höhle mit einem Stein."
+        ]
+      },
+      "fr": {
+        "title": "Les humains, dehors",
+        "reason": "Les oni vous ont bombardée de haricots et jetée dehors",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière qui a libéré Doma et Ala Mhigo. Vos amis manquent d'argent. Une lettre sans nom demande à la guerrière qui a vaincu le dieu Susano de venir au Couvercle des enfers, une île volcanique de la mer de Rubis. De vieilles histoires disent que des oni, des géants à cornes, vivent à l'intérieur. Dans la première grotte, le chef oni Ôtake Maru et sa bande sortent de la fumée. Si vous perdez, vous ne saurez jamais qui a écrit la lettre."
+        ],
+        "defeat": [
+          "Ôtake Maru fait tourner son énorme massue. Vous la bloquez, et vos bras s'engourdissent. Les autres oni vous lancent des pierres par-derrière. La massue vous frappe au flanc. Vous tombez sur les pierres brûlantes et vous ne pouvez plus vous relever.",
+          "Ôtake Maru prend un sac à sa ceinture. Il est plein de haricots grillés. « Chaque printemps, les humains nous jettent des haricots en criant : “Oni, dehors !” dit-il. Aujourd'hui, c'est notre tour. » Il donne une poignée de haricots à chaque oni. Ils se mettent en cercle autour de vous.",
+          "« Humain, dehors ! Bonheur, dedans ! » crient-ils, et ils vous jettent les haricots. Les haricots frappent votre visage et vos mains. Vous protégez votre tête, et ils lancent plus fort. Quand le sac est vide, ils ramassent les haricots par terre et les lancent encore. Ôtake Maru compte un haricot pour chaque année de son âge et les mange. Puis deux oni vous prennent par les bras et vous traînent jusqu'à l'entrée de la grotte. Ils vous jettent dehors sur les rochers. Les haricots sont balayés derrière vous, et les oni ferment la grotte avec une pierre."
+        ]
+      },
+      "zh": {
+        "title": "人出去",
+        "reason": "鬼们喊着“人出去”朝你扔炒豆子，然后把你扔出了山洞",
+        "background": [
+          "你是解放了多玛和阿拉米格的光之战士。你的伙伴们现在缺钱。一封没有署名的信请打败须佐之男的战士去狱之盖，那是红玉海上的一座火山岛。古老的传说里，岛上住着长角的巨人，叫做鬼。在第一个山洞里，鬼的首领大岳丸带着手下从烟雾里走了出来。你要是输了，就永远不会知道是谁写了那封信。"
+        ],
+        "defeat": [
+          "大岳丸挥舞着巨大的狼牙棒。你挡住了，胳膊却被震麻了。别的鬼从后面朝你扔石头。狼牙棒打在你的腰上。你倒在滚烫的石头上，爬不起来。",
+          "大岳丸从腰上解下一个口袋，里面装满了炒熟的豆子。“每年春天，人类都朝我们扔豆子，喊‘鬼出去’。”他说，“今天轮到我们了。”他给每个鬼分了一把豆子。鬼们围着你站成一圈。",
+          "“人出去！福进来！”鬼们喊着，把豆子扔到你身上。豆子打在你的脸上和手上。你抱住头，他们就扔得更用力。口袋空了，他们把地上的豆子捡起来，再扔一遍。大岳丸按自己的岁数数出豆子，一颗一颗吃掉。然后两个鬼抓住你的胳膊，把你拖到洞口，扔到外面的岩石上。豆子也被扫了出来，撒在你身后。鬼们用一块大石头堵住了洞口。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614779
+    ],
+    "note": "Famous liberator; Hells' Lid, deeper tunnels; Kamaitachi, weasel with sickle-sharp tail",
+    "text": {
+      "en": {
+        "title": "Short Hair for Running",
+        "reason": "Kamaitachi cut off your hair with its tail blade",
+        "background": [
+          "You are the Warrior of Light. You beat the oni at the entrance of Hells' Lid, and you go on into the hot tunnels below. Lava glows in the cracks of the walls. In a windy tunnel, Kamaitachi waits for you. It is a big weasel that runs on the wind, and its tail ends in a sharp, curved blade. If you lose, you cannot reach the bottom of the island."
+        ],
+        "defeat": [
+          "Kamaitachi runs around you so fast that the air turns into a whirlwind. Cuts of wind hit your arms and legs. Its tail strikes the back of your knees. You fall on your face and cannot get up.",
+          "Kamaitachi jumps onto your back and holds you down with its paws. It sniffs your hair. “Too long,” it says. “Long hair is bad for running away. Let me help you.” It lifts the blade of its tail.",
+          "Kamaitachi cuts a lock of your hair. The wind carries it away into the lava. It cuts another lock, and another. It does not cut evenly. One side is short, the other side is long. “Now it does not match,” it says, and cuts the long side too. Then the short side is too long. It goes on cutting until your hair stands up in short, uneven tufts all over your head. It looks at you and nods. “Now you can run away fast.” Then it jumps off your back and runs into the tunnels on the wind."
+        ]
+      },
+      "ja": {
+        "title": "逃げるための短い髪",
+        "reason": "カマイタチは尾の刃であなたの髪を切り、風が髪を吹き飛ばした",
+        "background": [
+          "あなたは光の戦士だ。獄之蓋の入り口で鬼たちを倒し、下にある熱いトンネルへ進んだ。壁の割れ目で溶岩が光っている。風の吹くトンネルで、カマイタチが待っていた。風に乗って走る大きなイタチで、尾の先は鋭く曲がった刃になっている。負ければ、島の底までたどり着けない。"
+        ],
+        "defeat": [
+          "カマイタチがあなたの周りをものすごい速さで走り、空気がつむじ風になった。風の刃が腕と脚を切る。尾があなたの膝の裏を打った。あなたはうつぶせに倒れ、起き上がれない。",
+          "カマイタチはあなたの背中に飛び乗り、前足で押さえつけた。そしてあなたの髪のにおいをかいだ。「長すぎる」とカマイタチは言った。「長い髪は逃げるときに邪魔だ。手伝ってやろう」。カマイタチは尾の刃を持ち上げた。",
+          "カマイタチはあなたの髪をひと房切った。風がそれを溶岩の方へ運んでいく。もうひと房、またひと房と切る。切り方はそろっていない。片側は短く、もう片側は長い。「左右が合わない」と言って、長い方も切る。すると今度は短い方が長くなる。カマイタチは切り続け、とうとうあなたの髪は頭じゅうで短く、ばらばらに突き立った。カマイタチはあなたを見てうなずいた。「これで速く逃げられる」。それからあなたの背中から飛び降り、風に乗ってトンネルの奥へ走っていった。"
+        ]
+      },
+      "de": {
+        "title": "Kurzes Haar zum Weglaufen",
+        "reason": "Kamaitachi schnitt dir das Haar ab",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Am Eingang des Höllenspunds hast du die Oni besiegt, und du gehst weiter in die heißen Tunnel darunter. In den Rissen der Wände glüht Lava. In einem windigen Tunnel wartet Kamaitachi auf dich. Es ist ein großes Wiesel, das auf dem Wind läuft, und sein Schwanz endet in einer scharfen, gebogenen Klinge. Verlierst du, kommst du nicht bis zum Grund der Insel."
+        ],
+        "defeat": [
+          "Kamaitachi rennt so schnell um dich herum, dass die Luft zu einem Wirbelwind wird. Windschnitte treffen deine Arme und Beine. Sein Schwanz schlägt dir in die Kniekehlen. Du fällst aufs Gesicht und kommst nicht mehr hoch.",
+          "Kamaitachi springt auf deinen Rücken und drückt dich mit den Pfoten nieder. Es schnuppert an deinem Haar. „Zu lang“, sagt es. „Langes Haar ist schlecht zum Weglaufen. Ich helfe dir.“ Es hebt die Klinge seines Schwanzes.",
+          "Kamaitachi schneidet eine Haarsträhne ab. Der Wind trägt sie in die Lava. Es schneidet noch eine ab, und noch eine. Es schneidet nicht gleichmäßig. Eine Seite ist kurz, die andere lang. „Jetzt passt es nicht“, sagt es und schneidet auch die lange Seite. Dann ist die kurze Seite zu lang. Es schneidet weiter, bis dein Haar überall in kurzen, ungleichen Büscheln vom Kopf absteht. Es sieht dich an und nickt. „Jetzt kannst du schnell weglaufen.“ Dann springt es von deinem Rücken und läuft auf dem Wind in die Tunnel."
+        ]
+      },
+      "fr": {
+        "title": "Cheveux courts pour fuir",
+        "reason": "Kamaitachi vous a coupé les cheveux avec sa queue",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu les oni à l'entrée du Couvercle des enfers, et vous descendez dans les tunnels brûlants. De la lave brille dans les fentes des murs. Dans un tunnel plein de vent, Kamaitachi vous attend. C'est une grande belette qui court sur le vent, et sa queue se termine par une lame courbe et tranchante. Si vous perdez, vous n'atteindrez pas le fond de l'île."
+        ],
+        "defeat": [
+          "Kamaitachi court autour de vous si vite que l'air devient un tourbillon. Des coupures de vent frappent vos bras et vos jambes. Sa queue vous frappe derrière les genoux. Vous tombez face contre terre et vous ne pouvez plus vous relever.",
+          "Kamaitachi saute sur votre dos et vous plaque au sol avec ses pattes. Il renifle vos cheveux. « Trop longs, dit-il. Les cheveux longs, c'est mauvais pour s'enfuir. Je vais vous aider. » Il lève la lame de sa queue.",
+          "Kamaitachi coupe une mèche de vos cheveux. Le vent l'emporte dans la lave. Il en coupe une autre, puis une autre. Il ne coupe pas de façon égale. Un côté est court, l'autre est long. « Maintenant, ça ne va pas ensemble », dit-il, et il coupe aussi le côté long. Alors le côté court est trop long. Il continue à couper jusqu'à ce que vos cheveux se dressent partout sur votre tête en touffes courtes et inégales. Il vous regarde et hoche la tête. « Maintenant, vous pouvez fuir vite. » Puis il saute de votre dos et repart dans les tunnels sur le vent."
+        ]
+      },
+      "zh": {
+        "title": "方便逃跑的短发",
+        "reason": "镰鼬用尾巴上的刀刃剪掉了你的头发，风把头发吹走了",
+        "background": [
+          "你是光之战士。你在狱之盖的入口打败了鬼，继续往下走进灼热的隧道。墙壁的裂缝里闪着熔岩的光。在一条刮着风的隧道里，镰鼬在等你。它是一只踏着风奔跑的大鼬鼠，尾巴尖上长着一把一把弯弯的、锋利的刀刃。你要是输了，就到不了这座岛的最底层。"
+        ],
+        "defeat": [
+          "镰鼬绕着你飞快地跑，周围的空气变成了一股旋风。风刃割在你的胳膊和腿上。它的尾巴打中了你的膝盖后面。你脸朝下摔倒，爬不起来。",
+          "镰鼬跳到你背上，用爪子按住你。它闻了闻你的头发。“太长了。”它说，“头发长了，逃跑的时候碍事。我来帮你。”它举起了尾巴上的刀刃。",
+          "镰鼬剪下你一缕头发，风把头发吹进了熔岩里。它又剪一缕，再剪一缕。它剪得不整齐，一边短，一边长。“两边不一样。”它说，又去剪长的那一边。结果短的那一边又显得长了。它一直剪下去，最后你满头的头发都变成了一撮一撮长短不齐、竖着的短毛。它看着你点了点头。“这下你可以跑得很快了。”然后它从你背上跳下去，踏着风跑进了隧道深处。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483707
+    ],
+    "note": "Famous liberator; Hells' Lid, lava chamber at the bottom; Genbu, giant black turtle with a snake tail, guarding its eggs",
+    "text": {
+      "en": {
+        "title": "One More Egg",
+        "reason": "Genbu buried you in its nest among its eggs",
+        "background": [
+          "You are the Warrior of Light. You have passed the oni and Kamaitachi and reached the bottom of Hells' Lid. Here lava flows around a wide floor of warm black ash. Genbu lives here. It is a giant black turtle whose tail is a living snake. Behind it lies its nest of white eggs. If you lose, the letter-writer's task stays unfinished, and your friends stay poor."
+        ],
+        "defeat": [
+          "Genbu pulls its head into its shell and spins across the ash at you. You jump aside, and its snake tail bites at your legs. The spinning shell hits you and throws you across the floor. You land in the ash next to the nest and cannot get up.",
+          "Genbu puts its head out and looks at you. Then it looks at its eggs. “Small and soft,” it says. “The same as the others.” It digs a new hole in the warm ash beside the eggs with its front feet. It pushes you into the hole with its head and lays you among the eggs.",
+          "Genbu pushes the warm ash over you with its feet. It covers your body and stops at your neck. Only your head sticks out of the nest between the eggs. Genbu lies down next to the nest. Its snake tail curls around and looks at your face. When you try to move, the snake hisses and pushes your head down into the ash with its nose. “The eggs hatch in spring,” Genbu says. “Lie still until then.” It closes its eyes and goes to sleep."
+        ]
+      },
+      "ja": {
+        "title": "もう一つの卵",
+        "reason": "玄武はあなたを卵と一緒に温かい巣に埋め、蛇の尾に見張らせた",
+        "background": [
+          "あなたは光の戦士だ。鬼とカマイタチを越え、獄之蓋の一番底にたどり着いた。ここでは溶岩が、温かい黒い灰の広い床の周りを流れている。ここに玄武が住んでいる。尾が生きた蛇になっている、巨大な黒い亀だ。玄武の後ろには、白い卵の並んだ巣がある。負ければ、手紙の主の頼みは果たせず、仲間たちは貧しいままだ。"
+        ],
+        "defeat": [
+          "玄武は甲羅に首を引っ込め、灰の上を回りながら突っ込んでくる。あなたが横へ跳ぶと、蛇の尾が脚にかみついてきた。回る甲羅があなたにぶつかり、床の向こうまではね飛ばした。あなたは巣のそばの灰の中に落ち、起き上がれない。",
+          "玄武は首を出してあなたを見た。それから自分の卵を見た。「小さくてやわらかい。ほかのと同じだ」。玄武は前足で、卵の横の温かい灰に新しい穴を掘った。そして頭であなたを穴へ押し込み、卵の間に寝かせた。",
+          "玄武は足で温かい灰をあなたの上にかけた。体をすっかり覆い、首のところで止める。巣の卵の間から、あなたの頭だけが出ている。玄武は巣の横に寝そべった。蛇の尾がくるりと回って、あなたの顔をのぞき込む。あなたが動こうとすると、蛇はシューッと鳴き、鼻先であなたの頭を灰の中へ押し戻した。「卵がかえるのは春だ」と玄武は言った。「それまでじっとしていろ」。玄武は目を閉じて眠った。"
+        ]
+      },
+      "de": {
+        "title": "Noch ein Ei",
+        "reason": "Genbu vergrub dich in seinem Nest bei den Eiern",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Oni und Kamaitachi hinter dir gelassen und den Grund des Höllenspunds erreicht. Hier fließt Lava um einen weiten Boden aus warmer schwarzer Asche. Hier lebt Genbu. Es ist eine riesige schwarze Schildkröte, deren Schwanz eine lebende Schlange ist. Hinter ihr liegt ihr Nest mit weißen Eiern. Verlierst du, bleibt der Auftrag des Briefschreibers unerfüllt, und deine Freunde bleiben arm."
+        ],
+        "defeat": [
+          "Genbu zieht den Kopf in den Panzer und dreht sich über die Asche auf dich zu. Du springst zur Seite, und sein Schlangenschwanz beißt nach deinen Beinen. Der drehende Panzer trifft dich und schleudert dich über den Boden. Du landest neben dem Nest in der Asche und kommst nicht mehr hoch.",
+          "Genbu streckt den Kopf heraus und sieht dich an. Dann sieht es seine Eier an. „Klein und weich“, sagt es. „Wie die anderen.“ Mit den Vorderfüßen gräbt es neben den Eiern ein neues Loch in die warme Asche. Es schiebt dich mit dem Kopf hinein und legt dich zwischen die Eier.",
+          "Genbu scharrt mit den Füßen warme Asche über dich. Sie bedeckt deinen Körper bis zum Hals. Nur dein Kopf schaut zwischen den Eiern aus dem Nest. Genbu legt sich neben das Nest. Sein Schlangenschwanz biegt sich herum und sieht dir ins Gesicht. Wenn du dich bewegen willst, zischt die Schlange und drückt deinen Kopf mit der Nase zurück in die Asche. „Die Eier schlüpfen im Frühling“, sagt Genbu. „Bis dahin liegst du still.“ Es schließt die Augen und schläft ein."
+        ]
+      },
+      "fr": {
+        "title": "Un œuf de plus",
+        "reason": "Genbu vous a enterrée dans son nid parmi ses œufs",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé les oni et Kamaitachi, et vous atteignez le fond du Couvercle des enfers. Ici, la lave coule autour d'un large sol de cendre noire et chaude. C'est là que vit Genbu. C'est une tortue noire géante dont la queue est un serpent vivant. Derrière elle se trouve son nid d'œufs blancs. Si vous perdez, la mission de la lettre ne sera pas remplie, et vos amis resteront pauvres."
+        ],
+        "defeat": [
+          "Genbu rentre la tête dans sa carapace et tourne sur la cendre vers vous. Vous sautez de côté, et sa queue-serpent mord vers vos jambes. La carapace qui tourne vous frappe et vous projette à travers la salle. Vous tombez dans la cendre près du nid et vous ne pouvez plus vous relever.",
+          "Genbu sort la tête et vous regarde. Puis il regarde ses œufs. « Petite et molle, dit-il. Comme les autres. » Avec ses pattes de devant, il creuse un nouveau trou dans la cendre chaude, à côté des œufs. Il vous pousse dans le trou avec sa tête et vous couche parmi les œufs.",
+          "Genbu pousse la cendre chaude sur vous avec ses pattes. Elle couvre votre corps et s'arrête à votre cou. Seule votre tête dépasse du nid, entre les œufs. Genbu se couche à côté du nid. Sa queue-serpent se tourne et regarde votre visage. Quand vous essayez de bouger, le serpent siffle et repousse votre tête dans la cendre avec son nez. « Les œufs éclosent au printemps, dit Genbu. Restez tranquille jusque-là. » Il ferme les yeux et s'endort."
+        ]
+      },
+      "zh": {
+        "title": "又多一颗蛋",
+        "reason": "玄武把你和蛋一起埋进温暖的窝里，让蛇尾巴看着你",
+        "background": [
+          "你是光之战士。你打败了鬼和镰鼬，来到狱之盖的最底层。这里有一大片温暖的黑色灰烬，熔岩在四周流动。玄武住在这里。它是一只巨大的黑色乌龟，尾巴是一条活生生的蛇。它身后有一个窝，里面放着一颗颗白色的蛋。你要是输了，写信人的委托就完不成，你的伙伴们还是没有钱。"
+        ],
+        "defeat": [
+          "玄武把头缩进壳里，在灰烬上旋转着朝你冲过来。你往旁边一跳，它的蛇尾巴就来咬你的腿。旋转的龟壳撞上你，把你撞飞到大厅另一边。你落在窝旁边的灰烬里，爬不起来。",
+          "玄武伸出头来看了看你，又看了看它的蛋。“又小又软，”它说，“和别的蛋一样。”它用前脚在蛋旁边温暖的灰烬里挖了一个新坑，用头把你推进坑里，让你躺在蛋中间。",
+          "玄武用脚把温暖的灰烬扒到你身上，一直盖到你的脖子。只有你的头露在窝里，夹在几颗蛋之间。玄武在窝旁边趴下。它的蛇尾巴绕过来，盯着你的脸。你一想动，蛇就嘶嘶地叫，用鼻子把你的头按回灰烬里。“蛋要到春天才孵出来，”玄武说，“在那之前你别动。”它闭上眼睛睡着了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549244
+    ],
+    "note": "Famous liberator; the Fractal Continuum (Hard), Allagan museum making copies of ancient beasts; Motherbit and its small drones",
+    "text": {
+      "en": {
+        "title": "Landing Place Three",
+        "reason": "Small drones used you as their landing place",
+        "background": [
+          "You are the Warrior of Light. The Fractal Continuum is an ancient Allagan museum that flies above Mor Dhona. Its machines have started to copy the dangerous beasts of the past and to send the copies out. You go in to stop them. In the first hall, a large flying drone called the Motherbit comes down. It carries dozens of small drones inside it. If you lose, the copies will keep coming out."
+        ],
+        "defeat": [
+          "The Motherbit opens and lets its small drones out. They surround you and fire beams from every side. You cut down two of them, but three more hit your back. The Motherbit fires a big beam. You fall on the metal floor and cannot get up.",
+          "The Motherbit hovers over you and scans you with blue light. “Surface: flat. Size: enough,” its voice says. “New landing place found. Number three.” It paints a white circle with the number three on your chest plate.",
+          "The first small drone flies down and lands on your stomach. Its feet click on your armor. It stays there and charges its light from the Motherbit's beam. Then the next one lands on your legs, and the next one on your shoulder. When one is full, it flies away, and another lands in its place. One lands on your face, and the Motherbit tells it to move to the side. This goes on for hours. At the end of the day, six small drones stay parked on you for the night, and the Motherbit turns off the lights."
+        ]
+      },
+      "ja": {
+        "title": "三番着陸場",
+        "reason": "マザービットはあなたを着陸場にし、小さなビットたちがそこに止まって充電した",
+        "background": [
+          "あなたは光の戦士だ。フラクタル・コンティニアムは、モードゥナの上に浮かぶ古代アラグの博物館だ。その機械が、昔の危険な魔物を複製して外へ送り出し始めた。あなたはそれを止めに中へ入った。最初の広間に、マザービットという大きな飛ぶ機械が降りてくる。中には小さなビットが何十機も入っている。負ければ、複製の魔物は外へ出続ける。"
+        ],
+        "defeat": [
+          "マザービットが開き、小さなビットたちを放った。ビットはあなたを囲み、四方から光線を撃つ。あなたは二機を叩き落としたが、三機の光線が背中に当たった。マザービットが大きな光線を撃つ。あなたは金属の床に倒れ、起き上がれない。",
+          "マザービットはあなたの上に浮かび、青い光であなたを調べた。「表面、平ら。大きさ、十分」と機械の声が言う。「新しい着陸場を発見。三番」。マザービットはあなたの胸当てに、白い丸と三の数字を描いた。",
+          "最初の小さなビットが降りてきて、あなたのおなかの上に着陸した。足が鎧に当たってカチリと鳴る。ビットはそこに止まり、マザービットの光で充電する。次のビットはあなたの脚に、その次は肩に降りた。充電が終わったビットが飛び立つと、すぐに別のビットがその場所に降りる。一機が顔の上に降りると、マザービットが横へずれるように命じた。これが何時間も続いた。一日の終わりに、六機の小さなビットがあなたの上に止まったまま夜を過ごすことになり、マザービットは明かりを消した。"
+        ]
+      },
+      "de": {
+        "title": "Landeplatz Nummer drei",
+        "reason": "Kleine Drohnen nutzten dich als Landeplatz",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Das Fraktal-Kontinuum ist ein altes allagisches Museum, das über Mor Dhona schwebt. Seine Maschinen haben begonnen, die gefährlichen Bestien der Vergangenheit zu kopieren und die Kopien hinauszuschicken. Du gehst hinein, um sie aufzuhalten. In der ersten Halle kommt eine große fliegende Drohne herunter, die Mutterdrohne. In ihr stecken Dutzende kleiner Drohnen. Verlierst du, kommen weiter Kopien heraus."
+        ],
+        "defeat": [
+          "Die Mutterdrohne öffnet sich und lässt ihre kleinen Drohnen frei. Sie umringen dich und schießen von allen Seiten Strahlen. Du schlägst zwei herunter, aber drei treffen deinen Rücken. Die Mutterdrohne feuert einen großen Strahl. Du fällst auf den Metallboden und kommst nicht mehr hoch.",
+          "Die Mutterdrohne schwebt über dir und tastet dich mit blauem Licht ab. „Oberfläche: flach. Größe: ausreichend“, sagt ihre Stimme. „Neuer Landeplatz gefunden. Nummer drei.“ Sie malt einen weißen Kreis mit einer Drei auf deinen Brustpanzer.",
+          "Die erste kleine Drohne fliegt herunter und landet auf deinem Bauch. Ihre Füße klicken auf deiner Rüstung. Sie bleibt dort und lädt ihr Licht am Strahl der Mutterdrohne auf. Dann landet die nächste auf deinen Beinen und noch eine auf deiner Schulter. Ist eine voll, fliegt sie weg, und eine andere landet an ihrer Stelle. Eine landet auf deinem Gesicht, und die Mutterdrohne befiehlt ihr, zur Seite zu rücken. So geht es stundenlang. Am Ende des Tages bleiben sechs kleine Drohnen über Nacht auf dir geparkt, und die Mutterdrohne schaltet das Licht aus."
+        ]
+      },
+      "fr": {
+        "title": "Aire d'atterrissage numéro trois",
+        "reason": "De petits drones se posaient sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Le Continuum fractal est un ancien musée allagois qui flotte au-dessus de Mor Dhona. Ses machines se sont mises à copier les bêtes dangereuses du passé et à envoyer les copies dehors. Vous entrez pour les arrêter. Dans la première salle, un grand drone volant appelé la drone mère descend vers vous. Elle porte des dizaines de petits drones à l'intérieur. Si vous perdez, les copies continueront de sortir."
+        ],
+        "defeat": [
+          "La drone mère s'ouvre et lâche ses petits drones. Ils vous entourent et tirent des rayons de tous les côtés. Vous en abattez deux, mais trois autres vous frappent dans le dos. La drone mère tire un grand rayon. Vous tombez sur le sol de métal et vous ne pouvez plus vous relever.",
+          "La drone mère flotte au-dessus de vous et vous scanne avec une lumière bleue. « Surface : plate. Taille : suffisante, dit sa voix. Nouvelle aire d'atterrissage trouvée. Numéro trois. » Elle peint un cercle blanc avec le chiffre trois sur votre plastron.",
+          "Le premier petit drone descend et se pose sur votre ventre. Ses pieds cliquettent sur votre armure. Il reste là et recharge sa lumière dans le rayon de la drone mère. Puis le suivant se pose sur vos jambes, et un autre sur votre épaule. Quand l'un est plein, il s'envole, et un autre se pose à sa place. L'un d'eux se pose sur votre visage, et la drone mère lui ordonne de se mettre sur le côté. Cela dure des heures. À la fin de la journée, six petits drones restent garés sur vous pour la nuit, et la drone mère éteint les lumières."
+        ]
+      },
+      "zh": {
+        "title": "三号停机坪",
+        "reason": "浮游炮主板把你当成停机坪，小浮游炮停在你身上充电",
+        "background": [
+          "你是光之战士。无限回廊是飘在摩杜纳上空的古代亚拉戈博物馆。它的机器开始复制古代的危险怪物，又把复制品放到外面去。你走进去，要阻止这些机器。在第一座大厅里，一台叫浮游炮主板的大型飞行机器降了下来。它的肚子里装着几十台小浮游炮。你要是输了，复制出来的怪物会不停地跑出去。"
+        ],
+        "defeat": [
+          "浮游炮主板打开舱门，放出小浮游炮。它们围住你，从四面八方射出光线。你打下了两台，可另外三台的光线打中了你的后背。浮游炮主板射出一道大光线。你倒在金属地板上，爬不起来。",
+          "浮游炮主板停在你上方，用蓝光扫描你。“表面：平坦。大小：足够。”它的声音说，“发现新停机坪。编号三。”它在你的胸甲上画了一个白圈，里面写着数字三。",
+          "第一台小浮游炮飞下来，停在你的肚子上，脚在铠甲上咔哒响了一声。它停在那里，从主板的光线里充电。接着下一台停在你的腿上，再下一台停在你的肩膀上。一台充满了就飞走，马上又有一台停在原来的地方。有一台停到了你的脸上，主板命令它挪到旁边去。这样过了好几个小时。到了晚上，有六台小浮游炮停在你身上过夜，浮游炮主板关掉了灯。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614780
+    ],
+    "note": "Famous liberator; the Fractal Continuum (Hard), deeper halls; the Ultima Warrior, Allagan war machine with an arm cannon",
+    "text": {
+      "en": {
+        "title": "Test Shots",
+        "reason": "The machine fired you from its cannon ten times",
+        "background": [
+          "You are the Warrior of Light. You have stopped the Motherbit and go deeper into the Fractal Continuum, the Allagan museum. In a long firing hall stands the Ultima Warrior. It is an ancient war machine as tall as a house, with a huge cannon instead of one arm. At the far end of the hall hangs an old target. If you lose, the machine will guard the way to the heart of the museum."
+        ],
+        "defeat": [
+          "The Ultima Warrior fires its cannon. The blast throws you against the wall. It marches after you and swings its other arm. The metal hand hits you and knocks you to the floor. You cannot get up.",
+          "The Ultima Warrior looks at its cannon. “Ammunition: none,” its voice says. “Test shot required.” It picks you up with its hand. It opens the barrel of its arm cannon and pushes you in, feet first. Only your head sticks out.",
+          "The Ultima Warrior aims at the target and fires. You fly down the hall and hit the wall beside the target. “Missed. Too far left,” it says. It walks over, picks you up, puts you back in the barrel and fires again. You hit the floor below the target. “Missed. Too low.” It does this again and again. On the tenth shot you hit the center of the target and fall to the floor under it. “Hit. Settings saved,” it says. It leaves you lying under the target and walks back to its post."
+        ]
+      },
+      "ja": {
+        "title": "試し撃ち",
+        "reason": "アルテマウォリアーはあなたを腕の大砲に詰め、的に向けて十回撃ち出した",
+        "background": [
+          "あなたは光の戦士だ。マザービットを止め、アラグの博物館フラクタル・コンティニアムのさらに奥へ進んだ。長い射撃場に、アルテマウォリアーが立っている。家ほどの高さがある古代の兵器で、片方の腕が巨大な大砲になっている。射撃場の奥には古い的がぶら下がっている。負ければ、この機械が博物館の中心への道を守り続ける。"
+        ],
+        "defeat": [
+          "アルテマウォリアーが大砲を撃った。爆風があなたを壁に叩きつける。機械は歩いて追ってきて、もう片方の腕を振った。金属の手があなたを打ち、床に倒す。あなたは起き上がれない。",
+          "アルテマウォリアーは自分の大砲を見た。「弾、なし」と声が言う。「試し撃ちが必要」。機械はあなたを手でつまみ上げた。腕の大砲の筒を開け、あなたを足から押し込む。外に出ているのは、あなたの頭だけだ。",
+          "アルテマウォリアーは的をねらって撃った。あなたは射撃場を飛び、的の横の壁にぶつかった。「はずれ。左すぎる」と機械は言う。歩いてきてあなたを拾い、また筒に詰めて撃つ。今度は的の下の床に落ちた。「はずれ。低すぎる」。それが何度も何度も続いた。十回目に、あなたは的の真ん中に当たり、その下の床に落ちた。「命中。設定を保存」と機械は言った。そしてあなたを的の下に置いたまま、自分の持ち場へ歩いて戻った。"
+        ]
+      },
+      "de": {
+        "title": "Probeschüsse",
+        "reason": "Die Maschine schoss dich zehnmal aus ihrer Kanone",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Mutterdrohne gestoppt und gehst tiefer in das Fraktal-Kontinuum, das allagische Museum. In einer langen Schießhalle steht der ultimative Krieger. Er ist eine uralte Kriegsmaschine, so groß wie ein Haus, und statt eines Arms hat er eine riesige Kanone. Am anderen Ende der Halle hängt eine alte Zielscheibe. Verlierst du, bewacht die Maschine den Weg zum Herzen des Museums."
+        ],
+        "defeat": [
+          "Der ultimative Krieger feuert seine Kanone ab. Die Druckwelle wirft dich gegen die Wand. Er marschiert dir nach und schwingt den anderen Arm. Die Metallhand trifft dich und wirft dich zu Boden. Du kommst nicht mehr hoch.",
+          "Der ultimative Krieger sieht auf seine Kanone. „Munition: keine“, sagt seine Stimme. „Probeschuss erforderlich.“ Er hebt dich mit der Hand auf. Er öffnet den Lauf seiner Armkanone und schiebt dich mit den Füßen voran hinein. Nur dein Kopf schaut heraus.",
+          "Der ultimative Krieger zielt auf die Scheibe und feuert. Du fliegst durch die Halle und prallst neben der Scheibe gegen die Wand. „Daneben. Zu weit links“, sagt er. Er geht hin, hebt dich auf, steckt dich zurück in den Lauf und feuert wieder. Du schlägst unter der Scheibe auf den Boden. „Daneben. Zu tief.“ Das macht er wieder und wieder. Beim zehnten Schuss triffst du die Mitte der Scheibe und fällst darunter zu Boden. „Treffer. Einstellung gespeichert“, sagt er. Er lässt dich unter der Scheibe liegen und geht zurück auf seinen Posten."
+        ]
+      },
+      "fr": {
+        "title": "Tirs d'essai",
+        "reason": "La machine vous a tirée dix fois avec son canon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez arrêté la drone mère et vous allez plus loin dans le Continuum fractal, le musée allagois. Dans une longue salle de tir se tient l'Ultima-guerrier. C'est une ancienne machine de guerre haute comme une maison, avec un énorme canon à la place d'un bras. Au bout de la salle pend une vieille cible. Si vous perdez, la machine gardera le chemin vers le cœur du musée."
+        ],
+        "defeat": [
+          "L'Ultima-guerrier tire avec son canon. Le souffle vous projette contre le mur. Il marche vers vous et balance son autre bras. La main de métal vous frappe et vous jette au sol. Vous ne pouvez plus vous relever.",
+          "L'Ultima-guerrier regarde son canon. « Munitions : aucune, dit sa voix. Tir d'essai nécessaire. » Il vous soulève avec sa main. Il ouvre le tube de son canon et vous pousse dedans, les pieds en premier. Seule votre tête dépasse.",
+          "L'Ultima-guerrier vise la cible et tire. Vous traversez la salle et vous heurtez le mur à côté de la cible. « Raté. Trop à gauche », dit-il. Il vient, vous ramasse, vous remet dans le tube et tire encore. Vous tombez sur le sol sous la cible. « Raté. Trop bas. » Il recommence encore et encore. Au dixième tir, vous frappez le centre de la cible et vous tombez par terre juste en dessous. « Touché. Réglage enregistré », dit-il. Il vous laisse sous la cible et retourne à son poste."
+        ]
+      },
+      "zh": {
+        "title": "试射",
+        "reason": "究极战士把你塞进手臂上的炮管，朝靶子发射了十次",
+        "background": [
+          "你是光之战士。你打败了浮游炮主板，继续往亚拉戈博物馆无限回廊的深处走。在一条长长的射击场里，站着究极战士。它是一台像房子一样高的古代战争机器，一只胳膊是一门巨大的炮。射击场的尽头挂着一块旧靶子。你要是输了，这台机器会一直守着通往博物馆中心的路。"
+        ],
+        "defeat": [
+          "究极战士开了一炮，冲击波把你撞到墙上。它迈着步子追过来，挥起另一只胳膊。金属的手打中你，把你打倒在地上。你爬不起来。",
+          "究极战士看了看自己的炮。“弹药：无。”它的声音说，“需要试射。”它用手把你拎起来，打开手臂上的炮管，把你脚朝前塞了进去。外面只露着你的头。",
+          "究极战士瞄准靶子开炮。你飞过射击场，撞在靶子旁边的墙上。“未命中。太偏左。”它说。它走过去把你捡起来，重新塞进炮管，再开一炮。这次你摔在靶子下面的地上。“未命中。太低。”它就这样一次又一次地打。第十炮，你撞在靶子正中间，掉在靶子下面的地上。“命中。设置已保存。”它说。它把你留在靶子下面，走回了自己的岗位。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483708
+    ],
+    "note": "Famous liberator; the Fractal Continuum (Hard), the copying machine at its heart; the Ultima Beast and the museum's drones",
+    "text": {
+      "en": {
+        "title": "The Better Copy",
+        "reason": "A copy took your armor and name; you were thrown out",
+        "background": [
+          "You are the Warrior of Light. You have passed the Ultima Warrior and reached the heart of the Fractal Continuum. Here stands the machine that makes the copies, a row of tall glass tanks. In front of them waits its newest copy, the Ultima Beast, a huge ancient monster with metal wings. If you lose, the machine will go on copying, and nobody will stop it."
+        ],
+        "defeat": [
+          "The Ultima Beast spreads its wings and fires light from its mouth. The blast throws you across the hall. It strikes the floor, and the floor shakes you off your feet. You fall in front of the glass tanks and cannot get up.",
+          "The museum's drones fly down and scan you. “Warrior of Light. Famous. Worth copying,” one says. They carry you to an empty tank. Light runs over you from head to foot. In the next tank, a body forms in the green water. It has your face. The tank opens, and the copy steps out. It is taller and stronger than you.",
+          "The drones take off your armor and your weapon and give them to the copy. You are left in your padded underclothes on the cold floor. The copy puts on your armor. The drones bow to it. “Warrior of Light,” they say to it. One drone scans you again. “Old copy. Weak. Waste,” it says. Two drones lift you by your arms and carry you to a hole in the wall marked “failed copies.” They drop you in. You slide down the dark chute while the copy walks out of the hall in your place."
+        ]
+      },
+      "ja": {
+        "title": "出来のいい複製",
+        "reason": "博物館はあなたの複製を作り、鎧と名前を与え、本人をごみとして捨てた",
+        "background": [
+          "あなたは光の戦士だ。アルテマウォリアーを越え、フラクタル・コンティニアムの中心にたどり着いた。ここに複製を作る機械がある。背の高いガラスの水槽が並んでいる。その前で、最新の複製アルテマビーストが待っている。金属の翼を持つ、巨大な古代の魔物だ。負ければ、機械は複製を作り続け、誰にも止められない。"
+        ],
+        "defeat": [
+          "アルテマビーストは翼を広げ、口から光を放った。爆風があなたを広間の向こうまで飛ばす。魔物が床を打つと、床が揺れてあなたは足をすくわれた。あなたはガラスの水槽の前に倒れ、起き上がれない。",
+          "博物館のドローンたちが降りてきて、あなたを調べた。「光の戦士。有名。複製する価値あり」と一機が言う。ドローンたちはあなたを空の水槽へ運んだ。光があなたの頭から足まで走る。隣の水槽の緑の水の中に、体ができていく。あなたの顔をしている。水槽が開き、複製が出てきた。あなたより背が高く、強そうだ。",
+          "ドローンたちはあなたの鎧と武器を外し、複製に渡した。あなたは鎧下の綿入れの服だけで、冷たい床に残された。複製はあなたの鎧を着る。ドローンたちは複製に頭を下げ、「光の戦士」と呼んだ。一機があなたをもう一度調べる。「古い複製。弱い。廃棄」。二機のドローンがあなたの腕を持ち上げ、「失敗作」と書かれた壁の穴まで運んで、中へ落とした。あなたが暗い管を滑り落ちていく間に、複製はあなたの代わりに広間から出ていった。"
+        ]
+      },
+      "de": {
+        "title": "Die bessere Kopie",
+        "reason": "Eine Kopie bekam Rüstung und Namen, du den Müll",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den ultimativen Krieger hinter dir gelassen und das Herz des Fraktal-Kontinuums erreicht. Hier steht die Maschine, die die Kopien macht, eine Reihe hoher Glastanks. Vor ihnen wartet ihre neueste Kopie, die ultimative Bestie, ein riesiges altes Monster mit Metallflügeln. Verlierst du, kopiert die Maschine weiter, und niemand hält sie auf."
+        ],
+        "defeat": [
+          "Die ultimative Bestie breitet die Flügel aus und schießt Licht aus ihrem Maul. Die Druckwelle schleudert dich durch die Halle. Sie schlägt auf den Boden, und das Beben reißt dich von den Füßen. Du fällst vor den Glastanks hin und kommst nicht mehr hoch.",
+          "Die Drohnen des Museums kommen herunter und tasten dich ab. „Kriegerin des Lichts. Berühmt. Kopierenswert“, sagt eine. Sie tragen dich zu einem leeren Tank. Licht läuft von Kopf bis Fuß über dich. Im Tank daneben bildet sich im grünen Wasser ein Körper. Er hat dein Gesicht. Der Tank öffnet sich, und die Kopie steigt heraus. Sie ist größer und stärker als du.",
+          "Die Drohnen nehmen dir Rüstung und Waffe ab und geben sie der Kopie. Du liegst in deiner gepolsterten Unterkleidung auf dem kalten Boden. Die Kopie zieht deine Rüstung an. Die Drohnen verbeugen sich vor ihr. „Kriegerin des Lichts“, sagen sie zu ihr. Eine Drohne tastet dich noch einmal ab. „Alte Kopie. Schwach. Abfall“, sagt sie. Zwei Drohnen heben dich an den Armen hoch und tragen dich zu einem Loch in der Wand mit der Aufschrift „Fehlkopien“. Sie lassen dich hineinfallen. Du rutschst den dunklen Schacht hinunter, während die Kopie an deiner Stelle die Halle verlässt."
+        ]
+      },
+      "fr": {
+        "title": "La meilleure copie",
+        "reason": "Une copie a pris votre armure, vous avez été jetée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé l'Ultima-guerrier et atteint le cœur du Continuum fractal. Ici se trouve la machine qui fait les copies, une rangée de hautes cuves de verre. Devant elles attend sa copie la plus récente, l'Ultima-monstre, un énorme monstre ancien aux ailes de métal. Si vous perdez, la machine continuera de copier, et personne ne l'arrêtera."
+        ],
+        "defeat": [
+          "L'Ultima-monstre ouvre ses ailes et crache de la lumière. Le souffle vous projette à travers la salle. Il frappe le sol, et la secousse vous fait tomber. Vous tombez devant les cuves de verre et vous ne pouvez plus vous relever.",
+          "Les drones du musée descendent et vous scannent. « Guerrière de la Lumière. Célèbre. À copier », dit l'un d'eux. Ils vous portent dans une cuve vide. Une lumière passe sur vous de la tête aux pieds. Dans la cuve voisine, un corps se forme dans l'eau verte. Il a votre visage. La cuve s'ouvre, et la copie en sort. Elle est plus grande et plus forte que vous.",
+          "Les drones vous enlèvent votre armure et votre arme, et les donnent à la copie. Vous restez sur le sol froid, dans vos sous-vêtements rembourrés. La copie met votre armure. Les drones s'inclinent devant elle. « Guerrière de la Lumière », lui disent-ils. Un drone vous scanne encore. « Ancienne copie. Faible. Déchet », dit-il. Deux drones vous soulèvent par les bras et vous portent jusqu'à un trou dans le mur marqué « copies ratées ». Ils vous y laissent tomber. Vous glissez dans le conduit noir pendant que la copie sort de la salle à votre place."
+        ]
+      },
+      "zh": {
+        "title": "更好的复制品",
+        "reason": "博物馆复制了你，把你的铠甲和名字给了复制品，把你当垃圾扔掉",
+        "background": [
+          "你是光之战士。你打败了究极战士，来到无限回廊的中心。这里有制造复制品的机器，是一排高高的玻璃水槽。水槽前面等着它最新的复制品究极神兽，一头长着金属翅膀的巨大古代怪物。你要是输了，机器会一直复制下去，谁也停不下它。"
+        ],
+        "defeat": [
+          "究极神兽张开翅膀，从嘴里喷出光。冲击波把你掀到大厅另一边。它一跺地面，地面一震，你又摔倒了。你倒在玻璃水槽前面，爬不起来。",
+          "博物馆的无人机飞下来扫描你。“光之战士。有名。值得复制。”其中一台说。它们把你抬进一个空水槽。一道光从你的头顶扫到脚下。旁边的水槽里，绿色的水中慢慢长出一个身体，长着你的脸。水槽打开，复制品走了出来。她比你高，也比你强壮。",
+          "无人机脱下你的铠甲，拿走你的武器，交给了复制品。你只穿着铠甲下面的衬垫衣服，躺在冰冷的地板上。复制品穿上了你的铠甲。无人机们向她鞠躬，叫她“光之战士”。一台无人机又扫描了你一遍。“旧复制品。弱。废弃。”两台无人机抓着你的胳膊把你抬起来，送到墙上一个写着“失败品”的洞口，把你丢了进去。你顺着黑暗的管道滑下去，复制品代替你走出了大厅。"
+        ]
+      }
+    }
+  }
+]

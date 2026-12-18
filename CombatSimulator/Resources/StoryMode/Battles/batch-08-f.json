@@ -1,0 +1,236 @@
+[
+  {
+    "battles": [
+      2147549237
+    ],
+    "note": "Bardam's Mettle, Boss 1 - Garula and the beasts of its pen",
+    "text": {
+      "en": {
+        "background": [
+          "Every warrior of the Steppe walks the road of Bardam once, and no one may fight in the Naadam who has not. The hero, the legends say, was a braggart in his youth, and the trail he left behind is built to knock that out of anyone who follows. You have come with Hien, Lyse and Gosetsu, since the Mol will not ride beside strangers, and the first stretch is a valley that nobody in his right mind would cross on foot.",
+          "It belongs to Garula, an old horned beast as big as a yurt that has been king of this hollow longer than any tribe has had a name. Around its pen stand the animals it has taken under its rule: rams, coeurls and kukuru birds, watching with dull eyes, waiting for it to call. Garula lowers its head, scrapes the ground, and lets out a bellow. The pen begins to stir."
+        ],
+        "defeat": [
+          "The first charge you dodge. The second you hear coming and turn the wrong way. After the War Cry the ground leaps, you are flat on your back, and the herd comes out of the pen at the call, rams first, then the coeurls, low and fast, then the birds pecking at whatever is left. When they are done, Garula wanders over to see, puts its horn under your belt, and lifts.",
+          "It does not shake you off. It simply forgets that you are there. For the rest of the afternoon you ride on its horn round and round its valley, your heels drumming against its nose when it grazes and your helm scraping the ground when it drinks. When it wallows in the mud by the stream, you go too. The rams follow behind in single file, as they always do.",
+          "From the ridge your friends watch it go by eight times. Gosetsu is not allowed to go down, since a warrior who has been helped is no warrior. Some Mol children have come along to see, and they count the circuits aloud. At dusk the strap breaks, and you are left in the trampled grass beside the stream, among the bones of other people who also wanted to fight in the Naadam.",
+          "The Mol hear of it the same evening. They do not say an unkind word. They simply set out an extra bowl beside the fire for the one who will not be riding with them, as they do for the dead, and on the day of the Naadam they ride out without strangers, and there are not enough of them."
+        ],
+        "title": "Eight Times Round the Valley",
+        "reason": "Garula caught you on its horn and forgot to put you down"
+      },
+      "ja": {
+        "background": [
+          "草原の戦士は皆、一度はバルダムの道を歩く。それを越えぬ者は、終節の合戦に出ることを許されない。伝承によれば、英雄は若い頃ひどい法螺吹きで、彼の遺した道は、あとに続く者からその手の傲りを叩き出すために造られているのだという。モル族はよそ者と轡を並べない。だからあなたはヒエン、リセ、ゴウセツとともにここへ来た。最初の難所は、正気の者なら徒歩では渡らない谷である。",
+          "谷の主はガルラ。天幕ほどもある角の生えた老いた獣で、どの部族に名がつくよりも前から、この窪地の王だった。囲いの周りには、その支配下に入った獣たちが並んでいる。羊、クァール、ククルの鳥。鈍い目で、呼ばれるのを待っている。ガルラが頭を下げ、地面を掻き、咆哮を上げた。囲いの中が、ざわめき始める。"
+        ],
+        "defeat": [
+          "最初の突進はかわした。二度目は来るのが聞こえたのに、逆を向いた。雄叫びのあと大地が跳ね、気づけば仰向けに倒れている。そこへ呼び声に応えて、囲いから群れが飛び出してきた。先陣は羊、続いて低く素早くクァール、最後に鳥が、残ったところをついばんでいく。群れが去ると、ガルラがのそのそと見に来て、角をあなたの帯の下へ差し入れ、持ち上げた。",
+          "振り落としはしなかった。あなたがそこにいることを、ただ忘れたのだ。それから日が傾くまで、あなたは角の先に引っかかったまま、谷をぐるぐると巡った。草を食むときには踵が鼻面を叩き、水を飲むときには兜が地面を擦る。小川のほとりの泥で転げ回るときも、一緒だった。羊たちはいつものように一列になって、後ろからついてくる。",
+          "尾根の上から、仲間たちはそれが八度通り過ぎるのを見た。ゴウセツは下りることを許されない。助けられた戦士は、戦士ではないからだ。見物についてきたモル族の子供たちが、声に出して周回を数えた。夕暮れに帯が切れ、あなたは踏み荒らされた草の上に、小川の脇に取り残された。同じく合戦に出たかった、ほかの者たちの骨のあいだに。",
+          "その晩、モル族は報せを聞いた。誰ひとり、悪く言う者はいなかった。ただ焚き火のそばに、ともに馬を駆ることのない者のための椀をひとつ、死者にするのと同じように置いただけだ。合戦の日、彼らはよそ者抜きで出陣した。数が、足りなかった。"
+        ],
+        "title": "谷を八周",
+        "reason": "ガルラの角に引っかけられたまま、日暮れまで谷を連れ回された"
+      },
+      "de": {
+        "background": [
+          "Jeder Krieger der Steppe geht einmal den Weg des Bardam, und wer es nicht getan hat, darf beim Naadam nicht kämpfen. Der Held, so die Legenden, war in seiner Jugend ein Großmaul, und der Pfad, den er hinterließ, ist dazu gemacht, jedem Nachfolger genau das auszutreiben. Du bist mit Hien, Lyse und Gosetsu gekommen, denn die Mol reiten nicht neben Fremden. Der erste Abschnitt ist ein Tal, das kein vernünftiger Mensch zu Fuß durchquert.",
+          "Es gehört Garula, einem alten gehörnten Tier, groß wie eine Jurte, das schon König dieser Senke war, bevor irgendein Stamm einen Namen hatte. Rund um sein Gehege stehen die Tiere, die es unter seine Herrschaft genommen hat: Widder, Coeurls, Kukuru-Vögel. Sie schauen stumpf und warten auf seinen Ruf. Garula senkt den Kopf, scharrt und brüllt. Im Gehege regt sich etwas."
+        ],
+        "defeat": [
+          "Dem ersten Ansturm weichst du aus. Den zweiten hörst du kommen und drehst dich in die falsche Richtung. Nach dem Kriegsschrei springt der Boden, du liegst auf dem Rücken, und auf den Ruf hin bricht die Herde aus dem Gehege: zuerst die Widder, dann flach und schnell die Coeurls, zuletzt die Vögel, die auf den Rest einhacken. Als sie fertig sind, kommt Garula herübergeschlendert, schiebt sein Horn unter deinen Gürtel und hebt an.",
+          "Es schüttelt dich nicht ab. Es vergisst einfach, dass du da bist. Den Rest des Nachmittags reitest du auf seinem Horn im Kreis durch sein Tal, deine Fersen trommeln ihm beim Grasen auf die Nase, dein Helm schleift beim Trinken über den Boden. Als es sich am Bach im Schlamm wälzt, wälzt du dich mit. Die Widder folgen im Gänsemarsch, wie immer.",
+          "Vom Kamm aus sehen deine Freunde es achtmal vorbeiziehen. Gosetsu darf nicht hinunter, denn wem man geholfen hat, der ist kein Krieger. Ein paar Mol-Kinder sind zum Zuschauen mitgekommen und zählen die Runden laut mit. In der Dämmerung reißt der Riemen, und du bleibst im zertrampelten Gras am Bach liegen, zwischen den Knochen anderer, die auch beim Naadam kämpfen wollten.",
+          "Die Mol erfahren es noch am selben Abend. Sie sagen kein böses Wort. Sie stellen nur eine Schale mehr ans Feuer, für den, der nicht mit ihnen reiten wird, so wie sie es für die Toten tun. Am Tag des Naadam reiten sie ohne Fremde hinaus, und sie sind nicht genug."
+        ],
+        "title": "Achtmal ums Tal",
+        "reason": "Garula spießte dich am Gürtel auf und vergaß dich abzusetzen"
+      },
+      "fr": {
+        "background": [
+          "Tout guerrier de la steppe parcourt une fois la route de Bardam, et nul ne peut combattre au Naadam sans l'avoir fait. Le héros, disent les légendes, fut dans sa jeunesse un fanfaron, et le chemin qu'il a laissé est fait pour ôter cette manie à quiconque le suit. Vous êtes venu avec Hien, Lyse et Gosetsu, car les Mols ne chevauchent pas aux côtés d'étrangers. La première étape est une vallée qu'aucune personne sensée ne traverserait à pied.",
+          "Elle appartient à Garula, une vieille bête cornue grosse comme une yourte, qui règne sur ce creux depuis avant que les tribus aient un nom. Autour de son enclos se tiennent les animaux qu'elle a pris sous sa coupe : béliers, coeurls, oiseaux kukuru, qui regardent d'un œil terne en attendant son appel. Garula baisse la tête, gratte le sol et pousse un mugissement. Dans l'enclos, tout s'agite."
+        ],
+        "defeat": [
+          "La première charge, vous l'esquivez. La deuxième, vous l'entendez venir et vous tournez du mauvais côté. Après le cri de guerre, le sol bondit, vous voilà sur le dos, et le troupeau jaillit de l'enclos à l'appel : les béliers d'abord, puis les coeurls, bas et rapides, enfin les oiseaux qui picorent ce qui reste. Quand ils ont fini, Garula s'approche pour voir, glisse sa corne sous votre ceinture, et soulève.",
+          "Elle ne vous secoue pas. Elle oublie simplement que vous êtes là. Le reste de l'après-midi, vous faites le tour de sa vallée sur sa corne, vos talons tambourinant sur son museau quand elle broute, votre casque raclant le sol quand elle boit. Quand elle se vautre dans la boue du ruisseau, vous vous vautrez avec elle. Les béliers suivent en file indienne, comme toujours.",
+          "Depuis la crête, vos amis la voient passer huit fois. Gosetsu n'a pas le droit de descendre : un guerrier qu'on a aidé n'est pas un guerrier. Des enfants mols sont venus regarder et comptent les tours à voix haute. Au crépuscule, la sangle cède, et vous restez dans l'herbe piétinée au bord du ruisseau, parmi les os d'autres gens qui voulaient eux aussi combattre au Naadam.",
+          "Les Mols l'apprennent le soir même. Ils ne disent pas un mot méchant. Ils posent seulement près du feu un bol de plus, pour celui qui ne chevauchera pas avec eux, comme ils le font pour les morts. Le jour du Naadam, ils partent sans étrangers, et ils ne sont pas assez nombreux."
+        ],
+        "title": "Huit tours de vallée",
+        "reason": "Garula vous a accroché à sa corne et oublié de vous reposer"
+      },
+      "zh": {
+        "background": [
+          "草原上的每一名战士，都要走一遍巴儿达木霸道，没走过的人，不许参加那达慕。传说那位英雄年轻时最爱吹牛，他留下的这条路，就是专门用来把后来者身上的这股傲气打掉的。模儿部不与外人并辔，所以你和飞燕、莉瑟、豪雪一同来了。第一段路是一道山谷，头脑正常的人都不会徒步穿过。",
+          "山谷的主人是加鲁拉，一头长着角的老兽，个头有一顶帐篷那么大，早在任何部族有名字之前，它就已经是这片洼地的王了。它的围栏四周站着归它统领的野兽：公羊、长须豹、库库鲁鸟，一个个目光呆滞，等着它的召唤。加鲁拉低下头，刨了刨地，吼了一声。围栏里骚动了起来。"
+        ],
+        "defeat": [
+          "第一次冲撞，你躲开了。第二次，你明明听见它来了，却转错了方向。一声战吼之后，大地猛地一跳，你仰面倒地，兽群应声冲出围栏：打头的是公羊，接着是贴地疾奔的长须豹，最后是鸟，啄着剩下的地方。等它们散去，加鲁拉慢吞吞地踱过来瞧了瞧，把角往你腰带底下一插，挑了起来。",
+          "它没有把你甩掉，它只是忘了你还在上面。整个下午，你就挂在它的角尖上，绕着山谷一圈又一圈地转。它低头吃草时，你的脚后跟敲着它的鼻子；它喝水时，你的头盔刮着地面；它在溪边的泥里打滚，你也跟着滚。公羊们照旧排成一列，跟在后面。",
+          "同伴们站在山脊上，看着它从眼前经过了八回。豪雪不准下去，因为被人帮过的战士就不算战士。几个跟来看热闹的模儿部孩子扯着嗓子数圈数。黄昏时腰带断了，你被丢在溪边踩烂的草丛里，身旁是另外一些同样想参加那达慕的人留下的白骨。",
+          "当晚，模儿部就听说了这件事。没有一个人说难听的话。他们只是在篝火旁多摆了一只碗，留给那个不会与他们并肩上阵的人，就像为死者摆的那样。那达慕当天，他们没带外人便出发了，人数却不够。"
+        ],
+        "title": "绕谷八圈",
+        "reason": "加鲁拉用角挑住你的腰带，挂着你在谷里转到天黑"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614773
+    ],
+    "note": "Bardam's Mettle, Boss 2 - the stone trial of Bardam and his hunter",
+    "text": {
+      "en": {
+        "background": [
+          "Past Garula's valley the road climbs to a hollow among standing stones, and in the middle of it waits Bardam himself, or rather Bardam as he was before he learned better: a colossus of rock, young, arrogant and enormous. It is not there to be killed. It is there to be survived. Its hunter pulls the unwary toward it, its spears cross the ground, falling stars land where you are standing, and the only way through is to read what is coming and step aside.",
+          "The Xaela say that the gods humbled the young Bardam, and that he lay on the ground long enough to think about it and rose a hero. The trial is built in his image. Hien has gone ahead to watch from the far side, Lyse is cracking her knuckles, and the stone giant lifts its head toward you. Behind its empty gaze, something very old is waiting to see whether you know when to look away."
+        ],
+        "defeat": [
+          "You look. Everyone tells you not to, and you look anyway, and the empty gaze locks your legs while the hunter reels you in. Then the stone comes down, the star shards burst, the spears sing across the hollow, and you are lying on your back in a crater shaped very much like you.",
+          "The trial does not end. It has no mercy and no malice, only a rule: whoever falls begins again. With a grinding of stone, the giant's hand sweeps you back to the starting circle, the way one sets a chess piece back after a wrong move. The lightning comes, and you are swept back. The fire comes, and you are swept back. Nobody can say how many times. The hunter, which cannot speak, nevertheless finds a way to look bored.",
+          "Toward evening a family of herders comes by on the way to Reunion. The children stop to watch. They work out the pattern long before you do, and shout it across to you, kindly at first: left, left, now duck. Then, because it is funny, they begin to shout it wrong. Their father lets them, because you will be a story for the winter, and those are scarce on the Steppe.",
+          "In the morning they find you in the starting circle, facing the right way at last. The giant has given up, or the gods have, and the road is closed to you. Hien goes on alone. The Mol do not ride with someone who has failed Bardam's Mettle, and the tribe has no answer for that but silence."
+        ],
+        "title": "Back to the Starting Circle",
+        "reason": "Bardam's stone trial set you back at the start until nightfall"
+      },
+      "ja": {
+        "background": [
+          "ガルラの谷を越えると、道は立石に囲まれた窪地へと上っていく。その中央に待つのは、バルダムその人だった。正確には、思い知る前のバルダム。若く、傲慢で、途方もなく大きい岩の巨像である。倒すための相手ではない。耐え抜くための相手だ。狩人は油断した者を引き寄せ、投槍は地を交差し、星のかけらは立っている場所へ落ちてくる。何が来るかを読み、身をかわすほかに、通り抜ける道はない。",
+          "若きバルダムは神々にへし折られ、地に伏して考える時間を与えられ、やがて英雄として起き上がった。アウラ・ゼラはそう語る。試練は、その姿に似せて造られている。ヒエンは向こう側で見届けるため先へ進み、リセは拳を鳴らしている。石の巨人が、あなたのほうへ頭を上げた。空虚な眼差しの奥で、とても古い何かが見ている。目を逸らすべきときを、あなたが知っているかどうか。"
+        ],
+        "defeat": [
+          "あなたは、見てしまった。見るなと皆に言われたのに、見てしまった。虚ろな眼差しに脚を縫い止められ、そのあいだに狩人が引き寄せる。そこへ岩が落ち、星のかけらが弾け、投槍が窪地を唸りながら横切り、気がつけばあなたは、あなたの形そっくりの穴の底に仰向けになっていた。",
+          "試練は終わらない。慈悲も悪意もなく、ただ掟だけがある。倒れた者は、やり直し。石の軋む音とともに巨人の手があなたを掃き、出発の輪へ戻す。悪手を指した駒を、元の升へ戻すように。雷が来て、戻される。炎が来て、戻される。何度だったのか、誰にも分からない。口のきけない狩人が、それでもどうにか退屈そうな顔をしてみせた。",
+          "日暮れ近く、再会の市へ向かう牧人の一家が通りかかった。子供たちが足を止めて見物する。決まった順番に気づいたのは、あなたより彼らのほうがずっと早かった。最初は親切に、大声で教えてくれる。左、左、はい、伏せて。やがて面白くなって、わざと間違えて叫び始めた。父親は止めなかった。冬じゅう話の種になる。草原では、そういうものは貴重なのだ。",
+          "朝、あなたは出発の輪の中で見つかった。ようやく、正しい方角を向いて。巨人が見放したのか、神々が見放したのか、道はもう開かない。ヒエンはひとりで先へ進んだ。バルダム覇道に落ちた者とは、モル族は轡を並べない。それに対する部族の答えは、沈黙だけだった。"
+        ],
+        "title": "振り出しに戻る",
+        "reason": "バルダムの石の試練に、日暮れまで何度も振り出しへ戻された"
+      },
+      "de": {
+        "background": [
+          "Hinter Garulas Tal steigt der Weg zu einer Senke zwischen aufrecht stehenden Steinen, und in ihrer Mitte wartet Bardam selbst, oder vielmehr Bardam, wie er war, bevor er es besser wusste: ein Koloss aus Fels, jung, hochmütig und gewaltig. Er ist nicht dazu da, besiegt zu werden, sondern überstanden. Sein Jäger zieht Unvorsichtige zu ihm hin, Speere kreuzen den Boden, Sternsplitter schlagen dort ein, wo du stehst. Man kommt nur durch, wenn man erkennt, was kommt, und zur Seite tritt.",
+          "Die Xaela erzählen, die Götter hätten den jungen Bardam gedemütigt, er habe lange genug am Boden gelegen, um nachzudenken, und sei als Held wieder aufgestanden. Die Prüfung ist nach seinem Bild gebaut. Hien ist vorausgegangen, um von der anderen Seite zuzusehen, Lyse lässt die Knöchel knacken, und der Steinriese hebt den Kopf zu dir. Hinter seinem leeren Blick wartet etwas sehr Altes darauf, ob du weißt, wann man wegschauen muss."
+        ],
+        "defeat": [
+          "Du schaust hin. Alle sagen dir, du sollst es nicht tun, und du tust es trotzdem, und der leere Blick lähmt deine Beine, während der Jäger dich heranzieht. Dann kommt der Fels herab, die Sternsplitter bersten, die Speere singen über die Senke, und du liegst auf dem Rücken in einem Krater, der dir verblüffend ähnlich sieht.",
+          "Die Prüfung endet nicht. Sie kennt weder Gnade noch Bosheit, nur eine Regel: Wer fällt, fängt von vorn an. Mit knirschendem Stein fegt die Hand des Riesen dich zurück in den Startkreis, so wie man eine Figur nach einem falschen Zug zurückstellt. Der Blitz kommt, und du wirst zurückgefegt. Das Feuer kommt, und du wirst zurückgefegt. Wie oft, kann niemand sagen. Der Jäger, der nicht sprechen kann, bringt es trotzdem fertig, gelangweilt auszusehen.",
+          "Gegen Abend kommt eine Hirtenfamilie auf dem Weg nach Reunion vorbei. Die Kinder bleiben stehen und schauen zu. Das Muster haben sie lange vor dir durchschaut, und sie rufen es dir zu, anfangs freundlich: links, links, jetzt ducken. Dann rufen sie es falsch, weil das mehr Spaß macht. Ihr Vater lässt sie, denn du wirst eine Geschichte für den Winter, und davon gibt es in der Steppe nicht viele.",
+          "Am Morgen findet man dich im Startkreis, endlich in die richtige Richtung gewandt. Der Riese hat aufgegeben, oder die Götter haben es, und der Weg bleibt dir verschlossen. Hien zieht allein weiter. Die Mol reiten nicht mit jemandem, der an Bardams Probe gescheitert ist, und darauf hat der Stamm keine andere Antwort als Schweigen."
+        ],
+        "title": "Zurück auf Anfang",
+        "reason": "Bardams Steinprüfung setzte dich bis zum Abend auf Anfang zurück"
+      },
+      "fr": {
+        "background": [
+          "Passé la vallée de Garula, la route monte vers un creux entouré de pierres levées, et au centre attend Bardam en personne, ou plutôt Bardam tel qu'il était avant d'apprendre : un colosse de roche, jeune, arrogant et immense. Il n'est pas là pour être vaincu, mais pour être enduré. Son chasseur attire les imprudents, des lances croisent le sol, des éclats d'étoile tombent là où l'on se tient, et le seul moyen de passer est de lire ce qui vient et de s'écarter.",
+          "Les Xaela racontent que les dieux humilièrent le jeune Bardam, qu'il resta à terre assez longtemps pour réfléchir, et qu'il se releva en héros. L'épreuve est bâtie à son image. Hien est passé devant pour observer depuis l'autre côté, Lyse fait craquer ses jointures, et le géant de pierre lève la tête vers vous. Derrière son regard vide, quelque chose de très ancien attend de voir si vous savez quand détourner les yeux."
+        ],
+        "defeat": [
+          "Vous regardez. Tout le monde vous dit de ne pas le faire, et vous regardez quand même, et le regard vide vous fige les jambes pendant que le chasseur vous attire. Puis la pierre s'abat, les éclats d'étoile éclatent, les lances sifflent à travers le creux, et vous voilà sur le dos dans un cratère qui vous ressemble trait pour trait.",
+          "L'épreuve ne s'arrête pas. Elle n'a ni pitié ni malice, seulement une règle : qui tombe recommence. Dans un grincement de roche, la main du géant vous balaie jusqu'au cercle de départ, comme on replace une pièce après un mauvais coup. La foudre vient, et l'on vous replace. Le feu vient, et l'on vous replace. Nul ne saurait dire combien de fois. Le chasseur, qui ne parle pas, parvient malgré tout à prendre un air ennuyé.",
+          "Vers le soir, une famille de bergers passe en route vers le Ralliement. Les enfants s'arrêtent pour regarder. Ils ont compris l'enchaînement bien avant vous et vous le crient, gentiment d'abord : à gauche, à gauche, baisse-toi. Puis, parce que c'est plus drôle, ils se mettent à crier faux. Leur père les laisse faire : vous serez une histoire pour l'hiver, et elles sont rares dans la steppe.",
+          "Au matin, on vous retrouve dans le cercle de départ, enfin tourné dans le bon sens. Le géant a renoncé, ou bien les dieux, et la route vous reste fermée. Hien poursuit seul. Les Mols ne chevauchent pas avec quelqu'un qui a échoué à la Force de Bardam, et la tribu n'a d'autre réponse à cela que le silence."
+        ],
+        "title": "Retour à la case départ",
+        "reason": "L'épreuve de pierre vous a ramené au départ jusqu'à la nuit"
+      },
+      "zh": {
+        "background": [
+          "过了加鲁拉的山谷，道路向上通往一片巨石环立的洼地，正中等着的正是巴儿达木本人。确切地说，是还没吃过苦头的巴儿达木：一尊岩石巨像，年轻，傲慢，大得吓人。它不是用来打倒的，而是用来熬过去的。它的猎人会把大意的人拽过去，投枪在地上交错，星辰的碎片专往你脚下砸。想要通过，只能看清来的是什么，再侧身让开。",
+          "暮晖之民说，年轻的巴儿达木被众神打垮了，他在地上躺了足够久，想通了，再站起来时便成了英雄。这道试炼就是照着他的模样建的。飞燕先去了对面观看，莉瑟把指节捏得咔咔响，石巨人朝你抬起了头。那空洞的目光背后，有某种非常古老的东西在等着看，你懂不懂得什么时候该移开视线。"
+        ],
+        "defeat": [
+          "你看了。大家都叫你别看，你还是看了。那空洞的目光钉住了你的双腿，猎人趁机把你拽了过去。紧接着岩石砸下，星辰碎片炸开，投枪呼啸着掠过洼地，等你回过神来，已经仰面躺在一个跟你一模一样形状的坑里。",
+          "试炼没有结束。它既无怜悯，也无恶意，只有一条规矩：倒下的人，从头再来。伴着岩石摩擦的声响，巨人的手把你扫回了起点的圆圈，就像下错一步棋，把棋子放回原处。雷电来了，你被扫回去。火焰来了，你又被扫回去。究竟回去了多少次，谁也说不上来。不会说话的猎人，居然也想法子摆出了一副百无聊赖的样子。",
+          "傍晚，一家去重逢集市的牧民路过。孩子们停下来看热闹。规律他们比你早得多就看出来了，便大声告诉你，起初还挺热心：左边，左边，快趴下！后来觉得好玩，就故意喊错。他们的父亲由着他们去，因为你会成为一个过冬时讲的故事，而这种东西在草原上可不多。",
+          "第二天早上，人们在起点的圆圈里找到了你，总算面朝着正确的方向。不知是巨人放弃了，还是众神放弃了，这条路再也不为你打开。飞燕独自上路了。模儿部不和闯不过巴儿达木霸道的人并辔同行，对此，部族给出的唯一回答，就是沉默。"
+        ],
+        "title": "回到起点",
+        "reason": "巴儿达木的石之试炼把你一次次送回起点，直到天黑"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488656
+    ],
+    "note": "Naadam (Stormblood main scenario) - Magnai of the Oronir and Sadu of the Dotharl on the field",
+    "text": {
+      "en": {
+        "background": [
+          "Once in a generation the tribes of the Azim Steppe ride to war with each other, and whoever claims the ovoo, the patch of sacred ground the Gharl reveal at sunrise, rules them all until the next time. The Mol are herders, not warriors. Temulun knows it, and so did you, as you walked through Mol Iloh last night saying what can be said to frightened young men. They are riding anyway, because Hien needs an army and you asked them to.",
+          "Now the soil has been scattered and the field is one long roar. Two people stand between you and the light. Magnai of the Oronir, who calls himself the Sun and considers this the duel he has been owed since the day you met. Sadu of the Dotharl, who means to die gloriously today and be reborn tomorrow, and does not much care in which order. They notice you at the same moment, and look at each other."
+        ],
+        "defeat": [
+          "They will not share, and neither will give way, so they settle it as the Steppe settles such things. Magnai's axe takes you off your feet, and Sadu's hooks you up before you land. Then the two of them come at each other at a gallop, and you are the thing they are fighting over. It is an old game. Usually the riders use a goat.",
+          "You go from saddle to saddle the length of the field. Sadu throws you to her warriors, who pass you on at full tilt. Magnai rides them down, takes you away, and holds you up to the sky for his father the sun to admire. The other riders stop fighting to watch. When the Mol try to cut in, the Oronir and Dotharl drive them off together, laughing, because it is the most fun anyone has had at a Naadam in fifty years.",
+          "It ends at the ovoo. Magnai drops you on it, plants his boot on your back and claims the ground beneath you, and the light rises up through you to crown him. Sadu says it does not count. They draw again, over you, and go on arguing until the Gharl have to separate them.",
+          "The Mol are given to the Oronir as servants. Cirina is not allowed to say goodbye. Hien rides south with nothing, and the Empire, which was a little nervous about the Steppe, sends Magnai a crate of wine. On the long road home, his wives sit you in the cart behind them, facing backwards, so that you can see the land you lost."
+        ],
+        "title": "A Goat for the Naadam",
+        "reason": "Magnai and Sadu fought over you from saddle to saddle, Steppe-style"
+      },
+      "ja": {
+        "background": [
+          "一世代に一度、アジムステップの部族は互いに戦を交える。夜明けに裁定役の部族が撒いた土から現れる聖地「無垢の土地」を取った部族が、次の合戦まで草原の全てを治めるのだ。モル族は牧人であり、戦士ではない。テムルンはそれを知っている。昨夜モル・イローを巡り、怯える若者たちにかけられるだけの言葉をかけて回ったあなたも、知っている。それでも彼らは馬を出す。ヒエンには兵が要り、あなたが頼んだからだ。",
+          "土が撒かれ、平原は一続きの鬨の声になった。あなたと光とのあいだに、ふたりが立ちはだかる。オロニル族のマグナイ。自らを太陽の子と称し、出会った日から借りのある一騎討ちだと思い込んでいる。ドタール族のサドゥ。今日華々しく死に、明日生まれ変わるつもりで、その順序にはさほどこだわらない。ふたりは同時にあなたに気づき、互いの顔を見た。"
+        ],
+        "defeat": [
+          "どちらも譲らず、どちらも分け合う気はない。だから、草原のやり方で決着をつけることになった。マグナイの斧があなたの足を払い、地に落ちる前にサドゥの手が引っかけて攫う。それからふたりは馬を駆って正面からぶつかり合い、奪い合う品が、あなただった。古くからある遊びだ。普段は、山羊を使う。",
+          "鞍から鞍へ、あなたは平原の端から端まで渡っていった。サドゥが手下へ放り、手下たちは全速力で次へ回す。マグナイがそれを蹴散らして奪い取り、父なる太陽にご覧いただこうと、天へ高々と掲げた。ほかの騎手たちは戦いの手を止めて見物している。モル族が割って入ろうとすると、オロニル族とドタール族が笑いながら手を組んで追い払った。この五十年で、いちばん楽しい合戦だったのだ。",
+          "終わったのは、無垢の土地の上だった。マグナイはあなたをそこへ放り出し、背中を踏みつけ、その下の大地を我がものと宣言する。光があなたの体を突き抜けて立ちのぼり、彼の頭上に冠をなした。サドゥは、今のは無効だと言う。あなたを挟んで、ふたりはまた得物を抜き、裁定役の部族に引き離されるまで言い争いを続けた。",
+          "モル族は、オロニル族に下僕として与えられた。シリナには別れを告げることも許されない。ヒエンは何も得られぬまま南へ帰り、草原の動きを少々気にかけていた帝国は、マグナイに葡萄酒をひと樽贈った。長い帰り道、彼の妻たちはあなたを後ろの荷車に、後ろ向きに座らせた。失った土地を、よく眺められるように。"
+        ],
+        "title": "合戦の山羊",
+        "reason": "マグナイとサドゥに、鞍から鞍へ奪い合いの玉にされた"
+      },
+      "de": {
+        "background": [
+          "Einmal in jeder Generation ziehen die Stämme der Azim-Steppe gegeneinander in den Krieg, und wer den Unschuldsfleck erobert, das heilige Stück Erde, das die Gharl bei Sonnenaufgang freilegen, herrscht bis zum nächsten Mal über alle. Die Mol sind Hirten, keine Krieger. Temulun weiß das, und du wusstest es auch, als du gestern Abend durch Mol Iloh gingst und verängstigten jungen Männern sagtest, was man ihnen sagen kann. Sie reiten trotzdem, weil Hien ein Heer braucht und du sie darum gebeten hast.",
+          "Nun ist die Erde gestreut, und das Feld ist ein einziges Gebrüll. Zwei Gestalten stehen zwischen dir und dem Licht. Magnai von den Oronir, der sich die Sonne nennt und dies für das Duell hält, das ihm seit eurer ersten Begegnung zusteht. Und Sadu von den Dotharl, die heute ruhmreich sterben und morgen wiedergeboren werden will und auf die Reihenfolge wenig Wert legt. Sie bemerken dich im selben Augenblick und sehen einander an."
+        ],
+        "defeat": [
+          "Keiner will teilen, keiner will weichen, also regeln sie es, wie die Steppe solche Dinge regelt. Magnais Axt holt dich von den Beinen, und Sadu angelt dich auf, bevor du aufkommst. Dann reiten die beiden im Galopp aufeinander los, und du bist das, worum sie kämpfen. Es ist ein altes Spiel. Normalerweise nimmt man eine Ziege.",
+          "Von Sattel zu Sattel geht es über das ganze Feld. Sadu wirft dich ihren Kriegern zu, die dich in vollem Lauf weiterreichen. Magnai reitet sie über den Haufen, nimmt dich an sich und hält dich in den Himmel, damit sein Vater, die Sonne, dich bewundern kann. Die anderen Reiter hören auf zu kämpfen und schauen zu. Als die Mol dazwischengehen wollen, jagen Oronir und Dotharl sie gemeinsam davon und lachen, denn so viel Spaß hatte seit fünfzig Jahren niemand mehr beim Naadam.",
+          "Es endet auf dem Unschuldsfleck. Magnai lässt dich darauf fallen, setzt dir den Stiefel auf den Rücken und beansprucht den Boden unter dir, und das Licht steigt durch dich hindurch empor, um ihn zu krönen. Sadu sagt, das zähle nicht. Über dir ziehen sie wieder die Waffen und streiten weiter, bis die Gharl sie trennen müssen.",
+          "Die Mol werden den Oronir als Dienstvolk gegeben. Cirina darf sich nicht verabschieden. Hien reitet mit leeren Händen nach Süden, und das Kaiserreich, dem die Steppe ein wenig Sorgen gemacht hatte, schickt Magnai eine Kiste Wein. Auf dem langen Heimweg setzen dich seine Frauen in den Karren hinter sich, rückwärts, damit du das Land sehen kannst, das du verloren hast."
+        ],
+        "title": "Die Ziege des Naadam",
+        "reason": "Magnai und Sadu rissen sich im Galopp um dich wie um eine Ziege"
+      },
+      "fr": {
+        "background": [
+          "Une fois par génération, les tribus de la Steppe d'Azim se font la guerre, et qui s'empare de la terre immaculée, le carré de sol sacré que les Gharl révèlent au lever du soleil, règne sur toutes jusqu'à la fois suivante. Les Mols sont des éleveurs, non des guerriers. Temulun le sait, et vous aussi, qui avez parcouru hier soir Mol Iloh en disant à de jeunes hommes effrayés ce qu'on peut leur dire. Ils chevauchent quand même, parce que Hien a besoin d'une armée et que vous le leur avez demandé.",
+          "La terre est répandue, et la plaine n'est plus qu'une longue clameur. Deux personnes se dressent entre vous et la lumière. Magnai des Oronir, qui se proclame le Soleil et voit là le duel qu'on lui doit depuis votre première rencontre. Sadu des Dotharl, qui compte mourir glorieusement aujourd'hui pour renaître demain, sans trop se soucier de l'ordre. Ils vous remarquent au même instant, et se regardent."
+        ],
+        "defeat": [
+          "Aucun ne veut partager, aucun ne veut céder, alors ils règlent cela comme la steppe règle ces choses-là. La hache de Magnai vous fauche, et Sadu vous happe avant que vous touchiez terre. Puis tous deux foncent l'un sur l'autre au galop, et l'enjeu, c'est vous. C'est un jeu ancien. D'habitude, les cavaliers se servent d'une chèvre.",
+          "Vous passez de selle en selle d'un bout à l'autre du champ. Sadu vous lance à ses guerriers, qui se relaient à bride abattue. Magnai les renverse, vous reprend et vous élève vers le ciel pour que son père le soleil vous admire. Les autres cavaliers cessent de se battre pour regarder. Quand les Mols tentent de s'interposer, Oronir et Dotharl les chassent ensemble en riant : de mémoire de Naadam, on ne s'était pas autant amusé depuis cinquante ans.",
+          "Cela finit sur la terre immaculée. Magnai vous y jette, vous pose la botte sur le dos et revendique le sol sous vous, et la lumière monte à travers votre corps pour le couronner. Sadu dit que ça ne compte pas. Au-dessus de vous, ils dégainent de nouveau et se disputent jusqu'à ce que les Gharl doivent les séparer.",
+          "Les Mols sont donnés aux Oronir comme serviteurs. Cirina n'a pas le droit de dire adieu. Hien repart vers le sud les mains vides, et l'Empire, que la steppe inquiétait un peu, envoie à Magnai une caisse de vin. Sur le long chemin du retour, ses épouses vous installent dans la charrette derrière elles, à rebours, pour que vous puissiez contempler la terre que vous avez perdue."
+        ],
+        "title": "La chèvre du Naadam",
+        "reason": "Magnai et Sadu se sont disputé votre corps au galop, à la steppique"
+      },
+      "zh": {
+        "background": [
+          "每一代人里有那么一回，太阳神草原的各部族要彼此开战。日出时分，主持大会的部族撒下圣土，现出一块无垢的大地，谁占住了它，谁就统治整片草原，直到下一次大会。模儿部是牧民，不是战士。铁木仑明白这一点，你也明白。昨晚你走遍了模儿衣楼，对那些害怕的年轻人说尽了能说的话。可他们还是要上马，因为飞燕需要一支军队，而你开口求了他们。",
+          "此刻圣土已经撒下，整片原野响成一片。挡在你和那道光之间的，有两个人。奥罗尼部的玛格奈，自称太阳之子，认定这一战是从你们初见那天起就欠他的。朵塔儿部的纱都，打算今天轰轰烈烈地战死，明天再转生回来，至于先后次序，她不怎么在乎。他们在同一刻注意到了你，然后对视了一眼。"
+        ],
+        "defeat": [
+          "谁都不肯分享，谁都不肯相让，于是他们用草原的方式来解决。玛格奈一斧把你扫离地面，纱都不等你落地就一把把你勾了过去。接着两人纵马对冲，争抢的那件东西就是你。这是一种古老的游戏，平常用的是一只山羊。",
+          "你从一个马鞍换到另一个马鞍，被带着跑遍了整片战场。纱都把你扔给她的战士，战士们全速奔驰着一个传一个。玛格奈冲散他们，把你夺过来，高高举向天空，让他的父亲太阳好好瞧瞧。其他骑手都停下手来看热闹。模儿部想插进来，奥罗尼部和朵塔儿部便联手把他们赶开，一边赶一边笑，因为这是五十年来最好玩的一届那达慕。",
+          "结局是在无垢的大地上。玛格奈把你往上一扔，一脚踩住你的后背，宣布脚下这块地归他所有，光芒便穿过你的身体升起，在他头上结成了冠冕。纱都说这不算数。两人隔着你再度亮出兵刃，一直吵到主持大会的部族不得不出面把他们拉开。",
+          "模儿部被分给奥罗尼部当仆役。其日娜连道别都不被允许。飞燕两手空空地回了南方，而原本对草原有些放心不下的帝国，给玛格奈送去了一箱葡萄酒。回程的路很长，他的妻子们把你安置在身后的板车上，脸朝后坐着，好让你一路看着自己失去的土地。"
+        ],
+        "title": "那达慕上的山羊",
+        "reason": "玛格奈和纱都把你当成马背上抢夺的山羊，争了一整场"
+      }
+    }
+  }
+]

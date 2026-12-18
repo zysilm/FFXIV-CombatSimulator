@@ -1,0 +1,81 @@
+[
+  {
+    "battles": [
+      2147503710,
+      2147503711
+    ],
+    "note": "the Dancing Plague (and Extreme) - Titania",
+    "text": {
+      "en": {
+        "background": [
+          "Long ago the king of the fae slew the Lightwarden of Il Mheg, and did what nobody had warned them of: the light passed over, and the king became the next. Before it was complete, Titania's own subjects shut their monarch up in Lyhe Ghiah, threw a spell across the gate and scattered the four keys among the fae. Since then there has been no dancing in the great hall.",
+          "Now you have brought together the dress, the crown, the scepter and the shoes, and the gate stands open. You had best be quick. Eulmore's army is trampling the flowers of Il Mheg, with Ran'jit at its head, and your friends are holding the meadow with nothing but pixie tricks and stubbornness. Inside, in a garden under a white sky, a small figure with butterfly wings lifts a pale face. How nice. After all this time, somebody has come to play."
+        ],
+        "defeat": [
+          "The king wants to play everything at once. Thorns, because you are it. Frost, because you stood still. Great trees come down like ninepins, and you are not supposed to mind. When you fall the first time Titania claps. When you fall and stay down, the clapping stops, and a cool little hand pats your cheek. “You mustn't sleep. It's my party.”",
+          "So you are made to attend. The dolls of root and leaf set a long table on the lawn, and you are put at the top end, propped between two cushions, with the best cup. When you slide off your chair you are put back. When your head sinks into the cake, the king is offended for a full minute, and then laughs so much that the leaves shake. Your weapon cuts the cake. Your helm goes round for the sugar. Titania tells you a very long story about a bee, and at every pause waits politely for your reply.",
+          "In the end the dullest guest of a hundred years is sent home. The king gives you a push, and you roll down the steps of Lyhe Ghiah in a paper crown, with jam on your face, and stop against a pair of polished boots. General Ran'jit looks at you for some time. “So this is the hero of darkness,” he says, and has you laid in a cart with the cutlery. Even his soldiers do not laugh very loudly.",
+          "The gate is open now, and nobody has the keys any longer. The pixies fly up, a whole sky full, to greet their king, and come down again white. In the meadows of Il Mheg they are dancing once more, all of them, in a ring that goes on growing, and it is dreadfully pretty, and it does not stop."
+        ],
+        "title": "The Dullest Guest",
+        "reason": "Titania sat you up at the party table, then rolled you out of the door"
+      },
+      "ja": {
+        "background": [
+          "その昔、妖精たちの王はイル・メグの大罪喰いを討った。そして、誰も教えてくれなかったことが起きる。光は討った者へ移り、王が次の大罪喰いになったのだ。変わりきってしまう前に、臣下たちは自分たちの王をリェー・ギア城に閉じ込め、門に術を掛け、四つの鍵を妖精の種族に分けて隠した。それきり、大広間で踊る者はいない。",
+          "ドレスと、王冠と、杖と、靴。あなたが四つを揃え、門はいま開いている。急いだほうがいい。ランジート将軍率いるユールモア軍がイル・メグの花を踏みにじり、仲間たちは妖精の悪戯と意地だけで草原を守っている。城の中、白い空の下の庭で、蝶の羽を持つ小さな姿が青白い顔を上げた。まあ、うれしい。ずいぶん久しぶりに、遊びに来てくれた人がいる。"
+        ],
+        "defeat": [
+          "王さまは、何もかもいっぺんに遊びたがった。茨は、あなたが鬼だから。霜は、あなたが立ち止まったから。大木が九柱戯のように倒れてくるが、気にしてはいけない。初めて転んだとき、ティターニアは手を叩いて喜んだ。転んだまま起きないと、拍手がやみ、ひんやりした小さな手が頬をぺちぺちと叩く。「寝ちゃだめ。わたしのお茶会なのに」。",
+          "そこで、あなたは出席させられた。根と葉の人形たちが芝生に長い食卓を据え、上座にあなたを、座布団ふたつで挟んで座らせる。いちばんいい茶碗が出た。椅子から滑り落ちれば戻される。顔がケーキに沈んだときは、王さまは丸一分も機嫌を損ね、それから葉が震えるほど笑った。ケーキはあなたの武器で切り分けられ、砂糖壺はあなたの兜だった。ティターニアは蜜蜂のとても長い話をし、間を置くたびに、行儀よくあなたの返事を待った。",
+          "やがて、この百年でいちばん退屈な客は帰されることになった。背中をひと押し。紙の冠をかぶり、顔にジャムをつけて、あなたは城の階段を転がり落ち、磨き上げられた一足の長靴に当たって止まる。ランジート将軍は、しばらくあなたを見下ろしていた。「これが、闇の戦士か」。あなたは食器類と一緒に荷車へ積まれた。兵士たちでさえ、大きな声では笑わなかった。",
+          "門は開いたままで、鍵を持つ者はもういない。空いっぱいのピクシーが王を迎えに舞い上がり、白くなって舞い降りてきた。イル・メグの草原では、また踊りが始まっている。みんなで手をつなぎ、広がり続ける輪になって。それは恐ろしいほど綺麗で、終わることがない。"
+        ],
+        "title": "退屈なお客さま",
+        "reason": "ティターニアの茶会で上座に座らされ、最後は城から転がされた"
+      },
+      "de": {
+        "background": [
+          "Vor langer Zeit erschlug der König des Feenvolks den Lichtbringer von Il Mheg, und dann geschah, wovor ihn niemand gewarnt hatte: Das Licht ging über, und der König wurde zum nächsten. Ehe es ganz so weit war, schlossen die eigenen Untertanen Titania in Lyhe Ghiah ein, legten einen Zauber auf das Tor und verteilten die vier Schlüssel unter den Feenvölkern. Seither wird im großen Saal nicht mehr getanzt.",
+          "Kleid, Krone, Zepter und Schuhe hast du zusammengebracht, das Tor steht offen. Du beeilst dich besser. Eulmores Armee zertrampelt unter Ran'jit die Blumen von Il Mheg, und deine Freunde halten die Wiese mit nichts als Feenstreichen und Sturheit. Drinnen, in einem Garten unter weißem Himmel, hebt eine kleine Gestalt mit Schmetterlingsflügeln das blasse Gesicht. Wie nett. Nach all der Zeit kommt endlich jemand zum Spielen."
+        ],
+        "defeat": [
+          "Der König will alles auf einmal spielen. Dornen, weil du dran bist. Frost, weil du stehen geblieben bist. Große Bäume fallen um wie Kegel, und das soll dir nichts ausmachen. Als du das erste Mal hinfällst, klatscht Titania. Als du hinfällst und liegen bleibst, hört das Klatschen auf, und ein kühles Händchen tätschelt deine Wange. „Nicht schlafen. Das ist doch mein Fest.“",
+          "Also nimmst du teil. Puppen aus Wurzeln und Laub decken auf dem Rasen eine lange Tafel, und du kommst ans Kopfende, zwischen zwei Kissen geklemmt, mit der besten Tasse. Rutschst du vom Stuhl, setzt man dich wieder hin. Als dein Gesicht in die Torte sinkt, ist der König eine volle Minute lang beleidigt und lacht dann so sehr, dass die Blätter zittern. Mit deiner Waffe wird die Torte geschnitten. Dein Helm geht als Zuckerdose herum. Titania erzählt eine sehr lange Geschichte von einer Biene und wartet bei jeder Pause höflich auf deine Antwort.",
+          "Schließlich wird der langweiligste Gast seit hundert Jahren nach Hause geschickt. Ein Schubs, und du rollst mit Papierkrone und Marmelade im Gesicht die Stufen von Lyhe Ghiah hinab, bis ein Paar blank geputzte Stiefel dich aufhält. General Ran'jit betrachtet dich eine Weile. „Das also ist die Dunkelheit, die sie schicken“, sagt er und lässt dich beim Besteck auf den Karren legen. Nicht einmal seine Soldaten lachen besonders laut.",
+          "Das Tor steht nun offen, und Schlüssel hat niemand mehr. Die Pixies fliegen auf, ein ganzer Himmel voll, um ihren König zu begrüßen, und kommen weiß wieder herunter. Auf den Wiesen von Il Mheg wird wieder getanzt, alle zusammen, in einem Reigen, der immer größer wird, und es ist furchtbar hübsch, und es hört nicht auf."
+        ],
+        "title": "Der langweiligste Gast",
+        "reason": "Titania setzte dich an die Festtafel und rollte dich dann hinaus"
+      },
+      "fr": {
+        "background": [
+          "Il y a bien longtemps, le roi des fées terrassa le grand purgateur d'Il Mheg, et il arriva ce dont personne ne l'avait averti : la Lumière passa en lui, et le roi devint le suivant. Avant que ce fût tout à fait accompli, ses propres sujets enfermèrent Titania dans le Lyhe Ghiah, jetèrent un sort sur la porte et dispersèrent les quatre clés entre les peuples féeriques. Depuis, on ne danse plus dans la grande salle.",
+          "La robe, la couronne, le sceptre et les souliers : vous avez tout réuni, et la porte est ouverte. Mieux vaut vous hâter. L'armée d'Eulmore piétine les fleurs d'Il Mheg, Ran'jit en tête, et vos amis tiennent la prairie à coups de farces de Pixies et d'entêtement. À l'intérieur, dans un jardin au ciel blanc, une petite silhouette aux ailes de papillon lève un visage pâle. Quelle bonne surprise. Après tout ce temps, voilà quelqu'un qui vient jouer."
+        ],
+        "defeat": [
+          "Le roi veut jouer à tout en même temps. Des ronces, parce que c'est vous le chat. Du givre, parce que vous avez cessé de courir. De grands arbres tombent comme des quilles, et il ne faut pas s'en formaliser. À votre première chute, Titania applaudit. Quand vous tombez pour ne plus vous relever, les applaudissements cessent, et une petite main fraîche vous tapote la joue. « On ne dort pas. C'est ma fête. »",
+          "Vous serez donc de la fête. Des poupées de racines et de feuilles dressent une longue table sur la pelouse, et l'on vous installe en bout de table, entre deux coussins, avec la plus belle tasse. Quand vous glissez de la chaise, on vous y remet. Quand votre visage s'enfonce dans le gâteau, le roi se vexe une minute entière, puis rit à en faire trembler le feuillage. Votre arme sert à couper les parts. Votre casque fait le tour en guise de sucrier. Titania raconte une très longue histoire d'abeille et, à chaque pause, attend poliment votre réponse.",
+          "Pour finir, on renvoie chez lui le convive le plus ennuyeux du siècle. Une petite poussée, et vous dévalez les marches du château, une couronne de papier sur la tête, de la confiture sur le visage, jusqu'à une paire de bottes impeccablement cirées. Le général Ran'jit vous contemple un moment. « Voilà donc les Ténèbres qu'on nous annonçait », dit-il, et il vous fait charger sur une charrette, avec l'argenterie. Ses soldats eux-mêmes ne rient pas très fort.",
+          "La porte est ouverte à présent, et plus personne n'a les clés. Les Pixies s'envolent, un plein ciel de Pixies, pour saluer leur roi, et redescendent toutes blanches. Dans les prairies d'Il Mheg, on danse de nouveau, tous ensemble, dans une ronde qui ne cesse de s'agrandir. C'est affreusement joli, et cela ne s'arrête pas."
+        ],
+        "title": "Un convive bien ennuyeux",
+        "reason": "Titania vous a fait asseoir à sa fête, puis rouler jusqu'au bas des marches"
+      },
+      "zh": {
+        "background": [
+          "很久以前，妖灵们的王讨伐了伊尔美格的灵光卫，随后发生了一件谁也没有提醒过他的事：光转移到了讨伐者身上，王成了下一个灵光卫。趁着一切还没有彻底无可挽回，臣民们把自己的王关进了梦羽城，在大门上施了咒，又把四把钥匙分给各族收藏。从那以后，大厅里再没有人跳过舞。",
+          "礼服、王冠、权杖、舞鞋，你都凑齐了，大门已经打开。你最好快一点。兰吉特率领的游末邦大军正踩着伊尔美格的花田往里推进，你的朋友们守在草地上，靠的只是仙子的恶作剧和一股子倔劲。城堡里面，白色天空下的花园中，一个长着蝴蝶翅膀的小小身影抬起了苍白的脸。真好啊，过了这么久，总算有人来陪我玩了。"
+        ],
+        "defeat": [
+          "王想把所有游戏一口气玩个遍。荆棘，因为轮到你当鬼。寒霜，因为你站着没动。参天大树像保龄球瓶似的倒下来，你可不许介意。你第一次摔倒的时候，缇坦妮雅拍手叫好。等你摔倒以后再不起来，拍手声停了，一只凉凉的小手拍了拍你的脸：“不可以睡觉，这是我的宴会呀。”",
+          "于是你只好出席。树根和叶子做的人偶在草坪上摆开长桌，把你安排在上座，左右用两个垫子夹住，面前放着最漂亮的杯子。你从椅子上滑下去，就被扶回来。你一头栽进蛋糕里，王足足生了一分钟的气，然后笑得满园的叶子都在抖。蛋糕是用你的武器切的，你的头盔当了糖罐，在席间传来传去。缇坦妮雅讲了一个关于蜜蜂的、非常长的故事，每次停下来，都很有礼貌地等你接话。",
+          "最后，这位百年来最无趣的客人被送走了。背后轻轻一推，你戴着纸糊的王冠，脸上沾着果酱，骨碌碌滚下城堡的台阶，撞在一双擦得锃亮的军靴上才停住。兰吉特将军看了你好一会儿。“这就是暗之战士。”他说，然后让人把你跟餐具一起装上了车。连他手下的士兵，都没好意思笑得太大声。",
+          "大门敞着，钥匙已经没有人有了。漫天的仙子飞起来迎接她们的王，落下来的时候，全都成了白色。伊尔美格的草地上又跳起了舞，大家手拉着手，圈子越来越大，美得吓人，而且永远不会停。"
+        ],
+        "title": "最无趣的客人",
+        "reason": "缇坦妮雅请你坐了宴会的上座，玩腻了便把你推下台阶"
+      }
+    }
+  }
+]

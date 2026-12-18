@@ -1,0 +1,75 @@
+[
+  {
+    "battles": [
+      2147513792
+    ],
+    "note": "Jeuno: The First Walk, last boss - the Shadow Lord in the throne room of Castle Zvahl, an echo of Vana'diel",
+    "text": {
+      "en": {
+        "background": [
+          "It began with a stranger in armor, found at the Skydeep Cenote without his memory, and with a dead king walking in the woods. Gulool Ja Ja's shade attacked his own people and vanished into a pillar of light, with a young girl at his side whom the stranger knew by name. Bakool Ja Ja, who wears the colors of the Landsguard these days, would not leave it at that. You have followed him through the rift.",
+          "On the other side lies Jeuno, a city from no world that you have ever heard of. You have crossed it, beast by beast, until the streets ended and black halls began. This is Castle Zvahl, and at the end of the last hall there is a throne, and before the throne a coffin. The stranger slows his step, as though his feet knew the way better than he did. The lid moves. The Shadow Lord has been dead before. It has not improved his opinion of mortals."
+        ],
+        "defeat": [
+          "“Is this all that became of the world, in the time that I slept?” His sword is as long as a ship's mast, and he swings it sitting down at first. When he does stand up the floor breaks into islands, and the armor comes to him out of the dark, piece by piece, like hounds called to heel. You last exactly as long as he wishes to look at you. He hates evenly, without raising his voice, as others breathe, and you are the first living thing that he has had to breathe on in ages.",
+          "He pulls you up by the crest of your helm and shows you to your own companions. Bakool Ja Ja roars with one mouth and prays with the other. Then the Shadow Lord seems to remember that he has left something standing open. He lays you in his coffin, crosses your hands on the hilt of your broken weapon, and arranges your cloak, for he was a man once and knows how it is done. “I have no further use for it.” He lowers the lid himself, and sits on it.",
+          "From there he holds court. Out of the shadows, one by one, the beasts of that other world come in and kneel, and whatever passes the throne puts a hand, a claw or a tail on the coffin for luck. Through the wood you can hear them asking when they are to set out. The pillar of light is still standing in the jungle of Yak T'el, and it is open in both directions. In Mamook, a mother sees a tall man in black armor step out between the trees and takes him, for a moment, for one of the Landsguard."
+        ],
+        "title": "The Vacated Coffin",
+        "reason": "The Shadow Lord laid you in his own coffin and took a seat on the lid"
+      },
+      "ja": {
+        "background": [
+          "始まりは、天深きセノーテで見つかった、記憶をなくした鎧の男だった。それから、死んだはずの王が森を歩き始めた。グルージャジャの幻影は自らの民を襲い、光の柱の中へ消えた。その傍らには、鎧の男が名を知る少女がいたという。このまま済ませるわけにはいかねえ、と言ったのは、今では勇連隊の一員となったバクージャジャだ。あなたは彼について、光の奥へ踏み込んだ。",
+          "向こう側にあったのは、どの世界の話にも聞いたことのない都、ジュノ。魔物を退けながら進むうちに街路は尽き、黒い広間が始まる。ズヴァール城。その果てに玉座があり、玉座の前に棺があった。鎧の男の歩みが遅くなる。頭より先に、足がこの道を憶えているかのように。棺の蓋が動いた。闇の王は、前にも一度死んでいる。それで人間への評価が上がったわけではない。"
+        ],
+        "defeat": [
+          "「我が眠っていた間に、世界はこの程度のものになり果てたか」。帆柱ほどもある剣を、初めは腰を下ろしたまま振るった。立ち上がれば、床が砕けて島になる。闇の中から鎧が、呼ばれた猟犬のように一片ずつ、主のもとへ集まってきた。あなたが持ちこたえたのは、ちょうど彼が眺めていたいと思った間だけだ。この王は、人が息をするように、声も荒らげず静かに憎む。そしてあなたは、幾星霜ぶりに現れた、息のかかる相手だった。",
+          "兜の飾りを掴んで吊り上げ、仲間たちに見せてやる。バクージャジャは片方の口で吼え、もう片方の口で祈っていた。やがて王は、開けたままのものがあったことを思い出したらしい。あなたを自分の棺に横たえ、折れた武器の柄の上で両手を組ませ、外套の襞を整えた。かつては人だったのだ、作法は心得ている。「もう我には要らぬ」。自らの手で蓋を閉じると、その上に腰を下ろした。",
+          "そこが新しい玉座になった。影の中から、かの世界の獣人たちがひとりずつ現れて跪き、通りすがりに、手や爪や尾で棺を撫でていく。縁起担ぎである。出陣はいつかと尋ねる声が、板越しによく聞こえた。ヤクテル樹海には、まだ光の柱が立っている。どちら側からでも通れるままに。マムークでは、ひとりの母親が、木々の間から出てきた黒い鎧の長身の男を見て、一瞬、勇連隊の人だと思った。"
+        ],
+        "title": "空いた棺の新しい主",
+        "reason": "闇の王の棺に寝かされ、蓋の上に腰を下ろされた"
+      },
+      "de": {
+        "background": [
+          "Es begann mit einem Fremden in Rüstung, den man ohne Gedächtnis in einer Höhle fand, und mit einem toten König, der durch den Wald ging. Das Phantom von Gulool Ja Ja griff sein eigenes Volk an und verschwand in einer Säule aus Licht, an seiner Seite ein junges Mädchen, das der Fremde beim Namen kannte. Bakool Ja Ja, der neuerdings die Farben der Landsgarde trägt, wollte es dabei nicht belassen. Du bist ihm durch den Riss gefolgt.",
+          "Auf der anderen Seite liegt Jeuno, eine Stadt aus keiner Welt, von der du je gehört hast. Bestie um Bestie habt ihr sie durchquert, bis die Straßen endeten und schwarze Hallen begannen. Das ist das Zvahl-Schloss. Am Ende der letzten Halle steht ein Thron und vor dem Thron ein Sarg. Der Fremde wird langsamer, als kennten seine Füße den Weg besser als er selbst. Der Deckel bewegt sich. Der Schattenlord ist schon einmal gestorben. Seine Meinung über die Sterblichen hat das nicht verbessert."
+        ],
+        "defeat": [
+          "„Mehr ist aus der Welt nicht geworden, während ich schlief?“ Sein Schwert ist lang wie ein Schiffsmast, und anfangs schwingt er es im Sitzen. Als er sich erhebt, zerbricht der Boden in Inseln, und aus dem Dunkel kommt Stück für Stück die Rüstung zu ihm, wie Hunde, die man bei Fuß ruft. Du hältst genau so lange durch, wie er dich ansehen mag. Er hasst gleichmäßig und ohne die Stimme zu heben, so wie andere atmen, und du bist seit einer Ewigkeit das erste lebende Wesen, das sein Atem trifft.",
+          "Er hebt dich am Helmbusch hoch und zeigt dich deinen Gefährten. Bakool Ja Ja brüllt aus dem einen Maul und betet aus dem anderen. Dann scheint dem Schattenlord einzufallen, dass er etwas hat offen stehen lassen. Er legt dich in seinen Sarg, faltet dir die Hände über dem Griff deiner zerbrochenen Waffe und ordnet die Falten deines Umhangs, denn er war einmal ein Mensch und weiß, wie man das macht. „Ich brauche ihn nicht mehr.“ Den Deckel schließt er eigenhändig, und dann setzt er sich darauf.",
+          "Von dort aus hält er Hof. Aus den Schatten kommen die Bestien jener anderen Welt, eine nach der anderen, und knien nieder, und was am Thron vorbeigeht, legt dem Sarg eine Hand, eine Klaue oder einen Schweif auf, das soll Glück bringen. Durch das Holz hörst du, wie sie fragen, wann es losgeht. Die Lichtsäule steht noch immer im Dschungel von Yak T'el, und sie ist in beide Richtungen offen. In Mamook sieht eine Mutter einen großen Mann in schwarzer Rüstung zwischen den Bäumen hervortreten und hält ihn einen Augenblick lang für einen von der Landsgarde."
+        ],
+        "title": "Der frei gewordene Sarg",
+        "reason": "Der Schattenlord legte dich in seinen Sarg und setzte sich auf den Deckel"
+      },
+      "fr": {
+        "background": [
+          "Tout a commencé par un inconnu en armure, retrouvé sans mémoire au fond d'une grotte, et par un roi mort qui marchait dans les bois. L'ombre de Gulool Ja Ja a attaqué son propre peuple, puis disparu dans une colonne de lumière avec, à ses côtés, une jeune fille que l'inconnu connaissait par son nom. Bakool Ja Ja, qui porte désormais les couleurs de la Légion de l'Aurore, n'a pas voulu en rester là. Vous l'avez suivi à travers la faille.",
+          "De l'autre côté se trouve Jeuno, une ville d'aucun monde dont vous ayez entendu parler. Monstre après monstre, vous l'avez traversée, jusqu'à l'endroit où les rues s'arrêtent et où commencent des salles noires. C'est le château Zvahl. Au bout de la dernière salle, il y a un trône, et devant le trône, un cercueil. L'inconnu ralentit le pas, comme si ses pieds connaissaient le chemin mieux que lui. Le couvercle bouge. Shadow Lord est déjà mort une fois. Son opinion des mortels ne s'en est pas améliorée."
+        ],
+        "defeat": [
+          "« Voilà donc tout ce que le monde est devenu pendant mon sommeil ? » Son épée est longue comme un mât, et il commence par la manier assis. Quand il se lève, le sol se brise en îlots, et l'armure sort des ténèbres pour venir à lui, pièce par pièce, comme des chiens que l'on rappelle. Vous tenez exactement le temps qu'il lui plaît de vous regarder. Il hait sans à-coups, sans hausser la voix, comme d'autres respirent, et vous êtes depuis des âges la première vie qui se trouve à portée de son souffle.",
+          "Il vous soulève par le cimier et vous montre à vos propres compagnons. Bakool Ja Ja rugit d'une bouche et prie de l'autre. Puis Shadow Lord paraît se rappeler qu'il a laissé quelque chose ouvert. Il vous couche dans son cercueil, croise vos mains sur la poignée de votre arme brisée et arrange les plis de votre cape, car il fut un homme et sait comment cela se fait. « Je n'en ai plus l'usage. » Il referme lui-même le couvercle et s'assied dessus.",
+          "C'est de là qu'il tient sa cour. Une à une, les bêtes de cet autre monde sortent de l'ombre et s'agenouillent, et tout ce qui passe devant le trône pose une main, une griffe ou une queue sur le cercueil, pour se porter chance. À travers le bois, vous les entendez demander quand on se met en route. La colonne de lumière se dresse toujours dans la jungle de Yak T'el, et elle est ouverte dans les deux sens. À Mamook, une mère voit un homme de haute taille, en armure noire, sortir d'entre les arbres, et le prend un instant pour un soldat de la Légion."
+        ],
+        "title": "Le cercueil vacant",
+        "reason": "Shadow Lord vous a cédé son cercueil, puis s'est assis sur le couvercle"
+      },
+      "zh": {
+        "background": [
+          "事情的开头，是在天坑里发现的一个身穿铠甲，失去记忆的陌生男子；接着，一位死去的王在树海里走动起来。古鲁加加的幻影袭击了自己的子民，又消失在一道光柱之中，身边还跟着一个少女，而那陌生男子竟叫得出她的名字。如今身为勇连队一员的巴库加加不肯就此罢休。你跟着他，走进了光芒深处。",
+          "光的另一头是朱诺，一座你在任何世界的传说里都不曾听过的城市。你们击退一头又一头魔物，穿城而过，直到街道走完，漆黑的大厅一间间铺展开来。这里是兹瓦尔城，最后一间大厅的尽头有一张王座，王座前放着一口棺材。那陌生男子放慢了脚步，仿佛双脚比他本人更熟悉这条路。棺盖动了。暗之王从前死过一回，可他对凡人的看法，并没有因此好转。"
+        ],
+        "defeat": [
+          "“吾沉睡之时，世间竟只剩下这等货色？”他的剑有船桅那么长，起初他连站都懒得站，就坐着挥。等他真的站起身来，地面碎成了一座座孤岛，铠甲从黑暗中一片一片地飞向他，像听到呼唤的猎犬。你撑了多久，全看他想看你多久。他的恨意平稳均匀，从不提高嗓门，就像别人呼吸一样；而你，是漫长岁月以来第一个落在他呼吸里的活物。",
+          "他揪住你头盔上的盔缨，把你提起来给你的同伴们看。巴库加加一张嘴在怒吼，另一张嘴在祈祷。这时，暗之王似乎想起还有件东西敞着没关。他把你放进自己的棺材，让你的双手交叠在断掉的武器上，又理了理你斗篷的褶皱，他曾经是人，知道这种事该怎么做。“吾已用不着它了。”他亲手合上棺盖，在上面坐了下来。",
+          "他就在那里上起了朝。那个世界的兽人一个接一个从阴影里走出来跪下，凡是从王座前经过的，都要伸手，伸爪子，或者用尾巴摸一下棺材，说是能带来好运。隔着木板，你听得见他们在问什么时候出发。亚克特尔树海里，那道光柱仍然立着，两头都通。在玛穆克，有位母亲看见一个身穿黑铠的高大男人从林间走出来，有那么一瞬间，还以为那是勇连队的人。"
+        ],
+        "title": "让出来的棺材",
+        "reason": "暗之王把你安放在自己的棺材里，往棺盖上一坐，开始上朝"
+      }
+    }
+  }
+]

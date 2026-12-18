@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147483670
+    ],
+    "note": "Famous adventurer; Lost City of Amdapor, the great square at the heart of the ruins; Diabolos, lord of nightmares, and his imps",
+    "text": {
+      "en": {
+        "title": "Drawn On in Your Sleep",
+        "reason": "Diabolos kept you asleep while his imps drew on your face",
+        "background": [
+          "You are an adventurer whose name is known in every city now. Under the South Shroud lies the Lost City of Amdapor, an ancient city sealed by old magic. The seal has faded, and darkness is stirring inside. The leaders of Gridania have asked you to stop it. You have crossed the ruined streets to the great square at the heart of the city. Diabolos waits there, a winged demon who rules over sleep and nightmares. If you lose, the darkness spreads into the forest."
+        ],
+        "defeat": [
+          "Eight doors of light open around the square, two by two. You go through the wrong one. It throws you out on the far side of the square, under his hand. He presses you down, and you fall asleep where you stand.",
+          "Small demons, his imps, come out of the shadows with soot on their fingers. While you sleep standing up, they draw a big black moustache on your face and black rings around your eyes. They tie your bootlaces together. Then Diabolos snaps his fingers, and you wake. You step forward and fall flat on your face. The imps roll on the ground laughing.",
+          "Diabolos puts you to sleep again. The imps set a bucket on your head and a dead flower in your hand. They draw an eye on your forehead. He wakes you, and you stumble and fall again. This happens many times, and each time there is more soot on your face. At last Diabolos puts you to sleep one more time and flies up out of the ruins toward the forest. The imps stay behind with you and keep drawing."
+        ]
+      },
+      "ja": {
+        "title": "眠っている間の落書き",
+        "reason": "ディアボロスはあなたを眠らせ続け、手下が顔に落書きした",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。黒衣森南部の下には、古い魔法で封じられた古代都市、古アムダプール市街がある。その封印が弱まり、中で闇がうごめいている。グリダニアの指導者たちは、それを止めてほしいとあなたに頼んだ。あなたは崩れた街路を抜け、都市の中心の大広場にたどり着いた。そこには、眠りと悪夢を支配する翼のある妖異、ディアボロスが待っている。負ければ、闇は森に広がる。"
+        ],
+        "defeat": [
+          "広場のまわりに、光の扉が二つずつ八つ開く。あなたは間違った扉をくぐる。扉はあなたを広場の反対側、彼の手の下に放り出す。彼が押さえつけると、あなたは立ったまま眠りに落ちる。",
+          "すすのついた指をした小さな妖異たちが、影から出てくる。あなたが立ったまま眠っている間に、顔に大きな黒いひげを描き、目のまわりに黒い輪を描く。長靴のひもを結び合わせる。それからディアボロスが指を鳴らし、あなたは目を覚ます。一歩踏み出して、顔から倒れる。小さな妖異たちは地面を転げ回って笑う。",
+          "ディアボロスはまたあなたを眠らせる。妖異たちはあなたの頭に桶をかぶせ、手に枯れた花を持たせる。額に目を一つ描く。彼があなたを起こすと、あなたはよろめいて、また倒れる。それが何度も繰り返され、そのたびにあなたの顔のすすが増える。最後にディアボロスはもう一度あなたを眠らせ、廃墟から森の方へ飛び去っていく。妖異たちはあなたのそばに残り、落書きを続ける。"
+        ]
+      },
+      "de": {
+        "title": "Im Schlaf bemalt",
+        "reason": "Diabolos hielt dich im Schlaf, und seine Kobolde bemalten dich",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Unter dem Südwald liegt das Historische Amdapor, eine uralte Stadt, die alte Magie versiegelt hat. Das Siegel ist schwach geworden, und drinnen regt sich Finsternis. Die Anführer Gridanias haben dich gebeten, sie aufzuhalten. Du hast die zerfallenen Straßen bis zum großen Platz im Herzen der Stadt durchquert. Dort wartet Diabolos, ein geflügelter Dämon, der über Schlaf und Albträume herrscht. Wenn du verlierst, breitet sich die Finsternis im Wald aus."
+        ],
+        "defeat": [
+          "Um den Platz öffnen sich acht Türen aus Licht, je zwei und zwei. Du gehst durch die falsche. Sie wirft dich auf der anderen Seite des Platzes aus, unter seine Hand. Er drückt dich nieder, und du schläfst im Stehen ein.",
+          "Kleine Dämonen, seine Kobolde, kommen mit rußigen Fingern aus den Schatten. Während du im Stehen schläfst, malen sie dir einen großen schwarzen Schnurrbart ins Gesicht und schwarze Ringe um die Augen. Sie binden deine Stiefelschnüre zusammen. Dann schnippt Diabolos mit den Fingern, und du wachst auf. Du machst einen Schritt und fällst flach aufs Gesicht. Die Kobolde wälzen sich lachend am Boden.",
+          "Diabolos lässt dich wieder einschlafen. Die Kobolde setzen dir einen Eimer auf den Kopf und stecken dir eine verwelkte Blume in die Hand. Sie malen dir ein Auge auf die Stirn. Er weckt dich, und du stolperst und fällst wieder. Das geschieht viele Male, und jedes Mal ist mehr Ruß in deinem Gesicht. Zuletzt lässt Diabolos dich noch einmal einschlafen und fliegt aus den Ruinen zum Wald hinauf. Die Kobolde bleiben bei dir und malen weiter."
+        ]
+      },
+      "fr": {
+        "title": "Dessinée pendant votre sommeil",
+        "reason": "Diabolos vous gardait endormie, ses diablotins vous barbouillaient",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Sous la Sombrelinthe du Sud se trouvent les Vestiges de la cité d’Amdapor, une ville ancienne scellée par une vieille magie. Le sceau s’est affaibli, et les ténèbres s’agitent à l’intérieur. Les dirigeants de Gridania vous ont demandé de les arrêter. Vous avez traversé les rues en ruine jusqu’à la grande place, au cœur de la cité. Diabolos vous y attend, un démon ailé qui règne sur le sommeil et les cauchemars. Si vous perdez, les ténèbres gagnent la forêt."
+        ],
+        "defeat": [
+          "Huit portes de lumière s’ouvrent autour de la place, deux par deux. Vous passez par la mauvaise. Elle vous rejette de l’autre côté de la place, sous sa main. Il vous presse vers le sol, et vous vous endormez debout.",
+          "De petits démons, ses diablotins, sortent de l’ombre, les doigts noirs de suie. Pendant que vous dormez debout, ils vous dessinent une grosse moustache noire sur le visage et des cercles noirs autour des yeux. Ils nouent vos lacets de bottes ensemble. Puis Diabolos claque des doigts, et vous vous réveillez. Vous faites un pas et tombez à plat ventre. Les diablotins se roulent par terre de rire.",
+          "Diabolos vous rendort. Les diablotins vous posent un seau sur la tête et une fleur fanée dans la main. Ils vous dessinent un œil sur le front. Il vous réveille, et vous trébuchez et tombez encore. Cela se répète de nombreuses fois, et chaque fois il y a plus de suie sur votre visage. Enfin, Diabolos vous rendort une dernière fois et s’envole hors des ruines vers la forêt. Les diablotins restent avec vous et continuent de dessiner."
+        ]
+      },
+      "zh": {
+        "title": "睡着时被画花脸",
+        "reason": "迪亚波罗斯让你一直睡着，小妖们在你脸上乱画",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。黑衣森林南部的地下，有一座被古老魔法封印的古代城市，叫无限城市街古迹。封印变弱了，里面的黑暗开始躁动。格里达尼亚的领袖们请你去阻止它。你穿过倒塌的街道，来到城市正中的大广场。迪亚波罗斯在那里等着，他是一个长着翅膀、掌管睡眠和噩梦的妖异。你要是输了，黑暗就会蔓延到森林里。"
+        ],
+        "defeat": [
+          "广场四周开出了八扇光做的门，两扇两扇地出现。你走进了错的那一扇。它把你扔到广场另一边，正好落在他手底下。他往下一按，你就站着睡着了。",
+          "一群小妖异从影子里钻出来，手指上沾满了烟灰。你站着睡觉的时候，它们在你脸上画了一大撇黑胡子，又在你眼睛周围画了两个黑圈。它们把你两只靴子的鞋带绑在一起。然后迪亚波罗斯打了个响指，你醒了过来。你往前一迈步，脸朝下摔在地上。小妖们在地上打着滚笑。",
+          "迪亚波罗斯又让你睡着了。小妖们在你头上扣了一只水桶，在你手里塞了一朵枯花。它们在你额头上画了一只眼睛。他把你叫醒，你一个踉跄，又摔倒了。就这样一次又一次，每一次你脸上的烟灰都更多一些。最后，迪亚波罗斯让你又睡了一次，自己从废墟里飞了出去，朝森林飞去。小妖们留在你身边，接着画。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549206
+    ],
+    "note": "Famous adventurer; Lost City of Amdapor, the old market streets near the gates; decaying gourmand",
+    "text": {
+      "en": {
+        "title": "Left to Ripen",
+        "reason": "The gourmand laid you out as a dish and left you to ripen",
+        "background": [
+          "You are an adventurer whose name is known in every city now. The leaders of Gridania have sent you into the Lost City of Amdapor, an ancient city under the South Shroud whose old seal has faded. A forest guard let you in through the great gates. Just inside lie the old market streets. A decaying gourmand lives there, a fat, rotting demon that eats anything it finds. If you lose, you never reach the heart of the city."
+        ],
+        "defeat": [
+          "First it marks you. You feel the mark at the back of your neck, like the look a hungry man gives a menu. Then its long tongue sweeps across the street and knocks you off your feet.",
+          "The gourmand carries you to a long stone table in the old market. It lays you on your back in the middle of it, as a cook lays out a dish. It puts a cabbage leaf under your head and an old apple in your hand. It sets rotten pears along your sides and sprinkles dry herbs over your armor. Then it leans down and sniffs you from your boots to your hair. “Not ripe,” it says.",
+          "It finds an old salt jar in a stall and shakes salt over you. It turns you a little toward the sun. It sniffs you again and shakes its head. It adds more fruit around you, and a flower behind your ear. Flies come and walk on your face, and it waves them away from its dish. When you try to sit up, it pushes you back down and puts the apple back in your hand. Then it settles down beside the table to wait until you are ripe."
+        ]
+      },
+      "ja": {
+        "title": "熟すまで置かれる",
+        "reason": "グルマンはあなたを料理のように並べ、熟すまで置いておいた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。グリダニアの指導者たちは、古い封印が弱まった黒衣森南部の下の古代都市、古アムダプール市街へあなたを送った。森の衛兵が大門を開けて通してくれた。入ってすぐの所に古い市場通りがある。そこにはロッティング・グルマンが住んでいる。見つけた物は何でも食べる、太った腐りかけの妖異だ。負ければ、都市の中心にはたどり着けない。"
+        ],
+        "defeat": [
+          "まず、それはあなたに印をつける。腹をすかせた男が献立を見るような目つきを、首の後ろに感じる。それから長い舌が通りを横切り、あなたの足をすくう。",
+          "グルマンはあなたを古い市場の長い石の台へ運ぶ。料理人が料理を並べるように、あなたを台の真ん中にあおむけに寝かせる。頭の下にキャベツの葉を敷き、手に古いりんごを持たせる。両脇に腐った梨を並べ、鎧の上に乾いた香草を振りかける。それから身をかがめ、長靴から髪まであなたのにおいをかぐ。「まだ熟れていない」と言う。",
+          "グルマンは屋台で古い塩のつぼを見つけ、あなたに塩を振る。あなたを少し日の当たる方へ向ける。またにおいをかぎ、首を振る。あなたのまわりにもっと果物を足し、耳の後ろに花を差す。ハエが来てあなたの顔の上を歩くと、グルマンは自分の料理から追い払う。あなたが起き上がろうとすると、押し戻して、りんごをまた手に持たせる。それから台の横に座りこみ、あなたが熟すのを待つ。"
+        ]
+      },
+      "de": {
+        "title": "Zum Reifen hingelegt",
+        "reason": "Der Gourmet richtete dich wie ein Gericht an und ließ dich reifen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Die Anführer Gridanias haben dich ins Historische Amdapor geschickt, eine uralte Stadt unter dem Südwald, deren altes Siegel schwach geworden ist. Eine Waldwache hat dich durch die großen Tore gelassen. Gleich dahinter liegen die alten Marktstraßen. Dort lebt ein verrottender Gourmet, ein fetter, faulender Dämon, der alles frisst, was er findet. Wenn du verlierst, erreichst du das Herz der Stadt nie."
+        ],
+        "defeat": [
+          "Zuerst zeichnet er dich. Du spürst das Zeichen im Nacken, wie den Blick, den ein hungriger Mann auf eine Speisekarte wirft. Dann fegt seine lange Zunge über die Straße und reißt dir die Füße weg.",
+          "Der Gourmet trägt dich zu einem langen Steintisch auf dem alten Markt. Er legt dich in die Mitte auf den Rücken, wie ein Koch ein Gericht anrichtet. Er legt dir ein Kohlblatt unter den Kopf und einen alten Apfel in die Hand. Er legt faule Birnen an deine Seiten und streut trockene Kräuter über deine Rüstung. Dann beugt er sich vor und beschnüffelt dich von den Stiefeln bis zum Haar. „Nicht reif“, sagt er.",
+          "Er findet in einem Stand ein altes Salzfass und streut Salz über dich. Er dreht dich etwas zur Sonne. Er schnüffelt wieder und schüttelt den Kopf. Er legt mehr Obst um dich und steckt dir eine Blume hinters Ohr. Fliegen laufen über dein Gesicht, und er verscheucht sie von seinem Gericht. Als du dich aufsetzen willst, drückt er dich zurück und legt dir den Apfel wieder in die Hand. Dann setzt er sich neben den Tisch und wartet, bis du reif bist."
+        ]
+      },
+      "fr": {
+        "title": "Laissée à mûrir",
+        "reason": "Le glouton vous a dressée comme un plat et vous a laissée mûrir",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Les dirigeants de Gridania vous ont envoyée dans les Vestiges de la cité d’Amdapor, une ville ancienne sous la Sombrelinthe du Sud, dont le vieux sceau s’est affaibli. Un garde de la forêt vous a ouvert les grandes portes. Juste derrière s’étendent les vieilles rues du marché. Un glouton putride y vit, un démon gras et pourrissant qui mange tout ce qu’il trouve. Si vous perdez, vous n’atteindrez jamais le cœur de la cité."
+        ],
+        "defeat": [
+          "D’abord, il vous marque. Vous sentez la marque sur votre nuque, comme le regard d’un homme affamé sur un menu. Puis sa longue langue balaie la rue et vous fauche les jambes.",
+          "Le glouton vous porte jusqu’à une longue table de pierre du vieux marché. Il vous couche sur le dos au milieu, comme un cuisinier dresse un plat. Il vous met une feuille de chou sous la tête et une vieille pomme dans la main. Il pose des poires pourries le long de vos flancs et saupoudre d’herbes sèches votre armure. Puis il se penche et vous renifle des bottes jusqu’aux cheveux. « Pas mûre », dit-il.",
+          "Il trouve un vieux pot de sel dans un étal et vous sale. Il vous tourne un peu vers le soleil. Il vous renifle encore et secoue la tête. Il ajoute des fruits autour de vous et une fleur derrière votre oreille. Des mouches marchent sur votre visage, et il les chasse de son plat. Quand vous essayez de vous asseoir, il vous recouche et vous remet la pomme dans la main. Puis il s’installe à côté de la table pour attendre que vous soyez mûre."
+        ]
+      },
+      "zh": {
+        "title": "放着等熟",
+        "reason": "腐坏贪吃鬼把你摆成一道菜，放在那里等你熟",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。格里达尼亚的领袖们派你进入无限城市街古迹，那是黑衣森林南部地下的一座古代城市，它古老的封印已经变弱了。森林的卫兵为你打开了大门。一进门就是旧时的集市街。这里住着腐坏贪吃鬼，一个又胖又在腐烂的妖异，看见什么就吃什么。你要是输了，就到不了城市的中心。"
+        ],
+        "defeat": [
+          "它先在你身上做了个记号。你觉得脖子后面一凉，就像饿汉盯着菜单的眼神。接着它的长舌头扫过街道，把你扫倒在地。",
+          "贪吃鬼把你搬到旧集市上一张长长的石台上。它让你仰面躺在正中间，就像厨子摆一道菜。它在你头底下垫了一片白菜叶，在你手里放了一个旧苹果。它在你身体两边摆上烂梨，又往你的盔甲上撒了一把干香草。然后它俯下身，从你的靴子一直闻到你的头发。“还没熟。”它说。",
+          "它在一个摊子上找到一个旧盐罐，往你身上撒盐。它把你往有太阳的那边转了转。它又闻了闻，摇了摇头。它在你周围又添了些水果，还在你耳朵后面插了一朵花。苍蝇飞来，在你脸上爬，它就把苍蝇从它的菜上赶走。你想坐起来，它就把你按回去，再把苹果放回你手里。然后它在石台旁边坐下来，等你熟。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614742
+    ],
+    "note": "Famous adventurer; Lost City of Amdapor, the broken plaza in the middle of the city; Arioch, moth demon",
+    "text": {
+      "en": {
+        "title": "The Lamp of the Ruins",
+        "reason": "Arioch set you on a column, shining with dust, for the moths",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You are crossing the Lost City of Amdapor, an ancient city under the South Shroud, to stop the darkness that stirs in it. You have passed the market streets. In the broken plaza in the middle of the city, glowing moths fill the air. Their master is Arioch, a great winged demon who looks only at what shines. If you lose, you never reach the great square."
+        ],
+        "defeat": [
+          "Every moth you cut down leaves its dust on you. The dust lies thick as frost, and soon you shine in the dark like a lamp. Arioch, who will look at nothing else, comes down on you and knocks you flat.",
+          "Arioch picks you up and flies to a tall broken column in the middle of the plaza. It sets you on the top, sitting, with your legs hanging over the edge. The dust on you shines brighter in the dark. Then it shakes its wings over you, and more dust falls on you, until you glow from head to foot.",
+          "Moths come from every corner of the ruins to your light. They land on your arms, your hair and your face. They crawl into your collar and over your eyes. When you try to climb down, Arioch beats its wings, and the wind pushes you back onto the top. When your light grows weaker, it shakes more dust over you. It circles the column all night, and the moths keep coming to your light."
+        ]
+      },
+      "ja": {
+        "title": "廃墟の灯り",
+        "reason": "アリオクは鱗粉で光るあなたを柱の上に置き、蛾を集めた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。黒衣森南部の下の古代都市、古アムダプール市街でうごめく闇を止めるため、街を進んでいる。市場通りはもう抜けた。都市の中ほどにある崩れた広場では、光る蛾が空を埋めている。その主はアリオク、光るものしか見ない、翼のある大きな妖異だ。負ければ、大広場にはたどり着けない。"
+        ],
+        "defeat": [
+          "あなたが斬り落とす蛾は、どれもあなたに鱗粉を残していく。鱗粉は霜のように厚く積もり、やがてあなたは暗闇の中でランプのように光る。ほかの何も見ないアリオクが、あなたの上に降りてきて、あなたを打ち倒す。",
+          "アリオクはあなたをつかみ、広場の真ん中に立つ高い折れた柱へ飛んでいく。あなたを柱のてっぺんに座らせる。足はふちから垂れている。あなたについた鱗粉が、暗闇でいっそう明るく光る。それからアリオクはあなたの上で翼を振り、さらに鱗粉を落とす。あなたは頭から足まで光り出す。",
+          "廃墟のあらゆる隅から、蛾があなたの光に集まってくる。腕に、髪に、顔にとまる。襟の中に、目の上に這いこむ。あなたが下りようとすると、アリオクが羽ばたき、風があなたをてっぺんに押し戻す。光が弱まると、また鱗粉を振りかける。アリオクは一晩じゅう柱のまわりを回り、蛾はあなたの光に集まり続ける。"
+        ]
+      },
+      "de": {
+        "title": "Die Lampe der Ruinen",
+        "reason": "Arioch setzte dich staubig leuchtend auf eine Säule, für die Motten",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du durchquerst das Historische Amdapor, eine uralte Stadt unter dem Südwald, um die Finsternis darin aufzuhalten. Die Marktstraßen hast du hinter dir. Auf dem zerbrochenen Platz in der Mitte der Stadt füllen leuchtende Motten die Luft. Ihr Herr ist Arioch, ein großer geflügelter Dämon, der nur ansieht, was leuchtet. Wenn du verlierst, erreichst du den großen Platz nie."
+        ],
+        "defeat": [
+          "Jede Motte, die du niederschlägst, lässt ihren Staub auf dir. Der Staub liegt dick wie Reif, und bald leuchtest du im Dunkeln wie eine Lampe. Arioch, der nichts anderes ansieht, stürzt sich auf dich und wirft dich nieder.",
+          "Arioch hebt dich hoch und fliegt zu einer hohen zerbrochenen Säule in der Mitte des Platzes. Er setzt dich oben hin, die Beine über dem Rand. Der Staub auf dir leuchtet heller im Dunkeln. Dann schüttelt er die Flügel über dir, und noch mehr Staub fällt auf dich, bis du von Kopf bis Fuß leuchtest.",
+          "Aus allen Ecken der Ruinen kommen Motten zu deinem Licht. Sie landen auf deinen Armen, deinem Haar und deinem Gesicht. Sie kriechen dir in den Kragen und über die Augen. Wenn du hinunterklettern willst, schlägt Arioch mit den Flügeln, und der Wind drückt dich zurück nach oben. Wenn dein Licht schwächer wird, schüttelt er mehr Staub über dich. Er kreist die ganze Nacht um die Säule, und die Motten kommen weiter zu deinem Licht."
+        ]
+      },
+      "fr": {
+        "title": "La lampe des ruines",
+        "reason": "Arioch vous a posée sur une colonne pour les papillons",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous traversez les Vestiges de la cité d’Amdapor, une ville ancienne sous la Sombrelinthe du Sud, pour arrêter les ténèbres qui s’y agitent. Vous avez passé les rues du marché. Sur la place brisée au milieu de la cité, des papillons de nuit lumineux emplissent l’air. Leur maître est Arioch, un grand démon ailé qui ne regarde que ce qui brille. Si vous perdez, vous n’atteindrez jamais la grande place."
+        ],
+        "defeat": [
+          "Chaque papillon que vous abattez laisse sa poussière sur vous. Elle s’étale épaisse comme du givre, et bientôt vous brillez dans le noir comme une lampe. Arioch, qui ne regarde rien d’autre, fond sur vous et vous jette à terre.",
+          "Arioch vous soulève et vole jusqu’à une haute colonne brisée au milieu de la place. Il vous pose assise au sommet, les jambes pendant dans le vide. La poussière brille plus fort sur vous dans le noir. Puis il secoue ses ailes au-dessus de vous, et d’autre poussière tombe, jusqu’à ce que vous brilliez de la tête aux pieds.",
+          "Des papillons viennent de tous les coins des ruines vers votre lumière. Ils se posent sur vos bras, vos cheveux, votre visage. Ils se glissent dans votre col et sur vos yeux. Quand vous essayez de descendre, Arioch bat des ailes, et le vent vous repousse au sommet. Quand votre lumière faiblit, il secoue encore de la poussière sur vous. Il tourne autour de la colonne toute la nuit, et les papillons continuent de venir à votre lumière."
+        ]
+      },
+      "zh": {
+        "title": "废墟里的灯",
+        "reason": "阿里奥克让沾满鳞粉发光的你坐在石柱顶上，引来飞蛾",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你正在穿过黑衣森林南部地下的古代城市无限城市街古迹，去阻止里面躁动的黑暗。集市街你已经过了。城市中部一片破碎的广场上，发光的飞蛾飞满了空中。它们的主人是阿里奥克，一个长着翅膀的大妖异，它只看会发光的东西。你要是输了，就到不了大广场。"
+        ],
+        "defeat": [
+          "你每砍下一只飞蛾，它的鳞粉就落在你身上。鳞粉厚得像一层霜，没过多久，你就像一盏灯一样在黑暗里发亮。什么别的都不看的阿里奥克朝你扑下来，把你打倒在地。",
+          "阿里奥克抓起你，飞到广场正中一根高高的断石柱上。它让你坐在柱顶，两条腿垂在边上。你身上的鳞粉在黑暗里更亮了。然后它在你头上抖动翅膀，更多的鳞粉落在你身上，直到你从头到脚都在发光。",
+          "废墟各个角落的飞蛾都朝你的光飞来。它们落在你的胳膊上、头发上、脸上。它们爬进你的领子，爬过你的眼睛。你想爬下去，阿里奥克就扇动翅膀，风把你推回柱顶。你的光一变暗，它就再往你身上抖鳞粉。它绕着石柱飞了一整夜，飞蛾不停地朝你的光飞来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483662
+    ],
+    "note": "Famous adventurer; Amdapor Keep, the inner court at the top of the keep; Anantaboga, rot-breathing serpent beast; cultists",
+    "text": {
+      "en": {
+        "title": "Scraped Against You",
+        "reason": "Anantaboga rubbed its old skin off against you until you were buried",
+        "background": [
+          "You are an adventurer whose name is known in every city now. Amdapor Keep is a ruined fortress in the South Shroud. A cult has taken it, and they call up demons from the void. A forest guard at the entrance let you in. You have fought through the keep to the inner court at the top. Anantaboga lies there, a huge serpent beast whose breath spreads rot. The cultists worship it. If you lose, the cult and its beast keep the fortress."
+        ],
+        "defeat": [
+          "Anantaboga breathes rot, and you grow sick. It sweeps its tail, and you fall. When a great dark eye opens in the middle of the court, you are too slow to reach the statue, and you lie stiff on the stones.",
+          "Anantaboga’s old skin is peeling. It hangs from its long body in grey strips. The beast looks at your armor with its hard edges. It lays its body across you and drags it slowly back and forth over the edges of your armor. Strips of old skin catch and tear off.",
+          "It turns and drags another part of its body over you, and then another, from its neck to the end of its tail. Pieces of grey skin pile up around you and on top of you. The cultists come and pick up the pieces as holy things. When you try to crawl out, the body comes back over you and presses you flat. At last Anantaboga slides away, shining in its new skin. You lie buried under its old one."
+        ]
+      },
+      "ja": {
+        "title": "皮をこすり落とす台",
+        "reason": "アナンタボガは古い皮をあなたでこすり落とし、あなたを皮で埋めた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。古城アムダプールは、黒衣森南部にある崩れた城塞だ。邪教の信者たちがそこを奪い、ヴォイドから妖異を呼び出している。入り口の森の衛兵があなたを通してくれた。あなたは城を戦い抜き、いちばん上の奥の中庭にたどり着いた。そこには、息で腐れを広げる巨大な蛇の獣、アナンタボガが横たわっている。信者たちはそれをあがめている。負ければ、城塞は邪教とその獣のものになる。"
+        ],
+        "defeat": [
+          "アナンタボガが腐れの息を吐き、あなたは病にかかる。しっぽを振り、あなたは倒れる。中庭の真ん中に大きな黒い目が開いたとき、あなたは像の陰まで間に合わず、こわばって石の上に倒れる。",
+          "アナンタボガの古い皮がむけかけている。長い体から灰色の帯になって垂れている。獣はあなたの鎧の硬いふちを見る。その体をあなたの上に横たえ、鎧のふちに当てながら、ゆっくりと前後に引きずる。古い皮の帯が引っかかり、ちぎれる。",
+          "獣は向きを変え、体の別の所をあなたの上に引きずる。それからまた別の所を。首からしっぽの先まで。灰色の皮のかけらが、あなたのまわりと上に積もっていく。信者たちが来て、かけらを聖なる物として拾っていく。あなたが這い出そうとすると、体がまた上を通り、あなたを押しつぶす。最後にアナンタボガは新しい皮を光らせて滑り去る。あなたはその古い皮の下に埋もれている。"
+        ]
+      },
+      "de": {
+        "title": "An dir abgestreift",
+        "reason": "Anantaboga rieb seine alte Haut an dir ab, bis du darunter begraben lagst",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Die Ruinen von Amdapor sind eine zerfallene Festung im Südwald. Ein Kult hat sie eingenommen und ruft Dämonen aus der Leere. Eine Waldwache am Eingang hat dich eingelassen. Du hast dich bis zum inneren Hof oben in der Festung durchgekämpft. Dort liegt Anantaboga, ein riesiges Schlangentier, dessen Atem Fäulnis verbreitet. Die Kultisten verehren es. Wenn du verlierst, behalten der Kult und sein Tier die Festung."
+        ],
+        "defeat": [
+          "Anantaboga atmet Fäulnis, und du wirst krank. Es fegt mit dem Schwanz, und du fällst. Als sich in der Mitte des Hofs ein großes dunkles Auge öffnet, bist du zu langsam, um die Statue zu erreichen, und liegst steif auf den Steinen.",
+          "Anantabogas alte Haut schält sich. Sie hängt in grauen Streifen von seinem langen Leib. Das Tier betrachtet deine Rüstung mit ihren harten Kanten. Es legt seinen Leib über dich und zieht ihn langsam über die Kanten deiner Rüstung hin und her. Streifen alter Haut bleiben hängen und reißen ab.",
+          "Es dreht sich und zieht einen anderen Teil seines Leibes über dich, und dann noch einen, vom Hals bis zur Schwanzspitze. Graue Hautfetzen häufen sich um dich und auf dir. Die Kultisten kommen und sammeln die Fetzen als heilige Dinge auf. Als du hinauskriechen willst, kommt der Leib wieder über dich und drückt dich flach. Zuletzt gleitet Anantaboga davon, glänzend in seiner neuen Haut. Du liegst unter seiner alten begraben."
+        ]
+      },
+      "fr": {
+        "title": "Le grattoir",
+        "reason": "Anantaboga a frotté sa vieille peau contre vous jusqu’à vous en recouvrir",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Le Château d’Amdapor est une forteresse en ruine de la Sombrelinthe du Sud. Un culte l’a prise et y appelle des démons du néant. Un garde de la forêt vous a laissée entrer. Vous avez traversé le château jusqu’à la cour intérieure, au sommet. Anantaboga y est couché, une énorme bête-serpent dont le souffle répand la pourriture. Les fidèles du culte l’adorent. Si vous perdez, le culte et sa bête gardent la forteresse."
+        ],
+        "defeat": [
+          "Anantaboga souffle la pourriture, et vous tombez malade. Il balaie de sa queue, et vous tombez. Quand un grand œil sombre s’ouvre au milieu de la cour, vous êtes trop lente pour atteindre la statue, et vous restez raide sur les pierres.",
+          "La vieille peau d’Anantaboga pèle. Elle pend en lambeaux gris le long de son long corps. La bête regarde votre armure aux bords durs. Elle pose son corps en travers de vous et le traîne lentement d’avant en arrière sur les bords de votre armure. Des lambeaux de vieille peau s’y accrochent et se déchirent.",
+          "Elle se tourne et traîne une autre partie de son corps sur vous, puis une autre, du cou jusqu’au bout de la queue. Des morceaux de peau grise s’entassent autour de vous et sur vous. Les fidèles viennent ramasser les morceaux comme des objets saints. Quand vous essayez de sortir en rampant, le corps repasse sur vous et vous écrase à plat. Enfin, Anantaboga s’éloigne en glissant, brillant dans sa peau neuve. Vous restez enfouie sous l’ancienne."
+        ]
+      },
+      "zh": {
+        "title": "蹭皮的石头",
+        "reason": "阿难塔波嘉在你身上把旧皮蹭下来，把你埋在了旧皮底下",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。无限城古堡是黑衣森林南部一座倒塌的要塞。一个邪教占领了那里，从虚无界召唤妖异。入口的森林卫兵放你进去了。你一路打到了要塞最高处的内院。阿难塔波嘉躺在那里，那是一头巨大的蛇形怪兽，它呼出的气会让东西腐烂。邪教徒们崇拜它。你要是输了，要塞就归邪教和它的怪兽所有。"
+        ],
+        "defeat": [
+          "阿难塔波嘉呼出腐臭的气，你病倒了。它一甩尾巴，你就倒下了。内院正中睁开了一只巨大的黑眼睛，你没来得及躲到石像后面，僵硬地倒在石头上。",
+          "阿难塔波嘉的旧皮正在脱落，一条条灰色的皮挂在它长长的身子上。怪兽看着你那带着硬边的盔甲。它把身子横压在你身上，贴着你盔甲的边，慢慢地来回拖。一条条旧皮被刮住，撕了下来。",
+          "它转过身，又把身子的另一段拖过你，再换一段，从脖子一直拖到尾巴尖。灰色的旧皮在你周围和你身上越堆越多。邪教徒们走过来，把旧皮捡起来当圣物。你想爬出来，它的身子就又压回来，把你压平。最后，阿难塔波嘉穿着发亮的新皮滑走了。你被埋在它的旧皮底下。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549198
+    ],
+    "note": "Famous adventurer; Amdapor Keep, the first hall with stone marionettes; psycheflayer; cultists",
+    "text": {
+      "en": {
+        "title": "A New Name",
+        "reason": "The psycheflayer took your memories, and the cult gave you a new name",
+        "background": [
+          "You are an adventurer whose name is known in every city now. A cult has taken Amdapor Keep, a ruined fortress in the South Shroud, and calls up demons there. A forest guard let you in at the entrance. In the first great hall, stone puppets move about, and behind them floats a psycheflayer, a demon that reaches into the mind. Cultists in robes watch from the doorways. If you lose, nobody gets deeper into the keep."
+        ],
+        "defeat": [
+          "The stone puppets you can break. What you cannot break is the soft pressure at the back of your head, like a hand in a glove, opening drawers. Your name goes first. Then the name of your city. Your weapon slips from your hand.",
+          "You sit on the floor and look at the cultists. One of them kneels beside you. “Who are you?” he asks. You do not know. “Why did you come here?” You do not know that either. The cultist smiles. “You are a lamb,” he says. “You serve the void. Say it.”",
+          "You say it. You say it badly, and he makes you say it again. The others come and stand around you and say it with you, slowly, word by word, as one teaches a child. When you stop and frown, the psycheflayer reaches into your head again, and the frown goes away. They make you say it until you say it right. Then they leave you sitting on the floor, saying it to yourself, and go deeper into the keep."
+        ]
+      },
+      "ja": {
+        "title": "新しい名前",
+        "reason": "サイコフレアはあなたの記憶を奪い、信者たちは新しい名前を与えた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。黒衣森南部の崩れた城塞、古城アムダプールは邪教に奪われ、そこで妖異が呼び出されている。入り口で森の衛兵が通してくれた。最初の大広間では石の人形が動き回り、その後ろに、心の中に手を入れる妖異サイコフレアが浮かんでいる。戸口からは、ローブを着た信者たちが見ている。負ければ、誰も城の奥へ進めない。"
+        ],
+        "defeat": [
+          "石の人形なら砕ける。砕けないのは、頭の後ろにかかる柔らかな圧力だ。手袋をはめた手が、引き出しを一つずつ開けているようだ。まず名前がなくなる。次に街の名前が。武器があなたの手から滑り落ちる。",
+          "あなたは床に座り、信者たちを見る。一人があなたの横にひざをつく。「おまえは誰だ」とたずねる。あなたはわからない。「なぜここに来た」。それもわからない。信者はほほえむ。「おまえは子羊だ」と言う。「ヴォイドに仕える者だ。言ってみろ」。",
+          "あなたは言う。下手に言い、もう一度言わされる。ほかの信者たちが来てあなたを囲み、子どもに教えるように、一語ずつゆっくりと一緒に言う。あなたが言葉を止めて眉をひそめると、サイコフレアがまたあなたの頭に手を入れ、眉間のしわは消える。正しく言えるまで、彼らはそれを言わせる。それから、床に座って一人でそれを唱えているあなたを残し、城の奥へ進んでいく。"
+        ]
+      },
+      "de": {
+        "title": "Ein neuer Name",
+        "reason": "Der Psychoschinder nahm dir die Erinnerungen, der Kult einen Namen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Ein Kult hat die Ruinen von Amdapor eingenommen, eine zerfallene Festung im Südwald, und ruft dort Dämonen. Eine Waldwache hat dich am Eingang eingelassen. In der ersten großen Halle bewegen sich Steinpuppen, und hinter ihnen schwebt ein Psychoschinder, ein Dämon, der in den Geist greift. Kultisten in Roben sehen aus den Türen zu. Wenn du verlierst, kommt niemand tiefer in die Festung."
+        ],
+        "defeat": [
+          "Die Steinpuppen kannst du zerbrechen. Was du nicht zerbrechen kannst, ist der sanfte Druck an deinem Hinterkopf, wie eine Hand im Handschuh, die Schubladen öffnet. Zuerst geht dein Name. Dann der Name deiner Stadt. Die Waffe gleitet dir aus der Hand.",
+          "Du sitzt auf dem Boden und siehst die Kultisten an. Einer kniet sich neben dich. „Wer bist du?“, fragt er. Du weißt es nicht. „Warum bist du hergekommen?“ Auch das weißt du nicht. Der Kultist lächelt. „Du bist ein Lamm“, sagt er. „Du dienst der Leere. Sag es.“",
+          "Du sagst es. Du sagst es schlecht, und er lässt es dich wiederholen. Die anderen kommen, stellen sich um dich und sagen es mit dir, langsam, Wort für Wort, wie man es einem Kind beibringt. Wenn du innehältst und die Stirn runzelst, greift der Psychoschinder wieder in deinen Kopf, und das Runzeln verschwindet. Sie lassen es dich sagen, bis du es richtig sagst. Dann lassen sie dich auf dem Boden sitzen, wo du es dir selbst vorsagst, und gehen tiefer in die Festung."
+        ]
+      },
+      "fr": {
+        "title": "Un nouveau nom",
+        "reason": "Le flagelleur a pris vos souvenirs, et le culte vous a donné un nouveau nom",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Un culte a pris le Château d’Amdapor, une forteresse en ruine de la Sombrelinthe du Sud, et y appelle des démons. Un garde de la forêt vous a laissée entrer. Dans la première grande salle bougent des marionnettes de pierre, et derrière elles flotte un flagelleur psychique, un démon qui fouille l’esprit. Des fidèles en robe regardent depuis les portes. Si vous perdez, personne n’ira plus loin dans le château."
+        ],
+        "defeat": [
+          "Les marionnettes de pierre, vous pouvez les briser. Ce que vous ne pouvez pas briser, c’est la douce pression derrière votre tête, comme une main gantée qui ouvre des tiroirs. Votre nom part en premier. Puis le nom de votre cité. Votre arme glisse de votre main.",
+          "Vous êtes assise par terre et vous regardez les fidèles. L’un d’eux s’agenouille près de vous. « Qui es-tu ? » demande-t-il. Vous ne savez pas. « Pourquoi es-tu venue ? » Vous ne le savez pas non plus. Le fidèle sourit. « Tu es un agneau, dit-il. Tu sers le néant. Dis-le. »",
+          "Vous le dites. Vous le dites mal, et il vous le fait répéter. Les autres viennent se placer autour de vous et le disent avec vous, lentement, mot après mot, comme on l’apprend à un enfant. Quand vous vous arrêtez en fronçant les sourcils, le flagelleur fouille de nouveau votre tête, et le froncement disparaît. Ils vous le font dire jusqu’à ce que vous le disiez bien. Puis ils vous laissent assise par terre à vous le répéter, et s’enfoncent dans le château."
+        ]
+      },
+      "zh": {
+        "title": "新的名字",
+        "reason": "夺神魔夺走了你的记忆，邪教徒给了你一个新名字",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。一个邪教占领了黑衣森林南部倒塌的要塞无限城古堡，在那里召唤妖异。入口的森林卫兵放你进去了。第一间大厅里，石头人偶在走来走去，它们后面飘着夺神魔，一个能把手伸进人脑子里的妖异。穿长袍的邪教徒站在门口看着。你要是输了，就没人能走进古堡深处。"
+        ],
+        "defeat": [
+          "石头人偶你打得碎。你打不碎的，是后脑勺上那一股轻轻的压力，就像一只戴手套的手，在一个一个地拉开抽屉。最先没有的是你的名字。然后是你那座城市的名字。兵器从你手里滑了下去。",
+          "你坐在地上，看着邪教徒们。一个人跪在你身边。“你是谁？”他问。你不知道。“你为什么来这里？”你也不知道。邪教徒笑了。“你是一只羔羊，”他说，“你侍奉虚无。说出来。”",
+          "你说了。你说得不好，他让你再说一遍。别的邪教徒也走过来，围着你站好，跟你一起说，一个字一个字慢慢地说，就像教小孩子。你一停下来皱起眉头，夺神魔就又把手伸进你的脑子，你的眉头就松开了。他们让你一直说，直到说对为止。然后他们把你留在地上坐着，自己对自己念着这句话，走进了古堡深处。"
+        ]
+      }
+    }
+  }
+]

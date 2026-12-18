@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147614734
+    ],
+    "note": "Famous adventurer; Amdapor Keep, the long causeway hall; demon wall; cultists in the gallery",
+    "text": {
+      "en": {
+        "title": "Pressed Against the Gate",
+        "reason": "The demon wall pressed you flat against the iron gate again and again",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You are fighting through Amdapor Keep, a ruined fortress in the South Shroud taken by a cult that calls up demons. You have passed the hall of stone puppets. Now you stand on a long stone causeway with an iron gate at the far end. At the other end, the demon wall rises, a wall of stone with mouths that ooze black. It slides forward. If you lose, the way to the top stays closed."
+        ],
+        "defeat": [
+          "You keep to the middle and mind the black pools from its mouths. It does not help. The causeway is shorter than the wall is patient. It slides forward until your back is against the iron gate.",
+          "The wall presses you flat against the bars. Your arms are spread on the iron. Then it slides back. You peel off the gate and fall on your knees. The wall slides forward again and presses you flat once more. When it slides back, the pattern of the bars is pressed into your armor.",
+          "Cultists come into the gallery above to watch. Each time you get to your feet, the wall slides forward. Each time you fall, it waits for you to rise. Its mouths drip black ooze on your head while it holds you against the gate. Once you try to crawl along the gate to the side, and the wall slides at an angle and catches you there. At last it presses you to the gate and does not slide back. It stays there, holding you flat, and the cultists go back to their altar."
+        ]
+      },
+      "ja": {
+        "title": "門に押しつけられて",
+        "reason": "デモンズウォールはあなたを鉄の門に何度も押しつぶした",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。妖異を呼ぶ邪教に奪われた黒衣森南部の崩れた城塞、古城アムダプールを戦い進んでいる。石の人形の広間はもう過ぎた。いまあなたは長い石の通路の上に立っている。向こうの端には鉄の門がある。反対の端には、黒いものがしみ出す口を持つ石の壁、デモンズウォールがそびえていて、前へ滑ってくる。負ければ、上への道は閉ざされたままだ。"
+        ],
+        "defeat": [
+          "あなたは真ん中を歩き、口から垂れる黒いたまりに気をつける。それでも役に立たない。通路は、壁の根気よりも短い。壁は、あなたの背中が鉄の門につくまで滑ってくる。",
+          "壁はあなたを格子に押しつぶす。あなたの腕は鉄の上に広がる。それから壁は後ろへ滑る。あなたは門からはがれ落ち、ひざをつく。壁はまた前へ滑り、もう一度あなたを押しつぶす。壁が下がると、あなたの鎧には格子の模様が押しつけられている。",
+          "信者たちが上の回廊に見物に来る。あなたが立ち上がるたびに、壁は前へ滑る。あなたが倒れるたびに、壁は立ち上がるのを待つ。門に押しつけている間、口から黒い汁があなたの頭に垂れる。一度、あなたは門ぞいに横へ這おうとする。壁は斜めに滑り、そこであなたを捕まえる。最後に壁はあなたを門に押しつけたまま、もう下がらない。壁はそこであなたを押しつぶしたまま止まり、信者たちは祭壇へ戻っていく。"
+        ]
+      },
+      "de": {
+        "title": "Gegen das Tor gepresst",
+        "reason": "Die Dämonenwand presste dich immer wieder flach gegen das Eisentor",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du kämpfst dich durch die Ruinen von Amdapor, eine zerfallene Festung im Südwald, die ein dämonenrufender Kult eingenommen hat. Die Halle der Steinpuppen hast du hinter dir. Jetzt stehst du auf einem langen Steindamm mit einem Eisentor am fernen Ende. Am anderen Ende erhebt sich die Dämonenwand, eine Steinwand mit Mäulern, aus denen Schwärze sickert. Sie gleitet vorwärts. Wenn du verlierst, bleibt der Weg nach oben verschlossen."
+        ],
+        "defeat": [
+          "Du hältst dich in der Mitte und achtest auf die schwarzen Pfützen aus ihren Mäulern. Es hilft nichts. Der Damm ist kürzer als die Geduld der Wand. Sie gleitet vor, bis dein Rücken am Eisentor liegt.",
+          "Die Wand presst dich flach gegen die Gitterstäbe. Deine Arme liegen ausgebreitet auf dem Eisen. Dann gleitet sie zurück. Du löst dich vom Tor und fällst auf die Knie. Die Wand gleitet wieder vor und presst dich noch einmal flach. Als sie zurückgleitet, ist das Muster der Stäbe in deine Rüstung gedrückt.",
+          "Kultisten kommen auf die Galerie darüber, um zuzusehen. Jedes Mal, wenn du aufstehst, gleitet die Wand vor. Jedes Mal, wenn du fällst, wartet sie, bis du dich erhebst. Ihre Mäuler tropfen schwarzen Schleim auf deinen Kopf, während sie dich gegen das Tor hält. Einmal willst du am Tor entlang zur Seite kriechen, und die Wand gleitet schräg und fängt dich dort. Zuletzt presst sie dich ans Tor und gleitet nicht mehr zurück. Sie bleibt dort und hält dich flach, und die Kultisten kehren zu ihrem Altar zurück."
+        ]
+      },
+      "fr": {
+        "title": "Plaquée contre la grille",
+        "reason": "Le mur démonique vous a plaquée encore et encore contre la grille de fer",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous vous battez à travers le Château d’Amdapor, une forteresse en ruine de la Sombrelinthe du Sud prise par un culte qui appelle des démons. Vous avez passé la salle des marionnettes de pierre. Vous voici sur une longue chaussée de pierre, avec une grille de fer au bout. À l’autre bout se dresse le mur démonique, un mur de pierre aux bouches qui suintent du noir. Il glisse vers l’avant. Si vous perdez, le chemin du sommet reste fermé."
+        ],
+        "defeat": [
+          "Vous restez au milieu et vous évitez les flaques noires de ses bouches. Cela ne sert à rien. La chaussée est plus courte que la patience du mur. Il glisse jusqu’à ce que votre dos touche la grille.",
+          "Le mur vous plaque à plat contre les barreaux. Vos bras sont étalés sur le fer. Puis il recule. Vous vous décollez de la grille et tombez à genoux. Le mur glisse de nouveau et vous plaque encore. Quand il recule, le motif des barreaux est imprimé dans votre armure.",
+          "Des fidèles viennent regarder depuis la galerie au-dessus. Chaque fois que vous vous relevez, le mur avance. Chaque fois que vous tombez, il attend que vous vous releviez. Ses bouches vous dégouttent de la bave noire sur la tête pendant qu’il vous tient contre la grille. Une fois, vous essayez de ramper sur le côté le long de la grille, et le mur glisse en biais et vous y rattrape. Enfin, il vous plaque contre la grille et ne recule plus. Il reste là à vous tenir écrasée, et les fidèles retournent à leur autel."
+        ]
+      },
+      "zh": {
+        "title": "压在铁门上",
+        "reason": "恶魔墙一次又一次把你压扁在铁门上",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你正在一路打进无限城古堡，那是黑衣森林南部一座倒塌的要塞，被一个召唤妖异的邪教占领了。石头人偶的大厅你已经过了。现在你站在一条长长的石头通道上，通道另一头是一道铁门。这一头立着恶魔墙，一堵长着好几张嘴、嘴里往外渗黑水的石墙。它正在往前滑。你要是输了，往上的路就一直不通。"
+        ],
+        "defeat": [
+          "你走在正中间，小心地躲开它嘴里流出的黑水。可是没有用。通道没有墙的耐心长。它一直往前滑，直到你的后背贴上了铁门。",
+          "墙把你压扁在铁栏杆上。你的两条胳膊张开贴在铁上。然后墙往后滑开。你从门上剥落下来，跪倒在地。墙又往前滑，又把你压扁一次。它滑开的时候，铁栏杆的花纹已经压进了你的盔甲。",
+          "邪教徒们走到上面的走廊里来看。你每站起来一次，墙就往前滑一次。你每倒下一次，墙就等着你站起来。它把你按在门上的时候，嘴里的黑水滴在你头上。有一次你想贴着铁门往旁边爬，墙就斜着滑过来，在那里把你压住。最后，它把你压在门上，再也不往后滑了。它就这样停在那里，把你压得扁扁的，邪教徒们回到了他们的祭坛。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483667
+    ],
+    "note": "Warrior of Light, famous; Haukke Manor (hard), the lady’s parlor; Halicarnassus, voidsent mistress, and her household",
+    "text": {
+      "en": {
+        "title": "The Tea You Cannot Pour",
+        "reason": "Halicarnassus drained your strength and made you serve tea",
+        "background": [
+          "You are the adventurer every city calls the Warrior of Light. Once you cleared the demons out of Haukke Manor, a noble house in the forest. Now young women from the villages are going missing, and something has come back to the manor. The forest guards are fighting inside, and you have joined them. You have reached the lady’s parlor at the top. Halicarnassus sits there, a demon in a lady’s dress, among her household. If you lose, the manor stays hers."
+        ],
+        "defeat": [
+          "She calls her household, and each servant who comes gives her their strength. She wears it like a jewel. Then a mist rises from her hem, and your own strength flows out of you into her. You can barely lift your arm.",
+          "Halicarnassus sits down at a little tea table. “Serve,” she says. Her maids put a silver teapot in your hands. Your arms have no strength left, and it feels as heavy as an anvil. You tip it, and the tea pours over the tablecloth. Halicarnassus sighs. The maids take the pot away, change the cloth and give it back to you.",
+          "You try again. Your hands shake. The tea misses the cup and runs into her saucer. She makes you kneel and wipe the table with your sleeve. Then you try again. The cup rattles on its saucer when you carry it, and half of it spills. She sends it back. This goes on for hours. At last one cup reaches her full. She tastes it. It is cold. She drinks it anyway and tells you to stand in the corner with the teapot until she wants more."
+        ]
+      },
+      "ja": {
+        "title": "注げないお茶",
+        "reason": "ハリカルナッソスはあなたの力を奪い、お茶を給仕させた",
+        "background": [
+          "あなたは、どの街でも光の戦士と呼ばれる冒険者だ。以前あなたは、森の名家の屋敷ハウケタ御用邸から妖異を追い出した。いま村々から若い女たちが消えていて、何かが屋敷に戻ってきた。森の衛兵たちが中で戦っており、あなたも加わった。あなたは最上階の女主人の居間にたどり着いた。そこには、貴婦人のドレスを着た妖異ハリカルナッソスが、使用人たちに囲まれて座っている。負ければ、屋敷は彼女のものになる。"
+        ],
+        "defeat": [
+          "彼女が使用人を呼ぶと、来た者はみな自分の力を彼女に差し出す。彼女はそれを宝石のように身につける。それからすそから霧が立ちのぼり、あなた自身の力があなたから彼女へ流れ出ていく。腕を持ち上げるのもやっとだ。",
+          "ハリカルナッソスは小さな茶卓に座る。「お給仕を」と彼女は言う。侍女たちがあなたの手に銀のティーポットを持たせる。腕にはもう力がなく、ポットは金床のように重い。傾けると、お茶がテーブルクロスにこぼれる。ハリカルナッソスはため息をつく。侍女たちはポットを取り上げ、クロスを替え、またあなたに持たせる。",
+          "あなたはもう一度やってみる。手が震える。お茶はカップをそれて、彼女の受け皿に流れる。彼女はあなたをひざまずかせ、袖でテーブルをふかせる。それからまたやらせる。カップを運ぶと受け皿の上でがたがた鳴り、半分がこぼれる。彼女はそれを下げさせる。それが何時間も続く。ようやく一杯が、いっぱいのまま彼女に届く。彼女は口をつける。冷めている。それでも飲み、もっと欲しくなるまで、ポットを持って隅に立っていなさいと言う。"
+        ]
+      },
+      "de": {
+        "title": "Tee, den du nicht eingießt",
+        "reason": "Halikarnassos raubte dir die Kraft und ließ dich Tee servieren",
+        "background": [
+          "Du bist die Abenteurerin, die jede Stadt die Kriegerin des Lichts nennt. Einst hast du die Dämonen aus dem Haukke-Herrenhaus vertrieben, einem adligen Haus im Wald. Jetzt verschwinden junge Frauen aus den Dörfern, und etwas ist ins Haus zurückgekehrt. Die Waldwachen kämpfen drinnen, und du hast dich ihnen angeschlossen. Du hast den Salon der Herrin oben erreicht. Dort sitzt Halikarnassos, ein Dämon im Kleid einer Dame, inmitten ihres Hausstands. Wenn du verlierst, bleibt das Haus ihres."
+        ],
+        "defeat": [
+          "Sie ruft ihren Hausstand, und jeder Diener, der kommt, gibt ihr seine Kraft. Sie trägt sie wie ein Juwel. Dann steigt Nebel von ihrem Saum auf, und deine eigene Kraft fließt aus dir in sie. Du kannst kaum noch den Arm heben.",
+          "Halikarnassos setzt sich an einen kleinen Teetisch. „Servier“, sagt sie. Ihre Zofen drücken dir eine silberne Teekanne in die Hände. Deine Arme haben keine Kraft mehr, und die Kanne ist schwer wie ein Amboss. Du kippst sie, und der Tee läuft über das Tischtuch. Halikarnassos seufzt. Die Zofen nehmen die Kanne, wechseln das Tuch und geben sie dir zurück.",
+          "Du versuchst es wieder. Deine Hände zittern. Der Tee verfehlt die Tasse und läuft in ihre Untertasse. Sie lässt dich knien und den Tisch mit deinem Ärmel abwischen. Dann versuchst du es noch einmal. Die Tasse klappert auf der Untertasse, als du sie trägst, und die Hälfte schwappt heraus. Sie schickt sie zurück. Das dauert Stunden. Endlich erreicht eine volle Tasse sie. Sie kostet. Er ist kalt. Sie trinkt ihn trotzdem und sagt dir, du sollst mit der Kanne in der Ecke stehen, bis sie mehr will."
+        ]
+      },
+      "fr": {
+        "title": "Le thé que vous ne pouvez verser",
+        "reason": "Halicarnasse a bu votre force et vous a fait servir le thé",
+        "background": [
+          "Vous êtes l’aventurière que toutes les cités appellent la Guerrière de la Lumière. Autrefois, vous avez chassé les démons du Manoir des Haukke, une maison noble de la forêt. Aujourd’hui, des jeunes femmes disparaissent des villages, et quelque chose est revenu au manoir. Les gardes de la forêt se battent à l’intérieur, et vous les avez rejoints. Vous avez atteint le salon de la maîtresse, en haut. Halicarnasse y est assise, un démon en robe de dame, parmi sa maisonnée. Si vous perdez, le manoir reste à elle."
+        ],
+        "defeat": [
+          "Elle appelle sa maisonnée, et chaque domestique qui vient lui donne sa force. Elle la porte comme un bijou. Puis une brume monte de son ourlet, et votre propre force s’écoule de vous vers elle. Vous pouvez à peine lever le bras.",
+          "Halicarnasse s’assoit à une petite table à thé. « Servez », dit-elle. Ses servantes vous mettent une théière d’argent dans les mains. Vos bras n’ont plus de force, et la théière pèse comme une enclume. Vous la penchez, et le thé se répand sur la nappe. Halicarnasse soupire. Les servantes reprennent la théière, changent la nappe et vous la rendent.",
+          "Vous recommencez. Vos mains tremblent. Le thé manque la tasse et coule dans sa soucoupe. Elle vous fait vous agenouiller et essuyer la table avec votre manche. Puis vous recommencez. La tasse claque sur la soucoupe quand vous la portez, et la moitié se renverse. Elle la renvoie. Cela dure des heures. Enfin, une tasse lui parvient pleine. Elle goûte. Il est froid. Elle le boit quand même et vous dit de rester dans le coin avec la théière jusqu’à ce qu’elle en veuille encore."
+        ]
+      },
+      "zh": {
+        "title": "倒不好的茶",
+        "reason": "哈利卡纳苏斯吸走你的力气，让你来倒茶",
+        "background": [
+          "你是每座城市都称为光之战士的冒险者。你曾经把妖异赶出了森林里的贵族宅邸静语庄园。如今，村子里的年轻女子接连失踪，有什么东西又回到了庄园。森林的卫兵正在里面作战，你也加入了他们。你来到了顶层女主人的会客室。哈利卡纳苏斯坐在那里，一个穿着贵妇长裙的妖异，身边围着她的仆人。你要是输了，庄园就归她所有。"
+        ],
+        "defeat": [
+          "她召来仆人，每个来到她身边的仆人都把自己的力气献给她。她把这些力气像宝石一样戴在身上。然后她的裙摆下升起一阵雾，你自己的力气也从你身上流进了她的身体。你连胳膊都快抬不起来了。",
+          "哈利卡纳苏斯在一张小茶桌旁坐下。“倒茶。”她说。女仆们把一只银茶壶塞进你手里。你的胳膊已经没有力气，茶壶重得像一块铁砧。你一倾斜，茶就洒在了桌布上。哈利卡纳苏斯叹了口气。女仆们拿走茶壶，换上新桌布，又把茶壶递给你。",
+          "你再倒一次。你的手在抖。茶没倒进杯子，流进了她的茶托里。她让你跪下，用袖子把桌子擦干净。然后你再倒一次。你端着杯子的时候，杯子在茶托上咔咔响，洒了一半。她让你端回去。这样过了好几个小时。最后，总算有一杯满满地送到了她面前。她尝了一口。茶是凉的。她还是喝了，然后叫你拿着茶壶站到角落里去，等她还要再喝。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549203
+    ],
+    "note": "Warrior of Light; Haukke Manor (hard), the frozen ground-floor hall; manor jester",
+    "text": {
+      "en": {
+        "title": "The Jester’s Copy",
+        "reason": "The jester copied every slow, clumsy move you made, for laughs",
+        "background": [
+          "You are the adventurer every city calls the Warrior of Light. Young women from the villages are going missing, and something has come back to Haukke Manor, the noble house in the forest you once cleared of demons. The forest guards are fighting inside, and you have come to help. In the great hall on the ground floor, the lady’s old jester has returned. The floor is covered in ice. If you lose, you never reach the floors above."
+        ],
+        "defeat": [
+          "It is a comic turn, and you are the comedy. The ice is everywhere. Each step you take is shorter and slower than the last, until you move like someone in a dream. The jester taps your knee, and you fall.",
+          "You crawl toward the stairs on the ice, slowly. The jester gets down on his hands and knees behind you and crawls after you, copying you. When you stop, he stops. When you reach out, he reaches out, with a big sad face. Laughter comes from the empty chairs along the walls. You turn to look at him. He turns to look behind himself.",
+          "Then he picks up your weapon. He holds it the way you held it, with your stance, but too wide and too proud. He swings it slowly, slips on the ice and falls flat on his back, just as you fell. The chairs roar. He gets up and does your fall again, and then again, each time bigger. He puts your helmet on his head backward. When the laughter dies down, he lays your weapon across your chest, bows to the empty chairs and skips off up the stairs."
+        ]
+      },
+      "ja": {
+        "title": "道化師のものまね",
+        "reason": "道化師はあなたののろくてぎこちない動きをすべてまねして笑わせた",
+        "background": [
+          "あなたは、どの街でも光の戦士と呼ばれる冒険者だ。村々から若い女たちが消え、かつてあなたが妖異を追い出した森の名家の屋敷、ハウケタ御用邸に何かが戻ってきた。森の衛兵が中で戦っていて、あなたも手助けに来た。一階の大広間には、女主人の昔の道化師が戻ってきている。床は氷でおおわれている。負ければ、上の階にはたどり着けない。"
+        ],
+        "defeat": [
+          "これは喜劇で、笑われるのはあなただ。氷はいたる所にある。一歩ごとに歩幅は短く、動きはのろくなり、やがてあなたは夢の中の人のように動く。道化師があなたのひざを叩き、あなたは倒れる。",
+          "あなたは氷の上を階段へ向かって、ゆっくり這う。道化師は四つんばいになってあなたの後ろにつき、あなたのまねをして這ってくる。あなたが止まると、彼も止まる。あなたが手を伸ばすと、大げさな悲しい顔で彼も手を伸ばす。壁ぞいの空っぽの椅子から笑い声が起こる。あなたが振り向くと、彼も自分の後ろを振り向く。",
+          "それから道化師はあなたの武器を拾う。あなたと同じ持ち方、同じ構えで持つが、足は広すぎ、胸を張りすぎている。ゆっくり振り、氷で滑って、あなたが倒れたのとそっくりにあおむけに倒れる。椅子がどっと笑う。彼は起き上がって、あなたの倒れ方をもう一度やり、さらにもう一度やる。そのたびに大げさになる。あなたのかぶとを後ろ前にかぶる。笑い声が静まると、彼はあなたの胸の上に武器を置き、空っぽの椅子におじぎをして、跳ねるように階段を上っていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Kopie des Narren",
+        "reason": "Der Hofnarr ahmte jede langsame, ungeschickte Bewegung von dir nach",
+        "background": [
+          "Du bist die Abenteurerin, die jede Stadt die Kriegerin des Lichts nennt. Junge Frauen verschwinden aus den Dörfern, und etwas ist ins Haukke-Herrenhaus zurückgekehrt, das adlige Haus im Wald, das du einst von Dämonen befreit hast. Die Waldwachen kämpfen drinnen, und du bist gekommen, um zu helfen. In der großen Halle im Erdgeschoss ist der alte Hofnarr der Herrin zurück. Der Boden ist mit Eis bedeckt. Wenn du verlierst, erreichst du die oberen Stockwerke nie."
+        ],
+        "defeat": [
+          "Es ist eine Posse, und du bist die Komödie. Das Eis ist überall. Jeder Schritt wird kürzer und langsamer als der letzte, bis du dich bewegst wie im Traum. Der Narr tippt dir ans Knie, und du fällst.",
+          "Du kriechst langsam über das Eis zur Treppe. Der Narr geht hinter dir auf Hände und Knie und kriecht dir nach und ahmt dich nach. Wenn du anhältst, hält er an. Wenn du die Hand ausstreckst, streckt er seine aus, mit einem großen traurigen Gesicht. Von den leeren Stühlen an den Wänden kommt Gelächter. Du drehst dich zu ihm um. Er dreht sich um und sieht hinter sich.",
+          "Dann hebt er deine Waffe auf. Er hält sie wie du, in deiner Haltung, aber zu breitbeinig und zu stolz. Er schwingt sie langsam, rutscht auf dem Eis aus und fällt flach auf den Rücken, genau wie du gefallen bist. Die Stühle tosen. Er steht auf und macht deinen Sturz noch einmal und noch einmal, jedes Mal größer. Er setzt sich deinen Helm verkehrt herum auf. Als das Gelächter verebbt, legt er dir die Waffe quer über die Brust, verneigt sich vor den leeren Stühlen und hüpft die Treppe hinauf."
+        ]
+      },
+      "fr": {
+        "title": "La copie du bouffon",
+        "reason": "Le bouffon imitait chacun de vos gestes lents et maladroits, pour faire rire",
+        "background": [
+          "Vous êtes l’aventurière que toutes les cités appellent la Guerrière de la Lumière. Des jeunes femmes disparaissent des villages, et quelque chose est revenu au Manoir des Haukke, la maison noble de la forêt que vous aviez autrefois délivrée des démons. Les gardes de la forêt se battent à l’intérieur, et vous êtes venue les aider. Dans la grande salle du rez-de-chaussée, le vieux bouffon de la maîtresse est revenu. Le sol est couvert de glace. Si vous perdez, vous n’atteindrez jamais les étages."
+        ],
+        "defeat": [
+          "C’est une farce, et c’est vous la farce. La glace est partout. Chaque pas est plus court et plus lent que le précédent, jusqu’à ce que vous bougiez comme dans un rêve. Le bouffon vous tape sur le genou, et vous tombez.",
+          "Vous rampez lentement sur la glace vers l’escalier. Le bouffon se met à quatre pattes derrière vous et rampe à votre suite en vous imitant. Quand vous vous arrêtez, il s’arrête. Quand vous tendez la main, il tend la sienne, avec une grande mine triste. Des rires viennent des chaises vides le long des murs. Vous vous retournez vers lui. Il se retourne pour regarder derrière lui.",
+          "Puis il ramasse votre arme. Il la tient comme vous, dans votre posture, mais les jambes trop écartées et la tête trop haute. Il la balance lentement, glisse sur la glace et tombe à plat sur le dos, exactement comme vous êtes tombée. Les chaises hurlent de rire. Il se relève et refait votre chute, encore et encore, chaque fois plus grande. Il met votre casque à l’envers sur sa tête. Quand les rires s’apaisent, il pose votre arme en travers de votre poitrine, salue les chaises vides et monte l’escalier en sautillant."
+        ]
+      },
+      "zh": {
+        "title": "小丑学你",
+        "reason": "小丑把你每一个又慢又笨的动作都学了一遍，逗人发笑",
+        "background": [
+          "你是每座城市都称为光之战士的冒险者。村子里的年轻女子接连失踪，有什么东西回到了静语庄园，那是你曾经赶走过妖异的森林贵族宅邸。森林的卫兵正在里面作战，你来帮忙。一楼的大厅里，女主人从前的小丑回来了。地上全结了冰。你要是输了，就到不了楼上。"
+        ],
+        "defeat": [
+          "这是一出滑稽戏，被笑的是你。到处都是冰。你每走一步，都比上一步更短、更慢，最后你动起来就像在梦里。小丑在你膝盖上敲了一下，你就倒了。",
+          "你在冰上慢慢地朝楼梯爬。小丑在你身后也趴下来，跟在后面爬，学你的样子。你停下，他也停下。你伸出手，他也伸出手，脸上做出一副大大的苦相。墙边的空椅子里传来笑声。你转过头看他。他也转过头去看自己身后。",
+          "然后他捡起你的兵器。他学你的样子拿着，摆出你的架势，可是两腿叉得太开，胸挺得太高。他慢慢地挥了一下，在冰上一滑，仰面摔倒，和你刚才摔得一模一样。椅子们哄堂大笑。他爬起来，把你摔倒的样子又演了一遍，又演一遍，一次比一次夸张。他把你的头盔反着戴在自己头上。笑声停下来以后，他把兵器横放在你胸口，向空椅子鞠了一躬，蹦蹦跳跳地上楼去了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614739
+    ],
+    "note": "Warrior of Light; Haukke Manor (hard), the long gallery on the first floor; Ash, demon knight with flying swords",
+    "text": {
+      "en": {
+        "title": "Squire to the Demon",
+        "reason": "Ash made you his squire, to polish his boots and fetch his swords",
+        "background": [
+          "You are the adventurer every city calls the Warrior of Light. Something has come back to Haukke Manor, the noble house in the forest, and young women from the villages are going missing. You are fighting through the manor beside the forest guards. On the first floor, in the long gallery, Ash waits, a demon knight in old armor. Swords float in the air around him. If you lose, the way to the lady’s rooms stays closed."
+        ],
+        "defeat": [
+          "Ash fights properly. Every stroke has a name, and he says it as he makes it, and the swords in the air finish the sentence. A cold spike runs up your arm and locks it. The next stroke puts you on your knees.",
+          "“The defeated serve the victor,” Ash says. “That is the old custom.” He sets one boot in front of you on the floor. He drops a cloth in your lap. “Polish.” You polish the boot. He looks at it and points to a spot you missed. When the boot shines, he puts the other one in front of you.",
+          "Then he lets the swords in the air fall one by one to the floor of the gallery. “Fetch.” You crawl to each sword, pick it up and bring it back to him, kneeling, hilt first, as a squire does. When you hold one the wrong way, he sends it back to the floor and you fetch it again. When all the swords are back, he makes you hold his sword belt while he fastens it. Then he tells you to wait on your knees until he returns, and he goes up to his lady."
+        ]
+      },
+      "ja": {
+        "title": "妖異の従者",
+        "reason": "アッシュはあなたを従者にして、長靴を磨かせ、剣を拾わせた",
+        "background": [
+          "あなたは、どの街でも光の戦士と呼ばれる冒険者だ。森の名家の屋敷、ハウケタ御用邸に何かが戻ってきて、村々から若い女たちが消えている。あなたは森の衛兵と並んで屋敷を戦い進んでいる。二階の長い回廊では、古い鎧を着た妖異の騎士アッシュが待っている。まわりの空中には剣が浮かんでいる。負ければ、女主人の部屋への道は閉ざされたままだ。"
+        ],
+        "defeat": [
+          "アッシュは正しく戦う。一撃ごとに名前があり、打つたびにその名を言い、空中の剣が言葉の続きを引き取る。冷たいとげがあなたの腕を走り、腕が動かなくなる。次の一撃で、あなたはひざをつく。",
+          "「敗れた者は勝った者に仕える」とアッシュは言う。「それが古いしきたりだ」。彼はあなたの前の床に長靴の片方を置く。あなたのひざに布を落とす。「磨け」。あなたは長靴を磨く。彼はそれを見て、磨き残しを指さす。長靴が光ると、もう片方をあなたの前に置く。",
+          "それから彼は空中の剣を一本ずつ回廊の床に落とす。「拾え」。あなたは剣の一本一本まで這っていき、拾って、従者がするように、ひざまずいて柄を先にして彼に差し出す。持ち方を間違えると、彼はその剣をまた床に落とし、あなたはまた拾う。剣が全部戻ると、彼が剣帯を締める間、あなたにそれを持たせる。それから、戻るまでひざまずいて待てと言い、女主人のもとへ上がっていく。"
+        ]
+      },
+      "de": {
+        "title": "Knappin des Dämons",
+        "reason": "Ashur machte dich zur Knappin, die seine Stiefel putzt und Schwerter holt",
+        "background": [
+          "Du bist die Abenteurerin, die jede Stadt die Kriegerin des Lichts nennt. Etwas ist ins Haukke-Herrenhaus zurückgekehrt, das adlige Haus im Wald, und junge Frauen verschwinden aus den Dörfern. Du kämpfst dich an der Seite der Waldwachen durch das Haus. Im ersten Stockwerk, in der langen Galerie, wartet Ashur, ein dämonischer Ritter in alter Rüstung. Um ihn schweben Schwerter in der Luft. Wenn du verlierst, bleibt der Weg zu den Gemächern der Herrin verschlossen."
+        ],
+        "defeat": [
+          "Ashur kämpft, wie es sich gehört. Jeder Hieb hat einen Namen, und er spricht ihn aus, während er schlägt, und die Schwerter in der Luft vollenden den Satz. Ein kalter Dorn fährt dir in den Arm und lähmt ihn. Der nächste Hieb zwingt dich auf die Knie.",
+          "„Der Besiegte dient dem Sieger“, sagt Ashur. „So ist der alte Brauch.“ Er stellt einen Stiefel vor dir auf den Boden. Er lässt dir ein Tuch in den Schoß fallen. „Putz.“ Du putzt den Stiefel. Er betrachtet ihn und zeigt auf eine Stelle, die du übersehen hast. Als der Stiefel glänzt, stellt er den anderen vor dich.",
+          "Dann lässt er die Schwerter in der Luft eines nach dem anderen auf den Boden der Galerie fallen. „Hol sie.“ Du kriechst zu jedem Schwert, hebst es auf und bringst es ihm zurück, kniend, den Griff voran, wie es eine Knappin tut. Wenn du eines falsch hältst, wirft er es wieder auf den Boden, und du holst es noch einmal. Als alle Schwerter zurück sind, lässt er dich seinen Schwertgurt halten, während er ihn anlegt. Dann sagt er, du sollst kniend warten, bis er zurückkommt, und geht hinauf zu seiner Herrin."
+        ]
+      },
+      "fr": {
+        "title": "L’écuyère du démon",
+        "reason": "Astaroth a fait de vous son écuyère pour cirer ses bottes",
+        "background": [
+          "Vous êtes l’aventurière que toutes les cités appellent la Guerrière de la Lumière. Quelque chose est revenu au Manoir des Haukke, la maison noble de la forêt, et des jeunes femmes disparaissent des villages. Vous traversez le manoir aux côtés des gardes de la forêt. Au premier étage, dans la longue galerie, Astaroth vous attend, un chevalier démon en vieille armure. Des épées flottent dans l’air autour de lui. Si vous perdez, le chemin des appartements de la maîtresse reste fermé."
+        ],
+        "defeat": [
+          "Astaroth se bat dans les règles. Chaque coup a un nom, qu’il prononce en frappant, et les épées dans l’air finissent la phrase. Une pointe glacée remonte dans votre bras et le bloque. Le coup suivant vous met à genoux.",
+          "« Le vaincu sert le vainqueur, dit Astaroth. C’est la vieille coutume. » Il pose une botte devant vous sur le sol. Il vous laisse tomber un chiffon sur les genoux. « Cire. » Vous cirez la botte. Il la regarde et montre un endroit oublié. Quand la botte brille, il pose l’autre devant vous.",
+          "Puis il laisse tomber une à une les épées de l’air sur le sol de la galerie. « Ramasse. » Vous rampez jusqu’à chaque épée, la ramassez et la lui rapportez, à genoux, la poignée en avant, comme le fait une écuyère. Quand vous en tenez une à l’envers, il la renvoie au sol et vous allez la rechercher. Quand toutes les épées sont revenues, il vous fait tenir son baudrier pendant qu’il le boucle. Puis il vous dit d’attendre à genoux son retour et monte chez sa maîtresse."
+        ]
+      },
+      "zh": {
+        "title": "妖异的侍从",
+        "reason": "阿修让你当侍从，给他擦靴子、捡剑",
+        "background": [
+          "你是每座城市都称为光之战士的冒险者。有什么东西回到了森林贵族宅邸静语庄园，村子里的年轻女子接连失踪。你和森林卫兵一起在庄园里一路作战。二楼的长廊里，阿修在等着，那是一个穿着古旧盔甲的妖异骑士。他周围的半空中飘着许多把剑。你要是输了，去女主人房间的路就一直关着。"
+        ],
+        "defeat": [
+          "阿修打得规规矩矩。每一招都有名字，他出招时就把名字念出来，半空中的剑接着把话说完。一根冰冷的刺顺着你的胳膊钻上去，把胳膊冻住了。下一招让你跪倒在地。",
+          "“败者侍奉胜者，”阿修说，“这是古老的规矩。”他把一只靴子放在你面前的地上。他往你膝盖上丢了一块布。“擦。”你擦那只靴子。他看了看，指出一处你没擦到的地方。靴子擦亮了，他又把另一只放到你面前。",
+          "然后，他让半空中的剑一把一把掉到长廊的地上。“捡回来。”你爬到每一把剑跟前，捡起来，再像侍从那样，跪着把剑柄朝前递给他。你拿反了，他就把剑扔回地上，你得再去捡一次。剑都捡回来以后，他让你捧着他的剑带，等他系上。然后他叫你跪在那里等他回来，自己上楼去找他的女主人。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483666
+    ],
+    "note": "Warrior of Light; Copperbell Mines (hard), the deepest gallery with ore rails; Ouranos, the avenging hecatoncheir",
+    "text": {
+      "en": {
+        "title": "Down the Rails",
+        "reason": "Ouranos rolled you down the mine rails in an ore cart again and again",
+        "background": [
+          "You are the adventurer every city calls the Warrior of Light. The many-armed giants you once drove out of the Copperbell Mines have come back. Miners who went back to work too early have died. The mine’s soldiers could not stop the giants, so you went down yourself. You have reached the deepest gallery, where ore carts stand on rails that run down into the dark. Ouranos waits there, the giant who came back for revenge. If you lose, the mine is lost."
+        ],
+        "defeat": [
+          "The sand floor tilts, and you slide. When you claw your way back, the giant is there. Many hands take hold of you, very carefully, by the wrists and the ankles. They hold you up off the ground until you stop struggling.",
+          "Ouranos looks at the ore carts. He drops you into one, on your back, with your legs over the edge. Then he pushes the cart down the rails into the dark. It rolls faster and faster, and crashes into the wooden stop at the bottom. You fly out onto the ore.",
+          "Ouranos walks down after you. He picks you up, puts you back into the cart and pushes it all the way up to the top. Then he lets go. The cart rolls down and crashes again. Other giants come and stand along the rails. They bang on the cart with their fists as it rolls past. Each time you fall out, Ouranos puts you back in. He does it until the wooden stop at the bottom breaks. Then he leaves you in the overturned cart and climbs up toward the miners’ camp."
+        ]
+      },
+      "ja": {
+        "title": "線路を転がり落ちる",
+        "reason": "ウラノスはあなたをトロッコに乗せ、坑道の線路を何度も転がした",
+        "background": [
+          "あなたは、どの街でも光の戦士と呼ばれる冒険者だ。かつてあなたがカッパーベル銅山から追い出した、たくさんの腕を持つ巨人たちが戻ってきた。早く仕事に戻りすぎた鉱夫たちが死んだ。銅山の兵士たちでは止められず、あなたが自ら下りてきた。あなたはいちばん深い坑道にたどり着いた。そこには、暗闇へ下っていく線路の上に、鉱石用のトロッコが並んでいる。復讐のために戻ってきた巨人、復讐のウラノスが待っている。負ければ、銅山は失われる。"
+        ],
+        "defeat": [
+          "砂の床が傾き、あなたは滑る。爪を立てて戻ってくると、そこに巨人がいる。たくさんの手が、手首と足首をとても慎重につかむ。あなたがもがくのをやめるまで、地面から持ち上げておく。",
+          "ウラノスはトロッコを見る。あなたをその一台にあおむけに落とし、足はふちからはみ出している。それからトロッコを線路ぞいに暗闇へ押し出す。トロッコはどんどん速くなり、下の木の車止めにぶつかる。あなたは鉱石の上に放り出される。",
+          "ウラノスは歩いて下りてくる。あなたを拾い、トロッコに戻し、てっぺんまで押し上げる。それから手を離す。トロッコは転がり落ち、またぶつかる。ほかの巨人たちが来て、線路ぞいに並ぶ。トロッコが通るたびに、拳でそれを叩く。あなたが放り出されるたびに、ウラノスはまたあなたを乗せる。下の木の車止めが壊れるまで、それが続く。それからウラノスは、ひっくり返ったトロッコの中にあなたを残し、鉱夫たちの野営地の方へ上っていく。"
+        ]
+      },
+      "de": {
+        "title": "Die Schienen hinab",
+        "reason": "Ouranos ließ dich im Erzwagen immer wieder die Schienen hinabrollen",
+        "background": [
+          "Du bist die Abenteurerin, die jede Stadt die Kriegerin des Lichts nennt. Die vielarmigen Riesen, die du einst aus der Kupferglocken-Mine vertrieben hast, sind zurück. Bergleute, die zu früh an die Arbeit gingen, sind gestorben. Die Soldaten der Mine konnten die Riesen nicht aufhalten, also bist du selbst hinabgestiegen. Du hast den tiefsten Stollen erreicht, wo Erzwagen auf Schienen ins Dunkel stehen. Dort wartet Ouranos, der Riese, der aus Rache zurückkam. Wenn du verlierst, ist die Mine verloren."
+        ],
+        "defeat": [
+          "Der Sandboden kippt, und du rutschst. Als du dich zurückkämpfst, ist der Riese da. Viele Hände packen dich, sehr vorsichtig, an Handgelenken und Knöcheln. Sie halten dich hoch, bis du aufhörst, dich zu wehren.",
+          "Ouranos betrachtet die Erzwagen. Er lässt dich in einen fallen, auf den Rücken, die Beine über dem Rand. Dann schiebt er den Wagen die Schienen hinab ins Dunkel. Er rollt schneller und schneller und kracht unten gegen den hölzernen Prellbock. Du fliegst hinaus auf das Erz.",
+          "Ouranos geht dir nach. Er hebt dich auf, legt dich wieder in den Wagen und schiebt ihn ganz nach oben. Dann lässt er los. Der Wagen rollt hinab und kracht wieder. Andere Riesen kommen und stellen sich an die Schienen. Sie schlagen mit den Fäusten auf den Wagen, wenn er vorbeirollt. Jedes Mal, wenn du herausfällst, legt Ouranos dich zurück. Er tut es, bis der Prellbock unten zerbricht. Dann lässt er dich im umgekippten Wagen liegen und steigt zum Lager der Bergleute hinauf."
+        ]
+      },
+      "fr": {
+        "title": "Sur les rails",
+        "reason": "Ouranos vous a fait dévaler les rails dans un wagonnet, encore et encore",
+        "background": [
+          "Vous êtes l’aventurière que toutes les cités appellent la Guerrière de la Lumière. Les géants aux bras nombreux que vous aviez chassés des Mines de Clochecuivre sont revenus. Des mineurs retournés trop tôt au travail sont morts. Les soldats de la mine n’ont pas pu arrêter les géants, alors vous êtes descendue vous-même. Vous avez atteint la galerie la plus profonde, où des wagonnets attendent sur des rails qui plongent dans le noir. Ouranos vous y attend, le géant revenu pour se venger. Si vous perdez, la mine est perdue."
+        ],
+        "defeat": [
+          "Le sol de sable penche, et vous glissez. Quand vous remontez à force de bras, le géant est là. De nombreuses mains vous saisissent, très doucement, aux poignets et aux chevilles. Elles vous tiennent en l’air jusqu’à ce que vous cessiez de vous débattre.",
+          "Ouranos regarde les wagonnets. Il vous laisse tomber dans l’un d’eux, sur le dos, les jambes par-dessus le bord. Puis il pousse le wagonnet sur les rails, dans le noir. Il roule de plus en plus vite et s’écrase contre le butoir de bois en bas. Vous êtes projetée sur le minerai.",
+          "Ouranos descend derrière vous. Il vous ramasse, vous remet dans le wagonnet et le pousse jusqu’en haut. Puis il le lâche. Le wagonnet dévale et s’écrase encore. D’autres géants viennent se placer le long des rails. Ils frappent le wagonnet de leurs poings quand il passe. Chaque fois que vous en tombez, Ouranos vous y remet. Il le fait jusqu’à ce que le butoir se brise. Alors il vous laisse dans le wagonnet renversé et monte vers le camp des mineurs."
+        ]
+      },
+      "zh": {
+        "title": "顺着铁轨滚下去",
+        "reason": "乌拉诺斯把你放进矿车，一次又一次地推下铁轨",
+        "background": [
+          "你是每座城市都称为光之战士的冒险者。你从前赶出铜铃铜山的百臂巨人又回来了。回去干活太早的矿工们丧了命。矿山的士兵挡不住巨人，你就亲自下去了。你来到了最深的坑道，那里的铁轨一直通进黑暗里，轨道上停着装矿石的矿车。复仇者乌拉诺斯在那里等着，他是为了复仇回来的巨人。你要是输了，矿山就保不住了。"
+        ],
+        "defeat": [
+          "沙地倾斜，你滑了下去。你好不容易爬回来，巨人已经在那里了。许多只手抓住了你，抓得很小心，抓住手腕和脚踝。它们把你举离地面，直到你不再挣扎。",
+          "乌拉诺斯看了看矿车。他把你丢进一辆矿车里，你仰面躺着，两条腿搭在车边上。然后他把矿车顺着铁轨推进黑暗。矿车越滚越快，撞在底下的木头挡板上。你被甩出去，摔在矿石上。",
+          "乌拉诺斯走下来。他把你捡起来，放回矿车，把车一直推到最上面。然后他松手。矿车滚下去，又撞了一次。别的巨人也来了，站在铁轨两边。矿车从他们面前滚过的时候，他们就用拳头砸车。你每被甩出来一次，乌拉诺斯就把你放回去一次。他一直这样推，直到底下的木头挡板撞碎了。然后他把你留在翻倒的矿车里，朝矿工们的营地爬上去。"
+        ]
+      }
+    }
+  }
+]

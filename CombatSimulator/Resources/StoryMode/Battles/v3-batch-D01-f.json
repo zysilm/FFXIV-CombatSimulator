@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147549196
+    ],
+    "note": "Known adventurer; Cutter’s Cry, the ant nest in the first caves; myrmidon princess and her soldiers",
+    "text": {
+      "en": {
+        "title": "Too Big for the Nest",
+        "reason": "The ants tried to push you into their nest hole and you would not fit",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. Cutter’s Cry is a sand cave in Thanalan where a chimera once killed a band of sellswords. You have come to see if the beast still lives. Not far inside, giant ants called myrmidons have dug their nest into the cave wall. Their princess, a winged ant as big as a pony, and her soldiers block the way. If you lose, you never reach the chimera."
+        ],
+        "defeat": [
+          "You might beat the princess alone. But four soldiers come first, then a guard to hold you, then the marshal. They climb over you, many legs at once, until you lie flat in the sand under them.",
+          "The worker ants lift you onto their backs and carry you to the nest hole in the cave wall, the way they carry a large crumb. The hole is small. They push you in head first. You stick at the shoulders. They pull you out and push you in feet first. You stick at the hips.",
+          "The princess clicks, and the workers try again. They turn you sideways. They fold your arms against your chest. They try with your knees bent. Ants come from behind and push all together. Each time you stick, they pull you out and walk around you, feeling you with their feelers. At last they leave you halfway in the hole, your head inside in the dark and your legs sticking out into the cave. The workers begin to dig the hole wider around you."
+        ]
+      },
+      "ja": {
+        "title": "巣に入らない",
+        "reason": "アリたちはあなたを巣穴に押しこもうとしたが、どうしても入らなかった",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。カッターズクライはザナラーンの砂の洞窟で、昔キマイラが傭兵の一団を殺した場所だ。あなたはその獣がまだ生きているか確かめに来た。少し入った所で、ミュルミドンという巨大なアリが洞窟の壁に巣を掘っている。その王女、子馬ほどもある羽のあるアリ、ミュルミドン・プリンセスが、兵隊アリと一緒に道をふさいでいる。負ければ、キマイラのもとへはたどり着けない。"
+        ],
+        "defeat": [
+          "王女一匹だけなら、勝てたかもしれない。だが、まず兵隊アリが四匹来て、次にあなたを押さえる護衛が来て、それから元帥が来る。たくさんの脚がいっせいにあなたの上によじ登り、あなたは砂の上に押しつぶされる。",
+          "働きアリたちは、大きなパンくずを運ぶように、あなたを背中にのせて洞窟の壁の巣穴へ運ぶ。穴は小さい。アリたちはあなたを頭から押しこむ。肩でつかえる。引き出して、今度は足から押しこむ。腰でつかえる。",
+          "王女がカチカチと鳴き、働きアリたちはまた試す。あなたを横向きにする。腕を胸に折りたたむ。ひざを曲げさせてやってみる。後ろからアリが来て、みんなでいっせいに押す。つかえるたびに、アリたちはあなたを引き出し、まわりを歩きながら触角でさわる。最後にアリたちは、あなたを穴に半分入れたまま置いていく。頭は中の暗闇にあり、足は洞窟に突き出ている。働きアリたちは、あなたのまわりの穴を広げ始める。"
+        ]
+      },
+      "de": {
+        "title": "Zu groß für das Nest",
+        "reason": "Die Ameisen wollten dich ins Nest schieben, du passtest nicht",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Sägerschrei ist eine Sandhöhle in Thanalan, in der einst eine Chimära eine Söldnertruppe tötete. Du willst sehen, ob das Tier noch lebt. Nicht weit drinnen haben Riesenameisen, die Myrmidonen, ihr Nest in die Höhlenwand gegraben. Ihre Prinzessin, eine geflügelte Ameise so groß wie ein Pony, versperrt mit ihren Soldaten den Weg. Wenn du verlierst, erreichst du die Chimära nie."
+        ],
+        "defeat": [
+          "Die Prinzessin allein hättest du vielleicht besiegt. Aber zuerst kommen vier Soldaten, dann eine Wache, die dich festhält, dann der Marschall. Sie klettern über dich, viele Beine zugleich, bis du flach unter ihnen im Sand liegst.",
+          "Die Arbeiterinnen heben dich auf ihre Rücken und tragen dich zum Nestloch in der Wand, wie sie einen großen Krümel tragen. Das Loch ist klein. Sie schieben dich mit dem Kopf voran hinein. An den Schultern bleibst du stecken. Sie ziehen dich heraus und schieben dich mit den Füßen voran hinein. An den Hüften bleibst du stecken.",
+          "Die Prinzessin klickt, und die Arbeiterinnen versuchen es wieder. Sie drehen dich auf die Seite. Sie falten deine Arme vor der Brust. Sie versuchen es mit angezogenen Knien. Von hinten kommen Ameisen und schieben alle zusammen. Jedes Mal, wenn du stecken bleibst, ziehen sie dich heraus und laufen um dich herum und betasten dich mit den Fühlern. Zuletzt lassen sie dich halb im Loch, den Kopf drinnen im Dunkeln, die Beine draußen in der Höhle. Die Arbeiterinnen beginnen, das Loch um dich herum zu erweitern."
+        ]
+      },
+      "fr": {
+        "title": "Trop grande pour le nid",
+        "reason": "Les fourmis ont voulu vous pousser dans leur trou et vous n’y entriez pas",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Le Gouffre hurlant est une grotte de sable du Thanalan où une chimère a tué jadis une troupe de mercenaires. Vous êtes venue voir si la bête vit encore. Peu après l’entrée, des fourmis géantes, les myrmidons, ont creusé leur nid dans la paroi. Leur princesse, une fourmi ailée grande comme un poney, barre le chemin avec ses soldats. Si vous perdez, vous n’atteindrez jamais la chimère."
+        ],
+        "defeat": [
+          "Seule, la princesse, vous l’auriez peut-être vaincue. Mais il vient d’abord quatre soldats, puis une garde pour vous tenir, puis le maréchal. Ils grimpent sur vous, de nombreuses pattes à la fois, jusqu’à ce que vous soyez à plat dans le sable sous eux.",
+          "Les ouvrières vous chargent sur leur dos et vous portent jusqu’au trou du nid, dans la paroi, comme elles portent une grosse miette. Le trou est petit. Elles vous y poussent la tête la première. Vous restez coincée aux épaules. Elles vous ressortent et vous poussent les pieds devant. Vous restez coincée aux hanches.",
+          "La princesse cliquette, et les ouvrières recommencent. Elles vous tournent sur le côté. Elles replient vos bras contre votre poitrine. Elles essaient avec vos genoux pliés. Des fourmis arrivent par-derrière et poussent toutes ensemble. Chaque fois que vous restez coincée, elles vous ressortent, tournent autour de vous et vous tâtent de leurs antennes. À la fin, elles vous laissent à moitié dans le trou, la tête dedans dans le noir, les jambes dehors dans la grotte. Les ouvrières se mettent à élargir le trou autour de vous."
+        ]
+      },
+      "zh": {
+        "title": "塞不进蚁穴",
+        "reason": "灵蚁们想把你塞进蚁穴的洞口，怎么也塞不进去",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。樵鸣洞是萨纳兰的一个沙洞，从前有一头奇美拉在这里杀死了一队佣兵。你来看看那头野兽是不是还活着。进洞不远，一种叫灵蚁的巨大蚂蚁在洞壁上挖了巢。它们的公主是一只像小马那么大、长着翅膀的蚂蚁，叫灵蚁禁军公主，她带着兵蚁挡住了路。你要是输了，就永远到不了奇美拉那里。"
+        ],
+        "defeat": [
+          "要是只有公主一只，你也许能赢。可是先来了四只兵蚁，又来了一只抓住你的卫兵蚁，接着又来了元帅蚁。它们爬到你身上，好多条腿一起压下来，直到你被压平在沙子上。",
+          "工蚁们把你抬到背上，就像搬一块大面包屑那样，把你搬到洞壁上的蚁穴洞口。洞口很小。它们先把你头朝里往里塞。塞到肩膀就卡住了。它们把你拽出来，又让你脚朝里往里塞。塞到屁股又卡住了。",
+          "公主咔咔叫了几声，工蚁们又试了一次。它们把你侧过来。它们把你的两只胳膊折起来贴在胸前。它们让你弯着膝盖再试。后面又来了一群蚂蚁，大家一起推。每次卡住，它们就把你拽出来，绕着你走，用触角摸你。最后，它们把你留在洞口，一半在里面，一半在外面，头在里面的黑暗里，两条腿伸在洞外。工蚁们开始在你周围把洞挖大。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614732
+    ],
+    "note": "Known adventurer; Cutter’s Cry, the hall of smooth sand in the middle of the cave; giant tunnel worm; the soldier at the entrance",
+    "text": {
+      "en": {
+        "title": "Returned to the Door",
+        "reason": "The worm swallowed you and coughed you up at the cave mouth",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. You are going through Cutter’s Cry, a sand cave in Thanalan, to find the chimera that once killed a band of sellswords. A soldier guards the entrance with a lantern. You have passed the ants’ nest and reached a wide hall of smooth sand in the middle of the cave. Under the sand lives a giant tunnel worm. If you lose, you never reach the chimera."
+        ],
+        "defeat": [
+          "The worm rears up, you strike, and it dives. Then the sand opens under your feet. You see a ring of teeth, and a second ring behind it. You fall in.",
+          "The worm does not chew. It swallows you whole. Inside it is dark, warm and wet, and it smells like a cellar. You slide down until you stop. Then the worm starts to move under the sand, and you move with it, turning and turning, for a long time. You hit at the walls around you. The worm does not notice.",
+          "After some hours the worm rises. It pushes its head up through the sand at the mouth of the cave, right in front of the soldier with the lantern. It opens its mouth and coughs. You fall out onto the sand at his feet, covered in slime from your hair to your boots. Two travelers waiting by the entrance step back. The soldier holds his nose and looks at you. The worm closes its mouth, sinks back into the sand and returns to its hall."
+        ]
+      },
+      "ja": {
+        "title": "入り口へ返品",
+        "reason": "ワームはあなたを飲みこみ、何時間も運んでから洞窟の入り口で吐き出した",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。昔傭兵の一団を殺したキマイラを探して、ザナラーンの砂の洞窟カッターズクライを進んでいる。入り口ではランタンを持った兵士が見張っている。アリの巣を過ぎ、洞窟の中ほどにある、なめらかな砂の広間にたどり着いた。その砂の下には、ジャイアント・トンネルワームが住んでいる。負ければ、キマイラのもとへはたどり着けない。"
+        ],
+        "defeat": [
+          "ワームが身を起こし、あなたが打ち、ワームがもぐる。それから足もとの砂が開く。歯の輪が見え、その奥にもう一つ歯の輪がある。あなたは落ちていく。",
+          "ワームはかまない。あなたを丸のみにする。中は暗く、温かく、ぬれていて、地下室のようなにおいがする。あなたは滑り落ちていき、止まる。それからワームは砂の下を動き始め、あなたも一緒に動く。何度も何度も向きを変えながら、長い時間。あなたはまわりの壁を叩く。ワームは気づきもしない。",
+          "何時間かたって、ワームは上へ向かう。洞窟の入り口で、ランタンを持った兵士のちょうど目の前に、砂から頭を突き出す。口を開け、咳をする。あなたは兵士の足もとの砂の上に転がり出る。髪から長靴まで粘液まみれだ。入り口で待っていた二人の旅人が後ずさりする。兵士は鼻をつまんであなたを見る。ワームは口を閉じ、砂の中に沈み、自分の広間へ帰っていく。"
+        ]
+      },
+      "de": {
+        "title": "Zurück an die Tür",
+        "reason": "Der Wurm verschluckte dich und hustete dich am Eingang aus",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Du gehst durch Sägerschrei, eine Sandhöhle in Thanalan, um die Chimära zu finden, die einst eine Söldnertruppe tötete. Ein Soldat bewacht mit einer Laterne den Eingang. Du hast das Ameisennest hinter dir und eine weite Halle aus glattem Sand in der Mitte der Höhle erreicht. Unter dem Sand lebt ein Riesen-Tunnelwurm. Wenn du verlierst, erreichst du die Chimära nie."
+        ],
+        "defeat": [
+          "Der Wurm bäumt sich auf, du schlägst zu, er taucht ab. Dann öffnet sich der Sand unter deinen Füßen. Du siehst einen Ring aus Zähnen und dahinter einen zweiten. Du fällst hinein.",
+          "Der Wurm kaut nicht. Er verschluckt dich ganz. Drinnen ist es dunkel, warm und nass, und es riecht wie in einem Keller. Du rutschst hinab, bis du liegen bleibst. Dann bewegt sich der Wurm unter dem Sand, und du bewegst dich mit, immer im Kreis, lange Zeit. Du schlägst gegen die Wände um dich. Der Wurm bemerkt es nicht.",
+          "Nach einigen Stunden steigt der Wurm auf. Er schiebt den Kopf am Höhleneingang durch den Sand, genau vor dem Soldaten mit der Laterne. Er öffnet das Maul und hustet. Du fällst vor seinen Füßen in den Sand, voller Schleim vom Haar bis zu den Stiefeln. Zwei Reisende, die am Eingang warten, treten zurück. Der Soldat hält sich die Nase zu und sieht dich an. Der Wurm schließt das Maul, sinkt zurück in den Sand und kehrt in seine Halle zurück."
+        ]
+      },
+      "fr": {
+        "title": "Rendue à l’entrée",
+        "reason": "Le ver vous a avalée puis recrachée à l’entrée de la grotte",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Vous traversez le Gouffre hurlant, une grotte de sable du Thanalan, pour trouver la chimère qui a tué jadis une troupe de mercenaires. Un soldat garde l’entrée avec une lanterne. Vous avez passé le nid des fourmis et atteint une vaste salle de sable lisse, au milieu de la grotte. Sous le sable vit un ver des tunnels géant. Si vous perdez, vous n’atteindrez jamais la chimère."
+        ],
+        "defeat": [
+          "Le ver se dresse, vous frappez, il plonge. Puis le sable s’ouvre sous vos pieds. Vous voyez un anneau de dents, et un second derrière. Vous tombez dedans.",
+          "Le ver ne mâche pas. Il vous avale tout entière. À l’intérieur, il fait noir, chaud et humide, et cela sent la cave. Vous glissez jusqu’à vous arrêter. Puis le ver se met à bouger sous le sable, et vous bougez avec lui, en tournant et tournant, longtemps. Vous frappez les parois autour de vous. Le ver ne remarque rien.",
+          "Au bout de quelques heures, le ver remonte. Il sort la tête du sable à l’entrée de la grotte, juste devant le soldat à la lanterne. Il ouvre la gueule et tousse. Vous tombez sur le sable à ses pieds, couverte de bave des cheveux jusqu’aux bottes. Deux voyageurs qui attendaient à l’entrée reculent. Le soldat se pince le nez et vous regarde. Le ver referme la gueule, redescend dans le sable et retourne dans sa salle."
+        ]
+      },
+      "zh": {
+        "title": "退回洞口",
+        "reason": "地道蠕虫把你吞下去，带着你转了几个小时，又在洞口把你咳了出来",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。你正在萨纳兰的沙洞樵鸣洞里往前走，去找那头从前杀死一队佣兵的奇美拉。洞口有一个提着灯的士兵站岗。你过了蚂蚁窝，来到洞穴中部一间铺满平滑沙子的大厅。沙子底下住着一条巨型地道蠕虫。你要是输了，就到不了奇美拉那里。"
+        ],
+        "defeat": [
+          "蠕虫立起身子，你砍过去，它钻进沙里。接着你脚下的沙子裂开了。你看见一圈牙齿，后面还有一圈。你掉了进去。",
+          "蠕虫没有嚼。它把你整个吞了下去。里面又黑又热又湿，闻起来像地窖。你一直往下滑，滑到停住为止。然后蠕虫开始在沙子底下爬，你也跟着它动，转了一圈又一圈，转了很久。你捶打周围的肉壁。蠕虫一点也没有察觉。",
+          "过了几个小时，蠕虫往上钻。它在洞口从沙子里探出头来，正好在提灯的士兵面前。它张开嘴，咳了一声。你滚了出来，掉在士兵脚边的沙子上，从头发到靴子全是黏液。在洞口等着的两个路人往后退了几步。士兵捏着鼻子看着你。蠕虫闭上嘴，沉回沙子里，回它的大厅去了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483659
+    ],
+    "note": "Known adventurer; Stone Vigil, the top of the fortress; Isgebind, ice dragon",
+    "text": {
+      "en": {
+        "title": "Hung with the Icicles",
+        "reason": "Isgebind froze you upside down to the fortress wall among the icicles",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. The Stone Vigil is a fortress of Ishgard in the snows of Coerthas. Dragons have taken it, and the knights of Ishgard ask adventurers to win it back. You have fought up through the yards and halls to the top of the walls. There Isgebind circles in the cold air, a great white dragon whose breath is ice. If you lose, the dragons keep the fortress."
+        ],
+        "defeat": [
+          "Isgebind flies over the wall and draws a blue stripe of frost across it. You are standing on the stripe. Your feet freeze to the stone. Then your hands. His wings knock you down, and you cannot get up.",
+          "Isgebind lands and pulls you free with his claws. He flies with you to the outer wall above the gate, where long icicles hang from the stones. He holds you upside down against the wall between two icicles and breathes on you. The ice holds you there: your boots to the top of the wall, your back to the stone, your hair hanging down.",
+          "He breathes on you again, until frost covers your armor. Water drips from your hair and freezes into a point below your head, like the icicles beside you. Crows land on your boots and peck at the ice. From the road below, a patrol of Ishgard’s soldiers stops and looks up at the wall. They cannot reach you. Isgebind lands on the tower above and keeps watch over the fortress."
+        ]
+      },
+      "ja": {
+        "title": "つららと並んで",
+        "reason": "イスケビンドはあなたを、さかさまにして城壁のつららの間に凍りつかせた",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。ストーンヴィジルは、クルザスの雪の中にあるイシュガルドの城塞だ。竜がそこを奪い、イシュガルドの騎士たちは取り戻してくれる冒険者を求めている。あなたは中庭や広間を戦い抜け、城壁の上までたどり着いた。そこでは、息が氷になる大きな白い竜、イスケビンドが冷たい空を旋回している。負ければ、城塞は竜のものになる。"
+        ],
+        "defeat": [
+          "イスケビンドは城壁の上を飛び、霜の青い筋を引く。あなたはその筋の上に立っている。足が石に凍りつく。次に手も。翼があなたを打ち倒し、あなたは起き上がれない。",
+          "イスケビンドは降りてきて、爪であなたを引きはがす。あなたを抱えて、門の上の外壁へ飛んでいく。そこには石から長いつららが下がっている。彼はあなたを二本のつららの間に、さかさまにして壁に押しつけ、息を吹きかける。氷があなたをそこに留める。長靴は壁の上の方に、背中は石に、髪は下に垂れて。",
+          "彼はまた息を吹きかけ、あなたの鎧が霜でおおわれるまで続ける。髪から水がしたたり、頭の下でとがって凍る。横にあるつららと同じだ。カラスがあなたの長靴にとまり、氷をつつく。下の道で、イシュガルドの兵士の見回りが立ち止まり、城壁を見上げる。あなたのところまでは届かない。イスケビンドは上の塔に降り立ち、城塞を見張る。"
+        ]
+      },
+      "de": {
+        "title": "Bei den Eiszapfen",
+        "reason": "Isgebind fror dich kopfüber zwischen den Eiszapfen an der Festungsmauer fest",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Die Steinerne Wacht ist eine Festung Ishgards im Schnee von Coerthas. Drachen haben sie eingenommen, und die Ritter Ishgards bitten Abenteurer, sie zurückzuerobern. Du hast dich durch Höfe und Hallen bis oben auf die Mauern gekämpft. Dort kreist Isgebind in der kalten Luft, ein großer weißer Drache, dessen Atem Eis ist. Wenn du verlierst, behalten die Drachen die Festung."
+        ],
+        "defeat": [
+          "Isgebind fliegt über die Mauer und zieht einen blauen Streifen Frost darüber. Du stehst auf dem Streifen. Deine Füße frieren am Stein fest. Dann deine Hände. Seine Flügel werfen dich um, und du kommst nicht mehr hoch.",
+          "Isgebind landet und reißt dich mit den Klauen los. Er fliegt mit dir zur Außenmauer über dem Tor, wo lange Eiszapfen von den Steinen hängen. Er drückt dich kopfüber zwischen zwei Eiszapfen an die Mauer und haucht dich an. Das Eis hält dich dort fest: die Stiefel oben an der Mauer, den Rücken am Stein, das Haar nach unten hängend.",
+          "Er haucht dich wieder an, bis Frost deine Rüstung bedeckt. Wasser tropft aus deinem Haar und gefriert unter deinem Kopf zu einer Spitze, wie die Eiszapfen neben dir. Krähen landen auf deinen Stiefeln und picken am Eis. Auf der Straße unten bleibt eine Streife von Ishgards Soldaten stehen und sieht zur Mauer hinauf. Sie kommen nicht an dich heran. Isgebind landet auf dem Turm über dir und wacht über die Festung."
+        ]
+      },
+      "fr": {
+        "title": "Parmi les stalactites",
+        "reason": "Isgebind vous a gelée la tête en bas sur le rempart, entre les glaçons",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Le Vigile de Pierre est une forteresse d’Ishgard dans les neiges du Coerthas. Des dragons l’ont prise, et les chevaliers d’Ishgard demandent à des aventuriers de la reprendre. Vous avez traversé les cours et les salles jusqu’en haut des remparts. Là, Isgebind tourne dans l’air froid, un grand dragon blanc au souffle de glace. Si vous perdez, les dragons gardent la forteresse."
+        ],
+        "defeat": [
+          "Isgebind survole le rempart et y trace une bande bleue de givre. Vous êtes debout sur la bande. Vos pieds gèlent sur la pierre. Puis vos mains. Ses ailes vous renversent, et vous ne pouvez plus vous relever.",
+          "Isgebind se pose et vous arrache au sol avec ses griffes. Il vole avec vous jusqu’au mur extérieur au-dessus de la porte, où de longs glaçons pendent des pierres. Il vous plaque contre le mur, la tête en bas, entre deux glaçons, et souffle sur vous. La glace vous tient là : les bottes en haut du mur, le dos contre la pierre, les cheveux pendant vers le bas.",
+          "Il souffle encore, jusqu’à ce que le givre couvre votre armure. L’eau coule de vos cheveux et gèle en pointe sous votre tête, comme les glaçons à côté de vous. Des corbeaux se posent sur vos bottes et piquent la glace. Sur la route en contrebas, une patrouille de soldats d’Ishgard s’arrête et lève les yeux vers le mur. Ils ne peuvent pas vous atteindre. Isgebind se pose sur la tour au-dessus et veille sur la forteresse."
+        ]
+      },
+      "zh": {
+        "title": "和冰柱挂在一起",
+        "reason": "足枷冰龙把你倒着冻在要塞的外墙上，挂在冰柱中间",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。石卫塔是伊修加德建在库尔札斯雪原上的要塞。巨龙占领了这里，伊修加德的骑士请冒险者帮忙夺回来。你一路打过院子和大厅，来到了城墙顶上。足枷冰龙在寒冷的空中盘旋，它是一条巨大的白龙，吐出的气就是冰。你要是输了，要塞就归巨龙所有。"
+        ],
+        "defeat": [
+          "冰龙从城墙上飞过，划出一道蓝色的霜。你正好站在这道霜上。你的脚冻在了石头上。接着手也冻住了。它的翅膀把你扫倒，你爬不起来了。",
+          "冰龙落下来，用爪子把你从地上扯起来。它带着你飞到大门上方的外墙，那里的石头上挂着长长的冰柱。它把你头朝下按在墙上，放在两根冰柱中间，朝你吹气。冰把你冻在了那里：靴子在上面，背贴着石头，头发朝下垂着。",
+          "它又朝你吹气，直到你的盔甲上结满了霜。水从你的头发上滴下来，在你的头下面冻成一个尖，就像你旁边的冰柱。乌鸦落在你的靴子上，啄着冰。下面的路上，一队巡逻的伊修加德士兵停下来，抬头看着城墙。他们够不着你。冰龙落在你上方的塔楼上，守望着整座要塞。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549195
+    ],
+    "note": "Known adventurer; Stone Vigil, the first yard inside the gate; Chudo-Yudo, dragon",
+    "text": {
+      "en": {
+        "title": "The Dragon’s Chew Toy",
+        "reason": "Chudo-Yudo chewed you like a dog chews a bone and tossed you about",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. The knights of Ishgard ask adventurers to win back the Stone Vigil, their fortress in the snows of Coerthas, from the dragons who took it. You have just passed through the broken gate into the first yard. A dragon named Chudo-Yudo has made it his lair. Old bones lie in a corner, gnawed clean. If you lose, nobody gets past the gate."
+        ],
+        "defeat": [
+          "You take the first breath of fire on your shield arm and the second in the face. His tail sweeps your legs from under you. You land on your back in the snow.",
+          "Chudo-Yudo lowers his head and picks you up in his jaws, the way a dog picks up a bone. He does not bite through. He chews, slowly. Your armor bends between his teeth. He tosses you into the air, catches you in his mouth and chews again.",
+          "Then he lies down in the snow, holds you between his front claws and chews on you, turning you to find a better side, as a dog does with a bone. His drool runs over your armor and freezes. When you try to crawl away, he pulls you back with one claw and goes on chewing. This lasts until he grows bored. Then he carries you to the corner, drops you among the old gnawed bones, puts his head on his claws and goes to sleep."
+        ]
+      },
+      "ja": {
+        "title": "竜のかみおもちゃ",
+        "reason": "チョドーユドーは犬が骨をかむようにあなたをかみ、放り投げて遊んだ",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。イシュガルドの騎士たちは、クルザスの雪の中の城塞ストーンヴィジルを竜から取り戻してほしいと、冒険者に頼んでいる。あなたは壊れた門を抜け、最初の中庭に入ったところだ。チョドーユドーという竜がここをすみかにしている。隅には、きれいにかじられた古い骨が転がっている。負ければ、誰も門の先へ進めない。"
+        ],
+        "defeat": [
+          "一度目の炎を盾の腕で受け、二度目を顔で受ける。しっぽがあなたの足をすくう。あなたは雪の上にあおむけに倒れる。",
+          "チョドーユドーは頭を下げ、犬が骨をくわえるように、あなたを口にくわえて持ち上げる。かみ切りはしない。ゆっくりとかむ。あなたの鎧が歯の間で曲がる。竜はあなたを宙に放り上げ、口で受け止めて、またかむ。",
+          "それから竜は雪の上に寝そべり、前足の爪の間にあなたをはさんでかむ。犬が骨をかむように、かみやすい側を探してあなたを回す。よだれが鎧の上を流れて凍る。あなたが這って逃げようとすると、爪一本で引き戻し、またかみ続ける。それは竜があきるまで続く。それから竜はあなたを隅へ運び、かじられた古い骨の間に落とし、爪の上に頭をのせて眠ってしまう。"
+        ]
+      },
+      "de": {
+        "title": "Das Kauspielzeug des Drachen",
+        "reason": "Chudo-Yudo kaute auf dir wie ein Hund auf einem Knochen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Die Ritter Ishgards bitten Abenteurer, die Steinerne Wacht, ihre Festung im Schnee von Coerthas, von den Drachen zurückzuholen. Du bist gerade durch das zerbrochene Tor in den ersten Hof getreten. Ein Drache namens Chudo-Yudo hat ihn zu seinem Lager gemacht. In einer Ecke liegen alte, sauber abgenagte Knochen. Wenn du verlierst, kommt niemand am Tor vorbei."
+        ],
+        "defeat": [
+          "Den ersten Feueratem fängst du mit dem Schildarm ab, den zweiten mit dem Gesicht. Sein Schwanz fegt dir die Beine weg. Du landest auf dem Rücken im Schnee.",
+          "Chudo-Yudo senkt den Kopf und nimmt dich ins Maul, wie ein Hund einen Knochen aufnimmt. Er beißt nicht durch. Er kaut, langsam. Deine Rüstung verbiegt sich zwischen seinen Zähnen. Er wirft dich in die Luft, fängt dich mit dem Maul und kaut weiter.",
+          "Dann legt er sich in den Schnee, hält dich zwischen den Vorderklauen und kaut auf dir herum, dreht dich nach einer besseren Seite, wie ein Hund mit einem Knochen. Sein Sabber läuft über deine Rüstung und gefriert. Als du wegkriechen willst, zieht er dich mit einer Klaue zurück und kaut weiter. Das dauert, bis ihm langweilig wird. Dann trägt er dich in die Ecke, lässt dich zwischen die alten abgenagten Knochen fallen, legt den Kopf auf die Klauen und schläft ein."
+        ]
+      },
+      "fr": {
+        "title": "Le jouet à mâcher du dragon",
+        "reason": "Chudo-Yudo vous a mâchée comme un os et lancée en l’air",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Les chevaliers d’Ishgard demandent à des aventuriers de reprendre aux dragons le Vigile de Pierre, leur forteresse dans les neiges du Coerthas. Vous venez de franchir la porte brisée et d’entrer dans la première cour. Un dragon nommé Chudo-Yudo en a fait son repaire. Dans un coin gisent de vieux os, rongés jusqu’au bout. Si vous perdez, personne ne passe la porte."
+        ],
+        "defeat": [
+          "Vous recevez le premier souffle de feu sur votre bras qui tient le bouclier, et le second en plein visage. Sa queue vous fauche les jambes. Vous tombez sur le dos dans la neige.",
+          "Chudo-Yudo baisse la tête et vous prend dans sa gueule, comme un chien prend un os. Il ne mord pas jusqu’au bout. Il mâche, lentement. Votre armure se tord entre ses dents. Il vous lance en l’air, vous rattrape dans sa gueule et mâche encore.",
+          "Puis il se couche dans la neige, vous tient entre ses griffes avant et vous mâchonne, en vous tournant pour trouver un meilleur côté, comme un chien avec un os. Sa bave coule sur votre armure et gèle. Quand vous essayez de ramper au loin, il vous ramène d’une griffe et continue de mâcher. Cela dure jusqu’à ce qu’il s’ennuie. Alors il vous porte dans le coin, vous laisse tomber parmi les vieux os rongés, pose la tête sur ses griffes et s’endort."
+        ]
+      },
+      "zh": {
+        "title": "龙的磨牙玩具",
+        "reason": "丘都尤都像狗啃骨头一样啃你，还把你抛来抛去",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。伊修加德的骑士请冒险者从巨龙手里夺回石卫塔，那是他们在库尔札斯雪原上的要塞。你刚穿过破烂的大门，走进第一个院子。一条叫丘都尤都的龙把这里当成了自己的窝。角落里堆着啃得干干净净的旧骨头。你要是输了，就没人能过这道大门。"
+        ],
+        "defeat": [
+          "第一口火你用拿盾的胳膊挡住了，第二口喷在了你脸上。它的尾巴扫过来，把你的腿扫倒。你仰面摔在雪地上。",
+          "丘都尤都低下头，把你叼进嘴里，就像狗叼起一根骨头。它没有咬穿。它慢慢地嚼。你的盔甲在它的牙齿中间弯了。它把你抛到半空，再用嘴接住，接着嚼。",
+          "然后它趴在雪地上，用两只前爪夹住你，啃来啃去，还把你转过来转过去，找更好啃的一面，就像狗啃骨头那样。它的口水流到你的盔甲上，冻成了冰。你想爬开，它就用一只爪子把你勾回来，接着啃。就这样一直啃到它玩腻了。然后它把你叼到角落里，丢在那堆啃过的旧骨头中间，把头搁在爪子上，睡着了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614731
+    ],
+    "note": "Known adventurer; Stone Vigil, the storerooms and inner halls; Koshchei, whirlwind-making voidsent",
+    "text": {
+      "en": {
+        "title": "Spun with the Rubbish",
+        "reason": "Whirlwinds spun you in the air with brooms and helmets",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. You are fighting to win back the Stone Vigil, Ishgard’s fortress in the snows of Coerthas, from the dragons. You have passed the first yard and come into the inner halls, where the old storerooms are. A creature named Koshchei floats there, calling up whirlwinds that sweep the halls clean. If you lose, the way to the top of the walls stays closed."
+        ],
+        "defeat": [
+          "You dodge one whirlwind, and then a second. The gap you jump into closes from both sides. The wind lifts you off your feet.",
+          "You rise, turning, past the first windows and past the second. Around you spin three old helmets, a broom and a horse blanket from the storerooms. The broom hits you in the face each time it comes around. Koshchei floats below and watches. When the wind slows, you drop halfway to the floor, and then it lifts you again.",
+          "He keeps you turning for a long time. The helmets bang against your armor. The horse blanket wraps around your head, unwraps and wraps around your legs. Once he lets the wind drop you almost to the floor, then sends you up again to the ceiling. Your arms and legs fly out to the sides. At last the wind stops. You fall onto the pile of rubbish in the middle of the hall, with the horse blanket over you and a helmet on your back. Koshchei drifts off into the next hall."
+        ]
+      },
+      "ja": {
+        "title": "がらくたと一緒に回る",
+        "reason": "コシュチェイのつむじ風は、ほうきやかぶとや馬の毛布と一緒にあなたを宙で回し続けた",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。クルザスの雪の中にあるイシュガルドの城塞ストーンヴィジルを、竜から取り戻すために戦っている。最初の中庭を過ぎ、古い倉庫のある奥の広間に入った。そこにはコシュチェイという生き物が浮かんでいて、広間をきれいに掃き出すつむじ風を呼んでいる。負ければ、城壁の上への道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "あなたはつむじ風を一つよけ、二つ目もよける。飛びこんだすき間が両側から閉じる。風があなたを足から持ち上げる。",
+          "あなたは回りながら、一つ目の窓を過ぎ、二つ目の窓を過ぎて上がっていく。まわりでは、倉庫から舞い上がった古いかぶとが三つ、ほうきが一本、馬の毛布が一枚回っている。ほうきは回ってくるたびにあなたの顔に当たる。コシュチェイは下に浮かんで見ている。風が弱まると、あなたは床の途中まで落ち、それからまた持ち上げられる。",
+          "彼は長い間あなたを回し続ける。かぶとがあなたの鎧にがんがん当たる。馬の毛布があなたの頭に巻きつき、ほどけて、今度は足に巻きつく。一度は風があなたを床すれすれまで落とし、それからまた天井まで吹き上げる。あなたの腕と足は横へ投げ出される。ようやく風が止まる。あなたは広間の真ん中のがらくたの山に落ちる。馬の毛布をかぶり、背中にかぶとをのせたまま。コシュチェイは次の広間へ漂っていく。"
+        ]
+      },
+      "de": {
+        "title": "Mit dem Gerümpel gewirbelt",
+        "reason": "Wirbelwinde drehten dich mit Besen und Helmen in der Luft",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Du kämpfst darum, die Steinerne Wacht, Ishgards Festung im Schnee von Coerthas, von den Drachen zurückzuholen. Den ersten Hof hast du hinter dir und bist in die inneren Hallen mit den alten Lagerräumen gekommen. Dort schwebt ein Wesen namens Koshchei und ruft Wirbelwinde, die die Hallen leer fegen. Wenn du verlierst, bleibt der Weg auf die Mauern verschlossen."
+        ],
+        "defeat": [
+          "Einem Wirbelwind weichst du aus, dann einem zweiten. Die Lücke, in die du springst, schließt sich von beiden Seiten. Der Wind hebt dich von den Füßen.",
+          "Du steigst, dich drehend, an den ersten Fenstern vorbei und an den zweiten. Um dich wirbeln drei alte Helme, ein Besen und eine Pferdedecke aus den Lagerräumen. Der Besen trifft dich jedes Mal ins Gesicht, wenn er herumkommt. Koshchei schwebt unten und sieht zu. Wenn der Wind nachlässt, fällst du halb zum Boden, dann hebt er dich wieder.",
+          "Er lässt dich lange kreisen. Die Helme schlagen gegen deine Rüstung. Die Pferdedecke wickelt sich um deinen Kopf, löst sich und wickelt sich um deine Beine. Einmal lässt er dich fast bis zum Boden fallen und schickt dich dann wieder bis unter die Decke. Arme und Beine fliegen dir zur Seite. Endlich hört der Wind auf. Du fällst auf den Haufen Gerümpel in der Mitte der Halle, die Pferdedecke über dir und einen Helm auf dem Rücken. Koshchei treibt in die nächste Halle."
+        ]
+      },
+      "fr": {
+        "title": "Emportée avec le bric-à-brac",
+        "reason": "Les tourbillons vous ont fait tourner avec balais et casques",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Vous vous battez pour reprendre aux dragons le Vigile de Pierre, la forteresse d’Ishgard dans les neiges du Coerthas. Vous avez passé la première cour et vous êtes entrée dans les salles intérieures, où sont les vieilles réserves. Une créature nommée Koshchei y flotte et appelle des tourbillons qui balaient les salles. Si vous perdez, le chemin vers le haut des remparts reste fermé."
+        ],
+        "defeat": [
+          "Vous évitez un tourbillon, puis un deuxième. L’espace où vous sautez se referme des deux côtés. Le vent vous soulève de terre.",
+          "Vous montez en tournant, devant les premières fenêtres, puis les deuxièmes. Autour de vous tournent trois vieux casques, un balai et une couverture de cheval venus des réserves. Le balai vous frappe au visage chaque fois qu’il repasse. Koshchei flotte en dessous et regarde. Quand le vent faiblit, vous retombez à mi-hauteur, puis il vous soulève encore.",
+          "Il vous fait tourner longtemps. Les casques cognent contre votre armure. La couverture s’enroule autour de votre tête, se déroule et s’enroule autour de vos jambes. Une fois, il laisse le vent vous descendre presque jusqu’au sol, puis vous renvoie au plafond. Vos bras et vos jambes partent sur les côtés. Enfin, le vent cesse. Vous tombez sur le tas de bric-à-brac au milieu de la salle, la couverture sur vous et un casque sur le dos. Koshchei s’éloigne vers la salle suivante."
+        ]
+      },
+      "zh": {
+        "title": "和破烂一起转",
+        "reason": "柯西切的旋风让你和扫帚、头盔、马毯一起在半空中转个不停",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。你正在为伊修加德从巨龙手里夺回库尔札斯雪原上的要塞石卫塔。你过了第一个院子，走进里面堆着旧仓库的大厅。一个叫柯西切的怪物飘在那里，它召来的旋风会把大厅扫得干干净净。你要是输了，去城墙顶上的路就一直关着。"
+        ],
+        "defeat": [
+          "你躲开了一股旋风，又躲开了第二股。你跳进去的空隙从两边合拢了。风把你从地上卷了起来。",
+          "你一边转一边往上升，经过第一排窗户，又经过第二排。你周围转着从仓库里卷出来的三顶旧头盔、一把扫帚和一条马毯。扫帚每转过来一次，就打在你脸上一次。柯西切飘在下面看着。风小了，你就往下掉一半，然后风又把你卷上去。",
+          "它让你转了很久。头盔叮叮当当地撞在你的盔甲上。马毯缠住你的头，松开，又缠住你的腿。有一次，它让风把你放到快贴着地面，又一下把你吹到天花板上。你的手脚甩向两边。最后风停了。你掉在大厅正中那堆破烂上，身上盖着马毯，背上扣着一顶头盔。柯西切飘到下一间大厅去了。"
+        ]
+      }
+    }
+  }
+]

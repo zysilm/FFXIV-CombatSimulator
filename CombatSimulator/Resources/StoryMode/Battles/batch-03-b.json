@@ -1,0 +1,82 @@
+[
+  {
+    "battles": [
+      2147503650,
+      2147503653,
+      2147503657
+    ],
+    "note": "the Navel (and Hard, Extreme) - Titan. The broken pact between Limsa Lominsa and the kobolds.",
+    "text": {
+      "en": {
+        "background": [
+          "There was a pact once. The mountain of O'Ghomoro belonged to the kobolds, the land below it to Limsa Lominsa, and a line ran in between. Then the Calamity ruined the coast, the settlers climbed higher every year in search of fields, and the line was forgotten by everyone who found it convenient. The kobolds have not forgotten. They have dug up crystals by the cartload and called on their father.",
+          "Titan, Lord of Crags, has risen in the crater they call the Navel. The secret way in, handed down by the Company of Heroes, leads through the kobolds' own aetheryte, and Y'shtola's magic has opened it for you. He stands on a round shelf of rock with nothing around it but the drop. He loves his children, he has heard what was done to them, and you are the first overdweller to arrive."
+        ],
+        "defeat": [
+          "He jumps. That is really all he does. The whole shelf drops a hand's breadth, pieces of its rim go sailing into the red below, and you learn how little room there is left to stand. He jumps again. You are still looking for your feet when a fist of rock closes around you up to the neck, and Titan leans down until his shadow covers everything. “OVERDWELLERS ASK WHERE THE LINE RUNS? THEN SHOW THEM.”",
+          "He does not crush you. He carries you down the mountain himself, with ten thousand kobolds singing at his heels, to the place in upper La Noscea where the old boundary stones were pulled up for a pasture wall. There he plants you, waist-deep, tamps the earth around you with one finger, and lets the rock close over your legs. Your arms are folded, your head is turned toward Limsa. You are the new boundary stone.",
+          "The kobolds take the work seriously. They hang your weapon on you for a signpost, chisel a number into your breastplate, and whitewash you so that you can be seen at dusk. Your boots go to a pickman who has never owned a pair and wears them on his hands. Every patrol that goes by raps on your helmet three times, for the Father, for the mine, for luck.",
+          "The settlers at Camp Overlook see the white figure on the hill, count the thousands of lanterns behind it, and begin to pack. One by one the farms above the lake go dark. The Admiral rides out to look at you through her spyglass, says nothing for a while, and gives the order that no one is to cross the line. Behind you the ground keeps shaking. It has been decided that the line will be moved."
+        ],
+        "title": "The New Boundary Stone",
+        "reason": "Titan planted you on the border, whitewashed, with a number on your chest"
+      },
+      "ja": {
+        "background": [
+          "かつて、取り決めがあった。オ・ゴモロ山はコボルド族のもの、麓の土地はリムサ・ロミンサのもの。そのあいだに線が引かれていた。だが霊災で海辺が荒れ、畑を求める入植者が年ごとに高いところへ登るうち、線のことは、忘れたほうが都合のいい者から順に忘れていった。コボルド族は忘れていない。荷車に山と積んだクリスタルを捧げ、父なる神を呼んだのだ。",
+          "火口神殿に、岩神タイタンが立っている。海雄旅団が伝えた秘策どおり、ヤ・シュトラの魔法がコボルド族のエーテライトを開き、あなたをここへ送り込んだ。足場は丸い岩棚がひとつ、その外は奈落だ。神はわが子らを愛しており、何をされたかも聞いている。そしてあなたは、最初にやって来た地上の民だった。"
+        ],
+        "defeat": [
+          "タイタンは跳んだ。していることは、実のところそれだけだ。岩棚全体が手のひらひとつぶん沈み、縁が欠けて、眼下の赤い光へ落ちていく。立てる場所がどれほど残っていないか、あなたは思い知る。もう一度跳んだ。まだ足元を探しているうちに、岩の拳が首までを握り込み、巨大な影がすべてを覆った。「地上ノ民ハ、線ガドコニアルカ忘レタト言ウ。ナラバ、見エルヨウニシテヤロウ」",
+          "握り潰しはしなかった。神はみずからあなたを運び、歌う一万のコボルドを従えて山を下りた。牧場の石垣にするため古い境界石が引き抜かれた、高地ラノシアのあの場所へ。そこに腰までの穴を開け、あなたを植え、指一本で土を固め、足元を岩で閉じる。腕は組まされ、顔はリムサのほうへ向けられた。あなたが、新しい境界石である。",
+          "コボルドたちは真面目に仕上げにかかった。武器を括りつけて道標にし、胸当てに番号を彫り、日暮れにも見えるようにと白い漆喰を塗った。靴は、生まれてこのかた靴というものを持ったことのない鉱夫がもらい受け、手にはめて喜んでいる。見回りの隊は通るたび、兜を三度叩いていく。父なる神に一度、坑道に一度、縁起担ぎに一度。",
+          "キャンプ・オーバールックの入植者たちは、丘の上の白い人影と、その背後の数千の灯りを数え、荷造りを始めた。湖を見下ろす農家の窓が、一軒ずつ暗くなる。提督は馬を出し、遠眼鏡であなたを眺め、長く黙ったあと、何人も線を越えるなと命じた。背後の大地は揺れ続けている。線はもっと先へ動かすと、すでに決まったのだ。"
+        ],
+        "title": "新しい境界石",
+        "reason": "タイタンに国境へ植えられ、番号を彫られて漆喰を塗られた"
+      },
+      "de": {
+        "background": [
+          "Es gab einmal einen Pakt. Der Berg O'Ghomoro gehörte den Kobolden, das Land darunter Limsa Lominsa, und dazwischen verlief eine Linie. Dann verwüstete die Katastrophe die Küste, die Siedler stiegen auf der Suche nach Feldern jedes Jahr höher hinauf, und die Linie geriet bei allen in Vergessenheit, denen das gelegen kam. Die Kobolde haben sie nicht vergessen. Sie haben Kristalle karrenweise geopfert und ihren Vater gerufen.",
+          "Im Krater, den man den Nabel nennt, hat sich Titan erhoben. Der geheime Weg, den das Heer der Helden überliefert hat, führt durch den Ätheryten der Kobolde, und Y'shtolas Magie hat ihn dir geöffnet. Er steht auf einer runden Felsplatte, um die herum es nur noch abwärts geht. Er liebt seine Kinder, er hat gehört, was man ihnen angetan hat, und du bist der erste Mensch, der sich blicken lässt."
+        ],
+        "defeat": [
+          "Er springt. Mehr tut er eigentlich nicht. Die ganze Platte sackt eine Handbreit ab, Stücke vom Rand segeln in die Glut hinunter, und du begreifst, wie wenig Platz zum Stehen bleibt. Er springt noch einmal. Du suchst noch deine Füße, da schließt sich eine Faust aus Fels bis zum Hals um dich, und Titan beugt sich herab, bis sein Schatten alles bedeckt. „DIE MENSCHEN WISSEN NICHT MEHR, WO DIE LINIE IST? DANN ZEIGT SIE IHNEN.“",
+          "Er zerquetscht dich nicht. Er trägt dich eigenhändig den Berg hinab, zehntausend singende Kobolde auf den Fersen, bis dorthin, wo man die alten Grenzsteine für eine Weidemauer ausgegraben hat. Dort pflanzt er dich bis zur Hüfte ein, klopft mit einem Finger die Erde fest und lässt den Fels über deinen Beinen zuwachsen. Die Arme verschränkt, das Gesicht nach Limsa gewandt: Der neue Grenzstein bist du.",
+          "Die Kobolde nehmen die Arbeit ernst. Sie hängen dir deine Waffe als Wegweiser um, meißeln dir eine Nummer in den Brustpanzer und kalken dich weiß, damit man dich auch in der Dämmerung sieht. Deine Stiefel bekommt ein Hauer, der noch nie welche besaß und sie an den Händen trägt. Jede Streife klopft dir im Vorbeigehen dreimal auf den Helm: für den Vater, für den Stollen, für das Glück.",
+          "Die Siedler im Camp Ausblick sehen die weiße Gestalt auf dem Hügel, zählen die Tausende Laternen dahinter und fangen an zu packen. Über dem See erlischt ein Hof nach dem anderen. Die Admiralin reitet hinaus, betrachtet dich durchs Fernrohr, schweigt eine Weile und befiehlt, dass niemand die Linie überschreite. Hinter dir bebt weiter die Erde. Dort hat man beschlossen, die Linie zu verlegen."
+        ],
+        "title": "Der neue Grenzstein",
+        "reason": "Titan pflanzte dich an die Grenze, weiß gekalkt und mit Nummer"
+      },
+      "fr": {
+        "background": [
+          "Il y eut jadis un pacte. La montagne d'O'Ghomoro était aux Kobolds, les terres du bas à Limsa Lominsa, et une ligne passait entre les deux. Puis le Fléau ravagea la côte, les colons montèrent chaque année un peu plus haut pour trouver des champs, et la ligne fut oubliée de tous ceux que cela arrangeait. Les Kobolds, eux, n'ont pas oublié. Ils ont offert des cristaux par charretées et appelé leur père.",
+          "Titan s'est dressé dans le cratère qu'on nomme le Nombril. Le passage secret transmis par la Fratrie des gabiers emprunte l'éthérite des Kobolds, et la magie d'Y'shtola vous l'a ouvert. Il se tient sur un plateau de roche tout rond, avec le vide autour. Il aime ses enfants, il sait ce qu'on leur a fait, et vous êtes la première personne de la surface à se présenter."
+        ],
+        "defeat": [
+          "Il saute. Au fond, il ne fait que cela. Le plateau entier s'affaisse d'une paume, des morceaux du bord s'envolent vers la lueur rouge, et vous comprenez combien il reste peu de place où se tenir. Il saute encore. Vous cherchez toujours vos pieds quand un poing de roche se referme sur vous jusqu'au cou, et Titan se penche au point que son ombre recouvre tout. « CEUX D'EN HAUT NE SAVENT PLUS OÙ PASSE LA LIGNE ? QU'ON LA LEUR MONTRE. »",
+          "Il ne vous broie pas. Il vous descend lui-même de la montagne, dix mille Kobolds chantant sur ses talons, jusqu'à l'endroit où l'on avait arraché les vieilles bornes pour bâtir un muret de pâturage. Là, il vous plante jusqu'à la taille, tasse la terre du bout d'un doigt et laisse la roche se refermer sur vos jambes. Bras croisés, visage tourné vers Limsa, vous voilà la nouvelle borne.",
+          "Les Kobolds soignent l'ouvrage. Ils vous suspendent votre arme en guise de panneau, gravent un numéro sur votre plastron et vous passent à la chaux pour qu'on vous voie au crépuscule. Vos bottes échoient à un piocheur qui n'en avait jamais possédé et qui les porte aux mains. Chaque patrouille, au passage, toque trois fois sur votre casque : pour le Père, pour la mine, pour la chance.",
+          "Au Camp du Guet, les colons voient la silhouette blanche sur la colline, comptent les milliers de lanternes derrière elle et commencent leurs bagages. Au-dessus du lac, les fermes s'éteignent une à une. L'Amirale vient à cheval vous observer à la longue-vue, se tait un moment, puis interdit à quiconque de franchir la ligne. Derrière vous, le sol continue de trembler. On y a décidé de déplacer la ligne."
+        ],
+        "title": "La nouvelle borne",
+        "reason": "Titan vous a planté sur la frontière, à la chaux, avec un numéro"
+      },
+      "zh": {
+        "background": [
+          "从前是有过约定的。奥·哥摩罗山归地灵族，山下的土地归利姆萨·罗敏萨，中间划了一条线。后来灵灾毁了海岸，开荒的人年年往高处搬，去找能种的地，至于那条线，谁觉得忘掉比较方便，谁就先忘了。地灵族没有忘。他们献上一车又一车的水晶，呼唤了他们的父亲。",
+          "岩神泰坦在火口神殿里站了起来。海雄旅团传下的秘策，是借道地灵族自己的以太之光，雅·修特拉用魔法替你打开了它。他站在一块圆形的岩台上，四周除了深渊什么也没有。他爱自己的孩子，也听说了孩子们的遭遇，而你是头一个找上门来的地上人。"
+        ],
+        "defeat": [
+          "他跳了一下。说到底，他也只是跳了一下。整座岩台往下一沉，边缘崩落的石块飞进下方的红光里，你这才明白，能站的地方已经剩得不多。他又跳了一下。你还在找自己的脚，一只岩石的拳头已经把你从脚到脖子攥住，泰坦俯下身来，影子盖住了一切。“地上之民，忘了界线在哪里？那就立给他们看。”",
+          "他没有捏碎你。他亲自带着你下了山，身后跟着一万个高歌的地灵，来到拉诺西亚高地，当年旧界石就是在这里被人挖走，拿去垒了牧场的围墙。他把你齐腰栽进地里，用一根手指压实泥土，再让岩石在你腿上合拢。两臂交叉，面朝利姆萨。新的界石就是你。",
+          "地灵们干活很认真。他们把你的武器挂在你身上当路标，在胸甲上凿出编号，又刷了一层石灰，好让人天黑了也看得见。你的靴子归了一名采矿员，他这辈子没穿过鞋，便把靴子套在了手上。巡逻队每次经过，都要在你的头盔上敲三下：一下敬父神，一下敬矿道，一下图个吉利。",
+          "瞭望阵营地的移民看见了山坡上那个白色的人影，又数了数它背后成千上万盏灯，开始收拾行李。湖边高处的农舍，一家接一家熄了灯。提督骑马赶来，用望远镜看了你很久，一言不发，最后下令：任何人不得越过界线。你身后的大地仍在震动。那边已经决定，把界线再往前挪一挪。"
+        ],
+        "title": "新的界石",
+        "reason": "被泰坦栽在边界上，刷了石灰，凿上编号，当了界石"
+      }
+    }
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      37
+    ],
+    "note": "Unknown adventurer; Sultantree, Central Thanalan; blangas, Thancred guards the noble girl",
+    "text": {
+      "en": {
+        "title": "Practice for the Calves",
+        "reason": "The big blanga let its young butt you with their horns for practice",
+        "background": [
+          "You are a young adventurer who has just come to Thanalan. Papashan, a stationmaster, sent you to find a young noblewoman who ran away from home. You find her under a great old tree in the desert of Central Thanalan. Thancred, a stranger with a strange device on his shoulder, is guarding her. Suddenly horned creatures called blangas appear out of thin air, one big one and smaller ones behind it. You stand between them and the girl. If you lose, the girl is left to the creatures."
+        ],
+        "defeat": [
+          "The big blanga charges you. You jump aside, but the small ones run into your legs. You fall in the sand. The big one rams you with its horns, and you fly against the tree. You cannot get up.",
+          "The big blanga walks over and sniffs you. It does not eat you. It turns its head and grunts at the small blangas. They come out from behind it, one by one. The big one pushes the first calf toward you with its nose. The calf lowers its head and butts you in the side. You roll over in the sand.",
+          "The big blanga grunts again. The next calf runs at you and butts you in the back. Then the next one, and the next. When a calf misses, the big one pushes it back to try again. When you stop rolling, the big one turns you over with its horn so that the calves have a fresh side to hit. This goes on until every calf has butted you many times. Thancred, the stranger, is busy with the other beasts and cannot reach you. At last the big blanga calls the calves back, and the whole herd walks toward the noble girl under the tree."
+        ]
+      },
+      "ja": {
+        "title": "子どもの練習台",
+        "reason": "大きなブランガは子どもたちに、あなたを角で突く練習をさせた",
+        "background": [
+          "あなたはザナラーンに来たばかりの若い冒険者だ。駅長のパパシャンに頼まれ、家出した貴族の娘を探している。中央ザナラーンの砂漠に立つ古い大木の下で、あなたは娘を見つけた。肩に奇妙な装置をつけた見知らぬ男、サンクレッドが娘を守っている。突然、角の生えた魔物ブランガが何もない所から現れた。大きいのが一匹、その後ろに小さいのが何匹もいる。あなたは娘の前に立った。負ければ、娘は魔物に襲われる。"
+        ],
+        "defeat": [
+          "大きなブランガが突進してくる。あなたは横に跳んでよけるが、小さなブランガたちが足にぶつかってくる。あなたは砂の上に倒れる。大きなブランガの角が当たり、あなたは木に叩きつけられる。もう起き上がれない。",
+          "大きなブランガが近づいて、あなたのにおいをかぐ。食べはしない。ブランガは首を回し、小さなブランガたちに向かって鳴く。子どもたちが一頭ずつ後ろから出てくる。大きなブランガは鼻で最初の子どもをあなたの方へ押す。子どもは頭を下げ、あなたの脇腹を角で突く。あなたは砂の上を転がる。",
+          "大きなブランガがまた鳴く。次の子どもが走ってきて、あなたの背中を突く。その次も、そのまた次も同じだ。外した子どもは、大きなブランガに押し戻されてやり直しをさせられる。あなたが転がらなくなると、大きなブランガは角であなたを裏返し、子どもたちが突きやすいようにする。どの子どもも何度もあなたを突くまで、それは続く。見知らぬ男サンクレッドはほかの獣と戦っていて、あなたのところまで来られない。最後に大きなブランガは子どもたちを呼び戻し、群れ全体が木の下の令嬢の方へ歩いていく。"
+        ]
+      },
+      "de": {
+        "title": "Übung für die Jungen",
+        "reason": "Die große Blanga ließ ihre Jungen zur Übung mit den Hörnern auf dich stoßen",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Thanalan. Papashan, der Leiter einer Poststation, hat dich losgeschickt, um eine junge Adlige zu suchen, die von zu Hause weggelaufen ist. Du findest sie unter einem großen, alten Baum in der Wüste des Zentralen Thanalan. Thancred, ein Fremder mit einem seltsamen Gerät auf der Schulter, beschützt sie. Plötzlich erscheinen aus dem Nichts gehörnte Wesen, die Blangas: ein großes und mehrere kleine. Du stellst dich zwischen sie und das Mädchen. Wenn du verlierst, ist das Mädchen den Wesen ausgeliefert."
+        ],
+        "defeat": [
+          "Die große Blanga greift dich an. Du springst zur Seite, aber die kleinen rennen dir in die Beine. Du fällst in den Sand. Die große rammt dich mit den Hörnern, und du fliegst gegen den Baum. Du kommst nicht mehr hoch.",
+          "Die große Blanga kommt zu dir und schnüffelt an dir. Sie frisst dich nicht. Sie dreht den Kopf und grunzt die kleinen Blangas an. Eine nach der anderen kommen sie hinter ihr hervor. Die große schiebt das erste Junge mit der Nase zu dir. Das Junge senkt den Kopf und stößt dir in die Seite. Du rollst durch den Sand.",
+          "Die große Blanga grunzt wieder. Das nächste Junge rennt los und stößt dir in den Rücken. Dann das nächste und noch eines. Wenn ein Junges dich verfehlt, schiebt die große es zurück, und es muss es noch einmal versuchen. Wenn du nicht mehr rollst, dreht die große dich mit dem Horn um, damit die Jungen eine neue Seite haben. Das geht so weiter, bis jedes Junge dich viele Male gestoßen hat. Thancred, der Fremde, kämpft mit den anderen Tieren und kommt nicht zu dir. Zuletzt ruft die große Blanga die Jungen zurück, und die ganze Herde geht auf das adlige Mädchen unter dem Baum zu."
+        ]
+      },
+      "fr": {
+        "title": "L’entraînement des petits",
+        "reason": "La grande blanga a fait frapper ses petits sur vous",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu en Thanalan. Papashan, un chef de relais, vous a envoyée chercher une jeune noble qui s'est enfuie de chez elle. Vous la trouvez au pied d'un grand arbre très ancien, dans le désert du Thanalan central. Thancred, un inconnu avec un étrange appareil sur l'épaule, la protège. Soudain, des créatures à cornes, les blangas, sortent de nulle part : une grande et plusieurs petites. Vous vous placez entre elles et la jeune fille. Si vous perdez, la jeune fille sera livrée aux créatures."
+        ],
+        "defeat": [
+          "La grande blanga vous charge. Vous sautez de côté, mais les petites vous foncent dans les jambes. Vous tombez dans le sable. La grande vous frappe de ses cornes et vous êtes projetée contre l’arbre. Vous ne pouvez plus vous relever.",
+          "La grande blanga s’approche et vous renifle. Elle ne vous mange pas. Elle tourne la tête et grogne vers les petites blangas. Elles sortent de derrière elle, une par une. La grande pousse le premier petit vers vous avec son museau. Le petit baisse la tête et vous donne un coup de corne dans le flanc. Vous roulez dans le sable.",
+          "La grande blanga grogne encore. Le petit suivant court vers vous et vous frappe dans le dos. Puis le suivant, et encore le suivant. Quand un petit vous manque, la grande le repousse en arrière pour qu’il recommence. Quand vous ne roulez plus, la grande vous retourne avec sa corne pour que les petits aient un côté neuf à frapper. Cela dure jusqu’à ce que chaque petit vous ait frappée de nombreuses fois. Thancred, l’étranger, se bat contre les autres bêtes et ne peut pas venir jusqu’à vous. À la fin, la grande blanga rappelle les petits, et tout le troupeau marche vers la jeune noble sous l’arbre."
+        ]
+      },
+      "zh": {
+        "title": "小兽的练习",
+        "reason": "大布兰加让小兽们用角顶你来练习",
+        "background": [
+          "你是刚到萨纳兰不久的年轻冒险者。驿站站长帕帕夏恩派你去找一个离家出走的贵族小姐。你在中萨纳兰沙漠里的一棵古老大树下找到了她。一个肩上带着奇怪装置的陌生人桑克瑞德在保护她。忽然，几只长角的怪物从空中钻了出来，它们叫布兰伽，一只大的，后面跟着几只小的。你挡在它们和小姐之间。你要是输了，小姐就会落到怪物手里。"
+        ],
+        "defeat": [
+          "大布兰加向你冲过来。你跳到一边，可是小布兰加撞上了你的腿。你倒在沙子里。大布兰加用角顶中你，把你撞到树上。你爬不起来了。",
+          "大布兰加走过来，闻了闻你。它没有吃你。它转过头，对小布兰加们叫了一声。小兽们一只接一只从它身后走出来。大布兰加用鼻子把第一只小兽推到你面前。小兽低下头，用角顶你的腰。你在沙子里滚了出去。",
+          "大布兰加又叫了一声。下一只小兽跑过来，顶你的后背。接着是下一只，再下一只。哪只小兽没顶中，大布兰加就把它推回去重来。你不再滚动的时候，大布兰加就用角把你翻过来，好让小兽们顶另一边。就这样，每一只小兽都顶了你很多次。陌生男子桑克瑞德正在和别的野兽打，过不来。最后大布兰加把小兽们叫回去，整群野兽朝树下的贵族少女走去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      11
+    ],
+    "note": "Unknown adventurer; Lifemend Stump, Central Shroud; frenzied elm, Yda and Papalymo",
+    "text": {
+      "en": {
+        "title": "Caught in the Branches",
+        "reason": "The old elm lifted you into its branches and shook you every time you moved",
+        "background": [
+          "You are a young adventurer in Gridania. A stranger in black has been seen in the forest of the Central Shroud, and the bird-men called Ixal have grown bolder. Galfrid, an officer of the Gridanian guard, sends you alone to the place where he was seen most often. There you find a dead Ixal, a sword stuck in a sacred tree stump, and two people: Yda, a cheerful woman in a mask, and Papalymo, a small scholar. The sword has angered the forest. An old elm comes to life and attacks. If you lose, the tree will crush all three of you."
+        ],
+        "defeat": [
+          "The elm swings its branches like whips. You cut one, but another hits you across the chest. Roots come up out of the ground and trip you. You fall on your back, and a branch strikes your head. You cannot stand.",
+          "The branches bend down over you. They wrap around your arms, your legs and your waist. Slowly they lift you off the ground, higher and higher, up into the crown of the tree. Your weapon falls into the grass. Yda, the woman in the mask, shouts at the tree. Papalymo, the small scholar, tells her to be careful.",
+          "The elm holds you up there among the leaves. When you try to pull an arm free, the whole crown shakes. You are thrown from side to side until you stop moving. Then it holds still. You move a finger. It shakes you again. Leaves and twigs fall on Yda and Papalymo below. After a while you do not move at all, and the tree holds you quietly, high above the ground. Then the roots move toward Yda and Papalymo."
+        ]
+      },
+      "ja": {
+        "title": "枝に捕まって",
+        "reason": "古いニレはあなたを枝の上に持ち上げ、動くたびに揺さぶった",
+        "background": [
+          "あなたはグリダニアの若い冒険者だ。黒衣森の中央森林に黒い服の不審者が現れるようになり、鳥人イクサルの動きも活発になった。グリダニアの衛兵の隊長ガルフリッドは、あなた一人を不審者がよく見られた場所へ送った。そこには死んだイクサルがいて、聖なる切り株に剣が突き刺さっていた。そして二人の人物がいた。仮面をつけた明るい女イダと、小柄な学者パパリモだ。剣のせいで森が怒った。古いエルムの木が動き出し、襲ってくる。負ければ、三人とも木に押しつぶされる。"
+        ],
+        "defeat": [
+          "ニレの木は枝を鞭のように振り回す。あなたは一本を切るが、別の枝が胸を打つ。地面から根が出てきて、あなたの足を払う。あなたはあおむけに倒れ、枝が頭に当たる。もう立てない。",
+          "枝があなたの上にかがみこんでくる。枝はあなたの腕に、足に、腰に巻きつく。そしてゆっくりとあなたを地面から持ち上げる。高く、もっと高く、木のてっぺんまで。あなたの武器が草の上に落ちる。仮面の女イダが木に向かって叫ぶ。小柄な学者パパリモが、気をつけろとイダに言う。",
+          "ニレの木は、葉の間にあなたを持ち上げたままにする。あなたが腕を一本抜こうとすると、木のてっぺん全体が揺れる。あなたは左右に振り回され、動かなくなるまで揺さぶられる。すると木は止まる。あなたが指を一本動かす。木はまたあなたを揺さぶる。下にいるイダとパパリモの上に、葉や小枝が落ちてくる。しばらくすると、あなたはまったく動かなくなる。木はあなたを地面の高いところで静かにつかんでいる。それから根が、イダとパパリモの方へ動き出す。"
+        ]
+      },
+      "de": {
+        "title": "In den Ästen gefangen",
+        "reason": "Die alte Ulme hob dich in ihre Äste und schüttelte dich bei jeder Bewegung",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania. Im Wald des Tiefen Walds wurde ein Fremder in Schwarz gesehen, und die Vogelwesen namens Ixal sind dreister geworden. Galfrid, ein Offizier der Wache von Gridania, schickt dich allein an den Ort, wo der Fremde am häufigsten gesehen wurde. Dort findest du einen toten Ixal, ein Schwert in einem heiligen Baumstumpf und zwei Leute: Yda, eine fröhliche Frau mit Maske, und Papalymo, einen kleinen Gelehrten. Das Schwert hat den Wald erzürnt. Eine alte Ulme wird lebendig und greift an. Wenn du verlierst, zerquetscht der Baum euch alle drei."
+        ],
+        "defeat": [
+          "Die Ulme schlägt mit ihren Ästen wie mit Peitschen. Du schneidest einen ab, aber ein anderer trifft dich an der Brust. Wurzeln kommen aus dem Boden und bringen dich zu Fall. Du fällst auf den Rücken, und ein Ast trifft deinen Kopf. Du kannst nicht aufstehen.",
+          "Die Äste beugen sich über dich. Sie wickeln sich um deine Arme, deine Beine und deine Hüfte. Langsam heben sie dich vom Boden hoch, immer höher, bis in die Krone des Baumes. Deine Waffe fällt ins Gras. Yda, die Frau mit der Maske, schreit den Baum an. Papalymo, der kleine Gelehrte, ruft ihr zu, sie soll vorsichtig sein.",
+          "Die Ulme hält dich dort oben zwischen den Blättern fest. Wenn du versuchst, einen Arm freizuziehen, wackelt die ganze Krone. Du wirst hin und her geschleudert, bis du dich nicht mehr bewegst. Dann hält der Baum still. Du bewegst einen Finger. Er schüttelt dich wieder. Blätter und Zweige fallen auf Yda und Papalymo hinunter. Nach einer Weile bewegst du dich gar nicht mehr, und der Baum hält dich ruhig, hoch über dem Boden. Dann kriechen die Wurzeln auf Yda und Papalymo zu."
+        ]
+      },
+      "fr": {
+        "title": "Prise dans les branches",
+        "reason": "L’orme vous a soulevée dans ses branches et secouée",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania. Un inconnu en noir a été vu dans la Forêt centrale, et les hommes-oiseaux appelés Ixal sont devenus plus hardis. Galfrid, un officier de la garde de Gridania, vous envoie seule à l'endroit où l'inconnu a été vu le plus souvent. Vous y trouvez un Ixal mort, une épée plantée dans une souche sacrée et deux personnes : Yda, une femme joyeuse qui porte un masque, et Papalymo, un petit savant. L'épée a mis la forêt en colère. Un vieil orme se met à bouger et attaque. Si vous perdez, l'arbre vous écrasera tous les trois."
+        ],
+        "defeat": [
+          "L’orme fouette l’air de ses branches. Vous en coupez une, mais une autre vous frappe en pleine poitrine. Des racines sortent du sol et vous font trébucher. Vous tombez sur le dos et une branche vous frappe à la tête. Vous ne pouvez plus vous lever.",
+          "Les branches se penchent sur vous. Elles s’enroulent autour de vos bras, de vos jambes et de votre taille. Lentement, elles vous soulèvent du sol, de plus en plus haut, jusque dans la cime de l’arbre. Votre arme tombe dans l’herbe. Yda, la femme masquée, crie contre l’arbre. Papalymo, le petit érudit, lui dit de faire attention.",
+          "L’orme vous garde là-haut, au milieu des feuilles. Quand vous essayez de dégager un bras, toute la cime tremble. Vous êtes secouée d’un côté à l’autre jusqu’à ce que vous ne bougiez plus. Alors l’arbre s’arrête. Vous bougez un doigt. Il vous secoue encore. Des feuilles et des brindilles tombent sur Yda et Papalymo en bas. Au bout d’un moment, vous ne bougez plus du tout, et l’arbre vous tient tranquillement, très haut au-dessus du sol. Puis les racines avancent vers Yda et Papalymo."
+        ]
+      },
+      "zh": {
+        "title": "挂在树枝上",
+        "reason": "老榆树把你举到树枝上，你一动就摇你",
+        "background": [
+          "你是格里达尼亚的年轻冒险者。黑衣森林中央林区最近出现了一个穿黑衣的陌生人，鸟人族伊克萨尔也越来越大胆。格里达尼亚卫兵的军官加尔弗里德派你一个人去那个陌生人最常出现的地方。你在那里看到一个死掉的伊克萨尔，一把插在神圣树桩上的剑，还有两个人：戴面具的开朗女人伊达和个子矮小的学者帕帕力莫。那把剑激怒了森林。一棵老榆树活了过来，向你们扑来。你要是输了，你们三个都会被树压死。"
+        ],
+        "defeat": [
+          "榆树像挥鞭子一样挥动树枝。你砍断了一根，另一根打在你胸口。树根从地里钻出来，绊倒了你。你仰面倒下，一根树枝打中了你的头。你站不起来了。",
+          "树枝向你弯下来，缠住你的胳膊、你的腿和你的腰。它们慢慢把你从地上举起来，越举越高，一直举到树冠里。你的武器掉进了草丛。戴面具的女子伊达对着大树大喊。矮小的学者帕帕力莫叫她小心。",
+          "榆树把你举在高处的树叶中间。你想抽出一只胳膊，整个树冠就摇晃起来。你被甩来甩去，直到不再动弹。然后树停了下来。你动了一下手指，它又摇你。树叶和小树枝落在下面的伊达和帕帕力莫身上。过了一会儿，你一点也不动了，大树就把你静静地举在高高的半空中。接着，树根朝伊达和帕帕力莫爬了过去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      35
+    ],
+    "note": "Unknown adventurer; Seasong Grotto, Middle La Noscea; frenzied goobbue and mossback, mysterious conjurer",
+    "text": {
+      "en": {
+        "title": "Chewed Like Grass",
+        "reason": "The goobbue chewed on you and spat you out again and again",
+        "background": [
+          "You are a young adventurer in La Noscea. People are disappearing from their homes all over the region. At a farm in Middle La Noscea, men with blue tattoos on their faces have been watching the fields. The farmer asks you to search a nearby grotto, where the watchers seem to hide. Inside you meet a mysterious woman, a conjurer who is also hunting the kidnappers. Then a huge goobbue, a mossy beast mad with pain, charges out of the dark, and a second one follows it. If you lose, you will lie helpless in the kidnappers' hiding place."
+        ],
+        "defeat": [
+          "The goobbue swings its long arms. You dodge the first blow, but the second one throws you against the rock. The second goobbue stamps the ground, and you fall. One more blow, and you lie on the wet stone.",
+          "The first goobbue bends down. It has a wide mouth full of flat teeth for eating grass and moss. It picks you up in its mouth by your armor and lifts you off the floor. It chews. Its teeth press on your back and your legs, but they cannot bite through your armor. It does not like the taste. It spits you out on the stone.",
+          "Then it picks you up again and chews again. It spits you out again. The second goobbue comes over and does the same. They pass you between them. Each time you land on the stone, you are wetter and covered with green moss and spit. The mysterious conjurer calls to the beasts in a soft voice, but they do not listen. At last the goobbues lose interest. They leave you lying in the dark and walk deeper into the grotto. Soon you hear the kidnappers coming back."
+        ]
+      },
+      "ja": {
+        "title": "草のように噛まれて",
+        "reason": "ゴブリュはあなたを口にくわえ、何度も噛んでは吐き出した",
+        "background": [
+          "あなたはラノシアの若い冒険者だ。この地方のあちこちで、人々が家から消えている。中央ラノシアのある農場では、顔に青い入れ墨をした男たちが畑を見張っていた。農場主はあなたに、見張りたちが隠れているらしい近くの洞窟を調べてほしいと頼んだ。洞窟の中で、あなたは不思議な女に会う。人さらいを追っている幻術士だ。そのとき、苔に覆われた大きなグゥーブーが、痛みで狂って暗闇から突進してくる。もう一頭が後に続く。負ければ、あなたは人さらいの隠れ家で動けなくなる。"
+        ],
+        "defeat": [
+          "ゴブリュが長い腕を振り回す。最初の一撃はよけるが、二発目であなたは岩に叩きつけられる。もう一頭のゴブリュが地面を踏み鳴らし、あなたは倒れる。もう一撃を受け、あなたはぬれた石の上に横たわる。",
+          "一頭目のゴブリュがかがみこむ。その大きな口には、草やコケを食べるための平たい歯が並んでいる。ゴブリュはあなたの鎧をくわえて、床から持ち上げる。そして噛む。歯があなたの背中と足を押しつけるが、鎧は噛み切れない。ゴブリュは味が気に入らない。ゴブリュはあなたを石の上に吐き出す。",
+          "それからまたあなたをくわえ、また噛む。また吐き出す。二頭目のゴブリュもやって来て、同じことをする。二頭はあなたを互いに渡し合う。石の上に落とされるたびに、あなたはよだれと緑のコケでぬれていく。謎の幻術士の女がやさしい声で獣たちに呼びかけるが、獣たちは聞かない。最後にゴブリュたちは飽きてしまう。二頭はあなたを暗がりに放ったまま、洞窟の奥へ歩いていく。やがて、人さらいたちが戻ってくる足音が聞こえる。"
+        ]
+      },
+      "de": {
+        "title": "Wie Gras gekaut",
+        "reason": "Der Goobbue kaute auf dir herum und spuckte dich immer wieder aus",
+        "background": [
+          "Du bist eine junge Abenteurerin in La Noscea. Überall in der Gegend verschwinden Menschen aus ihren Häusern. Auf einem Bauernhof in Zentrales La Noscea haben Männer mit blauen Tätowierungen im Gesicht die Felder beobachtet. Der Bauer bittet dich, eine Grotte in der Nähe zu durchsuchen, in der sich die Männer verstecken. Drinnen triffst du eine geheimnisvolle Frau, eine Druidin, die ebenfalls die Entführer jagt. Dann stürmt ein riesiger Goobbue aus der Dunkelheit, ein mit Moos bedecktes Tier, rasend vor Schmerz. Ein zweiter folgt ihm. Wenn du verlierst, liegst du hilflos im Versteck der Entführer."
+        ],
+        "defeat": [
+          "Der Goobbue schwingt seine langen Arme. Dem ersten Schlag weichst du aus, aber der zweite wirft dich gegen den Felsen. Der zweite Goobbue stampft auf den Boden, und du fällst. Noch ein Schlag, und du liegst auf dem nassen Stein.",
+          "Der erste Goobbue bückt sich. Er hat ein breites Maul voller flacher Zähne, mit denen er Gras und Moos frisst. Er packt dich an der Rüstung mit dem Maul und hebt dich hoch. Er kaut. Seine Zähne drücken auf deinen Rücken und deine Beine, aber durch die Rüstung kommen sie nicht. Der Geschmack gefällt ihm nicht. Er spuckt dich auf den Stein.",
+          "Dann nimmt er dich wieder ins Maul und kaut wieder. Er spuckt dich wieder aus. Der zweite Goobbue kommt dazu und macht das Gleiche. Sie reichen dich zwischen sich hin und her. Jedes Mal, wenn du auf den Stein fällst, bist du nasser und voller grünem Moos und Speichel. Die geheimnisvolle Druidin ruft den Tieren mit sanfter Stimme zu, aber sie hören nicht. Zuletzt haben die Goobbues genug. Sie lassen dich im Dunkeln liegen und gehen tiefer in die Grotte. Bald hörst du die Entführer zurückkommen."
+        ]
+      },
+      "fr": {
+        "title": "Mâchée comme de l’herbe",
+        "reason": "Le goobbue vous a prise dans sa gueule, mâchée et recrachée encore et encore",
+        "background": [
+          "Vous êtes une jeune aventurière en Noscea. Partout dans la région, des gens disparaissent de chez eux. Dans une ferme de Noscea centrale, des hommes au visage couvert de tatouages bleus surveillent les champs. Le fermier vous demande de fouiller une grotte voisine, où ces hommes semblent se cacher. À l'intérieur, vous rencontrez une femme mystérieuse, une élémentaliste qui traque elle aussi les ravisseurs. Puis un énorme goobbue couvert de mousse, fou de douleur, sort de l'ombre en chargeant. Un deuxième le suit. Si vous perdez, vous resterez sans défense dans la cachette des ravisseurs."
+        ],
+        "defeat": [
+          "Le goobbue balance ses longs bras. Vous évitez le premier coup, mais le second vous projette contre le rocher. Le second goobbue frappe le sol de ses pattes et vous tombez. Encore un coup, et vous restez étendue sur la pierre mouillée.",
+          "Le premier goobbue se penche. Il a une large gueule pleine de dents plates pour manger l’herbe et la mousse. Il vous prend dans sa gueule par votre armure et vous soulève du sol. Il mâche. Ses dents pressent votre dos et vos jambes, mais elles ne traversent pas votre armure. Il n’aime pas le goût. Il vous recrache sur la pierre.",
+          "Puis il vous reprend dans sa gueule et mâche encore. Il vous recrache encore. Le second goobbue arrive et fait la même chose. Ils se passent votre corps de l’un à l’autre. Chaque fois que vous retombez sur la pierre, vous êtes plus mouillée et plus couverte de mousse verte et de bave. La mystérieuse élémentaliste appelle les bêtes d’une voix douce, mais elles n’écoutent pas. À la fin, les goobbues se lassent. Ils vous laissent étendue dans le noir et s’enfoncent dans la grotte. Bientôt, vous entendez revenir les ravisseurs."
+        ]
+      },
+      "zh": {
+        "title": "像草一样被嚼",
+        "reason": "古菩猩猩把你叼在嘴里嚼，一次又一次吐出来",
+        "background": [
+          "你是拉诺西亚的年轻冒险者。这一带到处都有人从家里失踪。中拉诺西亚的一个农场里，有几个脸上刺着蓝色纹身的男人一直在盯着田地。农场主请你去搜查附近的一个洞窟，那些人好像就躲在里面。你在洞里遇到一个神秘的女人，她是一个也在追查绑匪的幻术师。这时一只浑身长满青苔的巨大古菩猩猩从黑暗里冲了出来，它痛得发了狂，后面还跟着一只。你要是输了，就会倒在绑匪的藏身处动不了。"
+        ],
+        "defeat": [
+          "古菩猩猩挥动长长的胳膊。你躲过了第一下，第二下把你打到了岩石上。另一头古菩猩猩跺了一下地，你摔倒了。又挨了一下，你躺在湿漉漉的石头上。",
+          "第一头古菩猩猩弯下腰。它的大嘴里全是吃草和青苔用的扁平牙齿。它咬住你的盔甲，把你从地上叼起来，开始嚼。它的牙齿压着你的背和腿，但咬不穿盔甲。它不喜欢这个味道，把你吐在了石头上。",
+          "接着它又把你叼起来，又嚼，又吐出来。第二头古菩猩猩走过来，也这样做。两头野兽把你传来传去。每次掉在石头上，你身上的口水和绿色青苔就多一层。神秘的幻术师女子用温柔的声音呼唤它们，它们不听。最后两头古菩猩猩玩腻了。它们把你丢在黑暗里，往洞穴深处走去。不久，你听见人贩子回来的脚步声。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      15
+    ],
+    "note": "Unknown adventurer; Spirithold, Central Shroud; clay golem raised by a masked man",
+    "text": {
+      "en": {
+        "title": "Inside the Golem",
+        "reason": "The golem took you into its clay body, only your head stuck out",
+        "background": [
+          "You are a young adventurer in Gridania. Spirithold is an old prison in the Central Shroud that a great disaster half destroyed. A priestess went inside with guards to hold a rite there, and something attacked them. Galfrid, an officer of the guard, sends you in. You lead the wounded out one by one. In the last cell a masked man in black is waiting. He raises his hands, and a heap of stone stands up as a golem. If you lose, the priestess still trapped below will not be saved."
+        ],
+        "defeat": [
+          "The golem is slow, but every blow is heavy. You hit it again and again, and the clay closes over each cut. Its fist catches you in the stomach. You fall against the wall of the cell and slide down. You cannot lift your weapon.",
+          "The masked man in black looks down at you. “The golem needs something to hold it together,” he says. “You will do.” He raises a hand. The golem kneels beside you. Its chest opens like soft mud. Its arms push you inside. The wet clay closes over your legs, your arms and your body. Only your head stays outside, sticking out of its chest.",
+          "The golem stands up with you in it. It walks around the cell. You feel every step through the clay. The masked man tells it to bow, and it bows, and your face goes down to the floor and up again. He tells it to sit, and it sits. You try to move your arms, but the clay is hard now. The masked man looks at you once more and says, “Not much light in this one.” Then he walks into the dark, and the golem follows him with you inside. The priestess below stays trapped."
+        ]
+      },
+      "ja": {
+        "title": "ゴーレムの中",
+        "reason": "仮面の男はゴーレムにあなたを泥の体に取り込ませ、頭だけを外に出した",
+        "background": [
+          "あなたはグリダニアの若い冒険者だ。黒衣森の中央森林にある古い監獄は、大きな災害で半分壊れている。巫女が衛兵を連れて中に入り、儀式を行っていたが、何かに襲われた。衛兵の隊長ガルフリッドは、あなたを中へ送った。あなたはけが人を一人ずつ外へ連れ出した。最後の牢で、黒い服に仮面の男が待っていた。男が両手を上げると、石の山が立ち上がってゴーレムになる。負ければ、まだ下に閉じこめられている巫女は助からない。"
+        ],
+        "defeat": [
+          "ゴーレムの動きは遅いが、一撃一撃が重い。あなたは何度も斬りつけるが、そのたびに泥が傷をふさいでしまう。ゴーレムのこぶしがあなたの腹に当たる。あなたは牢の壁にぶつかり、ずり落ちる。もう武器を持ち上げられない。",
+          "黒衣の仮面の男があなたを見下ろす。「ゴーレムには、体をつなぎとめるものが要る。おまえで足りるだろう」。男が手を上げる。ゴーレムがあなたの横にひざをつく。その胸が、やわらかい泥のように開く。ゴーレムの腕があなたを中へ押しこむ。ぬれた泥があなたの足を、腕を、体を包む。頭だけが外に残り、ゴーレムの胸から突き出ている。",
+          "ゴーレムはあなたを中に入れたまま立ち上がる。そして牢の中を歩き回る。一歩ごとの揺れが、泥を通してあなたに伝わる。仮面の男がおじぎをしろと命じると、ゴーレムはおじぎをする。あなたの顔は床まで下がり、また上がる。座れと命じると、ゴーレムは座る。あなたは腕を動かそうとするが、泥はもう固くなっている。仮面の男はもう一度あなたを見て言う。「この者の光は大したことがない」。それから男は暗がりへ歩いていき、ゴーレムはあなたを中に入れたままその後をついていく。下の階の巫女は閉じこめられたままになる。"
+        ]
+      },
+      "de": {
+        "title": "Im Golem",
+        "reason": "Der Golem nahm dich in seinen Lehmkörper, nur der Kopf ragte heraus",
+        "background": [
+          "Du bist eine junge Abenteurerin in Gridania. Im Tiefen Wald steht ein altes Gefängnis, das eine große Katastrophe halb zerstört hat. Eine Priesterin ist mit Wachen hineingegangen, um dort ein Ritual abzuhalten, und etwas hat sie angegriffen. Galfrid, ein Offizier der Wache, schickt dich hinein. Du bringst die Verwundeten einen nach dem anderen hinaus. In der letzten Zelle wartet ein Mann in Schwarz mit einer Maske. Er hebt die Hände, und ein Haufen Steine steht als Golem auf. Wenn du verlierst, wird die Priesterin unten nicht gerettet."
+        ],
+        "defeat": [
+          "Der Golem ist langsam, aber jeder Schlag ist schwer. Du triffst ihn wieder und wieder, und der Lehm schließt jeden Schnitt. Seine Faust trifft dich in den Magen. Du fällst gegen die Wand der Zelle und rutschst hinunter. Du kannst deine Waffe nicht mehr heben.",
+          "Der Maskierte in Schwarz sieht auf dich herab. „Der Golem braucht etwas, das ihn zusammenhält“, sagt er. „Du wirst genügen.“ Er hebt die Hand. Der Golem kniet sich neben dich. Seine Brust öffnet sich wie weicher Schlamm. Seine Arme schieben dich hinein. Der nasse Lehm schließt sich um deine Beine, deine Arme und deinen Körper. Nur dein Kopf bleibt draußen und ragt aus seiner Brust.",
+          "Der Golem steht mit dir auf. Er geht in der Zelle umher. Du spürst jeden Schritt durch den Lehm. Der Maskierte befiehlt ihm, sich zu verbeugen, und er verbeugt sich. Dein Gesicht geht bis zum Boden hinunter und wieder hoch. Er befiehlt ihm, sich zu setzen, und er setzt sich. Du versuchst, die Arme zu bewegen, aber der Lehm ist jetzt hart. Der Maskierte sieht dich noch einmal an und sagt: „Nicht viel Licht in dieser.“ Dann geht er ins Dunkel, und der Golem folgt ihm mit dir darin. Die Priesterin unten bleibt eingeschlossen."
+        ]
+      },
+      "fr": {
+        "title": "Dans le golem",
+        "reason": "Le golem vous a prise dans son corps d’argile, la tête dehors",
+        "background": [
+          "Vous êtes une jeune aventurière à Gridania. Dans la Forêt centrale se trouve une vieille prison à moitié détruite par une grande catastrophe. Une prêtresse y est entrée avec des gardes pour y faire un rite, et quelque chose les a attaqués. Galfrid, un officier de la garde, vous envoie à l'intérieur. Vous faites sortir les blessés un par un. Dans la dernière cellule, un homme en noir et masqué vous attend. Il lève les mains, et un tas de pierres se dresse en golem. Si vous perdez, la prêtresse encore coincée en bas ne sera pas sauvée."
+        ],
+        "defeat": [
+          "Le golem est lent, mais chaque coup est lourd. Vous le frappez encore et encore, et l’argile referme chaque entaille. Son poing vous atteint au ventre. Vous tombez contre le mur de la cellule et glissez à terre. Vous ne pouvez plus lever votre arme.",
+          "L’homme masqué en noir vous regarde. « Le golem a besoin de quelque chose pour tenir ensemble, dit-il. Tu feras l’affaire. » Il lève la main. Le golem s’agenouille près de vous. Sa poitrine s’ouvre comme de la boue molle. Ses bras vous poussent à l’intérieur. L’argile mouillée se referme sur vos jambes, vos bras et votre corps. Seule votre tête reste dehors et sort de sa poitrine.",
+          "Le golem se relève avec vous dedans. Il marche dans la cellule. Vous sentez chaque pas à travers l’argile. L’homme masqué lui ordonne de saluer, et il salue. Votre visage descend jusqu’au sol et remonte. Il lui ordonne de s’asseoir, et il s’assoit. Vous essayez de bouger les bras, mais l’argile est dure maintenant. L’homme masqué vous regarde encore une fois et dit : « Pas beaucoup de lumière dans celle-ci. » Puis il s’en va dans le noir, et le golem le suit avec vous dedans. La prêtresse reste enfermée en bas."
+        ]
+      },
+      "zh": {
+        "title": "泥人的身体里",
+        "reason": "蒙面人让泥人把你收进泥做的身体，只露出一个头",
+        "background": [
+          "你是格里达尼亚的年轻冒险者。黑衣森林中央林区有一座旧监狱，在一场大灾难中塌了一半。一位女祭司带着卫兵进去举行仪式，结果被什么东西袭击了。卫兵军官加尔弗里德派你进去。你把伤员一个一个带了出去。最后一间牢房里，一个戴面具的黑衣人在等你。他举起双手，一堆石头站了起来，变成了巨像。你要是输了，还困在下面的女祭司就救不出来了。"
+        ],
+        "defeat": [
+          "泥人动作很慢，但每一下都很重。你一次又一次砍它，泥土每次都把伤口合上。它的拳头打中了你的肚子。你撞到牢房的墙上，滑坐下去，举不起武器了。",
+          "穿黑衣的蒙面人低头看着你。“泥人需要一样东西把身体粘在一起，”他说，“你正好。”他抬起手。泥人跪在你身边，胸口像软泥一样张开。它用胳膊把你推进去。湿泥裹住了你的腿、你的胳膊和你的身体。只有你的头留在外面，从泥人的胸口伸出来。",
+          "泥人带着你站了起来，在牢房里走来走去。每走一步，你都隔着泥土感觉得到。蒙面人叫它鞠躬，它就鞠躬，你的脸一直低到地面，再抬起来。他叫它坐下，它就坐下。你想动一动胳膊，可是泥已经变硬了。蒙面人又看了你一眼，说：“这个人身上的光没有多少。”然后他走进黑暗里，泥人带着你跟在他后面。下面的巫女仍然被困在那里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      18
+    ],
+    "note": "Unknown adventurer; ruins of Sil'dih, Central Thanalan; clay golem, Brass Blades betray Wystan",
+    "text": {
+      "en": {
+        "title": "Shaken for Silver",
+        "reason": "The Brass Blades had the golem hold you upside down and shake you for coins",
+        "background": [
+          "You are a young adventurer in Ul'dah. Wystan, a young man from a poor village outside the city, wants to change the laws that keep his people poor. He thinks he has found a vein of silver under some ruins in Central Thanalan. He hired guards from the Brass Blades, a paid city guard. At the ruins the guards draw their swords on him. Then a masked man appears and raises a stone golem with a chant. If you lose, Wystan will be killed or taken."
+        ],
+        "defeat": [
+          "The golem swings at Wystan, and you push him out of the way. Its fist hits you instead. While you are down, a Brass Blade guard kicks your weapon away. The golem picks you up by one ankle and drops you on the stones.",
+          "The guards gather round. One of them says: “An adventurer always carries something. Let us see.” The masked man nods to the golem. The golem lifts you again by both ankles and holds you upside down. Your head hangs a hand above the ground. The guards laugh. “Shake her,” they say.",
+          "The golem shakes you. Your purse falls out and the coins roll in the dust. The guards pick them up. The golem shakes you again. Your knife falls out, then your water skin, then a letter from home. The guards open everything. “Is that all?” one of them says. “Shake harder.” The golem shakes you until nothing more falls. The guards count the coins and complain that it is not even a day's pay. Then the golem drops you on your head. The guards turn to Wystan, who is trying to crawl away."
+        ]
+      },
+      "ja": {
+        "title": "逆さにして振る",
+        "reason": "銀冑団の衛兵はゴーレムにあなたを逆さに持たせ、金を振り落とさせた",
+        "background": [
+          "あなたはウルダハの若い冒険者だ。街の外の貧しい村出身の青年ウィスタンは、村の人々を貧しいままにしている法律を変えたいと思っている。彼は中央ザナラーンの遺跡の下に銀の鉱脈を見つけたと信じている。護衛に、金で雇える街の衛兵隊、銅刃団を雇った。ところが遺跡に着くと、銅刃団の衛兵たちが彼に剣を向けた。そこへ仮面の男が現れ、呪文を唱えて石のゴーレムを立ち上がらせる。負ければ、ウィスタンは殺されるか連れ去られる。"
+        ],
+        "defeat": [
+          "ゴーレムがワイスタンに殴りかかり、あなたは彼を突き飛ばしてかばう。こぶしはあなたに当たる。あなたが倒れている間に、銀冑団の衛兵があなたの武器を蹴り飛ばす。ゴーレムはあなたの片足をつかんで持ち上げ、石の上に落とす。",
+          "衛兵たちが周りに集まってくる。一人が言う。「冒険者ってのは、いつも何か持っているもんだ。見てみようぜ」。仮面の男がゴーレムにうなずく。ゴーレムはあなたの両足首をつかんでまた持ち上げ、逆さにぶら下げる。あなたの頭は地面のすぐ上で揺れている。衛兵たちが笑う。「振ってみろ」と彼らは言う。",
+          "ゴーレムがあなたを振る。財布が落ち、硬貨が砂ぼこりの中を転がる。衛兵たちがそれを拾う。ゴーレムがまたあなたを振る。ナイフが落ち、水袋が落ち、故郷からの手紙が落ちる。衛兵たちは全部開けて中を見る。「これだけか？」と一人が言う。「もっと強く振れ」。ゴーレムは、もう何も落ちてこなくなるまであなたを振り続ける。衛兵たちは硬貨を数え、一日分の給金にもならないと文句を言う。それからゴーレムはあなたを頭から落とす。衛兵たちは、這って逃げようとしているワイスタンの方を向く。"
+        ]
+      },
+      "de": {
+        "title": "Nach Silber geschüttelt",
+        "reason": "Der Golem hielt dich kopfüber und schüttelte Münzen aus dir",
+        "background": [
+          "Du bist eine junge Abenteurerin in Ul'dah. Wystan, ein junger Mann aus einem armen Dorf vor der Stadt, will die Gesetze ändern, die seine Leute arm halten. Er glaubt, unter alten Ruinen im Zentralen Thanalan eine Silberader gefunden zu haben. Er hat Wachen der Messingklingen angeheuert, einer bezahlten Stadtwache. Bei den Ruinen ziehen die Wachen ihre Schwerter gegen ihn. Dann erscheint ein maskierter Mann und lässt mit einem Gesang einen Golem aus Stein aufstehen. Wenn du verlierst, wird Wystan getötet oder verschleppt."
+        ],
+        "defeat": [
+          "Der Golem schlägt nach Wystan, und du stößt ihn zur Seite. Die Faust trifft stattdessen dich. Während du am Boden liegst, tritt ein Wächter der Messingklingen deine Waffe weg. Der Golem packt dich an einem Knöchel, hebt dich hoch und lässt dich auf die Steine fallen.",
+          "Die Wächter stellen sich um dich herum. Einer sagt: „Eine Abenteurerin hat immer etwas dabei. Mal sehen.“ Der Maskierte nickt dem Golem zu. Der Golem hebt dich an beiden Knöcheln hoch und hält dich kopfüber. Dein Kopf hängt eine Handbreit über dem Boden. Die Wächter lachen. „Schüttel sie“, sagen sie.",
+          "Der Golem schüttelt dich. Dein Geldbeutel fällt heraus, und die Münzen rollen in den Staub. Die Wächter sammeln sie auf. Der Golem schüttelt dich wieder. Dein Messer fällt heraus, dann dein Wasserschlauch, dann ein Brief von zu Hause. Die Wächter machen alles auf. „Ist das alles?“, fragt einer. „Fester schütteln.“ Der Golem schüttelt dich, bis nichts mehr herausfällt. Die Wächter zählen die Münzen und beschweren sich, dass es nicht einmal ein Tageslohn ist. Dann lässt der Golem dich auf den Kopf fallen. Die Wächter drehen sich zu Wystan um, der davonzukriechen versucht."
+        ]
+      },
+      "fr": {
+        "title": "Secouée pour l’argent",
+        "reason": "Le golem vous a tenue la tête en bas pour vous vider de vos pièces",
+        "background": [
+          "Vous êtes une jeune aventurière à Ul'dah. Wystan, un jeune homme d'un village pauvre en dehors de la ville, veut changer les lois qui gardent les siens dans la misère. Il croit avoir trouvé un filon d'argent sous des ruines du Thanalan central. Il a engagé des gardes des Lames de cuivre, une garde de la ville qu'on paie. Aux ruines, les gardes tirent l'épée contre lui. Puis un homme masqué apparaît et, avec un chant, fait se lever un golem de pierre. Si vous perdez, Wystan sera tué ou emmené."
+        ],
+        "defeat": [
+          "Le golem frappe Wystan, et vous le poussez de côté. Le poing vous atteint à sa place. Pendant que vous êtes à terre, un garde des Lames d’airain écarte votre arme d’un coup de pied. Le golem vous saisit par une cheville, vous soulève et vous laisse tomber sur les pierres.",
+          "Les gardes se rassemblent autour de vous. L’un d’eux dit : « Une aventurière a toujours quelque chose sur elle. Voyons voir. » L’homme masqué fait un signe au golem. Le golem vous soulève par les deux chevilles et vous tient la tête en bas. Votre tête pend à une main du sol. Les gardes rient. « Secoue-la », disent-ils.",
+          "Le golem vous secoue. Votre bourse tombe et les pièces roulent dans la poussière. Les gardes les ramassent. Le golem vous secoue encore. Votre couteau tombe, puis votre gourde, puis une lettre de chez vous. Les gardes ouvrent tout. « C’est tout ? demande l’un d’eux. Secoue plus fort. » Le golem vous secoue jusqu’à ce que plus rien ne tombe. Les gardes comptent les pièces et se plaignent que ce n’est même pas une journée de solde. Puis le golem vous lâche sur la tête. Les gardes se tournent vers Wystan, qui essaie de s’éloigner en rampant."
+        ]
+      },
+      "zh": {
+        "title": "倒过来抖钱",
+        "reason": "黄铜刃团的卫兵让泥人把你倒提起来抖钱",
+        "background": [
+          "你是乌尔达哈的年轻冒险者。维斯坦是城外一个穷村子出身的年轻人，他想改掉让村里人一直受穷的法律。他认为自己在中萨纳兰一处遗迹下面找到了银矿脉。他雇了铜刃团当护卫，那是一支拿钱办事的城市卫队。到了遗迹，卫兵们却拔剑对准了他。接着一个戴面具的人出现了，他念起咒语，让一个石头巨像站了起来。你要是输了，维斯坦会被杀死或者被带走。"
+        ],
+        "defeat": [
+          "泥人一拳打向维斯坦，你把他推开了。拳头打在了你身上。你倒在地上的时候，一个黄铜刃团的卫兵一脚把你的武器踢开。泥人抓住你的一只脚踝，把你提起来，又摔在石头上。",
+          "卫兵们围了过来。其中一个说：“冒险者身上总会带点东西。我们来看看。”蒙面人向泥人点了点头。泥人抓住你的两只脚踝，又把你提起来，倒挂着。你的头离地面只有一手高。卫兵们笑了。“抖一抖她，”他们说。",
+          "泥人抖你。你的钱袋掉了出来，硬币滚进了尘土里。卫兵们把硬币捡起来。泥人又抖你。你的小刀掉了出来，接着是水袋，然后是一封家信。卫兵们把东西全都打开看。“就这些？”一个人说，“用力抖。”泥人一直抖到再也没有东西掉出来。卫兵们数了数硬币，抱怨说连一天的工钱都不够。然后泥人松手，你头朝下摔在地上。卫兵们转身走向正想爬走的维斯坦。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      29
+    ],
+    "note": "Unknown adventurer; canyon in Middle La Noscea; clay golem, Serpent Reavers, Sevrin",
+    "text": {
+      "en": {
+        "title": "The Serpent Mark",
+        "reason": "The pirates painted the blue Serpent marks on your face",
+        "background": [
+          "You are a young adventurer in La Noscea. Sevrin, a former pirate who works on a farm, was told by his old crew, the Serpent Reavers, to bring them new captives. He led his drinking friends into a trap in a canyon of Middle La Noscea. At the last moment he refused to hand them over. Now the pirates hold him with a broken leg, and his friends are fighting for him. You are the only one who came after them. A masked man appears and makes a stone golem out of the canyon wall. If you lose, Sevrin and his friends will be taken."
+        ],
+        "defeat": [
+          "The golem pulls stones from the canyon wall and throws them. You dodge two. The third hits your shoulder and knocks you down. A pirate puts his boot on your weapon. You try to stand, and the golem's hand pushes you back into the dirt.",
+          "The pirates come over and look at you. Their leader has blue lines tattooed on his face, like the others. “The one who came to save them,” he says. “Now she is ours too.” He takes out a small pot of blue paint, the kind they use to mark new captives before the real tattoo. Two pirates hold your head still.",
+          "The leader dips his finger in the paint. He draws a blue line across your forehead. Then one down each cheek. Then a curl on your chin, the sign of the serpent. The pirates crowd round and tell him where to add more. One paints your hands blue as well. When he is done, they hold up a piece of polished metal so you can see your face. “Now you look like a proper captive,” the leader says. They leave you sitting against the rock with the paint drying. Then they tie up Sevrin and his friends."
+        ]
+      },
+      "ja": {
+        "title": "蛇の印",
+        "reason": "海賊たちは捕虜にするように、あなたの顔に青い蛇の印を描いた",
+        "background": [
+          "あなたはラノシアの若い冒険者だ。農場で働く元海賊のセヴリンは、昔の仲間である海賊団「海蛇の舌」から、新しい捕虜を連れてくるよう命じられた。彼は飲み仲間たちを中央ラノシアの谷の罠へ連れて行った。だが最後の最後に、仲間を渡すのを断った。今、海賊たちは足を折られたセヴリンを捕まえていて、飲み仲間たちが彼を助けようと戦っている。後を追ってきたのはあなた一人だ。そこへ仮面の男が現れ、谷の岩壁から石のゴーレムを作り出す。負ければ、セヴリンと仲間たちは連れ去られる。"
+        ],
+        "defeat": [
+          "ゴーレムは谷の壁から石をはがして投げてくる。あなたは二つをよける。三つ目が肩に当たり、あなたは倒れる。海賊の一人があなたの武器をブーツで踏む。あなたは立とうとするが、ゴーレムの手があなたを土の上に押し戻す。",
+          "海賊たちが来てあなたを見る。首領の顔にも、ほかの者たちと同じように青い線の刺青がある。「助けに来たのはこいつか」と首領は言う。「これでこいつも俺たちのものだ」。首領は青い絵の具の小さな壺を取り出す。本物の刺青を入れる前に、新しい捕虜に印をつけるための絵の具だ。二人の海賊があなたの頭を押さえる。",
+          "首領が指を絵の具にひたす。首領はあなたの額に青い線を一本引く。次に左右のほおに一本ずつ。それからあごに、蛇の印である渦を描く。海賊たちが周りに集まり、どこにもっと描けと口々に言う。一人はあなたの手まで青く塗る。描き終わると、海賊たちは磨いた金属の板をかかげて、あなたに自分の顔を見せる。「これで立派な捕虜の顔だ」と首領は言う。海賊たちは、絵の具が乾いていくあなたを岩にもたれさせたままにする。それからセヴリンとその仲間たちを縛り上げる。"
+        ]
+      },
+      "de": {
+        "title": "Das Schlangenzeichen",
+        "reason": "Die Piraten malten dir blaue Schlangenzeichen ins Gesicht",
+        "background": [
+          "Du bist eine junge Abenteurerin in La Noscea. Sevrin, ein früherer Pirat, der auf einem Bauernhof arbeitet, sollte seiner alten Mannschaft neue Gefangene bringen. Er hat seine Trinkfreunde in eine Falle in einer Schlucht im Zentralen La Noscea geführt. Im letzten Moment hat er sich geweigert, sie auszuliefern. Jetzt halten die Piraten ihn mit gebrochenem Bein fest, und seine Freunde kämpfen um ihn. Du bist die Einzige, die ihnen gefolgt ist. Ein maskierter Mann erscheint und macht aus der Felswand einen Golem aus Stein. Wenn du verlierst, werden Sevrin und seine Freunde verschleppt."
+        ],
+        "defeat": [
+          "Der Golem reißt Steine aus der Schluchtwand und wirft sie. Zwei weichst du aus. Der dritte trifft deine Schulter und wirft dich um. Ein Pirat stellt seinen Stiefel auf deine Waffe. Du versuchst aufzustehen, und die Hand des Golems drückt dich zurück in den Dreck.",
+          "Die Piraten kommen und sehen dich an. Ihr Anführer hat blaue Linien ins Gesicht tätowiert, wie die anderen. „Die, die sie retten wollte“, sagt er. „Jetzt gehört sie auch uns.“ Er holt einen kleinen Topf mit blauer Farbe heraus. Damit zeichnen sie neue Gefangene, bevor sie die echte Tätowierung bekommen. Zwei Piraten halten deinen Kopf fest.",
+          "Der Anführer taucht den Finger in die Farbe. Er zieht eine blaue Linie über deine Stirn. Dann eine auf jede Wange. Dann einen Kringel auf dein Kinn, das Zeichen der Schlange. Die Piraten drängen sich heran und sagen ihm, wo noch mehr hin soll. Einer malt dir auch die Hände blau an. Als er fertig ist, halten sie ein Stück blankes Metall hoch, damit du dein Gesicht siehst. „Jetzt siehst du aus wie eine richtige Gefangene“, sagt der Anführer. Sie lassen dich mit trocknender Farbe am Felsen sitzen. Dann fesseln sie Sevrin und seine Freunde."
+        ]
+      },
+      "fr": {
+        "title": "La marque du serpent",
+        "reason": "Les pirates vous ont peint au visage les marques bleues",
+        "background": [
+          "Vous êtes une jeune aventurière en Noscea. Sevrin, un ancien pirate qui travaille dans une ferme, a reçu l'ordre de son ancien équipage de lui amener de nouveaux captifs. Il a conduit ses compagnons de beuverie dans un piège, dans un canyon de Noscea centrale. Au dernier moment, il a refusé de les livrer. Maintenant les pirates le tiennent, une jambe cassée, et ses amis se battent pour lui. Vous êtes la seule à les avoir suivis. Un homme masqué apparaît et tire un golem de pierre de la paroi du canyon. Si vous perdez, Sevrin et ses amis seront emmenés."
+        ],
+        "defeat": [
+          "Le golem arrache des pierres à la paroi du canyon et les lance. Vous en évitez deux. La troisième vous frappe à l’épaule et vous renverse. Un pirate pose sa botte sur votre arme. Vous essayez de vous lever, et la main du golem vous repousse dans la poussière.",
+          "Les pirates s’approchent et vous regardent. Leur chef a des lignes bleues tatouées sur le visage, comme les autres. « Celle qui venait les sauver, dit-il. Maintenant, elle est à nous aussi. » Il sort un petit pot de peinture bleue. Ils s’en servent pour marquer les nouveaux captifs avant le vrai tatouage. Deux pirates vous tiennent la tête.",
+          "Le chef trempe son doigt dans la peinture. Il trace une ligne bleue sur votre front. Puis une sur chaque joue. Puis une spirale sur votre menton, le signe du serpent. Les pirates se pressent autour et lui disent où en ajouter. L’un d’eux vous peint aussi les mains en bleu. Quand il a fini, ils lèvent un morceau de métal poli pour que vous voyiez votre visage. « Maintenant, tu as l’air d’une vraie captive », dit le chef. Ils vous laissent assise contre le rocher pendant que la peinture sèche. Puis ils attachent Sevrin et ses amis."
+        ]
+      },
+      "zh": {
+        "title": "海蛇的记号",
+        "reason": "海盗们像对待俘虏一样，在你脸上画上蓝色的海蛇记号",
+        "background": [
+          "你是拉诺西亚的年轻冒险者。塞文利安以前是海盗，现在在农场干活。他从前的海盗团命令他送一批新俘虏过去。他把一起喝酒的朋友们带进了中拉诺西亚一处峡谷里的陷阱。但在最后一刻，他不肯交出他们。现在海盗打断了他的腿，把他抓住了，他的朋友们正在拼命救他。追过来的只有你一个人。这时一个戴面具的人出现了，他用峡谷的岩壁造出了一个石头巨像。你要是输了，塞文利安和他的朋友们都会被抓走。"
+        ],
+        "defeat": [
+          "泥人从峡谷的石壁上扒下石头扔过来。你躲开了两块，第三块打中你的肩膀，把你打倒了。一个海盗用靴子踩住你的武器。你想站起来，泥人的手又把你按回了土里。",
+          "海盗们走过来看着你。他们的头目脸上也刺着蓝色的线条，和其他人一样。“就是她来救人的，”他说，“现在她也是我们的了。”他拿出一小罐蓝色颜料。真正刺青之前，他们就用这种颜料给新抓的俘虏做记号。两个海盗按住了你的头。",
+          "头目把手指伸进颜料里。他在你的额头上画了一道蓝线，又在两边脸颊上各画一道，然后在你的下巴上画了一个卷曲的花纹，那是海蛇的记号。海盗们围上来，七嘴八舌地叫他再往哪里画。有一个人把你的手也涂成了蓝色。画完以后，他们举起一块磨亮的铁片，让你看自己的脸。“这下才像个真正的俘虏，”头目说。他们让你靠着岩石坐着，等颜料慢慢变干。然后他们把塞弗林和他的朋友们绑了起来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      14
+    ],
+    "note": "Unknown adventurer; road in Central Shroud; Janremi Blackheart and hedge knights, Kuplu Kopo the moogle",
+    "text": {
+      "en": {
+        "title": "Sitting on the Egg",
+        "reason": "Janremi made you sit on the stolen egg and called you his hen",
+        "background": [
+          "You are a young adventurer near Gridania. A chocobo breeder's most valuable egg has been stolen. You catch up with the thief, Janremi Blackheart, on a road in the Central Shroud. But a moogle, a small furry creature called Kuplu Kopo, took the egg from him first and is holding it tight. Janremi orders his two hired knights to kill the moogle and you. If you lose, the egg is gone and the moogle will be hurt."
+        ],
+        "defeat": [
+          "The two hired knights come at you from both sides. You hold off one, but the other hits you on the back of the head with the flat of his sword. You fall on the road. A kick in the ribs, and you stay down.",
+          "Kuplu Kopo, the moogle, cries out. The knights take the egg away from it. Janremi Blackheart laughs. “The breeder wants her egg kept warm,” he says. “Let us help her.” He has the knights roll you onto your stomach. Then he pushes the big chocobo egg under you, against your belly, and tells them to tuck your arms around it.",
+          "“Cluck,” Janremi says. “Go on, little hen. Cluck.” You say nothing. He sits on a stone and waits. When you try to move off the egg, a knight pushes you back down with his boot. “Careful,” Janremi says. “If it breaks, you pay for it.” The knights cluck at you and flap their arms like wings. Janremi calls you his hen every time he speaks to you. After a while he gets bored. He takes the egg out from under you, puts it in his sack and walks away with the knights. The moogle cries in the bushes."
+        ]
+      },
+      "ja": {
+        "title": "卵を抱いて",
+        "reason": "ジャンレミは盗んだチョコボの卵をあなたに抱かせ、めんどりと呼んだ",
+        "background": [
+          "あなたはグリダニア近くの若い冒険者だ。チョコボ牧場の一番大事な卵が盗まれた。あなたは黒衣森の中央森林の道で、泥棒の怨毒のジャンレミに追いついた。だが、モーグリという小さな毛むくじゃらの生き物、クプル・コポが先に卵を奪い取り、しっかり抱えている。ジャンレミは雇った騎士二人に、モーグリとあなたを殺せと命じる。負ければ、卵は失われ、モーグリはひどい目にあう。"
+        ],
+        "defeat": [
+          "雇われ騎士二人が両側から攻めてくる。一人は防ぐが、もう一人が剣の腹であなたの後頭部を打つ。あなたは道に倒れる。脇腹を蹴られ、あなたは起き上がれなくなる。",
+          "モーグリのクプル・コポが叫ぶ。騎士たちはモーグリから卵を取り上げる。ジャンレミ・ブラックハートが笑う。「ブリーダーは卵を温めてほしいそうだ。手伝ってやろうじゃないか」。ジャンレミは騎士たちにあなたをうつぶせに転がさせる。それから大きなチョコボの卵をあなたの体の下に、腹に当てて押しこみ、あなたの両腕を卵に回させる。",
+          "「鳴いてみろ」とジャンレミが言う。「ほら、めんどり。コッコと鳴け」。あなたは黙っている。ジャンレミは石に腰かけて待つ。あなたが卵から体をずらそうとすると、騎士がブーツであなたを押し戻す。「気をつけろよ」とジャンレミは言う。「割ったら弁償だからな」。騎士たちはあなたに向かってコッコと鳴き、腕を羽のようにばたつかせる。ジャンレミはあなたに話しかけるたびに、めんどりと呼ぶ。しばらくすると、ジャンレミは飽きる。彼はあなたの下から卵を取り出して袋に入れ、騎士たちと立ち去る。モーグリは茂みの中で泣いている。"
+        ]
+      },
+      "de": {
+        "title": "Auf dem Ei",
+        "reason": "Janremi ließ dich auf dem Ei liegen und nannte dich seine Henne",
+        "background": [
+          "Du bist eine junge Abenteurerin in der Nähe von Gridania. Einem Chocobo-Züchter wurde sein wertvollstes Ei gestohlen. Auf einem Weg im Tiefen Wald holst du den Dieb ein, Dunkelseele Janremi. Aber ein Mogry, ein kleines pelziges Wesen namens Kuplu Kopo, hat ihm das Ei zuerst abgenommen und hält es fest. Janremi befiehlt seinen zwei angeheuerten Rittern, den Mogry und dich zu töten. Wenn du verlierst, ist das Ei verloren und dem Mogry geschieht etwas."
+        ],
+        "defeat": [
+          "Die beiden angeheuerten Ritter greifen dich von zwei Seiten an. Den einen hältst du ab, aber der andere schlägt dir mit der flachen Klinge auf den Hinterkopf. Du fällst auf die Straße. Ein Tritt in die Rippen, und du bleibst liegen.",
+          "Kuplu Kopo, der Mogry, schreit auf. Die Ritter nehmen ihm das Ei weg. Janremi Blackheart lacht. „Die Züchterin will ihr Ei warm halten“, sagt er. „Helfen wir ihr.“ Er lässt die Ritter dich auf den Bauch drehen. Dann schiebt er das große Chocobo-Ei unter dich, gegen deinen Bauch, und lässt sie deine Arme darum legen.",
+          "„Gack“, sagt Janremi. „Los, kleine Henne. Gack.“ Du sagst nichts. Er setzt sich auf einen Stein und wartet. Wenn du versuchst, vom Ei herunterzurutschen, drückt dich ein Ritter mit dem Stiefel zurück. „Vorsicht“, sagt Janremi. „Wenn es zerbricht, zahlst du.“ Die Ritter gackern dich an und flattern mit den Armen wie mit Flügeln. Janremi nennt dich seine Henne, jedes Mal, wenn er mit dir spricht. Nach einer Weile wird ihm langweilig. Er nimmt das Ei unter dir heraus, steckt es in seinen Sack und geht mit den Rittern davon. Der Mogry weint im Gebüsch."
+        ]
+      },
+      "fr": {
+        "title": "Couver l’œuf",
+        "reason": "Janremi vous a fait couver l’œuf de chocobo volé et vous a appelée sa poule",
+        "background": [
+          "Vous êtes une jeune aventurière près de Gridania. L'œuf le plus précieux d'un éleveur de chocobos a été volé. Sur un chemin de la Forêt centrale, vous rattrapez le voleur, Janremi rancœur-noire. Mais un mog, une petite créature à fourrure appelée Kuplu Kopo, lui a pris l'œuf le premier et le serre contre lui. Janremi ordonne à ses deux chevaliers à gages de tuer le mog et vous. Si vous perdez, l'œuf sera perdu et le mog sera blessé."
+        ],
+        "defeat": [
+          "Les deux chevaliers engagés vous attaquent des deux côtés. Vous en tenez un à distance, mais l’autre vous frappe derrière la tête avec le plat de son épée. Vous tombez sur la route. Un coup de pied dans les côtes, et vous restez à terre.",
+          "Kuplu Kopo, le mog, pousse un cri. Les chevaliers lui prennent l’œuf. Janremi Blackheart rit. « L’éleveuse veut que son œuf reste au chaud, dit-il. Aidons-la. » Il fait rouler par les chevaliers votre corps sur le ventre. Puis il pousse le gros œuf de chocobo sous vous, contre votre ventre, et leur fait refermer vos bras autour.",
+          "« Cot-cot, dit Janremi. Allez, petite poule. Cot-cot. » Vous ne dites rien. Il s’assoit sur une pierre et attend. Quand vous essayez de glisser de l’œuf, un chevalier vous remet en place avec sa botte. « Attention, dit Janremi. S’il casse, tu le paies. » Les chevaliers font cot-cot devant vous et battent des bras comme des ailes. Janremi vous appelle sa poule chaque fois qu’il vous parle. Au bout d’un moment, il s’ennuie. Il retire l’œuf de sous vous, le met dans son sac et s’en va avec les chevaliers. Le mog pleure dans les buissons."
+        ]
+      },
+      "zh": {
+        "title": "抱蛋",
+        "reason": "詹雷米让你像母鸡一样趴在偷来的陆行鸟蛋上，叫你母鸡",
+        "background": [
+          "你是格里达尼亚附近的年轻冒险者。一个陆行鸟饲养员最值钱的一枚蛋被偷了。你在黑衣森林中央林区的一条路上追上了小偷蛇蝎心让勒米。但是一只叫库普鲁·叩啵的莫古力，一种毛茸茸的小生物，抢先从他手里夺走了蛋，正紧紧抱着。让勒米命令他雇来的两个骑士把莫古力和你都杀掉。你要是输了，蛋就没了，莫古力也会受伤。"
+        ],
+        "defeat": [
+          "两个雇来的骑士从两边向你进攻。你挡住了一个，另一个用剑身拍中你的后脑。你倒在路上。肋骨上挨了一脚，你就起不来了。",
+          "莫古力库普鲁·科波大叫起来。骑士们从它手里抢走了蛋。黑心肠詹雷米哈哈大笑。“养鸟的人想让蛋保持暖和，”他说，“我们来帮帮她。”他叫骑士把你翻过来，让你趴着。然后他把那颗大陆行鸟蛋塞到你身子底下，贴着你的肚子，又叫他们把你的两只胳膊绕在蛋上。",
+          "“叫啊，”詹雷米说，“小母鸡，咯咯叫。”你一句话也不说。他坐在一块石头上等着。你想从蛋上挪开，骑士就用靴子把你推回去。“小心点，”詹雷米说，“蛋碎了你要赔。”骑士们对着你咯咯叫，还把胳膊当翅膀扑腾。詹雷米每次跟你说话，都叫你母鸡。过了一会儿，他玩腻了。他从你身子底下把蛋拿出来，放进袋子里，和骑士们一起走了。莫古力在草丛里哭。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      24
+    ],
+    "note": "Unknown adventurer; Moraby Drydocks, Lower La Noscea; Ahtzapfyn, pirates, Mamool Ja; allies Ghimthota, C'nangho",
+    "text": {
+      "en": {
+        "title": "Launched Like a Ship",
+        "reason": "A bottle smashed on your head, you were rolled into the sea",
+        "background": [
+          "You are a young adventurer in Limsa Lominsa. The Victory is the newest and largest warship of the city's navy, built at a shipyard in Lower La Noscea. Pirates have got into the shipyard with explosives. Their leader, Ahtzapfyn, an old pirate, wants to blow up the ship that his own son built. Mamool Ja, lizard-like mercenaries, fight on his side. Storm Captain Ghimthota and a young soldier fight with you. If you lose, the ship will be blown up."
+        ],
+        "defeat": [
+          "The Mamool Ja come at you with curved blades. You cut one down, but two more push you back toward the water. Ahtzapfyn, the old pirate, swings his axe. It knocks your weapon from your hands. A lizard's tail sweeps your legs, and you fall on the wet planks.",
+          "Ahtzapfyn stands over you. “My son built a ship today,” he says. “Every new ship gets launched with a bottle. But I am blowing his ship up. So we will launch you instead.” His pirates drag you to the top of the slipway, the long wooden slope where the ships slide into the sea. They lay you across it.",
+          "Ahtzapfyn takes a bottle of rum from his belt. He raises it and says loudly: “I name this ship Little Hero. May she sink fast.” He smashes the bottle on your head. Rum and glass run down your face. The pirates cheer. Then they give you a push. You roll down the slope, faster and faster, and fall into the harbor with a splash. You come up coughing and hold on to a post. The pirates look down from the top and laugh. Storm Captain Ghimthota is held back by the lizards. Then Ahtzapfyn lights the fuse."
+        ]
+      },
+      "ja": {
+        "title": "進水式",
+        "reason": "アッツァプフィンはあなたの頭で酒瓶を割り、船台から海へ転がり落とした",
+        "background": [
+          "あなたはリムサ・ロミンサの若い冒険者だ。ヴィクトリー号は、低地ラノシアの造船所で造られた、海軍で一番新しく一番大きな軍艦だ。その造船所に、海賊たちが爆薬を持って入りこんだ。頭目は年老いた海賊アーツァフィン。自分の息子が造った船を吹き飛ばすつもりだ。トカゲに似た傭兵マムージャも彼の側について戦う。ギムトータ大甲士と若い兵士があなたと一緒に戦う。負ければ、船は爆破される。"
+        ],
+        "defeat": [
+          "マムージャ族が曲刀を手に向かってくる。あなたは一人を斬り倒すが、さらに二人に水際まで押し戻される。年老いた海賊アッツァプフィンが斧を振る。あなたの武器が手から弾き飛ばされる。トカゲの尾があなたの足を払い、あなたはぬれた板の上に倒れる。",
+          "アッツァプフィンがあなたの前に立つ。「今日、息子が船を造った」と彼は言う。「新しい船は酒瓶を割って進水させるものだ。だが俺は息子の船を吹き飛ばす。だから代わりに、おまえを進水させてやる」。海賊たちはあなたを船台の上まで引きずっていく。船台は、船を海へ滑らせる長い木の坂だ。海賊たちはあなたをその上に横たえる。",
+          "アッツァプフィンは腰からラム酒の瓶を取る。瓶をかかげ、大きな声で言う。「この船をちびの英雄号と名づける。早く沈め」。そしてあなたの頭で瓶を割る。ラム酒とガラスのかけらがあなたの顔を流れ落ちる。海賊たちが歓声を上げる。それから海賊たちはあなたを押す。あなたは坂をどんどん速く転がり落ち、水しぶきを上げて港に落ちる。あなたはせきこみながら浮かび上がり、杭にしがみつく。海賊たちが上から見下ろして笑う。ストームキャプテンのギムトータはトカゲたちに押さえつけられている。それからアッツァプフィンは導火線に火をつける。"
+        ]
+      },
+      "de": {
+        "title": "Vom Stapel gelassen",
+        "reason": "Eine Flasche auf dem Kopf zerschlagen, dann ins Meer gerollt",
+        "background": [
+          "Du bist eine junge Abenteurerin in Limsa Lominsa. Die Victory ist das neueste und größte Kriegsschiff der Flotte der Stadt, gebaut auf einer Werft im Unteren La Noscea. Piraten sind mit Sprengstoff in die Werft eingedrungen. Ihr Anführer Ahtzapfyn, ein alter Pirat, will das Schiff sprengen, das sein eigener Sohn gebaut hat. Mamool Ja, echsenartige Söldner, kämpfen auf seiner Seite. Ghimthota, eine Offizierin der Flotte, und ein junger Soldat kämpfen mit dir. Wenn du verlierst, wird das Schiff gesprengt."
+        ],
+        "defeat": [
+          "Die Mamool Ja kommen mit krummen Klingen auf dich zu. Einen schlägst du nieder, aber zwei weitere drängen dich zum Wasser zurück. Ahtzapfyn, der alte Pirat, schwingt seine Axt. Sie schlägt dir die Waffe aus der Hand. Ein Echsenschwanz fegt dir die Beine weg, und du fällst auf die nassen Planken.",
+          "Ahtzapfyn steht über dir. „Mein Sohn hat heute ein Schiff gebaut“, sagt er. „Jedes neue Schiff wird mit einer Flasche getauft. Aber ich sprenge sein Schiff. Also taufen wir stattdessen dich.“ Seine Piraten schleifen dich oben auf die Helling, die lange Holzrampe, auf der die Schiffe ins Meer rutschen. Sie legen dich quer darauf.",
+          "Ahtzapfyn nimmt eine Flasche Rum vom Gürtel. Er hebt sie hoch und sagt laut: „Ich taufe dieses Schiff auf den Namen Kleine Heldin. Möge sie schnell sinken.“ Er zerschlägt die Flasche auf deinem Kopf. Rum und Glas laufen dir übers Gesicht. Die Piraten jubeln. Dann geben sie dir einen Stoß. Du rollst die Rampe hinunter, immer schneller, und fällst mit einem Platschen ins Hafenbecken. Du tauchst hustend auf und hältst dich an einem Pfahl fest. Die Piraten sehen von oben herab und lachen. Sturmkapitän Ghimthota wird von den Echsen festgehalten. Dann zündet Ahtzapfyn die Lunte an."
+        ]
+      },
+      "fr": {
+        "title": "Mise à l’eau",
+        "reason": "Une bouteille cassée sur la tête, puis roulée dans la mer",
+        "background": [
+          "Vous êtes une jeune aventurière à Limsa Lominsa. Le Victory est le navire de guerre le plus récent et le plus grand de la flotte de la ville, construit dans un chantier de Basse-Noscea. Des pirates sont entrés dans le chantier avec des explosifs. Leur chef, Ahtzapfyn, un vieux pirate, veut faire sauter le navire que son propre fils a construit. Des Mamool Ja, des mercenaires à l'allure de lézards, se battent à ses côtés. Ghimthota, une officière de la flotte, et un jeune soldat se battent avec vous. Si vous perdez, le navire sautera."
+        ],
+        "defeat": [
+          "Les Mamool Ja arrivent sur vous avec leurs lames courbes. Vous en abattez un, mais deux autres vous repoussent vers l’eau. Ahtzapfyn, le vieux pirate, balance sa hache. Elle fait sauter votre arme de vos mains. Une queue de lézard vous fauche les jambes, et vous tombez sur les planches mouillées.",
+          "Ahtzapfyn se tient au-dessus de vous. « Mon fils a construit un navire aujourd’hui, dit-il. Chaque nouveau navire est baptisé avec une bouteille. Mais moi, je fais sauter son navire. Alors c’est toi qu’on va mettre à l’eau. » Ses pirates vous traînent en haut de la cale de lancement, la longue pente de bois où les navires glissent vers la mer. Ils vous couchent en travers.",
+          "Ahtzapfyn prend une bouteille de rhum à sa ceinture. Il la lève et dit d’une voix forte : « Je baptise ce navire la Petite Héroïne. Qu’elle coule vite. » Il casse la bouteille sur votre tête. Le rhum et le verre coulent sur votre visage. Les pirates poussent des cris de joie. Puis ils vous poussent. Vous roulez sur la pente, de plus en plus vite, et tombez dans le port dans une gerbe d’eau. Vous remontez en toussant et vous vous accrochez à un poteau. Les pirates vous regardent d’en haut et rient. La capitaine Ghimthota est retenue par les lézards. Puis Ahtzapfyn allume la mèche."
+        ]
+      },
+      "zh": {
+        "title": "下水仪式",
+        "reason": "阿兹法因在你头上砸碎酒瓶，把你从船台滚进海里",
+        "background": [
+          "你是利姆萨·罗敏萨的年轻冒险者。胜利号是城里海军最新也最大的军舰，在拉诺西亚低地的造船厂建成。一伙海盗带着炸药混进了造船厂。他们的头目是老海盗阿茶菲因，他要炸掉自己亲生儿子造的这艘船。像蜥蜴一样的佣兵辉鳞人也站在他那边。吉姆托塔正漩尉和一个年轻士兵跟你一起战斗。你要是输了，船就会被炸掉。"
+        ],
+        "defeat": [
+          "鳞人们举着弯刀冲过来。你砍倒了一个，又有两个把你逼回水边。老海盗阿兹法因挥动斧头，把你手里的武器打飞了。一条蜥蜴尾巴扫中你的腿，你摔倒在湿木板上。",
+          "阿兹法因站在你面前。“我儿子今天造好了一艘船，”他说，“新船下水都要砸一瓶酒。可我要把他的船炸掉。那就让你代替它下水吧。”海盗们把你拖到船台顶上。船台是一道长长的木头斜坡，新船就是从这里滑进海里的。他们把你横放在上面。",
+          "阿兹法因从腰间拿出一瓶朗姆酒。他把酒瓶举起来，大声说：“我把这艘船命名为小英雄号。愿她早点沉下去。”他把酒瓶砸在你的头上。朗姆酒和碎玻璃顺着你的脸往下流。海盗们欢呼起来。接着他们推了你一把。你顺着斜坡越滚越快，扑通一声掉进了港口。你咳嗽着浮上来，抓住一根木桩。海盗们站在上面往下看，哈哈大笑。暴风队长基姆托塔被蜥蜴人按住了。然后阿兹法因点燃了导火索。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      39
+    ],
+    "note": "Little-known adventurer; the Footfalls, Western Thanalan; Captain Baldewyn, Baron von Quiveron, Brass Blade; ally Fufulupa",
+    "text": {
+      "en": {
+        "title": "Caught with the Ore",
+        "reason": "Baldewyn stuffed the stolen ore on you to frame you",
+        "background": [
+          "You are a young adventurer in Ul'dah. Fufulupa, a small and honest guard of the Brass Blades, heard that bandits plan to smuggle stolen ore out of a mine. He ran to tell his captain. But his captain, Baldewyn, is the man the bandits are meeting. You arrive at the meeting place in Western Thanalan too late. Baldewyn stands there with his spear and a bandit called Baron von Quiveron. The baron says you killed his brother. Baldewyn decides that you and Fufulupa must both die. If you lose, Fufulupa will be killed."
+        ],
+        "defeat": [
+          "Baldewyn's spear is long and fast. You get past it once, but the baron throws sand in your eyes. The spear shaft hits your knees, then your head. You fall among the sacks of stolen ore. You cannot get up.",
+          "Baldewyn looks at the sacks and then at you. “The guards will come here tomorrow,” he says. “They need to find a smuggler. Why not the famous young adventurer?” He cuts open a sack. He takes out the lumps of ore one by one and stuffs them into your pouches, your boots and the gaps in your armor.",
+          "The baron laughs and helps. He pushes a whole sack into your arms and folds your hands over it. Baldewyn writes a note, “Payment for the ore”, and puts it in your hand with some coins. He steps back to look. Then he moves your arm so that the sack looks held more tightly. “There,” he says. “Caught with the goods.” The baron kicks sand on you and says: “That is for my brother.” Baldewyn picks up his spear and walks toward Fufulupa, the little guard."
+        ]
+      },
+      "ja": {
+        "title": "盗品を抱いて",
+        "reason": "バルデウィンは盗まれた鉱石をあなたに抱かせ、密輸犯に仕立てた",
+        "background": [
+          "あなたはウルダハの若い冒険者だ。銅刃団の小さくて正直な衛兵フフルパは、盗賊が鉱山から盗んだ鉱石を密輸しようとしていると聞き、隊長に知らせに走った。だが、盗賊が会う相手はその隊長、バルドウィン本人だった。あなたは西ザナラーンの待ち合わせ場所に着いたが、遅すぎた。そこには槍を持ったバルドウィンと、キヴロン男爵という盗賊が立っている。男爵は、あなたが自分の兄を殺したと言う。バルドウィンは、あなたとフフルパを二人とも殺すことに決める。負ければ、フフルパは殺される。"
+        ],
+        "defeat": [
+          "バルデウィンの槍は長く、速い。あなたは一度はかわすが、男爵があなたの目に砂を投げつける。槍の柄があなたのひざを打ち、次に頭を打つ。あなたは盗まれた鉱石の袋の間に倒れる。もう起き上がれない。",
+          "バルデウィンは袋を見て、それからあなたを見る。「明日、衛兵がここに来る」と彼は言う。「密輸犯が見つからなきゃならん。名の売れはじめた若い冒険者でいいじゃないか」。バルデウィンは袋の一つを切り開く。鉱石の塊を一つずつ取り出し、あなたの袋に、ブーツに、鎧のすき間に詰めこんでいく。",
+          "男爵が笑いながら手伝う。男爵は袋を丸ごとあなたの腕に押しつけ、あなたの両手をその上で組ませる。バルデウィンは「鉱石の代金」と書いた紙切れを、硬貨と一緒にあなたの手に握らせる。バルデウィンは一歩下がって眺める。それからあなたの腕を動かし、袋をもっとしっかり抱えているように見せる。「これでいい。盗品を抱えたまま捕まる、というわけだ」。男爵はあなたに砂を蹴りかけ、「兄貴の分だ」と言う。バルデウィンは槍を拾い上げ、小柄な衛兵フフルパの方へ歩いていく。"
+        ]
+      },
+      "de": {
+        "title": "Mit dem Erz erwischt",
+        "reason": "Baldewyn stopfte dir das gestohlene Erz zu, um dir die Schuld zu geben",
+        "background": [
+          "Du bist eine junge Abenteurerin in Ul'dah. Fufulupa, ein kleiner und ehrlicher Wächter der Messingklingen, hat gehört, dass Banditen gestohlenes Erz aus einer Mine schmuggeln wollen. Er ist zu seinem Hauptmann gelaufen, um es zu melden. Aber sein Hauptmann Baldewyn ist der Mann, den die Banditen treffen. Du kommst zu spät am Treffpunkt im Westlichen Thanalan an. Dort steht Baldewyn mit seinem Speer und ein Bandit, Baron von Quiveron. Der Baron sagt, du hast seinen Bruder getötet. Baldewyn beschließt, dass du und Fufulupa sterben müsst. Wenn du verlierst, wird Fufulupa getötet."
+        ],
+        "defeat": [
+          "Baldewyns Speer ist lang und schnell. Einmal kommst du an ihm vorbei, aber der Baron wirft dir Sand in die Augen. Der Speerschaft trifft deine Knie, dann deinen Kopf. Du fällst zwischen die Säcke mit dem gestohlenen Erz. Du kommst nicht mehr hoch.",
+          "Baldewyn sieht die Säcke an und dann dich. „Morgen kommen die Wachen hierher“, sagt er. „Sie müssen eine Schmugglerin finden. Warum nicht die bekannte junge Abenteurerin?“ Er schneidet einen Sack auf. Er nimmt die Erzbrocken einzeln heraus und stopft sie in deine Taschen, in deine Stiefel und in die Lücken deiner Rüstung.",
+          "Der Baron lacht und hilft mit. Er drückt dir einen ganzen Sack in die Arme und legt deine Hände darüber. Baldewyn schreibt einen Zettel, „Bezahlung für das Erz“, und steckt ihn dir mit ein paar Münzen in die Hand. Er tritt zurück und sieht hin. Dann bewegt er deinen Arm, damit es aussieht, als hieltest du den Sack fester. „So“, sagt er. „Mit der Ware erwischt.“ Der Baron tritt dir Sand ins Gesicht und sagt: „Das ist für meinen Bruder.“ Baldewyn hebt seinen Speer auf und geht auf Fufulupa zu, den kleinen Wächter."
+        ]
+      },
+      "fr": {
+        "title": "Prise avec le minerai",
+        "reason": "Baldewyn vous a chargée du minerai volé pour vous accuser",
+        "background": [
+          "Vous êtes une jeune aventurière à Ul'dah. Fufulupa, un petit garde honnête des Lames de cuivre, a appris que des bandits veulent faire sortir en secret du minerai volé d'une mine. Il a couru prévenir son capitaine. Mais son capitaine, Baldewyn, est l'homme que les bandits viennent voir. Vous arrivez trop tard au lieu du rendez-vous, en Thanalan occidental. Baldewyn est là avec sa lance, et un bandit, le baron Quiveron. Le baron dit que vous avez tué son frère. Baldewyn décide que vous et Fufulupa devez mourir. Si vous perdez, Fufulupa sera tué."
+        ],
+        "defeat": [
+          "La lance de Baldewyn est longue et rapide. Vous la passez une fois, mais le baron vous jette du sable dans les yeux. Le bois de la lance vous frappe aux genoux, puis à la tête. Vous tombez parmi les sacs de minerai volé. Vous ne pouvez plus vous relever.",
+          "Baldewyn regarde les sacs, puis vous. « Les gardes viendront ici demain, dit-il. Il leur faut une contrebandière. Pourquoi pas la jeune aventurière dont on parle ? » Il ouvre un sac d’un coup de couteau. Il en sort les morceaux de minerai un par un et les fourre dans vos poches, dans vos bottes et dans les trous de votre armure.",
+          "Le baron rit et l’aide. Il vous met un sac entier dans les bras et referme vos mains dessus. Baldewyn écrit un mot, « Paiement pour le minerai », et le glisse dans votre main avec quelques pièces. Il recule pour regarder. Puis il déplace votre bras pour que le sac ait l’air serré plus fort. « Voilà, dit-il. Prise avec la marchandise. » Le baron vous envoie du sable du bout du pied et dit : « Ça, c’est pour mon frère. » Baldewyn reprend sa lance et marche vers Fufulupa, le petit garde."
+        ]
+      },
+      "zh": {
+        "title": "抱着赃物",
+        "reason": "巴尔德温把偷来的矿石塞进你怀里，让人以为你是走私犯",
+        "background": [
+          "你是乌尔达哈的年轻冒险者。弗弗鲁帕是铜刃团里一个个子小又老实的卫兵。他听说有盗贼要把偷来的矿石从矿山里偷运出去，就跑去报告他的队长。可是盗贼要见的人，正是他的队长波德温。你赶到西萨纳兰的接头地点时已经晚了。波德温拿着长枪站在那里，旁边是一个叫屈伊伯龙男爵的盗贼。男爵说你杀了他的哥哥。波德温决定把你和弗弗鲁帕都杀掉。你要是输了，弗弗鲁帕就会被杀。"
+        ],
+        "defeat": [
+          "巴尔德温的长枪又长又快。你躲过了一次，可是男爵往你眼睛里扔了一把沙子。枪杆打中你的膝盖，又打中你的头。你倒在一袋袋偷来的矿石中间，再也爬不起来。",
+          "巴尔德温看了看那些袋子，又看了看你。“明天卫兵会来这里，”他说，“他们得找到一个走私犯。那个有点名气的年轻冒险者正合适。”他割开一个袋子，把矿石一块一块拿出来，塞进你的口袋、你的靴子和你盔甲的缝隙里。",
+          "男爵笑着过来帮忙。他把一整袋矿石塞进你怀里，把你的两只手搭在袋子上。巴尔德温写了一张纸条：“矿石的货款”，和几枚硬币一起塞进你手里。他退后一步看了看，又挪了挪你的胳膊，让你看起来把袋子抱得更紧。“好了，”他说，“抱着赃物被当场抓住。”男爵往你身上踢了一脚沙子，说：“这是替我哥哥踢的。”巴尔德温捡起长枪，朝矮小的卫兵弗弗卢帕走去。"
+        ]
+      }
+    }
+  }
+]

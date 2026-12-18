@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147513759],
+    "note": "Asphodelos: The First Circle - Erichthonios",
+    "text": {
+      "en": {
+        "background": [
+          "A crystal fished out of the aetherial sea carried a voice, and the voice begged for help for a place called Pandæmonium. No such place exists in your time. So you have gone back to the age of the ancients, to Elpis, where a courteous young man named Themis has come to ask the same question: why has the prison for creation's worst mistakes gone silent?",
+          "You and he have barely reached its gates when the chains come flying. They belong to Erichthonios, a warder, who has held this threshold alone while everything behind him broke loose. He has not slept. He has seen creatures put on friendly faces. Two strangers who walk in and say they have come to help are precisely what he has sworn to let no further, and there is no time left for introductions."
+        ],
+        "defeat": [
+          "He is frightened, and that makes him thorough. The first shackle closes on your wrist, the second on your ankle, and the flail does the rest, hot and cold by turns, long after you have stopped being a danger to anyone. “Escaped from which circle? Answer me! Which?” You have no circle to name. Erichthonios takes your silence for cunning, and adds another chain.",
+          "When Themis finally talks him down from the next blow, the warder is already reaching for his forms. He has been on duty for days and only routine holds him upright. Species: unknown. Aether: laughably thin, perhaps a miniature. Temperament: hostile, now docile. He measures you with a rule, lifts your arm and lets it drop, and writes down that it dropped. Your weapon goes into one box and your armor into another, each with a number on it.",
+          "Then he drags you along by the chain, apologizing to no one in particular, to a cell in which something with too many legs used to live. It is the only one whose lock still works. A plate goes on the bars so that visitors will know what they are looking at. In the days that follow a few scholars do come by. They tap on the glass. One suggests that your maker must have been in a hurry.",
+          "“There's been some mistake,” says Themis, who has read the plate three times. But he must go down into the depths alone, and alone he is not enough. In a far later age Claudien holds a crystal to his ear and hears the same plea as before, and then a second voice, much fainter, reading out a catalogue number."
+        ],
+        "title": "Specimen, Unlabeled",
+        "reason": "Erichthonios took you for an escaped creature and locked you in a cell"
+      },
+      "ja": {
+        "background": [
+          "星海から引き揚げられた結晶には声が宿っていて、パンデモニウムを助けてくれと訴えていた。今の世に、そんな名の場所はない。だからあなたは古代の時代へ、エルピスへと渡った。そこで出会った礼儀正しい青年テミスもまた、同じ問いを抱えていた。創造魔法の失敗作を閉じ込めたあの獄は、なぜ沈黙したのか。",
+          "ふたりで正門にたどり着いた途端、鎖が飛んできた。放ったのは獄卒エリクトニオス。背後ですべてが檻を破っていく間、たったひとりでこの敷居を守ってきた男だ。もう何日も眠っていない。親しげな顔を被って近づく創造物も見てきた。助けに来たと言って歩いてくる見知らぬふたり組こそ、決して通さぬと誓った相手にほかならない。名乗り合う暇は、もうなかった。"
+        ],
+        "defeat": [
+          "怯えている者は、念入りになる。ひとつ目の枷が手首に、ふたつ目が足首にかかり、あとは灼けては凍る鉄球の仕事だった。あなたが誰にとっても危険でなくなってからも、それは長く続いた。「どの階層から逃げた？　答えろ、どこだ！」。答えようにも、あなたに階層などない。エリクトニオスは沈黙を狡猾さと受け取り、鎖をもう一本足した。",
+          "テミスがようやく次の一撃を思いとどまらせたとき、獄卒はもう書類に手を伸ばしていた。何日も立ち通しの体を支えているのは、手順だけなのだ。種別、不明。エーテル、笑うほど希薄。縮小模型か。気性、凶暴、のち従順。物差しを当てて背丈を測り、腕を持ち上げて離し、落ちた、と書き込む。武器はひとつの箱に、鎧は別の箱に、それぞれ番号を振って収められた。",
+          "それから鎖を引き、誰にともなく詫びの言葉をつぶやきながら、脚の多すぎる何かが住んでいた独房まであなたを引きずっていった。まだ錠の利くのが、そこしかなかった。見学者が困らないよう、格子には札が掛けられた。実際、のちに研究者が何人か訪れた。硝子を指で叩いてみて、ひとりが言う。これを創った者は、よほど急いでいたらしいね、と。",
+          "「何かの間違いです」。札を三度読み返して、テミスは言った。だが彼はひとりで深層へ降りねばならず、ひとりでは足りなかった。はるか後の世で、クローディエンが結晶に耳を当てる。聞こえるのは前と同じ助けを求める声。そしてそのあとに、ずっとかすかな別の声が、標本番号を読み上げている。"
+        ],
+        "title": "標本番号、未定",
+        "reason": "エリクトニオスに脱走した創造物と間違われ、独房に収容された"
+      },
+      "de": {
+        "background": [
+          "Aus dem Sternengrund wurde ein Kristall geborgen, und darin steckte eine Stimme, die um Hilfe für einen Ort namens Pandæmonium flehte. In deiner Zeit gibt es ihn nicht. Also bist du ins Zeitalter der Alten gereist, nach Elpis, wo ein höflicher junger Mann namens Themis derselben Frage nachgeht: Warum schweigt das Gefängnis für die schlimmsten Fehlschläge der Schöpfung?",
+          "Kaum habt ihr die Pforten erreicht, fliegen euch Ketten entgegen. Sie gehören dem Kerkermeister Erichthonios, der diese Schwelle allein gehalten hat, während hinter ihm alles ausbrach. Geschlafen hat er seit Tagen nicht. Er hat erlebt, wie Kreaturen freundliche Gesichter aufsetzten. Zwei Fremde, die hereinspazieren und helfen wollen, sind genau das, was er geschworen hat aufzuhalten. Um sich vorzustellen, bleibt keine Zeit."
+        ],
+        "defeat": [
+          "Er hat Angst, und das macht ihn gründlich. Die erste Schelle schnappt um dein Handgelenk, die zweite um den Knöchel, den Rest besorgt der Morgenstern, abwechselnd glühend und eisig, noch lange nachdem du für niemanden mehr eine Gefahr bist. „Aus welchem Kreis bist du entkommen? Antworte! Aus welchem?“ Du kannst ihm keinen nennen. Erichthonios hält dein Schweigen für Verschlagenheit und legt dir eine weitere Kette an.",
+          "Als Themis ihn endlich vom nächsten Hieb abbringt, greift er schon nach den Formularen. Seit Tagen hält ihn nur noch die Vorschrift aufrecht. Gattung: unbekannt. Äther: lachhaft dünn, womöglich eine Miniatur. Wesen: aggressiv, inzwischen zahm. Er misst dich mit einem Lineal, hebt deinen Arm, lässt ihn fallen und notiert, dass er gefallen ist. Deine Waffe kommt in eine Kiste, deine Rüstung in eine andere, beide ordentlich nummeriert.",
+          "Dann schleift er dich an der Kette davon, murmelt Entschuldigungen an niemand Bestimmten und sperrt dich in eine Zelle, in der früher etwas mit zu vielen Beinen wohnte. Es ist die einzige, deren Schloss noch geht. An die Gitter kommt ein Schild, damit Besucher wissen, was sie da sehen. Später schauen tatsächlich ein paar Gelehrte vorbei. Sie klopfen ans Glas. Wer das erschaffen habe, meint einer, müsse es eilig gehabt haben.",
+          "„Das muss ein Irrtum sein“, sagt Themis, der das Schild dreimal gelesen hat. Doch er muss allein in die Tiefe, und allein reicht er nicht aus. In einer viel späteren Zeit hält Claudien sich einen Kristall ans Ohr. Er hört dasselbe Flehen wie zuvor und danach, viel leiser, eine zweite Stimme, die eine Katalognummer verliest."
+        ],
+        "title": "Art unbekannt",
+        "reason": "Erichthonios hielt dich für einen Ausbrecher und sperrte dich ein"
+      },
+      "fr": {
+        "background": [
+          "Un cristal repêché dans la Mer des étoiles renfermait une voix, et cette voix suppliait qu'on sauve un lieu nommé Pandæmonium. Il n'existe rien de tel à votre époque. Vous avez donc remonté le temps jusqu'aux anciens, jusqu'à Elpis, où un jeune homme courtois du nom de Thémis se pose la même question : pourquoi la prison des pires ratés de la création s'est-elle tue ?",
+          "À peine avez-vous atteint ses portes que des chaînes fusent. Elles appartiennent à Érichthonios, un geôlier, qui tient ce seuil tout seul pendant que tout se déchaîne derrière lui. Il n'a pas dormi. Il a vu des créatures prendre des visages amicaux. Deux inconnus qui entrent en proposant leur aide, c'est très exactement ce qu'il a juré de ne pas laisser passer, et il n'est plus temps de se présenter."
+        ],
+        "defeat": [
+          "Il a peur, et la peur le rend méticuleux. Un premier fer se referme sur votre poignet, un deuxième sur votre cheville, et le fléau se charge du reste, brûlant puis glacé, bien après que vous avez cessé d'être un danger pour quiconque. « De quel cercle t'es-tu échappé ? Réponds ! Lequel ? » Vous n'en avez aucun à nommer. Érichthonios prend ce silence pour de la ruse et ajoute une chaîne.",
+          "Quand Thémis parvient enfin à retenir le coup suivant, le geôlier tend déjà la main vers ses formulaires. Après tant de jours debout, seule la procédure le soutient encore. Espèce : inconnue. Éther : ridiculement ténu, peut-être une miniature. Tempérament : hostile, désormais docile. Il vous mesure à la règle, soulève votre bras, le lâche, et note qu'il est retombé. Votre arme va dans une caisse, votre armure dans une autre, chacune avec son numéro.",
+          "Puis il vous traîne au bout de la chaîne, en s'excusant auprès de personne en particulier, jusqu'à une cellule où vivait naguère une chose aux pattes trop nombreuses. C'est la seule dont la serrure fonctionne encore. On fixe une plaque aux barreaux pour renseigner les visiteurs. Quelques savants finissent d'ailleurs par venir. Ils tapotent la vitre. L'un d'eux estime que votre créateur devait être pressé.",
+          "« Il y a erreur », dit Thémis, qui a relu la plaque trois fois. Mais il doit descendre seul dans les profondeurs, et seul, il ne suffit pas. Bien des âges plus tard, Claudien porte un cristal à son oreille. Il y entend la même supplique qu'autrefois, et derrière elle, beaucoup plus faible, une seconde voix qui énonce un numéro de catalogue."
+        ],
+        "title": "Espèce inconnue",
+        "reason": "Érichthonios vous a pris pour une créature évadée et mis en cellule"
+      },
+      "zh": {
+        "background": [
+          "从星海里打捞起的一枚水晶中藏着一个声音，它苦苦哀求，请人去救一个叫万魔殿的地方。在你的时代，并没有这样一个地方。于是你回到了古代人的世界，来到厄尔庇斯，遇见了彬彬有礼的青年特弥斯，他也正在追查同一个问题：关押着创造魔法最糟糕的那些失败品的监狱，为什么突然没了音信？",
+          "两人刚走到正门，锁链就迎面飞来。出手的是狱卒埃里克特翁尼亚斯。身后的一切都在破笼而出时，是他独自一人守着这道门槛。他好几天没合眼，也亲眼见过怪物戴上和善的面孔。两个陌生人大摇大摆走进来，说自己是来帮忙的，这恰恰就是他发过誓绝不放行的东西。已经没有工夫互相介绍了。"
+        ],
+        "defeat": [
+          "害怕的人，下手格外周到。第一道镣铐锁住你的手腕，第二道锁住脚踝，剩下的就交给那柄忽而滚烫忽而冰冷的链锤，直到你早已对谁都构不成威胁了，它还在落。“从哪一层逃出来的？说！哪一层？”你说不出来，因为你哪一层都不是。埃里克特翁尼亚斯把你的沉默当成狡猾，又加了一条锁链。",
+          "等特弥斯好不容易劝住他的下一击，狱卒已经伸手去拿表格了。连日不眠不休，撑着他没倒下的只剩规章。种类：不明。以太：稀薄得可笑，疑为缩小模型。性情：凶暴，现已温顺。他拿尺子量了你的身长，抬起你的胳膊再松手，然后记下：胳膊落下。你的武器装进一只箱子，铠甲装进另一只，各自编上了号。",
+          "接着他拽着锁链把你拖走，一路上不知在对谁道歉，最后把你关进一间牢房。那里以前住着一个腿多得过分的东西，如今只有这间的锁还管用。栏杆上挂了牌子，免得参观的人看不明白。后来还真有几位学者来过。他们敲敲玻璃，其中一位评论说，造这东西的人，当时一定很赶时间。",
+          "“这里面肯定有误会。”特弥斯把牌子读了三遍，这样说道。可他只能独自走向深处，而他独自一人是不够的。许多许多个世代以后，克劳狄恩把水晶贴在耳边，听见了和从前一样的求救声。在它之后，还有另一个微弱得多的声音，正一遍遍念着一个标本编号。"
+        ],
+        "title": "种类不明的标本",
+        "reason": "埃里克特翁尼亚斯把你当成逃脱的怪物，编号入册，关进牢房"
+      }
+    }
+  },
+  {
+    "battles": [2147513761],
+    "note": "Asphodelos: The Second Circle - hippokampos",
+    "text": {
+      "en": {
+        "background": [
+          "Once he was persuaded that you are not a monster, Erichthonios had bad news to share. Every cell in Asphodelos, the highest circle of Pandæmonium, stands open. Whoever did it wanted the creations loose, and between them and the world above there is now only a tired warder, a polite young man, and you.",
+          "Themis proposes to put them back rather than put them down. If a creature is worn out enough, he and Erichthonios can seal it with interment magicks, at least in theory. For the first trial of the theory they have chosen the hippokampos, a horse of legend with the tail of a fish, which has made the waterways under the prison its own. The two of them will stand ready with the chains. Wearing it out is your part. The water is black, waist deep, and rising."
+        ],
+        "defeat": [
+          "The creature takes its head off. No one had mentioned that. While you stare at the body, the head comes round behind you on its own, and between the two of them the waterway becomes a very small place. A blow of the tail, a wall of sewage, and you go under. Erichthonios shouts a warning that would have been helpful a moment earlier.",
+          "With the chase over, the hippokampos finds that you float. This is a discovery. Nothing has floated in its cell for years. It pushes you down with one hoof to watch you bob up, and pushes you down again. It noses you into a side channel, gallops round through the dark, and waits with pricked ears at the other end for the current to bring you out. When you are late it whinnies. The head on its own plays a different game, which is mostly carrying you about by the hood.",
+          "In the end you get stuck. A grating in the main drain holds you crosswise, with your arms through the bars, and the water of Asphodelos begins to back up. The beast tugs at you, snorts, and loses interest. Your boots work loose and sail away down the pipe, followed by a glove that seems to be waving.",
+          "“Our theory lacked something,” says Themis, wringing out his robe upon the stairs. The interment has nothing to close around, and level by level the prison fills. On the third day the water reaches the gates. The ancients of Elpis, strolling through their flower beds, notice a smell, then a puddle, and then, trotting cheerfully up the path, a horse that has brought its head along in its teeth."
+        ],
+        "title": "Blocked Drain",
+        "reason": "A headless horse floated you through the sewers until you clogged them"
+      },
+      "ja": {
+        "background": [
+          "あなたが怪物でないと納得したエリクトニオスは、悪い知らせを口にした。パンデモニウムの最上層、辺獄の檻がひとつ残らず開いている。誰かが創造物を解き放とうとしたのだ。地上の世界との間を隔てるものは、今や疲れ切った獄卒と、礼儀正しい青年と、あなただけである。",
+          "殺すのではなく、戻しましょう。そうテミスは言った。弱らせることさえできれば、自分とエリクトニオスの牢獄魔法で再び封じられる。理屈の上では。その理屈を最初に試す相手が、ヒッポカムポスだ。魚の尾を持つ伝説の馬は、獄の地下水道をすっかり我が物にしている。ふたりは鎖を構えて待つ。弱らせるのが、あなたの役目だ。水は黒く、腰まであり、まだ増えている。"
+        ],
+        "defeat": [
+          "馬の首が外れた。誰もそんな話はしていなかった。呆気に取られて胴体を見ている間に、首だけが背後へ回り込み、挟まれた水道は急に狭い場所になる。尾の一撃、汚水の壁。あなたは沈んだ。エリクトニオスが警告を叫んだが、ほんの少し遅かった。",
+          "追いかけっこが終わると、ヒッポカムポスはあなたが浮くことに気づいた。大発見だった。この檻に浮くものが入ってきたことなど、何年もなかったのだ。蹄で沈めては、ぽかりと浮いてくるのを眺め、また沈める。鼻先で脇の水路に押し込み、暗がりを駆けて先回りし、流れがあなたを運んでくるのを耳を立てて待つ。遅れると、いなないた。首のほうは別の遊びが気に入っていて、もっぱらあなたの頭巾を咥えて泳ぎ回っていた。",
+          "しまいに、あなたは詰まった。主排水路の鉄格子に横向きに引っかかり、隙間から両腕が突き出た格好で、辺獄の水がそこから溢れ始めた。馬は二、三度引っ張って鼻を鳴らし、興味をなくした。靴が脱げて管の奥へ流れていき、手袋がひとつ、手を振るようにしてあとを追った。",
+          "「理論に、何か足りなかったようですね」。階段でローブの裾を絞りながら、テミスが言った。封じるべき相手を押さえる者がいなければ、牢獄魔法は閉じようがない。獄は一層ずつ水に沈み、三日目には正門に達した。エルピスの花壇を散策していた古代人たちは、まず匂いに、次に水たまりに気づいた。それから、自分の首を咥えて小道を機嫌よく駆けてくる、一頭の馬に。"
+        ],
+        "title": "詰まった排水口",
+        "reason": "ヒッポカムポスに水道で浮かべて遊ばれ、排水口に詰まった"
+      },
+      "de": {
+        "background": [
+          "Nachdem Erichthonios überzeugt war, dass du kein Ungeheuer bist, rückte er mit der schlechten Nachricht heraus. In Asphodelos, dem obersten Kreis des Pandæmoniums, steht jede Zelle offen. Irgendjemand wollte die Kreaturen frei sehen, und zwischen ihnen und der Welt da oben stehen jetzt nur noch ein müder Kerkermeister, ein höflicher junger Mann und du.",
+          "Themis will sie zurückbringen, nicht umbringen. Ist ein Wesen erschöpft genug, können er und Erichthonios es mit Kerkermagie versiegeln, jedenfalls in der Theorie. Als Erstes soll sie am Hippokampos erprobt werden, einem sagenhaften Pferd mit Fischschwanz, das sich in den Wasserwegen unter dem Gefängnis breitgemacht hat. Die beiden halten die Ketten bereit. Das Erschöpfen ist dein Teil. Das Wasser ist schwarz, hüfttief und steigt."
+        ],
+        "defeat": [
+          "Das Tier nimmt seinen Kopf ab. Davon war nie die Rede. Während du noch den Rumpf anstarrst, schwimmt der Kopf allein in deinen Rücken, und zwischen den beiden wird der Kanal sehr eng. Ein Schlag mit dem Schwanz, eine Wand aus Abwasser, und du gehst unter. Erichthonios brüllt eine Warnung, die einen Augenblick früher nützlich gewesen wäre.",
+          "Nach der Jagd stellt der Hippokampos fest, dass du schwimmst. Eine Entdeckung! Seit Jahren ist nichts Schwimmendes mehr in seine Zelle geraten. Er drückt dich mit dem Huf unter Wasser, um dich auftauchen zu sehen, und drückt dich wieder hinunter. Er stupst dich in einen Seitenkanal, galoppiert außen herum und wartet mit gespitzten Ohren am anderen Ende, bis die Strömung dich bringt. Verspätest du dich, wiehert er. Der Kopf hat sein eigenes Spiel. Es besteht darin, dich an der Kapuze herumzutragen.",
+          "Am Ende bleibst du stecken. Quer vor dem Gitter des Hauptabflusses, die Arme zwischen den Stäben, und das Wasser von Asphodelos staut sich. Das Tier zerrt ein wenig an dir, schnaubt und hat genug davon. Deine Stiefel lösen sich und segeln durchs Rohr davon, gefolgt von einem Handschuh, der zu winken scheint.",
+          "„Unserer Theorie hat wohl etwas gefehlt“, sagt Themis und wringt auf der Treppe seine Robe aus. Ohne dich gibt es nichts, worum sich der Bann schließen könnte, und Stockwerk um Stockwerk läuft das Gefängnis voll. Am dritten Tag steht das Wasser an den Pforten. Die Alten von Elpis, die zwischen ihren Blumenbeeten spazieren, bemerken erst einen Geruch, dann eine Pfütze und dann ein Pferd, das munter den Weg herauftrabt und seinen Kopf im Maul trägt."
+        ],
+        "title": "Rohr verstopft",
+        "reason": "Ein Pferd ohne Kopf ließ dich treiben, bis du im Abfluss klemmtest"
+      },
+      "fr": {
+        "background": [
+          "Une fois convaincu que vous n'étiez pas un monstre, Érichthonios a annoncé la mauvaise nouvelle. Dans les Limbes, le plus haut cercle du Pandæmonium, toutes les cellules sont ouvertes. Quelqu'un voulait voir les créatures en liberté, et entre elles et le monde d'en haut, il n'y a plus qu'un geôlier épuisé, un jeune homme poli et vous.",
+          "Thémis propose de les remettre en cage plutôt que de les abattre. Si l'une d'elles est assez affaiblie, Érichthonios et lui peuvent la sceller par la magie carcérale, du moins en théorie. Pour le premier essai, ils ont choisi l'hippokampos, cheval de légende à queue de poisson, qui a fait des eaux souterraines son royaume. Eux tiendront les chaînes prêtes. L'affaiblir, c'est votre rôle. L'eau est noire, elle vous arrive à la taille, et elle monte."
+        ],
+        "defeat": [
+          "L'animal retire sa tête. Personne n'avait signalé ce détail. Pendant que vous fixez le corps, la tête passe derrière vous toute seule, et entre les deux, la galerie devient bien étroite. Un coup de queue, un mur d'eaux usées, et vous coulez. Érichthonios hurle un avertissement qui aurait été précieux un instant plus tôt.",
+          "La chasse finie, l'hippokampos s'aperçoit que vous flottez. Quelle découverte ! Rien n'a flotté dans sa cellule depuis des années. Il vous enfonce d'un sabot pour vous voir remonter, puis vous enfonce encore. Il vous pousse du nez dans un conduit, fait le tour au galop et attend de l'autre côté, les oreilles dressées, que le courant vous amène. En cas de retard, il hennit. La tête, elle, a son propre jeu, qui consiste surtout à vous promener par le capuchon.",
+          "Vous finissez par vous coincer. La grille du grand collecteur vous retient en travers, les bras entre les barreaux, et l'eau des Limbes se met à refouler. La bête tire un peu, s'ébroue et se lasse. Vos bottes se détachent et partent dans le tuyau, suivies d'un gant qui a l'air de dire au revoir.",
+          "« Il manquait quelque chose à notre théorie », dit Thémis en essorant sa robe dans l'escalier. Sans personne pour épuiser la bête, le sceau n'a rien sur quoi se refermer, et la prison se remplit étage par étage. Le troisième jour, l'eau atteint les portes. Les anciens d'Elpis, qui flânent entre leurs massifs, remarquent une odeur, puis une flaque, puis un cheval qui remonte gaiement l'allée en portant sa tête entre les dents."
+        ],
+        "title": "Canalisation bouchée",
+        "reason": "L'hippokampos vous a fait flotter jusqu'à boucher l'égout"
+      },
+      "zh": {
+        "background": [
+          "埃里克特翁尼亚斯总算相信你不是怪物之后，说出了坏消息。万魔殿最上层的边境之狱，所有牢笼都开着。有人存心要放这些创造生物出去，而挡在它们和地上世界之间的，如今只剩一个精疲力竭的狱卒、一个彬彬有礼的青年，还有你。",
+          "特弥斯主张把它们关回去，而不是杀掉。只要把怪物消耗到足够虚弱，他和埃里克特翁尼亚斯就能用牢笼魔法重新封印，至少理论上可行。第一个拿来检验理论的是鱼尾海马怪，这匹长着鱼尾的传说之马已经把监狱底下的水道占为己有。他们两人会握好锁链等着，消耗它的体力则是你的活儿。水是黑的，齐腰深，还在往上涨。"
+        ],
+        "defeat": [
+          "那匹马把自己的头摘了下来。这件事没有人提过。你还愣愣地看着它的身子，头已经自己绕到了你背后，两面一夹，水道忽然窄得没处躲。尾巴一扫，污水像墙一样压来，你沉了下去。埃里克特翁尼亚斯大喊着提醒你小心，要是早一眨眼就好了。",
+          "追逐结束，鱼尾海马怪发现你会浮起来。这可是个了不起的发现，它的牢房里已经好多年没有来过能浮的东西了。它用蹄子把你踩下去，看你噗地冒上来，再踩下去。它用鼻子把你拱进岔道，自己从黑暗里绕着跑到另一头，竖起耳朵，等水流把你送出来。你到得晚了，它就嘶叫两声。那颗头玩的是另一种游戏，主要是叼着你的兜帽到处游。",
+          "最后你卡住了。主排水口的铁栅栏把你横着拦住，两条胳膊从栏杆缝里伸了出去，边境之狱的水开始倒灌。马扯了你几下，打个响鼻，没了兴致。你的靴子松脱，顺着管道漂走了，后面跟着一只手套，看上去像在挥手道别。",
+          "“我们的理论，似乎还缺了点什么。”特弥斯站在楼梯上，拧着长袍的下摆说。没有人拖住怪物，牢笼便无从合拢，监狱一层接一层地被淹没。第三天，水漫到了正门。厄尔庇斯的古代人正在花坛间散步，先是闻到一股气味，接着看见一摊水，最后看见一匹马沿着小路欢快地跑上来，嘴里叼着它自己的头。"
+        ],
+        "title": "下水道堵了",
+        "reason": "鱼尾海马怪拿你漂着玩，最后你把监狱的排水口堵住了"
+      }
+    }
+  },
+  {
+    "battles": [2147513757],
+    "note": "Asphodelos: The Third Circle - phoinix",
+    "text": {
+      "en": {
+        "background": [
+          "The hippokampos is back behind bars, and the theory holds. Now Erichthonios wants to find his fellow warders, who must be hiding somewhere deeper in Asphodelos, if they are still alive. Between you and them lies a corridor that has stopped being one. Somebody has reshaped it by magic into a burning waste, with dunes, a red sky, and a horizon.",
+          "It was made to measure for its tenant. The phoinix was one of the attempts that came before the phoenix, in the days when the ancients were still learning how to build a bird that cannot die. This one came out cruel, so it was locked away, and a better one was made. It has had ages to think that over. Now the wind is hot, the sand is glass in places, and something very large is circling above you, trailing fire."
+        ],
+        "defeat": [
+          "There is no hiding in a desert that someone has built to have no shade. The phoinix comes down out of the sun, once, twice, and with the third pass there is only a scorched patch with you in the middle of it, smoking faintly. Then it does something odd. It lands beside you, folds its wings, tilts its head, and waits.",
+          "It is a bird that knows about fire. Things burn, they lie still, and then they get up again, brighter. That is how it has always been. So it waits for you to get up. After a time it assumes that the flame was too small and sets you alight once more. It fans you with its wings. It picks you up by the collar, carries you to the top of a dune, and lets you go to remind you about flying. You roll all the way down, and it gallops after you, shrieking encouragement.",
+          "By evening it has built a pyre from your pack, your boots and the straps of your armor, and arranged you on top with great care. Its sunbirds sit around in a ring, like children at a conjuring show that is taking too long. The fire burns down. You do not rise. The phoinix looks at the ash, and at you, and gives a cry that Erichthonios will hear in his sleep for years.",
+          "Then it stops waiting. There was one other in this world who had failed as it had, or so it believed, and it has been made a fool of. It breaks through the ceiling of Asphodelos, and through the next, and the next. The warders in hiding see the light and think that it must be morning. Over Elpis the sky turns red, and this bird, at any rate, does get up again every time."
+        ],
+        "title": "Any Moment Now",
+        "reason": "The phoinix burned you and waited all day for you to rise from the ashes"
+      },
+      "ja": {
+        "background": [
+          "ヒッポカムポスは檻に戻り、理論は証明された。次にエリクトニオスが望んだのは、辺獄の奥に隠れているはずの同僚を捜すことだ。まだ生きていれば、だが。だがその手前の回廊は、もう回廊ではなかった。何者かの魔法で、砂丘と赤い空と地平線を備えた、燃える荒野に作り変えられていたのだ。",
+          "住人に合わせた誂え物である。フェネクスは、古代人が死なない鳥の創り方をまだ学んでいた頃、不死鳥が完成する前に生まれた試作のひとつだった。気性が残忍だったため檻に入れられ、もっと出来のいい鳥が代わりに創られた。そのことを考える時間だけは、嫌というほどあった。風は熱く、砂はところどころ硝子になっている。そして頭上を、巨大な何かが炎を引いて旋回していた。"
+        ],
+        "defeat": [
+          "日陰がひとつもないように作られた砂漠では、隠れようがない。フェネクスは太陽の中から降ってきた。一度、二度。三度目が過ぎると、焦げた地面の真ん中で、あなたが薄く煙を上げているだけになった。そこで鳥は奇妙なことをした。傍らに降りて翼を畳み、首をかしげて、待ったのだ。",
+          "火のことなら、よく知っている鳥である。燃えて、動かなくなって、それからもっと明るくなって起き上がる。そういうものだと思っている。だから、あなたが起き上がるのを待った。しばらくして、火が弱かったのだと考え直し、もう一度火をつけた。翼で扇いでもみた。襟を咥えて砂丘のてっぺんへ運び、飛び方を思い出させようと放してやった。あなたは麓まで転がり落ち、鳥は甲高く励ましながら駆け降りてきた。",
+          "夕暮れまでに、荷物と靴と鎧の革紐で薪が組まれ、あなたはその上に丁寧に寝かされた。取り巻きの火の鳥たちは輪になって座っている。なかなか始まらない手品を待つ子供のように。火は燃え尽きた。あなたは起きなかった。フェネクスは灰を見て、あなたを見て、ひと声鳴いた。その声は、この先何年もエリクトニオスの夢に出る。",
+          "鳥は待つのをやめた。自分と同じ出来損ないに、ようやく出会えたと思っていたのに。天井を破り、その上の天井も、そのまた上も破って昇っていく。隠れていた獄卒たちは光を見て、朝が来たのだと思った。エルピスの空が赤く染まる。少なくともあの鳥だけは、何度でも起き上がってくる。"
+        ],
+        "title": "灰の中の寝坊助",
+        "reason": "蘇るはずだとフェネクスに一日中待たれたが、灰は灰のままだった"
+      },
+      "de": {
+        "background": [
+          "Der Hippokampos sitzt wieder hinter Gittern, die Theorie stimmt. Nun will Erichthonios seine Kameraden finden, die sich tiefer in Asphodelos versteckt halten müssen, wenn sie noch leben. Davor liegt ein Korridor, der keiner mehr ist. Jemand hat ihn mit Magie in eine glühende Einöde verwandelt, mit Dünen, rotem Himmel und Horizont.",
+          "Sie ist ihrem Bewohner auf den Leib geschneidert. Der Phoinix war einer der Versuche vor dem Phönix, aus der Zeit, als die Alten noch lernten, wie man einen Vogel baut, der nicht sterben kann. Dieser geriet grausam. Also sperrte man ihn weg und machte einen besseren. Seither hatte er reichlich Zeit, darüber nachzudenken. Der Wind ist heiß, der Sand stellenweise schon Glas, und über dir kreist etwas sehr Großes und zieht Feuer hinter sich her."
+        ],
+        "defeat": [
+          "In einer Wüste, die absichtlich ohne Schatten gebaut wurde, kann man sich nicht verstecken. Der Phoinix stößt aus der Sonne herab, einmal, zweimal, und nach dem dritten Mal ist da nur noch ein verkohlter Fleck mit dir in der Mitte, leise rauchend. Dann tut er etwas Seltsames. Er landet neben dir, faltet die Flügel, legt den Kopf schief und wartet.",
+          "Mit Feuer kennt dieser Vogel sich aus. Etwas brennt, liegt still und steht dann heller wieder auf. So war es immer. Also wartet er, dass du aufstehst. Nach einer Weile vermutet er, die Flamme sei zu klein gewesen, und zündet dich noch einmal an. Er fächelt dir mit den Flügeln Luft zu. Er trägt dich am Kragen auf eine Düne und lässt los, um dich ans Fliegen zu erinnern. Du kullerst bis ganz nach unten, und er rennt hinterher und kreischt dir Mut zu.",
+          "Bis zum Abend hat er aus deinem Gepäck, deinen Stiefeln und den Riemen deiner Rüstung einen Scheiterhaufen gebaut und dich mit großer Sorgfalt obenauf gelegt. Seine Feuervögel hocken im Kreis wie Kinder bei einem Zauberkünstler, der nicht fertig wird. Das Feuer brennt nieder. Du erhebst dich nicht. Der Phoinix sieht die Asche an, dann dich, und stößt einen Schrei aus, den Erichthonios noch jahrelang im Schlaf hören wird.",
+          "Dann hört er auf zu warten. Endlich hatte er jemanden gefunden, der so misslungen war wie er, und nun das. Er bricht durch die Decke, durch die nächste und die übernächste. Die versteckten Wärter sehen das Licht und glauben, es werde Morgen. Über Elpis färbt sich der Himmel rot, und dieser eine Vogel steht tatsächlich jedes Mal wieder auf."
+        ],
+        "title": "Gleich steht es auf",
+        "reason": "Der Phoinix wartete den ganzen Tag, dass du dich aus der Asche erhebst"
+      },
+      "fr": {
+        "background": [
+          "L'hippokampos a regagné sa cage, la théorie tient. Érichthonios veut maintenant retrouver les autres geôliers, cachés sans doute plus bas dans les Limbes, s'ils vivent encore. Mais le couloir qui mène à eux n'en est plus un. Quelqu'un l'a changé par magie en désert ardent, avec des dunes, un ciel rouge et un horizon.",
+          "Il a été taillé sur mesure pour son occupant. Le protophénix est l'un des essais qui ont précédé le phénix, du temps où les anciens apprenaient encore à fabriquer un oiseau qui ne meurt pas. Celui-ci est né cruel. On l'a donc enfermé, et on en a fait un meilleur. Il a eu des siècles pour y réfléchir. Le vent brûle, le sable est devenu verre par endroits, et quelque chose d'immense tourne au-dessus de vous en traînant du feu."
+        ],
+        "defeat": [
+          "On ne se cache pas dans un désert conçu pour n'avoir pas d'ombre. Le protophénix fond sur vous depuis le soleil, une fois, deux fois, et au troisième passage il ne reste qu'un cercle noirci avec vous au milieu, qui fumez un peu. Il fait alors une chose étrange. Il se pose à côté de vous, replie les ailes, penche la tête, et attend.",
+          "Le feu, cet oiseau connaît. Les choses brûlent, ne bougent plus, puis se relèvent plus éclatantes. Il en a toujours été ainsi. Il attend donc que vous vous releviez. Au bout d'un moment, il se dit que la flamme était trop petite et vous rallume. Il vous évente. Il vous porte par le col en haut d'une dune et vous lâche, pour vous rappeler comment on vole. Vous roulez jusqu'en bas, et il dévale la pente derrière vous en poussant des cris d'encouragement.",
+          "Le soir venu, il a bâti un bûcher avec votre sac, vos bottes et les sangles de votre armure, et vous a disposé dessus avec un soin infini. Ses oiseaux de feu font cercle, comme des enfants devant un tour de magie qui traîne. Le feu s'éteint. Vous ne renaissez pas. Le protophénix regarde la cendre, vous regarde, et pousse un cri qu'Érichthonios entendra des années dans son sommeil.",
+          "Puis il cesse d'attendre. Il croyait avoir enfin trouvé un autre raté que lui, et on s'est moqué de lui. Il crève le plafond, puis le suivant, puis celui d'après. Les geôliers cachés voient la lumière et croient que c'est le matin. Au-dessus d'Elpis, le ciel rougit, et cet oiseau-là, lui, se relève à chaque fois."
+        ],
+        "title": "D'un instant à l'autre",
+        "reason": "Le protophénix a attendu en vain de vous voir renaître des cendres"
+      },
+      "zh": {
+        "background": [
+          "鱼尾海马怪回到了笼子里，理论得到了证实。接下来，埃里克特翁尼亚斯想去找他的同僚，如果他们还活着，应该就躲在边境之狱更深的地方。可是前面的回廊已经不再是回廊了。有人用魔法把它改成了一片燃烧的荒原，有沙丘，有红色的天空，甚至还有地平线。",
+          "这地方是给住户量身定做的。菲尼克司是不死鸟问世之前的试作品之一，那时古代人还在摸索怎样造出一只不会死的鸟。这一只生来残暴，于是被关了起来，人们另外造了一只更好的。关于这件事，它有漫长的岁月可以慢慢琢磨。风是烫的，沙子有些地方已经烧成了玻璃，一个巨大的影子正拖着火焰，在你头顶盘旋。"
+        ],
+        "defeat": [
+          "一片特意造得没有半点阴影的沙漠，是没处躲藏的。菲尼克司从太阳里扑下来，一次，两次，第三次过后，只剩一块焦黑的地面，你躺在正中间，微微冒着烟。然后，它做了件怪事。它落在你身旁，收起翅膀，歪着头，等着。",
+          "这只鸟对火再熟悉不过了。东西烧起来，不动了，接着就会更加明亮地站起来，向来如此。所以它在等你站起来。等了一阵，它觉得大概是火不够旺，又把你点了一遍，还用翅膀替你扇风。它叼着你的领子飞到沙丘顶上，一松嘴，好让你想起该怎么飞。你一路骨碌碌滚到底，它尖声叫着给你鼓劲，连蹦带跳地追了下来。",
+          "到了傍晚，它用你的行囊、靴子和铠甲上的皮带搭起一座火堆，把你端端正正摆在最上面。一群小火鸟围坐成圈，像一群孩子等着一场迟迟变不出来的戏法。火烧完了，你没有起来。菲尼克司看看灰，又看看你，叫了一声。往后许多年，埃里克特翁尼亚斯都会在梦里听见这个声音。",
+          "它不再等了。它还以为终于遇见了一个和自己一样的失败品，原来是一场空。它撞穿了天花板，又撞穿上面一层，再上面一层。躲藏着的狱卒们看见光，以为天亮了。厄尔庇斯的天空烧得通红，而这一只鸟，倒是真的每一次都能重新站起来。"
+        ],
+        "title": "说好的浴火重生呢",
+        "reason": "菲尼克司等了你一整天，灰烬里却什么也没有站起来"
+      }
+    }
+  },
+  {
+    "battles": [2147513755],
+    "note": "Asphodelos: The Fourth Circle - Hesperos",
+    "text": {
+      "en": {
+        "background": [
+          "The traitor has stepped into the light, and he bowed as he did so. Hesperos is keyward of Asphodelos, the man in charge of this whole circle, and Erichthonios remembers him as a gentle superior who was good even to the beasts. What stands before you now has fused itself with one of those beasts. He calls it being a hemitheos, half a god, and wears it like a costume.",
+          "He has done it all, he says, out of devotion to the great Lahabrea, and out of disgust for Lahabrea's son, who is so plainly unworthy of such a father. That son is Erichthonios, who cannot lift his head. Hesperos has had his stage set at the bottom of Asphodelos, red and deep. The thorns are in place and the lighting is to his taste. He has been rehearsing this scene for a long time. All it still lacks is someone to be slain in it."
+        ],
+        "defeat": [
+          "“No, no, no!” You have fallen too early, it seems, and on the wrong side. Hesperos claps his hands, the red curtain sweeps over you, and you are on your mark again with thorns around your ankles to keep you there. “From the entrance. With feeling, this time!” He strikes you down in the first act, and again in the second, and by the third you are so drained that he has to hold up your chin himself so that the balcony may see it.",
+          "There is no balcony. There are a dozen captive warders bound in their seats and forced to watch, and whoever does not applaud is given something to cry about. Erichthonios has the best place in the house. Hesperos plays to him alone, killing you with one eye on the front row. “Observe, boy, how even the extras disappoint your father.”",
+          "For the finale he bites into the red light, and it leaves you like wine leaving a glass. What is left makes poor scenery, but he is an economical manager. You are wheeled on as the corpse in other people's scenes, and then laid across the steps where the great villain may rest a boot while he speaks. He recites for an hour. In the pauses one can hear your helmet being used for the thunder.",
+          "The reviews, had there been any, would have been terrible. Themis is driven back out of the gates. No one is left who believes in Erichthonios, not even himself, and he goes willingly when he is led away downstairs, where someone has been asking for him. Hesperos takes eleven curtain calls. At each of them he lifts your hand along with his own, and makes you bow."
+        ],
+        "title": "A Minor Role",
+        "reason": "Hesperos made you die in three acts, and called you a bad actor"
+      },
+      "ja": {
+        "background": [
+          "裏切り者は光の中へ進み出て、ついでに一礼した。ヘスペロス。辺獄を預かる獄卒長であり、エリクトニオスの記憶では、獣にさえ優しい穏やかな上司だった男だ。目の前にいるのは、その獣の一体と己を融合させた者である。半神、ヘーミテオスと本人は呼び、舞台衣装のように着こなしている。",
+          "すべては偉大なるラハブレア様への崇敬ゆえ、と彼は語る。そして、その御方の子でありながらあまりに不出来な者への嫌悪ゆえだ、と。子とはエリクトニオスのことで、当人は顔を上げられずにいる。辺獄の底に、赤く奥行きのある舞台が整えられていた。茨の位置も、照明の加減も申し分ない。長く稽古を重ねてきた場面である。足りないのは、そこで殺される役だけだった。"
+        ],
+        "defeat": [
+          "「違う、違う、違う！」。倒れるのが早すぎ、しかも向きが逆だったらしい。ヘスペロスが手を叩くと赤い幕があなたの上をひと撫でし、気づけばまた立ち位置にいる。動けないよう、足首には茨が巻いてあった。「登場からだ。今度は心を込めて！」。一幕で斬られ、二幕でも斬られ、三幕になる頃には精も根も尽きて、二階席によく見えるようにと、彼が自分の手で顎を支えなければならなかった。",
+          "二階席などない。いるのは、椅子に縛られて見せられている獄卒が十人余り。拍手を怠った者には、泣く理由が与えられた。特等席はエリクトニオスである。ヘスペロスは彼ひとりに向けて演じ、最前列を横目で見ながらあなたを殺した。「ご覧、坊や。君の父上は、端役にまで恵まれない」",
+          "大詰めでは、赤い光があなたから抜けていった。杯から葡萄酒が減るように。残ったものは書き割りにもならなかったが、この座長は倹約家だった。よその場面の死体役として何度も運び込まれ、最後は階段に横たえられて、悪役が長台詞の間に片足を載せる台になった。独白は一時間続いた。間が空くと、あなたの兜が雷の効果音に使われているのが聞こえた。",
+          "評が出ていれば、散々だったろう。テミスは門の外へ押し戻された。エリクトニオスを信じる者は本人も含めて誰もいなくなり、下の階で呼んでいる者がいると告げられると、彼は逆らわずに連れられていった。カーテンコールは十一回。そのたびにヘスペロスは自分の手と一緒にあなたの手を掲げ、お辞儀をさせた。"
+        ],
+        "title": "大根役者の三幕",
+        "reason": "ヘスペロスの舞台で三度死んだのに、演技が下手だと罵られた"
+      },
+      "de": {
+        "background": [
+          "Der Verräter ist ins Licht getreten und hat sich dabei verbeugt. Hesperos leitet den Kreis Asphodelos, und Erichthonios kannte ihn als sanften Vorgesetzten, der selbst zu den Bestien gut war. Was nun vor dir steht, hat sich mit einer dieser Bestien verschmolzen. Er nennt es Hemitheos, halber Gott, und trägt es wie ein Kostüm.",
+          "Alles habe er aus Verehrung für den großen Lahabrea getan, sagt er, und aus Abscheu vor dessen Sohn, der eines solchen Vaters so offenkundig nicht würdig sei. Dieser Sohn ist Erichthonios, der den Kopf nicht mehr heben kann. Am Grund von Asphodelos hat Hesperos seine Bühne aufbauen lassen, rot und tief. Die Dornen sitzen, die Beleuchtung ist nach seinem Geschmack. Lange hat er für diese Szene geprobt. Es fehlt nur noch jemand, der darin erschlagen wird."
+        ],
+        "defeat": [
+          "„Nein, nein, nein!“ Du bist offenbar zu früh gefallen und zur falschen Seite. Hesperos klatscht in die Hände, der rote Vorhang streicht über dich hinweg, und schon stehst du wieder auf deiner Position, mit Dornen um die Knöchel, damit du dort bleibst. „Noch mal ab dem Auftritt. Diesmal mit Gefühl!“ Er erschlägt dich im ersten Akt, er erschlägt dich im zweiten, und im dritten bist du so leer, dass er dir selbst das Kinn hochhalten muss, damit man dich auch vom Rang aus sieht.",
+          "Einen Rang gibt es nicht. Es gibt ein Dutzend gefangene Wärter, an ihre Stühle gefesselt, und wer nicht klatscht, bekommt einen Grund zum Weinen. Den besten Platz hat Erichthonios. Nur für ihn spielt Hesperos, und während er dich tötet, schielt er in die erste Reihe. „Sieh hin, Junge. Sogar die Statisten enttäuschen deinen Vater.“",
+          "Im Finale weicht das rote Licht aus dir wie Wein aus einem Glas. Was übrig bleibt, taugt kaum als Kulisse, aber der Herr Direktor ist sparsam. Man rollt dich als Leiche in fremde Szenen und legt dich schließlich quer über die Stufen, damit der große Schurke beim Monolog einen Stiefel abstellen kann. Er deklamiert eine Stunde lang. In den Pausen hört man, wie hinter der Bühne dein Helm für den Donner herhält.",
+          "Die Kritiken wären vernichtend ausgefallen, hätte es welche gegeben. Themis wird bis vor die Pforten zurückgedrängt. Niemand glaubt mehr an Erichthonios, am wenigsten er selbst, und er geht freiwillig mit, als man ihn nach unten führt, wo jemand nach ihm verlangt. Elfmal tritt Hesperos vor den Vorhang. Jedes Mal hebt er mit der eigenen Hand auch deine und lässt dich verbeugen."
+        ],
+        "title": "Nur ein Statist",
+        "reason": "In drei Akten hat Hesperos dich erschlagen und dein Spiel bemängelt"
+      },
+      "fr": {
+        "background": [
+          "Le traître s'est avancé dans la lumière, et il en a profité pour saluer. Hespéros dirige les Limbes tout entiers, et Érichthonios gardait de lui le souvenir d'un supérieur plein de douceur, bon même avec les bêtes. Ce qui se tient devant vous a fusionné avec l'une d'elles. Il appelle cela être un hémithéos, un demi-dieu, et il le porte comme un costume.",
+          "Il a tout fait, dit-il, par dévotion pour le grand Lahabrea, et par dégoût du fils de celui-ci, si manifestement indigne d'un tel père. Ce fils, c'est Érichthonios, qui n'arrive plus à lever la tête. Au fond des Limbes, Hespéros a fait monter son décor, rouge et profond. Les ronces sont en place, l'éclairage est à son goût. Il répète cette scène depuis longtemps. Il n'y manque plus que quelqu'un à occire."
+        ],
+        "defeat": [
+          "« Non, non et non ! » Votre chute est venue trop tôt, paraît-il, et du mauvais côté. Hespéros frappe dans ses mains, le rideau rouge vous balaie, et vous revoilà à votre marque, des ronces aux chevilles pour que vous y restiez. « Reprenons à l'entrée. Avec du cœur, cette fois ! » Il vous abat au premier acte, il vous abat au deuxième, et au troisième il ne vous reste plus rien : il doit vous tenir lui-même le menton pour que le balcon vous voie.",
+          "De balcon, il n'y en a pas. Il y a une douzaine de geôliers captifs, ligotés sur leurs sièges, et qui n'applaudit pas reçoit une raison de pleurer. La meilleure place est pour Érichthonios. Hespéros ne joue que pour lui, et il vous tue en lorgnant le premier rang. « Regarde, petit. Même les figurants déçoivent ton père. »",
+          "Au dénouement, la lumière rouge vous quitte comme le vin quitte un verre. Ce qui reste fait un piètre décor, mais le directeur est économe. On vous roule sur scène en guise de cadavre dans les tableaux des autres, puis on vous étend en travers des marches, pour que le grand méchant puisse poser une botte pendant sa tirade. Il déclame une heure. Dans les silences, on entend votre casque qui sert à faire le tonnerre.",
+          "Les critiques auraient été affreuses, s'il y en avait eu. Thémis est repoussé jusqu'aux portes. Plus personne ne croit en Érichthonios, à commencer par lui-même, et il se laisse emmener sans résister vers les étages du bas, où quelqu'un le réclame. Hespéros revient saluer onze fois. À chacune, il lève votre main avec la sienne et vous fait faire la révérence."
+        ],
+        "title": "Rôle muet",
+        "reason": "Hespéros vous a fait mourir en trois actes, et trouvé mauvais"
+      },
+      "zh": {
+        "background": [
+          "叛徒走到了灯光下，还顺便鞠了一躬。赫斯珀洛斯，边境之狱的狱卒长，在埃里克特翁尼亚斯的记忆里，是个连对野兽都和颜悦色的上司。如今站在你面前的，却把自己和其中一头野兽融合在了一起。他管这叫半神，穿在身上就像穿一件戏服。",
+          "他说，这一切都是出于对伟大的拉哈布雷亚的崇敬，也出于对那位大人之子的厌恶，有那样的父亲，儿子竟如此不成器。他说的正是埃里克特翁尼亚斯，后者已经抬不起头来。在边境之狱的最底层，赫斯珀洛斯布置好了他的舞台，又红又深。荆棘摆在该摆的地方，灯光也合他的心意。这一幕他排练了很久，现在只缺一个被杀的角色。"
+        ],
+        "defeat": [
+          "“不对，不对，不对！”看来你倒得太早，方向也不对。赫斯珀洛斯拍拍手，猩红的幕布从你身上拂过，你又站回了原位，脚踝缠着荆棘，省得乱动。“从登场那里重来，这次带点感情！”第一幕他杀了你，第二幕又杀了你，到了第三幕，你已经被抽得空空荡荡，他只好亲手托着你的下巴，好让楼座的观众也看得见。",
+          "哪有什么楼座。只有十来个被俘的狱卒绑在椅子上，被迫看戏，谁不鼓掌，谁就会得到一个哭的理由。最好的位子留给了埃里克特翁尼亚斯。赫斯珀洛斯只演给他一个人看，一边杀你，一边斜眼瞟着第一排：“瞧啊，孩子，你父亲的戏里，连跑龙套的都这么让人失望。”",
+          "到了终场，红光从你身上退去，像酒从杯中一点点喝干。剩下的你连布景都算不上，好在这位班主很会过日子。你被推上台，在别人的戏里演尸体，最后横放在台阶上，好让大反派念独白时有地方搁脚。他念了足足一个钟头。停顿的间隙，听得见后台有人正敲着你的头盔打雷。",
+          "要是有剧评，一定惨不忍睹。特弥斯被逼退到门外。再也没有人相信埃里克特翁尼亚斯了，连他自己也不信，所以当人家说下面有人要见他时，他顺从地跟着走了。赫斯珀洛斯谢幕十一次，每一次都把你的手和他自己的一起高高举起，再按着你鞠躬。"
+        ],
+        "title": "跑龙套的",
+        "reason": "在赫斯珀洛斯的戏里死了三幕，还被嫌演技太差"
+      }
+    }
+  },
+  {
+    "battles": [2147513764],
+    "note": "Abyssos: The Fifth Circle - proto-Carbuncle",
+    "text": {
+      "en": {
+        "background": [
+          "A small familiar came to you in Asphodelos, introduced itself as Lahabrea, and confessed to everything. Then it vanished, leaving a son to wonder whether his father is capable of it. Erichthonios fears that he is. The chief keyward, he says, has long been choosing which creations are locked up here by how useful they might be to his own experiments.",
+          "The answer lies further down, in Abyssos. Its uppermost ward was built for poisons, and the guards wore masks. Something has cracked the tanks, the floor is slick, and the air makes your teeth ache. In the middle of it, washing a paw, sits the proto-Carbuncle. You have seen its descendants perched on arcanists' shoulders. This is the first draft, as tall as a house, venomous to the tips of its ears, and nobody has fed it in some time."
+        ],
+        "defeat": [
+          "It is the stillness before the pounce that should have warned you. The ruby on its brow lights up, the floor lights up with it, and when the glare has passed you are lying in something that hisses. Proto-Carbuncle sits down in front of you. It puts its head to one side. It lays a paw on your chest, lifts the paw, and sees what you will do.",
+          "When you crawl, it lets you crawl, very nearly to the stairs, and hooks you back by the belt. When you do not crawl it pats you, left, right, left, until something moves. At some point nothing does. It throws you into the air and startles at the thud. It stalks you from behind a broken tank, hindquarters wiggling, and kills you most convincingly four more times. Your armor comes off in the process, plate by plate, and goes skittering over the tiles, which is a splendid new game in itself.",
+          "Finally it remembers what food is for and takes a bite. The face it makes is one that every cat owner knows. Whatever you have eaten all your life, it does not agree with a creature raised on pure venom. It scrapes at the floor all around you, carefully, as though covering something up, gives your boot one last indignant sniff, and stalks off with its tail in the air.",
+          "Themis has to hold Erichthonios back from the rail. The warders they came for are somewhere beyond that ward and nobody can cross it. High above, behind the glass, a small familiar has watched to the end. It writes a line in its book, quite without malice. Subject unsuitable. Even as feed."
+        ],
+        "title": "Turned Up Its Nose",
+        "reason": "Proto-Carbuncle toyed with you for hours, then would not even eat you"
+      },
+      "ja": {
+        "background": [
+          "辺獄に小さな使い魔が現れ、ラハブレアと名乗り、すべては自分の仕業だと認めた。そして消えた。あとに残されたのは、父ならやりかねないのかと思い悩む息子である。やりかねない、とエリクトニオスは恐れていた。長官はかねてから、自分の実験に使えるかどうかで収監する創造物を選んでいたというのだ。",
+          "答えはさらに下、煉獄にある。その入口は毒を持つ生物のための隔離棟で、かつては見張りも面を着けていた。だが今は水槽が割れ、床はぬめり、息をするだけで歯が痛む。その真ん中で、プロトカーバンクルが前足を舐めていた。子孫なら見たことがある。巴術士の肩に乗る、あの愛らしい獣だ。こちらはその最初の下書きで、家ほどの背丈があり、耳の先まで毒に満ち、しばらく餌をもらっていない。"
+        ],
+        "defeat": [
+          "跳びかかる前の、あの静けさに気づくべきだった。額のルビーが灯り、床も一緒に灯る。まぶしさが去ったとき、あなたは音を立てて泡立つ何かの上に倒れていた。プロトカーバンクルは目の前に座り、首をかしげた。胸に前足を載せ、どけて、どうするか見ている。",
+          "這えば、這わせてくれた。階段のすぐ手前まで行かせてから、帯を引っかけて連れ戻す。這わなければ、何かが動くまで、右、左、右と叩いた。やがて何も動かなくなった。放り上げては落ちた音に自分で驚く。割れた水槽の陰で尻を振って狙いを定め、もう四回、見事にあなたを仕留めてみせた。その間に鎧は一枚ずつ剥がれ、床を滑っていく。それはそれで、また新しい遊びになった。",
+          "ようやく、食べるものだったことを思い出したらしい。ひと口噛む。猫を飼ったことのある者なら誰でも知っている、あの顔をした。混じりけのない毒で育った獣の口に、あなたは合わなかったのだ。それから周りの床を丹念に引っ掻いた。何かに砂をかけるような仕草で。最後に靴をひと嗅ぎして憤然と鼻を鳴らし、尻尾を立てて去っていった。",
+          "手すりから身を乗り出すエリクトニオスを、テミスが押さえている。捜していた獄卒たちはこの棟の向こうにいるが、もう誰も渡れない。はるか上の硝子の奥で、小さな使い魔が最後まで見届け、帳面に一行書き加えた。悪意はまるでなかった。検体、不適。餌としても。"
+        ],
+        "title": "またいで通られた",
+        "reason": "プロトカーバンクルに散々転がされた末、餌としても断られた"
+      },
+      "de": {
+        "background": [
+          "In Asphodelos erschien ein kleiner Vertrauter, stellte sich als Lahabrea vor und gestand alles. Dann verschwand er und ließ einen Sohn zurück, der sich fragt, ob er seinem Vater das zutraut. Erichthonios fürchtet: ja. Schon lange wähle der oberste Kerkermeister aus, welche Kreaturen hier eingesperrt werden, und zwar danach, was er für seine Versuche gebrauchen könne.",
+          "Die Antwort liegt weiter unten, in Abyssos. Dessen erster Trakt wurde für giftige Wesen gebaut, und die Wachen trugen Masken. Jetzt sind die Tanks geborsten, der Boden ist glitschig, und von der Luft schmerzen dir die Zähne. Mittendrin sitzt der Proto-Karfunkel und putzt sich eine Pfote. Seine Nachfahren kennst du von den Schultern der Hermetiker. Dies ist der erste Entwurf, haushoch, giftig bis in die Ohrenspitzen und seit einer Weile nicht gefüttert."
+        ],
+        "defeat": [
+          "Die Stille vor dem Sprung hätte dich warnen sollen. Der Rubin auf seiner Stirn leuchtet auf, der Boden leuchtet mit, und als du wieder sehen kannst, liegst du in etwas, das zischt. Der Proto-Karfunkel setzt sich vor dich hin und legt den Kopf schief. Er stellt dir eine Pfote auf die Brust, nimmt sie weg und schaut, was du tust.",
+          "Kriechst du, so lässt er dich kriechen, fast bis zur Treppe, und holt dich mit einer Kralle am Gürtel zurück. Kriechst du nicht, so tätschelt er dich, links, rechts, links, bis sich etwas rührt. Irgendwann rührt sich nichts mehr. Er wirft dich hoch und erschrickt über den Plumps. Er lauert dir hinter einem kaputten Tank auf, wackelt mit dem Hinterteil und erlegt dich noch viermal, sehr überzeugend. Dabei geht Platte um Platte deine Rüstung ab und schlittert über die Fliesen, was für sich genommen schon ein herrliches neues Spiel ist.",
+          "Endlich fällt ihm ein, wozu Futter da ist, und er beißt hinein. Das Gesicht, das er macht, kennt jeder, der eine Katze hält. Wer mit reinem Gift aufgezogen wurde, dem schmeckst du nicht. Sorgfältig scharrt er rund um dich auf dem Boden, als wolle er etwas zudecken, schnuppert noch einmal empört an deinem Stiefel und geht mit hoch erhobenem Schwanz davon.",
+          "Themis muss Erichthonios vom Geländer zurückhalten. Die Wärter, die sie suchen, sind irgendwo hinter diesem Trakt, und niemand kommt mehr hindurch. Hoch oben hinter der Scheibe hat ein kleiner Vertrauter bis zum Schluss zugesehen. Ganz ohne Bosheit trägt er eine Zeile in sein Buch ein: Subjekt ungeeignet. Auch als Futter."
+        ],
+        "title": "Naserümpfend",
+        "reason": "Stundenlang spielte der Proto-Karfunkel mit dir, dann verschmähte er dich"
+      },
+      "fr": {
+        "background": [
+          "Dans les Limbes, un petit familier s'est présenté sous le nom de Lahabrea et a tout avoué. Puis il a disparu, laissant un fils se demander si son père en est capable. Érichthonios craint que oui. Voilà longtemps, dit-il, que le grand geôlier choisit les créatures à enfermer ici selon l'usage qu'il pourrait en faire dans ses expériences.",
+          "La réponse se trouve plus bas, au Purgatoire. Le premier bloc y fut construit pour les créatures venimeuses, et les gardes portaient des masques. Les cuves sont maintenant fendues, le sol glisse, et l'air vous fait mal aux dents. Au milieu, le Proto-Carbuncle se lèche une patte. Ses descendants, vous les avez vus sur l'épaule des arcanistes. Voici le premier jet : haut comme une maison, toxique jusqu'au bout des oreilles, et que nul n'a nourri depuis un moment."
+        ],
+        "defeat": [
+          "Cette immobilité juste avant le bond aurait dû vous avertir. Le rubis s'allume sur son front, le sol s'allume avec lui, et quand l'éblouissement passe, vous baignez dans quelque chose qui siffle. Le Proto-Carbuncle s'assied devant vous et penche la tête. Il pose une patte sur votre poitrine, la retire, et regarde ce que vous allez faire.",
+          "Si vous rampez, il vous laisse ramper, presque jusqu'à l'escalier, puis vous ramène d'une griffe passée dans la ceinture. Si vous ne rampez pas, il tapote, gauche, droite, gauche, jusqu'à ce que quelque chose bouge. Vient un moment où plus rien ne bouge. Il vous jette en l'air et sursaute au bruit de la chute. Embusqué derrière une cuve crevée, l'arrière-train frétillant, il vous tue encore quatre fois, avec beaucoup de conviction. Votre armure y laisse ses plaques, qui filent sur le carrelage : un nouveau jeu magnifique.",
+          "Il se rappelle enfin à quoi sert la nourriture et mord dedans. La tête qu'il fait, tous ceux qui ont un chat la connaissent. Quand on a grandi au venin pur, vous n'êtes pas comestible. Il gratte soigneusement le sol tout autour de vous, comme pour recouvrir quelque chose, renifle une dernière fois votre botte d'un air outré et s'en va, la queue bien droite.",
+          "Thémis doit retenir Érichthonios à la rambarde. Les geôliers qu'ils cherchent sont quelque part au-delà de ce bloc, et plus personne ne peut le traverser. Tout en haut, derrière la vitre, un petit familier a regardé jusqu'au bout. Il note une ligne dans son carnet, sans la moindre malice. Sujet inapte. Y compris comme pâtée."
+        ],
+        "title": "Même pas mangeable",
+        "reason": "Le Proto-Carbuncle a joué des heures, puis fait la fine bouche"
+      },
+      "zh": {
+        "background": [
+          "边境之狱里出现了一只小小的使魔，自称拉哈布雷亚，承认一切都是自己干的，随后便消失了，留下一个儿子苦苦思索：父亲真的做得出这种事吗？埃里克特翁尼亚斯怕的是，做得出。他说，那位管理者早就在按对自己的实验有没有用处，来挑选该把哪些创造生物关进来了。",
+          "答案在更下面的炼净之狱。它最上面的一层是为毒物而建的，从前连守卫都戴着面罩。如今水槽裂了，地面滑腻腻的，空气吸进去连牙都疼。正中间坐着原型宝石兽，正在舔爪子。它的后代你见过，就是蹲在秘术师肩头的那种小东西。而这是最初的草稿：有一栋房子那么高，连耳朵尖都带毒，并且已经好一阵子没人喂了。"
+        ],
+        "defeat": [
+          "扑上来之前的那片安静，本该让你警觉的。它额头的红宝石亮了，地面跟着亮了，等强光过去，你已经躺在一摊嘶嘶作响的东西里。原型宝石兽在你面前坐下，歪着脑袋，把一只爪子放在你胸口，又拿开，看你会怎么办。",
+          "你爬，它就让你爬，快爬到楼梯口了，再勾着腰带把你捞回来。你不爬，它就拍你，左一下，右一下，直到有什么动了为止。后来什么都不动了。它把你抛起来，落地的响声反倒吓了它自己一跳。它躲在破水槽后面，扭着屁股瞄准，又煞有介事地猎杀了你四回。这当中铠甲一片片掉下来，在瓷砖上滑得老远，这本身又是个绝妙的新游戏。",
+          "最后它总算想起来食物是用来干什么的，咬了一口。它露出的那副表情，养过猫的人都认得。喝纯毒液长大的家伙，实在吃不惯你。它在你四周的地上仔仔细细地刨了一圈，像是要把什么东西埋起来，最后愤愤地闻了一下你的靴子，竖着尾巴走了。",
+          "特弥斯不得不拉住要翻过栏杆的埃里克特翁尼亚斯。他们要救的狱卒就在这一层的另一头，可再也没有人过得去了。高处的玻璃后面，一只小小的使魔从头看到了尾。它在本子上添了一行字，不带一丝恶意：实验体，不合格。当饲料也不合格。"
+        ],
+        "title": "连猫都嫌弃的剩饭",
+        "reason": "原型宝石兽把你玩了几个钟头，尝了一口，扭头就走"
+      }
+    }
+  },
+  {
+    "battles": [2147513768],
+    "note": "Abyssos: The Sixth Circle - Hegemone",
+    "text": {
+      "en": {
+        "background": [
+          "Lahabrea has come in person, and he has not come to argue. The creations of Pandæmonium are a danger to the star. The prison will therefore be destroyed, with all that is in it. Themis and Erichthonios ask him for one chance to show that the lost can be bound and saved instead, and after a silence the chief keyward grants it. One.",
+          "It is no easy one that he has picked. Abyssos had a keyward of its own, Hegemone, an artist among creators whose specialty was the parasite: the small life that moves into a larger one and redecorates. The man behind all this, who calls himself Hephaistos, has made her into a hemitheos and left her here to bar the way. Her ward looks deserted. It is not. Everything that used to live here in jars lives in her now, and she is looking for someone to put it in next."
+        ],
+        "defeat": [
+          "She hardly troubles to fight you. She considers you as one considers a house. A flick of her fingers, and something wet lands between your shoulder blades and puts down roots. It is followed by a second with a serpent's head and a third with wings, and they get to work on the spot, pulling you left, pulling you right, biting one another over who is to steer. You walk into a pillar. You walk into it again. Hegemone makes a note on the tenants' behavior.",
+          "When you go down she crouches at the edge of the light to watch the new home settle in. This is the moment she loves. But the serpent lifts its head out of your collar, tastes the air, and looks back at its maker with unmistakable reproach. Then it climbs out. The winged one follows, shaking itself. The smallest goes last. It has even tidied up behind it.",
+          "Hegemone is speechless. She has housed them in slugs and in dead wood, and never has one given notice. She bends down, raps on your breastplate with her knuckle, and listens. “Drafty,” she decides. She has your armor carried off, for a shell is at least a shell, and for what remains she finds a tall jar with a lid. The label takes some thought. In the end she writes HOST, and after it, in smaller letters, REFUSED.",
+          "One chance was agreed on. Lahabrea looks at the jar, then at his son, and does not say that he told him so, which is worse. He raises his hand. On that day Pandæmonium burns from the deepest circle to the gates, with its beasts, with its warders, and with the answer to everything you came to ask. The fire is very hot and very clean. Only the jar, being excellent glass, comes through it without a crack."
+        ],
+        "title": "Uninhabitable",
+        "reason": "Even Hegemone's parasites moved out of you, so she put you in a jar"
+      },
+      "ja": {
+        "background": [
+          "ラハブレアが自ら現れた。議論をしに来たのではない。パンデモニウムの創造物は星を脅かす。ゆえに獄ごと、中身もろとも消し去る。テミスとエリクトニオスは、堕ちた者も封じて救えると示す機会を請うた。長い沈黙のあと、長官は認めた。一度だけだ、と。",
+          "選ばれた相手は容易ではない。煉獄を預かる獄卒長ヘーゲモネーは、創造者の中でも指折りの芸術家で、得意としたのは寄生生物だった。大きな命に移り住んで、模様替えをする小さな命である。すべての黒幕、ヘファイストスを名乗る男が彼女を半神に変え、番人として残していった。隔離棟は無人に見える。そうではない。かつて瓶の中にいたものはみな、今は彼女の中に棲んでいる。そして彼女は、次の住まいを探していた。"
+        ],
+        "defeat": [
+          "戦っている気配すらなかった。ヘーゲモネーは、家を下見するような目であなたを見た。指先がひと弾き、肩甲骨の間に湿ったものが張りつき、根を下ろす。蛇の頭をしたのが二匹目、羽のあるのが三匹目。さっそく仕事にかかり、左へ引き、右へ引き、誰が舵を取るかで噛み合っている。あなたは柱に歩いてぶつかった。もう一度ぶつかった。彼女は入居者の行動を書き留めた。",
+          "あなたが倒れると、彼女は明かりの縁にしゃがみ込み、新居に落ち着く様子を見守った。いちばん好きな瞬間なのだ。だが蛇は襟から首を出し、あたりの空気を舐め、恨みがましい目で創造主を振り返った。そして出ていった。羽のあるのも身震いしながらあとに続く。いちばん小さいのが最後に出た。きちんと片付けまで済ませて。",
+          "ヘーゲモネーは言葉を失った。ナメクジにも、枯れ木にも住まわせてきたが、退去を申し出た者など一匹もいない。身をかがめ、胸当てを拳の節で叩いて耳を澄ます。「隙間風ね」と結論した。殻なら何かの役に立つと鎧は運び去られ、残りのために、蓋つきの背の高い瓶がひとつ用意された。札の文句には少し悩んだ。結局、「宿主」と書き、その下に小さく「入居拒否」と書き足した。",
+          "約束は、一度だけだった。ラハブレアは瓶を見て、息子を見た。だから言ったのだ、とは言わなかった。そのほうがこたえた。彼が手を上げる。その日、パンデモニウムは最下層から正門まで、獣も、獄卒も、あなたが求めてきた答えもろとも燃えた。とても熱く、とても清らかな火だった。質のいい硝子でできたあの瓶だけが、ひびひとつなく焼け残った。"
+        ],
+        "title": "入居お断り物件",
+        "reason": "ヘーゲモネーの寄生生物にまで逃げ出され、瓶詰めにされた"
+      },
+      "de": {
+        "background": [
+          "Lahabrea ist persönlich erschienen, und nicht, um zu diskutieren. Die Kreaturen des Pandæmoniums gefährden den Stern, also wird das Gefängnis vernichtet, mit allem, was darin ist. Themis und Erichthonios bitten um eine Gelegenheit, zu beweisen, dass man die Verlorenen auch binden und retten kann. Nach langem Schweigen gewährt der oberste Kerkermeister sie ihnen. Eine einzige.",
+          "Leicht hat er es euch nicht gemacht. Abyssos hatte eine eigene Leiterin, Hegemone, eine Künstlerin unter den Schöpfern, deren Fach die Parasiten waren: kleines Leben, das in größeres einzieht und umräumt. Der Mann hinter alldem, der sich Hephaistos nennt, hat sie zum Hemitheos gemacht und als Wache zurückgelassen. Ihr Trakt wirkt verlassen. Er ist es nicht. Was früher in Gläsern lebte, lebt jetzt in ihr, und sie sucht eine Bleibe für den nächsten Schwung."
+        ],
+        "defeat": [
+          "Richtig kämpfen mag sie gar nicht. Sie mustert dich, wie man ein Haus besichtigt. Ein Fingerschnippen, und etwas Nasses klatscht dir zwischen die Schulterblätter und schlägt Wurzeln. Ein zweites mit Schlangenkopf folgt und ein drittes mit Flügeln. Sie machen sich sofort an die Arbeit, zerren dich nach links, zerren dich nach rechts und beißen sich darum, wer lenken darf. Du läufst gegen eine Säule. Du läufst noch einmal dagegen. Hegemone notiert das Verhalten der Mieter.",
+          "Als du liegst, hockt sie sich an den Rand des Lichts, um beim Einzug zuzusehen. Das ist ihr der liebste Moment. Doch die Schlange reckt den Kopf aus deinem Kragen, züngelt und blickt sich mit unverkennbarem Vorwurf nach ihrer Schöpferin um. Dann klettert sie heraus. Das geflügelte Ding folgt und schüttelt sich. Das kleinste kommt zuletzt. Es hat sogar noch aufgeräumt.",
+          "Hegemone fehlen die Worte. In Schnecken hat sie ihre Geschöpfe schon untergebracht und in totem Holz, und keines hat je gekündigt. Sie beugt sich vor, klopft mit dem Knöchel auf deinen Brustpanzer und lauscht. „Zugig“, befindet sie. Die Rüstung lässt sie forttragen, denn eine Schale ist immerhin eine Schale, und für den Rest findet sich ein hohes Glas mit Deckel. Über das Etikett denkt sie eine Weile nach. Schließlich schreibt sie WIRT darauf und darunter, etwas kleiner, ABGELEHNT.",
+          "Vereinbart war eine Gelegenheit. Lahabrea betrachtet das Glas, dann seinen Sohn, und sagt nicht, er habe es ja gewusst, was schlimmer ist. Er hebt die Hand. An diesem Tag brennt das Pandæmonium vom tiefsten Kreis bis zu den Pforten, mit seinen Bestien, mit seinen Wärtern und mit der Antwort auf alles, was du fragen wolltest. Es ist ein sehr heißes, sehr sauberes Feuer. Nur das Glas übersteht es ohne Sprung. Es war gute Ware."
+        ],
+        "title": "Unbewohnbar",
+        "reason": "Selbst Hegemones Parasiten zogen wieder aus, da kamst du ins Glas"
+      },
+      "fr": {
+        "background": [
+          "Lahabrea est venu en personne, et pas pour débattre. Les créatures du Pandæmonium menacent la planète. La prison sera donc détruite avec tout ce qu'elle contient. Thémis et Érichthonios le supplient de leur laisser prouver que l'on peut lier et sauver les égarés. Après un long silence, le grand geôlier leur accorde une chance. Une seule.",
+          "Il ne l'a pas choisie facile. Le Purgatoire avait sa propre responsable, Hégémone, artiste entre tous les créateurs, dont la spécialité était le parasite : une petite vie qui s'installe dans une grande et change la décoration. Celui qui est derrière tout cela, et qui se fait appeler Héphaïstos, a fait d'elle une hémithéos et l'a laissée là pour garder le passage. Son bloc paraît désert. Il ne l'est pas. Tout ce qui vivait en bocal vit désormais en elle, et elle cherche un logement pour la suite."
+        ],
+        "defeat": [
+          "Elle se donne à peine la peine de combattre. Elle vous regarde comme on visite une maison. Une chiquenaude, et quelque chose de mouillé se colle entre vos omoplates et prend racine. Un deuxième suit, à tête de serpent, puis un troisième, ailé. Ils se mettent aussitôt à l'ouvrage, tirent à gauche, tirent à droite, se mordent pour savoir qui tiendra la barre. Vous marchez droit dans une colonne. Vous y retournez. Hégémone consigne le comportement des locataires.",
+          "Quand vous tombez, elle s'accroupit au bord de la lumière pour assister à l'emménagement. C'est l'instant qu'elle préfère. Mais le serpent sort la tête de votre col, goûte l'air et se retourne vers sa créatrice avec un reproche évident. Puis il s'en va. L'ailé le suit en s'ébrouant. Le plus petit part en dernier. Il a même fait le ménage.",
+          "Hégémone en reste sans voix. Elle en a logé dans des limaces, elle en a logé dans du bois mort, et jamais un seul n'avait donné congé. Elle se penche, toque sur votre plastron et tend l'oreille. « Plein de courants d'air », conclut-elle. Elle fait emporter l'armure, car une coquille reste une coquille, et trouve pour le reste un grand bocal à couvercle. L'étiquette la fait hésiter. Elle finit par écrire HÔTE, et dessous, en plus petit, REFUSÉ.",
+          "Une chance, c'était convenu. Lahabrea regarde le bocal, puis son fils, et ne dit pas qu'il l'avait prévu, ce qui est pire. Il lève la main. Ce jour-là, le Pandæmonium brûle du dernier cercle jusqu'aux portes, avec ses bêtes, avec ses geôliers, avec la réponse à tout ce que vous veniez demander. C'est un feu très chaud et très propre. Seul le bocal en réchappe sans une fêlure. C'était du bon verre."
+        ],
+        "title": "Insalubre",
+        "reason": "Les parasites d'Hégémone ont déménagé, elle vous a mis en bocal"
+      },
+      "zh": {
+        "background": [
+          "拉哈布雷亚亲自来了，而且不是来讨论的。万魔殿的创造生物危及星球，所以监狱必须销毁，连同里面的一切。特弥斯和埃里克特翁尼亚斯恳求他给一次机会，让他们证明堕落者也可以被封印、被拯救。沉默许久，这位管理者点了头。只有一次。",
+          "他挑的对手可不轻松。炼净之狱原有自己的狱卒长赫革摩涅，创造者中的艺术家，最拿手的是寄生生物，也就是搬进别人身体里、再重新装修一番的小生命。幕后那个自称赫淮斯托斯的人把她变成了半神，留在这里挡路。她的隔离层看起来空无一人，其实不然。从前住在瓶子里的东西，如今全都住在她身上，而她正在给下一批房客找住处。"
+        ],
+        "defeat": [
+          "她几乎懒得和你打，看你的眼神就像在看一栋待租的房子。手指一弹，一团湿漉漉的东西贴上你的肩胛，扎下了根。第二只长着蛇头，第三只长着翅膀，当场就开工了，一个往左拽，一个往右扯，还为了谁来掌舵互相撕咬。你走着走着撞上了柱子，接着又撞了一次。赫革摩涅记下了房客们的表现。",
+          "你倒下以后，她蹲在光亮的边缘，等着看新居入住的情形。这是她最喜欢的时刻。可是那条蛇从你领口探出头，吐着信子尝了尝空气，回过头来，用分明是埋怨的眼神看着自己的造物主。然后它搬走了。带翅膀的那只抖抖身子，也跟着走了。最小的那只走在最后，甚至还替你打扫干净了。",
+          "赫革摩涅哑口无言。她让它们住过鼻涕虫，也住过枯木头，从来没有哪一只提出过退房。她俯下身，用指节敲了敲你的胸甲，侧耳细听。“漏风。”她下了结论。铠甲她叫人搬走了，好歹算个壳，至于剩下的，她找来一只带盖的高瓶子。标签该怎么写，她想了一会儿，最后写上“宿主”，底下又用小字添了两个字：“拒收”。",
+          "说好了只有一次机会。拉哈布雷亚看看瓶子，又看看儿子，没有说“我早就告诉过你”，这比说了还难受。他抬起了手。那一天，万魔殿从最底层一直烧到正门，连同那些怪物，那些狱卒，还有你想要追问的一切答案。那是一场很烫、很干净的火。只有那只瓶子完好无损，到底是上等的玻璃。"
+        ],
+        "title": "房客集体退租",
+        "reason": "连赫革摩涅的寄生虫都从你身上搬走了，她只好把你装进瓶子"
+      }
+    }
+  },
+  {
+    "battles": [2147513766],
+    "note": "Abyssos: The Seventh Circle - Agdistis",
+    "text": {
+      "en": {
+        "background": [
+          "Erichthonios is gone. A voice got into his head, turned him round, and walked him down into Tartaros, the deepest circle, while his friends looked on. Lahabrea has at last stopped speaking of the prison as a thing to be burned. He has started to speak of his son.",
+          "The way down leads through Agdistis. She was keyward of the last circle and its finest mage, and when Hephaistos had finished with her there was not much left that could still be called she. What grows in the ward now is a tree, in the same sense in which the sea is a puddle. Its boughs bear fruit, and the fruit hatches. The approach is laced with snares that would kill anyone woven from ancient aether, which leaves only you, thin and unremarkable as you are. Themis asks you for one kindness: let her soul go home."
+        ],
+        "defeat": [
+          "The tree does not seem to notice that it is being attacked. A fruit drops, splits, and a bull comes out of it fully grown and in a bad mood. Another drops, and there are birds. You run along a bough as wide as a road, and the bough simply turns over. When you have fallen through all the branches there are, a root picks you up, quite gently, by the straps on your back.",
+          "It hangs you among the fruit. This may be a mistake, or it may be all that is left of Agdistis the gardener. You dangle there between two unripe minotaurs, swaying. The birds peck at you to see whether you are ready. Every few hours the bough shakes itself, you fall with a thump, and the bull comes trotting up full of hope, turns you over with a horn, snuffles, and trots off again. Then the root hangs you back in your place, to give you a bit longer.",
+          "Your gear ripens before you do. The buckles loosen, a boot falls, then the other, then the breastplate, and each time the whole menagerie comes running. By the second week the beasts have names for nothing but know you by sight, and walk underneath you without looking up. You are the one that never comes to anything. There is one on every tree.",
+          "Beneath the roots Hephaistos has no more need to hurry. He has the boy, he has the hidden laboratory, and above him the only door is guarded by an orchard. Lahabrea stands before the snares until his robe is in tatters, and not one of his great spells will carry him across. Agdistis is never set free. Sometimes in the night the tree bends low over you, as if trying to remember a word."
+        ],
+        "title": "Unripe",
+        "reason": "Agdistis hung you among her fruit, but you never came to anything"
+      },
+      "ja": {
+        "background": [
+          "エリクトニオスがいなくなった。頭の中に入り込んだ声が彼の踵を返させ、仲間の見ている前で、最下層へと歩いて連れ去ったのだ。ラハブレアは、焼き払うべき獄の話をしなくなった。代わりに、息子の話をするようになった。",
+          "道はアグディスティスを越えた先にしかない。最下層を預かる獄卒長にして、並ぶ者のない魔道士だった。ヘファイストスの実験が終わったとき、「彼女」と呼べるものはほとんど残っていなかった。今この隔離棟に生えているのは樹である。海を水たまりと呼ぶなら、の話だが。枝には実がなり、実からは獣が孵る。そこへ至る道には古代人のエーテルに反応する罠が張り巡らされ、近づけるのは、薄くて取るに足りないあなただけだ。テミスの頼みはひとつ。彼女の魂を、帰してやってほしい。"
+        ],
+        "defeat": [
+          "攻撃されていることに、樹は気づいてもいないようだった。実がひとつ落ちて割れ、育ち切った不機嫌な牛が出てくる。もうひとつ落ちれば鳥の群れだ。街道ほどもある枝の上を走ると、枝のほうがくるりと裏返った。ありったけの枝に当たりながら落ちた先で、根があなたの背負い紐を引っかけ、意外なほどそっと拾い上げた。",
+          "そして、実の間に吊るした。間違えたのかもしれないし、園丁だったアグディスティスの名残なのかもしれない。熟していない牛頭が二つ並ぶその間で、あなたは揺れている。鳥が食べ頃かどうかつつきに来る。何時間かに一度、枝が身震いをしてあなたを落とす。すると牛が期待に満ちて駆け寄り、角で裏返し、匂いを嗅いで、また戻っていく。もう少し置いておこうというのか、根はそのたび、あなたを元の場所に掛け直した。",
+          "先に熟したのは装備のほうだった。留め金が緩み、靴が落ち、もう片方が落ち、胸当てが落ちて、そのたびに獣たちが総出で走ってくる。二週目にもなると、誰もが見慣れて、上も見ずに下を通り過ぎるようになった。いつまで経ってもものにならない実。どんな樹にも、ひとつはある。",
+          "根の下では、ヘファイストスにもう急ぐ理由がなかった。手元には息子と隠された研究棟があり、唯一の入口は果樹園が守っている。ラハブレアはローブが裂けるまで罠の前に立ち続けたが、彼の大魔法のどれひとつとして、そこを渡らせてはくれなかった。アグディスティスは解き放たれない。夜になるとときおり、樹があなたの上に低く枝を垂れる。何かの言葉を思い出そうとするように。"
+        ],
+        "title": "熟さない実",
+        "reason": "アグディスティスの枝に吊るされたが、いつまでも熟さなかった"
+      },
+      "de": {
+        "background": [
+          "Erichthonios ist fort. Eine Stimme drang in seinen Kopf, drehte ihn um und ließ ihn vor den Augen seiner Freunde hinab in den tiefsten Kreis gehen, nach Tartaros. Lahabrea redet seitdem nicht mehr von einem Gefängnis, das man niederbrennen müsse. Er redet von seinem Sohn.",
+          "Der Weg hinab führt durch Agdistis. Sie leitete den letzten Kreis und war dessen größte Magierin, und als Hephaistos mit ihr fertig war, gab es nicht mehr viel, was man noch „sie“ nennen konnte. Was in diesem Trakt wächst, ist ein Baum, so wie das Meer eine Pfütze ist. Er trägt Früchte, und aus den Früchten schlüpft etwas. Der Zugang ist voller Fallen, die jeden töten, der aus dem Äther der Alten gewebt ist. Bleibst nur du, dünn und unscheinbar. Themis bittet dich um einen einzigen Gefallen: Lass ihre Seele heimkehren."
+        ],
+        "defeat": [
+          "Der Baum scheint gar nicht zu merken, dass er angegriffen wird. Eine Frucht fällt, platzt auf, und heraus kommt ein Stier, ausgewachsen und schlecht gelaunt. Noch eine fällt, und es sind Vögel. Du rennst über einen Ast, so breit wie eine Landstraße, und der Ast dreht sich einfach um. Als du durch sämtliche Zweige gefallen bist, die es gibt, hebt dich eine Wurzel auf, beinahe behutsam, an den Riemen auf deinem Rücken.",
+          "Sie hängt dich zwischen die Früchte. Vielleicht ein Versehen, vielleicht ist das alles, was von der Gärtnerin Agdistis noch übrig ist. Da baumelst du zwischen zwei unreifen Minotauren. Die Vögel picken dich an, um zu prüfen, ob du schon so weit bist. Alle paar Stunden schüttelt sich der Ast, du plumpst herunter, und der Stier trabt voller Hoffnung herbei, wendet dich mit einem Horn, schnüffelt und trabt wieder ab. Dann hängt die Wurzel dich zurück. Es dauert eben noch etwas.",
+          "Deine Ausrüstung wird vor dir reif. Die Schnallen lockern sich, ein Stiefel fällt, dann der andere, dann der Brustpanzer, und jedes Mal kommt die ganze Menagerie gelaufen. In der zweiten Woche gehen die Tiere unter dir durch, ohne aufzublicken. Du bist die eine Frucht, aus der nie etwas wird. Jeder Baum hat so eine.",
+          "Unter den Wurzeln muss Hephaistos sich nicht mehr beeilen. Er hat den Jungen, er hat sein verborgenes Labor, und die einzige Tür bewacht ein Obstgarten. Lahabrea steht vor den Fallen, bis seine Robe in Fetzen hängt, und keiner seiner großen Zauber trägt ihn hinüber. Agdistis kommt nicht frei. In manchen Nächten neigt sich der Baum tief zu dir herab, als versuchte er, sich an ein Wort zu erinnern."
+        ],
+        "title": "Fallobst",
+        "reason": "Agdistis hängte dich zwischen ihre Früchte, doch du wurdest nie reif"
+      },
+      "fr": {
+        "background": [
+          "Érichthonios a disparu. Une voix est entrée dans sa tête, lui a fait faire demi-tour et l'a conduit tout au fond, au dernier cercle, sous les yeux de ses amis. Lahabrea ne parle plus d'une prison à brûler. Il s'est mis à parler de son fils.",
+          "Le chemin passe par Agdistis. Elle dirigeait ce dernier cercle et en était la plus grande mage, et quand Héphaïstos en eut fini avec ses expériences, il ne restait plus grand-chose que l'on puisse encore appeler « elle ». Ce qui pousse dans ce bloc est un arbre, au sens où la mer est une flaque. Ses branches portent des fruits, et les fruits éclosent. L'accès est semé de pièges mortels pour quiconque est tissé d'éther ancien. Il ne reste que vous, avec votre éther si mince. Thémis vous demande une seule bonté : laissez son âme rentrer chez elle."
+        ],
+        "defeat": [
+          "L'arbre ne semble pas remarquer qu'on l'attaque. Un fruit tombe, se fend, et il en sort un taureau adulte et de mauvaise humeur. Un autre tombe, et ce sont des oiseaux. Vous courez sur une branche large comme une route, et la branche se retourne, tout simplement. Quand vous avez traversé dans votre chute toutes les ramures qui existent, une racine vous ramasse, presque avec douceur, par les sangles de votre dos.",
+          "Elle vous accroche parmi les fruits. C'est peut-être une erreur, ou peut-être tout ce qui reste d'Agdistis la jardinière. Vous vous balancez entre deux minotaures encore verts. Les oiseaux vous donnent du bec pour savoir si vous êtes à point. Toutes les quelques heures, la branche s'ébroue, vous tombez avec un bruit mat, et le taureau accourt, plein d'espoir, vous retourne d'une corne, flaire, et s'en retourne au trot. La racine vous raccroche alors à votre place. Encore un peu de patience.",
+          "Votre équipement mûrit avant vous. Les boucles se relâchent, une botte tombe, puis l'autre, puis le plastron, et chaque fois toute la ménagerie rapplique. Dès la deuxième semaine, les bêtes passent dessous sans lever la tête. Vous êtes le fruit qui ne donne rien. Il y en a un sur chaque arbre.",
+          "Sous les racines, Héphaïstos n'a plus de raison de se presser. Il tient le garçon, il tient son laboratoire secret, et la seule porte est gardée par un verger. Lahabrea reste devant les pièges jusqu'à ce que sa robe soit en lambeaux, et aucun de ses grands sorts ne le fait passer. Agdistis n'est pas délivrée. Certaines nuits, l'arbre se penche très bas au-dessus de vous, comme s'il cherchait un mot."
+        ],
+        "title": "Pas encore mûr",
+        "reason": "Agdistis vous a suspendu parmi ses fruits, mais rien n'est venu"
+      },
+      "zh": {
+        "background": [
+          "埃里克特翁尼亚斯不见了。一个声音钻进他的脑子，让他转过身，在同伴们的眼前一步步走下了最底层的绝地之狱。从那以后，拉哈布雷亚不再谈论一座该烧掉的监狱，他开始谈论他的儿子。",
+          "下去的路要经过阿格狄斯提斯。她是最底层的狱卒长，也是那里最出色的魔道士。等赫淮斯托斯的实验做完，还能称作“她”的部分已经所剩无几。如今长在隔离层里的是一棵树，如果大海也能叫水坑的话。枝头结着果实，果实里会孵出东西来。通道上布满了陷阱，凡是由古代人的以太构成的，碰上就死，能走过去的只有你，因为你够稀薄，也够不起眼。特弥斯只拜托你一件事：让她的灵魂回家。"
+        ],
+        "defeat": [
+          "那棵树似乎根本没注意到有人在攻击它。一颗果子掉下来，裂开，走出一头发育完全、心情恶劣的公牛。又掉下一颗，飞出来一群鸟。你在一根宽得像大路的树枝上奔跑，树枝干脆翻了个身。你把所有能撞的枝杈都撞了一遍，落到底下，一条树根勾住你背后的系带，几乎可以说是轻手轻脚地把你捡了起来。",
+          "它把你挂在了果子中间。也许是弄错了，也许这就是园丁阿格狄斯提斯仅存的一点习惯。你晃晃悠悠地吊在两颗没熟的牛头人之间。鸟儿飞来啄你，看看熟了没有。每隔几个钟头，树枝抖一抖，你啪嗒一声掉下去，公牛便满怀希望地小跑过来，用角把你翻个面，闻一闻，又跑开了。树根再把你挂回原处，意思是还得再等等。",
+          "你的装备倒是先熟了。搭扣松开，掉下一只靴子，又掉下另一只，然后是胸甲，每掉一样，满园的野兽都会跑来看。到了第二个星期，它们从你底下经过时连头都不抬了。你就是那颗永远长不成的果子，每棵树上都有这么一颗。",
+          "树根下面，赫淮斯托斯再也不必着急了。那个孩子在他手里，秘密的实验区也在他手里，而唯一的入口有一座果园替他看着。拉哈布雷亚在陷阱前站到长袍都成了碎布，他那些伟大的魔法没有一个能把他送过去。阿格狄斯提斯始终没有得到解脱。有些夜里，树会低低地向你俯下身来，像是在努力想起某个词。"
+        ],
+        "title": "树上那颗生果子",
+        "reason": "阿格狄斯提斯把你挂在枝头，等了又等，你始终没有熟"
+      }
+    }
+  }
+]

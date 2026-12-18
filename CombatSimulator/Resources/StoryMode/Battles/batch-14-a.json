@@ -1,0 +1,222 @@
+[
+  {
+    "battles": [
+      2147503744,
+      2147503745
+    ],
+    "note": "Everkeep / Everkeep (Extreme) - Zoraal Ja at the summit",
+    "text": {
+      "en": {
+        "background": [
+          "Where the top of the tower should be, there is open sky and a gate large enough to swallow a city. Beneath it stands Zoraal Ja. They called him the Resilient Son, the child who should never have been born, and he has spent his life trying to deserve the miracle. He lost the throne of Tuliyollal to a sister he despised. He cut down his father and found that it proved nothing. Now he has poured the souls of his own subjects into himself, and his body is coming apart at the seams to make room.",
+          "Wuk Lamat steps forward to speak to her brother one last time. He has nothing left to say to her. Behind you, small and quite alone, stands the boy Gulool Ja, who only wanted a father. The King of Resolve draws both his blades."
+        ],
+        "defeat": [
+          "He fights the way other men dig a grave: evenly, without joy, looking past you at the gate. You land a blow that would have felled a colossus. He glances at it as one glances at rain. “You, then, are what my father admired. And my sister. And all that rabble below.” The next stroke carries you the length of the summit. He walks after you at the same pace as before, and each time you rise he seems a little more disappointed, as though you were an answer he had already crossed out.",
+          "In the end he plants one sword through your cloak and into the stone to keep you where you are, and uses your back as a step, since you lie between him and the gate and he sees no reason to walk around. He does not take your weapon. He tells a soldier to take it, then tells him not to bother. Nothing here, he says, is worth hanging on a wall.",
+          "Wuk Lamat breaks her axe on him and is thrown down beside you. He leaves her alive, because somebody must tell Tuliyollal that there is no further need to resist. The boy has not moved. He looks at his father, then at you, then at the sword that pins you, and tries to pull it out with both hands, and cannot. The gate opens wider. Behind it lies world after world that has never heard of Zoraal Ja, and he walks into the light to be acknowledged by every one of them."
+        ],
+        "title": "Crossed Out",
+        "reason": "Zoraal Ja used you as a step to the gate and called you not worth keeping"
+      },
+      "ja": {
+        "background": [
+          "塔の頂があるはずの場所には、剥き出しの空と、街ひとつ呑み込めそうな巨大な門があった。その下にゾラージャが立っている。生まれるはずのなかった奇跡の子。その奇跡に値する者であろうとして、男は生涯を費やしてきた。見下していた妹にトライヨラの王座を奪われ、父を斬っても、何ひとつ証明できなかった。いまや自国の民の魂を己に注ぎ込み、それを収めるために、肉体はあちこちで綻び始めている。",
+          "ウクラマトが進み出て、兄に最後の言葉をかける。返す言葉など、男にはもう残っていない。あなたの後ろには、小さなグルージャがひとりで立っていた。ただ父親がほしかっただけの子供だ。武王は、二振りの剣を抜いた。"
+        ],
+        "defeat": [
+          "墓でも掘るような戦い方だった。淡々と、喜びもなく、あなたの肩越しに門だけを見ている。巨人でも倒れるはずの一撃が決まった。男は雨粒でも見るように、それを一瞥する。「これが、父上の認めた者か。妹も、下の有象無象も、こんなものを」。次の一太刀で、最上層の端まで運ばれた。追ってくる足取りは変わらない。立ち上がるたび、その目に失望が増す。とうに線を引いて消した答えを、もう一度見せられたかのように。",
+          "最後に男は片方の剣を、あなたの外套ごと石へ突き立てて縫いとめた。そして背中を踏み台にした。門までの道にあなたが転がっていて、回り道をする理由がなかったからだ。武器は奪わない。兵に拾えと命じ、すぐに、やはり要らぬと取り消した。壁に飾るほどのものは、ここには何もない、と。",
+          "ウクラマトは斧が砕けるまで打ちかかり、あなたの隣に投げ出された。命は取られなかった。もう抗う必要はないと、トライヨラへ伝える者が要るからだ。グルージャは動かずにいた。父を見て、あなたを見て、あなたを縫いとめる剣を見る。それから小さな両手で引き抜こうとして、抜けなかった。門が広がっていく。その向こうには、ゾラージャの名を知らない世界が、いくつも連なっている。そのすべてに認めさせるために、男は光の中へ歩いていった。"
+        ],
+        "title": "線を引いて消された答え",
+        "reason": "ゾラージャの踏み台にされ、飾る価値もないと言い捨てられた"
+      },
+      "de": {
+        "background": [
+          "Wo die Spitze des Turms sein sollte, sind nur offener Himmel und ein Tor, das eine Stadt verschlucken könnte. Darunter steht Zoraal Ja. Er war das Wunderkind, das nie hätte geboren werden dürfen, und sein Leben lang wollte er sich dieses Wunder verdienen. Er verlor den Thron von Tuliyollal an eine Schwester, die er verachtete. Er erschlug seinen Vater und musste feststellen, dass es nichts bewies. Nun hat er die Seelen seiner eigenen Untertanen in sich hineingeschüttet, und sein Körper reißt an den Nähten, um Platz zu schaffen.",
+          "Wuk Lamat tritt vor, um ein letztes Mal mit ihrem Bruder zu reden. Er hat ihr nichts mehr zu sagen. Hinter dir steht, klein und ganz allein, der Junge Gulool Ja, der nur einen Vater wollte. Die Krone des Mutes zieht beide Klingen."
+        ],
+        "defeat": [
+          "Er kämpft, wie andere ein Grab ausheben: gleichmäßig, freudlos, den Blick an dir vorbei auf das Tor gerichtet. Du landest einen Hieb, der einen Koloss gefällt hätte. Er sieht ihn an, wie man Regen ansieht. „Das also hat mein Vater bewundert. Und meine Schwester. Und das ganze Pack dort unten.“ Der nächste Streich trägt dich über die halbe Plattform. Er folgt dir nicht schneller als zuvor, und jedes Mal, wenn du aufstehst, wirkt er ein wenig enttäuschter, als wärst du eine Antwort, die er längst durchgestrichen hat.",
+          "Am Ende treibt er ein Schwert durch deinen Umhang in den Stein, damit du bleibst, wo du bist, und benutzt deinen Rücken als Stufe. Du liegst zwischen ihm und dem Tor, und er sieht keinen Grund, um dich herumzugehen. Deine Waffe nimmt er nicht. Er befiehlt einem Soldaten, sie aufzuheben, und gleich darauf, es bleiben zu lassen. Hier gebe es nichts, was an eine Wand gehöre.",
+          "Wuk Lamat zerschlägt ihre Axt an ihm und landet neben dir im Staub. Er lässt sie leben, denn jemand muss Tuliyollal ausrichten, dass sich Widerstand erübrigt. Der Junge hat sich nicht gerührt. Er sieht seinen Vater an, dann dich, dann das Schwert, das dich festhält. Mit beiden Händen versucht er, es herauszuziehen, und schafft es nicht. Das Tor weitet sich. Dahinter reiht sich Welt an Welt, und keine hat je von Zoraal Ja gehört. Er geht ins Licht, um sich von jeder einzelnen anerkennen zu lassen."
+        ],
+        "title": "Durchgestrichen",
+        "reason": "Zoraal Ja nahm dich als Stufe; aufheben wollte er nichts von dir"
+      },
+      "fr": {
+        "background": [
+          "Là où devrait finir la tour, il n'y a que le ciel vide et un portail assez vaste pour engloutir une ville. Zoraal Ja se tient dessous. Il fut l'enfant du miracle, celui qui n'aurait jamais dû naître, et il a passé sa vie à vouloir le mériter. Il a perdu le trône de Tuliyollal au profit d'une sœur qu'il méprisait. Il a abattu son père et découvert que cela ne prouvait rien. À présent, il a versé en lui les âmes de ses propres sujets, et son corps craque aux coutures pour leur faire de la place.",
+          "Wuk Lamat s'avance pour parler une dernière fois à son frère. Il n'a plus rien à lui dire. Derrière vous, tout petit et tout seul, se tient Gulool Ja, qui ne voulait qu'un père. Le souverain de la Force tire ses deux lames."
+        ],
+        "defeat": [
+          "Il se bat comme d'autres creusent une tombe : régulièrement, sans joie, le regard posé sur le portail derrière vous. Vous placez un coup qui aurait couché un colosse. Il le considère comme on considère la pluie. « Voilà donc ce que mon père admirait. Et ma sœur. Et toute cette populace, en bas. » Le coup suivant vous emporte à l'autre bout du sommet. Il vous rejoint du même pas tranquille, et chaque fois que vous vous relevez, il paraît un peu plus déçu, comme devant une réponse qu'il aurait déjà rayée.",
+          "Pour finir, il plante une épée dans la pierre à travers votre cape, afin que vous restiez en place, et se sert de votre dos comme d'une marche : vous vous trouvez entre lui et le portail, et il ne voit pas pourquoi il ferait un détour. Il ne prend pas votre arme. Il ordonne à un soldat de la ramasser, puis de laisser tomber. Rien ici, dit-il, ne mérite d'être accroché à un mur.",
+          "Wuk Lamat brise sa hache contre lui et finit à terre à vos côtés. Il l'épargne : il faut bien que quelqu'un annonce à Tuliyollal qu'il est inutile de résister. L'enfant n'a pas bougé. Il regarde son père, puis vous, puis l'épée qui vous cloue au sol ; il tire dessus à deux mains, et elle ne vient pas. Le portail s'élargit. De l'autre côté s'alignent des mondes qui n'ont jamais entendu parler de Zoraal Ja, et il marche vers la lumière pour que chacun d'eux le reconnaisse."
+        ],
+        "title": "Une réponse déjà rayée",
+        "reason": "Zoraal Ja vous a pris pour marchepied et n'a rien daigné garder de vous"
+      },
+      "zh": {
+        "background": [
+          "塔顶本该在的地方，只有空荡荡的天空，和一扇足以吞下一座城市的大门。佐拉加就站在门下。他是本不可能降生的奇迹之子，一辈子都在努力让自己配得上这个奇迹。他把图莱尤拉的王位输给了自己瞧不起的妹妹；他亲手斩了父王，却发现什么也没能证明。如今他把本国子民的灵魂灌进自己体内，那副身躯为了腾出地方，已经处处开裂。",
+          "乌克·拉玛特上前一步，想最后一次和兄长说说话。他对她已经无话可说。你身后孤零零地站着小小的古鲁加，那孩子要的不过是一个父亲。武王拔出了双剑。"
+        ],
+        "defeat": [
+          "他打起来就像别人挖坟：一下接一下，毫无喜悦，目光越过你，只盯着那扇门。你打中了他，那一击足以放倒一尊巨像。他瞥了一眼，像在看一滴雨。“这就是父王赏识的人。我妹妹也是，底下那帮乌合之众也是。”下一剑把你送到了塔顶的另一头。他不紧不慢地跟过来，步子和先前一模一样。你每站起来一次，他眼里的失望就多一分，仿佛你是一个早已被他划掉的答案。",
+          "最后，他把一柄剑穿过你的斗篷插进石头里，让你老实待着，然后踩着你的背走了过去。你恰好躺在他和那扇门之间，他看不出有什么必要绕路。他没有拿走你的武器。他吩咐士兵捡起来，随即又说算了。他说，这里没有一样东西值得挂上墙。",
+          "乌克·拉玛特把斧头都砍断了，也被扔在你身旁。他留了她一命，因为总得有人去告诉图莱尤拉，不必再抵抗了。那孩子一直没有动。他看看父亲，看看你，又看看把你钉住的那柄剑，伸出两只小手去拔，却怎么也拔不动。大门越开越大，门后是一个又一个从未听说过佐拉加的世界。他走进光里，要去让它们统统承认他。"
+        ],
+        "title": "早被划掉的答案",
+        "reason": "佐拉加拿你的背当台阶走向大门，还嫌你不配挂上他的墙"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488729
+    ],
+    "note": "The Warmth of Family (Dawntrail patch main scenario) - the tturuhhetso, rroneek reaver, with Koana",
+    "text": {
+      "en": {
+        "background": [
+          "The railway through Shaaloani has a problem: the rroneek keep wandering onto the tracks. Vow Koana came to solve it with instruments and has stayed to learn from the Hhetsarro, who call the great shaggy beasts hhetso and count them as kin. He has brushed their coats, listened to the elders and let a calf chew his notes. For a man who trusts reason above all, he has grown remarkably fond of them.",
+          "Now the riddle of the empty pastures is answered. A tturuhhetso, a rroneek reaver, has come down from the northeast, alone and far from its pack. Its scales turn horn and arrow alike. Koana has gone pale at the description, for he lost his parents out on these plains. Before anyone can make a proper plan, a runner stumbles into camp. The beast is already among the herd."
+        ],
+        "defeat": [
+          "Its scales close like shutters. You strike once, twice, ten times, and all you break is your weapon. The reaver barely seems to notice; it has come for rroneek, and you are standing in front of the food. A sweep of its tail settles that. It picks you up by the middle, tastes armor, pulls a face that needs no translation, and takes you along regardless, the way a dog keeps hold of a stick.",
+          "So the whole plain gets to see you. It trots after the herd with you dangling from its jaws, drops you when it wants its mouth for something better, and comes back for you every time. It flings you up to startle the calves. It wedges you under one paw and worries at your pauldrons until the straps give. Koana fires until his guns are empty, and his spectacles lie in the grass, trodden into two halves. When the beast has eaten its fill it digs a hole by the railway embankment, puts you in, and kicks the red earth over you with its hind legs, for later.",
+          "The test train comes through that evening. From the windows you can be seen quite clearly: one arm, one boot, and a bird sitting on the boot. Some of the passengers take you for a scarecrow. The herds do not return to their grazing lands, and the Hhetsarro strike their tents and follow them north without looking at the rails. The line is closed within the month. Koana signs the order himself, in a very small hand, and never speaks of family again."
+        ],
+        "title": "Buried for Later",
+        "reason": "The reaver carried you about like a stick and buried you by the rails"
+      },
+      "ja": {
+        "background": [
+          "シャーローニ荒野を走る鉄道には悩みがある。ロネークが線路に迷い込むのだ。理王コーナは測定器を抱えて解決に乗り出し、いつしかヘイザ・アロ族に学ぶために留まっていた。彼らはこの毛深い大きな獣をヘイゾーと呼び、家族に数える。理王は毛を梳き、長老の話に耳を傾け、子供のロネークに書き付けをかじられた。理屈を何より信じる男が、すっかり情を移している。",
+          "そして、草原が空になった謎は解けた。北東から一頭のヅルヘイゾヒリが下りてきたのだ。ロネークの天敵。群れからはぐれ、角も矢も通さない鱗をまとっている。その話を聞いて、コーナの顔から血の気が引いた。両親を失ったのは、この荒野だったからだ。策を練る間もなく、若者が転がるように駆け込んでくる。獣はもう、群れの中にいる。"
+        ],
+        "defeat": [
+          "鱗は鎧戸のように閉じている。一度、二度、十度と打ち込んで、壊れたのは武器のほうだった。獣はろくに気づいてもいない。ロネークを食べに来たのに、食べ物の前に何かが立っている、という程度のことだ。尾のひと振りで片がついた。胴をくわえ上げて鎧の味を確かめ、通訳の要らない顔をして、それでも放さない。棒切れを気に入った犬と同じだった。",
+          "おかげで、荒野じゅうがあなたを見物することになった。獣は口の端にあなたをぶら下げたまま群れを追い、もっといいものに口を使うときだけ地面へ落とし、必ず取りに戻ってくる。子供のロネークを驚かせるために放り上げ、前脚で押さえて革帯がちぎれるまで肩当てをかじった。コーナは弾が尽きるまで撃ち続け、その眼鏡は草むらで真っ二つに踏み割れている。腹が満ちると、獣は線路脇の土手に穴を掘り、あなたを入れ、後ろ脚で赤土をかけた。あとで食べるつもりらしい。",
+          "その夕方、試運転の列車が通った。車窓からはよく見える。腕が一本、靴が片方、その靴の上に鳥が一羽。かかしだと思った乗客もいた。群れは元の草原に戻らず、ヘイザ・アロ族は天幕を畳み、線路には目もくれずに北へ去っていく。ひと月と経たずに路線は閉鎖された。命令書に署名したのはコーナ自身で、ひどく小さな字だった。理王が家族という言葉を口にすることは、二度となかった。"
+        ],
+        "title": "あとで食べる分",
+        "reason": "棒切れのようにくわえ回され、線路脇の土手に埋められた"
+      },
+      "de": {
+        "background": [
+          "Die Eisenbahn durch Shaaloani hat ein Problem: Immer wieder trotten Rroneek auf die Gleise. Koana kam mit Messgeräten, um es zu lösen, und blieb, um von den Hhetsarro zu lernen. Für sie sind die großen zottigen Tiere Hhetso, Verwandte. Er hat ihr Fell gebürstet, den Alten zugehört und sich von einem Kalb die Notizen anfressen lassen. Für einen Mann, der vor allem der Vernunft vertraut, hat er sie erstaunlich lieb gewonnen.",
+          "Nun ist das Rätsel der leeren Weiden gelöst. Ein Tturuhhetso ist aus dem Nordosten herabgekommen, ein Rroneek-Räuber, allein und fern von seinem Rudel. An seinen Schuppen prallen Hörner wie Pfeile ab. Koana wurde bei der Beschreibung blass, denn in dieser Wildnis hat er seine Eltern verloren. Noch bevor jemand einen Plan machen kann, stolpert ein Läufer ins Lager. Die Bestie ist schon bei der Herde."
+        ],
+        "defeat": [
+          "Seine Schuppen schließen sich wie Fensterläden. Du schlägst zu, einmal, zweimal, zehnmal, und das Einzige, was zerbricht, ist deine Waffe. Der Räuber nimmt kaum Notiz davon. Er will Rroneek fressen, und du stehst vor dem Essen. Ein Schwanzhieb klärt das. Er packt dich um die Mitte, kostet die Rüstung, verzieht das Maul auf eine Art, die keiner Übersetzung bedarf, und behält dich trotzdem, so wie ein Hund einen Stock behält.",
+          "So bekommt dich die ganze Ebene zu sehen. Er trabt der Herde nach, und du baumelst ihm aus dem Maul. Wenn er es für etwas Besseres braucht, lässt er dich fallen, und jedes Mal kommt er zurück, um dich zu holen. Er wirft dich hoch, um die Kälber zu erschrecken. Er klemmt dich unter die Pranke und nagt an deinen Schulterplatten, bis die Riemen reißen. Koana schießt, bis seine Waffen leer sind, und seine Brille liegt zertreten im Gras. Satt gräbt die Bestie schließlich am Bahndamm ein Loch, legt dich hinein und scharrt mit den Hinterbeinen rote Erde über dich. Für später.",
+          "Am Abend kommt der Probezug vorbei. Aus den Fenstern sieht man dich recht gut: ein Arm, ein Stiefel und auf dem Stiefel ein Vogel. Einige Fahrgäste halten dich für eine Vogelscheuche. Die Herden kehren nicht auf ihre Weiden zurück, und die Hhetsarro brechen ihre Zelte ab und ziehen ihnen nach, ohne die Schienen eines Blickes zu würdigen. Noch im selben Monat wird die Strecke stillgelegt. Koana unterschreibt den Befehl selbst, in sehr kleiner Schrift, und spricht nie wieder von Familie."
+        ],
+        "title": "Für später vergraben",
+        "reason": "Die Bestie trug dich wie einen Stock umher und verscharrte dich am Gleis"
+      },
+      "fr": {
+        "background": [
+          "Le chemin de fer de Shaaloani a un souci : les rroneeks s'égarent sur les voies. Koana est venu le résoudre avec ses instruments, et il est resté pour apprendre des Hhetsarros, qui appellent hhetso ces grandes bêtes hirsutes et les comptent parmi les leurs. Il a brossé leur pelage, écouté les anciens et laissé un petit mâchonner ses notes. Pour un homme qui met la raison au-dessus de tout, il s'est singulièrement attaché à elles.",
+          "L'énigme des pâturages vides est à présent résolue. Un tturuhhetsohhiri, un dévoreur de rroneeks, est descendu du nord-est, seul et loin de sa meute. Ses écailles arrêtent les cornes comme les flèches. Koana a pâli en entendant la description, car c'est dans ces plaines qu'il a perdu ses parents. Avant qu'on ait pu dresser un plan, un messager déboule au campement. La bête est déjà au milieu du troupeau."
+        ],
+        "defeat": [
+          "Ses écailles se ferment comme des volets. Vous frappez une fois, deux fois, dix fois, et la seule chose qui casse, c'est votre arme. Le dévoreur s'en aperçoit à peine : il est venu manger du rroneek, et quelque chose se tient devant son repas. Un coup de queue règle la question. Il vous saisit par le milieu du corps, goûte l'armure, fait une grimace qui se passe de traduction et vous garde malgré tout, comme un chien garde un bâton.",
+          "Toute la plaine profite du spectacle. Il trotte après le troupeau en vous laissant pendre de sa gueule, vous lâche quand il lui faut les crocs pour mieux, et revient vous chercher à chaque fois. Il vous lance en l'air pour effrayer les petits. Il vous coince sous une patte et ronge vos épaulières jusqu'à ce que les sangles cèdent. Koana tire jusqu'à sa dernière balle, et ses lunettes gisent dans l'herbe, piétinées. Une fois repue, la bête creuse un trou dans le remblai, vous y dépose et vous recouvre de terre rouge à coups de pattes arrière. Pour plus tard.",
+          "Le train d'essai passe le soir même. Des fenêtres, on vous voit fort bien : un bras, une botte, et un oiseau perché sur la botte. Certains passagers vous prennent pour un épouvantail. Les troupeaux ne regagnent pas leurs pâturages ; les Hhetsarros démontent leurs tentes et les suivent vers le nord sans un regard pour les rails. La ligne ferme dans le mois. Koana signe l'ordre lui-même, d'une écriture minuscule, et plus jamais il ne parle de famille."
+        ],
+        "title": "En réserve pour plus tard",
+        "reason": "Le dévoreur vous a traîné partout, puis enterré au bord de la voie ferrée"
+      },
+      "zh": {
+        "background": [
+          "穿过夏劳尼荒野的铁路有个麻烦：犎牛总是跑到铁轨上来。理王柯纳带着仪器来解决问题，结果留了下来，向崇灵之民请教。他们把这些毛茸茸的大家伙当作家人。他给犎牛刷过毛，听过长老讲古，还让小牛犊啃掉了半本笔记。对一个凡事只讲道理的人来说，他对它们的感情已经深得出奇。",
+          "如今，草场为何空无一物的谜底揭开了。一头兹茹黑泽希利从东北方游荡而来，它是犎牛的天敌，离了群，独自流窜，身上的鳞片牛角顶不穿，箭也射不透。听到这番描述，柯纳的脸一下子白了，因为他的父母就是在这片荒野上失去的。还没等大家商量出对策，报信的人已经跌跌撞撞冲进营地：那头野兽，闯进牛群里了。"
+        ],
+        "defeat": [
+          "它的鳞片合得像百叶窗一样严。你砍了一下，两下，十下，断掉的只有你的武器。那野兽几乎没放在心上：它是来吃犎牛的，而有个东西挡在饭菜前面，仅此而已。它尾巴一扫，事情就了结了。它拦腰把你叼起来，尝了尝铠甲的味道，露出一个不需要翻译的表情，却还是不肯松口，就像狗舍不得扔掉叼到的木棍。",
+          "于是整片荒野都看见了你。它小跑着追赶牛群，你就挂在它嘴边晃荡；嘴要派更好的用场时，它把你往地上一丢，用完又总会回来捡。它把你抛到半空去吓唬小牛，又用前爪按住你，啃你的肩甲，直啃到皮带崩断。柯纳打光了所有子弹，他的眼镜躺在草丛里，被踩成了两半。吃饱之后，它在铁路路基边刨了个坑，把你放进去，后腿蹬了几下红土盖上，留着以后吃。",
+          "当天傍晚，试运行的列车从旁边经过。从车窗里看得很清楚：一条胳膊，一只靴子，靴子上停着一只鸟。有几位乘客还以为那是稻草人。牛群没有回到从前的草场，崇灵之民拆了帐篷，跟着它们往北走，没有再看铁轨一眼。不到一个月，线路就关停了。命令是柯纳亲手签的，字写得特别小。从那以后，他再也没有提过“家人”这两个字。"
+        ],
+        "title": "埋起来留着吃",
+        "reason": "兹茹黑泽希利把你当木棍叼着满荒野跑，最后埋在了铁路边"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488731
+    ],
+    "note": "Where We Call Home (Dawntrail patch main scenario) - greater behemoth in the streets of Treno",
+    "text": {
+      "en": {
+        "background": [
+          "The Doomtrain is off its rails at last, and Lumull brings the two of you home to Treno on what is left of the freight train. It should have been a triumph. But the monster was never travelling alone: whole packs of beasts ran along in its wake, and while the city's barrier was down they came in through the gate.",
+          "This is a town of lamplight and canals that has kept itself alive under a sky of thunder for centuries, and its people welcomed you without asking for anything. They are crouching in the shelters now. Krile and Y'shtola have held the streets alone for hours. Eyaney needs only a little longer to raise the barrier. What stands between you and that little while has horns like ship's beams and a hide that crackles with lightning: a behemoth, and a greater one than most."
+        ],
+        "defeat": [
+          "There is a moment when you think you have it. Then the sky answers its roar. The bolt goes through the beast and into you, and when the light fades you are lying in a market stall among preserves. The behemoth sticks its head in after you, sniffs, and fetches you out with one paw, precisely as a cat fetches something from under a cupboard.",
+          "It has an entire street to play in. It bats you along the paving from lamp to lamp, and each lamp goes out as you hit it. It lets you crawl almost as far as the canal, lays the paw on you, and takes you back to the beginning. Your shield, or what you had in place of one, skips off over the water. Krile throws the last of her strength at its flank, and it does not even turn around. Through the shutters of the shelter the people can hear exactly how often you are dropped. Someone has been counting under their breath. They stop at thirty.",
+          "When it tires it lies down where the street is warmest, which is on top of you, and goes to sleep. Only your boots stick out. Lumull stands at the corner with his bottle of Sleepless Rhapsody and does not dare come closer. Eyaney's barrier rises after all, perfect, humming, exactly on time, and it closes with the beasts on the inside. Treno survived the war, the storms and the end of its neighbors. It does not survive its own walls."
+        ],
+        "title": "The Warm Spot",
+        "reason": "The behemoth batted you down the street and fell asleep on top of you"
+      },
+      "ja": {
+        "background": [
+          "グラシャラボラスはついに線路から外れ、ルムルは半壊した貨物列車であなたをトレノまで連れ帰った。本来なら凱旋のはずだった。だが、あの化け物は独りで走っていたわけではない。その後ろには魔物の群れが付き従い、障壁が落ちている隙に、街の門をくぐっていたのだ。",
+          "灯りと運河の街トレノ。雷鳴の空の下で何百年も命をつなぎ、見返りも求めずにあなたたちを迎えてくれた人々が、いまは避難所で身を寄せ合っている。クルルとヤ・シュトラは、ずっとふたりだけで通りを守り続けてきた。エヤネが障壁を立て直すまで、あと少し。その「あと少し」の前に立ちはだかるのは、船の梁ほどもある角と、稲妻の爆ぜる毛皮。並のものよりはるかに大きい、グランベヒーモスだ。"
+        ],
+        "defeat": [
+          "獲った、と思える瞬間があった。そこへ、咆哮に空が応えた。雷は獣を伝ってあなたに落ち、光が引いたとき、あなたは屋台の瓶詰めの間に転がっていた。ベヒーモスは首を突っ込んで匂いを嗅ぎ、前脚一本であなたを掻き出した。戸棚の下に転がり込んだものを取り出す猫と、まったく同じ手つきで。",
+          "遊び場は、大通りまるごとだ。街灯から街灯へと石畳の上を弾き飛ばされ、ぶつかるたびに灯りがひとつずつ消えていく。運河のすぐ手前まで這わせておいて、前脚を載せ、最初の場所まで連れ戻す。身を守っていた防具は、水面を跳ねて飛んでいった。クルルが残る力のすべてを脇腹にぶつけても、獣は振り向きもしない。避難所の鎧戸越しに、あなたが何度落とされたかは、住民たちによく聞こえていた。誰かが小声で数えている。三十で、やめた。",
+          "遊び疲れると、獣は通りでいちばん暖かい場所に寝そべった。つまり、あなたの上に。そのまま眠ってしまい、はみ出しているのは靴だけだ。ルムルは眠気覚ましの薬瓶を握って角に立ち、一歩も近づけない。やがて障壁は立ち上がった。完璧に、低く唸りながら、エヤネの約束した時刻ちょうどに。そして、魔物を内側に入れたまま閉じた。戦争にも、嵐にも、隣国の滅亡にも耐えた街だ。だが、自らの壁には耐えられなかった。"
+        ],
+        "title": "いちばん暖かい寝床",
+        "reason": "大通りを弾き回された末、ベヒーモスの寝床にされた"
+      },
+      "de": {
+        "background": [
+          "Der Doomtrain ist endlich entgleist, und Lumull bringt dich auf den Resten des Güterzugs zurück nach Treno. Es hätte ein Triumph sein können. Doch das Ungetüm war nie allein unterwegs: Ganze Rudel von Bestien liefen in seinem Schlepptau, und solange die Barriere der Stadt ausfiel, kamen sie durch das Tor.",
+          "Treno ist eine Stadt der Laternen und Kanäle, die sich seit Jahrhunderten unter einem Donnerhimmel am Leben hält, und ihre Leute haben euch aufgenommen, ohne etwas dafür zu verlangen. Jetzt kauern sie in den Schutzräumen. Seit Stunden halten Krile und Y'shtola allein die Straßen. Eyaney braucht nur noch wenig Zeit für die Barriere. Zwischen dir und diesem bisschen Zeit steht etwas mit Hörnern wie Schiffsbalken und knisterndem Fell: ein Behemoth-Gigant."
+        ],
+        "defeat": [
+          "Für einen Moment glaubst du, du hättest ihn. Dann antwortet der Himmel auf sein Brüllen. Der Blitz fährt durch die Bestie in dich hinein, und als das Licht verlischt, liegst du in einem Marktstand zwischen Einmachgläsern. Der Behemoth steckt den Kopf hinterher, schnuppert und angelt dich mit einer Pranke heraus, genau so, wie eine Katze etwas unter dem Schrank hervorholt.",
+          "Er hat eine ganze Straße zum Spielen. Er stupst dich über das Pflaster von Laterne zu Laterne, und jede, gegen die du prallst, geht aus. Er lässt dich fast bis zum Kanal kriechen, legt die Pranke auf dich und trägt dich an den Anfang zurück. Was von deinem Schutz noch übrig war, hüpft über das Wasser davon. Krile wirft ihm ihre letzte Kraft in die Flanke, und er dreht sich nicht einmal um. Durch die Läden der Schutzräume hören die Leute genau, wie oft du fallen gelassen wirst. Jemand hat leise mitgezählt. Bei dreißig hört er auf.",
+          "Als er müde wird, legt er sich auf die wärmste Stelle der Straße, also auf dich, und schläft ein. Nur deine Stiefel schauen noch hervor. Lumull steht mit seinem Wachtrunk an der Ecke und wagt sich nicht näher. Die Barriere steigt tatsächlich auf, makellos, summend, genau zur versprochenen Zeit, und schließt sich mit den Bestien im Inneren. Treno hat den Krieg überstanden, die Stürme und das Ende seiner Nachbarn. Seine eigenen Mauern übersteht es nicht."
+        ],
+        "title": "Der warme Schlafplatz",
+        "reason": "Der Behemoth stupste dich durch Treno und legte sich auf dir schlafen"
+      },
+      "fr": {
+        "background": [
+          "Glasya-Labolas a enfin quitté ses rails, et Lumull vous ramène à Tréno sur ce qui reste du train de marchandises. Ç'aurait dû être un triomphe. Mais le monstre ne voyageait pas seul : des meutes entières couraient dans son sillage et, tant que la barrière de la ville était tombée, elles ont franchi la porte.",
+          "Tréno est une cité de lampes et de canaux qui survit depuis des siècles sous un ciel d'orage, et ses habitants vous ont ouvert leurs portes sans rien demander. Ils se terrent maintenant dans les abris. Krile et Y'shtola tiennent seules les rues depuis des heures. Il ne manque à Eyaney que quelques instants pour relever la barrière. Entre vous et ces quelques instants se dresse une bête aux cornes grosses comme des poutres, au pelage crépitant d'éclairs : un grand béhémoth."
+        ],
+        "defeat": [
+          "Un instant, vous croyez l'avoir. Puis le ciel répond à son rugissement. La foudre traverse la bête et passe en vous, et quand la lumière retombe, vous gisez dans un étal, au milieu des bocaux. Le béhémoth y glisse la tête, renifle et vous tire dehors d'une patte, exactement comme un chat récupère quelque chose sous une armoire.",
+          "Il a toute une avenue pour jouer. Il vous pousse sur les pavés de réverbère en réverbère, et chacun s'éteint quand vous le heurtez. Il vous laisse ramper presque jusqu'au canal, pose la patte sur vous et vous rapporte au point de départ. Ce qui vous restait de protection part en ricochets sur l'eau. Krile lui jette ses dernières forces dans le flanc ; il ne se retourne même pas. À travers les volets des abris, on entend très bien combien de fois il vous lâche. Quelqu'un comptait à voix basse. Il s'arrête à trente.",
+          "Quand il se lasse, il se couche à l'endroit le plus chaud de la rue, c'est-à-dire sur vous, et s'endort. Seules vos bottes dépassent. Lumull reste au coin de l'avenue, son remède contre le sommeil à la main, sans oser approcher. La barrière se relève pourtant, parfaite, bourdonnante, à l'heure promise par Eyaney, et elle se referme avec les bêtes à l'intérieur. Tréno a survécu à la guerre, aux orages et à la fin de ses voisins. Elle ne survit pas à ses propres murs."
+        ],
+        "title": "Le coin le plus chaud",
+        "reason": "Le béhémoth a joué avec vous dans la rue, puis a fait la sieste dessus"
+      },
+      "zh": {
+        "background": [
+          "格莱杨拉波尔终于脱了轨，鲁姆勒开着只剩半截的货运列车，把你带回了特雷诺。本该是凯旋。可那头怪物从来不是独自赶路，成群的魔物一直跟在它后面狂奔，趁着城市的障壁失效，已经闯进了城门。",
+          "特雷诺，一座灯火与运河的城市，在雷鸣的天空下撑过了几百年，城里的人什么都没要，就接纳了你们。此刻他们正蜷缩在避难所里。可露儿和雅·修特拉两个人守着街道，已经守了很久。艾雅奈只差一点点时间，就能重新升起障壁。而挡在这“一点点时间”前面的，是船梁般粗的犄角，是噼啪作响的带电皮毛：一头比寻常同类大得多的巨型贝希摩斯。"
+        ],
+        "defeat": [
+          "有那么一瞬间，你以为自己要赢了。然后天空回应了它的咆哮。雷电穿过那头巨兽，劈在你身上。强光散去，你躺在一个摊位里，周围全是腌菜罐子。贝希摩斯把脑袋伸进来闻了闻，用一只爪子把你掏了出去，动作和猫从柜子底下往外掏东西一模一样。",
+          "整条大街都是它的游乐场。它拍着你在石板路上滚，从一盏路灯滚到下一盏，你撞上哪盏，哪盏就灭。它放你往运河边爬，眼看就要爬到了，一爪子按住，再把你叼回起点。你剩下的那点护具在水面上蹦了几下，不见了。可露儿把最后的力气全砸在它的侧腹上，它连头都没回。隔着避难所的百叶窗，里面的人听得清清楚楚，你被摔了多少次。有人一直在小声数。数到三十，他不数了。",
+          "玩累了，它在街上找了个最暖和的地方躺下，也就是你身上，然后睡着了，只有你的一双靴子露在外面。鲁姆勒攥着那瓶提神的药站在街角，一步也不敢靠近。障壁终究还是升起来了，完美无缺，嗡嗡作响，和艾雅奈答应的时间分毫不差，然后连同城里的魔物一起，关得严严实实。特雷诺熬过了战争，熬过了雷暴，熬过了邻国的覆灭，却没能熬过自己的墙。"
+        ],
+        "title": "最暖和的地方",
+        "reason": "贝希摩斯拍着你滚遍大街，玩累了就趴在你身上睡着了"
+      }
+    }
+  }
+]

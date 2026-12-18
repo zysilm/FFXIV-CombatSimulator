@@ -1,0 +1,570 @@
+[
+  {
+    "battles": [2147488702],
+    "note": "Ever March Heavensward (Endwalker caster role quest) - Profane Fafnir, once Ser Vaindreau, in the Chancel of the Vault",
+    "text": {
+      "en": {
+        "background": [
+          "The knights of the Heavens' Ward fell in Azys Lla for an archbishop who had made himself a god. One last man was left to carry on for them. Ser Vaindreau bore the memories of all his fallen brothers, and when despair found him it made of them a single dragon, Profane Fafnir, which has circled the spires of Ishgard ever since, guarding a throne on which nobody sits.",
+          "Aymeric means to use that loyalty against it. He stands in the Chancel, at the very top of the Vault, with the archbishop's crozier in his hand, and offers himself as bait, so that no citizen need be hurt. Artoirel is with him, and so are you. The colored windows darken. Something very large is landing on the roof, and it believes that it has been called to prayers."
+        ],
+        "defeat": [
+          "“Your... Eminence?” it says, in many voices, and then it sees who is holding the crozier. The windows come in all at once. You get between Aymeric and the first charge, which is brave, and you are swept the whole length of the nave by the second. Fafnir gives chase over the benches. It beats you against pillar after pillar, left and right, left and right, as if it were ringing the hours with you.",
+          "Afterward it grows calm. It is a knight of the Holy See, and there is a service to keep. It bears the crozier to the altar and lays it across the empty seat, and then it comes back for you. You are put on your knees on the marble, head down, hands together. When you sag, a claw straightens your back. When you tip over, you are taken by the scruff and begun again from the beginning. It can do this for hours. It was trained to.",
+          "By evening the bells have drawn the city up the stairs, and in the doorway stand the old believers, those who never forgave the truth about King Thordan. They see a dragon in prayer, and the hero of the new Ishgard bowed before the old throne. “The Fury has spoken,” whispers a bishop, and kneels down next to you. Some push your head a little lower as they pass. In the morning the council is dissolved, Aymeric's chair goes to the stove, and the gates to the Brume are closed."
+        ],
+        "title": "Taught to Kneel",
+        "reason": "Fafnir made you pray before an empty throne, and Ishgard joined in"
+      },
+      "ja": {
+        "background": [
+          "蒼天騎士たちは、自らを神と成した教皇のために、魔大陸で散った。その務めを継ぐ者が、ひとりだけ残っていた。最後の蒼天騎士、ヴァンドロー。その身には斃れた同胞すべての記憶が宿り、絶望はそれらを一匹の竜に束ねた。偽神獣ファーヴニル。以来それは、誰も座らぬ玉座を護って、イシュガルドの尖塔の空を巡り続けている。",
+          "アイメリクは、その忠誠を逆手に取るつもりだ。教皇庁の最上部、氷天宮礼拝堂。教皇の宝杖を手に、彼は自ら囮として立つ。市民をこれ以上巻き込まないために。傍らにはアルトアレールが、そしてあなたがいる。色硝子の窓が、ふっと翳った。とてつもなく大きな何かが屋根に降り立ったのだ。それは、祈りの刻に呼ばれたのだと信じている。"
+        ],
+        "defeat": [
+          "「ゲイカ……？」幾人もの声が重なり、それから竜は、杖を握っているのが誰なのかを見た。窓という窓が一斉に砕ける。最初の突進とアイメリクの間に割って入ったのは、勇敢だった。二度目の突進で、あなたは身廊の端から端まで掃き飛ばされた。長椅子を蹴散らしてファーヴニルが追う。右の柱へ、左の柱へ、また右へ。時の鐘でも撞くように、あなたを打ちつけていった。",
+          "やがて、竜は静かになった。教皇庁の騎士である以上、務めは守らねばならない。宝杖を祭壇へ運び、空の座に横たえると、あなたのところへ戻ってきた。大理石の上にひざまずかせ、頭を垂れさせ、両手を合わせさせる。背が崩れれば、爪が伸びてまっすぐに直す。倒れれば襟首をつまみ、また最初からやり直す。何刻でも続けられた。そう躾けられた騎士なのだから。",
+          "夕刻、鐘に誘われた人々が階段を上ってきた。戸口に並んだのは、トールダン王の真実をいまだに許せずにいる、古い信徒たちだ。彼らが見たのは、祈る竜と、古き玉座にひれ伏す新生イシュガルドの英雄だった。「ハルオーネの御心だ」と主教のひとりが囁き、あなたの隣にひざまずく。通りすがりに、あなたの頭をもう少し低く押し下げていく者もいた。翌朝、議会は解散し、アイメリクの椅子は薪となって燃え、雲霧街へ続く門が閉ざされた。"
+        ],
+        "title": "ひざまずく英雄",
+        "reason": "空の玉座の前で祈りの姿勢を仕込まれ、皇都の民がそれに倣った"
+      },
+      "de": {
+        "background": [
+          "Die Ritter der Azurgarde fielen in Azys Lla für einen Papst, der sich selbst zum Gott gemacht hatte. Ein Letzter blieb übrig, um ihren Dienst fortzuführen. Vaindreau trug die Erinnerungen all seiner gefallenen Brüder in sich, und als die Verzweiflung ihn fand, formte sie daraus einen einzigen Drachen. Seither kreist Fafnir um die Türme von Ishgard und bewacht einen Thron, auf dem niemand sitzt.",
+          "Aymeric will diese Treue gegen ihn wenden. Ganz oben in der Erzbasilika, in der Kapelle, steht er mit dem heiligen Zepter in der Hand und bietet sich selbst als Köder an, damit kein Bürger mehr zu Schaden kommt. Artoirel ist bei ihm, und du auch. Die bunten Fenster verdunkeln sich. Etwas sehr Großes landet auf dem Dach, und es glaubt, man habe es zum Gebet gerufen."
+        ],
+        "defeat": [
+          "„Eure... Hoheit?“, fragt es mit vielen Stimmen, und dann sieht es, wer das Zepter hält. Alle Fenster bersten auf einmal. Du wirfst dich zwischen Aymeric und den ersten Ansturm, das ist tapfer, und der zweite fegt dich durch das ganze Kirchenschiff. Fafnir setzt über die Bänke nach. Er schlägt dich gegen Pfeiler um Pfeiler, links, rechts, links, rechts, als läutete er mit dir die Stunden.",
+          "Danach wird er ruhig. Er ist ein Ritter des Heiligen Stuhls, und es gilt, die Andacht zu halten. Er trägt das Zepter zum Altar, legt es auf den leeren Sitz und kommt dann zurück, um dich zu holen. Du wirst auf den Marmor gekniet, Kopf gesenkt, Hände gefaltet. Wenn du zusammensackst, richtet dir eine Kralle den Rücken. Wenn du umfällst, nimmt er dich am Kragen und fängt noch einmal von vorn an. Das kann er stundenlang. Dafür ist er ausgebildet.",
+          "Am Abend haben die Glocken die Stadt die Treppen heraufgelockt, und in der Tür stehen die Altgläubigen, die nie verziehen haben, was man ihnen über König Thordan erzählte. Sie sehen einen betenden Drachen und das Gesicht des neuen Ishgard, gebeugt vor dem alten Thron. „Halone hat gesprochen“, flüstert ein Prälat und kniet sich neben dich. Manche drücken dir im Vorbeigehen den Kopf noch etwas tiefer. Am Morgen ist das Parlament aufgelöst, Aymerics Stuhl brennt im Ofen, und die Tore zu den Schwaden sind wieder zu."
+        ],
+        "title": "Das Knien gelernt",
+        "reason": "Fafnir zwang dich zum Gebet vor dem leeren Thron, und Ishgard kniete mit"
+      },
+      "fr": {
+        "background": [
+          "Les chevaliers de l'Azur sont tombés à Azys Lla pour un Archevêque qui avait fait de lui-même un dieu. Un dernier homme restait pour continuer leur service. Vaindreau portait en lui les souvenirs de tous ses frères tombés, et quand le désespoir l'a trouvé, il en a fait un seul dragon. Depuis, Fafner tourne autour des flèches d'Ishgard et veille sur un trône où personne ne s'assied.",
+          "Aymeric compte retourner cette loyauté contre lui. Tout en haut de La Voûte, dans la salle de prière, il tient le sceptre sacré et s'offre en appât pour qu'aucun citoyen n'ait plus à souffrir. Artoirel est avec lui, et vous aussi. Les vitraux s'assombrissent. Quelque chose de très grand se pose sur le toit, et croit qu'on l'appelle à la prière."
+        ],
+        "defeat": [
+          "« Votre... Éminence ? » demande-t-il de plusieurs voix à la fois, puis il voit qui tient le sceptre. Tous les vitraux éclatent ensemble. Vous vous jetez entre Aymeric et la première charge, ce qui est courageux, et la seconde vous balaie d'un bout à l'autre de la nef. Fafner bondit par-dessus les bancs. Il vous cogne contre un pilier, puis l'autre, à gauche, à droite, à gauche, à droite, comme s'il sonnait les heures.",
+          "Ensuite, il se calme. C'est un chevalier du Saint-Siège, et l'office n'attend pas. Il porte le sceptre à l'autel, le couche sur le siège vide, puis revient vous chercher. Il vous met à genoux sur le marbre, tête basse, mains jointes. Si vous vous affaissez, une griffe vous redresse le dos. Si vous basculez, il vous reprend par le col et recommence depuis le début. Il peut tenir ainsi des heures. On l'a formé pour cela.",
+          "Au soir, les cloches ont attiré la ville dans les escaliers, et sur le seuil se pressent les fidèles d'autrefois, ceux qui n'ont jamais pardonné la vérité sur le roi Thordan. Ils voient un dragon en prière et le symbole de la nouvelle Ishgard plié devant l'ancien trône. « Halone a parlé », souffle un prélat, et il s'agenouille près de vous. Certains, en passant, vous appuient un peu plus sur la nuque. Au matin, le parlement est dissous, le fauteuil d'Aymeric brûle dans un poêle, et l'on referme les portes de Brouillasse."
+        ],
+        "title": "Leçon de prière",
+        "reason": "Fafner vous a mis à genoux devant un trône vide, et Ishgard a suivi"
+      },
+      "zh": {
+        "background": [
+          "苍穹骑士团的骑士们，为了一位把自己变成神的教皇，死在了魔大陆。只剩下最后一个人，还要替他们把职责担下去。旺德罗的身上寄宿着所有阵亡同袍的记忆，绝望找到了他，把这些记忆捏成了一条龙。从此，伪神兽法夫尼尔便在伊修加德的尖塔上空盘旋，守着一张再也没有人坐的宝座。",
+          "艾默里克打算利用这份忠诚。在教皇厅的最高处，冰天宫礼拜堂里，他手持教皇的宝杖，以自己为诱饵，好让市民不再受到伤害。阿图瓦雷尔在他身边，你也在。彩色玻璃窗忽然暗了下来。有个极其庞大的东西落在了屋顶上，而它以为，这是在召它来做祷告。"
+        ],
+        "defeat": [
+          "“圣座……？”许多个声音叠在一起发问，随后它看清了握着宝杖的是谁。所有的窗户一齐碎裂。你挡在艾默里克身前，接下了第一次冲撞，这很勇敢；第二次冲撞把你从中殿的这头一直扫到了那头。法夫尼尔跃过长椅追了上来，叼着你左一根柱子、右一根柱子地撞过去，倒像是在拿你敲钟报时。",
+          "之后它平静了下来。它是教皇厅的骑士，礼拜总得做完。它把宝杖送到祭坛上，横放在空座位前，再回来找你。它让你跪在大理石地面上，低下头，双手合十。你的背一塌，就有一只爪子伸过来把它扳直；你一歪倒，它就拎起你的后领，从头再来。这件事它能做上几个钟头，当年它就是这么被训练出来的。",
+          "傍晚，钟声把全城的人引上了台阶。堵在门口的，是那些老信徒，他们始终不肯原谅有人说出了托尔丹王的真相。他们看见一条龙在祈祷，看见新伊修加德的英雄匍匐在旧日的宝座前。“战争神降下旨意了。”一位主教低声说着，在你旁边跪了下来。有些人走过时，还顺手把你的头再往下按了按。第二天早晨，议会解散，艾默里克的椅子进了炉膛，通往云雾街的大门重新关上了。"
+        ],
+        "title": "学会下跪的英雄",
+        "reason": "法夫尼尔逼你跪在空宝座前祷告，全城的人也跟着跪了下去"
+      }
+    }
+  },
+  {
+    "battles": [2147488707],
+    "note": "Forlorn Glory (Endwalker role quest finale) - Nerva yae Galvus, the blasphemy in the Tower of Babil",
+    "text": {
+      "en": {
+        "background": [
+          "When Garlemald tore itself apart over the succession, Nerva yae Galvus was sure that the empire belonged to him. The empire is gone. Nerva, in a manner of speaking, is still there. Despair has left him one thought, and it sits at the top of the Tower of Babil and repeats itself.",
+          "The tower still drinks the aether of the land around it, and it holds the only road to the moon, where a new home stands ready for those who lost everything. So this time everyone has come: Merlwyb, Kan-E-Senna, Raubahn, Aymeric and Hien, Fourchenault for Sharlayan, even Nero with his hammer. Others are holding the stairs below. Above you something stirs among the cables, and tells you to get out of its country."
+        ],
+        "defeat": [
+          "“Mine,” says the thing that was Nerva, and brings down an arm like a fallen girder. “Mine.” The floor is his, the air is his, and when he plucks you out of it you are his as well. He turns you about in the light of the reactors with an owner's pride. Then he strikes you on the crown of the head to see whether you will stand up straight, and when you do not, he strikes you again.",
+          "An emperor needs subjects, and you are the first in a long while who cannot run away. He jams a dead soldier's helmet down over your ears. He props you up in a row of empty armor, shoulders back, and bends your arm until it salutes. Then he passes along the line, very slowly, inspecting. At the end of it he turns round and inspects you again. Merlwyb shouts at you to get up, and her voice cracks, and he takes it for a cheer.",
+          "The tower does not outlast the parade. It comes down in the night, with the road to the moon inside it, and the light can be seen from Camp Broken Glass, where families sit on their packed bundles. They had been told that the leaders of every nation had gone up there together, and the champion in front. In the spring scavengers find the line of helmets still standing in the snow. One hand among them is raised to the brow. They laugh a little, and then they take the boots."
+        ],
+        "title": "Last Conscript of the Empire",
+        "reason": "Nerva put an imperial helmet on you and inspected you till the tower fell"
+      },
+      "ja": {
+        "background": [
+          "帝位を巡ってガレマールが自らを引き裂いたとき、ネルウァ・イェー・ガルヴァスは、帝国は自分のものだと信じて疑わなかった。その帝国はもうない。ネルウァのほうは、ある意味ではまだ残っている。絶望が彼に残した思いはただひとつ。それがバブイルの塔の頂に居座り、同じ言葉を繰り返しているのだ。",
+          "塔は今も周囲の大地からエーテルを吸い上げ、しかも月へ渡る唯一の道を抱えている。すべてを失った人々のための新しい住まいは、あちらで支度を終えているというのに。だから今度は、皆が来た。メルウィブ、カヌ・エ・センナ、ラウバーン、アイメリク、ヒエン。シャーレアンからはフルシュノが、そして槌を担いだネロまでが。階下では仲間が敵を食い止めている。頭上で、配線の束の奥から何かが身じろぎし、我が国から出ていけ、と言った。"
+        ],
+        "defeat": [
+          "「ワガ……モノ……」かつてネルウァだったものが、崩れた鉄骨のような腕を振り下ろす。「ワガモノ」。床は彼のもの、空気も彼のもの。宙からつまみ取られれば、あなたも彼のものになった。炉の光にかざし、持ち主らしく誇らしげに眺め回す。それから、まっすぐ立つかどうか試そうと脳天を打った。立たないので、もう一度打った。",
+          "皇帝には臣民が要る。そしてあなたは、久しぶりに現れた、逃げ出せない臣民だった。死んだ兵の兜を耳まで押し込まれ、空の鎧が並ぶ列に立てかけられ、胸を張らされる。腕は、敬礼の形になるまで曲げられた。それから彼は列の前をゆっくりと歩く。閲兵である。端まで行くと引き返し、またあなたを検分した。立て、と叫ぶメルウィブの声は途中で割れ、彼はそれを万歳だと思ったらしい。",
+          "塔は、閲兵式の終わりまで保たなかった。その夜、月への道を抱えたまま崩れ落ちた光は、キャンプ・ブロークングラスからも見えた。荷造りを終えた家族たちが、包みの上に腰かけて待っていた場所だ。各国の盟主が揃って上った、先頭は英雄だ、と聞かされていた。春、屑拾いたちが、雪の中にまだ並んで立つ兜の列を見つけた。ひとつだけ、手を額に掲げているものがある。彼らは少し笑い、それから靴を持っていった。"
+        ],
+        "title": "帝国最後の徴兵",
+        "reason": "ネルウァに帝国兵の兜をかぶせられ、塔が崩れるまで閲兵を受けた"
+      },
+      "de": {
+        "background": [
+          "Als Garlemald sich im Streit um die Thronfolge selbst zerriss, war Nerva yae Galvus sicher, dass das Kaiserreich ihm gehört. Das Kaiserreich gibt es nicht mehr. Nerva gibt es gewissermaßen noch. Einen einzigen Gedanken hat ihm die Verzweiflung gelassen, und der sitzt an der Spitze des Turms von Babil und wiederholt sich.",
+          "Noch immer saugt der Turm dem Land den Äther aus, und in ihm liegt der einzige Weg zum Mond, wo für alle, die alles verloren haben, ein neues Zuhause bereitsteht. Darum sind diesmal alle gekommen: Merlwyb, Kan-E-Senna, Raubahn, Aymeric und Hien, Fourchenault für Sharlayan, sogar Nero mit seinem Hammer. Unten halten Gefährten die Treppe. Über dir regt sich etwas zwischen den Kabeln und befiehlt dir, sein Land zu verlassen."
+        ],
+        "defeat": [
+          "„Mein“, sagt das, was einmal Nerva war, und ein Arm wie ein stürzender Stahlträger fährt herab. „Mein.“ Der Boden gehört ihm, die Luft gehört ihm, und als er dich daraus pflückt, gehörst auch du ihm. Mit Besitzerstolz dreht er dich im Licht der Reaktoren. Dann schlägt er dir auf den Scheitel, um zu sehen, ob du geradestehst, und weil du es nicht tust, schlägt er noch einmal.",
+          "Ein Kaiser braucht Untertanen, und du bist seit Langem der erste, der nicht weglaufen kann. Er stülpt dir den Helm eines toten Soldaten über die Ohren. Er lehnt dich in eine Reihe leerer Rüstungen, Schultern zurück, und biegt dir den Arm, bis er salutiert. Dann schreitet er die Front ab, sehr langsam. Am Ende macht er kehrt und mustert dich von Neuem. Merlwyb schreit, du sollst aufstehen, ihre Stimme bricht, und er hält es für Jubel.",
+          "Der Turm überlebt die Parade nicht. In der Nacht stürzt er ein, mitsamt dem Weg zum Mond, und das Leuchten sieht man bis Camp Splitterglas, wo Familien auf ihren verschnürten Bündeln sitzen. Man hatte ihnen gesagt, die Oberhäupter aller Nationen seien gemeinsam hinaufgegangen, und du vorneweg. Im Frühjahr finden Plünderer die Helme, die noch in Reih und Glied im Schnee stehen. Eine Hand ist an die Stirn erhoben. Sie lachen ein wenig, und dann nehmen sie die Stiefel mit."
+        ],
+        "title": "Der letzte Rekrut",
+        "reason": "Nerva setzte dir einen Kaiserhelm auf und nahm dir die Parade ab"
+      },
+      "fr": {
+        "background": [
+          "Quand Garlemald s'est déchiré pour une succession, Nerva yae Galvus ne doutait pas que l'Empire lui revenait. L'Empire n'est plus. Nerva, d'une certaine façon, est encore là. Le désespoir ne lui a laissé qu'une seule pensée, et elle trône au sommet de la Tour de Babil, où elle se répète.",
+          "La tour boit toujours l'éther des terres alentour, et elle abrite l'unique chemin vers la lune, où un nouveau foyer attend ceux qui ont tout perdu. Cette fois, tout le monde est donc venu : Merlwyb, Kan-E-Senna, Raubahn, Aymeric et Hien, Fourchenault pour Sharlayan, et même Nero avec son marteau. Des alliés tiennent l'escalier en contrebas. Au-dessus de vous, quelque chose remue parmi les câbles et vous ordonne de quitter son pays."
+        ],
+        "defeat": [
+          "« À moi », dit ce qui fut Nerva, et un bras pareil à une poutrelle s'abat. « À moi. » Le sol est à lui, l'air est à lui, et quand il vous y cueille, vous êtes à lui aussi. Il vous fait tourner dans la lueur des réacteurs avec une fierté de propriétaire. Puis il vous frappe sur le crâne pour voir si vous vous tiendrez droit, et comme ce n'est pas le cas, il frappe encore.",
+          "Il faut des sujets à un empereur, et voilà longtemps qu'il n'en avait pas eu un seul incapable de s'enfuir. Il vous enfonce jusqu'aux oreilles le casque d'un soldat mort. Il vous cale dans une rangée d'armures vides, épaules en arrière, et vous plie le bras jusqu'au salut. Puis il passe en revue, très lentement. Au bout de la ligne, il fait demi-tour et vous inspecte encore. Merlwyb vous crie de vous relever, sa voix se brise, et il prend cela pour une ovation.",
+          "La tour ne survit pas au défilé. Elle s'effondre dans la nuit avec le chemin de la lune, et l'on voit la lueur jusqu'au camp Bris-de-glace, où des familles attendent, assises sur leurs ballots. On leur avait dit que les chefs de toutes les nations étaient montés ensemble, et vous en tête. Au printemps, des pillards trouvent les casques encore alignés dans la neige. Une main, parmi eux, est levée à hauteur du front. Ils rient un peu, puis ils emportent les bottes."
+        ],
+        "title": "Dernier conscrit d'Empire",
+        "reason": "Nerva vous a coiffé d'un casque impérial et passé en revue dans la tour"
+      },
+      "zh": {
+        "background": [
+          "当加雷马为了皇位把自己撕成碎片时，涅尔瓦·耶·加尔乌斯坚信帝国是他的。如今帝国已经没了，涅尔瓦嘛，某种意义上倒还在。绝望只给他剩下一个念头，这个念头盘踞在巴别塔的顶端，一遍又一遍地重复着自己。",
+          "这座塔至今仍在吸取周围大地的以太，而且通往月球的唯一一条路就在塔里。那边早已为失去一切的人们备好了新家。所以这一次，所有人都来了：梅尔维布、嘉恩·艾·神纳、劳班、艾默里克和飞燕，萨雷安的富尔什诺，就连尼禄也扛着锤子来了。同伴们在下面守着楼梯。而在你头顶，一团团电缆之间有什么东西动了动，命令你滚出它的国家。"
+        ],
+        "defeat": [
+          "“我的。”曾经是涅尔瓦的那个东西说着，抡下一条塌方钢梁似的胳膊。“我的。”地板是他的，空气是他的，他从空中把你一把捏住，你也就成了他的。他举着你在反应炉的光里转来转去，满脸都是主人家的得意。然后他在你头顶敲了一记，看你站不站得直。你没站直，于是他又敲了一记。",
+          "皇帝总得有臣民，而你是这么久以来头一个跑不掉的。他把一名死去士兵的头盔扣到你的耳朵上，让你挺起胸，靠在一排空铠甲中间，又把你的胳膊一点点掰成敬礼的样子。接着他沿着队列缓缓走过，这是在阅兵。走到头，转过身，又把你检阅了一遍。梅尔维布喊你站起来，喊到一半声音都劈了，他还以为那是在欢呼万岁。",
+          "塔没能撑到阅兵结束。当天夜里它轰然倒下，连同通往月球的路一起，火光在碎璃营地都看得见。那里的一家家人正坐在捆好的行李上等着，有人告诉过他们，各国的领袖都一起上去了，英雄走在最前面。开春时，拾荒的人在雪地里发现了那排依旧站得整整齐齐的头盔，其中有一只手还举在额头旁边。他们笑了几声，然后把靴子拿走了。"
+        ],
+        "title": "帝国最后的新兵",
+        "reason": "涅尔瓦给你扣上帝国兵的头盔，在塔倒之前把你检阅了一遍又一遍"
+      }
+    }
+  },
+  {
+    "battles": [2147483730],
+    "note": "Ktisis Hyperboreia - Hermes",
+    "text": {
+      "en": {
+        "background": [
+          "In Elpis the ancients test living things before they are given to the star. What is useful is released, and what is not is unmade. Hermes, who oversees it all, has never grown used to that. He sent his blue-feathered girl Meteion and her sisters out among the stars to ask other peoples what they live for, and now the answer has arrived, and it has frightened her half to death.",
+          "Emet-Selch wants her handed over for questioning. Hermes has fled with her into Ktisis Hyperboreia instead and turned its creatures against you. You have fought your way up through every one of its made-up skies, with Emet-Selch, Hythlodaeus and Venat beside you, and he is waiting on the highest platform, wings spread, with an apology on his lips. You alone know what will come of this. It is the one thing you came to learn."
+        ],
+        "defeat": [
+          "He fights with his eyes full of tears, and it does not make him gentle. The wind he calls up sets you down on every side of the platform in turn. “Forgive me. Please, forgive me,” says Hermes, and knocks the breath out of you, and says it again. When you stop getting up he comes over at once, kneels, and feels for what is left, with the careful fingers of a man who has held a great many dying animals.",
+          "Then habit takes over, since he is a conscientious man and work is what steadies him. He finds his tablet. Origin: unknown, presumably a familiar of Azem. Temperament: stubborn. Lifespan: short, shorter than expected. Benefit to the star... The stylus hovers there for a long time. Finally he writes: none observed. The specimen is laid on a slab between a winged fish and something with too many knees. Emet-Selch reads the entry over his shoulder. “Harsh,” he remarks. “Accurate, but harsh.”",
+          "A gust carries Meteion off the edge of the sky, and by nightfall nobody in Elpis remembers why they had been running. The overseers find an unlisted creature on the slab, look up the entry, and follow the procedure. They are kind about it. One even hums. And many ages later, when the heavens begin to burn and people ask why, there is no one at all who could have told them."
+        ],
+        "title": "Benefit to the Star: None",
+        "reason": "Hermes wept, wrote his report, and filed you with the failed creations"
+      },
+      "ja": {
+        "background": [
+          "エルピスでは、古代人が生き物を星へ放つ前に試す。役に立つものは放たれ、立たないものは消される。所長のヘルメスは、どうしてもそれに慣れることができなかった。だから、青い羽根の少女メーティオンとその姉妹たちを星々の彼方へ送り、ほかの星の人々に、何のために生きるのかと尋ねさせた。その答えが、今になって届いた。彼女自身が怯えきってしまうような答えが。",
+          "エメトセルクは、取り調べのために彼女を引き渡せと求めた。ヘルメスは拒み、ヒュペルボレア造物院へ逃げ込んで、中の生物をこちらへけしかけた。作り物の空をいくつも越え、エメトセルク、ヒュトロダエウス、ヴェーネスとともに、あなたは頂へたどり着く。翼を広げて待つ彼の口には、もう詫びの言葉が浮かんでいた。この先に何が起こるのかを知っているのは、あなただけだ。そして、その理由を知るためにここまで来た。"
+        ],
+        "defeat": [
+          "ヘルメスは目に涙を溜めて戦った。だからといって、手加減はない。呼び起こした風が、あなたを台座の隅から隅まで順に叩きつけていく。「すまない……どうか、許してくれ」。そう言っては息が止まるほどの一撃を入れ、また同じことを言った。あなたが起き上がらなくなると、すぐに駆け寄って膝をつき、どれだけ残っているかを指先で探る。息絶えていく生き物を、数えきれないほど抱いてきた手つきだった。",
+          "それから、習慣が彼を引き取った。生真面目な男なのだ。仕事をしていれば、心が静まる。記録板を取り出した。出自、不明。アゼムの使い魔と思われる。気性、頑固。寿命、短い。想定よりさらに短い。星にもたらす益。そこで、筆は長いこと止まった。やがて彼は「認められず」と書き込む。あなたは、翼のある魚と、膝の多すぎる何かとの間に並べられた。肩越しに読んでいたエメトセルクが言う。「手厳しいな。まあ、間違ってはいないが」",
+          "風がメーティオンを空の果てへ運び去り、日が暮れる頃、エルピスでは誰ひとり、自分たちが何を追って走っていたのかを覚えていなかった。職員たちは台の上に登録のない生物を見つけ、記録を引き、手順どおりに片づけた。優しい手つきだった。鼻歌を歌っている者さえいた。それから幾つもの時代が過ぎ、空が燃え始めて、人々がなぜだと問う。答えられたはずの者は、どこにもいない。"
+        ],
+        "title": "星への益、認めず",
+        "reason": "ヘルメスに泣きながら査定され、不採用の創造生物として処分された"
+      },
+      "de": {
+        "background": [
+          "In Elpis prüfen die Alten alles Leben, bevor sie es dem Stern übergeben. Was nützt, wird freigelassen, was nicht nützt, wird aufgelöst. Hermes, der die Aufsicht führt, hat sich daran nie gewöhnen können. Er hat Meteion, sein Mädchen mit den blauen Federn, und ihre Schwestern zu den Sternen geschickt, um andere Völker zu fragen, wofür sie leben. Nun ist die Antwort da, und sie hat Meteion zu Tode erschreckt.",
+          "Emet-Selch verlangt ihre Herausgabe. Stattdessen ist Hermes mit ihr nach Ktisis Hyperboreia geflohen und hetzt dessen Geschöpfe auf euch. Mit Emet-Selch, Hythlodaeus und Venat hast du dich durch einen künstlichen Himmel nach dem anderen nach oben gekämpft, und auf der höchsten Plattform wartet er, die Schwingen ausgebreitet, eine Entschuldigung auf den Lippen. Nur du weißt, was daraus werden wird. Das Warum wolltest du hier erfahren."
+        ],
+        "defeat": [
+          "Er kämpft mit Tränen in den Augen, und sanfter macht ihn das nicht. Der Wind, den er ruft, setzt dich der Reihe nach an jeder Seite der Plattform ab. „Verzeih mir. Bitte, verzeih mir“, sagt Hermes, schlägt dir die Luft aus der Lunge und sagt es noch einmal. Als du nicht mehr aufstehst, ist er sofort bei dir, kniet sich hin und tastet nach dem, was noch übrig ist, mit den behutsamen Fingern eines Mannes, der schon sehr viele sterbende Tiere gehalten hat.",
+          "Dann übernimmt die Gewohnheit, denn er ist gewissenhaft, und Arbeit beruhigt ihn. Er zückt seine Tafel. Herkunft: unbekannt, vermutlich ein Vertrauter Azems. Gemüt: störrisch. Lebensdauer: kurz, kürzer als erwartet. Nutzen für den Stern... Dort schwebt der Griffel lange. Schließlich schreibt er: keiner festgestellt. Du kommst auf eine Steinplatte zwischen einen geflügelten Fisch und etwas mit zu vielen Knien. Emet-Selch liest ihm über die Schulter. „Hart“, bemerkt er. „Zutreffend, aber hart.“",
+          "Eine Böe trägt Meteion über den Rand des Himmels davon, und am Abend weiß in Elpis niemand mehr, weshalb er eigentlich gerannt ist. Die Aufseher finden auf der Platte ein Geschöpf ohne Nummer, schlagen den Eintrag nach und verfahren nach Vorschrift. Sie sind nett dabei. Einer summt sogar. Und viele Zeitalter später, als die Himmel zu brennen beginnen und alle fragen, warum, gibt es niemanden, der es ihnen hätte sagen können."
+        ],
+        "title": "Nutzen: keiner",
+        "reason": "Hermes weinte, schrieb sein Gutachten und stufte dich als Fehlschlag ein"
+      },
+      "fr": {
+        "background": [
+          "À Elpis, les Anciens éprouvent toute créature avant de la confier à l'astre. Ce qui est utile est libéré, ce qui ne l'est pas est défait. Hermès, qui dirige les lieux, n'a jamais pu s'y habituer. Il a envoyé Météion, sa fille aux plumes bleues, et les sœurs de celle-ci demander aux peuples des étoiles pourquoi ils vivent. La réponse vient d'arriver, et Météion en est morte de peur.",
+          "Emet-Selch exige qu'on la lui remette. Hermès a préféré fuir avec elle dans l'Hyperborée et lâcher ses créatures sur vous. Avec Emet-Selch, Hythlodaeus et Venat, vous avez gravi l'un après l'autre tous ces ciels artificiels, et il vous attend sur la plus haute plateforme, les ailes ouvertes, une excuse au bord des lèvres. Vous seul savez ce qui en sortira. Le pourquoi, c'est ici que vous deviez l'apprendre."
+        ],
+        "defeat": [
+          "Il se bat les yeux pleins de larmes, ce qui ne le rend pas plus tendre. Le vent qu'il lève vous dépose tour à tour sur chaque bord de la plateforme. « Pardonnez-moi. Je vous en prie, pardonnez-moi », dit Hermès ; il vous coupe le souffle, et le redit. Quand vous ne vous relevez plus, il accourt, s'agenouille et cherche ce qui reste, avec les doigts prudents d'un homme qui a tenu contre lui bien des bêtes mourantes.",
+          "Puis l'habitude prend le dessus, car il est consciencieux, et le travail l'apaise. Il sort sa tablette. Origine : inconnue, sans doute un familier d'Azem. Caractère : obstiné. Espérance de vie : brève, plus brève que prévu. Bienfait pour l'astre... Le stylet reste longtemps en l'air. Il finit par écrire : aucun constaté. On vous étend sur une dalle, entre un poisson ailé et une chose pourvue de trop de genoux. Emet-Selch lit par-dessus son épaule. « Sévère, remarque-t-il. Exact, mais sévère. »",
+          "Une rafale emporte Météion par-delà le bord du ciel, et le soir venu, plus personne à Elpis ne sait après quoi l'on courait. Les employés découvrent sur la dalle une créature non répertoriée, consultent la fiche et appliquent la procédure. Ils le font gentiment. L'un d'eux fredonne. Et bien des âges plus tard, quand le ciel se met à brûler et que chacun demande pourquoi, il n'existe plus personne qui aurait pu répondre."
+        ],
+        "title": "Bienfait : aucun",
+        "reason": "Hermès a pleuré, rédigé sa fiche, et vous a classé parmi les ratés"
+      },
+      "zh": {
+        "background": [
+          "在厄尔庇斯，古代人把生物放归星球之前，都要先考验一番。有益的放走，无益的便抹去。所长赫尔墨斯始终没能习惯这件事。他派蓝色羽毛的少女梅蒂恩和她的姐妹们飞向群星，去问别的星球上的人们为了什么而活。如今答案传回来了，把她自己吓得魂不附体。",
+          "爱梅特赛尔克要求交出她接受审问。赫尔墨斯却带着她逃进极北造物院，放出里面的生物来阻拦你们。你与爱梅特赛尔克、希斯拉德和维涅斯一起，闯过一片又一片人造的天空，终于来到最高处。他张开双翼等在那里，道歉的话已经到了嘴边。在场的人里，只有你知道日后会发生什么；而你来到这里，为的就是弄清其中的缘由。"
+        ],
+        "defeat": [
+          "他含着眼泪战斗，下手却一点没有因此变轻。他唤来的风把你挨个摔遍了平台的每一边。“对不起……请你原谅我。”赫尔墨斯说着，一击打得你喘不上气来，然后又说了一遍。等你再也爬不起来，他立刻赶过来跪下，用手指小心地摸索还剩下多少生气。那是一双抱过无数垂死动物的手。",
+          "接着，习惯接管了他。他是个认真的人，有活儿干，心里才能安定。他取出记录板。来源：不明，疑为阿泽姆的使魔。性情：顽固。寿命：短，比预想的还短。对星球的益处……笔尖在那里悬了很久，最后他写道：未发现。你被搁在石台上，左边是一条长翅膀的鱼，右边是个膝盖多得过分的什么东西。爱梅特赛尔克越过他的肩头看了一眼。“真刻薄，”他评论道，“倒也没写错。”",
+          "一阵风把梅蒂恩带出了天空的尽头。到了傍晚，厄尔庇斯已经没有一个人记得，自己先前究竟在追什么。职员们在石台上发现一只没有编号的生物，查了查记录，照章处理。他们的动作很温柔，有一个甚至还哼着歌。许多个时代过去，天空开始燃烧，人们问为什么，而唯一本可以回答他们的那个人，早就不在了。"
+        ],
+        "title": "对星球的益处：无",
+        "reason": "赫尔墨斯流着泪写完鉴定，把你归进了不合格的创造生物"
+      }
+    }
+  },
+  {
+    "battles": [2147549266],
+    "note": "Ktisis Hyperboreia - Boss 1: Lyssa",
+    "text": {
+      "en": {
+        "background": [
+          "From the outside Ktisis Hyperboreia is a building. On the inside it has weather. The ancients keep whole climates here, one on top of the other, so that a new creature can be watched in the surroundings it was thought up for. Hermes has gone to ground at the very top with Meteion, and in passing has opened all the pens.",
+          "The first of them is winter. Snow lies on a frozen hall whose ceiling is a convincing gray sky, and over it trots Lyssa, a huge white wolf-thing with ice in its mane, the work of some ancient who wanted to know how much ferocity a single body will hold. It has not been approved yet. It has had nobody to play with for a long time, either. Emet-Selch advises you to get on with it."
+        ],
+        "defeat": [
+          "It comes in low, through the powder, and you learn how heavy it is. The first stamp breaks the ice under you. The second breaks other things. Pillars of frost shoot up wherever you try to crawl to, and Lyssa bounds between them with its tongue out, and catches you, and flings you up, and is not always quick enough to catch you again. It barks at you until you get up. Then it barks at you because you do not.",
+          "So it does what every dog does with a good thing it cannot finish. It drags you by the boot to the far corner, scrapes a hole, drops you in and pushes the snow over you with its nose. It walks off very pleased. A short while later it comes back, looks worried, and digs you out to make sure. This is repeated eleven times, in eleven different corners. At the twelfth it cannot remember where it put you.",
+          "Your companions hunt for you until Hythlodaeus spots a glove sticking out of a drift. “Found the familiar! Oh... no, never mind.” By then the uppermost doors are sealed, and whatever Meteion had to say she has said to nobody. An attendant waters down the report and approves the wolf. It is released into the world a season later, with a note that it is fond of burying things, and travelers in the far north will learn what that means."
+        ],
+        "title": "Buried Like a Bone",
+        "reason": "Lyssa hid you under the snow eleven times, then forgot where you were"
+      },
+      "ja": {
+        "background": [
+          "外から見れば、ヒュペルボレア造物院はただの建物だ。だが中には天気がある。古代人はここに気候をまるごと積み重ねて飼っていて、新しい生き物を、それが生きるはずの景色の中で観察するのだ。ヘルメスはメーティオンを連れて最上部に立てこもり、通りすがりに檻という檻を開けていった。",
+          "最初の檻は、冬だった。天井の代わりに本物そっくりの灰色の空があり、凍った広間に雪が積もっている。その上を駆け回るのがリッサ。たてがみに氷を光らせた、狼に似た巨大な白い獣だ。ひとつの体にどれだけの獰猛さが収まるかを知りたがった、どこかの古代人の作品である。まだ認可は下りていない。そして長いこと、遊び相手もいなかった。さっさと済ませろ、とエメトセルクが言う。"
+        ],
+        "defeat": [
+          "雪煙の中を低く駆けてきて、その重さを思い知らされた。一度目の踏みつけで足元の氷が割れ、二度目で別のものが割れた。這って逃げようとする先々に氷柱が突き上がり、その間をリッサが舌を出して跳ね回る。捕まえ、放り上げ、受け止めそこなうこともある。起きろと吠え、起きないと言っては、また吠えた。",
+          "そこで獣は、食べきれない上等なものを前にした犬が必ずやることをした。靴を咥えて隅まで引きずっていき、穴を掘り、あなたを落とし、鼻先で雪をかぶせる。満足げに立ち去り、しばらくすると不安そうな顔で戻ってきて、ちゃんとあるかと掘り返す。これが、十一の隅で十一回。十二回目に、どこへ埋めたのかわからなくなった。",
+          "仲間たちは捜し回り、やがてヒュトロダエウスが、雪の吹きだまりから突き出た手袋を見つけた。「使い魔くん、いたよ！　……ああ、いや、なんでもない」。その頃には最上階の扉は閉ざされ、メーティオンの語るはずだったことは、誰の耳にも届かないまま終わっていた。職員は報告書を少し控えめに書き直し、獣に認可を出した。一季節ののち、「物を埋めるのを好む」との注記をつけて、リッサは世界へ放たれる。その意味を、北の果ての旅人たちは、いずれ身をもって知るだろう。"
+        ],
+        "title": "埋められた骨の気分",
+        "reason": "リッサに雪の下へ十一回埋められ、最後は場所を忘れられた"
+      },
+      "de": {
+        "background": [
+          "Von außen ist Ktisis Hyperboreia ein Gebäude. Innen hat es Wetter. Die Alten halten hier ganze Klimazonen, eine über der anderen, damit man ein neues Geschöpf in der Umgebung beobachten kann, für die es erdacht wurde. Hermes hat sich mit Meteion ganz oben verschanzt und im Vorbeigehen sämtliche Gehege geöffnet.",
+          "Das erste ist der Winter. Schnee liegt in einer gefrorenen Halle, deren Decke ein überzeugend grauer Himmel ist, und darüber trabt Lyssa, ein riesiges weißes Wolfswesen mit Eis in der Mähne, das Werk eines Alten, der wissen wollte, wie viel Wildheit in einen einzigen Körper passt. Zugelassen ist sie noch nicht. Gespielt hat auch schon lange niemand mehr mit ihr. Emet-Selch rät dir, dich zu beeilen."
+        ],
+        "defeat": [
+          "Sie kommt tief durch den Pulverschnee, und du lernst, wie schwer sie ist. Der erste Tritt bricht das Eis unter dir. Der zweite bricht anderes. Wohin du auch kriechst, schießen Säulen aus Frost empor, und Lyssa springt mit hängender Zunge dazwischen umher, fängt dich, wirft dich hoch und ist nicht immer schnell genug, dich wieder zu fangen. Sie bellt, bis du aufstehst. Dann bellt sie, weil du es nicht tust.",
+          "Also macht sie, was jeder Hund mit einer guten Sache macht, die er nicht aufbekommt. Sie zieht dich am Stiefel in die hinterste Ecke, scharrt ein Loch, lässt dich hineinfallen und schiebt mit der Nase Schnee darüber. Sehr zufrieden trottet sie davon. Wenig später kommt sie mit besorgter Miene zurück und gräbt dich aus, um sicherzugehen. Das wiederholt sich elfmal, in elf verschiedenen Ecken. Beim zwölften Mal weiß sie nicht mehr, wo sie dich gelassen hat.",
+          "Deine Gefährten suchen, bis Hythlodaeus einen Handschuh entdeckt, der aus einer Schneewehe ragt. „Ich hab unser Geschöpfchen! Oh... nein, schon gut.“ Da sind die Türen ganz oben längst versiegelt, und was Meteion zu sagen hatte, hat sie niemandem gesagt. Ein Mitarbeiter schreibt den Bericht etwas freundlicher und lässt die Wölfin zu. Eine Jahreszeit später kommt sie in die Welt, mit dem Vermerk, sie vergrabe gern Dinge, und was das heißt, werden Reisende im hohen Norden noch lernen."
+        ],
+        "title": "Verbuddelt wie ein Knochen",
+        "reason": "Lyssa vergrub dich elfmal im Schnee und vergaß dann, wo du liegst"
+      },
+      "fr": {
+        "background": [
+          "Vue du dehors, l'Hyperborée est un bâtiment. Au dedans, il y fait un temps. Les Anciens y gardent des climats entiers, empilés les uns sur les autres, afin d'observer chaque nouvelle créature dans le décor pour lequel on l'a imaginée. Hermès s'est retranché tout en haut avec Météion et, au passage, a ouvert tous les enclos.",
+          "Le premier, c'est l'hiver. La neige couvre une salle gelée dont le plafond est un ciel gris fort convaincant, et là-dessus trottine Lyssa, un immense loup blanc à la crinière de glace, œuvre d'un Ancien curieux de savoir combien de férocité tient dans un seul corps. Elle n'a pas encore son agrément. Elle n'a plus, depuis longtemps, de compagnon de jeu non plus. Emet-Selch vous conseille de faire vite."
+        ],
+        "defeat": [
+          "Elle arrive au ras de la poudreuse, et vous apprenez combien elle pèse. Le premier coup de patte casse la glace sous vous. Le deuxième casse autre chose. Des colonnes de givre jaillissent partout où vous tentez de ramper, et Lyssa gambade entre elles, langue pendante, vous attrape, vous lance et n'est pas toujours assez vive pour vous rattraper. Elle aboie pour que vous vous leviez. Puis elle aboie parce que vous ne le faites pas.",
+          "Elle fait donc ce que fait tout chien d'une bonne chose qu'il ne peut pas finir. Elle vous tire par la botte jusque dans un coin, gratte un trou, vous y laisse choir et repousse la neige du bout du museau. Elle s'en va, ravie. Un peu plus tard, elle revient, l'air inquiet, et vous déterre pour vérifier. Cela se répète onze fois, dans onze coins différents. À la douzième, elle ne sait plus où elle vous a mis.",
+          "Vos compagnons fouillent jusqu'à ce qu'Hythlodaeus aperçoive un gant qui dépasse d'une congère. « Le voilà, notre familier ! Oh... non, rien. » Les portes du sommet sont alors scellées depuis longtemps, et ce que Météion avait à dire, elle ne l'a dit à personne. Un employé adoucit le rapport et accorde l'agrément. Lyssa est lâchée dans le monde une saison plus tard, avec la mention « aime enterrer les choses », et les voyageurs du Grand Nord découvriront ce que cela signifie."
+        ],
+        "title": "Un os dans la neige",
+        "reason": "Lyssa vous a enterré onze fois sous la neige, puis a oublié où"
+      },
+      "zh": {
+        "background": [
+          "从外面看，极北造物院只是一栋建筑；走进里面，却有天气。古代人把一整套一整套的气候层层叠放在这里，好让新造的生物待在本该属于它的环境中，供人观察。赫尔墨斯带着梅蒂恩躲到了最顶层，路过时顺手把所有的笼子都打开了。",
+          "第一个笼子是冬天。大厅冻得结结实实，积着雪，天花板是一片逼真的灰色天空。在雪地上小跑的便是吕萨，一头像狼的白色巨兽，鬃毛上挂着冰凌。造它的那位古代人，只是想知道一具身体里究竟能装下多少凶猛。它还没拿到许可，而且很久没有谁陪它玩过了。爱梅特赛尔克劝你动作快点。"
+        ],
+        "defeat": [
+          "它贴着雪面冲过来，你这才知道它有多沉。第一脚踩碎了你身下的冰，第二脚踩碎的就是别的东西了。你往哪边爬，哪边就窜出冰柱来。吕萨吐着舌头在冰柱间撒欢，叼住你，抛起来，有时候来得及接住，有时候来不及。它冲你叫，叫你起来；你不起来，它就叫得更凶。",
+          "于是它做了一件所有的狗得了好东西又啃不完时都会做的事。它叼着你的靴子，把你拖到最远的角落，刨个坑，丢进去，再用鼻子把雪拱上。它心满意足地走了。过了一会儿，它又忧心忡忡地跑回来，把你刨出来确认一下。这样反复了十一次，换了十一个角落。到第十二次，它想不起来把你埋在哪儿了。",
+          "同伴们到处找你，最后是希斯拉德看见雪堆里露着一只手套。“找到使魔啦！哦……没事，当我没说。”那时候顶层的门早已封死，梅蒂恩要说的话，没有一个人听到。职员把报告写得委婉了些，给这头狼发了许可。一季之后，它被放归世界，附注一栏写着：喜欢埋东西。至于这话是什么意思，极北之地的旅人们往后自会明白。"
+        ],
+        "title": "被埋起来的骨头",
+        "reason": "吕萨把你在雪里埋了十一回，最后忘了埋在哪儿"
+      }
+    }
+  },
+  {
+    "battles": [2147614802],
+    "note": "Ktisis Hyperboreia - Boss 2: Ladon Lord",
+    "text": {
+      "en": {
+        "background": [
+          "Above the snow there are other skies. You have climbed from one to the next while Hermes closes doors behind him and the voice of the facility goes on politely asking all visitors to leave. Venat is in excellent spirits. Emet-Selch is not. Between you and the final lift stretches a warm, overgrown hall that smells of sulfur and old meals.",
+          "Here lives the Ladon Lord, a guardian beast with more than one head and a furnace for each. The idea, according to the plaque, was that one head should always be awake. Nobody considered that they might not get along. It has been told to let no one through. Two pairs of eyes settle on you, and two throats begin to glow, each a little annoyed that the other saw you first."
+        ],
+        "defeat": [
+          "You can watch one head. That is the trouble. While you are dodging the left one's fire, the right one shuts its jaws about your middle, lifts you out of the burning grass and gives a muffled roar of triumph. The left head does not care for that at all. It takes hold of your legs. For a while each pulls in its own direction, with great dignity, and growls through its teeth.",
+          "Neither will let go, and neither wants to eat if the other gets half. Finally they come to an arrangement. One breathes flame on you, not too much, and the other tastes, and considers, and shakes itself in disgust. Then they change places. After several courses they agree for the first time in their life: you are tough, you are burnt on one side, and there is too much metal in you. You are spat against the door you were trying to reach.",
+          "Venat drags the others out through the smoke, and no one gets any farther that day. Hermes hears the quiet below him and slowly lets out his breath. In the records of Ktisis the matter takes up two lines. Intruder, declined by both heads. Suggest more varied feed. Your blackened breastplate remains in the hall, and the two of them fight over who gets to sleep on it for as long as the world stays whole, which is not as long as they think."
+        ],
+        "title": "Sent Back to the Kitchen",
+        "reason": "Both of the Ladon Lord's heads tried you, and both spat you out"
+      },
+      "ja": {
+        "background": [
+          "雪の上には、また別の空がいくつもあった。ヘルメスが後ろ手に扉を閉め、館内の声が来訪者に丁重な退去をお願いし続けるなか、あなたは空から空へと上っていく。ヴェーネスは上機嫌だ。エメトセルクはそうでもない。最後の昇降機の手前に広がるのは、草の生い茂った蒸し暑い広間。硫黄と、古い食事の匂いがする。",
+          "ここに棲むのがラドンロード。頭をひとつならず持ち、そのどれもが喉に炉を抱えた番獣だ。銘板によれば、常にどちらかの頭が起きているようにという発想らしい。頭同士の仲が悪い場合のことは、誰も考えなかった。誰も通すなと言いつけられている。二組の目があなたに留まり、ふたつの喉が赤く灯った。どちらも、相手に先に見つけられたのがいささか面白くないようだ。"
+        ],
+        "defeat": [
+          "見張っていられる頭は、ひとつだけ。問題はそこだった。左の炎をかわした隙に、右の顎があなたの胴を捕らえ、燃える草むらから持ち上げて、くぐもった勝利の咆哮を上げる。左の頭は、これがまったく気に入らなかった。あなたの両脚を咥える。しばらくの間、ふたつの頭は威厳たっぷりにそれぞれの方向へ引っ張り合い、歯の間から唸った。",
+          "どちらも放さない。かといって、相手に半分取られるのなら食べたくもない。とうとう話し合いがついた。片方が加減しながら炎を吹きかけ、もう片方が味を見て、考え込み、うんざりと身震いする。それから交代だ。何皿か試した末、ふたつの頭は生まれて初めて意見が一致した。固い。片面が焦げている。金気が多すぎる。あなたは、目指していた扉に向かって吐き出された。",
+          "ヴェーネスが煙の中からほかの者を引きずり出し、その日、先へ進めた者はいなかった。下が静まったのを聞いて、ヘルメスはゆっくりと息を吐く。造物院の記録では、この件は二行で済んでいる。侵入者一名、両頭ともに拒否。餌の種類を増やすことを提案する。黒焦げの胸当てだけが広間に残り、どちらがその上で眠るかをめぐって、ふたつの頭は世界が割れる日まで争い続けた。当の頭たちが思っていたほど、長くはなかったが。"
+        ],
+        "title": "下げられた一皿",
+        "reason": "ラドンロードの双頭に味見され、どちらの口からも吐き出された"
+      },
+      "de": {
+        "background": [
+          "Über dem Schnee liegen noch andere Himmel. Du bist von einem zum nächsten gestiegen, während Hermes hinter sich die Türen schließt und die Stimme der Anlage alle Gäste höflich zum Gehen auffordert. Venat ist bester Laune. Emet-Selch nicht. Vor dem letzten Aufzug erstreckt sich eine warme, überwucherte Halle, die nach Schwefel und alten Mahlzeiten riecht.",
+          "Hier wohnt der Ladon-Lord, ein Wächter mit mehr als einem Kopf und einem Ofen in jedem Hals. Die Idee war laut Plakette, dass immer ein Kopf wach sein sollte. Dass die Köpfe sich nicht vertragen könnten, hat niemand bedacht. Sie haben Anweisung, keinen durchzulassen. Zwei Augenpaare richten sich auf dich, zwei Kehlen beginnen zu glühen, und jeder ist ein wenig beleidigt, dass der andere dich zuerst gesehen hat."
+        ],
+        "defeat": [
+          "Einen Kopf kannst du im Blick behalten. Das ist das Problem. Während du dem Feuer des linken ausweichst, schließt der rechte die Kiefer um deine Mitte, hebt dich aus dem brennenden Gras und brüllt dumpf vor Triumph. Dem linken gefällt das überhaupt nicht. Er packt deine Beine. Eine Weile zieht jeder mit großer Würde in seine Richtung und knurrt durch die Zähne.",
+          "Loslassen will keiner, und fressen will auch keiner, wenn der andere die Hälfte bekommt. Schließlich einigen sie sich. Der eine haucht dich mit Flammen an, nicht zu viel, der andere kostet, überlegt und schüttelt sich vor Ekel. Dann wird getauscht. Nach mehreren Gängen sind sie zum ersten Mal in ihrem Leben einer Meinung: Du bist zäh, auf einer Seite angebrannt, und es ist zu viel Metall in dir. Sie spucken dich gegen die Tür, zu der du wolltest.",
+          "Venat zerrt die anderen durch den Rauch hinaus, und weiter kommt an diesem Tag keiner. Hermes hört die Stille unter sich und atmet langsam aus. In den Akten nimmt der Vorfall zwei Zeilen ein. Eindringling, von beiden Köpfen abgelehnt. Abwechslungsreicheres Futter empfohlen. Dein verkohlter Brustpanzer bleibt in der Halle, und die beiden streiten darum, wer darauf schlafen darf, solange die Welt noch ganz ist, also nicht so lange, wie sie glauben."
+        ],
+        "title": "Zurück in die Küche",
+        "reason": "Beide Köpfe des Ladon-Lords kosteten dich, und beide spuckten dich aus"
+      },
+      "fr": {
+        "background": [
+          "Au-dessus de la neige, il y a d'autres ciels. Vous êtes passé de l'un à l'autre tandis qu'Hermès ferme les portes derrière lui et que la voix des lieux prie courtoisement les visiteurs de sortir. Venat est d'excellente humeur. Emet-Selch, non. Avant le dernier ascenseur s'étend une salle chaude, envahie d'herbes, qui sent le soufre et les vieux repas.",
+          "Ici vit le seigneur Ladon, un gardien pourvu de plus d'une tête et d'une fournaise dans chaque gorge. L'idée, dit la plaque, était qu'il y en ait toujours une d'éveillée. Personne n'a songé qu'elles pourraient ne pas s'entendre. Elles ont ordre de ne laisser passer personne. Deux paires d'yeux se posent sur vous, deux gosiers rougeoient, et chaque tête est un peu vexée que l'autre vous ait vu la première."
+        ],
+        "defeat": [
+          "Une tête, cela se surveille. Voilà bien le problème. Pendant que vous esquivez le feu de la gauche, la droite referme ses mâchoires autour de votre taille, vous soulève de l'herbe en flammes et pousse un rugissement étouffé de triomphe. Cela ne plaît pas du tout à la gauche. Elle vous attrape les jambes. Un moment, chacune tire de son côté avec beaucoup de dignité, en grondant entre ses dents.",
+          "Aucune ne veut lâcher, et aucune ne veut manger si l'autre a droit à la moitié. Elles finissent par s'arranger. L'une souffle la flamme, pas trop, l'autre goûte, réfléchit, et s'ébroue de dégoût. Puis elles changent de rôle. Au bout de plusieurs services, les voilà d'accord pour la première fois de leur vie : c'est coriace, c'est brûlé d'un côté, et il y a trop de métal dedans. On vous recrache contre la porte que vous cherchiez à atteindre.",
+          "Venat traîne les autres hors de la fumée, et ce jour-là, nul ne va plus loin. Hermès entend le silence sous ses pieds et relâche lentement son souffle. Dans les registres, l'affaire tient en deux lignes. Intrus, refusé par les deux têtes. Varier l'alimentation. Votre plastron noirci reste dans la salle, et elles se disputent le droit de dormir dessus tant que le monde demeure entier, c'est-à-dire moins longtemps qu'elles ne le croient."
+        ],
+        "title": "Renvoyé en cuisine",
+        "reason": "Les deux têtes de Ladon vous ont goûté, et toutes deux recraché"
+      },
+      "zh": {
+        "background": [
+          "雪原上面还有别的天空。赫尔墨斯一路走一路关门，馆内的广播彬彬有礼地请所有访客离开，而你从一片天空爬向另一片天空。维涅斯兴致极高，爱梅特赛尔克则恰恰相反。在最后一座升降机前面，是一间闷热的大厅，草木丛生，飘着硫磺味和陈年饭菜的味道。",
+          "这里住着拉冬之王，一头不止一个脑袋的守门兽，每个喉咙里都有一座火炉。铭牌上说，这样设计是为了随时都有一个脑袋醒着。至于脑袋之间要是合不来怎么办，没有人想过。它得到的命令是谁也不许放行。两双眼睛盯住了你，两个喉咙亮了起来，彼此都有点不高兴：凭什么是你先看见的。"
+        ],
+        "defeat": [
+          "你盯得住一个脑袋，麻烦就在这里。你正忙着躲左边喷来的火，右边那张嘴已经合拢，拦腰叼住你，把你从燃烧的草丛里提了起来，含含糊糊地吼了一声，算是庆祝胜利。左边的脑袋对此非常不满，一口咬住了你的双腿。好一阵子，两个脑袋各拉各的，姿态十分庄重，牙缝里呜呜地低吼。",
+          "谁也不肯松口，可要是得分对方一半，又谁都不愿意吃。最后它们总算商量妥了。一个朝你喷火，火候不大，另一个尝一口，想一想，然后嫌恶地抖了抖毛。接着再换过来。上了好几道之后，它们有生以来头一回达成一致：肉太老，一面烤糊了，铁腥味也太重。你被吐了出去，正好撞在你一心想去的那扇门上。",
+          "维涅斯把其他人从浓烟里拖了出来，那天谁也没能再往前走一步。赫尔墨斯听见楼下没了动静，慢慢地舒了一口气。造物院的记录里，这件事只占两行：入侵者一名，两头均拒食。建议增加饲料种类。你那块烧黑的胸甲留在了大厅里，两个脑袋天天为谁枕着它睡觉打架，一直打到世界四分五裂的那天。那一天，比它们以为的要早得多。"
+        ],
+        "title": "退回厨房的菜",
+        "reason": "拉冬之王的两个脑袋轮流尝了你一口，又一起把你吐了出来"
+      }
+    }
+  },
+  {
+    "battles": [2147483729],
+    "note": "the Aitiascope - Amon the Undying",
+    "text": {
+      "en": {
+        "background": [
+          "The Aitiascope drops you deeper into the aetherial sea than any living soul has gone. Down here the dead come apart gently, memory by memory, until nothing is left that hurts. Most of them are glad of it. But someone who landed only recently is refusing, at the top of his voice.",
+          "He was Fandaniel until a little while ago. Before that he was Amon, the cleverest mind in Allag, who called an emperor back from the grave because the world bored him, and got nothing for it but emptiness. He loathes life and he will not let go of it. Below him Hydaelyn is waiting for you, the only one who can say how the Final Days may be stopped. Amon has no argument against that. He would simply like it all to fail, and he has built himself a stage across your path."
+        ],
+        "defeat": [
+          "He opens with fire and follows with ice, and between the two you never do find your footing. “Oh, bravo. No, do lie down, it suits the scene.” He makes a great show of being unimpressed. But when you are past defending yourself he leans close, all the same, and slips two fingers into your sleeve like a conjurer at a fair, and draws out something long and bright. It is your childhood. It comes out as scarves come out, one knotted to the next.",
+          "He goes through all of it. The first road you took, the first friend you buried, a meal, a campfire, a song with half the words wrong. He holds each one against the light and gives his verdict. Overlong. Sentimental. Seen it. The souls drift closer, since they have had no entertainment in an age, and some snicker when he does your voice. Whatever he is done with he lets fall, and it dissolves before it reaches the bottom. By the end you could not have said what your name was. He has forgotten it, too.",
+          "Last of all he sets you in ice, bent forward at the waist with one arm out, taking a bow. It is the only piece of scenery he cares to keep. Far beneath, a patient light goes on burning for a visitor who does not arrive, then dims, then is out. Up in Labyrinthos they haul on an empty line. And Amon, alone before his audience of one, waits for something to feel, and it does not come, and he starts again from the top."
+        ],
+        "title": "The Frozen Bow",
+        "reason": "Amon pulled out your memories like scarves and reviewed every one"
+      },
+      "ja": {
+        "background": [
+          "アイティオン星晶鏡は、生者の誰も達したことのない星海の深みへとあなたを沈めていく。ここでは死者が、記憶をひとつずつ手放しながら、静かにほどけていく。やがて、痛むものは何も残らなくなる。大抵の者はそれを喜ぶ。だが、つい最近落ちてきたばかりのひとりが、声を限りに拒んでいた。",
+          "少し前まで、ファダニエルと呼ばれていた男だ。その前はアモン。アラグ随一の頭脳で、世界に退屈したあまり皇帝を墓から呼び戻し、虚しさのほかには何も得られなかった。生を憎みながら、生にしがみついている。さらに深いところでは、ハイデリンがあなたを待っている。終末を止める術を語れる、ただひとりの存在だ。アモンに、それを阻む理屈があるわけではない。ただ、すべて台無しになればいいと思っている。そのために、道の真ん中に舞台まで拵えたのだ。"
+        ],
+        "defeat": [
+          "幕開けは炎、続いて氷。その間で、あなたは一度もまともに立てなかった。「いやあ、お見事。ああ、どうぞそのまま寝ていてください。画になりますから」。つまらなそうな素振りは大げさなほどだ。それでも、あなたが身を守れなくなると顔を寄せてきて、縁日の手品師のように袖口へ二本の指を差し入れ、長くて光るものをするすると引き出した。あなたの子供時代だった。結び合わせた手巾のように、次から次へと出てくる。",
+          "男は、その全部に目を通した。最初に歩いた道、最初に葬った友、食事、焚き火、歌詞の半分間違った歌。一枚ずつ光に透かし、評を下す。冗長。感傷的。どこかで見た。長らく娯楽のなかった魂たちが寄ってきて、彼があなたの声色を真似ると、くすくすと笑った。見終えたものは手を放され、底へ着く前に溶けて消える。最後には、自分の名前すら言えなくなっていた。男のほうも、もう忘れていた。",
+          "締めくくりに、あなたは氷に閉じ込められた。腰を折り、片腕を広げ、客席へお辞儀をする格好で。取っておく気になった舞台装置は、それだけだった。はるか下で、辛抱強い光が来ない客を待って灯り続け、やがて細り、消えた。ラヴィリンソスでは、人々が手応えのない綱を手繰り寄せている。そしてアモンは、氷の客ひとりを前に、何かを感じるのを待った。何も湧いてこない。だから彼は、また最初から始める。"
+        ],
+        "title": "氷のカーテンコール",
+        "reason": "アモンに記憶を手品のように引き出され、一枚ずつ酷評された"
+      },
+      "de": {
+        "background": [
+          "Das Aitiaskop senkt dich tiefer in den Sternengrund hinab, als je ein lebendes Wesen gekommen ist. Hier unten lösen sich die Toten behutsam auf, Erinnerung um Erinnerung, bis nichts mehr übrig ist, was schmerzt. Die meisten sind froh darüber. Doch jemand, der erst vor Kurzem hier ankam, weigert sich, und zwar lauthals.",
+          "Bis eben war er noch Fandaniel. Davor war er Amon, der klügste Kopf von Allag, der einen Kaiser aus dem Grab zurückrief, weil ihn die Welt langweilte, und nichts davon hatte als Leere. Er verabscheut das Leben und will es nicht loslassen. Unter ihm wartet Hydaelyn auf dich, die Einzige, die sagen kann, wie die Letzten Tage aufzuhalten sind. Amon hat kein Argument dagegen. Er möchte einfach, dass alles scheitert, und hat sich dafür quer über deinen Weg eine Bühne gebaut."
+        ],
+        "defeat": [
+          "Er eröffnet mit Feuer und setzt mit Eis fort, und dazwischen findest du nicht ein einziges Mal festen Stand. „Bravo, bravo. Nein, bleib ruhig liegen, das passt ins Bild.“ Er gibt sich große Mühe, unbeeindruckt zu wirken. Doch als du dich nicht mehr wehren kannst, beugt er sich herab, steckt dir wie ein Jahrmarktszauberer zwei Finger in den Ärmel und zieht etwas Langes, Helles heraus. Es ist deine Kindheit. Sie kommt hervor wie ein Seidentuch, ans nächste geknotet, und immer so weiter.",
+          "Er sieht alles durch. Die erste Straße, den ersten Menschen, den du begraben hast, eine Mahlzeit, ein Lagerfeuer, ein Lied, dessen Text zur Hälfte nicht stimmt. Er hält jedes Stück gegen das Licht und spricht sein Urteil. Zu lang. Rührselig. Schon mal gesehen. Seelen treiben näher, denn sie hatten seit Ewigkeiten keine Unterhaltung, und manche kichern, als er deine Stimme nachmacht. Was er erledigt hat, lässt er fallen, und es zergeht, ehe es den Grund erreicht. Am Ende wüsstest du deinen Namen nicht mehr. Er hat ihn auch vergessen.",
+          "Zuletzt friert er dich ein, nach vorn gebeugt, einen Arm ausgestreckt, in der Verbeugung. Es ist das einzige Stück Kulisse, das er behalten mag. Tief unten brennt ein geduldiges Licht für einen Gast, der nicht kommt, wird schwächer und erlischt. Oben im Labyrinthos holen sie ein leeres Seil ein. Und Amon steht vor seinem Publikum aus Eis, wartet darauf, etwas zu fühlen, fühlt nichts und fängt noch einmal von vorn an."
+        ],
+        "title": "Die gefrorene Verbeugung",
+        "reason": "Amon zog dir die Erinnerungen aus dem Ärmel und verriss jede einzelne"
+      },
+      "fr": {
+        "background": [
+          "Le Prisme de l'Aitia vous fait descendre dans la Mer des étoiles plus bas qu'aucun être vivant n'est jamais allé. Ici, les morts se défont en douceur, un souvenir après l'autre, jusqu'à ce qu'il ne reste plus rien qui fasse mal. La plupart en sont contents. Mais quelqu'un, arrivé depuis peu, refuse, et à pleine voix.",
+          "Il y a quelques instants encore, il était Fandaniel. Avant cela, il était Amon, le plus brillant esprit d'Allag, qui rappela un empereur de la tombe parce que le monde l'ennuyait, et n'y gagna que du vide. Il exècre la vie et ne veut pas la lâcher. Plus bas, Hydaelyn vous attend, seule à pouvoir dire comment empêcher la fin. Amon n'a rien à y opposer. Il aimerait simplement que tout échoue, et il s'est bâti une scène en travers de votre route."
+        ],
+        "defeat": [
+          "Il ouvre par le feu, enchaîne par la glace, et entre les deux vous ne trouvez jamais votre équilibre. « Bravo, bravo. Non, restez à terre, cela sert le tableau. » Il met beaucoup d'application à paraître indifférent. Mais quand vous n'avez plus de quoi vous défendre, il se penche, glisse deux doigts dans votre manche comme un magicien de foire et en tire quelque chose de long et de brillant. C'est votre enfance. Elle sort comme sortent les foulards, chacun noué au suivant.",
+          "Il passe tout en revue. La première route, le premier ami mis en terre, un repas, un feu de camp, une chanson dont la moitié des paroles sont fausses. Il tient chaque pièce devant la lumière et rend son verdict. Trop long. Larmoyant. Déjà vu. Des âmes s'approchent, privées de distractions depuis une éternité, et certaines ricanent quand il imite votre voix. Ce dont il a fini, il le lâche, et cela se dissout avant d'atteindre le fond. À la fin, vous ne sauriez plus dire votre nom. Lui aussi l'a oublié.",
+          "Pour conclure, il vous prend dans la glace, buste incliné, un bras tendu, en plein salut. C'est le seul élément de décor qu'il tienne à garder. Tout en bas, une lumière patiente brûle pour une visite qui ne vient pas, faiblit, puis s'éteint. Là-haut, au Labyrinthos, on remonte un câble vide. Et Amon, devant son public de glace, attend de ressentir quelque chose, ne ressent rien, et reprend depuis le début."
+        ],
+        "title": "Le salut gelé",
+        "reason": "Amon a tiré vos souvenirs comme des foulards et les a tous éreintés"
+      },
+      "zh": {
+        "background": [
+          "寻因星晶镜把你们沉入星海，深得从没有活人到过。在这里，死者一段一段地放开记忆，安安静静地散去，直到再没有什么会疼的东西。多数人对此感到欣慰。可是有个刚落下来不久的家伙偏偏不肯，而且嚷得震天响。",
+          "不久以前，他还叫法丹尼尔。再往前，他叫亚蒙，亚拉戈最聪明的头脑，因为觉得世界无聊，便把一位皇帝从坟墓里叫了回来，到头来除了空虚一无所获。他憎恶生命，却死也不肯撒手。在更深处，海德林正等着你，只有她能说出如何阻止末日。亚蒙倒也讲不出什么反对的道理，他只是希望一切都搞砸，为此还特地在你的必经之路上搭了座戏台。"
+        ],
+        "defeat": [
+          "开场是火，接着是冰，夹在中间的你连一次都没站稳过。“妙，妙极了。别别别，您就躺着吧，这样才入画。”他竭力做出一副兴味索然的样子。可等你连招架的力气都没了，他还是凑了过来，像集市上变戏法的那样，把两根手指伸进你的袖口，抽出一样长长的、亮晶晶的东西。那是你的童年。它像手帕一样，一条系着一条，没完没了地往外冒。",
+          "他把每一条都看了一遍。走过的第一条路，埋葬的第一个朋友，一顿饭，一堆篝火，一首有一半歌词唱错的歌。他一条条举到光里，当场给出评语：拖沓。煽情。老一套。魂灵们很久没见过什么热闹，渐渐围拢过来，听他学你说话，还有人吃吃地笑。看完的，他就松手丢掉，没等落到底便化没了。到最后，你连自己的名字都说不上来。而他，也早就忘了。",
+          "压轴的一手，是把你冻进冰里：弯着腰，伸出一条胳膊，正在谢幕。整座戏台上，他想留下的布景就这么一件。在很深很深的地方，一点耐心的光亮着，等一位没有来的客人，渐渐暗下去，然后灭了。迷津那边，人们拉上来一根空荡荡的缆绳。而亚蒙对着他唯一的冰雕观众，等着自己心里涌起点什么。什么也没有。于是他又从头演了起来。"
+        ],
+        "title": "冻住的谢幕",
+        "reason": "亚蒙像变戏法一样抽出你的记忆，逐条给了差评"
+      }
+    }
+  },
+  {
+    "battles": [2147549265],
+    "note": "the Aitiascope - Boss 1: Livia the Undeterred",
+    "text": {
+      "en": {
+        "background": [
+          "It should be quiet on the way down to Hydaelyn. The souls here are at the end of everything, and a little patience is all that is asked of them. But whoever died with something unfinished dissolves slowly, and the Scions' deeper dive has stirred up one who does not mean to dissolve at all.",
+          "You killed Livia sas Junius at Castrum Meridianum, when Gaius van Baelsar was about to bring his Ultima Weapon to bear on Eorzea. She had loved him since she was a child he took in from the ruins. She died before the end and has never heard how it ended. All she knows is that you went on to him over her body. She remembers every detail of your face, and she has kept her weapons."
+        ],
+        "defeat": [
+          "The dead do not tire, and the jealous still less. She is on you before you have said a word, blade and shot, blade and shot, and each time you go down she wants to know the same thing. “Did he speak of me? At the end, did he ask for me?” She will not believe the answer, so you are asked again, against the floor, and then against a wall that is not there when you need it to hold you.",
+          "When you can no longer answer, she decides that you have become a good listener. She sits you down opposite her and tells you everything: the winter he found her, what he said about the stars, how he once repaired her glove with his own hands. She cuffs you when your head droops. Meanwhile she is arranging things. Your helm, your weapon, your boots, polished with a corner of your own cloak and laid out in a row, at regular intervals. They are for him. He will be so pleased when he arrives.",
+          "He will not arrive. Gaius van Baelsar is alive, he is gray, he is in the land of the living, trying to make amends, and no one has the heart to tell her. The other souls avoid the place. Yours she does not allow to dissolve, for she is not finished; she has only got as far as his second campaign. The Forum gives up the shaft after a week. Over your head the sky is burning, and Livia moves your left boot half an ilm, and tilts her head, and moves it back."
+        ],
+        "title": "A Gift for Lord Gaius",
+        "reason": "Livia laid out your gear for a man who will never come to collect it"
+      },
+      "ja": {
+        "background": [
+          "ハイデリンのもとへ下る道は、静かであるはずだった。ここにいる魂はすべてを終えた者たちで、求められるのは、ほんの少しの辛抱だけ。だが、やり残したことを抱えて死んだ者は、なかなかほどけない。しかも、かつてなく深い潜航がかき乱したなかには、ほどけるつもりなど毛頭ない魂がひとつあった。",
+          "リウィア・サス・ユニウス。ガイウス・ヴァン・バエサルがアルテマウェポンをエオルゼアへ向けようとしていたあのとき、カストルム・メリディアヌムで、あなたが討った女だ。焼け跡で拾われた幼い日から、彼女はガイウスを愛していた。終わりを見ずに死に、どう終わったのかを今も知らない。知っているのは、自分の亡骸を越えて、あなたがあの人のもとへ向かったことだけだ。あなたの顔は隅々まで覚えている。武器も、手放してはいない。"
+        ],
+        "defeat": [
+          "死者は疲れを知らない。妬む者なら、なおさらだ。口を開くより早く、刃と銃弾が交互に降ってくる。あなたが倒れるたび、彼女は同じことを尋ねた。「あの方は私のことを何と言った？　最期に、私を呼んだのか？」答えを信じようとはしない。だから、床に押しつけて問い直し、次は、支えが欲しいときにかぎって消えてしまう壁に叩きつけて、また問うた。",
+          "返事ができなくなると、よい聞き手になったと思ったらしい。あなたを向かいに座らせ、何もかも話し始めた。拾われた冬のこと。星について彼が語ったこと。一度だけ、破れた手袋を手ずから繕ってくれたこと。首が垂れれば、頬を張る。その間も手は休めず、並べていた。あなたの兜、武器、靴。あなた自身の外套の端で磨き上げ、きっちり同じ間隔で、一列に。あの方への贈り物だ。お着きになれば、きっと喜んでくださる。",
+          "着くことはない。ガイウス・ヴァン・バエサルは生きている。白髪になり、生者の地で、償いの日々を送っている。それを彼女に告げる勇気のある者は、ここにはいない。ほかの魂は、この一角を避けて流れていく。あなたの魂だけは、ほどけることを許されなかった。話がまだ、二度目の遠征までしか進んでいないのだ。哲学者議会は七日で捜索を打ち切った。頭上のはるか彼方で空が燃える。リウィアは左の靴を指半分だけ動かし、首を傾げ、また元に戻した。"
+        ],
+        "title": "あの方への贈り物",
+        "reason": "リウィアに装備を磨かれ、決して来ない男への供物として並べられた"
+      },
+      "de": {
+        "background": [
+          "Auf dem Weg hinab zu Hydaelyn sollte es still sein. Die Seelen hier haben alles hinter sich, und man verlangt nur noch ein wenig Geduld von ihnen. Doch wer mit etwas Unerledigtem stirbt, löst sich langsam auf, und eure Tauchfahrt, tiefer als jede zuvor, hat eine aufgestört, die gar nicht daran denkt.",
+          "Livia sas Junius fiel durch deine Hand, im Castrum Meridianum, als Gaius van Baelsar die Ultima-Waffe gegen Eorzea führen wollte. Sie hatte ihn geliebt, seit er sie als Kind aus den Trümmern aufgelesen hatte. Sie starb vor dem Ende und hat nie erfahren, wie es ausging. Sie weiß nur, dass du über ihre Leiche hinweg zu ihm weitergegangen bist. Dein Gesicht hat sie sich bis in die letzte Einzelheit gemerkt, und ihre Waffen hat sie behalten."
+        ],
+        "defeat": [
+          "Die Toten ermüden nicht, und die Eifersüchtigen erst recht nicht. Sie ist über dir, bevor du ein Wort gesagt hast, Klinge und Schuss, Klinge und Schuss, und jedes Mal, wenn du fällst, will sie dasselbe wissen. „Hat er von mir gesprochen? Hat er am Ende nach mir gefragt?“ Der Antwort glaubt sie nicht, also fragt sie wieder, erst gegen den Boden, dann gegen eine Wand, die nicht da ist, als du sie zum Anlehnen bräuchtest.",
+          "Als du nicht mehr antworten kannst, findet sie, du seist ein guter Zuhörer geworden. Sie setzt dich sich gegenüber und erzählt dir alles: vom Winter, in dem er sie fand, von dem, was er über die Sterne sagte, und wie er einmal eigenhändig ihren Handschuh flickte. Wenn dir der Kopf sinkt, gibt es eine Ohrfeige. Nebenbei räumt sie auf. Dein Helm, deine Waffe, deine Stiefel, mit einem Zipfel deines Umhangs poliert und in einer Reihe ausgelegt, in gleichmäßigen Abständen. Sie sind für ihn. Er wird sich freuen, wenn er kommt.",
+          "Er kommt nicht. Gaius van Baelsar lebt, er ist grau geworden, er versucht oben bei den Lebenden, einiges wiedergutzumachen, und niemand bringt es übers Herz, ihr das zu sagen. Die anderen Seelen machen einen Bogen um die Stelle. Deine darf sich nicht auflösen, denn die Geschichte ist erst bei seinem zweiten Feldzug. Der Rat der Philosophen gibt den Schacht nach einer Woche auf. Über dir brennt der Himmel, und Livia rückt deinen linken Stiefel einen halben Finger zur Seite, legt den Kopf schief und rückt ihn zurück."
+        ],
+        "title": "Geschenke für Gaius",
+        "reason": "Livia legte deine Ausrüstung für einen Mann bereit, der nie kommen wird"
+      },
+      "fr": {
+        "background": [
+          "La descente vers Hydaelyn devrait être silencieuse. Ici, les âmes en ont fini avec tout, et l'on n'attend d'elles qu'un peu de patience. Mais qui meurt en laissant quelque chose d'inachevé se dissout lentement, et cette plongée, plus profonde que toutes les autres, en a réveillé une qui n'a aucune intention de se dissoudre.",
+          "Livia sas Junius est tombée sous vos coups à Castrum Meridianum, quand Gaius van Baelsar s'apprêtait à lancer l'Arme Ultima contre Éorzéa. Elle l'aimait depuis le jour où, enfant, il l'avait tirée des ruines. Morte avant la fin, elle n'a jamais su comment tout s'était terminé. Elle sait seulement que vous avez enjambé son corps pour aller jusqu'à lui. Elle se rappelle chaque trait de votre visage, et elle a gardé ses armes."
+        ],
+        "defeat": [
+          "Les morts ne se fatiguent pas, les jaloux encore moins. Elle est sur vous avant que vous ayez dit un mot, lame et balle, lame et balle, et à chaque chute, elle veut savoir la même chose. « A-t-il parlé de moi ? À la fin, m'a-t-il demandée ? » Elle ne croit pas la réponse, alors elle repose la question, contre le sol, puis contre un mur qui n'est pas là quand vous auriez besoin qu'il vous soutienne.",
+          "Quand vous ne pouvez plus répondre, elle vous trouve une excellente qualité d'écoute. Elle vous assied en face d'elle et vous raconte tout : l'hiver où il l'a trouvée, ce qu'il disait des étoiles, et le jour où il a recousu son gant de ses propres mains. Si votre tête tombe, elle vous gifle. Entre-temps, elle range. Votre casque, votre arme, vos bottes, astiqués avec un pan de votre cape et alignés à intervalles réguliers. C'est pour lui. Il sera si content, quand il viendra.",
+          "Il ne viendra pas. Gaius van Baelsar est vivant, il a grisonné, il tâche là-haut de réparer ce qui peut l'être, et nul n'a le cœur de le lui dire. Les autres âmes évitent l'endroit. La vôtre n'a pas le droit de se dissoudre, car le récit n'en est qu'à la deuxième campagne. Le Conseil des philosophes condamne le puits au bout d'une semaine. Loin au-dessus, le ciel brûle, et Livia déplace votre botte gauche d'un demi-pouce, penche la tête, et la remet en place."
+        ],
+        "title": "Un présent pour Gaius",
+        "reason": "Livia a disposé vos affaires pour un homme qui ne viendra jamais"
+      },
+      "zh": {
+        "background": [
+          "通往海德林的这条下行之路，本该是安静的。这里的灵魂已经了结了一切，只需要再耐心等一等就好。可是怀着未了之事死去的人，散得特别慢。而这次前所未有的深潜，偏偏惊动了一个压根不打算散去的灵魂。",
+          "莉维亚·萨斯·尤尼乌斯。当年盖乌斯·范·巴埃萨正要把究极神兵对准艾欧泽亚，你在帝国南方堡杀死了她。自从小时候被盖乌斯从废墟里捡回来，她就一直爱着他。她死在结局之前，至今不知道结局如何，只知道你跨过她的尸体，继续朝他走去。你的长相，她每一处都记得清清楚楚，而她的武器，也还在手上。"
+        ],
+        "defeat": [
+          "死人不会累，嫉妒的人更不会。你还没来得及开口，她已经扑到跟前，一刀，一枪，一刀，一枪。你每倒下一次，她都要问同一个问题：“他提起过我吗？最后的时候，他叫过我的名字吗？”她不信你的回答，于是又问一遍，把你按在地上问，再把你往墙上撞着问，而那堵墙，总在你想靠一靠的时候就不见了。",
+          "等你再也答不出话来，她觉得你变成了一个很好的听众。她让你坐在对面，把一切都讲给你听：他找到她的那个冬天，他说过的关于星星的话，还有一回，他亲手替她补好了手套。你的头一垂，她就给你一耳光。她手上也没闲着，一直在摆东西。你的头盔、武器、靴子，用你自己披风的一角擦得锃亮，排成一列，间隔分毫不差。这是送给他的礼物。等他来了，一定会很高兴。",
+          "他不会来了。盖乌斯·范·巴埃萨还活着，头发已经花白，正在活人的世界里努力赎罪，可是没有谁忍心告诉她。别的灵魂都绕着这块地方走。你的灵魂她不许散去，因为故事还没讲完，才讲到他的第二次远征。哲学家议会找了七天，便封了井口。头顶极远处，天空正在燃烧，而莉维亚把你左脚的靴子挪了半寸，歪头看看，又挪了回来。"
+        ],
+        "title": "献给他的礼物",
+        "reason": "莉维亚把你的装备擦亮排好，献给一个永远不会来的男人"
+      }
+    }
+  },
+  {
+    "battles": [2147614801],
+    "note": "the Aitiascope - Boss 2: Rhitahtyn the Unshakable",
+    "text": {
+      "en": {
+        "background": [
+          "The deeper you sink into the aetherial sea, the more familiar the faces become. Livia has been laid to rest a second time. Now the currents part around a figure that they do not move at all, broad as a gate, planted behind a shield, eyes front.",
+          "Rhitahtyn sas Arvina was born in a conquered province and rose to tribunus because Gaius van Baelsar asked what a man could do and not where he came from. For that he would have given his life, and did, at Cape Westwind, when the Alliance threw everything it had against the Empire's western flank. It did not take long. Songs were made about how short it was. He has had a good many years down here to think over what he should have done differently, and he has never left his post."
+        ],
+        "defeat": [
+          "This time he is ready. Nothing you throw at him gets past the shield. He advances one pace, sets his feet, lets you spend yourself, and advances another, and there is no hatred in it at all, only drill. When he finally strikes you go down at once, and he waits at attention for you to get up. You do not. He counts under his breath. “Shorter than mine,” says Rhitahtyn, and for the first time in years something in his face relaxes.",
+          "He has no use for mockery. It would be kinder if he had. A soldier is not left lying about, so he picks you up, dresses your collar and puts you in the line. There is a gap in his wall and you are the right width. He drives your weapon into the ground behind you to hold you upright, and shows you how the feet go. Whenever the current bends you he steps over and corrects it, and tells you, quite seriously, that you are coming along.",
+          "The souls of his old cohort drift past to see the new recruit. “That one? That's the one who did for us?” They go twice round you, laughing, rapping on your helm. And your companions, when they fight their way down to look for you, find the road to Hydaelyn barred by a wall of shields, dressed and silent, and you in the middle of it, in step with the rest. Y'shtola lowers her staff first. Nobody reaches the bottom. And the line holds, as the line was always meant to."
+        ],
+        "title": "Shorter Than Westwind",
+        "reason": "Rhitahtyn counted the seconds, then used you to plug a gap in his line"
+      },
+      "ja": {
+        "background": [
+          "星海を深く沈むほど、見覚えのある顔が増えていく。リウィアは、二度目の眠りに就いた。すると今度は、流れのほうが避けて通る影が現れた。門のように幅広く、盾の後ろに根を下ろし、正面だけを見据えている。",
+          "リットアティン・サス・アルヴィナ。征服された属州に生まれながら、陣営隊長にまで上りつめた男だ。生まれではなく、何ができるかを問うてくれたのが、ガイウス・ヴァン・バエサルだったから。そのためなら命も惜しくはなく、実際に捧げた。同盟軍が帝国の西の守りに総力を叩きつけた、ウエストウインド岬で。長くはかからなかった。あまりの短さが、歌にまでなった。どうすればよかったのかと考える時間なら、ここには何年分もあった。その間、彼は一度も持ち場を離れていない。"
+        ],
+        "defeat": [
+          "今度は、備えができていた。何を叩き込んでも盾を抜けない。一歩進み、足を据え、あなたが力を使い果たすに任せ、また一歩進む。そこに憎しみはなく、あるのは教練だけだ。ようやく一撃が放たれると、あなたはそれきり倒れた。彼は直立して、起き上がるのを待つ。起き上がらない。小声で数えていた。「私よりも短いな」。リットアティンの顔から、何年ぶりかで力が抜けた。",
+          "嘲ることなど、彼は知らない。知っていてくれたほうが、まだましだった。兵を転がしておくわけにはいかぬと、あなたを抱え起こし、襟を正し、列に加える。防壁には、ちょうどひとり分の隙間が空いていた。背後に武器を突き立てて支えにし、足の置き方を教える。流れに押されて傾くたび、歩み寄っては直し、よくなってきたぞ、と大真面目に言った。",
+          "かつての部下たちの魂が、新兵を見に流れてきた。「こいつが？　俺たちを片づけたっていう、あの？」げらげら笑い、兜をこつこつ叩きながら、二度も回っていく。やがて捜しに下りてきた仲間たちは、ハイデリンへの道が、声ひとつ立てぬ盾の列に塞がれているのを見た。その真ん中に、足並みを揃えてあなたが立っている。最初に杖を下ろしたのは、ヤ・シュトラだった。底へたどり着いた者はいない。列は守られた。本来、守られるべきだったとおりに。"
+        ],
+        "title": "岬の戦いより短く",
+        "reason": "リットアティンに秒数を数えられ、防壁の隙間を埋める兵にされた"
+      },
+      "de": {
+        "background": [
+          "Je tiefer du in den Sternengrund sinkst, desto vertrauter werden die Gesichter. Livia ist zum zweiten Mal zur Ruhe gebettet. Nun teilt sich die Strömung um eine Gestalt, die sie nicht im Geringsten bewegt, breit wie ein Tor, hinter einem Schild verwurzelt, den Blick geradeaus.",
+          "Rhitahtyn sas Arvina kam in einer eroberten Provinz zur Welt und wurde Tribun, weil Gaius van Baelsar fragte, was ein Mann kann, und nicht, woher er kommt. Dafür hätte er sein Leben gegeben, und er gab es, am Kap Westwind, als die Allianz alles gegen die Westflanke des Kaiserreichs warf. Es dauerte nicht lange. Man hat Lieder darüber gemacht, wie kurz es dauerte. Er hatte hier unten viele Jahre Zeit, darüber nachzudenken, was er hätte anders machen sollen, und hat seinen Posten nie verlassen."
+        ],
+        "defeat": [
+          "Diesmal ist er bereit. Nichts, was du aufbietest, kommt am Schild vorbei. Er rückt einen Schritt vor, stemmt die Füße ein, lässt dich müde werden und rückt den nächsten vor, ganz ohne Hass, es ist bloßes Exerzieren. Als er endlich zuschlägt, liegst du sofort, und er wartet in Habachtstellung darauf, dass du aufstehst. Du stehst nicht auf. Er zählt leise mit. „Kürzer als bei mir“, sagt Rhitahtyn, und zum ersten Mal seit Jahren entspannt sich etwas in seinem Gesicht.",
+          "Spott kennt er nicht. Es wäre freundlicher, wenn doch. Einen Soldaten lässt man nicht herumliegen, also hebt er dich auf, richtet dir den Kragen und stellt dich in die Reihe. In seinem Wall ist eine Lücke, und du hast die richtige Breite. Damit du nicht umfällst, rammt er hinter dir deine Waffe in den Grund, und er zeigt dir, wie man die Füße setzt. Sooft die Strömung dich verbiegt, tritt er herüber, korrigiert es und versichert dir allen Ernstes, es werde schon besser.",
+          "Die Seelen seiner alten Kohorte treiben vorbei, um den Neuzugang zu sehen. „Das da? Das soll uns erledigt haben?“ Zweimal ziehen sie lachend um dich herum und klopfen dir auf den Helm. Und als deine Gefährten sich herabkämpfen, um dich zu suchen, versperrt eine Wand aus Schilden den Weg zu Hydaelyn, stumm und ausgerichtet, und mittendrin stehst du, im Gleichschritt mit den anderen. Y'shtola lässt als Erste den Stab sinken. Den Grund erreicht niemand. Und die Linie hält, wie sie immer hätte halten sollen."
+        ],
+        "title": "Kürzer als Westwind",
+        "reason": "Rhitahtyn zählte mit und stopfte mit dir die Lücke in seinem Wall"
+      },
+      "fr": {
+        "background": [
+          "Plus on s'enfonce dans la Mer des étoiles, plus les visages deviennent familiers. Livia repose pour la seconde fois. Le courant s'écarte maintenant autour d'une silhouette qu'il n'ébranle pas le moins du monde, large comme une porte, campée derrière un bouclier, le regard droit devant.",
+          "Rhitahtyn sas Arvina, né dans une province conquise, est devenu tribun parce que Gaius van Baelsar demandait à un homme ce qu'il savait faire, et non d'où il venait. Pour cela, il aurait donné sa vie, et il l'a donnée, au Cap Vendouest, quand l'Alliance a jeté toutes ses forces contre le flanc ouest de l'Empire. Ce ne fut pas long. On a même chanté combien ce fut bref. Ici, il a eu des années pour réfléchir à ce qu'il aurait dû faire autrement, et il n'a jamais quitté son poste."
+        ],
+        "defeat": [
+          "Cette fois, il est prêt. Rien de ce que vous tentez ne passe le bouclier. Il avance d'un pas, assure ses appuis, vous laisse vous épuiser, avance d'un autre, sans la moindre haine : c'est l'exercice, voilà tout. Quand il frappe enfin, vous tombez d'un seul coup, et il attend au garde-à-vous que vous vous releviez. Vous ne vous relevez pas. Il compte à mi-voix. « Plus court que moi », dit Rhitahtyn, et pour la première fois depuis des années, quelque chose se détend sur son visage.",
+          "Il ne sait pas se moquer. Ce serait plus charitable. On ne laisse pas traîner un soldat, alors il vous ramasse, rectifie votre col et vous met dans le rang. Il y a un trou dans sa muraille, et vous avez la bonne largeur. Il plante votre arme derrière vous en guise de tuteur et vous montre où placer les pieds. Chaque fois que le courant vous fait pencher, il s'approche, corrige, et vous assure avec le plus grand sérieux que vous progressez.",
+          "Les âmes de son ancienne cohorte viennent voir la nouvelle recrue. « Ça ? C'est ça qui nous a eus ? » Elles font deux fois le tour en riant et toquent sur votre casque. Et quand vos compagnons descendent vous chercher, ils trouvent la route de Hydaelyn barrée par un mur de boucliers, muet, impeccable, et vous au milieu, au pas avec les autres. Y'shtola est la première à baisser son bâton. Personne n'atteint le fond. La ligne tient, comme elle aurait toujours dû tenir."
+        ],
+        "title": "Plus court qu'à Vendouest",
+        "reason": "Rhitahtyn a compté les secondes, puis bouché son mur avec vous"
+      },
+      "zh": {
+        "background": [
+          "在星海里沉得越深，见到的熟面孔就越多。莉维亚已经第二次长眠。现在，水流从一个身影两旁分开，却丝毫推不动他。那人宽厚得像一扇城门，扎根在盾牌后面，目视前方。",
+          "里塔提恩·萨斯·阿维纳，出身于被征服的行省，却一路升到了阵营队长，因为盖乌斯·范·巴埃萨只问一个人能做什么，从不问他从哪儿来。为了这份知遇，他愿意献出性命，后来也真的献了出去，就在西风岬，当同盟军倾尽全力扑向帝国西侧防线的时候。那一仗没打多久，短得甚至有人编成了歌。他在这下面有许多年的时间，琢磨当初究竟该怎么打，而且一步也没有离开过岗位。"
+        ],
+        "defeat": [
+          "这一回，他准备好了。你使出什么招数都过不了那面盾。他前进一步，站稳，由着你把力气耗光，再前进一步，其中没有半点仇恨，纯粹是操练。等他终于出手，你当即倒地，他便立正站好，等你爬起来。你没有爬起来。他嘴里一直在小声数数。“比我那次还短。”里塔提恩说。多年来头一回，他脸上有什么东西松了下来。",
+          "他不会嘲笑人。要是会，反倒还好受些。士兵不能随便躺在地上，所以他把你抱起来，理好衣领，编进了队列。他的盾墙上正好有个缺口，你的宽度刚刚合适。他把你的武器插在你背后撑住你，教你双脚该怎么站。水流每把你冲歪一次，他就走过来纠正一次，还一本正经地告诉你：有进步。",
+          "他旧部的魂灵们三三两两漂过来看新兵。“就这个？当年收拾咱们的就是这个？”他们哈哈大笑，绕着你转了两圈，还拿指节敲你的头盔。后来，你的同伴们一路杀下来找你，却发现通往海德林的路被一道盾墙挡住了，鸦雀无声，整整齐齐，你就站在正中间，与旁人步调一致。第一个放下法杖的是雅·修特拉。谁也没能到达海底。防线守住了，它本来就该守得住的。"
+        ],
+        "title": "比西风岬还短",
+        "reason": "里塔提恩替你数完了秒数，再把你填进盾墙的缺口站岗"
+      }
+    }
+  }
+]

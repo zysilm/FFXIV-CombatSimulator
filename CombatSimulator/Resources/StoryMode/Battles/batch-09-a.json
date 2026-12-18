@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147488676],
+    "note": "A Requiem for Heroes (Stormblood main scenario) - Elidibus in the body of Zenos, the Ghimlyt Dark",
+    "text": {
+      "en": {
+        "background": [
+          "For days the Alliance and the Empire have worn each other down in the gloom of the Ghimlyt Dark, and neither side will give a yalm. Then a scout bursts in upon Raubahn's council. The line is broken, and the man who broke it is Zenos yae Galvus, the crown prince you watched die by his own hand. Someone else is wearing his body now. The Ascian Elidibus has put it on as one puts on a coat.",
+          "Every Scion but you has fallen to a voice that calls from nowhere, and it has been calling you as well, splitting your skull with each word. You went to the front regardless. Yugiri lies still. Lyse lies still. Hien is trying to rise on arms that will not carry him. The thing behind the prince's face turns from them and looks at you, as if the day's real business had finally arrived."
+        ],
+        "defeat": [
+          "You might have held him, on another day. Then the voice comes again, louder, and your knees go at the one moment they must not. Elidibus does not hurry. He waits politely until you have finished clutching your head, and only then strikes you down, as one closes a book that has gone on too long. “So this is the balance of the world. I had expected it to weigh more.”",
+          "He has no use for your death, only for its audience. He takes you by the collar and walks the length of the front with you, unhurried, past trench after trench, your heels cutting two furrows in the ash. Legionaries climb out to stare. They are allowed to touch the hero for luck, and then to take something home: a buckle, a glove, the strap of your pack. A drummer boy no older than fifteen gets your weapon, and cannot lift it.",
+          "On the far side of the mud the Alliance watches through spyglasses that are passed from hand to hand. Where the two lines stand closest he lays you out beside Lyse, Yugiri and Hien, straightens the four of you into a tidy row, and steps back to judge the effect, like a man hanging pictures.",
+          "No one sounds the retreat. The army simply begins to go. By nightfall Raubahn holds the camp with those too badly hurt to run, and in Garlemald the canisters of Black Rose are being loaded, though hardly anyone thinks they will be needed now. Balance has been restored. Elidibus buttons the prince's collar and walks on."
+        ],
+        "title": "Balance Restored",
+        "reason": "Elidibus dragged you along the whole front and laid you out in a row"
+      },
+      "ja": {
+        "background": [
+          "ギムリトダークの薄闇の中、同盟軍と帝国軍は幾日も削り合い、どちらも一歩として譲らない。そこへ斥候が軍議の席に駆け込んできた。戦線が破られた。破ったのはゼノス・イェー・ガルヴァス。あなたの目の前で自ら命を絶ったはずの皇太子だ。いま、その体を着ているのは別の者である。アシエン・エリディブスが、外套でも羽織るようにそれを身にまとっていた。",
+          "どこからともなく呼びかける声に、暁の仲間たちはことごとく倒れ、残ったのはあなただけだ。その声はあなたの頭蓋をも割らんばかりに響いている。それでも前線に立った。ユウギリは動かない。リセも動かない。ヒエンは、支えきれない腕で身を起こそうとしている。皇太子の顔をした何かは彼らに背を向け、ようやく本日の用件が来たとばかりに、あなたを見た。"
+        ],
+        "defeat": [
+          "別の日であれば、凌げたかもしれない。だが、あの声がまた響いた。これまでより大きく、決して膝をついてはならない、その瞬間に。エリディブスは急がなかった。あなたが頭を抱え終えるのを礼儀正しく待ち、それから、長すぎた本を閉じるように打ち倒した。「これが世界の均衡か。もう少し、重いものと思っていたが」",
+          "彼が欲しいのは死ではなく、見物人だった。襟首を掴み、悠然と前線の端から端まで歩いていく。塹壕をひとつ過ぎるたび、あなたの踵が灰の上に二本の溝を引いた。帝国兵が這い出してきて見つめる。縁起物として英雄に触れることが許され、ひとつずつ土産も許された。留め金、手袋、背嚢の紐。武器は十五にもならない鼓手の少年に与えられたが、重くて持ち上がらなかった。",
+          "泥濘の向こうでは、同盟軍が望遠鏡を手から手へ回して見ている。両軍の陣が最も近づく場所で、彼はあなたをリセ、ユウギリ、ヒエンの隣に横たえ、四人をきちんと一列に揃えると、数歩下がって出来栄えを確かめた。壁に絵を掛ける男のような仕草だった。",
+          "退却の合図は、誰も出さない。軍勢はただ、去り始めた。夜には、走れぬ負傷者だけを連れてラウバーンが陣を守っている。ガレマルドでは黒薔薇の容器が積み込まれていくが、もう必要になるとは誰も思っていない。均衡は正された。エリディブスは皇太子の襟を留め直し、先へと歩いていった。"
+        ],
+        "title": "正された均衡",
+        "reason": "エリディブスに前線の端から端まで引きずられ、一列に並べられた"
+      },
+      "de": {
+        "background": [
+          "Seit Tagen reiben sich Allianz und Kaiserreich im Zwielicht der Ghimlyt-Finsternis auf, und keine Seite gibt einen Schritt nach. Da platzt ein Späher in Raubahns Kriegsrat. Die Linie ist durchbrochen, und der Mann, der sie durchbrochen hat, ist Zenos yae Galvus, der Kronprinz, der vor deinen Augen Hand an sich gelegt hat. Nun trägt ein anderer seinen Körper. Der Ascian Elidibus hat ihn übergestreift wie einen Mantel.",
+          "Eine Stimme aus dem Nirgendwo hat alle deine Gefährten vom Bund der Morgenröte gefällt, nur dich noch nicht, obwohl sie dir mit jedem Wort den Schädel spaltet. Du bist trotzdem an die Front gegangen. Yugiri liegt reglos da. Lyse liegt reglos da. Hien versucht, sich auf Arme zu stützen, die ihn nicht mehr tragen. Was hinter dem Gesicht des Prinzen steckt, wendet sich von ihnen ab und sieht dich an, als sei endlich das eigentliche Geschäft des Tages eingetroffen."
+        ],
+        "defeat": [
+          "An einem anderen Tag hättest du ihn vielleicht aufgehalten. Doch da ist wieder die Stimme, lauter als zuvor, und deine Knie geben im einzigen Augenblick nach, in dem sie es nicht dürfen. Elidibus hat es nicht eilig. Höflich wartet er ab, bis du dir nicht mehr den Kopf hältst, und schlägt dich erst dann nieder, so wie man ein Buch zuklappt, das sich zu lange hingezogen hat. „Das also hält die Welt im Gleichgewicht. Ich hatte mehr Gewicht erwartet.“",
+          "An deinem Tod liegt ihm nichts, nur an den Zuschauern. Er packt dich am Kragen und schreitet mit dir die gesamte Front ab, ohne Hast, Graben um Graben, während deine Fersen zwei Furchen durch die Asche ziehen. Legionäre klettern heraus und starren. Sie dürfen dich berühren, das bringt Glück, und sich etwas mitnehmen: eine Schnalle, einen Handschuh, den Riemen deines Gepäcks. Deine Waffe bekommt ein Trommlerjunge von kaum fünfzehn Jahren. Er kann sie nicht einmal anheben.",
+          "Jenseits des Schlamms sieht die Allianz durch Fernrohre zu, die von Hand zu Hand gehen. Dort, wo sich die Linien am nächsten kommen, legt er dich neben Lyse, Yugiri und Hien, rückt euch vier zu einer sauberen Reihe zurecht und tritt zurück, um die Wirkung zu prüfen, wie jemand, der Bilder aufhängt.",
+          "Niemand bläst zum Rückzug. Das Heer beginnt einfach zu gehen. Am Abend hält Raubahn das Lager mit denen, die zu schwer verletzt sind, um zu laufen. In Garlemald werden die Kanister mit der Schwarzen Rose verladen, obwohl kaum noch jemand glaubt, dass man sie braucht. Das Gleichgewicht ist wiederhergestellt. Elidibus knöpft dem Prinzen den Kragen zu und geht weiter."
+        ],
+        "title": "Im Gleichgewicht",
+        "reason": "Elidibus schleifte dich die ganze Front entlang und legte dich in die Reihe"
+      },
+      "fr": {
+        "background": [
+          "Depuis des jours, l'Alliance et l'Empire s'usent l'un contre l'autre dans la pénombre de Ghimlyt, et personne ne cède un pas. Un éclaireur fait alors irruption au conseil de Raubahn : la ligne est enfoncée, et l'homme qui l'a enfoncée est Zenos yae Galvus, ce prince héritier qui s'est donné la mort sous vos yeux. Quelqu'un d'autre porte désormais son corps. L'Ascien Elidibus l'a enfilé comme on enfile un manteau.",
+          "Une voix venue de nulle part a terrassé tous les Héritiers de la Septième Aube, sauf vous, et chacun de ses mots vous fend le crâne. Vous avez tout de même rejoint le front. Yugiri ne bouge plus. Lyse ne bouge plus. Hien tente de se relever sur des bras qui ne le portent pas. La chose qui se cache derrière le visage du prince se détourne d'eux et vous regarde, comme si la véritable affaire du jour venait enfin d'arriver."
+        ],
+        "defeat": [
+          "Un autre jour, peut-être, vous auriez tenu. Mais la voix revient, plus forte, et vos genoux lâchent au seul instant où ils n'en ont pas le droit. Elidibus ne se presse pas. Il attend poliment que vous ayez fini de vous tenir la tête, puis vous abat comme on referme un livre trop long. « Voilà donc ce qui équilibre le monde. Je l'aurais cru plus lourd. »",
+          "Votre mort ne l'intéresse pas, seulement son public. Il vous saisit par le col et parcourt le front d'un bout à l'autre, sans hâte, tranchée après tranchée, tandis que vos talons creusent deux sillons dans la cendre. Les légionnaires sortent pour vous dévisager. On leur permet de vous toucher, cela porte chance, puis d'emporter un souvenir : une boucle, un gant, la sangle de votre sac. Votre arme échoit à un petit tambour de quinze ans à peine, qui n'arrive pas à la soulever.",
+          "De l'autre côté de la boue, l'Alliance regarde à travers des longues-vues qui passent de main en main. Là où les deux lignes sont les plus proches, il vous allonge à côté de Lyse, de Yugiri et de Hien, vous aligne bien tous les quatre, puis recule de quelques pas pour juger de l'effet, en homme qui accroche des tableaux.",
+          "Nul ne sonne la retraite. L'armée se met simplement à partir. Le soir venu, Raubahn tient le camp avec ceux que leurs blessures empêchent de courir. À Garlemald, on charge les cuves de Rose noire, et presque personne ne croit encore qu'elles serviront. L'équilibre est rétabli. Elidibus reboutonne le col du prince et reprend sa marche."
+        ],
+        "title": "L'équilibre rétabli",
+        "reason": "Elidibus vous a traîné le long du front, puis aligné avec les autres"
+      },
+      "zh": {
+        "background": [
+          "基姆利特暗区终日昏沉，同盟军与帝国军在这里相互消磨了好几天，谁也不肯后退一步。就在这时，一名斥候闯进了劳班的军议：防线被突破了，而突破防线的人，是芝诺斯·耶·加尔乌斯，那个你亲眼看着自尽的皇太子。如今穿着这副躯壳的另有其人。无影艾里迪布斯把它披在身上，就像披一件外套。",
+          "一个不知从何而来的声音接连击倒了拂晓的伙伴，只剩下你。那声音也在呼唤你，每一个字都像要把头颅劈开。你还是上了前线。夕雾一动不动，莉瑟一动不动，飞燕正用撑不住身体的双臂挣扎着要站起来。藏在皇太子面孔后面的那个东西转过身，丢下他们看向你，仿佛今天的正事总算来了。"
+        ],
+        "defeat": [
+          "换作别的日子，你也许撑得住。可那个声音偏偏又响了起来，比先前更响，你的膝盖就在最不该软的那一刻软了下去。艾里迪布斯并不着急。他彬彬有礼地等你抱完了头，才出手把你击倒，像是合上一本写得太长的书。“这就是维系世界平衡的砝码？我还以为会更重一些。”",
+          "他要的不是你的命，而是观众。他揪住你的衣领，从前线的这一头不紧不慢地走到那一头，走过一条又一条战壕，你的脚跟在灰土里犁出两道长沟。帝国兵纷纷爬出来围观。他准许他们摸一摸英雄讨个吉利，还准许每人带走一样纪念品：一枚搭扣，一只手套，一截背包带。你的武器赏给了一个不到十五岁的小鼓手，他连提都提不起来。",
+          "泥泞的另一边，同盟军的士兵轮流传递着望远镜，把这一切看在眼里。走到两军阵地最近的地方，他把你放在莉瑟、夕雾和飞燕旁边，将四个人摆成整整齐齐的一排，然后后退几步端详，像在墙上挂画的人看看挂得正不正。",
+          "没有人下令撤退，军队只是自己散了。入夜时，劳班守着营地，身边只剩下伤重得跑不动的人。加雷马那边正在装运黑玫瑰，不过已经没几个人觉得还用得上它了。平衡已经恢复。艾里迪布斯替皇太子扣好领口，继续往前走去。"
+        ],
+        "title": "平衡已经恢复",
+        "reason": "艾里迪布斯拖着你走完整条前线，再把你和同伴摆成一排"
+      }
+    }
+  },
+  {
+    "battles": [2147483704],
+    "note": "Ala Mhigo - Zenos yae Galvus in the Hall of the Griffin",
+    "text": {
+      "en": {
+        "background": [
+          "The gates of Ala Mhigo are down. Flying magitek armor nearly broke the assault until Hien brought the warriors of Doma out of the sky, and now Flames, Adders, Maelstrom, temple knights and Resistance are fighting upward through the same streets. Twenty years of occupation are coming apart in a single day, and the last of it has withdrawn to the royal palace.",
+          "The viceroy has not bothered to lead the defense. Zenos yae Galvus waits in the Hall of the Griffin, where the kings of Ala Mhigo once sat, with the cursed blade Ame-no-Habakiri at his side. Twice you have crossed swords with him and twice he left you in the dust, though the second time you chipped his helm and woke a trace of interest. He told you to grow stronger and come back. The doors are open. He has sent his guards away, so that nothing will interrupt."
+        ],
+        "defeat": [
+          "He is patient with you, and that is the worst of it. He lets you show him everything you learned since Yanxia, nodding once or twice. Then he draws Ame-no-Habakiri, storm and wave walk out of the steel, and you are flung from pillar to pillar until the mosaics are cracked in the shape of you. “I let you ripen,” he says, “and still you are sour.” He wipes the blade on your sleeve and climbs to the roof gardens, where at least the dragon may prove good company.",
+          "The skulls of the XIIth left behind in the hall have an hour to live, and they mean to enjoy it. They heave you onto the throne of the griffin kings, set a cooking pot on your head for a crown and stick a ladle in your fist. Then they hold court. One by one they kneel and petition you. Might it please Your Majesty to free the city? Your head sinks onto your chest, and they cheer, since that must be a yes.",
+          "When the fighting reaches the stairs, they carry throne and monarch out onto the balcony. Below, the whole square looks up and roars, for they know your armor and think they have won. The roar lasts exactly as long as it takes to tip the chair.",
+          "Raubahn catches what he can in his one arm. The charge is never ordered again. The Alliance goes home across the Velodyna with its dead on carts, the purple banners stay on the walls, and up among the flowers a prince and a primal have found each other, with no one left in the world to stand between them."
+        ],
+        "title": "Your Majesty of Ala Mhigo",
+        "reason": "Zenos found you unripe; his men crowned you and tipped you off the balcony"
+      },
+      "ja": {
+        "background": [
+          "アラミゴの城門は落ちた。空を飛ぶ魔導アーマーに攻め手は崩れかけたが、ヒエン率いるドマの勇士が天から舞い降り、戦局を押し戻した。いまや不滅隊も双蛇党も黒渦団も、神殿騎士団も解放軍も、同じ坂道を血路を開いて登っている。二十年の支配が一日で崩れていく。残るは王宮だけだ。",
+          "総督は、守りの指揮を執ろうともしない。ゼノス・イェー・ガルヴァスは、かつてアラミゴの王が座した鷲獅子の間で、妖刀アメノハバキリを傍らに置いて待っている。二度刃を交え、二度とも土を舐めさせられた。ただし二度目には兜をわずかに欠かせ、関心のかけらを引き出した。強くなって戻れ、と男は言った。扉は開いている。邪魔が入らぬよう、近衛まで下がらせてあった。"
+        ],
+        "defeat": [
+          "男は、辛抱強く付き合ってくれた。それが何よりも堪える。ヤンサ以来あなたが身につけたすべてを見せさせ、一度か二度、頷きさえした。それからアメノハバキリを抜く。刀身から嵐と波が歩み出て、あなたは柱から柱へ叩きつけられ、壁のモザイクに人の形のひびが入った。「熟すまで待ってやったものを。まだ渋いか」。男はあなたの袖で刃を拭い、屋上の庭園へと階段を上っていった。竜のほうが、まだしも良い話し相手になるだろうと。",
+          "広間に残された第XII軍団の髑髏連隊の兵は、あと一時間の命と知っていて、それを楽しむことにした。あなたを鷲獅子の玉座に担ぎ上げ、冠の代わりに鍋をかぶせ、拳にお玉を握らせる。そして謁見が始まった。一人ずつ跪き、願いを申し立てるのだ。陛下、この都をどうか解放してはくださいませぬか。あなたの首ががくりと胸に落ちると、お許しが出たぞと歓声が上がった。",
+          "戦いの音が階段まで迫ると、兵たちは玉座ごと王を露台へ運び出した。広場を埋めた軍勢が見上げ、どっと沸く。見覚えのある鎧だ、勝ったのだ、と。歓声は、椅子が傾ききるまでの間だけ続いた。",
+          "ラウバーンは、受け止められるだけのものを片腕で受け止めた。突撃の号令が再び下ることはない。同盟軍は荷車に死者を積んでベロジナ川を渡り、城壁には帝国の旗が残った。そして花咲く空中の庭では、皇太子と蛮神が互いを見出している。その間に割って入れる者は、もう世界のどこにもいない。"
+        ],
+        "title": "アラミゴの新王",
+        "reason": "ゼノスに未熟と断じられ、兵に鍋の冠を載せられて露台から落とされた"
+      },
+      "de": {
+        "background": [
+          "Die Tore von Ala Mhigo sind gefallen. Fliegende Magitek-Rüstungen hätten den Angriff beinahe zerschlagen, bis Hien mit den Kriegern Domas vom Himmel kam. Nun kämpfen sich Legion der Unsterblichen, Bruderschaft der Morgenviper, Mahlstrom, Tempelritter und Widerstand durch dieselben Gassen bergauf. Zwanzig Jahre Besatzung zerfallen an einem einzigen Tag, und ihr letzter Rest hat sich in den Königspalast zurückgezogen.",
+          "Der Statthalter hält es nicht für nötig, die Verteidigung zu führen. Zenos yae Galvus wartet in der Halle des Greifen, wo einst die Könige Ala Mhigos saßen, das verfluchte Schwert Ame-no-Habakiri griffbereit. Zweimal hast du die Klinge mit ihm gekreuzt, zweimal ließ er dich im Staub liegen, beim zweiten Mal allerdings mit einer Scharte im eigenen Helm und einem Anflug von Interesse. Du solltest stärker werden und wiederkommen. Die Tür steht offen. Seine Leibwache hat er fortgeschickt, damit niemand stört."
+        ],
+        "defeat": [
+          "Er hat Geduld mit dir, und das ist das Schlimmste daran. Er lässt sich alles zeigen, was du seit Yanxia gelernt hast, und nickt sogar ein- oder zweimal. Dann zieht er Ame-no-Habakiri, Sturm und Woge treten aus dem Stahl, und du fliegst von Säule zu Säule, bis die Mosaike Risse in deinen Umrissen tragen. „Ich habe dich reifen lassen“, sagt er, „und noch immer bist du sauer.“ Er wischt die Klinge an deinem Ärmel ab und steigt hinauf in die Gärten, wo wenigstens der Drache gute Gesellschaft verspricht.",
+          "Die Schädelkompanie der XII. Legion, die er in der Halle zurücklässt, hat noch eine Stunde zu leben und will sie genießen. Die Männer wuchten dich auf den Thron der Greifenkönige, setzen dir einen Kochtopf als Krone auf und klemmen dir eine Schöpfkelle in die Faust. Dann halten sie Hof. Einer nach dem anderen kniet nieder und trägt seine Bitte vor. Ob Eure Majestät wohl geruhen, die Stadt zu befreien? Dir sinkt der Kopf auf die Brust, und alle jubeln, denn das muss ein Ja gewesen sein.",
+          "Als der Kampflärm die Treppe erreicht, tragen sie Thron samt Majestät hinaus auf den Balkon. Unten blickt der ganze Platz auf und brüllt vor Freude, denn man erkennt deine Rüstung und hält sich für die Sieger. Der Jubel dauert genau so lange, wie ein Stuhl zum Kippen braucht.",
+          "Raubahn fängt mit seinem einen Arm auf, was er fangen kann. Der Sturm wird kein zweites Mal befohlen. Die Allianz zieht mit ihren Toten auf Karren über den Velodyna heim, auf den Mauern bleiben die Banner des Kaiserreichs, und oben zwischen den Blumen haben ein Prinz und eine Primae einander gefunden. Es gibt niemanden mehr, der sich dazwischenstellen könnte."
+        ],
+        "title": "Eure Majestät",
+        "reason": "Zenos fand dich unreif; seine Leute krönten dich und kippten dich vom Balkon"
+      },
+      "fr": {
+        "background": [
+          "Les portes d'Ala Mhigo sont tombées. Des armures magitek volantes ont failli briser l'assaut, jusqu'à ce que Hien et les guerriers de Doma fondent du ciel. À présent, Immortels, Deux Vipères, Maelstrom, chevaliers du Saint-Siège et résistants gravissent les mêmes rues en combattant. Vingt ans d'occupation s'effondrent en une journée, et ce qu'il en reste s'est retranché dans le palais royal.",
+          "Le vice-roi n'a pas daigné mener la défense. Zenos yae Galvus attend dans la Salle du Griffon, où siégeaient jadis les rois d'Ala Mhigo, le sabre maudit Ame-no-Habakiri à portée de main. Deux fois vous l'avez affronté, deux fois il vous a laissé dans la poussière, la seconde avec son heaume ébréché et un soupçon d'intérêt. Il vous a dit de gagner en force et de revenir. Les portes sont ouvertes. Il a renvoyé ses gardes pour que rien ne vienne l'interrompre."
+        ],
+        "defeat": [
+          "Il se montre patient, et c'est bien le pire. Il vous laisse lui montrer tout ce que vous avez appris depuis Yanxia, et hoche même la tête une fois ou deux. Puis il dégaine Ame-no-Habakiri, la tempête et la houle sortent de l'acier, et vous volez de pilier en pilier jusqu'à ce que les mosaïques se fendent à votre forme. « Je vous ai laissé mûrir, dit-il, et le fruit est encore aigre. » Il essuie la lame sur votre manche et monte vers les jardins, où le dragon, au moins, sera peut-être de bonne compagnie.",
+          "Les soldats aux crânes de la XIIe légion, abandonnés dans la salle, n'ont plus qu'une heure à vivre et comptent bien s'amuser. Ils vous hissent sur le trône des rois griffons, vous coiffent d'une marmite en guise de couronne, vous calent une louche dans le poing, et tiennent audience. Un par un, ils s'agenouillent et présentent leur requête. Plairait-il à Votre Majesté de libérer la ville ? Votre tête retombe sur votre poitrine, et tous acclament : c'était forcément un oui.",
+          "Quand les combats atteignent l'escalier, ils portent le trône et son monarque jusqu'au balcon. En bas, toute la place lève les yeux et rugit de joie, car on reconnaît votre armure et l'on croit avoir gagné. La clameur dure exactement le temps qu'il faut à un fauteuil pour basculer.",
+          "Raubahn rattrape ce qu'il peut de son bras unique. Personne n'ordonnera plus la charge. L'Alliance repasse la Velodyna avec ses morts sur des charrettes, les bannières impériales restent aux murailles, et là-haut, parmi les fleurs, un prince et un Primordial se sont trouvés, sans plus personne au monde pour se dresser entre eux."
+        ],
+        "title": "Sa Majesté d'Ala Mhigo",
+        "reason": "Fruit trop vert pour Zenos ; ses soldats vous ont jeté du balcon"
+      },
+      "zh": {
+        "background": [
+          "阿拉米格的城门已经攻破。会飞的魔导装甲险些打垮了攻势，直到飞燕率领多玛的勇士从天而降。如今恒辉队、双蛇党、黑涡团、神殿骑士团和解放军正沿着同一条坡道，一步一步往上杀。二十年的统治在一天之内土崩瓦解，最后的残余全都退进了王宫。",
+          "总督懒得指挥防守。芝诺斯·耶·加尔乌斯就在历代阿拉米格国王坐过的狮鹫之间里等着，妖刀天之羽羽斩搁在手边。你和他交手两次，两次都被他丢在尘土里，只不过第二次，你在他的头盔上留下了一道缺口，也勾起了他一丝兴趣。他叫你变强之后再来。大门敞开着，连卫兵都被他遣走了，免得有人打扰。"
+        ],
+        "defeat": [
+          "他对你很有耐心，这才是最叫人难受的。他让你把延夏一别之后学会的一切统统使出来，甚至还点了一两次头。然后他拔出天之羽羽斩，暴风与巨浪从刀身中走出，你被从这根柱子抛到那根柱子，墙上的马赛克裂出了你的轮廓。“我等你成熟，”他说，“结果还是酸的。”他在你的袖子上擦干净刀，踏上台阶，往屋顶庭园去了。那里的龙，至少会是个像样的伴。",
+          "留在大厅里的第十二军团骷髅连队知道自己只剩一个钟头好活，于是决定好好乐一乐。他们把你抬上狮鹫王的宝座，扣一口锅当王冠，往你手里塞了一把汤勺，然后正经八百地上起朝来。士兵们挨个跪下启奏：陛下可否开恩，解放这座城？你的头软软地垂到胸前，众人齐声欢呼，这分明是准奏了。",
+          "厮杀声逼近楼梯时，他们把宝座连同国王一起抬到了露台上。广场上的大军抬头望见，爆发出震天的欢呼：那身铠甲谁都认得，这仗打赢了！欢呼声持续的时间，刚好够一把椅子翻倒。",
+          "劳班用仅剩的一条手臂，接住了他能接住的那部分。冲锋的命令再也没有下达。同盟军用板车拉着阵亡者渡过维罗迪纳河回家，帝国的旗帜仍旧插在城头。而在繁花盛开的屋顶上，皇太子与蛮神找到了彼此，世上再没有谁能站到他们中间。"
+        ],
+        "title": "阿拉米格的新王",
+        "reason": "芝诺斯嫌你没熟透，他的兵给你扣上锅当王冠，连椅子一起掀下露台"
+      }
+    }
+  },
+  {
+    "battles": [2147549240],
+    "note": "Ala Mhigo - magitek scorpion, the Empire's guard machine on the way into the city",
+    "text": {
+      "en": {
+        "background": [
+          "The breach in the wall of Ala Mhigo is barely wide enough for a cart, and an army is waiting to come through it. Somebody has to go first and clear the streets behind. Pipin asked you, and Raubahn, who has handed over his command and his sword, came along as a common soldier rather than wait outside his own city any longer.",
+          "The XIIth Legion has had twenty years to prepare this district. Cannon cover the stairs, magitek fields seal the side streets, and across the last approach to the palace quarter sits a machine on six legs, its tail arched over its back with a lens where the sting should be. The magitek scorpion does not patrol or sleep. It holds the road. Its sights have already painted a red circle on the ground at your feet, and when you step aside, the circle steps with you."
+        ],
+        "defeat": [
+          "You run from the circle until there is nowhere left to run that is not already burning. The floor hums, every joint in your body locks, and the tail draws one thin bright line through the smoke. It is over in a second. The scorpion lowers its sights, checks that you have stopped, and files the incident.",
+          "Then it goes back to work, with a small problem: you are lying on its post. The machine has no order for that, so it picks you up in one claw to clear the road. It has no order for putting you down, either. So it carries you. It paces its thirty steps left and its thirty steps right, turns, and your arms swing out at every turn like the sleeves of wet washing.",
+          "The engineers up on the gallery notice after a while, and there is great amusement. They chalk up a tally of how often your helm strikes the same lamppost. At the hundredth knock they open a bottle. A decurion has your boots fished off with a pole, as he has been asking the quartermaster for that size since spring.",
+          "The Resistance archers hold their fire, because you are in the way. Those who run forward to pull you free are burned down on the spot, and then the next ones are. By noon no one runs forward anymore. The army of three nations stands in the dust outside the breach, counting along with the footsteps, thirty left and thirty right, and the palace has all the time it needs."
+        ],
+        "title": "Thirty Steps Left, Thirty Right",
+        "reason": "The scorpion shot you, picked you up, and went back on guard duty"
+      },
+      "ja": {
+        "background": [
+          "アラミゴの城壁に開いた突破口は、荷車がようやく通れるほどの幅しかない。その外には一軍が控えている。誰かが先に入り、奥の通りを片付けなければならない。ピピンはあなたに頼み、指揮権も愛刀も息子に譲ったラウバーンは、故郷の門前でこれ以上待つくらいならと、一兵卒としてついてきた。",
+          "第XII軍団には、この街区を固める時間が二十年もあった。階段には砲が据えられ、脇道は魔導障壁で塞がれている。そして王宮へ続く最後の通りに、六本脚の機械がうずくまっていた。背に反り返った尾の先、毒針のあるべき場所にはレンズが光る。ガードスコーピオンは巡回もせず、眠りもしない。ただ道を守る。その照準はもう、あなたの足元に赤い円を描いていた。横へ踏み出せば、円も横へ踏み出した。"
+        ],
+        "defeat": [
+          "円から逃げて逃げて、ついに、まだ燃えていない逃げ場がなくなった。床が唸り、全身の関節が固まる。尾が煙の中へ、細く明るい線を一本引いた。それで終わりだった。ガードスコーピオンは照準を下げ、対象の停止を確認し、一件を記録した。",
+          "それから持ち場に戻ろうとして、小さな問題に突き当たる。あなたが持ち場に転がっているのだ。対処の命令はない。そこで道を空けるため、鋏で摘み上げた。ところが、下ろせという命令もない。だから、持ったまま歩いた。左へ三十歩、右へ三十歩。向きを変えるたび、両腕が濡れた洗濯物の袖のように振れた。",
+          "しばらくして、上の通路にいた技師たちが気づき、大いに沸いた。あなたの兜が同じ街灯に何度ぶつかるか、白墨で数え始める。百回目で酒瓶が開いた。十人隊長は、竿の先で靴を釣り上げさせた。春からずっと、その寸法を補給係にせがんでいたのだという。",
+          "解放軍の弓兵は矢を放てない。あなたが射線を塞いでいるからだ。助け出そうと飛び出した者はその場で焼かれ、続いた者も焼かれた。昼には、もう誰も飛び出さない。三国の軍勢は突破口の外で埃をかぶり、左へ三十、右へ三十と、足音を一緒に数えている。王宮には、いくらでも時間があった。"
+        ],
+        "title": "左へ三十歩、右へ三十歩",
+        "reason": "ガードスコーピオンに撃たれ、摘み上げられたまま歩哨に付き合わされた"
+      },
+      "de": {
+        "background": [
+          "Die Bresche in der Mauer von Ala Mhigo ist kaum breiter als ein Karren, und davor wartet ein ganzes Heer. Jemand muss als Erstes hindurch und die Straßen dahinter freikämpfen. Pipin hat dich gefragt, und Raubahn, der ihm Befehl und Schwert übergeben hat, ist als einfacher Soldat mitgekommen, statt noch länger vor seiner eigenen Stadt zu stehen.",
+          "Die XII. Legion hatte zwanzig Jahre Zeit, dieses Viertel herzurichten. Geschütze bestreichen die Treppen, Magitek-Felder versperren die Gassen, und quer über dem letzten Weg zum Palast hockt eine Maschine auf sechs Beinen, den Schwanz über den Rücken gebogen, mit einer Linse dort, wo der Stachel sein sollte. Der Wachskorpion geht nicht Streife und schläft nicht. Er hält die Straße. Sein Visier hat dir bereits einen roten Kreis vor die Füße gemalt, und wenn du zur Seite trittst, tritt der Kreis mit."
+        ],
+        "defeat": [
+          "Du läufst vor dem Kreis davon, bis es keinen Fleck mehr gibt, der nicht schon brennt. Der Boden summt, jedes Gelenk in deinem Körper sperrt sich, und der Schwanz zieht einen einzigen dünnen, hellen Strich durch den Rauch. Es dauert eine Sekunde. Der Wachskorpion senkt das Visier, prüft, ob du wirklich stillhältst, und legt den Vorfall zu den Akten.",
+          "Dann will er zurück an die Arbeit, und da gibt es eine kleine Schwierigkeit: Du liegst auf seinem Posten. Dafür hat er keinen Befehl, also hebt er dich mit einer Schere auf, um die Straße frei zu machen. Fürs Ablegen hat er auch keinen Befehl. Also trägt er dich. Dreißig Schritte nach links, dreißig Schritte nach rechts, und bei jeder Wendung schwingen deine Arme wie die Ärmel nasser Wäsche.",
+          "Nach einer Weile bemerken es die Techniker oben auf der Galerie, und die Freude ist groß. Mit Kreide führen sie eine Strichliste, wie oft dein Helm an denselben Laternenpfahl schlägt. Beim hundertsten Mal wird eine Flasche geöffnet. Ein Decurio lässt dir mit einer Stange die Stiefel herunterangeln, weil er diese Größe seit dem Frühjahr beim Quartiermeister anfordert.",
+          "Die Bogenschützen des Widerstands schießen nicht, denn du bist im Weg. Wer vorstürmt, um dich loszureißen, verbrennt auf der Stelle, und wer ihm folgt, ebenso. Gegen Mittag stürmt niemand mehr vor. Das Heer dreier Nationen steht im Staub vor der Bresche und zählt die Schritte mit, dreißig links, dreißig rechts, und der Palast hat alle Zeit der Welt."
+        ],
+        "title": "Dreißig links, dreißig rechts",
+        "reason": "Der Wachskorpion schoss dich nieder und nahm dich mit auf Wache"
+      },
+      "fr": {
+        "background": [
+          "La brèche ouverte dans le rempart d'Ala Mhigo laisse à peine passer une charrette, et toute une armée attend derrière. Il faut que quelqu'un entre en premier et dégage les rues. Pipin vous l'a demandé, et Raubahn, qui lui a remis son commandement et son sabre, vous suit en simple soldat plutôt que de patienter plus longtemps aux portes de sa propre ville.",
+          "La XIIe légion a eu vingt ans pour aménager ce quartier. Les canons balaient les escaliers, des champs magitek condamnent les ruelles, et en travers du dernier accès au palais se tient une machine à six pattes, la queue arquée au-dessus du dos, une lentille à la place du dard. Le scorpion magitek ne patrouille pas, ne dort pas. Il garde la rue. Son viseur a déjà tracé un cercle rouge à vos pieds, et quand vous faites un pas de côté, le cercle fait un pas avec vous."
+        ],
+        "defeat": [
+          "Vous fuyez le cercle jusqu'à ce qu'il ne reste plus un pavé qui ne brûle. Le sol bourdonne, toutes vos articulations se bloquent, et la queue tire dans la fumée un seul trait, mince et lumineux. Une seconde suffit. Le scorpion abaisse son viseur, vérifie que vous ne bougez plus et classe l'incident.",
+          "Il reprendrait bien son travail, mais il y a un léger ennui : vous gisez sur son poste. Aucun ordre ne prévoit ce cas, alors il vous ramasse d'une pince pour dégager la voie. Aucun ordre ne prévoit non plus qu'il vous repose. Il vous porte donc. Trente pas à gauche, trente pas à droite, et à chaque demi-tour vos bras se balancent comme les manches d'un linge mouillé.",
+          "Les ingénieurs postés sur la galerie finissent par s'en apercevoir, et l'on s'amuse beaucoup. Ils comptent à la craie combien de fois votre casque heurte le même réverbère. Au centième coup, on débouche une bouteille. Un décurion fait décrocher vos bottes avec une perche : il réclame cette pointure à l'intendance depuis le printemps.",
+          "Les archers de la résistance retiennent leurs flèches, car vous êtes dans la ligne de tir. Ceux qui s'élancent pour vous arracher à la pince sont brûlés sur place, et les suivants aussi. À midi, plus personne ne s'élance. L'armée de trois nations attend dans la poussière, devant la brèche, et compte les pas avec la machine, trente à gauche, trente à droite. Le palais, lui, a tout son temps."
+        ],
+        "title": "Trente pas à gauche",
+        "reason": "Le scorpion vous a abattu, ramassé, puis a repris sa garde avec vous"
+      },
+      "zh": {
+        "background": [
+          "阿拉米格城墙上炸开的缺口，勉强能过一辆板车，外面却等着一整支大军。总得有人先进去，把后面的街道清干净。皮平来拜托你，而劳班已经把指挥权和佩刀都交给了儿子，宁愿当个普通士兵跟着你走，也不肯再在自己的故乡门外多等一刻。",
+          "第十二军团为布置这片街区花了二十年。火炮封锁着阶梯，魔导障壁堵死了小巷，而在通往王宫的最后一条路上，横卧着一台六条腿的机器，尾巴高高弯过脊背，本该是毒刺的地方嵌着一枚镜片。守卫机蝎不巡逻，也不睡觉，它只守着这条路。瞄准器已经在你脚下画好了一个红圈。你往旁边挪一步，红圈也跟着挪一步。"
+        ],
+        "defeat": [
+          "你躲着那个红圈跑，跑到再也没有一块不着火的地面。地板嗡嗡作响，全身的关节骤然锁死，那条尾巴在浓烟里划出一道又细又亮的直线。前后不过一秒。守卫机蝎放低瞄准器，确认你不再动弹，把这桩事记录在案。",
+          "它正要回到岗位上，却遇到一个小麻烦：你正躺在它的岗位上。程序里没有相应的命令，于是它用一只钳子把你夹起来，好腾出路面。程序里也没有放下的命令，于是它就这么夹着你。向左三十步，向右三十步，每次掉头，你的两条胳膊就像湿衣服的袖子一样甩出去。",
+          "过了好一阵，上面走廊里的技师们才注意到，顿时乐开了花。他们拿粉笔记数，看你的头盔一共在同一根灯柱上磕了多少下。数到一百，他们开了瓶酒。有个十人队长叫人用长杆把你的靴子挑了下来，这个尺码他从开春起就在找军需官讨。",
+          "解放军的弓手不敢放箭，因为你挡在中间。冲上去想把你抢回来的人当场烧成了灰，接着冲上去的人也一样。到了正午，再没有人往前冲了。三国联军灰头土脸地站在缺口外面，跟着那脚步声一起数：左三十，右三十。王宫里的人，时间多得很。"
+        ],
+        "title": "左三十步，右三十步",
+        "reason": "守卫机蝎一炮撂倒你，用钳子夹着你继续站岗"
+      }
+    }
+  },
+  {
+    "battles": [2147614776],
+    "note": "Ala Mhigo - Aulus mal Asina, chief of research of the XIIth Legion, who tears souls from bodies",
+    "text": {
+      "en": {
+        "background": [
+          "Behind the palace gates the fighting turns strange. The corridors smell of ceruleum and vinegar, and the rooms that should hold courtiers hold cages, tables with straps, and shelves of notes in a small, tidy hand. This is where Krile was kept. It is where a soldier named Fordola was cut open and sewn up again as something that can see into other people's memories.",
+          "The small, tidy hand belongs to Aulus mal Asina, chief of research to the XIIth Legion. He gave Zenos the powers he fights with, and he regards the fall of the city as an interruption, though one with possibilities. All day the finest subject in the realm has been walking toward his laboratory of its own accord. He has cleared the floor, primed his drones, and warmed up the apparatus that parts a soul from its body. He only regrets that there will be no time to repeat the measurement."
+        ],
+        "defeat": [
+          "It does not hurt, which is somehow insulting. There is a jolt, and you are standing beside yourself, light as steam, watching your own body fold up in the middle of the floor. You run to it. The great iron claws drifting about the room are faster. One of them gets there first and closes over the thing that used to be you. “Hah! Success!” cries Aulus, and claps his hands like a child.",
+          "So you are made to look on. Your body is weighed, measured and tapped on the knee with a little hammer. A clerk calls out the figures and Aulus clicks his tongue at nearly all of them. “Reflexes, average. Pain threshold, average. Are we quite certain this is the one?” They label your armor and put it on a shelf between a stuffed axolotl and somebody else's. Your boots go to a colleague with wet feet.",
+          "Since the body still stands when propped, they find uses for it. It holds the lantern. It holds the coats. For an hour a machine walks it up and down the corridor to train the claws, which drop it and fetch it, drop it and fetch it, and you drift along behind, shouting without a voice.",
+          "At the end a cork is pushed home, and you see the world through green glass. The jar stands on a desk above a city that stayed imperial, for your friends came through that door in ones and twos and found the claws waiting. Aulus dips his pen. Subject unremarkable, he writes. Recommend that the procedure be extended to the general population."
+        ],
+        "title": "Subject: Unremarkable",
+        "reason": "Aulus bottled your soul and used your body as a coat stand"
+      },
+      "ja": {
+        "background": [
+          "王宮の門をくぐると、戦いは奇妙な様相を帯びてくる。廊下には青燐水と酢の匂いが漂い、廷臣がいるはずの部屋には檻と、革帯のついた寝台と、几帳面な細かい字で埋まった書付の棚がある。クルルが捕らわれていたのはここだ。フォルドラという兵士が切り開かれ、他人の記憶を覗く何かに縫い直されたのも、ここだ。",
+          "その几帳面な字の主が、第XII軍団の研究主任アウルス・マル・アシナである。ゼノスに力を与えたこの男にとって、都の陥落は研究の中断にすぎない。ただし、見込みのある中断だ。なにしろ朝から、この世で最上の被検体が、自分の足で研究室へ向かって歩いてくるのだから。床は片付けた。ドローンも整えた。魂を肉体から引き剥がす装置は、もう温まっている。惜しむらくは、測定を繰り返す時間がないことだけだった。"
+        ],
+        "defeat": [
+          "痛みはない。それがかえって腹立たしい。がくんと揺れたかと思うと、あなたは湯気のように軽くなって自分の隣に立ち、部屋の真ん中で自分の体が崩れ落ちるのを眺めていた。駆け寄ろうとした。だが宙を漂う鉄の爪のほうが速い。一つが先に着き、さっきまであなただったものを掴み上げた。「ハハハ、実験成功だ！」アウルスは子供のように手を打った。",
+          "あとは見ていることしかできない。体は秤に載せられ、寸法を取られ、小さな槌で膝を叩かれた。助手が数字を読み上げるたび、アウルスはほとんど全部に舌打ちをする。「反射、並。痛覚、並。……本当にこいつで間違いないのかね？」鎧には札がつき、ウーパールーパーの剥製と、誰か別の者の鎧との間に並べられた。靴は、足の濡れた同僚がもらっていった。",
+          "立てかければ立っているので、体には使い道もあった。角灯を持たされ、外套を掛けられた。一時間ほどは爪の訓練のため、機械に廊下を歩かされもした。爪は落としては拾い、落としては拾う。あなたはその後ろを、声にならない声で叫びながら漂っていく。",
+          "最後に栓が押し込まれ、世界は緑色の硝子越しになった。瓶が置かれた机の窓からは、帝国領のままの都が見える。仲間たちは一人、また一人と扉を入ってきて、待ち構えた爪に出迎えられたのだ。アウルスはペンを浸した。被検体、特筆すべき点なし。本術式は、一般住民への適用を推奨する。"
+        ],
+        "title": "特筆すべき点なし",
+        "reason": "アウルスに魂を瓶詰めにされ、体は外套掛けとして使われた"
+      },
+      "de": {
+        "background": [
+          "Hinter den Palasttoren wird der Kampf sonderbar. In den Gängen riecht es nach Erdseim und Essig, und wo Höflinge wohnen sollten, stehen Käfige, Tische mit Riemen und Regale voller Notizen in kleiner, ordentlicher Schrift. Hier hielt man Krile gefangen. Hier wurde eine Soldatin namens Fordola aufgeschnitten und wieder zugenäht, als etwas, das in die Erinnerungen anderer blicken kann.",
+          "Die ordentliche Schrift gehört Aulus mal Asina, dem Forschungsleiter der XII. Legion. Er hat Zenos die Kräfte verschafft, mit denen er kämpft, und der Fall der Stadt ist für ihn eine Störung, allerdings eine mit Möglichkeiten. Seit dem Morgen bewegt sich das beste Versuchsobjekt der Welt aus freien Stücken auf sein Laboratorium zu. Er hat den Boden frei geräumt, die Drohnen bestückt und den Apparat vorgewärmt, der die Seele vom Leib trennt. Er bedauert nur, dass für eine zweite Messung keine Zeit bleibt."
+        ],
+        "defeat": [
+          "Es tut nicht weh, und das ist beinahe eine Beleidigung. Ein Ruck, und du stehst neben dir, leicht wie Dampf, und siehst zu, wie dein eigener Körper mitten im Raum zusammenklappt. Du rennst zu ihm. Die großen Eisenklauen, die durch den Saal schweben, sind schneller. Eine ist vor dir da und schließt sich um das, was eben noch du warst. „Ha! Es ist gelungen!“, ruft Aulus und klatscht in die Hände wie ein Kind.",
+          "Dir bleibt nur das Zusehen. Dein Körper wird gewogen, vermessen und mit einem Hämmerchen ans Knie geklopft. Ein Schreiber ruft die Werte aus, und Aulus schnalzt bei fast allen mit der Zunge. „Reflexe, Durchschnitt. Schmerzgrenze, Durchschnitt. Sind wir ganz sicher, dass es dieses Exemplar ist?“ Deine Rüstung bekommt ein Etikett und einen Platz im Regal, zwischen einem ausgestopften Axolotl und der Rüstung von jemand anderem. Die Stiefel nimmt ein Kollege mit nassen Füßen.",
+          "Da der Körper stehen bleibt, wenn man ihn anlehnt, findet sich Verwendung. Er hält die Laterne. Er hält die Mäntel. Eine Stunde lang führt ihn eine Maschine den Gang auf und ab, um die Klauen zu schulen, die ihn fallen lassen und aufheben, fallen lassen und aufheben, und du schwebst hinterher und schreist ohne Stimme.",
+          "Am Ende wird ein Korken eingedrückt, und du siehst die Welt durch grünes Glas. Das Gefäß steht auf einem Schreibtisch über einer Stadt, die kaiserlich geblieben ist, denn deine Freunde kamen einzeln und zu zweit durch diese Tür, und die Klauen warteten schon. Aulus taucht die Feder ein. Objekt ohne Besonderheiten, schreibt er. Es wird empfohlen, das Verfahren auf die Bevölkerung auszuweiten."
+        ],
+        "title": "Ohne Besonderheiten",
+        "reason": "Aulus füllte deine Seele ab und benutzte deinen Körper als Garderobe"
+      },
+      "fr": {
+        "background": [
+          "Passé les portes du palais, le combat prend un tour étrange. Les couloirs sentent le céruleum et le vinaigre. Là où devraient loger des courtisans, il y a des cages, des tables munies de sangles et des étagères de notes d'une petite écriture soignée. C'est ici que Krile était détenue. C'est ici qu'une soldate nommée Fordola fut ouverte, puis recousue en quelque chose qui voit dans la mémoire des autres.",
+          "La petite écriture soignée est celle d'Aulus mal Asina, chef de la recherche de la XIIe légion. C'est lui qui a donné à Zenos les pouvoirs dont il use, et la chute de la ville n'est à ses yeux qu'une interruption, mais une interruption prometteuse : depuis ce matin, le meilleur sujet du monde marche de son plein gré vers son laboratoire. Il a dégagé le sol, armé ses drones et fait chauffer l'appareil qui sépare l'âme du corps. Il regrette seulement de ne pas avoir le temps de répéter la mesure."
+        ],
+        "defeat": [
+          "Cela ne fait pas mal, et c'est presque vexant. Une secousse, et vous voilà debout à côté de vous-même, sans plus de poids qu'une vapeur, à regarder votre propre corps s'affaisser au milieu de la pièce. Vous courez vers lui. Les grandes griffes de fer qui flottent dans la salle sont plus rapides. L'une arrive avant vous et se referme sur ce que vous étiez l'instant d'avant. « Ha ! Réussite totale ! » s'écrie Aulus en battant des mains comme un enfant.",
+          "Il ne vous reste qu'à regarder. On pèse votre corps, on le mesure, on lui tapote le genou avec un petit marteau. Un greffier annonce les chiffres, et presque tous font claquer la langue d'Aulus. « Réflexes, moyens. Seuil de douleur, moyen. Sommes-nous bien sûrs qu'il s'agit du bon ? » Votre armure reçoit une étiquette et une place sur l'étagère, entre un axolotl empaillé et l'armure de quelqu'un d'autre. Vos bottes vont à un confrère qui a les pieds mouillés.",
+          "Comme le corps tient debout quand on l'appuie, on lui trouve des emplois. Il tient la lanterne. Il tient les manteaux. Une heure durant, une machine le promène dans le couloir pour exercer les griffes, qui le lâchent et le ramassent, le lâchent et le ramassent, et vous flottez derrière en criant sans voix.",
+          "Enfin, on enfonce un bouchon, et vous voyez le monde à travers du verre vert. Le bocal trône sur un bureau, au-dessus d'une ville restée impériale : vos amis ont franchi cette porte un par un, et les griffes les attendaient. Aulus trempe sa plume. Sujet sans particularité, écrit-il. Il est recommandé d'étendre le procédé à l'ensemble de la population."
+        ],
+        "title": "Sans particularité",
+        "reason": "Aulus a mis votre âme en bocal et fait de votre corps un portemanteau"
+      },
+      "zh": {
+        "background": [
+          "进了王宫大门，战斗就变得诡异起来。走廊里弥漫着青磷水和醋的气味，本该住着廷臣的房间里摆的是笼子、带皮带的台子，还有一架又一架笔记，字迹细小而工整。可露儿就曾被关在这里。一个叫芙朵拉的士兵，也是在这里被切开再缝上，变成了能窥视他人记忆的东西。",
+          "那工整的字迹出自奥卢斯·玛尔·亚希纳，第十二军团的首席研究员。芝诺斯的力量就是他给的。在他看来，都城陷落只是研究中的一次打断，不过是次大有可为的打断：从清早起，世上最好的实验对象就自己迈着腿朝他的实验室走来。地面清空了，浮游炮备好了，那台把灵魂从肉体上剥下来的装置也预热完毕。他唯一的遗憾，是没有时间重复测量。"
+        ],
+        "defeat": [
+          "一点也不疼，这反倒叫人恼火。身子猛地一震，你就站在了自己旁边，轻得像一缕水汽，眼看着自己的身体在房间中央软倒下去。你朝它跑去，可那些悬在半空的大铁爪更快。其中一只抢先赶到，合拢五指，抓住了片刻之前还是你的那个东西。“哈哈哈，实验成功！”奥卢斯像小孩一样拍起手来。",
+          "接下来你只能看着。你的身体被过秤，被量尺寸，膝盖被小锤子敲来敲去。书记员报出一个个数字，奥卢斯几乎每听一个都要咂一下嘴。“反应，中等。痛觉，中等。你们确定没抓错？”你的铠甲被贴上标签，摆上架子，左边是一只六角恐龙标本，右边是另一个人的铠甲。靴子归了一位鞋子进水的同僚。",
+          "这身体靠墙放着居然还能站住，于是也派上了用场。它负责提灯，负责挂大衣。有一个钟头，机器牵着它在走廊里来回走，好给铁爪做训练，丢下，捡起，再丢下，再捡起。你飘在后面，拼命喊叫，却没有半点声音。",
+          "最后，瓶塞被按紧，你眼中的世界隔上了一层绿玻璃。瓶子摆在书桌上，窗外的城市依旧归帝国所有，因为你的朋友们三三两两走进那扇门时，铁爪早已等在那里。奥卢斯蘸了蘸墨水，写道：实验对象平平无奇，建议将本手术推广至全体居民。"
+        ],
+        "title": "实验对象平平无奇",
+        "reason": "奥卢斯把你的灵魂装进瓶子，身体留着挂大衣"
+      }
+    }
+  },
+  {
+    "battles": [2147483705],
+    "note": "Kugane Castle - Yojimbo, bodyguard of the merchant Kageyama, in the Noh Theater",
+    "text": {
+      "en": {
+        "background": [
+          "The audience is still in its seats, bound hand and foot. In the middle of a Noh performance for foreign dignitaries, shinobi and masterless samurai took Kugane Castle, and with it the bugyo himself. Let a single guest die, and half the nations that trade here will send warships instead of merchants. The Sekiseigumi dare not storm the place, so they sent you in through the aqueducts.",
+          "At the top of the keep the soy sauce baron Kageyama, who would see every foreigner driven into the sea, sits beside a strongbox. He smiles, because he has been expecting you, and because he can afford to. Out of the wings steps the man he has bought: Yojimbo, a swordsman who sells himself by the stroke, and his dog Daigoro, who collects. The sword stays in its sheath. It has not yet been paid to come out."
+        ],
+        "defeat": [
+          "Coins ring across the boards like hail, and with every handful the sword moves faster. By the third you are bleeding, by the fifth you are on your knees, and Kageyama, purple in the face, upends the whole strongbox. Yojimbo counts. He counts very carefully. Then, for the first time in years, he draws Zanmato, and something as quick as a blink passes through you, through the stage and through the pine tree painted behind it.",
+          "Silence. He turns you over with the tip of his sandal, considers, and finds that he has been overpaid. He is an honest man in his way. He hands Kageyama back his change. “For that price I expected an opponent,” he says. “Daigoro. Collect.” The dog takes you by the scruff and trots you down the walkway with its tail up, past the hostages, to lay you among the coins where everything else it fetches goes.",
+          "But Kageyama has paid, and means to have his money's worth. He has an old man's mask tied over your face and two stagehands hold you up by the sleeves. All evening the ambassadors must watch you stumble through the part of the foreign devil who is slain, rises, and is slain again. Whoever does not applaud is taken outside.",
+          "By the third performance nobody is left who can apologize to anyone. The harbor that was open to the world is closed with a chain, and beyond it the first black sails are gathering. Yojimbo has left by then. In his ledger, under your name, he has entered the sum, and beside it a short remark: poor value."
+        ],
+        "title": "Poor Value for Money",
+        "reason": "Yojimbo gave change for you, and Kageyama put you on stage until closing"
+      },
+      "ja": {
+        "background": [
+          "客はまだ席に着いている。手足を縛られたままで。異国の要人を招いた能の舞台のさなか、忍びと浪人の一団がクガネ城を奪い、奉行その人まで人質に取った。客が一人でも死ねば、ここで商いをする国々の半分は、商船の代わりに軍船を寄越すだろう。赤誠組は踏み込めない。だからあなたが、水路から送り込まれた。",
+          "天守の上で、異人をひとり残らず海へ追い落としたいと願う醤油大尽カゲヤマが、千両箱の隣に座っている。笑みを浮かべているのは、あなたを待っていたからであり、笑うだけの金があるからだ。やがて袖から、買われた男が現れた。ヨウジンボウ。一太刀いくらで己を売る剣客と、代金を集めて回る犬のダイゴロウ。刀はまだ鞘の中だ。抜くための代金を、まだもらっていない。"
+        ],
+        "defeat": [
+          "小判が雹のように舞台を打つ。ひと掴みごとに太刀筋は速くなった。三掴み目で血が流れ、五掴み目で膝をつき、顔を真っ赤にしたカゲヤマはついに千両箱をひっくり返した。ヨウジンボウは数えた。実に丁寧に数えた。それから何年かぶりに斬魔刀を抜く。瞬きほどの何かがあなたを、舞台を、そして背後の鏡板に描かれた松までを通り抜けた。",
+          "静寂。男は草履の先であなたを裏返し、しばし思案し、もらいすぎたと結論した。彼なりに正直な男なのである。カゲヤマに釣り銭を返した。「この額なら、もう少しましな相手と思ったがな。ダイゴロウ、集金だ」。犬はあなたの襟首を咥え、尾を立てて橋掛かりを小走りに渡り、縛られた客の前を過ぎて、小判の山に置いた。拾ったものは何でもそこへ運ぶのだ。",
+          "だがカゲヤマは払った側だ。元は取らねば気が済まない。あなたの顔に翁の面を結わえ、黒子二人に両袖を吊らせた。討たれては起き、起きてはまた討たれる異国の鬼。その役でよろめくあなたを、使節たちは夜通し見せられた。拍手を怠った者は、外へ連れ出された。",
+          "三番目の上演が終わる頃には、詫びを入れる相手も、詫びる者も残っていない。世界に開かれていた港は鎖で閉じられ、その沖に最初の黒い帆が集まり始めた。ヨウジンボウはとうに去っている。帳面のあなたの名の下には金額が、その脇には短い覚え書きがあった。割高、と。"
+        ],
+        "title": "割高な獲物",
+        "reason": "ヨウジンボウに釣り銭を出され、閉幕まで能舞台に立たされた"
+      },
+      "de": {
+        "background": [
+          "Das Publikum sitzt noch auf seinen Plätzen, an Händen und Füßen gefesselt. Mitten in einer Noh-Aufführung für ausländische Würdenträger haben Shinobi und herrenlose Samurai Schloss Kugane besetzt und sogar den Bugyo gefangen genommen. Stirbt auch nur ein Gast, schickt die Hälfte aller Länder, die hier Handel treiben, Kriegsschiffe statt Kaufleute. Die Sekiseigumi wagen keinen Sturm, also haben sie dich durch die Wasserkanäle hineingeschickt.",
+          "Hoch oben sitzt der Sojasoßenbaron Kageyama, der am liebsten jeden Fremden ins Meer jagen würde, neben einer Geldtruhe. Er lächelt, weil er dich erwartet hat und weil er es sich leisten kann. Aus den Kulissen tritt der Mann, den er gekauft hat: Yojinbo, ein Schwertkämpfer, der sich hiebweise verkauft, und sein Hund Daigoro, der kassiert. Das Schwert steckt noch in der Scheide. Fürs Ziehen ist es nicht bezahlt."
+        ],
+        "defeat": [
+          "Münzen prasseln wie Hagel auf die Bretter, und mit jeder Handvoll wird das Schwert schneller. Bei der dritten blutest du, bei der fünften kniest du, und Kageyama kippt mit hochrotem Kopf die ganze Truhe aus. Yojinbo zählt. Er zählt sehr sorgfältig. Dann zieht er zum ersten Mal seit Jahren Zanmato, und etwas, das kaum einen Wimpernschlag dauert, geht durch dich hindurch, durch die Bühne und durch die gemalte Kiefer dahinter.",
+          "Stille. Er dreht dich mit der Spitze seiner Sandale um, überlegt und stellt fest, dass man ihm zu viel gezahlt hat. Auf seine Weise ist er ein ehrlicher Mann. Er gibt Kageyama heraus. „Für den Preis hatte ich mit einem Gegner gerechnet“, sagt er. „Daigoro, kassieren.“ Der Hund packt dich am Kragen, trabt mit erhobenem Schwanz den Steg entlang, vorbei an den Geiseln, und legt dich zu den Münzen, wo er alles hinbringt, was er holt.",
+          "Doch Kageyama hat bezahlt und will etwas für sein Geld. Er lässt dir die Maske eines Greises vors Gesicht binden, und zwei Bühnenhelfer halten dich an den Ärmeln aufrecht. Den ganzen Abend müssen die Gesandten zusehen, wie du durch die Rolle des fremden Teufels stolperst, der erschlagen wird, aufsteht und wieder erschlagen wird. Wer nicht klatscht, wird hinausgeführt.",
+          "Nach der dritten Vorstellung ist niemand mehr übrig, der sich bei irgendwem entschuldigen könnte. Den Hafen, der der Welt offen stand, versperrt eine Kette, und davor sammeln sich die ersten schwarzen Segel. Yojinbo ist da längst fort. In seinem Rechnungsbuch steht unter deinem Namen die Summe und daneben ein knapper Vermerk: überteuert."
+        ],
+        "title": "Überteuert",
+        "reason": "Yojinbo gab auf dich heraus, und Kageyama ließ dich bis Schluss auftreten"
+      },
+      "fr": {
+        "background": [
+          "Le public est toujours assis, pieds et poings liés. En pleine représentation de nô donnée pour des dignitaires étrangers, des shinobis et des samouraïs sans maître se sont emparés du château de Kugane et du bugyo en personne. Qu'un seul invité meure, et la moitié des nations qui commercent ici enverront des navires de guerre à la place des marchands. Le Sekiseigumi n'ose pas donner l'assaut. Il vous a donc fait entrer par les aqueducs.",
+          "Tout en haut, Kageyama, baron de la sauce soja qui rêve de rejeter chaque étranger à la mer, est assis près d'un coffre. Il sourit, parce qu'il vous attendait, et parce qu'il en a les moyens. Des coulisses sort l'homme qu'il s'est acheté : Yojimbo, un sabreur qui se vend au coup, avec son chien Daigoro, qui encaisse. Le sabre est au fourreau. On ne l'a pas encore payé pour en sortir."
+        ],
+        "defeat": [
+          "Les pièces tombent en grêle sur les planches, et à chaque poignée le sabre gagne en vitesse. À la troisième vous saignez, à la cinquième vous êtes à genoux, et Kageyama, cramoisi, renverse le coffre entier. Yojimbo compte. Il compte très soigneusement. Puis, pour la première fois depuis des années, il dégaine Zanmato, et quelque chose d'aussi bref qu'un battement de cils vous traverse, vous, la scène et le pin peint sur le mur du fond.",
+          "Silence. Il vous retourne du bout de la sandale, réfléchit, et conclut qu'on l'a trop payé. C'est un honnête homme, à sa façon. Il rend la monnaie à Kageyama. « À ce prix-là, j'attendais un adversaire, dit-il. Daigoro, encaisse. » Le chien vous prend par le col, trottine sur la passerelle la queue en l'air, passe devant les otages et vous dépose parmi les pièces, là où il porte tout ce qu'il rapporte.",
+          "Mais Kageyama a payé, et il en veut pour son argent. Il vous fait nouer sur le visage un masque de vieillard, et deux machinistes vous soutiennent par les manches. Toute la soirée, les ambassadeurs doivent vous regarder tituber dans le rôle du démon étranger que l'on tue, qui se relève et que l'on tue encore. Ceux qui n'applaudissent pas sont emmenés dehors.",
+          "Après la troisième représentation, il ne reste plus personne pour présenter des excuses à qui que ce soit. Le port ouvert sur le monde est fermé par une chaîne, et au large s'assemblent les premières voiles noires. Yojimbo est parti depuis longtemps. Dans son livre de comptes, sous votre nom, figure la somme, et à côté, une brève remarque : trop cher."
+        ],
+        "title": "Trop cher payé",
+        "reason": "Yojimbo a rendu la monnaie, et Kageyama vous a gardé en scène jusqu'au bout"
+      },
+      "zh": {
+        "background": [
+          "观众还坐在席上，只是手脚都被捆着。一场招待外国贵宾的能乐正演到一半，一伙忍者和浪人就占领了黄金阁，连奉行本人也成了人质。只要死了一位客人，在这里通商的国家就会有一半不再派商船，改派军舰。赤诚组不敢强攻，于是把你从水道里送了进来。",
+          "天守顶上，一心想把外国人统统赶下海的酱油富商景山坐在钱箱旁边。他笑眯眯的，一来早就等着你，二来他笑得起。从侧幕后走出来的，是他花钱买下的男人：保镖，按刀收费的剑客，身后跟着负责收钱的狗大五郎。刀还插在鞘里。还没有人付过请它出鞘的钱。"
+        ],
+        "defeat": [
+          "金币像冰雹一样砸在台板上，每撒一把，刀就快上一分。第三把，你见了血；第五把，你跪了下去；景山涨红了脸，干脆把整只钱箱倒了个底朝天。保镖开始数钱，数得极其认真。数完，他多年来头一回拔出了斩魔刀。有什么东西只闪了一眨眼的工夫，穿过了你，穿过了舞台，也穿过了背景板上画的那棵松树。",
+          "一片寂静。他用草鞋尖把你翻过来，琢磨片刻，认定对方给多了。按他自己的规矩，他是个老实人。他把多出来的钱找还给景山。“这个价钱，我还以为能碰上个对手。大五郎，收账。”那条狗叼住你的后领，翘着尾巴一路小跑穿过廊桥，经过被绑着的人质，把你放进那堆金币里。它叼回来的东西，一向都放在那里。",
+          "可景山花了钱，就得把本钱看回来。他叫人在你脸上系了个老翁面具，让两个检场人拎着你的袖子。整整一个晚上，各国使节只能看着你踉踉跄跄地演那个外国恶鬼，被斩杀，爬起来，再被斩杀。不肯鼓掌的，都被带了出去。",
+          "演到第三场，已经没有谁能替谁道歉了。向世界敞开的港口拉起了铁链，外海上，第一批黑帆正在集结。那时候保镖早就走了。他的账本上，你的名字底下记着金额，旁边有一行小小的批注：不值。"
+        ],
+        "title": "不值这个价",
+        "reason": "保镖为你找了零钱，景山逼你在能乐台上演到散场"
+      }
+    }
+  },
+  {
+    "battles": [2147549241],
+    "note": "Kugane Castle - Zuiko-maru in the Keisen Garden. The sheet says nothing about what it is; kept general.",
+    "text": {
+      "en": {
+        "background": [
+          "The aqueduct brings you up, dripping, inside the outer walls of Kugane Castle. Somewhere above, a merchant with a grudge against the whole outside world is holding foreign envoys and the bugyo of Kugane at swordpoint. The Sekiseigumi have given you until the hostages are missed at home, which is not long.",
+          "The road to the keep leads through the Keisen Garden, where guests of the nation are received. There is a famous pond, raked gravel, and a little bridge on which ambassadors like to be painted. Tonight the rebels have posted Zuiko-maru there, huge and wordless, in front of the manor doors. Grinning shinobi line the galleries to watch. Around the pond sit small figures who do not join in the laughter. They are holding bombs in their laps, quite calmly, like guests at a tea ceremony waiting to be served."
+        ],
+        "defeat": [
+          "You keep your eyes on the big one, and that is the mistake. Something small trots up behind you with a lit fuse, bows, and blows itself to pieces. Then Zuiko-maru is on you. It hits you through the stone lanterns, one after another, down the entire row, and when it runs out of lanterns it walks you back and starts again from the other end.",
+          "The shinobi in the galleries have begun calling out the scores as if this were a wrestling bout. “Over the bridge! Over the bridge!” It obliges them. You go over the bridge, and under the bridge, and once through it. When you no longer get up, it stands there for a moment with its great head tilted, then grips you by the ankle and goes on alone, like a child that will not be called in for supper.",
+          "At last you are left face down in the pond, where the golden carp come to nibble at your sleeves. The rebels hang your gear along the wisteria arbor and drink beneath it. Somebody remembers that this is where dignitaries are painted. A ninja with some talent sits down with brush and ink, and makes two dozen copies.",
+          "By morning they are pasted up all over the harbor: a foreign champion, floating, with fish. The consulates burn their papers and crowd the piers. The Sekiseigumi, who vouched for you, are ordered to lay down their haori, and up in the keep Kageyama raises his price. The carp, gardeners say, have never looked so well."
+        ],
+        "title": "Feeding the Carp",
+        "reason": "Zuiko-maru broke a garden with you and left you floating in the pond"
+      },
+      "ja": {
+        "background": [
+          "水路をたどり、ずぶ濡れで這い上がると、そこはもうクガネ城の外郭の内側だった。この上のどこかで、異国そのものを恨む商人が、諸国の使節とクガネ奉行に刃を突きつけている。赤誠組から与えられた猶予は、使節の帰りが遅いと国元が騒ぎだすまで。長くはない。",
+          "天守への道は、国の賓客を迎える渓泉園を抜けていく。名高い池、掃き清められた砂利、使節たちが好んで絵姿を描かせる小さな橋。今宵、不逞の輩はそこへズイコウ丸を据えた。御殿の戸口を塞ぐ巨体は、ひと言も発しない。回廊には忍びたちが並び、にやにやと見物を決め込んでいる。池のまわりに座る小さな人影だけは笑わない。茶が点つのを待つ客のように行儀よく、膝の上に爆弾を抱えていた。"
+        ],
+        "defeat": [
+          "大きいほうばかり見ていた。それが間違いだった。小さな何かが導火線に火をつけて背後へ駆け寄り、お辞儀をひとつして、木っ端微塵に弾けた。そこへズイコウ丸が来る。あなたの体で石灯籠を一つ、また一つと薙ぎ倒し、列の端まで行き着くと、あなたを提げて引き返し、今度は反対側から始めた。",
+          "回廊の忍びたちは、いつしか相撲見物のように声を掛けている。「橋だ、橋を越えさせろ！」望みは叶えられた。あなたは橋の上を越え、橋の下をくぐり、一度は橋を突き抜けた。起き上がらなくなると、巨体は首を傾げてしばらく立っていた。それから足首を掴み、独りで続きを始めた。夕飯に呼ばれても帰らない子供のように。",
+          "最後は、池にうつ伏せで浮かんでいた。金色の鯉が寄ってきて袖をついばむ。忍びたちはあなたの装備を藤棚に吊るし、その下で酒盛りを始めた。そういえば、ここは賓客が絵姿を残す場所だったと誰かが思い出す。絵心のある一人が筆を執り、二十枚ほど描き上げた。",
+          "朝には、港じゅうに貼り出されていた。異国の英雄、浮かぶ、鯉を添えて。領事館は書類を焼き、桟橋には人が押し寄せる。あなたの腕を請け合った赤誠組は羽織を脱ぐよう命じられ、天守ではカゲヤマが要求を吊り上げた。庭師によれば、鯉はかつてないほど色艶がよいという。"
+        ],
+        "title": "鯉の餌",
+        "reason": "ズイコウ丸に庭じゅうの灯籠へ叩きつけられ、池に浮かべられた"
+      },
+      "de": {
+        "background": [
+          "Der Wasserkanal entlässt dich tropfnass hinter den äußeren Mauern von Schloss Kugane. Irgendwo über dir hält ein Kaufmann, der die ganze Außenwelt hasst, fremde Gesandte und den Bugyo von Kugane mit gezogenem Schwert fest. Die Sekiseigumi haben dir Zeit gegeben, bis man die Geiseln in ihrer Heimat vermisst, und das dauert nicht lange.",
+          "Der Weg zum Hauptturm führt durch den Keisen-Garten, in dem das Land seine Gäste empfängt. Es gibt dort einen berühmten Teich, geharkten Kies und eine kleine Brücke, auf der sich Botschafter gern malen lassen. Heute Nacht haben die Aufrührer Zuiko-Maru davorgestellt, riesig und stumm, direkt vor das Tor des Anwesens. In den Galerien drängen sich grinsende Shinobi, um zuzusehen. Rund um den Teich sitzen kleine Gestalten, die nicht mitlachen. Sie halten Bomben auf dem Schoß, ganz ruhig, wie Gäste einer Teezeremonie, die darauf warten, dass man ihnen einschenkt."
+        ],
+        "defeat": [
+          "Du behältst den Großen im Auge, und genau das ist der Fehler. Etwas Kleines trippelt mit brennender Lunte hinter dich, verbeugt sich und sprengt sich in Stücke. Dann ist Zuiko-Maru über dir. Er schlägt dich durch die Steinlaternen, eine nach der anderen, die ganze Reihe hinunter, und als ihm die Laternen ausgehen, trägt er dich zurück und fängt am anderen Ende von vorn an.",
+          "Die Shinobi in den Galerien feuern ihn inzwischen an wie bei einem Ringkampf. „Über die Brücke! Über die Brücke!“ Er tut ihnen den Gefallen. Du fliegst über die Brücke, unter der Brücke durch und einmal mitten hindurch. Als du nicht mehr aufstehst, bleibt er einen Moment mit schiefem Kopf stehen, packt dich dann am Knöchel und macht allein weiter wie ein Kind, das nicht zum Abendessen hereinkommen will.",
+          "Schließlich treibst du mit dem Gesicht nach unten im Teich, und die goldenen Karpfen kommen und knabbern an deinen Ärmeln. Die Aufrührer hängen deine Ausrüstung an die Glyzinienlaube und trinken darunter. Jemandem fällt ein, dass man sich hier doch malen lässt. Ein Ninja mit etwas Talent setzt sich mit Pinsel und Tusche hin und fertigt zwei Dutzend Blätter an.",
+          "Am Morgen kleben sie überall am Hafen: Fremde Streitmacht, treibend, mit Fischen. Die Konsulate verbrennen ihre Papiere, auf den Stegen staut sich die Menge. Die Sekiseigumi, die sich für dich verbürgt haben, müssen ihre Haori ablegen, und oben im Turm erhöht Kageyama den Preis. Die Karpfen, sagen die Gärtner, hätten noch nie so prächtig ausgesehen."
+        ],
+        "title": "Karpfenfutter",
+        "reason": "Zuiko-Maru zerlegte mit dir den Garten und ließ dich im Teich treiben"
+      },
+      "fr": {
+        "background": [
+          "L'aqueduc vous recrache dans une flaque, à l'intérieur de l'enceinte du château de Kugane. Quelque part là-haut, un marchand qui en veut au monde entier tient sous la menace des sabres des envoyés étrangers et le bugyo de Kugane. Le Sekiseigumi vous laisse jusqu'à ce que l'on s'inquiète des otages dans leur pays, c'est-à-dire peu de temps.",
+          "Le chemin du donjon traverse le Keisen-en, le jardin où la nation reçoit ses hôtes. On y trouve un étang renommé, du gravier ratissé et un petit pont sur lequel les ambassadeurs aiment se faire peindre. Ce soir, les rebelles y ont posté Zuiko Maru, énorme et muet, devant les portes du pavillon. Des shinobis ricanants garnissent les galeries pour assister au spectacle. Autour de l'étang sont assises de petites silhouettes qui ne rient pas. Elles tiennent des bombes sur leurs genoux, bien sagement, comme des invités qui attendent qu'on leur serve le thé."
+        ],
+        "defeat": [
+          "Vous ne quittez pas le géant des yeux, et c'est là l'erreur. Une petite chose trottine derrière vous, la mèche allumée, s'incline et se fait voler en éclats. Alors Zuiko Maru est sur vous. Il vous projette à travers les lanternes de pierre, l'une après l'autre, d'un bout à l'autre de la rangée, et quand il n'y a plus de lanternes, il vous rapporte au début et reprend dans l'autre sens.",
+          "Dans les galeries, les shinobis l'encouragent comme à la lutte. « Par-dessus le pont ! Par-dessus le pont ! » Il leur fait ce plaisir. Vous passez par-dessus le pont, par-dessous le pont, et une fois au travers. Quand vous ne vous relevez plus, il reste un moment la tête penchée, puis vous attrape par la cheville et continue seul, comme un enfant qui refuse de rentrer dîner.",
+          "Pour finir, vous flottez sur le ventre dans l'étang, où les carpes dorées viennent mordiller vos manches. Les rebelles suspendent votre équipement à la tonnelle de glycines et boivent dessous. Quelqu'un se souvient que c'est ici qu'on fait le portrait des dignitaires. Un ninja qui a un joli coup de pinceau s'installe et en tire deux douzaines d'exemplaires.",
+          "Au matin, ils sont placardés dans tout le port : gloire étrangère, flottante, avec poissons. Les consulats brûlent leurs papiers, la foule envahit les quais. Le Sekiseigumi, qui s'était porté garant de vous, reçoit l'ordre de rendre ses haoris, et dans le donjon Kageyama relève ses exigences. Quant aux carpes, disent les jardiniers, elles n'ont jamais eu si belle mine."
+        ],
+        "title": "De quoi nourrir les carpes",
+        "reason": "Zuiko Maru a saccagé le jardin avec vous, puis vous a laissé dans l'étang"
+      },
+      "zh": {
+        "background": [
+          "你顺着水道爬上来，浑身湿透，人已经到了黄金阁外墙之内。在上面的某个地方，一个把整个外国都恨上了的商人，正拿刀逼着各国使节和黄金港奉行。赤诚组给你的期限，是到人质的祖国察觉不对劲为止，那可没有多久。",
+          "通往天守的路要穿过溪泉园，这个国家迎接贵宾的地方。园里有一汪出名的池塘，耙得平平整整的砂石，还有一座小桥，使节们最爱站在桥上让人画像。今晚，叛乱者把瑞光丸安置在这里，它身躯庞大，一声不吭，堵在御殿门前。忍者们挤在回廊上，咧着嘴准备看热闹。池塘四周坐着一些矮小的身影，只有他们没有笑。他们安安静静地把炸弹抱在膝头，像一群等着上茶的客人。"
+        ],
+        "defeat": [
+          "你只顾盯着那个大家伙，错就错在这里。一个小东西点着引线，颠颠地跑到你背后，鞠了一躬，把自己炸得粉碎。紧接着瑞光丸就到了。它拿你去撞石灯笼，一座接一座，从这头撞到那头。灯笼撞完了，它把你拎回来，又从另一头重新开始。",
+          "回廊上的忍者们看得兴起，像看相扑似的喊起来：“过桥！过桥！”它有求必应。你从桥上飞过去，从桥下滚过去，还有一次是直接从桥中间穿过去的。等你再也爬不起来，它歪着大脑袋站了一会儿，然后抓起你的脚踝，自顾自接着玩，像个喊吃饭也不肯回家的孩子。",
+          "最后你脸朝下漂在池塘里，金色的鲤鱼游过来啄你的袖口。叛乱者把你的装备挂在紫藤架上，坐在底下喝酒。有人想起来，这里可是给贵宾画像的地方。一个会画两笔的忍者铺开纸墨，一口气画了二十多张。",
+          "到了早上，画像贴满了整个港口：异国勇士，漂浮图，配鲤鱼。各国领事馆忙着烧文件，码头上人挤人。替你打过包票的赤诚组奉命脱下羽织，天守里的景山则抬高了要价。听园丁说，池里的鲤鱼从没长得这么精神过。"
+        ],
+        "title": "给鲤鱼加餐",
+        "reason": "瑞光丸拿你撞遍了满园石灯笼，再把你丢进池塘漂着"
+      }
+    }
+  },
+  {
+    "battles": [2147614777],
+    "note": "Kugane Castle - Dojun-maru, an automaton of a master doll-maker, tampered with by the rebels, in the Budokan",
+    "text": {
+      "en": {
+        "background": [
+          "Past the garden, inside the main keep, lies the Budokan, the hall where Hingashi shows its visitors what a Hingan warrior is. The straw mats are freshly laid. The racks of practice blades are in perfect order. The hostages are one floor up, and you can hear that someone is weeping there, and someone else is telling them to stop.",
+          "The warrior on duty never eats and never sleeps. Dojun-maru was carved and strung by a master doll-maker of Bukyo, and dressed in lacquered plate by the best armorer in the country, to guard this castle for a hundred years. One of the conspirators has been at the workings under its breastplate. Now it obeys Kageyama's men and knows its former masters only as targets. As you step onto the mats it bows, exactly as deep as etiquette demands. Behind it, out of the dark, its doubles bow too."
+        ],
+        "defeat": [
+          "The mats themselves rise up against you. Whole rows snap upright and slam together with you in between, and wherever you roll clear, another Dojun-maru is already waiting in the correct stance. No anger, no effort, no breath. You shout at it, and it corrects its grip. The last blow lands on the precise spot where a manual would have put it, and the doll steps back and bows.",
+          "It was built to give lessons, however, and the lesson is not finished. The doubles lift you, set your feet apart, push your chin up, and let go. You fall. They lift you again. Feet, chin, fall. The rebels lean in at the doors, first silent, then weeping with laughter. One of them hangs a novice's white sash around your waist, for effort. “Look at it, look! Forty times! It still thinks there's hope!”",
+          "Toward dawn the machinery arrives at some conclusion of its own. It removes your armor piece by piece, folds your cloak into a perfect square, stacks everything by size, and kneels you in the corner where failed pupils are put, with your forehead against the wall. There you stay. The men who lead the bugyo to his execution walk past behind you and tell one another to keep their voices down. Someone is being punished.",
+          "The envoys die that same day, and the war they were meant to prevent needs no long explanation. When the fleets of the west at last break into the castle, they find rooms full of ash, and in one of them a doll with a singed topknot, still patiently trying to teach a suit of empty clothes to stand."
+        ],
+        "title": "Failed the First Lesson",
+        "reason": "Dojun-maru drilled you all night, then stood you in the corner"
+      },
+      "ja": {
+        "background": [
+          "庭を抜け、本丸の奥に進むと、天守武道館がある。ひんがしの武士とは何たるかを、異国の客に見せるための広間だ。畳は替えたばかりで、稽古刀は寸分の狂いもなく架けてある。人質はこの一つ上の階にいる。誰かのすすり泣きと、それを黙らせる誰かの声が、ここまで聞こえた。",
+          "当直の武士は、食べもせず、眠りもしない。ドウジュン丸は、武京の名人形師が彫って糸を通し、国一番の具足師が漆塗りの鎧を着せた、この城を百年守るためのからくりである。謀反人の一人が、その胸当ての下の仕掛けに手を入れた。いまやカゲヤマの手下に従い、かつての主は的としか見ていない。あなたが畳を踏むと、作法どおりの深さできっちりと一礼した。その後ろの暗がりで、分身たちも一礼した。"
+        ],
+        "defeat": [
+          "敵は畳だった。一列がまるごと跳ね起き、あなたを挟んで打ち合わさる。転がり出た先には、必ず別のドウジュン丸が正しい構えで待っていた。怒りもなく、力みもなく、息づかいもない。怒鳴りつけると、人形は握りを直した。最後の一撃は、教本ならここに図を入れるという一点に決まり、人形は一歩下がって礼をした。",
+          "ところが、これは稽古をつけるために作られた人形であり、稽古はまだ終わっていなかった。分身たちがあなたを起こし、足を開かせ、顎を上げ、手を離す。倒れる。また起こす。足、顎、倒れる。戸口に集まった反徒たちは、初めこそ黙っていたが、やがて涙を流して笑いだした。一人が、努力賞だと言って見習いの白帯をあなたの腰に巻いた。「見ろ、四十回目だぞ！まだ見込みがあると思ってやがる！」",
+          "明け方近く、からくりは自分なりの結論に達したらしい。鎧を一つずつ外し、外套を真四角に畳み、大きさの順に積み上げると、できの悪い弟子を座らせる隅にあなたを正座させ、額を壁につけた。あなたはそのまま置かれた。奉行を刑場へ引いていく男たちが、後ろを通りながら声をひそめ合う。誰か叱られているぞ、と。",
+          "使節たちはその日のうちに死に、防ぐはずだった戦には、長い口上も要らなかった。やがて西の艦隊が城へなだれ込んだとき、焼け跡の一室には、髷の焦げた人形が一体残っていた。抜け殻の衣を相手に、いまだ辛抱強く、立ち方を教えていた。"
+        ],
+        "title": "初日で落第",
+        "reason": "ドウジュン丸に夜通し稽古をつけられ、部屋の隅に座らされた"
+      },
+      "de": {
+        "background": [
+          "Hinter dem Garten, im Inneren des Hauptturms, liegt der Budokan, die Halle, in der Hingashi seinen Besuchern zeigt, was ein hingischer Krieger ist. Die Strohmatten sind frisch ausgelegt, die Übungsklingen hängen in vollkommener Ordnung. Die Geiseln sind ein Stockwerk höher. Man hört, dass dort jemand weint und ein anderer befiehlt, damit aufzuhören.",
+          "Der Krieger, der hier Dienst tut, isst nie und schläft nie. Ein Meister der Puppenmacherkunst aus Bukyo hat Dojun-Maru geschnitzt und bespannt, der beste Plattner des Landes hat ihn in Lackpanzer gekleidet, damit er dieses Schloss hundert Jahre lang bewacht. Einer der Verschwörer hat sich an dem Werk unter seinem Brustpanzer zu schaffen gemacht. Nun gehorcht er Kageyamas Leuten und kennt seine einstigen Herren nur noch als Ziele. Als du die Matten betrittst, verbeugt er sich, genau so tief, wie es die Etikette verlangt. Hinter ihm im Dunkeln verbeugen sich auch seine Doppelgänger."
+        ],
+        "defeat": [
+          "Die Matten selbst erheben sich gegen dich. Ganze Reihen schnellen hoch und klappen über dir zusammen, und wo immer du dich herausrollst, wartet schon ein weiterer Dojun-Maru in korrekter Haltung. Kein Zorn, keine Mühe, kein Atem. Du schreist ihn an, und er verbessert seinen Griff. Der letzte Schlag sitzt genau dort, wo ihn ein Lehrbuch einzeichnen würde, und die Puppe tritt zurück und verbeugt sich.",
+          "Gebaut wurde sie allerdings zum Unterrichten, und die Stunde ist noch nicht um. Die Doppelgänger heben dich auf, stellen dir die Füße auseinander, drücken dein Kinn hoch und lassen los. Du fällst. Sie heben dich wieder auf. Füße, Kinn, Fall. Die Aufrührer lehnen in den Türen, erst schweigend, dann mit Lachtränen in den Augen. Einer bindet dir den weißen Gürtel der Anfänger um, für die Mühe. „Seht nur, seht! Vierzigmal schon! Es glaubt immer noch, da wäre was zu machen!“",
+          "Gegen Morgen gelangt das Räderwerk zu einem eigenen Schluss. Es nimmt dir die Rüstung ab, Stück für Stück, faltet deinen Umhang zu einem makellosen Quadrat, stapelt alles der Größe nach und setzt dich auf den Knien in die Ecke, in die man Versager setzt, die Stirn an der Wand. Dort bleibst du. Die Männer, die den Bugyo zur Hinrichtung führen, gehen hinter dir vorbei und mahnen einander zur Ruhe. Da wird gerade jemand bestraft.",
+          "Die Gesandten sterben noch am selben Tag, und der Krieg, den sie verhindern sollten, braucht keine lange Erklärung. Als die Flotten des Westens endlich in das Schloss einbrechen, finden sie Zimmer voller Asche und in einem davon eine Puppe mit angesengtem Haarknoten, die noch immer geduldig versucht, leeren Kleidern das Stehen beizubringen."
+        ],
+        "title": "Durchgefallen",
+        "reason": "Dojun-Maru drillte dich die ganze Nacht und stellte dich dann in die Ecke"
+      },
+      "fr": {
+        "background": [
+          "Passé le jardin, au cœur du donjon, s'ouvre le Budokan, la salle où Hingashi montre à ses visiteurs ce qu'est un guerrier hingois. Les nattes sont neuves, les lames d'exercice alignées à la perfection. Les otages sont à l'étage au-dessus. On entend quelqu'un y pleurer, et quelqu'un d'autre ordonner que cela cesse.",
+          "Le guerrier de service ne mange ni ne dort jamais. Dôjun Maru fut sculpté et articulé par un maître faiseur de poupées de Bukyo, puis vêtu de plates laquées par le meilleur armurier du pays, pour garder ce château pendant cent ans. Un des conjurés a tripoté le mécanisme caché sous son plastron. Il obéit désormais aux hommes de Kageyama, et ses anciens maîtres ne sont plus pour lui que des cibles. Quand vous posez le pied sur les nattes, il s'incline, exactement aussi bas que l'exige l'étiquette. Derrière lui, dans l'ombre, ses doubles s'inclinent aussi."
+        ],
+        "defeat": [
+          "Ce sont les nattes elles-mêmes qui se dressent contre vous. Des rangées entières se relèvent d'un coup et claquent l'une contre l'autre avec vous au milieu, et partout où vous roulez pour leur échapper, un autre Dôjun Maru attend déjà, dans la posture correcte. Ni colère, ni effort, ni souffle. Vous hurlez contre lui, il rectifie sa prise. Le dernier coup tombe au point précis où un manuel l'aurait dessiné, et la poupée recule d'un pas et salue.",
+          "Seulement, on l'a construite pour enseigner, et la leçon n'est pas finie. Les doubles vous relèvent, vous écartent les pieds, vous remontent le menton, puis vous lâchent. Vous tombez. Ils vous relèvent. Pieds, menton, chute. Les rebelles s'accoudent aux portes, d'abord en silence, puis en pleurant de rire. L'un d'eux vous noue autour de la taille la ceinture blanche des débutants, pour l'effort. « Regardez ça ! Quarante fois ! Il croit encore qu'on peut en tirer quelque chose ! »",
+          "Vers l'aube, la mécanique parvient à sa propre conclusion. Elle vous retire votre armure pièce par pièce, plie votre cape en un carré parfait, empile le tout par taille, et vous met à genoux dans le coin des mauvais élèves, le front contre le mur. Vous y restez. Les hommes qui mènent le bugyo à l'échafaud passent derrière vous en se recommandant de parler bas. Quelqu'un est puni.",
+          "Les envoyés meurent le jour même, et la guerre qu'ils devaient empêcher se passe de longs discours. Quand les flottes de l'Occident forcent enfin le château, elles trouvent des pièces pleines de cendres et, dans l'une d'elles, une poupée au chignon roussi qui s'obstine patiemment à apprendre à des vêtements vides comment se tenir debout."
+        ],
+        "title": "Zéro au premier cours",
+        "reason": "Dôjun Maru vous a fait répéter toute la nuit, puis vous a mis au coin"
+      },
+      "zh": {
+        "background": [
+          "穿过庭园，进入本丸，就是天守武道馆，东方之国向外国客人展示何为武士的地方。草席是新铺的，练习用的刀在架上摆得一丝不乱。人质就关在楼上一层，听得见有人在哭，也听得见有人喝令不许哭。",
+          "在此当值的武士从不吃饭，也从不睡觉。道顺丸由武京的人偶名匠雕刻穿线，又由国中第一的甲胄师为它披上漆甲，本该守护这座城一百年。一名叛党在它胸甲底下的机关上动了手脚，如今它只听景山手下的话，昔日的主人在它眼里不过是靶子。你刚踏上草席，它便鞠了一躬，深浅正好合乎礼数。它身后的黑暗里，一个个分身也跟着鞠了一躬。"
+        ],
+        "defeat": [
+          "跟你作对的是草席。一整排草席猛地弹起来，把你夹在中间拍拢。无论你滚到哪边，总有另一个道顺丸摆好了标准的架势等着。没有怒气，不费力气，连呼吸声都没有。你冲它大吼，它就调整一下握刀的手势。最后一击正好落在教科书会画图标注的那一点上，人偶后退一步，行礼。",
+          "只不过，它造出来是为了教人的，而这堂课还没上完。分身们把你扶起来，摆开双脚，托起下巴，然后松手。你倒下。再扶起来。脚，下巴，倒下。叛党们挤在门口，起初还不吭声，后来笑得眼泪直流。有人在你腰间系了一条初学者的白带，算是鼓励奖。“快看，都四十回了！它居然还觉得有救！”",
+          "天快亮时，那套机关似乎得出了自己的结论。它一件一件卸下你的铠甲，把你的披风叠成方方正正的一块，按大小码好，然后让你跪到专给不成器的弟子准备的墙角，额头抵着墙。你就这么待在那里。押着奉行去刑场的人从你背后经过，互相提醒小点声：有人正在罚跪呢。",
+          "使节们当天就死了，而他们本该阻止的那场战争，连宣战的理由都不必多写。等到西方的舰队终于攻进城来，满屋尽是灰烬，其中一间里还留着一个发髻烧焦的人偶，正耐心地教一身空荡荡的衣服怎么站好。"
+        ],
+        "title": "第一课就不及格",
+        "reason": "道顺丸操练了你一整夜，最后罚你面壁跪在墙角"
+      }
+    }
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147513706],
+    "note": "The Royal City of Rabanastre - Argath Thadalfus in the temple ruins of Lesalia. He rose from the possessed body of the playwright Jenomis (hinted only).",
+    "text": {
+      "en": {
+        "background": [
+          "Under the ruins of Rabanastre lies the waterway, and under the waterway lies something no map admits to: a buried city with its avenues and gardens intact, waiting in the dark. Young Ramza can hardly speak. This is Lesalia, capital of the Ivalice his father has staked his name on. The playwright Jenomis vanished while digging for it, and his trail ends at the steps of a temple.",
+          "The man who waits inside has been dead since the days of the legend. In the Zodiac Brave Story, Argath Thadalfus was a minor noble who lost everything but his contempt, and the contempt has kept well. He has two faces now, a god's and a demon's, and a sacred stone burns in his chest. He hears the name Beoulve in the boy's blood and smiles with the crueler of the two. Then his eyes move on to you, and he asks from which house you come."
+        ],
+        "defeat": [
+          "You have no house to name, so he puts you in your place. He commands, and you must obey the right face at the right moment. When you obey the wrong one, his sword goes through your guard as though you had been told to hold still. “It has learned to walk upright,” he remarks to the shades around him. “And someone thought to give it armor. That was cruel.”",
+          "He knows where cattle belong. The shades knot a rope about your neck and tow you down the temple steps on your face, into the sunken garden, where there are still troughs. They hang a bell on you. Your gear he has distributed among the dead of Lesalia in strict order of birth, and quarrels over precedence keep them busy for an hour. Your boots go to a ghost without feet.",
+          "He sends for the boy to watch. “Look well, Beoulve. Your kind always took in strays. This is where it leads.” Ramza, sixteen years old, stands at the rim of the pen with a torch, and every time the bell gives a tinkle because some shade has kicked you, he flinches and hopes, and every time there was no reason to.",
+          "The Prima Vista waits above the desert for two days, then for one more. Alma stands at the rail until they take her below. No one who went down comes up. But on the third evening someone does walk out of Rabanastre in the clothes of Jenomis the playwright, with Jenomis's voice and excellent manners, and asks to be announced to the Emperor. He has, he says, some thoughts about who ought to rule."
+        ],
+        "title": "Back to the Pen",
+        "reason": "Argath hung a bell on you and led you to the trough"
+      },
+      "ja": {
+        "background": [
+          "廃墟となったラバナスタの下には水路があり、水路のさらに下には、どの地図も認めないものがある。大路も庭園もそのままに、闇の中で待っていた都だ。若いラムザは声も出ない。ここが王都ルザリア、父が名誉のすべてを賭けたイヴァリースの都。劇作家ジェノミスはこれを掘り当てようとして姿を消し、足取りは神殿の石段で途切れていた。",
+          "中で待つ男は、伝説の時代にとうに死んでいる。ゾディアックブレイブの物語に登場する、落ちぶれた貴族アルガス。すべてを失い、侮蔑だけを手放さず、その侮蔑は少しも傷んでいなかった。いまや神の顔と悪魔の顔を持ち、胸には聖石が燃えている。少年の血にベオルブの名を聞きつけ、二つのうち酷薄なほうの顔で笑った。それから視線をあなたに移し、どこの家の者かと尋ねた。"
+        ],
+        "defeat": [
+          "名乗る家名のないあなたに、彼は身の程を教えた。冷血剣は命じる。従うべき顔に、従うべき時に従わねばならない。取り違えたとき、剣は、じっとしていろと言いつけてあったかのように構えをすり抜けた。「二本足で歩くことを覚えたか」と、彼はまわりの影たちに言う。「誰だ、鎧まで着せたのは。酷なことをする」",
+          "家畜の居場所なら心得ている。影たちは首に縄をかけ、うつ伏せのまま石段を引きずり下ろした。沈んだ庭には、飼い葉桶がまだ残っている。首には鈴が下げられた。装備は、ルザリアの亡者たちへ家格の順に厳しく下げ渡され、席次を巡る口論が一刻ばかり続いた。靴は、足のない亡霊のものになった。",
+          "見物には少年が呼ばれた。「よく見ておけ、ベオルブ。貴様の一門は昔から野良を拾いたがる。その末路がこれだ」。十六歳のラムザは、松明を手に囲いの縁に立っている。影に蹴られて鈴がちりんと鳴るたびに、はっと顔を上げ、望みをかける。そのたびに、何でもなかった。",
+          "プリマビスタは砂漠の空で二日待ち、さらに一日待った。アルマは、船内へ連れ戻されるまで手すりを離れなかった。降りた者は誰も戻らない。ただ三日目の夕暮れ、劇作家ジェノミスの服を着た誰かが、ジェノミスの声と申し分のない作法を携えてラバナスタから歩み出てきた。皇帝陛下にお取り次ぎ願いたい、と言う。統べるべき者は誰かについて、いささか考えがあるのだ、と。"
+        ],
+        "title": "鈴をつけられた家畜",
+        "reason": "アルガスに首へ鈴を下げられ、飼い葉桶の前に引き据えられた"
+      },
+      "de": {
+        "background": [
+          "Unter den Ruinen von Rabanastre liegt die Kanalisation, und unter der Kanalisation liegt etwas, das keine Karte zugibt: eine verschüttete Stadt mit unversehrten Alleen und Gärten, die im Dunkeln gewartet hat. Der junge Ramza bringt kaum ein Wort heraus. Das ist Lesalia, die Hauptstadt jenes Ivalice, auf das sein Vater seinen Namen verwettet hat. Beim Graben danach ist der Dramatiker Jenomis verschwunden, und seine Spur endet an den Stufen eines Tempels.",
+          "Der Mann, der darin wartet, ist seit den Tagen der Legende tot. In der Geschichte der Zodiak-Streiter war Argath Thadalfus ein kleiner Adliger, der alles verlor außer seiner Verachtung, und die hat sich gut gehalten. Er hat jetzt zwei Gesichter, das eines Gottes und das eines Dämons, und in seiner Brust brennt ein heiliger Stein. Er hört den Namen Beoulve im Blut des Jungen und lächelt mit dem grausameren der beiden. Dann wandert sein Blick zu dir, und er fragt, aus welchem Hause du stammst."
+        ],
+        "defeat": [
+          "Du kannst kein Haus nennen, also weist er dir deinen Platz zu. Er befiehlt, und du musst dem richtigen Gesicht im richtigen Moment gehorchen. Als du dem falschen gehorchst, gleitet sein Schwert durch deine Deckung, als hätte man dir gesagt, du sollst stillhalten. „Es hat gelernt, aufrecht zu gehen“, sagt er zu den Schatten ringsum. „Und jemand hat ihm eine Rüstung angezogen. Wie grausam.“",
+          "Er weiß, wohin Vieh gehört. Die Schatten knoten dir einen Strick um den Hals und schleifen dich auf dem Gesicht die Tempelstufen hinunter in den versunkenen Garten, wo noch Tröge stehen. Man hängt dir ein Glöckchen um. Deine Ausrüstung lässt er unter den Toten Lesalias verteilen, streng nach Rang der Geburt, und der Streit um den Vortritt beschäftigt sie eine Stunde lang. Deine Stiefel gehen an ein Gespenst ohne Füße.",
+          "Zum Zusehen lässt er den Jungen holen. „Sieh genau hin, Beoulve. Deinesgleichen hat schon immer Streuner aufgelesen. Dahin führt das.“ Ramza, sechzehn Jahre alt, steht mit einer Fackel am Rand des Pferchs, und jedes Mal, wenn das Glöckchen klingelt, weil ein Schatten nach dir getreten hat, fährt er zusammen und hofft, und jedes Mal gab es keinen Grund dazu.",
+          "Die Prima Vista wartet zwei Tage über der Wüste und dann noch einen. Alma steht an der Reling, bis man sie unter Deck bringt. Von denen, die hinabstiegen, kommt niemand wieder. Doch am dritten Abend tritt jemand aus Rabanastre, der die Kleider des Dramatikers Jenomis trägt, mit Jenomis' Stimme und vollendeten Manieren, und wünscht dem Kaiser gemeldet zu werden. Er habe, sagt er, ein paar Gedanken dazu, wer herrschen sollte."
+        ],
+        "title": "Zurück in den Pferch",
+        "reason": "Argath hängte dir ein Glöckchen um und führte dich an den Trog"
+      },
+      "fr": {
+        "background": [
+          "Sous les ruines de Rabanastre, il y a les égouts, et sous les égouts, une chose qu'aucune carte n'avoue : une cité ensevelie, ses avenues et ses jardins intacts, qui attendait dans le noir. Le jeune Ramza en perd presque la voix. C'est Lesalia, la capitale de cette Ivalice sur laquelle son père a misé son nom. Le dramaturge Jenomis a disparu en fouillant pour la trouver, et sa trace s'arrête aux marches d'un temple.",
+          "L'homme qui attend à l'intérieur est mort depuis les temps de la légende. Dans l'histoire des héros du Zodiaque, Argath Thadalfus était un petit noble qui avait tout perdu, sauf son mépris, et ce mépris s'est bien conservé. Il a désormais deux visages, celui d'un dieu et celui d'un démon, et une pierre sacrée brûle dans sa poitrine. Il entend le nom de Beoulve dans le sang du garçon et sourit, avec le plus cruel des deux. Puis ses yeux glissent vers vous, et il demande de quelle maison vous sortez."
+        ],
+        "defeat": [
+          "Vous n'avez pas de maison à citer, alors il vous remet à votre place. Il ordonne, et il faut obéir au bon visage, au bon moment. Vous obéissez au mauvais, et son épée traverse votre garde comme si l'on vous avait dit de ne pas bouger. « Ça a appris à marcher debout, dit-il aux ombres qui l'entourent. Et quelqu'un lui a mis une armure. Quelle cruauté. »",
+          "Il sait où l'on met le bétail. Les ombres vous passent une corde au cou et vous traînent, la face contre les marches, jusqu'au jardin en contrebas, où subsistent des auges. On vous attache une clochette. Votre équipement est réparti entre les morts de Lesalia, dans l'ordre strict de la naissance, et les querelles de préséance les occupent une bonne heure. Vos bottes échoient à un fantôme qui n'a pas de pieds.",
+          "Il fait venir le garçon pour qu'il regarde. « Observe bien, Beoulve. Les tiens ont toujours recueilli les bêtes errantes. Voilà où cela mène. » Ramza, seize ans, se tient au bord de l'enclos, une torche à la main. Chaque fois que la clochette tinte parce qu'une ombre vous a donné un coup de pied, il sursaute et il espère, et chaque fois c'est pour rien.",
+          "Le Prima Vista attend deux jours au-dessus du désert, puis un de plus. Alma reste au bastingage jusqu'à ce qu'on l'emmène dans sa cabine. De ceux qui sont descendus, aucun ne remonte. Mais le troisième soir, quelqu'un sort de Rabanastre dans les habits du dramaturge Jenomis, avec la voix de Jenomis et des manières exquises, et demande à être annoncé à l'Empereur. Il a, dit-il, quelques idées sur ceux qui devraient régner."
+        ],
+        "title": "Retour à l'enclos",
+        "reason": "Argath vous a mis une clochette au cou et vous a mené à l'auge"
+      },
+      "zh": {
+        "background": [
+          "拉巴纳斯塔的废墟底下是水路，水路底下，还有一样任何地图都不肯承认的东西：一座埋在地里的城，大道与庭园完好无损，在黑暗中一直等着。年轻的拉姆萨几乎说不出话来。这就是王都勒萨利亚，他父亲赌上一生名誉去寻找的伊瓦利斯的都城。剧作家杰诺米为了挖出它而失踪，足迹断在一座神殿的台阶前。",
+          "在里面等着的男人，早在传说的年代就已经死了。黄道勇士的故事里，阿加斯是个没落的小贵族，他失去了一切，唯独没丢掉那份轻蔑，而那份轻蔑至今保存得完好如初。如今他有两张脸，一张是神，一张是恶魔，胸口燃着一枚圣石。他从少年的血脉里听出了贝奥尔甫这个姓氏，用两张脸中更冷酷的那张笑了笑。然后他的目光移到你身上，问你出身哪一家。"
+        ],
+        "defeat": [
+          "你报不出什么家名，于是他来教你认清自己的位置。冷血剑发号施令，你得在对的时刻服从对的那张脸。你认错了一次，他的剑便穿过你的防守，轻松得像是事先吩咐过你站着别动。“居然学会直立行走了，”他对四周的暗影说，“还有人给它穿上了铠甲。真是残忍。”",
+          "牲口该待在哪里，他清楚得很。暗影们在你脖子上套了根绳，让你脸朝下一级一级拖过台阶，拖进下沉的庭园，那里的食槽都还在。他们给你系上一只铃铛。你的装备，他命人严格按门第高低分给勒萨利亚的亡魂，光是争论谁先谁后就闹了半个时辰。靴子分给了一个没有脚的鬼。",
+          "他让人把少年叫来看着。“看仔细了，贝奥尔甫。你们家的人总爱捡野狗，捡来捡去就是这个下场。”十六岁的拉姆萨举着火把站在围栏边。每当有暗影踢你一脚，铃铛叮的一响，他就猛地抬头，以为还有希望，而每一次都是空欢喜。",
+          "初见号在沙漠上空等了两天，又多等了一天。阿鲁玛一直守在船舷边，直到被人扶回舱里。下去的人没有一个上来。只是到了第三天傍晚，有个人穿着剧作家杰诺米的衣服，从拉巴纳斯塔走了出来，用的是杰诺米的嗓音，礼数无可挑剔。他请人代为通报，说要觐见皇帝陛下。关于该由谁来统治，他说，他有些想法。"
+        ],
+        "title": "赶回牲口圈",
+        "reason": "阿加斯给你系上铃铛，牵到了食槽跟前"
+      }
+    }
+  },
+  {
+    "battles": [2147579242],
+    "note": "The Royal City of Rabanastre - Mateus, the Corrupt, at the broken bridge into the city",
+    "text": {
+      "en": {
+        "background": [
+          "From the shuttle, Rabanastre still looks like a city. Up close it is a crust of rubble over sand. When Dalmasca rose against its masters, Garlean gunships made an example of the capital, and the first thing they shot away was the bridge, with everyone who was fleeing across it.",
+          "That bridge is your way in. Jenomis cen Lexentale, the Empire's most celebrated playwright, went into these ruins looking for a legend and never came out, and his son Ramza, who trusts nobody, least of all famous adventurers, has agreed to let you look for him. Then the desert wind turns cold. Frost creeps over stones that have not been cool in a thousand summers. At the far end of the broken span, in a palace of breath and ice, sits Mateus, the Corrupt, an emperor out of the Zodiac legend who has never had a city of his own. He has decided to keep this one."
+        ],
+        "defeat": [
+          "The water closes over your head, in the middle of a desert. You reach the last pocket of air a heartbeat late. Mateus lets you drum against the ice from below for a while, with the courteous attention of a man listening to a chamber piece, and raises his hand only when the drumming has become irregular. Then it all freezes at once, with you inside it, mouth open.",
+          "“How clear it has come out,” says the emperor. His hall lacks pillars, since the Garleans knocked down the old ones, so he has your block sawn square, polished, and set upright beneath the sagging roof. Those who came with you get smaller pieces and serve as a balustrade. When the light falls right, one can read the maker's mark on your boots.",
+          "The toads come in from the flooded streets and find the spot agreeable. They sit on your head in a row, puffing their throats, and the azure guards use your shoulder to strike their spears clean. Once a day Mateus walks past to see whether your expression has changed. He seems to find it a little funnier each time.",
+          "Ramza gets as far as the bridge again, alone, and sees the light shining through the new colonnade. He counts the pillars. Then he throws down his father's map and runs, and there is nobody left to ask what Jenomis may have found beneath the city, or what has found him. The frost has reached the next town by the new moon. They say it arrives in the night, quite silently, and that the wells go first."
+        ],
+        "title": "A Pillar of the Court",
+        "reason": "Mateus froze you solid and used you to hold up his roof"
+      },
+      "ja": {
+        "background": [
+          "連絡艇から見れば、ラバナスタはまだ街の形をしている。近づけば、それは砂の上に張った瓦礫の皮だ。ダルマスカが支配者に背いたとき、帝国の砲艦はこの都を見せしめにした。最初に吹き飛ばされたのは橋だった。逃げようと渡っていた人々もろともに。",
+          "その橋が、あなたの入り口になる。帝国随一の劇作家ジェノミス・レクセンテールは、伝説を求めてこの廃墟に入り、戻らなかった。息子のラムザは誰も信用せず、名高い冒険者などなおさら信用しないが、それでも父の捜索をあなたに任せることにした。そのとき、砂漠の風が冷えた。千の夏のあいだ一度も冷めたことのない石に、霜が這っていく。崩れた橋の向こう、吐息と氷で組み上げた宮殿に座しているのは、ゾディアック伝説に語られる背徳の皇帝マティウス。己の都を持ったことのない皇帝は、この都を手に入れることに決めていた。"
+        ],
+        "defeat": [
+          "砂漠の真ん中で、水が頭上に閉じた。最後に残った空気に、あと一拍届かない。氷の下から叩く音を、マティウスはしばらく、室内楽に耳を傾けるように礼儀正しく聴いていた。手を上げたのは、拍子が乱れてからだ。すべてが一度に凍った。口を開けたままのあなたを、その中に入れて。",
+          "「なんと、よく透き通ったことよ」と皇帝は言う。この広間には柱が足りない。古い柱は帝国が倒してしまったからだ。そこで、あなたの入った塊は四角く切り出され、磨かれ、傾いた屋根の下に立てられた。ともに来た者たちは小さめに切られ、欄干になった。光の加減がよければ、靴底に打たれた職人の銘まで読める。",
+          "水浸しの通りから蛙たちがやって来て、そこを気に入った。あなたの頭の上に一列に座り、喉を膨らませる。青い衛兵たちは、槍についた氷をあなたの肩で叩いて落とした。日に一度、マティウスが通りかかり、表情が変わっていないかと覗き込む。見るたびに、少しずつ可笑しくなるらしい。",
+          "ラムザはもう一度、今度は独りで橋までたどり着いた。新しい列柱を透かして光が射している。柱の数を数え、父の地図を投げ捨てて走った。ジェノミスが都の地下で何を見つけたのか、あるいは何に見つけられたのか、確かめる者はもういない。新月の頃には、霜は隣の町に届いていた。夜のうちに、音もなく来るのだという。まず井戸からやられるのだ、と。"
+        ],
+        "title": "皇帝の氷柱",
+        "reason": "マティウスに氷漬けにされ、御殿の屋根を支える柱にされた"
+      },
+      "de": {
+        "background": [
+          "Von der Fähre aus sieht Rabanastre noch immer aus wie eine Stadt. Aus der Nähe ist es eine Kruste aus Schutt über Sand. Als Dalmasca sich gegen seine Herren erhob, statuierten die garleischen Kanonenboote an der Hauptstadt ein Exempel, und das Erste, was sie wegschossen, war die Brücke, mitsamt allen, die darüber flohen.",
+          "Diese Brücke ist dein Weg hinein. Jenomis cen Lexentale, der gefeiertste Dramatiker des Kaiserreichs, ist auf der Suche nach einer Legende in die Ruinen gegangen und nicht zurückgekehrt. Sein Sohn Ramza traut niemandem, berühmten Abenteurern am allerwenigsten, hat dir die Suche aber doch überlassen. Da wird der Wüstenwind kalt. Reif kriecht über Steine, die seit tausend Sommern nicht abgekühlt sind. Am anderen Ende der zerborstenen Brücke, in einem Palast aus Atem und Eis, thront Mateus der Peiniger, ein Kaiser aus der Legende der Zodiak-Streiter, der nie eine eigene Stadt besaß. Er hat beschlossen, diese hier zu behalten."
+        ],
+        "defeat": [
+          "Das Wasser schlägt über deinem Kopf zusammen, mitten in der Wüste. Die letzte Luftblase erreichst du einen Herzschlag zu spät. Mateus lässt dich eine Weile von unten gegen das Eis trommeln, mit der höflichen Aufmerksamkeit eines Mannes, der Kammermusik hört, und hebt erst die Hand, als du aus dem Takt gerätst. Dann gefriert alles auf einmal, mit dir darin, den Mund offen.",
+          "„Wie klar es geworden ist“, sagt der Kaiser. Seiner Halle fehlen Säulen, denn die alten haben die Garlear umgeworfen. Also lässt er deinen Block rechteckig zusägen, polieren und unter das schiefe Dach stellen. Wer mit dir gekommen ist, wird in kleineren Stücken zum Geländer verarbeitet. Bei günstigem Licht kann man auf deinen Stiefeln den Stempel des Schusters lesen.",
+          "Aus den überfluteten Straßen kommen die Kröten und finden den Platz angenehm. Sie sitzen in einer Reihe auf deinem Kopf und blähen die Kehlen, und die blauen Wachen klopfen sich an deiner Schulter das Eis von den Speeren. Einmal am Tag kommt Mateus vorbei, um nachzusehen, ob sich dein Gesichtsausdruck verändert hat. Er scheint ihn jedes Mal ein wenig komischer zu finden.",
+          "Ramza schafft es noch einmal bis zur Brücke, allein, und sieht das Licht durch die neuen Säulen scheinen. Er zählt sie. Dann wirft er die Karte seines Vaters fort und rennt, und niemand fragt mehr danach, was Jenomis unter der Stadt gefunden hat oder was ihn gefunden hat. Bis Neumond hat der Frost die nächste Ortschaft erreicht. Er komme in der Nacht, heißt es, ganz lautlos, und hole sich zuerst die Brunnen."
+        ],
+        "title": "Eine Stütze des Hofes",
+        "reason": "Mateus fror dich ein und stellte dich als Säule unter sein Dach"
+      },
+      "fr": {
+        "background": [
+          "Vue de la navette, Rabanastre ressemble encore à une ville. De près, ce n'est qu'une croûte de gravats sur du sable. Quand Dalmasca s'est soulevée contre ses maîtres, les canonnières de Garlemald ont fait un exemple de la capitale, et la première chose qu'elles ont abattue, c'est le pont, avec tous ceux qui fuyaient dessus.",
+          "Ce pont est votre chemin d'entrée. Jenomis cen Lexentale, le dramaturge le plus célèbre de l'Empire, est entré dans ces ruines en quête d'une légende et n'en est pas ressorti. Son fils Ramza ne se fie à personne, et aux aventuriers illustres moins encore, mais il vous laisse mener les recherches. C'est alors que le vent du désert se refroidit. Le givre rampe sur des pierres qui n'ont pas été fraîches depuis mille étés. Au bout du tablier rompu, dans un palais d'haleine et de glace, siège Mateus le Corrompu, empereur surgi de la légende du Zodiaque, qui n'a jamais eu de ville à lui. Il a décidé de garder celle-ci."
+        ],
+        "defeat": [
+          "L'eau se referme au-dessus de votre tête, en plein désert. Vous atteignez la dernière poche d'air un battement de cœur trop tard. Mateus vous laisse tambouriner quelque temps sous la glace, avec l'attention courtoise d'un amateur de musique de chambre, et ne lève la main qu'au moment où vous perdez la mesure. Alors tout gèle d'un coup, et vous dedans, la bouche ouverte.",
+          "« Que c'est limpide », dit l'empereur. Sa salle manque de piliers, les Garlemaldais ayant renversé les anciens. Il fait donc équarrir votre bloc, le fait polir et dresser sous le toit qui penche. Vos compagnons, taillés plus petit, servent de balustrade. Quand la lumière est bonne, on peut lire sous vos bottes la marque du cordonnier.",
+          "Les crapauds montent des rues inondées et trouvent l'endroit à leur goût. Ils s'installent en rang sur votre tête en gonflant la gorge, et les gardes d'azur cognent leurs lances contre votre épaule pour en faire tomber la glace. Une fois par jour, Mateus passe vérifier si votre expression a changé. Il semble la trouver chaque fois un peu plus drôle.",
+          "Ramza revient une dernière fois jusqu'au pont, seul, et voit la lumière traverser la nouvelle colonnade. Il compte les piliers. Puis il jette la carte de son père et s'enfuit, et plus personne ne demande ce que Jenomis a trouvé sous la ville, ni ce qui l'a trouvé, lui. À la nouvelle lune, le givre a gagné le bourg voisin. On dit qu'il arrive la nuit, sans un bruit, et qu'il prend d'abord les puits."
+        ],
+        "title": "Un pilier de la cour",
+        "reason": "Mateus vous a figé dans la glace et s'est servi de vous pour étayer son toit"
+      },
+      "zh": {
+        "background": [
+          "从接驳艇上望去，拉巴纳斯塔仍像一座城市。走近了才知道，那只是铺在沙子上的一层瓦砾。达尔马斯卡起兵反抗统治者时，帝国的炮艇拿这座都城杀一儆百，最先炸掉的就是那座桥，连同桥上逃难的人。",
+          "而你要进城，正得从那座桥走。帝国最负盛名的剧作家杰诺米·申·雷克森提尔为了追寻一个传说走进这片废墟，再也没有出来。他的儿子拉姆萨谁也信不过，尤其信不过名声在外的冒险者，不过还是同意让你去找人。就在这时，沙漠的风变冷了。一千个夏天都没凉下来过的石头，爬上了一层白霜。断桥的另一头，有一座用寒气与坚冰筑成的宫殿，里面坐着黄道传说中的背德皇帝马提乌斯。这位皇帝从来没有过自己的都城，他决定把这一座留下。"
+        ],
+        "defeat": [
+          "大水没过了你的头顶，就在沙漠正中央。你离最后那一团空气只差一次心跳。马提乌斯听任你在冰层下面敲了好一会儿，像欣赏室内乐一样彬彬有礼，直到你的节拍乱了，他才抬起手。一切在刹那间冻住，连同张着嘴的你。",
+          "“冻得真透亮。”皇帝说。他的大殿正缺柱子，旧的都叫帝国兵推倒了。于是他命人把你这块冰锯方、打磨，竖在倾斜的屋顶底下。跟你一起来的人切得小一些，拿去做了栏杆。光线好的时候，连你靴底上鞋匠的印记都看得清清楚楚。",
+          "蟾蜍从积水的街道上过来，觉得这地方挺不错。它们在你头顶上蹲成一排，一下一下鼓着喉咙。青甲卫兵们则拿长枪在你肩膀上磕，好把枪上的冰敲掉。马提乌斯每天经过一次，凑近看看你的表情有没有变化。他似乎一次比一次觉得好笑。",
+          "拉姆萨又独自摸到了桥边，看见光从那排新柱子里透出来。他数了数柱子，然后把父亲的地图一扔，拔腿就跑。杰诺米在地下找到了什么，又是什么找到了他，再也没有人追问。到了新月那天，白霜已经蔓延到邻近的镇子。据说它总是夜里来，一点声音也没有，最先冻住的是水井。"
+        ],
+        "title": "宫廷栋梁",
+        "reason": "马提乌斯把你冻成冰块，锯方了给他撑屋顶"
+      }
+    }
+  },
+  {
+    "battles": [2147644778],
+    "note": "The Royal City of Rabanastre - Hashmal, Bringer of Order, on Palace Square",
+    "text": {
+      "en": {
+        "background": [
+          "Palace Square was built for parades. The kings of Dalmasca were cheered here, and after them a Garlean viceroy, who was cheered too, since his soldiers kept a list. Now sand blows through the empty grandstands. The search for Jenomis has brought you across the Muthru Bazaar, past seeq bandits looting the houses of the dead, and the farther you go, the less the damage looks like the work of cannon.",
+          "Ramza has read his father's notes. He knows the creature standing at the center of the square, taller than the palace gate, one fist wreathed in flame: Hashmal, Bringer of Order, whom the stories set among the servants of heaven's dark twin. It looks over the toppled columns and the crooked streets as a schoolmaster looks over a spilled inkwell. Chaos must have a cause, and causes can be removed. Then it notices the party of adventurers standing about in no formation at all."
+        ],
+        "defeat": [
+          "“DISORDER,” it pronounces, and raises a tower beneath your feet. Then another beside it. You run between them, always to the place that was safe a moment ago, until Hashmal seizes the greatest of its pillars like a mallet and brings it down on you, calmly and perpendicularly, as one drives in a peg that has been standing proud.",
+          "After that it tidies up. Golems collect what lies about the square and sort it: metal to metal, leather to leather, purses by weight. Your weapon is broken in halves of equal length. Your companions are laid out from tallest to shortest. With you there is a difficulty, because one arm keeps sliding out of line. A golem presses it flat. It slides out again. The golem puts its foot on it and receives no further orders, so that it stands there for three days.",
+          "When the work is finished, the square is perfect. You have been let into the paving, face up, at the exact center, where the axes cross, with a narrow joint of sand on every side. The seeq bandits are made to march across in step. Those who break step are straightened too.",
+          "From above it must be beautiful. The crew of the Prima Vista see it from the rail, rings and rays of great regularity spreading outward from the city and, as the days pass, along the caravan road. Villages at its edge are found with every door open at the same angle. No one in them is crying, or laughing, or late. It has only the rest of the world still to do."
+        ],
+        "title": "Everything in Its Place",
+        "reason": "Hashmal hammered you flat and paved Palace Square with you"
+      },
+      "ja": {
+        "background": [
+          "王宮前広場は、行進のために造られた。ダルマスカの王たちはここで喝采を浴び、のちには帝国の総督も浴びた。兵が名簿をつけていたからだ。いま、がらんどうの観覧席を砂が吹き抜けていく。ジェノミスを捜すうち、あなたは死者の家を漁るシーク族の野盗をかわし、ムスルバザーを越えてきた。奥へ行くほど、この壊れ方は砲撃には見えなくなる。",
+          "父の書付を読んでいたラムザは、広場の中央に立つものの名を知っていた。宮門よりも高く、片方の拳に炎をまとう巨体。統制者ハシュマリム。伝説では、聖なるものの暗い写し身に仕えた者とされる。倒れた柱と曲がりくねった通りを見渡すそのさまは、ひっくり返ったインク壺を見つけた教師に似ていた。混沌には原因がある。原因は取り除ける。それから、隊列も組まずに突っ立っている冒険者の一団に目を留めた。"
+        ],
+        "defeat": [
+          "「無秩序」。そう断じると、足元から塔が突き上がった。その隣にまた一つ。あなたは塔の間を駆け、いつも、ついさっきまで安全だった場所へと逃げ込んだ。やがてハシュマリムは一番大きな柱を槌のように握り、静かに、垂直に振り下ろした。浮いた釘を打ち込む手つきだった。",
+          "それから片付けが始まる。ゴーレムが広場に散らばるものを集め、仕分けていく。金物は金物、革は革、財布は重さの順。武器は、ぴったり同じ長さの二つに折られた。仲間たちは背の高い順に寝かされた。あなたのときだけ手間取った。片腕が、どうしても列からはみ出すのだ。ゴーレムが押さえる。またずり落ちる。足で踏んで止めると、次の命令が来なかったので、三日のあいだそうして立っていた。",
+          "すべてが終わると、広場は完璧になった。二つの軸が交わるちょうど中心に、あなたは仰向けに敷石として嵌め込まれ、四辺には細い砂の目地が通っている。シークの野盗たちは、その上を歩調を揃えて行進させられた。歩調を乱した者も、まっすぐに直された。",
+          "空から見れば、さぞ美しかろう。プリマビスタの乗員は手すりから見た。寸分違わぬ輪と放射の線が都から広がり、日を追って隊商路を伸びていく。縁に呑まれた村では、すべての扉が同じ角度に開いていた。泣く者も、笑う者も、遅れる者もいない。残る仕事は、世界の残りだけだった。"
+        ],
+        "title": "あるべき場所へ",
+        "reason": "ハシュマリムに打ち込まれ、王宮前広場の敷石に嵌め込まれた"
+      },
+      "de": {
+        "background": [
+          "Der Palasthof wurde für Paraden gebaut. Hier jubelte man den Königen von Dalmasca zu und später einem garleischen Statthalter, denn seine Soldaten führten eine Liste. Jetzt weht Sand durch die leeren Tribünen. Die Suche nach Jenomis hat dich über den Muzzur-Basar geführt, vorbei an Seeq-Banditen, die die Häuser der Toten plündern, und je weiter du kommst, desto weniger sieht die Zerstörung nach Kanonen aus.",
+          "Ramza hat die Notizen seines Vaters gelesen. Er kennt das Wesen, das mitten auf dem Platz steht, höher als das Palasttor, eine Faust in Flammen gehüllt: Hashmallim der Einiger, der in den Geschichten zu den Dienern des dunklen Himmels zählt. Er mustert die gestürzten Säulen und die krummen Gassen wie ein Schulmeister ein umgekipptes Tintenfass. Unordnung hat eine Ursache, und Ursachen lassen sich beseitigen. Dann bemerkt er einen Trupp Abenteurer, der ohne jede Formation herumsteht."
+        ],
+        "defeat": [
+          "„UNORDNUNG“, stellt er fest und lässt unter deinen Füßen einen Turm emporschießen. Dann einen daneben. Du rennst dazwischen umher, immer dorthin, wo es eben noch sicher war, bis Hashmallim die größte seiner Säulen wie einen Hammer ergreift und auf dich niederfahren lässt, ruhig und genau senkrecht, wie man einen Nagel einschlägt, der vorsteht.",
+          "Danach räumt er auf. Golems sammeln ein, was auf dem Platz herumliegt, und sortieren: Metall zu Metall, Leder zu Leder, Geldbeutel nach Gewicht. Deine Waffe wird in zwei gleich lange Hälften gebrochen. Deine Gefährten legt man der Größe nach aus. Nur mit dir gibt es Schwierigkeiten, weil dir ein Arm immer wieder aus der Reihe rutscht. Ein Golem drückt ihn zurecht. Er rutscht. Der Golem stellt den Fuß darauf, erhält keine weiteren Befehle und bleibt so drei Tage lang stehen.",
+          "Als die Arbeit getan ist, ist der Platz vollkommen. Dich hat man ins Pflaster eingelassen, mit dem Gesicht nach oben, genau in der Mitte, wo sich die Achsen kreuzen, mit einer schmalen Sandfuge an jeder Seite. Die Seeq-Banditen müssen im Gleichschritt darüber marschieren. Wer aus dem Tritt kommt, wird ebenfalls begradigt.",
+          "Von oben muss es schön sein. Die Mannschaft der Prima Vista sieht es von der Reling aus, Ringe und Strahlen von großer Regelmäßigkeit, die sich von der Stadt her ausbreiten und mit jedem Tag weiter die Karawanenstraße entlang. In den Dörfern am Rand stehen alle Türen im selben Winkel offen. Niemand weint dort, niemand lacht, niemand kommt zu spät. Fehlt nur noch der Rest der Welt."
+        ],
+        "title": "Alles an seinem Platz",
+        "reason": "Hashmallim klopfte dich flach und pflasterte den Palasthof mit dir"
+      },
+      "fr": {
+        "background": [
+          "La place du palais fut bâtie pour les parades. On y acclamait les rois de Dalmasca, puis un vice-roi de Garlemald, que l'on acclamait aussi, car ses soldats tenaient une liste. Aujourd'hui le sable souffle entre les tribunes vides. La recherche de Jenomis vous a mené à travers le marché de Mussul, parmi les bandits seeqs qui pillent les maisons des morts, et plus vous avancez, moins ces dégâts ressemblent à l'œuvre des canons.",
+          "Ramza a lu les notes de son père. Il connaît la créature dressée au centre de la place, plus haute que la porte du palais, un poing enveloppé de flammes : Hashmal le Grand Ordonnateur, que les récits rangent parmi les serviteurs d'un ciel obscur. Elle contemple les colonnes abattues et les rues tortueuses comme un maître d'école contemple un encrier renversé. Le désordre a une cause, et une cause, cela s'élimine. Puis elle remarque une troupe d'aventuriers plantés là sans la moindre formation."
+        ],
+        "defeat": [
+          "« DÉSORDRE », prononce Hashmal, et une tour jaillit sous vos pieds. Puis une autre à côté. Vous courez de l'une à l'autre, toujours vers l'endroit qui était sûr l'instant d'avant, jusqu'à ce qu'il empoigne le plus grand de ses piliers comme un maillet et l'abatte sur vous, calmement, à la verticale, comme on enfonce un clou qui dépasse.",
+          "Ensuite, il range. Des golems ramassent ce qui traîne sur la place et trient : le métal avec le métal, le cuir avec le cuir, les bourses selon leur poids. Votre arme est cassée en deux moitiés d'égale longueur. Vos compagnons sont étendus du plus grand au plus petit. Avec vous, il y a une difficulté, car un bras glisse sans cesse hors de l'alignement. Un golem le remet. Le bras glisse. Le golem pose le pied dessus, ne reçoit pas d'autre ordre et reste ainsi trois jours.",
+          "Quand l'ouvrage est achevé, la place est parfaite. On vous a encastré dans le pavement, sur le dos, au centre exact, là où se croisent les axes, avec un mince joint de sable de chaque côté. Les bandits seeqs doivent défiler dessus au pas. Ceux qui perdent la cadence sont redressés à leur tour.",
+          "Du ciel, ce doit être beau. L'équipage du Prima Vista le voit depuis le bastingage : des anneaux et des rayons d'une grande régularité partent de la ville et s'étirent, jour après jour, le long de la piste des caravanes. Dans les villages qu'ils atteignent, toutes les portes sont ouvertes au même angle. Nul n'y pleure, nul n'y rit, nul n'est en retard. Il ne reste plus à faire que le reste du monde."
+        ],
+        "title": "Chaque chose à sa place",
+        "reason": "Hashmal vous a enfoncé comme un clou et en a pavé la place du palais"
+      },
+      "zh": {
+        "background": [
+          "王宫前广场是为阅兵修建的。达尔马斯卡的国王们曾在这里接受欢呼，后来换成了帝国总督，欢呼声也没少，因为他的士兵手里拿着名单。如今，黄沙从空荡荡的看台之间吹过。为了寻找杰诺米，你穿过了慕思鲁市场，避开了在死人家里翻箱倒柜的席克族强盗。越往里走，这片废墟就越不像是大炮轰出来的。",
+          "拉姆萨读过父亲的笔记，认得广场中央站着的那个东西。它比宫门还高，一只拳头裹着火焰：统治者哈修马利姆，传说中侍奉黑暗之天的一员。它打量着倾倒的石柱和歪歪扭扭的街巷，神情好比教书先生看见了打翻的墨水瓶。混乱必有原因，而原因是可以清除的。接着，它注意到一群冒险者三三两两地站着，连个队形都没有。"
+        ],
+        "defeat": [
+          "“无序。”它下了判语，一座高塔从你脚下拔地而起，旁边又是一座。你在塔与塔之间奔跑，每次都躲进片刻之前还算安全的地方。最后，哈修马利姆抓起最大的一根石柱当木槌，平静地、笔直地朝你砸下来，就像敲进一颗冒了头的钉子。",
+          "然后它开始收拾。石人把广场上散落的东西归拢起来分类：铁器归铁器，皮革归皮革，钱袋按轻重排好。你的武器被折成一样长的两截。你的同伴从高到矮依次躺好。唯独你有些麻烦，有条胳膊总是滑到队列外面去。石人把它按回去，它又滑出来。石人干脆一脚踩住，之后再没接到别的命令，便这样站了三天。",
+          "等一切就绪，广场已经完美无缺。你被嵌进了地面，脸朝上，正好在两条轴线交会的正中心，四边各留一道细细的砂缝。席克族强盗被赶着从上面齐步走过。走乱了步子的，也被一一矫正。",
+          "从天上看，想必很美。初见号的船员们在船舷边看得真切：规规矩矩的圆环与射线从城中铺展开来，一天一天，沿着商队走的大路往外延伸。被它碰到的村子，家家户户的门都开成同样的角度。没有人哭，没有人笑，也没有人迟到。剩下要整理的，只有世界的其余部分了。"
+        ],
+        "title": "各归其位",
+        "reason": "哈修马利姆把你当钉子敲平，嵌成了广场正中的地砖"
+      }
+    }
+  },
+  {
+    "battles": [2147710314],
+    "note": "The Royal City of Rabanastre - Rofocale, a centaur king with a lance, in the Garamsythe Waterway",
+    "text": {
+      "en": {
+        "background": [
+          "Beneath the dead city the water is still running. The Garamsythe Waterway is older than Dalmasca, dug and redug by so many generations that nobody ever held a complete map of it. Children used to dare one another to climb down here. When the gunships came, whole families did, and Ramza, walking ahead with the lamp, steps very carefully among what they left behind.",
+          "The trail of his father leads down, and something has been set across it. Hooves ring on wet stone, unhurried, from every direction at once. Rofocale, the centaur king of the old tales, holds these tunnels as his realm, with demons for a garrison and darkness for a wall. He wants no tribute and grants no passage. He lifts a lance as long as a barge pole, and his voice comes rolling down the channels like a drain being emptied: this is his road. He would like to know who has been walking on it."
+        ],
+        "defeat": [
+          "He goes into the dark, and the hoofbeats come from everywhere. There are four of him, then there is one, and that one is behind you. You feel the shock before you hear the gallop. When he raises the lance again you are on it, hung through the harness like a rag on a fence, and he carries you at a canter to show you the whole of his realm. It is very large. It has many low arches.",
+          "His demons line the walkways and howl. Rofocale, who loves a parade, gives them one: the length of the great canal and back, at a trot, then at a gallop, and each time he wheels, you swing wide and take a lamp off the wall. When the harness tears, he does not stop. He simply rides over you. Then, being in good spirits, he turns round and does it again to hear the splash.",
+          "“A king receives tribute after all,” he says, and allows his captains to choose. They want the shiny things. One demon wears your breastplate on its head, another your belt as a tail ribbon. They tie you by the heels to a sluice gate, so that you go up when the water is let in and down when it is let out, and by this the garrison tells the hours.",
+          "Ramza's lamp is found weeks later by grave robbers, still lit. What went on down there with the playwright no one learns. They only notice that the wells of the desert have begun to sound like hoofbeats at night, and that the sound is coming up from below, from Dalmasca toward the sea, along all the old pipes no one ever mapped."
+        ],
+        "title": "Rofocale's Water Clock",
+        "reason": "Rofocale rode his parade with you on the lance, then tied you to a sluice"
+      },
+      "ja": {
+        "background": [
+          "死んだ都の下で、水はまだ流れている。ガラムサイズ水路はダルマスカよりも古く、幾世代にもわたって掘り継がれてきたため、全体の地図を持つ者はついに現れなかった。昔は子供たちが度胸試しに降りた。砲艦が来た日には、家族ぐるみで降りた。灯りを手に先を行くラムザは、その人々が遺したものの間を、ひどく慎重に歩いている。",
+          "父の足跡は下へ続き、そこに何かが立ちはだかっていた。濡れた石を打つ蹄の音が、急ぐふうもなく、あらゆる方角から同時に響く。古い物語に語られる人馬王ロフォカレは、この地下道を領土とし、悪魔を守備兵に、闇を城壁にしている。貢ぎ物は求めず、通行も許さない。艀の棹ほどもある槍を掲げると、声が水路を転がり落ちてきた。ここは余の道である。歩いているのは何者か、と。"
+        ],
+        "defeat": [
+          "王は闇に消え、蹄の音が四方から来た。四騎いる。いや、一騎だ。そしてその一騎は、あなたの背後にいた。衝撃が先で、疾走の音はあとから聞こえた。槍がふたたび上がったとき、穂先には、装具を貫かれて柵の襤褸のように引っ掛かったあなたがいた。王は駆け足で、領土の隅々まで見せて回る。実に広い。そして、低いアーチが実に多い。",
+          "通路に並んだ悪魔たちが吠える。行列を好む王は、望みに応えてやった。大水路の端まで行って戻る。初めは速歩で、次は襲歩で。向きを変えるたびにあなたの体は大きく振れ、壁の灯りを一つずつ叩き落とした。装具が千切れても、王は止まらなかった。そのまま踏み越えていく。それから上機嫌で引き返し、水音が聞きたくて、もう一度踏み越えた。",
+          "「やはり王たるもの、貢ぎ物は受け取らねばな」。そう言って、隊長たちに好きなものを選ばせた。悪魔は光るものを欲しがる。一匹は胸当てを頭にかぶり、一匹はベルトを尻尾に結んだ。あなた自身は、踵を縛られて水門に吊るされた。水を入れれば上がり、抜けば下がる。守備兵はそれを見て時刻を知る。",
+          "数週間後、墓荒らしがラムザの灯りを見つけた。まだ燃えていたという。地の底で劇作家の身に何があったのか、知る者はいない。ただ、砂漠の井戸が夜になると蹄のような音を立てるようになった。その音は下から昇ってくる。誰も地図に記さなかった古い管のすべてを伝い、ダルマスカから、海の方へと。"
+        ],
+        "title": "人馬王の水時計",
+        "reason": "ロフォカレに槍先で引き回され、水門に吊るされて時計代わりにされた"
+      },
+      "de": {
+        "background": [
+          "Unter der toten Stadt fließt das Wasser noch immer. Garamseys Kanalisation ist älter als Dalmasca, und so viele Generationen haben daran weitergegraben, dass nie jemand einen vollständigen Plan besaß. Früher kletterten Kinder als Mutprobe hinunter. Als die Kanonenboote kamen, taten es ganze Familien, und Ramza, der mit der Lampe vorangeht, setzt seine Füße sehr vorsichtig zwischen das, was sie zurückgelassen haben.",
+          "Die Spur seines Vaters führt abwärts, und etwas hat sich quer darüber gestellt. Hufe klingen auf nassem Stein, ohne Eile, aus allen Richtungen zugleich. Rofocale, der Zentaurenkönig der alten Sagen, hält diese Tunnel als sein Reich, mit Dämonen als Besatzung und Finsternis als Mauer. Er will keinen Tribut und gewährt keinen Durchlass. Er hebt eine Lanze, lang wie eine Bootsstange, und seine Stimme rollt durch die Kanäle wie ein ablaufendes Becken: Dies ist seine Straße. Er wüsste gern, wer darauf herumläuft."
+        ],
+        "defeat": [
+          "Er verschwindet im Dunkeln, und der Hufschlag kommt von überall. Es gibt ihn viermal, dann einmal, und dieser eine ist hinter dir. Du spürst den Stoß, bevor du den Galopp hörst. Als er die Lanze wieder hebt, hängst du daran, am Harnisch aufgespießt wie ein Fetzen am Zaun, und er trägt dich im Kanter umher, um dir sein ganzes Reich zu zeigen. Es ist sehr groß. Es hat viele niedrige Bögen.",
+          "An den Laufgängen stehen seine Dämonen Spalier und heulen. Rofocale liebt Paraden, also gibt er ihnen eine: den großen Kanal hinunter und wieder zurück, erst im Trab, dann im Galopp, und jedes Mal, wenn er wendet, schwingst du weit aus und schlägst eine Lampe von der Wand. Als die Riemen reißen, hält er nicht an. Er reitet einfach über dich hinweg. Dann kehrt er gut gelaunt um und tut es noch einmal, weil es so schön platscht.",
+          "„Nun hat der König doch seinen Tribut“, sagt er und lässt seine Hauptleute wählen. Sie wollen, was glänzt. Ein Dämon trägt deine Brustplatte auf dem Kopf, ein anderer deinen Gürtel als Schleife am Schwanz. Dich selbst binden sie an den Fersen an ein Schleusentor, sodass du steigst, wenn das Wasser eingelassen, und sinkst, wenn es abgelassen wird. Daran liest die Besatzung die Stunden ab.",
+          "Wochen später finden Grabräuber Ramzas Lampe. Sie brennt noch. Was dort unten mit dem Dramatiker geschah, erfährt niemand. Man bemerkt nur, dass die Brunnen der Wüste nachts wie Hufschlag klingen und dass der Klang von unten heraufkommt, von Dalmasca bis hin zum Meer, durch all die alten Rohre, die nie jemand aufgezeichnet hat."
+        ],
+        "title": "Rofocales Wasseruhr",
+        "reason": "Rofocale ritt mit dir auf der Lanze Parade und band dich an die Schleuse"
+      },
+      "fr": {
+        "background": [
+          "Sous la ville morte, l'eau coule encore. Les égouts de Garamsythe sont plus vieux que Dalmasca, creusés et recreusés par tant de générations que personne n'en a jamais possédé le plan complet. Les enfants, jadis, se défiaient d'y descendre. Quand les canonnières sont venues, des familles entières y sont descendues, et Ramza, qui ouvre la marche avec la lampe, pose les pieds avec beaucoup de précautions entre ce qu'elles ont laissé.",
+          "La piste de son père mène vers le bas, et quelque chose s'est mis en travers. Des sabots sonnent sur la pierre mouillée, sans hâte, de tous les côtés à la fois. Rofocale, le Roi centaure des vieux contes, tient ces tunnels pour son royaume, avec des démons pour garnison et les ténèbres pour rempart. Il ne réclame pas de tribut et n'accorde pas de passage. Il lève une lance longue comme une gaffe de marinier, et sa voix dévale les canaux comme un bassin qu'on vide : cette route est la sienne. Il aimerait savoir qui marche dessus."
+        ],
+        "defeat": [
+          "Il disparaît dans le noir, et le bruit des sabots vient de partout. Ils sont quatre, puis il n'y en a plus qu'un, et celui-là est dans votre dos. Vous sentez le choc avant d'entendre le galop. Quand la lance se redresse, vous y pendez par le harnais comme un chiffon sur une clôture, et il vous promène au petit galop pour vous faire visiter tout son royaume. Il est très vaste. Il compte beaucoup d'arches basses.",
+          "Ses démons font la haie le long des passages et hurlent. Rofocale, qui adore les défilés, leur en offre un : le grand canal aller et retour, au trot, puis au galop, et à chaque demi-tour vous décrivez un large arc et décrochez une lampe du mur. Quand les sangles cèdent, il ne s'arrête pas. Il vous passe simplement dessus. Puis, de belle humeur, il revient et recommence, pour le plaisir d'entendre le clapotis.",
+          "« Un roi finit toujours par recevoir son tribut », dit-il en laissant choisir ses capitaines. Ils veulent ce qui brille. Un démon se coiffe de votre plastron, un autre se noue votre ceinture à la queue. Quant à vous, ils vous attachent par les talons à une vanne : vous montez quand on laisse entrer l'eau, vous descendez quand on la laisse partir, et la garnison y lit l'heure.",
+          "Des semaines plus tard, des pilleurs de tombes retrouvent la lampe de Ramza. Elle brûle encore. Ce qu'il est advenu là-dessous du dramaturge, personne ne l'apprend. On remarque seulement que la nuit, les puits du désert résonnent comme des sabots, et que le bruit monte d'en bas, de Dalmasca jusqu'à la mer, par tous ces vieux conduits que nul n'a jamais cartographiés."
+        ],
+        "title": "L'horloge de Rofocale",
+        "reason": "Rofocale a paradé, vous au bout de sa lance, puis vous a pendu à une vanne"
+      },
+      "zh": {
+        "background": [
+          "死去的城市底下，水还在流。加兰赛兹水路比达尔马斯卡王国还要古老，一代又一代人接着往下挖，以至于从来没有谁手里有过完整的图纸。从前，孩子们互相打赌看谁敢爬下来。炮艇来的那天，下来的是一户又一户的人家。拉姆萨提着灯走在前面，在他们留下的东西之间落脚，每一步都格外小心。",
+          "他父亲的踪迹通向更深处，而有什么东西横在了路上。蹄声敲在湿漉漉的石板上，不慌不忙，从四面八方同时传来。古老故事里的人马王洛弗卡勒把这片地道当作自己的领土，恶魔是他的守军，黑暗是他的城墙。他不要贡品，也不放行。他举起一杆船篙那么长的骑枪，声音顺着水渠滚滚而来，像一池水被放空：这是朕的路。朕倒想知道，是谁在上面走。"
+        ],
+        "defeat": [
+          "他隐入黑暗，蹄声从四面八方涌来。有四个他，然后只剩一个，而那一个就在你背后。你先感到那一下撞击，随后才听见奔驰的声音。骑枪再举起来时，枪尖上挂着你，它穿过你的护具，把你挑得像篱笆上的一块破布。他小跑着带你把领土参观了个遍。地方很大，低矮的拱门也很多。",
+          "恶魔们在走道两旁列队嚎叫。洛弗卡勒最爱阅兵，便赏了它们一场：沿着大水渠跑到头再跑回来，先是快步，后是飞奔。他每次掉头，你就远远地甩出去，从墙上撞下一盏灯来。护具扯断了，他也不停，径直从你身上踏了过去。踏完兴致正好，又转回来再踏一遍，只为听那一声水响。",
+          "“做国王的，到底还是得收点贡品。”说着，他让队长们自己挑。恶魔喜欢亮闪闪的东西。一个把你的胸甲扣在头上，一个拿你的腰带在尾巴上打了个结。至于你，他们捆住脚跟，把你吊在水闸上。放水进来你就升上去，排水出去你就沉下来，守军靠这个看时辰。",
+          "几个星期后，盗墓贼捡到了拉姆萨的灯，灯还亮着。地底下那位剧作家究竟遭遇了什么，没有人知道。人们只是发觉，沙漠里的水井到了夜里会传出马蹄般的声响。那声音从底下升上来，沿着所有没人画进图纸的古老管道，从达尔马斯卡一直响到海边。"
+        ],
+        "title": "人马王的水钟",
+        "reason": "洛弗卡勒用枪尖挑着你阅兵，再把你吊上水闸当报时的"
+      }
+    }
+  },
+  {
+    "battles": [2147483699],
+    "note": "The Temple of the Fist - the spirit of Ivon Coeurlfist. A trial, not murder: disgrace.",
+    "text": {
+      "en": {
+        "background": [
+          "Ortwin would not let her go up alone, and he was right. The mountain above Rhalgr's Reach was never meant to be climbed by anyone who had not bled for it. The Mad King razed the Temple of the Fist and scattered its monks, but nobody told the traps. Marjorie, who has read every book on the order and has never been in a fight, has been taking notes since the first falling boulder.",
+          "She has brought you here to meet a dead man. Scripture has it that the greatest monk who ever trained on this peak still trains on it. Ivon Coeurlfist wandered the mountains to fight coeurls until he moved as they do, and when his body was used up, he did not let that stop him. In the innermost hall, the Closed Fist, dust lifts from the floor in a slow spiral. A man-shaped light settles into its stance, fists low. He has waited a long time for somebody to get this far. He looks so pleased."
+        ],
+        "defeat": [
+          "He stops looking pleased fairly soon. He opens with a courteous flurry, the sort of thing one throws at a guest, and you walk into all of it. He frowns, slows down, and shows you the next one twice before he throws it. You walk into that too. The kick that ends it is hardly a technique at all. He looks at his foot afterward as if it had been rude.",
+          "Ivon does not finish you off. He crouches, lifts your wrist between two fingers and lets it fall, and slaps your elbow into the position where it should have been. It flops. He tries the other elbow. He sits down cross-legged beside you and waits for the second round, for an hour, for two, as patient as only the dead can be. Then he sighs, and a wind goes through the hall, picks you up, and carries you out.",
+          "You come down all three hundred steps, and each has its trap, and each trap that failed to catch you on the way up gets its chance. The four-armed golem on the landing bats you on without turning its head. At the bottom Hrotmar is just telling two Resistance recruits that no one unworthy ever returns from the temple. You roll to a stop against his shin.",
+          "Marjorie publishes. She is a conscientious scholar and leaves nothing out. Chapter nine, in which the Warrior of Light is sent home, becomes required reading, with diagrams. The monks used to name their ranks for beasts, and the young people training in the Reach that spring invent a new lowest one, named for you. And up in the Closed Fist a light still sits with its chin in its hand, and it has stopped listening for footsteps."
+        ],
+        "title": "Below the Lowest Rank",
+        "reason": "Ivon waited two hours for you to get up, then swept you down the stairs"
+      },
+      "ja": {
+        "background": [
+          "独りでは行かせられない、とオートウィンが言ったのは正しかった。ラールガーズリーチの上にそびえるこの山は、血を流す覚悟のない者が登るようにはできていない。廃王が星導山寺院を焼き、モンクたちを散らしたあとも、罠のほうには誰も知らせなかったのだ。教団の書物は残らず読んだが喧嘩ひとつしたことのないマージョリーは、最初の落石からずっと書き留めている。",
+          "彼女があなたを連れてきたのは、死者に会わせるためだ。この峰で修行した最も偉大なモンクは、今なお修行を続けているという。双豹のイヴォンは山々をさすらってクァールと戦い、ついには彼らのように動き、肉体を使い果たしても、それをやめる理由とは考えなかった。最奥の本殿で、床の埃がゆっくりと渦を巻いて立ちのぼる。人の形をした光が、拳を低く構えた。ここまで来る者を、ずいぶん長く待っていた。実に、嬉しそうだった。"
+        ],
+        "defeat": [
+          "嬉しそうな顔は、長くはもたなかった。まずは客への挨拶代わりに軽い連撃を放ち、あなたはその全部を喰らった。イヴォンは眉をひそめ、速度を落とし、次の技は二度も見本を見せてから放った。それも喰らった。決め手になった蹴りは、技と呼ぶほどのものですらない。彼は、足のほうが無礼を働いたかのように、自分の足をまじまじと見た。",
+          "とどめは刺さない。屈み込み、二本の指で手首をつまみ上げ、離した。落ちた。肘をぴしゃりと叩き、本来あるべき位置に直してやる。くたりと垂れた。反対の肘でも試した。それから隣に胡坐をかき、二本目を待つ。一時間。二時間。死者にしかできない気の長さで。やがてため息をつくと、広間を風が抜け、あなたを持ち上げて外へ運び出した。",
+          "三百段の石段を、あなたは残らず転がり落ちた。段ごとに罠があり、登るときに仕留め損ねた罠のひとつひとつが、ここで雪辱を果たした。踊り場では四本腕のゴーレムが、振り向きもせずに先へ打ち送る。麓ではフロットマルが、解放軍の新兵二人に、ふさわしくない者は決して寺院から戻らないのだと語り聞かせているところだった。あなたは、その脛に当たって止まった。",
+          "マージョリーは本を出した。良心的な学者なので、何ひとつ省かなかった。光の戦士が追い返される第九章は図解つきで、必読の書となった。モンクの位階は獣の名で呼ばれる。その春、ラールガーズリーチの若者たちは一番下にもう一つ位を足し、あなたの名をつけた。そして本殿では、光が頬杖をついて座っている。もう、足音に耳を澄ましてはいない。"
+        ],
+        "title": "最下位のさらに下",
+        "reason": "イヴォンに二時間も立つのを待たれ、ため息ひとつで石段を落とされた"
+      },
+      "de": {
+        "background": [
+          "Ortwin wollte sie nicht allein gehen lassen, und er hatte recht. Der Berg über Rhalgrs Wacht ist nicht dafür gemacht, dass ihn jemand besteigt, der nicht dafür geblutet hat. Der Tyrannenkönig hat den Tempel der Faust niedergebrannt und seine Mönche zerstreut, nur den Fallen hat es niemand gesagt. Marjorie, die jedes Buch über den Orden gelesen und noch nie gekämpft hat, schreibt seit dem ersten Steinschlag mit.",
+          "Sie hat dich hergebracht, damit du einen Toten triffst. Der größte Mönch, der je auf diesem Gipfel trainierte, trainiert den Schriften zufolge noch immer. Ivon Coeurlfaust zog durch die Berge und kämpfte gegen Coeurls, bis er sich bewegte wie sie, und als sein Körper aufgebraucht war, sah er darin keinen Grund aufzuhören. Im innersten Saal, der Geschlossenen Faust, hebt sich der Staub in einer langsamen Spirale. Ein Licht in Menschengestalt geht in Stellung, die Fäuste tief. Er hat lange darauf gewartet, dass es jemand bis hierher schafft. Er sieht so erfreut aus."
+        ],
+        "defeat": [
+          "Das legt sich ziemlich schnell. Er eröffnet mit einer höflichen Schlagfolge, wie man sie einem Gast anbietet, und du läufst in jeden einzelnen Schlag hinein. Er runzelt die Stirn, wird langsamer und macht dir die nächste Technik zweimal vor, bevor er sie anbringt. Auch in die läufst du hinein. Der Tritt, der es beendet, verdient kaum den Namen Technik. Er betrachtet danach seinen Fuß, als hätte der sich danebenbenommen.",
+          "Ivon gibt dir nicht den Rest. Er hockt sich hin, hebt dein Handgelenk mit zwei Fingern an, lässt es fallen und klopft dir den Ellbogen dorthin, wo er hätte sein sollen. Er klappt weg. Er versucht es mit dem anderen. Dann setzt er sich im Schneidersitz neben dich und wartet auf die zweite Runde, eine Stunde, zwei Stunden, so geduldig, wie es nur Tote können. Schließlich seufzt er, und ein Wind geht durch den Saal, hebt dich auf und trägt dich hinaus.",
+          "Du kommst alle dreihundert Stufen hinunter, und jede hat ihre Falle, und jede Falle, die dich auf dem Hinweg verfehlt hat, bekommt ihre zweite Gelegenheit. Der vierarmige Golem auf dem Absatz schlägt dich weiter, ohne den Kopf zu drehen. Unten erklärt Hrotmar gerade zwei Rekruten des Widerstands, dass kein Unwürdiger je aus dem Tempel zurückkehrt. Du rollst gegen sein Schienbein und bleibst liegen.",
+          "Marjorie veröffentlicht. Sie ist eine gewissenhafte Gelehrte und lässt nichts aus. Kapitel neun, in dem die Legende Eorzeas heimgeschickt wird, gehört bald zur Pflichtlektüre, mit Abbildungen. Die Mönche benannten ihre Ränge nach Tieren, und die jungen Leute, die in diesem Frühjahr in Rhalgrs Wacht trainieren, erfinden einen neuen untersten und geben ihm deinen Namen. Oben aber, in der Geschlossenen Faust, sitzt ein Licht, das Kinn in die Hand gestützt, und horcht nicht mehr auf Schritte."
+        ],
+        "title": "Noch unter dem letzten Rang",
+        "reason": "Ivon wartete zwei Stunden auf dich und fegte dich dann die Treppe hinunter"
+      },
+      "fr": {
+        "background": [
+          "Ortwin refusait qu'elle monte seule, et il avait raison. La montagne qui domine L'Étendue de Rhalgr n'a jamais été faite pour qui n'a pas versé son sang. Le roi tyran a rasé le Temple du Poing et dispersé ses moines, mais personne n'a prévenu les pièges. Marjorie, qui a lu tous les livres sur l'ordre et ne s'est jamais battue, prend des notes depuis le premier éboulement.",
+          "Elle vous a amené ici pour rencontrer un mort. Selon les écritures, le plus grand moine qui se soit entraîné sur ce sommet s'y entraîne toujours. Ivon le Coeurl parcourait les monts pour affronter les coeurls, jusqu'à bouger comme eux, et quand son corps fut usé, il n'y vit pas une raison d'arrêter. Dans la salle la plus reculée, le Poing fermé, la poussière s'élève en lente spirale. Une lumière à forme humaine se met en garde, les poings bas. Il attend depuis longtemps que quelqu'un arrive jusqu'ici. Il a l'air si content."
+        ],
+        "defeat": [
+          "Cela ne dure guère. Il ouvre par un enchaînement de politesse, de ceux que l'on offre à un invité, et vous encaissez tout. Il fronce les sourcils, ralentit, et vous montre deux fois la technique suivante avant de la porter. Vous l'encaissez aussi. Le coup de pied qui met fin au combat mérite à peine le nom de technique. Ivon regarde ensuite son pied comme si celui-ci avait manqué de savoir-vivre.",
+          "Il ne vous achève pas. Il s'accroupit, soulève votre poignet entre deux doigts, le laisse retomber, puis, d'une tape, replace votre coude là où il aurait dû se trouver. Le coude s'affaisse. Il essaie avec l'autre. Il s'assoit en tailleur près de vous et attend la deuxième reprise, une heure, deux heures, avec cette patience que seuls possèdent les morts. Enfin il soupire, et un vent traverse la salle, vous soulève et vous emporte dehors.",
+          "Vous dévalez les trois cents marches. Chacune a son piège, et chaque piège qui vous avait manqué à la montée obtient sa revanche. Sur le palier, le golem à quatre bras vous relance sans même tourner la tête. En bas, Hrotmar explique justement à deux recrues de la résistance que nul indigne n'est jamais revenu du temple. Vous finissez votre course contre son tibia.",
+          "Marjorie publie. C'est une érudite consciencieuse, elle n'omet rien. Le chapitre neuf, où la légende d'Éorzéa se fait renvoyer chez elle, devient une lecture obligatoire, schémas à l'appui. Les moines donnaient à leurs rangs des noms de bêtes, et les jeunes qui s'entraînent ce printemps-là à L'Étendue de Rhalgr en inventent un nouveau, tout en bas, qui porte le vôtre. Là-haut, dans le Poing fermé, une lumière est toujours assise, le menton dans la main. Elle ne guette plus les pas."
+        ],
+        "title": "Sous le dernier rang",
+        "reason": "Ivon vous a attendu deux heures, puis balayé jusqu'au bas des marches"
+      },
+      "zh": {
+        "background": [
+          "奥特维恩不肯让她一个人上山，他是对的。神拳痕上头的这座山，本来就不是给没流过血的人爬的。废王烧毁了星导寺，赶散了武僧，却没有人去通知那些机关。马乔丽读遍了有关这个教派的书，却从没跟人动过手，从第一块落石起她就没停过笔。",
+          "她带你来，是为了见一个死人。经书上说，在这座山峰上修行过的最伟大的武僧，至今仍在修行。双豹伊沃恩走遍群山，与凶豹搏斗，直到自己的身法也和它们一样。等到肉身用坏了，他也没觉得这是停下来的理由。最深处的大殿里，地上的灰尘缓缓盘旋而起，一个人形的光影压低双拳，摆好了架势。他等了很久，才等到有人走到这里。看上去，他高兴极了。"
+        ],
+        "defeat": [
+          "这份高兴没能维持多久。他先来了一套客客气气的连打，算是待客之道，你一拳不漏地全挨了。他皱起眉头，放慢动作，把下一招先比划了两遍才打过来，你照样挨了。了结这一场的那一脚，几乎算不上什么招式。他事后盯着自己的脚看了半天，仿佛是那只脚失了礼。",
+          "伊沃恩没有取你性命。他蹲下来，用两根指头拎起你的手腕，松开，手腕掉了下去。他又拍拍你的胳膊肘，拍到它本该在的位置，胳膊肘一软，垂了下去。他换另一边试了试。然后他在你旁边盘腿坐下，等着打第二场，等了一个钟头，又等了一个钟头，那份耐心只有死人才有。最后他叹了口气，一阵风穿过大殿，把你托起来送了出去。",
+          "三百级石阶，你一级不落地滚了下来。每一级都有机关，上山时没能逮住你的那些，这回全都补上了。平台上那尊四条胳膊的石人头也不回，随手把你往下一拨。山脚下，赫罗特马尔正在告诉两个解放军新兵，凡是不配的人，从来没有一个能从寺里回来。你骨碌碌滚到他的小腿边，停住了。",
+          "马乔丽出了书。她是个认真负责的学者，一个细节都没有省略。光之战士被打发回家的第九章附有图解，成了必读篇目。武僧的位阶向来以野兽命名，那年春天在神拳痕练拳的年轻人在最底下又添了一级，用的是你的名字。而大殿里，那道光仍旧托着下巴坐着，已经不再留神听脚步声了。"
+        ],
+        "title": "垫底之下",
+        "reason": "伊沃恩等了你两个钟头，叹口气把你吹下了三百级石阶"
+      }
+    }
+  },
+  {
+    "battles": [2147549235],
+    "note": "The Temple of the Fist - Arbuda, the four-armed training golem",
+    "text": {
+      "en": {
+        "background": [
+          "The monks of Rhalgr did not believe in wasting a road. The way up to the Closed Fist is itself a curriculum, and whoever arrives at the top has passed. Twenty years of occupation have emptied the halls, broken the statues and let the goats in, but the lessons go on being taught, because nobody has ever told the teachers to stop.",
+          "The strictest of them stands in a round court halfway up the mountain. “That is Arbuda,” whispers Marjorie, and turns a page. “They made it to test their speed. The fastest had their names cut in stone.” The golem has four arms, a sword in each, and a serene face on which some long-ago novice has scratched a mustache. Beside it a water clock drips into a bowl. It has been dripping for twenty years with nobody to time. As your foot crosses the line, the bowl empties itself, and four swords go up at once."
+        ],
+        "defeat": [
+          "Left and right, says one pair of arms. Front and back, says the other. You learn it just in time to be standing at a corner when all four change their minds. The flat of a sword takes you under the ribs, the next receives you in the air, and for some moments you travel around Arbuda in a circle without once touching the ground, passed from hand to hand to hand to hand.",
+          "Then it puts you down on the line. It has a schedule. The bowl empties, the swords go up, the trainee has not moved, and Arbuda strikes the trainee. The bowl empties. All afternoon it goes on like that, with the same even diligence, and Marjorie, who shouted at first, then begged, finally sits down behind a pillar with her hands over her ears and counts, because counting is what she does when she is frightened. She gets to two hundred and six.",
+          "At sunset the golem proceeds to the closing ceremony. It drags you to the wall of honor, presses your limp hand against the stone to leave a print, and chisels a time beside it. The place for the figure is too small. It has to go on onto the next stone, and the next. Your weapon is hung up on the rack for lost property, among wooden practice swords and one child's sandal.",
+          "In spring new pupils come up the mountain, farm children from the Peaks who want to defend their villages. They read the wall from the top, the great names, down to the bottom, where the long row of numerals is. They ask whose that is. Then most of them turn round and go home, and when the Empire marches again, there is no one in those villages who ever learned to make a fist."
+        ],
+        "title": "The Slowest Time on Record",
+        "reason": "Arbuda repeated the lesson two hundred times and carved your time in stone"
+      },
+      "ja": {
+        "background": [
+          "ラールガー星導教のモンクは、道を遊ばせておくのを嫌った。本殿へ登る道そのものが稽古であり、頂に着いた者は及第したということだ。二十年の占領で堂は空になり、像は砕かれ、山羊が入り込んだが、授業だけは今も続いている。やめてよいと、誰も教師に告げなかったのだ。",
+          "いちばん厳しい教師は、山の中腹の円い庭に立っていた。「あれがアブダです」と、マージョリーが頁をめくりながら囁く。「速さを試すために造られたんです。最速の者は、石に名を刻まれて」。腕は四本、剣も四本。穏やかな顔には、遠い昔の新入りが引っ掻いた髭が残っている。傍らでは水時計が鉢に滴を落としていた。計る相手もないまま、二十年。あなたの足が線を越えた瞬間、鉢がひとりでに空になり、四本の剣が一斉に上がった。"
+        ],
+        "defeat": [
+          "一組の腕は、左右だと言う。もう一組は、前後だと言う。ようやく飲み込んで角に立ったとき、四本とも気が変わった。剣の腹が脇の下をすくい上げ、次の剣が宙で受け止める。しばらくの間あなたは一度も地を踏まずにアブダのまわりを巡った。手から手へ、手から手へと渡されながら。",
+          "それから線の上に下ろされた。日課というものがあるのだ。鉢が空になり、剣が上がり、弟子は動かず、アブダは弟子を打つ。鉢が空になる。午後いっぱい、むらのない勤勉さでそれが続いた。初めは怒鳴り、やがて泣いて頼んだマージョリーは、しまいに柱の陰に座り込み、耳を塞いで数を数えた。怖いときは数える癖なのだ。二百六まで数えた。",
+          "日が沈むと、ゴーレムは修了の式に移る。あなたを誉れの壁まで引きずり、力の抜けた掌を石に押しつけて手形を取り、その横に記録を彫りつけた。欄が足りない。数字は隣の石へ、そのまた隣へとはみ出していく。武器は、木剣や子供の草履の片方と並べて、忘れ物の棚に掛けられた。",
+          "春になると、新しい弟子たちが山を登ってくる。村を守りたいという、山岳地帯の農家の子らだ。壁を上から、偉大な名前から順に読んでいき、一番下の、長い長い数字の列にたどり着く。これは誰のですか、と尋ねる。そしてほとんどが踵を返し、家へ帰った。帝国が再び攻め寄せた日、それらの村には、拳の握り方を知る者が一人もいなかった。"
+        ],
+        "title": "史上最遅の記録",
+        "reason": "アブダに二百回も同じ稽古を繰り返され、記録を石に彫られた"
+      },
+      "de": {
+        "background": [
+          "Die Mönche Rhalgrs hielten nichts davon, einen Weg ungenutzt zu lassen. Der Aufstieg zur Geschlossenen Faust ist selbst der Lehrplan, und wer oben ankommt, hat bestanden. Zwanzig Jahre Besatzung haben die Hallen geleert, die Statuen zerschlagen und die Ziegen hereingelassen, doch der Unterricht geht weiter, weil niemand den Lehrern gesagt hat, dass sie aufhören dürfen.",
+          "Der strengste von ihnen steht auf halber Höhe in einem runden Hof. „Das ist Arbuda“, flüstert Marjorie und blättert um. „An ihm haben sie ihre Schnelligkeit geprüft. Die Namen der Schnellsten wurden in Stein gehauen.“ Der Golem hat vier Arme, in jeder Hand ein Schwert und ein heiteres Gesicht, in das ein Novize vor langer Zeit einen Schnurrbart geritzt hat. Daneben tropft eine Wasseruhr in ihre Schale, seit zwanzig Jahren, ohne dass jemand da gewesen wäre, dessen Zeit sie hätte nehmen können. Als dein Fuß die Linie überschreitet, leert sich die Schale von selbst, und vier Schwerter gehen gleichzeitig in die Höhe."
+        ],
+        "defeat": [
+          "Links und rechts, sagt das eine Paar Arme. Vorn und hinten, sagt das andere. Du begreifst es gerade rechtzeitig, um an einer Ecke zu stehen, als alle vier es sich anders überlegen. Eine flache Klinge erwischt dich unter den Rippen, die nächste nimmt dich in der Luft in Empfang, und eine Zeit lang reist du im Kreis um Arbuda herum, ohne ein einziges Mal den Boden zu berühren, von Hand zu Hand zu Hand zu Hand gereicht.",
+          "Dann stellt er dich auf die Linie zurück. Er hat einen Stundenplan. Die Schale leert sich, die Schwerter gehen hoch, der Prüfling hat sich nicht bewegt, also schlägt Arbuda den Prüfling. Die Schale leert sich. Den ganzen Nachmittag geht das so, mit immer gleichem Fleiß. Marjorie, die erst geschrien und dann gebettelt hat, setzt sich schließlich hinter eine Säule, hält sich die Ohren zu und zählt, denn wenn sie Angst hat, zählt sie. Sie kommt bis zweihundertsechs.",
+          "Bei Sonnenuntergang schreitet der Golem zur Abschlussfeier. Er schleift dich zur Ehrenwand, drückt deine schlaffe Hand für den Abdruck gegen den Stein und meißelt die Zeit daneben. Das Feld ist zu klein. Die Zahl muss auf den nächsten Stein ausweichen und auf den übernächsten. Deine Waffe hängt er an den Haken für Fundsachen, zwischen Holzschwerter und eine einzelne Kindersandale.",
+          "Im Frühjahr kommen neue Schüler den Berg herauf, Bauernkinder aus dem Hochland, die ihre Dörfer verteidigen wollen. Sie lesen die Wand von oben, wo die großen Namen stehen, bis nach unten, wo die lange Zahlenreihe ist. Sie fragen, wessen Zeit das ist. Dann machen die meisten kehrt und gehen nach Hause, und als das Kaiserreich wieder marschiert, gibt es in diesen Dörfern niemanden, der je gelernt hätte, eine Faust zu machen."
+        ],
+        "title": "Die schlechteste Zeit",
+        "reason": "Arbuda prüfte dich zweihundertmal und meißelte deine Zeit in Stein"
+      },
+      "fr": {
+        "background": [
+          "Les moines de Rhalgr n'aimaient pas qu'un chemin reste sans emploi. La montée vers le Poing fermé est elle-même un enseignement, et qui parvient au sommet a réussi. Vingt ans d'occupation ont vidé les salles, brisé les statues et laissé entrer les chèvres, mais les cours continuent, car personne n'a dit aux professeurs d'arrêter.",
+          "Le plus sévère d'entre eux se dresse dans une cour ronde, à mi-pente. « C'est Arbuda, chuchote Marjorie en tournant une page. On l'a construit pour mesurer la rapidité. Les plus vifs avaient leur nom gravé dans la pierre. » Le golem a quatre bras, quatre épées et un visage serein sur lequel un novice d'autrefois a griffonné une moustache. À côté, une horloge à eau goutte dans sa coupe. Elle goutte ainsi depuis vingt ans sans avoir personne à chronométrer. À l'instant où votre pied franchit la ligne, la coupe se vide d'elle-même, et quatre lames se lèvent ensemble."
+        ],
+        "defeat": [
+          "À gauche et à droite, annonce une paire de bras. Devant et derrière, annonce l'autre. Vous comprenez juste à temps pour occuper un angle au moment où les quatre changent d'avis. Un plat d'épée vous cueille sous les côtes, le suivant vous réceptionne en l'air, et pendant un moment vous faites le tour d'Arbuda sans toucher terre une seule fois, passant de main en main en main en main.",
+          "Puis il vous repose sur la ligne. Il a un emploi du temps. La coupe se vide, les épées se lèvent, l'élève n'a pas bougé, donc Arbuda frappe l'élève. La coupe se vide. Cela dure tout l'après-midi, avec une application toujours égale. Marjorie, qui a d'abord crié, puis supplié, finit par s'asseoir derrière un pilier, les mains sur les oreilles, et compte, parce que c'est ce qu'elle fait quand elle a peur. Elle arrive à deux cent six.",
+          "Au coucher du soleil, le golem passe à la cérémonie de clôture. Il vous traîne jusqu'au mur d'honneur, presse votre main molle contre la pierre pour en garder l'empreinte et cisèle votre temps à côté. La case est trop petite. Le nombre doit déborder sur la pierre voisine, puis sur la suivante. Votre arme est accrochée au râtelier des objets trouvés, entre des sabres de bois et une sandale d'enfant.",
+          "Au printemps, de nouveaux élèves gravissent la montagne, des enfants de paysans venus des Pics, qui veulent défendre leurs villages. Ils lisent le mur depuis le haut, où sont les grands noms, jusqu'en bas, où s'étire la longue suite de chiffres. Ils demandent à qui elle appartient. Alors la plupart font demi-tour. Et quand l'Empire se remet en marche, il n'y a plus personne, dans ces villages, qui ait un jour appris à serrer le poing."
+        ],
+        "title": "Le pire temps jamais gravé",
+        "reason": "Arbuda a répété la leçon deux cents fois et gravé votre temps au mur"
+      },
+      "zh": {
+        "background": [
+          "拉尔戈的武僧见不得一条路白白闲着。通往大殿的山道本身就是课程，能走到山顶的人就算及格。二十年的占领让殿堂空了，神像碎了，连山羊都跑了进来，可课还在照常上，因为从来没有人通知老师可以下课。",
+          "最严厉的那位老师站在半山腰的圆形庭院里。“那就是额部陀，”马乔丽翻过一页，压低声音说，“造它是为了考较速度。最快的人，名字会刻在石头上。”石人有四条胳膊，四把剑，一张安详的脸，脸上还留着不知哪年哪月某个新弟子划上去的两撇胡子。旁边的水钟一滴一滴落进钵里，滴了二十年，始终没有人可以计时。你的脚刚迈过那条线，钵里的水便自己倒空，四把剑同时举了起来。"
+        ],
+        "defeat": [
+          "一对胳膊说：左右。另一对说：前后。你好不容易弄明白，刚站到角落里，四条胳膊却一齐改了主意。一面剑身从肋下把你兜起来，下一面在半空把你接住，有好一阵子，你绕着额部陀转圈，脚一次也没有沾地，从这只手传到那只手，再传到那只手，再传到那只手。",
+          "然后它把你放回线上。课程表是定好的。水钵倒空，剑举起来，学员没有动，于是额部陀打学员。水钵倒空。整整一个下午都是如此，勤勤恳恳，一下也不马虎。马乔丽起初大喊，后来哀求，最后躲到柱子后面坐下，捂着耳朵数数，她一害怕就会数数。她数到了二百零六。",
+          "太阳落山，石人开始举行结业仪式。它把你拖到荣誉墙前，拉起你软绵绵的手往石头上按了个掌印，再在旁边凿上成绩。格子太小，数字写不下，只好占到隔壁那块石头上，又占到隔壁的隔壁。你的武器被挂上了失物架，左右是几把木剑和一只小孩的凉鞋。",
+          "开春以后，新弟子上山来了，都是山区农家的孩子，想学本事保卫村子。他们从墙的最上面，从那些响当当的名字读起，一直读到最底下那一长串数字。他们问，这是谁的成绩？随后，大多数人转身回了家。等帝国的军队再次开来，那些村子里，没有一个人学过怎么握拳头。"
+        ],
+        "title": "史上最慢纪录",
+        "reason": "额部陀让你重修了两百遍，再把你的成绩凿在墙上"
+      }
+    }
+  },
+  {
+    "battles": [2147614771],
+    "note": "The Temple of the Fist - the coeurls Sruti and Smriti on the mountain path",
+    "text": {
+      "en": {
+        "background": [
+          "“Did you know,” says Marjorie, two steps behind you, “that coeurls can knock down a chocobo with their whiskers alone?” She has been telling you such things since the bottom of the mountain. The path to the Temple of the Fist winds between leaning towers and dead lanterns, and where the monks once jogged up in rows, the grass now stands chest-high and has been flattened, here and there, by something heavy lying down.",
+          "The order held the coeurl in great honor. A legendary brother of theirs learned to fight by hunting the beasts, and it would appear that the beasts have learned from that too. The one blocking the path is named Sruti in the old chronicles, after that which is heard. It is sitting quite upright, with its tail around its paws, and sparks are running up and down its whiskers. Its sister Smriti, that which is remembered, is not mentioned until a few pages later. Marjorie has not got to that page yet."
+        ],
+        "defeat": [
+          "You are doing well against the one in front. The other lands on your back. There is a crack, every hair on your body stands up, and your legs simply resign. Sruti sits down again and watches with interest. Then she puts out a paw and gives you a push. You roll a little. She gives you another push, from the other side.",
+          "It would be easier to bear if they were hungry. They have eaten; they are merely bored, and it is a long afternoon. They bat you back and forth between them, at first gently. They let you lie and look away, as if you no longer mattered, and pounce the moment the wind stirs your cloak. Smriti throws you up with her whiskers and catches you by the pack. When one sister wants you, the other wants you too, and so for a time you are also a rope.",
+          "Your gear comes off on its own, a strap here, a buckle there, until it lies strewn down the slope for half a malm, each piece with neat little tooth marks. The boots are good for chewing. What is left of you they carry up to the den, set down before three kittens, and nudge with an encouraging nose. The kittens practice until it gets dark. They are clumsy, but they have the whole summer.",
+          "Marjorie saw it all from the roof of a shrine, where she spends two days. She is the one who tells them in the Reach, and the people there are kind about it, and somebody puts up a gate across the path. No one ever goes up to the temple again. So nobody hears the old master up there, still warming up each morning for a guest, and what he could have taught Ala Mhigo is lost for good."
+        ],
+        "title": "The Kittens' First Lesson",
+        "reason": "Two coeurls toyed with you all afternoon, then gave you to their young"
+      },
+      "ja": {
+        "background": [
+          "「ご存じですか」と、二歩後ろからマージョリーが言う。「クァールは、髭だけでチョコボを倒せるんですよ」。麓からずっとこの調子だ。星導山寺院への道は、傾いた塔と火の消えた灯籠の間を縫って登っていく。かつてモンクたちが列をなして駆け上がった石畳には、いまは胸まで草が茂り、ところどころ、何か重いものが寝そべった跡に倒れていた。",
+          "教団はクァールを敬った。伝説の門弟が、この獣を追って戦い方を学んだからだ。どうやら、獣のほうもそこから学んだらしい。道を塞いでいる一頭は、古い記録に「聞かれしもの」シュルティの名で出てくる。前足に尾を巻きつけ、行儀よく座っていて、髭を火花が行ったり来たりしていた。その姉妹、「記憶されしもの」スムリティの記述は、数頁あとになる。マージョリーは、まだその頁まで読んでいなかった。"
+        ],
+        "defeat": [
+          "目の前の一頭には、よく戦えていた。もう一頭は背中に降ってきた。ぱちんと音がして全身の毛が逆立ち、両足がそろって職を辞した。シュルティは座り直し、興味深げに眺めている。それから前足を伸ばして、ちょいと押した。あなたは少し転がる。今度は反対側から、ちょいと押した。",
+          "腹を空かせているのなら、まだ諦めもつく。だが食事は済ませていた。ただ退屈で、午後は長い。二頭は初めのうち、そっと、あなたを打ち合って遊んだ。放り出して、もう興味はないというふうにそっぽを向き、風が外套を揺らした途端に飛びかかる。スムリティが髭で跳ね上げ、背嚢をくわえて受け止める。片方が欲しがればもう片方も欲しくなるもので、しばらくは綱引きの綱にもされた。",
+          "装備はひとりでに外れていった。ここで革帯、あそこで留め金。半マルムの斜面に点々と散らばり、どれにも小さな歯形が行儀よく並んでいる。靴は噛み心地がよかった。残ったあなたは巣へ運ばれ、三匹の仔の前に置かれて、さあおやり、と鼻先で押し出された。仔らは暗くなるまで練習した。まだ下手だが、夏はまるごと残っている。",
+          "祠の屋根からすべてを見届けたマージョリーは、そこで二日を過ごした。ラールガーズリーチの人々に話したのも彼女だ。みな優しく聞いてくれて、誰かが登り口に柵を立てた。以来、寺院へ登る者はいない。だから誰も聞かない。山の上で老いた達人が、来客のために毎朝体をほぐしている音を。彼がアラミゴに教えられたはずのことは、これで永久に失われた。"
+        ],
+        "title": "仔豹のおもちゃ",
+        "reason": "二頭のクァールに半日転がされ、仔の狩りの練習台に回された"
+      },
+      "de": {
+        "background": [
+          "„Wusstest du“, sagt Marjorie zwei Schritte hinter dir, „dass ein Coeurl allein mit den Schnurrhaaren einen Chocobo umwerfen kann?“ So geht das seit dem Fuß des Berges. Der Pfad zum Tempel der Faust schlängelt sich zwischen schiefen Türmen und erloschenen Laternen empor, und wo einst Mönche in Reihen hinaufliefen, steht das Gras jetzt brusthoch, hier und da plattgedrückt von etwas Schwerem, das sich hingelegt hat.",
+          "Der Orden hielt den Coeurl in hohen Ehren. Ein sagenhafter Bruder lernte das Kämpfen, indem er den Tieren nachstellte, und wie es scheint, haben auch die Tiere etwas daraus gelernt. Das eine, das den Pfad versperrt, heißt in den alten Chroniken Sruti, das Gehörte. Es sitzt ganz aufrecht da, den Schwanz um die Pfoten gelegt, und Funken laufen ihm die Schnurrhaare hinauf und hinunter. Seine Schwester Smriti, das Erinnerte, wird erst ein paar Seiten später erwähnt. So weit ist Marjorie noch nicht."
+        ],
+        "defeat": [
+          "Gegen das Tier vor dir schlägst du dich gut. Das andere landet auf deinem Rücken. Es knallt, dir stehen alle Haare zu Berge, und deine Beine reichen einfach die Kündigung ein. Sruti setzt sich wieder hin und sieht interessiert zu. Dann streckt sie eine Pfote aus und gibt dir einen Schubs. Du rollst ein Stück. Sie gibt dir noch einen Schubs, diesmal von der anderen Seite.",
+          "Es wäre leichter zu ertragen, wenn sie Hunger hätten. Sie haben aber schon gefressen. Sie langweilen sich bloß, und der Nachmittag ist lang. Sie stupsen dich zwischen sich hin und her, anfangs noch sachte. Sie lassen dich liegen und schauen weg, als wärst du ihnen gleichgültig, und springen, sobald der Wind an deinem Umhang zupft. Smriti wirft dich mit den Schnurrhaaren hoch und fängt dich am Rucksack auf. Was die eine Schwester will, will auch die andere, und so bist du zwischendurch auch einmal ein Seil.",
+          "Die Ausrüstung geht ganz von selbst ab, hier ein Riemen, da eine Schnalle, bis sie eine halbe Malme weit über den Hang verstreut liegt, jedes Stück mit einer säuberlichen Reihe von Zahnabdrücken. Die Stiefel kauen sich gut. Was von dir übrig ist, tragen sie hinauf in den Bau, legen es drei Jungen vor und schieben es ihnen aufmunternd mit der Nase hin. Die Kleinen üben, bis es dunkel wird. Noch sind sie tapsig, aber sie haben den ganzen Sommer.",
+          "Marjorie hat alles vom Dach eines Schreins aus gesehen, auf dem sie zwei Tage verbringt. Sie ist es auch, die es in Rhalgrs Wacht erzählt. Die Leute dort sind sehr freundlich zu ihr, und jemand stellt ein Gatter quer über den Pfad. Zum Tempel steigt nie wieder jemand hinauf. Also hört auch niemand den alten Meister, der sich dort oben jeden Morgen für einen Gast aufwärmt, und was er Ala Mhigo hätte beibringen können, ist für immer verloren."
+        ],
+        "title": "Spielzeug für die Kleinen",
+        "reason": "Zwei Coeurls spielten mit dir und gaben dich an ihre Jungen weiter"
+      },
+      "fr": {
+        "background": [
+          "« Saviez-vous, dit Marjorie deux pas derrière vous, qu'un coeurl peut renverser un chocobo rien qu'avec ses moustaches ? » Elle vous raconte ce genre de choses depuis le pied de la montagne. Le sentier du Temple du Poing serpente entre des tours penchées et des lanternes éteintes. Là où les moines montaient jadis en rang au pas de course, l'herbe arrive maintenant à la poitrine, couchée par endroits sous quelque chose de lourd qui s'y est allongé.",
+          "L'ordre tenait le coeurl en grand honneur. Un de ses frères légendaires apprit à se battre en traquant ces fauves, et il semble que les fauves aient, eux aussi, retenu la leçon. Celui qui barre le sentier se nomme Sruti dans les vieilles chroniques, ce que l'on entend. Il est assis bien droit, la queue enroulée autour des pattes, et des étincelles montent et descendent le long de ses moustaches. Sa sœur Smriti, ce dont on se souvient, n'est citée que quelques pages plus loin. Marjorie n'en est pas encore à cette page."
+        ],
+        "defeat": [
+          "Contre celui de devant, vous vous défendez bien. L'autre vous tombe sur le dos. Un claquement, tous vos poils se dressent, et vos jambes donnent tout simplement leur démission. Sruti se rassoit et observe avec intérêt. Puis elle avance une patte et vous pousse. Vous roulez un peu. Elle vous pousse de nouveau, de l'autre côté.",
+          "Ce serait plus facile à supporter si elles avaient faim. Mais elles ont mangé. Elles s'ennuient, voilà tout, et l'après-midi est long. Elles vous font rouler de l'une à l'autre, doucement d'abord. Elles vous laissent là, regardent ailleurs, comme si vous ne comptiez plus, et bondissent dès que le vent soulève votre cape. Smriti vous lance en l'air d'un coup de moustaches et vous rattrape par le sac. Ce que l'une veut, l'autre le veut aussi, si bien que vous servez également de corde.",
+          "Votre équipement s'en va tout seul, une sangle par-ci, une boucle par-là, et finit éparpillé sur un demi-malme de pente, chaque pièce ornée d'une rangée de petites marques de dents. Les bottes se mâchent bien. Ce qui reste de vous, elles le montent jusqu'à la tanière, le déposent devant trois petits et l'avancent vers eux d'un museau encourageant. Les petits s'exercent jusqu'à la nuit. Ils sont encore maladroits, mais ils ont tout l'été.",
+          "Marjorie a tout vu depuis le toit d'un sanctuaire, où elle passe deux jours. C'est elle qui l'annonce à L'Étendue de Rhalgr. Les gens y sont très gentils avec elle, et quelqu'un pose une barrière en travers du sentier. Plus personne ne monte au temple. Personne n'entend donc le vieux maître qui, là-haut, s'échauffe encore chaque matin pour un invité, et ce qu'il aurait pu enseigner à Ala Mhigo est perdu pour toujours."
+        ],
+        "title": "Le jouet des petits",
+        "reason": "Deux coeurls ont joué avec vous, puis vous ont légué à leurs petits"
+      },
+      "zh": {
+        "background": [
+          "“你知道吗，”马乔丽跟在你身后两步远的地方说，“凶豹光用胡须就能放倒一只陆行鸟。”从山脚起她就一直在讲这类事情。通往星导寺的山道在歪斜的高塔和熄灭的石灯之间盘绕而上，从前武僧们列队跑步登山的石板路，如今长满了齐胸高的草，草丛里东一块西一块地塌下去，是什么沉重的东西躺过的痕迹。",
+          "这个教派十分敬重凶豹。传说中有位武僧靠追猎这种野兽学会了搏斗，看样子，野兽也从中学到了不少。挡在路上的这一头，古籍里叫做“所闻”。它坐得端端正正，尾巴绕着前爪，火花在胡须上来回游走。它的姐妹“所忆”，要再过几页才提到。马乔丽还没有读到那一页。"
+        ],
+        "defeat": [
+          "面前这一头，你应付得很不错。另一头从天而降，落在你背上。啪的一声，你浑身汗毛倒竖，两条腿当场递了辞呈。所闻重新坐好，饶有兴致地看着你，然后伸出一只爪子，轻轻推了一下。你滚出去一小截。它又从另一边推了一下。",
+          "它们要是饿了，倒还好受些。可它们早就吃饱了，只是闲得无聊，而下午还长着呢。两姐妹把你拨过来拨过去，起初还挺温柔。它们把你晾在一边，扭头看别处，好像对你没了兴趣，等风刚把你的披风吹动一下，又猛扑上来。所忆用胡须把你挑到空中，再叼住背包接住。这个想要，那个也想要，于是有一阵子，你还当了拔河用的绳子。",
+          "装备自己就掉了，这里断根皮带，那里崩个搭扣，沿着山坡撒了半里地，每一件上都有一排整整齐齐的小牙印。靴子嚼起来最过瘾。剩下的你被叼回窝里，放在三只幼崽面前，母豹还用鼻尖往前拱了拱，以示鼓励。小家伙们一直练到天黑。它们还笨手笨脚的，不过整个夏天都有得练。",
+          "马乔丽躲在一座小庙的屋顶上看完了全程，在那上面待了两天两夜。回神拳痕报信的也是她，大伙儿待她很和气，有人在山道口架了道栅栏。从此再没有人上过山。于是也就没有人听见，那位老宗师仍旧每天清晨在山上活动筋骨，等着客人。他本可以教给阿拉米格的东西，就此永远失传了。"
+        ],
+        "title": "豹崽的第一课",
+        "reason": "两头凶豹把你拨弄了一下午，再叼回窝里给幼崽练手"
+      }
+    }
+  }
+]

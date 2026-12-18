@@ -1,0 +1,392 @@
+[
+  {
+    "battles": [
+      2147549212
+    ],
+    "note": "Sastasha (Hard) - Boss 1: Karlabos",
+    "text": {
+      "en": {
+        "background": [
+          "The Yellowjackets had held Sastasha ever since you drove the Serpent Reavers out of it, and they held it well, until something came up out of the sea one night and threw them onto the beach. Were they pirates? Were they fiends? The witnesses cannot agree. The party of adventurers sent in before you lasted just under a minute, and they are still lying on the sand outside, gasping like landed cod.",
+          "D'perjha wished you better luck. A few turns into the grotto the path is blocked by a shell as red as a warning lamp and broader than a wagon. Karlabos has moved in. Its claws could shear an anchor chain, its tail cracks like a ship's timber, and whatever its spittle touches goes on burning. It has already had one meal of adventurer today, interrupted halfway. It clacks in your direction, as if to say that the kitchen is open again."
+        ],
+        "defeat": [
+          "You last a minute and a half, so there is that. A gob of slime glues you to the floor, the great tail takes the wind and nearly everything else out of you, and Karlabos picks you up by the belt in its smaller claw, the one it uses for delicate work. It turns you over, taps you, holds you up to its stalked eyes. You have a shell, so you must be a relation. But you are very badly put together.",
+          "It decides to help. It shells you carefully, piece by piece, laying each plate aside in order of size, then loses patience and simply shakes. What is in there disappoints it. It drags you sideways along the tide line, since it does everything sideways, up the beach and down again, looking for somebody to complain to, and leaves a long crooked furrow with your heels.",
+          "The furrow ends in a lobster pot. The creatures that were once Reavers have set their old pots along the shallows out of habit, and Karlabos stuffs you into one, where things with shells belong. In the morning the pot is hauled up at Aleport with the rest of the catch. The fishwife has cried “fresh in, two for a gil!” before she looks. The entire queue leans forward. Somebody asks, after a pause, what she wants for it.",
+          "D'perjha buys you back out of her own purse, and she has to haggle. No third party volunteers for Sastasha. The grotto is given up, and then the coast road beside it. Within a month the patrol boats find red shells on the piles of Aleport's own pier, and in the taverns they say that the things down there have developed a taste for tinned food."
+        ],
+        "title": "Fresh In, Two for a Gil",
+        "reason": "Karlabos shelled you and stuffed you into a lobster pot bound for market"
+      },
+      "ja": {
+        "background": [
+          "あなたが海蛇の舌を叩き出して以来、サスタシャ浸食洞はイエロージャケットの管理下にあった。ところがある夜、海から上がってきた何かが、警備の兵を残らず浜辺へ放り出してしまう。海賊だったのか、魔物だったのか。目撃者の話は食い違うばかりだ。先に送り込まれた冒険者たちは一分ともたず、いまも外の砂の上で、打ち上げられた魚のように口をぱくぱくさせている。",
+          "ご武運を、とデ・ページャは言った。洞窟をいくつか曲がったところで、警告灯のように真っ赤で、荷車よりも幅のある殻が道を塞いでいる。カーラボスが棲みついたのだ。鋏は錨の鎖を断ち、尾は竜骨が折れるような音を立て、吐きかける粘液はいつまでも肌を灼く。今日の食事は冒険者だったが、途中で逃げられた。かちり、とこちらへ鋏が鳴る。厨房はまた開いた、とでも言うように。"
+        ],
+        "defeat": [
+          "一分半もった。そこだけは誇っていい。粘液で床に貼りつけられ、尾の一撃で息も何もかも叩き出されたあなたを、カーラボスは小さいほうの鋏で帯から摘まみ上げた。細かい仕事に使うほうの鋏だ。裏返し、こつこつと叩き、柄のついた目の前にかざす。殻がある。ならば親類に違いない。それにしては、ずいぶん出来が悪い。",
+          "ならば手を貸してやろう、ということになったらしい。一枚ずつ丁寧に殻を外し、大きさの順に並べていたが、そのうち面倒になって振り回した。中身には落胆したようだ。文句を言う相手を探して、波打ち際をあなたごと横歩きで行ったり来たりする。何をするにも横歩きなのだ。砂には、踵の引いた長い溝が曲がりくねって残った。",
+          "溝の終わりは、海老籠だった。かつて海賊だったものたちが昔の癖で浅瀬に沈めておいた籠に、殻のあるものはここだとばかりに押し込まれる。朝、籠はほかの獲物と一緒にエールポートの市場へ揚がった。「獲れたてだよ、二匹で一ギル！」と魚屋のおかみは、中を見る前に叫んでいた。並んでいた客がいっせいに身を乗り出す。しばらくの沈黙のあと、誰かが値段を訊いた。",
+          "デ・ページャが自腹であなたを買い戻した。それも、値切らねばならなかった。三組目の志願者は現れない。洞窟は放棄され、次には海沿いの街道も捨てられた。ひと月もすると、エールポートの桟橋の杭に赤い殻が張りついているのが見つかる。酒場では、下の連中は缶詰の味を覚えたらしい、と囁かれている。"
+        ],
+        "title": "獲れたて二匹で一ギル",
+        "reason": "カーラボスに殻を剥かれ、海老籠に詰められて市場に並んだ"
+      },
+      "de": {
+        "background": [
+          "Seit du die Plündernden Schlangen aus Sastasha vertrieben hast, hielten die Gelbjacken die Höhle, und sie hielten sie gut, bis eines Nachts etwas aus dem Meer stieg und sie allesamt auf den Strand warf. Waren es Piraten? Waren es Ungeheuer? Die Zeugen sind sich nicht einig. Die Abenteurer, die man vor dir hineinschickte, hielten knapp eine Minute durch und liegen noch immer draußen im Sand und schnappen nach Luft wie Dorsche an Land.",
+          "D'perjha hat dir mehr Glück gewünscht. Ein paar Biegungen weiter versperrt ein Panzer den Weg, rot wie eine Warnlaterne und breiter als ein Fuhrwerk. Hier ist Karlabos eingezogen. Seine Scheren kappen Ankerketten, sein Schwanz kracht wie ein brechender Kiel, und was sein Speichel trifft, das brennt noch lange. Eine Mahlzeit Abenteurer hatte er heute schon, aber die ist ihm mittendrin davongelaufen. Er klappert in deine Richtung, als wollte er sagen: Die Küche hat wieder geöffnet."
+        ],
+        "defeat": [
+          "Du hältst anderthalb Minuten durch, immerhin. Ein Klumpen Schleim klebt dich am Boden fest, der große Schwanz schlägt dir die Luft und fast alles andere heraus, und Karlabos hebt dich mit der kleineren Schere am Gürtel hoch, der für die feinen Arbeiten. Er wendet dich, klopft dich ab, hält dich vor seine Stielaugen. Du hast einen Panzer, also musst du mit ihm verwandt sein. Nur bist du furchtbar schlecht zusammengesetzt.",
+          "Er beschließt zu helfen. Sorgfältig schält er dich, Platte für Platte, legt sie der Größe nach nebeneinander, verliert dann die Geduld und schüttelt einfach. Was drin ist, enttäuscht ihn. Er schleift dich seitwärts am Spülsaum entlang, denn er tut alles seitwärts, den Strand hinauf und wieder hinunter, als suchte er jemanden, bei dem er sich beschweren kann, und deine Fersen ziehen eine lange krumme Furche.",
+          "Die Furche endet an einer Hummerreuse. Die Wesen, die einmal Piraten waren, haben ihre alten Reusen aus Gewohnheit im Seichten ausgelegt, und Karlabos stopft dich in eine hinein, denn dorthin gehört, was einen Panzer hat. Am Morgen landet sie mit dem übrigen Fang in Bierhafen. „Frisch reingekommen, zwei für einen Gil!“, ruft die Fischfrau, bevor sie hingesehen hat. Die ganze Schlange beugt sich vor. Nach einer Pause fragt jemand, was sie dafür haben will.",
+          "D'perjha kauft dich von ihrem eigenen Sold zurück, und sie muss feilschen. Ein dritter Trupp für Sastasha meldet sich nicht. Erst wird die Höhle aufgegeben, dann die Küstenstraße daneben. Einen Monat später sitzen rote Panzer an den Pfählen des Stegs von Bierhafen, und in den Schenken heißt es, die da unten seien auf den Geschmack von Dosenkost gekommen."
+        ],
+        "title": "Zwei für einen Gil",
+        "reason": "Karlabos pulte dich aus der Schale und steckte dich in eine Reuse"
+      },
+      "fr": {
+        "background": [
+          "Depuis que vous en avez chassé les pillards du serpent, les casaques jaunes tenaient Sastasha, et la tenaient bien, jusqu'à la nuit où quelque chose est sorti de la mer et les a tous jetés sur la plage. Étaient-ce des pirates ? Des monstres ? Les témoins ne s'accordent pas. Les aventuriers envoyés avant vous ont résisté un peu moins d'une minute, et ils sont encore dehors sur le sable, à chercher leur souffle comme des morues échouées.",
+          "D'perjha vous a souhaité meilleure chance. Après quelques détours, une carapace rouge comme un fanal et plus large qu'une charrette barre le passage. Karlabos s'est installé ici. Ses pinces trancheraient une chaîne d'ancre, sa queue claque comme une quille qui casse, et ce que touche sa bave continue longtemps de brûler. Il avait commencé un repas d'aventuriers aujourd'hui, mais le plat s'est sauvé. Un claquement de pinces dans votre direction semble annoncer que la cuisine rouvre."
+        ],
+        "defeat": [
+          "Vous tenez une minute et demie, c'est toujours cela. Un paquet de bave vous colle au sol, la grande queue vous vide de votre souffle et de presque tout le reste, et Karlabos vous soulève par la ceinture de sa petite pince, celle des travaux délicats. Il vous retourne, vous tapote, vous porte à ses yeux pédonculés. Vous avez une carapace, donc vous êtes de la famille. Mais quel mauvais assemblage !",
+          "Il décide de vous aider. Il vous décortique avec soin, plaque après plaque, les range par ordre de taille, puis perd patience et secoue. Le contenu le déçoit. Il vous traîne de côté le long du rivage, car il fait tout de côté, remonte la plage, la redescend, comme s'il cherchait à qui se plaindre, et vos talons creusent un long sillon tordu.",
+          "Le sillon mène à un casier à homards. Les créatures qui furent des pirates ont gardé l'habitude d'en poser dans les hauts-fonds, et Karlabos vous fourre dans l'un d'eux, là où va ce qui porte carapace. Au matin, on le débarque à Port-aux-Ales avec le reste de la pêche. « Tout frais, deux pour un gil ! » crie la poissonnière avant d'avoir regardé. Toute la file se penche. Après un silence, quelqu'un demande combien elle en veut.",
+          "D'perjha vous rachète sur sa propre solde, et elle doit marchander. Aucun troisième groupe ne se porte volontaire pour Sastasha. On abandonne la grotte, puis la route côtière. Un mois plus tard, on découvre des carapaces rouges accrochées aux pilotis de Port-aux-Ales, et dans les tavernes, on raconte que ceux d'en bas ont pris goût aux conserves."
+        ],
+        "title": "Tout frais, deux pour un gil",
+        "reason": "Décortiqué par Karlabos, votre corps finit au marché dans un casier"
+      },
+      "zh": {
+        "background": [
+          "自从你把海蛇之舌赶出去以后，沙斯塔夏溶洞一直由黄衫队把守，守得也算稳当。直到某天夜里，有什么东西从海里爬上来，把守军一个不剩地扔到了沙滩上。那是海盗，还是魔物？目击者各说各的。在你之前派进去的那队冒险者连一分钟都没撑到，这会儿还躺在外头的沙子上，像搁浅的鳕鱼似的张着嘴喘气。",
+          "德·沛嘉祝你好运。进洞拐了几个弯，一副甲壳挡住了去路，红得像警示灯，比马车还宽。真红龙虾在这儿安了家。它的螯能剪断锚链，尾巴一甩就像龙骨断裂，唾沫沾到哪里，哪里就一直烧下去。今天它已经吃上了一顿冒险者，只可惜吃到一半给跑了。它朝你这边“咔嗒”夹了一下，仿佛在说：厨房又开张了。"
+        ],
+        "defeat": [
+          "你撑了一分半钟，好歹破了纪录。一团黏液把你粘在地上，大尾巴一抽，抽光了你的气，也抽光了差不多所有别的东西。真红龙虾用小的那只螯夹着腰带把你拎起来，那是它专做细活用的。它把你翻过来，敲一敲，举到带柄的眼睛跟前。你有壳，那准是亲戚。可这亲戚长得也太不像样了。",
+          "它决定帮帮你。它一片一片仔细地剥你的壳，按大小排成一排，后来不耐烦了，干脆抓起来甩。里头的东西让它大失所望。它拖着你沿着潮水线横着走，它做什么都是横着来，上了滩又下了滩，像要找谁评理似的。你的脚跟在沙子上划出一道弯弯曲曲的长沟。",
+          "那道沟的尽头是一只龙虾笼。从前当过海盗的那些怪物，出于老习惯，还在浅水里下着笼子，真红龙虾就把你塞了进去，有壳的都该待在那儿。第二天早晨，笼子跟着其他渔获一起在小麦酒港上了岸。“刚捞的，一金币俩！”鱼贩大婶还没看清就吆喝开了。排队的人齐刷刷探过头来。安静了好一会儿，有人开口问：这个怎么卖？",
+          "德·沛嘉自掏腰包把你赎了回来，而且还得讲价。没有第三队人报名去沙斯塔夏。先是溶洞放弃了，接着是旁边的海岸大道。不到一个月，巡逻船就在小麦酒港的栈桥木桩上发现了红色的甲壳，酒馆里都在传，底下那些东西吃罐头吃上瘾了。"
+        ],
+        "title": "刚捞的，一金币俩",
+        "reason": "真红龙虾剥了你的壳，把你塞进龙虾笼，第二天就上了鱼市"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614748
+    ],
+    "note": "Sastasha (Hard) - Boss 2: Captain Madison (undead)",
+    "text": {
+      "en": {
+        "background": [
+          "You have met Captain Madison before. You beat him twice in this very grotto, and by every reasonable standard he stayed beaten. But his masters, the Sahagin, do not waste a servant merely because he has died. They laid their god's blessing on the corpse, and then laid it on again, and what got up has water in its lungs, barnacles on its hat, and a perfect memory.",
+          "He has a crew once more, pale wobbling men who answer roll call with a gurgle, and from their bunks in the pirates' old quarters they swept the Yellowjackets out of Sastasha in a single night. Commodore Reyner wants to know what he is dealing with. You could tell him now. It stands across the deck planks from you with a pistol in its dripping hand, and it is smiling at you like the oldest friend it has."
+        ],
+        "defeat": [
+          "He was always a poor fencer. He has become a splendid shot. While his guardsmen clutch at your ankles he empties the pistol into you, loads, and empties it again, making conversation the whole time in a voice like a drain. “Twice ye killed me. Twice! I says to meself, down there in the dark, I says, Madison, ye owe that one a proper send-off.” It is the last thing you hear before your knees go.",
+          "He means it, too. You get the full funeral of a buccaneer, sewn into a sailcloth to the chin, a cannonball at your feet, the whole crew lined up with their hats off. Madison speaks at length of your virtues and cannot think of any. Then they tip you off the plank. They have forgotten the tide. A quarter of a bell later it brings you back and leaves you on the step.",
+          "So they do it again. It grows on them. By the fourth funeral there is music, and by the ninth they are placing bets on how long you will be gone. Your armor is raffled among the mourners. Each time you wash up somebody shouts “Man overboard!” and they fall about laughing until pieces of them drop off, and have to be looked for.",
+          "The Yellowjackets watch the lanterns from the cliffs and count the funerals. They conclude that the pirates must be losing dozens of men, and Reyner, much encouraged, sends in thirty recruits the next morning. Nobody warned them. Madison greets them at the water's edge, hat in hand, and asks whether they have come for the service."
+        ],
+        "title": "Returned by the Tide",
+        "reason": "Dead Madison has buried you at sea nine times; the tide returns you"
+      },
+      "ja": {
+        "background": [
+          "マディソン船長とは初対面ではない。この洞窟で二度戦って二度勝ち、常識で考えれば、それで終わったはずだった。だが主であるサハギン族は、死んだくらいのことで手駒を捨てたりはしない。骸に神の祝福を施し、その上にまた施した。起き上がったものは、肺に海水を、帽子に富士壺を溜め込み、そして記憶だけは完璧に保っていた。",
+          "手下もいる。青白く震える体で、点呼にごぼごぼと答える連中だ。奴らは海賊時代の居住区から湧き出し、たった一晩でイエロージャケットをサスタシャから叩き出した。相手の正体を知りたい、とレイナーは言っていた。いまなら教えてやれる。それは甲板を模した板張りの向こうに立ち、滴る手に拳銃を握って、いちばん古い友人を見るように、あなたに微笑みかけている。"
+        ],
+        "defeat": [
+          "剣の腕は昔から冴えない男だった。だが、射撃の腕は見違えるほど上がっていた。衛兵たちに足首を掴ませておいて、弾倉が空になるまで撃ち込み、込め直し、また空にする。その間じゅう、排水溝のような声で世間話が続いた。「二度だぜ、お前に殺されたのは。暗い底で、おれは思ったのさ。マディソンよ、あいつだけはきちんと見送ってやらにゃならんと」。膝が崩れる前に聞いた、最後の言葉だった。",
+          "嘘ではなかった。執り行われたのは、正式な海賊の弔いだ。顎まで帆布に縫い込まれ、足元に砲弾を括りつけられ、子分たちが脱帽して並ぶ。マディソンは故人の美点を長々と語ろうとして、ひとつも思いつかない。それから板の上を滑らせて、海へ。ただ、潮のことを忘れていた。四半刻もすると潮はあなたを連れ戻し、石段の上にそっと置いていった。",
+          "では、もう一度。これが癖になった。四度目の葬式には楽隊がつき、九度目には、何分で帰ってくるかの賭けが始まる。形見分けのくじ引きで、鎧は会葬者たちの手に渡った。あなたが流れ着くたび、誰かが「人が落ちたぞ！」と叫ぶ。皆は笑い転げ、笑いすぎて取れた部品を、あとで探す羽目になる。",
+          "崖の上では、イエロージャケットが灯りを見つめ、葬式の数を数えていた。敵は何十人も失っているに違いない。力づけられたレイナーは翌朝、三十人の新兵を送り込む。教えてやる者はいなかった。波打ち際で帽子を手に出迎えたマディソンは、式にお越しですか、と尋ねた。"
+        ],
+        "title": "潮が返した棺",
+        "reason": "死んだ船長に九度も水葬され、そのたび潮に送り返されてくる"
+      },
+      "de": {
+        "background": [
+          "Kapitän Madison kennst du schon. Zweimal hast du ihn in dieser Höhle geschlagen, und nach allen vernünftigen Maßstäben war er danach erledigt. Doch seine Herren, die Sahagin, werfen keinen Diener weg, nur weil er gestorben ist. Sie legten den Segen ihres Gottes auf die Leiche, und dann legten sie ihn noch einmal darauf, und was schließlich aufstand, hat Wasser in der Lunge, Seepocken am Hut und ein tadelloses Gedächtnis.",
+          "Eine Mannschaft hat er auch wieder, bleiche, wabbelnde Gestalten, die beim Appell mit einem Gurgeln antworten. Aus den alten Kojen der Piraten heraus haben sie die Gelbjacken in einer einzigen Nacht aus Sastasha gefegt. Kommodore Reyner will wissen, womit er es zu tun hat. Jetzt könntest du es ihm sagen. Es steht dir auf den Planken gegenüber, eine Pistole in der tropfenden Hand, und lächelt dich an wie den ältesten Bekannten, den es hat."
+        ],
+        "defeat": [
+          "Mit der Klinge war er nie gut. Als Schütze hat er sich prächtig gemacht. Während seine Gardisten sich an deine Knöchel klammern, schießt er die Pistole leer, lädt nach, schießt sie wieder leer und plaudert die ganze Zeit mit einer Stimme wie ein Abfluss. „Zweimal haste mich umgebracht. Zweimal! Da unten im Dunkeln hab ich mir gesagt: Madison, dem Gast schuldest du 'nen anständigen Abschied.“ Das ist das Letzte, was du hörst, bevor deine Knie nachgeben.",
+          "Und er meint es ernst. Du bekommst das volle Begräbnis eines Freibeuters, bis zum Kinn in Segeltuch eingenäht, eine Kanonenkugel an den Füßen, die ganze Mannschaft mit gezogenem Hut in Reihe. Madison spricht ausführlich über deine Tugenden, und ihm fällt keine ein. Dann kippen sie dich von der Planke. An die Flut haben sie nicht gedacht. Eine Viertelglocke später bringt sie dich zurück und legt dich auf der Treppe ab.",
+          "Also noch einmal. Sie finden Gefallen daran. Beim vierten Begräbnis gibt es Musik, beim neunten wetten sie darauf, wie lange du diesmal wegbleibst. Deine Rüstung wird unter den Trauergästen verlost. Jedes Mal, wenn du wieder anlandest, brüllt einer „Mann über Bord!“, und sie lachen, bis ihnen Teile abfallen, die man dann suchen muss.",
+          "Oben auf den Klippen sehen die Gelbjacken die Laternen und zählen die Begräbnisse. Die Piraten müssen Dutzende Männer verlieren, folgern sie, und Reyner, dadurch ermutigt, schickt am nächsten Morgen dreißig Rekruten hinein. Niemand hat sie gewarnt. Madison empfängt sie am Wasser, den Hut in der Hand, und fragt, ob sie zur Trauerfeier kommen."
+        ],
+        "title": "Von der Flut retourniert",
+        "reason": "Madison hat dich neunmal seebestattet, und stets kamst du zurück"
+      },
+      "fr": {
+        "background": [
+          "Le capitaine Madison et vous, c'est une vieille histoire. Vous l'avez vaincu deux fois dans cette grotte, et selon toute logique, l'affaire était close. Mais ses maîtres, les Sahuagins, ne jettent pas un serviteur sous prétexte qu'il est mort. Ils ont posé sur le cadavre la bénédiction de leur dieu, puis l'ont posée encore, et ce qui s'est relevé a de l'eau dans les poumons, des bernacles sur le chapeau et une mémoire parfaite.",
+          "Il a de nouveau un équipage, des hommes blêmes et tremblotants qui répondent à l'appel par un gargouillis. Sortis des anciens quartiers des pirates, ils ont balayé les casaques jaunes hors de Sastasha en une seule nuit. Le commodore Reyner voudrait savoir à quoi il a affaire. Vous pourriez maintenant le lui dire. Cela se tient en face de vous sur les planches, un pistolet dans sa main dégoulinante, et cela vous sourit comme à sa plus ancienne connaissance."
+        ],
+        "defeat": [
+          "Il a toujours été piètre bretteur. Il est devenu fin tireur. Pendant que ses gardes s'agrippent à vos chevilles, il vide son pistolet, recharge, le vide encore, sans cesser de bavarder d'une voix de tuyau bouché. « Deux fois que tu m'as tué. Deux fois ! Alors moi, en bas, dans le noir, j'me suis dit : Madison, une vieille connaissance pareille, ça mérite des adieux dans les règles. » C'est la dernière chose que vous entendez avant que vos genoux cèdent.",
+          "Il est sincère. Vous avez droit aux funérailles complètes d'un flibustier : cousu dans une voile jusqu'au menton, un boulet aux pieds, tout l'équipage aligné, chapeau bas. Madison disserte longuement sur vos vertus et n'en trouve aucune. Puis on vous bascule de la planche. Ils ont oublié la marée. Un quart de cloche plus tard, elle vous ramène et vous dépose sur la marche.",
+          "On recommence donc. Ils y prennent goût. Au quatrième enterrement, il y a de la musique ; au neuvième, on parie sur la durée de votre absence. Votre armure est tirée au sort parmi l'assistance en deuil. À chacun de vos retours, quelqu'un hurle « Un homme à la mer ! », et ils rient à en perdre des morceaux, qu'il faut ensuite chercher.",
+          "Du haut des falaises, les casaques jaunes regardent les lanternes et comptent les enterrements. Ils en concluent que les pirates meurent par dizaines, et Reyner, ragaillardi, envoie trente recrues le lendemain matin. Personne ne les a prévenues. Madison les accueille au bord de l'eau, chapeau à la main, et leur demande si elles viennent pour la cérémonie."
+        ],
+        "title": "Rendu par la marée",
+        "reason": "Neuf fois Madison vous a immergé, neuf fois la marée vous a rapporté"
+      },
+      "zh": {
+        "background": [
+          "你和麦迪逊船长是老相识了。就在这座溶洞里，你打败过他两回，照常理讲，这事早就该了结了。可他的主子鱼人族，不会因为仆人死了就白白扔掉。他们在尸体上施了神明的祝福，又施了一遍，最后爬起来的那个东西，肺里灌着海水，帽子上长着藤壶，记性却好得一点没差。",
+          "他又有了一帮手下，一个个苍白发颤，点名时咕噜一声就算应到。他们从海盗的旧铺位里涌出来，一夜之间就把黄衫队扫出了沙斯塔夏。雷纳想知道对手究竟是什么，现在你倒是能告诉他了。它就站在木板地的另一头，湿淋淋的手里攥着火枪，冲你微笑着，像见到了世上交情最老的朋友。"
+        ],
+        "defeat": [
+          "他的剑术向来不怎么样，枪法如今却大有长进。卫兵们抱住你的脚踝，他便把子弹全打在你身上，装满，再打光，嘴里还一直拉着家常，声音像堵住的下水道。“你杀了我两回，整整两回！我在底下那片黑里头就琢磨，麦迪逊啊，你得好好送这位一程。”这是你膝盖一软之前听见的最后一句话。",
+          "他是说真的。你得到了一场正经八百的海盗葬礼：帆布一直缝到下巴，脚上拴着炮弹，全体船员脱帽肃立。麦迪逊要细数你的优点，说了半天，一条也没想出来。然后他们把你从木板上掀了下去。谁都忘了还有潮水这回事。不到一刻钟，潮水就把你送了回来，端端正正搁在台阶上。",
+          "那就再来一次。他们办上瘾了。第四场葬礼配上了乐队，到了第九场，大伙儿开始赌你这回要多久才回来。你的铠甲当作遗物，抽签分给了吊唁的来宾。每回你漂上岸，总有人大喊一声“有人落水啦！”，然后一群人笑得前仰后合，笑到身上的零件都掉下来，事后还得满地去找。",
+          "悬崖上，黄衫队望着灯火，数着葬礼的场数。他们断定海盗正成打成打地死人，雷纳大受鼓舞，第二天一早便派了三十个新兵进去。没有人提醒过他们。麦迪逊在水边迎接，手里托着帽子，客客气气地问：几位也是来参加仪式的吗？"
+        ],
+        "title": "潮水退回的灵柩",
+        "reason": "死船长给你办了九场海葬，九次都被潮水原样送了回来"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483674
+    ],
+    "note": "the Sunken Temple of Qarn (Hard) - vicegerent to the Warden",
+    "text": {
+      "en": {
+        "background": [
+          "The raiders wanted gold and got a history lesson. Someone among them touched what should not be touched, and all through the Sunken Temple of Qarn the old snares of Belah'dia woke and closed. Behind them the expedition sits trapped, miners of Amajina & Sons, priests of Nald'thal, and the young scholar Nenekko, whose twin brothers own the mining company and have explained to you in stereo what will happen if you come back without her.",
+          "You have set the sun, the moon and the stars in their places and opened the last door. Here the temple keeps its judge. The vicegerent speaks for Azeyma, the Warden, goddess of inquiry, and for a thousand years it has had nobody to question except the dead in the sarcophagi along the walls. It lifts its blade. The lids are sliding open. The court, it would seem, is in session, and you are late."
+        ],
+        "defeat": [
+          "You have no defense to offer. The dead come out in their wrappings and lay their hands on you, one after another, quite gently, and with each touch it grows harder to say why you are here. When the fourth lets go, you turn round of your own accord, walk to the corner, climb into an empty coffin, and pull the lid to. The vicegerent nods. It seldom has such a cooperative case.",
+          "In the cool of the box somebody winds you up in linen. They are thorough, they have had a thousand years of practice, and they tuck in the ends. After that you shuffle about the chamber with the others, arms out, bumping into pillars, and now and then the sentence is carried out again with the flat of that enormous sword, for the record. Your gear is buried with you, as is proper. Within the hour somebody has robbed it.",
+          "Nenekko gets out by herself in the end, through a crack no one else had noticed, and being a scholar she stops to take notes on the way. You she describes in three lines. Linen of good quality, posture poor, face plainly a later addition. She marks you down as a forgery and recommends that you be left where you are, since the museum has one already.",
+          "Her brothers wait at the temple steps for their rescuer to appear, then pay the next adventurer twice as much to find the first. He is wound up beside you before nightfall. Qarn swallows four more parties that season. When Ul'dah finally has the entrance filled in with sand, the book on the temple has just come out, and you are in it, on page two hundred and six, under “Errors and Curiosities.”"
+        ],
+        "title": "Catalogued as a Fake",
+        "reason": "Wrapped up by Qarn's dead, then dismissed as a forgery by a scholar"
+      },
+      "ja": {
+        "background": [
+          "盗掘者たちは黄金を求め、歴史の講義を受ける羽目になった。誰かが触れてはならぬものに触れ、カルン埋没寺院じゅうで、ベラフディアの古い罠が目を覚まして閉じたのだ。その向こうに調査隊が取り残されている。アマジナ鉱山社の鉱夫、ナル・ザル教団の司祭、そして若き学者ネネッコ。彼女の双子の兄たちはその鉱山社の跡取りで、妹なしで戻ったらどうなるかを、左右からあなたに言い含めた。",
+          "太陽と月と星をあるべき場所に収め、最後の扉は開いた。ここには、寺院の裁き手がいる。日神アーゼマの代理人、アーゼマヴァイスジェレント。真実を問うことを務めとしながら、千年もの間、壁際の石棺に眠る死者のほかに問う相手を持たなかった。大剣が持ち上がる。棺の蓋が、ずれる音を立て始めた。どうやら開廷の時刻だ。そして、あなたは遅刻している。"
+        ],
+        "defeat": [
+          "弁明の言葉は出てこなかった。包帯を巻いた死者たちが棺から現れ、ひとり、またひとり、ごく優しくあなたに手を置く。触れられるたび、自分がなぜここにいるのかが遠くなる。四人目の手が離れると、あなたは自分から踵を返し、部屋の隅へ歩き、空の棺に入って、内側から蓋を引いた。代理人は頷く。これほど協力的な被告は珍しい。",
+          "ひんやりとした箱の中で、誰かが亜麻布を巻いてくれる。千年の年季が入った、丁寧な仕事ぶりだ。端まできちんと折り込まれる。そのあとはほかの死者に混じって部屋をうろつき、両腕を前に出して柱にぶつかり、ときおり記録のために、大剣の平で判決を改めて執行された。装備は作法通り副葬品として納められ、一刻と経たぬうちに盗掘された。",
+          "ネネッコは結局、誰も気づかなかった割れ目から自力で脱出した。学者であるから、途中で記録を取ることも忘れない。あなたについての記述は三行だ。亜麻布は上質。姿勢は悪い。顔は明らかに後世の付け足し。贋作と断じ、館にはすでに一体あるので、その場に残すことを推奨している。",
+          "双子の兄たちは寺院の石段で救助者の帰りを待ちわび、やがて最初の冒険者を捜させるために、次の冒険者へ倍の報酬を払った。その者も、日暮れ前にはあなたの隣で巻かれていた。その季節だけで、さらに四組がカルンに呑まれる。ウルダハがついに入口を砂で埋めさせた頃、寺院についての書物が世に出た。あなたは二百六頁、「誤謬と珍品」の章に載っている。"
+        ],
+        "title": "鑑定結果、贋作",
+        "reason": "カルンの死者に包帯を巻かれ、学者には偽物と鑑定された"
+      },
+      "de": {
+        "background": [
+          "Die Grabräuber wollten Gold und bekamen eine Geschichtsstunde. Einer von ihnen berührte, was man nicht berühren soll, und im ganzen Versunkenen Tempel von Qarn erwachten die alten Fallen Belah'dias und schnappten zu. Dahinter sitzt die Expedition fest: Bergleute der Amajina Bergbau AG, Priester des Nald'thal und die junge Gelehrte Nenekko. Ihren Zwillingsbrüdern gehört das Bergwerk, und sie haben dir zweistimmig dargelegt, was passiert, falls du ohne sie zurückkommst.",
+          "Du hast Sonne, Mond und Sterne an ihren Platz gesetzt und die letzte Tür geöffnet. Hier verwahrt der Tempel seinen Richter. Der Statthalter spricht für Azeyma, die Aufseherin, Göttin der Wahrheitssuche, und seit tausend Jahren hatte er niemanden zu befragen außer den Toten in den Sarkophagen an den Wänden. Er hebt die Klinge. Die Deckel beginnen zu scharren. Die Verhandlung ist eröffnet, wie es scheint, und du kommst zu spät."
+        ],
+        "defeat": [
+          "Zu deiner Verteidigung hast du nichts vorzubringen. Die Toten steigen in ihren Binden heraus und legen dir die Hand auf, einer nach dem anderen, beinahe sanft, und mit jeder Berührung fällt dir schwerer ein, warum du hier bist. Als der vierte loslässt, drehst du dich von selbst um, gehst in die Ecke, steigst in einen leeren Sarg und ziehst den Deckel zu. Der Statthalter nickt. So einsichtig ist selten jemand.",
+          "In der kühlen Kiste wickelt dich jemand in Leinen. Sie arbeiten gründlich, sie haben tausend Jahre Übung, und die Enden stecken sie ordentlich fest. Danach schlurfst du mit den anderen durch die Kammer, die Arme vorgestreckt, und stößt gegen Säulen, und ab und zu wird das Urteil mit der flachen Seite dieses gewaltigen Schwerts noch einmal vollstreckt, der Ordnung halber. Deine Ausrüstung bekommst du als Grabbeigabe. Binnen einer Stunde ist sie geraubt.",
+          "Nenekko befreit sich am Ende selbst, durch einen Spalt, den sonst niemand bemerkt hatte, und als Gelehrte macht sie sich unterwegs Notizen. Du bekommst drei Zeilen. Leinen von guter Qualität, Haltung mangelhaft, Gesicht offensichtlich spätere Zutat. Sie stuft dich als Fälschung ein und empfiehlt, dich an Ort und Stelle zu lassen, denn das Museum habe schon so eine.",
+          "Ihre Brüder warten auf den Tempelstufen vergeblich auf ihre Rettungsmannschaft und zahlen dann dem nächsten Abenteurer das Doppelte, damit er nach dir sucht. Noch vor dem Abend wird er neben dir eingewickelt. Vier weitere Trupps verschluckt Qarn in dieser Saison. Als Ul'dah den Eingang endlich zuschütten lässt, ist gerade das Buch über den Tempel erschienen. Du stehst darin, auf Seite zweihundertsechs, unter „Irrtümer und Kuriosa“."
+        ],
+        "title": "Als Fälschung eingestuft",
+        "reason": "Qarns Tote wickelten dich ein, und die Gelehrte hielt dich für unecht"
+      },
+      "fr": {
+        "background": [
+          "Les pilleurs voulaient de l'or, ils ont eu une leçon d'histoire. L'un d'eux a touché ce qu'il ne fallait pas toucher, et dans tout le Temple enseveli de Qarn, les vieux pièges de Belah'dia se sont réveillés et refermés. Derrière eux, l'expédition est prisonnière : des mineurs des Bons filons, des prêtres de Nald'thal et la jeune érudite Nenekko, dont les frères jumeaux possèdent la mine. Ils vous ont expliqué, à deux voix, ce qui arrivera si vous revenez sans elle.",
+          "Vous avez remis le soleil, la lune et les étoiles à leur place, et la dernière porte s'est ouverte. Ici le temple garde son juge. L'adjoint parle au nom d'Azeyma, la Gardienne, déesse de la vérité, et depuis mille ans il n'a eu personne à interroger, hormis les morts des sarcophages rangés le long des murs. Il lève sa lame. Les couvercles commencent à glisser. L'audience est ouverte, semble-t-il, et vous êtes en retard."
+        ],
+        "defeat": [
+          "Vous n'avez rien à dire pour votre défense. Les morts sortent dans leurs bandelettes et posent la main sur vous, l'un après l'autre, presque avec douceur, et à chaque contact il devient plus difficile de se rappeler ce que vous faites ici. Quand le quatrième vous lâche, vous faites demi-tour de votre plein gré, gagnez le coin, entrez dans un cercueil vide et tirez le couvercle. L'adjoint hoche la tête. On lui soumet rarement un cas aussi coopératif.",
+          "Dans la fraîcheur de la boîte, quelqu'un vous enroule dans du lin. Le travail est soigné, ils ont mille ans de pratique, et ils rentrent bien les bouts. Ensuite, vous errez dans la salle avec les autres, les bras en avant, en heurtant les colonnes, et de temps à autre la sentence est exécutée de nouveau, du plat de cette épée immense, pour le procès-verbal. Votre équipement vous accompagne dans la tombe, comme il se doit. En moins d'une heure, on l'a volé.",
+          "Nenekko finit par sortir toute seule, par une fissure que personne n'avait remarquée, et comme c'est une érudite, elle prend des notes en chemin. Vous avez droit à trois lignes. Lin de bonne qualité, maintien médiocre, visage manifestement ajouté plus tard. Elle conclut à un faux et recommande de vous laisser sur place, le musée en possédant déjà un.",
+          "Ses frères attendent en vain leurs sauveteurs sur les marches du temple, puis paient le double à un autre aventurier pour vous retrouver. On l'emmaillote à côté de vous avant la tombée du jour. Qarn avale encore quatre équipes cette saison-là. Quand Ul'dah fait enfin combler l'entrée, le livre sur le temple vient de paraître. Vous y figurez, page deux cent six, au chapitre « Erreurs et curiosités »."
+        ],
+        "title": "Répertorié comme faux",
+        "reason": "Les morts de Qarn vous ont emmailloté ; l'érudite a conclu à un faux"
+      },
+      "zh": {
+        "background": [
+          "盗墓贼想要的是黄金，得到的却是一堂历史课。不知是谁碰了不该碰的东西，喀恩埋没圣堂里那些贝拉哈迪亚人留下的古老机关便纷纷苏醒，一道道合拢。被关在后面的是整支调查队：艾玛吉娜矿山公司的矿工、纳尔札尔教团的祭司，还有年轻的学者奈奈珂。她那对双胞胎哥哥正是矿山公司的少东家，两个人一左一右地跟你讲清楚了，要是没把妹妹带回来，你会怎么样。",
+          "你把太阳、月亮和星辰放回了原位，打开了最后一扇门。圣堂的审判者就在这里。审理神代言者，替司掌真理的太阳神阿泽玛发言，一千年来，除了墙边石棺里的死人，它再没有谁可以审问。它举起了剑。棺盖正一块接一块地挪开。看样子已经开庭了，而你迟到了。"
+        ],
+        "defeat": [
+          "你没有任何可以辩解的。裹着绷带的死者走出石棺，一个接一个把手放到你身上，动作称得上温柔。每被碰一下，你就更想不起自己为什么在这里。第四只手松开时，你自己转过身，走到墙角，跨进一口空棺材，还顺手把盖子拉上了。代言者点了点头。这么配合的被告可不多见。",
+          "在那口阴凉的箱子里，有人用麻布把你一圈圈缠好。他们有一千年的手艺，做得一丝不苟，连布头都掖得整整齐齐。从那以后，你就跟着其他死者在屋里晃荡，伸着两条胳膊，不时撞上柱子；隔一阵子，那柄巨剑还会用剑面把判决重新执行一遍，以便存档。你的装备按规矩作了陪葬，不到一个钟头就被人盗了。",
+          "奈奈珂最后是自己出来的，走的是一条谁也没留意到的石缝。她到底是学者，路上还不忘做笔记。关于你，她写了三行：麻布质地上乘；体态欠佳；面部显系后世添加。结论是赝品，建议留在原处，因为馆里已经有一具了。",
+          "两位哥哥在圣堂的台阶上左等右等，等不到救援的人，只好出双倍的钱，请下一个冒险者去找你。天还没黑，他也被缠好了，立在你旁边。那一季，喀恩又吞掉了四支队伍。等乌尔达哈终于下令用沙子把入口填平，关于这座圣堂的专著刚好出版。你也在书里，第二百零六页，归在“谬误与奇谈”一章。"
+        ],
+        "title": "经鉴定，系赝品",
+        "reason": "喀恩的死者把你缠成木乃伊，学者看了一眼，断定是假货"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549210
+    ],
+    "note": "the Sunken Temple of Qarn (Hard) - Boss 1: damaged adjudicator",
+    "text": {
+      "en": {
+        "background": [
+          "When you first came to the Sunken Temple of Qarn, a stone judge barred your way and you broke it. That should have been the last of it. Scholars and miners moved in, hung up their lamps, and drew plans. But when a gang of tomb raiders tripped the magic underneath the floors, the temple started putting itself together again, and its adjudicator was the first thing it reached for.",
+          "It did not find all the pieces. What now grinds toward you over the sand is a judge with cracks you can see through, held upright by a single red core that wanders from limb to limb as if it could not decide where the pain is. Beyond it lie the sealed chambers and Nenekko's expedition. The sand under your boots has begun to turn in slow circles. Somewhere beneath you, something is swallowing."
+        ],
+        "defeat": [
+          "You break off its arm, and it takes the arm back. You break off its leg, and for a moment it stands there on one foot, teetering, and you start to laugh. Then the floor has you up to the knees. The sand pulls with no haste whatever, like a cow working a tuft of grass, and the judge hops over, bends down creaking, and examines the thing that is stuck before it. It is about the right length.",
+          "The leg never did come back. So it plucks you out of the sand like a radish, turns you upside down, and screws you into the socket. There is a crunch, then a click, then a step. It works. From that hour the adjudicator of Qarn makes its rounds on one foot of stone and one of you, thud, clank, thud, clank, and as it does not tire, neither may you.",
+          "The trapped miners hear it coming and take heart, for they know the sound of plate armor when they hear it. They pound on the wall and cheer. “In here! We're in here!” The steps pause, turn round, and come right up to the stone, and the judge, informed of their whereabouts, begins to open the door. It has been told that there are intruders. It has you to thank for showing it where.",
+          "The twins at Amajina & Sons receive a single lamp, dented, with their sister's name on it. Nobody goes into the temple after that, though people camp outside to listen on still nights. The wardens of the old empire had perfect balance, the guides explain. This one limps. It is the only way to tell, they say, that there was once an attempt to stop it."
+        ],
+        "title": "A Judge's Spare Leg",
+        "reason": "The broken judge was missing a leg, and you were the right length"
+      },
+      "ja": {
+        "background": [
+          "初めてカルン埋没寺院を訪れたとき、石の裁判官が道を塞ぎ、あなたはそれを打ち壊した。それで終わりのはずだった。学者と鉱夫が入り、灯りを吊るし、図面を引いた。ところが盗掘者の一味が床下の魔法を踏み抜いたとたん、寺院は自分を組み立て直し始める。真っ先に手を伸ばしたのが、この裁判官だった。",
+          "ただし、部品は揃わなかった。砂を軋ませて迫ってくるのは、向こう側が透けて見えるほどひび割れた審判者だ。痛む場所を決めかねるように、赤い核がひとつ、手足から手足へと移ろいながら全身を支えている。その奥には閉ざされた部屋と、ネネッコの調査隊。足元の砂は、ゆっくりと渦を描き始めていた。どこか下のほうで、何かが呑み込んでいる。"
+        ],
+        "defeat": [
+          "腕を砕けば、腕を拾って付け直す。脚を砕くと、しばらく片足でぐらぐらと立ち尽くし、あなたは思わず笑い出した。そのとき、膝から下はもう床のものだった。砂は、牛が草を食むように、急がず少しずつ引き込んでいく。裁判官は片足で跳ねてきて、軋みながら身を屈め、目の前で埋まっているものを検分した。長さは、ちょうどいい。",
+          "失くした脚は、とうとう見つからなかったのだ。そこで大根のようにあなたを引き抜き、逆さにして、関節に捩じ込んだ。ごりっ、と鳴り、かちりと嵌まり、一歩出る。歩けた。その刻から、カルンの審判者は片足が石、片足があなたで巡回を続けている。ずしん、がしゃん、ずしん、がしゃん。向こうが疲れない以上、こちらも休ませてはもらえない。",
+          "閉じ込められた鉱夫たちは、その足音に色めき立った。金属鎧の音なら聞き間違えるはずがない。壁を叩き、声を張り上げる。「ここだ！　ここにいるぞ！」。足音が止まり、向きを変え、石壁のすぐ前まで来た。居場所を知らされた裁判官は、扉を開け始める。侵入者がいるとは聞いていた。どこにいるかを教えたのは、あなたの足音だった。",
+          "アマジナ鉱山社の双子のもとには、へこんだ角灯がひとつ届いた。妹の名が彫ってある。以来、寺院に入る者はいないが、静かな夜には外で野営して耳を澄ます物好きがいる。案内人は言う。古の番人は完璧な均衡で歩いたものだが、こいつだけは足を引きずる。誰かが止めようとした証は、もうあの音しか残っていない、と。"
+        ],
+        "title": "裁判官の代用の脚",
+        "reason": "壊れた審判者の失くした脚に、あなたの背丈がぴったりだった"
+      },
+      "de": {
+        "background": [
+          "Als du zum ersten Mal in den Versunkenen Tempel von Qarn kamst, stellte sich dir ein steinerner Richter in den Weg, und du hast ihn zerschlagen. Damit hätte es gut sein sollen. Gelehrte und Bergleute zogen ein, hängten ihre Lampen auf und zeichneten Pläne. Doch als eine Bande Grabräuber den Zauber unter den Böden auslöste, begann der Tempel, sich selbst zu reparieren, und nach seinem Richter griff er zuerst.",
+          "Alle Teile hat er nicht gefunden. Was da knirschend über den Sand auf dich zukommt, hat Risse, durch die man hindurchsehen kann, und wird von einem einzigen roten Kern aufrecht gehalten, der von Glied zu Glied wandert, als könnte er sich nicht entscheiden, wo es wehtut. Dahinter liegen die versiegelten Kammern und Nenekkos Expedition. Der Sand unter deinen Stiefeln beginnt, sich in langsamen Kreisen zu drehen. Irgendwo da unten schluckt etwas."
+        ],
+        "defeat": [
+          "Du schlägst ihm den Arm ab, und er holt ihn sich wieder. Du schlägst ihm das Bein ab, und einen Moment lang steht er auf einem Fuß da und schwankt, und du musst lachen. Da hat dich der Boden schon bis zu den Knien. Der Sand zieht ohne jede Hast, wie eine Kuh an einem Grasbüschel. Der Richter hüpft herbei, beugt sich ächzend herunter und begutachtet, was da vor ihm feststeckt. Die Länge kommt ungefähr hin.",
+          "Das Bein ist nämlich nie wieder aufgetaucht. Also rupft er dich aus dem Sand wie einen Rettich, dreht dich auf den Kopf und schraubt dich ins Gelenk. Es knirscht, es klickt, und er macht einen Schritt. Es geht. Seit dieser Stunde dreht der Richter von Qarn seine Runden auf einem Fuß aus Stein und einem aus dir, bumm, schepper, bumm, schepper, und da er nicht müde wird, darfst du es auch nicht.",
+          "Die eingeschlossenen Bergleute hören ihn kommen und schöpfen Hoffnung, denn eine Rüstung erkennen sie am Klang. Sie hämmern an die Wand und jubeln. „Hier drin! Wir sind hier drin!“ Die Schritte halten inne, kehren um und kommen bis dicht an den Stein, und der Richter, nun im Bilde, beginnt die Tür zu öffnen. Dass es Eindringlinge gibt, wusste er. Wo sie stecken, haben ihm deine Schritte verraten.",
+          "Die Zwillinge der Amajina Bergbau AG bekommen eine einzige Lampe zurück, verbeult, mit dem Namen ihrer Schwester. Den Tempel betritt seither niemand mehr, aber in stillen Nächten lagern draußen Leute, um zu lauschen. Die Wächter des alten Reiches liefen in vollkommenem Gleichmaß, erklären die Fremdenführer. Dieser hier hinkt. Nur daran merke man, dass einmal jemand versucht hat, ihn aufzuhalten."
+        ],
+        "title": "Das Ersatzbein",
+        "reason": "Dem kaputten Richter fehlte ein Bein, und deine Länge passte genau"
+      },
+      "fr": {
+        "background": [
+          "À votre première visite au Temple enseveli de Qarn, un juge de pierre vous barrait la route, et vous l'avez brisé. L'affaire aurait dû s'arrêter là. Érudits et mineurs s'étaient installés, avaient accroché leurs lampes et dressé des plans. Mais quand une bande de pilleurs a déclenché la magie enfouie sous les dalles, le temple s'est mis à se recomposer, et son adjudicateur fut la première chose qu'il chercha à reprendre.",
+          "Il n'a pas retrouvé tous les morceaux. Ce qui avance vers vous en broyant le sable est un juge fissuré de part en part, tenu debout par un unique noyau rouge qui se promène d'un membre à l'autre, comme s'il hésitait sur l'endroit de la douleur. Derrière lui se trouvent les salles scellées et l'expédition de Nenekko. Sous vos bottes, le sable commence à tourner lentement. Quelque part en dessous, quelque chose avale."
+        ],
+        "defeat": [
+          "Vous lui brisez le bras, il le ramasse. Vous lui brisez la jambe, et il reste un instant sur un pied, à vaciller ; vous vous mettez à rire. À ce moment, le sol vous tient déjà jusqu'aux genoux. Le sable tire sans la moindre hâte, comme une vache sur une touffe d'herbe. Le juge s'approche à cloche-pied, se penche en grinçant et examine ce qui est planté là devant lui. La longueur convient à peu près.",
+          "La jambe, voyez-vous, est restée introuvable. Il vous arrache donc du sable comme un radis, vous met la tête en bas et vous visse dans l'articulation. Un craquement, un déclic, un pas. Cela marche. Depuis cette heure, l'adjudicateur de Qarn fait sa ronde sur un pied de pierre et un pied de vous, boum, clang, boum, clang, et comme il ne se fatigue pas, vous n'en avez pas le droit non plus.",
+          "Les mineurs enfermés l'entendent venir et reprennent courage, car ils savent reconnaître le bruit d'une armure. Ils tambourinent au mur et acclament. « Par ici ! On est là ! » Les pas s'arrêtent, font demi-tour, viennent tout contre la pierre, et le juge, ainsi renseigné, entreprend d'ouvrir la porte. Il savait qu'il y avait des intrus. C'est votre pas qui lui a appris où.",
+          "Les jumeaux des Bons filons reçoivent une seule lampe, cabossée, gravée au nom de leur sœur. Plus personne n'entre dans le temple, mais les nuits calmes, on vient camper dehors pour écouter. Les gardiens de l'ancien empire marchaient d'un pas parfait, expliquent les guides. Celui-ci boite. C'est tout ce qui indique, disent-ils, que quelqu'un a un jour tenté de l'arrêter."
+        ],
+        "title": "La jambe de rechange",
+        "reason": "Il manquait une jambe au juge de pierre, et vous aviez la bonne taille"
+      },
+      "zh": {
+        "background": [
+          "你第一次来喀恩埋没圣堂的时候，有个石头法官拦路，被你打碎了。事情本该到此为止。学者和矿工们搬了进来，挂起灯，画起图纸。可自从一伙盗墓贼踩中了地板下的魔法机关，圣堂就开始自己修补自己，头一个想修好的就是这位审判化身。",
+          "只不过，零件没找齐。此刻碾着黄沙朝你逼近的，是一尊裂得能从这头望到那头的审判者，全靠一颗红色的核心撑着，那核心在四肢之间游来游去，仿佛拿不准到底是哪里疼。它身后是封死的墓室，还有奈奈珂的调查队。你靴子底下的沙子，开始慢慢地打起转来。在下面的什么地方，有东西正一口一口地往下咽。"
+        ],
+        "defeat": [
+          "你打断它的胳膊，它捡起来又装了回去。你打断它的腿，它单脚站在那儿摇摇晃晃，你忍不住笑出了声。就在这时，地面已经吞到了你的膝盖。沙子不慌不忙地往下拽，就像牛在嚼一丛草。审判者单脚蹦了过来，嘎吱嘎吱地弯下腰，打量着卡在面前的这样东西。长度嘛，差不多。",
+          "说来也巧，那条腿怎么也找不到了。于是它像拔萝卜一样把你从沙里拔出来，倒转过来，拧进了关节里。咯嘣一声，咔嗒一声，它迈出一步。能走。从那一刻起，喀恩的审判化身就这么一脚是石头、一脚是你地巡逻着，咚，哐，咚，哐。它不知道累，你也就没有歇脚的份。",
+          "被困的矿工们听见声音，顿时来了精神，铠甲的动静他们绝不会听错。他们捶着墙欢呼起来：“在这儿！我们在这儿！”脚步声停住，掉了个头，一直走到石墙跟前，而得知了位置的审判者，开始动手开门。它早知道有人闯了进来，至于在哪儿，是你的脚步声替它问出来的。",
+          "艾玛吉娜矿山公司的双胞胎只收到一盏提灯，瘪了一块，上面刻着妹妹的名字。此后再没有人进过圣堂，倒是有人专挑寂静的夜晚在外头露营，听里面的动静。向导们说，古国的守卫走起路来分毫不差，唯独这一个是瘸的。也只有凭这一点，才看得出曾经有人试着阻止过它。"
+        ],
+        "title": "石头法官的备用腿",
+        "reason": "残破的审判者少了一条腿，而你的长短刚刚合适"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614746
+    ],
+    "note": "the Sunken Temple of Qarn (Hard) - Boss 2: sabotender emperatriz",
+    "text": {
+      "en": {
+        "background": [
+          "A thousand years ago a Belah'dian queen liked cactuars, or so Nenekko's notes suggest, for there is a garden in the middle of the Sunken Temple of Qarn, with troughs, and a little throne. No one had watered it since. Then the tomb raiders set off the old magic, the sand in the troughs turned damp, and something in there took root, grew, and concluded from the throne that it must be the heir.",
+          "The sabotender emperatriz is tall, green, crowned with a flower, and cross. Her subjects trot in from every corner with their arms at right angles and stare at you through round black holes. You need the moon sphere that lies in her garden; without it the deeper doors stay shut and the expedition behind them stays buried. You have heard what a thousand needles feel like. She is said to keep a hundred thousand for guests who do not bow."
+        ],
+        "defeat": [
+          "You do not bow. You are then given the opportunity to count, and you get to about four hundred. She does it with a little shiver of the shoulders, the way a dog shakes off water, and the whole garden hums. When it is quiet again you are still on your feet, for the simple reason that there is no direction left to fall in. You are propped up on needles on all sides like a chair with too many legs.",
+          "The court is enchanted. All these years they had been the only green and prickly ones in the world, and here at last is a cousin. They run up and touch you, pit, pat, with their stiff little arms. They bend your elbows until they stand at right angles, one up and one down, and will not leave off until it is perfect. Somebody brings a flower and sticks it in your visor. Then they dance around you for three days.",
+          "The empress tires of you before they do, so you are potted. It is a fine old trough, and you stand in it up to your shins by the side of the throne, where her majesty uses you to keep her spare needles in and, in the warm hours, to scratch her back. When raiders or rescuers look in, the whole garden freezes as one, arms crooked, and so do you. “Only cactuars,” they whisper, and tiptoe on into the empress's reach.",
+          "The moon sphere stays in its bed, the doors stay shut. Behind them the knocking goes on for eleven days, always a little slower. Up in Thanalan they observe in spring that the cactuars are marching out of Qarn in ranks, in step, toward the farms at Forgotten Springs, and that they have been drilled by somebody with a soldier's bearing. The one in front carries your weapon. It is holding it the right way up."
+        ],
+        "title": "The Empress's Pincushion",
+        "reason": "Filled with needles, potted, and greeted by the cactuars as family"
+      },
+      "ja": {
+        "background": [
+          "千年前、ベラフディアのある女王はサボテンダーを愛でていたらしい。ネネッコの覚え書きによれば、カルン埋没寺院の真ん中には庭園があり、水槽と、小さな玉座まで据えられているという。以来、水をやる者はいなかった。だが盗掘者が古い魔法を起こすと、乾いた砂に湿り気が戻り、そこで何かが根を張り、育ち、玉座を見て、自分こそ世継ぎに違いないと結論した。",
+          "サボテンダー・エンペラトリスは背が高く、緑で、頭に花の冠を戴き、機嫌が悪い。家臣たちが両腕を直角に曲げて隅々から駆けつけ、丸く黒い穴のような目であなたを見つめる。庭に眠る月の珠がなければ奥の扉は開かず、その向こうの調査隊は埋まったままだ。針千本の味なら噂に聞いている。お辞儀をしない客のために、女帝は十万本を用意しているという。"
+        ],
+        "defeat": [
+          "お辞儀はしなかった。すると数を数える機会を与えられ、あなたは四百あたりまで数えた。女帝は、犬が水を払うように、ほんの少し肩を震わせただけだ。庭じゅうが唸りを上げた。静けさが戻っても、あなたはまだ立っている。理由は簡単で、もう倒れる方角がなかったのだ。四方八方の針に支えられ、脚の多すぎる椅子のように突っ立っていた。",
+          "宮廷は大喜びだった。緑でちくちくしているのは世界で自分たちだけだと思っていたのに、とうとう従兄弟が現れたのだ。駆け寄ってきて、こわばった小さな腕で、ぺた、ぺた、と触る。肘を曲げ、片方は上へ、片方は下へ、直角になるまで決して許してくれない。誰かが花を一輪持ってきて、兜の隙間に挿した。それから三日三晩、あなたの周りで踊り続けた。",
+          "女帝のほうが先に飽き、あなたは植木鉢に移された。由緒ある立派な鉢だ。脛まで埋まって玉座の脇に立ち、予備の針を挿しておく針山として、暑い時分には背中を掻く道具として、陛下のお役に立っている。盗掘者や救助隊が覗き込むと、庭じゅうが腕を曲げたままぴたりと静止し、あなたも止まったままだ。「なんだ、サボテンダーか」。彼らは囁き、忍び足で女帝の間合いへ入っていく。",
+          "月の珠は苗床から動かず、扉は開かなかった。奥から聞こえるノックの音は十一日続き、日ごとに間遠になった。春、南ザナラーンの人々は妙なものを目にする。サボテンダーたちがカルンから隊列を組み、足並みを揃えて、忘れられたオアシスへ行進していく。どこかの軍人にでも仕込まれたような見事な姿勢だった。先頭の一体はあなたの武器を担いでいる。しかも、持ち方が正しい。"
+        ],
+        "title": "女帝の針山",
+        "reason": "十万の針を浴びて鉢に植えられ、サボテンダーの仲間に迎えられた"
+      },
+      "de": {
+        "background": [
+          "Vor tausend Jahren mochte eine Königin von Belah'dia Sabotender, jedenfalls legen das Nenekkos Notizen nahe, denn mitten im Versunkenen Tempel von Qarn gibt es einen Garten mit Trögen und einem kleinen Thron. Gegossen hatte dort seither niemand. Dann weckten die Grabräuber den alten Zauber, der Sand in den Trögen wurde feucht, und etwas schlug Wurzeln, wuchs heran und schloss aus dem Thron, dass es wohl die Erbin sein müsse.",
+          "Die Sabotender-Kaiserin ist groß, grün, trägt eine Blüte als Krone und hat schlechte Laune. Aus allen Ecken trippeln ihre Untertanen herbei, die Arme im rechten Winkel, und starren dich aus runden schwarzen Löchern an. Du brauchst die Mondsphäre aus ihrem Garten, denn ohne sie bleiben die tieferen Türen zu und die Expedition dahinter begraben. Wie sich tausend Nadeln anfühlen, hast du dir erzählen lassen. Für Gäste, die sich nicht verbeugen, soll sie hunderttausend bereithalten."
+        ],
+        "defeat": [
+          "Du verbeugst dich nicht. Daraufhin bekommst du Gelegenheit zu zählen und schaffst es ungefähr bis vierhundert. Sie zuckt dafür nur kurz mit den Schultern, wie ein Hund, der sich das Wasser aus dem Fell schüttelt, und der ganze Garten summt. Als es wieder still ist, stehst du noch, aus dem einfachen Grund, dass keine Richtung mehr übrig ist, in die du fallen könntest. Auf allen Seiten stützen dich Nadeln, wie einen Stuhl mit zu vielen Beinen.",
+          "Der Hofstaat ist entzückt. All die Jahre waren sie die Einzigen auf der Welt, die grün und stachlig sind, und nun ist endlich Verwandtschaft da. Sie laufen herbei und betasten dich, tipp, tapp, mit ihren steifen Ärmchen. Sie biegen dir die Ellbogen, einen nach oben, einen nach unten, und geben keine Ruhe, bis der rechte Winkel stimmt. Jemand bringt eine Blume und steckt sie dir ins Visier. Dann tanzen sie drei Tage lang um dich herum.",
+          "Die Kaiserin hat dich eher satt als sie, und so wirst du eingetopft. Es ist ein schöner alter Trog, du stehst bis zu den Schienbeinen darin, gleich neben dem Thron, und Ihre Majestät steckt ihre Ersatznadeln in dich und kratzt sich an heißen Tagen an dir den Rücken. Schauen Räuber oder Retter herein, erstarrt der ganze Garten mit angewinkelten Armen, und du natürlich auch. „Bloß Sabotender“, flüstern sie und schleichen weiter, der Kaiserin genau vor die Füße.",
+          "Die Mondsphäre bleibt im Beet und die Türen bleiben zu. Elf Tage lang klopft es dahinter noch, immer etwas langsamer. Im Frühjahr beobachtet man im Südlichen Thanalan, wie die Sabotender in Reih und Glied aus Qarn marschieren, im Gleichschritt auf die Vergessene Oase zu, als hätte sie jemand mit Kasernenerfahrung gedrillt. Der vorderste trägt deine Waffe. Er hält sie sogar richtig herum."
+        ],
+        "title": "Das kaiserliche Nadelkissen",
+        "reason": "Gespickt, eingetopft und von den Sabotendern als Verwandtschaft begrüßt"
+      },
+      "fr": {
+        "background": [
+          "Il y a mille ans, une reine de Belah'dia aimait les pampas, du moins d'après les notes de Nenekko, car il y a un jardin au cœur du Temple enseveli de Qarn, avec des bacs et un petit trône. Personne ne l'avait arrosé depuis. Puis les pilleurs ont réveillé la vieille magie, le sable des bacs s'est humidifié, et quelque chose y a pris racine, a grandi, et a déduit de la présence du trône qu'elle en était l'héritière.",
+          "La pampa impératrice est grande, verte, couronnée d'une fleur et de fort mauvaise humeur. De tous les coins, ses sujets accourent à petits pas, les bras à angle droit, et vous fixent de leurs trous noirs et ronds. Il vous faut la sphère de la lune qui dort dans son jardin ; sans elle, les portes du fond resteront closes, et l'expédition ensevelie. Vous savez par ouï-dire l'effet de mille aiguilles. Elle en garderait cent mille pour les visiteurs qui ne s'inclinent pas."
+        ],
+        "defeat": [
+          "Vous ne vous inclinez pas. On vous offre alors l'occasion de compter, et vous allez à peu près jusqu'à quatre cents. Elle n'a qu'un petit frisson des épaules, comme un chien qui s'ébroue, et tout le jardin vrombit. Quand le silence revient, vous tenez encore debout, pour la simple raison qu'il ne reste plus aucune direction où tomber. Les aiguilles vous étayent de tous côtés, comme une chaise qui aurait trop de pieds.",
+          "La cour est ravie. Pendant tout ce temps, ils s'étaient crus seuls au monde à être verts et piquants, et voici enfin de la famille. Ils accourent et vous tâtent, tip, tap, de leurs petits bras raides. Ils vous plient les coudes, l'un en haut, l'autre en bas, et n'ont de cesse que l'angle soit bien droit. L'un d'eux apporte une fleur et la pique dans votre visière. Puis ils dansent autour de vous pendant trois jours.",
+          "L'impératrice se lasse la première, et l'on vous met en pot. C'est un beau bac ancien ; vous y êtes jusqu'aux tibias, à côté du trône, et Sa Majesté vous plante ses aiguilles de réserve ou, aux heures chaudes, se gratte le dos contre vous. Qu'un pilleur ou un sauveteur passe la tête, et tout le jardin se fige, les bras pliés, et vous aussi. « Rien que des pampas », chuchotent-ils, et ils avancent à pas de loup jusqu'à portée de l'impératrice.",
+          "La sphère de la lune reste dans sa plate-bande, les portes restent closes. Derrière, on frappe encore pendant onze jours, de plus en plus lentement. Au printemps, dans le sud du Thanalan, on voit les pampas sortir de Qarn en rangs, au pas, vers l'Oasis oubliée, comme si quelqu'un de la caserne les avait dressés. Le premier porte votre arme. Il la tient même dans le bon sens."
+        ],
+        "title": "La pelote de l'impératrice",
+        "reason": "Cent mille aiguilles, un pot, et les pampas vous croient de la famille"
+      },
+      "zh": {
+        "background": [
+          "一千年前，大概有位贝拉哈迪亚女王很喜欢仙人刺，至少奈奈珂的笔记是这么推测的，因为喀恩埋没圣堂的正中央有一座花园，里面有花槽，还有一把小小的宝座。从那以后再没人浇过水。后来盗墓贼惊动了古老的魔法，花槽里的沙子又潮湿起来，有什么东西在那儿扎了根，长大了，看见宝座，便认定自己就是继承人。",
+          "仙人刺女皇身材高大，通体碧绿，头戴花冠，脾气很坏。她的臣民弯着直角的胳膊，从各个角落小跑过来，用圆圆的黑窟窿盯着你。她的花园里有一枚月之宝珠，没有它，深处的门就打不开，门后的调查队就得一直埋在那儿。一千根针是什么滋味，你听人说过。据说对那些不肯鞠躬的客人，女皇备下了十万根。"
+        ],
+        "defeat": [
+          "你没有鞠躬。于是你得到了一个数数的机会，大约数到了四百。她不过是轻轻抖了抖肩膀，像狗甩掉身上的水，整座花园便嗡的一声响了起来。等到重新安静下来，你居然还站着，原因很简单：已经没有哪个方向可以让你倒了。四面八方全是针，把你撑在那里，活像一把腿太多的椅子。",
+          "满朝文武高兴坏了。这么多年，他们一直以为世上只有自己又绿又扎手，如今总算来了个表亲。他们跑上来，用僵硬的小胳膊啪嗒啪嗒地摸你。他们扳弯你的胳膊肘，一只朝上，一只朝下，非要弄成标准的直角才肯罢休。有个小家伙拿来一朵花，插在你的面甲缝里。然后他们围着你跳了三天三夜的舞。",
+          "女皇倒是先腻了，于是你被栽进了花盆。那是只上好的古董花槽，土埋到小腿，就摆在宝座旁边。陛下把备用的针都插在你身上，天热的时候还靠着你蹭蹭后背。每当有盗墓贼或救援队探头进来，整座花园便弯着胳膊齐齐定住，你自然也一动不动。“是仙人刺而已。”他们悄声说着，踮起脚，一直走到了女皇跟前。",
+          "月之宝珠仍旧躺在花床里，那几扇门也仍旧关着。门后的敲击声持续了十一天，一天比一天慢。到了春天，南萨纳兰的人看见仙人刺排着队从喀恩里走出来，步伐整齐，朝着遗忘绿洲进发，那副架势，像是受过哪位老兵的操练。领头的那只扛着你的武器。它连拿法都是对的。"
+        ],
+        "title": "女皇的针线包",
+        "reason": "浑身扎满针又栽进花盆，被仙人刺们当作亲戚热烈欢迎"
+      }
+    }
+  }
+]

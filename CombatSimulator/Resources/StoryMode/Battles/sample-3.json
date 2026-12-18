@@ -1,0 +1,286 @@
+[
+  {
+    "battles": [2147503649],
+    "note": "the Bowl of Embers - Ifrit",
+    "text": {
+      "en": {
+        "background": [
+          "It was meant to be an ambush, and it was, only not yours. Someone sold the Immortal Flames to the Amalj'aa, and you were dragged with the survivors to Zanr'ak, bound, and set down in a ring of scorched stone. The beastmen are chanting. They have brought fuel for their god.",
+          "Ifrit, Lord of the Inferno, does not only burn those offered to him. He breathes on their souls, and whoever feels that breath stands up as his slave. One by one the soldiers around you have already risen with empty eyes. Yours would not take the brand. The primal has noticed, and he is not pleased. What cannot be made to kneel must be broken."
+        ],
+        "defeat": [
+          "His roar alone puts you on your knees. The ground splits, a pillar of fire lifts you, a claw the size of a door knocks you out of it, and Ifrit stalks around you as a coeurl walks around something that has stopped running. “INSECT. THOU HAST NOT EVEN THE WORTH OF ASH.” He breathes on you again to bend your soul, and again it will not bend, so he takes it out on the rest of you. He hurls you against the rim of the bowl, lets you slide down, and hooks you back with one claw.",
+          "When he tires of it, he leaves you to the faithful. The Amalj'aa strip off your gear to melt it down for a new idol. Then they call forward the soldiers who were captured with you and tell them to show their devotion. Men you shared water with that morning walk over you in step, singing, with nothing at all behind their eyes. One of them still wears the bandage you tied for him.",
+          "They carry you to the edge of Ul'dah on a spit, unburnt, since even that the god refused you, and plant it beside the road for the refugees to file past. The sultana's council debates whether to fetch you and decides that it would look weak to try. By nightfall there are new chants in the alleys among those with nothing left to lose. Ifrit drinks every word, and the next time he is called he will be larger."
+        ],
+        "title": "Not Even Worth Burning",
+        "reason": "Ifrit tossed you aside, and his thralls marched over you, singing"
+      },
+      "ja": {
+        "background": [
+          "待ち伏せのはずだった。確かに待ち伏せではあったが、仕掛けたのはこちらではない。何者かが不滅隊をアマルジャ族に売ったのだ。あなたは生き残りとともに縛られ、ザンラクへ引き立てられ、焼け焦げた石の輪の中に転がされた。獣人たちが祈りを唱えている。神にくべる薪が、届いたのだ。",
+          "焔神イフリートは、捧げられた者をただ焼くだけではない。魂に息を吹きかける。その息を浴びた者は、神の奴隷として立ち上がるのだ。周りの兵たちは、ひとり、またひとりと、空ろな目で起き上がっていった。だが、あなたの魂に焼き印はつかなかった。蛮神はそれに気づき、機嫌を損ねている。ひざまずかせられぬものは、砕くまでだ。"
+        ],
+        "defeat": [
+          "咆哮だけで膝をつかされた。地が裂け、噴き上がる火柱が体を持ち上げ、扉ほどもある爪がそれを叩き落とす。イフリートは、逃げるのをやめた獲物のまわりを歩くクァールのように、ゆっくりとあなたを巡った。『虫ケラメ。灰ニスル値打チモナイ』。ふたたび魂へ息を吹きかけるが、やはり屈しない。だから残りの部分に腹いせをする。祭壇の縁へ叩きつけ、ずり落ちるのを待ち、爪一本でまた引き寄せた。",
+          "飽きると、あとは信徒に任せた。アマルジャ族は装備を剥ぎ取り、新しい神像の材料にすると言って溶かした。それから、ともに捕らえられた兵たちを呼び寄せ、信心を示せと命じる。今朝、水を分け合った男たちが、歌いながら足並みを揃え、あなたの上を踏み越えていく。その目の奥には、もう誰もいない。ひとりの腕には、あなたが巻いてやった包帯がまだ残っていた。",
+          "焼かれもせず、それすら神に拒まれて、あなたは杭に括られたままウルダハの外れまで運ばれ、難民が列をなして通る街道の脇に立てられた。砂蠍衆は引き取るべきかを論じ、手を出せば弱腰に見えると結論した。日が暮れる頃、失うもののない者たちが暮らす路地裏で、聞き慣れない祈りが始まる。イフリートはその一言一言を飲み干していく。次に喚ばれるとき、神はさらに大きくなっているだろう。"
+        ],
+        "title": "灰にする値打ちもなし",
+        "reason": "イフリートに打ち捨てられ、歌う信徒たちに踏み越えられた"
+      },
+      "de": {
+        "background": [
+          "Es sollte ein Hinterhalt werden, und es wurde einer, nur nicht eurer. Jemand hat die Legion der Unsterblichen an die Amalj'aa verkauft. Mit den Überlebenden hat man dich gefesselt nach Zanr'ak geschleppt und in einem Ring aus verkohltem Stein abgeladen. Die Echsenkrieger stimmen Gesänge an. Sie haben ihrem Gott Brennholz gebracht.",
+          "Ifrit, Gebieter über das Feuer, verbrennt seine Opfer nicht bloß. Er haucht ihre Seelen an, und wer diesen Hauch spürt, steht als sein Sklave wieder auf. Einer nach dem anderen haben sich die Soldaten um dich mit leeren Augen erhoben. Deine Seele nahm das Brandmal nicht an. Das hat der Primae bemerkt, und es gefällt ihm nicht. Was nicht knien will, muss zerbrochen werden."
+        ],
+        "defeat": [
+          "Schon sein Brüllen zwingt dich auf die Knie. Der Boden reißt auf, eine Feuersäule hebt dich empor, eine Klaue so groß wie eine Tür schlägt dich wieder heraus, und Ifrit umkreist dich wie ein Raubtier etwas, das nicht mehr davonläuft. „GEWÜRM. NICHT EINMAL DER ASCHE BIST DU WERT.“ Noch einmal haucht er dich an, um deine Seele zu beugen, noch einmal beugt sie sich nicht, und so lässt er es am Rest von dir aus. Er schleudert dich gegen den Rand der Arena, wartet, bis du heruntergerutscht bist, und angelt dich mit einer Kralle zurück.",
+          "Als es ihn langweilt, überlässt er dich den Gläubigen. Die Amalj'aa reißen dir die Ausrüstung herunter, um sie für ein neues Götzenbild einzuschmelzen. Dann rufen sie die Soldaten, die mit dir gefangen wurden, und befehlen ihnen, ihre Hingabe zu zeigen. Männer, mit denen du am Morgen noch Wasser geteilt hast, marschieren singend im Gleichschritt über dich hinweg, und hinter ihren Augen ist niemand mehr. Einer trägt noch den Verband, den du ihm angelegt hast.",
+          "An einen Pfahl gebunden tragen sie dich bis vor Ul'dah, unverbrannt, denn selbst das hat der Gott dir verweigert, und pflanzen den Pfahl an die Straße, auf der die Flüchtlinge ziehen. In der Stadt berät man, ob man dich holen soll, und befindet, der Versuch sähe schwach aus. Als es Nacht wird, erklingen neue Gebete in den Gassen derer, die nichts mehr zu verlieren haben. Ifrit trinkt jedes Wort, und wenn man ihn das nächste Mal ruft, wird er größer sein."
+        ],
+        "title": "Nicht der Asche wert",
+        "reason": "Ifrit warf dich fort, und seine Sklaven marschierten singend über dich"
+      },
+      "fr": {
+        "background": [
+          "Ce devait être une embuscade, et c'en fut une, mais pas la vôtre. Quelqu'un a vendu les Immortels aux Amalj'aa, et l'on vous a traîné, avec les survivants, jusqu'à Zanr'ak, pieds et poings liés, pour vous jeter dans un cercle de pierre calcinée. Les hommes-lézards psalmodient. Ils ont apporté du combustible à leur dieu.",
+          "Ifrit, seigneur des flammes infernales, ne se contente pas de brûler ce qu'on lui offre. Il souffle sur les âmes, et quiconque sent ce souffle se relève esclave. Un par un, les soldats qui vous entouraient se sont dressés, le regard vide. La vôtre a refusé la marque. Le Primordial l'a remarqué, et il n'apprécie pas. Ce qu'on ne peut mettre à genoux, il faut le briser."
+        ],
+        "defeat": [
+          "Son rugissement suffit à vous faire plier les genoux. Le sol se fend, une colonne de feu vous soulève, une griffe large comme une porte vous en arrache, et Ifrit tourne autour de vous comme un fauve autour d'une proie qui ne court plus. « INSECTE. TU NE VAUX MÊME PAS LA CENDRE. » Il souffle encore sur votre âme pour la courber, elle ne se courbe toujours pas, alors il se venge sur le reste. Il vous projette contre le bord du cratère, attend que vous en glissiez, et vous ramène d'un coup de griffe.",
+          "Quand il s'en lasse, il vous abandonne aux fidèles. Les Amalj'aa arrachent votre équipement pour le fondre en une nouvelle idole. Puis ils font avancer les soldats capturés avec vous et leur ordonnent de prouver leur dévotion. Des hommes avec qui vous partagiez l'eau le matin même vous marchent dessus au pas, en chantant, et il n'y a plus personne derrière leurs yeux. L'un d'eux porte encore le bandage que vous lui aviez noué.",
+          "Ils vous portent jusqu'aux abords d'Ul'dah, sur un pieu, sans une brûlure, car même cela, le dieu vous l'a refusé, et ils le plantent au bord de la route où défilent les réfugiés. En ville, on débat pour savoir s'il faut aller vous chercher, et l'on conclut que ce serait avouer sa faiblesse. À la nuit, de nouvelles prières montent dans les ruelles de ceux qui n'ont plus rien à perdre. Ifrit en boit chaque mot, et la prochaine fois qu'on l'invoquera, il sera plus grand."
+        ],
+        "title": "Même pas bon à brûler",
+        "reason": "Ifrit vous a jeté de côté, et ses esclaves vous ont piétiné en chantant"
+      },
+      "zh": {
+        "background": [
+          "这本该是一场伏击。确实是伏击，只不过设伏的不是你们。有人把恒辉队出卖给了蜥蜴人族，你和幸存者们被捆起来押到赞拉克，扔进一圈烧焦的石头中间。兽人们正在吟唱。他们给自己的神送柴火来了。",
+          "焰神伊弗利特并不只是把祭品烧掉。他会向灵魂吹一口气，凡是沾上那口气的人，再站起来时便成了他的奴隶。你身边的士兵已经一个接一个地爬了起来，眼神空洞。只有你的灵魂没有打上烙印。蛮神注意到了这件事，而且很不高兴。不肯跪下的东西，那就砸碎。"
+        ],
+        "defeat": [
+          "光是一声咆哮，就让你跪倒在地。大地裂开，火柱把你掀上半空，一只门板大的爪子又把你拍了下来。伊弗利特绕着你踱步，就像猛兽绕着一只不再逃跑的猎物。“虫豸。汝连化为灰烬都不配。”他再一次向你的灵魂吹气，你的灵魂再一次不肯屈服，于是他便拿你其余的部分撒气。他把你掼向祭坛边缘，等你滑下来，再用一根爪子钩回去。",
+          "玩腻了，他就把你留给信徒。蜥蜴人族扒走你的装备，要熔了去铸一尊新神像。随后他们叫来和你一起被俘的士兵，命令他们表一表虔诚。今天早上还和你分过水喝的人，唱着歌，迈着整齐的步子，从你身上踏了过去，眼睛后面已经空无一人。其中一个的胳膊上，还缠着你替他包扎的绷带。",
+          "他们把你绑在木桩上抬到乌尔达哈城外。你身上没有一处烧痕，因为连这个，神也不肯赏你。木桩就插在难民络绎不绝的大路旁。城里的大人物们商议要不要把你接回来，最后认定，去接反而显得软弱。入夜之后，那些一无所有的人住的小巷里，响起了陌生的祷告。伊弗利特一字一句全都饮下。下次再被召唤时，他会变得更加巨大。"
+        ],
+        "title": "连灰烬都不配",
+        "reason": "伊弗利特把你扔到一边，他的奴仆唱着歌从你身上踏过"
+      }
+    }
+  },
+  {
+    "battles": [2147503730],
+    "note": "the Porta Decumana - the Ultima Weapon",
+    "text": {
+      "en": {
+        "background": [
+          "Operation Archon has come down to its last door. Castrum Meridianum has fallen, the Praetorium lies open behind you, and Gaius van Baelsar, the Black Wolf of Garlemald, has tested you with his own blade and lost. He took the defeat calmly. A legatus always keeps something in reserve.",
+          "His reserve is a machine older than the Empire. The Ultima Weapon was dug out of the earth, fed on Ifrit, Titan and Garuda, and kept their strength for itself. In its chest beats a heart the Ascian Lahabrea has kept very quiet about. Gaius sits behind its armor and asks you one more time what gives the weak the right to rule. The only answer he will accept is the one you are holding."
+        ],
+        "defeat": [
+          "You fight a man through a wall of iron, and the wall does not get tired. It answers you with Garuda's wind, then Titan's weight, then Ifrit's fire, and between the blows a calm voice lectures you through the loudspeakers. “You see now. Eorzea sends one champion and calls it a defense.” A cannon arm bats you across the hangar. The Weapon walks after you, picks you up between two fingers, holds you to the light, and lets go.",
+          "Gaius has no taste for cruelty, but he believes in demonstrations. He orders the targeting drills to continue with you as the mark. The great machine bowls you from wall to wall, learning your weight, while engineers below call out the numbers. When the readings are complete they unbuckle your armor, tag each piece, and pack it in three crates: one for Limsa Lominsa, one for Gridania, one for Ul'dah.",
+          "You yourself travel on the Weapon's shoulder, chained there like a regimental mascot, when the XIVth Legion marches out. Village after village sees who hangs there and opens its gates without a shot. The three nations sign within the week. Gaius keeps his word and rules in good order, until the night Lahabrea whispers to the heart inside the machine, and no one is left who could have stopped it."
+        ],
+        "title": "The Legion's Mascot",
+        "reason": "Ultima used you for target practice and wore you on its shoulder"
+      },
+      "ja": {
+        "background": [
+          "反攻作戦「マーチ・オブ・アルコンズ」は、最後の扉にまでたどり着いた。カストルム・メリディアヌムは落ち、魔導城プラエトリウムはあなたの背後に口を開けている。ガレマールの黒狼ガイウス・ヴァン・バエサルは、みずから剣を取ってあなたを試し、敗れた。その顔に動揺はない。軍団長たる者、切り札は常に残しておくものだ。",
+          "切り札とは、帝国よりもはるかに古い兵器だった。土の底から掘り出されたアルテマウェポンは、イフリート、タイタン、ガルーダを喰らい、その力を己のものにしている。胸の奥で脈打つ心核については、アシエン・ラハブレアが妙に口をつぐんでいた。装甲の向こうからガイウスは最後にもう一度問う。弱き者に、何の資格があって治めるのか、と。受け入れられる答えは、あなたが手に握るものだけだ。"
+        ],
+        "defeat": [
+          "鉄の壁越しに人と戦っているのに、壁のほうは疲れを知らない。返ってくるのはガルーダの風、タイタンの重み、イフリートの炎。その合間に、落ち着き払った声が拡声器から講釈を垂れる。「これでわかったであろう。エオルゼアは英雄ひとりを差し出し、それを防衛と呼ぶのだ」。砲身の腕に薙ぎ払われ、格納庫の端まで飛ばされた。巨体は歩いて追いつくと、あなたを二本の指でつまみ上げ、灯りにかざし、手を離した。",
+          "ガイウスに嗜虐の趣味はない。だが、実演の効果は信じている。標的をあなたに据え、照準訓練を続けよと命じた。巨大な機械はあなたを壁から壁へと転がしながら重さを覚え、足元では技師たちが数値を読み上げる。計測が終わると鎧は外され、一点ずつ札を付けられ、三つの木箱に詰められた。ひとつはリムサ・ロミンサ、ひとつはグリダニア、ひとつはウルダハ宛てに。",
+          "そしてあなた自身は、第XIV軍団の進軍に際し、部隊の飾り物のようにアルテマウェポンの肩へ鎖で繋がれて旅をした。村という村が、そこに誰が下がっているかを見て、一発も撃たずに門を開く。三国が降伏文書に署名するまで、七日とかからなかった。ガイウスは約束どおり、整然と治めた。ラハブレアが機械の奥の心核に囁きかける、その夜までは。止められたはずの者は、もう誰もいない。"
+        ],
+        "title": "軍団の飾り物",
+        "reason": "アルテマウェポンの的にされ、その肩に繋がれて引き回された"
+      },
+      "de": {
+        "background": [
+          "Der Marsch der Weisen steht vor seiner letzten Tür. Castrum Meridianum ist gefallen, das Praetorium liegt offen hinter dir, und Gaius van Baelsar, der Schwarze Wolf von Garlemald, hat dich mit eigener Klinge geprüft und verloren. Er nahm es gelassen hin. Ein Legatus hält immer etwas in Reserve.",
+          "Seine Reserve ist eine Maschine, die älter ist als das Kaiserreich. Die Ultima-Waffe wurde aus der Erde gegraben, mit Ifrit, Titan und Garuda gefüttert und hat deren Kraft behalten. In ihrer Brust schlägt ein Herz, über das der Ascian Lahabrea auffallend wenig sagt. Aus dem Inneren des Panzers fragt Gaius dich ein letztes Mal, was den Schwachen das Recht gibt zu herrschen. Gelten lässt er nur die Antwort, die du in der Hand hältst."
+        ],
+        "defeat": [
+          "Du kämpfst gegen einen Mann hinter einer Wand aus Eisen, und die Wand wird nicht müde. Sie antwortet dir mit Garudas Wind, mit Titans Gewicht, mit Ifrits Feuer, und zwischen den Schlägen hält eine ruhige Stimme aus den Lautsprechern einen Vortrag. „Nun siehst du es. Eorzea schickt einen Helden und nennt es Verteidigung.“ Ein Geschützarm fegt dich durch die ganze Halle. Die Waffe geht dir nach, hebt dich mit zwei Fingern auf, hält dich ins Licht und lässt los.",
+          "Gaius findet an Grausamkeit keinen Gefallen, aber er glaubt an Vorführungen. Er lässt die Zielübungen fortsetzen, mit dir als Ziel. Die riesige Maschine kegelt dich von Wand zu Wand und lernt dein Gewicht, während unten Techniker die Werte ausrufen. Als die Messung abgeschlossen ist, schnallen sie dir die Rüstung ab, versehen jedes Stück mit einem Schild und packen alles in drei Kisten: eine für Limsa Lominsa, eine für Gridania, eine für Ul'dah.",
+          "Du selbst reist auf der Schulter der Waffe, angekettet wie ein Maskottchen des Regiments, als die XIV. Legion ausrückt. Dorf um Dorf sieht, wer dort hängt, und öffnet die Tore, ohne dass ein Schuss fällt. Binnen einer Woche unterschreiben die drei Stadtstaaten. Gaius hält Wort und herrscht mit strenger Ordnung, bis zu der Nacht, in der Lahabrea dem Herzen der Maschine etwas zuflüstert und niemand mehr da ist, der es hätte aufhalten können."
+        ],
+        "title": "Maskottchen der Legion",
+        "reason": "Ultima nutzte dich als Zielscheibe und trug dich auf der Schulter umher"
+      },
+      "fr": {
+        "background": [
+          "La marche des Preux arrive devant sa dernière porte. Castrum Meridianum est tombé, le Praetorium est ouvert derrière vous, et Gaius van Baelsar, le Loup noir de Garlemald, a croisé le fer avec vous et perdu. Il l'a pris avec calme. Un légat garde toujours quelque chose en réserve.",
+          "Sa réserve est une machine plus ancienne que l'Empire. Arraché à la terre, nourri d'Ifrit, de Titan et de Garuda, Ultima Arma a gardé leur puissance. Dans sa poitrine bat un cœur sur lequel l'Ascien Lahabrea se montre étrangement discret. De l'intérieur du blindage, Gaius vous demande une dernière fois ce qui donne aux faibles le droit de régner. La seule réponse qu'il acceptera est celle que vous tenez à la main."
+        ],
+        "defeat": [
+          "Vous combattez un homme à travers un mur de fer, et le mur ne se fatigue pas. Il vous répond par le vent de Garuda, le poids de Titan, le feu d'Ifrit, et entre deux coups, une voix posée vous fait la leçon dans les haut-parleurs. « Tu le vois, à présent. Éorzéa envoie un seul héros et appelle cela une défense. » Un bras-canon vous balaie à travers le hangar. La machine vous suit sans hâte, vous ramasse entre deux doigts, vous tient à la lumière, et lâche.",
+          "Gaius n'a aucun goût pour la cruauté, mais il croit aux démonstrations. Il ordonne de poursuivre les exercices de tir, avec vous pour cible. L'énorme machine vous fait rouler d'un mur à l'autre, apprend votre poids, tandis qu'en bas des ingénieurs annoncent les chiffres. Les relevés terminés, ils débouclent votre armure, étiquettent chaque pièce et remplissent trois caisses : une pour Limsa Lominsa, une pour Gridania, une pour Ul'dah.",
+          "Quant à vous, vous voyagez sur l'épaule de la machine, à la chaîne, comme la mascotte du régiment, quand la XIVe légion se met en marche. Village après village voit qui pend là-haut et ouvre ses portes sans un coup de feu. Les trois cités signent dans la semaine. Gaius tient parole et gouverne avec ordre, jusqu'à la nuit où Lahabrea murmure quelque chose au cœur de la machine, et où il ne reste plus personne qui aurait pu l'arrêter."
+        ],
+        "title": "Mascotte de la légion",
+        "reason": "Ultima Arma s'est exercé sur vous, puis vous a exhibé sur son épaule"
+      },
+      "zh": {
+        "background": [
+          "“贤者行军行动”终于来到了最后一扇门前。帝国南方堡已经陷落，天幕魔导城在你身后门户大开，加雷马的黑狼盖乌斯·范·巴埃萨亲自拔剑试过你的本事，然后输了。他输得很平静。身为军团长，手里总要留着一张底牌。",
+          "这张底牌是一台比帝国更古老的机器。究极神兵从地底被挖了出来，吞下伊弗利特、泰坦和迦楼罗，把他们的力量据为己有。它胸中跳动着一颗核心，关于这颗核心，无影拉哈布雷亚始终闪烁其词。装甲的另一侧，盖乌斯最后一次问你：弱者凭什么统治？他肯接受的答案，只有你手里握着的那一个。"
+        ],
+        "defeat": [
+          "你隔着一堵铁墙与人交战，而铁墙是不会累的。它用迦楼罗的风、泰坦的重量、伊弗利特的火焰来回答你，攻击的间隙，扩音器里还传来一个沉稳的声音给你上课。“现在你明白了吧。艾欧泽亚派出一个英雄，就管这叫防御。”炮管似的手臂一扫，你横飞过整座机库。神兵迈步跟上来，用两根手指把你捏起，对着灯光照了照，松开了手。",
+          "盖乌斯并不以残忍为乐，但他相信示范的效果。他下令继续瞄准演练，靶子就是你。庞大的机器把你从这面墙滚到那面墙，一点点摸清你的重量，工程师们在下面高声报着数字。测量完毕，他们解下你的铠甲，逐件贴上标签，分装进三只木箱：一只送往利姆萨·罗敏萨，一只送往格里达尼亚，一只送往乌尔达哈。",
+          "至于你本人，则在第十四军团开拔时，像军队的吉祥物一样被锁在神兵的肩膀上，一路同行。一座座村庄看清了上面挂着的是谁，一枪未放便打开了大门。不出七天，三座城邦都签了字。盖乌斯信守诺言，把一切治理得井井有条，直到某天夜里，拉哈布雷亚对着机器里的那颗核心低声说了句什么，而本可以阻止这一切的人，已经一个也不剩了。"
+        ],
+        "title": "军团的吉祥物",
+        "reason": "究极神兵拿你当靶子练手，又把你锁在肩头四处示众"
+      }
+    }
+  },
+  {
+    "battles": [2147513710],
+    "note": "Sigmascape V4.0 - Kefka",
+    "text": {
+      "en": {
+        "background": [
+          "Omega wants to know which creature in all creation is the strongest, and so it builds test worlds and fills them with legends to kill you. A vast painted face has been leering over the Sigmascape since you arrived. Now it has climbed down, and its owner turns out to be a single clown.",
+          "The data on Kefka is short and unpleasant. He laughed his way to godhood, burned his own world to cinders, and found the result funny. Nero has tampered with a testing unit so that he can watch the fight and warn you of the jester's tricks, which would be more comforting if he did not look so amused himself. If you fail here, Omega will write down that your world has nothing better to offer."
+        ],
+        "defeat": [
+          "The warnings come a heartbeat late, every one of them. The fire that was meant to be real is false, the false one is real, and somewhere in the glare a voice giggles. “Ooh, did it guess wrong AGAIN?” Kefka does not so much fight you as tell you a joke at great length, and you are the punch line. When you finally fall he is outraged. He was not finished! He props you up, knocks you down, props you up again, and laughs until he has to hold on to his own collar.",
+          "Then he puts on a show. He sits you in the front row with your head lolling, performs an entire opera for you, and takes offense when you do not clap. So he claps for you, with your hands. He uses you as a hat stand, as a doorstop, and as the knight in a puppet play about how you lost, in which you are played by you. Your weapon he breaks over his knee for confetti. Your helm he wears back to front, bowing to an audience of statues.",
+          "The monitor never stops recording. Nero has quit smiling. Cid switches off the sound, then the picture, then simply stands there. Omega reads the result without interest, files Eorzea under unsuitable, and reaches for a world that might try harder. And in the empty Sigmascape, long after the data should have been erased, a clown is still swinging your body round by the wrists in a waltz, and the laughter goes on and on."
+        ],
+        "title": "The Punch Line",
+        "reason": "Kefka finished the joke and kept your body on stage for the encore"
+      },
+      "ja": {
+        "background": [
+          "この世でもっとも強い生き物は何か。それを知るためにオメガは被検世界を作り、伝説を並べ、あなたを殺しにかからせる。次元の狭間「シグマ」へ来たときから、上空では巨大な化粧顔がにやついていた。それがいま降りてくる。持ち主は、たったひとりの道化師だった。",
+          "ケフカの記録は短く、そして不快だ。笑いながら神の座へ上り、自分の世界を焼き尽くし、その結果を面白がった。ネロはレベルチェッカーに細工をし、戦いを見守りながら道化の嘘を教えてくれるという。本人がいちばん楽しそうな顔をしていなければ、もう少し心強かったのだが。ここで負ければ、オメガはこう書き留めるだろう。この世界に、これ以上のものはなし、と。"
+        ],
+        "defeat": [
+          "警告は、どれも一呼吸だけ遅れて届いた。本物のはずの炎は偽物で、偽物のほうが本物。眩しさのどこかで、くすくす笑う声がする。「あれれ～、また外しちゃったのォ？」ケフカは戦っているというより、長い長い冗談を聞かせているのだ。オチは、あなた。ついに倒れると、道化は激怒した。まだ途中だったのに！　立たせては突き倒し、また立たせ、自分の襟に掴まらなければ立っていられないほど笑い転げた。",
+          "それから、ショーの時間になった。首の据わらないあなたを最前列に座らせ、オペラを一幕まるごと演じてみせ、拍手がないと言って腹を立てる。だから代わりに拍手をする。あなたの手で。帽子掛けにし、扉の押さえにし、あなたがどう負けたかという人形劇では騎士の役に使った。演じるのは、もちろんあなただ。武器は膝でへし折って紙吹雪代わりに撒き、兜は前後逆さに被り、石像の観客に向かってお辞儀をした。",
+          "モニターは記録を止めない。ネロの笑みは消えている。シドは音を切り、映像を切り、あとはただ立ち尽くしていた。オメガは関心もなく結果を読み取り、エオルゼアを「不適格」に分類し、もう少し頑張りそうな世界へと手を伸ばす。誰もいなくなった被検世界「シグマ」では、とうに消去されたはずの道化が、いまもあなたの手首を掴んで、くるくるとワルツを踊っている。笑い声は、いつまでも、いつまでも止まらない。"
+        ],
+        "title": "オチはお前",
+        "reason": "ケフカの冗談に付き合わされ、倒れたあとも舞台に上げられ続けた"
+      },
+      "de": {
+        "background": [
+          "Omega will wissen, welches Geschöpf das stärkste von allen ist, und so baut es Testwelten und füllt sie mit Legenden, die dich töten sollen. Seit deiner Ankunft grinst eine riesige bemalte Fratze über der Sigmametrie. Jetzt ist sie herabgestiegen, und dahinter steckt ein einziger Clown.",
+          "Die Daten über Kefka sind kurz und unerfreulich. Er hat sich zum Gott emporgelacht, seine eigene Welt in Asche gelegt und das Ergebnis komisch gefunden. Nero hat an einem Prüfgerät herumgebastelt, damit er den Kampf verfolgen und dich vor den Finten des Narren warnen kann. Das wäre beruhigender, wenn er selbst nicht so belustigt dreinschauen würde. Verlierst du hier, wird Omega vermerken, dass deine Welt nichts Besseres zu bieten hat."
+        ],
+        "defeat": [
+          "Die Warnungen kommen alle einen Herzschlag zu spät. Das Feuer, das echt sein sollte, ist falsch, das falsche ist echt, und irgendwo im Gleißen kichert eine Stimme. „Oooh, schon WIEDER falsch geraten?“ Kefka kämpft weniger gegen dich, als dass er dir einen sehr langen Witz erzählt, und die Pointe bist du. Als du endlich fällst, ist er empört. Er war noch nicht fertig! Er stellt dich auf, stößt dich um, stellt dich wieder auf und lacht, bis er sich am eigenen Kragen festhalten muss.",
+          "Dann gibt er eine Vorstellung. Er setzt dich mit baumelndem Kopf in die erste Reihe, spielt dir eine ganze Oper vor und ist beleidigt, weil du nicht klatschst. Also klatscht er für dich, mit deinen Händen. Er benutzt dich als Hutständer, als Türstopper und als Ritter in einem Puppenspiel darüber, wie du verloren hast, und in der Hauptrolle sieht man dich. Deine Waffe zerbricht er überm Knie und wirft sie als Konfetti in die Luft. Deinen Helm setzt er verkehrt herum auf und verbeugt sich vor einem Publikum aus Statuen.",
+          "Der Monitor zeichnet alles auf. Nero lächelt nicht mehr. Cid schaltet den Ton ab, dann das Bild, dann steht er nur noch da. Omega liest das Ergebnis ohne Interesse, legt Eorzea unter „ungeeignet“ ab und greift nach einer Welt, die sich vielleicht mehr Mühe gibt. Und in der leeren Sigmametrie, lange nachdem die Daten gelöscht sein müssten, schwenkt ein Clown deinen Körper noch immer an den Handgelenken im Walzer herum, und das Lachen hört und hört nicht auf."
+        ],
+        "title": "Die Pointe bist du",
+        "reason": "Kefka erzählte seinen Witz zu Ende und ließ dich für die Zugabe liegen"
+      },
+      "fr": {
+        "background": [
+          "Oméga veut savoir quelle créature est la plus forte de toute la création. Alors il bâtit des mondes d'essai et les peuple de légendes chargées de vous tuer. Depuis votre arrivée, un immense visage fardé ricane au-dessus du Sigmastice. Le voilà descendu, et son propriétaire n'est qu'un clown, tout seul.",
+          "Les données sur Kefka sont brèves et déplaisantes. Il a ri jusqu'à devenir un dieu, a réduit son propre monde en cendres, et a trouvé le résultat amusant. Nero a trafiqué un vérifiniveau pour suivre le combat et vous prévenir des feintes du bouffon, ce qui serait plus rassurant s'il n'avait pas l'air de s'amuser autant. Si vous échouez ici, Oméga notera que votre monde n'a rien de mieux à offrir."
+        ],
+        "defeat": [
+          "Les avertissements arrivent tous avec un battement de cœur de retard. Le feu qui devait être vrai est faux, le faux est vrai, et quelque part dans la lumière, une voix glousse. « Oooh, ENCORE perdu ? » Kefka vous combat moins qu'il ne vous raconte une très longue blague, et la chute, c'est vous. Quand vous tombez enfin, il s'indigne. Il n'avait pas fini ! Il vous redresse, vous renverse, vous redresse encore, et rit jusqu'à devoir se tenir à sa propre collerette.",
+          "Puis il donne son spectacle. Il vous assied au premier rang, la tête ballante, vous joue un opéra entier et se vexe de votre silence. Alors il applaudit à votre place, avec vos mains. Il fait de vous un portemanteau, une cale de porte, et le chevalier d'un théâtre de marionnettes qui raconte votre défaite, avec vous dans votre propre rôle. Il brise votre arme sur son genou en guise de confettis. Il coiffe votre casque à l'envers et salue un public de statues.",
+          "L'écran enregistre tout. Nero ne sourit plus. Cid coupe le son, puis l'image, puis reste planté là. Oméga lit le résultat sans intérêt, classe Éorzéa parmi les mondes inaptes et tend la main vers un autre qui fera peut-être un effort. Et dans le Sigmastice désert, bien après l'heure où les données auraient dû être effacées, un clown fait encore valser votre corps en le tenant par les poignets, et le rire continue, continue."
+        ],
+        "title": "La chute de la blague",
+        "reason": "Kefka a fini sa blague et garde votre corps en scène pour le rappel"
+      },
+      "zh": {
+        "background": [
+          "欧米茄想知道，万物之中究竟什么生物最强，于是它造出一个个被检世界，摆满各种传说来杀你。从你踏进西格玛幻境起，就有一张巨大的油彩脸在头顶上狞笑。现在它下来了，脸的主人，居然只是一个小丑。",
+          "关于凯夫卡的记录很短，也很倒胃口。他一路笑着登上神座，把自己的世界烧成灰，还觉得结果挺好笑。尼禄篡改了一台等级检测仪，说要一边观战一边提醒你提防小丑的把戏。要不是他自己也一脸看好戏的样子，这话本可以更让人安心些。你若在这里输了，欧米茄就会记上一笔：这个世界，拿不出更好的了。"
+        ],
+        "defeat": [
+          "每一次提醒都晚了半拍。该是真的火是假的，假的那团才是真的，刺眼的光芒里，有个声音咯咯直笑。“哎呀呀，怎么又猜错啦？”与其说凯夫卡在跟你打，不如说他在给你讲一个很长很长的笑话，而包袱就是你。等你终于倒下，他却大发雷霆，他还没讲完呢！他把你扶起来，推倒，再扶起来，笑得非得抓住自己的领子才站得稳。",
+          "接着他开始表演。他让你歪着脑袋坐在第一排，给你唱完了整整一出歌剧，见你不鼓掌，又生起气来。于是他替你鼓掌，用你的手。他拿你当帽架，当门挡，还排了一出木偶戏，讲的是你怎么输掉的，你的角色由你本人出演。他把你的武器在膝盖上折断，当彩纸撒了出去；又把你的头盔反过来戴上，向一群石像观众鞠躬谢幕。",
+          "监视器一直在记录。尼禄已经不笑了。西德关掉了声音，又关掉了画面，然后就那么站着。欧米茄毫无兴趣地读完结果，把艾欧泽亚归进“不合格”，伸手去找另一个也许更卖力的世界。而在空无一人的西格玛幻境里，早该被删除的小丑，还抓着你的手腕转着圈跳华尔兹，笑声一直响，一直响，怎么也停不下来。"
+        ],
+        "title": "你就是那个包袱",
+        "reason": "凯夫卡讲完了笑话，还把你的身体留在台上加演"
+      }
+    }
+  },
+  {
+    "battles": [2147513787],
+    "note": "AAC Light-heavyweight M3 - Brute Bomber",
+    "text": {
+      "en": {
+        "background": [
+          "The Arcadion is the loudest place in Solution Nine, an arena where fighters take the souls of monsters into their bodies and tear at each other for glory. You climbed into this ring with no such soul, only what you walked in with, and two victories later the crowd has begun to chant for you.",
+          "Between you and the light-heavyweight belt stands its present owner, the Brute Bomber. He carries the soul of a bomb king and the conscience of one. He did not become champion by following the rules, and he will not start tonight, with your name on every screen and Metem already screaming into the microphone. The stands want to see him fall. He knows it, and it has put him in a wonderful mood."
+        ],
+        "defeat": [
+          "For a minute it is a match. Then the Brute Bomber reaches behind his belt, drains a flask no rulebook allows, swells to half again his size, and throws the refbot into the third row before it can object. What follows is not a pin. He swings you by the ankle into one corner post after another, pauses to let the cameras move, and drops on you from the top rope with a lit bomb under each arm. “Louder! I can't hear you booing!”",
+          "The bell rings, and rings again, and he does not care. He drags you round the ring by one boot so that every section gets a look, stands on your back to have the belt buckled on, and uses you as a footstool for the interview. “Champ from outside? This ain't a champ, this is a rug!” Your gear is raffled off from the canvas, piece by piece. Somebody's grandmother wins your gloves.",
+          "By morning the replay runs on every wall of Solution Nine: you, bouncing, in slow motion, with a comic sound effect. Children act it out on the way to school. A bronze of it goes up at the arena doors, and visitors wipe their feet on the part that is you. The chanting has stopped. The people had nearly believed that someone without a monster inside could win here, and now they queue at the clinic for souls of their own."
+        ],
+        "title": "The Champion's Doormat",
+        "reason": "The Brute Bomber cheated, won, and wiped his boots on you live on air"
+      },
+      "ja": {
+        "background": [
+          "ソリューション・ナインでいちばん騒がしい場所、アルカディア。闘士たちが魔物の魂を体に注入し、栄光を求めて殴り合う闘技場だ。あなたが持ち込んだのは魔物の魂ではなく、生身の体ひとつ。それでも二つの白星を挙げたいま、客席からはあなたの名を呼ぶ声が上がり始めている。",
+          "ライトヘビー級の王座まで、残るはただひとり。現王者ブルートボンバーだ。体にはボムキングの魂、良心もボムキング並み。規則を守って王者になった男ではないし、今夜から守り始めるつもりもない。すべてのスクリーンにあなたの名が躍り、メテムはもうマイクに向かって絶叫している。客席が望んでいるのは、王者の敗北だ。本人もそれを承知していて、すこぶる機嫌がいい。"
+        ],
+        "defeat": [
+          "一分の間は、試合だった。やがてブルートボンバーは帯の裏から、どの規則書も認めない小瓶を取り出して飲み干し、体を一回り半もふくれ上がらせ、止めに入った審判ロボを三列目の客席へ放り込んだ。そこから先は、決め技などというものではない。足首を掴んであなたを振り回し、コーナーの柱へ順番に叩きつけ、カメラが回り込むのを待ってから、両脇に火のついた爆弾を抱えてトップロープから降ってきた。「声が小せえぞ！　ブーイングが聞こえねえなァ！」",
+          "ゴングが鳴り、もう一度鳴ったが、知ったことではない。どの席からもよく見えるように、片足を掴んでリングを一周引きずり、あなたの背に立って王者のベルトを巻かせ、インタビューでは足置きに使った。「よそから来た王者候補だァ？　こいつは候補じゃねえ、敷物だ！」装備はリングの上から、一点ずつ抽選で配られた。手袋を引き当てたのは、どこかのお婆さんだった。",
+          "翌朝には、ソリューション・ナイン中の壁という壁で再生されていた。弾むあなたが、間の抜けた効果音つきのスローモーションで。子供たちは登校の道すがらそれを真似て遊ぶ。闘技場の入口には場面を模した銅像が立ち、来場者は、あなたの部分で靴の泥を落としていく。声援はもう聞こえない。魔物を宿さなくても勝てるのだと、皆が信じかけていた。いま彼らは、自分の魂を買う列に並んでいる。"
+        ],
+        "title": "王者の足拭き",
+        "reason": "反則で沈められ、生中継の真っ最中に靴の泥を拭われた"
+      },
+      "de": {
+        "background": [
+          "Das Arkadion ist der lauteste Ort in Lösung Neun, eine Arena, in der Kämpfer sich die Seelen von Monstern einverleiben und für den Ruhm aufeinander losgehen. Du bist ohne eine solche Seele in diesen Ring gestiegen, nur mit dem, was du mitgebracht hast, und zwei Siege später ruft die Menge deinen Namen.",
+          "Zwischen dir und dem Titel im Halbschwergewicht steht nur noch der Titelverteidiger, Brutalo Bomber. Er trägt die Seele eines Königsbombers in sich und hat auch dessen Gewissen. Mit Regeltreue ist er nicht Champion geworden, und er fängt heute Abend nicht damit an, wo dein Name auf jedem Bildschirm steht und Metem schon ins Mikrofon brüllt. Die Ränge wollen ihn fallen sehen. Er weiß es, und es hat ihm blendende Laune gemacht."
+        ],
+        "defeat": [
+          "Eine Minute lang ist es ein Kampf. Dann greift Brutalo Bomber hinter seinen Gürtel, leert ein Fläschchen, das kein Regelwerk erlaubt, schwillt auf das Anderthalbfache an und wirft den Schiedsrichter-Roboter in die dritte Reihe, bevor der Einspruch erheben kann. Was folgt, ist kein Wrestlinggriff. Er schwingt dich am Knöchel gegen einen Eckpfosten nach dem anderen, wartet, bis die Kameras mitkommen, und lässt sich mit einer brennenden Bombe unter jedem Arm vom obersten Seil auf dich fallen. „Lauter! Ich höre eure Buhrufe nicht!“",
+          "Der Gong ertönt, ertönt noch einmal, und es kümmert ihn nicht. Er zieht dich an einem Stiefel einmal rund um den Ring, damit jeder Block etwas sieht, stellt sich auf deinen Rücken, um sich den Gürtel umlegen zu lassen, und benutzt dich beim Interview als Fußbank. „Das soll der große Geheimtipp sein? Das ist ein Teppich!“ Deine Ausrüstung wird Stück für Stück direkt aus dem Ring verlost. Deine Handschuhe gewinnt irgendjemandes Großmutter.",
+          "Am Morgen läuft die Wiederholung auf jeder Wand in Lösung Neun: du, hüpfend, in Zeitlupe und mit komischem Geräusch unterlegt. Kinder spielen es auf dem Schulweg nach. Am Eingang der Arena steht bald eine Bronze davon, und Besucher treten sich die Schuhe an dem Teil ab, der dich darstellt. Die Sprechchöre sind verstummt. Fast hatten die Leute geglaubt, man könne hier auch ohne Monster im Leib gewinnen. Jetzt stehen sie Schlange, um sich selbst eine Seele zu holen."
+        ],
+        "title": "Fußmatte des Champions",
+        "reason": "Brutalo Bomber betrog, siegte und trat sich live an dir die Stiefel ab"
+      },
+      "fr": {
+        "background": [
+          "L'Arcadion est l'endroit le plus bruyant de Solution Neuf, une arène où les combattants s'injectent des âmes de monstres et s'étripent pour la gloire. Vous avez gravi ce ring sans la moindre âme d'emprunt, avec vos seules forces, et deux victoires plus tard, la foule commence à scander votre nom.",
+          "Entre vous et la ceinture des poids mi-lourds, il ne reste que son propriétaire actuel, Brute Bomber. Il porte en lui l'âme du roi bombo, et la conscience qui va avec. Il n'est pas devenu champion en respectant les règles et ne va pas commencer ce soir, alors que votre nom s'affiche sur tous les écrans et que Metem hurle déjà dans son micro. Les gradins veulent le voir tomber. Il le sait, et cela le met d'excellente humeur."
+        ],
+        "defeat": [
+          "Pendant une minute, c'est un match. Puis Brute Bomber sort de sa ceinture une fiole qu'aucun règlement n'autorise, la vide, gonfle de moitié et expédie le robot-arbitre au troisième rang avant qu'il ait pu protester. La suite n'a plus rien d'une prise. Il vous fait tournoyer par la cheville contre un poteau, puis le suivant, attend que les caméras se placent, et se laisse tomber sur vous du haut des cordes, une bombe allumée sous chaque bras. « Plus fort ! Je vous entends pas me huer ! »",
+          "La cloche sonne, sonne encore, et il s'en moque. Il vous traîne par une botte tout autour du ring pour que chaque tribune en profite, monte sur votre dos pour se faire boucler la ceinture, et pose les pieds sur vous pendant l'interview. « Ça, un futur champion ? C'est une carpette ! » Votre équipement est mis en tombola depuis le ring, pièce par pièce. C'est la grand-mère de quelqu'un qui gagne vos gants.",
+          "Au matin, la scène repasse sur tous les murs de Solution Neuf : vous, rebondissant au ralenti, avec un bruitage comique. Les enfants la rejouent sur le chemin de l'école. On en coule un bronze à l'entrée de l'arène, et les visiteurs s'essuient les pieds sur la partie qui vous représente. Plus personne ne scande rien. Les gens avaient presque cru qu'on pouvait gagner ici sans porter un monstre en soi. Ils font maintenant la queue pour se faire injecter une âme."
+        ],
+        "title": "Le paillasson du champion",
+        "reason": "Brute Bomber a triché, gagné, et s'est essuyé les bottes sur vous en direct"
+      },
+      "zh": {
+        "background": [
+          "阿卡狄亚是九号解决方案里最吵闹的地方。在这座竞技场里，斗士们把魔物的灵魂注入体内，为了荣耀互相厮杀。你登上擂台时并没有那样的灵魂，靠的只是自己这副血肉之躯，而连胜两场之后，观众席上已经响起了你的名字。",
+          "你与轻量级王座之间，只剩下现任王者野蛮爆弹。他体内装着爆弹王的灵魂，良心也和爆弹王差不多。他当上王者靠的不是守规矩，今晚也不打算从头学起。所有屏幕上都是你的名字，梅特莫早已对着话筒嘶吼起来。看台上的人都想看他倒下。他心里清楚，而且为此高兴得很。"
+        ],
+        "defeat": [
+          "头一分钟，这还算是一场比赛。随后野蛮爆弹从腰带后面摸出一个哪本规则都不许用的小瓶，一口灌下，身子胀大了半圈，还没等裁判机器人抗议，就把它扔进了第三排观众席。接下来的已经不能叫摔跤了。他拎着你的脚踝，把你往一根又一根角柱上抡，停下来等镜头转好位置，再从最高的围绳上跳下来砸在你身上，两边腋下各夹着一颗点燃的炸弹。“大声点！我听不见你们嘘我！”",
+          "铃响了，又响了一遍，他压根不在乎。他抓着你一只靴子，绕擂台拖了整整一圈，好让每个看台都瞧个明白；又站在你背上让人给他系好冠军腰带，接受采访时拿你当脚凳。“这就是外头来的挑战者？这哪是挑战者，这是块地毯！”你的装备就在擂台上一件件抽奖送了出去，抽中你手套的，是不知哪家的老奶奶。",
+          "第二天一早，九号解决方案的每一面墙上都在重播：慢动作里的你一弹一弹，还配着滑稽的音效。孩子们上学路上模仿着玩。竞技场门口立起了一座铜像，来客们就在铜像上代表你的那一块蹭鞋底的泥。再没有人喊你的名字了。大家差一点就相信，体内不装魔物也能在这里获胜；如今，他们正排着队，去给自己买一颗灵魂。"
+        ],
+        "title": "王者的擦脚垫",
+        "reason": "野蛮爆弹靠作弊取胜，还在直播里拿你擦靴子上的泥"
+      }
+    }
+  }
+]

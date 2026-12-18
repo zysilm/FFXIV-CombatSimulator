@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [2147483702],
+    "note": "Doma Castle, last boss - Hypertuned Grynewaht in the bowels of the keep",
+    "text": {
+      "en": {
+        "background": [
+          "To win back Doma, Hien gave the order to drown Doma Castle. The Kojin broke the wall, the One River came in, and the garrison went under with it. Now you, Gosetsu and Yugiri are wading toward the keep, where Yotsuyu sits with what is left of her soldiers. Somewhere above you Hien is fighting his own way to the same door.",
+          "Someone is waiting for you in the flooded vaults. Grynewaht has chased you from the Ruby Sea to the Steppe, and lost to you every time, and every time somebody laughed. He has had himself cut open and filled with magitek until his own flesh can barely be seen between the plates. He is not even angry any more. He is happy. He has been practicing what he will say when he finally wins, and he has a saw for an arm."
+        ],
+        "defeat": [
+          "He wins. It takes him a while to understand. He goes on sawing at the wall beside your head for some time, then stops, bends down with a creak, and looks at you closely. “Is that… did I…?” Then he begins to laugh, and he cannot stop, and it goes on until something in his chest makes a grinding sound.",
+          "After that he never lets go of you. He has you strapped across his breastplate with cables, face out, the way a hunter carries a trophy home, and goes stamping through the flooded halls looking for someone to tell. He tells the guards. He tells a magitek reaper that was switched off. He tells the corpses in the water, at length, with gestures, and when your head lolls he props it up with the saw so that you are listening properly. “Say my name. Say it. You never once said my name.”",
+          "Gosetsu, wounded, cannot reach you through the water. Yugiri tries twice and gives up the third time, because Grynewaht is not careful how he swings you. In the throne room Yotsuyu receives him in silence, looks at what he has brought, and orders him to take it away, it is dripping on the floor. He does not hear her. He is telling her the story.",
+          "Hien waits at the top of the keep for friends who do not come, and is taken there. Doma, which saw the flood and dared to hope, will hear for years of a madman who walks the castle at night, talking to a burden on his chest that has long since stopped answering. They tell their children it is a ghost story. It is not."
+        ],
+        "title": "Say My Name",
+        "reason": "Grynewaht finally won, and wore you on his chest to tell everyone"
+      },
+      "ja": {
+        "background": [
+          "ドマを取り戻すため、ヒエンはドマ城を水に沈めよと命じた。コウジン族が城壁を崩し、無二江が流れ込み、守備隊は水の底に消えた。いま、あなたとゴウセツとユウギリは、ヨツユが残兵とともに籠もる天守を目指して水の中を進んでいる。頭上のどこかで、ヒエンもまた同じ扉を目指して斬り進んでいるはずだ。",
+          "水に沈んだ地下で、待っている者がいた。グリーンワート。紅玉海から草原まであなたを追い回し、そのたびに敗れ、そのたびに誰かに笑われてきた男だ。己の体を切り開き、魔導の部品を詰め込ませ、いまや装甲の隙間に肉がわずかに覗くばかりである。怒りすら、もうない。男は幸せそうだった。ついに勝ったら何と言うか、ずっと練習してきたのだ。片腕は、鋸になっている。"
+        ],
+        "defeat": [
+          "男は勝った。それを呑み込むまでに、しばらくかかった。あなたの頭の横の壁を、しばらく鋸で削り続け、ふと手を止め、軋む音を立てて屈み込み、じっとあなたの顔を覗く。「これは……俺が……？」それから笑い出し、止まらなくなった。胸の奥で何かが嫌な音を立てるまで、笑いは続いた。",
+          "それきり、男はあなたを手放さなかった。狩人が獲物を担いで帰るように、顔を外へ向けて胸甲に索で括りつけ、話を聞かせる相手を探して、水浸しの広間を踏み鳴らして歩く。衛兵に話した。止まったままの魔導リーパーに話した。水に浮く亡骸たちにも、身振りを交えて長々と話した。あなたの頭が垂れると、ちゃんと聞いていられるよう、鋸で支え起こす。「名前を言え。言ってみろ。お前は一度だって、俺の名を呼ばなかった」",
+          "手負いのゴウセツは、水に阻まれて近づけない。ユウギリは二度挑み、三度目で諦めた。グリーンワートが、あなたを振り回すことにまるで頓着しないからだ。玉座の間で、ヨツユは黙って彼を迎え、持ち込まれたものを一瞥し、下げろと命じた。床に雫が垂れているではないか。男には聞こえていない。彼女に、話を聞かせているところなのだ。",
+          "天守の頂で、ヒエンは来ない仲間を待ち、そこで捕らえられた。水攻めを見て望みを抱いたドマの人々は、それから何年も噂することになる。夜な夜な城を歩き回る狂人がいて、とうに返事をしなくなった胸の荷物に話しかけているのだと。子供には怪談だと言い聞かせている。怪談では、ない。"
+        ],
+        "title": "俺の名を言え",
+        "reason": "ついに勝ったグリーンワートに、胸に括られて城中を連れ回された"
+      },
+      "de": {
+        "background": [
+          "Um Doma zurückzugewinnen, hat Hien befohlen, Burg Doma zu fluten. Die Kojin haben die Mauer gebrochen, der Einzig ist hereingeströmt, und die Besatzung ist mit ihm untergegangen. Nun watest du mit Gosetsu und Yugiri auf den Bergfried zu, wo Yotsuyu mit dem Rest ihrer Soldaten sitzt. Irgendwo über euch kämpft sich Hien zur selben Tür durch.",
+          "In den gefluteten Gewölben wartet jemand auf euch. Grynewaht hat dich von der Rubinsee bis in die Steppe verfolgt, jedes Mal verloren, und jedes Mal hat jemand gelacht. Er hat sich aufschneiden und mit Magitek füllen lassen, bis zwischen den Platten kaum noch eigenes Fleisch zu sehen ist. Wütend ist er nicht einmal mehr. Er ist glücklich. Er hat geübt, was er sagen wird, wenn er endlich gewinnt, und statt eines Arms trägt er eine Säge."
+        ],
+        "defeat": [
+          "Er gewinnt. Es dauert eine Weile, bis er es begreift. Eine Zeit lang sägt er noch an der Wand neben deinem Kopf, dann hält er inne, bückt sich knarrend und betrachtet dich genau. „Ist das … hab ich …?“ Dann fängt er an zu lachen und kann nicht mehr aufhören, bis in seiner Brust etwas knirscht.",
+          "Danach lässt er dich nicht mehr los. Er schnallt dich mit Kabeln vor seinen Brustpanzer, das Gesicht nach außen, wie ein Jäger seine Trophäe heimträgt, und stapft durch die überfluteten Hallen auf der Suche nach jemandem, dem er es erzählen kann. Er erzählt es den Wachen. Er erzählt es einem abgeschalteten Magitek-Schnitter. Er erzählt es lang und breit und mit Gesten den Leichen im Wasser, und wenn dein Kopf herabsinkt, stützt er ihn mit der Säge, damit du ordentlich zuhörst. „Sag meinen Namen. Sag ihn. Nicht ein einziges Mal hast du meinen Namen gesagt.“",
+          "Der verwundete Gosetsu kommt durch das Wasser nicht an dich heran. Yugiri versucht es zweimal und gibt beim dritten Mal auf, denn Grynewaht schwingt dich ohne jede Rücksicht herum. Im Thronsaal empfängt ihn Yotsuyu schweigend, wirft einen Blick auf das, was er mitgebracht hat, und befiehlt ihm, es fortzuschaffen, es tropft auf den Boden. Er hört sie nicht. Er erzählt ihr gerade die Geschichte.",
+          "Hien wartet oben im Bergfried auf Freunde, die nicht kommen, und wird dort gefangen genommen. Doma, das die Flut gesehen und zu hoffen gewagt hatte, hört noch jahrelang von einem Irren, der nachts durch die Burg geht und mit einer Last auf seiner Brust redet, die längst nicht mehr antwortet. Den Kindern erzählt man, es sei eine Gespenstergeschichte. Das ist es nicht."
+        ],
+        "title": "Sag meinen Namen",
+        "reason": "Grynewaht siegte endlich und trug dich vor der Brust durch die Burg"
+      },
+      "fr": {
+        "background": [
+          "Pour reprendre Doma, Hien a ordonné de noyer le château de Doma. Les Kojins ont percé la muraille, le Muni s'est engouffré, et la garnison a sombré avec lui. Vous voilà à patauger vers le donjon avec Gosetsu et Yugiri, là où Yotsuyu s'est retranchée avec ce qui lui reste de soldats. Quelque part au-dessus, Hien se fraie un chemin vers la même porte.",
+          "Dans les caves inondées, quelqu'un vous attend. Grynewaht vous a pourchassé de la Mer de Rubis jusqu'à la steppe, il a perdu chaque fois, et chaque fois quelqu'un a ri. Il s'est fait ouvrir et remplir de magitek, au point qu'on ne voit plus guère sa chair entre les plaques. Il n'est même plus en colère. Il est heureux. Il a répété ce qu'il dirait le jour où il gagnerait, et il a une scie à la place d'un bras."
+        ],
+        "defeat": [
+          "Il gagne. Il lui faut un moment pour le comprendre. Il continue de scier le mur à côté de votre tête, puis s'arrête, se penche dans un grincement et vous examine de près. « Est-ce que… est-ce que j'ai… ? » Puis il se met à rire, et il ne peut plus s'arrêter, jusqu'à ce que quelque chose grince dans sa poitrine.",
+          "Dès lors, il ne vous lâche plus. Il vous sangle à son plastron avec des câbles, face vers l'extérieur, comme un chasseur rapporte son trophée, et parcourt à grands pas les salles inondées en quête de quelqu'un à qui raconter. Il raconte aux gardes. Il raconte à une faucheuse magitek éteinte. Il raconte longuement aux cadavres qui flottent, avec des gestes, et quand votre tête retombe, il la redresse avec sa scie pour que vous écoutiez comme il faut. « Dis mon nom. Dis-le. Tu ne l'as jamais dit, pas une fois. »",
+          "Gosetsu, blessé, ne parvient pas à vous rejoindre à travers l'eau. Yugiri essaie deux fois et renonce à la troisième, car Grynewaht vous balance sans aucune précaution. Dans la salle du trône, Yotsuyu le reçoit en silence, jette un regard à ce qu'il a apporté et lui ordonne de l'emporter, cela goutte sur le sol. Il ne l'entend pas. Il est en train de lui raconter l'histoire.",
+          "Hien attend au sommet du donjon des amis qui ne viennent pas, et c'est là qu'on le capture. Doma, qui avait vu la crue et osé espérer, entendra parler pendant des années d'un fou qui arpente le château la nuit en parlant à un fardeau sur sa poitrine qui ne répond plus depuis longtemps. On raconte aux enfants que c'est une histoire de fantômes. Ce n'en est pas une."
+        ],
+        "title": "Dis mon nom",
+        "reason": "Grynewaht a enfin gagné, et vous porte sur sa poitrine partout"
+      },
+      "zh": {
+        "background": [
+          "为了夺回多玛，飞燕下令水淹多玛城。甲人族凿开城墙，无二江灌了进来，守军随之沉入水底。此刻你和豪雪、夕雾正蹚着水向天守阁走去，夜露带着残兵守在那里。头顶上的某处，飞燕也正朝同一扇门一路杀去。",
+          "淹在水下的地窖里，有人在等你。格林瓦特从红玉海一直追你追到草原，每一次都输，每一次都有人笑他。他叫人把自己剖开，塞满魔导零件，如今钢板缝里只依稀露出一点血肉。他连愤怒都没有了，他很快乐。他早就练好了终于赢的那天该说什么话，而他的一条胳膊，是一把锯子。"
+        ],
+        "defeat": [
+          "他赢了。他花了好一会儿才明白过来。他又在你脑袋旁边的墙上锯了半天，才停下手，嘎吱嘎吱地弯下腰，凑近仔细端详你。“这……我是不是……？”然后他笑了起来，再也停不下来，一直笑到胸腔里发出一阵磨擦的怪响。",
+          "从那以后，他就再也不肯放开你。他像猎人扛着猎物回家一样，用缆绳把你捆在胸甲前面，脸朝外，咚咚地踩着水走遍一座座被淹的大殿，找人听他讲。他讲给卫兵听，讲给一台关了机的魔导死神听，又比手画脚地讲给水里漂着的尸体听，讲得没完没了。你的头一垂下去，他就用锯子把它托起来，好让你认真听着。“说出我的名字。说啊。你一次都没叫过我的名字。”",
+          "豪雪受了伤，隔着水过不来。夕雾试了两次，第三次放弃了，因为格林瓦特甩起你来毫无顾忌。在御座之间，夜露一言不发地接见了他，瞥了一眼他带来的东西，命他拿出去，地板都给滴湿了。他听不见。他正在给她讲这个故事。",
+          "飞燕在天守阁顶上等着迟迟不来的同伴，就在那里被擒了。目睹了洪水、曾经敢于盼望的多玛人，往后许多年都会说起一个疯子，夜夜在城里游荡，对着胸前一件早已不再应声的东西说话。大人们告诉孩子，那是个鬼故事。那不是。"
+        ],
+        "title": "说出我的名字",
+        "reason": "格林瓦特终于赢了一回，把你捆在胸前，逢人便讲"
+      }
+    }
+  },
+  {
+    "battles": [2147549238],
+    "note": "Doma Castle, Boss 1 - the magitek rearguard in the flooded lower halls",
+    "text": {
+      "en": {
+        "background": [
+          "From Monzen you watched the river pour into Doma Castle, and nobody could say how many soldiers it took with it. Then a Blue Kojin skiff carried you, Gosetsu and Yugiri across to a breach in the wall, and you went in where the water had gone in. The lower halls are knee deep and full of floating things you would rather not look at closely.",
+          "Not everything in here drowned. Machines do not need to breathe, and the first one has already noticed you. The magitek rearguard is a squat wall of plating built to hold a corridor against anything that comes down it, with little drones at its sides and mines in the water. Behind it lies the way to the keep. In front of it lies you."
+        ],
+        "defeat": [
+          "The drones fence you in, the mines go off under the water, and the rearguard does what it was built for. It holds the corridor. It does not chase you. It waits until you come to it, and then it pushes, and you go back, and back, until there is a wall behind you, and then it pushes some more.",
+          "When you stop moving it does not know what you are. Something that does not move and lies in the corridor is debris. So it clears you. Its plow blade takes you up with the planks and the barrels and shoves you all together down the passage, sweep after patient sweep, back and forth, all afternoon. Each time it comes to the end it makes a small satisfied whir, turns round, and starts again from the other side.",
+          "The surviving soldiers of the garrison come down to see. The floor is a hand deep in water, and the rearguard has kindly gathered everything into one dry heap. They stand on you to keep their boots dry while they smoke. A sergeant takes your gloves. A young soldier goes through your purse, finds a Doman coin you were carrying for luck, and keeps it, for luck.",
+          "Gosetsu and Yugiri have to go back the way they came, for the corridor is shut. The attack on the keep falls to pieces between one gate and the next. Hien comes too late to a door that will not open, and in the evening the river begins to go down again, and the Empire counts what it has left, and finds that it is enough."
+        ],
+        "title": "Swept Up with the Debris",
+        "reason": "The rearguard took you for rubbish and cleared the corridor with you"
+      },
+      "ja": {
+        "background": [
+          "門前侍町から、あなたは川がドマ城へ流れ込むのを見ていた。どれだけの兵を呑み込んだのか、誰にも分からない。それから碧甲羅の小舟が、あなたとゴウセツとユウギリを城壁の破れ目まで運び、あなたたちは水が入ったのと同じところから中へ入った。下層の広間は膝まで水に浸かり、あまり近くで見たくないものがあちこちに浮いている。",
+          "中のすべてが溺れたわけではない。機械は息をしなくていい。最初の一体が、もうあなたに気づいている。魔導リアガード。通路をあらゆる侵入者から守るために造られた、ずんぐりとした装甲の壁だ。脇には小さな機兵を従え、水中には機雷を撒いている。その向こうに、天守への道がある。その手前に、あなたがいる。"
+        ],
+        "defeat": [
+          "機兵があなたを囲い込み、水の下で機雷が弾け、リアガードは自分の造られた目的を果たした。通路を守ったのだ。追ってはこない。あなたが近づくのを待ち、押す。あなたは下がり、また下がり、背中が壁に当たっても、まだ押してくる。",
+          "あなたが動かなくなると、それが何なのか、機械には分からなかった。通路に横たわって動かないものは、瓦礫である。だから、片づけた。排土板で板切れや樽と一緒にあなたを掬い上げ、まとめて通路の奥へ押しやる。辛抱強く、端から端へ、昼過ぎからずっと。突き当たりまで来るたびに小さく満足げな音を立てて向きを変え、反対側から、またやり直す。",
+          "生き残った守備兵たちが、見物に下りてきた。床は手のひらひとつぶん水に浸かっているが、リアガードが親切にも、ひと山の乾いた場所を作ってくれている。兵たちはあなたの上に立って長靴を濡らさずに一服した。軍曹が手袋を持っていった。若い兵が財布を探り、あなたが縁起物にしていたドマの銭を見つけ、縁起物として懐に入れた。",
+          "通路が塞がれ、ゴウセツとユウギリは来た道を引き返すしかなかった。天守攻めは、門と門のあいだでばらばらに崩れた。ヒエンが開かぬ扉の前に着いたときには遅すぎた。夕方には川の水が引き始め、帝国は手元に残ったものを数え、それで十分だと知った。"
+        ],
+        "title": "瓦礫と一緒に",
+        "reason": "リアガードに瓦礫と見なされ、通路の掃除に使われた"
+      },
+      "de": {
+        "background": [
+          "Von Monzen aus hast du zugesehen, wie der Fluss in Burg Doma strömte, und niemand konnte sagen, wie viele Soldaten er mit sich nahm. Dann brachte ein Boot der Blaupanzer dich, Gosetsu und Yugiri zu einer Bresche in der Mauer, und ihr seid dort hineingegangen, wo das Wasser hineingegangen war. Die unteren Hallen stehen knietief unter Wasser, und darin treibt allerlei, das man sich lieber nicht genau ansieht.",
+          "Nicht alles hier drinnen ist ertrunken. Maschinen müssen nicht atmen, und die erste hat dich schon bemerkt. Der Magitek-Rückendecker ist eine gedrungene Wand aus Panzerplatten, gebaut, um einen Gang gegen alles zu halten, was ihn herunterkommt, mit kleinen Drohnen an den Seiten und Minen im Wasser. Hinter ihm liegt der Weg zum Bergfried. Vor ihm liegst du."
+        ],
+        "defeat": [
+          "Die Drohnen kesseln dich ein, unter Wasser gehen die Minen hoch, und der Rückendecker tut, wofür er gebaut ist. Er hält den Gang. Er verfolgt dich nicht. Er wartet, bis du zu ihm kommst, dann schiebt er, und du weichst zurück, und zurück, bis eine Wand in deinem Rücken ist, und dann schiebt er noch ein wenig weiter.",
+          "Als du dich nicht mehr rührst, weiß er nicht, was du bist. Was im Gang liegt und sich nicht bewegt, ist Schutt. Also räumt er dich weg. Mit seinem Räumschild nimmt er dich samt Planken und Fässern auf und schiebt alles zusammen den Gang hinunter, geduldig, Bahn um Bahn, hin und her, den ganzen Nachmittag. Jedes Mal, wenn er am Ende ankommt, surrt er leise und zufrieden, wendet und beginnt von der anderen Seite.",
+          "Die überlebenden Soldaten der Besatzung kommen herunter, um zuzusehen. Auf dem Boden steht eine Handbreit Wasser, und der Rückendecker hat freundlicherweise alles zu einem trockenen Haufen zusammengeschoben. Sie stellen sich auf dich, damit ihre Stiefel trocken bleiben, während sie rauchen. Ein Feldwebel nimmt deine Handschuhe. Ein junger Soldat durchsucht deinen Geldbeutel, findet eine domanische Münze, die du als Glücksbringer bei dir hattest, und behält sie als Glücksbringer.",
+          "Gosetsu und Yugiri müssen den Weg zurück, den sie gekommen sind, denn der Gang ist dicht. Der Angriff auf den Bergfried zerfällt zwischen einem Tor und dem nächsten. Hien kommt zu spät an eine Tür, die sich nicht öffnet, und am Abend beginnt der Fluss wieder zu sinken. Das Kaiserreich zählt, was ihm geblieben ist, und stellt fest, dass es genügt."
+        ],
+        "title": "Mit dem Schutt geräumt",
+        "reason": "Der Rückendecker hielt dich für Schutt und räumte den Gang mit dir"
+      },
+      "fr": {
+        "background": [
+          "Depuis Monzen, vous avez vu le fleuve s'engouffrer dans le château de Doma, et nul ne saurait dire combien de soldats il a emportés. Puis un esquif des Verts vous a menés, Gosetsu, Yugiri et vous, jusqu'à une brèche dans la muraille, et vous êtes entrés par où l'eau était entrée. Les salles basses sont inondées jusqu'au genou et pleines de choses flottantes qu'on préfère ne pas regarder de près.",
+          "Tout ne s'est pas noyé, ici. Les machines n'ont pas besoin de respirer, et la première vous a déjà repéré. L'arrière-garde magitek est un mur trapu de blindage, construit pour tenir un couloir contre tout ce qui s'y présente, flanqué de petits drones, avec des mines dans l'eau. Derrière elle, le chemin du donjon. Devant elle, vous."
+        ],
+        "defeat": [
+          "Les drones vous encerclent, les mines explosent sous l'eau, et l'arrière-garde fait ce pour quoi on l'a construite. Elle tient le couloir. Elle ne vous poursuit pas. Elle attend que vous veniez à elle, puis elle pousse, et vous reculez, et vous reculez encore, jusqu'à sentir un mur dans votre dos, et elle pousse encore un peu.",
+          "Quand vous cessez de bouger, elle ne sait plus ce que vous êtes. Ce qui reste couché dans le couloir sans bouger, ce sont des débris. Elle vous déblaie donc. Sa lame de bouteur vous ramasse avec les planches et les tonneaux et pousse le tout au bout du passage, avec patience, d'un côté puis de l'autre, tout l'après-midi. Chaque fois qu'elle arrive au bout, elle émet un petit ronronnement satisfait, fait demi-tour et recommence.",
+          "Les survivants de la garnison descendent voir. Il y a une main d'eau sur le sol, et l'arrière-garde a eu l'amabilité de tout rassembler en un tas bien sec. Ils montent sur vous pour fumer sans se mouiller les bottes. Un sergent prend vos gants. Un jeune soldat fouille votre bourse, y trouve une pièce domienne que vous gardiez comme porte-bonheur, et la garde comme porte-bonheur.",
+          "Gosetsu et Yugiri doivent rebrousser chemin, car le couloir est fermé. L'assaut du donjon se disloque entre une porte et la suivante. Hien arrive trop tard devant une porte qui refuse de s'ouvrir. Le soir, le fleuve commence à baisser, et l'Empire compte ce qui lui reste, et constate que cela suffit."
+        ],
+        "title": "Balayé avec les débris",
+        "reason": "L'arrière-garde vous a pris pour un débris et a déblayé avec vous"
+      },
+      "zh": {
+        "background": [
+          "你在门前卫街看着江水灌进多玛城，谁也说不清它卷走了多少士兵。随后一艘碧甲族的小船载着你、豪雪和夕雾划到城墙的缺口，水从哪里进去，你们就从哪里进去。底层的大殿积水没膝，水面上漂着各种东西，你宁愿别凑近了看。",
+          "这里头并不是什么都淹死了。机器用不着呼吸，第一台已经注意到了你。魔导后卫是一堵矮墩墩的装甲墙，专为守住一条走廊而造，两侧跟着小型浮游机，水下还布着水雷。它身后是通往天守阁的路，它面前，是你。"
+        ],
+        "defeat": [
+          "浮游机把你围住，水雷在水下接连炸开，魔导后卫做了它生来该做的事：守住走廊。它不追你，只等你自己走过来，然后往前推。你往后退，再往后退，直到背后抵上了墙，它还要再推一推。",
+          "等你不动了，它便不知道你是什么了。躺在走廊里一动不动的东西，就是碎渣。所以它把你清理掉了。它用推铲把你和木板、木桶一起铲起来，统统推到走廊尽头，再推回来，耐心地一趟接一趟，整整一个下午。每推到头，它都会发出一声心满意足的嗡鸣，掉过头，从另一边重新开始。",
+          "守军的残兵下来看热闹。地上积了一掌深的水，魔导后卫好心地把所有东西堆成了一座干爽的小山。他们站在你身上抽烟，免得弄湿靴子。一个军士拿走了你的手套。一个年轻士兵翻了你的钱袋，找到一枚你当护身符带着的多玛铜钱，也当护身符揣了起来。",
+          "走廊被堵死了，豪雪和夕雾只得原路退回。对天守阁的进攻在一道城门和下一道城门之间分崩离析。飞燕赶到一扇打不开的门前，已经太迟了。到了傍晚，江水开始退去，帝国清点剩下的兵力，发现足够了。"
+        ],
+        "title": "连同碎渣一起清走",
+        "reason": "魔导后卫把你当成碎渣，推着你来来回回清扫走廊"
+      }
+    }
+  },
+  {
+    "battles": [2147614774],
+    "note": "Doma Castle, Boss 2 - the magitek hexadrone in the inner courtyard",
+    "text": {
+      "en": {
+        "background": [
+          "Above the flooded halls the water thins out, and the corridors turn into stairs and the stairs into a courtyard open to the sky, high in the castle. Hien's banners are moving on the walls across the moat; you can hear the shouting from here. One more gate and you will be under the keep where Yotsuyu sits waiting for an end that she does not seem to fear.",
+          "The gate is guarded by the largest machine you have seen in Doma, a six-wheeled siege engine that the engineers have been saving for the day the rabble came over the wall. The magitek hexadrone has missiles under its armor, mines on chains and turrets that open like flowers. Its engine is warming up. Behind its viewport somebody is reading out your distance in a bored voice."
+        ],
+        "defeat": [
+          "The mines catch your legs, the turrets bloom, and a missile the size of a fishing boat lands where you were standing a moment ago and then where you are lying now. The hexadrone does not stop. It rolls over you, very slowly, all six wheels, one after another, and the engineer inside calls out the jolts. “Two. Three. Four.” There is a cheer from the battlements.",
+          "Yotsuyu comes to the window above the gate. She has seen this enemy fall before and is tired of it. She would like to send it back to Hien, she says, in a way he will notice. So the engineers empty one of the great launch tubes, fold you into it with some difficulty, label it to Monzen with the viceroy's compliments, and pull the lever.",
+          "You come down in the middle of the Alliance camp on the riverbank, through the cook tent, into the soup. Half the camp throws itself flat, thinking it a shell. The other half comes running and stops in a ring around the pot. Lyse fishes you out with a ladle. Nobody says anything. Then, from up on the walls across the moat, you all hear Yotsuyu laughing.",
+          "The soup gets thrown out, and so does the attack. A commander who has watched his champion delivered by missile does not ask his men to climb. Hien calls them back to Monzen before nightfall. The water goes down, Yotsuyu keeps her keep, and in the villages the children play a new game, in which one of them is the missile and one is the soup."
+        ],
+        "title": "Delivered by Missile",
+        "reason": "The hexadrone flattened you, and Yotsuyu fired you back into the soup"
+      },
+      "ja": {
+        "background": [
+          "水浸しの広間を上るにつれ、水は浅くなっていく。通路は階段になり、階段は城の高みにある、空に開けた中庭になった。堀の向こうの城壁ではヒエンの旗が動いていて、鬨の声がここまで届く。あと門ひとつで、天守の真下だ。そこでヨツユは、恐れる様子もなく終わりを待っている。",
+          "門を守るのは、ドマで目にした中で最も大きな機械だった。下々の者が城壁を越えてくる日のために、技師たちが温存してきた六輪の攻城兵器。魔導ヘキサローラーは、装甲の下に誘導弾を、鎖の先に機雷を、花のように開く砲塔を備えている。機関が唸り始めた。覗き窓の向こうで、誰かが退屈そうな声で、あなたまでの距離を読み上げている。"
+        ],
+        "defeat": [
+          "機雷が足を絡め取り、砲塔が咲き、漁船ほどもある誘導弾が、さっきまであなたが立っていた場所に、続いていま倒れている場所に落ちた。ヘキサローラーは止まらない。とてもゆっくりと、六つの車輪が順にあなたの上を越えていき、中の技師が揺れを数える。「二つ。三つ。四つ」。城壁から歓声が上がった。",
+          "門の上の窓に、ヨツユが姿を見せた。この敵が倒れるのは見飽きたという。ヒエンに送り返してやりたい、あの男が嫌でも気づくやり方で。そこで技師たちは大きな発射筒をひとつ空にし、苦労してあなたを折り畳んで押し込み、「門前侍町へ、代理総督より」と札を貼り、梃子を引いた。",
+          "あなたが落ちたのは、川岸に陣取る同盟軍の野営地の真ん中、炊事の天幕を突き破った先の、鍋の中だった。陣の半分は砲弾だと思って地に伏せ、もう半分は駆け寄って、鍋を囲んで立ち止まった。リセがお玉ですくい上げる。誰も、何も言わなかった。それから、堀の向こうの城壁から、ヨツユの笑い声が聞こえてきた。",
+          "汁は捨てられ、攻撃も捨てられた。自軍の英雄が誘導弾で送り返されてくるのを見た指揮官は、兵に城壁を登れとは言わない。日が暮れる前に、ヒエンは兵を門前侍町へ呼び戻した。水は引き、ヨツユは天守を守り抜いた。村々では、子供たちが新しい遊びを始めている。ひとりが誘導弾の役、ひとりが鍋の役だ。"
+        ],
+        "title": "誘導弾で返送",
+        "reason": "ヘキサローラーに轢かれ、ヨツユに味方の鍋の中へ撃ち返された"
+      },
+      "de": {
+        "background": [
+          "Über den gefluteten Hallen wird das Wasser flacher, die Gänge werden zu Treppen und die Treppen zu einem Hof, offen zum Himmel, hoch oben in der Burg. Auf den Mauern jenseits des Grabens bewegen sich Hiens Banner, und das Geschrei hört man bis hierher. Noch ein Tor, dann stehst du unter dem Bergfried, wo Yotsuyu auf ein Ende wartet, vor dem sie sich nicht zu fürchten scheint.",
+          "Bewacht wird das Tor von der größten Maschine, die du in Doma gesehen hast, einem sechsrädrigen Belagerungsgerät, das die Ingenieure für den Tag aufgespart haben, an dem das Gesindel über die Mauer kommt. Die Magitek-Hexadrohne hat Raketen unter dem Panzer, Minen an Ketten und Geschütztürme, die sich öffnen wie Blüten. Ihr Antrieb wärmt sich auf. Hinter dem Sichtfenster liest jemand mit gelangweilter Stimme deine Entfernung ab."
+        ],
+        "defeat": [
+          "Die Minen erwischen deine Beine, die Geschütztürme erblühen, und eine Rakete, groß wie ein Fischerboot, schlägt dort ein, wo du eben noch gestanden hast, und dann dort, wo du jetzt liegst. Die Hexadrohne hält nicht an. Sie rollt über dich hinweg, sehr langsam, alle sechs Räder nacheinander, und der Ingenieur drinnen zählt die Stöße mit. „Zwei. Drei. Vier.“ Von den Zinnen kommt Jubel.",
+          "Yotsuyu tritt an das Fenster über dem Tor. Sie hat diesen Feind schon öfter fallen sehen und ist es leid. Sie möchte ihn Hien zurückschicken, sagt sie, und zwar so, dass er es bemerkt. Also leeren die Ingenieure eines der großen Abschussrohre, falten dich mit einiger Mühe hinein, beschriften es mit „Nach Monzen, mit Empfehlungen der Vizekönigin“ und legen den Hebel um.",
+          "Du landest mitten im Lager der Allianz am Flussufer, quer durch das Kochzelt, in der Suppe. Das halbe Lager wirft sich flach hin, weil es dich für eine Granate hält. Die andere Hälfte rennt herbei und bleibt im Kreis um den Kessel stehen. Lyse fischt dich mit einer Kelle heraus. Keiner sagt etwas. Dann hört ihr alle von den Mauern jenseits des Grabens Yotsuyu lachen.",
+          "Die Suppe wird weggeschüttet, der Angriff auch. Ein Befehlshaber, der seinen Helden per Rakete zugestellt bekommen hat, schickt seine Leute nicht die Mauern hinauf. Noch vor Einbruch der Nacht ruft Hien sie nach Monzen zurück. Das Wasser sinkt, Yotsuyu behält ihren Bergfried, und in den Dörfern spielen die Kinder ein neues Spiel. Einer ist die Rakete, einer die Suppe."
+        ],
+        "title": "Per Rakete zugestellt",
+        "reason": "Die Hexadrohne überrollte dich, und Yotsuyu schoss dich in die Suppe"
+      },
+      "fr": {
+        "background": [
+          "Au-dessus des salles inondées, l'eau devient plus rare ; les couloirs se changent en escaliers, et les escaliers en une cour ouverte sur le ciel, tout en haut du château. Sur les remparts, de l'autre côté des douves, les bannières de Hien avancent, et l'on entend les cris jusqu'ici. Encore une porte, et vous serez sous le donjon où Yotsuyu attend une fin qu'elle ne semble pas craindre.",
+          "La porte est gardée par la plus grande machine que vous ayez vue à Doma, un engin de siège à six roues que les ingénieurs gardaient pour le jour où la racaille franchirait la muraille. L'hexadrone magitek cache des missiles sous son blindage, des mines au bout de chaînes et des tourelles qui s'ouvrent comme des fleurs. Son moteur chauffe. Derrière le hublot, quelqu'un annonce d'une voix lasse la distance qui vous sépare."
+        ],
+        "defeat": [
+          "Les mines vous prennent les jambes, les tourelles s'épanouissent, et un missile gros comme une barque de pêche s'abat là où vous vous teniez un instant plus tôt, puis là où vous êtes étendu à présent. L'hexadrone ne s'arrête pas. Elle vous passe dessus, très lentement, les six roues l'une après l'autre, et l'ingénieur à l'intérieur compte les secousses. « Deux. Trois. Quatre. » Une ovation monte des créneaux.",
+          "Yotsuyu paraît à la fenêtre au-dessus de la porte. Elle a déjà vu tomber cet ennemi et s'en lasse. Elle voudrait le renvoyer à Hien, dit-elle, d'une façon qu'il remarquera. Les ingénieurs vident donc l'un des grands tubes de lancement, vous y replient non sans mal, y collent une étiquette, « Pour Monzen, avec les compliments de la vice-reine », et abaissent le levier.",
+          "Vous atterrissez au beau milieu du camp de l'Alliance, sur la berge, à travers la tente de cuisine, dans la soupe. La moitié du camp se jette à plat ventre, croyant à un obus. L'autre moitié accourt et s'arrête en cercle autour de la marmite. Lyse vous repêche avec une louche. Personne ne dit rien. Puis, depuis les remparts au-delà des douves, tous entendent Yotsuyu rire.",
+          "On jette la soupe, et l'assaut avec. Un commandant qui a vu son champion livré par missile n'ordonne pas à ses hommes d'escalader. Avant la nuit, Hien les rappelle à Monzen. L'eau se retire, Yotsuyu garde son donjon, et dans les villages les enfants jouent à un nouveau jeu : l'un fait le missile, l'autre la soupe."
+        ],
+        "title": "Livré par missile",
+        "reason": "L'hexadrone vous a écrasé, et Yotsuyu vous a tiré dans la soupe"
+      },
+      "zh": {
+        "background": [
+          "越往上走，被淹的大殿里水就越浅，走廊变成了台阶，台阶又通向城堡高处一座露天的庭院。护城河对面的城墙上，飞燕的旗帜正在移动，喊杀声一直传到这里。再过一道门，你就到了天守阁正下方，夜露正在那里等着一个她似乎毫不畏惧的结局。",
+          "守门的是你在多玛见过的最大的机器，一台六轮攻城兵器，技师们一直把它留着，就等暴民翻过城墙的那一天。魔导六轮装甲的护甲下藏着导弹，链子上拴着水雷，炮塔像花一样张开。它的引擎开始预热。观察窗后面，有人用无聊的声音报着离你的距离。"
+        ],
+        "defeat": [
+          "水雷缠住了你的双腿，炮塔一朵朵绽开，一枚渔船大小的导弹先落在你刚才站的地方，又落在你此刻躺的地方。六轮装甲没有停下。它非常缓慢地从你身上碾过去，六个轮子一个接一个，里面的技师一下一下地数着颠簸：“二。三。四。”城垛上传来一阵欢呼。",
+          "夜露出现在城门上方的窗口。这个敌人倒下的样子她已经看腻了。她说，想把它送回给飞燕，用一种他非注意不可的方式。于是技师们腾空了一根大发射管，费了好大劲才把你折叠着塞进去，贴上标签：“寄门前卫街，代理总督敬赠”，然后拉下了操纵杆。",
+          "你落在河岸边同盟军营地的正中央，穿透炊事帐篷，掉进了汤锅里。半个营地以为是炮弹，纷纷扑倒在地；另一半人跑过来，围着锅站成一圈。莉瑟拿汤勺把你捞了出来。谁也没说话。紧接着，护城河对面的城墙上，传来了夜露的笑声，大家都听见了。",
+          "汤倒掉了，进攻也作罢了。眼看着自己的英雄被导弹寄了回来，哪个指挥官还好意思叫部下去爬城墙。天黑之前，飞燕把人马撤回了门前卫街。江水退去，夜露守住了她的天守阁。而在各个村子里，孩子们玩起了一个新游戏：一个扮导弹，一个扮汤锅。"
+        ],
+        "title": "导弹寄回",
+        "reason": "六轮装甲碾过你，夜露又把你装进导弹，射进了同盟军的汤锅"
+      }
+    }
+  },
+  {
+    "battles": [2147503696, 2147503697],
+    "note": "Emanation (normal and Extreme) - Sri Lakshmi in Djanan Qhat",
+    "text": {
+      "en": {
+        "background": [
+          "The broodmother of the Qalyana watched Fordola's Skulls kill her daughter, and cried out, and something answered. Sri Lakshmi came down out of the aether, the imperials fled, and the daughter rose again. But Lakshmi can only mend flesh. What walks about Djanan Qhat now has the girl's face and nothing behind it, and her mother sits beside it every day, dreaming, perfectly content.",
+          "Alisaie could not keep quiet. She has seen this once before, with a kobold child she could not save. She stood up in the goddess's own hall and called her a liar to her face, and begged the mother to look at what she was holding. The mother would not look. Now the Lady of Bliss has risen from her lotus, and the Qalyana demand that the Vira come and offer their tribute. You have come instead."
+        ],
+        "defeat": [
+          "Lakshmi does not hate you. She is sorry for you. Each blow you land she answers with a wave of soft light that takes the strength out of you without hurting, until you cannot lift your arms. Her dreamers sway around the edge of the hall. You fall at the foot of her lotus, and she bends over you, gently, the way one bends over a sick child. “Hush. There is no need to fight now.”",
+          "She cannot bend your soul, and she knows it. So she leaves the soul where it is and mends the rest, and that turns out to be enough. When you open your eyes your body is standing up without you. It brushes the dust from its knees. It smiles a smile you have never smiled. And then it takes a basket of flowers from one of the dreamers and goes to strew them before the throne, with you somewhere far behind it, watching through a window that will not open.",
+          "The Vira come with their tribute after all, and find you at the door of the shrine. Your body bows to them and offers them flowers. Alisaie stands in front of it for a long time and says your name, and it says hers back, warmly, in your voice, and offers her a flower too. She takes it. Her hands are shaking.",
+          "The Ananta of the Vira kneel within the month, and Gyr Abania has a goddess who asks for nothing but devotion and gets it. The Resistance never finds out what happened. There is a figure at the gate of Djanan Qhat that greets every pilgrim, and everyone agrees it is the happiest face in the Fringes."
+        ],
+        "title": "The Happiest Face in the Fringes",
+        "reason": "Lakshmi could not bend you, so she mended your body to serve without you"
+      },
+      "ja": {
+        "background": [
+          "カリヤナ派の族長は、フォルドラの髑髏連隊に娘を殺されるのを見て、天に叫んだ。そして、何かが応えた。エーテルの中から美神ラクシュミが降り立ち、帝国兵は逃げ去り、娘は蘇った。だが女神に癒せるのは肉体だけだ。いまジャナン・カットを歩いているのは、娘の顔をした、中に何もないものである。母は毎日その傍らに座り、夢を見て、すっかり満ち足りている。",
+          "アリゼーは黙っていられなかった。救えなかったコボルドの子供で、同じものを一度見ているのだ。女神の広間で立ち上がり、面と向かって嘘つきと呼び、腕の中のものをよく見てと母親に懇願した。母親は見ようとしなかった。いま、悦びの女神は蓮の座から立ち上がり、カリヤナ派はヴィラ派に貢ぎ物を携えて参れと迫っている。代わりに来たのが、あなただった。"
+        ],
+        "defeat": [
+          "ラクシュミはあなたを憎んではいない。哀れんでいる。あなたが一撃を入れるたび、柔らかな光の波を返してくる。痛みはなく、ただ力が抜けていき、ついには腕も上がらなくなった。広間の縁で、信徒たちがゆらゆらと揺れている。蓮の座の下にあなたが倒れると、女神は、病んだ子を覗き込むように優しく身を屈めた。「もう、よいのです。争う必要など、もうありません」",
+          "あなたの魂をねじ曲げることはできない。女神もそれを知っている。だから魂はそのままにして、残りを癒した。それで十分だった。目を開けると、あなたの体が、あなた抜きで立ち上がっている。膝の埃を払い、あなたが一度も浮かべたことのない笑みを浮かべる。それから信徒のひとりから花籠を受け取り、玉座の前へ撒きに行った。あなたはそのずっと後ろのどこかで、開かない窓越しに、それを見ていた。",
+          "結局、ヴィラ派は貢ぎ物を携えてやってきて、祠の戸口であなたを見つけた。あなたの体は彼女らに一礼し、花を差し出す。アリゼーは長いあいだその前に立ち、あなたの名を呼んだ。それは温かく、あなたの声で、彼女の名を呼び返し、彼女にも一輪の花を差し出した。アリゼーは受け取った。その手は震えていた。",
+          "ひと月のうちに、ヴィラ派のアナンタ族は膝を屈した。ギラバニアには、信心のほか何も求めず、そしてそれを手に入れる女神がいる。解放軍は、何が起きたのか、ついに知ることはなかった。ジャナン・カットの門には、巡礼者のひとりひとりを出迎える姿がある。辺境でいちばん幸せそうな顔だと、誰もが口を揃える。"
+        ],
+        "title": "辺境一の笑顔",
+        "reason": "魂を曲げられぬ代わりに、ラクシュミはあなた抜きの体を仕えさせた"
+      },
+      "de": {
+        "background": [
+          "Die Brutmutter der Qalyana sah zu, wie Fordolas Wolfsschädel ihre Tochter töteten. Sie schrie auf, und etwas antwortete. Lakshmi stieg aus dem Äther herab, die Kaiserlichen flohen, und die Tochter stand wieder auf. Doch Lakshmi kann nur das Fleisch heilen. Was jetzt durch Djanan Qhat geht, hat das Gesicht des Mädchens und nichts dahinter, und seine Mutter sitzt jeden Tag daneben, träumt und ist vollkommen zufrieden.",
+          "Alisaie konnte nicht schweigen. Sie hat das schon einmal gesehen, bei einem Kobold-Kind, das sie nicht retten konnte. Mitten in der Halle der Göttin stand sie auf, nannte sie ins Gesicht eine Lügnerin und flehte die Mutter an, sich anzusehen, was sie da im Arm hielt. Die Mutter sah nicht hin. Nun hat sich die Herrin der Glückseligkeit von ihrem Lotos erhoben, und die Qalyana verlangen, dass die Vira kommen und Tribut entrichten. Gekommen bist stattdessen du."
+        ],
+        "defeat": [
+          "Lakshmi hasst dich nicht. Du tust ihr leid. Jeden Treffer erwidert sie mit einer Welle sanften Lichts, das dir die Kraft nimmt, ohne wehzutun, bis du die Arme nicht mehr heben kannst. Am Rand der Halle wiegen sich ihre Träumenden. Du fällst am Fuß ihres Lotos, und sie beugt sich behutsam über dich, wie man sich über ein krankes Kind beugt. „Still. Du musst jetzt nicht mehr kämpfen.“",
+          "Deine Seele kann sie nicht beugen, und das weiß sie. Also lässt sie die Seele, wo sie ist, und heilt den Rest, und das genügt. Als du die Augen öffnest, steht dein Körper ohne dich auf. Er klopft sich den Staub von den Knien. Er lächelt ein Lächeln, das du nie gelächelt hast. Dann nimmt er einer Träumenden einen Blumenkorb ab und geht, um vor dem Thron Blüten zu streuen, und du bist irgendwo weit dahinter und siehst durch ein Fenster zu, das sich nicht öffnen lässt.",
+          "Die Vira kommen am Ende doch mit ihrem Tribut und finden dich am Eingang des Heiligtums. Dein Körper verneigt sich vor ihnen und reicht ihnen Blumen. Alisaie steht lange davor und sagt deinen Namen, und er sagt ihren zurück, warm, mit deiner Stimme, und reicht auch ihr eine Blume. Sie nimmt sie. Ihre Hände zittern.",
+          "Noch im selben Monat knien die Ananta der Vira, und Gyr Abania hat eine Göttin, die nichts verlangt als Hingabe und sie bekommt. Der Widerstand erfährt nie, was geschehen ist. Am Tor von Djanan Qhat steht eine Gestalt, die jeden Pilger begrüßt, und alle sind sich einig: Es ist das glücklichste Gesicht im ganzen Grenzland."
+        ],
+        "title": "Das glücklichste Gesicht",
+        "reason": "Lakshmi konnte dich nicht beugen, also diente dein Körper ohne dich"
+      },
+      "fr": {
+        "background": [
+          "La matriarche des Qalyana a vu les Crânes de Fordola tuer sa fille. Elle a crié, et quelque chose a répondu. Lakshmi est descendue de l'éther, les impériaux ont fui, et la fille s'est relevée. Mais Lakshmi ne sait guérir que la chair. Ce qui marche aujourd'hui dans Djanan Qhat a le visage de l'enfant et rien derrière, et sa mère s'assied chaque jour à côté, rêvant, parfaitement comblée.",
+          "Alisaie n'a pas pu se taire. Elle a déjà vu cela une fois, avec un enfant kobold qu'elle n'a pas pu sauver. Elle s'est levée dans la salle même de la déesse, l'a traitée de menteuse en face et a supplié la mère de regarder ce qu'elle tenait dans ses bras. La mère n'a pas regardé. À présent, la Dame de la félicité s'est levée de son lotus, et les Qalyana exigent que les Vira viennent payer leur tribut. C'est vous qui êtes venu à leur place."
+        ],
+        "defeat": [
+          "Lakshmi ne vous hait pas. Vous lui faites pitié. À chaque coup que vous portez, elle répond par une vague de lumière douce qui vous ôte vos forces sans faire mal, jusqu'à ce que vous ne puissiez plus lever les bras. Au bord de la salle, ses rêveurs se balancent. Vous tombez au pied de son lotus, et elle se penche sur vous avec douceur, comme sur un enfant malade. « Chut. Il n'est plus besoin de se battre. »",
+          "Elle ne peut pas plier votre âme, et elle le sait. Elle laisse donc l'âme où elle est et guérit le reste, et cela suffit. Quand vous ouvrez les yeux, votre corps se lève sans vous. Il époussette ses genoux. Il sourit d'un sourire que vous n'avez jamais eu. Puis il prend une corbeille de fleurs des mains d'une rêveuse et va les semer devant le trône, tandis que vous restez quelque part très loin derrière, à regarder par une fenêtre qui ne s'ouvre pas.",
+          "Les Vira finissent par venir avec leur tribut, et vous trouvent à la porte du sanctuaire. Votre corps s'incline devant eux et leur offre des fleurs. Alisaie reste longtemps devant lui à dire votre nom, et il lui répond par le sien, chaleureusement, avec votre voix, et lui tend une fleur à elle aussi. Elle la prend. Ses mains tremblent.",
+          "Dans le mois, les Ananta des Vira mettent genou à terre, et Gyr Abania a une déesse qui ne demande rien d'autre que la dévotion, et qui l'obtient. La résistance n'apprend jamais ce qui s'est passé. À la porte de Djanan Qhat se tient une silhouette qui accueille chaque pèlerin, et tous s'accordent à dire que c'est le visage le plus heureux des Marges."
+        ],
+        "title": "Le plus heureux des visages",
+        "reason": "Votre âme a résisté à Lakshmi, alors elle a fait servir votre corps"
+      },
+      "zh": {
+        "background": [
+          "伽黎亚派的族长眼睁睁看着芙朵拉的骷髅连队杀死了她的女儿。她向天哭喊，于是有什么回应了她。吉祥天女从以太中降临，帝国兵四散奔逃，女儿也重新站了起来。可美神能治愈的只有肉体。如今在天母寝宫里走动的，是一个长着那女孩的脸、里面却空无一物的东西。她的母亲天天坐在旁边做着梦，心满意足。",
+          "阿莉塞没能忍住。她曾经在一个没能救下的鼠人孩子身上，见过同样的事。她在女神的殿堂里站了出来，当面骂她是骗子，哀求那位母亲看清楚自己怀里抱的是什么。母亲没有看。此刻，美神已从莲座上起身，伽黎亚派要求毗罗派前来进贡。代替毗罗派来的，是你。"
+        ],
+        "defeat": [
+          "吉祥天女并不恨你，她可怜你。你每打中她一下，她便回你一波柔和的光，不疼，只是把你的力气一点点抽走，直到你再也举不起胳膊。殿堂边缘，她的信徒们轻轻摇晃着。你倒在莲座之下，她温柔地俯下身来，就像俯身照看一个生病的孩子。“嘘。现在已经不必再争斗了。”",
+          "她扭曲不了你的灵魂，她自己也知道。于是她把灵魂原封不动地留在那里，只治好了其余的部分，而这就足够了。你睁开眼睛时，你的身体已经撇下你，自己站了起来。它拍拍膝盖上的灰，露出一个你从未露出过的笑容，然后从一个信徒手里接过花篮，走到御座前撒起花来。而你在它身后很远很远的地方，隔着一扇打不开的窗户看着。",
+          "毗罗派到底还是带着贡品来了，在神殿门口看见了你。你的身体向她们行礼，递上鲜花。阿莉塞在它面前站了很久，叫着你的名字。它也用你的声音，温暖地叫出了她的名字，也给了她一朵花。她接了过去，双手在发抖。",
+          "不出一个月，毗罗派的阿难陀族便跪下了。基拉巴尼亚有了一位除了虔诚什么都不求、也什么都得到了的女神。解放军始终不知道发生了什么。天母寝宫的门口站着一个身影，迎接每一位朝圣者，人人都说，那是整个边区最幸福的一张脸。"
+        ],
+        "title": "边区最幸福的脸",
+        "reason": "美神扭曲不了你的灵魂，便治好你的身体，让它撇下你去侍奉她"
+      }
+    }
+  },
+  {
+    "battles": [2147483703],
+    "note": "Castrum Abania, last boss - Inferno, Aulus mal Asina's failed creation",
+    "text": {
+      "en": {
+        "background": [
+          "The Alliance will not march on Castrum Abania while its great cannon can still turn, not after the slaughter at Specula Imperatoris. So the plan is a quiet one: a contact in Radiata, a ventilation shaft, and several small parties making a great deal of noise in different parts of the fortress, while Lyse's fighters slip through to the fire control center. Your party drew weapons research.",
+          "The monstrosities in these halls are the work of Aulus mal Asina, who makes soldiers out of things that should not be soldiers. The last of them was an accident: research into synthetic muscle that went wrong and kept going. It cannot be controlled, it can only destroy, so Aulus stood it in his own defenses to see how long it lasts. Inferno has two enormous arms, and a magitek device at the back of the hall is pumping more strength into them as you watch."
+        ],
+        "defeat": [
+          "The arms are called Ketu and Rahu, according to the little labels on them, and they take turns. One sets you burning, the other knocks you down, and every time the device behind it hums, they hit harder. When you go down, Inferno goes on hitting the place where you fell for some time, and then it stops, because a voice has told it to stop.",
+          "Aulus mal Asina comes out of the observation room with a clipboard. He is not interested in you. He is interested in Inferno's numbers, and the numbers are unsatisfactory, because you lasted too short a time to give a useful reading. He orders the trial repeated. They drag you back into the hall and stand you against the wall, and the arms go again. He orders five repetitions, for a proper average.",
+          "Afterwards he writes up the results with care. You appear in his notes as reference sample, low resistance, and your gear is boxed and passed to the metallurgists to see why it failed. The Garlean technicians are allowed to keep what is left of you as a calibration weight for the device, since it is roughly the right size. They draw a line on the floor where you should be put down.",
+          "Nobody makes noise in weapons research after that, so the guards are free to go wherever else the noise is. Lyse's party reaches the fire control center and finds it waiting for them. Two days later the cannon turns toward the Alliance's camp. Aulus watches the impact through a glass and makes a note."
+        ],
+        "title": "Five Repetitions",
+        "reason": "Aulus ran the trial on you five times and kept you as a weight"
+      },
+      "ja": {
+        "background": [
+          "スペキュラ・インペラトリスでの惨劇を繰り返すわけにはいかない。巨砲がまだ動く以上、同盟軍はカストルム・アバニアへ進軍できないのだ。だから作戦は静かなものになった。ラジアタの協力者、換気口、そして要塞のあちこちで盛大に騒ぎを起こす幾つもの小隊。その隙にリセの部隊が火器管制室へ滑り込む。あなたたちの受け持ちは、兵器研究区画だった。",
+          "この区画に巣くう怪物たちは、アウルス・マル・アシナの作品である。兵士であるべきでないものを、兵士に仕立てる男だ。最後の一体は事故の産物だった。人工筋肉の研究が失敗し、失敗したまま止まらなくなったもの。制御できず、壊すことしかできないので、アウルスはどれだけ保つかを見るため、自らの防衛線にそれを据えた。インフェルノ。巨大な二本の腕を持ち、広間の奥の魔導装置が、見ているうちにもさらなる力を注ぎ込んでいる。"
+        ],
+        "defeat": [
+          "小さな札によれば、腕の名はケトゥとラーフ。交互にやってくる。一方があなたを燃え上がらせ、もう一方が叩き伏せ、背後の装置が唸るたびに、一撃が重くなる。あなたが倒れても、インフェルノは倒れた場所をしばらく殴り続け、やがて止まった。止まれと、声がしたからだ。",
+          "観測室から、アウルス・マル・アシナが記録板を手に出てきた。あなたには興味がない。興味があるのはインフェルノの数値であり、その数値は不満足だった。あなたが早く倒れすぎて、まともな計測にならなかったのだ。試験のやり直しが命じられた。あなたは広間へ引き戻され、壁際に立たされ、二本の腕がまた動く。きちんとした平均値を取るため、五回の繰り返しが命じられた。",
+          "そのあと、男は丹念に結果をまとめた。記録の中のあなたは「参照試料、耐性低」。装備は箱詰めされ、何が駄目だったのかを調べるため冶金班へ回された。残ったあなたは、大きさがちょうどいいので、装置の較正用の錘として技術兵たちが使ってよいことになった。置くべき位置に、床へ線が引かれた。",
+          "それ以来、兵器研究区画で騒ぐ者はいなくなり、警備兵は騒ぎのあるほかの場所へ自由に向かえるようになった。リセの部隊がたどり着いた火器管制室では、待ち伏せが待っていた。二日後、巨砲は同盟軍の野営地へ向きを変える。アウルスは硝子越しに着弾を眺め、手帳に一行書きつけた。"
+        ],
+        "title": "五回の繰り返し",
+        "reason": "アウルスに五回も試験台にされ、残りは較正用の錘になった"
+      },
+      "de": {
+        "background": [
+          "Solange sich die große Kanone noch drehen kann, marschiert die Allianz nicht auf Castrum Abania, nicht nach dem Gemetzel an der Specula Imperatoris. Also wird der Plan leise: ein Verbindungsmann in Radiata, ein Lüftungsschacht und mehrere kleine Trupps, die an verschiedenen Stellen der Festung viel Lärm machen, während Lyses Kämpfer zur Feuerleitzentrale schleichen. Deinem Trupp ist die Waffenforschung zugefallen.",
+          "Die Monstrositäten in diesen Hallen sind das Werk von Aulus mal Asina, der Soldaten aus Dingen macht, die keine Soldaten sein sollten. Die letzte war ein Unfall: Forschung an künstlichen Muskeln, die schiefging und einfach weiterlief. Sie lässt sich nicht steuern, sie kann nur zerstören, also hat Aulus sie in seine eigene Verteidigung gestellt, um zu sehen, wie lange sie hält. Inferno hat zwei gewaltige Arme, und ein Magitek-Gerät hinten in der Halle pumpt vor deinen Augen noch mehr Kraft hinein."
+        ],
+        "defeat": [
+          "Die Arme heißen Ketu und Rahu, so steht es auf kleinen Schildern, und sie wechseln sich ab. Der eine setzt dich in Brand, der andere schlägt dich nieder, und jedes Mal, wenn das Gerät dahinter summt, schlagen sie härter zu. Als du fällst, schlägt Inferno noch eine Weile auf die Stelle ein, an der du liegst. Dann hört es auf, weil eine Stimme es ihm befiehlt.",
+          "Aulus mal Asina tritt mit einem Klemmbrett aus dem Beobachtungsraum. Du interessierst ihn nicht. Ihn interessieren Infernos Werte, und die Werte sind unbefriedigend, denn du hast zu kurz durchgehalten, um eine brauchbare Messung zu liefern. Er ordnet eine Wiederholung an. Man schleift dich zurück in die Halle, stellt dich an die Wand, und die Arme legen wieder los. Für einen ordentlichen Durchschnitt ordnet er fünf Wiederholungen an.",
+          "Danach schreibt er die Ergebnisse sorgfältig auf. In seinen Notizen erscheinst du als Referenzprobe, geringe Widerstandskraft. Deine Ausrüstung wird in Kisten verpackt und an die Metallurgen gegeben, damit sie herausfinden, warum sie versagt hat. Was von dir übrig ist, dürfen die garleischen Techniker als Kalibriergewicht für das Gerät behalten, da es ungefähr die richtige Größe hat. Auf dem Boden zieht man eine Linie, wo man dich abzulegen hat.",
+          "In der Waffenforschung macht danach niemand mehr Lärm, also haben die Wachen Zeit, überall sonst hinzugehen, wo es lärmt. Lyses Trupp erreicht die Feuerleitzentrale und wird dort schon erwartet. Zwei Tage später dreht sich die Kanone zum Lager der Allianz. Aulus sieht den Einschlag durch eine Glasscheibe und macht sich eine Notiz."
+        ],
+        "title": "Fünf Wiederholungen",
+        "reason": "Aulus testete fünfmal an dir und behielt dich als Kalibriergewicht"
+      },
+      "fr": {
+        "background": [
+          "Tant que son grand canon peut encore pivoter, l'Alliance ne marchera pas sur Castrum Abania, pas après le massacre de la Specula Imperatoris. Le plan sera donc discret : un contact à Radiata, une gaine d'aération, et plusieurs petits groupes qui feront grand bruit en divers points de la forteresse pendant que les combattants de Lyse se faufileront jusqu'au poste de contrôle de tir. Votre groupe a hérité de la recherche en armement.",
+          "Les monstruosités de ces salles sont l'œuvre d'Aulus mal Asina, qui fait des soldats avec ce qui ne devrait pas en être. La dernière fut un accident : des recherches sur le muscle synthétique qui ont mal tourné et ne se sont plus arrêtées. Incontrôlable, bonne seulement à détruire, Aulus l'a placée dans ses propres défenses pour voir combien de temps elle tiendrait. Inferno a deux bras énormes, et un dispositif magitek au fond de la salle y injecte sous vos yeux toujours plus de force."
+        ],
+        "defeat": [
+          "Les bras s'appellent Ketu et Rahu, d'après de petites étiquettes, et ils frappent à tour de rôle. L'un vous embrase, l'autre vous jette à terre, et chaque fois que le dispositif ronronne derrière, les coups redoublent. Quand vous tombez, Inferno continue un moment de frapper l'endroit où vous êtes, puis s'arrête, parce qu'une voix le lui ordonne.",
+          "Aulus mal Asina sort de la salle d'observation, une planchette à la main. Vous ne l'intéressez pas. Ce qui l'intéresse, ce sont les mesures d'Inferno, et elles sont insatisfaisantes, car vous avez tenu trop peu de temps pour fournir une lecture utile. Il fait recommencer l'essai. On vous traîne de nouveau dans la salle, on vous adosse au mur, et les bras repartent. Pour une moyenne correcte, il ordonne cinq répétitions.",
+          "Ensuite, il rédige soigneusement ses résultats. Vous y figurez comme échantillon de référence, faible résistance. Votre équipement est mis en caisse et transmis aux métallurgistes pour comprendre pourquoi il a cédé. Les techniciens garleans ont le droit de garder ce qui reste de vous comme poids d'étalonnage pour le dispositif, puisque la taille convient à peu près. On trace au sol une ligne à l'endroit où il faut vous poser.",
+          "Plus personne ne fait de bruit à la recherche en armement, si bien que les gardes ont tout loisir d'aller là où il y en a. Le groupe de Lyse atteint le poste de contrôle de tir et y est attendu. Deux jours plus tard, le canon pivote vers le camp de l'Alliance. Aulus regarde l'impact derrière une vitre et prend une note."
+        ],
+        "title": "Cinq répétitions",
+        "reason": "Aulus a refait l'essai cinq fois sur vous, puis vous a gardé comme poids"
+      },
+      "zh": {
+        "background": [
+          "御制监望塔的惨剧不能重演。只要那门巨炮还能转动，同盟军就不会向帝国白山堡进军。所以这次的计划很安静：辐射村的内应、一条通风管道，再加上几支小队在要塞各处大闹一场，好让莉瑟的战士溜进火控室。你们这一队，抽中了兵器研究区。",
+          "这些大厅里的怪物，都出自奥卢斯·玛尔·亚希纳之手，他最擅长把不该当兵的东西造成士兵。最后这一件是个意外：人造肌肉的研究出了岔子，却一直停不下来。它无法控制，只会破坏，于是奥卢斯干脆把它摆进自己的防线，看看它能撑多久。炼狱炎魔长着两条巨大的手臂，大厅尽头的一台魔导装置，正当着你的面往里头输送更多的力量。"
+        ],
+        "defeat": [
+          "按上面的小牌子写的，两条手臂分别叫计都和罗睺，轮流上阵。一条把你点着，另一条把你打倒，背后的装置每嗡鸣一声，它们就打得更重。你倒下之后，炼狱炎魔又在你倒下的地方捶了好一阵，然后停了，因为有个声音叫它停。",
+          "奥卢斯·玛尔·亚希纳拿着记录板从观察室走了出来。他对你没兴趣，他感兴趣的是炼狱炎魔的数据，而数据很不理想，因为你倒得太快，测不出有用的读数。他下令重做一次试验。你被拖回大厅，靠墙立好，两条手臂又动了起来。为了得到像样的平均值，他下令重复五次。",
+          "事后，他仔细地写好了报告。你在他的笔记里叫做“参照样本，耐受性低”。你的装备被装箱送给冶金组，查查它为什么不顶用。剩下的你，因为大小差不多合适，技术兵们可以留着当装置的校准砝码。地上画了一条线，标明你该放在哪儿。",
+          "从那以后，兵器研究区再没人闹事，卫兵们便腾出手来，哪里有动静就往哪里去。莉瑟的小队摸进火控室时，里面早有人等着了。两天后，巨炮转向了同盟军的营地。奥卢斯隔着玻璃看着炮弹落地，在本子上记了一笔。"
+        ],
+        "title": "重复五次",
+        "reason": "奥卢斯拿你把试验做了五遍，剩下的你当了校准砝码"
+      }
+    }
+  },
+  {
+    "battles": [2147549239],
+    "note": "Castrum Abania, Boss 1 - the magna roader in the vehicle bay",
+    "text": {
+      "en": {
+        "background": [
+          "The ventilation shaft let you out above the castrum's motor pool, which is a fine place to start making noise. The floor below is laid out with lanes for armor and stalls for repairs, and the side walls carry cannons for anybody who comes in where they should not. Alphinaud reckons that a fire in here will be heard in every corner of Castrum Abania. That is the idea.",
+          "The garrison's answer arrives on wheels. The magna roader is a mobile cannon platform with an engine too big for it and a crew who love to race, and it comes into the bay sideways, tires screaming, while two officers run to man the wall guns. Its engines rev up. It means to run you down, again and again, until there is nothing left to run down."
+        ],
+        "defeat": [
+          "It is too fast to catch and too heavy to stop. The crew drive it like boys with a new toy, up one lane and down the next, and the wall guns herd you into its path. The first time it only clips you. The second time it does not. You do not remember the third, but you hear the crew cheering it.",
+          "Then they want to compare tire marks. They have you lying across the middle lane and run you over at three different speeds, getting out each time to measure, arguing like scholars. The best mark is chalked round on your back for a souvenir. A technician wants to test the new brakes, and you are just the right height for the test.",
+          "At the change of shift they discover a real use for you. The roader is parked on the slope by the ramp, and the chocks have gone missing. They wedge you under the front wheel, give a test push, and find you hold perfectly. A sign is hung on your boot: DO NOT REMOVE. The night watch leans on the roader to smoke, and stubs out against your helm.",
+          "Since the noise in the motor pool stopped so quickly, nobody believes the others either. The other parties are hunted down one at a time, and the cannon is never touched. In Radiata, the contact who opened the shaft for you is found out by morning. They do not bother to take the roader off the slope. It has a chock."
+        ],
+        "title": "Do Not Remove",
+        "reason": "The magna roader's crew raced over you, then used you as a wheel chock"
+      },
+      "ja": {
+        "background": [
+          "換気口を抜けた先は、要塞の車輌庫の真上だった。騒ぎを起こし始めるには申し分ない。床には装甲車輌用の走路と整備場が並び、両側の壁には、入るべきでない場所に入った者を撃つための砲が据えてある。ここで火の手が上がれば、カストルム・アバニアの隅々まで聞こえるだろうとアルフィノは見積もった。それが狙いだ。",
+          "守備隊の答えは、車輪に乗ってやってきた。魔導マグナローダー。車体に不釣り合いな機関と、走り回るのが何より好きな乗員を載せた移動砲台だ。悲鳴のような音を立てて横滑りしながら庫内へ飛び込んできたのと同時に、ふたりの将校が壁の砲へ走る。機関が吼えた。何度でも轢いて、轢くものがなくなるまで轢くつもりなのだ。"
+        ],
+        "defeat": [
+          "捕まえるには速すぎ、止めるには重すぎた。乗員たちは新しい玩具を手にした子供のように、走路を上っては下り、壁の砲があなたをその行く手へ追い込む。一度目は掠めただけだった。二度目は、掠めなかった。三度目のことは覚えていないが、乗員たちが歓声を上げていたのは聞こえた。",
+          "それから、轍の比べっこが始まった。あなたを真ん中の走路に横たえ、三通りの速さで轢いてはそのたびに降りてきて測り、学者のように議論する。いちばん見事な跡は記念に白墨で縁取られた。新しい制動装置を試したいという技術兵がいて、試験台にはあなたの背丈がちょうどよかった。",
+          "交代の時刻、彼らはあなたの本当の使い道を見つけた。ローダーは傾斜路脇の坂に停めてあるが、輪止めが見当たらない。前輪の下にあなたを噛ませ、試しに押してみると、びくともしない。長靴に札が下げられた。「外すな」。夜番の兵はローダーにもたれて一服し、吸い殻をあなたの兜で揉み消していった。",
+          "車輌庫の騒ぎがあまりにあっけなく止んだので、ほかの騒ぎも信じてもらえなくなった。小隊はひとつずつ狩り出され、巨砲には誰も手を触れられなかった。換気口を開けてくれたラジアタの協力者は、朝までに正体を暴かれた。ローダーを坂から下ろす手間は、誰もかけなかった。輪止めがあるのだから。"
+        ],
+        "title": "外すな",
+        "reason": "マグナローダーに何度も轢かれ、坂道で輪止めにされた"
+      },
+      "de": {
+        "background": [
+          "Der Lüftungsschacht hat dich über dem Fuhrpark des Castrums ausgespuckt, und für den Anfang eines ordentlichen Lärms gibt es keinen besseren Ort. Unten ist der Boden mit Fahrspuren für Panzer und Stellplätzen für Reparaturen gegliedert, und an den Seitenwänden stehen Kanonen für jeden, der hereinkommt, wo er nicht soll. Alphinaud schätzt, dass ein Feuer hier in jedem Winkel von Castrum Abania zu hören sein wird. Genau darum geht es.",
+          "Die Antwort der Besatzung kommt auf Rädern. Die Magna Rotula ist eine fahrbare Geschützplattform mit einem Antrieb, der zu groß für sie ist, und einer Mannschaft, die Rennen über alles liebt. Mit kreischenden Reifen schlittert sie seitwärts in die Halle, während zwei Offiziere zu den Wandgeschützen rennen. Ihr Antrieb heult auf. Sie will dich überrollen, immer wieder, bis nichts mehr zum Überrollen übrig ist."
+        ],
+        "defeat": [
+          "Sie ist zu schnell, um sie zu fassen, und zu schwer, um sie aufzuhalten. Die Mannschaft fährt wie Jungen mit einem neuen Spielzeug, eine Spur hinauf und die nächste hinunter, und die Wandgeschütze treiben dich ihr in den Weg. Beim ersten Mal streift sie dich nur. Beim zweiten Mal nicht. An das dritte Mal erinnerst du dich nicht, aber du hörst die Mannschaft jubeln.",
+          "Dann wollen sie Reifenspuren vergleichen. Sie legen dich quer über die mittlere Spur und fahren mit drei verschiedenen Geschwindigkeiten über dich, steigen jedes Mal aus, messen nach und streiten wie Gelehrte. Die schönste Spur wird dir zur Erinnerung mit Kreide auf den Rücken nachgezogen. Ein Techniker will die neuen Bremsen ausprobieren, und für den Test hast du genau die richtige Höhe.",
+          "Beim Schichtwechsel entdecken sie eine echte Verwendung für dich. Die Rotula steht auf der Schräge neben der Rampe, und die Bremskeile sind verschwunden. Sie klemmen dich unter das Vorderrad, schieben probehalber an und stellen fest, dass du perfekt hältst. An deinen Stiefel hängen sie ein Schild: NICHT ENTFERNEN. Die Nachtwache lehnt sich zum Rauchen an das Fahrzeug und drückt die Kippen an deinem Helm aus.",
+          "Weil der Lärm im Fuhrpark so schnell verstummt ist, glaubt man den anderen auch nicht mehr. Die übrigen Trupps werden einer nach dem anderen gejagt, und die Kanone rührt keiner an. In Radiata fliegt bis zum Morgen der Verbindungsmann auf, der euch den Schacht geöffnet hat. Die Rotula von der Schräge zu holen, macht sich niemand die Mühe. Sie hat ja einen Keil."
+        ],
+        "title": "Nicht entfernen",
+        "reason": "Die Magna Rotula überrollte dich und nahm dich als Bremskeil"
+      },
+      "fr": {
+        "background": [
+          "La gaine d'aération vous a recrachés au-dessus du parc de véhicules du castrum, et il n'y a pas meilleur endroit pour commencer à faire du bruit. En bas, le sol est découpé en voies pour les blindés et en postes de réparation, et les murs latéraux portent des canons pour quiconque entrerait où il ne faut pas. Alphinaud estime qu'un incendie ici s'entendra dans tous les recoins de Castrum Abania. C'est bien le but.",
+          "La réponse de la garnison arrive sur des roues. Le magna rouleur magitek est une plate-forme d'artillerie mobile, au moteur trop gros pour elle, à l'équipage fou de vitesse. Il entre dans le hangar en dérapage, pneus hurlants, tandis que deux officiers courent servir les canons muraux. Le moteur rugit. Il compte vous écraser, encore et encore, jusqu'à ce qu'il n'y ait plus rien à écraser."
+        ],
+        "defeat": [
+          "Il est trop rapide pour être rattrapé et trop lourd pour être arrêté. L'équipage le conduit comme des gamins avec un jouet neuf, remontant une voie, redescendant la suivante, et les canons muraux vous rabattent sur sa route. La première fois, il ne fait que vous effleurer. La deuxième, non. De la troisième, vous ne vous souvenez pas, mais vous entendez l'équipage l'acclamer.",
+          "Puis ils veulent comparer les traces de pneus. Ils vous allongent en travers de la voie centrale et vous roulent dessus à trois vitesses différentes, descendant chaque fois mesurer et disputer comme des savants. La plus belle trace est cerclée à la craie sur votre dos, en souvenir. Un technicien veut essayer les nouveaux freins, et vous avez exactement la bonne hauteur pour l'essai.",
+          "À la relève, ils vous trouvent un véritable usage. Le rouleur est garé sur la pente près de la rampe, et les cales ont disparu. On vous coince sous la roue avant, on pousse pour voir, et vous tenez parfaitement. On accroche à votre botte un écriteau : NE PAS RETIRER. La garde de nuit s'adosse au véhicule pour fumer et écrase ses mégots sur votre casque.",
+          "Comme le vacarme du parc s'est tu si vite, on ne croit plus aux autres non plus. Les autres groupes sont traqués un à un, et personne ne touche au canon. À Radiata, le contact qui vous avait ouvert la gaine est démasqué avant l'aube. Personne ne prend la peine de descendre le rouleur de la pente. Il a sa cale."
+        ],
+        "title": "Ne pas retirer",
+        "reason": "Le magna rouleur vous a écrasé, puis vous a servi de cale de roue"
+      },
+      "zh": {
+        "background": [
+          "通风管道把你们吐在了要塞车库的正上方，要开始大闹一场，没有比这更好的地方了。下面的地面划着装甲车的行车道和检修位，两侧墙上架着炮，专门对付闯进不该进的地方的人。阿尔菲诺估计，这里一着火，帝国白山堡的每个角落都能听见。要的就是这个。",
+          "守军的回答是开着轮子来的。魔导机车大魔是一座移动炮台，装着一台大得与车身不相称的引擎，车组成员最爱的就是飙车。它轮胎尖叫着横甩进车库，同时有两名军官奔向墙上的炮位。引擎轰鸣起来。它打算碾你，一遍又一遍，直到再也没什么可碾的为止。"
+        ],
+        "defeat": [
+          "它快得抓不住，又重得拦不下。车组的人开起它来，就像小孩拿到了新玩具，这条道冲上去，那条道冲下来，墙上的炮把你往它的车轮前赶。第一次它只擦了你一下。第二次就不止擦了。第三次你已经不记得，只听见车组在欢呼。",
+          "接着他们要比一比车辙。他们把你横放在中间的车道上，用三种不同的速度轧过去，每次都下车量一量，像学者一样争个不休。最漂亮的那道车辙用粉笔描了出来，留在你背上做纪念。有个技术兵想试试新刹车，而你的高度恰好最适合做这个试验。",
+          "换岗的时候，他们发现了你真正的用处。机车停在坡道旁的斜坡上，可轮挡不见了。他们把你塞在前轮底下，试着推了推，发现你挡得严丝合缝。你的靴子上挂了块牌子：“请勿移走”。夜班的哨兵靠着车抽烟，烟头就在你的头盔上捻灭。",
+          "车库里的动静这么快就平息了，于是别处的动静也没人信了。其余的小队被逐个搜出来，巨炮始终无人碰得着。在辐射村，替你们打开管道的内应，不到天亮就暴露了。至于那台机车，没人费事把它从斜坡上挪下来。反正它有轮挡。"
+        ],
+        "title": "请勿移走",
+        "reason": "机车大魔的车组拿你比车辙，最后把你塞在车轮底下当轮挡"
+      }
+    }
+  }
+]

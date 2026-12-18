@@ -1,0 +1,382 @@
+[
+  {
+    "battles": [152],
+    "note": "Choices and Paths (monk quest) - Hewerald and the Corpse Brigade, East End",
+    "text": {
+      "en": {
+        "background": [
+          "It took Professor Erik a long story and a good deal of patience to get Widargelt back on his feet. The masked Theobald had beaten him, and had told him besides that he shares blood with the King of Ruin. Now Widargelt wants to fight again, and since the teachings of Rhalgr's Fist alone will not break the Corpse Brigade, you have been showing him and his two disciples the pugilist's way.",
+          "In the middle of the lesson a polite man named Hewerald appeared. The professor has made a momentous discovery about Theobald, he said, and would like to see you. You alone. The walk through East End was pleasant, until he began to giggle. He had told no lies: the professor did call for you. He called “help me”. There are Corpse Brigade fighters behind every tree, and Hewerald has an axe he was not carrying before."
+        ],
+        "defeat": [
+          "“I can't believe you fell for it!” says Hewerald. He says it when the first arrow hits, he says it when the firedancer sets your sleeve alight, and he says it again, wiping his eyes, while the knuckledancer is sitting on your shoulders. The axe he only uses at the very end, handle first, on the back of your head. He wants you presentable. He has just had the funniest idea of his life.",
+          "They wrap you in sailcloth, and then in more sailcloth, and tie the whole thing up with the professor's own scarf. The bowdancer, who has a pretty hand, writes the label. At noon a farmer's cart delivers you to the training ground at Gyr Kehim: To Master Widargelt, with compliments, from your friends in the Corpse Brigade. This side up. They have drawn the arrow pointing at your feet.",
+          "D'zentsa and O'tchakha think it is a training dummy. It is the right size and the right weight, and they get in some very good combinations, shouting the strikes you taught them, before the sailcloth slips and O'tchakha sees an ear. Nobody says anything for a while. Pinned to your chest is an invitation to exchange one professor for one nephew of a king, and Widargelt reads it standing up, folds it small, and goes.",
+          "He goes alone, so as not to lose anyone else. Theobald has been looking forward to it. The village of Ala Gannha hears of a new heir to the throne of Ala Mhigo, with Widargelt's name to lend him weight and nobody left to contradict him. On the old training ground two girls fold sailcloth. The Fist of Rhalgr, they agree, would probably have been a lot of work."
+        ],
+        "title": "This Side Up",
+        "reason": "Hewerald parceled you up and sent you back to your own pupils"
+      },
+      "ja": {
+        "background": [
+          "ウィダルゲルトを立ち直らせるには、エリック博士の長い昔話と、相当な根気が要った。覆面の男テオバルドに敗れ、しかも自分が廃王の血縁だと知らされたのだ。だが彼はふたたび拳を握った。ラールガー星導教の教えだけでは骸旅団を破れない。そこであなたは、彼とふたりの弟子に格闘士の技を手ほどきしていた。",
+          "その稽古の最中、礼儀正しい男が現れた。名はヒュウェラルド。博士がテオバルドについて重大な発見をした、ついてはお越し願いたい、それも、おひとりで。イーストエンド混交林の散歩は心地よかった。男がくすくす笑い出すまでは。嘘はひとつもついていない、と彼は言う。博士は確かにあなたを呼んだのだ、「助けてくれ」と。どの木の陰にも骸旅団が潜み、ヒュウェラルドの手には、さっきまでなかった斧がある。"
+        ],
+        "defeat": [
+          "「まさか本当に引っかかるとは！」と、ヒュウェラルドは言った。最初の矢が刺さったときに言い、魔術兵があなたの袖に火をつけたときにも言い、格闘兵が肩に跨ったところで、涙を拭いながらもう一度言った。斧を使ったのは最後の最後、それも柄のほうで、後頭部に一発だけ。傷ものにしたくなかったのだ。生涯でいちばん愉快な思いつきが、降りてきたところだった。",
+          "帆布で包み、その上からまた帆布で包み、仕上げに博士の襟巻きで縛る。荷札は、字のきれいな弓術兵が書いた。昼どき、農夫の荷車がギルケヒム僧園の修行場にあなたを届ける。「ウィダルゲルト師へ、骸旅団一同より心を込めて。天地無用」。天を示す矢印は、あなたの足のほうを向いていた。",
+          "デ・ゼンツァとオ・チャクハは、稽古用の人形が来たと思った。大きさも重さも申し分ない。あなたに習った技の名を叫びながら、実に見事な連打を決めていく。やがて帆布がずれ、オ・チャクハの目に耳が見えた。しばらく、誰も口をきかなかった。胸元には招待状が留めてある。博士ひとりと、王の甥ひとりを交換したい、と。ウィダルゲルトは立ったまま読み、小さく折り畳み、出ていった。",
+          "これ以上誰も失わぬようにと、彼はひとりで行った。テオバルドはそれを心待ちにしていた。ほどなくアラガーナの村に、アラミゴの王位を継ぐ者が現れたという噂が届く。ウィダルゲルトの名で箔をつけ、異を唱える者はもういない。古い修行場では、ふたりの娘が帆布を畳んでいる。教えの再興なんて、きっと大変だったよね、と言い合いながら。"
+        ],
+        "title": "天地無用",
+        "reason": "ヒュウェラルドに荷造りされ、自分の教え子のもとへ配達された"
+      },
+      "de": {
+        "background": [
+          "Professor Erik brauchte eine lange Geschichte und viel Geduld, um Widargelt wieder auf die Beine zu bringen. Der maskierte Theobald hatte ihn geschlagen und ihm obendrein verraten, dass das Blut des letzten Königs von Ala Mhigo in seinen Adern fließt. Nun will Widargelt wieder kämpfen. Da die Lehren von Rhalgrs Faust allein gegen die Leichenbrigade nicht reichen, hast du ihm und seinen beiden Schülerinnen die Techniken der Faustkämpfer gezeigt.",
+          "Mitten in der Lektion erschien ein höflicher Mann namens Hewerald. Der Professor habe eine bedeutende Entdeckung über Theobald gemacht und wünsche dich zu sprechen. Nur dich. Der Spaziergang durch den Ostend-Mischwald war angenehm, bis er zu kichern begann. Gelogen habe er nicht: Der Professor hat wirklich nach dir gerufen. Er rief „Hilfe“. Hinter jedem Baum steht jemand von der Leichenbrigade, und Hewerald hält eine Axt, die er vorhin noch nicht hatte."
+        ],
+        "defeat": [
+          "„Dass du darauf reinfällst!“, sagt Hewerald. Er sagt es, als der erste Pfeil trifft, er sagt es, als der Feuerteufel deinen Ärmel in Brand setzt, und er sagt es noch einmal und wischt sich die Augen, während dir der Knöcheltänzer auf den Schultern sitzt. Die Axt benutzt er erst ganz zum Schluss, mit dem Stiel voran, auf deinen Hinterkopf. Du sollst ansehnlich bleiben. Ihm ist gerade der beste Einfall seines Lebens gekommen.",
+          "Sie wickeln dich in Segeltuch, dann in noch mehr Segeltuch, und verschnüren das Ganze mit dem Schal des Professors. Den Anhänger beschriftet der Schütze, er hat eine hübsche Handschrift. Gegen Mittag liefert ein Bauernkarren dich auf dem Übungsplatz in Gyr Kehim ab: An Meister Widargelt, mit besten Empfehlungen von den Freunden der Leichenbrigade. Hier oben. Der Pfeil zeigt auf deine Füße.",
+          "D'zentsa und O'tchakha halten dich für eine Übungspuppe. Größe und Gewicht stimmen, und ihnen gelingen einige sehr schöne Schlagfolgen, zu denen sie laut die Namen rufen, die sie von dir gelernt haben. Dann verrutscht das Tuch, und O'tchakha sieht ein Ohr. Eine Weile sagt niemand etwas. An deiner Brust steckt eine Einladung: ein Professor gegen einen Königsneffen. Widargelt liest sie im Stehen, faltet sie klein zusammen und geht.",
+          "Er geht allein, um nicht noch jemanden zu verlieren. Theobald hat sich darauf gefreut. Bald hört man in Ala Gannha von einem neuen Erben des Throns von Ala Mhigo, dem Widargelts Name Gewicht verleiht und dem keiner mehr widerspricht. Auf dem alten Übungsplatz legen zwei junge Frauen Segeltuch zusammen. Die Faust wiederaufzubauen, sind sie sich einig, wäre wohl ohnehin sehr viel Arbeit gewesen."
+        ],
+        "title": "Bitte nicht stürzen",
+        "reason": "Hewerald verschnürte dich als Paket und schickte dich zurück"
+      },
+      "fr": {
+        "background": [
+          "Il a fallu au professeur Erik une longue histoire et beaucoup de patience pour remettre Widargelt debout. Theobald, l'homme au masque, l'avait battu et lui avait appris en prime qu'il partage le sang du dernier roi d'Ala Mhigo. Widargelt veut de nouveau se battre. Comme l'enseignement du Poing de Rhalgr ne suffira pas contre la brigade des Cadavres, vous lui montrez, à lui et à ses deux disciples, les techniques des pugilistes.",
+          "En pleine leçon, un homme fort poli s'est présenté : Hewerald. Le professeur aurait fait une découverte capitale sur Theobald et souhaitait vous voir. Vous, et personne d'autre. La promenade dans les Confins est fut charmante, jusqu'à ce qu'il se mette à glousser. Il n'a pas menti, précise-t-il. Le professeur vous a bel et bien appelé : il criait « au secours ». Il y a un membre de la brigade derrière chaque arbre, et Hewerald tient une hache qu'il n'avait pas tout à l'heure."
+        ],
+        "defeat": [
+          "« Dire que ça a marché ! » s'exclame Hewerald. Il le dit quand la première flèche vous touche, il le dit quand le sorcier met le feu à votre manche, et il le redit en s'essuyant les yeux pendant que le lutteur est assis sur vos épaules. La hache, il ne s'en sert qu'à la toute fin, côté manche, sur votre nuque. Il tient à ce que vous restiez présentable. Il vient d'avoir l'idée la plus drôle de sa vie.",
+          "On vous enroule dans de la toile à voile, puis dans une seconde épaisseur, et l'on ficelle le tout avec l'écharpe du professeur. C'est l'archer qui rédige l'étiquette, car il écrit joliment. À midi, la charrette d'un fermier vous livre au terrain d'entraînement de Gyr Kehim : « À maître Widargelt, avec les compliments de ses amis de la brigade des Cadavres. Haut. » La flèche est dessinée du côté de vos pieds.",
+          "D'zentsa et O'tchakha vous prennent pour un mannequin d'exercice. La taille est bonne, le poids aussi, et elles enchaînent de très belles séries en criant le nom des coups que vous leur avez appris, jusqu'au moment où la toile glisse et où O'tchakha aperçoit une oreille. Pendant un moment, personne ne dit rien. Épinglée sur votre poitrine, une invitation propose d'échanger un professeur contre un neveu de roi. Widargelt la lit debout, la plie en tout petit, et s'en va.",
+          "Il part seul, pour ne perdre personne d'autre. Theobald s'en réjouissait d'avance. Bientôt, à Ala Gannha, on parle d'un nouvel héritier du trône d'Ala Mhigo, auquel le nom de Widargelt donne du poids et que nul n'est plus là pour démentir. Sur le vieux terrain, deux jeunes femmes replient de la toile à voile. Relever le Poing de Rhalgr, conviennent-elles, aurait sans doute demandé beaucoup de travail."
+        ],
+        "title": "Haut, et manier avec soin",
+        "reason": "Hewerald vous a expédié en colis à vos propres élèves"
+      },
+      "zh": {
+        "background": [
+          "艾里克博士讲了一个很长的故事，又搭上了不少耐心，才让维达盖尔特重新站起来。蒙面的泰奥巴尔德不仅打败了他，还告诉他，他身上流着阿拉米格末代废王家的血。如今维达盖尔特想再战一场。可单凭星导教的拳法奈何不了骸旅团，于是你开始教他和两名女弟子格斗家的打法。",
+          "课正上到一半，来了个彬彬有礼的男人，自称修维拉尔德，说博士在泰奥巴尔德身上有了重大发现，想请你过去一趟。只请你一个人。穿过东境混交林的这段路走得十分惬意，直到他咯咯地笑出声来。他说自己没撒半句谎，博士的确喊你来着，喊的是“救命”。每棵树后面都藏着骸旅团的人，而修维拉尔德手里，多了一把刚才还没有的斧子。"
+        ],
+        "defeat": [
+          "“真没想到你会上这个当！”修维拉尔德说。第一支箭射中你时他说了一遍，魔术兵点着你的袖子时他又说了一遍，等斗舞兵骑到你肩上，他一边擦着笑出来的眼泪，一边再说了一遍。斧子他直到最后才用上，用的还是斧柄，照着你后脑勺来了一下。他希望你看上去体面些，因为他刚刚想出了这辈子最好笑的主意。",
+          "他们用帆布把你裹起来，外面再裹一层帆布，最后拿博士的围巾捆好。标签由弓术兵来写，他的字最漂亮。正午时分，一辆农家的板车把你送到了幻我园的练功场：“谨呈维达盖尔特师父，骸旅团众友人敬赠。此面朝上。”那个箭头，画的是朝着你脚的方向。",
+          "德·杰恩茶和奥·夏可哈以为来了个练功用的假人。大小正好，分量也正好，她们一边喊着你教的招式名字，一边打出了好几套漂亮的连击，直到帆布滑开，夏可哈看见了一只耳朵。好一阵子谁都没说话。你胸前别着一份请帖，提议用一位博士换一位国王的外甥。维达盖尔特站着读完，把它折得小小的，走了出去。",
+          "他是一个人去的，为的是不再连累任何人。泰奥巴尔德早就盼着这一天了。不久，阿拉加纳村里传开了消息，说阿拉米格的王位有了新的继承人，还有维达盖尔特的名字替他撑场面，再也没有人能站出来说不。旧练功场上，两个姑娘把帆布叠了起来。她们都说，重振星导教这种事，原本也一定累得很。"
+        ],
+        "title": "此面朝上",
+        "reason": "修维拉尔德把你打成包裹，寄回给了你自己的徒弟"
+      }
+    }
+  },
+  {
+    "battles": [175],
+    "note": "Sweet Dreams Are Made of Peace (bard quest) - Nourval with Sanson as hostage, Dalamud's Shadow",
+    "text": {
+      "en": {
+        "background": [
+          "Nourval is holding Sanson, and his price is Gylbarde's journal. The Order of the Twin Adder has made up its mind: no bargains with kidnappers, even if it costs a captain. Guydelot told his superiors what he thought of that in words that cannot be set to music. Only Commander Heuloix listened, and he quietly asked the archers and the lancers of Gridania whether they were busy.",
+          "They were not. Now you are up in the North Shroud with Guydelot, ahead of the troops that will storm the hideout without a thought for the prisoner. Nourval is the last of Vainchelon's line. He knows that his ancestor was poisoned at a parley, and that Gridania would rather not hear about it. That is a grief one could respect, if he had not hung so much hatred on it. His masks take up their places around him, lance, bow and staff. Guydelot reaches for a tune."
+        ],
+        "defeat": [
+          "Guydelot is in fine voice until the second verse. Then Nourval snaps, “Enough with that detestable noise!”, and something closes round the bard like a fist, and you are fighting with no music at all. You had not known how much of your courage was the tune. A thrust puts you against a tree. The masked healers set you back on your feet, with professional care, so that their chief may have another try. He takes four.",
+          "“You write ballads,” he tells Guydelot. “Write one now.” There is a lance at Sanson's throat, so Guydelot does. It has nineteen stanzas. It tells how the hero of Eorzea marched up from Gridania, tripped over a root, begged the moss for mercy and wept into a helmet. Nourval corrects the meter. You are propped up on a stump as the model, with your own gauntlets on your feet, and the masks join in on the refrain.",
+          "It is, unfortunately, a very good tune. A peddler hears it through the trees and whistles it into town. Within a week it is played at the Carline Canopy, within a month in every port in Eorzea, and there are gestures that go with the refrain. Wherever you are carried, somebody is humming. Strangers do not ask your name any longer. They begin with the first line and wait for you to finish it.",
+          "The journal is read from the steps of the Adders' Nest by Nourval himself, without the parts that would have shamed him. Sanson is not returned. Guydelot breaks his harp over the parapet and never sings again, and it changes nothing, since by then nobody remembers who made the song."
+        ],
+        "title": "The Ballad of the Stump",
+        "reason": "Nourval had your defeat set to music, and all of Eorzea knows the tune"
+      },
+      "ja": {
+        "background": [
+          "ヌールヴァルはサンソンを捕らえ、引き換えにギルバルドの手記を求めている。双蛇党の結論は出た。誘拐犯とは取引しない、たとえ大牙士ひとりを失おうとも。ギドゥロは、およそ歌には乗せられない言葉で上官たちに感想を述べた。耳を貸したのはボルセル大牙佐だけで、彼はこっそりと、弓術士と槍術士の両ギルドに、お手すきかどうか尋ねて回った。",
+          "手は空いていた。いま、あなたはギドゥロとともに北部森林にいる。人質の命など顧みずに踏み込んでくる本隊よりも、先に片をつけねばならない。ヌールヴァルは、バンシュロンの血を引く最後のひとり。先祖が会談の席で毒を盛られたことも、グリダニアがそれを聞きたがらないことも知っている。その無念だけなら、誰も笑えはしなかった。槍、弓、杖を手に、覆面の者たちが彼の周りに散る。ギドゥロが弦に指をかけた。"
+        ],
+        "defeat": [
+          "ギドゥロの喉が冴えていたのは、二番までだった。「耳障りな雑音はもういい！」ヌールヴァルが吐き捨てると、見えない拳のようなものが吟遊詩人を締め上げ、あなたは音楽のないまま戦うことになった。自分の勇気のどれほどがあの旋律だったか、そのとき初めて思い知る。突きの一撃で木に叩きつけられると、覆面の幻術士たちが丁寧に治して立たせてくれた。頭目がもう一度試せるように。彼は四度、試した。",
+          "「貴様、歌を作るんだろう」とヌールヴァルはギドゥロに言った。「いま作れ」。サンソンの喉元に槍がある。ギドゥロは作った。全十九番。エオルゼアの英雄がグリダニアから勇んで進軍し、木の根につまずき、苔に命乞いをし、兜の中へ泣き崩れる物語である。ヌールヴァルは韻律に朱を入れた。あなたは題材として切り株に座らされ、自分の籠手を足に履かされ、覆面の者たちは繰り返しのところを合唱した。",
+          "困ったことに、曲が実にいい。木立越しに聞いた行商人が、口笛で街へ持ち帰った。一週間後にはカーラインカフェで奏でられ、一月後にはエオルゼア中の港で歌われ、繰り返しには振り付けまでついた。どこへ運ばれても、誰かが鼻歌を歌っている。もう見知らぬ人に名前を訊かれることはない。彼らは最初の一節を歌い、あなたが続きを歌うのを待つ。",
+          "手記は、双蛇党の司令部の階段で、ヌールヴァルみずからが読み上げた。自分に都合の悪い箇所は飛ばして。サンソンは帰らなかった。ギドゥロは竪琴を欄干に叩きつけて壊し、二度と歌わなかったが、何も変わりはしない。その頃にはもう、あれが誰の作った歌なのか、覚えている者などいなかったのだ。"
+        ],
+        "title": "切り株のバラード",
+        "reason": "無様な負けっぷりを十九番の歌にされ、エオルゼア中で歌われた"
+      },
+      "de": {
+        "background": [
+          "Nourval hält Sanson gefangen, und sein Preis ist Gylbardes Tagebuch. Die Bruderschaft der Morgenviper hat entschieden: Mit Entführern wird nicht verhandelt, auch wenn es einen Offizier kostet. Guydelot teilte seinen Vorgesetzten seine Meinung dazu in Worten mit, die sich nicht vertonen lassen. Nur Vorsaile Heuloix hörte zu und fragte in aller Stille bei den Waldläufern und Pikenieren nach, ob sie gerade etwas vorhätten.",
+          "Hatten sie nicht. Nun bist du mit Guydelot oben im Nordwald, vor den Truppen, die das Versteck stürmen werden, ohne an die Geisel zu denken. Nourval ist der Letzte aus Vainchelons Blut. Er weiß, dass sein Vorfahr bei einer Unterredung vergiftet wurde und dass Gridania davon lieber nichts hören möchte. Vor diesem Schmerz könnte man Respekt haben, hätte er nicht so viel Hass daran gehängt. Seine Maskierten verteilen sich, Lanze, Bogen und Stab. Guydelot greift in die Saiten."
+        ],
+        "defeat": [
+          "Bis zur zweiten Strophe ist Guydelot glänzend bei Stimme. Dann faucht Nourval: „Schluss mit diesem grässlichen Lärm!“, etwas schließt sich um den Barden wie eine Faust, und du kämpfst ganz ohne Musik. Dir war nicht klar, wie viel von deinem Mut nur die Melodie gewesen ist. Ein Stoß wirft dich gegen einen Baum. Die maskierten Druiden flicken dich fachkundig zusammen und stellen dich wieder hin, damit ihr Anführer es noch einmal versuchen kann. Er versucht es viermal.",
+          "„Du schreibst doch Balladen“, sagt er zu Guydelot. „Dann schreib.“ An Sansons Kehle liegt eine Lanze, also schreibt Guydelot. Neunzehn Strophen. Sie erzählen, wie der Stolz von Eorzea aus Gridania auszog, über eine Wurzel stolperte, das Moos um Gnade anflehte und in einen Helm weinte. Nourval verbessert das Versmaß. Du sitzt derweil Modell auf einem Baumstumpf, die eigenen Handschuhe über die Füße gezogen, und beim Kehrreim singen die Maskierten mit.",
+          "Leider ist die Melodie sehr gut. Ein Hausierer hört sie durch die Bäume und pfeift sie in die Stadt. Nach einer Woche spielt man sie in Miounnes Hexenstübchen, nach einem Monat in jedem Hafen Eorzeas, und zum Kehrreim gibt es Handbewegungen. Wohin man dich auch trägt, irgendwer summt. Fremde fragen dich nicht mehr nach deinem Namen. Sie singen die erste Zeile und warten, dass du weitermachst.",
+          "Das Tagebuch verliest Nourval selbst auf den Stufen des Abatons, ohne die Stellen, die ihn beschämt hätten. Sanson kommt nicht zurück. Guydelot zerschlägt seine Harfe an der Brüstung und singt nie wieder. Es ändert nichts. Da weiß schon längst keiner mehr, von wem das Lied stammt."
+        ],
+        "title": "Ballade vom Baumstumpf",
+        "reason": "Nourval ließ deine Niederlage vertonen, und ganz Eorzea singt mit"
+      },
+      "fr": {
+        "background": [
+          "Nourval détient Sanson, et son prix est le journal de Gylbarde. L'ordre des Deux Vipères a tranché : on ne négocie pas avec un ravisseur, dût-on y perdre un capitaine. Guydelot a fait savoir à ses supérieurs ce qu'il en pensait, en des termes qu'aucune musique ne supporterait. Seul Vorsaile Heuloix l'a écouté, puis il est allé demander tout bas aux archers et aux lanciers de Gridania s'ils avaient un moment.",
+          "Ils en avaient un. Vous voici dans la Forêt du nord avec Guydelot, devançant les troupes qui donneront l'assaut sans se soucier de l'otage. Nourval est le dernier du sang de Vainchelon. Il sait que son aïeul fut empoisonné lors d'une entrevue, et que Gridania préfère ne pas l'entendre. C'est un chagrin qu'on respecterait, s'il n'y avait accroché tant de haine. Ses hommes masqués se déploient, lance, arc et bâton. Guydelot cherche un accord."
+        ],
+        "defeat": [
+          "Guydelot est en voix jusqu'au deuxième couplet. Puis Nourval crache : « Assez de ce vacarme ! », quelque chose se referme sur le barde comme un poing, et vous vous battez sans musique. Vous ne saviez pas quelle part de votre courage tenait à la mélodie. Une botte vous plaque contre un arbre. Les guérisseurs masqués vous remettent d'aplomb avec un soin tout professionnel, afin que leur chef puisse essayer encore. Il essaie quatre fois.",
+          "« Tu composes des ballades, dit-il à Guydelot. Compose. » Il y a une lance sur la gorge de Sanson, alors Guydelot compose. Cela fait dix-neuf couplets. On y apprend comment la gloire d'Éorzéa s'en vint de Gridania, trébucha sur une racine, implora la pitié de la mousse et pleura dans un casque. Nourval corrige la métrique. Vous servez de modèle, sur une souche, vos gantelets enfilés aux pieds, et les masques reprennent le refrain en chœur.",
+          "Par malheur, l'air est excellent. Un colporteur l'entend à travers les arbres et le siffle jusqu'en ville. En une semaine, on le joue Aux Feuilles de carline. En un mois, dans tous les ports d'Éorzéa, avec des gestes pour le refrain. Où que l'on vous porte, quelqu'un fredonne. Les inconnus ne vous demandent plus votre nom. Ils entonnent le premier vers et attendent que vous finissiez.",
+          "Nourval lit lui-même le journal sur les marches du quartier général, en sautant les passages qui lui feraient honte. Sanson n'est jamais rendu. Guydelot fracasse sa harpe contre le parapet et ne chante plus. Cela ne change rien : à ce moment-là, plus personne ne sait de qui est la chanson."
+        ],
+        "title": "La ballade de la souche",
+        "reason": "Dix-neuf couplets sur votre défaite, et tout Éorzéa les connaît"
+      },
+      "zh": {
+        "background": [
+          "努尔瓦尔扣住了桑松，开出的价码是吉尔巴德的日记。双蛇党已经有了决断：绝不跟绑匪谈条件，哪怕搭上一名正牙尉。吉德洛对上司们发表了一番感想，用词之恶，没有哪首曲子唱得出来。听进去的只有沃尔赛勒正牙校一个人，他悄悄跑去问弓箭手和枪术师两家行会，最近忙不忙。",
+          "不忙。于是你和吉德洛来到了北部林区，要抢在大部队之前动手，因为他们强攻起来，是不会顾及人质死活的。努尔瓦尔是万舍隆血脉的最后一人。他知道先祖是在会谈时被人毒死的，也知道格里达尼亚并不想听见这件事。这份悲愤本值得敬重，假如他没有在上面挂那么多仇恨的话。蒙面人各持枪、弓、杖，在他身边散开。吉德洛把手指搭上了琴弦。"
+        ],
+        "defeat": [
+          "吉德洛的好嗓子只撑到第二段。努尔瓦尔喝道：“够了，难听死了！”紧接着，有什么东西像拳头一样攥住了诗人，你只好在没有音乐的情况下继续打。直到这时你才明白，自己的勇气里头，原来有那么大一部分是旋律。一枪把你钉得撞在树上。蒙面的幻术师们手法娴熟地把你治好、扶正，好让首领再试一次。他试了四次。",
+          "“你不是会写歌吗？”他对吉德洛说，“现在就写。”枪尖抵着桑松的喉咙，吉德洛只得写了。一共十九段，讲的是艾欧泽亚的英雄如何从格里达尼亚雄赳赳地出征，被树根绊倒，向青苔求饶，最后抱着头盔痛哭。努尔瓦尔亲自改了韵脚。你被架在树桩上当模特，脚上套着自己的手套，而蒙面人们齐声唱起了副歌。",
+          "要命的是，曲子写得实在好。有个货郎隔着树林听见，一路吹着口哨带进了城。一个星期后，魔女咖啡馆在演奏它；一个月后，艾欧泽亚的每个港口都在唱，副歌还配上了手势。不管你被抬到哪里，总有人在哼。陌生人不再问你叫什么名字，他们只唱出第一句，然后等着你往下接。",
+          "努尔瓦尔亲自站在蛇巢的台阶上宣读了日记，让自己难堪的段落一概跳过。桑松没有回来。吉德洛在栏杆上砸碎了竖琴，从此再没开过口，可这什么也改变不了，因为到那时，已经没有人记得那首歌是谁写的了。"
+        ],
+        "title": "树桩之歌",
+        "reason": "你的败仗被写成十九段的歌，全艾欧泽亚的人都会唱"
+      }
+    }
+  },
+  {
+    "battles": [168],
+    "note": "One Golem to Rule Them All (black mage quest) - the gemstone golem on Sohm Al, with Shatotto and Zhai'a Nelhah",
+    "text": {
+      "en": {
+        "background": [
+          "The disaster that Shatotto came back from the dead to warn about has a shape at last. A comet is falling toward the realm, and the golems that have been creeping out of the hills are calling it down. Their master, a beast of gemstone as big as a chapel, has climbed Sohm Al to meet it. Vidofnir has given her leave to fight on the dragons' holy mountain, and has asked you, in her courteous way, to win.",
+          "It is an odd company that stands on the summit: a Hearer of Gridania who used to hunt black mages, a black mage two thousand years dead in a borrowed body, and you. Below, the beastmen who studied the forbidden arts with you are holding off the stragglers. The golem turns its faceted head. Overhead there is a second sun, and pieces are beginning to come off it."
+        ],
+        "defeat": [
+          "The first fragment of the comet lands and you shatter it in time. The second you are a moment late for. At the third the golem simply reaches over your head, picks the glowing rock out of the crater and eats it, and grows until Zhai'a Nelhah has to tip his head back to see the top. “Drat,” says Shatotto. The fist that follows makes no distinction between you and the mountain.",
+          "It has no thoughts, only a habit: whatever is hard and shiny, it keeps. It picks you out of the rubble between two fingers, turns you against the light, finds some glitter on your armor, and presses you into its own left shin, between an amethyst and a topaz, until you stick. Then it goes about its business. You go too. You are scraped along one ridge and banged against another, sunk to the neck in crystal, with your arms held out in a manner that suggests delight.",
+          "The dragons come to look. They perch on the crags at a polite distance, the young ones giggling, and ask their elders which of the jewels that is. Zhai'a runs along behind for a while, chipping at the golem's foot with a pebble and apologizing to you. Shatotto feels her strength going. The last thing she says, in Lalai's voice and then not at all, is that she really had thought you would be the one.",
+          "The comet arrives at dusk. There is a light over Dravania that people in Ul'dah take for the morning. Long afterwards, when things grow on those slopes again, herders who lose a goat up there tell of a great stone beast asleep on the summit, and of the strangest of its gems, which has a nose."
+        ],
+        "title": "The Gem with a Nose",
+        "reason": "The golem took you for a jewel and wore you on its shin"
+      },
+      "ja": {
+        "background": [
+          "シャトトが死の彼方から警告しに来た災いが、ようやく形を見せた。彗星がエオルゼアへ落ちてくる。近頃、丘という丘から這い出していたゴーレムたちが、それを呼び寄せているのだ。その主である礼拝堂ほどもある宝石の獣は、星を迎えるためにソーム・アルの頂へ登った。ヴィゾーヴニルは竜の霊峰での戦いを許し、彼女らしい丁重な物言いで、勝つようにと頼んだ。",
+          "頂に立つのは、奇妙な顔ぶれだ。かつて黒魔道士を追っていたグリダニアの幻術士、借り物の体に宿る二千年前の黒魔道士、そしてあなた。麓では、ともに禁断の魔法を学んだ獣人たちが残党を食い止めている。ジェムビーストが、切子細工のような頭を巡らせた。空には二つめの太陽が懸かり、そのかけらが、ぽろぽろと剥がれ始めている。"
+        ],
+        "defeat": [
+          "彗星の最初のかけらが落ち、あなたは間に合って砕いた。二つめは一瞬遅れた。三つめになると、ゴーレムはあなたの頭越しに腕を伸ばし、光る岩を穴から摘まみ上げて喰った。ザイ・ア・ネルハーが仰け反らねば天辺が見えないほどに、その体が膨れ上がる。「あら、困りましたね」とシャトトが言った。続いて下りてきた拳は、あなたと山とを区別しなかった。",
+          "それに考えというものはない。あるのは癖だけだ。硬くて光るものは、取っておく。瓦礫の中から二本の指であなたを拾い、光に透かし、鎧のきらめきに目を留めると、自分の左の脛、紫水晶と黄玉のあいだに、くっつくまで押し込んだ。それから、また自分の用事に戻っていく。あなたも一緒に。首まで水晶に埋まり、両腕を広げた妙に嬉しそうな格好で、こちらの尾根に擦られ、あちらの岩にぶつけられた。",
+          "竜たちが見物にやってきた。礼儀正しく距離を置いて岩場に止まり、若い竜はくすくす笑い、あれは何という宝石かと年長者に尋ねている。ザイ・アはしばらくのあいだ追いすがり、小石でゴーレムの足を削りながら、あなたに詫び続けた。シャトトの力が尽きていく。最後の言葉は途中からラライの声になり、やがて途絶えた。あなたならばと、本当に思っていたのですよ、と。",
+          "彗星は夕暮れに着いた。ドラヴァニアの空が光り、ウルダハの人々は朝が来たものと思い違いをした。長い時が過ぎ、あの斜面にまた草が生えるようになってから、山羊を捜して登った羊飼いたちは語る。頂には大きな石の獣が眠っていて、その宝石のうち、いちばん変わったひとつには、鼻がついているのだ、と。"
+        ],
+        "title": "鼻のある宝石",
+        "reason": "ジェムビーストに宝石と間違えられ、脛に嵌め込まれた"
+      },
+      "de": {
+        "background": [
+          "Das Unheil, vor dem Shatotto von den Toten zurückgekehrt ist, um zu warnen, hat endlich eine Gestalt. Ein Komet stürzt auf die Welt zu, und die Golems, die seit einer Weile aus den Hügeln kriechen, rufen ihn herbei. Ihr Gebieter, eine Bestie aus Edelstein, groß wie eine Kapelle, ist auf den Sohm Al gestiegen, um ihn zu empfangen. Vidofnir hat erlaubt, dass auf dem heiligen Berg der Drachen gekämpft wird, und dich in ihrer höflichen Art gebeten zu gewinnen.",
+          "Eine seltsame Gesellschaft steht auf dem Gipfel: ein Druide aus Gridania, der früher Schwarzmagier jagte, eine seit zweitausend Jahren tote Schwarzmagierin in einem geliehenen Körper, und du. Weiter unten halten eure Freunde von den Wilden Stämmen, die mit dir die verbotene Kunst studiert haben, die Nachzügler auf. Der Golem wendet dir seinen geschliffenen Kopf zu. Am Himmel steht eine zweite Sonne, und die ersten Stücke lösen sich von ihr."
+        ],
+        "defeat": [
+          "Der erste Brocken des Kometen schlägt ein, und du zertrümmerst ihn rechtzeitig. Beim zweiten kommst du einen Augenblick zu spät. Beim dritten langt der Golem einfach über deinen Kopf hinweg, pflückt den glühenden Stein aus dem Krater, frisst ihn und wächst, bis Zhai'a Nelhah den Kopf in den Nacken legen muss. „Wie ärgerlich“, sagt Shatotto. Die Faust, die danach kommt, macht zwischen dir und dem Berg keinen Unterschied.",
+          "Er hat keine Gedanken, nur eine Angewohnheit: Was hart ist und glänzt, das behält er. Mit zwei Fingern liest er dich aus dem Geröll, dreht dich gegen das Licht, entdeckt ein Funkeln an deiner Rüstung und drückt dich in sein linkes Schienbein, zwischen einen Amethyst und einen Topas, bis du festsitzt. Dann geht er weiter seinen Geschäften nach. Du auch. Bis zum Hals im Kristall, die Arme ausgebreitet wie vor lauter Freude, schrammst du an einem Grat entlang und schlägst gegen den nächsten.",
+          "Die Drachen kommen gucken. In höflichem Abstand hocken sie auf den Zacken, die jungen kichern und fragen die alten, was für ein Juwel das sei. Zhai'a läuft eine Weile hinterher, klopft mit einem Kiesel am Fuß des Golems herum und entschuldigt sich bei dir. Shatotto fühlt ihre Kraft schwinden. Das Letzte, was sie sagt, halb schon mit Lalais Stimme: Sie habe wirklich gedacht, du wärst die richtige Wahl.",
+          "Der Komet trifft in der Abenddämmerung ein. Über Dravania steht ein Licht, das man in Ul'dah für den Morgen hält. Lange danach, als auf den Hängen wieder etwas wächst, erzählen Hirten, die dort oben eine Ziege suchen, von einer großen steinernen Bestie, die auf dem Gipfel schläft, und vom sonderbarsten ihrer Edelsteine. Er hat eine Nase."
+        ],
+        "title": "Der Edelstein mit Nase",
+        "reason": "Der Golem hielt dich für ein Juwel und trug dich am Schienbein"
+      },
+      "fr": {
+        "background": [
+          "La catastrophe dont Shatotto est revenue nous avertir d'entre les morts a enfin un visage. Une comète tombe vers le royaume, et les golems qui sortaient depuis peu des collines l'appellent à eux. Leur maître, une bête de gemmes grosse comme une chapelle, a gravi Sohm Al pour l'accueillir. Vidofnir a permis que l'on se batte sur la montagne sacrée des dragons et vous a demandé, avec sa courtoisie habituelle, de gagner.",
+          "Drôle de compagnie que celle du sommet : un élémentaliste de Gridania qui pourchassait jadis les mages noirs, une magicienne noire morte depuis deux mille ans dans un corps d'emprunt, et vous. Plus bas, vos amis hommes-bêtes, qui ont étudié avec vous l'art interdit, retiennent les retardataires. Le golem tourne vers vous sa tête à facettes. Il y a dans le ciel un second soleil, et des morceaux commencent à s'en détacher."
+        ],
+        "defeat": [
+          "Le premier fragment de la comète s'écrase, et vous le brisez à temps. Pour le deuxième, vous avez un instant de retard. Au troisième, le golem tend simplement le bras au-dessus de votre tête, cueille la roche ardente dans son cratère, la mange et grandit, jusqu'à ce que Zhai'a Nelhah doive renverser la nuque pour en voir le haut. « Zut », dit Shatotto. Le poing qui suit ne fait aucune différence entre la montagne et vous.",
+          "Il n'a pas de pensées, rien qu'une manie : ce qui est dur et qui brille, il le garde. Il vous extrait des gravats entre deux doigts, vous tourne vers la lumière, repère un éclat sur votre armure et vous enfonce dans son tibia gauche, entre une améthyste et une topaze, jusqu'à ce que vous teniez. Puis il retourne à ses affaires, et vous avec. Dans le cristal jusqu'au cou, les bras écartés comme sous l'effet du ravissement, vous raclez une arête et cognez contre la suivante.",
+          "Les dragons viennent voir. Ils se posent sur les pics à distance respectueuse ; les jeunes pouffent et demandent aux anciens quel est donc ce joyau-là. Zhai'a court un moment derrière, entame le pied du golem avec un caillou et vous présente ses excuses. Shatotto sent ses forces la quitter. Ses derniers mots, déjà à demi dans la voix de Lalai, sont qu'elle avait vraiment cru que ce serait vous.",
+          "La comète arrive au crépuscule. Il se lève sur la Dravanie une lumière qu'à Ul'dah on prend pour le matin. Bien plus tard, quand l'herbe a repoussé sur ces pentes, les bergers qui y cherchent une chèvre parlent d'une grande bête de pierre endormie au sommet, et de la plus étrange de ses gemmes, celle qui a un nez."
+        ],
+        "title": "Le joyau avec un nez",
+        "reason": "Le golem vous a pris pour un joyau et vous porte au tibia"
+      },
+      "zh": {
+        "background": [
+          "瑕托托从死亡的彼岸赶回来警告的那场灾难，终于现出了模样。一颗彗星正朝大地坠落，而近来从山丘里不断爬出的巨像兵，就是在呼唤它。它们的首领，一头有礼拜堂那么大的宝石巨兽，已经登上索姆阿尔的峰顶，准备迎接那颗星。维德弗尼尔允许你们在龙族的灵峰上开战，并以她一贯的礼貌，请你务必取胜。",
+          "站在峰顶的这几位，凑得着实古怪：一个是从前专门追捕黑魔法师的格里达尼亚幻术师，一个是死了两千年、借别人身体现身的黑魔法师，再加上你。山脚下，曾与你一同研习禁忌魔法的兽人朋友们正拦着余下的巨像。宝石巨像转过它那棱角分明的头颅。天上有了第二个太阳，碎块正一点点从上面剥落下来。"
+        ],
+        "defeat": [
+          "彗星的第一块碎片落下，你及时把它砸碎了。第二块，你慢了一步。到了第三块，巨像干脆越过你的头顶伸出手去，从坑里拈起那块发光的石头吃了下去，身子随即越长越大，扎伊·阿·奈尔赫得仰起脖子才看得见顶。“哎呀，这可伤脑筋了。”瑕托托说。紧接着落下的拳头，没有把你和山区分开来。",
+          "它没有思想，只有一个习惯：凡是又硬又亮的东西，它都要留着。它用两根手指把你从碎石堆里拈出来，对着光转了转，看见你铠甲上有点闪光，便把你往自己左小腿上一按，按在一颗紫水晶和一颗黄玉之间，直到粘牢为止。然后它接着忙自己的事，你也跟着去忙。你整个人嵌在水晶里，只露出一颗头，双臂张开，仿佛欣喜若狂，一会儿蹭过这道山脊，一会儿撞上那块岩石。",
+          "龙族前来观看。它们彬彬有礼地隔着一段距离，落在峭壁上，小龙们咯咯直笑，问长辈那一颗叫什么宝石。扎伊·阿跟在后面跑了一阵，拿块小石子敲巨像的脚，一边敲一边向你道歉。瑕托托的力量正在消散，她最后的话说到一半，已经变成了菈菈伊的声音：她是真的以为，你就是那个人。",
+          "彗星在黄昏时分到了。龙堡上空亮起一片光，乌尔达哈的人还以为天亮了。很久很久以后，山坡上重新长出青草，上山找羊的牧人们讲起，峰顶睡着一头巨大的石兽，它身上的宝石里有一颗最为稀奇，那一颗长着鼻子。"
+        ],
+        "title": "长鼻子的宝石",
+        "reason": "宝石巨像错把你当成珠宝，嵌在了自己的小腿上"
+      }
+    }
+  },
+  {
+    "battles": [2147488663],
+    "note": "The Heart of the Problem (warrior quest) - Nayaga of the Chaghan, the Azim Steppe",
+    "text": {
+      "en": {
+        "background": [
+          "Curious Gorge has lost his inner beast, and it took him all this while on the Steppe to work out why. He is in love. He had sworn to tell Dorgono so at Reunion, lost his nerve, and asked you for the hardest slap in Eorzea to help him find it again. Then she brought news that put courtship out of the question: the Chaghan are riding on Mol Iloh, where there are more sheep than warriors.",
+          "You met her in the grass south of the camp, and it would have made a splendid ambush if Curious Gorge had not chosen that moment to bellow his feelings across the plain. The Chaghan have stopped, turned around, and are having a good look at you. Their leader rides out in front. Nayaga fights with the same fury that lives in Dorgono, but he gave himself to it gladly, in the name of the Dusk Mother. He raises his arms to a moon that is not up yet, and asks her to come and drink."
+        ],
+        "defeat": [
+          "There is no hatred in him, and that is hard to bear. Nayaga fights with his eyes rolled up and a smile on his face, like a man singing in a bath, and each blow is dedicated aloud to the goddess. Yours are not worth mentioning, so he does not mention them. When you are down he looks at you at last, and then at the sky, and clicks his tongue. “She does not want it,” he tells his riders. “Find some other use for it.”",
+          "The Chaghan are practical people. A wind has got up and they are short of a tent stone. The ropes of the great yurt are lashed around your ankles and your wrists, and all night you lie out in the dark with the felt snapping above you, dragged a hand's breadth this way and a hand's breadth back, while inside they eat the mutton of the Mol. Whenever someone steps out for a moment, they check the knots, and wipe their hands on you.",
+          "Curious Gorge is tethered beside the horses. He got his confession out in the end, all of it, at the top of his voice, and the young riders have learned it by heart and recite it to the mares. Dorgono says nothing. They have put her own axe in front of her and are waiting, with interest, for the beast to win.",
+          "At dawn they strike camp, kick you loose from the ropes, and leave you in the flattened grass with four deep grooves around you. Mol Iloh is a ring of ash. Cirina's people walk east with what they can carry, and nobody on the Steppe asks them where they mean to go, for the weak do not go anywhere. They are simply not there the next time somebody rides by."
+        ],
+        "title": "Tent Stone of the Chaghan",
+        "reason": "Refused by the Dusk Mother, and tied to a yurt for ballast"
+      },
+      "ja": {
+        "background": [
+          "内なる獣を失くしたキュリアス・ゴージは、その理由に気づくまで、この草原でずいぶん時間をかけた。恋だったのだ。再会の市でドルゴノに打ち明けると誓い、怖じ気づき、勇気を取り戻すためエオルゼア一の平手打ちをあなたに頼んだ。ところが、彼女がもたらした報せは求愛どころではない。チャガン族が、戦士より羊の数が多いモル・イローへ向かっているという。",
+          "集落の南の草むらで、彼女と落ち合った。申し分のない待ち伏せになるはずだった。まさにそのとき、キュリアス・ゴージが胸の内を平原いっぱいに叫んだりしなければ。チャガン族は足を止め、振り返り、こちらをじっくりと眺めている。長のナヤガが進み出た。ドルゴノの中にあるのと同じ猛りで戦うが、この男は夜の女神ナーマの御名のもと、喜んで身を明け渡したのだ。まだ昇ってもいない月に両腕を差し伸べ、どうかお越しになって渇きを癒されよ、と祈っている。"
+        ],
+        "defeat": [
+          "憎しみがないことが、かえってこたえた。ナヤガは白目を剥き、湯船で歌う男のような笑みを浮かべて戦い、一撃ごとに声を上げて女神に捧げる。あなたの一撃は語るに値しないので、彼も語らなかった。倒れたあなたをようやく見て、それから空を見て、舌を鳴らす。「要らぬと仰せだ」と、男は騎手たちに告げた。「何かほかの使い道を探せ」",
+          "チャガン族は実際的な人々である。風が出てきたのに、天幕の重石がひとつ足りない。大天幕の綱があなたの両手両足に結わえられた。頭上で布がばたつく暗がりに一晩中横たわり、手のひらひとつぶん引きずられては、ひとつぶん戻される。中では彼らが、モル族の羊を食べていた。用足しに出てきた者は、そのたびに結び目を確かめ、ついでにあなたで手を拭いていった。",
+          "キュリアス・ゴージは馬の隣に繋がれている。告白なら、とうとうやり遂げた。最後まで、声を限りに。若い騎手たちはそれをすっかり覚えてしまい、牝馬に向かって諳んじて遊んでいる。ドルゴノは何も言わない。目の前には彼女自身の斧が置かれ、獣のほうが勝つのを、皆が興味深げに待っていた。",
+          "夜明けに天幕は畳まれ、あなたは綱から蹴り外された。平らに寝た草の上に、深い溝が四本、あなたを囲んで残っている。モル・イローは灰の輪になっていた。シリナたちは持てるだけのものを持って東へ歩いていく。どこへ行くのかと尋ねる者は、この草原にはいない。弱い者は、どこへも行かないのだ。次に誰かが馬で通りかかったとき、ただ、いなくなっているだけである。"
+        ],
+        "title": "天幕の重石",
+        "reason": "女神にすら要らぬと言われ、一晩中、天幕の綱に結ばれていた"
+      },
+      "de": {
+        "background": [
+          "Wissbegierige Klamm hat seine Urkraft verloren und den ganzen Aufenthalt in der Steppe gebraucht, um zu begreifen, warum. Er ist verliebt. In Reunion wollte er es Dorgono gestehen, verlor den Mut und bat dich um die härteste Ohrfeige Eorzeas, um ihn wiederzufinden. Dann brachte sie eine Nachricht, die jedes Werben erledigte: Die Chaghan ziehen gegen Mol Iloh, und dort gibt es mehr Schafe als Krieger.",
+          "Ihr habt sie im Gras südlich des Lagers getroffen, und es hätte ein prächtiger Hinterhalt werden können, hätte Wissbegierige Klamm nicht genau in diesem Moment seine Gefühle über die Ebene gebrüllt. Die Chaghan haben angehalten, kehrtgemacht und sehen euch nun in aller Ruhe an. Nayaga, ihr Anführer, tritt vor. In ihm wütet dieselbe Kraft wie in Dorgono, doch er hat sich ihr mit Freuden hingegeben, im Namen der Mondgöttin. Er hebt die Arme zu einem Mond, der noch gar nicht aufgegangen ist, und lädt sie ein, ihren Durst zu stillen."
+        ],
+        "defeat": [
+          "Es ist kein Hass in ihm, und gerade das ist schwer zu ertragen. Nayaga kämpft mit verdrehten Augen und einem Lächeln wie jemand, der in der Badewanne singt, und jeden Hieb widmet er laut der Göttin. Deine sind nicht der Rede wert, also redet er nicht davon. Als du am Boden liegst, sieht er dich endlich an, dann den Himmel, und schnalzt mit der Zunge. „Sie will das nicht“, sagt er zu seinen Reitern. „Findet eine andere Verwendung dafür.“",
+          "Die Chaghan sind praktische Leute. Wind ist aufgekommen, und ihnen fehlt ein Zeltstein. Die Seile der großen Jurte werden dir um Hand- und Fußgelenke geschlungen, und die ganze Nacht liegst du draußen im Dunkeln, während über dir der Filz knattert, und wirst eine Handbreit hin und eine Handbreit zurück geschleift. Drinnen essen sie das Hammelfleisch der Mol. Wer kurz hinausmuss, prüft im Vorbeigehen die Knoten und wischt sich an dir die Hände ab.",
+          "Wissbegierige Klamm ist bei den Pferden angepflockt. Sein Geständnis hat er am Ende herausgebracht, vollständig und aus voller Kehle. Die jungen Reiter können es inzwischen auswendig und sagen es den Stuten auf. Dorgono schweigt. Man hat ihr die eigene Axt hingelegt und wartet gespannt, ob die Bestie gewinnt.",
+          "Im Morgengrauen brechen sie das Lager ab, treten dich aus den Seilen und lassen dich im platten Gras zurück, mit vier tiefen Furchen um dich herum. Mol Iloh ist ein Ring aus Asche. Cirinas Leute ziehen mit dem, was sie tragen können, nach Osten. Niemand in der Steppe fragt sie, wohin. Die Schwachen gehen nirgendwohin. Sie sind beim nächsten Vorbeireiten einfach nicht mehr da."
+        ],
+        "title": "Ein Stein fürs Zelt",
+        "reason": "Selbst die Göttin wollte dich nicht, da hielt Nayaga mit dir sein Zelt"
+      },
+      "fr": {
+        "background": [
+          "Curious Gorge a perdu sa bête intérieure, et il lui a fallu tout ce séjour dans la steppe pour comprendre pourquoi. Il est amoureux. Il avait juré de le dire à Dorgono au Ralliement, s'est dégonflé et vous a réclamé la gifle la plus magistrale d'Éorzéa pour se redonner du cœur. Là-dessus, elle est arrivée avec une nouvelle qui reportait toute déclaration : les Chagan marchent sur Mol Iloh, où l'on compte plus de moutons que de guerriers.",
+          "Vous l'avez rejointe dans les herbes au sud du camp, et c'eût été une superbe embuscade si Curious Gorge n'avait choisi cet instant pour hurler ses sentiments à travers la plaine. Les Chagan se sont arrêtés, ont fait demi-tour et vous examinent à loisir. Nayaga, leur chef, s'avance. La fureur qui habite Dorgono l'habite aussi, mais lui s'y est livré avec joie, au nom de la déesse de la lune. Il lève les bras vers un astre qui n'est pas encore levé et l'invite à venir étancher sa soif."
+        ],
+        "defeat": [
+          "Il n'y a pas de haine en lui, et c'est le plus dur. Nayaga se bat les yeux révulsés, souriant comme un homme qui chante dans son bain, et il dédie tout haut chacun de ses coups à la déesse. Les vôtres ne méritent pas qu'on en parle ; il n'en parle pas. Quand vous êtes à terre, il vous regarde enfin, puis regarde le ciel, et claque la langue. « Elle n'en veut pas, annonce-t-il à ses cavaliers. Trouvez-lui un autre usage. »",
+          "Les Chagan sont des gens pratiques. Le vent s'est levé et il leur manque une pierre de tente. On noue les cordes de la grande yourte à vos poignets et à vos chevilles, et vous passez la nuit dehors, dans le noir, sous le feutre qui claque, à glisser d'une main par ici, d'une main par là. À l'intérieur, ils mangent le mouton des Mols. Chaque fois que l'un d'eux sort un instant, il vérifie les nœuds et s'essuie les doigts sur vous.",
+          "Curious Gorge est attaché avec les chevaux. Sa déclaration, il a fini par la faire, tout entière, à pleins poumons. Les jeunes cavaliers la savent par cœur et la récitent aux juments. Dorgono ne dit rien. On a posé sa propre hache devant elle, et l'on attend avec curiosité que la bête l'emporte.",
+          "À l'aube, ils lèvent le camp, vous dégagent des cordes à coups de pied et vous abandonnent dans l'herbe couchée, entre quatre sillons profonds. Mol Iloh n'est plus qu'un cercle de cendres. Les gens de Cirina partent vers l'est avec ce qu'ils peuvent porter. Personne, dans la steppe, ne leur demande où ils vont. Les faibles ne vont nulle part. Simplement, la prochaine fois qu'un cavalier passe, ils ne sont plus là."
+        ],
+        "title": "La pierre de tente",
+        "reason": "La déesse n'a pas voulu de vous, alors on vous a noué à la yourte"
+      },
+      "zh": {
+        "background": [
+          "居里斯·高吉弄丢了内心的野兽，在草原上折腾了这么久，才明白是为什么。他恋爱了。他发誓要在重逢集市向朵尔格诺表白，临到头又泄了气，只好求你赏他全艾欧泽亚最响的一记耳光，好把胆子找回来。偏偏她带来的消息让表白只能往后放：查甘部正朝模儿衣楼杀来，而那里的羊比战士还多。",
+          "你们在营地南边的草丛里跟她会合，原本可以打一场漂亮的伏击，可居里斯·高吉偏偏挑在这时候，冲着整片平原吼出了自己的心意。查甘部的人停下脚步，转过身来，不慌不忙地打量你们。首领纳牙阿走上前来。他身体里有着和朵尔格诺一样的狂怒，只不过他是心甘情愿，以月神的名义把自己交出去的。月亮还没升起，他已经向天空张开双臂，请她下来痛饮一番。"
+        ],
+        "defeat": [
+          "他心里没有恨，这反倒更叫人受不了。纳牙阿翻着白眼打仗，脸上挂着在澡盆里唱歌似的笑容，每打一下，都要高声献给女神。至于你打他的那几下，不值一提，所以他也没提。等你倒下了，他总算看了你一眼，又看了看天，咂了一下舌头。“她说不要。”他告诉手下的骑手，“给它另找个用处吧。”",
+          "查甘部的人讲究实际。起风了，帐篷还缺一块压脚的石头。大帐的绳子便系在了你的手腕和脚踝上。整整一夜，你躺在外头的黑暗里，毡布在头顶哗啦啦地响，把你往这边拖一掌，再往那边拖一掌，而他们在帐内吃着模儿部的羊肉。每逢有人出来方便，都会顺手查一查绳结，再在你身上擦擦手。",
+          "居里斯·高吉和马拴在一起。他那番表白到底还是说完了，一字不落，扯着嗓门喊的。年轻骑手们已经背得滚瓜烂熟，正念给母马听。朵尔格诺一句话也不说。他们把她自己的斧子摆在她面前，饶有兴致地等着看，野兽什么时候会赢。",
+          "天一亮，他们拔营启程，把你从绳套里踢了出来，丢在被压平的草地上，周围是四道深深的沟痕。模儿衣楼只剩下一圈灰烬。其日娜的族人带着拿得动的东西往东走去。草原上没有人问他们要去哪里，因为弱者哪里也不去。只不过下一次有人骑马路过时，他们就不在了。"
+        ],
+        "title": "压帐篷的石头",
+        "reason": "连月神都嫌弃你，查甘部便拿你压了一夜的帐篷绳"
+      }
+    }
+  },
+  {
+    "battles": [2147488669],
+    "note": "Dragon Sound (dragoon quest) - Faunehm, maddened by a thousand years of solitude, near Ceol Aen / Bardam's Mettle",
+    "text": {
+      "en": {
+        "background": [
+          "Faunehm left Dravania a thousand years ago, with Nidhogg's war cry in her ears, so that she would never have to answer it. Her mate Vedrfolnir stayed behind. She has been alone at the far end of the world ever since, and solitude has done to her what the cry could not. Now she burns caravans on the Steppe without knowing why, and her own son, Orn Khai, has flown all this way only to find that his mother looks through him.",
+          "There is not much time left to reach her. The Qestiri merchants, who do not speak but know how to count their losses, have hired a dragon hunter. He turned out to be Estinien, which is either the best thing that could have happened or the worst. He has agreed to hold his lance for as long as Orn Khai can keep roaring. Faunehm lands in front of the three of you, and the ground jumps."
+        ],
+        "defeat": [
+          "“WHERE IS HE?” It is the only thing she says. She says it when her tail sweeps your legs away, and she puts her head down and listens, and since you do not know where he is, she brings a claw down beside you, and on you, and asks again. Orn Khai roars until his voice cracks. It comes out as a squeak. She does not even turn her head. Estinien's lance goes in, and goes in again, and she pays him no more mind than the weather.",
+          "She rakes you in front of her like a kitten with a dead mouse, out of the stones and into the grass, nosing you over and waiting for you to say the right thing. WHERE. Over you go. IS. And back. HE. It goes on all afternoon. Toward evening she seems to take you for somebody. She lays her chin on the ground beside your face and tells you, quite gently, about the skies over Dravania, and then you are nobody again, and she roars, and the claw comes down.",
+          "When she has flown off to ask the mountains, the Qestiri come with a handcart. They walk around you without a word. One holds up three fingers for your boots, another shakes his head and shows two. Your armor has been dented by a dragon, and for that they raise the price. In the market at Reunion you are leaned against the post like any other bundle, with a slate round your neck and no name on it, since nobody can ask.",
+          "Estinien does what he was paid for, in the end, and throws the money in the river. Vedrfolnir arrives two days late, having heard a small voice crying from very far away. Orn Khai does not go home with him. He sits in the circle of stones at Ceol Aen, quite still, and has begun not to notice who is speaking to him."
+        ],
+        "title": "Where Is He?",
+        "reason": "Faunehm asked all afternoon, and you never knew the answer"
+      },
+      "ja": {
+        "background": [
+          "千年前、ファウネムはニーズヘッグの戦の咆哮を耳に残したまま、それに応えずに済むようドラヴァニアを去った。夫ヴェズルフェルニルを残して。以来、世界の果てにひとり。咆哮にもできなかったことを、孤独が成し遂げてしまった。いまや彼女は、理由も分からぬまま草原の隊商を焼いている。はるばる飛んできた息子オーン・カイを前にしても、母の目は、その向こう側を見ているだけだ。",
+          "残された時間は少ない。口はきかずとも損の勘定はできるケスティル族の商人たちが、竜狩りの達人を雇ったからだ。現れたのはエスティニアンだった。これ以上ない幸運か、その逆か。オーン・カイが吼え続けていられるあいだは、止めは刺さない。彼はそう約束してくれた。三人の前にファウネムが舞い降り、大地が跳ねる。"
+        ],
+        "defeat": [
+          "『あの方は、どこ』。彼女が口にするのは、それだけだった。尾であなたの足を払い、頭を低くして耳を澄ます。あなたは答えを知らない。すると爪が、あなたの脇に、次にあなたの上に下りてきて、また同じことを問う。オーン・カイは声が割れるまで吼えたが、出てきたのは甲高い軋みだった。母は振り向きもしない。エスティニアンの槍が刺さり、また刺さる。彼女にとっては、天気ほどの意味もなかった。",
+          "死んだ鼠を前にした仔猫のように、ファウネムはあなたを掻き寄せ、岩場から草地へ転がし、鼻先でひっくり返しては、正しい答えを待った。『あの方は』。表へ。『どこ』。裏へ。それが昼過ぎからずっと続いた。日が傾く頃、彼女はあなたを誰かと取り違えたらしい。顔の隣に顎を置き、ドラヴァニアの空の話を、とても優しい声で聞かせてくれた。やがてあなたはまた誰でもなくなり、咆哮とともに、爪が下りてきた。",
+          "山々に尋ねるために彼女が飛び去ると、ケスティル族が荷車を引いてやってきた。ひと言も発さず、あなたの周りを巡る。ひとりが靴を指して指を三本立て、もうひとりが首を振って二本にした。竜につけられた鎧のへこみには、かえって高い値がついた。再会の市では、ほかの荷と同じように柱へ立てかけられ、首に石板を下げられた。名前の欄は空白だ。誰も、尋ねることができないからである。",
+          "結局、エスティニアンは雇われた仕事を果たし、報酬を川へ捨てた。遠くで泣く小さな声を聞きつけたヴェズルフェルニルが着いたのは、二日遅れだった。オーン・カイは父とともに帰らなかった。キオルエンの石の輪の中で、じっと座っている。近頃は、話しかけられても、それが誰なのか気に留めなくなってきた。"
+        ],
+        "title": "あの方は、どこ",
+        "reason": "ファウネムに日暮れまで問い詰められ、最後まで答えられなかった"
+      },
+      "de": {
+        "background": [
+          "Vor tausend Jahren verließ Faunehm Dravania, Nidhoggs Kriegsruf noch im Ohr, um ihm niemals folgen zu müssen. Ihr Gefährte Vedrfölnir blieb zurück. Seither lebt sie allein am anderen Ende der Welt, und die Einsamkeit hat geschafft, was der Ruf nicht konnte. Nun verbrennt sie Karawanen in der Steppe und weiß nicht, warum. Ihr eigener Sohn, Orn Khai, ist den ganzen Weg hierhergeflogen und musste feststellen, dass seine Mutter durch ihn hindurchsieht.",
+          "Viel Zeit bleibt nicht, um zu ihr durchzudringen. Die Händler der Qestir, die nicht sprechen, aber ihre Verluste zählen können, haben einen Drachentöter angeheuert. Es ist Estinien, was entweder das Beste ist, was passieren konnte, oder das Schlimmste. Er hat versprochen, sich zurückzuhalten, solange Orn Khai noch brüllen kann. Faunehm landet vor euch dreien, und der Boden macht einen Satz."
+        ],
+        "defeat": [
+          "„WO IST ER?“ Etwas anderes sagt sie nicht. Sie sagt es, als ihr Schwanz dir die Beine wegschlägt, senkt den Kopf und lauscht. Du weißt nicht, wo er ist, also fährt eine Kralle neben dich nieder, dann auf dich, und sie fragt noch einmal. Orn Khai brüllt, bis ihm die Stimme bricht. Heraus kommt ein Quieken. Sie wendet nicht einmal den Kopf. Estiniens Lanze trifft und trifft wieder, und sie beachtet ihn nicht mehr als das Wetter.",
+          "Wie ein Kätzchen eine tote Maus harkt sie dich vor sich her, aus den Steinen hinaus ins Gras, dreht dich mit der Schnauze um und wartet darauf, dass du das Richtige sagst. WO. Auf den Bauch. IST. Auf den Rücken. ER. So geht das den ganzen Nachmittag. Gegen Abend scheint sie dich für jemanden zu halten. Sie legt das Kinn neben dein Gesicht und erzählt dir ganz sanft vom Himmel über Dravania. Dann bist du wieder niemand, sie brüllt, und die Kralle kommt herunter.",
+          "Als sie davongeflogen ist, um die Berge zu fragen, kommen die Qestir mit einem Handkarren. Wortlos gehen sie um dich herum. Einer hält für deine Stiefel drei Finger hoch, ein anderer schüttelt den Kopf und zeigt zwei. Die Dellen in deiner Rüstung stammen von einem Drachen, das treibt den Preis. Auf dem Markt von Reunion lehnst du am Pfosten wie jedes andere Bündel, eine Schiefertafel um den Hals. Ein Name steht nicht darauf, denn es kann ja keiner fragen.",
+          "Estinien tut am Ende, wofür man ihn bezahlt hat, und wirft das Geld in den Fluss. Vedrfölnir kommt zwei Tage zu spät. Er hatte von sehr weit her ein Stimmchen weinen hören. Orn Khai fliegt nicht mit ihm heim. Er sitzt im Steinkreis von Ceol Aen, ganz still, und merkt neuerdings nicht mehr, wer mit ihm spricht."
+        ],
+        "title": "„Wo ist er?“",
+        "reason": "Faunehm fragte dich bis zum Abend, und du wusstest es nicht"
+      },
+      "fr": {
+        "background": [
+          "Il y a mille ans, Faunehm a quitté la Dravanie, le cri de guerre de Nidhogg encore dans les oreilles, pour n'avoir jamais à y répondre. Son compagnon Vedrfolnir est resté. Elle vit seule depuis, à l'autre bout du monde, et la solitude a réussi là où le cri avait échoué. Elle incendie des caravanes dans la steppe sans savoir pourquoi, et son propre fils, Orn Khai, n'a volé jusqu'ici que pour découvrir que sa mère regarde à travers lui.",
+          "Il reste peu de temps pour l'atteindre. Les marchands qestir, qui ne parlent pas mais savent compter leurs pertes, ont engagé un chasseur de dragons. C'est Estinien, ce qui est soit la meilleure des nouvelles, soit la pire. Il a promis de retenir sa lance aussi longtemps qu'Orn Khai pourra rugir. Faunehm se pose devant vous trois, et le sol fait un bond."
+        ],
+        "defeat": [
+          "« OÙ EST-IL ? » Elle ne dit rien d'autre. Elle le dit quand sa queue vous fauche les jambes, puis elle baisse la tête et elle écoute. Vous ignorez où il est, alors une griffe s'abat près de vous, puis sur vous, et elle redemande. Orn Khai rugit jusqu'à s'en casser la voix. Il n'en sort plus qu'un couinement. Elle ne tourne même pas la tête. La lance d'Estinien frappe, frappe encore, et elle n'y prête pas plus attention qu'au temps qu'il fait.",
+          "Elle vous ratisse devant elle comme un chaton sa souris morte, hors des pierres, jusque dans l'herbe, vous retourne du museau et attend que vous disiez ce qu'il faut. OÙ. Sur le ventre. EST. Sur le dos. IL. Cela dure tout l'après-midi. Vers le soir, elle semble vous prendre pour quelqu'un. Elle pose le menton à côté de votre visage et vous parle, avec une grande douceur, du ciel de Dravanie. Puis vous n'êtes de nouveau plus personne, elle rugit, et la griffe retombe.",
+          "Quand elle s'est envolée pour interroger les montagnes, les Qestir arrivent avec une charrette à bras. Ils font le tour de votre corps sans un mot. L'un lève trois doigts pour vos bottes, un autre secoue la tête et en montre deux. Votre armure a été cabossée par un dragon, ce qui fait monter le prix. Au marché du Ralliement, on vous adosse au poteau comme n'importe quel ballot, une ardoise au cou. Il n'y a pas de nom dessus, puisque personne ne peut le demander.",
+          "Estinien finit par faire ce pour quoi on l'a payé et jette l'argent dans la rivière. Vedrfolnir arrive avec deux jours de retard : il avait entendu, de très loin, pleurer une petite voix. Orn Khai ne rentre pas avec lui. Il reste assis dans le cercle de pierres de Ceol Aen, immobile, et depuis quelque temps, il ne remarque plus qui lui parle."
+        ],
+        "title": "« Où est-il ? »",
+        "reason": "Faunehm vous a tout l'après-midi posé la même question, en vain"
+      },
+      "zh": {
+        "background": [
+          "一千年前，法乌涅姆离开了龙堡，耳边还回荡着尼德霍格的战吼。她远走他乡，为的是永远不必回应那一声呼唤。丈夫维德佛尔尼尔留在了原地。从那以后，她便独自待在世界的尽头，战吼没能做到的事，孤独替它做到了。如今她在草原上焚烧商队，自己也说不清为什么。儿子奥恩·凯千里迢迢飞来，却发现母亲的目光径直穿过了他，落在别处。",
+          "时间已经不多了。凯苏提尔部的商人们虽不开口说话，亏了多少却算得清楚，他们雇来了一位屠龙专家。来的是埃斯蒂尼安，这要么是天大的好事，要么是天大的坏事。他答应，只要奥恩·凯还吼得出声，他就不下死手。法乌涅姆落在你们三个面前，大地猛地一跳。"
+        ],
+        "defeat": [
+          "“他在哪里？”她只会说这一句。她用尾巴扫倒你时说了一遍，然后低下头来侧耳倾听。你不知道他在哪里，于是利爪落在你身旁，又落在你身上，她再问一遍。奥恩·凯吼得嗓子都劈了，最后只剩下吱的一声。她连头都没有回。埃斯蒂尼安的长枪刺中她，又刺中她，她理会他的程度，跟理会天气差不多。",
+          "她像小猫拨弄死老鼠那样，把你从石堆里一路扒拉到草地上，用鼻尖把你翻过来，等着你说出那句对的话。他。翻过去。在。翻回来。哪里。就这样问了整整一个下午。傍晚时分，她似乎把你认成了什么人，把下巴搁在你脸旁边，用极温柔的声音跟你讲起龙堡的天空。随后你又谁也不是了，她一声怒吼，利爪再次落下。",
+          "等她飞去向群山打听，凯苏提尔部的人推着小车来了。他们一言不发，绕着你走了一圈。有人指着你的靴子竖起三根手指，另一个摇摇头，比了个二。你的铠甲被龙打出了坑，他们倒为这个抬了价。到了重逢集市，你跟别的货包一样靠在柱子上，脖子上挂着一块石板，上头没写名字，因为没有人能开口问。",
+          "埃斯蒂尼安最终还是办完了雇主交代的事，然后把酬金丢进了河里。维德佛尔尼尔迟到了两天，他是听见很远很远的地方有个小小的声音在哭，才赶来的。奥恩·凯没有跟他回家。他坐在乔尔艾恩石环里，一动不动，最近已经开始分不清，是谁在跟他说话了。"
+        ],
+        "title": "他在哪里？",
+        "reason": "法乌涅姆追问了你一下午，你到最后也答不上来"
+      }
+    }
+  }
+]

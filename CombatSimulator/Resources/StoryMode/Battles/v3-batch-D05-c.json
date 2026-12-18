@@ -1,0 +1,546 @@
+[
+  {
+    "battles": [
+      2147549248
+    ],
+    "note": "Famous leader of the Alliance; the Ghimlyt Dark, the front at the border of Garlemald; Mark III-B magitek colossus and its Garlean pilot",
+    "text": {
+      "en": {
+        "title": "Dragged Along the Front",
+        "reason": "The colossus pilot tied you to its leg and dragged you along the front line",
+        "background": [
+          "You are the Warrior of Light. The soldiers of the Eorzean Alliance follow you into battle. At the Ghimlyt Dark, the border land of the Garlean Empire, the Alliance is attacking the imperial lines. You lead the charge through the first trenches. A Mark III-B magitek colossus blocks the way. It is a walking war machine with a Garlean pilot inside. If you lose, the soldiers behind you will be cut down."
+        ],
+        "defeat": [
+          "The colossus fires rockets into the trench. The blast throws you against the wall of earth. Its huge metal leg kicks you. You fall in the mud of the trench and cannot get up. The soldiers behind you shout your name.",
+          "The pilot opens the hatch and looks down. “Their great hero,” he says. “Let them see her.” He climbs down with a chain. He ties one end around your ankles and the other end to the leg of the colossus. Then he climbs back in.",
+          "The colossus walks along the front line. The chain pulls you behind it, through the mud, over stones and broken weapons. The pilot walks slowly, so the Alliance soldiers in the trenches can see you. Over the loudspeaker he calls, “Here is your Warrior of Light!” When the colossus turns, you swing on the chain and hit the barbed wire. He walks the whole line, from one end to the other. The soldiers in the trenches stop firing and stare. Then the colossus turns back toward the imperial camp, still pulling you behind it."
+        ]
+      },
+      "ja": {
+        "title": "前線を引きずられて",
+        "reason": "コロッサスの操縦士はあなたを脚に鎖でつなぎ、前線に沿って引きずり回した",
+        "background": [
+          "あなたは光の戦士だ。エオルゼア同盟軍の兵士たちは、あなたについて戦場へ向かう。ガレマール帝国との境にあるギムリトダークで、同盟軍は帝国の陣地を攻めている。あなたは先頭に立って、最初の塹壕を突破した。そこへ魔導コロッサスIIIB型が立ちふさがる。中にガレアン人の操縦士が乗った、歩く兵器だ。負ければ、後ろの兵士たちが斬られる。"
+        ],
+        "defeat": [
+          "コロッサスが塹壕にロケットを撃ち込んだ。爆風があなたを土の壁に叩きつける。巨大な金属の脚があなたを蹴った。あなたは塹壕の泥に倒れ、起き上がれない。後ろの兵士たちがあなたの名前を叫ぶ。",
+          "操縦士がハッチを開けて見下ろした。「やつらの偉大な英雄か。見せてやろう」。操縦士は鎖を持って降りてきた。鎖の一方をあなたの足首に巻き、もう一方をコロッサスの脚につなぐ。それから中へ戻った。",
+          "コロッサスは前線に沿って歩き出した。鎖があなたを後ろへ引っぱる。泥の上を、石や壊れた武器の上を。塹壕の同盟軍の兵士たちに見えるように、操縦士はゆっくり歩かせた。拡声器で叫ぶ。「お前たちの光の戦士だ！」。コロッサスが向きを変えると、あなたは鎖ごと振られ、有刺鉄線にぶつかった。操縦士は前線の端から端まで、全部歩かせた。塹壕の兵士たちは撃つのをやめ、ただ見ている。それからコロッサスはあなたを引きずったまま、帝国の陣営へ戻っていった。"
+        ]
+      },
+      "de": {
+        "title": "Durch die Front geschleift",
+        "reason": "Der Stahlriese schleifte dich die Front entlang",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Die Soldaten der Eorzäischen Allianz folgen dir in die Schlacht. In der Ghimlyt-Finsternis, dem Grenzland des Garleischen Kaiserreichs, greift die Allianz die kaiserlichen Linien an. Du führst den Angriff durch die ersten Gräben. Ein Magitek-Stahlriese versperrt den Weg. Er ist eine gehende Kriegsmaschine mit einem garleischen Piloten darin. Verlierst du, werden die Soldaten hinter dir niedergemacht."
+        ],
+        "defeat": [
+          "Der Stahlriese feuert Raketen in den Graben. Die Explosion wirft dich gegen die Erdwand. Sein riesiges Metallbein tritt dich. Du fällst in den Schlamm des Grabens und kommst nicht mehr hoch. Die Soldaten hinter dir rufen deinen Namen.",
+          "Der Pilot öffnet die Luke und sieht herunter. „Ihre große Heldin“, sagt er. „Sie sollen sie sehen.“ Er steigt mit einer Kette herunter. Ein Ende bindet er um deine Knöchel, das andere an das Bein des Stahlriesen. Dann steigt er wieder ein.",
+          "Der Stahlriese geht die Front entlang. Die Kette zieht dich hinter ihm her, durch den Schlamm, über Steine und zerbrochene Waffen. Der Pilot geht langsam, damit die Soldaten der Allianz in den Gräben dich sehen. Durch den Lautsprecher ruft er: „Hier ist eure Kriegerin des Lichts!“ Als der Stahlriese sich dreht, schwingst du an der Kette und prallst gegen den Stacheldraht. Er geht die ganze Linie ab, von einem Ende zum anderen. Die Soldaten in den Gräben hören auf zu schießen und starren. Dann kehrt der Stahlriese zum kaiserlichen Lager zurück und zieht dich weiter hinter sich her."
+        ]
+      },
+      "fr": {
+        "title": "Traînée le long du front",
+        "reason": "Le colosse vous a traînée le long du front",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Les soldats de l'Alliance éorzéenne vous suivent au combat. Aux Ténèbres de Ghimlyt, la frontière de l'Empire garlemaldais, l'Alliance attaque les lignes impériales. Vous menez la charge à travers les premières tranchées. Un colosse magitek IIIB barre le chemin. C'est une machine de guerre qui marche, avec un pilote garlemaldais à l'intérieur. Si vous perdez, les soldats derrière vous seront massacrés."
+        ],
+        "defeat": [
+          "Le colosse tire des roquettes dans la tranchée. L'explosion vous projette contre le mur de terre. Son énorme jambe de métal vous frappe. Vous tombez dans la boue de la tranchée et vous ne pouvez plus vous relever. Les soldats derrière vous crient votre nom.",
+          "Le pilote ouvre la trappe et regarde en bas. « Leur grande héroïne, dit-il. Qu'ils la voient. » Il descend avec une chaîne. Il attache un bout autour de vos chevilles et l'autre à la jambe du colosse. Puis il remonte.",
+          "Le colosse marche le long du front. La chaîne vous tire derrière lui, dans la boue, sur les pierres et les armes cassées. Le pilote avance lentement, pour que les soldats de l'Alliance vous voient depuis les tranchées. Par le haut-parleur, il crie : « Voici votre Guerrière de la Lumière ! » Quand le colosse tourne, vous balancez au bout de la chaîne et vous heurtez les barbelés. Il parcourt toute la ligne, d'un bout à l'autre. Les soldats dans les tranchées arrêtent de tirer et regardent. Puis le colosse repart vers le camp impérial, en vous traînant toujours derrière lui."
+        ]
+      },
+      "zh": {
+        "title": "拖过前线",
+        "reason": "巨兵的驾驶员用铁链把你拴在机器腿上，沿着前线拖了一遍",
+        "background": [
+          "你是光之战士，艾欧泽亚同盟军的士兵们跟着你上战场。在加雷马帝国边境的基姆利特暗区，同盟军正在进攻帝国的阵地。你带头冲过了第一道战壕。一台魔导巨兵三型B式挡住了去路。它是一台会走路的战争机器，里面坐着一个加雷马驾驶员。你要是输了，你身后的士兵们都会被杀。"
+        ],
+        "defeat": [
+          "巨兵朝战壕里发射火箭，爆炸把你撞到土墙上。它巨大的金属腿踢中了你。你倒在战壕的泥里，爬不起来。你身后的士兵们喊着你的名字。",
+          "驾驶员打开舱门往下看。“他们的大英雄，”他说，“让他们好好看看。”他拿着一条铁链爬下来，一头绑住你的脚踝，另一头拴在巨兵的腿上。然后他爬回了驾驶舱。",
+          "巨兵沿着前线走了起来。铁链拖着你跟在后面，拖过泥地，拖过石头和断掉的兵器。驾驶员让它走得很慢，好让战壕里的同盟军士兵都看见你。他用扩音器喊：“这就是你们的光之战士！”巨兵一转身，你就被铁链甩出去，撞在铁丝网上。他从前线的这一头走到那一头，一段也没落下。战壕里的士兵们停下了射击，呆呆地看着。然后巨兵拖着你，往帝国的营地走了回去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614784
+    ],
+    "note": "Famous leader of the Alliance; the Ghimlyt Dark, deeper behind the imperial lines; Prometheus, a great magitek fire engine, and its Garlean crew",
+    "text": {
+      "en": {
+        "title": "The White Flag",
+        "reason": "The crew tied you to the front of Prometheus with a white flag in your hand",
+        "background": [
+          "You are the Warrior of Light. You beat the colossus, and the Alliance soldiers cheered. Now you lead them deeper behind the imperial lines of the Ghimlyt Dark. In a wide tunnel waits Prometheus. It is a huge Garlean war engine that rolls on tracks and burns everything in front of it with fire. Its crew sits high up inside. If you lose, it will roll on into the Alliance camp."
+        ],
+        "defeat": [
+          "Prometheus sends a wall of fire down the tunnel. You throw yourself to the ground, and the heat burns your back. Its tracks roll toward you. You get up too late, and its metal front hits you. You fall on the rails and cannot get up.",
+          "The crew climbs down. The officer looks at you and smiles. “The Alliance will not fire at their hero,” he says. “And they will think she is giving up.” The soldiers tie you upright to the front of Prometheus with ropes, with your arms raised. They tie a white cloth to your hand.",
+          "Prometheus rolls out of the tunnel toward the Alliance camp. You hang on the front, with the white flag above your head. The Alliance soldiers see you. Some of them lower their weapons. “She is surrendering!” one of them shouts. You try to shake your head, but the rope around your neck holds it still. The crew plays a trumpet call over the loudspeaker, the call for surrender. Prometheus keeps rolling forward, and the Alliance soldiers step back from it, one line after another."
+        ]
+      },
+      "ja": {
+        "title": "白旗",
+        "reason": "乗組員はあなたの手に白旗を持たせ、プロメテウスの前面に縛りつけた",
+        "background": [
+          "あなたは光の戦士だ。コロッサスを倒すと、同盟軍の兵士たちは歓声を上げた。今度は兵士たちを率いて、ギムリトダークの帝国陣地の奥へ進む。広いトンネルで、プロメテウスが待っていた。キャタピラで走り、前にあるものをすべて火で焼く、巨大なガレマールの兵器だ。高いところに乗組員が乗っている。負ければ、この兵器は同盟軍の陣営まで進んでいく。"
+        ],
+        "defeat": [
+          "プロメテウスがトンネルに火の壁を放った。あなたは地面に伏せたが、熱が背中を焼く。キャタピラが近づいてくる。起き上がるのが遅れ、金属の前面にぶつかった。あなたは線路の上に倒れ、起き上がれない。",
+          "乗組員たちが降りてきた。士官があなたを見て笑う。「同盟軍は自分たちの英雄を撃たない。それに、英雄が降参したと思うだろう」。兵士たちはあなたを両腕を上げた形で、プロメテウスの前面に縄でまっすぐ縛りつけた。そしてあなたの手に白い布を結びつけた。",
+          "プロメテウスはトンネルを出て、同盟軍の陣営へ進んでいく。あなたは頭の上に白旗をかかげて、前面にぶら下がっている。同盟軍の兵士たちがあなたを見た。何人かが武器を下ろす。「降参している！」と一人が叫んだ。あなたは首を振ろうとしたが、首に回された縄が頭を動かさない。乗組員が拡声器で降伏のラッパを鳴らした。プロメテウスは進み続け、同盟軍の兵士たちは一列、また一列と後ろへ下がっていった。"
+        ]
+      },
+      "de": {
+        "title": "Die weiße Fahne",
+        "reason": "Du wurdest mit weißer Fahne vorn angebunden",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Stahlriesen besiegt, und die Soldaten der Allianz haben gejubelt. Jetzt führst du sie tiefer hinter die kaiserlichen Linien der Ghimlyt-Finsternis. In einem breiten Tunnel wartet Prometheus. Er ist eine riesige garleische Kriegsmaschine, die auf Ketten rollt und alles vor sich mit Feuer verbrennt. Die Besatzung sitzt hoch oben darin. Verlierst du, rollt er weiter bis ins Lager der Allianz."
+        ],
+        "defeat": [
+          "Prometheus schickt eine Feuerwand durch den Tunnel. Du wirfst dich zu Boden, und die Hitze verbrennt deinen Rücken. Seine Ketten rollen auf dich zu. Du stehst zu spät auf, und seine Metallfront trifft dich. Du fällst auf die Schienen und kommst nicht mehr hoch.",
+          "Die Besatzung steigt herunter. Der Offizier sieht dich an und lächelt. „Die Allianz schießt nicht auf ihre Heldin“, sagt er. „Und sie werden glauben, dass sie aufgibt.“ Die Soldaten binden dich aufrecht vorn an den Prometheus, mit erhobenen Armen. Sie binden ein weißes Tuch an deine Hand.",
+          "Prometheus rollt aus dem Tunnel auf das Lager der Allianz zu. Du hängst vorn daran, die weiße Fahne über dem Kopf. Die Soldaten der Allianz sehen dich. Einige senken die Waffen. „Sie ergibt sich!“, ruft einer. Du willst den Kopf schütteln, aber das Seil um deinen Hals hält ihn fest. Die Besatzung spielt über den Lautsprecher das Trompetensignal zur Kapitulation. Prometheus rollt weiter vorwärts, und die Soldaten der Allianz weichen zurück, eine Reihe nach der anderen."
+        ]
+      },
+      "fr": {
+        "title": "Le drapeau blanc",
+        "reason": "Attachée à l'avant avec un drapeau blanc",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu le colosse, et les soldats de l'Alliance ont crié de joie. Maintenant, vous les menez plus loin derrière les lignes impériales des Ténèbres de Ghimlyt. Dans un large tunnel attend Prometheus. C'est un énorme engin de guerre garlemaldais qui roule sur des chenilles et brûle tout devant lui. Son équipage est assis tout en haut. Si vous perdez, il roulera jusqu'au camp de l'Alliance."
+        ],
+        "defeat": [
+          "Prometheus envoie un mur de feu dans le tunnel. Vous vous jetez à terre, et la chaleur vous brûle le dos. Ses chenilles roulent vers vous. Vous vous relevez trop tard, et son avant de métal vous frappe. Vous tombez sur les rails et vous ne pouvez plus vous relever.",
+          "L'équipage descend. L'officier vous regarde et sourit. « L'Alliance ne tirera pas sur son héroïne, dit-il. Et ils croiront qu'elle se rend. » Les soldats vous attachent debout à l'avant de Prometheus avec des cordes, les bras levés. Ils attachent un tissu blanc à votre main.",
+          "Prometheus sort du tunnel et roule vers le camp de l'Alliance. Vous êtes attachée à l'avant, le drapeau blanc au-dessus de la tête. Les soldats de l'Alliance vous voient. Certains baissent leurs armes. « Elle se rend ! » crie l'un d'eux. Vous essayez de secouer la tête, mais la corde autour de votre cou la tient immobile. L'équipage joue au haut-parleur la sonnerie de trompette de la reddition. Prometheus continue d'avancer, et les soldats de l'Alliance reculent devant lui, une ligne après l'autre."
+        ]
+      },
+      "zh": {
+        "title": "白旗",
+        "reason": "乘员把你绑在普罗米修斯的车头，在你手里系上一面白旗",
+        "background": [
+          "你是光之战士。你打倒了巨兵，同盟军的士兵们欢呼起来。现在你带着他们深入基姆利特暗区的帝国阵地。在一条宽阔的隧道里，普罗米修斯在等着。它是一台巨大的加雷马战争机器，靠履带行进，会用火烧光前面的一切。乘员们坐在高高的驾驶室里。你要是输了，它会一直开进同盟军的营地。"
+        ],
+        "defeat": [
+          "普罗米修斯朝隧道里喷出一道火墙。你扑倒在地，热浪烫伤了你的背。它的履带朝你轧过来。你站起来晚了，被它的金属车头撞倒。你倒在铁轨上，爬不起来。",
+          "乘员们爬了下来。军官看着你笑了。“同盟军不会朝自己的英雄开枪。”他说，“而且他们会以为她投降了。”士兵们用绳子把你直直地绑在普罗米修斯的车头上，让你举着双手。他们在你手上系了一块白布。",
+          "普罗米修斯开出隧道，朝同盟军的营地驶去。你被绑在车头，白旗举在头顶上。同盟军的士兵们看到了你，有几个人放下了武器。“她投降了！”有人喊道。你想摇头，可是脖子上的绳子把你的头固定住了。乘员们用扩音器吹响了投降的号声。普罗米修斯继续往前开，同盟军的士兵们一排接一排地往后退。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483712
+    ],
+    "note": "Famous leader of the Alliance; the Ghimlyt Dark, the imperial command post; Annia and Julia quo Soranus, twin sister commanders",
+    "text": {
+      "en": {
+        "title": "Between the Twins",
+        "reason": "The twins pulled you by the arms between them",
+        "background": [
+          "You are the Warrior of Light. You stopped Prometheus and led the Alliance to the imperial command post of the Ghimlyt Dark. Here wait the two Garlean commanders of the front, Annia and Julia quo Soranus. They are twin sisters. They fight together perfectly, but each of them wants to be better than the other. If you lose, the Alliance attack will fail."
+        ],
+        "defeat": [
+          "Annia and Julia attack from two sides at once. When you turn to one, the other strikes your back. Julia's magic throws you into the air, and Annia's sword hits you as you fall. You land in the dust and cannot get up.",
+          "Annia steps on your hand. “Mine,” she says. “I struck last.” Julia pushes her away. “My magic brought her down. She is mine.” Annia takes your left arm, and Julia takes your right arm. Each pulls you toward herself. You are stretched between them, your feet dragging in the dust.",
+          "The sisters pull and argue. “Let go!” “You let go!” Annia pulls you three steps to her side. Julia pulls you back four steps. Their soldiers stand around and watch. Neither sister lets go. Your shoulders hurt, and your armor creaks. At last their officer suggests that they share you. They do not like it. Annia keeps you in the morning, and Julia keeps you in the evening. Each takes you by one arm, and together they drag you into the command tent, still arguing about who goes first."
+        ]
+      },
+      "ja": {
+        "title": "双子の間で",
+        "reason": "双子の指揮官は互いにあなたを欲しがり、両腕を引っぱり合った",
+        "background": [
+          "あなたは光の戦士だ。プロメテウスを止め、同盟軍をギムリトダークの帝国軍司令部まで導いた。ここに前線のガレマールの指揮官が二人待っている。アンニア・クォ・ソラノスとユリア・クォ・ソラノス、双子の姉妹だ。二人は息の合った戦い方をするが、それぞれ相手より上だと思われたがっている。負ければ、同盟軍の攻撃は失敗する。"
+        ],
+        "defeat": [
+          "アンニアとユリアが両側から同時に攻めてくる。片方に向くと、もう片方が背中を打つ。ユリアの魔法があなたを宙に飛ばし、落ちてくるところをアンニアの剣が打った。あなたは土ぼこりの中に倒れ、起き上がれない。",
+          "アンニアがあなたの手を踏んだ。「わたしのものよ。最後に斬ったのはわたし」。ユリアがアンニアを押しのける。「わたしの魔法で倒したの。わたしのものよ」。アンニアがあなたの左腕を、ユリアが右腕をつかむ。二人はそれぞれ自分の方へ引っぱった。あなたは二人の間で引き伸ばされ、足が土の上を引きずられる。",
+          "姉妹は引っぱりながら言い争う。「放しなさい！」「そっちが放して！」。アンニアがあなたを自分の方へ三歩引く。ユリアが四歩引き戻す。兵士たちが周りに立って見ている。どちらも手を放さない。肩が痛み、鎧がきしむ。とうとう士官が、二人で分けてはどうかと言った。二人とも気に入らない。朝はアンニア、夜はユリアのものになった。二人はそれぞれ片腕を持ち、どちらが先かまだ言い争いながら、あなたを司令部の天幕へ引きずっていった。"
+        ]
+      },
+      "de": {
+        "title": "Zwischen den Zwillingen",
+        "reason": "Die Zwillinge zerrten an deinen Armen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast Prometheus gestoppt und die Allianz bis zum kaiserlichen Gefechtsstand der Ghimlyt-Finsternis geführt. Hier warten die beiden garleischen Kommandantinnen der Front, Annia und Julia quo Soranus. Sie sind Zwillingsschwestern. Sie kämpfen perfekt zusammen, aber jede will besser sein als die andere. Verlierst du, scheitert der Angriff der Allianz."
+        ],
+        "defeat": [
+          "Annia und Julia greifen gleichzeitig von zwei Seiten an. Wendest du dich der einen zu, trifft die andere deinen Rücken. Julias Magie wirft dich in die Luft, und Annias Schwert trifft dich im Fallen. Du landest im Staub und kommst nicht mehr hoch.",
+          "Annia tritt auf deine Hand. „Meine“, sagt sie. „Ich habe zuletzt getroffen.“ Julia schiebt sie weg. „Meine Magie hat sie zu Fall gebracht. Sie gehört mir.“ Annia packt deinen linken Arm, Julia deinen rechten. Jede zieht dich zu sich. Du hängst gespannt zwischen ihnen, deine Füße schleifen durch den Staub.",
+          "Die Schwestern ziehen und streiten. „Lass los!“ „Lass du los!“ Annia zieht dich drei Schritte zu sich. Julia zieht dich vier Schritte zurück. Ihre Soldaten stehen herum und sehen zu. Keine lässt los. Deine Schultern schmerzen, und deine Rüstung knarrt. Schließlich schlägt ihr Offizier vor, dass sie dich teilen. Das gefällt ihnen nicht. Morgens gehörst du Annia, abends Julia. Jede nimmt einen Arm, und zusammen schleifen sie dich ins Kommandozelt, immer noch im Streit darüber, wer zuerst dran ist."
+        ]
+      },
+      "fr": {
+        "title": "Entre les jumelles",
+        "reason": "Les jumelles vous ont tirée chacune par un bras pour vous avoir",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez arrêté Prometheus et mené l'Alliance jusqu'au poste de commandement impérial des Ténèbres de Ghimlyt. Ici attendent les deux commandantes garlemaldaises du front, Annia et Julia quo Soranus. Ce sont des sœurs jumelles. Elles se battent ensemble parfaitement, mais chacune veut être meilleure que l'autre. Si vous perdez, l'attaque de l'Alliance échouera."
+        ],
+        "defeat": [
+          "Annia et Julia attaquent des deux côtés à la fois. Quand vous vous tournez vers l'une, l'autre vous frappe dans le dos. La magie de Julia vous lance en l'air, et l'épée d'Annia vous frappe pendant votre chute. Vous tombez dans la poussière et vous ne pouvez plus vous relever.",
+          "Annia marche sur votre main. « À moi, dit-elle. C'est moi qui ai frappé la dernière. » Julia la repousse. « C'est ma magie qui l'a abattue. Elle est à moi. » Annia prend votre bras gauche, Julia votre bras droit. Chacune vous tire vers elle. Vous êtes étirée entre elles, les pieds traînant dans la poussière.",
+          "Les sœurs tirent et se disputent. « Lâche-la ! — Lâche-la, toi ! » Annia vous tire de trois pas vers elle. Julia vous ramène de quatre pas. Leurs soldats regardent autour. Aucune ne lâche. Vos épaules vous font mal, et votre armure grince. Enfin, leur officier propose qu'elles vous partagent. Cela ne leur plaît pas. Le matin, vous serez à Annia, et le soir à Julia. Chacune vous prend par un bras, et ensemble elles vous traînent dans la tente de commandement, en se disputant toujours pour savoir qui commence."
+        ]
+      },
+      "zh": {
+        "title": "双胞胎之间",
+        "reason": "两个双胞胎指挥官都想要你，一人抓一只胳膊来回拉扯",
+        "background": [
+          "你是光之战士。你截停了普罗米修斯，把同盟军带到了基姆利特暗区的帝国指挥所。这里等着前线的两位加雷马指挥官，安妮亚·库奥·索拉努斯和茱莉亚·库奥·索拉努斯。她们是一对双胞胎姐妹，打起仗来配合得天衣无缝，可是每个人都想比对方强。你要是输了，同盟军的进攻就会失败。"
+        ],
+        "defeat": [
+          "安妮亚和茱莉亚同时从两边进攻。你转向一个，另一个就打你的背。茱莉亚的魔法把你抛到空中，你落下来的时候，安妮亚的剑砍中了你。你摔在尘土里，爬不起来。",
+          "安妮亚踩住你的手。“她是我的，”她说，“最后一下是我打的。”茱莉亚把她推开。“是我的魔法把她打倒的，她是我的。”安妮亚抓住你的左胳膊，茱莉亚抓住你的右胳膊，两人都往自己那边拉。你被她们拉在中间，两只脚在土里拖着。",
+          "姐妹俩一边拉一边吵。“放手！”“你放手！”安妮亚把你往她那边拉了三步，茱莉亚又把你拉回去四步。她们的士兵站在周围看着。谁也不肯松手。你的肩膀疼得厉害，铠甲咯吱作响。最后她们的副官提议两人分着用。她们都不满意，但还是定了：早上你归安妮亚，晚上你归茱莉亚。两人各抓着你一只胳膊，把你拖进了指挥帐篷，嘴里还在吵谁先来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549256
+    ],
+    "note": "Warrior of Light newly arrived in the First; Holminster Switch, village in Lakeland overrun by sin eaters; forgiven dissonance",
+    "text": {
+      "en": {
+        "title": "Counted With the Dead",
+        "reason": "A sin eater counted you among the dead",
+        "background": [
+          "You are the Warrior of Light. You have just come to the First, another world where creatures of white light called sin eaters hunt people. Holminster is a village in Lakeland. The sin eaters attacked it last night. You run there with the people of the Crystarium to save who is left. In the village square, a sin eater called the forgiven dissonance floats above the bodies of villagers. If you lose, no one in the village will be saved."
+        ],
+        "defeat": [
+          "The forgiven dissonance sings a high, ugly note. The sound hurts your ears, and you cannot think. Its white light falls on you from above. You fall to your knees, then onto your face in the square. You cannot get up.",
+          "The forgiven dissonance looks at the square. The dead villagers lie there in a row, one beside the other, with their hands on their chests. It lifts you with its long white arms and lays you at the end of the row. It puts your hands on your chest, the same as theirs.",
+          "The forgiven dissonance floats along the row and counts. It touches each villager on the forehead with one finger. “Fourteen. Fifteen. Sixteen.” It touches your forehead. “Seventeen.” You move your hand, and it puts your hand back on your chest. It counts the row again from the start. It counts you again. “Seventeen. All forgiven.” Then it sings over the whole row. The light grows stronger. It floats away to look for more people, and you stay in the row with the dead."
+        ]
+      },
+      "ja": {
+        "title": "死者と一緒に数えられて",
+        "reason": "罪喰いはあなたを死んだ村人の列に寝かせ、死者の一人として数えた",
+        "background": [
+          "あなたは光の戦士だ。罪喰いという白い光の魔物が人を狩る別の世界、第一世界に来たばかりだ。ホルミンスターはレイクランドの村で、昨夜罪喰いに襲われた。あなたはクリスタリウムの人々と一緒に、生き残った人を助けに走った。村の広場で、フォーギヴン・ディソナンスという罪喰いが、村人たちの亡骸の上に浮かんでいる。負ければ、村の誰も助からない。"
+        ],
+        "defeat": [
+          "フォーギヴン・ディソナンスが高く耳ざわりな声で歌う。その音で耳が痛み、何も考えられない。上から白い光が降ってくる。あなたは膝をつき、それから広場にうつぶせに倒れた。起き上がれない。",
+          "フォーギヴン・ディソナンスは広場を見た。死んだ村人たちが、胸の上で手を組んで、一列に並んで寝かされている。罪喰いは長い白い腕であなたを持ち上げ、列の一番端に寝かせた。そして、ほかの村人と同じように、あなたの手を胸の上で組ませた。",
+          "フォーギヴン・ディソナンスは列に沿って浮かびながら数を数えた。村人の額に一人ずつ指で触れていく。「十四。十五。十六」。あなたの額に触れる。「十七」。あなたが手を動かすと、罪喰いはその手を胸の上に戻した。最初からもう一度列を数え、またあなたを数える。「十七。全員、赦された」。それから列全体の上で歌った。光が強くなる。罪喰いはもっと人を探しに飛んでいき、あなたは死者の列に残された。"
+        ]
+      },
+      "de": {
+        "title": "Mit den Toten gezählt",
+        "reason": "Ein Sündenfresser zählte dich zu den Toten",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist gerade in die Erste Welt gekommen, eine andere Welt, in der Wesen aus weißem Licht, die Sündenfresser, Menschen jagen. Holminster ist ein Dorf in Seenland. Letzte Nacht haben die Sündenfresser es angegriffen. Du läufst mit den Leuten vom Crystarium hin, um zu retten, wer noch übrig ist. Auf dem Dorfplatz schwebt ein Sündenfresser, der geläuterte Widerspruch, über den toten Dorfleuten. Verlierst du, wird im Dorf niemand gerettet."
+        ],
+        "defeat": [
+          "Der geläuterte Widerspruch singt einen hohen, hässlichen Ton. Der Klang schmerzt in deinen Ohren, und du kannst nicht denken. Sein weißes Licht fällt von oben auf dich. Du sinkst auf die Knie, dann aufs Gesicht. Du kommst nicht mehr hoch.",
+          "Der geläuterte Widerspruch betrachtet den Platz. Die toten Dorfleute liegen dort in einer Reihe, einer neben dem anderen, die Hände auf der Brust. Er hebt dich mit seinen langen weißen Armen hoch und legt dich ans Ende der Reihe. Er legt deine Hände auf deine Brust, so wie ihre.",
+          "Der geläuterte Widerspruch schwebt die Reihe entlang und zählt. Er berührt jeden Dorfbewohner mit einem Finger an der Stirn. „Vierzehn. Fünfzehn. Sechzehn.“ Er berührt deine Stirn. „Siebzehn.“ Du bewegst die Hand, und er legt sie zurück auf deine Brust. Er zählt die Reihe noch einmal von vorn. Er zählt dich wieder. „Siebzehn. Alle geläutert.“ Dann singt er über der ganzen Reihe. Das Licht wird stärker. Er schwebt davon, um weitere Menschen zu suchen, und du bleibst in der Reihe bei den Toten."
+        ]
+      },
+      "fr": {
+        "title": "Comptée avec les morts",
+        "reason": "Un Mange-péché vous a comptée parmi les morts",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous venez d'arriver dans le Premier Monde, un autre monde où des créatures de lumière blanche, les Mange-péché, chassent les gens. Holminster est un village de Grand-Lac. Les Mange-péché l'ont attaqué cette nuit. Vous y courez avec les gens du Cristarium pour sauver ceux qui restent. Sur la place du village, un Mange-péché appelé la dissonance pardonnée flotte au-dessus des villageois morts. Si vous perdez, personne au village ne sera sauvé."
+        ],
+        "defeat": [
+          "La dissonance pardonnée chante une note aiguë et laide. Le son vous fait mal aux oreilles, et vous ne pouvez plus penser. Sa lumière blanche tombe sur vous d'en haut. Vous tombez à genoux, puis face contre terre. Vous ne pouvez plus vous relever.",
+          "La dissonance pardonnée regarde la place. Les villageois morts y sont couchés en rangée, l'un à côté de l'autre, les mains sur la poitrine. Elle vous soulève avec ses longs bras blancs et vous couche au bout de la rangée. Elle pose vos mains sur votre poitrine, comme les leurs.",
+          "La dissonance pardonnée flotte le long de la rangée et compte. Elle touche chaque villageois au front avec un doigt. « Quatorze. Quinze. Seize. » Elle touche votre front. « Dix-sept. » Vous bougez la main, et elle remet votre main sur votre poitrine. Elle recompte la rangée depuis le début. Elle vous compte encore. « Dix-sept. Tous pardonnés. » Puis elle chante au-dessus de toute la rangée. La lumière devient plus forte. Elle s'envole pour chercher d'autres gens, et vous restez dans la rangée avec les morts."
+        ]
+      },
+      "zh": {
+        "title": "和死者一起点数",
+        "reason": "食罪灵把你放进死去村民的那一排，把你算成其中一个",
+        "background": [
+          "你是光之战士，刚来到第一世界。在这个世界里，一种叫食罪灵的白光怪物在猎杀人类。水滩村是雷克兰德的一个村子，昨天夜里被食罪灵袭击了。你和水晶都的人一起赶过去，救还活着的人。在村子的广场上，一个叫“得到宽恕的失调”的食罪灵飘在村民的尸体上方。你要是输了，村里一个人也救不下来。"
+        ],
+        "defeat": [
+          "得到宽恕的失调唱出一个又高又刺耳的音。声音刺得你耳朵发疼，你什么都没法想。它的白光从上面照下来。你跪倒在地，接着脸朝下扑在广场上，爬不起来。",
+          "得到宽恕的失调看了看广场。死去的村民一个挨一个排成一排躺着，双手放在胸口。它用长长的白色手臂把你抱起来，放在那一排的最末尾。它把你的双手放在胸口，和他们一模一样。",
+          "得到宽恕的失调沿着那一排飘过去，一个一个地数。它用一根手指碰一下每个村民的额头。“十四。十五。十六。”它碰了碰你的额头。“十七。”你动了动手，它又把你的手放回胸口。它从头再数一遍，又数到你。“十七。全部宽恕。”然后它在整排人上方唱起歌来，光越来越亮。它飘走去找更多的人，你留在死人的那一排里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614792
+    ],
+    "note": "Warrior of Light new to the First; Holminster Switch, the village chapel; Tesleen, the village's kind sister, turned into a sin eater",
+    "text": {
+      "en": {
+        "title": "Sister Tesleen's Sermon",
+        "reason": "Tesleen held up your head for a long sermon",
+        "background": [
+          "You are the Warrior of Light, new to the First. You fought through Holminster and reached its little chapel. Tesleen was the kind sister of this village who looked after its children. Last night the sin eaters turned her into one of them. Now she stands at the altar, white and shining, but she still wears her old robe. If you lose, she will turn the rest of the village too."
+        ],
+        "defeat": [
+          "Tesleen raises her hands, and white light rains down in the chapel. You run between the benches, but the light finds you. She sends a ring of light through the room. It hits your chest. You fall between two pews and cannot get up.",
+          "Tesleen comes down from the altar. She kneels beside you and smiles a kind smile. “You are lost, child,” she says. “You need to hear the word.” She lifts you and sits you in a pew. Beside you sit three villagers whom she has already turned. They are white, and they do not move.",
+          "Tesleen goes back to the altar and begins to speak. She tells you that the light forgives everything. She tells you that fighting is a sin. She tells you that you will be happy when you shine like the others. Your head falls forward, and she stops. She comes down and lifts your chin with her finger. “Listen, child.” She goes back and begins again from the start. Each time your head drops, she comes and lifts it. When the sermon ends, she says it will be repeated tomorrow, and every day after that, until you shine."
+        ]
+      },
+      "ja": {
+        "title": "シスター・テスリーンの説教",
+        "reason": "テスリーンはあなたを罪喰いにされた村人の間に座らせ、頭を起こして説教を聞かせた",
+        "background": [
+          "あなたは第一世界に来たばかりの光の戦士だ。ホルミンスターを戦い抜き、村の小さな礼拝堂にたどり着いた。テスリーンはこの村の優しいシスターで、子どもたちの世話をしていた。昨夜、罪喰いが彼女を自分たちの仲間に変えてしまった。今、彼女は白く光る姿で祭壇に立っているが、古い修道服を着たままだ。負ければ、彼女は村の残りの人々も変えてしまう。"
+        ],
+        "defeat": [
+          "テスリーンが両手を上げると、礼拝堂に白い光が降りそそいだ。あなたは長椅子の間を走るが、光はあなたを見つける。テスリーンは部屋じゅうに光の輪を放った。光が胸に当たる。あなたは長椅子の間に倒れ、起き上がれない。",
+          "テスリーンは祭壇から降りてきた。あなたの横にひざまずき、優しくほほえむ。「迷える子よ。あなたには教えが必要です」。テスリーンはあなたを抱き起こし、長椅子に座らせた。隣には、彼女がもう変えてしまった三人の村人が座っている。白くなって、動かない。",
+          "テスリーンは祭壇に戻り、話し始めた。光はすべてを赦すと言う。戦うのは罪だと言う。ほかの人たちのように光り輝けば幸せになれると言う。あなたの頭が前に垂れると、彼女は話をやめた。降りてきて、指であなたのあごを持ち上げる。「お聞きなさい、子よ」。祭壇に戻り、最初から話し直す。頭が垂れるたびに、彼女はやってきて持ち上げた。説教が終わると、彼女は言った。明日も、その次の日も、あなたが光り輝くまで毎日繰り返します、と。"
+        ]
+      },
+      "de": {
+        "title": "Schwester Tesleens Predigt",
+        "reason": "Tesleen hob deinen Kopf für eine Predigt",
+        "background": [
+          "Du bist die Kriegerin des Lichts, neu in der Ersten Welt. Du hast dich durch Holminster gekämpft und die kleine Kapelle erreicht. Tesleen war die gütige Schwester dieses Dorfes, die sich um die Kinder kümmerte. Letzte Nacht haben die Sündenfresser sie zu einer von ihnen gemacht. Jetzt steht sie weiß und leuchtend am Altar, aber sie trägt noch ihr altes Gewand. Verlierst du, verwandelt sie auch den Rest des Dorfes."
+        ],
+        "defeat": [
+          "Tesleen hebt die Hände, und weißes Licht regnet in die Kapelle. Du läufst zwischen den Bänken hindurch, aber das Licht findet dich. Sie schickt einen Lichtring durch den Raum. Er trifft deine Brust. Du fällst zwischen zwei Bänke und kommst nicht mehr hoch.",
+          "Tesleen kommt vom Altar herunter. Sie kniet sich neben dich und lächelt freundlich. „Du hast dich verirrt, mein Kind“, sagt sie. „Du musst das Wort hören.“ Sie hebt dich hoch und setzt dich in eine Bank. Neben dir sitzen drei Dorfleute, die sie schon verwandelt hat. Sie sind weiß und bewegen sich nicht.",
+          "Tesleen geht zurück zum Altar und beginnt zu sprechen. Sie sagt dir, dass das Licht alles vergibt. Sie sagt dir, dass Kämpfen eine Sünde ist. Sie sagt dir, dass du glücklich sein wirst, wenn du leuchtest wie die anderen. Dein Kopf fällt nach vorn, und sie hört auf. Sie kommt herunter und hebt dein Kinn mit dem Finger. „Hör zu, mein Kind.“ Sie geht zurück und fängt von vorn an. Jedes Mal, wenn dein Kopf sinkt, kommt sie und hebt ihn. Als die Predigt endet, sagt sie, dass sie morgen wiederholt wird, und jeden Tag danach, bis du leuchtest."
+        ]
+      },
+      "fr": {
+        "title": "Le sermon de sœur Tesleen",
+        "reason": "Tesleen vous a relevé la tête pour un sermon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, arrivée depuis peu dans le Premier Monde. Vous avez traversé Holminster en combattant et atteint sa petite chapelle. Tesleen était la sœur bienveillante du village, celle qui s'occupait des enfants. Cette nuit, les Mange-péché ont fait d'elle l'une des leurs. Maintenant, elle se tient à l'autel, blanche et brillante, mais elle porte toujours sa vieille robe. Si vous perdez, elle changera aussi le reste du village."
+        ],
+        "defeat": [
+          "Tesleen lève les mains, et une lumière blanche pleut dans la chapelle. Vous courez entre les bancs, mais la lumière vous trouve. Elle envoie un anneau de lumière à travers la salle. Il vous frappe à la poitrine. Vous tombez entre deux bancs et vous ne pouvez plus vous relever.",
+          "Tesleen descend de l'autel. Elle s'agenouille près de vous et vous sourit avec bonté. « Tu es perdue, mon enfant, dit-elle. Il faut que tu entendes la parole. » Elle vous soulève et vous assoit sur un banc. À côté de vous sont assis trois villageois qu'elle a déjà changés. Ils sont blancs et ne bougent pas.",
+          "Tesleen retourne à l'autel et commence à parler. Elle vous dit que la lumière pardonne tout. Elle vous dit que se battre est un péché. Elle vous dit que vous serez heureuse quand vous brillerez comme les autres. Votre tête tombe en avant, et elle s'arrête. Elle descend et vous relève le menton du doigt. « Écoute, mon enfant. » Elle remonte et recommence depuis le début. Chaque fois que votre tête tombe, elle vient la relever. Quand le sermon se termine, elle dit qu'il sera répété demain, et chaque jour après, jusqu'à ce que vous brilliez."
+        ]
+      },
+      "zh": {
+        "title": "泰丝琳修女的布道",
+        "reason": "泰丝琳让你坐在被变成食罪灵的村民中间，托起你的头听布道",
+        "background": [
+          "你是刚来到第一世界的光之战士。你一路打穿了水滩村，来到村里的小礼拜堂。泰丝琳原本是这个村子里善良的修女，一直照顾村里的孩子们。昨天夜里，食罪灵把她变成了它们的同类。现在她浑身发着白光站在祭坛前，身上还穿着原来的修女服。你要是输了，她会把村里剩下的人也变成食罪灵。"
+        ],
+        "defeat": [
+          "泰丝琳举起双手，白光从上面落满礼拜堂。你在长椅之间奔跑，可是光找到了你。她放出一圈光扫过整个房间，打中了你的胸口。你倒在两排长椅之间，爬不起来。",
+          "泰丝琳从祭坛上走下来，跪在你身边，温柔地笑着。“迷途的孩子，”她说，“你需要听听教诲。”她把你扶起来，让你坐在长椅上。你旁边坐着三个已经被她变成食罪灵的村民，他们浑身雪白，一动不动。",
+          "泰丝琳回到祭坛前，开始讲道。她说光会宽恕一切。她说战斗是罪。她说等你像别人一样发光的时候，你就会幸福。你的头垂了下去，她就停下来，走下祭坛，用手指托起你的下巴。“好好听着，孩子。”她回到祭坛，从头开始讲。你的头每垂下一次，她就走过来托起一次。布道结束时，她说明天还要再讲一遍，以后每天都讲，直到你也发光为止。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549249
+    ],
+    "note": "Warrior of Light in the First; Dohn Mheg, water garden of the fae in Il Mheg; Aenc Thon, Lord of the Lingering Gaze, and pixies",
+    "text": {
+      "en": {
+        "title": "A Frog in a Bucket",
+        "reason": "You were turned into a frog and kept in a bucket",
+        "background": [
+          "You are the Warrior of Light in the First. Il Mheg is the land of the fae, small winged pixies and stranger beings who love to play tricks on humans. To reach their king, you must cross Dohn Mheg, their water garden. At the first pond waits Aenc Thon, Lord of the Lingering Gaze, a fae lord with huge, beautiful eyes. His gaze can change anyone who meets it. If you lose, you will not get past the pond."
+        ],
+        "defeat": [
+          "Aenc Thon opens his huge eyes wide. You look away, but his light follows you across the water. The pixies laugh and pull at your cloak from behind. You turn, and his gaze catches you. Your body goes stiff, and you fall at the edge of the pond.",
+          "Aenc Thon bends over you and stares into your eyes. “Such a serious face,” he says. “It would look better green.” His eyes glow. Your arms and legs grow short. Your skin turns green and wet. You shrink and shrink. When it stops, you are a small frog sitting in your own empty armor.",
+          "The pixies cheer. One of them picks you up by your back leg. You kick, and they laugh. They drop you into a wooden bucket of pond water. They carry the bucket around the garden and show you to every fae they meet. “This is the famous hero,” they say. A pixie pokes you with a reed to make you jump. Another tries to teach you to sing. When they are tired, they put the bucket on a stone by the pond. Aenc Thon tells them he will change you back next year, if he remembers."
+        ]
+      },
+      "ja": {
+        "title": "バケツのカエル",
+        "reason": "妖精の主の目があなたをカエルに変え、ピクシーたちはバケツに入れて飼った",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。イル・メグは妖精の国で、羽のある小さなピクシーや奇妙な者たちが住み、人間にいたずらをするのが大好きだ。彼らの王に会うには、妖精の水の庭ドォーヌ・メグを越えなければならない。最初の池で、美眼のインク＝ゾンが待っている。大きく美しい目を持つ妖精の主だ。その目を見た者は、何にでも変えられてしまう。負ければ、池の先へは進めない。"
+        ],
+        "defeat": [
+          "インク＝ゾンが大きな目を見開いた。あなたは目をそらしたが、その光は水の上をどこまでも追ってくる。ピクシーたちが笑いながら、後ろからマントを引っぱる。振り向いたところで、その目にとらえられた。体がこわばり、あなたは池のふちに倒れた。",
+          "インク＝ゾンはあなたの上にかがみ、あなたの目をじっとのぞき込んだ。「なんとまじめな顔だ。緑色の方が似合う」。目が光る。腕と脚が短くなる。肌が緑色になり、しめってくる。あなたはどんどん縮んでいく。止まったとき、あなたは自分の空っぽの鎧の中に座る、小さなカエルになっていた。",
+          "ピクシーたちが歓声を上げた。一人があなたの後ろ脚をつまんで持ち上げる。あなたが足をばたつかせると、みんな笑った。ピクシーたちはあなたを池の水を入れた木のバケツに落とした。バケツを持って庭を回り、会う妖精みんなにあなたを見せる。「これが有名な英雄よ」。一人が葦であなたをつついて跳ねさせる。別の一人は歌を教えようとする。遊び疲れると、ピクシーたちはバケツを池のそばの石の上に置いた。インク＝ゾンは、来年覚えていたら元に戻してやると言った。"
+        ]
+      },
+      "de": {
+        "title": "Ein Frosch im Eimer",
+        "reason": "Du wurdest zum Frosch und kamst in einen Eimer",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Il Mheg ist das Land der Feen, kleiner geflügelter Pixies und seltsamerer Wesen, die Menschen gern Streiche spielen. Um zu ihrem König zu kommen, musst du Dohn Mheg durchqueren, ihren Wassergarten. Am ersten Teich wartet Aenc Thon der Glupschäugige, ein Feenfürst mit riesigen, schönen Augen. Sein Blick kann jeden verwandeln, der ihm begegnet. Verlierst du, kommst du nicht am Teich vorbei."
+        ],
+        "defeat": [
+          "Aenc Thon reißt seine riesigen Augen auf. Du siehst weg, aber sein Licht folgt dir über das Wasser. Die Pixies lachen und ziehen von hinten an deinem Umhang. Du drehst dich um, und sein Blick erwischt dich. Dein Körper wird steif, und du fällst am Rand des Teichs hin.",
+          "Aenc Thon beugt sich über dich und starrt dir in die Augen. „So ein ernstes Gesicht“, sagt er. „In Grün sähe es besser aus.“ Seine Augen leuchten. Deine Arme und Beine werden kurz. Deine Haut wird grün und nass. Du schrumpfst und schrumpfst. Als es aufhört, bist du ein kleiner Frosch, der in deiner eigenen leeren Rüstung sitzt.",
+          "Die Pixies jubeln. Eine hebt dich an deinem Hinterbein hoch. Du strampelst, und sie lachen. Sie lassen dich in einen Holzeimer mit Teichwasser fallen. Sie tragen den Eimer durch den Garten und zeigen dich jeder Fee, die sie treffen. „Das ist die berühmte Heldin“, sagen sie. Eine Pixie stupst dich mit einem Schilfrohr, damit du springst. Eine andere will dir das Singen beibringen. Als sie müde sind, stellen sie den Eimer auf einen Stein am Teich. Aenc Thon sagt ihnen, dass er dich nächstes Jahr zurückverwandeln wird, wenn er daran denkt."
+        ]
+      },
+      "fr": {
+        "title": "Une grenouille dans un seau",
+        "reason": "Changée en grenouille et mise dans un seau",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Il Mheg est le pays des fées, de petits pixies ailés et d'êtres plus étranges qui adorent jouer des tours aux humains. Pour atteindre leur roi, vous devez traverser Dohn Mheg, leur jardin d'eau. Au premier étang attend Aenc Thon l'envoûtant, un seigneur fée aux yeux immenses et magnifiques. Son regard peut changer quiconque le croise. Si vous perdez, vous ne passerez pas l'étang."
+        ],
+        "defeat": [
+          "Aenc Thon ouvre grand ses yeux immenses. Vous détournez le regard, mais sa lumière vous suit sur l'eau. Les pixies rient et tirent votre cape par-derrière. Vous vous retournez, et son regard vous attrape. Votre corps devient raide, et vous tombez au bord de l'étang.",
+          "Aenc Thon se penche sur vous et vous regarde dans les yeux. « Quel visage sérieux, dit-il. Il serait plus joli en vert. » Ses yeux brillent. Vos bras et vos jambes raccourcissent. Votre peau devient verte et mouillée. Vous devenez de plus en plus petite. Quand cela s'arrête, vous êtes une petite grenouille assise dans votre propre armure vide.",
+          "Les pixies poussent des cris de joie. L'un d'eux vous soulève par une patte arrière. Vous gigotez, et ils rient. Ils vous laissent tomber dans un seau de bois plein d'eau de l'étang. Ils portent le seau dans tout le jardin et vous montrent à chaque fée qu'ils rencontrent. « Voici la célèbre héroïne », disent-ils. Un pixie vous pique avec un roseau pour vous faire sauter. Un autre essaie de vous apprendre à chanter. Quand ils sont fatigués, ils posent le seau sur une pierre au bord de l'étang. Aenc Thon leur dit qu'il vous rendra votre forme l'année prochaine, s'il y pense."
+        ]
+      },
+      "zh": {
+        "title": "桶里的青蛙",
+        "reason": "妖精领主用眼睛把你变成了青蛙，仙子们把你养在木桶里",
+        "background": [
+          "你是在第一世界的光之战士。伊尔美格是妖精的国度，住着长翅膀的小仙子和更奇怪的东西，它们最喜欢捉弄人类。你要见它们的王，就得穿过它们的水上园林多恩美格禁园。第一个池塘边等着“美眼”因克·佐恩，一个长着一双又大又美的眼睛的妖精领主。谁和他对上眼，就会被他变成别的东西。你要是输了，就过不了这个池塘。"
+        ],
+        "defeat": [
+          "因克·佐恩把大眼睛睁得圆圆的。你把目光移开，可他的光跟着你越过水面。仙子们笑着从后面拉你的斗篷。你一回头，就被他的目光抓住了。你的身体僵住，倒在池塘边上。",
+          "因克·佐恩弯下腰，盯着你的眼睛。“好严肃的一张脸，”他说，“变成绿色会好看些。”他的眼睛亮了起来。你的胳膊和腿变短了，皮肤变得又绿又湿。你一直缩，一直缩。等停下来的时候，你已经是一只小青蛙，坐在自己空荡荡的铠甲里。",
+          "仙子们欢呼起来。一个仙子揪着你的后腿把你拎起来。你乱蹬，她们就笑。她们把你丢进一个装着池水的木桶里，提着木桶在园子里到处走，见到妖精就给他们看。“这就是那个有名的英雄。”她们说。一个仙子用芦苇戳你，让你跳。另一个想教你唱歌。玩累了，她们把木桶放在池塘边的一块石头上。因克·佐恩告诉她们，明年要是他还记得，就把你变回来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614785
+    ],
+    "note": "Warrior of Light in the First; Dohn Mheg, the old grove; Griaule, an ancient beast grown into a great tree",
+    "text": {
+      "en": {
+        "title": "Part of the Tree",
+        "reason": "Griaule grew you into its tree; birds nested on you",
+        "background": [
+          "You are the Warrior of Light in the First. You got your own shape back and went deeper into Dohn Mheg, the water garden of the fae. In an old grove lies Griaule. It is an ancient beast that has slept so long that a great tree has grown out of its back. Its roots reach through the whole grove. If you lose, you will not reach the king of the fae."
+        ],
+        "defeat": [
+          "Griaule wakes and shakes its back. Branches and stones fall around you. Its roots burst out of the ground and whip at your legs. One root wraps around your waist and slams you against its trunk. You hang there and cannot get free.",
+          "Griaule does not let you go. More roots come up from the ground. They wind around your legs, your arms and your body. They pull you tight against the trunk. Bark grows over the roots and over your armor. Only your face and your hair stay free. “Stay,” Griaule says in a slow, deep voice. “Grow with me.”",
+          "Days pass. Moss grows on your shoulders. Small birds come and look at your hair. They pull out some strands and bring twigs. Two of them build a nest on top of your head. They lay eggs in it. When you move your head, the birds peck at your ear. The pixies fly by and hang little flowers on your bark. Griaule goes back to sleep, and its breath makes the tree rise and fall, slowly, with you in it."
+        ]
+      },
+      "ja": {
+        "title": "木の一部",
+        "reason": "グリオールの根があなたを幹に取り込み、鳥たちがあなたの髪に巣を作った",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。元の姿に戻り、妖精の水の庭ドォーヌ・メグのさらに奥へ進んだ。古い森に、グリオールが横たわっている。長く眠りすぎて、背中から大きな木が生えた古代の獣だ。その根は森じゅうに広がっている。負ければ、妖精の王のもとへは行けない。"
+        ],
+        "defeat": [
+          "グリオールが目を覚まし、背中を揺すった。枝や石があなたの周りに落ちてくる。根が地面から飛び出し、脚を打つ。一本の根が腰に巻きつき、あなたを幹に叩きつけた。あなたはそこにぶら下がったまま、抜け出せない。",
+          "グリオールはあなたを放さない。地面からもっと根が出てくる。脚に、腕に、体に巻きつく。根はあなたを幹にきつく押しつけた。根の上にも鎧の上にも、樹皮が育っていく。出ているのは顔と髪だけだ。「ここにいろ」とグリオールはゆっくりした低い声で言った。「わたしと一緒に育て」。",
+          "何日もたった。肩に苔が生えた。小鳥たちがやってきて、あなたの髪を見る。何本か引き抜き、小枝を運んでくる。二羽があなたの頭のてっぺんに巣を作り、卵を産んだ。あなたが頭を動かすと、鳥たちは耳をつついた。ピクシーたちが飛んできて、樹皮に小さな花を飾っていく。グリオールはまた眠り、その寝息で、あなたの入った木がゆっくりと上がったり下がったりした。"
+        ]
+      },
+      "de": {
+        "title": "Ein Teil des Baumes",
+        "reason": "Griaule ließ dich in seinen Baum einwachsen",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du hast deine eigene Gestalt zurückbekommen und gehst tiefer nach Dohn Mheg, in den Wassergarten der Feen. In einem alten Hain liegt Griaule. Es ist ein uraltes Tier, das so lange geschlafen hat, dass ein großer Baum aus seinem Rücken gewachsen ist. Seine Wurzeln reichen durch den ganzen Hain. Verlierst du, kommst du nicht zum König der Feen."
+        ],
+        "defeat": [
+          "Griaule wacht auf und schüttelt seinen Rücken. Äste und Steine fallen um dich herum. Seine Wurzeln brechen aus dem Boden und peitschen nach deinen Beinen. Eine Wurzel wickelt sich um deine Hüfte und schlägt dich gegen seinen Stamm. Du hängst dort und kommst nicht frei.",
+          "Griaule lässt dich nicht los. Weitere Wurzeln kommen aus dem Boden. Sie winden sich um deine Beine, deine Arme und deinen Körper. Sie ziehen dich fest an den Stamm. Rinde wächst über die Wurzeln und über deine Rüstung. Nur dein Gesicht und dein Haar bleiben frei. „Bleib“, sagt Griaule mit langsamer, tiefer Stimme. „Wachse mit mir.“",
+          "Tage vergehen. Moos wächst auf deinen Schultern. Kleine Vögel kommen und sehen sich dein Haar an. Sie ziehen ein paar Strähnen heraus und bringen Zweige. Zwei von ihnen bauen ein Nest oben auf deinem Kopf. Sie legen Eier hinein. Wenn du den Kopf bewegst, picken die Vögel nach deinem Ohr. Die Pixies fliegen vorbei und hängen kleine Blumen an deine Rinde. Griaule schläft wieder ein, und sein Atem hebt und senkt den Baum langsam, mit dir darin."
+        ]
+      },
+      "fr": {
+        "title": "Une partie de l'arbre",
+        "reason": "Griaule vous a prise dans son arbre",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous avez retrouvé votre forme et vous allez plus loin dans Dohn Mheg, le jardin d'eau des fées. Dans un vieux bosquet est couché Griaule. C'est une bête ancienne qui a dormi si longtemps qu'un grand arbre a poussé sur son dos. Ses racines traversent tout le bosquet. Si vous perdez, vous n'atteindrez pas le roi des fées."
+        ],
+        "defeat": [
+          "Griaule se réveille et secoue son dos. Des branches et des pierres tombent autour de vous. Ses racines jaillissent du sol et fouettent vos jambes. Une racine s'enroule autour de votre taille et vous plaque contre son tronc. Vous restez pendue là et vous ne pouvez pas vous libérer.",
+          "Griaule ne vous lâche pas. D'autres racines sortent du sol. Elles s'enroulent autour de vos jambes, de vos bras et de votre corps. Elles vous serrent contre le tronc. De l'écorce pousse sur les racines et sur votre armure. Seuls votre visage et vos cheveux restent libres. « Reste, dit Griaule d'une voix lente et profonde. Pousse avec moi. »",
+          "Les jours passent. De la mousse pousse sur vos épaules. De petits oiseaux viennent regarder vos cheveux. Ils arrachent quelques mèches et apportent des brindilles. Deux d'entre eux construisent un nid sur le haut de votre tête. Ils y pondent des œufs. Quand vous bougez la tête, les oiseaux vous piquent l'oreille. Les pixies passent et accrochent de petites fleurs à votre écorce. Griaule se rendort, et son souffle fait monter et descendre l'arbre, lentement, avec vous dedans."
+        ]
+      },
+      "zh": {
+        "title": "树的一部分",
+        "reason": "格里奥勒的树根把你裹进树干，小鸟在你的头发里做了窝",
+        "background": [
+          "你是在第一世界的光之战士。你变回了原来的样子，继续往妖精的水上园林多恩美格禁园深处走。一片古老的树林里躺着格里奥勒。它是一头远古的巨兽，睡得太久，背上都长出了一棵大树。它的根伸满了整片树林。你要是输了，就见不到妖精的王。"
+        ],
+        "defeat": [
+          "格里奥勒醒过来，抖了抖背。树枝和石头落在你周围。它的根从地里钻出来，抽打你的腿。一条根缠住你的腰，把你砸在它的树干上。你挂在那里，挣不脱。",
+          "格里奥勒没有放开你。更多的根从地里钻出来，缠住你的腿、你的胳膊和你的身体，把你紧紧地绑在树干上。树皮在根上长起来，也长到了你的铠甲上。只有你的脸和头发还露在外面。“留下来，”格里奥勒用缓慢低沉的声音说，“和我一起长。”",
+          "一天天过去。你的肩膀上长出了青苔。小鸟飞过来看你的头发，叼走几缕，又衔来细树枝。两只小鸟在你的头顶上筑了一个窝，在里面下了蛋。你一动脑袋，小鸟就啄你的耳朵。仙子们飞过，在你的树皮上挂小花。格里奥勒又睡着了，它的呼吸让大树慢慢地一起一伏，你也跟着一起一伏。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483713
+    ],
+    "note": "Warrior of Light in the First; Dohn Mheg, the fae concert hall; Aenc Thon, Lord of the Lengthsome Gait, a long-legged fae musician",
+    "text": {
+      "en": {
+        "title": "Dance Until Dawn",
+        "reason": "His song made you dance all night for the fae",
+        "background": [
+          "You are the Warrior of Light in the First. You have passed the pond and the tree beast and reached the heart of Dohn Mheg. Here the fae hold their concerts. On a stage of lily pads stands Aenc Thon, Lord of the Lengthsome Gait. He is a tall fae with long legs and a great lute. His songs make anyone who hears them move to the music. If you lose, the way to the fae king stays closed."
+        ],
+        "defeat": [
+          "Aenc Thon plays a fast song. Your feet start to step to it by themselves. You try to swing your weapon, but your arms want to clap. He jumps over you on his long legs and kicks you down from behind. You fall on the lily pads.",
+          "Aenc Thon looks down at you and plays a new song. “Up, hero,” he says. “The fae want a show.” Your legs push you up. Your feet start to dance. You cannot stop them. The pixies gather around the stage and sit on the leaves to watch.",
+          "You dance in a circle. Then he plays faster, and you dance faster. You fall, and the song pulls you up again. Your armor is heavy, and your legs burn. The fae clap to the beat. They call out songs, and he plays them. A pixie climbs on your head and rides there while you spin. You dance through the evening and through the night. Your feet bleed in your boots. When the sun comes up, he stops playing, and you drop on the stage. “Again tonight,” he says, and the fae cheer."
+        ]
+      },
+      "ja": {
+        "title": "夜明けまで踊れ",
+        "reason": "楽聖の歌であなたは一晩中踊らされ、妖精たちは見物して手をたたいた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。池と木の獣を越え、ドォーヌ・メグの中心にたどり着いた。ここで妖精たちは音楽会を開く。睡蓮の葉の舞台に、楽聖のインク＝ゾンが立っている。長い脚と大きなリュートを持つ、背の高い妖精だ。その歌を聞いた者は、誰でも音楽に合わせて体が動いてしまう。負ければ、妖精の王への道は閉じたままだ。"
+        ],
+        "defeat": [
+          "インク＝ゾンが速い曲を弾いた。あなたの足が勝手に拍子をとり始める。武器を振ろうとしても、腕は手をたたきたがる。インク＝ゾンは長い脚であなたを飛び越え、後ろから蹴り倒した。あなたは睡蓮の葉の上に倒れた。",
+          "インク＝ゾンはあなたを見下ろし、新しい曲を弾いた。「立て、英雄。妖精たちが見世物を待っている」。脚があなたを押し上げる。足が踊り始める。止められない。ピクシーたちが舞台の周りに集まり、葉の上に座って見物する。",
+          "あなたは輪になって踊る。インク＝ゾンが速く弾くと、あなたも速く踊る。転ぶと、歌がまたあなたを立たせる。鎧が重く、脚がひどく痛む。妖精たちは拍子に合わせて手をたたく。曲をリクエストすると、インク＝ゾンはそれを弾く。一人のピクシーがあなたの頭に登り、回るあなたの上に乗っている。あなたは夕方から夜通し踊った。ブーツの中で足から血が出た。日が昇ると、インク＝ゾンは弾くのをやめ、あなたは舞台に倒れ込んだ。「今夜もまた」と彼が言うと、妖精たちは歓声を上げた。"
+        ]
+      },
+      "de": {
+        "title": "Tanzen bis zum Morgen",
+        "reason": "Sein Lied ließ dich die Nacht durchtanzen",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du hast den Teich und das Baumtier hinter dir gelassen und das Herz von Dohn Mheg erreicht. Hier geben die Feen ihre Konzerte. Auf einer Bühne aus Seerosenblättern steht Aenc Thon der Langbeinige. Er ist eine große Fee mit langen Beinen und einer großen Laute. Seine Lieder bringen jeden, der sie hört, dazu, sich zur Musik zu bewegen. Verlierst du, bleibt der Weg zum Feenkönig verschlossen."
+        ],
+        "defeat": [
+          "Aenc Thon spielt ein schnelles Lied. Deine Füße fangen von selbst an, im Takt zu treten. Du willst deine Waffe schwingen, aber deine Arme wollen klatschen. Er springt auf seinen langen Beinen über dich und tritt dich von hinten um. Du fällst auf die Seerosenblätter.",
+          "Aenc Thon sieht auf dich herab und spielt ein neues Lied. „Hoch, Heldin“, sagt er. „Die Feen wollen eine Vorstellung.“ Deine Beine drücken dich hoch. Deine Füße beginnen zu tanzen. Du kannst sie nicht anhalten. Die Pixies versammeln sich um die Bühne und setzen sich auf die Blätter, um zuzusehen.",
+          "Du tanzt im Kreis. Dann spielt er schneller, und du tanzt schneller. Du fällst, und das Lied zieht dich wieder hoch. Deine Rüstung ist schwer, und deine Beine brennen. Die Feen klatschen im Takt. Sie rufen Lieder, und er spielt sie. Eine Pixie klettert auf deinen Kopf und reitet dort, während du dich drehst. Du tanzt durch den Abend und durch die Nacht. Deine Füße bluten in den Stiefeln. Als die Sonne aufgeht, hört er auf zu spielen, und du fällst auf der Bühne um. „Heute Abend wieder“, sagt er, und die Feen jubeln."
+        ]
+      },
+      "fr": {
+        "title": "Danser jusqu'à l'aube",
+        "reason": "Sa chanson vous a fait danser toute la nuit",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous avez dépassé l'étang et la bête-arbre, et vous atteignez le cœur de Dohn Mheg. C'est ici que les fées donnent leurs concerts. Sur une scène de feuilles de nénuphar se tient Aenc Thon le virtuose. C'est une grande fée aux longues jambes, avec un grand luth. Ses chansons font bouger au rythme de la musique tous ceux qui les entendent. Si vous perdez, le chemin du roi des fées restera fermé."
+        ],
+        "defeat": [
+          "Aenc Thon joue une chanson rapide. Vos pieds se mettent à marquer le rythme tout seuls. Vous essayez de lever votre arme, mais vos bras veulent applaudir. Il saute par-dessus vous sur ses longues jambes et vous fait tomber d'un coup de pied par-derrière. Vous tombez sur les feuilles de nénuphar.",
+          "Aenc Thon vous regarde d'en haut et joue une nouvelle chanson. « Debout, l'héroïne, dit-il. Les fées veulent un spectacle. » Vos jambes vous relèvent. Vos pieds se mettent à danser. Vous ne pouvez pas les arrêter. Les pixies se rassemblent autour de la scène et s'assoient sur les feuilles pour regarder.",
+          "Vous dansez en rond. Puis il joue plus vite, et vous dansez plus vite. Vous tombez, et la chanson vous relève. Votre armure est lourde, et vos jambes brûlent. Les fées tapent dans leurs mains en rythme. Elles demandent des chansons, et il les joue. Un pixie grimpe sur votre tête et y reste pendant que vous tournez. Vous dansez toute la soirée et toute la nuit. Vos pieds saignent dans vos bottes. Quand le soleil se lève, il arrête de jouer, et vous tombez sur la scène. « Encore ce soir », dit-il, et les fées crient de joie."
+        ]
+      },
+      "zh": {
+        "title": "跳到天亮",
+        "reason": "乐圣的歌让你跳了一整夜的舞，妖精们在旁边看着拍手",
+        "background": [
+          "你是在第一世界的光之战士。你过了池塘，打败了树兽，来到多恩美格禁园的中心。妖精们在这里开音乐会。睡莲叶子搭成的舞台上站着“乐圣”因克·佐恩。他是一个长着长腿、抱着一把大琉特琴的高个子妖精。谁听了他的歌，身体就会跟着音乐动起来。你要是输了，通往妖精之王的路就不会打开。"
+        ],
+        "defeat": [
+          "因克·佐恩弹起一首快歌。你的脚自己踩起了拍子。你想挥武器，胳膊却想拍手。他用长腿从你头上跳过去，从后面一脚把你踢倒。你摔在睡莲叶子上。",
+          "因克·佐恩低头看着你，又弹起一首新歌。“起来，英雄，”他说，“妖精们要看表演。”你的腿把你撑了起来，脚开始跳舞，你停不下来。仙子们聚到舞台周围，坐在叶子上看。",
+          "你转着圈跳。他弹得快，你就跳得快。你摔倒了，歌声又把你拉起来。铠甲很重，你的腿疼得厉害。妖精们跟着节拍拍手，喊着点歌，他就照着弹。一个仙子爬到你头上，你转圈的时候她就坐在上面。你从傍晚跳到深夜，又跳到天亮，脚在靴子里磨出了血。太阳出来的时候，他停下不弹了，你倒在舞台上。“今晚再来。”他说，妖精们欢呼起来。"
+        ]
+      }
+    }
+  }
+]

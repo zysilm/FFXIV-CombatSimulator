@@ -1,0 +1,610 @@
+[
+  {
+    "battles": [122],
+    "note": "When Gnaths Cry (bard quest) - Gnath low patron at Loth ast Gnath",
+    "text": {
+      "en": {
+        "background": [
+          "The trail of the Ballad of Oblivion has led Serpent Captain Sanson, the bard Guydelot and you to Tailfeather, where the scholar Sylviel was expected back with an old legend to share. Only his hired sword came back, out of breath. The survey party strayed too near Loth ast Gnath, and the mound swallowed them. The hunters of Tailfeather wish you luck and go on mending their snares.",
+          "So the three of you go in alone. Sanson and Guydelot draw the guards away, and you cut Sylviel loose and push him toward the light. But the Gnath think with one mind, and what one of them sees, the whole mound knows. The way out is already full of clicking. A low patron steps from the crowd with its drones, and every head behind it turns to you at the same moment."
+        ],
+        "defeat": [
+          "You never face one opponent. You face one will with a hundred legs. Whatever you strike steps back, and whatever you do not see steps forward, until a steeldrone takes your ankle and another your wrist, and the patron taps your forehead twice with a claw, as one tests a fruit. “Click. Soft. Loud. Not useful.” The verdict runs through the mound in a wave of rattling that might be laughter, if the Gnath had a word for it.",
+          "Then they tidy you away. The drones heave you onto their backs and carry you down the tunnels the way ants carry a crumb, bumping you against every corner, passing you up, passing you down, setting you aside to let a load of fungus go first. Workers strip off whatever is hard, your plates, your buckles, your weapon, and fit the pieces into a wall with spit and clay. A larva tries your boot and spits it out.",
+          "What remains of you plugs a draughty hole beside the main passage. Half the mound walks over your shoulder every morning. Sylviel, caught again before he reached the trees, is led past and recognizes the helmet in the wall.",
+          "No one else in Coerthas knows the legend he meant to tell. Sanson goes home to report a mission without a song, Guydelot blames him for it all the way to Gridania, and in Tailfeather the hunters move their snares a little farther from the mound."
+        ],
+        "title": "A Crumb for the Mound",
+        "reason": "The Gnath carried you off like a crumb and plugged a draught with you"
+      },
+      "ja": {
+        "background": [
+          "「終焉の戦歌」の手がかりを追い、サンソン大牙士と詩人ギドゥロ、そしてあなたはテイルフェザーに着いた。古い伝承を知る史学者シルヴィエルが、まもなく戻るはずだった。だが戻ってきたのは、息を切らした傭兵ひとり。調査隊はグナースの塚に近づきすぎ、丸ごと呑み込まれたという。集落の猟師たちは幸運を祈ると言ったきり、罠の手入れに戻ってしまった。",
+          "ならば三人で行くしかない。サンソンとギドゥロが見張りを引きつける間に、あなたはシルヴィエルの縄を切り、光の射すほうへ押しやった。だが、グナースはひとつの心で考える。一匹が見たものは、塚のすべてが知る。出口はもう、カチカチと鳴る顎の音で埋まっていた。ドローンを従えたロウパトロンが進み出ると、背後の頭がいっせいにこちらを向いた。"
+        ],
+        "defeat": [
+          "相手は一匹ではない。百の脚をもつ、ひとつの意思だった。斬りつけた者は退き、見えていない者が前へ出る。やがて足首をひとつ、手首をひとつ押さえられ、ロウパトロンの爪が、果物の熟れ具合でも確かめるように額を二度叩いた。「カチッ。柔らかい。うるさい。役に立たない」。その判定は顎の音の波となって塚の奥まで走っていく。グナースに笑うという言葉があるなら、それだったのかもしれない。",
+          "あとは片付けである。ドローンたちはあなたを背に担ぎ、蟻がパン屑を運ぶように坑道を進んだ。曲がり角のたびに頭をぶつけ、上へ渡し、下へ渡し、茸の荷が来れば脇に置いて先に通す。鎧の板、留め金、武器、硬いものは残らず働き手に外され、唾と粘土で壁に塗り込められた。幼虫が長靴をひと齧りし、吐き出した。",
+          "残ったあなたは、大通路の脇の、隙間風が入る穴に詰められた。毎朝、塚の半分がその肩を踏んで仕事に出る。森へ届く前にまた捕まったシルヴィエルが引かれていき、壁に埋まった兜に目を留めて、うなだれた。",
+          "語られるはずだった伝承を知る者は、ほかに誰もいない。サンソンは歌のない報告書を携えて帰り、ギドゥロはグリダニアに着くまでそれを責め続けた。テイルフェザーの猟師たちは、罠の場所を塚からもう少しだけ遠ざけた。"
+        ],
+        "title": "塚に運ばれたパン屑",
+        "reason": "グナースにパン屑のように運ばれ、隙間風の穴に詰められた"
+      },
+      "de": {
+        "background": [
+          "Die Spur der Ballade der Erlösung hat Sanson, den Barden Guydelot und dich nach Fiederhag geführt. Dort sollte der Gelehrte Sylviel bald zurückkehren, der eine alte Legende kennt. Zurück kam nur sein Söldner, völlig außer Atem. Die Expedition war Loth ast Gnath zu nahe gekommen, und der Bau hat sie verschluckt. Die Jäger von Fiederhag wünschen euch Glück und flicken weiter ihre Fallen.",
+          "Also geht ihr zu dritt hinein. Sanson und Guydelot locken die Wachen fort, du schneidest Sylviel los und schiebst ihn dem Licht entgegen. Doch die Gnath denken mit einem einzigen Geist, und was einer von ihnen sieht, weiß der ganze Bau. Der Ausgang ist längst voller Klicken. Ein Patron tritt mit seinen Drohnen aus der Menge, und hinter ihm drehen sich alle Köpfe im selben Augenblick zu dir."
+        ],
+        "defeat": [
+          "Du hast keinen Gegner vor dir, sondern einen Willen mit hundert Beinen. Was du triffst, weicht zurück, was du nicht siehst, rückt vor, bis eine Stahldrohne deinen Knöchel hat und eine zweite dein Handgelenk. Der Patron klopft dir zweimal mit der Klaue an die Stirn, als prüfe er eine Melone. „Klick. Weich. Laut. Nutzlos.“ Das Urteil läuft als Welle aus Geklapper durch den Bau. Hätten die Gnath ein Wort für Gelächter, wäre es vielleicht das.",
+          "Dann wirst du aufgeräumt. Die Drohnen wuchten dich auf ihre Rücken und schleppen dich durch die Gänge wie Ameisen einen Krümel. An jeder Ecke stößt du an, mal geht es hinauf, mal hinunter, und einmal legt man dich beiseite, weil eine Ladung Pilze Vorrang hat. Arbeiter lösen alles Harte von dir, Platten, Schnallen, deine Waffe, und kleben es mit Speichel und Lehm in eine Wand. Eine Larve kostet deinen Stiefel und spuckt ihn wieder aus.",
+          "Was übrig ist, stopft ein zugiges Loch am Hauptgang. Jeden Morgen läuft der halbe Bau über deine Schulter. Sylviel, noch vor dem Waldrand wieder eingefangen, wird vorbeigeführt und erkennt den Helm in der Wand.",
+          "Die Legende, die er erzählen wollte, kennt sonst niemand. Sanson kehrt mit einem Bericht ohne Lied nach Gridania heim, Guydelot macht ihm den ganzen Weg über Vorwürfe, und in Fiederhag stellen die Jäger ihre Fallen ein Stück weiter weg vom Bau auf."
+        ],
+        "title": "Ein Krümel für den Bau",
+        "reason": "Die Gnath schleppten dich fort und stopften ein zugiges Loch mit dir"
+      },
+      "fr": {
+        "background": [
+          "La piste du chant de l'apocalypse vous a conduit à La Penne avec le capitaine Sanson et le barde Guydelot. L'érudit Sylviel devait y revenir avec une vieille légende à raconter. Seul son mercenaire est rentré, hors d'haleine : l'expédition s'est trop approchée de Loth ast Gnath, et la termitière l'a avalée. Les chasseurs de La Penne vous souhaitent bonne chance et retournent à leurs collets.",
+          "Vous y allez donc à trois. Sanson et Guydelot attirent les gardes au loin, vous tranchez les liens de Sylviel et le poussez vers la lumière. Mais les Gnathes ne pensent que d'un seul esprit, et ce que l'un d'eux voit, tous le savent. La sortie grouille déjà de cliquetis. Un petit chef s'avance avec ses myrmidons, et derrière lui, toutes les têtes se tournent vers vous au même instant."
+        ],
+        "defeat": [
+          "Vous n'affrontez pas un adversaire, mais une volonté à cent pattes. Ce que vous frappez recule, ce que vous ne voyez pas avance, jusqu'à ce qu'une mandibule vous tienne la cheville et une autre le poignet. Le petit chef vous tapote deux fois le front de la griffe, comme on éprouve un melon. « Clic. Mou. Bruyant. Inutile. » Le verdict parcourt la termitière en une vague de cliquetis qui serait peut-être un rire, si les Gnathes avaient un mot pour cela.",
+          "Puis on vous range. Les myrmidons vous hissent sur leur dos et vous charrient dans les galeries comme des fourmis une miette. On vous cogne à chaque tournant, on vous monte, on vous descend, on vous pose de côté pour laisser passer un chargement de champignons. Les ouvriers prélèvent tout ce qui est dur, plaques, boucles, arme, et le maçonnent dans un mur avec de la salive et de l'argile. Une larve goûte votre botte et la recrache.",
+          "Le reste de votre personne bouche un trou plein de courants d'air, le long de la galerie principale. Chaque matin, la moitié de la colonie vous passe sur l'épaule. Sylviel, repris avant d'atteindre les arbres, défile à son tour et reconnaît le casque dans la paroi.",
+          "La légende qu'il voulait vous confier, nul autre ne la connaît. Sanson rentre à Gridania avec un rapport sans chanson, Guydelot le lui reproche durant tout le trajet, et à La Penne, les chasseurs posent désormais leurs collets un peu plus loin."
+        ],
+        "title": "Une miette pour la ruche",
+        "reason": "Les Gnathes vous ont emporté comme une miette pour boucher un trou"
+      },
+      "zh": {
+        "background": [
+          "为了追寻“终焉的战歌”，你与桑松正牙尉、诗人吉德洛来到尾羽集落，等候知晓古老传说的历史学家西尔维埃尔归来。可回来的只有一个气喘吁吁的佣兵。调查队离唯一脑窟穴太近，整队人都被吞了进去。集落的猎人们祝你们好运，然后低头继续修补捕兽夹。",
+          "于是只有你们三个人进去。桑松和吉德洛引开守卫，你割断西尔维埃尔身上的绳子，把他推向有光的方向。但骨颌族共用一个头脑，一只看见的东西，整座巢穴都会知道。出口早已被咔嗒咔嗒的响声堵得严严实实。一名低等恩主带着护主兵走出虫群，它身后所有的脑袋，在同一瞬间朝你转了过来。"
+        ],
+        "defeat": [
+          "你的对手不是某一只，而是长着一百条腿的同一个意志。被你打中的退下去，你没看见的顶上来，直到一只钢兵咬住你的脚踝，另一只钳住你的手腕。恩主用爪尖在你额头上敲了两下，像是在挑瓜。“咔嗒。软的。吵。没用。”这句评语化作一阵咔嗒声，一波一波传遍整座巢穴。骨颌族要是懂得什么叫嘲笑，大概就是这个声音。",
+          "接下来就是收拾残局。兵虫把你扛上背，像蚂蚁搬面包屑一样沿着隧道往里运，每个拐角都要磕一下，一会儿抬上去，一会儿递下来，碰上运蘑菇的队伍，还得把你搁在路边让人家先过。工虫把你身上硬的东西全拆了下来，甲片、搭扣、武器，统统用唾液和黏土糊进墙里。一只幼虫啃了一口你的靴子，又吐了出来。",
+          "剩下的你，正好拿去堵主道旁边那个漏风的窟窿。每天早上，半个巢穴都要踩着你的肩膀去上工。西尔维埃尔还没跑到林子边就又被抓了回来，押着从你面前经过时，认出了墙里那顶头盔。",
+          "他想讲的那个传说，世上再没有第二个人知道。桑松带着一份没有歌的报告回去复命，吉德洛埋怨了他一路，直到格里达尼亚。而尾羽集落的猎人们，只是把捕兽夹又往远处挪了挪。"
+        ],
+        "title": "巢穴里的面包屑",
+        "reason": "骨颌族把你当面包屑搬回巢里，拿去堵了漏风的窟窿"
+      }
+    }
+  },
+  {
+    "battles": [114],
+    "note": "Destruction in the Name of Justice (black mage quest) - the Defiant near the Swiftrun River",
+    "text": {
+      "en": {
+        "background": [
+          "Waldeve and his Defiant preach black magic to anyone tired of being weak, and they carry the stolen Book of Thal to prove that they mean it. Driven out of Ishgard by the Temple Knights, they turned to the Convictory, a camp full of young dragonslayers who have buried too many friends and could do with some easy power.",
+          "The Convictors heard the sermon and went back to their fires. But Zhai'a Nelhah, the white mage who leads the hunt, learned where the preachers had gone and set off alone for the frozen bank of the Swiftrun River, because he feared what his quarry might unleash at the sight of you. You find him in the snow with his back to the water. The cultists have already drawn their circle, and something on the far side of the air is pushing to get in."
+        ],
+        "defeat": [
+          "The burn mage fights like a priest at harvest time, with both arms raised and an eye on the crowd. His flame drives you into the circle, and there the void has been waiting. Something like a wet sack closes over your legs, something with horns knocks you flat, and when you reach for your own strength it gutters out like a candle in a cellar. “Observe,” he says to nobody in particular. “This is what comes of rules.”",
+          "He has found the illustration his sermon lacked. They load you on a sled, and that same evening the Defiant stand once more among the tents of the Convictory, uninvited, with you sitting upright against a barrel. The preacher lifts your arm and lets it drop. He lifts your chin with the tip of his staff. “Trained, honored, praised by guilds and captains! And here is a farmer's boy who joined us nine days ago.” The boy, blushing, makes your hat burn. This time nobody goes back to the fires.",
+          "Voidsent sludge crawls over your lap for the rest of the lecture, leaving a trail. When it is over, the new recruits draw lots for your gloves and your purse, and are told to step across you one by one as they come forward to swear.",
+          "Eleven do. Zhai'a Nelhah survives long enough to count them. By spring there are Defiant in every camp in the western highlands, and Lalai, reading the reports in Ul'dah, stops asking where Waldeve is hiding. He no longer needs to."
+        ],
+        "title": "The Sermon's Illustration",
+        "reason": "The Defiant beat you, then used you to win recruits at the Convictory"
+      },
+      "ja": {
+        "background": [
+          "ウォルディーヴ率いる「まつろわぬ魔道士」は、弱い自分に倦んだ者へ黒魔法を説いて回る。盗み出した「ザルの書」が、その言葉の裏付けだ。神殿騎士団に皇都を追われた彼らが次に目をつけたのは、聖フィネア連隊の露営地だった。仲間を埋めすぎた若い竜狩りたちなら、手軽な力に飛びつくと踏んだのだろう。",
+          "隊員たちは説教を聞き流し、焚き火のそばへ戻っていった。だが、追跡を率いる白魔道士ザイ・ア・ネルハーは、一味の行き先を知るや、ひとりで凍てつくスウィフトラン川へ向かった。黒魔道士のあなたを見れば、追い詰められた連中が何を解き放つか分からないと恐れたのだ。追いついたとき、彼は川を背に雪の中へ追い込まれていた。魔法陣はすでに描かれ、空気の向こう側で、何かがこちらへ出ようと押している。"
+        ],
+        "defeat": [
+          "重装魔兵の戦いぶりは、まるで豊穣祭の司祭だった。両腕を掲げ、いつも客席を気にしている。その炎に押されて陣の中へ踏み込むと、そこで妖異が待っていた。濡れた袋のようなものが脚を呑み、角の生えたものに突き倒される。己の魔力に手を伸ばせば、地下室の蝋燭のように頼りなく消えた。「ご覧あれ」と、男は誰にともなく言う。「掟など守るから、こうなる」。",
+          "説教に足りなかった挿絵が、これで手に入った。あなたは橇に積まれ、その日の夕方、招かれもしない「まつろわぬ魔道士」たちが再び露営地の天幕の間に立った。樽にもたれて座らされたあなたの腕を、男は持ち上げ、ぱたりと落としてみせる。杖の先で顎を上げさせる。「修練を積み、ギルドに讃えられた者がこれだ。そしてこちらは、九日前に入ったばかりの農家の倅！」若者は頬を染めながら、あなたの帽子に火をつけた。今度は、誰も焚き火へ戻らなかった。",
+          "説教が終わるまで、膝の上を妖異の泥が這い回り、ぬめった跡を残していった。それから新入りたちが手袋と財布をくじ引きで分け、ひとりずつあなたを跨いで進み出て、誓いを立てた。",
+          "十一人。ザイ・ア・ネルハーは、数え終えるまでは生きていた。春には西部高地のどの野営地にも「まつろわぬ」者がいた。ウルダハで報告を読むラライは、もうウォルディーヴの隠れ家を尋ねない。隠れる必要が、なくなったのだから。"
+        ],
+        "title": "説教の挿絵",
+        "reason": "まつろわぬ魔道士に敗れ、勧誘の見本として露営地に座らされた"
+      },
+      "de": {
+        "background": [
+          "Waldeve und seine Abtrünnigen predigen jedem schwarze Magie, der es satt hat, schwach zu sein, und das gestohlene Buch von Thal verleiht ihren Worten Gewicht. Als die Tempelritter sie aus Ishgard verjagten, versuchten sie es am Urteilsfels, bei jungen Drachentötern, die zu viele Freunde begraben haben und ein wenig leichte Macht gut gebrauchen könnten.",
+          "Die hörten sich die Predigt an und gingen zurück an ihre Feuer. Doch der Weißmagier Zhai'a Nelhah, der die Jagd anführt, erfuhr, wohin die Prediger gezogen waren, und brach allein zum vereisten Schnellenstrom auf. Er fürchtete, was sie bei deinem Anblick entfesseln könnten. Du findest ihn im Schnee, den Fluss im Rücken. Der Bannkreis ist schon gezogen, und auf der anderen Seite der Luft drängt etwas herein."
+        ],
+        "defeat": [
+          "Der Brandmagier kämpft wie ein Priester beim Erntefest, beide Arme erhoben und ein Auge auf das Publikum. Seine Flammen treiben dich in den Kreis, und dort hat das Nichts schon gewartet. Etwas wie ein nasser Sack schließt sich um deine Beine, etwas Gehörntes wirft dich um, und als du nach deiner eigenen Kraft greifst, verlischt sie wie eine Kerze im Keller. „Seht genau hin“, sagt er zu niemand Bestimmtem. „Das kommt davon, wenn man sich an Regeln hält.“",
+          "Damit hat er das Schaubild, das seiner Predigt fehlte. Man lädt dich auf einen Schlitten, und noch am selben Abend stehen die Abtrünnigen wieder ungebeten zwischen den Zelten am Urteilsfels, du aufrecht an ein Fass gelehnt. Der Prediger hebt deinen Arm und lässt ihn fallen. Mit dem Stabende schiebt er dein Kinn hoch. „Geschult, geehrt, von Gilden gepriesen! Und hier ein Bauernjunge, seit neun Tagen bei uns.“ Errötend steckt der Junge deinen Hut in Brand. Diesmal geht keiner zurück ans Feuer.",
+          "Bis zum Schlusswort kriecht dir eine Zwielicht-Schnecke über den Schoß und lässt ihre Spur zurück. Danach verlosen die Neuen deine Handschuhe und deinen Geldbeutel, und wer den Eid ablegen will, muss über dich hinwegsteigen.",
+          "Elf tun es. Zhai'a Nelhah lebt gerade lange genug, um sie zu zählen. Im Frühjahr gibt es Abtrünnige in jedem Lager des westlichen Hochlands, und Lalai, die in Ul'dah die Berichte liest, fragt nicht mehr, wo Waldeve sich versteckt. Er hat es nicht mehr nötig."
+        ],
+        "title": "Das Schaubild zur Predigt",
+        "reason": "Die Abtrünnigen warben mit dir am Urteilsfels elf neue Jünger an"
+      },
+      "fr": {
+        "background": [
+          "Waldeve et ses mages dissidents prêchent la magie noire à quiconque en a assez d'être faible, et le grimoire de Thal, qu'ils ont volé, donne du poids à leurs paroles. Chassés d'Ishgard par les templiers, ils se sont rabattus sur le Convictoire, un camp de jeunes tueurs de dragons qui ont enterré trop d'amis et qu'un peu de puissance facile pourrait tenter.",
+          "Les soldats ont écouté le sermon, puis sont retournés à leurs feux. Mais Zhai'a Nelhah, le mage blanc qui mène la traque, a su où les prêcheurs étaient partis et s'est rendu seul au bord gelé de la rivière Vivaigue, par crainte de ce qu'ils pourraient déchaîner en vous voyant. Vous le trouvez dans la neige, acculé à l'eau. Le cercle est déjà tracé, et de l'autre côté de l'air, quelque chose pousse pour entrer."
+        ],
+        "defeat": [
+          "Le mage-guerrier combat comme un prêtre à la fête des moissons, les deux bras levés, un œil sur l'assistance. Ses flammes vous repoussent dans le cercle, où le néant attendait. Une chose pareille à un sac mouillé se referme sur vos jambes, une autre, cornue, vous renverse, et quand vous cherchez vos propres forces, elles s'éteignent comme une chandelle dans une cave. « Observez, dit-il à la cantonade. Voilà où mènent les règles. »",
+          "Il tient enfin l'illustration qui manquait à son sermon. On vous charge sur un traîneau, et le soir même, les dissidents se dressent à nouveau entre les tentes du Convictoire, sans invitation, votre corps assis contre un tonneau. Le prêcheur soulève votre bras et le laisse retomber. Du bout du bâton, il vous relève le menton. « Un talent formé, honoré, vanté par les guildes ! Et voici un fils de fermier qui nous a rejoints il y a neuf jours. » Rougissant, le garçon met le feu à votre chapeau. Cette fois, personne ne retourne près des braseros.",
+          "Jusqu'à la fin de la leçon, une vase du néant rampe sur vos genoux en y laissant sa traînée. Puis les nouveaux tirent au sort vos gants et votre bourse, et chacun doit vous enjamber pour venir prêter serment.",
+          "Ils sont onze. Zhai'a Nelhah vit juste assez longtemps pour les compter. Au printemps, chaque camp des Hautes terres a ses dissidents, et Lalai, qui lit les rapports à Ul'dah, ne demande plus où Waldeve se cache. Il n'en a plus besoin."
+        ],
+        "title": "L'illustration du sermon",
+        "reason": "Les dissidents ont fait de vous leur meilleur argument au Convictoire"
+      },
+      "zh": {
+        "background": [
+          "沃尔迪夫和他的叛逆魔道士们四处宣讲黑魔法，专讲给那些受够了自己弱小的人听，而偷来的《札尔之书》就是他们的底气。被神殿骑士团赶出皇都之后，他们盯上了圣菲内雅连队露营地。那里全是亲手埋过太多战友的年轻屠龙者，唾手可得的力量，想必很有吸引力。",
+          "士兵们听完说教，各自回到了篝火旁。可是负责追捕的白魔道士扎伊·阿·奈尔赫打听到那伙人的去向，独自赶往了冰封的奔流江畔，因为他怕对方一见到你，会放出什么收不回去的东西。你找到他时，他已被逼得背靠江水，站在雪地里。法阵早已画好，空气的另一侧，有什么东西正拼命往这边挤。"
+        ],
+        "defeat": [
+          "那名重装魔兵打起仗来，活像丰收祭上的祭司，双臂高举，眼睛总往观众席上瞟。他的火焰把你一步步逼进法阵，虚无早在那里等着。一团湿麻袋似的东西裹住你的双腿，一个长角的东西把你撞翻在地。你伸手去够自己的魔力，它却像地窖里的蜡烛一样，噗地灭了。“都看好了，”他也不知在对谁说，“守规矩的下场，就是这样。”",
+          "他的说教正缺一幅插图，这下有了。你被装上雪橇，当天傍晚，这帮不请自来的人又站到了露营地的帐篷中间，而你靠着一只木桶，端端正正地坐着。传道者抬起你的胳膊，再松手让它掉下去，又用杖尖挑起你的下巴。“受过训练，得过荣誉，行会上下交口称赞，就这副模样！再看看这位，农家的小子，九天前才加入我们。”那小子红着脸，点着了你的帽子。这一回，没有人再回篝火边去。",
+          "直到说教结束，一摊深空淤泥都在你腿上爬来爬去，留下一道道黏痕。随后新人们抽签分了你的手套和钱袋，再一个接一个从你身上跨过去，上前宣誓。",
+          "一共十一个。扎伊·阿·奈尔赫刚好活到数完为止。到了春天，西部高地的每座营地里都有了叛逆者。菈菈伊在乌尔达哈读着一封封报告，不再追问沃尔迪夫躲在哪里。他已经用不着躲了。"
+        ],
+        "title": "说教的插图",
+        "reason": "叛逆魔道士打倒了你，又拿你当活教材招到了十一名新徒"
+      }
+    }
+  },
+  {
+    "battles": [149],
+    "note": "I Could Have Tranced All Night (summoner quest) - the egi of the Ascian of the Twelfth Chalice on the Carteneau Flats",
+    "text": {
+      "en": {
+        "background": [
+          "Y'mhitra has dug an Allagan secret out of her books: a trance that lets a mortal borrow the strength of a primal. For the Ascian who has been hunting along the trade roads of Thanalan, she says, nothing less than Bahamut's will do, and Bahamut's power still hangs over one place only. It is the Carteneau Flats, where the Seventh Umbral Era began and where three Grand Companies now shoot at anyone without a pass.",
+          "Captain Dancing Wolf got you in after dark, against his orders and his better judgment. You have scarcely knelt among the ruins to gather the dreadwyrm's lingering aether when a haughty voice laughs overhead. The Ascian of the Twelfth Chalice has no wish to see you finish. He opens his hands, and out step fire, stone and wind, Ifrit, Titan and Garuda, each no taller than a cottage and all of them obedient."
+        ],
+        "defeat": [
+          "You need silence, and they are three noisy children. Every time you find the thread of the trance, a claw of fire plucks you out of it, a fist of stone puts you back down, and a gust turns you on your head. Then the power of Bahamut does come, all at once and not as invited, goes through you like lightning through a wet rope, and leaves. “Did I not say so?” asks the Ascian, almost kindly.",
+          "He has no more use for you, but he lets the egi have their game. Garuda's whirls you up, Titan's bats you across the field, Ifrit's catches you, drops you because you are still smoking, and the round begins again. Y'mhitra's notes, which explained it all so well, drift down around you as ash. At last their master snaps his fingers. The toys vanish, and the one they were playing with does not.",
+          "At dawn patrols arrive from three directions. The Maelstrom prods you with a boot and declares you a Flame. The Flames look the other way, since Captain Wolf was never here. The Twin Adder notes that the deceased is trespassing. Nobody wants to fill in the form, so each plants a little flag beside you to mark where its responsibility ends, and they go back to shooting at each other over your head.",
+          "Dancing Wolf loses his rank, Y'mhitra her name among scholars, and the art of summoning what little trust it had regained. On the roads of Thanalan the Ascian collects his dead unhurried, like a man with the whole season before him."
+        ],
+        "title": "Nobody's Casualty",
+        "reason": "Three egi tossed you about, and three armies refused to claim you"
+      },
+      "ja": {
+        "background": [
+          "ヤ・ミトラが書物の底から、古代アラグの秘術を掘り当てた。人の身に蛮神の力を宿す「トランス」である。ザナラーンの街道に出没するアシエンに抗うなら、借りる力はバハムートでなければ足りない。そして、その力がいまも漂う場所はひとつだけ。第七霊災の始まりの地、三つのグランドカンパニーが睨み合い、許可証のない者には矢が飛んでくるカルテノー平原だ。",
+          "ダンシング・ウルフ大闘士は命令にも良識にも背いて、夜陰に紛れてあなたを送り込んだ。遺跡の間に膝をつき、残されたエーテルを手繰り寄せ始めた、そのとき。頭上で尊大な声が笑う。十二杯のアシエンに、儀式を見届けてやるつもりはない。開いた両手から、炎と岩と風が歩み出た。イフリート、タイタン、ガルーダ。小屋ほどの背丈の、従順なエギたちである。"
+        ],
+        "defeat": [
+          "必要なのは静けさだった。だが相手は、騒々しい三人の子供だ。トランスの糸口を掴むたび、炎の爪に引き剥がされ、岩の拳に沈められ、風に逆さにされる。それでも力は来た。招いた形とは違い、一度に、濡れ縄を走る稲妻のようにあなたの中を通り抜け、そのまま去っていった。「だから言ったであろう」。アシエンの声は、優しくさえあった。",
+          "用は済んだが、男はエギたちに少し遊ぶことを許した。ガルーダが巻き上げ、タイタンが平原の端まで打ち返し、受け止めたイフリートは、まだ煙が出ているといって取り落とす。それからもう一巡。すべてを見事に説明していたヤ・ミトラの覚え書きが、灰になって降ってきた。やがて主が指を鳴らすと、玩具は消えた。遊ばれていたほうは、その場に残った。",
+          "夜明けに、三方から巡回がやって来た。黒渦団は爪先でつつき、これは不滅隊だと言う。不滅隊は目を逸らす。ウルフ大闘士は、ここには来ていないことになっている。双蛇党は、故人は不法侵入中であると書き留めた。書類を作りたい者はいない。各々が、うちの担当はここまでと、あなたの脇に小さな旗を立て、頭越しの撃ち合いに戻っていった。",
+          "ダンシング・ウルフは階級を、ヤ・ミトラは学者としての名を、召喚士の術は取り戻しかけた信用を失った。ザナラーンの街道では、アシエンが屍を集めている。慌てる様子もなく、まだ季節はたっぷり残っているとでもいうように。"
+        ],
+        "title": "引き取り手なし",
+        "reason": "三体のエギに弄ばれたうえ、三国の軍いずれにも引き取りを拒まれた"
+      },
+      "de": {
+        "background": [
+          "Y'mhitra hat aus ihren Büchern ein allagisches Geheimnis ausgegraben: eine Trance, in der sich Sterbliche die Kraft eines Primae leihen. Gegen den Ascian, der an den Handelsstraßen Thanalans jagt, genüge nur Bahamut, sagt sie. Und dessen Macht hängt nur noch über einem einzigen Ort, der Carteneauer Heide, wo die Siebte Katastrophe ihren Anfang nahm und wo heute drei Staatliche Gesellschaften auf jeden schießen, der keinen Passierschein hat.",
+          "Tanzender Wolf hat euch nach Einbruch der Nacht eingeschleust, gegen seine Befehle und gegen alle Vernunft. Kaum kniest du zwischen den Ruinen, um den verbliebenen Äther des Drachen zu sammeln, da lacht über dir eine hochmütige Stimme. Der Ascian des Zwölften Kelchs will dich nicht fertig werden lassen. Er öffnet die Hände, und heraus treten Feuer, Stein und Wind: Ifrit, Titan und Garuda, kaum größer als eine Hütte und aufs Wort gehorsam."
+        ],
+        "defeat": [
+          "Du brauchst Stille, und sie sind drei lärmende Kinder. Sooft du den Faden der Trance zu fassen bekommst, zupft dich eine Feuerkralle heraus, eine Steinfaust drückt dich nieder, und eine Böe stellt dich auf den Kopf. Dann kommt Bahamuts Kraft doch noch, auf einmal und ganz anders als gerufen. Sie fährt durch dich wie der Blitz durch ein nasses Seil und ist fort. „Habe ich es nicht gesagt?“, fragt der Ascian beinahe freundlich.",
+          "Er braucht dich nicht mehr, aber er gönnt den Egis ihr Spiel. Garuda wirbelt dich hoch, Titan schlägt dich quer über das Feld, Ifrit fängt dich auf, lässt dich fallen, weil du noch qualmst, und die Runde beginnt von vorn. Y'mhitras Notizen, die alles so schön erklärt hatten, rieseln als Asche auf dich herab. Endlich schnippt der Meister mit den Fingern. Die Spielgefährten verschwinden. Das Spielzeug bleibt liegen.",
+          "Im Morgengrauen kommen Patrouillen aus drei Richtungen. Der Mahlstrom stößt dich mit dem Stiefel an und erklärt dich zur Sache der Unsterblichen. Die schauen weg, denn Tanzender Wolf ist ja nie hier gewesen. Die Morgenviper vermerkt, dass sich die verstorbene Person unbefugt aufhält. Keiner will das Formular ausfüllen. Also steckt jeder ein Fähnchen neben dich, um zu zeigen, wo seine Zuständigkeit endet, und dann schießen sie über deinen Kopf hinweg weiter.",
+          "Tanzender Wolf verliert seinen Rang, Y'mhitra ihren Ruf unter den Gelehrten und die Beschwörung das bisschen Vertrauen, das sie zurückgewonnen hatte. Auf den Straßen Thanalans sammelt der Ascian seine Toten ein, ohne Eile, wie jemand, der noch die ganze Saison vor sich hat."
+        ],
+        "title": "Niemand zuständig",
+        "reason": "Drei Egis spielten mit dir, und drei Armeen wollten dich nicht haben"
+      },
+      "fr": {
+        "background": [
+          "Y'mhitra a exhumé de ses livres un secret allagois : une transe qui permet aux mortels d'emprunter la force d'un Primordial. Face à l'Ascien qui rôde sur les routes du Thanalan, dit-elle, il ne faut pas moins que Bahamut, et sa puissance ne flotte plus qu'en un seul lieu. C'est la plaine de Carteneau, où tout un âge a pris fin et où trois grandes compagnies tirent aujourd'hui sur quiconque se présente sans laissez-passer.",
+          "Le capitaine Dancing Wolf vous y a fait entrer de nuit, contre ses ordres et contre tout bon sens. À peine à genoux entre les ruines, vous commencez à recueillir l'éther du dragon quand une voix hautaine éclate de rire. L'Ascien de la douzième coupe n'entend pas vous laisser finir. Il ouvre les mains, et il en sort du feu, de la pierre et du vent : Ifrit, Titan et Garuda, pas plus hauts qu'une chaumière, et parfaitement dociles."
+        ],
+        "defeat": [
+          "Il vous faudrait du silence, et voilà trois enfants turbulents. Chaque fois que vous saisissez le fil de la transe, une griffe de feu vous en arrache, un poing de pierre vous plaque au sol et une bourrasque vous met la tête en bas. La force de Bahamut finit pourtant par venir, d'un seul coup, sans égard pour l'invitation. Elle vous traverse comme la foudre une corde mouillée, puis s'en va. « Ne l'avais-je pas dit ? » demande l'Ascien, presque gentiment.",
+          "Il n'a plus besoin de vous, mais il accorde aux Egis leur récréation. Garuda vous fait tournoyer, Titan vous renvoie à l'autre bout de la plaine, Ifrit vous attrape, vous lâche parce que vous fumez encore, et la partie recommence. Les notes d'Y'mhitra, qui expliquaient si bien la marche à suivre, retombent sur vous en cendres. Enfin le maître claque des doigts. Les joueurs disparaissent, le jouet reste.",
+          "À l'aube, des patrouilles arrivent de trois côtés. Le Maelstrom vous pousse de la botte et vous attribue aux Immortels. Les Immortels regardent ailleurs, car Dancing Wolf n'est jamais venu ici. Les Deux Vipères notent que la dépouille se trouve en infraction. Personne ne veut remplir le formulaire. Chacun plante donc un petit drapeau près de vous, pour montrer où s'arrête sa responsabilité, et les tirs reprennent au-dessus de votre tête.",
+          "Dancing Wolf perd son grade, Y'mhitra son nom parmi les savants, et l'art des invocateurs le peu de confiance qu'il avait regagnée. Sur les routes du Thanalan, l'Ascien ramasse ses morts sans se presser, comme quelqu'un qui a toute la saison devant lui."
+        ],
+        "title": "Un corps à personne",
+        "reason": "Trois Egis ont joué avec vous, et trois armées ont refusé votre corps"
+      },
+      "zh": {
+        "background": [
+          "雅·蜜特拉从故纸堆里翻出了一项古代亚拉戈的秘术：让凡人之身借用蛮神之力的“龙神附体”。要对付在萨纳兰商道上出没的那个无影，她说，非得借巴哈姆特的力量不可。而那股力量如今只残留在一个地方，加尔提诺平原。第七灵灾从那里开始，如今三国的大国防联军在那里对峙，见到没有通行证的人就开火。",
+          "丹兴·伍尔夫违背了命令，也违背了理智，趁着夜色把你送了进去。你刚在废墟间跪下，开始收拢龙神残存的以太，头顶就响起一阵傲慢的笑声。十二圣杯无影可不打算看你完成仪式。他摊开双手，火、岩、风从掌中走了出来：伊弗利特、泰坦、迦楼罗，个头不过一间小屋那么高，却个个听话得很。"
+        ],
+        "defeat": [
+          "你需要的是安静，来的却是三个吵闹的孩子。每当你摸到一点附体的头绪，火爪就把你拎出来，石拳把你按下去，再来一阵风让你头脚倒转。后来巴哈姆特的力量还是来了，一股脑地来，压根不管你请的是什么，像闪电穿过湿绳子一样从你身上过了一遍，然后走了。“我不是早说过吗？”无影的语气几乎称得上和蔼。",
+          "他已经用不着你了，不过还是准许这几个灵玩一会儿。迦楼罗把你卷上天，泰坦一巴掌把你扇到平原另一头，伊弗利特接住你，嫌你还在冒烟，又把你丢下，然后再来一轮。雅·蜜特拉那份把步骤写得明明白白的笔记，化成灰飘落在你身上。最后主人打了个响指，玩的都不见了，被玩的还躺在原地。",
+          "天亮时，三支巡逻队从三个方向走来。黑涡团用靴子捅了捅你，说这是恒辉队的人。恒辉队把脸扭到一边，因为伍尔夫队长从来没有来过这里。双蛇党记录道：死者属于非法闯入。谁都不想填那张表，于是各自在你身边插了一面小旗，表明自家的责任到此为止，然后隔着你的脑袋继续对射。",
+          "丹兴·伍尔夫丢了军衔，雅·蜜特拉丢了学者的名声，召唤之术刚刚挽回的那点信任也没有了。而在萨纳兰的商道上，无影仍在收集他的尸体，不慌不忙，仿佛整个季节都还长着呢。"
+        ],
+        "title": "无人认领",
+        "reason": "三只灵拿你抛着玩，三国的军队谁也不肯认领你"
+      }
+    }
+  },
+  {
+    "battles": [125],
+    "note": "This Little Sword of Mine (paladin quest) - Solkzagyl the Loyal at Lancegate",
+    "text": {
+      "en": {
+        "background": [
+          "In the grave of Solkzagyl, once captain of the Sultansworn, you found no captain, only a surcoat. Now the dead man himself stands before Lancegate in the snow. He staged his own end, left a trail of riddles and let young Constaint grieve for him, all to raise up one true paladin. Oathkeeper, the holy sword stolen while it was in his charge, has been in his hands for some time. He kept quiet about it because it will not shine.",
+          "You have already beaten Constaint, as two souls at odds demanded. Jenlyns has come from Ul'dah for the sword, and old Papashan looks on. But Solkzagyl, who served thirty years and saw the blade light up exactly once, will give it to no one he has not tested himself. He buckles on his old armor. If your oath is the stronger, he says, the steel will know."
+        ],
+        "defeat": [
+          "He does not hate you, and that makes it worse. He fights as he once drilled recruits, explaining nothing, finding the gap in your guard and touching it, then again, a little harder, waiting for you to close it. You do not. After the tenth time he sighs. The eleventh lays you face down in the snow, and when you push yourself up he simply sets a foot on your shoulder until you stop trying.",
+          "“Hold it,” he says, and puts Oathkeeper into your hands regardless. All of them watch. Papashan has taken off his hat. The blade stays as gray as a kitchen knife. It stays gray when you raise it, gray when you plead with it under your breath, and somewhere behind you Constaint, whom you beat an hour ago, begins to understand what he lost to. Jenlyns clears his throat and takes the sword from you by the wrong end, so that you need not let go of it slowly.",
+          "Then comes the part with the forms. A free paladin who fails the captain's test may not wear the soul of one. Solkzagyl unfastens the crystal himself, as gently as one takes a knife from a child. They leave you your cloak, because it is cold. You follow them to Falcon's Nest twenty paces behind, carrying the baggage, and at the gate the guards ask Jenlyns whether the porter is with him.",
+          "Solkzagyl never speaks of you with anger. He speaks of you as an example, which is taught to this day. The holy sword hangs dark in Ul'dah, the Sultansworn guard it out of habit, and each new recruit is told that once, at Lancegate, they all truly hoped."
+        ],
+        "title": "The Sword Stayed Gray",
+        "reason": "Solkzagyl took back your soul crystal and let you carry the luggage"
+      },
+      "ja": {
+        "background": [
+          "銀冑団の元総長ソルクザギルの墓を掘り返しても、出てきたのは陣羽織だけだった。そして今、死んだはずの本人が、雪の槍峡門に立っている。己の死を装い、謎めいた足跡を残し、若いコンスタンを悲しませたのも、すべてはひとりの「真の騎士」を生み出すためだった。自らの在任中に奪われた聖剣「オウスキーパー」は、とうに取り戻していた。黙っていたのは、剣が光らないからだ。",
+          "相容れぬ魂は剣で決着をつけるほかなく、コンスタンとの勝負はもうついた。ウルダハからは聖剣を求めてジェンリンスが駆けつけ、老騎士パパシャンも見守っている。だが、三十年仕え、剣が輝くのをただ一度しか見なかった男は、己の手で確かめぬ者に託すつもりはない。ソルクザギルは古い鎧の帯を締めた。お前の誓いが勝るなら、鋼がそれを知るだろう、と。"
+        ],
+        "defeat": [
+          "憎まれていないことが、かえってこたえた。ソルクザギルは昔、新兵に稽古をつけたときのように戦う。何も説かず、構えの隙を見つけて軽く突き、少し強めにもう一度突き、あなたが塞ぐのを待つ。塞げない。十度目に、ため息が聞こえた。十一度目で雪に顔から倒れ、起き上がろうとすると、肩に足が置かれた。諦めるまで、ただ静かに置かれていた。",
+          "「持ってみよ」。それでも彼は聖剣をあなたの手に握らせた。誰もが見つめ、パパシャンは帽子を取っている。刃は台所の包丁のような灰色のままだった。掲げても灰色、小声で頼み込んでも灰色。一時間前にあなたに負けたコンスタンが、自分は何に負けたのかを悟り始めていた。ジェンリンスが咳払いをし、刃のほうを掴んで剣を引き取った。あなたが名残惜しげに手放さずに済むように。",
+          "続いて手続きの話になった。総長の試しに落ちた自由騎士は、騎士の魂を帯びてはならない。ソルクザギルはクリスタルを自ら外した。幼子の手から刃物を取り上げるような、優しい手つきで。寒いからと、外套だけは残してくれた。ファルコンネストまでは、荷物を担いで二十歩うしろをついていく。門衛がジェンリンスに尋ねた。「その荷運びも、お連れですか」。",
+          "ソルクザギルが怒りを込めてあなたを語ることは、一度もない。ひとつの例として語るだけで、その例はいまも教練で使われている。聖剣はウルダハで暗いまま壁に掛かり、銀冑団は習慣でそれを守っている。新入りは必ず聞かされる。槍峡門で一度だけ、皆が本気で期待したことがあるのだ、と。"
+        ],
+        "title": "光らぬ聖剣",
+        "reason": "ソルクザギルに魂のクリスタルを返上させられ、荷物持ちで帰った"
+      },
+      "de": {
+        "background": [
+          "Im Grab von Solkzagyl, dem einstigen Hauptmann der Palastwache, lag kein Hauptmann, nur ein Waffenrock. Nun steht der Tote leibhaftig vor dem Lanzentor im Schnee. Er hat sein Ende vorgetäuscht, Rätsel gestreut und den jungen Constaint um sich trauern lassen, alles, um einen einzigen wahren Paladin hervorzubringen. Die Eidklinge, die unter seiner Obhut gestohlen wurde, hat er längst wieder. Er hat geschwiegen, weil sie nicht leuchtet.",
+          "Constaint hast du bereits besiegt, wie es zwei unvereinbare Seelen verlangen. Jenlyns ist aus Ul'dah gekommen, um das Schwert zu holen, der alte Papashan sieht zu. Doch Solkzagyl, der dreißig Jahre diente und die Klinge ein einziges Mal strahlen sah, gibt sie niemandem, den er nicht selbst geprüft hat. Er schnallt sich die alte Rüstung um. Ist dein Eid der stärkere, sagt er, dann wird der Stahl es wissen."
+        ],
+        "defeat": [
+          "Er hasst dich nicht, und das macht es schlimmer. Er kämpft, wie er früher Rekruten drillte: Er erklärt nichts, findet die Lücke in deiner Deckung, tippt sie an, dann noch einmal, etwas fester, und wartet, dass du sie schließt. Du schließt sie nicht. Beim zehnten Mal seufzt er. Beim elften liegst du mit dem Gesicht im Schnee, und als du dich hochstemmst, stellt er dir schlicht den Fuß auf die Schulter, bis du es bleiben lässt.",
+          "„Nimm sie“, sagt er und legt dir die Eidklinge trotzdem in die Hände. Alle schauen hin. Papashan hat den Hut abgenommen. Die Klinge bleibt grau wie ein Küchenmesser. Sie bleibt grau, als du sie hebst, und grau, als du ihr leise gut zuredest, und hinter dir begreift Constaint, den du vor einer Stunde besiegt hast, allmählich, gegen wen er da verloren hat. Jenlyns räuspert sich und nimmt dir das Schwert am falschen Ende ab, damit du es nicht zögernd loslassen musst.",
+          "Dann kommt der förmliche Teil. Wer an der Prüfung des Hauptmanns scheitert, darf den Jobkristall eines Paladins nicht tragen. Solkzagyl löst ihn eigenhändig, so sanft, wie man einem Kind die Schere wegnimmt. Den Umhang lassen sie dir, weil es kalt ist. Bis Falkenhorst gehst du zwanzig Schritte hinter ihnen und trägst das Gepäck, und am Tor fragt die Wache Jenlyns, ob der Lastenträger zu ihm gehört.",
+          "Solkzagyl spricht nie im Zorn von dir. Er spricht von dir als Beispiel, und es wird bis heute unterrichtet. Die Eidklinge hängt dunkel in Ul'dah, die Palastwache bewacht sie aus Gewohnheit, und jedem Neuling erzählt man, dass sie einmal, am Lanzentor, alle ehrlich gehofft haben."
+        ],
+        "title": "Die Klinge blieb grau",
+        "reason": "Solkzagyl nahm dir den Jobkristall ab und ließ dich das Gepäck tragen"
+      },
+      "fr": {
+        "background": [
+          "Dans la tombe de Solkzagyl, jadis capitaine des casques d'argent, il n'y avait pas de capitaine, rien qu'un surcot. Et voici le mort en personne, debout dans la neige devant la Lanceporte. Il a feint sa fin, semé des énigmes et laissé le jeune Constaint le pleurer, tout cela pour faire naître un seul véritable paladin. L'Épée sacrée, volée du temps où il en avait la charge, il l'a retrouvée depuis longtemps. S'il s'est tu, c'est qu'elle refuse de briller.",
+          "Vous avez déjà vaincu Constaint, comme l'exigeaient vos deux âmes inconciliables. Jenlyns est venu d'Ul'dah réclamer l'épée, et le vieux Papashan observe. Mais Solkzagyl, qui a servi trente ans et n'a vu luire la lame qu'une seule fois, ne la remettra à personne sans l'avoir éprouvé de sa main. Il boucle son ancienne armure. Si votre serment est le plus fort, dit-il, l'acier le saura."
+        ],
+        "defeat": [
+          "Il ne vous hait pas, et c'est bien le pire. Il se bat comme il dressait autrefois les recrues, sans rien expliquer : il trouve la faille dans votre garde, la touche, la touche encore, un peu plus fort, et attend que vous la fermiez. Vous ne la fermez pas. À la dixième fois, il soupire. La onzième vous étend face contre neige, et quand vous voulez vous relever, il vous pose simplement un pied sur l'épaule jusqu'à ce que vous renonciez.",
+          "« Tenez-la », dit-il, et il vous met malgré tout l'Épée sacrée entre les mains. Tous regardent. Papashan s'est découvert. La lame reste grise comme un couteau de cuisine. Grise quand vous la levez, grise quand vous la suppliez à voix basse, et derrière vous, Constaint, que vous avez battu une heure plus tôt, commence à comprendre à qui il a cédé. Jenlyns se racle la gorge et reprend l'épée par le mauvais bout, pour vous épargner de la lâcher lentement.",
+          "Viennent ensuite les formalités. Quiconque échoue devant le capitaine ne peut porter le cristal d'un paladin. Solkzagyl le détache lui-même, avec la douceur qu'on met à retirer un couteau à un enfant. On vous laisse votre cape, parce qu'il fait froid. Jusqu'au Nid du faucon, vous suivez à vingt pas en portant les bagages, et à la porte, la garde demande à Jenlyns si le porteur est avec lui.",
+          "Solkzagyl ne parle jamais de vous avec colère. Il vous cite en exemple, et l'exemple s'enseigne encore. L'Épée sacrée pend, éteinte, à Ul'dah, on la garde par habitude, et l'on raconte à chaque recrue qu'un jour, à la Lanceporte, tout le monde y avait vraiment cru."
+        ],
+        "title": "L'épée est restée grise",
+        "reason": "Solkzagyl a repris votre cristal et vous a laissé porter les bagages"
+      },
+      "zh": {
+        "background": [
+          "银胄团前总长索尔克扎吉尔的坟墓里没有总长，只有一件战袍。而现在，这个死人正好端端地站在枪峡门前的雪地里。他假造自己的死，布下重重谜题，任由年轻的康斯坦为他伤心，全都是为了造就一位真正的骑士。当年在他手上失窃的圣剑，他其实早已寻回。他之所以只字不提，是因为那把剑不肯发光。",
+          "两个无法相容的灵魂必须分出高下，所以你已经打败了康斯坦。杰林斯从乌尔达哈赶来讨要圣剑，老骑士帕帕夏恩在一旁看着。可是这个效力三十年、只见过剑刃亮起一次的男人，绝不会把它交给自己没有亲手试过的人。索尔克扎吉尔扣好了旧日的铠甲。若你的誓言更坚定，他说，钢铁自会知道。"
+        ],
+        "defeat": [
+          "他并不恨你，这反而更难受。他打起来就像当年操练新兵，什么也不解释，只是找出你架势里的破绽，轻轻点一下，再稍重地点一下，等着你自己把它补上。你没能补上。到第十次，他叹了口气。第十一次，你脸朝下栽进雪里。你想撑起身子，他便把一只脚踩在你肩上，不轻不重，直到你不再挣扎。",
+          "“拿着。”他还是把圣剑放进了你手里。所有人都看着，帕帕夏恩连帽子都摘了。剑刃灰蒙蒙的，像一把菜刀。你举起它，是灰的；你压低声音求它，还是灰的。一小时前刚刚输给你的康斯坦站在你身后，渐渐明白自己究竟输给了什么。杰林斯清了清嗓子，抓着剑刃那一头把剑接了过去，好让你不必恋恋不舍地松手。",
+          "接下来是手续。没能通过总长考验的自由骑士，不得佩戴骑士的灵魂水晶。索尔克扎吉尔亲手把它解了下来，动作轻柔得像是从小孩手里拿走剪刀。因为天冷，他们给你留了斗篷。去隼巢的路上，你扛着行李，跟在二十步开外。到了门口，卫兵问杰林斯：“那个挑夫，也是跟您一起的吗？”",
+          "索尔克扎吉尔提起你时从不动怒，只是拿你举例，这个例子至今还在课上讲。圣剑黯淡无光地挂在乌尔达哈，银胄团出于习惯守着它。每个新兵都会听说，在枪峡门，曾经有那么一次，大家是真的抱过希望的。"
+        ],
+        "title": "圣剑没有亮",
+        "reason": "索尔克扎吉尔收回了你的灵魂水晶，让你扛着行李走回去"
+      }
+    }
+  },
+  {
+    "battles": [132],
+    "note": "Appetite for Destruction (monk quest) - H'raha Tia, master of the sect of shadow",
+    "text": {
+      "en": {
+        "background": [
+          "When the Fist of Rhalgr still stood, its monks were divided into light and shadow. H'raha Tia is the last master of the shadow, and he knows only one way to open the chakra: two monks fight until one is dead, and the survivor is richer. He raised D'zentsa and O'tchakha as sisters so that one day they could do this to each other.",
+          "They refused, and so he took D'zentsa to the ruins in southern Thanalan. O'tchakha offered you her own life on the spot, so that the last of your fourteen chakra might open in time. Widargelt would not hear of it. He believes that friends can do what killers cannot, and he means to prove it today with you as the evidence. H'raha Tia listens to his plea for peace in silence, flexing his fingers one by one."
+        ],
+        "defeat": [
+          "The last chakra does not open. You feel it, a door at the bottom of the spine with someone's shoulder against it, and that shoulder is his. H'raha Tia strikes you seven times in one breath, and each blow puts out a light you spent years kindling. Then he lays his palm on your chest, like a man warming his hand at a stove, and takes what is left. “Comradeship,” he remarks, flushed with your strength. “I do hope the Destroyer was watching.”",
+          "He had ordered his pupils to take you alive, and there was a reason. Rhalgr's faithful need something to hit. They lash you upright to a broken pillar outside the ruins, in the place where the old practice post has rotted away, and the novices line up. Wrist, elbow, knee. The master walks behind them correcting their stance, and now and then shifts you a hand's breadth to the left, where the light is better.",
+          "Widargelt is made to count the strokes aloud. Whenever his voice fails, they begin again at one. In the evening your hand wraps are unwound and given to the best pupil, and the worst is sent to sweep up around you.",
+          "So the proof has been delivered, only not Widargelt's. D'zentsa and O'tchakha are led to the circle the next morning, and neither refuses any more. One of them comes back. Little Ala Mhigo hears drums in the south every night that winter, and young people with nothing to lose set out to learn from a master who keeps his promises."
+        ],
+        "title": "A Post to Practice On",
+        "reason": "H'raha Tia drained your chakra and gave you to his novices to hit"
+      },
+      "ja": {
+        "background": [
+          "ラールガー星導教がまだあった頃、モンクは陽と陰の流派に分かれていた。ハ・ラハ・ティアは、陰の流派最後の師範である。この男が知るチャクラの開き方はひとつしかない。モンクふたりが死ぬまで拳を交え、生き残ったほうが豊かになる。デ・ゼンツァとオ・チャクハを姉妹同然に育てたのも、いつか互いにそれをさせるためだった。",
+          "ふたりは拒み、デ・ゼンツァは南ザナラーンの遺跡へ連れ去られた。オ・チャクハは、あなたの最後のチャクラが間に合うように、自分の命を使ってくれと申し出た。ウィダルゲルトは聞き入れない。殺し合いにできぬことが、仲間にはできる。今日それを証明するつもりなのだ、あなたを証として。和解を説くその声を、ハ・ラハ・ティアは指を一本ずつ鳴らしながら、黙って聞いている。"
+        ],
+        "defeat": [
+          "最後のチャクラは開かない。背骨の底に扉があり、向こうから誰かが肩で押さえている。その肩が、ハ・ラハ・ティアだった。一息に七つの打撃が入り、ひとつごとに、何年もかけて灯した光が消えていく。それから男は、竈で手を温めるようにあなたの胸へ掌を当て、残りを吸い上げた。「仲間、か」。奪った力で頬を上気させて言う。「破壊神も、ご覧になっていればよいが」。",
+          "生け捕りにせよと命じたのには理由があった。ラールガーの徒には、打つものが要る。遺跡の外、古い打ち込み柱が朽ちた場所に、あなたは折れた石柱へ立ったまま縛りつけられ、門弟たちが列を作った。手首、肘、膝。師範は後ろを歩いて構えを直してやり、ときどき、もっと日当たりのよいほうへと、あなたを拳ひとつ分ずらす。",
+          "数を数えるのはウィダルゲルトの役目だった。声が詰まるたび、一からやり直しになる。夕方、拳の布がほどかれ、いちばん出来のよい弟子に与えられた。いちばん出来の悪い弟子は、あなたの足元の掃除を言いつけられた。",
+          "こうして証明は果たされた。ただし、ウィダルゲルトの望んだものとは逆の証明である。翌朝、デ・ゼンツァとオ・チャクハが輪の中へ導かれ、もうどちらも拒まなかった。戻ってきたのは、ひとり。その冬、リトルアラミゴでは毎晩南から太鼓が聞こえ、失うもののない若者たちが、約束を守る師のもとへ発っていった。"
+        ],
+        "title": "打ち込み柱の代わり",
+        "reason": "ハ・ラハ・ティアにチャクラを吸われ、門弟の打ち込み台にされた"
+      },
+      "de": {
+        "background": [
+          "Als es die Faust Rhalgrs noch gab, teilten sich ihre Mönche in Licht und Schatten. H'raha Tia ist der letzte Meister der Schattensekte, und er kennt nur einen Weg, die Chakren zu öffnen: Zwei Mönche kämpfen, bis einer tot ist, und der andere ist danach reicher. D'zentsa und O'tchakha hat er wie Schwestern großgezogen, damit sie das eines Tages miteinander tun.",
+          "Sie weigerten sich, und so verschleppte er D'zentsa zu den Ruinen im südlichen Thanalan. O'tchakha bot dir auf der Stelle ihr Leben an, damit sich das letzte deiner vierzehn Chakren rechtzeitig öffnet. Widargelt will davon nichts wissen. Er glaubt, dass Freunde können, was Mörder nicht können, und du sollst heute der Beweis sein. H'raha Tia hört sich sein Friedensangebot schweigend an und lässt dabei einen Finger nach dem anderen knacken."
+        ],
+        "defeat": [
+          "Das letzte Chakra öffnet sich nicht. Du spürst es, eine Tür am unteren Ende des Rückgrats, gegen die sich jemand mit der Schulter stemmt, und diese Schulter gehört ihm. H'raha Tia trifft dich siebenmal in einem Atemzug, und jeder Schlag löscht ein Licht, an dem du Jahre gearbeitet hast. Dann legt er dir die Hand auf die Brust wie an einen warmen Ofen und holt sich den Rest. „Kameradschaft“, bemerkt er, gerötet von deiner Kraft. „Hoffentlich hat Rhalgr zugesehen.“",
+          "Lebend sollten seine Schüler dich fangen, und das hatte einen Grund. Wer Rhalgr dient, braucht etwas zum Draufschlagen. Sie binden dich aufrecht an eine geborstene Säule vor den Ruinen, dort, wo der alte Übungspfahl verrottet ist, und die Novizen stellen sich an. Handgelenk, Ellbogen, Knie. Der Meister geht hinter ihnen auf und ab, verbessert ihre Haltung und rückt dich ab und zu eine Handbreit nach links, wo das Licht besser ist.",
+          "Widargelt muss laut mitzählen. Jedes Mal, wenn ihm die Stimme versagt, fangen sie wieder bei eins an. Am Abend wickelt man dir die Handbinden ab, schenkt sie dem besten Schüler und schickt den schlechtesten, um dich herum zu fegen.",
+          "Der Beweis ist also erbracht, nur nicht der von Widargelt. Am nächsten Morgen führt man D'zentsa und O'tchakha in den Kreis, und keine weigert sich mehr. Eine kommt zurück. In Klein-Ala Mhigo hört man in jenem Winter jede Nacht Trommeln aus dem Süden, und wer jung ist und nichts zu verlieren hat, macht sich auf zu einem Meister, der seine Versprechen hält."
+        ],
+        "title": "Der neue Übungspfahl",
+        "reason": "H'raha Tia nahm dir die Chakren und ließ Novizen an dir üben"
+      },
+      "fr": {
+        "background": [
+          "Au temps où le Poing de Rhalgr existait encore, ses moines se partageaient entre lumière et ombre. H'raha Tia est le dernier maître de l'ombre, et il ne connaît qu'une façon d'ouvrir les chakras : deux moines se battent jusqu'à la mort de l'un, et l'autre en sort enrichi. S'il a élevé D'zentsa et O'tchakha comme deux sœurs, c'est pour qu'un jour elles s'infligent cela.",
+          "Elles ont refusé, et il a emmené D'zentsa dans les ruines du Thanalan méridional. O'tchakha vous a offert sa vie sur-le-champ, pour que le dernier de vos quatorze chakras s'ouvre à temps. Widargelt n'a rien voulu entendre. Il croit que des amis peuvent ce que des tueurs ne peuvent pas, et il compte le prouver aujourd'hui grâce à vous. H'raha Tia écoute son appel à la paix en silence, en faisant craquer ses doigts l'un après l'autre."
+        ],
+        "defeat": [
+          "Le dernier chakra ne s'ouvre pas. Vous le sentez, une porte tout en bas de l'échine que quelqu'un retient de l'épaule, et cette épaule est la sienne. H'raha Tia vous frappe sept fois en un souffle, et chaque coup éteint une lumière que vous aviez mis des années à allumer. Puis il pose la paume sur votre poitrine, comme on se chauffe la main à un poêle, et prend ce qui reste. « La camaraderie, observe-t-il, tout coloré de votre force. J'espère que le Destructeur regardait. »",
+          "S'il avait ordonné qu'on vous prenne en vie, c'est que les fidèles de Rhalgr ont besoin de frapper quelque chose. On vous attache debout à une colonne brisée, devant les ruines, là où le vieux poteau d'entraînement a pourri, et les novices font la queue. Poignet, coude, genou. Le maître passe derrière eux, corrige une posture et, de temps à autre, vous décale d'une main vers la gauche, où la lumière est meilleure.",
+          "Widargelt doit compter les coups à voix haute. Chaque fois que la voix lui manque, on reprend à un. Le soir, on déroule vos bandages pour les offrir au meilleur élève, et l'on envoie le plus mauvais balayer autour de vous.",
+          "La preuve est donc faite, mais ce n'est pas celle de Widargelt. Le lendemain, on conduit D'zentsa et O'tchakha dans le cercle, et aucune ne refuse plus. Une seule revient. Cet hiver-là, à Petite Ala Mhigo, on entend chaque nuit des tambours au sud, et les jeunes qui n'ont rien à perdre partent chez un maître qui tient ses promesses."
+        ],
+        "title": "Le poteau d'exercice",
+        "reason": "H'raha Tia a vidé vos chakras et vous a prêté à ses novices"
+      },
+      "zh": {
+        "background": [
+          "拉尔戈星导教还在的时候，武僧分为阳与阴两派。赫·拉哈·提亚是阴之流派最后的师父，他只认一种打开脉轮的办法：两名武僧打到其中一人断气，活下来的那个便更上一层。他把德·杰恩茶和奥·夏可哈当作姐妹养大，就是为了有朝一日让她们这样对待彼此。",
+          "两人不肯，于是他把德·杰恩茶掳到了南萨纳兰的遗迹。奥·夏可哈当场就要把自己的命交给你，好让你十四个脉轮里的最后一个及时打开。维达盖尔特坚决不答应。他相信同伴能做到杀戮做不到的事，今天就要证明给人看，而你就是他的证据。他苦口婆心地劝和时，赫·拉哈·提亚一言不发地听着，把指节一根一根捏得咔咔响。"
+        ],
+        "defeat": [
+          "最后的脉轮没有打开。你感觉得到它，脊骨最底下有一扇门，有人从另一边用肩膀死死顶着，那正是他的肩膀。赫·拉哈·提亚一口气打出七拳，每一拳都熄灭一盏你花了多年才点亮的灯。然后他把手掌按在你胸口，像在炉子边烤火似的，把剩下的也取走了。“同伴之情。”他满面红光，用的全是你的力气，“但愿破坏神刚才在看。”",
+          "他下令留活口，自有用处。信奉拉尔戈的人，总得有个东西可打。遗迹外面那根练功的木桩早已朽烂，他们便把你直挺挺地绑在旁边的断石柱上，徒弟们排起了长队。手腕，手肘，膝盖。师父踱着步在后面纠正姿势，偶尔伸手把你往左挪一掌，那边光线好些。",
+          "报数的差事派给了维达盖尔特。他每哽咽一次，就得从一重新数起。傍晚，你的缠手布被解下来赏给了最出色的徒弟，最笨的那个则被打发去扫你脚边的地。",
+          "证明算是完成了，只不过不是维达盖尔特想要的那个。第二天早上，德·杰恩茶和奥·夏可哈被领进场中，谁也没有再拒绝。走出来的只有一个。那个冬天，小阿拉米格夜夜都能听见南边传来的鼓声，一无所有的年轻人纷纷上路，去投奔那位说到做到的师父。"
+        ],
+        "title": "新的练功桩",
+        "reason": "赫·拉哈·提亚吸干你的脉轮，把你绑在石柱上给徒弟练拳"
+      }
+    }
+  },
+  {
+    "battles": [133],
+    "note": "The Ballad of Oblivion (bard quest) - the siren Ligeia on Mok Oogl",
+    "text": {
+      "en": {
+        "background": [
+          "The Ballad of Oblivion, the song that was said to end wars, was supposed to lie on an island at the edge of the Sea of Clouds. Mok Oogl was once home to a tribe of moogles. Not one of them is left, and Mogta's pompom has been trembling ever since the airship set you down.",
+          "Sanson found the stone first. He has staked his career and his friendship with Guydelot on this mission, and he touched the markings before Mogta could finish shouting that it was a seal. Now you all know why the moogles are gone. There never was a ballad, only Ligeia, a siren with a voice that took their souls. Sanson wanted to die here alone, but Guydelot has come back at the last moment with his bow and his bad manners, and the four of you stand before her. She looks you over, moistens her lips, and begins to sing."
+        ],
+        "defeat": [
+          "It is not a beautiful song, which is the worst of it. It is merely stronger. Your own melody lasts one verse, then you catch yourself humming along with hers, half a beat behind, like a drunkard at a wedding. Your fingers go numb. Your knees fold politely. The last thing you hear before the dark is Ligeia stopping in the middle of a phrase. “Flat,” she says.",
+          "She has sung to bare rock for a very long time, and she intends to have a full house again. The four of you are dragged up to a half circle of stones and set down in a row, backs straight, eyes open, hands folded in your laps. Little heaps of old fur and faded pompoms already fill the seats in front. Whenever one of you slides sideways, she breaks off, floats down, sets you upright with two cold fingers, and starts again from the first verse.",
+          "And she gives notes. Between songs she plucks the string from Guydelot's bow, holds it to her ear and throws it into the clouds. Then she sings back the tune you tried to drown her with, every mistake included. The echo carries it to passing airships, whose crews lean over the rail to hear who it is that sings so badly.",
+          "Those who listen too long steer for the island. By the end of the season there are sailors in the third row and two merchants in the fourth. In Gridania, the Gods' Quiver strikes the bards from its plans. What use has an army for music, they ask, if it cannot even save the musicians?"
+        ],
+        "title": "A Captive Audience",
+        "reason": "Ligeia sang you to sleep and seats you in the front row for every show"
+      },
+      "ja": {
+        "background": [
+          "戦を終わらせるという「終焉の戦歌」は、アバラシア雲海の果ての島に眠るはずだった。モック・ウーグル島には、かつてモーグリ族が暮らしていた。今はひとりもいない。飛空艇を降りたときから、モグチャのポンポンは震えっぱなしだ。",
+          "先に石を見つけたのはサンソンだった。出世もギドゥロとの友情も、この任務に注ぎ込んできた男だ。それは封印だとモグチャが叫び終えるより早く、指が紋様に触れていた。モーグリたちが消えた理由が、これで分かった。戦歌など初めからない。いたのは魂を奪う声の持ち主、セイレーンのリゲイアーだけだ。サンソンは独りで死ぬつもりだったが、土壇場でギドゥロが、弓と憎まれ口を携えて戻ってきた。四人並んで立つあなたたちを眺め、リゲイアーは唇を湿らせ、歌い始める。"
+        ],
+        "defeat": [
+          "美しい歌ではない。それがいちばん悔しい。ただ、強いのだ。あなたの旋律は一節しかもたず、気がつけば彼女の歌を口ずさんでいた。婚礼の酔っぱらいのように、半拍遅れて。指先が痺れ、膝が行儀よく折れる。闇に落ちる直前、リゲイアーは歌の途中でぴたりと止まった。「音が低いわ」。",
+          "あまりに長いあいだ岩だけを相手に歌ってきた彼女は、満員の客席を取り戻すつもりでいる。あなたたちは石を半円に並べた席へ引きずられ、一列に座らされた。背筋を伸ばし、目を開け、両手を膝に揃えた格好で。前の席は、古びた毛の塊と色褪せたポンポンで、もう埋まっている。誰かの体が傾くと、歌が止まる。彼女は舞い降り、冷たい指二本でまっすぐに直し、また一番から歌い直すのだった。",
+          "講評もある。曲の合間に、ギドゥロの弓から弦を抜き、耳元で鳴らしては雲へ放り捨てる。あなたが抗って口にした旋律を、外した音までそっくり真似てみせる。こだまは通りかかる飛空艇まで届き、船員たちは手すりから身を乗り出して、あの下手くそは誰だと笑った。",
+          "長く聴きすぎた船は、島へ舵を切る。季節が終わる頃には、三列目に船乗りが、四列目に商人がふたり座っていた。グリダニアでは、神勇隊が吟遊詩人の採用を白紙に戻した。奏者の命も救えない音楽が、軍の何の役に立つのか、と。"
+        ],
+        "title": "特等席の聴衆",
+        "reason": "リゲイアーの歌に眠らされ、死んだまま毎公演の最前列に座らされた"
+      },
+      "de": {
+        "background": [
+          "Die Ballade der Erlösung, das Lied, das Kriege beenden soll, vermutete man auf einer Insel am Rand des Abalathischen Wolkenmeers. Auf Mok Oogl lebte einst ein Stamm von Mogrys. Keiner ist mehr da, und seit das Luftschiff euch abgesetzt hat, zittert Mogtas Bommel.",
+          "Sanson entdeckte den Stein zuerst. Er hat seine Laufbahn und seine Freundschaft mit Guydelot an diesen Auftrag gehängt, und er berührte die Zeichen, ehe Mogta zu Ende rufen konnte, dass es ein Siegel ist. Nun wisst ihr, wohin die Mogrys verschwunden sind. Es gab nie eine Ballade, nur Ligeia, eine Sirene, deren Stimme Seelen nimmt. Sanson wollte hier allein sterben, doch im letzten Moment kam Guydelot zurück, mit seinem Bogen und seinen schlechten Manieren. Zu viert steht ihr vor ihr. Sie mustert euch, befeuchtet sich die Lippen und beginnt zu singen."
+        ],
+        "defeat": [
+          "Das Lied ist nicht einmal schön, und das ist das Schlimmste daran. Es ist nur stärker. Deine Melodie hält eine Strophe durch, dann ertappst du dich beim Mitsummen, einen halben Takt zu spät, wie ein Betrunkener auf einer Hochzeit. Die Finger werden taub. Die Knie knicken artig ein. Das Letzte, was du hörst, bevor es dunkel wird, ist Ligeia, die mitten in der Zeile abbricht. „Zu tief“, sagt sie.",
+          "Sie hat lange genug vor kahlem Fels gesungen und will wieder ein volles Haus. Man schleift euch vor einen Halbkreis aus Steinen und setzt euch in eine Reihe, Rücken gerade, Augen offen, die Hände im Schoß gefaltet. Die Plätze davor sind schon belegt, mit Häufchen aus altem Fell und verblichenen Bommeln. Rutscht einer von euch zur Seite, unterbricht sie sich, schwebt herab, richtet ihn mit zwei kalten Fingern auf und beginnt wieder bei der ersten Strophe.",
+          "Und sie kritisiert. Zwischen den Liedern zupft sie die Sehne aus Guydelots Bogen, hält sie ans Ohr und wirft sie in die Wolken. Dann singt sie dir die Melodie vor, mit der du sie übertönen wolltest, mit jedem Fehler. Das Echo trägt es bis zu den Luftschiffen, deren Mannschaften sich über die Reling beugen, um zu hören, wer da so erbärmlich singt.",
+          "Wer zu lange lauscht, nimmt Kurs auf die Insel. Am Ende der Saison sitzen Matrosen in der dritten Reihe und zwei Händler in der vierten. In Gridania streicht man die Barden aus den Plänen der Armee. Was nützt ihr eine Musik, heißt es, die nicht einmal die Musikanten rettet?"
+        ],
+        "title": "Ehrenplatz, erste Reihe",
+        "reason": "Ligeia sang dich in den Schlaf und setzt dich nun in jede Vorstellung"
+      },
+      "fr": {
+        "background": [
+          "Le chant de l'apocalypse, censé mettre fin aux guerres, devait reposer sur une île aux confins de L'Écume des cieux d'Abalathia. Mok Oogl abritait jadis une tribu de Mogs. Il n'en reste pas un seul, et le pompon de Mogta tremble depuis que l'aéronef vous a déposés.",
+          "C'est Sanson qui a trouvé la pierre. Il a misé sa carrière et son amitié avec Guydelot sur cette mission, et il a effleuré les signes avant que Mogta ait fini de crier que c'était un sceau. Vous savez maintenant où sont passés les Mogs. Il n'y a jamais eu de chant, rien que Ligée, une sirène dont la voix prend les âmes. Sanson voulait mourir ici tout seul, mais Guydelot est revenu au dernier moment, avec son arc et ses mauvaises manières. Vous voilà quatre devant elle. Elle vous détaille, s'humecte les lèvres et se met à chanter."
+        ],
+        "defeat": [
+          "Ce n'est même pas un beau chant, et c'est cela le plus vexant. Il est seulement plus fort. Votre mélodie tient un couplet, puis vous vous surprenez à fredonner la sienne, un demi-temps en retard, comme un ivrogne à une noce. Vos doigts s'engourdissent. Vos genoux plient bien poliment. La dernière chose que vous entendez avant le noir, c'est Ligée qui s'interrompt au milieu d'une phrase. « Trop bas », dit-elle.",
+          "Elle a chanté trop longtemps pour des rochers et veut de nouveau une salle comble. On vous traîne tous les quatre jusqu'à un demi-cercle de pierres et l'on vous y assied en rang, le dos droit, les yeux ouverts, les mains croisées sur les genoux. Devant, les places sont déjà prises par de petits tas de vieille fourrure et de pompons fanés. Dès que l'un de vous glisse de côté, elle s'arrête, descend, le redresse de deux doigts froids et reprend au premier couplet.",
+          "Et elle vous corrige. Entre deux airs, elle détache la corde de l'arc de Guydelot, la fait vibrer à son oreille et la jette aux nuages. Elle reprend l'air avec lequel vous vouliez la couvrir, sans oublier une seule fausse note. L'écho le porte aux aéronefs de passage, dont les équipages se penchent au bastingage pour savoir qui peut bien chanter si mal.",
+          "Ceux qui écoutent trop longtemps mettent le cap sur l'île. À la fin de la saison, il y a des marins au troisième rang et deux marchands au quatrième. À Gridania, l'armée raye les bardes de ses projets. À quoi bon une musique, demande-t-on, qui ne sauve même pas ses musiciens ?"
+        ],
+        "title": "Un public captif",
+        "reason": "Ligée a chanté, et vous garde au premier rang à chaque récital"
+      },
+      "zh": {
+        "background": [
+          "传说能够终结战争的“终焉的战歌”，就沉睡在阿巴拉提亚云海尽头的一座岛上。魔窟离岛曾经住着一族莫古力，如今一只也不剩。自从飞空艇把你们放下来，莫古查头上的绒球就一直抖个不停。",
+          "先找到石头的是桑松。他把前程和与吉德洛的友情全押在了这次任务上，没等莫古查喊完“那是封印”，手指已经碰到了纹路。这下你们知道莫古力们去哪儿了。从来就没有什么战歌，只有丽姬亚，一个靠歌声夺走灵魂的塞壬。桑松本想独自死在这里，吉德洛却在最后关头带着弓和一肚子刻薄话赶了回来。你们四个并肩站在她面前。她打量了一圈，润了润嘴唇，唱了起来。"
+        ],
+        "defeat": [
+          "那歌其实并不好听，这才是最气人的。它只是更强。你的旋律只撑了一段，接着你发现自己竟在跟着她哼，还慢半拍，像喜宴上的醉汉。手指麻了，膝盖乖乖地弯了下去。陷入黑暗之前，你听见丽姬亚在半句中间忽然停了下来。“唱低了。”她说。",
+          "她对着光秃秃的石头唱了太久太久，如今打定主意，要再有一回满座。你们四个被拖到一圈半圆形的石座上，一字排开，腰背挺直，眼睛睁着，双手叠放在膝头。前面的座位早已坐满，全是一小团一小团的旧绒毛和褪了色的绒球。谁的身子一歪，她就停下不唱，飘下来用两根冰凉的手指把人扶正，再从第一段重新开始。",
+          "她还要点评。两首歌之间，她抽下吉德洛的弓弦，放到耳边拨一拨，随手扔进云里。你想用来压过她的那段旋律，她原样学给你听，连跑调的地方都一处不漏。回声一直传到过路的飞空艇上，船员们趴在栏杆边，想听听是谁能唱得这么难听。",
+          "听得太久的船，会掉头驶向这座岛。季节结束时，第三排坐上了水手，第四排多了两个商人。而在格里达尼亚，神勇队把诗人从计划里一笔勾掉。连乐手自己都救不了的音乐，他们问，军队拿来做什么？"
+        ],
+        "title": "第一排的听众",
+        "reason": "丽姬亚用歌声催眠了你，从此场场演出都让你坐在第一排"
+      }
+    }
+  },
+  {
+    "battles": [126],
+    "note": "The Defiant Ones (black mage quest) - the barghest under the Burning Wall",
+    "text": {
+      "en": {
+        "background": [
+          "Waldeve wanted to be worshipped. He had the stolen Book of Thal, a band of mages who would burn anything for him, and a lair at the foot of the Burning Wall, where the corrupted crystal glows day and night. What he did not have was enough power. So he decided to call something that did.",
+          "You and Lalai fought your way down through his sentries and arrived in time for the end of the ritual. The barghest came when it was called. It looked at the man who claimed to be its master and knocked him across the cavern like a chair that was in the way. Zhai'a Nelhah has come with three beastmen mages you once called friends, and they are doing what they can to keep the walls standing. Lalai shouts that another head is growing out of its shoulders. If the beast gets up to the surface, Drybone lies an hour's run away."
+        ],
+        "defeat": [
+          "Three heads, you learn, means that two are always free. While you deal with the first, the second takes your leg and the third your arm, and they disagree about the direction. The barghest shakes you until your pouches burst and your papers snow through the cavern. Then it grows calm, lies down, and holds you between its paws with the air of a creature that has finally been given something nice.",
+          "It does what any dog does. It carries you about. It drops you at the feet of Kazagg Chah, waiting for the kobold to throw you, and growls when he doesn't. It scrapes a hole in the hot sand, puts you in, pushes earth over you with its nose, and goes away very pleased. Then the second head remembers where you are, and you are dug up again. This happens four times. Waldeve, propped in his corner, laughs until he coughs. He has lost everything, but at least he is not the bone.",
+          "Toward morning the beast climbs the cliff with you swinging from its jaws, and the pilgrims on the road to Drybone are the first to see it: three heads against the dawn, squabbling over a pair of boots. They run. It drops you to run after them, then comes back for you, because you are its own.",
+          "The Order sends priests, then soldiers, then a wall. Lalai writes in her ledger that black magic will be banned in all the cities, and that she cannot think of an argument against it. The Book of Thal lies down there still, under the paw of a dog that is waiting for someone else to play."
+        ],
+        "title": "A Bone for Three Heads",
+        "reason": "The barghest fought itself over you, buried you, and dug you up again"
+      },
+      "ja": {
+        "background": [
+          "ウォルディーヴは崇められたかった。盗んだ「ザルの書」があり、命じれば何でも燃やす魔道士の一団があり、偏属性クリスタルが昼も夜も光るバーニングウォールの底に根城があった。足りなかったのは力だ。ならば、力のあるものを呼べばいい。",
+          "ラライとあなたが見張りを蹴散らして降りたとき、儀式は終わるところだった。バーゲストは、呼ばれて来た。そして主を名乗る男を一瞥し、通り道の椅子でも退けるように洞窟の端まではね飛ばした。ザイ・ア・ネルハーは、かつてあなたが友と呼んだ三人の獣人の魔道士を連れて駆けつけ、崩れかけた場をどうにか支えている。肩から次の首が生えてくる、とラライが叫ぶ。地上に出せば、ドライボーンまでは獣の足で一時間もかからない。"
+        ],
+        "defeat": [
+          "首が三つあるということは、いつも二つは手が空いているということだ。一つ目を相手にしている隙に、二つ目が脚を、三つ目が腕をくわえ、行き先で揉めた。振り回されて革袋が破れ、あなたの覚え書きが雪のように洞窟を舞う。それから獣は急におとなしくなり、伏せて、あなたを前足の間に抱え込んだ。ようやくいい物をもらえた、という顔で。",
+          "あとは犬のすることである。くわえて歩き回る。カザグ・チャーの足元に落とし、投げてくれるのを待ち、投げないので唸る。熱い砂に穴を掘ってあなたを入れ、鼻先で土をかぶせ、満足して去っていく。そこで二つ目の首が埋めた場所を思い出し、また掘り出す。これが四度続いた。隅にもたれたウォルディーヴは、咳き込むまで笑った。すべてを失ったが、少なくとも自分は骨ではない、と。",
+          "明け方、獣はあなたを口からぶら下げて崖を登った。最初に見たのは、ドライボーンへ向かう巡礼者たちだ。朝焼けを背に、三つの首が一足の長靴を奪い合っている。人々は逃げた。追いかけるためにあなたを落とし、それから律儀に拾いに戻ってくる。自分の物だからだ。",
+          "教団は司祭を送り、次に兵を送り、最後に壁を築いた。ラライは帳面に、黒魔法がすべての都市で禁じられること、そして反論がひとつも浮かばないことを書き留めた。「ザルの書」はいまも地の底にある。次の遊び相手を待つ犬の、前足の下に。"
+        ],
+        "title": "三つ首のお気に入り",
+        "reason": "バーゲストの三つ首に奪い合われ、骨のように埋めては掘り返された"
+      },
+      "de": {
+        "background": [
+          "Waldeve wollte angebetet werden. Er hatte das gestohlene Buch von Thal, eine Schar Magier, die für ihn alles in Brand steckten, und ein Versteck am Fuß des Feuerwalls, wo die verdorbenen Kristalle Tag und Nacht glühen. Was ihm fehlte, war Macht. Also beschloss er, etwas zu rufen, das sie besitzt.",
+          "Lalai und du habt euch an seinen Posten vorbei nach unten gekämpft und kamt gerade recht zum Ende des Rituals. Der Barghest kam, als man ihn rief. Er besah sich den Mann, der sich für seinen Herrn hielt, und fegte ihn durch die Höhle wie einen Stuhl, der im Weg steht. Zhai'a Nelhah ist mit drei befreundeten Magiern der Wilden Stämme eingetroffen, und sie halten, was noch zu halten ist. Lalai ruft, dass ihm ein weiterer Kopf aus den Schultern wächst. Kommt die Bestie an die Oberfläche, ist sie in einer Stunde in Knochenbleich."
+        ],
+        "defeat": [
+          "Drei Köpfe, so lernst du, bedeuten, dass immer zwei frei sind. Während du mit dem ersten beschäftigt bist, nimmt der zweite dein Bein und der dritte deinen Arm, und über die Richtung werden sie sich nicht einig. Der Barghest schüttelt dich, bis deine Taschen platzen und deine Notizen durch die Höhle schneien. Dann wird er ganz ruhig, legt sich hin und hält dich zwischen den Pfoten, mit der Miene eines Tiers, das endlich etwas Schönes bekommen hat.",
+          "Er tut, was Hunde tun. Er trägt dich herum. Er legt dich Kazagg Chah vor die Füße, wartet darauf, dass der Kobold dich wirft, und knurrt, als der es nicht tut. Er scharrt ein Loch in den heißen Sand, lässt dich hineinfallen, schiebt mit der Nase Erde darüber und trottet zufrieden davon. Dann fällt dem zweiten Kopf ein, wo du liegst, und du wirst wieder ausgegraben. Das geschieht viermal. Waldeve in seiner Ecke lacht, bis er husten muss. Er hat alles verloren, aber immerhin ist er nicht der Knochen.",
+          "Gegen Morgen klettert das Tier die Wand hinauf, und du baumelst ihm aus dem Maul. Die Pilger auf der Straße nach Knochenbleich sehen es zuerst: drei Köpfe im Morgenrot, die um ein Paar Stiefel zanken. Sie rennen. Es lässt dich fallen, um hinterherzulaufen, und kommt dann zurück, um dich zu holen, denn du gehörst ihm.",
+          "Der Orden schickt Priester, dann Soldaten, dann baut er eine Mauer. Lalai notiert, dass schwarze Magie nun in allen Städten verboten wird und dass ihr kein Gegenargument einfällt. Das Buch von Thal liegt noch immer dort unten, unter der Pfote eines Hundes, der auf den nächsten Spielgefährten wartet."
+        ],
+        "title": "Knochen für drei Köpfe",
+        "reason": "Der Barghest stritt mit sich um dich, vergrub dich und grub dich aus"
+      },
+      "fr": {
+        "background": [
+          "Waldeve voulait qu'on l'adore. Il avait le grimoire de Thal, qu'il avait volé, une bande de mages prêts à tout brûler pour lui et un repaire au pied du Mur incandescent, où les cristaux corrompus rougeoient jour et nuit. Il lui manquait la puissance. Il a donc décidé d'appeler quelque chose qui en possède.",
+          "Lalai et vous avez forcé le passage à travers ses sentinelles, juste à temps pour la fin du rituel. Le barghest est venu quand on l'a sifflé. Il a regardé l'homme qui se disait son maître, puis l'a balayé à travers la grotte comme une chaise qui gêne. Zhai'a Nelhah est accouru avec trois mages hommes-bêtes de vos amis, et tous tiennent ce qui peut encore tenir. Lalai crie qu'une autre tête lui pousse aux épaules. Si la bête atteint la surface, les Os desséchés sont à une heure de course."
+        ],
+        "defeat": [
+          "Trois têtes, vous l'apprenez vite, cela veut dire qu'il y en a toujours deux de libres. Pendant que vous occupez la première, la deuxième prend votre jambe, la troisième votre bras, et elles ne s'accordent pas sur la direction. Le barghest vous secoue jusqu'à ce que vos sacoches crèvent et que vos notes neigent dans la caverne. Puis il se calme, se couche et vous garde entre ses pattes, avec l'air d'une bête à qui l'on a enfin offert quelque chose de bien.",
+          "Il fait ce que font les chiens. Il vous promène. Il vous dépose aux pieds de Kazagg Chah, attend que le Kobold vous lance et gronde parce qu'il n'en fait rien. Il creuse un trou dans le sable chaud, vous y met, repousse la terre du museau et s'en va très content. Puis la deuxième tête se rappelle l'endroit, et l'on vous déterre. Cela se produit quatre fois. Dans son coin, Waldeve rit à en tousser. Il a tout perdu, mais au moins, l'os, ce n'est pas lui.",
+          "Vers le matin, la bête escalade la falaise, votre corps pendant de sa gueule. Les pèlerins en route vers les Os desséchés la voient les premiers : trois têtes dans l'aurore, qui se chamaillent pour une paire de bottes. Ils s'enfuient. Elle vous lâche pour les poursuivre, puis revient vous chercher, parce que vous êtes à elle.",
+          "L'ordre envoie des prêtres, puis des soldats, puis bâtit un mur. Lalai consigne que la magie noire sera interdite dans toutes les cités, et qu'elle ne trouve rien à répondre. Le grimoire de Thal est toujours en bas, sous la patte d'un chien qui attend un nouveau compagnon de jeu."
+        ],
+        "title": "Un os pour trois têtes",
+        "reason": "Le barghest s'est disputé votre corps, l'a enterré, puis déterré"
+      },
+      "zh": {
+        "background": [
+          "沃尔迪夫想要受人膜拜。他有偷来的《札尔之书》，有一帮肯为他烧掉任何东西的魔道士，还有火墙脚下的老巢，变质的水晶在那里日夜发光。他唯独缺少力量。于是他决定，召唤一个有力量的东西来。",
+          "你和菈菈伊一路打退岗哨冲到底下，正好赶上仪式的尾声。巴格斯特应声而来。它瞧了瞧那个自称主人的家伙，像拨开一把碍事的椅子似的，把他扫到了洞穴另一头。扎伊·阿·奈尔赫带着三位与你有旧交的兽人魔道士赶到，正拼命撑着局面。菈菈伊大喊，它的肩膀上又长出了一颗头。要是让它爬上地面，跑到枯骨营地用不了一个小时。"
+        ],
+        "defeat": [
+          "你很快就明白，三颗头的意思是永远有两颗闲着。你对付第一颗的时候，第二颗叼住你的腿，第三颗叼住你的胳膊，然后它们为往哪边走吵了起来。巴格斯特把你甩得背包开裂，笔记像雪片一样在洞里乱飞。接着它忽然安静下来，趴到地上，用两只前爪把你搂住，一副总算得了件好东西的神气。",
+          "接下来，它做的就是狗会做的事。它叼着你到处走。它把你放在卡扎古·春脚边，等他把你扔出去，见他不扔，就冲他低吼。它在滚烫的沙地上刨个坑，把你放进去，用鼻子拱土盖好，心满意足地走开。然后第二颗头想起了埋东西的地方，又把你刨了出来。这样来来回回一共四次。瘫在角落里的沃尔迪夫笑得直咳嗽。他什么都没了，可至少那根骨头不是他。",
+          "天快亮时，这畜生叼着晃来晃去的你爬上了崖壁。最先看见它的，是去往枯骨营地的朝圣者：朝霞里三颗头正在争一双靴子。人们撒腿就跑。它丢下你去追，追完又回来把你叼走，因为你是它的。",
+          "教团先派来祭司，再派来士兵，最后砌了一堵墙。菈菈伊在本子上写道，各国都将禁止黑魔法，而她想不出一句反驳的话。《札尔之书》至今还在地底，压在一只狗的爪子下面，它还在等下一个玩伴。"
+        ],
+        "title": "三头犬的骨头",
+        "reason": "巴格斯特的三颗头争抢你，把你埋了又刨，刨了又埋"
+      }
+    }
+  },
+  {
+    "battles": [103],
+    "note": "And My Axe (warrior quest) - Zell the Adamantine and Makara at the tidegate in western La Noscea",
+    "text": {
+      "en": {
+        "background": [
+          "The Sahagin want the coast back, and they have stopped asking for it in small portions. Zell the Adamantine is leading his spawn against the tidegates of western La Noscea, and he has brought a seabeast along to do the knocking. If the southern gate breaks, the sea and everything in it will come up the valley as far as Aleport.",
+          "The Maelstrom is short of hands, so the gate is yours: you, Curious Gorge, who is more afraid of the beast inside him than of any outside, his brother Broken Mountain with a few healing spells, Wheiskaet, still limping from his bout with Titan, and Storm Marshal Eynzahr, who has come to see whether this business of warriors is worth anything. You have cut down wave after wave. Now the water behind the gate rises, grows a fin, and opens its mouth."
+        ],
+        "defeat": [
+          "Makara does not so much attack you as arrive. The gate, the sandbags and you travel some thirty yalms inland together. When you sit up, coughing brine, Zell is already standing over you, dripping, his shell unmarked. “Psshh! Thisss is the famousss landwalker fury?” He raps on your helm with his trident as if somebody might be in, and then the tide takes you out from under him.",
+          "The seabeast has found its ball. It noses you up out of the surf, slaps you back with its tail, and dives to fetch you when you sink. The spawn line up along the broken gate and hiss the score. Eynzahr had meant to use fishback corpses for bait, as he told you all that morning in high good humor. Zell heard about it. He has a hook passed through your belt, hangs you on forty fathoms of line, and goes trolling past Aleport with you, slowly, to see what the two-legs will send out after you. They send boats. He takes nine of them.",
+          "Curious Gorge is not among the dead. He lost himself in the end, as he always feared, and it took the whole company to hold him while the gate fell. When he wakes and asks who stopped him, nobody has the heart to say that you did not.",
+          "The report of the Storm Marshal has one line on the way of the warrior: not suited to the defense of anything. The brothers walk back north to their village. The Sahagin keep the valley, the gate, and your gauntlet, which is said to make a fine bed for eggs."
+        ],
+        "title": "Forty Fathoms of Line",
+        "reason": "Makara played ball with you, then Zell trolled you past Aleport as bait"
+      },
+      "ja": {
+        "background": [
+          "サハギン族は海岸を取り戻す気でいる。もう小出しに要求するのはやめたらしい。「甲殻のゼェル」が眷属を率いて西ラノシアの防潮門に押し寄せ、門を叩く役には海獣まで連れてきた。南の門が破れれば、海とそこに棲むすべてのものが、谷を遡ってエールポートまで上がってくる。",
+          "黒渦団は手が足りない。だから門はあなたたちに任された。外の敵より己の内なる獣を恐れるキュリアス・ゴージ。わずかな癒しの術を携えた兄弟ブロークン・マウンテン。タイタン戦の傷が癒えぬヴェイスケート。そして、戦士とやらが物になるのか見定めに来たエインザル大甲将。押し寄せる波をいくつも斬り伏せた。いま、門の向こうの水が盛り上がり、背びれを生やし、口を開ける。"
+        ],
+        "defeat": [
+          "マカラは、襲ってくるというより、到着した。門と土嚢とあなたは、ひとまとめに三十ヤルムほど内陸へ引っ越した。塩水を吐いて身を起こすと、滴を垂らしたゼェルが、傷ひとつない甲殻で見下ろしている。「プシュー！　これが陸の民の名高い怒りかァ？」留守かどうか確かめるように三叉槍で兜を叩き、そこで潮が、その足元からあなたをさらっていった。",
+          "海獣は毬を見つけた。鼻先で波間から突き上げ、尾で打ち返し、沈めば潜って取ってくる。壊れた門に並んだ眷属たちが、シューシューと点を数えた。今朝、エインザルは上機嫌で、サハギンの屍を餌に使ってやれと言っていた。それがゼェルの耳にも入っていた。帯に鉤を掛けられ、四十尋の綱の先に結ばれたあなたは、エールポートの沖をゆっくりと曳かれていく。二本足どもが何を出してくるか見るためだ。舟が出た。ゼェルは九艘を獲った。",
+          "キュリアス・ゴージは生き残った。恐れていたとおり、最後には己を失い、門が落ちる間、皆で彼ひとりを押さえつけるしかなかったのだ。目を覚まし、誰が止めてくれたのかと尋ねる彼に、あなたではないと告げられる者はいなかった。",
+          "大甲将の報告書で、戦士の道に割かれたのは一行。「何かを守る役には適さず」。兄弟は北の村へ歩いて帰った。サハギン族は谷と門と、あなたの籠手を手に入れた。卵を産みつけるのに、具合がよいそうだ。"
+        ],
+        "title": "四十尋の釣り餌",
+        "reason": "海獣マカラの毬にされ、ゼェルに釣り餌として沖を曳き回された"
+      },
+      "de": {
+        "background": [
+          "Die Sahagin wollen die Küste zurück, und sie fordern sie nicht mehr in kleinen Stücken. Zell führt seine Brut gegen die Fluttore im westlichen La Noscea, und zum Anklopfen hat er ein Seeungeheuer mitgebracht. Bricht das südliche Tor, kommt das Meer mitsamt allem, was darin wohnt, das Tal hinauf bis nach Bierhafen.",
+          "Dem Mahlstrom fehlen Leute, also gehört das Tor euch: dir, Wissbegieriger Klamm, der die Bestie in sich mehr fürchtet als jede andere, seinem Bruder Gebrochener Berg mit ein paar Heilzaubern, Wheiskaet, der vom Kampf gegen Titan noch hinkt, und Großmarschall Eynzahr, der sehen will, ob diese Sache mit den Kriegern etwas taugt. Welle um Welle habt ihr niedergemacht. Nun hebt sich hinter dem Tor das Wasser, bekommt eine Flosse und macht das Maul auf."
+        ],
+        "defeat": [
+          "Makara greift dich nicht an, es trifft ein. Das Tor, die Sandsäcke und du reisen gemeinsam dreißig Yalme landeinwärts. Als du dich aufsetzt und Salzwasser hustest, steht Zell schon triefend über dir, ohne einen Kratzer im Panzer. „Pssssch! Dasss ist die berühmte Wut der Landgänger?“ Er klopft mit dem Dreizack an deinen Helm, als könnte jemand zu Hause sein. Dann zieht dich die Strömung unter ihm weg.",
+          "Das Seeungeheuer hat seinen Ball gefunden. Es stupst dich mit der Schnauze aus der Brandung, schlägt dich mit dem Schwanz zurück und taucht dir nach, wenn du sinkst. Auf dem geborstenen Tor sitzt die Brut in einer Reihe und zischt den Punktestand. Eynzahr hatte am Morgen gut gelaunt verkündet, man werde tote Fischköpfe als Köder nehmen. Zell hat davon gehört. Er lässt dir einen Haken durch den Gürtel ziehen, hängt dich an vierzig Faden Leine und schleppt dich gemächlich an Bierhafen vorbei, um zu sehen, was die Zweibeiner dir hinterherschicken. Sie schicken Boote. Er bekommt neun.",
+          "Wissbegierige Klamm hat überlebt. Am Ende verlor er sich selbst, wie er es immer befürchtet hatte, und die ganze Truppe musste ihn festhalten, während das Tor fiel. Als er aufwacht und fragt, wer ihn aufgehalten hat, bringt es keiner übers Herz zu sagen, dass du es nicht warst.",
+          "Im Bericht des Großmarschalls steht über das Kriegertum eine einzige Zeile: zur Verteidigung ungeeignet. Die Brüder gehen zu Fuß zurück in ihr Dorf im Norden. Die Sahagin behalten das Tal, das Tor und deinen Panzerhandschuh, in dem sich, wie man hört, hervorragend laichen lässt."
+        ],
+        "title": "Vierzig Faden Leine",
+        "reason": "Makara spielte Ball mit dir, dann nahm Zell dich als Köder"
+      },
+      "fr": {
+        "background": [
+          "Les Sahuagins veulent récupérer la côte, et ils ont cessé de la réclamer par petits morceaux. Zell lance sa progéniture contre les portes à marée de Noscea occidentale, et pour frapper à l'huis, il a amené un monstre marin. Si la porte du sud cède, la mer et tout ce qui l'habite remonteront la vallée jusqu'à Port-aux-Ales.",
+          "Le Maelstrom manque de bras, la porte est donc à vous : vous, Curious Gorge, qui craint moins l'ennemi que la bête tapie en lui, son frère Broken Mountain et ses quelques sorts de soin, Wheiskaet, qui boite encore depuis Titan, et le grand maréchal Eynzahr, venu voir si cette histoire de guerriers vaut quelque chose. Vous avez fauché vague après vague. Voici que derrière la porte, l'eau se soulève, se dote d'un aileron et ouvre la gueule."
+        ],
+        "defeat": [
+          "Le makara n'attaque pas, il arrive. La porte, les sacs de sable et vous faites ensemble une trentaine de yalms vers l'intérieur des terres. Quand vous vous redressez en crachant de la saumure, Zell est déjà là, ruisselant, la carapace intacte. « Psssh ! C'est ççça, la fameussse rage des terriens ? » Il toque à votre casque du bout de son trident, des fois qu'il y aurait quelqu'un, puis le reflux vous emporte sous ses pieds.",
+          "Le monstre a trouvé sa balle. Il vous pousse hors des vagues du museau, vous renvoie d'un coup de queue et plonge vous repêcher quand vous coulez. Perchée sur la porte éventrée, la progéniture siffle les points. Le matin même, Eynzahr annonçait de fort belle humeur qu'on ferait des appâts avec les cadavres de poiscailles. Zell en a eu vent. Il fait passer un crochet dans votre ceinture, vous attache à quarante brasses de ligne et vous promène lentement devant Port-aux-Ales, pour voir ce que les bipèdes enverront à votre secours. Ils envoient des barques. Il en prend neuf.",
+          "Curious Gorge a survécu. À la fin, il a perdu la raison, comme il l'avait toujours redouté, et toute la troupe a dû le maîtriser pendant que la porte tombait. Quand il se réveille et demande qui l'a arrêté, personne n'a le cœur de lui dire que ce n'est pas vous.",
+          "Le rapport du grand maréchal consacre une ligne à la voie du guerrier : impropre à la défense de quoi que ce soit. Les deux frères rentrent à pied dans leur village du nord. Les Sahuagins gardent la vallée, la porte et votre gantelet, où l'on pond, paraît-il, fort commodément."
+        ],
+        "title": "Quarante brasses de ligne",
+        "reason": "Le makara a joué à la balle avec vous, puis Zell a pêché avec"
+      },
+      "zh": {
+        "background": [
+          "鱼人族想把海岸夺回去，而且不打算再一小块一小块地要了。“金刚甲”翟尔率领子嗣扑向西拉诺西亚的防潮门，还带来了一头海兽负责敲门。南边的门一破，大海连同海里的一切都会顺着山谷涌上来，一直淹到小麦酒港。",
+          "黑涡团人手不足，所以这道门就交给你们了：你；比起外敌更怕自己心中那头野兽的居里斯·高吉；会一点治疗魔法的兄弟布罗肯·马乌恩坦；与泰坦一战后走路还一瘸一拐的维斯凯特；以及专程来看看“战士”这一套到底顶不顶用的爱因扎尔正漩将。你们砍倒了一波又一波。此刻，门后的水面慢慢隆起，长出了一片背鳍，然后张开了嘴。"
+        ],
+        "defeat": [
+          "摩伽罗与其说是来攻击你，不如说是“驾到”了。大门、沙袋和你一起，往内陆搬迁了三十多星码。你坐起来咳着咸水时，翟尔已经湿淋淋地站在你面前，甲壳上连道划痕都没有。“噗咻！这就是陆地佬出了名的怒火？”他拿三叉戟敲敲你的头盔，像是在问里面有没有人。紧接着，退潮把你从他脚底下卷走了。",
+          "海兽找到了它的球。它用鼻尖把你从浪里顶起来，再一尾巴抽回去，你沉下去了它就潜下去捞。鱼人子嗣们在破门上坐成一排，咻咻地给它记分。今天早上，爱因扎尔兴致很高，说要拿鱼人的尸体当饵。这话传到了翟尔耳朵里。他让人用钩子穿过你的腰带，挂上四十寻长的绳子，拖着你慢悠悠地从小麦酒港外面经过，看看两条腿的会派什么来捞你。他们派了船。翟尔捞走九条。",
+          "居里斯·高吉活了下来。他最终还是像自己一直害怕的那样失去了神志，门塌的时候，所有人都在拼命按住他。他醒来后问是谁拦住了自己，没有人忍心告诉他，不是你。",
+          "正漩将的报告里，关于战士之道只有一行：不适合守卫任何东西。兄弟俩徒步回了北方的村子。鱼人族留下了山谷、大门，还有你的护手。据说拿来产卵，正合适。"
+        ],
+        "title": "四十寻长的鱼线",
+        "reason": "摩伽罗拿你当球顶，翟尔又把你挂上鱼钩拖着钓船"
+      }
+    }
+  }
+]

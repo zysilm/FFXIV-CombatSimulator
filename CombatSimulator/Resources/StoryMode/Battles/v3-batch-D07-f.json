@@ -1,0 +1,478 @@
+[
+  {
+    "battles": [
+      2147549288
+    ],
+    "note": "Warrior of Light; the Clyteum, Garlemald war factory overrun by voidsent, first boss eye of the scorpion",
+    "text": {
+      "en": {
+        "title": "Finished Product",
+        "reason": "The armored eye had war machine parts bolted onto you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. In Garlemald stands the Clyteum, once the empire's greatest war factory. Now fiends from the void pour out of cracks in its floors. The young Garlean officer Jullus and his people are trying to hold them back, and you have come to help. In the first assembly hall, a fiend has taken over the factory's machines: a great eye inside a suit of armor. If you lose, the fiends spread out of the factory."
+        ],
+        "defeat": [
+          "The armored eye stares at you, and beams of red light follow its stare. Machine arms swing down from the ceiling and grab at you. A beam burns your shoulder, and a metal arm knocks you off your feet. You fall onto the moving belt of the assembly line.",
+          "The belt carries you forward. The armored eye watches you, and the machines along the line start to work. A metal arm lowers a heavy plate onto your back and bolts it to your armor. The next arm fixes a gun barrel along your forearm. The next paints a number on your breastplate in white paint. The belt carries you on.",
+          "Station after station, the machines add parts. Iron boots are bolted over your boots. A cage of pipes goes around your shoulders. A helmet with a lamp in front is pushed onto your head. By the end of the line you are so heavy that you cannot lift a hand. The last arm lifts you off the belt and sets you upright in a row of finished war machines, between two that are taller than you. The armored eye looks along the row and closes. Jullus's soldiers search the factory for you and pass the row of machines three times without seeing you."
+        ]
+      },
+      "ja": {
+        "title": "完成品",
+        "reason": "アーマードアイはあなたを組み立てラインに流し、兵器の部品をボルトで取りつけさせた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ガレマルドには、かつて帝国最大の兵器工場だったクルティウス魔導工廠がある。今はその床の割れ目から、ヴォイドの妖異があふれ出している。若いガレアンの士官ユルスと仲間たちが食い止めようとしていて、あなたは手を貸しに来た。最初の組み立ての広間では、一体の妖異が工場の機械を乗っ取っている。鎧の中に入った大きな目、アーマードアイだ。負ければ、妖異は工場の外へ広がる。"
+        ],
+        "defeat": [
+          "アーマードアイがあなたをにらむと、赤い光の線がその視線を追ってくる。天井から機械の腕がふり下ろされ、あなたをつかもうとする。光の線があなたの肩を焼き、金属の腕があなたの足をすくう。あなたは組み立てラインの動くベルトの上に倒れる。",
+          "ベルトがあなたを前へ運ぶ。アーマードアイがあなたを見ている。ラインにそった機械が動きはじめる。金属の腕が重い板をあなたの背中に下ろし、鎧にボルトでとめる。次の腕があなたの前腕にそって銃身を取りつける。次の腕が胸当てに白いペンキで番号を書く。ベルトはあなたを運び続ける。",
+          "持ち場から持ち場へ、機械が部品を足していく。ブーツの上から鉄の靴がボルトでとめられる。肩のまわりに管のかごが取りつけられる。前に明かりのついた兜が頭に押しこまれる。ラインの終わりに着くころには、重くて手も上げられない。最後の腕があなたをベルトから持ち上げ、完成した兵器の列の中に、あなたより背の高い二台の間に立たせる。アーマードアイは列を見わたし、目を閉じる。ユルスの兵たちは工場の中であなたを探し、兵器の列の前を三度通りすぎるが、あなたに気づかない。"
+        ]
+      },
+      "de": {
+        "title": "Fertiges Produkt",
+        "reason": "Das Panzerauge ließ Maschinenteile an dich schrauben",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. In Garlemald steht das Klyteum, einst die größte Waffenfabrik des Kaiserreichs. Jetzt strömen Dämonen aus dem Nichts aus Rissen in seinen Böden. Der junge garleische Offizier Jullus und seine Leute versuchen, sie aufzuhalten, und du bist gekommen, um zu helfen. In der ersten Montagehalle hat ein Dämon die Maschinen der Fabrik übernommen: ein großes Auge in einer Rüstung. Wenn du verlierst, breiten sich die Dämonen aus der Fabrik aus."
+        ],
+        "defeat": [
+          "Das Panzerauge starrt dich an, und rote Lichtstrahlen folgen seinem Blick. Maschinenarme schwingen von der Decke herab und greifen nach dir. Ein Strahl verbrennt deine Schulter, und ein Metallarm reißt dich von den Füßen. Du fällst auf das laufende Band des Fließbands.",
+          "Das Band trägt dich vorwärts. Das Panzerauge beobachtet dich, und die Maschinen entlang des Bandes beginnen zu arbeiten. Ein Metallarm senkt eine schwere Platte auf deinen Rücken und schraubt sie an deine Rüstung. Der nächste Arm befestigt einen Gewehrlauf entlang deines Unterarms. Der nächste malt mit weißer Farbe eine Nummer auf deinen Brustpanzer. Das Band trägt dich weiter.",
+          "Station um Station fügen die Maschinen Teile hinzu. Eisenstiefel werden über deine Stiefel geschraubt. Ein Käfig aus Rohren kommt um deine Schultern. Ein Helm mit einer Lampe vorn wird dir auf den Kopf gedrückt. Am Ende des Bandes bist du so schwer, dass du keine Hand heben kannst. Der letzte Arm hebt dich vom Band und stellt dich aufrecht in eine Reihe fertiger Kriegsmaschinen, zwischen zwei, die größer sind als du. Das Panzerauge sieht die Reihe entlang und schließt sich. Jullus' Soldaten suchen die Fabrik nach dir ab und gehen dreimal an der Reihe vorbei, ohne dich zu sehen."
+        ]
+      },
+      "fr": {
+        "title": "Produit fini",
+        "reason": "L'œil blindé vous a fait boulonner des pièces de machine",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. À Garlemald se dresse le Clyteum, autrefois la plus grande usine d'armement de l'empire. Aujourd'hui, des démons du néant jaillissent des fissures de ses sols. Le jeune officier garlemaldais Jullus et les siens tentent de les contenir, et vous êtes venue aider. Dans la première salle d'assemblage, un démon a pris le contrôle des machines de l'usine : un grand œil enfermé dans une armure. Si vous perdez, les démons se répandent hors de l'usine."
+        ],
+        "defeat": [
+          "L'œil blindé vous fixe, et des rayons de lumière rouge suivent son regard. Des bras mécaniques descendent du plafond et cherchent à vous saisir. Un rayon brûle votre épaule, et un bras de métal vous renverse. Vous tombez sur le tapis roulant de la chaîne de montage.",
+          "Le tapis vous emporte. L'œil blindé vous observe, et les machines le long de la chaîne se mettent au travail. Un bras de métal pose une lourde plaque sur votre dos et la boulonne à votre armure. Le bras suivant fixe un canon de fusil le long de votre avant-bras. Le suivant peint un numéro sur votre plastron en blanc. Le tapis vous emporte plus loin.",
+          "Poste après poste, les machines ajoutent des pièces. Des bottes de fer sont boulonnées par-dessus vos bottes. Une cage de tuyaux entoure vos épaules. Un casque avec une lampe à l'avant vous est enfoncé sur la tête. Au bout de la chaîne, vous êtes si lourde que vous ne pouvez plus lever la main. Le dernier bras vous soulève du tapis et vous pose debout dans une rangée de machines de guerre terminées, entre deux plus grandes que vous. L'œil blindé parcourt la rangée du regard et se ferme. Les soldats de Jullus fouillent l'usine pour vous trouver et passent trois fois devant la rangée de machines sans vous voir."
+        ]
+      },
+      "zh": {
+        "title": "成品",
+        "reason": "装甲之眼让你走了一遍流水线，给你身上拧满了战争机械的零件",
+        "background": [
+          "你是光之战士，世界的英雄。在加雷马，矗立着克吕提俄斯魔导工厂，从前是帝国最大的兵工厂。如今，虚无界的妖异正从它地板的裂缝里不断涌出来。年轻的加雷马军官和他的同胞们正在拼命阻挡，你前来帮忙。在第一座组装大厅里，一个妖异占据了工厂的机器：一只装在盔甲里的巨大眼睛，叫装甲之眼。你要是输了，妖异就会从工厂里扩散出去。"
+        ],
+        "defeat": [
+          "装甲之眼盯着你，红色的光束跟着它的目光扫过来。机械臂从天花板上甩下来抓你。一道光束烧伤了你的肩膀，一条金属臂把你扫倒在地。你倒在了组装流水线的传送带上。",
+          "传送带把你往前送。装甲之眼看着你，流水线两旁的机器开始工作。一条金属臂把一块沉重的钢板放在你背上，用螺栓拧在你的盔甲上。下一条机械臂在你的前臂上装了一根枪管。再下一条用白漆在你的胸甲上刷了一个编号。传送带继续把你往前送。",
+          "一个工位接一个工位，机器不停地往你身上加零件。你的靴子外面又拧上了铁靴。你的肩膀上围了一圈管子。一顶前面装着灯的头盔被扣在你头上。到了流水线尽头，你重得连手都抬不起来。最后一条机械臂把你从传送带上提起来，把你立在一排造好的战争机械中间，夹在两台比你高的机器之间。装甲之眼沿着那一排看了一遍，闭上了。加雷马士兵们在工厂里到处找你，从那排机器前走过了三次，都没有看见你。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614824
+    ],
+    "note": "Warrior of Light; the Clyteum, second boss chort",
+    "text": {
+      "en": {
+        "title": "The Painted Face",
+        "reason": "The chort drew on your face with grease and showed you a mirror",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, fighting through the Clyteum, the old war factory of Garlemald. You have passed the assembly hall and reached the paint and oil workshops. A chort has made its home here, a small horned fiend that loves tricks more than it loves fighting. It has painted rude faces on every wall. If you lose, the fiends keep the factory."
+        ],
+        "defeat": [
+          "The chort jumps from pipe to pipe and throws pots of oil at you. The floor turns slippery. You fall once, get up, and fall again. It drops a barrel on your back from above. You lie in a pool of black grease, and it laughs from the pipes.",
+          "The chort hops down and sits on your chest. It dips a finger into a pot of black factory grease and draws a thick mustache on your upper lip. It giggles. It draws two curling horns on your forehead. It draws round circles on your cheeks and a spiral around each eye. It sticks out its tongue in concentration while it works.",
+          "When it is finished, the chort runs to a workshop table and comes back with a polished metal plate. It holds the plate in front of your face so you can see yourself. Then it laughs so hard it falls off your chest. It climbs back and adds a beard. It shows you again. It adds dots on your nose and shows you again. Each time it laughs. When the other fiends come to look, it shows them too. Jullus's soldiers find you at last, and the grease takes them an hour to scrub off, while the fiends hold the next hall."
+        ]
+      },
+      "ja": {
+        "title": "らくがきされた顔",
+        "reason": "チョルトは工場の油であなたの顔にらくがきし、鏡で見せた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ガレマルドの古い兵器工場、クルティウス魔導工廠を戦い進んでいる。組み立ての広間を越え、塗料と油の作業場に着いた。ここにはチョルトがすみついている。戦うことより、いたずらのほうが好きな、角のある小さな妖異だ。壁という壁に、ふざけた顔をかいている。負ければ、妖異たちが工場を握り続ける。"
+        ],
+        "defeat": [
+          "チョルトは管から管へ飛び移り、油のつぼをあなたに投げつける。床がすべりやすくなる。あなたは一度転び、立ち上がって、また転ぶ。チョルトが上から樽をあなたの背中に落とす。あなたは黒い油だまりの中に倒れ、チョルトは管の上で笑う。",
+          "チョルトが飛び降りて、あなたの胸の上に座る。工場の黒い油のつぼに指をつっこみ、あなたの上唇に太い口ひげをかく。くすくす笑う。おでこに、くるりと巻いた角を二本かく。両方のほおに丸をかき、両目のまわりにうずまきをかく。かいているあいだ、集中して舌を出している。",
+          "かき終えると、チョルトは作業台へ走っていき、みがいた金属の板を持ってもどってくる。あなたが自分の顔を見られるように、その板をあなたの顔の前にかざす。それから笑いすぎて、あなたの胸から転げ落ちる。また登ってきて、あごひげをかき足す。また見せる。鼻に点をかき足し、また見せる。そのたびに笑う。ほかの妖異たちが見に来ると、彼らにも見せる。やっとユルスの兵たちがあなたを見つけるが、油を落とすのに一時間かかる。そのあいだに、妖異たちは次の広間を固めてしまう。"
+        ]
+      },
+      "de": {
+        "title": "Das bemalte Gesicht",
+        "reason": "Der Chort bemalte dir das Gesicht mit Fett und hielt dir einen Spiegel hin",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und kämpfst dich durch das Klyteum, die alte Waffenfabrik von Garlemald. Du hast die Montagehalle hinter dir und die Farb- und Ölwerkstätten erreicht. Ein Chort hat sich hier eingenistet, ein kleiner gehörnter Dämon, der Streiche mehr liebt als Kämpfe. Er hat freche Gesichter an jede Wand gemalt. Wenn du verlierst, behalten die Dämonen die Fabrik."
+        ],
+        "defeat": [
+          "Der Chort springt von Rohr zu Rohr und wirft Töpfe voller Öl nach dir. Der Boden wird glatt. Du fällst einmal, stehst auf und fällst wieder. Er lässt von oben ein Fass auf deinen Rücken fallen. Du liegst in einer Lache aus schwarzem Fett, und er lacht von den Rohren herab.",
+          "Der Chort hüpft herunter und setzt sich auf deine Brust. Er taucht einen Finger in einen Topf mit schwarzem Fabrikfett und malt dir einen dicken Schnurrbart auf die Oberlippe. Er kichert. Er malt dir zwei gebogene Hörner auf die Stirn. Er malt runde Kreise auf deine Wangen und eine Spirale um jedes Auge. Beim Arbeiten streckt er vor Eifer die Zunge heraus.",
+          "Als er fertig ist, rennt der Chort zu einem Werktisch und kommt mit einer polierten Metallplatte zurück. Er hält sie dir vors Gesicht, damit du dich sehen kannst. Dann lacht er so sehr, dass er von deiner Brust fällt. Er klettert zurück und malt einen Bart dazu. Er zeigt es dir wieder. Er malt Punkte auf deine Nase und zeigt es dir wieder. Jedes Mal lacht er. Als die anderen Dämonen schauen kommen, zeigt er es auch ihnen. Jullus' Soldaten finden dich endlich, und sie brauchen eine Stunde, um das Fett abzuschrubben, während die Dämonen die nächste Halle besetzen."
+        ]
+      },
+      "fr": {
+        "title": "Le visage peint",
+        "reason": "Le chort vous a peint le visage à la graisse",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous vous frayez un chemin dans le Clyteum, la vieille usine d'armement de Garlemald. Vous avez passé la salle d'assemblage et atteint les ateliers de peinture et d'huile. Un chort s'y est installé, un petit démon cornu qui aime les farces plus que les combats. Il a peint des visages grossiers sur tous les murs. Si vous perdez, les démons gardent l'usine."
+        ],
+        "defeat": [
+          "Le chort saute de tuyau en tuyau et vous lance des pots d'huile. Le sol devient glissant. Vous tombez une fois, vous vous relevez, et retombez. Il vous lâche un tonneau sur le dos depuis le haut. Vous êtes étendue dans une flaque de graisse noire, et il rit depuis les tuyaux.",
+          "Le chort saute en bas et s'assoit sur votre poitrine. Il trempe un doigt dans un pot de graisse noire et vous dessine une grosse moustache au-dessus de la lèvre. Il glousse. Il vous dessine deux cornes recourbées sur le front. Il dessine des ronds sur vos joues et une spirale autour de chaque œil. Il tire la langue, très concentré, pendant qu'il travaille.",
+          "Quand il a fini, le chort court jusqu'à un établi et revient avec une plaque de métal poli. Il la tient devant votre visage pour que vous vous voyiez. Puis il rit si fort qu'il tombe de votre poitrine. Il remonte et ajoute une barbe. Il vous montre encore. Il ajoute des points sur votre nez et vous montre encore. Chaque fois, il rit. Quand les autres démons viennent voir, il leur montre aussi. Les soldats de Jullus vous trouvent enfin, et il leur faut une heure pour frotter la graisse, pendant que les démons prennent la salle suivante."
+        ]
+      },
+      "zh": {
+        "title": "画花的脸",
+        "reason": "乔尔特用工厂的油污在你脸上乱画，还拿镜子给你看",
+        "background": [
+          "你是光之战士，世界的英雄，正在加雷马的旧兵工厂克吕提俄斯魔导工厂里一路战斗。你过了组装大厅，来到油漆和机油车间。一只乔尔特在这里安了家，那是一种长角的小妖异，比起打架，它更喜欢恶作剧。它在每一面墙上都画了怪脸。你要是输了，妖异们就会继续占着工厂。"
+        ],
+        "defeat": [
+          "乔尔特在管道之间跳来跳去，朝你扔一罐罐机油。地面变得很滑。你摔了一跤，爬起来，又摔一跤。它从上面把一个油桶砸在你背上。你躺在一摊黑色的油污里，它在管道上哈哈大笑。",
+          "乔尔特跳下来，坐在你的胸口上。它把一根手指伸进一罐黑色的工厂油污里，在你的上嘴唇上画了一撇粗粗的胡子。它咯咯地笑。它在你的额头上画了两只弯弯的角。它在你的两颊上画了圆圈，在你的两只眼睛周围画了螺旋。它一边画，一边专心地吐着舌头。",
+          "画完了，乔尔特跑到一张工作台边，拿回来一块磨亮的金属板。它把金属板举在你面前，让你看见自己的样子。然后它笑得从你胸口上滚了下去。它又爬回来，给你添了一把大胡子。再给你看。它在你的鼻子上点了几个点，再给你看。每一次它都哈哈大笑。别的妖异过来看，它也举给它们看。加雷马士兵们终于找到了你，他们花了一个小时才把油污擦干净，这时妖异们已经占住了下一座大厅。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483752
+    ],
+    "note": "Warrior of Light; the Clyteum, last boss Malphas, lord of crows",
+    "text": {
+      "en": {
+        "title": "Covered in Crows",
+        "reason": "Malphas had hundreds of crows perch on you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the heart of the Clyteum, the war factory of Garlemald. You have passed the assembly hall and the oil workshops and reached the great furnace hall where the cracks to the void are widest. Malphas rules here, a tall fiend with the head of a crow. Hundreds of black crows fly around him and do whatever he says. If you lose, the fiends pour out across Garlemald."
+        ],
+        "defeat": [
+          "Malphas raises his arms, and his crows come at you like a black storm. They beat at your face with their wings. You cannot see. Malphas's magic strikes through the cloud of birds and burns your armor. You fall to your knees, then onto your face, on the floor of the furnace hall.",
+          "Malphas points at you. “Rest,” he tells his crows. One crow lands on your shoulder. Another lands on your back. Then ten more. They grip your armor with their claws and settle down. More come, and more. They perch on your arms, your legs, your head. They sit on each other's backs. Their weight presses you flat against the floor.",
+          "Soon there are hundreds. You cannot see anything but black feathers. You cannot move a finger. Every time you try to lift your head, the crows on it flap and peck at your ears until you lie still. The hall is full of their noise. Malphas sits on a broken machine and watches the pile of birds where you were. Jullus's soldiers come into the hall and see only a mound of crows on the floor. They do not know you are under it, and they fall back when the fiends attack."
+        ]
+      },
+      "ja": {
+        "title": "カラスに埋もれて",
+        "reason": "マルファスは何百羽ものカラスをあなたの上に止まらせ、あなたはその下に見えなくなった",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ガレマルドの兵器工場、クルティウス魔導工廠の中心にいる。組み立ての広間と油の作業場を越え、ヴォイドへの割れ目がいちばん大きく開いている大きな炉の広間に着いた。ここを支配しているのはマルファスだ。カラスの頭を持つ背の高い妖異で、何百羽もの黒いカラスがそのまわりを飛び、言われたことを何でもする。負ければ、妖異たちはガレマルドじゅうにあふれ出す。"
+        ],
+        "defeat": [
+          "マルファスが両腕を上げると、カラスたちが黒い嵐のようにあなたに向かってくる。翼であなたの顔をたたく。何も見えない。マルファスの魔法が鳥の雲をつきぬけ、あなたの鎧を焼く。あなたはひざをつき、それから顔から、炉の広間の床に倒れる。",
+          "マルファスがあなたを指さす。「休め」とカラスたちに言う。一羽のカラスがあなたの肩に止まる。別の一羽が背中に止まる。それから十羽。カラスたちは爪で鎧をつかみ、落ちつく。さらに来て、さらに来る。腕に、脚に、頭に止まる。たがいの背中の上に止まる。その重さが、あなたを床にべったりと押しつける。",
+          "やがて何百羽にもなる。黒い羽のほかには何も見えない。指一本動かせない。頭を上げようとするたびに、頭の上のカラスたちが羽ばたき、あなたがじっとするまで耳をつつく。広間はカラスの鳴き声でいっぱいだ。マルファスはこわれた機械に腰をかけ、あなたがいたところの鳥の山を眺めている。ユルスの兵たちが広間に入ってくるが、床の上にカラスの山が見えるだけだ。その下にあなたがいるとは知らず、妖異が襲いかかると、兵たちは退いていく。"
+        ]
+      },
+      "de": {
+        "title": "Unter Krähen",
+        "reason": "Malphas ließ Hunderte Krähen auf dir landen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, im Herzen des Klyteums, der Waffenfabrik von Garlemald. Du hast die Montagehalle und die Ölwerkstätten hinter dir und die große Ofenhalle erreicht, wo die Risse ins Nichts am breitesten sind. Hier herrscht Malphas, ein großer Dämon mit dem Kopf einer Krähe. Hunderte schwarzer Krähen fliegen um ihn herum und tun, was er sagt. Wenn du verlierst, strömen die Dämonen über ganz Garlemald."
+        ],
+        "defeat": [
+          "Malphas hebt die Arme, und seine Krähen kommen wie ein schwarzer Sturm auf dich zu. Sie schlagen dir mit den Flügeln ins Gesicht. Du kannst nichts sehen. Malphas' Magie trifft dich durch die Wolke aus Vögeln und verbrennt deine Rüstung. Du fällst auf die Knie, dann aufs Gesicht, auf den Boden der Ofenhalle.",
+          "Malphas zeigt auf dich. „Ruht euch aus“, sagt er zu seinen Krähen. Eine Krähe landet auf deiner Schulter. Eine andere auf deinem Rücken. Dann zehn weitere. Sie krallen sich in deine Rüstung und lassen sich nieder. Mehr kommen, und noch mehr. Sie sitzen auf deinen Armen, deinen Beinen, deinem Kopf. Sie sitzen einander auf dem Rücken. Ihr Gewicht drückt dich flach auf den Boden.",
+          "Bald sind es Hunderte. Du siehst nichts als schwarze Federn. Du kannst keinen Finger bewegen. Jedes Mal, wenn du den Kopf heben willst, flattern die Krähen darauf und picken dir in die Ohren, bis du still liegst. Die Halle ist voll von ihrem Lärm. Malphas sitzt auf einer kaputten Maschine und sieht auf den Vogelhaufen, wo du warst. Jullus' Soldaten kommen in die Halle und sehen nur einen Hügel aus Krähen auf dem Boden. Sie wissen nicht, dass du darunter bist, und weichen zurück, als die Dämonen angreifen."
+        ]
+      },
+      "fr": {
+        "title": "Couverte de corbeaux",
+        "reason": "Malphas a fait se poser des centaines de corbeaux sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au cœur du Clyteum, l'usine d'armement de Garlemald. Vous avez passé la salle d'assemblage et les ateliers d'huile et atteint la grande salle des fourneaux, où les fissures vers le néant sont les plus larges. Malphas y règne, un grand démon à tête de corbeau. Des centaines de corbeaux noirs volent autour de lui et font tout ce qu'il dit. Si vous perdez, les démons se répandent dans tout Garlemald."
+        ],
+        "defeat": [
+          "Malphas lève les bras, et ses corbeaux fondent sur vous comme une tempête noire. Ils vous battent le visage de leurs ailes. Vous ne voyez plus rien. La magie de Malphas traverse le nuage d'oiseaux et brûle votre armure. Vous tombez à genoux, puis face contre le sol de la salle des fourneaux.",
+          "Malphas vous montre du doigt. « Reposez-vous », dit-il à ses corbeaux. Un corbeau se pose sur votre épaule. Un autre sur votre dos. Puis dix autres. Ils s'agrippent à votre armure et s'installent. D'autres arrivent, et d'autres encore. Ils se perchent sur vos bras, vos jambes, votre tête. Ils se posent sur le dos les uns des autres. Leur poids vous écrase à plat contre le sol.",
+          "Bientôt, ils sont des centaines. Vous ne voyez rien que des plumes noires. Vous ne pouvez pas bouger un doigt. Chaque fois que vous essayez de lever la tête, les corbeaux qui y sont perchés battent des ailes et vous piquent les oreilles jusqu'à ce que vous restiez immobile. La salle est pleine de leur bruit. Malphas s'assoit sur une machine cassée et regarde le tas d'oiseaux là où vous étiez. Les soldats de Jullus entrent dans la salle et ne voient qu'un monticule de corbeaux sur le sol. Ils ne savent pas que vous êtes dessous, et ils reculent quand les démons attaquent."
+        ]
+      },
+      "zh": {
+        "title": "被乌鸦埋住",
+        "reason": "玛帕斯让成百上千只乌鸦落在你身上，直到你被乌鸦完全盖住",
+        "background": [
+          "你是光之战士，世界的英雄，已经到了加雷马兵工厂克吕提俄斯魔导工厂的中心。你过了组装大厅和机油车间，来到巨大的熔炉大厅，这里通往虚无界的裂缝开得最大。统治这里的是玛帕斯，一个长着乌鸦脑袋的高大妖异。几百只黑色的乌鸦围着他飞，他说什么它们就做什么。你要是输了，妖异们就会涌遍整个加雷马。"
+        ],
+        "defeat": [
+          "玛帕斯举起双臂，他的乌鸦像一场黑色的风暴朝你扑来。它们用翅膀拍打你的脸。你什么也看不见。玛帕斯的魔法穿过鸟群打在你身上，烧焦了你的盔甲。你跪倒在地，然后脸朝下趴在熔炉大厅的地上。",
+          "玛帕斯指着你。“歇着吧，”他对乌鸦们说。一只乌鸦落在你的肩膀上。另一只落在你背上。然后又是十只。它们用爪子抓住你的盔甲，安顿下来。更多的乌鸦飞来，越来越多。它们落在你的胳膊上、腿上、头上。它们落在彼此的背上。它们的重量把你紧紧压在地上。",
+          "很快就有了几百只。你眼前除了黑色的羽毛什么也看不见。你连一根手指都动不了。你每想抬一下头，头上的乌鸦就扑腾着翅膀啄你的耳朵，直到你不再动弹。大厅里全是它们的叫声。玛帕斯坐在一台坏掉的机器上，看着那堆盖住你的鸟。加雷马士兵们走进大厅，只看见地上有一座乌鸦堆成的小山。他们不知道你就在底下，妖异们一进攻，他们就退了回去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614724
+    ],
+    "note": "unknown young adventurer; Sastasha grotto, La Noscea; Captain Madison of the Serpent Reavers",
+    "text": {
+      "en": {
+        "title": "Dunked",
+        "reason": "Captain Madison had you dunked in the tide pool twelve times",
+        "background": [
+          "You are a young adventurer, not long in La Noscea. For years the pirates called the Serpent Reavers have raided villages far from the sea. Now a shepherd has seen them carry their loot into a flooded sea cave called Sastasha. There they hand it over to their true masters, the Sahagin, a fish people. Captain Madison runs the cave for them. You have chased him into its deepest part. If you lose, the raids go on."
+        ],
+        "defeat": [
+          "Captain Madison fights with a cutlass and a dirty trick for every move. While you fight him, his crew comes out of the side tunnels with nets and boathooks. A net falls over you. A boathook pulls your legs away. You fall onto the wet rocks, tangled in the net.",
+          "Madison grins down at you. “Ye look thirsty, lass.” His crew throws a rope over the beam above the tide pool and ties the end to your ankles. They pull, and you rise into the air upside down, still tangled in the net. They swing you out over the pool. Madison raises his hand. “Down!” They let the rope go, and you drop head first into the cold sea water.",
+          "They hold you under until you stop kicking, then haul you up, coughing. Madison counts. “One.” They drop you again. “Two.” He counts to twelve. The crew cheers each time you come up. The water fills your nose and your ears, and your hair hangs down in wet ropes. A Sahagin messenger comes to watch and grunts. After the twelfth time, Madison leaves you hanging over the pool upside down, dripping, while his crew loads the next boat. The raids go on."
+        ]
+      },
+      "ja": {
+        "title": "水責めの縄",
+        "reason": "マディソン船長はあなたを縄で吊るし、何度も潮だまりに沈めさせた",
+        "background": [
+          "あなたはラノシアに来てまだ日の浅い、若い冒険者だ。何年も前から、海賊団「海蛇の舌」が海から遠い村々を襲ってきた。ある羊飼いが、彼らが奪った品を、サスタシャ浸食洞という水びたしの海の洞窟へ運びこむのを見た。そこで彼らは、真の主である魚の民サハギン族に品を渡している。洞窟を仕切っているのはマディソン船長だ。あなたは彼を洞窟のいちばん奥まで追いつめた。負ければ、襲撃は続く。"
+        ],
+        "defeat": [
+          "マディソン船長はカトラスで戦い、どの動きにも汚い手を一つ用意している。あなたが彼と戦っているあいだに、手下たちが網と鉤竿を持って脇の通路から出てくる。網があなたにかぶさる。鉤竿があなたの脚を引く。あなたは網にからまったまま、ぬれた岩の上に倒れる。",
+          "マディソンがにやりとあなたを見下ろす。「のどがかわいてるようだな、お嬢ちゃん」。手下たちは潮だまりの上のはりに縄をかけ、その端をあなたの足首にしばる。縄を引くと、あなたは網にからまったまま、逆さに宙へ上がっていく。手下たちはあなたを潮だまりの上へふり出す。マディソンが手を上げる。「下ろせ！」縄がゆるめられ、あなたは頭から冷たい海水に落ちる。",
+          "あなたが足をばたつかせなくなるまで沈めておき、それからせきこむあなたを引き上げる。マディソンが数える。「一」。また落とす。「二」。十二まで数える。あなたが上がってくるたびに、手下たちは歓声を上げる。水が鼻と耳に入り、髪はぬれた縄のように垂れ下がる。サハギン族の使いが見に来て、うなる。十二回目のあと、マディソンはあなたを潮だまりの上に逆さに吊るしたまま、しずくを垂らさせておき、手下たちは次の舟に荷を積む。襲撃は続く。"
+        ]
+      },
+      "de": {
+        "title": "Getaucht",
+        "reason": "Kapitän Madison ließ dich zwölfmal in den Tümpel tauchen",
+        "background": [
+          "Du bist eine junge Abenteurerin, noch nicht lange in La Noscea. Seit Jahren überfallen die Piraten der Plündernden Schlangen Dörfer weit weg vom Meer. Jetzt hat ein Hirte gesehen, wie sie ihre Beute in eine überflutete Meereshöhle namens Sastasha tragen. Dort übergeben sie sie ihren wahren Herren, den Sahagin, einem Fischvolk. Kapitän Madison führt die Höhle für sie. Du hast ihn bis in ihren tiefsten Teil gejagt. Wenn du verlierst, gehen die Überfälle weiter."
+        ],
+        "defeat": [
+          "Kapitän Madison kämpft mit einem Entermesser und hat für jede Bewegung einen schmutzigen Trick. Während du gegen ihn kämpfst, kommt seine Mannschaft mit Netzen und Bootshaken aus den Seitengängen. Ein Netz fällt über dich. Ein Bootshaken reißt dir die Beine weg. Du fällst auf die nassen Felsen, im Netz verheddert.",
+          "Madison grinst auf dich herab. „Siehst durstig aus, Mädel.“ Seine Mannschaft wirft ein Seil über den Balken über dem Gezeitentümpel und bindet das Ende um deine Knöchel. Sie ziehen, und du steigst kopfüber in die Luft, noch immer im Netz verheddert. Sie schwingen dich über den Tümpel. Madison hebt die Hand. „Runter!“ Sie lassen das Seil los, und du fällst kopfüber ins kalte Meerwasser.",
+          "Sie halten dich unten, bis du aufhörst zu strampeln, dann ziehen sie dich hustend hoch. Madison zählt. „Eins.“ Sie lassen dich wieder fallen. „Zwei.“ Er zählt bis zwölf. Die Mannschaft jubelt jedes Mal, wenn du hochkommst. Wasser füllt deine Nase und deine Ohren, und deine Haare hängen in nassen Strähnen herab. Ein Bote der Sahagin kommt zuschauen und grunzt. Nach dem zwölften Mal lässt Madison dich kopfüber und tropfend über dem Tümpel hängen, während seine Mannschaft das nächste Boot belädt. Die Überfälle gehen weiter."
+        ]
+      },
+      "fr": {
+        "title": "Plongée",
+        "reason": "Le capitaine Madison vous a fait plonger douze fois dans la mare",
+        "background": [
+          "Vous êtes une jeune aventurière, arrivée depuis peu en Noscea. Depuis des années, les pirates appelés les pillards du serpent attaquent des villages loin de la mer. Un berger les a vus porter leur butin dans une grotte marine inondée appelée Sastasha. Là, ils le remettent à leurs vrais maîtres, les Sahuagins, un peuple poisson. Le capitaine Madison tient la grotte pour eux. Vous l'avez poursuivi jusqu'au plus profond. Si vous perdez, les attaques continuent."
+        ],
+        "defeat": [
+          "Le capitaine Madison se bat avec un sabre d'abordage et a un coup tordu pour chaque geste. Pendant que vous le combattez, son équipage sort des tunnels latéraux avec des filets et des gaffes. Un filet tombe sur vous. Une gaffe vous tire les jambes. Vous tombez sur les rochers mouillés, emmêlée dans le filet.",
+          "Madison vous regarde avec un grand sourire. « T'as l'air d'avoir soif, ma belle. » Son équipage lance une corde par-dessus la poutre au-dessus de la mare et en noue le bout à vos chevilles. Ils tirent, et vous montez dans les airs la tête en bas, toujours emmêlée dans le filet. Ils vous balancent au-dessus de la mare. Madison lève la main. « En bas ! » Ils lâchent la corde, et vous tombez la tête la première dans l'eau de mer froide.",
+          "Ils vous maintiennent sous l'eau jusqu'à ce que vous cessiez de vous débattre, puis vous remontent en train de tousser. Madison compte. « Un. » Ils vous lâchent encore. « Deux. » Il compte jusqu'à douze. L'équipage acclame chaque fois que vous remontez. L'eau vous remplit le nez et les oreilles, et vos cheveux pendent en mèches mouillées. Un messager sahuagin vient regarder et grogne. Après la douzième fois, Madison vous laisse pendue la tête en bas au-dessus de la mare, dégoulinante, pendant que son équipage charge le bateau suivant. Les attaques continuent."
+        ]
+      },
+      "zh": {
+        "title": "浸水",
+        "reason": "麦迪逊船长让人用绳子吊着你，一次又一次地把你浸进潮水坑",
+        "background": [
+          "你是一个刚来拉诺西亚不久的年轻冒险者。多年来，叫海蛇之舌的海盗一直在洗劫远离海边的村子。如今一个牧羊人看见他们把抢来的东西搬进了一个叫沙斯塔夏溶洞的海边水洞。他们在那里把东西交给真正的主子，一种鱼形的种族鱼人族。替鱼人族看守洞穴的是麦迪逊船长。你已经把他追到了洞穴最深处。你要是输了，洗劫就会继续下去。"
+        ],
+        "defeat": [
+          "麦迪逊船长用一把弯刀，每一招都藏着下三滥的花样。你和他交手的时候，他的手下拿着渔网和钩竿从岔洞里冲了出来。一张网罩在你身上。一根钩竿勾倒了你的腿。你缠在网里，倒在湿漉漉的岩石上。",
+          "麦迪逊低头冲你咧嘴一笑。“看你渴坏了吧，小丫头。”他的手下把一根绳子甩过潮水坑上方的横梁，把绳头绑在你的脚踝上。他们一拉，你就头朝下升到了半空，身上还缠着网。他们把你荡到潮水坑上方。麦迪逊举起手。“放！”他们一松绳子，你就头朝下掉进了冰冷的海水里。",
+          "他们把你按在水下，直到你不再蹬腿，才把咳个不停的你拉上来。麦迪逊数着：“一。”他们又把你放下去。“二。”他一直数到十二。你每一次被拉上来，手下们都欢呼一声。海水灌进你的鼻子和耳朵，你的头发像湿绳子一样垂着。一个鱼人族的使者过来看，哼了一声。第十二次以后，麦迪逊让你头朝下吊在潮水坑上方滴着水，手下们去装下一条船。洗劫还在继续。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483701
+    ],
+    "note": "famous adventurer; Bardam's Mettle, Azim Steppe; the yol at the end of the path; Mol, Hien",
+    "text": {
+      "en": {
+        "title": "Tug of War",
+        "reason": "The yol's chicks played tug of war with you",
+        "background": [
+          "You are a famous adventurer, the hero whom the Doman exiles have asked for help. Prince Hien needs an army to free Doma, and the Mol tribe of the Azim Steppe will only fight beside proven warriors. To prove yourself, you must walk the path of the hero Bardam to the oldest shrine on the Steppe. At the end of the path, above a deep cliff, a yol has its nest, a giant bird that no one has ever tamed. If you lose, the Mol ride to the great battle without you."
+        ],
+        "defeat": [
+          "The yol spreads its wings, and the wind throws you back. Its beak knocks your weapon from your hand. Its claws catch your shoulders and lift you over the cliff edge, then drop you onto the rocks by the nest. You cannot rise.",
+          "The yol looks at you and calls to its nest. Three yol chicks climb out, each as big as a horse. The yol pushes you toward them with its beak. The first chick grabs your left sleeve in its beak. The second grabs your right sleeve. They pull. You are stretched between them, your boots dragging on the rock. The third chick grabs your belt and pulls the other way.",
+          "The chicks pull and pull. They shake their heads like dogs with a rope. When one wins, the others jump on it and take you back. Your buckles burst one by one. Your shoulder pieces fall down the cliff. Your boots go next, then your belt, then your pouch. The mother yol watches and preens its feathers. When the chicks grow tired, they drop you in a heap by the nest and go to sleep. You lie on the rock in your padded underclothes with nothing left, and the Mol ride to the great battle without you."
+        ]
+      },
+      "ja": {
+        "title": "綱引き",
+        "reason": "ヨルはあなたをひなたちに与え、ひなたちは装備が崖から落ちるまで綱引きをした",
+        "background": [
+          "あなたは名高い冒険者で、ドマの亡命者たちに助けを求められた英雄だ。ヒエン王子はドマを解放するための軍を必要としている。アジムステップのモル族は、認められた戦士としかともに戦わない。それを示すには、英雄バルダムの道をたどって、草原最古の祭殿まで行かなければならない。道の終わり、深い崖の上に、ヨルが巣を作っている。誰も手なずけたことのない巨鳥だ。負ければ、モル族はあなたぬきで大きな合戦へ向かう。"
+        ],
+        "defeat": [
+          "ヨルが翼を広げると、風があなたを押しもどす。くちばしがあなたの手から武器をはじき飛ばす。爪があなたの肩をつかんで崖のふちの上へ持ち上げ、巣のそばの岩の上へ落とす。あなたは起き上がれない。",
+          "ヨルはあなたを見て、巣に向かって鳴く。ヨルのひなが三羽はい出してくる。どれも馬ほどの大きさだ。ヨルはくちばしであなたをひなたちのほうへ押す。一羽目があなたの左の袖をくちばしでくわえる。二羽目が右の袖をくわえる。引っぱる。あなたは二羽の間で引きのばされ、ブーツが岩の上を引きずられる。三羽目があなたのベルトをくわえ、反対の方向へ引く。",
+          "ひなたちは引っぱって、引っぱる。綱をくわえた犬のように頭をふる。一羽が勝つと、ほかの二羽が飛びかかってあなたを取り返す。留め金が一つずつはじけ飛ぶ。肩当てが崖の下へ落ちていく。次にブーツ、それからベルト、それからポーチ。母鳥のヨルはそれを眺めながら、羽づくろいをしている。ひなたちが疲れると、巣のそばにあなたを放り出して眠る。あなたは何も残っていない詰め物をした下着姿で岩の上に横たわり、モル族はあなたぬきで大きな合戦へ向かう。"
+        ]
+      },
+      "de": {
+        "title": "Tauziehen",
+        "reason": "Die Küken des Yol spielten mit dir Tauziehen",
+        "background": [
+          "Du bist eine berühmte Abenteurerin, die Heldin, die die domanischen Verbannten um Hilfe gebeten haben. Prinz Hien braucht ein Heer, um Doma zu befreien, und der Stamm der Mol in der Azim-Steppe kämpft nur an der Seite bewährter Krieger. Um dich zu beweisen, musst du den Weg des Helden Bardam bis zum ältesten Heiligtum der Steppe gehen. Am Ende des Weges, über einer tiefen Klippe, hat ein Yol sein Nest, ein riesiger Vogel, den noch nie jemand gezähmt hat. Wenn du verlierst, reiten die Mol ohne dich in die große Schlacht."
+        ],
+        "defeat": [
+          "Der Yol breitet die Flügel aus, und der Wind wirft dich zurück. Sein Schnabel schlägt dir die Waffe aus der Hand. Seine Krallen packen deine Schultern, heben dich über den Rand der Klippe und lassen dich auf die Felsen am Nest fallen. Du kannst nicht aufstehen.",
+          "Der Yol sieht dich an und ruft zu seinem Nest. Drei Yol-Küken klettern heraus, jedes so groß wie ein Pferd. Der Yol schiebt dich mit dem Schnabel zu ihnen hin. Das erste Küken packt deinen linken Ärmel mit dem Schnabel. Das zweite packt deinen rechten Ärmel. Sie ziehen. Du wirst zwischen ihnen gestreckt, deine Stiefel schleifen über den Fels. Das dritte Küken packt deinen Gürtel und zieht in die andere Richtung.",
+          "Die Küken ziehen und ziehen. Sie schütteln die Köpfe wie Hunde mit einem Seil. Wenn eines gewinnt, springen die anderen darauf und holen dich zurück. Deine Schnallen platzen eine nach der anderen. Deine Schulterstücke fallen die Klippe hinab. Dann deine Stiefel, dann dein Gürtel, dann dein Beutel. Der Mutter-Yol sieht zu und putzt sich das Gefieder. Als die Küken müde werden, lassen sie dich auf einen Haufen neben dem Nest fallen und schlafen ein. Du liegst in deinem gepolsterten Unterzeug auf dem Fels, und nichts ist dir geblieben, und die Mol reiten ohne dich in die große Schlacht."
+        ]
+      },
+      "fr": {
+        "title": "Tir à la corde",
+        "reason": "Les petits du yol ont joué à la corde avec vous",
+        "background": [
+          "Vous êtes une aventurière célèbre, l'héroïne à qui les exilés de Doma ont demandé de l'aide. Le prince Hien a besoin d'une armée pour libérer Doma, et la tribu des Mols de la Steppe d'Azim ne se bat qu'aux côtés de guerriers éprouvés. Pour faire vos preuves, vous devez suivre la route du héros Bardam jusqu'au plus ancien autel de la steppe. Au bout du chemin, au-dessus d'une falaise profonde, un yol a son nid, un oiseau géant que personne n'a jamais dompté. Si vous perdez, les Mols partent à la grande bataille sans vous."
+        ],
+        "defeat": [
+          "Le yol déploie ses ailes, et le vent vous repousse. Son bec fait sauter votre arme de votre main. Ses serres saisissent vos épaules, vous soulèvent au-dessus du bord de la falaise et vous lâchent sur les rochers près du nid. Vous ne pouvez pas vous relever.",
+          "Le yol vous regarde et appelle vers son nid. Trois petits yols en sortent, chacun aussi gros qu'un cheval. Le yol vous pousse vers eux avec son bec. Le premier petit attrape votre manche gauche dans son bec. Le deuxième attrape votre manche droite. Ils tirent. Vous êtes étirée entre eux, vos bottes traînant sur la roche. Le troisième petit attrape votre ceinture et tire dans l'autre sens.",
+          "Les petits tirent et tirent. Ils secouent la tête comme des chiens avec une corde. Quand l'un gagne, les autres lui sautent dessus et vous reprennent. Vos boucles cèdent une à une. Vos épaulières tombent de la falaise. Puis vos bottes, puis votre ceinture, puis votre bourse. La mère yol regarde et lisse ses plumes. Quand les petits sont fatigués, ils vous laissent tomber en tas près du nid et s'endorment. Vous êtes étendue sur la roche dans vos sous-vêtements rembourrés, sans plus rien, et les Mols partent à la grande bataille sans vous."
+        ]
+      },
+      "zh": {
+        "title": "拔河",
+        "reason": "胡鹰把你交给雏鸟，雏鸟们拿你拔河，直到你的装备都掉下了悬崖",
+        "background": [
+          "你是一个有名的冒险者，多玛的流亡者们向你求助。飞燕王子需要一支军队来解放多玛，而太阳神草原的模儿部只愿意和得到证明的战士并肩作战。要证明自己，你必须沿着英雄巴儿达木走过的路，走到草原最古老的祭坛。在路的尽头，一道深崖之上，有一只胡鹰的巢，那是一种从来没有人驯服过的巨鸟。你要是输了，模儿部就会丢下你，自己去参加大战。"
+        ],
+        "defeat": [
+          "胡鹰张开翅膀，风把你吹得往后退。它的嘴把你手里的武器打飞了。它的爪子抓住你的肩膀，把你提到悬崖边上，又扔在巢边的岩石上。你站不起来了。",
+          "胡鹰看了看你，朝巢里叫了一声。三只胡鹰雏鸟爬了出来，每一只都有一匹马那么大。胡鹰用嘴把你推到它们面前。第一只雏鸟用嘴咬住你的左袖子。第二只咬住你的右袖子。它们开始拉。你被它们扯在中间，靴子在岩石上拖着。第三只雏鸟咬住你的腰带，往另一个方向拉。",
+          "雏鸟们拉呀拉。它们像狗咬着绳子一样甩着头。一只拉赢了，另外两只就扑上去把你抢回来。你的搭扣一个接一个地崩开了。你的护肩掉下了悬崖。接着是你的靴子，然后是腰带，然后是钱袋。胡鹰妈妈在一旁看着，梳理自己的羽毛。雏鸟们玩累了，把你扔在巢边，睡着了。你只穿着带衬垫的内衣躺在岩石上，什么都没剩下，模儿部丢下你去参加了大战。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483720
+    ],
+    "note": "Warrior of Darkness on the First; Holminster Switch; Philia, Lightwarden of Lakeland; Crystal Exarch",
+    "text": {
+      "en": {
+        "title": "The Spare Manacles",
+        "reason": "Philia locked you in its old manacles and hung you on the gate",
+        "background": [
+          "You are the hero known on the First as the Warrior of Darkness, a legend in two worlds. The village of Holminster Switch has been overrun by sin eaters, monsters of white light, and a Lightwarden leads them. The Crystarium has sent its guards, and the Crystal Exarch has asked for your help. At the end of the burning lane waits the Lightwarden Philia. It was a prisoner once, and chains still hang from its wrists. If you lose, the village is lost."
+        ],
+        "defeat": [
+          "Philia does not speak. Chains fly out of the white glare and close around your wrists and your ankles. It pulls, and you are dragged across the lane toward it. It throws you into the wall of a barn. It pulls you back by the chain and throws you again. You stop fighting.",
+          "Philia drags you to the village gate on its chains. It takes a pair of old iron manacles from its own body, the manacles it wore in its prison long ago. It locks them on your wrists. It lifts your arms over your head and hooks the chain between them onto the iron bar of the gate. Your feet barely touch the ground.",
+          "Philia stands in front of you and tilts its head. Then it pulls the chain tight, so that you hang straight. The way a jailer checks a lock, it pulls at the manacles twice to see if they hold. They hold. It turns and walks back up the burning lane, and its sin eaters follow it. The Crystarium guards try to reach the gate, but more sin eaters block the road. You hang from the gate with your arms over your head through the bright, endless day, and the village is lost."
+        ]
+      },
+      "ja": {
+        "title": "予備の手かせ",
+        "reason": "フィリアは自分の古い手かせをあなたにはめ、村の門に鎖でつないだ",
+        "background": [
+          "あなたは、第一世界で闇の戦士と呼ばれる英雄だ。二つの世界で伝説になっている。ホルミンスターの村は、白い光の怪物である罪喰いにのみこまれた。率いているのは大罪喰いだ。クリスタリウムは衛兵を送り、水晶公はあなたに力を貸してほしいと頼んだ。燃える小道の終わりで、大罪喰いフィリアが待っている。かつては囚人で、手首からは今も鎖が垂れている。負ければ、村は失われる。"
+        ],
+        "defeat": [
+          "フィリアは何も言わない。白いまぶしさの中から鎖が飛び出し、あなたの手首と足首に巻きつく。フィリアが引くと、あなたは小道を引きずられていく。フィリアはあなたを納屋の壁に投げつける。鎖で引きもどし、また投げつける。あなたは抵抗をやめる。",
+          "フィリアは鎖であなたを村の門まで引きずっていく。自分の体から古い鉄の手かせを一組外す。昔、牢屋でつけていた手かせだ。それをあなたの手首にはめ、鍵をかける。あなたの両腕を頭の上に持ち上げ、手かせの間の鎖を門の鉄の横木にかける。あなたの足はかろうじて地面にふれている。",
+          "フィリアはあなたの前に立ち、首をかしげる。それから鎖をぴんと引き、あなたをまっすぐに吊るす。看守が錠を確かめるように、手かせを二度引っぱって、外れないか見る。外れない。フィリアは向きを変え、燃える小道を引き返していき、罪喰いたちがあとに続く。クリスタリウムの衛兵たちが門に近づこうとするが、別の罪喰いたちが道をふさぐ。あなたは明るい、終わらない昼の中、両腕を頭の上に上げたまま門に吊るされている。村は失われる。"
+        ]
+      },
+      "de": {
+        "title": "Die Ersatzfesseln",
+        "reason": "Philia legte dir seine alten Fesseln an und hängte dich ans Tor",
+        "background": [
+          "Du bist die Heldin, die man in der Ersten als Kriegerin der Dunkelheit kennt, eine Legende in zwei Welten. Das Dorf Holminster wurde von Sündenvertilgern überrannt, Ungeheuern aus weißem Licht, und ein Lichtbringer führt sie an. Das Crystarium hat seine Wachen geschickt, und der Kristallexarch hat dich um Hilfe gebeten. Am Ende der brennenden Gasse wartet der Lichtbringer Philia. Er war einst ein Gefangener, und noch immer hängen Ketten von seinen Handgelenken. Wenn du verlierst, ist das Dorf verloren."
+        ],
+        "defeat": [
+          "Philia spricht nicht. Ketten fliegen aus dem weißen Glanz und schließen sich um deine Handgelenke und Knöchel. Er zieht, und du wirst quer über die Gasse zu ihm geschleift. Er wirft dich gegen die Wand einer Scheune. Er zieht dich an der Kette zurück und wirft dich wieder. Du hörst auf, dich zu wehren.",
+          "Philia schleift dich an seinen Ketten zum Dorftor. Er nimmt ein Paar alter eiserner Handfesseln von seinem eigenen Körper, die Fesseln, die er vor langer Zeit in seinem Gefängnis trug. Er schließt sie um deine Handgelenke. Er hebt deine Arme über deinen Kopf und hakt die Kette zwischen ihnen an der Eisenstange des Tores ein. Deine Füße berühren kaum den Boden.",
+          "Philia steht vor dir und neigt den Kopf. Dann zieht er die Kette straff, sodass du gerade hängst. So wie ein Kerkermeister ein Schloss prüft, zieht er zweimal an den Fesseln, um zu sehen, ob sie halten. Sie halten. Er dreht sich um und geht die brennende Gasse zurück, und seine Sündenvertilger folgen ihm. Die Wachen des Crystariums versuchen, das Tor zu erreichen, aber weitere Sündenvertilger versperren den Weg. Du hängst mit erhobenen Armen am Tor, durch den hellen, endlosen Tag, und das Dorf ist verloren."
+        ]
+      },
+      "fr": {
+        "title": "Les fers de rechange",
+        "reason": "Philia vous a mis ses vieux fers et vous a pendue à la porte",
+        "background": [
+          "Vous êtes l'héroïne qu'on appelle sur le Premier la Guerrière des Ténèbres, une légende dans deux mondes. Le village de Holminster a été envahi par les purgateurs, des monstres de lumière blanche, menés par un grand purgateur. Cristarium a envoyé ses gardes, et l'exarque du Cristal vous a demandé votre aide. Au bout du chemin en flammes attend le grand purgateur Philia. C'était un prisonnier autrefois, et des chaînes pendent encore à ses poignets. Si vous perdez, le village est perdu."
+        ],
+        "defeat": [
+          "Philia ne parle pas. Des chaînes jaillissent de l'éclat blanc et se referment sur vos poignets et vos chevilles. Il tire, et vous êtes traînée sur le chemin vers lui. Il vous jette contre le mur d'une grange. Il vous ramène par la chaîne et vous jette encore. Vous cessez de vous battre.",
+          "Philia vous traîne au bout de ses chaînes jusqu'à la porte du village. Il prend sur son propre corps une paire de vieux fers, les fers qu'il portait autrefois en prison. Il les referme sur vos poignets. Il lève vos bras au-dessus de votre tête et accroche la chaîne qui les relie à la barre de fer de la porte. Vos pieds touchent à peine le sol.",
+          "Philia se tient devant vous et penche la tête. Puis il tend la chaîne pour que vous pendiez droite. Comme un geôlier qui vérifie une serrure, il tire deux fois sur les fers pour voir s'ils tiennent. Ils tiennent. Il se retourne et remonte le chemin en flammes, et ses purgateurs le suivent. Les gardes de Cristarium essaient d'atteindre la porte, mais d'autres purgateurs bloquent la route. Vous restez pendue à la porte, les bras au-dessus de la tête, dans le jour clair et sans fin, et le village est perdu."
+        ]
+      },
+      "zh": {
+        "title": "备用的镣铐",
+        "reason": "斐利亚把自己的旧镣铐铐在你手上，用锁链把你挂在村口的大门上",
+        "background": [
+          "你是在第一世界被称为暗之战士的英雄，两个世界都流传着你的传说。水滩村被食罪灵攻占了，那是一种白光构成的怪物，领头的是一只灵光卫。水晶都派出了卫兵，水晶公请你出手相助。在燃烧的小路尽头，灵光卫斐利亚在等着。它从前是个囚犯，手腕上还挂着锁链。你要是输了，这个村子就保不住了。"
+        ],
+        "defeat": [
+          "斐利亚一句话也不说。锁链从刺眼的白光里飞出来，缠住你的手腕和脚踝。它一拉，你就被拖着穿过小路，朝它滑过去。它把你甩到一座谷仓的墙上。它用锁链把你拉回来，又甩过去。你不再反抗了。",
+          "斐利亚用锁链把你拖到村口的大门前。它从自己身上取下一副旧铁镣铐，那是它很久以前在牢里戴过的。它把镣铐锁在你的手腕上。它把你的两条胳膊举过头顶，把镣铐中间的链子挂在大门的铁杠上。你的脚尖勉强碰到地面。",
+          "斐利亚站在你面前，歪了歪头。然后它把锁链拉紧，让你直直地挂着。它像狱卒检查锁一样，拽了两下镣铐，看看牢不牢。很牢。它转过身，沿着燃烧的小路走回去，食罪灵们跟在它后面。水晶都的卫兵们想冲到大门前，可是更多的食罪灵挡住了路。你举着双臂挂在大门上，度过了没有尽头的明亮白昼，这个村子保不住了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483736
+    ],
+    "note": "Warrior of Light; the Fell Court of Troia in the Thirteenth; Scarmiglione, archfiend of rot; Vrtra's sister Azdaja",
+    "text": {
+      "en": {
+        "title": "Buried Alive in Style",
+        "reason": "Scarmiglione held a full funeral for you while you were alive",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. Vrtra, the dragon who rules Radz-at-Han, has opened the gate to the Thirteenth, a world drowned in darkness, so that you can search for his lost sister Azdaja. The first thing that rises out of the dark is a castle, the Fell Court of Troia. Nothing in it is alive. Its lord is Scarmiglione, a fiend of rot and grave earth, whose servants are corpses he has dug up. If you lose, the search for Azdaja ends here."
+        ],
+        "defeat": [
+          "You cut Scarmiglione down, and his pieces crawl back together. He rises bigger than before. The stench is so thick you cannot breathe. A fist like a gravestone knocks you flat on the castle floor. You try to rise and cannot.",
+          "Scarmiglione bends over you and sniffs. “Dead! Dead already, and nobody told you!” he laughs. “A guest who dies in my house deserves a proper funeral.” He claps, and his corpse servants carry in a wooden coffin. They lift you into it and fold your hands on your chest. A skeleton puts a wilted flower between your fingers.",
+          "The funeral is long. The corpses stand around your coffin in a row. A skeleton with a broken horn plays a slow song. Scarmiglione gives a speech about your bravery and your foolishness, and the dead nod. Each corpse walks past the coffin, looks at you, and drops a handful of grave earth on you. When you whisper that you are alive, Scarmiglione puts a finger on your lips. “Hush. The dead do not talk.” Then they close the lid, and six corpses carry you down the stairs into the castle crypt. The gate in Radz-at-Han stays open, but no one comes back through it."
+        ]
+      },
+      "ja": {
+        "title": "盛大な葬式",
+        "reason": "スカルミリョーネは息のあるあなたを死んだと決めつけ、正式な葬式をあげた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ラザハンを治める竜ヴリトラが、闇に沈んだ第十三世界への門を開いた。あなたが彼の行方知れずの姉アジュダヤを捜せるようにするためだ。闇から最初に浮かび上がってきたのは、一つの城、トロイアコートだった。中に生きているものは何もない。城の主はスカルミリョーネ。腐敗と墓土の妖異で、従えているのは彼が掘り起こした死体たちだ。負ければ、アジュダヤを捜す旅はここで終わる。"
+        ],
+        "defeat": [
+          "あなたがスカルミリョーネを斬り倒すと、その破片がはい寄ってまた一つになる。前よりも大きくなって起き上がる。においが濃すぎて、息ができない。墓石のような拳が、あなたを城の床にたたき伏せる。起き上がろうとするが、できない。",
+          "スカルミリョーネがあなたの上にかがみこみ、においをかぐ。「死んでる！もう死んでるのに、誰も教えてやらなかったのか！」と笑う。「わが館で死んだ客には、ちゃんとした葬式をしてやらねばな」。手をたたくと、死体の召使いたちが木の棺を運んでくる。あなたを中に入れ、両手を胸の上で組ませる。骸骨があなたの指の間にしおれた花をはさむ。",
+          "葬式は長い。死体たちが棺のまわりに一列に並ぶ。角の折れた骸骨が、ゆっくりした曲を奏でる。スカルミリョーネがあなたの勇敢さと愚かさについて演説し、死者たちがうなずく。死体が一体ずつ棺の前を通り、あなたを見て、墓土をひとつかみあなたの上に落としていく。あなたが生きているとささやくと、スカルミリョーネがあなたの唇に指を当てる。「しっ。死者はしゃべらんものだ」。それからふたが閉じられ、六体の死体があなたを階段の下の城の地下墓所へ運んでいく。ラザハンの門は開いたままだが、そこを通ってもどってくる者はいない。"
+        ]
+      },
+      "de": {
+        "title": "Ein feierliches Begräbnis",
+        "reason": "Scarmiglione hielt dir ein Begräbnis, während du noch lebtest",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. Vrtra, der Drache, der über Radz-at-Han herrscht, hat das Tor zur Dreizehnten geöffnet, einer Welt, die in Dunkelheit ertrunken ist, damit du seine verschollene Schwester Azdaja suchen kannst. Das Erste, was sich aus der Dunkelheit erhebt, ist ein Schloss, der Hof von Troia. Nichts darin lebt. Sein Herr ist Scarmiglione, ein Dämon aus Fäulnis und Grabeserde, dessen Diener Leichen sind, die er ausgegraben hat. Wenn du verlierst, endet die Suche nach Azdaja hier."
+        ],
+        "defeat": [
+          "Du schlägst Scarmiglione nieder, und seine Stücke kriechen wieder zusammen. Er erhebt sich größer als zuvor. Der Gestank ist so dicht, dass du nicht atmen kannst. Eine Faust wie ein Grabstein wirft dich flach auf den Boden des Schlosses. Du willst aufstehen und kannst es nicht.",
+          "Scarmiglione beugt sich über dich und schnüffelt. „Tot! Schon tot, und keiner hat es dir gesagt!“, lacht er. „Ein Gast, der in meinem Haus stirbt, verdient ein ordentliches Begräbnis.“ Er klatscht, und seine Leichendiener tragen einen Holzsarg herein. Sie heben dich hinein und falten dir die Hände auf der Brust. Ein Skelett steckt dir eine welke Blume zwischen die Finger.",
+          "Das Begräbnis ist lang. Die Leichen stehen in einer Reihe um deinen Sarg. Ein Skelett mit einem zerbrochenen Horn spielt ein langsames Lied. Scarmiglione hält eine Rede über deinen Mut und deine Dummheit, und die Toten nicken. Jede Leiche geht am Sarg vorbei, sieht dich an und wirft eine Handvoll Grabeserde auf dich. Als du flüsterst, dass du lebst, legt Scarmiglione dir einen Finger auf die Lippen. „Still. Die Toten reden nicht.“ Dann schließen sie den Deckel, und sechs Leichen tragen dich die Treppe hinab in die Gruft des Schlosses. Das Tor in Radz-at-Han bleibt offen, aber niemand kommt hindurch zurück."
+        ]
+      },
+      "fr": {
+        "title": "Des funérailles en grande pompe",
+        "reason": "Scarmiglione vous a fait des funérailles alors que vous viviez",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. Vrtra, le dragon qui règne sur Radz-at-Han, a ouvert la porte du treizième reflet, un monde noyé dans les ténèbres, pour que vous puissiez chercher sa sœur disparue, Azdaja. La première chose qui sort de l'obscurité est un château, la Cour de Troïa. Rien n'y est vivant. Son seigneur est Scarmiglione, un démon de pourriture et de terre des tombes, dont les serviteurs sont des cadavres qu'il a déterrés. Si vous perdez, la recherche d'Azdaja s'arrête ici."
+        ],
+        "defeat": [
+          "Vous abattez Scarmiglione, et ses morceaux rampent pour se rassembler. Il se relève, plus grand qu'avant. La puanteur est si épaisse que vous ne pouvez plus respirer. Un poing comme une pierre tombale vous plaque au sol du château. Vous essayez de vous relever et n'y arrivez pas.",
+          "Scarmiglione se penche sur vous et renifle. « Morte ! Déjà morte, et personne ne vous l'a dit ! rit-il. Une invitée qui meurt chez moi mérite de vraies funérailles. » Il frappe dans ses mains, et ses serviteurs cadavres apportent un cercueil de bois. Ils vous y couchent et vous croisent les mains sur la poitrine. Un squelette glisse une fleur fanée entre vos doigts.",
+          "Les funérailles sont longues. Les cadavres se tiennent en rang autour de votre cercueil. Un squelette joue un air lent sur une corne brisée. Scarmiglione fait un discours sur votre courage et votre sottise, et les morts hochent la tête. Chaque cadavre passe devant le cercueil, vous regarde et jette sur vous une poignée de terre des tombes. Quand vous murmurez que vous êtes vivante, Scarmiglione pose un doigt sur vos lèvres. « Chut. Les morts ne parlent pas. » Puis ils ferment le couvercle, et six cadavres vous portent dans l'escalier jusqu'à la crypte du château. La porte de Radz-at-Han reste ouverte, mais personne n'en revient."
+        ]
+      },
+      "zh": {
+        "title": "隆重的葬礼",
+        "reason": "斯卡米留尼认定你已经死了，在你还有气的时候给你办了一场完整的葬礼",
+        "background": [
+          "你是光之战士，世界的英雄。统治拉札罕的龙弗栗多打开了通往第十三世界的门，那是一个沉没在黑暗中的世界，好让你去寻找他失踪的姐姐阿珠达雅。从黑暗里最先浮现出来的，是一座城堡，特罗亚宫廷。里面没有一样活物。它的主人是斯卡米留尼，一个由腐肉和坟土化成的妖异，供他使唤的都是他从坟里刨出来的尸体。你要是输了，寻找阿珠达雅的路就到此为止。"
+        ],
+        "defeat": [
+          "你把斯卡米留尼砍倒，他的碎块又爬到一起，拼了回去。他站起来，比之前更大了。臭气浓得你喘不过气。一只像墓碑一样的拳头把你砸趴在城堡的地上。你想爬起来，可是爬不起来。",
+          "斯卡米留尼俯下身来闻了闻你。“死了！早就死了，都没人告诉你！”他大笑起来，“死在我家里的客人，得办一场像样的葬礼。”他一拍手，尸体仆人们抬进来一口木棺材。他们把你放进去，把你的两只手叠在胸口上。一具骷髅在你的手指间插了一朵枯萎的花。",
+          "葬礼很长。尸体们排成一列，站在你的棺材周围。一具骷髅用一只断角吹着慢悠悠的曲子。斯卡米留尼发表了一篇讲话，讲你多么勇敢又多么愚蠢，死者们纷纷点头。尸体们一个接一个从棺材前走过，看你一眼，往你身上撒一把坟土。你小声说你还活着，斯卡米留尼就把一根手指按在你的嘴唇上。“嘘。死人是不说话的。”然后他们盖上了棺材盖，六具尸体抬着你走下楼梯，进了城堡的墓穴。拉札罕的那扇门一直开着，可是再也没有人从里面回来。"
+        ]
+      }
+    }
+  }
+]

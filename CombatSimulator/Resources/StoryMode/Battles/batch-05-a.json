@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147483673],
+    "note": "the Stone Vigil (Hard) - Giruveganaus",
+    "text": {
+      "en": {
+        "background": [
+          "The galleries of the Stone Vigil have been paid for yard by yard. Gorynich is dead at the gate, the living fortress called Cuca Fera has been shelled to silence, and the knights of House Durendaire hold the rooms behind you with more wounded than whole. One stretch of battlement is left, high above the clouds, and Lord Drillemont has the banner ready that is to fly from it before the next full moon.",
+          "Giruveganaus has the battlement and does not mean to share it. No shield wall holds his eye for long; he lunges at whom he likes, when he likes. The knights who went ahead also swore that when you wound him badly enough there are suddenly two of him. You took it for the fever talking. Now a scaled shoulder dips, the flagstones start to tremble, and you are out in the open."
+        ],
+        "defeat": [
+          "It was not the fever. You cut the dragon half down, you are already drawing breath to shout, and a second Giruveganaus comes round the tower without a scratch on him. One sweeps your legs away with his tail, the other bowls you back along the wall with his shoulder, and so you travel the length of the battlement and return, like a ball nobody intends to keep. Long after you have let go of your weapon they are still at it.",
+          "Then they both want you. One has a boot, the other a pauldron, and each sets his claws into the stone and pulls. Your straps are good Coerthan leather and hold out for a shamefully long time. When they part, a dragon sits down hard at either end, each with half a suit of armor, and you drop in the middle, which neither of them wants anymore.",
+          "The heretics find a use for what is left. They run the spire's broken iron rod through the back of your belt, and from then on you turn over the Stone Vigil with the wind. “Nor'easter today!” they call up, and laugh. From the airships Durendaire's men can read your face with a spyglass, now left, now right.",
+          "Drillemont folds the banner himself and has it put back into its chest. With no fresh troops by land and no mast to fly from, the wounded below hold their rooms for two more days. By the next full moon a dark shape stands against it on the highest spire, creaking round to point at Ishgard."
+        ],
+        "title": "Weathercock of the Vigil",
+        "reason": "Two dragons tugged you apart from your armor; the wind does the rest"
+      },
+      "ja": {
+        "background": [
+          "ストーンヴィジルの回廊は、一歩ごとに血で買い取られてきた。門の邪竜ゴリニチは斃れ、生きた要塞クカフェラは砲撃の末に沈黙し、背後の部屋ではデュランデル家の騎兵たちが、無傷の者より多い負傷者を抱えて踏みとどまっている。残るは雲の上に突き出た胸壁ひとつ。次の満月までにそこへ掲げる旗を、ドリユモン卿はもう用意しているという。",
+          "だが胸壁の主ギルヴェガノスに、場所を譲る気はない。盾を並べて挑発しても長くは見向きもせず、気の向いた相手に、気の向いたときに飛びかかる。先に登った兵は、深手を負わせるとあれは二頭に増えるのだと言い張っていた。熱に浮かされたうわ言だろうと、あなたは思った。いま、鱗に覆われた肩が沈み、敷石が震え始める。身を隠す場所はどこにもない。"
+        ],
+        "defeat": [
+          "うわ言ではなかった。半ばまで斬り崩し、勝ち鬨のために息を吸い込んだところへ、かすり傷ひとつないギルヴェガノスが塔の陰から現れたのだ。一頭が尾で足を払い、もう一頭が肩で突き飛ばす。あなたは胸壁を端から端まで転がり、また戻される。誰も受け止める気のない鞠のようだった。武器を手放してずいぶん経っても、二頭はまだ続けていた。",
+          "やがて、どちらもあなたを欲しがり始めた。片方が長靴を、もう片方が肩当てを咥え、石に爪を立てて引き合う。クルザスの革帯は上等で、情けないほど長く持ちこたえた。ついに千切れると、竜は鎧を半分ずつ咥えたまま両端で尻餅をつき、真ん中に落ちたあなたには、もう見向きもしなかった。",
+          "残り物には、異端者たちが使い道を見つけた。折れた尖塔の鉄棒を腰の帯に通され、あなたはその日から、ストーンヴィジルの上で風まかせに回っている。「今日は北東の風だぞ！」と下から声が飛び、笑いが起きた。飛空艇のデュランデル兵が遠眼鏡を向ければ、右を向いたり左を向いたりする顔までよく見える。",
+          "ドリユモンは旗を自分の手で畳み、櫃へ戻させた。陸路の増援は断たれ、掲げる場所も失われ、階下の負傷兵たちは二日持ちこたえて尽きた。次の満月の夜、いちばん高い尖塔に黒い影がひとつ浮かび、軋みながら回って、皇都の方角を指した。"
+        ],
+        "title": "石の砦の風見鶏",
+        "reason": "二頭の竜に引っ張り合われて鎧を失い、尖塔の上で風に回っている"
+      },
+      "de": {
+        "background": [
+          "Die Gänge der Steinernen Wacht sind Schritt für Schritt mit Blut bezahlt worden. Gorynich liegt tot am Tor, Cuca Fera, die lebende Festung, wurde zum Schweigen geschossen, und in den Räumen hinter dir halten die Ritter des Hauses Durendaire mit mehr Verwundeten als Gesunden die Stellung. Es fehlt nur noch ein Stück Wehrgang hoch über den Wolken. Das Banner, das dort vor dem nächsten Vollmond wehen soll, hat Fürst Drillemont schon bereitlegen lassen.",
+          "Giruveganos gehört der Wehrgang, und teilen will er ihn nicht. Kein Schildwall fesselt seinen Blick für lange, er stürzt sich auf wen er will und wann er will. Die Ritter vor dir schworen außerdem, es gebe ihn plötzlich zweimal, wenn man ihn nur schwer genug verwundet. Du hast das für Fieberreden gehalten. Nun senkt sich eine schuppige Schulter, die Steinplatten beginnen zu zittern, und weit und breit gibt es keine Deckung."
+        ],
+        "defeat": [
+          "Es waren keine Fieberreden. Du hast den Drachen halb gefällt und holst schon Luft zum Siegesruf, da kommt ein zweiter Giruveganos ohne einen Kratzer um den Turm. Der eine fegt dir mit dem Schwanz die Beine weg, der andere rammt dich mit der Schulter zurück, und so reist du den Wehrgang hinauf und wieder herunter wie ein Ball, den niemand behalten will. Deine Waffe hast du längst verloren, da spielen sie noch immer.",
+          "Dann wollen dich beide haben. Der eine hat einen Stiefel, der andere eine Schulterplatte, beide stemmen die Krallen in den Stein und ziehen. Deine Riemen sind gutes Leder aus Coerthas und halten beschämend lange. Als sie reißen, plumpst an jedem Ende ein Drache mit einer halben Rüstung im Maul auf den Hintern, und du fällst in die Mitte, wo dich keiner von beiden mehr haben will.",
+          "Für den Rest finden die Ketzer Verwendung. Sie schieben dir die abgebrochene Eisenstange der Turmspitze hinten durch den Gürtel, und seither drehst du dich über der Steinernen Wacht im Wind. „Heute Nordost!“, rufen sie hinauf und lachen. Von den Luftschiffen aus können die Durendaire-Ritter durchs Fernrohr dein Gesicht erkennen, mal von links, mal von rechts.",
+          "Drillemont faltet das Banner eigenhändig zusammen und lässt es zurück in die Truhe legen. Ohne Verstärkung zu Lande und ohne Mast für die Fahne halten die Verwundeten unten noch zwei Tage durch. Als der Vollmond aufgeht, steht auf der höchsten Spitze ein dunkler Umriss davor, dreht sich knarrend und zeigt nach Ishgard."
+        ],
+        "title": "Der Wetterhahn der Wacht",
+        "reason": "Zwei Drachen zerrten dich aus der Rüstung, nun dreht dich der Wind"
+      },
+      "fr": {
+        "background": [
+          "Les galeries du Vigile de Pierre ont été payées pas après pas. Gorynich gît devant la porte, Cuca Fera, la forteresse vivante, s'est tue sous les boulets, et derrière vous les chevaliers de la maison Durendaire tiennent leurs salles avec plus de blessés que de valides. Il reste un chemin de ronde, très haut au-dessus des nuages. La bannière qui doit y flotter avant la prochaine pleine lune, sire Drillemont l'a déjà fait préparer.",
+          "Gilvéganos occupe le chemin de ronde et n'entend pas le partager. Aucun mur de boucliers ne retient longtemps son regard : il charge qui bon lui semble, quand bon lui semble. Les chevaliers partis devant juraient aussi qu'une fois gravement blessé, il se retrouve soudain en double. Vous avez mis cela sur le compte de la fièvre. Une épaule écailleuse s'abaisse, les dalles se mettent à trembler, et il n'y a nulle part où s'abriter."
+        ],
+        "defeat": [
+          "Ce n'était pas la fièvre. Le dragon est à moitié vaincu, vous prenez déjà votre souffle pour crier victoire, et un second Gilvéganos contourne la tour, sans une égratignure. L'un vous fauche d'un coup de queue, l'autre vous renvoie d'un coup d'épaule, et vous parcourez ainsi tout le chemin de ronde, aller et retour, comme une balle que personne ne compte garder. Votre arme est tombée depuis longtemps qu'ils jouent encore.",
+          "Puis tous deux vous veulent. L'un tient une botte, l'autre une épaulière ; chacun plante ses griffes dans la pierre et tire. Vos sangles sont en bon cuir du Coerthas et résistent pendant un temps humiliant. Quand elles cèdent, un dragon tombe sur son séant à chaque bout avec une moitié d'armure dans la gueule, et vous au milieu, là où plus aucun des deux ne veut de vous.",
+          "Les hérétiques trouvent à employer les restes. Ils passent dans votre ceinture la tige de fer brisée de la flèche, et depuis, vous tournez au vent au-dessus du Vigile de Pierre. « Vent de nord-est, aujourd'hui ! » crient-ils d'en bas en riant. Depuis leurs aéronefs, les hommes de Durendaire distinguent votre visage à la longue-vue, tantôt à gauche, tantôt à droite.",
+          "Drillemont replie lui-même la bannière et la fait ranger dans son coffre. Sans renforts par la route et sans hampe où la hisser, les blessés d'en bas tiennent encore deux jours. À la pleine lune suivante, une silhouette noire se découpe sur la plus haute flèche, pivote en grinçant et pointe vers Ishgard."
+        ],
+        "title": "La girouette du Vigile",
+        "reason": "Deux dragons se sont disputé votre armure ; le vent s'amuse du reste"
+      },
+      "zh": {
+        "background": [
+          "石卫塔的回廊，是一步一步拿血换回来的。门口的恶龙格里尼奇已经倒下，活堡垒库卡龙龟也在炮火中没了声息，身后的几间屋子里，狄兰达尔家的骑兵们还守着，只是伤员比没受伤的还多。如今只剩云海之上的最后一段城墙。下一个满月之前要插在那里的旗帜，德里耶蒙早就备好了。",
+          "占着城墙的吉鲁维伽诺斯可不打算让位。盾墙拦在面前，它也懒得多看几眼，想扑谁就扑谁，想什么时候扑就什么时候扑。先上去的骑兵还赌咒发誓，说那家伙一受重伤，就会忽然变成两头。你只当那是烧糊涂了的胡话。此刻，长满鳞片的肩膀往下一沉，脚下的石板开始发颤，而你四周连个躲的地方都没有。"
+        ],
+        "defeat": [
+          "那不是胡话。你已经把这头龙砍倒了一半，刚吸足一口气准备欢呼，第二头吉鲁维伽诺斯就从塔楼后面绕了出来，身上连道划痕都没有。一头用尾巴扫倒你，另一头用肩膀把你撞回去，你就这样从城墙这头滚到那头，又从那头滚回来，活像一只谁也不想接住的皮球。你的武器早就脱手了，它们还没玩够。",
+          "后来它们都想要你了。一头叼着靴子，一头咬着肩甲，各自把爪子抠进石头里往后拽。库尔札斯的皮带质量实在太好，撑了很久，久得丢人。等到终于崩断，两头龙各衔着半副铠甲，在两端一屁股坐倒，而你掉在正中间，它们谁也不稀罕了。",
+          "剩下的部分，异端者们倒是派上了用场。他们把塔尖上折断的铁杆从你后腰的皮带里穿过去，从此你便在石卫塔顶上随风转悠。“今天刮东北风！”他们朝上喊一嗓子，底下笑成一片。飞空艇上的狄兰达尔士兵举起望远镜，连你的脸都看得清清楚楚，一会儿朝左，一会儿朝右。",
+          "德里耶蒙亲手叠好旗帜，命人放回箱底。陆路没有援兵，塔顶也没了插旗的地方，楼下的伤员们又撑了两天。下一个满月升起的时候，最高的塔尖上立着一道黑影，吱呀呀地转了半圈，指向了伊修加德。"
+        ],
+        "title": "石卫塔的风向标",
+        "reason": "两头龙抢着扯光了你的铠甲，剩下的你插在塔尖上随风打转"
+      }
+    }
+  },
+  {
+    "battles": [2147549209],
+    "note": "the Stone Vigil (Hard) - Boss 1: Gorynich",
+    "text": {
+      "en": {
+        "background": [
+          "Six years ago the Dravanian Horde took the Stone Vigil from Ishgard, and for six years House Durendaire has looked up at it from Whitebrim and ground its teeth. Today the knights are finally inside. The first wave broke in through the Headgate, and the enemy promptly brought the gate down behind them in a heap of molten iron and splintered rock. Nobody else will come by land.",
+          "So you came by air, with Lord Drillemont and the second wave, because you have walked these dragon-haunted halls before and lived. The survivors of the first are pinned down somewhere ahead. Between you and them lies Gorynich, a dragon with a swipe like a falling portcullis, lesser wyrmkin skittering around his feet. Ser Nathelain says your mere presence is a tonic for the men. They are all watching how it works."
+        ],
+        "defeat": [
+          "The tonic does not agree with Gorynich. He has you in the corner before you have finished looking for his flank, rakes you off the wall, breathes frost over you, and then simply leans. It is a great deal of dragon. The little ones hop up and down on his back for joy, and the knights, who had started a cheer with your name in it, get as far as the first syllable.",
+          "When he steps off, you stay in the shape of the corner. He paws you loose and bats you up and down the gallery to hear your plate clatter, and the heretics come out to watch and to tidy up. One of them is a mason by trade. He looks at you, then at the gap that is still open at the top of the ruined Headgate, and measures you with his hands.",
+          "You fit exactly. They wedge you in between two boulders, pack your helm and gauntlets into the cracks, and smear mortar over the lot, leaving only your face free, since they want the second wave to know what the wall is made of. “Solid stuff, Ishgard's hope!” says the mason, and knocks on your breastplate with his trowel.",
+          "That night the trapped knights try to dig their way out, find you, and stop digging. Drillemont calls back the airships one by one. Ishgard has bled for the Stone Vigil for six years, and all it got for the latest payment was to repair the enemy's gate."
+        ],
+        "title": "Built into the Gate",
+        "reason": "Gorynich flattened you, and the heretics used you to plug the Headgate"
+      },
+      "ja": {
+        "background": [
+          "ドラゴン族がイシュガルドからストーンヴィジルを奪って六年。その六年間、デュランデル家はホワイトブリムから砦を見上げ、歯噛みしてきた。今日、ついに騎兵たちが中へ入った。ところが第一陣が城門を破った直後、敵はその背後で門を崩し、溶けた鉄と砕けた岩の山に変えてしまう。陸からは、もう誰も来られない。",
+          "だから、あなたは空から来た。かつて竜の巣食うこの砦に忍び込み、生きて戻った冒険者として、ドリユモン卿の第二陣に加わったのだ。第一陣の生き残りは、この先のどこかで釘づけになっている。道を塞ぐのは邪竜ゴリニチ。落とし格子のように重い爪を持ち、足元には小さな眷属どもが群れている。あなたがいるだけで兵の薬になる、とナトゥランは言った。その効き目を、全員が見守っている。"
+        ],
+        "defeat": [
+          "薬は、ゴリニチの口には合わなかったらしい。側面へ回り込む隙を探し終えるより早く隅へ追い詰められ、爪で壁から引き剥がされ、冷気を浴びせられ、あとはただ、のしかかられた。竜というものは、とにかく重い。背中では小さな眷属どもが跳ね回って喜び、あなたの名を叫びかけた兵たちの歓声は、最初の一音で途切れた。",
+          "竜が退いても、あなたは隅の形のままだった。前足で掻き出され、鎧が立てる音を面白がられて、回廊を行ったり来たり叩き転がされる。見物がてら、片づけに出てきた異端者たちの中に、石工がいた。男はあなたを眺め、それから崩れた城門の上にまだ空いている隙間を眺めて、両手で寸法を測り始める。",
+          "寸法はぴたりと合った。岩と岩の間に押し込まれ、兜と籠手は割れ目に詰められ、上から漆喰を塗り込められる。顔だけは残された。壁が何でできているか、第二陣に見せてやるためだ。「さすがは皇都の希望、頑丈な建材だ！」石工は鏝の柄で、あなたの胸当てをこつこつと叩いた。",
+          "その夜、閉じ込められた騎兵たちが脱出しようと瓦礫を掘り、あなたに行き当たって、掘るのをやめた。ドリユモンは飛空艇を一隻ずつ呼び戻していく。六年間、イシュガルドはこの砦のために血を払ってきた。最後の支払いで手に入ったのは、敵の城門の修理だけだった。"
+        ],
+        "title": "城門の詰め物",
+        "reason": "ゴリニチに押し潰され、異端者の手で崩れた門に塗り込められた"
+      },
+      "de": {
+        "background": [
+          "Vor sechs Jahren nahm die Drachenhorde Ishgard die Steinerne Wacht, und seit sechs Jahren blickt das Haus Durendaire von der Weißenfels-Front zu ihr hinauf und knirscht mit den Zähnen. Heute sind die Ritter endlich drin. Doch kaum war die erste Welle durch das Tor gebrochen, ließ der Feind es hinter ihr einstürzen, zu einem Haufen aus geschmolzenem Eisen und zersplittertem Fels. Auf dem Landweg kommt niemand mehr.",
+          "Also bist du aus der Luft gekommen, mit Fürst Drillemont und der zweiten Welle, denn du hast diese Hallen schon einmal betreten und überlebt. Irgendwo vor dir sitzen die Überlebenden der ersten fest. Dazwischen liegt Gorynich, ein Drache, dessen Pranke fällt wie ein Fallgitter, und um seine Füße wuselt das Kleingetier der Horde. Deine bloße Gegenwart sei Medizin für die Männer, sagt Ser Nathelain. Nun schauen alle zu, ob sie wirkt."
+        ],
+        "defeat": [
+          "Gorynich bekommt die Medizin nicht. Während du noch seine Flanke suchst, hat er dich schon in der Ecke, kratzt dich von der Wand, haucht dich mit Frost an und lehnt sich dann einfach gegen dich. Es ist sehr viel Drache. Die Kleinen hüpfen vor Freude auf seinem Rücken herum, und der Jubel der Ritter, in dem dein Name vorkommen sollte, endet nach der ersten Silbe.",
+          "Als er zurücktritt, behältst du die Form der Ecke. Er scharrt dich los und rollt dich den Gang auf und ab, weil deine Rüstung so schön scheppert. Die Ketzer kommen zum Zuschauen und zum Aufräumen. Einer von ihnen ist gelernter Maurer. Er betrachtet erst dich, dann die Lücke, die oben im verschütteten Tor noch offen steht, und nimmt mit den Händen Maß.",
+          "Du passt genau. Sie klemmen dich zwischen zwei Felsbrocken, stopfen Helm und Handschuhe in die Ritzen und streichen Mörtel darüber. Nur dein Gesicht bleibt frei, denn die zweite Welle soll wissen, woraus die Mauer besteht. „Solide Ware, Ishgards Hoffnung!“, sagt der Maurer und klopft mit der Kelle an deinen Brustpanzer.",
+          "In der Nacht versuchen die eingeschlossenen Ritter, sich ins Freie zu graben, stoßen auf dich und hören auf zu graben. Drillemont ruft die Luftschiffe zurück, eins nach dem anderen. Sechs Jahre lang hat Ishgard für die Steinerne Wacht geblutet, und die letzte Rate hat nur dem Feind das Tor repariert."
+        ],
+        "title": "Im Tor vermauert",
+        "reason": "Gorynich drückte dich platt, dann stopften Ketzer mit dir ihr Tor"
+      },
+      "fr": {
+        "background": [
+          "Il y a six ans, la horde a pris le Vigile de Pierre à Ishgard, et depuis six ans la maison Durendaire le contemple depuis l'Arête blanche en serrant les dents. Aujourd'hui, les chevaliers sont enfin à l'intérieur. Mais à peine la première vague avait-elle forcé la porte que l'ennemi la faisait crouler derrière elle, en un amas de fer fondu et de roche éclatée. Plus personne ne passera par la route.",
+          "Vous voici donc par les airs, avec sire Drillemont et la seconde vague, car vous avez déjà parcouru ces salles hantées par les dragons et survécu. Les rescapés de la première sont coincés quelque part devant. Entre eux et vous se dresse Gorynich, dont la patte s'abat comme une herse, avec du menu fretin de la horde qui lui trottine entre les pieds. Ser Nathelain affirme que votre seule présence est un remède pour les hommes. Tous attendent d'en voir l'effet."
+        ],
+        "defeat": [
+          "Le remède ne convient pas à Gorynich. Vous cherchez encore son flanc qu'il vous a déjà acculé dans un coin ; il vous décolle du mur d'un coup de griffes, vous souffle du givre au visage, puis s'appuie, tout simplement. Cela fait beaucoup de dragon. Les petits sautent de joie sur son dos, et l'ovation des chevaliers, où devait figurer votre nom, s'arrête à la première syllabe.",
+          "Quand il recule, vous gardez la forme du coin. Il vous en extrait de la patte et vous fait rouler d'un bout à l'autre de la galerie, car votre armure tinte joliment. Les hérétiques viennent regarder, et ranger. L'un d'eux est maçon de métier. Il vous considère, considère la brèche encore ouverte au sommet de la porte effondrée, et prend vos mesures avec les mains.",
+          "Les dimensions sont parfaites. On vous coince entre deux rochers, on bourre les fissures avec votre casque et vos gantelets, et l'on passe du mortier sur le tout. Seul votre visage dépasse : il faut que la seconde vague sache de quoi le mur est fait. « Du solide, l'espoir d'Ishgard ! » dit le maçon en toquant sur votre plastron du manche de sa truelle.",
+          "La nuit, les chevaliers enfermés creusent pour sortir, tombent sur vous, et cessent de creuser. Drillemont rappelle les aéronefs un à un. Voilà six ans qu'Ishgard saigne pour le Vigile de Pierre, et ce dernier versement n'aura servi qu'à réparer la porte de l'ennemi."
+        ],
+        "title": "Maçonnerie d'Ishgard",
+        "reason": "Aplati par Gorynich, votre corps a servi à reboucher la porte"
+      },
+      "zh": {
+        "background": [
+          "龙族从伊修加德手里夺走石卫塔，已经六年了。这六年里，狄兰达尔家的人天天在白云崖抬头望着它，恨得咬牙。今天，骑兵们总算攻了进去。可第一批人刚冲破城门，敌人就在他们身后把门弄塌了，熔化的铁水和碎裂的岩石堆成一座小山。从陆路，再也来不了一个人。",
+          "所以你是从天上来的，跟着德里耶蒙和第二批人马，因为你曾经潜入过这座龙族盘踞的要塞，还活着出来了。第一批的幸存者被困在前面某个地方。挡在中间的是恶龙格里尼奇，一爪拍下来就像落下一道铁闸，脚边还蹿着一群小龙崽子。纳特朗说，只要你人在这里，对弟兄们就是一剂良药。现在所有人都盯着，等药见效。"
+        ],
+        "defeat": [
+          "这剂药显然不对格里尼奇的胃口。你还在找它的侧腹，它就已经把你逼进墙角，一爪把你从墙上刮下来，喷了你一身寒霜，然后干脆整个身子压了上来。一头龙，真的很重。小龙崽们乐得在它背上直蹦，而骑兵们那声带着你名字的欢呼，刚喊出第一个字就断了。",
+          "等它挪开，你还保持着墙角的形状。它把你扒拉出来，在回廊里来来回回地拍着滚，就爱听铠甲叮当作响。异端者们出来看热闹，顺便收拾。其中有个人是石匠出身，他看看你，又看看塌掉的城门顶上还没堵住的那道缺口，伸出双手比量起尺寸来。",
+          "尺寸分毫不差。他们把你塞进两块大石头中间，头盔和护手拿去填缝，再厚厚地抹上一层灰浆，只把脸留在外头，好让第二批人知道这堵墙是用什么砌的。“皇都的希望，果然是好料子！”石匠用抹刀柄在你的胸甲上敲了两下。",
+          "当天夜里，被困的骑兵们想挖出一条生路，挖到了你，就再也没有挖下去。德里耶蒙把飞空艇一艘艘召了回来。伊修加德为石卫塔流了六年的血，最后这一笔，却只替敌人修好了大门。"
+        ],
+        "title": "砌进城门的希望",
+        "reason": "被格里尼奇压扁之后，异端者拿你堵上了城门的缺口"
+      }
+    }
+  },
+  {
+    "battles": [2147614745],
+    "note": "the Stone Vigil (Hard) - Boss 2: Cuca Fera",
+    "text": {
+      "en": {
+        "background": [
+          "The great hall of the Stone Vigil was built for guns. When Ishgard held it, a cannon stood ready in each of its four corners, and by the grace of Halone they are standing there still, loaded with six-year-old powder. A handful of Durendaire's knights has fought its way through to them. They only lack somebody who can aim.",
+          "They need cannon because swords have proved useless. Cuca Fera wears a shell that blunts steel like butter blunts a thumb. It stamps and the ceiling comes down; it catches fire and spins across the floor like a millstone rolling downhill; and when that shell begins to glow red, whatever is shot at it comes straight back. The gunners have explained all this to you twice. “Not while it's red,” they say. “Whatever you do, not while it's red.”"
+        ],
+        "defeat": [
+          "It was red. In your defense there was a lot of smoke. The ball you fired returns by the same road, takes the cannon out from under you, and leaves you sitting on the flagstones with the fuse still in your hand. Then comes the stamp nobody stopped in time. The four corners of the hall go quiet, one after another, and out of the dust trundles the beast to see what is still moving.",
+          "What follows has no malice in it at all. Cuca Fera simply goes about its business, and you happen to be on the floor where it does so. It walks over you to the left-hand wall. It finds nothing there and walks over you again. It spins a little, and you spin with it, caught by the cloak, until you are flung off into the muzzle of the last sound cannon and stick there by the shoulders.",
+          "The heretics can scarcely believe their luck. They push your legs in with a ramrod, argue briefly about the charge, and send one boy to fetch the others so that nobody misses it. Out over the Sea of Clouds, Lord Drillemont's flagship is just coming about with the third wave aboard. There is a flat thud from the fortress, and something with its arms spread grows larger and larger in the sky.",
+          "You go through the foresail and come to rest in the lord's map table. Your boots are still in the cannon. It takes Drillemont a while to find words, and they are not for you; they are the order to turn for home. From that day the knights of Whitebrim sing a song about the only adventurer the dragons ever sent back with postage."
+        ],
+        "title": "Return to Sender",
+        "reason": "Fired at the red shell, then got fired from your own cannon"
+      },
+      "ja": {
+        "background": [
+          "ストーンヴィジルの大広間は、大砲のために造られた部屋だ。イシュガルドのものだった頃は四隅に一門ずつ据えられており、ハルオーネの加護か、今も六年前の火薬を抱えたまま残っている。そこまで血路を開いたデュランデルの騎兵がわずかにいた。足りないのは、狙いをつけられる者だけだ。",
+          "砲が要るのは、剣がまるで役に立たないからだった。クカフェラの甲羅は、鋼の刃を片端から鈍らせる。足を踏み鳴らせば天井が落ち、炎をまとえば坂を転がる石臼のように床を薙ぎ、甲羅が赤く光ればどんな砲弾もそのまま跳ね返す。砲手たちは同じ説明を二度繰り返した。「赤いときは撃つな。何があっても、赤いときだけは撃つな」"
+        ],
+        "defeat": [
+          "赤かった。言い訳をするなら、煙がひどかったのだ。放った砲弾は来た道を律儀に戻り、足元の大砲を吹き飛ばした。火縄を握ったまま床に座り込んだあなたの耳に、誰も止められなかった足踏みの音が響く。四隅の砲が次々と黙り込み、土埃の奥から、まだ動いているものを確かめに巨獣がのそのそと現れた。",
+          "そのあとのことに、悪意は欠片もない。クカフェラは自分の用事で歩いているだけで、その床にあなたがいるのだ。踏み越えて左の壁へ行き、何もないので、踏み越えて戻ってくる。気まぐれに回り出せば、外套を巻き込まれたあなたも一緒に回る。やがて勢いよく放り出され、最後に残った大砲の口へ、肩まですっぽりと嵌まり込んだ。",
+          "異端者たちは幸運が信じられない様子だった。込め矢で足まで押し込み、火薬の量で少し揉め、見逃す者が出ないよう仲間を呼びに子供を走らせる。雲海の上では、第三陣を乗せたドリユモン卿の旗艦がちょうど回頭したところだった。砦のほうで鈍い音がひとつ。両腕を広げた何かが、空の中でみるみる大きくなる。",
+          "あなたは前帆を突き破り、卿の海図台の真ん中に収まった。靴だけは、まだ大砲の中だ。ドリユモンはしばらく言葉を探し、ようやく口にしたのは、あなたへの言葉ではなく帰投の命令だった。それ以来ホワイトブリムの兵舎では、竜が丁寧に送り返してよこした、たったひとりの冒険者の歌が歌われている。"
+        ],
+        "title": "差出人に返送",
+        "reason": "赤い甲羅を撃って自滅し、自分の大砲で味方の船へ撃ち返された"
+      },
+      "de": {
+        "background": [
+          "Die große Halle der Steinernen Wacht wurde für Geschütze gebaut. Als sie noch Ishgard gehörte, stand in jeder der vier Ecken eine Kanone, und dank Halones Gnade stehen sie dort noch immer, geladen mit sechs Jahre altem Pulver. Eine Handvoll Durendaire-Ritter hat sich bis zu ihnen durchgeschlagen. Es fehlt nur jemand, der zielen kann.",
+          "Kanonen braucht es, weil Klingen hier nichts ausrichten. An Cuca Feras Panzer wird jeder Stahl stumpf. Stampft das Biest, kommt die Decke herunter, steht es in Flammen, rollt es durch die Halle wie ein Mühlstein bergab, und sobald der Panzer rot glüht, kommt alles zurück, was man darauf abfeuert. Die Kanoniere haben es dir zweimal erklärt. „Nicht, wenn er rot ist“, sagen sie. „Ganz gleich, was passiert: nicht, wenn er rot ist.“"
+        ],
+        "defeat": [
+          "Er war rot. Zu deiner Verteidigung: Es war viel Rauch in der Luft. Deine Kugel nimmt brav denselben Weg zurück, fegt die Kanone unter dir weg und lässt dich mit der Lunte in der Hand auf den Steinplatten sitzen. Dann kommt das Stampfen, das niemand rechtzeitig verhindert hat. Eine Ecke der Halle nach der anderen verstummt, und aus dem Staub trottet das Biest heran, um nachzusehen, was sich noch bewegt.",
+          "Was nun folgt, ist nicht einmal böse gemeint. Cuca Fera geht seinen Geschäften nach, und du liegst eben auf dem Boden, auf dem es das tut. Es läuft über dich hinweg zur linken Wand, findet dort nichts und läuft über dich zurück. Es dreht sich ein wenig, und du drehst dich mit, am Umhang gefangen, bis es dich in hohem Bogen fortschleudert, genau in die Mündung der letzten heilen Kanone, wo du bis zu den Schultern stecken bleibst.",
+          "Die Ketzer können ihr Glück kaum fassen. Sie schieben deine Beine mit dem Ladestock nach, streiten kurz über die Pulvermenge und schicken einen Jungen los, die anderen zu holen, damit es keiner verpasst. Draußen über der Wolkensee wendet gerade Fürst Drillemonts Flaggschiff mit der dritten Welle an Bord. Von der Festung kommt ein dumpfer Schlag, und etwas mit ausgebreiteten Armen wird am Himmel größer und größer.",
+          "Du gehst durch das Vorsegel und landest im Kartentisch des Fürsten. Deine Stiefel stecken noch in der Kanone. Drillemont ringt eine Weile nach Worten, und als er sie findet, gelten sie nicht dir, sondern dem Steuermann: Kurs nach Hause. Seither singt man in der Kaserne an der Weißenfels-Front ein Lied über jemanden, den selbst die Drachen unfrei zurückgeschickt haben."
+        ],
+        "title": "Zurück an Absender",
+        "reason": "Auf den roten Panzer gefeuert, dann selbst als Kugel heimgeschickt"
+      },
+      "fr": {
+        "background": [
+          "La grande salle du Vigile de Pierre a été bâtie pour l'artillerie. Du temps d'Ishgard, un canon attendait dans chacun des quatre coins, et par la grâce d'Halone, ils y sont toujours, chargés d'une poudre vieille de six ans. Une poignée de chevaliers des Durendaire s'est frayé un chemin jusqu'à eux. Il ne leur manque que quelqu'un qui sache viser.",
+          "Il faut des canons parce que les lames ne servent à rien. La carapace de Cuca Fera émousse tous les aciers. Quand la bête frappe du pied, le plafond descend ; quand elle s'embrase, elle roule à travers la salle comme une meule lâchée dans une pente ; et quand sa carapace rougeoie, tout ce qu'on lui tire dessus revient à l'envoyeur. Les artilleurs vous l'ont expliqué deux fois. « Pas quand c'est rouge, disent-ils. Quoi qu'il arrive, pas quand c'est rouge. »"
+        ],
+        "defeat": [
+          "C'était rouge. À votre décharge, il y avait beaucoup de fumée. Votre boulet reprend docilement le même chemin, emporte le canon et vous laisse sur les dalles, la mèche encore à la main. Vient alors le coup de pied que personne n'a empêché à temps. Les quatre coins de la salle se taisent l'un après l'autre, et la bête sort de la poussière en se dandinant pour voir ce qui bouge encore.",
+          "La suite est dépourvue de toute méchanceté. Cuca Fera vaque à ses affaires, et il se trouve que vous êtes par terre à cet endroit. Elle vous passe dessus pour aller au mur de gauche, n'y trouve rien, et vous repasse dessus. Elle tourne un peu sur elle-même, et vous tournez avec elle, le manteau pris, jusqu'à ce qu'elle vous envoie voler dans la gueule du dernier canon intact, la tête au fond, où vos épaules se coincent pour de bon.",
+          "Les hérétiques n'en reviennent pas de leur chance. Ils enfoncent vos jambes au refouloir, discutent un moment de la charge et envoient un gamin chercher les autres, pour que personne ne manque cela. Au-dessus de la mer de nuages, le vaisseau de sire Drillemont vire de bord avec la troisième vague. Un coup sourd retentit dans la forteresse, et quelque chose, les bras écartés, se met à grossir dans le ciel.",
+          "Vous traversez la voile avant et finissez dans la table des cartes du seigneur. Vos bottes sont restées dans le canon. Drillemont cherche longtemps ses mots, et quand il les trouve, ils ne sont pas pour vous : il ordonne le retour. Depuis, dans les baraquements de l'Arête blanche, on chante la seule recrue que les dragons aient jamais renvoyée en port dû."
+        ],
+        "title": "Retour à l'envoyeur",
+        "reason": "Un tir sur la carapace rouge, puis un vol plané par votre propre canon"
+      },
+      "zh": {
+        "background": [
+          "石卫塔的大厅，原本就是为大炮修的。当年伊修加德驻守的时候，四个角落各架着一门炮，也许是哈罗妮保佑，如今它们居然还在原处，膛里装着六年前的火药。狄兰达尔家的几名骑兵拼死杀到了炮位边上，眼下就缺一个会瞄准的人。",
+          "非用炮不可，是因为刀剑根本不顶用。库卡龙龟那副壳，什么利刃砍上去都得卷口。它一跺脚，天花板就往下掉；它浑身着火打起转来，就像磨盘滚下山坡；等那副壳发起红光，打过去的东西便会原样飞回来。炮手们把这些话跟你讲了两遍。“发红的时候别开炮，”他们说，“天塌下来也别在发红的时候开炮。”"
+        ],
+        "defeat": [
+          "它当时是红的。要替你辩解的话，只能说烟实在太大。你打出去的炮弹规规矩矩地原路返回，掀翻了大炮，只剩你坐在石板上，手里还捏着火绳。接着是那一下谁也没来得及拦住的跺脚。大厅的四个角落一个接一个没了动静，巨兽从尘土里慢吞吞地踱出来，看看还有什么在动。",
+          "接下来的事，倒没有半点恶意。库卡龙龟只是忙它自己的，而你恰好躺在它要走的地上。它踩着你走到左边墙根，发现什么也没有，又踩着你走了回来。它一时兴起转了几圈，你的斗篷被卷住，也跟着转了几圈，最后被甩飞出去，一头扎进最后一门完好的大炮，卡到了肩膀。",
+          "异端者们简直不敢相信自己的运气。他们用推弹杆把你的腿也捅了进去，为装多少火药争了几句，还派个孩子去叫其他人，免得有谁错过。云海上空，德里耶蒙的旗舰正载着第三批人马掉头。只听要塞里“咚”的一声闷响，天上有个张开双臂的东西越来越大，越来越大。",
+          "你撞穿了前帆，落在了那位大人的海图桌正中央。你的靴子还留在炮膛里。德里耶蒙半天没说出话来，等他开口时，话也不是对你说的，而是一道返航的命令。从那以后，白云崖的营房里多了一首歌，唱的是唯一一个被龙族原样退货的冒险者。"
+        ],
+        "title": "原件退回",
+        "reason": "偏要朝发红的龟壳开炮，最后自己被塞进炮膛轰回了友军船上"
+      }
+    }
+  },
+  {
+    "battles": [2147483675],
+    "note": "Snowcloak - Fenrir",
+    "text": {
+      "en": {
+        "background": [
+          "The heretics have been walking in and out of a wall that nobody can climb. Their tunnel runs straight through Snowcloak, and you have followed it past frozen guardians and a storeroom of things that live in the cold, toward the woman at its far end. Iceheart means to call Shiva into the world once more. Ser Aymeric's knights and Alphinaud's Crystal Braves are fighting outside so that you can stop her in time.",
+          "She did not leave the last cave empty. Across it lies Fenrir, a hoarhound grown to the size of a chapel and named after the beast of legend, and he is devoted to her as only a hound can be. His howl brings the icicles down from the roof. Behind him you can make out the glimmer of an aetheryte, and a pale figure walking toward it without haste."
+        ],
+        "defeat": [
+          "You hide behind the wrong icicle. It goes pink, it bursts, and the cry of the wolf goes through you like wind through a shutter. When you can feel your hands again they are no longer in your power, and Fenrir stands over you, his breath turning to snow on your lashes. He sniffs. He takes you by the middle, very carefully, the way a hound carries something he intends to keep.",
+          "Then he digs. He buries you in a corner of the cave, pats the snow down with his nose, walks off, worries, and comes back to check. He digs you up, chews a strap, and buries you somewhere better. This goes on for most of the day. By evening the cave is full of holes, your gear is spread over all of them, and the heretics who come to feed him step around you and scratch him behind the ears. “Who's found himself a hero? Who has?”",
+          "Iceheart is the only one who does not laugh. She pauses beside the aetheryte and regards what is sticking out of the drift, an arm to the elbow, and there is something like pity in her face, which is harder to bear than the rest. “What we do, we do for the greater good,” she says, and goes.",
+          "Nobody is in time. Shiva rises, a battlefield turns white between one breath and the next, and Alphinaud writes letters to the families of his Braves until the ink freezes. When the knights finally break through to the cave, the great hound raises his head and growls, and lays one paw on a patch of snow that looks like any other."
+        ],
+        "title": "The Hound's Favorite Bone",
+        "reason": "Fenrir buried you, dug you up, and buried you again somewhere better"
+      },
+      "ja": {
+        "background": [
+          "誰にも越えられない氷壁を、異端者たちは出入りしていた。スノークローク大氷壁を貫く隧道があったのだ。凍てついた番人を退け、寒さを好むものどもの棲む洞を抜けて、あなたはその奥にいる女を追ってきた。「氷の巫女」は、ふたたびシヴァをこの世へ呼ぼうとしている。それを止める時間を稼ぐため、外ではアイメリクの騎士たちと、アルフィノのクリスタルブレイブが戦っている。",
+          "最後の洞は、空ではなかった。伝説の獣の名を冠するフェンリルが、礼拝堂ほどもある体を横たえて道を塞いでいる。犬だけが持ちうる一途さで、巫女に仕える狼だ。ひと吠えすれば天井から氷柱が降る。その向こうにエーテライトの淡い光が揺れ、白い人影が、急ぐでもなくそちらへ歩いていく。"
+        ],
+        "defeat": [
+          "隠れる氷柱を間違えた。それは桃色に変わって砕け散り、狼の咆哮が、破れた鎧戸を抜ける風のようにあなたの中を通り抜けた。手の感覚が戻ったときには、もう手は言うことを聞かない。覆いかぶさるフェンリルの息が、睫毛の上で雪になる。ひとしきり匂いを嗅ぐと、狼はあなたの胴をそっと咥えた。とっておくつもりのものを運ぶ、犬の咥え方だった。",
+          "それから穴を掘り始める。洞の隅にあなたを埋め、鼻先で雪を均し、立ち去り、不安になって戻ってくる。掘り出し、革帯をひとしきり齧り、もっといい場所に埋め直す。ほぼ一日がその繰り返しだった。夕方には洞じゅうが穴だらけになり、装備はあちこちの穴に散らばっていた。餌を運んできた異端者たちは、あなたをまたいで狼の耳の後ろを掻いてやる。「英雄を見つけたのは誰だ？　お前か、えらいなあ」",
+          "ひとりだけ笑わない者がいた。氷の巫女はエーテライトの傍らで足を止め、雪だまりから突き出た肘から先を見つめる。その顔には憐れみに似たものがあり、ほかの何よりも堪えた。すべては、より大きな善のため。そう呟いて、彼女は光の中へ消えた。",
+          "誰も間に合わなかった。シヴァは降臨し、戦場はひと呼吸の間に白く塗り潰され、アルフィノは隊員たちの家族へ、インクが凍るまで手紙を書き続けた。ようやく騎士たちが洞へ踏み込んだとき、巨狼は頭をもたげて低く唸り、何の変哲もない雪の上に、前足をひとつ、そっと置いた。"
+        ],
+        "title": "狼のお気に入りの骨",
+        "reason": "フェンリルに埋められ、掘り返され、もっといい場所に埋め直された"
+      },
+      "de": {
+        "background": [
+          "Eine Wand, die niemand übersteigen kann, und die Ketzer gingen darin ein und aus. Ihr Tunnel führt mitten durch das Schneekleid, und du bist ihm gefolgt, an gefrorenen Wächtern vorbei und durch Höhlen voller Getier, das die Kälte liebt, immer der Frau an seinem Ende nach. Eisherz will Shiva ein weiteres Mal in die Welt rufen. Draußen kämpfen Ser Aymerics Ritter und Alphinauds Kristallstreiter, damit du sie rechtzeitig aufhalten kannst.",
+          "Die letzte Höhle hat sie nicht leer zurückgelassen. Quer darin liegt Fenrir, ein Eishund von der Größe einer Kapelle, benannt nach der Bestie der Legende und ihr so ergeben, wie nur ein Hund es sein kann. Wenn er heult, fallen die Eiszapfen von der Decke. Hinter ihm schimmert ein Ätheryt, und eine helle Gestalt geht ohne Eile darauf zu."
+        ],
+        "defeat": [
+          "Du versteckst dich hinter dem falschen Eiszapfen. Er färbt sich rosa und zerspringt, und der Schrei des Wolfs fährt durch dich hindurch wie Wind durch einen morschen Fensterladen. Als du deine Hände wieder spürst, gehorchen sie dir nicht mehr. Fenrir steht über dir, und sein Atem wird auf deinen Wimpern zu Schnee. Er schnuppert. Dann nimmt er dich ganz vorsichtig um die Mitte, so wie ein Hund etwas trägt, das er behalten will.",
+          "Und er gräbt. Er verbuddelt dich in einer Ecke, klopft den Schnee mit der Nase fest, geht weg, macht sich Sorgen und kommt nachsehen. Er gräbt dich aus, kaut an einem Riemen und verscharrt dich an einer besseren Stelle. So geht es fast den ganzen Tag. Am Abend ist die Höhle voller Löcher, deine Ausrüstung liegt über alle verteilt, und die Ketzer, die ihm sein Futter bringen, steigen über dich hinweg und kraulen ihn hinter den Ohren. „Wer hat denn da was Feines gefunden? Ja, wer denn?“",
+          "Nur Eisherz lacht nicht. Sie bleibt neben dem Ätheryten stehen und betrachtet, was aus der Schneewehe ragt, einen Arm bis zum Ellbogen, und in ihrem Gesicht liegt etwas wie Mitleid, was schwerer zu ertragen ist als alles andere. Es geschehe für ein höheres Wohl, sagt sie. Dann ist sie fort.",
+          "Niemand kommt rechtzeitig. Shiva steigt herab, ein Schlachtfeld wird von einem Atemzug auf den nächsten weiß, und Alphinaud schreibt Briefe an die Familien seiner Leute, bis ihm die Tinte gefriert. Als die Ritter endlich in die Höhle vordringen, hebt der große Hund knurrend den Kopf und legt eine Pfote auf ein Stück Schnee, das aussieht wie jedes andere."
+        ],
+        "title": "Fenrirs Lieblingsknochen",
+        "reason": "Fenrir verbuddelte dich, grub dich aus und fand ein besseres Loch"
+      },
+      "fr": {
+        "background": [
+          "Les hérétiques entraient et sortaient d'un mur que nul ne peut franchir. Leur tunnel traverse Manteneige de part en part, et vous l'avez suivi, passant outre des gardiens de glace et des grottes peuplées de tout ce qui aime le froid, sur les traces de la femme qui vous attend au bout. Cœur-de-glace veut appeler Shiva en ce monde une fois encore. Dehors, les chevaliers de ser Aymeric et les Braves d'Alphinaud se battent pour vous laisser le temps de l'arrêter.",
+          "Elle n'a pas laissé la dernière caverne sans surveillance. En travers du passage est couché Fenrir, un chien des glaces grand comme une chapelle, qui porte le nom de la bête légendaire et sert sa maîtresse avec une dévotion dont seuls les chiens sont capables. Son hurlement fait tomber les stalactites. Derrière lui tremble la lueur d'une éthérite, vers laquelle une pâle silhouette marche sans se presser."
+        ],
+        "defeat": [
+          "Vous vous cachez derrière le mauvais pilier de glace. Il rosit, il éclate, et le cri du loup vous traverse comme le vent traverse un volet disjoint. Quand vous sentez de nouveau vos mains, elles ne vous obéissent plus, et Fenrir se tient au-dessus de vous, son souffle changé en neige sur vos cils. Il renifle. Puis il vous prend par le milieu, avec beaucoup de délicatesse, comme un chien emporte ce qu'il compte garder.",
+          "Et il creuse. Il vous enterre dans un coin, tasse la neige du museau, s'éloigne, s'inquiète, revient vérifier. Il vous déterre, mâchonne une sangle et vous enfouit à un meilleur endroit. Cela dure presque toute la journée. Le soir, la grotte est pleine de trous, votre équipement est réparti entre eux, et les hérétiques venus nourrir l'animal vous enjambent pour lui gratter les oreilles. « Qui c'est qui a trouvé un beau trésor ? C'est toi, ça ! »",
+          "Cœur-de-glace est la seule à ne pas rire. Elle s'arrête près de l'éthérite, regarde ce qui dépasse de la congère, un bras jusqu'au coude, et il y a dans ses yeux une sorte de pitié, plus pénible que tout le reste. Elle murmure que c'est pour un plus grand bien, et disparaît.",
+          "Personne n'arrive à temps. Shiva descend, un champ de bataille blanchit d'un souffle à l'autre, et Alphinaud écrit aux familles de ses Braves jusqu'à ce que l'encre gèle. Quand les chevaliers atteignent enfin la grotte, le grand chien lève la tête en grondant et pose une patte sur un carré de neige semblable à tous les autres."
+        ],
+        "title": "L'os préféré de Fenrir",
+        "reason": "Fenrir vous a enterré, déterré, puis caché à un meilleur endroit"
+      },
+      "zh": {
+        "background": [
+          "那道谁也翻不过去的冰壁，异端者们却进出自如。他们的暗道贯穿了整座披雪大冰壁。你沿着它一路往里走，打碎了冰冻的守卫，穿过了满是嗜寒野兽的洞窟，追着尽头的那个女人。冰之巫女要再一次把希瓦召唤到这世上。外头，艾默里克的骑士和阿尔菲诺的水晶义勇军正在苦战，为的就是让你赶得及阻止她。",
+          "最后一个洞窟，她并没有空着留给你。横卧在路中间的是芬里尔，一头长得有礼拜堂那么大的冰狼，用的是传说中那头野兽的名字，对她忠心耿耿，那是只有犬类才有的一根筋。它一声长嚎，洞顶的冰柱就往下掉。在它身后，以太之光幽幽闪烁，一个苍白的人影正不紧不慢地朝那里走去。"
+        ],
+        "defeat": [
+          "你躲错了冰柱。它先是泛红，接着炸开，狼嚎从你身上穿过去，就像风穿过破窗板。等双手恢复了知觉，它们已经不听使唤了。芬里尔站在你上方，呼出的气在你睫毛上结成了雪。它嗅了嗅，然后小心翼翼地拦腰叼起你，那是狗叼着打算留起来的东西时才有的叼法。",
+          "接着它开始刨坑。它把你埋在角落里，拿鼻子把雪拍实，走开几步，不放心，又回来瞧瞧。它把你刨出来，啃了一会儿皮带，换了个更好的地方重新埋上。大半天就这么过去了。到了傍晚，洞里到处是坑，你的装备东一件西一件散在各个坑里，来喂食的异端者从你身上跨过去，挠着它的耳根。“是谁捡了个英雄回来呀？是你呀，真乖！”",
+          "只有冰之巫女没有笑。她在以太之光旁停下脚步，望着雪堆里露出来的那截胳膊，脸上竟有几分怜悯，这比什么都叫人难受。一切都是为了更大的善，她这么说着，便消失在了光里。",
+          "谁都没能赶上。希瓦降临，一片战场在一呼一吸之间变成了白色，阿尔菲诺给队员们的家人写信，一直写到墨水结冰。等骑士们终于攻进洞窟，那头巨狼抬起头来低吼了一声，把一只爪子搭在了一块看上去毫无特别之处的雪地上。"
+        ],
+        "title": "巨狼最爱的骨头",
+        "reason": "芬里尔把你埋了又刨、刨了又埋，总想再换个更好的地方"
+      }
+    }
+  },
+  {
+    "battles": [2147549211],
+    "note": "Snowcloak - Boss 1: Wandil",
+    "text": {
+      "en": {
+        "background": [
+          "From outside it was only ice. A thousand knights could have marched past the spot and seen nothing, and several hundred did, until one prisoner's tongue was loosened and the Braves found the seam. Now you stand inside Snowcloak itself, where blue tunnels lead down into the dark, and somewhere in them waits Iceheart with the heretics who would follow her anywhere.",
+          "They knew you were coming. What they left to meet you was once a pile of icicles; then Shiva's breath passed through it, and it stood up. Wandil has no grudge and no hurry. The creature merely lowers the temperature of whatever room it is in, a little and then a little more, and waits for its guests to stop moving. Your breath is already falling to the floor in crystals. Alphinaud, outside, believes you will be back for supper."
+        ],
+        "defeat": [
+          "You lose to the cold long before you lose to the golem. First it is your toes, then your grip, then the thought you were just having. You do see the next blow coming. You see it for a long time. You simply cannot persuade your knees to take an interest. Frost climbs to your chest, clicks shut over your face like a lid, and Wandil walks once around you and goes back to standing by the door.",
+          "So the heretics find you: upright, mouth open, one arm thrust out in the middle of a blow. They are poor people, and they waste nothing. The arm is exactly the right height. The first man on watch hangs his wet cloak on it, the second a lantern, and by the end of the week you carry three scarves, a string of onions, and the duty roster. “Mind the hero,” mothers tell their children in the narrow passage, and the children politely go around.",
+          "The worst of it is that you are not entirely gone. Through a hand's breadth of ice you watch people stamp the snow from their boots and talk about you as of a piece of furniture. You hear that Aymeric has called off the search. You hear the prayers grow louder at the bottom of the tunnel, and one night all the lanterns turn blue.",
+          "Ishgard never learns where the tunnels begin. The knights hunt along the wall for another month while Shiva's followers come and go through the seam behind their backs. And as they leave, each of them takes a cloak down from your arm, and gives the cold fingers a friendly shake for luck."
+        ],
+        "title": "The Heretics' Coat Stand",
+        "reason": "Wandil froze you solid; the heretics hang their wet cloaks on your arm"
+      },
+      "ja": {
+        "background": [
+          "外から見れば、ただの氷だった。千人の騎士が前を行き過ぎても気づかないだろうし、実際に数百人が気づかず通り過ぎた。捕虜のひとりが口を割り、クリスタルブレイブが継ぎ目を見つけるまでは。いま、あなたはスノークローク大氷壁の内側に立っている。青い隧道が闇の底へと下り、そのどこかに氷の巫女と、彼女の行くところならどこへでもついていく異端者たちがいる。",
+          "あちらは来客を承知していた。出迎えに残されたものは、もとはただの氷柱の山だ。そこをシヴァの吐息が通り抜け、山は立ち上がった。ワンディルには恨みもなければ、急ぐ理由もない。自分のいる部屋を少し、また少しと冷やし、客が動かなくなるのを待つだけだ。あなたの息は、もう結晶になって床に落ち始めている。外にいるアルフィノは、夕食までにあなたが戻ると信じている。"
+        ],
+        "defeat": [
+          "氷の巨人に負けるより、ずっと前に、寒さに負けていた。まず爪先、次に握力、それから、たった今まで考えていた事柄が消える。次の一撃が来るのは見えていた。長いこと見えていた。ただ、膝をその気にさせることができない。霜は胸まで這い上がり、蓋をするように顔の上でかちりと閉じた。ワンディルはあなたの周りを一度だけ歩き、また戸口の脇へ戻って立つ。",
+          "異端者たちが見つけたとき、あなたは直立したまま口を開け、片腕を突き出していた。貧しい彼らは、何ひとつ無駄にしない。腕の高さがちょうどよかった。最初の見張りが濡れた外套を掛け、次の者が角灯を掛け、週の終わりには襟巻き三本と玉葱の束、それに当番表まで下がっていた。「英雄さんにぶつからないでね」。狭い通路で母親が言うと、子供たちは行儀よく避けて通った。",
+          "何より堪えるのは、すっかり消えてはいないことだ。手のひらほどの厚みの氷越しに、靴の雪を落とす人々が見える。家具の話でもするように、あなたの話をしているのが聞こえる。アイメリクが捜索を打ち切ったと知る。隧道の底で祈りの声が日ごとに大きくなるのを聴く。そしてある晩、すべての角灯の火が青に変わった。",
+          "隧道の入り口を、イシュガルドは最後まで知らなかった。騎士たちは氷壁沿いをさらにひと月探し回り、その背中のすぐ後ろで、シヴァの信徒たちが継ぎ目を出入りしていた。出かけるとき、彼らはあなたの腕から外套を取り、縁起担ぎに、冷たい指を親しげに握っていく。"
+        ],
+        "title": "異端者の外套掛け",
+        "reason": "ワンディルに凍らされ、突き出した腕に濡れた外套を掛けられている"
+      },
+      "de": {
+        "background": [
+          "Von außen war es nur Eis. Tausend Ritter hätten an der Stelle vorbeiziehen können, ohne etwas zu merken, und einige Hundert haben es getan, bis ein Gefangener redete und die Kristallstreiter die Fuge fanden. Nun stehst du im Inneren des Schneekleids, wo blaue Gänge in die Finsternis hinabführen, und irgendwo dort unten wartet Eisherz mit den Ketzern, die ihr überallhin folgen würden.",
+          "Sie wussten, dass du kommst. Was sie zu deiner Begrüßung zurückließen, war einst ein Haufen Eiszapfen. Dann strich Shivas Atem hindurch, und der Haufen stand auf. Wandil hegt keinen Groll und hat keine Eile. Er macht es bloß in jedem Raum, in dem er steht, ein wenig kälter und dann noch ein wenig, bis seine Gäste sich nicht mehr rühren. Dein Atem fällt schon als Kristall zu Boden. Alphinaud glaubt draußen fest daran, dass du zum Abendessen zurück bist."
+        ],
+        "defeat": [
+          "Lange bevor du gegen den Golem verlierst, verlierst du gegen die Kälte. Erst gehen die Zehen, dann die Finger, dann der Gedanke, den du gerade noch hattest. Den nächsten Schlag siehst du kommen. Du siehst ihn sogar sehr lange kommen. Nur deine Knie lassen sich nicht dafür begeistern. Der Frost steigt dir bis zur Brust, schnappt über deinem Gesicht zu wie ein Deckel, und Wandil geht einmal um dich herum und stellt sich wieder neben die Tür.",
+          "So finden dich die Ketzer: aufrecht, den Mund offen, einen Arm mitten im Hieb ausgestreckt. Es sind arme Leute, sie lassen nichts verkommen. Der Arm hat genau die richtige Höhe. Die erste Wache hängt ihren nassen Umhang daran, die zweite eine Laterne, und am Ende der Woche trägst du drei Schals, einen Zopf Zwiebeln und den Dienstplan. „Rennt mir den Besuch nicht um“, sagen die Mütter im engen Gang, und die Kinder gehen artig außen herum.",
+          "Das Schlimmste ist, dass du nicht ganz fort bist. Durch eine Handbreit Eis siehst du zu, wie sie sich den Schnee von den Stiefeln klopfen und über dich reden wie über ein Möbelstück. Du hörst, dass Aymeric die Suche abgebrochen hat. Du hörst, wie die Gebete am Ende des Tunnels lauter werden, und eines Nachts brennen alle Laternen blau.",
+          "Ishgard erfährt nie, wo die Tunnel beginnen. Noch einen Monat suchen die Ritter die Eiswand ab, während Shivas Anhänger hinter ihrem Rücken durch die Fuge ein und aus gehen. Und jeder, der aufbricht, nimmt seinen Umhang von deinem Arm und schüttelt dir die kalten Finger, weil das Glück bringen soll."
+        ],
+        "title": "Garderobe der Ketzer",
+        "reason": "Wandil fror dich ein; nun hängen nasse Umhänge an deinem Arm"
+      },
+      "fr": {
+        "background": [
+          "Du dehors, ce n'était que de la glace. Mille chevaliers auraient pu défiler devant sans rien remarquer, et plusieurs centaines l'ont fait, jusqu'à ce qu'un prisonnier parle et que les Braves découvrent la jointure. Vous voilà dans Manteneige même, où des tunnels bleus s'enfoncent vers l'obscurité. Quelque part en bas attend Cœur-de-glace, avec les hérétiques qui la suivraient n'importe où.",
+          "Ils savaient que vous viendriez. Ce qu'ils ont laissé pour vous accueillir n'était qu'un tas de glaçons ; puis le souffle de Shiva l'a traversé, et le tas s'est levé. Wandill n'a ni rancune ni hâte. Il se contente de refroidir la pièce où il se trouve, un peu, puis encore un peu, en attendant que ses invités cessent de bouger. Votre haleine tombe déjà en cristaux sur le sol. Dehors, Alphinaud est persuadé que vous serez de retour pour le dîner."
+        ],
+        "defeat": [
+          "Vous perdez contre le froid bien avant de perdre contre le golem. Les orteils d'abord, puis les doigts, puis la pensée que vous aviez à l'instant. Le coup suivant, vous le voyez venir. Vous le voyez même venir très longtemps. Vos genoux, hélas, refusent de s'y intéresser. Le givre monte jusqu'à la poitrine, se referme sur votre visage comme un couvercle, et Wandill fait une fois le tour de votre personne avant de reprendre sa place près de la porte.",
+          "C'est ainsi que les hérétiques vous trouvent : debout, la bouche ouverte, un bras tendu au milieu d'un coup. Ces gens sont pauvres et ne gaspillent rien. Le bras est juste à la bonne hauteur. La première sentinelle y suspend sa cape mouillée, la deuxième une lanterne, et au bout d'une semaine vous portez trois écharpes, une tresse d'oignons et le tableau de service. « Ne bousculez pas le portemanteau », disent les mères dans l'étroit passage, et les enfants font sagement le tour.",
+          "Le pire est que vous n'avez pas tout à fait disparu. À travers une main d'épaisseur de glace, vous regardez ces gens taper leurs bottes et parler de vous comme d'un meuble. Vous apprenez qu'Aymeric a interrompu les recherches. Vous entendez les prières enfler au bout du tunnel, et une nuit, toutes les lanternes virent au bleu.",
+          "Ishgard ne saura jamais où commencent les galeries. Un mois encore, les chevaliers fouillent le pied du mur pendant que les fidèles de Shiva vont et viennent dans leur dos. Et chacun d'eux, en partant, reprend sa cape sur votre bras et serre vos doigts glacés, parce que cela porte bonheur."
+        ],
+        "title": "Le portemanteau de glace",
+        "reason": "Wandill vous a changé en glaçon, et l'on accroche des capes à votre bras"
+      },
+      "zh": {
+        "background": [
+          "从外面看，那不过是冰。就算一千个骑士从跟前走过，也什么都发现不了，事实上已经有好几百人就这么走过去了，直到有个俘虏松了口，水晶义勇军才找到那道缝。如今你站在披雪大冰壁的内部，幽蓝的隧道一路通向黑暗深处，冰之巫女就在下面某个地方，身边是那些愿意跟她去天涯海角的异端者。",
+          "他们早知道你会来。留下来迎接你的东西，原先只是一堆冰锥，后来希瓦的气息从中穿过，那堆冰锥便站了起来。万迪尔和你无冤无仇，也一点都不着急。它只是让自己所在的屋子冷一点，再冷一点，等着客人慢慢不动。你呼出的气已经变成冰晶，簌簌落在地上。而外面的阿尔菲诺，还相信你能赶回来吃晚饭。"
+        ],
+        "defeat": [
+          "早在输给冰巨人之前，你就先输给了寒冷。先是脚趾没了知觉，再是手指，然后是刚刚还在转的那个念头。下一击打过来，你看见了，甚至看见了好久，只是怎么也说不动自己的膝盖。霜一直爬到胸口，然后“咔”的一声在你脸上合拢，像盖上了一个盖子。万迪尔绕着你走了一圈，又回到门边站好。",
+          "异端者们发现你时，你直挺挺地站着，张着嘴，一条胳膊还保持着出招的样子伸在外面。他们都是穷人，什么也舍不得浪费。那条胳膊的高度正合适。头一个放哨的把湿斗篷搭了上去，第二个挂上了提灯，不出一个星期，你身上已经有了三条围巾、一串洋葱，外加一张值班表。“小心别撞到英雄。”过道窄，当妈的这么叮嘱，孩子们便乖乖地绕着走。",
+          "最难熬的是，你并没有完全消失。隔着一掌厚的冰，你看着他们跺掉靴子上的雪，听他们像谈论一件家具似的谈论你。你听说艾默里克停止了搜寻。你听见隧道底下的祈祷声一天比一天响，直到有天夜里，所有的提灯都变成了蓝色。",
+          "伊修加德始终不知道隧道的入口在哪儿。骑士们沿着冰壁又找了一个月，而希瓦的信徒们就在他们背后的那道缝里进进出出。每个人出门时，都会从你胳膊上取下斗篷，再亲热地握一握那几根冰冷的手指，图个吉利。"
+        ],
+        "title": "异端者的衣帽架",
+        "reason": "万迪尔把你冻成冰柱，异端者拿你伸出的胳膊来挂湿斗篷"
+      }
+    }
+  },
+  {
+    "battles": [2147614747],
+    "note": "Snowcloak - Boss 2: Yeti",
+    "text": {
+      "en": {
+        "background": [
+          "Beyond the frozen gatekeeper the tunnels of Snowcloak open into a cavern as wide as a village green, with snow on its floor that has never seen the sun. The heretics hurry through here on tiptoe, along the wall, two at a time, and they leave a haunch of meat at the entrance as a toll. You have found the bones of many haunches. You have found no other way through.",
+          "The Yeti owns this cavern. Iceheart did not tame it, she merely asked to be let past, and it seems to have liked her manners. Yours it has yet to see. It squats among a ring of enormous snowballs, packed hard by hands like shovels, and looks at you with the bright interest of a child who has been playing alone all winter. Somewhere beyond it, every moment you lose is a prayer spoken for Shiva."
+        ],
+        "defeat": [
+          "As snowball fights go, it is over quickly. The first one takes you in the chest, the second arrives while you are still inside the first, and after that the Yeti stops throwing and starts rolling. Round and round the cavern it goes with its hands flat on the snow, humming, and you are somewhere near the middle. Each time your face comes past you see the roof, the floor, the roof, the floor, and the ball has got bigger.",
+          "It puts this ball on top of a larger one and stands back to judge the effect. Something is missing. It digs your arms out and spreads them, sets your helm on your head the wrong way round, and shoves a carrot from somebody's rations where a carrot belongs. Then it claps its huge hands and sits down to look at you until dark. It has not been so happy in years.",
+          "The heretics stop walking on tiptoe. They bring their families. Grown men who have buried brothers in this war laugh until they have to lean on one another, and one of them ties his own scarf round your neck, for your health. “So that's what Ishgard sends against us. Give 'im a broom, somebody!” Somebody does. In the mornings the Yeti smooths you over with its palms, where you have begun to melt.",
+          "When the summoning is done and the tunnels are empty, Ser Aymeric's scouts creep into the cavern at last. They salute, since they take you for a sentry. Then one of them brushes the snow from your face. No one speaks on the whole way back, and no one mentions the carrot in the report."
+        ],
+        "title": "Built by a Yeti",
+        "reason": "The Yeti rolled you up, gave you a carrot nose, and was very proud"
+      },
+      "ja": {
+        "background": [
+          "凍てついた門番を越えると、隧道は村の広場ほどもある空洞に出た。床には、一度も日を浴びたことのない雪が積もっている。異端者たちはここを、壁伝いに、ふたりずつ、爪先立ちで駆け抜ける。入口には通行料として肉の塊を置いていくらしい。あなたは山ほどの骨を見つけた。ほかの道は見つからなかった。",
+          "ここはイエティの縄張りだ。氷の巫女が飼い慣らしたわけではない。通してほしいと頼んだだけで、その礼儀が気に入られたらしい。あなたの礼儀は、まだ試されていない。シャベルのような手で固めた巨大な雪玉に囲まれてうずくまり、獣は目を輝かせてこちらを見ている。ひと冬ずっと、ひとりで遊んでいた子供の目だ。その向こうでは、あなたが足止めされる一刻ごとに、シヴァへの祈りがひとつ増えていく。"
+        ],
+        "defeat": [
+          "雪合戦としては、あっけない幕切れだった。一発目が胸に当たり、まだその中にいるうちに二発目が来た。そこでイエティは投げるのをやめ、転がし始める。両手を雪に当て、鼻歌まじりに空洞をぐるぐる回り、あなたはその芯のあたりにいた。顔が外へ巡ってくるたびに、天井、床、天井、床。そして玉は、そのたびにひと回り大きくなっていた。",
+          "出来上がった玉を、もっと大きな玉の上に載せ、獣は少し下がって眺める。何かが足りない。両腕を掘り出して左右に広げさせ、兜を後ろ前に被せ、誰かの糧食にあった人参を、人参のあるべき場所へぐいと突き刺した。それから大きな手を打ち鳴らし、暗くなるまで座ってあなたを見ていた。こんなに嬉しかったのは、何年ぶりだろう。",
+          "異端者たちは、もう爪先立ちで歩かない。家族まで連れてきた。この戦で兄弟を葬った大の男たちが、肩を支え合わねば立てないほど笑い転げる。ひとりが自分の襟巻きを外し、風邪をひくなよと首に巻いてくれた。「イシュガルドが寄越したのがこれか。誰か、箒を持たせてやれ！」箒はすぐに届いた。朝になると、イエティが溶けかけたところを手のひらで丁寧に撫でつける。",
+          "召喚が終わり、隧道が空になった頃、アイメリクの斥候がようやく空洞に忍び込んだ。歩哨だと思い、あなたに敬礼をする。それからひとりが、顔の雪を払った。帰り道では誰も口をきかず、報告書に人参のことを書いた者はいなかった。"
+        ],
+        "title": "イエティの力作",
+        "reason": "雪玉に丸められ、人参の鼻をつけられ、大切に飾られた"
+      },
+      "de": {
+        "background": [
+          "Hinter dem gefrorenen Torwächter öffnen sich die Tunnel des Schneekleids zu einer Höhle, so weit wie ein Dorfanger, und auf ihrem Boden liegt Schnee, der nie die Sonne gesehen hat. Die Ketzer huschen hier auf Zehenspitzen durch, an der Wand entlang, immer zu zweit, und lassen am Eingang als Wegzoll eine Fleischkeule liegen. Knochen von vielen Keulen hast du gefunden. Einen anderen Weg nicht.",
+          "Die Höhle gehört dem Yeti. Eisherz hat ihn nicht gezähmt, sie hat nur höflich gefragt, ob sie vorbeidarf, und ihre Manieren scheinen ihm gefallen zu haben. Deine kennt er noch nicht. Er hockt in einem Ring riesiger Schneebälle, festgedrückt von Händen wie Schaufeln, und sieht dich mit leuchtenden Augen an, wie ein Kind, das den ganzen Winter allein gespielt hat. Dahinter wird mit jedem Augenblick, den du verlierst, ein weiteres Gebet an Shiva gesprochen."
+        ],
+        "defeat": [
+          "Als Schneeballschlacht betrachtet, ist es schnell vorbei. Der erste trifft dich an der Brust, der zweite kommt an, als du noch im ersten steckst, und dann hört der Yeti auf zu werfen und fängt an zu rollen. Immer rund um die Höhle, die Hände flach auf dem Schnee, leise summend, und du bist ungefähr in der Mitte. Jedes Mal, wenn dein Gesicht vorbeikommt, siehst du Decke, Boden, Decke, Boden, und die Kugel ist wieder größer geworden.",
+          "Er setzt sie auf eine noch größere und tritt zurück, um die Wirkung zu prüfen. Etwas fehlt. Er gräbt deine Arme frei und breitet sie aus, setzt dir den Helm verkehrt herum auf und drückt eine Möhre aus irgendeinem Proviantbeutel dorthin, wo Möhren hingehören. Dann klatscht er in die gewaltigen Hände, setzt sich und schaut dich an, bis es dunkel wird. So glücklich war er seit Jahren nicht.",
+          "Auf Zehenspitzen geht nun keiner mehr. Die Ketzer bringen ihre Familien mit. Gestandene Männer, die in diesem Krieg ihre Brüder begraben haben, müssen sich vor Lachen aneinander festhalten, und einer bindet dir seinen eigenen Schal um, damit du dich nicht erkältest. „So was schickt uns also Ishgard. Gebt ihm doch einer einen Besen!“ Einer tut es. Jeden Morgen streicht der Yeti mit den Handflächen glatt, was an dir zu tauen beginnt.",
+          "Als die Beschwörung vollbracht ist und die Tunnel leer sind, schleichen endlich Ser Aymerics Späher in die Höhle. Sie salutieren, weil sie dich für einen Posten halten. Dann wischt einer den Schnee von deinem Gesicht. Auf dem ganzen Rückweg spricht keiner ein Wort, und die Möhre steht in keinem Bericht."
+        ],
+        "title": "Vom Yeti selbst gebaut",
+        "reason": "Der Yeti rollte dich ein, gab dir eine Möhrennase und war sehr stolz"
+      },
+      "fr": {
+        "background": [
+          "Passé le gardien de glace, les tunnels de Manteneige débouchent sur une caverne vaste comme une place de village, tapissée d'une neige qui n'a jamais vu le soleil. Les hérétiques la traversent sur la pointe des pieds, le long de la paroi, deux par deux, après avoir déposé un jambon à l'entrée en guise de péage. Vous avez trouvé les os de bien des jambons. Vous n'avez pas trouvé d'autre chemin.",
+          "La caverne appartient au yéti. Cœur-de-glace ne l'a pas dompté : elle a simplement demandé la permission de passer, et ses manières ont dû lui plaire. Il ne connaît pas encore les vôtres. Accroupi au milieu de boules de neige énormes, tassées par des mains larges comme des pelles, il vous regarde avec les yeux brillants d'un enfant qui a joué seul tout l'hiver. Au-delà, chaque instant perdu est une prière de plus adressée à Shiva."
+        ],
+        "defeat": [
+          "Pour une bataille de boules de neige, c'est vite terminé. La première vous atteint en pleine poitrine, la deuxième arrive alors que vous êtes encore dans la première, puis le yéti cesse de lancer et se met à rouler. Il fait le tour de la caverne, encore et encore, les paumes à plat sur la neige, en fredonnant, et vous occupez à peu près le centre. Chaque fois que votre visage repasse, vous voyez le plafond, le sol, le plafond, le sol, et la boule a encore grossi.",
+          "Il la pose sur une autre, plus grosse, et recule pour juger de l'effet. Il manque quelque chose. Il dégage vos bras et les écarte, vous remet votre casque à l'envers et plante une carotte, tirée des provisions de quelqu'un, là où va la carotte. Puis il bat de ses mains immenses et s'assoit pour vous contempler jusqu'à la nuit. Il n'avait pas connu pareil bonheur depuis des années.",
+          "Plus personne ne marche sur la pointe des pieds. Les hérétiques amènent leur famille. Des hommes qui ont enterré leurs frères dans cette guerre rient à s'en tenir les uns aux autres, et l'un d'eux vous noue sa propre écharpe au cou, de peur que vous preniez froid. « C'est donc ça qu'Ishgard nous envoie ! Donnez-lui un balai, quelqu'un ! » Quelqu'un le fait. Le matin, le yéti lisse de la paume les endroits où vous commencez à fondre.",
+          "L'invocation achevée, les tunnels vides, les éclaireurs de ser Aymeric se glissent enfin dans la caverne. Ils saluent, vous prenant pour une sentinelle. Puis l'un d'eux essuie la neige de votre visage. Sur le chemin du retour, personne n'ouvre la bouche, et aucun rapport ne mentionne la carotte."
+        ],
+        "title": "Le chef-d'œuvre du yéti",
+        "reason": "Roulé en boule, nez en carotte : le yéti est très fier de son œuvre"
+      },
+      "zh": {
+        "background": [
+          "过了那尊冰冻的门卫，披雪大冰壁的隧道豁然开朗，眼前是个有村中广场那么大的洞窟，地上铺着从没见过太阳的雪。异端者们经过这里都踮着脚，贴着墙，两人一组，进门前还要留下一条肉腿当过路钱。你找到了很多很多肉腿的骨头，却没有找到第二条路。",
+          "这个洞窟是大脚雪人的。冰之巫女并没有驯服它，只是客客气气地问能不能借过，而它似乎很喜欢她的礼貌。你的礼貌如何，它还没见识过。它蹲在一圈巨大的雪球中间，那些雪球都是用铲子似的手掌拍实的。它望着你，两眼放光，像个独自玩了整整一冬的孩子。而在它身后的深处，你每耽搁一刻，献给希瓦的祷词就又多了一句。"
+        ],
+        "defeat": [
+          "论打雪仗，这一场结束得很快。第一个雪球正中胸口，你人还嵌在里头，第二个就到了。然后大脚雪人不扔了，改成滚。它两只手掌按在雪上，哼着小调，绕着洞窟一圈又一圈地推，而你大概就在正中间。每次脸转到外面，你就看见洞顶，地面，洞顶，地面，雪球也一次比一次大。",
+          "它把这个雪球搁到另一个更大的雪球上，退后几步端详。还差点什么。它把你的两条胳膊挖出来，向两边摊开，把头盔前后颠倒地扣在你头上，又从不知谁的干粮里翻出一根胡萝卜，戳在了胡萝卜该在的位置。然后它拍起大巴掌，坐下来看着你，一直看到天黑。它好多年没这么高兴过了。",
+          "异端者们再也不用踮着脚走路，连家眷都带来看。那些在战争里埋葬过亲兄弟的汉子，笑得要互相扶着才站得住，有一个还解下自己的围巾给你围上，说是怕你着凉。“伊修加德就派了这么个玩意儿来？谁去给它拿把扫帚！”扫帚很快就有了。每天早晨，大脚雪人都会用掌心把你身上开始融化的地方细细抹平。",
+          "等到召唤已经完成，隧道人去洞空，艾默里克的斥候才摸进洞窟。他们把你当成哨兵，先敬了个礼，随后才有人拂去你脸上的雪。回去的路上谁也没有说话，也没有谁在报告里提到那根胡萝卜。"
+        ],
+        "title": "雪人亲手堆的雪人",
+        "reason": "大脚雪人把你滚成雪球，插上胡萝卜鼻子，得意地看了一整天"
+      }
+    }
+  },
+  {
+    "battles": [2147483676],
+    "note": "Sastasha (Hard) - Kraken",
+    "text": {
+      "en": {
+        "background": [
+          "There is nothing pirate-like left in the pirates of Sastasha. Over and over the Serpent Reavers were branded with their god's blessing, until their flesh gave up the argument and went to jelly. Their captain, Madison, is a drowned thing that still gives orders. You have hunted him through the whole grotto, and at Mistbeard's hidden harbor, where the tunnels end in black water, he has run out of places to go.",
+          "So he calls for help. He stands at the edge, arms flung wide, crowing, and the harbor rises. The Kraken answers him, and its first act on arriving is to flick its own summoner into the far wall like a crumb off a tablecloth. Whatever it came for, it was not to take orders. If it finds the way out to open sea, there will be no more ships into Aleport."
+        ],
+        "defeat": [
+          "You were counting tentacles, and you had got to seven. The eighth comes up behind you out of the hole you thought was safe, and everything you planned is suddenly happening upside down. The Kraken dips you, lifts you out, squirts you with ink, dips you again. It claps you against the pier on the left and the pier on the right, not in anger, but to find out which makes the better noise.",
+          "Then it discovers what you are for. A fishing smack off Aleport sees an arm waving above the swell, somebody in armor, half drowned, holding on to wreckage. They put about at once, because they are decent people. They are close enough to throw a line when they notice that the arm waves very regularly, and that the thing holding you up by the collar is not wreckage.",
+          "It works on the next boat too, and on the ferry. After a while the Kraken takes real pains over it. It drapes weed on you, it dunks your head now and again for pathos, it has learned that two waves and a pause bring them in faster than three. The jellied Reavers pick your boots and buckles out of the shallows and sit along the quay to watch, quivering, making a noise that was once laughter.",
+          "Commodore Reyner has the harbor chain raised and a notice nailed up in Limsa Lominsa: no vessel is to render aid to any person seen waving west of Aleport. The fish market closes, then the shipyards. And on clear evenings the whole town can see you out there at the edge of the light, greeting them, politely, until the sun goes down."
+        ],
+        "title": "Bait for Kind Hearts",
+        "reason": "The Kraken waves you above the swell, and good people steer closer"
+      },
+      "ja": {
+        "background": [
+          "サスタシャの海賊に、もう海賊らしいところは残っていない。海蛇の舌は、主たる神の祝福を幾度も重ねて焼きつけられ、ついに肉が抗うのをやめて海月のように溶けた。元船長のマディソンも、溺れ死んだまま命令だけを続ける何かになり果てている。あなたは洞窟じゅうを追い回し、隧道が黒い水に尽きる霧髭の隠し港で、とうとう逃げ場をなくさせた。",
+          "すると、男は助けを呼んだ。岸に立って両腕を広げ、高笑いを響かせると、港の水面が持ち上がる。応えたのはクラーケンだった。現れて最初にしたことは、呼び出した当人を、食卓のパン屑のように壁まで弾き飛ばすことだ。何をしに来たにせよ、命令を聞きに来たのではない。これが外海への道を見つければ、エールポートに入る船は一隻もなくなる。"
+        ],
+        "defeat": [
+          "触腕の数を数えていた。七本まで数えた。八本目は、安全だと思っていた背後の穴から伸びてきて、考えていた段取りのすべてが逆さまに進み始めた。クラーケンはあなたを沈め、引き上げ、墨を吹きかけ、また沈める。左の桟橋に叩きつけ、右の桟橋に叩きつける。怒っているのではない。どちらがいい音を出すか、確かめているのだ。",
+          "やがて、使い道が見つかった。エールポート沖の漁船が、うねりの上で揺れる腕を見つける。鎧を着た誰かが、残骸にしがみついて助けを求めている。気のいい漁師たちは、すぐさま舵を切った。綱を投げられるほど近づいてから、彼らは気づく。腕の振り方が妙に規則正しいことに。そして、襟首を掴んで支えているものが、残骸ではないことに。",
+          "次の船にも効いた。渡し船にも効いた。そのうちクラーケンは、ずいぶんと凝り始める。海藻をあしらい、哀れを誘うために時々頭を沈め、三度振るより、二度振って間を置くほうが早く寄ってくることまで覚えた。海月になり果てた海賊たちは、浅瀬からあなたの靴や留め金を拾い集め、岸壁に並んで見物している。震える体から漏れるのは、昔は笑い声だったはずの音だ。",
+          "レイナーは港の鎖を上げさせ、リムサ・ロミンサに触れを貼り出した。エールポートより西で手を振る者を見ても、決して救助に向かうべからず。魚市場が閉まり、やがて造船所も閉まった。晴れた夕暮れには、町のどこからでもあなたが見える。光の端のあたりで、日が沈むまで礼儀正しく、こちらに手を振っている。"
+        ],
+        "title": "善人を釣る餌",
+        "reason": "クラーケンに波間で手を振らされ、助けに来る船を誘い寄せている"
+      },
+      "de": {
+        "background": [
+          "An den Piraten von Sastasha ist nichts Piratenhaftes mehr. So oft wurde den Plündernden Schlangen der Segen ihres Gottes eingebrannt, bis ihr Fleisch den Widerstand aufgab und zu Gallert wurde. Ihr Kapitän Madison ist ein ertrunkenes Etwas, das immer noch Befehle erteilt. Du hast ihn durch die ganze Grotte gejagt, und in Rauschebarts geheimem Hafen, wo die Gänge im schwarzen Wasser enden, weiß er nicht mehr, wohin.",
+          "Also ruft er Hilfe. Er stellt sich ans Ufer, breitet die Arme aus und triumphiert, und der Hafen hebt sich. Es antwortet der Krake, und das Erste, was er nach seiner Ankunft tut, ist, den eigenen Beschwörer an die Wand zu schnippen wie einen Krümel vom Tischtuch. Wozu er auch gekommen ist, gehorchen wollte er nicht. Findet er den Weg hinaus aufs offene Meer, läuft kein Schiff mehr in Bierhafen ein."
+        ],
+        "defeat": [
+          "Du hast die Fangarme gezählt und warst bei sieben. Der achte kommt hinter dir aus dem Loch, das du für sicher gehalten hast, und plötzlich findet alles, was du geplant hattest, kopfüber statt. Der Krake taucht dich ein, hebt dich heraus, bespritzt dich mit Tinte und taucht dich wieder ein. Er klatscht dich links an den Steg und rechts an den Steg, nicht aus Zorn, sondern um herauszufinden, was schöner klingt.",
+          "Dann begreift er, wozu du gut bist. Ein Fischerboot vor Bierhafen sieht über der Dünung einen Arm winken, jemanden in Rüstung, halb ertrunken, an Treibgut geklammert. Sie wenden sofort, denn es sind anständige Leute. Erst als sie nah genug für das Wurftau sind, fällt ihnen auf, dass der Arm sehr gleichmäßig winkt und dass das, was dich am Kragen hält, kein Treibgut ist.",
+          "Beim nächsten Boot klappt es auch, und bei der Fähre. Mit der Zeit gibt sich der Krake richtig Mühe. Er schmückt dich mit Tang, tunkt ab und zu deinen Kopf ein, des Mitleids wegen, und er hat gelernt, dass zweimal Winken und eine Pause sie schneller anlockt als dreimal. Die gallertigen Piraten fischen deine Stiefel und Schnallen aus dem Seichten, setzen sich auf die Kaimauer und schauen zu, zitternd, mit einem Geräusch, das früher Gelächter war.",
+          "Kommodore Reyner lässt die Hafenkette spannen und in Limsa Lominsa einen Aushang annageln: Niemand leiste Hilfe, wenn westlich von Bierhafen jemand winkt. Erst schließt der Fischmarkt, dann schließen die Werften. Und an klaren Abenden kann dich die ganze Stadt dort draußen am Rand des Lichts sehen, wie du höflich grüßt, bis die Sonne untergeht."
+        ],
+        "title": "Köder für gute Menschen",
+        "reason": "Der Krake lässt dich aus den Wellen winken, und Helfer kommen näher"
+      },
+      "fr": {
+        "background": [
+          "Les pirates de Sastasha n'ont plus rien de pirates. À force de recevoir, encore et encore, la marque de leur dieu, les pillards du serpent ont vu leur chair renoncer à la lutte et tourner en gelée. Leur capitaine, Madison, est une chose noyée qui donne encore des ordres. Vous l'avez pourchassé à travers toute la grotte, et dans le port secret de Barbe-Brume, là où les galeries s'achèvent dans l'eau noire, il n'a plus où aller.",
+          "Alors il appelle à l'aide. Debout sur le bord, les bras écartés, il jubile, et le port se soulève. C'est un kraken qui répond, et son premier geste est d'envoyer celui qui l'a invoqué contre la paroi, comme on chasse une miette de la nappe. Quoi qu'il soit venu chercher, ce n'étaient pas des ordres. S'il trouve le chemin du large, plus aucun navire n'entrera à Port-aux-Ales."
+        ],
+        "defeat": [
+          "Vous comptiez les tentacules, et vous en étiez à sept. Le huitième surgit derrière vous, du trou que vous pensiez sûr, et tout ce que vous aviez prévu se déroule soudain la tête en bas. Le kraken vous trempe, vous ressort, vous asperge d'encre, vous retrempe. Il vous claque contre le ponton de gauche, puis contre celui de droite, non par colère, mais pour savoir lequel sonne le mieux.",
+          "Puis il comprend à quoi vous pouvez servir. Au large de Port-aux-Ales, un bateau de pêche aperçoit un bras qui s'agite au-dessus de la houle : quelqu'un en armure, au bord de la noyade, accroché à une épave. Ils virent aussitôt, car ce sont de braves gens. Ils sont assez près pour lancer un filin quand ils remarquent que le bras s'agite de façon très régulière, et que ce qui vous tient par le col n'est pas une épave.",
+          "Cela marche aussi avec le bateau suivant, et avec le bac. À la longue, le kraken y met du soin. Il vous drape d'algues, vous plonge la tête de temps à autre pour apitoyer, et il a appris que deux signes et une pause les attirent plus vite que trois. Les pillards en gelée repêchent vos bottes et vos boucles dans les hauts-fonds et s'alignent sur le quai pour regarder, tout tremblotants, avec un bruit qui fut jadis un rire.",
+          "Le commodore Reyner fait tendre la chaîne du port et placarder un avis dans Limsa Lominsa : défense de porter secours à quiconque fait signe à l'ouest de Port-aux-Ales. Le marché aux poissons ferme, puis les chantiers. Et par temps clair, toute la ville peut vous voir, là-bas, à la limite du jour, saluer poliment jusqu'au coucher du soleil."
+        ],
+        "title": "L'appât des bonnes âmes",
+        "reason": "Le kraken agite votre bras hors de l'eau, et les sauveteurs accourent"
+      },
+      "zh": {
+        "background": [
+          "沙斯塔夏的海盗，已经没有半点海盗的样子了。海蛇之舌的人一次又一次被打上神明的烙印，直到血肉放弃了抵抗，化成了水母似的胶冻。他们从前的船长麦迪逊，如今也是个淹死了还在发号施令的怪物。你追着他跑遍了整座溶洞，直到隧道尽头的黑水边，在雾须王的秘密港口里，他终于无路可退。",
+          "于是他叫来了帮手。他站在岸边，张开双臂，得意地大叫，整个港湾的水面便隆了起来。应声而来的是克拉肯，它露面后做的第一件事，就是把召唤自己的人弹到对面墙上，像弹掉桌布上的一粒面包屑。不管它是来干什么的，总之不是来听命令的。要是让它找到通往外海的路，小麦酒港就再也不会有船进港了。"
+        ],
+        "defeat": [
+          "你一直在数触手，已经数到了第七条。第八条从你以为安全的那个洞里伸出来，绕到你背后，于是你计划好的一切都开始头朝下地进行。克拉肯把你浸进水里，提起来，喷一身墨，再浸下去。它拿你往左边的栈桥上拍一下，又往右边的栈桥上拍一下，倒不是生气，只是想弄清楚哪边更响。",
+          "后来，它发现了你的用处。小麦酒港外的一条渔船望见浪头上有条胳膊在挥，像是有人穿着铠甲，快淹死了，正抱着一块残骸。他们立刻掉转船头，因为他们都是好心人。等近到可以抛绳子了，他们才发觉，那条胳膊挥得太有规律了，而揪着你后领的那个东西，也不是什么残骸。",
+          "对下一条船也管用，对渡船也管用。日子一久，克拉肯越发讲究起来。它给你披上海草，时不时把你的脑袋按进水里，好显得可怜些，它甚至学会了挥两下停一停，比连挥三下来得更快。胶冻似的海盗们从浅滩上捡走你的靴子和扣环，在岸边坐成一排看热闹，浑身颤巍巍的，发出一种从前大概叫作笑声的响动。",
+          "雷纳下令拉起港口的铁链，又在利姆萨·罗敏萨贴出告示：凡在小麦酒港以西看见有人挥手，一律不得施救。鱼市关了门，接着船坞也关了门。每逢晴朗的傍晚，全城都看得见你在天光尽头，彬彬有礼地朝这边招手，一直招到太阳落山。"
+        ],
+        "title": "专钓好心人的饵",
+        "reason": "克拉肯举着你在浪头上挥手，来救你的船一条接一条"
+      }
+    }
+  }
+]

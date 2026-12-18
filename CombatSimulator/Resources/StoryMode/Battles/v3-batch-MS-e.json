@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      110
+    ],
+    "note": "Warrior of Light; Azys Lla; Regula van Hydrus, centurion, medicus; allies Alphinaud, Estinien, Y'shtola",
+    "text": {
+      "en": {
+        "title": "The Specimen",
+        "reason": "Regula had his medicus examine you like a specimen and write it all down",
+        "background": [
+          "You are the Warrior of Light. You and your friends have come to Azys Lla, a continent that an ancient empire hid in the sky, to follow the archbishop. The Garlean Empire's VIth Legion is here too. It wants the ancient secret of how to chain a god. At a gate between two sections, its commander, Regula van Hydrus, steps out with a centurion and a medicus. Alphinaud, Estinien and Y'shtola fight with you. If you lose, the legion will reach the secret first."
+        ],
+        "defeat": [
+          "Regula van Hydrus fights with a gunblade and never wastes a move. The centurion holds Estinien back, and the medicus heals every wound you give them. Regula's shot hits your chest, and his blade knocks you to the metal floor of the ancient gate.",
+          "Regula kneels and looks at you closely. “The Warrior of Light,” he says. “The one who has the Echo, the one the gods cannot bind. I want to know why.” He calls the medicus. “Examine her. Write down everything.” The medicus opens a case of instruments and a notebook.",
+          "The medicus lifts your eyelid and shines a light into your eye. He writes. He presses two fingers on your neck and counts your heartbeat. He writes. He pricks your finger and puts a drop of blood on a glass. He measures how far your hand moves when he pinches it. Regula reads the notes over his shoulder and asks questions. “Nothing unusual,” the medicus says at last. “An ordinary young woman.” Regula looks disappointed. Alphinaud, Estinien and Y'shtola are held back by the centurion's men. Regula closes the notebook and leads his legion through the gate."
+        ]
+      },
+      "ja": {
+        "title": "標本",
+        "reason": "レグラは衛生兵にあなたを標本のように調べさせ、すべてを書きとめさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたと仲間たちは、教皇を追ってアジス・ラーに来た。古代の帝国が空に隠した大陸だ。ガレマール帝国の第VI軍団もここに来ている。神を鎖でつなぐ古代の秘密を狙っているのだ。二つの区画の間の門で、軍団長レグラ・ヴァン・ヒュドルスが、センチュリオンとメディクスを連れて現れる。アルフィノ、エスティニアン、ヤ・シュトラがあなたと共に戦う。負ければ、軍団が先に秘密を手に入れる。"
+        ],
+        "defeat": [
+          "レグラ・ヴァン・ヒュドルスはガンブレードで戦い、むだな動きを一つもしない。百人隊長がエスティニアンを抑え、衛生兵はあなたが与えた傷をすべて治してしまう。レグラの弾があなたの胸に当たり、彼の刃があなたを古代の門の金属の床に打ち倒す。",
+          "レグラがひざをつき、あなたを近くから眺める。「光の戦士。超える力を持ち、神々も縛れぬ者。その理由が知りたい」。彼は衛生兵を呼ぶ。「調べろ。すべて書きとめろ」。衛生兵は器具の箱と帳面を開く。",
+          "衛生兵はあなたのまぶたを持ち上げ、目に光を当てる。そして書く。二本の指であなたの首を押さえ、脈を数える。そして書く。あなたの指先を針で突き、血を一滴ガラスにのせる。手をつねったとき、あなたの手がどれだけ動くかを測る。レグラは衛生兵の肩ごしに記録を読み、質問をする。「異常はありません」と衛生兵がついに言う。「普通の若い女です」。レグラは期待外れの顔をする。アルフィノとエスティニアンとヤ・シュトラは、百人隊長の兵たちに押さえられている。レグラは帳面を閉じ、軍団を率いて門をくぐっていく。"
+        ]
+      },
+      "de": {
+        "title": "Das Versuchsobjekt",
+        "reason": "Regula ließ seinen Medicus dich wie ein Versuchsobjekt untersuchen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du und deine Freunde seid nach Azys Lla gekommen, einem Kontinent, den ein altes Reich im Himmel versteckt hat, um dem Erzbischof zu folgen. Die VI. Legion des Garleischen Kaiserreichs ist auch hier. Sie will das alte Geheimnis, wie man einen Gott in Ketten legt. An einem Tor zwischen zwei Bereichen tritt ihr Befehlshaber Regula van Hydrus hervor, mit einem Centurio und einem Medicus. Alphinaud, Estinien und Y'shtola kämpfen mit dir. Wenn du verlierst, erreicht die Legion das Geheimnis zuerst."
+        ],
+        "defeat": [
+          "Regula van Hydrus kämpft mit einer Revolverklinge und macht keine Bewegung zu viel. Der Centurio hält Estinien auf, und der Medicus heilt jede Wunde, die du schlägst. Regulas Schuss trifft deine Brust, und seine Klinge wirft dich auf den Metallboden des alten Tores.",
+          "Regula kniet sich hin und sieht dich genau an. „Die Kriegerin des Lichts“, sagt er. „Die mit der Gabe, die die Götter nicht binden können. Ich will wissen, warum.“ Er ruft den Medicus. „Untersuche sie. Schreib alles auf.“ Der Medicus öffnet einen Kasten mit Instrumenten und ein Notizbuch.",
+          "Der Medicus hebt dein Augenlid und leuchtet dir ins Auge. Er schreibt. Er drückt zwei Finger an deinen Hals und zählt deinen Herzschlag. Er schreibt. Er sticht dir in den Finger und gibt einen Tropfen Blut auf ein Glas. Er misst, wie weit deine Hand zuckt, wenn er sie kneift. Regula liest über seine Schulter mit und stellt Fragen. „Nichts Besonderes“, sagt der Medicus endlich. „Eine gewöhnliche junge Frau.“ Regula sieht enttäuscht aus. Alphinaud, Estinien und Y'shtola werden von den Männern des Centurio zurückgehalten. Regula klappt das Notizbuch zu und führt seine Legion durch das Tor."
+        ]
+      },
+      "fr": {
+        "title": "Le spécimen",
+        "reason": "Regula vous a fait examiner par son medicus comme un spécimen",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Avec vos amis, vous êtes venue à Azys Lla, un continent qu'un ancien empire a caché dans le ciel, pour suivre l'archevêque. La 6e légion de l'Empire garlemaldais est là aussi. Elle veut l'ancien secret qui permet d'enchaîner un dieu. Devant une porte entre deux secteurs, son chef, Regula van Hydrus, apparaît avec un centurio et un medicus. Alphinaud, Estinien et Y'shtola se battent avec vous. Si vous perdez, la légion atteindra le secret la première."
+        ],
+        "defeat": [
+          "Regula van Hydrus se bat avec une lame-pistolet et ne fait aucun geste inutile. Le centurion retient Estinien, et le medicus soigne chaque blessure que vous leur faites. Le tir de Regula vous touche à la poitrine, et sa lame vous jette sur le sol de métal de l’ancienne porte.",
+          "Regula s’agenouille et vous regarde de près. « La Guerrière de la Lumière, dit-il. Celle qui a l’Écho, celle que les dieux ne peuvent pas lier. Je veux savoir pourquoi. » Il appelle le medicus. « Examine-la. Note tout. » Le medicus ouvre une boîte d’instruments et un carnet.",
+          "Le medicus soulève votre paupière et vous éclaire l’œil. Il écrit. Il pose deux doigts sur votre cou et compte les battements de votre cœur. Il écrit. Il vous pique le doigt et met une goutte de sang sur un verre. Il mesure de combien votre main bouge quand il la pince. Regula lit les notes par-dessus son épaule et pose des questions. « Rien d’anormal, dit enfin le medicus. Une jeune femme ordinaire. » Regula a l’air déçu. Alphinaud, Estinien et Y’shtola sont retenus par les hommes du centurion. Regula ferme le carnet et mène sa légion à travers la porte."
+        ]
+      },
+      "zh": {
+        "title": "标本",
+        "reason": "雷古拉让医护兵像研究标本一样检查你，把一切都记下来",
+        "background": [
+          "你是光之战士。你和伙伴们为了追赶教皇，来到了魔大陆阿济兹拉，那是古代帝国藏在天上的一块大陆。加雷马帝国的第六军团也来了，他们想得到古代用锁链锁住神的秘密。在两个区域之间的一道门前，军团长雷古拉·范·休著斯带着一个百夫长和一个医护兵走了出来。阿尔菲诺、埃斯蒂尼安和雅·修特拉和你一起战斗。你要是输了，军团就会先拿到那个秘密。"
+        ],
+        "defeat": [
+          "雷古拉·范·休著斯用枪刃战斗，没有一个多余的动作。百夫长挡住了埃斯蒂尼安，你造成的每一处伤都被医护兵治好了。雷古拉的子弹打中了你的胸口，他的刀把你打倒在古代大门的金属地板上。",
+          "雷古拉跪下来，凑近看着你。“光之战士，”他说，“拥有超越之力，连神都束缚不了的人。我想知道为什么。”他叫来医护兵。“检查她。全都记下来。”医护兵打开一箱器械和一个本子。",
+          "医护兵翻开你的眼皮，用光照你的眼睛，记了下来。他用两根手指按住你的脖子，数你的心跳，记了下来。他刺破你的手指，把一滴血滴在玻璃片上。他掐你的手，量你的手会动多远。雷古拉从他肩膀后面看着记录，不停地问问题。“没有什么特别的，”医护兵最后说，“就是一个普通的年轻女人。”雷古拉看起来很失望。阿尔菲诺、埃斯蒂尼安和雅·修特拉被百夫长的士兵拦住了。雷古拉合上本子，带着军团穿过了大门。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      150
+    ],
+    "note": "Warrior of Light, hero of Ishgard; the Vault; True Brothers zealots (ostiary, friars, auditor); allies Aymeric, Artoirel, Thancred; girl Maelie",
+    "text": {
+      "en": {
+        "title": "Holy Water",
+        "reason": "The zealots poured holy water over you to wash out the dragon",
+        "background": [
+          "You are the Warrior of Light, the hero of Ishgard. The dragon war is over, but not everyone in Ishgard is glad. A group of zealots has taken over the Vault, the great church of Ishgard, and holds the people who sheltered there as hostages. They call Ser Aymeric a traitor. You go in quietly by a side gate with Aymeric, Lord Artoirel and Thancred. Most of the hostages are freed. But a priest has dragged a girl away, and armed zealots block your way. If you lose, the girl will die."
+        ],
+        "defeat": [
+          "The zealots fight like men who expect to die. The friars' spells hit you from both sides, and the ostiary's mace strikes your helmet. The auditor shouts prayers the whole time. You fall on the cold floor of the Vault, under the great windows.",
+          "The auditor stands over you. “She has lived with dragons,” he says. “She stinks of them. We must wash it out.” The friars bring the big silver basin of holy water from the altar. The auditor fills a jug from it and pours it over your face. The water is ice cold. You cough.",
+          "He fills the jug again and pours it over your chest, then over your hands. He prays at each pour, loudly, asking Halone to drive the dragon out of you. When the jug is too slow, the friars lift the whole basin and empty it over you. They send for more water and do it again. You lie in a cold puddle on the church floor, shaking. The auditor looks at you and says the dragon is still there. Aymeric, Artoirel and Thancred are blocked by the other zealots. The priest drags the girl, Maelie, deeper into the Vault."
+        ]
+      },
+      "ja": {
+        "title": "聖水",
+        "reason": "狂信者たちは、竜を洗い流すと言ってあなたに聖水を何度も浴びせた",
+        "background": [
+          "あなたは光の戦士、イシュガルドの英雄だ。竜との戦争は終わったが、イシュガルドの誰もがそれを喜んでいるわけではない。狂信者の一団が、イシュガルドの大聖堂である教皇庁を占拠し、そこに避難していた人々を人質に取った。彼らはアイメリクを裏切り者と呼んでいる。あなたはアイメリク、アルトアレール、サンクレッドと共に、脇の門から静かに入る。人質のほとんどは助け出した。だが、一人の司祭が女の子を連れ去り、武装した狂信者たちが行く手をふさぐ。負ければ、女の子は殺される。"
+        ],
+        "defeat": [
+          "狂信者たちは死ぬ覚悟の者のように戦う。修道士たちの魔法が両側からあなたを打ち、守衛のメイスが兜に当たる。審問役はずっと祈りの言葉を叫んでいる。あなたは大聖堂の冷たい床に、大きな窓の下に倒れる。",
+          "審問役があなたの前に立つ。「この女は竜と共に暮らした。竜のにおいがする。洗い流さねばならん」。修道士たちが祭壇から聖水の入った大きな銀の盆を運んでくる。審問役はそこから水差しに水をくみ、あなたの顔に注ぐ。水は氷のように冷たい。あなたはせきこむ。",
+          "彼はまた水差しを満たし、あなたの胸に注ぐ。それから両手に注ぐ。注ぐたびに、大きな声で祈り、あなたの中から竜を追い出してくださいとハルオーネに願う。水差しでは遅いとなると、修道士たちが盆ごと持ち上げ、あなたの上に空ける。もっと水を持ってこさせて、また同じことをする。あなたは教会の床の冷たい水たまりの中で、震えながら横たわっている。審問役はあなたを見て、竜はまだいると言う。アイメリクとアルトアレールとサンクレッドは、ほかの狂信者たちに行く手をふさがれている。司祭は少女を大聖堂の奥へ引きずっていく。"
+        ]
+      },
+      "de": {
+        "title": "Weihwasser",
+        "reason": "Die Eiferer gossen Weihwasser über dich, um den Drachen auszuwaschen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin von Ishgard. Der Drachenkrieg ist vorbei, aber nicht alle in Ishgard freuen sich darüber. Eine Gruppe von Eiferern hat die Erzbasilika besetzt, die große Kirche von Ishgard, und hält die Leute, die dort Schutz gesucht haben, als Geiseln. Sie nennen Aymeric einen Verräter. Du gehst mit Aymeric, Artoirel und Thancred leise durch ein Seitentor hinein. Die meisten Geiseln werden befreit. Aber ein Priester hat ein Mädchen weggezerrt, und bewaffnete Eiferer versperren dir den Weg. Wenn du verlierst, stirbt das Mädchen."
+        ],
+        "defeat": [
+          "Die Eiferer kämpfen wie Männer, die mit dem Tod rechnen. Die Zauber der Mönche treffen dich von beiden Seiten, und der Streitkolben des Türhüters trifft deinen Helm. Der Auditor ruft die ganze Zeit Gebete. Du fällst auf den kalten Boden der Kathedrale, unter den großen Fenstern.",
+          "Der Auditor steht über dir. „Sie hat mit Drachen gelebt“, sagt er. „Sie stinkt nach ihnen. Wir müssen es auswaschen.“ Die Mönche bringen das große silberne Becken mit Weihwasser vom Altar. Der Auditor füllt einen Krug daraus und gießt ihn über dein Gesicht. Das Wasser ist eiskalt. Du hustest.",
+          "Er füllt den Krug wieder und gießt ihn über deine Brust, dann über deine Hände. Bei jedem Guss betet er laut und bittet Halone, den Drachen aus dir zu vertreiben. Als ihm der Krug zu langsam ist, heben die Mönche das ganze Becken hoch und leeren es über dir aus. Sie lassen mehr Wasser holen und machen es noch einmal. Du liegst zitternd in einer kalten Pfütze auf dem Kirchenboden. Der Auditor sieht dich an und sagt, der Drache sei immer noch da. Aymeric, Artoirel und Thancred werden von den anderen Eiferern aufgehalten. Der Priester schleift das Mädchen tiefer in die Kathedrale."
+        ]
+      },
+      "fr": {
+        "title": "L’eau bénite",
+        "reason": "Les fanatiques vous ont arrosée d’eau bénite pour chasser le dragon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne d'Ishgard. La guerre contre les dragons est finie, mais tout le monde à Ishgard ne s'en réjouit pas. Un groupe de fanatiques a pris la Voûte, la grande église d'Ishgard, et garde en otages les gens qui s'y étaient réfugiés. Ils traitent Aymeric de traître. Vous entrez en silence par une porte latérale avec Aymeric, Artoirel et Thancred. La plupart des otages sont libérés. Mais un prêtre a emmené une fillette de force, et des fanatiques armés vous barrent la route. Si vous perdez, la fillette mourra."
+        ],
+        "defeat": [
+          "Les fanatiques se battent comme des hommes qui s’attendent à mourir. Les sorts des frères vous frappent des deux côtés, et la masse du portier frappe votre casque. L’auditeur crie des prières tout le temps. Vous tombez sur le sol froid de la cathédrale, sous les grandes fenêtres.",
+          "L’auditeur se tient au-dessus de vous. « Elle a vécu avec les dragons, dit-il. Elle en a l’odeur. Il faut la laver. » Les frères apportent de l’autel le grand bassin d’argent plein d’eau bénite. L’auditeur y remplit une cruche et la verse sur votre visage. L’eau est glacée. Vous toussez.",
+          "Il remplit encore la cruche et la verse sur votre poitrine, puis sur vos mains. À chaque fois, il prie à voix haute et demande à Halone de chasser le dragon hors de vous. Quand la cruche va trop lentement, les frères soulèvent tout le bassin et le vident sur vous. Ils font apporter plus d’eau et recommencent. Vous restez étendue dans une flaque froide sur le sol de l’église, en tremblant. L’auditeur vous regarde et dit que le dragon est toujours là. Aymeric, Artoirel et Thancred sont bloqués par les autres fanatiques. Le prêtre traîne la fillette plus loin dans la cathédrale."
+        ]
+      },
+      "zh": {
+        "title": "泼圣水",
+        "reason": "狂热者说要洗掉你身上的龙，一次又一次往你身上泼圣水",
+        "background": [
+          "你是光之战士，伊修加德的英雄。龙诗战争结束了，可不是每个伊修加德人都高兴。一伙狂热者占领了伊修加德的大教堂教皇厅，把在那里避难的人扣作人质。他们骂艾默里克是叛徒。你和艾默里克、阿图瓦雷尔、桑克瑞德一起从侧门悄悄进去。大部分人质被救了出来。可是一个神父把一个小女孩拖走了，几个持武器的狂热者挡住了你的路。你要是输了，小女孩就会死。"
+        ],
+        "defeat": [
+          "狂热者们像不怕死的人一样战斗。修士们的魔法从两边打中你，守门人的钉锤砸在你的头盔上。审讯官一直在大声祈祷。你倒在大教堂冰冷的地板上，就在高大的窗户下面。",
+          "审讯官站在你面前。“她和龙住在一起过，”他说，“她身上全是龙的臭味。我们必须把它洗掉。”修士们从祭坛上抬来装满圣水的大银盆。审讯官用水壶舀了一壶，浇在你脸上。水冰冷刺骨。你咳嗽起来。",
+          "他又舀满一壶，浇在你胸口，再浇在你手上。每浇一次，他就大声祈祷，求哈罗妮把龙从你身上赶出去。他嫌水壶太慢，修士们就把整个银盆抬起来，全倒在你身上。他们叫人再去打水，又来了一遍。你躺在教堂地板上一摊冰冷的水里，浑身发抖。审讯官看着你，说龙还在。艾默里克、阿图瓦雷尔和桑克瑞德被其他狂热者挡住了。神父把小女孩拖进了大教堂深处。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      155
+    ],
+    "note": "Warrior of Light; Rhalgr's Reach, the Fringes; Zenos yae Galvus; Y'shtola wounded, Resistance broken",
+    "text": {
+      "en": {
+        "title": "“Stand Up”",
+        "reason": "Zenos nudged you with his boot and told you to stand, again and again",
+        "background": [
+          "You are the Warrior of Light, the hero of Ishgard. You came to help the Ala Mhigan Resistance free their country from the Garlean Empire. While you were away, the Empire attacked the Resistance's hidden base, Rhalgr's Reach. The ground is covered with fallen fighters. Y'shtola lies wounded. At the foot of the great statue stands the man who led the attack: Zenos yae Galvus, crown prince of the Empire. He came looking for a worthy opponent. If you lose, the Resistance is broken."
+        ],
+        "defeat": [
+          "Zenos moves faster than anyone you have fought. He blocks every blow without effort. His blade cuts your arm, then your leg. You try one last attack, and he steps aside and strikes the back of your neck with the hilt. You fall at the foot of the great statue.",
+          "Zenos looks down at you. He does not look angry. He looks bored. “That is all?” he says. “They told me you killed gods.” He picks up your weapon, looks at it, and throws it away across the ground. Then he sits down on a fallen stone beside you and rests his sword across his knees. “Stand up,” he says.",
+          "You try. Your arms shake, and you fall back. He nudges your side with the toe of his boot. “Stand up.” You get to one knee and fall again. He nudges you again. “Stand up.” The Resistance fighters who are still alive watch from the rubble. Y'shtola tries to rise and cannot. Each time you fall, Zenos waits a moment, then nudges you and says the same two words. After the tenth time, he stands. “Come and find me when you can stand,” he says. He walks away, and his soldiers burn what is left of Rhalgr's Reach."
+        ]
+      },
+      "ja": {
+        "title": "「立て」",
+        "reason": "ゼノスはブーツの先であなたをつつき、何度も立てと言った",
+        "background": [
+          "あなたは光の戦士、イシュガルドの英雄だ。アラミゴ解放軍がガレマール帝国から国を取り戻すのを手伝いに来た。あなたが留守の間に、帝国は解放軍の隠れた本拠地ラールガーズリーチを攻めた。地面には倒れた戦士たちが横たわっている。ヤ・シュトラも傷ついて倒れている。大きな像の足もとに、攻撃を率いた男が立っている。帝国の皇太子、ゼノス・イェー・ガルヴァスだ。彼は、戦うに値する相手を探しに来たのだ。負ければ、解放軍は崩れる。"
+        ],
+        "defeat": [
+          "ゼノスはこれまでに戦った誰よりも速い。あなたの攻撃をすべて、力も入れずに受け止める。彼の刃があなたの腕を斬り、次に足を斬る。あなたは最後の一撃をくり出すが、彼は横に動き、柄であなたの首の後ろを打つ。あなたは大きな像の足もとに倒れる。",
+          "ゼノスがあなたを見下ろす。怒ってはいない。退屈そうだ。「これだけか？神を殺したと聞いていたが」。彼はあなたの武器を拾い、それを眺めてから、地面の向こうへ投げ捨てる。それからあなたの横の崩れた石に腰を下ろし、剣をひざの上に置く。「立て」と彼は言う。",
+          "あなたは立とうとする。腕が震え、また倒れる。彼はブーツのつま先であなたの脇腹をつつく。「立て」。あなたは片ひざまで起きて、また倒れる。彼はまたつつく。「立て」。生き残った解放軍の兵士たちが、がれきの陰から見ている。ヤ・シュトラは起き上がろうとするが、起き上がれない。あなたが倒れるたびに、ゼノスは少し待ってから、あなたをつついて同じ言葉を言う。十回目のあと、彼は立ち上がる。「立てるようになったら、俺を探しに来い」。彼は去っていき、兵士たちがラールガーズリーチの残りに火を放つ。"
+        ]
+      },
+      "de": {
+        "title": "„Steh auf“",
+        "reason": "Zenos stieß dich mit dem Stiefel an und befahl dir immer wieder aufzustehen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin von Ishgard. Du bist gekommen, um dem Widerstand von Ala Mhigo zu helfen, sein Land vom Garleischen Kaiserreich zu befreien. Während du fort warst, hat das Kaiserreich das geheime Lager des Widerstands angegriffen, Rhalgrs Wacht. Der Boden ist voller gefallener Kämpfer. Y'shtola liegt verwundet da. Am Fuß der großen Statue steht der Mann, der den Angriff geführt hat: Zenos yae Galvus, der Kronprinz des Kaiserreichs. Er ist gekommen, um einen würdigen Gegner zu suchen. Wenn du verlierst, ist der Widerstand gebrochen."
+        ],
+        "defeat": [
+          "Zenos ist schneller als jeder, mit dem du je gekämpft hast. Er pariert jeden Schlag ohne Mühe. Seine Klinge schneidet deinen Arm, dann dein Bein. Du versuchst einen letzten Angriff, und er tritt zur Seite und schlägt dir mit dem Griff in den Nacken. Du fällst am Fuß der großen Statue.",
+          "Zenos sieht auf dich herab. Er sieht nicht wütend aus. Er sieht gelangweilt aus. „Das ist alles?“, sagt er. „Man hat mir gesagt, du hättest Götter getötet.“ Er hebt deine Waffe auf, sieht sie an und wirft sie weit über den Boden. Dann setzt er sich neben dir auf einen umgestürzten Stein und legt sein Schwert über die Knie. „Steh auf“, sagt er.",
+          "Du versuchst es. Deine Arme zittern, und du fällst zurück. Er stößt dich mit der Stiefelspitze in die Seite. „Steh auf.“ Du kommst auf ein Knie und fällst wieder. Er stößt dich wieder an. „Steh auf.“ Die Kämpfer des Widerstands, die noch leben, sehen aus den Trümmern zu. Y'shtola versucht sich aufzurichten und schafft es nicht. Jedes Mal, wenn du fällst, wartet Zenos einen Augenblick, dann stößt er dich an und sagt dieselben zwei Worte. Nach dem zehnten Mal steht er auf. „Such mich, wenn du stehen kannst“, sagt er. Er geht, und seine Soldaten brennen nieder, was vom Versteck übrig ist."
+        ]
+      },
+      "fr": {
+        "title": "« Debout »",
+        "reason": "Zenos vous a poussée de sa botte en vous disant de vous lever",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne d'Ishgard. Vous êtes venue aider la Résistance d'Ala Mhigo à libérer son pays de l'Empire garlemaldais. Pendant votre absence, l'Empire a attaqué la base secrète de la Résistance, le Temple du Poing. Le sol est couvert de combattants tombés. Y'shtola est blessée. Au pied de la grande statue se tient l'homme qui a mené l'attaque : Zenos yae Galvus, le prince héritier de l'Empire. Il est venu chercher un adversaire digne de lui. Si vous perdez, la Résistance sera brisée."
+        ],
+        "defeat": [
+          "Zenos est plus rapide que tous ceux que vous avez combattus. Il pare chaque coup sans effort. Sa lame vous entaille le bras, puis la jambe. Vous tentez une dernière attaque, et il fait un pas de côté et vous frappe la nuque avec la garde. Vous tombez au pied de la grande statue.",
+          "Zenos vous regarde de haut. Il n’a pas l’air en colère. Il a l’air de s’ennuyer. « C’est tout ? dit-il. On m’a dit que tu avais tué des dieux. » Il ramasse votre arme, la regarde et la jette au loin. Puis il s’assoit sur une pierre tombée à côté de vous et pose son épée sur ses genoux. « Debout », dit-il.",
+          "Vous essayez. Vos bras tremblent, et vous retombez. Il vous pousse le flanc du bout de sa botte. « Debout. » Vous arrivez sur un genou et retombez. Il vous pousse encore. « Debout. » Les combattants de la Résistance encore en vie regardent depuis les décombres. Y’shtola essaie de se lever et n’y arrive pas. Chaque fois que vous tombez, Zenos attend un moment, puis vous pousse et dit le même mot. Après la dixième fois, il se lève. « Viens me trouver quand tu sauras te tenir debout », dit-il. Il s’en va, et ses soldats brûlent ce qui reste de la base."
+        ]
+      },
+      "zh": {
+        "title": "“站起来”",
+        "reason": "芝诺斯用靴尖碰你，一遍又一遍叫你站起来",
+        "background": [
+          "你是光之战士，伊修加德的英雄。你来帮助阿拉米格解放军从加雷马帝国手里夺回祖国。你不在的时候，帝国攻打了解放军的秘密据点神拳痕。地上躺满了倒下的战士。雅·修特拉受了伤倒在那里。巨大的神像脚下，站着领兵来袭的人：帝国皇太子芝诺斯·耶·加尔乌斯。他是来找一个配得上和他交手的对手的。你要是输了，解放军就垮了。"
+        ],
+        "defeat": [
+          "芝诺斯比你交过手的任何人都快。他毫不费力地挡住你的每一击。他的刀划破你的胳膊，又划破你的腿。你使出最后一击，他往旁边一让，用剑柄打在你的后颈上。你倒在巨大神像的脚下。",
+          "芝诺斯低头看着你。他看起来并不生气，只是觉得无聊。“就这些？”他说，“他们说你杀过神。”他捡起你的武器看了看，随手扔得远远的。然后他在你身边一块倒下的石头上坐下，把剑横放在膝盖上。“站起来，”他说。",
+          "你试着站起来。你的胳膊发抖，又倒了下去。他用靴尖碰了碰你的腰。“站起来。”你撑起一条腿，又倒了。他又碰你。“站起来。”还活着的解放军战士们在瓦砾后面看着。雅·修特拉想爬起来，却起不来。你每倒下一次，芝诺斯就等一会儿，然后碰碰你，说同样的三个字。第十次以后，他站了起来。“等你站得起来了，再来找我，”他说。他走了，他的士兵把神拳痕剩下的东西都烧掉了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      163
+    ],
+    "note": "Warrior of Light; Doma Castle courtyard area, Yanxia; Zenos yae Galvus; ally Yugiri; Yotsuyu present (not in battle list)",
+    "text": {
+      "en": {
+        "title": "Laid Out with the Dead",
+        "reason": "Zenos laid you in the row of his dead guards as if you were one of them",
+        "background": [
+          "You are the Warrior of Light. Zenos yae Galvus, the crown prince of the Empire, has come to Doma to inspect it. Yugiri, a ninja of Doma, wants to kill him, and you alone agreed to go with her. From a rooftop you watched his ship arrive and the viceroy Yotsuyu come to meet him. Yugiri's first strike failed. Now his guards lie in the courtyard, and Zenos stands among them without a scratch, ready to fight you both. If you lose, Doma will pay for the attack."
+        ],
+        "defeat": [
+          "You and Yugiri attack Zenos from two sides. He turns between you as if he can see both at once. Yugiri is thrown against the wall. His blade strikes your shoulder, and the flat of it hits your head. You fall among the bodies of his guards.",
+          "Zenos wipes his blade. His dead guards lie across the courtyard. He calls the servants of the castle. “Lay them out properly,” he says. The servants carry the bodies and lay them side by side in a row on the stones, with their arms at their sides. Zenos looks at you. “Her too,” he says. “She fought for them. She can lie with them.”",
+          "The servants carry you to the end of the row. They lay you on your back next to the last dead guard and put your arms at your sides like his. When you move your hand, Zenos tells them to put it back. Yotsuyu, the viceroy, comes down to see. She walks along the row, looking at each face, and stops at yours. “This one is still breathing,” she says. “For now,” Zenos answers. He tells the servants to cover the row with sheets. They cover you with the dead. Then his soldiers drag Yugiri away to Yotsuyu."
+        ]
+      },
+      "ja": {
+        "title": "死者と並べられて",
+        "reason": "ゼノスはあなたを、死んだ護衛たちの列に仲間のように並べた",
+        "background": [
+          "あなたは光の戦士だ。帝国の皇太子ゼノス・イェー・ガルヴァスが、領地の視察にドマへ来た。ドマの忍びユウギリは彼を殺すつもりで、あなただけが彼女と一緒に行くと言った。屋根の上から、あなたたちは彼の船が着き、総督ヨツユが迎えに出るのを見ていた。ユウギリの最初の一撃は失敗した。今、彼の護衛たちは中庭に倒れ、ゼノスはその中に傷一つなく立ち、二人と戦おうとしている。負ければ、ドマの人々がこの襲撃の報いを受ける。"
+        ],
+        "defeat": [
+          "あなたとユウギリは両側からゼノスに斬りかかる。彼は二人を同時に見ているかのように、あなたたちの間で身をひるがえす。ユウギリは壁に投げつけられる。彼の刃があなたの肩を打ち、刃の腹があなたの頭を打つ。あなたは彼の護衛たちのなきがらの間に倒れる。",
+          "ゼノスは刃をぬぐう。死んだ護衛たちが中庭のあちこちに倒れている。彼は城の使用人たちを呼ぶ。「きちんと並べておけ」。使用人たちはなきがらを運び、石の上に一列に、腕をわきにそろえて並べる。ゼノスがあなたを見る。「その女もだ。こいつらのために戦ったのだ。一緒に寝かせてやれ」。",
+          "使用人たちはあなたを列の端まで運ぶ。最後の死んだ護衛の隣にあなたをあおむけに寝かせ、その護衛と同じように腕をわきにそろえる。あなたが手を動かすと、ゼノスは元に戻せと命じる。総督のヨツユが見に降りてくる。彼女は列にそって歩き、一人ひとりの顔を見て、あなたの顔のところで止まる。「これはまだ息をしているわ」。「今のところはな」とゼノスが答える。彼は使用人たちに、列に布をかぶせろと命じる。あなたも死者たちと一緒に布でおおわれる。それから兵士たちがユウギリをヨツユのもとへ引きずっていく。"
+        ]
+      },
+      "de": {
+        "title": "Zu den Toten gelegt",
+        "reason": "Zenos ließ dich in die Reihe seiner toten Wachen legen wie eine von ihnen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Zenos yae Galvus, der Kronprinz des Kaiserreichs, ist nach Doma gekommen, um die Provinz zu besichtigen. Yugiri, eine Ninja aus Doma, will ihn töten, und nur du hast zugestimmt, mit ihr zu gehen. Von einem Dach aus habt ihr gesehen, wie sein Schiff ankam und die Statthalterin Yotsuyu ihn empfing. Yugiris erster Angriff ist gescheitert. Jetzt liegen seine Wachen im Hof, und Zenos steht ohne einen Kratzer zwischen ihnen, bereit, gegen euch beide zu kämpfen. Wenn du verlierst, muss Doma für den Angriff bezahlen."
+        ],
+        "defeat": [
+          "Du und Yugiri greifen Zenos von zwei Seiten an. Er dreht sich zwischen euch, als könnte er beide zugleich sehen. Yugiri wird gegen die Wand geschleudert. Seine Klinge trifft deine Schulter, und die flache Seite trifft deinen Kopf. Du fällst zwischen die Leichen seiner Wachen.",
+          "Zenos wischt seine Klinge ab. Seine toten Wachen liegen überall im Hof. Er ruft die Diener der Burg. „Legt sie ordentlich hin“, sagt er. Die Diener tragen die Toten und legen sie nebeneinander in einer Reihe auf die Steine, die Arme an der Seite. Zenos sieht dich an. „Sie auch“, sagt er. „Sie hat für sie gekämpft. Sie kann bei ihnen liegen.“",
+          "Die Diener tragen dich ans Ende der Reihe. Sie legen dich auf den Rücken neben den letzten toten Wächter und legen deine Arme an die Seite wie bei ihm. Wenn du deine Hand bewegst, lässt Zenos sie zurücklegen. Yotsuyu, die Statthalterin, kommt herunter, um zu sehen. Sie geht die Reihe entlang, sieht jedes Gesicht an und bleibt bei deinem stehen. „Diese atmet noch“, sagt sie. „Noch“, antwortet Zenos. Er befiehlt den Dienern, die Reihe mit Tüchern zuzudecken. Sie decken dich mit den Toten zu. Dann schleifen seine Soldaten Yugiri zu Yotsuyu."
+        ]
+      },
+      "fr": {
+        "title": "Couchée avec les morts",
+        "reason": "Zenos vous a fait coucher parmi ses gardes morts comme l’un d’eux",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Zenos yae Galvus, le prince héritier de l'Empire, est venu à Doma pour inspecter la province. Yugiri, une ninja de Doma, veut le tuer, et vous seule avez accepté de l'accompagner. Depuis un toit, vous avez vu son navire arriver et la vice-reine Yotsuyu venir l'accueillir. La première attaque de Yugiri a échoué. Maintenant, ses gardes sont étendus dans la cour, et Zenos se tient au milieu d'eux sans une égratignure, prêt à vous affronter toutes les deux. Si vous perdez, Doma paiera pour l'attaque."
+        ],
+        "defeat": [
+          "Yugiri et vous attaquez Zenos des deux côtés. Il tourne entre vous comme s’il pouvait vous voir toutes les deux à la fois. Yugiri est projetée contre le mur. Sa lame vous frappe à l’épaule, et le plat de la lame vous frappe à la tête. Vous tombez parmi les corps de ses gardes.",
+          "Zenos essuie sa lame. Ses gardes morts sont étendus dans toute la cour. Il appelle les serviteurs du château. « Alignez-les correctement », dit-il. Les serviteurs portent les corps et les couchent côte à côte en une rangée sur les pierres, les bras le long du corps. Zenos vous regarde. « Elle aussi, dit-il. Elle s’est battue pour eux. Elle peut se coucher avec eux. »",
+          "Les serviteurs vous portent au bout de la rangée. Ils vous couchent sur le dos à côté du dernier garde mort et mettent vos bras le long du corps, comme les siens. Quand vous bougez la main, Zenos leur dit de la remettre en place. Yotsuyu, la vice-reine, descend voir. Elle longe la rangée, regarde chaque visage et s’arrête devant le vôtre. « Celle-ci respire encore », dit-elle. « Pour l’instant », répond Zenos. Il dit aux serviteurs de couvrir la rangée de draps. Ils vous couvrent avec les morts. Puis ses soldats traînent Yugiri jusqu’à Yotsuyu."
+        ]
+      },
+      "zh": {
+        "title": "和死人排在一起",
+        "reason": "芝诺斯让人把你和他死去的护卫排成一排，就像你也是其中一个",
+        "background": [
+          "你是光之战士。帝国皇太子芝诺斯·耶·加尔乌斯来多玛视察领地。多玛的忍者夕雾想杀死他，只有你答应和她一起去。你们在屋顶上看着他的船靠岸，总督夜露出来迎接他。夕雾的第一击失败了。现在他的护卫倒在院子里，芝诺斯站在他们中间，身上一点伤都没有，准备和你们两个交手。你要是输了，多玛的百姓就要为这次刺杀付出代价。"
+        ],
+        "defeat": [
+          "你和夕雾从两边进攻芝诺斯。他在你们中间转身，好像能同时看见你们两个。夕雾被甩到了墙上。他的刀砍中你的肩膀，刀背打在你的头上。你倒在他的护卫的尸体中间。",
+          "芝诺斯擦了擦刀。他死去的护卫倒满了院子。他叫来城里的仆人。“把他们好好摆整齐，”他说。仆人们把尸体抬起来，一个挨一个排在石板上，两只胳膊贴在身体两边。芝诺斯看了看你。“她也一样，”他说，“她为他们打过仗，就让她和他们躺在一起。”",
+          "仆人们把你抬到队伍的最后。他们让你仰面躺在最后一个死去的护卫旁边，像他那样把你的胳膊放在身体两边。你的手一动，芝诺斯就叫他们放回去。总督夜露走下来看。她沿着这一排慢慢走，看着每一张脸，在你面前停下。“这个还在喘气，”她说。“暂时还在，”芝诺斯回答。他叫仆人们用白布把这一排盖起来。他们把你和死人一起盖住了。然后他的士兵把夕雾拖到了夜露那里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      160
+    ],
+    "note": "Liberator of Doma; bridge below Castellum Velodyna, the Fringes; Skulls blade and spear, Fordola present; ally Conrad",
+    "text": {
+      "en": {
+        "title": "The Skull Helmet",
+        "reason": "Fordola put a Skulls helmet on your head and called you one of them",
+        "background": [
+          "You are the Warrior of Light, who helped free Doma. The war for Ala Mhigo has started again at a fortress in the Fringes. You and the Resistance must take a bridge. It should be held by only a few soldiers. Instead it is held by the Skulls, Ala Mhigans who serve the Empire, led by Fordola, who hates you. Conrad of the Resistance fights beside you. A Skull with a blade and a Skull with a spear attack you. If you lose, the attack on the fortress fails."
+        ],
+        "defeat": [
+          "The Skull with the blade and the Skull with the spear fight as a pair. Conrad is pushed off the bridge path. The spear catches your leg, and the blade comes down on your shield until your arm gives way. You fall on the stones of the bridge.",
+          "Fordola walks up the bridge. She hates you, and she smiles. “The great liberator,” she says. “Everyone loves you. Let us see how they love you now.” She takes the helmet off a dead Skull, a helmet painted with a white skull. She pushes it down over your head. It is too big. You see through the eye holes.",
+          "“There,” Fordola says. “Now you are one of us. A traitor to Ala Mhigo, like me.” She calls her Skulls to look. They laugh and salute you as a comrade. She ties the Skulls' black scarf around your arm. When the Resistance fighters come up the bridge, she points at you. “Look,” she shouts. “Your hero has joined the Skulls.” The fighters stop and stare. Conrad shouts that it is not true, but they have stopped. The Skulls hold the bridge, and the attack on the fortress fails."
+        ]
+      },
+      "ja": {
+        "title": "髑髏の兜",
+        "reason": "フォルドラはあなたに髑髏連隊の兜をかぶせ、仲間だと言った",
+        "background": [
+          "あなたは光の戦士。ドマの解放を手伝った。アラミゴをめぐる戦いが、ギラバニア辺境地帯の砦で再び始まった。あなたと解放軍は、橋を奪わなければならない。そこを守るのは少しの兵士だけのはずだった。ところが橋を守っているのは、帝国に仕えるアラミゴ人の部隊、髑髏連隊だった。率いるのは、あなたを憎むフォルドラだ。解放軍のコンラッドがあなたと共に戦う。髑髏連隊の剣撃士と槍撃士が襲いかかってくる。負ければ、砦への攻撃は失敗する。"
+        ],
+        "defeat": [
+          "剣の髑髏兵と槍の髑髏兵が二人一組で戦う。コンラッドは橋の通路から押し出される。槍があなたの足をとらえ、剣があなたの盾に何度も打ち下ろされ、とうとう腕が持たなくなる。あなたは橋の石の上に倒れる。",
+          "フォルドラが橋を歩いてくる。彼女はあなたを憎んでいて、笑っている。「偉大な解放者さま。みんなに愛されているそうね。今のあなたをどれだけ愛するか見てみましょう」。彼女は死んだ髑髏兵から兜を取る。白い髑髏が描かれた兜だ。彼女はそれをあなたの頭にかぶせる。大きすぎる。あなたは目の穴から外を見る。",
+          "「これでいい」とフォルドラは言う。「これであなたも私たちの仲間。私と同じ、アラミゴの裏切り者よ」。彼女は髑髏兵たちを呼んで見せる。彼らは笑い、仲間として敬礼する。彼女は髑髏連隊の黒い布をあなたの腕に巻く。解放軍の兵士たちが橋を上がってくると、彼女はあなたを指さす。「見なさい。あなたたちの英雄は髑髏連隊に入ったわ」と彼女は叫ぶ。兵士たちは立ち止まり、見つめる。コンラッドがそうではないと叫ぶが、兵士たちの足は止まってしまっている。髑髏連隊は橋を守りきり、要塞への攻撃は失敗する。"
+        ]
+      },
+      "de": {
+        "title": "Der Totenkopfhelm",
+        "reason": "Fordola setzte dir einen Totenkopfhelm auf und nannte dich Verräterin",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die geholfen hat, Doma zu befreien. Der Krieg um Ala Mhigo hat bei einer Festung im Abanischen Grenzland wieder begonnen. Du und der Widerstand müsst eine Brücke einnehmen. Sie sollte nur von wenigen Soldaten gehalten werden. Stattdessen halten sie die Wolfsschädel, Ala Mhigoer, die dem Kaiserreich dienen, angeführt von Fordola, die dich hasst. Conrad vom Widerstand kämpft neben dir. Ein Wolfsschädel mit Schwert und einer mit Speer greifen dich an. Wenn du verlierst, scheitert der Angriff auf die Festung."
+        ],
+        "defeat": [
+          "Der Totenkopf mit der Klinge und der mit dem Speer kämpfen als Paar. Conrad wird vom Brückenweg gedrängt. Der Speer erwischt dein Bein, und die Klinge schlägt so lange auf deinen Schild, bis dein Arm nachgibt. Du fällst auf die Steine der Brücke.",
+          "Fordola kommt die Brücke herauf. Sie hasst dich, und sie lächelt. „Die große Befreierin“, sagt sie. „Alle lieben dich. Mal sehen, wie sehr sie dich jetzt lieben.“ Sie nimmt einem toten Totenkopf den Helm ab, einen Helm mit einem weißen Totenkopf darauf. Sie stülpt ihn dir über den Kopf. Er ist zu groß. Du siehst durch die Augenlöcher.",
+          "„So“, sagt Fordola. „Jetzt bist du eine von uns. Eine Verräterin an Ala Mhigo, wie ich.“ Sie ruft ihre Totenköpfe herbei. Sie lachen und salutieren vor dir wie vor einer Kameradin. Sie bindet dir das schwarze Tuch der Totenköpfe um den Arm. Als die Kämpfer des Widerstands die Brücke heraufkommen, zeigt sie auf dich. „Seht her“, ruft sie. „Eure Heldin ist zu den Totenköpfen übergelaufen.“ Die Kämpfer bleiben stehen und starren. Conrad ruft, dass es nicht stimmt, aber sie sind stehen geblieben. Die Totenköpfe halten die Brücke, und der Angriff auf die Festung scheitert."
+        ]
+      },
+      "fr": {
+        "title": "Le casque à tête de mort",
+        "reason": "Fordola vous a mis un casque des Crânes et vous a appelée l’une des leurs",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui a aidé à libérer Doma. La guerre pour Ala Mhigo a repris devant une forteresse des Marges. Avec la Résistance, vous devez prendre un pont. Il ne devait être tenu que par quelques soldats. Mais il est tenu par les Crânes, des Ala Mhigans au service de l'Empire, menés par Fordola, qui vous déteste. Conrad, de la Résistance, se bat à vos côtés. Un Crâne armé d'une épée et un autre armé d'une lance vous attaquent. Si vous perdez, l'attaque de la forteresse échouera."
+        ],
+        "defeat": [
+          "Le Crâne à l’épée et le Crâne à la lance se battent ensemble. Conrad est repoussé hors du chemin du pont. La lance vous atteint à la jambe, et l’épée frappe votre bouclier jusqu’à ce que votre bras cède. Vous tombez sur les pierres du pont.",
+          "Fordola monte sur le pont. Elle vous hait, et elle sourit. « La grande libératrice, dit-elle. Tout le monde t’aime. Voyons comme ils vont t’aimer maintenant. » Elle prend le casque d’un Crâne mort, un casque peint d’une tête de mort blanche. Elle vous l’enfonce sur la tête. Il est trop grand. Vous voyez par les trous des yeux.",
+          "« Voilà, dit Fordola. Maintenant, tu es des nôtres. Une traîtresse à Ala Mhigo, comme moi. » Elle appelle ses Crânes pour qu’ils regardent. Ils rient et vous saluent comme une camarade. Elle vous noue autour du bras l’écharpe noire des Crânes. Quand les combattants de la Résistance montent sur le pont, elle vous montre du doigt. « Regardez, crie-t-elle. Votre héroïne a rejoint les Crânes. » Les combattants s’arrêtent et regardent. Conrad crie que ce n’est pas vrai, mais ils se sont arrêtés. Les Crânes tiennent le pont, et l’attaque de la forteresse échoue."
+        ]
+      },
+      "zh": {
+        "title": "骷髅头盔",
+        "reason": "芙朵拉把骷髅连队的头盔扣在你头上，说你是她们的人",
+        "background": [
+          "你是光之战士，帮助多玛获得了解放。争夺阿拉米格的战争在基拉巴尼亚边区的一座要塞前重新打响。你和解放军要夺下一座桥。本来那里应该只有少数士兵把守，可守桥的却是骷髅连队，一支替帝国卖命的阿拉米格人部队，带头的是恨你的芙朵拉。解放军的康拉德在你身边战斗。一个骷髅连队的剑击士和一个枪击士向你扑来。你要是输了，攻打要塞就会失败。"
+        ],
+        "defeat": [
+          "骷髅连队的剑击士和枪击士配合作战。康拉德被挤出了桥上的路。长枪刺中你的腿，剑一下一下砸在你的盾上，直到你的胳膊撑不住。你倒在桥的石板上。",
+          "芙朵拉走上桥来。她恨你，她在笑。“伟大的解放者，”她说，“人人都爱你。看看他们现在还爱不爱你。”她从一个死去的骷髅连队士兵头上摘下头盔，上面画着一个白色的骷髅。她把头盔扣在你头上。头盔太大了。你只能从眼洞里往外看。",
+          "“好了，”芙朵拉说，“现在你是我们的人了。和我一样，是阿拉米格的叛徒。”她叫骷髅连队的士兵们来看。他们哈哈大笑，像对战友一样向你敬礼。她把骷髅连队的黑布条系在你的胳膊上。解放军战士们冲上桥来的时候，她指着你。“看哪，”她大喊，“你们的英雄加入骷髅连队了。”战士们停下来，盯着你看。康拉德大喊说这不是真的，可是他们已经停下了。骷髅连队守住了桥，攻打要塞失败了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      167
+    ],
+    "note": "Liberator of Doma; the Lochs before Ala Mhigo; Hakuro Whitefang of the Lupin; ally Alphinaud",
+    "text": {
+      "en": {
+        "title": "Sniffed for Lies",
+        "reason": "The Lupin warriors sniffed you one by one to smell whether you had lied",
+        "background": [
+          "You are the Warrior of Light, who helped free Doma. The siege of the city of Ala Mhigo is about to begin. Then imperial troops come from the north. They are Lupin, wolfmen from Doma, forced to fight for the Empire because their families are held as hostages. Alphinaud tells them Doma is free now. Their leader, Hakuro Whitefang, does not believe it. He says: if your words are true, prove it with your blades. If you lose, the Lupin will join the battle against you."
+        ],
+        "defeat": [
+          "Hakuro Whitefang fights with a long blade and the speed of a wolf. His warriors circle you. You hold them off for a long time, but Hakuro's blade gets under your guard and strikes your side. A warrior knocks your legs from under you. You fall in the mud of the Lochs.",
+          "Hakuro stands over you. “You say Doma is free,” he says. “Words are cheap. A Lupin's nose does not lie.” He kneels and sniffs your face, your hair, your hands. Then he stands up and calls his warriors. “Each of you, smell her. Tell me if you smell Doma on her, or lies.”",
+          "The warriors come one by one. Each one kneels, pushes his nose against your neck or your hair, and sniffs loudly. One sniffs your boots for the soil of Doma. One sniffs your hands for blood. Each one stands up and says what he smells: “Sweat.” “Fear.” “The Empire's mud.” When you turn your head away, a warrior holds it still. Alphinaud says again that Doma is free. Hakuro does not listen. When the last warrior has sniffed, Hakuro says, “No Doma on her.” The Lupin turn and march to the battle against you."
+        ]
+      },
+      "ja": {
+        "title": "においをかがれて",
+        "reason": "ルプス族の戦士たちは、うそのにおいがするか一人ずつあなたをかいだ",
+        "background": [
+          "あなたは光の戦士。ドマの解放を手伝った。アラミゴの都の包囲戦が始まろうとしている。そこへ北から帝国の部隊がやって来る。ドマの狼人、ルプス族だ。家族を人質に取られ、帝国のために戦わされている。アルフィノが彼らに、ドマはもう自由になったと伝える。だが彼らの頭、白牙のハクロウは信じない。その言葉が本当なら、刃で証明してみせろと言う。負ければ、ルプス族は敵として戦いに加わる。"
+        ],
+        "defeat": [
+          "白牙のハクロウは長い刀を使い、狼の速さで戦う。戦士たちがあなたの周りを回る。あなたは長い間持ちこたえるが、ハクロウの刀があなたの守りの下をくぐって脇腹を打つ。戦士の一人があなたの足を払う。あなたはロッホ・セルの泥の上に倒れる。",
+          "ハクロウがあなたの前に立つ。「ドマは自由になったと言うのだな。言葉など安い。だがルプスの鼻はうそをつかん」。彼はひざをつき、あなたの顔を、髪を、手をかぐ。それから立ち上がり、戦士たちを呼ぶ。「一人ずつ、この女をかげ。ドマのにおいがするか、うそのにおいがするか、言え」。",
+          "戦士たちが一人ずつやって来る。それぞれひざをつき、あなたの首や髪に鼻を押しつけ、音を立ててかぐ。一人はドマの土のにおいを探してあなたのブーツをかぐ。一人は血のにおいを探して手をかぐ。それぞれ立ち上がり、何のにおいがしたかを言う。「汗」「恐れ」「帝国の泥」。あなたが顔をそむけると、戦士が頭を押さえる。アルフィノがもう一度、ドマは自由だと言う。ハクロウは聞かない。最後の戦士がかぎ終わると、ハクロウは言う。「ドマのにおいはしない」。ルプス族は向きを変え、あなたたちと戦うために進軍していく。"
+        ]
+      },
+      "de": {
+        "title": "Nach Lügen beschnüffelt",
+        "reason": "Die Lupin beschnüffelten dich einer nach dem anderen nach Lügen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die geholfen hat, Doma zu befreien. Die Belagerung der Stadt Ala Mhigo soll gleich beginnen. Da kommen kaiserliche Truppen von Norden. Es sind Lupin, Wolfsmenschen aus Doma, die für das Kaiserreich kämpfen müssen, weil ihre Familien als Geiseln festgehalten werden. Alphinaud sagt ihnen, dass Doma jetzt frei ist. Ihr Anführer Hakuro glaubt es nicht. Er sagt: Wenn eure Worte wahr sind, beweist es mit euren Klingen. Wenn du verlierst, kämpfen die Lupin in der Schlacht gegen euch."
+        ],
+        "defeat": [
+          "Hakuro Whitefang kämpft mit einer langen Klinge und der Schnelligkeit eines Wolfes. Seine Krieger kreisen um dich. Lange hältst du sie ab, aber Hakuros Klinge kommt unter deine Deckung und trifft deine Seite. Ein Krieger tritt dir die Beine weg. Du fällst in den Schlamm der Seenplatte.",
+          "Hakuro steht über dir. „Du sagst, Doma ist frei“, sagt er. „Worte sind billig. Die Nase eines Lupin lügt nicht.“ Er kniet sich hin und schnüffelt an deinem Gesicht, deinem Haar, deinen Händen. Dann steht er auf und ruft seine Krieger. „Jeder von euch riecht an ihr. Sagt mir, ob ihr Doma an ihr riecht oder Lügen.“",
+          "Die Krieger kommen einer nach dem anderen. Jeder kniet sich hin, drückt die Nase an deinen Hals oder dein Haar und schnüffelt laut. Einer schnüffelt an deinen Stiefeln nach der Erde von Doma. Einer schnüffelt an deinen Händen nach Blut. Jeder steht auf und sagt, was er riecht: „Schweiß.“ „Angst.“ „Den Schlamm des Kaiserreichs.“ Wenn du den Kopf wegdrehst, hält ihn ein Krieger fest. Alphinaud sagt noch einmal, dass Doma frei ist. Hakuro hört nicht zu. Als der letzte Krieger geschnüffelt hat, sagt Hakuro: „Kein Doma an ihr.“ Die Lupin drehen sich um und marschieren in die Schlacht gegen euch."
+        ]
+      },
+      "fr": {
+        "title": "Reniflée",
+        "reason": "Les guerriers lupins vous ont reniflée un par un pour sentir le mensonge",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui a aidé à libérer Doma. Le siège de la ville d'Ala Mhigo va commencer. Des troupes impériales arrivent alors du nord. Ce sont des Lupins, des hommes-loups de Doma, forcés de se battre pour l'Empire parce que leurs familles sont retenues en otages. Alphinaud leur dit que Doma est libre maintenant. Leur chef, Hakuro le Croc blanc, ne le croit pas. Il dit : si vos paroles sont vraies, prouvez-le avec vos lames. Si vous perdez, les Lupins se battront contre vous."
+        ],
+        "defeat": [
+          "Hakuro Whitefang se bat avec une longue lame et la vitesse d’un loup. Ses guerriers tournent autour de vous. Vous les tenez longtemps à distance, mais la lame de Hakuro passe sous votre garde et vous frappe au flanc. Un guerrier vous fauche les jambes. Vous tombez dans la boue des Lacs.",
+          "Hakuro se tient au-dessus de vous. « Tu dis que Doma est libre, dit-il. Les mots ne coûtent rien. Le nez d’un Lupin ne ment pas. » Il s’agenouille et renifle votre visage, vos cheveux, vos mains. Puis il se relève et appelle ses guerriers. « Chacun de vous, sentez-la. Dites-moi si elle sent Doma, ou le mensonge. »",
+          "Les guerriers viennent un par un. Chacun s’agenouille, colle son nez contre votre cou ou vos cheveux et renifle bruyamment. L’un renifle vos bottes pour y trouver la terre de Doma. L’un renifle vos mains pour y trouver du sang. Chacun se relève et dit ce qu’il sent : « La sueur. » « La peur. » « La boue de l’Empire. » Quand vous détournez la tête, un guerrier la tient immobile. Alphinaud répète que Doma est libre. Hakuro n’écoute pas. Quand le dernier guerrier a reniflé, Hakuro dit : « Elle ne sent pas Doma. » Les Lupins font demi-tour et marchent au combat contre vous."
+        ]
+      },
+      "zh": {
+        "title": "一个一个地闻",
+        "reason": "狼人战士们一个接一个闻你，看你身上有没有谎言的味道",
+        "background": [
+          "你是光之战士，帮助多玛获得了解放。阿拉米格城的攻城战就要开始了。这时北边来了一支帝国部队。他们是来自多玛的狼人族，家人被扣作人质，被逼着替帝国打仗。阿尔菲诺告诉他们，多玛已经自由了。他们的首领白牙白狼不相信。他说：你们的话要是真的，就用刀剑来证明。你要是输了，狼人们就会加入战斗，与你们为敌。"
+        ],
+        "defeat": [
+          "白牙白狼用一把长刀，像狼一样快。他的战士们围着你转。你挡了他们很久，可是白牙的刀从你的防守下面钻进来，砍中了你的腰。一个战士扫倒了你的腿。你倒在湖区的泥地里。",
+          "白牙站在你面前。“你们说多玛自由了，”他说，“话谁都会说。狼人的鼻子不会骗人。”他跪下来，闻了闻你的脸、你的头发、你的手。然后他站起来，叫来他的战士们。“每个人都闻一闻她。告诉我，她身上是多玛的味道，还是谎言的味道。”",
+          "战士们一个接一个走过来。每个人都跪下，把鼻子贴在你的脖子或头发上，用力地闻。有一个闻你的靴子，找多玛泥土的味道。有一个闻你的手，找血的味道。每个人站起来，都说出自己闻到了什么：“汗。”“害怕。”“帝国的泥。”你把头扭开，就有战士把它按住。阿尔菲诺又说了一遍多玛已经自由了。白牙不听。最后一个战士闻完了，白牙说：“她身上没有多玛的味道。”狼人们转过身，去和你们打仗了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      181
+    ],
+    "note": "Liberator of Doma and Ala Mhigo; Sakazuki, the Ruby Sea; imperial centurion squad; allies Tansui, Alphinaud, Yugiri; Gosetsu and Yotsuyu on the hill",
+    "text": {
+      "en": {
+        "title": "The Stepping Stone",
+        "reason": "The soldiers laid you in the stream and used you as a stepping stone",
+        "background": [
+          "You are the Warrior of Light, who helped free Doma and Ala Mhigo. Gosetsu, an old samurai of Doma, is bringing Yotsuyu, the former viceroy, home to be judged. She has lost her memory. The Empire has sent soldiers to take her back. They have found the island in the Ruby Sea where Gosetsu is hiding, and he is badly wounded. You arrive by boat with Alphinaud, Yugiri and Tansui, a pirate. A centurion and his soldiers block the path up the hill. If you lose, Yotsuyu will be taken and Gosetsu will die."
+        ],
+        "defeat": [
+          "The centurion's soldiers hold the narrow path up the hill. Tansui's men are pushed back to the boats. You fight on alone at the front. A soldier's shield hits your face, and the centurion's blade cuts your leg. You fall into the stream that runs across the path.",
+          "The centurion looks at the stream. The water is cold and the bottom is muddy. “I do not want wet boots,” he says. Two soldiers pull you into the middle of the stream and lay you face down across it, with your head on one bank and your feet on the other. The water runs over your back.",
+          "The centurion steps on your back and walks across. “Good,” he says. One by one, his soldiers follow, each one stepping on you in the same place. One stops in the middle to look at the hill. One slips and grabs your hair to keep his balance. When they come back with Yotsuyu, they cross again the same way. Gosetsu, the old samurai, shouts from the hill but cannot get up. Alphinaud and Yugiri are held back at the boats. The soldiers carry Yotsuyu over you and down to their ship."
+        ]
+      },
+      "ja": {
+        "title": "踏み石",
+        "reason": "帝国兵たちはあなたを小川に横たえ、踏み石にして渡った",
+        "background": [
+          "あなたは光の戦士。ドマとアラミゴの解放を手伝った。ドマの老いた侍ゴウセツは、元総督ヨツユを裁きのために連れ帰ろうとしている。彼女は記憶を失っている。帝国は彼女を連れ戻すために兵を送った。兵士たちは、ゴウセツが隠れている紅玉海の島を見つけた。ゴウセツはひどい傷を負っている。あなたはアルフィノ、ユウギリ、海賊のタンスイと共に舟で着く。センチュリオンと兵士たちが丘への道をふさいでいる。負ければ、ヨツユは連れ去られ、ゴウセツは死ぬ。"
+        ],
+        "defeat": [
+          "百人隊長の兵士たちが、丘へ上がるせまい道を押さえている。タンスイの手下たちは舟まで押し戻される。あなたは先頭で一人戦いつづける。兵士の盾があなたの顔を打ち、百人隊長の刃があなたの足を斬る。あなたは道を横切る小川に倒れこむ。",
+          "百人隊長は小川を見る。水は冷たく、底はぬかるんでいる。「ブーツをぬらしたくない」と彼は言う。二人の兵士があなたを小川の真ん中まで引きずり、川をまたぐようにうつぶせに寝かせる。頭は片方の岸に、足はもう片方の岸にある。水があなたの背中の上を流れる。",
+          "百人隊長があなたの背中を踏んで渡る。「よし」と彼は言う。兵士たちが一人ずつ後に続き、みな同じ場所であなたを踏む。一人は真ん中で立ち止まり、丘を見上げる。一人は足をすべらせ、あなたの髪をつかんで体を支える。ヨツユを連れて戻ってくるときも、彼らは同じようにして渡る。老武士のゴウセツが丘の上から叫ぶが、起き上がれない。アルフィノとユウギリは舟のところで押さえられている。兵士たちはヨツユを抱えてあなたの上を渡り、自分たちの船へ下りていく。"
+        ]
+      },
+      "de": {
+        "title": "Der Trittstein",
+        "reason": "Die Soldaten legten dich in den Bach und benutzten dich als Trittstein",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die geholfen hat, Doma und Ala Mhigo zu befreien. Gosetsu, ein alter Samurai aus Doma, bringt Yotsuyu, die frühere Statthalterin, nach Hause, damit über sie gerichtet wird. Sie hat ihr Gedächtnis verloren. Das Kaiserreich hat Soldaten geschickt, um sie zurückzuholen. Sie haben die Insel in der Rubinsee gefunden, auf der Gosetsu sich versteckt, und er ist schwer verwundet. Du kommst mit Alphinaud, Yugiri und dem Piraten Tansui im Boot an. Ein Centurio und seine Soldaten versperren den Weg auf den Hügel. Wenn du verlierst, wird Yotsuyu mitgenommen und Gosetsu stirbt."
+        ],
+        "defeat": [
+          "Die Soldaten des Centurio halten den schmalen Weg den Hügel hinauf. Tansuis Männer werden zu den Booten zurückgedrängt. Du kämpfst allein vorn weiter. Der Schild eines Soldaten trifft dein Gesicht, und die Klinge des Centurio schneidet dein Bein. Du fällst in den Bach, der über den Weg läuft.",
+          "Der Centurio sieht den Bach an. Das Wasser ist kalt, und der Grund ist schlammig. „Ich will keine nassen Stiefel“, sagt er. Zwei Soldaten ziehen dich in die Mitte des Baches und legen dich mit dem Gesicht nach unten quer darüber, den Kopf am einen Ufer, die Füße am anderen. Das Wasser läuft über deinen Rücken.",
+          "Der Centurio tritt auf deinen Rücken und geht hinüber. „Gut“, sagt er. Einer nach dem anderen folgen seine Soldaten, und jeder tritt an derselben Stelle auf dich. Einer bleibt in der Mitte stehen und sieht zum Hügel hinauf. Einer rutscht aus und hält sich an deinen Haaren fest. Als sie mit Yotsuyu zurückkommen, gehen sie auf dieselbe Weise hinüber. Gosetsu, der alte Samurai, ruft vom Hügel, aber er kann nicht aufstehen. Alphinaud und Yugiri werden bei den Booten festgehalten. Die Soldaten tragen Yotsuyu über dich hinweg zu ihrem Schiff hinunter."
+        ]
+      },
+      "fr": {
+        "title": "La pierre de gué",
+        "reason": "Les soldats vous ont couchée dans le ruisseau comme pierre de gué",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui a aidé à libérer Doma et Ala Mhigo. Gosetsu, un vieux samouraï de Doma, ramène Yotsuyu, l'ancienne vice-reine, pour qu'elle soit jugée. Elle a perdu la mémoire. L'Empire a envoyé des soldats pour la reprendre. Ils ont trouvé l'île de la mer de Rubis où Gosetsu se cache, et il est gravement blessé. Vous arrivez en bateau avec Alphinaud, Yugiri et Tansui, un pirate. Un centurio et ses soldats bloquent le chemin qui monte la colline. Si vous perdez, Yotsuyu sera emmenée et Gosetsu mourra."
+        ],
+        "defeat": [
+          "Les soldats du centurion tiennent l’étroit chemin qui monte la colline. Les hommes de Tansui sont repoussés jusqu’aux bateaux. Vous continuez seule en tête. Le bouclier d’un soldat vous frappe au visage, et la lame du centurion vous entaille la jambe. Vous tombez dans le ruisseau qui traverse le chemin.",
+          "Le centurion regarde le ruisseau. L’eau est froide et le fond est boueux. « Je ne veux pas mouiller mes bottes », dit-il. Deux soldats vous tirent au milieu du ruisseau et vous couchent face contre l’eau, en travers, la tête sur une rive et les pieds sur l’autre. L’eau coule sur votre dos.",
+          "Le centurion marche sur votre dos et traverse. « Bien », dit-il. Un par un, ses soldats le suivent, et chacun marche sur vous au même endroit. L’un s’arrête au milieu pour regarder la colline. L’un glisse et vous attrape les cheveux pour garder l’équilibre. Quand ils reviennent avec Yotsuyu, ils traversent de la même façon. Gosetsu, le vieux samouraï, crie depuis la colline mais ne peut pas se lever. Alphinaud et Yugiri sont retenus près des bateaux. Les soldats portent Yotsuyu par-dessus vous et descendent vers leur navire."
+        ]
+      },
+      "zh": {
+        "title": "踏脚石",
+        "reason": "帝国士兵把你横放在小溪里，踩着你过河",
+        "background": [
+          "你是光之战士，帮助多玛和阿拉米格获得了解放。多玛的老武士豪雪要把前总督夜露带回去接受审判。夜露已经失去了记忆。帝国派兵来抢她回去。士兵们找到了红玉海上豪雪藏身的小岛，豪雪受了重伤。你和阿尔菲诺、夕雾，还有海盗湛水一起坐船赶到。一个百夫长带着士兵堵住了上山的路。你要是输了，夜露会被抢走，豪雪会死。"
+        ],
+        "defeat": [
+          "百夫长的士兵守着上山的窄路。湛水的手下被逼退到了船边。你一个人在最前面继续战斗。一个士兵的盾牌砸在你脸上，百夫长的刀砍中了你的腿。你倒进了横穿小路的一条小溪里。",
+          "百夫长看了看小溪。溪水很冷，溪底全是泥。“我不想弄湿靴子，”他说。两个士兵把你拖到小溪中间，让你脸朝下横躺在溪上，头搭在一边岸上，脚搭在另一边。溪水从你背上流过。",
+          "百夫长踩着你的背走了过去。“很好，”他说。他的士兵一个接一个跟上来，每个人都踩在你身上同一个地方。有一个人在中间停下来，抬头看山。有一个人脚下一滑，抓住你的头发才站稳。他们带着夜露回来的时候，又用同样的办法走了过去。老武士豪雪在山上大喊，却站不起来。阿尔菲诺和夕雾在船边被拦住了。士兵们抱着夜露从你身上走过，下山回到了他们的船上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      185
+    ],
+    "note": "Warrior of Light in the First; Laxan Loft, Lakeland; General Ran'jit; Minfilia rescued and lost",
+    "text": {
+      "en": {
+        "title": "A Knot for Each Mistake",
+        "reason": "Ran'jit tied you up with a knot for every mistake you made in the fight",
+        "background": [
+          "You are the Warrior of Light, brought to another world called the First. Eulmore, the richest city here, keeps a girl called Minfilia locked away so that she cannot fight the monsters called sin eaters. She was caught and is held in a fortress in Lakeland. Your friend Lyna's soldiers put the guards to sleep with powder from the sky, and you walk in to free her. But General Ran'jit of Eulmore is not asleep. He is old, but he is a great fighter. If you lose, Minfilia will be taken back to Eulmore."
+        ],
+        "defeat": [
+          "General Ran'jit is old, but he moves like water. He uses your own speed against you. Every attack you make, he turns aside. His chain wraps your legs, and his palm strikes your chest. You fall on the floor of the cell where Minfilia was held.",
+          "Ran'jit picks up a length of rope. “You fought badly,” he says, in the calm voice of a teacher. “You will remember each mistake.” He takes your wrist. “First. You attacked before you saw my feet.” He ties a knot around your wrist and pulls it tight.",
+          "“Second. You looked at the girl and not at me.” He ties your other wrist to the first. “Third. You breathed through your mouth.” A knot around your elbows. “Fourth. You stood too long on your left leg.” He ties your ankles. He goes on, a knot for each mistake, until the rope is used up and you cannot move at all. Then he checks every knot and names its mistake again. “Learn,” he says. He leaves you on the floor of the empty cell. His soldiers take Minfilia back toward Eulmore."
+        ]
+      },
+      "ja": {
+        "title": "失敗ひとつに結び目ひとつ",
+        "reason": "ランジートは戦いでの失敗ひとつごとに結び目をひとつ作り、あなたを縛った",
+        "background": [
+          "あなたは光の戦士。第一世界という別の世界に呼ばれてきた。この世界で一番豊かな都ユールモアは、ミンフィリアと呼ばれる少女を閉じこめている。罪喰いという魔物と戦わせないためだ。少女は捕まり、レイクランドの砦に閉じこめられている。仲間のライナの兵士たちが空から眠り薬をまいて見張りを眠らせ、あなたは少女を助けに中へ入る。だが、ユールモアの将軍ランジートは眠っていなかった。年老いているが、すぐれた戦士だ。負ければ、ミンフィリアはユールモアへ連れ戻される。"
+        ],
+        "defeat": [
+          "ランジート将軍は年老いているが、水のように動く。あなたの速さを、そのままあなたに返してくる。あなたの攻撃はすべてそらされる。彼の鎖があなたの足に巻きつき、手のひらがあなたの胸を打つ。あなたは、ミンフィリアが閉じこめられていた牢の床に倒れる。",
+          "ランジートが縄を一本拾い上げる。「下手な戦いだった」と、教師のような落ち着いた声で言う。「失敗をひとつずつ覚えておけ」。彼はあなたの手首を取る。「ひとつ。おまえは私の足を見る前に攻めた」。手首に結び目を作り、きつく締める。",
+          "「ふたつ。おまえは私ではなく、娘を見た」。もう片方の手首を最初の手首に結びつける。「みっつ。口で息をしていた」。ひじに結び目。「よっつ。左足に長く立ちすぎた」。足首を縛る。彼は続ける。失敗ひとつに結び目ひとつ。縄がなくなり、あなたがまったく動けなくなるまで。それから結び目をひとつずつ確かめ、その失敗をもう一度言う。「学べ」と彼は言う。彼はあなたを空の牢の床に残していく。兵士たちがミンフィリアをユールモアへ連れ戻していく。"
+        ]
+      },
+      "de": {
+        "title": "Ein Knoten für jeden Fehler",
+        "reason": "Ran'jit fesselte dich mit einem Knoten für jeden deiner Fehler",
+        "background": [
+          "Du bist die Kriegerin des Lichts und wurdest in eine andere Welt geholt, die Erste Welt. Eulmore, die reichste Stadt dort, hält ein Mädchen namens Minfilia eingesperrt, damit sie nicht gegen die Ungeheuer kämpft, die Sündenfresser heißen. Sie wurde gefangen und wird in einer Festung im Seenland festgehalten. Die Soldaten deiner Freundin Lyna schläfern die Wachen mit Pulver aus der Luft ein, und du gehst hinein, um sie zu befreien. Aber General Ran'jit aus Eulmore schläft nicht. Er ist alt, aber ein großer Kämpfer. Wenn du verlierst, wird Minfilia nach Eulmore zurückgebracht."
+        ],
+        "defeat": [
+          "General Ran'jit ist alt, aber er bewegt sich wie Wasser. Er nutzt deine eigene Schnelligkeit gegen dich. Jeden deiner Angriffe lenkt er ab. Seine Kette wickelt sich um deine Beine, und seine Handfläche trifft deine Brust. Du fällst auf den Boden der Zelle, in der Minfilia gefangen war.",
+          "Ran'jit hebt ein Stück Seil auf. „Du hast schlecht gekämpft“, sagt er mit der ruhigen Stimme eines Lehrers. „Du wirst dir jeden Fehler merken.“ Er nimmt dein Handgelenk. „Erstens. Du hast angegriffen, bevor du meine Füße gesehen hast.“ Er knotet das Seil um dein Handgelenk und zieht es fest.",
+          "„Zweitens. Du hast das Mädchen angesehen und nicht mich.“ Er bindet dein anderes Handgelenk an das erste. „Drittens. Du hast durch den Mund geatmet.“ Ein Knoten um deine Ellbogen. „Viertens. Du hast zu lange auf dem linken Bein gestanden.“ Er bindet deine Knöchel. Er macht weiter, ein Knoten für jeden Fehler, bis das Seil aufgebraucht ist und du dich gar nicht mehr bewegen kannst. Dann prüft er jeden Knoten und nennt noch einmal seinen Fehler. „Lerne“, sagt er. Er lässt dich auf dem Boden der leeren Zelle liegen. Seine Soldaten bringen Minfilia zurück nach Eulmore."
+        ]
+      },
+      "fr": {
+        "title": "Un nœud par erreur",
+        "reason": "Ran’jit vous a ligotée avec un nœud pour chaque erreur de votre combat",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, amenée dans un autre monde appelé le Premier Monde. Eulmore, la ville la plus riche de ce monde, garde enfermée une fillette appelée Minfilia, pour qu'elle ne combatte pas les monstres appelés les Péchés. Elle a été capturée et est retenue dans une forteresse du Grand-Lac. Les soldats de votre amie Lyna endorment les gardes avec une poudre lâchée du ciel, et vous entrez pour la libérer. Mais le général Ran'jit d'Eulmore ne dort pas. Il est vieux, mais c'est un grand combattant. Si vous perdez, Minfilia sera ramenée à Eulmore."
+        ],
+        "defeat": [
+          "Le général Ran’jit est vieux, mais il bouge comme l’eau. Il retourne votre propre vitesse contre vous. Il détourne chacune de vos attaques. Sa chaîne s’enroule autour de vos jambes, et sa paume vous frappe à la poitrine. Vous tombez sur le sol de la cellule où Minfilia était enfermée.",
+          "Ran’jit ramasse une corde. « Tu t’es mal battue, dit-il, de la voix calme d’un maître. Tu te souviendras de chaque erreur. » Il prend votre poignet. « Un. Tu as attaqué avant de regarder mes pieds. » Il fait un nœud autour de votre poignet et le serre.",
+          "« Deux. Tu as regardé la fille et pas moi. » Il attache votre autre poignet au premier. « Trois. Tu respirais par la bouche. » Un nœud autour de vos coudes. « Quatre. Tu es restée trop longtemps sur la jambe gauche. » Il vous attache les chevilles. Il continue, un nœud par erreur, jusqu’à ce que la corde soit finie et que vous ne puissiez plus bouger du tout. Puis il vérifie chaque nœud et nomme encore son erreur. « Apprends », dit-il. Il vous laisse sur le sol de la cellule vide. Ses soldats ramènent Minfilia vers Eulmore."
+        ]
+      },
+      "zh": {
+        "title": "每个错一个结",
+        "reason": "兰吉特为你在战斗中犯的每一个错打一个结，把你绑了起来",
+        "background": [
+          "你是光之战士，被召唤到了另一个叫第一世界的世界。这里最富有的城市游末邦把一个叫敏菲利亚的少女关了起来，不让她去和叫食罪灵的怪物战斗。她被抓住了，关在雷克兰德的一座要塞里。你的朋友莱楠的士兵从空中撒下安眠粉，让守卫们睡着，你走进去救她。可是游末邦的兰吉特将军没有睡。他年纪很大，却是一个非常厉害的战士。你要是输了，敏菲利亚就会被带回游末邦。"
+        ],
+        "defeat": [
+          "兰吉特将军年纪很大，可是动起来像水一样。他用你自己的速度来对付你。你的每一次进攻都被他引开了。他的锁链缠住你的腿，一掌打在你胸口。你倒在关过敏菲利亚的牢房地上。",
+          "兰吉特捡起一段绳子。“你打得很差，”他用老师一样平静的声音说，“你要记住每一个错。”他抓起你的手腕。“第一，你没看清我的脚就进攻了。”他在你的手腕上打了一个结，用力拉紧。",
+          "“第二，你看的是那个女孩，不是我。”他把你另一只手腕绑在第一只上。“第三，你用嘴呼吸。”在你的胳膊肘上打一个结。“第四，你的左腿站得太久了。”他绑住了你的脚踝。他继续下去，每个错一个结，直到绳子用完，你一点也动不了了。然后他把每一个结检查一遍，又把每个错说了一遍。“好好学，”他说。他把你留在空牢房的地上。他的士兵把敏菲利亚带回了游末邦。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      191
+    ],
+    "note": "Warrior of Light in the First; the Canopy, Eulmore; General Ran'jit and adjutant; allies Y'shtola, Alisaie, Alphinaud",
+    "text": {
+      "en": {
+        "title": "Fed the Bread",
+        "reason": "The lords of Eulmore stuffed their bread into your mouth",
+        "background": [
+          "You are the Warrior of Light, in another world called the First. The monster you came to kill, the last Lightwarden, is hiding in Eulmore. The city's rulers have controlled the people with special bread, and this morning they told the whole city to stop you. Your friends hold the stairs. You go up alone to the top floor of the palace, where the lords and ladies feast. General Ran'jit waits there among the tables. Y'shtola, Alisaie and Alphinaud catch up and fight with you. If you lose, the Lightwarden will not be found."
+        ],
+        "defeat": [
+          "Ran'jit and his adjutant fight together among the tables. Plates and glasses fly. Your friends are held back by the guards at the doors. Ran'jit's chain catches your arm, the adjutant strikes your knees, and you fall on the feast table among the food.",
+          "The lords and ladies of Eulmore gather round the table to look at you. They laugh behind their fans. A fat lord picks up a loaf of the special bread, the bread that makes people obey. “She has not eaten it,” he says. “That is why she is so rude. Let us feed her.” Ran'jit holds your arms.",
+          "The lord tears off a piece and pushes it into your mouth. You spit it out. The ladies laugh. He pushes in another piece and holds your mouth shut until you swallow. Then a lady wants a turn. She feeds you a piece and claps when you swallow. They line up. Each lord and lady feeds you one piece and says something polite, “Eat up, dear,” “Good girl.” Crumbs cover your face. When the loaf is gone, they send for another. Y'shtola, Alisaie and Alphinaud cannot get past the guards. The Lightwarden stays hidden."
+        ]
+      },
+      "ja": {
+        "title": "パンを食べさせられて",
+        "reason": "ユールモアの貴族たちは、パンを一切れずつあなたの口に押しこんだ",
+        "background": [
+          "あなたは光の戦士。第一世界という別の世界にいる。あなたが倒しに来た魔物、最後の大罪喰いは、ユールモアに隠れている。都の支配者たちは特別なパンで人々を操ってきた。そして今朝、都中の人々にあなたを止めろと命じた。仲間たちが階段を守っている。あなたは一人で、貴族たちが宴を開く宮殿の最上階へ上がる。テーブルの間で、ランジート将軍が待っている。ヤ・シュトラ、アリゼー、アルフィノが追いつき、あなたと共に戦う。負ければ、大罪喰いは見つからない。"
+        ],
+        "defeat": [
+          "ランジートとその副官は、テーブルの間で息を合わせて戦う。皿やグラスが飛ぶ。仲間たちは扉の衛兵に押さえられている。ランジートの鎖があなたの腕をとらえ、副官があなたのひざを打つ。あなたはごちそうの並んだ宴のテーブルの上に倒れる。",
+          "ユールモアの紳士淑女たちがテーブルの周りに集まり、あなたを眺める。扇の陰で笑っている。太った貴族が、特別なパンを一つ手に取る。人を従わせるパンだ。「この女はこれを食べていない。だからこんなに無作法なのだ。食べさせてやろう」。ランジートがあなたの腕を押さえる。",
+          "貴族はパンをちぎり、あなたの口に押しこむ。あなたは吐き出す。婦人たちが笑う。彼はもう一切れ押しこみ、あなたが飲みこむまで口を押さえる。すると婦人の一人が、自分もやりたいと言う。彼女はあなたに一切れ食べさせ、あなたが飲みこむと手をたたく。彼らは列を作る。紳士も淑女も一人一切れずつあなたに食べさせ、「たんとお食べ」「いい子ね」と上品な言葉をかける。あなたの顔はパンくずだらけになる。パンがなくなると、もう一つ持ってこさせる。ヤ・シュトラとアリゼーとアルフィノは衛兵を突破できない。大罪喰いは隠れたままになる。"
+        ]
+      },
+      "de": {
+        "title": "Mit Brot gefüttert",
+        "reason": "Die Adligen von Eulmore stopften dir ihr Brot Stück für Stück in den Mund",
+        "background": [
+          "Du bist die Kriegerin des Lichts in einer anderen Welt, der Ersten Welt. Das Ungeheuer, das du töten willst, der letzte Lichtwächter, versteckt sich in Eulmore. Die Herrscher der Stadt haben die Leute mit einem besonderen Brot gelenkt, und heute Morgen haben sie der ganzen Stadt befohlen, dich aufzuhalten. Deine Freunde halten die Treppen. Du gehst allein ins oberste Stockwerk des Palasts, wo die feinen Herrschaften feiern. Dort wartet General Ran'jit zwischen den Tischen. Y'shtola, Alisaie und Alphinaud holen dich ein und kämpfen mit dir. Wenn du verlierst, wird der Lichtwächter nicht gefunden."
+        ],
+        "defeat": [
+          "Ran'jit und sein Adjutant kämpfen gemeinsam zwischen den Tischen. Teller und Gläser fliegen. Deine Freunde werden von den Wachen an den Türen aufgehalten. Ran'jits Kette erwischt deinen Arm, der Adjutant trifft deine Knie, und du fällst auf die Festtafel zwischen das Essen.",
+          "Die Herren und Damen von Eulmore stellen sich um den Tisch, um dich anzusehen. Sie lachen hinter ihren Fächern. Ein dicker Herr nimmt einen Laib des besonderen Brotes, des Brotes, das die Leute gehorsam macht. „Sie hat es nicht gegessen“, sagt er. „Darum ist sie so unhöflich. Füttern wir sie.“ Ran'jit hält deine Arme fest.",
+          "Der Herr reißt ein Stück ab und schiebt es dir in den Mund. Du spuckst es aus. Die Damen lachen. Er schiebt ein weiteres Stück hinein und hält dir den Mund zu, bis du schluckst. Dann will eine Dame auch einmal. Sie füttert dich mit einem Stück und klatscht, als du schluckst. Sie stellen sich an. Jeder Herr und jede Dame füttert dich mit einem Stück und sagt etwas Höfliches: „Iss nur, meine Liebe“, „Braves Mädchen.“ Krümel bedecken dein Gesicht. Als der Laib leer ist, lassen sie einen neuen holen. Y'shtola, Alisaie und Alphinaud kommen nicht an den Wachen vorbei. Der Lichtfürst bleibt versteckt."
+        ]
+      },
+      "fr": {
+        "title": "Nourrie de pain",
+        "reason": "Les nobles d’Eulmore vous ont enfoncé leur pain dans la bouche",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, dans un autre monde appelé le Premier Monde. Le monstre que vous êtes venue tuer, le dernier Gardien de la lumière, se cache à Eulmore. Les maîtres de la ville contrôlent les gens avec un pain spécial, et ce matin, ils ont ordonné à toute la ville de vous arrêter. Vos amis tiennent les escaliers. Vous montez seule au dernier étage du palais, où les nobles font la fête. Le général Ran'jit vous attend entre les tables. Y'shtola, Alisaie et Alphinaud vous rejoignent et se battent avec vous. Si vous perdez, le Gardien de la lumière ne sera pas trouvé."
+        ],
+        "defeat": [
+          "Ran’jit et son aide de camp se battent ensemble entre les tables. Les assiettes et les verres volent. Vos amis sont retenus par les gardes aux portes. La chaîne de Ran’jit vous attrape le bras, l’aide de camp vous frappe aux genoux, et vous tombez sur la table du festin, au milieu des plats.",
+          "Les seigneurs et les dames d’Eulmore se rassemblent autour de la table pour vous regarder. Ils rient derrière leurs éventails. Un gros seigneur prend une miche du pain spécial, le pain qui rend les gens obéissants. « Elle n’en a pas mangé, dit-il. C’est pour cela qu’elle est si grossière. Nourrissons-la. » Ran’jit vous tient les bras.",
+          "Le seigneur arrache un morceau et vous l’enfonce dans la bouche. Vous le recrachez. Les dames rient. Il enfonce un autre morceau et vous tient la bouche fermée jusqu’à ce que vous avaliez. Puis une dame veut son tour. Elle vous donne un morceau et applaudit quand vous avalez. Ils font la queue. Chaque seigneur et chaque dame vous donne un morceau et dit quelque chose de poli : « Mange, ma chère », « C’est bien. » Les miettes couvrent votre visage. Quand la miche est finie, ils en font apporter une autre. Y’shtola, Alisaie et Alphinaud ne peuvent pas passer les gardes. L’Éminence de la Lumière reste cachée."
+        ]
+      },
+      "zh": {
+        "title": "被喂面包",
+        "reason": "游末邦的贵族们把面包一块接一块塞进你嘴里",
+        "background": [
+          "你是光之战士，身在另一个叫第一世界的世界。你要消灭的怪物，最后一个大食罪灵，就藏在游末邦。城里的统治者一直用一种特别的面包控制百姓，今天早上，他们命令全城的人拦住你。你的伙伴们守住了楼梯。你一个人走上宫殿顶层，贵族们在那里举行宴会。兰吉特将军在餐桌之间等着你。雅·修特拉、阿莉塞和阿尔菲诺追上来和你一起战斗。你要是输了，就找不到大食罪灵了。"
+        ],
+        "defeat": [
+          "兰吉特和他的副官在餐桌之间配合作战。盘子和酒杯到处乱飞。你的伙伴们被门口的卫兵拦住了。兰吉特的锁链缠住你的胳膊，副官打中你的膝盖，你倒在宴会桌上的饭菜中间。",
+          "游末邦的老爷太太们围到桌边来看你。他们躲在扇子后面笑。一个胖老爷拿起一个特别的面包，就是让人听话的那种面包。“她没吃过这个，”他说，“所以她才这么没礼貌。我们来喂喂她。”兰吉特按住了你的胳膊。",
+          "老爷撕下一块面包，塞进你嘴里。你吐了出来。太太们笑了。他又塞进去一块，捂住你的嘴，直到你咽下去。接着一位太太也想试试。她喂了你一块，你咽下去时她拍起手来。他们排起了队。每个老爷和太太都喂你一块，还说一句客气话：“多吃点，亲爱的。”“真乖。”你满脸都是面包屑。一个面包喂完了，他们又叫人拿来一个。雅·修特拉、阿莉塞和阿尔菲诺冲不过卫兵。大食罪灵仍然藏着，没有被找到。"
+        ]
+      }
+    }
+  }
+]

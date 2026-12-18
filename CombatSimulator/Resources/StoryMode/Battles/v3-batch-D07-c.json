@@ -1,0 +1,478 @@
+[
+  {
+    "battles": [
+      2147549277
+    ],
+    "note": "Warrior of Light; Origenics soul factory, first boss Herpekaris; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Melted Off",
+        "reason": "Herpekaris dripped venom on your armor until it all melted off",
+        "background": [
+          "You are the Warrior of Light, the legend who fights beside Wuk Lamat, heir of Tural. Inside the dome, Zoraal Ja is killing his own people and taking their souls for power. To reach him at the top of the great tower, you must climb through Origenics, the factory where the souls of the dead are processed. On the first floor a huge snake-like creature called Herpekaris guards the lifts. Its venom eats through metal. If you lose, Zoraal Ja goes on taking souls."
+        ],
+        "defeat": [
+          "Herpekaris raises its head and sprays venom across the floor. Where it lands, the metal smokes. You jump aside, but its tail hits your legs. Its body coils around you and slams you against a pillar. You fall and cannot stand.",
+          "Herpekaris lowers its head close to you. It opens its mouth and lets a thin stream of venom drip onto your shoulder piece. The metal hisses and turns soft. The shoulder piece slides off and falls to the floor in a lump. Herpekaris watches it. Then it drips venom on your other shoulder. Then on your breastplate.",
+          "It works slowly, one piece at a time. Your gloves melt off. Your belt melts and drops. Your boots soften and sag around your feet. The venom does not touch your skin; Herpekaris is careful about that and only wants the metal gone. When the last piece of armor lies in a smoking pile beside you, you are in your padded underclothes. Herpekaris sniffs you once, loses interest, and slides away into the dark. Wuk Lamat finds you beside the pile, and the climb stops while the army looks for clothes for you."
+        ]
+      },
+      "ja": {
+        "title": "溶かされて",
+        "reason": "ヘルペカリスは鎧が一つ残らず落ちるまで、あなたに毒を吐きかけた",
+        "background": [
+          "あなたは光の戦士で、トラルの後継ぎウクラマトのそばで戦う伝説の英雄だ。ドームの中で、ゾラージャは自分の民を殺し、力を得るためにその魂を奪っている。大きな塔の頂上にいる彼のもとへ行くには、死者の魂を加工する工場オリジェニクスを登らなければならない。一階では、ヘルペカリスという蛇のような巨大な生き物が昇降機を守っている。その毒は金属を溶かす。負ければ、ゾラージャは魂を奪い続ける。"
+        ],
+        "defeat": [
+          "ヘルペカリスが頭をもたげ、床一面に毒を吐く。毒の落ちた金属が煙を上げる。あなたは横へ跳ぶが、尾があなたの脚を打つ。体があなたに巻きつき、柱にたたきつける。あなたは倒れ、立てない。",
+          "ヘルペカリスがあなたのすぐ近くまで頭を下げる。口を開け、細い毒のしずくをあなたの肩当てに垂らす。金属がじゅっと鳴り、やわらかくなる。肩当てがすべり落ち、かたまりになって床に落ちる。ヘルペカリスはそれを眺める。それからもう一方の肩に毒を垂らす。それから胸当てに。",
+          "ヘルペカリスは一つずつ、ゆっくりと作業する。手袋が溶けて落ちる。ベルトが溶けて落ちる。ブーツがやわらかくなり、足のまわりにたるむ。毒はあなたの肌にはふれない。ヘルペカリスはそこに気をつけていて、金属だけをなくしたいのだ。最後の鎧が煙を上げるかたまりになって隣に積まれると、あなたは詰め物をした下着姿になっている。ヘルペカリスは一度あなたのにおいをかぎ、興味をなくして、暗闇へすべっていく。ウクラマトがかたまりの横であなたを見つける。軍があなたの着るものを探すあいだ、登るのは止まる。"
+        ]
+      },
+      "de": {
+        "title": "Weggeschmolzen",
+        "reason": "Herpekaris tropfte Gift auf deine Rüstung, bis alles abschmolz",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende an der Seite von Wuk Lamat, der Erbin von Tural. In der Kuppel tötet Zoraal Ja sein eigenes Volk und nimmt sich ihre Seelen als Kraft. Um ihn oben auf dem großen Turm zu erreichen, musst du durch Origenik steigen, die Fabrik, in der die Seelen der Toten verarbeitet werden. Im ersten Stock bewacht ein riesiges schlangenähnliches Wesen namens Herpekaris die Aufzüge. Sein Gift frisst sich durch Metall. Wenn du verlierst, nimmt Zoraal Ja weiter Seelen."
+        ],
+        "defeat": [
+          "Herpekaris hebt den Kopf und sprüht Gift über den Boden. Wo es landet, raucht das Metall. Du springst zur Seite, aber sein Schwanz trifft deine Beine. Sein Körper windet sich um dich und schmettert dich gegen eine Säule. Du fällst und kannst nicht stehen.",
+          "Herpekaris senkt den Kopf dicht zu dir herab. Er öffnet das Maul und lässt einen dünnen Faden Gift auf dein Schulterstück tropfen. Das Metall zischt und wird weich. Das Schulterstück rutscht ab und fällt als Klumpen zu Boden. Herpekaris sieht ihm zu. Dann tropft er Gift auf deine andere Schulter. Dann auf deinen Brustpanzer.",
+          "Er arbeitet langsam, ein Stück nach dem anderen. Deine Handschuhe schmelzen ab. Dein Gürtel schmilzt und fällt. Deine Stiefel werden weich und sacken um deine Füße zusammen. Das Gift berührt deine Haut nicht; darauf achtet Herpekaris, er will nur das Metall weghaben. Als das letzte Rüstungsstück in einem rauchenden Haufen neben dir liegt, bist du in deinem gepolsterten Unterzeug. Herpekaris beschnuppert dich einmal, verliert das Interesse und gleitet davon ins Dunkel. Wuk Lamat findet dich neben dem Haufen, und der Aufstieg ruht, während das Heer Kleidung für dich sucht."
+        ]
+      },
+      "fr": {
+        "title": "Fondue",
+        "reason": "Herpekaris a fait fondre votre armure avec son venin",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende qui se bat aux côtés de Wuk Lamat, héritière du Tural. Dans le dôme, Zoraal Ja tue son propre peuple et prend leurs âmes pour en tirer sa force. Pour l'atteindre au sommet de la grande tour, vous devez traverser l'Origenèse, l'usine où l'on traite les âmes des morts. Au premier étage, une énorme créature semblable à un serpent, Herpekaris, garde les ascenseurs. Son venin ronge le métal. Si vous perdez, Zoraal Ja continue de prendre des âmes."
+        ],
+        "defeat": [
+          "Herpekaris dresse la tête et projette du venin sur le sol. Là où il tombe, le métal fume. Vous sautez de côté, mais sa queue frappe vos jambes. Son corps s'enroule autour de vous et vous jette contre un pilier. Vous tombez et ne pouvez plus vous lever.",
+          "Herpekaris baisse la tête tout près de vous. Il ouvre la gueule et laisse couler un mince filet de venin sur votre épaulière. Le métal siffle et ramollit. L'épaulière glisse et tombe au sol en un tas informe. Herpekaris la regarde. Puis il fait couler du venin sur votre autre épaule. Puis sur votre plastron.",
+          "Il travaille lentement, une pièce à la fois. Vos gants fondent. Votre ceinture fond et tombe. Vos bottes ramollissent et s'affaissent autour de vos pieds. Le venin ne touche pas votre peau ; Herpekaris y fait attention, il veut seulement faire disparaître le métal. Quand la dernière pièce d'armure gît en un tas fumant à côté de vous, vous êtes dans vos sous-vêtements rembourrés. Herpekaris vous renifle une fois, perd tout intérêt et glisse dans l'obscurité. Wuk Lamat vous trouve à côté du tas, et l'ascension s'arrête pendant que l'armée vous cherche des vêtements."
+        ]
+      },
+      "zh": {
+        "title": "融化",
+        "reason": "赫尔佩伽里斯朝你的盔甲吐毒液，直到每一件都化掉落地",
+        "background": [
+          "你是光之战士，和图拉尔继承人乌克·拉玛特并肩作战的传奇英雄。在穹顶里面，佐拉加正在杀害自己的人民，夺取他们的灵魂来增强力量。要到大塔的顶上找到他，你必须穿过创生设施，一座加工死者灵魂的工厂。在第一层，一头像蛇一样的巨大怪物赫尔佩伽里斯守着升降机。它的毒液能腐蚀金属。你要是输了，佐拉加就会继续夺取灵魂。"
+        ],
+        "defeat": [
+          "赫尔佩伽里斯昂起头，把毒液喷满了地面。毒液落到哪里，哪里的金属就冒烟。你跳到一边，它的尾巴却打中了你的腿。它的身体缠住你，把你摔到柱子上。你倒下了，站不起来。",
+          "赫尔佩伽里斯把头低到你跟前。它张开嘴，让一细股毒液滴在你的护肩上。金属嘶嘶作响，变软了。护肩滑下来，变成一团掉在地上。赫尔佩伽里斯看着它。然后它往你另一边肩膀上滴毒液。然后是胸甲。",
+          "它干得很慢，一次一件。你的手套化掉了。你的腰带化开，掉了下去。你的靴子软了，塌在脚边。毒液没有碰到你的皮肤，赫尔佩伽里斯很小心，它只想让金属消失。最后一件盔甲也变成一堆冒烟的东西堆在你身边，你身上只剩下带衬垫的内衣。赫尔佩伽里斯闻了你一下，没了兴趣，滑进黑暗里去了。乌克·拉玛特在那堆东西旁边找到了你，大军只好停下来，给你找衣服穿。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614813
+    ],
+    "note": "Warrior of Light; Origenics, second boss Deceiver; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Door That Was Not There",
+        "reason": "The Deceiver showed you false doors, and you crawled into walls",
+        "background": [
+          "You are the Warrior of Light, the famous hero climbing the soul factory Origenics beside Wuk Lamat. You have passed Herpekaris and the lifts and reached a hall full of screens and mirrors. The Deceiver controls it, a machine that makes pictures of light so real that no eye can tell them from true things. It shows false walls, false enemies and false doors. If you lose, you will never find the way up to Zoraal Ja."
+        ],
+        "defeat": [
+          "The Deceiver fills the hall with copies of itself. You strike one, and your weapon passes through light. The real one hits you from behind. You turn and strike another copy. The real one hits you again. In the end you fall to the floor and cannot tell which way is which.",
+          "A door opens in the wall in front of you. Light shines through it, and you can hear Wuk Lamat calling your name on the other side. You crawl toward it. When you reach it, your head hits the hard wall. The door was a picture. A new door opens on your left. You crawl to it. Your head hits the wall again.",
+          "The Deceiver opens door after door. Some are near, some are far. Some show your friends waving to you. You crawl to every one, because one of them might be real. None of them is. Each time your head or your hands hit the cold wall, and the Deceiver plays a short sound like laughter. After the twentieth door you stop crawling and lie still. The real door is behind you the whole time. The Deceiver closes it, and Wuk Lamat must find another way up without you."
+        ]
+      },
+      "ja": {
+        "title": "なかった扉",
+        "reason": "ディシーバーは偽の扉を見せ続け、あなたは何度も壁にはいよった",
+        "background": [
+          "あなたは光の戦士で、ウクラマトとともに魂の工場オリジェニクスを登る名高い英雄だ。ヘルペカリスと昇降機を越え、画面と鏡でいっぱいの広間に着いた。ここを支配しているのはディシーバーという機械だ。本物と見分けがつかないほどの光の像を作る。偽の壁、偽の敵、偽の扉を見せる。負ければ、ゾラージャのもとへの道は決して見つからない。"
+        ],
+        "defeat": [
+          "ディシーバーが広間を自分の写しで満たす。あなたが一体を斬ると、武器は光を通りぬける。本物が後ろからあなたを打つ。ふり向いて別の写しを斬る。本物がまたあなたを打つ。最後にあなたは床に倒れ、どちらがどちらなのかもわからなくなる。",
+          "目の前の壁に扉が開く。そこから光がさし、向こう側でウクラマトがあなたの名を呼ぶ声が聞こえる。あなたはそちらへはっていく。たどり着くと、頭が硬い壁にぶつかる。扉は絵だったのだ。左に新しい扉が開く。あなたはそこへはっていく。また頭が壁にぶつかる。",
+          "ディシーバーは次から次へと扉を開ける。近い扉もあれば、遠い扉もある。仲間があなたに手をふっている扉もある。どれか一つは本物かもしれないので、あなたはすべての扉へはっていく。どれも本物ではない。そのたびに頭か手が冷たい壁に当たり、ディシーバーは笑い声のような短い音を鳴らす。二十番目の扉のあと、あなたははうのをやめ、じっと横たわる。本物の扉はずっとあなたの後ろにあった。ディシーバーはそれを閉じ、ウクラマトはあなたなしで、上へ行く別の道を探すしかない。"
+        ]
+      },
+      "de": {
+        "title": "Die Tür, die es nicht gab",
+        "reason": "Die Täuscherin zeigte dir falsche Türen, du krochst gegen Wände",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin, die mit Wuk Lamat die Seelenfabrik Origenik hinaufsteigt. Du hast Herpekaris und die Aufzüge hinter dir und eine Halle voller Bildschirme und Spiegel erreicht. Hier herrscht die Täuscherin, eine Maschine, die Bilder aus Licht macht, so echt, dass kein Auge sie von wirklichen Dingen unterscheiden kann. Sie zeigt falsche Wände, falsche Feinde und falsche Türen. Wenn du verlierst, findest du den Weg zu Zoraal Ja nie."
+        ],
+        "defeat": [
+          "Die Täuscherin füllt die Halle mit Abbildern von sich. Du schlägst nach einem, und deine Waffe fährt durch Licht. Die echte trifft dich von hinten. Du drehst dich um und schlägst nach einem anderen Abbild. Die echte trifft dich wieder. Am Ende fällst du zu Boden und weißt nicht mehr, wo was ist.",
+          "Vor dir öffnet sich eine Tür in der Wand. Licht scheint hindurch, und du hörst Wuk Lamat auf der anderen Seite deinen Namen rufen. Du kriechst darauf zu. Als du sie erreichst, stößt dein Kopf gegen die harte Wand. Die Tür war ein Bild. Links öffnet sich eine neue Tür. Du kriechst hin. Dein Kopf stößt wieder gegen die Wand.",
+          "Die Täuscherin öffnet Tür um Tür. Manche sind nah, manche weit. In manchen winken dir deine Freunde. Du kriechst zu jeder, denn eine davon könnte echt sein. Keine ist es. Jedes Mal stoßen dein Kopf oder deine Hände gegen die kalte Wand, und die Täuscherin spielt einen kurzen Ton wie ein Lachen ab. Nach der zwanzigsten Tür hörst du auf zu kriechen und bleibst still liegen. Die echte Tür war die ganze Zeit hinter dir. Die Täuscherin schließt sie, und Wuk Lamat muss ohne dich einen anderen Weg nach oben suchen."
+        ]
+      },
+      "fr": {
+        "title": "La porte qui n'existait pas",
+        "reason": "La Mystificatrix vous a montré de fausses portes, encore et encore",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne qui gravit l'usine des âmes, l'Origenèse, aux côtés de Wuk Lamat. Vous avez passé Herpekaris et les ascenseurs et atteint une salle pleine d'écrans et de miroirs. La Mystificatrix la contrôle, une machine qui crée des images de lumière si réelles qu'aucun œil ne peut les distinguer des vraies choses. Elle montre de faux murs, de faux ennemis et de fausses portes. Si vous perdez, vous ne trouverez jamais le chemin jusqu'à Zoraal Ja."
+        ],
+        "defeat": [
+          "La Mystificatrix remplit la salle de copies d'elle-même. Vous en frappez une, et votre arme traverse de la lumière. La vraie vous frappe par-derrière. Vous vous retournez et frappez une autre copie. La vraie vous frappe encore. À la fin, vous tombez au sol et ne savez plus où est quoi.",
+          "Une porte s'ouvre dans le mur devant vous. De la lumière passe à travers, et vous entendez Wuk Lamat appeler votre nom de l'autre côté. Vous rampez vers elle. Quand vous l'atteignez, votre tête heurte le mur dur. La porte était une image. Une nouvelle porte s'ouvre sur votre gauche. Vous rampez jusqu'à elle. Votre tête heurte encore le mur.",
+          "La Mystificatrix ouvre porte après porte. Certaines sont proches, d'autres loin. Dans certaines, vos amis vous font signe. Vous rampez vers chacune, car l'une d'elles pourrait être vraie. Aucune ne l'est. Chaque fois, votre tête ou vos mains heurtent le mur froid, et la Mystificatrix joue un son bref, comme un rire. Après la vingtième porte, vous arrêtez de ramper et restez immobile. La vraie porte était derrière vous depuis le début. La Mystificatrix la ferme, et Wuk Lamat doit chercher un autre chemin sans vous."
+        ]
+      },
+      "zh": {
+        "title": "不存在的门",
+        "reason": "欺骗者给你看一扇又一扇假门，你一次又一次爬过去撞在墙上",
+        "background": [
+          "你是光之战士，和乌克·拉玛特一起攀登灵魂工厂创生设施的著名英雄。你过了赫尔佩伽里斯和升降机，来到一座满是屏幕和镜子的大厅。控制这里的是欺骗者，一台能造出光影的机械，那些影像真得任何眼睛都分辨不出来。它能变出假墙、假敌人和假门。你要是输了，就永远找不到通往佐拉加的路。"
+        ],
+        "defeat": [
+          "欺骗者让大厅里到处都是它自己的影像。你砍向一个，武器穿过了一团光。真的那个从背后打中了你。你转身去砍另一个影像。真的那个又打中了你。最后你倒在地上，分不清东南西北了。",
+          "你面前的墙上开了一扇门。光从门里照出来，你听见乌克·拉玛特在门那边喊你的名字。你朝门爬过去。爬到跟前，你的头撞在了硬邦邦的墙上。那扇门只是一幅影像。你左边又开了一扇新门。你爬过去。你的头又撞在了墙上。",
+          "欺骗者开了一扇又一扇门。有的近，有的远。有的门里，同伴们在向你招手。你每一扇都爬过去，因为其中也许有一扇是真的。没有一扇是真的。每一次，你的头或者手都撞在冰冷的墙上，欺骗者就放出一声短短的、像笑声一样的声音。爬到第二十扇门之后，你不再爬了，一动不动地躺着。真正的门一直就在你身后。欺骗者把它关上了，乌克·拉玛特只好丢下你，另找一条往上的路。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483741
+    ],
+    "note": "Warrior of Light; Origenics, last boss Ambrose the Undeparted, experiment subject; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Subject Two",
+        "reason": "Ambrose put you in his old capsule as experiment number two",
+        "background": [
+          "You are the Warrior of Light, the legend climbing Origenics with Wuk Lamat to stop Zoraal Ja. You have passed the hall of false doors and reached the top laboratory of the factory. Here lives Ambrose, the first experiment of this place. The scientists poured the souls of many dead people into one body, and that body is him. He has lived in a glass capsule for years. If you lose, the last way up to Zoraal Ja is closed."
+        ],
+        "defeat": [
+          "Ambrose fights with the strength of many souls at once. Faces of the dead show in the light around him. His hands throw you across the laboratory. Glass breaks around you. You fall against the foot of the empty capsule where he used to sleep and cannot get up.",
+          "Ambrose looks at you and then at his capsule. “I do not want it anymore,” he says. “You take it.” He lifts you and puts you inside the glass capsule. He pulls the straps over your wrists and ankles, the same straps that once held him. He closes the glass door. A label on the door says “Subject One.” He scratches out the word “One” and writes “Two” beneath it with his finger.",
+          "Ambrose presses the buttons on the control desk the way he has watched the scientists do for years. Tubes fill with pale light. The machine starts to draw aether from you, slowly, and a counter on the desk shows numbers. Ambrose sits at the desk and watches the numbers rise. He writes them down in the old notebook, as the scientists did. Wuk Lamat breaks into the laboratory and hits the glass, but it does not crack. The machine goes on drawing, and Ambrose turns the page."
+        ]
+      },
+      "ja": {
+        "title": "実験体二号",
+        "reason": "アンブローズはあなたを自分の古い実験カプセルに入れ、自分の番号を与えた",
+        "background": [
+          "あなたは光の戦士で、ゾラージャを止めるためにウクラマトとオリジェニクスを登る伝説の英雄だ。偽の扉の広間を越え、工場のいちばん上の研究室にたどり着いた。ここにはアンブローズが住んでいる。この場所の最初の実験体だ。科学者たちは多くの死者の魂を一つの体に注ぎこんだ。その体が彼なのだ。彼は何年もガラスのカプセルの中で暮らしてきた。負ければ、ゾラージャへの最後の道は閉ざされる。"
+        ],
+        "defeat": [
+          "アンブローズは、いくつもの魂の力を一度に使って戦う。彼のまわりの光に死者たちの顔が浮かぶ。両手があなたを研究室の向こうまで投げ飛ばす。まわりでガラスが割れる。あなたは、かつて彼が眠っていた空のカプセルのふもとに倒れ、起き上がれない。",
+          "アンブローズはあなたを見て、それから自分のカプセルを見る。「もういらない」と彼は言う。「お前が使え」。彼はあなたを持ち上げ、ガラスのカプセルの中に入れる。手首と足首にベルトを回す。かつて彼をつないでいたのと同じベルトだ。ガラスの扉を閉じる。扉の札には「実験体一号」と書いてある。彼は指で「一」の字をひっかいて消し、その下に「二」と書く。",
+          "アンブローズは、科学者たちが何年もそうするのを見てきたとおりに、制御台のボタンを押す。管が青白い光で満ちる。機械がゆっくりとあなたからエーテルを吸い上げはじめ、台の上の計器に数字が出る。アンブローズは台の前に座り、数字が上がっていくのを眺める。科学者たちがしていたように、古い帳面に書きとめていく。ウクラマトが研究室に飛びこみ、ガラスをたたくが、ひびひとつ入らない。機械は吸い上げ続け、アンブローズはページをめくる。"
+        ]
+      },
+      "de": {
+        "title": "Versuchsobjekt Zwei",
+        "reason": "Ambrose legte dich als Versuchsobjekt Zwei in seine alte Kapsel",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende, die mit Wuk Lamat Origenik hinaufsteigt, um Zoraal Ja aufzuhalten. Du hast die Halle der falschen Türen hinter dir und das oberste Labor der Fabrik erreicht. Hier lebt Ambrose, das erste Experiment dieses Ortes. Die Forscher haben die Seelen vieler Toter in einen einzigen Körper gegossen, und dieser Körper ist er. Er hat jahrelang in einer Glaskapsel gelebt. Wenn du verlierst, ist der letzte Weg zu Zoraal Ja versperrt."
+        ],
+        "defeat": [
+          "Ambrose kämpft mit der Kraft vieler Seelen zugleich. Gesichter der Toten erscheinen im Licht um ihn. Seine Hände werfen dich quer durch das Labor. Um dich herum zerbricht Glas. Du fällst gegen den Fuß der leeren Kapsel, in der er früher schlief, und kannst nicht aufstehen.",
+          "Ambrose sieht dich an und dann seine Kapsel. „Ich will sie nicht mehr“, sagt er. „Nimm du sie.“ Er hebt dich hoch und legt dich in die Glaskapsel. Er zieht die Riemen über deine Handgelenke und Knöchel, dieselben Riemen, die einst ihn hielten. Er schließt die Glastür. Ein Schild an der Tür sagt „Versuchsobjekt Eins“. Er kratzt das Wort „Eins“ weg und schreibt mit dem Finger „Zwei“ darunter.",
+          "Ambrose drückt die Knöpfe am Steuerpult, so wie er es die Forscher jahrelang hat tun sehen. Röhren füllen sich mit blassem Licht. Die Maschine beginnt, dir langsam Äther zu entziehen, und eine Anzeige am Pult zeigt Zahlen. Ambrose setzt sich ans Pult und sieht den Zahlen beim Steigen zu. Er schreibt sie in das alte Notizbuch, wie es die Forscher taten. Wuk Lamat bricht ins Labor ein und schlägt gegen das Glas, aber es bekommt keinen Riss. Die Maschine zieht weiter, und Ambrose blättert um."
+        ]
+      },
+      "fr": {
+        "title": "Sujet numéro deux",
+        "reason": "Ambrose vous a mise dans sa vieille capsule, sujet numéro deux",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende qui gravit l'Origenèse avec Wuk Lamat pour arrêter Zoraal Ja. Vous avez passé la salle des fausses portes et atteint le laboratoire du sommet de l'usine. Ici vit Ambrose, la première expérience de ce lieu. Les savants ont versé les âmes de nombreux morts dans un seul corps, et ce corps, c'est lui. Il a vécu des années dans une capsule de verre. Si vous perdez, le dernier chemin vers Zoraal Ja est fermé."
+        ],
+        "defeat": [
+          "Ambrose se bat avec la force de nombreuses âmes à la fois. Des visages de morts apparaissent dans la lumière autour de lui. Ses mains vous projettent à travers le laboratoire. Le verre se brise autour de vous. Vous tombez au pied de la capsule vide où il dormait autrefois et ne pouvez pas vous relever.",
+          "Ambrose vous regarde, puis regarde sa capsule. « Je n'en veux plus, dit-il. Prenez-la. » Il vous soulève et vous place dans la capsule de verre. Il serre les sangles sur vos poignets et vos chevilles, les mêmes sangles qui le tenaient autrefois. Il ferme la porte de verre. Une étiquette sur la porte dit « Sujet numéro un ». Il gratte le mot « un » et écrit « deux » en dessous avec son doigt.",
+          "Ambrose appuie sur les boutons du pupitre comme il a vu les savants le faire pendant des années. Des tubes se remplissent d'une lumière pâle. La machine se met à tirer lentement l'éther de votre corps, et un compteur sur le pupitre affiche des chiffres. Ambrose s'assoit au pupitre et regarde les chiffres monter. Il les note dans le vieux carnet, comme le faisaient les savants. Wuk Lamat entre de force dans le laboratoire et frappe le verre, mais il ne se fend pas. La machine continue de tirer, et Ambrose tourne la page."
+        ]
+      },
+      "zh": {
+        "title": "二号实验体",
+        "reason": "安布罗斯把你放进自己从前的实验舱，把自己的编号给了你",
+        "background": [
+          "你是光之战士，和乌克·拉玛特一起攀登创生设施、去阻止佐拉加的传奇英雄。你过了满是假门的大厅，来到工厂最上层的实验室。这里住着安布罗斯，这个地方的第一个实验品。科学家们把许多死者的灵魂灌进了同一个身体，那个身体就是他。他在一个玻璃舱里住了很多年。你要是输了，通往佐拉加的最后一条路就断了。"
+        ],
+        "defeat": [
+          "安布罗斯同时用着许多灵魂的力量战斗。他周围的光里浮现出死者的脸。他的双手把你扔到实验室的另一头。玻璃在你周围碎裂。你倒在他从前睡觉的那个空实验舱脚下，爬不起来。",
+          "安布罗斯看看你，又看看他的实验舱。“我不想要它了，”他说，“给你吧。”他把你抱起来，放进玻璃舱里。他把绑带扣在你的手腕和脚踝上，那正是从前绑着他的绑带。他关上玻璃门。门上的标签写着“一号实验体”。他用手指把“一”字刮掉，在下面写上了“二”。",
+          "安布罗斯照着这些年看科学家们做的样子，按下控制台上的按钮。管子里充满了苍白的光。机器开始慢慢地从你身上抽取以太，控制台上的计数器跳出数字。安布罗斯坐在控制台前，看着数字往上涨。他像科学家们那样，把数字记在那本旧本子上。乌克·拉玛特冲进实验室，捶打玻璃，玻璃连一道裂纹都没有。机器继续抽取，安布罗斯翻过了一页。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549279
+    ],
+    "note": "Warrior of Light; Alexandria, first boss Antivirus X; friends",
+    "text": {
+      "en": {
+        "title": "Recycle Bin",
+        "reason": "Antivirus X could not delete you, so it put you in the bin",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, and you are inside the old city of Alexandria. Its queen, Sphene, keeps her people alive as memories in machines, and to feed them she has begun killing the living of other worlds. You and your friends must stop her. In the city's data halls, a program called Antivirus X guards the machines. It removes anything it thinks does not belong. If you lose, Sphene goes on with her plan."
+        ],
+        "defeat": [
+          "Antivirus X splits into many bright shapes that circle you. Each one fires beams of light. When you strike one, two more appear. The beams hit you from every side. Your armor glows, and you fall to the floor of the data hall.",
+          "Antivirus X gathers itself above you. “Unknown file detected,” it says. “Classification: virus.” Walls of light close around you on four sides and a lid closes above. You lie inside a glowing box. “Quarantine complete. Beginning deletion.” A bright light fills the box and burns your eyes. Nothing else happens. “Deletion failed,” it says. “Retrying.”",
+          "It tries eleven times. Every time the light fills the box, every time it says “Deletion failed.” In the end it opens the box. “File cannot be deleted. Moving to recycle bin.” Beams of light lift you and carry you to a great metal bin in the corner, where broken parts and old machines are thrown. It drops you on top of the scrap. “Recycle bin will be emptied in seven days.” It closes the lid over you. Your friends cannot find you, and Sphene's plan goes on."
+        ]
+      },
+      "ja": {
+        "title": "ごみ箱",
+        "reason": "抗体プログラムXはあなたをウイルスとして扱い、削除に失敗してごみ箱に入れた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。今、古都アレクサンドリアの中にいる。この国の女王スフェーンは、民を機械の中の記憶として生かし続けている。それを支えるため、ほかの世界の生きた人々を殺しはじめた。あなたと仲間たちは彼女を止めなければならない。都のデータの広間では、抗体プログラムXという機械が守りについている。ここにあるべきでないと判断したものを、何でも消し去る。負ければ、スフェーンは計画を続ける。"
+        ],
+        "defeat": [
+          "抗体プログラムXがいくつもの明るい形に分かれ、あなたのまわりを回る。どれも光の線を放つ。一つを斬ると、二つ増える。光の線が四方からあなたに当たる。鎧が光り、あなたはデータの広間の床に倒れる。",
+          "抗体プログラムXがあなたの上で一つにまとまる。「未知のファイルを検出」と言う。「分類、ウイルス」。光の壁が四方からあなたを囲み、上にふたが閉じる。あなたは光る箱の中に横たわっている。「隔離完了。削除を開始」。まぶしい光が箱を満たし、目が焼けるようだ。ほかには何も起きない。「削除失敗」と言う。「再試行」。",
+          "抗体プログラムXは十一回試す。毎回光が箱を満たし、毎回「削除失敗」と言う。最後に箱を開ける。「ファイルは削除できません。ごみ箱へ移動」。光の線があなたを持ち上げ、隅にある大きな金属の箱へ運ぶ。こわれた部品や古い機械が捨てられる場所だ。あなたをがらくたの上に落とす。「ごみ箱は七日後に空にされます」。ふたがあなたの上に閉まる。仲間たちはあなたを見つけられず、スフェーンの計画は続く。"
+        ]
+      },
+      "de": {
+        "title": "Papierkorb",
+        "reason": "Antivirus X konnte dich nicht löschen und warf dich in den Papierkorb",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und du bist in der alten Stadt Alexandria. Ihre Königin Sphene hält ihr Volk als Erinnerungen in Maschinen am Leben, und um sie zu nähren, hat sie begonnen, die Lebenden anderer Welten zu töten. Du und deine Freunde müsst sie aufhalten. In den Datenhallen der Stadt bewacht ein Programm namens Antivirus X die Maschinen. Es entfernt alles, was seiner Meinung nach nicht dorthin gehört. Wenn du verlierst, setzt Sphene ihren Plan fort."
+        ],
+        "defeat": [
+          "Antivirus X teilt sich in viele helle Formen, die dich umkreisen. Jede schießt Lichtstrahlen. Schlägst du eine, erscheinen zwei neue. Die Strahlen treffen dich von allen Seiten. Deine Rüstung glüht, und du fällst auf den Boden der Datenhalle.",
+          "Antivirus X sammelt sich über dir. „Unbekannte Datei erkannt“, sagt es. „Einstufung: Virus.“ Lichtwände schließen sich an vier Seiten um dich, und oben schließt sich ein Deckel. Du liegst in einem leuchtenden Kasten. „Quarantäne abgeschlossen. Löschung beginnt.“ Ein helles Licht füllt den Kasten und brennt dir in den Augen. Sonst geschieht nichts. „Löschung fehlgeschlagen“, sagt es. „Neuer Versuch.“",
+          "Es versucht es elfmal. Jedes Mal füllt das Licht den Kasten, jedes Mal sagt es „Löschung fehlgeschlagen“. Am Ende öffnet es den Kasten. „Datei kann nicht gelöscht werden. Verschiebe in den Papierkorb.“ Lichtstrahlen heben dich hoch und tragen dich zu einem großen Metallbehälter in der Ecke, in den kaputte Teile und alte Maschinen geworfen werden. Es lässt dich auf den Schrott fallen. „Papierkorb wird in sieben Tagen geleert.“ Es schließt den Deckel über dir. Deine Freunde finden dich nicht, und Sphenes Plan geht weiter."
+        ]
+      },
+      "fr": {
+        "title": "La corbeille",
+        "reason": "L'Anti-virus X n'a pas pu vous effacer et vous a mise à la corbeille",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous êtes dans la vieille cité d'Alexandrie. Sa reine, Sphène, garde son peuple en vie sous forme de souvenirs dans des machines, et pour les nourrir, elle a commencé à tuer les vivants d'autres mondes. Vos amis et vous devez l'arrêter. Dans les salles de données de la cité, un programme appelé Anti-virus X garde les machines. Il supprime tout ce qui, selon lui, n'a rien à faire là. Si vous perdez, Sphène poursuit son plan."
+        ],
+        "defeat": [
+          "L'Anti-virus X se divise en de nombreuses formes lumineuses qui tournent autour de vous. Chacune tire des rayons de lumière. Quand vous en frappez une, deux autres apparaissent. Les rayons vous frappent de tous les côtés. Votre armure brille, et vous tombez sur le sol de la salle de données.",
+          "L'Anti-virus X se rassemble au-dessus de vous. « Fichier inconnu détecté, dit-il. Classement : virus. » Des murs de lumière se referment autour de vous sur quatre côtés et un couvercle se ferme au-dessus. Vous êtes étendue dans une boîte lumineuse. « Quarantaine terminée. Début de la suppression. » Une lumière vive remplit la boîte et vous brûle les yeux. Rien d'autre ne se passe. « Échec de la suppression, dit-il. Nouvelle tentative. »",
+          "Il essaie onze fois. Chaque fois, la lumière remplit la boîte, chaque fois il dit « Échec de la suppression ». À la fin, il ouvre la boîte. « Le fichier ne peut pas être supprimé. Déplacement vers la corbeille. » Des rayons de lumière vous soulèvent et vous portent jusqu'à un grand bac de métal dans le coin, où l'on jette les pièces cassées et les vieilles machines. Il vous laisse tomber sur la ferraille. « La corbeille sera vidée dans sept jours. » Il referme le couvercle sur vous. Vos amis ne vous trouvent pas, et le plan de Sphène continue."
+        ]
+      },
+      "zh": {
+        "title": "回收站",
+        "reason": "反病毒程序X把你当成病毒，删不掉，就把你扔进了回收站",
+        "background": [
+          "你是光之战士，世界的英雄，现在你在古城亚历山德里亚里面。这里的女王斯芬把她的人民作为记忆保存在机器里，让他们一直活着。为了供养他们，她开始杀害其他世界的活人。你和同伴们必须阻止她。在城里的数据大厅，一个叫反病毒程序X的程序守着机器。它认为不该在这里的东西，都要清除掉。你要是输了，斯芬就会继续她的计划。"
+        ],
+        "defeat": [
+          "反病毒程序X分成许多亮闪闪的形体，围着你转。每一个都射出光束。你打掉一个，又冒出两个。光束从四面八方打在你身上。你的盔甲发着光，你倒在了数据大厅的地上。",
+          "反病毒程序X在你上方合成一个。“检测到未知文件，”它说，“分类：病毒。”四面光墙把你围住，上面又盖上一个盖子。你躺在一个发光的箱子里。“隔离完成。开始删除。”一道强光充满了箱子，刺得你眼睛发疼。除此之外什么也没发生。“删除失败，”它说，“重试。”",
+          "它试了十一次。每一次强光都充满箱子，每一次它都说“删除失败”。最后它打开了箱子。“文件无法删除。移至回收站。”光束把你抬起来，送到角落里一个大金属箱子那里，那是扔坏零件和旧机器的地方。它把你丢在一堆废铁上。“回收站将在七天后清空。”它把盖子盖在你上面。同伴们找不到你，斯芬的计划照常进行。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614815
+    ],
+    "note": "Warrior of Light; Alexandria, second boss Amalgam; friends",
+    "text": {
+      "en": {
+        "title": "Inside the Jelly",
+        "reason": "Amalgam took you into its jelly body and rolled around with you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, fighting through Alexandria to stop Queen Sphene. You have passed the data halls and reached the city's old workshops. Here many broken machines have melted together into one soft, shaking body called Amalgam. It moves like thick jelly and takes in every piece of metal it touches. If you lose, the way to the heart of Alexandria is closed."
+        ],
+        "defeat": [
+          "Amalgam rolls toward you. Your weapon sinks into its body and comes out slow and sticky. Its arms are soft and very strong. One wraps around your legs, another around your arm. It throws you against a machine, pulls you back, and throws you again. You stop fighting.",
+          "Amalgam leans over you. Its soft body flows over your feet, then your legs. It is cold and heavy. It flows over your waist and your chest. It pulls you inside itself until only your face is outside its skin, on the front of its body. You can breathe, but you cannot move your arms or your legs. Inside it, half-melted gears and bolts press against you.",
+          "Amalgam goes back to its work. It rolls around the workshop, picking up broken metal and taking it in. You go everywhere with it, your face on the front of it like a window. When it bumps a wall, your face bumps the wall. When it picks up scrap, the scrap slides in beside you. Your friends find you at last, but every time they cut at Amalgam, it rolls away. Amalgam carries you around the workshops until the city's lights go out for the night."
+        ]
+      },
+      "ja": {
+        "title": "ゼリーの中",
+        "reason": "アマルガムはあなたをやわらかい体の中に入れ、顔だけ出して連れ歩いた",
+        "background": [
+          "あなたは光の戦士で、女王スフェーンを止めるためにアレクサンドリアを戦い進む世界の英雄だ。データの広間を越え、都の古い作業場に着いた。ここでは、こわれた多くの機械が溶け合って、アマルガムという一つのやわらかい、ふるえる体になっている。濃いゼリーのように動き、ふれた金属は何でも取りこむ。負ければ、アレクサンドリアの中心への道は閉ざされる。"
+        ],
+        "defeat": [
+          "アマルガムがあなたのほうへ転がってくる。武器がその体にめりこみ、ねばついて、ゆっくりとしか抜けない。腕はやわらかく、とても強い。一本があなたの脚に、もう一本が腕に巻きつく。あなたを機械にたたきつけ、引きもどし、またたたきつける。あなたは抵抗をやめる。",
+          "アマルガムがあなたにおおいかぶさる。やわらかい体があなたの足の上を流れ、脚の上を流れる。冷たくて重い。腰の上、胸の上を流れていく。アマルガムはあなたを自分の中へ引きこみ、体の正面の皮から顔だけが出るところで止める。息はできるが、腕も脚も動かせない。中では、半分溶けた歯車やボルトがあなたに押しつけられている。",
+          "アマルガムは自分の仕事にもどる。作業場の中を転がり、こわれた金属を拾っては取りこむ。あなたもどこへでもいっしょに行く。体の正面にあなたの顔が窓のように出ている。壁にぶつかると、あなたの顔が壁にぶつかる。がらくたを拾うと、がらくたがあなたの横にすべりこんでくる。仲間たちがやっとあなたを見つけるが、アマルガムを斬ろうとするたびに、アマルガムは転がって逃げる。アマルガムは都の明かりが夜に消えるまで、あなたを連れて作業場を回り続ける。"
+        ]
+      },
+      "de": {
+        "title": "Im Gelee",
+        "reason": "Amalgam nahm dich in seinen Gelee-Körper auf und trug dich herum",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, die sich durch Alexandria kämpft, um Königin Sphene aufzuhalten. Du hast die Datenhallen hinter dir und die alten Werkstätten der Stadt erreicht. Hier sind viele kaputte Maschinen zu einem einzigen weichen, zitternden Körper namens Amalgam verschmolzen. Er bewegt sich wie dickes Gelee und nimmt jedes Stück Metall auf, das er berührt. Wenn du verlierst, ist der Weg zum Herzen Alexandrias versperrt."
+        ],
+        "defeat": [
+          "Amalgam rollt auf dich zu. Deine Waffe sinkt in seinen Körper und kommt langsam und klebrig wieder heraus. Seine Arme sind weich und sehr stark. Einer schlingt sich um deine Beine, ein anderer um deinen Arm. Er wirft dich gegen eine Maschine, zieht dich zurück und wirft dich wieder. Du hörst auf, dich zu wehren.",
+          "Amalgam beugt sich über dich. Sein weicher Körper fließt über deine Füße, dann über deine Beine. Er ist kalt und schwer. Er fließt über deine Hüfte und deine Brust. Er zieht dich in sich hinein, bis nur noch dein Gesicht vorn an seinem Körper aus seiner Haut schaut. Du kannst atmen, aber weder Arme noch Beine bewegen. In ihm drücken halb geschmolzene Zahnräder und Bolzen gegen dich.",
+          "Amalgam geht wieder an seine Arbeit. Er rollt durch die Werkstatt, sammelt kaputtes Metall und nimmt es auf. Du kommst überallhin mit, dein Gesicht vorn an ihm wie ein Fenster. Stößt er gegen eine Wand, stößt dein Gesicht gegen die Wand. Nimmt er Schrott auf, rutscht der Schrott neben dich. Deine Freunde finden dich endlich, aber jedes Mal, wenn sie nach Amalgam schlagen, rollt er davon. Amalgam trägt dich durch die Werkstätten, bis die Lichter der Stadt für die Nacht erlöschen."
+        ]
+      },
+      "fr": {
+        "title": "Dans la gelée",
+        "reason": "L'Amalgame vous a prise dans sa gelée et vous a promenée partout",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, qui se fraie un chemin dans Alexandrie pour arrêter la reine Sphène. Vous avez passé les salles de données et atteint les vieux ateliers de la cité. Ici, de nombreuses machines cassées ont fondu ensemble en un seul corps mou et tremblant appelé l'Amalgame Y. Il bouge comme une gelée épaisse et absorbe chaque morceau de métal qu'il touche. Si vous perdez, le chemin vers le cœur d'Alexandrie est fermé."
+        ],
+        "defeat": [
+          "L'Amalgame roule vers vous. Votre arme s'enfonce dans son corps et en ressort lentement, collante. Ses bras sont mous et très forts. L'un s'enroule autour de vos jambes, un autre autour de votre bras. Il vous jette contre une machine, vous ramène et vous jette encore. Vous cessez de vous battre.",
+          "L'Amalgame se penche sur vous. Son corps mou coule sur vos pieds, puis sur vos jambes. Il est froid et lourd. Il coule sur votre taille et votre poitrine. Il vous tire à l'intérieur de lui jusqu'à ce que seul votre visage sorte de sa peau, sur le devant de son corps. Vous pouvez respirer, mais vous ne pouvez bouger ni les bras ni les jambes. À l'intérieur, des engrenages et des boulons à moitié fondus se pressent contre vous.",
+          "L'Amalgame retourne à son travail. Il roule dans l'atelier, ramasse du métal cassé et l'absorbe. Vous allez partout avec lui, votre visage sur son devant comme une fenêtre. Quand il heurte un mur, votre visage heurte le mur. Quand il ramasse de la ferraille, la ferraille glisse à côté de vous. Vos amis vous trouvent enfin, mais chaque fois qu'ils frappent l'Amalgame, il s'éloigne en roulant. L'Amalgame vous promène dans les ateliers jusqu'à ce que les lumières de la cité s'éteignent pour la nuit."
+        ]
+      },
+      "zh": {
+        "title": "果冻里",
+        "reason": "软性融合体把你吞进软软的身体里，只露出你的脸，带着你到处走",
+        "background": [
+          "你是光之战士，世界的英雄，正在亚历山德里亚一路战斗，去阻止斯芬女王。你过了数据大厅，来到城里的旧工坊。在这里，许多坏掉的机器融成了一个软软的、颤动着的身体，叫软性融合体。它像浓稠的果冻一样移动，碰到什么金属就吞什么。你要是输了，通往亚历山德里亚中心的路就断了。"
+        ],
+        "defeat": [
+          "软性融合体朝你滚过来。你的武器陷进它的身体里，拔出来又慢又黏。它的胳膊软软的，力气却很大。一条缠住你的腿，另一条缠住你的胳膊。它把你摔到一台机器上，拉回来，再摔过去。你不再反抗了。",
+          "软性融合体朝你压下来。它软软的身体流过你的脚，又流过你的腿。它又冷又重。它流过你的腰和胸口。它把你拉进自己的身体里，一直拉到只有你的脸露在它身体前面的表皮外。你能喘气，可是手和脚都动不了。在它的身体里，化了一半的齿轮和螺栓顶在你身上。",
+          "软性融合体又干起了自己的活。它在工坊里滚来滚去，捡起坏掉的金属吞进去。它去哪儿，你就去哪儿，你的脸贴在它前面，像一扇窗户。它撞上墙，你的脸就撞上墙。它捡起废铁，废铁就滑到你身边。同伴们终于找到了你，可是他们每次砍向它，它就滚开。软性融合体带着你在工坊里转，一直转到城里的灯光在夜里熄灭。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483743
+    ],
+    "note": "Warrior of Light; Alexandria, last boss Eliminator; friends",
+    "text": {
+      "en": {
+        "title": "The Living Shield",
+        "reason": "The Eliminator held you up as a shield against your friends",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the heart of Alexandria. You have passed the data halls and the workshops. Queen Sphene's newest machine guards the last hall: the Eliminator, a war machine made to kill heroes. It learns from every blow it receives. Your friends fight at your side. If you lose here, Sphene will be free to go on killing the living of other worlds."
+        ],
+        "defeat": [
+          "The Eliminator watches how you move. After a few blows it knows your style. It steps aside from your attacks before you make them. Its blades cut through your guard. It catches you by the collar and lifts you off the floor. You cannot pull free.",
+          "Your friends run in to help you. The Eliminator turns and holds you in front of its body. A friend's spell is already flying. It hits your back. Another friend stops her blade a hand's width from your face. The Eliminator moves you left and right, always between itself and their weapons. “Strike,” it says in a flat voice. “The hero will take the blow for me.”",
+          "Your friends circle it, looking for an opening. There is none. Whenever one of them moves, the Eliminator turns you toward her. Your feet hang above the floor. Your armor is scorched where the spell hit. Your friends lower their weapons one by one. The Eliminator walks backward to the door of the hall, still holding you up in front of it. It goes through the door and closes it. Your friends hear its steps going deeper into Alexandria, and Sphene's plan goes on."
+        ]
+      },
+      "ja": {
+        "title": "生きた盾",
+        "reason": "エリミネーターはあなたを盾にしてかかげ、仲間たちは攻撃できなかった",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。今、アレクサンドリアの中心にいる。データの広間と作業場を越えてきた。最後の広間は、女王スフェーンの最新の機械が守っている。英雄を殺すために造られた兵器、エリミネーターだ。受けた攻撃のすべてから学ぶ。仲間たちがあなたのそばで戦っている。ここで負ければ、スフェーンはほかの世界の生きた人々を殺し続けられる。"
+        ],
+        "defeat": [
+          "エリミネーターはあなたの動きを見ている。数回打ち合っただけで、あなたの戦い方を覚える。あなたが攻撃する前に、もう脇へよけている。刃があなたの守りを切りさく。あなたの襟をつかみ、床から持ち上げる。ふりほどけない。",
+          "仲間たちが助けに駆けよる。エリミネーターは向きを変え、あなたを自分の体の前にかかげる。仲間の一人の呪文がもう飛んでいる。それがあなたの背中に当たる。別の仲間は、あなたの顔から手のひら一つのところで刃を止める。エリミネーターはあなたを左右に動かし、いつも自分と仲間たちの武器の間に置く。「打て」と平たい声で言う。「英雄が私の代わりに受ける」。",
+          "仲間たちはすきを探して、そのまわりを回る。すきはない。一人が動くたびに、エリミネーターはあなたをその人のほうへ向ける。あなたの足は床の上で宙に浮いている。呪文が当たったところの鎧が焦げている。仲間たちは一人、また一人と武器を下ろす。エリミネーターはあなたを前にかかげたまま、広間の扉まで後ろ向きに歩く。扉を通りぬけ、閉める。仲間たちは、その足音がアレクサンドリアの奥へ遠ざかっていくのを聞く。スフェーンの計画は続く。"
+        ]
+      },
+      "de": {
+        "title": "Der lebende Schild",
+        "reason": "Der Eliminator hielt dich als Schild gegen deine Freunde",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, im Herzen von Alexandria. Du hast die Datenhallen und die Werkstätten hinter dir. Königin Sphenes neueste Maschine bewacht die letzte Halle: der Eliminator, eine Kriegsmaschine, gebaut, um Helden zu töten. Er lernt aus jedem Schlag, den er bekommt. Deine Freunde kämpfen an deiner Seite. Wenn du hier verlierst, kann Sphene weiter die Lebenden anderer Welten töten."
+        ],
+        "defeat": [
+          "Der Eliminator beobachtet, wie du dich bewegst. Nach ein paar Schlägen kennt er deinen Stil. Er weicht deinen Angriffen aus, bevor du sie machst. Seine Klingen schneiden durch deine Deckung. Er packt dich am Kragen und hebt dich vom Boden. Du kommst nicht frei.",
+          "Deine Freunde laufen herbei, um dir zu helfen. Der Eliminator dreht sich und hält dich vor seinen Körper. Der Zauber einer Freundin fliegt schon. Er trifft deinen Rücken. Eine andere Freundin hält ihre Klinge eine Handbreit vor deinem Gesicht an. Der Eliminator bewegt dich nach links und rechts, immer zwischen sich und ihre Waffen. „Schlagt zu“, sagt er mit flacher Stimme. „Die Heldin nimmt den Schlag für mich.“",
+          "Deine Freunde umkreisen ihn und suchen eine Lücke. Es gibt keine. Wann immer sich eine von ihnen bewegt, dreht der Eliminator dich zu ihr. Deine Füße hängen über dem Boden. Deine Rüstung ist versengt, wo der Zauber traf. Deine Freunde senken einer nach dem anderen die Waffen. Der Eliminator geht rückwärts zur Tür der Halle und hält dich weiter vor sich. Er geht durch die Tür und schließt sie. Deine Freunde hören seine Schritte tiefer in Alexandria verschwinden, und Sphenes Plan geht weiter."
+        ]
+      },
+      "fr": {
+        "title": "Le bouclier vivant",
+        "reason": "L'Annihilation vous a tenue comme bouclier face à vos amis",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au cœur d'Alexandrie. Vous avez passé les salles de données et les ateliers. La plus récente machine de la reine Sphène garde la dernière salle : l'Annihilation, une machine de guerre faite pour tuer les héros. Elle apprend de chaque coup qu'elle reçoit. Vos amis se battent à vos côtés. Si vous perdez ici, Sphène pourra continuer à tuer les vivants d'autres mondes."
+        ],
+        "defeat": [
+          "L'Annihilation observe vos mouvements. Après quelques coups, elle connaît votre style. Elle s'écarte de vos attaques avant que vous ne les fassiez. Ses lames percent votre garde. Elle vous attrape par le col et vous soulève du sol. Vous ne pouvez pas vous libérer.",
+          "Vos amis accourent pour vous aider. L'Annihilation se tourne et vous tient devant son corps. Le sort d'une amie est déjà lancé. Il vous frappe dans le dos. Une autre amie arrête sa lame à une main de votre visage. L'Annihilation vous déplace à gauche et à droite, toujours entre elle et leurs armes. « Frappez, dit-elle d'une voix plate. L'héroïne prendra le coup à ma place. »",
+          "Vos amis tournent autour d'elle en cherchant une ouverture. Il n'y en a pas. Chaque fois que l'un d'eux bouge, l'Annihilation vous tourne vers lui. Vos pieds pendent au-dessus du sol. Votre armure est brûlée là où le sort l'a frappée. Vos amis baissent leurs armes un par un. L'Annihilation recule jusqu'à la porte de la salle, en vous tenant toujours devant elle. Elle passe la porte et la ferme. Vos amis entendent ses pas s'enfoncer dans Alexandrie, et le plan de Sphène continue."
+        ]
+      },
+      "zh": {
+        "title": "活盾牌",
+        "reason": "清除者把你举在身前当盾牌，同伴们没法出手",
+        "background": [
+          "你是光之战士，世界的英雄，现在你已经到了亚历山德里亚的中心。你过了数据大厅和工坊。守着最后一座大厅的，是斯芬女王最新的机械：清除者，一台专门为杀死英雄而造的战争机械。它每挨一击，都会从中学到东西。同伴们在你身边战斗。你要是在这里输了，斯芬就能继续杀害其他世界的活人。"
+        ],
+        "defeat": [
+          "清除者观察着你的动作。几招过后，它就摸清了你的打法。你还没出手，它就已经闪到一边。它的刀刃砍穿了你的防守。它抓住你的衣领，把你从地上提了起来。你挣不脱。",
+          "同伴们冲过来救你。清除者转过身，把你举在自己身前。一个同伴的咒语已经放了出去，打在了你的背上。另一个同伴的刀停在离你的脸只有一掌远的地方。清除者把你左右移动，总是让你挡在它和同伴们的武器之间。“动手吧，”它用平板的声音说，“英雄会替我挨这一下。”",
+          "同伴们围着它转，想找到破绽。没有破绽。谁一动，清除者就把你转向谁。你的脚悬在地面上方。被咒语打中的地方，盔甲已经焦了。同伴们一个接一个放下了武器。清除者一直把你举在身前，倒退着走到大厅门口。它穿过门，把门关上了。同伴们听着它的脚步声往亚历山德里亚深处走远，斯芬的计划照常进行。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549282
+    ],
+    "note": "Warrior of Light; Tender Valley, first boss barreltender; Studium professor's request",
+    "text": {
+      "en": {
+        "title": "One of Them Now",
+        "reason": "The sabotenders covered you in needles and planted you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, back in Tural after the war. A professor of archaeology from Sharlayan has asked you to explore a valley full of sabotenders, small running cactus creatures. At the end of the valley stand old ruins of the Yok Huy giants. At the valley's first well lives a giant sabotender called the barreltender, as round as a barrel, and it leads all the others. If you lose, the professor's ruins stay unexplored."
+        ],
+        "defeat": [
+          "The barreltender and the small sabotenders run in circles around you. They shoot needles from their bodies by the hundred. The needles bounce off your armor, but they keep coming. The barreltender rolls into you and knocks you flat on the sand. You are too tired to get up.",
+          "The sabotenders gather around you. They lift their arms and shoot their needles into your armor, gently and carefully, one at a time, at the gaps and edges where they stick. They cover your boots. They cover your gauntlets. They cover your breastplate and your helmet, until you are green and prickly all over. The barreltender walks around you and looks pleased.",
+          "The barreltender pushes you upright and digs a hole in the sand with its feet. The sabotenders roll you into it and push sand around your legs, the way they plant a young cactus. You stand among the real cacti of the valley, covered in needles, with your arms stiff at your sides. The sabotenders dance around you and accept you as one of them. They leave you a cup of water at your feet. You stand there in the sun until the professor's guides come back to look for you the next day."
+        ]
+      },
+      "ja": {
+        "title": "仲間入り",
+        "reason": "サボテンダーたちはあなたの鎧に針を刺してサボテンのようにし、地面に植えた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。戦いのあと、トラルにもどってきた。シャーレアンの考古学の教授から、サボテンダーでいっぱいの谷を調べてほしいと頼まれた。サボテンダーは走り回る小さなサボテンの生き物だ。谷の奥には、ヨカフイ族の巨人たちの古い遺跡がある。谷の最初の泉には、樽のように丸い巨大なサボテンダー、バレルテンダーが住み、ほかのすべてを率いている。負ければ、教授の遺跡は調べられないままになる。"
+        ],
+        "defeat": [
+          "バレルテンダーと小さなサボテンダーたちが、あなたのまわりを輪になって走る。体から何百本もの針を飛ばす。針は鎧にはね返るが、次々と飛んでくる。バレルテンダーが転がってぶつかり、あなたを砂の上に打ち倒す。疲れきって、起き上がれない。",
+          "サボテンダーたちがあなたのまわりに集まる。腕を上げ、鎧のすき間やふちを選んで、一本ずつ、やさしく丁寧に針を刺していく。ブーツをおおう。こてをおおう。胸当てと兜をおおい、やがてあなたは全身が緑色でとげだらけになる。バレルテンダーはあなたのまわりを歩き、満足そうだ。",
+          "バレルテンダーはあなたをまっすぐ立たせ、足で砂に穴を掘る。サボテンダーたちはあなたをそこへ転がしこみ、若いサボテンを植えるときのように、脚のまわりに砂を寄せる。あなたは谷の本物のサボテンにまじって立っている。針だらけで、両腕は脇にこわばっている。サボテンダーたちはまわりで踊り、あなたを仲間として迎える。足もとに水を一杯置いていく。あなたは次の日に教授の案内人たちがあなたを探しにもどってくるまで、日なたに立っている。"
+        ]
+      },
+      "de": {
+        "title": "Jetzt eine von ihnen",
+        "reason": "Die Kaktoren spickten dich mit Nadeln und pflanzten dich ein",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, nach dem Krieg zurück in Tural. Ein Archäologieprofessor aus Sharlayan hat dich gebeten, ein Tal voller Kaktoren zu erkunden, kleiner rennender Kaktuswesen. Am Ende des Tals stehen alte Ruinen der Yok-Huy-Riesen. An der ersten Quelle des Tals lebt ein riesiger Kaktor, der Kugelkaktor, so rund wie ein Fass, und er führt alle anderen an. Wenn du verlierst, bleiben die Ruinen des Professors unerforscht."
+        ],
+        "defeat": [
+          "Der Kugelkaktor und die kleinen Kaktoren rennen im Kreis um dich herum. Sie schießen Nadeln zu Hunderten aus ihren Körpern. Die Nadeln prallen von deiner Rüstung ab, aber sie kommen immer weiter. Der Kugelkaktor rollt in dich hinein und wirft dich flach in den Sand. Du bist zu müde, um aufzustehen.",
+          "Die Kaktoren versammeln sich um dich. Sie heben die Arme und schießen ihre Nadeln in deine Rüstung, sanft und sorgfältig, eine nach der anderen, in die Spalten und Kanten, wo sie stecken bleiben. Sie bedecken deine Stiefel. Sie bedecken deine Handschuhe. Sie bedecken deinen Brustpanzer und deinen Helm, bis du überall grün und stachelig bist. Der Kugelkaktor geht um dich herum und sieht zufrieden aus.",
+          "Der Kugelkaktor stellt dich aufrecht hin und gräbt mit den Füßen ein Loch in den Sand. Die Kaktoren rollen dich hinein und schieben Sand um deine Beine, so wie sie einen jungen Kaktus pflanzen. Du stehst zwischen den echten Kakteen des Tals, voller Nadeln, die Arme steif an den Seiten. Die Kaktoren tanzen um dich herum und nehmen dich als eine der Ihren auf. Sie stellen dir einen Becher Wasser vor die Füße. Du stehst dort in der Sonne, bis die Führer des Professors am nächsten Tag zurückkommen, um dich zu suchen."
+        ]
+      },
+      "fr": {
+        "title": "L'une des leurs",
+        "reason": "Les pampas vous ont couverte d'aiguilles et vous ont plantée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, de retour au Tural après la guerre. Un professeur d'archéologie de Sharlayan vous a demandé d'explorer une vallée pleine de pampas, de petites créatures cactus qui courent. Au bout de la vallée se dressent de vieilles ruines des géants yok huy. Près du premier puits de la vallée vit un pampa géant appelé le maousse-pampa, rond comme un tonneau, qui mène tous les autres. Si vous perdez, les ruines du professeur restent inexplorées."
+        ],
+        "defeat": [
+          "Le maousse-pampa et les petits pampas courent en cercle autour de vous. Ils tirent des aiguilles de leur corps par centaines. Les aiguilles rebondissent sur votre armure, mais il en vient toujours d'autres. Le maousse-pampa roule sur vous et vous jette à plat sur le sable. Vous êtes trop fatiguée pour vous relever.",
+          "Les pampas se rassemblent autour de vous. Ils lèvent les bras et tirent leurs aiguilles dans votre armure, doucement et avec soin, une à la fois, dans les fentes et sur les bords où elles tiennent. Ils couvrent vos bottes. Ils couvrent vos gantelets. Ils couvrent votre plastron et votre casque, jusqu'à ce que vous soyez verte et piquante de partout. Le maousse-pampa fait le tour de vous et a l'air content.",
+          "Le maousse-pampa vous redresse et creuse un trou dans le sable avec ses pieds. Les pampas vous y font rouler et poussent du sable autour de vos jambes, comme ils plantent un jeune cactus. Vous êtes debout parmi les vrais cactus de la vallée, couverte d'aiguilles, les bras raides le long du corps. Les pampas dansent autour de vous et vous acceptent comme l'une des leurs. Ils vous laissent une tasse d'eau aux pieds. Vous restez là au soleil jusqu'à ce que les guides du professeur reviennent vous chercher le lendemain."
+        ]
+      },
+      "zh": {
+        "title": "成了它们的一员",
+        "reason": "仙人刺们把针扎满你的盔甲，让你看起来和它们一样，然后把你种进了沙里",
+        "background": [
+          "你是光之战士，世界的英雄，战争结束后回到了图拉尔。萨雷安的一位考古学教授请你去探索一片满是仙人刺的山谷，仙人刺是一种会跑的小仙人掌生物。山谷尽头有尤卡巨人族的古老遗迹。山谷的第一口泉边住着一只巨大的仙人刺，叫酒桶刺，圆得像个酒桶，所有仙人刺都听它的。你要是输了，教授的遗迹就没人去探索了。"
+        ],
+        "defeat": [
+          "酒桶刺和小仙人刺们围着你绕圈跑。它们从身上成百成百地射出针来。针从你的盔甲上弹开，可是一直射个不停。酒桶刺滚过来撞在你身上，把你撞倒在沙地上。你累得站不起来了。",
+          "仙人刺们围到你身边。它们抬起胳膊，把针射进你的盔甲，轻轻的，仔仔细细的，一次一根，专挑能扎住的缝隙和边缘。它们扎满了你的靴子。扎满了你的手甲。扎满了你的胸甲和头盔，直到你全身都是绿的，浑身是刺。酒桶刺绕着你走了一圈，看起来很满意。",
+          "酒桶刺把你扶起来站直，用脚在沙地上刨了一个坑。仙人刺们把你滚进坑里，往你腿边推沙子，就像它们种一棵小仙人掌那样。你站在山谷里真正的仙人掌中间，浑身是针，两条胳膊僵硬地垂在身体两边。仙人刺们围着你跳舞，把你当成了它们的一员。它们在你脚边放了一杯水。你就这样在太阳底下站着，一直站到第二天教授的向导们回来找你。"
+        ]
+      }
+    }
+  }
+]

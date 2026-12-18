@@ -1,0 +1,236 @@
+[
+  {
+    "battles": [
+      2147483694
+    ],
+    "note": "Xelphatol - final boss Tozol Huatotl, Ixali ritualist who summons Garuda",
+    "text": {
+      "en": {
+        "background": [
+          "Five and a half centuries ago the Ixal were driven out of the Twelveswood for angering its elementals. They fled north into the mountains of Abalathia and made the windswept canyons of Xelphatol their home, and they have never forgotten what was taken from them. Now word has come that they mean to summon their goddess again, the Lady of the Vortex, and ask her for the forest back.",
+          "You have climbed the First Mountain past their sentries, their balloons and their fan-dancers, with Alphinaud gasping somewhere behind you. At the summit, around a fire that burns green, the ritual is almost complete. Tozol Huatotl leads it, of a bloodline that has served Garuda for generations. He does not stop chanting when he sees you. He only spreads his arms wider, and the wind behind him takes on a shape."
+        ],
+        "defeat": [
+          "The Ixal sing, and the wind answers. You fight Tozol and something you cannot see at the same time, and then you can see it: a woman of green feathers, half-made, who looks down at you with real curiosity. The storm lifts you off the summit and lets you hang there, high over the canyon, turning slowly, while the priest finishes his verse.",
+          "He has a use for you. The summoning wants an offering, and you are the finest thing the Ixal have caught in years. They lay you on the altar, wrapped in strips of prayer cloth, with crystals packed into your pockets. Tozol sings over you for an hour. The tribe dances around the altar and stamps on your fingers in time.",
+          "Then she comes down, fully formed. Garuda looks at the offering a long while, turns you over with one taloned foot, and laughs, a long screech that echoes from every peak. Then she flicks you off the altar into the canyon, like a crumb off a sleeve. The Ixal take it as the best omen in five hundred years. If the goddess can throw away a hero, they say, she can surely throw out the Gridanians.",
+          "You land in a nest of something that is not at home. Alphinaud finds you there three days later. By then the green wind is already blowing south, toward the forest."
+        ],
+        "title": "The Spurned Offering",
+        "reason": "The Ixal offered you to Garuda; she laughed and flicked you into the canyon"
+      },
+      "ja": {
+        "background": [
+          "五百五十年前、イクサル族は精霊の怒りを買い、黒衣森を追われた。北のアバラシア山脈へ逃れ、風の吹きすさぶゼルファトルの渓谷を住処とし、奪われたものを一日たりとも忘れずにきた。そして今、彼らが再び女神を、旋風の女神を降ろし、森を取り返してくれと願おうとしているという報せが届いた。",
+          "見張りを、気球を、扇で舞う者たちを越え、どこか後ろで息を切らすアルフィノを連れて、あなたはゼルファトル山を登ってきた。山頂、緑色に燃える炎のまわりで、儀式はほとんど終わりかけている。率いるのは、代々ガルーダに仕えてきた血筋のトゾル・ファトトル。あなたを見ても詠唱をやめない。ただ両腕をさらに広げた。その背後の風が、形を取り始める。"
+        ],
+        "defeat": [
+          "イクサル族が歌い、風が答えた。トゾルと、目に見えない何かを同時に相手にするうち、それが見えてきた。緑の羽根の女が、半ば形を成して、心底興味深げにあなたを見下ろしている。嵐があなたを山頂から持ち上げ、渓谷の上高くに吊るしたまま、ゆっくり回した。祈祷師が一節を歌い終えるまで。",
+          "使い道はあった。召喚には捧げ物が要る。そしてあなたは、ここ何年かでイクサル族が手に入れた最上の品だった。祈りの布で巻かれ、懐にクリスタルを詰められ、祭壇に寝かされる。トゾルが一時間、その上で歌った。一族は祭壇を巡って踊り、拍子に合わせてあなたの指を踏んだ。",
+          "やがて、女神が完全な姿で降りてきた。ガルーダは捧げ物を長いこと眺め、鉤爪の足であなたをひっくり返し、笑った。峰という峰にこだまする、長い甲高い笑い。それから、袖についたパン屑でも払うように、あなたを祭壇から渓谷へ弾き飛ばした。イクサル族は、五百年来の吉兆だと受け取った。英雄すら捨てられる女神なら、グリダニアの民などわけもなく追い払えるだろう、と。",
+          "落ちた先は、留守中の何かの巣だった。三日後、アルフィノがあなたを見つけたとき、緑の風はもう南へ、森のほうへと吹いていた。"
+        ],
+        "title": "突き返された供物",
+        "reason": "ガルーダへの捧げ物にされ、笑われて渓谷へ弾き飛ばされた"
+      },
+      "de": {
+        "background": [
+          "Vor fünfeinhalb Jahrhunderten wurden die Ixal aus dem Finsterwald vertrieben, weil sie die Gebieter erzürnt hatten. Sie flohen nach Norden in die Berge Abalathias, machten die windgepeitschten Schluchten von Xelphatol zu ihrer Heimat und haben nie vergessen, was man ihnen genommen hat. Nun heißt es, sie wollen ihre Göttin erneut beschwören, die Herrin des Wirbelwinds, und sie bitten, ihnen den Wald zurückzugeben.",
+          "Du hast den Ersten Berg erklommen, vorbei an ihren Wachen, ihren Ballonen und ihren Fächertänzern, irgendwo hinter dir ein keuchender Alphinaud. Auf dem Gipfel, um ein grün brennendes Feuer, ist das Ritual fast vollendet. Es wird von Tozol Huatotl geleitet, aus einer Blutlinie, die Garuda seit Generationen dient. Als er dich sieht, hört er nicht auf zu singen. Er breitet nur die Arme weiter aus, und der Wind hinter ihm nimmt Gestalt an."
+        ],
+        "defeat": [
+          "Die Ixal singen, und der Wind antwortet. Du kämpfst gegen Tozol und zugleich gegen etwas, das du nicht siehst, und dann siehst du es: eine Frau aus grünen Federn, halb fertig, die mit echter Neugier auf dich herabblickt. Der Sturm hebt dich vom Gipfel und lässt dich hoch über der Schlucht hängen, langsam kreisend, bis der Priester seine Strophe beendet hat.",
+          "Er hat Verwendung für dich. Die Beschwörung verlangt eine Opfergabe, und du bist das Feinste, was den Ixal seit Jahren ins Netz gegangen ist. Man legt dich auf den Altar, eingewickelt in Streifen aus Gebetstuch, die Taschen voller Kristalle. Eine Stunde lang singt Tozol über dir. Der Stamm tanzt um den Altar und tritt dir im Takt auf die Finger.",
+          "Dann kommt sie herab, ganz und gar. Garuda betrachtet die Gabe lange, dreht dich mit einer Kralle um und lacht, ein langes Kreischen, das von allen Gipfeln widerhallt. Dann schnippt sie dich vom Altar in die Schlucht wie einen Krümel vom Ärmel. Die Ixal halten es für das beste Omen seit fünfhundert Jahren. Wenn die Göttin einen Helden wegwerfen kann, sagen sie, dann kann sie auch die Gridanier hinauswerfen.",
+          "Du landest im Nest von etwas, das gerade nicht zu Hause ist. Drei Tage später findet dich Alphinaud dort. Da weht der grüne Wind schon nach Süden, auf den Wald zu."
+        ],
+        "title": "Die verschmähte Gabe",
+        "reason": "Die Ixal opferten dich Garuda, sie lachte und schnippte dich fort"
+      },
+      "fr": {
+        "background": [
+          "Il y a cinq siècles et demi, les Ixal furent chassés de la forêt de Sombrelinceul pour avoir courroucé ses esprits. Ils s'enfuirent au nord, dans les montagnes d'Abalathia, firent des canyons balayés de vent de Xelphatol leur foyer, et n'ont jamais oublié ce qu'on leur a pris. On dit maintenant qu'ils veulent invoquer à nouveau leur déesse, la Dame des tourbillons, pour lui demander de leur rendre la forêt.",
+          "Vous avez gravi la Montagne première, en passant leurs sentinelles, leurs ballons et leurs danseurs à éventail, avec Alphinaud qui halète quelque part derrière vous. Au sommet, autour d'un feu qui brûle vert, le rituel est presque achevé. Tozol Huatotl le conduit, issu d'une lignée qui sert Garuda depuis des générations. Il ne cesse pas de chanter en vous voyant. Il ouvre seulement les bras plus grand, et derrière lui, le vent prend forme."
+        ],
+        "defeat": [
+          "Les Ixal chantent, et le vent répond. Vous combattez à la fois Tozol et une chose que vous ne voyez pas, puis vous la voyez : une femme de plumes vertes, à demi formée, qui vous observe avec une sincère curiosité. La tempête vous arrache au sommet et vous laisse suspendu au-dessus du canyon, tournant lentement, le temps que le prêtre achève son couplet.",
+          "Il a l'usage de vous. L'invocation exige une offrande, et vous êtes la plus belle prise des Ixal depuis des années. On vous étend sur l'autel, emmailloté de bandes d'étoffe de prière, les poches bourrées de cristaux. Tozol chante au-dessus de vous pendant une heure. La tribu danse autour de l'autel en vous écrasant les doigts en mesure.",
+          "Puis elle descend, entière. Garuda contemple longuement l'offrande, vous retourne d'une serre et éclate de rire, un long cri strident que renvoient tous les pics. Puis elle vous chasse de l'autel d'une pichenette, dans le canyon, comme une miette sur une manche. Les Ixal y voient le meilleur présage depuis cinq cents ans. Si la déesse peut jeter un héros, disent-ils, elle peut bien jeter dehors les Gridaniens.",
+          "Vous atterrissez dans le nid d'une créature qui n'est pas chez elle. Alphinaud vous y trouve trois jours plus tard. Le vent vert souffle déjà vers le sud, vers la forêt."
+        ],
+        "title": "L'offrande dédaignée",
+        "reason": "Les Ixal vous ont offert à Garuda, qui a ri et vous a jeté au canyon"
+      },
+      "zh": {
+        "background": [
+          "五百五十年前，鸟人族因触怒元灵被逐出了黑衣森林。他们向北逃进阿巴拉提亚山脉，在狂风呼啸的塞尔法特尔溪谷安了家，却从没忘记被夺走的一切。如今传来消息，说他们打算再次召唤他们的女神，那位旋风之主，求她把森林夺回来。",
+          "你越过他们的哨兵、气球和执扇起舞的战士，登上了塞尔法特尔山，阿尔菲诺在身后不知哪里喘着粗气。山顶上，一堆燃着绿焰的篝火周围，仪式已经接近尾声。主持仪式的是托佐尔·法托特尔，他的家族世世代代侍奉迦楼罗。看见你，他并没有停止吟唱，只是把双臂张得更开，他身后的风开始有了形状。"
+        ],
+        "defeat": [
+          "鸟人们歌唱，风便回应。你同时与托佐尔和某个看不见的东西交手，后来你看见它了：一个由绿色羽毛组成、还只成形了一半的女人，正饶有兴致地低头看着你。风暴把你从山顶托起来，悬在溪谷的高空中，慢慢地转，一直转到祭司唱完那一段。",
+          "他用得上你。召唤需要祭品，而你是鸟人族这些年来抓到的最好的东西。你被裹上一条条祈祷布，口袋里塞满水晶，放上了祭坛。托佐尔对着你唱了一个钟头。全族人绕着祭坛跳舞，踩着节拍一下一下地踩你的手指。",
+          "然后，她完整地降临了。迦楼罗端详了祭品很久，用爪子把你翻了个面，笑了起来，那尖利悠长的笑声在每一座山峰间回荡。接着她像弹掉袖子上的面包屑一样，把你从祭坛上弹进了溪谷。鸟人族认为这是五百年来最好的兆头。他们说，女神连英雄都能扔掉，扔掉格里达尼亚人还不是轻而易举。",
+          "你落进了某种动物的巢里，好在主人不在家。三天后阿尔菲诺在那里找到了你。那时，绿色的风已经向南吹去，吹向了森林。"
+        ],
+        "title": "被退回的祭品",
+        "reason": "鸟人族把你献给迦楼罗，她笑着把你弹进了溪谷"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549230
+    ],
+    "note": "Xelphatol - Boss 1: Nuzal Hueloc, Ixali warrior flying on a balloon craft with turrets and airstones",
+    "text": {
+      "en": {
+        "background": [
+          "The Ixal have always dreamed of flight, and in Xelphatol they have taken matters into their own hands. Their warriors cross the canyons in baskets slung under great patched balloons, and the more ambitious ones strap the balloons straight to their backs. If the summoning on the summit is to be stopped, you will have to get past the guard posts on the lower slopes first.",
+          "The first post is held by Nuzal Hueloc, who has a balloon on his back, a spear in his hands and a ring of floating turrets around his platform. Alphinaud stops dead and stares. “Is that... a balloon?” It is, and Nuzal is very proud of it. He rises into the air with a shout, the turrets swing toward you, and somewhere above you there is a creak of ropes."
+        ],
+        "defeat": [
+          "He fights from above and you fight from below, and that is the whole story. The turrets blow hot air beneath you and pitch you up toward him, and he meets you with his spear, and you fall back down onto the stones. Again. And again. After a while he stops bothering with the spear. You are simply sent up, and come down.",
+          "Then he has a better idea. He is losing height; his craft needs ballast that can be thrown off when needed. They rope you under the basket by your belt, among the sandbags, and Nuzal goes on patrol. All afternoon you dangle over the canyon. When he wants to climb, he cuts away a sandbag. When he wants to go faster, he reaches down and takes off one more piece of your armor, and lets it fall.",
+          "The Ixal on the slopes below learn to listen for it: a clank, a long whistle, and a piece of somebody's gear landing in the scree. Children run to collect them. By evening there is nothing left on you to throw, and Nuzal looks down at you thoughtfully, with his knife in his hand. But you weigh just right, and he keeps you.",
+          "Alphinaud waits at the foot of the slope with a sling, hoping to bring the balloon down. He never quite dares to, because he can see who is hanging under it."
+        ],
+        "title": "Ballast",
+        "reason": "Nuzal Hueloc hung you under his balloon and dropped your gear piece by piece"
+      },
+      "ja": {
+        "background": [
+          "イクサル族は昔から空を飛ぶことを夢見てきた。そしてゼルファトルでは、それを自力で叶えてしまった。戦士たちは継ぎ接ぎの大きな気球の下に籠を吊るして渓谷を渡り、野心の強い者は気球を直に背負う。山頂の召喚を止めるには、まず麓の見張り所を抜けねばならない。",
+          "最初の見張り所を守るのは、ヌザル・フェロック。背中に気球、手に槍、足場のまわりには浮遊する砲台が輪を作っている。アルフィノが足を止め、目を丸くした。「あれは……背中に気球を？」その通りで、ヌザルはそれが自慢でならない。雄叫びとともに宙へ昇り、砲台が一斉にこちらを向いた。頭上のどこかで、綱の軋む音がした。"
+        ],
+        "defeat": [
+          "向こうは上から、こちらは下から。話はそれで全部だった。砲台が下から熱風を吹きつけてあなたを打ち上げ、ヌザルが槍で迎え、あなたは石の上へ落ちる。もう一度。さらにもう一度。そのうち、槍を使うのもやめた。あなたはただ打ち上げられ、落ちてくる。",
+          "やがて、ヌザルはもっといいことを思いついた。高度が落ちてきている。この乗り物には、いざというとき捨てられる重しが要るのだ。あなたは腰帯で砂袋と一緒に籠の下へ吊るされ、ヌザルは哨戒に出た。午後いっぱい、渓谷の上でぶら下がった。高く昇りたいときは、砂袋の綱を切る。速く飛びたいときは、手を伸ばしてあなたの鎧をひとつ外し、落とした。",
+          "下の斜面のイクサル族は、その音を聞き分けるようになった。かちゃり、長い風切り音、そして誰かの装備が瓦礫に落ちる音。子供たちが拾いに走る。日暮れにはもう、あなたから落とすものは何も残っていなかった。ヌザルはナイフを手に、考え深げにあなたを見下ろした。だが重さがちょうどよかったので、そのまま吊るしておいた。",
+          "アルフィノは斜面の下で投石紐を構え、気球を落とす機会を窺っていた。最後まで撃てなかった。下に誰がぶら下がっているのか、見えていたからだ。"
+        ],
+        "title": "気球の重し",
+        "reason": "ヌザルの気球の下に吊るされ、装備をひとつずつ落とされた"
+      },
+      "de": {
+        "background": [
+          "Die Ixal haben schon immer vom Fliegen geträumt, und in Xelphatol haben sie die Sache selbst in die Hand genommen. Ihre Krieger überqueren die Schluchten in Körben unter großen, geflickten Ballonen, und die Ehrgeizigeren schnallen sich die Ballone gleich auf den Rücken. Soll die Beschwörung auf dem Gipfel verhindert werden, musst du zuerst an den Wachposten an den unteren Hängen vorbei.",
+          "Den ersten Posten hält Nuzal Hueloc, mit einem Ballon auf dem Rücken, einem Speer in den Händen und einem Ring schwebender Geschütze um seine Plattform. Alphinaud bleibt wie angewurzelt stehen und starrt. „Ist das ... ein Ballon?“ Es ist einer, und Nuzal ist sehr stolz darauf. Mit einem Schrei steigt er auf, die Geschütze schwenken zu dir herum, und irgendwo über dir knarren Seile."
+        ],
+        "defeat": [
+          "Er kämpft von oben und du von unten, und mehr ist dazu nicht zu sagen. Die Geschütze blasen dir heiße Luft unter die Füße und werfen dich zu ihm hinauf, er empfängt dich mit dem Speer, und du fällst zurück auf die Steine. Noch einmal. Und noch einmal. Irgendwann lässt er den Speer weg. Du wirst nur noch hochgeschickt und kommst wieder herunter.",
+          "Dann hat er eine bessere Idee. Er verliert an Höhe, sein Fluggerät braucht Ballast, den man bei Bedarf abwerfen kann. Man bindet dich am Gürtel unter den Korb, zwischen die Sandsäcke, und Nuzal geht auf Patrouille. Den ganzen Nachmittag baumelst du über der Schlucht. Will er steigen, kappt er einen Sandsack. Will er schneller sein, greift er nach unten, nimmt dir noch ein Stück Rüstung ab und lässt es fallen.",
+          "Die Ixal an den Hängen lernen, darauf zu horchen: ein Klirren, ein langes Pfeifen, und irgendwo im Geröll landet ein Stück Ausrüstung. Kinder rennen los und sammeln. Am Abend ist nichts mehr an dir, was man abwerfen könnte, und Nuzal betrachtet dich nachdenklich, das Messer in der Hand. Aber dein Gewicht passt genau, also behält er dich.",
+          "Alphinaud wartet unten am Hang mit einer Schleuder und hofft, den Ballon herunterzuholen. Er wagt es nie ganz, denn er sieht, wer darunter hängt."
+        ],
+        "title": "Ballast",
+        "reason": "Nuzal Hueloc hängte dich unter seinen Ballon und warf deine Rüstung ab"
+      },
+      "fr": {
+        "background": [
+          "Les Ixal ont toujours rêvé de voler, et à Xelphatol, ils ont pris les choses en main. Leurs guerriers franchissent les canyons dans des nacelles suspendues à de grands ballons rapiécés, et les plus ambitieux s'attachent directement le ballon sur le dos. Pour empêcher l'invocation au sommet, il faut d'abord passer les postes de garde des pentes basses.",
+          "Le premier est tenu par Nuzal Hueloc, un ballon sur le dos, une lance à la main et un cercle de tourelles flottantes autour de sa plateforme. Alphinaud s'arrête net et ouvre de grands yeux. « C'est... un ballon ? » C'en est un, et Nuzal en est très fier. Il s'élève avec un cri, les tourelles pivotent vers vous, et quelque part au-dessus, des cordages grincent."
+        ],
+        "defeat": [
+          "Il se bat d'en haut et vous d'en bas, et c'est toute l'histoire. Les tourelles soufflent de l'air chaud sous vos pieds et vous projettent vers lui, il vous accueille à la pointe de sa lance, et vous retombez sur les pierres. Encore. Et encore. Au bout d'un moment, il ne se donne même plus la peine d'utiliser la lance. On vous envoie en l'air, voilà tout, et vous redescendez.",
+          "Puis il a une meilleure idée. Il perd de l'altitude ; son engin a besoin d'un lest qu'on puisse larguer au besoin. On vous attache par la ceinture sous la nacelle, parmi les sacs de sable, et Nuzal part en patrouille. Tout l'après-midi, vous pendez au-dessus du canyon. Quand il veut monter, il coupe un sac de sable. Quand il veut aller plus vite, il tend le bras, vous ôte une pièce d'armure et la lâche.",
+          "Sur les pentes, les Ixal apprennent à reconnaître le bruit : un cliquetis, un long sifflement, et un morceau d'équipement qui atterrit dans les éboulis. Les enfants courent les ramasser. Le soir, il ne reste plus rien à larguer, et Nuzal vous considère pensivement, couteau en main. Mais votre poids est parfait, et il vous garde.",
+          "Alphinaud attend au pied de la pente avec une fronde, dans l'espoir d'abattre le ballon. Il n'ose jamais tout à fait, car il voit bien qui pend dessous."
+        ],
+        "title": "Du lest",
+        "reason": "Nuzal Hueloc vous a pendu sous son ballon et a largué votre armure"
+      },
+      "zh": {
+        "background": [
+          "鸟人族向来梦想飞翔，而在塞尔法特尔，他们自己动手实现了这个梦。战士们坐在吊在补丁摞补丁的大气球下的筐里横渡溪谷，野心大一点的干脆把气球直接绑在背上。要想阻止山顶上的召唤，你得先闯过山坡下方的哨所。",
+          "第一座哨所由奴扎尔·怀罗克把守。他背上一只气球，手里一杆长枪，平台四周还悬浮着一圈炮台。阿尔菲诺猛地停住脚步，瞪大了眼睛：“那是……背着个气球？”没错，而且奴扎尔对此非常得意。他大喝一声升上半空，炮台齐刷刷地转向你，头顶不知哪里传来绳索的吱嘎声。"
+        ],
+        "defeat": [
+          "他在上面打，你在下面打，整件事就是这样。炮台从底下往你脚下吹热风，把你掀上去，他用长枪迎着你，你再摔回石头上。一次，又一次，再一次。后来他连枪都懒得用了，你就是被送上去，再掉下来。",
+          "接着他想到了更好的主意。他的高度在往下掉，这架飞行器需要一些必要时能扔掉的压舱物。你被腰带拴在吊筐底下，和沙袋挂在一起，奴扎尔就这样出去巡逻了。整整一个下午，你都在溪谷上空晃荡。他想升高，就割掉一只沙袋；想飞快些，就伸手从你身上卸下一件铠甲，往下一丢。",
+          "山坡上的鸟人族学会了听这个声音：哐啷一声，一阵长长的呼啸，然后某件装备落在碎石堆里。孩子们争着跑去捡。到傍晚，你身上已经没什么可扔的了，奴扎尔握着刀，若有所思地低头看你。不过你的分量正合适，他便把你留下了。",
+          "阿尔菲诺守在山脚，手里攥着投石索，想把气球打下来。他始终没敢动手，因为他看得见底下挂着的是谁。"
+        ],
+        "title": "压舱物",
+        "reason": "奴扎尔把你吊在气球底下当压舱物，装备一件件扔了下去"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614766
+    ],
+    "note": "Xelphatol - Boss 2: Dotoli Ciloc, Ixali thaumaturge with a fan blessed by Garuda, fights at the edge of a spike pit",
+    "text": {
+      "en": {
+        "background": [
+          "Higher up, where the wind never stops, the Ixal have hung their prayer streamers from every ledge, thousands of them, cracking like whips. This is where they train the ones who will speak to the goddess. Below the path lies a pit lined with sharpened stakes, which the Ixal say teaches the young to keep their balance.",
+          "Dotoli Ciloc keeps the bridge to the summit. He fights with a fan, and the fan was blessed by Garuda's own wind, so that every flick of his wrist moves the air of the whole valley. He is light on his feet, vain about it, and has not been pushed off a ledge in his life. He bows to you with a flourish, opens the fan, and the barriers along the pit's edge begin to rattle."
+        ],
+        "defeat": [
+          "You never once get close. Each time you step in, he opens his fan and you step out again, backward, at speed. He drives you along the barriers like a leaf along a fence. When the last gust comes it lifts you clean over the stakes and does not let you fall into them, which is the cruel part. It keeps you there, in the air, at his pleasure.",
+          "He has found a new toy. For the rest of the day you hang above the pit on a column of wind, and Dotoli practices. He spins you. He turns you upside down. He makes you wave to the passing patrols. The young Ixal sit on the ledges and copy his wrist movements with their own little fans, and whenever one of them gets it right, you twitch.",
+          "By evening the elders agree that you make a fine weather vane. They mount you on a pole on the highest ledge, with your arms tied out like the arrows of a compass and a streamer tied to each wrist. Whichever way the wind blows, you point. Ixali scouts check you each morning before they fly.",
+          "The day the green storm rises from the summit, you spin so fast that the streamers tear away. Everyone in Xelphatol knows from that which way it is going. It is going south."
+        ],
+        "title": "The Weather Vane of Xelphatol",
+        "reason": "Dotoli's fan held you over the stakes; now you point where the wind blows"
+      },
+      "ja": {
+        "background": [
+          "さらに上、風の止むことのない高みでは、イクサル族があらゆる岩棚から祈りの吹き流しを垂らしている。何千本もが、鞭のように鳴っていた。女神に語りかける者たちは、ここで鍛えられる。道の下には尖らせた杭を並べた穴がある。若い者に平衡感覚を教えるためだ、とイクサル族は言う。",
+          "山頂へ渡る橋を守るのは、旋風のドトリ・シロック。扇で戦い、その扇はガルーダの風そのものに祝福されている。手首をひと振りするだけで、谷じゅうの空気が動くのだ。身軽で、そのことを鼻にかけていて、生まれてこのかた岩棚から押し出されたことがない。大仰な身振りでお辞儀をし、扇を開く。穴の縁の柵が、かたかたと鳴り出した。"
+        ],
+        "defeat": [
+          "一度も近づけなかった。踏み込むたびに扇が開き、あなたは後ろ向きに、すごい速さで退がる。柵沿いに追い立てられる様は、垣根に吹き寄せられる木の葉のようだった。最後の一陣があなたを杭の上へすくい上げ、そして落とさなかった。そこが残酷なところだ。気の向くまで、宙に留めておくのである。",
+          "新しい玩具が手に入ったのだ。その日はずっと、あなたは穴の上の風の柱に浮かび、ドトリが稽古をした。回す。逆さにする。通りかかる哨戒隊に手を振らせる。若いイクサルたちが岩棚に並んで座り、小さな扇で手首の動きを真似る。誰かがうまくやるたび、あなたがぴくりと動いた。",
+          "日暮れ、長老たちの意見は一致した。これは立派な風見になる。あなたは一番高い岩棚の竿に括られ、両腕を羅針盤の針のように広げて縛られ、手首にはそれぞれ吹き流しが結ばれた。風がどちらから吹こうと、あなたがその向きを指す。斥候たちは毎朝、飛び立つ前にあなたを確かめた。",
+          "山頂から緑の嵐が立ち昇った日、あなたは吹き流しがちぎれ飛ぶほどの速さで回った。ゼルファトルの誰もが、それで嵐の行き先を知った。南だった。"
+        ],
+        "title": "ゼルファトルの風見",
+        "reason": "ドトリの扇で杭の上に浮かべられ、そのまま風見にされた"
+      },
+      "de": {
+        "background": [
+          "Weiter oben, wo der Wind nie aufhört, haben die Ixal ihre Gebetsfahnen von jedem Felsvorsprung gehängt, tausende, die knallen wie Peitschen. Hier werden jene ausgebildet, die einmal zur Göttin sprechen sollen. Unter dem Pfad liegt eine Grube voller angespitzter Pfähle, die, so sagen die Ixal, den Jungen das Gleichgewicht beibringt.",
+          "Dotoli Ciloc bewacht die Brücke zum Gipfel. Er kämpft mit einem Fächer, und der Fächer wurde von Garudas eigenem Wind gesegnet, sodass jede Bewegung seines Handgelenks die Luft des ganzen Tals verschiebt. Er ist leichtfüßig, eitel darauf und wurde in seinem Leben noch nie von einem Felsvorsprung gestoßen. Mit einer schwungvollen Verbeugung öffnet er den Fächer, und die Absperrungen am Grubenrand beginnen zu klappern."
+        ],
+        "defeat": [
+          "Du kommst kein einziges Mal an ihn heran. Jedes Mal, wenn du vortrittst, öffnet er den Fächer, und du trittst wieder zurück, rückwärts und sehr schnell. Er treibt dich an den Absperrungen entlang wie ein Blatt an einem Zaun. Die letzte Böe hebt dich glatt über die Pfähle und lässt dich nicht hineinfallen, und das ist das Grausame daran. Sie hält dich dort in der Luft, so lange es ihm gefällt.",
+          "Er hat ein neues Spielzeug gefunden. Den Rest des Tages schwebst du auf einer Säule aus Wind über der Grube, und Dotoli übt. Er dreht dich. Er stellt dich auf den Kopf. Er lässt dich den vorbeiziehenden Streifen zuwinken. Die jungen Ixal sitzen auf den Vorsprüngen und machen mit ihren kleinen Fächern seine Handbewegungen nach, und jedes Mal, wenn einer es richtig macht, zuckst du.",
+          "Am Abend sind sich die Ältesten einig, dass du eine prächtige Wetterfahne abgibst. Man befestigt dich auf dem höchsten Vorsprung an einer Stange, die Arme ausgestreckt festgebunden wie die Pfeile eines Kompasses, an jedem Handgelenk eine Fahne. Woher der Wind auch weht, du zeigst es an. Die Späher der Ixal prüfen dich jeden Morgen, bevor sie losfliegen.",
+          "An dem Tag, an dem der grüne Sturm vom Gipfel aufsteigt, drehst du dich so schnell, dass die Fahnen davonfliegen. Ganz Xelphatol weiß daran, wohin er zieht. Er zieht nach Süden."
+        ],
+        "title": "Die Wetterfahne",
+        "reason": "Dotolis Fächer hielt dich über den Pfählen; nun zeigst du den Wind an"
+      },
+      "fr": {
+        "background": [
+          "Plus haut, là où le vent ne cesse jamais, les Ixal ont suspendu leurs banderoles de prière à chaque corniche, par milliers, qui claquent comme des fouets. C'est ici que l'on forme ceux qui parleront un jour à la déesse. Sous le sentier s'ouvre une fosse hérissée de pieux taillés en pointe, qui, disent les Ixal, apprend l'équilibre aux jeunes.",
+          "Dotoli Ciloc garde le pont du sommet. Il se bat avec un éventail, et cet éventail a été béni par le vent même de Garuda, si bien que chaque mouvement de son poignet déplace l'air de toute la vallée. Il a le pied léger, en tire vanité, et n'a jamais été poussé d'une corniche de sa vie. Il vous salue d'une révérence fleurie, ouvre son éventail, et les barrières au bord de la fosse se mettent à cliqueter."
+        ],
+        "defeat": [
+          "Vous n'arrivez jamais à l'approcher. Chaque fois que vous avancez, il ouvre l'éventail, et vous reculez, à reculons et à toute allure. Il vous pousse le long des barrières comme une feuille le long d'une clôture. La dernière rafale vous soulève au-dessus des pieux et ne vous laisse pas tomber dessus, et c'est bien là le plus cruel. Elle vous maintient en l'air, aussi longtemps qu'il lui plaît.",
+          "Il s'est trouvé un nouveau jouet. Le reste de la journée, vous flottez au-dessus de la fosse sur une colonne de vent, et Dotoli s'exerce. Il vous fait tourner. Il vous met la tête en bas. Il vous fait saluer les patrouilles qui passent. Les jeunes Ixal, assis sur les corniches, imitent ses gestes avec leurs petits éventails, et chaque fois que l'un d'eux réussit, vous sursautez.",
+          "Le soir, les anciens tombent d'accord : vous feriez une superbe girouette. On vous fixe à une perche sur la plus haute corniche, les bras attachés en croix comme les flèches d'une boussole, une banderole nouée à chaque poignet. D'où que souffle le vent, vous l'indiquez. Les éclaireurs ixal vous consultent chaque matin avant de s'envoler.",
+          "Le jour où la tempête verte s'élève du sommet, vous tournez si vite que les banderoles s'arrachent. Tout Xelphatol sait alors où elle va. Elle va vers le sud."
+        ],
+        "title": "La girouette de Xelphatol",
+        "reason": "L'éventail de Dotoli vous a tenu au-dessus des pieux ; vous voilà girouette"
+      },
+      "zh": {
+        "background": [
+          "再往上走，风永远不会停。鸟人族在每一处岩架上都挂满了祈祷用的长幡，成千上万条，噼啪作响，像在抽鞭子。将来要与女神对话的人，就在这里接受训练。山路下方有一个坑，坑底插满削尖的木桩，鸟人族说，这能教会年轻人保持平衡。",
+          "守着通往山顶那座桥的是德托里·西罗克。他用扇子作战，那把扇子受过迦楼罗之风的祝福，他手腕一抖，整条山谷的空气都跟着动。他身手轻盈，并以此自负，这辈子从没被人推下过岩架。他夸张地鞠了一躬，打开扇子，坑边的栅栏开始咔嗒咔嗒地响。"
+        ],
+        "defeat": [
+          "你一次也没能靠近他。你每往前迈一步，他就打开扇子，你便倒着、飞快地退回去。他沿着栅栏把你赶来赶去，就像风把一片落叶沿着篱笆推来推去。最后一阵风把你干干净净地托到木桩上方，却偏偏不让你掉下去，这才是最残忍的地方。它把你悬在半空，想悬多久就悬多久。",
+          "他找到了新玩具。那一整天，你都浮在坑上方的一根风柱里，供德托里练习。他让你转圈，让你倒立，让你朝路过的巡逻队挥手。年轻的鸟人们坐在岩架上，拿着小扇子学他手腕的动作，每当有谁学对了，你就抽搐一下。",
+          "傍晚，长老们一致认为你是块做风向标的好材料。你被绑在最高那处岩架的杆子上，双臂像罗盘的指针一样张开捆好，两只手腕上各系一条长幡。风从哪边来，你就指向哪边。鸟人斥候们每天早上起飞前，都要先看看你。",
+          "绿色的风暴从山顶升起的那一天，你转得飞快，连长幡都被扯飞了。整个塞尔法特尔都由此知道了风暴的去向。它朝南去了。"
+        ],
+        "title": "塞尔法特尔的风向标",
+        "reason": "德托里用扇子把你悬在木桩上方玩了一天，最后把你做成了风向标"
+      }
+    }
+  }
+]

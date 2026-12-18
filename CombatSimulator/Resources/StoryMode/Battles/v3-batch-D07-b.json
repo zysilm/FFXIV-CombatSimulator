@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549276
+    ],
+    "note": "Warrior of Light; Worqor Zormor, first boss Ryoqor Terteh; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Snowman",
+        "reason": "Ryoqor Terteh and its snow spirits made you into a snowman",
+        "background": [
+          "You are the Warrior of Light, the legend who helps Princess Wuk Lamat in her contest for the throne of Tural. For her next trial she must find Gurfurlur, the high priest of the Yok Huy giants, at the top of their sacred mountain, Worqor Zormor. You have started the climb. On the first snowfield lives Ryoqor Terteh, a large spirit of ice that leads a crowd of small snow spirits. If you lose, Wuk Lamat cannot go on up the mountain."
+        ],
+        "defeat": [
+          "Ryoqor Terteh breathes out ice. The small snow spirits roll toward you like snowballs and knock against your legs. The cold makes your fingers stiff, and your weapon slips out of them. A wall of ice falls on you and pushes you down into the deep snow.",
+          "Ryoqor Terteh calls to the small spirits. They roll snow into balls and push them against you. They pack snow around your legs, then your body, then your shoulders. They roll you up so you sit straight, and they keep packing until you are a big round lump of snow with only your face showing. A small spirit puts a round snowball on top of your head.",
+          "The small spirits push two sticks into the snow at your sides for arms. They press two black stones into the snow on your chest for buttons. One of them puts a pine cone on your nose. Ryoqor Terteh looks at the work and breathes on it, and the snow freezes hard. The spirits dance around you. Wuk Lamat tries to dig you out, but the spirits throw snow at her until she has to step back. You sit in the snowfield as a snowman until the sun goes down, and the climb stops for the night."
+        ]
+      },
+      "ja": {
+        "title": "雪だるま",
+        "reason": "リョコー・テーテと小さな雪の精たちは、あなたのまわりに雪を固めて雪だるまにした",
+        "background": [
+          "あなたは光の戦士で、トラルの王位をめぐる争いで王女ウクラマトを助ける伝説の英雄だ。次の試練で、彼女はヨカフイ族の巨人たちの祭司長グーフールーを、彼らの聖なる山ウォーコー・ゾーモーの頂上で見つけなければならない。あなたたちは登りはじめた。最初の雪原には、リョコー・テーテという大きな氷の精が住んでいる。小さな雪の精たちをたくさん従えている。負ければ、ウクラマトは山を登り続けられない。"
+        ],
+        "defeat": [
+          "リョコー・テーテが氷の息を吐く。小さな雪の精たちが雪玉のように転がってきて、あなたの脚にぶつかる。寒さで指がこわばり、武器がすべり落ちる。氷の壁が倒れかかり、あなたを深い雪の中へ押し倒す。",
+          "リョコー・テーテが小さな精たちに呼びかける。精たちは雪を転がして玉にし、あなたに押しつける。脚のまわり、体のまわり、肩のまわりに雪を固めていく。あなたをまっすぐ座らせ、顔だけが出た大きな丸い雪のかたまりになるまで固め続ける。小さな精の一つが、あなたの頭の上に丸い雪玉をのせる。",
+          "小さな精たちは、あなたの両脇の雪に枝を二本さして腕にする。胸の雪に黒い石を二つ押しこんでボタンにする。一つの精があなたの鼻に松ぼっくりをのせる。リョコー・テーテは出来ばえを眺め、息を吹きかける。雪はかちかちに凍る。精たちはあなたのまわりで踊る。ウクラマトがあなたを掘り出そうとするが、精たちが雪を投げつけ、彼女は下がるしかない。あなたは日が沈むまで雪だるまとして雪原に座っている。山登りはその夜止まる。"
+        ]
+      },
+      "de": {
+        "title": "Der Schneemann",
+        "reason": "Ryoqor Terteh und seine Schneegeister bauten aus dir einen Schneemann",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende, die Prinzessin Wuk Lamat im Kampf um den Thron von Tural hilft. Für ihre nächste Prüfung muss sie Gurfurlur finden, den Hohepriester der Yok-Huy-Riesen, auf dem Gipfel ihres heiligen Berges Worqor Zormor. Ihr habt den Aufstieg begonnen. Auf dem ersten Schneefeld lebt Ryoqor Terteh, ein großer Eisgeist, der eine Schar kleiner Schneegeister anführt. Wenn du verlierst, kann Wuk Lamat nicht weiter auf den Berg."
+        ],
+        "defeat": [
+          "Ryoqor Terteh atmet Eis aus. Die kleinen Schneegeister rollen wie Schneebälle auf dich zu und stoßen gegen deine Beine. Die Kälte macht deine Finger steif, und deine Waffe rutscht dir heraus. Eine Eiswand fällt auf dich und drückt dich in den tiefen Schnee.",
+          "Ryoqor Terteh ruft die kleinen Geister. Sie rollen Schnee zu Kugeln und drücken sie gegen dich. Sie häufen Schnee um deine Beine, dann um deinen Körper, dann um deine Schultern. Sie setzen dich gerade hin und häufen weiter, bis du ein großer runder Schneeklumpen bist, aus dem nur dein Gesicht schaut. Ein kleiner Geist setzt dir eine runde Schneekugel auf den Kopf.",
+          "Die kleinen Geister stecken zwei Stöcke als Arme neben dir in den Schnee. Sie drücken zwei schwarze Steine als Knöpfe in den Schnee auf deiner Brust. Einer setzt dir einen Kiefernzapfen auf die Nase. Ryoqor Terteh betrachtet das Werk und haucht es an, und der Schnee gefriert hart. Die Geister tanzen um dich herum. Wuk Lamat will dich ausgraben, aber die Geister bewerfen sie mit Schnee, bis sie zurückweichen muss. Du sitzt als Schneemann auf dem Schneefeld, bis die Sonne untergeht, und der Aufstieg ruht für die Nacht."
+        ]
+      },
+      "fr": {
+        "title": "Le bonhomme de neige",
+        "reason": "Ryoqor Terteh et ses esprits ont fait de vous un bonhomme de neige",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende qui aide la princesse Wuk Lamat dans la course au trône du Tural. Pour sa prochaine épreuve, elle doit trouver Gurfurlur, le grand prêtre des géants yok huy, au sommet de leur montagne sacrée, Worqor Zormor. Vous avez commencé l'ascension. Sur le premier champ de neige vit Ryoqor Terteh, un grand esprit de glace qui mène une foule de petits esprits des neiges. Si vous perdez, Wuk Lamat ne peut pas continuer à monter."
+        ],
+        "defeat": [
+          "Ryoqor Terteh souffle de la glace. Les petits esprits des neiges roulent vers vous comme des boules de neige et heurtent vos jambes. Le froid raidit vos doigts, et votre arme vous échappe. Un mur de glace tombe sur vous et vous enfonce dans la neige profonde.",
+          "Ryoqor Terteh appelle les petits esprits. Ils roulent la neige en boules et les poussent contre vous. Ils tassent la neige autour de vos jambes, puis de votre corps, puis de vos épaules. Ils vous font asseoir bien droite et continuent jusqu'à ce que vous soyez une grosse boule de neige ronde d'où seul votre visage dépasse. Un petit esprit pose une boule de neige ronde sur votre tête.",
+          "Les petits esprits plantent deux bâtons dans la neige à vos côtés pour faire des bras. Ils enfoncent deux pierres noires dans la neige de votre poitrine pour faire des boutons. L'un d'eux pose une pomme de pin sur votre nez. Ryoqor Terteh regarde le travail et souffle dessus, et la neige gèle dur. Les esprits dansent autour de vous. Wuk Lamat essaie de vous dégager, mais les esprits lui jettent de la neige jusqu'à ce qu'elle recule. Vous restez assise en bonhomme de neige jusqu'au coucher du soleil, et l'ascension s'arrête pour la nuit."
+        ]
+      },
+      "zh": {
+        "title": "雪人",
+        "reason": "辽刻特特雪精和小雪精们在你身上堆满了雪，把你堆成了一个雪人",
+        "background": [
+          "你是光之战士，在图拉尔王位之争中帮助乌克·拉玛特公主的传奇英雄。下一场试炼，她必须在尤卡巨人族的圣山沃刻佐莫山的山顶，找到他们的祭司长固伏鲁。你们开始登山了。第一片雪原上住着辽刻特特雪精，一个高大的冰之精灵，手下有一大群小雪精。你要是输了，乌克·拉玛特就没法继续往山上走。"
+        ],
+        "defeat": [
+          "辽刻特特雪精吐出冰霜。小雪精们像雪球一样滚过来，撞在你腿上。寒冷让你的手指僵硬，武器从手里滑了出去。一堵冰墙倒在你身上，把你压进了深深的雪里。",
+          "辽刻特特雪精叫来小雪精们。它们把雪滚成球，推到你身上。它们在你腿边、身上、肩上一层一层地堆雪。它们把你扶正坐好，一直堆，直到你变成一大团圆滚滚的雪，只露出一张脸。一个小雪精在你头顶上放了一个圆雪球。",
+          "小雪精们在你身体两边的雪里各插了一根树枝当胳膊。它们在你胸前的雪里按进两块黑石头当扣子。一个小雪精把一颗松果放在你的鼻子上。辽刻特特雪精看了看它们的作品，吹了一口气，雪冻得硬邦邦的。小雪精们围着你跳舞。乌克·拉玛特想把你挖出来，小雪精们就朝她扔雪球，她只好退开。你作为一个雪人在雪原上坐到太阳落山，登山只好停了一夜。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614812
+    ],
+    "note": "Warrior of Light; Worqor Zormor, second boss Kahderyor; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Egg That Would Not Hatch",
+        "reason": "Kahderyor sat on you like an egg, then threw you out",
+        "background": [
+          "You are the Warrior of Light, the famous hero who climbs Worqor Zormor with Princess Wuk Lamat. You have passed the snowfield and reached the high cliffs where crystals grow out of the rock. Here Kahderyor, a giant bird of the night, has built its nest. It attacks anything that comes near its eggs. The path to the summit goes right past the nest. If you lose, the climb to the high priest ends here."
+        ],
+        "defeat": [
+          "Kahderyor dives out of the dark. Its wings throw sharp crystals at you. Its claws catch your shoulders and lift you off the cliff path, then drop you. You hit the rock and slide to the edge of the nest. You cannot get up.",
+          "Kahderyor lands and looks at you for a long time. Then it takes you in its claws and pulls you into the nest, among its three eggs. It pushes you into the middle with its beak and turns you on your side, the same way it turns the eggs. It settles down on top of you all. Its feathers are hot and heavy. It does not let you move. When you try to crawl out, it pulls you back with its beak.",
+          "Kahderyor sits on you all night. Twice it lifts up, turns you over, and sits down again. In the morning the first egg cracks, and a chick comes out. Then the second, then the third. Kahderyor looks at you and waits. You do not hatch. It knocks on your back with its beak, waits again, and then pushes you out of the nest with its foot. You roll down the slope into a snowdrift. Wuk Lamat has to spend the morning digging you out instead of climbing."
+        ]
+      },
+      "ja": {
+        "title": "かえらない卵",
+        "reason": "カデーヨーはあなたを卵のように巣で温め、かえらないので外へ押し出した",
+        "background": [
+          "あなたは光の戦士で、王女ウクラマトとウォーコー・ゾーモーを登る名高い英雄だ。雪原を越え、岩からクリスタルが生えている高い崖に着いた。ここに夜の巨鳥カデーヨーが巣を作っている。卵に近づくものには何にでも襲いかかる。頂上への道は巣のすぐそばを通っている。負ければ、祭司長のもとへの登山はここで終わる。"
+        ],
+        "defeat": [
+          "カデーヨーが暗闇から急降下してくる。翼が鋭いクリスタルをあなたに浴びせる。爪があなたの肩をつかみ、崖の道から持ち上げ、そして落とす。あなたは岩に打ちつけられ、巣のふちまですべっていく。起き上がれない。",
+          "カデーヨーは降り立ち、長いあいだあなたを見る。それから爪であなたをつかみ、三つの卵の間へ、巣の中に引きずりこむ。くちばしであなたを真ん中に押しこみ、卵を転がすのと同じように、あなたを横向きに転がす。そして全部の上に座りこむ。羽は熱くて重い。あなたを動かさない。はい出そうとすると、くちばしで引きもどす。",
+          "カデーヨーは一晩じゅうあなたの上に座っている。二度、体を持ち上げてあなたを転がし、また座る。朝になると、一つ目の卵が割れてひなが出てくる。それから二つ目、三つ目。カデーヨーはあなたを見て待つ。あなたはかえらない。くちばしであなたの背中をこつこつたたき、もう一度待ち、それから足であなたを巣の外へ押し出す。あなたは斜面を転がり、雪だまりに落ちる。ウクラマトは登るかわりに、午前じゅうあなたを掘り出すことになる。"
+        ]
+      },
+      "de": {
+        "title": "Das Ei, das nicht schlüpfte",
+        "reason": "Kahderyor brütete dich wie ein Ei aus und warf dich dann hinaus",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin, die mit Prinzessin Wuk Lamat den Worqor Zormor hinaufsteigt. Ihr habt das Schneefeld hinter euch und die hohen Klippen erreicht, an denen Kristalle aus dem Fels wachsen. Hier hat Kahderyor, ein riesiger Vogel der Nacht, sein Nest gebaut. Er greift alles an, was seinen Eiern nahe kommt. Der Weg zum Gipfel führt direkt am Nest vorbei. Wenn du verlierst, endet der Aufstieg zum Hohepriester hier."
+        ],
+        "defeat": [
+          "Kahderyor stößt aus der Dunkelheit herab. Seine Flügel schleudern scharfe Kristalle auf dich. Seine Krallen packen deine Schultern, heben dich vom Klippenpfad und lassen dich fallen. Du schlägst auf den Fels und rutschst bis an den Rand des Nestes. Du kannst nicht aufstehen.",
+          "Kahderyor landet und sieht dich lange an. Dann nimmt er dich in die Krallen und zieht dich ins Nest, zwischen seine drei Eier. Er schiebt dich mit dem Schnabel in die Mitte und dreht dich auf die Seite, so wie er die Eier dreht. Er lässt sich auf euch allen nieder. Seine Federn sind heiß und schwer. Er lässt dich nicht bewegen. Wenn du hinauskriechen willst, zieht er dich mit dem Schnabel zurück.",
+          "Kahderyor sitzt die ganze Nacht auf dir. Zweimal hebt er sich, dreht dich um und setzt sich wieder. Am Morgen bricht das erste Ei auf, und ein Küken kommt heraus. Dann das zweite, dann das dritte. Kahderyor sieht dich an und wartet. Du schlüpfst nicht. Er klopft dir mit dem Schnabel auf den Rücken, wartet noch einmal und stößt dich dann mit dem Fuß aus dem Nest. Du rollst den Hang hinunter in eine Schneewehe. Wuk Lamat muss den Morgen damit verbringen, dich auszugraben, statt zu klettern."
+        ]
+      },
+      "fr": {
+        "title": "L'œuf qui n'éclot pas",
+        "reason": "Kahderyor vous a couvée comme un œuf, puis vous a jetée du nid",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne qui gravit Worqor Zormor avec la princesse Wuk Lamat. Vous avez passé le champ de neige et atteint les hautes falaises où des cristaux poussent dans la roche. Ici, Kahderyor, un oiseau géant de la nuit, a construit son nid. Il attaque tout ce qui approche de ses œufs. Le chemin du sommet passe juste à côté du nid. Si vous perdez, l'ascension vers le grand prêtre s'arrête ici."
+        ],
+        "defeat": [
+          "Kahderyor plonge hors de l'obscurité. Ses ailes vous lancent des cristaux tranchants. Ses serres saisissent vos épaules, vous soulèvent du sentier, puis vous lâchent. Vous heurtez la roche et glissez jusqu'au bord du nid. Vous ne pouvez pas vous relever.",
+          "Kahderyor se pose et vous regarde longtemps. Puis il vous prend dans ses serres et vous tire dans le nid, entre ses trois œufs. Il vous pousse au milieu avec son bec et vous tourne sur le côté, comme il tourne les œufs. Il s'installe sur vous tous. Ses plumes sont chaudes et lourdes. Il ne vous laisse pas bouger. Quand vous essayez de ramper dehors, il vous ramène avec son bec.",
+          "Kahderyor reste assis sur vous toute la nuit. Deux fois il se soulève, vous retourne et se rassoit. Au matin, le premier œuf se fend et un poussin en sort. Puis le deuxième, puis le troisième. Kahderyor vous regarde et attend. Vous n'éclosez pas. Il frappe votre dos de son bec, attend encore, puis vous pousse hors du nid avec sa patte. Vous roulez le long de la pente dans une congère. Wuk Lamat doit passer la matinée à vous dégager au lieu de grimper."
+        ]
+      },
+      "zh": {
+        "title": "孵不出来的蛋",
+        "reason": "卡德由夜鸟把你当成蛋在巢里孵了一夜，孵不出来就把你踢出了巢",
+        "background": [
+          "你是光之战士，和乌克·拉玛特公主一起攀登沃刻佐莫山的著名英雄。你们过了雪原，来到一片高高的山崖，岩石里长着水晶。夜间的巨鸟卡德由夜鸟在这里筑了巢。谁靠近它的蛋，它就攻击谁。通往山顶的路正好从巢边经过。你要是输了，去找祭司长的登山路就到此为止。"
+        ],
+        "defeat": [
+          "卡德由夜鸟从黑暗中俯冲下来。它的翅膀向你甩出锋利的水晶。它的爪子抓住你的肩膀，把你从崖边的小路上提起来，又扔下去。你撞在岩石上，滑到了巢的边上。你爬不起来。",
+          "卡德由夜鸟落下来，看了你很久。然后它用爪子抓住你，把你拖进巢里，放在它的三个蛋中间。它用嘴把你推到正中间，把你翻成侧躺，就像它给蛋翻身一样。然后它在你们上面趴了下来。它的羽毛又热又重。它不让你动。你想爬出去，它就用嘴把你拖回来。",
+          "卡德由夜鸟在你身上趴了一整夜。中间它两次站起来，把你翻个身，再趴下去。早上，第一个蛋裂开了，钻出来一只雏鸟。接着是第二个，第三个。卡德由夜鸟看着你，等着。你没有孵出来。它用嘴敲了敲你的背，又等了一会儿，然后用脚把你推出了巢。你顺着山坡滚下去，掉进了一个雪堆里。乌克·拉玛特没能继续登山，花了一上午把你挖出来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483740
+    ],
+    "note": "Warrior of Light; Worqor Zormor summit, Gurfurlur, Yok Huy high luminary; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Come Back When You're Grown",
+        "reason": "Gurfurlur sat you on his knee like a child and gave you a sweet",
+        "background": [
+          "You are the Warrior of Light, a legend famous across the sea. You have climbed past the snowfield and the bird's nest and reached the summit of Worqor Zormor with Princess Wuk Lamat. Gurfurlur, the high priest of the Yok Huy giants, waits there. He is gentle and very old. He will judge the princess only after he has tested her and her companions in battle. If you lose, Wuk Lamat fails this trial."
+        ],
+        "defeat": [
+          "Gurfurlur is many times your height. He fights calmly, as if he is teaching. His great hand sweeps you off your feet. A stone from the mountain falls where you stand. When you rise, he pushes you down with one finger. The last time you stay down.",
+          "Gurfurlur sits on a rock and picks you up with one hand. He sets you on his knee, the way Yok Huy fathers set their children. You are as small there as a doll. He pats your head with a finger as big as your arm. “Brave, brave,” he says kindly. “But small. Very small.” He looks at Wuk Lamat. “Little ones do not finish trials. Little ones go home and eat and grow.”",
+          "Gurfurlur takes a sweet from a pouch on his belt, a lump of honey and nuts meant for Yok Huy children. He puts it in your hand and closes your fingers around it. He holds you on his knee while he tells Wuk Lamat an old story about patience. When you try to slide down, he lifts you back up. When the story ends, he puts you down gently on the stone, like a child put to bed. “Come back when you're grown,” he says. Wuk Lamat must climb down the mountain without passing the trial."
+        ]
+      },
+      "ja": {
+        "title": "大きくなったらおいで",
+        "reason": "巨人グーフールーはあなたを子どものようにひざにのせ、お菓子を与えた",
+        "background": [
+          "あなたは光の戦士で、海の向こうでも名高い伝説の英雄だ。雪原と鳥の巣を越え、王女ウクラマトとウォーコー・ゾーモーの頂上にたどり着いた。そこで、ヨカフイ族の巨人たちの祭司長グーフールーが待っている。穏やかで、とても年老いている。王女とその仲間を戦いで試してから、王女を判断するという。負ければ、ウクラマトはこの試練に失敗する。"
+        ],
+        "defeat": [
+          "グーフールーの背丈はあなたの何倍もある。教えるように、落ちついて戦う。大きな手があなたの足をすくう。あなたの立つ場所に山の石が落ちてくる。立ち上がると、指一本で押し倒される。最後には、あなたは倒れたままになる。",
+          "グーフールーは岩に腰をおろし、片手であなたを持ち上げる。ヨカフイ族の父親が子どもをのせるように、あなたをひざにのせる。そこではあなたは人形ほどの大きさだ。彼はあなたの腕ほどもある指で、あなたの頭をなでる。「勇敢だ、勇敢だ」とやさしく言う。「だが小さい。とても小さい」。彼はウクラマトを見る。「小さい者は試練を終えられない。小さい者は家に帰って、食べて、大きくなるものだ」。",
+          "グーフールーはベルトの袋からお菓子を取り出す。ヨカフイ族の子どものための、はちみつと木の実のかたまりだ。それをあなたの手にのせ、指を閉じさせる。忍耐についての古い話をウクラマトに聞かせるあいだ、あなたをひざにのせたままにしている。あなたがすべり降りようとすると、またひざに持ち上げる。話が終わると、寝床に寝かせる子どものように、あなたをそっと石の上におろす。「大きくなったらおいで」と彼は言う。ウクラマトは試練に合格できないまま、山を降りるしかない。"
+        ]
+      },
+      "de": {
+        "title": "Komm wieder, wenn du groß bist",
+        "reason": "Gurfurlur setzte dich wie ein Kind aufs Knie und gab dir Süßes",
+        "background": [
+          "Du bist die Kriegerin des Lichts, eine Legende, die auch jenseits des Meeres berühmt ist. Du bist am Schneefeld und am Vogelnest vorbei bis zum Gipfel des Worqor Zormor gestiegen, mit Prinzessin Wuk Lamat. Dort wartet Gurfurlur, der Hohepriester der Yok-Huy-Riesen. Er ist sanft und sehr alt. Er wird die Prinzessin erst beurteilen, wenn er sie und ihre Gefährten im Kampf geprüft hat. Wenn du verlierst, besteht Wuk Lamat diese Prüfung nicht."
+        ],
+        "defeat": [
+          "Gurfurlur ist um ein Vielfaches größer als du. Er kämpft ruhig, als würde er unterrichten. Seine große Hand fegt dich von den Füßen. Ein Stein vom Berg fällt dorthin, wo du stehst. Wenn du aufstehst, drückt er dich mit einem Finger nieder. Beim letzten Mal bleibst du liegen.",
+          "Gurfurlur setzt sich auf einen Felsen und hebt dich mit einer Hand hoch. Er setzt dich auf sein Knie, so wie Yok-Huy-Väter ihre Kinder hinsetzen. Dort bist du so klein wie eine Puppe. Er tätschelt dir den Kopf mit einem Finger, so dick wie dein Arm. „Tapfer, tapfer“, sagt er freundlich. „Aber klein. Sehr klein.“ Er sieht Wuk Lamat an. „Kleine beenden keine Prüfungen. Kleine gehen nach Hause, essen und wachsen.“",
+          "Gurfurlur nimmt eine Süßigkeit aus einem Beutel an seinem Gürtel, einen Klumpen aus Honig und Nüssen für Yok-Huy-Kinder. Er legt sie dir in die Hand und schließt deine Finger darum. Er hält dich auf dem Knie, während er Wuk Lamat eine alte Geschichte über Geduld erzählt. Wenn du hinunterrutschen willst, hebt er dich wieder hinauf. Als die Geschichte endet, legt er dich sanft auf den Stein, wie ein Kind, das man ins Bett bringt. „Komm wieder, wenn du groß bist“, sagt er. Wuk Lamat muss den Berg hinabsteigen, ohne die Prüfung bestanden zu haben."
+        ]
+      },
+      "fr": {
+        "title": "Revenez quand vous serez grande",
+        "reason": "Gurfurlur vous a assise sur son genou comme une enfant",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, une légende célèbre au-delà des mers. Vous avez dépassé le champ de neige et le nid de l'oiseau et atteint le sommet de Worqor Zormor avec la princesse Wuk Lamat. Gurfurlur, le grand prêtre des géants yok huy, y attend. Il est doux et très vieux. Il ne jugera la princesse qu'après l'avoir mise à l'épreuve au combat, elle et ses compagnons. Si vous perdez, Wuk Lamat échoue à cette épreuve."
+        ],
+        "defeat": [
+          "Gurfurlur est plusieurs fois plus grand que vous. Il se bat calmement, comme s'il donnait une leçon. Sa grande main vous fauche les pieds. Une pierre de la montagne tombe là où vous vous tenez. Quand vous vous relevez, il vous repousse au sol d'un seul doigt. La dernière fois, vous restez à terre.",
+          "Gurfurlur s'assoit sur un rocher et vous soulève d'une main. Il vous pose sur son genou, comme les pères yok huy y posent leurs enfants. Vous y êtes aussi petite qu'une poupée. Il vous tapote la tête d'un doigt aussi gros que votre bras. « Courageuse, courageuse, dit-il avec bonté. Mais petite. Très petite. » Il regarde Wuk Lamat. « Les petits ne finissent pas les épreuves. Les petits rentrent chez eux, mangent et grandissent. »",
+          "Gurfurlur sort une friandise d'une bourse à sa ceinture, un morceau de miel et de noix pour les enfants yok huy. Il la pose dans votre main et referme vos doigts dessus. Il vous garde sur son genou pendant qu'il raconte à Wuk Lamat une vieille histoire sur la patience. Quand vous essayez de glisser au sol, il vous remonte. Quand l'histoire finit, il vous pose doucement sur la pierre, comme une enfant qu'on met au lit. « Revenez quand vous serez grande », dit-il. Wuk Lamat doit redescendre la montagne sans avoir réussi l'épreuve."
+        ]
+      },
+      "zh": {
+        "title": "长大了再来",
+        "reason": "巨人固伏鲁把你像小孩一样抱在膝盖上，给了你一块糖",
+        "background": [
+          "你是光之战士，连大海对岸都知道你的传说。你和乌克·拉玛特公主走过了雪原和鸟巢，登上了沃刻佐莫山的山顶。尤卡巨人族的祭司长固伏鲁在那里等着。他性情温和，年纪很大。他要先在战斗中考验公主和她的同伴，然后才评判公主。你要是输了，乌克·拉玛特这场试炼就失败了。"
+        ],
+        "defeat": [
+          "固伏鲁比你高出好几倍。他打得很从容，好像在教人一样。他的大手一扫，你就站不住了。山上的石头砸在你站的地方。你一站起来，他就用一根手指把你按倒。最后一次，你没有再站起来。",
+          "固伏鲁在一块岩石上坐下，用一只手把你拿起来。他把你放在膝盖上，就像尤卡巨人族的父亲抱孩子那样。你坐在那里，只有一个娃娃那么大。他用一根和你胳膊一样粗的手指拍拍你的头。“勇敢，真勇敢，”他和气地说，“可是太小了，太小了。”他看着乌克·拉玛特。“小孩子完成不了试炼。小孩子应该回家吃饭，慢慢长大。”",
+          "固伏鲁从腰带上的小袋子里拿出一块糖，那是给尤卡巨人族小孩吃的蜂蜜坚果糖。他把糖放在你手里，把你的手指合上。他一边给乌克·拉玛特讲一个关于耐心的老故事，一边让你坐在他的膝盖上。你想滑下去，他就把你抱回来。故事讲完了，他把你轻轻放在石头上，像哄孩子睡觉一样。“长大了再来，”他说。乌克·拉玛特没有通过试炼，只能下山。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549280
+    ],
+    "note": "Warrior of Light; the Skydeep Cenote, first boss Feather Ray; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "In the Bubble",
+        "reason": "The Feather Ray shut you in a bubble and bounced it for hours",
+        "background": [
+          "You are the Warrior of Light, the legend at Princess Wuk Lamat's side. The princess has won all seven keystones of her contest. The last clue to the city of gold points to the Skydeep Cenote, a deep sinkhole in the jungle, used long ago as a quarry and later as a tomb. You have climbed down into its first flooded cave. A Feather Ray, a huge flying ray that makes great bubbles, lives in the water. If you lose, the search for the city of gold ends here."
+        ],
+        "defeat": [
+          "The Feather Ray glides above the water and blows bubbles at you. They burst against your armor with a hard blow. You trip over a rock, and the ray's wide wing hits you into the water. You come up coughing and cannot stand.",
+          "The ray blows one bubble larger than all the others. It drifts toward you and closes around you. You are inside it, curled up, and it floats up from the water. You push against the wall of the bubble, but it only bends. The ray swims under the bubble and hits it with its wing. The bubble flies across the cave and bounces off the wall. You tumble inside it.",
+          "The ray chases the bubble and hits it again. It bounces off the ceiling, off a pillar, off the water. Other rays come and join in, and they pass the bubble between them. You turn over and over inside it, never knowing which way is up. Wuk Lamat tries to catch the bubble from the rocks, but it always flies away. Late in the day the bubble finally bursts over the water. You fall in, and the princess drags you out. The search is put off for another day."
+        ]
+      },
+      "ja": {
+        "title": "泡の中",
+        "reason": "フェザーサークルはあなたを泡に閉じこめ、何時間も洞窟の壁にはね返らせた",
+        "background": [
+          "あなたは光の戦士で、王女ウクラマトのそばにいる伝説の英雄だ。王女は争いの七つの秘石をすべて手に入れた。黄金郷への最後の手がかりは、天深きセノーテを指している。密林の深い縦穴で、昔は石切り場、のちには墓として使われた場所だ。あなたたちは最初の水びたしの洞窟まで降りてきた。水の中には、大きな泡を作る巨大な空飛ぶエイ、フェザーサークルが住んでいる。負ければ、黄金郷の探索はここで終わる。"
+        ],
+        "defeat": [
+          "フェザーサークルが水の上をすべるように飛び、あなたに泡を吹きつける。泡は鎧に当たって強い衝撃とともにはじける。あなたは岩につまずき、エイの広いひれに打たれて水の中へ落ちる。せきこみながら顔を出すが、立てない。",
+          "エイがほかのどれよりも大きな泡を一つ吹く。泡はあなたのほうへ流れてきて、あなたを包みこむ。あなたは中で体を丸め、泡は水から浮かび上がる。泡の壁を押すが、たわむだけだ。エイが泡の下に泳ぎこみ、ひれで打つ。泡は洞窟を横切って飛び、壁にはね返る。あなたは中で転げまわる。",
+          "エイは泡を追いかけ、また打つ。泡は天井に、柱に、水面にはね返る。ほかのエイたちもやってきて加わり、泡をたがいに打ち合う。あなたは中で何度も回り、どちらが上なのかもわからない。ウクラマトが岩の上から泡をつかまえようとするが、いつも飛んでいってしまう。日が傾いたころ、ついに泡が水の上ではじける。あなたは水に落ち、王女に引き上げられる。探索は一日先のばしになる。"
+        ]
+      },
+      "de": {
+        "title": "In der Blase",
+        "reason": "Der Federrochen schloss dich in eine Blase und ließ sie springen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende an Prinzessin Wuk Lamats Seite. Die Prinzessin hat alle sieben Schlusssteine ihres Wettstreits gewonnen. Der letzte Hinweis auf die Goldene Stadt führt zum Himmelstiefen Cenote, einem tiefen Erdloch im Dschungel, das einst ein Steinbruch und später ein Grab war. Du bist in seine erste überflutete Höhle hinabgestiegen. Im Wasser lebt ein Federrochen, ein riesiger fliegender Rochen, der große Blasen macht. Wenn du verlierst, endet die Suche nach der Goldenen Stadt hier."
+        ],
+        "defeat": [
+          "Der Federrochen gleitet über das Wasser und bläst Blasen auf dich. Sie platzen mit hartem Schlag an deiner Rüstung. Du stolperst über einen Felsen, und der breite Flügel des Rochens schlägt dich ins Wasser. Du kommst hustend hoch und kannst nicht stehen.",
+          "Der Rochen bläst eine Blase, größer als alle anderen. Sie treibt auf dich zu und schließt sich um dich. Du bist in ihr, zusammengerollt, und sie steigt aus dem Wasser. Du drückst gegen die Wand der Blase, aber sie gibt nur nach. Der Rochen schwimmt unter die Blase und schlägt sie mit dem Flügel. Die Blase fliegt durch die Höhle und prallt von der Wand ab. Du überschlägst dich darin.",
+          "Der Rochen jagt der Blase nach und schlägt sie wieder. Sie prallt von der Decke ab, von einer Säule, vom Wasser. Andere Rochen kommen dazu, und sie spielen sich die Blase zu. Du drehst dich darin immer wieder und weißt nie, wo oben ist. Wuk Lamat versucht, die Blase von den Felsen aus zu fangen, aber sie fliegt immer davon. Spät am Tag platzt die Blase endlich über dem Wasser. Du fällst hinein, und die Prinzessin zieht dich heraus. Die Suche wird auf einen anderen Tag verschoben."
+        ]
+      },
+      "fr": {
+        "title": "Dans la bulle",
+        "reason": "La raie vous a enfermée dans une bulle et l'a fait rebondir",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende aux côtés de la princesse Wuk Lamat. La princesse a gagné les sept clés de voûte de sa course au trône. Le dernier indice vers la cité d'or mène au cénote des Cieux infinis, un gouffre profond dans la jungle, autrefois carrière, puis tombeau. Vous êtes descendue dans sa première grotte inondée. Une raie manta, une immense raie volante qui fait de grosses bulles, vit dans l'eau. Si vous perdez, la recherche de la cité d'or s'arrête ici."
+        ],
+        "defeat": [
+          "La raie manta glisse au-dessus de l'eau et souffle des bulles sur vous. Elles éclatent contre votre armure avec un coup dur. Vous trébuchez sur un rocher, et la large aile de la raie vous projette dans l'eau. Vous remontez en toussant et ne pouvez pas vous tenir debout.",
+          "La raie souffle une bulle plus grande que toutes les autres. Elle dérive vers vous et se referme autour de vous. Vous êtes dedans, recroquevillée, et elle s'élève au-dessus de l'eau. Vous poussez contre la paroi de la bulle, mais elle ne fait que plier. La raie nage sous la bulle et la frappe de son aile. La bulle traverse la grotte et rebondit sur la paroi. Vous roulez à l'intérieur.",
+          "La raie poursuit la bulle et la frappe encore. Elle rebondit sur le plafond, sur un pilier, sur l'eau. D'autres raies arrivent et se mettent à jouer, et elles se passent la bulle. Vous tournez sans cesse à l'intérieur, sans jamais savoir où est le haut. Wuk Lamat essaie d'attraper la bulle depuis les rochers, mais elle s'envole toujours. Tard dans la journée, la bulle éclate enfin au-dessus de l'eau. Vous tombez dedans, et la princesse vous tire dehors. La recherche est remise à un autre jour."
+        ]
+      },
+      "zh": {
+        "title": "泡泡里",
+        "reason": "羽环鳐把你关进一个泡泡，拍着泡泡在洞壁上弹了好几个小时",
+        "background": [
+          "你是光之战士，跟在乌克·拉玛特公主身边的传奇英雄。公主已经拿到了继位仪式的全部七块秘石。黄金乡的最后一条线索指向深空天坑，那是丛林里的一个深坑，很久以前是采石场，后来成了灵堂。你们已经下到了第一个积满水的洞窟。水里住着羽环鳐，一种会吐出大泡泡的巨大飞鳐。你要是输了，寻找黄金乡的路就到此为止。"
+        ],
+        "defeat": [
+          "羽环鳐贴着水面滑翔，朝你吐出泡泡。泡泡撞在盔甲上，啪地炸开，力道很重。你被一块石头绊倒，羽环鳐宽大的鳍又把你拍进水里。你咳嗽着冒出头来，站不起来了。",
+          "羽环鳐吐出一个比其他的都大的泡泡。泡泡飘到你身边，把你包了进去。你缩成一团待在里面，泡泡从水里浮了起来。你推泡泡的壁，它只是凹下去。羽环鳐游到泡泡下面，用鳍一拍。泡泡飞过洞窟，撞在洞壁上弹了回来。你在里面翻滚。",
+          "羽环鳐追上去，又拍一下。泡泡撞在洞顶上，撞在石柱上，撞在水面上，又弹开。别的羽环鳐也游过来一起玩，把泡泡你拍给我、我拍给你。你在里面一圈一圈地翻，分不清哪边是上。乌克·拉玛特想从岩石上接住泡泡，可是它每次都飞走了。快到傍晚，泡泡终于在水面上破了。你掉进水里，公主把你拖了出来。寻找黄金乡的事只能推到改天。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614816
+    ],
+    "note": "Warrior of Light; the Skydeep Cenote, second boss Firearms, Yok Huy stone war machine; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Cannon Plug",
+        "reason": "Firearms jammed you in its cannon and left you stuck there",
+        "background": [
+          "You are the Warrior of Light, the famous hero searching for the city of gold with Princess Wuk Lamat. You have passed the flooded cave of the Skydeep Cenote and reached an old quarry hall of the Yok Huy giants. Here an ancient stone war machine still stands guard. It is called Firearms, and one of its arms is a great cannon. It fires at anyone who walks into the hall. If you lose, you cannot reach the bottom of the cenote."
+        ],
+        "defeat": [
+          "Firearms swings its stone fist and fires its cannon. The shots hit the floor and throw up broken rock. One shot knocks you off your feet, and the stone fist pins you to the floor. When it lets go, you cannot lift your weapon.",
+          "Firearms picks you up in its stone hand. It turns you this way and that and then holds you to the mouth of its cannon. It pushes you in head first. Your shoulders stick at the opening. It pushes harder, and you slide in to the waist. Then you stick for good. Your legs hang out of the barrel and kick in the air. The machine tries to fire. There is a loud click, and nothing happens.",
+          "Firearms shakes its cannon arm up and down. You do not fall out. It knocks the barrel against a pillar. You do not fall out. It tries to fire again, and again there is only a click. In the end it stops trying. It walks back to its post and stands still, with you stuck in its cannon and your boots hanging out. Wuk Lamat pulls at your legs for an hour before you come loose, and the day's search is over."
+        ]
+      },
+      "ja": {
+        "title": "大砲の栓",
+        "reason": "ヘヴィアームズはあなたを砲口から撃とうとし、つまるとそのまま栓にした",
+        "background": [
+          "あなたは光の戦士で、王女ウクラマトと黄金郷を探す名高い英雄だ。天深きセノーテの水びたしの洞窟を越え、ヨカフイ族の巨人たちの古い石切り場の広間に着いた。ここでは、古い石の兵器が今も見張りに立っている。名はヘヴィアームズで、片腕が大きな大砲になっている。広間に入ってくる者には誰にでも撃ってくる。負ければ、セノーテの底へは行けない。"
+        ],
+        "defeat": [
+          "ヘヴィアームズが石の拳をふり回し、大砲を撃つ。弾が床に当たり、割れた岩を飛び散らせる。一発があなたを倒し、石の拳があなたを床に押さえつける。手が離れても、あなたは武器を持ち上げられない。",
+          "ヘヴィアームズは石の手であなたを拾い上げる。あちこちに向けて眺め、それから大砲の口に当てる。あなたを頭から押しこむ。肩が砲口でつかえる。もっと強く押すと、あなたは腰まですべりこむ。そこで完全につまる。脚が砲身から外に出て、宙をける。兵器は撃とうとする。かちりと大きな音がして、何も起きない。",
+          "ヘヴィアームズは大砲の腕を上下にふる。あなたは落ちない。砲身を柱にぶつける。あなたは落ちない。もう一度撃とうとするが、またかちりと鳴るだけだ。とうとうあきらめる。持ち場へ歩いてもどり、じっと立つ。大砲にはあなたがつまったまま、ブーツが外に垂れている。ウクラマトが一時間あなたの脚を引っぱって、やっとあなたは抜ける。その日の探索はそれで終わる。"
+        ]
+      },
+      "de": {
+        "title": "Der Kanonenpfropfen",
+        "reason": "Steinfaust stopfte dich in seine Kanone, wo du stecken bliebst",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin, die mit Prinzessin Wuk Lamat die Goldene Stadt sucht. Ihr habt die überflutete Höhle des Himmelstiefen Cenote hinter euch und eine alte Steinbruchhalle der Yok-Huy-Riesen erreicht. Hier hält eine alte steinerne Kriegsmaschine noch immer Wache. Sie heißt Steinfaust, und einer ihrer Arme ist eine große Kanone. Sie schießt auf jeden, der die Halle betritt. Wenn du verlierst, erreichst du den Grund des Cenote nicht."
+        ],
+        "defeat": [
+          "Steinfaust schwingt seine Steinfaust und feuert seine Kanone ab. Die Schüsse treffen den Boden und werfen zerbrochenen Fels auf. Ein Schuss reißt dich von den Füßen, und die Steinfaust drückt dich auf den Boden. Als sie loslässt, kannst du deine Waffe nicht heben.",
+          "Steinfaust hebt dich mit seiner Steinhand auf. Er dreht dich hin und her und hält dich dann an die Mündung seiner Kanone. Er schiebt dich mit dem Kopf voran hinein. Deine Schultern bleiben an der Öffnung hängen. Er schiebt fester, und du rutschst bis zur Hüfte hinein. Dann steckst du endgültig fest. Deine Beine hängen aus dem Rohr und strampeln in der Luft. Die Maschine will feuern. Es klickt laut, und nichts geschieht.",
+          "Steinfaust schüttelt seinen Kanonenarm auf und ab. Du fällst nicht heraus. Er schlägt das Rohr gegen eine Säule. Du fällst nicht heraus. Er versucht wieder zu feuern, und wieder klickt es nur. Schließlich gibt er auf. Er geht zu seinem Posten zurück und steht still, mit dir in seiner Kanone und deinen Stiefeln, die heraushängen. Wuk Lamat zieht eine Stunde an deinen Beinen, bevor du freikommst, und die Suche ist für diesen Tag vorbei."
+        ]
+      },
+      "fr": {
+        "title": "Le bouchon du canon",
+        "reason": "L'artilleur lourd vous a coincée dans son canon et vous y a laissée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne qui cherche la cité d'or avec la princesse Wuk Lamat. Vous avez passé la grotte inondée du cénote des Cieux infinis et atteint une ancienne salle de carrière des géants yok huy. Ici, une antique machine de guerre en pierre monte toujours la garde. On l'appelle l'artilleur lourd, et l'un de ses bras est un grand canon. Il tire sur quiconque entre dans la salle. Si vous perdez, vous n'atteindrez pas le fond du cénote."
+        ],
+        "defeat": [
+          "L'artilleur lourd balance son poing de pierre et tire au canon. Les tirs frappent le sol et projettent des éclats de roche. Un tir vous renverse, et le poing de pierre vous cloue au sol. Quand il vous lâche, vous ne pouvez plus lever votre arme.",
+          "L'artilleur lourd vous ramasse dans sa main de pierre. Il vous tourne dans un sens puis dans l'autre, puis vous tient devant la bouche de son canon. Il vous y pousse la tête la première. Vos épaules bloquent à l'ouverture. Il pousse plus fort, et vous glissez dedans jusqu'à la taille. Puis vous restez coincée pour de bon. Vos jambes pendent hors du tube et battent l'air. La machine essaie de tirer. Il y a un grand déclic, et rien ne se passe.",
+          "L'artilleur lourd secoue son bras-canon de haut en bas. Vous ne tombez pas. Il cogne le tube contre un pilier. Vous ne tombez pas. Il essaie encore de tirer, et encore il n'y a qu'un déclic. À la fin, il abandonne. Il retourne à son poste et reste immobile, avec vous coincée dans son canon et vos bottes qui dépassent. Wuk Lamat tire sur vos jambes pendant une heure avant que vous ne sortiez, et la recherche s'arrête pour la journée."
+        ]
+      },
+      "zh": {
+        "title": "炮口的塞子",
+        "reason": "重装大岩兵想把你从炮管里打出去，你卡住了，就一直塞在炮口里",
+        "background": [
+          "你是光之战士，和乌克·拉玛特公主一起寻找黄金乡的著名英雄。你们过了深空天坑里那个积水的洞窟，来到尤卡巨人族从前采石的一座大厅。这里有一台古老的石头战争机械还在站岗。它叫重装大岩兵，一条胳膊是一门大炮。谁走进大厅，它就朝谁开炮。你要是输了，就到不了天坑的底部。"
+        ],
+        "defeat": [
+          "重装大岩兵挥起石头拳头，又开了一炮。炮弹打在地上，崩起碎石。一发炮弹把你打倒，石头拳头把你按在地上。它松开手的时候，你已经举不起武器了。",
+          "重装大岩兵用石头手把你捡起来。它把你翻来覆去地看了看，然后把你对准了炮口。它把你头朝前塞了进去。你的肩膀卡在炮口上。它再用力一推，你滑进去一直到腰。然后你就彻底卡住了。你的两条腿露在炮管外面，在半空中乱蹬。机械想开炮，咔哒响了一声，什么也没发生。",
+          "重装大岩兵把炮臂上下甩了几下。你没掉出来。它把炮管往柱子上撞。你还是没掉出来。它又想开炮，还是只有咔哒一声。最后它不试了。它走回自己的岗位，一动不动地站着，炮管里卡着你，两只靴子挂在外面。乌克·拉玛特拽着你的腿拉了一个小时，才把你拉出来，那一天的寻找就这样结束了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483744
+    ],
+    "note": "Warrior of Light; the Skydeep Cenote, last boss Maulskull; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Tent Peg",
+        "reason": "Maulskull hammered you into the ground like a tent peg",
+        "background": [
+          "You are the Warrior of Light, the famous hero beside Princess Wuk Lamat. You have passed the quarry hall and reached the deepest chamber of the Skydeep Cenote. A great door here may lead to the city of gold. Before it stands Maulskull, a giant warrior made of stone, with a great hammer for each hand. It was made to keep everyone away from the door. If you lose, the princess will never find the city of gold."
+        ],
+        "defeat": [
+          "Maulskull brings both hammers down at once. The floor jumps under you. The shock throws you into the air, and the next hammer catches you on the way down and knocks you across the chamber. You lie on the stones, and the world spins.",
+          "Maulskull walks over and stands you up on your feet, holding you by the head with two stone fingers. You sway. It lifts one hammer and brings it down on the top of your head, not hard, but steadily. Your feet sink into the soft floor. It hits again. You sink to your ankles, then to your knees. It works the way a soldier puts a tent peg into the ground, one even blow after another.",
+          "When you are in the floor up to your waist, Maulskull stops. It pushes you with a finger to see if you move. You do not. It hits once more for good measure. Then it goes back to stand before the door. Your arms lie on the floor around you. Wuk Lamat and the others dig at the floor with their hands and weapons, but the ground is hard and packed. It takes them until the next morning to pull you out, and Maulskull still blocks the door."
+        ]
+      },
+      "ja": {
+        "title": "テントの杭",
+        "reason": "モールスカルはテントの杭を打つように、あなたを腰まで地面に打ちこんだ",
+        "background": [
+          "あなたは光の戦士で、王女ウクラマトのそばにいる名高い英雄だ。石切り場の広間を越え、天深きセノーテのいちばん奥の部屋に着いた。ここにある大きな扉は、黄金郷へ続いているかもしれない。その前にモールスカルが立っている。石でできた巨大な戦士で、両手それぞれに大きな槌を持っている。誰も扉に近づけないために造られたのだ。負ければ、王女は黄金郷を見つけられない。"
+        ],
+        "defeat": [
+          "モールスカルが両方の槌を同時にふり下ろす。床があなたの下で跳ね上がる。その衝撃であなたは宙に投げ出され、落ちてくるところを次の槌がとらえ、部屋の向こうまで打ち飛ばす。あなたは石の上に倒れ、世界が回っている。",
+          "モールスカルが歩いてきて、石の指二本であなたの頭をつかみ、足で立たせる。あなたはふらつく。モールスカルは片方の槌を上げ、あなたの頭のてっぺんにおろす。強くはないが、一定の力で。あなたの足がやわらかい床に沈む。また打つ。足首まで沈み、それからひざまで沈む。兵士がテントの杭を地面に打ちこむように、同じ強さで一打ずつ打っていく。",
+          "あなたが腰まで床に埋まると、モールスカルは手を止める。指であなたを押して、動くかどうか確かめる。動かない。念のためにもう一度打つ。それから扉の前の持ち場へもどっていく。あなたの両腕は、まわりの床の上に投げ出されている。ウクラマトと仲間たちが、手と武器で床を掘る。だが地面は固く締まっている。あなたを引き抜くのに翌朝までかかり、モールスカルは今も扉をふさいでいる。"
+        ]
+      },
+      "de": {
+        "title": "Der Zeltpflock",
+        "reason": "Hammerschädel schlug dich wie einen Zeltpflock in den Boden",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin an Prinzessin Wuk Lamats Seite. Ihr habt die Steinbruchhalle hinter euch und die tiefste Kammer des Himmelstiefen Cenote erreicht. Ein großes Tor hier führt vielleicht zur Goldenen Stadt. Davor steht Hammerschädel, ein riesiger Krieger aus Stein mit einem großen Hammer an jeder Hand. Er wurde gemacht, um alle vom Tor fernzuhalten. Wenn du verlierst, findet die Prinzessin die Goldene Stadt nie."
+        ],
+        "defeat": [
+          "Hammerschädel lässt beide Hämmer zugleich niederfahren. Der Boden springt unter dir. Der Stoß wirft dich in die Luft, und der nächste Hammer erwischt dich im Fallen und schlägt dich quer durch die Kammer. Du liegst auf den Steinen, und die Welt dreht sich.",
+          "Hammerschädel kommt herüber und stellt dich auf die Füße, indem er dich mit zwei Steinfingern am Kopf hält. Du schwankst. Er hebt einen Hammer und lässt ihn auf deinen Scheitel sinken, nicht hart, aber gleichmäßig. Deine Füße sinken in den weichen Boden. Er schlägt wieder. Du sinkst bis zu den Knöcheln ein, dann bis zu den Knien. Er arbeitet so, wie ein Soldat einen Zeltpflock in den Boden schlägt, ein gleicher Schlag nach dem anderen.",
+          "Als du bis zur Hüfte im Boden steckst, hört Hammerschädel auf. Er stößt dich mit einem Finger an, um zu sehen, ob du dich bewegst. Du bewegst dich nicht. Er schlägt zur Sicherheit noch einmal. Dann geht er zurück vor das Tor. Deine Arme liegen um dich herum auf dem Boden. Wuk Lamat und die anderen graben mit Händen und Waffen, aber der Boden ist hart und fest. Sie brauchen bis zum nächsten Morgen, um dich herauszuziehen, und Hammerschädel versperrt das Tor noch immer."
+        ]
+      },
+      "fr": {
+        "title": "Le piquet de tente",
+        "reason": "Le Cabosseur vous a enfoncée dans le sol comme un piquet",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne aux côtés de la princesse Wuk Lamat. Vous avez passé la salle de carrière et atteint la chambre la plus profonde du cénote des Cieux infinis. Une grande porte ici mène peut-être à la cité d'or. Devant elle se tient le Cabosseur, un guerrier géant en pierre avec un grand marteau à chaque main. Il a été fait pour éloigner tout le monde de la porte. Si vous perdez, la princesse ne trouvera jamais la cité d'or."
+        ],
+        "defeat": [
+          "Le Cabosseur abat ses deux marteaux à la fois. Le sol saute sous vous. Le choc vous lance en l'air, et le marteau suivant vous attrape dans votre chute et vous projette à travers la chambre. Vous êtes étendue sur les pierres, et le monde tourne.",
+          "Le Cabosseur s'approche et vous remet debout en vous tenant par la tête entre deux doigts de pierre. Vous vacillez. Il lève un marteau et le pose sur le sommet de votre crâne, pas fort, mais régulièrement. Vos pieds s'enfoncent dans le sol meuble. Il frappe encore. Vous vous enfoncez jusqu'aux chevilles, puis jusqu'aux genoux. Il travaille comme un soldat qui plante un piquet de tente, un coup égal après l'autre.",
+          "Quand vous êtes dans le sol jusqu'à la taille, le Cabosseur s'arrête. Il vous pousse d'un doigt pour voir si vous bougez. Vous ne bougez pas. Il frappe encore une fois, par précaution. Puis il retourne devant la porte. Vos bras reposent sur le sol autour de vous. Wuk Lamat et les autres creusent avec leurs mains et leurs armes, mais la terre est dure et tassée. Il leur faut jusqu'au lendemain matin pour vous sortir, et le Cabosseur bloque toujours la porte."
+        ]
+      },
+      "zh": {
+        "title": "帐篷桩",
+        "reason": "锤颅巨兵像钉帐篷桩一样，把你一锤一锤砸进地里，一直埋到腰",
+        "background": [
+          "你是光之战士，跟在乌克·拉玛特公主身边的著名英雄。你们过了采石大厅，来到深空天坑最深处的石室。这里的一扇大门，也许就通往黄金乡。门前站着锤颅巨兵，一个石头做的巨大战士，两只手上各有一把大锤。它造出来就是为了不让任何人靠近这扇门。你要是输了，公主就永远找不到黄金乡。"
+        ],
+        "defeat": [
+          "锤颅巨兵两把大锤同时砸下。地面在你脚下跳了起来。冲击把你抛到空中，你还没落地，下一锤就把你打飞到石室的另一头。你躺在石头上，天旋地转。",
+          "锤颅巨兵走过来，用两根石头手指捏着你的头，让你站好。你摇摇晃晃。它举起一把锤子，落在你的头顶上，力气不大，却很均匀。你的脚陷进了松软的地里。它又砸一下。你陷到了脚踝，然后陷到了膝盖。它干活的样子，就像士兵往地里钉帐篷桩，一下接一下，下下一样重。",
+          "你陷到腰的时候，锤颅巨兵停了手。它用一根手指推了推你，看你会不会动。你没有动。它保险起见又砸了一下。然后它回到门前站好。你的两条胳膊摊在身边的地上。乌克·拉玛特和同伴们用手和武器挖地，可是地面又硬又实。他们一直挖到第二天早上，才把你拔出来，锤颅巨兵还挡在门前。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549281
+    ],
+    "note": "Warrior of Light; Vanguard outpost at the dome, first boss Vanguard commander R8; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Target Practice",
+        "reason": "Commander R8 used you as a practice target for new drones",
+        "background": [
+          "You are the Warrior of Light, the legend who fights for Tural beside Wuk Lamat, now the land's heir. Zoraal Ja, the princess's brother, has killed his own father and fled into a great dome full of machines. A train packed with explosives has broken open the outpost at the edge of the dome, called Vanguard. You are fighting your way inside. At the first gate the outpost's commanding machine, R8, waits with its drones. If you lose, the attack on the dome fails."
+        ],
+        "defeat": [
+          "Commander R8 sends its drones out in a ring. They fire from every side, and R8's own blade sweeps the floor. The shots break your shield. The blade knocks your legs away. You fall on the metal floor, and the drones hover above you.",
+          "R8 looks down at you. “Live target acquired,” it says. “Training value: high.” Two drones lift you by the arms and carry you to the end of the hall. They prop you up against the wall. R8 calls a row of new drones from the outpost's store. They are small and clumsy. R8 points at you with its blade. “Fire.”",
+          "The new drones fire practice shots at you. Most of them miss. One hits the wall above your head. One hits your knee. One hits the drone next to you. R8 corrects them one by one and has them fire again. Every time you slide down the wall, the two drones lift you back up. The drones get better as the afternoon goes on. In the end R8 is satisfied and sends the drones away to the front. The princess's attack meets an army of trained drones at the next gate."
+        ]
+      },
+      "ja": {
+        "title": "射撃練習",
+        "reason": "コマンダーR8はあなたを新しいドローンの射撃練習の的にした",
+        "background": [
+          "あなたは光の戦士で、今はトラルの後継ぎとなったウクラマトのそばで戦う伝説の英雄だ。王女の兄ゾラージャは実の父を殺し、機械でいっぱいの大きなドームの中へ逃げこんだ。爆薬を積んだ列車が、ドームの端にある前哨基地ヴァンガードに穴をあけた。あなたは中へと戦い進んでいる。最初の門では、基地を指揮する機械R8がドローンを連れて待っている。負ければ、ドームへの攻撃は失敗する。"
+        ],
+        "defeat": [
+          "コマンダーR8がドローンを輪のように放つ。ドローンが四方から撃ち、R8自身の刃が床をなぎはらう。弾があなたの盾を割る。刃があなたの脚を払う。あなたは金属の床に倒れ、ドローンがあなたの上に浮かぶ。",
+          "R8があなたを見下ろす。「生きた標的を確保。訓練価値、高」と言う。二機のドローンがあなたの腕を持ち上げ、広間の奥へ運ぶ。壁にもたせかけて立たせる。R8は基地の倉庫から新しいドローンを一列呼び出す。小さくて、動きがぎこちない。R8は刃であなたを指す。「撃て」。",
+          "新しいドローンがあなたに練習弾を撃つ。ほとんどが外れる。一発はあなたの頭の上の壁に当たる。一発はあなたのひざに当たる。一発は隣のドローンに当たる。R8は一機ずつ直させ、また撃たせる。あなたが壁をずり落ちるたびに、二機のドローンがまた持ち上げる。午後が進むにつれ、ドローンはうまくなっていく。最後にR8は満足し、ドローンを前線へ送り出す。王女の攻撃は、次の門で訓練されたドローンの軍勢にぶつかる。"
+        ]
+      },
+      "de": {
+        "title": "Schießübung",
+        "reason": "Kommandant R8 machte dich zum Übungsziel für neue Drohnen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende, die an der Seite von Wuk Lamat, der jetzigen Erbin des Landes, für Tural kämpft. Zoraal Ja, der Bruder der Prinzessin, hat seinen eigenen Vater getötet und ist in eine große Kuppel voller Maschinen geflohen. Ein Zug voller Sprengstoff hat den Außenposten am Rand der Kuppel aufgebrochen. Du kämpfst dich hinein. Am ersten Tor wartet die befehlende Maschine des Postens, R8, mit ihren Drohnen. Wenn du verlierst, scheitert der Angriff auf die Kuppel."
+        ],
+        "defeat": [
+          "Kommandant R8 schickt seine Drohnen im Kreis aus. Sie feuern von allen Seiten, und R8s eigene Klinge fegt über den Boden. Die Schüsse zerbrechen deinen Schild. Die Klinge reißt dir die Beine weg. Du fällst auf den Metallboden, und die Drohnen schweben über dir.",
+          "R8 sieht auf dich herab. „Lebendes Ziel erfasst“, sagt er. „Übungswert: hoch.“ Zwei Drohnen heben dich an den Armen hoch und tragen dich ans Ende der Halle. Sie lehnen dich aufrecht an die Wand. R8 ruft eine Reihe neuer Drohnen aus dem Lager des Postens. Sie sind klein und ungeschickt. R8 zeigt mit der Klinge auf dich. „Feuer.“",
+          "Die neuen Drohnen feuern Übungsschüsse auf dich. Die meisten gehen daneben. Einer trifft die Wand über deinem Kopf. Einer trifft dein Knie. Einer trifft die Drohne neben dir. R8 korrigiert sie eine nach der anderen und lässt sie wieder feuern. Jedes Mal, wenn du an der Wand hinunterrutschst, heben dich die zwei Drohnen wieder hoch. Im Lauf des Nachmittags werden die Drohnen besser. Schließlich ist R8 zufrieden und schickt die Drohnen an die Front. Der Angriff der Prinzessin trifft am nächsten Tor auf ein Heer ausgebildeter Drohnen."
+        ]
+      },
+      "fr": {
+        "title": "Tir d'entraînement",
+        "reason": "R8 a fait de vous la cible d'entraînement de ses drones",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende qui se bat pour le Tural aux côtés de Wuk Lamat, désormais héritière du pays. Zoraal Ja, le frère de la princesse, a tué son propre père et s'est enfui dans un grand dôme rempli de machines. Un train chargé d'explosifs a ouvert une brèche dans l'avant-poste au bord du dôme, l'Avant-garde. Vous vous battez pour y entrer. À la première porte, la machine qui commande l'avant-poste, R8, attend avec ses drones. Si vous perdez, l'attaque contre le dôme échoue."
+        ],
+        "defeat": [
+          "Le commandant R8 envoie ses drones en cercle. Ils tirent de tous les côtés, et la lame de R8 balaie le sol. Les tirs brisent votre bouclier. La lame vous fauche les jambes. Vous tombez sur le sol de métal, et les drones planent au-dessus de vous.",
+          "R8 vous regarde d'en haut. « Cible vivante acquise, dit-il. Valeur d'entraînement : élevée. » Deux drones vous soulèvent par les bras et vous portent au fond de la salle. Ils vous adossent debout contre le mur. R8 appelle une rangée de nouveaux drones de la réserve de l'avant-poste. Ils sont petits et maladroits. R8 vous désigne de sa lame. « Feu. »",
+          "Les nouveaux drones tirent des coups d'entraînement sur vous. La plupart vous manquent. Un tir frappe le mur au-dessus de votre tête. Un tir frappe votre genou. Un tir frappe le drone à côté de vous. R8 les corrige un par un et les fait tirer encore. Chaque fois que vous glissez le long du mur, les deux drones vous redressent. Les drones s'améliorent au fil de l'après-midi. À la fin, R8 est satisfait et envoie les drones au front. L'attaque de la princesse se heurte à une armée de drones entraînés à la porte suivante."
+        ]
+      },
+      "zh": {
+        "title": "打靶练习",
+        "reason": "先锋营指挥官R8把你立起来，当作新无人机的练习靶子",
+        "background": [
+          "你是光之战士，和如今的图拉尔继承人乌克·拉玛特并肩作战的传奇英雄。公主的哥哥佐拉加杀死了自己的父亲，逃进了一座满是机械的巨大穹顶。一列装满炸药的列车撞开了穹顶边上的前哨基地先锋营。你正一路杀进去。在第一道门前，指挥这座基地的机械R8带着它的无人机在等着。你要是输了，进攻穹顶的行动就失败了。"
+        ],
+        "defeat": [
+          "指挥官R8把无人机排成一圈放出来。无人机从四面八方开火，R8自己的刀刃横扫地面。子弹打碎了你的盾牌。刀刃扫倒了你的腿。你倒在金属地板上，无人机在你头顶上盘旋。",
+          "R8低头看着你。“捕获活体目标，”它说，“训练价值：高。”两架无人机架着你的胳膊把你抬起来，送到大厅的另一头。它们让你靠着墙站好。R8从基地的仓库里叫出一排新的无人机。它们又小又笨。R8用刀刃指着你。“开火。”",
+          "新无人机朝你打练习弹。大部分都没打中。有一发打在你头顶上面的墙上。有一发打在你的膝盖上。有一发打中了你旁边的无人机。R8一架一架地给它们纠正，让它们再打。你每次顺着墙滑下去，那两架无人机就把你重新架起来。一个下午过去，无人机越打越准。最后R8满意了，把无人机送上了前线。公主的队伍在下一道门前，碰上了一支训练好的无人机大军。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614817
+    ],
+    "note": "Warrior of Light; Vanguard outpost, second boss Protector, security machine; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Confiscated",
+        "reason": "The Protector confiscated your gear piece by piece",
+        "background": [
+          "You are the Warrior of Light, the famous hero in Wuk Lamat's attack on Zoraal Ja's dome. You have passed R8's gate and reached the inner checkpoint of the outpost Vanguard. Every traveler into the dome must pass here. The Protector, a big security machine, controls the checkpoint with walls of light and electric fields. It stops anything it thinks is dangerous. If you lose, the attackers are stuck at the checkpoint."
+        ],
+        "defeat": [
+          "The Protector fills the checkpoint with lines of red light. Each line you touch burns. You step between them, but the machine moves the lines faster than you can see. An electric field closes around you. Your legs stop working, and you fall on the floor of the checkpoint.",
+          "The Protector rolls over and scans you with a green light. “Forbidden item detected,” it says. A metal arm takes your weapon and puts it in a locker. “Item one: weapon.” The arm comes back. “Item two: helmet.” It opens the buckle and takes it. “Item three: left glove. Item four: right glove.” It drops each piece into a different locker and closes the door.",
+          "The machine goes on for a long time. It takes your shoulder pieces, your breastplate, your belt, your pouch, your boots, your armor for the legs. It counts each one out loud. In the end you lie on the floor in your padded underclothes. The Protector prints a long strip of paper, a receipt with twenty-three lines, and puts it on your chest. “Items may be collected on departure.” Then it locks all the lockers. Wuk Lamat's soldiers reach the checkpoint and find the gate still shut."
+        ]
+      },
+      "ja": {
+        "title": "没収",
+        "reason": "プロテクターはあなたの装備を禁止品として一つずつ取り上げ、受取証を渡した",
+        "background": [
+          "あなたは光の戦士で、ゾラージャのドームを攻めるウクラマトの軍に加わった名高い英雄だ。R8の門を越え、前哨基地ヴァンガードの内側の検問所に着いた。ドームに入る者はみな、ここを通らなければならない。大きな警備機械プロテクターが、光の壁と電気の場で検問所を守っている。危険だと判断したものは何でも止める。負ければ、攻撃隊は検問所で足止めされる。"
+        ],
+        "defeat": [
+          "プロテクターが検問所を赤い光の線で満たす。どの線もふれると焼ける。あなたは線の間を通るが、機械は目に見えないほど速く線を動かす。電気の場があなたを包む。脚が動かなくなり、あなたは検問所の床に倒れる。",
+          "プロテクターが転がってきて、緑の光であなたを調べる。「禁止品を検出」と言う。金属の腕があなたの武器を取り、ロッカーに入れる。「品目一、武器」。腕がもどってくる。「品目二、兜」。留め金を外して取る。「品目三、左手袋。品目四、右手袋」。一つずつちがうロッカーに落とし、扉を閉める。",
+          "機械は長いあいだそれを続ける。肩当て、胸当て、ベルト、ポーチ、ブーツ、脚の防具を取る。一つずつ声に出して数える。最後には、あなたは詰め物をした下着姿で床に横たわっている。プロテクターは長い紙を印刷する。二十三行の受取証だ。それをあなたの胸にのせる。「物品は退出時に返却します」。それからすべてのロッカーに鍵をかける。ウクラマトの兵士たちが検問所に着くが、門はまだ閉じている。"
+        ]
+      },
+      "de": {
+        "title": "Beschlagnahmt",
+        "reason": "Der Protektor beschlagnahmte deine Ausrüstung Stück für Stück",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die berühmte Heldin in Wuk Lamats Angriff auf Zoraal Jas Kuppel. Du hast R8s Tor hinter dir und den inneren Kontrollpunkt des Außenpostens erreicht. Jeder, der in die Kuppel will, muss hier durch. Der Protektor, eine große Sicherheitsmaschine, beherrscht den Kontrollpunkt mit Lichtwänden und elektrischen Feldern. Er hält alles auf, was er für gefährlich hält. Wenn du verlierst, bleiben die Angreifer am Kontrollpunkt stecken."
+        ],
+        "defeat": [
+          "Der Protektor füllt den Kontrollpunkt mit roten Lichtlinien. Jede Linie, die du berührst, brennt. Du trittst zwischen sie, aber die Maschine bewegt die Linien schneller, als du sehen kannst. Ein elektrisches Feld schließt sich um dich. Deine Beine versagen, und du fällst auf den Boden des Kontrollpunkts.",
+          "Der Protektor rollt heran und tastet dich mit grünem Licht ab. „Verbotener Gegenstand erkannt“, sagt er. Ein Metallarm nimmt deine Waffe und legt sie in ein Schließfach. „Gegenstand eins: Waffe.“ Der Arm kommt zurück. „Gegenstand zwei: Helm.“ Er öffnet die Schnalle und nimmt ihn. „Gegenstand drei: linker Handschuh. Gegenstand vier: rechter Handschuh.“ Er legt jedes Stück in ein anderes Fach und schließt die Tür.",
+          "Die Maschine macht lange so weiter. Sie nimmt deine Schulterstücke, deinen Brustpanzer, deinen Gürtel, deinen Beutel, deine Stiefel, deine Beinschienen. Sie zählt jedes Stück laut. Am Ende liegst du in deinem gepolsterten Unterzeug auf dem Boden. Der Protektor druckt einen langen Papierstreifen aus, eine Quittung mit dreiundzwanzig Zeilen, und legt sie dir auf die Brust. „Gegenstände können beim Verlassen abgeholt werden.“ Dann schließt er alle Fächer ab. Wuk Lamats Soldaten erreichen den Kontrollpunkt und finden das Tor noch immer verschlossen."
+        ]
+      },
+      "fr": {
+        "title": "Confisqué",
+        "reason": "Le Protecteur a confisqué votre équipement pièce par pièce",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la célèbre héroïne de l'attaque de Wuk Lamat contre le dôme de Zoraal Ja. Vous avez passé la porte de R8 et atteint le poste de contrôle intérieur de l'Avant-garde. Tout voyageur qui entre dans le dôme doit passer ici. Le Protecteur, une grosse machine de sécurité, contrôle le poste avec des murs de lumière et des champs électriques. Il arrête tout ce qu'il juge dangereux. Si vous perdez, les attaquants restent bloqués au poste."
+        ],
+        "defeat": [
+          "Le Protecteur remplit le poste de lignes de lumière rouge. Chaque ligne que vous touchez brûle. Vous passez entre elles, mais la machine les déplace plus vite que vous ne pouvez voir. Un champ électrique se referme sur vous. Vos jambes ne répondent plus, et vous tombez sur le sol du poste.",
+          "Le Protecteur roule jusqu'à vous et vous balaie d'une lumière verte. « Objet interdit détecté », dit-il. Un bras de métal prend votre arme et la range dans un casier. « Objet un : arme. » Le bras revient. « Objet deux : casque. » Il ouvre la boucle et le prend. « Objet trois : gant gauche. Objet quatre : gant droit. » Il met chaque pièce dans un casier différent et ferme la porte.",
+          "La machine continue longtemps. Elle prend vos épaulières, votre plastron, votre ceinture, votre bourse, vos bottes, vos jambières. Elle compte chaque pièce à voix haute. À la fin, vous êtes étendue sur le sol dans vos sous-vêtements rembourrés. Le Protecteur imprime une longue bande de papier, un reçu de vingt-trois lignes, et la pose sur votre poitrine. « Les objets pourront être récupérés à la sortie. » Puis il verrouille tous les casiers. Les soldats de Wuk Lamat atteignent le poste et trouvent la porte toujours fermée."
+        ]
+      },
+      "zh": {
+        "title": "没收",
+        "reason": "保护者把你的装备当作违禁品一件一件收走，还给了你一张收据",
+        "background": [
+          "你是光之战士，参加乌克·拉玛特进攻佐拉加穹顶的著名英雄。你过了R8守的那道门，来到先锋营里面的检查站。所有进入穹顶的人都必须经过这里。一台叫保护者的大型警备机械用光墙和电场控制着检查站。它认为危险的东西，一样也不放过去。你要是输了，进攻的队伍就会被堵在检查站。"
+        ],
+        "defeat": [
+          "保护者让检查站里布满红色的光线。碰到哪一条，哪一条就烫。你在光线之间穿过，可是机械移动光线的速度快得你看不见。一道电场把你围住。你的腿不听使唤了，倒在检查站的地板上。",
+          "保护者滚过来，用绿光扫描你。“检测到违禁品，”它说。一条金属臂拿走你的武器，放进一个储物柜。“第一项：武器。”金属臂又伸过来。“第二项：头盔。”它解开搭扣，拿走了头盔。“第三项：左手套。第四项：右手套。”它把每一件都放进不同的柜子，关上柜门。",
+          "机械就这样收了很久。它拿走了你的护肩、胸甲、腰带、钱袋、靴子和护腿。每拿一件，它都大声报数。最后你只穿着带衬垫的内衣躺在地上。保护者打印出一长条纸，是一张有二十三行的收据，放在你的胸口上。“物品可在离开时领取。”然后它把所有的柜子都锁上了。乌克·拉玛特的士兵们赶到检查站，发现大门还关着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483745
+    ],
+    "note": "Warrior of Light; Vanguard outpost, last boss Zander the Snakeskinner, Zoraal Ja's general; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The Old Skin",
+        "reason": "Zander stuffed you in an old snake skin and rolled you around",
+        "background": [
+          "You are the Warrior of Light, the legend who leads the attack on the outpost Vanguard with Wuk Lamat. You have passed the checkpoint and reached the outpost's last hall, before the road into the dome. Zander the Snakeskinner, one of Zoraal Ja's generals, waits there. He hunts the giant snakes of the wastes, and the skins they shed hang on the walls of his hall. If you lose, Zoraal Ja's dome stays closed to the princess."
+        ],
+        "defeat": [
+          "Zander fights with a heavy blade and the speed of a hunter. He feints, and you fall for it. His blade hits your shoulder, his knee hits your stomach, and he throws you against the wall. A dry snake skin falls from its hook and lands on you.",
+          "Zander laughs. “That old skin wants you.” He pulls the skin down from the wall. It is long and empty, like a sack as tall as two men. He holds the open end over your head and pushes you in, feet first. The dry skin scrapes against your face. When only your head is outside, he ties the end around your neck with a leather cord.",
+          "Zander puts his boot on you and rolls you across the floor. You turn over and over inside the skin, and your arms are pressed to your sides. He rolls you to the door, then back to the wall. His soldiers laugh and join in, kicking you to each other across the hall. “The new snake of the Vanguard,” Zander says. In the end he leaves you lying in the doorway, where every soldier must step over you. Wuk Lamat's attack stops at this door."
+        ]
+      },
+      "ja": {
+        "title": "古い抜け殻",
+        "reason": "ザンダーはあなたを大蛇の抜け殻に押しこんで口をしばり、足で転がした",
+        "background": [
+          "あなたは光の戦士で、ウクラマトとともに前哨基地ヴァンガードを攻める伝説の英雄だ。検問所を越え、ドームへ続く道の手前、基地の最後の広間に着いた。そこにはゾラージャの将軍の一人、蟒蛇のザンダーが待っている。荒野の大蛇を狩る男で、その大蛇たちが脱いだ皮が広間の壁にかかっている。負ければ、ゾラージャのドームは王女の前で閉ざされたままだ。"
+        ],
+        "defeat": [
+          "ザンダーは重い刃と狩人の速さで戦う。彼がふりをし、あなたはそれにひっかかる。刃があなたの肩を打ち、ひざがあなたの腹を打ち、彼はあなたを壁に投げつける。かわいた蛇の皮がかぎから落ちて、あなたの上にかぶさる。",
+          "ザンダーが笑う。「古い皮がお前を欲しがっている」。彼は壁から皮を引きおろす。長くて中は空っぽで、大人二人分の背丈がある袋のようだ。彼は開いたほうの端をあなたの頭の上にかざし、足から押しこむ。かわいた皮があなたの顔をこする。頭だけが外に出たところで、彼は革ひもで端をあなたの首のまわりにしばる。",
+          "ザンダーはあなたにブーツをのせ、床の上を転がす。あなたは皮の中で何度も回り、両腕は脇に押しつけられている。彼はあなたを扉まで転がし、それから壁まで転がしもどす。兵士たちが笑って加わり、広間の中であなたをけり合う。「ヴァンガードの新しい蛇だ」とザンダーが言う。最後に彼はあなたを戸口に転がしておく。兵士はみな、あなたをまたいで通らなければならない。ウクラマトの攻撃は、この扉で止まる。"
+        ]
+      },
+      "de": {
+        "title": "Die alte Haut",
+        "reason": "Zander stopfte dich in eine alte Schlangenhaut und rollte dich herum",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Legende, die mit Wuk Lamat den Angriff auf den Außenposten anführt. Du hast den Kontrollpunkt hinter dir und die letzte Halle des Postens erreicht, vor dem Weg in die Kuppel. Dort wartet Zander Schlangenhäuter, einer von Zoraal Jas Generälen. Er jagt die riesigen Schlangen der Ödlande, und die Häute, die sie abstreifen, hängen an den Wänden seiner Halle. Wenn du verlierst, bleibt Zoraal Jas Kuppel für die Prinzessin verschlossen."
+        ],
+        "defeat": [
+          "Zander kämpft mit einer schweren Klinge und der Schnelligkeit eines Jägers. Er täuscht an, und du fällst darauf herein. Seine Klinge trifft deine Schulter, sein Knie deinen Bauch, und er wirft dich gegen die Wand. Eine trockene Schlangenhaut fällt von ihrem Haken und landet auf dir.",
+          "Zander lacht. „Die alte Haut will dich.“ Er zieht die Haut von der Wand. Sie ist lang und leer, wie ein Sack, so hoch wie zwei Männer. Er hält das offene Ende über deinen Kopf und schiebt dich mit den Füßen zuerst hinein. Die trockene Haut kratzt an deinem Gesicht. Als nur noch dein Kopf herausschaut, bindet er das Ende mit einer Lederschnur um deinen Hals.",
+          "Zander setzt den Stiefel auf dich und rollt dich über den Boden. Du drehst dich in der Haut immer wieder um, und deine Arme sind an die Seiten gepresst. Er rollt dich zur Tür, dann zurück zur Wand. Seine Soldaten lachen und machen mit und treten dich einander quer durch die Halle zu. „Die neue Schlange des Außenpostens“, sagt Zander. Am Ende lässt er dich in der Tür liegen, wo jeder Soldat über dich steigen muss. Wuk Lamats Angriff endet an dieser Tür."
+        ]
+      },
+      "fr": {
+        "title": "La vieille peau",
+        "reason": "Zander vous a fourrée dans une mue de serpent et vous a fait rouler",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la légende qui mène l'attaque contre l'Avant-garde avec Wuk Lamat. Vous avez passé le poste de contrôle et atteint la dernière salle de l'avant-poste, devant la route du dôme. Zander le constricteur, l'un des généraux de Zoraal Ja, y attend. Il chasse les serpents géants des terres désolées, et les peaux qu'ils perdent pendent aux murs de sa salle. Si vous perdez, le dôme de Zoraal Ja reste fermé à la princesse."
+        ],
+        "defeat": [
+          "Zander se bat avec une lame lourde et la vitesse d'un chasseur. Il fait une feinte, et vous tombez dans le piège. Sa lame frappe votre épaule, son genou votre ventre, et il vous jette contre le mur. Une peau de serpent sèche tombe de son crochet et retombe sur vous.",
+          "Zander rit. « Cette vieille peau vous veut. » Il décroche la peau du mur. Elle est longue et vide, comme un sac de la taille de deux hommes. Il tient l'extrémité ouverte au-dessus de votre tête et vous y pousse, les pieds d'abord. La peau sèche vous gratte le visage. Quand seule votre tête dépasse, il noue le bout autour de votre cou avec un cordon de cuir.",
+          "Zander pose sa botte sur vous et vous fait rouler sur le sol. Vous tournez sans cesse dans la peau, les bras collés au corps. Il vous roule jusqu'à la porte, puis de nouveau jusqu'au mur. Ses soldats rient et s'y mettent aussi, se renvoyant votre corps à coups de pied à travers la salle. « Le nouveau serpent de l'Avant-garde », dit Zander. À la fin, il vous laisse dans l'embrasure de la porte, où chaque soldat doit vous enjamber. L'attaque de Wuk Lamat s'arrête à cette porte."
+        ]
+      },
+      "zh": {
+        "title": "旧蛇皮",
+        "reason": "詹德把你塞进一张蛇蜕里，扎紧口子，用脚踢着你满地滚",
+        "background": [
+          "你是光之战士，和乌克·拉玛特一起率领进攻先锋营的传奇英雄。你过了检查站，来到基地的最后一座大厅，前面就是通往穹顶的路。佐拉加手下的将军蟒蛇将詹德在那里等着。他专门猎捕荒野里的巨蛇，巨蛇蜕下来的皮就挂在他大厅的墙上。你要是输了，佐拉加的穹顶就不会对公主打开。"
+        ],
+        "defeat": [
+          "詹德用一把沉重的刀，出手像猎人一样快。他虚晃一招，你上了当。他的刀砍在你肩上，膝盖顶在你肚子上，又把你摔到墙上。一张干蛇皮从挂钩上掉下来，落在你身上。",
+          "詹德笑了起来。“这张旧皮看上你了。”他把蛇皮从墙上扯下来。蛇皮又长又空，像一条有两个男人那么高的口袋。他把开着的那头套在你头顶上，把你脚朝前塞了进去。干硬的蛇皮刮着你的脸。等到只剩你的头露在外面，他用一根皮绳把口子扎在你的脖子上。",
+          "詹德把靴子踩在你身上，把你在地上滚来滚去。你在蛇皮里一圈一圈地翻，两条胳膊被紧紧夹在身体两边。他把你滚到门口，又滚回墙边。他的士兵们笑着加进来，在大厅里你一脚我一脚地踢着你。“先锋营的新蛇，”詹德说。最后他把你丢在门口，每个士兵进出都要从你身上跨过去。乌克·拉玛特的进攻就停在了这扇门前。"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "battles": [
+      2147614725
+    ],
+    "note": "Known adventurer; Aurum Vale, the middle grove; Coincounter, one-eyed giant who counts coins",
+    "text": {
+      "en": {
+        "title": "In the Money Sack",
+        "reason": "Coincounter stuffed you into his coin sack and shook it",
+        "background": [
+          "You are an adventurer whose name is known in several cities now. You are training in the Aurum Vale, a valley in Coerthas full of poisoned mist. You have passed the first grove of golden fruit. In the middle grove sits Coincounter, a one-eyed giant with a club. He has found old coins in the vale, and he counts them all day long. If you lose, you never reach the end of the vale."
+        ],
+        "defeat": [
+          "Coincounter does not like to be interrupted while he counts. His club comes round low, like a broom, and you leave the ground. You land in the bushes and cannot stand.",
+          "Coincounter picks you up and looks at you with his one eye. He sees the shine of your armor. He opens his big leather coin sack, pours half the coins out on the grass and pushes you into the sack head first. He drops a few coins in after you. Then he ties the top with a cord.",
+          "He lifts the sack to his ear and shakes it. The coins clink. He frowns, opens the sack, pours in more coins and ties it again. He shakes it again, longer, listening. You tumble inside with the coins against your face. He is pleased with the sound. He hangs the sack from his belt and walks around the grove, and the sack bumps against his knee at every step. Then he sits down beside the path, puts the sack on his lap and begins to count his other coins."
+        ]
+      },
+      "ja": {
+        "title": "金袋の中",
+        "reason": "コインカウンターはあなたを金袋に詰め、硬貨の音を聞こうと振った",
+        "background": [
+          "あなたは冒険者で、今ではいくつかの街で名前が知られている。毒の霧に満ちたクルザスの谷、オーラムヴェイルで修行している。金色の実がなる最初の林はもう抜けた。真ん中の林には、こん棒を持った一つ目の巨人、コインカウンターが座っている。谷で古い硬貨を見つけ、一日じゅうそれを数えている。負ければ、谷の奥にはたどり着けない。"
+        ],
+        "defeat": [
+          "コインカウンターは数えている最中にじゃまをされるのが嫌いだ。こん棒がほうきのように低く振られ、あなたの足が地面を離れる。あなたは茂みの中に落ち、立てない。",
+          "コインカウンターはあなたを拾い上げ、一つ目で見る。鎧が光っているのに気づく。彼は大きな革の金袋を開け、硬貨の半分を草の上にあけ、あなたを頭から袋に押しこむ。あとから硬貨を何枚か入れる。それから口をひもでしばる。",
+          "彼は袋を耳もとに持ち上げて振る。硬貨がちゃりちゃりと鳴る。彼は顔をしかめ、袋を開け、硬貨をもっと入れて、またしばる。また振る。今度は長く、耳をすませて。あなたは袋の中で硬貨と一緒に転がり、顔に硬貨が当たる。彼は音に満足する。袋をベルトに下げて林を歩き回り、袋は一歩ごとに彼のひざにぶつかる。それから道ばたに座り、袋をひざにのせて、ほかの硬貨を数え始める。"
+        ]
+      },
+      "de": {
+        "title": "Im Geldsack",
+        "reason": "Der Münzzähler stopfte dich in seinen Geldsack",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in mehreren Städten bekannt ist. Du übst in der Goldklamm, einem Tal in Coerthas voller giftigem Nebel. Den ersten Hain mit den goldenen Früchten hast du hinter dir. Im mittleren Hain sitzt der Münzzähler, ein einäugiger Riese mit einer Keule. Er hat im Tal alte Münzen gefunden und zählt sie den ganzen Tag. Wenn du verlierst, erreichst du das Ende des Tals nie."
+        ],
+        "defeat": [
+          "Der Münzzähler mag es nicht, beim Zählen gestört zu werden. Seine Keule kommt tief herum wie ein Besen, und du verlierst den Boden. Du landest im Gebüsch und kannst nicht stehen.",
+          "Der Münzzähler hebt dich auf und betrachtet dich mit seinem einen Auge. Er sieht deine Rüstung glänzen. Er öffnet seinen großen Ledersack, schüttet die Hälfte der Münzen ins Gras und stopft dich kopfüber in den Sack. Ein paar Münzen wirft er hinterher. Dann bindet er den Sack mit einer Schnur zu.",
+          "Er hebt den Sack ans Ohr und schüttelt ihn. Die Münzen klimpern. Er runzelt die Stirn, öffnet den Sack, schüttet mehr Münzen hinein und bindet ihn wieder zu. Er schüttelt noch einmal, länger, und horcht. Du purzelst darin herum, die Münzen im Gesicht. Der Klang gefällt ihm. Er hängt den Sack an seinen Gürtel und geht durch den Hain, und der Sack schlägt bei jedem Schritt gegen sein Knie. Dann setzt er sich an den Weg, legt den Sack auf den Schoß und zählt seine anderen Münzen."
+        ]
+      },
+      "fr": {
+        "title": "Dans le sac d’écus",
+        "reason": "Le Trésorier vous a fourrée dans son sac et l’a secoué",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans plusieurs cités. Vous vous entraînez au Val d’Aurum, une vallée du Coerthas pleine de brume empoisonnée. Vous avez passé le premier bosquet aux fruits dorés. Dans le bosquet du milieu est assis le Trésorier, un géant à un œil armé d’une massue. Il a trouvé de vieilles pièces dans la vallée et il les compte toute la journée. Si vous perdez, vous n’atteindrez jamais le fond du val."
+        ],
+        "defeat": [
+          "Le Trésorier n’aime pas qu’on l’interrompe quand il compte. Sa massue passe bas, comme un balai, et vous quittez le sol. Vous tombez dans les buissons sans pouvoir vous relever.",
+          "Le Trésorier vous ramasse et vous regarde de son œil unique. Il voit briller votre armure. Il ouvre son grand sac de cuir, vide la moitié des pièces dans l’herbe et vous enfonce dans le sac la tête la première. Il jette quelques pièces après vous. Puis il ferme le sac avec une corde.",
+          "Il porte le sac à son oreille et le secoue. Les pièces tintent. Il fronce le sourcil, ouvre le sac, y verse d’autres pièces et le referme. Il le secoue encore, plus longtemps, en écoutant. Vous roulez à l’intérieur, les pièces contre le visage. Le son lui plaît. Il accroche le sac à sa ceinture et fait le tour du bosquet, et le sac lui cogne le genou à chaque pas. Puis il s’assoit au bord du chemin, pose le sac sur ses genoux et se met à compter ses autres pièces."
+        ]
+      },
+      "zh": {
+        "title": "钱袋里的人",
+        "reason": "数币巨人把你塞进钱袋，摇着听硬币响",
+        "background": [
+          "你是一位冒险者，现在好几座城市都知道你的名字。你在库尔札斯满是毒雾的山谷黄金谷里修炼。长着金色果子的第一片树林你已经过了。中间的树林里坐着数币巨人，一个拿着木棒的独眼巨人。他在山谷里找到了一些古老的硬币，一整天都在数。你要是输了，就到不了山谷的尽头。"
+        ],
+        "defeat": [
+          "数币巨人不喜欢数钱的时候被人打扰。他的木棒贴着地面横扫过来，像扫帚一样，你的脚离开了地面。你摔进灌木丛里，站不起来。",
+          "数币巨人把你捡起来，用他那只独眼看你。他看到你的盔甲在发亮。他打开他那个大皮钱袋，把一半硬币倒在草地上，把你头朝下塞进袋子里。他又往里丢了几枚硬币。然后他用绳子扎紧袋口。",
+          "他把袋子举到耳边摇了摇。硬币叮当响。他皱起眉头，打开袋子，又倒进去一些硬币，再扎上。他又摇了摇，摇了很久，仔细听着。你在袋子里和硬币一起翻滚，硬币打在你脸上。他对这个声音满意了。他把袋子挂在腰带上，在树林里走来走去，袋子每走一步就撞一下他的膝盖。然后他在路边坐下，把袋子放在腿上，开始数他别的硬币。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483658
+    ],
+    "note": "Famous adventurer; Wanderer’s Palace, the king’s hall at the heart of the palace; tonberry king",
+    "text": {
+      "en": {
+        "title": "A New Tonberry",
+        "reason": "The king dressed you as a tonberry and made you crawl",
+        "background": [
+          "You are an adventurer whose name is known in every city now. The Wanderer’s Palace is an old palace by a lake in La Noscea, full of treasure, which the land threw up in a great disaster. Small green creatures with lanterns and knives, the tonberries, live in it. A woman whose lover was killed there sent you to it. You have fought through its halls to the hall at its heart. There the tonberry king waits. If you lose, the tonberries keep killing those who come."
+        ],
+        "defeat": [
+          "You have killed many of his people on the way, and the king knows the number. For each of them he whispers something, and each whisper goes into you like a cold nail. Your legs grow heavy. You sink to your knees.",
+          "“You took them from me,” the king whispers. “Now you will be one of them.” Tonberries bring a brown hooded robe and pull it over your armor. It is much too short, and your arms stick out of it. They put a lantern in your right hand and a small kitchen knife in your left. They pull the hood down over your eyes.",
+          "The tonberries walk off in a line, slowly, each with a lantern held up. They push you to the end of the line. You are too tall, so they make you walk on your knees. When you try to stand up, the king whispers, and your legs fold again. When your lantern sinks, the tonberry in front turns around and waits until you hold it up. The line walks once around the king’s hall, and then again. Then the king nods, and the line goes out into the dark corridors, with you crawling at the end of it."
+        ]
+      },
+      "ja": {
+        "title": "新しいトンベリ",
+        "reason": "トンベリキングはあなたにトンベリの服を着せ、列の最後を這わせた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。ワンダラーパレスは、大きな災いのときに大地から現れた、ラノシアの湖のほとりの古い宮殿で、宝であふれている。そこには、ランタンと包丁を持った小さな緑色の生き物、トンベリが住んでいる。恋人をそこで殺された女に頼まれ、あなたはここに来た。あなたは広間を戦い抜き、宮殿の中心の広間にたどり着いた。そこにはトンベリキングが待っている。負ければ、トンベリはやって来る者を殺し続ける。"
+        ],
+        "defeat": [
+          "ここへ来るまでに、あなたは彼の仲間をたくさん殺した。王はその数を知っている。一人ごとに何かをささやき、ささやきの一つ一つが冷たい釘のようにあなたに刺さる。足が重くなる。あなたはひざをつく。",
+          "「おまえは彼らを奪った」と王はささやく。「ならば、おまえが彼らの一人になれ」。トンベリたちが茶色の頭巾つきの服を持ってきて、あなたの鎧の上にかぶせる。服はずっと短すぎて、腕が突き出ている。右手にはランタンを、左手には小さな包丁を持たされる。頭巾が目の上まで引き下ろされる。",
+          "トンベリたちは、それぞれランタンを掲げて、ゆっくりと一列に歩きだす。あなたは列の最後に押しやられる。背が高すぎるので、ひざで歩かされる。立ち上がろうとすると王がささやき、また足が折れる。あなたのランタンが下がると、前のトンベリが振り向いて、あなたが掲げ直すまで待つ。列は王の広間を一回りし、もう一回りする。それから王がうなずき、列は暗い廊下へ出ていく。あなたはその最後を這っていく。"
+        ]
+      },
+      "de": {
+        "title": "Ein neuer Tomberry",
+        "reason": "Der König kleidete dich als Tomberry und ließ dich kriechen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Der Palast des Wanderers ist ein alter Palast an einem See in La Noscea, voller Schätze, den die Erde bei einer großen Katastrophe emporgehoben hat. Kleine grüne Wesen mit Laternen und Messern, die Tomberrys, leben darin. Eine Frau, deren Geliebter dort getötet wurde, hat dich hingeschickt. Du hast dich bis zur Halle im Herzen des Palasts gekämpft. Dort wartet der Tomberry-König. Wenn du verlierst, töten die Tomberrys weiter jeden, der kommt."
+        ],
+        "defeat": [
+          "Auf dem Weg hast du viele seines Volkes getötet, und der König kennt die Zahl. Für jeden flüstert er etwas, und jedes Flüstern fährt in dich wie ein kalter Nagel. Deine Beine werden schwer. Du sinkst auf die Knie.",
+          "„Du hast sie mir genommen“, flüstert der König. „Jetzt wirst du eine von ihnen.“ Tomberrys bringen eine braune Kutte mit Kapuze und ziehen sie dir über die Rüstung. Sie ist viel zu kurz, und deine Arme ragen heraus. Sie geben dir eine Laterne in die rechte Hand und ein kleines Küchenmesser in die linke. Sie ziehen dir die Kapuze über die Augen.",
+          "Die Tomberrys gehen in einer Reihe los, langsam, jeder mit erhobener Laterne. Sie schieben dich ans Ende der Reihe. Du bist zu groß, also musst du auf den Knien gehen. Wenn du aufstehen willst, flüstert der König, und deine Beine knicken wieder ein. Wenn deine Laterne sinkt, dreht sich der Tomberry vor dir um und wartet, bis du sie hochhältst. Die Reihe geht einmal um die Halle des Königs und noch einmal. Dann nickt der König, und die Reihe zieht hinaus in die dunklen Gänge, und du kriechst am Ende mit."
+        ]
+      },
+      "fr": {
+        "title": "Un nouveau tomberry",
+        "reason": "Le roi vous a habillée en tomberry et vous a fait ramper",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Le Palais du Vagabond est un vieux palais au bord d’un lac de La Noscea, plein de trésors, que la terre a fait surgir lors d’une grande catastrophe. De petites créatures vertes portant lanternes et couteaux, les tomberrys, y vivent. Une femme dont l’amant y a été tué vous y a envoyée. Vous avez traversé ses salles jusqu’à la salle du cœur. Le tomberry roi vous y attend. Si vous perdez, les tomberrys continuent de tuer ceux qui viennent."
+        ],
+        "defeat": [
+          "En chemin, vous avez tué beaucoup des siens, et le roi en connaît le nombre. Pour chacun, il murmure quelque chose, et chaque murmure entre en vous comme un clou glacé. Vos jambes s’alourdissent. Vous tombez à genoux.",
+          "« Tu me les as pris, murmure le roi. Maintenant, tu seras l’un d’eux. » Des tomberrys apportent une robe brune à capuchon et vous l’enfilent par-dessus votre armure. Elle est bien trop courte, et vos bras en dépassent. Ils vous mettent une lanterne dans la main droite et un petit couteau de cuisine dans la gauche. Ils vous rabattent le capuchon sur les yeux.",
+          "Les tomberrys partent en file, lentement, chacun levant sa lanterne. Ils vous poussent au bout de la file. Vous êtes trop grande, alors ils vous font marcher à genoux. Quand vous essayez de vous lever, le roi murmure, et vos jambes plient de nouveau. Quand votre lanterne baisse, le tomberry devant vous se retourne et attend que vous la leviez. La file fait une fois le tour de la salle du roi, puis encore une fois. Puis le roi hoche la tête, et la file s’en va dans les couloirs obscurs, et vous rampez au bout."
+        ]
+      },
+      "zh": {
+        "title": "新来的冬贝利",
+        "reason": "冬贝利王给你套上冬贝利的袍子，让你跪着爬在队伍最后",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。放浪神古神殿是拉诺西亚湖边的一座古老宫殿，里面满是财宝，是在一场大灾难中从地下冒出来的。里面住着一种提着灯笼、拿着菜刀的绿色小生物，叫冬贝利。一个恋人死在这里的女人请你来。你一路打过一间间大厅，来到了宫殿正中的大厅。冬贝利王在那里等着。你要是输了，冬贝利还会继续杀害来这里的人。"
+        ],
+        "defeat": [
+          "你一路上杀了他很多族人，冬贝利王知道是多少个。每一个，他都小声念一句，每一句都像一根冰冷的钉子扎进你身体。你的腿越来越沉。你跪了下去。",
+          "“你夺走了他们，”冬贝利王小声说，“那你就来当他们中的一个。”冬贝利们拿来一件带兜帽的棕色袍子，套在你的盔甲外面。袍子太短了，你的胳膊都露在外面。他们在你右手里塞了一盏灯笼，左手里塞了一把小菜刀。他们把兜帽往下一拉，盖住了你的眼睛。",
+          "冬贝利们排成一队，慢慢往前走，每一个都举着灯笼。他们把你推到队伍的最后面。你太高了，所以他们让你跪着走。你想站起来，冬贝利王就小声念一句，你的腿又软了下去。你的灯笼一低下来，前面那个冬贝利就转过身，等你把灯笼举好。队伍绕着王的大厅走了一圈，又走了一圈。然后冬贝利王点了点头，队伍走进了黑暗的走廊，你跪着爬在最后面。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549194
+    ],
+    "note": "Famous adventurer; Wanderer’s Palace, the first great hall; Keeper of Halidom, a creature that inhales",
+    "text": {
+      "en": {
+        "title": "Half Swallowed",
+        "reason": "The Keeper sucked you into its mouth up to the hips",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You have come to the Wanderer’s Palace, an old palace full of treasure by a lake in La Noscea, where small creatures called tonberries kill those who enter. In the first great hall, the Keeper of the Halidom stands guard. It is a huge beast with a wide mouth that can draw in air like a storm. If you lose, nobody gets deeper into the palace."
+        ],
+        "defeat": [
+          "You had planned for its claws. The Keeper opens its mouth and breathes in. The floor is slippery, the wind takes your legs, and you slide across the hall on your back toward its open mouth.",
+          "You slide into its mouth head first. It is wet and dark and warm, and you stop there, stuck at the hips. Your legs kick outside in the air. The Keeper tries to swallow, but your armor will not go down. It tries to spit you out, but you are stuck too tight.",
+          "The Keeper gives up and walks around the hall with you stuck in its mouth. Your legs swing at every step. Two tonberries come and pull at your boots. One boot comes off in their hands, and they walk away with it. The Keeper coughs, and you slip a little deeper, then a little back. It drinks from a fountain, and the water runs in around you. At last it lies down in its corner to sleep, its mouth half closed on you, your one boot sticking up in the air."
+        ]
+      },
+      "ja": {
+        "title": "半分だけ飲みこまれて",
+        "reason": "キーパーはあなたを腰まで口に吸いこみ、足を突き出させたまま歩き回った",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。ラノシアの湖のほとりにある宝の詰まった古い宮殿、ワンダラーパレスに来た。そこではトンベリという小さな生き物が、入ってくる者を殺している。最初の大広間では、キーパー・オブ・ヘリダムが見張りをしている。嵐のように空気を吸いこむ大きな口を持つ、巨大な獣だ。負ければ、誰も宮殿の奥へ進めない。"
+        ],
+        "defeat": [
+          "あなたは爪に備えていた。キーパーは口を開け、息を吸いこむ。床は滑りやすく、風があなたの足をさらい、あなたはあおむけのまま広間を滑ってその口へ向かう。",
+          "あなたは頭からその口に滑りこむ。中はぬれていて、暗く、温かい。あなたは腰の所で止まり、つかえる。外では足が宙をけっている。キーパーは飲みこもうとするが、鎧が通らない。吐き出そうとするが、きつくはまりすぎている。",
+          "キーパーはあきらめ、あなたを口にはさんだまま広間を歩き回る。一歩ごとにあなたの足が揺れる。トンベリが二匹来て、あなたの長靴を引っぱる。片方の長靴が脱げて彼らの手に残り、彼らはそれを持って去っていく。キーパーが咳をすると、あなたは少し奥へ滑り、また少し戻る。キーパーが噴水の水を飲むと、水があなたのまわりに流れこむ。最後にキーパーは隅に寝そべって眠る。口は半分あなたを閉じこめたままで、長靴を履いた片方の足が宙に突き出ている。"
+        ]
+      },
+      "de": {
+        "title": "Halb verschluckt",
+        "reason": "Der Wächter sog dich bis zu den Hüften ins Maul",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du bist zum Palast des Wanderers gekommen, einem alten Palast voller Schätze an einem See in La Noscea, wo kleine Wesen namens Tomberrys jeden töten, der eintritt. In der ersten großen Halle hält der Wächter von Halidom Wache. Er ist ein riesiges Tier mit einem breiten Maul, das Luft einziehen kann wie ein Sturm. Wenn du verlierst, kommt niemand tiefer in den Palast."
+        ],
+        "defeat": [
+          "Auf seine Klauen warst du vorbereitet. Der Wächter öffnet das Maul und atmet ein. Der Boden ist glatt, der Wind reißt dir die Beine weg, und du rutschst auf dem Rücken quer durch die Halle auf sein offenes Maul zu.",
+          "Du rutschst kopfüber in sein Maul. Es ist nass, dunkel und warm, und du bleibst an den Hüften stecken. Draußen strampeln deine Beine in der Luft. Der Wächter versucht zu schlucken, aber deine Rüstung geht nicht hinunter. Er versucht, dich auszuspucken, aber du steckst zu fest.",
+          "Der Wächter gibt auf und läuft mit dir im Maul durch die Halle. Bei jedem Schritt schwingen deine Beine. Zwei Tomberrys kommen und ziehen an deinen Stiefeln. Ein Stiefel bleibt ihnen in den Händen, und sie gehen damit fort. Der Wächter hustet, und du rutschst ein Stück tiefer, dann wieder zurück. Er trinkt aus einem Brunnen, und das Wasser läuft um dich herum. Zuletzt legt er sich in seine Ecke zum Schlafen, das Maul halb um dich geschlossen, dein einer Stiefel ragt in die Luft."
+        ]
+      },
+      "fr": {
+        "title": "À moitié avalée",
+        "reason": "Le gardien vous a aspirée dans sa gueule jusqu’aux hanches",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous êtes venue au Palais du Vagabond, un vieux palais plein de trésors au bord d’un lac de La Noscea, où de petites créatures nommées tomberrys tuent ceux qui entrent. Dans la première grande salle veille le gardien du sanctuaire. C’est une bête énorme à la large gueule qui aspire l’air comme une tempête. Si vous perdez, personne n’ira plus loin dans le palais."
+        ],
+        "defeat": [
+          "Vous vous étiez préparée à ses griffes. Le gardien ouvre la gueule et inspire. Le sol est glissant, le vent vous emporte les jambes, et vous glissez sur le dos à travers la salle vers sa gueule ouverte.",
+          "Vous glissez dans sa gueule la tête la première. C’est mouillé, noir et chaud, et vous vous y arrêtez, coincée aux hanches. Dehors, vos jambes battent l’air. Le gardien essaie d’avaler, mais votre armure ne passe pas. Il essaie de vous recracher, mais vous êtes trop bien coincée.",
+          "Le gardien abandonne et fait le tour de la salle avec vous dans la gueule. Vos jambes se balancent à chaque pas. Deux tomberrys viennent tirer sur vos bottes. Une botte leur reste dans les mains, et ils s’en vont avec. Le gardien tousse, et vous glissez un peu plus loin, puis un peu en arrière. Il boit à une fontaine, et l’eau coule autour de vous. Enfin, il se couche dans son coin pour dormir, la gueule à moitié fermée sur vous, votre seule botte pointée en l’air."
+        ]
+      },
+      "zh": {
+        "title": "吞了一半",
+        "reason": "圣地守护者把你吸进嘴里直到腰，叼着你露在外面的两条腿走来走去",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你来到放浪神古神殿，那是拉诺西亚湖边一座满是财宝的古老宫殿，里面一种叫冬贝利的小生物会杀死每一个进来的人。第一间大厅里，圣地守护者在站岗。它是一头巨兽，有一张大嘴，吸起气来像一场风暴。你要是输了，就没人能走进宫殿深处。"
+        ],
+        "defeat": [
+          "你本来防着它的爪子。守护者张开嘴，往里吸气。地面很滑，风卷走了你的腿，你仰面躺着，滑过整个大厅，朝它张开的嘴滑过去。",
+          "你头朝前滑进了它的嘴里。里面又湿又黑又热，你滑到腰那里就卡住了。你的两条腿在外面的半空中乱蹬。守护者想把你咽下去，可是你的盔甲咽不下去。它想把你吐出来，可是你卡得太紧了。",
+          "守护者放弃了，叼着你在大厅里走来走去。它每走一步，你的腿就晃一下。两个冬贝利走过来，拽你的靴子。一只靴子被他们拽了下来，他们拿着靴子走了。守护者咳嗽一声，你就往里滑一点，又往外滑一点。它在喷泉边喝水，水从你身边灌了进来。最后，它在自己的角落里躺下睡觉，嘴半张着含着你，你那只还穿着靴子的脚朝天翘着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614730
+    ],
+    "note": "Famous adventurer; Wanderer’s Palace, the flooded inner hall; giant bavarois, a huge flan",
+    "text": {
+      "en": {
+        "title": "Fruit in the Jelly",
+        "reason": "The bavarois set you inside it like fruit in jelly",
+        "background": [
+          "You are an adventurer whose name is known in every city now. You have passed the first hall of the Wanderer’s Palace, an old palace by a lake in La Noscea where tonberries kill those who enter. In the inner hall the corridors run in a circle. There lives the giant bavarois, a huge, soft, clear creature like a pudding, with small white and purple ones around it. If you lose, the king’s hall at the heart stays out of reach."
+        ],
+        "defeat": [
+          "The small white ones chill your feet, and the purple ones make your knees jump. On the third time around, the big one is simply in front of you. It does not strike. It leans on you, and you go down under it.",
+          "The bavarois does not crush you. It takes you into its body. You sink slowly into the cold, clear jelly until you float in the middle of it, your arms and legs spread, your hair standing out around your head. The bavarois grows firm around you, the way a dessert sets. You can move only your fingers. Through the jelly you see the hall, wobbling.",
+          "Three tonberries come in with spoons. They dig at the jelly in front of your face and taste it. The bavarois wobbles, and you wobble inside it. They dig closer, until a spoon touches your nose, and then they stop and look at you through the jelly. They go away and come back with more tonberries and more spoons. The bavarois settles in the middle of the hall and keeps you inside it, set in place, while they eat around you."
+        ]
+      },
+      "ja": {
+        "title": "ゼリーの中の果物",
+        "reason": "ババロアはあなたを果物のようにゼリーの中に固めた",
+        "background": [
+          "あなたは冒険者で、今ではどの街でも名前が知られている。トンベリが入ってくる者を殺す、ラノシアの湖のほとりの古い宮殿、ワンダラーパレスの最初の広間を抜けた。奥の広間では、通路が輪になってつながっている。そこには、プリンのように柔らかく透き通った巨大な生き物、ジャイアント・ババロアが住んでいて、まわりには白いのと紫の小さいのがいる。負ければ、中心の王の広間には手が届かない。"
+        ],
+        "defeat": [
+          "小さな白いのがあなたの足を冷やし、紫のがひざをはねさせる。三周目に、大きいのがただあなたの前にいる。打ってはこない。あなたにもたれかかり、あなたはその下に倒れる。",
+          "ババロアはあなたを押しつぶさない。体の中にとりこむ。あなたは冷たく透き通ったゼリーの中にゆっくり沈み、真ん中に浮かぶ。腕と足は広がり、髪は頭のまわりに広がっている。ババロアは、菓子が固まるように、あなたのまわりで固くなる。動かせるのは指だけだ。ゼリーごしに、揺れる広間が見える。",
+          "スプーンを持ったトンベリが三匹入ってくる。あなたの顔の前のゼリーをすくって味見する。ババロアが揺れ、中のあなたも揺れる。トンベリたちはさらに近くまですくい、スプーンがあなたの鼻に当たる。それから手を止め、ゼリーごしにあなたを見る。彼らは出ていき、もっと多くのトンベリともっと多くのスプーンを連れて戻ってくる。ババロアは広間の真ん中に落ち着き、あなたを中に固めたまま、まわりを食べさせている。"
+        ]
+      },
+      "de": {
+        "title": "Obst im Gelee",
+        "reason": "Das Gelee schloss dich ein wie Obst in Gelee",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name inzwischen in jeder Stadt bekannt ist. Du hast die erste Halle des Palasts des Wanderers hinter dir, eines alten Palasts an einem See in La Noscea, wo Tomberrys jeden töten, der eintritt. In der inneren Halle führen die Gänge im Kreis. Dort lebt das Riesengelee, ein riesiges, weiches, klares Wesen wie ein Pudding, umgeben von kleinen weißen und violetten. Wenn du verlierst, bleibt die Halle des Königs unerreichbar."
+        ],
+        "defeat": [
+          "Die kleinen weißen kühlen deine Füße, die violetten lassen deine Knie zucken. Bei der dritten Runde steht das große einfach vor dir. Es schlägt nicht. Es lehnt sich auf dich, und du gehst darunter zu Boden.",
+          "Das Gelee zerdrückt dich nicht. Es nimmt dich in seinen Körper auf. Langsam sinkst du in die kalte, klare Masse, bis du in ihrer Mitte schwebst, Arme und Beine ausgebreitet, das Haar um deinen Kopf gefächert. Das Gelee wird um dich herum fest, wie eine Nachspeise fest wird. Du kannst nur noch die Finger bewegen. Durch das Gelee siehst du die Halle wackeln.",
+          "Drei Tomberrys kommen mit Löffeln herein. Sie graben vor deinem Gesicht im Gelee und kosten. Das Gelee wackelt, und du wackelst darin. Sie graben näher, bis ein Löffel deine Nase berührt, dann halten sie inne und sehen dich durch das Gelee an. Sie gehen und kommen mit mehr Tomberrys und mehr Löffeln zurück. Das Gelee lässt sich in der Mitte der Halle nieder und hält dich fest in sich, während sie um dich herum essen."
+        ]
+      },
+      "fr": {
+        "title": "Le fruit dans la gelée",
+        "reason": "Le bavarois vous a prise en lui comme un fruit en gelée",
+        "background": [
+          "Vous êtes une aventurière dont le nom est connu désormais dans toutes les cités. Vous avez passé la première salle du Palais du Vagabond, un vieux palais au bord d’un lac de La Noscea où les tomberrys tuent ceux qui entrent. Dans la salle intérieure, les couloirs tournent en rond. Là vit le bavarois géant, une énorme créature molle et transparente comme un pudding, entourée de petits blancs et violets. Si vous perdez, la salle du roi reste hors d’atteinte."
+        ],
+        "defeat": [
+          "Les petits blancs vous glacent les pieds, et les violets font sauter vos genoux. Au troisième tour, le gros est tout simplement devant vous. Il ne frappe pas. Il s’appuie sur vous, et vous tombez sous lui.",
+          "Le bavarois ne vous écrase pas. Il vous prend dans son corps. Vous vous enfoncez lentement dans la gelée froide et claire jusqu’à flotter en son milieu, bras et jambes écartés, les cheveux étalés autour de la tête. Le bavarois durcit autour de vous, comme un dessert qui prend. Vous ne pouvez bouger que les doigts. À travers la gelée, vous voyez la salle trembler.",
+          "Trois tomberrys entrent avec des cuillères. Ils creusent la gelée devant votre visage et goûtent. Le bavarois tremble, et vous tremblez dedans. Ils creusent plus près, jusqu’à ce qu’une cuillère vous touche le nez, puis ils s’arrêtent et vous regardent à travers la gelée. Ils s’en vont et reviennent avec d’autres tomberrys et d’autres cuillères. Le bavarois s’installe au milieu de la salle et vous garde prise en lui pendant qu’ils mangent autour de vous."
+        ]
+      },
+      "zh": {
+        "title": "果冻里的水果",
+        "reason": "巨大奶冻怪把你裹进身体，像冻在果冻里的水果，冬贝利拿着勺子来挖",
+        "background": [
+          "你是一位冒险者，现在每一座城市都知道你的名字。你过了放浪神古神殿的第一间大厅，那是拉诺西亚湖边的一座古老宫殿，冬贝利会杀死每一个进来的人。里面的大厅，走廊绕成一个圈。这里住着巨大奶冻怪，一个像布丁一样又软又透明的大怪物，身边还有白色和紫色的小奶冻。你要是输了，就到不了宫殿正中王的大厅。"
+        ],
+        "defeat": [
+          "小小的白奶冻冻僵了你的脚，紫奶冻让你的膝盖一跳一跳的。第三圈的时候，大奶冻就那样挡在你面前。它没有打你。它往你身上一靠，你就倒在了它底下。",
+          "奶冻怪没有把你压扁。它把你吞进了身体里。你慢慢沉进冰凉透明的冻里，一直沉到正中间，浮在那里，手脚张开，头发在头周围散开。奶冻怪在你身边凝固了，就像点心冻住一样。你只能动动手指。隔着奶冻，你看见大厅在晃。",
+          "三个冬贝利拿着勺子走了进来。他们在你脸前面的奶冻上挖了几勺，尝了尝。奶冻怪一晃，你也在里面跟着晃。他们越挖越近，直到一把勺子碰到了你的鼻子，他们才停下来，隔着奶冻看着你。他们走了出去，又带着更多的冬贝利和更多的勺子回来了。奶冻怪在大厅正中坐稳，把你冻在身体里，让他们在你周围吃。"
+        ]
+      }
+    }
+  }
+]

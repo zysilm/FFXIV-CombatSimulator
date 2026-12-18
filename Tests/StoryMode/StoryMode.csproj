@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Story mode, offline (docs/STORY_MODE.md): every text file under CombatSimulator/Resources/StoryMode (or STORY_ROOT),
+       the language choice, the start / cancel / defeat flow and the confirmation before it turns on. Run: dotnet run -c Release -->
+  <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <PropertyGroup>
+    <Plugin>../../CombatSimulator/</Plugin>
+    <DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Plugin)StoryMode/StoryLanguage.cs;$(Plugin)StoryMode/StoryBook.cs;$(Plugin)StoryMode/StoryFlow.cs;$(Plugin)StoryMode/StoryNames.cs;$(Plugin)StoryMode/StoryConsent.cs" />
+    <Compile Include="$(Plugin)QuestBattleFlow.cs;$(Plugin)QuestMapAnchors.cs;$(Plugin)DutyBattle.cs;$(Plugin)QuestBattleCatalog.cs;$(Plugin)QuestMapCatalog.cs" />
+    <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
+    <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

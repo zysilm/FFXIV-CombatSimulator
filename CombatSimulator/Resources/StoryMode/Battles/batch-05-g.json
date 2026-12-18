@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [102],
+    "note": "Duty and the Beast (warrior quest) - Curious Gorge lost to his inner beast at the Weeping Saint",
+    "text": {
+      "en": {
+        "background": [
+          "Broken Mountain had something to tell you about Mythril Heart, the warrior of legend, but first, he said, a beast near the Weeping Saint wanted killing, and he wished his brother Curious Gorge to come along. It seemed a small errand for such a time. By the time you reached the Coerthan snows, the beast was already dead, and Curious Gorge was standing over it, and his eyes were not his own anymore.",
+          "Broken Mountain knew this might happen. He had seen it once before, in Wineport. His brother leapt to his defense, slew the beast, and in that moment the other beast, the one every warrior of their people carries inside, woke and took him. Now Broken Mountain begs you to stop him before he is lost for good. The great axe comes up. The thing in Curious Gorge's face calls you a flea, and it sounds pleased."
+        ],
+        "defeat": [
+          "Every blow you land only feeds it. Broken Mountain shouts that from the side, too late to be useful. Curious Gorge does not tire, does not guard, does not seem to feel anything at all, and when your own beast stirs in answer you are not quick enough to let it out. The flat of the axe takes you across the ribs. The second blow puts you in the snow. The third does not come, because he has already decided what you are.",
+          "You are the beast. He has killed it, after all, and here it lies. He grips you by an ankle and drags you to the bank of the stream, roaring, and props you against a rock in the attitude of a slain thing, and beats his chest over you. He wants his brother to see. He wants everyone to see. He pulls off your helm and raises it on the haft of his axe like a skull on a pole, and dances.",
+          "It takes Broken Mountain an hour to bring him back. When Curious Gorge's eyes clear, the first thing they find is you, propped against the rock with your face in the snow, and the second is your helm on his axe. He does not say anything. He sits down beside you and puts his head in his hands. Broken Mountain carries you to Camp Bronze Lake over one shoulder, and the camp falls silent as the three of you come in.",
+          "Neither brother will look you in the eye after that. Broken Mountain gives up his research; it is too dangerous, he says, for those who lack control, and he means you as much as his brother. The tales of Mythril Heart go back into their chest. In the taverns of La Noscea they tell the story differently, of course. In their version, the beast was very large and very ugly, and it took the two of them together to drag it home."
+        ],
+        "title": "Mistaken for the Beast",
+        "reason": "Curious Gorge, lost to his rage, took you for the beast and danced"
+      },
+      "ja": {
+        "background": [
+          "伝説の戦士ミスリルハートについて話がある、とブロークン・マウンテンは言った。ただし、その前に聖ダナフェンの落涙のそばにいる獣を退治しておきたい、弟のキュリアス・ゴージも連れていく、と。こんなときに随分とささやかな用事だった。クルザスの雪の中に着いたとき、獣はもう死んでいた。その上に立つキュリアス・ゴージの目は、もう彼自身のものではなかった。",
+          "ブロークン・マウンテンは、こうなるかもしれないと分かっていた。ワインポートで一度、見ているのだ。弟は兄をかばって獣を斬り、その瞬間、彼らの一族の戦士なら誰もが内に飼うもう一頭の獣が目を覚まし、彼を呑み込んだ。完全に戻れなくなる前に止めてくれ、と兄は懇願する。大斧が持ち上がった。キュリアス・ゴージの顔をしたものが、あなたを蚤と呼んだ。嬉しそうな声だった。"
+        ],
+        "defeat": [
+          "打ち込むたびに、それを肥え太らせるだけだった。横からブロークン・マウンテンが叫んだが、役に立つには遅すぎた。キュリアス・ゴージは疲れず、守らず、何ひとつ感じていないようだった。応えて自分の内なる獣がうごめいても、あなたはそれを解き放つのが間に合わない。斧の平が肋を打ち、二撃目で雪に倒れる。三撃目は来なかった。あなたが何なのか、彼がもう決めていたからだ。",
+          "あなたは、獣なのだ。なにしろ自分が仕留めて、ここに転がっている。彼はあなたの足首を掴み、吼えながら沢の岸まで引きずっていき、仕留めた獲物の格好で岩にもたせかけ、その上で胸を叩いた。兄に見てほしい。皆に見てほしい。あなたの兜を剥ぎ取り、斧の柄の先に掲げた。竿の先の頭骨のように。そして踊った。",
+          "ブロークン・マウンテンが弟を連れ戻すのに、一時間かかった。キュリアス・ゴージの目が澄んで、最初に映ったのは、顔を雪に埋めて岩にもたれているあなただった。次に映ったのは、自分の斧に掛かったあなたの兜だった。彼は何も言わなかった。あなたの隣に座り込み、両手で頭を抱えた。兄はあなたを片方の肩に担いでキャンプ・ブロンズレイクまで運んだ。三人が入ってくると、野営地はしんと静まった。",
+          "それ以来、兄弟のどちらもあなたと目を合わせない。ブロークン・マウンテンは研究をやめた。己を制御できぬ者には危険すぎる、と言う。弟だけでなく、あなたのことも言っているのだ。ミスリルハートの伝承は、元の櫃にしまわれた。ラノシアの酒場では、もちろん別の筋で語られている。そこでは獣はとても大きく醜くて、兄弟ふたりがかりでようやく引きずって帰ったことになっている。"
+        ],
+        "title": "獣と間違われて",
+        "reason": "我を失ったキュリアス・ゴージに獣と思い込まれ、獲物として飾られた"
+      },
+      "de": {
+        "background": [
+          "Gebrochener Berg wollte dir etwas über Mythrilherz erzählen, den Krieger der Legende, doch vorher, sagte er, müsse beim Trauernden Heiligen eine Bestie erlegt werden, und sein Bruder Wissbegierige Klamm solle mitkommen. Es schien eine kleine Besorgung für solche Zeiten. Als du im Schnee von Coerthas ankamst, war die Bestie schon tot. Wissbegierige Klamm stand über ihr, und seine Augen gehörten nicht mehr ihm.",
+          "Gebrochener Berg wusste, dass das geschehen konnte. Er hat es schon einmal erlebt, in Weinhafen. Sein Bruder sprang ihm bei, erschlug die Bestie, und in diesem Augenblick erwachte die andere Bestie, die jeder Krieger ihres Volkes in sich trägt, und nahm ihn. Nun fleht Gebrochener Berg dich an, ihn aufzuhalten, bevor er für immer verloren ist. Die große Axt hebt sich. Das Ding in Klamms Gesicht nennt dich einen Floh, und es klingt zufrieden."
+        ],
+        "defeat": [
+          "Jeder Treffer füttert es nur. Gebrochener Berg ruft das von der Seite, zu spät, um zu nützen. Wissbegierige Klamm wird nicht müde, deckt sich nicht, scheint überhaupt nichts zu spüren, und als sich deine eigene Bestie als Antwort regt, bist du zu langsam, um sie herauszulassen. Die flache Axt trifft dich an den Rippen. Der zweite Schlag legt dich in den Schnee. Der dritte kommt nicht mehr, denn er hat schon entschieden, was du bist.",
+          "Du bist die Bestie. Er hat sie schließlich erlegt, und da liegt sie. Er packt dich am Knöchel und schleift dich brüllend ans Bachufer, lehnt dich in der Haltung eines erlegten Tiers an einen Felsen und trommelt sich über dir auf die Brust. Sein Bruder soll es sehen. Alle sollen es sehen. Er reißt dir den Helm herunter, steckt ihn auf den Axtstiel wie einen Schädel auf eine Stange und tanzt.",
+          "Eine Stunde braucht Gebrochener Berg, um ihn zurückzuholen. Als Klamms Blick sich klärt, fällt er zuerst auf dich, an den Felsen gelehnt, das Gesicht im Schnee, und dann auf deinen Helm auf seiner Axt. Er sagt nichts. Er setzt sich neben dich und vergräbt das Gesicht in den Händen. Gebrochener Berg trägt dich über der Schulter bis Camp Bronzesee, und das Lager verstummt, als ihr drei hereinkommt.",
+          "Von da an sieht dir keiner der beiden Brüder mehr in die Augen. Gebrochener Berg gibt seine Forschungen auf. Zu gefährlich für alle, die sich nicht beherrschen können, sagt er, und er meint dich ebenso wie seinen Bruder. Die Geschichten von Mythrilherz wandern zurück in ihre Truhe. In den Schenken von La Noscea erzählt man das Ganze natürlich anders. Da war die Bestie sehr groß und sehr hässlich, und es brauchte beide Brüder, um sie heimzuschleppen."
+        ],
+        "title": "Für die Bestie gehalten",
+        "reason": "Wissbegierige Klamm hielt dich in seiner Raserei für die Bestie"
+      },
+      "fr": {
+        "background": [
+          "Broken Mountain avait quelque chose à vous apprendre sur Mythril Heart, le guerrier de légende, mais d'abord, disait-il, il fallait abattre une bête près du Saint affligé, et il voulait que son frère Curious Gorge vienne aussi. La commission semblait bien mince en de pareils temps. Quand vous avez atteint les neiges du Coerthas, la bête était déjà morte, et Curious Gorge se tenait au-dessus d'elle, avec des yeux qui n'étaient plus les siens.",
+          "Broken Mountain savait que cela pouvait arriver. Il l'avait déjà vu une fois, à Port-aux-Vins. Son frère s'est jeté à son secours, a tué la bête, et à cet instant, l'autre bête, celle que chaque guerrier de leur peuple porte en lui, s'est réveillée et l'a pris. Broken Mountain vous supplie de l'arrêter avant qu'il ne soit perdu pour de bon. La grande hache se lève. La chose qui habite le visage de Curious Gorge vous traite de puce, d'un ton satisfait."
+        ],
+        "defeat": [
+          "Chaque coup porté ne fait que la nourrir. Broken Mountain le crie sur le côté, trop tard pour que cela serve. Curious Gorge ne se lasse pas, ne se garde pas, ne semble rien sentir du tout, et quand votre propre bête remue en réponse, vous n'êtes pas assez prompt à la lâcher. Le plat de la hache vous prend aux côtes. Le deuxième coup vous couche dans la neige. Le troisième ne vient pas, car il a déjà décidé de ce que vous êtes.",
+          "Vous êtes la bête. Il l'a tuée, après tout, et la voilà. Il vous empoigne par une cheville et vous traîne en rugissant jusqu'au bord du ruisseau, vous adosse à un rocher dans la posture d'un gibier abattu et se frappe la poitrine au-dessus de vous. Son frère doit voir. Tout le monde doit voir. Il vous arrache votre casque, le dresse au bout du manche de sa hache comme un crâne sur une pique, et danse.",
+          "Il faut une heure à Broken Mountain pour le ramener. Quand le regard de Curious Gorge s'éclaircit, il tombe d'abord sur vous, adossé au rocher, le visage dans la neige, puis sur votre casque au bout de sa hache. Il ne dit rien. Il s'assied à côté de vous et prend sa tête entre ses mains. Broken Mountain vous porte jusqu'au camp du lac d'Airain en travers d'une épaule, et le camp se tait à votre arrivée, tous les trois.",
+          "Depuis, aucun des deux frères ne vous regarde dans les yeux. Broken Mountain renonce à ses recherches ; c'est trop dangereux, dit-il, pour ceux qui ne se maîtrisent pas, et il parle de vous autant que de son frère. Les récits de Mythril Heart retournent dans leur coffre. Dans les tavernes de Noscea, bien sûr, on raconte l'histoire autrement. Là, la bête était très grande et très laide, et il a fallu les deux frères pour la ramener."
+        ],
+        "title": "Méprise dans la neige",
+        "reason": "Perdu dans sa rage, Curious Gorge vous a pris pour la bête abattue"
+      },
+      "zh": {
+        "background": [
+          "布罗肯·马乌恩坦说，关于传说中的战士秘银之心，他有事要告诉你，不过在那之前，圣人泪附近有头野兽得先除掉，他想让弟弟居里斯·高吉一起去。这种时候，这差事未免太小了。等你赶到库尔札斯的雪地，野兽已经死了，居里斯·高吉站在它身旁，眼睛却不再是他自己的了。",
+          "布罗肯·马乌恩坦早料到可能会这样，他在葡萄酒港见过一回。弟弟扑上来护住哥哥，砍死了野兽，就在那一瞬间，另一头野兽，他们族中每个战士心里都养着的那一头，醒了过来，吞没了他。哥哥恳求你在弟弟彻底迷失之前拦住他。巨斧举了起来。居里斯·高吉脸上的那个东西管你叫跳蚤，听上去很是得意。"
+        ],
+        "defeat": [
+          "你每打中一下，都只是在喂养它。布罗肯·马乌恩坦在一旁喊出了这句话，可惜喊得太晚了。居里斯·高吉不知疲倦，不挡不避，好像什么感觉都没有。你心里的野兽也跟着躁动起来，你却来不及把它放出来。斧面横扫在你的肋骨上，第二下把你打进雪里。第三下没有来，因为他已经认定了你是什么。",
+          "你就是那头野兽。他亲手猎杀的，就躺在这儿嘛。他抓住你的脚踝，咆哮着把你拖到溪边，摆成猎物倒毙的姿势靠在石头上，在你上方捶打自己的胸膛。他要让哥哥看，要让所有人都看。他扯下你的头盔，挑在斧柄顶端，像竿子上挑着一颗头骨，然后跳起舞来。",
+          "布罗肯·马乌恩坦花了一个钟头才把弟弟唤回来。居里斯·高吉的眼神清明之后，头一眼看到的是你，脸埋在雪里，靠着石头；第二眼看到的，是挂在自己斧头上的你的头盔。他什么也没说，在你身边坐下，双手抱住了头。哥哥把你扛在一边肩上，一路扛回石绿湖营地。你们三个一进门，整个营地都安静了。",
+          "从那以后，兄弟俩谁也不敢正眼看你。布罗肯·马乌恩坦放弃了研究，他说，对控制不住自己的人来说，这太危险了，他说的不只是弟弟，也是你。秘银之心的传说又被锁回了箱子里。当然，拉诺西亚的酒馆里讲的是另一个版本：那头野兽又大又丑，兄弟俩合力才把它拖回了家。"
+        ],
+        "title": "被当成了野兽",
+        "reason": "失控的居里斯·高吉把你当成猎物，挑着你的头盔跳舞庆祝"
+      }
+    }
+  },
+  {
+    "battles": [115],
+    "note": "A Journey of Purification (white mage quest) - foaming beasts at a tainted water vein south of Camp Dragonhead",
+    "text": {
+      "en": {
+        "background": [
+          "Long ago the taint came to the Twelveswood along the hidden water veins under the earth, and A-Towa-Cant, the first of the white mages, followed it back to its source and purged it. Eschiva has read her grandfather's records and believes it is happening again. The Padjals will not leave the forest to look. So she has, for the first time in her life, and she has brought you along to Coerthas, where everything is frozen and nothing is as the books described.",
+          "South of Camp Dragonhead a water vein runs under the snow, and the fiends above it have gone mad. A company of knights has ridden out to cull them, and you have joined the hunt. Wolves with foam on their jaws, a crocodile that should be asleep under the ice, a goobbue frothing like a boiling pot, and in the middle of it a water sprite gone sluggish and sour. Eschiva says that once they are dealt with, you need only purify the spring."
+        ],
+        "defeat": [
+          "The taint is in the water, and the water is in the snow, and the snow is everywhere. You fight it off for a while. Then the goobbue catches you in its arms, and it is warm, and it is foaming, and the foam gets into your mouth. It tastes of rot and something sweeter. By the time the beast lets go, your own jaw has started to work by itself, and the froth on your lips is the same as theirs.",
+          "You do not remember the next part, which is a mercy. The knights do. They see somebody in white standing up among the frenzied beasts, and frothing, and running with the wolves, snapping at the horses' legs. They have orders to cull everything that foams. They are good at their work. When they ride back to Camp Dragonhead at dusk, they bring the carcasses on a sledge to be burned, and they count them: six wolves, two crocodiles, one goobbue, and one more, smaller, which nobody can name.",
+          "Eschiva recognizes your boots. She says so, very quietly, to the captain, who looks at the tally and decides that a tally is a tally. You are entered in the hunt book as a frothing beast of unknown kind, and the knights are paid the bounty, and they drink to it. Your soul crystal is found in the snow afterwards by a boy, who sells it in the market at Foundation as a pretty stone.",
+          "The water vein is never cleansed. The taint runs on westward beneath Ishgard and down into the roots of the Twelveswood, and the Padjals sit in their glade and say that the forest will heal itself. Eschiva goes home alone. On the way she passes a pile of ash outside Camp Dragonhead, and does not stop, and then she does. Nobody in the camp knows why the young conjurer prayed so long by the bonfire."
+        ],
+        "title": "Culled with the Herd",
+        "reason": "The taint got into you, and the knights counted you with the beasts"
+      },
+      "ja": {
+        "background": [
+          "その昔、穢れは地下の水脈を伝って黒衣森へ流れ込み、最初の白魔道士ア・トワ・カントがその源をたどって浄化した。祖父の記録を読んだエシヴァは、同じことがまた起きていると考えている。パドジャルは森を出て調べようとはしない。だから彼女は生まれて初めて森を出た。そしてあなたを連れて、何もかも凍りつき、本に書いてあった通りのものなど何ひとつないクルザスへやって来た。",
+          "キャンプ・ドラゴンヘッドの南で、雪の下を水脈が走っている。その上の魔物たちが狂っていた。騎兵の一隊が間引きに出ていて、あなたも狩りに加わる。泡を吹く狼、氷の下で眠っているはずの鰐、煮え立つ鍋のように泡立つグゥーブー。その真ん中に、淀んで酸っぱくなった水の元精。あれらを片づければ、あとは泉を清めるだけ、とエシヴァは言った。"
+        ],
+        "defeat": [
+          "穢れは水にあり、水は雪にあり、雪はどこにでもあった。しばらくは振り払えた。だがグゥーブーの腕に捕まった。温かく、泡にまみれていて、泡が口に入る。腐ったものと、もっと甘い何かの味がした。獣が手を離したとき、あなたの顎はもう勝手に動き始めていて、唇の泡は彼らのものと同じになっていた。",
+          "そのあとのことを、あなたは覚えていない。せめてもの救いだ。騎兵たちは覚えている。狂った獣の群れの中に、白い衣の誰かが立ち上がり、泡を吹き、狼と一緒に走って馬の脚に噛みつこうとしたのを。泡を吹くものはすべて間引けと命じられている。彼らは腕のいい狩人だった。夕暮れにキャンプ・ドラゴンヘッドへ戻ると、焼くための骸を橇に積み、数を数えた。狼六、鰐二、グゥーブー一。それにもうひとつ、もっと小さな、誰にも名前の分からないもの。",
+          "エシヴァはあなたの靴に見覚えがあった。彼女は隊長にごく小声でそう告げ、隊長は帳面を眺めて、帳面は帳面だと結論した。あなたは狩猟記録に「種別不明の発泡獣」として記入され、騎兵たちは報奨金を受け取って、それで乾杯した。あなたのソウルクリスタルはあとで雪の中から少年に拾われ、イシュガルドの下層の市場で、綺麗な石として売られた。",
+          "水脈は二度と清められなかった。穢れは皇都の下を西へ流れ、黒衣森の根へと染み込んでいく。パドジャルたちは森の奥で、森は自ら癒えると言い続けた。エシヴァはひとりで帰っていった。途中、キャンプ・ドラゴンヘッドの外にある灰の山の前を通り過ぎ、立ち止まらず、それから立ち止まった。若い幻術士がなぜ焚き火の跡であれほど長く祈っていたのか、野営地の誰も知らない。"
+        ],
+        "title": "獣の群れと一緒に",
+        "reason": "穢れに呑まれて泡を吹き、騎兵に獣と一緒に間引かれた"
+      },
+      "de": {
+        "background": [
+          "Vor langer Zeit kam die Verderbnis über die verborgenen Wasseradern unter der Erde in den Finsterwald, und A-Towa-Cant, der erste der Weißmagier, verfolgte sie bis zur Quelle und reinigte sie. Eschiva hat die Aufzeichnungen ihres Großvaters gelesen und glaubt, dass es wieder geschieht. Die Padjal wollen den Wald nicht verlassen, um nachzusehen. Also hat sie es getan, zum ersten Mal in ihrem Leben, und dich nach Coerthas mitgenommen, wo alles gefroren ist und nichts so aussieht wie in den Büchern.",
+          "Südlich von Camp Drachenkopf verläuft unter dem Schnee eine Wasserader, und die Bestien darüber sind wahnsinnig geworden. Eine Schar Ritter ist ausgeritten, um sie zu dezimieren, und du hast dich der Jagd angeschlossen. Wölfe mit Schaum vor dem Maul, ein Domigator, der unter dem Eis schlafen sollte, ein Goobbue, der schäumt wie ein kochender Topf, und mittendrin ein Wasser-Exergon, träge und sauer geworden. Wenn die erledigt sind, sagt Eschiva, müsst ihr nur noch die Quelle reinigen."
+        ],
+        "defeat": [
+          "Die Verderbnis ist im Wasser, das Wasser ist im Schnee, und der Schnee ist überall. Eine Weile hältst du sie dir vom Leib. Dann fängt dich der Goobbue mit den Armen ein, und er ist warm, und er schäumt, und der Schaum kommt dir in den Mund. Er schmeckt nach Fäulnis und nach etwas Süßerem. Als das Tier dich loslässt, arbeitet dein Kiefer schon von allein, und der Schaum auf deinen Lippen ist derselbe wie ihrer.",
+          "An das, was dann kommt, erinnerst du dich nicht, und das ist eine Gnade. Die Ritter erinnern sich. Sie sehen jemanden in Weiß zwischen den rasenden Tieren aufstehen, schäumen und mit den Wölfen rennen und nach den Beinen der Pferde schnappen. Sie haben Befehl, alles zu erlegen, was schäumt. Sie verstehen ihr Handwerk. Als sie in der Dämmerung nach Camp Drachenkopf zurückreiten, bringen sie die Kadaver zum Verbrennen auf einem Schlitten mit und zählen: sechs Wölfe, zwei Domigatoren, ein Goobbue und noch eines, kleiner, für das keiner einen Namen weiß.",
+          "Eschiva erkennt deine Stiefel. Sie sagt es dem Hauptmann ganz leise, und der sieht auf die Strichliste und entscheidet, dass eine Strichliste eine Strichliste ist. Du wirst im Jagdbuch als schäumendes Tier unbekannter Art geführt, die Ritter bekommen die Prämie und trinken darauf. Deinen Seelenkristall findet später ein Junge im Schnee und verkauft ihn auf dem Markt in den Fundamenten als hübschen Stein.",
+          "Die Wasserader wird nie gereinigt. Die Verderbnis fließt weiter nach Westen unter Ishgard hindurch und hinab in die Wurzeln des Finsterwalds, und die Padjal sitzen auf ihrer Lichtung und sagen, der Wald werde sich selbst heilen. Eschiva geht allein nach Hause. Unterwegs kommt sie vor Camp Drachenkopf an einem Haufen Asche vorbei, bleibt nicht stehen, und dann doch. Warum die junge Druidin so lange am Feuer gebetet hat, weiß im Lager niemand."
+        ],
+        "title": "Mit der Herde erlegt",
+        "reason": "Die Verderbnis erfasste dich, und die Ritter zählten dich zu den Tieren"
+      },
+      "fr": {
+        "background": [
+          "Jadis, la corruption est arrivée dans Sombrelinceul par les veines d'eau cachées sous la terre, et A-Towa-Cant, le premier des mages blancs, l'a remontée jusqu'à sa source pour la purifier. Eschiva a lu les écrits de son grand-père et croit que cela recommence. Les Padjals refusent de quitter la forêt pour aller voir. Alors elle l'a fait, pour la première fois de sa vie, et vous a emmené au Coerthas, où tout est gelé et où rien ne ressemble aux livres.",
+          "Au sud du camp de la Tête du dragon, une veine d'eau court sous la neige, et les bêtes au-dessus sont devenues folles. Une compagnie de chevaliers est partie les abattre, et vous avez rejoint la chasse. Des loups l'écume aux lèvres, un crocodile qui devrait dormir sous la glace, un goobbue qui bouillonne comme une marmite, et au milieu, un élémentaire de l'eau devenu croupi et aigre. Une fois tout cela réglé, dit Eschiva, il ne restera qu'à purifier la source."
+        ],
+        "defeat": [
+          "La corruption est dans l'eau, l'eau dans la neige, et la neige partout. Vous la tenez à distance un moment. Puis le goobbue vous prend dans ses bras ; il est chaud, il écume, et l'écume vous entre dans la bouche. Elle a un goût de pourriture et de quelque chose de plus sucré. Quand la bête vous lâche, votre mâchoire s'est mise à travailler toute seule, et l'écume sur vos lèvres est la même que la leur.",
+          "Vous ne vous rappelez pas la suite, et c'est une grâce. Les chevaliers, eux, s'en souviennent. Ils voient quelqu'un en blanc se dresser parmi les bêtes enragées, écumer, courir avec les loups et mordre les jambes des chevaux. Ils ont ordre d'abattre tout ce qui écume. Ils connaissent leur métier. Quand ils rentrent au camp au crépuscule, ils ramènent les carcasses sur un traîneau pour les brûler et les comptent : six loups, deux crocodiles, un goobbue, et une de plus, plus petite, que personne ne sait nommer.",
+          "Eschiva reconnaît vos bottes. Elle le dit tout bas au capitaine, qui regarde son décompte et décide qu'un décompte est un décompte. On vous inscrit au registre de chasse comme bête écumante d'espèce inconnue, les chevaliers touchent la prime et boivent à votre santé. Plus tard, un garçon trouve votre cristal d'âme dans la neige et le vend au marché de L'Assise comme une jolie pierre.",
+          "La veine d'eau n'est jamais purifiée. La corruption file vers l'ouest sous Ishgard et descend jusqu'aux racines de Sombrelinceul, et les Padjals, dans leur clairière, répètent que la forêt guérira d'elle-même. Eschiva rentre seule. En chemin, elle passe devant un tas de cendres aux abords du camp, ne s'arrête pas, puis s'arrête. Personne au camp ne sait pourquoi la jeune élémentaliste a prié si longtemps près du bûcher."
+        ],
+        "title": "Avec la meute",
+        "reason": "La corruption vous a pris, et les chevaliers vous ont compté parmi les bêtes"
+      },
+      "zh": {
+        "background": [
+          "很久以前，污秽顺着地底隐秘的水脉流进了黑衣森林，第一位白魔法师阿·拓瓦·坎特一路追溯到源头，将它净化。艾希娃读了祖父的记录，认为这样的事又发生了。巫师们不肯离开森林去查看，于是她生平第一次走出了森林，还带着你来到库尔札斯。这里什么都冻住了，没有一样东西和书里写的一样。",
+          "巨龙首营地以南，有一条水脉在雪下流过，上面的魔物都发了疯。一队骑兵出发去清剿，你也加入了狩猎。嘴角挂着白沫的狼，本该在冰下冬眠的巨鳄，像沸腾的锅一样冒泡的古菩猩猩，正中央还有一个变得迟滞发酸的水元精。艾希娃说，把它们解决掉，剩下的就只是净化泉眼了。"
+        ],
+        "defeat": [
+          "污秽在水里，水在雪里，而雪无处不在。你抵挡了一阵。后来古菩猩猩一把抱住了你，它的怀里很暖，冒着泡沫，泡沫灌进了你的嘴里，有一股腐烂的味道，还带着点甜。等那野兽松开手，你的下巴已经自己动了起来，嘴边的泡沫和它们的一模一样。",
+          "接下来的事你不记得了，这倒是一种仁慈。骑兵们记得。他们看见一个穿白衣的人在发狂的野兽中间站了起来，口吐白沫，跟着狼群奔跑，扑咬马腿。他们接到的命令是，凡是吐沫的一律清除。他们是好猎手。黄昏时回到巨龙首营地，他们把尸体堆在雪橇上准备焚烧，清点了一遍：狼六头，鳄鱼两头，古菩猩猩一头，还有一头，个子小一些，谁也叫不出名字。",
+          "艾希娃认出了你的靴子。她压低声音告诉了队长，队长看了看清点单，认定单子就是单子。你被记进了狩猎簿，名目是“不明种类的吐沫兽”，骑兵们领了赏钱，还为此干了一杯。你的灵魂水晶后来被一个男孩从雪里捡到，拿到伊修加德基础层的集市上，当漂亮石头卖了。",
+          "那条水脉再也没有被净化。污秽向西流过伊修加德的地下，渗进了黑衣森林的根系，而巫师们坐在林间空地上说，森林会自己痊愈的。艾希娃独自回去了。路上，她经过巨龙首营地外的一堆灰烬，没有停下，然后又停下了。营地里没有人知道，那位年轻的幻术师为什么在火堆旁祈祷了那么久。"
+        ],
+        "title": "与兽群一同清剿",
+        "reason": "你被污秽侵蚀，骑兵们把你和野兽一起点了数"
+      }
+    }
+  },
+  {
+    "battles": [130],
+    "note": "Rise of the Machinists (machinist quest) - Veri Selen at Twinpools, with Stephanivien, Joye and Rostnsthal",
+    "text": {
+      "en": {
+        "background": [
+          "This is the trial that decides everything. The Holy See has agreed to judge House Haillenarte's machinists by one test: kill the wyvern Veri Selen at Twinpools, before witnesses, and the manufactory will have its place in Ishgard. Stephanivien held a feast last night to steady everyone's nerves. Rostnsthal came, and Joye, and Celestaux. The count did not.",
+          "Lord Tedalgrinche has come instead, as an observer, and has brought his own chair. He wonders aloud who will scream the loudest. Then Veri Selen comes over the ridge with a cloud of lesser wyverns and dragonflies, and Celestaux's position is overrun at once, and Stephanivien sends you running to Tedalgrinche's side to keep the noble lord alive, so that he can tell the Vault what he saw."
+        ],
+        "defeat": [
+          "You keep the noble lord alive. That is the one thing that goes right. Veri Selen comes down on the two of you, and you push him aside, and the wyvern takes you instead, in its jaws, by the belt, and lifts you away over the pools. Below you, Stephanivien is shouting. Tedalgrinche, unharmed, is brushing snow off his sleeve. The last thing you hear from the ground is his voice: “I knew I could not depend on you machinists.”",
+          "The wyvern carries you a long way. It knows where it is going. It flies straight to Ishgard, over the walls, over the rooftops of Foundation, to the Skysteel Manufactory, where the celebration supper is laid out and waiting, and it circles twice, and drops you down the chimney. You do not go all the way. You stop halfway, head down, with your boots sticking out of the top.",
+          "Smoke pours out around you. Then the fire goes out. Nobody in Foundation can get you out without taking the roof off, and the roof belongs to House Haillenarte, which has no money, and so you stay. Children throw snowballs at your boots. Tedalgrinche's coachman points you out to visitors as the latest machinist invention: a weathervane that tells you the manufactory is closed.",
+          "And it is closed. Stephanivien comes home with Joye and Rostnsthal and a wagon of wounded, and finds his workshop cold and dark, and you in the chimney. The Vault rules the next week. Firearms are a novelty, not a profession. Rostnsthal goes back to sea. Joye goes back to service. Stephanivien, who wanted to change Ishgard, sits in his cold workshop every evening, and does not light the fire, because of what is in the chimney."
+        ],
+        "title": "Stuck in the Chimney",
+        "reason": "Veri Selen dropped you down the Skysteel Manufactory's chimney"
+      },
+      "ja": {
+        "background": [
+          "すべてが決まる審査だ。教皇庁はアインハルト家の機工士を、ひとつの試験で判断すると決めた。ツインプールズで、証人の前で、ワイバーンのヴェリシェレンを討つこと。果たせば、機工房は皇都に居場所を得る。昨夜ステファニヴィアンは、皆の気を落ち着かせるために宴を開いた。ロスティンスタルが来て、ジョイが来て、セレストが来た。伯爵は来なかった。",
+          "代わりに来たのはテダルグランシュ卿で、見届け人として自分の椅子まで持参している。誰がいちばん大きな悲鳴を上げるかな、と彼は口に出して言った。やがてヴェリシェレンが、小型のワイバーンとドラゴンフライの群れを引き連れて尾根を越えてくる。セレストの持ち場はたちまち押し込まれ、ステファニヴィアンはあなたをテダルグランシュの側へ走らせた。この貴人を生かしておけ。見たことを教皇庁に報告してもらうために。"
+        ],
+        "defeat": [
+          "貴人は生かしておけた。うまくいったのは、それだけだった。ヴェリシェレンがふたりの上に降ってきて、あなたは彼を突き飛ばし、代わりにワイバーンの顎に帯ごと咥えられて、泉の上空へ持ち上げられた。下ではステファニヴィアンが叫んでいる。テダルグランシュは傷ひとつなく、袖の雪を払っていた。地上から最後に聞こえたのは、彼の声だった。「機工士など、当てにならぬと思っていたよ」",
+          "ワイバーンは遠くまで飛んだ。行き先を知っていたのだ。まっすぐ皇都へ向かい、城壁を越え、下層の屋根を越え、祝いの夕食が並べられて待っているスカイスチール機工房の上を二度旋回して、あなたを煙突に落とした。下までは落ちなかった。途中で、逆さまに止まった。煙突の上から、靴だけが突き出ている。",
+          "周りから煙が噴き出し、やがて火が消えた。屋根を剥がさずにあなたを出せる者は下層におらず、屋根はアインハルト家の持ち物で、アインハルト家には金がない。だから、あなたはそこに留まった。子供たちが靴に雪玉を投げる。テダルグランシュの御者は客に、あれが機工士の最新発明だと指さして見せる。機工房が閉まっていることを教えてくれる風見だ、と。",
+          "そして実際、閉まっていた。ステファニヴィアンはジョイとロスティンスタルと負傷者の荷車を連れて帰り、冷えて暗い工房と、煙突の中のあなたを見つけた。翌週、教皇庁は裁定を下す。銃は物珍しい玩具であって、生業ではない。ロスティンスタルは海へ戻り、ジョイは奉公へ戻った。イシュガルドを変えたかったステファニヴィアンは、毎晩冷えた工房に座っている。暖炉に火は入れない。煙突の中にあるもののせいで。"
+        ],
+        "title": "煙突に詰まって",
+        "reason": "ヴェリシェレンに咥えられ、機工房の煙突に逆さに落とされた"
+      },
+      "de": {
+        "background": [
+          "Das ist die Prüfung, die alles entscheidet. Der Heilige Stuhl hat sich bereit erklärt, die Maschinisten des Hauses Haillenarte an einer einzigen Aufgabe zu messen: den Wyvern Veri Selen an den Zwillingsteichen zu erlegen, vor Zeugen, und dann bekommt die Werkstätte ihren Platz in Ishgard. Gestern Abend hat Stephanivien ein Fest gegeben, um die Nerven zu beruhigen. Rostnsthal kam, Joye und Celestaux. Der Graf kam nicht.",
+          "Gekommen ist stattdessen Tedalgrinche, als Beobachter, mit eigenem Stuhl. Er fragt sich laut, wer wohl am lautesten schreien wird. Dann kommt Veri Selen mit einer Wolke kleinerer Wyvern und Drachyceren über den Kamm, Celestaux' Stellung wird sofort überrannt, und Stephanivien schickt dich an Tedalgrinches Seite, um den edlen Herrn am Leben zu halten, damit er der Erzbasilika berichten kann, was er gesehen hat."
+        ],
+        "defeat": [
+          "Du hältst den edlen Herrn am Leben. Das ist das Einzige, was gelingt. Veri Selen stößt auf euch beide herab, du schubst ihn beiseite, und der Wyvern nimmt stattdessen dich, mit dem Maul, am Gürtel, und hebt dich über die Teiche davon. Unter dir schreit Stephanivien. Tedalgrinche, unversehrt, klopft sich den Schnee vom Ärmel. Das Letzte, was du vom Boden hörst, ist seine Stimme: „Ich wusste, auf euch Maschinisten ist kein Verlass.“",
+          "Der Wyvern trägt dich weit. Er weiß, wohin er will. Er fliegt geradewegs nach Ishgard, über die Mauern, über die Dächer der Fundamente, zur Himmelsstahl-Werkstätte, wo das Siegesessen gedeckt ist und wartet, kreist zweimal und lässt dich in den Schornstein fallen. Ganz hinunter kommst du nicht. Auf halbem Weg bleibst du stecken, kopfüber, und oben schauen die Stiefel heraus.",
+          "Rauch quillt um dich herum, dann geht das Feuer aus. Niemand in den Fundamenten kriegt dich heraus, ohne das Dach abzudecken, und das Dach gehört dem Haus Haillenarte, das kein Geld hat, also bleibst du. Kinder werfen Schneebälle nach deinen Stiefeln. Tedalgrinches Kutscher zeigt dich Besuchern als neueste Erfindung der Maschinisten: eine Wetterfahne, die anzeigt, dass die Werkstätte geschlossen ist.",
+          "Und geschlossen ist sie. Stephanivien kommt mit Joye, Rostnsthal und einem Wagen voller Verwundeter heim und findet seine Werkstätte kalt und dunkel und dich im Schornstein. Die Erzbasilika entscheidet in der Woche darauf: Feuerwaffen seien eine Neuheit, kein Beruf. Rostnsthal geht wieder zur See. Joye geht wieder in Stellung. Stephanivien, der Ishgard verändern wollte, sitzt jeden Abend in seiner kalten Werkstätte und zündet kein Feuer an, wegen dem, was im Schornstein steckt."
+        ],
+        "title": "Im Schornstein stecken geblieben",
+        "reason": "Veri Selen ließ dich in den Schornstein der Werkstätte fallen"
+      },
+      "fr": {
+        "background": [
+          "Voici l'épreuve qui décide de tout. Le Saint-Siège a accepté de juger les machinistes de la maison Haillenarte sur une seule tâche : abattre la wyverne Veri Selen aux Jumeaux, devant témoins, et la manufacture aura sa place à Ishgard. Hier soir, Stephanivien a donné une fête pour calmer les nerfs de chacun. Rostnsthal est venu, et Joye, et Celestaux. Le comte, non.",
+          "C'est le seigneur Tedalgrinche qui est venu à sa place, en observateur, avec sa propre chaise. Il se demande tout haut qui criera le plus fort. Puis Veri Selen franchit la crête avec une nuée de wyvernes et de draguêpes, le poste de Celestaux est aussitôt submergé, et Stephanivien vous envoie auprès de Tedalgrinche pour garder en vie le noble seigneur, afin qu'il puisse raconter à la Voûte ce qu'il a vu."
+        ],
+        "defeat": [
+          "Vous gardez en vie le noble seigneur. C'est la seule chose qui réussisse. Veri Selen fond sur vous deux, vous l'écartez d'une poussée, et la wyverne vous prend à sa place, dans sa gueule, par la ceinture, et vous emporte au-dessus des étangs. En bas, Stephanivien crie. Tedalgrinche, indemne, chasse la neige de sa manche. La dernière chose que vous entendez du sol est sa voix : « Je savais qu'on ne pouvait pas compter sur vous, machinistes. »",
+          "La wyverne vous emporte loin. Elle sait où elle va. Elle vole tout droit vers Ishgard, par-dessus les remparts, par-dessus les toits de L'Assise, jusqu'à la manufacture de Cielacier, où le souper de victoire attend sur la table ; elle tourne deux fois et vous lâche dans la cheminée. Vous ne descendez pas jusqu'en bas. Vous vous arrêtez à mi-chemin, la tête en bas, et vos bottes dépassent en haut.",
+          "La fumée sort tout autour, puis le feu s'éteint. Personne à L'Assise ne peut vous retirer de là sans démonter le toit, et le toit appartient à la maison Haillenarte, qui n'a pas le sou ; vous restez donc. Les enfants lancent des boules de neige sur vos bottes. Le cocher de Tedalgrinche vous montre aux visiteurs comme la dernière invention des machinistes : une girouette qui indique que la manufacture est fermée.",
+          "Et elle est fermée. Stephanivien rentre avec Joye, Rostnsthal et une charrette de blessés, et trouve son atelier froid et sombre, et vous dans la cheminée. La Voûte rend son avis la semaine suivante : les armes à feu sont une nouveauté, pas un métier. Rostnsthal retourne en mer. Joye retourne en service. Stephanivien, qui voulait changer Ishgard, s'assied chaque soir dans son atelier froid et n'allume pas le feu, à cause de ce qu'il y a dans la cheminée."
+        ],
+        "title": "Coincé dans la cheminée",
+        "reason": "Veri Selen vous a lâché dans la cheminée de la manufacture"
+      },
+      "zh": {
+        "background": [
+          "这是决定一切的考核。教皇厅同意只用一件事来评判艾因哈特家的机工士：在双子池，当着见证人的面，讨伐双足飞龙维里赛冷。做到了，机工房就能在皇都立足。昨晚斯特凡尼维安办了一场宴会，好让大家定定神。罗斯特恩斯塔尔来了，乔伊来了，塞莱斯特也来了。伯爵没有来。",
+          "来的是提达尔格兰什，身份是见证人，还自带了一把椅子。他大声琢磨着，不知道谁会叫得最响。接着维里赛冷带着一大群小飞龙和蜻蜓飞蜥越过山脊扑来，塞莱斯特的阵地顷刻失守，斯特凡尼维安派你赶到提达尔格兰什身边，务必保住这位贵人的命，好让他回去向教皇厅禀报亲眼所见。"
+        ],
+        "defeat": [
+          "贵人的命你保住了，这是唯一办成的一件事。维里赛冷朝你们俩扑下来，你一把推开了他，飞龙便咬住你的腰带，把你叼起来，飞过了池塘上空。底下斯特凡尼维安在喊，提达尔格兰什毫发无伤，正拍着袖子上的雪。你从地面上听到的最后一句话，是他的声音：“我就知道，你们机工士靠不住。”",
+          "飞龙叼着你飞了很远。它知道自己要去哪儿。它径直飞向伊修加德，越过城墙，越过基础层的屋顶，飞到天钢机工房上空，那里的庆功晚宴已经摆好了，正等着开席。它绕了两圈，把你扔进了烟囱。你没有一路掉到底，卡在了半中间，头朝下，两只靴子从烟囱口露了出来。",
+          "浓烟从你身边往外冒，接着炉火灭了。基础层没有人能不拆屋顶就把你弄出来，而屋顶归艾因哈特家所有，艾因哈特家没有钱，于是你就一直卡在那里。孩子们朝你的靴子扔雪球。提达尔格兰什的马车夫给客人指着你介绍：这是机工士的最新发明，一个风向标，专门告诉你机工房已经关门了。",
+          "机工房也确实关门了。斯特凡尼维安带着乔伊、罗斯特恩斯塔尔和一车伤员回来，看见工房冷冷清清、黑黑洞洞，烟囱里卡着你。下个星期，教皇厅作出了裁决：火枪只是新奇玩意儿，算不上一门行当。罗斯特恩斯塔尔回到了海上，乔伊回去当了女仆。一心想改变伊修加德的斯特凡尼维安，每天晚上都坐在冰冷的工房里，却从不生火，因为烟囱里卡着的东西。"
+        ],
+        "title": "卡在烟囱里",
+        "reason": "维里赛冷把你叼回皇都，倒着扔进了机工房的烟囱"
+      }
+    }
+  },
+  {
+    "battles": [113],
+    "note": "Quarantine (scholar quest) - guardian of Nym, with Alka Zolka",
+    "text": {
+      "en": {
+        "background": [
+          "The tonberries of the Wanderer's Palace are sick, and it is getting worse. Surito Carito, who was a scholar of Nym before he was a tonberry, cannot yet cure them, but he can buy time: with the grand keystone of his people he can seal the worst afflicted away in a gentle sleep. He and Alka Zolka, the Roegadyn marauder with a scholar's head on his shoulders, have worked out where it must lie, in the ruins east of Bronze Lake.",
+          "Alka Zolka could not wait, of course, and went ahead. You find him at the stone, beaming. The old Nymians often left guardians over their treasures, Surito warned, but Alka Zolka is sure the enchantments have worn thin. Then the ground shakes, and the moss on the hillside stands up, and a guardian of Nym ten fulms tall turns its stone head toward the two of you, with a soulstone glowing in its chest."
+        ],
+        "defeat": [
+          "Destroy its soulstone, shouts Alka Zolka, and it cannot move. You try. You crack it. The guardian stands still for a breath, and you strike again, and it starts moving again a breath before you expected. Its hand closes round you like a door shutting. Alka Zolka goes into the bushes with the next swing, and does not come out. The guardian looks at the empty hollow where the keystone lay, and at you.",
+          "It has one duty, and that is to keep the hollow filled. So it fills it. It folds you into the space where the grand keystone was, knees to chin, carefully, the way a mason sets a stone, and presses down until you fit, and then it sits back on its heels and waits for the moss to grow. It is very patient. It has been patient for a thousand years. Your gear lies scattered among the ferns, where a pair of goobbues come to pick through it.",
+          "Surito Carito comes looking after three days, slowly, with his lantern, for tonberries are slow. He stands at the edge of the ruin for a long time and looks at the guardian, and at the hollow, and at what is in it. He has nothing to bargain with. He goes back alone. The keystone is in Alka Zolka's pack, somewhere in the bushes, but the guardian does not let anyone near the bushes either.",
+          "Without the seal, the sickness spreads through the palace. The tonberries who were nursed and saved and freed sit in rows in the dark, staring, and the old rancor comes creeping back into their eyes. Treasure hunters stop going near the Wanderer's Palace. Up in the eastern ruins, the moss has reached your shoulders. Birds do not perch on you. The guardian would not allow it."
+        ],
+        "title": "Put Back in Its Place",
+        "reason": "The guardian of Nym folded you into the keystone's empty hollow"
+      },
+      "ja": {
+        "background": [
+          "ワンダラーパレスのトンベリたちは病んでいて、日ごとに悪くなっている。トンベリになる前はニームの学者だったスリト・カリトにも、まだ治す術はない。だが時間なら稼げる。一族に伝わる大要石を使えば、重い者を穏やかな眠りの中に封じておける。彼と、学者の頭を肩に載せたルガディンの斧術士アルカ・ゾルカは、それがブロンズレイク東の遺跡にあるはずだと突き止めた。",
+          "アルカ・ゾルカはもちろん待ちきれず、先に行ってしまった。石のそばで、満面の笑みの彼が見つかる。昔のニームの民は宝に守護者を置いたものだ、とスリトは警告していたが、アルカ・ゾルカは魔力などとうに薄れていると信じきっている。そのとき地面が揺れ、丘の苔が立ち上がった。十ヤルムもあるニーム・ガーディアンが、胸に魂石を光らせて、石の頭をふたりへ向ける。"
+        ],
+        "defeat": [
+          "魂石を壊せば動けなくなる、とアルカ・ゾルカが叫んだ。やってみた。ひびは入った。守護者はひと呼吸だけ止まり、あなたはもう一撃を加え、そして思ったよりひと呼吸早く、それはまた動き出した。扉が閉まるように、手があなたを包み込む。次のひと振りでアルカ・ゾルカは茂みの中へ飛ばされ、出てこなかった。守護者は、大要石があった空のくぼみを見て、それからあなたを見た。",
+          "守護者の務めはひとつ。くぼみを埋めておくことだ。だから、埋めた。大要石のあった場所へ、膝を顎につけさせて、石工が石を据えるように丁寧にあなたを折り込み、収まるまで押し込む。それから踵に腰を落とし、苔が生えるのを待ち始めた。とても辛抱強い。千年も辛抱してきたのだ。装備はシダの間に散らばり、グゥーブーが二頭、漁りに来た。",
+          "三日後、スリト・カリトが角灯を提げて、ゆっくりと捜しにきた。トンベリは足が遅いのだ。遺跡の縁に長いこと立ち、守護者を見つめ、くぼみを見つめ、その中にあるものを見つめた。取引に差し出せるものは何もない。彼はひとりで帰っていった。大要石はアルカ・ゾルカの背嚢の中、茂みのどこかにある。だが守護者は、茂みにも誰ひとり近づけない。",
+          "封印がないまま、病は宮殿じゅうに広がった。看病され、救われ、解き放たれたはずのトンベリたちが、闇の中に列をなして座り、じっと前を見つめている。その目に、昔の怨念がじわじわと戻り始めた。宝探したちは、もうワンダラーパレスに近づかない。東の遺跡では、苔があなたの肩まで届いている。鳥は止まらない。守護者が許さないのだ。"
+        ],
+        "title": "元の場所に戻されて",
+        "reason": "ニームの守護者に、大要石があったくぼみへ嵌め込まれた"
+      },
+      "de": {
+        "background": [
+          "Die Tomberrys im Palast des Wanderers sind krank, und es wird schlimmer. Surito Carito, der ein Gelehrter von Nym war, bevor er ein Tomberry wurde, kann sie noch nicht heilen, aber er kann Zeit gewinnen: Mit dem großen Schlüsselstein seines Volkes kann er die am schwersten Betroffenen in einen sanften Schlaf versiegeln. Er und Alka Zolka, der Roegadyn-Marodeur mit dem Kopf eines Gelehrten auf den Schultern, haben herausgefunden, wo er liegen muss: in den Ruinen östlich des Bronzesees.",
+          "Alka Zolka konnte natürlich nicht warten und ist vorausgegangen. Du findest ihn strahlend neben dem Stein. Die alten Nymer hätten ihre Schätze oft von Wächtern hüten lassen, hatte Surito gewarnt, aber Alka Zolka ist überzeugt, dass die Zauber längst verflogen sind. Dann bebt der Boden, das Moos am Hang steht auf, und ein Nym-Wächter, zehn Yalm hoch, wendet euch beiden seinen steinernen Kopf zu, einen glühenden Seelenstein in der Brust."
+        ],
+        "defeat": [
+          "Zerstör den Seelenstein, ruft Alka Zolka, dann kann er sich nicht bewegen. Du versuchst es. Du bekommst einen Riss hinein. Der Wächter steht einen Atemzug lang still, du schlägst noch einmal zu, und er setzt sich einen Atemzug früher wieder in Bewegung, als du erwartet hast. Seine Hand schließt sich um dich wie eine zufallende Tür. Alka Zolka fliegt beim nächsten Schwung ins Gebüsch und kommt nicht wieder heraus. Der Wächter sieht die leere Mulde an, in der der Schlüsselstein lag, und dann dich.",
+          "Er hat nur eine Pflicht, und die heißt, die Mulde gefüllt zu halten. Also füllt er sie. Er faltet dich in den Platz, wo der große Schlüsselstein war, die Knie am Kinn, sorgfältig, wie ein Maurer einen Stein setzt, drückt nach, bis du passt, und hockt sich dann auf die Fersen, um darauf zu warten, dass Moos wächst. Er ist sehr geduldig. Er ist seit tausend Jahren geduldig. Deine Ausrüstung liegt verstreut zwischen den Farnen, wo zwei Goobbues kommen, um darin zu wühlen.",
+          "Nach drei Tagen kommt Surito Carito nachsehen, langsam, mit seiner Laterne, denn Tomberrys sind langsam. Er steht lange am Rand der Ruine und betrachtet den Wächter, die Mulde und was darin steckt. Er hat nichts, womit er handeln könnte. Er geht allein zurück. Der Schlüsselstein steckt in Alka Zolkas Bündel, irgendwo im Gebüsch, aber auch an das Gebüsch lässt der Wächter niemanden heran.",
+          "Ohne das Siegel breitet sich die Krankheit im Palast aus. Die Tomberrys, die gepflegt, gerettet und befreit worden waren, sitzen in Reihen im Dunkeln und starren, und der alte Groll kriecht in ihre Augen zurück. Die Schatzsucher meiden den Palast des Wanderers. Oben in den östlichen Ruinen reicht dir das Moos bis an die Schultern. Vögel setzen sich nicht auf dich. Der Wächter würde es nicht erlauben."
+        ],
+        "title": "An seinen Platz zurückgelegt",
+        "reason": "Der Nym-Wächter faltete dich in die Mulde des Schlüsselsteins"
+      },
+      "fr": {
+        "background": [
+          "Les tomberrys du Palais du Vagabond sont malades, et cela empire. Surito Carito, qui était un érudit de Nym avant d'être un tomberry, ne sait pas encore les guérir, mais il peut gagner du temps : avec la grande pierre de scellement de son peuple, il peut plonger les plus atteints dans un sommeil paisible. Lui et Alka Zolka, le maraudeur roegadyn à la tête d'érudit, ont déduit où elle doit se trouver : dans les ruines à l'est du lac d'Airain.",
+          "Alka Zolka n'a pas pu attendre, évidemment, et il est parti devant. Vous le trouvez près de la pierre, radieux. Les anciens Nymiens laissaient souvent des gardiens auprès de leurs trésors, avait prévenu Surito, mais Alka Zolka est persuadé que les enchantements se sont dissipés. Puis le sol tremble, la mousse du coteau se dresse, et un gardien nymien haut de dix yalms tourne vers vous sa tête de pierre, une pierre d'âme rougeoyant dans la poitrine."
+        ],
+        "defeat": [
+          "Détruis sa pierre d'âme, crie Alka Zolka, et il ne pourra plus bouger. Vous essayez. Vous la fêlez. Le gardien s'immobilise le temps d'un souffle, vous frappez encore, et il se remet en marche un souffle plus tôt que prévu. Sa main se referme sur vous comme une porte qui claque. Alka Zolka part dans les buissons au coup suivant et n'en ressort pas. Le gardien regarde le creux vide où reposait la pierre, puis vous.",
+          "Il n'a qu'un devoir : que le creux reste rempli. Alors il le remplit. Il vous plie dans l'espace où se trouvait la grande pierre, les genoux au menton, avec soin, comme un maçon pose une pierre, appuie jusqu'à ce que cela tienne, puis s'assied sur ses talons pour attendre que la mousse pousse. Il est très patient. Il l'est depuis mille ans. Votre équipement gît éparpillé parmi les fougères, où deux goobbues viennent fouiller.",
+          "Au bout de trois jours, Surito Carito vient voir, lentement, avec sa lanterne, car les tomberrys sont lents. Il reste longtemps au bord des ruines à regarder le gardien, le creux, et ce qu'il contient. Il n'a rien à offrir en échange. Il repart seul. La pierre est dans le sac d'Alka Zolka, quelque part dans les buissons, mais le gardien ne laisse personne approcher des buissons non plus.",
+          "Sans le scellement, le mal se répand dans le palais. Les tomberrys qu'on avait soignés, sauvés et libérés sont assis en rangs dans le noir, le regard fixe, et la vieille rancœur revient se glisser dans leurs yeux. Les chasseurs de trésors évitent le Palais du Vagabond. Là-haut, dans les ruines de l'est, la mousse vous arrive aux épaules. Les oiseaux ne se posent pas sur vous. Le gardien ne le permettrait pas."
+        ],
+        "title": "Remis à sa place",
+        "reason": "Le gardien nymien vous a plié dans le creux vide de la grande pierre"
+      },
+      "zh": {
+        "background": [
+          "放浪神古神殿的冬贝利们病了，而且一天比一天重。斯里托·卡里托在变成冬贝利之前是尼姆的学者，他还治不好族人，却能争取时间：只要有族里传下来的那块大要石，就能把病得最重的那些封进安稳的长眠里。他和阿尔卡·佐尔卡，一位肩膀上顶着学者脑袋的鲁加族斧术师，推断出它应该就在石绿湖东边的遗迹里。",
+          "阿尔卡·佐尔卡当然等不及，自己先去了。你在石头旁边找到了他，他笑得合不拢嘴。斯里托提醒过，古代的尼姆人常在宝物旁留下守护者，可阿尔卡·佐尔卡坚信那些魔法早就失效了。就在这时地面一震，山坡上的苔藓站了起来，一尊十星寻高的尼姆守护者，胸口闪着魂石的光，把石头脑袋转向了你们俩。"
+        ],
+        "defeat": [
+          "毁掉它的魂石，阿尔卡·佐尔卡喊，它就动不了了！你试了，也打出了裂痕。守护者停住了一口气的工夫，你又补上一击，可它比你预料的早了一口气重新动了起来。它的手合拢在你身上，就像一扇门关上。下一记横扫把阿尔卡·佐尔卡打进了灌木丛，他再也没出来。守护者看了看原先放着大要石的那个空凹槽，又看了看你。",
+          "它只有一项职责，就是让凹槽保持填满。于是它填了。它把你折起来，膝盖贴着下巴，放进大要石原来的位置，动作仔细得像石匠砌石头，一直按到严丝合缝，然后蹲坐下来，等着苔藓长出来。它很有耐心，它已经耐心了一千年。你的装备散落在蕨丛里，有两只古菩猩猩跑来翻捡。",
+          "三天后，斯里托·卡里托提着灯笼慢慢地找来了，冬贝利走路向来很慢。他在遗迹边上站了很久，看着守护者，看着凹槽，看着凹槽里的东西。他没有任何可以拿来交换的筹码，只好独自回去了。大要石就在阿尔卡·佐尔卡的行囊里，在灌木丛里的某个地方，可守护者也不许任何人靠近那片灌木。",
+          "没有封印，病在神殿里蔓延开来。那些曾被照料、被拯救、被解放的冬贝利，在黑暗中一排排坐着，直勾勾地望着前方，从前的怨念又一点点爬回了他们的眼睛。寻宝人再也不靠近放浪神古神殿了。东边的遗迹里，苔藓已经长到了你的肩头。鸟儿不会落在你身上，守护者不许。"
+        ],
+        "title": "物归原处",
+        "reason": "尼姆守护者把你折起来，塞进了大要石留下的空凹槽"
+      }
+    }
+  },
+  {
+    "battles": [140],
+    "note": "Big Sollerets to Fill (paladin quest) - Death's Embrace in the western highlands, with Constaint",
+    "text": {
+      "en": {
+        "background": [
+          "Constaint has inherited a pair of sollerets from Solkzagyl, his dead mentor, and has had them taken in so that they almost fit. In Solkzagyl's journal there was a map, and in the snow near the Dusk Vigil you found his coronet and a trail of blood. The trail led to Death's Embrace, a band of assassins turned highwaymen who pick their victims among those nobody will avenge. One of their victims, years ago, was Constaint's mother.",
+          "The boy has charged on ahead, sword in hand and coronet on his brow, and you have followed him into the last of their camps. Oathkeeper, the blade he is searching for, is not here. Their controller is, with an executioner and an assassin at his side, and a voidsent that the controller seems very pleased with. Constaint asks you whether “chicanery” is the right word. Then he tells you he will take the mage, and that you can take the other thing."
+        ],
+        "defeat": [
+          "The other thing takes you. While you deal with it, the executioner deals with your legs and the assassin with your back, and the controller watches the whole thing with his arms folded, timing it. Constaint is the first to fall. He is trying to say something heroic about the least among us when they knock him down, and it comes out as a squeak. You fall a little later, and more quietly.",
+          "The Death's Embrace are a school as well as a gang. They have young ones to train, and the young ones need practice. So they hang you upright between two posts in the middle of the camp and sew little bells all over you, on your sleeves, your belt, your boots, your collar. The lesson is simple. Take one thing off the dummy without making a sound. Anyone who rings a bell gets no supper.",
+          "They are very good by the end of the week. Your purse goes first, then your gloves, then your rings, and one clever girl takes the buckles off your boots without touching the boots. Nobody rings a bell at all after the fourth day. When there is nothing left to steal they start putting things back, for practice, and then taking them again. Constaint they tie to the next post, so he can watch, and so he can learn.",
+          "They let him go in the end, because a boy who tells the story is worth more to them than a boy in the snow. He walks back to Falcon's Nest in his big sollerets and does not take them off for a year. The highwaymen of Coerthas grow very skilled that winter. Travelers on the road to Tailfeather say it is a strange thing: you never feel your purse go. You only hear, sometimes, far off in the dark, a very faint jingle of bells."
+        ],
+        "title": "The Dummy with Bells",
+        "reason": "Death's Embrace sewed bells on you and taught their young to pick you"
+      },
+      "ja": {
+        "background": [
+          "コンスタンは亡き師ソルクザギルの鉄靴を受け継ぎ、ほとんど合うところまで詰めてもらった。ソルクザギルの手帳には地図があり、暮衛塔に近い雪の中で、あなたたちは師の宝冠と血の跡を見つけた。跡をたどった先にいたのは毒尾。暗殺者崩れの追い剥ぎで、誰も仇を討たない者ばかりを狙って襲う。何年も前、その犠牲者のひとりがコンスタンの母だった。",
+          "少年は剣を手に、宝冠を額に載せて先へ駆けていき、あなたはその後を追って最後の野営地に踏み込んだ。少年が探している聖剣は、ここにはない。いるのは毒尾の支配者と、両脇の惨殺者と暗殺者、それに支配者がひどく得意げに従えている妖異だ。コンスタンは、「奸計」という言葉で合っていたかとあなたに訊く。それから、自分は術士をやる、あっちのはお任せします、と言った。"
+        ],
+        "defeat": [
+          "あっちのに、やられた。あなたが妖異の相手をしている間に、惨殺者があなたの脚を、暗殺者があなたの背中を片づけ、支配者は腕を組んで、時間を計るように眺めていた。最初に倒れたのはコンスタンだった。弱き者にも守り手を、と何か英雄的なことを言おうとしたところで殴り倒され、出てきたのは小さな悲鳴だった。あなたは少しあとで、もっと静かに倒れた。",
+          "毒尾は盗賊団であると同時に、学び舎でもある。鍛えるべき若い者がいて、若い者には稽古が要る。そこで野営地の真ん中に柱を二本立ててあなたを吊るし、体じゅうに小さな鈴を縫いつけた。袖に、帯に、靴に、襟に。課題は単純だ。音を立てずに、人形から一品を抜き取ること。鈴を鳴らした者は、夕飯抜き。",
+          "週の終わりには、皆ずいぶん上達していた。まず財布が消え、次に手袋、指輪。頭のいい娘がひとり、靴に触れずに靴の留め金だけを外していった。四日目を過ぎると、鈴を鳴らす者はひとりもいない。盗るものがなくなると、稽古のために品物を戻しては、また盗った。コンスタンは隣の柱に縛られた。見ていられるように。そして、学べるように。",
+          "最後に、少年は放された。話を広めてくれる少年のほうが、雪に埋まった少年より値打ちがあるからだ。彼は大きな鉄靴を履いてファルコンネストへ歩いて帰り、一年の間、それを脱がなかった。その冬、クルザスの追い剥ぎたちはずいぶん腕を上げた。テイルフェザーへの街道を行く旅人たちは、不思議なことだと言う。財布がなくなるのに、ちっとも気づかない。ただ時々、闇の遠くで、かすかに鈴の音が聞こえるのだ、と。"
+        ],
+        "title": "鈴つきの稽古人形",
+        "reason": "毒尾に鈴を縫いつけられ、見習いの掏摸の稽古台にされた"
+      },
+      "de": {
+        "background": [
+          "Constaint hat von Solkzagyl, seinem toten Lehrmeister, ein Paar Panzerschuhe geerbt und sie so weit enger machen lassen, dass sie beinahe passen. In Solkzagyls Tagebuch war eine Karte, und im Schnee bei der Abendrot-Wacht habt ihr sein Diadem und eine Blutspur gefunden. Die Spur führte zu den Skorpionstacheln, Meuchlern, die zu Wegelagerern geworden sind und ihre Opfer unter denen wählen, die niemand rächen wird. Eines ihrer Opfer war vor Jahren Constaints Mutter.",
+          "Der Junge ist vorausgestürmt, das Schwert in der Hand, das Diadem auf der Stirn, und du bist ihm ins letzte ihrer Lager gefolgt. Die Eidklinge, die er sucht, ist nicht hier. Ihr Aufpasser schon, mit einem Henker und einer Assassine zur Seite und einem Nichtsgesandten, auf den der Aufpasser sehr stolz zu sein scheint. Constaint fragt dich, ob „Ränkespiel“ das richtige Wort war. Dann sagt er, er nehme sich den Magier vor, und du könnest das andere Ding übernehmen."
+        ],
+        "defeat": [
+          "Das andere Ding übernimmt dich. Während du dich mit ihm befasst, befasst sich der Henker mit deinen Beinen und die Assassine mit deinem Rücken, und der Aufpasser sieht mit verschränkten Armen zu, als würde er die Zeit stoppen. Constaint fällt als Erster. Er will gerade etwas Heldenhaftes über die Geringsten unter uns sagen, als sie ihn niederschlagen, und heraus kommt ein Quieken. Du fällst etwas später und leiser.",
+          "Die Skorpionstacheln sind nicht nur eine Bande, sondern auch eine Schule. Sie haben Nachwuchs auszubilden, und der Nachwuchs braucht Übung. Also hängen sie dich aufrecht zwischen zwei Pfosten mitten ins Lager und nähen dir überall kleine Glöckchen an, an die Ärmel, an den Gürtel, an die Stiefel, an den Kragen. Die Lektion ist einfach: Nimm der Puppe etwas ab, ohne dass es klingelt. Wer klingelt, bekommt kein Abendessen.",
+          "Am Ende der Woche sind sie sehr gut. Zuerst verschwindet dein Beutel, dann die Handschuhe, dann die Ringe, und ein kluges Mädchen löst die Schnallen von deinen Stiefeln, ohne die Stiefel zu berühren. Nach dem vierten Tag klingelt keiner mehr. Als nichts mehr zu stehlen ist, hängen sie die Sachen zur Übung wieder an und nehmen sie erneut. Constaint binden sie an den nächsten Pfosten, damit er zusehen kann und damit er lernt.",
+          "Am Ende lassen sie ihn laufen, denn ein Junge, der die Geschichte erzählt, ist ihnen mehr wert als ein Junge im Schnee. Er geht in seinen großen Panzerschuhen zurück nach Falkenhorst und zieht sie ein Jahr lang nicht aus. Die Wegelagerer von Coerthas werden in diesem Winter sehr geschickt. Reisende auf der Straße nach Fiederhag sagen, es sei seltsam: Man spüre gar nicht, wie der Beutel verschwindet. Man höre nur manchmal, weit weg im Dunkeln, ganz leise Glöckchen klingeln."
+        ],
+        "title": "Die Puppe mit den Glöckchen",
+        "reason": "Die Skorpionstacheln nähten dir Glöckchen an und übten an dir"
+      },
+      "fr": {
+        "background": [
+          "Constaint a hérité d'une paire de solerets de Solkzagyl, son défunt mentor, et les a fait reprendre jusqu'à ce qu'ils lui aillent presque. Dans le journal de Solkzagyl, il y avait une carte, et dans la neige près du Vigile du Crépuscule, vous avez trouvé sa couronnette et une piste de sang. La piste menait aux Dards invisibles, des assassins devenus brigands, qui choisissent leurs victimes parmi ceux que nul ne vengera. L'une d'elles, il y a des années, était la mère de Constaint.",
+          "Le garçon a chargé devant, l'épée au poing, la couronnette au front, et vous l'avez suivi jusqu'au dernier de leurs camps. L'Épée sacrée qu'il cherche n'est pas là. Leur dominateur, si, flanqué d'un exécuteur et d'une assassin, et d'une créature du néant dont il paraît très fier. Constaint vous demande si « fourberie » était le bon mot. Puis il annonce qu'il s'occupe du mage, et que vous pouvez prendre l'autre chose."
+        ],
+        "defeat": [
+          "C'est l'autre chose qui vous prend. Pendant que vous vous occupez d'elle, l'exécuteur s'occupe de vos jambes et l'assassin de votre dos, et le dominateur regarde le tout les bras croisés, comme s'il chronométrait. Constaint tombe le premier. Il s'apprêtait à dire quelque chose d'héroïque sur les plus humbles d'entre nous quand on l'assomme, et cela sort en couinement. Vous tombez un peu plus tard, plus discrètement.",
+          "Les Dards invisibles sont une école autant qu'une bande. Ils ont des jeunes à former, et les jeunes ont besoin de pratique. On vous suspend donc debout entre deux poteaux, au milieu du camp, et l'on vous coud de petits grelots partout, aux manches, à la ceinture, aux bottes, au col. La leçon est simple : prendre un objet sur le mannequin sans faire de bruit. Qui fait tinter un grelot n'aura pas de souper.",
+          "En fin de semaine, ils sont très bons. Votre bourse disparaît d'abord, puis vos gants, puis vos bagues, et une fille habile retire les boucles de vos bottes sans toucher aux bottes. Passé le quatrième jour, plus aucun grelot ne tinte. Quand il n'y a plus rien à voler, ils remettent les choses en place pour s'entraîner, et les reprennent. Constaint est attaché au poteau voisin, pour qu'il regarde, et qu'il apprenne.",
+          "Ils finissent par le relâcher, car un garçon qui raconte l'histoire leur vaut davantage qu'un garçon dans la neige. Il rentre à pied au Nid du faucon dans ses grands solerets et ne les retire pas d'un an. Cet hiver-là, les brigands du Coerthas deviennent très habiles. Les voyageurs de la route de La Penne disent que c'est étrange : on ne sent jamais partir sa bourse. On entend seulement, parfois, très loin dans le noir, un tout petit tintement de grelots."
+        ],
+        "title": "Le mannequin à grelots",
+        "reason": "Les Dards invisibles vous ont cousu des grelots pour former leurs jeunes"
+      },
+      "zh": {
+        "background": [
+          "康斯坦从已故的师父索尔克扎吉尔那里继承了一双铁靴，请人改小了些，差不多算合脚了。索尔克扎吉尔的日记里有一张地图，你们在暮卫塔附近的雪地里找到了他的头冠，还有一道血迹。血迹引向了毒尾，一伙沦为劫匪的刺客，专挑那些没人会替他们报仇的人下手。多年前，康斯坦的母亲就是他们的受害者之一。",
+          "少年提着剑、戴着头冠冲在前面，你跟着他闯进了毒尾的最后一座营地。他在找的那把圣剑不在这里。在这里的是毒尾支配者，身边跟着一名惨杀者和一名暗杀者，还有一只妖异，支配者对它显然十分得意。康斯坦问你，“诡计”这个词用得对不对。然后他说，那个法师交给他，那边那个东西交给你。"
+        ],
+        "defeat": [
+          "那边那个东西把你给收拾了。你对付它的时候，惨杀者对付你的腿，暗杀者对付你的背，支配者则抱着胳膊在一旁看，像在计时。康斯坦先倒下了。他正要说一句关于“弱者也该有人守护”的豪言壮语，就被打翻在地，说出口的只是一声尖叫。你倒得晚一些，也安静一些。",
+          "毒尾既是一伙强盗，也是一所学堂。他们有新人要带，新人需要练手。于是他们在营地中央立了两根柱子，把你直挺挺地吊在中间，浑身缝满了小铃铛，袖口、腰带、靴子、衣领，到处都是。功课很简单：从假人身上偷走一样东西，不许发出声音。谁弄响了铃铛，谁就没晚饭吃。",
+          "到了周末，他们都练得很好了。先是你的钱袋没了，接着是手套，然后是戒指，有个机灵的姑娘连靴子都没碰，就把靴扣卸了下来。第四天以后，再没有一个人弄响过铃铛。等到没东西可偷了，他们就把东西挂回去练习，再偷一遍。康斯坦被绑在旁边那根柱子上，好让他看着，也好让他学着。",
+          "最后他们放走了他，因为一个能把这事讲出去的少年，比一个埋在雪里的少年更有用。他穿着那双大铁靴走回了隼巢，整整一年都没有脱下来。那年冬天，库尔札斯的劫匪们手艺大有长进。走尾羽集落那条路的旅人都说，真是怪事，钱袋丢了，一点都察觉不到。只是有时候，在黑暗的远处，能听见一阵极轻极轻的铃铛声。"
+        ],
+        "title": "挂满铃铛的假人",
+        "reason": "毒尾在你身上缝满铃铛，让新手们拿你练习扒窃"
+      }
+    }
+  },
+  {
+    "battles": [123],
+    "note": "Against the Shadow (monk quest) - D'zentsa and O'tchakha at Dalamud's Talons, with Widargelt",
+    "text": {
+      "en": {
+        "background": [
+          "D'zentsa and O'tchakha were Widargelt's pupils once. Then they turned out to belong to the sect of shadow, the half of the old Fist of Rhalgr that was cast out long ago, and they began coming for him and for you. Now they have written a letter, quite a polite one, and asked you both to meet them at Dalamud's Talons in northern Thanalan. Widargelt has questions. He still believes they are good at heart.",
+          "They are waiting among the great red claws of fallen Dalamud, two Miqo'te women in a fighting stance. They apologize for deceiving you. They explain, briefly, that a monk of light can only open certain chakra by fighting a monk of shadow, and the other way about, and that their true master forbids any other kind of exchange. Not words. Only blows. Widargelt asks why. The answer is a fist, and it is coming at your face."
+        ],
+        "defeat": [
+          "They are faster than you, and there are two of them, and they have trained for this exact fight their whole lives. D'zentsa keeps you busy from the front while O'tchakha takes your legs away from behind, and when you finally land a good blow on one of them, the other uses your own technique against you, and does it better. Widargelt goes down first. You go down second. Neither of them is even breathing hard.",
+          "They are not cruel. They are disappointed. They sit you up in the lotus position on a flat rock, fold your hands in your lap, and arrange your head so that it does not loll, and they tell you that if you cannot fight, you might at least meditate. Then they bow and leave. Widargelt they set facing you, the same way. Neither of you can move enough to get up. Neither of you can stop the other from seeing.",
+          "Pilgrims find you there on the next day, on the road to the Talons, and take you for a holy pair. They leave water and dates, and copper coins in your upturned palms, and ask for blessings. Bandits find you the day after, and take the coins, and your boots, and your belts, and leave you as you were, since a holy fool may bring luck. More pilgrims come. By the end of the week there is a little shrine, and a woman selling candles.",
+          "D'zentsa and O'tchakha pass by once on the road, a month later, and stop to look. O'tchakha puts a coin in Widargelt's hand. D'zentsa says something to her that you cannot hear, and they both laugh, kindly. The Fist of Rhalgr is never rebuilt. Widargelt goes back to Revenant's Toll and does not teach again. And on the road to Dalamud's Talons, the shrine is still there, though nobody remembers who the two figures were."
+        ],
+        "title": "Holy Fools of the Talons",
+        "reason": "The sisters of shadow sat you down to meditate, and pilgrims left alms"
+      },
+      "ja": {
+        "background": [
+          "デ・ゼンツァとオ・チャクハは、かつてウィダルゲルトの弟子だった。それが、遠い昔に追放された星導教のもう半分、陰の流派の者だと分かり、ふたりは彼とあなたを襲うようになった。いま、ふたりから手紙が届いた。なかなか丁寧な手紙で、北ザナラーンのダラガブの爪まで来てほしいという。ウィダルゲルトには訊きたいことがある。彼はまだ、ふたりが根は善い子だと信じている。",
+          "墜ちたダラガブの赤い爪の間で、ミコッテの女ふたりが構えて待っていた。騙して悪かった、と謝る。陽の者は陰の者と戦わねば開けないチャクラがあり、逆もまた然り、そして自分たちの真の師は、それ以外のやり取りを禁じているのだと手短に説明した。言葉は要らない。拳だけ。なぜだ、とウィダルゲルトが問う。答えは拳で、それはあなたの顔に向かって飛んできた。"
+        ],
+        "defeat": [
+          "向こうのほうが速く、しかもふたりで、生涯をかけてまさにこの戦いのために鍛えてきた。デ・ゼンツァが前からあなたを引きつけ、オ・チャクハが後ろから足を刈る。ようやくひとりにいい一撃を入れると、もうひとりがあなたの技をそのまま返してくる。しかも、あなたより上手に。最初にウィダルゲルトが倒れ、次にあなたが倒れた。ふたりとも、息ひとつ乱していない。",
+          "ふたりは残酷ではなかった。がっかりしていた。平らな岩の上であなたに蓮華座を組ませ、両手を膝の上で組ませ、首がぐらつかないように頭の位置を整えて、戦えないのなら、せめて瞑想でもしていなさいと言った。それから一礼して去った。ウィダルゲルトは同じ格好で、あなたと向かい合わせに座らされている。どちらも立ち上がるほどには動けない。どちらも、相手に見られるのを止められない。",
+          "翌日、ダラガブの爪へ向かう巡礼たちがあなたたちを見つけ、聖なる二人組だと思い込んだ。水と棗を置き、上を向いた手のひらに銅貨を載せ、祝福を乞う。その翌日には盗賊が来て、銅貨と、靴と、帯を持っていき、あなたたちはそのままにしておいた。聖なる愚者は運を呼ぶかもしれないから。巡礼はさらに増え、週の終わりには小さな祠が建ち、蝋燭売りの女まで現れた。",
+          "ひと月後、デ・ゼンツァとオ・チャクハが一度だけ街道を通りかかり、足を止めて眺めた。オ・チャクハがウィダルゲルトの手に硬貨を一枚置く。デ・ゼンツァが何か囁いたが、聞こえなかった。ふたりは優しく笑った。星導教が再興されることはなかった。ウィダルゲルトはレヴナンツトールに戻り、二度と弟子を取らなかった。ダラガブの爪へ続く道には、今も祠が残っている。あのふたつの像が誰だったのか、もう誰も覚えていない。"
+        ],
+        "title": "ダラガブの爪の聖なる愚者",
+        "reason": "陰の流派に座禅を組まされ、巡礼に聖者と間違われて施しを受けた"
+      },
+      "de": {
+        "background": [
+          "D'zentsa und O'tchakha waren einst Widargelts Schülerinnen. Dann stellte sich heraus, dass sie zur Sekte des Schattens gehören, der Hälfte von Rhalgrs Faust, die vor langer Zeit verstoßen wurde, und sie fingen an, ihm und dir nachzustellen. Nun haben sie einen Brief geschrieben, einen recht höflichen, und euch beide an Dalamuds Klauen im Nördlichen Thanalan gebeten. Widargelt hat Fragen. Er glaubt noch immer, dass sie im Herzen gut sind.",
+          "Zwischen den großen roten Klauen des gestürzten Dalamud warten zwei Miqo'te in Kampfhaltung. Sie entschuldigen sich dafür, euch getäuscht zu haben. Sie erklären kurz, dass ein Mönch des Lichts manche Chakren nur im Kampf gegen einen Mönch des Schattens öffnen kann und umgekehrt, und dass ihr wahrer Meister jeden anderen Austausch verbietet. Keine Worte. Nur Schläge. Widargelt fragt, warum. Die Antwort ist eine Faust, und sie ist auf dein Gesicht gerichtet."
+        ],
+        "defeat": [
+          "Sie sind schneller als du, sie sind zu zweit, und sie haben ihr ganzes Leben für genau diesen Kampf geübt. D'zentsa beschäftigt dich von vorn, während O'tchakha dir von hinten die Beine wegzieht, und als du endlich einer von ihnen einen guten Treffer versetzt, wendet die andere deine eigene Technik gegen dich an, und zwar besser. Widargelt fällt als Erster. Du fällst als Zweites. Keine der beiden ist auch nur außer Atem.",
+          "Grausam sind sie nicht. Sie sind enttäuscht. Sie setzen dich im Lotossitz auf einen flachen Felsen, legen dir die Hände in den Schoß und richten dir den Kopf so, dass er nicht wegkippt, und sagen dir, wenn du schon nicht kämpfen könnest, dann solle es wenigstens zum Meditieren reichen. Dann verneigen sie sich und gehen. Widargelt setzen sie dir gegenüber, genauso. Keiner von euch kann sich genug bewegen, um aufzustehen. Keiner kann verhindern, dass der andere zusieht.",
+          "Am nächsten Tag finden euch Pilger auf dem Weg zu den Klauen und halten euch für ein heiliges Paar. Sie lassen Wasser und Datteln da, legen Kupfermünzen in eure nach oben gekehrten Hände und bitten um Segen. Am Tag danach kommen Banditen, nehmen die Münzen, eure Stiefel und eure Gürtel und lassen euch sonst, wie ihr seid, denn heilige Narren bringen vielleicht Glück. Es kommen mehr Pilger. Am Ende der Woche steht da ein kleiner Schrein und eine Frau, die Kerzen verkauft.",
+          "Einen Monat später kommen D'zentsa und O'tchakha einmal vorbei und bleiben stehen. O'tchakha legt Widargelt eine Münze in die Hand. D'zentsa sagt etwas zu ihr, das du nicht hörst, und beide lachen, freundlich. Rhalgrs Faust wird nie wieder aufgebaut. Widargelt kehrt nach Geisterzoll zurück und unterrichtet nie wieder. Und am Weg zu Dalamuds Klauen steht der Schrein noch immer, auch wenn sich keiner mehr erinnert, wer die beiden Gestalten waren."
+        ],
+        "title": "Die heiligen Narren der Klauen",
+        "reason": "Die Schattenschwestern setzten euch zum Meditieren, Pilger gaben Almosen"
+      },
+      "fr": {
+        "background": [
+          "D'zentsa et O'tchakha furent jadis les élèves de Widargelt. Puis on a découvert qu'elles appartenaient à l'école de l'obscurité, la moitié du Poing de Rhalgr chassée il y a bien longtemps, et elles se sont mises à vous traquer, lui et vous. Elles viennent d'écrire une lettre, fort polie, pour vous donner rendez-vous aux Griffes de Dalamud, dans le Thanalan septentrional. Widargelt a des questions. Il les croit toujours bonnes au fond du cœur.",
+          "Entre les grandes griffes rouges de Dalamud déchu, deux Miqo'tes vous attendent en garde. Elles s'excusent de vous avoir trompés. Elles expliquent brièvement qu'un moine de la splendeur ne peut ouvrir certains chakras qu'en affrontant un moine de l'obscurité, et inversement, et que leur véritable maître interdit tout autre échange. Pas de mots. Rien que des coups. Widargelt demande pourquoi. La réponse est un poing, et il vise votre visage."
+        ],
+        "defeat": [
+          "Elles sont plus rapides que vous, elles sont deux, et elles se sont entraînées toute leur vie pour ce combat précis. D'zentsa vous occupe de face pendant qu'O'tchakha vous fauche par-derrière, et quand vous portez enfin un bon coup à l'une, l'autre retourne votre propre technique contre vous, et mieux que vous. Widargelt tombe le premier. Vous tombez ensuite. Aucune des deux n'est même essoufflée.",
+          "Elles ne sont pas cruelles. Elles sont déçues. Elles vous installent en lotus sur un rocher plat, vous posent les mains sur les genoux, vous calent la tête pour qu'elle ne bascule pas, et vous disent que faute de savoir vous battre, vous pourriez au moins méditer. Puis elles saluent et s'en vont. Widargelt est installé face à vous, de la même façon. Aucun de vous deux ne peut bouger assez pour se lever. Aucun ne peut empêcher l'autre de voir.",
+          "Le lendemain, des pèlerins en route vers les Griffes vous trouvent et vous prennent pour un couple de saints. Ils laissent de l'eau et des dattes, déposent des pièces de cuivre dans vos paumes ouvertes et demandent votre bénédiction. Le surlendemain, des bandits passent, prennent les pièces, vos bottes et vos ceintures, et vous laissent tels quels, car un saint simple d'esprit peut porter chance. D'autres pèlerins viennent. À la fin de la semaine, il y a un petit autel, et une femme qui vend des cierges.",
+          "Un mois plus tard, D'zentsa et O'tchakha passent une fois sur la route et s'arrêtent pour regarder. O'tchakha glisse une pièce dans la main de Widargelt. D'zentsa lui dit quelque chose que vous n'entendez pas, et elles rient toutes deux, gentiment. Le Poing de Rhalgr ne sera jamais rebâti. Widargelt retourne au Glas des revenants et n'enseigne plus jamais. Et sur la route des Griffes de Dalamud, l'autel est toujours là, même si plus personne ne se rappelle qui étaient ces deux silhouettes."
+        ],
+        "title": "Les saints des Griffes",
+        "reason": "Les sœurs de l'ombre vous ont assis en lotus, et les pèlerins prient"
+      },
+      "zh": {
+        "background": [
+          "德·杰恩茶和奥·夏可哈曾是维达盖尔特的弟子。后来才发现，她们属于暗之流派，也就是很久以前被逐出武僧一门的那一半，从此她们便开始找他和你的麻烦。如今她们寄来了一封信，措辞相当客气，请你们俩到北萨纳兰的卫月爪痕一见。维达盖尔特有话要问。他至今仍相信，她们本性是好的。",
+          "在坠落的卫月那巨大的红色爪痕之间，两个猫魅族女子摆好了架势等着。她们为欺骗了你们道歉，又简单解释说：光之流派的武僧，有些脉轮必须与暗之流派交手才能打开，反过来也一样，而她们真正的师父禁止一切别的交流。不要言语，只要拳头。维达盖尔特问为什么。回答是一只拳头，正冲着你的脸来。"
+        ],
+        "defeat": [
+          "她们比你快，又是两个人，而且一辈子练的就是这一仗。德·杰恩茶在正面缠住你，奥·夏可哈从背后扫你的腿。等你终于在其中一个身上打实了一拳，另一个就把你自己的招式原样还给你，还使得比你漂亮。维达盖尔特先倒下，你第二个倒下。她们俩连气都没喘。",
+          "她们并不残忍，只是失望。她们让你在一块平坦的岩石上盘腿坐好，双手叠放在膝头，又把你的脑袋扶正，免得歪倒，然后说，既然你打不过，至少打坐总会吧。说完行了个礼，走了。维达盖尔特被摆成同样的姿势，面对面坐在你对面。你们谁也动弹不得，站不起来；谁也没法不让对方看见自己的样子。",
+          "第二天，前往卫月爪痕的朝圣者发现了你们，把你们当成了一对圣人。他们留下清水和椰枣，在你们朝上摊开的掌心里放上铜币，求你们赐福。第三天来了一伙强盗，拿走了铜币、靴子和腰带，其余的照旧留着，因为圣愚兴许能带来好运。朝圣者越来越多，不到一周，那里就盖起了一座小神龛，还有个女人在旁边卖蜡烛。",
+          "一个月后，德·杰恩茶和奥·夏可哈从路上经过，停下来看了看。奥·夏可哈往维达盖尔特手里放了一枚硬币。德·杰恩茶对她说了句什么，你没听清，两人都和善地笑了。武僧一门再也没有重建起来。维达盖尔特回到丧灵钟，再也没有收过徒弟。而在通往卫月爪痕的路边，那座神龛至今还在，只是已经没有人记得，那两尊像原本是谁。"
+        ],
+        "title": "卫月爪痕的圣愚",
+        "reason": "暗之流派让你们盘腿打坐，朝圣者把你们当圣人供了起来"
+      }
+    }
+  },
+  {
+    "battles": [116],
+    "note": "Sworn Upon a Lance (dragoon quest) - Graoully in the western highlands, with Heustienne",
+    "text": {
+      "en": {
+        "background": [
+          "Graoully's horde is advancing on Ishgard, and most of the dragoons are away on another mission. Heustienne, who is not yet fully trained, has taken command of what lances are left. Before she rode out, her father Montorgains gave her the family's treasure, the lance Peregrine, though she is not his child by blood, and then took you aside and begged you to bring her home. She burns to repay a debt nobody thinks she owes.",
+          "The first wave cost the dragoons dearly at the Pike. Brucemont is wounded. The second wave you broke together with Heustienne, and still there was no sign of Graoully, and she began to wonder aloud whether the reports had been wrong. Now a shadow falls across the snow. The great wyrm has come at last, with a zombie dragon stinking at his side, and Heustienne is already gripping Peregrine and looking up."
+        ],
+        "defeat": [
+          "She leaps before you can stop her. Peregrine goes deep into Graoully's hide, and the wyrm roars, and for a moment it looks as if it will be enough. Then the zombie dragon comes at you from behind, and by the time you have got free of it you are on your back in the snow, and Graoully has his claw on your chest, and Heustienne is clinging to the lance with both hands and shouting your name from his shoulder.",
+          "He does not kill you. He has a better idea. He takes your belt in his teeth and hooks it over the haft of Peregrine where it stands out of his hide, and then he spreads his wings. You hang from the lance beside Heustienne, swinging, the two of you, like charms on a bracelet. He flies straight to Ishgard with you both, and circles the Congregation of Our Knights Most Heavenly three times, low, so that everyone can see.",
+          "Montorgains sees. He is standing on the steps, waiting for his daughter, as Brucemont said he would be. He sees her, and he sees the lance he gave her, and he sees you hanging from it, the one who promised. The crowd sees too. Children point. Graoully flies on toward Dravania without hurry, and your boots fall off somewhere over the Pillars, one and then the other, and land in the street.",
+          "Ser Alberic swears to find her. He never does. Montorgains keeps your boots, because they are what came back, and puts them by the hearth where her chair used to be. In Dravania they say that Graoully hangs his trophies from the lance still, and that one of them is a young woman who will not stop fighting. The other one, they say, stopped long ago."
+        ],
+        "title": "Charms on Graoully's Lance",
+        "reason": "Graoully hung you from Heustienne's lance and flew you over Ishgard"
+      },
+      "ja": {
+        "background": [
+          "血竜グラウリーの軍勢が皇都へ迫っている。竜騎士の大半は別の任務で出払っていて、まだ修練の途中のウスティエヌが、残った槍を率いることになった。出陣の前、養父モントルガンは、血の繋がらない娘に家宝の槍ペレグリンを託し、それからあなたを脇へ呼んで、どうか娘を連れて帰ってくれと頼んだ。誰も背負わせていない恩を、彼女は返そうと焦っているのだ。",
+          "ハルドラス像の前での第一波で、竜騎士団は大きな痛手を負った。ブルスモンも傷を受けた。第二波はウスティエヌとふたりで打ち破ったが、グラウリーの姿はまだなく、報せが誤りだったのではと彼女が口にし始めた。そのとき、雪の上に影が落ちる。巨竜がついに現れたのだ。腐臭を放つドラゴンゾンビを傍らに従えて。ウスティエヌはもうペレグリンを握りしめ、空を見上げていた。"
+        ],
+        "defeat": [
+          "止める間もなく、彼女は跳んだ。ペレグリンはグラウリーの皮を深々と貫き、竜が吼え、一瞬、それで足りるかに見えた。そこへ背後からドラゴンゾンビが襲いかかり、ようやく振りほどいたとき、あなたは雪の上に仰向けで、胸にはグラウリーの爪が載っていた。ウスティエヌは竜の肩の上で両手で槍にしがみつき、あなたの名を叫んでいる。",
+          "竜はあなたを殺さなかった。もっといい考えがあったのだ。あなたの帯を牙でくわえ、皮から突き出たペレグリンの柄に引っ掛けると、翼を広げた。あなたはウスティエヌと並んで槍からぶら下がり、ふたりして揺れた。腕輪に下がる飾りのように。竜はそのまま皇都へまっすぐ飛び、神殿騎士団本部の上を低く三度旋回した。誰の目にもよく見えるように。",
+          "モントルガンは見ていた。ブルスモンの言った通り、石段の上で娘の帰りを待っていたのだ。娘を見た。自分が託した槍を見た。そしてそこから吊るされたあなたを見た。約束した者を。群衆も見ていた。子供たちが指をさす。グラウリーは急ぐでもなくドラヴァニアへ飛び去り、上層の空のどこかで、あなたの靴が片方、またもう片方と落ちて、通りに転がった。",
+          "アルベリクは必ず見つけ出すと誓った。見つけることはなかった。モントルガンはあなたの靴を手元に置いた。戻ってきたのは、それだけだったからだ。かつて娘の椅子があった暖炉のそばに並べてある。ドラヴァニアでは、グラウリーは今もあの槍に戦利品を下げているという。ひとつは、戦うのをやめない若い女。もうひとつは、とうの昔にやめてしまった、と。"
+        ],
+        "title": "血竜の槍飾り",
+        "reason": "グラウリーにウスティエヌの槍へ吊るされ、皇都の上を飛ばれた"
+      },
+      "de": {
+        "background": [
+          "Graoullys Horde rückt auf Ishgard vor, und die meisten Dragoons sind auf einer anderen Mission. Heustienne, deren Ausbildung noch nicht abgeschlossen ist, hat das Kommando über die verbliebenen Lanzen übernommen. Bevor sie aufbrach, gab ihr Vater Montorgains ihr den Familienschatz, die Lanze Peregrine, obwohl sie nicht sein leibliches Kind ist, und nahm dich dann beiseite und bat dich, sie heimzubringen. Sie brennt darauf, eine Schuld zu begleichen, von der niemand außer ihr glaubt, dass sie besteht.",
+          "Die erste Welle hat die Dragoons an der Pike teuer zu stehen gekommen. Brucemont ist verwundet. Die zweite hast du gemeinsam mit Heustienne zerschlagen, und noch immer war von Graoully nichts zu sehen, und sie fragte sich laut, ob die Berichte falsch gewesen seien. Nun fällt ein Schatten über den Schnee. Der große Drache ist endlich da, einen stinkenden Zombiedrachen an seiner Seite, und Heustienne hat Peregrine schon fest gepackt und blickt nach oben."
+        ],
+        "defeat": [
+          "Sie springt, bevor du sie aufhalten kannst. Peregrine fährt tief in Graoullys Haut, der Drache brüllt, und einen Moment lang sieht es aus, als könnte es reichen. Dann kommt der Zombiedrache von hinten über dich, und als du dich von ihm befreit hast, liegst du auf dem Rücken im Schnee, Graoullys Kralle auf der Brust, und Heustienne klammert sich mit beiden Händen an die Lanze und schreit von seiner Schulter herab deinen Namen.",
+          "Er tötet dich nicht. Er hat eine bessere Idee. Er nimmt deinen Gürtel zwischen die Zähne und hakt ihn über den Schaft von Peregrine, wo er aus seiner Haut ragt, und dann breitet er die Flügel aus. Du hängst neben Heustienne an der Lanze, ihr beide schaukelt wie Anhänger an einem Armband. So fliegt er geradewegs nach Ishgard und kreist dreimal tief über der Kongregation, damit es alle sehen.",
+          "Montorgains sieht es. Er steht auf den Stufen und wartet auf seine Tochter, wie Brucemont gesagt hatte. Er sieht sie, er sieht die Lanze, die er ihr gegeben hat, und er sieht dich daran hängen, die Person, die es ihm versprochen hat. Auch die Menge sieht es. Kinder zeigen hinauf. Graoully fliegt ohne Eile weiter nach Dravania, und irgendwo über dem Strebewerk fallen dir die Stiefel ab, erst der eine, dann der andere, und landen auf der Straße.",
+          "Ser Alberic schwört, sie zu finden. Es gelingt ihm nie. Montorgains behält deine Stiefel, weil sie das Einzige sind, was zurückkam, und stellt sie an den Kamin, wo früher ihr Stuhl stand. In Dravania erzählt man, Graoully trage seine Trophäen noch immer an dieser Lanze, und eine davon sei eine junge Frau, die nicht aufhört zu kämpfen. Die andere, sagt man, habe längst aufgehört."
+        ],
+        "title": "Anhänger an Graoullys Lanze",
+        "reason": "Graoully hängte dich an Heustiennes Lanze und flog über Ishgard"
+      },
+      "fr": {
+        "background": [
+          "La horde de Graoully marche sur Ishgard, et la plupart des chevaliers dragons sont partis pour une autre mission. Heustienne, dont la formation n'est pas achevée, a pris le commandement des lances restantes. Avant son départ, son père Montorgains lui a remis le trésor de la famille, la lance Peregrine, bien qu'elle ne soit pas son enfant par le sang, puis il vous a pris à part pour vous supplier de la ramener. Elle brûle de rembourser une dette que personne d'autre qu'elle ne croit lui voir.",
+          "La première vague a coûté cher aux chevaliers dragons, au pied de la Pique. Brucemont est blessé. La deuxième, vous l'avez brisée avec Heustienne, et toujours aucune trace de Graoully ; elle commençait à se demander tout haut si les rapports s'étaient trompés. Une ombre passe alors sur la neige. Le grand dragon est enfin là, flanqué d'un dragon zombi puant, et Heustienne serre déjà Peregrine et lève les yeux."
+        ],
+        "defeat": [
+          "Elle saute avant que vous puissiez la retenir. Peregrine s'enfonce profondément dans le cuir de Graoully, le dragon rugit, et un instant, on croit que cela suffira. Puis le dragon zombi vous tombe dessus par-derrière, et quand vous parvenez enfin à vous en dégager, vous voilà sur le dos dans la neige, la griffe de Graoully sur la poitrine, tandis qu'Heustienne, agrippée à la lance des deux mains, crie votre nom du haut de son épaule.",
+          "Il ne vous tue pas. Il a une meilleure idée. Il prend votre ceinture entre ses dents, l'accroche à la hampe de Peregrine, là où elle dépasse de son cuir, puis déploie ses ailes. Vous voici à pendre à la lance à côté d'Heustienne, tous deux à vous balancer comme des breloques à un bracelet. Il vole droit vers Ishgard et décrit trois cercles bas au-dessus de la Congrégation, pour que chacun voie bien.",
+          "Montorgains voit. Il se tient sur les marches, à attendre sa fille, comme l'avait dit Brucemont. Il la voit, il voit la lance qu'il lui a donnée, et il vous voit pendu à cette lance, vous qui aviez promis. La foule voit aussi. Les enfants montrent du doigt. Graoully repart sans hâte vers la Dravania, et quelque part au-dessus des Contreforts, vos bottes tombent, l'une puis l'autre, et atterrissent dans la rue.",
+          "Ser Alberic jure de la retrouver. Il n'y parvient jamais. Montorgains garde vos bottes, parce que c'est tout ce qui est revenu, et les pose près de l'âtre, là où était sa chaise à elle. En Dravania, on raconte que Graoully porte toujours ses trophées à cette lance, et que l'un d'eux est une jeune femme qui ne cesse de se battre. L'autre, dit-on, a cessé depuis longtemps."
+        ],
+        "title": "Les breloques de Graoully",
+        "reason": "Graoully vous a pendu à la lance d'Heustienne et a survolé Ishgard"
+      },
+      "zh": {
+        "background": [
+          "格劳利的龙群正向皇都逼近，而大部分龙骑士都在执行别的任务。修行尚未完成的厄丝蒂安，接过了剩下那几杆长枪的指挥权。出发前，她的养父蒙托尔甘把家传的宝枪交给了她，虽然她并非他的亲生骨肉，随后又把你拉到一旁，求你一定把她带回家。她一心想报答一份谁也不觉得她欠下的恩情。",
+          "第一波攻势在征龙像前让龙骑士们损失惨重，布吕斯蒙也受了伤。第二波是你和厄丝蒂安一起打退的，可格劳利仍旧不见踪影，她开始自言自语，怀疑情报是不是出了错。就在这时，一道阴影掠过雪地。巨龙终于来了，身边还跟着一头腐臭的僵尸龙，而厄丝蒂安早已握紧了宝枪，抬头仰望。"
+        ],
+        "defeat": [
+          "你还没来得及拦，她就跳了起来。宝枪深深刺进格劳利的皮肉，巨龙一声咆哮，有那么一瞬间，看上去似乎已经够了。接着僵尸龙从背后扑倒了你，等你挣脱出来，你已经仰面躺在雪地上，格劳利的爪子按着你的胸口，厄丝蒂安双手死死抓着长枪，在它肩上喊着你的名字。",
+          "它没有杀你。它想到了更好的主意。它用牙咬住你的腰带，挂在宝枪露出皮肉外的枪杆上，然后展开了翅膀。你和厄丝蒂安并排吊在长枪上，你们俩晃晃荡荡的，像手镯上挂着的两枚坠饰。它就这样径直飞向伊修加德，贴着神殿骑士团总部低低地盘旋了三圈，好让所有人都看清楚。",
+          "蒙托尔甘看见了。他就站在台阶上，等着女儿回来，正如布吕斯蒙说过的那样。他看见了她，看见了自己交给她的那杆枪，也看见了吊在枪上的你，那个向他许过诺的人。人群也看见了，孩子们指指点点。格劳利不慌不忙地飞向龙堡，在砥柱层上空的某处，你的靴子掉了下来，先是一只，然后是另一只，落在了街上。",
+          "雅伯里克发誓一定要找到她，却始终没能找到。蒙托尔甘留下了你的靴子，因为那是唯一回来的东西，他把它们摆在壁炉边，那里从前放着她的椅子。龙堡那边的人说，格劳利至今还把战利品挂在那杆枪上，其中一个是不肯停止战斗的年轻女子。另一个，他们说，很久以前就停下了。"
+        ],
+        "title": "血龙枪上的坠饰",
+        "reason": "格劳利把你挂在厄丝蒂安的长枪上，在皇都上空盘旋示众"
+      }
+    }
+  }
+]

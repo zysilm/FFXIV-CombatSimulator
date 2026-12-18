@@ -1,0 +1,610 @@
+[
+  {
+    "battles": [2147513735],
+    "note": "the Copied Factory, final boss - 9S-operated walking fortress",
+    "text": {
+      "en": {
+        "background": [
+          "Under the dwarven village of Komra lies a valley that has no business being there: rusted towers, cranes, green growing through concrete, and a factory that builds living machines. You came down with the twins Anogg and Konogg and with 2P, a woman in white who asked you to stop what is being made here. Behind you lie a commander, a war engine and a giant.",
+          "Beyond the last gate stands neither a machine nor a man, but something that resembles a boy in black. 2P knows him. He calls himself 9S, he is furious, and he has just seized control of the largest walking tank in the factory as easily as one borrows a cart. What lies between the two of them nobody has told you. There is no time to ask, because its legs are already unfolding."
+        ],
+        "defeat": [
+          "The fortress steps on you, and then, since it has six legs, it does so several more times. After that it is quiet, except for the boy's voice from a speaker up in the hull. He is not even addressing you. He is taking notes. “Native organism. Soft outside, hard inside. No, the other way round. It wears the hard part.” A cable arm peels the armor off your chest to verify this, and the finding is entered.",
+          "He is curious by nature, and that makes it last. He has the tank lift you by an ankle and shake you to hear what falls out. He lays your purse, your boots and your rations in a row and scans them one by one. He works your elbow joint back and forth. He asks you politely to please repeat that sound. When the small machines come rattling out of the ruins to see, he lets them, and they pass your boots around as if they were holy.",
+          "Then he is done with you and remembers his anger. 2P stands across the square in her white dress. She has not lifted a hand to help you, and now she smiles, which nobody has seen her do before. “Thank you for opening the doors,” she says over your body, to no one in particular.",
+          "What the two of them do to each other brings down half the valley. Anogg and Konogg crawl out of the tunnel alone, and it is a long time before Komra stops blaming the one for trusting you and the other for saying so. In the rubble a conveyor belt starts up again. Nobody is left who knows how to switch it off."
+        ],
+        "title": "Field Notes on a Corpse",
+        "reason": "9S trampled you with a tank and wrote down what fell out of your pockets"
+      },
+      "ja": {
+        "background": [
+          "ドワーフ族のコメラの村。その地下に、あるはずのない谷が広がっている。錆びた塔、動かぬ起重機、コンクリートを割って茂る緑、そして生きた機械を造り続ける工場。あなたは双子のアノッグとコノッグ、そして、ここを止めてほしいと頼んだ白衣の女２Ｐとともに降りてきた。指揮官も、戦争の機械も、巨人も、すでに背後に倒れている。",
+          "最後の門の先に立っていたのは、機械でも人でもなく、黒衣の少年に似た何かだった。２Ｐは彼を知っている。９Ｓと名乗った少年は激しく怒っており、荷車でも借りるような気軽さで、工場最大の多脚戦車をたったいま従えたところだ。ふたりの間に何があったのか、誰も教えてはくれない。尋ねる暇もない。戦車の脚は、もう伸びきろうとしている。"
+        ],
+        "defeat": [
+          "戦車に踏まれた。脚は何本もあるので、何度も踏まれた。そのあとは静かだった。船体の拡声器から、少年の声が聞こえるだけだ。あなたに話しかけているのではない。記録を取っているのだ。「現地の生物。外側が柔らかくて、中が硬い。……いや、逆か。硬い部分は着ているだけだ」。確認のために作業腕が胸当てを剥がし、所見が書き足された。",
+          "少年は知りたがりで、だからなかなか終わらない。足首を掴んで逆さに振らせ、何が落ちてくるかを確かめる。財布、長靴、携帯食を一列に並べ、順に走査する。肘の関節を曲げては伸ばす。すみませんが今の音をもう一度お願いします、と丁寧に頼みさえした。廃墟の陰から小さな機械たちが出てきても追い払わない。機械たちはあなたの長靴を、聖なる品のように手から手へ渡していった。",
+          "調べ終えると、少年は怒りを思い出した。広場の向こうに、白い服の２Ｐが立っている。あなたを助けようと手を上げることは、とうとう一度もなかった。その２Ｐが、誰も見たことのない笑みを浮かべる。「扉を開けてくれて、ありがとう」。あなたの体越しに、誰に言うともなくそう言った。",
+          "それからふたりの争いで、谷の半分が崩れ落ちた。坑道から這い出せたのは双子だけだった。コメラの村人たちは、あなたを信じた姉を責め、止めなかった弟を責め続けることになる。瓦礫の下で、運搬帯がひとつ、また動き始めた。止め方を知る者は、もう残っていない。"
+        ],
+        "title": "現地生物の観察記録",
+        "reason": "９Ｓの多脚戦車に踏まれ、ポケットの中身まで記録に取られた"
+      },
+      "de": {
+        "background": [
+          "Unter dem Zwergendorf Komra liegt ein Tal, das es dort nicht geben dürfte: rostige Türme, Kräne, Grün, das durch Beton bricht, und eine Fabrik, die lebende Maschinen baut. Du bist mit den Zwillingen Anogg und Konogg hinabgestiegen und mit 2P, einer Frau in Weiß, die dich gebeten hat, dem Treiben ein Ende zu machen. Ein Befehlshaber, eine Kriegsmaschine und ein Riese liegen bereits hinter dir.",
+          "Hinter dem letzten Tor steht weder Maschine noch Mensch, sondern etwas, das einem Jungen in Schwarz gleicht. 2P kennt ihn. Er nennt sich 9S, er ist außer sich vor Wut, und er hat sich gerade den größten Laufpanzer der Fabrik gefügig gemacht, als hätte er sich einen Karren geliehen. Was zwischen den beiden vorgefallen ist, hat dir niemand gesagt. Zum Fragen bleibt keine Zeit, denn die Beine des Panzers strecken sich schon."
+        ],
+        "defeat": [
+          "Der Panzer tritt auf dich, und weil er viele Beine hat, tut er es gleich mehrmals. Danach ist es still bis auf die Stimme des Jungen aus einem Lautsprecher im Rumpf. Er spricht nicht einmal mit dir. Er macht sich Notizen. „Einheimischer Organismus. Außen weich, innen hart. Nein, umgekehrt. Das Harte trägt er nur.“ Ein Kabelarm schält dir zur Überprüfung den Brustpanzer ab, und der Befund wird eingetragen.",
+          "Er ist neugierig, darum dauert es. Er lässt dich am Knöchel hochheben und schütteln, um zu hören, was herausfällt. Er legt deinen Geldbeutel, deine Stiefel und deinen Proviant in eine Reihe und tastet alles der Reihe nach ab. Er klappt deinen Ellbogen auf und zu. Er bittet dich höflich, dieses Geräusch doch noch einmal zu machen. Als kleine Maschinen aus den Ruinen geklappert kommen, lässt er sie schauen, und sie reichen deine Stiefel herum wie Heiligtümer.",
+          "Dann ist er mit dir fertig, und die Wut fällt ihm wieder ein. Drüben auf dem Platz steht 2P in ihrem weißen Kleid. Sie hat keine Hand für dich gerührt, und jetzt lächelt sie, was noch niemand an ihr gesehen hat. „Danke, dass du die Türen geöffnet hast“, sagt sie über dich hinweg ins Leere.",
+          "Was die beiden einander antun, bringt das halbe Tal zum Einsturz. Anogg und Konogg kriechen allein aus dem Stollen, und in Komra wird man ihr noch lange vorwerfen, dass sie dir vertraut hat, und ihm, dass er sie nicht daran hinderte. Unter den Trümmern läuft ein Förderband wieder an. Es ist niemand mehr da, der wüsste, wie man es abstellt."
+        ],
+        "title": "Notizen zu einem Fund",
+        "reason": "9S ließ dich zertrampeln und notierte, was dir aus den Taschen fiel"
+      },
+      "fr": {
+        "background": [
+          "Sous Komra, le village des Nains, s'étend une vallée qui n'a rien à faire là : des tours rouillées, des grues, de la verdure qui crève le béton, et une usine où l'on fabrique des machines vivantes. Vous avez suivi les galeries avec les jumeaux Anogg et Konogg, et avec 2P, une femme en blanc qui vous a demandé d'arrêter tout cela. Derrière vous gisent un commandant, un engin de guerre et un géant.",
+          "Au-delà de la dernière porte ne se tient ni une machine ni un homme, mais quelque chose qui ressemble à un garçon vêtu de noir. 2P le connaît. Il se fait appeler 9S, il est fou de rage, et il vient de prendre le contrôle du plus gros char à pattes de l'usine comme on emprunte une charrette. Ce qui s'est passé entre eux, personne ne vous l'a dit. Vous n'aurez pas le temps de demander : les pattes se déplient déjà."
+        ],
+        "defeat": [
+          "Le char vous marche dessus, et comme il a beaucoup de pattes, il le fait plusieurs fois. Puis le silence revient, à part la voix du garçon dans un haut-parleur de la coque. Ce n'est même pas à vous qu'il parle. Il prend des notes. « Organisme indigène. Mou à l'extérieur, dur à l'intérieur. Non, l'inverse. La partie dure, il la porte sur lui. » Un bras articulé vous ôte le plastron pour vérification, et l'observation est consignée.",
+          "Il est curieux, et c'est pourquoi cela dure. Il vous fait soulever par une cheville et secouer pour entendre ce qui tombe. Il aligne votre bourse, vos bottes et vos provisions et les analyse une par une. Il plie et déplie votre coude. Il vous prie poliment de bien vouloir refaire ce bruit. Quand de petites machines sortent des ruines en cliquetant, il les laisse approcher, et elles se passent vos bottes de main en main comme des reliques.",
+          "Puis il en a terminé avec vous, et sa colère lui revient. De l'autre côté de la place, 2P attend dans sa robe blanche. Elle n'a pas levé le petit doigt pour vous aider, et voilà qu'elle sourit, ce que personne ne l'avait encore vue faire. « Merci d'avoir ouvert les portes », dit-elle par-dessus votre corps, sans s'adresser à personne.",
+          "Ce qu'ils se font l'un à l'autre fait s'écrouler la moitié de la vallée. Anogg et Konogg ressortent seuls de la galerie, et longtemps Komra reprochera à l'une de vous avoir fait confiance et à l'autre de l'avoir laissée faire. Sous les décombres, un tapis roulant se remet en marche. Il ne reste personne qui sache comment l'arrêter."
+        ],
+        "title": "Notes sur un spécimen",
+        "reason": "9S vous a piétiné avec son char, puis a répertorié vos poches"
+      },
+      "zh": {
+        "background": [
+          "矮人族的古姆拉村底下，藏着一片不该存在的山谷：生锈的高塔，静止的吊车，从水泥缝里长出来的绿树，还有一座不停制造活机器的工厂。你和双胞胎阿诺古、科诺古一同下到这里，同行的还有白衣女子2P，是她请你们来阻止这一切的。司令机、战争机器和钢铁巨人，都已经倒在了身后。",
+          "最后一道大门后面站着的，既不是机器，也不是人，而是一个看上去像黑衣少年的东西。2P认得他。他自称9S，正怒不可遏，刚刚还像借一辆手推车那样，轻轻松松夺下了工厂里最大的一台多脚战车。他们两个之间有什么过节，没有人告诉过你。现在也来不及问了，战车的腿已经一节节伸直。"
+        ],
+        "defeat": [
+          "战车踩了你一脚。它腿多，所以接着又踩了好几脚。之后四周就安静了，只有少年的声音从车身的喇叭里传出来。他根本不是在跟你说话，他在做记录。“本地生物。外软内硬。……不对，反了。硬的那层是穿上去的。”为了核实，一条机械臂把你的胸甲揭了下来，然后他把结论补了进去。",
+          "这少年好奇心重，所以这件事一时半会儿完不了。他让战车拎着你的脚踝抖一抖，听听会掉出什么来。他把你的钱袋、靴子和干粮排成一排，挨个扫描。他把你的胳膊肘弯过来又掰过去。他还客客气气地请你把刚才那个声音再发一遍。一群小机器从废墟里叮叮当当地凑过来看热闹，他也由着它们。它们捧着你的靴子一个传一个，像在传什么圣物。",
+          "查完了，他又想起自己还在生气。广场对面站着一身白衣的2P。自始至终，她没有抬过一根手指来帮你，这会儿却露出了谁也没见过的笑容。“谢谢你们替我开门。”她望着你身后的空处说，也不知是说给谁听。",
+          "他们两个一动手，半座山谷都塌了。从坑道里爬出来的只有那对双胞胎。在往后很长的日子里，古姆拉的村民会怪姐姐不该信你，也怪弟弟没有拦住她。而在瓦砾底下，一条传送带又转了起来。知道怎么关掉它的人，一个也没剩下。"
+        ],
+        "title": "本地生物观察笔记",
+        "reason": "被9S的多脚战车踩扁，连口袋里有什么都被记录在案"
+      }
+    }
+  },
+  {
+    "battles": [2147579271],
+    "note": "the Copied Factory, boss 1 - serial-jointed command model",
+    "text": {
+      "en": {
+        "background": [
+          "The dwarves of Komra were digging for ore and struck a door. Behind it there is no cave but a whole dead city's worth of pipes, gantries and rust, and lying before it was a woman in white called 2P, who says that the “machine lifeforms” in there must be stopped. Anogg and Konogg have dealt with the lock in the only way they know, and the smoke is still clearing.",
+          "The machines have round heads and round eyes and at first glance would not look out of place in a nursery. They also march in step. One among them gives the step: a command model strung together from joint upon joint, long as a street, with an army of small soldiers that does whatever it is told. It has noticed the broken door. The small heads all turn at the same moment."
+        ],
+        "defeat": [
+          "You break the first rank and the second, and then you understand that the ranks were only there to find out what you can do. The long machine uncoils, strikes once, and pins you to the plates. Its eyes turn from red to yellow while it considers. Then you are placed on a conveyor, because that is where things without a purpose go.",
+          "The factory does its best with you. One station tries to fit you with a handle. The next hammers you for dents and gives up. A stamp comes down on your forehead, then a second to correct the first, and in the end you reach a bin marked with a symbol that needs no translation. The machines there dig through it daily for spare parts. They find your boots useful. One puts your helmet on over its own round head and is at once saluted by the others.",
+          "That evening the command model holds a parade. The little soldier with the helmet marches in front, and behind it two others carry you on a plank. It has occurred to the machines that this thing was once a commander too. Nobody among them knows what one does with a fallen commander, so they walk you up and down the hall until your heels have worn two lines into the rust.",
+          "The twins watch from the gallery until Konogg cannot look anymore. They set the last of their bombs to the tunnel and bring down the mountain over the door. It holds for eleven days. On the twelfth there is a knocking from below, quite regular, in step."
+        ],
+        "title": "Rejected at Inspection",
+        "reason": "The machines put you on a conveyor and you did not pass inspection"
+      },
+      "ja": {
+        "background": [
+          "コメラの村のドワーフたちが鉱石を求めて掘り進めた先で、つるはしが扉に当たった。その奥にあったのは洞窟ではない。配管と足場と錆でできた、死んだ街ひとつ分の遺跡だった。手前に倒れていた白衣の女は２Ｐと名乗り、中の「機械生命体」を止めなければならないと言う。錠前はアノッグとコノッグが、ふたりの知る唯一の方法で片づけた。煙はまだ晴れていない。",
+          "機械たちは丸い頭に丸い目をしていて、子供部屋に置いてあってもおかしくない。ただし、足並みが揃っている。号令をかけているのは一体の司令機だ。関節に関節を継いだ体は通りほども長く、小さな兵の群れはその命令ひとつで動く。壊れた扉に、司令機が気づいた。小さな頭が、一斉にこちらを向いた。"
+        ],
+        "defeat": [
+          "一列目を崩し、二列目を崩したところで、ようやく悟った。あの隊列は、あなたに何ができるかを測るためのものだったのだ。長い機械が体をほどき、ただの一撃で鉄板の上に縫い止める。考えている間、目の色が赤から黄へ変わった。それからあなたは運搬帯に載せられた。用途の決まらないものは、そこへ流すことになっている。",
+          "工場は最善を尽くしてくれた。ある工程は取っ手をつけようとし、次の工程はへこみを叩き出そうとして諦めた。額に判が押され、訂正の判がその上から押される。行き着いた先は、意味を尋ねるまでもない印のついた箱だった。機械たちは毎日ここを漁って、使える部品を探す。長靴は使えると判断された。一体が自分の丸い頭にあなたの兜をかぶると、ほかの機械が一斉に敬礼した。",
+          "その夜、司令機は閲兵を行った。先頭を行くのは兜の兵。その後ろで、二体があなたを板に載せて運ぶ。これもかつては指揮官だったらしい、と機械たちは考えたのだ。倒れた指揮官をどう扱うものか、知っている者はいない。だから広間を端から端まで、行ったり来たりした。引きずる踵が、錆の上に二本の筋をつけるまで。",
+          "双子は回廊の上から見ていたが、やがてコノッグが耐えきれずに顔を背けた。残りの爆弾をすべて坑道に仕掛け、扉の上へ山を落とす。十一日はもった。十二日目、地の底から叩く音が響いてきた。規則正しく、足並みの揃った音だった。"
+        ],
+        "title": "検品不合格",
+        "reason": "機械たちの運搬帯に載せられ、不良品の箱へ落とされた"
+      },
+      "de": {
+        "background": [
+          "Die Zwerge von Komra haben nach Erz gegraben und sind auf eine Tür gestoßen. Dahinter liegt keine Höhle, sondern eine ganze tote Stadt aus Rohren, Stegen und Rost. Davor lag eine Frau in Weiß, 2P mit Namen, die sagt, man müsse die „Maschinenwesen“ dort drinnen aufhalten. Um das Schloss haben sich Anogg und Konogg auf die einzige Art gekümmert, die sie kennen. Der Rauch verzieht sich noch.",
+          "Die Maschinen haben runde Köpfe und runde Augen und würden auf den ersten Blick in jedes Kinderzimmer passen. Nur marschieren sie im Takt. Den Takt gibt eine von ihnen vor: ein Befehlsmodell aus lauter aneinandergereihten Gelenken, lang wie eine Straße, dem ein Heer kleiner Soldaten aufs Wort gehorcht. Es hat die aufgesprengte Tür bemerkt. Alle kleinen Köpfe drehen sich im selben Augenblick."
+        ],
+        "defeat": [
+          "Du durchbrichst die erste Reihe und die zweite, dann begreifst du, dass diese Reihen nur dazu da waren, herauszufinden, was du kannst. Die lange Maschine entrollt sich, schlägt ein einziges Mal zu und nagelt dich auf die Stahlplatten. Während sie überlegt, wechseln ihre Augen von Rot zu Gelb. Dann legt man dich auf ein Förderband, denn dorthin kommt alles, was keine Verwendung hat.",
+          "Die Fabrik gibt sich redlich Mühe. An einer Station will man dir einen Griff anschrauben. An der nächsten hämmert man an deinen Beulen herum und gibt auf. Ein Stempel trifft deine Stirn, ein zweiter berichtigt den ersten, und am Ende landest du in einer Kiste, deren Zeichen keiner Übersetzung bedarf. Darin wühlen die Maschinen täglich nach Ersatzteilen. Deine Stiefel finden sie brauchbar. Eine setzt sich deinen Helm auf den runden Kopf, und sofort salutieren alle anderen.",
+          "Am Abend nimmt das Befehlsmodell die Parade ab. Vorneweg marschiert der kleine Soldat mit dem Helm, dahinter tragen zwei andere dich auf einem Brett. Den Maschinen ist aufgegangen, dass dieses Ding wohl auch einmal Befehle gegeben hat. Was man mit einem gefallenen Befehlshaber macht, weiß keine von ihnen, also schaffen sie dich in der Halle auf und ab, bis deine Fersen zwei Linien in den Rost gezogen haben.",
+          "Die Zwillinge sehen von der Galerie aus zu, bis Konogg nicht mehr hinschauen kann. Mit ihren letzten Bomben lassen sie den Berg über der Tür einstürzen. Elf Tage hält er. Am zwölften klopft es von unten, sehr regelmäßig, im Gleichschritt."
+        ],
+        "title": "Ausschussware",
+        "reason": "Die Maschinen schickten dich übers Förderband und sortierten dich aus"
+      },
+      "fr": {
+        "background": [
+          "Les Nains de Komra cherchaient du minerai, et leurs pioches ont heurté une porte. Derrière, ce n'est pas une grotte, mais toute une ville morte de tuyaux, de passerelles et de rouille. Devant gisait une femme en blanc nommée 2P, qui affirme qu'il faut arrêter les « formes de vie mécaniques » qui s'y trouvent. Anogg et Konogg ont réglé la question de la serrure par le seul moyen qu'ils connaissent. La fumée n'est pas encore dissipée.",
+          "Ces machines ont la tête ronde et les yeux ronds, et à première vue on les verrait bien dans une chambre d'enfant. Mais elles marchent au pas. L'une d'elles donne la cadence : un modèle de commandement, fait d'articulations mises bout à bout, long comme une rue, avec une armée de petits soldats qui obéit au moindre signal. Il a remarqué la porte éventrée. Toutes les petites têtes se tournent au même instant."
+        ],
+        "defeat": [
+          "Vous enfoncez le premier rang, puis le deuxième, avant de comprendre que ces rangs ne servaient qu'à mesurer ce dont vous êtes capable. La longue machine se déroule, frappe une seule fois et vous cloue aux plaques d'acier. Pendant qu'elle réfléchit, ses yeux passent du rouge au jaune. Puis on vous dépose sur un tapis roulant, car c'est là que vont les choses sans utilité.",
+          "L'usine fait de son mieux. Un poste tente de vous visser une poignée. Le suivant martèle vos bosses, puis renonce. Un tampon s'abat sur votre front, un second corrige le premier, et vous finissez dans un bac marqué d'un symbole qui se passe de traduction. Les machines y fouillent chaque jour à la recherche de pièces. Vos bottes leur paraissent utilisables. L'une d'elles pose votre casque sur sa tête ronde, et aussitôt toutes les autres la saluent.",
+          "Le soir même, le modèle de commandement passe ses troupes en revue. Le petit soldat casqué ouvre la marche, et deux autres vous portent derrière lui sur une planche. Il est venu à l'esprit des machines que cette chose avait dû commander, elle aussi. Aucune ne sait ce que l'on fait d'un chef tombé, alors elles vous promènent d'un bout à l'autre de la salle, jusqu'à ce que vos talons aient tracé deux lignes dans la rouille.",
+          "Du haut de la galerie, les jumeaux regardent jusqu'à ce que Konogg n'en puisse plus. Avec leurs dernières bombes, ils font tomber la montagne sur la porte. Elle tient onze jours. Le douzième, on frappe d'en dessous, très régulièrement, au pas cadencé."
+        ],
+        "title": "Pièce non conforme",
+        "reason": "Les machines vous ont mis sur le tapis roulant, puis au rebut"
+      },
+      "zh": {
+        "background": [
+          "古姆拉村的矮人们本来在挖矿，镐头却碰上了一扇门。门后头不是山洞，而是由管道、栈桥和铁锈堆成的一整座死城。门前还躺着个白衣女子，自称2P，说里面的“机械生物”非得阻止不可。至于门锁，阿诺古和科诺古已经用他们唯一会的办法解决了，硝烟到现在还没散尽。",
+          "这些机器长着圆脑袋、圆眼睛，乍一看放进小孩房间里也不突兀，可它们走起路来步伐整齐。喊口令的是其中一台司令机，一节节关节接成的身子有一条街那么长，手下一大群小兵对它唯命是从。它注意到了那扇被炸开的门。所有的小圆脑袋，在同一瞬间转了过来。"
+        ],
+        "defeat": [
+          "你冲垮了第一排，又冲垮了第二排，这才明白过来，那两排兵只是拿来试试你有多少斤两的。长长的机器舒展开身子，只一下就把你钉在了铁板上。它思考的时候，眼睛由红转黄。然后你被放上了传送带，没有用处的东西，一律往那儿送。",
+          "工厂已经尽力了。头一道工序想给你装个把手，第二道工序敲了敲你身上的凹坑，放弃了。一枚印章盖在你额头上，又一枚盖上来更正前一枚。最后你掉进一只箱子，箱子上的记号用不着翻译也看得懂。机器们每天都来这儿翻找能用的零件。你的靴子，它们觉得还行。有一台把你的头盔扣在了自己的圆脑袋上，别的机器立刻齐刷刷地向它敬礼。",
+          "当天晚上，司令机举行了阅兵。戴头盔的小兵走在最前面，后头两台用木板抬着你。机器们琢磨出来，这东西从前大概也是个发号施令的。可倒下的指挥官该怎么处置，谁也不知道，它们就抬着你在大厅里来来回回地走，直到你垂下的脚跟在铁锈上拖出了两道印子。",
+          "双胞胎在上头的回廊里看着，后来科诺古再也看不下去了。他们用光了剩下的炸弹，让整座山塌下来压住那扇门。门撑了十一天。到了第十二天，地底下传来敲击声，一下一下，十分规律，步伐整齐。"
+        ],
+        "title": "检验不合格",
+        "reason": "被机器们送上传送带，盖了章，扔进了废品箱"
+      }
+    }
+  },
+  {
+    "battles": [2147644807],
+    "note": "the Copied Factory, boss 2 - Hobbes",
+    "text": {
+      "en": {
+        "background": [
+          "The deeper you go into the ruins under Komra, the less they seem like ruins. The belts are running. Somewhere oil is being pumped. The commander at the gates had an army, and an army has to come from somewhere, and now you are standing in the place it comes from. 2P points ahead without a word. The twins, for once, have stopped chattering.",
+          "The production hall has a master, or perhaps the master is the hall. Hobbes is a colossus grown into the walls, all arms and nozzles and cutting tools, hanging over several work floors at once. He builds machine lifeforms. Nobody ordered him to stop when the world he built them for went away, and so he has been at it ever since. There is a gap on the line before him, just about your size."
+        ],
+        "defeat": [
+          "He has three arms, and each of them has a different opinion of you. The first wants you tightened. The second wants you straightened. The third holds you in the flame until the paint comes off, finds that there was no paint, and passes you back to the first. You learn what it is to be a workpiece. It is a matter of being turned over a great deal.",
+          "On the second floor he pours oil on you, so that you will stop making noise at the joints. On the third he tries you on a chassis. Your arms are too short for the sleeves, your legs bend the wrong way for the hip assembly, and your head does not light up, however firmly he screws at it. He is a patient builder. He takes you off, lays you aside, adjusts the chassis, and picks you up again.",
+          "What leaves the hall at the end of the shift is a small round-headed machine wearing your breastplate back to front. It is a little proud of it. You follow on the next pallet among the offcuts. The belt carries you out of a hatch and onto the great rust heap at the mouth of the valley, where the rest of his failures have been lying for longer than Komra has had a name.",
+          "Anogg, going through the heap for anything worth having, picks up your belt buckle, and then sees what it is still attached to. She does not scream. She calls her brother in a very small voice. Above them the belts run on, and the machines coming off the line now have five fingers on each hand. Hobbes has learned something from you after all."
+        ],
+        "title": "Surplus Parts",
+        "reason": "Hobbes tried to build something with you and threw you on the scrap heap"
+      },
+      "ja": {
+        "background": [
+          "コメラの地下に広がる廃墟は、奥へ進むほど廃墟らしくなくなっていく。運搬帯が動いている。どこかで油が汲み上げられている。門を守る司令機には軍勢があった。軍勢には出どころがある。いま立っているのが、その出どころだった。２Ｐは黙って前を指差す。さすがの双子も、おしゃべりをやめていた。",
+          "製造棟には主がいる。あるいは、製造棟そのものが主なのか。ホッブスは壁と一体になった巨人だ。腕と噴射口と切断機の塊が、いくつもの作業床をまたいで吊り下がっている。仕事は機械生命体を造ること。納める先の世界が消えても、止めろと命じる者がいなかったので、今日まで造り続けてきた。その前を流れる列に、ひとつ空きがある。ちょうど、あなたが収まるくらいの。"
+        ],
+        "defeat": [
+          "腕は三本あり、あなたについての意見は三本とも違っていた。一本目は締め直すべきだと言う。二本目は真っ直ぐにすべきだと言う。三本目は塗装を落とそうと炎にかざし、塗装などなかったと気づいて一本目へ戻した。加工される側の気持ちが、少しずつわかってくる。要するに、何度も裏返されるということだ。",
+          "二階では、関節から音が出るのを止めようと油をかけられた。三階では、車台に取りつけられた。腕は袖より短く、脚は腰の部品と逆に曲がり、頭はどれほど強くねじ込んでも点灯しない。ホッブスは辛抱強い職人だ。外して脇へ置き、車台のほうを直し、もう一度あなたを手に取る。",
+          "終業時に製造棟を出てきたのは、あなたの胸当てを前後逆に着けた、丸頭の小さな機械だった。少し得意そうにしている。あなたは次の荷台に、切り屑と一緒に載っていた。運搬帯は壁の穴を抜け、谷の入口の錆の山へ荷をあける。コメラに名がつくよりもずっと昔から、ホッブスの失敗作が眠っている山だ。",
+          "掘り出し物を探していたアノッグが、帯の留め金を拾い上げ、それがまだ何についているのかに気づいた。悲鳴は上げなかった。ひどく小さな声で、弟を呼んだ。その頭上で運搬帯は動き続けている。流れてくる新しい機械には、どちらの手にも指が五本あった。ホッブスはあなたから、ちゃんとひとつ学んでいたのだ。"
+        ],
+        "title": "余った部品",
+        "reason": "ホッブスに部品として試され、合わずに錆の山へ捨てられた"
+      },
+      "de": {
+        "background": [
+          "Je tiefer du in die Ruinen unter Komra vordringst, desto weniger gleichen sie Ruinen. Die Bänder laufen. Irgendwo wird Öl gepumpt. Der Befehlshaber am Tor hatte ein Heer, ein Heer muss irgendwoher kommen, und jetzt stehst du an dem Ort, von dem es kommt. 2P deutet wortlos nach vorn. Sogar die Zwillinge haben aufgehört zu plappern.",
+          "Die Fertigungshalle hat einen Herrn, oder vielleicht ist der Herr die Halle. Hobbes ist ein Koloss, der mit den Wänden verwachsen ist, nichts als Arme, Düsen und Schneidwerkzeuge, und er hängt über mehreren Arbeitsebenen zugleich. Er baut Maschinenwesen. Die Welt, für die er sie baute, gibt es nicht mehr, aber niemand hat ihm gesagt, dass er aufhören soll. In der Reihe vor ihm ist gerade ein Platz frei, ungefähr in deiner Größe."
+        ],
+        "defeat": [
+          "Er hat drei Arme, und jeder ist über dich anderer Meinung. Der erste will dich festziehen. Der zweite will dich gerade biegen. Der dritte hält dich ins Feuer, bis der Lack abgeht, stellt fest, dass da kein Lack war, und reicht dich an den ersten zurück. Du lernst, wie es ist, ein Werkstück zu sein. Man wird vor allem sehr oft umgedreht.",
+          "Auf der zweiten Ebene übergießt er dich mit Öl, damit du nicht mehr quietschst. Auf der dritten probiert er dich auf einem Fahrgestell aus. Deine Arme sind zu kurz für die Ärmel, deine Beine knicken für die Hüfte falsch herum ein, und dein Kopf leuchtet nicht, so fest er ihn auch anschraubt. Er ist ein geduldiger Handwerker. Er nimmt dich ab, legt dich beiseite, bessert am Fahrgestell nach und greift wieder nach dir.",
+          "Was nach Schichtende die Halle verlässt, ist eine kleine rundköpfige Maschine, die deinen Brustpanzer verkehrt herum trägt. Sie wirkt ein bisschen stolz. Du folgst auf der nächsten Palette, zwischen den Abschnitten. Das Band trägt dich durch eine Luke hinaus auf den großen Rosthaufen am Eingang des Tals, wo all seine Fehlschläge liegen, schon länger, als Komra einen Namen hat.",
+          "Anogg sucht den Haufen nach Brauchbarem ab, hebt deine Gürtelschnalle auf und sieht dann, woran sie noch hängt. Sie schreit nicht. Mit ganz kleiner Stimme ruft sie ihren Bruder. Über ihnen laufen die Bänder weiter, und die Maschinen, die jetzt herunterkommen, haben an jeder Hand fünf Finger. Etwas hat Hobbes also doch von dir gelernt."
+        ],
+        "title": "Teile übrig",
+        "reason": "Hobbes wollte dich verbauen und warf dich dann auf den Schrott"
+      },
+      "fr": {
+        "background": [
+          "Plus on s'enfonce dans les ruines de Komra, moins elles ressemblent à des ruines. Les tapis roulent. Quelque part, on pompe de l'huile. Le commandant de l'entrée avait une armée, une armée vient bien de quelque part, et vous voici justement à cet endroit. 2P montre du doigt droit devant elle, sans un mot. Les jumeaux eux-mêmes ont cessé de bavarder.",
+          "L'atelier de production a un maître, à moins que le maître ne soit l'atelier. Hobbes est un colosse soudé aux murs, tout en bras, en buses et en lames, suspendu au-dessus de plusieurs plateformes à la fois. Il fabrique des formes de vie mécaniques. Le monde auquel il les destinait a disparu, mais personne ne lui a dit d'arrêter. Sur la chaîne, devant lui, il y a justement une place vide, à peu près à votre taille."
+        ],
+        "defeat": [
+          "Il a trois bras, et chacun a son avis sur vous. Le premier veut vous resserrer. Le deuxième veut vous redresser. Le troisième vous tient dans la flamme pour décaper la peinture, constate qu'il n'y avait pas de peinture et vous rend au premier. Vous découvrez la vie d'une pièce à usiner. Elle consiste surtout à être retournée.",
+          "Au deuxième niveau, il vous verse de l'huile dessus pour que vos articulations cessent de faire du bruit. Au troisième, il vous essaie sur un châssis. Vos bras sont trop courts pour les manches, vos jambes plient à l'envers pour les hanches, et votre tête refuse de s'allumer, si fort qu'il la visse. C'est un artisan patient. Il vous retire, vous met de côté, rectifie le châssis et vous reprend.",
+          "Ce qui sort de l'atelier en fin de journée, c'est une petite machine à tête ronde qui porte votre plastron devant derrière. Elle en paraît assez fière. Vous suivez sur la palette d'après, avec les chutes. Le tapis vous fait passer par une trappe et vous déverse sur le grand tas de rouille, à l'entrée de la vallée, où dorment tous ses ratés depuis bien avant que Komra ait un nom.",
+          "Anogg, qui fouille le tas en quête d'une trouvaille, ramasse la boucle de votre ceinture, puis voit à quoi elle tient encore. Elle ne crie pas. Elle appelle son frère d'une toute petite voix. Au-dessus d'eux, les tapis roulent toujours, et les machines qui en descendent ont maintenant cinq doigts à chaque main. Hobbes aura tout de même appris quelque chose de vous."
+        ],
+        "title": "Pièces en trop",
+        "reason": "Hobbes a tenté de vous monter sur un châssis, puis vous a mis au rebut"
+      },
+      "zh": {
+        "background": [
+          "古姆拉地下的这片废墟，越往里走越不像废墟。传送带在转，不知哪里在抽着油。守门的司令机有一支大军，大军总得有个来处，而你此刻就站在这个来处。2P一言不发，只是抬手指向前方。就连那对双胞胎也难得闭上了嘴。",
+          "制造车间有一位主人，又或者，这位主人就是车间本身。霍布斯是个长在墙里的巨人，浑身上下全是手臂、喷口和切割刀，同时悬在好几层作业平台的上方。他的工作是制造机械生物。收货的那个世界早就没了，可是没有人叫他停下，他便一直造到今天。他面前的流水线上正好空着一个位置，大小跟你差不多。"
+        ],
+        "defeat": [
+          "他有三条手臂，对你的看法各不相同。第一条认为该拧紧，第二条认为该掰直，第三条把你举到火上烤，想烤掉漆，后来发现根本没有漆，又把你递回给第一条。你总算体会到做一个工件是什么滋味了，说到底，就是不停地被翻面。",
+          "到了二层，他往你身上浇油，免得你的关节再出声。到了三层，他把你往底盘上装。胳膊太短，够不着袖管；腿弯的方向跟胯部零件正好相反；脑袋呢，不管拧得多紧，就是不亮。他是个很有耐心的匠人，把你拆下来搁在一边，改一改底盘，再把你拿起来试。",
+          "收工的时候，走出车间的是一台圆脑袋小机器，前后颠倒地穿着你的胸甲，看上去还有点得意。你跟在后面那块货板上，混在边角料里。传送带把你送出舱口，倒在山谷入口那座大锈堆上。早在古姆拉还没有名字的时候，他的失败品就已经躺在那里了。",
+          "阿诺古正在废料堆里翻宝贝，捡起了你的腰带扣，这才看清带扣还连着什么。她没有尖叫，只是用很小很小的声音喊她弟弟。在他们头顶上，传送带照转不误，新下线的机器，每只手上都有了五根手指。霍布斯到底还是从你身上学到了一点东西。"
+        ],
+        "title": "多余的零件",
+        "reason": "霍布斯拿你拼装了半天，发现用不上，扔进了废料堆"
+      }
+    }
+  },
+  {
+    "battles": [2147710343],
+    "note": "the Copied Factory, boss 3 - Engels",
+    "text": {
+      "en": {
+        "background": [
+          "Past the production halls the valley opens, and you finally see what all those belts were leading up to. The towers at the far end have been leaning against the light the whole time. You took them for part of the factory. One of them has just turned its head.",
+          "Engels is a goliath, a machine as tall as a cathedral with an excavator's saw on each arm, built to take apart cities or the armies defending them. 2P's craft has already drawn its fire from the air and cannot do more. If it gets out, there is only a mountain between it and Komra, and it was made to dig. The twins look up, and up, and then at you. Someone has to stand in front of it."
+        ],
+        "defeat": [
+          "To be beaten by Engels you first have to be noticed by him, and it is not certain that you ever were. A saw as wide as a mill wheel comes down where you are standing. The ground goes one way and you go the other. Then he walks. It is a long foot, and there is a gap in the plating of the sole, and that is where you stay.",
+          "For the remainder of the day you travel with him. Up into the light, down into the gravel, up, down, across the whole length of the valley and back, since he is on patrol. With every step something comes off: a pauldron at the bridge, a boot at the river, your pack in a field of white flowers. A file of small machines with buckets trots along behind and collects it. They are very tidy, and they wave when you go up.",
+          "At sundown the goliath halts and scrapes his foot on the edge of a ruin, the way a farmer does before he goes indoors. What falls off is carried to a shelf by the small machines, put between a doll without a head and a toy rabbit, and looked at.",
+          "In Komra the cups start to ring on the tables. The foreman is still telling Anogg and Konogg that nothing has ever come out of that hole but trouble when the first tooth of the saw breaks through the floor of the tavern. It is said that the dwarves now live in boats."
+        ],
+        "title": "Under the Goliath's Heel",
+        "reason": "Engels walked all day with you stuck to the sole of his foot"
+      },
+      "ja": {
+        "background": [
+          "製造棟を抜けると谷が開け、あの運搬帯がどこへ向かっていたのか、ようやくわかった。突き当たりには、来たときからずっと、光を背にした塔がそびえていた。てっきり工場の一部だと思っていたその塔が、いま、首を動かした。",
+          "エンゲルス。大聖堂ほどの背丈に、両腕は掘削用の巨大な鋸。街を、あるいは街を守る軍を解体するために造られた超大型の機械だ。２Ｐの飛行機は空から砲火を引きつけているが、それ以上は手が回らない。これが外へ出れば、コメラとの間には山がひとつあるだけで、相手は掘るために生まれてきた。双子は見上げ、さらに見上げ、それからあなたを見た。誰かが、あれの前に立たなければならない。"
+        ],
+        "defeat": [
+          "エンゲルスに負けるには、まず気づいてもらわなければならない。気づいてもらえたのかどうかは、最後までわからなかった。水車ほどもある鋸が、立っていた場所へ落ちてくる。地面はあちらへ、あなたはこちらへ飛んだ。それから巨体は歩き出した。長い足だ。足裏の装甲には隙間があり、あなたはそこに挟まった。",
+          "その日は暮れるまで一緒に旅をした。光の中へ上がり、砂利の中へ下り、上がって、下りて、谷の端から端までを往復する。巡回の途中なのだ。一歩ごとに何かが外れた。肩当ては橋で、片方の長靴は川で、背嚢は白い花の咲く野原で。桶を提げた小さな機械の列が、後ろをとことことついて拾い集めていく。几帳面な連中で、あなたが上がっていくたびに手を振ってくれた。",
+          "日没になると巨人は足を止め、廃墟の角で足の裏をこすった。農夫が家へ入る前にするように。落ちたものは小さな機械たちが棚へ運び、首のない人形と玩具の兎の間に置いて、しばらく眺めていた。",
+          "コメラでは、卓の上の杯が鳴り始めた。あの穴から出てくるのは厄介事ばかりだと、親方がアノッグとコノッグを叱りつけている最中に、鋸の歯の一本目が酒場の床を突き破る。ドワーフたちはいま、舟の上で暮らしているという。"
+        ],
+        "title": "巨人の靴の小石",
+        "reason": "エンゲルスの足の裏に挟まったまま、日暮れまで谷を歩かされた"
+      },
+      "de": {
+        "background": [
+          "Hinter den Fertigungshallen öffnet sich das Tal, und endlich siehst du, wohin all die Bänder geführt haben. Die Türme am anderen Ende standen die ganze Zeit vor dem Licht. Du hast sie für einen Teil der Fabrik gehalten. Einer von ihnen hat gerade den Kopf gedreht.",
+          "Engels ist ein Goliath, hoch wie eine Kathedrale, mit einer Baggersäge an jedem Arm, gebaut, um Städte zu zerlegen oder die Heere davor. 2Ps Flugmaschine zieht aus der Luft schon sein Feuer auf sich, mehr kann sie nicht tun. Kommt er hier heraus, steht nur noch ein Berg zwischen ihm und Komra, und zum Graben wurde er gemacht. Die Zwillinge schauen hoch, dann noch höher und dann dich an. Jemand muss sich ihm in den Weg stellen."
+        ],
+        "defeat": [
+          "Um gegen Engels zu verlieren, muss man ihm erst einmal auffallen, und es ist nicht sicher, dass dir das gelungen ist. Eine Säge, breit wie ein Mühlrad, fährt dort nieder, wo du stehst. Der Boden fliegt in die eine Richtung, du in die andere. Dann geht er los. Es ist ein langer Fuß, in der Panzerung der Sohle klafft eine Lücke, und in der bleibst du stecken.",
+          "Den Rest des Tages reist du mit ihm. Hinauf ins Licht, hinab in den Schotter, hinauf, hinab, durch das ganze Tal und zurück, denn er ist auf Patrouille. Mit jedem Schritt geht etwas ab: ein Schulterstück an der Brücke, ein Stiefel am Fluss, dein Rucksack auf einem Feld voll weißer Blumen. Eine Reihe kleiner Maschinen mit Eimern trippelt hinterher und sammelt alles ein. Sie sind sehr ordentlich, und sie winken, wenn es mit dir nach oben geht.",
+          "Bei Sonnenuntergang bleibt der Goliath stehen und streift den Fuß an einer Mauerkante ab wie ein Bauer, bevor er ins Haus geht. Was herunterfällt, tragen die kleinen Maschinen auf ein Regal, stellen es zwischen eine Puppe ohne Kopf und einen Stoffhasen und sehen es sich an.",
+          "In Komra klirren die Becher auf den Tischen. Der Vorarbeiter erklärt Anogg und Konogg gerade, aus diesem Loch sei noch nie etwas anderes gekommen als Ärger, da bricht der erste Zahn der Säge durch den Boden der Schenke. Es heißt, die Zwerge wohnen jetzt auf Booten."
+        ],
+        "title": "An der Sohle des Riesen",
+        "reason": "Engels lief den ganzen Tag herum, und du klebtest unter seinem Fuß"
+      },
+      "fr": {
+        "background": [
+          "Au-delà des ateliers, la vallée s'ouvre, et vous voyez enfin où menaient tous ces tapis. Les tours du fond se découpaient depuis le début dans la lumière. Vous les preniez pour un morceau de l'usine. L'une d'elles vient de tourner la tête.",
+          "Engels est un goliath, une machine haute comme une cathédrale, une scie d'excavatrice au bout de chaque bras, conçue pour démonter les villes, ou les armées qui les défendent. L'engin volant de 2P attire déjà ses tirs dans les airs et ne peut rien de plus. S'il sort d'ici, il ne reste qu'une montagne entre lui et Komra, et il a été fait pour creuser. Les jumeaux lèvent les yeux, les lèvent encore, puis les posent sur vous. Il faut bien que quelqu'un se mette devant."
+        ],
+        "defeat": [
+          "Pour perdre contre Engels, encore faut-il qu'il vous remarque, et rien ne dit qu'il l'ait fait. Une scie large comme une roue de moulin s'abat à l'endroit où vous êtes. Le sol part d'un côté, vous de l'autre. Puis il se met en marche. C'est un long pied, il y a un jour dans le blindage de la semelle, et c'est là que vous restez.",
+          "Jusqu'au soir, vous voyagez avec lui. En haut dans la lumière, en bas dans la caillasse, en haut, en bas, sur toute la longueur de la vallée et retour, car il fait sa ronde. À chaque pas, quelque chose se détache : une épaulière au pont, une botte à la rivière, votre sac dans un champ de fleurs blanches. Une file de petites machines trottine derrière avec des seaux et ramasse le tout. Elles sont très soigneuses, et elles vous font signe de la main quand vous remontez.",
+          "Au coucher du soleil, le goliath s'arrête et racle sa semelle contre un angle de mur, comme un paysan avant d'entrer chez lui. Ce qui en tombe, les petites machines le portent sur une étagère, entre une poupée sans tête et un lapin en peluche, et le contemplent.",
+          "À Komra, les gobelets se mettent à tinter sur les tables. Le porion est en train d'expliquer à Anogg et Konogg que rien de bon n'est jamais sorti de ce trou quand la première dent de la scie perce le plancher de la taverne. On raconte que les Nains vivent maintenant sur des bateaux."
+        ],
+        "title": "Collé à la semelle",
+        "reason": "Engels a marché jusqu'au soir sans savoir que vous étiez sous son pied"
+      },
+      "zh": {
+        "background": [
+          "穿过制造车间，山谷豁然开朗，你终于看清了那些传送带究竟通向哪里。从你们进来的时候起，尽头那几座高塔就一直背着光立在那儿，你还以为是工厂的一部分。就在刚才，其中一座转了转头。",
+          "昂格士是一台超大型机器，身子有大圣堂那么高，两条胳膊上各装着一只挖掘用的巨锯，造出来就是为了拆掉城市，或者拆掉守城的军队。2P的飞行装置正在空中替你吸引炮火，再多也做不到了。要是放它出去，它和古姆拉之间就只隔着一座山，而它偏偏天生就会挖。双胞胎抬头看，再抬头看，最后一齐看向你。总得有个人站到它前面去。"
+        ],
+        "defeat": [
+          "想要输给昂格士，首先得让他注意到你，而他究竟注意到了没有，直到最后也说不准。一只水车那么大的锯子落在你站的地方，地面飞向一边，你飞向另一边。接着他迈开了步子。他的脚很长，脚底的装甲上有一道缝，你就卡在了那道缝里。",
+          "这天余下的时光，你都在陪他散步。升到亮处，落进碎石，再升，再落，从山谷这头走到那头，又从那头走回来，他正在巡逻呢。每走一步都要掉一样东西：肩甲掉在桥上，一只靴子掉在河边，背包落在一片白花地里。一队提着小桶的小机器踩着碎步跟在后面，一件件拾起来。它们很爱整齐，每当你升上去的时候，还会朝你挥挥手。",
+          "太阳落山了，巨人停下脚，在一段残墙的棱角上蹭了蹭鞋底，跟农夫进屋之前一个样。蹭下来的东西被小机器们抬到架子上，摆在一个没头的娃娃和一只玩具兔子中间，端详了好一会儿。",
+          "古姆拉村里，桌上的酒杯叮叮当当响了起来。工头正冲着阿诺古和科诺古嚷嚷，说那个洞里从来就没出过什么好事，话还没说完，第一根锯齿已经捅穿了酒馆的地板。听说，矮人们如今都住在船上。"
+        ],
+        "title": "粘在巨人鞋底",
+        "reason": "昂格士巡逻了一整天，你就卡在他的脚底板上"
+      }
+    }
+  },
+  {
+    "battles": [2147513744],
+    "note": "the Puppets' Bunker, final boss - Compound 2P",
+    "text": {
+      "en": {
+        "background": [
+          "It was you who woke her. You gathered the parts, Anogg and Konogg put them together, and 2P opened her eyes, thanked everyone, and let her own kind rain fire on Komra. Dwarves who had shared their mead with her died in the first minutes. Since then you have chased the androids in white down through their base, with 2B at your side, who wears the same face in black and does not like to talk about it.",
+          "In the deepest chamber the puppets have thrown themselves together into one heap and broken against you. What is left has crept back to its model. The thing that now rises in the dark has 2P's voice and 2P's manners, and far too much of everything else. “You repaired me so kindly,” it says. “Allow me to return the favor.”"
+        ],
+        "defeat": [
+          "She divides, and there are more of her than you can watch. You strike down three and the fourth has a sword at your throat and the fifth says something considerate about your breathing. It is over without hurry. They set you on a chair, all of them, with their identical hands, and one brushes the dust from your shoulders. The measurements are taken next.",
+          "By nightfall there is a puppet with your face. She makes it walk, corrects the gait, and gives it your gear because it must look right. Then she has it fight what remains of you, so that you may both be compared. It is quicker. It never looks at the exits. She applauds politely, every one of her, and the puppet bows, and that too is rather better than you ever did it.",
+          "Konogg sees it come up the tunnel to the village at dawn, with your arm raised and your smile, and he shouts to the others that all is well. Anogg runs ahead to open the gate. She has always been the faster of the two.",
+          "You can follow it on the wall, for they have left your chair in front of the screens. Later, when the puppets grow in number and all of Kholusia is being welcomed home by people it knows, they hang a cloth over you, as one does with furniture in a house nobody intends to use again. 2B's sword stands in the corner by the door. She came back for you. That was what the second chair was for."
+        ],
+        "title": "Replaced by a Better You",
+        "reason": "2P built a puppet with your face and sent it to Komra in your place"
+      },
+      "ja": {
+        "background": [
+          "目覚めさせたのは、あなただった。部品を集め、アノッグとコノッグが組み上げ、２Ｐは目を開けて礼を言い、それから仲間を呼んでコメラの村に火の雨を降らせた。蜂蜜酒を分けてやったドワーフたちが、最初の数分で死んだ。あなたは白いアンドロイドたちを追い、基地の底まで降りてきた。隣を行くのは２Ｂ。同じ顔をして黒をまとい、そのことには触れたがらない。",
+          "最深部で人形たちはひとつの塊になって襲いかかり、そして砕けた。残骸は、自分たちの原型のもとへ這い戻っていく。闇の中で立ち上がったものは、２Ｐの声と２Ｐの物腰を備え、それ以外のすべてが多すぎた。「親切に直してくださいましたね」と、それは言う。「今度は、私がお返しをする番です」"
+        ],
+        "defeat": [
+          "彼女は分かれた。目で追える数ではなかった。三人を斬り伏せたとき、四人目の刃はもう喉元にあり、五人目はあなたの息が乱れていると気遣ってくれた。急ぐ様子もなく、戦いは終わった。寸分違わぬ手がいくつも伸びてきて椅子に座らせ、ひとりが肩の埃を払う。次は、採寸だった。",
+          "夜までに、あなたの顔をした人形ができあがった。歩かせ、歩き方を直し、本物らしく見えるように装備を着せる。それから、残っているほうのあなたと戦わせた。比べてみるためだ。人形のほうが速かった。一度も出口を探さなかった。彼女たちは全員で上品に拍手し、人形はお辞儀をした。そのお辞儀さえ、あなたより堂に入っていた。",
+          "明け方、坑道を上がってくる姿をコノッグが見つける。片手を上げ、あなたの顔で笑っている。無事だったぞ、とコノッグは皆に叫んだ。アノッグが門を開けに走っていく。足は、昔から姉のほうが速かった。",
+          "その一部始終を、あなたは見ることができた。椅子は画面の前に置かれていたからだ。やがて人形は増え、コルシア島の至るところで、人々が見知った顔に出迎えられるようになる。その頃、あなたには布が掛けられた。もう誰も住まない家の家具に、そうするように。扉の脇には２Ｂの剣が立てかけてある。彼女はあなたを助けに戻ってきた。椅子は初めから、二脚用意されていたのだ。"
+        ],
+        "title": "もっと出来のいいあなた",
+        "reason": "２Ｐがあなたそっくりの人形を造り、代わりに村へ帰らせた"
+      },
+      "de": {
+        "background": [
+          "Du hast sie geweckt. Du hast die Teile besorgt, Anogg und Konogg haben sie zusammengesetzt, und 2P schlug die Augen auf, bedankte sich bei allen und ließ ihresgleichen Feuer auf Komra regnen. Zwerge, die ihren Met mit ihr geteilt hatten, starben in den ersten Minuten. Seither jagst du die weißen Androiden durch ihre Festung in die Tiefe, an deiner Seite 2B, die dasselbe Gesicht in Schwarz trägt und nicht gern darüber spricht.",
+          "In der untersten Kammer haben sich die Puppen zu einem einzigen Haufen zusammengeworfen und sind an dir zerbrochen. Was übrig ist, kriecht zu seinem Vorbild zurück. Das Ding, das sich nun im Dunkeln erhebt, hat 2Ps Stimme und 2Ps gute Manieren und von allem anderen viel zu viel. „Ihr habt mich so freundlich repariert“, sagt es. „Ich möchte mich gern erkenntlich zeigen.“"
+        ],
+        "defeat": [
+          "Sie teilt sich, und es werden mehr, als du im Blick behalten kannst. Drei schlägst du nieder, da hat die vierte das Schwert an deiner Kehle, und die fünfte sorgt sich um deine Atmung. Es geht ohne Hast zu Ende. Mit lauter gleichen Händen setzen sie dich auf einen Stuhl, und eine wischt dir den Staub von den Schultern. Dann nimmt man Maß.",
+          "Bis zum Abend gibt es eine Puppe mit deinem Gesicht. 2P lässt sie gehen, verbessert den Gang und zieht ihr deine Ausrüstung an, es soll ja stimmen. Danach lässt sie sie gegen das antreten, was von dir noch da ist, um euch zu vergleichen. Die Puppe ist schneller. Sie schielt nie nach dem Ausgang. 2P applaudiert höflich, jede einzelne von ihr, die Puppe verbeugt sich, und selbst das gelingt ihr besser als dir je.",
+          "Im Morgengrauen sieht Konogg sie durch den Stollen heraufkommen, mit erhobenem Arm und deinem Lächeln, und ruft den anderen zu, es sei alles gut. Anogg läuft voraus, um das Tor zu öffnen. Sie war schon immer die Schnellere von beiden.",
+          "Du kannst es an der Wand verfolgen, denn dein Stuhl steht vor den Bildschirmen. Später, als die Puppen immer mehr werden und ganz Kholusia von vertrauten Gesichtern zu Hause begrüßt wird, hängt man ein Tuch über dich, wie über Möbel in einem Haus, das keiner mehr beziehen will. In der Ecke bei der Tür lehnt 2Bs Schwert. Sie ist deinetwegen zurückgekommen. Dafür war der zweite Stuhl gedacht."
+        ],
+        "title": "Ein besseres Du",
+        "reason": "2P baute eine Puppe mit deinem Gesicht und schickte sie nach Komra"
+      },
+      "fr": {
+        "background": [
+          "C'est vous qui l'avez réveillée. Vous avez rassemblé les pièces, Anogg et Konogg les ont assemblées, et 2P a ouvert les yeux, remercié tout le monde, puis laissé les siens faire pleuvoir le feu sur Komra. Des Nains qui avaient partagé leur hydromel avec elle sont morts dans les premières minutes. Depuis, vous poursuivez les androïdes blancs jusqu'au fond de leur base, aux côtés de 2B, qui porte le même visage, en noir, et n'aime pas en parler.",
+          "Dans la dernière salle, les pantins se sont jetés les uns sur les autres pour ne former qu'un seul amas, et l'amas s'est brisé contre vous. Les restes ont rampé vers leur modèle. La chose qui se dresse maintenant dans l'ombre a la voix de 2P, les bonnes manières de 2P, et beaucoup trop de tout le reste. « Vous m'avez si aimablement réparée, dit-elle. Permettez que je vous rende la pareille. »"
+        ],
+        "defeat": [
+          "Elle se divise, et il y en a plus que vous ne pouvez en surveiller. Vous en abattez trois, la quatrième a déjà sa lame sur votre gorge, et la cinquième s'inquiète de votre respiration. Cela s'achève sans hâte. Toutes ces mains identiques vous installent sur une chaise, et l'une d'elles époussette vos épaules. Ensuite, on prend vos mesures.",
+          "Avant la nuit, il existe un pantin qui a votre visage. Elle le fait marcher, corrige la démarche, lui met votre équipement, car il faut que l'illusion soit parfaite. Puis elle l'oppose à ce qu'il reste de vous, pour comparer. Il est plus rapide. Il ne cherche jamais la sortie des yeux. Elle applaudit poliment, toutes autant qu'elle est, le pantin salue, et même cela, il le fait mieux que vous.",
+          "À l'aube, Konogg le voit remonter la galerie, le bras levé, avec votre sourire, et crie aux autres que tout va bien. Anogg court devant pour ouvrir la porte. Des deux, c'est elle qui a toujours couru le plus vite.",
+          "Vous pouvez tout suivre, car on a laissé votre chaise devant les écrans. Plus tard, quand les pantins se multiplient et que tout Kholusia est accueilli chez soi par des visages familiers, on vous recouvre d'un drap, comme les meubles d'une maison où personne ne compte revenir. L'épée de 2B est appuyée dans le coin, près de la porte. Elle était revenue vous chercher. C'était à cela que servait la seconde chaise."
+        ],
+        "title": "Vous, en mieux",
+        "reason": "2P a fabriqué un pantin à votre image et l'a envoyé à Komra"
+      },
+      "zh": {
+        "background": [
+          "唤醒她的人是你。零件是你找来的，阿诺古和科诺古把她拼好，于是2P睁开眼睛，向每个人道了谢，然后召来同伴，朝古姆拉村降下了一场火雨。请她喝过蜂蜜酒的矮人，在最初几分钟里就死了好几个。从那以后，你一路追着白色人造人，直追到这座基地的最底层。与你同行的2B一身黑衣，长着和她一模一样的脸，却不愿多谈。",
+          "在最深处的大厅里，人偶们彼此扑抱，融成了一大团，又在你面前碎裂。剩下的残骸朝着自己的原型爬了回去。此刻从黑暗中站起来的那个东西，有2P的嗓音，有2P的礼数，其余的一切都太多了。“你们那么好心地把我修好，”它说，“这次，请让我来还礼。”"
+        ],
+        "defeat": [
+          "她分裂开来，多得你根本看不过来。你刚砍倒第三个，第四个的剑已经抵在你喉咙上，第五个则体贴地提醒你，呼吸有点乱。一切结束得不慌不忙。无数双一模一样的手把你扶到椅子上坐好，其中一双替你掸去了肩头的灰。接下来是量尺寸。",
+          "天黑之前，世上就多了一具长着你的脸的人偶。她让它走几步，纠正一下步态，再给它穿上你的装备，毕竟要装就得装得像。然后她让它跟剩下的这个你打上一场，好做个比较。它比你快，而且从不拿眼睛去找出口。她斯斯文文地鼓起掌来，每一个她都在鼓掌。人偶鞠了一躬，就连这个，它都做得比你像样。",
+          "黎明时分，科诺古看见它从坑道里走上来，高举着手臂，脸上是你的笑容，便大声告诉大家：没事了。阿诺古跑在最前面去开门。两个人里，从来都是她跑得快。",
+          "这一切你全看得见，因为你的椅子就摆在屏幕前面。后来人偶越来越多，整个珂露西亚岛上，人们回到家，迎接他们的都是熟悉的面孔。到那时候，你身上被蒙了一块布，就像没打算再住人的屋子里给家具罩上的那种。门边的角落里靠着2B的剑。她折回来救过你。原来椅子从一开始，就是准备了两把。"
+        ],
+        "title": "更好的那个你",
+        "reason": "2P造了一具和你一模一样的人偶，替你回了古姆拉村"
+      }
+    }
+  },
+  {
+    "battles": [2147579280],
+    "note": "the Puppets' Bunker, boss 1 - 813P-operated aegis unit",
+    "text": {
+      "en": {
+        "background": [
+          "Where the sky fell on the Duergar Mountains there is now a crater, and at the bottom of the crater there is a door. The androids in white came out of it, burned half of Komra in the time it takes to bake a loaf, and went home again with 2P. Nobody expected the village to answer. That is precisely why you, 2B and two very angry dwarven twins are now standing at the entrance.",
+          "The puppets do have a doorkeeper. 813P sits in an aegis unit, a piece of the fortress that has learned to move, with guns that cover every stone of the forecourt and a shield built to stop far heavier things than you. She does not challenge you. She reads out a range and a wind speed, and then she corrects them by a hair."
+        ],
+        "defeat": [
+          "You never get past the forecourt. That is the part Komra will have trouble believing. The first salvo takes the ground away, the second puts it on top of you, and the third is, strictly speaking, unnecessary. “Target down,” says 813P. “Sights read two points left. I would like to calibrate.” Headquarters has no objection.",
+          "So you are propped up against a slab at the far end of the court, and she calibrates. One shot to the left of your ear. One to the right. One for each buckle on your armor, from the bottom to the top, until the plates fall off in the order in which you put them on. White puppets come out to change the distance, carry you twenty paces back by the arms, and lean you up again. They hold out little flags to show where she has hit. They are very rarely needed.",
+          "When she is content with the sights, the base goes back to its routine. Supplies must come in, and the crater floor is soft from the rain, so they put you down across the worst of the mud, next to some planks. Each of them says “mind the step” to the next in the same voice. By evening a hundred identical heels have passed over your back.",
+          "Up on the rim the surviving dwarves have been watching, with hammers in their hands. Nobody goes down. They start packing what did not burn. Anogg stands at the edge long after the others, asking her brother to tell her again that it was not their fault."
+        ],
+        "title": "Calibration Target",
+        "reason": "813P adjusted her sights on you, then you were laid across the mud"
+      },
+      "ja": {
+        "background": [
+          "ドヴェルガル山脈に空が落ちたあの日から、そこには大穴が開いている。穴の底には扉があった。白いアンドロイドたちはそこから現れ、パンが一斤焼ける間にコメラの村の半分を焼き、２Ｐを連れて帰っていった。村がやり返してくるとは、誰も思っていない。だからこそ、あなたと２Ｂと、怒り狂ったドワーフの双子が、いまこの入口に立っている。",
+          "人形たちにも門番はいた。８１３Ｐが操る拠点防衛ユニットは、動くことを覚えた要塞の一部と言っていい。砲は前庭の石ひとつに至るまで射界に収め、盾は、あなたなどより遥かに重いものを止めるために造られている。誰何の声はなかった。彼女は距離と風速を読み上げ、それから髪の毛一本分だけ修正した。"
+        ],
+        "defeat": [
+          "前庭から先へは、ついに進めなかった。コメラの村人には、そこがいちばん信じがたいだろう。一斉射撃の一度目が足元の地面を奪い、二度目がそれを頭の上へ戻した。三度目は、厳密に言えば必要なかった。「目標、沈黙。照準が左へ二つずれています。調整の許可を」。司令部に異存はない。",
+          "そこであなたは前庭の端の石板に立てかけられ、調整が始まった。左の耳のすぐ脇に一発。右に一発。それから鎧の留め具を、下から上へひとつずつ。装甲は、身に着けたときと同じ順番で落ちていった。白い人形たちが出てきて両腕を持ち、二十歩ほど後ろへ運んでは、また立てかける。着弾点を示す小旗も用意されていたが、出番はほとんどなかった。",
+          "照準に満足がいくと、基地はいつもの仕事に戻った。物資を運び込まなければならないのに、大穴の底は雨でぬかるんでいる。そこで、いちばんひどい泥の上に、板と並べてあなたが渡された。「足元に注意」と、人形たちは同じ声で後ろの者に言い送る。日暮れまでに、まったく同じ形の踵が百ほども背中を踏んでいった。",
+          "穴の縁では、生き残ったドワーフたちが槌を握りしめて一部始終を見ていた。降りていく者はいない。やがて、焼け残ったものをまとめ始める。アノッグは最後まで縁に立ち、私たちのせいじゃないともう一度言ってくれと、弟に頼み続けていた。"
+        ],
+        "title": "照準調整用の的",
+        "reason": "８１３Ｐの試し撃ちの的にされ、最後は泥の上に渡す板になった"
+      },
+      "de": {
+        "background": [
+          "Wo der Himmel auf das Duergar-Gebirge gestürzt ist, klafft nun ein Krater, und am Grund des Kraters gibt es eine Tür. Aus ihr kamen die weißen Androiden, verbrannten halb Komra in der Zeit, die ein Brot zum Backen braucht, und gingen mit 2P wieder heim. Dass das Dorf antworten könnte, erwartet niemand. Genau deshalb stehst du jetzt mit 2B und zwei sehr wütenden Zwergenzwillingen vor dem Eingang.",
+          "Einen Türsteher haben die Puppen allerdings. 813P sitzt im Bollwerk, einem Stück Festung, das laufen gelernt hat. Seine Geschütze bestreichen jeden Stein des Vorhofs, und sein Schild soll weit Schwereres aufhalten als dich. Angerufen wirst du nicht. 813P liest eine Entfernung und eine Windstärke ab und berichtigt beides um Haaresbreite."
+        ],
+        "defeat": [
+          "Über den Vorhof kommst du nie hinaus. Das wird man in Komra am schwersten glauben. Die erste Salve nimmt dir den Boden weg, die zweite legt ihn auf dich drauf, und die dritte ist genau genommen überflüssig. „Ziel ausgeschaltet“, meldet 813P. „Visier weicht zwei Striche nach links ab. Ich würde gern nachstellen.“ Das Hauptquartier hat nichts dagegen.",
+          "Also lehnt man dich am Ende des Hofs an eine Platte, und sie stellt nach. Ein Schuss links neben dein Ohr. Einer rechts. Einer für jede Schnalle deiner Rüstung, von unten nach oben, bis die Teile in der Reihenfolge abfallen, in der du sie angelegt hast. Weiße Puppen kommen heraus, tragen dich an den Armen zwanzig Schritt weiter nach hinten und lehnen dich wieder an. Für die Einschläge haben sie kleine Fähnchen dabei. Sie brauchen sie kaum.",
+          "Als das Visier stimmt, kehrt der Alltag zurück. Vorräte müssen herein, und der Kraterboden ist vom Regen aufgeweicht. Also legt man dich quer über die schlimmste Stelle, neben ein paar Bretter. „Vorsicht, Stufe“, sagt jede zur nächsten, immer mit derselben Stimme. Bis zum Abend sind hundert genau gleiche Absätze über deinen Rücken gegangen.",
+          "Oben am Rand haben die überlebenden Zwerge zugesehen, die Hämmer in der Hand. Keiner steigt hinab. Sie packen zusammen, was nicht verbrannt ist. Anogg bleibt am längsten stehen und bittet ihren Bruder, ihr noch einmal zu sagen, dass es nicht ihre Schuld war."
+        ],
+        "title": "Zum Einschießen",
+        "reason": "813P stellte an dir ihr Visier ein, danach warst du Steg im Schlamm"
+      },
+      "fr": {
+        "background": [
+          "Là où le ciel est tombé sur les montagnes des Duergars s'ouvre maintenant un cratère, et au fond du cratère, il y a une porte. Les androïdes blancs en sont sortis, ont brûlé la moitié de Komra le temps de cuire un pain, et sont rentrés chez eux avec 2P. Personne ne s'attend à ce que le village réponde. C'est bien pour cela que vous voilà devant l'entrée, avec 2B et deux jumeaux nains très en colère.",
+          "Les pantins ont tout de même une gardienne. 813P occupe l'unité rempart, un morceau de forteresse qui a appris à bouger, dont les canons couvrent chaque pierre de l'esplanade et dont le bouclier arrête des choses bien plus lourdes que vous. Elle ne fait aucune sommation. Elle annonce une distance et la force du vent, puis les corrige d'un cheveu."
+        ],
+        "defeat": [
+          "Vous ne dépassez jamais l'esplanade. C'est ce que Komra aura le plus de mal à croire. La première salve vous retire le sol, la deuxième vous le remet sur la tête, et la troisième est, à proprement parler, superflue. « Cible à terre, annonce 813P. Le viseur tire de deux points à gauche. Je souhaiterais l'étalonner. » Le quartier général n'y voit pas d'objection.",
+          "On vous adosse donc à une dalle, tout au bout de la cour, et elle étalonne. Un tir à gauche de votre oreille. Un à droite. Un pour chaque boucle de votre armure, de bas en haut, si bien que les pièces tombent dans l'ordre où vous les aviez mises. Des pantins blancs viennent changer la distance : ils vous portent par les bras vingt pas plus loin et vous redressent. Ils ont aussi de petits drapeaux pour signaler les impacts à côté. Ils s'en servent très peu.",
+          "Une fois le viseur réglé, la base reprend ses habitudes. Il faut rentrer les vivres, et la pluie a détrempé le fond du cratère. On vous étend donc en travers du pire endroit, à côté de quelques planches. « Attention à la marche », dit chacun au suivant, toujours de la même voix. Au soir, cent talons parfaitement identiques vous sont passés sur le dos.",
+          "Là-haut, sur le bord, les Nains survivants ont tout regardé, le marteau à la main. Personne ne descend. Ils se mettent à emballer ce qui n'a pas brûlé. Anogg reste la dernière, et demande à son frère de lui répéter que ce n'était pas leur faute."
+        ],
+        "title": "Cible d'étalonnage",
+        "reason": "813P a réglé son viseur sur vous, puis on vous a posé sur la boue"
+      },
+      "zh": {
+        "background": [
+          "天塌下来砸在侏儒山脉的那一天，留下了一个大坑，坑底有一扇门。白色人造人就是从那儿出来的。一炉面包还没烤好，它们已经烧掉了半个古姆拉村，然后带着2P打道回府。没有人想到村子会还手，正因为如此，你、2B和一对怒气冲天的矮人双胞胎，此刻才会站在门口。",
+          "人偶们倒也有个看门的。813P坐在据点防卫装置里，那简直是一块学会了走路的要塞，炮口罩住前庭的每一块石头，护盾是用来挡住比你重得多的东西的。她没有喝问来者何人，只是报出一个距离、一个风速，然后又修正了头发丝那么一点。"
+        ],
+        "defeat": [
+          "你始终没能走出那片前庭。古姆拉村的人最难相信的，恐怕就是这一点。第一轮齐射掀掉了你脚下的地面，第二轮又把地面盖在了你头上，至于第三轮，严格说来没有必要。“目标已倒下，”813P报告，“瞄准具偏左两格，申请校准。”司令部没有意见。",
+          "于是他们把你靠在前庭尽头的石板上，开始校准。左耳边一枪，右耳边一枪，再从下往上，铠甲上每个搭扣一枪。甲片一块块往下掉，顺序跟你穿上去的时候一模一样。白色人偶们出来调整距离，架着你的胳膊往后搬二十步，再重新靠好。他们还备了小旗子，专门用来标示打偏的地方，几乎没怎么派上用场。",
+          "瞄准具调好了，基地又恢复了日常。物资得往里运，可坑底让雨水泡得稀烂，他们便把你横在最泥泞的那一段，跟几块木板并排。“小心脚下。”人偶们用同一个嗓音，一个接一个地提醒后面的人。到了傍晚，已经有上百只一模一样的鞋跟从你背上踩过去了。",
+          "坑沿上，活下来的矮人们攥着锤子，从头看到了尾。没有一个人下去。他们开始收拾没被烧掉的家当。阿诺古一直站在坑边，直到别人都走了，还在央求弟弟再对她说一遍：这不是我们的错。"
+        ],
+        "title": "校准用靶",
+        "reason": "813P拿你校准了瞄准具，然后你被铺在泥地上当了踏板"
+      }
+    }
+  },
+  {
+    "battles": [2147644816],
+    "note": "the Puppets' Bunker, boss 2 - 724P-operated superior flight unit (A-lpha) with two sister craft",
+    "text": {
+      "en": {
+        "background": [
+          "Behind the gate the base goes down like a well, and whoever falls here falls for a long time. 2B has led you across walkways and dead lifts toward the heart of the place, where 2P must be hiding. Somewhere below they are already repairing what you broke above. The attack on Komra lasted minutes. The next one, 2B says, will not last that long.",
+          "The hangar is the last room with a sky. Three flight units drop out of it in formation, faster than anything that ever flew over Kholusia, and the first of them, marked A-lpha, is flown by 724P. These are the craft that set fire to the village from the air. The pilots do not speak to you. They only speak to each other, in numbers, and they sound very much as though they were looking forward to this."
+        ],
+        "defeat": [
+          "One of them alone you could have fought. They are never alone. While you turn toward the first, the second has already passed, and the third is where you meant to step. A wing clips you and sends you up, and before you can come down somebody has decided that you should not. 724P calls a number. The next unit takes you on its nose and sends you on.",
+          "It turns into an exercise, and the exercise goes on for most of an hour. High pass, low pass, around the crane and through the open bay door. They count aloud. The record stands at thirty-one when B-eta misjudges a turn and you go into the wall, and there is a brief dispute over the channel as to whether the wall counts. Something drops off you at every exchange. Far below, dwarven children who have climbed the rim to look see bits of armor come twinkling out of the clouds.",
+          "Finally they need their hands free for their work. They hook you by the collar to A-lpha's landing gear and fly over Komra once more, slowly this time. No bombs. They only want to see whether anybody down there will still shoot. The foreman lowers his crossbow when he recognizes the boots.",
+          "On the return leg the hook gives way over the sea. 724P records one item of ballast lost and, as it changes the trim, asks the hangar for another."
+        ],
+        "title": "Thirty-One Passes",
+        "reason": "Three flight units threw you back and forth and kept count"
+      },
+      "ja": {
+        "background": [
+          "門の先で、基地は井戸のように下へ延びていた。ここで足を踏み外せば、長いこと落ち続けることになる。２Ｂは空中回廊と止まった昇降機を伝い、あなたを中枢へ導く。２Ｐはその奥にいるはずだ。下では、上であなたが壊したものの修理がもう始まっている。コメラへの襲撃は数分で終わった。次はそんなにかからない、と２Ｂは言う。",
+          "格納庫は、空のある最後の部屋だった。その空から三機の飛行ユニットが編隊を組んで降ってくる。コルシア島の空を飛んだどんなものより速い。先頭の機体、Ａ－ｌｐｈａを操るのは７２４Ｐ。村に火を放ったのは、この三機だ。操縦者たちは、あなたには話しかけてこない。互いに数字だけで言葉を交わし、そしてどう聞いても、楽しみにしていた。"
+        ],
+        "defeat": [
+          "一機だけなら、戦いようもあった。だが決して一機にはならない。先頭へ向き直った隙に二機目はもう通り過ぎ、三機目は、踏み出そうとした場所にいる。翼の端に跳ね上げられ、体が宙に浮いた。落ちるより先に、落とさないと誰かが決めたらしい。７２４Ｐが数字を読み上げ、次の機体が機首であなたを受けて、隣へ送る。",
+          "やがてそれは訓練になり、訓練は一時間近く続いた。高く送り、低く送り、起重機を回り、開いた扉をくぐらせる。声に出して数えている。記録は三十一。二番機が旋回を誤ってあなたが壁にぶつかり、壁に当たった分を数に入れるかどうかで、通信が少し揉めた。受け渡しのたびに何かが外れて落ちる。穴の縁へ登ったドワーフの子供たちは、雲の中から鎧の欠片がきらきらと降ってくるのを見た。",
+          "さすがに仕事の時間が来た。三機はあなたの襟を降着脚に引っかけ、もう一度コメラの上を飛ぶ。今度はゆっくりと。爆弾は落とさない。下にまだ撃ってくる者がいるか、確かめたいだけだ。親方は、ぶら下がった長靴に見覚えがあると気づいて、弩を下ろした。",
+          "帰り道、海の上で鉤が外れた。７２４Ｐは「重り一点、喪失」と記録する。それから、機体の釣り合いが狂うので代わりをひとつ用意してほしい、と格納庫に頼んだ。"
+        ],
+        "title": "連続三十一回",
+        "reason": "三機の飛行ユニットに空中で回され、回数まで数えられた"
+      },
+      "de": {
+        "background": [
+          "Hinter dem Tor geht es in der Festung hinab wie in einem Brunnen, und wer hier fällt, der fällt lange. 2B führt dich über Stege und tote Aufzüge zum Herzen der Anlage, wo sich 2P verbergen muss. Unten reparieren sie schon, was du oben zerbrochen hast. Der Angriff auf Komra hat Minuten gedauert. Der nächste, sagt 2B, wird nicht so lange brauchen.",
+          "Der Hangar ist der letzte Raum mit einem Himmel. Aus ihm stoßen drei Flugeinheiten in Formation herab, schneller als alles, was je über Kholusia flog. Die vorderste, A-lpha, steuert 724P. Diese Maschinen haben das Dorf aus der Luft in Brand gesteckt. Mit dir reden die Pilotinnen nicht. Sie reden nur miteinander, in Zahlen, und es klingt ganz danach, als hätten sie sich auf dich gefreut."
+        ],
+        "defeat": [
+          "Eine allein hättest du bekämpfen können. Aber sie sind nie allein. Während du dich zur ersten umdrehst, ist die zweite schon vorbei, und die dritte ist dort, wo du hintreten wolltest. Eine Tragfläche erwischt dich und wirft dich hoch, und noch ehe du wieder herunterkommst, hat jemand beschlossen, dass du oben bleibst. 724P ruft eine Zahl. Die nächste Maschine nimmt dich auf die Nase und gibt dich weiter.",
+          "Daraus wird eine Übung, und die Übung dauert fast eine Stunde. Hoch zugespielt, flach zugespielt, um den Kran herum und durch das offene Hangartor. Sie zählen laut mit. Der Rekord steht bei einunddreißig, als B-eta sich in einer Kurve verschätzt und du in der Wand landest. Kurz wird über Funk gestritten, ob die Wand mitzählt. Bei jeder Übergabe löst sich etwas von dir. Zwergenkinder, die auf den Kraterrand geklettert sind, sehen Rüstungsteile glitzernd aus den Wolken fallen.",
+          "Irgendwann ruft die Arbeit. Sie haken dich mit dem Kragen an A-lphas Fahrwerk und fliegen noch einmal über Komra, diesmal langsam. Ohne Bomben. Sie wollen nur sehen, ob dort unten noch jemand schießt. Der Vorarbeiter lässt die Armbrust sinken, als er die Stiefel erkennt.",
+          "Auf dem Rückweg gibt über dem Meer der Haken nach. 724P verzeichnet den Verlust von einem Stück Ballast und bittet den Hangar um Ersatz, weil die Maschine sonst nicht mehr gerade liegt."
+        ],
+        "title": "Einunddreißig Pässe",
+        "reason": "Drei Flugeinheiten spielten sich dich zu und zählten laut mit"
+      },
+      "fr": {
+        "background": [
+          "Derrière la porte, la base s'enfonce comme un puits, et qui tombe ici tombe longtemps. Par des passerelles et des monte-charges morts, 2B vous mène vers le cœur des installations, où 2P doit se cacher. En bas, on répare déjà ce que vous avez cassé en haut. L'attaque de Komra a duré quelques minutes. La prochaine, dit 2B, sera plus courte.",
+          "Le hangar est la dernière salle qui ait un ciel. Trois modules de vol en tombent en formation, plus rapides que tout ce qui a jamais volé au-dessus de Kholusia. Celui de tête, A-lpha, est piloté par 724P. Ce sont eux qui ont incendié le village depuis les airs. Les pilotes ne vous adressent pas la parole. Elles ne se parlent qu'entre elles, en chiffres, et tout indique qu'elles attendaient ce moment avec plaisir."
+        ],
+        "defeat": [
+          "Une seule, vous auriez pu la combattre. Elles ne sont jamais seules. Le temps de faire face à la première, la deuxième est déjà passée, et la troisième se trouve là où vous alliez poser le pied. Une aile vous accroche et vous envoie en l'air, et avant que vous ne retombiez, quelqu'un a décidé que vous ne retomberiez pas. 724P annonce un chiffre. L'appareil suivant vous cueille du nez et vous expédie plus loin.",
+          "Cela devient un exercice, et l'exercice dure près d'une heure. Passe haute, passe basse, autour de la grue, par la porte ouverte du hangar. Elles comptent à voix haute. Le record est à trente et un quand B-eta rate son virage et que vous finissez dans le mur ; on discute un instant sur les ondes pour savoir si le mur compte. À chaque passe, quelque chose se détache de vous. Les enfants nains grimpés au bord du cratère voient des bouts d'armure scintillants tomber des nuages.",
+          "Il faut bien que le travail reprenne. Elles vous accrochent par le col au train d'atterrissage d'A-lpha et survolent Komra encore une fois, lentement. Pas de bombes. Elles veulent seulement voir si quelqu'un, en bas, tire encore. Le porion abaisse son arbalète en reconnaissant les bottes.",
+          "Au retour, le crochet cède au-dessus de la mer. 724P consigne la perte d'un élément de lest et, comme l'appareil penche désormais, demande au hangar de lui en fournir un autre."
+        ],
+        "title": "Trente et une passes",
+        "reason": "Trois modules de vol ont joué à la balle avec vous en comptant les passes"
+      },
+      "zh": {
+        "background": [
+          "过了大门，基地就像一口井似的往下延伸，在这里失足的人，要掉上很久很久。2B领着你走过空中栈桥，爬过停运的升降机，一路通往中枢，2P想必就藏在那里。你在上面打坏的东西，底下已经开始修了。袭击古姆拉村，他们只用了几分钟。下一次，2B说，用不了那么久。",
+          "机库是最后一间有天空的屋子。三台飞行装置排成编队从那片天空里俯冲下来，比珂露西亚岛上空飞过的任何东西都快。领头的那台标着A-lpha，驾驶员是724P。从空中放火烧村子的，正是它们。驾驶员们不跟你搭话，只在彼此之间报数字，而且听那语气，分明早就盼着这一刻了。"
+        ],
+        "defeat": [
+          "要是只有一台，你还能打一打。可它们从来不会只有一台。你刚转向第一台，第二台已经掠过去了，第三台正停在你准备落脚的地方。机翼一扫，你飞上了半空，还没等往下掉，就有人决定不让你掉下来。724P报出一个数字，另一台用机头把你接住，又传了出去。",
+          "后来这就成了训练，一练练了将近一个钟头。高传，低传，绕过吊车，穿过敞开的库门。她们大声数着数。纪录停在三十一次，因为B-eta转弯时估错了距离，你撞在了墙上，通讯里还为撞墙算不算数争了几句。每传一次，你身上就掉一样东西。爬到坑沿上张望的矮人小孩，看见一片片铠甲闪着光从云里落下来。",
+          "活儿总归还是要干的。她们把你的衣领挂在A-lpha的起落架上，又飞了一趟古姆拉村，这回飞得很慢，也没有扔炸弹，只是想看看底下还有没有人会开火。工头认出了那双靴子，放下了手里的弩。",
+          "回程时，飞到海上，钩子松了。724P在记录里写道：遗失配重一件。接着她通知机库再准备一件，因为少了这点分量，飞起来有点歪。"
+        ],
+        "title": "连传三十一次",
+        "reason": "三台飞行装置把你在半空中传来传去，还大声报数"
+      }
+    }
+  },
+  {
+    "battles": [2147710352],
+    "note": "the Puppets' Bunker, boss 3 - the Compound",
+    "text": {
+      "en": {
+        "background": [
+          "At the very bottom of the bunker there are no more guards. There is a hall full of white figures that have not been finished. Some have no eyes yet. Some share an arm. These are the sisters of the androids that burned Komra, and when you come in with 2B they turn toward the sound, and begin to lean on one another like sleepers in a cold room.",
+          "2B says they are only shells and that it is kinder to be quick. By then they have run together. The Compound stands up out of the heap, white and faceless and very large, and it moves as if a hundred different people were trying to remember how to walk. 2P is behind it somewhere. The only way to her leads through them."
+        ],
+        "defeat": [
+          "It does not want to hurt you. That is the worst that can be said of it. It wants you to come in. Wherever you strike, the white mass gives way and takes hold of your wrist, your sleeve, your ankle, and passes you inward from hand to hand. They feel your face with great interest. None of them has one, and they have been waiting so long.",
+          "All along the huge body the blank heads begin to practice. They open their mouths the way you opened yours. They try out your frown, they try your fear, which they get right at the first attempt, and soon there are a hundred of you, all wearing the look you had when you understood. Out of each mouth comes the last word you said. 2B has to listen to it in chorus. She cuts until her sword is blunt.",
+          "The Compound has no use for armor, as it chafes between the bodies. It sweats your gear out through its back, a gauntlet, a boot, a shoulder plate, and leaves a trail behind it as it starts up the long shaft toward the light. It has remembered how to walk. It walks like you.",
+          "Konogg hears your voice from the crater that night, then hears it again from a bit to the left, and then from everywhere. “Come down,” it says. “It's all right. Come down.” By morning Komra is empty, the mead still on the tables, and the thing in the crater has learned a hundred and forty new faces."
+        ],
+        "title": "One Face Among Hundreds",
+        "reason": "The Compound drew you in and taught all its empty faces to look like you"
+      },
+      "ja": {
+        "background": [
+          "基地のいちばん底に、番兵はもういなかった。あるのは、まだ出来上がっていない白い人形で埋まった広間だけだ。目のないものがいる。腕を一本、ふたりで分け合っているものがいる。コメラを焼いたアンドロイドたちの姉妹だ。あなたと２Ｂの足音に、彼女たちは一斉に顔を向け、寒い部屋で眠る者たちのように、互いに寄りかかり始めた。",
+          "あれはただの抜け殻だ、早く終わらせてやるほうが親切だ、と２Ｂは言う。だがその間に、人形たちはひとつに溶け合っていた。顔のない、白く巨大なものが立ち上がる。百人がそれぞれ別々に、歩き方を思い出そうとしているような動きだった。この奥のどこかに２Ｐがいる。道は、彼女たちの中を通るほかにない。"
+        ],
+        "defeat": [
+          "傷つけようとしているのではない。それが何よりも悪かった。ただ、中へ入ってきてほしいのだ。どこへ斬り込んでも白い塊は柔らかく沈み、手首を、袖を、足首を掴んで、手から手へと奥へ送っていく。指先が、珍しそうにあなたの顔を撫でた。彼女たちにはまだ、顔がない。ずっと待っていたのだ。",
+          "巨体のあちこちで、のっぺりした頭が稽古を始めた。あなたが口を開けたように、口を開ける。しかめ面を試し、怯えた顔を試す。怯えた顔は、一度で上手にできた。やがて百人のあなたが、負けたと悟ったあの瞬間の表情で並んだ。どの口からも、あなたの最後のひと言が漏れてくる。２Ｂはその合唱を聞かされながら、刃が潰れるまで斬り続けた。",
+          "鎧は体の間で擦れるので、要らないらしい。籠手が、長靴が、肩当てが、背中から汗のように滲み出ては落ちる。それを点々と残しながら、人形の塊は光の差すほうへ、長い竪穴を登り始めた。歩き方は思い出せたようだ。あなたの歩き方だった。",
+          "その夜、コノッグは大穴の底からあなたの声を聞いた。少し左からも聞こえた。それから、四方八方から聞こえた。「降りておいで。もう大丈夫。降りておいで」。朝のコメラには誰もいなかった。卓の上には蜂蜜酒が残っている。穴の中のものは、新しい顔を百四十ほど覚えていた。"
+        ],
+        "title": "百人分のあなたの顔",
+        "reason": "人形の塊に呑まれ、顔のない頭がみなあなたの顔を覚えた"
+      },
+      "de": {
+        "background": [
+          "Ganz unten in der Festung gibt es keine Wachen mehr. Es gibt nur eine Halle voller weißer Gestalten, die nicht fertig geworden sind. Manche haben noch keine Augen. Manche teilen sich einen Arm. Es sind die Schwestern der Androiden, die Komra verbrannt haben. Als du mit 2B eintrittst, wenden sie sich dem Geräusch zu und beginnen, sich aneinanderzulehnen wie Schlafende in einem kalten Zimmer.",
+          "Es seien nur Hüllen, sagt 2B, und es sei gnädiger, wenn es schnell geht. Da sind sie schon ineinandergeflossen. Der Puppenklumpen richtet sich auf, weiß, gesichtslos und riesig, und er bewegt sich, als versuchten hundert Leute gleichzeitig, sich daran zu erinnern, wie man geht. Irgendwo dahinter ist 2P. Der einzige Weg zu ihr führt durch sie hindurch."
+        ],
+        "defeat": [
+          "Der Klumpen will dir nicht wehtun. Das ist das Schlimmste, was man über ihn sagen kann. Er will, dass du hereinkommst. Wo immer du zuschlägst, gibt die weiße Masse nach, fasst dich am Handgelenk, am Ärmel, am Knöchel und reicht dich von Hand zu Hand nach innen. Finger betasten neugierig dein Gesicht. Keine von ihnen hat eins, und sie haben so lange gewartet.",
+          "Überall auf dem riesigen Leib fangen die leeren Köpfe an zu üben. Sie öffnen den Mund, wie du ihn geöffnet hast. Sie probieren dein Stirnrunzeln aus und dann deine Angst, die sie auf Anhieb treffen. Bald gibt es dich hundertmal, immer mit der Miene, mit der du begriffen hast, dass es vorbei ist. Aus jedem Mund kommt dein letztes Wort. 2B muss es sich im Chor anhören. Sie schlägt zu, bis ihr Schwert stumpf ist.",
+          "Für Rüstungen hat der Klumpen keine Verwendung, sie scheuern zwischen den Leibern. Er schwitzt deine Sachen am Rücken aus, einen Handschuh, einen Stiefel, ein Schulterstück, und zieht sie als Spur hinter sich her, während er den langen Schacht zum Licht hinaufsteigt. Ihm ist wieder eingefallen, wie man geht. Er geht wie du.",
+          "In dieser Nacht hört Konogg deine Stimme aus dem Krater, dann noch einmal ein Stück weiter links, dann von überall. „Komm herunter“, sagt sie. „Es ist alles gut. Komm herunter.“ Am Morgen ist Komra leer, der Met steht noch auf den Tischen, und das Ding im Krater hat hundertvierzig neue Gesichter gelernt."
+        ],
+        "title": "Hundertmal dein Gesicht",
+        "reason": "Der Puppenklumpen nahm dich auf, und jede Puppe trägt nun deine Miene"
+      },
+      "fr": {
+        "background": [
+          "Tout en bas de la base, il n'y a plus de gardes. Il n'y a qu'une salle remplie de silhouettes blanches que l'on n'a pas terminées. Certaines n'ont pas encore d'yeux. D'autres se partagent un bras. Ce sont les sœurs des androïdes qui ont brûlé Komra. Quand vous entrez avec 2B, elles se tournent vers le bruit et commencent à s'appuyer les unes sur les autres, comme des dormeurs dans une chambre froide.",
+          "2B dit que ce ne sont que des coquilles vides et qu'il est plus charitable de faire vite. Mais elles se sont déjà fondues ensemble. L'agglomérat se dresse, blanc, sans visage, immense, et il bouge comme si cent personnes essayaient en même temps de se rappeler comment on marche. 2P est quelque part derrière. Le seul chemin passe au travers d'elles."
+        ],
+        "defeat": [
+          "Il ne vous veut aucun mal, et c'est ce qu'on peut en dire de pire. Il veut que vous entriez. Où que vous frappiez, la masse blanche s'enfonce, saisit un poignet, une manche, une cheville, et vous fait passer de main en main vers l'intérieur. Des doigts tâtent votre visage avec un vif intérêt. Aucune d'elles n'en a, et elles attendent depuis si longtemps.",
+          "Sur tout ce corps énorme, les têtes lisses se mettent à répéter. Elles ouvrent la bouche comme vous avez ouvert la vôtre. Elles essaient votre froncement de sourcils, puis votre peur, réussie du premier coup, et bientôt il y a cent fois votre visage, avec l'expression exacte que vous avez eue en comprenant. De chaque bouche sort votre dernier mot. 2B doit l'écouter en chœur. Elle tranche jusqu'à ce que sa lame ne coupe plus.",
+          "L'armure ne l'intéresse pas, cela frotte entre les corps. Il rejette vos affaires par le dos, un gantelet, une botte, une épaulière, et les sème derrière lui en gravissant le long puits vers la lumière. Il s'est rappelé comment on marche. Il marche comme vous.",
+          "Cette nuit-là, Konogg entend votre voix monter du cratère, puis l'entend encore, un peu plus à gauche, puis de partout. « Descendez, dit-elle. Tout va bien. Descendez. » Au matin, Komra est vide, l'hydromel est encore sur les tables, et la chose du cratère connaît cent quarante visages de plus."
+        ],
+        "title": "Cent fois votre visage",
+        "reason": "L'agglomérat vous a absorbé, et chaque pantin a appris votre visage"
+      },
+      "zh": {
+        "background": [
+          "基地的最底层已经没有守卫了，只有一间大厅，里面站满了还没做完的白色人形。有的还没有眼睛，有的两个人共用一条胳膊。她们是烧毁古姆拉村的那些人造人的姐妹。你和2B一踏进去，她们便循着声音转过脸来，然后一个个互相倚靠，仿佛睡在寒冷屋子里的人们。",
+          "2B说，那不过是些空壳，下手快一点才是仁慈。可是说话间，她们已经融到了一起。融合的人偶群站了起来，通体雪白，没有面孔，大得惊人，动起来像是有一百个人在各自回想该怎么走路。2P就在这后面的某个地方，而唯一的路，要从她们中间穿过去。"
+        ],
+        "defeat": [
+          "它并不想伤害你，最糟的就是这一点。它只是想让你进去。不管你往哪儿砍，白色的躯体都软软地陷下去，捉住你的手腕、你的袖子、你的脚踝，一双手递给一双手，把你往里面送。有许多手指好奇地摸着你的脸。她们谁都没有脸，而她们已经等了太久太久。",
+          "在那巨大的身躯上，一颗颗光秃秃的脑袋开始练习。你刚才怎么张嘴，它们就怎么张嘴。它们试着皱眉，又试着做出你害怕的样子，后一种一学就会。没过多久，上百个你排在那里，个个都是你明白自己完了的那一刻的表情。每一张嘴里都吐出你说过的最后一句话。2B只能听着这场合唱，一直砍到刀刃卷了口。",
+          "铠甲夹在身体之间硌得慌，它用不着。护手、靴子、肩甲，一样样从它背上渗出来，掉在地上，沿路留了一串。它顺着长长的竖井，朝有光的地方爬去。它想起该怎么走路了。那是你走路的样子。",
+          "那天夜里，科诺古听见你的声音从大坑里传来，接着又从稍微偏左的地方传来，再后来，四面八方都是。“下来吧，”那声音说，“没事了，下来吧。”第二天早上，古姆拉村一个人也没有了，桌上的蜂蜜酒还摆着。坑里的那个东西，又学会了一百四十张新面孔。"
+        ],
+        "title": "上百张你的脸",
+        "reason": "被融合的人偶群拉了进去，它们全都学会了你的表情"
+      }
+    }
+  }
+]

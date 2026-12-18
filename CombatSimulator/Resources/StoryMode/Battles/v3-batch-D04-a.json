@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549226
+    ],
+    "note": "Warrior of Light; the Lost City of Amdapor, the first plaza; Achamoth, insect demon",
+    "text": {
+      "en": {
+        "title": "Carried by the Swarm",
+        "reason": "Achamoth’s swarm carried you across the plaza into the fountain",
+        "background": [
+          "You are the Warrior of Light, whose name is known in every land of Eorzea. Beneath the ruins of Amdapor lies a second, older city, the Lost City. A cult has broken its seals to wake the demons sleeping there. You go down to stop them before the demons rise. In the first plaza, the demon Achamoth waits. It looks like a huge insect, and clouds of smaller insects fly at its call. If you lose, the cult reaches the next seal."
+        ],
+        "defeat": [
+          "Achamoth sprays poison from its body, and your skin burns. Its swarm covers your eyes and gets into your helmet. Its long legs strike you from both sides. You fall on the stones of the plaza and cannot rise.",
+          "Achamoth clicks its jaws. The swarm comes down on you, thousands of small insects. They crawl under your arms, your legs and your cloak. Then they lift. Slowly you rise off the ground, carried by the beating of their wings.",
+          "They carry you around the plaza, low over the stones and then high near the broken columns. You cannot reach anything to hold on to. Every time they grow tired, they let you drop a little, then catch you again just above the ground. The cultists stop their work to watch and laugh. Achamoth clicks again. The swarm flies to the old fountain in the middle of the plaza and lets you go. You fall into the green water. When you crawl to the edge, the swarm lifts you again, carries you once more around the plaza and drops you back into the fountain."
+        ]
+      },
+      "ja": {
+        "title": "虫の群れに運ばれて",
+        "reason": "アカモートの虫の群れがあなたを広場じゅう運び回し、噴水に落とした",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼアのどの国でも知られている。アムダプールの廃墟の下には、もっと古いもう一つの都、失われた都がある。ある教団がその封印を破り、そこで眠る妖異を目覚めさせようとしている。あなたは妖異がよみがえる前に彼らを止めるため、地下へ下りる。最初の広場では、妖異アカモートが待っている。巨大な虫のような姿で、呼べば小さな虫の雲が飛んでくる。負ければ、教団は次の封印にたどり着く。"
+        ],
+        "defeat": [
+          "アカモートは体から毒をふき出し、あなたの肌が焼ける。虫の群れがあなたの目をふさぎ、かぶとの中にまで入りこむ。長い足が両側からあなたを打つ。あなたは広場の石の上に倒れ、起き上がれない。",
+          "アカモートがあごを鳴らす。虫の群れがあなたの上に下りてくる。何千もの小さな虫だ。虫たちはあなたの腕の下に、足の下に、マントの下にはいこむ。それからいっせいに持ち上げる。羽音に運ばれて、あなたはゆっくりと地面からうき上がる。",
+          "虫たちはあなたを運んで広場を回る。石の上を低く、こわれた柱の近くを高く。つかまるものには手が届かない。疲れると、虫たちはあなたを少し落とし、地面のすぐ上でまた受け止める。教団の者たちは作業の手を止めて見物し、笑う。アカモートがまたあごを鳴らす。群れは広場の真ん中の古い噴水まで飛び、あなたを放す。あなたは緑色の水の中に落ちる。ふちまではっていくと、群れはまたあなたを持ち上げ、もう一度広場を回って、噴水に落とす。"
+        ]
+      },
+      "de": {
+        "title": "Vom Schwarm getragen",
+        "reason": "Achamoths Schwarm trug dich über den Platz und warf dich in den Brunnen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, und dein Name ist in jedem Land Eorzeas bekannt. Unter den Ruinen von Amdapor liegt eine zweite, ältere Stadt, die verlorene Stadt. Ein Kult hat ihre Siegel gebrochen, um die dort schlafenden Dämonen zu wecken. Du steigst hinab, um ihn aufzuhalten, bevor die Dämonen erwachen. Auf dem ersten Platz wartet der Dämon Achamoth. Er sieht aus wie ein riesiges Insekt, und auf seinen Ruf fliegen Wolken kleinerer Insekten herbei. Wenn du verlierst, erreicht der Kult das nächste Siegel."
+        ],
+        "defeat": [
+          "Achamoth sprüht Gift aus seinem Körper, und deine Haut brennt. Sein Schwarm bedeckt deine Augen und kriecht in deinen Helm. Seine langen Beine schlagen dich von beiden Seiten. Du fällst auf die Steine des Platzes und kommst nicht hoch.",
+          "Achamoth klickt mit den Kiefern. Der Schwarm senkt sich auf dich, Tausende kleiner Insekten. Sie kriechen unter deine Arme, deine Beine und deinen Umhang. Dann heben sie an. Langsam steigst du vom Boden auf, getragen vom Schlagen ihrer Flügel.",
+          "Sie tragen dich über den Platz, tief über die Steine und dann hoch an die zerbrochenen Säulen. Du erreichst nichts, woran du dich halten kannst. Wenn sie müde werden, lassen sie dich ein Stück fallen und fangen dich knapp über dem Boden wieder auf. Die Kultisten hören mit ihrer Arbeit auf, sehen zu und lachen. Achamoth klickt wieder. Der Schwarm fliegt zum alten Brunnen in der Mitte des Platzes und lässt dich los. Du fällst in das grüne Wasser. Als du zum Rand kriechst, hebt der Schwarm dich wieder hoch, trägt dich noch einmal über den Platz und wirft dich zurück in den Brunnen."
+        ]
+      },
+      "fr": {
+        "title": "Portée par l’essaim",
+        "reason": "L’essaim d’Achamoth vous a promenée sur la place puis jetée dans la fontaine",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et votre nom est connu dans tous les pays d’Éorzéa. Sous les ruines d’Amdapor se trouve une deuxième cité, plus ancienne, la Cité perdue. Une secte a brisé ses sceaux pour réveiller les démons qui y dorment. Vous descendez pour l’arrêter avant que les démons ne se lèvent. Sur la première place, le démon Achamoth attend. Il ressemble à un insecte énorme, et des nuées de petits insectes volent à son appel. Si vous perdez, la secte atteindra le sceau suivant."
+        ],
+        "defeat": [
+          "Achamoth crache du poison de son corps, et votre peau brûle. Son essaim couvre vos yeux et entre dans votre casque. Ses longues pattes vous frappent des deux côtés. Vous tombez sur les pierres de la place et vous ne pouvez plus vous relever.",
+          "Achamoth fait claquer ses mâchoires. L’essaim descend sur vous, des milliers de petits insectes. Ils se glissent sous vos bras, sous vos jambes et sous votre cape. Puis ils soulèvent. Lentement, vous quittez le sol, portée par le battement de leurs ailes.",
+          "Ils vous portent autour de la place, bas au-dessus des pierres, puis haut près des colonnes brisées. Vous ne pouvez rien attraper. Quand ils se fatiguent, ils vous laissent tomber un peu, puis vous rattrapent juste au-dessus du sol. Les membres de la secte arrêtent leur travail pour regarder et rire. Achamoth claque encore. L’essaim vole jusqu’à la vieille fontaine au milieu de la place et vous lâche. Vous tombez dans l’eau verte. Quand vous rampez jusqu’au bord, l’essaim vous soulève de nouveau, vous fait faire encore le tour de la place et vous rejette dans la fontaine."
+        ]
+      },
+      "zh": {
+        "title": "被虫群抬走",
+        "reason": "阿卡莫特的虫群把你抬着在广场上转圈，然后扔进了喷泉",
+        "background": [
+          "你是光之战士，艾欧泽亚的每一个国家都知道你的名字。在阿姆达普尔的废墟下面，还有一座更古老的城市，叫失落之都。一个邪教打破了那里的封印，要唤醒睡在那里的妖异。你下去阻止他们，不能让妖异醒来。在第一座广场上，妖异阿卡莫特在等着。它的样子像一只巨大的虫子，它一叫，就有一团团小虫子飞过来。你要是输了，邪教就会到达下一道封印。"
+        ],
+        "defeat": [
+          "阿卡莫特从身上喷出毒液，烧得你皮肤生疼。它的虫群盖住了你的眼睛，钻进了你的头盔。它的长腿从两边打你。你倒在广场的石板上，起不来了。",
+          "阿卡莫特咔嗒咔嗒地动着下颚。虫群朝你落下来，成千上万只小虫子。它们钻到你的胳膊下面、腿下面、披风下面，然后一起往上抬。在一片翅膀的扑扇声里，你慢慢地离开了地面。",
+          "它们抬着你在广场上转圈，一会儿贴着石板飞，一会儿飞到断掉的柱子那么高。你什么也抓不到。它们飞累了，就让你往下掉一点，在快碰到地面的时候再接住你。邪教徒们停下手里的活，看着你笑。阿卡莫特又咔嗒响了一声。虫群飞到广场中间的旧喷泉上方，松开了你。你掉进了绿色的水里。你刚爬到池边，虫群又把你抬起来，再绕着广场转一圈，又把你扔回喷泉里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614762
+    ],
+    "note": "Warrior of Light; the Lost City of Amdapor, the old palace hall; winged lion, stone guardian come alive",
+    "text": {
+      "en": {
+        "title": "Face the Wall",
+        "reason": "The winged lion made you stand facing the wall like a punished child",
+        "background": [
+          "You are the Warrior of Light. You have passed the first plaza of the Lost City under Amdapor, where the insect demon Achamoth fell. The cult goes deeper to break the last seal. In the hall of the old palace stands a winged lion, a stone guardian that has come alive with demon power. It guards the hall for its long-dead king, and it treats everyone who enters as a badly behaved child. If you lose, you cannot reach the last seal."
+        ],
+        "defeat": [
+          "The winged lion beats its stone wings, and the wind throws you across the hall. It leaps on you and its paw knocks your weapon away. Its roar shakes dust from the ceiling. Its tail strikes your legs, and you fall and cannot rise.",
+          "The winged lion looks down at you like a stern teacher. It takes your collar in its jaws, carries you to the corner of the hall and sets you on your feet with your face to the wall. Your nose almost touches the stone. When your knees give way, it pushes you back up with its head.",
+          "You stand in the corner. You hear the cultists walking past behind you, going deeper. You turn your head to look. The lion's paw taps the back of your head, and you face the wall again. You try to sit down. The lion growls, and its nose pushes you up. The hours pass. Your legs shake. Once you lean your forehead on the wall to rest. The lion taps your head and you stand straight again. It lies down in the middle of the hall and watches your back. It will let you leave the corner when its king says so, and its king has been dead for a thousand years."
+        ]
+      },
+      "ja": {
+        "title": "壁を向いて立て",
+        "reason": "ウィングドライオンはあなたを、しかられた子どものように壁に向かって立たせた",
+        "background": [
+          "あなたは光の戦士だ。あなたはアムダプールの下の失われた都で、最初の広場を越え、虫の妖異アカモートを倒した。教団は最後の封印を破るため、さらに奥へ進んでいる。古い宮殿の広間には、ウィングドライオンが立っている。妖異の力で動きだした石の番人だ。とうの昔に死んだ王のために広間を守り、入ってくる者をみな、行儀の悪い子どものように扱う。負ければ、最後の封印にはたどり着けない。"
+        ],
+        "defeat": [
+          "ウィングドライオンが石の翼を打つと、風があなたを広間の向こうへ吹き飛ばす。獅子はあなたに飛びかかり、前足で武器をはじき飛ばす。ほえ声で天井からほこりが落ちる。尾があなたの足を打ち、あなたは倒れて起き上がれない。",
+          "ウィングドライオンは、きびしい先生のようにあなたを見下ろす。あなたのえりをくわえて広間のすみへ運び、壁に顔を向けさせて立たせる。鼻が石にふれそうだ。ひざがくずれると、獅子は頭であなたを押し上げる。",
+          "あなたはすみに立っている。後ろを、教団の者たちが奥へ歩いていく音がする。あなたは首を回して見ようとする。獅子の前足があなたの後頭部をこつんとたたき、あなたはまた壁を向く。座ろうとすると、獅子がうなり、鼻であなたを押し上げる。何時間もたつ。足がふるえる。一度、休もうとしてひたいを壁につける。獅子が頭をたたき、あなたはまたまっすぐ立つ。獅子は広間の真ん中に寝そべり、あなたの背中を見張る。王がよいと言うまで、獅子はあなたをすみから出さない。その王は千年前に死んでいる。"
+        ]
+      },
+      "de": {
+        "title": "Gesicht zur Wand",
+        "reason": "Der Schwingenlöwe stellte dich wie ein bestraftes Kind in die Ecke",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den ersten Platz der verlorenen Stadt unter Amdapor hinter dir, wo der Insektendämon Achamoth fiel. Der Kult geht tiefer, um das letzte Siegel zu brechen. In der Halle des alten Palastes steht ein Schwingenlöwe, ein steinerner Wächter, den Dämonenkraft lebendig gemacht hat. Er bewacht die Halle für seinen längst toten König und behandelt jeden, der eintritt, wie ein unartiges Kind. Wenn du verlierst, erreichst du das letzte Siegel nicht."
+        ],
+        "defeat": [
+          "Der Schwingenlöwe schlägt mit seinen steinernen Flügeln, und der Wind wirft dich durch die Halle. Er springt auf dich, und seine Pranke schlägt dir die Waffe weg. Sein Brüllen lässt Staub von der Decke rieseln. Sein Schwanz trifft deine Beine, und du fällst und kommst nicht hoch.",
+          "Der Schwingenlöwe sieht auf dich herab wie ein strenger Lehrer. Er nimmt deinen Kragen ins Maul, trägt dich in die Ecke der Halle und stellt dich auf die Füße, das Gesicht zur Wand. Deine Nase berührt fast den Stein. Als deine Knie nachgeben, schiebt er dich mit dem Kopf wieder hoch.",
+          "Du stehst in der Ecke. Hinter dir hörst du die Kultisten vorbeigehen, tiefer hinein. Du drehst den Kopf, um zu sehen. Die Pranke des Löwen tippt an deinen Hinterkopf, und du siehst wieder die Wand an. Du versuchst, dich zu setzen. Der Löwe knurrt, und seine Nase schiebt dich hoch. Die Stunden vergehen. Deine Beine zittern. Einmal lehnst du die Stirn an die Wand, um zu ruhen. Der Löwe tippt an deinen Kopf, und du stehst wieder gerade. Er legt sich in die Mitte der Halle und beobachtet deinen Rücken. Er lässt dich aus der Ecke, wenn sein König es erlaubt, und sein König ist seit tausend Jahren tot."
+        ]
+      },
+      "fr": {
+        "title": "Face au mur",
+        "reason": "Le lion ailé vous a mise au coin, face au mur, comme une enfant punie",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé la première place de la Cité perdue sous Amdapor, où le démon-insecte Achamoth est tombé. La secte descend plus loin pour briser le dernier sceau. Dans la salle du vieux palais se tient un lion ailé, un gardien de pierre rendu vivant par la force des démons. Il garde la salle pour son roi mort depuis longtemps, et il traite tous ceux qui entrent comme des enfants mal élevés. Si vous perdez, vous n’atteindrez pas le dernier sceau."
+        ],
+        "defeat": [
+          "Le lion ailé bat de ses ailes de pierre, et le vent vous projette à travers la salle. Il bondit sur vous et sa patte fait sauter votre arme. Son rugissement fait tomber la poussière du plafond. Sa queue frappe vos jambes, et vous tombez sans pouvoir vous relever.",
+          "Le lion ailé vous regarde comme un maître sévère. Il prend votre col entre ses mâchoires, vous porte dans le coin de la salle et vous remet debout, le visage contre le mur. Votre nez touche presque la pierre. Quand vos genoux plient, il vous remonte d’un coup de tête.",
+          "Vous restez dans le coin. Derrière vous, vous entendez les membres de la secte passer pour aller plus loin. Vous tournez la tête pour voir. La patte du lion tape l’arrière de votre tête, et vous refaites face au mur. Vous essayez de vous asseoir. Le lion grogne, et son museau vous relève. Les heures passent. Vos jambes tremblent. Une fois, vous posez le front contre le mur pour vous reposer. Le lion tape votre tête et vous vous redressez. Il se couche au milieu de la salle et surveille votre dos. Il vous laissera sortir du coin quand son roi le dira, et son roi est mort depuis mille ans."
+        ]
+      },
+      "zh": {
+        "title": "面壁",
+        "reason": "双翼飞狮让你像被罚站的孩子一样，站在墙角面对着墙",
+        "background": [
+          "你是光之战士。你在阿姆达普尔下面的失落之都过了第一座广场，打倒了虫子妖异阿卡莫特。邪教徒们正往更深处去，要打破最后一道封印。在旧王宫的大厅里，站着一头双翼飞狮，那是一尊被妖异的力量弄活了的石头守卫。它替死了很久的国王守着大厅，把进来的每一个人都当成不听话的孩子。你要是输了，就到不了最后一道封印。"
+        ],
+        "defeat": [
+          "双翼飞狮扇动石头翅膀，风把你吹到大厅另一头。它扑到你身上，一爪子把你的武器打飞了。它一吼，天花板上的灰都震了下来。它的尾巴扫在你腿上，你倒下了，起不来了。",
+          "双翼飞狮像一个严厉的老师一样低头看着你。它叼住你的衣领，把你叼到大厅的角落里，让你脸朝着墙站好。你的鼻子几乎碰到了石头。你的膝盖一软，它就用头把你顶起来。",
+          "你站在墙角。你听见邪教徒们从你身后走过，往深处去了。你转过头想看，飞狮的爪子就敲一下你的后脑勺，你只好又对着墙。你想坐下，飞狮就低吼一声，用鼻子把你顶起来。几个小时过去了，你的腿在发抖。有一次你把额头靠在墙上想歇一下，飞狮敲了敲你的头，你又站直了。它趴在大厅中间，看着你的背。等它的国王说可以了，它才会让你离开墙角，可它的国王已经死了一千年了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483690
+    ],
+    "note": "Warrior of Light; the Lost City of Amdapor, the chamber of the last seal; Kuribu, cherub-like demon",
+    "text": {
+      "en": {
+        "title": "The Bottle",
+        "reason": "Kuribu shrank you to the size of a mouse and corked you in a bottle",
+        "background": [
+          "You are the Warrior of Light. You have fought through the Lost City under Amdapor, past the insect demon and the stone lion. In the chamber of the last seal, the cult's demon master waits. It is Kuribu, a demon with the face of a smiling child and six bright wings. It can heal, and it can change the size of things. It wants to open the seal and let the old demons out. If you lose, the last seal breaks."
+        ],
+        "defeat": [
+          "Kuribu laughs like a child and throws holy light and dark fire at the same time. When you hurt it, it heals itself at once. Its light strikes your chest and throws you down at the foot of the seal. You cannot rise.",
+          "Kuribu floats down to you and looks at you with its head on one side. “So big,” it says. “Too big for a hero.” It touches your forehead with one finger. The chamber grows. The seal grows. The cultists become giants. You are now the size of a mouse, lying on the floor between their boots.",
+          "Kuribu picks you up between two fingers. It holds you up to its eye and laughs. A cultist brings it an empty glass bottle. Kuribu drops you inside, head first, and you slide down to the bottom. It pushes a cork into the neck of the bottle. You stand up and press your hands on the glass. Outside, Kuribu's huge face smiles at you. It shakes the bottle a little, and you fall over. It shows the bottle to each cultist, and they tap on the glass. Then Kuribu sets the bottle on the edge of the altar, where you can watch it work on the seal."
+        ]
+      },
+      "ja": {
+        "title": "びんの中",
+        "reason": "クリブはあなたをねずみの大きさに縮め、びんに入れて栓をした",
+        "background": [
+          "あなたは光の戦士だ。あなたはアムダプールの下の失われた都を、虫の妖異と石の獅子を越えて戦い抜いた。最後の封印の部屋で、教団の主である妖異が待っている。クリブだ。笑う子どもの顔と六枚の輝く翼を持つ妖異で、傷を治すことも、物の大きさを変えることもできる。それは封印を開け、古い妖異たちを外に出そうとしている。負ければ、最後の封印が破れる。"
+        ],
+        "defeat": [
+          "クリブは子どものように笑い、聖なる光と黒い炎を同時に投げる。あなたが傷をつけても、すぐに自分で治してしまう。その光があなたの胸に当たり、あなたは封印の下に倒れる。起き上がれない。",
+          "クリブがふわりと下りてきて、首をかしげてあなたを見る。「大きいね。英雄にしては大きすぎる」。それは指一本であなたのひたいにふれる。部屋が大きくなる。封印が大きくなる。教団の者たちが巨人になる。あなたは今、ねずみの大きさになって、彼らのブーツの間の床に倒れている。",
+          "クリブは二本の指であなたをつまみ上げる。目の前に持ち上げて笑う。教団の者がからのガラスびんを持ってくる。クリブはあなたを頭からその中に落とし、あなたは底まですべり落ちる。それはびんの口に栓をおしこむ。あなたは立ち上がり、両手をガラスに当てる。外では、クリブの大きな顔があなたにほほえんでいる。それがびんを少しゆらすと、あなたは転ぶ。それはびんを教団の者一人一人に見せ、彼らはガラスをこつこつたたく。それからクリブは、自分が封印に取りかかるのがあなたから見えるように、びんを祭壇のふちに置く。"
+        ]
+      },
+      "de": {
+        "title": "Die Flasche",
+        "reason": "Kuribu schrumpfte dich auf Mausgröße und korkte dich in eine Flasche",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast dich durch die verlorene Stadt unter Amdapor gekämpft, vorbei am Insektendämon und am steinernen Löwen. In der Kammer des letzten Siegels wartet der Dämonenmeister des Kults. Es ist Kuribu, ein Dämon mit dem Gesicht eines lächelnden Kindes und sechs leuchtenden Flügeln. Er kann heilen, und er kann die Größe der Dinge verändern. Er will das Siegel öffnen und die alten Dämonen herauslassen. Wenn du verlierst, bricht das letzte Siegel."
+        ],
+        "defeat": [
+          "Kuribu lacht wie ein Kind und wirft heiliges Licht und dunkles Feuer zugleich. Wenn du ihn verletzt, heilt er sich sofort. Sein Licht trifft deine Brust und wirft dich am Fuß des Siegels nieder. Du kommst nicht hoch.",
+          "Kuribu schwebt zu dir herab und sieht dich mit schiefem Kopf an. „So groß“, sagt er. „Zu groß für eine Heldin.“ Er berührt deine Stirn mit einem Finger. Die Kammer wächst. Das Siegel wächst. Die Kultisten werden zu Riesen. Du bist jetzt so groß wie eine Maus und liegst auf dem Boden zwischen ihren Stiefeln.",
+          "Kuribu hebt dich zwischen zwei Fingern hoch. Er hält dich vor sein Auge und lacht. Ein Kultist bringt ihm eine leere Glasflasche. Kuribu lässt dich mit dem Kopf voran hineinfallen, und du rutschst bis auf den Boden. Er drückt einen Korken in den Flaschenhals. Du stehst auf und drückst die Hände an das Glas. Draußen lächelt dich Kuribus riesiges Gesicht an. Er schüttelt die Flasche ein wenig, und du fällst um. Er zeigt die Flasche jedem Kultisten, und sie klopfen an das Glas. Dann stellt Kuribu die Flasche auf den Rand des Altars, wo du zusehen kannst, wie er am Siegel arbeitet."
+        ]
+      },
+      "fr": {
+        "title": "La bouteille",
+        "reason": "Kuribu vous a réduite à une souris et enfermée en bouteille",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé la Cité perdue sous Amdapor, en passant le démon-insecte et le lion de pierre. Dans la chambre du dernier sceau, le maître démon de la secte attend. C’est Kuribu, un démon au visage d’enfant souriant et aux six ailes brillantes. Il peut guérir, et il peut changer la taille des choses. Il veut ouvrir le sceau et laisser sortir les anciens démons. Si vous perdez, le dernier sceau se brise."
+        ],
+        "defeat": [
+          "Kuribu rit comme un enfant et lance en même temps une lumière sacrée et un feu noir. Quand vous le blessez, il se soigne aussitôt. Sa lumière frappe votre poitrine et vous jette au pied du sceau. Vous ne pouvez plus vous relever.",
+          "Kuribu descend vers vous et vous regarde, la tête penchée. « Si grande, dit-il. Trop grande pour une héroïne. » Il vous touche le front d’un doigt. La chambre grandit. Le sceau grandit. Les membres de la secte deviennent des géants. Vous êtes maintenant de la taille d’une souris, couchée sur le sol entre leurs bottes.",
+          "Kuribu vous ramasse entre deux doigts. Il vous lève devant son œil et rit. Un membre de la secte lui apporte une bouteille de verre vide. Kuribu vous y laisse tomber la tête la première, et vous glissez jusqu’au fond. Il enfonce un bouchon dans le goulot. Vous vous levez et posez les mains sur le verre. Dehors, l’énorme visage de Kuribu vous sourit. Il secoue un peu la bouteille, et vous tombez. Il montre la bouteille à chaque membre de la secte, et ils tapent sur le verre. Puis Kuribu pose la bouteille au bord de l’autel, d’où vous pouvez le regarder travailler sur le sceau."
+        ]
+      },
+      "zh": {
+        "title": "瓶子里",
+        "reason": "基路伯把你变得像老鼠一样小，装进瓶子里塞上了塞子",
+        "background": [
+          "你是光之战士。你打穿了阿姆达普尔下面的失落之都，过了虫子妖异和石狮子。在最后一道封印的房间里，邪教的妖异主人在等着。那是基路伯，一个长着微笑孩子的脸和六只发光翅膀的妖异。它能治伤，也能改变东西的大小。它要打开封印，把古老的妖异放出来。你要是输了，最后一道封印就会被打破。"
+        ],
+        "defeat": [
+          "基路伯像孩子一样笑着，同时扔出神圣的光和黑色的火。你一打伤它，它马上就把自己治好。它的光打在你胸口上，把你打倒在封印下面。你起不来了。",
+          "基路伯飘下来，歪着头看你。“这么大，”它说，“当英雄太大了。”它用一根手指碰了碰你的额头。房间变大了，封印变大了，邪教徒们变成了巨人。你现在只有老鼠那么大，躺在他们的靴子中间。",
+          "基路伯用两根手指把你捏起来，举到眼前，笑了。一个邪教徒给它拿来一个空玻璃瓶。基路伯把你头朝下丢了进去，你一直滑到了瓶底。它把一个塞子塞进瓶口。你站起来，两只手按在玻璃上。外面，基路伯巨大的脸对着你笑。它轻轻晃了晃瓶子，你就摔倒了。它把瓶子拿给每个邪教徒看，他们用手指敲敲玻璃。然后基路伯把瓶子放在祭坛边上，让你看着它去打开封印。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549228
+    ],
+    "note": "Warrior of Light; Sohr Khai, the moogle path; Chieftain Moglin and his moogles",
+    "text": {
+      "en": {
+        "title": "Kupo",
+        "reason": "The moogles gave you a red pompom and a kupo after every sentence",
+        "background": [
+          "You are the Warrior of Light, the hero who saved Ishgard. High above the clouds of Dravania stands Sohr Khai, the home of the great dragon Hraesvelgr. You must reach him to ask for his help. The path up is guarded by moogles, small furry creatures with wings and a red pompom on their heads. Their chief, Moglin, thinks you have come to harm the dragon. If you lose, you cannot climb to Hraesvelgr."
+        ],
+        "defeat": [
+          "Chieftain Moglin waves his staff, and moogles come from everywhere. They throw spells and stones and pull at your cloak. Moglin's spell hits your chest. A dozen moogles jump on your back at once, and you fall flat on the path. You cannot rise.",
+          "The moogles sit on you and hold you down. Moglin walks around you, looking pleased. “Tall people are rude, kupo,” he says. “Tall people must learn manners.” A moogle brings a ball of red wool on a string. They tie it on top of your head, so that it bobs like their own pompoms.",
+          "“Now,” says Moglin. “A polite creature ends every sentence with kupo. Say: I am sorry, kupo.” You say, “I am sorry.” A moogle pinches your cheek hard. “Kupo!” they all shout. You say it: “I am sorry, kupo.” They make you say your name with kupo, then where you come from, then that you are very small and very sorry. Each time you forget the word, a moogle pinches your cheek. Your cheeks turn red. The moogles laugh and dance around you. Moglin tells them to keep teaching you until you say kupo without being told."
+        ]
+      },
+      "ja": {
+        "title": "クポ",
+        "reason": "モーグリたちはあなたの頭に赤いぼんぼりを結び、言葉のたびにクポと言わせた",
+        "background": [
+          "あなたは光の戦士だ。イシュガルドを救った英雄だ。ドラヴァニアの雲の上の高みに、大竜フレースヴェルグのすみか、ソーム・アルの奥のソール・カイがある。あなたは助けを求めるため、彼のもとへ行かなければならない。登り道を守るのはモーグリたちだ。翼があり、頭に赤いぼんぼりをつけた、毛のふさふさした小さな生き物だ。長老モグリンは、あなたが竜を傷つけに来たと思っている。負ければ、フレースヴェルグのもとへは登れない。"
+        ],
+        "defeat": [
+          "長老モグリンが杖を振ると、モーグリがあちこちから集まってくる。魔法や石を投げ、マントを引っぱる。モグリンの魔法があなたの胸に当たる。十匹ものモーグリがいっせいに背中に飛び乗り、あなたは道の上にうつぶせに倒れる。起き上がれない。",
+          "モーグリたちはあなたの上に座り、押さえつける。モグリンは満足そうにあなたのまわりを歩く。「背の高い人は失礼クポ。背の高い人には礼儀を教えるクポ」。一匹のモーグリが、ひものついた赤い毛糸の玉を持ってくる。彼らはそれをあなたの頭のてっぺんに結びつける。自分たちのぼんぼりのように、それはぴょこぴょこゆれる。",
+          "「さあ。礼儀正しい者は、言葉の最後にクポをつけるクポ。言うクポ。ごめんなさいクポ」。あなたは言う。「ごめんなさい」。モーグリがあなたのほおを強くつねる。「クポ！」とみんながさけぶ。あなたは言う。「ごめんなさい、クポ」。彼らはあなたに、自分の名前をクポをつけて言わせ、どこから来たかを言わせ、自分はとても小さくてとても反省していると言わせる。クポを忘れるたびに、モーグリがほおをつねる。あなたのほおは赤くなる。モーグリたちは笑い、あなたのまわりで踊る。モグリンは、言われなくてもクポと言えるようになるまで教え続けろと命じる。"
+        ]
+      },
+      "de": {
+        "title": "Kupo",
+        "reason": "Die Mogrys gaben dir einen Bommel und ein Kupo an jedem Satzende",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin, die Ishgard gerettet hat. Hoch über den Wolken Dravaniens liegt Sohr Khai, das Zuhause des großen Drachen Hraesvelgr. Du musst zu ihm, um ihn um Hilfe zu bitten. Den Weg hinauf bewachen Mogrys, kleine pelzige Wesen mit Flügeln und einem roten Bommel auf dem Kopf. Ihr Häuptling Moglin glaubt, du willst dem Drachen schaden. Wenn du verlierst, kannst du nicht zu Hraesvelgr hinaufsteigen."
+        ],
+        "defeat": [
+          "Häuptling Moglin schwingt seinen Stab, und von überall kommen Mogrys. Sie werfen Zauber und Steine und ziehen an deinem Umhang. Moglins Zauber trifft deine Brust. Ein Dutzend Mogrys springt dir gleichzeitig auf den Rücken, und du fällst flach auf den Weg. Du kommst nicht hoch.",
+          "Die Mogrys setzen sich auf dich und halten dich fest. Moglin geht zufrieden um dich herum. „Große Leute sind unhöflich, Kupo“, sagt er. „Große Leute müssen Manieren lernen.“ Ein Mogry bringt ein rotes Wollknäuel an einer Schnur. Sie binden es dir oben auf den Kopf, sodass es wippt wie ihre eigenen Bommel.",
+          "„Nun“, sagt Moglin. „Ein höfliches Wesen beendet jeden Satz mit Kupo. Sag: Es tut mir leid, Kupo.“ Du sagst: „Es tut mir leid.“ Ein Mogry kneift dich fest in die Wange. „Kupo!“, rufen alle. Du sagst es: „Es tut mir leid, Kupo.“ Sie lassen dich deinen Namen mit Kupo sagen, dann woher du kommst, dann dass du sehr klein bist und es dir sehr leidtut. Jedes Mal, wenn du das Wort vergisst, kneift dich ein Mogry in die Wange. Deine Wangen werden rot. Die Mogrys lachen und tanzen um dich herum. Moglin befiehlt ihnen, dich weiter zu unterrichten, bis du Kupo sagst, ohne dass man es dir sagt."
+        ]
+      },
+      "fr": {
+        "title": "Kupo",
+        "reason": "Les mogs vous ont mis un pompon rouge et un kupo par phrase",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l’héroïne qui a sauvé Ishgard. Haut au-dessus des nuages de Dravania se trouve Sohr Khai, la demeure du grand dragon Hraesvelgr. Vous devez l’atteindre pour lui demander son aide. Le chemin est gardé par des mogs, de petites créatures poilues avec des ailes et un pompon rouge sur la tête. Leur chef, Moglin, croit que vous venez faire du mal au dragon. Si vous perdez, vous ne pourrez pas monter jusqu’à Hraesvelgr."
+        ],
+        "defeat": [
+          "Le chef Moglin agite son bâton, et des mogs arrivent de partout. Ils lancent des sorts et des pierres et tirent sur votre cape. Le sort de Moglin frappe votre poitrine. Une douzaine de mogs vous sautent sur le dos en même temps, et vous tombez à plat ventre sur le chemin. Vous ne pouvez plus vous relever.",
+          "Les mogs s’assoient sur vous et vous tiennent. Moglin tourne autour de vous, l’air content. « Les grands sont mal polis, kupo, dit-il. Les grands doivent apprendre les bonnes manières. » Un mog apporte une boule de laine rouge au bout d’une ficelle. Ils l’attachent sur le haut de votre tête, pour qu’elle se balance comme leurs propres pompons.",
+          "« Maintenant, dit Moglin. Une créature polie finit chaque phrase par kupo. Dis : pardon, kupo. » Vous dites : « Pardon. » Un mog vous pince fort la joue. « Kupo ! » crient-ils tous. Vous le dites : « Pardon, kupo. » Ils vous font dire votre nom avec kupo, puis d’où vous venez, puis que vous êtes toute petite et que vous regrettez beaucoup. Chaque fois que vous oubliez le mot, un mog vous pince la joue. Vos joues deviennent rouges. Les mogs rient et dansent autour de vous. Moglin leur ordonne de continuer la leçon jusqu’à ce que vous disiez kupo sans qu’on vous le dise."
+        ]
+      },
+      "zh": {
+        "title": "库啵",
+        "reason": "莫古力们在你头上系了个红绒球，让你每句话后面都加上库啵",
+        "background": [
+          "你是光之战士，是拯救了伊修加德的英雄。在龙堡云海的高处，有一座索尔卡伊，那是大龙赫拉斯瓦尔格的家。你必须到他那里去，请他帮忙。上山的路由莫古力守着，那是一种长着翅膀、头上顶着红色小绒球的毛茸茸的小生物。它们的长老莫古灵以为你是来伤害巨龙的。你要是输了，就爬不到赫拉斯瓦尔格那里。"
+        ],
+        "defeat": [
+          "长老莫古灵一挥法杖，莫古力从四面八方跑了过来。它们扔魔法、扔石头，拽你的披风。莫古灵的魔法打在你胸口上。十几只莫古力一起跳到你背上，你趴倒在山路上，起不来了。",
+          "莫古力们坐在你身上，把你按住。莫古灵很得意地绕着你走。“高个子的人很没礼貌，库啵，”他说，“要教高个子的人懂礼貌。”一只莫古力拿来一个系着绳子的红毛线球。它们把毛线球系在你的头顶上，一晃一晃的，就像它们自己的绒球一样。",
+          "“好了，”莫古灵说，“有礼貌的人每句话后面都要加库啵。说：对不起，库啵。”你说：“对不起。”一只莫古力狠狠捏了一下你的脸。“库啵！”它们一起喊。你说：“对不起，库啵。”它们让你说自己的名字加库啵，说你从哪里来加库啵，说你很小很小、非常抱歉加库啵。你一忘了这个词，就有一只莫古力捏你的脸。你的脸被捏得通红。莫古力们笑着围着你跳舞。莫古灵吩咐它们一直教下去，教到你不用提醒也会说库啵为止。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614764
+    ],
+    "note": "Warrior of Light; Sohr Khai, the high gardens; Poqhiraj, giant guardian beast",
+    "text": {
+      "en": {
+        "title": "Back to the Start",
+        "reason": "Poqhiraj pushed you back down the path each time you crawled up",
+        "background": [
+          "You are the Warrior of Light. You have passed the moogles of Sohr Khai, the home of the great dragon Hraesvelgr above the clouds. In the high gardens, Hraesvelgr's beast Poqhiraj guards the last stairs. It is huge, with a long neck, strong legs and a head like a horned bird. It does not want to kill visitors. It only wants them to go away. If you lose, you never reach the top."
+        ],
+        "defeat": [
+          "Poqhiraj charges across the garden and its head knocks you off your feet. It kicks with its great legs. A kick hits your back and throws you down the first stairs. You lie at the bottom and cannot rise.",
+          "Poqhiraj walks down the stairs to you. It pushes you with the top of its head, the way a shepherd's dog pushes a stray sheep. It pushes you along the ground, out of the garden and down the path you came up, a long way. Then it stops, snorts and walks back up to its stairs.",
+          "You rest and then you crawl. You crawl up the path, back into the garden, toward the stairs. Poqhiraj watches you come. When you reach the first step, it walks down, lowers its head and pushes you back down the path again, all the way. It snorts and goes back. You crawl up again. It pushes you down again. Moogles sit on the garden wall and count how many times. Each time you are slower. In the evening you can no longer reach the stairs. Poqhiraj lies down on the top step and watches the path, in case you try again."
+        ]
+      },
+      "ja": {
+        "title": "振り出しへ",
+        "reason": "ポキラージは、はい上がってくるあなたを迷い羊のように何度も道の下まで押し戻した",
+        "background": [
+          "あなたは光の戦士だ。あなたは雲の上の大竜フレースヴェルグのすみか、ソール・カイで、モーグリたちを越えた。高い庭園では、フレースヴェルグの獣ポキラージが最後の階段を守っている。長い首と強い足を持ち、角のある鳥のような頭をした巨大な獣だ。訪れる者を殺したいわけではない。ただ帰ってほしいだけだ。負ければ、てっぺんにはたどり着けない。"
+        ],
+        "defeat": [
+          "ポキラージが庭園を突進してきて、その頭があなたの足をすくう。大きな足でけりつける。けりがあなたの背中に当たり、あなたは最初の階段の下まで転げ落ちる。あなたは下に倒れ、起き上がれない。",
+          "ポキラージは階段を下りてくる。羊飼いの犬が迷い羊を押すように、頭のてっぺんであなたを押す。地面の上をずるずると押して、庭園の外へ、あなたが登ってきた道を下へ、遠くまで押していく。それから止まって鼻を鳴らし、自分の階段へ戻っていく。",
+          "あなたは休み、それからはう。道を登り、庭園に戻り、階段のほうへはっていく。ポキラージはあなたが来るのを見ている。あなたが最初の段に着くと、獣は下りてきて頭を下げ、また道の下まで、ずっとあなたを押し戻す。鼻を鳴らして戻っていく。あなたはまた登る。獣はまた押し戻す。モーグリたちが庭園の塀に座って、何回目かを数える。そのたびに、あなたはおそくなる。夕方には、もう階段までたどり着けない。ポキラージは一番上の段に寝そべり、あなたがまた来ないかと道を見張る。"
+        ]
+      },
+      "de": {
+        "title": "Zurück zum Anfang",
+        "reason": "Poqhiraj schob dich wie ein verirrtes Schaf immer wieder den Weg hinunter",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist an den Mogrys von Sohr Khai vorbeigekommen, dem Zuhause des großen Drachen Hraesvelgr über den Wolken. In den hohen Gärten bewacht Hraesvelgrs Tier Poqhiraj die letzte Treppe. Es ist riesig, mit langem Hals, starken Beinen und einem Kopf wie ein gehörnter Vogel. Es will Besucher nicht töten. Es will nur, dass sie gehen. Wenn du verlierst, erreichst du nie die Spitze."
+        ],
+        "defeat": [
+          "Poqhiraj stürmt durch den Garten, und sein Kopf reißt dich von den Füßen. Es tritt mit seinen großen Beinen. Ein Tritt trifft deinen Rücken und wirft dich die ersten Stufen hinunter. Du liegst unten und kommst nicht hoch.",
+          "Poqhiraj kommt die Treppe zu dir herunter. Es schiebt dich mit dem Kopf, so wie ein Hütehund ein verirrtes Schaf schiebt. Es schiebt dich über den Boden, aus dem Garten hinaus und den Weg hinunter, den du heraufgekommen bist, ein langes Stück. Dann bleibt es stehen, schnaubt und geht zurück zu seiner Treppe.",
+          "Du ruhst dich aus, und dann kriechst du. Du kriechst den Weg hinauf, zurück in den Garten, zur Treppe. Poqhiraj sieht dich kommen. Als du die erste Stufe erreichst, kommt es herunter, senkt den Kopf und schiebt dich wieder den ganzen Weg hinunter. Es schnaubt und geht zurück. Du kriechst wieder hinauf. Es schiebt dich wieder hinunter. Mogrys sitzen auf der Gartenmauer und zählen mit. Jedes Mal bist du langsamer. Am Abend erreichst du die Treppe nicht mehr. Poqhiraj legt sich auf die oberste Stufe und beobachtet den Weg, falls du es noch einmal versuchst."
+        ]
+      },
+      "fr": {
+        "title": "Retour au départ",
+        "reason": "Poqhiraj vous repoussait en bas du chemin, encore et encore",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé les mogs de Sohr Khai, la demeure du grand dragon Hraesvelgr au-dessus des nuages. Dans les jardins d’en haut, la bête de Hraesvelgr, Poqhiraj, garde le dernier escalier. Elle est énorme, avec un long cou, des pattes puissantes et une tête d’oiseau à cornes. Elle ne veut pas tuer les visiteurs. Elle veut seulement qu’ils s’en aillent. Si vous perdez, vous n’atteindrez jamais le sommet."
+        ],
+        "defeat": [
+          "Poqhiraj charge à travers le jardin, et sa tête vous fauche. Elle frappe de ses grandes pattes. Un coup vous touche dans le dos et vous jette en bas des premières marches. Vous restez en bas sans pouvoir vous relever.",
+          "Poqhiraj descend l’escalier vers vous. Elle vous pousse du haut de la tête, comme un chien de berger pousse une brebis égarée. Elle vous pousse sur le sol, hors du jardin et en bas du chemin par où vous êtes venue, très loin. Puis elle s’arrête, souffle et remonte vers son escalier.",
+          "Vous vous reposez, puis vous rampez. Vous rampez sur le chemin, vous revenez dans le jardin, vers l’escalier. Poqhiraj vous regarde venir. Quand vous atteignez la première marche, elle descend, baisse la tête et vous repousse encore tout en bas du chemin. Elle souffle et remonte. Vous rampez de nouveau. Elle vous repousse de nouveau. Des mogs assis sur le mur du jardin comptent les fois. Chaque fois, vous êtes plus lente. Le soir, vous n’arrivez plus jusqu’à l’escalier. Poqhiraj se couche sur la marche du haut et surveille le chemin, au cas où vous essaieriez encore."
+        ]
+      },
+      "zh": {
+        "title": "回到起点",
+        "reason": "卜奇喇吉像赶走失的羊一样，一次又一次把爬上来的你推回山路下面",
+        "background": [
+          "你是光之战士。你在云海上面大龙赫拉斯瓦尔格的家索尔卡伊，过了莫古力那一关。在高处的庭园里，赫拉斯瓦尔格的野兽卜奇喇吉守着最后一段台阶。它非常大，长脖子，腿很有力，头像一只长角的鸟。它不想杀死来的人，只想让他们走开。你要是输了，就永远到不了山顶。"
+        ],
+        "defeat": [
+          "卜奇喇吉冲过庭园，用头把你撞倒。它用粗大的腿踢你，一脚踢在你背上，把你踢下了最下面的几级台阶。你躺在下面，起不来了。",
+          "卜奇喇吉走下台阶来到你面前。它用头顶推着你，就像牧羊犬推着走失的羊。它推着你在地上走，推出庭园，沿着你爬上来的山路一直推下去，推了很远。然后它停下来，打了个响鼻，走回它的台阶上。",
+          "你歇了一会儿，开始爬。你爬上山路，爬回庭园，朝台阶爬去。卜奇喇吉看着你爬过来。你刚爬到第一级台阶，它就走下来，低下头，又把你一路推回山路下面。它打个响鼻，走回去。你又爬上来，它又把你推下去。莫古力们坐在庭园的墙上数着次数。每一次你都比上一次更慢。到了傍晚，你再也爬不到台阶那里了。卜奇喇吉趴在最上面一级台阶上，看着山路，防着你再爬上来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483692
+    ],
+    "note": "Warrior of Light; Sohr Khai, the summit; Hraesvelgr, great dragon",
+    "text": {
+      "en": {
+        "title": "The Hundred and First",
+        "reason": "Hraesvelgr frosted you and laid you among the frozen knights",
+        "background": [
+          "You are the Warrior of Light. You have climbed all of Sohr Khai, past the moogles and the beast Poqhiraj. At the summit, the great dragon Hraesvelgr waits. He is one of the oldest dragons, and he has no love for humans, who broke their word to his kind long ago. Around his perch stand knights of Ishgard who came here over the centuries to fight him, all frozen white. You must prove you are different. If you lose, he refuses all help."
+        ],
+        "defeat": [
+          "Hraesvelgr breathes a storm of ice across the summit. The cold bites through your armor. His wing throws you into the snow. His claw pins you down. Your arms grow stiff, and you cannot rise.",
+          "Hraesvelgr looks at you. “Another one,” he says. “Every hundred years a human climbs here and says that she is different.” He breathes on you, slowly and gently. A thin white frost covers your armor, your face and your hair. It is not deep enough to kill you. It is deep enough to hold you still.",
+          "He picks you up in one claw and carries you to the edge of the summit, where the frozen knights stand in a long line. There are one hundred of them. Some have stood here for a thousand years. He sets you on your knees at the end of the line, facing the same way they face. He turns your head with one claw so that it is straight like theirs. “The hundred and first,” he says. He looks at the line for a moment. Then he goes back to his perch and closes his eyes. The wind blows snow along the line of knights and over you."
+        ]
+      },
+      "ja": {
+        "title": "百一人目",
+        "reason": "フレースヴェルグはあなたを霜でおおい、先に来た凍った騎士たちの列にならべた",
+        "background": [
+          "あなたは光の戦士だ。あなたはモーグリたちと獣ポキラージを越えて、ソール・カイを登りきった。頂上では大竜フレースヴェルグが待っている。もっとも古い竜の一頭で、昔、竜との約束を破った人間を好いていない。彼のとまり場のまわりには、何百年ものあいだに彼と戦いに来たイシュガルドの騎士たちが、真っ白にこおって立っている。あなたは自分がちがうことを示さなければならない。負ければ、彼はあらゆる助けをこばむ。"
+        ],
+        "defeat": [
+          "フレースヴェルグは頂上いっぱいに氷の嵐をはく。冷たさがよろいを通してかみつく。翼があなたを雪の中に投げる。爪があなたを押さえつける。腕がこわばり、あなたは起き上がれない。",
+          "フレースヴェルグはあなたを見る。「また一人か。百年ごとに人間がここへ登ってきて、自分はちがうと言う」。彼はゆっくりと、やさしく、あなたに息をふきかける。うすい白い霜が、あなたのよろいを、顔を、髪をおおう。死ぬほど厚くはない。動けなくなるほどには厚い。",
+          "彼は片方の爪であなたをつまみ上げ、こおった騎士たちが長い列になって立つ頂上のはしへ運ぶ。騎士は百人いる。千年ここに立っている者もいる。彼はあなたを列の一番最後に、騎士たちと同じ方向を向けて、ひざをつかせて置く。爪であなたの頭を回し、騎士たちと同じようにまっすぐにする。「百一人目」。彼は少しのあいだ列をながめる。それから自分のとまり場へ戻り、目を閉じる。風が騎士たちの列にそって雪を運び、あなたの上にも積もらせる。"
+        ]
+      },
+      "de": {
+        "title": "Der Hunderterste",
+        "reason": "Hraesvelgr bedeckte dich mit Reif und reihte dich bei Rittern ein",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast ganz Sohr Khai erklommen, vorbei an den Mogrys und dem Tier Poqhiraj. Auf dem Gipfel wartet der große Drache Hraesvelgr. Er ist einer der ältesten Drachen und liebt die Menschen nicht, die vor langer Zeit ihr Wort an seine Art gebrochen haben. Um seinen Sitz stehen Ritter Ishgards, die im Lauf der Jahrhunderte kamen, um gegen ihn zu kämpfen, alle weiß gefroren. Du musst beweisen, dass du anders bist. Wenn du verlierst, verweigert er jede Hilfe."
+        ],
+        "defeat": [
+          "Hraesvelgr haucht einen Eissturm über den Gipfel. Die Kälte beißt durch deine Rüstung. Sein Flügel wirft dich in den Schnee. Seine Klaue drückt dich nieder. Deine Arme werden steif, und du kommst nicht hoch.",
+          "Hraesvelgr sieht dich an. „Noch eine“, sagt er. „Alle hundert Jahre steigt ein Mensch hier herauf und sagt, er sei anders.“ Er haucht dich an, langsam und sanft. Ein dünner weißer Reif bedeckt deine Rüstung, dein Gesicht und deine Haare. Er ist nicht dick genug, um dich zu töten. Er ist dick genug, um dich stillzuhalten.",
+          "Er hebt dich mit einer Klaue hoch und trägt dich an den Rand des Gipfels, wo die gefrorenen Ritter in einer langen Reihe stehen. Es sind hundert. Manche stehen hier seit tausend Jahren. Er setzt dich am Ende der Reihe auf die Knie, in dieselbe Richtung wie sie. Mit einer Klaue dreht er deinen Kopf, damit er gerade ist wie ihrer. „Die Hunderterste“, sagt er. Er betrachtet die Reihe einen Augenblick. Dann kehrt er zu seinem Sitz zurück und schließt die Augen. Der Wind weht Schnee die Reihe der Ritter entlang und über dich."
+        ]
+      },
+      "fr": {
+        "title": "La cent-unième",
+        "reason": "Hraesvelgr vous a couverte de givre parmi les chevaliers gelés",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez gravi tout Sohr Khai, en passant les mogs et la bête Poqhiraj. Au sommet, le grand dragon Hraesvelgr attend. C’est l’un des plus anciens dragons, et il n’aime pas les humains, qui ont trahi leur parole envers les siens il y a longtemps. Autour de son perchoir se tiennent des chevaliers d’Ishgard venus le combattre au fil des siècles, tous gelés et blancs. Vous devez prouver que vous êtes différente. Si vous perdez, il refuse toute aide."
+        ],
+        "defeat": [
+          "Hraesvelgr souffle une tempête de glace sur le sommet. Le froid mord à travers votre armure. Son aile vous jette dans la neige. Sa griffe vous cloue au sol. Vos bras deviennent raides, et vous ne pouvez plus vous relever.",
+          "Hraesvelgr vous regarde. « Encore une, dit-il. Tous les cent ans, un humain monte ici et dit qu’il est différent. » Il souffle sur vous, lentement et doucement. Un givre blanc et fin couvre votre armure, votre visage et vos cheveux. Il n’est pas assez épais pour vous tuer. Il est assez épais pour vous tenir immobile.",
+          "Il vous prend dans une griffe et vous porte au bord du sommet, où les chevaliers gelés se tiennent en une longue file. Ils sont cent. Certains sont là depuis mille ans. Il vous met à genoux au bout de la file, tournée du même côté qu’eux. D’une griffe, il tourne votre tête pour qu’elle soit droite comme la leur. « La cent-unième », dit-il. Il regarde la file un moment. Puis il retourne à son perchoir et ferme les yeux. Le vent pousse la neige le long de la file des chevaliers et sur vous."
+        ]
+      },
+      "zh": {
+        "title": "第一百零一个",
+        "reason": "赫拉斯瓦尔格用霜把你盖住，把你排在了以前那些冻住的骑士后面",
+        "background": [
+          "你是光之战士。你过了莫古力和野兽卜奇喇吉，爬完了整座索尔卡伊。山顶上，大龙赫拉斯瓦尔格在等着。他是最古老的龙之一，他不喜欢人类，因为很久以前人类违背了对龙族的誓言。他栖息的地方周围，站着几百年来上山和他战斗的伊修加德骑士，全都冻成了白色。你必须证明你和他们不一样。你要是输了，他就不会给任何帮助。"
+        ],
+        "defeat": [
+          "赫拉斯瓦尔格朝山顶吐出一场冰风暴。寒气穿透了你的铠甲。他的翅膀把你扫进雪里，他的爪子把你按住。你的胳膊冻僵了，起不来了。",
+          "赫拉斯瓦尔格看着你。“又一个，”他说，“每过一百年，就有一个人类爬上来，说自己不一样。”他慢慢地、轻轻地朝你吹了一口气。一层薄薄的白霜盖住了你的铠甲、你的脸和你的头发。这层霜不够厚，冻不死你，但足够让你动不了。",
+          "他用一只爪子把你提起来，带到山顶的边上，那里冻住的骑士们站成长长的一排，一共一百个。有的已经在这里站了一千年。他把你放在队伍的最后面，让你跪着，和他们朝着同一个方向。他用爪子把你的头转正，和他们的一样直。“第一百零一个。”他说。他看了这一排一会儿，然后回到他栖息的地方，闭上了眼睛。风把雪沿着骑士的队伍吹过去，也吹在你身上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549229
+    ],
+    "note": "Warrior of Light; Hullbreaker Isle, the pirates' beach camp; Sanguine Sirens (targirl, lodeswoman, gunner), pirate women",
+    "text": {
+      "en": {
+        "title": "Knives on the Mast",
+        "reason": "The Sanguine Sirens tied you to the mast and threw knives around you",
+        "background": [
+          "You are the Warrior of Light, known in every port of La Noscea. Hullbreaker Isle is a rocky island off the coast, where ships often break on the rocks. A pirate crew of women called the Sanguine Sirens has landed there to dig up something dangerous from an old wreck. The harbor of Limsa Lominsa asks you to stop them. On the beach, three of the Sirens, a deckhand, a navigator and a gunner, are waiting. If you lose, the pirates dig on."
+        ],
+        "defeat": [
+          "The deckhand swings a heavy hook and the navigator throws knives. The gunner fires from behind them. A shot strikes your shoulder. The hook catches your leg and pulls you down on the sand. The three of them stand over you, and you cannot rise.",
+          "“The great hero,” says the gunner, and the others laugh. “Little girl, playing at sailor.” They drag you to the broken mast of an old wreck on the beach and tie you against it with ship's rope, arms out to the sides. The navigator takes out her knives. “A silver piece says I come closer than you,” she says to the deckhand.",
+          "They take turns. A knife hits the wood beside your ear. Another hits between your fingers. Another hits the mast just above your head and cuts a few hairs. Each time, they argue about who came closer and pay each other coins. You close your eyes, and they laugh at you for that too. Then the gunner sets an empty bottle on your head and shoots it off. Glass falls into your collar. When they run out of knives, they pull them out of the mast and start again. They leave you tied there when they go back to their digging, and they say they will play again after supper."
+        ]
+      },
+      "ja": {
+        "title": "マストのナイフ",
+        "reason": "紅血聖女団はあなたをマストにしばり、まわりにナイフを投げて賭けをした",
+        "background": [
+          "あなたは光の戦士だ。ラノシアのどの港でも名を知られている。ハルブレーカー・アイルは沖にある岩だらけの島で、よく船が岩にぶつかってこわれる。紅血聖女団という女ばかりの海賊団がそこに上陸し、古い沈没船から危険なものを掘り出そうとしている。リムサ・ロミンサの港は、あなたに彼女たちを止めてほしいとたのんだ。浜辺では、聖女団の甲板員と航海士と掌砲員の三人が待っている。負ければ、海賊たちは掘り続ける。"
+        ],
+        "defeat": [
+          "甲板員が重いかぎを振り回し、航海士がナイフを投げる。掌砲員が二人の後ろから撃つ。弾があなたの肩に当たる。かぎがあなたの足に引っかかり、あなたは砂の上に引き倒される。三人があなたを見下ろす。あなたは起き上がれない。",
+          "「大英雄さまだってさ」と掌砲員が言い、ほかの二人が笑う。「船乗りごっこの小娘じゃないか」。三人はあなたを浜辺の古い難破船の折れたマストまで引きずり、両腕を横に広げさせて、船の縄でしばりつける。航海士がナイフを取り出す。「銀貨一枚。あたしのほうが近くに当てる」と甲板員に言う。",
+          "三人は順番に投げる。ナイフがあなたの耳の横の木にささる。次は指と指の間にささる。次は頭のすぐ上にささり、髪が何本か切れる。そのたびに、だれが近かったかで言い争い、硬貨をやりとりする。あなたが目を閉じると、それもまた笑う。それから掌砲員が、からのびんをあなたの頭にのせ、撃ち落とす。ガラスがえりの中に落ちる。ナイフがなくなると、マストから引きぬいて、また始める。掘る仕事に戻るとき、三人はあなたをしばったままにしていき、夕食のあとでまた遊ぶと言う。"
+        ]
+      },
+      "de": {
+        "title": "Messer am Mast",
+        "reason": "Die Sirenen banden dich an den Mast und warfen Messer um dich",
+        "background": [
+          "Du bist die Kriegerin des Lichts, bekannt in jedem Hafen La Nosceas. Hullbreaker Isle ist eine felsige Insel vor der Küste, an der oft Schiffe zerschellen. Eine Piratenmannschaft aus Frauen, die blutroten Sirenen, ist dort gelandet, um etwas Gefährliches aus einem alten Wrack auszugraben. Der Hafen von Limsa Lominsa bittet dich, sie aufzuhalten. Am Strand warten drei der Sirenen, eine Matrosin, eine Navigatorin und eine Kanonierin. Wenn du verlierst, graben die Piratinnen weiter."
+        ],
+        "defeat": [
+          "Die Matrosin schwingt einen schweren Haken, und die Navigatorin wirft Messer. Die Kanonierin schießt von hinten. Ein Schuss trifft deine Schulter. Der Haken verfängt sich an deinem Bein und zieht dich in den Sand. Die drei stehen über dir, und du kommst nicht hoch.",
+          "„Die große Heldin“, sagt die Kanonierin, und die anderen lachen. „Ein kleines Mädchen, das Seemann spielt.“ Sie schleifen dich zum zerbrochenen Mast eines alten Wracks am Strand und binden dich mit Schiffstau daran, die Arme zur Seite gestreckt. Die Navigatorin nimmt ihre Messer heraus. „Ein Silberstück, dass ich näher treffe als du“, sagt sie zur Matrosin.",
+          "Sie werfen abwechselnd. Ein Messer trifft das Holz neben deinem Ohr. Ein anderes trifft zwischen deine Finger. Ein anderes trifft den Mast knapp über deinem Kopf und schneidet ein paar Haare ab. Jedes Mal streiten sie, wer näher war, und zahlen sich Münzen. Du schließt die Augen, und auch darüber lachen sie. Dann stellt dir die Kanonierin eine leere Flasche auf den Kopf und schießt sie herunter. Glas fällt dir in den Kragen. Als ihnen die Messer ausgehen, ziehen sie sie aus dem Mast und fangen von vorn an. Als sie wieder graben gehen, lassen sie dich angebunden und sagen, sie spielen nach dem Abendessen weiter."
+        ]
+      },
+      "fr": {
+        "title": "Des couteaux dans le mât",
+        "reason": "Les Sirènes vous ont attachée au mât et lancé des couteaux autour",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, connue dans tous les ports de Noscea. L’île de Crèvecarène est une île rocheuse au large, où les navires se brisent souvent sur les rochers. Un équipage de pirates femmes, les Sirènes sanguinaires, y a débarqué pour déterrer quelque chose de dangereux d’une vieille épave. Le port de Limsa Lominsa vous demande de les arrêter. Sur la plage attendent trois Sirènes : une manœuvrière, une pilote et une canonnière. Si vous perdez, les pirates continuent à creuser."
+        ],
+        "defeat": [
+          "La manœuvrière balance un lourd crochet et la pilote lance des couteaux. La canonnière tire derrière elles. Une balle touche votre épaule. Le crochet attrape votre jambe et vous tire sur le sable. Toutes les trois se tiennent au-dessus de vous, et vous ne pouvez plus vous relever.",
+          "« La grande héroïne », dit la canonnière, et les autres rient. « Une petite fille qui joue au marin. » Elles vous traînent jusqu’au mât cassé d’une vieille épave sur la plage et vous y attachent avec des cordes de navire, les bras écartés. La pilote sort ses couteaux. « Une pièce d’argent que je vise plus près que toi », dit-elle à la manœuvrière.",
+          "Elles lancent chacune à son tour. Un couteau se plante dans le bois à côté de votre oreille. Un autre entre vos doigts. Un autre dans le mât juste au-dessus de votre tête, et il coupe quelques cheveux. Chaque fois, elles se disputent pour savoir qui a visé le plus près et se paient des pièces. Vous fermez les yeux, et elles rient de cela aussi. Puis la canonnière pose une bouteille vide sur votre tête et la fait sauter d’un tir. Du verre tombe dans votre col. Quand elles n’ont plus de couteaux, elles les arrachent du mât et recommencent. Elles vous laissent attachée quand elles retournent creuser, et elles disent qu’elles rejoueront après le dîner."
+        ]
+      },
+      "zh": {
+        "title": "桅杆上的飞刀",
+        "reason": "红血圣女团把你绑在桅杆上，往你身边扔飞刀打赌",
+        "background": [
+          "你是光之战士，拉诺西亚的每一个港口都知道你的名字。破舰岛是海边的一座岩石岛，常常有船撞在礁石上撞碎。一伙全是女人的海盗，红血圣女团，登上了这座岛，要从一艘旧沉船里挖出一样危险的东西。利姆萨·罗敏萨的港口请你去阻止她们。海滩上，圣女团的甲板员、领航员和炮手三个人等着你。你要是输了，海盗们就会接着挖。"
+        ],
+        "defeat": [
+          "甲板员挥着一把沉重的铁钩，领航员扔着飞刀，炮手在她们后面开枪。一颗子弹打中了你的肩膀。铁钩勾住你的腿，把你拽倒在沙滩上。三个人站在你上方，你起不来了。",
+          "“大英雄呢。”炮手说，另外两个人都笑了。“玩水手游戏的小丫头。”她们把你拖到海滩上一艘旧沉船的断桅杆前，用船上的绳子把你绑在桅杆上，两条胳膊向两边张开。领航员拿出她的飞刀。“赌一块银币，我扔得比你近。”她对甲板员说。",
+          "她们轮流扔。一把刀扎在你耳朵旁边的木头上。一把扎在你的手指中间。一把扎在你头顶上方的桅杆上，削掉了几根头发。每扔一次，她们就争谁扔得近，互相给钱。你闭上眼睛，她们也笑你。然后炮手在你头顶放了一个空瓶子，一枪把它打碎了。玻璃碴掉进了你的衣领里。飞刀扔完了，她们就从桅杆上拔下来，重新开始。她们回去挖东西的时候，把你一直绑在那里，说吃完晚饭再来玩。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614765
+    ],
+    "note": "Warrior of Light; Hullbreaker Isle, the frozen cave; Ymir, giant of ice",
+    "text": {
+      "en": {
+        "title": "Foot Warmer",
+        "reason": "Ymir’s feet were cold, so he stuffed you into his boot to warm them",
+        "background": [
+          "You are the Warrior of Light. You have beaten the Sanguine Sirens on the beach of Hullbreaker Isle. Their digging has opened a cave under the island, and from it comes deep cold. Inside, a giant of ice named Ymir has woken from a long sleep. He is as tall as a house, and his breath freezes the sea water on the walls. He is cold all the time, even to himself. If you lose, the cold spreads from the cave over the island."
+        ],
+        "defeat": [
+          "Ymir swings his great fists, and ice falls from the ceiling. A wave of frost runs across the floor and freezes your boots in place. His fist strikes your chest and throws you against the cave wall. You fall in the snow and cannot rise.",
+          "Ymir sits down on a rock and pulls off one of his huge boots. He rubs his toes and groans. They are blue with cold. He looks at you. You are warm, and he can see your breath steam. He picks you up by the back of your armor and pushes you down into the boot, feet first, until only your head sticks out of the top.",
+          "Then he pushes his foot into the boot beside you. His cold toes press against your back. It is dark in the boot and it smells of old leather and seaweed. He pulls the boot tight and stands up. When he walks, you are squeezed with every step. When he stops, he wiggles his toes against you and sighs. He walks deeper into the cave to his bed of ice and lies down. He does not take off the boot. He tells you that you will stay there until summer, and summer does not come to this cave."
+        ]
+      },
+      "ja": {
+        "title": "足温め",
+        "reason": "ユミールは足が冷たかったので、温めるためにあなたを自分のブーツにつっこんだ",
+        "background": [
+          "あなたは光の戦士だ。あなたはハルブレーカー・アイルの浜辺で、紅血聖女団をやぶった。彼女たちが掘った穴は島の下のほら穴に通じていて、そこから深い冷気が上がってくる。中では、ユミールという氷の巨人が長い眠りから目覚めた。家ほどの背たけがあり、その息は壁の海水をこおらせる。彼は自分でもいつも寒い。負ければ、冷気はほら穴から島じゅうに広がる。"
+        ],
+        "defeat": [
+          "ユミールが大きなこぶしを振ると、天井から氷が落ちる。霜の波が床を走り、あなたのブーツをその場にこおりつかせる。こぶしがあなたの胸を打ち、あなたはほら穴の壁にたたきつけられる。あなたは雪の上に倒れ、起き上がれない。",
+          "ユミールは岩に座り、大きなブーツを片方ぬぐ。足の指をさすって、うめく。指は寒さで青くなっている。彼はあなたを見る。あなたは温かく、息が白く湯気になっているのが見える。彼はよろいの背中をつかんであなたを持ち上げ、足からブーツの中に押しこむ。頭だけが上から出るまで押しこむ。",
+          "それから自分の足を、あなたの横からブーツに押しこむ。冷たい足の指があなたの背中に押しつけられる。ブーツの中は暗く、古い革と海草のにおいがする。彼はブーツをきつくはき、立ち上がる。歩くと、一歩ごとにあなたはしめつけられる。止まると、彼はあなたに当てた足の指をもぞもぞ動かし、ため息をつく。彼はほら穴の奥の氷の寝床まで歩いて、横になる。ブーツはぬがない。夏まで、そこにいてもらうと彼は言う。このほら穴に夏は来ない。"
+        ]
+      },
+      "de": {
+        "title": "Der Fußwärmer",
+        "reason": "Ymir hatte kalte Füße und steckte dich zum Wärmen in seinen Stiefel",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die blutroten Sirenen am Strand von Hullbreaker Isle besiegt. Ihr Graben hat eine Höhle unter der Insel geöffnet, und aus ihr steigt tiefe Kälte. Drinnen ist ein Eisriese namens Ymir aus langem Schlaf erwacht. Er ist so groß wie ein Haus, und sein Atem lässt das Meerwasser an den Wänden gefrieren. Er friert die ganze Zeit, sogar selbst. Wenn du verlierst, breitet sich die Kälte aus der Höhle über die Insel aus."
+        ],
+        "defeat": [
+          "Ymir schwingt seine großen Fäuste, und Eis fällt von der Decke. Eine Welle aus Frost läuft über den Boden und friert deine Stiefel fest. Seine Faust trifft deine Brust und wirft dich gegen die Höhlenwand. Du fällst in den Schnee und kommst nicht hoch.",
+          "Ymir setzt sich auf einen Felsen und zieht einen seiner riesigen Stiefel aus. Er reibt seine Zehen und brummt. Sie sind blau vor Kälte. Er sieht dich an. Du bist warm, und er sieht deinen Atem dampfen. Er hebt dich hinten an der Rüstung hoch und stopft dich mit den Füßen voran in den Stiefel, bis nur noch dein Kopf oben herausschaut.",
+          "Dann schiebt er seinen Fuß neben dir in den Stiefel. Seine kalten Zehen drücken gegen deinen Rücken. Im Stiefel ist es dunkel, und es riecht nach altem Leder und Seetang. Er zieht den Stiefel fest und steht auf. Wenn er geht, wirst du bei jedem Schritt gequetscht. Wenn er stehen bleibt, wackelt er mit den Zehen an dir und seufzt. Er geht tiefer in die Höhle zu seinem Bett aus Eis und legt sich hin. Den Stiefel zieht er nicht aus. Er sagt dir, du bleibst dort bis zum Sommer, und in diese Höhle kommt kein Sommer."
+        ]
+      },
+      "fr": {
+        "title": "La bouillotte",
+        "reason": "Ymir avait froid aux pieds et vous a fourrée dans sa botte",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu les Sirènes sanguinaires sur la plage de Crèvecarène. Leurs fouilles ont ouvert une grotte sous l’île, d’où monte un froid profond. À l’intérieur, un géant de glace nommé Ymir s’est réveillé d’un long sommeil. Il est grand comme une maison, et son souffle gèle l’eau de mer sur les parois. Il a froid tout le temps, même lui. Si vous perdez, le froid se répand de la grotte sur toute l’île."
+        ],
+        "defeat": [
+          "Ymir balance ses gros poings, et de la glace tombe du plafond. Une vague de givre court sur le sol et gèle vos bottes sur place. Son poing frappe votre poitrine et vous jette contre la paroi de la grotte. Vous tombez dans la neige et vous ne pouvez plus vous relever.",
+          "Ymir s’assoit sur un rocher et retire une de ses énormes bottes. Il se frotte les orteils en grommelant. Ils sont bleus de froid. Il vous regarde. Vous êtes chaude, et il voit votre souffle fumer. Il vous soulève par le dos de votre armure et vous enfonce dans la botte, les pieds d’abord, jusqu’à ce que seule votre tête dépasse.",
+          "Puis il enfonce son pied dans la botte à côté de vous. Ses orteils froids se pressent contre votre dos. Il fait noir dans la botte, et ça sent le vieux cuir et les algues. Il serre la botte et se lève. Quand il marche, vous êtes écrasée à chaque pas. Quand il s’arrête, il remue les orteils contre vous et soupire. Il s’enfonce dans la grotte jusqu’à son lit de glace et se couche. Il ne retire pas la botte. Il vous dit que vous resterez là jusqu’à l’été, et l’été ne vient jamais dans cette grotte."
+        ]
+      },
+      "zh": {
+        "title": "暖脚的",
+        "reason": "尤弥尔的脚冷，就把你塞进自己的靴子里暖脚",
+        "background": [
+          "你是光之战士。你在破舰岛的海滩上打败了红血圣女团。她们挖开的洞通到了岛下面的一个山洞，深深的寒气从那里冒上来。山洞里，一个叫尤弥尔的冰巨人从长长的沉睡中醒了过来。他有房子那么高，他呼出的气能把洞壁上的海水冻住。他自己也一直觉得冷。你要是输了，寒气就会从山洞里蔓延到整座岛上。"
+        ],
+        "defeat": [
+          "尤弥尔挥起巨大的拳头，冰块从洞顶掉下来。一道霜浪从地上扫过，把你的靴子冻在了原地。他的拳头打在你胸口，把你撞到洞壁上。你倒在雪里，起不来了。",
+          "尤弥尔在一块石头上坐下，脱下一只巨大的靴子。他揉着脚趾头直哼哼，脚趾头冻得发青。他看着你。你身上是暖的，他看得见你呼出的白气。他抓住你铠甲的后背把你提起来，脚朝下塞进靴子里，一直塞到只有你的头露在靴口外面。",
+          "然后他把自己的脚也挤进靴子里，挨着你。他冰冷的脚趾头贴在你的背上。靴子里又黑，又是一股旧皮子和海草的味道。他把靴子穿紧，站了起来。他一走路，每走一步你都被挤一下。他一停下来，就用脚趾头在你身上蹭一蹭，舒服地叹口气。他走到山洞深处他的冰床上躺下，没有脱靴子。他告诉你，你要在里面一直待到夏天，可是这个山洞里从来没有夏天。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483693
+    ],
+    "note": "Warrior of Light; Hullbreaker Isle, the sea cave under the island; Mistbeard, sea beast with a beard of mist",
+    "text": {
+      "en": {
+        "title": "Caught in the Beard",
+        "reason": "Mistbeard tangled you in its whiskers and carried you like seaweed",
+        "background": [
+          "You are the Warrior of Light. You have beaten the Sirens on the beach and the ice giant Ymir in the cave of Hullbreaker Isle. At the bottom of the cave lies a pool that opens to the sea. Here lives Mistbeard, a huge old sea beast with long whiskers that float around its head like a beard of mist. The thing the pirates came for lies in its pool. If you lose, Mistbeard keeps the cave closed with its fog."
+        ],
+        "defeat": [
+          "Mistbeard breathes thick fog over the pool, and you cannot see. Its tail strikes out of the fog and throws you into the water. Waves push you against the rocks. You crawl onto a ledge, and its tail strikes you down again. You cannot rise.",
+          "Mistbeard swims close. Its long whiskers drift over you, soft and wet. They wrap around your arms and your legs. They twist through your hair and around your waist. When the beast moves its head, you are lifted off the ledge and hang in its beard like a piece of seaweed.",
+          "Mistbeard does not seem to notice you. It swims slowly around the pool, and you are pulled through the water with it. Your head goes under and comes up again. When it lifts its head out of the water to breathe, you hang in the air dripping, and then you are pulled down again. Small fish follow the beard and nibble at your hair. When you pull at a whisker, two more wrap around you. The beast swims out of the cave into the open sea to hunt. It will carry you wherever it goes, tangled in its beard, until the whiskers let go."
+        ]
+      },
+      "ja": {
+        "title": "ひげにからまって",
+        "reason": "霧髭は長いひげにあなたをからめ、海草のように連れ回した",
+        "background": [
+          "あなたは光の戦士だ。あなたはハルブレーカー・アイルの浜辺で聖女団を、ほら穴で氷の巨人ユミールを倒した。ほら穴の底には、海につながる水たまりがある。ここには霧髭がすんでいる。頭のまわりに長いひげが霧のようにただよう、巨大で年老いた海の獣だ。海賊たちが求めたものは、その水たまりの中にある。負ければ、霧髭は霧でほら穴を閉ざしたままにする。"
+        ],
+        "defeat": [
+          "霧髭が水たまりの上に濃い霧をはき、何も見えなくなる。霧の中から尾がとび出し、あなたを水の中へ投げこむ。波があなたを岩に打ちつける。岩だなにはい上がると、尾がまたあなたを打ち倒す。あなたは起き上がれない。",
+          "霧髭が近くまで泳いでくる。長いひげが、やわらかくぬれて、あなたの上をただよう。ひげはあなたの腕と足に巻きつく。髪の中を通り、腰に巻きつく。獣が頭を動かすと、あなたは岩だなから持ち上げられ、海草のようにひげの中にぶら下がる。",
+          "霧髭はあなたに気づいていないようだ。水たまりの中をゆっくり泳ぎ回り、あなたはいっしょに水の中を引っぱられる。頭が水にしずみ、また出る。獣が息をするために頭を水から出すと、あなたは水をしたたらせて空中にぶら下がり、またしずめられる。小さな魚たちがひげについてきて、あなたの髪をつつく。ひげを一本引っぱると、さらに二本が巻きつく。獣はえさをとりに、ほら穴から外の海へ泳ぎ出る。ひげがほどけるまで、獣はどこへ行くにもあなたをひげにからめて連れていく。"
+        ]
+      },
+      "de": {
+        "title": "Im Bart gefangen",
+        "reason": "Rauschebart verfing dich in seinen Barteln und trug dich mit wie Seetang",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Sirenen am Strand und den Eisriesen Ymir in der Höhle von Hullbreaker Isle besiegt. Am Grund der Höhle liegt ein Becken, das sich zum Meer öffnet. Hier lebt Rauschebart, ein riesiges altes Meerestier mit langen Barteln, die um seinen Kopf schweben wie ein Bart aus Nebel. Das, wofür die Piratinnen kamen, liegt in seinem Becken. Wenn du verlierst, hält Rauschebart die Höhle mit seinem Nebel verschlossen."
+        ],
+        "defeat": [
+          "Rauschebart haucht dichten Nebel über das Becken, und du siehst nichts mehr. Sein Schwanz schlägt aus dem Nebel und wirft dich ins Wasser. Wellen drücken dich gegen die Felsen. Du kriechst auf einen Felsvorsprung, und sein Schwanz schlägt dich wieder nieder. Du kommst nicht hoch.",
+          "Rauschebart schwimmt heran. Seine langen Barteln treiben über dich, weich und nass. Sie wickeln sich um deine Arme und deine Beine. Sie winden sich durch deine Haare und um deine Taille. Als das Tier den Kopf bewegt, wirst du vom Vorsprung gehoben und hängst in seinem Bart wie ein Stück Seetang.",
+          "Rauschebart scheint dich nicht zu bemerken. Er schwimmt langsam im Becken umher, und du wirst mit ihm durchs Wasser gezogen. Dein Kopf geht unter und kommt wieder hoch. Als er den Kopf zum Atmen aus dem Wasser hebt, hängst du tropfend in der Luft, und dann wirst du wieder hinuntergezogen. Kleine Fische folgen dem Bart und knabbern an deinen Haaren. Ziehst du an einer Bartel, wickeln sich zwei weitere um dich. Das Tier schwimmt aus der Höhle ins offene Meer, um zu jagen. Es nimmt dich mit, wohin es auch geht, in seinem Bart verfangen, bis die Barteln loslassen."
+        ]
+      },
+      "fr": {
+        "title": "Prise dans la barbe",
+        "reason": "Barbe-Brume vous a emmêlée dans ses barbillons comme une algue",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez battu les Sirènes sur la plage et le géant de glace Ymir dans la grotte de Crèvecarène. Au fond de la grotte se trouve un bassin ouvert sur la mer. Ici vit Barbe-Brume, une énorme et vieille bête marine dont les longs barbillons flottent autour de sa tête comme une barbe de brume. Ce que les pirates cherchaient se trouve dans son bassin. Si vous perdez, Barbe-Brume garde la grotte fermée par son brouillard."
+        ],
+        "defeat": [
+          "Barbe-Brume souffle un brouillard épais sur le bassin, et vous ne voyez plus rien. Sa queue sort du brouillard et vous jette dans l’eau. Les vagues vous poussent contre les rochers. Vous rampez sur une corniche, et sa queue vous abat de nouveau. Vous ne pouvez plus vous relever.",
+          "Barbe-Brume nage tout près. Ses longs barbillons flottent sur vous, doux et mouillés. Ils s’enroulent autour de vos bras et de vos jambes. Ils passent dans vos cheveux et autour de votre taille. Quand la bête bouge la tête, vous êtes soulevée de la corniche et vous pendez dans sa barbe comme un morceau d’algue.",
+          "Barbe-Brume ne semble pas vous remarquer. Il nage lentement autour du bassin, et vous êtes tirée dans l’eau avec lui. Votre tête plonge et ressort. Quand il sort la tête de l’eau pour respirer, vous pendez en l’air, ruisselante, puis vous êtes tirée de nouveau vers le bas. De petits poissons suivent la barbe et mordillent vos cheveux. Quand vous tirez sur un barbillon, deux autres s’enroulent autour de vous. La bête sort de la grotte vers la haute mer pour chasser. Elle vous emportera partout où elle va, emmêlée dans sa barbe, jusqu’à ce que les barbillons vous lâchent."
+        ]
+      },
+      "zh": {
+        "title": "缠在胡须里",
+        "reason": "雾须王用长长的胡须把你缠住，像带着一团海草一样带着你游",
+        "background": [
+          "你是光之战士。你在破舰岛的海滩上打败了圣女团，又在山洞里打倒了冰巨人尤弥尔。山洞最底下有一个通向大海的水潭。这里住着雾须王，一头巨大的老海兽，长长的胡须像一团雾一样飘在它的头周围。海盗们要找的东西就在它的水潭里。你要是输了，雾须王就会用它的雾把山洞一直封着。"
+        ],
+        "defeat": [
+          "雾须王朝水潭吐出浓浓的雾，你什么也看不见了。它的尾巴从雾里扫出来，把你甩进水里。浪把你推到礁石上。你刚爬上一块岩台，它的尾巴又把你打倒了。你起不来了。",
+          "雾须王游到你跟前。它长长的胡须软软地、湿湿地飘到你身上，缠住你的胳膊和腿，穿过你的头发，绕住你的腰。海兽一动头，你就被从岩台上提了起来，像一团海草一样挂在它的胡须里。",
+          "雾须王好像根本没注意到你。它在水潭里慢慢地游，你就被它拖着在水里走。你的头沉下去，又浮上来。它把头抬出水面换气的时候，你就湿淋淋地挂在半空中，然后又被拖下水去。小鱼跟着它的胡须游，啄你的头发。你扯一根胡须，就有两根缠得更紧。海兽游出山洞，到外面的大海里去找吃的。它去哪里就把你带到哪里，一直缠在它的胡须里，直到那些胡须松开为止。"
+        ]
+      }
+    }
+  }
+]

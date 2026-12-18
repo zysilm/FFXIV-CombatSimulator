@@ -1,0 +1,546 @@
+[
+  {
+    "battles": [
+      2147549258
+    ],
+    "note": "Warrior of Light in the First; Anamnesis Anyder, the ancient archive deep in the Tempest; the Unknown, a creature that eats memories",
+    "text": {
+      "en": {
+        "title": "Your Name Eaten",
+        "reason": "The Unknown ate your memories one by one",
+        "background": [
+          "You are the Warrior of Light in the First, and your friends call you the hero who brought back the night sky. Deep under the sea, deeper than the copy of Amaurot, lie the ruins of Anamnesis Anyder, an ancient archive. You and your friends go down to search its forgotten records. In a dark hall, something without a clear shape moves. It has no name, so it is called the Unknown. It feeds on memories. If you lose, the records will stay buried."
+        ],
+        "defeat": [
+          "The Unknown reaches out with long, wet arms. Its spores fill the air, and you cough. One arm wraps around your legs and pulls you down. Another slaps you against the floor. You cannot get up.",
+          "The Unknown lays one cold arm on your forehead. On the wall of the hall, a picture appears. It is your memory of the day you freed Ala Mhigo. The crowd is cheering. The Unknown makes a sucking sound. The picture fades, and you cannot remember that day any more. Then another picture appears: your first fight as a young adventurer. It fades too.",
+          "The Unknown goes on. Your friends' faces appear on the wall and fade, one after another. Your home appears and fades. You try to hold on to them, but they slip away. At last your own name appears on the wall in large letters. The Unknown eats it slowly. You open your mouth to say your name, and nothing comes. “Now you are like me,” it says. “Unknown.” It lets you go. You sit on the floor of the archive and look at your own hands and do not know whose they are."
+        ]
+      },
+      "ja": {
+        "title": "食べられた名前",
+        "reason": "正体不明はあなたの記憶を一つずつ食べた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。仲間たちは、あなたを夜空を取り戻した英雄と呼ぶ。海の底深く、アーモロートの写しよりもさらに深くに、古い記録庫アニドラス・アナムネーシスの遺跡がある。あなたは仲間と、忘れられた記録を探しに降りた。暗い広間で、はっきりした形のない何かが動いている。名前がないので、正体不明と呼ばれている。記憶を食べる魔物だ。負ければ、記録は埋もれたままだ。"
+        ],
+        "defeat": [
+          "正体不明が、長くぬれた腕を伸ばしてきた。胞子が宙に満ち、あなたはせき込む。一本の腕が脚に巻きつき、あなたを引き倒す。別の腕があなたを床に叩きつけた。起き上がれない。",
+          "正体不明は冷たい腕の一本をあなたの額にのせた。広間の壁に、絵が浮かび上がる。アラミゴを解放した日の、あなたの記憶だ。群衆が歓声を上げている。正体不明が何かを吸うような音を立てた。絵は薄れ、あなたはもうその日を思い出せない。次の絵が浮かぶ。若い冒険者だったころの、最初の戦いだ。それも薄れていく。",
+          "正体不明は続けた。仲間たちの顔が壁に浮かび、一人ずつ消えていく。あなたの故郷が浮かび、消える。つかまえておこうとしても、するりと逃げていく。最後に、あなた自身の名前が大きな文字で壁に浮かんだ。正体不明はそれをゆっくりと食べた。あなたは自分の名前を言おうと口を開けたが、何も出てこない。「これでお前もわたしと同じだ。正体不明だ」と魔物は言った。そしてあなたを放した。あなたは記録庫の床に座り込み、自分の手を見つめたが、それが誰の手なのかわからなかった。"
+        ]
+      },
+      "de": {
+        "title": "Dein Name gefressen",
+        "reason": "Das Monstrum fraß deine Erinnerungen, eine nach der anderen",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt, und deine Freunde nennen dich die Heldin, die den Nachthimmel zurückgebracht hat. Tief unter dem Meer, tiefer noch als die Kopie von Amaurot, liegen die Ruinen von Anamnesis Anyder, einem uralten Archiv. Du steigst mit deinen Freunden hinab, um seine vergessenen Aufzeichnungen zu durchsuchen. In einer dunklen Halle bewegt sich etwas ohne klare Gestalt. Es hat keinen Namen, man nennt es das abscheuliche Monstrum. Es nährt sich von Erinnerungen. Verlierst du, bleiben die Aufzeichnungen begraben."
+        ],
+        "defeat": [
+          "Das Monstrum streckt lange, nasse Arme aus. Seine Sporen füllen die Luft, und du hustest. Ein Arm wickelt sich um deine Beine und zieht dich zu Boden. Ein anderer schlägt dich auf den Boden. Du kommst nicht mehr hoch.",
+          "Das Monstrum legt einen kalten Arm auf deine Stirn. An der Wand der Halle erscheint ein Bild. Es ist deine Erinnerung an den Tag, an dem du Ala Mhigo befreit hast. Die Menge jubelt. Das Monstrum macht ein saugendes Geräusch. Das Bild verblasst, und du kannst dich an diesen Tag nicht mehr erinnern. Dann erscheint ein anderes Bild: dein erster Kampf als junge Abenteurerin. Auch das verblasst.",
+          "Das Monstrum macht weiter. Die Gesichter deiner Freunde erscheinen an der Wand und verblassen, eines nach dem anderen. Deine Heimat erscheint und verblasst. Du willst sie festhalten, aber sie entgleiten dir. Zuletzt erscheint dein eigener Name in großen Buchstaben an der Wand. Das Monstrum frisst ihn langsam. Du öffnest den Mund, um deinen Namen zu sagen, und es kommt nichts. „Jetzt bist du wie ich“, sagt es. „Unbekannt.“ Es lässt dich los. Du sitzt auf dem Boden des Archivs, siehst deine eigenen Hände an und weißt nicht, wem sie gehören."
+        ]
+      },
+      "fr": {
+        "title": "Votre nom dévoré",
+        "reason": "L'inconnu a mangé vos souvenirs un par un",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde, et vos amis vous appellent l'héroïne qui a rendu le ciel de la nuit. Au fond de la mer, plus profond encore que la copie d'Amaurote, se trouvent les ruines d'Anamnesis Anydre, une archive très ancienne. Vous y descendez avec vos amis pour fouiller ses écrits oubliés. Dans une salle sombre, quelque chose sans forme claire bouge. Il n'a pas de nom, alors on l'appelle l'inconnu. Il se nourrit de souvenirs. Si vous perdez, les écrits resteront enfouis."
+        ],
+        "defeat": [
+          "L'inconnu tend de longs bras mouillés. Ses spores remplissent l'air, et vous toussez. Un bras s'enroule autour de vos jambes et vous tire au sol. Un autre vous plaque contre le sol. Vous ne pouvez plus vous relever.",
+          "L'inconnu pose un bras froid sur votre front. Sur le mur de la salle, une image apparaît. C'est votre souvenir du jour où vous avez libéré Ala Mhigo. La foule crie de joie. L'inconnu fait un bruit de succion. L'image s'efface, et vous ne vous souvenez plus de ce jour. Puis une autre image apparaît : votre premier combat de jeune aventurière. Elle s'efface aussi.",
+          "L'inconnu continue. Les visages de vos amis apparaissent sur le mur et s'effacent, l'un après l'autre. Votre maison apparaît et s'efface. Vous essayez de les retenir, mais ils vous échappent. Enfin, votre propre nom apparaît sur le mur en grandes lettres. L'inconnu le mange lentement. Vous ouvrez la bouche pour dire votre nom, et rien ne vient. « Maintenant, vous êtes comme moi, dit-il. Inconnue. » Il vous lâche. Vous restez assise sur le sol de l'archive, vous regardez vos mains, et vous ne savez pas à qui elles sont."
+        ]
+      },
+      "zh": {
+        "title": "被吃掉的名字",
+        "reason": "不明物体把你的记忆一段一段吃掉了",
+        "background": [
+          "你是在第一世界的光之战士，伙伴们叫你带回夜空的英雄。在海底深处，比复制的亚马乌罗提还要深的地方，有古代资料馆阿尼德罗追忆馆的遗迹。你和伙伴们下去寻找那些被遗忘的记录。在一座黑暗的大厅里，有个没有固定形状的东西在动。它没有名字，大家叫它不明物体。它以记忆为食。你要是输了，那些记录就会一直埋在这里。"
+        ],
+        "defeat": [
+          "不明物体伸出又长又湿的手臂。它的孢子飘满了空气，你咳嗽起来。一条手臂缠住你的腿，把你拉倒。另一条手臂把你摔在地上。你爬不起来。",
+          "不明物体把一条冰冷的手臂放在你的额头上。大厅的墙上出现了一幅画面，是你解放阿拉米格那天的记忆。人群在欢呼。不明物体发出吸东西的声音。画面淡了下去，你再也想不起那一天了。接着又出现了一幅画面：你还是年轻冒险者时的第一场战斗。它也淡了下去。",
+          "不明物体继续吃。伙伴们的脸一张张出现在墙上，又一张张消失。你的家乡出现了，又消失了。你想抓住它们，可它们都溜走了。最后，你自己的名字用大大的字出现在墙上。不明物体慢慢地把它吃掉了。你张开嘴想说出自己的名字，却什么也说不出来。“现在你和我一样了，”它说，“不明。”它放开了你。你坐在资料馆的地上，看着自己的手，不知道这是谁的手。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483722
+    ],
+    "note": "Warrior of Light in the First; Anamnesis Anyder, the flooded deepest hall; Rukshs Dheem, an ancient deep-sea beast with a glowing lure",
+    "text": {
+      "en": {
+        "title": "Bait on a Line",
+        "reason": "Rukshs Dheem hung you from its lure as bait for fish",
+        "background": [
+          "You are the Warrior of Light in the First. You got your memories back when the Unknown fell, and you went down to the deepest hall of Anamnesis Anyder. Water has flooded it. Here lives Rukshs Dheem, an ancient beast of the deep sea. A long stalk grows from its head, and a light glows at the end of it. Small fish swim toward the light, and it eats them. If you lose, you cannot reach the last records."
+        ],
+        "defeat": [
+          "Rukshs Dheem rises out of the water and sends waves across the hall. The waves knock you off your feet. Its light flashes in your eyes, and you cannot see. Its heavy fin hits you. You fall into the water at the edge of the hall and cannot get up.",
+          "Rukshs Dheem looks at you with its big round eyes. Then it looks up at its light. “Small fish do not come close any more,” it says. “They know my light. They do not know you.” It bends its long stalk down. Thin threads wrap around your waist and tie you under the light.",
+          "Rukshs Dheem lifts the stalk, and you hang in front of its mouth. It sinks under the water with you. You hold your breath. The light glows above you, and you hang there in the dark water. Small fish come and look at you. They nibble at your hair and your fingers. When enough fish have come, it opens its mouth and swallows them, close in front of your face. Then it lifts you up to breathe once, and lets you down again. It fishes like this all night."
+        ]
+      },
+      "ja": {
+        "title": "釣りのえさ",
+        "reason": "ルクスィー・ディーマはあなたを光る竿に吊るし、魚のえさにした",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。正体不明が倒れて記憶が戻り、アニドラス・アナムネーシスの一番深い広間へ降りた。広間は水に沈んでいる。ここにルクスィー・ディーマが住んでいる。深い海の古代の獣だ。頭から長い竿のようなものが生え、その先に光がともっている。小魚が光に寄ってくると、それを食べる。負ければ、最後の記録にはたどり着けない。"
+        ],
+        "defeat": [
+          "ルクスィー・ディーマが水から立ち上がり、広間に波を送った。波があなたの足をさらう。光が目の前で明滅し、何も見えない。重いひれがあなたを打った。あなたは広間のふちの水の中に倒れ、起き上がれない。",
+          "ルクスィー・ディーマは大きな丸い目であなたを見た。それから頭の上の光を見上げた。「小魚がもう近づいてこない。わたしの光を覚えたのだ。だが、お前のことは知らない」。獣は長い竿を曲げて下ろした。細い糸があなたの腰に巻きつき、光の下にあなたを吊るした。",
+          "ルクスィー・ディーマが竿を上げると、あなたは獣の口の前にぶら下がった。獣はあなたを吊るしたまま水に沈む。あなたは息を止める。頭の上で光がともり、あなたは暗い水の中にぶら下がっている。小魚たちが寄ってきて、あなたを見る。髪や指をつつく。十分に魚が集まると、獣は口を開け、あなたの顔のすぐ前で魚を飲み込んだ。それから一度だけ、息をさせるためにあなたを水の上へ上げ、また下ろす。獣は一晩じゅう、こうして釣りをした。"
+        ]
+      },
+      "de": {
+        "title": "Köder an der Leine",
+        "reason": "Rukshs Dheem hängte dich als Köder an seine Leuchtangel",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Als das Monstrum fiel, kamen deine Erinnerungen zurück, und du bist in die tiefste Halle von Anamnesis Anyder hinabgestiegen. Wasser hat sie geflutet. Hier lebt Rukshs Dheem, ein uraltes Tier der Tiefsee. Aus seinem Kopf wächst ein langer Stiel, und an seinem Ende leuchtet ein Licht. Kleine Fische schwimmen zum Licht, und es frisst sie. Verlierst du, erreichst du die letzten Aufzeichnungen nicht."
+        ],
+        "defeat": [
+          "Rukshs Dheem steigt aus dem Wasser und schickt Wellen durch die Halle. Die Wellen reißen dich von den Füßen. Sein Licht blitzt dir in die Augen, und du siehst nichts. Seine schwere Flosse trifft dich. Du fällst am Rand der Halle ins Wasser und kommst nicht mehr hoch.",
+          "Rukshs Dheem sieht dich mit seinen großen runden Augen an. Dann sieht es zu seinem Licht hinauf. „Die kleinen Fische kommen nicht mehr nah“, sagt es. „Sie kennen mein Licht. Dich kennen sie nicht.“ Es biegt seinen langen Stiel herunter. Dünne Fäden wickeln sich um deine Hüfte und binden dich unter dem Licht fest.",
+          "Rukshs Dheem hebt den Stiel, und du hängst vor seinem Maul. Es sinkt mit dir unter Wasser. Du hältst die Luft an. Über dir leuchtet das Licht, und du hängst im dunklen Wasser. Kleine Fische kommen und sehen dich an. Sie knabbern an deinem Haar und deinen Fingern. Als genug Fische da sind, öffnet es das Maul und verschluckt sie, dicht vor deinem Gesicht. Dann hebt es dich einmal zum Atmen hoch und lässt dich wieder hinunter. So angelt es die ganze Nacht."
+        ]
+      },
+      "fr": {
+        "title": "L'appât au bout du fil",
+        "reason": "Rukshs Dheem vous a pendue à son leurre comme appât",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Quand l'inconnu est tombé, vos souvenirs sont revenus, et vous êtes descendue dans la salle la plus profonde d'Anamnesis Anydre. L'eau l'a envahie. Ici vit Rukshs Dheem, une bête ancienne des grands fonds. Une longue tige pousse sur sa tête, et une lumière brille au bout. Les petits poissons nagent vers la lumière, et il les mange. Si vous perdez, vous n'atteindrez pas les derniers écrits."
+        ],
+        "defeat": [
+          "Rukshs Dheem sort de l'eau et envoie des vagues dans la salle. Les vagues vous font tomber. Sa lumière clignote dans vos yeux, et vous ne voyez plus rien. Sa lourde nageoire vous frappe. Vous tombez dans l'eau au bord de la salle et vous ne pouvez plus vous relever.",
+          "Rukshs Dheem vous regarde avec ses grands yeux ronds. Puis il lève les yeux vers sa lumière. « Les petits poissons ne s'approchent plus, dit-il. Ils connaissent ma lumière. Vous, ils ne vous connaissent pas. » Il courbe sa longue tige vers le bas. Des fils fins s'enroulent autour de votre taille et vous attachent sous la lumière.",
+          "Rukshs Dheem lève la tige, et vous pendez devant sa bouche. Il plonge sous l'eau avec vous. Vous retenez votre souffle. La lumière brille au-dessus de vous, et vous pendez dans l'eau noire. De petits poissons viennent vous regarder. Ils grignotent vos cheveux et vos doigts. Quand assez de poissons sont venus, il ouvre la bouche et les avale, tout près de votre visage. Puis il vous remonte une fois pour respirer et vous redescend. Il pêche ainsi toute la nuit."
+        ]
+      },
+      "zh": {
+        "title": "钓线上的饵",
+        "reason": "鲁克嘶·蒂母把你挂在发光的钓竿上当鱼饵",
+        "background": [
+          "你是在第一世界的光之战士。不明物体倒下以后，你的记忆回来了，你又往下来到阿尼德罗追忆馆最深的大厅。大厅已经被水淹了。这里住着鲁克嘶·蒂母，一头远古的深海巨兽。它的头上长着一根长长的杆子，杆子顶端亮着一盏光。小鱼朝光游过来，它就把它们吃掉。你要是输了，就到不了最后的记录那里。"
+        ],
+        "defeat": [
+          "鲁克嘶·蒂母从水里升起来，掀起一道道波浪冲过大厅，把你冲倒了。它的光在你眼前一闪一闪，你什么都看不见。它沉重的鳍打中了你。你倒在大厅边上的水里，爬不起来。",
+          "鲁克嘶·蒂母用又大又圆的眼睛看着你，又抬头看了看自己的光。“小鱼不再靠近了，”它说，“它们认得我的光，可是它们不认得你。”它把长杆弯下来。细细的丝缠住你的腰，把你绑在了光的下面。",
+          "鲁克嘶·蒂母举起长杆，你就挂在了它的嘴前面。它带着你沉进水里。你屏住呼吸。光在你头顶亮着，你挂在黑漆漆的水里。小鱼游过来看你，啄你的头发和手指。等鱼来得够多了，它就张开嘴，在你的脸前面把它们一口吞下。然后它把你提出水面吸一口气，再放下去。它就这样钓了一整夜。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549259
+    ],
+    "note": "Warrior of Light, hero of Norvrandt; the Heroes' Gauntlet, phantoms of old heroes attack across Norvrandt; spectral thief",
+    "text": {
+      "en": {
+        "title": "Nothing Left to Steal",
+        "reason": "The phantom thief stole everything from you, even your armor",
+        "background": [
+          "You are the Warrior of Light, the hero who brought the night back to Norvrandt. Now phantoms in the shape of famous heroes of old attack its towns. Someone is calling them with stolen magic. You and your friends lead the phantoms away from the people and fight them on a broken road. The first to step out of the shadows is the spectral thief. It is quick and silent, and it has never failed to steal. If you lose, the phantoms will turn back to the towns."
+        ],
+        "defeat": [
+          "The spectral thief vanishes and appears behind you. Its daggers cut your back. You turn, and it is gone again. It trips you from the side. You fall on the road, and it kicks your weapon out of your hand. You cannot get up.",
+          "The spectral thief kneels on your back. It opens your pouch and takes your coins. It takes your map, your potions and your ring. “Not enough,” it says. It unbuckles your helmet and takes it. It takes your gloves. It pulls off your boots one by one.",
+          "The thief rolls you over and unbuckles your chest plate. It takes your shoulder plates and your leg plates. It takes your cloak and your belt. At last you lie on the road in your padded underclothes, with bare feet. The thief looks at you and laughs. “That is all? The great hero is just a girl in a padded shirt.” It ties everything into a bundle with your own cloak. It throws the bundle over its shoulder and walks away down the road. You see your helmet swinging on its back as it goes."
+        ]
+      },
+      "ja": {
+        "title": "盗る物はもうない",
+        "reason": "幻光のシーフはあなたから鎧まで何もかも盗んだ",
+        "background": [
+          "あなたは光の戦士だ。ノルヴラントに夜を取り戻した英雄だ。今、昔の有名な英雄の姿をした幻影たちが、その町々を襲っている。誰かが盗んだ魔法で呼び出しているのだ。あなたは仲間と、幻影を人々から引き離し、崩れた道の上で戦う。最初に影から出てきたのは、幻光のシーフだった。すばやく音もなく、盗みに失敗したことがない。負ければ、幻影たちはまた町へ向かう。"
+        ],
+        "defeat": [
+          "幻光のシーフが消え、あなたの後ろに現れた。短剣が背中を切る。振り向くと、もういない。横から足を払われた。あなたは道に倒れ、シーフが武器を手から蹴り飛ばした。起き上がれない。",
+          "幻光のシーフはあなたの背中にひざをついた。袋を開けて金を取る。地図も、薬も、指輪も取る。「足りないな」。かぶとの留め金を外して取る。手袋を取る。ブーツを片方ずつ引き抜いた。",
+          "シーフはあなたをあおむけにし、胸当ての留め金を外した。肩当ても、すね当ても取る。マントもベルトも取る。とうとうあなたは、鎧下の綿入れの服と素足だけで道に横たわった。シーフはあなたを見て笑った。「これで全部か。偉大な英雄も、綿入れのシャツを着たただの娘だな」。シーフはあなたのマントで全部を一つの包みにした。包みを肩にかつぎ、道を歩き去っていく。背中で、あなたのかぶとが揺れているのが見えた。"
+        ]
+      },
+      "de": {
+        "title": "Nichts mehr zu stehlen",
+        "reason": "Der Phantom-Dieb stahl dir alles, sogar die Rüstung",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin, die die Nacht nach Norvrandt zurückgebracht hat. Jetzt greifen Phantome in der Gestalt berühmter alter Helden seine Städte an. Jemand ruft sie mit gestohlener Magie. Du lockst die Phantome mit deinen Freunden von den Leuten weg und kämpfst auf einer zerstörten Straße gegen sie. Als Erster tritt der Phantom-Dieb aus den Schatten. Er ist schnell und lautlos, und er hat noch nie etwas nicht stehlen können. Verlierst du, wenden sich die Phantome wieder den Städten zu."
+        ],
+        "defeat": [
+          "Der Phantom-Dieb verschwindet und taucht hinter dir auf. Seine Dolche schneiden deinen Rücken. Du drehst dich um, und er ist wieder weg. Er stellt dir von der Seite ein Bein. Du fällst auf die Straße, und er tritt dir die Waffe aus der Hand. Du kommst nicht mehr hoch.",
+          "Der Phantom-Dieb kniet sich auf deinen Rücken. Er öffnet deinen Beutel und nimmt deine Münzen. Er nimmt deine Karte, deine Tränke und deinen Ring. „Nicht genug“, sagt er. Er schnallt deinen Helm ab und nimmt ihn. Er nimmt deine Handschuhe. Er zieht dir die Stiefel aus, einen nach dem anderen.",
+          "Der Dieb dreht dich um und schnallt deinen Brustpanzer ab. Er nimmt deine Schulterplatten und Beinplatten. Er nimmt deinen Umhang und deinen Gürtel. Zuletzt liegst du in deiner gepolsterten Unterkleidung und barfuß auf der Straße. Der Dieb sieht dich an und lacht. „Das ist alles? Die große Heldin ist nur ein Mädchen in einem gepolsterten Hemd.“ Er bindet alles mit deinem eigenen Umhang zu einem Bündel. Er wirft es über die Schulter und geht die Straße hinunter. Du siehst deinen Helm auf seinem Rücken schaukeln."
+        ]
+      },
+      "fr": {
+        "title": "Plus rien à voler",
+        "reason": "Le voleur spectral vous a tout volé, même votre armure",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne qui a rendu la nuit à Norvrandt. Maintenant, des spectres qui ont la forme de célèbres héros d'autrefois attaquent ses villes. Quelqu'un les appelle avec une magie volée. Avec vos amis, vous éloignez les spectres des habitants et vous les combattez sur une route en ruine. Le premier à sortir de l'ombre est le voleur spectral. Il est rapide et silencieux, et il n'a jamais raté un vol. Si vous perdez, les spectres retourneront vers les villes."
+        ],
+        "defeat": [
+          "Le voleur spectral disparaît et réapparaît derrière vous. Ses dagues coupent votre dos. Vous vous retournez, et il n'est plus là. Il vous fait un croche-pied par le côté. Vous tombez sur la route, et il fait sauter votre arme de votre main d'un coup de pied. Vous ne pouvez plus vous relever.",
+          "Le voleur spectral pose un genou sur votre dos. Il ouvre votre bourse et prend vos pièces. Il prend votre carte, vos potions et votre bague. « Pas assez », dit-il. Il défait votre casque et le prend. Il prend vos gants. Il vous enlève vos bottes, l'une après l'autre.",
+          "Le voleur vous retourne et défait votre plastron. Il prend vos épaulières et vos jambières. Il prend votre cape et votre ceinture. À la fin, vous êtes couchée sur la route dans vos sous-vêtements rembourrés, sans bottes. Le voleur vous regarde et rit. « C'est tout ? La grande héroïne n'est qu'une fille en chemise rembourrée. » Il fait un ballot de tout avec votre propre cape. Il jette le ballot sur son épaule et s'en va sur la route. Vous voyez votre casque se balancer sur son dos."
+        ]
+      },
+      "zh": {
+        "title": "没什么可偷了",
+        "reason": "幻光盗贼把你的东西全偷走了，连铠甲也不剩",
+        "background": [
+          "你是光之战士，为诺弗兰特带回黑夜的英雄。现在，一群长着古代著名英雄模样的幻影袭击了各个城镇。有人用偷来的魔法召唤了它们。你和伙伴们把幻影从百姓身边引开，在一条破败的大路上和它们战斗。第一个从阴影里走出来的是幻光盗贼。它又快又没有声音，从来没有失手过。你要是输了，幻影们就会回头去袭击城镇。"
+        ],
+        "defeat": [
+          "幻光盗贼一闪就不见了，又出现在你身后，匕首划过你的背。你转过身，它又不见了。它从侧面绊了你一脚。你摔倒在路上，它一脚把你的武器从手里踢飞。你爬不起来。",
+          "幻光盗贼单膝压在你背上。它打开你的钱袋，拿走了你的钱，又拿走了你的地图、药水和戒指。“不够。”它说。它解开你的头盔拿走，又拿走你的手套，把你的靴子一只一只拽了下来。",
+          "盗贼把你翻过来，解开你的胸甲，拿走你的护肩和护腿，又拿走你的斗篷和腰带。最后你只穿着铠甲下面的衬垫衣服，光着脚躺在路上。盗贼看着你笑了。“就这些？大英雄也不过是个穿着衬垫衣服的小姑娘。”它用你自己的斗篷把东西捆成一个包袱，甩到肩上，沿着大路走了。你看见你的头盔在它背上一晃一晃的。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614795
+    ],
+    "note": "Warrior of Light, hero of Norvrandt; the Heroes' Gauntlet, a ruined graveyard; spectral necromancer and her dead",
+    "text": {
+      "en": {
+        "title": "Not Dead Enough",
+        "reason": "The necromancer's dead buried you and dug you up again",
+        "background": [
+          "You are the Warrior of Light, the hero of Norvrandt. You got your armor back from the thief's bundle and went on after the phantoms. The road leads through an old graveyard. Here the spectral necromancer waits among the graves. She is the phantom of a mage who commands the dead. The ground moves as her dead climb out of it. If you lose, her dead army will march on the towns."
+        ],
+        "defeat": [
+          "The spectral necromancer raises her staff, and the dead climb out of the graves. Cold hands grab your ankles. You cut them away, but more come. Her dark magic hits your chest. You fall among the graves and cannot get up.",
+          "The necromancer stands over you. “A hero belongs in a grave,” she says. Her dead lift you and carry you to an open grave. They lay you in it. They take shovels and throw earth on you. The earth covers your legs and your chest. It falls on your face. You cough.",
+          "The necromancer hears you cough and frowns. “Not dead yet,” she says. “Dig her up.” The dead dig the earth away and pull you out. They lay you on the grass. She waits. You move your hand. “Not dead,” she says. “Bury her.” They put you back in the grave and throw the earth on you again. Then they dig you up again. This goes on all night. Each time she checks, and each time you are still alive. At dawn she tells the dead to leave the grave open, and she sits on a gravestone beside it to wait."
+        ]
+      },
+      "ja": {
+        "title": "まだ死んでいない",
+        "reason": "ネクロマンサーの死者たちはあなたを埋めては掘り出した",
+        "background": [
+          "あなたはノルヴラントの英雄、光の戦士だ。シーフの包みから鎧を取り返し、幻影を追って先へ進んだ。道は古い墓地を通っている。墓の間で、幻光のネクロマンサーが待っていた。死者を操る魔道士の幻影だ。地面が動き、彼女の死者たちがはい出してくる。負ければ、死者の軍勢が町へ向かう。"
+        ],
+        "defeat": [
+          "幻光のネクロマンサーが杖を上げると、死者たちが墓からはい出してきた。冷たい手があなたの足首をつかむ。振り払っても、次々に来る。闇の魔法が胸に当たった。あなたは墓の間に倒れ、起き上がれない。",
+          "ネクロマンサーはあなたの横に立った。「英雄の居場所は墓の中よ」。死者たちがあなたを持ち上げ、開いた墓穴まで運んだ。中に寝かせる。シャベルを取り、あなたの上に土をかける。土が脚を覆い、胸を覆う。顔にも落ちてくる。あなたはせき込んだ。",
+          "ネクロマンサーはせきを聞いて眉をひそめた。「まだ死んでいない。掘り出しなさい」。死者たちは土をどけ、あなたを引き出した。草の上に寝かせる。ネクロマンサーは待つ。あなたが手を動かした。「死んでいない。埋めなさい」。死者たちはあなたを墓に戻し、また土をかけた。それからまた掘り出す。これが一晩じゅう続いた。そのたびに彼女は確かめ、そのたびにあなたはまだ生きていた。夜明けに、彼女は死者たちに墓を開けたままにさせ、横の墓石に座って待った。"
+        ]
+      },
+      "de": {
+        "title": "Nicht tot genug",
+        "reason": "Die Toten begruben dich und gruben dich wieder aus",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin von Norvrandt. Du hast deine Rüstung aus dem Bündel des Diebes zurückgeholt und den Phantomen weiter nachgesetzt. Die Straße führt über einen alten Friedhof. Hier wartet die Phantom-Nekromantin zwischen den Gräbern. Sie ist das Phantom einer Magierin, die den Toten befiehlt. Der Boden bewegt sich, als ihre Toten herausklettern. Verlierst du, marschiert ihr Totenheer auf die Städte."
+        ],
+        "defeat": [
+          "Die Phantom-Nekromantin hebt ihren Stab, und die Toten klettern aus den Gräbern. Kalte Hände packen deine Knöchel. Du schlägst sie weg, aber es kommen mehr. Ihre dunkle Magie trifft deine Brust. Du fällst zwischen die Gräber und kommst nicht mehr hoch.",
+          "Die Nekromantin steht über dir. „Eine Heldin gehört ins Grab“, sagt sie. Ihre Toten heben dich hoch und tragen dich zu einem offenen Grab. Sie legen dich hinein. Sie nehmen Schaufeln und werfen Erde auf dich. Die Erde bedeckt deine Beine und deine Brust. Sie fällt dir aufs Gesicht. Du hustest.",
+          "Die Nekromantin hört dich husten und runzelt die Stirn. „Noch nicht tot“, sagt sie. „Grabt sie aus.“ Die Toten schaufeln die Erde weg und ziehen dich heraus. Sie legen dich ins Gras. Sie wartet. Du bewegst die Hand. „Nicht tot“, sagt sie. „Begrabt sie.“ Sie legen dich zurück ins Grab und werfen wieder Erde auf dich. Dann graben sie dich wieder aus. Das geht die ganze Nacht so. Jedes Mal prüft sie, und jedes Mal lebst du noch. Im Morgengrauen sagt sie den Toten, sie sollen das Grab offen lassen, und setzt sich daneben auf einen Grabstein, um zu warten."
+        ]
+      },
+      "fr": {
+        "title": "Pas assez morte",
+        "reason": "Les morts vous ont enterrée, puis déterrée, encore et encore",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne de Norvrandt. Vous avez repris votre armure dans le ballot du voleur et vous avez continué à poursuivre les spectres. La route traverse un vieux cimetière. Ici, la nécromancienne spectrale attend parmi les tombes. C'est le spectre d'une mage qui commande aux morts. Le sol bouge quand ses morts en sortent. Si vous perdez, son armée de morts marchera sur les villes."
+        ],
+        "defeat": [
+          "La nécromancienne spectrale lève son bâton, et les morts sortent des tombes. Des mains froides attrapent vos chevilles. Vous les repoussez, mais d'autres arrivent. Sa magie noire vous frappe la poitrine. Vous tombez parmi les tombes et vous ne pouvez plus vous relever.",
+          "La nécromancienne se tient au-dessus de vous. « La place d'une héroïne est dans une tombe », dit-elle. Ses morts vous soulèvent et vous portent jusqu'à une tombe ouverte. Ils vous couchent dedans. Ils prennent des pelles et jettent de la terre sur vous. La terre couvre vos jambes et votre poitrine. Elle tombe sur votre visage. Vous toussez.",
+          "La nécromancienne vous entend tousser et fronce les sourcils. « Pas encore morte, dit-elle. Déterrez-la. » Les morts enlèvent la terre et vous tirent dehors. Ils vous couchent dans l'herbe. Elle attend. Vous bougez la main. « Pas morte, dit-elle. Enterrez-la. » Ils vous remettent dans la tombe et jettent encore la terre sur vous. Puis ils vous déterrent de nouveau. Cela dure toute la nuit. Chaque fois elle vérifie, et chaque fois vous êtes encore vivante. À l'aube, elle dit aux morts de laisser la tombe ouverte, et elle s'assoit sur une pierre tombale à côté pour attendre."
+        ]
+      },
+      "zh": {
+        "title": "还没死透",
+        "reason": "亡灵把你埋进坟里，又挖出来，再埋进去",
+        "background": [
+          "你是光之战士，诺弗兰特的英雄。你从盗贼的包袱里拿回了铠甲，继续追赶幻影。大路穿过一片古老的墓地。幻光亡灵法师在坟墓之间等着。她是一个能指挥死人的法师的幻影。地面在动，她的死人正从土里爬出来。你要是输了，她的亡灵大军就会向城镇进发。"
+        ],
+        "defeat": [
+          "幻光亡灵法师举起法杖，死人从坟里爬了出来。冰冷的手抓住你的脚踝。你把它们甩开，可是越来越多。她的黑魔法打中了你的胸口。你倒在坟墓之间，爬不起来。",
+          "亡灵法师站在你身边。“英雄就该待在坟里。”她说。她的死人们把你抬起来，抬到一个挖开的坟坑前，把你放进去。它们拿起铁锹往你身上铲土。土盖住了你的腿，又盖住了你的胸口，落到你脸上。你咳嗽起来。",
+          "亡灵法师听见你咳嗽，皱起了眉头。“还没死。”她说，“挖出来。”死人们把土铲开，把你拉了出来，放在草地上。她等着。你动了动手。“没死。”她说，“埋回去。”它们又把你放回坟里，再往你身上铲土。然后又把你挖出来。就这样折腾了一整夜。她每次都要检查，每次你都还活着。天亮的时候，她叫死人们别把坟填上，自己坐在旁边的一块墓碑上等着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483723
+    ],
+    "note": "Warrior of Light, hero of Norvrandt; the Heroes' Gauntlet, the last field; spectral berserker, a phantom of raging strength",
+    "text": {
+      "en": {
+        "title": "The Berserker's Club",
+        "reason": "The berserker swung you by the legs as a club",
+        "background": [
+          "You are the Warrior of Light, the hero of Norvrandt. You climbed out of the open grave and caught up with the last of the phantoms on a wide field. The spectral berserker waits there. It is the phantom of a warrior who fought in a blind rage and never stopped until everything around it was broken. Its axe has broken in two. If you lose, there will be nothing between the phantoms and the Crystarium."
+        ],
+        "defeat": [
+          "The spectral berserker roars and charges. You block its fist, and your arms shake. It hits you again and again without stopping. It grabs you by the cloak and throws you across the field. You land on your back and cannot get up.",
+          "The berserker looks at its broken axe and throws it away. It looks around for a new weapon. It finds you. It takes you by both ankles and lifts you off the ground. You hang upside down in front of it. It swings you once through the air to feel the weight. “Good,” it growls.",
+          "The berserker swings you against a rock. Your shoulder hits it, and the rock cracks. It swings you against a dead tree, and the tree falls. It swings you at the broken walls of an old house, and the stones fly. When it sees a phantom it does not like, it hits the phantom with you. It does not stop. Your arms hang loose, and your hair drags in the dirt between the swings. At last its rage ends. It drops you in the grass, sits down beside you, and keeps one hand on your ankle in case it needs a weapon again."
+        ]
+      },
+      "ja": {
+        "title": "バーサーカーの棍棒",
+        "reason": "バーサーカーはあなたの脚を持って棍棒にして振り回した",
+        "background": [
+          "あなたはノルヴラントの英雄、光の戦士だ。開いた墓からはい出し、広い野原で最後の幻影たちに追いついた。そこで幻光のバーサーカーが待っている。我を忘れた怒りで戦い、周りのものがすべて壊れるまで止まらなかった戦士の幻影だ。その斧は真っ二つに折れている。負ければ、幻影とクリスタリウムの間には誰もいなくなる。"
+        ],
+        "defeat": [
+          "幻光のバーサーカーがほえて突進してきた。拳を受け止めると、腕が震える。バーサーカーは止まらずに何度も何度も殴る。マントをつかまれ、野原の向こうへ放り投げられた。あなたはあおむけに落ち、起き上がれない。",
+          "バーサーカーは折れた斧を見て、投げ捨てた。新しい武器を探して周りを見回す。そしてあなたを見つけた。あなたの両足首をつかみ、地面から持ち上げる。あなたはその前で逆さにぶら下がった。バーサーカーは重さを確かめるために、あなたを一度宙で振った。「いい」とうなった。",
+          "バーサーカーはあなたを岩に打ちつけた。肩が当たり、岩にひびが入る。枯れ木に打ちつけると、木が倒れた。古い家の崩れた壁に打ちつけると、石が飛び散った。気に入らない幻影を見つけると、あなたでその幻影を殴る。止まらない。あなたの腕はだらりと垂れ、振られる合間に髪が土を引きずる。ようやく怒りがおさまった。バーサーカーはあなたを草の上に落とし、横に座った。また武器がいるときのために、片手はあなたの足首をつかんだままだった。"
+        ]
+      },
+      "de": {
+        "title": "Die Keule des Berserkers",
+        "reason": "Der Berserker schwang dich an den Beinen als Keule",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin von Norvrandt. Du bist aus dem offenen Grab geklettert und hast die letzten Phantome auf einem weiten Feld eingeholt. Dort wartet der Phantom-Berserker. Er ist das Phantom eines Kriegers, der in blinder Wut kämpfte und nie aufhörte, bis alles um ihn herum zerbrochen war. Seine Axt ist entzweigebrochen. Verlierst du, steht nichts mehr zwischen den Phantomen und dem Crystarium."
+        ],
+        "defeat": [
+          "Der Phantom-Berserker brüllt und stürmt los. Du fängst seine Faust ab, und deine Arme zittern. Er schlägt immer wieder zu, ohne aufzuhören. Er packt dich am Umhang und wirft dich über das Feld. Du landest auf dem Rücken und kommst nicht mehr hoch.",
+          "Der Berserker sieht seine zerbrochene Axt an und wirft sie weg. Er sucht nach einer neuen Waffe. Er findet dich. Er packt dich an beiden Knöcheln und hebt dich vom Boden. Du hängst kopfüber vor ihm. Er schwingt dich einmal durch die Luft, um das Gewicht zu spüren. „Gut“, knurrt er.",
+          "Der Berserker schlägt dich gegen einen Felsen. Deine Schulter prallt dagegen, und der Felsen bekommt einen Riss. Er schlägt dich gegen einen toten Baum, und der Baum fällt. Er schlägt dich gegen die zerbrochenen Mauern eines alten Hauses, und die Steine fliegen. Sieht er ein Phantom, das ihm nicht gefällt, schlägt er es mit dir. Er hört nicht auf. Deine Arme hängen schlaff, und zwischen den Schlägen schleift dein Haar durch den Dreck. Endlich ist seine Wut vorbei. Er lässt dich ins Gras fallen, setzt sich neben dich und behält eine Hand an deinem Knöchel, falls er wieder eine Waffe braucht."
+        ]
+      },
+      "fr": {
+        "title": "La massue du berserker",
+        "reason": "Le berserker vous a tenue par les jambes comme une massue",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne de Norvrandt. Vous êtes sortie de la tombe ouverte et vous avez rattrapé les derniers spectres dans une grande plaine. Le berserker spectral y attend. C'est le spectre d'un guerrier qui se battait dans une rage aveugle et ne s'arrêtait jamais avant que tout autour de lui soit brisé. Sa hache est cassée en deux. Si vous perdez, plus rien ne séparera les spectres du Cristarium."
+        ],
+        "defeat": [
+          "Le berserker spectral rugit et charge. Vous bloquez son poing, et vos bras tremblent. Il frappe encore et encore sans s'arrêter. Il vous attrape par la cape et vous jette à travers la plaine. Vous tombez sur le dos et vous ne pouvez plus vous relever.",
+          "Le berserker regarde sa hache cassée et la jette. Il cherche une nouvelle arme autour de lui. Il vous trouve. Il vous prend par les deux chevilles et vous soulève du sol. Vous pendez la tête en bas devant lui. Il vous balance une fois dans l'air pour sentir le poids. « Bien », grogne-t-il.",
+          "Le berserker vous frappe contre un rocher. Votre épaule le heurte, et le rocher se fend. Il vous frappe contre un arbre mort, et l'arbre tombe. Il vous frappe contre les murs cassés d'une vieille maison, et les pierres volent. Quand il voit un spectre qui ne lui plaît pas, il le frappe avec vous. Il ne s'arrête pas. Vos bras pendent, et vos cheveux traînent dans la terre entre les coups. Enfin, sa rage s'arrête. Il vous laisse tomber dans l'herbe, s'assoit à côté de vous et garde une main sur votre cheville, au cas où il aurait encore besoin d'une arme."
+        ]
+      },
+      "zh": {
+        "title": "狂战士的棍子",
+        "reason": "狂战士抓着你的脚把你当棍子抡",
+        "background": [
+          "你是光之战士，诺弗兰特的英雄。你从敞开的坟里爬出来，在一片宽阔的原野上追上了最后的幻影。幻光狂战士在那里等着。它是一个战士的幻影，那个战士打起仗来会气得什么都不管，不把周围的东西全砸烂就不停手。它的斧头已经断成了两截。你要是输了，幻影和水晶都之间就再也没有人挡着了。"
+        ],
+        "defeat": [
+          "幻光狂战士怒吼着冲过来。你挡住它的拳头，胳膊直发抖。它一拳接一拳地打，一刻也不停。它抓住你的斗篷，把你扔过了原野。你仰面摔在地上，爬不起来。",
+          "狂战士看了看断掉的斧头，把它扔了。它四下找新的武器，找到了你。它抓住你的两只脚踝，把你从地上提起来。你头朝下挂在它面前。它在空中把你抡了一下，试试分量。“好。”它低吼了一声。",
+          "狂战士把你往一块岩石上抡，你的肩膀撞上去，岩石裂开了。它把你往一棵枯树上抡，枯树倒了。它把你往一座旧房子的残墙上抡，石头飞得到处都是。看见哪个幻影不顺眼，它就用你去砸那个幻影。它一直不停。你的胳膊软软地垂着，每抡一下，你的头发就在土里拖一下。最后它的怒气终于消了。它把你丢在草地上，坐在你旁边，一只手还握着你的脚踝，等着下次再要用武器的时候用。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549260
+    ],
+    "note": "Famous Warrior of Light; Matoya's Relict, the old witch's workshop in the Makers' Quarter of old Sharlayan; mudman, a failed familiar",
+    "text": {
+      "en": {
+        "title": "The Plug in the Wall",
+        "reason": "The mudman pushed you into a hole in the wall as a plug",
+        "background": [
+          "You are the Warrior of Light, known across the whole world. Matoya is an old witch who helps you. She sent you to her old workshop, hidden in the ruins of old Sharlayan, to bring back her notes. She left it decades ago, and her failed familiars still live there. The first is a mudman, a living heap of wet mud who looks after the leaking cellar. If you lose, you will bring nothing back."
+        ],
+        "defeat": [
+          "The mudman throws balls of mud at you. They stick to your armor and make you heavy. It rolls over the floor and knocks your legs away. It drops a wave of mud on you. You lie in the mud of the cellar and cannot get up.",
+          "Water is running into the cellar through a round hole in the wall. The mudman has tried to fill it with mud, but the water always washes the mud away. It looks at the hole. It looks at you. “Right size,” it says. It picks you up and pushes you into the hole head first.",
+          "Your head and shoulders go into the hole. The cold water runs over your face, then stops. You are stuck. Your legs hang out into the cellar. The mudman pushes on your boots to make you sit tighter. It packs mud around your waist to seal the edges. It stands back and looks. No water comes in. “Good plug,” it says. When you kick, the water leaks around you, and it packs more mud. Then it goes back to its corner and sleeps, with you stuck in the wall."
+        ]
+      },
+      "ja": {
+        "title": "壁の栓",
+        "reason": "マッドマンはあなたを栓にして壁の穴に押し込んだ",
+        "background": [
+          "あなたは光の戦士だ。世界じゅうに名前を知られている。マトーヤはあなたを助けてくれる年老いた魔女だ。彼女は古いシャーレアンの廃墟に隠れた昔のアトリエへ、自分の覚え書きを取りに行くようあなたに頼んだ。何十年も前に出ていったきりで、そこには失敗した使い魔たちが今も住んでいる。最初はマッドマンだ。水もれする地下室を見張る、ぬれた泥の生きたかたまりだ。負ければ、何も持ち帰れない。"
+        ],
+        "defeat": [
+          "マッドマンが泥の玉を投げてくる。玉が鎧にくっつき、体が重くなる。マッドマンは床を転がってきて、あなたの脚を払った。泥の波をあなたの上に落とす。あなたは地下室の泥の中に倒れ、起き上がれない。",
+          "壁の丸い穴から、地下室に水が流れ込んでいる。マッドマンは泥でふさごうとしてきたが、いつも水が泥を流してしまう。マッドマンは穴を見た。それからあなたを見た。「ちょうどいい大きさ」。マッドマンはあなたを持ち上げ、頭から穴に押し込んだ。",
+          "あなたの頭と肩が穴に入った。冷たい水が顔の上を流れ、そして止まった。あなたははまって動けない。脚は地下室の方へ突き出ている。マッドマンはもっときつく詰まるように、ブーツを押した。すき間をふさぐために、腰の周りに泥を詰める。後ろに下がって眺めた。水はもう入ってこない。「いい栓」とマッドマンは言った。あなたが脚をばたつかせると、周りから水がもれ、マッドマンはまた泥を詰めた。それから自分の隅へ戻って眠った。あなたは壁にはまったままだ。"
+        ]
+      },
+      "de": {
+        "title": "Der Stöpsel in der Wand",
+        "reason": "Der Matschmann stopfte dich als Stöpsel in ein Loch",
+        "background": [
+          "Du bist die Kriegerin des Lichts, auf der ganzen Welt bekannt. Matoya ist eine alte Hexe, die dir hilft. Sie hat dich in ihr altes Atelier geschickt, das in den Ruinen des alten Sharlayan versteckt ist, um ihre Notizen zu holen. Sie hat es vor Jahrzehnten verlassen, und ihre missratenen Vertrauten leben noch dort. Der erste ist ein Matschmann, ein lebender Haufen nassen Schlamms, der auf den undichten Keller aufpasst. Verlierst du, bringst du nichts zurück."
+        ],
+        "defeat": [
+          "Der Matschmann wirft Schlammkugeln nach dir. Sie kleben an deiner Rüstung und machen dich schwer. Er rollt über den Boden und reißt dir die Beine weg. Er lässt eine Schlammwelle auf dich fallen. Du liegst im Schlamm des Kellers und kommst nicht mehr hoch.",
+          "Durch ein rundes Loch in der Wand läuft Wasser in den Keller. Der Matschmann hat versucht, es mit Schlamm zu füllen, aber das Wasser spült den Schlamm immer weg. Er sieht das Loch an. Er sieht dich an. „Richtige Größe“, sagt er. Er hebt dich hoch und schiebt dich mit dem Kopf voran ins Loch.",
+          "Dein Kopf und deine Schultern stecken im Loch. Das kalte Wasser läuft über dein Gesicht und hört dann auf. Du steckst fest. Deine Beine hängen in den Keller. Der Matschmann drückt gegen deine Stiefel, damit du fester sitzt. Er stopft Schlamm um deine Hüfte, um die Ränder abzudichten. Er tritt zurück und sieht hin. Kein Wasser kommt mehr. „Guter Stöpsel“, sagt er. Wenn du strampelst, leckt das Wasser um dich herum, und er stopft mehr Schlamm nach. Dann geht er zurück in seine Ecke und schläft, und du steckst in der Wand."
+        ]
+      },
+      "fr": {
+        "title": "Le bouchon du mur",
+        "reason": "Le tadboue vous a enfoncée dans un trou comme bouchon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, connue dans le monde entier. Matoya est une vieille sorcière qui vous aide. Elle vous a envoyée dans son ancien atelier, caché dans les ruines de la vieille Sharlayan, pour rapporter ses notes. Elle l'a quitté il y a des dizaines d'années, et ses familiers ratés y vivent encore. Le premier est un tadboue, un tas vivant de boue mouillée qui surveille la cave qui fuit. Si vous perdez, vous ne rapporterez rien."
+        ],
+        "defeat": [
+          "Le tadboue vous lance des boules de boue. Elles collent à votre armure et vous alourdissent. Il roule sur le sol et vous fauche les jambes. Il fait tomber une vague de boue sur vous. Vous êtes couchée dans la boue de la cave et vous ne pouvez plus vous relever.",
+          "De l'eau coule dans la cave par un trou rond dans le mur. Le tadboue a essayé de le boucher avec de la boue, mais l'eau emporte toujours la boue. Il regarde le trou. Il vous regarde. « Bonne taille », dit-il. Il vous soulève et vous pousse dans le trou, la tête la première.",
+          "Votre tête et vos épaules entrent dans le trou. L'eau froide coule sur votre visage, puis s'arrête. Vous êtes coincée. Vos jambes pendent dans la cave. Le tadboue pousse sur vos bottes pour vous enfoncer davantage. Il tasse de la boue autour de votre taille pour boucher les bords. Il recule et regarde. L'eau n'entre plus. « Bon bouchon », dit-il. Quand vous donnez des coups de pied, l'eau fuit autour de vous, et il remet de la boue. Puis il retourne dormir dans son coin, et vous restez coincée dans le mur."
+        ]
+      },
+      "zh": {
+        "title": "墙上的塞子",
+        "reason": "土泥人把你塞进墙洞里当塞子",
+        "background": [
+          "你是光之战士，全世界都知道你的名字。玛托雅是一位帮助你的老魔女。她让你去她以前的工作室拿回她的笔记，那间工作室藏在旧萨雷安的废墟里。她几十年前就离开了，她那些做坏了的使魔还住在里面。第一个是土泥人，一堆会动的湿泥巴，负责看守漏水的地下室。你要是输了，就什么也拿不回去。"
+        ],
+        "defeat": [
+          "土泥人朝你扔泥球。泥球粘在你的铠甲上，让你越来越重。它在地上滚过来，把你的腿撞开，又把一大片泥浆浇在你身上。你倒在地下室的泥里，爬不起来。",
+          "地下室墙上有一个圆洞，水从洞里流进来。土泥人一直想用泥把洞堵上，可是水总会把泥冲走。它看了看洞，又看了看你。“大小正好。”它说。它把你抱起来，头朝前塞进了洞里。",
+          "你的头和肩膀塞进了洞里。冰冷的水从你脸上流过，然后停了。你被卡住了，两条腿伸在地下室里。土泥人推了推你的靴子，让你塞得更紧。它在你腰边糊上泥，把缝封住。它退后几步看了看，水不再流进来了。“好塞子。”它说。你一蹬腿，水就从你身边漏进来，它就再糊上一层泥。然后它回到自己的角落里睡觉，你就卡在墙上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614796
+    ],
+    "note": "Famous Warrior of Light; Matoya's Relict, the water room; nixie, a water-sprite familiar that blows bubbles",
+    "text": {
+      "en": {
+        "title": "Inside the Bubble",
+        "reason": "The nixies shut you in a giant bubble and batted it around",
+        "background": [
+          "You are the Warrior of Light. You got out of the cellar wall and went up into the water room of Matoya's old workshop. Bubbles float in the air. Here live the nixies, little water sprites that Matoya made long ago and forgot. The biggest of them blows bubbles as large as a barrel and laughs at everything. If you lose, you will not reach Matoya's notes."
+        ],
+        "defeat": [
+          "The nixie blows a stream of bubbles at you. They burst on your face and in your eyes. It sprays cold water at your feet, and you slip. The small nixies jump on your back. You fall on the wet floor and cannot get up.",
+          "The big nixie takes a deep breath and blows over you. A bubble grows around your body. It grows until you are inside it, and it closes. The bubble lifts you off the floor. You push at its wall, but it only stretches. The nixie claps its hands.",
+          "The bubble floats up to the ceiling and bumps against it. The small nixies fly up and push it with their hands. It floats across the room. Another nixie hits it back. They bat the bubble from one side of the room to the other, and you roll around inside it. When it drifts down, they blow under it and send it up again. Your face is pressed against the wall of the bubble, and they make faces at you from outside. They play until they are tired. Then they tie the bubble to a hook in the ceiling with a string and go to sleep."
+        ]
+      },
+      "ja": {
+        "title": "シャボン玉の中",
+        "reason": "ノッケンたちはあなたを大きな泡に閉じ込め、打ち合って遊んだ",
+        "background": [
+          "あなたは光の戦士だ。地下室の壁から抜け出し、マトーヤの昔のアトリエの水の部屋に上がった。宙に泡が浮かんでいる。ここにはノッケンたちが住んでいる。昔マトーヤが作って忘れてしまった、小さな水の精だ。一番大きなノッケンは、たるほどの大きさの泡を吹き、何にでも笑う。負ければ、マトーヤの覚え書きにはたどり着けない。"
+        ],
+        "defeat": [
+          "ノッケンが泡の流れをあなたに吹きつけた。泡が顔や目の中ではじける。冷たい水を足元に吹きかけられ、あなたはすべった。小さなノッケンたちが背中に飛び乗る。あなたはぬれた床に倒れ、起き上がれない。",
+          "大きなノッケンは深く息を吸い、あなたの上に吹いた。あなたの体の周りに泡がふくらんでいく。あなたがすっぽり入るまでふくらみ、閉じた。泡はあなたを床から持ち上げた。泡の壁を押しても、伸びるだけだ。ノッケンが手をたたいた。",
+          "泡は天井まで浮かんで、こつんとぶつかった。小さなノッケンたちが飛んできて、手で押す。泡は部屋を横切って流れていく。別のノッケンが打ち返す。ノッケンたちは部屋の端から端へ泡を打ち合い、あなたは中でごろごろ転がる。泡が下りてくると、下から吹いてまた上げる。あなたの顔は泡の壁に押しつけられ、ノッケンたちは外から変な顔をしてみせた。疲れるまで遊ぶと、ノッケンたちはひもで泡を天井のかぎに結び、眠りについた。"
+        ]
+      },
+      "de": {
+        "title": "In der Blase",
+        "reason": "Die Nixchen sperrten dich in eine Blase und schlugen sie herum",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist aus der Kellerwand gekommen und in das Wasserzimmer von Matoyas altem Atelier hinaufgestiegen. Blasen schweben in der Luft. Hier leben die Nixchen, kleine Wassergeister, die Matoya vor langer Zeit gemacht und vergessen hat. Das größte von ihnen bläst Blasen, so groß wie ein Fass, und lacht über alles. Verlierst du, erreichst du Matoyas Notizen nicht."
+        ],
+        "defeat": [
+          "Das Nixchen bläst einen Strom aus Blasen auf dich. Sie platzen auf deinem Gesicht und in deinen Augen. Es spritzt kaltes Wasser vor deine Füße, und du rutschst aus. Die kleinen Nixchen springen auf deinen Rücken. Du fällst auf den nassen Boden und kommst nicht mehr hoch.",
+          "Das große Nixchen holt tief Luft und bläst über dich. Eine Blase wächst um deinen Körper. Sie wächst, bis du darin bist, und schließt sich. Die Blase hebt dich vom Boden. Du drückst gegen ihre Wand, aber sie dehnt sich nur. Das Nixchen klatscht in die Hände.",
+          "Die Blase schwebt zur Decke und stößt dagegen. Die kleinen Nixchen fliegen hoch und schieben sie mit den Händen. Sie schwebt durch das Zimmer. Ein anderes Nixchen schlägt sie zurück. Sie schlagen die Blase von einer Seite des Zimmers zur anderen, und du rollst darin herum. Wenn sie sinkt, blasen sie darunter und schicken sie wieder hoch. Dein Gesicht ist gegen die Wand der Blase gedrückt, und sie schneiden dir von außen Grimassen. Sie spielen, bis sie müde sind. Dann binden sie die Blase mit einer Schnur an einen Haken an der Decke und schlafen."
+        ]
+      },
+      "fr": {
+        "title": "Dans la bulle",
+        "reason": "Les nixes vous ont enfermée dans une bulle et se la renvoyaient",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes sortie du mur de la cave et vous êtes montée dans la salle de l'eau du vieil atelier de Matoya. Des bulles flottent dans l'air. Ici vivent les nixes, de petits esprits de l'eau que Matoya a créés il y a longtemps et oubliés. La plus grande souffle des bulles grandes comme un tonneau et rit de tout. Si vous perdez, vous n'atteindrez pas les notes de Matoya."
+        ],
+        "defeat": [
+          "La nixe vous souffle un flot de bulles. Elles éclatent sur votre visage et dans vos yeux. Elle projette de l'eau froide à vos pieds, et vous glissez. Les petites nixes sautent sur votre dos. Vous tombez sur le sol mouillé et vous ne pouvez plus vous relever.",
+          "La grande nixe prend une grande inspiration et souffle sur vous. Une bulle grandit autour de votre corps. Elle grandit jusqu'à ce que vous soyez dedans, et elle se ferme. La bulle vous soulève du sol. Vous poussez sa paroi, mais elle ne fait que s'étirer. La nixe tape dans ses mains.",
+          "La bulle monte jusqu'au plafond et se cogne contre lui. Les petites nixes s'envolent et la poussent avec leurs mains. Elle flotte à travers la salle. Une autre nixe la renvoie. Elles se renvoient la bulle d'un bout de la salle à l'autre, et vous roulez dedans. Quand elle descend, elles soufflent dessous et la renvoient en haut. Votre visage est écrasé contre la paroi de la bulle, et elles vous font des grimaces de l'extérieur. Elles jouent jusqu'à ce qu'elles soient fatiguées. Puis elles attachent la bulle à un crochet du plafond avec une ficelle et vont dormir."
+        ]
+      },
+      "zh": {
+        "title": "泡泡里",
+        "reason": "水滴精把你关进大泡泡里，拍来拍去地玩",
+        "background": [
+          "你是光之战士。你从地下室的墙里挣脱出来，上到玛托雅旧工作室的水房。空中飘着一个个泡泡。这里住着水滴精，那是玛托雅很久以前做出来又忘掉的小水妖。最大的那只能吹出木桶那么大的泡泡，看见什么都笑。你要是输了，就拿不到玛托雅的笔记。"
+        ],
+        "defeat": [
+          "水滴精朝你吹出一串泡泡，泡泡在你脸上、眼睛里炸开。它往你脚下喷冷水，你滑了一跤。小水滴精们跳到你背上。你倒在湿漉漉的地上，爬不起来。",
+          "大水滴精深深吸了一口气，朝你身上吹过去。一个泡泡在你身边慢慢变大，一直大到把你整个包在里面，然后合上了。泡泡把你从地上托了起来。你推泡泡的壁，它只是被撑长了一点。水滴精拍起手来。",
+          "泡泡飘到天花板上，咚地撞了一下。小水滴精们飞上去，用手推它。泡泡飘过房间，另一只水滴精又把它拍了回去。它们把泡泡从房间这头拍到那头，你在里面滚来滚去。泡泡往下落，它们就在底下一吹，又把它送上去。你的脸贴在泡泡壁上，它们在外面朝你做鬼脸。它们一直玩到累了，才用一根绳子把泡泡拴在天花板的钩子上，睡觉去了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483724
+    ],
+    "note": "Famous Warrior of Light; Matoya's Relict, the top workroom; mother porxie, a pig-like familiar, and her piglets",
+    "text": {
+      "en": {
+        "title": "Rides for the Piglets",
+        "reason": "Mother porxie made you crawl with the piglets on your back",
+        "background": [
+          "You are the Warrior of Light. You got out of the bubble and reached the top workroom of Matoya's old workshop, where the notes are kept. Here lives the mother porxie, a big flying pig that Matoya made as a familiar. She has had many piglets since then, and she guards them and the room with a heavy ladle. If you lose, you will go back to Matoya with empty hands."
+        ],
+        "defeat": [
+          "The mother porxie flies at you and swings her ladle. You block it, and the piglets bite your ankles. She throws a hot pot at you. It hits your chest. She brings the ladle down on your head. You fall on the floor and cannot get up.",
+          "The mother porxie looks at her piglets. They are bored and squeal. She looks at you. “They want a ride,” she says. She pulls you up onto your hands and knees. The first piglet climbs onto your back. Then a second one. Then three more. They hold on to your hair and your collar.",
+          "“Go,” the mother porxie says, and taps you with the ladle. You crawl. The piglets squeal and kick your sides with their little hooves. You crawl around the table, and she taps you again to go faster. When you slow down, she taps harder. When a piglet falls off, she puts it back on. After every round, the piglets change places, and new ones climb on. Your knees hurt, and your arms shake. The piglets fall asleep on your back at last. The mother porxie tells you not to move until they wake up."
+        ]
+      },
+      "ja": {
+        "title": "子豚たちの乗り物",
+        "reason": "マザーポークシーは子豚たちを背中に乗せてあなたをはわせた",
+        "background": [
+          "あなたは光の戦士だ。泡から出て、覚え書きがしまってある、マトーヤの昔のアトリエの一番上の仕事部屋にたどり着いた。ここにはマザーポークシーが住んでいる。マトーヤが使い魔として作った、空を飛ぶ大きな豚だ。それから子豚をたくさん産み、重いおたまを持って子豚たちとこの部屋を守っている。負ければ、何も持たずにマトーヤのもとへ帰ることになる。"
+        ],
+        "defeat": [
+          "マザーポークシーが飛んできて、おたまを振る。受け止めると、子豚たちが足首にかみつく。熱い鍋を投げつけられ、胸に当たった。おたまが頭に振り下ろされる。あなたは床に倒れ、起き上がれない。",
+          "マザーポークシーは子豚たちを見た。退屈して、キーキー鳴いている。それからあなたを見た。「この子たちは乗りたいのよ」。彼女はあなたを四つんばいにさせた。最初の子豚があなたの背中に登る。二匹目も。さらに三匹。子豚たちはあなたの髪と襟にしがみついた。",
+          "「進みなさい」とマザーポークシーは言い、おたまであなたを軽くたたいた。あなたははう。子豚たちはキーキー鳴いて、小さなひづめで脇腹を蹴る。テーブルの周りをはうと、もっと速くとまたたたかれる。遅くなると、強くたたかれる。子豚が落ちると、彼女がまた乗せる。一周ごとに子豚たちは場所を替え、新しい子豚が乗ってくる。膝が痛み、腕が震える。ようやく子豚たちはあなたの背中で眠った。マザーポークシーは、子豚たちが起きるまで動くなと言った。"
+        ]
+      },
+      "de": {
+        "title": "Ausritt für die Ferkel",
+        "reason": "Die Muttersau ließ dich mit Ferkeln auf dem Rücken kriechen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist aus der Blase gekommen und hast den obersten Arbeitsraum von Matoyas altem Atelier erreicht, wo die Notizen liegen. Hier lebt die Muttersau, ein großes fliegendes Schwein, das Matoya als Vertraute gemacht hat. Seitdem hat sie viele Ferkel bekommen, und sie bewacht sie und den Raum mit einer schweren Kelle. Verlierst du, kehrst du mit leeren Händen zu Matoya zurück."
+        ],
+        "defeat": [
+          "Die Muttersau fliegt auf dich zu und schwingt ihre Kelle. Du wehrst sie ab, und die Ferkel beißen dir in die Knöchel. Sie wirft einen heißen Topf nach dir. Er trifft deine Brust. Sie schlägt dir die Kelle auf den Kopf. Du fällst auf den Boden und kommst nicht mehr hoch.",
+          "Die Muttersau sieht ihre Ferkel an. Sie langweilen sich und quieken. Sie sieht dich an. „Sie wollen reiten“, sagt sie. Sie zieht dich auf Hände und Knie. Das erste Ferkel klettert auf deinen Rücken. Dann ein zweites. Dann noch drei. Sie halten sich an deinem Haar und deinem Kragen fest.",
+          "„Los“, sagt die Muttersau und klopft dich mit der Kelle. Du kriechst. Die Ferkel quieken und treten dir mit ihren kleinen Hufen in die Seiten. Du kriechst um den Tisch, und sie klopft dich wieder, damit du schneller wirst. Wirst du langsamer, klopft sie fester. Fällt ein Ferkel herunter, setzt sie es wieder auf. Nach jeder Runde tauschen die Ferkel die Plätze, und neue klettern auf. Deine Knie tun weh, und deine Arme zittern. Endlich schlafen die Ferkel auf deinem Rücken ein. Die Muttersau sagt dir, du darfst dich nicht bewegen, bis sie aufwachen."
+        ]
+      },
+      "fr": {
+        "title": "Promenades pour porcelets",
+        "reason": "La mère porxie vous a fait ramper avec ses petits sur le dos",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes sortie de la bulle et vous avez atteint l'atelier du haut du vieil atelier de Matoya, où sont rangées les notes. Ici vit la mère porxie, un gros cochon volant que Matoya a créé comme familier. Depuis, elle a eu beaucoup de porcelets, et elle les garde, eux et la salle, avec une lourde louche. Si vous perdez, vous retournerez chez Matoya les mains vides."
+        ],
+        "defeat": [
+          "La mère porxie vole vers vous et balance sa louche. Vous la bloquez, et les porcelets vous mordent les chevilles. Elle vous lance une marmite chaude. Elle vous frappe la poitrine. Elle abat sa louche sur votre tête. Vous tombez sur le sol et vous ne pouvez plus vous relever.",
+          "La mère porxie regarde ses porcelets. Ils s'ennuient et couinent. Elle vous regarde. « Ils veulent faire un tour », dit-elle. Elle vous met à quatre pattes. Le premier porcelet grimpe sur votre dos. Puis un deuxième. Puis trois autres. Ils s'accrochent à vos cheveux et à votre col.",
+          "« Avance », dit la mère porxie en vous tapant avec la louche. Vous rampez. Les porcelets couinent et vous donnent des coups de sabots dans les côtes. Vous faites le tour de la table, et elle vous tape encore pour aller plus vite. Quand vous ralentissez, elle tape plus fort. Quand un porcelet tombe, elle le remet en place. Après chaque tour, les porcelets changent de place, et d'autres montent. Vos genoux vous font mal, et vos bras tremblent. Enfin, les porcelets s'endorment sur votre dos. La mère porxie vous dit de ne pas bouger jusqu'à ce qu'ils se réveillent."
+        ]
+      },
+      "zh": {
+        "title": "给小猪骑",
+        "reason": "仙子猪之母让小猪骑在你背上，逼你在地上爬",
+        "background": [
+          "你是光之战士。你从泡泡里出来，来到玛托雅旧工作室最上面的工作间，笔记就放在这里。这里住着仙子猪之母，一头玛托雅当使魔做出来的会飞的大猪。从那以后她生了很多小猪，拿着一把沉重的大勺子守着小猪和这个房间。你要是输了，就只能两手空空地回去见玛托雅。"
+        ],
+        "defeat": [
+          "仙子猪之母飞过来，挥起大勺子。你挡住了，小猪们却咬住了你的脚踝。她朝你扔来一口热锅，砸在你胸口。她又一勺子敲在你头上。你倒在地上，爬不起来。",
+          "仙子猪之母看了看她的小猪们，它们闷得直哼哼。她又看了看你。“它们想骑大马。”她说。她把你拉起来，让你手脚着地趴着。第一只小猪爬上你的背，接着是第二只，又上来了三只。它们抓着你的头发和衣领。",
+          "“走。”仙子猪之母说着，用勺子敲了你一下。你往前爬。小猪们尖叫着，用小蹄子踢你的腰。你绕着桌子爬，她又敲你，让你爬快点。你一慢下来，她就敲得更重。有小猪掉下来，她就把它放回去。每爬一圈，小猪们就换一次位置，又有新的小猪爬上来。你的膝盖疼，胳膊直发抖。小猪们终于在你背上睡着了。仙子猪之母说，在它们醒来之前，你不许动。"
+        ]
+      }
+    }
+  }
+]

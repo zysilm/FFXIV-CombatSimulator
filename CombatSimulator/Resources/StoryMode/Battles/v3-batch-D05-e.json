@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549251
+    ],
+    "note": "Warrior of Light in the First; Amaurot, Emet-Selch's copy of the ancient city during the Final Days; the First Beast, a giant worm",
+    "text": {
+      "en": {
+        "title": "Pushed Down the Street",
+        "reason": "The First Beast pushed you down the whole length of the street with its head",
+        "background": [
+          "You are the Warrior of Light in the First. At the bottom of the sea, Emet-Selch, an ancient enemy, has made a copy of his lost city, Amaurot. He makes it live through the Final Days again, the day the old world ended. Giant beasts rise from the ground and the city burns. You walk through it to reach him. On the first street, the First Beast bursts out of the stones. It is a giant worm. If you lose, you will never reach Emet-Selch."
+        ],
+        "defeat": [
+          "The First Beast dives into the ground and comes up under you. The stones of the street fly into the air, and you fly with them. You land hard. Its huge body slams down beside you, and the shock knocks you over. You cannot get up.",
+          "The First Beast lowers its blind head and puts it against your side. It pushes. You slide over the broken stones of the street. You try to hold on to a lamp post, but it pushes harder, and your hands slip.",
+          "The First Beast pushes you all the way down the street. You slide past the tall houses of the city, over cracks and stones and fallen glass. The rubble piles up in front of you as you go. It pushes you through the square and past the fountain. At the end of the street it pushes you into a great pile of broken stone in front of a wall, with the rubble on top of you. Then it turns and dives back into the ground. Only your hand sticks out of the pile."
+        ]
+      },
+      "ja": {
+        "title": "通りを押されて",
+        "reason": "ファースト・ビーストは頭であなたを押し、通りの端から端まで押していった",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。海の底に、古い敵エメトセルクが、失われた自分の都アーモロートの写しを作った。そこで彼は、昔の世界が終わった日、終末の日をもう一度起こしている。地面から巨大な獣が現れ、都は燃えている。あなたは彼のもとへ行くために、その中を進む。最初の通りで、ファースト・ビーストが石を突き破って出てきた。巨大な虫だ。負ければ、エメトセルクのもとへはたどり着けない。"
+        ],
+        "defeat": [
+          "ファースト・ビーストが地面に潜り、あなたの足元から出てきた。通りの石が宙に舞い、あなたも一緒に飛ばされる。強く地面に落ちた。巨大な体がすぐ横に叩きつけられ、その揺れであなたは倒れた。起き上がれない。",
+          "ファースト・ビーストは目のない頭を下げ、あなたの脇に当てた。そして押した。あなたは通りの割れた石の上をすべっていく。街灯の柱につかまろうとしたが、獣がもっと強く押し、手がはずれた。",
+          "ファースト・ビーストはあなたを通りの端までずっと押していった。都の高い家々の前を、割れ目や石や落ちたガラスの上を、あなたはすべっていく。進むほど、あなたの前にがれきが積み上がる。広場を抜け、噴水の横を過ぎる。通りの端で、獣はあなたを壁の前の大きながれきの山に押し込み、がれきがあなたの上にかぶさった。それから獣は向きを変え、地面に潜っていった。山から出ているのは、あなたの片手だけだ。"
+        ]
+      },
+      "de": {
+        "title": "Die Straße hinuntergeschoben",
+        "reason": "Das erste Unheil schob dich mit dem Kopf die ganze Straße entlang",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Auf dem Grund des Meeres hat Emet-Selch, ein uralter Feind, eine Kopie seiner verlorenen Stadt Amaurot gemacht. Er lässt sie den Tag des Untergangs noch einmal erleben, den Tag, an dem die alte Welt endete. Riesige Bestien steigen aus dem Boden, und die Stadt brennt. Du gehst hindurch, um zu ihm zu kommen. In der ersten Straße bricht das erste Unheil aus den Steinen. Es ist ein riesiger Wurm. Verlierst du, erreichst du Emet-Selch nie."
+        ],
+        "defeat": [
+          "Das erste Unheil taucht in den Boden und kommt unter dir wieder hoch. Die Steine der Straße fliegen in die Luft, und du fliegst mit. Du landest hart. Sein riesiger Körper schlägt neben dir auf, und die Erschütterung wirft dich um. Du kommst nicht mehr hoch.",
+          "Das erste Unheil senkt seinen blinden Kopf und legt ihn an deine Seite. Es schiebt. Du rutschst über die zerbrochenen Steine der Straße. Du willst dich an einem Laternenpfahl festhalten, aber es schiebt fester, und deine Hände rutschen ab.",
+          "Das erste Unheil schiebt dich die ganze Straße hinunter. Du rutschst an den hohen Häusern der Stadt vorbei, über Risse, Steine und zerbrochenes Glas. Vor dir türmt sich der Schutt. Es schiebt dich über den Platz und am Brunnen vorbei. Am Ende der Straße schiebt es dich in einen großen Haufen Steine vor einer Mauer, und der Schutt fällt auf dich. Dann dreht es sich um und taucht zurück in den Boden. Nur deine Hand schaut aus dem Haufen."
+        ]
+      },
+      "fr": {
+        "title": "Poussée dans la rue",
+        "reason": "L'annélide de l'apocalypse vous a poussée avec sa tête dans la rue",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Au fond de la mer, Emet-Selch, un ennemi très ancien, a fait une copie de sa cité perdue, Amaurote. Il lui fait revivre les Derniers Jours, le jour où l'ancien monde a pris fin. Des bêtes géantes sortent du sol, et la ville brûle. Vous la traversez pour l'atteindre. Dans la première rue, l'annélide de l'apocalypse jaillit des pierres. C'est un ver géant. Si vous perdez, vous n'atteindrez jamais Emet-Selch."
+        ],
+        "defeat": [
+          "L'annélide plonge dans le sol et ressort sous vous. Les pierres de la rue volent en l'air, et vous volez avec elles. Vous retombez durement. Son énorme corps s'abat à côté de vous, et le choc vous renverse. Vous ne pouvez plus vous relever.",
+          "L'annélide baisse sa tête aveugle et la pose contre votre flanc. Il pousse. Vous glissez sur les pierres cassées de la rue. Vous essayez de vous accrocher à un lampadaire, mais il pousse plus fort, et vos mains glissent.",
+          "L'annélide vous pousse jusqu'au bout de la rue. Vous glissez devant les hautes maisons de la ville, sur les fentes, les pierres et le verre tombé. Les débris s'entassent devant vous. Il vous pousse à travers la place et devant la fontaine. Au bout de la rue, il vous pousse dans un grand tas de pierres cassées devant un mur, et les débris tombent sur vous. Puis il se retourne et replonge dans le sol. Seule votre main sort du tas."
+        ]
+      },
+      "zh": {
+        "title": "推过整条街",
+        "reason": "第一之兽用头顶着你，把你推过了整条街",
+        "background": [
+          "你是在第一世界的光之战士。在海底，古老的敌人爱梅特赛尔克复制了他失去的城市亚马乌罗提。他让这座城再经历一次终末之日，也就是旧世界毁灭的那一天。巨大的怪兽从地里钻出来，整座城都在燃烧。你要穿过这座城去找他。在第一条街上，第一之兽从石头里冲了出来，那是一条巨大的虫子。你要是输了，就永远见不到爱梅特赛尔克。"
+        ],
+        "defeat": [
+          "第一之兽钻进地里，又从你脚下冲出来。街上的石头飞到空中，你也跟着飞了起来，重重地摔在地上。它巨大的身体砸在你旁边，震得你翻倒在地。你爬不起来。",
+          "第一之兽低下没有眼睛的头，抵在你的腰上，往前推。你在街上碎裂的石头上滑过去。你想抓住一根路灯柱，可它推得更用力，你的手滑脱了。",
+          "第一之兽把你一直推到街的尽头。你滑过城里高高的房子，滑过裂缝、石头和碎玻璃。越往前推，你前面堆起的碎石就越多。它把你推过广场，推过喷泉旁边。到了街的尽头，它把你推进墙前面一大堆碎石里，碎石盖在了你身上。然后它转身钻回地里。碎石堆外面只露着你的一只手。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614787
+    ],
+    "note": "Warrior of Light in the First; Amaurot, deeper in the burning city; Terminus bellwether, a beast that leads the others with its bell",
+    "text": {
+      "en": {
+        "title": "The Bell on Your Neck",
+        "reason": "With his bell on your neck, the beasts followed you",
+        "background": [
+          "You are the Warrior of Light in the First. You crawled out of the rubble and went deeper into the burning copy of Amaurot. In a wide square, the beasts of the end gather around the Terminus bellwether. It is a tall beast with a great bell on its neck. When it rings the bell, the other beasts follow it. If you lose, the beasts will fill the city."
+        ],
+        "defeat": [
+          "The bellwether rings its bell. The beasts of the end run at you from every side. You cut down the first two, but the next ones knock you down. The bellwether swings its bell at your head. You fall in the middle of the square and cannot get up.",
+          "The bellwether takes the bell off its neck. It is heavy and old. It hangs the bell around your neck by its leather strap and pulls the strap tight. “Now you lead them,” it says. It rings the bell once with its claw.",
+          "The beasts of the end turn to you. You crawl away, and the bell rings with each move. The beasts follow you. You crawl faster, and they come faster. You stop, and they stop around you and wait. You try to hold the bell still with your hand, but it rings anyway. You crawl into a house to hide, and the beasts come in after you. You crawl out, and they follow. The bellwether walks behind them and laughs. Wherever you go, the bell rings, and the whole herd comes after you through the burning streets."
+        ]
+      },
+      "ja": {
+        "title": "首の鈴",
+        "reason": "ベルウェザーはあなたの首に鈴をかけ、終末の獣たちはあなたがはう所へどこでもついてきた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。がれきからはい出し、燃えるアーモロートの写しの奥へ進んだ。広い広場で、終末の獣たちがターミナス・ベルウェザーの周りに集まっている。首に大きな鈴をつけた背の高い獣だ。鈴を鳴らすと、ほかの獣はそのあとについていく。負ければ、都は獣でいっぱいになる。"
+        ],
+        "defeat": [
+          "ベルウェザーが鈴を鳴らした。終末の獣たちが四方から走ってくる。最初の二匹は斬ったが、次の獣たちにあなたは倒された。ベルウェザーが鈴をあなたの頭に振り下ろす。あなたは広場の真ん中に倒れ、起き上がれない。",
+          "ベルウェザーは首から鈴を外した。重くて古い鈴だ。獣は革のひもであなたの首に鈴をかけ、ひもをきつく締めた。「今度はお前が率いるのだ」。獣は爪で一度、鈴を鳴らした。",
+          "終末の獣たちがあなたの方を向いた。あなたがはって逃げると、動くたびに鈴が鳴る。獣たちはついてくる。あなたが速くはうと、獣たちも速く来る。あなたが止まると、獣たちも周りで止まって待つ。手で鈴を押さえても、鈴は鳴ってしまう。家の中にはって隠れると、獣たちも入ってくる。外へはい出すと、ついてくる。ベルウェザーは群れの後ろを歩いて笑っている。あなたがどこへ行っても鈴が鳴り、群れ全体が燃える通りをあなたのあとについてくる。"
+        ]
+      },
+      "de": {
+        "title": "Die Glocke um deinen Hals",
+        "reason": "Mit seiner Glocke folgten dir die Bestien",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist aus dem Schutt gekrochen und tiefer in die brennende Kopie von Amaurot gegangen. Auf einem weiten Platz sammeln sich die Bestien des Endes um den Läuter der Totenglocke. Er ist eine große Bestie mit einer schweren Glocke am Hals. Wenn er sie läutet, folgen ihm die anderen Bestien. Verlierst du, füllen die Bestien die Stadt."
+        ],
+        "defeat": [
+          "Der Läuter läutet seine Glocke. Die Bestien des Endes rennen von allen Seiten auf dich zu. Die ersten beiden schlägst du nieder, aber die nächsten werfen dich um. Der Läuter schwingt seine Glocke gegen deinen Kopf. Du fällst mitten auf dem Platz hin und kommst nicht mehr hoch.",
+          "Der Läuter nimmt die Glocke von seinem Hals. Sie ist schwer und alt. Er hängt sie dir an ihrem Lederriemen um den Hals und zieht den Riemen fest. „Jetzt führst du sie“, sagt er. Er läutet die Glocke einmal mit der Kralle.",
+          "Die Bestien des Endes wenden sich dir zu. Du kriechst weg, und bei jeder Bewegung läutet die Glocke. Die Bestien folgen dir. Kriechst du schneller, kommen sie schneller. Hältst du an, bleiben sie um dich stehen und warten. Du willst die Glocke mit der Hand festhalten, aber sie läutet trotzdem. Du kriechst in ein Haus, um dich zu verstecken, und die Bestien kommen hinter dir herein. Du kriechst hinaus, und sie folgen. Der Läuter geht hinter ihnen her und lacht. Wohin du auch kriechst, die Glocke läutet, und die ganze Herde folgt dir durch die brennenden Straßen."
+        ]
+      },
+      "fr": {
+        "title": "La cloche à votre cou",
+        "reason": "Avec sa cloche au cou, les bêtes vous suivaient",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous êtes sortie des débris et vous allez plus loin dans la copie en flammes d'Amaurote. Sur une grande place, les bêtes de l'apocalypse se rassemblent autour du sonneur de glas de l'apocalypse. C'est une grande bête avec une lourde cloche au cou. Quand il sonne la cloche, les autres bêtes le suivent. Si vous perdez, les bêtes rempliront la ville."
+        ],
+        "defeat": [
+          "Le sonneur sonne sa cloche. Les bêtes de l'apocalypse courent vers vous de tous les côtés. Vous abattez les deux premières, mais les suivantes vous renversent. Le sonneur balance sa cloche contre votre tête. Vous tombez au milieu de la place et vous ne pouvez plus vous relever.",
+          "Le sonneur enlève la cloche de son cou. Elle est lourde et vieille. Il vous la met au cou par sa courroie de cuir et serre la courroie. « Maintenant, c'est vous qui les menez », dit-il. Il fait sonner la cloche une fois avec sa griffe.",
+          "Les bêtes de l'apocalypse se tournent vers vous. Vous rampez pour fuir, et la cloche sonne à chaque mouvement. Les bêtes vous suivent. Vous rampez plus vite, et elles viennent plus vite. Vous vous arrêtez, et elles s'arrêtent autour de vous et attendent. Vous essayez de tenir la cloche avec la main, mais elle sonne quand même. Vous rampez dans une maison pour vous cacher, et les bêtes entrent derrière vous. Vous ressortez, et elles suivent. Le sonneur marche derrière elles et rit. Partout où vous allez, la cloche sonne, et tout le troupeau vous suit dans les rues en flammes."
+        ]
+      },
+      "zh": {
+        "title": "脖子上的铃",
+        "reason": "终末的指引把铃挂在你脖子上，你爬到哪里，终末的怪兽就跟到哪里",
+        "background": [
+          "你是在第一世界的光之战士。你从碎石堆里爬出来，继续往燃烧着的亚马乌罗提深处走。在一座宽阔的广场上，终末的怪兽们聚在终末的指引周围。它是一头脖子上挂着大铃铛的高大怪兽。它一摇铃，别的怪兽就跟着它走。你要是输了，怪兽会挤满整座城。"
+        ],
+        "defeat": [
+          "终末的指引摇响了铃。终末的怪兽从四面八方朝你冲过来。你砍倒了前两只，后面的把你撞倒了。终末的指引抡起铃铛砸在你头上。你倒在广场中央，爬不起来。",
+          "终末的指引把铃铛从自己脖子上摘下来，那是一只又重又旧的铃。它用皮带把铃挂在你的脖子上，把皮带勒紧。“现在由你来带领它们。”它说。它用爪子摇了一下铃。",
+          "终末的怪兽们都转向了你。你往外爬，每动一下，铃就响一声。怪兽们跟着你。你爬得快，它们就跟得快。你停下，它们就围着你停下来等。你用手按住铃，铃还是会响。你爬进一座房子里想躲起来，怪兽们也跟了进来。你爬出去，它们又跟出去。终末的指引走在它们后面哈哈大笑。不管你爬到哪里，铃都在响，整群怪兽跟着你穿过燃烧的街道。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483715
+    ],
+    "note": "Warrior of Light in the First; Amaurot, the great hall at the city's heart; Therion, and the tall Amaurotine shades who take her for a lost child",
+    "text": {
+      "en": {
+        "title": "The Lost Child",
+        "reason": "You were taken to the office for lost children",
+        "background": [
+          "You are the Warrior of Light in the First. You got rid of the bell and reached the great hall at the heart of the copy of Amaurot. Here Therion rises out of the ground, the greatest beast of the Final Days. Around the hall walk the shades of the Amaurotines, the people of this city. They are twice as tall as you, and they wear black robes and masks. If you lose, you will never reach Emet-Selch."
+        ],
+        "defeat": [
+          "Therion opens its huge mouth and breathes dark fire across the hall. You run behind a pillar, and the pillar breaks. The floor under you falls away. You hang on the edge, and Therion strikes the edge. You fall onto the steps below and cannot get up. Therion turns and goes to burn the city.",
+          "A tall Amaurotine in a black robe stops beside you. He bends down. “Oh dear,” he says. “A little one, all alone.” He picks you up in his arms. You are small next to him. “Where are your parents?” he asks. You tell him you are a warrior. He nods kindly and does not listen.",
+          "He carries you through the burning streets to a quiet office. Over the door it says “Lost Children.” A woman in a mask writes in a book. “Name? Age?” she asks him. “She says she is a warrior,” he says, and they both laugh softly. They sit you on a high chair with other small children of Amaurot. The woman gives you a cup of milk and a picture book. “Someone will come for you,” she says. Nobody comes. Outside, the city burns, and they keep you in the chair."
+        ]
+      },
+      "ja": {
+        "title": "迷子",
+        "reason": "メガセリオンに倒されたあと、背の高いアーモロート人があなたを迷子の窓口へ連れていった",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。鈴を外し、アーモロートの写しの中心にある大広間にたどり着いた。ここで、終末の日の一番大きな獣、メガセリオンが地面から現れる。広間の周りを、この都の人々、アーモロート人の影が歩いている。彼らはあなたの二倍の背があり、黒いローブと仮面を身につけている。負ければ、エメトセルクのもとへはたどり着けない。"
+        ],
+        "defeat": [
+          "メガセリオンが大きな口を開け、広間に黒い炎を吐いた。あなたは柱の陰に走ったが、柱が折れる。足元の床が崩れ落ちた。あなたはふちにぶら下がり、メガセリオンがそのふちを打った。あなたは下の階段に落ち、起き上がれない。メガセリオンは向きを変え、都を焼きに行った。",
+          "黒いローブを着た背の高いアーモロート人が、あなたの横で立ち止まった。かがみ込む。「おやおや。小さな子が一人きりだ」。彼はあなたを腕に抱き上げた。彼の横では、あなたは小さい。「お父さんとお母さんは？」。あなたは自分は戦士だと言った。彼は優しくうなずいたが、聞いてはいなかった。",
+          "彼はあなたを抱いて燃える通りを抜け、静かな役所へ連れていった。扉の上に「迷子」と書いてある。仮面の女が帳面に書いている。「名前は？ 年は？」と彼女は彼に聞いた。「戦士だと言っているよ」と彼が言い、二人は小さく笑った。二人はあなたを、ほかのアーモロートの小さな子どもたちと一緒に、高い椅子に座らせた。女はあなたにミルクの入ったカップと絵本をくれた。「誰か迎えに来ますよ」。誰も来ない。外では都が燃え、二人はあなたを椅子に座らせたままにした。"
+        ]
+      },
+      "de": {
+        "title": "Das verlorene Kind",
+        "reason": "Man brachte dich ins Büro für verlorene Kinder",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist die Glocke losgeworden und hast die große Halle im Herzen der Kopie von Amaurot erreicht. Hier steigt Therion aus dem Boden, die größte Bestie des Untergangs. In der Halle gehen die Schatten der Amaurotiner umher, der Menschen dieser Stadt. Sie sind doppelt so groß wie du und tragen schwarze Roben und Masken. Verlierst du, erreichst du Emet-Selch nie."
+        ],
+        "defeat": [
+          "Therion öffnet sein riesiges Maul und speit dunkles Feuer durch die Halle. Du läufst hinter eine Säule, und die Säule bricht. Der Boden unter dir stürzt ab. Du hängst an der Kante, und Therion schlägt auf die Kante. Du fällst auf die Stufen darunter und kommst nicht mehr hoch. Therion wendet sich ab und geht die Stadt verbrennen.",
+          "Ein großer Amaurotiner in schwarzer Robe bleibt neben dir stehen. Er beugt sich herunter. „Oh je“, sagt er. „Eine Kleine, ganz allein.“ Er nimmt dich auf die Arme. Neben ihm bist du klein. „Wo sind deine Eltern?“, fragt er. Du sagst ihm, dass du eine Kriegerin bist. Er nickt freundlich und hört nicht zu.",
+          "Er trägt dich durch die brennenden Straßen zu einem ruhigen Büro. Über der Tür steht „Verlorene Kinder“. Eine Frau mit Maske schreibt in ein Buch. „Name? Alter?“, fragt sie ihn. „Sie sagt, sie ist eine Kriegerin“, sagt er, und beide lachen leise. Sie setzen dich auf einen hohen Stuhl zu anderen kleinen Kindern von Amaurot. Die Frau gibt dir einen Becher Milch und ein Bilderbuch. „Jemand wird dich abholen“, sagt sie. Niemand kommt. Draußen brennt die Stadt, und sie lassen dich auf dem Stuhl sitzen."
+        ]
+      },
+      "fr": {
+        "title": "L'enfant perdue",
+        "reason": "On vous a portée au bureau des enfants perdus",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous vous êtes débarrassée de la cloche et vous avez atteint la grande salle au cœur de la copie d'Amaurote. Ici, Mégatherion sort du sol, la plus grande bête des Derniers Jours. Dans la salle marchent les ombres des Amaurotiens, les habitants de cette ville. Ils sont deux fois plus grands que vous, et ils portent des robes noires et des masques. Si vous perdez, vous n'atteindrez jamais Emet-Selch."
+        ],
+        "defeat": [
+          "Mégatherion ouvre son énorme gueule et crache un feu noir dans la salle. Vous courez derrière un pilier, et le pilier se brise. Le sol s'effondre sous vous. Vous restez accrochée au bord, et Mégatherion frappe le bord. Vous tombez sur les marches en dessous et vous ne pouvez plus vous relever. Mégatherion se détourne et va brûler la ville.",
+          "Un grand Amaurotien en robe noire s'arrête à côté de vous. Il se penche. « Oh là là, dit-il. Une petite, toute seule. » Il vous prend dans ses bras. À côté de lui, vous êtes petite. « Où sont tes parents ? » demande-t-il. Vous lui dites que vous êtes une guerrière. Il hoche la tête avec gentillesse et n'écoute pas.",
+          "Il vous porte à travers les rues en flammes jusqu'à un bureau calme. Au-dessus de la porte, il est écrit « Enfants perdus ». Une femme masquée écrit dans un livre. « Nom ? Âge ? » lui demande-t-elle. « Elle dit qu'elle est une guerrière », dit-il, et ils rient doucement tous les deux. Ils vous assoient sur une chaise haute avec d'autres petits enfants d'Amaurote. La femme vous donne une tasse de lait et un livre d'images. « Quelqu'un viendra te chercher », dit-elle. Personne ne vient. Dehors, la ville brûle, et ils vous gardent sur la chaise."
+        ]
+      },
+      "zh": {
+        "title": "走失的孩子",
+        "reason": "至大灾兽打倒你以后，一个高大的亚马乌罗提人把你送到了走失儿童处",
+        "background": [
+          "你是在第一世界的光之战士。你摘掉了铃铛，来到复制的亚马乌罗提中心的大厅。终末之日里最大的怪兽至大灾兽从这里的地下升了起来。大厅四周走动着亚马乌罗提人的幻影，他们是这座城市的居民，个子比你高一倍，穿着黑色长袍，戴着面具。你要是输了，就永远见不到爱梅特赛尔克。"
+        ],
+        "defeat": [
+          "至大灾兽张开大嘴，朝大厅喷出黑色的火焰。你跑到一根柱子后面，柱子断了。你脚下的地板塌了下去。你挂在边上，至大灾兽一爪拍在边上。你摔到下面的台阶上，爬不起来。至大灾兽转过身，去烧城了。",
+          "一个穿着黑袍的高个子亚马乌罗提人在你身边停下，弯下腰来。“哎呀，”他说，“一个小家伙，就一个人。”他把你抱了起来。在他身边，你显得很小。“你爸爸妈妈呢？”他问。你告诉他你是战士。他和气地点点头，根本没在听。",
+          "他抱着你穿过燃烧的街道，来到一间安静的办公室。门上写着“走失儿童”。一个戴面具的女人在本子上写字。“名字？几岁？”她问他。“她说她是战士。”他说，两个人都轻轻笑了起来。他们让你坐在一把高椅子上，旁边坐着别的亚马乌罗提小孩。女人给了你一杯牛奶和一本图画书。“会有人来接你的。”她说。没有人来。外面的城市在燃烧，他们一直让你坐在那把椅子上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549255
+    ],
+    "note": "Warrior of Light in the First; Akadaemia Anyder, the ancient academy where creatures were made; the sharks Cladoselache and Doliodus in a flooded tank hall",
+    "text": {
+      "en": {
+        "title": "The Sharks' Game",
+        "reason": "Two sharks tossed you back and forth between them with their noses",
+        "background": [
+          "You are the Warrior of Light in the First. Akadaemia Anyder is an ancient academy at the bottom of the sea. Long ago its scholars made new creatures there. The creatures have broken out of their cages, and you go in to get past them. In a flooded hall with a great water tank, two sharks wait, Cladoselache and Doliodus. They swim through the air and the water alike. If you lose, you cannot get deeper into the academy."
+        ],
+        "defeat": [
+          "The two sharks swim around you in opposite circles. When you turn to one, the other bites at your back. Cladoselache rams you, and you fly into the shallow water. Doliodus sweeps its tail over you. You cannot get up.",
+          "Cladoselache pushes its nose under you and flips you into the air. You fall toward Doliodus. Doliodus hits you back with its nose before you land. You fly back to Cladoselache. The two sharks look at each other and swim into their places on both sides of the hall.",
+          "Now the sharks play. Cladoselache throws you, and Doliodus catches you on its nose and throws you back. When you fall in the water, the nearer one scoops you up and throws you again. They count each throw with a snap of their teeth. When one of them misses, the other swims around the hall once, proud. They throw you higher and higher. Your helmet falls off and sinks into the tank. They play until the light in the hall goes dim. Then they leave you floating in the water and swim back into the tank to sleep."
+        ]
+      },
+      "ja": {
+        "title": "サメたちの遊び",
+        "reason": "二匹のサメは鼻先であなたを投げ合い、行ったり来たりさせた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。アナイダアカデミアは海の底にある古代の学院だ。昔、学者たちがそこで新しい生き物を作っていた。その生き物たちがおりを破って外に出ている。あなたはその間を抜けて進む。大きな水槽のある水びたしの広間で、二匹のサメ、クラドセラケとドリオドゥスが待っていた。空中でも水中でも同じように泳ぐ。負ければ、学院の奥へは進めない。"
+        ],
+        "defeat": [
+          "二匹のサメが反対向きに輪を描いて、あなたの周りを泳ぐ。片方に向くと、もう片方が背中にかみついてくる。クラドセラケが体当たりし、あなたは浅い水の中へ飛ばされた。ドリオドゥスが尾であなたを払う。あなたは起き上がれない。",
+          "クラドセラケがあなたの下に鼻先を入れ、宙へはね上げた。あなたはドリオドゥスの方へ落ちていく。ドリオドゥスは、あなたが落ちる前に鼻先で打ち返した。あなたはクラドセラケの方へ飛んで戻る。二匹は顔を見合わせ、広間の両側の自分の場所へ泳いでいった。",
+          "それからサメたちは遊んだ。クラドセラケがあなたを投げ、ドリオドゥスが鼻先で受けて投げ返す。水に落ちると、近い方がすくい上げてまた投げる。投げるたびに、歯をカチンと鳴らして数を数える。片方が受けそこなうと、もう片方が自慢げに広間を一周泳ぐ。サメたちはあなたをどんどん高く投げた。かぶとが脱げて、水槽に沈んでいく。広間の明かりが暗くなるまで、サメたちは遊んだ。それからあなたを水に浮かべたまま、水槽へ戻って眠った。"
+        ]
+      },
+      "de": {
+        "title": "Das Spiel der Haie",
+        "reason": "Zwei Haie warfen dich mit den Nasen zwischen sich hin und her",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Die Akadaemia Anyder ist eine uralte Akademie auf dem Grund des Meeres. Vor langer Zeit haben ihre Gelehrten dort neue Wesen geschaffen. Die Wesen sind aus ihren Käfigen ausgebrochen, und du gehst hinein, um an ihnen vorbeizukommen. In einer überfluteten Halle mit einem großen Wassertank warten zwei Haie, Cladoselache und Doliodus. Sie schwimmen durch Luft und Wasser gleich. Verlierst du, kommst du nicht tiefer in die Akademie."
+        ],
+        "defeat": [
+          "Die beiden Haie schwimmen in entgegengesetzten Kreisen um dich. Wendest du dich dem einen zu, beißt der andere nach deinem Rücken. Cladoselache rammt dich, und du fliegst ins flache Wasser. Doliodus fegt mit dem Schwanz über dich. Du kommst nicht mehr hoch.",
+          "Cladoselache schiebt die Nase unter dich und schleudert dich in die Luft. Du fällst auf Doliodus zu. Doliodus schlägt dich mit der Nase zurück, bevor du landest. Du fliegst zurück zu Cladoselache. Die beiden Haie sehen sich an und schwimmen an ihre Plätze auf beiden Seiten der Halle.",
+          "Jetzt spielen die Haie. Cladoselache wirft dich, und Doliodus fängt dich mit der Nase und wirft dich zurück. Fällst du ins Wasser, schaufelt dich der nähere hoch und wirft dich wieder. Jeden Wurf zählen sie mit einem Zähneklappern. Verfehlt einer, schwimmt der andere stolz eine Runde durch die Halle. Sie werfen dich höher und höher. Dein Helm fällt ab und sinkt in den Tank. Sie spielen, bis das Licht in der Halle schwach wird. Dann lassen sie dich im Wasser treiben und schwimmen zurück in den Tank, um zu schlafen."
+        ]
+      },
+      "fr": {
+        "title": "Le jeu des requins",
+        "reason": "Deux requins vous ont renvoyée avec leurs museaux, d'un côté à l'autre",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. L'Akadaemia Anydre est une ancienne académie au fond de la mer. Il y a très longtemps, ses savants y créaient de nouvelles créatures. Les créatures se sont échappées de leurs cages, et vous entrez pour passer au milieu d'elles. Dans une salle inondée avec une grande cuve d'eau attendent deux requins, Cladoselache et Doliodus. Ils nagent dans l'air comme dans l'eau. Si vous perdez, vous n'irez pas plus loin dans l'académie."
+        ],
+        "defeat": [
+          "Les deux requins nagent autour de vous en cercles opposés. Quand vous vous tournez vers l'un, l'autre mord votre dos. Cladoselache vous percute, et vous volez dans l'eau peu profonde. Doliodus balaie l'eau de sa queue et vous frappe. Vous ne pouvez plus vous relever.",
+          "Cladoselache glisse son museau sous vous et vous lance en l'air. Vous tombez vers Doliodus. Doliodus vous renvoie d'un coup de museau avant que vous touchiez l'eau. Vous revolez vers Cladoselache. Les deux requins se regardent et vont se placer des deux côtés de la salle.",
+          "Maintenant, les requins jouent. Cladoselache vous lance, et Doliodus vous rattrape sur son museau et vous relance. Quand vous tombez dans l'eau, le plus proche vous ramasse et vous lance encore. Ils comptent chaque lancer en claquant des dents. Quand l'un d'eux vous rate, l'autre fait fièrement le tour de la salle. Ils vous lancent de plus en plus haut. Votre casque tombe et coule dans la cuve. Ils jouent jusqu'à ce que la lumière de la salle baisse. Puis ils vous laissent flotter dans l'eau et retournent dormir dans la cuve."
+        ]
+      },
+      "zh": {
+        "title": "鲨鱼的游戏",
+        "reason": "两条鲨鱼用鼻子把你抛来抛去",
+        "background": [
+          "你是在第一世界的光之战士。阿尼德罗学院是海底的一座古代学院。很久以前，那里的学者在学院里创造新的生物。那些生物冲破了笼子，你要从它们中间穿过去。在一座有大水槽、被水淹了的大厅里，两条鲨鱼在等着你，它们是裂口鲨和原祖鲨。它们在空中和水里都一样能游。你要是输了，就进不了学院深处。"
+        ],
+        "defeat": [
+          "两条鲨鱼朝相反的方向绕着你游。你转向一条，另一条就咬你的背。裂口鲨一头撞过来，把你撞进了浅水里。原祖鲨用尾巴扫过你。你爬不起来。",
+          "裂口鲨把鼻子伸到你身子底下，把你顶到了空中。你朝原祖鲨落下去。原祖鲨不等你落地，就用鼻子把你顶了回去。你又飞回裂口鲨那边。两条鲨鱼互相看了一眼，分别游到大厅两边各自的位置上。",
+          "鲨鱼们开始玩了。裂口鲨把你抛过去，原祖鲨用鼻子接住，再抛回来。你掉进水里，离得近的那条就把你铲起来，接着抛。每抛一次，它们就咔嚓咬一下牙，算作一下。有一条没接住，另一条就得意地绕大厅游一圈。它们把你越抛越高。你的头盔掉了，沉进了水槽里。它们一直玩到大厅里的灯暗了下来。然后它们把你丢在水里漂着，游回水槽睡觉去了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614791
+    ],
+    "note": "Warrior of Light in the First; Akadaemia Anyder, the overgrown garden hall; morbol marquis, a giant morbol with foul breath",
+    "text": {
+      "en": {
+        "title": "Breathed On",
+        "reason": "The morbol breathed on you for hours",
+        "background": [
+          "You are the Warrior of Light in the First. You climbed out of the sharks' tank and went deeper into Akadaemia Anyder. Here is a garden hall, overgrown with the plants the scholars made. In the middle sits the morbol marquis, a huge plant monster with a wide mouth and many vines. Its breath is so foul that it makes people sick and weak. If you lose, you cannot reach the last hall."
+        ],
+        "defeat": [
+          "The morbol marquis opens its mouth and breathes out a green cloud. You hold your breath and run through it. Its vines whip your legs and you fall. When you breathe in, your head spins and your stomach turns. You cannot get up.",
+          "The morbol marquis wraps its vines around you and lifts you up to its mouth. Its many small eyes look at you. “You held your breath,” it says. “That is rude.” It opens its mouth wide in front of your face and breathes on you slowly.",
+          "The foul breath goes in your nose and your mouth. Your eyes water. You cough and turn your head, and a vine turns it back. It breathes on you again. It breathes on your hair, your armor and your hands. The smell stays everywhere. It does this for hours. Small morbols crawl out of the plants to watch. When you are sick on the floor, the marquis puts you down, and the small morbols come and breathe on you too. The marquis says that the smell will stay on you for a month."
+        ]
+      },
+      "ja": {
+        "title": "息を吹きかけられて",
+        "reason": "マーカス・モルボルはつるであなたを捕まえ、何時間も臭い息を吹きかけた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。サメの水槽からはい出し、アナイダアカデミアの奥へ進んだ。ここは学者たちが作った植物の茂る庭の広間だ。真ん中に、マーカス・モルボルが座っている。大きな口とたくさんのつるを持つ巨大な植物の魔物だ。その息はひどく臭く、吸った人は気分が悪くなり、力が抜ける。負ければ、最後の広間にはたどり着けない。"
+        ],
+        "defeat": [
+          "マーカス・モルボルが口を開け、緑色の雲を吐き出した。あなたは息を止めて、その中を走り抜ける。つるが脚を打ち、あなたは倒れた。息を吸うと、頭がくらくらし、胃がひっくり返る。起き上がれない。",
+          "マーカス・モルボルはつるをあなたに巻きつけ、口の前まで持ち上げた。たくさんの小さな目があなたを見る。「息を止めたな。失礼だ」。魔物はあなたの顔の前で大きく口を開け、ゆっくりと息を吹きかけた。",
+          "臭い息が鼻と口に入ってくる。涙が出る。せき込んで顔をそむけると、つるが顔を戻す。魔物はまた息を吹きかける。髪にも、鎧にも、手にも吹きかける。においがどこにも残る。これが何時間も続いた。植物の中から小さなモルボルたちがはい出してきて見物する。あなたが床に吐くと、マーカスはあなたを下ろし、小さなモルボルたちもやってきて息を吹きかけた。このにおいは一か月は取れない、とマーカスは言った。"
+        ]
+      },
+      "de": {
+        "title": "Angehaucht",
+        "reason": "Der Morbol hauchte dich stundenlang an",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist aus dem Haitank geklettert und tiefer in die Akadaemia Anyder gegangen. Hier ist eine Gartenhalle, überwuchert von den Pflanzen, die die Gelehrten geschaffen haben. In der Mitte sitzt der Marquis-Morbol, ein riesiges Pflanzenmonster mit einem breiten Maul und vielen Ranken. Sein Atem stinkt so sehr, dass er Menschen krank und schwach macht. Verlierst du, erreichst du die letzte Halle nicht."
+        ],
+        "defeat": [
+          "Der Marquis-Morbol öffnet das Maul und haucht eine grüne Wolke aus. Du hältst die Luft an und läufst hindurch. Seine Ranken peitschen deine Beine, und du fällst. Als du einatmest, dreht sich dir der Kopf, und dein Magen hebt sich. Du kommst nicht mehr hoch.",
+          "Der Marquis-Morbol wickelt seine Ranken um dich und hebt dich vor sein Maul. Seine vielen kleinen Augen sehen dich an. „Du hast die Luft angehalten“, sagt er. „Das ist unhöflich.“ Er reißt das Maul vor deinem Gesicht weit auf und haucht dich langsam an.",
+          "Der stinkende Atem dringt dir in Nase und Mund. Deine Augen tränen. Du hustest und drehst den Kopf weg, und eine Ranke dreht ihn zurück. Er haucht dich wieder an. Er haucht dein Haar an, deine Rüstung und deine Hände. Der Gestank bleibt überall. Das geht stundenlang so. Kleine Morbols kriechen aus den Pflanzen, um zuzusehen. Als du dich auf den Boden übergibst, legt der Marquis dich ab, und die kleinen Morbols kommen und hauchen dich auch an. Der Marquis sagt, dass der Gestank einen Monat an dir bleiben wird."
+        ]
+      },
+      "fr": {
+        "title": "Le souffle du morbol",
+        "reason": "Le morbol vous a soufflé dessus pendant des heures",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous êtes sortie de la cuve des requins et vous allez plus loin dans l'Akadaemia Anydre. Voici une salle-jardin, envahie par les plantes que les savants ont créées. Au milieu se trouve le marquis morbol, un énorme monstre végétal avec une large bouche et de nombreuses lianes. Son haleine est si infecte qu'elle rend les gens malades et faibles. Si vous perdez, vous n'atteindrez pas la dernière salle."
+        ],
+        "defeat": [
+          "Le marquis morbol ouvre la bouche et souffle un nuage vert. Vous retenez votre souffle et courez à travers. Ses lianes fouettent vos jambes, et vous tombez. Quand vous respirez, la tête vous tourne et vous avez la nausée. Vous ne pouvez plus vous relever.",
+          "Le marquis morbol enroule ses lianes autour de vous et vous soulève jusqu'à sa bouche. Ses nombreux petits yeux vous regardent. « Vous avez retenu votre souffle, dit-il. C'est impoli. » Il ouvre grand la bouche devant votre visage et souffle lentement sur vous.",
+          "L'haleine infecte entre dans votre nez et votre bouche. Vos yeux pleurent. Vous toussez et tournez la tête, et une liane la remet en face. Il souffle encore sur vous. Il souffle sur vos cheveux, votre armure et vos mains. L'odeur reste partout. Cela dure des heures. De petits morbols sortent des plantes pour regarder. Quand vous vomissez sur le sol, le marquis vous pose par terre, et les petits morbols viennent souffler sur vous aussi. Le marquis dit que l'odeur restera sur vous pendant un mois."
+        ]
+      },
+      "zh": {
+        "title": "被哈了一身",
+        "reason": "侯爵魔界花用藤蔓缠住你，朝你喷了几个钟头的臭气",
+        "background": [
+          "你是在第一世界的光之战士。你从鲨鱼的水槽里爬出来，继续往阿尼德罗学院深处走。这里是一座花园大厅，长满了学者们创造的植物。正中间坐着侯爵魔界花，一个长着大嘴和许多藤蔓的巨大植物怪物。它的气息臭得要命，人吸了就会恶心无力。你要是输了，就到不了最后的大厅。"
+        ],
+        "defeat": [
+          "侯爵魔界花张开嘴，吐出一团绿色的雾。你屏住呼吸，从雾里冲过去。它的藤蔓抽中你的腿，你摔倒了。你一吸气，头就发晕，胃里翻江倒海。你爬不起来。",
+          "侯爵魔界花用藤蔓缠住你，把你举到它的嘴前面。它的许多只小眼睛盯着你。“你刚才屏住了呼吸，”它说，“这很没礼貌。”它在你脸前面把嘴张得大大的，慢慢地朝你哈气。",
+          "臭气钻进你的鼻子和嘴里，你的眼泪流了出来。你咳嗽着把头扭开，一根藤蔓又把你的头扭回来。它又朝你哈气。它朝你的头发哈气，朝你的铠甲哈气，朝你的手哈气。到处都是那股臭味。这样过了好几个钟头。小魔界花们从植物里爬出来看热闹。你吐在地上的时候，侯爵把你放下来，小魔界花们也凑过来朝你哈气。侯爵说，这股臭味一个月都散不掉。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483719
+    ],
+    "note": "Warrior of Light in the First; Akadaemia Anyder, the top hall under the storm dome; Quetzalcoatl, a feathered serpent of lightning",
+    "text": {
+      "en": {
+        "title": "The Lightning Rod",
+        "reason": "You were tied up high to catch the lightning",
+        "background": [
+          "You are the Warrior of Light in the First. You got free of the morbol and reached the last hall of Akadaemia Anyder, under a dome where storms are made. Here flies Quetzalcoatl, a great feathered serpent that the scholars made from lightning. Its body crackles, and it calls bolts down from the dome. If you lose, its creatures will keep the academy."
+        ],
+        "defeat": [
+          "Quetzalcoatl calls the lightning. Bolts strike the floor all around you. You run between them, and one hits your shoulder. Your whole body jerks, and you fall. Your hair stands on end. You cannot get up.",
+          "Quetzalcoatl coils around you and lifts you up. It flies to the top of a tall metal pillar in the middle of the hall. It is the highest point under the dome. It sets you on top of the pillar on your feet, and ties you to the metal with its own crackling feathers, so that you stand straight.",
+          "Quetzalcoatl flies up under the dome and calls a storm. The first bolt comes down and hits you, because you are the highest thing in the hall. Your armor glows. The next bolt comes, and the next. Each one hits you and runs down the pillar into the floor. Quetzalcoatl watches and is pleased. Its other machines in the hall have stopped breaking. “Now my lightning goes where I want,” it says. It leaves you standing on the pillar, and the storm goes on above you."
+        ]
+      },
+      "ja": {
+        "title": "避雷針",
+        "reason": "ケツァクウァトルはあなたを広間の一番高い所に立たせ、雷を落とし続けた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。モルボルから逃れ、アナイダアカデミアの最後の広間にたどり着いた。嵐を作る丸天井の下だ。ここにケツァクウァトルが飛んでいる。学者たちが雷から作った、羽のある大きな蛇だ。体がぱちぱちと音を立て、丸天井から雷を呼び落とす。負ければ、学院は魔物たちのものになったままだ。"
+        ],
+        "defeat": [
+          "ケツァクウァトルが雷を呼んだ。あなたの周りじゅうの床に雷が落ちる。その間を走るが、一つが肩に当たった。体じゅうがびくんと跳ね、あなたは倒れた。髪が逆立っている。起き上がれない。",
+          "ケツァクウァトルはあなたに巻きついて持ち上げた。広間の真ん中に立つ、高い金属の柱のてっぺんまで飛んでいく。丸天井の下で一番高い所だ。蛇はあなたを柱の上に立たせ、ぱちぱち鳴る自分の羽で金属に縛りつけて、まっすぐ立つようにした。",
+          "ケツァクウァトルは丸天井の下まで飛び上がり、嵐を呼んだ。最初の雷が落ちて、あなたに当たった。あなたが広間で一番高いものだからだ。鎧が光る。次の雷が来て、その次も来る。どれもあなたに当たり、柱を伝って床へ流れていく。ケツァクウァトルはそれを見て満足した。広間のほかの機械は、もう壊れなくなった。「これで雷は思うところへ落ちる」と蛇は言った。あなたを柱の上に立たせたまま、嵐はあなたの頭の上で続いた。"
+        ]
+      },
+      "de": {
+        "title": "Der Blitzableiter",
+        "reason": "Du wurdest hoch oben für die Blitze angebunden",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist dem Morbol entkommen und hast die letzte Halle der Akadaemia Anyder erreicht, unter einer Kuppel, in der Stürme gemacht werden. Hier fliegt Quetzalcoatl, eine große gefiederte Schlange, die die Gelehrten aus Blitzen geschaffen haben. Ihr Körper knistert, und sie ruft Blitze aus der Kuppel herab. Verlierst du, behalten ihre Geschöpfe die Akademie."
+        ],
+        "defeat": [
+          "Quetzalcoatl ruft die Blitze. Rings um dich schlagen sie in den Boden. Du läufst zwischen ihnen hindurch, und einer trifft deine Schulter. Dein ganzer Körper zuckt, und du fällst. Deine Haare stehen dir zu Berge. Du kommst nicht mehr hoch.",
+          "Quetzalcoatl windet sich um dich und hebt dich hoch. Sie fliegt auf die Spitze einer hohen Metallsäule mitten in der Halle. Es ist der höchste Punkt unter der Kuppel. Sie stellt dich oben auf die Säule und bindet dich mit ihren eigenen knisternden Federn an das Metall, damit du gerade stehst.",
+          "Quetzalcoatl fliegt unter die Kuppel und ruft einen Sturm. Der erste Blitz kommt herunter und trifft dich, weil du das Höchste in der Halle bist. Deine Rüstung glüht. Der nächste Blitz kommt, und noch einer. Jeder trifft dich und läuft die Säule hinunter in den Boden. Quetzalcoatl sieht zu und ist zufrieden. Die anderen Maschinen in der Halle gehen nicht mehr kaputt. „Jetzt schlagen meine Blitze ein, wo ich will“, sagt sie. Sie lässt dich auf der Säule stehen, und der Sturm geht über dir weiter."
+        ]
+      },
+      "fr": {
+        "title": "Le paratonnerre",
+        "reason": "Attachée tout en haut pour attirer la foudre",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous avez échappé au morbol et atteint la dernière salle de l'Akadaemia Anydre, sous un dôme où l'on fabrique les orages. Ici vole Quetzalcóatl, un grand serpent à plumes que les savants ont fait de foudre. Son corps crépite, et il fait tomber des éclairs du dôme. Si vous perdez, ses créatures garderont l'académie."
+        ],
+        "defeat": [
+          "Quetzalcóatl appelle la foudre. Des éclairs frappent le sol tout autour de vous. Vous courez entre eux, et l'un d'eux touche votre épaule. Tout votre corps sursaute, et vous tombez. Vos cheveux se dressent sur votre tête. Vous ne pouvez plus vous relever.",
+          "Quetzalcóatl s'enroule autour de vous et vous soulève. Il vole jusqu'au sommet d'un haut pilier de métal au milieu de la salle. C'est le point le plus haut sous le dôme. Il vous met debout sur le pilier et vous attache au métal avec ses propres plumes crépitantes, pour que vous restiez droite.",
+          "Quetzalcóatl monte sous le dôme et appelle un orage. Le premier éclair descend et vous frappe, parce que vous êtes ce qu'il y a de plus haut dans la salle. Votre armure brille. L'éclair suivant arrive, puis un autre. Chacun vous frappe et descend le long du pilier jusque dans le sol. Quetzalcóatl regarde et il est content. Ses autres machines dans la salle ne se cassent plus. « Maintenant, ma foudre va où je veux », dit-il. Il vous laisse debout sur le pilier, et l'orage continue au-dessus de vous."
+        ]
+      },
+      "zh": {
+        "title": "避雷针",
+        "reason": "克察尔科亚特尔把你立在大厅的最高处，把闪电一道道引到你身上",
+        "background": [
+          "你是在第一世界的光之战士。你摆脱了魔界花，来到阿尼德罗学院最后的大厅，这里的圆顶下面会造出风暴。克察尔科亚特尔在这里飞着，它是学者们用闪电造出来的长羽毛的大蛇。它的身体噼啪作响，能从圆顶上召下雷电。你要是输了，学院就一直被这些生物占着。"
+        ],
+        "defeat": [
+          "克察尔科亚特尔召来了闪电。雷电劈在你周围的地上。你在雷电之间奔跑，有一道劈中了你的肩膀。你全身一抽，倒在地上，头发都竖了起来。你爬不起来。",
+          "克察尔科亚特尔缠住你，把你举了起来。它飞到大厅正中一根高高的金属柱子顶上，那是圆顶下面最高的地方。它让你站在柱子顶上，用自己噼啪作响的羽毛把你绑在金属上，让你站得笔直。",
+          "克察尔科亚特尔飞到圆顶下面，召来一场风暴。第一道闪电劈下来，打在你身上，因为你是大厅里最高的东西。你的铠甲发出了光。下一道闪电又来了，接着又是一道。每一道都打在你身上，再顺着柱子流进地下。克察尔科亚特尔看着，很满意。大厅里别的机器再也不会被劈坏了。“现在我的闪电想落在哪里就落在哪里。”它说。它让你一直站在柱子上，风暴在你头顶上继续下着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549257
+    ],
+    "note": "Warrior of Light in the First; the Grand Cosmos, an old palace of magic kept by ghost servants; Seeker of Solitude, a hermit ghost with a broom",
+    "text": {
+      "en": {
+        "title": "Swept Out the Door",
+        "reason": "The hermit swept you out of the palace",
+        "background": [
+          "You are the Warrior of Light in the First. The Grand Cosmos is an old palace full of magic. Its owner is long gone, but ghost servants still keep house there. You go in to find a way to its master's hall. In the first hall, the Seeker of Solitude waits with a great broom. It is the ghost of a hermit who wants to be alone and hates visitors. If you lose, you will never get past the entrance."
+        ],
+        "defeat": [
+          "The Seeker of Solitude sweeps its broom, and a cloud of dust and magic flies at you. You cannot see. Its broom hits your legs, then your back. It calls down heavy sand from the ceiling. You fall in the dust and cannot get up.",
+          "The Seeker of Solitude looks at you and shakes its head. “Dirt,” it says. “Visitors bring dirt.” It puts its broom against your side and sweeps. You slide across the floor with the dust and the sand. It sweeps you through the hall, through the open door and down the front steps.",
+          "You lie on the steps outside in a pile of dust. The Seeker of Solitude shuts the door. You crawl back up the steps and push the door open. The Seeker is waiting with its broom. It sweeps you out again, down the steps, with the new dust from your boots. You crawl back a third time. It sweeps you out a third time and sweeps the dust over you. Then it puts a heavy chair against the door. Through the window you can see it sweeping the floor where you lay, very carefully."
+        ]
+      },
+      "ja": {
+        "title": "戸口から掃き出されて",
+        "reason": "宮殿の隠者はあなたをほこりと一緒に宮殿から掃き出し、戻るたびにまた掃き出した",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。グラン・コスモスは魔法に満ちた古い宮殿だ。主はとうにいないが、幽霊の召使いたちが今も家を守っている。あなたは主の広間への道を探しに中へ入った。最初の広間で、宮殿の隠者が大きなほうきを持って待っている。一人でいたがり、客を嫌う隠者の幽霊だ。負ければ、入り口から先へは進めない。"
+        ],
+        "defeat": [
+          "宮殿の隠者がほうきを振ると、ほこりと魔法の雲があなたに飛んできた。何も見えない。ほうきが脚を打ち、背中を打つ。天井から重い砂を降らせる。あなたはほこりの中に倒れ、起き上がれない。",
+          "宮殿の隠者はあなたを見て首を振った。「ごみだ。客はごみを持ち込む」。隠者はほうきをあなたの脇に当てて掃いた。あなたはほこりや砂と一緒に、床の上をすべっていく。隠者はあなたを広間から、開いた扉を通って、表の階段の下まで掃き出した。",
+          "あなたは外の階段の上で、ほこりの山の中に横たわる。隠者は扉を閉めた。あなたは階段をはい上がり、扉を押し開けた。隠者がほうきを持って待っている。隠者はあなたのブーツについた新しいほこりと一緒に、またあなたを階段の下まで掃き出した。あなたは三度目にはい戻った。隠者は三度目に掃き出し、ほこりをあなたの上に掃きかけた。それから重い椅子を扉に立てかけた。窓から、隠者があなたの倒れていた床をとても丁寧に掃いているのが見えた。"
+        ]
+      },
+      "de": {
+        "title": "Zur Tür hinausgefegt",
+        "reason": "Der Einsiedler fegte dich aus dem Palast",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Das Chateau Cosmea ist ein alter Palast voller Magie. Sein Besitzer ist lange fort, aber Geisterdiener halten dort noch Haus. Du gehst hinein, um einen Weg zur Halle des Herrn zu finden. In der ersten Halle wartet der Einsiedler mit einem großen Besen. Er ist der Geist eines Einsiedlers, der allein sein will und Besucher hasst. Verlierst du, kommst du nie am Eingang vorbei."
+        ],
+        "defeat": [
+          "Der Einsiedler schwingt seinen Besen, und eine Wolke aus Staub und Magie fliegt auf dich zu. Du siehst nichts. Sein Besen trifft deine Beine, dann deinen Rücken. Er lässt schweren Sand von der Decke fallen. Du fällst in den Staub und kommst nicht mehr hoch.",
+          "Der Einsiedler sieht dich an und schüttelt den Kopf. „Schmutz“, sagt er. „Besucher bringen Schmutz.“ Er setzt den Besen an deine Seite und fegt. Du rutschst mit dem Staub und dem Sand über den Boden. Er fegt dich durch die Halle, durch die offene Tür und die Vordertreppe hinunter.",
+          "Du liegst draußen auf den Stufen in einem Haufen Staub. Der Einsiedler schließt die Tür. Du kriechst die Stufen wieder hoch und drückst die Tür auf. Der Einsiedler wartet mit seinem Besen. Er fegt dich wieder hinaus, die Treppe hinunter, mit dem neuen Staub von deinen Stiefeln. Du kriechst ein drittes Mal zurück. Er fegt dich ein drittes Mal hinaus und fegt den Staub über dich. Dann stellt er einen schweren Stuhl gegen die Tür. Durch das Fenster siehst du, wie er den Boden, wo du gelegen hast, sehr sorgfältig fegt."
+        ]
+      },
+      "fr": {
+        "title": "Balayée dehors",
+        "reason": "L'ermite vous a balayée hors du palais",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Le Cosmos coruscant est un vieux palais plein de magie. Son maître est parti depuis longtemps, mais des serviteurs fantômes y tiennent encore la maison. Vous y entrez pour trouver le chemin de la salle du maître. Dans la première salle, l'ermite du palais attend avec un grand balai. C'est le fantôme d'un ermite qui veut être seul et déteste les visiteurs. Si vous perdez, vous ne passerez jamais l'entrée."
+        ],
+        "defeat": [
+          "L'ermite du palais balaie, et un nuage de poussière et de magie vole vers vous. Vous ne voyez plus rien. Son balai frappe vos jambes, puis votre dos. Il fait tomber du sable lourd du plafond. Vous tombez dans la poussière et vous ne pouvez plus vous relever.",
+          "L'ermite vous regarde et secoue la tête. « De la saleté, dit-il. Les visiteurs apportent de la saleté. » Il pose son balai contre votre flanc et balaie. Vous glissez sur le sol avec la poussière et le sable. Il vous balaie à travers la salle, par la porte ouverte et jusqu'en bas des marches de l'entrée.",
+          "Vous êtes couchée dehors sur les marches, dans un tas de poussière. L'ermite ferme la porte. Vous remontez les marches à quatre pattes et poussez la porte. L'ermite vous attend avec son balai. Il vous balaie encore dehors, en bas des marches, avec la poussière neuve de vos bottes. Vous revenez une troisième fois. Il vous balaie une troisième fois et balaie la poussière sur vous. Puis il pose une lourde chaise contre la porte. Par la fenêtre, vous le voyez balayer avec grand soin le sol où vous étiez couchée."
+        ]
+      },
+      "zh": {
+        "title": "扫出门外",
+        "reason": "宫殿的隐者把你和灰尘一起扫出宫殿，你每爬回来一次就再扫一次",
+        "background": [
+          "你是在第一世界的光之战士。宇宙宫是一座充满魔法的古老宫殿。宫殿的主人早就不在了，可幽灵仆人们还在打理这里。你走进去，寻找通往主人大厅的路。在第一座大厅里，宫殿的隐者拿着一把大扫帚等着。它是一个隐士的幽灵，只想一个人待着，最讨厌客人。你要是输了，连入口都过不去。"
+        ],
+        "defeat": [
+          "宫殿的隐者挥起扫帚，一团灰尘和魔法朝你飞来，你什么都看不见了。扫帚打中你的腿，又打中你的背。它让沉重的沙子从天花板上落下来。你倒在灰尘里，爬不起来。",
+          "宫殿的隐者看着你，摇了摇头。“脏东西，”它说，“客人总是带来脏东西。”它把扫帚抵在你腰上，开始扫。你和灰尘、沙子一起在地板上滑过去。它把你扫过大厅，扫出敞开的大门，一直扫到门前的台阶下面。",
+          "你躺在外面的台阶上，身上堆着灰。隐者关上了门。你沿着台阶爬上去，推开了门。隐者正拿着扫帚等着。它连同你靴子上的新灰尘一起，又把你扫下了台阶。你第三次爬回去。它第三次把你扫出来，又把灰扫到你身上。然后它搬来一把沉重的椅子顶住了门。从窗户里，你看见它在你刚才躺过的地方仔仔细细地扫地。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614793
+    ],
+    "note": "Warrior of Light in the First; the Grand Cosmos, the painting gallery; leannan sith, a fae muse who drains artists",
+    "text": {
+      "en": {
+        "title": "Ugly Pictures",
+        "reason": "The leannan sith made you paint picture after picture and tore up every one",
+        "background": [
+          "You are the Warrior of Light in the First. You got back into the Grand Cosmos and went up to its long gallery. The walls are full of paintings. Here lives a leannan sith, a fae who visits artists, gives them ideas, and takes their strength in return. She grows magic seeds that bloom around her. If you lose, you will not reach the master's hall."
+        ],
+        "defeat": [
+          "The leannan sith throws seeds on the floor. Flowers bloom from them at once and burst in clouds of pollen. Your eyes burn, and your legs grow weak. She sends a gust of petals at you, and you fall against a painting. You cannot get up.",
+          "The leannan sith kneels beside you and looks at your hands. “Strong hands,” she says. “Let us see what they can make.” She puts a brush in your hand and sets a blank canvas in front of you. Her magic makes your hand move. “Paint,” she says.",
+          "Your hand paints, slowly and badly. The lines are crooked. She looks at it. “Ugly,” she says, and tears it in half. She puts down a new canvas. You paint again. “Uglier,” she says, and tears it. Each canvas takes some of your strength, and your arm grows heavy. You paint a tree, a horse, a face. She tears every one and throws the pieces on the floor around you. After the twentieth one, you can hardly lift the brush. She says you have no talent at all. She puts down a new canvas anyway, and your hand starts again."
+        ]
+      },
+      "ja": {
+        "title": "醜い絵",
+        "reason": "リャナンシーはあなたに何枚も絵を描かせ、一枚残らず破り捨てた",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。グラン・コスモスに戻り、長い画廊まで上った。壁は絵でいっぱいだ。ここにリャナンシーが住んでいる。芸術家のもとを訪れて着想を与え、その代わりに力を奪う妖精だ。彼女は魔法の種を育て、その周りには花が咲く。負ければ、主の広間にはたどり着けない。"
+        ],
+        "defeat": [
+          "リャナンシーが床に種をまいた。すぐに花が咲き、花粉の雲になってはじける。目がひりひりし、脚から力が抜ける。花びらの突風がぶつかり、あなたは絵に倒れかかった。起き上がれない。",
+          "リャナンシーはあなたの横にひざまずき、あなたの手を見た。「強い手ね。何が作れるか見てみましょう」。彼女はあなたの手に筆を持たせ、前に白い画布を置いた。彼女の魔法があなたの手を動かす。「描きなさい」。",
+          "あなたの手は、ゆっくりと下手に描く。線は曲がっている。リャナンシーはそれを見た。「醜い」と言って、半分に破った。新しい画布を置く。あなたはまた描く。「もっと醜い」と言って、破る。一枚描くごとに力が吸い取られ、腕が重くなる。あなたは木を描き、馬を描き、顔を描く。彼女はどれも破り、あなたの周りの床に破片を捨てた。二十枚目のあと、あなたは筆を持ち上げることもできない。才能がまったくないと彼女は言った。それでも新しい画布を置き、あなたの手はまた描き始めた。"
+        ]
+      },
+      "de": {
+        "title": "Hässliche Bilder",
+        "reason": "Die Leanan Sidhe ließ dich Bild um Bild malen und zerriss jedes einzelne",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist wieder ins Chateau Cosmea gekommen und zu seiner langen Galerie hinaufgegangen. Die Wände hängen voller Bilder. Hier lebt eine Leanan Sidhe, eine Fee, die Künstler besucht, ihnen Ideen gibt und dafür ihre Kraft nimmt. Sie zieht Zaubersamen, die um sie herum blühen. Verlierst du, erreichst du die Halle des Herrn nicht."
+        ],
+        "defeat": [
+          "Die Leanan Sidhe wirft Samen auf den Boden. Sofort blühen Blumen daraus und platzen in Wolken aus Blütenstaub. Deine Augen brennen, und deine Beine werden schwach. Sie schickt einen Stoß Blütenblätter gegen dich, und du fällst gegen ein Bild. Du kommst nicht mehr hoch.",
+          "Die Leanan Sidhe kniet sich neben dich und sieht deine Hände an. „Starke Hände“, sagt sie. „Sehen wir, was sie schaffen können.“ Sie drückt dir einen Pinsel in die Hand und stellt eine leere Leinwand vor dich. Ihre Magie bewegt deine Hand. „Mal“, sagt sie.",
+          "Deine Hand malt, langsam und schlecht. Die Linien sind schief. Sie sieht es an. „Hässlich“, sagt sie und reißt es entzwei. Sie stellt eine neue Leinwand hin. Du malst wieder. „Noch hässlicher“, sagt sie und zerreißt es. Jede Leinwand nimmt dir etwas Kraft, und dein Arm wird schwer. Du malst einen Baum, ein Pferd, ein Gesicht. Sie zerreißt jedes Bild und wirft die Stücke um dich herum auf den Boden. Nach dem zwanzigsten kannst du den Pinsel kaum noch heben. Sie sagt, du hast überhaupt kein Talent. Trotzdem stellt sie eine neue Leinwand hin, und deine Hand fängt wieder an."
+        ]
+      },
+      "fr": {
+        "title": "Des tableaux laids",
+        "reason": "Vous avez dû peindre, et chaque toile a été déchirée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous êtes revenue dans le Cosmos coruscant et vous êtes montée jusqu'à sa longue galerie. Les murs sont couverts de tableaux. Ici vit une Leannan Sith, une fée qui rend visite aux artistes, leur donne des idées et prend leur force en échange. Elle fait pousser des graines magiques qui fleurissent autour d'elle. Si vous perdez, vous n'atteindrez pas la salle du maître."
+        ],
+        "defeat": [
+          "La Leannan Sith jette des graines sur le sol. Des fleurs en sortent aussitôt et éclatent en nuages de pollen. Vos yeux brûlent, et vos jambes faiblissent. Elle envoie contre vous un coup de vent de pétales, et vous tombez contre un tableau. Vous ne pouvez plus vous relever.",
+          "La Leannan Sith s'agenouille près de vous et regarde vos mains. « Des mains fortes, dit-elle. Voyons ce qu'elles savent faire. » Elle vous met un pinceau dans la main et pose une toile blanche devant vous. Sa magie fait bouger votre main. « Peins », dit-elle.",
+          "Votre main peint, lentement et mal. Les lignes sont tordues. Elle regarde. « Laid », dit-elle, et elle déchire la toile en deux. Elle pose une nouvelle toile. Vous peignez encore. « Encore plus laid », dit-elle, et elle la déchire. Chaque toile vous prend un peu de force, et votre bras devient lourd. Vous peignez un arbre, un cheval, un visage. Elle les déchire tous et jette les morceaux sur le sol autour de vous. Après le vingtième, vous pouvez à peine lever le pinceau. Elle dit que vous n'avez aucun talent. Elle pose quand même une nouvelle toile, et votre main recommence."
+        ]
+      },
+      "zh": {
+        "title": "难看的画",
+        "reason": "凉南希逼你画了一张又一张画，每一张都被撕掉",
+        "background": [
+          "你是在第一世界的光之战士。你回到宇宙宫，走上了长长的画廊。墙上挂满了画。这里住着凉南希，一个专门拜访艺术家的妖精。她给他们灵感，再拿走他们的力气作为报酬。她种着魔法种子，身边开满了花。你要是输了，就到不了主人的大厅。"
+        ],
+        "defeat": [
+          "凉南希把种子撒在地上。花马上开出来，炸成一团团花粉。你的眼睛火辣辣的，两条腿也没了力气。她吹来一阵花瓣，你倒在一幅画上，爬不起来。",
+          "凉南希跪在你身边，看着你的手。“很有力的手，”她说，“看看它能做出什么来。”她把一支画笔塞进你手里，在你面前放了一张白画布。她的魔法让你的手动了起来。“画吧。”她说。",
+          "你的手慢慢地画着，画得很差，线条歪歪扭扭。她看了看。“难看。”她说着把画撕成了两半。她又放上一张新画布。你又画。“更难看。”她说着又撕了。每画一张，你的力气就少一点，胳膊越来越沉。你画了一棵树，一匹马，一张脸。她每一张都撕掉，把碎片扔在你周围的地上。画到第二十张，你连笔都快举不起来了。她说你一点天分都没有。可她还是放上了一张新画布，你的手又开始画了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483721
+    ],
+    "note": "Warrior of Light in the First; the Grand Cosmos, the great hearth hall; Lugus, a living furnace of iron and fire that heats the palace",
+    "text": {
+      "en": {
+        "title": "The Chimney Brush",
+        "reason": "Lugus pushed you up and down its sooty chimney to clean it",
+        "background": [
+          "You are the Warrior of Light in the First. You got away from the gallery and reached the great hearth hall at the heart of the Grand Cosmos. Here stands Lugus, a living furnace of iron and fire that heats the whole palace. A tall chimney rises from its back to the roof. It has not been cleaned for a hundred years. If you lose, you will never reach the master of the palace."
+        ],
+        "defeat": [
+          "Lugus opens its iron door and blows out a wave of fire. You throw yourself behind a table, and the table burns. Hot coals rain down on you. Its iron arm sweeps across the hall and knocks you down. You cannot get up.",
+          "Lugus coughs, and black smoke comes out of every crack in its body. “My chimney is full of soot,” it says. “I cannot breathe.” It looks at you. It picks you up by the ankles. It climbs up its own back and holds you over the top of the chimney, head first.",
+          "Lugus pushes you down into the chimney. You slide down the narrow black tube, and the soot falls with you into your face. It pulls you up by the ankles and pushes you down again. Up, down, up, down. The soot comes off the walls in black clouds. It turns you around so that your shoulders scrub the other side. When you come out at the top, your face and armor are black, and you cannot open your eyes. Lugus breathes deep and is happy. “Next year again,” it says, and drops you in the ash bucket beside the hearth."
+        ]
+      },
+      "ja": {
+        "title": "煙突ブラシ",
+        "reason": "ルゴスはあなたを煙突に押し込み、上げ下げしてすすを落とした",
+        "background": [
+          "あなたは第一世界にいる光の戦士だ。画廊から逃れ、グラン・コスモスの中心にある大きな暖炉の間にたどり着いた。ここにルゴスが立っている。鉄と火でできた生きた炉で、宮殿じゅうを暖めている。背中から屋根まで、高い煙突が伸びている。煙突は百年も掃除されていない。負ければ、宮殿の主のもとへは行けない。"
+        ],
+        "defeat": [
+          "ルゴスが鉄の扉を開け、炎の波を吹き出した。あなたはテーブルの陰に飛び込んだが、テーブルが燃える。熱い炭があなたの上に降ってくる。鉄の腕が広間を払い、あなたを倒した。起き上がれない。",
+          "ルゴスがせき込むと、体じゅうのすき間から黒い煙が出た。「煙突がすすでいっぱいだ。息ができない」。ルゴスはあなたを見た。あなたの足首をつかんで持ち上げる。自分の背中を登り、煙突のてっぺんの上で、あなたを頭から下にしてかかげた。",
+          "ルゴスはあなたを煙突の中へ押し込んだ。あなたは狭く黒い筒の中を滑り落ち、すすが一緒に顔に落ちてくる。ルゴスは足首を持って引き上げ、また押し込む。上へ、下へ、上へ、下へ。すすが黒い雲になって壁からはがれる。反対側の壁も肩でこするように、あなたの向きを変えた。てっぺんから出てきたとき、あなたの顔も鎧も真っ黒で、目も開けられない。ルゴスは深く息を吸い、喜んだ。「また来年」と言って、暖炉の横の灰のバケツにあなたを落とした。"
+        ]
+      },
+      "de": {
+        "title": "Die Kaminbürste",
+        "reason": "Lugus schob dich in seinem Schornstein auf und ab, um ihn zu reinigen",
+        "background": [
+          "Du bist die Kriegerin des Lichts in der Ersten Welt. Du bist aus der Galerie entkommen und hast die große Kaminhalle im Herzen des Chateau Cosmea erreicht. Hier steht Lugus, ein lebender Ofen aus Eisen und Feuer, der den ganzen Palast heizt. Aus seinem Rücken steigt ein hoher Schornstein bis zum Dach. Er wurde seit hundert Jahren nicht gereinigt. Verlierst du, erreichst du den Herrn des Palastes nie."
+        ],
+        "defeat": [
+          "Lugus öffnet seine Eisentür und bläst eine Welle aus Feuer heraus. Du wirfst dich hinter einen Tisch, und der Tisch brennt. Heiße Kohlen regnen auf dich. Sein Eisenarm fegt durch die Halle und wirft dich um. Du kommst nicht mehr hoch.",
+          "Lugus hustet, und aus jedem Spalt seines Körpers kommt schwarzer Rauch. „Mein Schornstein ist voller Ruß“, sagt er. „Ich bekomme keine Luft.“ Er sieht dich an. Er hebt dich an den Knöcheln hoch. Er klettert auf seinen eigenen Rücken und hält dich kopfüber über die Öffnung des Schornsteins.",
+          "Lugus schiebt dich in den Schornstein hinunter. Du rutschst durch das enge schwarze Rohr, und der Ruß fällt mit dir in dein Gesicht. Er zieht dich an den Knöcheln hoch und schiebt dich wieder hinunter. Hoch, runter, hoch, runter. Der Ruß löst sich in schwarzen Wolken von den Wänden. Er dreht dich um, damit deine Schultern die andere Seite schrubben. Als du oben herauskommst, sind dein Gesicht und deine Rüstung schwarz, und du kannst die Augen nicht öffnen. Lugus atmet tief und ist glücklich. „Nächstes Jahr wieder“, sagt er und wirft dich in den Ascheeimer neben dem Kamin."
+        ]
+      },
+      "fr": {
+        "title": "Le hérisson de cheminée",
+        "reason": "Lugus vous a utilisée pour ramoner sa cheminée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière dans le Premier Monde. Vous avez quitté la galerie et atteint la grande salle du foyer, au cœur du Cosmos coruscant. Ici se tient Lugus, un fourneau vivant de fer et de feu qui chauffe tout le palais. Une haute cheminée monte de son dos jusqu'au toit. Elle n'a pas été nettoyée depuis cent ans. Si vous perdez, vous n'atteindrez jamais le maître du palais."
+        ],
+        "defeat": [
+          "Lugus ouvre sa porte de fer et souffle une vague de feu. Vous vous jetez derrière une table, et la table brûle. Des braises chaudes pleuvent sur vous. Son bras de fer balaie la salle et vous renverse. Vous ne pouvez plus vous relever.",
+          "Lugus tousse, et une fumée noire sort de chaque fente de son corps. « Ma cheminée est pleine de suie, dit-il. Je ne peux pas respirer. » Il vous regarde. Il vous soulève par les chevilles. Il grimpe sur son propre dos et vous tient au-dessus du haut de la cheminée, la tête en bas.",
+          "Lugus vous pousse dans la cheminée. Vous glissez dans le tube noir et étroit, et la suie tombe avec vous sur votre visage. Il vous remonte par les chevilles et vous renfonce. En haut, en bas, en haut, en bas. La suie se détache des murs en nuages noirs. Il vous retourne pour que vos épaules frottent l'autre côté. Quand vous ressortez en haut, votre visage et votre armure sont noirs, et vous ne pouvez pas ouvrir les yeux. Lugus respire profondément et il est content. « L'année prochaine encore », dit-il, et il vous laisse tomber dans le seau à cendres à côté du foyer."
+        ]
+      },
+      "zh": {
+        "title": "烟囱刷",
+        "reason": "卢格斯把你塞进满是烟灰的烟囱里，上上下下地捅来捅去",
+        "background": [
+          "你是在第一世界的光之战士。你从画廊里逃出来，来到宇宙宫中心的大壁炉厅。这里站着卢格斯，一座用铁和火做成的活火炉，整座宫殿都靠它取暖。它的背上竖着一根高高的烟囱，一直通到屋顶。这根烟囱已经一百年没有扫过了。你要是输了，就永远见不到宫殿的主人。"
+        ],
+        "defeat": [
+          "卢格斯打开铁门，喷出一股火浪。你扑到一张桌子后面，桌子烧了起来。滚烫的炭块落在你身上。它的铁胳膊横扫大厅，把你打倒了。你爬不起来。",
+          "卢格斯咳嗽起来，黑烟从它身上的每一条缝里冒出来。“我的烟囱里全是烟灰，”它说，“我喘不过气。”它看了看你，抓住你的脚踝把你拎起来。它爬上自己的背，把你头朝下举在烟囱口上方。",
+          "卢格斯把你塞进烟囱里。你顺着又窄又黑的管子滑下去，烟灰跟着你一起落在脸上。它抓着你的脚踝把你拉上来，又塞下去。上，下，上，下。烟灰一团团地从烟囱壁上掉下来。它把你转了个方向，让你的肩膀去蹭另一边。等你从顶上出来的时候，你的脸和铠甲全黑了，眼睛都睁不开。卢格斯深深吸了一口气，很高兴。“明年再来。”它说着，把你丢进了壁炉边的灰桶里。"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "battles": [
+      2147483669
+    ],
+    "note": "Halatali (Hard), final fight - Mumuepo the Beholden and Narasimha",
+    "text": {
+      "en": {
+        "background": [
+          "Halatali is open for business again. Two bosses and a good many scrubbed floors ago you were welcomed at the door as the liberator of the place, the one who cleared the beasts out after the Calamity. Now the Coliseum's backers have filled it with new ones, and paying spectators line the galleries to see whether the old name still holds up.",
+          "The last trial waits on the deepest floor. Mumuepo once wore a bishop's robes, until his order took them back. He did not lose his taste for an audience. Beside him, behind a gate that is already trembling, paces Narasimha, the beast he has brought along in place of a congregation. Win, and Halatali has its champion and its reputation. Lose, and it has something to laugh about."
+        ],
+        "defeat": [
+          "Mumuepo does not even lower his arms when you drop. He simply changes his tone, from curse to homily. “Brothers and sisters, behold what pride weighs.” He snaps his fingers, and Narasimha trots over to show the gallery exactly how much. The beast takes you up by the collar, the way a cat carries a kitten that has wandered off, and walks you once around the sand at an easy pace, heels dragging, head lolling, so that the cheap seats get their share.",
+          "Then comes the collection. The defrocked bishop has your helm turned upside down and sends it along the rows. “For the burial, friends, for the burial!” Coins rattle. Someone puts in a button. Narasimha sets you down before the pulpit and lies across your legs, and each time you slide out of place a paw draws you back, while Mumuepo works through a eulogy made up entirely of your mistakes. The crowd joins in on the refrain.",
+          "There is no burial. He pockets the gil, sells your boots to a gladiator from the second row, and leaves by the side gate with his beast behind him.",
+          "Arlh scrapes the word “liberator” off the board at the entrance himself. The backers have seen that the great name of the poster is worth one button and a handful of small change, and they take their money elsewhere. Within the month the training grounds are dark again, and the things in the cellars begin to breed."
+        ],
+        "title": "The Bishop's Collection Plate",
+        "reason": "Mumuepo preached over you, passed your helm around and kept the takings"
+      },
+      "ja": {
+        "background": [
+          "ハラタリ修練所が、ふたたび門を開いた。霊災のあと魔獣の巣と化したこの場所を掃討したあなたは、入口で「ハラタリの解放者」として迎えられた。ところが興行主たちは、空いた檻に新しい魔獣を詰め込み、金を払った見物客を桟敷に並べている。あの名がまだ本物かどうか、確かめようというわけだ。",
+          "最後の試練は最下層で待つ。廃司教ムムエポ。かつては司教の法衣をまとい、教団にそれを剥ぎ取られた男だが、聴衆を前にする癖だけは抜けなかったらしい。傍らの格子戸は、すでに内側から震えている。信徒の代わりに連れてきた獣、ナラシンハだ。勝てばハラタリは王者と評判を手に入れ、負ければ笑い話をひとつ手に入れる。"
+        ],
+        "defeat": [
+          "あなたが倒れても、ムムエポは掲げた腕を下ろさなかった。呪詛の口調を、そのまま説教の口調に切り替えただけだ。「兄弟姉妹よ、思い上がりの重さを見るがよい」。指が鳴ると、ナラシンハが進み出て、その重さを客席に量って見せた。迷子の子猫でも運ぶように襟首をくわえ、踵を砂に引きずらせ、首をぐらぐら揺らしながら、悠々と一周する。安い席にも、よく見えるように。",
+          "次は献金である。廃司教はあなたの兜を逆さにして、桟敷へ回させた。「弔いのためです、皆さま、弔いのためですぞ！」小銭が鳴り、誰かが釦をひとつ入れた。ナラシンハは説教壇の前にあなたを下ろして脚の上に寝そべり、体がずり落ちるたびに前足で引き戻す。ムムエポが読み上げる弔辞は、あなたのしくじりだけで出来ていた。繰り返しの文句になると、客席が声を揃えた。",
+          "弔いなど行われない。男は金を懐に入れ、二列目にいた剣闘士に靴を売りつけ、獣を連れて脇の門から出ていった。",
+          "入口の看板から「解放者」の文字を削り落としたのは、アール自身だった。看板の英雄の値打ちは、小銭ひと握りと釦ひとつ。そう見て取った出資者たちは、金を引き揚げていく。ひと月と経たずに修練所の灯は消え、地下ではまた、何かが仔を産みはじめた。"
+        ],
+        "title": "廃司教の献金皿",
+        "reason": "ムムエポの説教の種にされ、兜を献金皿に回されたうえ、弔いもなかった"
+      },
+      "de": {
+        "background": [
+          "Halatali hat wieder geöffnet. Am Eingang hat man dich als Befreier des Ortes begrüßt, denn du warst es, der nach der Katastrophe die Bestien hinausgeworfen hat. Nun haben die Geldgeber des Kolosseums die Käfige neu gefüllt, und auf den Rängen sitzt zahlendes Publikum, das sehen will, ob der alte Name noch etwas taugt.",
+          "Die letzte Prüfung wartet ganz unten. Mumuepo trug einst das Gewand eines Bischofs, bis sein Orden es zurückverlangte. Die Freude an einer Gemeinde ist ihm geblieben. Neben ihm bebt schon das Gitter, hinter dem Narasimha auf und ab läuft, die Bestie, die ihm die Gläubigen ersetzt. Gewinnst du, hat Halatali seinen Champion und seinen guten Ruf. Verlierst du, hat es etwas zu lachen."
+        ],
+        "defeat": [
+          "Mumuepo lässt nicht einmal die Arme sinken, als du fällst. Er wechselt nur den Ton, vom Fluch zur Predigt. „Brüder und Schwestern, seht, wie schwer der Hochmut wiegt!“ Er schnippt mit den Fingern, und Narasimha trottet herbei, um es dem Publikum vorzuführen. Wie eine Katze ihr verirrtes Junges packt er dich am Kragen und trägt dich in aller Ruhe einmal um den Sand, die Fersen schleifend, den Kopf baumelnd, damit auch die billigen Plätze etwas davon haben.",
+          "Dann folgt die Kollekte. Der abgesetzte Bischof lässt deinen Helm umdrehen und durch die Reihen gehen. „Für das Begräbnis, Freunde, für das Begräbnis!“ Münzen klimpern. Jemand wirft einen Knopf hinein. Narasimha legt dich vor der Kanzel ab und streckt sich über deine Beine, und jedes Mal, wenn du verrutschst, zieht dich eine Pranke wieder zurecht. Mumuepos Grabrede besteht allein aus deinen Fehlern. Beim Kehrreim spricht die ganze Tribüne mit.",
+          "Ein Begräbnis gibt es nicht. Er steckt die Gil ein, verkauft deine Stiefel an einen Gladiator aus der zweiten Reihe und verschwindet mit seiner Bestie durch das Seitentor.",
+          "Das Wort „Befreiung“ kratzt Arlh eigenhändig von der Tafel am Eingang. Die Geldgeber haben gesehen, dass der große Name auf dem Plakat eine Handvoll Kleingeld und einen Knopf wert ist, und tragen ihr Geld woandershin. Keinen Monat später ist es in Halatali wieder dunkel, und in den Kellern wirft etwas Junge."
+        ],
+        "title": "Kollekte für einen Verlierer",
+        "reason": "Mumuepo predigte über dir, ließ deinen Helm herumgehen und behielt alles"
+      },
+      "fr": {
+        "background": [
+          "Halatali a rouvert ses portes. On vous y a fait fête dès l'entrée : c'est à vous que l'on doit d'avoir chassé les bêtes qui l'infestaient depuis le Fléau. Seulement, les bailleurs de fonds du Colisée en ont fait venir d'autres, et un public payant se presse aux balcons pour vérifier si le nom d'autrefois vaut encore quelque chose.",
+          "La dernière épreuve attend tout en bas. Mumuepo portait jadis l'habit d'évêque, jusqu'au jour où son ordre le lui a repris. Le goût de l'auditoire, lui, est resté. À ses côtés, derrière une grille qui tremble déjà, tourne Narasimha, la bête qui lui tient lieu de fidèles. Gagnez, et Halatali aura son champion et sa réputation. Perdez, et on aura de quoi rire."
+        ],
+        "defeat": [
+          "Mumuepo ne baisse même pas les bras quand vous tombez. Il change simplement de ton et passe de la malédiction au sermon. « Mes frères, mes sœurs, voyez donc ce que pèse l'orgueil ! » Il claque des doigts, et Narasimha vient en faire la démonstration. La bête vous prend par le col comme une chatte ramène un petit égaré et fait tranquillement le tour de la piste, vos talons dans le sable, votre tête ballante, afin que les places bon marché en profitent aussi.",
+          "Puis vient la quête. Le prêtre déchu fait retourner votre casque et l'envoie de rang en rang. « Pour l'enterrement, mes amis, pour l'enterrement ! » Les pièces tintent. Quelqu'un y glisse un bouton. Narasimha vous dépose devant la chaire et se couche en travers de vos jambes ; chaque fois que vous glissez, une patte vous remet en place. L'éloge funèbre de Mumuepo ne contient que vos erreurs, et la salle reprend le refrain en chœur.",
+          "D'enterrement, il n'y en a pas. Il empoche les gils, vend vos bottes à un gladiateur du deuxième rang et s'en va par la porte latérale, sa bête sur les talons.",
+          "C'est Arlh lui-même qui gratte votre nom sur le tableau de l'entrée. Les bailleurs de fonds ont vu que la gloire de l'affiche valait un bouton et une poignée de menue monnaie ; ils placent leur argent ailleurs. Avant la fin du mois, Halatali est de nouveau plongée dans le noir, et dans les caves, quelque chose met bas."
+        ],
+        "title": "La quête de Mumuepo",
+        "reason": "Un prêche sur votre dos, votre casque pour la quête, et pas d'enterrement"
+      },
+      "zh": {
+        "background": [
+          "日影地修炼所重新开张了。当年灵灾过后，是你把盘踞此地的魔兽清扫一空，所以一进门，人家就喊你“日影地的解放者”。可斗技场的金主们转头又往笼子里塞满了新的魔兽，看台上坐着买了票的观众，都想瞧瞧这块老招牌还灵不灵。",
+          "最后一关在最底层。退位主教穆穆埃珀，从前披过主教的法衣，后来被教团收了回去，唯独对着一大群人讲话的瘾没有戒掉。他身旁的铁栅已经在抖了，栅后来回踱步的，是他带来顶替信众的野兽那罗希摩。你赢了，修炼所便有了冠军和名声；你输了，它便有了一桩笑料。"
+        ],
+        "defeat": [
+          "你倒下时，穆穆埃珀举着的双臂都没放下，只是换了副腔调，从念咒变成了布道。“兄弟姐妹们，来看看骄傲有多重！”他打了个响指，那罗希摩便踱过来，替观众称了称这分量。它像母猫叼回走丢的小猫那样叼住你的后领，不紧不慢地绕场一圈，你的脚跟拖在沙里，脑袋一晃一晃，好让便宜座位上的人也看得清楚。",
+          "接着是募捐。退位主教叫人把你的头盔翻过来，顺着座位一排排传过去。“为了下葬，朋友们，为了下葬！”铜钱叮当作响，还有人丢进去一颗纽扣。那罗希摩把你搁在讲坛前，横躺在你腿上，你一往下滑，它就伸爪子把你扒拉回原位。穆穆埃珀的悼词从头到尾只讲你的失误，念到重复的那一句，全场都跟着一起喊。",
+          "葬礼当然是没有的。他把钱揣进怀里，把你的靴子卖给了第二排的一名剑斗士，领着野兽从侧门扬长而去。",
+          "入口招牌上的“解放者”三个字，是阿尔亲手刮掉的。金主们算是看明白了，海报上那个响当当的名字，只值一把零钱加一颗纽扣，于是纷纷撤了资。不到一个月，修炼所又黑了灯。地底下，有什么东西开始下崽了。"
+        ],
+        "title": "退位主教的募捐盘",
+        "reason": "穆穆埃珀拿你布道，用你的头盔募捐，钱全进了他的口袋"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549205
+    ],
+    "note": "Halatali (Hard), first boss - Pyracmon, a one-eyed giant with a club",
+    "text": {
+      "en": {
+        "background": [
+          "Arlh did promise it would be no lap of luxury. The drudges are still mopping, the mammets at the entrance still leak oil, and over the first great hall hangs a smell no amount of lye has managed to shift. The trainees have been let off their drills to line the wall and watch. Most of them were brought up on the story of how you emptied Halatali single-handed, give or take a few comrades.",
+          "Pyracmon fills the far end of the hall. He has one eye, a club the length of a wagon shaft, and a keeper who feeds him through a hatch and has never once gone inside. The Coliseum means to begin its new season with him. He is only the first of three trials, the one the bookmakers did not bother to quote odds on."
+        ],
+        "defeat": [
+          "There is nothing clever about it. The club comes round low, like a farmhand's broom, and you leave the floor. You hit the east wall at about the height of the second torch and come back. Pyracmon blinks his one eye. He had not expected you to come back. A slow, terrible joy spreads over that enormous face, and he plants his feet and takes a proper swing.",
+          "He keeps it up for most of a bell. Off the wall, off the pillar, off the wall. He learns that you fly farther when he catches you around the belt, and that you skid on the wet patch the drudges left. The trainees, who came to study your footwork, begin to call out the count, first in horror, then in chorus. At thirty-one you stick in the portcullis, and he shakes the bars like a child whose ball has gone over the fence.",
+          "In the end the keeper fishes you out with a boathook and tells the drudges to wipe the wall. They lay you on the bench beside the mop buckets. Your weapon goes to the youngest trainee, who needs something to practice with and is warned not to copy the previous owner's stance.",
+          "By evening there is a chalk line on the bricks, with your name and the number beside it, and boys from the Coliseum bet a gil a head on who will be hit higher. The Brass Blades decline to go in after the giant. Halatali's grand reopening is called off before its second trial, on account of the first."
+        ],
+        "title": "Thirty-One Off the Wall",
+        "reason": "Pyracmon batted you around the hall while the trainees kept count"
+      },
+      "ja": {
+        "background": [
+          "贅沢は言うなよ、とアールは確かに言った。下働きはまだ床を拭いており、入口の人形は油を漏らし、最初の大広間には、灰汁でいくら擦っても落ちない臭いが漂っている。今日ばかりは稽古を免じられた訓練生たちが、壁際にずらりと並んだ。あなたがこのハラタリを空にした武勇伝を、子守唄のように聞かされてきた連中だ。",
+          "広間の奥を塞いでいるのがピュラクモンである。目はひとつ、手には荷車の轅ほどもある棍棒。世話係は小窓から餌を放り込むだけで、一度も中へ入ったことがない。闘技場の新しい季節は、この巨人で幕を開ける。三つの試練の、まだひとつ目。賭け屋が賭け率をつけるのも面倒がった相手だった。"
+        ],
+        "defeat": [
+          "技も何もない。棍棒が箒のように低く払われ、あなたの足が床を離れた。東の壁の、二番目の松明あたりにぶつかって、跳ね返る。ピュラクモンは、ひとつきりの目をしばたたいた。戻ってくるとは思わなかったのだ。巨大な顔に、ゆっくりと、恐ろしい喜びが広がっていく。巨人は足を踏ん張り、今度は本気で振りかぶった。",
+          "それから小一時間、壁、柱、壁。帯のあたりを捉えると遠くへ飛ぶこと、下働きが拭き残した水たまりではよく滑ることを、巨人は覚えていった。足さばきを学びに来た訓練生たちは数を数えはじめる。初めは青ざめて、しまいには声を揃えて。三十一で、あなたは落とし格子に挟まった。巨人は塀の向こうに鞠を落とした子供のように、格子を揺さぶって鳴いた。",
+          "結局、世話係が鉤竿であなたを引っかけ出し、下働きに壁を拭けと言いつけた。体は雑巾桶と並べて長椅子に置かれる。武器はいちばん年下の訓練生に渡された。稽古道具が要るのだという。前の持ち主の構えだけは真似るな、と念を押されて。",
+          "夕方には煉瓦に白墨の線が引かれ、あなたの名と数字が書き添えられていた。闘技場の若い者が、次は誰がもっと高く当たるか、一ギルずつ賭けている。銅刃団は巨人の始末を断った。ハラタリの再開興行は、二つ目の試練を待たずに取りやめとなった。ひとつ目のせいで。"
+        ],
+        "title": "壁打ち三十一回",
+        "reason": "巨人の棍棒で壁へ打ち返され続け、訓練生たちに回数を数えられた"
+      },
+      "de": {
+        "background": [
+          "Luxus hat dir Arlh wahrlich nicht versprochen. Die Knechte wischen noch, aus den Mammets am Eingang tropft Öl, und über der ersten großen Halle liegt ein Geruch, gegen den keine Lauge hilft. Heute fallen die Übungen aus, damit die Rekruten an der Wand stehen und zusehen können. Die meisten sind mit der Geschichte aufgewachsen, wie du Halatali leergeräumt hast.",
+          "Am anderen Ende der Halle steht Pyracmon und füllt sie aus. Er hat ein einziges Auge, eine Keule so lang wie eine Wagendeichsel und einen Wärter, der ihn durch eine Luke füttert und noch nie hineingegangen ist. Mit ihm will das Kolosseum die neue Saison eröffnen. Er ist nur die erste von drei Prüfungen, und die Buchmacher fanden ihn nicht einmal eine Quote wert."
+        ],
+        "defeat": [
+          "Kunst ist keine dabei. Die Keule fegt tief heran wie der Besen eines Stallburschen, und du verlierst den Boden unter den Füßen. Auf Höhe der zweiten Fackel triffst du die Ostwand und kommst zurück. Pyracmon blinzelt mit seinem einen Auge. Damit hatte er nicht gerechnet. Über das riesige Gesicht breitet sich langsam eine furchtbare Freude aus, und er stellt sich breitbeinig hin und holt richtig aus.",
+          "So geht das fast eine Glocke lang. Wand, Säule, Wand. Er lernt, dass du weiter fliegst, wenn er dich in Gürtelhöhe erwischt, und dass du auf der nassen Stelle, die die Knechte hinterlassen haben, schön schlitterst. Die Rekruten, die deine Beinarbeit studieren wollten, fangen an zu zählen, erst entsetzt, dann im Chor. Bei einunddreißig bleibst du im Fallgitter stecken, und er rüttelt an den Stäben wie ein Kind, dessen Ball über den Zaun geflogen ist.",
+          "Am Ende angelt dich der Wärter mit einem Bootshaken heraus und lässt die Wand abwischen. Man legt dich auf die Bank neben die Putzeimer. Deine Waffe bekommt der jüngste Rekrut, der etwas zum Üben braucht, mit der Ermahnung, sich bloß nichts von der Haltung abzuschauen, die vorher dazugehörte.",
+          "Abends ist ein Kreidestrich auf den Ziegeln, daneben dein Name und die Zahl, und die Burschen aus dem Kolosseum setzen je einen Gil darauf, wen es höher trifft. Die Messingklingen weigern sich, zu dem Riesen hineinzugehen. Halatalis große Wiedereröffnung wird noch vor der zweiten Prüfung abgesagt, wegen der ersten."
+        ],
+        "title": "Einunddreißig an die Wand",
+        "reason": "Pyracmon drosch dich durch die Halle, und die Rekruten zählten mit"
+      },
+      "fr": {
+        "background": [
+          "Arlh n'avait pas promis le grand luxe. Les hommes de peine passent encore la serpillière, les automates de l'entrée perdent leur huile, et il règne dans la première grande salle une odeur dont aucune lessive n'est venue à bout. On a dispensé les recrues d'exercice pour qu'elles s'alignent le long du mur et regardent. La plupart ont grandi avec le récit du jour où vous avez vidé Halatali de ses monstres.",
+          "Pyracmon occupe tout le fond de la salle. Il a un œil unique, une massue longue comme un timon de chariot et un gardien qui le nourrit par une trappe sans être jamais entré. Le Colisée compte ouvrir la saison avec lui. Ce n'est que la première épreuve sur trois, celle pour laquelle les preneurs de paris n'ont pas daigné fixer de cote."
+        ],
+        "defeat": [
+          "Cela n'a rien de savant. La massue arrive au ras du sol, comme un balai de ferme, et vos pieds quittent la terre. Vous heurtez le mur est à hauteur de la deuxième torche, et vous revenez. Pyracmon cligne de son œil unique. Il ne s'attendait pas à vous voir revenir. Une joie lente et terrible gagne cette face énorme ; il se campe sur ses jambes et, cette fois, prend son élan.",
+          "Le jeu dure presque une heure. Le mur, le pilier, le mur. Il découvre que vous volez plus loin quand il vous prend à la ceinture et que vous glissez fort bien sur la flaque laissée par les hommes de peine. Les recrues, venues étudier votre jeu de jambes, se mettent à compter, avec horreur d'abord, puis en chœur. À trente et un, vous vous prenez dans la herse, et il en secoue les barreaux comme un enfant dont la balle est passée chez le voisin.",
+          "Le gardien finit par vous repêcher à la gaffe et ordonne qu'on essuie le mur. On vous couche sur le banc, à côté des seaux. Votre arme va à la plus jeune des recrues, qui n'en avait pas pour s'exercer, avec la consigne de ne surtout pas imiter la garde d'avant.",
+          "Le soir, un trait de craie barre les briques, avec votre nom et le chiffre, et les gars du Colisée misent un gil par tête sur celui qui tapera plus haut. Les lames de cuivre refusent d'aller chercher le géant. La grande réouverture d'Halatali est annulée avant la deuxième épreuve, pour cause de première."
+        ],
+        "title": "Trente et un rebonds",
+        "reason": "Pyracmon a joué à la balle avec vous, et les recrues comptaient les coups"
+      },
+      "zh": {
+        "background": [
+          "阿尔有言在先，这儿可不是享福的地方。杂役还在拖地，入口的魔偶还在漏油，第一间大厅里弥漫着一股用多少碱水都刷不掉的味道。今天训练生们不用操练，全都靠墙站成一排来观战。他们大多是听着你如何扫平修炼所的故事长大的。",
+          "大厅的另一头，被皮拉刻蒙一个人占满了。他只有一只眼，手里的棍棒有车辕那么长。饲养员只敢从小窗往里丢吃的，一次也没进去过。斗技场打算用他来给新一季开场。他不过是三道试炼中的第一道，连庄家都懒得给他开赔率。"
+        ],
+        "defeat": [
+          "说不上有什么招式。棍棒贴着地面横扫过来，跟长工扫院子没两样，你双脚便离了地，在东墙第二支火把的高度撞了个正着，又弹了回来。皮拉刻蒙眨了眨那只独眼。他没料到你还会回来。一种迟钝而可怕的喜悦，慢慢漫过那张巨大的脸。他站稳脚跟，这回认认真真地抡了起来。",
+          "他玩了将近一个钟头。墙，柱子，墙。他发现打在腰带那儿你飞得更远，发现杂役没拖干的那块地上你滑得特别顺溜。训练生们本是来学你的步法的，这会儿却数起数来，起初声音发颤，后来整整齐齐。数到三十一，你卡在了铁闸门里，他便像个把皮球踢过墙头的孩子，抓着栅栏晃个没完。",
+          "最后是饲养员拿钩竿把你捞了出来，又吩咐杂役去擦墙。你被放在长凳上，旁边是拖把桶。你的武器给了年纪最小的训练生，他正缺一件练手的家伙。人家特意叮嘱他：原主人那副架势，可千万别学。",
+          "到了傍晚，砖墙上多了一道粉笔线，旁边写着你的名字和那个数字。斗技场的小伙子们一人押一枚金币，赌下一个谁撞得更高。铜刃团不肯进去收拾那个巨人。修炼所的开业大典，还没轮到第二道试炼就取消了，原因是第一道。"
+        ],
+        "title": "撞墙三十一回",
+        "reason": "被独眼巨人当球往墙上打，训练生们在一旁齐声报数"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614741
+    ],
+    "note": "Halatali (Hard), second boss - the catoblepas",
+    "text": {
+      "en": {
+        "background": [
+          "Beyond the cages the passage widens into a pit with a viewing rail. The one-eyed giant is behind you, and the crowd has followed along the gallery with its wine and its cushions, because this is the number everyone paid for.",
+          "A catoblepas is not quick, and it does not need to be. Its head is so heavy that it hangs to the ground, and it lifts it seldom, and whoever meets its eye finds that arms and legs have stopped taking orders. Halatali bought this one to teach young gladiators to keep their eyes down. So far it has taught them to keep away. The keepers have agreed on a signal with you: raise a hand and they will drag you out. It has occurred to nobody, until now, that a hand might be the thing you can no longer raise."
+        ],
+        "defeat": [
+          "You look up once. Once is enough. The eye under that matted brow is yellow and sleepy and not at all angry, and behind it every muscle you own goes quietly deaf. You topple over as stiff as a plank, weapon still in hand, and lie there with a perfect view of the rail. You see the keepers waiting for the signal. You hear one of them say that it seems to be going well.",
+          "The beast shuffles closer, breathing like a bog. It noses you over, tastes a strap, spits it out. Then it finds what you are good for. That head has been too heavy for that neck since the day it was born, and here, at last, is something of the right height. It lowers its chin onto your back with a groan of pure relief, and it goes to sleep.",
+          "Nobody dares wake it. The spectators hang over the rail through the afternoon, and when they tire of pointing they begin to aim: nutshells, orange peel, a cushion. The house puts up a sign and charges two gil extra. At feeding time the hay is tipped over the two of you without distinction. Now and then the beast shifts, sighs, and dribbles down your collar.",
+          "It is three days before it moves off to drink. By then your kit has been claimed by the kitchen for unpaid lodging. The story comes to Ul'dah ahead of you, and the Coliseum strikes the bout from its posters, for who would pay to see a champion lose to a nap? The pupils who might have learned to face that eye are sent home. When the pit wall gives way in the winter, nobody in Halatali knows how to."
+        ],
+        "title": "A Chin Rest in the Pit",
+        "reason": "One look froze you stiff; the catoblepas slept on you for three days"
+      },
+      "ja": {
+        "background": [
+          "檻の並ぶ通路を抜けると、手すりつきの見物席に囲まれた窪地に出る。ひとつ目の巨人は片づけた。客たちは葡萄酒と座布団を抱えたまま、桟敷を伝ってついてくる。みな、この演目に金を払ったのだから。",
+          "カトブレパスは素早くない。その必要がないのだ。頭が重すぎて常に地を向いており、めったに持ち上げない。だが、その目と目が合った者は、手も足も言うことを聞かなくなる。若い剣闘士に「視線を上げるな」と教えるために買われた獣だが、今のところ、近づくなという教訓しか残していない。世話係とは合図を決めてある。手を挙げれば、引きずり出してやる、と。その手こそが挙がらなくなるかもしれない。そのことに、まだ誰も気づいていなかった。"
+        ],
+        "defeat": [
+          "一度だけ、目を上げた。一度で足りた。もつれた毛の下の目は黄色く、眠たげで、怒りなど欠片もない。その奥を覗いた途端、体じゅうの筋肉が静かに耳を塞いだ。武器を握ったまま板のように倒れ、見上げた先は手すりである。合図を待つ世話係たちがよく見えた。「なかなか順調じゃないか」と言う声も、よく聞こえた。",
+          "獣は沼のような息を吐きながら寄ってきた。鼻先で転がし、革帯を味見して、吐き出す。それから、あなたの使い道に気がついた。生まれた日からずっと、その首には重すぎた頭。それを載せるのにちょうどいい高さのものが、ようやく見つかったのだ。背中に顎を下ろし、心底ほっとしたような唸りを漏らして、獣は眠り込んだ。",
+          "起こす勇気のある者はいない。客は午後いっぱい手すりに鈴なりになり、指さすのに飽きると、今度は狙いをつけはじめた。木の実の殻、蜜柑の皮、座布団。修練所は立て札を出して二ギルの割増を取る。餌の時間には、獣とあなたの区別なく干し草が降ってきた。時おり獣は寝返りを打ち、ため息をつき、襟元によだれを垂らした。",
+          "水を飲みに腰を上げたのは、三日後のことだ。装備はその間に、宿代だといって厨房が持っていった。話はあなたより先にウルダハへ着き、闘技場は演目を看板から下ろした。昼寝に負ける王者を、誰が金を出して見るというのか。あの目との戦い方を学ぶはずだった訓練生たちは家に帰された。冬、窪地の壁が崩れたとき、ハラタリには、それを知る者がひとりもいなかった。"
+        ],
+        "title": "カトブレパスの顎枕",
+        "reason": "ひと睨みで固まったところを顎置きにされ、三日間そのまま眠られた"
+      },
+      "de": {
+        "background": [
+          "Hinter den Käfigen weitet sich der Gang zu einer Grube mit Geländer. Der einäugige Riese liegt hinter dir, und das Publikum ist samt Wein und Sitzkissen über die Galerie mitgezogen, denn für diese Nummer haben alle bezahlt.",
+          "Ein Catblepus ist nicht schnell, und er muss es nicht sein. Sein Kopf ist so schwer, dass er am Boden hängt. Er hebt ihn selten, doch wer seinem Blick begegnet, dem gehorchen Arme und Beine nicht mehr. Halatali hat ihn gekauft, damit junge Gladiatoren lernen, die Augen gesenkt zu halten. Gelernt haben sie bisher nur, fernzubleiben. Mit den Wärtern hast du ein Zeichen vereinbart: Hand hoch, und sie ziehen dich heraus. Dass ausgerechnet die Hand nicht mehr hochkommen könnte, daran hat noch niemand gedacht."
+        ],
+        "defeat": [
+          "Einmal blickst du auf. Einmal genügt. Das Auge unter der verfilzten Stirn ist gelb und schläfrig und überhaupt nicht böse, und jeder Muskel, den du hast, stellt sich still und leise taub. Steif wie ein Brett kippst du um, die Waffe noch in der Hand, mit bester Sicht auf das Geländer. Du siehst die Wärter auf das Zeichen warten. Du hörst, wie einer sagt, das laufe doch ganz ordentlich.",
+          "Das Tier schlurft heran, sein Atem riecht nach Sumpf. Es stupst dich herum, kostet einen Riemen, spuckt ihn aus. Dann begreift es, wozu du taugst. Seit seiner Geburt ist dieser Kopf zu schwer für diesen Hals, und hier liegt endlich etwas in der richtigen Höhe. Mit einem Schnaufer reiner Erleichterung legt es dir das Kinn auf den Rücken und schläft ein.",
+          "Niemand wagt es zu wecken. Den ganzen Nachmittag hängen die Leute über dem Geländer, und als ihnen das Zeigen langweilig wird, fangen sie an zu zielen: Nussschalen, Orangenschalen, ein Kissen. Das Haus stellt ein Schild auf und nimmt zwei Gil Zuschlag. Zur Fütterung kippt man das Heu über euch beide, ohne einen Unterschied zu machen. Ab und zu rückt das Tier sich zurecht, seufzt und sabbert dir in den Kragen.",
+          "Erst nach drei Tagen steht es auf, um zu saufen. Deine Ausrüstung hat da längst die Küche einbehalten, für die Unterkunft. Die Geschichte ist vor dir in Ul'dah, und das Kolosseum streicht die Nummer vom Plakat, denn wer zahlt schon für einen Champion, der gegen ein Nickerchen verliert? Die Schüler, die gelernt hätten, diesem Auge standzuhalten, werden heimgeschickt. Als im Winter die Grubenwand einstürzt, kann es in Halatali keiner."
+        ],
+        "title": "Kinnstütze in der Grube",
+        "reason": "Ein Blick, und du warst starr; drei Tage schlief der Catblepus auf dir"
+      },
+      "fr": {
+        "background": [
+          "Passé les cages, le couloir débouche sur une fosse entourée d'une balustrade. Le géant borgne est derrière vous, et le public a suivi par la galerie avec son vin et ses coussins, car c'est ce numéro-là que tout le monde a payé.",
+          "Un catoblépas n'est pas rapide et n'a pas besoin de l'être. Sa tête est si lourde qu'elle pend jusqu'à terre. Il la lève rarement, mais quiconque croise son regard sent ses bras et ses jambes cesser d'obéir. Halatali l'a acheté pour apprendre aux jeunes gladiateurs à garder les yeux baissés ; ils n'ont appris jusqu'ici qu'à garder leurs distances. Vous avez convenu d'un signal avec les gardiens : une main levée, et ils vous sortent de là. Que cette main puisse justement ne plus se lever, personne n'y a encore songé."
+        ],
+        "defeat": [
+          "Vous levez les yeux une fois. Une fois suffit. L'œil, sous cette toison emmêlée, est jaune, somnolent, sans la moindre colère, et tous vos muscles deviennent sourds sans faire d'histoires. Vous basculez, raide comme une planche, l'arme encore en main, avec une vue imprenable sur la balustrade. Vous voyez les gardiens guetter le signal. Vous en entendez un dire que cela se passe plutôt bien.",
+          "La bête s'approche en traînant les pieds, avec une haleine de marécage. Elle vous retourne du museau, goûte une sangle, la recrache. Puis elle comprend à quoi vous pouvez servir. Depuis sa naissance, cette tête est trop lourde pour ce cou, et voilà enfin quelque chose à la bonne hauteur. Avec un grognement de pur soulagement, elle pose le menton sur votre dos et s'endort.",
+          "Personne n'ose la réveiller. L'après-midi durant, les spectateurs se penchent à la balustrade, et quand ils sont las de montrer du doigt, ils visent : coquilles de noix, pelures d'orange, un coussin. La maison installe un écriteau et prend deux gils de supplément. À l'heure du repas, on déverse le foin sur vous deux sans faire la différence. De temps à autre, la bête se cale mieux, soupire et bave dans votre col.",
+          "Il faut trois jours pour qu'elle aille boire. Entre-temps, la cuisine a gardé votre équipement pour payer le gîte. L'histoire arrive à Ul'dah avant vous, et le Colisée retire le numéro de l'affiche : qui paierait pour voir un champion perdre contre une sieste ? Les élèves qui auraient appris à affronter cet œil sont renvoyés chez eux. Quand le mur de la fosse cède, l'hiver venu, plus personne à Halatali ne sait comment faire."
+        ],
+        "title": "L'oreiller du catoblépas",
+        "reason": "Un regard vous a figé, et la bête a dormi trois jours le menton sur vous"
+      },
+      "zh": {
+        "background": [
+          "穿过兽笼间的通道，眼前是一个围着栏杆的深坑。独眼巨人已经解决了，观众们端着酒、夹着坐垫，沿着看台一路跟了过来，因为大家掏钱就是为了看这一场。",
+          "卡托布莱帕斯动作不快，也用不着快。它的头太沉，总是垂在地上，难得抬一次；可谁要是跟它对上了眼，手脚便不再听使唤。修炼所买下它，是想教年轻的剑斗士学会垂下视线，结果到现在，他们只学会了绕道走。你和饲养员约好了暗号：一举手，他们就把你拖出来。至于举不起来的恰恰可能就是那只手，眼下还没有人想到。"
+        ],
+        "defeat": [
+          "你只抬了一次眼。一次就够了。乱毛底下的那只眼睛黄澄澄、懒洋洋的，半点怒气也没有，而你浑身的肌肉就这样悄悄地聋了。你像块木板似的直挺挺倒下去，武器还攥在手里，正好仰面对着栏杆。你看得见饲养员们在等暗号，也听得见其中一个说：“我看打得挺顺利嘛。”",
+          "那野兽拖着步子凑过来，呼出一股沼泽味。它用鼻子把你拱翻，尝了尝皮带，又吐掉。随后，它发现了你的用处。从生下来那天起，这颗头对这根脖子来说就太重了，如今总算有了个高矮正合适的东西。它把下巴往你背上一搁，舒坦地哼了一声，睡着了。",
+          "谁也不敢叫醒它。整个下午，观众都趴在栏杆上，指指点点腻了，便开始瞄准：坚果壳、橘子皮、一只坐垫。修炼所竖起牌子，每人加收两金币。喂食的时候，干草兜头倒下来，也不分哪个是它、哪个是你。它偶尔挪一挪身子，叹口气，把口水淌进你的领子里。",
+          "三天后，它才起身去喝水。这期间，厨房已经把你的装备扣下抵了住宿费。消息比你先到乌尔达哈，斗技场把这一场从海报上撤了下来，谁肯花钱看一个输给午觉的冠军？本该学会对付那只眼睛的学徒们，都被打发回了家。等到冬天坑壁塌掉的那一日，整个修炼所里，没有一个人会。"
+        ],
+        "title": "卡托布莱帕斯的下巴垫",
+        "reason": "对上一眼便全身僵直，被它垫着下巴睡了整整三天"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483668
+    ],
+    "note": "Brayflox's Longstop (Hard), final fight - gobmachine G-VI",
+    "text": {
+      "en": {
+        "background": [
+          "It is all about cheese. Brayflox, your old friend from the hunt for Titan, says she freed a recipe from the Illuminati so that every goblin might enjoy it. The Illuminati, goblin scholars who prefer their secrets kept, say she stole it. Both are probably right. Wheiskaet asked you to stand by her, so you are standing by her.",
+          "Their commander is beaten and their armored vanguard is scrap, but the scholars have saved the biggest argument for last. It comes clanking up to the innermost camp on iron treads, taller than the tents, with bombs stacked in its belly and a crew that cackles down every pipe. Gobmachine G-VI. Behind you are Brayflox, her flock, and a crock of cheese that a whole brotherhood is prepared to kill for."
+        ],
+        "defeat": [
+          "Nobody can hear the crew over the engine, so they let the bombs do the talking. They roll out by the dozen, round and cheerful and hissing, until there is not a clean yalm of ground left to stand on. You come down in the middle of the last volley, smoking slightly, and the hatch pops open. “Pshhh! Uplander makes goodly boomboom!” They reverse, in order to look at you. Then they drive forward again, because reversing was fun.",
+          "The gobmachine slips on the wet bank by the stream. The driver climbs down, kicks a tread, scratches his mask, and has an idea. They wedge you under it, back upward, a fine firm plank, and the G-VI climbs out over you with a roar while the whole crew applauds its own cleverness. At the next muddy patch they remember you and come back for you. They paint a number on your shoulder plate, so that no one will mistake you for firewood.",
+          "Brayflox watches from a wicker cage on the rear deck. “Uplander friend makes... good bridge,” she says in a small voice, and nobody laughs at that except the scholars.",
+          "The recipe goes back into an Illuminati vault with seven locks, and the Longstop's kettles go with it. The road through the camp stays shut to anyone without a blue glove. Wheiskaet, captain of the guard in Costa del Sol, receives a parcel with your belt in it, stamped with tread marks, and a thankful note from the workshop recommending you for soft terrain."
+        ],
+        "title": "For Use on Soft Terrain",
+        "reason": "The goblins wedged you under their tank's treads and drove on to victory"
+      },
+      "ja": {
+        "background": [
+          "事の起こりはチーズである。タイタン討伐の折に力を貸してくれた旧友ブレイフロクスは、すべてのゴブリンが味わえるよう、青の手から秘伝の製法を「解放した」のだと言う。秘密は秘密のままにしておきたい学者集団、青の手のほうは、盗まれたのだと言う。おそらく両方とも正しい。それでもヴェイスケートに頼まれた以上、あなたは友の側に立つ。",
+          "指揮官は倒した。装甲兵器も鉄屑にした。だが学者たちは、いちばん大きな反論を最後まで取っておいたらしい。天幕より高い鉄の塊が、履帯を鳴らして野営地の奥へ乗り込んでくる。腹には爆弾、管という管からは乗員の高笑い。VI号ゴブリタンクだ。あなたの後ろには、ブレイフロクスとその仲間たち、そして秘密結社がひとつ、殺してでも取り返すと決めたチーズの壺がある。"
+        ],
+        "defeat": [
+          "機関の音がうるさくて、乗員の口上は聞こえない。代わりに爆弾がものを言った。丸くて陽気な奴らが、しゅうしゅう鳴きながら何十と転がり出て、まともに立てる地面がなくなる。最後の斉射の真ん中に、薄く煙を上げてあなたが落ちてくると、天蓋がぱかりと開いた。「プシュー！　うえのヤツ、いい音でドカーンしたゴブ！」よく見ようと後退し、それから、後退が楽しかったので、また前進した。",
+          "ところが小川のほとりで、自慢のタンクは泥に滑った。降りてきた運転手は履帯を蹴り、覆面の上から頭を掻き、名案を思いつく。背中を上にして、履帯の下へ押し込まれたのはあなただった。ちょうどいい硬さの板である。VI号は唸りを上げてその上を乗り越え、乗員は自分たちの賢さに拍手を送った。次のぬかるみで思い出し、わざわざ取りに戻ってくる。薪と間違えないよう、肩当てには番号まで書いてくれた。",
+          "後ろの荷台では、枝編みの檻からブレイフロクスが見ていた。「トモダチ……いい橋、なったゴブ……」。消え入りそうなその声に、笑ったのは学者たちだけだった。",
+          "製法は七つの錠のかかる青の手の金庫へ戻り、野営地の鍋も一緒に運ばれていった。この道は、青い手袋をはめた者しか通れない。コスタ・デル・ソルの警備を預かるヴェイスケートのもとには、後日、小包が届いた。履帯の跡がついたあなたの帯と、工房からの礼状。軟弱な地盤での使用をお勧めします、とあった。"
+        ],
+        "title": "ぬかるみ専用",
+        "reason": "ゴブリンの戦車の下に滑り止めとして敷かれ、番号まで振られた"
+      },
+      "de": {
+        "background": [
+          "Es geht um Käse. Deine alte Freundin Brüllvolx, die dir einst im Kampf gegen Titan geholfen hat, sagt, sie habe der Indigohand ein Rezept entrissen, damit jeder Goblin etwas davon hat. Die Indigohand, ein Bund gelehrter Goblins, die ihre Geheimnisse gern geheim halten, sagt, sie habe es gestohlen. Vermutlich stimmt beides. Wheiskaet hat dich gebeten, ihr beizustehen, also stehst du ihr bei.",
+          "Der Kommandant ist geschlagen, der gepanzerte Gobbrecher ist Schrott, doch das stärkste Argument haben sich die Gelehrten für den Schluss aufgehoben. Höher als die Zelte rasselt es auf Eisenketten bis ins innerste Lager, den Bauch voller Bomben, und aus allen Rohren kichert die Besatzung. Gobmaschine VI. Hinter dir stehen Brüllvolx, ihre Leute und ein Topf Käse, für den eine ganze Bruderschaft zu töten bereit ist."
+        ],
+        "defeat": [
+          "Vor lauter Motorenlärm versteht man die Besatzung nicht, also reden die Bomben. Zu Dutzenden kullern sie heraus, rund, vergnügt und zischend, bis kein sauberer Fleck mehr übrig ist. Du landest leicht qualmend mitten in der letzten Salve, und die Luke springt auf. „Pschhh! Oberling macht feinen Bummbumm!“ Sie setzen zurück, um dich besser zu sehen. Dann fahren sie wieder vor, denn das Zurücksetzen hat Spaß gemacht.",
+          "Am Bachufer rutscht die Gobmaschine im Schlamm weg. Der Fahrer steigt aus, tritt gegen die Kette, kratzt sich die Maske und hat eine Idee. Sie schieben dich darunter, Rücken nach oben, ein schönes, festes Brett, und mit Gebrüll klettert die VI über dich hinweg aufs Trockene, während die Besatzung ihrer eigenen Klugheit applaudiert. Beim nächsten Schlammloch fällst du ihnen wieder ein, und sie kommen dich holen. Auf dein Schulterstück malen sie eine Nummer, damit dich keiner für Brennholz hält.",
+          "Brüllvolx sieht es aus einem Weidenkäfig auf dem Heck mit an. „Oberlingfreund ist ... gute Brücke“, sagt sie ganz leise, und darüber lachen nur die Gelehrten.",
+          "Das Rezept wandert in einen Tresor der Indigohand mit sieben Schlössern, und die Kessel der Langrast gleich mit. Durch das Lager kommt nur noch, wer einen blauen Handschuh trägt. Wheiskaet, der Wachhauptmann an der Sonnenküste, erhält ein Päckchen: deinen Gürtel mit Kettenabdruck und ein Dankschreiben der Werkstatt, die dich für weichen Untergrund empfiehlt."
+        ],
+        "title": "Für weichen Untergrund",
+        "reason": "Die Goblins legten dich als Brett unter ihre Panzerkette und fuhren weiter"
+      },
+      "fr": {
+        "background": [
+          "Tout cela pour du fromage. Votre vieille amie Brayflox, qui vous a jadis prêté main-forte contre Titan, affirme avoir libéré une recette des griffes de la Main indigo afin que tous les gobelins en profitent. Les savants gobelins de la Main indigo, qui aiment que leurs secrets le restent, affirment qu'elle l'a volée. Tous ont sans doute raison. Wheiskaet vous a demandé de la soutenir, alors vous la soutenez.",
+          "Leur commandant est battu, leur engin blindé bon pour la ferraille, mais ces messieurs ont gardé leur meilleur argument pour la fin. Plus haut que les tentes, il arrive sur ses chenilles de fer jusqu'au cœur du bivouac, des bombes plein le ventre, avec un équipage qui ricane dans tous les tuyaux. C'est le gobtank G-VI. Derrière vous, il y a Brayflox, les siens, et un pot de fromage pour lequel une confrérie entière est prête à tuer."
+        ],
+        "defeat": [
+          "Le moteur couvre la voix de l'équipage ; ce sont donc les bombes qui parlent. Elles roulent par douzaines, rondes, joviales, sifflantes, jusqu'à ce qu'il ne reste plus un yalm de terrain propre. Vous retombez au milieu de la dernière salve, un peu de fumée aux épaules, et l'écoutille s'ouvre. « Pshhh ! Grand-pattes fait joli boumboum ! » Ils reculent pour mieux voir. Puis ils avancent de nouveau, parce que reculer était amusant.",
+          "Près du ruisseau, le gobtank patine dans la boue. Le pilote descend, donne un coup de pied dans la chenille, se gratte le masque et a une idée. On vous glisse dessous, le dos en l'air, belle planche bien ferme, et le G-VI repart en rugissant par-dessus vous tandis que l'équipage applaudit son propre génie. Au bourbier suivant, ils se souviennent de vous et reviennent vous chercher. Ils vous peignent un numéro sur l'épaulière, pour que personne ne vous confonde avec le bois de chauffe.",
+          "Brayflox regarde tout cela d'une cage en osier posée sur la plage arrière. « Ami grand-pattes fait... bon pont », dit-elle d'une toute petite voix, et il n'y a que les savants pour en rire.",
+          "La recette retourne dans un coffre de la Main indigo, derrière sept serrures, et les chaudrons du bivouac la suivent. Pour passer par là, il faut désormais un gant bleu. Wheiskaet, capitaine des gardes à Costa del Sol, reçoit un colis : votre ceinture, marquée d'une trace de chenille, et un mot de remerciement de l'atelier, qui vous recommande pour les terrains meubles."
+        ],
+        "title": "Pour terrains meubles",
+        "reason": "Les gobelins vous ont calé sous leur tank embourbé, puis sont repartis"
+      },
+      "zh": {
+        "background": [
+          "说到底，是为了一罐奶酪。当年讨伐泰坦时帮过你的老朋友布雷福洛克斯说，秘方是她从青蓝之手那儿“解放”出来的，好让每个哥布林都能尝到。青蓝之手是一帮喜欢把秘密捂得严严实实的哥布林学者，他们说那是偷。多半两边都没说错。不过既然维斯凯特托你来帮她，你就站在她这一边。",
+          "他们的指挥官败了，装甲兵器也成了废铁，可学者们把最大的一条论据留到了最后。它碾着铁履带，轰隆隆开进营地深处，比帐篷还高，肚子里码满炸弹，每根管子里都传出乘员的怪笑。6号哥布林坦克。你身后是布雷福洛克斯和她的伙伴们，还有一罐让整个秘密组织不惜杀人也要夺回的奶酪。"
+        ],
+        "defeat": [
+          "引擎太吵，乘员喊了什么根本听不见，于是由炸弹代为发言。它们圆滚滚、乐呵呵的，嘶嘶响着成打成打地滚出来，直到地上再没有一处能落脚。你冒着淡淡的烟，掉在最后一轮齐射的正中央。舱盖砰地弹开：“噗咻！高个子炸得真好听！”他们往后倒车，想看清楚些；然后又往前开，因为刚才倒车很好玩。",
+          "开到小溪边，坦克在烂泥里打了滑。驾驶员爬下来，踹了履带一脚，隔着面罩挠挠头，想出个好主意。他们把你背朝上塞到履带底下，真是一块结实的好垫板。坦克吼叫着从你身上碾过去，爬上了干地，全体乘员为自己的聪明才智鼓起掌来。到了下一个泥坑，他们又想起你，特地折回来取。还在你的肩甲上漆了个编号，免得有人当柴火烧了。",
+          "布雷福洛克斯被关在车尾的藤笼里，全都看在眼里。“高个子朋友……当了座……好桥。”她的声音小得几乎听不见，笑的只有那帮学者。",
+          "秘方回到了青蓝之手的保险库，上了七道锁，营地的锅也一并搬走了。从此以后，没戴蓝手套的人，谁也别想从这条路上过。在太阳海岸当警备队长的维斯凯特收到一个包裹，里面是你的腰带，上头印着履带印，还附了一封工坊的感谢信，信中郑重推荐：本品适用于松软地面。"
+        ],
+        "title": "适用于松软地面",
+        "reason": "坦克陷进泥里，哥布林们拿你垫了履带，还给你编了号"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549204
+    ],
+    "note": "Brayflox's Longstop (Hard), first boss - Illuminati commander",
+    "text": {
+      "en": {
+        "background": [
+          "Brayflox had hardly finished explaining when the first shots came through the tents. The Illuminati have marched into her camp with gunners, gliders and a plan drawn up in triplicate. Somewhere in here, they say, is the recipe she took from them, and they will search every pot, sack and goblin until they have it.",
+          "The vanguard is led by a commander who takes the matter personally. He has set up his post just inside the outer camp, within sight of the cheese stores, with sharpshooters on the crates and a satchel of bombs at his hip. He has heard that Brayflox has found herself an uplander for an iron fist. He sends his compliments, in a manner of speaking, with a shot over your head. If he breaks through here, there is nothing between him and the goblin who calls you her friend."
+        ],
+        "defeat": [
+          "A red dot settles on your chest, and you watch that instead of the satchel. The bang is still ringing when a blue glove waves away the smoke. “Shkohhh. Quiet now. Write it down.” Two clerks with slates come trotting up. The commander does not gloat. He does something worse: he takes inventory.",
+          "They roll you onto the cheese scales, find you heavier than a wheel of the ripe sort and considerably less valuable, and argue about which column you belong in. “Uplander, one. Broken.” A tag is tied to your wrist. They lift your arm and let it fall, lift it and let it fall, until the clerk is satisfied that it falls at the same rate each time. Your armor is sorted into tins by size of screw. Your purse is entered as “buttons, shiny.” When they need the scales again they roll you off, and a glider pilot uses you as a step to reach his saddle.",
+          "Brayflox is brought past in a line of her own people, each with a tag like yours. She looks for her iron fist, and finds it between a sack of rennet and a dented ladle.",
+          "By nightfall everything in the Longstop has a number. What the scholars can use goes on the carts, and what they cannot is left for the flies, with a receipt. Yours is signed, stamped and quite correct. Costa del Sol hears the next morning that its road to the uplands now belongs to a brotherhood that keeps very good records."
+        ],
+        "title": "Uplander, One, Broken",
+        "reason": "The commander weighed you on the cheese scales and wrote out a receipt"
+      },
+      "ja": {
+        "background": [
+          "ブレイフロクスの説明が終わるより早く、最初の銃弾が天幕を突き抜けた。青の手が、銃兵と滑空兵、それに三部ずつ写しを取った作戦書を携えて、野営地へ踏み込んできたのだ。盗まれた製法はこのどこかにある、鍋も袋もゴブリンも、出てくるまで残らず調べる。それが連中の言い分だった。",
+          "先鋒を率いるのは、この件をひどく根に持っている指揮官である。外側の野営地を入ってすぐ、チーズの貯蔵庫が見えるところに陣を構え、木箱の上には狙撃手、腰には爆弾の詰まった鞄。ブレイフロクスが助っ人を呼んだことも、すでに耳に入っているらしい。挨拶代わりの一発が、頭上をかすめた。ここを抜かれれば、あなたを友と呼ぶゴブリンとの間に、遮るものは何もない。"
+        ],
+        "defeat": [
+          "胸に止まった赤い点を見ていて、鞄のほうを見落とした。耳鳴りのやまないうちに、青い手袋が煙を払う。「シュコー……静かになったゴブ。書き留めるゴブ」。石板を抱えた書記がふたり、小走りにやってきた。指揮官は勝ち誇らない。もっとひどいことをした。棚卸しを始めたのである。",
+          "あなたはチーズ用の秤に転がし載せられた。熟成した大玉より重く、値打ちはずっと低いと判明し、どの欄に書くべきかで揉める。「うえのヤツ、一。コワレ」。手首に荷札が結ばれた。腕を持ち上げては落とし、また持ち上げては落とし、毎回同じ速さで落ちることを確かめてから、書記はようやく頷いた。鎧はねじの大きさごとに缶へ分けられ、財布の中身は「ボタン、ぴかぴか」と記される。秤が要り用になれば床へ転がし、滑空兵はあなたを踏み台にして鞍へ上がった。",
+          "同じ荷札をつけられた仲間の列に混じって、ブレイフロクスが引かれていく。頼みの助っ人を目で探し、凝乳の袋とへこんだ柄杓の間に、それを見つけた。",
+          "日が暮れる頃、野営地のすべてに番号がついていた。使えるものは荷車へ、使えないものは蠅に任せ、受領証を添えておく。あなたの分は署名も判も揃い、どこにも不備がなかった。翌朝、コスタ・デル・ソルの人々は知る。高地へ抜ける道が、たいそう几帳面な秘密結社のものになったことを。"
+        ],
+        "title": "うえのヤツ、一、コワレ",
+        "reason": "チーズの秤にかけられ、荷札をつけられ、受領証まで切られた"
+      },
+      "de": {
+        "background": [
+          "Brüllvolx war mit ihrer Erklärung noch nicht fertig, da pfiffen schon die ersten Kugeln durch die Zelte. Die Indigohand ist mit Schützen, Gleitern und einem Plan in dreifacher Ausfertigung in das Lager einmarschiert. Irgendwo hier, sagt sie, liegt das gestohlene Rezept, und sie wird jeden Topf, jeden Sack und jeden Goblin durchsuchen, bis sie es hat.",
+          "An der Spitze steht ein Kommandant, der die Sache persönlich nimmt. Gleich im vorderen Lager, in Sichtweite der Käsevorräte, hat er Stellung bezogen, Scharfschützen auf den Kisten, eine Tasche voller Bomben an der Hüfte. Dass Brüllvolx sich einen Oberling als eiserne Faust geholt hat, weiß er längst. Sein Gruß pfeift dir über den Scheitel. Bricht er hier durch, steht nichts mehr zwischen ihm und der Goblinfrau, die dich ihren Freund nennt."
+        ],
+        "defeat": [
+          "Auf deiner Brust bleibt ein roter Punkt stehen, und du achtest auf ihn statt auf die Tasche. Der Knall klingt noch nach, als ein blauer Handschuh den Rauch beiseitewedelt. „Schkohhh. Jetzt Ruhe. Aufschreiben.“ Zwei Schreiber mit Schiefertafeln eilen herbei. Der Kommandant triumphiert nicht. Er tut Schlimmeres: Er macht Inventur.",
+          "Sie rollen dich auf die Käsewaage, stellen fest, dass du mehr wiegst als ein reifer Laib und deutlich weniger wert bist, und streiten, in welche Spalte du gehörst. „Oberling, ein Stück. Kaputt.“ Du bekommst einen Anhänger ans Handgelenk. Sie heben deinen Arm und lassen ihn fallen, heben ihn und lassen ihn fallen, bis der Schreiber sicher ist, dass er jedes Mal gleich schnell fällt. Deine Rüstung wird nach Schraubengröße in Dosen sortiert, dein Geldbeutel als „Knöpfe, glänzend“ verbucht. Als die Waage gebraucht wird, rollt man dich herunter, und ein Gleiterpilot nimmt dich als Tritt, um in den Sattel zu kommen.",
+          "Brüllvolx wird in einer Reihe mit ihren Leuten vorbeigeführt, jeder mit einem Anhänger wie deinem. Sie sucht ihre eiserne Faust und findet sie zwischen einem Sack Lab und einer verbeulten Schöpfkelle.",
+          "Bei Einbruch der Nacht trägt alles in der Langrast eine Nummer. Was die Gelehrten brauchen können, kommt auf die Karren, der Rest bleibt den Fliegen, mit Quittung. Deine ist unterschrieben, gestempelt und einwandfrei. Am Morgen erfährt die Sonnenküste, dass ihr Weg ins Hochland nun einer Bruderschaft gehört, die sehr ordentlich Buch führt."
+        ],
+        "title": "Oberling, ein Stück, kaputt",
+        "reason": "Auf der Käsewaage gewogen, verbucht und gegen Quittung liegen gelassen"
+      },
+      "fr": {
+        "background": [
+          "Brayflox n'avait pas fini de s'expliquer que les premières balles traversaient les tentes. La Main indigo est entrée dans son camp avec des canonniers, des voltigeurs et un plan en trois exemplaires. La recette volée se trouve quelque part ici, disent ces savants, et ils fouilleront chaque marmite, chaque sac et chaque gobelin jusqu'à ce qu'ils l'aient.",
+          "L'avant-garde obéit à un commandant qui en fait une affaire personnelle. Il s'est posté à l'entrée du bivouac, en vue des réserves de fromage, des tireurs d'élite sur les caisses et une sacoche de bombes à la hanche. Il sait déjà que Brayflox s'est trouvé un « grand-pattes » pour lui servir de poing de fer ; en guise de salut, il fait siffler une balle au-dessus de votre tête. S'il perce ici, il n'y a plus rien entre lui et celle qui vous compte parmi ses amis."
+        ],
+        "defeat": [
+          "Un point rouge s'arrête sur votre poitrine, et c'est lui que vous surveillez, pas la sacoche. L'explosion résonne encore quand un gant bleu écarte la fumée. « Shkohhh. Silence, maintenant. Noter, noter. » Deux greffiers accourent avec leurs ardoises. Le commandant ne triomphe pas. Il fait bien pire : il dresse l'inventaire.",
+          "On vous roule sur la balance à fromages. Vous pesez plus lourd qu'une meule bien faite et valez nettement moins ; on discute de la colonne où vous inscrire. « Grand-pattes, un. Cassé. » On vous noue une étiquette au poignet. On soulève votre bras, on le laisse tomber, on recommence, jusqu'à ce que le greffier soit certain qu'il tombe toujours à la même vitesse. Votre armure est triée dans des boîtes, par taille de vis. Votre bourse devient « boutons, brillants ». Quand on a de nouveau besoin de la balance, on vous fait rouler par terre, et un voltigeur se sert de vous comme marchepied pour monter en selle.",
+          "Brayflox passe dans une file avec les siens, chacun portant la même étiquette que vous. Elle cherche des yeux son poing de fer et le trouve entre un sac de présure et une louche cabossée.",
+          "À la nuit tombée, tout le bivouac est numéroté. Ce qui peut servir part dans les charrettes, le reste est laissé aux mouches, avec un reçu. Le vôtre est signé, tamponné et parfaitement en règle. Le lendemain, Costa del Sol apprend que sa route vers les hauteurs appartient à une confrérie qui tient très bien ses registres."
+        ],
+        "title": "Grand-pattes, un, cassé",
+        "reason": "Pesée sur la balance à fromages, étiquette au poignet et reçu en règle"
+      },
+      "zh": {
+        "background": [
+          "布雷福洛克斯的话还没讲完，第一波子弹已经打穿了帐篷。青蓝之手带着枪手、滑翔兵，还有一式三份的作战计划，开进了她的营地。他们说，被偷走的秘方就在这里头，锅也好，袋子也好，哥布林也好，统统要搜，搜到为止。",
+          "带头的指挥官把这件事当成了私人恩怨。他把阵地设在外营入口，一眼就能望见奶酪仓库，木箱上趴着狙击手，腰间挎着一包炸弹。布雷福洛克斯请了个高个子来当铁拳头的事，他早就听说了。一颗子弹从你头顶飞过，算是打了招呼。要是让他从这里冲过去，他和那个把你当朋友的哥布林之间，就再也没有任何阻拦了。"
+        ],
+        "defeat": [
+          "一个红点停在你胸口，你光顾着盯它，忘了那个挎包。耳朵里还在嗡嗡响，一只蓝手套已经把烟挥开了。“嘶吼……安静了。记下来，记下来。”两个抱着石板的书记员一溜小跑赶来。指挥官没有得意洋洋，他干的事更让人难受：他开始盘点。",
+          "他们把你滚上称奶酪的大秤，发现你比一整轮熟奶酪还重，却远不如它值钱，又为该记在哪一栏吵了半天。“高个子，一件，坏的。”一张货签系上了你的手腕。他们抬起你的胳膊，松手；再抬，再松手，直到书记员确认每次落下的快慢都一样，才满意地点了头。你的铠甲按螺丝大小分装进罐子，你的钱袋登记为“纽扣，亮晶晶”。秤要另作他用，他们就把你滚下来，一名滑翔兵踩着你跨上了鞍座。",
+          "布雷福洛克斯和她的同伴排成一队被押过去，个个都系着和你一样的货签。她四下寻找自己的铁拳头，最后在一袋凝乳和一把凹了的勺子中间找到了。",
+          "天黑的时候，营地里每样东西都有了编号。用得上的装车，用不上的留给苍蝇，外加一张收据。你那张签了字、盖了章，手续齐全。第二天早上，太阳海岸的人才知道，通往高地的那条路，如今归一个账目做得极好的秘密组织所有了。"
+        ],
+        "title": "高个子，一件，坏的",
+        "reason": "被搁上奶酪秤称重，系上货签，最后只换来一张收据"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614740
+    ],
+    "note": "Brayflox's Longstop (Hard), second boss - magitek vangob G-III",
+    "text": {
+      "en": {
+        "background": [
+          "The commander's bomb satchel is empty and his clerks have scattered, but the Illuminati did not come to the Longstop to rely on goblins alone. While you were clearing the outer camp, their engineers were greasing something in the gorge.",
+          "It walks now. The magitek vangob G-III is an armored suit built on an imperial pattern and improved with goblin enthusiasm, which is to say that it has drills. It has been told to open the way to the inner palisade, where Brayflox has barred the gate and is shouting through the gap that she has every confidence in you. The engineers stop their ears and pull the lever. The gate is made of driftwood and cheese crates. You are the only other thing in the way."
+        ],
+        "defeat": [
+          "It has no opinion of you. That is what wears you down: you strike, you shout, you bleed on it, and it goes through the same three motions as if you were an exercise. Step, thrust, spin. On the fourth round you are too slow for the second, and the thing walks on with you folded over its forearm like a wet coat. It has reached the gate. Its orders say to strike the gate.",
+          "So it strikes the gate, with you. A dull, polite knock. Behind the palisade Brayflox calls, “Who is there?” It knocks again. “Is it uplander?” It is, in a sense. The engineers laugh so hard that their masks fog, and for the next while nobody can bring himself to pull the lever the other way. Thump. “Uplander is winning?” Thump. “Uplander must not knock so sadly!”",
+          "She opens to see what is wrong. They all do, in the end, goblins being what they are. The vangob shakes you off its arm onto the threshold and marches in over you, and the scholars follow in double file, each wiping his boots.",
+          "They have the recipe before the kettle boils. Brayflox is led off muttering that she only wanted to be helpful, and the gate is taken along as a souvenir, dents and all. Word goes around the goblin camps from La Noscea to Thanalan: do not hire uplanders, and if one comes knocking, do not open."
+        ],
+        "title": "Knock, Knock, Brayflox",
+        "reason": "The vangob used you as a door knocker, and Brayflox let the enemy in"
+      },
+      "ja": {
+        "background": [
+          "指揮官の爆弾鞄は空になり、書記たちは散り散りに逃げた。だが青の手も、ゴブリンの腕っぷしだけを当てにして来たわけではない。あなたが外の野営地を片づけている間、谷間では技師たちが何かに油を差していた。",
+          "それが今、歩きだす。III号ゴブリガード。帝国の魔導アーマーを手本に、ゴブリンの情熱で改良した装甲兵器だ。つまり、ドリルがついている。下された命令は、内側の柵までの道を開くこと。柵の向こうでは、門に閂をかけたブレイフロクスが、信じているゴブ、と隙間から叫んでいる。技師たちは耳に栓をして、レバーを引いた。門は流木とチーズの木箱でできている。その前に立っているのは、あなただけだ。"
+        ],
+        "defeat": [
+          "相手はこちらに何の関心もない。それがいちばん堪えた。斬っても、叫んでも、血を浴びせても、体操でもするように同じ三つの動作を繰り返す。踏み込み、突き、旋回。四巡目、二つ目の動きに遅れた。機械は、濡れた外套のようにあなたを前腕に引っかけたまま歩きつづけ、やがて門の前に着いた。命令には、門を叩けとある。",
+          "だから叩いた。あなたで。鈍く、礼儀正しい音がした。柵の向こうでブレイフロクスが訊く。「だれゴブ？」もう一度叩く。「トモダチゴブ？」ある意味では、そうだった。技師たちは覆面が曇るほど笑い転げ、しばらくは誰もレバーを戻そうとしない。どん。「トモダチ、勝ってるゴブ？」どん。「そんなに悲しそうに叩かないでほしいゴブ！」",
+          "様子を見ようと、とうとう門が開いた。ゴブリンとはそういうものだ。機械は腕を振ってあなたを敷居の上に落とし、その上を踏んで中へ入っていく。二列に並んだ学者たちが後に続き、ひとりずつ、きちんと靴の泥を拭った。",
+          "湯が沸くより早く、製法は見つかった。役に立ちたかっただけゴブ、と呟くブレイフロクスが引かれていき、門もへこみごと記念に持ち去られる。ラノシアからザナラーンまで、ゴブリンの野営地には新しい戒めが広まった。のっぽの者は雇うな。そして、もし戸を叩かれても、開けるな。"
+        ],
+        "title": "もしもし、ブレイフロクス",
+        "reason": "装甲兵器に呼び鈴代わりにされ、友が自分から門を開けてしまった"
+      },
+      "de": {
+        "background": [
+          "Die Bombentasche des Kommandanten ist leer, seine Schreiber sind geflohen, doch die Indigohand verlässt sich nicht auf Goblins allein. Während du das vordere Lager geräumt hast, haben ihre Techniker in der Schlucht etwas geölt.",
+          "Jetzt läuft es. Der Magitek-Gobbrecher III ist ein gepanzerter Anzug nach kaiserlichem Muster, verbessert mit goblinischer Begeisterung, das heißt: Er hat Bohrer. Er soll den Weg zur inneren Palisade öffnen, hinter der Brüllvolx das Tor verriegelt hat und durch den Spalt ruft, sie habe vollstes Vertrauen in dich. Die Techniker stopfen sich die Ohren zu und legen den Hebel um. Das Tor besteht aus Treibholz und Käsekisten. Sonst steht nur noch du im Weg."
+        ],
+        "defeat": [
+          "Er hält nichts von dir und hat nichts gegen dich. Genau das zermürbt. Du schlägst, du brüllst, du blutest ihn voll, und er macht dieselben drei Bewegungen, als wärst du eine Turnübung. Schritt, Stoß, Drehung. Beim vierten Durchgang bist du für die zweite zu langsam, und das Ding stapft weiter, während du ihm wie ein nasser Mantel über dem Unterarm hängst. Nun steht es vor dem Tor. Sein Befehl lautet, gegen das Tor zu schlagen.",
+          "Also schlägt es dagegen, mit dir. Ein dumpfes, höfliches Klopfen. „Wer da?“, ruft Brüllvolx hinter der Palisade. Es klopft noch einmal. „Ist es Oberling?“ In gewissem Sinne, ja. Die Techniker lachen, bis ihre Masken beschlagen, und eine ganze Weile bringt es keiner über sich, den Hebel zurückzulegen. Rums. „Oberling gewinnt?“ Rums. „Oberling soll nicht so traurig klopfen!“",
+          "Schließlich macht sie auf, um nachzusehen, was dir fehlt. So sind Goblins nun einmal. Der Gobbrecher schüttelt dich auf die Schwelle und marschiert über dich hinein, die Gelehrten folgen in Zweierreihen, und jeder streift sich an dir die Stiefel ab.",
+          "Noch ehe der Kessel kocht, haben sie das Rezept. Brüllvolx wird abgeführt und murmelt, sie habe doch nur helfen wollen. Das Tor nehmen sie zum Andenken mit, samt Beulen. Von La Noscea bis Thanalan gilt in den Goblinlagern seither eine neue Regel: Heuert keine Oberlinge an, und wenn einer klopft, macht nicht auf."
+        ],
+        "title": "Klopf, klopf, Brüllvolx",
+        "reason": "Der Gobbrecher klopfte mit dir ans Tor, und deine Freundin machte auf"
+      },
+      "fr": {
+        "background": [
+          "La sacoche du commandant est vide, ses greffiers ont détalé, mais la Main indigo n'a jamais compté sur les seuls gobelins. Pendant que vous nettoyiez le camp extérieur, ses ingénieurs graissaient quelque chose dans la gorge.",
+          "À présent, la chose marche. Le gobavant-garde magitek G-III est une armure copiée sur un modèle impérial et améliorée avec un enthousiasme tout gobelin : autrement dit, on lui a mis des foreuses. Il a ordre d'ouvrir la voie jusqu'à la palissade intérieure, où Brayflox a barré la porte et crie par la fente qu'elle a toute confiance en vous. Les ingénieurs se bouchent les oreilles et tirent le levier. La porte est faite de bois flotté et de caisses à fromage. À part elle, il n'y a que vous sur le chemin."
+        ],
+        "defeat": [
+          "Il n'a aucun avis sur vous, et c'est ce qui vous use. Vous frappez, vous hurlez, vous saignez sur lui, et il répète les trois mêmes mouvements comme une leçon de gymnastique. Un pas, un coup, un tour. À la quatrième série, vous manquez le deuxième temps, et l'engin poursuit sa route avec vous plié sur l'avant-bras comme un manteau mouillé. Le voici devant la porte. Ses ordres disent de frapper à la porte.",
+          "Il frappe donc, avec vous. Un coup sourd et poli. Derrière la palissade, Brayflox demande : « Qui est là ? » Il frappe encore. « C'est grand-pattes ? » En un sens, oui. Les ingénieurs rient à en embuer leurs masques, et pendant un long moment aucun n'a le cœur de relever le levier. Boum. « Grand-pattes gagne ? » Boum. « Grand-pattes ne doit pas frapper si tristement ! »",
+          "Elle finit par ouvrir pour voir ce qui ne va pas. Les gobelins sont ainsi faits. L'engin secoue le bras, vous laisse choir sur le seuil et entre en vous marchant dessus. Les savants suivent, deux par deux, et chacun s'essuie les semelles au passage.",
+          "La recette est trouvée avant que l'eau ne bout. On emmène Brayflox, qui marmonne qu'elle voulait seulement aider, et l'on emporte la porte en souvenir, avec ses bosses. De La Noscea au Thanalan, une nouvelle règle fait le tour des camps gobelins : n'engagez pas de grand-pattes, et s'il en vient un frapper chez vous, n'ouvrez pas."
+        ],
+        "title": "Toc, toc, Brayflox !",
+        "reason": "L'engin a frappé à la porte avec vous, et Brayflox a ouvert à l'ennemi"
+      },
+      "zh": {
+        "background": [
+          "指挥官的炸弹包空了，书记员也跑光了，但青蓝之手可没打算只靠哥布林的拳脚。你在外营清场的这段工夫，他们的技师正在山谷里给一样东西上油。",
+          "现在它走起来了。3号哥布林装甲，照着帝国的魔导装甲仿造，又用哥布林的满腔热忱加以改良，也就是说，装了钻头。它接到的命令是打通到内侧栅栏的路。栅栏后面，布雷福洛克斯已经闩上了门，正隔着门缝大喊，说她对你有十足的信心。技师们捂住耳朵，扳下了拉杆。那扇门是浮木和奶酪箱钉成的，除了它，挡在路上的就只有你了。"
+        ],
+        "defeat": [
+          "它对你没有任何看法，这才最磨人。你砍它，吼它，把血溅到它身上，它却像做体操似的，翻来覆去就是那三个动作：跨步，突刺，转身。到第四轮，你在第二个动作上慢了半拍。它继续往前走，你就像件湿大衣一样搭在它的小臂上。它走到了门前。命令上写着：击门。",
+          "于是它就击门，拿你击。咚，一声闷响，还挺有礼貌。栅栏后面，布雷福洛克斯问：“是谁呀？”咚。“是高个子朋友吗？”从某种意义上说，是的。技师们笑得面罩都起了雾，好半天没有一个人舍得把拉杆扳回去。咚。“高个子打赢了吗？”咚。“高个子别敲得这么伤心嘛！”",
+          "她到底还是开了门，想看看你怎么了。哥布林就是这样。那台机器一甩胳膊，把你抖落在门槛上，踩着你走了进去。学者们两个两个排着队跟在后头，每人都在你身上蹭了蹭靴底。",
+          "水还没烧开，秘方就找着了。布雷福洛克斯被带走时还在嘟囔，说自己只是想帮忙。那扇门也给扛走做了纪念，连同上面的凹坑。从拉诺西亚到萨纳兰，哥布林的营地里从此多了一条规矩：别雇高个子；要是有高个子来敲门，千万别开。"
+        ],
+        "title": "咚咚咚，有人吗",
+        "reason": "被哥布林装甲当门环敲，布雷福洛克斯亲手给敌人开了门"
+      }
+    }
+  },
+  {
+    "battles": [
+      184
+    ],
+    "note": "In the Dark of Night (seasonal quest with Noctis) - Iseultalon, a daemon",
+    "text": {
+      "en": {
+        "background": [
+          "Noctis is a long way from home. He came to Eorzea without meaning to and cannot say how, and the only clue that he and the journalist Kipih Jakkya have is a rash of sightings: mechanical soldiers of a make he knows from his own world, loose in the Twelveswood. You agreed to keep watch with him at the Bramble Patch after dark. He is not good at waiting, and has said so several times.",
+          "Then something roars among the trees, and it is not a soldier. Noctis knows what it is before you have even found your feet. At home they call such things daemons, and they hunt when the sun is down. This one is all claws. He does not tell you to stay back. He looks across at you, sees that you would not listen, and grins. It is a long time until morning."
+        ],
+        "defeat": [
+          "It is very quiet when it happens. One moment you are covering Noctis's left, as agreed. The next there is only a tearing of leaves, and you are not there. The daemon has hooked its claws through the back of your harness and gone up the slope with you, and it does not run like a thing that fears pursuit. It runs like a thing that wants to be alone with what it has found.",
+          "The Bramble Patch has thorns as long as daggers, and it knows how to use them. It pins you by the collar to the tallest briar, backs off, and looks. It takes you down and hangs you a little higher. A boar is there already, and a wolf, and a magitek trooper with its lamp still blinking. It rakes the row with one claw so that everything on it sways, and sits beneath with its head on one side until the swaying stops. Then it does it again.",
+          "Noctis follows by the trail of buckles. He gets within ten yalms before the creature puts itself between you. He has lost friends before, and he knows the look of someone who is past helping. He backs away with his hand over his mouth. At first light the daemon goes to ground, and the row goes on swaying without it.",
+          "Kipih writes the piece in the end: lights in the wood, a swordsman from elsewhere, and a name left out at the request of the Adders. Nobody goes near the Bramble Patch now, so nobody finds the clue that might have been there. There is a promise waiting for Noctis at home, and he sits by the fire at night, working out how long it has waited."
+        ],
+        "title": "Hung on the Brambles",
+        "reason": "The daemon hung you among its catch on the thorns and watched you sway"
+      },
+      "ja": {
+        "background": [
+          "ノクティスの故郷は遠い。来るつもりもなくエオルゼアへ来てしまい、どうやって来たのかも分からない。記者のキピ・ジャッキヤと追う手がかりはただひとつ、黒衣森で相次ぐ機械の兵士の目撃談だけだ。彼の世界の兵器だという。そこであなたは、夜の茨の森で一緒に張り込むことにした。待つのは性に合わない、と彼はもう何度もこぼしている。",
+          "そのとき木立の奥で、何かが吼えた。兵士ではない。あなたが腰を上げるより先に、ノクティスはその正体を悟っていた。彼の世界で「シガイ」と呼ばれ、日が沈むと狩りに出るもの。目の前の一体は、全身これ爪である。下がっていろ、とは言わなかった。言っても聞かない顔だと見て取ると、彼はにやりと笑った。夜明けは、まだ遠い。"
+        ],
+        "defeat": [
+          "そのときは、ひどく静かだった。約束どおりノクティスの左を守っていたはずのあなたが、次の瞬間には、葉の裂ける音だけを残して消えている。シガイは背中の革帯に爪を引っかけ、斜面を駆け上がっていった。追っ手を恐れる走り方ではない。拾ったものを、誰にも邪魔されずに眺めたがっている走り方だった。",
+          "茨の森には、短剣ほどもある棘が生える。その使い道を、この化け物は心得ていた。いちばん高い茨に襟首で留め、後ずさって、眺める。気に入らなかったのか、外して、もう少し上に掛け直す。隣には猪が、狼が、灯りを明滅させたままの魔導兵が並んでいた。爪で一列をざっと撫でると、掛かったものがみな揺れる。化け物は下に座り、首をかしげて、揺れが止まるまで見ていた。止まると、また撫でた。",
+          "ノクティスは、落ちた留め具をたどって追ってきた。あと十ヤルムというところで、化け物があなたとの間に割り込む。いくつもの別れをくぐってきた彼には、もう助からない者の顔が分かる。口元を押さえて、彼は後ずさった。空が白むと、シガイは地の底へ潜った。茨の列は、それからもしばらく揺れていた。",
+          "キピは結局、記事を書いた。森の怪しい灯り、異郷の剣士、そして双蛇党の頼みで伏せられた名前がひとつ。もう誰も茨の森には近づかず、そこにあったかもしれない手がかりも、見つかることはない。故郷には果たすべき約束が待っている。ノクティスは夜ごと焚き火の前で、あれから何日経ったのかを指折り数えている。"
+        ],
+        "title": "茨に吊るされた獲物",
+        "reason": "シガイの獲物の列に並べて吊るされ、揺らしては眺められた"
+      },
+      "de": {
+        "background": [
+          "Noctis ist weit weg von zu Hause. Er kam nach Eorzea, ohne es zu wollen, und kann nicht sagen, wie. Die Reporterin Kipih Jakkya und er haben nur eine einzige Spur: Im Finsterwald sind mechanische Soldaten gesichtet worden, wie er sie aus seiner Welt kennt. Also liegst du mit ihm nachts an der Brombeerlichtung auf der Lauer. Warten kann er nicht leiden, das hat er schon mehrmals gesagt.",
+          "Dann brüllt etwas zwischen den Bäumen, und es ist kein Soldat. Noctis weiß, was es ist, bevor du überhaupt auf den Beinen bist. In seiner Welt jagen solche Wesen, sobald die Sonne untergeht, und dieses hier besteht fast nur aus Klauen. Er sagt nicht, du sollst zurückbleiben. Er sieht dich an, merkt, dass du ohnehin nicht hören würdest, und grinst. Bis zum Morgen ist es noch lang."
+        ],
+        "defeat": [
+          "Es geschieht ganz leise. Eben noch deckst du Noctis die linke Seite, wie abgesprochen. Dann reißt irgendwo Laub, und du bist nicht mehr da. Das Wesen hat die Klauen in dein Rückengurtzeug gehakt und trägt dich den Hang hinauf. Es rennt nicht wie etwas, das Verfolger fürchtet. Es rennt wie etwas, das seinen Fund in Ruhe betrachten will.",
+          "An der Brombeerlichtung wachsen Dornen, lang wie Dolche, und es weiß damit umzugehen. Es hängt dich am Kragen an die höchste Ranke, tritt zurück und betrachtet dich. Dann nimmt es dich ab und hängt dich ein Stück höher. Ein Keiler hängt schon da, ein Wolf, ein Magitek-Soldat, dessen Lampe noch blinkt. Mit einer Klaue fährt es die Reihe entlang, sodass alles schaukelt, setzt sich darunter und legt den Kopf schief, bis nichts mehr schaukelt. Dann fängt es von vorn an.",
+          "Noctis folgt der Spur deiner Schnallen. Auf zehn Yalme kommt er heran, ehe sich das Wesen zwischen euch stellt. Er hat Freunde verloren, er weiß, wie jemand aussieht, dem nicht mehr zu helfen ist. Die Hand vor dem Mund, weicht er zurück. Beim ersten Licht verkriecht sich das Wesen unter der Erde, und die Reihe schaukelt ohne es weiter.",
+          "Kipih schreibt am Ende doch ihren Artikel: Lichter im Wald, ein Schwertkämpfer von weit her und ein Name, den sie auf Bitten der Bruderschaft weglässt. Zur Lichtung geht nun niemand mehr, also findet auch niemand die Spur, die dort vielleicht gelegen hätte. In seiner Welt wartet ein Versprechen. Nachts sitzt Noctis am Feuer und rechnet nach, wie lange es schon wartet."
+        ],
+        "title": "An den Dornen aufgehängt",
+        "reason": "Das Wesen hängte dich zu seiner Beute und sah dir beim Schaukeln zu"
+      },
+      "fr": {
+        "background": [
+          "Noctis est loin de chez lui. Il s'est retrouvé en Éorzéa sans l'avoir voulu et ne saurait dire comment. La journaliste Kipih Jakkya et lui n'ont qu'une piste : on a aperçu dans Sombrelinceul des soldats mécaniques, d'un modèle qu'il connaît de son propre monde. Vous avez donc accepté de faire le guet avec lui, de nuit, au Massif de ronces. Attendre n'est pas son fort, et il l'a déjà dit plusieurs fois.",
+          "Puis quelque chose rugit entre les arbres, et ce n'est pas un soldat. Noctis a compris avant même que vous soyez debout. Dans son monde, ces créatures chassent dès que le soleil se couche, et celle-ci n'est que griffes. Il ne vous dit pas de rester en arrière. Il vous regarde, voit que vous n'écouteriez pas, et sourit. Le matin est encore loin."
+        ],
+        "defeat": [
+          "Cela se passe presque sans bruit. Vous couvrez le flanc gauche de Noctis, comme convenu, et l'instant d'après il n'y a plus qu'un froissement de feuilles à votre place. La créature a passé ses griffes dans les sangles de votre dos et remonte la pente avec vous. Elle ne court pas comme une bête qui craint d'être suivie. Elle court comme une bête pressée d'examiner sa trouvaille en paix.",
+          "Au Massif de ronces, les épines sont longues comme des dagues, et elle sait s'en servir. Elle vous accroche par le col à la plus haute des tiges, recule, contemple. Elle vous décroche et vous suspend un peu plus haut. Il y a déjà là un sanglier, un loup, un soldat magitek dont la lampe clignote encore. D'un coup de griffe, elle fait balancer toute la rangée, puis s'assied dessous, la tête penchée, jusqu'à ce que plus rien ne bouge. Et elle recommence.",
+          "Noctis suit la trace de vos boucles arrachées. Il arrive à dix yalms avant que la créature s'interpose. Il a déjà perdu des amis ; il sait reconnaître quelqu'un pour qui on ne peut plus rien. Il recule, la main sur la bouche. Aux premières lueurs, la bête s'enfonce sous terre, et la rangée continue de se balancer sans elle.",
+          "Kipih finit par écrire son article : des lumières dans les bois, un épéiste venu d'ailleurs, et un nom qu'elle tait à la demande des Deux Vipères. Plus personne n'approche du Massif de ronces ; personne ne trouvera donc l'indice qui s'y cachait peut-être. Dans son monde, une promesse attend Noctis. La nuit, assis près du feu, il calcule depuis combien de temps."
+        ],
+        "title": "Au croc des ronces",
+        "reason": "La créature vous a pendu parmi ses proies et vous regardait balancer"
+      },
+      "zh": {
+        "background": [
+          "诺克提斯离家很远。他是糊里糊涂来到艾欧泽亚的，自己也说不清是怎么来的。他和记者琪琵·嘉奇亚手里只有一条线索：最近有人在黑衣森林里看见机械士兵，跟他那个世界的一模一样。于是你答应陪他趁夜守在荆棘森。他不擅长等人，这话他已经说了好几遍。",
+          "就在这时，林子里有什么东西吼了一声，那可不是士兵。你还没站稳，诺克提斯就已经认出来了。在他的世界里，这种魔物一到太阳落山便出来狩猎，而眼前这一只，浑身上下仿佛只剩下爪子。他没有叫你退后。他看了你一眼，知道说了你也不会听，于是咧嘴一笑。离天亮还早着呢。"
+        ],
+        "defeat": [
+          "事情发生得很安静。前一刻你还按说好的守着诺克提斯的左侧，下一刻，原地只剩一阵树叶撕裂的声响。那魔物的爪子勾住你背后的皮带，拖着你蹿上了山坡。它跑起来不像是怕人追，倒像是急着找个清静地方，好好端详刚捡到的东西。",
+          "荆棘森里的刺有匕首那么长，它很懂得怎么用。它把你的后领挂在最高的一根荆条上，退开几步，歪头看看。然后摘下来，再往高处挪一点。旁边早已挂着一头野猪、一匹狼，还有一个灯还在一闪一闪的魔导兵。它伸出一根爪子，沿着这一排划过去，所有的东西便一起晃荡起来。它坐在底下仰头望着，等晃停了，就再划一次。",
+          "诺克提斯顺着掉落的扣子一路追来，追到十星码开外，那魔物便横在了你们中间。他送走过朋友，认得出什么样的人已经救不回来了。他捂着嘴，一步步退了回去。天色发白时，魔物钻进了地底，那一排东西没了它，仍旧晃了好一会儿。",
+          "琪琵最后还是写了那篇报道：林中怪光，异乡剑客，还有一个应双蛇党的请求而隐去的名字。再没有人敢靠近荆棘森，那里或许藏着的线索，也就再没有人能找到。在他的世界里，还有一个约定在等着他。夜里，诺克提斯坐在火堆旁，一天一天地数着，它已经等了多久。"
+        ],
+        "title": "挂在荆棘上的猎物",
+        "reason": "魔物把你挂进它的猎物堆里，晃一晃，再看一会儿"
+      }
+    }
+  }
+]

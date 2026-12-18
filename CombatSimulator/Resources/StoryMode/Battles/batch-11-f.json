@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147488701],
+    "note": "The Harvest Begins (reaper quest) - mired chimera at Cutter's Cry, with Drusilla",
+    "text": {
+      "en": {
+        "background": [
+          "Drusilla leads a family of Garleans who live in exile in Ul'dah and call themselves the Lemures. Some of them deal in things the law would rather not hear about. She has put a scythe in your hands and a contract with a voidsent behind it, and now she wants to see what you can do with them. A member of the family needs help, she says. That is reason enough.",
+          "His name in Ul'dah is Arnegis. He carries ceruleum across the sands near Cutter's Cry, bought cheap from imperial stragglers in the north, and a chimera has settled in the middle of his route. His porters will not go another step. Drusilla tells him to find a rock to hide behind and you to go down into the pit and draw its attention. Three heads turn toward you at once. Each looks hungry in its own way."
+        ],
+        "defeat": [
+          "The lion head bites, the goat head butts, the dragon head breathes, and none of them waits for the others. By the time you are down they have already started arguing over you. The lion has you by the leg, the goat has your collar, and they pull, growling, while the dragon head keeps them both honest with little puffs of fire. In the end they compromise as animals do. They bury you in the sand for later.",
+          "Later comes three times that afternoon, since each head remembers the spot differently. The lion digs you up and buries you by the rock. The goat digs you up and buries you by the cart track. The dragon digs you up, finds you uninteresting, and leaves you where you are, face up, with your scythe sticking out of the ground beside you like a scarecrow's pole.",
+          "Arnegis's caravan comes by at sunset, the porters giving the chimera's den a wide berth. The first wagon wheel goes over your hand. “Boss,” says Arnegis, “isn't that yours?” Drusilla looks down from the rock for a long time. “Thought I'd get the name right this time,” she says at last. “Now there's one less I'll have to remember.” She takes back her scythe. The porters share out your boots and your purse, because the sands take their toll and somebody has to pay it.",
+          "The route stays closed. The ceruleum stops flowing to the Lemures, and with it the coin that kept exiles fed in a city that hates them. Two families go back north that winter. Drusilla does not look for another pupil. She says the void is listening, and it laughed."
+        ],
+        "title": "Buried for Later",
+        "reason": "The chimera's three heads fought over you, then buried you in the sand"
+      },
+      "ja": {
+        "background": [
+          "ドルシラは、ウルダハに亡命したガレアン人の一家「レムレース」を率いている。中には、法が聞きたがらない商いをしている者もいる。彼女はあなたに大鎌を握らせた。その背後には、妖異との契約がある。さっそく腕前を見せてもらおう、と彼女は言う。家族のひとりが困っているのだ。理由はそれで充分だった。",
+          "ウルダハでの名はアーンギス。北に残った帝国兵から安く仕入れた青燐水を、カッターズクライ近くの砂地を越えて運んでいる。その道の真ん中に、キマイラが居座った。人足たちはもう一歩も進まない。ドルシラはアーンギスに隠れる岩を探せと言い、あなたには窪地へ降りて獣の気を引けと言った。三つの頭が一斉にこちらを向く。それぞれが、それぞれの流儀で飢えていた。"
+        ],
+        "defeat": [
+          "獅子の頭が噛み、山羊の頭が突き、竜の頭が火を吐く。どの頭も、ほかの頭を待たない。あなたが倒れた頃には、もう取り合いが始まっていた。獅子は脚を、山羊は襟をくわえ、唸りながら引っ張り合う。竜の頭が小さな火を吹いて、どちらもずるをしないよう見張っている。最後は獣らしく折り合いがついた。後で食べるために、砂に埋めておくのだ。",
+          "その「後で」が、午後のうちに三度来た。頭ごとに埋めた場所の覚え方が違うからだ。獅子が掘り出して岩の脇に埋め直す。山羊が掘り出して轍の脇に埋め直す。竜は掘り出したものの、つまらなそうに眺めて、そのまま仰向けに放っておいた。傍らには、案山子の棒のように大鎌が砂から突き出している。",
+          "日暮れ、獣の巣を大きく避けて、アーンギスの荷隊が通りかかった。最初の車輪が、あなたの手の上を通る。「ボス、あれ、あんたのとこのじゃ？」。ドルシラは岩の上から長いこと見下ろしていた。「今度こそ名前を覚えてやろうと思ってたんだがね」と、ようやく言う。「これで、覚える名前がひとつ減ったよ」。大鎌は彼女が取り戻した。長靴と財布は人足たちで分けた。砂漠は通行料を取る。誰かが払わなければならない。",
+          "道は閉ざされたままになった。レムレースへの青燐水は途絶え、亡命者を憎む街で彼らを食べさせてきた金も途絶えた。その冬、二つの家族が北へ帰っていった。ドルシラは新しい弟子を探さなかった。虚無は聞き耳を立てていて、笑ったのだ、と彼女は言う。"
+        ],
+        "title": "後で食べる分",
+        "reason": "キマイラの三つの頭に取り合われ、後で食べるため砂に埋められた"
+      },
+      "de": {
+        "background": [
+          "Drusilla führt eine Familie von Garlear, die in Ul'dah im Exil leben und sich Lemuren nennen. Manche von ihnen handeln mit Dingen, von denen das Gesetz lieber nichts hören will. Sie hat dir eine Sense in die Hände gelegt und einen Pakt mit einem Nichtsgesandten dahinter, und jetzt will sie sehen, was du damit anfängst. Ein Mitglied der Familie braucht Hilfe, sagt sie. Das ist Grund genug.",
+          "In Ul'dah nennt er sich Arnegis. Er schafft Erdseim über den Sand bei Sägerschrei, billig gekauft von kaiserlichen Versprengten im Norden, und mitten auf seiner Route hat sich eine Chimära eingenistet. Seine Träger gehen keinen Schritt weiter. Drusilla rät ihm, sich einen Felsen zum Verstecken zu suchen, und dir, in die Senke zu steigen und das Tier auf dich aufmerksam zu machen. Drei Köpfe wenden sich dir zugleich zu. Jeder sieht auf seine eigene Art hungrig aus."
+        ],
+        "defeat": [
+          "Der Löwenkopf beißt, der Bockskopf stößt, der Drachenkopf speit Feuer, und keiner wartet auf die anderen. Als du am Boden liegst, streiten sie schon um dich. Der Löwe hat dich am Bein, der Bock am Kragen, und knurrend zerren sie, während der Drache mit kleinen Flammenstößen dafür sorgt, dass keiner schummelt. Am Ende einigen sie sich, wie Tiere sich einigen. Sie verscharren dich im Sand, für später.",
+          "Später kommt an diesem Nachmittag dreimal, denn jeder Kopf erinnert sich anders an die Stelle. Der Löwe gräbt dich aus und verscharrt dich am Felsen. Der Bock gräbt dich aus und verscharrt dich an der Wagenspur. Der Drache gräbt dich aus, findet dich langweilig und lässt dich liegen, das Gesicht nach oben, die Sense neben dir im Boden wie der Pfahl einer Vogelscheuche.",
+          "Bei Sonnenuntergang kommt Arnegis' Karawane vorbei, in weitem Bogen um den Bau der Chimära. Das erste Wagenrad rollt über deine Hand. „Chefin“, sagt Arnegis, „gehört das nicht zu dir?“ Drusilla schaut lange vom Felsen herunter. „Dachte, diesmal merk ich mir den Namen“, sagt sie schließlich. „Jetzt muss ich mir einen weniger merken.“ Sie nimmt ihre Sense zurück. Die Träger teilen deine Stiefel und deinen Geldbeutel unter sich auf, denn der Sand fordert Wegzoll, und irgendwer muss ihn zahlen.",
+          "Die Route bleibt gesperrt. Kein Erdseim fließt mehr zu den Lemuren und damit auch kein Geld, das Verbannte in einer Stadt ernährt, die sie hasst. In diesem Winter gehen zwei Familien zurück in den Norden. Drusilla sucht keinen neuen Lehrling. Das Nichts habe zugehört, sagt sie, und es habe gelacht."
+        ],
+        "title": "Für später verscharrt",
+        "reason": "Die drei Köpfe der Chimära stritten um dich und vergruben dich im Sand"
+      },
+      "fr": {
+        "background": [
+          "Drusilla dirige une famille de Garleans exilés à Ul'dah, qui se font appeler les Lémures. Certains d'entre eux font commerce de choses dont la loi préfère ne rien savoir. Elle vous a mis une faux entre les mains, avec un pacte conclu auprès d'une créature du néant, et elle veut maintenant voir ce que vous en faites. Un membre de la famille a besoin d'aide, dit-elle. Cela suffit comme raison.",
+          "À Ul'dah, il se fait appeler Arnegis. Il transporte du céruleum à travers les sables près du Gouffre hurlant, acheté à bas prix à des traînards impériaux du nord, et une chimère s'est installée en plein sur sa route. Ses porteurs refusent de faire un pas de plus. Drusilla lui conseille de trouver un rocher derrière lequel se cacher, et vous envoie dans la cuvette attirer l'attention de la bête. Trois têtes se tournent vers vous à la fois. Chacune a l'air affamée à sa manière."
+        ],
+        "defeat": [
+          "La tête de lion mord, la tête de bouc encorne, la tête de dragon crache le feu, et aucune n'attend les autres. Quand vous êtes à terre, elles se disputent déjà votre corps. Le lion vous tient par la jambe, le bouc par le col, et ils tirent en grondant, tandis que le dragon veille à ce que personne ne triche à petits jets de flamme. Elles finissent par transiger comme transigent les bêtes. Elles vous enterrent dans le sable, pour plus tard.",
+          "Plus tard arrive trois fois cet après-midi-là, car chaque tête se souvient de l'endroit à sa façon. Le lion vous déterre et vous enfouit près du rocher. Le bouc vous déterre et vous enfouit près de l'ornière. Le dragon vous déterre, vous trouve sans intérêt et vous laisse là, face au ciel, votre faux plantée à côté comme le piquet d'un épouvantail.",
+          "Au coucher du soleil, la caravane d'Arnegis passe, en contournant largement l'antre de la chimère. La première roue vous roule sur la main. « Patronne, dit Arnegis, c'est pas à vous, ça ? » Drusilla regarde longuement du haut de son rocher. « Je pensais retenir le nom, cette fois, dit-elle enfin. Ça m'en fera un de moins à retenir. » Elle reprend sa faux. Les porteurs se partagent vos bottes et votre bourse, car les sables prélèvent un péage, et il faut bien que quelqu'un le paie.",
+          "La route reste fermée. Le céruleum n'arrive plus chez les Lémures, et avec lui l'argent qui nourrissait des exilés dans une ville qui les hait. Cet hiver-là, deux familles repartent vers le nord. Drusilla ne cherche pas d'autre élève. Le néant écoutait, dit-elle, et il a ri."
+        ],
+        "title": "Au frais pour plus tard",
+        "reason": "Les trois têtes de la chimère vous ont disputé, puis enfoui dans le sable"
+      },
+      "zh": {
+        "background": [
+          "德鲁西拉领着一帮流亡在乌尔达哈的加雷马人，他们自称夜游魂，其中有些人做的买卖，律法最好别过问。她把一柄大镰刀塞进你手里，镰刀背后是与妖异订下的契约，现在她想看看你能用它做些什么。她说，家里有个成员遇到了麻烦。这个理由就够了。",
+          "那人在乌尔达哈的名字叫阿恩吉斯。他从北边帝国残兵手里低价收来青磷水，穿过樵鸣洞附近的沙地运出去，可是有一头奇美拉在他的路线正中间安了家。脚夫们一步也不肯再走了。德鲁西拉叫他找块石头躲好，叫你下到沙坑里去引那野兽的注意。三颗脑袋同时朝你转了过来，每一颗都饿得各有各的样子。"
+        ],
+        "defeat": [
+          "狮子头咬，山羊头顶，龙头喷火，谁也不等谁。等你倒下，它们已经为你吵起来了。狮子叼着你的腿，山羊叼着你的领子，一边低吼一边往两头拽，龙头则时不时喷一小口火，监督谁都不许耍赖。最后它们像野兽那样达成了妥协：先把你埋进沙里，留着以后吃。",
+          "那个“以后”一个下午就来了三回，因为每颗脑袋记的地方都不一样。狮子把你刨出来，埋到石头旁边；山羊把你刨出来，埋到车辙旁边；龙头把你刨出来，看了看，觉得没意思，就那么撂下了。你仰面朝天躺着，镰刀插在一旁的沙里，像根稻草人的木杆。",
+          "日落时分，阿恩吉斯的驮队远远绕开野兽的窝，走了过来。头一辆车的轮子从你手上碾了过去。“老大，”阿恩吉斯说，“那不是你的人吗？”德鲁西拉站在石头上往下看了很久。“本想这回总能记住名字了，”她终于开口，“这下好了，又少一个要记的。”她拿回了自己的镰刀。你的靴子和钱袋让脚夫们分了，沙漠是要收买路钱的，总得有人付。",
+          "那条路就此断了。青磷水不再流进夜游魂的手里，流亡者们在这座憎恨他们的城市里赖以糊口的钱也跟着断了。那年冬天，有两家人回了北方。德鲁西拉没有再找新徒弟。她说，虚无一直在听着，而它笑了。"
+        ],
+        "title": "留着以后吃",
+        "reason": "奇美拉的三颗脑袋抢来抢去，最后把你埋进沙里留着以后吃"
+      }
+    }
+  },
+  {
+    "battles": [2147488700],
+    "note": "Sage's Focus (sage quest) - Loifa Brighteye at Saint Mocianne's Arboretum (his companions Mahaud and Ancel are with him in the quest)",
+    "text": {
+      "en": {
+        "background": [
+          "Lalah Jinjahl came from Sharlayan to hunt three fugitives who stole the secrets of the sage. She has trusted you with a soul crystal that chose you, and with nouliths you have barely learned to steer. In Idyllshire you found the three beating a traveling healer in the street. Their leader, a young Viera called Loifa, warned you once not to stand in their way again.",
+          "The healer believes they are after forbidden herbs that still grow in Saint Mocianne's Arboretum, the great botanical house of the Sharlayans, abandoned since the exodus. Lalah wants them in irons. The halls are overgrown, the beasts in them unruly, and among the ferns at the end of the trail Loifa is waiting with his friends. He sees the crystal on you and his face changes. You were warned."
+        ],
+        "defeat": [
+          "He uses your own art against you, and uses it better. Your nouliths still wobble like birds on a first flight. His come from four sides at once, and when the barrier goes up around you it is not yours. It is a cage. “Look at me when I'm talking to you,” he says, as calm as frost, and you have no choice but to look, because there is nothing else in the cage to look at.",
+          "Then he takes the crystal. He does it carefully, as a healer takes out a splinter, and holds it up to the light. “It chose you?” Ancel laughs at that. Mahaud does not. Loifa turns the stone in his fingers for a long moment, as if he were listening to something inside it, and then puts it in his own pocket. “It chose badly.”",
+          "They leave you in the old seed beds, where the Sharlayans once raised plants too dangerous to grow at home. Ancel pins a label to your collar as a joke, in the neat hand of the arboretum: specimen, not for propagation. Lalah, bound with your own belt to a trellis, has to watch them go. When the strap finally gives, she does not come to you first. She picks up a single noulith that was dropped in the dirt and wipes it clean on her sleeve, very slowly.",
+          "She sends her report to the Forum that night. It is short. It says that the crystal of her mother has been lost a second time and names who lost it. In Idyllshire the kind traveling healer hears the news and smiles, and goes on his way toward the forelands."
+        ],
+        "title": "Not for Propagation",
+        "reason": "Loifa caged you in your own art, took the crystal and labeled you"
+      },
+      "ja": {
+        "background": [
+          "ララー・ジンジャルはシャーレアンからやって来た。賢者の秘術を盗んで逃げた三人を追うためだ。彼女はあなたに、あなたを選んだソウルクリスタルと、まだ思うように飛ばせない賢具を託した。イディルシャイアの通りで、三人は旅の癒やし手を痛めつけていた。リーダー格のヴィエラ族の青年、ロイファは、二度と邪魔をするなと一度だけ警告した。",
+          "癒やし手によれば、彼らの狙いは聖モシャーヌ植物園にいまも生える禁制の薬草だという。大撤収以来うち捨てられた、シャーレアンの大植物園だ。ララーは三人に縄をかけるつもりでいる。館内は草に呑まれ、獣は気が荒い。道の果て、羊歯の茂みの中で、ロイファが仲間とともに待っていた。あなたの身につけたクリスタルを見て、顔色が変わる。警告はしたはずだ。"
+        ],
+        "defeat": [
+          "彼はあなたと同じ術を使い、あなたより上手に使った。あなたの賢具は、初めて巣立つ雛のようにまだふらついている。彼の賢具は四方から同時に来た。周りに障壁が張られたが、それはあなたのものではない。檻だった。「よそ見をするな」と、霜のように静かな声で言う。見るしかなかった。檻の中には、ほかに見るものなど何もない。",
+          "それから彼はクリスタルを取り上げた。癒やし手が棘を抜くように丁寧に。光にかざす。「これが、お前を選んだ？」。アンセルが笑った。マホードは笑わなかった。ロイファは長いこと、中の何かに耳を澄ますように石を指で回していたが、やがて自分の懐にしまった。「選び間違えたな」",
+          "三人はあなたを古い苗床に置いていった。かつてシャーレアン人が、本国では危なくて育てられない植物を育てていた場所だ。アンセルが冗談半分に、植物園の几帳面な書体で書いた札を襟に留めていく。「標本。繁殖不可」。あなたの帯で格子垣に縛られたララーは、彼らが去るのを見ているしかなかった。ようやく帯がほどけたとき、彼女はまずあなたのもとへは来なかった。土に落ちた賢具をひとつ拾い、袖でゆっくりと拭った。",
+          "その夜、彼女はフォルムへ報告を送った。短いものだった。母のクリスタルが二度目に失われたこと、そして誰が失ったのかが書いてあった。イディルシャイアでは、親切な旅の癒やし手がその噂を聞いて微笑み、高地のほうへ旅立っていった。"
+        ],
+        "title": "標本・繁殖不可",
+        "reason": "ロイファに賢術の檻へ閉じ込められ、クリスタルを奪われた"
+      },
+      "de": {
+        "background": [
+          "Lalah Jinjahl ist aus Sharlayan gekommen, um drei Flüchtige zu fassen, die die Geheimnisse der Weisen gestohlen haben. Dir hat sie einen Seelenkristall anvertraut, der dich erwählt hat, und Noulithen, die du kaum zu lenken gelernt hast. In Frohehalde habt ihr die drei dabei überrascht, wie sie auf offener Straße einen reisenden Heiler verprügelten. Ihr Anführer, ein junger Viera namens Loifa, hat dich gewarnt, ihnen nicht noch einmal in die Quere zu kommen.",
+          "Der Heiler glaubt, sie suchten verbotene Kräuter, die noch im Sankt Mocianne-Arboretum wachsen, dem großen Pflanzenhaus der Sharlayaner, seit dem Exodus verlassen. Lalah will sie in Ketten sehen. Die Hallen sind zugewuchert, die Tiere darin wild, und am Ende des Pfades wartet Loifa mit seinen Freunden zwischen den Farnen. Er sieht den Kristall an dir, und sein Gesicht verändert sich. Du bist gewarnt worden."
+        ],
+        "defeat": [
+          "Er benutzt deine eigene Kunst gegen dich, und er benutzt sie besser. Deine Noulithen torkeln noch wie Vögel beim ersten Flug. Seine kommen von vier Seiten zugleich, und als sich die Barriere um dich schließt, ist es nicht deine. Es ist ein Käfig. „Sieh mich an, wenn ich mit dir rede“, sagt er, ruhig wie Raureif, und du musst hinsehen, denn etwas anderes gibt es in dem Käfig nicht zu sehen.",
+          "Dann nimmt er den Kristall. Er tut es vorsichtig, wie ein Heiler einen Splitter zieht, und hält ihn ins Licht. „Der hat dich erwählt?“ Ancel lacht darüber. Mahaud nicht. Loifa dreht den Stein lange zwischen den Fingern, als horche er auf etwas darin, und steckt ihn dann in die eigene Tasche. „Schlechte Wahl.“",
+          "Sie lassen dich in den alten Saatbeeten liegen, wo die Sharlayaner einst Pflanzen zogen, die zu Hause zu gefährlich waren. Ancel heftet dir zum Spaß ein Schild an den Kragen, in der säuberlichen Schrift des Arboretums: Exemplar, nicht zur Vermehrung. Lalah, mit deinem eigenen Gürtel an ein Spalier gebunden, muss zusehen, wie sie gehen. Als der Riemen endlich nachgibt, kommt sie nicht zuerst zu dir. Sie hebt einen einzelnen Noulithen aus der Erde auf und wischt ihn am Ärmel ab, sehr langsam.",
+          "In der Nacht schickt sie ihren Bericht ans Forum. Er ist kurz. Darin steht, dass der Kristall ihrer Mutter ein zweites Mal verloren ging, und wer ihn verloren hat. In Frohehalde hört der freundliche reisende Heiler davon, lächelt und macht sich auf den Weg ins Vorland."
+        ],
+        "title": "Nicht zur Vermehrung",
+        "reason": "Loifa sperrte dich in deine eigene Kunst und nahm dir den Kristall"
+      },
+      "fr": {
+        "background": [
+          "Lalah Jinjahl est venue de Sharlayan traquer trois fugitifs qui ont volé les secrets des sages. Elle vous a confié un cristal d'âme qui vous a choisi, et des noulithes que vous savez à peine diriger. À Idyllée, vous avez surpris les trois en train de rouer de coups un guérisseur itinérant en pleine rue. Leur chef, un jeune Viéra du nom de Loifa, vous a prévenu de ne plus vous mettre en travers de leur route.",
+          "Le guérisseur pense qu'ils cherchent des herbes interdites qui poussent encore à l'Arboretum Sainte-Mocianne, la grande serre des Sharlayanais, abandonnée depuis l'exode. Lalah veut les voir aux fers. Les salles sont envahies de végétation, les bêtes y sont farouches, et au bout du sentier, parmi les fougères, Loifa attend avec ses amis. Il voit le cristal sur vous, et son visage change. On vous avait prévenu."
+        ],
+        "defeat": [
+          "Il retourne votre propre art contre vous, et il le pratique mieux. Vos noulithes vacillent encore comme des oisillons à leur premier envol. Les siens arrivent de quatre côtés à la fois, et quand la barrière se referme autour de vous, ce n'est pas la vôtre. C'est une cage. « Regarde-moi quand je te parle », dit-il, calme comme le givre, et vous n'avez pas le choix, car il n'y a rien d'autre à regarder dans la cage.",
+          "Puis il prend le cristal. Il le fait avec soin, comme un guérisseur retire une écharde, et le lève vers la lumière. « C'est toi qu'il a choisi ? » Ancel en rit. Mahaud, non. Loifa fait longtemps tourner la pierre entre ses doigts, comme s'il écoutait quelque chose à l'intérieur, puis la glisse dans sa propre poche. « Il s'est trompé. »",
+          "Ils vous laissent dans les anciennes planches de semis, là où les Sharlayanais cultivaient jadis des plantes trop dangereuses pour leur patrie. Ancel épingle à votre col, pour rire, une étiquette de la belle écriture de l'arboretum : spécimen, ne pas multiplier. Lalah, attachée à un treillage avec votre propre ceinture, doit les regarder partir. Quand la sangle cède enfin, ce n'est pas vers vous qu'elle va d'abord. Elle ramasse une noulithe tombée dans la terre et l'essuie sur sa manche, très lentement.",
+          "Elle envoie son rapport au Forum le soir même. Il est court. Il dit que le cristal de sa mère a été perdu une seconde fois, et par qui. À Idyllée, l'aimable guérisseur itinérant apprend la nouvelle, sourit, et reprend la route de l'avant-pays."
+        ],
+        "title": "Ne pas multiplier",
+        "reason": "Loifa vous a enfermé dans votre propre art et a pris le cristal"
+      },
+      "zh": {
+        "background": [
+          "菈菈·基恩加尔从萨雷安一路追来，要抓捕三个盗走贤者秘术的逃犯。她把一枚选中了你的灵魂水晶交给了你，还有一套你才刚学会驾驭的贤具。在田园郡的街上，你们撞见那三个人正在殴打一个游方的医者。领头的是个年轻的维埃拉族人，名叫罗伊法，他警告过你一次：别再挡他们的路。",
+          "医者认为，他们是冲着圣茉夏娜植物园里还在生长的禁药去的。那是萨雷安人的大植物园，自撤离之后便荒废了。菈菈想把他们统统铐起来。馆内草木疯长，野兽也凶，在小路的尽头，罗伊法和同伴们正等在蕨丛里。他看见了你身上的水晶，脸色变了。他是警告过你的。"
+        ],
+        "defeat": [
+          "他用的是和你一样的术，只是比你用得好。你的贤具还像头一回离巢的雏鸟一样摇摇晃晃，他的贤具却从四面同时飞来。等到你周围升起一道屏障，那屏障却不是你的，而是一只笼子。“我跟你说话的时候，看着我。”他说，语气平静得像霜。你只能看着他，因为笼子里没有别的东西可看。",
+          "然后他拿走了那枚水晶。他取得很小心，像医者拔一根刺，然后举到光下。“它选的是你？”安塞尔笑出了声，玛霍德没有笑。罗伊法把石头在指间转了很久，仿佛在倾听里面的什么声音，最后把它揣进了自己的口袋。“它选错了。”",
+          "他们把你留在了旧苗床里。从前，萨雷安人在这里栽培那些在本国种植太危险的植物。安塞尔半开玩笑地往你领口上别了一张标签，用的是植物园那种工整的字体：“标本，禁止繁育。”菈菈被你自己的腰带绑在花架上，只能眼看着他们离开。等皮带终于松开，她并没有先来看你，而是从泥里捡起一件掉落的贤具，用袖子慢慢地、慢慢地擦干净。",
+          "当天夜里，她给贤人会议寄去了报告。报告很短，写着她母亲的水晶第二次遗失了，也写明了是谁弄丢的。在田园郡，那位和善的游方医者听到了这个消息，笑了笑，朝高地那边上路了。"
+        ],
+        "title": "禁止繁育",
+        "reason": "罗伊法把你关进贤术的笼子，拿走了水晶，还给你挂了块标签"
+      }
+    }
+  },
+  {
+    "battles": [2147488703],
+    "note": "The Killing Art (reaper quest) - Orcus at the Dusk Vigil",
+    "text": {
+      "en": {
+        "background": [
+          "The voidsent Orcus was bound to Drusilla's family generations ago, and he has always been hungry. He has taken Arnegis. He has taken Drusilla herself. This morning a letter came to the Lemures' headquarters, written in her blood, inviting you to the Dusk Vigil, the frozen fort in Coerthas where a garrison once starved to death. Hermin wanted to bring the whole family. You told them to stay home.",
+          "So you came alone, with Drusilla's own scythe on your back, since a reaper is nothing without one. In the windswept hall at the top of the fort he has been waiting, and he has set a table. Drusilla lies against the wall, barely breathing. Orcus breathes in deeply and shivers with delight. Your fear, your anger, everything you have carried up the stairs: to him it all smells exactly right."
+        ],
+        "defeat": [
+          "He fights the way a cook beats an egg, briskly and without looking up. When you are down he claps his hands, and the meal begins, or at least the preparations do. He seats you at the head of the long table in the commander's chair, ties a napkin around your neck, arranges your arms, and walks around you twice, sniffing. Then he sits down opposite, picks up a knife and fork that are entirely for show, and frowns.",
+          "Something is wrong. He sniffs again. All that fear, all that splendid anger, and now that you are beaten, it has simply gone out of you like the warmth from a stove. You taste of nothing. He is furious. He sends you back. He actually tells the empty chair beside him that he wishes to speak to the kitchen, and then, since there is no kitchen, he takes it out on the furniture.",
+          "Drusilla watches from the wall. He sits you on her lap, so that she can see what her family's power was entrusted to, and leaves you there for a night while he sulks in the rafters. She speaks to you once, toward morning, very quietly. It is not comfort. It is your name, pronounced correctly at last, as one says a name over a grave.",
+          "He eats her instead, since she has kept her fear, and so is better company. The scythe he takes with him as a fork. Hermin waits three days at headquarters with the door open. On the fourth, the Lemures leave Ul'dah in small groups and scatter, and no one ever learns where the last of the reapers went, or what he is hungry for next."
+        ],
+        "title": "Sent Back to the Kitchen",
+        "reason": "Orcus set the table, tasted you, found you bland and sent you back"
+      },
+      "ja": {
+        "background": [
+          "妖異オルクスは、何代も前にドルシラの一族と結ばれた。そしていつも、腹を空かせていた。アーンギスを奪った。ドルシラ本人も奪った。今朝、レムレースのオフィスに手紙が届いた。彼女の血で書かれていて、ダスクヴィジルへの招待状だった。かつて守備隊が飢え死にした、クルザスの凍てついた砦だ。ヘルミンは一家総出で行くと言った。あなたは、家に残れと言った。",
+          "だから、ひとりで来た。背にはドルシラの大鎌。大鎌のない鎌使いは、ものの数にも入らないからだ。砦の上、風の吹き抜ける広間で、彼は待っていた。食卓まで用意して。ドルシラは壁にもたれ、かすかに息をしている。オルクスは深く息を吸い、うっとりと身を震わせた。恐れも、怒りも、階段を上りながら抱えてきたすべてが、ちょうど食べ頃の匂いをさせていた。"
+        ],
+        "defeat": [
+          "料理人が卵を溶くように、手早く、顔も上げずに彼は戦った。あなたが倒れると手を叩く。食事の始まりだ。少なくとも、その支度の。長い食卓の上座、守備隊長の椅子に座らされ、首にナプキンを巻かれ、腕の置き方を整えられる。彼は匂いを嗅ぎながら、あなたの周りを二度回った。それから向かいに腰を下ろし、飾りでしかないナイフとフォークを手に取って、眉をひそめた。",
+          "何かがおかしい。もう一度嗅ぐ。あれほどの恐れ、あれほど見事な怒りが、負けた途端、竈の火が落ちたように抜けてしまっている。何の味もしない。彼は激怒した。突き返した。隣の空いた椅子に向かって、本当に「料理長を呼べ」と言い、料理長などいないとわかると、家具に当たり散らした。",
+          "ドルシラは壁際から見ていた。一族の力が誰に託されたのかをよく見せようと、オルクスはあなたを彼女の膝の上に座らせ、自分は梁の上でふて腐れたまま一晩放っておいた。明け方近く、彼女が一度だけ、ごく小さな声で口をきいた。慰めではない。あなたの名前だった。ようやく正しく発音された名前。墓前で名を呼ぶときの、あの言い方だった。",
+          "代わりに、オルクスは彼女を食べた。恐れを失わずにいたぶん、よほどましな相手だったのだ。大鎌はフォーク代わりに持っていった。ヘルミンはオフィスの扉を開け放したまま三日待った。四日目、レムレースは少人数ずつウルダハを離れて散り散りになり、最後の鎌使いがどこへ行ったのか、次に何に飢えているのか、知る者はいない。"
+        ],
+        "title": "料理長を呼べ",
+        "reason": "オルクスに食卓へ座らされ、味がしないと突き返された"
+      },
+      "de": {
+        "background": [
+          "Der Nichtsgesandte Orcus wurde vor Generationen an Drusillas Familie gebunden, und er war immer hungrig. Er hat Arnegis geholt. Er hat Drusilla selbst geholt. Heute Morgen kam ein Brief ins Hauptquartier der Lemuren, mit ihrem Blut geschrieben, eine Einladung zur Abendrot-Wacht, der vereisten Festung in Coerthas, in der einst eine Besatzung verhungerte. Hermin wollte die ganze Familie mitbringen. Du hast ihnen gesagt, sie sollen zu Hause bleiben.",
+          "Also bist du allein gekommen, Drusillas eigene Sense auf dem Rücken, denn ohne Sense ist ein Schnitter nichts. In der zugigen Halle oben in der Festung hat er gewartet, und er hat den Tisch gedeckt. Drusilla liegt an der Wand und atmet kaum. Orcus holt tief Luft und erschauert vor Wonne. Deine Angst, deine Wut, alles, was du die Treppe heraufgetragen hast: Für ihn riecht es genau richtig."
+        ],
+        "defeat": [
+          "Er kämpft, wie ein Koch Eier schlägt, flink und ohne aufzusehen. Als du am Boden liegst, klatscht er in die Hände, und das Mahl beginnt, oder wenigstens die Vorbereitungen. Er setzt dich ans Kopfende der langen Tafel, auf den Stuhl des Kommandanten, bindet dir eine Serviette um, richtet deine Arme und umkreist dich zweimal schnuppernd. Dann setzt er sich gegenüber, nimmt Messer und Gabel, die bloß Dekoration sind, und runzelt die Stirn.",
+          "Etwas stimmt nicht. Er schnuppert noch einmal. All die Angst, all die prachtvolle Wut, und jetzt, wo du besiegt bist, ist sie einfach aus dir entwichen wie die Wärme aus einem Ofen. Du schmeckst nach nichts. Er tobt. Er lässt dich zurückgehen. Er sagt tatsächlich zu dem leeren Stuhl neben sich, er wünsche den Küchenchef zu sprechen, und da es keinen gibt, lässt er es an den Möbeln aus.",
+          "Drusilla sieht von der Wand aus zu. Er setzt dich ihr auf den Schoß, damit sie sieht, wem die Kraft ihrer Familie anvertraut wurde, und lässt dich dort eine Nacht lang, während er im Gebälk schmollt. Gegen Morgen spricht sie einmal mit dir, ganz leise. Es ist kein Trost. Es ist dein Name, endlich richtig ausgesprochen, so, wie man einen Namen am Grab sagt.",
+          "Er isst stattdessen sie, denn sie hat ihre Angst behalten und ist darum die bessere Gesellschaft. Die Sense nimmt er als Gabel mit. Hermin wartet drei Tage bei offener Tür im Hauptquartier. Am vierten verlassen die Lemuren Ul'dah in kleinen Gruppen und zerstreuen sich, und niemand erfährt je, wohin der letzte der Schnitter ging oder worauf er als Nächstes Hunger hat."
+        ],
+        "title": "Zurück in die Küche",
+        "reason": "Orcus deckte den Tisch, kostete dich und ließ dich zurückgehen"
+      },
+      "fr": {
+        "background": [
+          "La créature du néant Orcus a été liée à la famille de Drusilla il y a des générations, et elle a toujours eu faim. Elle a pris Arnegis. Elle a pris Drusilla elle-même. Ce matin, une lettre est arrivée au repaire des Lémures, écrite avec son sang, qui vous invitait à la Vigile du Crépuscule, le fort gelé du Coerthas où une garnison est jadis morte de faim. Hermin voulait emmener toute la famille. Vous leur avez dit de rester.",
+          "Vous êtes donc venu sans eux, la faux de Drusilla sur le dos, car un faucheur n'est rien sans la sienne. Dans la salle battue par les vents, tout en haut du fort, il attendait, et il a mis la table. Drusilla gît contre le mur et respire à peine. Orcus inspire profondément et frissonne de délice. Votre peur, votre colère, tout ce que vous avez porté jusqu'en haut des marches : pour lui, cela sent exactement comme il faut."
+        ],
+        "defeat": [
+          "Il se bat comme un cuisinier bat un œuf, vivement et sans lever les yeux. Quand vous êtes à terre, il frappe dans ses mains, et le repas commence, ou du moins les préparatifs. Il vous installe au bout de la longue table, dans le fauteuil du commandant, vous noue une serviette autour du cou, dispose vos bras, et tourne deux fois autour de vous en reniflant. Puis il s'assoit en face, prend un couteau et une fourchette qui ne sont là que pour le décor, et fronce les sourcils.",
+          "Quelque chose ne va pas. Il renifle encore. Toute cette peur, toute cette splendide colère, et maintenant que vous avez perdu, tout s'en est allé comme la chaleur d'un poêle éteint. Vous n'avez aucun goût. Il est furieux. Il renvoie le plat. Il dit véritablement à la chaise vide à côté de lui qu'il souhaite parler au chef, et comme il n'y a pas de chef, il s'en prend aux meubles.",
+          "Drusilla regarde depuis le mur. Il vous assoit sur ses genoux, pour qu'elle voie à qui le pouvoir de sa famille a été confié, et vous y laisse une nuit entière pendant qu'il boude dans les poutres. Vers le matin, elle vous parle une fois, tout bas. Ce n'est pas un réconfort. C'est votre nom, prononcé correctement enfin, comme on dit un nom sur une tombe.",
+          "C'est elle qu'il mange à la place, car elle a gardé sa peur et lui fait meilleure compagnie. Il emporte la faux en guise de fourchette. Hermin attend trois jours au repaire, porte ouverte. Le quatrième, les Lémures quittent Ul'dah par petits groupes et se dispersent, et personne ne sait jamais où est parti le dernier des faucheurs, ni de quoi il aura faim la prochaine fois."
+        ],
+        "title": "Retour en cuisine",
+        "reason": "Orcus a mis la table, vous a goûté, vous a trouvé fade"
+      },
+      "zh": {
+        "background": [
+          "妖异奥迦斯好几代以前就和德鲁西拉的家族绑在了一起，而且它一直都饿着。它带走了阿恩吉斯，又带走了德鲁西拉本人。今天早上，夜游魂总部收到一封信，是用她的血写的，邀你去暮卫塔。那是库尔札斯一座冰封的堡垒，从前有一整支守备队在那里活活饿死。赫尔敏想把全家都带上，你叫他们留在家里。",
+          "所以你是一个人来的，背上背着德鲁西拉的镰刀，因为没有镰刀的镰刀手什么也不是。在堡垒顶上那间穿堂风呼啸的大厅里，它早就等着了，连餐桌都摆好了。德鲁西拉靠在墙边，气息微弱。奥迦斯深深吸了一口气，陶醉得浑身发抖。你的恐惧，你的愤怒，你一路扛上楼来的一切，在它闻来，火候正好。"
+        ],
+        "defeat": [
+          "它打起架来就像厨子打蛋，又快又利落，头也不抬。等你倒下，它拍了拍手，宴席开始了，至少是开始备菜了。它让你坐在长桌的上首，坐在守备队长的椅子上，往你脖子上系了块餐巾，把你的胳膊摆好，绕着你嗅了两圈。然后它在对面坐下，拿起纯属摆设的刀叉，皱起了眉头。",
+          "不对劲。它又嗅了嗅。那么多的恐惧，那么出色的愤怒，可你一输，它们就像灶膛熄了火一样，全从你身上散掉了。你什么味道都没有。它勃然大怒，要求退菜，居然真的对着身边的空椅子说要见主厨。既然没有主厨，它就拿家具撒气。",
+          "德鲁西拉在墙边看着。为了让她看清自家的力量到底托付给了什么人，奥迦斯把你放在她的膝上，自己蹲到房梁上生了一夜闷气。天快亮时，她对你说了一句话，声音很轻。那不是安慰，是你的名字，她终于念对了，就像在坟前念出一个名字那样。",
+          "后来它吃掉的是她。她始终没有失去恐惧，所以比你像样得多。那把镰刀，它拿去当了叉子。赫尔敏在总部敞着门等了三天。第四天，夜游魂们三三两两地离开了乌尔达哈，各奔东西。最后一个镰刀手去了哪里，下一回又饿着想吃什么，再也没有人知道。"
+        ],
+        "title": "退回厨房",
+        "reason": "奥迦斯摆好餐桌尝了尝你，嫌没味道，要求退菜"
+      }
+    }
+  },
+  {
+    "battles": [2147488704],
+    "note": "Life Ephemeral, Path Eternal (sage quest) - Guildivain with the enthralled Mahaud and Ancel, at the Hundred Throes",
+    "text": {
+      "en": {
+        "background": [
+          "Faldrinet, the kind traveling healer, was never kind. His name is Guildivain, and he is the Sharlayan who made Loifa, Mahaud and Ancel into what they are, testing the sage's art on the flesh of children who had no one to miss them. Loifa's friends are in his hands again. Loifa is at your side now, and so is Lalah, who has stitched you a set of garments to keep your mind your own.",
+          "His lair is a cave below the Hundred Throes in the Dravanian forelands. He greets you as a host greets students. He is delighted to have so many fine specimens at once, and to prove it he sets Mahaud and Ancel on you, their eyes empty and their strength far beyond anything a body should hold. Somewhere behind them he takes out a notebook. This is to be a test of strength, he says, and he would like the numbers to be clean."
+        ],
+        "defeat": [
+          "You are trying not to hurt them, and they are not trying anything at all. That is the difference, and he writes it down. Ancel's fist puts you into the cave wall. Mahaud's fire holds you there. Then Guildivain sheds his gentle shape like a coat and comes down to finish the measurement himself, and what wears his voice now has too many hands and all of them are curious.",
+          "“Do not move,” he says, kindly, as a physician does. You could not if you wished. He takes your pulse in several places. He tests your reflexes with a little silver hammer and is disappointed by them. He reads the strength of your arm off a scale and says the figure aloud for Loifa to hear, and then, because he is fair, he says Loifa's. The warding charm that Lalah stitched for you he unpicks from your sleeve and keeps, for further study.",
+          "At the end he writes a single line, underlines it twice, and shows it to you: benchmark, below expectations. You will be useful after all, he explains, as the baseline against which the others are measured. Every improvement in them will be counted in multiples of you. He has you laid on a shelf among the jars, labeled with the date, where it is cool.",
+          "Loifa is taken alive, which is the worst thing that could happen to him. Lalah gets out, alone, and reaches Idyllshire after four days. The Forum receives her report politely and files it next to some others about the same man. In a cave in the forelands the experiments go on, and every new result is entered in the notebook as so many times the strength of the Warrior of Light."
+        ],
+        "title": "Below Expectations",
+        "reason": "Guildivain measured you and made you the baseline for his experiments"
+      },
+      "ja": {
+        "background": [
+          "親切な旅の癒やし手ファルドリネは、初めから親切などではなかった。本当の名はギルディヴァン。ロイファもマホードもアンセルも、この男の手で今の姿にされた。いなくなっても誰も探さない子供たちの体で、賢術を試したのだ。ロイファの仲間ふたりは、再び男の手に落ちている。いまロイファはあなたの隣にいる。ララーもいる。心を奪われぬよう、あなたのために術を縫い込んだ服を仕立ててくれた。",
+          "根城は、高地ドラヴァニアの悲嘆の飛泉の下にある洞窟だった。男は教師が生徒を迎えるようにあなたを出迎えた。上等な検体がこんなに揃うとは、と喜んで、それを確かめるべくマホードとアンセルをけしかけてくる。ふたりの目は虚ろで、その力は体が持ちこたえられる域をとうに越えていた。その後ろで、男は手帳を取り出す。これは強度試験です、数値はきれいに取りたいので、と彼は言った。"
+        ],
+        "defeat": [
+          "あなたはふたりを傷つけまいとし、ふたりは何もしようとしていなかった。差はそこにあり、男はそれを書き留めた。アンセルの拳で洞窟の壁へめり込み、マホードの炎でそこに縫いとめられる。それからギルディヴァンは、穏やかな姿を外套のように脱ぎ捨て、自ら測定の仕上げに下りてきた。いまその声で喋っているものには手が多すぎ、そのどれもが好奇心に満ちていた。",
+          "「動かないで」と、医者のように優しく言う。動きたくても動けない。脈をあちこちで取られる。小さな銀の槌で反射を調べられ、がっかりされる。腕の力を目盛りで読み、ロイファに聞こえるように数字を口にする。公平を期して、ロイファの数字も。ララーが袖に縫い込んでくれた守りの術は糸をほどいて抜き取られ、今後の研究のためにと持っていかれた。",
+          "最後に彼は一行だけ書き、二重線を引いて、あなたに見せた。「基準値。期待以下」。それでも役には立つのだと、彼は説明する。ほかの検体を測るための基準になるのだ。彼らが向上すれば、その分はあなたの何倍、と数えられる。あなたは瓶の並ぶ涼しい棚に寝かされ、日付の札を付けられた。",
+          "ロイファは生け捕りにされた。彼にとって、これ以上の不幸はない。ララーはひとりで逃げ延び、四日かけてイディルシャイアに辿り着いた。フォルムは報告を丁重に受け取り、同じ男についての何通かの報告の隣に綴じた。高地の洞窟では実験が続く。新しい結果が出るたび、手帳には「光の戦士の何倍」と書き込まれていく。"
+        ],
+        "title": "基準値、期待以下",
+        "reason": "ギルディヴァンに測定され、実験の基準値として棚に置かれた"
+      },
+      "de": {
+        "background": [
+          "Faldrinet, der freundliche reisende Heiler, war nie freundlich. Er heißt Guildivain, und er ist der Sharlayaner, der Loifa, Mahaud und Ancel zu dem gemacht hat, was sie sind. Er erprobte die Kunst der Weisen am Fleisch von Kindern, die niemand vermissen würde. Loifas Freunde sind wieder in seiner Gewalt. Loifa steht jetzt an deiner Seite und Lalah ebenso, die dir Gewänder genäht hat, damit dein Geist dir gehört.",
+          "Sein Unterschlupf ist eine Höhle unterhalb des Hundertfachen Schreis im Dravanischen Vorland. Er begrüßt dich wie ein Lehrer seine Schüler. Er freut sich, so viele schöne Exemplare auf einmal zu haben, und um es zu zeigen, hetzt er Mahaud und Ancel auf dich, die Augen leer, die Kräfte weit über dem, was ein Körper fassen sollte. Irgendwo hinter ihnen zieht er ein Notizbuch hervor. Das solle eine Belastungsprobe werden, sagt er, und er hätte gern saubere Zahlen."
+        ],
+        "defeat": [
+          "Du versuchst, ihnen nicht wehzutun, und sie versuchen gar nichts. Das ist der Unterschied, und er schreibt ihn auf. Ancels Faust treibt dich in die Höhlenwand. Mahauds Feuer hält dich dort fest. Dann streift Guildivain seine sanfte Gestalt ab wie einen Mantel und kommt herab, um die Messung selbst abzuschließen. Was jetzt mit seiner Stimme spricht, hat zu viele Hände, und alle sind neugierig.",
+          "„Nicht bewegen“, sagt er freundlich, wie ein Arzt. Du könntest es nicht, selbst wenn du wolltest. Er fühlt dir an mehreren Stellen den Puls. Er prüft deine Reflexe mit einem kleinen silbernen Hammer und ist enttäuscht. Er liest die Kraft deines Arms auf einer Skala ab und sagt die Zahl laut, damit Loifa sie hört, und dann, weil er gerecht ist, Loifas Zahl. Den Schutzzauber, den Lalah dir in den Ärmel genäht hat, trennt er heraus und behält ihn, zur weiteren Untersuchung.",
+          "Am Ende schreibt er eine einzige Zeile, unterstreicht sie zweimal und zeigt sie dir: Referenzwert, unter den Erwartungen. Nützlich seist du dennoch, erklärt er, als Nullpunkt, an dem man die anderen misst. Jeder Fortschritt bei ihnen wird in Vielfachen von dir gezählt. Er lässt dich in ein Regal zwischen die Gläser legen, mit Datum beschriftet, wo es kühl ist.",
+          "Loifa wird lebend gefangen, und Schlimmeres konnte ihm nicht geschehen. Lalah entkommt allein und erreicht nach vier Tagen Frohehalde. Das Forum nimmt ihren Bericht höflich entgegen und legt ihn zu einigen anderen über denselben Mann. In einer Höhle im Vorland gehen die Versuche weiter, und jedes neue Ergebnis wird im Notizbuch eingetragen: so und so viel mal die Stärke des Kriegers des Lichts."
+        ],
+        "title": "Unter den Erwartungen",
+        "reason": "Guildivain vermaß dich und machte dich zum Nullpunkt seiner Versuche"
+      },
+      "fr": {
+        "background": [
+          "Faldrinet, l'aimable guérisseur itinérant, n'a jamais été aimable. Il s'appelle Guildivain, et c'est le Sharlayanais qui a fait de Loifa, Mahaud et Ancel ce qu'ils sont, en éprouvant l'art des sages sur la chair d'enfants que personne ne chercherait. Les amis de Loifa sont de nouveau entre ses mains. Loifa se tient désormais à vos côtés, avec Lalah, qui vous a cousu des vêtements pour que votre esprit reste le vôtre.",
+          "Son repaire est une grotte sous les Cent Râles, dans l'Avant-pays dravanien. Il vous accueille comme un maître accueille ses élèves. Il est ravi d'avoir tant de beaux spécimens à la fois, et pour le prouver, il lâche sur vous Mahaud et Ancel, les yeux vides, la force bien au-delà de ce qu'un corps devrait contenir. Quelque part derrière eux, il sort un carnet. Ce sera un essai de résistance, dit-il, et il aimerait des chiffres propres."
+        ],
+        "defeat": [
+          "Vous essayez de ne pas leur faire de mal, et eux n'essaient rien du tout. Toute la différence est là, et il la note. Le poing d'Ancel vous enfonce dans la paroi. Le feu de Mahaud vous y maintient. Puis Guildivain se défait de sa douce apparence comme d'un manteau et descend achever la mesure lui-même. Ce qui parle maintenant avec sa voix a trop de mains, et toutes sont curieuses.",
+          "« Ne bougez pas », dit-il gentiment, comme un médecin. Vous ne le pourriez pas, même en le voulant. Il prend votre pouls en plusieurs endroits. Il teste vos réflexes avec un petit marteau d'argent et en est déçu. Il lit la force de votre bras sur une échelle et annonce le chiffre à voix haute pour que Loifa l'entende, puis, par souci d'équité, celui de Loifa. Le charme protecteur que Lalah avait cousu dans votre manche, il le découd et le garde, pour étude.",
+          "À la fin, il écrit une seule ligne, la souligne deux fois et vous la montre : valeur de référence, en dessous des attentes. Vous serez tout de même utile, explique-t-il, comme base à laquelle on mesurera les autres. Chacun de leurs progrès sera compté en multiples de vous. Il vous fait coucher sur une étagère parmi les bocaux, au frais, avec une étiquette datée.",
+          "Loifa est pris vivant, ce qui est bien le pire qui pouvait lui arriver. Lalah s'échappe seule et atteint Idyllée au bout de quatre jours. Le Forum reçoit poliment son rapport et le range avec quelques autres concernant le même homme. Dans une grotte de l'avant-pays, les expériences continuent, et chaque nouveau résultat s'inscrit au carnet en tant de fois la force du Guerrier de la Lumière."
+        ],
+        "title": "En dessous des attentes",
+        "reason": "Guildivain vous a mesuré et fait de vous l'étalon de ses expériences"
+      },
+      "zh": {
+        "background": [
+          "那位和善的游方医者法尔德里内，从来就不和善。他的真名叫吉尔迪万，正是这个萨雷安人把罗伊法、玛霍德和安塞尔变成了现在的样子。他拿那些丢了也没人找的孩子的身体来试验贤者之术。罗伊法的两个伙伴又落进了他的手里。如今罗伊法站在你身边，菈菈也在，她还为你缝制了一套施过法术的衣服，好让你的心神不被夺走。",
+          "他的老巢在龙堡参天高地悲叹飞泉下面的一个山洞里。他像先生迎接学生一样迎接你们，为一下子凑齐了这么多上好的样本高兴得不得了。为了证明这一点，他让玛霍德和安塞尔扑了上来。两人目光空洞，力气远远超出一具肉身该有的限度。在他们身后，他掏出了一本笔记。他说，这是一场强度测试，希望数据能干净些。"
+        ],
+        "defeat": [
+          "你在设法不伤到他们，而他们根本什么都没在想。差别就在这里，他把它记了下来。安塞尔一拳把你砸进了洞壁，玛霍德的火焰把你钉在那里。随后，吉尔迪万像脱外套一样褪去了那副温和的外表，亲自下来完成测量。如今用他的嗓音说话的那个东西，手实在太多了，而每一只都充满了好奇。",
+          "“请别动。”他像医生一样温和地说。就算想动，你也动不了。他在好几处给你把脉，又拿一只小银锤测你的反射，看样子很失望。他从刻度上读出你手臂的力量，故意大声报出数字让罗伊法听见，然后，为了公平起见，又报了罗伊法的。菈菈缝在你袖口里的护身术式，被他一针一线地拆出来收好，说是留待日后研究。",
+          "最后，他只写了一行字，在底下画了两道线，拿给你看：“基准值，低于预期。”他解释说，你终究还是有用的，可以当作衡量其他样本的基准。往后他们每进步一点，都要按你的多少倍来计算。他叫人把你放到一排瓶罐中间的架子上，那里阴凉，还贴上了日期。",
+          "罗伊法被活捉了，对他来说，这是最坏的结局。菈菈独自逃了出来，四天后才回到田园郡。贤人会议客客气气地收下了她的报告，和另外几份关于同一个人的报告归在了一起。高地的山洞里，实验仍在继续。每出一个新结果，笔记本上就写下一句：相当于光之战士的若干倍。"
+        ],
+        "title": "低于预期",
+        "reason": "吉尔迪万给你做了全套测量，把你定为实验的基准值"
+      }
+    }
+  },
+  {
+    "battles": [2147483726],
+    "note": "the Tower of Zot, final boss - the Magus Sisters (Cinduruva, Minduruva, Sanduruva)",
+    "text": {
+      "en": {
+        "background": [
+          "On the island of Narunnair, off Thavnair, the Telophoroi have raised a black tower, and the people of the coast have vanished into it. Nidhana's friends are inside, and many others: they are drained of aether to summon primals again and again, until nothing is left of them. With warding scales from Vrtra's alchemists against the tower's spells, the Scions have split up, half to keep the prisoners alive, half to cut the tower's heart out.",
+          "Two of its guardians have already fallen to you on the way up. At the top they are waiting again, together now, and with the third: the Magus Sisters, three Manusya from the old tales of Thavnair, made real out of stolen prayer. They squabble like sisters. They also fight like sisters, which is to say that each always knows where the other two will be."
+        ],
+        "defeat": [
+          "They have a move they do together, the three of them, with a lot of shrieking and pointing. You have seen it twice and can dodge it, and the third time it is not the move but something they made up on the spot, which is worse. When you fall, the eldest catches you, the youngest kicks you, and the one in between says, “Mine.” That starts it.",
+          "It is a quarrel that goes back to before the tower existed, older than any of them. Who struck the last blow. Who gets to keep you. They pull you between them by the arms and the hair and the belt, and when that solves nothing they decide it the old way, by a game. You are the rope. Then you are the ball. Then they make you a sort of doll, and dress you in each other's colors, and argue whose turn it is to brush you.",
+          "Below, the prisoners in the walls feel the tower drink harder, because the sisters are happy, and happy sisters are hungry. Y'shtola, holding a dying man's hand, looks up at the ceiling and knows. Thancred calls the retreat. The scales are spent by then. The boat leaves with fewer people than it brought.",
+          "The sisters keep you. They sit you between them on the parapet in the evenings, so that the coast of Thavnair can see what came to save it. One holds a parasol over you, because it is only polite. Nidhana stands on the beach every day with her hamsa, looking up, and every day there are fewer lights in the windows of the tower."
+        ],
+        "title": "The Sisters' Doll",
+        "reason": "The Magus Sisters fought over you and kept you as their shared doll"
+      },
+      "ja": {
+        "background": [
+          "サベネア島の沖、ナルネア島に、終末の使徒が黒い塔を建てた。沿岸の人々は、その中へ消えていった。ニッダーナの友人たちも、ほかの大勢も中にいる。蛮神を何度も何度も呼ぶために、何も残らなくなるまでエーテルを搾り取られているのだ。ヴリトラの錬金術師たちがくれた霊鱗で塔の呪いを防ぎつつ、暁の面々は二手に分かれた。半分は囚われた人々の命をつなぐために。半分は塔の心臓をえぐり出すために。",
+          "番人のうちふたりは、登ってくる途中であなたが倒した。だが頂で、彼女たちはまた待っていた。今度は三人揃って。メーガス三姉妹。サベネアの古い言い伝えに出てくるマヌシャが、奪われた祈りから形を得たものだ。姉妹らしく口喧嘩をする。そして姉妹らしく戦う。つまり、ほかのふたりがどこにいるか、いつでもわかっている。"
+        ],
+        "defeat": [
+          "三人揃ってやる決め技があるらしい。金切り声を上げ、指をさして。二度見たので避けられる。三度目は決め技ではなく、その場で思いついた別の何かで、そちらのほうが悪かった。あなたが倒れると、長女が受け止め、末娘が蹴り、真ん中が「あたしの」と言った。それが始まりだった。",
+          "塔ができるより前から、三人の誰よりも古くから続いている喧嘩だった。最後の一撃を入れたのは誰か。持って帰っていいのは誰か。腕を、髪を、帯を掴んで引っ張り合い、それで片がつかないとなると、昔ながらのやり方で決めることにした。遊びだ。あなたは綱になった。次は球になった。それから人形のようなものにされ、互いの色の服を着せられ、誰が梳かす番かで揉めた。",
+          "下では、壁に塗り込められた人々が、塔の吸い上げる力が強まるのを感じていた。姉妹が楽しんでいるからだ。楽しい姉妹は、腹が減る。死にかけた男の手を握っていたヤ・シュトラは、天井を見上げて悟った。サンクレッドが撤退を命じる。そのときにはもう、霊鱗は使い果たされていた。舟は、来たときより少ない人数を乗せて離れていった。",
+          "姉妹はあなたを手放さなかった。夕方になると、救いに来た者がどうなったか、サベネアの海岸からよく見えるように、胸壁の上で三人の間に座らせる。礼儀として、ひとりが日傘を差しかけてくれた。ニッダーナは毎日ハンサを連れて浜に立ち、塔を見上げる。塔の窓の灯りは、日ごとに減っていった。"
+        ],
+        "title": "三姉妹の人形",
+        "reason": "メーガス三姉妹に取り合いをされ、三人共有の人形にされた"
+      },
+      "de": {
+        "background": [
+          "Auf der Insel Narunnair vor Thavnair haben die Telophoroi einen schwarzen Turm errichtet, und die Menschen der Küste sind darin verschwunden. Nidhanas Freunde sind dort, und viele andere: Man saugt ihnen den Äther aus, um wieder und wieder Primae zu beschwören, bis nichts mehr von ihnen übrig ist. Mit den Seelenwächtern von Vrtras Alchemisten gegen die Zauber des Turms hat sich der Bund der Morgenröte geteilt, die eine Hälfte, um die Gefangenen am Leben zu halten, die andere, um dem Turm das Herz herauszuschneiden.",
+          "Zwei seiner Wächterinnen hast du auf dem Weg nach oben schon bezwungen. Auf der Spitze warten sie wieder, diesmal gemeinsam und mit der dritten: die Magus-Schwestern, drei Manusya aus den alten Sagen von Thavnair, aus geraubtem Gebet zum Leben erweckt. Sie zanken wie Schwestern. Sie kämpfen auch wie Schwestern, das heißt, jede weiß immer, wo die beiden anderen sein werden."
+        ],
+        "defeat": [
+          "Sie haben einen Kniff, den sie zu dritt machen, mit viel Gekreisch und Gezeige. Zweimal hast du ihn gesehen und kannst ihm ausweichen, und beim dritten Mal ist es nicht der Kniff, sondern etwas, das ihnen gerade eingefallen ist, und das ist schlimmer. Als du fällst, fängt dich die Älteste auf, die Jüngste tritt dich, und die mittlere sagt: „Meins.“ Damit geht es los.",
+          "Es ist ein Streit, der älter ist als der Turm, älter als jede von ihnen. Wer den letzten Schlag getan hat. Wer dich behalten darf. Sie zerren dich an Armen, Haaren und Gürtel hin und her, und als das nichts entscheidet, regeln sie es auf die alte Art, mit einem Spiel. Du bist das Seil. Dann bist du der Ball. Dann machen sie eine Art Puppe aus dir, ziehen dir die Farben der jeweils anderen an und streiten, wer dich als Nächste kämmen darf.",
+          "Unten spüren die Gefangenen in den Wänden, wie der Turm stärker saugt, denn die Schwestern sind vergnügt, und vergnügte Schwestern sind hungrig. Y'shtola hält die Hand eines Sterbenden, blickt zur Decke und weiß es. Thancred befiehlt den Rückzug. Die Seelenwächter sind da schon aufgebraucht. Das Boot legt mit weniger Leuten ab, als es gebracht hat.",
+          "Die Schwestern behalten dich. Abends setzen sie dich zwischen sich auf die Brüstung, damit die Küste von Thavnair sieht, was zu ihrer Rettung gekommen ist. Eine hält einen Sonnenschirm über dich, aus Höflichkeit. Nidhana steht jeden Tag mit ihrem Hamsa am Strand und schaut hinauf, und jeden Tag brennen weniger Lichter in den Fenstern des Turms."
+        ],
+        "title": "Die Puppe der Schwestern",
+        "reason": "Die Magus-Schwestern stritten um dich und behielten dich als Puppe"
+      },
+      "fr": {
+        "background": [
+          "Sur l'île de Narunnair, au large de Thavnair, les Télophores ont dressé une tour noire, et les gens de la côte y ont disparu. Les amis de Nidhana sont à l'intérieur, et bien d'autres : on les vide de leur éther pour invoquer des Primordiaux encore et encore, jusqu'à ce qu'il ne reste rien d'eux. Munis des écailles garde-âme des alchimistes de Vrtra contre les sortilèges de la tour, les Héritiers se sont séparés : la moitié pour garder les prisonniers en vie, l'autre pour arracher le cœur de la tour.",
+          "Deux de ses gardiennes sont déjà tombées sous vos coups pendant l'ascension. Au sommet, elles attendent de nouveau, ensemble cette fois, avec la troisième : les sœurs Magus, trois Manusya des vieux contes de Thavnair, nées de prières volées. Elles se chamaillent comme des sœurs. Elles se battent aussi comme des sœurs, c'est-à-dire que chacune sait toujours où seront les deux autres."
+        ],
+        "defeat": [
+          "Elles ont une botte qu'elles exécutent à trois, avec force cris et doigts pointés. Vous l'avez vue deux fois et savez l'esquiver ; la troisième fois, ce n'est pas la botte, mais une idée qui leur vient sur le moment, et c'est pire. Quand vous tombez, l'aînée vous rattrape, la cadette vous donne un coup de pied, et celle du milieu dit : « À moi. » C'est ainsi que tout commence.",
+          "C'est une querelle plus vieille que la tour, plus vieille qu'aucune d'elles. Qui a porté le dernier coup. Qui a le droit de vous garder. Elles vous tirent entre elles par les bras, les cheveux, la ceinture, et comme cela ne règle rien, elles tranchent à l'ancienne, par un jeu. Vous êtes la corde. Puis vous êtes la balle. Puis elles font de vous une sorte de poupée, vous habillent aux couleurs des autres et se disputent pour savoir à qui le tour de vous coiffer.",
+          "En bas, les prisonniers emmurés sentent la tour boire plus fort, car les sœurs s'amusent, et des sœurs qui s'amusent ont faim. Y'shtola, qui tient la main d'un mourant, lève les yeux vers le plafond et comprend. Thancred sonne la retraite. Les écailles sont épuisées. La barque repart avec moins de monde qu'à l'aller.",
+          "Les sœurs vous gardent. Le soir, elles vous assoient entre elles sur le parapet, pour que la côte de Thavnair voie ce qui était venu la sauver. L'une tient une ombrelle au-dessus de vous, par politesse. Nidhana se tient chaque jour sur la plage avec son hamsa, les yeux levés, et chaque jour il y a moins de lumières aux fenêtres de la tour."
+        ],
+        "title": "La poupée des trois sœurs",
+        "reason": "Les sœurs Magus se sont disputé votre corps et en ont fait leur poupée"
+      },
+      "zh": {
+        "background": [
+          "在萨维奈岛外海的纳茹奈岛上，终末使徒立起了一座黑塔，沿海的居民一个个消失在了里面。尼答娜的朋友们在里面，还有许许多多别的人。他们的以太被一遍遍抽干，用来召唤一个又一个蛮神，直到什么也不剩。拂晓众人带着弗栗多的炼金术师们制作的护魂灵鳞抵御塔中的咒术，分成了两路：一路去维系俘虏们的性命，一路去剜出这座塔的心脏。",
+          "塔的守卫里，已经有两个在你上塔的路上被打倒了。可到了塔顶，她们又在等着了，这一回三个凑齐：梅加斯三姐妹，萨维奈古老传说里的三位玛奴夏，借着被掠夺的祈祷化成了实体。她们像姐妹一样拌嘴，也像姐妹一样打架，也就是说，每一个都总是知道另外两个会在哪里。"
+        ],
+        "defeat": [
+          "她们有一招是三个人一起使的，又是尖叫又是指指点点。你见过两次，躲得开。到了第三次，使出来的却不是那一招，而是她们临时想出来的别的花样，那就更糟了。你倒下的时候，大姐接住了你，小妹踢了你一脚，老二说：“我的。”事情就是这么开始的。",
+          "这场争吵比这座塔还要古老，比她们三个谁都要古老：最后一击是谁打的？该归谁带回去？她们揪着你的胳膊、头发和腰带来回扯，扯不出个结果，便按老规矩办，玩个游戏来定。你先当了绳子，又当了球。后来她们把你弄成了一个类似布娃娃的东西，给你换上对方颜色的衣服，又为了该轮到谁给你梳头吵个不停。",
+          "塔底下，被封在墙里的人们觉得塔吸得更厉害了，因为三姐妹玩得正开心，而开心的姐妹会饿。雅·修特拉握着一个垂死之人的手，抬头望了望天花板，明白了。桑克瑞德下令撤退。那时护魂灵鳞早就用光了。小船离开时，载的人比来时少。",
+          "三姐妹把你留了下来。每到傍晚，她们就让你坐在三人中间的城垛上，好让萨维奈的海岸看清楚，来救他们的人如今是什么样子。出于礼貌，其中一个还替你撑着阳伞。尼答娜每天带着她的桓娑鸟站在海滩上抬头张望，而塔窗里的灯光，一天比一天少。"
+        ],
+        "title": "三姐妹的布娃娃",
+        "reason": "梅加斯三姐妹为你吵个不休，最后把你当成了共用的布娃娃"
+      }
+    }
+  },
+  {
+    "battles": [2147549262],
+    "note": "the Tower of Zot, boss 1 - Minduruva",
+    "text": {
+      "en": {
+        "background": [
+          "The boat from the Hamsa Hatchery puts you ashore at the foot of a tower that did not exist a month ago. Its walls are smooth and black and very faintly warm, like a living thing. The prisoners are somewhere in those walls. You carry a warding scale against what the tower does to minds, and you have a plan: fight upward while the others keep the captives breathing.",
+          "On the first landing a woman sits on nothing, legs crossed, reading. She is one of the Manusya out of Thavnair's old stories, called up out of stolen aether and very pleased to be real. Minduruva is the clever one of three sisters, or so she tells you before you have asked. She closes the book. She has always wanted to try a spell on someone who could take it."
+        ],
+        "defeat": [
+          "She casts the way some people talk, without stopping and without listening. Fire, then ice before the fire is out, then lightning through both. Your scale cracks. She says “oh” in a disappointed voice, the way one does when a new quill splits, and casts again anyway, to see what happens to someone without one.",
+          "What happens is instructive, and she takes notes in the margins of her book. She tries everything in it. Some spells make you float, which she likes, and she leaves you hanging in the air of the landing at the height of a chandelier while she reads ahead. Some make you very small for a moment. One turns your boots inside out, and she laughs so hard that she has to sit down on nothing again.",
+          "When her sisters come to see what the noise is, she shows you off. The little one wants a turn and is refused. The big one wants to know whether it was hard. “Not in the least,” says Minduruva, and lets you drop to the floor to prove it, and the three of them walk over you on their way to supper, arguing about whose idea the tower was.",
+          "The others never get past the first landing either. They find you there, stuck to the floor by a spell she forgot to take off, and Estinien has to cut you loose with the scale of his own spear. The tower keeps drinking. On the shore of Thavnair they stop counting the lights in it, because the number only goes down."
+        ],
+        "title": "Margin Notes",
+        "reason": "Minduruva tried every spell in her book on you and took notes"
+      },
+      "ja": {
+        "background": [
+          "ハンサ牧場跡から出た小舟が、ひと月前にはなかった塔の足元にあなたを降ろした。壁は滑らかで黒く、生き物のようにかすかに温かい。囚われた人々は、その壁のどこかにいる。塔が心に仕掛けるものに備えて、霊鱗を携えてきた。手はずもある。ほかの者が囚人の息をつないでいる間に、上へ上へと斬り進むのだ。",
+          "最初の踊り場で、女がひとり、何もない宙に脚を組んで座り、本を読んでいた。サベネアの古い言い伝えのマヌシャ。奪ったエーテルで呼び出され、実体を得たことがすっかり嬉しくてたまらない様子だ。三姉妹でいちばん賢いのがラグだと、こちらが尋ねもしないうちから教えてくれた。本を閉じる。耐えられる相手に呪文を試してみたいと、ずっと思っていたのだ。"
+        ],
+        "defeat": [
+          "人によってはしゃべり続けるように、彼女は唱え続ける。止まらないし、聞きもしない。炎、炎が消える前に氷、その両方を貫く雷。霊鱗にひびが入った。新しい羽根ペンが割れたときのように、残念そうに「あら」と言って、それでもまた唱える。霊鱗のない者がどうなるのか、見てみたいのだ。",
+          "どうなるのかは、勉強になった。彼女は本の余白に書き込みをしていく。載っている呪文を片端から試した。体が浮く呪文は気に入ったようで、燭台ほどの高さにあなたを浮かべたまま、先の頁を読み進めた。一瞬だけ体がひどく小さくなる呪文もあった。長靴が裏返る呪文では笑い転げ、また宙に座り込まなければならなかった。",
+          "騒ぎを聞きつけて姉妹が見に来ると、彼女はあなたを見せびらかした。末っ子は自分もやりたがって断られる。長女は、大変だったかと尋ねた。「ちっとも」とラグは言い、証拠にあなたを床へ落としてみせる。三人は夕食へ向かう途中であなたを踏み越えていき、塔は誰の思いつきだったかで言い争っていた。",
+          "仲間たちも、最初の踊り場から先へは進めなかった。そこで見つけたあなたは、ラグが解き忘れた呪文で床に貼りついていて、エスティニアンが自分の槍の穂先で剥がさなければならなかった。塔は飲み続ける。サベネアの浜辺では、塔の灯りを数えるのをやめてしまった。数は、減っていくばかりだからだ。"
+        ],
+        "title": "余白の書き込み",
+        "reason": "ラグに本の呪文を片端から試され、余白に記録を取られた"
+      },
+      "de": {
+        "background": [
+          "Das Boot von der Hamsa-Weide setzt dich am Fuß eines Turms ab, den es vor einem Monat noch nicht gab. Seine Wände sind glatt und schwarz und ganz leicht warm, wie etwas Lebendiges. Irgendwo in diesen Wänden sind die Gefangenen. Du trägst einen Seelenwächter gegen das, was der Turm mit dem Geist macht, und es gibt einen Plan: nach oben kämpfen, während die anderen die Gefangenen am Atmen halten.",
+          "Auf dem ersten Absatz sitzt eine Frau auf nichts, die Beine übereinandergeschlagen, und liest. Sie ist eine Manusya aus den alten Sagen von Thavnair, aus geraubtem Äther gerufen und sehr zufrieden damit, wirklich zu sein. Rug ist die Kluge von drei Schwestern, das erzählt sie dir, ehe du gefragt hast. Sie klappt das Buch zu. Schon immer wollte sie einen Zauber an jemandem ausprobieren, der etwas aushält."
+        ],
+        "defeat": [
+          "Sie zaubert, wie manche Leute reden, ohne Pause und ohne zuzuhören. Feuer, dann Eis, bevor das Feuer aus ist, dann Blitz durch beides. Dein Seelenwächter bekommt einen Sprung. Sie sagt enttäuscht „Oh“, wie wenn eine neue Feder splittert, und zaubert trotzdem weiter, um zu sehen, was mit jemandem ohne ihn passiert.",
+          "Was passiert, ist lehrreich, und sie macht sich Notizen am Rand ihres Buches. Sie probiert alles aus, was darin steht. Manche Zauber lassen dich schweben, das gefällt ihr, und sie lässt dich in Höhe eines Kronleuchters über dem Absatz hängen, während sie weiterliest. Manche machen dich für einen Augenblick sehr klein. Einer stülpt deine Stiefel um, und sie lacht so sehr, dass sie sich wieder auf nichts setzen muss.",
+          "Als ihre Schwestern nachsehen kommen, woher der Lärm kommt, führt sie dich vor. Die Kleine will auch einmal und darf nicht. Die Große will wissen, ob es schwer war. „Nicht im Geringsten“, sagt Rug und lässt dich zum Beweis auf den Boden fallen, und auf dem Weg zum Abendessen steigen alle drei über dich hinweg und streiten, wessen Idee der Turm war.",
+          "Auch die anderen kommen nie über den ersten Absatz hinaus. Sie finden dich dort, von einem Zauber, den sie aufzuheben vergessen hat, am Boden festgeklebt, und Estinien muss dich mit der Spitze seiner Lanze losschneiden. Der Turm trinkt weiter. An der Küste von Thavnair zählt man seine Lichter nicht mehr, denn es werden nur weniger."
+        ],
+        "title": "Randnotizen",
+        "reason": "Rug probierte jeden Zauber ihres Buches an dir aus"
+      },
+      "fr": {
+        "background": [
+          "La barque partie du couvoir des hamsa vous dépose au pied d'une tour qui n'existait pas il y a un mois. Ses murs sont lisses, noirs et très légèrement tièdes, comme une chose vivante. Les prisonniers sont quelque part dans ces murs. Vous portez une écaille garde-âme contre ce que la tour fait aux esprits, et il y a un plan : monter en combattant pendant que les autres maintiennent les captifs en vie.",
+          "Au premier palier, une femme est assise sur le vide, les jambes croisées, et lit. C'est une Manusya des vieux contes de Thavnair, appelée par de l'éther volé et ravie d'être réelle. Anabella est la plus intelligente de trois sœurs, comme elle vous l'apprend sans que vous ayez rien demandé. Elle ferme son livre. Elle a toujours voulu essayer un sort sur quelqu'un qui tienne le coup."
+        ],
+        "defeat": [
+          "Elle lance des sorts comme certains parlent, sans s'arrêter et sans écouter. Le feu, puis la glace avant que le feu ne soit éteint, puis la foudre à travers les deux. Votre écaille se fend. Elle dit « oh » d'un ton déçu, comme lorsqu'une plume neuve se fend, et lance malgré tout un autre sort, pour voir ce qui arrive à quelqu'un qui n'en a plus.",
+          "Ce qui arrive est instructif, et elle prend des notes dans les marges de son livre. Elle essaie tout ce qu'il contient. Certains sorts vous font flotter, ce qui lui plaît, et elle vous laisse flotter au-dessus du palier, à hauteur de chandelier, pendant qu'elle lit la suite. D'autres réduisent un instant votre taille à presque rien. L'un d'eux retourne vos bottes comme des gants, et elle rit si fort qu'elle doit se rasseoir sur le vide.",
+          "Quand ses sœurs viennent voir d'où vient ce vacarme, elle vous exhibe. La petite veut essayer et se fait éconduire. La grande demande si c'était difficile. « Pas le moins du monde », dit Anabella, et elle vous laisse tomber par terre pour le prouver. Les trois vous enjambent en allant souper, en se disputant pour savoir à qui revient l'idée de la tour.",
+          "Les autres ne dépassent jamais le premier palier non plus. Ils vous y trouvent : un sort qu'elle a oublié de lever vous tient encore au sol, et Estinien doit vous en détacher avec la pointe de sa lance. La tour continue de boire. Sur la côte de Thavnair, on cesse de compter ses lumières, car leur nombre ne fait que baisser."
+        ],
+        "title": "Notes en marge",
+        "reason": "Anabella a essayé sur vous tous les sorts de son livre"
+      },
+      "zh": {
+        "background": [
+          "从桓娑牧场遗址出发的小船，把你送到了一座塔的脚下，而一个月前，这座塔还不存在。塔壁光滑漆黑，微微发热，像是活物。俘虏们就在这些墙壁里的某个地方。你带着护魂灵鳞，用来抵御这座塔对心智做的手脚。计划也定好了：别人维系俘虏的性命，你一路往上打。",
+          "第一层平台上，一个女人跷着腿坐在半空，正在看书。她是萨维奈古老传说里的玛奴夏，被掠夺来的以太召唤出来，对自己成了真身这件事满意得不得了。还没等你问，她就告诉你，三姐妹里最聪明的是拉格。她合上了书。她早就想找个经得住的人，试一试咒语了。"
+        ],
+        "defeat": [
+          "她念咒就像有些人说话，从不停顿，也从不听别人的。先是火，火还没灭又是冰，然后一道雷把两样一起贯穿。你的护魂灵鳞裂开了。她失望地“哎呀”了一声，就像新羽毛笔开了叉，然后照样往下念，想看看没了它的人会怎么样。",
+          "会怎么样，倒是很有参考价值，她在书页的空白处记起了笔记。书里的咒语，她挨个试了个遍。有的能让你飘起来，她很喜欢，就让你悬在平台上空、吊灯那么高的地方，自己接着往后翻。有的能让你一下子变得很小。有一个把你的靴子里外翻了个面，她笑得前仰后合，只好又坐回半空中去。",
+          "姐妹们听见动静过来看，她便把你拿出来炫耀。小妹也想试试，被她拒绝了。大姐问她费不费劲。“一点也不。”拉格说着，松手让你掉在地上以示证明。三个人去吃晚饭的路上从你身上跨了过去，一路争论这座塔究竟是谁的主意。",
+          "其他人也始终没能越过第一层。他们找到你的时候，你还被一道她忘了解除的咒语粘在地上，埃斯蒂尼安只好用自己的枪尖把你撬下来。塔照旧吸个不停。萨维奈的海边，人们不再数塔上的灯了，因为那个数目只会越来越少。"
+        ],
+        "title": "页边笔记",
+        "reason": "拉格把书里的咒语全在你身上试了一遍，还记了笔记"
+      }
+    }
+  },
+  {
+    "battles": [2147614798],
+    "note": "the Tower of Zot, boss 2 - Sanduruva",
+    "text": {
+      "en": {
+        "background": [
+          "Above the first landing the tower stops pretending to be a building. Corridors loop back into themselves. Staircases lead to the ceiling. Tempered soldiers of the Empire stand guard at doors that open onto nothing, and somewhere in the walls the prisoners' aether pulses like a heartbeat. The sister below you has been beaten. Her sisters have been told.",
+          "The middle landing belongs to the smallest of them. Sanduruva is barely taller than a child and has no patience for books or spells that take time to say. She has a staff and an enormous temper and the habit of hitting things before they can explain. She has heard what you did to her sister. She is not sad. She is furious that nobody saved anything for her."
+        ],
+        "defeat": [
+          "She is fast and low and everywhere, and every time you look down she is somewhere else. Then she does something to the floor, or to you, and the room starts to turn. You stagger the wrong way. You strike at her and hit a wall. She laughs, a high, delighted laugh, and the next blow puts you on your back with the ceiling spinning.",
+          "She likes the spinning. So she keeps you dizzy. She makes you walk in circles around the landing, poking you with her staff to keep you going whenever you slow, and tells you to walk straight, and laughs when you can't. She sets you running at a pillar. She makes you bow to it. When you fall, she counts how long you take to get up, and when you stop getting up, she counts that too, out loud, past a hundred.",
+          "The tempered soldiers are brought up to watch. They stand in two rows, staring through you with their dreaming eyes, and clap whenever she raps her staff on the floor. She has your weapon. It is far too big for her, so she drags it along the floor behind her like a tail, back and forth, back and forth, until the noise becomes part of the tower.",
+          "In the end she sits on you, swinging her heels, and waits for her sisters to come down and see. They are slow about it. Far below, the others wait at the boat for a signal that does not come, and Nidhana, who was promised her friends by nightfall, waits longer than anyone."
+        ],
+        "title": "Walk a Straight Line",
+        "reason": "Sanduruva spun your head and made you walk in circles for her fun"
+      },
+      "ja": {
+        "background": [
+          "最初の踊り場を越えると、塔は建物のふりをやめる。廊下は自分の尻尾に戻り、階段は天井へ続く。帝国のテンパード兵が、何もないところへ開く扉の番をしている。壁のどこかで、囚われた人々のエーテルが鼓動のように脈打っていた。下の踊り場の姉妹は、あなたが倒した。そのことは、ほかの姉妹にも伝わっている。",
+          "中ほどの踊り場は、いちばん小さな妹のものだった。ドグは子供ほどの背丈しかなく、本も、唱えるのに暇のかかる呪文も我慢できない。杖と、とてつもない癇癪と、相手が言い訳をする前に殴る癖を持っている。姉にしたことは聞いていた。悲しんではいない。自分の分を誰も残しておいてくれなかったことに、腹を立てているのだ。"
+        ],
+        "defeat": [
+          "小さく、低く、すばしこく、どこにでもいる。見下ろすたびに、もう別の場所にいた。それから床に、あるいはあなたに何かをして、部屋が回り始める。足が逆へよろけた。斬りつけた先は壁だった。甲高い、嬉しそうな笑い声。次の一撃で仰向けに倒れると、天井がぐるぐる回っていた。",
+          "回るのが気に入ったらしい。だから目を回させたままにしておいた。踊り場をぐるぐる歩かせ、遅くなると杖でつついて急かし、まっすぐ歩けと言い、歩けないと笑う。柱に向かって走らせる。柱にお辞儀をさせる。倒れると、起き上がるまでの時間を数え、起き上がらなくなると、それも数えた。声に出して、百を過ぎても。",
+          "見物のために、テンパード兵が連れてこられた。二列に並び、夢見るような目であなたを素通りして眺め、ドグが杖で床を打つたびに拍手する。あなたの武器は彼女が持っている。体に比べて大きすぎるので、尻尾のように床に引きずって行ったり来たりし、その音はやがて塔の一部になった。",
+          "最後には、彼女はあなたの上に腰を下ろし、踵をぶらぶらさせながら、姉たちが見に下りてくるのを待った。姉たちはなかなか来ない。遥か下では、仲間たちが舟のそばで来ない合図を待ち、日暮れまでには友達を返すと約束されたニッダーナが、誰よりも長く待っていた。"
+        ],
+        "title": "まっすぐ歩いて",
+        "reason": "ドグに目を回され、面白がって踊り場をぐるぐる歩かされた"
+      },
+      "de": {
+        "background": [
+          "Über dem ersten Absatz hört der Turm auf, so zu tun, als wäre er ein Gebäude. Gänge laufen in sich selbst zurück. Treppen führen an die Decke. Besessene Soldaten des Kaiserreichs bewachen Türen, die ins Nichts gehen, und irgendwo in den Wänden pocht der Äther der Gefangenen wie ein Herzschlag. Die Schwester unter dir ist besiegt. Ihre Schwestern wissen Bescheid.",
+          "Der mittlere Absatz gehört der Kleinsten von ihnen. Dug ist kaum größer als ein Kind und hat keine Geduld für Bücher oder Zauber, deren Aufsagen dauert. Sie hat einen Stab, ein gewaltiges Temperament und die Angewohnheit, zuzuschlagen, bevor jemand etwas erklären kann. Sie hat gehört, was du ihrer Schwester angetan hast. Traurig ist sie nicht. Sie ist wütend, dass ihr niemand etwas übrig gelassen hat."
+        ],
+        "defeat": [
+          "Sie ist schnell und flach und überall, und jedes Mal, wenn du nach unten schaust, ist sie woanders. Dann tut sie etwas mit dem Boden oder mit dir, und der Raum beginnt sich zu drehen. Du taumelst in die falsche Richtung. Du schlägst nach ihr und triffst eine Wand. Sie lacht, hoch und entzückt, und der nächste Hieb legt dich auf den Rücken, und die Decke kreist.",
+          "Das Kreisen gefällt ihr. Also hält sie dich schwindlig. Sie lässt dich im Kreis um den Absatz laufen, piekst dich mit dem Stab, sobald du langsamer wirst, befiehlt dir, geradeaus zu gehen, und lacht, wenn du es nicht kannst. Sie lässt dich auf eine Säule zurennen. Sie lässt dich vor ihr verbeugen. Wenn du fällst, zählt sie, wie lange du zum Aufstehen brauchst, und als du nicht mehr aufstehst, zählt sie auch das, laut, über hundert hinaus.",
+          "Die besessenen Soldaten werden zum Zuschauen heraufgebracht. Sie stehen in zwei Reihen, starren mit ihren träumenden Augen durch dich hindurch und klatschen, sooft sie mit dem Stab auf den Boden klopft. Deine Waffe hat sie. Sie ist viel zu groß für sie, also schleift sie sie hinter sich her wie einen Schwanz, hin und her, hin und her, bis das Geräusch zum Turm gehört.",
+          "Zuletzt setzt sie sich auf dich, baumelt mit den Fersen und wartet, dass ihre Schwestern herunterkommen und es sich ansehen. Die lassen sich Zeit. Tief unten warten die anderen am Boot auf ein Zeichen, das nicht kommt, und Nidhana, der man ihre Freunde bis zum Abend versprochen hat, wartet länger als alle."
+        ],
+        "title": "Immer geradeaus",
+        "reason": "Dug machte dich schwindlig und ließ dich zu ihrem Spaß im Kreis laufen"
+      },
+      "fr": {
+        "background": [
+          "Passé le premier palier, la tour cesse de faire semblant d'être un bâtiment. Les couloirs reviennent sur eux-mêmes. Les escaliers mènent au plafond. Des soldats impériaux subjugués gardent des portes qui s'ouvrent sur le vide, et quelque part dans les murs, l'éther des prisonniers bat comme un cœur. La sœur d'en bas a été vaincue. Ses sœurs le savent.",
+          "Le palier du milieu appartient à la plus petite. Samanta est à peine plus grande qu'une enfant et n'a aucune patience pour les livres, ni pour les sorts qui prennent du temps à réciter. Elle a un bâton, un caractère terrible et l'habitude de frapper avant qu'on ait pu s'expliquer. Elle sait ce que vous avez fait à sa sœur. Elle n'est pas triste. Elle est furieuse qu'on ne lui ait rien laissé."
+        ],
+        "defeat": [
+          "Elle est rapide, basse, partout, et chaque fois que vous baissez les yeux, elle est ailleurs. Puis elle fait quelque chose au sol, ou à vous, et la salle se met à tourner. Vous titubez du mauvais côté. Vous la visez et frappez un mur. Elle rit d'un rire aigu et ravi, et le coup suivant vous couche sur le dos, le plafond en pleine ronde.",
+          "La ronde lui plaît. Elle entretient donc votre vertige. Elle vous fait marcher en cercle autour du palier, vous pique du bâton dès que vous ralentissez, vous ordonne d'aller droit et rit quand vous n'y arrivez pas. Elle vous fait courir vers un pilier. Elle vous fait saluer le pilier. Quand vous tombez, elle compte le temps qu'il vous faut pour vous relever, et quand vous ne vous relevez plus, elle compte aussi, à voix haute, au-delà de cent.",
+          "On fait monter les soldats subjugués pour regarder. Ils se tiennent sur deux rangs, le regard rêveur passant à travers vous, et applaudissent chaque fois qu'elle frappe le sol de son bâton. Votre arme est à elle. Elle est bien trop grande pour Samanta, qui la traîne derrière elle comme une queue, aller et retour, aller et retour, jusqu'à ce que le bruit fasse partie de la tour.",
+          "Pour finir, elle s'assoit sur vous en balançant les talons et attend que ses sœurs descendent voir. Elles prennent leur temps. Tout en bas, les autres attendent près de la barque un signal qui ne vient pas, et Nidhana, à qui l'on avait promis ses amis avant la nuit, attend plus longtemps que personne."
+        ],
+        "title": "Marchez droit",
+        "reason": "Samanta vous a donné le tournis et fait tourner en rond pour rire"
+      },
+      "zh": {
+        "background": [
+          "过了第一层平台，这座塔就不再装成一栋建筑了。走廊绕回到自己身上，楼梯通向天花板。被精炼的帝国士兵守着一扇扇通往虚空的门，而墙壁深处，俘虏们的以太像心跳一样一下下搏动。底下那位姐妹已经被你打败了，另外两个也都知道了。",
+          "中层平台归最小的那个。多格的个头跟小孩差不多，没耐心看书，也没耐心念那些要念好半天的咒语。她有一根法杖，一副天大的脾气，还有个习惯：别人还没来得及解释，她就先打上去了。你对她姐姐做的事，她听说了。她并不难过，她气的是谁都没给她留一份。"
+        ],
+        "defeat": [
+          "她又快又矮，哪儿都是她，你每次低头去找，她都已经到了别处。接着她对地面，或者对你，动了点手脚，整间屋子开始旋转。你往反方向踉跄，砍向她，砍中的却是墙。她笑了，笑声又尖又欢，下一击把你掀翻在地，头顶的天花板转个不停。",
+          "她喜欢看你转，于是就一直让你晕着。她叫你绕着平台转圈走，一慢下来就拿杖戳你，叫你走直线，你走不直，她就笑。她让你朝柱子冲过去，又让你给柱子鞠躬。你一倒下，她就数你爬起来要多久；你不再爬起来了，她也照样数，大声数，一直数过一百。",
+          "那些被精炼的士兵被带上来观看。他们站成两排，用做梦似的眼神穿过你望着前方，她每拿杖敲一下地，他们就鼓一次掌。你的武器归了她，对她来说实在太大，她便像拖尾巴一样拖在身后，走过来，走过去，走过来，走过去，直到那拖地的声音也成了塔的一部分。",
+          "最后，她一屁股坐在你身上，晃荡着脚后跟，等姐姐们下来看。姐姐们迟迟不来。遥远的塔底下，同伴们守在船边，等着一个永远不会来的信号。而有人答应过天黑之前把朋友们还给尼答娜，她等得比谁都久。"
+        ],
+        "title": "给我走直线",
+        "reason": "多格把你转晕，为了好玩让你绕着平台一圈圈地走"
+      }
+    }
+  }
+]

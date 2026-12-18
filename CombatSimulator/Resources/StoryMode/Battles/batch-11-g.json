@@ -1,0 +1,306 @@
+[
+  {
+    "battles": [2147488699],
+    "note": "A Frosty Reception (Endwalker main scenario) - Vergilia van Corculum, tempered legatus of the IIIrd, on Magna Glacies; allies Thancred, A-Ruhn-Senna, Sicard",
+    "text": {
+      "en": {
+        "background": [
+          "Garlemald has gone silent, and now everyone knows why. After the emperor's death the Telophoroi tempered whole legions at a stroke, and the capital has turned on itself. The Ilsabard contingent has set out anyway: Alliance soldiers, Scions, and Lucia's people, carrying medicine and food into a country that was the enemy only a season ago. Tataru sewed the coats. They will be needed.",
+          "The airships set you down on Magna Glacies, the plain of ice before the capital, and the IIIrd Legion is waiting there in good order. Its legatus, Vergilia van Corculum, stands at the front of her soldiers with the same glazed eyes as the rest of them. They are not defending a city. They are praying. Thancred has a plan, A-Ruhn-Senna has his healing ready and Sicard is cursing the cold. The first thing to do here is to bring them down without killing them."
+        ],
+        "defeat": [
+          "She is a soldier, even now, and she is a good one. You are fighting to spare her, she is fighting for nothing at all, and the difference is plain within a minute. When you go down she does not stop. She keeps the same rhythm, the same three movements, as if she were cutting firewood, until one of her centurions takes her gently by the arm.",
+          "They do not take prisoners in the IIIrd anymore, but they do not leave things lying around either. They strip your gear as they would a dead horse, in good order, every piece passed back down the line. Your coat goes to a shivering soldier at the end of the rank, who puts it on without looking at you. The rest of you is laid face down in the snow across the road, to mark where the road was before the drifts came.",
+          "Then they march. A legion in column passes over you, rank after rank, praying aloud in step, the same four words over and over, glory to the Empire. Behind them the snow closes over you, and every so often a boot finds your shoulder and someone stumbles and the column corrects itself without a word. Sicard is the one who finds you. He brushes you off and swears at the sky for a good long while, which is how he prays.",
+          "The contingent turns back that night. The airships cannot land on ice that a legion is holding. In the capital, the people who were waiting for the medicine go on waiting, and by the time anyone tries again, there is no one left there who would know what the medicine was for."
+        ],
+        "title": "Road Marker on the Ice",
+        "reason": "Vergilia's tempered legion took your coat and marched over you"
+      },
+      "ja": {
+        "background": [
+          "ガレマルドが沈黙した理由は、もう誰もが知っている。皇帝の死のあと、終末の使徒は軍団をまるごとテンパードに変え、帝都は自らに牙を剥いた。それでもイルサバード派遣団は出発した。同盟軍の兵、暁の面々、ルキアの部下たち。つい一季前まで敵だった国へ、薬と食料を運ぶのだ。外套はタタルが縫ってくれた。きっと役に立つ。",
+          "飛空艇は、帝都の手前に広がる氷原マグナ・グラキエスにあなたを降ろした。そこでは第III軍団が整然と待ち構えていた。軍団長ウェルギリア・ヴァン・コルクルムが先頭に立つ。その目は、兵たちと同じように虚ろだった。街を守っているのではない。祈っているのだ。サンクレッドには策があり、ア・ルン・センナは癒やしの術を整え、シカルドは寒さを罵っている。まずやるべきは、殺さずに彼らを倒すことだ。"
+        ],
+        "defeat": [
+          "今も、彼女は兵士だった。それも腕のいい兵士だ。あなたは彼女を生かすために戦い、彼女は何のためにも戦っていない。その差は、一分もしないうちにはっきりした。あなたが倒れても、彼女は止まらない。薪でも割るように、同じ拍子で、同じ三つの動きを繰り返す。やがて百人隊長のひとりが、そっとその腕を取った。",
+          "第III軍団は、もう捕虜を取らない。かといって、物を転がしたままにもしない。死んだ馬からするように、整然とあなたの装備を外し、一つずつ列の後ろへ手渡していく。外套は、列の端で震えていた兵に回された。兵はあなたを見もせずにそれを羽織った。残ったあなたは、道を横切るようにうつ伏せで雪の上に置かれた。吹き溜まりが来る前に、道がどこにあったかの目印として。",
+          "それから行軍が始まった。縦隊を組んだ軍団が、一列、また一列と、あなたの上を越えていく。足並みを揃え、声を揃えて、同じ言葉を繰り返し祈りながら。帝国に、栄光あれ。背後で雪があなたを覆っていく。ときおり長靴が肩を踏んで誰かがよろけ、縦隊は無言のまま隊形を直した。見つけたのはシカルドだった。雪を払い、長いこと空に向かって悪態をつき続けた。それが、彼なりの祈りだった。",
+          "その夜、派遣団は引き返した。軍団が押さえている氷の上に、飛空艇は降りられない。帝都で薬を待っていた人々は待ち続け、次に誰かが試みる頃には、その薬が何のためのものだったかを知る者すら、もう残っていなかった。"
+        ],
+        "title": "氷原の道標",
+        "reason": "ウェルギリアの軍団に外套を奪われ、行軍の足元に敷かれた"
+      },
+      "de": {
+        "background": [
+          "Garlemald ist verstummt, und inzwischen weiß jeder, warum. Nach dem Tod des Kaisers haben die Telophoroi ganze Legionen mit einem Schlag in ihren Bann gezogen, und die Hauptstadt hat sich gegen sich selbst gewandt. Das Ilsabard-Korps ist trotzdem aufgebrochen: Soldaten der Allianz, der Bund der Morgenröte und Lucias Leute, mit Arznei und Essen für ein Land, das vor einer Jahreszeit noch der Feind war. Tataru hat die Mäntel genäht. Man wird sie brauchen.",
+          "Die Luftschiffe setzen euch auf Magna Glacies ab, der Eisebene vor der Hauptstadt, und dort wartet die III. Legion in guter Ordnung. Ihre Legatin, Vergilia van Corculum, steht vor ihren Soldaten, mit denselben glasigen Augen wie alle anderen. Sie verteidigen keine Stadt. Sie beten. Thancred hat einen Plan, A-Ruhn-Senna hält seine Heilkunst bereit, und Sicard flucht über die Kälte. Als Erstes gilt es, sie zu Fall zu bringen, ohne sie zu töten."
+        ],
+        "defeat": [
+          "Sie ist eine Soldatin, noch immer, und eine gute. Du kämpfst darum, sie zu schonen, sie kämpft um gar nichts, und nach einer Minute ist der Unterschied offensichtlich. Als du fällst, hört sie nicht auf. Sie behält denselben Takt bei, dieselben drei Bewegungen, als hacke sie Holz, bis einer ihrer Zenturionen sie behutsam am Arm nimmt.",
+          "Gefangene macht die III. Legion keine mehr, aber sie lässt auch nichts herumliegen. Sie nehmen dir die Ausrüstung ab wie einem toten Pferd, ordentlich, jedes Stück wird die Reihe entlang nach hinten gereicht. Dein Mantel geht an einen frierenden Soldaten am Ende des Glieds, der ihn anzieht, ohne dich anzusehen. Den Rest von dir legt man bäuchlings quer über die Straße in den Schnee, damit man noch weiß, wo die Straße war, bevor die Verwehungen kamen.",
+          "Dann marschieren sie. Eine Legion in Kolonne zieht über dich hinweg, Glied um Glied, und betet im Gleichschritt laut dieselben Worte, immer wieder: Ruhm dem Kaiserreich. Hinter ihnen schließt sich der Schnee über dir, und ab und zu trifft ein Stiefel deine Schulter, jemand stolpert, und die Kolonne fängt sich wortlos. Sicard ist es, der dich findet. Er klopft dir den Schnee ab und flucht eine gute Weile zum Himmel hinauf, so betet er nun einmal.",
+          "In der Nacht kehrt das Korps um. Auf Eis, das eine Legion besetzt hält, können keine Luftschiffe landen. In der Hauptstadt warten die Menschen, die auf die Arznei gehofft hatten, weiter, und als es jemand erneut versucht, ist dort niemand mehr übrig, der wüsste, wofür die Arznei gut gewesen wäre."
+        ],
+        "title": "Wegmarke im Eis",
+        "reason": "Vergilias Legion nahm dir den Mantel und marschierte über dich hinweg"
+      },
+      "fr": {
+        "background": [
+          "Garlemald s'est tue, et chacun sait maintenant pourquoi. Après la mort de l'empereur, les Télophores ont subjugué des légions entières d'un seul coup, et la capitale s'est retournée contre elle-même. La délégation d'Ilsabard est partie malgré tout : soldats de l'Alliance, Héritiers et gens de Lucia, avec des remèdes et des vivres pour un pays qui était l'ennemi il y a une saison encore. Tataru a cousu les manteaux. On en aura besoin.",
+          "Les navires volants vous déposent sur le Magna Glacies, la plaine de glace devant la capitale, où la IIIe légion attend en bon ordre. Sa légate, Vergilia van Corculum, se tient en tête de ses soldats, avec les mêmes yeux vitreux que tous les autres. Ils ne défendent pas une ville. Ils prient. Thancred a un plan, A-Ruhn-Senna tient ses soins prêts et Sicard maudit le froid. Avant toute chose, il faut les mettre à terre sans les tuer."
+        ],
+        "defeat": [
+          "C'est une soldate, encore maintenant, et une bonne. Vous vous battez pour l'épargner, elle ne se bat pour rien du tout, et la différence saute aux yeux au bout d'une minute. Quand vous tombez, elle ne s'arrête pas. Elle garde le même rythme, les trois mêmes gestes, comme si elle fendait du bois, jusqu'à ce qu'un de ses centurions lui prenne doucement le bras.",
+          "La IIIe légion ne fait plus de prisonniers, mais elle ne laisse rien traîner non plus. On vous retire votre équipement comme à un cheval mort, avec méthode, chaque pièce passant de main en main vers l'arrière. Votre manteau échoit à un soldat grelottant en bout de rang, qui l'enfile sans vous regarder. Le reste de vous est couché face contre la neige, en travers de la route, pour indiquer où passait la route avant les congères.",
+          "Puis la légion se met en marche. En colonne, rang après rang, elle vous passe dessus en priant au pas, à voix haute, les mêmes mots sans fin : gloire à l'Empire. Derrière elle, la neige se referme sur vous, et de temps à autre une botte trouve votre épaule, quelqu'un trébuche, et la colonne se reforme sans un mot. C'est Sicard qui vous retrouve. Il vous époussette et injurie le ciel un bon moment, c'est sa façon de prier.",
+          "La délégation fait demi-tour cette nuit-là. Les navires ne peuvent pas se poser sur une glace qu'une légion tient. Dans la capitale, ceux qui attendaient les remèdes continuent d'attendre, et quand quelqu'un essaie de nouveau, il ne reste plus personne là-bas pour savoir à quoi devaient servir ces remèdes."
+        ],
+        "title": "Borne sur la glace",
+        "reason": "La légion de Vergilia a pris votre manteau et vous a passé dessus"
+      },
+      "zh": {
+        "background": [
+          "加雷马为什么一片死寂，如今人人都知道了。皇帝死后，终末使徒一口气把整支整支的军团变成了信徒，帝都自相残杀起来。伊尔萨巴德救援队还是出发了：同盟军的士兵，拂晓的成员，还有露琪亚的部下，他们带着药品和粮食，前往一个仅仅一季之前还是敌国的地方。大衣是塔塔露缝的，会用得上的。",
+          "飞空艇把你们放在了伟大冰原上，那是帝都前方的一片冰原。第三军团已经整整齐齐地在那里等着了。军团长维吉莉亚·范·柯尔库鲁姆站在士兵最前面，眼神和所有人一样呆滞。他们不是在保卫一座城，而是在祈祷。桑克瑞德有个计划，阿·卢恩·神纳备好了治疗术，希卡尔多正骂着天冷。眼下头一件事，就是在不杀死他们的前提下，把他们打倒。"
+        ],
+        "defeat": [
+          "即便到了现在，她依然是个军人，而且是个好军人。你在拼命想留她一命，她却什么都没在拼，不到一分钟，高下就分明了。你倒下了，她却没有停手，依旧是那个节奏，那三个动作，像在劈柴，直到她手下的一名百夫长轻轻挽住了她的胳膊。",
+          "第三军团如今已经不抓俘虏了，可他们也不会把东西随地乱扔。他们像扒死马一样，有条不紊地卸下你的装备，一件件顺着队列往后传。你的大衣给了排尾一个冻得发抖的士兵，他穿上的时候看都没看你一眼。剩下的你被脸朝下横放在路中央的雪地上，好在积雪堆起来之后，大家还能知道路原本在哪里。",
+          "接着，他们开拔了。一个军团排成纵队，一排又一排地从你身上踏过去，踩着整齐的步子，齐声念着同样的几个字，一遍又一遍：荣耀归于帝国。雪在他们身后渐渐把你埋住。偶尔有一只靴子踩到你的肩膀，有人一个趔趄，纵队一言不发地重新排齐。找到你的是希卡尔多。他把你身上的雪拍干净，冲着天骂了好半天，这就是他祈祷的方式。",
+          "当天夜里，救援队掉头回去了。一个军团占着的冰面，飞空艇落不下去。帝都里等着药品的人们继续等着。等到下一次有人再来尝试，那里已经没有人知道，那些药原本是做什么用的了。"
+        ],
+        "title": "冰原上的路标",
+        "reason": "维吉莉亚的军团扒走你的大衣，排着纵队从你身上踏了过去"
+      }
+    }
+  },
+  {
+    "battles": [2147483728],
+    "note": "the Tower of Babil, final boss - Anima",
+    "text": {
+      "en": {
+        "background": [
+          "Where the emperor's palace stood, Fandaniel and Zenos have raised the Tower of Babil, and it is drinking the aether of the whole capital to break the last chains on a god. You came in from below, by the old magitek railway under the city, while Lucia's people made noise above. The tower's guardians lie behind you on the stairs.",
+          "At the top waits what keeps the tempered of Garlemald on their feet. The Telophoroi summoned it out of the corpse of Emperor Varis himself, and gave it the name Anima. It hangs in the dark like a crown of chains around something that might once have been a man's face, and from all over the frozen city comes the same murmur its servants pray. It does not speak in its own voice. It has only the words they gave it, and the word is glory."
+        ],
+        "defeat": [
+          "It does not need to hate you. It only needs to repeat itself. Chains come down from the dark, and with every one comes the murmur of ten thousand mouths, until you can no longer hear your own breathing for the praying. When you are on your knees, it pulls you upright by the chains, because one does not kneel to anyone but the Empire. Then it lets you fall, and pulls you up again.",
+          "In the end it hangs you from the chains in the hall below its throne, in the place where in the old palace the great lamp hung. Your gear it gives to the tempered who climb the stairs, one piece to each, like relics, and they carry them down into the city and set them up on the barricades. A greave on the station barricade. A glove on the palace gate. Your weapon goes to a child, who salutes it.",
+          "The hall below is where the Telophoroi walk on their way to the gate. Fandaniel stops underneath you on the third day, looks up, and laughs until he has to hold the railing. Zenos does not look up at all. That is worse. He has been waiting all this time for an opponent, and now he walks past you as one walks past a lamp that has gone out.",
+          "Anima's last order is not given at the end of a battle, since there was none. It is given calmly, on an ordinary morning, and every tempered soul in Garlemald hears it. They are to fight to the last breath, and the last breath comes quickly in that cold. Above them, all the while, you sway a little in the drafts, so that whoever looks up thinks for a moment that you are still trying."
+        ],
+        "title": "Lamp of the Dead Hall",
+        "reason": "Anima hung you in its chains where the palace lamp used to hang"
+      },
+      "ja": {
+        "background": [
+          "皇帝の宮殿があった場所に、ファダニエルとゼノスはバブイルの塔を建てた。帝都じゅうのエーテルを飲み干し、ひとりの神を縛る最後の鎖を断ち切るために。あなたは下から入った。ルキアの部下たちが地上で騒ぎを起こしている間に、街の地下を走る古い魔導鉄道で。塔の番人たちは、もう階段の下に倒れている。",
+          "頂で待つのは、ガレマルドのテンパードたちを立たせ続けているものだ。テロフォロイは皇帝ヴァリスその人の亡骸からそれを呼び出し、アニマと名づけた。闇の中に、鎖でできた王冠のように浮かび、その中心には、かつて人の顔だったかもしれないものがある。凍てついた帝都の至るところから、しもべたちの祈る同じ声が届いてくる。自分の声では語らない。与えられた言葉しか持たず、その言葉とは、栄光だ。"
+        ],
+        "defeat": [
+          "あなたを憎む必要はない。繰り返すだけでいい。闇から鎖が降りてくるたび、一万の口の囁きもまた降りてくる。やがて祈りの声に紛れて、自分の息づかいも聞こえなくなった。膝をつくと、鎖で引き起こされる。帝国以外に膝を屈することは許されていないからだ。そして落とされ、また引き起こされる。",
+          "最後には、玉座の下の広間に鎖で吊るされた。古い宮殿で大きな燭台が下がっていた、その場所だ。装備は、階段を上ってきたテンパードたちに、ひとり一品ずつ聖遺物のように下げ渡された。彼らはそれを街へ持ち帰り、防塁に飾る。駅の防塁には脛当てが。宮殿の門には籠手が。武器は子供に渡され、その子は武器に敬礼した。",
+          "その広間は、テロフォロイが門へ向かう通り道だった。三日目、ファダニエルがあなたの真下で足を止め、見上げて、手すりにすがらなければならないほど笑った。ゼノスは、見上げもしなかった。そのほうがこたえた。ずっと好敵手を待っていた男が、消えた灯りの下を通るように、あなたの下を通り過ぎていった。",
+          "アニマの最後の命令は、戦いの終わりに下されたのではない。戦いなど、なかったのだから。それはありふれた朝、静かに下され、ガレマルドのすべてのテンパードの耳に届いた。最後の息が尽きるまで戦え。あの寒さの中では、最後の息はすぐに来た。その頭上で、あなたは隙間風に少しだけ揺れている。見上げた者が一瞬、まだ抗っているのかと思うくらいに。"
+        ],
+        "title": "死せる広間の灯り",
+        "reason": "アニマの鎖に吊るされ、宮殿の燭台があった場所に下げられた"
+      },
+      "de": {
+        "background": [
+          "Wo der Palast des Kaisers stand, haben Fandaniel und Zenos den Turm von Babil errichtet, und er trinkt den Äther der ganzen Hauptstadt, um die letzten Ketten eines Gottes zu sprengen. Du bist von unten gekommen, über die alte Magitek-Bahn unter der Stadt, während Lucias Leute oben Lärm machten. Die Wächter des Turms liegen hinter dir auf den Treppen.",
+          "Oben wartet, was die Besessenen von Garlemald auf den Beinen hält. Die Telophoroi haben es aus dem Leichnam von Kaiser Varis selbst beschworen und ihm den Namen Anima gegeben. Es hängt im Dunkeln wie eine Krone aus Ketten um etwas, das einmal ein menschliches Gesicht gewesen sein mag, und aus der ganzen gefrorenen Stadt dringt dasselbe Gemurmel, das seine Diener beten. Eine eigene Stimme hat es nicht. Es hat nur die Worte, die man ihm gab, und das Wort heißt Ruhm."
+        ],
+        "defeat": [
+          "Es muss dich nicht hassen. Es muss sich nur wiederholen. Aus dem Dunkel fallen Ketten, und mit jeder fällt das Gemurmel aus zehntausend Mündern, bis du vor lauter Beten deinen eigenen Atem nicht mehr hörst. Als du auf die Knie sinkst, zieht es dich an den Ketten wieder hoch, denn man kniet vor niemandem außer dem Kaiserreich. Dann lässt es dich fallen und zieht dich wieder hoch.",
+          "Am Ende hängt es dich an den Ketten in den Saal unter seinem Thron, an die Stelle, wo im alten Palast der große Leuchter hing. Deine Ausrüstung gibt es den Besessenen, die die Treppen heraufsteigen, jedem ein Stück, wie Reliquien, und sie tragen sie in die Stadt hinunter und stellen sie auf den Barrikaden auf. Eine Beinschiene auf der Barrikade am Bahnhof. Ein Handschuh am Palasttor. Deine Waffe bekommt ein Kind, das vor ihr salutiert.",
+          "Durch den Saal darunter gehen die Telophoroi auf dem Weg zum Tor. Am dritten Tag bleibt Fandaniel unter dir stehen, schaut hinauf und lacht, bis er sich am Geländer festhalten muss. Zenos schaut gar nicht erst hinauf. Das ist schlimmer. Die ganze Zeit hat er auf einen Gegner gewartet, und jetzt geht er unter dir vorbei, wie man unter einer erloschenen Lampe vorbeigeht.",
+          "Animas letzter Befehl ergeht nicht am Ende einer Schlacht, denn es gab keine. Er ergeht ruhig, an einem gewöhnlichen Morgen, und jede besessene Seele in Garlemald hört ihn. Sie sollen kämpfen bis zum letzten Atemzug, und in dieser Kälte kommt der letzte Atemzug schnell. Über ihnen schwankst du die ganze Zeit ein wenig im Luftzug, sodass, wer hinaufschaut, einen Augenblick lang glaubt, du wehrtest dich noch."
+        ],
+        "title": "Der Leuchter im Totensaal",
+        "reason": "Anima hängte dich in Ketten dort auf, wo einst der Leuchter hing"
+      },
+      "fr": {
+        "background": [
+          "Là où se dressait le palais de l'empereur, Fandaniel et Zenos ont élevé la tour de Babil, qui boit l'éther de toute la capitale pour briser les dernières chaînes d'un dieu. Vous êtes entré par en dessous, par l'ancien chemin de fer magitek qui court sous la ville, pendant que les gens de Lucia faisaient du bruit à la surface. Les gardiens de la tour gisent derrière vous dans les escaliers.",
+          "Au sommet attend ce qui tient debout les subjugués de Garlemald. Les Télophores l'ont invoqué à partir du cadavre de l'empereur Varis lui-même, et lui ont donné le nom d'Anima. Il flotte dans l'ombre comme une couronne de chaînes autour de ce qui fut peut-être un visage d'homme, et de toute la ville gelée monte le même murmure que prient ses serviteurs. Il ne parle pas de sa propre voix. Il n'a que les mots qu'on lui a donnés, et ce mot est gloire."
+        ],
+        "defeat": [
+          "Il n'a pas besoin de vous haïr. Il lui suffit de se répéter. Des chaînes descendent de l'ombre, et avec chacune descend le murmure de dix mille bouches, jusqu'à ce que vous n'entendiez plus votre propre souffle sous les prières. Quand vous tombez à genoux, il vous redresse par les chaînes, car on ne s'agenouille devant personne d'autre que l'Empire. Puis il vous laisse retomber, et vous redresse encore.",
+          "Pour finir, il vous suspend par les chaînes dans la salle sous son trône, à l'endroit où pendait le grand chandelier de l'ancien palais. Votre équipement, il le distribue aux subjugués qui gravissent l'escalier, une pièce à chacun, comme des reliques, et ils les emportent en ville pour les dresser sur les barricades. Une jambière sur la barricade de la gare. Un gant sur la porte du palais. Votre arme échoit à un enfant, qui la salue.",
+          "Les Télophores traversent la salle du dessous pour gagner la porte. Le troisième jour, Fandaniel s'arrête sous vous, lève les yeux et rit jusqu'à devoir se tenir à la rambarde. Zenos, lui, ne lève pas les yeux. C'est pire. Il a attendu un adversaire tout ce temps, et maintenant il passe sous vous comme on passe sous une lampe éteinte.",
+          "Le dernier ordre d'Anima n'est pas donné à la fin d'une bataille, puisqu'il n'y en a pas eu. Il est donné calmement, un matin comme les autres, et chaque subjugué de Garlemald l'entend. Ils doivent se battre jusqu'au dernier souffle, et par ce froid, le dernier souffle vient vite. Au-dessus d'eux, tout ce temps, vous oscillez un peu dans les courants d'air, si bien que quiconque lève les yeux croit un instant que vous luttez encore."
+        ],
+        "title": "Le chandelier de la salle morte",
+        "reason": "Anima vous a pendu par ses chaînes à la place de l'ancien chandelier"
+      },
+      "zh": {
+        "background": [
+          "在皇帝宫殿原来的位置上，法丹尼尔和芝诺斯建起了巴别塔。它正吸干整座帝都的以太，好挣断束缚一位神明的最后几道锁链。你是从底下进来的，乘的是城市地下那条旧魔导铁路，露琪亚的部下则在地面上制造混乱。塔的守卫们已经倒在你身后的楼梯上了。",
+          "塔顶等着的，正是支撑着加雷马所有信徒站立不倒的那个东西。终末使徒用瓦厉斯皇帝本人的尸体召唤出了它，给它取名阿尼玛。它悬在黑暗中，像一顶锁链编成的王冠，中间围着的那个东西，也许曾经是一张人脸。冰冻的帝都里，四面八方都传来它的仆从们念诵的同一句低语。它不用自己的声音说话，它只有别人给它的字眼，而那个字眼，是荣耀。"
+        ],
+        "defeat": [
+          "它不必恨你，只需要不停地重复。锁链一条条从黑暗中垂下来，每一条都带着一万张嘴的低语，到后来，满耳都是祷告声，你连自己的呼吸都听不见了。你一跪下，它就用锁链把你拽起来，因为除了帝国，谁也不许下跪。然后它松手让你倒下，再把你拽起来。",
+          "最后，它用锁链把你吊在宝座下方的大厅里，正是旧日宫殿里挂大吊灯的地方。你的装备，它分给了登上台阶来的信徒，每人一件，就像分发圣物。他们把这些东西带回城里，立在街垒上。车站的街垒上插着一只护腿，宫门上挂着一只护手。你的武器给了一个孩子，那孩子向它敬了个礼。",
+          "那间大厅是终末使徒去往传送门的必经之路。第三天，法丹尼尔在你正下方停住脚，抬头看了看，笑得扶住了栏杆才站稳。芝诺斯连头都没抬。这更难受。他一直在等一个对手，如今却从你底下走过去，就像走过一盏熄了的灯。",
+          "阿尼玛的最后一道命令，并不是在一场战斗的最后下达的，因为根本没有过战斗。它是在一个寻常的早晨平平静静地下达的，加雷马每一个信徒都听见了：战斗到最后一口气。在那样的严寒里，最后一口气来得很快。而在他们头顶上，你一直在穿堂风里微微晃动，晃得抬头看的人有那么一瞬间以为，你还在挣扎。"
+        ],
+        "title": "亡者大厅的吊灯",
+        "reason": "被阿尼玛的锁链吊在大厅里，挂在旧宫殿吊灯原来的位置"
+      }
+    }
+  },
+  {
+    "battles": [2147549264],
+    "note": "the Tower of Babil, boss 1 - Barnabas",
+    "text": {
+      "en": {
+        "background": [
+          "The underground railway brings you right into the Tower of Babil's lowest floor, as the scouts promised, and then the train stops and the tower notices you. Its halls are full of tempered soldiers and stranger things, all serving the Telophoroi's plan to free their god. Somewhere far above, Anima waits. Somewhere above that, Zenos and Fandaniel are at work.",
+          "The first thing between you and the stairs is a war machine the size of a house, built in the shape of an armored giant and named Barnabas, after something out of an old story that Fandaniel liked. It has no pilot and needs none. It hums. The loose bolts on the floor stand up on end as it turns toward you, and so do the buckles of your armor."
+        ],
+        "defeat": [
+          "It is a magnet, more or less, and you are wearing a great deal of metal. That is the whole of the problem. When it pulls, you fly to it. When it pushes, you fly from it. It does both in turn, faster and faster, and every time you reach it a fist is waiting. By the end you are less a fighter than a weight on a string.",
+          "Then it finds a game. It sticks you to the ceiling, flat, and lets go, and catches you on its chest with a clang before you land, and sticks you back. The tempered soldiers in the hall gather to watch. Some of them cheer at the clang. A few of them have started to count. When it gets bored it slams you against the wall and holds you there with the pull alone, a long time, with your feet off the floor.",
+          "Fandaniel's voice comes down through a speaker high above, full of glee. “Oh, leave it there, leave it there! Exactly where it is! The others will be along any moment, and I do want them to see.” So the machine leaves you there, stuck to the wall at eye level by your own armor, arms spread, for when your friends come through the door.",
+          "They come through the door. Alisaie stops first. The tower's soldiers attack them while they are still looking at you, which was the point. By the time the Scions fight their way back down to the train, the Telophoroi are already on the moon, and Garlemald's tempered have been ordered to fight until they freeze."
+        ],
+        "title": "Stuck to the Wall",
+        "reason": "Barnabas pulled you by your own armor and pinned you up for display"
+      },
+      "ja": {
+        "background": [
+          "偵察隊の言ったとおり、地下鉄道はあなたをバブイルの塔の最下層まで運んでくれた。そして列車が止まり、塔があなたに気づいた。広間はテンパードの兵と、もっと奇妙なものでいっぱいだった。どれもが、神を解き放つというテロフォロイの計画に仕えている。はるか上ではアニマが待つ。そのさらに上で、ゼノスとファダニエルが手を動かしている。",
+          "階段までの間に最初に立ちはだかったのは、家ほどもある戦闘機械だった。鎧をまとった巨人の形に造られ、ファダニエルが気に入っていた古い物語にちなんでバルナバと名づけられている。乗り手はおらず、要りもしない。低く唸っている。こちらを向くと、床に散らばったボルトが一斉に立ち上がった。あなたの鎧の留め具も、だった。"
+        ],
+        "defeat": [
+          "あれは、要するに磁石だった。そしてあなたは、たくさんの金属を身に着けていた。問題はそれだけだ。引かれれば飛んでいき、押されれば飛ばされる。それを交互に、だんだん速く。辿り着くたび、拳が待ち構えている。終わる頃には、戦士というより、紐の先の錘になっていた。",
+          "やがて機械は遊びを見つけた。天井に平たく貼りつけ、離し、床に落ちる前にがしゃんと胸で受け止め、また天井へ戻す。広間のテンパード兵たちが集まってきて見物する。がしゃんと鳴るたびに歓声を上げる者もいた。数を数え始めた者もいた。飽きると壁に叩きつけ、引く力だけで、長いこと、足が浮いたまま押さえつけた。",
+          "はるか上の拡声器から、ファダニエルの楽しげな声が降ってきた。「ああ、それはそのままに、そのままにしといて！　ちょうどそこがいい！　もうすぐお仲間が来るからさ、ぜひ見せてあげたいんだよねえ」。そこで機械は、あなたをそのままにした。自分の鎧で、目の高さの壁に貼りつけられ、両腕を広げた姿で。仲間たちが扉から入ってきたときのために。",
+          "仲間たちは扉から入ってきた。最初に足を止めたのはアリゼーだった。あなたを見ている間に、塔の兵が襲いかかる。それこそが狙いだった。暁の面々が列車まで斬り戻った頃には、テロフォロイはもう月にいて、ガレマルドのテンパードたちには、凍えるまで戦えと命じられていた。"
+        ],
+        "title": "壁の飾り",
+        "reason": "バルナバに鎧ごと引き寄せられ、仲間に見せるため壁に貼られた"
+      },
+      "de": {
+        "background": [
+          "Wie die Späher versprochen haben, bringt dich die unterirdische Bahn direkt ins unterste Stockwerk des Turms von Babil, und dann hält der Zug, und der Turm bemerkt dich. Seine Hallen sind voller besessener Soldaten und seltsamerer Dinge, die alle dem Plan der Telophoroi dienen, ihren Gott zu befreien. Irgendwo weit oben wartet Anima. Noch weiter oben sind Zenos und Fandaniel bei der Arbeit.",
+          "Zwischen dir und der Treppe steht zuerst eine Kriegsmaschine, so groß wie ein Haus, geformt wie ein gepanzerter Riese und Barnabas genannt, nach irgendetwas aus einer alten Geschichte, die Fandaniel mochte. Sie hat keinen Piloten und braucht keinen. Sie summt. Die losen Bolzen auf dem Boden stellen sich auf, als sie sich dir zuwendet, und die Schnallen deiner Rüstung auch."
+        ],
+        "defeat": [
+          "Sie ist mehr oder weniger ein Magnet, und du trägst eine Menge Metall. Das ist das ganze Problem. Zieht sie, fliegst du zu ihr hin. Stößt sie, fliegst du weg. Sie tut beides abwechselnd, immer schneller, und jedes Mal, wenn du ankommst, wartet eine Faust. Am Ende bist du weniger Kämpfer als ein Gewicht an einer Schnur.",
+          "Dann findet sie ein Spiel. Sie heftet dich flach an die Decke, lässt los, fängt dich vor der Landung scheppernd mit der Brust auf und heftet dich wieder hinauf. Die besessenen Soldaten in der Halle kommen zum Zuschauen. Manche jubeln beim Scheppern. Ein paar haben angefangen zu zählen. Als es ihr langweilig wird, schleudert sie dich gegen die Wand und hält dich dort allein mit ihrer Zugkraft fest, lange, die Füße über dem Boden.",
+          "Aus einem Lautsprecher hoch oben kommt Fandaniels Stimme, voller Vergnügen. „Oh, lass das da, lass das genau da! Die anderen kommen jeden Moment, und ich möchte so gern, dass sie es sehen.“ Also lässt die Maschine dich dort, in Augenhöhe an die Wand geheftet von deiner eigenen Rüstung, die Arme ausgebreitet, für den Moment, in dem deine Freunde durch die Tür kommen.",
+          "Sie kommen durch die Tür. Alisaie bleibt als Erste stehen. Die Soldaten des Turms greifen an, während sie noch zu dir hinsehen, und genau darum ging es. Als sich der Bund der Morgenröte zum Zug zurückgekämpft hat, sind die Telophoroi schon auf dem Mond, und Garlemalds Besessenen ist befohlen, zu kämpfen, bis sie erfrieren."
+        ],
+        "title": "An die Wand geheftet",
+        "reason": "Barnabas zog dich an der Rüstung und heftete dich zur Schau an die Wand"
+      },
+      "fr": {
+        "background": [
+          "Comme l'avaient promis les éclaireurs, le chemin de fer souterrain vous amène droit au niveau le plus bas de la tour de Babil, puis le train s'arrête, et la tour vous remarque. Ses salles grouillent de soldats subjugués et de choses plus étranges encore, toutes au service du plan des Télophores pour libérer leur dieu. Quelque part tout là-haut attend Anima. Plus haut encore, Zenos et Fandaniel sont à l'œuvre.",
+          "Entre vous et l'escalier se dresse d'abord une machine de guerre grande comme une maison, façonnée en géant cuirassé et baptisée Barnabas, d'après quelque chose tiré d'une vieille histoire qui plaisait à Fandaniel. Elle n'a pas de pilote et n'en a pas besoin. Elle bourdonne. Les boulons épars sur le sol se dressent quand elle se tourne vers vous, et les boucles de votre armure aussi."
+        ],
+        "defeat": [
+          "C'est un aimant, ou peu s'en faut, et vous portez beaucoup de métal. Voilà tout le problème. Quand elle attire, vous volez vers elle. Quand elle repousse, vous volez au loin. Elle fait l'un puis l'autre, de plus en plus vite, et chaque fois que vous arrivez, un poing vous attend. À la fin, vous tenez moins du combattant que du poids au bout d'une ficelle.",
+          "Puis elle trouve un jeu. Elle vous plaque à plat contre le plafond, relâche, vous rattrape sur sa poitrine dans un fracas avant que vous ne touchiez le sol, et vous recolle là-haut. Les soldats subjugués de la salle s'approchent pour regarder. Certains acclament le fracas. Quelques-uns ont commencé à compter. Quand elle s'en lasse, elle vous projette contre le mur et vous y maintient par la seule attraction, longtemps, les pieds au-dessus du sol.",
+          "La voix de Fandaniel tombe d'un haut-parleur, ravie. « Oh, laisse ça là, laisse ça exactement là ! Les autres arrivent d'un instant à l'autre, et je tiens tant à ce qu'ils voient. » La machine vous laisse donc là, votre propre armure vous tenant au mur à hauteur d'yeux, les bras en croix, pour le moment où vos amis franchiront la porte.",
+          "Ils franchissent la porte. Alisaie s'arrête la première. Les soldats de la tour les attaquent pendant qu'ils vous regardent encore, et c'était bien le but. Quand les Héritiers ont regagné le train à la force des armes, les Télophores sont déjà sur la lune, et l'on a ordonné aux subjugués de Garlemald de se battre jusqu'à ce que le gel les prenne."
+        ],
+        "title": "Exposition murale",
+        "reason": "Barnabas vous a aimanté par votre armure et exposé au mur"
+      },
+      "zh": {
+        "background": [
+          "正如侦察兵所说，地下铁路把你直接送进了巴别塔的最底层，然后列车停住，塔察觉到了你。大厅里挤满了被精炼的士兵和更古怪的东西，全都在为终末使徒解放神明的计划效力。在很高很高的地方，阿尼玛在等着；在更高的地方，芝诺斯和法丹尼尔正忙着。",
+          "挡在你和楼梯之间的第一个东西，是一台房子那么大的战争机器，造成了披甲巨人的模样，名叫巴尔纳伯，据说取自法丹尼尔喜欢的某个老故事。它没有驾驶员，也不需要。它嗡嗡作响。当它朝你转过身来时，地上散落的螺栓一根根竖了起来，你铠甲上的搭扣也是。"
+        ],
+        "defeat": [
+          "它说白了就是一块磁铁，而你身上穿着大量的金属。问题就这么简单。它一吸，你就飞过去；它一推，你就飞出去。它轮流着来，越来越快，每回你一飞到跟前，就有一只拳头候着。到最后，你与其说是个战士，不如说是绳子上拴着的一个秤砣。",
+          "接着它找到了乐子。它把你平平地吸在天花板上，一松，在你落地之前用胸口哐当一声接住，再把你吸回去。大厅里被精炼的士兵围过来看，有人随着哐当声喝彩，有几个已经开始数数。等它玩腻了，就把你甩到墙上，单凭吸力把你按在那里，按了很久，双脚离地。",
+          "高处的扩音器里传来法丹尼尔兴高采烈的声音。“哎呀，就放那儿，就放那儿别动！其他人马上就到了，我可太想让他们看看了。”于是机器就让你留在那里，被你自己的铠甲吸在齐眼高的墙上，两臂张开，专等你的朋友们推门进来。",
+          "他们推门进来了。最先停住脚步的是阿莉塞。趁着他们还盯着你看，塔里的士兵扑了上去，这本来就是目的。等拂晓众人杀回列车那里，终末使徒已经到了月亮上，而加雷马的信徒们接到命令，要一直战斗到冻僵为止。"
+        ],
+        "title": "钉在墙上的展品",
+        "reason": "巴尔纳伯隔着铠甲把你吸到墙上，专等同伴们进门来看"
+      }
+    }
+  },
+  {
+    "battles": [2147614800],
+    "note": "the Tower of Babil, boss 2 - Lugae",
+    "text": {
+      "en": {
+        "background": [
+          "Halfway up the Tower of Babil the walls change from iron to glass. Behind the glass are things that were men once, or beasts, or both, floating very still. The Telophoroi did not only build this tower. They have been doing research in it. And on the middle floor the researcher is waiting, delighted to have visitors.",
+          "Lugae is a scientist, or what Fandaniel calls one: a narrow, bent figure whose body has been improved so many times that little of the original is left. He wears a stained coat and many instruments, and he talks the whole time. He has been dying to test something on a Scion. He is sure you will not mind. He opens a drawer full of vials and smiles with too many teeth."
+        ],
+        "defeat": [
+          "He fights from behind his machines and never closes. A spray of something green makes your limbs stupid. A bolt of something purple sets the room swimming. When you are down he hops forward on thin legs, takes your pulse, and is thrilled. “Alive! Splendid! We can begin.” And the vials come out.",
+          "The first makes you very small. He picks you up between two fingers and sets you in a glass case with air holes, and talks to you through the glass in the voice people use for mice. The second makes you very large again, too fast, so that the case bursts and your armor does not, and he has the pieces cut off you with shears. The third does something to your voice. He has the fourth ready when Fandaniel calls down to ask whether he is having fun, and he says yes, oh yes, enormously.",
+          "When he has used up the drawer he writes the results on a card, ties the card to your ankle, and has you put in a jar of your own, between a beast with two heads and a soldier with none. He taps on the glass whenever he passes. Sometimes he brings a visitor from among the tempered and explains you to them, and they nod at the right places.",
+          "The Scions reach that floor two days later and find a long row of jars. They do not have time to look at all of them, and so they never find yours. Above them, Anima is waiting, and they go up to it one short, and you watch them pass through a glass wall that you cannot knock on, because the third vial took your hands' strength too."
+        ],
+        "title": "Specimen Jar",
+        "reason": "Lugae shrank you, tested his vials on you and put you in a jar"
+      },
+      "ja": {
+        "background": [
+          "バブイルの塔の中ほどで、壁は鉄から硝子に変わる。硝子の向こうには、かつて人だったもの、獣だったもの、あるいはその両方が、ひっそりと浮かんでいる。テロフォロイはこの塔を建てただけではない。ここで研究もしていたのだ。そして中層では、その研究者が客の来訪を大喜びで待っていた。",
+          "ルゲイエは科学者だ。少なくとも、ファダニエルはそう呼んでいる。細く曲がった体は何度も「改良」され、元の部分はほとんど残っていない。染みだらけの白衣に器具をいくつも提げ、ひっきりなしにしゃべる。暁の誰かで試してみたいことがあって、うずうずしていたのだ。あなたなら嫌とは言わないだろう、と決め込んでいる。薬瓶の詰まった引き出しを開けて、多すぎる歯を見せて笑った。"
+        ],
+        "defeat": [
+          "彼は機械の陰から戦い、決して近寄ってこない。緑の霧を浴びると手足が言うことを聞かなくなり、紫の光を浴びると部屋が揺れ出した。あなたが倒れると、細い脚で跳ねるように寄ってきて脈を取り、狂喜した。「生きている！　素晴らしい！　では始めましょう」。そして、薬瓶が出てきた。",
+          "一本目で、あなたはひどく小さくなった。彼は二本の指でつまみ上げ、空気穴の開いた硝子の箱に入れて、鼠に話しかけるときの声で、硝子越しに話しかけた。二本目で、今度は一気に大きくなった。速すぎて箱は割れ、鎧のほうは割れなかったので、大鋏で切り外された。三本目は声に何かをした。四本目を手にしたところで、上からファダニエルが「楽しんでる？」と尋ね、ええ、ええ、それはもう、と彼は答えた。",
+          "引き出しが空になると、結果を札に書き、あなたの足首に結んで、専用の瓶に入れさせた。双頭の獣と、首のない兵士の間だ。前を通るたびに、彼は硝子をこつこつと叩く。ときどきテンパードの見物人を連れてきてはあなたの説明をし、見物人はちょうどいいところで頷いた。",
+          "二日後、暁の面々がその階に辿り着き、ずらりと並んだ瓶を見つけた。全部を見ている暇はなく、だからあなたの瓶は見つけられなかった。上ではアニマが待っている。ひとり足りないまま、皆は上っていく。その姿が、叩くこともできない硝子の向こうを通り過ぎていくのを、あなたは見ていた。三本目の瓶は、手の力まで持っていってしまったのだ。"
+        ],
+        "title": "標本瓶",
+        "reason": "ルゲイエの薬で縮められ、試された挙句に標本瓶へ収められた"
+      },
+      "de": {
+        "background": [
+          "Auf halber Höhe des Turms von Babil werden die Wände von Eisen zu Glas. Hinter dem Glas schweben ganz still Dinge, die einmal Menschen waren, oder Tiere, oder beides. Die Telophoroi haben diesen Turm nicht nur gebaut. Sie haben darin auch geforscht. Und im mittleren Stockwerk wartet der Forscher und freut sich über Besuch.",
+          "Lugae ist Wissenschaftler, oder was Fandaniel so nennt: eine dürre, gekrümmte Gestalt, deren Körper so oft verbessert wurde, dass vom Original kaum etwas übrig ist. Er trägt einen fleckigen Kittel und allerlei Instrumente, und er redet ununterbrochen. Er brennt darauf, etwas an jemandem vom Bund auszuprobieren. Er ist sicher, dass du nichts dagegen hast. Er zieht eine Schublade voller Fläschchen auf und lächelt mit zu vielen Zähnen."
+        ],
+        "defeat": [
+          "Er kämpft hinter seinen Maschinen hervor und kommt nie näher. Ein grüner Sprühnebel macht deine Glieder dumm. Ein violetter Strahl lässt den Raum schwimmen. Als du am Boden liegst, hüpft er auf dünnen Beinen heran, fühlt dir den Puls und ist begeistert. „Lebendig! Vortrefflich! Dann können wir anfangen.“ Und die Fläschchen kommen heraus.",
+          "Das erste macht dich sehr klein. Er hebt dich zwischen zwei Fingern auf, setzt dich in einen Glaskasten mit Luftlöchern und spricht durchs Glas mit dir in dem Ton, den man für Mäuse hat. Das zweite macht dich wieder sehr groß, viel zu schnell, sodass der Kasten zerspringt, deine Rüstung aber nicht, und er lässt sie dir mit einer Schere abschneiden. Das dritte macht etwas mit deiner Stimme. Das vierte hat er schon in der Hand, als Fandaniel herunterruft, ob er Spaß habe, und er sagt ja, oh ja, ungeheuer.",
+          "Als die Schublade leer ist, schreibt er die Ergebnisse auf eine Karte, bindet sie dir an den Knöchel und lässt dich in ein eigenes Glas setzen, zwischen ein Tier mit zwei Köpfen und einen Soldaten mit keinem. Jedes Mal, wenn er vorbeikommt, klopft er an die Scheibe. Manchmal bringt er einen Besucher aus den Reihen der Besessenen mit und erklärt dich, und der nickt an den richtigen Stellen.",
+          "Zwei Tage später erreicht der Bund der Morgenröte dieses Stockwerk und findet eine lange Reihe von Gläsern. Für alle reicht die Zeit nicht, und so finden sie deines nie. Oben wartet Anima, und sie steigen hinauf, einer zu wenig, und du siehst sie hinter einer Glaswand vorbeigehen, gegen die du nicht klopfen kannst, weil das dritte Fläschchen auch die Kraft deiner Hände genommen hat."
+        ],
+        "title": "Im Präparatglas",
+        "reason": "Lugae schrumpfte dich, testete seine Fläschchen und stellte dich ins Glas"
+      },
+      "fr": {
+        "background": [
+          "À mi-hauteur de la tour de Babil, les murs passent du fer au verre. Derrière le verre flottent, immobiles, des choses qui furent des hommes, ou des bêtes, ou les deux. Les Télophores n'ont pas seulement bâti cette tour. Ils y ont aussi fait des recherches. Et à l'étage du milieu, le chercheur attend, ravi d'avoir de la visite.",
+          "Lugae est un savant, ou ce que Fandaniel appelle ainsi : une silhouette maigre et voûtée dont le corps a été amélioré tant de fois qu'il ne reste presque rien de l'original. Il porte une blouse tachée et toutes sortes d'instruments, et il parle sans arrêt. Il meurt d'envie d'essayer quelque chose sur un Héritier. Il est sûr que cela ne vous dérangera pas. Il ouvre un tiroir plein de fioles et sourit avec trop de dents."
+        ],
+        "defeat": [
+          "Il se bat de derrière ses machines et n'approche jamais. Une giclée de quelque chose de vert vous engourdit les membres. Un éclair de quelque chose de violet fait tanguer la pièce. Quand vous tombez, il s'avance en sautillant sur ses jambes grêles, vous prend le pouls, et jubile. « En vie ! Splendide ! Nous pouvons commencer. » Et les fioles sortent du tiroir.",
+          "La première réduit votre taille à presque rien. Il vous saisit entre deux doigts, vous pose dans une boîte de verre percée de trous et vous parle à travers la paroi de la voix qu'on prend pour les souris. La deuxième vous rend votre taille, trop vite, si bien que la boîte éclate mais pas votre armure, qu'il faut alors découper aux cisailles. La troisième fait quelque chose à votre voix. Il tient déjà la quatrième quand Fandaniel lui crie d'en haut s'il s'amuse, et il répond oui, oh oui, énormément.",
+          "Une fois le tiroir vide, il note les résultats sur une fiche, l'attache à votre cheville et vous fait mettre dans un bocal à vous, entre une bête à deux têtes et un soldat qui n'en a aucune. Il tapote la vitre chaque fois qu'il passe. Parfois, il amène un visiteur parmi les subjugués et lui fait la présentation, et le visiteur hoche la tête aux bons moments.",
+          "Deux jours plus tard, les Héritiers atteignent cet étage et découvrent une longue rangée de bocaux. Ils n'ont pas le temps de les regarder tous, et ne trouvent donc jamais le vôtre. Là-haut, Anima attend, et ils montent vers lui avec quelqu'un en moins. Vous les voyez passer de l'autre côté d'une paroi de verre contre laquelle vous ne pouvez pas frapper, car la troisième fiole a aussi pris la force de vos mains."
+        ],
+        "title": "Le bocal à spécimens",
+        "reason": "Lugae a testé ses fioles sur vous, puis vous a mis en bocal"
+      },
+      "zh": {
+        "background": [
+          "到了巴别塔的半腰，墙壁由铁变成了玻璃。玻璃后面一动不动地浮着一些东西，从前是人，或是野兽，或者两者都是。终末使徒不光造了这座塔，还在里面做研究。而在中层，那位研究者正等着，有客人来，他高兴极了。",
+          "卢格是个科学家，至少法丹尼尔是这么叫他的。他又瘦又佝偻，身体被“改良”过太多次，原装的部分已经所剩无几。他穿着一件污渍斑斑的白大褂，身上挂满了仪器，嘴从来没停过。他早就想找个拂晓的人试试一样东西了，而且认定你不会介意。他拉开一只装满药瓶的抽屉，咧开嘴，露出了太多的牙齿。"
+        ],
+        "defeat": [
+          "他躲在机器后面打，从不靠近。一股绿色的雾喷过来，你的手脚就不听使唤了；一道紫色的光射过来，整个房间就晃了起来。等你倒下，他迈着细腿一蹦一跳地凑过来，摸了摸你的脉，欣喜若狂。“活的！太好了！那就开始吧。”然后，药瓶都拿了出来。",
+          "第一瓶让你变得很小很小。他用两根手指把你捏起来，放进一只开了透气孔的玻璃盒子里，隔着玻璃跟你说话，用的是人们跟老鼠说话的那种腔调。第二瓶又让你一下子变大，变得太快，盒子撑破了，铠甲却没有，他只好叫人拿大剪刀把它剪下来。第三瓶对你的嗓子做了点什么。他刚拿起第四瓶，法丹尼尔就在上面喊着问他玩得开不开心，他回答说开心，哦，开心极了。",
+          "等抽屉空了，他把结果写在一张卡片上，系在你的脚踝上，叫人把你装进一只专属的瓶子，摆在一头双头野兽和一个没有头的士兵中间。每次路过，他都要敲敲玻璃。有时他还领一个信徒来参观，给对方讲解你，对方总在该点头的地方点头。",
+          "两天后，拂晓众人来到这一层，发现了长长的一排瓶子。他们没有时间一只只看过去，所以始终没有找到你的那只。塔顶上，阿尼玛正等着，他们少了一个人，继续往上走。你看着他们从一道玻璃墙外走过，却敲不响那面玻璃，因为第三瓶药，连你手上的力气也一起拿走了。"
+        ],
+        "title": "标本瓶",
+        "reason": "卢格用药把你缩小，挨个试过药瓶，最后装进了标本瓶"
+      }
+    }
+  }
+]

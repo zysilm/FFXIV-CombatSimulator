@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      101
+    ],
+    "note": "Warrior of Light, end of chapter 1; Raubahn's Push, Northern Thanalan; Eline Roaille and VIIth Cohort; Ilberd and Crystal Braves (not in battle list)",
+    "text": {
+      "en": {
+        "title": "In Her Chains",
+        "reason": "Eline put the chains she escaped from on your own wrists and ankles",
+        "background": [
+          "You are the Warrior of Light, the hero of Eorzea. Eline Roaille was an officer of Ul'dah's army, but she was a spy for the Garlean Empire. She killed her guards and escaped from the city. You and Captain Ilberd of the Crystal Braves catch up with her in Northern Thanalan, close to the imperial walls. Ilberd wants her alive. But soldiers of the Empire's VIIth Cohort come out to help her: a centurion, a hoplomachus and an eques. If you lose, she will escape to the Empire."
+        ],
+        "defeat": [
+          "The centurion's soldiers fight in good order. The eques rides you down on his magitek mount. The hoplomachus blocks every blow with his shield. Eline Roaille herself cuts your arm from behind. You fall in the dust of Northern Thanalan.",
+          "Eline stands over you. Iron cuffs still hang from her wrists, with broken chains. She was a prisoner this morning. “You came to bring me back in these,” she says. “Then you can wear them.” She tells the hoplomachus to open the cuffs. He breaks the locks with the edge of his shield.",
+          "Eline kneels and closes the cuffs on your wrists. Then she takes the leg irons from a soldier's bag and locks them on your ankles. She links them together with what is left of the chain. She pulls the chain tight, so your hands are pulled down to your feet. “Now you know how it feels,” she says. She puts the key in her pocket. Captain Ilberd watches from the rocks and does not come down. Eline walks through the imperial gate with the soldiers. The gate closes behind her."
+        ]
+      },
+      "ja": {
+        "title": "彼女の鎖",
+        "reason": "エリヌは自分が逃げてきたときの鎖を、あなたの手足にはめた",
+        "background": [
+          "あなたは光の戦士、エオルゼアの英雄だ。エリヌ・ロアユはウルダハの軍の将校だったが、実はガレマール帝国の間者だった。彼女は見張りを殺して街から逃げた。あなたとクリスタルブレイブの隊長イルベルドは、北ザナラーンの、帝国の城壁のすぐ近くで彼女に追いつく。イルベルドは生け捕りにしたいと言う。だが、帝国のVIIコホルスの兵士たちが彼女を助けに出てくる。センチュリオン、ホプロマクス、エクエスだ。負ければ、彼女は帝国へ逃げ去る。"
+        ],
+        "defeat": [
+          "百人隊長の兵士たちは整然と戦う。騎兵が魔導アーマーの馬であなたに突っこんでくる。重装兵はあなたの攻撃をすべて盾で受け止める。エリヌ・ロアユ自身が後ろからあなたの腕を斬る。あなたは北ザナラーンの砂ぼこりの中に倒れる。",
+          "エリヌがあなたを見下ろす。彼女の手首には、まだ鉄の手かせが壊れた鎖ごとぶら下がっている。今朝まで彼女は囚人だった。「これで私を連れ戻しに来たのね。だったら、あなたがつければいい」。彼女は重装兵に手かせを外すよう言う。重装兵は盾のふちで錠を壊す。",
+          "エリヌはひざをつき、その手かせをあなたの手首にはめる。それから兵士の袋から足かせを取り出し、あなたの足首にかける。残った鎖で両方をつなぐ。鎖をきつく引いて、あなたの両手が足の方へ引き下ろされるようにする。「これで、どんな気持ちかわかったでしょう」。彼女は鍵をポケットにしまう。イルベルド隊長は岩の上から見ていて、降りてこない。エリヌは兵士たちと一緒に帝国の門をくぐる。門が彼女の後ろで閉まる。"
+        ]
+      },
+      "de": {
+        "title": "In ihren Ketten",
+        "reason": "Eline legte dir die Fesseln an, aus denen sie selbst entkommen war",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin von Eorzea. Eline Roaille war Offizierin in der Armee von Ul'dah, aber sie war eine Spionin des Garleischen Kaiserreichs. Sie hat ihre Wachen getötet und ist aus der Stadt geflohen. Du und Hauptmann Ilberd von den Kristallstreitern holt sie im Nördlichen Thanalan ein, nahe den kaiserlichen Mauern. Ilberd will sie lebend. Aber Soldaten der VII. Kohorte kommen heraus, um ihr zu helfen: ein Centurio, ein Hoplomachus und ein Eques. Wenn du verlierst, entkommt sie ins Kaiserreich."
+        ],
+        "defeat": [
+          "Die Soldaten des Centurio kämpfen in guter Ordnung. Der Eques reitet dich mit seinem Magitek-Reittier nieder. Der Hoplomachus fängt jeden Schlag mit dem Schild ab. Eline Roaille selbst schneidet dir von hinten in den Arm. Du fällst in den Staub des Nördlichen Thanalan.",
+          "Eline steht über dir. An ihren Handgelenken hängen noch Eisenschellen mit zerrissenen Ketten. Heute Morgen war sie noch eine Gefangene. „Du wolltest mich in diesen hier zurückbringen“, sagt sie. „Dann kannst du sie tragen.“ Sie lässt den Hoplomachus die Schellen öffnen. Er bricht die Schlösser mit der Kante seines Schildes auf.",
+          "Eline kniet sich hin und schließt die Schellen um deine Handgelenke. Dann nimmt sie Fußeisen aus dem Beutel eines Soldaten und schließt sie um deine Knöchel. Sie verbindet beides mit dem Rest der Kette. Sie zieht die Kette straff, sodass deine Hände zu deinen Füßen hinuntergezogen werden. „Jetzt weißt du, wie es sich anfühlt“, sagt sie. Sie steckt den Schlüssel ein. Hauptmann Ilberd sieht von den Felsen aus zu und kommt nicht herunter. Eline geht mit den Soldaten durch das kaiserliche Tor. Das Tor schließt sich hinter ihr."
+        ]
+      },
+      "fr": {
+        "title": "Dans ses chaînes",
+        "reason": "Eline vous a mis les fers dont elle venait elle-même de s’échapper",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne de l'Éorzéa. Eline Roaille était officière dans l'armée d'Ul'dah, mais elle espionnait pour l'Empire garlemaldais. Elle a tué ses gardes et s'est enfuie de la ville. Avec le capitaine Ilberd des Braves du Cristal, vous la rattrapez en Thanalan septentrional, près des murs impériaux. Ilberd la veut vivante. Mais des soldats de la 7e cohorte sortent pour l'aider : un centurio, un hoplomachus et un eques. Si vous perdez, elle s'enfuira dans l'Empire."
+        ],
+        "defeat": [
+          "Les soldats du centurion se battent en bon ordre. L’eques vous renverse avec sa monture magitek. L’hoplomachus arrête chaque coup avec son bouclier. Eline Roaille elle-même vous entaille le bras par-derrière. Vous tombez dans la poussière du Thanalan septentrional.",
+          "Eline se tient au-dessus de vous. Des menottes de fer pendent encore à ses poignets, avec des chaînes brisées. Ce matin, elle était prisonnière. « Tu venais me ramener avec ça, dit-elle. Alors porte-les. » Elle demande à l’hoplomachus d’ouvrir les menottes. Il brise les serrures avec le bord de son bouclier.",
+          "Eline s’agenouille et referme les menottes sur vos poignets. Puis elle prend des fers dans le sac d’un soldat et les ferme sur vos chevilles. Elle relie le tout avec ce qui reste de la chaîne. Elle tire la chaîne bien serrée, pour que vos mains soient tirées vers vos pieds. « Maintenant, tu sais ce que ça fait », dit-elle. Elle met la clé dans sa poche. Le capitaine Ilberd regarde depuis les rochers et ne descend pas. Eline passe la porte impériale avec les soldats. La porte se referme derrière elle."
+        ]
+      },
+      "zh": {
+        "title": "戴上她的镣铐",
+        "reason": "艾莉娜把自己挣脱的镣铐戴到了你的手脚上",
+        "background": [
+          "你是光之战士，艾欧泽亚的英雄。艾莉娜·罗阿耶本是乌尔达哈军队的军官，其实却是加雷马帝国的间谍。她杀了看守，逃出了城。你和水晶义勇队的队长伊尔伯德在北萨纳兰追上了她，那里离帝国的城墙已经很近。伊尔伯德要抓活的。可是帝国第七大队的士兵出来接应她：一个百夫长、一个剑斗士和一个骑士。你要是输了，她就会逃进帝国。"
+        ],
+        "defeat": [
+          "百夫长的士兵打得井井有条。骑士骑着魔导战马向你冲过来。剑斗士用盾牌挡住你的每一下攻击。艾莉娜·罗阿耶亲自从背后砍中你的胳膊。你倒在北萨纳兰的尘土里。",
+          "艾莉娜站在你面前。她的手腕上还挂着铁手铐和断掉的链子。今天早上她还是一个囚犯。“你是来用这个把我抓回去的，”她说，“那就你自己戴着吧。”她叫剑斗士把手铐打开。剑斗士用盾牌的边砸开了锁。",
+          "艾莉娜跪下来，把手铐扣在你的手腕上。接着她从一个士兵的袋子里拿出脚镣，锁在你的脚踝上。她用剩下的链子把手铐和脚镣连在一起，再把链子拉紧，让你的双手被拉到脚边。“现在你知道是什么滋味了，”她说。她把钥匙放进口袋。伊尔伯德队长站在岩石上看着，没有下来。艾莉娜和士兵们一起走进了帝国的城门。城门在她身后关上了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      111
+    ],
+    "note": "Warrior of Light, branded traitor and sheltered by House Fortemps; Gorgagne Mills, Coerthas Western Highlands; three heretics",
+    "text": {
+      "en": {
+        "title": "Sewn into a Sack",
+        "reason": "The heretics sewed you into a grain sack and stacked you with their stores",
+        "background": [
+          "You are the Warrior of Light. The leaders of Eorzea now call you a traitor, and you have found shelter in Ishgard with House Fortemps. Lord Artoirel of House Fortemps is looking for a hiding place of the heretics in the snow of the Coerthas Western Highlands. He sends you alone to follow some footprints. They lead you to a cellar under an old frozen farm. Down there are beds, weapons, food and heretics who left Ishgard. They attack. If you lose, the heretics will escape."
+        ],
+        "defeat": [
+          "The cellar is small and dark. The three heretics know every corner. One throws a lamp at you, and while you turn from the flame, another strikes your back with a club. The third freezes your legs with a spell. You fall among the barrels.",
+          "The heretics talk about what to do with you. “We are leaving tonight,” one says. “We cannot leave her here to talk.” Another points at the empty grain sacks in the corner. They pull one over your head and down to your feet. It smells of old flour. They tie the top.",
+          "Then a woman takes a big needle and thread and sews the sack shut along the side, so you cannot tear it open from inside. Flour gets in your eyes and your mouth. When you move, one of them kicks the sack. “The flour is restless,” he says, and the others laugh. They lift you and put you on a pile of full sacks, and put two more sacks on top of you. You hear them packing their weapons and food. Then the cellar door closes, and the heretics walk away into the snow."
+        ]
+      },
+      "ja": {
+        "title": "麻袋に縫いこまれて",
+        "reason": "異端者たちはあなたを穀物の麻袋に縫いこみ、食料と一緒に積み上げた",
+        "background": [
+          "あなたは光の戦士だ。今、エオルゼアの指導者たちはあなたを裏切り者と呼んでいる。あなたはイシュガルドのフォルタン家にかくまわれている。フォルタン家のアルトアレールは、クルザス西部高地の雪の中で異端者の隠れ家を探している。彼はあなた一人に、ある足跡を追わせる。足跡は、凍りついた古い農場の地下室へ続いていた。そこにはベッド、武器、食料、そしてイシュガルドを捨てた異端者たちがいた。彼らが襲いかかってくる。負ければ、異端者たちは逃げてしまう。"
+        ],
+        "defeat": [
+          "地下室はせまくて暗い。三人の異端者はすみずみまで知っている。一人があなたにランプを投げつけ、あなたが炎から顔をそむけたすきに、別の一人がこん棒であなたの背中を打つ。三人目が魔法であなたの足を凍らせる。あなたは樽の間に倒れる。",
+          "異端者たちは、あなたをどうするか話し合う。「今夜ここを出る。こいつを残していって、しゃべられては困る」と一人が言う。別の一人が、すみにある空の麻袋を指さす。彼らは麻袋をあなたの頭からかぶせ、足まで下ろす。古い小麦粉のにおいがする。彼らは袋の口を縛る。",
+          "それから一人の女が大きな針と糸を取り、袋の横を縫い閉じる。中から破れないようにするためだ。小麦粉があなたの目と口に入る。あなたが動くと、一人が袋を蹴る。「粉が落ち着かないな」と彼が言い、ほかの者たちが笑う。彼らはあなたを持ち上げ、中身の詰まった麻袋の山の上に置き、さらに二つの袋をあなたの上にのせる。彼らが武器と食料を荷造りする音が聞こえる。それから地下室の戸が閉まり、異端者たちは雪の中へ去っていく。"
+        ]
+      },
+      "de": {
+        "title": "In einen Sack genäht",
+        "reason": "Die Ketzer nähten dich in einen Getreidesack",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Die Anführer von Eorzea nennen dich jetzt eine Verräterin, und du hast in Ishgard beim Haus Fortemps Schutz gefunden. Artoirel vom Haus Fortemps sucht im Schnee des Westlichen Hochlands von Coerthas ein Versteck der Ketzer. Er schickt dich allein los, um ein paar Fußspuren zu folgen. Sie führen dich in einen Keller unter einem alten, eingefrorenen Hof. Dort unten gibt es Betten, Waffen, Essen und Ketzer, die Ishgard verlassen haben. Sie greifen an. Wenn du verlierst, entkommen die Ketzer."
+        ],
+        "defeat": [
+          "Der Keller ist klein und dunkel. Die drei Ketzer kennen jede Ecke. Einer wirft eine Lampe nach dir, und während du dich von der Flamme abwendest, schlägt dir ein anderer mit einer Keule in den Rücken. Der dritte friert deine Beine mit einem Zauber ein. Du fällst zwischen die Fässer.",
+          "Die Ketzer beraten, was sie mit dir machen sollen. „Wir gehen heute Nacht“, sagt einer. „Wir können sie nicht hierlassen, damit sie redet.“ Ein anderer zeigt auf die leeren Getreidesäcke in der Ecke. Sie ziehen dir einen über den Kopf bis zu den Füßen. Er riecht nach altem Mehl. Sie binden ihn oben zu.",
+          "Dann nimmt eine Frau eine große Nadel und Garn und näht den Sack an der Seite zu, damit du ihn von innen nicht aufreißen kannst. Mehl kommt dir in die Augen und in den Mund. Wenn du dich bewegst, tritt einer gegen den Sack. „Das Mehl ist unruhig“, sagt er, und die anderen lachen. Sie heben dich hoch, legen dich auf einen Stapel voller Säcke und legen noch zwei Säcke auf dich. Du hörst, wie sie ihre Waffen und ihr Essen packen. Dann schließt sich die Kellertür, und die Ketzer gehen hinaus in den Schnee."
+        ]
+      },
+      "fr": {
+        "title": "Cousue dans un sac",
+        "reason": "Les hérétiques vous ont cousue dans un sac de grain",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Les dirigeants de l'Éorzéa vous traitent maintenant de traîtresse, et vous avez trouvé refuge à Ishgard, chez la maison Fortemps. Artoirel, de la maison Fortemps, cherche une cachette des hérétiques dans la neige des Hautes terres du Coerthas occidental. Il vous envoie seule suivre des traces de pas. Elles vous mènent à une cave sous une vieille ferme gelée. En bas, il y a des lits, des armes, de la nourriture et des hérétiques qui ont quitté Ishgard. Ils attaquent. Si vous perdez, les hérétiques s'enfuiront."
+        ],
+        "defeat": [
+          "La cave est petite et sombre. Les trois hérétiques en connaissent chaque coin. L’un vous lance une lampe, et pendant que vous vous détournez de la flamme, un autre vous frappe dans le dos avec une massue. Le troisième vous gèle les jambes avec un sort. Vous tombez parmi les tonneaux.",
+          "Les hérétiques discutent de ce qu’ils vont faire de vous. « Nous partons ce soir, dit l’un. Nous ne pouvons pas la laisser ici pour qu’elle parle. » Un autre montre les sacs de grain vides dans le coin. Ils vous en passent un par-dessus la tête jusqu’aux pieds. Il sent la vieille farine. Ils ferment le haut avec une corde.",
+          "Puis une femme prend une grosse aiguille et du fil et coud le sac sur le côté, pour que vous ne puissiez pas le déchirer de l’intérieur. La farine vous entre dans les yeux et dans la bouche. Quand vous bougez, l’un d’eux donne un coup de pied dans le sac. « La farine s’agite », dit-il, et les autres rient. Ils vous soulèvent, vous posent sur une pile de sacs pleins et mettent encore deux sacs sur vous. Vous les entendez emballer leurs armes et leurs vivres. Puis la porte de la cave se ferme, et les hérétiques partent dans la neige."
+        ]
+      },
+      "zh": {
+        "title": "缝进麻袋",
+        "reason": "异端者把你缝进粮食麻袋，和他们的存粮堆在一起",
+        "background": [
+          "你是光之战士。艾欧泽亚的领袖们现在说你是叛徒，你在伊修加德的福尔唐家找到了容身之处。福尔唐家的阿图瓦雷尔正在库尔札斯西部高地的雪原上寻找异端者的藏身处。他派你一个人去追一串脚印。脚印把你带到一座冻住的旧农场下面的地窖。地窖里有床、武器、粮食，还有离开了伊修加德的异端者。他们向你扑了过来。你要是输了，异端者们就会逃走。"
+        ],
+        "defeat": [
+          "地窖又小又黑。三个异端者对每个角落都很熟悉。一个人朝你扔来一盏油灯，你转头躲火的时候，另一个人用木棒打中你的后背。第三个人用魔法冻住了你的腿。你倒在木桶中间。",
+          "异端者们商量怎么处置你。“我们今晚就走，”一个人说，“不能把她留在这里说出去。”另一个人指了指角落里的空粮袋。他们把一个麻袋从你头上套下去，一直套到脚。麻袋里有一股陈面粉的味道。他们把袋口扎紧。",
+          "接着一个女人拿来一根大针和线，把麻袋的侧面缝死，让你从里面撕不开。面粉钻进了你的眼睛和嘴里。你一动，就有人踢一脚麻袋。“面粉不老实，”他说，其他人都笑了。他们把你抬起来，放在一堆装满的麻袋上，又在你身上压了两袋。你听见他们收拾武器和粮食。然后地窖的门关上了，异端者们走进了雪地。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      104
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; Vundu stronghold, Sea of Clouds; three Vundu warriors; allies Emmanellain, Haurchefant",
+    "text": {
+      "en": {
+        "title": "Beaten Like a Drum",
+        "reason": "The Vundu beat the war rhythm on your armor with drumsticks",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. Lord Emmanellain, the youngest son of House Fortemps, went to the Sea of Clouds to inspect some islands. The Vundu, a warlike tribe of big feathered people, took him prisoner. You crept into their stronghold at night and found him in a cage. Just as the lock opens, the drums begin. The whole tribe wakes up. Haurchefant arrives to help you. If you lose, Emmanellain stays a prisoner."
+        ],
+        "defeat": [
+          "The three Vundu warriors are huge. One swings a club as long as you are tall. You dodge it, but another catches you with his fist and throws you across the hut. The third stamps on your weapon and breaks it. You lie by the cage.",
+          "The drums of the stronghold are still beating. The biggest warrior looks at you and at your armor. He knocks on your breastplate with his knuckles. It rings. He laughs and calls the drummers. They bring their sticks. “Good drum,” he says. “Small, but loud.”",
+          "The drummers kneel around you and start to beat. One beats on your breastplate, one on your shoulder guards, one on your helmet. They beat the war rhythm of the Vundu, loud and fast. The whole tribe dances around you. When the rhythm slows, they beat softly. When it speeds up, they beat hard, and your head rings inside the helmet. The song goes on for a long time. Haurchefant fights to reach you but is pushed back by the dancers. When the song ends, the Vundu lock Emmanellain back in his cage."
+        ]
+      },
+      "ja": {
+        "title": "太鼓にされて",
+        "reason": "ヴンド族の戦士たちは、ばちであなたの鎧をたたき、戦いの拍子を打った",
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。フォルタン家の末の息子エマネランは、島々を見て回るためにアバラシア雲海へ出かけた。ところが、羽毛に覆われた大柄で好戦的な部族、ブンド族に捕らえられてしまった。あなたは夜、彼らの砦に忍びこみ、檻の中の彼を見つけた。錠が外れたちょうどそのとき、太鼓が鳴り始める。部族全体が目を覚ます。オルシュファンが助けに駆けつける。負ければ、エマネランは捕らわれたままだ。"
+        ],
+        "defeat": [
+          "三人のヴンド族の戦士は巨大だ。一人はあなたの背丈ほどもあるこん棒を振り回す。あなたはそれをよけるが、別の一人のこぶしにとらえられ、小屋の向こうまで投げ飛ばされる。三人目があなたの武器を踏みつけて折る。あなたは檻のそばに倒れている。",
+          "とりでの太鼓はまだ鳴りつづけている。いちばん大きな戦士が、あなたとあなたの鎧を見る。彼はこぶしの関節であなたの胸当てをたたく。いい音が鳴る。彼は笑い、太鼓打ちたちを呼ぶ。彼らはばちを持ってくる。「いい太鼓だ。小さいが、よく鳴る」。",
+          "太鼓打ちたちはあなたを囲んでひざをつき、たたきはじめる。一人は胸当てを、一人は肩当てを、一人は兜をたたく。彼らはヴンド族の戦いの拍子を、大きく速く打ち鳴らす。部族全体があなたの周りで踊る。拍子がゆっくりになると、彼らはそっとたたく。速くなると強くたたき、兜の中であなたの頭がわんわんと鳴る。歌は長く続く。オルシュファンはあなたのもとへ行こうと戦うが、踊る者たちに押し返される。歌が終わると、ヴンド族はエマネランをまた檻に閉じこめる。"
+        ]
+      },
+      "de": {
+        "title": "Wie eine Trommel geschlagen",
+        "reason": "Die Vundu trommelten den Kriegstakt auf deiner Rüstung",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Emmanellain, der jüngste Sohn des Hauses Fortemps, ist ins Wolkenmeer gereist, um ein paar Inseln zu besichtigen. Die Vundo, ein kriegerischer Stamm großer, gefiederter Leute, haben ihn gefangen genommen. Du hast dich nachts in ihre Festung geschlichen und ihn in einem Käfig gefunden. Gerade als das Schloss aufgeht, beginnen die Trommeln. Der ganze Stamm wacht auf. Haurchefant kommt, um dir zu helfen. Wenn du verlierst, bleibt Emmanellain gefangen."
+        ],
+        "defeat": [
+          "Die drei Vundu-Krieger sind riesig. Einer schwingt eine Keule, so lang, wie du groß bist. Du weichst ihr aus, aber ein anderer erwischt dich mit der Faust und schleudert dich quer durch die Hütte. Der dritte tritt auf deine Waffe und zerbricht sie. Du liegst neben dem Käfig.",
+          "Die Trommeln der Festung schlagen noch immer. Der größte Krieger sieht dich und deine Rüstung an. Er klopft mit den Knöcheln auf deinen Brustpanzer. Es klingt. Er lacht und ruft die Trommler. Sie bringen ihre Schlegel. „Gute Trommel“, sagt er. „Klein, aber laut.“",
+          "Die Trommler knien sich um dich und fangen an zu schlagen. Einer schlägt auf deinen Brustpanzer, einer auf deine Schulterstücke, einer auf deinen Helm. Sie schlagen den Kriegstakt der Vundu, laut und schnell. Der ganze Stamm tanzt um dich herum. Wenn der Takt langsamer wird, schlagen sie leise. Wenn er schneller wird, schlagen sie hart, und dein Kopf dröhnt im Helm. Das Lied dauert lange. Haurchefant kämpft, um zu dir zu kommen, aber die Tänzer drängen ihn zurück. Als das Lied endet, sperren die Vundu Emmanellain wieder in seinen Käfig."
+        ]
+      },
+      "fr": {
+        "title": "Battue comme un tambour",
+        "reason": "Les guerriers vundu ont battu le rythme de guerre sur votre armure",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. Emmanellain, le plus jeune fils de la maison Fortemps, est parti dans l'Écume des cieux pour inspecter quelques îles. Les Vundu, une tribu guerrière de grandes créatures à plumes, l'ont fait prisonnier. La nuit, vous vous êtes glissée dans leur forteresse et vous l'avez trouvé dans une cage. Au moment où la serrure s'ouvre, les tambours commencent. Toute la tribu se réveille. Haurchefant arrive pour vous aider. Si vous perdez, Emmanellain restera prisonnier."
+        ],
+        "defeat": [
+          "Les trois guerriers vundu sont énormes. L’un balance une massue aussi longue que vous êtes grande. Vous l’évitez, mais un autre vous attrape d’un coup de poing et vous jette à travers la hutte. Le troisième marche sur votre arme et la brise. Vous restez étendue près de la cage.",
+          "Les tambours de la forteresse battent toujours. Le plus grand guerrier vous regarde, vous et votre armure. Il frappe votre plastron avec ses jointures. Cela résonne. Il rit et appelle les tambourinaires. Ils apportent leurs baguettes. « Bon tambour, dit-il. Petit, mais sonore. »",
+          "Les tambourinaires s’agenouillent autour de vous et commencent à frapper. L’un frappe sur votre plastron, l’un sur vos épaulières, l’un sur votre casque. Ils battent le rythme de guerre des Vundu, fort et vite. Toute la tribu danse autour de vous. Quand le rythme ralentit, ils frappent doucement. Quand il accélère, ils frappent fort, et votre tête résonne dans le casque. Le chant dure longtemps. Haurchefant se bat pour vous rejoindre, mais les danseurs le repoussent. Quand le chant finit, les Vundu enferment de nouveau Emmanellain dans sa cage."
+        ]
+      },
+      "zh": {
+        "title": "被当成鼓敲",
+        "reason": "温杜族战士用鼓槌在你的盔甲上敲出战鼓的节拍",
+        "background": [
+          "你是光之战士，在伊修加德避难。福尔唐家最小的儿子埃马内兰到阿巴拉提亚云海去视察几座岛，结果被温杜族抓走了。温杜族是一个好战的部族，个子高大，浑身长着羽毛。你夜里偷偷溜进他们的据点，在一个笼子里找到了他。锁刚打开，鼓声就响了起来。整个部族都醒了。奥尔什方赶来帮你。你要是输了，埃马内兰就还得被关着。"
+        ],
+        "defeat": [
+          "三个温杜族战士身材巨大。一个挥着和你一样高的木棒。你躲开了，另一个一拳打中你，把你从小屋这头扔到那头。第三个一脚踩断了你的武器。你躺在笼子旁边。",
+          "据点里的鼓还在响。最高大的战士看了看你，又看了看你的盔甲。他用指节敲了敲你的胸甲，发出清脆的声音。他笑着叫来鼓手们。鼓手们拿着鼓槌来了。“好鼓，”他说，“个子小，声音响。”",
+          "鼓手们围着你跪下，开始敲。一个敲你的胸甲，一个敲你的护肩，一个敲你的头盔。他们敲出温杜族的战斗节拍，又响又快。整个部族围着你跳起舞来。节拍慢下来时，他们就轻轻地敲。节拍快起来时，他们就用力敲，你的头在头盔里嗡嗡作响。这首歌持续了很久。奥尔什方想冲到你身边，却被跳舞的人挤了回去。歌声停了，温杜族又把埃马内兰锁回了笼子里。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      105
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; Ruling Chamber trial by combat; Ser Grinnaux and Ser Paulecrain; ally Alphinaud; Tataru's champion",
+    "text": {
+      "en": {
+        "title": "The Broken Blade",
+        "reason": "Grinnaux broke your weapon over his knee and laid the pieces on you",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard by House Fortemps. Ser Grinnaux, a knight of the archbishop's own guard, has accused your friends Alphinaud and Tataru of heresy. The matter will be decided by a trial by combat in the court of Ishgard. Alphinaud fights for himself, and you fight as Tataru's champion. Grinnaux and Ser Paulecrain fight against you. The benches are full of nobles. If you lose, Alphinaud and Tataru will be condemned as heretics."
+        ],
+        "defeat": [
+          "Grinnaux fights with a huge sword, and Paulecrain with ice magic. Alphinaud falls first. You fight on alone. Ice freezes your feet to the floor, and Grinnaux's sword strikes your shield arm. His boot sends you onto your back. The nobles on the benches stand up to see.",
+          "Grinnaux puts his foot on your chest. He calls up to the judges: “The champion has fallen. By the old law, the loser's weapon is broken.” He bends down and picks up your weapon. He holds it up so that all the nobles can see it. Then he breaks it over his knee. The sound is loud in the hall.",
+          "He drops the two pieces on your chest. Paulecrain picks up the pieces and lays them across you in the shape of a cross, the sign for a dead knight. The nobles clap. Grinnaux tells them this is what a heretic's champion is worth. He takes your shield and turns it upside down and leans it against your head, the old sign of shame. Then the judges stand. They declare that Alphinaud and Tataru are heretics. Temple Knights come forward to take them away."
+        ]
+      },
+      "ja": {
+        "title": "折られた武器",
+        "reason": "グリノーはあなたの武器をひざで折り、その破片をあなたの上に置いた",
+        "background": [
+          "あなたは光の戦士。フォルタン家にかくまわれてイシュガルドにいる。教皇直属の騎士、戦狂のグリノーが、あなたの仲間アルフィノとタタルを異端だと訴えた。この件はイシュガルドの法廷で、決闘裁判で決められる。アルフィノは自分で戦い、あなたはタタルの代わりに戦う。相手はグリノーとポールクランだ。客席は貴族でいっぱいだ。負ければ、アルフィノとタタルは異端者として裁かれる。"
+        ],
+        "defeat": [
+          "グリノーは巨大な剣で、ポールクランは氷の魔法で戦う。アルフィノが先に倒れる。あなたは一人で戦いつづける。氷があなたの足を床に凍りつかせ、グリノーの剣が盾を持つ腕を打つ。彼のブーツに蹴られ、あなたはあおむけに倒れる。席の貴族たちが見ようと立ち上がる。",
+          "グリノーがあなたの胸に足をのせる。彼は審判たちに向かって叫ぶ。「代理人は倒れた。古いおきてにより、敗者の武器は折られる」。彼はかがんで、あなたの武器を拾い上げる。貴族たちみんなに見えるように、高くかかげる。それからひざに当てて折る。その音が広間に大きく響く。",
+          "彼は二つになった武器をあなたの胸の上に落とす。ポールクランがその破片を拾い、あなたの上に十字の形に並べる。死んだ騎士のしるしだ。貴族たちが手をたたく。グリノーは、異端者の代理人の値打ちはこの程度だと彼らに言う。彼はあなたの盾を取って逆さにし、あなたの頭に立てかける。古くからある恥のしるしだ。それから審判たちが立ち上がる。彼らはアルフィノとタタルを異端者と宣言する。神殿騎士たちが二人を連れていくために進み出る。"
+        ]
+      },
+      "de": {
+        "title": "Die zerbrochene Waffe",
+        "reason": "Grinnaux zerbrach deine Waffe über dem Knie und legte dir die Stücke auf",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst beim Haus Fortemps in Ishgard. Grinnaux, ein Ritter der Leibgarde des Erzbischofs, hat deine Freunde Alphinaud und Tataru der Ketzerei beschuldigt. Die Sache wird im Gericht von Ishgard durch einen Zweikampf entschieden. Alphinaud kämpft für sich selbst, und du kämpfst für Tataru. Grinnaux und Paulecrain kämpfen gegen euch. Die Bänke sind voller Adliger. Wenn du verlierst, werden Alphinaud und Tataru als Ketzer verurteilt."
+        ],
+        "defeat": [
+          "Grinnaux kämpft mit einem riesigen Schwert, Paulecrain mit Eismagie. Alphinaud fällt zuerst. Du kämpfst allein weiter. Eis friert deine Füße am Boden fest, und Grinnaux' Schwert trifft deinen Schildarm. Sein Stiefel wirft dich auf den Rücken. Die Adligen auf den Bänken stehen auf, um zu sehen.",
+          "Grinnaux stellt seinen Fuß auf deine Brust. Er ruft zu den Richtern hinauf: „Die Streiterin ist gefallen. Nach altem Recht wird die Waffe des Verlierers zerbrochen.“ Er bückt sich und hebt deine Waffe auf. Er hält sie hoch, damit alle Adligen sie sehen. Dann zerbricht er sie über dem Knie. Das Geräusch ist laut im Saal.",
+          "Er lässt die beiden Stücke auf deine Brust fallen. Paulecrain hebt die Stücke auf und legt sie in Form eines Kreuzes auf dich, das Zeichen für einen toten Ritter. Die Adligen klatschen. Grinnaux sagt ihnen, so viel sei die Streiterin von Ketzern wert. Er nimmt deinen Schild, dreht ihn um und lehnt ihn an deinen Kopf, das alte Zeichen der Schande. Dann stehen die Richter auf. Sie erklären Alphinaud und Tataru zu Ketzern. Tempelritter treten vor, um sie abzuführen."
+        ]
+      },
+      "fr": {
+        "title": "L’arme brisée",
+        "reason": "Grinnaux a brisé votre arme sur son genou et posé les morceaux sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, accueillie à Ishgard par la maison Fortemps. Sire Grinnaux, un chevalier de la garde de l'archevêque, accuse vos amis Alphinaud et Tataru d'hérésie. L'affaire sera jugée par un duel au tribunal d'Ishgard. Alphinaud se bat pour lui-même, et vous vous battez pour Tataru. Grinnaux et sire Paulecrain se battent contre vous. Les bancs sont pleins de nobles. Si vous perdez, Alphinaud et Tataru seront condamnés comme hérétiques."
+        ],
+        "defeat": [
+          "Grinnaux se bat avec une énorme épée, Paulecrain avec la magie de glace. Alphinaud tombe le premier. Vous continuez seule. La glace gèle vos pieds au sol, et l’épée de Grinnaux frappe votre bras qui tient le bouclier. Sa botte vous renverse sur le dos. Les nobles sur les bancs se lèvent pour voir.",
+          "Grinnaux pose le pied sur votre poitrine. Il crie vers les juges : « La championne est tombée. Selon la vieille loi, l’arme du vaincu est brisée. » Il se penche et ramasse votre arme. Il la lève pour que tous les nobles la voient. Puis il la brise sur son genou. Le bruit résonne dans la salle.",
+          "Il laisse tomber les deux morceaux sur votre poitrine. Paulecrain ramasse les morceaux et les pose sur vous en forme de croix, le signe d’un chevalier mort. Les nobles applaudissent. Grinnaux leur dit que c’est tout ce que vaut la championne des hérétiques. Il prend votre bouclier, le retourne et l’appuie contre votre tête, le vieux signe de la honte. Puis les juges se lèvent. Ils déclarent Alphinaud et Tataru hérétiques. Des chevaliers du Temple s’avancent pour les emmener."
+        ]
+      },
+      "zh": {
+        "title": "折断的武器",
+        "reason": "格里诺在膝盖上折断了你的武器，把碎片放在你身上",
+        "background": [
+          "你是光之战士，在伊修加德受福尔唐家保护。教皇亲卫骑士战争狂格里诺控告你的朋友阿尔菲诺和塔塔露是异端。这件事要在伊修加德的法庭上用决斗来裁判。阿尔菲诺为自己而战，你作为塔塔露的代理人出战。对手是格里诺和冷火波勒克兰。看台上坐满了贵族。你要是输了，阿尔菲诺和塔塔露就会被判为异端。"
+        ],
+        "defeat": [
+          "格里诺用一把巨大的剑，波勒克兰用冰的魔法。阿尔菲诺先倒下了。你一个人继续战斗。冰把你的脚冻在地上，格里诺的剑砍中你拿盾的胳膊。他一脚把你踢得仰面倒下。看台上的贵族们都站起来看。",
+          "格里诺把脚踩在你胸口。他朝法官们喊道：“代理人倒下了。按照古老的规矩，输的人的武器要被折断。”他弯腰捡起你的武器，高高举起，让所有贵族都看得见。然后他把武器在膝盖上折断了。断裂的声音在大厅里很响。",
+          "他把两截武器丢在你胸口。波勒克兰捡起碎片，在你身上摆成一个十字，那是死去的骑士的记号。贵族们鼓起掌来。格里诺对他们说，异端的代理人就值这么多。他拿起你的盾牌倒过来，靠在你头边，这是古老的耻辱记号。然后法官们站了起来，宣布阿尔菲诺和塔塔露是异端。神殿骑士们走上前去，要把他们带走。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      106
+    ],
+    "note": "Warrior of Light; Halatali; Ilberd and Crystal Braves (lancer, archer, conjurer); allies Alphinaud, Yugiri, Raubahn",
+    "text": {
+      "en": {
+        "title": "The Match Called",
+        "reason": "Ilberd held up your arm and announced your defeat like an arena match",
+        "background": [
+          "You are the Warrior of Light. Raubahn, the general of Ul'dah's army, has been imprisoned for a murder that never happened. The Crystal Braves, a company your friend Alphinaud founded, were bought by your enemies and now guard him. Their captain is Ilberd. You, Alphinaud and the ninja Yugiri go into Halatali, an old training ground for gladiators, to free Raubahn before he is executed. You find him, but Ilberd and his men are waiting. If you lose, Raubahn will be executed."
+        ],
+        "defeat": [
+          "The Crystal Braves fight together well. The archer pins you down, the conjurer heals the lancer, and the lancer's spear finds every gap. Ilberd's sword hits your shoulder and knocks you onto the sand of the old training ground.",
+          "Ilberd looks around at the empty benches of Halatali. “Gladiators fought here,” he says. “The crowd always wanted to hear the result.” He grabs your wrist and drags you to the middle of the sand. He pulls you up to your knees and holds you there by the collar.",
+          "He raises his voice as if the benches were full. “In this corner, the Warrior of Light, the hope of Eorzea!” His men boo. He lets go of your collar, and you fall on your face. “Down in one!” he shouts. His men cheer. He pulls you up again. “Shall we see it again?” They cheer louder. He drops you again. He counts to ten over you, slowly, like an arena judge. Then he lifts your hand and lets it fall. “The winner: the Crystal Braves,” he says. Alphinaud has to watch. Then Ilberd sends his men to the cell where Raubahn waits."
+        ]
+      },
+      "ja": {
+        "title": "勝敗の宣告",
+        "reason": "イルベルドはあなたの腕を持ち上げ、闘技場の試合のように敗北を告げた",
+        "background": [
+          "あなたは光の戦士だ。ウルダハの軍の将軍ラウバーンが、実際には起きていない殺人の罪で捕らえられた。仲間のアルフィノが作った部隊、クリスタルブレイブは敵に買収され、今は彼を見張っている。その隊長がイルベルドだ。あなたとアルフィノ、忍びのユウギリは、ラウバーンが処刑される前に助け出そうと、剣闘士の古い修練所ハラタリに入る。彼を見つけたが、イルベルドと部下たちが待ち構えていた。負ければ、ラウバーンは処刑される。"
+        ],
+        "defeat": [
+          "クリスタルブレイブは息を合わせて戦う。弓兵があなたの動きを封じ、幻術士が槍兵を回復し、槍兵の槍があらゆるすき間を突く。イルベルドの剣があなたの肩を打ち、古い訓練場の砂の上にあなたを倒す。",
+          "イルベルドはハラタリの誰もいない客席を見回す。「ここでは剣闘士が戦った。客はいつも勝敗を聞きたがったものだ」。彼はあなたの手首をつかみ、砂の真ん中まで引きずっていく。あなたをひざ立ちにさせ、えり首をつかんでそのままにする。",
+          "彼は、客席が満員であるかのように声を張り上げる。「こちらに控えしは光の戦士、エオルゼアの希望！」手下たちがブーイングをする。彼がえり首を放すと、あなたは顔から倒れる。「一撃で沈んだ！」と彼は叫ぶ。手下たちが歓声を上げる。彼はまたあなたを引き起こす。「もう一度見たいか？」歓声はさらに大きくなる。彼はまたあなたを落とす。彼は闘技場の審判のように、あなたの上でゆっくり十まで数える。それからあなたの手を持ち上げ、落とす。「勝者、クリスタルブレイブ」。アルフィノはそれを見ているしかない。それからイルベルドは、ラウバーンが待つ牢へ手下たちを向かわせる。"
+        ]
+      },
+      "de": {
+        "title": "Der Kampf verkündet",
+        "reason": "Ilberd hob deinen Arm und verkündete deine Niederlage wie in der Arena",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Raubahn, der General der Armee von Ul'dah, wurde für einen Mord eingesperrt, den es nie gab. Die Kristallstreiter, eine Truppe, die dein Freund Alphinaud gegründet hat, wurden von deinen Feinden gekauft und bewachen ihn jetzt. Ihr Hauptmann ist Ilberd. Du, Alphinaud und die Ninja Yugiri geht nach Halatali, einem alten Übungsplatz für Gladiatoren, um Raubahn vor seiner Hinrichtung zu befreien. Ihr findet ihn, aber Ilberd und seine Leute warten schon. Wenn du verlierst, wird Raubahn hingerichtet."
+        ],
+        "defeat": [
+          "Die Kristallbrigade kämpft gut zusammen. Der Bogenschütze hält dich fest, der Druide heilt den Lanzenträger, und der Speer des Lanzenträgers findet jede Lücke. Ilberds Schwert trifft deine Schulter und wirft dich in den Sand des alten Übungsplatzes.",
+          "Ilberd sieht sich auf den leeren Bänken von Halatali um. „Hier haben Gladiatoren gekämpft“, sagt er. „Die Menge wollte immer das Ergebnis hören.“ Er packt dein Handgelenk und schleift dich in die Mitte des Sandes. Er zieht dich auf die Knie und hält dich am Kragen fest.",
+          "Er erhebt die Stimme, als wären die Bänke voll. „In dieser Ecke: die Kriegerin des Lichts, die Hoffnung Eorzeas!“ Seine Männer buhen. Er lässt deinen Kragen los, und du fällst aufs Gesicht. „Mit einem Schlag am Boden!“, ruft er. Seine Männer jubeln. Er zieht dich wieder hoch. „Wollen wir das noch einmal sehen?“ Sie jubeln lauter. Er lässt dich wieder fallen. Er zählt langsam über dir bis zehn, wie ein Arenarichter. Dann hebt er deine Hand und lässt sie fallen. „Der Sieger: die Kristallbrigade“, sagt er. Alphinaud muss zusehen. Dann schickt Ilberd seine Männer zu der Zelle, in der Raubahn wartet."
+        ]
+      },
+      "fr": {
+        "title": "Le combat annoncé",
+        "reason": "Ilberd vous a levé le bras et annoncé votre défaite comme dans l’arène",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Raubahn, le général de l'armée d'Ul'dah, a été emprisonné pour un meurtre qui n'a jamais eu lieu. Les Braves du Cristal, une troupe fondée par votre ami Alphinaud, ont été achetés par vos ennemis et le gardent maintenant. Leur capitaine est Ilberd. Avec Alphinaud et la ninja Yugiri, vous entrez à Halatali, un vieux terrain d'entraînement de gladiateurs, pour libérer Raubahn avant son exécution. Vous le trouvez, mais Ilberd et ses hommes vous attendent. Si vous perdez, Raubahn sera exécuté."
+        ],
+        "defeat": [
+          "Les hommes d’Ilberd se battent bien ensemble. L’archer vous cloue sur place, l’élémentaliste soigne le lancier, et la lance du lancier trouve chaque faille. L’épée d’Ilberd vous frappe à l’épaule et vous jette sur le sable du vieux terrain d’entraînement.",
+          "Ilberd regarde les gradins vides de Halatali. « Les gladiateurs se battaient ici, dit-il. La foule voulait toujours entendre le résultat. » Il vous attrape par le poignet et vous traîne au milieu du sable. Il vous remet à genoux et vous tient par le col.",
+          "Il élève la voix comme si les gradins étaient pleins. « Dans ce coin, la Guerrière de la Lumière, l’espoir d’Éorzéa ! » Ses hommes huent. Il lâche votre col, et vous tombez face contre terre. « À terre en un coup ! » crie-t-il. Ses hommes applaudissent. Il vous relève. « On le revoit ? » Ils crient plus fort. Il vous laisse retomber. Il compte jusqu’à dix au-dessus de vous, lentement, comme un juge d’arène. Puis il lève votre main et la laisse tomber. « Le vainqueur : ma compagnie », dit-il. Alphinaud doit regarder. Puis Ilberd envoie ses hommes à la cellule où Raubahn attend."
+        ]
+      },
+      "zh": {
+        "title": "宣布胜负",
+        "reason": "伊尔伯德举起你的胳膊，像竞技场比赛一样宣布你输了",
+        "background": [
+          "你是光之战士。乌尔达哈军队的将军劳班因为一桩根本没有发生过的谋杀案被关了起来。你的朋友阿尔菲诺创建的水晶义勇队被你的敌人收买了，现在负责看守他。他们的队长是钝剑伊尔伯德。你、阿尔菲诺和忍者夕雾走进日影地修炼所，那是一处古老的剑斗士训练场，要在劳班被处死前把他救出来。你们找到了他，可是伊尔伯德和他的手下已经在等着了。你要是输了，劳班就会被处死。"
+        ],
+        "defeat": [
+          "水晶义勇队配合得很好。弓箭手压得你动弹不得，幻术师给枪兵治伤，枪兵的长枪专找你的空当。伊尔伯德的剑砍中你的肩膀，把你打倒在古老训练场的沙地上。",
+          "伊尔伯德看了看日影地修炼所空荡荡的看台。“剑斗士在这里比武，”他说，“观众总是想听结果。”他抓住你的手腕，把你拖到沙地中央，拉着你跪起来，揪着你的衣领不放。",
+          "他提高嗓门，好像看台上坐满了人。“这一边是光之战士，艾欧泽亚的希望！”他的手下们发出嘘声。他松开你的衣领，你脸朝下倒了下去。“一下就倒了！”他大喊。手下们欢呼起来。他又把你拉起来。“要不要再看一次？”欢呼声更大了。他又松手让你倒下。他像竞技场的裁判一样，在你身边慢慢数到十。然后他举起你的手，再松开。“胜者，水晶义勇队，”他说。阿尔菲诺只能看着。然后伊尔伯德派手下去劳班等着的牢房。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      108
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; Akh Afah Amphitheatre in Snowcloak; Louistiaux and heretics; Alphinaud and Estinien present (not in battle list)",
+    "text": {
+      "en": {
+        "title": "The Frost Prayer",
+        "reason": "The heretics laid their hands on you one by one and prayed frost over you",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. Alphinaud wants to find the leader of the heretics, Lady Iceheart, and end the dragon war by talking. Estinien, a famous dragon hunter, comes along. You go to an old amphitheatre deep in the ice, where the heretics once called down their goddess Shiva and where you defeated her. To the heretics this is holy ground. Alphinaud starts to speak. Their champion, Louistiaux, does not listen and attacks. If you lose, the talks are over before they start."
+        ],
+        "defeat": [
+          "Louistiaux fights with the fury of a man on holy ground. The heretics behind him throw ice. Your feet slip on the frozen floor, and his blade cuts your side. You fall in the middle of the amphitheatre, on the spot where you once defeated Shiva.",
+          "Louistiaux looks down at you. “Here you killed our goddess,” he says. “Here she will judge you.” He calls the heretics down from the stone seats. “Each of you, give her a prayer.” The first heretic kneels and lays a cold hand on your forehead. She whispers a prayer to Shiva. Frost spreads from her hand over your face.",
+          "The next heretic lays his hand on your chest and prays. Frost covers your armor. The next one prays over your hands, and your fingers freeze to the floor. One by one, every heretic in the amphitheatre comes down and prays. The frost grows thicker. Your breath turns white, and then you cannot feel your feet. Louistiaux says the last prayer himself. You are white with frost from head to foot. Alphinaud's words are not heard. The heretics walk out of the amphitheatre, and the talks are over."
+        ]
+      },
+      "ja": {
+        "title": "霜の祈り",
+        "reason": "異端者たちは一人ずつあなたに手を当て、祈りで霜をおろした",
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。アルフィノは、異端者の頭である氷の巫女を見つけ、話し合いで竜との戦争を終わらせたいと願っている。名高い竜狩り、エスティニアンもついてくる。あなたたちは氷の奥深くにある古い円形劇場へ行く。かつて異端者たちが女神シヴァを呼び降ろし、あなたが彼女を倒した場所だ。異端者にとって、ここは聖地だ。アルフィノが話し始める。だが彼らの勇士、ウジェネールは聞こうともせず、襲いかかってくる。負ければ、話し合いは始まる前に終わる。"
+        ],
+        "defeat": [
+          "ルイスワーは聖地を守る者の怒りで戦う。その後ろの異端者たちが氷を投げる。凍った床で足がすべり、彼の刃があなたの脇腹を斬る。あなたは円形劇場の真ん中に倒れる。かつてあなたがシヴァを倒した場所だ。",
+          "ルイスワーがあなたを見下ろす。「ここでおまえは我らの女神を殺した。ここで女神がおまえを裁く」。彼は石の席から異端者たちを呼び下ろす。「一人ずつ、この女に祈りをささげよ」。最初の異端者がひざをつき、冷たい手をあなたの額に当てる。彼女はシヴァへの祈りをささやく。その手から、霜があなたの顔に広がる。",
+          "次の異端者があなたの胸に手を当てて祈る。霜があなたの鎧をおおう。その次の者はあなたの両手の上で祈り、あなたの指は床に凍りつく。円形劇場にいる異端者の全員が、一人ずつ降りてきて祈る。霜はだんだん厚くなる。あなたの息は白くなり、やがて足の感覚がなくなる。最後の祈りは、ルイスワー自身がささげる。あなたは頭から足まで霜で真っ白になっている。アルフィノの言葉は誰にも届かない。異端者たちは円形劇場から出ていき、話し合いは終わる。"
+        ]
+      },
+      "de": {
+        "title": "Das Frostgebet",
+        "reason": "Die Ketzer legten dir nacheinander die Hand auf und beteten Frost über dich",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Alphinaud will die Anführerin der Ketzer finden, die Eisherz genannt wird, und den Drachenkrieg durch Reden beenden. Estinien, ein berühmter Drachenjäger, kommt mit. Ihr geht zu einem alten Amphitheater tief im Eis, wo die Ketzer einst ihre Göttin Shiva herabgerufen haben und wo du sie besiegt hast. Für die Ketzer ist das heiliger Boden. Alphinaud beginnt zu reden. Ihr Kämpfer Eugenaire hört nicht zu und greift an. Wenn du verlierst, sind die Gespräche vorbei, bevor sie anfangen."
+        ],
+        "defeat": [
+          "Louistiaux kämpft mit dem Zorn eines Mannes auf heiligem Boden. Die Ketzer hinter ihm werfen Eis. Deine Füße rutschen auf dem gefrorenen Boden, und seine Klinge schneidet dir in die Seite. Du fällst in der Mitte des Amphitheaters, an der Stelle, an der du einst Shiva besiegt hast.",
+          "Louistiaux sieht auf dich herab. „Hier hast du unsere Göttin getötet“, sagt er. „Hier wird sie über dich richten.“ Er ruft die Ketzer von den Steinsitzen herunter. „Jeder von euch spricht ein Gebet für sie.“ Die erste Ketzerin kniet sich hin und legt dir eine kalte Hand auf die Stirn. Sie flüstert ein Gebet an Shiva. Frost breitet sich von ihrer Hand über dein Gesicht aus.",
+          "Der nächste Ketzer legt dir die Hand auf die Brust und betet. Frost bedeckt deine Rüstung. Der nächste betet über deinen Händen, und deine Finger frieren am Boden fest. Einer nach dem anderen kommen alle Ketzer im Amphitheater herunter und beten. Der Frost wird dicker. Dein Atem wird weiß, und dann spürst du deine Füße nicht mehr. Das letzte Gebet spricht Louistiaux selbst. Du bist von Kopf bis Fuß weiß vor Frost. Alphinauds Worte hört niemand. Die Ketzer verlassen das Amphitheater, und die Gespräche sind vorbei."
+        ]
+      },
+      "fr": {
+        "title": "La prière du givre",
+        "reason": "Les hérétiques ont posé la main sur vous un par un et prié le givre sur vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. Alphinaud veut trouver la chef des hérétiques, la Dame de glace, et finir la guerre contre les dragons en discutant. Estinien, un célèbre chasseur de dragons, vient avec vous. Vous allez dans un vieil amphithéâtre au fond de la glace, là où les hérétiques ont fait descendre leur déesse Shiva et où vous l'avez vaincue. Pour les hérétiques, c'est une terre sainte. Alphinaud commence à parler. Leur champion, Eugénaire, n'écoute pas et attaque. Si vous perdez, les discussions seront finies avant d'avoir commencé."
+        ],
+        "defeat": [
+          "Louistiaux se bat avec la rage d’un homme sur une terre sacrée. Les hérétiques derrière lui lancent de la glace. Vos pieds glissent sur le sol gelé, et sa lame vous entaille le flanc. Vous tombez au milieu de l’amphithéâtre, à l’endroit où vous avez autrefois vaincu Shiva.",
+          "Louistiaux vous regarde de haut. « Ici, tu as tué notre déesse, dit-il. Ici, elle va te juger. » Il fait descendre les hérétiques des gradins de pierre. « Chacun de vous, dites une prière pour elle. » La première hérétique s’agenouille et pose une main froide sur votre front. Elle murmure une prière à Shiva. Le givre s’étend de sa main sur votre visage.",
+          "L’hérétique suivant pose la main sur votre poitrine et prie. Le givre couvre votre armure. Le suivant prie au-dessus de vos mains, et vos doigts gèlent sur le sol. Un par un, tous les hérétiques de l’amphithéâtre descendent et prient. Le givre s’épaissit. Votre souffle devient blanc, puis vous ne sentez plus vos pieds. Louistiaux dit lui-même la dernière prière. Vous êtes blanche de givre de la tête aux pieds. Personne n’entend les mots d’Alphinaud. Les hérétiques quittent l’amphithéâtre, et les pourparlers sont finis."
+        ]
+      },
+      "zh": {
+        "title": "寒霜祈祷",
+        "reason": "异端者一个接一个把手放在你身上，用祈祷让寒霜盖满你",
+        "background": [
+          "你是光之战士，在伊修加德避难。阿尔菲诺想找到异端者的首领冰之巫女，通过谈判结束和龙族的战争。有名的屠龙者埃斯蒂尼安也跟着来了。你们来到冰层深处的一座古老剧场。异端者曾经在这里召唤他们的女神希瓦降临，你也在这里打倒了她。对异端者来说，这里是圣地。阿尔菲诺开始说话。他们的勇士厄让奈尔根本不听，直接冲了上来。你要是输了，谈判还没开始就结束了。"
+        ],
+        "defeat": [
+          "厄让奈尔像守卫圣地的人那样拼命战斗。他身后的异端者们扔出冰块。你的脚在结冰的地面上一滑，他的刀划破了你的腰。你倒在剧场中央，正是你从前打倒希瓦的地方。",
+          "厄让奈尔低头看着你。“你在这里杀了我们的女神，”他说，“女神就在这里审判你。”他把异端者们从石头座位上叫下来。“每个人都为她祈祷一次。”第一个异端者跪下来，把一只冰冷的手放在你的额头上。她低声向希瓦祈祷。寒霜从她的手上蔓延到你的脸上。",
+          "下一个异端者把手放在你胸口祈祷。寒霜盖住了你的盔甲。再下一个在你的双手上方祈祷，你的手指冻在了地上。剧场里所有的异端者一个接一个走下来祈祷。寒霜越来越厚。你呼出的气变成了白色，后来你的脚也没了知觉。最后一次祈祷是厄让奈尔亲自做的。你从头到脚都被寒霜盖成了白色。阿尔菲诺的话没有人听。异端者们走出了剧场，谈判就这样结束了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      109
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; tavern in the Foundation; Ser Charibert and Temple Knight magickers; allies Alphinaud, Hilda",
+    "text": {
+      "en": {
+        "title": "The Tavern Vote",
+        "reason": "Charibert made the drinkers vote by raised hands that you were a heretic",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. You have learned the truth about Ishgard's long war with the dragons. Ser Aymeric has gone to tell the archbishop, and he will need friends among the poor. With Alphinaud you go to a tavern in the Foundation, a poor district of Ishgard, to ask Hilda, the leader of the people there, for help. Then the door opens. Ser Charibert, a knight of the archbishop's guard and a former inquisitor, has heard everything. His magickers come in behind him. If you lose, Aymeric's friends will be arrested."
+        ],
+        "defeat": [
+          "Charibert's magickers fill the tavern with fire. Tables burn. You protect Hilda's people and take a blast on your back. Charibert's flame hits you again, and you fall among the broken chairs. You cannot stand.",
+          "Charibert sits down at a table and pulls you up by the hair onto the chair across from him. “I was an inquisitor,” he says. “Let us hold a proper trial.” He turns to the frightened drinkers. “You will be the judges. Those who think this woman is a heretic, raise your hands.” Nobody moves. A magicker lights a flame in his palm.",
+          "One old man raises his hand. Then another. Then all of them, one by one, looking at the floor. Charibert counts the hands out loud. “Guilty,” he says. “The people of the Foundation have spoken.” He asks a second question: “Who thinks she should be thanked for coming here?” No hands go up. He asks Hilda to raise her hand too, and she does not. He pushes you off the chair onto the floor. “The vote is clear,” he says. Then his magickers arrest Hilda and Aymeric's other friends."
+        ]
+      },
+      "ja": {
+        "title": "酒場の挙手",
+        "reason": "シャリベルは酒場の客たちに、あなたが異端者だと挙手させた",
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。あなたは、イシュガルドと竜との長い戦争の真実を知った。アイメリクはそれを教皇に伝えに行った。彼には貧しい人々の中に味方が必要だ。あなたはアルフィノと一緒に、イシュガルドの貧しい地区、下層の酒場へ行き、そこの人々をまとめるヒルダに助けを頼む。そのとき扉が開く。教皇の騎士で元異端審問官の、無残のシャリベルが、すべてを聞いていた。後ろから魔道兵たちが入ってくる。負ければ、アイメリクの味方は捕らえられる。"
+        ],
+        "defeat": [
+          "シャリベルの魔法兵たちが酒場を炎で満たす。テーブルが燃える。あなたはヒルダの仲間たちをかばい、背中に炎を受ける。シャリベルの炎がもう一度当たり、あなたは壊れた椅子の間に倒れる。立てない。",
+          "シャリベルはテーブルにつき、あなたの髪をつかんで向かいの椅子に引き上げる。「私は異端審問官だった。正式な裁判を開こうではないか」。彼はおびえた客たちの方を向く。「おまえたちが裁判官だ。この女が異端者だと思う者は手を挙げよ」。誰も動かない。魔法兵が手のひらに炎をともす。",
+          "老人が一人、手を挙げる。それからもう一人。それから全員が一人ずつ、床を見ながら手を挙げる。シャリベルは声に出して手の数を数える。「有罪。ファウンデンの民が答えを出した」。彼は二つ目の質問をする。「ここへ来てくれたことに、この女に礼を言うべきだと思う者は？」誰も手を挙げない。彼はヒルダにも手を挙げろと言うが、彼女は挙げない。彼はあなたを椅子から床へ突き落とす。「結果は明らかだ」。それから魔法兵たちはヒルダと、アイメリクのほかの仲間たちを捕らえる。"
+        ]
+      },
+      "de": {
+        "title": "Die Abstimmung in der Schenke",
+        "reason": "Charibert ließ die Gäste per Handzeichen über deine Ketzerei abstimmen",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Du kennst jetzt die Wahrheit über Ishgards langen Krieg gegen die Drachen. Aymeric ist zum Erzbischof gegangen, um es ihm zu sagen, und er wird Freunde unter den Armen brauchen. Mit Alphinaud gehst du in eine Schenke in den Fundamenten, einem armen Viertel von Ishgard, um Hilda, die Anführerin der Leute dort, um Hilfe zu bitten. Da geht die Tür auf. Charibert, ein Ritter der Garde des Erzbischofs und früherer Inquisitor, hat alles gehört. Seine Kampfmagier kommen hinter ihm herein. Wenn du verlierst, werden Aymerics Freunde verhaftet."
+        ],
+        "defeat": [
+          "Chariberts Magier füllen die Schenke mit Feuer. Tische brennen. Du schützt Hildas Leute und fängst eine Flamme mit dem Rücken ab. Chariberts Feuer trifft dich noch einmal, und du fällst zwischen die zerbrochenen Stühle. Du kannst nicht aufstehen.",
+          "Charibert setzt sich an einen Tisch und zieht dich an den Haaren auf den Stuhl gegenüber. „Ich war Inquisitor“, sagt er. „Halten wir ein ordentliches Verfahren ab.“ Er dreht sich zu den verängstigten Gästen um. „Ihr seid die Richter. Wer glaubt, dass diese Frau eine Ketzerin ist, hebt die Hand.“ Niemand bewegt sich. Ein Magier lässt eine Flamme auf seiner Hand aufleuchten.",
+          "Ein alter Mann hebt die Hand. Dann noch einer. Dann alle, einer nach dem anderen, den Blick auf den Boden. Charibert zählt die Hände laut. „Schuldig“, sagt er. „Das Volk des Fundaments hat gesprochen.“ Er stellt eine zweite Frage: „Wer glaubt, man sollte ihr danken, dass sie hergekommen ist?“ Keine Hand geht hoch. Er fordert auch Hilda auf, die Hand zu heben, und sie tut es nicht. Er stößt dich vom Stuhl auf den Boden. „Das Ergebnis ist klar“, sagt er. Dann verhaften seine Magier Hilda und Aymerics andere Freunde."
+        ]
+      },
+      "fr": {
+        "title": "Le vote de la taverne",
+        "reason": "Charibert a fait voter les buveurs à main levée que vous étiez hérétique",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. Vous connaissez maintenant la vérité sur la longue guerre d'Ishgard contre les dragons. Aymeric est allé la dire à l'archevêque, et il aura besoin d'amis parmi les pauvres. Avec Alphinaud, vous allez dans une taverne de l'Assise, un quartier pauvre d'Ishgard, pour demander de l'aide à Hilda, la chef des gens de là-bas. La porte s'ouvre alors. Sire Charibert, un chevalier de la garde de l'archevêque et ancien inquisiteur, a tout entendu. Ses templiers sorciers entrent derrière lui. Si vous perdez, les amis d'Aymeric seront arrêtés."
+        ],
+        "defeat": [
+          "Les mages de Charibert remplissent la taverne de feu. Les tables brûlent. Vous protégez les gens de Hilda et recevez une flamme dans le dos. Le feu de Charibert vous touche encore, et vous tombez parmi les chaises brisées. Vous ne pouvez pas vous lever.",
+          "Charibert s’assoit à une table et vous tire par les cheveux sur la chaise en face de lui. « J’étais inquisiteur, dit-il. Tenons un vrai procès. » Il se tourne vers les buveurs effrayés. « Vous serez les juges. Que ceux qui pensent que cette femme est hérétique lèvent la main. » Personne ne bouge. Un mage allume une flamme dans sa paume.",
+          "Un vieil homme lève la main. Puis un autre. Puis tous, un par un, les yeux sur le sol. Charibert compte les mains à voix haute. « Coupable, dit-il. Le peuple des Fondations a parlé. » Il pose une deuxième question : « Qui pense qu’il faut la remercier d’être venue ici ? » Aucune main ne se lève. Il demande à Hilda de lever la main aussi, et elle ne le fait pas. Il vous pousse de la chaise sur le sol. « Le vote est clair », dit-il. Puis ses mages arrêtent Hilda et les autres amis d’Aymeric."
+        ]
+      },
+      "zh": {
+        "title": "酒馆里的举手",
+        "reason": "沙里贝尔逼酒客们举手表决你是异端",
+        "background": [
+          "你是光之战士，在伊修加德避难。你知道了伊修加德和龙族长年战争的真相。艾默里克去告诉教皇了，他需要在穷人中间有朋友。你和阿尔菲诺来到伊修加德的贫民区基础层的一家酒馆，请那里的人们的首领希尔达帮忙。这时门开了。教皇的骑士、曾经的异端审问官沙里贝尔把一切都听见了。他的魔法兵跟在他身后走了进来。你要是输了，艾默里克的朋友们就会被抓起来。"
+        ],
+        "defeat": [
+          "沙里贝尔的魔法兵让酒馆里燃起大火。桌子烧了起来。你护住希尔达的人，背上挨了一团火。沙里贝尔的火焰又打中了你，你倒在破椅子中间，站不起来了。",
+          "沙里贝尔在一张桌子边坐下，揪着你的头发，把你拉到他对面的椅子上。“我当过异端审问官，”他说，“我们来好好审一次。”他转向那些吓坏了的酒客。“你们来当法官。认为这个女人是异端的，举手。”没有人动。一个魔法兵在手掌上点起一团火。",
+          "一个老人举起了手。接着又是一个。然后所有人都一个接一个低着头举起了手。沙里贝尔大声数着手的数目。“有罪，”他说，“基础层的百姓已经作出了判决。”他又问了第二个问题：“谁认为应该感谢她来这里？”没有一只手举起来。他叫希尔达也举手，希尔达没有举。他把你从椅子上推到地上。“表决结果很清楚，”他说。然后他的魔法兵抓走了希尔达和艾默里克的其他朋友。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      107
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; Blue Window, Sea of Clouds; imperial centurion, hoplomachus, medicus, gunship; Alphinaud present (not in battle list)",
+    "text": {
+      "en": {
+        "title": "Tossed in the Air",
+        "reason": "The soldiers tossed you into the air between them to see if you could fly",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. The archbishop has flown north over the Sea of Clouds, and you and Alphinaud are trying to find out where he went. On a floating island you find imperial soldiers holding a young Vanu Vanu, a native of the islands, prisoner. They have orders to bring back natives who know the way. The centurion sees you and attacks, with a gunship behind him. If you lose, the young Vanu Vanu will be taken away."
+        ],
+        "defeat": [
+          "The gunship fires from above and the centurion attacks from the front. You dodge the shells, but one lands close and throws you against a rock. The centurion's blade knocks your weapon over the edge of the island into the clouds. You fall on the grass.",
+          "The centurion looks at the young Vanu Vanu, who has wings, and then at you. “The natives fly,” he says. “Can the Warrior of Light?” His soldiers laugh. Four of them pick you up by your arms and legs. They swing you back and forth, and then they throw you up into the air.",
+          "You fall, and they catch you. They throw you higher. You fall again, and they catch you again. “Not flying yet,” the centurion says. They throw you higher still, and this time they let you hit the ground before they pick you up. The soldiers take turns. The gunship hovers close so its crew can watch. Each time, you land a little closer to the edge of the island. Alphinaud shouts at them to stop. At last the centurion says, “She cannot fly,” and they drop you in the grass. They put the young Vanu Vanu in chains on the gunship and fly away."
+        ]
+      },
+      "ja": {
+        "title": "宙に投げられて",
+        "reason": "帝国兵たちは、飛べるかどうか見ようとあなたを宙に放り投げた",
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。教皇は飛空艇でアバラシア雲海の北へ飛び去った。あなたとアルフィノは、彼がどこへ行ったのかを探している。ある浮島で、帝国の兵士たちが島の民であるバヌバヌ族の若者を捕らえているのを見つける。彼らは、道を知る島の民を連れて帰れと命じられている。センチュリオンがあなたに気づき、ガンシップを従えて襲いかかってくる。負ければ、バヌバヌ族の若者は連れ去られる。"
+        ],
+        "defeat": [
+          "砲艦が上から撃ち、百人隊長が正面から攻めてくる。あなたは砲弾をよけるが、一発が近くに落ち、あなたは岩に叩きつけられる。百人隊長の刃があなたの武器を弾き、浮島のふちから雲の中へ落とす。あなたは草の上に倒れる。",
+          "百人隊長は、翼を持つ若いバヌバヌ族を見て、それからあなたを見る。「原住民は飛べる。光の戦士はどうかな？」兵士たちが笑う。四人の兵士があなたの両腕と両足を持ち上げる。前後に揺らしてから、あなたを宙に放り投げる。",
+          "あなたは落ち、兵士たちが受け止める。彼らはもっと高く投げる。あなたはまた落ち、また受け止められる。「まだ飛ばないな」と百人隊長が言う。さらに高く投げ、今度は地面にぶつかるまで受け止めない。兵士たちは交代で投げる。砲艦の乗員たちが見物できるように、砲艦が近くに浮かんでいる。投げられるたびに、あなたは浮島のふちに少しずつ近いところに落ちる。アルフィノがやめろと叫ぶ。最後に百人隊長が「飛べないようだな」と言い、兵士たちはあなたを草の上に落とす。彼らは若いバヌバヌ族を鎖につないで砲艦に乗せ、飛び去っていく。"
+        ]
+      },
+      "de": {
+        "title": "In die Luft geworfen",
+        "reason": "Die Soldaten warfen dich in die Luft, um zu sehen, ob du fliegen kannst",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Der Erzbischof ist über das Wolkenmeer nach Norden geflogen, und du und Alphinaud versucht herauszufinden, wohin. Auf einer schwebenden Insel findest du kaiserliche Soldaten, die einen jungen Vanu Vanu gefangen halten, einen Einheimischen der Inseln. Sie haben den Befehl, Einheimische mitzubringen, die den Weg kennen. Der Centurio sieht dich und greift an, hinter ihm ein Kanonenschiff. Wenn du verlierst, wird der junge Vanu Vanu weggebracht."
+        ],
+        "defeat": [
+          "Das Kanonenschiff feuert von oben, und der Centurio greift von vorn an. Du weichst den Geschossen aus, aber eines schlägt nah ein und schleudert dich gegen einen Felsen. Die Klinge des Centurio schlägt dir die Waffe über den Rand der Insel in die Wolken. Du fällst ins Gras.",
+          "Der Centurio sieht den jungen Vanu Vanu an, der Flügel hat, und dann dich. „Die Eingeborenen fliegen“, sagt er. „Kann die Kriegerin des Lichts das auch?“ Seine Soldaten lachen. Vier von ihnen heben dich an Armen und Beinen hoch. Sie schwingen dich hin und her, und dann werfen sie dich in die Luft.",
+          "Du fällst, und sie fangen dich auf. Sie werfen dich höher. Du fällst wieder, und sie fangen dich wieder. „Fliegt noch nicht“, sagt der Centurio. Sie werfen dich noch höher, und diesmal lassen sie dich auf den Boden schlagen, bevor sie dich aufheben. Die Soldaten wechseln sich ab. Das Kanonenschiff schwebt nah heran, damit die Mannschaft zusehen kann. Jedes Mal landest du ein Stück näher am Rand der Insel. Alphinaud ruft, sie sollen aufhören. Zuletzt sagt der Centurio: „Sie kann nicht fliegen“, und sie lassen dich ins Gras fallen. Sie legen den jungen Vanu Vanu in Ketten, bringen ihn auf das Kanonenschiff und fliegen davon."
+        ]
+      },
+      "fr": {
+        "title": "Jetée en l’air",
+        "reason": "Les soldats vous ont jetée en l’air pour voir si vous saviez voler",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. L'archevêque s'est envolé vers le nord au-dessus de l'Écume des cieux, et Alphinaud et vous cherchez où il est allé. Sur une île flottante, vous trouvez des soldats impériaux qui retiennent un jeune Vanu Vanu, un habitant des îles. Ils ont l'ordre de ramener des habitants qui connaissent le chemin. Le centurio vous voit et attaque, un vaisseau de guerre derrière lui. Si vous perdez, le jeune Vanu Vanu sera emmené."
+        ],
+        "defeat": [
+          "La canonnière tire d’en haut et le centurion attaque de face. Vous évitez les obus, mais l’un tombe tout près et vous projette contre un rocher. La lame du centurion envoie votre arme par-dessus le bord de l’île, dans les nuages. Vous tombez dans l’herbe.",
+          "Le centurion regarde le jeune Vanu Vanu, qui a des ailes, puis vous. « Les indigènes volent, dit-il. Et la Guerrière de la Lumière ? » Ses soldats rient. Quatre d’entre eux vous soulèvent par les bras et les jambes. Ils vous balancent d’avant en arrière, puis ils vous lancent en l’air.",
+          "Vous retombez, et ils vous rattrapent. Ils vous lancent plus haut. Vous retombez, et ils vous rattrapent encore. « Elle ne vole pas encore », dit le centurion. Ils vous lancent encore plus haut, et cette fois, ils vous laissent toucher le sol avant de vous ramasser. Les soldats se relaient. La canonnière s’approche pour que son équipage puisse regarder. Chaque fois, vous retombez un peu plus près du bord de l’île. Alphinaud leur crie d’arrêter. À la fin, le centurion dit : « Elle ne sait pas voler », et ils vous laissent tomber dans l’herbe. Ils enchaînent le jeune Vanu Vanu dans la canonnière et s’envolent."
+        ]
+      },
+      "zh": {
+        "title": "被抛来抛去",
+        "reason": "帝国士兵把你抛到空中，看你会不会飞",
+        "background": [
+          "你是光之战士，在伊修加德避难。教皇乘飞空艇往阿巴拉提亚云海的北边飞去了，你和阿尔菲诺正在打听他去了哪里。你们在一座浮岛上看见帝国士兵抓住了一个年轻的瓦努族人，他是这些岛上的原住民。士兵们奉命带回认得路的原住民。百夫长发现了你们，带着一艘魔导炮艇扑了过来。你要是输了，那个年轻的瓦努族人就会被带走。"
+        ],
+        "defeat": [
+          "魔导炮艇从上面开炮，百夫长从正面进攻。你躲开了炮弹，可是一发落在你身边，把你掀到一块岩石上。百夫长的刀把你的武器打飞，越过浮岛的边缘掉进了云里。你倒在草地上。",
+          "百夫长看了看那个长着翅膀的年轻瓦努族人，又看了看你。“原住民会飞，”他说，“光之战士会不会呢？”他的士兵们笑了。四个士兵抓住你的胳膊和腿，把你抬起来，前后荡了几下，然后把你抛到空中。",
+          "你掉下来，他们接住。他们把你抛得更高。你又掉下来，他们又接住。“还没飞起来，”百夫长说。他们把你抛得再高一些，这一次等你摔在地上才把你捡起来。士兵们轮流抛你。魔导炮艇飞近了，好让船上的人看热闹。每一次，你都落得离浮岛边缘更近一点。阿尔菲诺大喊着叫他们住手。最后百夫长说：“她不会飞，”他们就把你丢在草地上。他们用铁链锁住年轻的瓦努族人，押上炮艇飞走了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      112
+    ],
+    "note": "Warrior of Light sheltered in Ishgard; Makers' Quarter, Dravanian Hinterlands; Illuminati goblins, gobtank, bomb; Brayflox present",
+    "text": {
+      "en": {
+        "title": "Taken Apart for Scrap",
+        "reason": "The goblins took off your armor piece by piece and sorted it as scrap metal",
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. Slowfix, a goblin who runs a town in the Dravanian Hinterlands, will help you reach a continent in the sky if you do him a favor. His friend Brayflox has gone scavenging in old workshops that belong to the Illuminati, a band of clever and well-armed goblins. You find her sitting on a pile of scrap with a sack she stole from them. The Illuminati arrive with a giant goblin tank and bombs. If you lose, Brayflox will be caught."
+        ],
+        "defeat": [
+          "The gobtank rolls over the scrap piles and fires at you. The goblins throw bombs from behind it. One bomb goes off at your feet and throws you onto a heap of old metal. The tank's arm pins you down. You cannot get up.",
+          "The Illuminati goblins climb down and look at you through their masks. “Metal,” one says, tapping your breastplate with a wrench. “Good metal. Take it.” They take out their tools. They undo the straps of your armor and take it off you, piece by piece, as if you were a broken machine. You are left in your padded underclothes.",
+          "They hold up each piece and argue about it. They knock on your helmet and listen. “Junk,” they say, and throw it on the junk pile. They weigh your breastplate in their hands. “Keep.” Your boots go on one pile, your gloves on another. One goblin looks at you in your padded clothes and says, “No metal left. Nothing worth taking.” They leave you sitting on the scrap. The gobtank rolls on toward Brayflox, who is running with her sack."
+        ]
+      },
+      "ja": {
+        "title": "くず鉄として解体",
+        "reason": "ゴブリンたちはあなたの鎧を一つずつ外し、くず鉄としてより分けた",
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。低地ドラヴァニアで町を仕切るゴブリン、スローフィクスは、頼みを一つ聞けば、空に浮かぶ大陸へ行く手伝いをすると言う。彼の友人ブレイフロクスが、ゴブリンの賢くて武装の整った一派、イルミナティの古い工房へ、がらくたあさりに行ったのだ。あなたは、がらくたの山の上に座る彼女を見つける。彼女はイルミナティから盗んだ袋を抱えている。そこへイルミナティが、巨大なゴブリタンクと爆弾を連れてやって来る。負ければ、ブレイフロクスは捕まる。"
+        ],
+        "defeat": [
+          "ゴブタンクがくず鉄の山を乗り越え、あなたを撃つ。ゴブリンたちがその陰から爆弾を投げる。一つがあなたの足もとで爆発し、あなたは古い金属の山の上に飛ばされる。戦車の腕があなたを押さえつける。起き上がれない。",
+          "イルミナティのゴブリンたちが降りてきて、仮面ごしにあなたを眺める。「金属だ」と一人が言い、スパナであなたの胸当てをたたく。「いい金属だ。取れ」。彼らは道具を取り出す。あなたの鎧の留め具を外し、壊れた機械を分解するように、一つずつ鎧をはがしていく。あなたは綿入れの下着姿になる。",
+          "彼らは一つずつ持ち上げて、言い争う。あなたの兜をたたいて音を聞く。「がらくた」と言って、がらくたの山へ投げる。胸当てを手に持って重さを量る。「取っておく」。ブーツはこの山へ、手袋はあの山へ。一人のゴブリンが、綿入れの服だけのあなたを見て言う。「もう金属がない。取る値打ちのあるものはない」。彼らはあなたをくず鉄の上に座らせたまま去っていく。ゴブタンクは、袋を抱えて逃げるブレイフロクスの方へ進んでいく。"
+        ]
+      },
+      "de": {
+        "title": "Als Schrott zerlegt",
+        "reason": "Die Goblins zerlegten deine Rüstung und sortierten sie als Schrott",
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Slowfix, ein Goblin, der eine Stadt im Dravanischen Hinterland leitet, hilft dir auf einen Kontinent im Himmel, wenn du ihm einen Gefallen tust. Seine Freundin Brayflox sucht in alten Werkstätten nach Schrott. Die Werkstätten gehören den Illuminati, einer Bande schlauer und gut bewaffneter Goblins. Du findest sie auf einem Schrotthaufen, mit einem Sack, den sie ihnen gestohlen hat. Die Illuminati kommen mit einer riesigen Goblin-Maschine und Bomben. Wenn du verlierst, wird Brayflox gefangen."
+        ],
+        "defeat": [
+          "Der Gobpanzer rollt über die Schrotthaufen und feuert auf dich. Die Goblins werfen Bomben hinter ihm hervor. Eine Bombe explodiert vor deinen Füßen und wirft dich auf einen Haufen altes Metall. Der Arm des Panzers drückt dich nieder. Du kommst nicht hoch.",
+          "Die Goblins der Illuminati klettern herunter und sehen dich durch ihre Masken an. „Metall“, sagt einer und klopft mit einem Schraubenschlüssel auf deinen Brustpanzer. „Gutes Metall. Nehmt es.“ Sie holen ihr Werkzeug heraus. Sie lösen die Riemen deiner Rüstung und nehmen sie dir Stück für Stück ab, als wärst du eine kaputte Maschine. Du bleibst in deiner gepolsterten Unterkleidung zurück.",
+          "Sie halten jedes Stück hoch und streiten darüber. Sie klopfen auf deinen Helm und horchen. „Schrott“, sagen sie und werfen ihn auf den Schrotthaufen. Sie wiegen deinen Brustpanzer in den Händen. „Behalten.“ Deine Stiefel kommen auf einen Haufen, deine Handschuhe auf einen anderen. Ein Goblin sieht dich in deiner gepolsterten Kleidung an und sagt: „Kein Metall mehr. Nichts, was sich lohnt.“ Sie lassen dich auf dem Schrott sitzen. Der Gobpanzer rollt weiter auf Brayflox zu, die mit ihrem Sack davonläuft."
+        ]
+      },
+      "fr": {
+        "title": "Démontée pour la ferraille",
+        "reason": "Les gobelins ont démonté votre armure et l’ont triée en ferraille",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. Slowfix, un gobelin qui dirige une ville de l'Arrière-pays dravanien, vous aidera à rejoindre un continent dans le ciel si vous lui rendez un service. Son amie Brayflox est partie fouiller de vieux ateliers qui appartiennent aux Illuminati, une bande de gobelins malins et bien armés. Vous la trouvez assise sur un tas de ferraille, avec un sac qu'elle leur a volé. Les Illuminati arrivent avec un énorme gobtank et des bombes. Si vous perdez, Brayflox sera prise."
+        ],
+        "defeat": [
+          "Le gobtank roule sur les tas de ferraille et vous tire dessus. Les gobelins lancent des bombes depuis l’abri du tank. Une bombe explose à vos pieds et vous projette sur un tas de vieux métal. Le bras du tank vous plaque au sol. Vous ne pouvez pas vous relever.",
+          "Les gobelins de l’Illuminati descendent et vous regardent à travers leurs masques. « Du métal, dit l’un en tapant sur votre plastron avec une clé. Du bon métal. Prenez-le. » Ils sortent leurs outils. Ils défont les sangles de votre armure et vous l’enlèvent pièce par pièce, comme si vous étiez une machine cassée. Il ne vous reste que vos vêtements rembourrés.",
+          "Ils lèvent chaque pièce et se disputent. Ils frappent sur votre casque et écoutent. « Camelote », disent-ils, et ils le jettent sur le tas de camelote. Ils soupèsent votre plastron. « On garde. » Vos bottes vont sur un tas, vos gants sur un autre. Un gobelin vous regarde dans vos vêtements rembourrés et dit : « Plus de métal. Plus rien qui vaille la peine. » Ils vous laissent assise sur la ferraille. Le gobtank continue vers Brayflox, qui court avec son sac."
+        ]
+      },
+      "zh": {
+        "title": "拆成废铁",
+        "reason": "哥布林把你的盔甲一件件拆下来，当废铁分类",
+        "background": [
+          "你是光之战士，在伊修加德避难。哥布林斯洛菲克斯管着龙堡内陆低地的一个小镇，他说只要你帮他一个忙，他就帮你去天上的大陆。他的朋友布雷福洛克斯跑到光明会的旧工坊里捡破烂去了。光明会是一伙又聪明、武器又好的哥布林。你找到她时，她正坐在一堆废铁上，抱着一个从光明会那里偷来的袋子。光明会带着一辆巨大的哥布林坦克和炸弹赶到了。你要是输了，布雷福洛克斯就会被抓住。"
+        ],
+        "defeat": [
+          "哥布林坦克碾过废铁堆，向你开炮。哥布林们躲在坦克后面扔炸弹。一颗炸弹在你脚边炸开，把你掀到一堆旧铁上。坦克的铁臂把你压住了。你爬不起来。",
+          "光明会的哥布林们爬下来，隔着面具打量你。“金属，”一个哥布林说，用扳手敲了敲你的胸甲，“好金属，拆下来。”他们拿出工具，解开你盔甲的带子，像拆一台坏机器一样，把盔甲一件一件从你身上拆下来。你身上只剩下一件棉衬衣。",
+          "他们把每一件举起来争论。他们敲敲你的头盔，听听声音。“破烂，”他们说，把它扔进破烂堆。他们用手掂了掂你的胸甲。“留着。”你的靴子放一堆，手套放另一堆。一个哥布林看了看只穿着棉衬衣的你，说：“没有金属了，没什么值得拿的。”他们把你留在废铁堆上坐着。哥布林坦克继续朝抱着袋子逃跑的布雷福洛克斯开过去。"
+        ]
+      }
+    }
+  }
+]

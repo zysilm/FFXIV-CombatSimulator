@@ -59,7 +59,6 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     partial void InitPrivateDirectors();
     partial void TickPrivateDirectors(float deltaTime);
     partial void ResetPrivateDirectors();
-    partial void DisposePrivateDirectors();
     partial void GetPrivateDirectorActive(ref bool active);
     private bool PrivateDirectorActive
     {
@@ -428,6 +427,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         mainWindow.BailScene = BeginBail;
         mainWindow.VoiceDirector = voiceDirector;
         InitPrivateDirectors();
+        InitStoryMode();
         AttachPrivateEffects();
         presentationModule.CreateHpBarsAndDamageNumbers(gameGui, clientState);
         combatEvents.DamageLanded += damageNumbers.Add;
@@ -489,7 +489,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         DisposeSceneTravel();
         ReleaseSceneClimate();
         ReleaseBattleMusic();
-        DisposePrivateDirectors();
+        storyMode?.Dispose();
         sceneProbe?.Dispose();
         mountProbe?.Dispose();
         Animation.BodyTypeAnimationFallback.Shutdown();
@@ -778,6 +778,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private void OnDraw()
     {
         presentationModule.OnDraw(clientState);
+        if (clientState.IsLoggedIn) storyMode?.Draw();
         DrawReplayTest();
     }
 

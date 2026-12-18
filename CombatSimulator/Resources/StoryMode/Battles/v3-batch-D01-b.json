@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147483651
+    ],
+    "note": "Unknown adventurer, Ul’dah; Copperbell Mines, deepest shaft; Gyges the Great, hecatoncheir leader",
+    "text": {
+      "en": {
+        "title": "The Giant’s Pickaxe",
+        "reason": "Gyges held you by the ankles and dug copper out of the wall with you",
+        "background": [
+          "You are a young adventurer, new to Ul’dah. In the Copperbell Mines the miners dug too deep and broke into old tunnels. Giants with many arms, the hecatoncheires, came out of them, and the mine was closed. You have fought your way down to the deepest shaft. There their leader waits, Gyges the Great. If you lose, the giants keep the mine and the miners never go back to work."
+        ],
+        "defeat": [
+          "Gyges takes you around the middle with one of his many hands. He slaps you against the rock wall once, and then again. When he lets go, you slide down the wall and cannot stand.",
+          "Gyges looks at the wall. A green vein of copper runs through it. The giants have no tools. Gyges picks you up by both ankles, swings you over his head and brings you down against the vein. Chips of rock fly. He swings you again. Two smaller giants hold out a basket under the wall to catch the ore.",
+          "Gyges digs with you for a long time. When the plates on your back are bent flat, he turns you around and uses your other side. When the basket is full, the small giants carry it away and bring an empty one. Your arms hang down, and your hair sweeps the floor at each swing. When the vein is gone, Gyges drops you on the pile of loose rock under the wall. He walks to the next wall and starts to dig there with his hands. The small giants carry the copper up toward the mouth of the mine."
+        ]
+      },
+      "ja": {
+        "title": "巨人のつるはし",
+        "reason": "ギュゲスはあなたの足首を持ち、壁から銅を掘り出した",
+        "background": [
+          "あなたはウルダハに来たばかりの若い冒険者だ。カッパーベル銅山では、鉱夫たちが深く掘りすぎて古い坑道を掘り当てた。そこからたくさんの腕を持つ巨人、ヘカトンケイルが出てきて、銅山は閉ざされた。あなたは戦いながら、いちばん深い縦坑までたどり着いた。そこでは巨人たちの頭、豪腕のギュゲスが待っている。負ければ、銅山は巨人のものになり、鉱夫たちは二度と仕事に戻れない。"
+        ],
+        "defeat": [
+          "ギュゲスはたくさんある手の一本で、あなたの胴をつかむ。あなたを岩壁に一度叩きつけ、もう一度叩きつける。手が離れると、あなたは壁をずり落ち、立つことができない。",
+          "ギュゲスは壁を見る。緑色の銅の鉱脈が走っている。巨人たちは道具を持っていない。ギュゲスはあなたの両足首を持ち上げ、頭の上で振りかぶり、鉱脈に打ちつける。岩のかけらが飛ぶ。ギュゲスはもう一度あなたを振る。小さな巨人が二人、壁の下にかごを差し出して鉱石を受ける。",
+          "ギュゲスは長い間あなたで掘り続ける。背中の鎧板が平らにつぶれると、あなたを裏返し、反対側を使う。かごがいっぱいになると、小さな巨人たちがそれを運び出し、空のかごを持ってくる。あなたの腕は垂れ下がり、振られるたびに髪が床をこする。鉱脈がなくなると、ギュゲスはあなたを壁の下の砕けた石の山に落とす。そして次の壁へ歩いていき、手で掘り始める。小さな巨人たちは銅を銅山の入り口の方へ運んでいく。"
+        ]
+      },
+      "de": {
+        "title": "Die Spitzhacke des Riesen",
+        "reason": "Gyges hielt dich an den Knöcheln und schlug mit dir Kupfer aus der Wand",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Ul’dah. In der Kupferglocken-Mine haben die Bergleute zu tief gegraben und alte Stollen geöffnet. Daraus kamen Riesen mit vielen Armen, die Hekatoncheiren, und die Mine wurde geschlossen. Du hast dich bis zum tiefsten Schacht durchgekämpft. Dort wartet ihr Anführer, Gyges der Große. Wenn du verlierst, behalten die Riesen die Mine, und die Bergleute kehren nie zurück."
+        ],
+        "defeat": [
+          "Gyges packt dich mit einer seiner vielen Hände um die Mitte. Er schlägt dich einmal gegen die Felswand und noch einmal. Als er loslässt, rutschst du an der Wand hinab und kannst nicht stehen.",
+          "Gyges betrachtet die Wand. Eine grüne Kupferader zieht sich hindurch. Die Riesen haben kein Werkzeug. Gyges hebt dich an beiden Knöcheln hoch, schwingt dich über den Kopf und schlägt dich gegen die Ader. Steinsplitter fliegen. Er schwingt dich noch einmal. Zwei kleinere Riesen halten einen Korb unter die Wand, um das Erz aufzufangen.",
+          "Gyges gräbt lange mit dir. Als die Platten auf deinem Rücken platt gedrückt sind, dreht er dich um und nimmt die andere Seite. Wenn der Korb voll ist, tragen die kleinen Riesen ihn weg und bringen einen leeren. Deine Arme hängen herab, und dein Haar fegt bei jedem Schwung über den Boden. Als die Ader leer ist, lässt Gyges dich auf den Schutthaufen fallen. Er geht zur nächsten Wand und gräbt dort mit den Händen. Die kleinen Riesen tragen das Kupfer zum Eingang der Mine hinauf."
+        ]
+      },
+      "fr": {
+        "title": "La pioche du géant",
+        "reason": "Gygès vous a tenue par les chevilles et a extrait le cuivre du mur avec vous",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu à Ul’dah. Dans les Mines de Clochecuivre, les mineurs ont creusé trop profond et percé de vieilles galeries. Des géants aux bras nombreux, les hécatonchires, en sont sortis, et la mine a été fermée. Vous vous êtes battue jusqu’au puits le plus profond. Leur chef vous y attend, Gygès l’invulnérable. Si vous perdez, les géants gardent la mine et les mineurs ne reviennent jamais."
+        ],
+        "defeat": [
+          "Gygès vous saisit par la taille avec l’une de ses nombreuses mains. Il vous frappe contre la paroi une fois, puis une autre. Quand il vous lâche, vous glissez le long du mur sans pouvoir vous tenir debout.",
+          "Gygès regarde la paroi. Un filon de cuivre vert la traverse. Les géants n’ont pas d’outils. Gygès vous soulève par les deux chevilles, vous balance au-dessus de sa tête et vous abat contre le filon. Des éclats de roche volent. Il vous balance encore. Deux géants plus petits tiennent un panier sous la paroi pour recueillir le minerai.",
+          "Gygès creuse longtemps avec vous. Quand les plaques de votre dos sont aplaties, il vous retourne et se sert de l’autre côté. Quand le panier est plein, les petits géants l’emportent et en rapportent un vide. Vos bras pendent, et vos cheveux balaient le sol à chaque coup. Quand le filon est épuisé, Gygès vous laisse tomber sur le tas de pierres. Il va au mur suivant et se met à creuser avec ses mains. Les petits géants montent le cuivre vers l’entrée de la mine."
+        ]
+      },
+      "zh": {
+        "title": "巨人的镐头",
+        "reason": "居格斯抓着你的脚踝，用你从墙里凿铜矿",
+        "background": [
+          "你是刚到乌尔达哈不久的年轻冒险者。在铜铃铜山，矿工们挖得太深，挖穿了古老的坑道。长着许多手臂的巨人百臂巨人从里面走了出来，矿山只好封闭。你一路打到了最深的矿井。巨人们的首领强腕的居格斯在那里等着你。你要是输了，矿山就归巨人所有，矿工们再也回不来干活。"
+        ],
+        "defeat": [
+          "居格斯用他许多只手里的一只抓住你的腰。他把你往岩壁上摔了一下，又摔了一下。他一松手，你就顺着墙滑下来，站不起来了。",
+          "居格斯看着墙。墙里有一条绿色的铜矿脉。巨人们没有工具。居格斯抓住你的两只脚踝，把你举过头顶，朝矿脉砸下去。碎石飞溅。他又抡了你一下。两个小一点的巨人在墙下面端着筐子，接住掉下来的矿石。",
+          "居格斯用你挖了很久。你背上的护甲被砸平了，他就把你翻过来，用另一面接着砸。筐子满了，小巨人就把它抬走，再拿个空的来。你的手臂垂着，每抡一下，你的头发就扫过地面。矿脉挖光以后，居格斯把你扔在墙下的碎石堆上。他走到下一面墙前，用手挖了起来。小巨人们把铜矿往矿山的出口抬去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549187
+    ],
+    "note": "Unknown adventurer, Ul’dah; Copperbell Mines, upper galleries below the first shaft; Kottos, angry hecatoncheir",
+    "text": {
+      "en": {
+        "title": "Kottos’s Sack",
+        "reason": "Kottos hung you from a beam with a mining rope and punched you like a sack",
+        "background": [
+          "You are a young adventurer, new to Ul’dah. The Copperbell Mines were closed after many-armed giants, the hecatoncheires, came up out of old tunnels. The mine guards ask adventurers to clear the way down. You climb down the first shaft into the upper galleries. There one giant is smashing the wooden props in a rage. His name is Kottos. If you lose, he brings the galleries down on the miners’ tools and the way below."
+        ],
+        "defeat": [
+          "Kottos comes at you like falling rock. You turn one blow aside, and two more hit you. You fall against a wooden prop. He punches the ground beside your head, and the floor shakes.",
+          "Kottos is still angry, and you are the only thing in front of him. He picks up a coil of miners’ rope, ties it under your arms and throws the other end over a beam in the ceiling. He pulls until your feet are off the ground. Then he steps back and punches you in the stomach. You swing away from him and swing back.",
+          "Each time you swing back, Kottos punches you again. He grunts at every blow. When you spin, he waits until you face him, then hits you. Your armor rings like a bell. Dust falls from the beam onto his shoulders. After a long time his arms get tired. He hits you one last time, sits down against the wall and breathes hard. Then he gets up, walks deeper into the mine, and leaves you hanging from the beam."
+        ]
+      },
+      "ja": {
+        "title": "コットスの砂袋",
+        "reason": "コットスは坑道のロープであなたをはりからつるし、袋のように殴った",
+        "background": [
+          "あなたはウルダハに来たばかりの若い冒険者だ。カッパーベル銅山は、たくさんの腕を持つ巨人ヘカトンケイルが古い坑道から出てきたせいで閉ざされた。銅山の番人は、下への道を開いてくれる冒険者を探している。あなたは最初の縦坑を下り、上の坑道に入る。そこでは一人の巨人が、怒りにまかせて木の支柱を叩き壊している。名前は憤怒のコットスだ。負ければ、彼は坑道を崩し、鉱夫の道具も下への道も埋めてしまう。"
+        ],
+        "defeat": [
+          "コットスは崩れる岩のように向かってくる。あなたが一撃をそらすと、別の二撃が当たる。あなたは木の支柱に倒れかかる。コットスがあなたの頭のすぐ横の地面を殴り、床が揺れる。",
+          "コットスはまだ怒っていて、目の前にいるのはあなただけだ。コットスは鉱夫のロープの束を拾い、あなたの脇の下に結び、反対の端を天井のはりの上に投げる。あなたの足が地面から離れるまで引っぱる。それから一歩下がり、あなたの腹を殴る。あなたは向こうへ揺れ、また戻ってくる。",
+          "あなたが戻ってくるたびに、コットスはまた殴る。一発ごとにうなり声を上げる。あなたがくるりと回ると、こちらを向くまで待ってから殴る。鎧が鐘のように鳴る。はりから落ちたほこりがコットスの肩に積もる。長い時間がたって、コットスの腕が疲れる。最後にもう一発殴り、壁にもたれて座りこみ、荒い息をつく。それから立ち上がり、銅山の奥へ歩いていき、はりにつるされたあなたを残していく。"
+        ]
+      },
+      "de": {
+        "title": "Kottos’ Sandsack",
+        "reason": "Kottos hängte dich an einen Balken und schlug dich wie einen Sack",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Ul’dah. Die Kupferglocken-Mine wurde geschlossen, nachdem vielarmige Riesen, die Hekatoncheiren, aus alten Stollen gekommen sind. Die Wachen der Mine suchen Abenteurer, die den Weg nach unten freikämpfen. Du steigst den ersten Schacht hinab in die oberen Stollen. Dort zerschlägt ein Riese wütend die Holzstützen. Er heißt Kottos. Wenn du verlierst, bringt er die Stollen zum Einsturz."
+        ],
+        "defeat": [
+          "Kottos kommt auf dich zu wie ein Steinschlag. Du lenkst einen Schlag ab, und zwei andere treffen dich. Du fällst gegen eine Holzstütze. Er schlägt neben deinem Kopf auf den Boden, und der Boden bebt.",
+          "Kottos ist immer noch wütend, und du bist das Einzige vor ihm. Er hebt eine Rolle Grubenseil auf, bindet sie dir unter den Armen fest und wirft das andere Ende über einen Deckenbalken. Er zieht, bis deine Füße in der Luft hängen. Dann tritt er zurück und schlägt dir in den Bauch. Du schwingst von ihm weg und wieder zurück.",
+          "Jedes Mal, wenn du zurückschwingst, schlägt Kottos wieder zu. Bei jedem Schlag grunzt er. Wenn du dich drehst, wartet er, bis du ihn ansiehst, und schlägt dann. Deine Rüstung klingt wie eine Glocke. Staub rieselt vom Balken auf seine Schultern. Nach langer Zeit werden seine Arme müde. Er schlägt ein letztes Mal, setzt sich an die Wand und atmet schwer. Dann steht er auf, geht tiefer in die Mine und lässt dich am Balken hängen."
+        ]
+      },
+      "fr": {
+        "title": "Le sac de Cottos",
+        "reason": "Cottos vous a pendue à une poutre et frappée comme un sac",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu à Ul’dah. Les Mines de Clochecuivre ont été fermées quand des géants aux bras nombreux, les hécatonchires, sont sortis de vieilles galeries. Les gardes de la mine cherchent des aventuriers pour ouvrir le chemin vers le bas. Vous descendez le premier puits jusqu’aux galeries du haut. Un géant y brise les étais de bois avec rage. Il s’appelle Cottos l’irascible. Si vous perdez, il fait s’effondrer les galeries."
+        ],
+        "defeat": [
+          "Cottos fonce sur vous comme un éboulement. Vous détournez un coup, et deux autres vous touchent. Vous tombez contre un étai. Il frappe le sol à côté de votre tête, et le sol tremble.",
+          "Cottos est toujours en colère, et vous êtes la seule chose devant lui. Il ramasse un rouleau de corde de mineur, l’attache sous vos bras et lance l’autre bout par-dessus une poutre du plafond. Il tire jusqu’à ce que vos pieds quittent le sol. Puis il recule et vous frappe au ventre. Vous partez en arrière et vous revenez.",
+          "Chaque fois que vous revenez, Cottos frappe encore. Il grogne à chaque coup. Quand vous tournez sur vous-même, il attend que vous soyez face à lui pour frapper. Votre armure sonne comme une cloche. La poussière de la poutre tombe sur ses épaules. Au bout d’un long moment, ses bras se fatiguent. Il frappe une dernière fois, s’assoit contre le mur et souffle. Puis il se lève, s’enfonce dans la mine et vous laisse pendue à la poutre."
+        ]
+      },
+      "zh": {
+        "title": "科托斯的沙袋",
+        "reason": "科托斯用矿工的绳子把你吊在横梁上，像打沙袋一样打你",
+        "background": [
+          "你是刚到乌尔达哈不久的年轻冒险者。铜铃铜山里，长着许多手臂的百臂巨人从古老的坑道里走了出来，矿山因此被封。矿山的守卫在找冒险者，想打通往下的路。你顺着第一口矿井爬下去，来到上层的坑道。一个巨人正在那里发怒，把木头支柱一根根砸断。他叫愤怒的科托斯。你要是输了，他就会把坑道砸塌，连矿工的工具和往下的路一起埋掉。"
+        ],
+        "defeat": [
+          "科托斯像塌下来的岩石一样冲向你。你挡开一拳，另外两拳打中了你。你倒在一根木头支柱上。他一拳砸在你脑袋旁边的地上，地面都在晃。",
+          "科托斯还在发火，而他面前只有你。他捡起一卷矿工用的绳子，绑在你的腋下，把另一头扔过头顶的横梁。他一直拉，直到你的脚离开地面。然后他退后一步，一拳打在你的肚子上。你荡了出去，又荡了回来。",
+          "你每荡回来一次，科托斯就再打一拳。每打一拳，他都哼一声。你转过身去的时候，他就等你转回来对着他，再打。你的盔甲像钟一样响。横梁上的灰落在他的肩膀上。过了很久，他的胳膊累了。他最后打了一拳，靠着墙坐下来喘气。然后他站起来，往矿山深处走去，把你留在横梁上吊着。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614723
+    ],
+    "note": "Unknown adventurer, Ul’dah; Copperbell Mines, flooded lower gallery; Ichorous Ire, poison-water slime",
+    "text": {
+      "en": {
+        "title": "The Slime’s Mattress",
+        "reason": "The Ichorous Ire settled on top of you and slept there through the night",
+        "background": [
+          "You are a young adventurer, new to Ul’dah. In the Copperbell Mines the giants have been driven back from the upper galleries. On the way down, the lower gallery is flooded with poisoned water. Out of that water has grown the Ichorous Ire, a slime as big as a cart. The miners left blasting powder here to seal the old tunnels. If you lose, the powder stays unlit and the giants keep their way up."
+        ],
+        "defeat": [
+          "The blasting powder is damp and will not light. The Ire leans over you and falls on you. For a moment you are inside it, cold and green. It spits you out on the stones, and you lie there coughing.",
+          "The Ire moves over you again, but this time it does not swallow you. It spreads out on top of you, flat and heavy, like a wet blanket over a bed. It covers you from your boots to your shoulders. Then it goes still. It is warm, and it hums very quietly. The Ire is asleep.",
+          "You can breathe only through a gap beside your face. You push with your arms, and the slime gives a little and then flows back. You try to crawl out at the edge, and the edge follows you and settles again. Two smaller slimes come out of the water, climb onto the Ire and go to sleep on top of it. Their weight presses you deeper into the mud. The Ire sleeps on you all night. Behind you the old tunnels stay open, and more giants climb up through them."
+        ]
+      },
+      "ja": {
+        "title": "スライムの敷き布団",
+        "reason": "イコラウス・アイルはあなたの上に広がり、そのまま一晩眠った",
+        "background": [
+          "あなたはウルダハに来たばかりの若い冒険者だ。カッパーベル銅山の上の坑道から、巨人たちはもう追い払われた。下へ向かう途中、下の坑道は毒の水で水びたしになっている。その水から、荷車ほどもあるスライム、イコラウス・アイルが生まれた。鉱夫たちは古い坑道をふさぐための火薬をここに置いていった。負ければ、火薬に火はつかず、巨人たちは上へ来る道を持ち続ける。"
+        ],
+        "defeat": [
+          "火薬は湿っていて火がつかない。アイルがあなたの上にのしかかり、倒れこんでくる。一瞬、あなたは冷たく緑色のその体の中にいる。アイルはあなたを石の上に吐き出し、あなたはそこで咳きこむ。",
+          "アイルがまたあなたの上に来る。だが今度は飲みこまない。平たく重く、寝台にかけたぬれた毛布のように、あなたの上に広がる。長靴から肩まで、すっぽり覆ってしまう。それから動かなくなる。温かく、とても小さくうなっている。アイルは眠っている。",
+          "息ができるのは、顔の横のすき間だけだ。腕で押すと、スライムは少しへこんで、また流れて戻る。端から這い出そうとすると、端があなたについてきて、また落ち着く。小さなスライムが二つ水から出てきて、アイルの上によじ登り、その上で眠る。その重みで、あなたは泥の中に深く押しこまれる。アイルは一晩じゅうあなたの上で眠る。後ろでは古い坑道が開いたままで、そこからさらに巨人たちが上ってくる。"
+        ]
+      },
+      "de": {
+        "title": "Die Matratze des Schleims",
+        "reason": "Der zornige Ichor legte sich auf dich und schlief dort die ganze Nacht",
+        "background": [
+          "Du bist eine junge Abenteurerin und erst seit Kurzem in Ul’dah. In der Kupferglocken-Mine sind die Riesen aus den oberen Stollen vertrieben. Auf dem Weg nach unten steht der untere Stollen voll giftigem Wasser. Daraus ist der zornige Ichor gewachsen, ein Schleim so groß wie ein Karren. Die Bergleute haben hier Sprengpulver gelassen, um die alten Stollen zu verschließen. Wenn du verlierst, bleibt das Pulver unentzündet, und die Riesen behalten ihren Weg nach oben."
+        ],
+        "defeat": [
+          "Das Sprengpulver ist feucht und brennt nicht. Der Ichor beugt sich über dich und fällt auf dich. Einen Augenblick bist du in ihm, kalt und grün. Er spuckt dich auf die Steine, und du liegst hustend da.",
+          "Der Ichor schiebt sich wieder über dich, aber diesmal verschluckt er dich nicht. Er breitet sich flach und schwer auf dir aus, wie eine nasse Decke über einem Bett. Er bedeckt dich von den Stiefeln bis zu den Schultern. Dann wird er still. Er ist warm und summt ganz leise. Der Ichor schläft.",
+          "Atmen kannst du nur durch eine Lücke neben deinem Gesicht. Du drückst mit den Armen, und der Schleim gibt etwas nach und fließt dann zurück. Du willst am Rand hinauskriechen, und der Rand folgt dir und legt sich wieder. Zwei kleinere Schleime kriechen aus dem Wasser, klettern auf den Ichor und schlafen darauf ein. Ihr Gewicht drückt dich tiefer in den Schlamm. Der Ichor schläft die ganze Nacht auf dir. Hinter dir bleiben die alten Stollen offen, und weitere Riesen steigen herauf."
+        ]
+      },
+      "fr": {
+        "title": "Le matelas de la vase",
+        "reason": "L’ire ichoreuse s’est étalée sur vous et y a dormi toute la nuit",
+        "background": [
+          "Vous êtes une jeune aventurière arrivée depuis peu à Ul’dah. Dans les Mines de Clochecuivre, les géants ont été chassés des galeries du haut. En descendant, la galerie du bas est inondée d’eau empoisonnée. De cette eau est née l’ire ichoreuse, une vase grande comme une charrette. Les mineurs ont laissé ici de la poudre pour fermer les vieilles galeries. Si vous perdez, la poudre ne sera pas allumée et les géants garderont leur chemin vers le haut."
+        ],
+        "defeat": [
+          "La poudre est humide et ne prend pas. L’ire se penche sur vous et tombe sur vous. Un instant, vous êtes à l’intérieur, dans le froid et le vert. Elle vous recrache sur les pierres, et vous restez là à tousser.",
+          "L’ire revient sur vous, mais cette fois elle ne vous avale pas. Elle s’étale sur vous, plate et lourde, comme une couverture mouillée sur un lit. Elle vous couvre des bottes jusqu’aux épaules. Puis elle ne bouge plus. Elle est tiède et bourdonne tout bas. L’ire dort.",
+          "Vous ne pouvez respirer que par un espace à côté de votre visage. Vous poussez avec les bras, la vase cède un peu, puis revient. Vous essayez de ramper par le bord, et le bord vous suit et se repose sur vous. Deux petites vases sortent de l’eau, montent sur l’ire et s’endorment dessus. Leur poids vous enfonce dans la boue. L’ire dort sur vous toute la nuit. Derrière vous, les vieilles galeries restent ouvertes, et d’autres géants y montent."
+        ]
+      },
+      "zh": {
+        "title": "软泥怪的床垫",
+        "reason": "怒水腐液摊在你身上，在那里睡了一整夜",
+        "background": [
+          "你是刚到乌尔达哈不久的年轻冒险者。铜铃铜山上层坑道里的巨人已经被赶走了。往下走的路上，下层坑道灌满了有毒的水。水里长出了一只像马车那么大的软泥怪，叫怒水腐液。矿工们在这里留下了炸药，用来封住古老的坑道。你要是输了，炸药就点不着，巨人们还能从下面爬上来。"
+        ],
+        "defeat": [
+          "炸药受了潮，点不着。怒水腐液朝你压过来，倒在你身上。有一瞬间，你被裹在它冰冷的绿色身体里。它把你吐在石头上，你躺在那里咳嗽。",
+          "怒水腐液又爬到你身上，可这次它没有吞你。它摊开在你身上，又扁又沉，就像一床湿被子盖在床上。它从你的靴子一直盖到你的肩膀。然后它不动了。它是温的，发出很轻的嗡嗡声。它睡着了。",
+          "你只能从脸旁边的一条缝里喘气。你用手臂去推，软泥陷下去一点，又流了回来。你想从边上爬出去，边上的软泥就跟着你，又盖了回来。两只小软泥怪从水里爬出来，爬到怒水腐液的背上，也在上面睡着了。它们的重量把你压得更深地陷进泥里。怒水腐液在你身上睡了一整夜。你身后的古老坑道还开着，又有巨人从里面爬了上来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483655
+    ],
+    "note": "Unknown adventurer, Ul’dah; Halatali, the old arena at the end; Tangata, beast fighter, ghost flames on the benches",
+    "text": {
+      "en": {
+        "title": "Again for the Crowd",
+        "reason": "The ghostly crowd wanted you knocked down again and again",
+        "background": [
+          "You are a young adventurer from Ul’dah. Halatali in eastern Thanalan was once a training ground for the city’s army, and now dangerous beasts live in it. You have passed its pits and corridors and come to the old arena at the end. Pale flames, the spirits of the dead, sit on the empty benches. In the sand stands Tangata, a huge beast trained long ago to fight like a gladiator. If you lose, the beasts keep Halatali."
+        ],
+        "defeat": [
+          "Tangata fights as if the benches were full. The pale flames roar each time he strikes. His claws knock your weapon away, and his shoulder throws you down into the sand.",
+          "Tangata takes you by the arm and lifts you up so that the benches can see you. He turns slowly in a circle. The flames roar louder. Tangata nods. He sets you on your feet, picks up your weapon and puts it back in your hand. Then he steps back and knocks you down again.",
+          "He lifts you up to the benches once more. The flames roar again, and again he puts your weapon in your hand and knocks you down. You fall on your face, then on your back, then against the wall. Each time the roar is louder. When you can no longer hold your weapon, he closes your fingers around it for you. At the end he holds you up by the back of your collar and bends you forward in a bow to every side of the arena. Then he drops you in the sand, and the flames go out one by one. Tangata lies down in the shade and waits for the next fighter."
+        ]
+      },
+      "ja": {
+        "title": "観客のためにもう一度",
+        "reason": "タンガタが青白い観客にたずねると、観客はあなたをもう一度倒せと叫び続けた",
+        "background": [
+          "あなたはウルダハの若い冒険者だ。東ザナラーンのハラタリ修練所は、昔は街の軍の訓練場だったが、今は危険な獣のすみかになっている。あなたはいくつもの穴と通路を抜け、いちばん奥の古い闘技場に来た。空っぽの観客席には、死者の霊である青白い炎が座っている。砂の上には獣闘士タンガタが立っている。昔、剣闘士のように戦うよう仕込まれた大きな獣だ。負ければ、ハラタリは獣たちのものになる。"
+        ],
+        "defeat": [
+          "タンガタは観客席が満員であるかのように戦う。タンガタが打つたびに、青白い炎がどよめく。その爪があなたの武器をはじき、その肩があなたを砂の上に投げ倒す。",
+          "タンガタはあなたの腕をつかみ、観客席から見えるように持ち上げる。ゆっくりと一回りする。炎のどよめきが大きくなる。タンガタはうなずく。あなたを立たせ、武器を拾ってあなたの手に戻す。それから一歩下がり、またあなたを打ち倒す。",
+          "タンガタはまたあなたを観客席に向けて持ち上げる。また炎がどよめき、また武器を手に戻され、また打ち倒される。あなたはうつぶせに倒れ、あおむけに倒れ、壁にぶつかる。そのたびにどよめきが大きくなる。あなたが武器を握れなくなると、タンガタがあなたの指を武器に巻きつける。最後にタンガタはあなたの襟の後ろを持って支え、闘技場の四方に向けて、あなたの体を前に曲げておじぎをさせる。それからあなたを砂の上に落とす。炎が一つずつ消えていく。タンガタは日陰に寝そべり、次の挑戦者を待つ。"
+        ]
+      },
+      "de": {
+        "title": "Noch einmal fürs Publikum",
+        "reason": "Das Geisterpublikum wollte dich immer wieder fallen sehen",
+        "background": [
+          "Du bist eine junge Abenteurerin aus Ul’dah. Halatali im Östlichen Thanalan war einst ein Übungsplatz für das Heer der Stadt, jetzt hausen gefährliche Tiere darin. Du hast seine Gruben und Gänge hinter dir und stehst in der alten Arena am Ende. Bleiche Flammen, die Geister der Toten, sitzen auf den leeren Bänken. Im Sand steht Tangata, ein riesiges Tier, das einst wie ein Gladiator kämpfen lernte. Wenn du verlierst, gehört Halatali den Tieren."
+        ],
+        "defeat": [
+          "Tangata kämpft, als wären die Bänke voll. Bei jedem seiner Schläge tosen die bleichen Flammen. Seine Klauen schlagen dir die Waffe weg, und seine Schulter wirft dich in den Sand.",
+          "Tangata packt dich am Arm und hebt dich hoch, damit die Bänke dich sehen. Er dreht sich langsam im Kreis. Die Flammen tosen lauter. Tangata nickt. Er stellt dich auf die Füße, hebt deine Waffe auf und drückt sie dir in die Hand. Dann tritt er zurück und schlägt dich wieder nieder.",
+          "Wieder hebt er dich zu den Bänken hoch. Wieder tosen die Flammen, wieder bekommst du die Waffe in die Hand und wirst niedergeschlagen. Du fällst aufs Gesicht, auf den Rücken, gegen die Mauer. Jedes Mal wird das Tosen lauter. Als du die Waffe nicht mehr halten kannst, schließt er deine Finger darum. Zuletzt hält er dich am Kragen und beugt dich zu jeder Seite der Arena zu einer Verbeugung. Dann lässt er dich in den Sand fallen, und die Flammen erlöschen eine nach der anderen. Tangata legt sich in den Schatten und wartet auf den nächsten Kämpfer."
+        ]
+      },
+      "fr": {
+        "title": "Encore pour le public",
+        "reason": "Le public de fantômes voulait vous voir tomber encore et encore",
+        "background": [
+          "Vous êtes une jeune aventurière d’Ul’dah. Halatali, dans le Thanalan oriental, était autrefois un terrain d’entraînement pour l’armée de la cité ; des bêtes dangereuses y vivent désormais. Vous avez passé ses fosses et ses couloirs jusqu’à la vieille arène du fond. Des flammes pâles, les esprits des morts, occupent les gradins vides. Dans le sable se tient Tangata le bestial, une énorme bête dressée jadis à combattre comme un gladiateur. Si vous perdez, Halatali reste aux bêtes."
+        ],
+        "defeat": [
+          "Tangata se bat comme si les gradins étaient pleins. Les flammes pâles grondent à chacun de ses coups. Ses griffes chassent votre arme, et son épaule vous jette dans le sable.",
+          "Tangata vous prend par le bras et vous soulève pour que les gradins vous voient. Il tourne lentement sur lui-même. Les flammes grondent plus fort. Tangata hoche la tête. Il vous remet debout, ramasse votre arme et vous la remet dans la main. Puis il recule et vous abat de nouveau.",
+          "Il vous soulève encore vers les gradins. Les flammes grondent encore ; encore il vous rend votre arme et vous abat. Vous tombez sur le visage, sur le dos, contre le mur. Chaque fois le grondement est plus fort. Quand vous ne pouvez plus tenir votre arme, il referme vos doigts dessus. À la fin, il vous tient par le col et vous plie en avant pour saluer chaque côté de l’arène. Puis il vous laisse tomber dans le sable, et les flammes s’éteignent une à une. Tangata se couche à l’ombre et attend le prochain combattant."
+        ]
+      },
+      "zh": {
+        "title": "为观众再来一次",
+        "reason": "坦伽塔问看台上的鬼火，鬼火要他一次又一次把你打倒",
+        "background": [
+          "你是乌尔达哈的年轻冒险者。东萨纳兰的日影地修炼所从前是城里军队的训练场，现在住满了危险的野兽。你穿过了一个个兽坑和走廊，来到最里面的旧斗技场。空荡荡的看台上坐着一团团苍白的火焰，那是死者的灵魂。沙地上站着兽斗士坦伽塔，一头很久以前被训练成像角斗士一样战斗的巨兽。你要是输了，修炼所就归野兽所有。"
+        ],
+        "defeat": [
+          "坦伽塔打起来就像看台上坐满了人。他每打一下，苍白的火焰就一阵欢呼。他的爪子打飞了你的兵器，他的肩膀把你撞倒在沙地上。",
+          "坦伽塔抓住你的胳膊，把你举起来给看台看。他慢慢转了一圈。火焰叫得更响了。坦伽塔点点头。他把你放下来站好，捡起你的兵器塞回你手里。然后他退后一步，又把你打倒。",
+          "他又把你举向看台。火焰又欢呼，他又把兵器塞回你手里，又把你打倒。你脸朝下倒下，背朝下倒下，撞到墙上。每一次，欢呼声都更响。你握不住兵器了，他就替你把手指合拢在兵器上。最后，他揪着你的后领把你提起来，让你的身子往前弯，向斗技场的每一边鞠躬。然后他把你扔在沙地上，火焰一团一团地熄灭了。坦伽塔走到阴凉处躺下，等着下一个挑战者。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549191
+    ],
+    "note": "Unknown adventurer, Ul’dah; Halatali, first pit inside the gate; Firemane, fire-maned show horse; a young soldier at the gate",
+    "text": {
+      "en": {
+        "title": "The Horse’s Stick",
+        "reason": "Firemane carried you like a stick and waited for a throw",
+        "background": [
+          "You are a young adventurer from Ul’dah, looking for a hard place to train. A young soldier lets you through the gate of Halatali, an old army training ground in eastern Thanalan. The beasts of its pits were left behind when it was closed. In the first pit, a bonfire burns. Around it walks Firemane, a horse with a burning mane, which once chased the recruits for practice. If you lose, the soldier shuts the gate again and the beasts keep Halatali."
+        ],
+        "defeat": [
+          "Firemane charges, and you jump aside. It turns and kicks with its back legs. You fly over the bonfire and land on the far side. You try to rise, and its hoof pushes you down again.",
+          "Firemane lowers its head and takes the collar of your armor in its teeth. It lifts you off the ground and trots around the bonfire with you hanging from its mouth, its head held high. Then it trots to the gate and drops you in front of the bars, at the young soldier’s feet. It steps back and waits, its tail swishing. It wants the soldier to throw you.",
+          "The soldier does not move. Firemane pushes you closer to the bars with its nose. It stamps a hoof. Then it picks you up again, swings its head and throws you across the pit itself. It gallops after you, takes your collar in its teeth and brings you back to the gate. It drops you, steps back and waits again. When nobody throws you, it throws you again. It keeps fetching you until its mane burns low. Then it lies down beside you at the gate with its nose on your back. The soldier closes the gate and runs to fetch help."
+        ]
+      },
+      "ja": {
+        "title": "馬の棒切れ",
+        "reason": "ブッシュファイアはあなたを棒切れのようにくわえて運び、誰かが投げてくれるのを待った",
+        "background": [
+          "あなたはウルダハの若い冒険者で、厳しい修行の場を探している。若い兵士が、東ザナラーンの古い訓練場ハラタリ修練所の門を通してくれた。閉鎖されたとき、穴の中の獣たちは置き去りにされた。最初の穴では、たき火が燃えている。そのまわりを、たてがみの燃える馬、赤熱のブッシュファイアが歩いている。昔は新兵を追いかけ回す訓練に使われた馬だ。負ければ、兵士はまた門を閉め、ハラタリは獣たちのものになる。"
+        ],
+        "defeat": [
+          "ブッシュファイアが突進してきて、あなたは横に跳ぶ。馬は向きを変え、後ろ足でけり上げる。あなたはたき火を飛び越え、向こう側に落ちる。起き上がろうとすると、ひづめがまたあなたを押し倒す。",
+          "ブッシュファイアは頭を下げ、あなたの鎧の襟を歯でくわえる。あなたを持ち上げ、口からぶら下げたまま、頭を高く上げてたき火のまわりを駆ける。それから門まで駆けていき、鉄格子の前、若い兵士の足もとにあなたを落とす。一歩下がって、しっぽを振りながら待つ。兵士にあなたを投げてほしいのだ。",
+          "兵士は動かない。ブッシュファイアは鼻先であなたを格子の方へ押す。ひづめで地面を鳴らす。それからまたあなたをくわえ、首を振って、自分で穴の向こうへ放り投げる。追いかけて駆けていき、襟をくわえて門まで持って帰る。あなたを落とし、一歩下がり、また待つ。誰も投げないと、また自分で投げる。たてがみの火が小さくなるまで、それが続く。それから門のそばで、あなたの背中に鼻をのせて寝そべる。兵士は門を閉め、助けを呼びに走っていく。"
+        ]
+      },
+      "de": {
+        "title": "Das Stöckchen des Pferdes",
+        "reason": "Pyross trug dich wie ein Stöckchen im Maul und wartete aufs Werfen",
+        "background": [
+          "Du bist eine junge Abenteurerin aus Ul’dah und suchst einen harten Ort zum Üben. Ein junger Soldat lässt dich durch das Tor von Halatali, einem alten Übungsplatz des Heeres im Östlichen Thanalan. Als er geschlossen wurde, blieben die Tiere in den Gruben zurück. In der ersten Grube brennt ein Feuer. Darum geht Pyross, ein Pferd mit brennender Mähne, das einst die Rekruten zur Übung jagte. Wenn du verlierst, schließt der Soldat das Tor wieder."
+        ],
+        "defeat": [
+          "Pyross greift an, und du springst zur Seite. Es dreht sich und tritt mit den Hinterbeinen aus. Du fliegst über das Feuer und landest auf der anderen Seite. Du willst aufstehen, und sein Huf drückt dich wieder hinunter.",
+          "Pyross senkt den Kopf und nimmt den Kragen deiner Rüstung zwischen die Zähne. Es hebt dich hoch und trabt mit erhobenem Kopf um das Feuer, während du aus seinem Maul hängst. Dann trabt es zum Tor und lässt dich vor den Gittern fallen, vor die Füße des jungen Soldaten. Es tritt zurück und wartet mit schlagendem Schweif. Es will, dass der Soldat dich wirft.",
+          "Der Soldat rührt sich nicht. Pyross schiebt dich mit der Nase näher an das Gitter. Es stampft mit dem Huf. Dann packt es dich wieder, schwingt den Kopf und wirft dich selbst quer durch die Grube. Es galoppiert dir nach, packt deinen Kragen und bringt dich zurück zum Tor. Es lässt dich fallen, tritt zurück und wartet. Wirft dich niemand, wirft es dich wieder. Es holt dich so lange, bis seine Mähne nur noch schwach brennt. Dann legt es sich am Tor neben dich, die Nase auf deinem Rücken. Der Soldat schließt das Tor und läuft Hilfe holen."
+        ]
+      },
+      "fr": {
+        "title": "Le bâton du cheval",
+        "reason": "Crin-de-feu vous portait comme un bâton et attendait un lancer",
+        "background": [
+          "Vous êtes une jeune aventurière d’Ul’dah, à la recherche d’un lieu difficile pour vous entraîner. Un jeune soldat vous ouvre la grille d’Halatali, un ancien terrain d’entraînement de l’armée dans le Thanalan oriental. À sa fermeture, les bêtes de ses fosses y sont restées. Dans la première fosse brûle un feu. Autour marche Crin-de-feu, un cheval à la crinière en flammes, qui poursuivait autrefois les recrues. Si vous perdez, le soldat referme la grille."
+        ],
+        "defeat": [
+          "Crin-de-feu charge, et vous sautez de côté. Il se retourne et rue des pattes arrière. Vous volez par-dessus le feu et retombez de l’autre côté. Vous essayez de vous relever, et son sabot vous renverse encore.",
+          "Crin-de-feu baisse la tête et prend le col de votre armure entre ses dents. Il vous soulève et trotte autour du feu, la tête haute, vous pendant à sa bouche. Puis il trotte jusqu’à la grille et vous lâche devant les barreaux, aux pieds du jeune soldat. Il recule et attend en battant de la queue. Il veut que le soldat vous lance.",
+          "Le soldat ne bouge pas. Crin-de-feu vous pousse du nez vers les barreaux. Il frappe du sabot. Puis il vous reprend, secoue la tête et vous lance lui-même à travers la fosse. Il galope derrière vous, vous attrape par le col et vous ramène à la grille. Il vous lâche, recule et attend encore. Si personne ne vous lance, il vous relance. Il vous rapporte ainsi jusqu’à ce que sa crinière ne brûle presque plus. Puis il se couche près de vous à la grille, le nez sur votre dos. Le soldat referme la grille et court chercher de l’aide."
+        ]
+      },
+      "zh": {
+        "title": "马叼来的木棍",
+        "reason": "炽热火丛像叼木棍一样叼着你，等人把你扔出去",
+        "background": [
+          "你是乌尔达哈的年轻冒险者，想找个艰苦的地方修炼。一个年轻士兵为你打开了日影地修炼所的大门。这里是东萨纳兰的一处旧军队训练场。训练场关闭的时候，兽坑里的野兽都被留在了里面。第一个兽坑里烧着一堆篝火。一匹鬃毛燃着火的马绕着篝火走，它叫炽热火丛，从前被用来追赶新兵练跑。你要是输了，士兵就会把大门重新关上。"
+        ],
+        "defeat": [
+          "火马冲过来，你跳到一边。它转过身，用后腿一踢。你飞过篝火，摔在另一边。你想起来，它的蹄子又把你按了下去。",
+          "火马低下头，用牙齿叼住你盔甲的领子。它把你叼离地面，高高昂着头，绕着篝火小跑，你就挂在它嘴边。然后它跑到大门口，把你丢在铁栏杆前，丢在年轻士兵的脚边。它退后一步，甩着尾巴等着。它想让士兵把你扔出去。",
+          "士兵没有动。火马用鼻子把你往栏杆那边拱。它用蹄子跺地。然后它又叼起你，一甩头，自己把你扔到兽坑的另一头。它跑过去追你，叼住你的领子，把你叼回大门口。它把你放下，退后一步，又等着。没人扔，它就自己再扔一次。它一直这样把你叼来叼去，直到鬃毛上的火变小。然后它在大门边你的身旁躺下，把鼻子搁在你背上。士兵关上大门，跑去找人帮忙。"
+        ]
+      }
+    }
+  }
+]

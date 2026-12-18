@@ -1,0 +1,230 @@
+[
+  {
+    "battles": [2147483697],
+    "note": "Sohm Al (Hard) - final boss lava scorpion in the molten heart of the mountain",
+    "text": {
+      "en": {
+        "background": [
+          "Sohm Al is where dragons go to die. For a thousand years Nidhogg's brood kept the mountain, and nothing that crawled dared come near. Now Nidhogg is gone, his Horde scattered to the four winds, and the holy places stand open. Every beast in the Churning Mists has smelled the crystal in its veins and come up to feed, and the fire in the mountain's heart burns hot and restless, like a fever trying to throw something off.",
+          "Vidofnir asked you to cleanse it, so that her kin may sleep. You have come down through the caverns, past things that grow and things that hunt, to the very bottom, where the rock glows and the air shimmers. Something has made its nest in the mountain's heart. The lava scorpion lifts its tail out of the molten rock, dripping fire, and its brood scuttles out from the cracks around you."
+        ],
+        "defeat": [
+          "It spins its silk out of the lava itself, and the silk sets as it cools. You dodge the first sweep and the second, and the third catches your ankle, and after that it is only a matter of time. The tail comes down. Its young swarm over you. Wherever the silk touches, it hardens, black and glassy, until you cannot bend your knees, then your elbows, then your neck.",
+          "When it is done you are a statue of slag in the middle of its nest, half crouched, one arm raised to shield your face. It is very pleased with you. It drags you to the center of the chamber, where the warmth is best, and lays its brood around your feet. In the evenings it climbs up and sleeps on your shoulders, curled like a cat on a warm wall.",
+          "The heat keeps the slag soft enough at the surface for the young to practice on. They climb you, they nip at the places where your gear shows through, they pry loose a buckle here and a strap there and carry them off to their own hollows. Within a year there is nothing left of your armor that is not part of some scorpion's bedding.",
+          "Vidofnir waits at the summit. She does not come down; it is not a place for the living. When the fire in the mountain does not calm, she understands. She lies down at the cavern mouth and stays there, keeping the dead company, since you could not."
+        ],
+        "title": "Set in Slag",
+        "reason": "The lava scorpion bound you in molten silk and nests on your shoulders"
+      },
+      "ja": {
+        "background": [
+          "ソーム・アルは、竜が死にに来る場所だ。千年のあいだ、ニーズヘッグの眷属がこの山を守り、這い回るものは近づくことさえできなかった。いまニーズヘッグは亡く、眷属は四方へ散り、聖域は開け放たれている。ドラヴァニア雲海じゅうの獣が岩脈のクリスタルを嗅ぎつけて食らいに上り、山の奥の炎は、何かを振り払おうとする熱のように、激しく、落ち着きなく燃えている。",
+          "同胞が安らかに眠れるよう浄めてほしいと、ヴィゾーヴニルは頼んだ。あなたは洞窟を下り、生い茂るものや狩るものを越え、岩が赤く光り空気が揺らめく最深部まで来た。山の心臓に、何かが巣を構えている。ラーヴァ・スコーピオンが溶岩の中から尾を持ち上げ、火を滴らせた。まわりの割れ目からは、仔たちがわらわらと這い出してくる。"
+        ],
+        "defeat": [
+          "溶岩そのものから糸を紡ぐのだ。その糸は冷えると固まる。一度目の薙ぎ払いを避け、二度目も避け、三度目が足首を捉えた。あとは時間の問題だった。尾が振り下ろされ、仔らが群がる。糸の触れたところは黒く硝子のように固まり、膝が曲がらなくなり、肘が、首が曲がらなくなった。",
+          "終わったとき、あなたは巣の真ん中で鉱滓の像になっていた。半ばしゃがみ、片腕を上げて顔を庇った姿で。蠍はたいそう満足した。一番暖かい部屋の中央まで引きずっていき、足元に仔らを産みつける。夕方になると這い上がり、暖かい壁で眠る猫のように、あなたの肩で丸くなった。",
+          "熱のおかげで、表面の鉱滓は仔らが稽古できる程度に柔らかい。仔らはあなたをよじ登り、装備が覗いているところを齧り、こちらで留め金を、あちらで革帯をこじ外し、自分の穴へ持ち帰った。一年もすると、鎧のどの部分も、どこかの蠍の寝床の一部になっていた。",
+          "ヴィゾーヴニルは山頂で待っている。下りては来ない。生きた者の来る場所ではないからだ。山の炎がいつまでも鎮まらないとき、彼女は悟った。洞窟の入口に身を横たえ、そこに留まった。あなたにはできなかったから、死者たちの傍に寄り添うために。"
+        ],
+        "title": "鉱滓の像",
+        "reason": "溶岩の糸で固められ、ラーヴァ・スコーピオンの寝床にされた"
+      },
+      "de": {
+        "background": [
+          "Auf den Sohm Al gehen die Drachen, um zu sterben. Tausend Jahre lang hütete Nidhoggs Brut den Berg, und nichts, was kriecht, wagte sich heran. Nun ist Nidhogg fort, seine Horde in alle Winde zerstreut, und die heiligen Stätten stehen offen. Jede Bestie der Wallenden Nebel hat den Kristall in seinen Adern gewittert und ist heraufgekommen, um zu fressen, und das Feuer im Herzen des Berges brennt heiß und unruhig wie ein Fieber, das etwas abschütteln will.",
+          "Vidofnir hat dich gebeten, ihn zu reinigen, damit ihre Verwandten schlafen können. Du bist durch die Höhlen hinabgestiegen, an Dingen vorbei, die wachsen, und Dingen, die jagen, bis ganz nach unten, wo der Fels glüht und die Luft flimmert. Im Herzen des Berges hat sich etwas eingenistet. Der Lavaskorpion hebt seinen Schwanz aus dem geschmolzenen Gestein, Feuer tropft davon, und aus den Spalten ringsum krabbelt seine Brut."
+        ],
+        "defeat": [
+          "Er spinnt seine Seide aus der Lava selbst, und beim Abkühlen wird sie fest. Dem ersten Hieb weichst du aus, dem zweiten auch, der dritte erwischt deinen Knöchel, und danach ist es nur noch eine Frage der Zeit. Der Schwanz kommt herab. Seine Jungen schwärmen über dich. Wo immer die Seide dich berührt, erhärtet sie, schwarz und glasig, bis du die Knie nicht mehr beugen kannst, dann die Ellbogen, dann den Hals.",
+          "Als er fertig ist, bist du eine Schlackenstatue mitten in seinem Nest, halb geduckt, einen Arm schützend vor dem Gesicht. Er ist sehr zufrieden mit dir. Er schleift dich in die Mitte der Kammer, wo es am wärmsten ist, und legt seine Brut um deine Füße. Abends klettert er hinauf und schläft auf deinen Schultern, zusammengerollt wie eine Katze auf einer warmen Mauer.",
+          "Die Hitze hält die Schlacke an der Oberfläche weich genug, dass die Jungen daran üben können. Sie klettern an dir hoch, zwicken an den Stellen, wo deine Ausrüstung durchschimmert, lösen hier eine Schnalle und da einen Riemen und schleppen sie in ihre eigenen Löcher. Nach einem Jahr ist von deiner Rüstung nichts mehr übrig, was nicht zum Bett irgendeines Skorpions gehört.",
+          "Vidofnir wartet auf dem Gipfel. Sie kommt nicht herab, das ist kein Ort für Lebende. Als sich das Feuer im Berg nicht beruhigt, versteht sie. Sie legt sich vor den Höhleneingang und bleibt dort, um den Toten Gesellschaft zu leisten, da du es nicht konntest."
+        ],
+        "title": "In Schlacke gegossen",
+        "reason": "Der Lavaskorpion spann dich in Schlacke ein und schläft auf deinen Schultern"
+      },
+      "fr": {
+        "background": [
+          "Sohm Al est le lieu où les dragons viennent mourir. Mille ans durant, la horde de Nidhogg a gardé la montagne, et rien de ce qui rampe n'osait en approcher. À présent, Nidhogg n'est plus, sa horde est dispersée aux quatre vents, et les lieux sacrés sont ouverts. Toutes les bêtes de L'Écume des cieux de Dravania ont flairé le cristal dans ses veines et sont montées se repaître, et le feu au cœur de la montagne brûle, ardent et inquiet, comme une fièvre qui chercherait à expulser quelque chose.",
+          "Vidofnir vous a demandé de purifier les lieux, pour que les siens puissent dormir. Vous avez traversé les cavernes en descendant, parmi ce qui pousse et ce qui chasse, jusqu'au fond, là où la roche rougeoie et où l'air tremble. Quelque chose a fait son nid au cœur de la montagne. Le scorpion de lave lève sa queue hors de la roche en fusion, ruisselante de feu, et sa progéniture sort des fissures autour de vous."
+        ],
+        "defeat": [
+          "Il file sa soie à même la lave, et la soie durcit en refroidissant. Vous esquivez le premier balayage, puis le deuxième, et le troisième vous prend la cheville ; dès lors, ce n'est qu'une question de temps. La queue s'abat. Les petits grouillent sur vous. Partout où la soie vous touche, elle durcit, noire et vitreuse, jusqu'à ce que vos genoux ne plient plus, puis vos coudes, puis votre nuque.",
+          "Quand il a fini, vous voilà statue de scories au milieu de son nid, mi-accroupie, un bras levé pour vous protéger le visage. Il est très content de vous. Il vous traîne au centre de la chambre, là où la chaleur est la meilleure, et dépose sa couvée autour de vos pieds. Le soir, il grimpe dormir sur vos épaules, enroulé comme un chat sur un mur tiède.",
+          "La chaleur garde la surface assez tendre pour que les petits s'y exercent. Ils vous escaladent, pincent les endroits où votre équipement affleure, arrachent ici une boucle et là une courroie et les emportent dans leurs trous. Au bout d'un an, il ne reste rien de votre armure qui ne fasse partie de la litière d'un scorpion.",
+          "Vidofnir attend au sommet. Elle ne descend pas : ce n'est pas un lieu pour les vivants. Quand le feu de la montagne ne s'apaise pas, elle comprend. Elle se couche à l'entrée de la caverne et y reste, pour tenir compagnie aux morts, puisque vous n'avez pas pu."
+        ],
+        "title": "Pris dans les scories",
+        "reason": "Le scorpion de lave vous a figé dans sa soie et dort sur vos épaules"
+      },
+      "zh": {
+        "background": [
+          "索姆阿尔灵峰是巨龙赴死之地。一千年来，尼德霍格的眷属守护着这座山，任何爬虫都不敢靠近。如今尼德霍格已死，眷属四散，圣地门户大开。翻云雾海里的野兽都嗅到了山中矿脉里的水晶，纷纷爬上来大吃大嚼，山心的火焰烧得又烈又躁，像一场高烧，想把什么东西赶出去。",
+          "维德弗尼尔请你去清理灵峰，好让她的同胞安眠。你沿着洞窟一路往下，经过会生长的东西和会狩猎的东西，来到最深处，那里岩石泛红，空气都在晃动。有什么东西在山的心脏里筑了巢。熔岩蝎从熔化的岩石中扬起尾巴，滴着火，它的幼崽从你四周的裂缝里一窝蜂地爬了出来。"
+        ],
+        "defeat": [
+          "它直接用熔岩吐丝，丝一冷就变硬。第一扫你躲开了，第二扫也躲开了，第三扫缠住了你的脚踝，之后便只是时间问题。尾巴砸了下来，幼崽们一拥而上。丝碰到哪里，哪里就变得又黑又硬，像玻璃一样，先是膝盖弯不了，然后是胳膊肘，然后是脖子。",
+          "等它忙完，你已经成了巢穴正中的一尊熔渣雕像，半蹲着，一条胳膊举起来挡着脸。它对你非常满意，把你拖到洞室中央最暖和的地方，在你脚边安置了它的孩子们。每到傍晚，它就爬上来，蜷在你肩膀上睡觉，像一只趴在暖墙上的猫。",
+          "热气让熔渣表面一直软得刚好够幼崽们练习。它们在你身上爬上爬下，啃咬装备露出来的地方，这里撬下一个带扣，那里扯下一条皮带，拖回自己的洞里。不到一年，你的铠甲已经没有哪一块不是某只蝎子的窝里的铺垫了。",
+          "维德弗尼尔在山顶等着。她没有下来，那不是生者该去的地方。山里的火迟迟不肯平息，她便明白了。她在洞口卧了下来，从此留在那里陪伴死者，因为你没能做到。"
+        ],
+        "title": "封进熔渣",
+        "reason": "熔岩蝎用熔岩丝把你封成雕像，每晚蜷在你肩上睡觉"
+      }
+    }
+  },
+  {
+    "battles": [2147549233],
+    "note": "Sohm Al (Hard) - Boss 1: the Leightonward, an overgrown horned beast covered in spore sacs",
+    "text": {
+      "en": {
+        "background": [
+          "The upper caverns of Sohm Al were always green. Dragon-warmth and mountain water make things grow, and for centuries the brood kept the growth in check by eating it. Since the brood left, nothing has eaten anything here. Moss hangs from the ceilings in curtains, roots split the old dragon-carved stairs, and the air is thick and sweet and full of drifting dust.",
+          "Vidofnir sent you in to clear the way down to the mountain's heart. The first thing in the way is the reason the caverns are so green. The Leightonward is a great horned bulk of a creature, more garden than beast, its back covered in swollen sacs that pulse as it breathes. It has eaten everything in the upper caves that would hold still. It turns toward you, slowly, and its sacs begin to swell."
+        ],
+        "defeat": [
+          "The spores come first, in small puffs, then larger, until the air is so thick you cannot see your own hands. The horns find you anyway. Each blow stuns you a little more, and then something wet and heavy splashes over you and you cannot lift your arms. The Leightonward does not finish you. It lowers its head and noses you along the floor, into the softest, darkest corner of the cave.",
+          "There it buries you, the way a dog buries something it means to come back for, under moss and leaf litter and its own droppings. Then it lies down on top for a while, to warm the bed. When it leaves, the spores have already settled.",
+          "Within a week you are a hill of mushrooms. They grow on your boots and your shoulders and out of your ears, white and brown and some of them very pretty, and the creature comes back each morning to graze on them. Cave beetles live in your sleeves. Your armor rusts quietly underneath, as a good compost should.",
+          "When the next party comes down, years later, they find the hillock in the corner and pick a basket of mushrooms from it for supper. They are excellent. Nobody wonders, until the bottom of the basket, why there is a buckle in it."
+        ],
+        "title": "The Mushroom Bed",
+        "reason": "The Leightonward buried you in its compost; you grew mushrooms"
+      },
+      "ja": {
+        "background": [
+          "ソーム・アルの上層の洞窟は、昔から緑が濃かった。竜の温もりと山の水があれば、ものは育つ。何百年ものあいだ、眷属が食べることでその繁りを抑えてきた。眷属が去ってからは、ここで何かを食べる者はいない。苔は天井から幕のように垂れ、根は竜の刻んだ古い階段を割り、空気は重く甘く、漂う粉に満ちている。",
+          "ヴィゾーヴニルは山の心臓までの道を開くよう、あなたを送り出した。最初に道を塞いでいたのは、洞窟がこれほど緑である理由そのものだった。レイトンワードは角の生えた巨体で、獣というより庭に近い。背中は膨れた袋に覆われ、息をするたびに脈打っている。上層の洞窟で、じっとしているものは残らず食べ尽くした。ゆっくりとあなたのほうを向く。袋が膨らみ始めた。"
+        ],
+        "defeat": [
+          "まず胞子が来た。初めは小さく、次第に大きく、しまいには自分の手も見えないほど空気が濃くなる。それでも角は、あなたを見つけた。一撃ごとに少しずつ頭がぼうっとし、やがて何か濡れて重いものが浴びせかけられ、腕が上がらなくなる。レイトンワードはとどめを刺さなかった。頭を低くし、鼻先で床の上を押していく。洞窟の一番柔らかく、一番暗い隅へ。",
+          "そこで、あなたは埋められた。犬が後で掘り返すつもりのものを埋めるように、苔と落ち葉と自分の糞の下に。それからしばらく上に寝そべって、寝床を温めた。立ち去る頃には、胞子がもう根を下ろしていた。",
+          "一週間で、あなたは茸の小山になった。靴に生え、肩に生え、耳から生える。白いのも茶色いのも、中にはとても綺麗なのもあった。怪物は毎朝やって来て、それを食む。袖には洞窟の甲虫が住みつき、鎧はその下で静かに錆びていった。良い堆肥とは、そういうものだ。",
+          "何年も経って次の一行が下りてきたとき、彼らは隅の小山を見つけ、夕食に茸をひと籠摘んだ。絶品だった。籠の底に留め金が入っている理由を、そこまで誰も考えなかった。"
+        ],
+        "title": "茸の苗床",
+        "reason": "レイトンワードに堆肥へ埋められ、茸の小山になった"
+      },
+      "de": {
+        "background": [
+          "Die oberen Höhlen des Sohm Al waren schon immer grün. Drachenwärme und Bergwasser lassen Dinge wachsen, und jahrhundertelang hielt die Brut das Wachstum in Schach, indem sie es fraß. Seit die Brut fort ist, frisst hier niemand mehr etwas. Moos hängt in Vorhängen von den Decken, Wurzeln sprengen die alten, von Drachen gehauenen Stufen, und die Luft ist schwer und süß und voller treibendem Staub.",
+          "Vidofnir hat dich hineingeschickt, um den Weg zum Herzen des Berges freizumachen. Das Erste, was im Weg steht, ist der Grund, warum die Höhlen so grün sind. Der Hortigolem ist ein gewaltiges gehörntes Etwas, mehr Garten als Tier, der Rücken bedeckt mit prallen Säcken, die bei jedem Atemzug pulsieren. Alles in den oberen Höhlen, was stillhielt, hat er gefressen. Langsam dreht er sich zu dir um, und seine Säcke beginnen zu schwellen."
+        ],
+        "defeat": [
+          "Zuerst kommen die Sporen, in kleinen Wölkchen, dann in größeren, bis die Luft so dick ist, dass du die eigenen Hände nicht mehr siehst. Die Hörner finden dich trotzdem. Jeder Stoß benebelt dich ein wenig mehr, dann klatscht etwas Nasses, Schweres über dich, und du kannst die Arme nicht mehr heben. Der Hortigolem gibt dir nicht den Rest. Er senkt den Kopf und schiebt dich mit der Schnauze über den Boden, in die weichste, dunkelste Ecke der Höhle.",
+          "Dort vergräbt er dich, wie ein Hund etwas vergräbt, zu dem er zurückkommen will, unter Moos und Laub und seinem eigenen Dung. Dann legt er sich eine Weile obendrauf, um das Beet anzuwärmen. Als er geht, haben sich die Sporen schon niedergelassen.",
+          "Nach einer Woche bist du ein Pilzhügel. Sie wachsen auf deinen Stiefeln und deinen Schultern und aus deinen Ohren, weiße und braune und manche sehr hübsch, und jeden Morgen kommt das Tier zurück, um sie abzuweiden. Höhlenkäfer wohnen in deinen Ärmeln. Deine Rüstung rostet darunter still vor sich hin, wie es sich für guten Kompost gehört.",
+          "Als Jahre später die nächste Gruppe herunterkommt, findet sie den Hügel in der Ecke und pflückt einen Korb Pilze fürs Abendessen. Sie sind vorzüglich. Erst am Boden des Korbes fragt sich jemand, warum da eine Schnalle drin liegt."
+        ],
+        "title": "Das Pilzbeet",
+        "reason": "Der Hortigolem vergrub dich im Kompost, und auf dir wuchsen Pilze"
+      },
+      "fr": {
+        "background": [
+          "Les cavernes supérieures de Sohm Al ont toujours été vertes. La chaleur des dragons et l'eau de la montagne font tout pousser, et des siècles durant, la horde a contenu la végétation en la mangeant. Depuis que la horde est partie, plus personne ne mange rien ici. La mousse pend des voûtes en rideaux, les racines fendent les vieux escaliers taillés par les dragons, et l'air est lourd, sucré, plein de poussières qui flottent.",
+          "Vidofnir vous a envoyé dégager la route jusqu'au cœur de la montagne. Le premier obstacle est la raison même de toute cette verdure. Le Chortocyon est une énorme masse cornue, plus jardin que bête, le dos couvert de sacs gonflés qui palpitent à chaque respiration. Il a dévoré tout ce qui, dans les cavernes du haut, restait immobile assez longtemps. Il se tourne lentement vers vous, et ses sacs commencent à enfler."
+        ],
+        "defeat": [
+          "Les spores arrivent d'abord, en petites bouffées, puis en grosses, jusqu'à ce que l'air soit si épais que vous ne voyez plus vos mains. Les cornes vous trouvent quand même. Chaque coup vous étourdit un peu plus, puis quelque chose de lourd et de mouillé vous éclabousse, et vous ne pouvez plus lever les bras. Le Chortocyon ne vous achève pas. Il baisse la tête et vous pousse du museau sur le sol, jusqu'au coin le plus moelleux et le plus sombre de la grotte.",
+          "Là, il vous enterre, comme un chien enterre ce qu'il compte revenir chercher, sous la mousse, les feuilles mortes et ses propres déjections. Puis il se couche dessus un moment, pour réchauffer la couche. Quand il s'en va, les spores ont déjà pris.",
+          "En une semaine, vous voilà butte à champignons. Ils poussent sur vos bottes, sur vos épaules et hors de vos oreilles, blancs, bruns, certains fort jolis, et la bête revient chaque matin les brouter. Des scarabées des cavernes logent dans vos manches. Votre armure rouille tranquillement en dessous, comme il sied à un bon compost.",
+          "Des années plus tard, quand le groupe suivant descend, il trouve la butte dans le coin et y cueille un panier de champignons pour le souper. Ils sont excellents. Il faut arriver au fond du panier pour que quelqu'un se demande pourquoi il y a une boucle dedans."
+        ],
+        "title": "La couche à champignons",
+        "reason": "Le Chortocyon vous a enfoui dans son compost, et des champignons ont poussé"
+      },
+      "zh": {
+        "background": [
+          "索姆阿尔灵峰上层的洞窟向来绿意盎然。龙的体温加上山泉，什么都长得飞快，几百年来，是眷属们靠吃把这些东西控制住的。眷属走了以后，这里再没有谁吃任何东西。苔藓像帘子一样从洞顶垂下，树根撑裂了巨龙凿出的古老台阶，空气又沉又甜，飘满了浮尘。",
+          "维德弗尼尔派你下去，打通一条通往山心的路。挡在路上的第一个东西，正是这些洞窟如此碧绿的原因。莱顿瓦德是一团长着角的庞然大物，与其说是野兽，不如说是一座花园，背上长满鼓胀的囊袋，随着呼吸一起一伏。上层洞窟里凡是待着不动的东西，都被它吃光了。它慢慢转向你，背上的囊袋开始膨胀。"
+        ],
+        "defeat": [
+          "先来的是孢子，起初一小团一小团，后来越来越大，直到空气浓得你连自己的手都看不见。可它的角照样找得到你。每挨一下，你就更晕一分，接着有什么又湿又沉的东西泼了你一身，你连胳膊都抬不起来了。莱顿瓦德没有了结你。它低下头，用鼻子拱着你在地上走，一直拱到洞里最软、最暗的角落。",
+          "它在那里把你埋了起来，就像狗埋一样打算回头再来取的东西，上面盖着苔藓、落叶和它自己的粪便。然后它在上面趴了一会儿，把苗床焐热。等它离开时，孢子已经落了根。",
+          "不出一个星期，你就成了一座蘑菇小丘。蘑菇长在你的靴子上、肩膀上，还从耳朵里冒出来，有白的，有褐的，有几朵还挺好看。那头怪物每天早上都回来啃食。洞穴甲虫住进了你的袖子，铠甲在底下静静地生锈，好堆肥本来就该这样。",
+          "许多年后，下一队人下到这里，在角落里发现了那座小丘，摘了满满一篮蘑菇当晚饭。味道好极了。直到吃到篮子底，才有人纳闷，里面怎么会有一个带扣。"
+        ],
+        "title": "蘑菇苗床",
+        "reason": "莱顿瓦德把你埋进堆肥，你身上长出了一座蘑菇山"
+      }
+    }
+  },
+  {
+    "battles": [2147614769],
+    "note": "Sohm Al (Hard) - Boss 2: Gowrow, a great fire-breathing reptile that glows red when enraged",
+    "text": {
+      "en": {
+        "background": [
+          "Below the green caves the mountain grows warmer, and the stone begins to show its old wounds: claw marks on the walls, scorched ledges, the bones of dragons who came here to lie down and were left in peace. Vidofnir asked you to make sure they stay in peace. Something down here does not care for peace.",
+          "Gowrow was never a dragon, though it would like to be mistaken for one. It is a great lumbering reptile with a dragon's temper and none of a dragon's dignity, and it has made the old resting halls its own. When it howls, it glows red, and the bones on the floor rattle. It has smelled you. It turns, swings its tail across the hall to clear a space, and opens its jaws."
+        ],
+        "defeat": [
+          "It is not clever. It does not need to be. It howls, glows, charges; howls, glows, swings its tail; howls, glows, breathes. Each time it does something you have already seen, only harder. You learn its pattern perfectly, in the end, and it does not help, because the hall is too small and its tail is too long.",
+          "When you are down it sniffs you over and loses interest. It has a better game. It noses you to the lip of the great sloping tunnel that runs down the mountain's flank toward the Dravanian Forelands, and gives you a push with its snout. You roll. Gowrow follows at a gallop, and every time you slow down, it gives you another push.",
+          "It rolls you all the way down the mountain. Past the green caves, past the summit paths, out through a crack in the rock into daylight, and down the long scree slopes, bump by bump, with a trail of buckles behind you. It stops at the bottom, panting, glowing faintly with pleasure, and then trudges back up for its nap.",
+          "Hunters from Tailfeather find you in a thornbush at the foot of the slope. They know whose tracks lead up the mountain. They decide not to follow them, and on the way home they agree that Sohm Al is now the beasts' affair."
+        ],
+        "title": "Rolled Down the Mountain",
+        "reason": "Gowrow nosed you all the way down Sohm Al, one push at a time"
+      },
+      "ja": {
+        "background": [
+          "緑の洞窟を抜けると、山は温かさを増し、岩は古い傷痕を見せ始める。壁の爪痕、焦げた岩棚、そしてここに身を横たえ、安らかに眠らせてもらった竜たちの骨。その安らぎを守ってほしいと、ヴィゾーヴニルは言った。この下には、安らぎなど意に介さない何かがいる。",
+          "ガウロウは竜ではない。竜に間違えられたいとは思っているが。竜の気性を持ちながら、竜の威厳はまるでない、のっそりとした大きな爬虫類で、古い安息の間を自分のものにしてしまった。吼えると赤く光り、床の骨がかたかたと鳴る。あなたの匂いを嗅ぎつけた。向きを変え、尾を広間に払って場所を空け、顎を開いた。"
+        ],
+        "defeat": [
+          "賢くはない。賢くある必要もない。吼えて、光って、突進する。吼えて、光って、尾を振る。吼えて、光って、炎を吐く。毎回、もう見たことをするだけだ。ただ前より強く。最後にはその手順を完全に覚えたが、何の役にも立たなかった。広間は狭すぎ、尾は長すぎた。",
+          "倒れたあなたを嗅ぎ回すと、ガウロウは興味を失った。もっと面白い遊びがあるのだ。山腹を低地ドラヴァニアのほうへ下る大きな傾斜の坑道の縁まで、鼻先であなたを押していき、ひと押しする。あなたは転がった。ガウロウは駆け足で追ってきて、勢いが落ちるたび、またひと押しする。",
+          "山の上から下まで、ずっと転がされた。緑の洞窟を過ぎ、山頂への道を過ぎ、岩の裂け目から日の光の中へ出て、長いガレ場をごろごろと。後ろには留め金が点々と続いた。麓で止まると、ガウロウは息を切らし、満足げにかすかに光り、昼寝をしにのそのそと山を上っていった。",
+          "テイルフェザーの猟師たちが、斜面の下の茨の茂みであなたを見つけた。山を上る足跡が誰のものか、彼らは知っている。追わないことにした。帰り道、ソーム・アルはもう獣たちのものだと、皆で頷き合った。"
+        ],
+        "title": "山の上から下まで",
+        "reason": "ガウロウに鼻で押され、ソーム・アルの麓まで転がされた"
+      },
+      "de": {
+        "background": [
+          "Unterhalb der grünen Höhlen wird der Berg wärmer, und der Fels zeigt seine alten Wunden: Krallenspuren an den Wänden, versengte Vorsprünge, die Knochen von Drachen, die hierherkamen, um sich niederzulegen, und in Frieden gelassen wurden. Vidofnir hat dich gebeten, dafür zu sorgen, dass es dabei bleibt. Etwas hier unten macht sich nichts aus Frieden.",
+          "Gowrow war nie ein Drache, auch wenn er gern für einen gehalten würde. Er ist ein großes, schwerfälliges Reptil mit dem Temperament eines Drachen und nichts von dessen Würde, und er hat die alten Ruhehallen zu seinem Revier gemacht. Wenn er brüllt, glüht er rot, und die Knochen am Boden klappern. Er hat dich gewittert. Er dreht sich um, fegt mit dem Schwanz durch die Halle, um Platz zu schaffen, und reißt das Maul auf."
+        ],
+        "defeat": [
+          "Klug ist er nicht. Er muss es auch nicht sein. Er brüllt, glüht, stürmt los; brüllt, glüht, schwingt den Schwanz; brüllt, glüht, speit Feuer. Jedes Mal tut er etwas, das du schon kennst, nur härter. Am Ende kennst du sein Muster in- und auswendig, und es hilft dir nichts, denn die Halle ist zu klein und sein Schwanz zu lang.",
+          "Als du am Boden liegst, beschnuppert er dich und verliert das Interesse. Er hat ein besseres Spiel. Mit der Schnauze schiebt er dich an den Rand des großen, abschüssigen Tunnels, der an der Flanke des Berges hinab zum Dravanischen Vorland führt, und gibt dir einen Stups. Du rollst. Gowrow folgt im Galopp, und jedes Mal, wenn du langsamer wirst, stupst er dich wieder an.",
+          "So rollt er dich den ganzen Berg hinunter. Vorbei an den grünen Höhlen, vorbei an den Gipfelpfaden, durch einen Felsspalt hinaus ins Tageslicht und die langen Geröllhänge hinab, rumpel für rumpel, eine Spur von Schnallen hinter dir. Unten bleibt er hechelnd stehen, glüht ein wenig vor Vergnügen und stapft dann zu seinem Mittagsschlaf wieder hinauf.",
+          "Jäger aus Fiederhag finden dich in einem Dornbusch am Fuß des Hangs. Sie wissen, wessen Spuren den Berg hinaufführen. Sie beschließen, ihnen nicht zu folgen, und auf dem Heimweg sind sie sich einig, dass der Sohm Al jetzt Sache der Bestien ist."
+        ],
+        "title": "Den Berg hinabgerollt",
+        "reason": "Gowrow schob dich mit der Schnauze den ganzen Sohm Al hinunter"
+      },
+      "fr": {
+        "background": [
+          "Sous les cavernes vertes, la montagne se réchauffe, et la roche montre ses vieilles blessures : des traces de griffes sur les parois, des corniches roussies, les os des dragons venus ici s'étendre et qu'on a laissés en paix. Vidofnir vous a demandé de veiller à ce qu'ils y restent. Quelque chose, ici en bas, se moque bien de la paix.",
+          "Gowrow n'a jamais été un dragon, même s'il aimerait qu'on le prenne pour tel. C'est un grand reptile pataud, avec le caractère d'un dragon et rien de sa dignité, et il a fait des anciennes salles du repos son domaine. Quand il hurle, il rougeoie, et les os au sol s'entrechoquent. Il vous a flairé. Il se retourne, balaie la salle de sa queue pour faire de la place, et ouvre la gueule."
+        ],
+        "defeat": [
+          "Il n'est pas malin. Il n'a pas besoin de l'être. Il hurle, rougeoie, charge ; hurle, rougeoie, fouette de la queue ; hurle, rougeoie, crache le feu. Chaque fois, il refait ce que vous avez déjà vu, seulement plus fort. Vous finissez par connaître son manège par cœur, et cela ne sert à rien, car la salle est trop petite et sa queue trop longue.",
+          "Une fois que vous êtes à terre, il vous renifle et se désintéresse de vous. Il a un meilleur jeu. Du museau, il vous pousse jusqu'au bord du grand tunnel en pente qui descend le flanc de la montagne vers l'Avant-pays dravanien, et vous donne une poussée. Vous roulez. Gowrow suit au galop, et chaque fois que vous ralentissez, il vous pousse encore.",
+          "Il vous fait rouler jusqu'en bas de la montagne. Passé les cavernes vertes, passé les sentiers du sommet, par une fente de la roche jusqu'au grand jour, puis le long des éboulis, cahot après cahot, avec une traînée de boucles derrière vous. Arrivé en bas, il s'arrête, haletant, rougeoyant faiblement de plaisir, puis remonte d'un pas lourd faire sa sieste.",
+          "Des chasseurs de La Penne vous trouvent dans un buisson d'épines au pied de la pente. Ils savent à qui appartiennent les traces qui remontent la montagne. Ils décident de ne pas les suivre, et sur le chemin du retour, ils tombent d'accord : Sohm Al, désormais, c'est l'affaire des bêtes."
+        ],
+        "title": "Roulé jusqu'en bas",
+        "reason": "Gowrow vous a poussé du museau jusqu'au pied de Sohm Al"
+      },
+      "zh": {
+        "background": [
+          "过了绿色的洞窟，山体渐渐暖和起来，岩石开始露出古老的伤痕：墙上的爪印，烧焦的岩架，还有那些来此长眠、得以安息的巨龙的骨骸。维德弗尼尔请你确保它们继续安息。可这底下有个东西，根本不在乎什么安息。",
+          "高牢怪龙从来就不是龙，尽管它很希望被人当成龙。它是一头笨重的大爬虫，有龙的脾气，却没有半点龙的威严，还把古老的安息之厅占成了自己的地盘。它一吼就浑身发红，地上的骨头跟着咔咔作响。它闻到了你的气味，转过身来，尾巴一扫，在大厅里清出一片空地，张开了大嘴。"
+        ],
+        "defeat": [
+          "它并不聪明，也不需要聪明。吼一声，发红，冲锋；吼一声，发红，甩尾巴；吼一声，发红，喷火。每一次都是你见过的招数，只是更狠。到最后，它的套路你已经背得滚瓜烂熟，却一点用也没有，因为大厅太小，它的尾巴太长。",
+          "你倒下之后，它闻了闻你，就没了兴趣。它有更好玩的游戏。它用鼻子把你拱到一条大斜坡隧道的边上，这条隧道顺着山腰一直通往龙堡参天高地，然后轻轻一顶。你滚了下去。高牢怪龙撒开腿追在后面，你一慢下来，它就再顶一下。",
+          "它就这样把你从山上一路滚到了山下。经过绿色的洞窟，经过通往山顶的小路，从岩缝里滚到阳光下，再顺着长长的碎石坡，一颠一颠地往下，身后撒了一路带扣。到了山脚，它停下来喘着粗气，心满意足地微微发着红光，然后慢吞吞地爬回山上睡午觉去了。",
+          "尾羽集落的猎人在山坡底下的荆棘丛里找到了你。他们知道往山上去的那串脚印是谁的。他们决定不去追，在回家的路上一致认为，索姆阿尔灵峰从此是野兽的事了。"
+        ],
+        "title": "从山顶滚到山脚",
+        "reason": "高牢怪龙用鼻子一路把你顶下了索姆阿尔灵峰"
+      }
+    }
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "battles": [
+      2147513763
+    ],
+    "note": "Aglaia - Nald'thal",
+    "text": {
+      "en": {
+        "background": [
+          "The phantom realm above Mor Dhona was a legend until the explorer Deryk walked across Silvertear Lake and showed the Students of Baldesion the way up. At the top waited beings who call themselves the Twelve, the gods of Eorzea, and who say that now that Hydaelyn is gone the star is theirs to rule. If mankind wants to keep its own fate in its hands, it must prove itself in their domain.",
+          "You have fought your way through Aglaia past Byregot's forge, Rhalgr's broken mountain and Azeyma's burning garden. At the heart of the sanctum stands the last of the four: Nald'thal, the god of merchants and of the dead, two in one. Before them hang the great scales on which, the faithful of Ul'dah believe, every soul is weighed at the end. They are waiting to weigh yours."
+        ],
+        "defeat": [
+          "Fire falls from above and fire rises from below, and the scales tip from one side to the other with every blow, and you are always on the wrong side. Nald'thal fights like a good merchant, without hurry, giving nothing away. When you finally lie still between the pans, the twin faces regard you for a while, one warm and one cold. “Let us see what you weigh,” they say together, and lift you onto the scale.",
+          "On the other pan a single coin is laid, a small copper one. The beam does not move. They try a smaller coin. The beam still does not move. They take the coin away entirely, and the pans hang perfectly level, an empty dish against you, and the god of the dead sighs and the god of merchants shrugs. Too light for the hells, too light for the heavens. There is a queue for people like that, they explain. It is very long. You may take your place at the end.",
+          "So you are carried to the end of the queue, which winds out of the sanctum and down the steps and round the floating isles, and set down behind a man who has been waiting since the Sixth Astral Era. Your armor and weapon are taken as a deposit. The people of Eorzea look up, that evening, and see the Twelve on every horizon, taking possession. In Ul'dah the priests revise the scripture. There is now a verse about a hero who was weighed and found to weigh nothing at all."
+        ],
+        "title": "Weighed and Found Wanting",
+        "reason": "Nald'thal weighed you against nothing, and the scales stayed level"
+      },
+      "ja": {
+        "background": [
+          "モードゥナの上に浮かぶ幻の領域は、探検家デリックが銀泪湖の水面を歩いてみせ、バルデシオン委員会に道を示すまで、伝説にすぎなかった。その頂で待っていたのは、エオルゼアの神々、十二神を名乗る者たちだった。ハイデリン亡きいま、この星を治めるのは自分たちだと言う。人が己の運命を己の手に保ちたいのなら、神域で力を示せ、と。",
+          "あなたはアグライアを進み、ビエルゴの炉を越え、ラールガーの砕けた山を越え、アーゼマの燃える庭を越えてきた。聖域の中心に立つのは、四柱の最後。ナルザル。商いの神にして死者の神、二柱でひと柱の神だ。その前には大きな天秤が吊るされている。ウルダハの信徒たちが、すべての魂は最後にこれで量られると信じている天秤だ。それが、あなたの魂を待っていた。"
+        ],
+        "defeat": [
+          "上から炎が降り、下から炎が昇る。一撃ごとに天秤は右へ左へと傾き、あなたはいつも傾いた側にいた。ナルザルは腕のいい商人のように戦う。急がず、何ひとつ損をしない。ようやくあなたが皿の間で動かなくなると、ふたつの顔、温かい顔と冷たい顔が、しばらくあなたを見下ろしていた。「さて、目方を量ろう」と声を揃え、あなたを天秤に載せた。",
+          "反対の皿に、小さな銅貨が一枚置かれた。竿は動かない。もっと小さな銅貨にしてみる。それでも動かない。とうとう銅貨を取り除くと、皿はぴたりと水平に釣り合った。空の皿と、あなた。死者の神はため息をつき、商いの神は肩をすくめた。地獄に落とすには軽すぎ、天に上げるにも軽すぎる。そういう者のための列がある、と二柱は説明した。たいそう長い。最後尾に並ぶがよい、と。",
+          "あなたは列の最後尾まで運ばれた。列は聖域を出て階段を下り、浮島を巡ってうねうねと続いている。降ろされたのは、第六星暦の頃から待っているという男の後ろだった。鎧と武器は、預かり物として取り上げられた。その夜、エオルゼアの人々は空を見上げ、あらゆる地平線に十二神の姿を見た。この地を自らのものとしていく姿を。ウルダハの司祭たちは聖典を改めた。量られて、まるで重さのなかった英雄の一節が、新たに加わっている。"
+        ],
+        "title": "目方なし",
+        "reason": "ナルザルの天秤に載せられ、空の皿と釣り合ってしまった"
+      },
+      "de": {
+        "background": [
+          "Das Phantomreich über Mor Dhona war eine Legende, bis der Forscher Deryk über den Silbertränensee ging und Baldesions Gelehrten den Weg hinauf zeigte. Oben warteten Wesen, die sich die Zwölf nennen, die Götter Eorzeas, und die sagen, da Hydaelyn fort sei, gehöre nun ihnen die Herrschaft über den Stern. Will die Menschheit ihr Schicksal in eigener Hand behalten, muss sie sich in ihrem Reich beweisen.",
+          "Du hast dich durch Aglaia gekämpft, an Byregots Schmiede vorbei, an Rhalgrs zerbrochenem Berg und Azeymas brennendem Garten. Im Herzen des Heiligtums steht der letzte der vier: Nald'thal, Gott der Händler und der Toten, zwei in einem. Vor ihnen hängt die große Waage, auf der, wie die Gläubigen in Ul'dah meinen, am Ende jede Seele gewogen wird. Sie wartet darauf, deine zu wiegen."
+        ],
+        "defeat": [
+          "Feuer fällt von oben, und Feuer steigt von unten, und mit jedem Schlag kippt die Waage von einer Seite zur anderen, und du stehst immer auf der falschen. Nald'thal kämpft wie ein guter Händler, ohne Eile, ohne etwas herzugeben. Als du endlich still zwischen den Schalen liegst, betrachten dich die beiden Gesichter eine Weile, das eine warm, das andere kalt. „Sehen wir, was du wiegst“, sagen sie zugleich und heben dich auf die Waage.",
+          "In die andere Schale legen sie eine einzige Münze, eine kleine kupferne. Der Balken rührt sich nicht. Sie versuchen es mit einer kleineren. Der Balken rührt sich noch immer nicht. Sie nehmen die Münze ganz weg, und die Schalen hängen vollkommen gleich, eine leere Schale gegen dich, und der Gott der Toten seufzt, und der Gott der Händler zuckt die Achseln. Zu leicht für die Höllen, zu leicht für die Himmel. Für solche gebe es eine Schlange, erklären sie. Sie sei sehr lang. Du darfst dich hinten anstellen.",
+          "Also trägt man dich ans Ende der Schlange, die sich aus dem Heiligtum windet, die Stufen hinab und um die schwebenden Inseln herum, und setzt dich hinter einen Mann, der seit der Sechsten Ära des Lichts wartet. Rüstung und Waffe werden als Pfand einbehalten. Die Menschen Eorzeas blicken an diesem Abend auf und sehen die Zwölf an jedem Horizont, wie sie Besitz ergreifen. In Ul'dah überarbeiten die Priester die Schrift. Es gibt jetzt einen Vers über einen Helden, der gewogen wurde und gar nichts wog."
+        ],
+        "title": "Gewogen und zu leicht",
+        "reason": "Nald'thal wog dich gegen nichts, und die Waage blieb im Gleichgewicht"
+      },
+      "fr": {
+        "background": [
+          "Le royaume fantôme au-dessus du Mor Dhona n'était qu'une légende, jusqu'à ce que l'explorateur Deryk traverse à pied le lac d'Argent et montre le chemin aux Élèves de Baldesion. Là-haut attendaient des êtres qui se disent les Douze, les dieux d'Éorzéa, et qui affirment qu'Hydaelyn n'étant plus, l'astre leur revient. Si l'humanité veut garder son destin en main, elle doit faire ses preuves dans leur domaine.",
+          "Vous avez traversé Aglaé, dépassé la forge de Byregot, la montagne brisée de Rhalgr et le jardin brûlant d'Azeyma. Au cœur du sanctuaire se tient le dernier des quatre : Nald'thal, dieu des marchands et des morts, deux en un. Devant lui pend la grande balance où, selon les fidèles d'Ul'dah, chaque âme est pesée à la fin. Elle attend de peser la vôtre."
+        ],
+        "defeat": [
+          "Le feu tombe d'en haut, le feu monte d'en bas, et la balance penche d'un côté puis de l'autre à chaque coup, et vous êtes toujours du mauvais. Nald'thal se bat en bon marchand, sans hâte, sans rien céder. Quand vous gisez enfin immobile entre les plateaux, les deux visages vous considèrent un moment, l'un chaud, l'autre froid. « Voyons ce que vous pesez », disent-ils ensemble, et ils vous posent sur la balance.",
+          "Sur l'autre plateau, on dépose une seule pièce, une petite pièce de cuivre. Le fléau ne bouge pas. On essaie une pièce plus petite. Le fléau ne bouge toujours pas. On retire la pièce, et les plateaux pendent parfaitement de niveau, un plateau vide contre vous, et le dieu des morts soupire, et le dieu des marchands hausse les épaules. Trop léger pour les enfers, trop léger pour les cieux. Il existe une file d'attente pour les gens de votre sorte, expliquent-ils. Elle est très longue. Vous pouvez prendre place au bout.",
+          "On vous porte donc au bout de la file, qui sort du sanctuaire, descend les marches et fait le tour des îles flottantes, et l'on vous pose derrière un homme qui attend depuis la Sixième Ère astrale. Armure et arme sont gardées en caution. Ce soir-là, les gens d'Éorzéa lèvent les yeux et voient les Douze sur chaque horizon, prenant possession. À Ul'dah, les prêtres révisent les Écritures. Il y a maintenant un verset sur un héros qu'on a pesé et qui ne pesait rien."
+        ],
+        "title": "Pesé, rien trouvé",
+        "reason": "Nald'thal vous a pesé contre un plateau vide : la balance n'a pas bougé"
+      },
+      "zh": {
+        "background": [
+          "摩杜纳上空的幻影之地本来只是个传说，直到探险家迪里克踏着银泪湖的湖面走过去，给巴尔德西昂委员会指出了上去的路。在那上面等着的，是一群自称十二神的存在，也就是艾欧泽亚的众神。他们说，海德林既然已经不在，这颗星球便该由他们来统治。人类若想把命运握在自己手里，就得在他们的神域里证明自己。",
+          "你一路闯过灿烂神域阿格莱亚，走过比尔格的熔炉、拉尔戈崩碎的山岳、阿泽玛燃烧的庭园。圣域中心站着四位中的最后一位：纳尔札尔，商贸之神，也是亡者之神，二者合为一体。他们面前悬着一架巨大的天平，乌尔达哈的信徒相信，所有灵魂最终都要在这上面称一称。它正等着称你。"
+        ],
+        "defeat": [
+          "火从上方落下，火从下方升起，你每挨一击，天平就往这边或那边一歪，而你总是站在歪下去的那一侧。纳尔札尔打起来像个精明的商人，不急不躁，一分不让。等你终于在两只秤盘之间躺着不动了，那两张面孔，一张温热，一张冰冷，打量了你好一会儿。“来，称称你有多重。”它们齐声说着，把你放上了天平。",
+          "另一只秤盘里放上了一枚硬币，小小的铜币。秤杆纹丝不动。换一枚更小的，秤杆还是不动。最后连硬币也拿走了，两只秤盘端端正正地持平，一只空盘子对着你。亡者之神叹了口气，商贸之神耸了耸肩。下地狱嫌太轻，上天堂也嫌太轻。像你这样的人，另有一条队可排，它们解释道。队伍很长。你可以排到最后去。",
+          "于是你被抬到了队尾。那条队伍蜿蜒出了圣域，顺着台阶往下，绕着一座座浮岛盘旋。你被放在一个男人身后，他从第六星历就开始排了。你的铠甲和武器被扣下当押金。那天傍晚，艾欧泽亚的人们抬起头，看见每一条地平线上都站着十二神，正在接管这片土地。在乌尔达哈，祭司们修订了经文，新添了一节：有位英雄被放上天平称过，结果一点分量都没有。"
+        ],
+        "title": "一钱不值",
+        "reason": "纳尔札尔拿空秤盘跟你对称，结果天平纹丝不动"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147579299
+    ],
+    "note": "Aglaia - Boss 1: Byregot",
+    "text": {
+      "en": {
+        "background": [
+          "It was Byregot who came down to the Omphalos to deliver the challenge: the Twelve have returned, Hydaelyn is gone, and the star will now be ruled by those who made it worth living on. He looked at you the way a smith looks at a bar of iron, wondering what it might become with enough heat. Now the gates of Aglaia stand open, and his forge is the first thing behind them.",
+          "In Eorzea his followers are the crafters, every carpenter and goldsmith who has ever whispered his name over the anvil. Here he stands among his own works, a hammer in his fist that has never missed a stroke, and the floor of his hall is set with great tiles of metal that he can ring like bells. He is curious. He wants to know what you are made of, and he knows only one way to find out."
+        ],
+        "defeat": [
+          "He tests you as one tests a blade: by striking it until it fails. The hammer comes down and the tiles under you jump, and the next blow comes before the first has finished ringing. He watches each strike land with a craftsman's attention, his head on one side. When you fold, he lifts you by the back of the collar and holds you up to the light of the forge, turning you slowly, looking for the flaw.",
+          "He finds it at once. “Poor casting,” says the god of crafters, not unkindly. “Too many impurities. A good blade does not bend like that.” He sets you on his anvil, gives you three more blows to be sure, and puts you on the shelf where he keeps failed work, between a cracked bell and a sword that shattered at its first trial. Then he takes your weapon, heats it, and with a few deft strokes turns it into a soup ladle, which he hands back to you with a smile.",
+          "That is how your companions find you, sitting on the shelf of rejects with a ladle in your lap. Byregot lets them take you, and the ladle too. In Eorzea the forges go cold one by one that winter, because the smiths say their god no longer answers. Instead, in each guild hall, a new piece hangs above the hearth: a ladle of fine workmanship, cast in your likeness, with a tag that reads, in the god's own hand, how not to temper steel."
+        ],
+        "title": "Poor Casting",
+        "reason": "Byregot judged you a flawed casting and turned your weapon into a ladle"
+      },
+      "ja": {
+        "background": [
+          "オムファロスに降り立ち、挑戦状を告げたのはビエルゴだった。十二神は帰還した。ハイデリンは去った。これからこの星を治めるのは、星を住むに足るものにした神々だ、と。彼はあなたを、鍛冶屋が鉄の棒を見るように眺めた。熱を十分に加えれば何になるだろうか、と。いまアグライアの門は開かれ、その奥でまず待つのが、彼の工房だ。",
+          "エオルゼアで彼を崇めるのは職人たち、金床の前でその名を囁いたことのある、すべての大工と金細工師だ。ここで彼は、自らの作品に囲まれて立っている。拳には一度も打ち損じたことのない槌。工房の床には巨大な金属の板が敷き詰められ、鐘のように鳴らすことができる。彼は興味を抱いている。あなたが何でできているのか、知りたいのだ。そして、知る方法をひとつしか知らない。"
+        ],
+        "defeat": [
+          "刃を試すように、あなたを試した。つまり、折れるまで打つのだ。槌が振り下ろされ、足元の板が跳ね、最初の響きが消える前に次の一撃が来る。首を傾け、職人の目で一打ごとの手応えを確かめていく。あなたが崩れると、襟首を掴んで炉の明かりにかざし、ゆっくりと回しながら、どこに傷があるのかを探した。",
+          "すぐに見つかった。「鋳造が悪い」。職人の神は、責める調子でもなく言った。「混じり物が多すぎる。よい刃は、そんなふうには曲がらん」。あなたを金床に載せ、念のためにもう三度打ち、出来損ないを並べる棚に置いた。ひびの入った鐘と、最初の試し斬りで砕けた剣の間に。それから彼はあなたの武器を手に取り、熱し、手際よく数度打って、汁物用の玉杓子に仕立て直した。そして微笑みとともに、あなたに返した。",
+          "仲間たちが見つけたのは、膝に玉杓子を載せて失敗作の棚に座っているあなただった。ビエルゴは、玉杓子ごと連れ帰らせてくれた。その冬、エオルゼアの炉はひとつ、またひとつと冷えていった。鍛冶師たちは、神がもう応えてくださらないと言う。代わりに、どのギルドの炉の上にも新しい品が掛けられた。見事な出来の玉杓子で、あなたの姿が鋳込まれ、神の手ずからの札が下がっている。鋼の悪い焼き入れの見本、と。"
+        ],
+        "title": "鋳造不良",
+        "reason": "ビエルゴに出来損ないの鋳物と判定され、武器を玉杓子にされた"
+      },
+      "de": {
+        "background": [
+          "Es war Byregot, der zum Omphalos herabstieg, um die Herausforderung zu überbringen: Die Zwölf seien zurück, Hydaelyn sei fort, und von nun an werde der Stern von denen regiert, die ihn lebenswert gemacht hätten. Er sah dich an, wie ein Schmied einen Eisenbarren ansieht, und fragte sich, was mit genug Hitze aus dir werden könnte. Nun stehen die Tore von Aglaia offen, und seine Schmiede ist das Erste dahinter.",
+          "In Eorzea folgen ihm die Handwerker, jeder Zimmermann und Goldschmied, der je seinen Namen über dem Amboss geflüstert hat. Hier steht er inmitten seiner eigenen Werke, in der Faust einen Hammer, der nie danebengeschlagen hat, und der Boden seiner Halle ist mit großen Metallplatten ausgelegt, die er läuten kann wie Glocken. Er ist neugierig. Er will wissen, woraus du gemacht bist, und kennt nur einen Weg, es herauszufinden."
+        ],
+        "defeat": [
+          "Er prüft dich, wie man eine Klinge prüft: indem man darauf schlägt, bis sie versagt. Der Hammer fällt, die Platten unter dir springen, und der nächste Schlag kommt, bevor der erste verklungen ist. Mit schräg gelegtem Kopf verfolgt er jeden Treffer mit der Aufmerksamkeit eines Meisters. Als du einknickst, hebt er dich am Kragen hoch und hält dich ins Licht der Esse, dreht dich langsam und sucht nach dem Fehler.",
+          "Er findet ihn sofort. „Schlechter Guss“, sagt der Gott der Handwerker, nicht unfreundlich. „Zu viele Unreinheiten. Eine gute Klinge biegt sich nicht so.“ Er legt dich auf seinen Amboss, gibt dir sicherheitshalber noch drei Schläge und stellt dich ins Regal mit dem Ausschuss, zwischen eine gesprungene Glocke und ein Schwert, das bei der ersten Probe zersplitterte. Dann nimmt er deine Waffe, erhitzt sie und macht mit ein paar geschickten Schlägen eine Suppenkelle daraus, die er dir lächelnd zurückgibt.",
+          "So finden dich deine Gefährten, auf dem Regal des Ausschusses sitzend, eine Kelle im Schoß. Byregot lässt sie dich mitnehmen, die Kelle auch. In Eorzea erkalten in jenem Winter die Essen eine nach der anderen, denn die Schmiede sagen, ihr Gott antworte nicht mehr. Stattdessen hängt in jeder Gildenhalle ein neues Stück über dem Herd: eine Kelle von feiner Arbeit, mit deinem Bild darauf gegossen, und einem Schildchen in der Handschrift des Gottes: So härtet man Stahl nicht."
+        ],
+        "title": "Schlechter Guss",
+        "reason": "Byregot befand dich für Ausschuss und schmiedete deine Waffe zur Kelle"
+      },
+      "fr": {
+        "background": [
+          "C'est Byregot qui est descendu à l'Omphalos porter le défi : les Douze sont revenus, Hydaelyn s'en est allée, et l'astre sera désormais gouverné par ceux qui l'ont rendu digne d'être habité. Il vous a regardé comme un forgeron regarde une barre de fer, en se demandant ce qu'elle deviendrait avec assez de chaleur. Les portes d'Aglaé sont maintenant ouvertes, et sa forge est la première chose derrière.",
+          "En Éorzéa, ses fidèles sont les artisans, tous les charpentiers et orfèvres qui ont un jour murmuré son nom au-dessus de l'enclume. Ici, il se tient parmi ses propres œuvres, un marteau au poing qui n'a jamais manqué un coup, et le sol de sa salle est fait de grandes dalles de métal qu'il peut faire sonner comme des cloches. Il est curieux. Il veut savoir de quoi vous êtes fait, et ne connaît qu'une façon de le découvrir."
+        ],
+        "defeat": [
+          "Il vous éprouve comme on éprouve une lame : en frappant jusqu'à ce qu'elle cède. Le marteau tombe, les dalles sautent sous vous, et le coup suivant arrive avant que le premier ait fini de sonner. La tête penchée, il suit chaque impact avec une attention d'artisan. Quand vous pliez, il vous soulève par le col et vous tient devant la lueur de la forge, vous faisant tourner lentement, à la recherche du défaut.",
+          "Il le trouve aussitôt. « Mauvaise fonte, dit le dieu des artisans, sans méchanceté. Trop d'impuretés. Une bonne lame ne plie pas comme ça. » Il vous pose sur son enclume, vous donne trois coups de plus pour être sûr, et vous range sur l'étagère des ratés, entre une cloche fêlée et une épée qui s'est brisée au premier essai. Puis il prend votre arme, la chauffe, et en quelques coups habiles en fait une louche à soupe, qu'il vous rend avec un sourire.",
+          "C'est ainsi que vos compagnons vous trouvent, assis sur l'étagère des rebuts, une louche sur les genoux. Byregot les laisse vous emmener, louche comprise. En Éorzéa, cet hiver-là, les forges s'éteignent l'une après l'autre, car les forgerons disent que leur dieu ne répond plus. À la place, dans chaque guilde, une pièce nouvelle pend au-dessus de l'âtre : une louche d'un fort beau travail, coulée à votre effigie, avec une étiquette de la main du dieu : comment ne pas tremper l'acier."
+        ],
+        "title": "Mauvaise fonte",
+        "reason": "Byregot vous a jugé mal coulé et a changé votre arme en louche"
+      },
+      "zh": {
+        "background": [
+          "下凡到翁法洛斯来下战书的，正是比尔格：十二神已经归来，海德林已经离去，今后统治这颗星球的，将是那些让它值得居住的神明。他看你的眼神，就像铁匠在看一根铁条，琢磨着火候够了能打出什么来。如今阿格莱亚的大门已经敞开，门后第一处，便是他的工坊。",
+          "在艾欧泽亚，信奉他的是工匠们，每一个曾在铁砧前低声念过他名字的木匠和金匠。在这里，他站在自己的作品中间，手里握着一把从没打偏过的锤子，大厅的地面铺满了巨大的金属板，他能把它们敲得像钟一样响。他很好奇，想知道你是用什么做成的，而他只知道一种弄清楚的办法。"
+        ],
+        "defeat": [
+          "他试你的方式，就像试一把刀：一直敲，敲到它不行为止。锤子落下，你脚下的金属板跟着一跳，第一声还没响完，第二锤又到了。他偏着头，用工匠的眼光仔细看着每一锤的效果。你一垮下来，他就揪着后领把你提起来，举到炉火前，慢慢地转，寻找哪里有瑕疵。",
+          "一下就找到了。“铸得不好，”工艺之神说，语气倒不算刻薄，“杂质太多。好刀不会这么弯。”他把你搁上铁砧，为了确认又敲了三锤，然后把你放到摆废品的架子上，左边是一口裂了的钟，右边是一把头一回试刃就崩碎了的剑。接着，他拿起你的武器，烧红，手法利落地敲了几下，打成了一把汤勺，笑眯眯地还给了你。",
+          "同伴们找到你时，你就坐在废品架上，膝头搁着一把汤勺。比尔格让他们把你领走了，汤勺也一并带走。那年冬天，艾欧泽亚的熔炉一座接一座地冷了下去，铁匠们说，他们的神再也不应答了。取而代之的是，每座行会的炉台上方都挂起了一件新东西：一把做工精良的汤勺，上面铸着你的模样，挂着一张神亲笔写的签子：淬火的反面教材。"
+        ],
+        "title": "铸造不良",
+        "reason": "比尔格判定你是次品，顺手把你的武器打成了一把汤勺"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147644835
+    ],
+    "note": "Aglaia - Boss 2: Rhalgr",
+    "text": {
+      "en": {
+        "background": [
+          "Beyond Byregot's forge the path through Aglaia climbs into broken country. Great slabs of rock hang in the air where some blow has left them, and the ground is cracked in long lines, as though something had been knocked down here once and never fully rebuilt. This is the domain of Rhalgr, the Destroyer, god of those who know that the old must fall before the new can stand.",
+          "His fist made Rhalgr's Reach, so Ala Mhigo says, and his statue there has watched over refugees and rebels alike. Here he is not a statue. He stands in the middle of his ruins, bare-handed and enormous, and studies you with something like interest. He does not hate you. He simply wishes to know whether you can stand when everything around you falls. The first meteor is already on its way."
+        ],
+        "defeat": [
+          "He brings the sky down one stone at a time, and he is patient about it. Each meteor lands where you were a moment ago, then where you are, and the ground between them shears away into nothing. The god's fist follows, and every blow breaks the floor under your feet. You cannot stand when everything falls. That is the answer, and you give it lying in a crater, with rock still drifting down around you like slow snow.",
+          "Rhalgr is a god of new beginnings, and he does not leave ruins untended. He lays you straight, at the bottom of the crater, and sets the first stone on you, carefully, as a mason sets a foundation. Then another. He builds slowly and well, stone on stone, the broken pieces of his own domain, until a small pillar stands in the crater with you at its base, holding it up. On top he places a single flat stone, for an offering. It is the beginning of a temple, he explains, to the age that comes after you.",
+          "In Ala Mhigo, that night, the great statue in Rhalgr's Reach cracks down the middle, and the refugees who sleep under its hand move away before morning. The monks say it is a sign. They are right, but not in the way they think. In Aglaia the temple grows. Each day the god adds one stone. The first pilgrims, voidsent and beasts and stranger things, come to leave offerings on top, and none of them ever asks who is under it."
+        ],
+        "title": "Foundation Stone",
+        "reason": "Rhalgr broke the ground under you and built a temple on top of you"
+      },
+      "ja": {
+        "background": [
+          "ビエルゴの工房を抜けると、アグライアの道は砕けた土地へと上っていく。何かの一撃でそのまま残されたように、巨大な岩の塊が宙に浮かび、地面には長い亀裂が走っている。かつて何かがここで打ち倒され、二度と元どおりには建て直されなかったかのように。ここは壊神ラールガーの領域。新しいものが立つ前に、古いものは倒れねばならないと知る者たちの神だ。",
+          "その拳がラールガーズリーチを穿った、とアラミゴでは語られる。あの地の神像は、難民も反逆者も等しく見守ってきた。だがここにいる彼は、像ではない。自らの廃墟の真ん中に、素手で、途方もなく大きく立ち、興味深げにあなたを見ている。憎んではいない。ただ知りたいのだ。周りのすべてが崩れるとき、あなたが立っていられるかどうかを。最初の隕石は、もう落ち始めていた。"
+        ],
+        "defeat": [
+          "彼は空を、石ひとつずつ落としてくる。それも、辛抱強く。隕石はさっきまであなたのいた場所に落ち、次にあなたのいる場所に落ち、その間の地面は削げて何もなくなる。続いて神の拳が来て、一撃ごとに足元の床を砕いた。すべてが崩れるとき、立ってはいられない。それが答えだった。あなたはその答えを、隕石の穴の底で横たわったまま返した。周りでは、ゆっくり降る雪のように、まだ岩が舞い落ちていた。",
+          "ラールガーは新たな始まりの神であり、廃墟を放っておきはしない。穴の底にあなたをまっすぐ寝かせると、その上に最初の石を置いた。石工が礎石を据えるように、丁寧に。それからもうひとつ。自らの領域の砕けた欠片を、ひとつずつ、ゆっくりと見事に積み上げていく。やがて穴の中に小さな柱が立ち、その根元で、あなたがそれを支えていた。てっぺんには、供物を置くための平らな石がひとつ。お前の後に来る時代のための、神殿の始まりだ、と神は説明した。",
+          "その夜、アラミゴでは、ラールガーズリーチの大神像に縦の亀裂が走り、その手の下で眠っていた難民たちは、朝までに立ち去った。僧たちは、これは徴だと言う。そのとおりだが、彼らの思う意味でではない。アグライアでは神殿が育っていく。神は日にひとつずつ石を加える。最初の巡礼者たち、妖異や獣や、もっと奇妙なものたちが、てっぺんに供物を置きに来る。その下に誰がいるのかと尋ねる者は、ひとりもいない。"
+        ],
+        "title": "礎石",
+        "reason": "ラールガーに足元を砕かれ、その上に神殿を積み上げられた"
+      },
+      "de": {
+        "background": [
+          "Hinter Byregots Schmiede steigt der Weg durch Aglaia in zerbrochenes Land. Große Felsplatten hängen in der Luft, wo ein Schlag sie zurückgelassen hat, und der Boden ist in langen Linien gerissen, als sei hier einmal etwas niedergeschlagen und nie ganz wieder aufgebaut worden. Dies ist das Reich Rhalgrs, des Zerstörers, Gott derer, die wissen, dass das Alte fallen muss, ehe das Neue stehen kann.",
+          "Seine Faust schuf Rhalgrs Wacht, so erzählt man in Ala Mhigo, und seine Statue dort hat über Flüchtlinge und Rebellen gleichermaßen gewacht. Hier ist er keine Statue. Er steht inmitten seiner Trümmer, mit bloßen Händen und gewaltig, und betrachtet dich mit so etwas wie Interesse. Er hasst dich nicht. Er möchte nur wissen, ob du stehen kannst, wenn um dich alles fällt. Der erste Meteor ist schon unterwegs."
+        ],
+        "defeat": [
+          "Er holt den Himmel herunter, Stein um Stein, und er hat Geduld dabei. Jeder Meteor schlägt dort ein, wo du eben noch warst, dann dort, wo du bist, und der Boden dazwischen bricht ins Nichts weg. Die Faust des Gottes folgt, und jeder Schlag zertrümmert den Grund unter deinen Füßen. Du kannst nicht stehen, wenn alles fällt. Das ist die Antwort, und du gibst sie liegend, in einem Krater, während um dich noch Gestein herabrieselt wie langsamer Schnee.",
+          "Rhalgr ist ein Gott der Neuanfänge, und er lässt Trümmer nicht ungenutzt. Er legt dich gerade, unten im Krater, und setzt den ersten Stein auf dich, sorgfältig, wie ein Maurer ein Fundament legt. Dann noch einen. Er baut langsam und gut, Stein auf Stein, aus den Bruchstücken seines eigenen Reichs, bis im Krater eine kleine Säule steht und du an ihrem Fuß sie trägst. Obenauf legt er einen einzelnen flachen Stein für Opfergaben. Es sei der Anfang eines Tempels, erklärt er, für das Zeitalter nach dir.",
+          "In Ala Mhigo bekommt in dieser Nacht die große Statue in Rhalgrs Wacht einen Riss von oben bis unten, und die Flüchtlinge, die unter ihrer Hand schlafen, ziehen vor dem Morgen fort. Die Mönche sagen, es sei ein Zeichen. Sie haben recht, nur nicht so, wie sie meinen. In Aglaia wächst der Tempel. Jeden Tag fügt der Gott einen Stein hinzu. Die ersten Pilger, Nichtsgesandte und Tiere und seltsamere Dinge, kommen, um oben Gaben abzulegen, und keiner von ihnen fragt je, wer darunter liegt."
+        ],
+        "title": "Der Grundstein",
+        "reason": "Rhalgr zerbrach den Boden unter dir und baute auf dir einen Tempel"
+      },
+      "fr": {
+        "background": [
+          "Passé la forge de Byregot, le chemin d'Aglaé monte vers un pays brisé. De grandes dalles de roche flottent là où un coup les a laissées, et le sol est fendu de longues lignes, comme si quelque chose avait été abattu ici autrefois et jamais tout à fait rebâti. C'est le domaine de Rhalgr, le Destructeur, dieu de ceux qui savent que l'ancien doit tomber pour que le neuf puisse tenir.",
+          "Son poing a creusé l'Étendue de Rhalgr, dit-on en Ala Mhigo, et sa statue y a veillé sur réfugiés et rebelles. Ici, il n'est pas une statue. Il se tient au milieu de ses ruines, sans arme, immense, et vous observe avec une sorte d'intérêt. Il ne vous hait pas. Il veut seulement savoir si vous tenez debout quand tout s'écroule autour de vous. Le premier météore est déjà en route."
+        ],
+        "defeat": [
+          "Il fait tomber le ciel pierre par pierre, et il prend son temps. Chaque météore frappe là où vous étiez l'instant d'avant, puis là où vous êtes, et le sol entre eux se détache dans le vide. Le poing du dieu suit, et chaque coup brise le sol sous vos pieds. On ne tient pas debout quand tout s'écroule. Voilà la réponse, et vous la donnez couché au fond d'un cratère, tandis que la roche continue de tomber autour de vous comme une neige lente.",
+          "Rhalgr est un dieu des recommencements, et il ne laisse pas les ruines à l'abandon. Il vous allonge bien droit au fond du cratère et pose sur vous la première pierre, avec soin, comme un maçon pose des fondations. Puis une autre. Il bâtit lentement et bien, pierre sur pierre, avec les débris de son propre domaine, jusqu'à ce qu'une petite colonne se dresse dans le cratère, et vous à sa base pour la porter. Au sommet, il pose une seule pierre plate, pour les offrandes. C'est le commencement d'un temple, explique-t-il, pour l'âge qui viendra après vous.",
+          "En Ala Mhigo, cette nuit-là, la grande statue de l'Étendue de Rhalgr se fend de haut en bas, et les réfugiés qui dormaient sous sa main s'en vont avant l'aube. Les moines disent que c'est un signe. Ils ont raison, mais pas comme ils le croient. À Aglaé, le temple grandit. Chaque jour, le dieu ajoute une pierre. Les premiers pèlerins, créatures du néant, bêtes et choses plus étranges encore, viennent déposer leurs offrandes au sommet, et aucun ne demande jamais qui est dessous."
+        ],
+        "title": "La première pierre",
+        "reason": "Rhalgr a brisé le sol sous vous, puis bâti un temple sur vous"
+      },
+      "zh": {
+        "background": [
+          "过了比尔格的工坊，阿格莱亚的道路便攀进了一片破碎的土地。巨大的岩板悬在半空，像是被某一击打飞后就留在了那里，地面上裂着一道道长长的缝，仿佛这里曾有什么东西被砸倒，却始终没能彻底重建。这里是破坏神拉尔戈的领域，他是那些懂得旧的必须先倒下、新的才能立起来的人们的神。",
+          "阿拉米格的人说，神拳痕就是他一拳砸出来的，那里的神像无论对难民还是对义军，都一视同仁地守望着。可在这里，他不是神像。他赤手空拳地站在自己的废墟中央，身躯庞大，带着几分兴趣打量着你。他并不恨你，只是想知道，当周围的一切都倒塌时，你还站不站得住。第一颗陨石已经落下来了。"
+        ],
+        "defeat": [
+          "他把天空一块石头一块石头地拽下来，而且很有耐心。每颗陨石都砸在你前一刻站的地方，接着是你此刻站的地方，两者之间的地面剥落下去，化为虚无。随后神的拳头跟上，每一拳都砸碎你脚下的地面。一切都在倒塌的时候，人是站不住的。这就是答案。你给出这个答案时，正躺在陨石坑底，周围的岩石还像慢悠悠的雪一样往下落。",
+          "拉尔戈是新生之神，从不会把废墟撂在那里不管。他让你在坑底躺直，然后在你身上放下第一块石头，小心翼翼，就像石匠在打地基。接着又是一块。他用自己领域的碎片，一块一块，又慢又稳地砌上去，直到坑里立起一根小石柱，而你就在柱脚，撑着它。他在顶上放了一块平整的石头，用来摆供品。他解释说，这是一座神殿的开端，献给你之后的那个时代。",
+          "那天夜里，在阿拉米格，神拳痕的巨大神像从中间裂开了一道缝，睡在它掌下的难民们天亮前便纷纷离去。僧侣们说，这是神谕。他们说得没错，只不过意思跟他们想的不一样。在阿格莱亚，神殿一天天长高，神每天添上一块石头。最早的朝圣者们，妖异、野兽，还有更古怪的东西，来到顶上摆放供品，从没有谁问过一句，底下压着的是谁。"
+        ],
+        "title": "奠基石",
+        "reason": "拉尔戈砸碎你脚下的大地，又在你身上砌起了一座神殿"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147710371
+    ],
+    "note": "Aglaia - Boss 3: Azeyma",
+    "text": {
+      "en": {
+        "background": [
+          "After the broken mountain comes a garden. The light in Aglaia grows warmer with every step, then hotter, until the air shimmers above the flagstones and the flowers along the path have turned to face a sun that hangs very low and very close. Here dwells Azeyma, the Warden, goddess of the sun and of all who keep watch through the day.",
+          "She receives you with a fan in her hand and the composure of a great lady, and she is gracious enough to explain that she does not intend to kill you. That would be untidy. She only wishes to see whether you can bear her full regard, which no mortal has yet managed for more than a moment. Behind her, the sun inclines a little closer. Your shadow, at your feet, becomes very short and very black."
+        ],
+        "defeat": [
+          "Her regard is light, and light is heavy. Every time she turns the fan, the sun follows, and mirages of her step out of the heat to strike you from three sides. The flagstones are too hot to kneel on. You kneel anyway. You are looking for shade, and there is no shade in her garden, because she does not permit any. In the end you lie on your back in the brightest place on the terrace, and Azeyma looks down at you over her fan and is satisfied.",
+          "She has a use for you. She sets you upright on a pedestal in the middle of her terrace, your weapon raised in your hand, and steps back to watch your shadow fall across the flagstones. She adjusts your arm by a hair. Now the shadow touches the first tile at dawn and the last at dusk. Her attendants paint the hours on the stone in gold. You are her sundial, and a very good one, as she remarks to every visitor.",
+          "So you stand, all day, every day, while the sun crosses above you and the hours pass over the flagstones in your shadow. In Eorzea that season, the days grow strangely long and the nights short, and the crops burn in the fields. Nobody down there knows why. In Aglaia, visitors stroll on the terrace and check the time by you, and agree that it is exact. Azeyma does not miss a single morning to come and wind the fan and admire it."
+        ],
+        "title": "The Goddess's Sundial",
+        "reason": "Azeyma set you on her terrace with your weapon raised as a sundial"
+      },
+      "ja": {
+        "background": [
+          "砕けた山の次には、庭がある。アグライアの光は一歩ごとに温かく、やがて熱くなっていく。敷石の上の空気は揺らめき、道沿いの花々は、ひどく低く、ひどく近くに懸かる太陽のほうへ顔を向けていた。ここに住まうのが日神アーゼマ。太陽の女神にして、昼の間見張りに立つすべての者の守り手だ。",
+          "扇を手に、貴婦人の落ち着きをもって彼女はあなたを迎え、殺すつもりはないとわざわざ説明してくれた。それでは見苦しいから、と。ただ、自分の眼差しをまともに受け止められるかどうかを見たいのだという。ほんの一瞬以上、それに耐えた人間は、まだいない。彼女の背後で、太陽がわずかにこちらへ傾いた。足元のあなたの影が、ひどく短く、ひどく黒くなった。"
+        ],
+        "defeat": [
+          "彼女の眼差しは光であり、光は重い。扇がひるがえるたびに太陽が従い、陽炎の中から彼女の幻が歩み出て、三方からあなたを打つ。敷石は膝をつけないほど熱い。それでも膝をついた。日陰を探していた。だがこの庭に日陰はない。彼女が許さないからだ。最後にあなたは、テラスでいちばん明るい場所に仰向けに倒れていた。アーゼマは扇越しにあなたを見下ろし、満足げだった。",
+          "あなたには使い道があった。テラスの真ん中の台座にあなたをまっすぐ立たせ、手にした武器を掲げさせ、一歩下がって、敷石に落ちる影を眺める。腕を、髪の毛一本ほど直した。これで、影は夜明けに最初の敷石に触れ、日暮れに最後の敷石に触れる。侍女たちが石の上に金で刻を描き入れた。あなたは彼女の日時計になった。それも、たいそう出来のいい日時計に。訪れる客の誰にも、彼女はそう言った。",
+          "そうしてあなたは立っている。来る日も来る日も、一日中。頭上を太陽が渡り、刻はあなたの影に乗って敷石の上を過ぎていく。その季節、エオルゼアでは昼が妙に長く、夜が短くなり、畑の作物が焼けた。下界の誰にも、理由はわからない。アグライアでは客たちがテラスをそぞろ歩き、あなたで時刻を確かめ、まったく正確だと頷き合う。アーゼマは一朝も欠かさず、扇を広げて、それを眺めに来た。"
+        ],
+        "title": "女神の日時計",
+        "reason": "アーゼマに武器を掲げた姿でテラスに立たされ、日時計にされた"
+      },
+      "de": {
+        "background": [
+          "Nach dem zerbrochenen Berg kommt ein Garten. Das Licht in Aglaia wird mit jedem Schritt wärmer, dann heißer, bis die Luft über den Steinplatten flimmert und die Blumen am Weg sich einer Sonne zugewandt haben, die sehr tief und sehr nah hängt. Hier wohnt Azeyma, die Wächterin, Göttin der Sonne und aller, die am Tag Wache halten.",
+          "Sie empfängt dich mit einem Fächer in der Hand und der Gelassenheit einer großen Dame, und sie ist so freundlich zu erklären, dass sie nicht vorhat, dich zu töten. Das wäre unordentlich. Sie möchte nur sehen, ob du ihren vollen Blick erträgst, was noch kein Sterblicher länger als einen Augenblick vermocht hat. Hinter ihr neigt sich die Sonne ein wenig näher. Dein Schatten zu deinen Füßen wird sehr kurz und sehr schwarz."
+        ],
+        "defeat": [
+          "Ihr Blick ist Licht, und Licht ist schwer. Jedes Mal, wenn sie den Fächer wendet, folgt die Sonne, und Trugbilder von ihr treten aus der Hitze und schlagen von drei Seiten zu. Die Steinplatten sind zu heiß zum Knien. Du kniest trotzdem. Du suchst Schatten, und in ihrem Garten gibt es keinen Schatten, weil sie keinen duldet. Am Ende liegst du auf dem Rücken an der hellsten Stelle der Terrasse, und Azeyma blickt über ihren Fächer auf dich herab und ist zufrieden.",
+          "Sie hat Verwendung für dich. Sie stellt dich aufrecht auf einen Sockel mitten auf ihrer Terrasse, die Waffe erhoben in der Hand, und tritt zurück, um zu sehen, wie dein Schatten über die Platten fällt. Sie rückt deinen Arm um ein Haar zurecht. Nun berührt der Schatten bei Tagesanbruch die erste Platte und bei Sonnenuntergang die letzte. Ihre Dienerinnen malen die Stunden in Gold auf den Stein. Du bist ihre Sonnenuhr, und zwar eine sehr gute, wie sie jedem Besucher versichert.",
+          "So stehst du, den ganzen Tag, jeden Tag, während die Sonne über dir hinwegzieht und die Stunden in deinem Schatten über die Platten wandern. In Eorzea werden in jener Jahreszeit die Tage seltsam lang und die Nächte kurz, und auf den Feldern verdorrt das Korn. Niemand dort unten weiß, warum. In Aglaia flanieren Besucher über die Terrasse, lesen an dir die Uhrzeit ab und finden, dass sie genau stimmt. Azeyma versäumt keinen einzigen Morgen, um zu kommen, den Fächer aufzuschlagen und dich zu bewundern."
+        ],
+        "title": "Die Sonnenuhr der Göttin",
+        "reason": "Azeyma stellte dich mit erhobener Waffe als Sonnenuhr auf ihre Terrasse"
+      },
+      "fr": {
+        "background": [
+          "Après la montagne brisée vient un jardin. La lumière d'Aglaé se fait plus chaude à chaque pas, puis brûlante, jusqu'à ce que l'air tremble au-dessus des dalles et que les fleurs du chemin se soient tournées vers un soleil suspendu très bas et très près. Ici demeure Azeyma, la Gardienne, déesse du soleil et de tous ceux qui veillent le jour.",
+          "Elle vous reçoit un éventail à la main, avec l'aplomb d'une grande dame, et elle a la bonté de vous expliquer qu'elle ne compte pas vous tuer. Ce serait malpropre. Elle désire seulement voir si vous supportez son plein regard, ce qu'aucun mortel n'a encore soutenu plus d'un instant. Derrière elle, le soleil s'incline un peu plus près. À vos pieds, votre ombre devient très courte et très noire."
+        ],
+        "defeat": [
+          "Son regard est lumière, et la lumière est lourde. Chaque fois qu'elle tourne son éventail, le soleil suit, et des mirages d'elle sortent de la chaleur pour vous frapper de trois côtés. Les dalles sont trop brûlantes pour s'y agenouiller. Vous vous agenouillez quand même. Vous cherchez de l'ombre, et il n'y a pas d'ombre dans son jardin, parce qu'elle n'en tolère pas. À la fin, vous gisez sur le dos à l'endroit le plus lumineux de la terrasse, et Azeyma vous contemple par-dessus son éventail, satisfaite.",
+          "Elle a un usage pour vous. Elle vous dresse sur un socle au milieu de sa terrasse, votre arme levée dans votre main, et recule pour regarder votre ombre tomber sur les dalles. Elle corrige votre bras d'un cheveu. À présent, l'ombre touche la première dalle à l'aube et la dernière au crépuscule. Ses suivantes peignent les heures en or sur la pierre. Vous êtes son cadran solaire, et un excellent, comme elle le fait remarquer à chaque visiteur.",
+          "Vous voilà donc debout, toute la journée, tous les jours, tandis que le soleil passe au-dessus de vous et que les heures glissent sur les dalles dans votre ombre. En Éorzéa, cette saison-là, les jours s'allongent étrangement et les nuits raccourcissent, et les récoltes brûlent dans les champs. Personne, en bas, ne sait pourquoi. À Aglaé, les visiteurs se promènent sur la terrasse, lisent l'heure sur vous et conviennent qu'elle est exacte. Azeyma ne manque pas un seul matin de venir, d'ouvrir son éventail et de vous admirer."
+        ],
+        "title": "Le cadran de la déesse",
+        "reason": "Azeyma vous a dressé sur sa terrasse, arme levée, en cadran solaire"
+      },
+      "zh": {
+        "background": [
+          "崩碎的山岳之后，是一座庭园。阿格莱亚的光每走一步就暖一分，渐渐变得灼热，直到石板上方的空气微微颤动，路边的花朵全都转向一轮悬得很低、离得很近的太阳。这里住着守护神阿泽玛，太阳女神，也是一切在白昼站岗守望之人的神。",
+          "她手执折扇，以贵妇人的从容迎接你，还好心地解释说，她并不打算杀你，那样太不雅观了。她只是想看看，你能否承受她全部的注视，至今还没有哪个凡人能撑过一瞬。在她身后，太阳又朝这边倾近了一些。你脚下的影子变得非常短，非常黑。"
+        ],
+        "defeat": [
+          "她的注视就是光，而光是沉重的。她每转一次扇子，太阳便跟着转，她的幻影从热浪里走出来，从三面向你出手。石板烫得跪不下去，你还是跪下了。你在找阴凉，可她的庭园里没有阴凉，因为她不允许。最后，你仰面躺在露台上最亮的地方，阿泽玛隔着扇子俯视着你，十分满意。",
+          "她给你找了个用处。她让你直直地站在露台中央的基座上，手中高举武器，然后退后一步，看你的影子落在石板上。她把你的胳膊挪了一丝。这样一来，影子在黎明时触到第一块石板，在黄昏时触到最后一块。侍女们在石面上用金漆描出时辰。你成了她的日晷，而且是非常精准的一座，她对每一位来客都这么说。",
+          "于是你就这么站着，一整天，天天如此，太阳从你头顶越过，时辰随着你的影子在石板上流转。那一季，艾欧泽亚的白昼长得古怪，夜晚变得很短，田里的庄稼都被晒焦了。下界没有一个人知道为什么。在阿格莱亚，来客们在露台上散步，看着你对时间，都说准得很。阿泽玛没有落下一个早晨，总要过来展开扇子，欣赏一番。"
+        ],
+        "title": "女神的日晷",
+        "reason": "阿泽玛让你高举武器站在露台上，做了她的日晷"
+      }
+    }
+  }
+]

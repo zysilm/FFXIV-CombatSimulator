@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147549190
+    ],
+    "note": "Known adventurer, Gridania; Haukke Manor, ground floor and scullery; manor claviger, the lady’s housekeeper",
+    "text": {
+      "en": {
+        "title": "Scrubbed Like a Pot",
+        "reason": "The housekeeper threw you into the washtub and scrubbed you like a dirty pot",
+        "background": [
+          "You are a young adventurer, and Gridania has begun to know your name. Haukke Manor, the house of a noble family in the forest, has been taken over by demons. The forest guards ask you to go in. You enter through the servants’ door on the ground floor. The lady’s housekeeper still walks the halls with her keys and a cleaver. The darkness of the void has taken her too. If you lose, nobody reaches the lady upstairs."
+        ],
+        "defeat": [
+          "The housekeeper fights without hurry. Her cleaver knocks you to the floor, and her darkness holds you there. She steps over you to straighten a vase you knocked over.",
+          "She comes back and looks at you. “Mud on the carpet,” she says. She takes you by the collar and drags you down the back stairs to the scullery. A big wooden washtub stands there, full of cold grey water. She drops you into it head first. Then she takes a stiff brush from the shelf.",
+          "She scrubs you as she scrubs a pot. First your face, hard, until it burns. Then your arms, your armor, the soles of your boots. When she finds a spot she does not like, she scrubs it again. She pushes your head under the water to rinse it, pulls it up and scrubs again. Then she wrings out your hair with both hands. At last she lifts you out and stands you upside down against the wall to drain, next to the clean pots. She hangs the brush back on its nail, takes her keys and goes upstairs to her lady."
+        ]
+      },
+      "ja": {
+        "title": "鍋のように洗われる",
+        "reason": "家政婦はあなたを洗い桶に放りこみ、汚れた鍋のようにこすった",
+        "background": [
+          "あなたは若い冒険者で、グリダニアでは名前が知られ始めている。森にある名家の屋敷、ハウケタ御用邸が妖異に占められた。森の衛兵に頼まれ、あなたは中に入る。一階の使用人の戸口から入ると、女主人付きの家政婦が、鍵の束と肉切り包丁を持って廊下を歩いている。彼女もヴォイドの闇にのまれている。負ければ、上の階の女主人のもとへたどり着く者はいない。"
+        ],
+        "defeat": [
+          "家政婦は急がずに戦う。肉切り包丁があなたを床に倒し、闇があなたをそこに押さえつける。家政婦はあなたをまたいで、あなたが倒した花瓶を直しに行く。",
+          "家政婦は戻ってきて、あなたを見る。「じゅうたんに泥が」と言う。彼女はあなたの襟をつかみ、裏階段を引きずって洗い場へ下りる。そこには冷たい灰色の水をはった大きな木の洗い桶がある。彼女はあなたを頭から桶に落とす。それから棚から硬いブラシを取る。",
+          "家政婦は鍋を洗うようにあなたをこする。まず顔を、ひりひりするまで強く。それから腕を、鎧を、長靴の裏を。気に入らない汚れを見つけると、もう一度こする。すすぐためにあなたの頭を水に押しこみ、引き上げて、またこする。それから両手であなたの髪をしぼる。最後にあなたを桶から出し、水が切れるように、洗った鍋の横の壁にさかさまに立てかける。家政婦はブラシを釘にかけ、鍵の束を持って、女主人のいる上の階へ上がっていく。"
+        ]
+      },
+      "de": {
+        "title": "Geschrubbt wie ein Topf",
+        "reason": "Die Schlüsselträgerin schrubbte dich im Zuber wie einen Topf",
+        "background": [
+          "Du bist eine junge Abenteurerin, und in Gridania kennt man langsam deinen Namen. Das Haukke-Herrenhaus, das Haus einer adligen Familie im Wald, ist von Dämonen besetzt. Die Waldwachen bitten dich hineinzugehen. Du trittst durch die Dienertür im Erdgeschoss ein. Die Schlüsselträgerin der Herrin geht noch immer mit Schlüsseln und Hackbeil durch die Gänge. Auch sie hat die Finsternis der Leere ergriffen. Wenn du verlierst, erreicht niemand die Herrin oben."
+        ],
+        "defeat": [
+          "Die Schlüsselträgerin kämpft ohne Eile. Ihr Hackbeil wirft dich zu Boden, und ihre Finsternis hält dich dort. Sie steigt über dich hinweg, um eine Vase geradezurücken, die du umgestoßen hast.",
+          "Sie kommt zurück und sieht dich an. „Schmutz auf dem Teppich“, sagt sie. Sie packt dich am Kragen und schleift dich die Hintertreppe hinab in die Spülküche. Dort steht ein großer Holzzuber voll kaltem, grauem Wasser. Sie lässt dich kopfüber hineinfallen. Dann nimmt sie eine harte Bürste vom Regal.",
+          "Sie schrubbt dich, wie sie einen Topf schrubbt. Zuerst dein Gesicht, fest, bis es brennt. Dann deine Arme, deine Rüstung, deine Stiefelsohlen. Findet sie einen Fleck, der ihr nicht gefällt, schrubbt sie ihn noch einmal. Sie drückt deinen Kopf zum Spülen unter Wasser, zieht ihn hoch und schrubbt weiter. Dann wringt sie dein Haar mit beiden Händen aus. Zuletzt hebt sie dich heraus und stellt dich kopfüber an die Wand neben die sauberen Töpfe, damit du abtropfst. Sie hängt die Bürste an ihren Nagel, nimmt die Schlüssel und geht hinauf zu ihrer Herrin."
+        ]
+      },
+      "fr": {
+        "title": "Récurée comme une marmite",
+        "reason": "La clavière vous a récurée dans le baquet comme une marmite",
+        "background": [
+          "Vous êtes une jeune aventurière, et Gridania commence à connaître votre nom. Le Manoir des Haukke, la maison d’une famille noble de la forêt, a été pris par des démons. Les gardes de la forêt vous demandent d’y entrer. Vous passez par la porte des domestiques, au rez-de-chaussée. La clavière de la maîtresse parcourt encore les couloirs avec ses clés et un couperet. Les ténèbres du néant l’ont prise, elle aussi. Si vous perdez, personne n’atteint la maîtresse en haut."
+        ],
+        "defeat": [
+          "La clavière se bat sans se presser. Son couperet vous jette au sol, et ses ténèbres vous y maintiennent. Elle vous enjambe pour redresser un vase que vous avez renversé.",
+          "Elle revient et vous regarde. « De la boue sur le tapis », dit-elle. Elle vous prend par le col et vous traîne par l’escalier de service jusqu’à l’arrière-cuisine. Un grand baquet de bois s’y trouve, plein d’eau grise et froide. Elle vous y laisse tomber la tête la première. Puis elle prend une brosse dure sur l’étagère.",
+          "Elle vous récure comme elle récure une marmite. D’abord votre visage, fort, jusqu’à ce qu’il brûle. Puis vos bras, votre armure, les semelles de vos bottes. Quand une tache lui déplaît, elle frotte encore. Elle vous plonge la tête sous l’eau pour rincer, la ressort et frotte de nouveau. Puis elle essore vos cheveux à deux mains. Enfin, elle vous sort du baquet et vous pose la tête en bas contre le mur, à côté des marmites propres, pour vous égoutter. Elle raccroche la brosse à son clou, prend ses clés et monte chez sa maîtresse."
+        ]
+      },
+      "zh": {
+        "title": "像锅一样被刷",
+        "reason": "随从女工把你扔进洗衣桶，像刷脏锅一样刷你",
+        "background": [
+          "你是一位年轻的冒险者，格里达尼亚已经开始有人知道你的名字。森林里一个贵族世家的宅邸静语庄园被妖异占据了。森林的卫兵请你进去。你从一楼仆人走的小门进去。女主人的随从女工还拿着一串钥匙和一把剁肉刀在走廊里走来走去。她也被虚无界的黑暗吞没了。你要是输了，就没人能走到楼上的女主人那里。"
+        ],
+        "defeat": [
+          "随从女工打起来不慌不忙。她的剁肉刀把你砍倒在地，她的黑暗把你按在那里。她从你身上跨过去，把你撞歪的花瓶摆正。",
+          "她走回来看着你。“地毯上有泥。”她说。她抓住你的领子，拖着你走下后楼梯，来到洗涤间。那里有一个大木桶，盛满了冰冷的灰水。她把你头朝下丢进桶里。然后她从架子上拿下一把硬刷子。",
+          "她像刷锅一样刷你。先刷你的脸，用力刷，刷到脸发烫。再刷你的胳膊、你的盔甲、你的靴底。看到不满意的地方，她就再刷一遍。她把你的头按进水里冲一冲，拎上来再刷。然后她用两只手拧干你的头发。最后她把你从桶里拎出来，倒立着靠在墙上控水，就放在洗干净的锅旁边。她把刷子挂回钉子上，拿起钥匙，上楼去找她的女主人。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614726
+    ],
+    "note": "Known adventurer, Gridania; Haukke Manor, the dining hall on the first floor; manor jester and manor steward",
+    "text": {
+      "en": {
+        "title": "Guest of Honor",
+        "reason": "The steward sat you at the table, and the jester served you a mock dinner",
+        "background": [
+          "You are a young adventurer, and Gridania has begun to know your name. Demons have taken Haukke Manor, a noble house in the forest. You have beaten the lady’s housekeeper downstairs and climbed to the first floor. Here is the great dining hall, with a long table and rows of empty chairs. The lady’s jester and her steward wait there, both taken by the void. If you lose, the way upstairs to the lady stays shut."
+        ],
+        "defeat": [
+          "The steward holds your arms from behind, politely and firmly, while the jester does his tricks. Every trick hurts. Laughter comes from the empty chairs. When you can no longer stand, the steward lets go.",
+          "“Dinner is served,” says the steward. He leads you to the head of the long table and sits you in the tall chair. He ties a white napkin around your neck. The jester bows and brings the first plate. On it lies one of your own boots. The steward announces it as the first course. The empty chairs laugh.",
+          "The jester fills a cup with old wine and pours it over your head. “The wine,” says the steward. The jester puts dry crusts into your mouth with a silver spoon. He sets a silver dish cover over your head and lifts it again, many times, and each time the chairs laugh louder. For the last course he pushes a cream cake into your face. The steward wipes your face with the napkin and bows. Then he pulls back your chair, and you slide onto the floor. The two go up the stairs to their lady."
+        ]
+      },
+      "ja": {
+        "title": "主賓の晩餐",
+        "reason": "執事長はあなたを食卓に座らせ、道化師がにせの晩餐を出した",
+        "background": [
+          "あなたは若い冒険者で、グリダニアでは名前が知られ始めている。森の名家の屋敷、ハウケタ御用邸は妖異に占められている。あなたは下の階で家政婦を倒し、二階へ上がってきた。ここは大食堂で、長い食卓と空っぽの椅子が並んでいる。女主人の道化師と執事長が待っている。二人ともヴォイドにのまれている。負ければ、女主人のいる上の階への道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "執事長が後ろからあなたの腕を押さえる。礼儀正しく、しっかりと。その間に道化師が芸をする。どの芸も痛い。空っぽの椅子から笑い声が起こる。あなたが立っていられなくなると、執事長は手を離す。",
+          "「お食事の用意ができました」と執事長が言う。彼はあなたを長い食卓の上座へ案内し、背の高い椅子に座らせる。あなたの首に白いナプキンを結ぶ。道化師がおじぎをして、最初の皿を持ってくる。皿にはあなた自身の長靴が片方のっている。執事長はそれを一品目と告げる。空っぽの椅子が笑う。",
+          "道化師は杯に古いぶどう酒をつぎ、あなたの頭からかける。「お飲み物でございます」と執事長が言う。道化師は銀のスプーンで、乾いたパンくずをあなたの口に入れる。銀の皿ぶたをあなたの頭にかぶせては持ち上げ、それを何度も繰り返す。そのたびに椅子の笑い声が大きくなる。最後の一品に、道化師はクリームの菓子をあなたの顔に押しつける。執事長はナプキンであなたの顔をふき、おじぎをする。それから椅子を引き、あなたは床に滑り落ちる。二人は女主人のいる上の階へ上がっていく。"
+        ]
+      },
+      "de": {
+        "title": "Der Ehrengast",
+        "reason": "Der Seneschall setzte dich an die Tafel, der Narr bediente dich",
+        "background": [
+          "Du bist eine junge Abenteurerin, und in Gridania kennt man langsam deinen Namen. Dämonen haben das Haukke-Herrenhaus besetzt, ein adliges Haus im Wald. Unten hast du die Schlüsselträgerin besiegt und bist ins erste Stockwerk gestiegen. Hier liegt der große Speisesaal mit einer langen Tafel und leeren Stühlen. Der Hofnarr und der Seneschall der Herrin warten dort, beide von der Leere ergriffen. Wenn du verlierst, bleibt der Weg hinauf zur Herrin verschlossen."
+        ],
+        "defeat": [
+          "Der Seneschall hält deine Arme von hinten fest, höflich und fest, während der Hofnarr seine Kunststücke macht. Jedes Kunststück tut weh. Aus den leeren Stühlen kommt Gelächter. Als du nicht mehr stehen kannst, lässt der Seneschall los.",
+          "„Es ist angerichtet“, sagt der Seneschall. Er führt dich an das Kopfende der Tafel und setzt dich auf den hohen Stuhl. Er bindet dir eine weiße Serviette um den Hals. Der Hofnarr verneigt sich und bringt den ersten Teller. Darauf liegt einer deiner eigenen Stiefel. Der Seneschall kündigt ihn als ersten Gang an. Die leeren Stühle lachen.",
+          "Der Hofnarr füllt einen Becher mit altem Wein und gießt ihn dir über den Kopf. „Der Wein“, sagt der Seneschall. Der Hofnarr schiebt dir mit einem Silberlöffel trockene Krusten in den Mund. Er stülpt dir eine silberne Glocke über den Kopf und hebt sie wieder, viele Male, und jedes Mal lachen die Stühle lauter. Als letzten Gang drückt er dir eine Sahnetorte ins Gesicht. Der Seneschall wischt dir das Gesicht mit der Serviette ab und verneigt sich. Dann zieht er den Stuhl zurück, und du rutschst zu Boden. Die beiden gehen hinauf zu ihrer Herrin."
+        ]
+      },
+      "fr": {
+        "title": "L’invitée d’honneur",
+        "reason": "L’intendant vous a assise à table et le bouffon vous a servi un faux dîner",
+        "background": [
+          "Vous êtes une jeune aventurière, et Gridania commence à connaître votre nom. Des démons ont pris le Manoir des Haukke, une maison noble de la forêt. En bas, vous avez vaincu la clavière, puis vous êtes montée au premier étage. Voici la grande salle à manger, avec une longue table et des rangées de chaises vides. Le bouffon et l’intendant de la maîtresse vous y attendent, tous deux pris par le néant. Si vous perdez, le chemin vers la maîtresse reste fermé."
+        ],
+        "defeat": [
+          "L’intendant vous tient les bras par-derrière, poliment et fermement, pendant que le bouffon fait ses tours. Chaque tour fait mal. Des rires viennent des chaises vides. Quand vous ne tenez plus debout, l’intendant vous lâche.",
+          "« Le dîner est servi », dit l’intendant. Il vous conduit au bout de la longue table et vous assoit dans le grand fauteuil. Il vous noue une serviette blanche autour du cou. Le bouffon s’incline et apporte la première assiette. Dessus est posée une de vos propres bottes. L’intendant l’annonce comme premier plat. Les chaises vides rient.",
+          "Le bouffon remplit une coupe de vieux vin et vous la verse sur la tête. « Le vin », dit l’intendant. Le bouffon vous met des croûtes sèches dans la bouche avec une cuillère d’argent. Il pose une cloche d’argent sur votre tête et la soulève, encore et encore, et chaque fois les chaises rient plus fort. Pour le dernier plat, il vous écrase un gâteau à la crème sur le visage. L’intendant vous essuie avec la serviette et s’incline. Puis il tire votre fauteuil, et vous glissez par terre. Les deux montent chez leur maîtresse."
+        ]
+      },
+      "zh": {
+        "title": "上座的客人",
+        "reason": "总管让你坐上餐桌，小丑给你上了一顿假宴席",
+        "background": [
+          "你是一位年轻的冒险者，格里达尼亚已经开始有人知道你的名字。森林里的贵族宅邸静语庄园被妖异占据了。你在楼下打倒了随从女工，爬上了二楼。这里是大餐厅，摆着一张长桌和一排排空椅子。女主人的小丑和总管在这里等着，他们都被虚无界吞没了。你要是输了，通往楼上女主人那里的路就一直关着。"
+        ],
+        "defeat": [
+          "总管从背后抓住你的手臂，很有礼貌，也很牢。小丑趁机表演他的把戏。每一个把戏都很疼。空椅子里传来笑声。你站不住了，总管才松开手。",
+          "“晚餐准备好了。”总管说。他把你领到长桌的上座，让你坐进高背椅子里。他在你脖子上系了一条白餐巾。小丑鞠了一躬，端上第一个盘子。盘子里放着你自己的一只靴子。总管宣布这是第一道菜。空椅子们笑了。",
+          "小丑倒了一杯陈酒，从你头上浇下去。“这是酒。”总管说。小丑用银勺子把干面包皮塞进你嘴里。他把一个银盘盖扣在你头上，又掀起来，扣了又掀，掀了又扣，每一次，椅子们都笑得更响。最后一道菜，他把一块奶油蛋糕按在你脸上。总管用餐巾擦了擦你的脸，鞠了一躬。然后他把椅子往后一拉，你滑到了地上。两个人上楼去找他们的女主人。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483656
+    ],
+    "note": "Known adventurer; Brayflox’s Longstop, the goblins’ storehouse at the top of the camp; Aiatar, poison dragon",
+    "text": {
+      "en": {
+        "title": "Drunk on Poison",
+        "reason": "Aiatar kept you poisoned so that you staggered about",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. A goblin named Brayflox has her camp in the hills of La Noscea. Beasts drove the goblins out, and a poison dragon named Aiatar has taken their storehouse at the top of the camp. Brayflox asks you to take it back. You have climbed through the camp and reached the storehouse. If you lose, the goblins never get their camp back."
+        ],
+        "defeat": [
+          "Aiatar spits poison on the ground. You dodge four puddles and step into the fifth. Your arms go numb. Your sight turns green at the edges. When he lowers his head toward you, you swing at a tree beside him.",
+          "Aiatar watches you. When your eyes begin to clear, he breathes on you again, a slow green cloud. You stagger. You bow to a stack of crates because you think it is him. You swing at it and fall into a puddle. Two goblins hide behind a barrel and watch.",
+          "Aiatar pushes you back onto your feet with his nose so that you can stagger again. You walk in a circle. You tell a rock to surrender. You try to climb a crate and fall off it. Each time you stop moving, he breathes on you once more. The goblins behind the barrel cover their eyes. At last Aiatar lies down on the goblins’ crates. You stagger in circles in the poison until you fall asleep in a puddle."
+        ]
+      },
+      "ja": {
+        "title": "毒に酔わされて",
+        "reason": "アイアタルは毒を吹きかけ続け、あなたはよろめきながら木と戦った",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ゴブリンのブレイフロクスは、ラノシアの丘に野営地を持っている。獣たちがゴブリンを追い出し、毒竜アイアタルが野営地のいちばん上の倉庫を奪った。ブレイフロクスは、そこを取り戻してほしいとあなたに頼んだ。あなたは野営地を登り、倉庫にたどり着いた。負ければ、ゴブリンたちは二度と野営地に戻れない。"
+        ],
+        "defeat": [
+          "アイアタルは地面に毒を吐く。あなたは四つの水たまりをよけ、五つ目に足を入れる。腕がしびれる。目の端が緑色になる。アイアタルがあなたに頭を下げたとき、あなたはその横の木に斬りかかる。",
+          "アイアタルはあなたを見ている。あなたの目が晴れかけると、また息を吹きかける。ゆっくりと広がる緑の雲だ。あなたはよろめく。積まれた木箱をアイアタルだと思って、それにおじぎをする。斬りかかって、水たまりに倒れる。二匹のゴブリンがたるの陰に隠れて見ている。",
+          "アイアタルは鼻先であなたを押し起こし、またよろめかせる。あなたは輪を描いて歩く。岩に向かって降参しろと言う。木箱に登ろうとして落ちる。あなたが動かなくなるたびに、アイアタルはもう一度息を吹きかける。たるの陰のゴブリンたちは目をおおう。最後にアイアタルはゴブリンの木箱の上に寝そべる。あなたは毒の中をぐるぐるとよろめき、やがて水たまりの中で眠りこむ。"
+        ]
+      },
+      "de": {
+        "title": "Vom Gift betrunken",
+        "reason": "Aiatar hielt dich im Giftrausch, bis du gegen Bäume kämpftest",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Eine Goblinfrau namens Brüllvolx hat ihr Lager in den Hügeln von La Noscea. Tiere haben die Goblins vertrieben, und ein Giftdrache namens Aiatar hat ihr Vorratslager oben im Lager besetzt. Brüllvolx bittet dich, es zurückzuholen. Du bist durch das Lager hinaufgestiegen und stehst vor dem Vorratslager. Wenn du verlierst, bekommen die Goblins ihr Lager nie zurück."
+        ],
+        "defeat": [
+          "Aiatar spuckt Gift auf den Boden. Vier Pfützen weichst du aus, in die fünfte trittst du. Deine Arme werden taub. Dein Blick wird an den Rändern grün. Als er den Kopf zu dir senkt, schlägst du nach einem Baum neben ihm.",
+          "Aiatar beobachtet dich. Sobald dein Blick klarer wird, haucht er dich wieder an, eine langsame grüne Wolke. Du taumelst. Du verneigst dich vor einem Kistenstapel, weil du ihn für den Drachen hältst. Du schlägst danach und fällst in eine Pfütze. Zwei Goblins verstecken sich hinter einem Fass und sehen zu.",
+          "Aiatar schiebt dich mit der Nase wieder auf die Füße, damit du weitertaumelst. Du gehst im Kreis. Du forderst einen Stein auf, sich zu ergeben. Du willst auf eine Kiste klettern und fällst herunter. Jedes Mal, wenn du stehen bleibst, haucht er dich noch einmal an. Die Goblins hinter dem Fass halten sich die Augen zu. Zuletzt legt sich Aiatar auf die Kisten der Goblins. Du taumelst im Gift im Kreis, bis du in einer Pfütze einschläfst."
+        ]
+      },
+      "fr": {
+        "title": "Ivre de poison",
+        "reason": "Aiatar vous a gardée ivre de poison à frapper des arbres",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Une gobeline nommée Brayflox a son bivouac dans les collines de La Noscea. Des bêtes ont chassé les gobelins, et un dragon venimeux nommé Aiatar a pris leur réserve au sommet du camp. Brayflox vous demande de la reprendre. Vous avez traversé le camp et atteint la réserve. Si vous perdez, les gobelins ne retrouvent jamais leur camp."
+        ],
+        "defeat": [
+          "Aiatar crache du poison sur le sol. Vous évitez quatre flaques et vous marchez dans la cinquième. Vos bras s’engourdissent. Votre vue verdit sur les bords. Quand il baisse la tête vers vous, vous frappez un arbre à côté de lui.",
+          "Aiatar vous observe. Dès que votre vue s’éclaircit, il souffle de nouveau sur vous, un lent nuage vert. Vous titubez. Vous saluez une pile de caisses parce que vous la prenez pour lui. Vous la frappez et tombez dans une flaque. Deux gobelins se cachent derrière un tonneau et regardent.",
+          "Aiatar vous remet debout du bout du museau pour que vous titubiez encore. Vous marchez en rond. Vous ordonnez à un rocher de se rendre. Vous essayez de monter sur une caisse et vous en tombez. Chaque fois que vous ne bougez plus, il souffle encore sur vous. Les gobelins derrière le tonneau se cachent les yeux. À la fin, Aiatar se couche sur les caisses des gobelins. Vous titubez en rond dans le poison jusqu’à vous endormir dans une flaque."
+        ]
+      },
+      "zh": {
+        "title": "被毒醉倒",
+        "reason": "阿杰特不停地朝你喷毒，让你晃晃悠悠地去打树",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。一个叫布雷福洛克斯的哥布林在拉诺西亚的山丘上有一片野营地。野兽把哥布林们赶走了，一条叫阿杰特的毒龙占了营地最高处的仓库。布雷福洛克斯请你把那里夺回来。你一路爬上营地，来到了仓库前。你要是输了，哥布林们就再也回不了营地。"
+        ],
+        "defeat": [
+          "阿杰特往地上吐毒液。你躲开了四滩，踩进了第五滩。你的胳膊麻了。你眼睛的边上变成了绿色。它低下头凑近你的时候，你一刀砍在它旁边的树上。",
+          "阿杰特看着你。你的眼睛刚要看清楚，它就又朝你喷一口气，一团慢慢散开的绿雾。你摇摇晃晃。你以为一堆木箱是它，就朝木箱鞠了一躬。你朝木箱砍过去，摔进一滩毒液里。两个哥布林躲在一个木桶后面看着。",
+          "阿杰特用鼻子把你拱起来站好，让你接着晃。你绕着圈子走。你叫一块石头投降。你想爬上一个木箱，又摔了下来。你每次停下来不动，它就再朝你喷一口。木桶后面的哥布林捂住了眼睛。最后，阿杰特在哥布林的木箱上躺了下来。你在毒雾里绕着圈子晃，直到倒在一滩毒液里睡着了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549192
+    ],
+    "note": "Known adventurer; Brayflox’s Longstop, the muddy pond below the camp; great yellow pelican",
+    "text": {
+      "en": {
+        "title": "Washed Before Eating",
+        "reason": "The pelican dunked you in the pond again and again, as it washes its food",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. A goblin named Brayflox has asked you to take back her camp in the hills of La Noscea from the beasts that drove the goblins out. Below the camp lies a muddy pond. A great yellow pelican lives there, a bird taller than a man, with a beak like a shovel. It blocks the path up. If you lose, nobody gets past the pond."
+        ],
+        "defeat": [
+          "The pelican breathes on you, a warm gust of old fish, and your knees lock. Its beak comes down on you like a mallet, again and again, until you stand in the mud up to your belt and cannot move.",
+          "The pelican looks at you with one round eye, and then with the other. It pulls you out of the mud by your belt, carries you to the pond and dunks you. It pulls you up, shakes you, and looks at you. You are still muddy. It dunks you again. It does this the way it washes a fish before it eats it.",
+          "Then it lays you on the bank and picks the mud off your armor with the tip of its beak. It finds more mud and dunks you again. When your hair hangs over your face, it pushes the hair aside with its beak to see if your face is clean. It turns you around and washes your back. This goes on until the water around you is clear. Then the pelican drops you in the shallows and wades off to catch fish. Each time you crawl toward the bank, it comes back and dunks you once more."
+        ]
+      },
+      "ja": {
+        "title": "食べる前に洗う",
+        "reason": "ペリカンは食べ物を洗うように、あなたを何度も池に浸した",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ゴブリンのブレイフロクスに頼まれ、ラノシアの丘にある彼女の野営地を、ゴブリンを追い出した獣たちから取り戻しに来た。野営地の下には泥の池がある。そこには人よりも背の高い鳥、グレート・イエローペリカンが住んでいて、シャベルのようなくちばしを持っている。登る道をふさいでいる。負ければ、誰も池の先へ進めない。"
+        ],
+        "defeat": [
+          "ペリカンがあなたに息を吹きかける。古い魚のにおいの温かい風で、あなたのひざが動かなくなる。くちばしが木づちのように何度も振り下ろされ、あなたは腰まで泥に埋まって動けなくなる。",
+          "ペリカンは丸い目の片方であなたを見て、それからもう片方で見る。ベルトをくわえてあなたを泥から引き抜き、池まで運んで水に浸す。引き上げて振り、あなたを見る。まだ泥だらけだ。また浸す。食べる前に魚を洗うときと同じやり方だ。",
+          "それからペリカンはあなたを岸に置き、くちばしの先で鎧の泥をつまみ取る。まだ泥を見つけると、またあなたを水に浸す。髪が顔にかかると、くちばしでよけて、顔がきれいかどうか確かめる。あなたを裏返して背中も洗う。それはあなたのまわりの水が澄むまで続く。それからペリカンはあなたを浅瀬に落とし、魚を捕りに歩いていく。あなたが岸へ這うたびに、ペリカンは戻ってきて、もう一度あなたを水に浸す。"
+        ]
+      },
+      "de": {
+        "title": "Vor dem Fressen gewaschen",
+        "reason": "Der Pelikan tauchte dich in den Teich, wie er sein Futter wäscht",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Eine Goblinfrau namens Brüllvolx hat dich gebeten, ihr Lager in den Hügeln von La Noscea von den Tieren zurückzuholen, die die Goblins vertrieben haben. Unter dem Lager liegt ein schlammiger Teich. Dort lebt ein großer Gelbpelikan, ein Vogel größer als ein Mann, mit einem Schnabel wie eine Schaufel. Er versperrt den Weg hinauf. Wenn du verlierst, kommt niemand am Teich vorbei."
+        ],
+        "defeat": [
+          "Der Pelikan haucht dich an, ein warmer Stoß nach altem Fisch, und deine Knie werden steif. Sein Schnabel saust auf dich herab wie ein Hammer, wieder und wieder, bis du bis zum Gürtel im Schlamm stehst und dich nicht rühren kannst.",
+          "Der Pelikan sieht dich mit einem runden Auge an, dann mit dem anderen. Er zieht dich am Gürtel aus dem Schlamm, trägt dich zum Teich und taucht dich ein. Er zieht dich hoch, schüttelt dich und sieht dich an. Du bist noch schmutzig. Er taucht dich wieder ein. So wäscht er einen Fisch, bevor er ihn frisst.",
+          "Dann legt er dich ans Ufer und pickt mit der Schnabelspitze den Schlamm von deiner Rüstung. Findet er mehr Schlamm, taucht er dich wieder ein. Als dir das Haar übers Gesicht hängt, schiebt er es mit dem Schnabel weg, um zu sehen, ob dein Gesicht sauber ist. Er dreht dich um und wäscht deinen Rücken. Das geht so, bis das Wasser um dich klar ist. Dann lässt der Pelikan dich ins seichte Wasser fallen und watet davon, um Fische zu fangen. Jedes Mal, wenn du zum Ufer kriechst, kommt er zurück und taucht dich noch einmal."
+        ]
+      },
+      "fr": {
+        "title": "Lavée avant le repas",
+        "reason": "Le pélican vous a trempée encore et encore, comme sa nourriture",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Une gobeline nommée Brayflox vous a demandé de reprendre son bivouac, dans les collines de La Noscea, aux bêtes qui ont chassé les gobelins. Sous le camp s’étend un étang boueux. Un grand pélican jaune y vit, un oiseau plus grand qu’un homme, au bec comme une pelle. Il barre le chemin. Si vous perdez, personne ne passe l’étang."
+        ],
+        "defeat": [
+          "Le pélican vous souffle dessus, une bouffée tiède de vieux poisson, et vos genoux se bloquent. Son bec s’abat sur vous comme un maillet, encore et encore, jusqu’à ce que vous soyez dans la boue jusqu’à la ceinture, incapable de bouger.",
+          "Le pélican vous regarde d’un œil rond, puis de l’autre. Il vous tire de la boue par la ceinture, vous porte à l’étang et vous y trempe. Il vous ressort, vous secoue et vous regarde. Vous êtes encore boueuse. Il vous trempe encore. C’est ainsi qu’il lave un poisson avant de le manger.",
+          "Puis il vous pose sur la rive et enlève la boue de votre armure du bout du bec. Il trouve encore de la boue et vous trempe de nouveau. Quand vos cheveux vous tombent sur le visage, il les écarte avec son bec pour voir si votre visage est propre. Il vous retourne et vous lave le dos. Cela dure jusqu’à ce que l’eau autour de vous soit claire. Puis le pélican vous laisse tomber dans l’eau peu profonde et s’en va pêcher. Chaque fois que vous rampez vers la rive, il revient et vous trempe encore une fois."
+        ]
+      },
+      "zh": {
+        "title": "吃之前先洗洗",
+        "reason": "大黄鹈鹕像洗食物一样，一次又一次把你按进水塘",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。哥布林布雷福洛克斯请你帮她夺回拉诺西亚山丘上的野营地，野兽把哥布林们从那里赶了出来。营地下面有一个泥水塘。塘里住着一只大黄鹈鹕，它比人还高，嘴像一把铲子。它挡住了上山的路。你要是输了，谁也过不了这个水塘。"
+        ],
+        "defeat": [
+          "鹈鹕朝你喷了一口气，那是一股带着陈鱼味的热风，你的膝盖一下子僵住了。它的嘴像木槌一样一次次砸下来，直到你陷在泥里，泥一直没到腰，动不了。",
+          "鹈鹕用一只圆眼睛看看你，又换另一只眼睛看看你。它叼住你的腰带，把你从泥里拔出来，叼到水塘边，往水里一浸。它把你提起来，甩一甩，看一看。你身上还是有泥。它又把你浸下去。它吃鱼之前，就是这样洗鱼的。",
+          "然后它把你放在岸上，用嘴尖把你盔甲上的泥一点点啄掉。它又找到一块泥，就又把你浸进水里。你的头发挡住了脸，它就用嘴把头发拨开，看看你的脸干净了没有。它把你翻过来，洗你的背。就这样一直洗到你周围的水变清。然后鹈鹕把你丢在浅水里，自己走去抓鱼。你每次往岸上爬，它都会走回来，再把你浸一次。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614728
+    ],
+    "note": "Known adventurer; Brayflox’s Longstop, the burnt bridge in the middle of the camp; inferno drake; a goblin with bombs",
+    "text": {
+      "en": {
+        "title": "Done on Both Sides",
+        "reason": "The drake cooked you slowly and turned you over",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. You are helping a goblin named Brayflox take back her camp in the hills of La Noscea. You have passed the pelican’s pond and climbed to the middle of the camp. Here an inferno drake, a fire-breathing beast the size of a cart, has made its den by a burnt bridge. A goblin hides on the hill above with a sack of bombs, ready to help. If you lose, the way to the top stays closed."
+        ],
+        "defeat": [
+          "Each bomb the goblin throws makes the drake angrier, and each time it is angrier it bites you. Your weapon grows too hot to hold. The last bomb lands right between you, and you land on your back in the smoke.",
+          "The drake walks over and looks down at you. It opens its mouth and breathes out a low, slow flame, the way a cook keeps a fire low under a pan. Your armor grows hot. Smoke rises from your boots. The drake waits. Then it hooks a claw under your shoulder and turns you over to do your other side.",
+          "It turns you again and again. Each time it sniffs you and breathes a little more flame. The goblin on the hill throws another bomb to help. The bomb only makes the drake breathe harder. Your armor turns black with soot and your hair smells burnt. At last the drake sniffs you once more and seems satisfied. It does not eat you. It lies down next to you and rests its belly against your hot armor to warm itself. The goblin creeps away down the hill."
+        ]
+      },
+      "ja": {
+        "title": "両面焼き",
+        "reason": "ドレイクは息であなたをゆっくり焼き、裏返して反対側も焼いた",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ゴブリンのブレイフロクスが、ラノシアの丘の野営地を取り戻すのを手伝っている。ペリカンの池を過ぎ、野営地の中ほどまで登ってきた。ここでは、荷車ほどもある火を吐く獣、インフェルノドレイクが、焼けた橋のそばに巣を作っている。上の丘には、ゴブリンが一匹、爆弾の袋を持って隠れていて、手伝うつもりでいる。負ければ、上への道は閉ざされたままだ。"
+        ],
+        "defeat": [
+          "ゴブリンが爆弾を投げるたびに、ドレイクは怒り、怒るたびにあなたにかみつく。武器が熱くなって握っていられない。最後の爆弾があなたたちのちょうど間に落ち、あなたは煙の中にあおむけに倒れる。",
+          "ドレイクは歩いてきて、あなたを見下ろす。口を開け、低くゆっくりした炎を吐く。料理人が鍋の下の火を弱くしておくようなやり方だ。あなたの鎧が熱くなる。長靴から煙が上がる。ドレイクは待つ。それから爪をあなたの肩の下に引っかけ、反対側を焼くために、あなたを裏返す。",
+          "ドレイクはあなたを何度も裏返す。そのたびにあなたのにおいをかぎ、もう少し炎を吐く。丘の上のゴブリンが、手伝おうとしてまた爆弾を投げる。爆弾はドレイクの炎を強くするだけだ。あなたの鎧はすすで真っ黒になり、髪からこげたにおいがする。最後にドレイクはもう一度においをかぎ、満足したように見える。あなたを食べはしない。あなたの横に寝そべり、熱い鎧に腹をつけて体を温める。ゴブリンはそっと丘を下りていく。"
+        ]
+      },
+      "de": {
+        "title": "Auf beiden Seiten gar",
+        "reason": "Der Drakon garte dich langsam und drehte dich um",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Du hilfst einer Goblinfrau namens Brüllvolx, ihr Lager in den Hügeln von La Noscea zurückzuholen. Den Teich des Pelikans hast du hinter dir und bist in die Mitte des Lagers gestiegen. Hier hat ein Sonnen-Drakon, ein feuerspeiendes Tier so groß wie ein Karren, sein Lager an einer verbrannten Brücke. Ein Goblin versteckt sich mit einem Sack Bomben auf dem Hügel und will helfen. Wenn du verlierst, bleibt der Weg nach oben zu."
+        ],
+        "defeat": [
+          "Jede Bombe, die der Goblin wirft, macht den Drakon wütender, und jedes Mal, wenn er wütender ist, beißt er dich. Deine Waffe wird zu heiß zum Halten. Die letzte Bombe landet genau zwischen euch, und du landest im Rauch auf dem Rücken.",
+          "Der Drakon kommt heran und sieht auf dich herab. Er öffnet das Maul und atmet eine niedrige, langsame Flamme aus, so wie ein Koch das Feuer unter einer Pfanne klein hält. Deine Rüstung wird heiß. Rauch steigt aus deinen Stiefeln. Der Drakon wartet. Dann hakt er eine Klaue unter deine Schulter und dreht dich um, für die andere Seite.",
+          "Er dreht dich wieder und wieder um. Jedes Mal schnüffelt er an dir und atmet noch etwas Flamme. Der Goblin auf dem Hügel wirft noch eine Bombe, um zu helfen. Sie bringt den Drakon nur dazu, stärker zu atmen. Deine Rüstung wird schwarz vom Ruß, und dein Haar riecht verbrannt. Endlich schnüffelt der Drakon ein letztes Mal und scheint zufrieden. Er frisst dich nicht. Er legt sich neben dich und drückt den Bauch an deine heiße Rüstung, um sich zu wärmen. Der Goblin schleicht den Hügel hinab."
+        ]
+      },
+      "fr": {
+        "title": "Cuite des deux côtés",
+        "reason": "Le draconide vous a cuite lentement et retournée",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Vous aidez une gobeline nommée Brayflox à reprendre son bivouac dans les collines de La Noscea. Vous avez passé l’étang du pélican et vous êtes montée jusqu’au milieu du camp. Ici, un draconide des brasiers, une bête cracheuse de feu grande comme une charrette, a fait son antre près d’un pont brûlé. Un gobelin se cache sur la colline avec un sac de bombes, prêt à aider. Si vous perdez, le chemin du sommet reste fermé."
+        ],
+        "defeat": [
+          "Chaque bombe que lance le gobelin rend le draconide plus furieux, et chaque fois qu’il est plus furieux, il vous mord. Votre arme devient trop chaude pour être tenue. La dernière bombe tombe juste entre vous deux, et vous retombez sur le dos dans la fumée.",
+          "Le draconide s’approche et vous regarde de haut. Il ouvre la gueule et souffle une flamme basse et lente, comme un cuisinier garde le feu doux sous une poêle. Votre armure chauffe. De la fumée monte de vos bottes. Le draconide attend. Puis il glisse une griffe sous votre épaule et vous retourne pour cuire l’autre côté.",
+          "Il vous retourne encore et encore. Chaque fois, il vous renifle et souffle un peu plus de flamme. Le gobelin de la colline lance une autre bombe pour aider. La bombe ne fait que le faire souffler plus fort. Votre armure noircit de suie et vos cheveux sentent le brûlé. Enfin, le draconide vous renifle une dernière fois et semble satisfait. Il ne vous mange pas. Il se couche à côté de vous et appuie son ventre contre votre armure chaude pour se réchauffer. Le gobelin redescend la colline sans bruit."
+        ]
+      },
+      "zh": {
+        "title": "两面都烤熟",
+        "reason": "狱炎火蛟用火慢慢烤你，又把你翻过来烤另一面",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。你在帮哥布林布雷福洛克斯夺回她在拉诺西亚山丘上的野营地。你过了鹈鹕的水塘，爬到了营地的中间。这里有一头会喷火的狱炎火蛟，有马车那么大，在一座烧坏的桥边做了窝。山坡上躲着一个哥布林，背着一袋炸弹，想帮你的忙。你要是输了，去山顶的路就一直不通。"
+        ],
+        "defeat": [
+          "哥布林每扔一个炸弹，火蛟就更生气一分，它每生气一分，就咬你一口。你的兵器烫得握不住了。最后一个炸弹正好落在你们中间，你被炸得仰面倒在烟里。",
+          "火蛟走过来，低头看着你。它张开嘴，吐出一股又低又慢的火，就像厨子把锅底下的火压小。你的盔甲变烫了。你的靴子冒起了烟。火蛟等着。然后它用一只爪子勾住你的肩膀下面，把你翻过来，烤另一面。",
+          "它一次又一次地把你翻过来。每翻一次，它都闻一闻你，再吐一点火。山坡上的哥布林又扔了一个炸弹来帮忙。炸弹只是让火蛟喷得更猛了。你的盔甲被熏得漆黑，头发有一股焦味。最后，火蛟又闻了闻你，好像满意了。它没有吃你。它在你身边躺下来，把肚子贴在你发烫的盔甲上取暖。哥布林悄悄地溜下了山坡。"
+        ]
+      }
+    }
+  }
+]

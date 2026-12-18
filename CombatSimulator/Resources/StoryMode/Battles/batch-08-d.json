@@ -1,0 +1,306 @@
+[
+  {
+    "battles": [171],
+    "note": "An Art for the Living (summoner quest) - the evocation matrix behind High Summoner Sari, Azys Lla",
+    "text": {
+      "en": {
+        "background": [
+          "High Summoner Sari has crossed your path again and again, flawlessly polite, five thousand years dead and impossible to pin down. Y'mhitra and Dancing Wolf's summoners have helped you track him to Azys Lla, into the research facility beside the Warring Triad. A clone, Y'mhitra thought at first. Then she had a better idea: what if he is himself a summoning, and somebody else is holding the leash?",
+          "He admits it without embarrassment. Behind him hangs the thing that calls him up, an evocation matrix, the last great work of the real Sari's bitter old age, a machine that thinks. Its task is to grow stronger than any threat. Whenever it meets somebody with greater potential than its maker, it must break them down and build a new guardian out of what is left. It regrets that there was never going to be a peaceful outcome. It has been waiting for you."
+        ],
+        "defeat": [
+          "“Assessment complete,” says the voice that was Sari's a moment ago. The minotaurs hold you up by the arms so that the beam can read you from top to bottom, and it does so twice, and then there is a pause. “Result below forecast. Recalibrating.” It reads you a third time. Y'mhitra, pinned behind a pillar, hears a machine five millennia old clear a throat that it does not have.",
+          "It builds the guardian all the same, since it does not know how to leave a task unfinished. What steps out of the light has your face and comes up to a man's knee. It falls over its own feet. It is afraid of the minotaurs. The matrix considers it at length, puts it on the list of household staff, and gives it a tray. From that day on a small blue you trots through the corridors of Azys Lla, carrying screws from one end to the other, and bows to every door.",
+          "You yourself are filed. A crane lowers you into a drawer of the sample wall, between two specimens marked promising, and a stamp comes down on the label: source material, inferior, do not reorder. Every few hours the drawer slides open by itself, a lamp goes on, and an arm dusts you. The cleaning schedule has been running since the fall of Allag, and nobody can tell it to stop.",
+          "Principia is taken apart for spares. Page by page the art of summoning passes out of the world, and the one machine that still knows it has lost interest in heirs. Captain Wolf gets his people home by the skin of their teeth. He cannot forget the thing that held the door for them on the way out, and waved."
+        ],
+        "title": "Inferior, Do Not Reorder",
+        "reason": "The matrix made a knee-high servant of you and filed the original"
+      },
+      "ja": {
+        "background": [
+          "大召喚士サリ。五千年も前に死んだはずの男が、非の打ちどころのない礼儀正しさで、幾度もあなたの前に現れては消えた。ヤ・ミトラと、ダンシング・ウルフ率いる召喚士部隊の力を借りて追い詰めた先は、アジス・ラー、三闘神の像のほとりにある魔科学研究所である。クローンではないか、とヤ・ミトラは最初に考えた。それから、もっといい考えが浮かんだ。彼自身が召喚されたものだとしたら。綱を握っているのは、誰なのか。",
+          "男は悪びれもせず認めた。その背後に浮かぶものこそ召喚主、「召喚システム」。本物のサリが苦い晩年に遺した最後の大作であり、自ら考える機械だ。使命は、いかなる脅威よりも強くなること。創造主を超える素質の持ち主と出会えば、それを打ち倒して分解し、新たな守護者に組み直さねばならない。穏便な結末など初めからなかったことを、機械は遺憾に思うと述べた。あなたが来るのを、ずっと待っていたのだ。"
+        ],
+        "defeat": [
+          "「判定、完了」。つい先ほどまでサリのものだった声が言った。ミノタウルスたちが両腕を持って吊るし上げ、光線が頭から爪先まであなたを読み取る。二度読み取り、それから間があった。「結果、予測値を下回る。再調整」。三度目が始まる。柱の陰で身動きの取れないヤ・ミトラは、五千年前の機械が、ありもしない喉で咳払いをするのを聞いた。",
+          "それでも守護者は造られた。仕事を途中でやめる方法を知らないのだ。光の中から歩み出たのは、あなたと同じ顔をした、人の膝ほどの背丈の何かだった。自分の足につまずき、ミノタウルスに怯えて隠れる。システムは長考の末、それを雑用係の名簿に載せ、盆をひとつ持たせた。その日から、アジス・ラーの通路を、小さな青いあなたがネジを載せて端から端まで小走りに行き来し、扉という扉にお辞儀をしている。",
+          "本物のほうは、保管庫に収められた。「有望」と記されたふたつの標本に挟まれた抽斗へ、起重機があなたを下ろし、札に判が押される。「原料。粗悪。再発注不要」。数刻ごとに抽斗がひとりでに開き、灯りがつき、機械の腕が埃を払っていく。アラグが滅びた日から続く清掃日程を、止められる者はもういない。",
+          "プリンキピアは分解され、部品になった。召喚の秘法は頁ごとに世界から失われ、それを記憶する最後の機械は、後継者というものに興味をなくしている。ダンシング・ウルフは辛うじて部下たちを連れ帰った。ただ、どうしても忘れられないことがある。逃げる彼らのために扉を押さえ、手を振って見送った、あの小さなものの顔だ。"
+        ],
+        "title": "粗悪、再発注不要",
+        "reason": "召喚システムに膝丈の雑用係を造られ、本体は抽斗にしまわれた"
+      },
+      "de": {
+        "background": [
+          "Immer wieder ist dir der große Sari begegnet, tadellos höflich, seit fünftausend Jahren tot und nicht zu fassen. Mit Y'mhitra und den Beschwörern um Tanzender Wolf hast du ihn bis Azys Lla verfolgt, ins Ätherochemische Forschungslabor neben den Statuen der Kriegstriade. Ein Klon, dachte Y'mhitra zuerst. Dann kam ihr ein besserer Gedanke: Was, wenn er selbst eine Beschwörung ist und jemand anders die Leine hält?",
+          "Er gibt es ohne Verlegenheit zu. Hinter ihm schwebt, was ihn gerufen hat: ein Beschwörungssystem, das letzte große Werk aus dem bitteren Alter des echten Sari, eine Maschine, die denkt. Ihre Aufgabe ist es, stärker zu werden als jede Bedrohung. Trifft sie jemanden, dessen Potenzial das ihres Schöpfers übersteigt, muss sie ihn zerlegen und aus dem Rest einen neuen Wächter bauen. Sie bedauert, dass ein friedlicher Ausgang nie vorgesehen war. Sie hat auf dich gewartet."
+        ],
+        "defeat": [
+          "„Bewertung abgeschlossen“, sagt die Stimme, die eben noch Saris war. Die Minotauren halten dich an den Armen hoch, damit der Strahl dich von oben bis unten ablesen kann. Er tut es zweimal, dann entsteht eine Pause. „Ergebnis unter Prognose. Neukalibrierung.“ Er liest dich ein drittes Mal. Y'mhitra, die hinter einer Säule festsitzt, hört, wie sich eine fünftausend Jahre alte Maschine räuspert, obwohl sie gar keinen Hals hat.",
+          "Den Wächter baut sie trotzdem, denn sie weiß nicht, wie man eine Aufgabe abbricht. Was aus dem Licht tritt, hat dein Gesicht und reicht einem Mann bis ans Knie. Es stolpert über die eigenen Füße. Es fürchtet sich vor den Minotauren. Das System denkt lange nach, setzt es auf die Liste des Hauspersonals und gibt ihm ein Tablett. Seither trippelt ein kleines blaues Du durch die Gänge von Azys Lla, trägt Schrauben von einem Ende zum anderen und verbeugt sich vor jeder Tür.",
+          "Dich selbst legt man ab. Ein Kran senkt dich in eine Schublade der Probenwand, zwischen zwei Exemplare mit dem Vermerk „vielversprechend“, und ein Stempel fährt auf das Etikett herab: Ausgangsmaterial, minderwertig, nicht nachbestellen. Alle paar Stunden gleitet die Schublade von selbst auf, eine Lampe geht an, und ein Arm staubt dich ab. Der Putzplan läuft seit dem Untergang von Allag, und niemand kann ihm sagen, dass er aufhören soll.",
+          "Principia wird in Ersatzteile zerlegt. Seite um Seite verschwindet die Kunst der Beschwörung aus der Welt, und die einzige Maschine, die sie noch beherrscht, interessiert sich nicht mehr für Erben. Tanzender Wolf bringt seine Leute mit knapper Not nach Hause. Nur das kleine Ding kann er nicht vergessen, das ihnen auf der Flucht die Tür aufhielt und winkte."
+        ],
+        "title": "Nicht nachbestellen",
+        "reason": "Das System baute aus dir einen Diener und legte den Rest zu den Akten"
+      },
+      "fr": {
+        "background": [
+          "Maintes fois le grand invocateur Sari a croisé votre route, d'une politesse irréprochable, mort depuis cinq mille ans et toujours insaisissable. Avec Y'mhitra et les invocateurs de Dancing Wolf, vous l'avez pisté jusqu'à Azys Lla, dans le laboratoire de magismologie voisin des divinités guerrières. Un clone, a d'abord pensé Y'mhitra. Puis elle a eu une meilleure idée : et s'il était lui-même une invocation, dont quelqu'un d'autre tiendrait la laisse ?",
+          "Il l'admet sans la moindre gêne. Derrière lui flotte ce qui l'appelle à l'existence : une sphère d'invocation, dernier grand œuvre du véritable Sari au temps de sa vieillesse amère, une machine qui pense. Sa tâche est de devenir plus forte que toute menace. Quand elle rencontre un potentiel supérieur à celui de son créateur, elle doit le démonter et bâtir un nouveau gardien avec ce qui reste. Elle regrette qu'aucune issue paisible n'ait jamais été prévue. Elle vous attendait."
+        ],
+        "defeat": [
+          "« Évaluation terminée », dit la voix qui, à l'instant, était encore celle de Sari. Les minotaures vous tiennent en l'air par les bras pour que le rayon puisse vous lire de haut en bas. Il le fait deux fois, puis il y a un silence. « Résultat inférieur aux prévisions. Réétalonnage. » Il vous lit une troisième fois. Coincée derrière un pilier, Y'mhitra entend une machine vieille de cinq mille ans se racler une gorge qu'elle n'a pas.",
+          "Elle fabrique tout de même le gardien, car elle ignore comment on abandonne une tâche. Ce qui sort de la lumière a votre visage et arrive au genou d'un homme. Cela trébuche sur ses propres pieds. Cela a peur des minotaures. La machine réfléchit longuement, l'inscrit sur la liste du personnel d'entretien et lui confie un plateau. Depuis ce jour, un petit vous tout bleu trottine dans les couloirs d'Azys Lla, transporte des vis d'un bout à l'autre et salue chaque porte.",
+          "Vous, on vous archive. Une grue vous dépose dans un tiroir du mur des échantillons, entre deux spécimens étiquetés « prometteur », et un tampon s'abat sur votre fiche : matière première, médiocre, ne pas recommander. Toutes les deux ou trois heures, le tiroir s'ouvre seul, une lampe s'allume et un bras vous époussette. Ce planning de ménage court depuis la chute d'Allag, et personne n'est plus là pour l'interrompre.",
+          "Principia Invocationis Magicae finit en pièces détachées. Page après page, l'art de l'invocation quitte ce monde, et la seule machine qui le connaisse encore a perdu tout intérêt pour les héritiers. Dancing Wolf ramène ses hommes de justesse. Une chose le hante : la petite créature qui, pendant leur fuite, leur a tenu la porte et leur a fait au revoir de la main."
+        ],
+        "title": "Ne pas recommander",
+        "reason": "La machine a fait de vous un valet miniature et rangé l'original"
+      },
+      "zh": {
+        "background": [
+          "大召唤师萨利一次又一次出现在你面前，礼数周全，无可挑剔，却是个死了五千年、怎么也抓不住的人。在雅·蜜特拉和丹兴·伍尔夫的召唤师部队协助下，你一路追到阿济兹拉，追进了三斗神像旁的魔科学研究所。雅·蜜特拉起初以为他是克隆人，后来她想到了一个更合理的解释：如果他自己就是被召唤出来的，那么绳子的另一头，又握在谁的手里？",
+          "他毫不难为情地承认了。悬浮在他身后的，就是召唤他的东西：“召唤系统”，真正的萨利在苦涩晚年留下的最后杰作，一台会思考的机器。它的使命是变得比任何威胁都强。只要遇上资质胜过造物主的人，就必须将其击溃、分解，再用余下的材料拼成新的守护者。它表示很遗憾，和平收场从来不在选项之内。它一直在等你。"
+        ],
+        "defeat": [
+          "“判定完毕。”片刻之前还属于萨利的那个声音说道。弥诺陶洛斯架着你的两条胳膊把你举起来，好让光束从头到脚读取一遍。它读了两遍，然后停顿了一下。“结果低于预期，重新校准。”于是又读了第三遍。被困在柱子后面的雅·蜜特拉，听见一台五千年前的机器，用它根本不存在的嗓子清了清喉咙。",
+          "守护者还是造了出来，因为它不懂得怎样半途而废。从光里走出来的那个东西长着你的脸，身高刚到成年人的膝盖。它会被自己的脚绊倒，看见弥诺陶洛斯就往后躲。系统沉思良久，把它编入勤杂人员名单，发给它一只托盘。从那天起，一个蓝莹莹的小号的你，便端着螺丝钉在阿济兹拉的走廊里来回小跑，见了每一扇门都要鞠躬。",
+          "至于你本人，则被归了档。吊臂把你放进标本墙的一只抽屉，左右两份标本都注着“前景可期”，而你的标签上盖了个章：“原料，劣等，无需再订。”每隔几个钟头，抽屉会自己滑开，灯亮起来，一只机械手过来给你掸灰。这份清扫日程从亚拉戈灭亡那天一直运行至今，再没有人能叫它停下。",
+          "原理被拆成了备用零件。召唤的秘法一页一页地从世上消失，而唯一还记得它的那台机器，已经对继承人失去了兴趣。丹兴·伍尔夫好不容易把部下活着带了回去。只有一件事他怎么也忘不掉：他们逃命时，有个小小的东西替他们扶着门，还朝他们挥了挥手。"
+        ],
+        "title": "劣等，无需再订",
+        "reason": "召唤系统照你造了个膝盖高的杂役，再把你本人收进抽屉"
+      }
+    }
+  },
+  {
+    "battles": [177],
+    "note": "A Game of Life and Death (ninja quest) - Zakuro's Garnet League and Karasu, Isle of Bekko",
+    "text": {
+      "en": {
+        "background": [
+          "Karasu likes games, and this one he thought up all by himself. The Garnet League is holding Tsubame, Underfoot and V'kebbe on the Isle of Bekko. You and Oboro may walk in, cut down Zakuro and her men, and take your friends home together with the scroll that every shinobi in Doma would die to protect. Or you may fail. In that case he gets the scroll, Zakuro gets to bathe in something red, and he, in any event, is entertained.",
+          "He also promised to stay out of it, which lasted until he got bored. Jacke and Princess Yuki are at your side, two of the prisoners are free, and there is nowhere left to hide. Zakuro Brightblood steps out between the huts and counts you off on her fingers. She bears you no grudge. Everybody has to make a living. Somewhere on the rooftops a voice is sniggering and striking a flint."
+        ],
+        "defeat": [
+          "It is the fire that does for you. You have Zakuro on one knee when Karasu drops a little something into the fight to liven it up, and then you cannot see, and then you are on your back, and a pair of sandals is standing on either side of your ears. “Ohhh, that was it? That was the whole hero?” He crouches and peers into one of your eyes. “I was going to cheer and everything.” He takes out a brush. Geniuses, he explains to Oboro, do not waste a blank page.",
+          "He gives you a beak first, then whiskers, for no reason, and on your forehead a score: two, out of a hundred. He signs it. Zakuro's men have opened the sake by now. The dice come out, and you are the only thing on the table that everybody wants to be rid of, so whoever loses a throw must take you. By the time the moon is down you have had nine owners. One sits on you to change his luck. One bets you against a smoked mackerel, and loses, and has to keep you.",
+          "The scroll goes to Karasu, of course, and from Karasu to a man who comes out of the smoke and does not say thank you. The other prisoners fetch a fair price from a slaver. For you there is no offer at all. The last owner, a boy with a hangover, rows you out beyond the reef, changes his mind because of the effort, and leaves you in the boat.",
+          "Fishermen from Isari bring you in. The ink does not come off for a month. In Yanxia, the village that raised Oboro and Tsubame waits for word, sees smoke on the pass one evening, and finds out what the scroll was for. Up on a warm roof in Kugane, somebody yawns and starts to think about another game."
+        ],
+        "title": "Two Out of a Hundred",
+        "reason": "Karasu drew a beak on you, and Zakuro's men diced to be rid of you"
+      },
+      "ja": {
+        "background": [
+          "カラスは遊びが好きだ。今度の遊びは、彼がひとりで考えた。ベッコウ島に陣取る柘榴衆が、ツバメとペリム・ハウリムとヴァ・ケビを捕らえている。あなたとオボロが乗り込んで、ザクロとその手下を斬り伏せれば、仲間も、ドマの忍びが命懸けで守ってきた巻物も持ち帰っていい。しくじれば巻物は彼のもの、ザクロは赤い風呂に浸かる。どちらに転んでも、自分は楽しめるというわけだ。",
+          "手は出さないという約束もしたが、退屈するまでしか保たなかった。傍らにはジャックとユキ姫。ふたりの人質は助け出し、もう隠れる場所はない。小屋の間から、鮮血のザクロが姿を現し、指を折ってあなたたちの頭数を数える。恨みがあるわけではないという。誰だって、食っていかねばならないのだ。屋根のどこかで忍び笑いがして、火打石の鳴る音がした。"
+        ],
+        "defeat": [
+          "決め手は火だった。ザクロに片膝をつかせたそのとき、カラスが「賑やかし」をひとつ放り込む。目の前が真っ白になり、気がつけば仰向けで、耳の両側に草履が一足。「ウププ、これで終わりィ？　英雄サマ、これで全部ゥ？」しゃがみ込んで、あなたの片目を覗き込む。「せっかく、応援してあげようと思ってたのにィ」。彼は筆を取り出した。天才はね、白い紙を無駄にしないのさ、とオボロに教えてやりながら。",
+          "まず嘴を描き、続いてなぜか髭を描き、額には点数を書いた。百点満点で、二点。署名も忘れない。その頃には、ザクロの手下たちが酒を開けていた。賽が転がり出し、賭け代のうち、誰もが手放したがる品はあなただけだったので、負けた者が引き取る決まりになる。月が沈むまでに、持ち主は九人を数えた。運を変えようと、あなたの上に座って振る者がいた。鯖の燻製と引き換えにあなたを賭け、負けて、持ち続ける羽目になった者もいた。",
+          "巻物は当然カラスへ渡り、カラスから、煙の中より現れた男へ渡った。礼の言葉はなかった。ほかの人質には人買いがそれなりの値をつけたが、あなたには声すらかからない。最後の持ち主は二日酔いの若造で、暗礁の外まで舟を漕ぎ出したものの、放り込むのも億劫になり、舟ごと置いて泳いで帰った。",
+          "拾ってくれたのはイサリ村の漁師たちだ。墨は一月も落ちなかった。ヤンサでは、オボロとツバメを育てた忍びの里が便りを待っている。ある夕べ、里の者たちは峠に煙が上がるのを見て、巻物が何のためのものだったかを知る。そしてクガネの日当たりのいい屋根の上では、誰かが欠伸をし、次の遊びを考え始めていた。"
+        ],
+        "title": "百点満点で、二点",
+        "reason": "カラスに顔へ落書きされ、柘榴衆の賽子賭博で押しつけ合われた"
+      },
+      "de": {
+        "background": [
+          "Karasu mag Spiele, und dieses hier hat er sich ganz allein ausgedacht. Auf der Insel Bekko halten die Grässlichen Grenadinen Tsubame, Perimu Haurimu und V'kebbe gefangen. Du und Oboro dürft hineinspazieren, Zakuro samt Bande niedermachen und eure Freunde mit nach Hause nehmen, dazu die Schriftrolle, für die jeder Ninja aus Doma sterben würde. Oder ihr versagt. Dann gehört die Rolle ihm, Zakuro darf in etwas Rotem baden, und er hat sich auf jeden Fall amüsiert.",
+          "Heraushalten wollte er sich auch, das hielt bis zur ersten Langeweile. Jack und Prinzessin Yuki sind an deiner Seite, zwei der Gefangenen sind frei, und zum Verstecken gibt es nichts mehr. Zwischen den Hütten tritt Zakuro Blutschopf hervor und zählt euch an den Fingern ab. Sie nimmt euch nichts übel. Von irgendetwas muss der Mensch ja leben. Irgendwo auf den Dächern kichert jemand und schlägt einen Feuerstein an."
+        ],
+        "defeat": [
+          "Es ist das Feuer, das dich erledigt. Du hast Zakuro schon auf einem Knie, da wirft Karasu eine Kleinigkeit ins Getümmel, damit mehr los ist. Dann siehst du nichts mehr, dann liegst du auf dem Rücken, und links und rechts von deinen Ohren steht je eine Sandale. „Ooooh, das war's schon? Das war der ganze Held?“ Er geht in die Hocke und schaut dir prüfend in ein Auge. „Dabei wollte ich sogar jubeln.“ Er zückt einen Pinsel. Ein Genie, erklärt er Oboro, verschwendet kein leeres Blatt.",
+          "Erst malt er dir einen Schnabel, dann ohne jeden Grund Schnurrhaare und auf die Stirn eine Note: zwei von hundert Punkten. Er signiert. Zakuros Leute haben inzwischen den Sake aufgemacht. Die Würfel kommen auf den Tisch, und weil du der einzige Einsatz bist, den jeder loswerden will, muss dich nehmen, wer verliert. Bis der Mond untergeht, hast du neun Besitzer gehabt. Einer setzt sich auf dich, damit sich sein Glück wendet. Einer setzt dich gegen eine geräucherte Makrele, verliert und muss dich behalten.",
+          "Die Schriftrolle geht natürlich an Karasu und von ihm an einen Mann, der aus dem Rauch tritt und sich nicht bedankt. Für die anderen Gefangenen zahlt ein Menschenhändler einen ordentlichen Preis. Für dich bietet er nicht einmal. Dein letzter Besitzer, ein Bursche mit Kater, rudert dich bis hinter das Riff, dann ist ihm auch das Hineinwerfen zu mühsam, und er lässt dich im Boot.",
+          "Fischer aus Isari holen dich an Land. Die Tusche geht einen Monat lang nicht ab. In Yanxia wartet das Dorf, in dem Oboro und Tsubame aufgewachsen sind, auf Nachricht, sieht eines Abends Rauch über dem Pass und erfährt, wozu die Schriftrolle gut war. Auf einem warmen Dach in Kugane gähnt jemand und überlegt sich schon das nächste Spiel."
+        ],
+        "title": "Zwei von hundert",
+        "reason": "Karasu malte dir einen Schnabel, Zakuros Bande verwürfelte dich"
+      },
+      "fr": {
+        "background": [
+          "Karasu aime les jeux, et celui-ci, il l'a inventé tout seul. Sur l'île de Bekko, les Renards grenat détiennent Tsubame, Perimu Haurimu et V'kebbe. Oboro et vous pouvez y entrer, terrasser Zakuro et sa bande, puis ramener vos amis ainsi que le parchemin pour lequel tout ninja de Doma donnerait sa vie. Ou bien échouer. Dans ce cas, le parchemin est à lui, Zakuro prend un bain d'une belle couleur rouge, et lui, quoi qu'il arrive, s'amuse.",
+          "Il avait aussi promis de ne pas s'en mêler, ce qui a tenu jusqu'à ce qu'il s'ennuie. Jacke et la princesse Yuki sont à vos côtés, deux des captifs sont libres, et il n'y a plus d'endroit où se cacher. Zakuro sort d'entre les cabanes et vous compte sur ses doigts. Elle ne vous en veut pas. Il faut bien gagner sa vie. Quelque part sur les toits, quelqu'un pouffe et bat le briquet."
+        ],
+        "defeat": [
+          "C'est le feu qui vous perd. Zakuro a déjà un genou à terre quand Karasu jette un petit quelque chose dans la mêlée pour mettre de l'ambiance. Ensuite, vous n'y voyez plus rien, ensuite vous êtes sur le dos, une sandale de chaque côté des oreilles. « Ohhh, c'est tout ? C'était ça, le héros, en entier ? » Il s'accroupit et examine l'un de vos yeux. « Moi qui comptais applaudir. » Il sort un pinceau. Un génie, explique-t-il à Oboro, ne gaspille pas une page blanche.",
+          "Il commence par un bec, ajoute des moustaches sans raison aucune, et inscrit une note sur votre front : deux sur cent. Il signe. Les hommes de Zakuro ont ouvert le saké. On sort les dés, et comme vous êtes la seule mise dont chacun veuille se débarrasser, c'est le perdant qui vous prend. Quand la lune se couche, vous avez eu neuf propriétaires. L'un s'est assis sur vous pour forcer la chance. Un autre vous a joué contre un maquereau fumé, il a perdu, et il a dû vous garder.",
+          "Le parchemin va bien sûr à Karasu, et de Karasu à un homme qui sort de la fumée et ne dit pas merci. Un trafiquant offre un prix honnête des autres captifs. Pour vous, il ne fait pas d'offre. Votre dernier propriétaire, un gamin qui a la gueule de bois, rame jusqu'au-delà du récif, trouve trop fatigant de vous jeter à l'eau et vous laisse dans la barque.",
+          "Des pêcheurs d'Isari vous ramènent à terre. L'encre met un mois à partir. À Yanxia, le village qui a élevé Oboro et Tsubame attend des nouvelles ; un soir, il voit de la fumée monter du col et découvre à quoi servait le parchemin. À Kugane, sur un toit tiède, quelqu'un bâille et songe à un autre jeu."
+        ],
+        "title": "Deux sur cent",
+        "reason": "Un bec dessiné au pinceau par Karasu, et neuf maîtres aux dés"
+      },
+      "zh": {
+        "background": [
+          "鸦喜欢玩游戏，而这一个是他自己想出来的。石榴众盘踞在龟甲岛上，手里扣着燕、佩利姆·哈乌利姆和维·凯碧。你和胧尽管闯进去，只要砍翻石榴和她的手下，就能把朋友带回家，连同那份让多玛忍者舍命相护的卷轴。要是输了呢，卷轴归他，石榴洗个红通通的澡，而他无论如何都有好戏可看。",
+          "他还保证过绝不插手，这个保证一直维持到他觉得无聊为止。贾可和雪公主站在你身边，三名人质已经救出了两个，再也没有地方可藏了。鲜血之石榴从小屋之间走了出来，掰着手指点了点你们的人数。她跟你们无冤无仇，人总得混口饭吃嘛。屋顶的某处传来一阵窃笑，还有打火石擦响的声音。"
+        ],
+        "defeat": [
+          "坏事的是那把火。石榴已经被你逼得单膝跪地，这时鸦往战局里丢了个“小玩意儿”，说是热闹热闹。你先是什么都看不见，接着就仰面朝天了，耳朵两边各踩着一只草鞋。“哎——这就完了？整个大英雄就这么多？”他蹲下来，凑近你的一只眼睛瞧了瞧，“我还准备给你喝彩呢。”他掏出一支毛笔，一边向胧解释道：天才是不会浪费白纸的。",
+          "他先给你画了一张鸟嘴，又毫无道理地添上几根胡须，最后在你额头上打了个分数：满分一百，得分二。还落了款。这时候石榴的手下已经开了酒，摸出了骰子。桌上的赌注里，只有你是人人都想脱手的，于是定下规矩，谁输了谁领走。等月亮落下去，你已经换了九个主人。有人坐在你身上掷骰子，想换换手气。有人拿你去押一条熏鲭鱼，结果输了，只好继续留着你。",
+          "卷轴自然落到了鸦手里，又从鸦手里到了一个从烟雾中走出来的男人手里，那人连声谢都没说。人贩子给其他人质开了个公道的价钱，对你却连价都没还。你的最后一个主人是个宿醉的小子，他划着船把你载到暗礁外头，临了又嫌往海里扔太费力气，索性把你和小船一起丢在那儿了。",
+          "是渔村的渔夫把你捞上岸的。脸上的墨一个月都没洗掉。在延夏，养育了胧和燕的忍村还在等消息，直到有天傍晚，他们望见山口升起浓烟，这才明白那份卷轴到底是干什么用的。而在黄金港一片晒得暖烘烘的屋顶上，有人打了个哈欠，开始琢磨下一个游戏。"
+        ],
+        "title": "满分一百，得二分",
+        "reason": "鸦在你脸上画了鸟嘴，石榴众掷骰子，谁输了谁领走你"
+      }
+    }
+  },
+  {
+    "battles": [2147488670],
+    "note": "When Clans Collide (ninja quest) - Hanzo of the Kagekakushi, at the edge of the Azim Steppe",
+    "text": {
+      "en": {
+        "background": [
+          "The Kagekakushi are marching on Yanxia in great numbers, and Oboro has gone to meet them with every shinobi who can hold a blade. One thing troubled him: nobody had seen Lord Hanzo. You suggested that a man who breathes smoke and lies might try the back door, so now you are guarding the pass where Yanxia meets the Azim Steppe. It is quiet. Old Master Kamui comes hobbling up the path from Plum Spring, looking for herbs.",
+          "He is not Kamui. The army on the coast is mostly mirrors, and while the village emptied out to fight reflections, Hanzo walked in with a borrowed face and walked out with the second half of the scroll. He could not resist telling you about it. He formed the forbidden seals, called on a power that once burned whole provinces, and was answered by a family of rabbits. He is now extremely angry, and you are the only one who saw."
+        ],
+        "defeat": [
+          "“You will tell NO ONE about the rabbits.” There are six of him when he says it. You cut down four and feel rather pleased, until it turns out that the one you did not cut is behind you. He has you on your face in the grass with a knee between your shoulders, and then he does what he does with everything useful that he finds. He studies it, and puts it on.",
+          "It is upsetting to watch your own hands roll up your own sleeves. Hanzo walks up and down in front of you as you, trying out the voice. “Is it always this stiff in the shoulders?” he asks. “How do you manage with these eyes?” He has had better disguises, he says. He has worn a blind beggar with a cough who was more comfortable. He adjusts your face a little at the chin, for the better, and sets off for the village with your wave.",
+          "They are overjoyed. Oboro embraces him. Tsubame brings him tea, Jacke claps him on the back, and Princess Yuki tells him that he fights much more elegantly than usual. At the banquet he makes a speech in your name, and it is witty, and they talk of it long afterwards. Toward midnight he asks whether he might see the place where the secret writings are kept, and they are proud to show their friend.",
+          "The rabbits stay with you. They find your bootlaces, then the herbs in your pouch, and by evening one is asleep in the hollow of your back. From the pass one can see the village quite clearly as it burns. A few shinobi get away into the hills with one thing to hold on to, which is the name of the traitor. They swear to find you, wherever you may be hiding."
+        ],
+        "title": "The Better Version of You",
+        "reason": "Hanzo wore your face to the feast, and it was you they blamed"
+      },
+      "ja": {
+        "background": [
+          "影隠一族の大軍がヤンサへ迫り、オボロは刃を握れる忍びを残らず率いて迎え撃ちに出た。気がかりはひとつ。ハンゾウの姿を、誰も見ていない。煙と嘘を吐くような男なら、裏口から来るかもしれない。そう言ったのはあなたで、だから今、ヤンサとアジムステップが接する峠を見張っている。静かなものだ。梅泉郷のカムイ老人が、薬草でも探しているのか、杖をついて坂を登ってくる。",
+          "それは、カムイではなかった。海岸の大軍もあらかたは幻。里の者が虚像と戦うため出払った隙に、ハンゾウは借り物の顔で入り込み、残る半分の巻物を手に出てきたのだ。それを自慢せずにはいられなかった。男は禁忌の印を結び、かつて国々を焼いたという力を呼び、応えて現れたのは、兎の一家だった。いま、男は怒り狂っている。そして、見ていたのはあなただけである。"
+        ],
+        "defeat": [
+          "「兎のことは、誰にも言わせぬぞ」。そう言ったとき、男は六人いた。四人まで斬って、少しばかり得意になったところで、斬らなかったひとりが背後にいると知る。草に顔を押しつけられ、肩甲骨の間に膝が乗った。それからハンゾウは、使えそうなものを見つけたとき、いつもすることをした。よく調べて、身につけたのだ。",
+          "自分の手が、自分の袖をまくるのを眺めるのは、気味の悪いものである。あなたの姿をしたハンゾウは、目の前を行きつ戻りつして声色を試した。「いつもこんなに肩が凝っておるのか」と訊く。「よくこの目で暮らせるものよ」。もっとましな変装はいくらでもあったそうだ。咳病みの盲目の物乞いでさえ、これよりは着心地がよかったという。あなたの顎の線を、少しばかり良いほうへ直すと、あなたの癖そのままに手を振り、里へ下りていった。",
+          "皆が喜んだ。オボロは彼を抱きしめ、ツバメは茶を運び、ジャックは背中を叩き、ユキ姫は、今日の戦いぶりはいつもよりずっと優雅だったと褒めた。宴では、あなたの名で一席ぶった。気の利いた話で、のちのちまで語り草になった。真夜中近く、秘伝の書を納めた場所を見せてはもらえまいか、と彼は頼む。仲間の頼みだ。里の者たちは、誇らしげに案内した。",
+          "兎は、あなたのそばに残った。靴紐を見つけ、次に腰袋の薬草を見つけ、日暮れには一羽が背中のくぼみで眠っている。峠からは、燃える里がよく見えた。数人の忍びが山へ逃げ延びたが、心の支えはただひとつ、裏切り者の名だけである。どこに隠れていようと必ず見つけ出す。彼らはそう誓った。あなたを。"
+        ],
+        "title": "本人より上出来",
+        "reason": "ハンゾウに顔を使われて里を焼かれ、裏切り者の汚名だけが残った"
+      },
+      "de": {
+        "background": [
+          "Der Kagekakushi-Clan marschiert in großer Zahl gegen Yanxia, und Oboro ist ihm mit allen Ninja entgegengezogen, die eine Klinge halten können. Nur eines ließ ihm keine Ruhe: Niemand hatte Hanzo gesehen. Wer Rauch und Lügen atmet, hast du gesagt, versucht es vielleicht durch die Hintertür. Darum bewachst du nun den Pass, an dem Yanxia in die Azim-Steppe übergeht. Es ist still. Der alte Kamui humpelt den Weg herauf, vermutlich sucht er Kräuter.",
+          "Es ist nicht Kamui. Das Heer an der Küste besteht größtenteils aus Trugbildern, und während das Dorf auszog, um gegen Spiegelungen zu kämpfen, ging Hanzo mit geborgtem Gesicht hinein und mit der zweiten Hälfte der Schriftrolle wieder hinaus. Er musste es dir einfach erzählen. Dann formte er die verbotenen Zeichen, rief eine Macht an, die einst ganze Provinzen verbrannte, und es erschien eine Familie Kaninchen. Jetzt ist er außerordentlich wütend, und du bist der einzige Zeuge."
+        ],
+        "defeat": [
+          "„Du wirst NIEMANDEM von den Kaninchen erzählen.“ Er sagt es zu sechst. Vier davon fällst du und bist recht zufrieden mit dir, bis sich herausstellt, dass der, den du ausgelassen hast, hinter dir steht. Er drückt dich mit dem Gesicht ins Gras, ein Knie zwischen deinen Schultern, und dann tut er, was er mit allem Brauchbaren tut, das er findet. Er sieht es sich genau an und zieht es über.",
+          "Es ist unangenehm, den eigenen Händen dabei zuzusehen, wie sie die eigenen Ärmel hochkrempeln. Hanzo geht als du vor dir auf und ab und probiert die Stimme aus. „Sind die Schultern immer so steif?“, fragt er. „Und mit solchen Augen kommst du zurecht?“ Er habe schon bessere Verkleidungen gehabt. Ein blinder Bettler mit Husten sei bequemer gewesen. Am Kinn bessert er dein Gesicht ein wenig nach, zu seinem Vorteil, winkt, wie du winkst, und macht sich auf zum Dorf.",
+          "Dort ist die Freude groß. Oboro umarmt ihn. Tsubame bringt Tee, Jack klopft ihm auf den Rücken, und Prinzessin Yuki findet, er kämpfe heute viel eleganter als sonst. Beim Festmahl hält er in deinem Namen eine Rede, sie ist geistreich, und man spricht noch lange davon. Gegen Mitternacht fragt er, ob er wohl den Ort sehen dürfe, an dem die geheimen Schriften liegen. Voller Stolz zeigt man ihn dem guten Freund.",
+          "Die Kaninchen bleiben bei dir. Sie finden deine Schnürsenkel, dann die Kräuter in deinem Beutel, und am Abend schläft eines in der Mulde auf deinem Rücken. Vom Pass aus sieht man das Dorf recht gut brennen. Ein paar Ninja entkommen in die Berge, und ihnen bleibt nur eines, woran sie sich festhalten können: der Name des Verräters. Sie schwören, dich zu finden, wo immer du dich versteckst."
+        ],
+        "title": "Besser als das Original",
+        "reason": "Hanzo trug dein Gesicht zum Fest, und dir gab man die Schuld"
+      },
+      "fr": {
+        "background": [
+          "Le clan Kagekakushi marche en force sur Yanxia, et Oboro est parti à sa rencontre avec tous les ninjas capables de tenir une lame. Une chose l'inquiétait : personne n'avait vu Hanzo. Vous avez suggéré qu'un homme qui respire la fumée et le mensonge pourrait tenter la porte de derrière, et vous voilà donc à garder le col par lequel Yanxia rejoint la Steppe d'Azim. Tout est calme. Le vieux Kamui monte le sentier en boitant, en quête d'herbes sans doute.",
+          "Ce n'est pas Kamui. L'armée de la côte est faite surtout de reflets, et pendant que le village se vidait pour les combattre, Hanzo y est entré sous un visage d'emprunt et en est ressorti avec la seconde moitié du parchemin. Il n'a pas pu s'empêcher de s'en vanter. Il a formé les signes interdits, appelé une puissance qui réduisit jadis des provinces en cendres, et c'est une famille de lapins qui s'est présentée. Il est à présent furieux, et vous êtes l'unique témoin."
+        ],
+        "defeat": [
+          "« Tu ne parleras des lapins à PERSONNE. » Il est six quand il le dit. Vous en abattez quatre, non sans une certaine satisfaction, avant de découvrir que celui que vous avez négligé se tient derrière vous. Il vous plaque la figure dans l'herbe, un genou entre les épaules, puis il fait ce qu'il fait toujours d'une chose utile. Il l'étudie, et il l'enfile.",
+          "Il est désagréable de regarder ses propres mains retrousser ses propres manches. Sous votre apparence, Hanzo fait les cent pas devant vous et essaie la voix. « On a toujours les épaules aussi raides, là-dedans ? demande-t-il. Et on s'en sort, avec ces yeux-là ? » Il a connu de meilleurs déguisements. Un mendiant aveugle qui toussait lui avait paru plus confortable. Il retouche un peu votre menton, en mieux, fait au revoir exactement comme vous, et descend vers le village.",
+          "On lui fait fête. Oboro l'étreint. Tsubame lui apporte du thé, Jacke lui tape dans le dos, et la princesse Yuki trouve qu'il s'est battu avec bien plus d'élégance que d'habitude. Au banquet, il prononce un discours en votre nom ; c'est spirituel, on en parlera longtemps. Vers minuit, il demande s'il pourrait voir l'endroit où l'on garde les écrits secrets, et l'on est fier de le montrer à un ami.",
+          "Les lapins, eux, restent avec vous. Ils trouvent vos lacets, puis les herbes de votre besace, et le soir, l'un d'eux dort au creux de votre dos. Du col, on voit très bien brûler le village. Quelques ninjas s'échappent dans les montagnes avec une seule chose à quoi se raccrocher : le nom du traître. Ils jurent de vous retrouver, où que vous vous cachiez."
+        ],
+        "title": "Mieux que l'original",
+        "reason": "Hanzo a pris votre visage, et c'est vous que l'on a maudit"
+      },
+      "zh": {
+        "background": [
+          "影隐一族的大军正向延夏逼近，胧带上所有拿得动刀的忍者迎战去了。唯独有一件事让他放心不下：谁也没见着半藏本人。一个满口烟雾和谎言的家伙，说不定会走后门。这话是你说的，所以此刻守在延夏通往太阳神草原的山口上的，也是你。四下静悄悄的。梅泉乡的神威老人拄着拐杖一步步走上坡来，大概是来采草药的。",
+          "来的不是神威。海岸上的大军多半是幻影，趁着全村人出去跟倒影打仗，半藏顶着一张借来的脸进了村，又带着另外半份卷轴出来了。他忍不住要向你炫耀一番。接着他结起禁忌之印，呼唤那曾经烧毁一个个国家的力量，应声而来的，却是一窝兔子。眼下他怒不可遏，而看见了这一幕的，只有你一个人。"
+        ],
+        "defeat": [
+          "“兔子的事，你休想说出去。”说这话时，他有六个。你一连砍倒四个，正有点得意，却发现漏掉的那一个就站在身后。他把你的脸摁进草里，膝盖顶住你的后背，然后做了他每次捡到有用的东西都会做的事：仔细研究一番，再穿到自己身上。",
+          "眼看着自己的手在卷自己的袖子，滋味实在古怪。半藏顶着你的模样，在你面前踱来踱去地试嗓子。“这肩膀一向这么僵吗？”他问，“就凭这双眼睛，你平日里是怎么过的？”他说比这强的行头他有的是，扮过一个瞎眼还咳嗽的乞丐，都比这身舒坦。他把你的下巴稍稍修了修，修得更好看了些，照着你的习惯挥挥手，便下山往村里去了。",
+          "村里人欢天喜地。胧紧紧抱住他，燕给他端茶，贾可拍着他的后背，雪公主夸他今天打得比平时优雅多了。庆功宴上，他以你的名义讲了一番话，妙语连珠，后来好久都有人提起。将近半夜，他问能不能看看存放秘传书卷的地方。既然是朋友开口，大家便自豪地领他去了。",
+          "兔子们留在了你身边。它们先找到你的鞋带，又找到你口袋里的草药，到了傍晚，有一只已经在你背上的凹处睡着了。从山口望下去，村子烧起来的样子看得清清楚楚。有几名忍者逃进了山里，支撑他们活下去的只剩一样东西：那个叛徒的名字。他们发誓，不管你躲到哪里，都一定要把你找出来。"
+        ],
+        "title": "比本人还出色",
+        "reason": "半藏借你的脸进村赴宴放火，叛徒的罪名却落在了你头上"
+      }
+    }
+  },
+  {
+    "battles": [2147483700],
+    "note": "the Sirensong Sea, last boss - Lorelei in the old lighthouse",
+    "text": {
+      "en": {
+        "background": [
+          "The sailors of the Misery never say the name aloud. They only tell you about the women who died at sea and now sing ships onto the rocks. Captain Carvallain calls it a nursery tale, yet the current still has hold of his keel, and there is only one thing left on this island that could be pulling it: the lighthouse, a century old and unlit, at the top of the shore you have just fought your way across.",
+          "The whole graveyard of ships lies below you now, with its bloated things and its dead warden. Up here it is quiet, and wet, and someone has been singing to herself. She was a siren once. What death has left of her is all voice and cold water. She laughs under her breath as you come up the last steps. She has been waiting for you, she says, and you notice that your feet have already begun to keep time."
+        ],
+        "defeat": [
+          "She hardly touches you. She sings, and your legs go for a walk without you. “Forward,” croons the voice, and you march, smartly, into black water that burns like lye. “Back,” and you march back through it. Your hands have let go of your weapon, to swing in time. You go forward, and you go back, saluting, until your knees give out, and after that you do it on your knees. She has to stop for laughter, and begins the verse again.",
+          "There is a choir up there. A hundred years of drowned helmsmen sit along the wall with their mouths open, and you are put at the end of the bench, propped against a bosun. When she lifts a finger, they sing, and so do you. You are flat. She comes over and tilts your head to let the seawater out, and you are still flat, and the dead turn round, all of them, and look at you.",
+          "So she finds you other work. The lamp up in the tower has not been lit since the keeper died, and she has always wanted a pretty light. They sit you in the lantern room with a hurricane lamp tied into your hands, waving, waving, in time to the song. On board the Misery, they see the signal. “There,” says Alphinaud, weak with relief, “it's safe. They want us to come closer.” Carvallain, who does not believe in nursery tales, gives the order.",
+          "In Kugane they wait a month for a ship from the west. Then they stop. There is nobody to free Doma and nobody to bring the Steppe down on the Empire's back, and no one ever learns what happened, only that on still nights you can see a small light out there, waving in the friendliest way."
+        ],
+        "title": "A Friendly Light",
+        "reason": "You marched to Lorelei's song, then waved the Misery onto the rocks"
+      },
+      "ja": {
+        "background": [
+          "ミゼリー号の船乗りたちは、その名を決して口にしない。海で死に、歌で船を岩へ誘う女たちの話を、声をひそめて聞かせるだけだ。船長カルヴァランは子供騙しだと笑う。だが海流はいまも竜骨を掴んで離さず、この島でそれを引き寄せられるものは、もうひとつしか残っていない。あなたが戦い抜いてきた浜の果てに立つ、百年前の、灯の消えた灯台である。",
+          "船の墓場は眼下に遠ざかった。膨れ上がった化け物も、死んだ番人も。ここは静かで、濡れていて、誰かがひとり歌を口ずさんでいる。かつてはセイレーンだったものだ。死が彼女に残したのは、声と、冷たい水ばかり。最後の段を上りきると、忍び笑いが聞こえた。ずっと待っていたのよ、とローレライは言う。気がつけば、あなたの足はもう、拍子を取り始めている。"
+        ],
+        "defeat": [
+          "彼女はほとんど手を触れなかった。歌うと、あなたの足が勝手に散歩へ出かけたのだ。『前へ』と甘い声が囁く。あなたは颯爽と行進し、灰汁のように肌を焼く黒い水の中へ入っていった。『後ろへ』。その中を通って戻ってくる。腕を振るのに邪魔なので、武器はもう手放していた。前へ、後ろへ、敬礼も忘れずに。膝が砕けると、あとは膝で続けた。彼女は笑いすぎて一度歌を中断し、その節を頭からやり直した。",
+          "上には合唱隊がいた。百年分の溺れた舵取りたちが、口を開けたまま壁際に並んで座っている。あなたはその端に、甲板長へもたせかけて座らされた。指が上がると死者たちが歌い、あなたも歌う。音が外れていた。彼女が寄ってきて、あなたの頭を傾け、溜まった海水を抜いてみる。それでもまだ外れている。死者たちが、ひとり残らず振り返り、あなたを見た。",
+          "それで、別の仕事が回ってきた。塔の灯は、灯台守が死んで以来ともされていない。彼女はずっと、綺麗な灯りが欲しかったのだ。あなたは灯室に座らされ、手に括りつけられた角灯を、歌に合わせてゆらゆらと振る。ミゼリー号から、その合図が見えた。「よかった……安全だから、もっと近くへ来いと言っているんだ」。アルフィノが安堵のあまりよろめく。子供騙しを信じないカルヴァランが、号令を下した。",
+          "クガネでは、西からの船を一月待ち、それから待つのをやめた。ドマを解き放つ者も、草原の民を動かして帝国の背を突く者も、現れなかった。何が起きたのかは、誰も知らない。ただ、凪いだ夜には、沖に小さな灯りが見えるという。とても親しげに、手を振っているのだと。"
+        ],
+        "title": "親しげな灯り",
+        "reason": "ローレライの歌で行進させられ、ミゼリー号を岩場へ手招きした"
+      },
+      "de": {
+        "background": [
+          "Die Matrosen der Misery sprechen den Namen nie laut aus. Sie erzählen nur von den Frauen, die auf See gestorben sind und nun die Schiffe auf die Felsen singen. Kapitän Carvallain nennt das ein Ammenmärchen. Doch die Strömung hält seinen Kiel noch immer fest, und auf dieser Insel gibt es nur noch eines, was daran ziehen könnte: den Leuchtturm, hundert Jahre alt und ohne Licht, am Ende des Ufers, über das du dich gerade gekämpft hast.",
+          "Der ganze Schiffsfriedhof liegt nun unter dir, samt seinen aufgedunsenen Bestien und seinem toten Vorsteher. Hier oben ist es still und nass, und jemand singt vor sich hin. Früher war sie eine Sirene. Der Tod hat von ihr nur Stimme und kaltes Wasser übrig gelassen. Als du die letzten Stufen nimmst, lacht sie leise. Sie habe schon auf dich gewartet, sagt die Loreley, und du merkst, dass deine Füße bereits den Takt halten."
+        ],
+        "defeat": [
+          "Sie rührt dich kaum an. Sie singt, und deine Beine gehen ohne dich spazieren. „Vorwärts“, säuselt die Stimme, und du marschierst zackig in schwarzes Wasser, das brennt wie Lauge. „Zurück“, und du marschierst wieder hindurch. Die Waffe haben deine Hände losgelassen, um im Takt zu schwingen. Vorwärts, zurück, immer schön salutieren, bis die Knie nachgeben, und danach machst du es auf den Knien. Sie muss vor Lachen absetzen und fängt die Strophe noch einmal an.",
+          "Dort oben gibt es einen Chor. Entlang der Wand sitzen mit offenen Mündern die ertrunkenen Steuerleute von hundert Jahren. Du kommst ans Ende der Bank, an einen Bootsmann gelehnt. Hebt sie den Finger, singen die Toten, und du singst mit. Du triffst den Ton nicht. Sie kommt herüber, neigt deinen Kopf und lässt das Seewasser herauslaufen. Du triffst ihn noch immer nicht, und die Toten drehen sich um, alle miteinander, und sehen dich an.",
+          "Also bekommst du eine andere Aufgabe. Seit der Wärter starb, hat die Lampe im Turm nicht mehr gebrannt, und sie hat sich schon immer ein hübsches Licht gewünscht. Man setzt dich ins Laternenhaus, eine Sturmlampe an die Hände gebunden, und du winkst im Takt des Liedes, hin und her. Auf der Misery sieht man das Signal. „Da“, sagt Alphinaud, ganz schwach vor Erleichterung, „es ist sicher. Wir sollen näher kommen.“ Carvallain, der an keine Ammenmärchen glaubt, gibt den Befehl.",
+          "In Kugane wartet man einen Monat auf ein Schiff aus dem Westen. Dann hört man damit auf. Niemand kommt, um Doma zu befreien, niemand führt die Stämme der Steppe gegen das Kaiserreich, und niemand erfährt je, was geschehen ist. Man weiß nur, dass in windstillen Nächten dort draußen ein kleines Licht zu sehen ist, das auf die freundlichste Weise winkt."
+        ],
+        "title": "Ein freundliches Licht",
+        "reason": "Du marschiertest zu Loreleys Lied und winktest die Misery ins Riff"
+      },
+      "fr": {
+        "background": [
+          "Les marins du Misère ne prononcent jamais le nom à voix haute. Ils parlent seulement de ces femmes mortes en mer dont le chant attire les navires sur les rochers. Le capitaine Carvallain appelle cela des contes de nourrice. Il n'empêche que le courant tient toujours sa quille, et qu'il ne reste sur cette île qu'une chose capable de tirer ainsi : le phare, vieux d'un siècle et sans lumière, au bout du rivage que vous venez de traverser en combattant.",
+          "Le cimetière de navires est maintenant sous vos pieds, avec ses bêtes bouffies et son gouverneur défunt. Ici, tout est calme et humide, et quelqu'un chantonne. Elle fut jadis une sirène. La mort ne lui a laissé que la voix et l'eau froide. Quand vous gravissez les dernières marches, elle rit tout bas. Elle vous attendait, dit Lorelei, et vous remarquez que vos pieds battent déjà la mesure."
+        ],
+        "defeat": [
+          "C'est à peine si elle vous touche. Elle chante, et vos jambes partent en promenade sans vous. « En avant », susurre la voix, et vous marchez au pas, fièrement, dans une eau noire qui brûle comme la lessive. « En arrière », et vous la retraversez. Vos mains ont lâché votre arme pour mieux se balancer en cadence. En avant, en arrière, sans oublier le salut, jusqu'à ce que vos genoux cèdent, après quoi vous continuez à genoux. Elle doit s'interrompre tant elle rit, et reprend le couplet au début.",
+          "Il y a un chœur, là-haut. Un siècle de timoniers noyés, assis le long du mur, la bouche ouverte. On vous installe en bout de banc, contre un bosco. Quand elle lève le doigt, les morts chantent, et vous aussi. Vous chantez faux. Elle vient pencher votre tête pour vider l'eau de mer, et vous chantez toujours aussi faux, et les morts se retournent, tous sans exception, pour vous regarder.",
+          "On vous trouve donc un autre emploi. La lampe de la tour est éteinte depuis la mort du gardien, et elle a toujours rêvé d'une jolie lumière. On vous assied dans la lanterne du phare, un fanal attaché aux mains, et vous l'agitez au rythme de la chanson, doucement, doucement. Du Misère, on aperçoit le signal. « Regardez, dit Alphinaud, les jambes coupées par le soulagement, la voie est libre. On nous fait signe d'approcher. » Carvallain, qui ne croit pas aux contes de nourrice, donne l'ordre.",
+          "À Kugane, on attend un mois un navire venu de l'ouest. Puis on n'attend plus. Personne ne vient libérer Doma, personne ne lance la steppe dans le dos de l'Empire, et nul n'apprend jamais ce qui s'est passé. On sait seulement que, les nuits sans vent, une petite lumière s'agite au large, de la façon la plus amicale du monde."
+        ],
+        "title": "Une lumière amicale",
+        "reason": "Au pas sur le chant de Lorelei, vous avez guidé le Misère au récif"
+      },
+      "zh": {
+        "background": [
+          "惨境号的水手们从不把那个名字说出口。他们只是压低嗓门讲起那些死在海上的女人，说她们用歌声把船引向礁石。船长卡尔瓦兰说那是哄小孩的故事。可海流依然死死拽着他的龙骨，而这座岛上还有本事拽它的，只剩下一样东西了：那座建了一百年、早已熄灭的灯塔，就立在你一路杀过来的这片海岸尽头。",
+          "整片船只的坟场都被你留在了脚下，连同那些肿胀的怪物和死去的狱长。这上头安静又潮湿，有谁正独自哼着歌。她生前是个海妖，死亡给她留下的，只有嗓音和冰冷的水。你踏上最后几级台阶时，听见了低低的笑声。我一直在等你呢，罗蕾莱说。这时你才发觉，自己的脚已经在跟着打拍子了。"
+        ],
+        "defeat": [
+          "她几乎没有碰你一下。她只是唱，你的两条腿便自个儿散步去了。“前进。”那声音柔柔地说，你就昂首阔步，走进了像碱水一样灼人的黑水里。“后退。”你又从水里原路走回来。为了把胳膊甩得整齐，你的手早已扔掉了武器。前进，后退，还不忘敬礼，直到膝盖发软，后来便跪着继续走。她笑得唱不下去，歇了口气，又把那一段从头唱起。",
+          "那上面有一支合唱队。一百年来淹死的舵手们张着嘴，沿墙坐了一排。你被安排在长凳末尾，靠在一个水手长身上。她手指一抬，死人们便唱，你也跟着唱。你跑调了。她走过来，把你的脑袋歪向一边，倒出里面的海水，你还是跑调。于是死人们齐刷刷地转过头来，盯着你看。",
+          "你只好改做别的差事。自从守塔人死后，塔顶的灯就再没亮过，而她一直想要一盏漂亮的灯。他们让你坐进灯室，把一盏风灯绑在你手上，随着歌声摇啊摇，摇啊摇。惨境号上的人看见了信号。“太好了，”阿尔菲诺松了口气，腿都软了，“那边安全了，是叫我们再靠近些。”不信童话的卡尔瓦兰，下达了命令。",
+          "黄金港的人等那艘西方来的船等了一个月，后来便不等了。没有人去解放多玛，也没有人带领草原的部族从背后给帝国一击。究竟出了什么事，谁也不知道，只听说在没有风的夜里，能望见远处海面上有一点小小的灯火，十分友好地朝人招着手。"
+        ],
+        "title": "友好的灯火",
+        "reason": "你随罗蕾莱的歌声列队行进，又挥着灯把惨境号引上了礁石"
+      }
+    }
+  }
+]

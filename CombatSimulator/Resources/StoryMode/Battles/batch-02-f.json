@@ -1,0 +1,236 @@
+[
+  {
+    "battles": [
+      98
+    ],
+    "note": "Ninja Bathin' (ninja quest) - Karasu Redbeak and his shadows at Aleport",
+    "text": {
+      "en": {
+        "background": [
+          "Tsubame got the name out of a smuggler called Wolfstan with a bottle of liquor and a disguise that Oboro still refuses to discuss. Grymuwil, the man who helps Karasu Redbeak in his dealings, will be in Aleport tonight, and where Grymuwil goes, the crow is never far behind. For once the hunters know where the prey will be before the prey does.",
+          "You have come over the rooftops of the fishing town, past the guards and the smokehouses, as quietly as the old songs of Doma demand. Down in a back room the lamps are lit. Oboro gives the sign, Tsubame draws her blade, and Karasu, who was just lifting a cup, looks up at the ceiling with an expression of great delight. He is sorry, he says, truly, but someone very important is waiting to be killed. The shutters fly open, the bats pour out, and from every gutter step imperial shadows. The crow is already halfway out of the window."
+        ],
+        "defeat": [
+          "You are the one he goes past. That is his whole plan, and it works: whichever shadow you strike is the wrong one, and the bats get into your hood, and Karasu skips over your shoulders on his way out as one skips over a puddle. Oboro shouts. Tsubame shouts. The roof tiles slide, and so do you, with a shadow on each arm, down the slope of the roof and over the edge.",
+          "You do not hit the street. You hit the chimney of the tavern next door, which takes you halfway, and the shadows push until you go the rest of the way. Below, the landlord of the Glory Days is stirring a cauldron of fish soup for forty dockhands. Soot comes down. Then boots. Then the rest of you, and the soup goes everywhere. Somebody puts down his spoon. Somebody else, after a moment's thought, takes his bowl and holds it out for a second helping.",
+          "Karasu, perched on the ridge of the roof, lowers his mask a little to see better. He drops a single black feather down the chimney after you, as a signature. Then he goes off to do his killing. Grymuwil goes with him, untroubled. The dockhands pull you out by the ankles and lay you on the bar to dry beside the herring. The landlord adds the cauldron to the Doman account.",
+          "By morning the plan is common talk in every tavern from Aleport to Limsa Lominsa, and so is the ninja who came down the chimney. Oboro pays for the soup with his last gil. Karasu now knows the faces of all three of you, and he has never had to try so little."
+        ],
+        "title": "Down the Chimney",
+        "reason": "Karasu slipped past you, and his shadows stuffed you into a tavern stew"
+      },
+      "ja": {
+        "background": [
+          "密輸屋ウルフスタンから名前を聞き出したのはツバメだった。酒瓶と変装の力だが、その変装について、オボロはいまだに口をつぐむ。紅嘴のカラスの取引を手伝う男、グリムウィルが今夜エールポートに来る。グリムウィルの行くところ、カラスも必ず近くにいる。今度ばかりは、獲物より先に狩人が獲物の居場所を知っていた。",
+          "あなたは漁師町の屋根伝いに、番兵と燻製小屋をやり過ごし、ドマの古い歌が求めるとおり音もなくやって来た。下の奥座敷に灯りがともっている。オボロが合図し、ツバメが刃を抜く。ちょうど盃を持ち上げていたカラスは、天井を見上げ、心底うれしそうな顔をした。悪いね、本当に悪い、でもとても大事なお方を殺しに行かなきゃならないんだ、と言う。鎧戸が開き、蝙蝠がなだれ出て、雨樋という雨樋から帝国の影が湧いた。カラスはもう、窓から半分出かかっている。"
+        ],
+        "defeat": [
+          "カラスが脇を抜ける相手に選んだのは、あなただった。それが作戦のすべてで、見事に当たった。斬った影はどれも外れで、蝙蝠は頭巾に潜り込み、カラスは水たまりでも跳び越えるように、あなたの肩を踏んで出ていった。オボロが叫ぶ。ツバメが叫ぶ。瓦が滑り、あなたも滑る。両腕に影をひとりずつぶら下げたまま、屋根の傾斜を下り、縁を越えた。",
+          "通りには落ちなかった。落ちたのは隣の酒場の煙突で、体は半分で止まり、残りは影たちが押し込んでくれた。下では「グローリーデイズ」の亭主が、四十人の荷役夫のために魚汁の大鍋をかき回している。煤が降ってきた。次に靴が。それからあなたの残りが降ってきて、汁は四方に飛び散った。ひとりが匙を置いた。別のひとりはしばらく考えて、椀を差し出し、おかわりを頼んだ。",
+          "屋根の棟に腰かけたカラスは、よく見ようと面を少しずらした。署名代わりに、黒い羽根を一枚、煙突へ落としていく。それから、殺しに出かけていった。グリムウィルも悠々とついていく。荷役夫たちはあなたの足首を掴んで引き抜き、鰊と並べてカウンターの上で乾かした。亭主は大鍋の代金を、ドマの者のツケにした。",
+          "朝には、エールポートからリムサ・ロミンサまで、どの酒場でもその話で持ちきりだった。作戦のことも、煙突から降ってきた忍者のことも。オボロは最後のギルで汁の代金を払った。カラスはいまや三人全員の顔を知っている。しかも、これほど楽な仕事は初めてだった。"
+        ],
+        "title": "煙突から魚汁へ",
+        "reason": "カラスに素通りされ、影たちに酒場の煙突から鍋へ押し込まれた"
+      },
+      "de": {
+        "background": [
+          "Den Namen hat Tsubame einem Schmuggler namens Wolfstan entlockt, mit einer Flasche Schnaps und einer Verkleidung, über die Oboro bis heute nicht sprechen will. Grymuwil, der Mann, der Karasu Rotschnabel bei seinen Geschäften hilft, ist heute Nacht in Bierhafen, und wo Grymuwil ist, ist die Krähe nie weit. Ausnahmsweise wissen die Jäger früher als die Beute, wo die Beute sein wird.",
+          "Du bist über die Dächer des Fischerorts gekommen, an den Wachen und Räucherhütten vorbei, so leise, wie es die alten Lieder Domas verlangen. Unten in einem Hinterzimmer brennen die Lampen. Oboro gibt das Zeichen, Tsubame zieht die Klinge, und Karasu, der gerade einen Becher hebt, blickt zur Decke hinauf und strahlt vor Freude. Es tue ihm leid, wirklich, sagt er, aber jemand sehr Wichtiges warte darauf, umgebracht zu werden. Die Läden fliegen auf, Fledermäuse quellen heraus, und aus jeder Dachrinne treten kaiserliche Schatten. Die Krähe ist schon halb zum Fenster hinaus."
+        ],
+        "defeat": [
+          "An dir geht er vorbei. Das ist sein ganzer Plan, und er geht auf: Jeder Schatten, den du triffst, ist der falsche, die Fledermäuse fahren dir in die Kapuze, und Karasu hüpft über deine Schultern hinweg wie über eine Pfütze. Oboro schreit. Tsubame schreit. Die Ziegel rutschen und du mit ihnen, an jedem Arm einen Schatten, das Dach hinunter und über die Kante.",
+          "Auf der Straße landest du nicht. Du landest im Schornstein der Schenke nebenan, der dich zur Hälfte aufnimmt, und die Schatten schieben, bis auch der Rest hineinpasst. Unten rührt der Wirt einen Kessel Fischsuppe für vierzig Hafenarbeiter. Zuerst kommt Ruß herunter. Dann Stiefel. Dann alles Übrige von dir, und die Suppe spritzt in jede Ecke. Einer legt den Löffel hin. Ein anderer überlegt kurz und hält seine Schale für einen Nachschlag hin.",
+          "Karasu sitzt oben auf dem First und schiebt die Maske ein wenig hoch, um besser zu sehen. Als Unterschrift lässt er dir eine einzelne schwarze Feder durch den Schornstein nachsegeln. Dann geht er seinen Mord erledigen. Grymuwil geht unbehelligt mit. Die Hafenarbeiter ziehen dich an den Knöcheln heraus und legen dich zum Trocknen neben die Heringe auf den Tresen. Den Kessel schreibt der Wirt den Domanern an.",
+          "Am Morgen redet man in jeder Schenke zwischen Bierhafen und Limsa Lominsa über den Plan und über den Shinobi, der durch den Schornstein kam. Oboro bezahlt die Suppe mit seinem letzten Gil. Karasu kennt nun die Gesichter aller drei, und so wenig Mühe musste er sich noch nie geben."
+        ],
+        "title": "Durch den Schornstein",
+        "reason": "Karasu schlüpfte vorbei, seine Schatten stopften dich in eine Fischsuppe"
+      },
+      "fr": {
+        "background": [
+          "C'est Tsubame qui a soutiré le nom à un contrebandier nommé Wolfstan, à l'aide d'une bouteille d'alcool et d'un déguisement dont Oboro refuse encore de parler. Grymuwil, l'homme qui aide Karasu le bec pourpre dans ses affaires, sera ce soir à Port-aux-Ales, et là où va Grymuwil, le corbeau n'est jamais loin. Pour une fois, les chasseurs savent où sera la proie avant la proie elle-même.",
+          "Vous êtes venus par les toits du village de pêcheurs, en passant les gardes et les fumoirs, aussi discrètement que l'exigent les vieux chants de Doma. En bas, dans une arrière-salle, les lampes sont allumées. Oboro donne le signal, Tsubame tire sa lame, et Karasu, qui levait justement une coupe, regarde le plafond avec un ravissement non dissimulé. Il est navré, dit-il, sincèrement, mais quelqu'un de très important attend qu'on le tue. Les volets s'ouvrent, les chauves-souris jaillissent, et de chaque gouttière sortent des ombres impériales. Le corbeau est déjà à moitié dehors."
+        ],
+        "defeat": [
+          "C'est par vous qu'il passe. Tout son plan tient là, et il réussit : chaque ombre que vous frappez est la mauvaise, les chauves-souris s'engouffrent dans votre capuche, et Karasu vous saute par-dessus les épaules comme on enjambe une flaque. Oboro crie. Tsubame crie. Les tuiles glissent, et vous aussi, une ombre pendue à chaque bras, le long du toit et par-dessus le bord.",
+          "Vous n'atterrissez pas dans la rue. Vous atterrissez dans la cheminée de la taverne voisine, qui vous avale à moitié, et les ombres poussent jusqu'à ce que le reste suive. En bas, le patron touille une marmite de soupe de poisson pour quarante débardeurs. D'abord tombe la suie. Puis des bottes. Puis tout le reste de vous, et la soupe gicle partout. Quelqu'un pose sa cuillère. Un autre, après réflexion, tend son bol pour être resservi.",
+          "Perché sur le faîtage, Karasu soulève un peu son masque pour mieux voir. En guise de signature, il laisse tomber après vous une unique plume noire dans le conduit. Puis il s'en va accomplir son meurtre. Grymuwil le suit sans être inquiété. Les débardeurs vous tirent de là par les chevilles et vous étendent sur le comptoir pour sécher, à côté des harengs. Le patron porte la marmite au compte des Domiens.",
+          "Au matin, toutes les tavernes de Port-aux-Ales à Limsa Lominsa parlent du plan, et du shinobi tombé par la cheminée. Oboro paie la soupe avec son dernier gil. Karasu connaît désormais le visage de chacun de vous trois, et jamais il n'a eu si peu d'efforts à faire."
+        ],
+        "title": "Par la cheminée",
+        "reason": "Karasu vous a enjambé, et ses ombres vous ont fourré dans une soupe"
+      },
+      "zh": {
+        "background": [
+          "这个名字是燕从一个叫沃尔夫斯坦的走私贩嘴里套出来的，靠的是一瓶酒和一身装扮，至于那身装扮，胧至今闭口不谈。替红嘴之鸦打点生意的格里姆维尔今晚会到小麦酒港，而格里姆维尔去哪儿，鸦就一定在不远处。难得这一回，猎人比猎物先一步知道了猎物的去向。",
+          "你沿着渔镇的屋顶一路过来，避开哨兵，绕过熏鱼棚，安静得就像多玛古老歌谣里唱的那样。底下一间后屋亮着灯。胧打了手势，燕拔出了刀。鸦正端起杯子，抬头望向天花板，脸上满是由衷的欢喜。他说，真是抱歉，真心抱歉，可是有一位非常重要的人物正等着他去杀呢。窗板猛地弹开，蝙蝠一拥而出，每一条檐沟里都钻出了帝国的影子。鸦已经有半个身子在窗外了。"
+        ],
+        "defeat": [
+          "他选中从你身边溜过去。这就是他的全部计划，而且成了：你砍中的影子个个都是假的，蝙蝠钻进你的兜帽，鸦踩着你的肩膀蹦了过去，像跳过一个水洼。胧在喊，燕在喊。瓦片往下滑，你也跟着滑，两条胳膊上各吊着一个影子，顺着屋坡一路滑出了檐口。",
+          "你没有摔到街上，而是摔进了隔壁酒馆的烟囱，卡在半截，影子们使劲往下推，直到剩下的部分也塞了进去。底下，老板正给四十个码头工人搅着一大锅鱼汤。先掉下来的是煤灰，接着是靴子，然后是你的其余部分，鱼汤溅得满屋都是。有人放下了勺子。另一个想了想，把碗递过去，要求再添一碗。",
+          "鸦坐在屋脊上，把面具往上推了推，好看得更清楚些。作为签名，他往烟囱里丢下一根黑羽毛，随后便去办他的杀人差事了。格里姆维尔悠哉游哉地跟着走了。码头工人攥着你的脚踝把你拔出来，摆在柜台上晾干，旁边是一排鲱鱼。那口锅的钱，老板记在了多玛人的账上。",
+          "到了早上，从小麦酒港到利姆萨·罗敏萨，每家酒馆都在说那个计划，也说那个从烟囱里掉下来的忍者。胧用最后一枚金币赔了鱼汤钱。如今鸦认得你们三个人的脸了，而他还从没干过这么省力的活儿。"
+        ],
+        "title": "从烟囱掉进汤锅",
+        "reason": "鸦从你身边溜走，他的影子们把你塞进了酒馆的鱼汤锅"
+      }
+    }
+  },
+  {
+    "battles": [
+      99
+    ],
+    "note": "The Crow Knows (ninja quest) - Karasu Redbeak at Raincatcher Gully",
+    "text": {
+      "en": {
+        "background": [
+          "When you came back to the dock storehouse, the door was broken and Tsubame was gone. You found her in the trees of Raincatcher Gully, in the hands of Karasu Redbeak, who had taken great pains, he says, to make sure she stayed awake for all of it. He wanted to see one particular look on Oboro's face. He has seen it now.",
+          "Oboro is no longer the calm shinobi who corrected your bows. He has told Tsubame to stand back, he has said what he will do to the crow with his bare hands, and Karasu is laughing with pleasure, because at last he has an opponent worth the trouble. No retreat, no mercy, he announces: the loser dies like a dog, and the winner's story goes on. He forms a sign of summoning, and things with too many teeth crawl out of the circle at his feet. Oboro does not wait. He takes you with him."
+        ],
+        "defeat": [
+          "Oboro fights like a storm, and storms have no eyes. He cuts through the summoned beasts, he cuts through the shadows, and when Karasu steps behind you at the right moment, he very nearly cuts through you. He stops a hair's breadth from your neck. In that breath Karasu's blade finds you from behind. “Thank you,” says the crow, “that was the opening I wanted.” Then he leaves the two of you to each other.",
+          "When Oboro wakes, it is dusk, and he is alone with someone in the clearing. That someone is lying face down, wearing a black coat that is too large, with a red beak tied over the face. Oboro has been dreaming of this sight for years. He does not look closely. He does it properly, the way the elders prescribe for a traitor, and only when he lifts the mask to see the face of the man he hated does he understand what the crow has done.",
+          "Karasu has watched from a branch. He applauds, very softly. Then he takes your gear and wears it on the road to the south, where he is seen at every inn, and lets it be known that the dim one killed his own comrade in a rage. The word reaches Doma before Oboro does. In the village the elders strike the name of their best shinobi from the scroll, and beside it, in small writing, they enter yours, as a warning.",
+          "Tsubame recovers. She burns your coat and buries the mask. Oboro has stopped speaking. And from now on the crow can betray whom he pleases, because no one in Doma will ever again believe the man who hunts him."
+        ],
+        "title": "Wearing the Beak",
+        "reason": "Karasu put his mask on you and let the blinded Oboro do the rest"
+      },
+      "ja": {
+        "background": [
+          "船着場の平屋に戻ると、戸は壊され、ツバメの姿がなかった。見つけたのはレインキャッチャー樹林の木立の中、紅嘴のカラスの手の内だった。最初から最後まで、ちゃんと目を覚ましておいてやったと彼は言う。オボロの顔に浮かぶ、ある表情が見たかったのだ。その表情は、いま見られた。",
+          "オボロはもう、あなたのお辞儀を直してくれた落ち着いた忍びではない。ツバメに下がれと言い、カラスを素手でどうしてやるかを口にした。カラスは歓喜の笑い声を上げる。ようやく骨のある相手ができたのだ。退却なし、情けなし、と彼は宣言する。負けた者は犬のように死に、勝った者の物語は続く。召喚の印を結ぶと、足元の円から歯の多すぎる何かが這い出てきた。オボロは待たない。あなたを連れて飛び込んだ。"
+        ],
+        "defeat": [
+          "オボロは嵐のように戦った。嵐には目がない。喚び出された獣を斬り、影を斬り、カラスがちょうどいい瞬間にあなたの背後へ回り込んだとき、あなたまで斬りかけた。首の皮一枚で刃が止まる。その一呼吸に、カラスの刃が後ろからあなたを捉えた。「ありがとう」とカラスは言った。「欲しかった隙は、それだよ」。そして、ふたりをふたりきりにして去っていった。",
+          "オボロが目覚めたのは夕暮れだった。空き地には、自分ともうひとりしかいない。そのひとりはうつ伏せで、大きすぎる黒い外套を着せられ、顔には紅い嘴の面が結わえつけてある。何年も夢に見てきた光景だった。彼はよく確かめなかった。里の長老が裏切り者に定めたとおりの作法で、きちんとやった。憎んだ男の顔を見ようと面を外したとき、ようやく、カラスが何をしたのかを悟った。",
+          "カラスは枝の上から眺めていた。そっと、拍手をする。それからあなたの装備を身につけて南への街道を下り、宿という宿に顔を出して、言い広めた。鈍いのが怒りに我を忘れて、自分の仲間を殺したのだと。噂は、オボロより先にドマへ着いた。里の長老たちは、いちばんの忍びの名を巻物から消し、その横に小さく、あなたの名を書き入れた。戒めとして。",
+          "ツバメは傷が癒えた。あなたの外套を燃やし、面を埋めた。オボロは口をきかなくなった。そしてこれからは、カラスが誰を裏切ろうと思いのままだ。彼を追う男の言葉を、ドマではもう誰も信じないのだから。"
+        ],
+        "title": "嘴をかぶせられて",
+        "reason": "カラスに面と外套を着せられ、怒り狂ったオボロの刃を受けた"
+      },
+      "de": {
+        "background": [
+          "Als du zum Bootshaus zurückkamst, war die Tür eingeschlagen und Tsubame verschwunden. Du hast sie zwischen den Bäumen der Regenfänger-Rinne gefunden, in den Händen von Karasu Rotschnabel, der sich, wie er sagt, große Mühe gegeben hat, dass sie bei allem hellwach blieb. Er wollte einen ganz bestimmten Ausdruck auf Oboros Gesicht sehen. Jetzt sieht er ihn.",
+          "Oboro ist nicht mehr der ruhige Shinobi, der deine Verbeugungen korrigiert hat. Er hat Tsubame befohlen zurückzutreten, er hat gesagt, was er mit bloßen Händen aus der Krähe machen wird, und Karasu lacht vor Vergnügen, denn endlich hat er einen Gegner, der die Mühe lohnt. Kein Rückzug, keine Gnade, verkündet er: Wer verliert, stirbt wie ein Hund, und die Geschichte des Siegers geht weiter. Er formt ein Zeichen der Beschwörung, und aus dem Kreis zu seinen Füßen kriechen Wesen mit zu vielen Zähnen. Oboro wartet nicht. Er nimmt dich mit."
+        ],
+        "defeat": [
+          "Oboro kämpft wie ein Sturm, und ein Sturm hat keine Augen. Er schneidet durch die beschworenen Bestien, er schneidet durch die Schatten, und als Karasu im richtigen Moment hinter dich tritt, schneidet er beinahe durch dich. Eine Haaresbreite vor deinem Hals hält er an. In diesem Atemzug findet dich Karasus Klinge von hinten. „Danke“, sagt die Krähe. „Genau diese Lücke wollte ich.“ Dann überlässt er euch beide einander.",
+          "Als Oboro erwacht, ist es Dämmerung, und er ist mit jemandem allein auf der Lichtung. Dieser Jemand liegt auf dem Bauch, trägt einen schwarzen Mantel, der zu groß ist, und vor dem Gesicht ist ein roter Schnabel festgebunden. Seit Jahren träumt Oboro von diesem Anblick. Er sieht nicht genau hin. Er tut es ordentlich, so wie die Ältesten es für einen Verräter vorschreiben, und erst als er die Maske hebt, um dem Mann ins Gesicht zu sehen, den er gehasst hat, begreift er, was die Krähe getan hat.",
+          "Karasu hat von einem Ast aus zugesehen. Er klatscht, ganz leise. Dann zieht er deine Ausrüstung an und trägt sie die Straße nach Süden hinab, wo man ihn in jeder Herberge sieht, und verbreitet, der Dummkopf habe im Zorn den eigenen Gefährten erschlagen. Die Nachricht erreicht Doma vor Oboro. Im Dorf streichen die Ältesten den Namen ihres besten Shinobi aus der Rolle, und daneben tragen sie, klein, deinen ein, als Mahnung.",
+          "Tsubame wird gesund. Sie verbrennt deinen Mantel und vergräbt die Maske. Oboro spricht nicht mehr. Und von nun an kann die Krähe verraten, wen sie will, denn in Doma wird niemand mehr dem Mann glauben, der sie jagt."
+        ],
+        "title": "Unter dem Schnabel",
+        "reason": "Karasu setzte dir seine Maske auf, Oboros Zorn tat den Rest"
+      },
+      "fr": {
+        "background": [
+          "À votre retour à l'entrepôt du quai, la porte était enfoncée et Tsubame avait disparu. Vous l'avez trouvée sous les arbres de la Ravine des Cueillepluies, entre les mains de Karasu le bec pourpre, qui s'était donné beaucoup de peine, dit-il, pour qu'elle reste bien éveillée du début à la fin. Il voulait voir une expression bien précise sur le visage d'Oboro. Il la voit maintenant.",
+          "Oboro n'est plus le shinobi calme qui corrigeait vos révérences. Il a ordonné à Tsubame de reculer, il a dit ce qu'il ferait du corbeau de ses propres mains, et Karasu rit de plaisir, car il a enfin un adversaire qui en vaut la peine. Ni retraite, ni pitié, annonce-t-il : le vaincu mourra comme un chien, et l'histoire du vainqueur continuera. Il forme un signe d'invocation, et du cercle à ses pieds rampent des choses qui ont trop de dents. Oboro n'attend pas. Il vous entraîne avec lui."
+        ],
+        "defeat": [
+          "Oboro se bat comme une tempête, et une tempête n'a pas d'yeux. Il tranche les bêtes invoquées, il tranche les ombres, et quand Karasu passe derrière vous au bon moment, il manque de vous trancher aussi. Il s'arrête à un cheveu de votre cou. Pendant ce souffle, la lame de Karasu vous trouve par-derrière. « Merci, dit le corbeau. C'est exactement l'ouverture que je voulais. » Puis il vous laisse tous les deux en tête à tête.",
+          "Quand Oboro se réveille, c'est le crépuscule, et il est seul dans la clairière avec quelqu'un. Ce quelqu'un gît face contre terre, vêtu d'un manteau noir trop grand, un bec rouge attaché sur le visage. Voilà des années qu'Oboro rêve de cette vision. Il ne regarde pas de près. Il fait les choses dans les règles, comme les anciens le prescrivent pour un traître, et ce n'est qu'en soulevant le masque pour voir le visage de l'homme qu'il haïssait qu'il comprend ce qu'a fait le corbeau.",
+          "Karasu a tout observé depuis une branche. Il applaudit, très doucement. Puis il revêt votre équipement et le porte sur la route du sud, se montre dans chaque auberge, et fait savoir que le lourdaud a tué son propre compagnon dans un accès de rage. La nouvelle atteint Doma avant Oboro. Au village, les anciens rayent du rouleau le nom de leur meilleur shinobi et inscrivent le vôtre à côté, en petits caractères, pour l'exemple.",
+          "Tsubame guérit. Elle brûle votre manteau et enterre le masque. Oboro ne parle plus. Et désormais, le corbeau peut trahir qui bon lui semble, car à Doma, plus personne ne croira l'homme qui le traque."
+        ],
+        "title": "Sous le bec",
+        "reason": "Karasu vous a mis son masque et laissé la rage d'Oboro faire le reste"
+      },
+      "zh": {
+        "background": [
+          "你回到码头小屋时，门被砸破了，燕不见了。你在接雨草树林的林子里找到了她，落在红嘴之鸦手中。他说，为了让她从头到尾都清醒着，他可是费了好大的心思。他想在胧的脸上看到一种特别的表情，现在他看到了。",
+          "胧已经不再是那个替你纠正鞠躬姿势的沉稳忍者了。他让燕退后，说出了要怎样徒手收拾这只乌鸦。鸦乐得哈哈大笑，他终于有了一个值得费工夫的对手。不许撤退，没有慈悲，他宣布：输的人像狗一样死去，赢的人，故事继续。他结出召唤之印，脚下的法阵里爬出一群牙齿多得过分的东西。胧没有等，拉着你一起冲了上去。"
+        ],
+        "defeat": [
+          "胧打起来像一场暴风，而暴风是没有眼睛的。他斩开召唤来的野兽，斩开影子，就在鸦恰好闪到你身后的那一刻，他险些连你也斩开。刀锋停在离你脖子一根头发远的地方。就在这一口气的工夫，鸦的刀从背后找上了你。“谢啦，”乌鸦说，“我要的就是这个破绽。”然后他留下你们两个，走了。",
+          "胧醒来时已是黄昏，林间空地上只有他和另一个人。那人脸朝下趴着，身上套着一件大得不合身的黑外套，脸上绑着一副红嘴面具。这幅景象，胧做梦都梦了好多年。他没有仔细看。他按照长老们为叛徒定下的规矩，一丝不苟地做完了，直到揭开面具，想看一看那张恨了多年的脸，他才明白乌鸦干了什么。",
+          "鸦一直坐在树枝上看着，轻轻地鼓了鼓掌。随后他换上你的装备，一路往南，在每家客栈露脸，四处散播说，那个笨蛋一怒之下杀了自己的同伴。消息比胧先一步到了多玛。村里的长老们把他们最优秀的忍者的名字从卷轴上划去，又在旁边用小字添上了你的名字，以儆效尤。",
+          "燕的伤好了。她烧掉你的外套，埋了那副面具。胧再也不说话了。从此以后，乌鸦想出卖谁就出卖谁，因为在多玛，再也没有人会相信那个追捕他的人。"
+        ],
+        "title": "戴上鸦嘴",
+        "reason": "鸦给你套上他的面具，让盛怒的胧替他收了尾"
+      }
+    }
+  },
+  {
+    "battles": [
+      100
+    ],
+    "note": "Master and Student (ninja quest) - Gekkai the Blind at Candlekeep Quay",
+    "text": {
+      "en": {
+        "background": [
+          "Before he died, Karasu named a place: Candlekeep Quay, at dawn. Oboro went there alone, meaning to learn the truth or die of it, and Tsubame and you followed, because neither of you would let him. At first light a small private ship comes in under imperial colors, and down the gangplank walks the commander of a Garlean spy unit, an old man with his eyes closed. It is Master Gekkai, whom Oboro buried in Doma years ago.",
+          "He is not ashamed. He explains it as one explains a lesson to slow pupils: a village of shinobi exists to protect itself, Doma was too weak to be worth serving, and so he chose a stronger master and kept his village safe while the rest of the country burned. Oboro's revenge strikes him as tedious. He did not teach that. Now Oboro draws his blade, Tsubame stands at his side, and the blind man turns his face toward you, the stranger, and smiles a little. You make too much noise, he says."
+        ],
+        "defeat": [
+          "Gekkai does not need eyes. He listens to your breathing, your boots on the planks, the blood in your ears, and he is always where the sound is going to be. Oboro and Tsubame fall to signs that they thought were legends. You last longest, because you are the loudest. When you finally go down on the quay, he puts the sole of his foot on your chest to feel whether it is still moving, and nods, satisfied, when it slows.",
+          "The tide is turning, and the ship must catch it. His men are bringing out crates, and the gangplank is too short to reach from the quay to the deck. Gekkai listens to the water, takes two steps, and lays you across the gap like a plank, chest to the sky, arms hanging. He walks aboard over you first, with a light step, and then his men follow with the crates. Each crate is heavier than the last. Behind them they bring Oboro and Tsubame, tied up, and they too must walk over you.",
+          "When the ship casts off, somebody kicks you into the harbor. The quay guard Zahrmerl fishes you out with a hook and writes in his book: one adventurer, wet, no papers. He saw nothing, he says. He was told to see nothing.",
+          "In the village in the East a master returns, with two pupils who were too stubborn, for the Empire's examination rooms. The shinobi there bow very low to him. The art of hidden things has found a new patron, and there is nobody left in Eorzea who knows what Doma lost that morning on a quay in Lower La Noscea."
+        ],
+        "title": "The Gangplank",
+        "reason": "Gekkai laid you across the gap and walked his prisoners aboard over you"
+      },
+      "ja": {
+        "background": [
+          "カラスは死に際に、ひとつの場所を言い残した。キャンドルキープ埠頭、夜明け。オボロは真実を知るか、さもなくば死ぬつもりで、ひとりで向かった。ツバメとあなたは、そうはさせまいと後を追った。朝の光とともに、帝国旗を掲げた小さな船が入ってくる。渡り板を下りてきたのは帝国の諜報部隊の長、目を閉じた老人だった。何年も前、オボロがドマで弔ったはずの師、ゲッカイである。",
+          "恥じる様子もない。物分かりの悪い弟子に講義をするように、彼は説明した。忍びの里は里を守るためにある。ドマは仕えるに値しないほど弱かった。だから強い主を選び、国が焼けるあいだも里だけは守り抜いた。オボロの復讐は、彼には退屈に思えるらしい。そんなことは教えていない、と。オボロが刃を抜き、ツバメが傍らに立つ。盲いた老人は、よそ者であるあなたのほうへ顔を向け、少しだけ笑った。おぬしは、音が多すぎる。"
+        ],
+        "defeat": [
+          "ゲッカイに目は要らない。息遣いを聞き、板を踏む靴を聞き、耳の中の血を聞いて、音が向かう先にいつも先回りしている。オボロとツバメは、伝説だと思っていた印に倒された。いちばん長く粘ったのはあなただ。いちばん音が大きかったからである。ついに埠頭に倒れると、老人は足裏をあなたの胸に載せ、まだ動いているかを確かめ、動きが緩くなると満足げに頷いた。",
+          "潮が変わる。船はそれに乗らねばならない。部下たちが木箱を運び出していたが、渡り板が短く、岸壁から甲板まで届かない。ゲッカイは水音を聞き、二歩進んで、あなたを板の代わりに隙間へ渡した。胸を空に向け、腕を垂らしたまま。まず本人が軽い足取りであなたの上を渡り、部下が木箱を抱えて続く。木箱は、ひとつごとに重くなった。最後に、縛られたオボロとツバメが連れてこられ、ふたりもまた、あなたの上を歩かされた。",
+          "船が舫いを解くと、誰かがあなたを港へ蹴り落とした。埠頭の警備兵ザルメルが鉤で引き上げ、帳面に書きつける。冒険者一名、濡れている、身元証明なし。何も見ていない、と彼は言う。何も見るなと言われたのだ。",
+          "東の里に、師が帰ってきた。強情すぎたふたりの弟子を、帝国の取り調べ部屋へ届けるために。里の忍びたちは深々と頭を下げる。隠れた技は新しい後ろ盾を得た。あの朝、低地ラノシアの埠頭でドマが何を失ったのか、エオルゼアにはもう知る者がいない。"
+        ],
+        "title": "渡り板",
+        "reason": "ゲッカイに渡り板代わりに渡され、捕虜を連れた一行に踏まれた"
+      },
+      "de": {
+        "background": [
+          "Bevor er starb, nannte Karasu einen Ort: Kerzenwacht-Kai, im Morgengrauen. Oboro ging allein dorthin, entschlossen, die Wahrheit zu erfahren oder daran zu sterben, und Tsubame und du seid ihm gefolgt, weil keiner von euch es zulassen wollte. Im ersten Licht läuft ein kleines privates Schiff unter kaiserlicher Flagge ein, und über die Planke kommt der Befehlshaber einer garleischen Spionageeinheit, ein alter Mann mit geschlossenen Augen. Es ist Meister Gekkai, den Oboro vor Jahren in Doma begraben hat.",
+          "Er schämt sich nicht. Er erklärt es, wie man begriffsstutzigen Schülern eine Lektion erklärt: Ein Dorf der Shinobi existiert, um sich selbst zu schützen, Doma war zu schwach, um ihm zu dienen, also wählte er einen stärkeren Herrn und hielt sein Dorf sicher, während das übrige Land brannte. Oboros Rache findet er ermüdend. Das habe er ihn nicht gelehrt. Nun zieht Oboro die Klinge, Tsubame tritt an seine Seite, und der Blinde wendet sein Gesicht dir zu, dem Fremden, und lächelt ein wenig. Du machst zu viel Lärm, sagt er."
+        ],
+        "defeat": [
+          "Gekkai braucht keine Augen. Er hört deinen Atem, deine Stiefel auf den Planken, das Blut in deinen Ohren, und er ist immer dort, wo das Geräusch gleich sein wird. Oboro und Tsubame fallen unter Zeichen, die sie für Legenden hielten. Du hältst am längsten durch, weil du am lautesten bist. Als du endlich auf dem Kai liegst, setzt er dir die Fußsohle auf die Brust, um zu fühlen, ob sie sich noch bewegt, und nickt zufrieden, als sie langsamer wird.",
+          "Die Flut kehrt, und das Schiff muss sie nutzen. Seine Männer schleppen Kisten heran, und die Planke ist zu kurz, um vom Kai bis aufs Deck zu reichen. Gekkai lauscht dem Wasser, macht zwei Schritte und legt dich über die Lücke wie ein Brett, die Brust zum Himmel, die Arme hängend. Er geht als Erster über dich an Bord, mit leichtem Schritt, dann folgen seine Männer mit den Kisten. Jede Kiste ist schwerer als die vorige. Zuletzt bringen sie Oboro und Tsubame, gefesselt, und auch die beiden müssen über dich gehen.",
+          "Als das Schiff ablegt, tritt dich jemand ins Hafenbecken. Der Kaiwächter Zahrmerl fischt dich mit einem Haken heraus und schreibt in sein Buch: ein Abenteurer, nass, keine Papiere. Er habe nichts gesehen, sagt er. Man hat ihm gesagt, er solle nichts sehen.",
+          "Im Dorf im Osten kehrt ein Meister heim, mit zwei Schülern, die zu starrsinnig waren, für die Verhörräume des Kaiserreichs. Die Shinobi dort verneigen sich tief vor ihm. Die Kunst der verborgenen Dinge hat einen neuen Gönner gefunden, und in Eorzea gibt es niemanden mehr, der weiß, was Doma an jenem Morgen auf einem Kai im unteren La Noscea verloren hat."
+        ],
+        "title": "Die Planke",
+        "reason": "Gekkai legte dich über die Lücke und führte seine Gefangenen über dich"
+      },
+      "fr": {
+        "background": [
+          "Avant de mourir, Karasu a nommé un lieu : le Quai de la Torche, à l'aube. Oboro y est allé seul, décidé à connaître la vérité ou à en mourir, et Tsubame et vous l'avez suivi, parce qu'aucun de vous ne l'aurait laissé faire. Aux premières lueurs, un petit navire privé entre au port sous pavillon impérial, et sur la passerelle descend le commandant d'une unité d'espionnage garlemaldaise, un vieillard aux yeux clos. C'est maître Gekkai, qu'Oboro a enterré à Doma il y a des années.",
+          "Il n'a pas honte. Il explique, comme on reprend une leçon pour des élèves lents : un village de shinobis existe pour se protéger lui-même, Doma était trop faible pour mériter qu'on la serve, il a donc choisi un maître plus fort et gardé son village à l'abri tandis que le reste du pays brûlait. La vengeance d'Oboro l'ennuie. Ce n'est pas ce qu'il lui a appris. Oboro tire sa lame, Tsubame se place à ses côtés, et l'aveugle tourne son visage vers vous, l'étranger, avec un léger sourire. Vous faites trop de bruit, dit-il."
+        ],
+        "defeat": [
+          "Gekkai n'a pas besoin d'yeux. Il écoute votre souffle, vos bottes sur les planches, le sang dans vos oreilles, et il se trouve toujours là où le bruit va naître. Oboro et Tsubame tombent sous des signes qu'ils croyaient légendaires. Vous tenez le plus longtemps, parce que c'est vous qui faites le plus de bruit. Quand vous vous effondrez enfin sur le quai, il pose la plante du pied sur votre poitrine pour sentir si elle bouge encore, et hoche la tête, satisfait, quand le mouvement ralentit.",
+          "La marée tourne, et le navire doit en profiter. Ses hommes apportent des caisses, et la passerelle est trop courte pour aller du quai au pont. Gekkai écoute l'eau, fait deux pas et vous pose en travers du vide comme une planche, la poitrine vers le ciel, les bras pendants. Il monte à bord le premier en passant sur vous, d'un pas léger, puis ses hommes suivent avec les caisses. Chacune est plus lourde que la précédente. En dernier, on amène Oboro et Tsubame, ligotés, et eux aussi doivent vous marcher dessus.",
+          "Quand le navire largue les amarres, quelqu'un vous pousse du pied dans le bassin. Le garde du quai, Zahrmerl, vous repêche avec une gaffe et note dans son registre : un aventurier, mouillé, sans papiers. Il n'a rien vu, dit-il. On lui a demandé de ne rien voir.",
+          "Au village de l'Est rentre un maître, avec deux élèves trop entêtés, destinés aux salles d'interrogatoire de l'Empire. Les shinobis de là-bas s'inclinent très bas devant lui. L'art des choses cachées s'est trouvé un nouveau protecteur, et il ne reste personne en Éorzéa pour savoir ce que Doma a perdu ce matin-là, sur un quai de Basse-Noscea."
+        ],
+        "title": "La passerelle",
+        "reason": "Gekkai vous jette en travers du vide et fait passer ses prisonniers sur vous"
+      },
+      "zh": {
+        "background": [
+          "鸦临死前说出了一个地方：守炬埠头，黎明时分。胧打算独自前往，要么弄清真相，要么死在那里；燕和你都不肯放任他，便跟了上去。天光初现，一艘挂着帝国旗帜的小型私船驶进港口，从跳板上走下来的是帝国谍报部队的首领，一个闭着双眼的老人。他就是月海，胧多年前在多玛亲手埋葬了的师父。",
+          "他毫无愧色，像是给几个领悟力差的学生讲课一样解释道：忍村的存在是为了保护忍村，多玛太弱，不值得效忠，所以他另择强主，在整个国家烧成一片的时候保住了村子。胧的复仇在他看来无聊至极，他可没教过这种东西。胧拔出刀来，燕站到他身旁，那个盲眼老人却把脸转向你这个外人，微微一笑。你的声音太吵了，他说。"
+        ],
+        "defeat": [
+          "月海用不着眼睛。他听你的呼吸，听你踩在木板上的靴子，听你耳朵里的血流，总是抢先一步出现在声音将要响起的地方。胧和燕倒在了他们原以为只存在于传说中的印下。你撑得最久，因为你最吵。等你终于倒在埠头上，他把脚掌按在你胸口，感觉它还动不动，等起伏慢下来，便满意地点了点头。",
+          "潮水要转了，船得赶上这一潮。他的手下正往外搬木箱，可跳板太短，够不着从码头到甲板的距离。月海听了听水声，走上两步，把你横着架在那道空隙上，当作一块木板，胸口朝天，两臂垂着。他自己先脚步轻盈地踩着你登了船，手下扛着木箱跟在后面，一箱比一箱沉。最后被押上来的是五花大绑的胧和燕，他们也得从你身上走过去。",
+          "船解缆离岸时，有人一脚把你踢进了港里。埠头的警备兵扎尔梅尔用钩子把你捞上来，在本子上写道：冒险者一名，湿透，无身份证明。他说他什么都没看见。上头吩咐过，让他什么都别看见。",
+          "东方的那个村子里，一位师父回来了，带着两个太过固执的弟子，准备送进帝国的审讯室。村里的忍者们对他深深鞠躬。隐秘之术找到了新的靠山，而在艾欧泽亚，再也没有人知道，那天早上，在拉诺西亚低地的一座码头上，多玛失去了什么。"
+        ],
+        "title": "人肉跳板",
+        "reason": "月海把你横架在船边当跳板，押着俘虏从你身上走了过去"
+      }
+    }
+  }
+]

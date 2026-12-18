@@ -1,0 +1,357 @@
+[
+  {
+    "battles": [2147513799],
+    "note": "AAC Cruiserweight M4 - Howling Blade (Retsarra), title match with a wager: the loser retires",
+    "text": {
+      "en": {
+        "background": [
+          "The Brute Bomber is dead. The souls he poured into himself ate what was left of his own, and his oldest friend, the cruiserweight champion called the Howling Blade, came to the construction site only in time to mourn. Then he told you calmly that he has the same sickness, and that he means to go on fighting until it takes him too. He owes the president that much, he says.",
+          "Yaana would not accept it. With Honey B. Lovely's help and a crowd that was partly hired, she maneuvered him into a wager in front of all Alexandria: the title match against you, and whoever loses retires for good. He agreed because he does not lose. On the Hunter's Ring, among islands floating on the wind, the lone wolf draws his blade of light, with the soul of Fenrir behind his eyes, and nods to you like an honest man."
+        ],
+        "defeat": [
+          "He fights cleanly. That is the worst of it. No cheap blows, no gloating, only speed: the wind turns and he is already behind you, the island tips and he is already there, and every time you think you have him, there is only a howl where he was. When you fall from the edge of the last island, he catches you by the wrist and pulls you back up so that you do not drop into the void. Then he lets you go down on the boards, where it is allowed.",
+          "The referee counts to ten. The crowd counts along, loudly, and at ten it begins to howl, all of them, fifty thousand throats, in honor of their champion. He does not raise his arms. He kneels beside you and asks if you can stand. You cannot. He waits until they bring the stretcher, and as they carry you past him he takes your gloves off himself, according to custom, and hangs them on the ring post. The bell rings ten times. It is the ceremony for fighters who will not be coming back.",
+          "Yaana stands in the corner with the towel still in her hands. The wager was her idea, and it held: you are out, and he is in, for life, and his life will not be long. You see him on every screen in the months that follow, faster each time and paler each time, until one night he does not get up again, and Metem's voice breaks on the air. Eutrope, wherever she is, hears of it from a screen as well. Your gloves are still hanging on the post."
+        ],
+        "title": "Gloves on the Post",
+        "reason": "The Howling Blade won the wager cleanly; you retired, he fought on"
+      },
+      "ja": {
+        "background": [
+          "ブルートボンバーは死んだ。注ぎ込んだ魂たちが、彼自身の魂の残りを食い尽くしたのだ。建設区域に駆けつけた幼馴染のクルーザー級王者、ハウリングブレードは、悼むことしかできなかった。それから静かに告げた。自分も同じ病に冒されている。それでも、病に連れていかれるまで戦い続けるつもりだ、と。オーナーへの恩義がある、と彼は言う。",
+          "ヤーナは納得しなかった。ハニー・B・ラブリーの力を借り、半分は仕込みの観客を使って、アレクサンドリアじゅうが見守る前で彼に賭けを呑ませた。あなたとのタイトルマッチ。負けたほうは引退する。負けることのない男は、それを受けた。リング・オブ・ウルフ、風に浮かぶ島々の上で、孤高の狼は光の剣を抜く。瞳の奥にはフェンリルの魂。そして正直者らしく、あなたに一礼した。"
+        ],
+        "defeat": [
+          "彼の戦いはきれいだった。それがいちばん堪えた。卑怯な手も、勝ち誇る素振りもない。あるのは速さだけだ。風向きが変わればもう背後にいて、島が傾けばもうそこにいる。捉えたと思うたび、彼のいた場所には遠吠えだけが残った。最後の島の縁から落ちかけたあなたの手首を、彼は掴んで引き上げた。虚空へ落ちないように。それから、倒れてもいい板の上へ、そっと放した。",
+          "審判が十まで数える。客席も声を揃えて数え、十に届くと、五万の喉が一斉に遠吠えを上げた。王者への敬意だ。彼は両腕を上げなかった。あなたの傍らに膝をつき、立てるかと尋ねる。立てなかった。担架が来るまで待ち、運ばれていくあなたから、しきたりどおり自分の手で手袋を外し、リングの柱に掛けた。鐘が十回鳴る。もう戻らない闘士のための儀式だ。",
+          "ヤーナはタオルを握ったまま、コーナーに立ち尽くしていた。賭けは彼女の発案で、約束は守られた。あなたは去り、彼は残る。生涯をかけて。そしてその生涯は、長くない。それから数か月、あなたはあらゆる画面で彼を見た。試合のたびに速く、試合のたびに青白くなり、ある夜、彼はもう起き上がらなかった。メテムの声が、放送の途中でかすれた。どこかにいるユトロープも、それを画面で知ることになる。柱には、あなたの手袋がまだ掛かっている。"
+        ],
+        "title": "柱に掛かった手袋",
+        "reason": "ハウリングブレードとの賭けに敗れ、あなたは引退し、彼は戦い続けた"
+      },
+      "de": {
+        "background": [
+          "Brutalo Bomber ist tot. Die Seelen, die er in sich hineingepumpt hat, haben den Rest der eigenen aufgezehrt, und sein ältester Freund, der Schwergewichtsmeister, den man Heulende Klinge nennt, kam nur noch rechtzeitig zum Trauern auf die Baustelle. Danach sagte er dir ruhig, dass er dieselbe Krankheit habe und weiterkämpfen wolle, bis sie auch ihn holt. Das schulde er dem Präsidenten.",
+          "Yaana wollte das nicht hinnehmen. Mit Hilfe von Suzie Summ Honigsüß und einem zum Teil bezahlten Publikum hat sie ihn vor ganz Alexandria in eine Wette gelockt: der Titelkampf gegen dich, und wer verliert, tritt für immer zurück. Er hat zugestimmt, weil er nicht verliert. Im Wolfsring, zwischen Inseln, die im Wind schweben, zieht der einsame Wolf seine Lichtklinge, die Seele Fenrirs hinter den Augen, und nickt dir zu wie ein ehrlicher Mann."
+        ],
+        "defeat": [
+          "Er kämpft sauber. Das ist das Schlimmste daran. Keine billigen Schläge, kein Hohn, nur Geschwindigkeit: Der Wind dreht, und er ist schon hinter dir; die Insel kippt, und er ist schon da; und jedes Mal, wenn du ihn zu haben glaubst, ist dort, wo er war, nur noch ein Heulen. Als du über den Rand der letzten Insel fällst, fängt er dich am Handgelenk und zieht dich hoch, damit du nicht in die Leere stürzt. Dann lässt er dich auf die Planken sinken, wo es erlaubt ist.",
+          "Der Ringrichter zählt bis zehn. Das Publikum zählt laut mit, und bei zehn beginnt es zu heulen, alle, fünfzigtausend Kehlen, zu Ehren ihres Meisters. Er reißt nicht die Arme hoch. Er kniet sich neben dich und fragt, ob du aufstehen kannst. Du kannst nicht. Er wartet, bis die Trage kommt, und als man dich an ihm vorbeiträgt, zieht er dir nach altem Brauch selbst die Handschuhe aus und hängt sie an den Ringpfosten. Die Glocke schlägt zehnmal. Das ist die Zeremonie für Kämpfer, die nicht wiederkommen.",
+          "Yaana steht in der Ecke, das Handtuch noch in der Hand. Die Wette war ihre Idee, und sie gilt: Du bist draußen, und er bleibt drin, ein Leben lang, und sein Leben wird nicht lang sein. In den folgenden Monaten siehst du ihn auf jedem Schirm, jedes Mal schneller und jedes Mal blasser, bis er eines Nachts nicht wieder aufsteht und Metems Stimme mitten in der Sendung bricht. Auch Eutrope, wo immer sie ist, erfährt es von einem Bildschirm. Deine Handschuhe hängen noch am Pfosten."
+        ],
+        "title": "Handschuhe am Pfosten",
+        "reason": "Heulende Klinge gewann die Wette sauber; du gehst, er kämpft weiter"
+      },
+      "fr": {
+        "background": [
+          "Brute Bomber est mort. Les âmes qu'il s'est injectées ont dévoré ce qui restait de la sienne, et son plus vieil ami, le champion des poids lourds-légers surnommé Howling Blade, n'est arrivé sur le chantier qu'à temps pour le pleurer. Puis il vous a dit calmement qu'il souffre du même mal et qu'il compte se battre jusqu'à ce qu'il l'emporte à son tour. Il doit bien cela au propriétaire, dit-il.",
+          "Yaana a refusé de l'accepter. Avec l'aide de Honey B. Lovely et d'un public en partie payé, elle l'a poussé à parier devant tout Alexandrie : le match pour le titre contre vous, et le perdant se retire pour de bon. Il a accepté, parce qu'il ne perd pas. Sur le Ring du Champion lupin, parmi des îlots qui flottent au vent, le loup solitaire tire sa lame de lumière, l'âme de Fenrir derrière les yeux, et vous salue d'un signe de tête, en honnête homme."
+        ],
+        "defeat": [
+          "Il se bat proprement. C'est le pire. Pas de coups bas, pas de fanfaronnade, seulement la vitesse : le vent tourne, et il est déjà dans votre dos ; l'îlot bascule, et il est déjà là ; et chaque fois que vous croyez le tenir, il ne reste qu'un hurlement à l'endroit où il était. Quand vous tombez du bord du dernier îlot, il vous rattrape par le poignet et vous remonte pour que vous ne chutiez pas dans le vide. Puis il vous laisse retomber sur les planches, là où c'est permis.",
+          "L'arbitre compte jusqu'à dix. Le public compte avec lui, à pleine voix, et à dix il se met à hurler, tout entier, cinquante mille gorges, en l'honneur de son champion. Il ne lève pas les bras. Il s'agenouille près de vous et demande si vous pouvez vous lever. Vous ne pouvez pas. Il attend le brancard et, quand on vous porte devant lui, il vous retire lui-même vos gants, selon l'usage, et les accroche au poteau du ring. La cloche sonne dix coups. C'est la cérémonie des combattants qui ne reviendront pas.",
+          "Yaana reste dans le coin, la serviette encore à la main. Le pari était son idée, et il tient : vous êtes dehors, et lui dedans, pour la vie, et sa vie ne sera pas longue. Les mois suivants, vous le voyez sur tous les écrans, chaque fois plus rapide et chaque fois plus pâle, jusqu'au soir où il ne se relève pas et où la voix de Metem se brise à l'antenne. Eutrope, où qu'elle soit, l'apprend elle aussi par un écran. Vos gants pendent toujours au poteau."
+        ],
+        "title": "Les gants au poteau",
+        "reason": "Howling Blade a gagné le pari à la loyale : vous partez, lui continue"
+      },
+      "zh": {
+        "background": [
+          "野蛮爆弹死了。他灌进体内的那些灵魂，把他自己剩下的灵魂吃得一干二净。他的发小，被称为剑嚎的中量级冠军，赶到工地时只来得及送他最后一程。随后，他平静地告诉你，自己也得了同样的病，而他打算一直战斗下去，直到病把他也带走。他说，这是他欠老板的。",
+          "亚纳不肯接受。她借蜂蜂小甜心之力，又安插了一部分托儿，当着全亚历山德里亚的面，把他引进了一场赌约：与你的冠军赛，输的人永远退役。他答应了，因为他不会输。在独狼格斗场上，在风中漂浮的一座座小岛之间，孤高的独狼拔出光剑，眼底燃着芬里尔的灵魂，像个正直的人那样，朝你点了点头。"
+        ],
+        "defeat": [
+          "他打得光明磊落，这才最叫人难受。没有阴招，没有炫耀，只有快：风向一变，他已经到了你身后；小岛一斜，他已经在那里了；每当你以为抓住了他，他原来站的地方只剩一声狼嚎。你从最后一座小岛的边缘滑下去时，他抓住你的手腕，把你拉了回来，不让你坠入虚空。然后，他才让你倒在允许倒下的擂台木板上。",
+          "裁判数到十。观众跟着大声数，数到十，全场开始嚎叫，五万个喉咙一起，向他们的冠军致敬。他没有举起双臂，而是跪在你身边，问你还能不能站起来。你站不起来。他一直等到担架来，抬着你经过他面前时，他按照惯例，亲手摘下你的手套，挂在擂台柱上。钟声敲了十下，这是送别再也不会回来的斗士的仪式。",
+          "亚纳站在角落里，手里还攥着毛巾。赌约是她提的，而它算数：你出局了，他留下来，一辈子，而他的一辈子不会太长。接下来几个月，你在每一块屏幕上看着他，一场比一场快，一场比一场苍白，直到某天夜里，他再也没有站起来，梅特莫的声音在直播里哽住了。尤特萝普无论身在何处，也是从屏幕上得知的。你的手套，还挂在那根柱子上。"
+        ],
+        "title": "挂在柱上的手套",
+        "reason": "剑嚎光明正大地赢下赌约，你退役了，他却一直打到了最后"
+      }
+    }
+  },
+  {
+    "battles": [2147513802],
+    "note": "AAC Heavyweight M1 - Vamp Fatale, sadistic heel with the soul of a desmodont, a ring full of saws. Kept to life-draining showmanship.",
+    "text": {
+      "en": {
+        "background": [
+          "You are champion of two divisions now, and you have made enemies above you. The president has begun to fight dirty off the screen, and Yaana's sisters are in his hands. All you can do to reach them is keep climbing. The heavyweights use the strongest souls the Arcadion keeps, and the first of them has asked for you personally.",
+          "Vamp Fatale draws the life out of her opponents with the soul of a desmodont and does not trouble to hide how much she enjoys it. Her ring is a chamber of horrors: wheels, blades and saws that the stagehands oil before every bout. Her fans dress in black and bring their own goblets. She looks you over from the top rope as one looks over a vintage, and sends for a glass."
+        ],
+        "defeat": [
+          "The saws are only the start. She leaves them to circle while she drifts above you on her wings, and every time you dodge one you dodge it into her reach, and every time she touches you something drains out of you like water from a cracked jug, and into her. She grows brighter. You grow heavier. By the time your knees give, she is laughing on two voices at once, hers and something that is not quite yours.",
+          "She draws off the rest into a crystal goblet and holds it to the light for the cameras. The color, she says, is disappointing; the body, frankly thin. She drinks to the audience anyway. Then the stagehands strap you to her great spinning wheel, and for the closing number she throws her little knives around your outline while it turns, each one a finger's breadth from your ears, your hands, your boots, and the audience counts them aloud until there are forty and the wheel is a halo of steel with nothing in its middle that moves.",
+          "You are left on the wheel for the interval so that the fans can have pictures taken with you. One of them drapes his cape around your shoulders. Another holds up your arm and waves it. Yaana does not see any of this; she is sitting in a corridor with her head in her hands, because the rescue her friends had planned for tonight depended on your bout lasting longer than it did. Somewhere in the tower a door that was about to open is locked again."
+        ],
+        "title": "Disappointing Vintage",
+        "reason": "Vamp Fatale drank your strength by the glass, then hung you on her wheel"
+      },
+      "ja": {
+        "background": [
+          "あなたはふたつの階級の王者となり、上には敵ができた。オーナーは画面の外で汚い手を使い始め、ヤーナの姉妹はその手に落ちている。彼女たちに手を届かせるには、勝ち上がり続けるしかない。ヘビー級の闘士たちは、アルカディアが保管する中でも最強の魂を使う。その最初のひとりが、あなたを名指しで指名してきた。",
+          "ヴァンプ・ファタールは、吸血蝙蝠の魂で対戦相手から生気を吸い上げ、それを楽しんでいることを隠そうともしない。彼女のリングは恐怖の見世物小屋だ。回る輪、刃、鋸。試合のたびに裏方が油を差していく。ファンは黒い服に身を包み、自前の杯を持ってくる。彼女はロープの上からあなたを眺め回した。年代物の酒でも品定めするように。そして、グラスを持ってこさせた。"
+        ],
+        "defeat": [
+          "鋸は前座にすぎない。それを回らせておいて、彼女は翼で頭上を漂う。鋸をかわせば、かわした先が彼女の手の届くところで、触れられるたびにひびの入った瓶から水が漏れるように、何かがあなたの中から彼女のほうへ流れ出ていった。彼女は輝きを増し、あなたは重くなる。膝が折れる頃には、彼女はふたつの声で笑っていた。自分の声と、あなたのものとは言い切れない何かの声で。",
+          "残りは水晶の杯に注ぎ取られ、カメラに向けて光にかざされた。色がいまひとつね、と彼女は言う。コクも正直、薄いわ。それでも客席に向けて乾杯した。そのあと裏方があなたを大きな回転輪に括りつけ、締めの演目が始まる。回る輪のあなたの輪郭に沿って、彼女が小さなナイフを投げていく。耳から、手から、靴から、指一本分の隙間を空けて。観客が声を揃えて数え、四十に達したとき、輪は鋼の後光になり、その真ん中には動くものが何もなかった。",
+          "休憩の間、あなたは輪に掛けられたままにされ、ファンたちが一緒に記念写真を撮った。ひとりが自分の外套をあなたの肩に掛け、別のひとりはあなたの腕を持ち上げて振ってみせた。ヤーナはそのどれも見ていない。廊下に座り、頭を抱えていた。仲間たちが今夜決行するはずだった救出は、あなたの試合がもっと長く続くことが前提だったのだ。塔のどこかで、開きかけていた扉に、ふたたび鍵がかかった。"
+        ],
+        "title": "期待外れの年代物",
+        "reason": "ヴァンプ・ファタールに生気を杯で飲まれ、回転輪に掛けられた"
+      },
+      "de": {
+        "background": [
+          "Du bist jetzt Meister in zwei Klassen, und über dir hast du dir Feinde gemacht. Der Präsident hat begonnen, abseits der Kameras schmutzig zu kämpfen, und Yaanas Schwestern sind in seiner Gewalt. Um an sie heranzukommen, bleibt dir nur, weiter aufzusteigen. Im Superschwergewicht wird mit den stärksten Seelen gekämpft, die das Arkadion besitzt, und die Erste dieser Klasse hat ausdrücklich nach dir verlangt.",
+          "Vamp Fatale saugt ihren Gegnern mit der Seele eines Desmodonten das Leben aus und macht keinen Hehl daraus, wie sehr ihr das gefällt. Ihr Ring ist eine Schreckenskammer: Räder, Klingen und Sägen, die die Bühnenarbeiter vor jedem Kampf ölen. Ihre Fans kommen in Schwarz und bringen eigene Kelche mit. Sie mustert dich vom obersten Seil aus, wie man einen Jahrgang mustert, und lässt sich ein Glas bringen."
+        ],
+        "defeat": [
+          "Die Sägen sind nur der Anfang. Sie lässt sie kreisen, während sie auf ihren Schwingen über dir schwebt, und jedes Mal, wenn du einer ausweichst, weichst du in ihre Reichweite aus, und jedes Mal, wenn sie dich berührt, rinnt etwas aus dir heraus wie Wasser aus einem gesprungenen Krug, und in sie hinein. Sie wird heller. Du wirst schwerer. Als dir die Knie nachgeben, lacht sie mit zwei Stimmen zugleich, ihrer eigenen und einer, die nicht ganz deine ist.",
+          "Den Rest füllt sie in einen Kristallkelch ab und hält ihn für die Kameras gegen das Licht. Die Farbe, sagt sie, sei enttäuschend, der Körper offen gestanden dünn. Sie trinkt dem Publikum trotzdem zu. Dann schnallen dich die Bühnenarbeiter auf ihr großes Drehrad, und zur Schlussnummer wirft sie ihre kleinen Messer um deinen Umriss, während er sich dreht, jedes eine Fingerbreite neben Ohren, Händen und Stiefeln, und das Publikum zählt laut mit, bis es vierzig sind und das Rad ein Heiligenschein aus Stahl ist, in dessen Mitte sich nichts mehr bewegt.",
+          "In der Pause lässt man dich auf dem Rad, damit die Fans Bilder mit dir machen können. Einer legt dir seinen Umhang um die Schultern. Ein anderer hebt deinen Arm und winkt damit. Yaana sieht nichts davon. Sie sitzt in einem Gang, den Kopf in den Händen, denn die Befreiung, die ihre Freunde für heute Nacht geplant hatten, setzte voraus, dass dein Kampf länger dauert. Irgendwo im Turm wird eine Tür, die sich gerade öffnen sollte, wieder verriegelt."
+        ],
+        "title": "Ein enttäuschender Jahrgang",
+        "reason": "Vamp Fatale trank deine Kraft aus dem Kelch und hängte dich aufs Rad"
+      },
+      "fr": {
+        "background": [
+          "Vous voici champion de deux catégories, et vous vous êtes fait des ennemis au-dessus de vous. Le propriétaire a commencé à jouer salement hors caméra, et les sœurs de Yaana sont entre ses mains. Pour les atteindre, il ne vous reste qu'à continuer de grimper. Les poids lourds utilisent les âmes les plus puissantes que garde l'Arcadion, et la première d'entre eux vous a réclamé en personne.",
+          "Vamp Fatale aspire la vie de ses adversaires grâce à l'âme d'un desmodus, et ne cache pas à quel point cela l'amuse. Son ring est une chambre des horreurs : des roues, des lames et des scies que les machinistes huilent avant chaque combat. Ses fans viennent en noir et apportent leurs propres coupes. Du haut de la troisième corde, elle vous jauge comme on jauge un millésime, et se fait apporter un verre."
+        ],
+        "defeat": [
+          "Les scies ne sont qu'un début. Elle les laisse tourner pendant qu'elle plane au-dessus de vous ; chaque fois que vous en esquivez une, vous esquivez droit vers elle, et chaque fois qu'elle vous effleure, quelque chose s'écoule de vous comme l'eau d'une cruche fêlée, pour passer en elle. Elle devient plus lumineuse. Vos jambes vous portent de plus en plus mal. Quand vos genoux cèdent, elle rit avec deux voix à la fois : la sienne, et une autre qui n'est pas tout à fait la vôtre.",
+          "Elle soutire le reste dans une coupe de cristal et la lève vers la lumière pour les caméras. La robe, dit-elle, est décevante ; le corps, franchement maigre. Elle trinque quand même avec le public. Puis les machinistes vous sanglent sur sa grande roue et, pour le numéro final, elle lance ses petits couteaux autour de votre silhouette pendant qu'elle tourne, chacun à un doigt de vos oreilles, de vos mains, de vos bottes, et le public compte à voix haute jusqu'à quarante, quand la roue n'est plus qu'une auréole d'acier au milieu de laquelle plus rien ne bouge.",
+          "On vous laisse sur la roue pendant l'entracte pour que les fans puissent se faire photographier avec vous. L'un d'eux vous drape de sa cape. Un autre soulève votre bras et l'agite. Yaana ne voit rien de tout cela : assise dans un couloir, elle se tient la tête, car le sauvetage que ses amis avaient prévu ce soir supposait que votre combat dure plus longtemps. Quelque part dans la tour, une porte qui allait s'ouvrir est de nouveau verrouillée."
+        ],
+        "title": "Un millésime décevant",
+        "reason": "Vamp Fatale a bu vos forces à la coupe, puis vous a mis sur sa roue"
+      },
+      "zh": {
+        "background": [
+          "你如今是两个级别的王者，也在更高处树了敌。老板开始在镜头之外耍阴招，亚纳的两个姐妹落到了他手里。要够到她们，你只能一路往上打。重量级的斗士使用的是阿卡狄亚珍藏的最强灵魂，其中第一位，点名要和你打。",
+          "致命美人借吸血蝠的灵魂吸干对手的生命力，而且毫不掩饰自己有多享受。她的擂台是一座恐怖屋：转轮，刀刃，电锯，每场比赛前都由后台人员仔细上油。她的粉丝一身黑衣，自带酒杯入场。她站在最高一根围绳上打量你，像在品鉴一瓶年份酒，然后叫人送来一只杯子。"
+        ],
+        "defeat": [
+          "电锯只是开胃菜。她让锯子绕着场子转，自己张开翅膀悬在你头顶。你每躲开一把锯，就正好躲进她够得着的地方；她每碰你一下，就有什么东西从你身上漏出去，像水从裂了缝的罐子里渗出来，流进她那边。她越来越亮，你越来越沉。等你的膝盖撑不住时，她已经在用两个声音同时发笑：一个是她自己的，另一个，不完全是你的。",
+          "剩下的那些，她接进一只水晶杯里，对着镜头举到灯下。色泽嘛，她说，令人失望；酒体呢，说实话，太单薄了。但她还是向观众举杯一饮而尽。随后后台人员把你绑上她那只巨大的转轮，压轴节目开始：转轮转着，她沿着你的轮廓一把接一把地扔出小刀，每一把都离你的耳朵，手和靴子只差一指宽。观众齐声计数，数到四十，转轮成了一圈钢铁的光环，正中间再没有任何东西在动。",
+          "中场休息时，你被留在转轮上，供粉丝们合影留念。有人把自己的斗篷披在你肩上，有人抬起你的胳膊挥了挥。这些亚纳都没看见。她坐在走廊里，双手抱头，因为伙伴们定在今晚的营救行动，前提是你这场比赛能多撑一阵子。塔里某个地方，一扇眼看就要打开的门，又重新落了锁。"
+        ],
+        "title": "令人失望的年份",
+        "reason": "致命美人把你的力气一杯一杯喝掉，又把你绑上了她的转轮"
+      }
+    }
+  },
+  {
+    "battles": [2147513804],
+    "note": "AAC Heavyweight M2 - the Xtremes (Red Hot and Deep Blue), surfing tag team with the souls of storm divers",
+    "text": {
+      "en": {
+        "background": [
+          "You came back to Tritails Training and found it smashed: the mirrors, the bags, the ring ropes, the sign on the door. A boy who had only just joined the gym was crying on the doorstep. The culprits were still inside, grinning: Red Hot and Deep Blue, brothers, surfers from the artificial wave pool of Solution Nine, and your next opponents. They call themselves the Xtremes.",
+          "One rides fire and the other rides water, with the souls of storm divers, and they hand off to each other faster than the referee can follow. But this match is about more than the gym. While all eyes are on you, Retsarra and the others will slip into the tower to free Yaana's sisters. Your task is simple. Put on a show, and make it a long one. In the X-Ring the first wave is already rising."
+        ],
+        "defeat": [
+          "Hot and cold, fire and water, faster than you can turn. One drives you into the steam with a wave of flame, the other knocks you out of it with a wall of water, and in between they slap hands and laugh. The fifth time you go down they look at each other, and you can see the idea arrive in both heads at once. “Bro.” “Bro.”",
+          "You are flat, you are smooth, and you are the right length. Deep Blue throws you onto the next wave, and Red Hot jumps on. He rides you down the face of it, carving, with a foot on your breastplate and the other on your helm, while the crowd screams and the cameras swing after him. Then they hand off. Deep Blue rides you back the other way. They try tricks. They try you backward. They have the wave machine turned up for the finale and ride you together, one in front and one behind, through a tube of water and fire, and come out onto the beach and drop you in the sand with a bow.",
+          "The bout lasts four minutes. That is less than the rescue needed. When Retsarra's message comes through, it says only that they were caught on the stairs. The next day the Xtremes come to the gym to give back your boots, nicely waxed, with a sticker on each. They have painted over the old sign as well. It now says that the place belongs to the best board in town, and the boy who was crying on the doorstep has gone to join their club."
+        ],
+        "title": "Best Board in Town",
+        "reason": "The Xtremes surfed the X-Ring standing on you, and the rescue failed"
+      },
+      "ja": {
+        "background": [
+          "ジム・トライテールに戻ると、中はめちゃくちゃに壊されていた。鏡も、砂袋も、リングのロープも、扉の看板も。入門したばかりの少年が、戸口で泣いている。犯人たちはまだ中にいて、にやにやと笑っていた。ソリューション・ナインの人工波のプールで鳴らすサーファー兄弟、レッドホットとディープブルー。次の対戦相手、エクストリームズである。",
+          "嵐の海を泳ぐ獣の魂で、ひとりは炎に、ひとりは水に乗る。交代の速さは、審判の目が追いつかないほどだ。だがこの試合は、ジムの仇討ちだけでは終わらない。皆の目があなたに釘付けになっている間に、レザラたちが塔へ忍び込み、ヤーナの姉妹を救い出す手筈になっている。あなたの役目は単純だ。見せ場を作ること。それも、長く。リング・オブ・エクストリームで、最初の波が立ち上がった。"
+        ],
+        "defeat": [
+          "熱さと冷たさ、炎と水が、振り向くより速く入れ替わる。ひとりが炎の波で湯気の中へ押し込み、もうひとりが水の壁でそこから叩き出す。その合間に、ふたりは手を打ち合わせて笑う。五度目に倒れたとき、兄弟は顔を見合わせた。ふたつの頭に同時に同じ考えが浮かぶのが、見ていてわかった。「兄貴」「兄弟」。",
+          "平らで、つるつるで、長さもちょうどいい。ディープブルーがあなたを次の波へ放り、レッドホットが飛び乗った。片足を胸当てに、片足を兜に載せ、波の斜面を切り裂いて滑り降りる。観客は絶叫し、カメラが後を追う。そこで交代。ディープブルーがあなたに乗って逆向きに戻ってくる。技を試す。後ろ向きに乗ってみる。最後には造波機を最大にさせ、前後に並んでふたり乗りで、水と炎の筒の中をくぐり抜け、浜に上がってあなたを砂の上に落とし、一礼した。",
+          "試合時間、四分。救出に必要だった時間には届かなかった。レザラから届いた報せは、ただひと言。階段で見つかった。翌日、エクストリームズがジムへやって来て、あなたの靴を返してくれた。きれいに蝋が引いてあり、それぞれに貼り札がついている。古い看板も塗り替えてあった。今は、街いちばんの板の家、と書いてある。戸口で泣いていた少年は、彼らの同好会に入っていた。"
+        ],
+        "title": "街いちばんの板",
+        "reason": "エクストリームズに波乗りの板にされ、救出作戦も間に合わなかった"
+      },
+      "de": {
+        "background": [
+          "Du bist zum Tatzentrio-Training zurückgekommen und hast es verwüstet vorgefunden: die Spiegel, die Sandsäcke, die Ringseile, das Schild an der Tür. Ein Junge, der sich gerade erst angemeldet hatte, weinte auf der Schwelle. Die Täter waren noch drinnen und grinsten: Scharlachflamme und Indigowelle, Brüder, Surfer aus dem künstlichen Wellenbad von Lösung Neun und deine nächsten Gegner. Sie nennen sich Team Extrem.",
+          "Der eine reitet auf Feuer, der andere auf Wasser, mit den Seelen von Sturmtauchern, und sie wechseln sich schneller ab, als der Ringrichter folgen kann. Doch in diesem Kampf geht es um mehr als die Halle. Während alle Augen auf dich gerichtet sind, schleichen sich Retsarra und die anderen in den Turm, um Yaanas Schwestern zu befreien. Deine Aufgabe ist einfach: Biete eine Show, und zwar eine lange. Im Extremring baut sich die erste Welle auf."
+        ],
+        "defeat": [
+          "Heiß und kalt, Feuer und Wasser, schneller, als du dich umdrehen kannst. Der eine treibt dich mit einer Flammenwelle in den Dampf, der andere schlägt dich mit einer Wasserwand wieder heraus, und dazwischen klatschen sie sich ab und lachen. Als du zum fünften Mal fällst, sehen sie sich an, und man kann zusehen, wie in beiden Köpfen zugleich derselbe Gedanke ankommt. „Bruder.“ „Bruder.“",
+          "Du bist flach, du bist glatt, und du hast die richtige Länge. Indigowelle wirft dich auf die nächste Welle, und Scharlachflamme springt auf. Er reitet dich die Wellenwand hinab, in weiten Bögen, einen Fuß auf deinem Brustpanzer, den anderen auf deinem Helm, während das Publikum kreischt und die Kameras ihm folgen. Dann Wechsel. Indigowelle reitet dich in die andere Richtung zurück. Sie probieren Tricks. Sie probieren dich rückwärts. Zum Finale lassen sie die Wellenmaschine hochdrehen, reiten dich zu zweit, einer vorn, einer hinten, durch eine Röhre aus Wasser und Feuer, kommen am Strand heraus, lassen dich in den Sand fallen und verbeugen sich.",
+          "Der Kampf dauert vier Minuten. Das ist weniger, als die Befreiung gebraucht hätte. Als Retsarras Nachricht eintrifft, steht darin nur, dass man sie auf der Treppe erwischt hat. Am nächsten Tag kommt Team Extrem in die Halle, um dir deine Stiefel zurückzubringen, schön gewachst, mit einem Aufkleber auf jedem. Auch das alte Schild haben sie übermalt. Jetzt steht darauf, hier wohne das beste Brett der Stadt, und der Junge, der auf der Schwelle geweint hat, ist ihrem Club beigetreten."
+        ],
+        "title": "Das beste Brett der Stadt",
+        "reason": "Team Extrem surfte auf dir durch den Ring, und die Befreiung scheiterte"
+      },
+      "fr": {
+        "background": [
+          "En rentrant aux Trois Queues, vous avez trouvé la salle saccagée : les miroirs, les sacs, les cordes du ring, l'enseigne de la porte. Un garçon qui venait tout juste de s'inscrire pleurait sur le seuil. Les coupables étaient encore à l'intérieur, hilares : Red Hot et Deep Blue, deux frères, surfeurs de la piscine à vagues de Solution Neuf, et vos prochains adversaires. Ils se font appeler les Xtrêmes.",
+          "L'un chevauche le feu, l'autre l'eau, grâce à des âmes de plongeurs des tempêtes, et ils se relaient plus vite que l'arbitre ne peut suivre. Mais ce combat compte plus que la salle. Pendant que tous les regards seront sur vous, Retsarra et les autres se glisseront dans la tour pour libérer les sœurs de Yaana. Votre rôle est simple : faire le spectacle, et le faire durer. Sur le Ring extrême, la première vague se lève déjà."
+        ],
+        "defeat": [
+          "Chaud et froid, feu et eau, plus vite que vous ne pouvez vous retourner. L'un vous pousse dans la vapeur d'une vague de flammes, l'autre vous en chasse d'un mur d'eau, et entre deux, ils se tapent dans la main en riant. À votre cinquième chute, ils échangent un regard, et l'on voit la même idée arriver en même temps dans les deux têtes. « Frérot. » « Frérot. »",
+          "Vous avez la surface, la glisse et la bonne longueur. Deep Blue vous jette sur la vague suivante, et Red Hot saute dessus. Il vous fait dévaler la pente de l'eau en larges courbes, un pied sur votre plastron, l'autre sur votre casque, sous les cris du public et les caméras qui le suivent. Puis ils se relaient. Deep Blue vous ramène dans l'autre sens. Ils tentent des figures. Ils vous essaient à l'envers. Pour le final, ils font pousser la machine à vagues et vous chevauchent à deux, l'un devant, l'autre derrière, à travers un tube d'eau et de feu, débouchent sur la plage, vous laissent tomber dans le sable et saluent.",
+          "Le combat dure quatre minutes. C'est moins qu'il n'en fallait au sauvetage. Quand le message de Retsarra arrive, il dit seulement qu'ils ont été pris dans l'escalier. Le lendemain, les Xtrêmes passent à la salle vous rendre vos bottes, joliment fartées, un autocollant sur chacune. Ils ont aussi repeint la vieille enseigne. On y lit désormais que c'est ici qu'habite la meilleure planche de la ville, et le garçon qui pleurait sur le seuil s'est inscrit à leur club."
+        ],
+        "title": "La meilleure planche de la ville",
+        "reason": "Les Xtrêmes ont surfé sur vous, et le sauvetage a échoué"
+      },
+      "zh": {
+        "background": [
+          "你回到三尾训练馆，发现里面被砸了个稀巴烂：镜子，沙袋，擂台围绳，连门口的招牌都没能幸免。一个刚报名入馆的男孩坐在门槛上哭。罪魁祸首还在馆里，咧着嘴笑：炽红和深蓝，一对兄弟，九号解决方案人造浪池里的冲浪高手，也是你的下一个对手。他们自称极限兄弟。",
+          "借着潜风蜥蜴的灵魂，一个踏火，一个踏浪，换人的速度快得连裁判都看不过来。可这场比赛不只是为了训练馆出口气。趁着所有人的目光都在你身上，瑞扎拉他们会潜进塔里，救出亚纳的姐妹。你的任务很简单：把戏演好，而且要演得久。极限格斗场上，第一道浪已经涌了起来。"
+        ],
+        "defeat": [
+          "一热一冷，一火一水，换得比你转身还快。一个用火浪把你推进蒸汽里，另一个用水墙把你从蒸汽里拍出来，中间两人击个掌，哈哈大笑。你第五次倒下时，兄弟俩对视了一眼，看得出来，同一个主意同时冒进了两颗脑袋。“兄弟。”“兄弟。”",
+          "你又平，又滑，长短也刚好。深蓝把你扔上下一道浪，炽红一跃而上，一只脚踩着你的胸甲，一只脚踩着你的头盔，在浪壁上划着大弧滑了下去，观众尖叫，镜头追着他跑。接着换人，深蓝踩着你往回滑。他们开始耍花样，还试了试倒着踩。压轴时，他们让人把造浪机开到最大，两个人一前一后一起踩着你，钻过一条水与火的浪管，冲上沙滩，把你往沙子里一扔，鞠了一躬。",
+          "比赛只打了四分钟，比营救行动需要的时间短。瑞扎拉的消息传回来，只有一句话：在楼梯上被发现了。第二天，极限兄弟来到训练馆，把你的靴子还了回来，打了一层漂亮的蜡，每只上面还贴了张贴纸。他们把旧招牌也重新刷了一遍，现在写着：全城最好的冲浪板之家。那个坐在门槛上哭的男孩，已经加入了他们的俱乐部。"
+        ],
+        "title": "全城最好的冲浪板",
+        "reason": "极限兄弟踩着你冲浪，营救行动也因此功亏一篑"
+      }
+    }
+  },
+  {
+    "battles": [2147513806],
+    "note": "AAC Heavyweight M3 - the Tyrant, grand champion of the Arcadion, with the soul of a behemoth",
+    "text": {
+      "en": {
+        "background": [
+          "Outside the Arcadion, sore losers from the heavyweight division tried to settle things with you in the street. A single blow from above put all three of them on the pavement. It was the Tyrant, grand champion, unbeaten for longer than most of his fans have been alive, and he did not save you out of kindness. He told you the history of the Arcadion and why the souls of beasts belong to it, and that you, the unenhanced, are a threat to everything it is.",
+          "Neyuni is free. Eutrope is still missing. The president has promised the cure for the sickness of the souls to whoever becomes grand champion, and so all of Alexandria is watching the Crown tonight. The Tyrant has the soul of a behemoth. He has never needed to hurry. He waits in the middle of the ring with his arms folded, as he has waited for every challenger before you."
+        ],
+        "defeat": [
+          "He does not dodge. He lets your first blow land, then your second, then your best, and looks down at where it struck as if checking for dust. Then he hits you once. The ring bends under it. You get up, because the whole city is watching, and he waits until you are standing properly before he hits you again. It is not cruelty. It is a lesson, and he means everyone in the stands to learn it.",
+          "The referee begins to count, and he stops it with a raised hand. “To a hundred.” So it counts to a hundred, slowly, while the Tyrant walks around you and explains to the crowd, in a voice that does not need the loudspeakers, what a body without a soul amounts to. At a hundred he picks you up by the belt and carries you to his throne at the side of the ring, sets you down in front of it, face to the floor, and rests his boots on your back for the presentation. The title belt goes around his waist for the thirty-first time. Your own he hangs on the arm of the throne.",
+          "Behind the stage door Yaana and Neyuni stand holding each other. The cure will not be handed over, the repository will not be opened, and every fighter who listened to you and retired will now be told they gave up for nothing. The president sends a short message of congratulations to the champion. To you he sends a contract. It offers you a regular place on the bill, in the opening act, under the name the crowd has already given you that night."
+        ],
+        "title": "Count to a Hundred",
+        "reason": "The Tyrant beat you slowly for the whole city and rested his feet on you"
+      },
+      "ja": {
+        "background": [
+          "アルカディアの外で、ヘビー級の負け犬どもが路上で決着をつけようと絡んできた。上から降ってきた一撃が、三人まとめて舗道に沈める。ザ・タイラント。統一王者。大半のファンが生まれる前から無敗の男だ。親切心で助けたのではない。彼はアルカディアの歴史を語り、魔物の魂がなぜそこに欠かせないのかを語り、注入なしで戦うあなたは、そのすべてを脅かす存在なのだと告げた。",
+          "ネユニは救い出された。ユトロープの行方は、まだわからない。魂の病の治療薬は統一王者になった者に渡すと、オーナーは約束している。だから今夜、アレクサンドリアじゅうがリング・オブ・タイラントを見つめていた。王者の魂はベヒーモス。急ぐ必要を感じたことは、一度もない。腕を組み、リングの中央で待っている。これまでのすべての挑戦者を、そうして待ってきたように。"
+        ],
+        "defeat": [
+          "彼はかわさない。一撃目を受け、二撃目を受け、渾身の一撃を受けて、埃でもついたかと確かめるように、当たった場所を見下ろした。それから、一度だけ殴った。リングがたわんだ。あなたは立ち上がる。街じゅうが見ているからだ。彼は、あなたがきちんと立つのを待ってから、もう一度殴った。残酷さではない。授業だった。客席の全員に覚えさせるための。",
+          "審判が数え始めると、彼は手を上げてそれを止めた。「百まで数えろ」。審判はゆっくりと百まで数えた。その間、タイラントはあなたの周りを歩きながら、魂を持たない体がどの程度のものかを、場内放送の要らない声で観客に説いた。百に届くと、あなたの帯を掴んで持ち上げ、リング脇の玉座まで運び、その前に顔を床に向けて置き、表彰の間、両足をあなたの背中に載せた。王者のベルトが、三十一度目にその腰に巻かれる。あなたのベルトは、玉座の肘掛けに引っ掛けられた。",
+          "舞台裏の扉の陰で、ヤーナとネユニが抱き合って立っていた。治療薬は渡されず、魂の保管庫は開かれない。あなたの言葉を信じて引退した闘士たちは皆、何のために降りたのかと言われることになる。オーナーは王者に短い祝辞を送った。あなたには、契約書を送ってきた。前座として、毎回の興行に出演してほしいという。芸名は、その夜のうちに観客があなたにつけたものだった。"
+        ],
+        "title": "百まで数えろ",
+        "reason": "ザ・タイラントに街じゅうの前でゆっくりと打ちのめされ、足置きにされた"
+      },
+      "de": {
+        "background": [
+          "Vor dem Arkadion wollten schlechte Verlierer aus dem Superschwergewicht die Sache auf der Straße mit dir austragen. Ein einziger Schlag von oben legte alle drei aufs Pflaster. Es war der Tyrann, Großmeister, unbesiegt seit länger, als die meisten seiner Fans leben, und er hat dich nicht aus Güte gerettet. Er erzählte dir die Geschichte des Arkadions und weshalb die Seelen der Bestien dazugehören, und dass du, ohne Verstärkung, eine Bedrohung für alles bist, was es ausmacht.",
+          "Neyuni ist frei. Eutrope bleibt verschwunden. Der Präsident hat das Heilmittel für den Seelenzerfall demjenigen versprochen, der Großmeister wird, und deshalb blickt heute Nacht ganz Alexandria auf den Tyrannenring. Der Tyrann trägt die Seele eines Behemoths. Er hatte es nie nötig, sich zu beeilen. Mit verschränkten Armen wartet er in der Mitte des Rings, so wie er auf jeden Herausforderer vor dir gewartet hat."
+        ],
+        "defeat": [
+          "Er weicht nicht aus. Er lässt deinen ersten Schlag ankommen, dann den zweiten, dann deinen besten, und blickt auf die Stelle hinab, als prüfe er sie auf Staub. Dann schlägt er einmal zu. Der Ring biegt sich darunter. Du stehst auf, weil die ganze Stadt zusieht, und er wartet, bis du ordentlich stehst, ehe er dich wieder schlägt. Es ist keine Grausamkeit. Es ist eine Lektion, und alle auf den Rängen sollen sie lernen.",
+          "Der Ringrichter beginnt zu zählen, und er bremst ihn mit erhobener Hand. „Bis hundert.“ Also wird bis hundert gezählt, langsam, während der Tyrann um dich herumgeht und dem Publikum mit einer Stimme, die keine Lautsprecher braucht, erklärt, was ein Körper ohne Seele taugt. Bei hundert hebt er dich am Gürtel hoch, trägt dich zu seinem Thron am Ringrand, legt dich davor ab, das Gesicht zum Boden, und stellt für die Siegerehrung die Stiefel auf deinen Rücken. Zum einunddreißigsten Mal schließt sich der Titelgürtel um seine Hüfte. Deinen eigenen hängt er über die Armlehne.",
+          "Hinter der Bühnentür stehen Yaana und Neyuni und halten einander fest. Das Heilmittel wird nicht herausgegeben, der Seelenspeicher nicht geöffnet, und jedem Kämpfer, der auf dich gehört hat und zurückgetreten ist, wird man jetzt sagen, er habe für nichts aufgegeben. Der Präsident schickt dem Meister ein paar knappe Glückwünsche. Dir schickt er einen Vertrag. Er bietet dir einen festen Platz im Programm an, im Vorprogramm, unter dem Namen, den das Publikum dir noch in derselben Nacht gegeben hat."
+        ],
+        "title": "Bis hundert zählen",
+        "reason": "Der Tyrann schlug dich langsam vor allen und nahm dich als Schemel"
+      },
+      "fr": {
+        "background": [
+          "Devant l'Arcadion, de mauvais perdants des poids lourds ont voulu régler leurs comptes avec vous dans la rue. Un seul coup tombé d'en haut les a couchés tous les trois sur le pavé. C'était The Tyrant, Champion céleste, invaincu depuis plus longtemps que la plupart de ses fans ne sont en vie, et il n'a pas agi par bonté. Il vous a raconté l'histoire de l'Arcadion, pourquoi les âmes de bêtes en font partie, et que vous, sans renfort d'aucune âme, menacez tout ce qu'il est.",
+          "Neyuni est libre. Eutrope reste introuvable. Le propriétaire a promis le remède à la psychodiabrose à qui deviendra Champion céleste, et ce soir, tout Alexandrie a les yeux rivés sur le Ring du champion. The Tyrant porte l'âme d'un béhémoth. Il n'a jamais eu besoin de se presser. Il attend au centre du ring, les bras croisés, comme il a attendu chaque challenger avant vous."
+        ],
+        "defeat": [
+          "Il n'esquive pas. Il laisse passer votre premier coup, puis le deuxième, puis le meilleur, et baisse les yeux sur l'endroit touché comme pour y chercher de la poussière. Puis il frappe une fois. Le ring se creuse sous l'impact. Vous vous relevez, parce que toute la ville regarde, et il attend que vous teniez bien debout avant de frapper de nouveau. Ce n'est pas de la cruauté. C'est une leçon, et il entend que tous les gradins l'apprennent.",
+          "L'arbitre commence à compter ; il l'arrête d'une main levée. « Jusqu'à cent. » On compte donc jusqu'à cent, lentement, pendant que The Tyrant tourne autour de vous et explique au public, d'une voix qui se passe de haut-parleurs, ce que vaut un corps sans âme. À cent, il vous soulève par la ceinture, vous porte jusqu'à son trône au bord du ring, vous y dépose, face contre terre, et pose ses bottes sur votre dos pour la remise du titre. La ceinture se referme autour de sa taille pour la trente et unième fois. La vôtre, il l'accroche à l'accoudoir.",
+          "Derrière la porte des coulisses, Yaana et Neyuni se tiennent l'une contre l'autre. Le remède ne sera pas remis, la réserve d'âmes ne sera pas ouverte, et l'on dira à chaque combattant qui vous a écouté et s'est retiré qu'il a renoncé pour rien. Le propriétaire envoie quelques mots de félicitations au champion. À vous, il envoie un contrat. Il vous propose une place régulière à l'affiche, en lever de rideau, sous le surnom que le public vous a donné le soir même."
+        ],
+        "title": "Compter jusqu'à cent",
+        "reason": "The Tyrant vous a rossé lentement, puis a posé ses bottes sur votre dos"
+      },
+      "zh": {
+        "background": [
+          "在阿卡狄亚门外，几个输不起的重量级斗士想在街头跟你算账。从天而降的一记重击，把三个人全砸趴在了人行道上。那是霸王，全量级冠军，不败的年头比他大多数粉丝的岁数还长，而他救你并非出于好心。他给你讲了阿卡狄亚的历史，讲了魔物的灵魂为何是它不可分割的一部分，又告诉你：不靠注入灵魂的你，是对这一切的威胁。",
+          "涅余尼已经救出来了，尤特萝普依然下落不明。老板答应，谁成为全量级冠军，就把治疗灵魂坏死症的药交给谁，所以今晚，全亚历山德里亚都盯着霸王格斗场。霸王注入的是贝希摩斯的灵魂，他从来不需要着急。他抱着胳膊站在擂台中央等着，就像等过你之前的每一位挑战者那样。"
+        ],
+        "defeat": [
+          "他不躲。他让你的第一拳打中，第二拳打中，最有把握的那一拳也打中，然后低头看看被打的地方，像在检查有没有沾上灰。接着，他只打了你一拳，擂台都被打弯了。你站了起来，因为全城都在看。他等你站稳了，才再打一拳。这不是残忍，是上课，而他要让看台上的每一个人都记住这一课。",
+          "裁判开始读秒，他抬手制止了。“数到一百。”于是裁判慢慢地数到了一百。这期间，霸王绕着你踱步，用一副根本用不着扩音器的嗓子，向观众讲解一具没有灵魂的身体究竟值几斤几两。数到一百，他拎着你的腰带把你提起来，走到擂台边自己的王座前，脸朝下放在地上，颁奖时就把两只靴子搁在你背上。冠军腰带第三十一次扣上了他的腰。你的那条，他挂在了王座扶手上。",
+          "后台门边，亚纳和涅余尼紧紧抱在一起。解药不会交出来，灵魂仓库不会打开，那些听了你的话退役的斗士，从今往后都会被人说成是白白认了输。老板给冠军发了几句简短的贺词，给你则寄来一份合同，请你长期登台，在每场演出的开场表演，艺名就用当晚观众给你起的那个外号。"
+        ],
+        "title": "数到一百",
+        "reason": "霸王当着全城的面慢慢把你打垮，又把脚搁在了你背上"
+      }
+    }
+  },
+  {
+    "battles": [2147513808],
+    "note": "AAC Heavyweight M4 - Lindwurm, the president of the Arcadion in serpent form, among the bodies of the immortalized",
+    "text": {
+      "en": {
+        "background": [
+          "You took the Tyrant's crown, and the referee drone that had followed every one of your bouts turned out to be the president's eyes. It led you to the top of the Arcadion, to a hall built like one of Lindblum's great theaters, and there the man who has run the whole contest showed himself at last. He is no longer a man. He took in the soul of the Lindwurm, the great serpent of his lost homeland, and has become it.",
+          "On the walls hang the immortalized, the champions who were supposed to have retired in honor. Eutrope is among them. Everything was a script, he explains, to raise a fighter worth fighting, and he has waited years for it, and now he would like to give Alexandria the greatest show it has ever seen. Yaana cannot stop shaking. The curtain rises. The serpent's coils fill the stage of Arcadia from wing to wing."
+        ],
+        "defeat": [
+          "You cut him in half, and he grows back. You cut him again, and he thanks you; it has been so long since anyone could. Venom eats through your boots. Coils come out of the floor where there had been floor. At the end he holds you in one loop of his body, not tightly, as an old actor holds a skull in the gravedigger's scene, and turns you to face the cameras, which are all still on.",
+          "Then he gives the people their finale. He has your weapon mounted above the proscenium, your armor polished and set on a stand at the edge of the stage, and you yourself raised onto the wall, in the empty place in the middle that he had kept free all these years. A little brass plate is screwed on beneath you: The Unenhanced. Season's best. The curtain falls and rises, falls and rises, and every time it rises the audience in Solution Nine sees you there among the others, and the applause does not stop for a quarter of an hour.",
+          "The cure was in his heart, and his heart is still beating. Nobody will cut it out now. The fighters you persuaded to give up their souls will sicken anyway, sooner or later, since nobody can be cured. Yaana is allowed to visit on Sundays, between two and four. She stands in front of the wall with Neyuni, below her sister and below you, and Metem, who has kept his job, brings them chairs. The president has already announced the next season."
+        ],
+        "title": "Season's Best",
+        "reason": "The Lindwurm hung you on his wall of champions with a brass plate"
+      },
+      "ja": {
+        "background": [
+          "あなたはタイラントの王冠を奪った。すると、すべての試合についてきた審判機が、実はオーナーの目だったと明かされる。機械に導かれてアルカディアの最上階へ上がると、そこはリンドブルムの大劇場を模した広間で、この大会を動かしてきた男がついに姿を見せた。もはや人ではない。滅びた故郷の大蛇、リンドブルムの魂を取り込み、大蛇そのものになっていた。",
+          "壁には、殿堂入りした闘士たちが掛けられていた。名誉ある引退をしたはずの王者たち。その中に、ユトロープもいる。すべては台本だった、と男は語る。戦うに値する闘士を育てるために、何年も待った。だから今こそ、アレクサンドリアに史上最高の見世物を届けたいのだ、と。ヤーナの震えが止まらない。幕が上がる。リング・オブ・アルカディアの舞台を、袖から袖まで、大蛇のとぐろが埋め尽くした。"
+        ],
+        "defeat": [
+          "真っ二つにすれば、生えてくる。もう一度斬れば、礼を言われた。そんなことができる者は本当に久しぶりなのだ、と。毒が靴を溶かしていく。床のあったところから、とぐろが湧いてくる。最後に大蛇は、体のひと巻きであなたを抱えた。きつくではない。老いた役者が墓掘りの場で髑髏を抱えるような持ち方で。そして、まだすべて回っているカメラのほうへ、あなたの顔を向けた。",
+          "そこから、観客に大団円を贈った。あなたの武器は舞台の額縁の上に飾られ、鎧は磨かれて舞台の端の台に立てられる。あなた自身は壁へ上げられた。真ん中の、何年も空けたままにしてあった場所へ。下には小さな真鍮の札がねじ留めされる。「強化なし。今季最優秀」。幕が下り、また上がる。下り、上がる。上がるたびにソリューション・ナインの観客は、ほかの者たちに並ぶあなたの姿を目にし、拍手は四半刻のあいだ鳴りやまなかった。",
+          "治療薬は、男の心臓の中にあった。その心臓は、まだ脈打っている。もう誰も、それを取り出しはしない。あなたが説得して魂を手放させた闘士たちも、遅かれ早かれ病に倒れる。治る者は、ひとりもいないのだから。ヤーナには、日曜の二時から四時までの面会が許された。ネユニと並んで壁の前に立ち、姉を見上げ、あなたを見上げる。職を失わずに済んだメテムが、ふたりに椅子を運んでくる。オーナーは、もう次のシーズンの開幕を告げていた。"
+        ],
+        "title": "今季最優秀",
+        "reason": "リンドブルムに真鍮の札付きで、殿堂入りの壁へ掛けられた"
+      },
+      "de": {
+        "background": [
+          "Du hast dem Tyrannen die Krone genommen, und die Ringrichterdrohne, die jeden deiner Kämpfe begleitet hat, erwies sich als das Auge des Präsidenten. Sie führte dich ganz nach oben ins Arkadion, in einen Saal, der einem der großen Theater Lindblums nachgebaut ist, und dort zeigte sich endlich der Mann, der das ganze Turnier gelenkt hat. Ein Mann ist er nicht mehr. Er hat die Seele des Lindwurms in sich aufgenommen, der großen Schlange seiner verlorenen Heimat, und ist zu ihm geworden.",
+          "An den Wänden hängen die Unsterblichen, die Meister, die angeblich in Ehren in den Ruhestand gegangen sind. Eutrope ist unter ihnen. Alles sei ein Drehbuch gewesen, erklärt er, um einen Kämpfer heranzuziehen, gegen den sich das Kämpfen lohnt, er habe jahrelang darauf gewartet, und nun wolle er Alexandria die größte Show bieten, die es je gesehen hat. Yaana hört nicht auf zu zittern. Der Vorhang hebt sich. Die Windungen der Schlange füllen die Bühne des Arkadionrings von Seite zu Seite."
+        ],
+        "defeat": [
+          "Du schlägst ihn entzwei, und er wächst nach. Du schlägst ihn noch einmal, und er bedankt sich, denn es ist so lange her, dass das jemand konnte. Gift frisst sich durch deine Stiefel. Windungen kommen aus dem Boden, wo eben noch Boden war. Am Ende hält er dich in einer Schlinge seines Leibes, nicht fest, so wie ein alter Schauspieler in der Totengräberszene einen Schädel hält, und dreht dich zu den Kameras, die alle noch laufen.",
+          "Dann gibt er dem Volk sein Finale. Deine Waffe lässt er über dem Bühnenportal anbringen, deine Rüstung poliert auf einen Ständer am Bühnenrand stellen, und dich selbst hebt man an die Wand, an die leere Stelle in der Mitte, die er all die Jahre freigehalten hat. Darunter wird ein kleines Messingschild geschraubt: Unverstärkt. Bester der Saison. Der Vorhang fällt und hebt sich, fällt und hebt sich, und jedes Mal, wenn er sich hebt, sieht das Publikum in Lösung Neun dich dort zwischen den anderen, und der Beifall will eine Viertelstunde lang nicht enden.",
+          "Das Heilmittel war in seinem Herzen, und sein Herz schlägt noch. Niemand wird es jetzt herausschneiden. Die Kämpfer, die du überredet hast, ihren Seelen zu entsagen, werden trotzdem krank werden, früher oder später, denn heilen lässt sich keiner mehr. Yaana darf sonntags zu Besuch kommen, zwischen zwei und vier. Mit Neyuni steht sie vor der Wand, unter ihrer Schwester und unter dir, und Metem, der seine Stelle behalten hat, bringt ihnen Stühle. Der Präsident hat die nächste Saison bereits angekündigt."
+        ],
+        "title": "Bester der Saison",
+        "reason": "Der Lindwurm hängte dich mit Messingschild an seine Wand der Meister"
+      },
+      "fr": {
+        "background": [
+          "Vous avez pris la couronne de The Tyrant, et le drone arbitre qui suivait chacun de vos combats s'est révélé être l'œil du propriétaire. Il a ouvert le chemin jusqu'au sommet de l'Arcadion, dans une salle bâtie comme l'un des grands théâtres de Lindblum, et là, l'homme qui a dirigé toute la compétition s'est enfin montré. Ce n'est plus un homme. Il a absorbé l'âme du Lindwurm, le grand serpent de sa patrie disparue, et il est devenu ce serpent.",
+          "Aux murs sont accrochés les immortalisés, les champions censés avoir pris une retraite honorable. Eutrope est parmi eux. Tout n'était qu'un scénario, explique-t-il, pour former un combattant digne d'être combattu ; il l'a attendu des années, et il voudrait maintenant offrir à Alexandrie le plus grand spectacle qu'elle ait jamais vu. Yaana ne cesse de trembler. Le rideau se lève. Les anneaux du serpent emplissent la scène du Ring arcadien d'une coulisse à l'autre."
+        ],
+        "defeat": [
+          "Vous le tranchez en deux, et il repousse. Vous le tranchez encore, et il vous remercie : il y avait si longtemps que personne n'en était capable. Le venin ronge vos bottes. Des anneaux surgissent du sol là où il y avait du sol. Pour finir, il vous tient dans une boucle de son corps, sans serrer, comme un vieux comédien tient un crâne dans la scène du fossoyeur, et vous tourne vers les caméras, qui tournent toutes encore.",
+          "Puis il offre au peuple son final. Il fait fixer votre arme au-dessus du cadre de scène, polir votre armure et la dresser sur un support au bord du plateau, et l'on vous hisse vous-même au mur, à la place vide du milieu qu'il avait gardée libre toutes ces années. En dessous, on visse une petite plaque de laiton : Sans âme. Meilleur de la saison. Le rideau tombe et se relève, tombe et se relève, et chaque fois qu'il se relève, le public de Solution Neuf vous voit là, parmi les autres, et les applaudissements durent un quart d'heure.",
+          "Le remède se trouvait dans son cœur, et son cœur bat toujours. Personne ne viendra plus l'arracher. Les combattants que vous avez convaincus de renoncer à leurs âmes tomberont malades quand même, tôt ou tard, puisque plus personne ne peut guérir. Yaana a le droit de venir le dimanche, de deux à quatre. Elle se tient devant le mur avec Neyuni, sous sa sœur et sous vous, et Metem, qui a gardé sa place, leur apporte des chaises. Le propriétaire a déjà annoncé la saison prochaine."
+        ],
+        "title": "Meilleur de la saison",
+        "reason": "Le Lindwurm vous a accroché à son mur des champions, plaque à l'appui"
+      },
+      "zh": {
+        "background": [
+          "你夺走了霸王的王冠，而那台陪你打完每一场比赛的裁判机，原来是老板的眼睛。它领着你登上阿卡狄亚的最高层，来到一座仿照林德布鲁姆大剧院建造的厅堂。操纵整个大赛的那个人终于现身了。他已经不再是人。他吸收了故国那条大蛇林德布鲁姆的灵魂，自己变成了它。",
+          "墙上挂着那些殿堂斗士，也就是据说已经光荣退役的冠军们，尤特萝普也在其中。他解释说，一切都是剧本，为的是培养出一个值得一战的斗士，他为此等了许多年，如今，他想献给亚历山德里亚一场空前绝后的大戏。亚纳抖个不停。大幕拉开，大蛇的身躯一圈圈盘满了登天格斗场的舞台，从这一侧的侧幕一直盘到另一侧。"
+        ],
+        "defeat": [
+          "你把他斩成两截，他又长了回来；你再斩一次，他向你道谢，说已经很久没有人能做到这一点了。毒液蚀穿了你的靴子，原本是地板的地方冒出了一圈圈蛇身。最后，他用身体绕成的一个圈托着你，并不勒紧，就像老演员在掘墓人那场戏里捧着一颗骷髅，然后把你的脸转向镜头，所有的镜头都还开着。",
+          "随后，他献给观众一个大结局。你的武器被装在舞台台口上方，你的铠甲擦得锃亮，立在台边的架子上，而你本人被抬上了那面墙，挂在正中间那块他空了许多年的位置上。下面拧上一块小小的黄铜铭牌：未经强化者，本季最佳。大幕落下又升起，落下又升起，每次升起，九号解决方案的观众都能看见你挂在那些人中间，掌声足足持续了一刻钟。",
+          "解药就在他的心脏里，而他的心脏还在跳。如今再也不会有人把它剜出来了。那些被你劝说放弃灵魂的斗士，迟早还是会病倒，因为已经没有人能治好他们了。亚纳获准每周日下午两点到四点来探视。她和涅余尼站在墙前，头顶是姐姐，也是你。保住了饭碗的梅特莫给她们搬来两把椅子。老板已经宣布了下一季的开幕日期。"
+        ],
+        "title": "本季最佳",
+        "reason": "林德布鲁姆在你下面拧上铜牌，把你挂上了他的殿堂之墙"
+      }
+    }
+  }
+]

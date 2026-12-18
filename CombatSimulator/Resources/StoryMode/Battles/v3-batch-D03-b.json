@@ -1,0 +1,546 @@
+[
+  {
+    "battles": [
+      2147483684
+    ],
+    "note": "Warrior of Light; the Dusk Vigil, top of the tower; Opinicus",
+    "text": {
+      "en": {
+        "title": "The Mouse in the Snow",
+        "reason": "Opinicus let you crawl, then pulled you back, over and over",
+        "background": [
+          "You are the Warrior of Light, and the knights of Ishgard know your name. You have searched the Dusk Vigil, the lost Ishgardian fort in the snowy mountains of Coerthas, for the missing Ishgardian scouts. You beat its beasts and its ghost knight, and you found most of the scouts frozen in the chapel. Two are still missing. Their tracks lead to the top of the tower, where a beast called Opinicus has its nest. It has the head of an eagle and the body of a lion. If you lose, the last two scouts stay lost."
+        ],
+        "defeat": [
+          "Opinicus dives at you from the top of the wall. Its beak strikes your shoulder, and its wings knock you into the snow. Its claws tear your shield away. You lie on your side and cannot stand.",
+          "It lands in front of you and looks at you with its head tilted. Then it steps back. Your weapon lies in the snow a few paces away. You start to crawl toward it. Opinicus watches. When your hand is almost on the hilt, its paw comes down on your back and pins you.",
+          "It pulls you back across the snow with its claws to where you started. Then it lets go and steps back again. You crawl again. It lets you get a little farther this time. Then the paw comes down. It pulls you back. Each time, it waits until you almost reach the weapon. Each time, it makes a soft sound in its throat. The trail in the snow grows deeper. After many times, you no longer have the strength to crawl. Opinicus lies down beside you and rests one paw on your back. It waits for you to try again."
+        ]
+      },
+      "ja": {
+        "title": "雪の中のねずみ",
+        "reason": "オピニコスはあなたに何歩かはわせては押さえ、引き戻すのをくり返した",
+        "background": [
+          "あなたは光の戦士だ。イシュガルドの騎士たちはあなたの名前を知っている。あなたは行方不明の偵察隊を探して、クルザスの雪山にあるイシュガルドの古いとりで、ダスクヴィジルを進んできた。獣と亡霊の騎士を倒し、礼拝堂で氷づけになった偵察兵たちを見つけた。だが、まだ二人が見つかっていない。その足あとは塔のてっぺんへ続いている。そこには、わしの頭とししの体を持つ獣、オピニコスの巣がある。負ければ、最後の二人は見つからないままになる。"
+        ],
+        "defeat": [
+          "オピニコスがとりでの壁の上からあなたに飛びかかる。くちばしがあなたの肩を打ち、翼があなたを雪の中に払い倒す。爪があなたの盾をもぎ取る。あなたは横に倒れたまま立てない。",
+          "獣はあなたの前に降り、首をかしげてあなたを見る。それから一歩下がる。あなたの武器は数歩先の雪の上にある。あなたはそちらへはいはじめる。オピニコスは見ている。あなたの手がつかに届きそうになったとき、その前足があなたの背中に下りてきて、あなたを押さえつける。",
+          "獣は爪であなたを雪の上で引きずり、はじめの場所まで戻す。それから前足を離し、また一歩下がる。あなたはまたはう。今度は少し先まで行かせてくれる。それから前足が下りてくる。引き戻される。毎回、獣はあなたが武器に届く寸前まで待つ。毎回、のどの奥で小さな声を出す。雪の上の跡はだんだん深くなる。何度もくり返すうちに、あなたにはもうはう力が残らない。オピニコスはあなたのそばに寝そべり、前足を一本あなたの背中にのせる。そして、あなたがまた動くのを待つ。"
+        ]
+      },
+      "de": {
+        "title": "Die Maus im Schnee",
+        "reason": "Opinicus ließ dich kriechen und zog dich immer wieder zurück",
+        "background": [
+          "Du bist die Kriegerin des Lichts, und die Ritter von Ishgard kennen deinen Namen. Du hast die Abendrot-Wacht, die verlorene Festung Ishgards in den Schneebergen von Coerthas, nach den verschwundenen Spähern durchsucht. Du hast ihre Tiere und ihren Geisterritter besiegt und die meisten Späher in der Kapelle erfroren gefunden. Zwei fehlen noch. Ihre Spuren führen auf die Spitze des Turms, wo ein Tier namens Opinicus sein Nest hat. Es hat den Kopf eines Adlers und den Körper eines Löwen. Wenn du verlierst, bleiben die letzten zwei Späher verschollen."
+        ],
+        "defeat": [
+          "Opinicus stößt von der Mauer auf dich herab. Sein Schnabel trifft deine Schulter, und seine Flügel werfen dich in den Schnee. Seine Klauen reißen dir den Schild weg. Du liegst auf der Seite und kannst nicht aufstehen.",
+          "Er landet vor dir und sieht dich mit schiefem Kopf an. Dann tritt er zurück. Deine Waffe liegt ein paar Schritte entfernt im Schnee. Du kriechst auf sie zu. Opinicus sieht zu. Als deine Hand fast am Griff ist, fällt seine Pfote auf deinen Rücken und drückt dich nieder.",
+          "Mit den Klauen zieht er dich durch den Schnee zurück, bis dahin, wo du angefangen hast. Dann lässt er los und tritt wieder zurück. Du kriechst wieder. Diesmal lässt er dich etwas weiter kommen. Dann fällt die Pfote. Er zieht dich zurück. Jedes Mal wartet er, bis du die Waffe fast erreichst. Jedes Mal macht er einen leisen Laut in der Kehle. Die Spur im Schnee wird tiefer. Nach vielen Malen hast du keine Kraft mehr zum Kriechen. Opinicus legt sich neben dich und lässt eine Pfote auf deinem Rücken. Er wartet, dass du es noch einmal versuchst."
+        ]
+      },
+      "fr": {
+        "title": "La souris dans la neige",
+        "reason": "L’Opinicus vous laissait ramper, puis vous ramenait, encore et encore",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et les chevaliers d’Ishgard connaissent votre nom. Vous avez fouillé le Vigile du Crépuscule, le fort perdu d’Ishgard dans les montagnes enneigées du Coerthas, pour retrouver les éclaireurs disparus. Vous avez battu ses bêtes et son chevalier fantôme, et vous avez trouvé la plupart des éclaireurs gelés dans la chapelle. Il en manque encore deux. Leurs traces mènent au sommet de la tour, où une bête appelée l’Opinicus a son nid. Elle a une tête d’aigle et un corps de lion. Si vous perdez, les deux derniers éclaireurs restent perdus."
+        ],
+        "defeat": [
+          "L’Opinicus plonge sur vous du haut du mur. Son bec frappe votre épaule, et ses ailes vous jettent dans la neige. Ses griffes vous arrachent votre bouclier. Vous restez couchée sur le côté et vous ne pouvez pas vous lever.",
+          "Il se pose devant vous et vous regarde, la tête penchée. Puis il recule. Votre arme est dans la neige, à quelques pas. Vous commencez à ramper vers elle. L’Opinicus regarde. Quand votre main est presque sur la poignée, sa patte tombe sur votre dos et vous plaque au sol.",
+          "Avec ses griffes, il vous ramène dans la neige jusqu’à l’endroit où vous étiez. Puis il vous lâche et recule encore. Vous rampez de nouveau. Cette fois, il vous laisse aller un peu plus loin. Puis la patte tombe. Il vous ramène. Chaque fois, il attend que vous touchiez presque l’arme. Chaque fois, il fait un petit bruit dans sa gorge. La trace dans la neige devient plus profonde. Après de nombreuses fois, vous n’avez plus la force de ramper. L’Opinicus se couche à côté de vous et garde une patte sur votre dos. Il attend que vous essayiez encore."
+        ]
+      },
+      "zh": {
+        "title": "雪里的老鼠",
+        "reason": "狮身巨鹰让你爬几步，再把你按住拖回去，一遍又一遍",
+        "background": [
+          "你是光之战士，伊修加德的骑士们都知道你的名字。你在库尔札斯雪山上那座失落的伊修加德要塞暮卫塔里寻找失踪的侦察兵。你打倒了那里的野兽和亡灵骑士，在礼拜堂里找到了冻在冰里的大部分侦察兵。还有两个人没找到。他们的脚印一直通到塔顶，一头叫狮身巨鹰的野兽在那里筑了巢，它长着老鹰的头和狮子的身体。你要是输了，最后两个侦察兵就再也找不回来了。"
+        ],
+        "defeat": [
+          "狮身巨鹰从城墙上朝你扑下来。它的嘴啄在你的肩膀上，翅膀把你扫进雪里，爪子把你的盾牌扯走了。你侧躺着，站不起来。",
+          "它落在你面前，歪着头看你。然后它往后退了一步。你的武器就在几步外的雪地上。你开始朝它爬过去。狮身巨鹰看着。你的手快要碰到剑柄的时候，它的爪子落在你背上，把你按住了。",
+          "它用爪子把你从雪地上拖回原来的地方，然后松开，又往后退了一步。你又爬。这一次它让你爬得远一点，然后爪子又落下来，把你拖回去。每一次，它都等到你差一点碰到武器。每一次，它的喉咙里都发出一点轻轻的声音。雪地上的痕迹越来越深。爬了很多次以后，你再也没有力气爬了。狮身巨鹰在你旁边趴下，把一只爪子搭在你背上，等着你再爬一次。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549220
+    ],
+    "note": "Warrior of Light; the Dusk Vigil, the old stables; towering oliphant",
+    "text": {
+      "en": {
+        "title": "Back Scratcher",
+        "reason": "The oliphant used you to scratch its itchy back",
+        "background": [
+          "You are the Warrior of Light. High in the snowy western mountains of Coerthas stands the Dusk Vigil, an old Ishgardian fort that was lost when the great cold came. A party of Ishgardian scouts went in last week and did not come back. You go in to find them. In the old stables by the gate, a huge oliphant has moved in. It is a beast like an elephant with long tusks and thick fur, full of ice and fleas. If you lose, you cannot get past the gate."
+        ],
+        "defeat": [
+          "The oliphant stamps and the floor shakes. Its tusks throw you into a stall. It rams you against the wall with its head. You slide down into the straw and cannot get up.",
+          "The oliphant scratches its side on a post, but the post is too smooth. It grunts. It turns its head and looks at you. Its trunk wraps around your waist and lifts you off the floor. It lifts you up over its head and rubs you up and down its back, against the thick, flea-filled fur.",
+          "It moves you to the itchy place behind its ear and rubs harder. Then to its shoulder. Then down its side. When it finds a good place, it holds you there and rubs you back and forth for a long time, making a deep happy sound. Clumps of fur and ice fall into your hair and your collar. When the itch is gone, it drops you in the straw. A little later the itch comes back. The trunk reaches for you again. The oliphant will keep you near it in the stables for as long as its fleas live."
+        ]
+      },
+      "ja": {
+        "title": "背中かき",
+        "reason": "オリファントはあなたを鼻でつかみ、かゆい背中をかく道具にした",
+        "background": [
+          "あなたは光の戦士だ。クルザスの西の雪深い山の上に、ダスクヴィジルという古いとりでがある。大寒波が来たときに見捨てられたイシュガルドのとりでだ。先週、イシュガルドの偵察隊が中に入り、もどってこなかった。あなたは彼らを探しに行く。門のそばの古い馬小屋には、大きなオリファントがすみついている。長いきばと厚い毛を持つ、象のような獣だ。その毛は氷とノミだらけだ。負ければ、門の先へは進めない。"
+        ],
+        "defeat": [
+          "オリファントが足をふみ鳴らすと、床がゆれる。きばがあなたを馬房の中へ投げ飛ばす。頭であなたを壁に押しつける。あなたはわらの上にずり落ち、起き上がれない。",
+          "オリファントは柱に横腹をこすりつけるが、柱はつるつるしすぎている。獣はうなる。首を回し、あなたを見る。鼻があなたの腰に巻きつき、あなたを床から持ち上げる。獣はあなたを頭の上まで持ち上げ、ノミだらけの厚い毛の背中に、あなたを上下にこすりつける。",
+          "獣はあなたを耳の後ろのかゆい所に動かし、もっと強くこする。次は肩。次は横腹。いい場所が見つかると、そこにあなたを当てたまま、長いあいだ前後にこする。うれしそうな低い声を出す。毛と氷のかたまりが、あなたの髪とえりの中に落ちてくる。かゆみがおさまると、獣はあなたをわらの上に落とす。少しすると、またかゆくなる。鼻がまたあなたのほうへのびてくる。ノミがいるかぎり、オリファントはあなたを馬小屋の自分のそばに置いておく。"
+        ]
+      },
+      "de": {
+        "title": "Der Rückenkratzer",
+        "reason": "Der Olifant kratzte sich mit dir den juckenden Rücken",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Hoch in den verschneiten Bergen im Westen von Coerthas steht die Abendrot-Wacht, eine alte Festung Ishgards, die verloren ging, als die große Kälte kam. Letzte Woche ging ein Trupp ishgardischer Späher hinein und kam nicht zurück. Du gehst hinein, um sie zu finden. In den alten Ställen am Tor hat sich ein riesiger Olifant eingerichtet. Er ist ein Tier wie ein Elefant, mit langen Stoßzähnen und dickem Fell voller Eis und Flöhe. Wenn du verlierst, kommst du nicht am Tor vorbei."
+        ],
+        "defeat": [
+          "Der Olifant stampft, und der Boden bebt. Seine Stoßzähne werfen dich in eine Box. Er rammt dich mit dem Kopf gegen die Wand. Du rutschst ins Stroh und kommst nicht hoch.",
+          "Der Olifant kratzt sich die Seite an einem Pfosten, aber der Pfosten ist zu glatt. Er grunzt. Er dreht den Kopf und sieht dich an. Sein Rüssel schlingt sich um deine Taille und hebt dich vom Boden. Er hebt dich über seinen Kopf und reibt dich auf und ab über seinen Rücken, durch das dicke Fell voller Flöhe.",
+          "Er bewegt dich zu der juckenden Stelle hinter seinem Ohr und reibt fester. Dann zur Schulter. Dann die Seite hinunter. Findet er eine gute Stelle, hält er dich dort und reibt dich lange hin und her, mit einem tiefen, zufriedenen Laut. Klumpen aus Fell und Eis fallen dir in die Haare und in den Kragen. Als das Jucken vorbei ist, lässt er dich ins Stroh fallen. Kurz darauf juckt es wieder. Der Rüssel greift wieder nach dir. Der Olifant wird dich bei sich im Stall behalten, solange seine Flöhe leben."
+        ]
+      },
+      "fr": {
+        "title": "La gratteuse",
+        "reason": "L’olifant vous a prise avec sa trompe pour se gratter le dos",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Haut dans les montagnes enneigées de l’ouest du Coerthas se dresse le Vigile du Crépuscule, un vieux fort d’Ishgard perdu quand le grand froid est venu. La semaine dernière, un groupe d’éclaireurs ishgardais y est entré et n’est pas revenu. Vous y allez pour les retrouver. Dans les vieilles écuries près de la porte s’est installé un énorme olifant. C’est une bête comme un éléphant, avec de longues défenses et une épaisse fourrure pleine de glace et de puces. Si vous perdez, vous ne passerez pas la porte."
+        ],
+        "defeat": [
+          "L’olifant frappe du pied, et le sol tremble. Ses défenses vous projettent dans une stalle. Il vous écrase contre le mur avec sa tête. Vous glissez dans la paille et vous ne pouvez plus vous relever.",
+          "L’olifant se gratte le flanc contre un poteau, mais le poteau est trop lisse. Il grogne. Il tourne la tête et vous regarde. Sa trompe s’enroule autour de votre taille et vous soulève du sol. Il vous lève au-dessus de sa tête et vous frotte de haut en bas sur son dos, contre l’épaisse fourrure pleine de puces.",
+          "Il vous déplace vers l’endroit qui le démange derrière l’oreille et frotte plus fort. Puis vers l’épaule. Puis le long du flanc. Quand il trouve un bon endroit, il vous y garde et vous frotte longtemps d’avant en arrière, avec un son grave et content. Des touffes de poils et de glace tombent dans vos cheveux et dans votre col. Quand la démangeaison est passée, il vous laisse tomber dans la paille. Un peu plus tard, elle revient. La trompe se tend de nouveau vers vous. L’olifant vous gardera près de lui dans les écuries tant que ses puces vivront."
+        ]
+      },
+      "zh": {
+        "title": "挠背的",
+        "reason": "角牙古象用鼻子卷着你，拿你挠自己发痒的背",
+        "background": [
+          "你是光之战士。在库尔札斯西部的雪山高处，有一座叫暮卫塔的伊修加德旧要塞，大寒潮来的时候被丢下了。上个星期，一队伊修加德侦察兵走进去，再也没有出来。你进去找他们。大门边的旧马厩里住进了一头巨大的角牙古象。它像大象，长着长长的牙和厚厚的毛，毛里全是冰和跳蚤。你要是输了，就过不了大门。"
+        ],
+        "defeat": [
+          "角牙古象一跺脚，地面就在震。它的长牙把你甩进一个马栏里，它用头把你顶在墙上。你滑倒在稻草里，起不来了。",
+          "角牙古象在一根柱子上蹭它的身子，可是柱子太光滑了。它哼了一声，转过头来看着你。它的鼻子卷住你的腰，把你从地上提起来，举过头顶，在它满是跳蚤的厚毛背上上下地蹭。",
+          "它把你挪到耳朵后面发痒的地方，蹭得更用力。然后是肩膀，然后是身子侧面。找到一个舒服的地方，它就把你按在那里，前后蹭很久，喉咙里发出低沉满意的声音。一团团毛和冰掉进你的头发和衣领里。不痒了，它就把你丢在稻草上。过了一会儿，它又痒了，鼻子又朝你伸过来。只要它身上的跳蚤还活着，角牙古象就会把你留在马厩里它的身边。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614756
+    ],
+    "note": "Warrior of Light; the Dusk Vigil, the chapel and inner wall; Ser Yuhelmeric, undead knight still keeping watch",
+    "text": {
+      "en": {
+        "title": "Night Watch",
+        "reason": "Ser Yuhelmeric tied you on the wall to keep watch all night",
+        "background": [
+          "You are the Warrior of Light. You have searched the Dusk Vigil, the lost Ishgardian fort in the snow, from the gate to the stables. In the chapel by the inner wall, you find the missing scouts frozen in ice. Their killer stands guard there: Ser Yuhelmeric, the knight who commanded this fort long ago. He died in the cold, but he still keeps his watch and attacks everyone as an enemy. If you lose, he goes on killing all who come."
+        ],
+        "defeat": [
+          "Ser Yuhelmeric's blade shines with cold light. He strikes fast and never tires. Ice spreads from his sword across the floor and freezes your feet. His blade hits your shield arm, and the next blow knocks you down. You cannot rise.",
+          "He looks down at you. “A recruit asleep on her watch,” he says. “Little girl playing soldier. Stand up.” You cannot. He drags you up the stairs to the top of the inner wall. He ties you to a post with a rope around your chest so that you stand upright. He puts an old spear in your hands and ties your hands to it.",
+          "“A guard calls the watch every hour,” he says. “Say it: all is well.” You say nothing. He strikes the back of your legs with the flat of his blade. You say, “All is well.” He stands beside you and waits. When the next hour comes, he makes you say it again. Snow covers your shoulders. When your head drops, he lifts your chin with his gauntlet. “A guard does not sleep.” The night is long. Every hour, you call out that all is well over the empty snow. Ser Yuhelmeric will keep you at this post until relief comes, and no relief will come."
+        ]
+      },
+      "ja": {
+        "title": "夜の見張り",
+        "reason": "ユヘルメリックはあなたを城壁にしばり、夜通し見張りをさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたは雪の中のイシュガルドのとりで、ダスクヴィジルを、門から馬小屋まで探した。内側の城壁のそばの礼拝堂で、行方不明の偵察隊が氷づけになっているのを見つける。彼らを殺した者がそこで見張りをしている。昔このとりでを指揮していた騎士、剣光のユヘルメリックだ。彼は寒さの中で死んだが、今も見張りを続け、来る者をみな敵として襲う。負ければ、彼はこれからも来る者を殺し続ける。"
+        ],
+        "defeat": [
+          "ユヘルメリックの剣は冷たい光を放つ。彼はすばやく打ちこみ、少しも疲れない。剣から氷が床に広がり、あなたの足をこおらせる。刃があなたの盾の腕を打ち、次の一撃があなたを倒す。あなたは起き上がれない。",
+          "彼はあなたを見下ろす。「見張り中に寝ている新兵か。兵隊ごっこの小娘め。立て」。あなたは立てない。彼はあなたを引きずって階段を上がり、内側の城壁の上まで連れていく。そして胸に縄をかけてあなたを柱にしばり、まっすぐ立たせる。古い槍をあなたの手に持たせ、その手を槍にしばりつける。",
+          "「見張りは一時間ごとに声を上げる。言え、異状なし、と」。あなたは何も言わない。彼は剣の腹であなたのひざの裏を打つ。あなたは言う。「異状なし」。彼はあなたの横に立って待つ。次の一時間が来ると、また言わせる。雪があなたの肩に積もる。あなたの頭が下がると、彼は手甲であなたのあごを持ち上げる。「見張りは眠らない」。夜は長い。一時間ごとに、あなたは何もない雪原に向かって異状なしと叫ぶ。交代が来るまで、ユヘルメリックはあなたをこの持ち場に立たせておく。交代は来ない。"
+        ]
+      },
+      "de": {
+        "title": "Die Nachtwache",
+        "reason": "Yuhelmeric band dich an die Mauer, damit du die Nacht Wache hältst",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Abendrot-Wacht, die verlorene Festung Ishgards im Schnee, vom Tor bis zu den Ställen durchsucht. In der Kapelle an der inneren Mauer findest du die verschwundenen Späher, im Eis erfroren. Ihr Mörder hält dort Wache: Yuhelmeric, der Ritter, der diese Festung vor langer Zeit befehligte. Er starb in der Kälte, aber er hält noch immer Wache und greift jeden als Feind an. Wenn du verlierst, tötet er weiter alle, die kommen."
+        ],
+        "defeat": [
+          "Yuhelmerics Klinge leuchtet in kaltem Licht. Er schlägt schnell und wird nie müde. Eis breitet sich von seinem Schwert über den Boden aus und friert deine Füße fest. Seine Klinge trifft deinen Schildarm, und der nächste Schlag wirft dich um. Du kommst nicht hoch.",
+          "Er sieht auf dich herab. „Eine Rekrutin, die auf Wache schläft“, sagt er. „Ein kleines Mädchen, das Soldat spielt. Steh auf.“ Du kannst nicht. Er schleift dich die Treppe hinauf auf die innere Mauer. Er bindet dich mit einem Seil um die Brust an einen Pfosten, sodass du aufrecht stehst. Er drückt dir einen alten Speer in die Hände und bindet deine Hände daran fest.",
+          "„Eine Wache ruft jede Stunde“, sagt er. „Sag es: Alles ruhig.“ Du sagst nichts. Er schlägt dir mit der flachen Klinge in die Kniekehlen. Du sagst: „Alles ruhig.“ Er steht neben dir und wartet. Als die nächste Stunde kommt, lässt er es dich wieder sagen. Schnee bedeckt deine Schultern. Sinkt dein Kopf, hebt er dein Kinn mit dem Panzerhandschuh. „Eine Wache schläft nicht.“ Die Nacht ist lang. Jede Stunde rufst du über den leeren Schnee, dass alles ruhig ist. Yuhelmeric wird dich auf diesem Posten halten, bis die Ablösung kommt, und es kommt keine Ablösung."
+        ]
+      },
+      "fr": {
+        "title": "La garde de nuit",
+        "reason": "Yuhelmeric vous a attachée au rempart pour monter la garde",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez fouillé le Vigile du Crépuscule, le fort perdu d’Ishgard dans la neige, de la porte aux écuries. Dans la chapelle près du rempart intérieur, vous trouvez les éclaireurs disparus, gelés dans la glace. Leur meurtrier monte la garde là : sire Yuhelmeric Brillelame, le chevalier qui commandait ce fort il y a longtemps. Il est mort dans le froid, mais il garde toujours son poste et attaque tous ceux qui viennent. Si vous perdez, il continuera à tuer."
+        ],
+        "defeat": [
+          "La lame de Yuhelmeric brille d’une lumière froide. Il frappe vite et ne se fatigue jamais. La glace part de son épée sur le sol et gèle vos pieds. Sa lame touche votre bras au bouclier, et le coup suivant vous fait tomber. Vous ne pouvez plus vous relever.",
+          "Il vous regarde. « Une recrue qui dort pendant sa garde, dit-il. Une petite fille qui joue au soldat. Debout. » Vous ne pouvez pas. Il vous traîne dans l’escalier jusqu’en haut du rempart intérieur. Il vous attache à un poteau avec une corde autour de la poitrine, pour que vous teniez debout. Il met une vieille lance dans vos mains et attache vos mains à la lance.",
+          "« Une sentinelle crie toutes les heures, dit-il. Dis-le : tout va bien. » Vous ne dites rien. Il vous frappe derrière les genoux avec le plat de sa lame. Vous dites : « Tout va bien. » Il se tient à côté de vous et attend. Quand l’heure suivante arrive, il vous le fait redire. La neige couvre vos épaules. Quand votre tête tombe, il relève votre menton avec son gantelet. « Une sentinelle ne dort pas. » La nuit est longue. Toutes les heures, vous criez au-dessus de la neige vide que tout va bien. Yuhelmeric vous gardera à ce poste jusqu’à la relève, et aucune relève ne viendra."
+        ]
+      },
+      "zh": {
+        "title": "守夜",
+        "reason": "尤埃尔默里克把你当新兵绑在城墙上站岗，让你整夜报平安",
+        "background": [
+          "你是光之战士。你把雪中那座失落的伊修加德要塞暮卫塔，从大门一直搜到马厩。在内墙边的礼拜堂里，你找到了失踪的侦察兵，他们被冻在了冰里。杀死他们的人就守在那里：寒光剑尤埃尔默里克，很久以前指挥这座要塞的骑士。他死在了严寒里，可他还在站岗，把来的每一个人都当成敌人。你要是输了，他会继续杀死所有来这里的人。"
+        ],
+        "defeat": [
+          "尤埃尔默里克的剑发着冷光。他出手很快，从来不累。冰从他的剑下铺满了地面，冻住了你的脚。他的剑砍在你拿盾的胳膊上，下一剑把你打倒了。你起不来了。",
+          "他低头看着你。“站岗的时候睡觉的新兵，”他说，“玩当兵游戏的小丫头。站起来。”你站不起来。他把你拖上楼梯，拖到内墙顶上，用绳子绕过你的胸口把你绑在一根柱子上，让你直直地站着。他把一杆旧长枪塞进你手里，把你的手绑在枪上。",
+          "“哨兵每个钟头都要报一次，”他说，“说：一切平安。”你什么也没说。他用剑身打你的膝盖后面。你说：“一切平安。”他站在你旁边等着。下一个钟头到了，他又让你说一遍。雪落满了你的肩膀。你的头一垂下去，他就用铁手套托起你的下巴。“哨兵不能睡觉。”夜很长。每一个钟头，你都对着空荡荡的雪地喊一切平安。尤埃尔默里克会让你一直守着这个岗，直到有人来换岗，可是不会有人来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549221
+    ],
+    "note": "Warrior of Light; Sohm Al, the flowered slope; Raskovnik, giant flower",
+    "text": {
+      "en": {
+        "title": "Planted",
+        "reason": "Raskovnik planted you up to the neck and watered you",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea. You must cross into Dravania, the land of the dragons. The way goes over Sohm Al, a holy mountain where dragons nest. Its lower slopes are covered with strange plants that grew big on the dragons' aether. On a slope full of flowers, a giant flower named Raskovnik blocks the path. Its roots go deep into the mountain. If you lose, you cannot reach the dragon lands."
+        ],
+        "defeat": [
+          "Raskovnik shakes clouds of yellow pollen over you. You cough and your eyes burn. Its vines whip your legs and pull you off your feet. A thick vine strikes your chest, and you fall among its roots.",
+          "The roots move. They wrap around your legs and your waist and begin to pull you down into the soft earth. You dig your hands into the soil, but the roots pull harder. The earth closes over your hips, your chest and your shoulders. The roots stop when only your head is above the ground. Raskovnik presses the soil tight around your neck with its leaves.",
+          "Then it bends its great flower over you. Sap drips from its petals onto your head and runs down your face. It is watering you. A smaller vine turns your head toward the sun. When you turn it away, the vine turns it back. Raskovnik pulls a few small weeds that grow near you, as a gardener would. Each morning it will water you again, and each evening it will turn your face to the setting sun. You will stay planted on the slope with the other flowers."
+        ]
+      },
+      "ja": {
+        "title": "植えられて",
+        "reason": "ラスコヴニクはあなたを首まで土に引きこみ、苗のように水をやった",
+        "background": [
+          "あなたは光の戦士だ。あなたの名はエオルゼア中に知られている。あなたは竜の住む土地、ドラヴァニアへ渡らなければならない。その道は、竜が巣を作る霊峰ソーム・アルを越えていく。山のふもとの斜面は、竜のエーテルを浴びて大きく育った奇妙な植物でおおわれている。花でいっぱいの斜面で、ラスコヴニクという巨大な花が道をふさいでいる。その根は山の奥深くまでのびている。負ければ、竜の土地にはたどり着けない。"
+        ],
+        "defeat": [
+          "ラスコヴニクがあなたに黄色い花粉の雲をふりかける。あなたはせきこみ、目が焼けるように痛む。つるがあなたの足を打ち、あなたは足をすくわれる。太いつるが胸を打ち、あなたは根の間に倒れる。",
+          "根が動く。根はあなたの足と腰に巻きつき、やわらかい土の中にあなたを引きこみはじめる。あなたは両手を土に立てるが、根はもっと強く引く。土が腰を、胸を、肩をおおっていく。頭だけが地面の上に出たところで、根は止まる。ラスコヴニクは葉で、あなたの首のまわりの土をしっかり押し固める。",
+          "それから大きな花をあなたの上にかがめる。花びらから樹液がしたたり、あなたの頭にかかって顔を流れ落ちる。あなたに水をやっているのだ。細いつるがあなたの顔を太陽のほうへ向ける。あなたが顔をそむけると、つるがまた向け直す。ラスコヴニクは庭師のように、あなたのそばに生えた小さな雑草を何本か抜く。毎朝、それはまたあなたに水をやり、毎夕、あなたの顔を沈む太陽のほうへ向ける。あなたはほかの花といっしょに、この斜面に植えられたままになる。"
+        ]
+      },
+      "de": {
+        "title": "Eingepflanzt",
+        "reason": "Raskovnik pflanzte dich bis zum Hals ein und goss dich",
+        "background": [
+          "Du bist die Kriegerin des Lichts, berühmt in ganz Eorzea. Du musst nach Dravanien hinüber, in das Land der Drachen. Der Weg führt über Sohm Al, einen heiligen Berg, auf dem Drachen nisten. Seine unteren Hänge sind voller seltsamer Pflanzen, die vom Äther der Drachen groß geworden sind. An einem Hang voller Blumen versperrt eine riesige Blume namens Raskovnik den Weg. Ihre Wurzeln reichen tief in den Berg. Wenn du verlierst, erreichst du das Land der Drachen nicht."
+        ],
+        "defeat": [
+          "Raskovnik schüttelt Wolken aus gelbem Blütenstaub über dich. Du hustest, und deine Augen brennen. Ihre Ranken peitschen deine Beine und reißen dich von den Füßen. Eine dicke Ranke trifft deine Brust, und du fällst zwischen ihre Wurzeln.",
+          "Die Wurzeln bewegen sich. Sie schlingen sich um deine Beine und deine Taille und ziehen dich in die weiche Erde. Du gräbst die Hände in den Boden, aber die Wurzeln ziehen stärker. Die Erde schließt sich über deinen Hüften, deiner Brust und deinen Schultern. Die Wurzeln halten an, als nur noch dein Kopf aus dem Boden ragt. Raskovnik drückt mit ihren Blättern die Erde um deinen Hals fest.",
+          "Dann neigt sie ihre große Blüte über dich. Saft tropft von ihren Blütenblättern auf deinen Kopf und läuft dir übers Gesicht. Sie gießt dich. Eine kleinere Ranke dreht deinen Kopf zur Sonne. Drehst du ihn weg, dreht die Ranke ihn zurück. Raskovnik zupft ein paar kleine Unkräuter neben dir aus, wie ein Gärtner. Jeden Morgen wird sie dich wieder gießen, und jeden Abend wird sie dein Gesicht zur untergehenden Sonne drehen. Du bleibst mit den anderen Blumen am Hang eingepflanzt."
+        ]
+      },
+      "fr": {
+        "title": "Plantée",
+        "reason": "Raskovnik vous a plantée jusqu’au cou et vous a arrosée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans toute l’Éorzéa. Vous devez passer en Dravania, le pays des dragons. Le chemin traverse Sohm Al, une montagne sacrée où nichent les dragons. Ses pentes basses sont couvertes de plantes étranges devenues grandes grâce à l’éther des dragons. Sur une pente pleine de fleurs, une fleur géante nommée Raskovnik barre le chemin. Ses racines s’enfoncent loin dans la montagne. Si vous perdez, vous n’atteindrez pas le pays des dragons."
+        ],
+        "defeat": [
+          "Raskovnik secoue sur vous des nuages de pollen jaune. Vous toussez, et vos yeux brûlent. Ses lianes fouettent vos jambes et vous font tomber. Une grosse liane frappe votre poitrine, et vous tombez parmi ses racines.",
+          "Les racines bougent. Elles s’enroulent autour de vos jambes et de votre taille et commencent à vous tirer dans la terre molle. Vous enfoncez les mains dans le sol, mais les racines tirent plus fort. La terre se referme sur vos hanches, votre poitrine, vos épaules. Les racines s’arrêtent quand seule votre tête dépasse du sol. Raskovnik tasse la terre autour de votre cou avec ses feuilles.",
+          "Puis elle penche sa grande fleur au-dessus de vous. De la sève coule de ses pétales sur votre tête et sur votre visage. Elle vous arrose. Une petite liane tourne votre tête vers le soleil. Quand vous la détournez, la liane la remet en place. Raskovnik arrache quelques petites mauvaises herbes près de vous, comme un jardinier. Chaque matin, elle vous arrosera de nouveau, et chaque soir, elle tournera votre visage vers le soleil couchant. Vous resterez plantée sur la pente avec les autres fleurs."
+        ]
+      },
+      "zh": {
+        "title": "种下去",
+        "reason": "破锁花王把你拉进土里只露出脑袋，像浇树苗一样给你浇水",
+        "background": [
+          "你是光之战士，整个艾欧泽亚都知道你的名字。你必须到龙族的土地龙堡去，路要翻过索姆阿尔灵峰，那是龙筑巢的圣山。山脚的坡上长满了奇怪的植物，它们吸了龙的以太，长得很大。在一片开满花的坡上，一朵叫破锁花王的巨花挡住了路。它的根一直扎进山的深处。你要是输了，就到不了龙族的土地。"
+        ],
+        "defeat": [
+          "破锁花王朝你撒下一团团黄色的花粉。你咳嗽起来，眼睛火辣辣地疼。它的藤抽在你腿上，把你绊倒。一根粗藤打在你胸口，你倒在了它的根中间。",
+          "根动了起来。它们缠住你的腿和腰，开始把你往松软的土里拉。你把手插进土里，可根拉得更用力。土没过了你的腰、胸口和肩膀，直到只剩脑袋露在地面上，根才停下。破锁花王用叶子把你脖子周围的土压紧。",
+          "然后它把大花朵弯到你头顶上。树汁从花瓣上滴下来，落在你头上，顺着你的脸流下去。它在给你浇水。一根细藤把你的脸转向太阳。你把脸转开，细藤又把它转回去。破锁花王像园丁一样，拔掉了你旁边的几根小杂草。每天早上它都会再给你浇水，每天傍晚它都会把你的脸转向落下的太阳。你会和别的花一起，一直种在这片坡上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614757
+    ],
+    "note": "Warrior of Light; Sohm Al, the dragon nesting ledge; Myath, dragon",
+    "text": {
+      "en": {
+        "title": "Lie Down",
+        "reason": "Myath roared in your face each time you raised your head",
+        "background": [
+          "You are the Warrior of Light. You have passed the flowered slopes of Sohm Al, the holy mountain of the dragons, and you climb higher toward the pass into Dravania. Near the top, on a wide ledge of rock, the dragon Myath keeps the nests of his kin. He hates the people of Ishgard, who have fought the dragons for a thousand years. To him, you smell of Ishgard. If you lose, the pass stays closed."
+        ],
+        "defeat": [
+          "Myath spits poison that burns the rock. He beats his wings and blows you off your feet. His tail sweeps you across the ledge and his claws slam you down. You lie on the stone and cannot rise.",
+          "Myath lowers his head over you. “Thief from the city of stone,” he says. “Lie down where you belong.” You push yourself up on one arm. He opens his mouth and roars straight into your face. The sound is so loud that your ears ring and your arm gives way. You fall flat on the stone.",
+          "He waits. You lift your head. He roars again, and you drop. You try to roll onto your side. He roars, and you lie still. Young dragons come out of their nests to watch. Each time you move, Myath roars, and each time the young dragons copy him with small, high roars of their own. Soon you cannot hear anything but ringing. You stop trying to move. Myath lays his head on the rock beside you and keeps one eye open. If you lift your head again, he will roar again."
+        ]
+      },
+      "ja": {
+        "title": "伏せていろ",
+        "reason": "あなたが頭を上げるたびに、マイスは顔の前でほえて地面に伏せさせた",
+        "background": [
+          "あなたは光の戦士だ。あなたは竜の霊峰ソーム・アルの花の斜面を越え、ドラヴァニアへの峠を目指してさらに登っていく。頂上近くの広い岩だなで、竜マイスが仲間の巣を守っている。彼はイシュガルドの人間を憎んでいる。イシュガルドは千年も竜と戦ってきたからだ。彼にとって、あなたはイシュガルドのにおいがする。負ければ、峠は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "マイスは岩を焼く毒をはく。翼を打ち、あなたを吹き飛ばす。尾があなたを岩だなの上で払い、爪があなたをたたきつける。あなたは石の上に倒れ、起き上がれない。",
+          "マイスはあなたの上に頭を下げる。「石の都の盗人め。おまえにふさわしい所に伏せていろ」。あなたは片腕で体を起こす。彼は口を開け、あなたの顔に向かってまっすぐほえる。音があまりに大きく、耳が鳴り、腕の力がぬける。あなたは石の上にうつぶせに倒れる。",
+          "彼は待つ。あなたが頭を上げる。彼がまたほえ、あなたはまた倒れる。横を向こうとする。彼がほえ、あなたは動けなくなる。若い竜たちが巣から出てきて見物する。あなたが動くたびにマイスがほえ、そのたびに若い竜たちが、小さく高い声でまねをしてほえる。やがて、あなたには耳鳴りしか聞こえなくなる。あなたは動こうとするのをやめる。マイスはあなたの横の岩に頭をのせ、片目を開けたままにしておく。あなたがまた頭を上げれば、彼はまたほえる。"
+        ]
+      },
+      "de": {
+        "title": "Bleib unten",
+        "reason": "Myath brüllte dich an, sobald du den Kopf hobst",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die Blumenhänge von Sohm Al hinter dir, dem heiligen Berg der Drachen, und kletterst höher zum Pass nach Dravanien. Nahe dem Gipfel, auf einem breiten Felsvorsprung, hütet der Drache Myath die Nester seiner Sippe. Er hasst die Menschen von Ishgard, die seit tausend Jahren gegen die Drachen kämpfen. Für ihn riechst du nach Ishgard. Wenn du verlierst, bleibt der Pass verschlossen."
+        ],
+        "defeat": [
+          "Myath speit Gift, das den Fels verbrennt. Er schlägt mit den Flügeln und weht dich von den Füßen. Sein Schwanz fegt dich über den Vorsprung, und seine Klauen schmettern dich zu Boden. Du liegst auf dem Stein und kommst nicht hoch.",
+          "Myath senkt den Kopf über dich. „Diebin aus der Stadt aus Stein“, sagt er. „Bleib unten, wo du hingehörst.“ Du stemmst dich auf einen Arm. Er öffnet das Maul und brüllt dir direkt ins Gesicht. Der Laut ist so laut, dass deine Ohren klingeln und dein Arm nachgibt. Du fällst flach auf den Stein.",
+          "Er wartet. Du hebst den Kopf. Er brüllt wieder, und du fällst. Du versuchst, dich auf die Seite zu rollen. Er brüllt, und du liegst still. Junge Drachen kommen aus ihren Nestern und sehen zu. Jedes Mal, wenn du dich bewegst, brüllt Myath, und jedes Mal ahmen die jungen Drachen ihn mit kleinen, hohen Lauten nach. Bald hörst du nur noch ein Klingeln. Du versuchst nicht mehr, dich zu bewegen. Myath legt den Kopf neben dir auf den Fels und hält ein Auge offen. Hebst du den Kopf wieder, wird er wieder brüllen."
+        ]
+      },
+      "fr": {
+        "title": "Couchée",
+        "reason": "Myath vous rugissait au visage dès que vous leviez la tête",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez passé les pentes fleuries de Sohm Al, la montagne sacrée des dragons, et vous montez plus haut vers le col de Dravania. Près du sommet, sur une large corniche, le dragon Myath garde les nids des siens. Il hait les gens d’Ishgard, qui combattent les dragons depuis mille ans. Pour lui, vous sentez Ishgard. Si vous perdez, le col reste fermé."
+        ],
+        "defeat": [
+          "Myath crache un poison qui brûle la roche. Il bat des ailes et vous renverse. Sa queue vous balaie sur la corniche et ses griffes vous écrasent au sol. Vous restez étendue sur la pierre et vous ne pouvez pas vous relever.",
+          "Myath baisse la tête au-dessus de vous. « Voleuse de la ville de pierre, dit-il. Reste couchée, c’est ta place. » Vous vous redressez sur un bras. Il ouvre la gueule et vous rugit en plein visage. Le bruit est si fort que vos oreilles sifflent et que votre bras lâche. Vous retombez à plat sur la pierre.",
+          "Il attend. Vous levez la tête. Il rugit encore, et vous retombez. Vous essayez de rouler sur le côté. Il rugit, et vous restez immobile. De jeunes dragons sortent de leurs nids pour regarder. Chaque fois que vous bougez, Myath rugit, et chaque fois les jeunes dragons l’imitent avec de petits rugissements aigus. Bientôt, vous n’entendez plus qu’un sifflement. Vous arrêtez d’essayer de bouger. Myath pose la tête sur la roche à côté de vous et garde un œil ouvert. Si vous levez encore la tête, il rugira encore."
+        ]
+      },
+      "zh": {
+        "title": "趴着别动",
+        "reason": "你每次抬起头，迈斯龙就对着你的脸大吼，直到你重新趴下",
+        "background": [
+          "你是光之战士。你翻过了龙的圣山索姆阿尔开满花的山坡，往更高的地方爬，要去通往龙堡的山口。快到山顶的地方有一块宽宽的岩台，迈斯龙在那里守着同族的巢。他恨伊修加德的人，因为伊修加德和龙打了一千年的仗。在他闻来，你身上有伊修加德的味道。你要是输了，山口就一直关着。"
+        ],
+        "defeat": [
+          "迈斯龙吐出能烧穿岩石的毒液。他扇动翅膀，把你吹倒。他的尾巴把你扫过岩台，爪子把你砸在地上。你躺在石头上，起不来了。",
+          "迈斯龙把头低到你上方。“石头城来的小偷，”他说，“趴在你该趴的地方。”你用一只胳膊撑起身子。他张开嘴，正对着你的脸大吼一声。声音大得你耳朵嗡嗡响，胳膊一软，你又趴倒在石头上。",
+          "他等着。你抬起头，他又吼，你又倒下。你想翻个身，他一吼，你就不敢动了。小龙们从巢里爬出来看。你每动一下，迈斯龙就吼一声，小龙们也跟着学，发出又小又尖的吼声。很快你什么也听不见了，只有耳朵里的嗡嗡声。你不再想动了。迈斯龙把头搁在你旁边的岩石上，睁着一只眼睛。你要是再抬头，他就会再吼。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483685
+    ],
+    "note": "Warrior of Light; Sohm Al, the summit; Tioman, dragon servant of Nidhogg",
+    "text": {
+      "en": {
+        "title": "Bow to Nidhogg",
+        "reason": "Tioman pushed your head into the snow at Nidhogg’s name",
+        "background": [
+          "You are the Warrior of Light. You have climbed all of Sohm Al, the holy mountain of the dragons, and you stand at its snowy summit. Beyond it lies Dravania. Here the dragon Tioman waits for you. He serves Nidhogg, the great dragon who leads the war against Ishgard. Tioman wants to stop you before you can cross. If you lose, the way into Dravania stays closed."
+        ],
+        "defeat": [
+          "Tioman calls down stones of fire from the sky. They break around you and throw you through the snow. His dark magic wraps around your arms and drains your strength. His tail strikes you, and you fall face down at the summit. You cannot stand.",
+          "Tioman turns his great head to the west, toward Nidhogg's lands. “Mortal,” he says, “you have climbed the mountain of my lord. Now you will honor him.” He sets one claw on the back of your head. “Each time you hear his name, you will bow.”",
+          "He begins to speak. He tells the story of the thousand-year war, and of Nidhogg's lost eye, and of Nidhogg's anger. Each time he says “Nidhogg,” his claw presses your face down into the snow. Then he lifts it and goes on. He says the name many times. The other dragons of the mountain land on the rocks around the summit to watch. When you stop moving with the claw, he presses harder. The speech goes on until the sun sets behind Dravania. Then Tioman tells you to stay facing west, and he keeps his claw on your head."
+        ]
+      },
+      "ja": {
+        "title": "ニーズヘッグに礼を",
+        "reason": "ティオマンはニーズヘッグの名を言うたびに、あなたの頭を雪に押しつけた",
+        "background": [
+          "あなたは光の戦士だ。あなたは竜の霊峰ソーム・アルを登りきり、雪におおわれた頂上に立つ。その向こうにはドラヴァニアがある。ここで竜ティオマンがあなたを待っている。彼は、イシュガルドとの戦いを率いる邪竜ニーズヘッグに仕えている。ティオマンは、あなたが山を越える前に止めようとしている。負ければ、ドラヴァニアへの道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "ティオマンは空から火の岩を呼び落とす。岩はあなたのまわりでくだけ、あなたを雪の上に吹き飛ばす。黒い魔法があなたの腕にからみつき、力をうばう。尾があなたを打ち、あなたは頂上の雪にうつぶせに倒れる。立ち上がれない。",
+          "ティオマンは大きな頭を西へ、ニーズヘッグの土地のほうへ向ける。「人間よ、おまえは我が主の山に登った。ならば主に礼をつくせ」。彼は爪を一本、あなたの頭の後ろに当てる。「その名を聞くたびに、頭を下げるのだ」。",
+          "彼は語りはじめる。千年の戦いの話、ニーズヘッグがうしなった目の話、ニーズヘッグの怒りの話だ。「ニーズヘッグ」と言うたびに、彼の爪があなたの顔を雪に押しこむ。それから爪を上げて、話を続ける。その名は何度も出てくる。山のほかの竜たちが、頂上のまわりの岩に降りてきて見物する。あなたが爪に合わせて動かなくなると、彼はもっと強く押す。話は、太陽がドラヴァニアの向こうに沈むまで続く。それからティオマンは、西を向いたままでいろと言い、爪をあなたの頭にのせたままにする。"
+        ]
+      },
+      "de": {
+        "title": "Verneig dich vor Nidhogg",
+        "reason": "Tioman drückte bei Nidhoggs Namen deinen Kopf in den Schnee",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast Sohm Al, den heiligen Berg der Drachen, ganz erklommen und stehst auf seinem verschneiten Gipfel. Dahinter liegt Dravanien. Hier wartet der Drache Tioman auf dich. Er dient Nidhogg, dem großen Drachen, der den Krieg gegen Ishgard führt. Tioman will dich aufhalten, bevor du hinüberkommst. Wenn du verlierst, bleibt der Weg nach Dravanien verschlossen."
+        ],
+        "defeat": [
+          "Tioman ruft Feuersteine vom Himmel. Sie zerbrechen um dich herum und schleudern dich durch den Schnee. Seine dunkle Magie legt sich um deine Arme und raubt dir die Kraft. Sein Schwanz trifft dich, und du fällst mit dem Gesicht nach unten auf den Gipfel. Du kannst nicht aufstehen.",
+          "Tioman dreht seinen großen Kopf nach Westen, zu Nidhoggs Land. „Sterbliche“, sagt er, „du hast den Berg meines Herrn bestiegen. Nun wirst du ihn ehren.“ Er legt eine Klaue auf deinen Hinterkopf. „Jedes Mal, wenn du seinen Namen hörst, verneigst du dich.“",
+          "Er beginnt zu sprechen. Er erzählt vom tausendjährigen Krieg, von Nidhoggs verlorenem Auge und von Nidhoggs Zorn. Jedes Mal, wenn er „Nidhogg“ sagt, drückt seine Klaue dein Gesicht in den Schnee. Dann hebt er sie und spricht weiter. Er sagt den Namen viele Male. Die anderen Drachen des Berges landen auf den Felsen um den Gipfel und sehen zu. Bewegst du dich nicht mehr mit der Klaue, drückt er fester. Die Rede dauert, bis die Sonne hinter Dravanien untergeht. Dann sagt Tioman dir, du sollst nach Westen gewandt bleiben, und lässt seine Klaue auf deinem Kopf."
+        ]
+      },
+      "fr": {
+        "title": "Salue Nidhogg",
+        "reason": "Tioman vous enfonçait la tête dans la neige au nom de Nidhogg",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez gravi toute la montagne sacrée des dragons, Sohm Al, et vous êtes à son sommet enneigé. Au-delà se trouve la Dravania. Ici, le dragon Tioman vous attend. Il sert Nidhogg, le grand dragon qui mène la guerre contre Ishgard. Tioman veut vous arrêter avant que vous ne passiez. Si vous perdez, le chemin de la Dravania reste fermé."
+        ],
+        "defeat": [
+          "Tioman fait tomber du ciel des pierres de feu. Elles éclatent autour de vous et vous projettent dans la neige. Sa magie noire s’enroule autour de vos bras et vous vide de vos forces. Sa queue vous frappe, et vous tombez face contre le sol au sommet. Vous ne pouvez plus vous lever.",
+          "Tioman tourne sa grande tête vers l’ouest, vers les terres de Nidhogg. « Mortelle, dit-il, tu as gravi la montagne de mon maître. Maintenant, tu vas l’honorer. » Il pose une griffe sur l’arrière de votre tête. « Chaque fois que tu entendras son nom, tu t’inclineras. »",
+          "Il commence à parler. Il raconte la guerre de mille ans, l’œil perdu de Nidhogg et la colère de Nidhogg. Chaque fois qu’il dit « Nidhogg », sa griffe enfonce votre visage dans la neige. Puis il la relève et continue. Il dit le nom de nombreuses fois. Les autres dragons de la montagne se posent sur les rochers autour du sommet pour regarder. Quand vous ne bougez plus avec la griffe, il appuie plus fort. Le discours dure jusqu’à ce que le soleil se couche derrière la Dravania. Puis Tioman vous dit de rester tournée vers l’ouest, et il garde sa griffe sur votre tête."
+        ]
+      },
+      "zh": {
+        "title": "向尼德霍格行礼",
+        "reason": "刁曼每说一次尼德霍格的名字，就把你的头按进雪里一次",
+        "background": [
+          "你是光之战士。你爬完了龙的圣山索姆阿尔，站在积雪的山顶上。山那边就是龙堡。巨龙刁曼在这里等着你。他侍奉尼德霍格，就是带领龙族和伊修加德打仗的那条邪龙。刁曼想在你翻过山之前拦住你。你要是输了，去龙堡的路就一直关着。"
+        ],
+        "defeat": [
+          "刁曼从天上召下燃烧的石头。石头在你身边炸开，把你掀翻在雪里。他的黑魔法缠住你的胳膊，吸走了你的力气。他的尾巴打中你，你脸朝下倒在山顶上，站不起来了。",
+          "刁曼把巨大的头转向西边，转向尼德霍格的土地。“凡人，”他说，“你爬上了我主人的山，现在你要向他行礼。”他把一只爪子放在你的后脑勺上。“每听到一次他的名字，你就低一次头。”",
+          "他开始讲话。他讲一千年的战争，讲尼德霍格失去的那只眼睛，讲尼德霍格的愤怒。他每说一次“尼德霍格”，爪子就把你的脸按进雪里一次，然后抬起来，接着讲。这个名字他说了很多很多遍。山上的其他龙落在山顶四周的岩石上看着。你不再跟着爪子动了，他就按得更用力。他一直讲到太阳落到龙堡那边。然后刁曼叫你一直朝着西边，他的爪子一直放在你的头上。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549223
+    ],
+    "note": "Warrior of Light; the Aery, the bridge to Nidhogg's hall; Rangda, lightning dragon",
+    "text": {
+      "en": {
+        "title": "Crawl to the Door",
+        "reason": "Rangda made you crawl to Nidhogg’s door under lightning",
+        "background": [
+          "You are the Warrior of Light, the hero Ishgard now follows. Nidhogg, the great dragon at war with Ishgard, has gathered his army in the Aery, his nest of black rock in the misty mountains of Dravania. You and the dragoon Estinien have come to end the war here. On the long stone bridge to Nidhogg's hall, the dragon Rangda guards the way with lightning. If you lose, Nidhogg's army flies on Ishgard."
+        ],
+        "defeat": [
+          "Rangda calls lightning down onto the bridge. It strikes the stone around you and then strikes you. Your arms jerk and your weapon falls. Another bolt throws you down on your face. Your body shakes and will not obey you.",
+          "Rangda lands beside you. She points her head toward the great door of Nidhogg's hall at the far end of the bridge. “You came to see my lord,” she says. “Then go to his door. On your hands and knees, like the beast you are.”",
+          "You do not move. A small bolt of lightning strikes your back. Your body jerks, and you start to crawl. Rangda walks beside you. When you stop to rest, a small bolt strikes your back again. When your arms give way, another bolt makes you get up. The bridge is long. Dragons sit on the rocks on both sides and watch you crawl past. You stop many times, and each time the lightning comes. At last you reach the door. Rangda pushes you down in front of it with her claw. “Wait here,” she says. “My lord will see you when he wishes.”"
+        ]
+      },
+      "ja": {
+        "title": "扉まではっていけ",
+        "reason": "ランダはあなたをニーズヘッグの扉まではわせ、止まるたびに雷を当てた",
+        "background": [
+          "あなたは光の戦士だ。今ではイシュガルドの人々があなたについてくる。イシュガルドと戦う邪竜ニーズヘッグは、ドラヴァニアの霧の山にある黒い岩の巣、ドラゴンズエアリーに軍勢を集めた。あなたは竜騎士エスティニアンとともに、ここで戦争を終わらせに来た。ニーズヘッグの広間へ続く長い石の橋で、竜ランダが雷で道を守っている。負ければ、ニーズヘッグの軍勢がイシュガルドへ飛んでいく。"
+        ],
+        "defeat": [
+          "ランダは橋の上に雷を呼ぶ。雷はあなたのまわりの石を打ち、それからあなたを打つ。腕がはね上がり、武器が落ちる。次の雷があなたをうつぶせに倒す。体がふるえて、言うことを聞かない。",
+          "ランダがあなたの横に降りる。彼女は橋の向こうはしにある、ニーズヘッグの広間の大きな扉のほうへ頭を向ける。「我が主に会いに来たのだろう。ならば扉まで行け。けものらしく、手とひざで」。",
+          "あなたは動かない。小さな雷があなたの背中に落ちる。体がはね、あなたははいはじめる。ランダはあなたの横を歩く。あなたが止まって休むと、また小さな雷が背中に落ちる。腕がくずれると、別の雷があなたを起こす。橋は長い。橋の両側の岩に竜たちがとまり、はっていくあなたを見ている。あなたは何度も止まり、そのたびに雷が来る。ついにあなたは扉にたどり着く。ランダは爪であなたをその前に押し伏せる。「ここで待て。我が主の気が向いたら会ってくださる」。"
+        ]
+      },
+      "de": {
+        "title": "Kriech zur Tür",
+        "reason": "Rangda ließ dich unter Blitzen zu Nidhoggs Tür kriechen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin, der Ishgard jetzt folgt. Nidhogg, der große Drache im Krieg mit Ishgard, hat sein Heer im Nest des Drachen versammelt, seinem Hort aus schwarzem Fels in den nebligen Bergen Dravaniens. Du und der Dragoon Estinien seid gekommen, um den Krieg hier zu beenden. Auf der langen Steinbrücke zu Nidhoggs Halle bewacht die Drachin Rangda den Weg mit Blitzen. Wenn du verlierst, fliegt Nidhoggs Heer gegen Ishgard."
+        ],
+        "defeat": [
+          "Rangda ruft Blitze auf die Brücke. Sie schlagen in den Stein um dich und dann in dich. Deine Arme zucken, und deine Waffe fällt. Ein weiterer Blitz wirft dich aufs Gesicht. Dein Körper zittert und gehorcht dir nicht.",
+          "Rangda landet neben dir. Sie richtet den Kopf auf das große Tor von Nidhoggs Halle am anderen Ende der Brücke. „Du wolltest meinen Herrn sehen“, sagt sie. „Dann geh zu seiner Tür. Auf Händen und Knien, wie das Tier, das du bist.“",
+          "Du bewegst dich nicht. Ein kleiner Blitz trifft deinen Rücken. Dein Körper zuckt, und du fängst an zu kriechen. Rangda geht neben dir. Hältst du an, um zu ruhen, trifft wieder ein kleiner Blitz deinen Rücken. Geben deine Arme nach, bringt dich ein weiterer Blitz hoch. Die Brücke ist lang. Drachen sitzen auf den Felsen zu beiden Seiten und sehen dir beim Kriechen zu. Du hältst viele Male an, und jedes Mal kommt der Blitz. Endlich erreichst du die Tür. Rangda drückt dich mit der Klaue davor nieder. „Warte hier“, sagt sie. „Mein Herr empfängt dich, wann er will.“"
+        ]
+      },
+      "fr": {
+        "title": "Rampe jusqu’à la porte",
+        "reason": "Rangda vous a fait ramper sous la foudre jusqu’à la porte de Nidhogg",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l’héroïne qu’Ishgard suit désormais. Nidhogg, le grand dragon en guerre contre Ishgard, a réuni son armée dans l’Aire, son repaire de roche noire dans les montagnes brumeuses de Dravania. Vous et le chevalier dragon Estinien êtes venus mettre fin à la guerre ici. Sur le long pont de pierre qui mène à la salle de Nidhogg, la dragonne Rangda garde le chemin avec la foudre. Si vous perdez, l’armée de Nidhogg s’envole vers Ishgard."
+        ],
+        "defeat": [
+          "Rangda appelle la foudre sur le pont. Elle frappe la pierre autour de vous, puis elle vous frappe. Vos bras sursautent et votre arme tombe. Un autre éclair vous jette face contre le sol. Votre corps tremble et ne vous obéit plus.",
+          "Rangda se pose à côté de vous. Elle tourne la tête vers la grande porte de la salle de Nidhogg, au bout du pont. « Tu es venue voir mon maître, dit-elle. Alors va jusqu’à sa porte. À quatre pattes, comme la bête que tu es. »",
+          "Vous ne bougez pas. Un petit éclair frappe votre dos. Votre corps sursaute, et vous commencez à ramper. Rangda marche à côté de vous. Quand vous vous arrêtez pour souffler, un petit éclair frappe encore votre dos. Quand vos bras lâchent, un autre éclair vous fait repartir. Le pont est long. Des dragons sont posés sur les rochers des deux côtés et vous regardent ramper. Vous vous arrêtez souvent, et chaque fois la foudre vient. Enfin, vous atteignez la porte. Rangda vous plaque au sol devant elle avec sa griffe. « Attends ici, dit-elle. Mon maître te recevra quand il le voudra. »"
+        ]
+      },
+      "zh": {
+        "title": "爬到门口去",
+        "reason": "琅妲巫龙逼你爬到尼德霍格的门前，你一停下就用雷电打你",
+        "background": [
+          "你是光之战士，伊修加德的人现在都跟着你。和伊修加德打仗的邪龙尼德霍格，把他的大军聚集在龙巢神殿，那是龙堡雾山里一座黑色岩石的巢穴。你和龙骑士埃斯蒂尼安来到这里，要结束这场战争。在通往尼德霍格大厅的长石桥上，琅妲巫龙用雷电守着路。你要是输了，尼德霍格的大军就会飞向伊修加德。"
+        ],
+        "defeat": [
+          "琅妲巫龙把雷电召到桥上。雷电打在你身边的石头上，然后打在你身上。你的胳膊一抽，武器掉了。又一道雷电把你打得脸朝下倒在地上。你的身体在发抖，不听使唤。",
+          "琅妲巫龙落在你旁边。她把头转向桥那头尼德霍格大厅的大门。“你是来见我主人的，”她说，“那就到他的门口去。像野兽一样，用手和膝盖爬过去。”",
+          "你没有动。一道小雷电打在你背上。你的身体一抽，开始往前爬。琅妲巫龙在你旁边走着。你停下来喘气，小雷电就又打在你背上。你的胳膊撑不住了，又一道雷电让你撑起来。桥很长。桥两边的岩石上落着一条条龙，看着你从它们面前爬过去。你停下了很多次，每一次雷电都会来。最后你爬到了门前。琅妲巫龙用爪子把你按趴在门口。“在这里等着，”她说，“我的主人想见你的时候，自然会见你。”"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614759
+    ],
+    "note": "Warrior of Light; the Aery, the hall before Nidhogg's throne; Gyascutus, huge bloated beast",
+    "text": {
+      "en": {
+        "title": "The Cushion",
+        "reason": "Gyascutus sat down on you and went to sleep there, snoring",
+        "background": [
+          "You are the Warrior of Light. You have crossed the long bridge of the Aery, the black nest of the great dragon Nidhogg, and you are close to his throne. In the last hall before it lives Gyascutus, a huge beast that Nidhogg keeps as a guard. It can fill its body with air until it is as round as a hill. It is slow, heavy and always sleepy. If you lose, you never reach Nidhogg."
+        ],
+        "defeat": [
+          "Gyascutus fills itself with air and grows huge. It breathes out a cloud of foul smoke, and you choke. Then it jumps and lands on the ground beside you, and the blow throws you down. It bellows, and the sound knocks the breath out of you. You cannot get up.",
+          "Gyascutus yawns. It looks around the hall for a soft place to lie down. It looks at you. It walks over, turns around once and sits down on you. Its great round belly covers you from your shoulders to your knees. Only your head and your boots stick out. Your ribs creak under the weight.",
+          "It shifts left and right until it is comfortable. Then it closes its eyes. Soon it is snoring. Each snore makes its body rise and fall on top of you. When you push against it with your hands, it grunts in its sleep and settles lower. When it rolls a little in a dream, you are pressed into the stone. Hours pass. It does not wake. Dragons fly in and out of the hall and do not look at you. Gyascutus will sleep on you until Nidhogg calls it."
+        ]
+      },
+      "ja": {
+        "title": "座ぶとん",
+        "reason": "グヤスクトゥスはあなたの上に座りこみ、いびきをかいて眠った",
+        "background": [
+          "あなたは光の戦士だ。あなたは邪竜ニーズヘッグの黒い巣、ドラゴンズエアリーの長い橋を渡り、彼の玉座のすぐ近くまで来た。その手前の最後の広間に、グヤスクトゥスがいる。ニーズヘッグが番人として飼っている巨大な獣だ。体に空気をためて、丘のように丸くふくらむことができる。のろくて重く、いつも眠そうだ。負ければ、ニーズヘッグのもとにはたどり着けない。"
+        ],
+        "defeat": [
+          "グヤスクトゥスは体に空気をためて大きくふくらむ。くさい煙の雲をはき出し、あなたはむせる。それから跳び上がってあなたの横に着地し、その衝撃であなたは倒れる。獣がほえると、その音で息がつまる。あなたは起き上がれない。",
+          "グヤスクトゥスはあくびをする。広間を見回し、横になれるやわらかい場所を探す。あなたを見る。獣は歩いてきて、一回まわり、あなたの上に座る。大きな丸い腹が、あなたの肩からひざまでをおおう。頭とブーツだけが外に出ている。重さで、あなたのあばら骨がきしむ。",
+          "獣は左右に体をゆすって、楽な姿勢を探す。それから目を閉じる。すぐにいびきが始まる。いびきのたびに、獣の体があなたの上でふくらんではしぼむ。あなたが手で押すと、獣は眠ったままうなり、もっと深く座りこむ。夢を見て少し転がると、あなたは石の床に押しつけられる。何時間もたつ。獣は目を覚まさない。竜たちが広間を出入りするが、あなたのほうを見もしない。ニーズヘッグに呼ばれるまで、グヤスクトゥスはあなたの上で眠り続ける。"
+        ]
+      },
+      "de": {
+        "title": "Das Sitzkissen",
+        "reason": "Gyascutus setzte sich auf dich und schlief schnarchend ein",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast die lange Brücke im Nest des Drachen überquert, dem schwarzen Hort des großen Drachen Nidhogg, und bist nahe an seinem Thron. In der letzten Halle davor lebt Gyascutus, ein riesiges Tier, das Nidhogg als Wächter hält. Es kann seinen Körper mit Luft füllen, bis es rund wie ein Hügel ist. Es ist langsam, schwer und immer müde. Wenn du verlierst, erreichst du Nidhogg nie."
+        ],
+        "defeat": [
+          "Gyascutus füllt sich mit Luft und wird riesig. Er stößt eine Wolke übler Dämpfe aus, und du würgst. Dann springt er und landet neben dir, und der Stoß wirft dich um. Er brüllt, und der Laut nimmt dir den Atem. Du kommst nicht hoch.",
+          "Gyascutus gähnt. Er sieht sich in der Halle nach einem weichen Platz zum Liegen um. Er sieht dich an. Er kommt herüber, dreht sich einmal um und setzt sich auf dich. Sein großer runder Bauch bedeckt dich von den Schultern bis zu den Knien. Nur dein Kopf und deine Stiefel schauen heraus. Deine Rippen knarren unter dem Gewicht.",
+          "Er rutscht nach links und rechts, bis er bequem sitzt. Dann schließt er die Augen. Bald schnarcht er. Jeder Schnarcher lässt seinen Körper auf dir steigen und sinken. Drückst du mit den Händen gegen ihn, grunzt er im Schlaf und sinkt tiefer. Rollt er sich im Traum ein wenig, wirst du in den Stein gedrückt. Stunden vergehen. Er wacht nicht auf. Drachen fliegen in die Halle und hinaus und sehen dich nicht an. Gyascutus wird auf dir schlafen, bis Nidhogg ihn ruft."
+        ]
+      },
+      "fr": {
+        "title": "Le coussin",
+        "reason": "Gyascutus s’est assis sur vous et s’y est endormi en ronflant",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez traversé le long pont de l’Aire, le repaire noir du grand dragon Nidhogg, et vous êtes près de son trône. Dans la dernière salle avant lui vit Gyascutus, une bête énorme que Nidhogg garde comme gardien. Il peut remplir son corps d’air jusqu’à devenir rond comme une colline. Il est lent, lourd et toujours endormi. Si vous perdez, vous n’atteindrez jamais Nidhogg."
+        ],
+        "defeat": [
+          "Gyascutus se remplit d’air et devient énorme. Il souffle un nuage de fumée puante, et vous suffoquez. Puis il saute et retombe à côté de vous, et le choc vous renverse. Il rugit, et le bruit vous coupe le souffle. Vous ne pouvez plus vous relever.",
+          "Gyascutus bâille. Il cherche dans la salle un endroit doux pour se coucher. Il vous regarde. Il s’approche, tourne une fois sur lui-même et s’assoit sur vous. Son gros ventre rond vous couvre des épaules aux genoux. Seules votre tête et vos bottes dépassent. Vos côtes craquent sous le poids.",
+          "Il se tortille à gauche et à droite jusqu’à être bien installé. Puis il ferme les yeux. Bientôt, il ronfle. Chaque ronflement fait monter et descendre son corps sur vous. Quand vous le poussez avec les mains, il grogne dans son sommeil et s’enfonce davantage. Quand il roule un peu en rêvant, vous êtes écrasée contre la pierre. Les heures passent. Il ne se réveille pas. Des dragons entrent et sortent de la salle sans vous regarder. Gyascutus dormira sur vous jusqu’à ce que Nidhogg l’appelle."
+        ]
+      },
+      "zh": {
+        "title": "坐垫",
+        "reason": "格亚斯库图斯一屁股坐在你身上，打着呼噜睡着了",
+        "background": [
+          "你是光之战士。你走过了龙巢神殿的长桥，那里是邪龙尼德霍格的黑色巢穴，你已经离他的王座很近了。王座前的最后一座大厅里，住着格亚斯库图斯，一头被尼德霍格养来看门的巨兽。它能往身体里灌满气，鼓得像小山一样圆。它又慢又重，总是想睡觉。你要是输了，就永远见不到尼德霍格。"
+        ],
+        "defeat": [
+          "格亚斯库图斯往身体里灌满气，变得巨大。它吐出一团臭烟，呛得你喘不过气。然后它跳起来，落在你身边，震得你摔倒在地。它大吼一声，吼得你透不过气。你起不来了。",
+          "格亚斯库图斯打了个哈欠。它在大厅里四处看，找一个软的地方躺下。它看了看你，走过来，转了一圈，坐在了你身上。它又大又圆的肚子把你从肩膀一直盖到膝盖，只有你的头和靴子露在外面。你的肋骨被压得咯吱响。",
+          "它左右扭了扭，坐舒服了，然后闭上了眼睛。很快它就打起了呼噜。每打一声呼噜，它的身体就在你身上一起一伏。你用手推它，它在睡梦里哼一声，坐得更沉了。它做梦翻一下身，你就被压进石头地里。几个小时过去了，它没有醒。龙在大厅里飞进飞出，没有一条看你一眼。格亚斯库图斯会一直睡在你身上，直到尼德霍格叫它。"
+        ]
+      }
+    }
+  }
+]

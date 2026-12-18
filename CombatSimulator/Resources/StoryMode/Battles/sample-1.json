@@ -1,0 +1,153 @@
+[
+  {
+    "battles": [
+      31
+    ],
+    "note": "Keeping the Spirit Alive (pugilist quest) - Hamon Holyfist",
+    "text": {
+      "en": {
+        "background": [
+          "Hamon Holyfist was once the pride of Ul'dah's bloodsands, a prizefighter whose name alone filled the stands. The man who runs the Pugilists' Guild today is the shadow of that name: gone soft on old glory, abandoned by a pupil who now works for the Alacran, and so sunk in gloom that he has stopped teaching altogether.",
+          "His assistant Chuchuto hoped a taste of harder days might rouse him. At her word you went out to Drybone and trained as he once did, striking the scarred trees until the hornets came. You laid their stingers in his palm, and something woke behind his eyes. Now he wants a bout, here and at once, with no allowances made for his years. Hold your ground and the Holyfist may yet come back to himself. Fold, and all Ul'dah will hear of it."
+        ],
+        "defeat": [
+          "It begins as a lesson and ends as a beating. By the second round Hamon is no longer teaching. He is twenty again, hearing a crowd that is not there, and you are only the thing that stands between his fists and the roar. He goes on hitting long after your guard has dropped. When your legs fold he props you against the guild wall, asks for one more round, and takes your silence for a yes.",
+          "The laughter at the door is not his. Weggfarr Wideaxe, beaten by Hamon on the sands long ago and now a power in the Alacran, has come to see the great comeback. He finds a pupil lying face down in the training dust. “So this is what ye've been raisin', old man? I've wrung out tougher dishrags!” He rolls you over with his boot, and his men walk across you to shake the guildmaster's limp hand.",
+          "They take your handwraps, your boots and your purse, since in Ul'dah the loser pays for the show. Then they hang you by the belt from the lamp hook over the guild gate, with a board around your neck: TAUGHT BY THE HOLYFIST. The market gathers. Children set you swinging with a stick, merchants lay odds on the hour you will wake, and guild members who trained beside you yesterday hurry past without looking up.",
+          "Chuchuto cuts you down after dark. Inside, Hamon sits with his head in his hands, older than he was that morning. Nobody will wager on him now, and nobody will send a child to learn here. When Weggfarr returns to claim the guild, there will be no one left at the door to stop him."
+        ],
+        "title": "The Holyfist's Dishrag",
+        "reason": "Knocked cold by an old man, then hung over the guild gate for all to see"
+      },
+      "ja": {
+        "background": [
+          "拳聖のハモン。かつてウルダハの闘技場で、その名だけで客席を埋めた拳闘士だ。だが今、格闘士ギルドを預かる男に往年の面影はない。昔の栄光にあぐらをかいて体はなまり、弟子にはアラクランへ寝返られ、すっかり塞ぎ込んで稽古をつけることさえやめてしまった。",
+          "若い頃の厳しさを思い出せば、師も立ち直るかもしれない。そう願う助手のチュチュトに言われ、あなたはドライボーンへ赴き、かつてのハモンと同じように傷だらけの木を打ち、蜂の群れと戦った。持ち帰った蜂の針を手のひらに載せたとき、老人の目の奥で何かが目を覚ます。手加減は無用、今ここで手合わせだ、と。持ちこたえれば、拳聖は己を取り戻すだろう。崩れ落ちれば、その噂は一晩でウルダハ中に広まる。"
+        ],
+        "defeat": [
+          "稽古として始まったものは、一方的な殴打で終わった。二本目に入る頃には、ハモンはもう教えてなどいない。心は二十歳に戻り、ありもしない歓声を聞いている。あなたは、その歓声と拳の間に立つ邪魔者にすぎなかった。構えが落ちても拳は止まらない。膝が折れれば壁に立てかけ、もう一本だと告げ、返事がないのを承諾と受け取った。",
+          "戸口で上がった笑い声は、ハモンのものではない。昔、闘技場でハモンに敗れ、今はアラクランで幅を利かせる大斧のヴェッグファルが、復活とやらを見物に来たのだ。目に入ったのは、砂埃に顔を埋めた弟子の姿だった。「これがお前の育てた弟子か、じいさん。雑巾のほうがまだ手応えがあるぜ！」長靴の先であなたを転がすと、手下たちはその体を踏み越え、力の抜けたギルドマスターの手を握りにいった。",
+          "拳に巻いた布も、靴も、財布も取り上げられた。ウルダハでは、見世物の代金は負けたほうが払う。それから帯を掴まれ、ギルドの門の灯り掛けに吊るされた。首に下げた板には「拳聖の教え子」とある。市場の人だかりが膨らむ。子供は棒でつついて揺らし、商人はいつ目を覚ますかに金を賭け、昨日まで並んで稽古した仲間は、顔も上げずに足早に通り過ぎていった。",
+          "日が落ちてから、チュチュトが下ろしてくれた。奥ではハモンが頭を抱えて座っている。朝よりもずっと老けて見えた。もう誰もこの男には賭けず、誰も子供を習いに寄越さない。ヴェッグファルがギルドを奪いに戻る日、戸口に立ちはだかる者は、ひとりも残っていないだろう。"
+        ],
+        "title": "拳聖の雑巾",
+        "reason": "老いた師に殴り倒され、ギルドの門に吊るされて笑い者になった"
+      },
+      "de": {
+        "background": [
+          "Hamon Götterfaust war einst der Stolz der Arena von Ul'dah, ein Preiskämpfer, dessen Name allein die Ränge füllte. Wer heute die Faustkämpfergilde führt, ist nur noch der Schatten dieses Namens: träge geworden vom alten Ruhm, verlassen von einem Schüler, der nun für die Alacran arbeitet, und so tief im Trübsinn versunken, dass er niemanden mehr unterrichtet.",
+          "Seine Gehilfin Chuchuto hofft, dass ihn die Erinnerung an härtere Tage aufrüttelt. Auf ihren Rat hin hast du in Knochenbleich trainiert wie er damals und auf die vernarbten Bäume eingeschlagen, bis die Hornissen kamen. Als du ihm die Stacheln in die Hand legtest, erwachte etwas in seinem Blick. Nun verlangt er einen Kampf, hier und sofort, ohne Rücksicht auf sein Alter. Hältst du stand, findet die Götterfaust vielleicht zu sich selbst zurück. Brichst du ein, weiß es bald ganz Ul'dah."
+        ],
+        "defeat": [
+          "Es beginnt als Lektion und endet als Tracht Prügel. Schon in der zweiten Runde unterrichtet Hamon nicht mehr. Er ist wieder zwanzig und hört eine Menge jubeln, die es nicht gibt, und du bist bloß das Ding, das zwischen seinen Fäusten und dem Jubel steht. Er schlägt noch zu, als deine Deckung längst gefallen ist. Als deine Beine nachgeben, lehnt er dich an die Wand, bittet um eine weitere Runde und hält dein Schweigen für ein Ja.",
+          "Das Gelächter an der Tür kommt nicht von ihm. Weggfarr Breitaxt, vor langer Zeit von Hamon in der Arena besiegt und heute ein mächtiger Mann bei den Alacran, wollte sich das große Comeback ansehen. Er findet Hamons Schützling mit dem Gesicht im Staub. „Das also ziehst du heran, alter Mann? Ich hab schon zähere Putzlappen ausgewrungen!“ Er dreht dich mit dem Stiefel um, und seine Leute laufen über dich hinweg, um dem Gildenmeister die schlaffe Hand zu schütteln.",
+          "Sie nehmen dir die Faustbinden, die Stiefel und den Geldbeutel ab, denn in Ul'dah zahlt der Verlierer die Vorstellung. Dann hängen sie dich am Gürtel an den Laternenhaken über dem Gildentor, mit einem Schild um den Hals: SCHULE DER GÖTTERFAUST. Der ganze Markt läuft zusammen. Kinder stoßen dich mit einem Stock an, bis du schaukelst, Händler wetten auf die Stunde deines Erwachens, und wer gestern noch neben dir trainierte, eilt mit gesenktem Blick vorbei.",
+          "Erst nach Einbruch der Dunkelheit holt Chuchuto dich herunter. Drinnen sitzt Hamon, den Kopf in den Händen, älter als noch am Morgen. Auf ihn setzt nun niemand mehr einen Gil, und niemand schickt sein Kind hierher in die Lehre. Wenn Weggfarr zurückkommt, um sich die Gilde zu holen, wird keiner mehr an der Tür stehen, der ihn aufhält."
+        ],
+        "title": "Hamons Putzlappen",
+        "reason": "Von einem alten Mann verprügelt und über dem Gildentor aufgehängt"
+      },
+      "fr": {
+        "background": [
+          "Hamon fut jadis l'orgueil des arènes d'Ul'dah, un pugiliste dont le seul nom remplissait les gradins. L'homme qui dirige aujourd'hui la Guilde des pugilistes n'en est plus que l'ombre : ramolli par sa gloire passée, abandonné par un élève passé au service des Alacrán, il broie du noir au point de ne plus donner la moindre leçon.",
+          "Son assistante Chuchuto espérait que le souvenir de jours plus rudes le secouerait. Sur ses conseils, vous avez suivi dans les Os desséchés l'entraînement de sa jeunesse, frappant les troncs balafrés jusqu'à en faire sortir les frelons. Quand vous avez déposé leurs dards dans sa paume, quelque chose s'est réveillé dans son regard. Il veut maintenant un combat, ici et tout de suite, sans égard pour son âge. Tenez bon, et le grand Hamon renaîtra peut-être. Pliez, et tout Ul'dah l'apprendra."
+        ],
+        "defeat": [
+          "Cela commence comme une leçon et finit en correction. Dès la deuxième reprise, Hamon n'enseigne plus. Il a de nouveau vingt ans, il entend une foule qui n'existe pas, et vous n'êtes que l'obstacle entre ses poings et la clameur. Il frappe encore bien après que votre garde est tombée. Quand vos jambes se dérobent, il vous cale contre le mur, réclame une autre reprise et prend votre silence pour un oui.",
+          "Le rire qui éclate à la porte n'est pas le sien. Weggfarr, battu par Hamon dans l'arène il y a bien longtemps et devenu une figure des Alacrán, venait assister au grand retour. Il trouve l'élève du maître le nez dans la poussière. « C'est ça que tu nous formes, vieillard ? J'ai essoré des serpillières plus coriaces ! » Il vous retourne du bout de la botte, et ses hommes vous marchent dessus pour aller serrer la main molle du maître de guilde.",
+          "Ils prennent vos bandages, vos bottes et votre bourse : à Ul'dah, c'est le perdant qui paie le spectacle. Puis ils vous suspendent par la ceinture au crochet de la lanterne, au-dessus de la porte de la guilde, une pancarte au cou : « FORMATION HAMON ». Le marché s'attroupe. Les enfants vous font balancer à coups de bâton, les marchands parient sur l'heure de votre réveil, et vos camarades d'hier pressent le pas sans lever les yeux.",
+          "Chuchuto ne vous décroche qu'à la nuit tombée. À l'intérieur, Hamon se tient la tête entre les mains, plus vieux que le matin même. Plus personne ne misera sur lui, plus personne ne lui confiera ses enfants. Et le jour où Weggfarr reviendra réclamer la guilde, il n'y aura plus personne à la porte pour lui barrer le passage."
+        ],
+        "title": "La serpillière de Hamon",
+        "reason": "Une raclée par un vieux maître, puis pendaison à la porte de la guilde"
+      },
+      "zh": {
+        "background": [
+          "拳圣哈蒙曾是乌尔达哈斗技场的骄傲，光凭这个名字就能让看台座无虚席。可如今执掌格斗家行会的这个男人，只剩下那个名字的影子：躺在旧日荣光里荒废了身手，徒弟又背弃他投了钳蝎帮，他从此一蹶不振，连课都不肯教了。",
+          "助手秋秋拓盼着他能想起年轻时的苦日子，重新振作。你听了她的话，前往枯骨营地一带，照着哈蒙当年的法子击打那些伤痕累累的老树，与蜂群搏斗。当你把蜂针放进他掌心时，老人的眼底有什么东西醒了过来。他要和你打一场，就在此时此地，不许因为他上了年纪而留手。你若撑得住，拳圣或许就能找回自己；你若倒下，不出一夜，整个乌尔达哈都会知道。"
+        ],
+        "defeat": [
+          "起初是授课，最后成了单方面的痛打。到了第二回合，哈蒙早就不是在教你了。他仿佛回到二十岁，耳边响着并不存在的喝彩，而你只是挡在他的拳头与喝彩之间的一件东西。你的架势早已垮掉，他的拳头却没有停。你双腿一软，他就把你扶到墙边靠好，说再来一回合，然后把你的沉默当成了答应。",
+          "门口传来的笑声不是他的。大战斧维格法尔，当年在斗技场上败给哈蒙，如今在钳蝎帮里呼风唤雨，专程来看这场“东山再起”。他看到的，是一个脸埋在尘土里的徒弟。“老头子，你就教出这种货色？我拧过的抹布都比这硬气！”他用靴尖把你翻了个身，手下们踩着你走过去，争着去握行会会长那只无力的手。",
+          "他们拿走了你的缠手布、靴子和钱袋，因为在乌尔达哈，看戏的钱向来由输家出。然后他们拎着腰带，把你挂在行会大门上方的灯钩上，脖子上吊着一块木牌：“拳圣高徒”。集市上的人越聚越多。孩子们拿棍子戳得你来回晃荡，商人们下注赌你几时醒来，昨天还和你一同练拳的同门，低着头匆匆走过。",
+          "直到天黑，秋秋拓才把你放下来。屋里，哈蒙双手抱头坐着，比早上又老了许多。再也不会有人把赌注押在他身上，再也不会有人送孩子来这里学拳。等维格法尔回来接收行会的那天，门口已经没有一个能拦住他的人了。"
+        ],
+        "title": "拳圣的抹布",
+        "reason": "被上了年纪的师父打晕，吊在行会大门上供全城取笑"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488718
+    ],
+    "note": "Taking a Stand (Dawntrail main scenario) - Bakool Ja Ja. In the game the duel is Wuk Lamat's; here her second steps in for her.",
+    "text": {
+      "en": {
+        "background": [
+          "The rite of succession has reached the jungles of Yak T'el, and Bakool Ja Ja, the two-headed claimant who has cheated, threatened and bullied his way along it, is running out of patience. One of his lackeys came for Wuk Lamat with an invitation that was no invitation at all, and you followed her as her second to the Xobr'it Cinderfield, an old battleground of ash and scorched trunks.",
+          "There he waits with a hostage: Hunmu Rruk, elector of the rite and, as he crows with both mouths, the man who fathered Wuk Lamat. The terms are simple. A duel, with her keystones as the stake and the hostage's life in the balance. Before she can answer, you step into the ash in her place. The warrior head grins. The mage head is already whispering."
+        ],
+        "defeat": [
+          "One head fights and the other talks, and it is hard to say which hurts more. “Hold still, little second, my brother wants to aim.” A wall of magic takes the swing you staked everything on, then the great blade comes down flat, not edge on, because he wants this to last. He picks you up by one ankle, slams you into the ash, inspects you, and does it again, while the heads argue over which of them landed the better blow.",
+          "When you stop moving he keeps playing. He throws you to his bandits, who throw you back. He pockets a splinter of your weapon for a toothpick and gives your helm to a lackey to drink from. The keystones go around his neck, one by one, under the eyes of Wuk Lamat, who has to beg on her knees for Hunmu Rruk's life. He grants it with a bored wave, since he has something better to show off.",
+          "He walks all the way back to Tuliyollal with you slung over his shoulder like a hunter's kill, and hangs you by the heels from an arch above the market stairs. “This is what the Third Promise sends to fight for her!” People who cheered Wuk Lamat a week ago look up, look away, and start practicing a new name. If the rite ends like this, the next Dawnservant will have two heads and no mercy in either, and the peace of Tural will last exactly as long as his good mood."
+        ],
+        "title": "Two Heads, One Trophy",
+        "reason": "Bakool Ja Ja took the keystones and hung you over Tuliyollal's market"
+      },
+      "ja": {
+        "background": [
+          "継承の儀は、ついにヤクテル樹海へと至った。不正と脅しと力ずくで勝ち残ってきた双頭の候補者バクージャジャは、そろそろ我慢の限界らしい。手下のひとりが、誘いとは名ばかりの呼び出しを携えてウクラマトのもとへ現れ、あなたは介添えとして、灰に覆われた古戦場、ショブリト灰戦場へと同行した。",
+          "待ち構えていた男は、人質を取っていた。継承の儀の選者フンムルク。ふたつの口で得意げに言いふらすところによれば、ウクラマトの実の父だという。条件は単純。秘石を賭けた一騎討ちに勝てば、人質は返す。彼女が答えるより早く、あなたは代わりに灰の上へ踏み出した。戦士の頭がにやりと笑う。魔道士の頭は、もう呪文を呟き始めている。"
+        ],
+        "defeat": [
+          "片方の頭が戦い、もう片方が喋る。どちらがより堪えるかは決めがたい。「じっとしてろよ、お供。兄弟が狙いをつけてんだ」。すべてを賭けた一撃は魔法の壁に止められ、大剣が、刃ではなく平たい側から落ちてきた。長く楽しみたいからだ。足首を掴んで持ち上げ、灰へ叩きつけ、出来を眺めて、もう一度。その間もふたつの頭は、どちらの一撃がうまかったかで言い争っていた。",
+          "動かなくなっても、遊びは終わらない。手下の賊どもへ放り投げ、投げ返させる。折れた武器の欠片は爪楊枝代わりに懐へしまわれ、兜は子分の杯になった。秘石がひとつ、またひとつとその首に掛けられていくのを、ウクラマトは見ているしかない。膝をつき、フンムルクの命を乞う彼女に、男は退屈そうに手を振って許しを与えた。もっと見せびらかしたいものが、ほかにあったからだ。",
+          "男はあなたを狩りの獲物のように肩へ担ぎ、トライヨラまで歩いて帰った。そして市場の階段の上、門のアーチに逆さに吊るす。「見ろ、これが王女の代わりに出てきたヤツだ！」先週までウクラマトに歓声を送っていた人々は、見上げ、目を逸らし、新しい名を呼ぶ練習を始めた。継承の儀がこのまま終われば、次の連王はまたも双頭となる。ただし、そのどちらにも慈悲はない。トラルの平和が続くのは、あの男の機嫌がいい間だけだ。"
+        ],
+        "title": "双頭の戦利品",
+        "reason": "秘石を奪ったバクージャジャに、トライヨラの市場で逆さに吊るされた"
+      },
+      "de": {
+        "background": [
+          "Das Ritual der Thronfolge hat den Dschungel von Yak T'el erreicht, und Bakool Ja Ja, der zweiköpfige Anwärter, der sich mit Betrug, Drohungen und roher Gewalt vorangearbeitet hat, verliert die Geduld. Einer seiner Handlanger überbrachte Wuk Lamat eine Einladung, die keine war, und du hast sie als Beistand zur Aschenfront von Xobr'it begleitet, einem alten Schlachtfeld voller Asche und verkohlter Stämme.",
+          "Dort wartet er mit einer Geisel: Hunmu Rruk, Anführer der Xbr'aal und, wie er aus beiden Mäulern prahlt, Wuk Lamats leiblicher Vater. Die Bedingungen sind einfach. Ein Zweikampf um ihre Prüfsteine, und das Leben der Geisel hängt am Ausgang. Noch bevor sie antworten kann, trittst du an ihrer Stelle in die Asche. Der Kriegerkopf grinst. Der Magierkopf murmelt schon."
+        ],
+        "defeat": [
+          "Der eine Kopf kämpft, der andere redet, und es ist schwer zu sagen, was mehr wehtut. „Halt doch still, mein Bruder will zielen.“ Eine Wand aus Magie fängt den Hieb ab, auf den du alles gesetzt hast. Dann fällt die große Klinge, mit der flachen Seite, denn er will länger etwas davon haben. Er hebt dich am Knöchel hoch, schmettert dich in die Asche, begutachtet das Ergebnis und macht es noch einmal, während die Köpfe streiten, wessen Schlag der schönere war.",
+          "Als du dich nicht mehr rührst, spielt er weiter. Er wirft dich seinen Banditen zu, und sie werfen dich zurück. Einen Splitter deiner Waffe steckt er sich als Zahnstocher ein, aus deinem Helm darf ein Handlanger trinken. Einen Prüfstein nach dem anderen hängt er sich um den Hals, vor den Augen Wuk Lamats, die auf Knien um das Leben von Hunmu Rruk bitten muss. Er gewährt es mit einer gelangweilten Geste, denn er hat etwas Besseres zum Vorzeigen.",
+          "Den ganzen Weg zurück nach Tuliyollal trägt er dich wie erlegtes Wild über der Schulter und hängt dich dann an den Fersen in den Bogen über der Markttreppe. „So etwas schickt die Prinzessin vor, wenn sie kämpfen soll!“ Wer Wuk Lamat vor einer Woche noch zujubelte, blickt hoch, blickt weg und übt schon einen neuen Namen. Endet das Ritual so, hat Tural wieder einen Herrscher mit zwei Köpfen, aber in keinem davon Gnade, und der Friede hält genau so lange wie seine gute Laune."
+        ],
+        "title": "Zwei Köpfe, eine Trophäe",
+        "reason": "Bakool Ja Ja nahm die Steine und hängte dich über Tuliyollals Markt"
+      },
+      "fr": {
+        "background": [
+          "Le rite de succession a atteint la jungle de Yak T'el, et Bakool Ja Ja, le prétendant à deux têtes qui a triché, menacé et brutalisé tout le monde en chemin, perd patience. L'un de ses sbires est venu chercher Wuk Lamat avec une invitation qui n'en était pas une, et vous l'avez accompagnée comme témoin jusqu'à un ancien champ de bataille, couvert de cendres et de troncs calcinés.",
+          "Il y attend avec un otage : Hunmu Rruk, chef des Xbr'aal et, comme il le claironne de ses deux bouches, véritable père de Wuk Lamat. Les conditions sont simples. Un duel, avec les gemmes de la princesse pour enjeu et la vie de l'otage dans la balance. Avant qu'elle ait pu répondre, vous avancez dans la cendre à sa place. La tête du guerrier sourit. Celle du mage marmonne déjà."
+        ],
+        "defeat": [
+          "Une tête se bat, l'autre parle, et il est difficile de dire laquelle fait le plus mal. « Bouge pas, mon frère essaie de viser. » Un mur de magie arrête le coup sur lequel vous aviez tout misé, puis la grande lame s'abat, du plat et non du tranchant, car il veut que cela dure. Il vous soulève par une cheville, vous écrase dans la cendre, admire le résultat et recommence, pendant que les deux têtes se disputent le plus beau coup.",
+          "Quand vous ne bougez plus, il continue de jouer. Il vous lance à ses bandits, qui vous renvoient. Un éclat de votre arme finit dans sa poche en guise de cure-dent, et votre casque sert de gobelet à un sbire. Une à une, il passe les gemmes à son cou sous les yeux de Wuk Lamat, qui doit implorer à genoux la vie de Hunmu Rruk. Il l'accorde d'un geste las, car il a mieux à exhiber.",
+          "Il rentre à Tuliyollal avec votre corps en travers de l'épaule, comme un gibier, et vous suspend par les talons à l'arche qui domine l'escalier du marché. « Voilà ce que la princesse envoie se battre à sa place ! » Ceux qui acclamaient Wuk Lamat la semaine dernière lèvent les yeux, les détournent, et s'exercent déjà à scander un autre nom. Si le rite s'achève ainsi, le trône reviendra encore à deux têtes, mais sans pitié dans aucune, et la paix du Tural durera ce que dure sa bonne humeur."
+        ],
+        "title": "Deux têtes, un trophée",
+        "reason": "Bakool Ja Ja a pris les gemmes et vous exhibe au marché de Tuliyollal"
+      },
+      "zh": {
+        "background": [
+          "继承仪式来到了亚克特尔树海。一路靠作弊、恐吓和蛮力走到今天的双头候选人巴库加加，已经快要失去耐心了。他的一名手下找上乌克·拉玛特，带来一份根本不容拒绝的“邀请”，你作为她的见证人，一同来到了白烬古战场，这里满地灰烬，到处是烧焦的树干。",
+          "他在那里等着，手里还扣着人质：继承仪式的选者洪姆·鲁可。他用两张嘴得意洋洋地宣布，这人就是乌克·拉玛特的生父。条件很简单：来一场决斗，赌上她的秘石，也赌上人质的命。不等她开口，你已经替她踏进了灰烬。战士的那颗头咧嘴一笑，法师的那颗头早已念念有词。"
+        ],
+        "defeat": [
+          "一颗头负责打，另一颗头负责说，很难讲哪一个更伤人。“别乱动啊，小跟班，我兄弟正瞄准呢。”你赌上一切的一击被魔法屏障拦下，紧接着大剑落了下来，用的是剑面而不是剑刃，因为他想多玩一会儿。他拎起你的脚踝，把你狠狠砸进灰里，端详一番，再来一次，两颗头还在争论刚才谁的那一下更漂亮。",
+          "你不动了，他却还没玩够。他把你抛给手下的匪徒，匪徒们又把你抛回来。你那断裂的武器被他拣了一截碎片当牙签，头盔赏给小弟当酒碗。他当着乌克·拉玛特的面，把秘石一块接一块挂上自己的脖子，而她只能跪在地上，求他饶洪姆·鲁可一命。他不耐烦地挥挥手答应了，因为他有更值得炫耀的东西。",
+          "他像扛猎物一样把你扛在肩上，一路走回图莱尤拉，然后倒吊在市场台阶上方的拱门上。“瞧瞧，王女就派这种货色替她上场！”一周前还在为乌克·拉玛特欢呼的人们抬头看看，移开目光，开始练习呼喊另一个名字。如果继承仪式就此落幕，下一任连王依旧会有两颗头，却没有一颗懂得怜悯，而图拉尔的和平能维持多久，全看他哪天心情好不好。"
+        ],
+        "title": "双头的战利品",
+        "reason": "巴库加加夺走秘石，把你倒吊在图莱尤拉的市场上"
+      }
+    }
+  }
+]

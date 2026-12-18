@@ -1,0 +1,342 @@
+[
+  {
+    "battles": [
+      2147680264
+    ],
+    "note": "Known adventurer; Brayflox’s Longstop, the pools near the top of the camp; hellbender, giant bubble-blowing salamander",
+    "text": {
+      "en": {
+        "title": "The Ball in the Bubble",
+        "reason": "The hellbender knocked you about the pool in a bubble",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. You are helping a goblin named Brayflox take back her camp in the hills of La Noscea. You have crossed the drake’s burnt bridge. Near the top of the camp, a stream fills a row of pools. A hellbender lives in them, a giant salamander that blows bubbles from its mouth. If you lose, you never reach the storehouse at the top."
+        ],
+        "defeat": [
+          "A bubble comes at you with a wet smack and closes around you. Your feet leave the ground. Every blow you strike slides off the inside of the skin. You float over the pool, and the hellbender watches you paddle.",
+          "The hellbender swings its tail and hits the bubble. You fly across the pool, bounce on the water and roll over inside, upside down. It swims after you and hits the bubble back the other way. You bounce off a rock. The bubble does not burst.",
+          "Three small salamanders come out of the stream to play. They push the bubble back to the big one with their noses. The hellbender hits it again, high this time, and catches it on its snout. Inside, you fall from one side to the other each time. When at last the bubble breaks, you drop into the mud at the edge of the pool. The hellbender blows a new bubble around you at once. It floats you on the water, lays its tail over the bubble and goes to sleep."
+        ]
+      },
+      "ja": {
+        "title": "泡の中のまり",
+        "reason": "ヘルベンダーはあなたを泡に閉じこめ、池の上でまりのように打ち回した",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ゴブリンのブレイフロクスが、ラノシアの丘の野営地を取り戻すのを手伝っている。ドレイクのいた焼けた橋はもう渡った。野営地の上の方では、小川がいくつもの池を満たしている。そこには、口から泡を吹く巨大なサンショウウオ、ヘルベンダーが住んでいる。負ければ、いちばん上の倉庫にはたどり着けない。"
+        ],
+        "defeat": [
+          "泡がぺちゃりと音を立ててあなたに当たり、あなたを包みこむ。足が地面から離れる。どんなに打っても、内側の膜で滑ってしまう。あなたは池の上に浮かび、ヘルベンダーはあなたがもがくのを見ている。",
+          "ヘルベンダーはしっぽを振り、泡を打つ。あなたは池の向こうへ飛び、水の上で跳ね、泡の中でさかさまに転がる。ヘルベンダーは泳いで追いかけ、泡を反対へ打ち返す。あなたは岩に当たって跳ね返る。泡は割れない。",
+          "小川から小さなサンショウウオが三匹出てきて、遊びに加わる。鼻先で泡を大きなヘルベンダーの方へ押し戻す。ヘルベンダーは今度は高く打ち上げ、鼻先で受け止める。そのたびに、あなたは泡の中で端から端へ落ちる。ようやく泡が割れると、あなたは池のふちの泥に落ちる。ヘルベンダーはすぐに新しい泡を吹いて、あなたを包む。あなたを水の上に浮かべ、泡の上にしっぽをのせて眠ってしまう。"
+        ]
+      },
+      "de": {
+        "title": "Der Ball in der Blase",
+        "reason": "Der Höllenkrümmer schlug dich in einer Blase über den Teich",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Du hilfst einer Goblinfrau namens Brüllvolx, ihr Lager in den Hügeln von La Noscea zurückzuholen. Die verbrannte Brücke des Drakons hast du überquert. Oben im Lager füllt ein Bach eine Reihe von Teichen. Darin lebt ein Höllenkrümmer, ein riesiger Salamander, der Blasen aus dem Maul bläst. Wenn du verlierst, erreichst du das Vorratslager oben nie."
+        ],
+        "defeat": [
+          "Eine Blase trifft dich mit einem nassen Klatschen und schließt sich um dich. Deine Füße verlieren den Boden. Jeder Schlag rutscht an der Innenseite ab. Du schwebst über dem Teich, und der Höllenkrümmer sieht zu, wie du strampelst.",
+          "Der Höllenkrümmer schwingt den Schwanz und trifft die Blase. Du fliegst über den Teich, prallst auf das Wasser und rollst darin kopfüber herum. Er schwimmt dir nach und schlägt die Blase in die andere Richtung zurück. Du prallst gegen einen Stein. Die Blase platzt nicht.",
+          "Drei kleine Salamander kommen aus dem Bach, um mitzuspielen. Sie schieben die Blase mit den Nasen zum großen zurück. Der Höllenkrümmer schlägt sie wieder, diesmal hoch, und fängt sie mit der Schnauze. Drinnen fällst du jedes Mal von einer Seite zur anderen. Als die Blase endlich platzt, fällst du in den Schlamm am Rand des Teichs. Sofort bläst er eine neue Blase um dich. Er lässt dich auf dem Wasser treiben, legt den Schwanz darüber und schläft ein."
+        ]
+      },
+      "fr": {
+        "title": "La balle dans la bulle",
+        "reason": "Le ménopome vous a frappée sur l’étang dans une bulle",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Vous aidez une gobeline nommée Brayflox à reprendre son bivouac dans les collines de La Noscea. Vous avez franchi le pont brûlé du draconide. Près du sommet du camp, un ruisseau remplit une suite de bassins. Un ménopome y vit, une salamandre géante qui souffle des bulles par la bouche. Si vous perdez, vous n’atteindrez jamais la réserve au sommet."
+        ],
+        "defeat": [
+          "Une bulle vous frappe avec un bruit mouillé et se referme autour de vous. Vos pieds quittent le sol. Chaque coup que vous portez glisse sur la paroi. Vous flottez au-dessus du bassin, et le ménopome vous regarde vous débattre.",
+          "Le ménopome balance sa queue et frappe la bulle. Vous traversez le bassin, rebondissez sur l’eau et roulez à l’intérieur, la tête en bas. Il nage derrière vous et renvoie la bulle dans l’autre sens. Vous rebondissez contre un rocher. La bulle n’éclate pas.",
+          "Trois petites salamandres sortent du ruisseau pour jouer. Elles repoussent la bulle du nez vers la grande. Le ménopome la frappe encore, haut cette fois, et la rattrape sur son museau. À l’intérieur, vous tombez d’un côté à l’autre à chaque coup. Quand enfin la bulle éclate, vous tombez dans la boue au bord du bassin. Le ménopome souffle aussitôt une nouvelle bulle autour de vous. Il vous fait flotter sur l’eau, pose sa queue sur la bulle et s’endort."
+        ]
+      },
+      "zh": {
+        "title": "泡泡里的球",
+        "reason": "水栖蝾螈把你关进泡泡，在水塘上像打球一样拍来拍去",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。你在帮哥布林布雷福洛克斯夺回她在拉诺西亚山丘上的野营地。你已经过了火蛟那座烧坏的桥。营地靠近山顶的地方，一条小溪灌满了一串水塘。水塘里住着一只水栖蝾螈，它是一种会从嘴里吹泡泡的巨大蝾螈。你要是输了，就到不了山顶的仓库。"
+        ],
+        "defeat": [
+          "一个泡泡“啪”地一声撞上你，把你包了进去。你的脚离开了地面。你怎么打，兵器都从泡泡里面滑开。你飘在水塘上，蝾螈看着你在里面乱划。",
+          "蝾螈甩起尾巴，拍在泡泡上。你飞过水塘，在水面上弹了一下，在泡泡里头朝下翻了个滚。它游过来追上你，又把泡泡拍回另一边。你撞在一块石头上弹了回来。泡泡没有破。",
+          "三只小蝾螈从小溪里爬出来，也来玩。它们用鼻子把泡泡顶回大蝾螈那里。大蝾螈又拍了一下，这次拍得很高，再用鼻尖接住。每拍一下，你就在泡泡里从这头摔到那头。泡泡终于破了，你掉进水塘边的烂泥里。蝾螈马上又吹出一个新泡泡，把你包起来。它让你浮在水面上，把尾巴搭在泡泡上，睡着了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483657
+    ],
+    "note": "Known adventurer; Sunken Temple of Qarn, the court hall at the bottom; adjudicator, Azeyma’s stone judge",
+    "text": {
+      "en": {
+        "title": "The Court’s Scales",
+        "reason": "The judge used your spread arms as scales for the offerings",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. The army of Ul’dah is looking for adventurers to explore the Sunken Temple of Qarn, an ancient temple buried in the sands of Thanalan. You have gone down through its halls to the deepest room, a court of the sun goddess Azeyma. Her judge stands there, a stone figure that still holds court over everyone who enters. If you lose, nobody learns what the temple guards."
+        ],
+        "defeat": [
+          "Four rods of metal rise in the corners of the hall. A chain of light runs from each rod to your wrists and ankles. You stand bound in the middle of the hall with your arms spread out to the sides.",
+          "The judge looks at your spread arms. “A balance,” it says. It takes a gold cup from the altar and puts it in your right hand. It puts a stone in your left. Your right arm sinks. A chain of light jerks it back up. “Unequal,” says the judge. It takes the stone away and puts in a smaller one.",
+          "It weighs every offering on the altar this way: cups, rings, bowls, a crown. Each time one arm sinks, the chains of light jerk it up, and the judge changes the weights. Your shoulders burn. When your arms shake, the judge says the balance is faulty and waits until they are still. At last it puts one feather in each hand. Your arms stay level. “Equal,” says the judge. It ends the court, and you are left standing in the middle of the hall, your arms spread, a feather in each hand."
+        ]
+      },
+      "ja": {
+        "title": "法廷の天秤",
+        "reason": "審判はあなたの腕を天秤のように広げて縛り、神殿の供え物を量った",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ウルダハの軍は、ザナラーンの砂に埋もれた古い神殿、カルン埋没寺院を調べる冒険者を集めている。あなたは広間を下りていき、いちばん深い部屋にたどり着いた。太陽の女神アーゼマの法廷だ。そこには女神の審判、アーゼマジャッジが立っている。入ってくる者すべてを今も裁き続ける石の像だ。負ければ、この神殿が何を守っているのか、誰にもわからない。"
+        ],
+        "defeat": [
+          "広間の四隅に金属の杖が四本立ち上がる。それぞれの杖から光の鎖が伸び、あなたの手首と足首につながる。あなたは腕を左右に広げたまま、広間の真ん中に縛られて立っている。",
+          "審判は広げられたあなたの腕を見る。「天秤だ」と言う。祭壇から金の杯を取って、あなたの右手に持たせる。左手には石を持たせる。右腕が下がる。光の鎖がそれを引き上げる。「つり合わない」と審判は言う。石を取り上げ、もっと小さい石を持たせる。",
+          "審判はこうして祭壇の供え物を一つずつ量る。杯、指輪、鉢、冠。片方の腕が下がるたびに光の鎖が引き上げ、審判はおもりを変える。あなたの肩が焼けるように痛む。腕が震えると、審判は天秤が狂っていると言い、止まるまで待つ。最後に審判は両手に羽根を一枚ずつ持たせる。腕は水平のままだ。「つり合った」と審判は言う。審判は法廷を閉じる。あなたは両腕を広げ、両手に羽根を一枚ずつ持ったまま、広間の真ん中に立たされている。"
+        ]
+      },
+      "de": {
+        "title": "Die Waage des Gerichts",
+        "reason": "Der Richter band deine Arme wie eine Waage aus und wog Opfergaben",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Das Heer von Ul’dah sucht Abenteurer, die den Versunkenen Tempel von Qarn erkunden, einen uralten Tempel im Sand von Thanalan. Du bist durch seine Hallen bis in den tiefsten Raum gestiegen, einen Gerichtssaal der Sonnengöttin Azeyma. Dort steht ihr Richter, eine Steinfigur, die noch immer über jeden richtet, der eintritt. Wenn du verlierst, erfährt niemand, was der Tempel bewacht."
+        ],
+        "defeat": [
+          "In den Ecken der Halle steigen vier Metallstäbe auf. Von jedem führt eine Kette aus Licht zu deinen Handgelenken und Knöcheln. Du stehst gefesselt in der Mitte der Halle, die Arme seitlich ausgestreckt.",
+          "Der Richter betrachtet deine ausgestreckten Arme. „Eine Waage“, sagt er. Er nimmt einen goldenen Becher vom Altar und legt ihn dir in die rechte Hand. In die linke legt er einen Stein. Dein rechter Arm sinkt. Eine Lichtkette reißt ihn wieder hoch. „Ungleich“, sagt der Richter. Er nimmt den Stein weg und legt einen kleineren hinein.",
+          "So wiegt er jede Opfergabe auf dem Altar: Becher, Ringe, Schalen, eine Krone. Jedes Mal, wenn ein Arm sinkt, reißen ihn die Lichtketten hoch, und der Richter wechselt die Gewichte. Deine Schultern brennen. Wenn deine Arme zittern, sagt der Richter, die Waage sei fehlerhaft, und wartet, bis sie still sind. Zuletzt legt er dir in jede Hand eine Feder. Deine Arme bleiben waagrecht. „Gleich“, sagt der Richter. Er schließt die Sitzung, und du bleibst in der Mitte der Halle stehen, die Arme ausgebreitet, in jeder Hand eine Feder."
+        ]
+      },
+      "fr": {
+        "title": "La balance du tribunal",
+        "reason": "Le juge a pesé les offrandes sur vos bras écartés",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. L’armée d’Ul’dah cherche des aventuriers pour explorer le Temple enseveli de Qarn, un temple ancien enfoui dans les sables du Thanalan. Vous êtes descendue par ses salles jusqu’à la plus profonde, un tribunal de la déesse du soleil Azeyma. Son juge s’y tient, l’adjudicateur, une statue de pierre qui juge encore tous ceux qui entrent. Si vous perdez, personne ne saura ce que garde le temple."
+        ],
+        "defeat": [
+          "Quatre tiges de métal se dressent aux coins de la salle. De chacune part une chaîne de lumière qui rejoint vos poignets et vos chevilles. Vous voilà liée au milieu de la salle, les bras écartés sur les côtés.",
+          "Le juge regarde vos bras écartés. « Une balance », dit-il. Il prend une coupe d’or sur l’autel et la met dans votre main droite. Dans la gauche, il met une pierre. Votre bras droit descend. Une chaîne de lumière le remonte d’un coup. « Inégal », dit le juge. Il retire la pierre et en met une plus petite.",
+          "Il pèse ainsi chaque offrande de l’autel : coupes, bagues, bols, une couronne. Chaque fois qu’un bras descend, les chaînes le remontent, et le juge change les poids. Vos épaules brûlent. Quand vos bras tremblent, le juge dit que la balance est faussée et attend qu’ils s’arrêtent. Enfin, il met une plume dans chaque main. Vos bras restent à niveau. « Égal », dit le juge. Il lève la séance, et vous restez debout au milieu de la salle, les bras écartés, une plume dans chaque main."
+        ]
+      },
+      "zh": {
+        "title": "法庭的天平",
+        "reason": "审判化身把你的双臂拉开绑成天平，在你身上称圣堂的供品",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。乌尔达哈的军队在招冒险者，去探索喀恩埋没圣堂，一座埋在萨纳兰黄沙下的古老神殿。你一路走过一间间大厅，来到最深处的房间，这是太阳女神阿泽玛的法庭。女神的审判化身站在那里，它是一座石像，至今还在审判每一个走进来的人。你要是输了，就没人知道这座神殿守着什么。"
+        ],
+        "defeat": [
+          "大厅的四个角升起四根金属杖。每根杖上都伸出一条光做的锁链，连到你的手腕和脚踝上。你被绑在大厅正中，两臂向两边张开。",
+          "审判化身看着你张开的手臂。“天平。”它说。它从祭坛上拿起一只金杯，放在你的右手里。它又在你的左手里放了一块石头。你的右臂往下沉。一条光链猛地把它拽了上去。“不平。”审判化身说。它拿走石头，换了一块小一点的。",
+          "它就这样把祭坛上的供品一样一样地称过去：杯子，戒指，碗，一顶王冠。哪只手臂一往下沉，光链就把它拽上来，审判化身就换一换砝码。你的肩膀像火烧一样疼。你的手臂一发抖，审判化身就说天平坏了，等你不抖了再接着称。最后，它在你两只手里各放了一根羽毛。你的两臂平平地举着。“平了。”审判化身说。它宣布退庭，你张着两臂站在大厅正中，两只手里各拿着一根羽毛。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549193
+    ],
+    "note": "Known adventurer; Sunken Temple of Qarn, the hall of floor plates near the entrance; teratotaur",
+    "text": {
+      "en": {
+        "title": "The Count That Never Ends",
+        "reason": "The beast stood on the safe plate and let your count restart",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. The army of Ul’dah has given you leave to explore the Sunken Temple of Qarn, an ancient temple buried in the sands of Thanalan. In the first great hall, the floor is made of stone plates, and one of them glows. A teratotaur guards it, a huge bull-headed creature that casts a curse with its eyes. If you lose, the way into the temple stays closed."
+        ],
+        "defeat": [
+          "The teratotaur looks at you. A pale number lights up over your head and begins to count down. Only the glowing plate can stop it. You run for the plate, but the beast trots there first and stands on it.",
+          "The number reaches zero. Pain goes through you, and you fall stiff on the floor. Then a new number lights up over your head, and it counts down again. You crawl toward the plate. The teratotaur waits until your hand is almost on it. Then it steps onto the plate again and pushes you back with its hoof.",
+          "This happens many times. Once it lets you put one finger on the edge of the plate, then pulls you back by your ankle before the light can reach you. Once it lies down on the plate and lets you crawl all the way around it. Each time the number reaches zero and you fall stiff. Each time a new number lights up. At last the teratotaur lies down on the plate and closes its eyes. Above your head, the number starts again."
+        ]
+      },
+      "ja": {
+        "title": "終わらない数え",
+        "reason": "テラトタウルスはただ一つ安全な床石に立ち、死の数えを何度もやり直させた",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ウルダハの軍から、ザナラーンの砂に埋もれた古い神殿、カルン埋没寺院を調べる許しをもらった。最初の大広間の床は石板でできていて、そのうち一枚が光っている。それを守っているのはテラトタウルス、目で呪いをかける、牛の頭の巨大な生き物だ。負ければ、神殿の奥への道は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "テラトタウルスがあなたを見る。あなたの頭の上に青白い数字が灯り、減り始める。それを止められるのは、光る石板だけだ。あなたは石板へ走るが、獣が先に駆けていき、その上に立つ。",
+          "数字が零になる。痛みが体を走り、あなたはこわばったまま床に倒れる。すると頭の上に新しい数字が灯り、また減り始める。あなたは石板へ這っていく。テラトタウルスは、あなたの手が石板に届きそうになるまで待つ。それからまた石板に乗り、ひづめであなたを押し戻す。",
+          "それが何度も繰り返される。一度は、石板のふちに指を一本のせさせてから、光が届く前に足首をつかんで引き戻す。一度は、石板の上に寝そべり、あなたにそのまわりをぐるりと這わせる。そのたびに数字は零になり、あなたはこわばって倒れる。そのたびに新しい数字が灯る。最後にテラトタウルスは石板の上に寝そべり、目を閉じる。あなたの頭の上で、数字がまた減り始める。"
+        ]
+      },
+      "de": {
+        "title": "Die Zählung ohne Ende",
+        "reason": "Das Tier stand auf der Platte und ließ deine Zählung neu beginnen",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Das Heer von Ul’dah hat dir erlaubt, den Versunkenen Tempel von Qarn zu erkunden, einen uralten Tempel im Sand von Thanalan. In der ersten großen Halle besteht der Boden aus Steinplatten, und eine davon leuchtet. Ein Teratotaurus bewacht sie, ein riesiges Wesen mit Stierkopf, das mit den Augen verflucht. Wenn du verlierst, bleibt der Weg in den Tempel verschlossen."
+        ],
+        "defeat": [
+          "Der Teratotaurus sieht dich an. Über deinem Kopf leuchtet eine bleiche Zahl auf und zählt rückwärts. Nur die leuchtende Platte kann sie aufhalten. Du rennst zur Platte, aber das Tier trabt zuerst hin und stellt sich darauf.",
+          "Die Zahl erreicht null. Schmerz fährt durch dich, und du fällst steif zu Boden. Dann leuchtet eine neue Zahl über deinem Kopf auf und zählt wieder rückwärts. Du kriechst zur Platte. Der Teratotaurus wartet, bis deine Hand fast darauf liegt. Dann tritt er wieder auf die Platte und schiebt dich mit dem Huf zurück.",
+          "Das geschieht viele Male. Einmal lässt er dich einen Finger auf den Rand der Platte legen und zieht dich dann am Knöchel zurück, bevor das Licht dich erreicht. Einmal legt er sich auf die Platte und lässt dich ganz um ihn herumkriechen. Jedes Mal erreicht die Zahl null, und du fällst steif um. Jedes Mal leuchtet eine neue Zahl auf. Zuletzt legt sich der Teratotaurus auf die Platte und schließt die Augen. Über deinem Kopf beginnt die Zahl von Neuem."
+        ]
+      },
+      "fr": {
+        "title": "Le compte sans fin",
+        "reason": "La bête gardait la dalle et laissait votre compte recommencer",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. L’armée d’Ul’dah vous a permis d’explorer le Temple enseveli de Qarn, un temple ancien enfoui dans les sables du Thanalan. Dans la première grande salle, le sol est fait de dalles, et l’une d’elles brille. Un teratotaurus la garde, une énorme créature à tête de taureau qui maudit du regard. Si vous perdez, le chemin du temple reste fermé."
+        ],
+        "defeat": [
+          "Le teratotaurus vous regarde. Un nombre pâle s’allume au-dessus de votre tête et commence à décroître. Seule la dalle brillante peut l’arrêter. Vous courez vers la dalle, mais la bête y trotte avant vous et monte dessus.",
+          "Le nombre arrive à zéro. Une douleur vous traverse, et vous tombez raide sur le sol. Puis un nouveau nombre s’allume au-dessus de votre tête et décroît de nouveau. Vous rampez vers la dalle. Le teratotaurus attend que votre main la touche presque. Puis il remonte sur la dalle et vous repousse du sabot.",
+          "Cela se répète de nombreuses fois. Une fois, il vous laisse poser un doigt sur le bord de la dalle, puis vous tire en arrière par la cheville avant que la lumière vous atteigne. Une fois, il se couche sur la dalle et vous laisse ramper tout autour de lui. Chaque fois, le nombre arrive à zéro et vous tombez raide. Chaque fois, un nouveau nombre s’allume. À la fin, le teratotaurus se couche sur la dalle et ferme les yeux. Au-dessus de votre tête, le nombre recommence."
+        ]
+      },
+      "zh": {
+        "title": "永远数不完",
+        "reason": "巨齿牛头魔站在唯一安全的石板上，让你的死亡倒数一遍遍重来",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。乌尔达哈的军队允许你去探索喀恩埋没圣堂，一座埋在萨纳兰黄沙下的古老神殿。第一间大厅的地面是用石板铺的，其中一块在发光。守着它的是巨齿牛头魔，一个长着牛头的巨大怪物，它用眼睛就能下诅咒。你要是输了，进神殿的路就一直关着。"
+        ],
+        "defeat": [
+          "牛头魔看了你一眼。你头顶亮起一个苍白的数字，开始倒数。只有那块发光的石板能让它停下来。你朝石板跑去，可是牛头魔先跑过去，站在了上面。",
+          "数字数到了零。一阵剧痛穿过你的身体，你僵硬地倒在地上。接着，你头顶又亮起一个新数字，又开始倒数。你朝石板爬过去。牛头魔等着，等你的手快要碰到石板了，它又踩上石板，用蹄子把你推开。",
+          "就这样一次又一次。有一次，它让你把一根手指搭在石板边上，然后在光照到你之前，抓住你的脚踝把你拖了回去。有一次，它躺在石板上，让你绕着它爬了一整圈。每一次，数字都数到零，你都僵硬地倒下。每一次，都亮起一个新数字。最后，牛头魔在石板上躺下，闭上了眼睛。你的头顶上，数字又开始倒数了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614729
+    ],
+    "note": "Known adventurer; Sunken Temple of Qarn, the altar hall in the middle of the temple; temple guardian, stone golem",
+    "text": {
+      "en": {
+        "title": "Under the Altar",
+        "reason": "The guardian wedged you under the corner of the altar to stop it wobbling",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. You are exploring the Sunken Temple of Qarn, an ancient temple buried in the sands of Thanalan, with the leave of Ul’dah’s army. You have passed the hall of plates and reached the altar hall in the middle of the temple. A temple guardian stands there, a stone giant with a glowing heart, still keeping watch after a thousand years. If you lose, the deeper halls stay closed."
+        ],
+        "defeat": [
+          "You break the stone over its heart, and break it again. The third time you are too slow. The light comes back, and a fist the size of an altar drives you into the floor.",
+          "The guardian goes back to its post beside the altar. The altar is old, and one of its feet is cracked. It wobbles. The offering bowl on top slides toward the edge. The guardian looks at the altar, and then at you. It picks you up and pushes you under the cracked corner of the altar, sideways, so that the stone rests on your shoulder.",
+          "It presses the altar down to test it. It still wobbles. The guardian takes you out, folds your arm against your chest and pushes you back in, deeper. It presses again. The altar does not move now. Your cheek lies against the cold floor, and the weight of the stone sits on your shoulder and hip. The guardian sets the offering bowl back on top, in the middle. Then it returns to its post and stands still. You stay wedged under the altar."
+        ]
+      },
+      "ja": {
+        "title": "祭壇の下",
+        "reason": "守護者は祭壇のがたつきを止めるため、あなたを角の下にはさみこんだ",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。ウルダハの軍の許しを得て、ザナラーンの砂に埋もれた古い神殿、カルン埋没寺院を調べている。石板の広間を過ぎ、神殿の中ほどにある祭壇の広間にたどり着いた。そこにはテンプルガーディアンが立っている。光る心臓を持つ石の巨人で、千年たった今も見張りを続けている。負ければ、奥の広間は閉ざされたままになる。"
+        ],
+        "defeat": [
+          "あなたは心臓をおおう石を砕き、もう一度砕く。三度目はあなたの方が遅い。光が戻り、祭壇ほどもある拳があなたを床に打ちこむ。",
+          "守護者は祭壇のそばの持ち場に戻る。祭壇は古く、脚の一つにひびが入っている。がたがたと揺れる。上にのった供え物の鉢が端へ滑る。守護者は祭壇を見て、それからあなたを見る。あなたを持ち上げ、ひびの入った祭壇の角の下に横向きに押しこむ。石の重みがあなたの肩にかかる。",
+          "守護者は祭壇を押して確かめる。まだ揺れる。あなたを引き出し、腕を胸に折りたたみ、もっと奥へ押しこむ。また押す。今度は祭壇は動かない。あなたの頬は冷たい床につき、石の重みが肩と腰にのっている。守護者は供え物の鉢を祭壇の真ん中に置き直す。それから持ち場に戻り、動かなくなる。あなたは祭壇の下にはさまったままだ。"
+        ]
+      },
+      "de": {
+        "title": "Unter dem Altar",
+        "reason": "Der Wächter klemmte dich unter den wackelnden Altar",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Mit Erlaubnis des Heeres von Ul’dah erkundest du den Versunkenen Tempel von Qarn, einen uralten Tempel im Sand von Thanalan. Du hast die Halle der Platten hinter dir und die Altarhalle in der Mitte des Tempels erreicht. Dort steht ein Tempelwächter, ein Steinriese mit leuchtendem Herzen, der nach tausend Jahren noch Wache hält. Wenn du verlierst, bleiben die tieferen Hallen verschlossen."
+        ],
+        "defeat": [
+          "Du zerbrichst den Stein über seinem Herzen, und noch einmal. Beim dritten Mal bist du zu langsam. Das Licht kehrt zurück, und eine Faust so groß wie ein Altar schlägt dich in den Boden.",
+          "Der Wächter kehrt auf seinen Posten neben dem Altar zurück. Der Altar ist alt, und einer seiner Füße hat einen Riss. Er wackelt. Die Opferschale oben rutscht zum Rand. Der Wächter sieht den Altar an und dann dich. Er hebt dich hoch und schiebt dich seitlich unter die gesprungene Ecke, sodass der Stein auf deiner Schulter liegt.",
+          "Er drückt den Altar hinunter, um ihn zu prüfen. Er wackelt noch. Der Wächter zieht dich heraus, faltet deinen Arm vor die Brust und schiebt dich tiefer hinein. Er drückt wieder. Jetzt bewegt sich der Altar nicht mehr. Deine Wange liegt auf dem kalten Boden, und das Gewicht des Steins drückt auf Schulter und Hüfte. Der Wächter stellt die Opferschale wieder in die Mitte. Dann kehrt er auf seinen Posten zurück und steht still. Du bleibst unter dem Altar eingeklemmt."
+        ]
+      },
+      "fr": {
+        "title": "Sous l’autel",
+        "reason": "Le gardien vous a coincée sous le coin de l’autel pour qu’il ne branle plus",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Avec la permission de l’armée d’Ul’dah, vous explorez le Temple enseveli de Qarn, un temple ancien enfoui dans les sables du Thanalan. Vous avez passé la salle des dalles et atteint la salle de l’autel, au milieu du temple. Un gardien du temple s’y tient, un géant de pierre au cœur lumineux, qui veille encore après mille ans. Si vous perdez, les salles profondes restent fermées."
+        ],
+        "defeat": [
+          "Vous brisez la pierre qui couvre son cœur, puis encore. La troisième fois, vous êtes trop lente. La lumière revient, et un poing grand comme un autel vous enfonce dans le sol.",
+          "Le gardien retourne à son poste près de l’autel. L’autel est vieux, et l’un de ses pieds est fendu. Il branle. Le bol d’offrandes glisse vers le bord. Le gardien regarde l’autel, puis vous. Il vous soulève et vous pousse de côté sous le coin fendu de l’autel, de sorte que la pierre repose sur votre épaule.",
+          "Il appuie sur l’autel pour l’essayer. Il branle encore. Le gardien vous retire, replie votre bras contre votre poitrine et vous repousse plus loin. Il appuie de nouveau. Cette fois, l’autel ne bouge plus. Votre joue repose sur le sol froid, et le poids de la pierre pèse sur votre épaule et votre hanche. Le gardien remet le bol d’offrandes au milieu. Puis il retourne à son poste et s’immobilise. Vous restez coincée sous l’autel."
+        ]
+      },
+      "zh": {
+        "title": "垫在祭坛底下",
+        "reason": "圣堂守卫把你塞在祭坛的一角下面，好让祭坛不再摇晃",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。你得到乌尔达哈军队的许可，正在探索埋在萨纳兰黄沙下的古老神殿喀恩埋没圣堂。你过了石板大厅，来到神殿中部的祭坛大厅。这里站着一个圣堂守卫，那是一个心口发光的石头巨人，过了一千年还在站岗。你要是输了，更深处的大厅就一直关着。"
+        ],
+        "defeat": [
+          "你打碎了它心口上的石头，又打碎了一次。第三次你慢了。光又亮了起来，一只像祭坛那么大的拳头把你砸进了地面。",
+          "守卫回到祭坛旁边自己的位置上。祭坛很旧，有一只脚裂了，一碰就晃。上面的供品碗往边上滑。守卫看看祭坛，又看看你。它把你拎起来，侧着塞进祭坛裂开的那个角下面，让石头压在你的肩膀上。",
+          "它往下按了按祭坛，试一试。还是晃。守卫把你拽出来，把你的胳膊折起来贴在胸前，再把你往里塞得更深。它又按了按。这回祭坛不动了。你的脸贴着冰冷的地面，石头的重量压在你的肩膀和腰上。守卫把供品碗放回祭坛正中。然后它回到自己的位置上，一动不动。你被卡在祭坛底下。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483660
+    ],
+    "note": "Known adventurer; Cutter’s Cry, the chimera’s den at the end of the sand caves; chimera with lion, ram and dragon heads",
+    "text": {
+      "en": {
+        "title": "One for Three Heads",
+        "reason": "The chimera’s three heads fought over you and pulled you three ways at once",
+        "background": [
+          "You are a young adventurer whose name is starting to travel. Long ago, a band of sellswords died in Cutter’s Cry, a sand cave in Thanalan, killed by a chimera. One old survivor asked you to lay flowers on their grave. The soldier at the cave says the beast still lives. You have gone through the cave to its den at the end. The chimera waits there, a lion with three heads: a lion, a ram and a dragon. If you lose, it keeps killing travelers."
+        ],
+        "defeat": [
+          "The ram’s head breathes ice and freezes your legs. The dragon’s head strikes you with lightning. The lion’s head has been waiting for its turn, and it knocks you down into the sand.",
+          "Then the trouble starts, because there is one of you and three of them. The lion’s head takes your arm in its teeth. The dragon’s head takes your belt. The ram’s head takes your boot. All three pull at once, each toward its own side. You hang in the air between them. The body under the heads turns in a circle and does not know which way to go.",
+          "The lion’s head pulls hardest and gets you. The ram’s head butts it in the ear, and the lion drops you. The dragon’s head catches you and lifts you high, and the other two snap at it until it lets go. You fall on the sand and are picked up again, by a different head each time. This goes on until all three heads are tired. Then they drop you between the front paws. All three heads lie down around you and watch each other, and none of them sleeps."
+        ]
+      },
+      "ja": {
+        "title": "一人に頭が三つ",
+        "reason": "キマイラの三つの頭があなたを取り合い、三方向へ同時に引っぱった",
+        "background": [
+          "あなたは若い冒険者で、名前が少しずつ広まり始めている。昔、ザナラーンの砂の洞窟カッターズクライで、傭兵の一団がキマイラに殺された。生き残った老人に頼まれ、あなたは彼らの墓に花を供えた。洞窟の前の兵士は、あの獣はまだ生きていると言う。あなたは洞窟を抜け、いちばん奥のすみかにたどり着いた。そこにはキマイラが待っている。獅子と山羊と竜、三つの頭を持つ獅子だ。負ければ、獣は旅人を殺し続ける。"
+        ],
+        "defeat": [
+          "山羊の頭が氷を吐き、あなたの足を凍らせる。竜の頭が雷であなたを打つ。順番を待っていた獅子の頭が、あなたを砂の上に打ち倒す。",
+          "困ったことが始まるのはそれからだ。あなたは一人で、頭は三つある。獅子の頭があなたの腕をくわえる。竜の頭がベルトをくわえる。山羊の頭が長靴をくわえる。三つがいっせいに、それぞれ自分の側へ引っぱる。あなたはその間で宙に吊られる。頭の下の体はぐるぐる回り、どちらへ行けばいいかわからない。",
+          "いちばん強く引いた獅子の頭があなたを手に入れる。山羊の頭が獅子の耳に頭突きをし、獅子はあなたを落とす。竜の頭があなたを受け止めて高く持ち上げ、ほかの二つがかみつくまで放さない。あなたは砂の上に落ちては、また拾われる。そのたびに拾うのは違う頭だ。それが三つの頭がみんな疲れるまで続く。それから頭たちはあなたを前足の間に落とす。三つの頭はあなたを囲んで寝そべり、互いを見張り合い、どれも眠らない。"
+        ]
+      },
+      "de": {
+        "title": "Eine für drei Köpfe",
+        "reason": "Die drei Köpfe der Chimära zogen dich in drei Richtungen",
+        "background": [
+          "Du bist eine junge Abenteurerin, deren Name langsam die Runde macht. Vor langer Zeit starb eine Söldnertruppe in Sägerschrei, einer Sandhöhle in Thanalan, getötet von einer Chimära. Ein alter Überlebender bat dich, Blumen auf ihr Grab zu legen. Der Soldat an der Höhle sagt, das Tier lebe noch. Du bist durch die Höhle bis zu seinem Lager am Ende gegangen. Dort wartet die Chimära, ein Löwe mit drei Köpfen: Löwe, Widder und Drache. Wenn du verlierst, tötet sie weiter Reisende."
+        ],
+        "defeat": [
+          "Der Widderkopf atmet Eis und friert deine Beine fest. Der Drachenkopf trifft dich mit einem Blitz. Der Löwenkopf hat auf seine Reihe gewartet und wirft dich in den Sand.",
+          "Dann beginnt der Ärger, denn du bist eine und sie sind drei. Der Löwenkopf nimmt deinen Arm zwischen die Zähne. Der Drachenkopf nimmt deinen Gürtel. Der Widderkopf nimmt deinen Stiefel. Alle drei ziehen zugleich, jeder zu seiner Seite. Du hängst zwischen ihnen in der Luft. Der Körper unter den Köpfen dreht sich im Kreis und weiß nicht, wohin.",
+          "Der Löwenkopf zieht am stärksten und bekommt dich. Der Widderkopf stößt ihn ans Ohr, und der Löwe lässt dich fallen. Der Drachenkopf fängt dich und hebt dich hoch, bis die anderen beiden nach ihm schnappen und er loslässt. Du fällst in den Sand und wirst wieder aufgehoben, jedes Mal von einem anderen Kopf. Das geht so, bis alle drei Köpfe müde sind. Dann lassen sie dich zwischen die Vorderpfoten fallen. Alle drei Köpfe legen sich um dich, beobachten einander, und keiner schläft."
+        ]
+      },
+      "fr": {
+        "title": "Une pour trois têtes",
+        "reason": "Les trois têtes de la chimère vous ont disputée entre elles",
+        "background": [
+          "Vous êtes une jeune aventurière dont le nom commence à circuler. Il y a longtemps, une troupe de mercenaires est morte dans le Gouffre hurlant, une grotte de sable du Thanalan, tuée par une chimère. Un vieux survivant vous a demandé de fleurir leur tombe. Le soldat devant la grotte dit que la bête vit encore. Vous avez traversé la grotte jusqu’à son antre, au fond. La chimère vous y attend, un lion à trois têtes : lion, bélier et dragon. Si vous perdez, elle continue de tuer les voyageurs."
+        ],
+        "defeat": [
+          "La tête de bélier souffle de la glace et gèle vos jambes. La tête de dragon vous frappe de la foudre. La tête de lion, qui attendait son tour, vous jette dans le sable.",
+          "Les ennuis commencent alors, car vous êtes une et elles sont trois. La tête de lion prend votre bras entre ses dents. La tête de dragon prend votre ceinture. La tête de bélier prend votre botte. Toutes trois tirent en même temps, chacune de son côté. Vous restez suspendue en l’air entre elles. Le corps sous les têtes tourne en rond sans savoir où aller.",
+          "La tête de lion tire le plus fort et vous obtient. La tête de bélier lui donne un coup dans l’oreille, et le lion vous lâche. La tête de dragon vous rattrape et vous soulève haut, jusqu’à ce que les deux autres la mordent et qu’elle vous lâche. Vous tombez dans le sable et on vous reprend, chaque fois une tête différente. Cela dure jusqu’à ce que les trois têtes soient fatiguées. Alors elles vous laissent tomber entre les pattes avant. Les trois têtes se couchent autour de vous et se surveillent, et aucune ne dort."
+        ]
+      },
+      "zh": {
+        "title": "三个头抢一个人",
+        "reason": "奇美拉的三个头抢你，同时朝三个方向拽",
+        "background": [
+          "你是一位年轻的冒险者，名字开始慢慢传开。很多年前，一队佣兵死在萨纳兰的沙洞樵鸣洞里，杀死他们的是一头奇美拉。一位活下来的老人请你去给他们的坟献花。守在洞口的士兵说，那头野兽还活着。你穿过沙洞，来到了最深处它的巢穴。奇美拉在那里等着，它是一头长着三个头的狮子：狮子头、山羊头和龙头。你要是输了，它还会继续杀害路人。"
+        ],
+        "defeat": [
+          "山羊头吐出冰，冻住了你的腿。龙头用雷电劈你。狮子头一直在等着轮到它，它一下把你扑倒在沙子上。",
+          "麻烦这才开始，因为你只有一个，它们有三个。狮子头咬住你的胳膊。龙头咬住你的腰带。山羊头咬住你的靴子。三个头同时往自己那边拽。你被悬在它们中间的半空中。头底下的身子原地打转，不知道该往哪边走。",
+          "狮子头拽得最用力，把你抢到了。山羊头一头撞在狮子头的耳朵上，狮子头松了口。龙头接住你，把你高高举起来，另外两个头去咬它，它才松口。你掉在沙子上，又被叼起来，每次叼你的都是另一个头。就这样一直抢到三个头都累了。然后它们把你丢在两只前爪中间。三个头围着你趴下来，互相盯着，谁也不睡。"
+        ]
+      }
+    }
+  }
+]

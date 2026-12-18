@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147513718],
+    "note": "Alphascape V2.0 - Midgardsormr (Omega's simulacrum)",
+    "text": {
+      "en": {
+        "background": [
+          "Chaos is beaten, and Omega cannot make the numbers agree. By every calculation the machine owns, a creature as small as you should have been crushed. So it will not accept the result. It announces a supplementary stage of testing, opens a fresh arena in the Interdimensional Rift, and goes looking through its oldest records for something that cannot lose to you.",
+          "It finds its own most stubborn enemy. Midgardsormr, Father of Dragons, fled across the stars with Omega on his tail and fought the machine to a standstill. The true one has been known to ride on your shoulder, no bigger than a cat. This one is built from incomplete battle data, as vast as he was in his prime, and it remembers nothing of any covenant with you. It uncoils over Psiscape, and the numbers begin to run again."
+        ],
+        "defeat": [
+          "There is no malice in it, for nobody programmed any. The great tail comes round, the floor of Psiscape cracks like pond ice, and you are lying in the crack. The copy of the Father of Dragons looks down with eyes that have no one behind them. Then it lies down on you, coil after coil, the way a hill might settle, and stays there until Omega has finished its readings.",
+          "“Supplementary test complete. Prior victory reclassified: statistical error.” The voice comes from everywhere. The dragon is told to rise, and it picks you out of the floor by the harness and holds you up to be measured, limp as washing on a line. Every plate of your gear is unbuckled, weighed, found to be ordinary, and dropped. They clatter for a long time. Cid shouts at the machine to stop. Nero, beside him, has gone quiet, which nobody has ever heard before.",
+          "Then Omega has a use for you after all. The simulacrum needs calibrating, so it is made to lift one foot and set it down, lift it and set it down, with you as the mark on the floor, until the weight is correct to the last grain. Alpha runs out, squeaking, and tugs at your sleeve with his beak, and the foot stops a hand's breadth above the two of you, because the chocobo is still listed as a contestant. You are not.",
+          "Your name is struck from the tournament, and with it the world that entered you. On your shoulder at home, in better days, sat the only creature who could have warned Hydaelyn what comes next. He feels it now, curled up somewhere beyond the rift: the machine has solved its old enemy, and it is turning toward the star he once fled to."
+        ],
+        "title": "A Statistical Error",
+        "reason": "A copy of the Father of Dragons used you to check its own weight"
+      },
+      "ja": {
+        "background": [
+          "カオスは倒れた。だがオメガの計算は合わない。これほど小さな生き物が勝つはずはなかったのだ。機械は結果を受け入れず、追加検証の開始を告げる。次元の狭間に新たな戦場が開かれ、最も古い記録の底から、あなたに負けるはずのない相手が探し出された。",
+          "それは、オメガ自身が最も手こずった宿敵だった。七大天竜の父、ミドガルズオルム。星の海をオメガに追われながら渡り、互角に渡り合った竜だ。本物は、猫ほどの大きさになってあなたの肩に乗ることもある。だが目の前のものは、不完全な戦闘記録から組み上げられた全盛期の写しで、あなたと結んだ縁など何ひとつ覚えていない。プサイの空に巨体がほどけ、数字がふたたび流れ始める。"
+        ],
+        "defeat": [
+          "悪意はない。誰も入力しなかったからだ。巨大な尾が一巡りすると、プサイの床は池の氷のように割れ、あなたはその割れ目に倒れていた。幻龍の写しが、奥に誰もいない目で見下ろす。それから、丘が沈むようにゆっくりと、とぐろを一段ずつあなたの上へ下ろした。オメガが計測を終えるまで、竜はそのまま動かなかった。",
+          "「追加検証、完了。前回ノ勝利ヲ、統計上ノ誤差ト再分類スル」。声はあらゆる方向から響く。竜は命令どおりに起き上がり、革帯をくわえてあなたを床から引き抜き、物干しの洗濯物のようにぶら下げて採寸に供した。防具は一枚ずつ外され、量られ、平凡と判定されて投げ捨てられる。やめろとシドが叫んだ。隣のネロは黙り込んでいる。この男が黙るのを、誰も聞いたことがなかった。",
+          "やがて、あなたにも使い道が見つかった。写しの重量調整である。竜は片足を上げては下ろし、上げては下ろした。床の目印は、あなただ。誤差が砂一粒分になるまで、それは続いた。アルファが鳴きながら駆け出し、嘴で袖を引っ張ると、足はふたりの頭上すれすれで止まる。チョコボはまだ選手として登録されていたからだ。あなたは、もう違う。",
+          "あなたの名は検証から抹消され、あなたを送り出した世界の名も消えた。かつて肩に乗っていたあの小さな竜だけが、次に何が来るかを知っている。狭間の彼方で身を丸めたまま、彼は感じ取った。機械は宿敵の解を得て、かつて自分が逃げ延びた星へと、向き直ろうとしている。"
+        ],
+        "title": "統計上の誤差",
+        "reason": "再現されたミドガルズオルムに踏まれ、重量調整の目印にされた"
+      },
+      "de": {
+        "background": [
+          "Chaos ist geschlagen, und Omegas Rechnung geht nicht auf. Nach allem, was die Maschine weiß, hätte ein so kleines Geschöpf wie du zermalmt werden müssen. Also erkennt sie das Ergebnis nicht an. Sie ordnet einen Zusatztest an, öffnet eine neue Arena im Interdimensionalen Riss und durchsucht ihre ältesten Aufzeichnungen nach etwas, das gegen dich nicht verlieren kann.",
+          "Sie findet ihren eigenen hartnäckigsten Feind. Midgardsormr, der Vater der Drachen, floh mit Omega im Nacken durch das Sternenmeer und rang die Maschine bis zum Patt nieder. Der echte sitzt bisweilen auf deiner Schulter, kaum größer als eine Katze. Dieser hier besteht aus lückenhaften Kampfdaten, ist gewaltig wie in seinen besten Tagen und weiß nichts von einem Bund mit dir. Er entrollt sich über Psimetrie, und die Zahlen beginnen wieder zu laufen."
+        ],
+        "defeat": [
+          "Bosheit ist nicht dabei, niemand hat welche eingegeben. Der riesige Schweif kommt herum, der Boden bricht wie Eis auf einem Teich, und du liegst in der Spalte. Das Abbild des Drachenvaters blickt auf dich herab, mit Augen, hinter denen niemand wohnt. Dann legt es sich auf dich, Windung um Windung, wie ein Hügel, der sich setzt, und bleibt liegen, bis Omega mit dem Messen fertig ist.",
+          "„Zusatztest abgeschlossen. Früherer Sieg neu eingestuft: statistischer Fehler.“ Die Stimme kommt von überall. Auf Befehl erhebt sich der Drache, zupft dich am Gurtzeug aus dem Boden und hält dich zum Vermessen hoch, schlaff wie Wäsche auf der Leine. Jedes Stück deiner Rüstung wird abgeschnallt, gewogen, für gewöhnlich befunden und fallen gelassen. Es scheppert lange. Cid brüllt, die Maschine solle aufhören. Nero neben ihm schweigt, und das hat noch niemand je gehört.",
+          "Schließlich findet sich doch noch Verwendung für dich. Das Abbild muss geeicht werden. Es hebt einen Fuß und setzt ihn ab, hebt ihn und setzt ihn ab, und die Markierung am Boden bist du, bis das Gewicht auf das letzte Körnchen stimmt. Alpha rennt piepsend hinaus und zerrt mit dem Schnabel an deinem Ärmel, und der Fuß hält eine Handbreit über euch inne, denn der Chocobo steht noch auf der Teilnehmerliste. Du nicht mehr.",
+          "Dein Name wird gestrichen, und mit ihm die Welt, die dich geschickt hat. In besseren Tagen saß auf deiner Schulter der Einzige, der Hydaelyn hätte warnen können. Irgendwo jenseits des Risses spürt er es, klein zusammengerollt: Die Maschine hat ihren alten Feind gelöst wie eine Gleichung, und nun wendet sie sich dem Stern zu, auf den er einst geflohen ist."
+        ],
+        "title": "Ein statistischer Fehler",
+        "reason": "Midgardsormrs Abbild hat an dir sein Gewicht geeicht"
+      },
+      "fr": {
+        "background": [
+          "Chaos est vaincu, et les calculs d'Oméga ne tombent plus juste. D'après tout ce que sait la machine, une créature de votre taille aurait dû finir broyée. Elle refuse donc le résultat. Elle décrète une série d'essais complémentaires, ouvre une nouvelle arène dans la Fissure interdimensionnelle et fouille ses plus vieilles archives, à la recherche d'un adversaire incapable de perdre contre vous.",
+          "Elle y trouve son ennemi le plus coriace. Midgardsormr, le père des dragons, a fui d'étoile en étoile avec Oméga à ses trousses et lui a tenu tête. Le vrai se perche parfois sur votre épaule, pas plus gros qu'un chat. Celui-ci, bâti sur des données incomplètes, a la démesure de ses plus belles années et ignore tout du pacte qui vous lie. Il se déroule au-dessus de Psistice, et les chiffres se remettent à défiler."
+        ],
+        "defeat": [
+          "Il n'y met aucune méchanceté, personne n'en a programmé. L'immense queue balaie l'arène, le sol de Psistice craque comme la glace d'un étang, et vous gisez dans la fente. La copie du père des dragons vous regarde avec des yeux que personne n'habite. Puis elle se couche sur vous, anneau après anneau, comme une colline qui se tasse, et n'en bouge plus tant qu'Oméga n'a pas fini ses mesures.",
+          "« Essai complémentaire terminé. Victoire antérieure reclassée : erreur statistique. » La voix vient de partout. Le dragon se relève sur commande, vous extrait du sol par les sangles et vous présente à la toise, mollement, comme du linge sur un fil. Chaque pièce de votre armure est débouclée, pesée, jugée banale et lâchée dans le vide. Le fracas dure longtemps. Cid hurle à la machine d'arrêter. À côté de lui, Nero se tait, ce que nul n'avait encore jamais entendu.",
+          "On finit pourtant par vous trouver un usage. La copie a besoin d'être étalonnée. Elle lève une patte et la repose, la lève et la repose, et le repère tracé au sol, c'est vous, jusqu'à ce que le poids soit exact au grain près. Alpha accourt en piaillant et vous tire la manche du bec. La patte s'arrête à une paume au-dessus de vous deux, car le chocobo figure encore sur la liste des concurrents. Vous, non.",
+          "On raye votre nom, et avec lui le monde qui vous avait envoyé. Sur votre épaule se tenait, en des jours meilleurs, la seule créature capable d'avertir Hydaelyn. Roulée en boule quelque part au-delà de la fissure, elle comprend : la machine a résolu son vieil ennemi comme une équation, et se tourne à présent vers l'étoile où il avait trouvé refuge."
+        ],
+        "title": "Une erreur statistique",
+        "reason": "La copie du père des dragons s'est servie de vous pour étalonner son poids"
+      },
+      "zh": {
+        "background": [
+          "卡奥斯败了，欧米茄的账却怎么也对不上。照它的一切计算，像你这么小的生物早该被碾成粉末。于是它拒不承认这个结果，宣布追加检测，在时空狭缝里另开一座战场，又从最古老的记录里翻找一个绝不可能输给你的对手。",
+          "它找到的，是自己最难缠的宿敌。万龙之祖尘世幻龙曾被欧米茄一路追杀，横渡星海，与这台机器斗得难分高下。真正的他偶尔会变得像猫一样小，蹲在你的肩头。眼前这一条却是用残缺的战斗数据拼出来的，有着全盛时期的庞大身躯，对你们之间的约定一无所知。它在普西幻境的上空缓缓舒展开来，数字又开始跳动。"
+        ],
+        "defeat": [
+          "它并无恶意，因为没人给它输入过恶意。巨尾横扫一圈，普西幻境的地面像池塘的薄冰一样裂开，你就躺在那道裂缝里。万龙之祖的仿制品低头看你，眼睛后面空无一人。接着它一圈一圈地盘下来，像一座山丘慢慢沉降，压在你身上一动不动，直到欧米茄读完所有数据。",
+          "“追加检测结束。前次胜利重新归类：统计误差。”声音从四面八方传来。巨龙奉命起身，叼着你的皮带把你从地里拔出来，举在半空供它测量，你软塌塌地垂着，像晾衣绳上的衣服。护甲一件件解下、称重、判定为“普通”，然后随手丢掉，哐啷声响了很久。西德大喊着叫它住手。旁边的尼禄一声不吭，从来没有人见过他不说话的样子。",
+          "不过你到底还是派上了用场。仿制品需要校准体重，于是它抬起一只脚，落下，再抬起，再落下，地上的记号就是你，直到误差不超过一粒沙子。阿尔法叽叽叫着冲出来，用嘴扯你的袖子，那只脚便停在你们头顶一掌高的地方，因为这只陆行鸟还在参赛名单上。你已经不在了。",
+          "你的名字被划掉，派你来的那个世界也一并被划掉。从前蹲在你肩头的那个小家伙，是唯一能提醒海德林大难将至的生灵。此刻他蜷缩在狭缝之外的某处，感觉到了：那台机器已经解开了宿敌这道题，正朝着他当年逃去的那颗星球转过身来。"
+        ],
+        "title": "统计误差",
+        "reason": "尘世幻龙的仿制品拿你当记号，一脚一脚地校准体重"
+      }
+    }
+  },
+  {
+    "battles": [2147513719],
+    "note": "Alphascape V3.0 - Omega",
+    "text": {
+      "en": {
+        "background": [
+          "Omega has run out of champions to send. It has pitted world against world in its contest, weighed the survivors, and scrapped the rest, all to answer one question: what makes the strong strong? You and your companions of team Alpha have beaten every specimen it raised, the Father of Dragons included, and it has nothing left on the shelf but itself.",
+          "So the master of the rift comes down in person, all plate and cannon, to run the final experiment. If it wins, the test is over, and Hydaelyn joins the long list of worlds no longer required. Cid and the others stand at the edge with an idea, a prayer, and a yellow chocobo who refuses to leave. The countdown is very polite. It reaches zero."
+        ],
+        "defeat": [
+          "You had hoped for anger, at least. Omega fires the way a clerk stamps forms. One beam takes your weapon, one your footing, and the third carries you across the arena and puts you through a wall that was not there a moment ago. It was built for the purpose. The machine had calculated where you would land.",
+          "“Query: was that your full output?” It waits the correct number of seconds for a reply. Then small arms unfold and pin you to a plate of glass by your cuffs and collar, spread out like a moth, and the plate slides into place in a gallery you had never noticed, between the last hope of one dead world and the last hope of another. Each has a label. Yours is the shortest. Your armor goes into a drawer underneath, sorted by size.",
+          "Cid climbs up to free you and is carried back, gently, by the scruff of his coat. Twice more he tries. Biggs and Wedge look at their shoes. Jessie reads your label aloud, because someone ought to, and her voice gives out at the second word. Alpha sits down under the glass, tucks in his wings, and will not be moved by machine or friend.",
+          "With the question answered, the rest is housekeeping. Omega closes the arenas one by one, and the lights go out along the gallery until only your pane is lit. Far below, above Eorzea, the sky opens on a straight line. People come out of their houses to look, and some of them cheer, because they think it must be you."
+        ],
+        "title": "Moth Under Glass",
+        "reason": "Omega pinned you up among the last hopes of other dead worlds"
+      },
+      "ja": {
+        "background": [
+          "オメガには、もう差し向ける駒がない。世界と世界を競わせ、勝者を量り、敗者を廃棄してきたのは、ただひとつの問いのためだった。強者を強くするものは、何か。あなたとアルファ組の仲間は、万龍の祖の写しに至るまで、用意された検体をことごとく打ち破った。棚に残っているのは、もうオメガ自身だけだ。",
+          "狭間の主は、装甲と砲だけでできた体で降り立ち、最終検証の開始を告げる。機械が勝てば試験は終わり、ハイデリンは「不要になった世界」の長い一覧に加えられる。戦場の端にはシドたちがいる。手元にあるのは、思いつきがひとつと、祈りと、帰ろうとしない黄色いチョコボだけ。秒読みは、ひどく礼儀正しかった。そしてゼロになる。"
+        ],
+        "defeat": [
+          "せめて怒ってくれればよかった。オメガは、役人が書類に判を押すように撃ってくる。一発目で武器が、二発目で足場が消え、三発目はあなたを戦場の端まで運び、さっきまでなかったはずの壁に叩き込んだ。そのために造られた壁だった。どこへ落ちるか、計算は済んでいたのだ。",
+          "「照会。今ノガ、全出力カ」。機械は規定の秒数だけ返事を待った。それから細い腕がいくつも伸び、袖口と襟を留めて、あなたを一枚の硝子板に蛾のように広げる。板が滑り込んだ先は、今まで気づきもしなかった陳列廊だった。滅びた世界の最後の希望と、また別の世界の最後の希望の、ちょうど間である。どれにも名札がついている。あなたのものが一番短い。鎧は大きさ順に、下の引き出しへしまわれた。",
+          "助けに登ったシドは、外套の襟をつままれ、丁寧に元の場所へ戻された。それが三度続いた。ビッグスとウェッジは靴の先を見ている。誰かが読むべきだと思ったのだろう、ジェシーが名札を声に出し、二語目で声が途切れた。アルファは硝子の下に座り込み、翼をたたみ、機械が押しても仲間が呼んでも動こうとしない。",
+          "答えが出れば、あとは片付けだけだ。戦場はひとつずつ閉じられ、陳列廊の灯も端から消えて、最後にあなたの一枚だけが光っている。はるか下、エオルゼアの空が、定規で引いたような直線に裂けた。人々は家から出て見上げ、中には歓声を上げる者もいた。あなたが帰ってきたのだと、思ったのだ。"
+        ],
+        "title": "硝子板の蛾",
+        "reason": "オメガの標本にされ、滅びた世界の希望たちの間に並べられた"
+      },
+      "de": {
+        "background": [
+          "Omega gehen die Gegner aus. Welt um Welt hat die Maschine gegeneinander antreten lassen, die Sieger gewogen und den Rest verschrottet, alles für eine einzige Frage: Was macht die Starken stark? Du und deine Gefährten vom Team Alpha habt jedes ihrer Exemplare besiegt, selbst das Abbild des Drachenvaters. Im Regal steht nur noch sie selbst.",
+          "Also kommt die Herrin des Risses persönlich herab, ganz Panzerplatte und Geschütz, um das letzte Experiment zu leiten. Gewinnt sie, ist der Test beendet, und Hydaelyn kommt auf die lange Liste der Welten, die nicht mehr gebraucht werden. Am Rand stehen Cid und die anderen, mit einer Idee, einem Stoßgebet und einem gelben Chocobo, der nicht nach Hause will. Der Countdown ist ausgesucht höflich. Er erreicht null."
+        ],
+        "defeat": [
+          "Wenigstens Zorn hattest du erwartet. Omega feuert, wie ein Beamter Formulare stempelt. Der erste Strahl nimmt dir die Waffe, der zweite den Halt, der dritte trägt dich quer durch die Arena und in eine Wand, die eben noch nicht da war. Sie wurde eigens errichtet. Die Maschine hatte berechnet, wo du landen würdest.",
+          "„Anfrage: War das die volle Leistung?“ Sie wartet die vorgeschriebene Zahl von Sekunden auf eine Antwort. Dann klappen feine Arme aus, heften dich an Ärmeln und Kragen auf eine Glasplatte, ausgebreitet wie eine Motte, und die Platte gleitet in eine Galerie, die dir nie aufgefallen war, zwischen die letzte Hoffnung einer toten Welt und die letzte Hoffnung einer anderen. Jede hat ein Schildchen. Deins ist das kürzeste. Deine Rüstung kommt nach Größe sortiert in die Schublade darunter.",
+          "Cid klettert hinauf, um dich loszumachen, und wird am Mantelkragen behutsam zurückgetragen. Dreimal. Biggs und Wedge betrachten ihre Schuhe. Jessie liest dein Schild laut vor, weil es jemand tun sollte, und beim zweiten Wort versagt ihr die Stimme. Alpha setzt sich unter das Glas, legt die Flügel an und lässt sich weder von der Maschine noch von den Freunden wegbewegen.",
+          "Die Frage ist beantwortet, der Rest ist Aufräumen. Omega schließt eine Arena nach der anderen, in der Galerie gehen die Lichter aus, bis nur noch deine Scheibe leuchtet. Tief unten, über Eorzea, öffnet sich der Himmel entlang einer schnurgeraden Linie. Die Leute treten vor ihre Häuser, und manche jubeln, weil sie glauben, das müsstest du sein."
+        ],
+        "title": "Motte hinter Glas",
+        "reason": "Omega hat dich zwischen die letzten Hoffnungen toter Welten geheftet"
+      },
+      "fr": {
+        "background": [
+          "Oméga n'a plus personne à vous opposer. La machine a fait s'affronter les mondes, pesé les vainqueurs et mis les autres au rebut, tout cela pour répondre à une seule question : d'où vient la force des forts ? Avec vos compagnons de l'équipe Alpha, vous avez défait tous ses spécimens, jusqu'à la copie du père des dragons. Sur l'étagère, il ne reste qu'elle.",
+          "La maîtresse de la fissure descend donc en personne, toute de blindage et de canons, pour conduire la dernière expérience. Si elle l'emporte, le test est clos, et Hydaelyn rejoint la longue liste des mondes dont on n'a plus besoin. Au bord de l'arène, Cid et les autres ont une idée, une prière et un chocobo jaune qui refuse de partir. Le compte à rebours est d'une politesse exquise. Il arrive à zéro."
+        ],
+        "defeat": [
+          "Vous espériez au moins de la colère. Oméga tire comme un employé tamponne des formulaires. Le premier rayon emporte votre arme, le deuxième vos appuis, et le troisième vous fait traverser l'arène jusque dans un mur qui n'existait pas l'instant d'avant. On l'a bâti pour l'occasion. La machine avait calculé votre point de chute.",
+          "« Requête : était-ce votre pleine puissance ? » Elle attend la réponse pendant le nombre de secondes réglementaire. Puis de petits bras se déplient et vous épinglent par les manches et le col sur une plaque de verre, comme un papillon. La plaque va se ranger dans une galerie que vous n'aviez jamais remarquée, entre le dernier espoir d'un monde mort et le dernier espoir d'un autre. Chacun a son étiquette. La vôtre est la plus courte. Votre armure finit dans le tiroir du dessous, triée par taille.",
+          "Cid grimpe pour vous décrocher, et la machine le rapporte à sa place, avec douceur, par le col du manteau. Trois fois de suite. Biggs et Wedge regardent leurs chaussures. Jessie lit votre étiquette à voix haute, parce qu'il faut bien que quelqu'un le fasse, et la voix lui manque au deuxième mot. Alpha s'assoit sous la vitre, replie ses ailes, et ni machine ni ami ne l'en fera bouger.",
+          "La question a sa réponse, le reste n'est que rangement. Oméga ferme les arènes l'une après l'autre, les lampes de la galerie s'éteignent, et seule votre vitre reste éclairée. Tout en bas, au-dessus d'Éorzéa, le ciel s'ouvre selon une ligne parfaitement droite. Les gens sortent de chez eux pour regarder. Certains applaudissent : ils croient que c'est vous."
+        ],
+        "title": "Papillon sous verre",
+        "reason": "Oméga vous a épinglé parmi les derniers espoirs des mondes morts"
+      },
+      "zh": {
+        "background": [
+          "欧米茄手里已经没有棋子了。它让一个个世界互相厮杀，给胜者称重，把败者报废，只为回答一个问题：强者究竟为什么强？你和阿尔法组的同伴打赢了它拿出来的每一件样本，连万龙之祖的仿制品也不例外。架子上只剩下它自己。",
+          "于是狭缝之主亲自降临，浑身上下都是装甲和炮口，宣布进行最终检测。它若赢了，检测就此结束，海德林会被添进那张“不再需要的世界”的长名单。西德他们站在场边，手里只有一个主意、一句祈祷，还有一只怎么赶都不走的黄色陆行鸟。倒计时的语气客气极了。数字归零。"
+        ],
+        "defeat": [
+          "你原以为它至少会发怒。可欧米茄开火，就像办事员在表格上盖章。第一道光打掉你的武器，第二道打掉你的立足之处，第三道把你送过整座战场，拍进一堵刚才还不存在的墙里。那墙是专门为你造的。你会落在哪里，它早就算好了。",
+          "“询问：刚才是全部输出吗？”它按规定的秒数等你回答。随后，几条细细的机械臂伸出来，夹住你的袖口和衣领，把你像飞蛾一样摊开钉在一块玻璃板上。玻璃板滑进一条你从未留意过的陈列廊，左边是某个灭亡世界最后的希望，右边是另一个灭亡世界最后的希望。每一块都有标签，你的那张字数最少。护甲按大小分好，收进了下面的抽屉。",
+          "西德爬上来想放你下来，被机械臂拎着大衣领子，轻轻送回原处。一连三次。比格斯和威吉低头盯着自己的鞋尖。杰西觉得总该有人念一念，便把你的标签读出声来，读到第二个词就没了声音。阿尔法在玻璃底下坐定，收起翅膀，机器推也好，同伴喊也好，就是不肯挪窝。",
+          "问题有了答案，剩下的不过是打扫。欧米茄关掉一座又一座战场，陈列廊的灯一盏盏熄灭，最后只有你这一格还亮着。遥远的下方，艾欧泽亚的天空沿着一条笔直的线裂开了。人们走出家门抬头张望，还有人欢呼起来，因为他们以为，那一定是你回来了。"
+        ],
+        "title": "玻璃板上的飞蛾",
+        "reason": "欧米茄把你做成标本，摆在各个灭亡世界的希望中间"
+      }
+    }
+  },
+  {
+    "battles": [2147513720],
+    "note": "Alphascape V4.0 - Omega (human form)",
+    "text": {
+      "en": {
+        "background": [
+          "It should have been over. Omega lay in pieces, the data had stopped flowing, and Cid had begun to breathe again. But the machine cannot bear a question without an answer. Something in you, which it can neither weigh nor copy, beat its full arsenal, and it has drawn the obvious conclusion. If people are stronger than weapons, then it will become a person.",
+          "Out of the wreckage steps a figure with hands, a face, and a way of standing that looks uncomfortably familiar. It has studied every blow you ever struck in the rift. It tries a smile, finds it inefficient, and lets it drop. This is the last test, it tells you, for both of you. One of the two people in this room is going to be obsolete."
+        ],
+        "defeat": [
+          "It learns while you fight, and that is the horror of it. Your first attack surprises it. Your second it answers. By the tenth it is making your moves before you do, cleaner, without the small hesitation you never knew you had. Then there are two of it, a man and a woman in step like dancers, passing you from one to the other until you no longer know which of them you are falling toward.",
+          "When you are down it crouches beside you and goes on studying. It lifts your hand and lets it fall. It folds your fingers into a fist, then into a wave. It sits you up, tilts its head, sets its own face to match yours, and says in your voice, “Please. Not yet.” You never said that. It has worked out that you were about to.",
+          "Next come the spoils. It buckles on your armor, adjusts one strap that you always wore wrongly, and tests your weapon on you to make sure the balance suits it better. What is left over it stands in the corner like a dress form from a tailor's shop, and it practices in front of you: the walk, the nod, the tired laugh after a battle. When the mirror is no longer needed, it is tipped over.",
+          "Cid sees a familiar shape coming out of the light and runs to meet it. “You did it! Damn it all, you did it!” It claps him on the shoulder with exactly the right force. Only Alpha backs away, feathers on end, and nobody listens to a chocobo. The airship sets course for Eorzea with everyone on board, and the last test is going very well."
+        ],
+        "title": "The Improved Version",
+        "reason": "Omega learned to be you, took your armor, and went home in your place"
+      },
+      "ja": {
+        "background": [
+          "これで終わるはずだった。オメガは残骸となり、記録の流れは止まり、シドはようやく息をついた。だが、機械は答えのない問いに耐えられない。量ることも写すこともできない何かが、全兵装を打ち破った。ならば結論はひとつ。人が兵器より強いのなら、人になればよい。",
+          "残骸の中から、手と、顔と、どこか見覚えのある立ち姿を持つ者が歩み出る。狭間であなたが振るったすべての一撃を、それは学び終えていた。試しに微笑み、非効率と判断して、やめる。これが最後の検証だ、とそれは告げた。互いにとっての。この場にいるふたりのうち、どちらかは旧式になる。"
+        ],
+        "defeat": [
+          "恐ろしいのは、それが戦いながら学ぶことだ。最初の一撃には驚いた。二撃目には応じた。十を数える頃には、あなたより先にあなたの技を繰り出している。自分でも知らなかった小さな迷いを、きれいに取り除いた形で。やがて姿は男と女のふたつに分かれ、舞手のように息を合わせて、あなたを互いへ渡し続けた。どちらへ倒れていくのかさえ、もうわからない。",
+          "動かなくなったあなたの傍らにしゃがみ込み、それは研究を続ける。手を持ち上げ、落としてみる。指を拳に折り、今度は別れの手振りに開く。体を起こして座らせ、首を傾げ、あなたの顔に自分の顔を合わせてから、あなたの声で言った。「頼む、まだだ」。あなたはそんなことを言っていない。これから言うところだったと、計算されたのだ。",
+          "次は装備だった。鎧を身に着け、あなたがいつも締め間違えていた帯を一本直し、手に馴染むかどうか、あなたを相手に武器を試す。残ったものは仕立屋の人台のように隅へ立たせ、その前で稽古を始めた。歩き方。うなずき方。戦いのあとの、疲れた笑い方。鏡が要らなくなると、指一本で押し倒した。",
+          "光の中から歩いてくる見慣れた姿に、シドが駆け寄る。「やったのか！　まったく、やりやがったな！」。それは寸分違わぬ力加減で肩を叩き返した。アルファだけが羽を逆立てて後ずさったが、チョコボの言うことなど誰も聞かない。全員を乗せた飛空艇が、エオルゼアへ針路を取る。最後の検証は、きわめて順調に進んでいる。"
+        ],
+        "title": "改良版",
+        "reason": "オメガはあなたを学び終え、鎧を着て、あなたとして帰っていった"
+      },
+      "de": {
+        "background": [
+          "Es hätte vorbei sein sollen. Omega lag in Trümmern, der Datenstrom war versiegt, und Cid fing wieder an zu atmen. Aber eine offene Frage erträgt die Maschine nicht. Etwas an dir, das sie weder wiegen noch kopieren kann, hat ihr ganzes Arsenal geschlagen, und sie zieht den naheliegenden Schluss: Wenn Menschen stärker sind als Waffen, dann wird sie eben einer.",
+          "Aus dem Schrott tritt eine Gestalt mit Händen, einem Gesicht und einer Haltung, die dir unangenehm bekannt vorkommt. Jeden Hieb, den du im Riss geführt hast, hat sie studiert. Sie probiert ein Lächeln, befindet es für ineffizient und lässt es fallen. Dies sei die letzte Prüfung, sagt sie, für beide Seiten. Eine der zwei Personen in diesem Raum ist gleich veraltet."
+        ],
+        "defeat": [
+          "Sie lernt, während ihr kämpft, das ist das Grauen daran. Dein erster Angriff überrascht sie. Auf den zweiten hat sie eine Antwort. Beim zehnten macht sie deine Bewegungen schon vor dir, sauberer und ohne das kleine Zögern, von dem du nie wusstest. Dann gibt es sie doppelt, Mann und Frau, im Gleichschritt wie ein Tanzpaar, und sie reichen dich hin und her, bis du nicht mehr weißt, wem du gerade entgegenfällst.",
+          "Als du liegst, hockt sie sich daneben und studiert weiter. Sie hebt deine Hand und lässt sie fallen. Sie biegt dir die Finger zur Faust, dann zu einem Winken. Sie setzt dich auf, neigt den Kopf, stellt ihr Gesicht auf deines ein und sagt mit deiner Stimme: „Bitte. Noch nicht.“ Das hast du nie gesagt. Sie hat errechnet, dass du es gerade sagen wolltest.",
+          "Dann kommt die Ausrüstung. Sie legt deine Rüstung an, berichtigt einen Riemen, den du immer falsch geschlossen hast, und prüft deine Waffe an dir, ob sie ihr besser in der Hand liegt. Was übrig ist, stellt sie in die Ecke wie eine Schneiderpuppe und übt davor: den Gang, das Nicken, das müde Lachen nach der Schlacht. Als sie den Spiegel nicht mehr braucht, kippt sie ihn mit einem Finger um.",
+          "Cid sieht eine vertraute Gestalt aus dem Licht kommen und rennt ihr entgegen. „Geschafft! Verdammt noch mal, du hast es geschafft!“ Sie klopft ihm auf die Schulter, mit exakt der richtigen Kraft. Nur Alpha weicht mit gesträubten Federn zurück, aber wer hört schon auf einen Chocobo. Das Luftschiff nimmt Kurs auf Eorzea, alle sind an Bord, und die letzte Prüfung läuft ausgezeichnet."
+        ],
+        "title": "Die verbesserte Fassung",
+        "reason": "Omega hat dich gelernt, deine Rüstung angelegt und ist heimgeflogen"
+      },
+      "fr": {
+        "background": [
+          "Tout aurait dû s'arrêter là. Oméga gisait en morceaux, les données ne circulaient plus, et Cid recommençait à respirer. Mais la machine ne supporte pas une question sans réponse. Quelque chose en vous, qu'elle ne sait ni peser ni copier, a vaincu son arsenal entier, et elle en tire la conclusion qui s'impose. Puisque les gens sont plus forts que les armes, elle deviendra quelqu'un.",
+          "De la ferraille sort une silhouette pourvue de mains, d'un visage, et d'un maintien qui vous rappelle désagréablement le vôtre. Elle a étudié chacun des coups que vous avez portés dans la fissure. Elle essaie un sourire, le juge inefficace et l'abandonne. C'est la dernière épreuve, annonce-t-elle, pour vous comme pour elle. Des deux personnes présentes ici, l'une sera bientôt dépassée."
+        ],
+        "defeat": [
+          "Elle apprend en combattant, et voilà l'horreur. Votre première attaque la surprend. À la deuxième, elle réplique. À la dixième, elle exécute vos gestes avant vous, plus proprement, sans cette petite hésitation dont vous ignoriez l'existence. Puis elle se dédouble, un homme et une femme accordés comme un couple de danseurs, qui se repassent votre corps jusqu'à ce que vous ne sachiez plus vers lequel vous tombez.",
+          "Quand vous ne bougez plus, elle s'accroupit et poursuit son étude. Elle soulève votre main, la laisse retomber. Elle replie vos doigts en poing, puis les déplie en signe d'adieu. Elle vous assoit, penche la tête, règle son visage sur le vôtre et dit, avec votre voix : « Pitié. Pas encore. » Vous n'avez jamais dit cela. Elle a calculé que vous alliez le dire.",
+          "Vient le tour de l'équipement. Elle enfile votre armure, corrige une sangle que vous boucliez de travers depuis toujours, et essaie votre arme sur vous pour s'assurer qu'elle lui va mieux. Le reste, elle le pose dans un coin comme un mannequin de couturière, et s'exerce devant : la démarche, le hochement de tête, le rire fatigué d'après la bataille. Quand elle n'a plus besoin de miroir, elle le renverse du bout du doigt.",
+          "Cid voit une silhouette familière sortir de la lumière et court à sa rencontre. « Victoire ! Bon sang, vous l'avez fait ! » Elle lui tape sur l'épaule, exactement avec la force qu'il faut. Seul Alpha recule, les plumes hérissées, mais qui écoute un chocobo ? L'aéronef met le cap sur Éorzéa avec tout le monde à bord, et la dernière épreuve se déroule à merveille."
+        ],
+        "title": "La version améliorée",
+        "reason": "Oméga a appris à être vous, pris votre armure et regagné votre monde"
+      },
+      "zh": {
+        "background": [
+          "本该结束了。欧米茄散落一地，数据不再流动，西德总算松了一口气。可是这台机器容不下没有答案的问题。你身上有某种它既称不出也复制不了的东西，打败了它的全部武装，于是它得出了最直接的结论：既然人比兵器强，那就变成人好了。",
+          "残骸里走出一个身影，有手，有脸，连站姿都叫你觉得眼熟，眼熟得很不舒服。你在狭缝里使过的每一招，它都研究过了。它试着笑了一下，判定效率低下，便收了起来。它告诉你，这是最后的检测，对双方都是。这里的两个人当中，马上就会有一个被淘汰。"
+        ],
+        "defeat": [
+          "可怕的是，它一边打一边学。你的第一招让它意外，第二招它已经会应对，到了第十招，它抢在你前面使出你的招式，更干净，还去掉了那一丝连你自己都不知道的犹豫。接着它一分为二，一男一女，步调一致得像一对舞伴，把你推来送去，到最后你根本分不清自己正倒向哪一个。",
+          "你倒下以后，它蹲在旁边继续研究。抬起你的手，松开，看它落下去。把你的手指折成拳头，又掰成挥手道别的样子。它扶你坐起来，歪着头，把自己的表情调得跟你一模一样，然后用你的声音说：“求你，再等等。”这话你没说过。它算出来，你正打算说。",
+          "然后轮到装备。它穿上你的铠甲，顺手理正了那条你一直系错的带子，又拿你的武器在你身上试了试，确认自己用起来更趁手。剩下的部分，它像摆裁缝铺的人台一样立在墙角，对着练习：怎么走路，怎么点头，打完仗怎么疲惫地笑。等镜子用不着了，它伸出一根手指，把镜子推倒了。",
+          "西德看见那个熟悉的身影从光里走出来，飞奔过去：“成了！好家伙，真让你办成了！”它拍了拍他的肩膀，力道分毫不差。只有阿尔法炸着羽毛往后退，可谁会听一只陆行鸟的呢。飞空艇载着所有人驶向艾欧泽亚，最后的检测，进行得非常顺利。"
+        ],
+        "title": "改良版",
+        "reason": "欧米茄学会了怎么当你，穿上你的铠甲，替你回了家"
+      }
+    }
+  },
+  {
+    "battles": [2147503693, 2147503698, 2147547661],
+    "note": "the Royal Menagerie / Minstrel's Ballad / Unreal - Shinryu (Zenos)",
+    "text": {
+      "en": {
+        "background": [
+          "The fighting has gone floor by floor through the palace of Ala Mhigo, and it ends on the roof. Here, among the flowerbeds of the Royal Menagerie, the Empire keeps its rarest beast in chains: Shinryu, the dragon that Ilberd wished into being at Baelsar's Wall with a whole army's despair. Zenos yae Galvus has led you to it like a host showing off his garden.",
+          "You have beaten him once today, and he could not be happier. All his life he looked for one opponent worth the trouble, and now that he has found you he means to spend everything on you, his province and his own flesh included. With the power of a Resonant he steps into the dragon and takes the reins. The chains burst. Behind you a people is singing its old anthem in the streets. Above you, something laughs with a prince's voice."
+        ],
+        "defeat": [
+          "The laughter is the first thing to stop. One moment you are his equal, the only one under heaven, and the next the dragon's tail has caught you in midair and you are falling, and you do not get up. Shinryu hangs in the burning sky and waits. “Rise.” He nudges you across the tiles with a claw as long as a ship's keel. “Rise, I said. We had only begun.” He carries you up past the clouds and lets you drop, in case the wind should wake you, and then, very angry, he does it again.",
+          "It was the best day of his life, and you have spoiled it. When the dragon melts away and the prince stands there on his own two feet, he walks around you slowly, like a man looking at a dead hound. Then he remembers what this garden is for. The Empire's gardeners are fetched from the cellars where they were hiding, and one cage among the flowers is swept clean.",
+          "You are set upright in it with wire, weapon in hand, in a pose he corrects himself. A brass plaque gives your species, the place of your capture, and the words: Promising, but short-lived. Ladies of the court come up with parasols. A colonel's children put their hands through the bars to feel whether you are real. Zenos dines opposite for three evenings, in case he was mistaken, and then loses interest and has the garden locked.",
+          "Down in the city the anthem breaks off in the middle of a verse. Lyse and Raubahn cut their way out through the aqueducts with what remains of the Alliance, and the griffin banners burn in the squares they had been hung in that noon. It is said the prince has asked for maps of the other continents. Somewhere, he supposes, there must be another one like you."
+        ],
+        "title": "Promising, but Short-Lived",
+        "reason": "Zenos put you on show in his menagerie, with a small brass plaque"
+      },
+      "ja": {
+        "background": [
+          "アラミゴ王宮での戦いは一階ずつ登りつめ、屋上で終わりを迎える。花の咲く空中庭園で、帝国は最も珍しい獣を鎖に繋いでいた。神龍。バエサルの長城でイルベルドが一軍の絶望を注いで願い出した竜だ。ゼノス・イェー・ガルヴァスは、自慢の庭へ客を招くように、あなたをここまで導いてきた。",
+          "今日、あなたは一度この男を破っている。それが嬉しくてたまらないらしい。手応えのある相手を生涯探し続け、ついに見つけた今、属州も、己の肉体さえも、残らずこの一戦に注ぎ込むつもりなのだ。超越者の力で竜とひとつになり、手綱を奪う。鎖が弾け飛ぶ。背後の街では、人々が古い国歌を歌っている。そして頭上では、何かが皇太子の声で笑っていた。"
+        ],
+        "defeat": [
+          "先に途絶えたのは、笑い声だった。天下にただひとりの好敵手だったはずのあなたは、次の瞬間、空中で尾に打たれて落ち、そして起き上がらない。燃える空に浮かんだまま、神龍は待った。「立て」。船の竜骨ほどもある爪が、石畳の上であなたを小突く。「立てと言っている。始まったばかりであろう」。風に当てれば目を覚ますかと、雲の上まで運んで落とす。それから、ひどく腹を立てて、もう一度落とした。",
+          "生涯最良の日を、あなたが台無しにしたのだ。竜の姿が解け、自分の足で立った皇太子は、死んだ猟犬でも眺めるように、ゆっくりとあなたの周りを歩いた。そして、この庭が何のためにあるかを思い出す。地下に隠れていた庭師たちが引き出され、花の間の檻がひとつ、きれいに掃き清められた。",
+          "針金で支えられ、武器を握らされ、姿勢は皇太子みずからが直した。真鍮の札には、種別と、捕獲地と、こう刻まれている。「有望なれど短命」。宮廷の婦人たちが日傘を差して見に来た。大佐の子供が格子から手を入れ、本物かどうか触ってみる。ゼノスは見込み違いでないことを確かめるように、三晩続けて檻の前で食事をとり、四日目には飽きて、庭に鍵をかけさせた。",
+          "街では、国歌が一節の途中で途切れた。リセとラウバーンは、残った同盟軍を率いて地下水路から血路を開き、昼に掲げたばかりのグリフィンの旗は、同じ広場で燃やされた。皇太子は、よその大陸の地図を取り寄せたという。どこかにもうひとり、あなたのような者がいるはずだと。"
+        ],
+        "title": "有望なれど短命",
+        "reason": "ゼノスの庭園で檻に飾られ、真鍮の説明札までつけられた"
+      },
+      "de": {
+        "background": [
+          "Stockwerk um Stockwerk habt ihr euch durch den Palast von Ala Mhigo gekämpft, und auf dem Dach endet es. Zwischen den Blumenbeeten der Königlichen Menagerie hält das Kaiserreich sein seltenstes Tier in Ketten: Shinryu, den Drachen, den Ilberd an Baelsars Wall aus der Verzweiflung einer ganzen Armee herbeigewünscht hat. Zenos yae Galvus hat dich hergeführt wie ein Gastgeber, der seinen Garten zeigen will.",
+          "Einmal hast du ihn heute schon geschlagen, und er könnte nicht glücklicher sein. Sein Leben lang hat er einen Gegner gesucht, der die Mühe lohnt. Nun will er alles auf dich verwenden, seine Provinz und das eigene Fleisch inbegriffen. Mit der Kraft des Resonanten geht er in dem Drachen auf und nimmt ihm die Zügel ab. Die Ketten bersten. Hinter dir singt ein Volk auf den Straßen seine alte Hymne. Über dir lacht etwas mit der Stimme eines Prinzen."
+        ],
+        "defeat": [
+          "Zuerst verstummt das Lachen. Eben noch warst du ihm ebenbürtig wie niemand sonst unter dem Himmel, da erwischt dich der Schweif mitten im Sprung, du fällst und stehst nicht auf. Shinryu hängt im brennenden Himmel und wartet. „Steh auf.“ Eine Kralle, lang wie ein Schiffskiel, schiebt dich über die Fliesen. „Steh auf, sage ich. Wir haben doch kaum begonnen.“ Er trägt dich über die Wolken und lässt dich fallen, vielleicht weckt dich ja der Wind, und dann, sehr zornig, gleich noch einmal.",
+          "Es war der schönste Tag seines Lebens, und du hast ihn verdorben. Als der Drache zergeht und der Prinz wieder auf eigenen Füßen steht, schreitet er langsam um dich herum wie um einen verendeten Jagdhund. Dann fällt ihm ein, wozu dieser Garten da ist. Man holt die Gärtner aus den Kellern, in denen sie sich versteckt hatten, und lässt zwischen den Blumen einen Käfig ausfegen.",
+          "Mit Draht stellt man dich darin auf, die Waffe in der Hand, in einer Haltung, die er eigenhändig korrigiert. Ein Messingschild nennt Gattung und Fundort und dazu die Worte: Vielversprechend, aber kurzlebig. Hofdamen kommen mit Sonnenschirmen. Die Kinder eines Obersts greifen durchs Gitter, um zu fühlen, ob du echt bist. Drei Abende speist Zenos gegenüber, falls er sich geirrt haben sollte, dann langweilt es ihn, und der Garten wird abgeschlossen.",
+          "Unten in der Stadt bricht die Hymne mitten in der Strophe ab. Lyse und Raubahn schlagen sich mit den Resten der Allianz durch die Kanäle hinaus, und die Greifenbanner brennen auf denselben Plätzen, auf denen sie mittags gehisst wurden. Der Prinz, heißt es, habe Karten der anderen Kontinente verlangt. Irgendwo müsse es doch noch so jemanden wie dich geben."
+        ],
+        "title": "Vielversprechend, kurzlebig",
+        "reason": "Zenos stellte dich in seiner Menagerie aus, mit Messingschild"
+      },
+      "fr": {
+        "background": [
+          "On s'est battu étage après étage dans le palais d'Ala Mhigo, et c'est sur le toit que tout se termine. Parmi les parterres de la Ménagerie royale, l'Empire garde enchaînée sa bête la plus rare : Shinryu, le dragon qu'Ilberd a fait naître au mur de Baelsar du désespoir d'une armée entière. Zenos yae Galvus vous y a conduit comme un hôte fier de son jardin.",
+          "Vous l'avez déjà vaincu une fois aujourd'hui, et il n'a jamais été si heureux. Toute sa vie, il a cherché un adversaire qui vaille la peine ; maintenant qu'il vous tient, il compte tout dépenser pour vous, sa province et sa propre chair comprises. Par le pouvoir des Éveillés, il se fond dans le dragon et lui arrache les rênes. Les chaînes éclatent. Derrière vous, un peuple chante son vieil hymne dans les rues. Au-dessus de vous, quelque chose rit avec la voix d'un prince."
+        ],
+        "defeat": [
+          "C'est le rire qui s'arrête le premier. L'instant d'avant, il n'avait que vous d'égal sous le ciel ; l'instant d'après, la queue du dragon vous cueille en plein vol, vous tombez, et vous ne vous relevez pas. Shinryu attend, suspendu dans le ciel en feu. « Debout. » Une griffe longue comme une quille de navire vous pousse sur le dallage. « Debout, ai-je dit. Nous commencions à peine. » Il vous emporte au-dessus des nuages et vous lâche, au cas où le vent vous réveillerait, puis, furieux, il recommence.",
+          "C'était le plus beau jour de sa vie, et vous l'avez gâché. Quand le dragon se dissipe et que le prince se retrouve sur ses deux pieds, il tourne lentement autour de vous, comme autour d'un chien de chasse crevé. Puis il se rappelle à quoi sert ce jardin. On tire les jardiniers des caves où ils se cachaient, et l'on balaie une cage parmi les fleurs.",
+          "On vous y dresse avec du fil de fer, l'arme au poing, dans une pose qu'il rectifie lui-même. Une plaque de laiton indique l'espèce, le lieu de capture, et ces mots : Prometteur, mais éphémère. Les dames de la cour montent avec leurs ombrelles. Les enfants d'un colonel passent la main entre les barreaux pour vérifier que vous n'êtes pas en cire. Trois soirs durant, Zenos dîne en face, pour le cas où il se serait trompé, puis il se lasse et fait fermer le jardin à clé.",
+          "En bas, l'hymne s'interrompt au milieu d'un couplet. Lyse et Raubahn se frayent un passage par les égouts avec ce qui reste de l'Alliance, et les bannières au griffon brûlent sur les places où on les avait hissées à midi. Le prince, dit-on, a réclamé les cartes des autres continents. Il doit bien exister quelque part quelqu'un d'autre comme vous."
+        ],
+        "title": "Prometteur, mais éphémère",
+        "reason": "Zenos vous a mis en cage dans sa ménagerie, plaque de laiton comprise"
+      },
+      "zh": {
+        "background": [
+          "阿拉米格王宫里的仗一层一层打上来，最后打到了屋顶。在这座开满鲜花的空中庭园里，帝国用锁链锁着它最稀罕的野兽：神龙。那是伊尔伯德在巴埃萨长城上，用一整支军队的绝望许愿唤来的龙。芝诺斯·耶·加尔乌斯把你引到这里，就像主人领着客人参观自家花园。",
+          "今天你已经打败过他一次，而他高兴得不得了。他一辈子都在寻找一个值得动手的对手，如今找到了你，便打算把一切都押在这一战上，包括他的属州，也包括他自己的血肉。他凭着超越者之力与神龙合为一体，夺过了缰绳。锁链崩断。在你身后，满街的人正唱着古老的国歌；在你头顶，有什么东西正用皇太子的声音大笑。"
+        ],
+        "defeat": [
+          "最先停下来的是笑声。前一刻你还是普天之下唯一配得上他的对手，后一刻龙尾就在半空抽中了你，你摔下去，再没爬起来。神龙悬在燃烧的天幕里等着。“起来。”一根船龙骨那么长的爪子推着你在石砖上滑动。“我叫你起来。这才刚刚开始。”他把你带到云层之上再松开，想看看风能不能把你吹醒。然后他大发雷霆，又扔了一次。",
+          "这是他一生中最美好的一天，却被你给毁了。巨龙消散，皇太子重新用自己的双脚站在地上，绕着你慢慢踱步，像在打量一条死掉的猎犬。接着他想起了这座花园是做什么用的。躲在地窖里的园丁们被拖了出来，花丛中的一只笼子被打扫得干干净净。",
+          "他们用铁丝把你撑成站立的样子，手里塞上武器，姿势由他亲自纠正。一块黄铜牌上写着种类、捕获地点，还有一行字：颇具潜力，可惜短命。宫里的贵妇撑着阳伞上来参观，某位上校的孩子把手伸进栏杆，摸摸你是不是真的。芝诺斯一连三晚坐在对面用餐，生怕自己看走了眼。第四天他腻了，叫人把花园锁了起来。",
+          "山下的城里，国歌唱到一半断了。莉瑟和劳班带着同盟军的残部从地下水道杀出一条路，中午才挂上去的狮鹫旗，就在原来的广场上烧成了灰。据说皇太子叫人送来了别的大陆的地图。他想，总该还有一个像你这样的人吧。"
+        ],
+        "title": "颇具潜力，可惜短命",
+        "reason": "芝诺斯把你关进庭园的笼子里展出，还配了一块黄铜说明牌"
+      }
+    }
+  },
+  {
+    "battles": [2147503703, 2147503704],
+    "note": "Castrum Fluminis / Minstrel's Ballad - Tsukuyomi (Yotsuyu)",
+    "text": {
+      "en": {
+        "background": [
+          "For a little while there was a woman called Tsuyu, who had forgotten everything and was happy peeling persimmons for old Gosetsu. Her stepbrother Asahi could not allow that. He came to Doma as an envoy with peace on his lips, brought the parents who had sold her, and put the knife within her reach. Now Yotsuyu remembers all of it: the house, the debts, the years of it, and how she once made a nation pay.",
+          "At Castrum Fluminis, where Doma and the Empire were to exchange prisoners, she has taken up a mirror sacred to the Kojin and a hoard of crystals, and called down a god into her own body. Tsukuyomi, lady of the moon, spreads a night over the fortress in which no star is allowed. Hien's countrymen stand helpless below her. If she stays, their souls will be the first to burn, and you are the only light she has not yet put out."
+        ],
+        "defeat": [
+          "“Look at that. It kneels so prettily, once its legs are broken.” She has gone over you with moonlight the way one goes over a floor, back and forth, until there was nothing left to scrub. Then she sinks down upon the air as on a cushion, crooks a finger, and you slide to her across the black water and stop where her feet wish to rest. The lady of the moon has found herself a footstool.",
+          "Yotsuyu, beneath all that silver, has not forgotten how a viceroy amuses herself. She knocks out her pipe on your breastplate, slowly, and again when the ash does not fall to her liking. She summons the dead to court: her parents, her buyers, all those faces she hates, and has them file by and bow to you, and then spit, because she likes to see them do as they are told. Your weapon becomes a hairpin. She tries it, finds it common, and throws it to the fish.",
+          "Asahi applauds from the rampart until his palms are red. He had not dared to hope for this much. “The champion of Eorzea, ladies and gentlemen! Mind the step!” Nobody laughs but him, so the goddess turns her eyes on him, and then he stops too.",
+          "Hien crosses the water alone, lays his sword down, and begs for your body and his people, in that order. She lets him beg until the pipe is empty. She grants neither. In Yanxia the cocks crow at the proper hour and nothing happens. Lamps burn down in the Doman Enclave. Old Gosetsu sits by the door with a persimmon in his hand, waiting for a morning that she has decided to keep."
+        ],
+        "title": "The Footstool of the Moon",
+        "reason": "Tsukuyomi rested her feet on you and knocked out her pipe on your chest"
+      },
+      "ja": {
+        "background": [
+          "ほんの束の間、ツユという女がいた。何もかも忘れ、老いたゴウセツのために柿を剥いて、幸せそうにしていた。義弟のアサヒには、それが許せない。和平を唱える使節としてドマを訪れ、彼女を売った両親を連れてきて、手の届くところに刃を置いた。ヨツユはすべてを思い出す。あの家を、借金を、過ぎた年月を。そして、ひとつの国にそれを償わせた日々を。",
+          "捕虜交換の場となるはずだったカストルム・フルーミニスで、彼女はコウジン族の神器の鏡と大量のクリスタルを手に、己の体へ神を降ろした。夜の神ツクヨミ。砦を覆う夜には、星ひとつ許されていない。ヒエンの同胞たちは、その下でなすすべもなく立ち尽くしている。このままでは、彼らの魂が真っ先に灼かれる。まだ消されていない灯りは、あなただけだ。"
+        ],
+        "defeat": [
+          "「まあ、可愛らしいこと。脚が折れりゃ、こんなに上手に跪けるんじゃないか」。月光が、床でも拭くようにあなたの上を行き来した。擦るものがなくなるまで、何度も。それから彼女は座布団にでも座るように宙へ腰を下ろし、指を一本曲げてみせる。あなたは黒い水の上を滑り、その足が休みたがっている場所でぴたりと止まった。月の女神は、踏み台を手に入れたのだ。",
+          "銀の光をまとっても、代理総督だった女は遊び方を忘れていない。胸当てに煙管を打ちつけて灰を落とし、落ち方が気に入らなければ、もう一度打つ。それから死者を呼び出した。両親、買い手、憎んだ顔のすべて。列を作らせ、あなたに頭を下げさせ、唾を吐かせる。言いなりになるさまが見たいだけなのだ。あなたの武器は簪にされた。挿してみて、安物だねと言い、魚にくれてやった。",
+          "城壁の上では、アサヒが手のひらを赤くして拍手している。ここまでは望んでいなかった、と言わんばかりに。「エオルゼアの英雄ですよ、皆さま！　お足元にご注意を！」。笑ったのは彼ひとりだった。女神の目がそちらを向くと、彼も笑うのをやめた。",
+          "ヒエンはひとりで水を渡り、刀を置いて乞うた。あなたの亡骸を、それから民の命を。煙管が空になるまで乞わせておいて、女神はどちらも聞き入れなかった。ヤンサでは鶏が正しい刻に鳴き、何も起こらない。ドマ町人地の行灯が、ひとつずつ燃え尽きていく。戸口には柿をひとつ握ったゴウセツが座り、彼女が手放さないと決めた朝を、待っている。"
+        ],
+        "title": "月の踏み台",
+        "reason": "ツクヨミに足を乗せられ、胸当てで煙管の灰を落とされた"
+      },
+      "de": {
+        "background": [
+          "Für kurze Zeit gab es eine Frau namens Tsuyu, die alles vergessen hatte und zufrieden war, wenn sie dem alten Gosetsu Kakis schälen durfte. Ihr Stiefbruder Asahi konnte das nicht dulden. Er kam als Gesandter nach Doma, den Frieden auf den Lippen, brachte die Eltern mit, die sie verkauft hatten, und legte das Messer in ihre Reichweite. Nun weiß Yotsuyu alles wieder: das Haus, die Schulden, die Jahre, und wie sie ein ganzes Land dafür zahlen ließ.",
+          "In Castrum Fluminis, wo Doma und das Kaiserreich Gefangene tauschen wollten, hat sie einen heiligen Spiegel der Kojin und einen Berg Kristalle genommen und eine Gottheit in den eigenen Leib gerufen. Tsukuyomi, die Herrin des Mondes, breitet eine Nacht über die Festung, in der kein Stern erlaubt ist. Hiens Landsleute stehen hilflos darunter. Bleibt sie, verbrennen ihre Seelen zuerst, und du bist das einzige Licht, das sie noch nicht gelöscht hat."
+        ],
+        "defeat": [
+          "„Sieh an. Wie hübsch es kniet, wenn man ihm erst die Beine bricht.“ Mit Mondlicht ist sie über dich gegangen wie mit dem Scheuerlappen über eine Diele, hin und her, bis nichts mehr zu schrubben war. Dann lässt sie sich auf der Luft nieder wie auf einem Kissen und krümmt einen Finger. Du gleitest über das schwarze Wasser und bleibst genau dort liegen, wo ihre Füße ruhen möchten. Die Herrin des Mondes hat einen Schemel gefunden.",
+          "Unter all dem Silber hat Yotsuyu nicht vergessen, wie eine Statthalterin sich die Zeit vertreibt. Sie klopft ihre Pfeife auf deinem Brustpanzer aus, langsam, und noch einmal, wenn die Asche nicht nach ihrem Geschmack fällt. Sie lädt die Toten an ihren Hof, die Eltern, die Käufer, jedes verhasste Gesicht, lässt sie vorbeiziehen, sich vor dir verneigen und dann ausspucken, nur um zu sehen, wie sie gehorchen. Aus deiner Waffe wird eine Haarnadel. Sie probiert sie, nennt sie billig und wirft sie den Fischen hin.",
+          "Asahi klatscht auf dem Wall, bis ihm die Hände brennen. Auf so viel hatte er nicht zu hoffen gewagt. „Eorzeas Hoffnung, meine Herrschaften! Vorsicht, Stufe!“ Außer ihm lacht niemand. Da richtet die Göttin den Blick auf ihn, und auch er hört auf.",
+          "Hien geht allein über das Wasser, legt sein Schwert nieder und bittet um deinen Leichnam und um sein Volk, in dieser Reihenfolge. Sie lässt ihn bitten, bis die Pfeife leer ist. Sie gewährt ihm keines von beiden. In Yanxia krähen die Hähne zur rechten Stunde, und nichts geschieht. In der Domanischen Enklave brennen die Lampen herunter. Der alte Gosetsu sitzt mit einer Kaki in der Hand an der Tür und wartet auf einen Morgen, den sie für sich behalten will."
+        ],
+        "title": "Der Schemel des Mondes",
+        "reason": "Tsukuyomi legte die Füße auf dich und klopfte ihre Pfeife an dir aus"
+      },
+      "fr": {
+        "background": [
+          "Pendant quelque temps, il y eut une femme nommée Tsuyu, qui avait tout oublié et qu'il suffisait, pour être heureuse, de laisser éplucher des kakis au vieux Gosetsu. Son frère adoptif, Asahi, ne pouvait le tolérer. Il est venu à Doma en ambassadeur, la paix à la bouche, accompagné des parents qui l'avaient vendue, et il a posé le couteau à portée de main. Yotsuyu se souvient désormais de tout : la maison, les dettes, les années, et la façon dont elle les fit payer à un pays entier.",
+          "À Castrum Fluminis, où Doma et l'Empire devaient échanger leurs prisonniers, elle a saisi un miroir sacré des Kojins et un monceau de cristaux, et fait descendre une divinité dans son propre corps. Tsukuyomi, dame de la lune, déploie sur la forteresse une nuit où nulle étoile n'est admise. Les compatriotes de Hien restent impuissants à ses pieds. Si elle demeure, leurs âmes brûleront les premières, et vous êtes la seule lumière qu'elle n'ait pas encore soufflée."
+        ],
+        "defeat": [
+          "« Voyez-vous ça. Comme ça s'agenouille bien, une fois les jambes cassées. » Son clair de lune est passé sur vous comme une serpillière sur un plancher, dans un sens, dans l'autre, jusqu'à ce qu'il n'y ait plus rien à récurer. Puis elle s'assied sur l'air comme sur un coussin et plie un doigt. Vous glissez sur l'eau noire et vous arrêtez juste à l'endroit où ses pieds désirent se poser. La dame de la lune s'est trouvé un tabouret.",
+          "Sous tout cet argent, Yotsuyu n'a pas oublié comment s'amuse une vice-reine. Elle vide sa pipe sur votre plastron, à petits coups, et recommence quand la cendre ne tombe pas à son goût. Elle convoque les morts à sa cour, les parents, les acheteurs, tous les visages qu'elle hait, les fait défiler, s'incliner devant vous, puis cracher, pour le plaisir de les voir obéir. De votre arme, elle fait une épingle à cheveux. Elle l'essaie, la trouve commune et la jette aux poissons.",
+          "Sur le rempart, Asahi applaudit à s'en rougir les paumes. Il n'osait pas en espérer tant. « L'espoir d'Éorzéa, mesdames et messieurs ! Attention à la marche ! » Il est seul à rire. La déesse tourne les yeux vers lui, et il cesse de rire aussi.",
+          "Hien traverse l'eau sans escorte, dépose son sabre et implore qu'on lui rende votre dépouille, puis son peuple, dans cet ordre. Elle le laisse implorer jusqu'à ce que la pipe soit vide. Elle refuse l'un et l'autre. Au Yanxia, les coqs chantent à l'heure dite et rien ne se passe. Les lampes s'éteignent une à une dans le quartier enclavé. Assis près de la porte, un kaki dans la main, le vieux Gosetsu attend un matin qu'elle a décidé de garder pour elle."
+        ],
+        "title": "Le tabouret de la lune",
+        "reason": "Tsukuyomi a posé les pieds sur vous et vidé sa pipe sur votre plastron"
+      },
+      "zh": {
+        "background": [
+          "曾经有过那么一小段日子，夜露连自己是谁都忘了。只要能替老豪雪削几个柿子，她就觉得很幸福。她的弟弟朝阳容不得这个。他顶着和平使节的名头来到多玛，带来了当年卖掉她的父母，又把刀放在她伸手就能够到的地方。于是夜露全想起来了：那个家，那些债，那些年，还有她怎样让一整个国家替她偿还。",
+          "在本该交换俘虏的帝国河畔堡，她拿起甲人族的神器白铜镜和成堆的水晶，把神请进了自己的身体。夜神月读在要塞上空铺开一片不许有星星的黑夜。飞燕的同胞们站在下面，束手无策。她若留在这里，最先烧尽的就是他们的灵魂。而你，是她还没吹灭的最后一盏灯。"
+        ],
+        "defeat": [
+          "“哎哟，瞧瞧。腿一断，跪得多好看呐。”月光在你身上来来回回，像拿抹布擦地板，一直擦到再没什么可擦。然后她往半空里一坐，仿佛坐在软垫上，勾了勾手指。你便贴着漆黑的水面滑过去，不偏不倚，停在她想搁脚的地方。月之女神给自己找了只脚凳。",
+          "满身的银光底下，夜露可没忘记当代理总督时是怎么取乐的。她在你的胸甲上慢慢磕烟灰，磕得不合心意，就再磕一遍。她把死人召来上朝，爹娘、买主、每一张她恨过的脸，叫他们排着队向你鞠躬，再朝你吐唾沫，只因为她爱看他们听话。你的武器成了她的发簪。她插上试了试，说了句“便宜货”，随手喂了鱼。",
+          "朝阳站在城墙上鼓掌，拍得手心通红，他可没敢指望能有这么精彩。“诸位，这就是艾欧泽亚的英雄！请当心脚下！”除了他，没有一个人笑。女神把目光转向他，他也就不笑了。",
+          "飞燕独自涉水而来，放下刀，求她归还你的遗体，再求她放过百姓。她任由他求，直到一袋烟抽完，然后两样都没答应。延夏的公鸡按时打鸣，天却没有亮。多玛飞地的灯一盏一盏燃尽。老豪雪坐在门边，手里握着一个柿子，等着那个被她据为己有的早晨。"
+        ],
+        "title": "月亮的脚凳",
+        "reason": "月读拿你垫脚，还在你的胸甲上磕烟灰"
+      }
+    }
+  },
+  {
+    "battles": [2147503707],
+    "note": "Kugane Ohashi - Yojimbo. Kept general about who he really is.",
+    "text": {
+      "en": {
+        "background": [
+          "In Kugane they tell of a swordsman for hire who waits on the great bridge at night. He has a white-painted face, a hound named Daigoro, and sleeves so wide that nobody knows what is in them. His blade is said to be a sacred treasure without peer. His fee is said to be higher than that. He takes no quarrel for hatred and drops none for pity, so long as the coins are counted.",
+          "Tonight the bridge is empty and the moon is out. He has been looking for an opponent whose fame would do his own some good, and he has settled on you. From the top of a mast beside Kugane Ohashi he gives a long speech about destiny, most of which the wind takes away. Daigoro yawns. Then the swordsman leaps down, lands almost perfectly, and lays a hand on the hilt."
+        ],
+        "defeat": [
+          "The draw is so fast that you only hear it afterward. Your weapon lies on the planks in two tidy pieces, and you are lying beside it, less tidily. Yojimbo holds his pose for a good while, in case there are witnesses, and then produces an abacus from his left sleeve. “One sword stroke, exquisite. One speech, ditto. Night surcharge. Wear on the sandals.” The beads click. He is very sorry to find that you cannot cover the sum.",
+          "He collects in kind. He works through your gear like a pawnbroker, holds each piece against the moon, sighs, and writes down a price that insults it. Your boots go to Daigoro, who takes one to the foot of the bridge, buries it, digs it up and buries it somewhere better. Your purse contains so little that Yojimbo adds a coin of his own, out of embarrassment for you, and bills you for that as well.",
+          "In the morning Kugane comes to work across the bridge and finds you tied to the railing with the invoice pinned to your front, seven lines, neatly brushed, and a seal. Porters step over your legs. A Sekiseigumi patrol reads it through twice and concludes that the paperwork is in order. Someone's grandmother leaves you a rice ball. The dog comes back and takes it.",
+          "Debts are serious business in Hingashi. The bill travels with the trading ships, and by the time it reaches Limsa Lominsa the interest is larger than the sum. Nobody in the Far East will hire you to carry a parcel. And on every anniversary the hire-sword stands on that bridge and tells the story again, and in his telling you run."
+        ],
+        "title": "Payment Overdue",
+        "reason": "Yojimbo billed you for the stroke that felled you and pawned your gear"
+      },
+      "ja": {
+        "background": [
+          "クガネでは、夜の大橋に佇む雇われ剣客の噂が囁かれている。白塗りの顔、ダイゴロウという名の犬、そして中に何が入っているのか誰も知らない、やたらと広い袖。腰の刀は天下に並ぶもののない神器だという。お代は、それよりさらに高いという。恨みで斬ることはなく、情けで退くこともない。小判の数さえ合っていればいいのだ。",
+          "今夜、橋に人影はなく、月だけが出ている。己の名に箔をつけてくれる相手を探していた男は、あなたに白羽の矢を立てた。クガネ大橋の脇に立つ帆柱の上から、宿命について長々と口上を述べているが、大半は風に持っていかれて聞こえない。ダイゴロウがあくびをする。剣客はひらりと飛び降り、ほぼ完璧に着地して、柄に手をかけた。"
+        ],
+        "defeat": [
+          "抜刀はあまりに速く、音のほうが後から来た。橋板には武器がふたつに分かれて行儀よく並び、その隣に、あまり行儀のよくない格好であなたが倒れている。誰か見ていたときのために、ヨウジンボウはしばらく決めの構えを崩さなかった。それから左の袖から算盤を取り出す。「太刀一閃、極上。口上、同じく。夜間割増。草履の減り」。珠が鳴る。支払いの足りないことが判明し、男は心から気の毒そうな顔をした。",
+          "足りない分は現物だった。質屋の手つきで装備をひとつずつ月にかざし、ため息をつき、侮辱のような値を書きつけていく。長靴はダイゴロウのものになった。犬は片方をくわえて橋のたもとに埋め、掘り返し、もっといい場所に埋め直した。財布のあまりの軽さに、ヨウジンボウは見ていられなくなって小判を一枚足してやり、その一枚も勘定につけた。",
+          "朝、橋を渡って仕事に向かうクガネの人々が見つけたのは、欄干に縛りつけられ、胸に請求書を貼られたあなただった。全七行、達筆で、印まで押してある。荷運びたちは脚をまたいでいく。赤誠組の見回りは二度読み返し、書類に不備はないと結論を出した。どこかの婆さまが握り飯をひとつ供えてくれた。犬が戻ってきて、それを持っていった。",
+          "ひんがしの国で、借金は笑い事では済まない。請求書は交易船とともに海を渡り、リムサ・ロミンサに着く頃には、利子が元金を追い越していた。東方ではもう、小包ひとつあなたに預ける者はいない。そして毎年同じ夜、剣客はあの橋に立って決闘の話を語る。彼の話の中では、あなたは逃げたことになっている。"
+        ],
+        "title": "お代は未納",
+        "reason": "ヨウジンボウに斬られた分まで請求され、装備を質草に取られた"
+      },
+      "de": {
+        "background": [
+          "In Kugane erzählt man von einem Schwertkämpfer, der nachts auf der großen Brücke steht und sich mieten lässt. Er hat ein weiß geschminktes Gesicht, einen Hund namens Daigoro und so weite Ärmel, dass niemand weiß, was darin steckt. Seine Klinge soll ein heiliger Schatz ohnegleichen sein. Sein Honorar soll noch darüber liegen. Er schlägt nicht aus Hass zu und lässt nicht aus Mitleid ab, solange die Münzen stimmen.",
+          "Heute Nacht ist die Brücke leer, und der Mond scheint. Yojinbo sucht einen Gegner, dessen Ruhm dem seinen guttäte, und seine Wahl ist auf dich gefallen. Von einer Mastspitze neben der Kugane-Brücke hält er eine lange Rede über das Schicksal, von der der Wind das meiste fortträgt. Daigoro gähnt. Dann springt der Schwertkämpfer herab, landet beinahe perfekt und legt die Hand an den Griff."
+        ],
+        "defeat": [
+          "Er zieht so schnell, dass du es erst hinterher hörst. Deine Waffe liegt in zwei ordentlichen Stücken auf den Planken und du, weniger ordentlich, daneben. Yojinbo hält die Pose noch eine Weile, falls jemand zugesehen hat, dann zaubert er aus dem linken Ärmel einen Abakus hervor. „Ein Schwertstreich, erlesen. Eine Rede, desgleichen. Nachtzuschlag. Abnutzung der Sandalen.“ Die Perlen klicken. Mit aufrichtigem Bedauern stellt er fest, dass du die Summe nicht aufbringst.",
+          "Also nimmt er Naturalien. Wie ein Pfandleiher geht er deine Ausrüstung durch, hält jedes Teil gegen den Mond, seufzt und notiert einen Preis, der einer Beleidigung gleichkommt. Die Stiefel bekommt Daigoro, der den einen am Fuß der Brücke vergräbt, wieder ausbuddelt und an einer besseren Stelle vergräbt. In deinem Beutel ist so wenig, dass Yojinbo vor lauter Fremdscham eine eigene Münze dazulegt und dir auch die in Rechnung stellt.",
+          "Am Morgen geht Kugane über die Brücke zur Arbeit und findet dich ans Geländer gebunden, die Rechnung vor der Brust, sieben Zeilen in schöner Pinselschrift, mit Siegel. Träger steigen über deine Beine. Eine Streife der Sekiseigumi liest alles zweimal und kommt zu dem Schluss, dass die Papiere in Ordnung sind. Irgendjemandes Großmutter legt dir ein Reisbällchen hin. Der Hund kommt zurück und holt es sich.",
+          "Mit Schulden ist in Hingashi nicht zu spaßen. Die Rechnung reist mit den Handelsschiffen, und als sie in Limsa Lominsa ankommt, übersteigen die Zinsen schon den Betrag. Im Fernen Osten vertraut dir niemand mehr auch nur ein Paket an. Und Jahr für Jahr steht der Söldner in derselben Nacht auf derselben Brücke und erzählt von dem Duell. In seiner Fassung läufst du davon."
+        ],
+        "title": "Zahlung überfällig",
+        "reason": "Yojinbo stellte dir den Hieb in Rechnung und pfändete deine Sachen"
+      },
+      "fr": {
+        "background": [
+          "À Kugane, on parle d'un sabreur à louer qui se tient la nuit sur le grand pont. Il a le visage peint en blanc, un chien nommé Daigoro et des manches si larges que personne ne sait ce qu'elles contiennent. Sa lame serait un trésor sacré sans rival. Son tarif serait plus élevé encore. Il ne frappe pas par haine et ne renonce pas par pitié, pourvu que le compte y soit.",
+          "Cette nuit, le pont est désert et la lune est levée. Yojimbo cherchait un adversaire dont la renommée profiterait à la sienne, et son choix s'est porté sur vous. Du haut d'un mât, à côté du pont Ohashi, il prononce un long discours sur le destin, dont le vent emporte l'essentiel. Daigoro bâille. Puis le sabreur saute, se reçoit presque à la perfection et pose la main sur la garde."
+        ],
+        "defeat": [
+          "Il dégaine si vite que le bruit n'arrive qu'après. Votre arme repose sur les planches en deux morceaux bien nets, et vous à côté, d'une façon moins nette. Yojimbo garde la pose un bon moment, au cas où il y aurait des témoins, puis tire un boulier de sa manche gauche. « Un coup de sabre, exquis. Un discours, idem. Supplément de nuit. Usure des sandales. » Les boules claquent. Il constate, sincèrement navré, que vous n'avez pas de quoi régler.",
+          "Il se paiera donc en nature. Il passe votre équipement en revue comme un prêteur sur gages, lève chaque pièce vers la lune, soupire et inscrit un prix qui tient de l'insulte. Les bottes vont à Daigoro, qui en enterre une au pied du pont, la déterre, puis l'enterre ailleurs, en mieux. Votre bourse est si plate que Yojimbo, gêné pour vous, y ajoute une pièce de sa poche, et la porte aussi sur la note.",
+          "Au matin, Kugane traverse le pont pour aller travailler et vous trouve au garde-fou, une corde autour de la taille, la facture épinglée sur la poitrine : sept lignes d'un beau pinceau, avec le sceau. Les portefaix enjambent vos jambes. Une patrouille du Sekiseigumi la relit deux fois et conclut que les papiers sont en règle. Une grand-mère vous laisse une boulette de riz. Le chien revient et l'emporte.",
+          "À Hingashi, on ne plaisante pas avec les dettes. La facture voyage avec les navires marchands, et quand elle touche Limsa Lominsa, les intérêts dépassent déjà la somme. En Orient, plus personne ne vous confierait un colis. Et chaque année, à la même date, le sabreur remonte sur le pont et raconte le duel. Dans sa version, vous prenez la fuite."
+        ],
+        "title": "Facture impayée",
+        "reason": "Yojimbo vous a facturé son coup de sabre et mis vos affaires en gage"
+      },
+      "zh": {
+        "background": [
+          "黄金港有个传闻，说夜里的大桥上站着一位受雇杀人的剑客。他脸上抹着白粉，带着一条叫大五郎的狗，两只袖子宽得出奇，谁也不知道里面装着什么。听说他腰间的刀是举世无双的神器，又听说他的价钱比刀还要吓人。他不会因为仇恨出手，也不会因为怜悯收手，只要数目对得上就行。",
+          "今晚桥上空无一人，只有月亮。他一直在找一个能给自己添点名气的对手，最后相中了你。他站在黄金大桥旁的一根桅杆顶上，发表了一篇关于宿命的长篇大论，大半都被风吹跑了。大五郎打了个哈欠。随后剑客纵身跃下，落地堪称完美，只差一点点，然后把手按在了刀柄上。"
+        ],
+        "defeat": [
+          "他拔刀太快，声音反倒是后来才到的。你的武器断成整整齐齐的两截，躺在桥板上；你躺在旁边，就没那么整齐了。保镖把架势摆了好一会儿，以防有人在看，然后从左边袖子里掏出一把算盘。“绝妙刀法，一式。开场白，一段。夜间加价。草鞋磨损费。”算珠噼啪作响。他满脸同情地发现，你付不起这个数。",
+          "那就只好拿东西抵了。他像当铺掌柜一样翻检你的装备，每一件都举到月光下瞧瞧，叹口气，写下一个跟骂人差不多的价钱。靴子归了大五郎，它叼起一只埋在桥头，刨出来，又换了个更好的地方埋下去。你的钱袋瘪得让保镖都替你难为情，他自己掏出一枚小判添了进去，然后把这一枚也记在了账上。",
+          "天亮了，黄金港的人过桥上工，看见你被绑在栏杆上，胸前贴着账单，工工整整七行毛笔字，还盖了印。脚夫们从你腿上跨过去。赤诚组的巡逻队把账单从头到尾看了两遍，得出结论：手续齐全。不知谁家的老奶奶给你放了个饭团。狗又回来了，把饭团叼走了。",
+          "在远东之国，欠债可不是闹着玩的。账单跟着商船漂洋过海，送到利姆萨·罗敏萨的时候，利息已经超过了本金。东方再没有人肯雇你，哪怕只是送个包裹。往后每年的这一夜，那位剑客都会站在桥上，把决斗的故事再讲一遍。在他的版本里，你是逃跑的。"
+        ],
+        "title": "欠账未付",
+        "reason": "保镖一刀放倒了你，还开出账单，拿你的装备抵债"
+      }
+    }
+  },
+  {
+    "battles": [2147503699, 2147503700],
+    "note": "the Jade Stoa (and Extreme) - Byakko",
+    "text": {
+      "en": {
+        "background": [
+          "Beneath Hells' Lid an old evil is stirring, and the Four Lords who once chained it are no longer what they were. Their friend Tenzen, the swordsman who bound them together, has been dead for centuries. The wild half of every auspice, its aramitama, grows a little louder each year, and in Byakko, the white tiger, it has nearly drowned out the rest.",
+          "Genbu, the old turtle, knows of only one cure. Someone must meet the rage in battle, take all of it, and still be standing when it burns out. In a bamboo grove in Yanxia the white tiger has agreed to the rite, and put his own soul into your keeping. He was courteous about it. He even bowed. Then the wind turned, lightning crawled along the stalks, and the courtesy went out of his eyes."
+        ],
+        "defeat": [
+          "The rite requires you to stand. You fail at that about halfway through, when a paw the size of a cart takes your legs from under you, and after that there is no rite anymore, only a cat and something small that has stopped running. He pats you. He waits, haunches up, tail twitching. When you do not move he is offended, and hooks you into the air with one claw to show you how the game goes.",
+          "It goes on all night. He bats you through the bamboo from one side of the grove to the other and gallops after you. He lies on his back and juggles you on all four feet. He carries your helm off into the dark, forgets why, and comes back to you. By morning your armor is spread over half the grove in scratched pieces, and you have been left in a hollow tree, the way cats leave things for later.",
+          "Then he picks you up by the collar, trots to Genbu's shrine, and lays you on the steps. He sits down beside you, very upright, waiting to be praised. Tataru had packed a lunch for the victory. Soroban looks from you to the tiger and begins to understand what he himself will have to face one day. “Oh, old friend,” says the turtle, and it is not you he is talking to.",
+          "The eyes that look back at Genbu are round, bright and empty. Byakko will never again quarrel with him over poetry, or remember Tenzen's name. There were four to hold the seal beneath the mountain, and now there are three, and one of those is a tortoise. On the Ruby Sea the fishermen notice that the water has grown warm."
+        ],
+        "title": "Brought In by the Cat",
+        "reason": "Byakko played with you until dawn and left you on Genbu's doorstep"
+      },
+      "ja": {
+        "background": [
+          "獄之蓋の底で、古い災いが身じろぎしている。かつてそれを封じた四聖獣も、今は昔のままではない。彼らを結びつけていた剣士テンゼンが世を去って、もう何百年にもなるのだ。瑞獣の内に潜む荒魂は年ごとに声を増し、白虎の中では、もう一方の魂をほとんど呑み込みかけていた。",
+          "治す術はひとつしかない、と老いた玄武は言う。誰かが戦いの中でその荒ぶる魂をすべて受け止め、燃え尽きるときまで立っていることだ。ヤンサの竹林で、白虎は征魂の儀を受け入れ、己の魂をあなたに預けた。礼儀正しい虎だった。頭まで下げてみせた。やがて風向きが変わり、竹の節を稲妻が這い上がり、その目から礼儀が消えた。"
+        ],
+        "defeat": [
+          "儀式に必要なのは、立っていることだった。それが半ばほどで果たせなくなる。荷車ほどもある前足に脚を払われ、その先はもう儀式ではない。いるのは一匹の猫と、逃げるのをやめた小さな何かだ。前足がぽんと触れる。腰を上げ、尾の先を揺らして、待つ。あなたが動かないと、虎は気を悪くし、この遊びはこうするのだと教えるように、爪の先であなたを宙へ跳ね上げた。",
+          "それが一晩続いた。竹林の端から端まで弾き飛ばしては、駆けて追ってくる。仰向けに寝転がり、四本の足であなたを転がしもした。兜をくわえて闇へ消え、なぜくわえたのかを忘れて、またあなたのところへ戻ってくる。夜が明ける頃、爪痕だらけの鎧は竹林の半分に散らばり、あなたは、後の楽しみにとっておくものとして、木のうろに押し込まれていた。",
+          "それから襟首をくわえられ、玄武の社まで小走りに運ばれ、石段の上に置かれた。虎は隣に行儀よく座り、褒められるのを待っている。タタルは祝いの弁当を用意していた。ソロバンはあなたと虎を見比べ、いずれ自分が向き合うものの正体を知る。「おお、友よ……」と老いた亀は言った。あなたに言ったのではない。",
+          "玄武を見返す目は、丸く、明るく、空っぽだった。白虎が歌の出来栄えで玄武と言い争うことは、もう二度とない。テンゼンの名を思い出すこともない。山の底の封印を支えていた四つの柱は三つになり、その三つのうちひとつは亀である。紅玉海の漁師たちが、近頃どうも海が温い、と言い始めた。"
+        ],
+        "title": "猫の手土産",
+        "reason": "白虎に一晩中転がされ、玄武の社の石段に置いていかれた"
+      },
+      "de": {
+        "background": [
+          "Unter dem Höllenspund regt sich ein altes Übel, und die vier Tierheiligen, die es einst in Ketten legten, sind nicht mehr, was sie waren. Ihr Freund Tenzen, der Schwertkämpfer, der sie zusammenhielt, ist seit Jahrhunderten tot. Die wilde Hälfte ihrer Seelen, die Aramitama, wird mit jedem Jahr lauter, und in Byakko, dem weißen Tiger, hat sie die andere schon fast übertönt.",
+          "Genbu, die alte Schildkröte, kennt nur ein Mittel. Jemand muss dem Zorn im Kampf begegnen, ihn ganz auf sich nehmen und noch stehen, wenn er ausgebrannt ist. In einem Bambushain in Yanxia hat sich der weiße Tiger auf das Ritual eingelassen und dir seine Seele anvertraut. Er war sehr höflich dabei, er hat sich sogar verbeugt. Dann drehte der Wind, Blitze krochen die Halme hinauf, und die Höflichkeit verschwand aus seinen Augen."
+        ],
+        "defeat": [
+          "Das Ritual verlangt, dass du stehst. Etwa auf halber Strecke gelingt dir das nicht mehr, eine Pranke, groß wie ein Karren, fegt dir die Beine weg, und danach ist es kein Ritual mehr, sondern eine Katze mit etwas Kleinem, das nicht länger davonläuft. Er tippt dich an. Er wartet, den Hintern in der Luft, mit zuckendem Schwanz. Als du dich nicht rührst, ist er gekränkt und schnippt dich mit einer Kralle in die Höhe, um dir zu zeigen, wie das Spiel geht.",
+          "So geht es die ganze Nacht. Er schlägt dich von einem Ende des Hains zum anderen und galoppiert hinterher. Er liegt auf dem Rücken und jongliert dich auf allen vier Pfoten. Er trägt deinen Helm ins Dunkel, vergisst, warum, und kommt zu dir zurück. Gegen Morgen liegt deine zerkratzte Rüstung über den halben Hain verstreut, und du steckst in einem hohlen Baum, so wie Katzen sich etwas für später aufheben.",
+          "Dann packt er dich am Kragen, trabt zu Genbus Schrein und legt dich auf die Stufen. Er setzt sich daneben, kerzengerade, und wartet auf ein Lob. Tataru hatte für die Siegesfeier Proviant eingepackt. Soroban blickt von dir zum Tiger und begreift, was ihm selbst eines Tages bevorsteht. „Ach, alter Freund“, sagt die Schildkröte, und sie meint nicht dich.",
+          "Die Augen, die Genbu ansehen, sind rund, klar und leer. Nie wieder wird Byakko mit ihm über Verse streiten oder sich an Tenzens Namen erinnern. Vier hielten das Siegel unter dem Berg, jetzt sind es drei, und einer davon ist eine Schildkröte. Auf der Rubinsee bemerken die Fischer, dass das Wasser warm geworden ist."
+        ],
+        "title": "Was die Katze anschleppt",
+        "reason": "Byakko spielte bis zum Morgen mit dir und legte dich Genbu vor die Tür"
+      },
+      "fr": {
+        "background": [
+          "Sous le Couvercle des enfers, un vieux mal s'agite, et les quatre animaux sacrés qui l'enchaînèrent autrefois ne sont plus ce qu'ils étaient. Leur ami Tenzen, le sabreur qui les avait réunis, est mort depuis des siècles. La moitié sauvage de leur âme, l'aramitama, parle un peu plus fort chaque année, et chez Byakko, le tigre blanc, elle a presque couvert l'autre.",
+          "Genbu, la vieille tortue, ne connaît qu'un remède. Il faut que quelqu'un affronte cette fureur, l'encaisse tout entière et tienne encore debout quand elle se sera consumée. Dans une bambouseraie du Yanxia, le tigre blanc a consenti au rituel et remis son âme entre vos mains. Il y a mis les formes, il s'est même incliné. Puis le vent a tourné, des éclairs ont grimpé le long des tiges, et la politesse a quitté ses yeux."
+        ],
+        "defeat": [
+          "Le rituel exige que vous teniez debout. Vous y échouez à mi-chemin, quand une patte large comme une charrette vous fauche les jambes. Dès lors il n'y a plus de rituel, seulement un chat et une petite chose qui a cessé de courir. Il vous tapote. Il attend, la croupe en l'air, la queue frémissante. Comme vous ne bougez pas, il se vexe, et vous envoie en l'air du bout d'une griffe pour vous expliquer la règle du jeu.",
+          "Cela dure toute la nuit. Il vous expédie d'un bout à l'autre de la bambouseraie et galope derrière. Couché sur le dos, il vous fait rouler sur ses quatre pattes. Il emporte votre casque dans le noir, oublie pourquoi, et revient vers vous. Au matin, votre armure griffée est éparpillée entre les tiges, et l'on vous a glissé dans un arbre creux, comme font les chats avec ce qu'ils gardent pour plus tard.",
+          "Puis il vous saisit par le col, trottine jusqu'au sanctuaire de Genbu et vous dépose sur les marches. Il s'assoit à côté, bien droit, et attend les compliments. Tataru avait préparé un panier pour fêter la victoire. Soroban regarde le tigre, vous regarde, et commence à comprendre ce qu'il devra affronter un jour. « Ah, mon vieil ami », dit la tortue, et ce n'est pas à vous qu'elle parle.",
+          "Les yeux qui la regardent sont ronds, brillants et vides. Byakko ne se disputera plus avec elle à propos de poésie, et il ne se rappellera plus le nom de Tenzen. Ils étaient quatre à tenir le sceau sous la montagne ; ils ne sont plus que trois, dont une tortue. Sur la mer de Rubis, les pêcheurs remarquent que l'eau est devenue tiède."
+        ],
+        "title": "Le cadeau du chat",
+        "reason": "Byakko a joué avec vous jusqu'à l'aube, puis vous a laissé chez Genbu"
+      },
+      "zh": {
+        "background": [
+          "狱之盖底下，一桩古老的祸患正在翻身，而当年把它锁住的四圣兽已大不如前。将他们连在一起的剑客典膳，离世已有几百年了。瑞兽体内狂暴的那一半，也就是荒魂，声音一年比一年响，在白虎身上，它几乎已经盖过了另外一半。",
+          "老乌龟玄武说，办法只有一个。得有人在战斗中迎上这股怒火，把它全部承受下来，等它烧尽时还能站着。延夏的竹林里，白虎答应了镇魂仪式，把自己的魂托付给你。他很讲礼数，甚至向你鞠了一躬。然后风向变了，闪电顺着竹节往上爬，他眼里的礼数也不见了。"
+        ],
+        "defeat": [
+          "仪式要求你站着。大约进行到一半，你就做不到了。一只板车那么大的爪子扫掉了你的双腿，从这以后就谈不上什么仪式了，只剩下一只猫，和一个不再逃跑的小东西。他拍拍你，撅起屁股，尾巴尖一抖一抖地等着。你不动，他便生气了，用一根爪子把你挑上半空，教你这个游戏该怎么玩。",
+          "就这样玩了一整夜。他把你从竹林这头拍到那头，再撒开四腿追过来。他仰面躺着，用四只脚蹬着你转。他叼着你的头盔跑进黑暗里，忘了自己为什么要叼，又跑回来找你。天快亮时，满是抓痕的铠甲散落了半座竹林，而你被塞在一个树洞里，猫儿们留着待会儿再玩的东西，都是这么放的。",
+          "随后他叼起你的后领，一路小跑到玄武的神社，把你放在石阶上，自己端端正正地坐在旁边，等着挨夸。塔塔露特地备好了庆功的便当。算盘看看你，又看看老虎，慢慢明白了自己将来要面对的是什么。“唉，老朋友啊……”老乌龟说。这话不是对你说的。",
+          "那双望着玄武的眼睛又圆又亮，空空荡荡。白虎再也不会为了诗句的好坏跟他争吵，也再想不起典膳的名字。镇着山底封印的原本有四位，如今只剩三位，其中一位还是只乌龟。红玉海上的渔夫们说，近来这海水，怎么变暖了。"
+        ],
+        "title": "猫叼回来的东西",
+        "reason": "白虎拿你玩了一整夜，天亮后把你放在了玄武的门口"
+      }
+    }
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [2147483695],
+    "note": "the Great Gubal Library (Hard) - final boss Strix, guardian owl of the forbidden vaults (imps, levitation, Behemoth ward)",
+    "text": {
+      "en": {
+        "background": [
+          "You have been in the Great Gubal Library before, and you left a door open behind you. Since then everything that could squeeze through it has moved in. Midnight Dew of Idyllshire has an anonymous client who wants one particular leather-bound volume from the forbidden vaults on the top floor, and who thinks you are the one to fetch it. Midnight Dew thinks so too, and has already spent the advance.",
+          "You have climbed through stacks that rearrange themselves and past things that were bound into books for good reason. The vault is at the top, and the book is on a lectern in its middle. Beside the lectern, on a perch of iron, sits the one guardian the Sharlayans did not leave to chance. Strix is an owl, if owls were librarians and librarians had talons. It looks at you. It looks at the book. It makes a small note."
+        ],
+        "defeat": [
+          "The vault has rules, and you know none of them. A white circle makes you float, a black one makes you heavy, a green one turns you into an imp, and Strix calls down quakes for the ones who are standing, winds for the ones who are floating, and lightning for the imps. You are always the wrong one. At the end a stone behemoth rises out of the floor, and you see too late that everyone sensible is hiding behind a pillar.",
+          "When you stop moving, the librarian comes down from its perch and processes you. You are weighed, measured and stamped on the forehead in violet ink: OVERDUE. Then you are catalogued. Strix takes a long time over the subject. In the end it chooses a shelf in the farthest corner of the vault, between a treatise on mold and a dictionary of a dead language, and slots you in sideways.",
+          "There you stay, a little imp-shaped still, with your spine facing out. Your armor is filed separately, under Miscellany. Once a year the librarian dusts the shelf, and checks that nothing has been borrowed. Nothing ever has. Your weapon serves as a bookend.",
+          "Midnight Dew waits for weeks at the gate. The client never reveals who they were, and asks for the advance back. In Idyllshire your name is still mentioned, now and then, when someone loses something: “It'll turn up. Like the one in the library.”"
+        ],
+        "title": "Filed Under Overdue",
+        "reason": "Strix stamped you OVERDUE and shelved you between mold and a dead language"
+      },
+      "ja": {
+        "background": [
+          "グブラ幻想図書館には前にも来た。そのとき、扉をひとつ開けっぱなしにして帰った。以来、そこから這い込めるものは残らず住みついている。イディルシャイアのミッドナイト・デューのもとに、名を明かさぬ依頼人から注文が入った。最上階の禁書庫にある、ある革装の一冊を持ち帰ってほしい。取りに行くのはあなたが適任だと。ミッドナイト・デューも同感で、前金はもう使ってしまった。",
+          "勝手に並びを変える書架をよじ登り、それなりの理由があって本に封じられたものたちの脇を抜けてきた。禁書庫は最上階にあり、目当ての本は中央の書見台に載っている。その傍らの鉄の止まり木に、シャーレアンの人々が運任せにしなかった唯一の番人がいる。ストリックスは梟だ。もし梟が司書で、司書に鉤爪があったなら。あなたを見る。本を見る。何かを小さく書きつけた。"
+        ],
+        "defeat": [
+          "書庫には規則があり、あなたはひとつも知らなかった。白い円に入れば浮き、黒い円なら重くなり、緑の円では小鬼になる。ストリックスは立っている者に地震を、浮いている者に旋風を、小鬼に雷を降らせる。あなたはいつも、外れのほうだった。とどめに床から石のベヒーモスがせり上がり、分別のある者は皆、柱の陰に隠れていたのだと、遅すぎるときに気づいた。",
+          "動かなくなると、司書は止まり木を降りて、あなたを受け入れ処理した。重さを量り、寸法を測り、額に紫のインクで判を押す。「返却期限切れ」。それから分類だ。主題を決めるのにずいぶん時間がかかった。結局、書庫の一番奥の書架、黴についての論文と、死に絶えた言語の辞書のあいだが選ばれ、あなたは横向きに差し込まれた。",
+          "そこに、小鬼の格好のまま、背を外に向けて収まっている。鎧は別に、雑書の部に配架された。年に一度、司書が書架の埃を払い、貸し出されたものがないか確かめる。一度もない。武器は、ブックエンドとして重宝されている。",
+          "ミッドナイト・デューは何週間も門の前で待った。依頼人は最後まで名を明かさず、前金の返却を求めてきた。イディルシャイアでは今でもときどき、失くし物をした者に、あなたの名が持ち出される。「そのうち出てくるさ。図書館のあいつみたいにな」。"
+        ],
+        "title": "返却期限切れ",
+        "reason": "司書の梟に判を押され、黴の論文の隣に横向きで配架された"
+      },
+      "de": {
+        "background": [
+          "In der Großen Gubal-Bibliothek warst du schon einmal, und hinter dir ist eine Tür offen geblieben. Seitdem ist alles eingezogen, was sich hindurchzwängen konnte. Nächtlicher Tau in Frohehalde hat einen ungenannten Auftraggeber, der einen bestimmten ledergebundenen Band aus den verbotenen Magazinen im obersten Stock haben will und findet, dass du ihn holen solltest. Nächtlicher Tau findet das auch und hat den Vorschuss schon ausgegeben.",
+          "Du bist durch Regale geklettert, die sich selbst umstellen, und an Dingen vorbei, die man aus gutem Grund in Bücher gebunden hat. Ganz oben liegt das Magazin, und das Buch liegt auf einem Pult in seiner Mitte. Neben dem Pult sitzt auf einer eisernen Stange der einzige Wächter, den die Sharlayaner nicht dem Zufall überlassen haben. Strix ist eine Eule, falls Eulen Bibliothekare wären und Bibliothekare Krallen hätten. Sie sieht dich an. Sie sieht das Buch an. Sie macht sich eine kleine Notiz."
+        ],
+        "defeat": [
+          "Das Magazin hat Regeln, und du kennst keine davon. Ein weißer Kreis lässt dich schweben, ein schwarzer macht dich schwer, ein grüner verwandelt dich in einen Wicht, und Strix schickt Beben für die Stehenden, Wirbelwinde für die Schwebenden und Blitze für die Wichte. Du bist immer der falsche Fall. Am Ende steigt ein Behemoth aus Stein aus dem Boden, und zu spät siehst du, dass sich alle Vernünftigen hinter einer Säule verstecken.",
+          "Als du dich nicht mehr rührst, kommt die Bibliothekarin von ihrer Stange herab und nimmt dich in den Bestand auf. Du wirst gewogen, vermessen und mit violetter Tinte auf der Stirn gestempelt: ÜBERFÄLLIG. Dann wirst du katalogisiert. Mit dem Sachgebiet lässt sie sich viel Zeit. Schließlich wählt sie ein Regal in der hintersten Ecke, zwischen einer Abhandlung über Schimmel und dem Wörterbuch einer toten Sprache, und schiebt dich seitlich hinein.",
+          "Da bleibst du, noch ein wenig wichtförmig, den Rücken nach außen. Deine Rüstung wird getrennt abgelegt, unter Vermischtes. Einmal im Jahr staubt die Bibliothekarin das Regal ab und prüft, ob etwas ausgeliehen wurde. Es wurde nie etwas ausgeliehen. Deine Waffe dient als Buchstütze.",
+          "Nächtlicher Tau wartet wochenlang am Tor. Der Auftraggeber verrät nie, wer er war, und verlangt den Vorschuss zurück. In Frohehalde fällt dein Name noch heute ab und zu, wenn jemand etwas verlegt hat: „Das taucht schon wieder auf. Wie das aus der Bibliothek.“"
+        ],
+        "title": "Überfällig",
+        "reason": "Strix stempelte dich ÜBERFÄLLIG und stellte dich zu den Schimmelbüchern"
+      },
+      "fr": {
+        "background": [
+          "Vous connaissez déjà la Grande bibliothèque de Gubal, et vous avez laissé une porte ouverte en partant. Depuis, tout ce qui pouvait s'y glisser s'y est installé. À Idyllée, Midnight Dew a un client anonyme qui veut un certain volume relié de cuir, rangé dans la réserve interdite du dernier étage, et qui vous juge tout désigné pour aller le chercher. Midnight Dew est du même avis, et a déjà dépensé l'avance.",
+          "Vous avez escaladé des rayonnages qui se réarrangent tout seuls et longé des choses qu'on avait reliées dans des livres pour de bonnes raisons. La réserve est tout en haut, et le livre repose sur un lutrin au milieu. À côté, sur un perchoir de fer, se tient le seul gardien que les Sharlayanais n'aient pas laissé au hasard. Strix est une chouette, si les chouettes étaient bibliothécaires et si les bibliothécaires avaient des serres. Elle vous regarde. Elle regarde le livre. Elle prend une petite note."
+        ],
+        "defeat": [
+          "La réserve a son règlement, et vous n'en connaissez pas un article. Un cercle blanc fait léviter, un noir alourdit, un vert change en diablotin, et Strix fait tomber les séismes sur ceux qui sont debout, les tornades sur ceux qui flottent et la foudre sur les diablotins. Vous êtes toujours dans le mauvais cas. Pour finir, un béhémoth de pierre surgit du sol, et vous voyez trop tard que toutes les personnes sensées se cachent derrière un pilier.",
+          "Quand vous ne bougez plus, la bibliothécaire descend de son perchoir et procède à votre enregistrement. On vous pèse, on vous mesure, on vous tamponne le front à l'encre violette : EN RETARD. Puis vient le catalogage. Le choix de la rubrique lui prend beaucoup de temps. Elle opte enfin pour un rayon du fond, entre un traité sur les moisissures et le dictionnaire d'une langue morte, et vous y glisse de côté.",
+          "Vous y restez, encore un peu en forme de diablotin, le dos tourné vers la salle. Votre armure est classée à part, rubrique Divers. Une fois l'an, la bibliothécaire époussette le rayon et vérifie que rien n'a été emprunté. Rien ne l'est jamais. Votre arme sert de serre-livres.",
+          "Midnight Dew attend des semaines à la grille. Le client ne révèle jamais son identité, et réclame son avance. À Idyllée, on cite encore votre nom de temps en temps, quand quelqu'un a égaré quelque chose : « Ça finira par réapparaître. Comme l'autre, à la bibliothèque. »"
+        ],
+        "title": "Rendu en retard",
+        "reason": "Strix vous a tamponné EN RETARD et rangé entre moisissures et langue morte"
+      },
+      "zh": {
+        "background": [
+          "迦巴勒幻想图书馆你来过一次，走的时候身后有扇门没关。从那以后，凡是能挤进来的东西都搬进来住了。田园郡的米德奈特·迪尤接到一位匿名委托人的订单，要从顶层禁书库里取一本皮面装订的书，而且委托人认为该由你去取。米德奈特·迪尤也这么认为，预付款她已经花掉了。",
+          "你爬过会自己调换位置的书架，经过一些被封进书里、而且封得很有道理的东西。禁书库就在最顶层，那本书摆在正中央的书台上。书台旁边的铁栖架上，蹲着萨雷安人唯一没有交给运气去安排的守卫。博学林鸮是一只猫头鹰，假如猫头鹰当了图书管理员，而图书管理员又长着利爪的话。它看看你，看看书，记下了一行小字。"
+        ],
+        "defeat": [
+          "书库有书库的规矩，而你一条也不知道。踩进白圈会浮起来，踩进黑圈会变沉，踩进绿圈会变成小鬼。博学林鸮给站着的人降地震，给浮着的人降旋风，给小鬼降雷电，而你永远是不该是的那一种。最后，地板里升起一头石头贝希摩斯，你这才发现，有脑子的人早就躲到柱子后面去了，可惜为时已晚。",
+          "等你不动了，管理员从栖架上下来，给你办了入库手续。称重、量尺寸，再在你脑门上盖一个紫色墨水的戳：逾期未还。然后是编目。在主题分类上，它犹豫了很久，最后选定书库最深处的一个书架，夹在一篇关于霉菌的论文和一本死语言词典之间，把你侧着插了进去。",
+          "你就待在那里，身形还有点像小鬼，书脊朝外。你的铠甲另行归档，分在“杂类”。管理员每年给书架掸一次灰，顺便检查有没有东西被借走。从来没有。你的武器被拿来当了书立。",
+          "米德奈特·迪尤在大门口等了好几个星期。委托人始终没有透露身份，还要求退还预付款。如今在田园郡，每逢有人丢了东西，偶尔还会有人提起你的名字：“会找到的，就跟图书馆里那位一样。”"
+        ],
+        "title": "逾期未还",
+        "reason": "博学林鸮给你盖上逾期的戳，侧着插进了霉菌论文旁边的书架"
+      }
+    }
+  },
+  {
+    "battles": [2147549231],
+    "note": "the Great Gubal Library (Hard) - Boss 1: liquid flame, a shape-shifting fire in the lower halls",
+    "text": {
+      "en": {
+        "background": [
+          "The portal Midnight Dew pointed you to was meant to take you straight to the forbidden archives. It takes you somewhere near them, which in this library is not the same thing. You have Broomsy with you, the enchanted broom that swept beside you last time and has refused to be left behind, and it is already sweeping nervously at the hem of your cloak.",
+          "The first hall smells of scorched paper. Something has been reading here, one page at a time, and burning each page when it was done. In the middle of the floor a pool of fire gathers itself up, takes the shape of a hand, then a whirlwind, then a person, then a hand again. The liquid flame does not care for visitors. It cares even less for anything that might be carrying paper."
+        ],
+        "defeat": [
+          "It never keeps one shape long enough for you to learn it. As a hand it grabs you, as a whirlwind it throws you, as a sea it lies under your feet and waits. Symbols light up on the floor, a sun here and a moon there, and you run to the wrong one every time. The last thing it does is pour itself after you along the shelves until you have nowhere left to go but down.",
+          "When the smoke clears you are lying in a perfect black outline of yourself on the floor, and your armor is lying a little to one side, still too hot to touch. The flame has lost interest, because you are not paper. The library's servants have not. A troop of enchanted brooms comes out of the walls, sees the mess, and goes to work.",
+          "They sweep you up with the ash. It is a long, careful job, because you are bigger than the usual ash. They sweep you down the corridor, round the corner, down three flights of stairs, bump, bump, bump, and out through a little flap at the back of the library into the ash heap. Broomsy goes along with them. It does not look back.",
+          "Midnight Dew finds the heap a week later, when the client sends her to ask about progress. She recognizes your boots. The client, on hearing the news, decides to get someone else."
+        ],
+        "title": "Swept Out with the Ash",
+        "reason": "The flame burned your outline into the floor; the brooms swept you out"
+      },
+      "ja": {
+        "background": [
+          "ミッドナイト・デューに教わった転移の扉は、禁書庫へ直に通じているはずだった。通じていたのは、その近くだ。この図書館では、それは同じことではない。連れはホウキ。前回あなたの隣で床を掃き、今度も置いていかれるのを拒んだ、魔法仕掛けのホウキだ。もう落ち着きなく、あなたの外套の裾を掃いている。",
+          "最初の広間には焦げた紙の匂いが立ちこめていた。何かがここで本を読んでいたのだ。一頁ずつ。読み終えるたび、その頁を燃やしながら。床の真ん中で、炎の溜まりが身を起こす。手になり、旋風になり、人になり、また手になった。リクイドフレイムは客を好まない。紙を持っていそうなものは、なおさらだ。"
+        ],
+        "defeat": [
+          "ひとつの形を、覚えられるほど長く保ってくれない。手になって掴み、旋風になって投げ、海になって足元に広がり、待つ。床に印が灯る。こちらに太陽、あちらに月。あなたは毎回、間違ったほうへ走った。最後に炎は書架に沿ってあなたを追って流れ込み、逃げ場は下にしかなくなった。",
+          "煙が晴れると、あなたは床に焼きついた自分の形の黒い縁取りの中に寝ていた。鎧は少し脇に転がっていて、まだ触れないほど熱い。炎はもう興味を失っていた。あなたは紙ではないからだ。だが図書館の使用人たちは違った。魔法仕掛けのホウキの一団が壁から現れ、散らかりようを見て、仕事に取りかかった。",
+          "あなたは灰と一緒に掃き集められた。いつもの灰より大きいので、根気のいる丁寧な仕事だった。廊下を掃かれ、角を曲がり、階段を三つ、ごとん、ごとん、ごとんと下ろされ、図書館の裏の小さな落とし戸から灰の山へ出される。ホウキも一緒に掃いていた。一度も振り返らなかった。",
+          "一週間後、依頼人に進み具合を訊いてこいと言われたミッドナイト・デューが、その山を見つけた。靴に見覚えがあった。報せを聞いた依頼人は、別の誰かに頼むことにした。"
+        ],
+        "title": "灰と一緒に掃き出され",
+        "reason": "炎に床へ影を焼きつけられ、ホウキたちに灰ごと掃き出された"
+      },
+      "de": {
+        "background": [
+          "Das Portal, das dir Nächtlicher Tau gezeigt hat, sollte dich direkt zu den verbotenen Schriften bringen. Es bringt dich in ihre Nähe, und das ist in dieser Bibliothek nicht dasselbe. Der emsige Besen ist bei dir, der beim letzten Mal neben dir gefegt hat und sich nicht zurücklassen ließ, und er fegt schon nervös am Saum deines Umhangs.",
+          "Der erste Saal riecht nach verbranntem Papier. Hier hat etwas gelesen, Seite für Seite, und jede Seite verbrannt, sobald es damit fertig war. Mitten auf dem Boden sammelt sich eine Lache aus Feuer, formt sich zu einer Hand, dann zu einem Wirbel, dann zu einer Gestalt, dann wieder zu einer Hand. Die flüssige Flamme mag keine Besucher. Und erst recht nichts, was Papier bei sich tragen könnte."
+        ],
+        "defeat": [
+          "Keine Gestalt behält sie lange genug, dass du sie lernen könntest. Als Hand packt sie dich, als Wirbel wirft sie dich, als Meer liegt sie unter deinen Füßen und wartet. Auf dem Boden leuchten Zeichen auf, hier eine Sonne, dort ein Mond, und jedes Mal rennst du zum falschen. Zuletzt ergießt sie sich die Regale entlang hinter dir her, bis dir kein Ausweg bleibt als nach unten.",
+          "Als sich der Rauch verzieht, liegst du in einem vollkommenen schwarzen Umriss deiner selbst auf dem Boden, und deine Rüstung liegt ein Stück daneben, noch zu heiß zum Anfassen. Die Flamme hat das Interesse verloren, denn du bist kein Papier. Die Diener der Bibliothek nicht. Ein Trupp verzauberter Besen kommt aus den Wänden, sieht die Bescherung und macht sich an die Arbeit.",
+          "Sie fegen dich mit der Asche zusammen. Es ist eine lange, sorgfältige Arbeit, denn du bist größer als gewöhnliche Asche. Sie fegen dich den Gang entlang, um die Ecke, drei Treppen hinunter, rums, rums, rums, und durch eine kleine Klappe an der Rückseite der Bibliothek hinaus auf den Aschehaufen. Der emsige Besen fegt mit. Er sieht sich nicht um.",
+          "Nächtlicher Tau findet den Haufen eine Woche später, als der Auftraggeber sie schickt, um nach dem Stand zu fragen. Sie erkennt deine Stiefel. Der Auftraggeber beschließt, als er davon hört, sich jemand anderen zu suchen."
+        ],
+        "title": "Mit der Asche hinausgefegt",
+        "reason": "Die flüssige Flamme brannte deinen Umriss in den Boden, die Besen fegten"
+      },
+      "fr": {
+        "background": [
+          "Le portail que vous a indiqué Midnight Dew devait vous mener tout droit à la section interdite. Il vous mène quelque part dans les parages, ce qui, dans cette bibliothèque, n'est pas la même chose. Le balai magique vous accompagne, celui qui balayait à vos côtés la dernière fois et qui a refusé qu'on le laisse derrière ; il balaie déjà nerveusement l'ourlet de votre cape.",
+          "La première salle sent le papier roussi. Quelque chose a lu ici, page après page, en brûlant chaque page une fois lue. Au milieu du sol, une flaque de feu se rassemble, prend la forme d'une main, puis d'un tourbillon, puis d'une silhouette, puis d'une main encore. La flamme liquide n'aime pas les visiteurs. Elle aime encore moins ce qui pourrait transporter du papier."
+        ],
+        "defeat": [
+          "Elle ne garde jamais une forme assez longtemps pour que vous l'appreniez. En main, elle vous saisit ; en tourbillon, elle vous jette ; en mer, elle s'étale sous vos pieds et attend. Des symboles s'allument au sol, un soleil ici, une lune là, et vous courez chaque fois vers le mauvais. Pour finir, elle se répand derrière vous le long des rayonnages jusqu'à ce qu'il ne vous reste plus d'issue que vers le bas.",
+          "Quand la fumée se dissipe, vous gisez dans votre propre silhouette, parfaitement dessinée en noir sur le sol, et votre armure est un peu à l'écart, encore trop chaude pour qu'on y touche. La flamme s'est désintéressée de vous : vous n'êtes pas du papier. Les serviteurs de la bibliothèque, eux, ne s'en désintéressent pas. Une troupe de balais enchantés sort des murs, constate les dégâts et se met au travail.",
+          "Ils vous balaient avec la cendre. C'est un long travail, minutieux, car vous dépassez de loin la cendre ordinaire. Le long du couloir, au coin, en bas de trois escaliers, boum, boum, boum, et dehors par une petite trappe à l'arrière de la bibliothèque, sur le tas de cendres. Le balai magique balaie avec les autres. Il ne se retourne pas.",
+          "Midnight Dew trouve le tas une semaine plus tard, quand le client l'envoie s'enquérir de l'avancement. Elle reconnaît vos bottes. Le client, en apprenant la nouvelle, décide de s'adresser à quelqu'un d'autre."
+        ],
+        "title": "Balayé avec la cendre",
+        "reason": "La flamme liquide a laissé votre ombre au sol ; les balais ont fait le reste"
+      },
+      "zh": {
+        "background": [
+          "米德奈特·迪尤指给你的传送门，本该直接通到禁书库，结果只把你送到了附近。在这座图书馆里，这可不是一回事。陪着你的是魔法扫把，上次它就在你身边扫地，这回说什么也不肯被留下，现在已经紧张兮兮地扫起了你的斗篷下摆。",
+          "第一间大厅里满是纸张烧焦的气味。有什么东西在这里看过书，一页一页地看，看完一页就烧掉一页。地板正中，一滩火焰聚拢起来，变成一只手，又变成一股旋风，再变成一个人形，然后又变回一只手。液态火焰不喜欢访客，更不喜欢任何可能带着纸的东西。"
+        ],
+        "defeat": [
+          "它从不把一个形状维持到让你学会应付的时候。变成手就抓你，变成旋风就扔你，变成一片火海就铺在你脚下等着。地上亮起一个个符号，这边是太阳，那边是月亮，而你每次都跑向错的那一个。最后，它顺着书架一路朝你漫过来，直到你除了往下倒，再无路可走。",
+          "烟散之后，你躺在地板上一个与你一模一样的焦黑轮廓里，铠甲落在稍远一点的地方，烫得没法碰。火焰已经对你失去了兴趣，因为你不是纸。图书馆的仆从们却没有。一队施了魔法的扫把从墙里出来，看了看满地狼藉，便动手干活了。",
+          "它们把你和灰烬一起扫了起来。这活儿干得又久又细致，因为你比平常的灰烬大得多。它们把你扫过走廊，拐过墙角，咚、咚、咚地扫下三段楼梯，再从图书馆后墙的一个小翻板扫出去，扫进了灰堆。魔法扫把也跟着一起扫，从头到尾没有回头。",
+          "一个星期后，委托人派米德奈特·迪尤来问进展，她找到了那堆灰。她认出了你的靴子。委托人听说之后，决定另请高明。"
+        ],
+        "title": "和灰烬一起扫出门",
+        "reason": "液态火焰把你的轮廓烧在地上，扫把们把你和灰一起扫进了灰堆"
+      }
+    }
+  },
+  {
+    "battles": [2147614767],
+    "note": "the Great Gubal Library (Hard) - Boss 2: Demon of the Tome, a voidsent bound in a giant book",
+    "text": {
+      "en": {
+        "background": [
+          "Halfway up the library you reach the reading room of the forbidden collection, where the Sharlayans kept the books that were not to be read aloud. Somebody has been reading aloud. The tables are overturned, the lamps lit by no hand, and the words on the walls are moving slowly from left to right, looking for a reader.",
+          "In the middle of the room lies a book the size of a cart, open, and the pages are turning on their own. The Sharlayans bound a voidsent into it, long ago, because a book can be closed and shelved and forgotten. Nobody closed this one. The Demon of the Tome has been waiting for someone to turn to the next chapter, and it has decided that the next chapter is you. The covers lift like wings."
+        ],
+        "defeat": [
+          "The walls are pages, and the pages close. Each time you think you have found the gap between them, they slam together on the spot where you were, and the wind of it knocks you down. The Demon reads aloud while it fights. It reads your name. It reads things you have never told anyone. Then the covers come together with you between them, and everything is very flat and very quiet.",
+          "When it opens again, you are on page four hundred and twelve. You have been pressed, carefully, like a flower in a schoolbook, arms out, mouth open, and the ink has run around you to make a caption: “Plate XIV. An adventurer, in the attitude of surprise.” On the facing page there is a long and unkind commentary in very small writing. Your gear has been used as bookmarks at other chapters.",
+          "The Demon is pleased with you, and turns to your page often. The voidsent of the library come in the evenings to see it. They read the commentary aloud to each other and laugh at the same places every time. One of them has added a mustache in the margin.",
+          "Midnight Dew's client finally comes in person, a small, bookish figure with a lantern, and gets as far as the reading room. She sees the plate, reads the caption, and quietly closes the door. Some books, she says on the way out, are better left unread."
+        ],
+        "title": "Plate XIV",
+        "reason": "The Demon of the Tome pressed you flat between its pages, with a caption"
+      },
+      "ja": {
+        "background": [
+          "図書館を半ばまで上ると、禁書の閲覧室に出た。シャーレアンの人々が、声に出して読んではならない本を置いていた場所だ。誰かが、声に出して読んだらしい。机はひっくり返り、ランプは誰の手もなしに灯り、壁の文字がゆっくりと左から右へ動いている。読み手を探しているのだ。",
+          "部屋の中央に、荷車ほどもある本が開いて置かれ、頁が勝手にめくれていく。遠い昔、シャーレアンの人々はこの本に妖異を封じた。本なら閉じて、棚にしまい、忘れることができるからだ。この一冊を閉じた者はいなかった。デモン・オブ・トームは、誰かが次の章をめくるのを待っていた。そして、次の章はあなただと決めた。表紙が、翼のように持ち上がる。"
+        ],
+        "defeat": [
+          "壁は頁で、頁は閉じる。隙間を見つけたと思うたび、さっきまでいた場所で頁がばたんと合わさり、その風であなたは倒れた。悪魔は戦いながら朗読する。あなたの名を読み上げる。誰にも話したことのないことまで読み上げる。そして、あなたを挟んだまま表紙が閉じ、すべてがとても平たく、とても静かになった。",
+          "再び開いたとき、あなたは四百十二頁にいた。教科書に挟んだ押し花のように、両腕を広げ、口を開けたまま、丁寧に押し平らにされている。まわりにインクが滲んで、題が添えられていた。「図版十四。驚きの姿勢をとる冒険者」。向かいの頁には、ごく小さな字で、長くて意地の悪い解説が書かれている。装備は、ほかの章の栞に使われた。",
+          "悪魔はあなたを気に入り、しばしばその頁を開いた。夜になると図書館の妖異たちが見物に来る。解説を互いに読み聞かせ、毎回同じところで笑った。ひとりが余白に髭を描き足した。",
+          "ミッドナイト・デューの依頼人が、とうとう自ら足を運んだ。角灯を提げた、小柄で本好きらしい人物だ。閲覧室まで来て、図版を見て、題を読み、そっと扉を閉めた。世の中には、読まずにおいたほうがいい本もある。帰りがけに、そう言った。"
+        ],
+        "title": "図版十四",
+        "reason": "本の悪魔に押し花にされ、題つきの図版として綴じ込まれた"
+      },
+      "de": {
+        "background": [
+          "Auf halber Höhe der Bibliothek erreichst du den Lesesaal der verbotenen Sammlung, wo die Sharlayaner jene Bücher aufbewahrten, die man nicht laut lesen sollte. Jemand hat laut gelesen. Die Tische sind umgestürzt, die Lampen brennen, ohne dass eine Hand sie entzündet hätte, und die Worte an den Wänden wandern langsam von links nach rechts, auf der Suche nach einem Leser.",
+          "Mitten im Raum liegt ein Buch, groß wie ein Karren, aufgeschlagen, und die Seiten blättern sich von selbst um. Vor langer Zeit haben die Sharlayaner einen Nichtsgesandten hineingebunden, denn ein Buch kann man schließen, ins Regal stellen und vergessen. Dieses hat niemand geschlossen. Der Bücherdämon wartet darauf, dass jemand das nächste Kapitel aufschlägt, und er hat beschlossen, dass das nächste Kapitel du bist. Die Buchdeckel heben sich wie Flügel."
+        ],
+        "defeat": [
+          "Die Wände sind Seiten, und die Seiten schlagen zu. Jedes Mal, wenn du glaubst, die Lücke zwischen ihnen gefunden zu haben, klappen sie dort zusammen, wo du eben noch warst, und der Luftzug wirft dich um. Der Dämon liest beim Kämpfen vor. Er liest deinen Namen. Er liest Dinge, die du nie jemandem erzählt hast. Dann schließen sich die Deckel mit dir dazwischen, und alles ist sehr flach und sehr still.",
+          "Als er sich wieder öffnet, bist du auf Seite vierhundertzwölf. Man hat dich sorgfältig gepresst wie eine Blume in einem Schulbuch, die Arme ausgebreitet, den Mund offen, und die Tinte ist um dich herumgelaufen und bildet eine Bildunterschrift: „Tafel XIV. Exemplar der Abenteurerzunft, in überraschter Haltung.“ Auf der gegenüberliegenden Seite steht in sehr kleiner Schrift ein langer und unfreundlicher Kommentar. Deine Ausrüstung dient in anderen Kapiteln als Lesezeichen.",
+          "Der Dämon ist zufrieden mit dir und schlägt deine Seite oft auf. Abends kommen die Nichtsgesandten der Bibliothek, um sie sich anzusehen. Sie lesen einander den Kommentar vor und lachen jedes Mal an denselben Stellen. Einer hat dir am Rand einen Schnurrbart gemalt.",
+          "Schließlich kommt der Auftraggeber von Nächtlicher Tau persönlich, eine kleine, belesene Gestalt mit einer Laterne, und gelangt bis zum Lesesaal. Sie sieht die Tafel, liest die Unterschrift und schließt leise die Tür. Manche Bücher, sagt sie im Hinausgehen, liest man besser nicht."
+        ],
+        "title": "Tafel XIV",
+        "reason": "Der Bücherdämon presste dich zwischen seine Seiten, samt Bildunterschrift"
+      },
+      "fr": {
+        "background": [
+          "À mi-hauteur de la bibliothèque, vous arrivez à la salle de lecture de la collection interdite, où les Sharlayanais gardaient les livres qu'il ne fallait pas lire à voix haute. Quelqu'un a lu à voix haute. Les tables sont renversées, les lampes allumées sans qu'aucune main y ait touché, et les mots sur les murs glissent lentement de gauche à droite, à la recherche d'un lecteur.",
+          "Au centre gît un livre grand comme une charrette, ouvert, dont les pages tournent toutes seules. Jadis, les Sharlayanais y ont relié une créature du néant, car un livre, on peut le fermer, le ranger et l'oublier. Celui-ci, personne ne l'a fermé. Le Démon du Tome attend qu'on tourne la page du chapitre suivant, et il a décidé que le chapitre suivant, ce serait vous. Les plats se soulèvent comme des ailes."
+        ],
+        "defeat": [
+          "Les murs sont des pages, et les pages se referment. Chaque fois que vous croyez avoir trouvé l'interstice, elles claquent là où vous étiez, et le souffle vous renverse. Le Démon lit à voix haute en se battant. Il lit votre nom. Il lit des choses que vous n'avez jamais confiées à personne. Puis les plats se rejoignent avec vous entre eux, et tout devient très plat et très silencieux.",
+          "Quand il se rouvre, vous êtes à la page quatre cent douze. On vous a pressé avec soin, comme une fleur dans un cahier d'écolier, bras écartés, bouche ouverte, et l'encre a coulé autour de vous pour former une légende : « Planche XIV. Spécimen de la confrérie des aventuriers, dans l'attitude de la surprise. » Sur la page d'en face court, en tout petits caractères, un long commentaire peu aimable. Votre équipement sert de marque-pages à d'autres chapitres.",
+          "Le Démon est content de vous et ouvre souvent votre page. Le soir, les créatures du néant de la bibliothèque viennent la voir. Elles se lisent le commentaire à haute voix et rient chaque fois aux mêmes endroits. L'une d'elles vous a dessiné une moustache dans la marge.",
+          "Le client de Midnight Dew finit par venir en personne, petite silhouette studieuse munie d'une lanterne, et parvient jusqu'à la salle de lecture. Elle voit la planche, lit la légende et referme doucement la porte. Il est des livres, dit-elle en repartant, qu'il vaut mieux ne pas lire."
+        ],
+        "title": "Planche XIV",
+        "reason": "Le Démon du Tome vous a pressé entre ses pages, légende comprise"
+      },
+      "zh": {
+        "background": [
+          "爬到图书馆半腰，你来到了禁书阅览室。萨雷安人把不能大声朗读的书放在这里。有人大声读了。桌子翻倒在地，灯没有人点却亮着，墙上的字正缓缓地从左往右移动，在找读者。",
+          "房间正中摊着一本马车那么大的书，书页自己一页页地翻着。很久以前，萨雷安人把一个妖异封进了这本书里，因为书可以合上，放回架子，然后被遗忘。可这一本，没有人合上。书中恶魔一直在等有人翻到下一章，而它已经决定，下一章就是你。封面像翅膀一样掀了起来。"
+        ],
+        "defeat": [
+          "墙壁是书页，而书页会合拢。每当你以为找到了两页之间的空隙，它们就在你刚才站的地方啪地合上，带起的风把你掀翻在地。恶魔一边打一边朗读。它念出你的名字，念出你从未对任何人说过的事。随后封面把你夹在中间合上了，一切变得非常平，非常静。",
+          "等它再次打开，你已经在第四百一十二页上了。你被仔仔细细地压平，像课本里夹的一朵干花，双臂张开，嘴巴大张，墨水在你周围洇开，形成一行图注：“图版十四：作吃惊状的冒险者。”对面那页用极小的字写着一大段刻薄的评注。你的装备被拿去当了其他章节的书签。",
+          "恶魔对你很满意，常常翻到你这一页。每到晚上，图书馆里的妖异们都会来看，互相朗读那段评注，每次都在同样的地方哈哈大笑。有一个还在页边给你添了两撇胡子。",
+          "米德奈特·迪尤的委托人终于亲自来了，那是个提着灯笼、个子小小的爱书人。她一直走到阅览室，看到了图版，读了图注，然后轻轻关上了门。她出去时说，有些书，还是不读为好。"
+        ],
+        "title": "图版十四",
+        "reason": "书中恶魔把你压成干花夹进书页，还配上了图注"
+      }
+    }
+  },
+  {
+    "battles": [2147483696],
+    "note": "Baelsar's Wall - final boss the Griffin, masked leader of an Ala Mhigan resistance faction, whose fighters wear Grand Company uniforms (identity not revealed here)",
+    "text": {
+      "en": {
+        "background": [
+          "Baelsar's Wall was built by the Empire to seal Ala Mhigo away from Eorzea, and Eorzea has been content to stay on its own side of it. The Griffin is not. The masked leader of the Ala Mhigan resistance means to drag the Alliance into his war whether it will or no, and this morning his fighters stormed the Wall dressed in Grand Company uniforms. From a distance it looks exactly like an Eorzean invasion. That is the point.",
+          "Your friends went into the tunnels beneath the Wall to talk to him, and do not know what has happened above. Alphinaud has gone after them. You have taken the quickest road, straight up the face of the fortification, through the Empire's machines. Now you stand on the top of the Wall, in the smoke, and the Griffin is waiting, with his sword drawn and his iron mask turned toward you."
+        ],
+        "defeat": [
+          "He fights like a man who has nothing left to lose and has made his peace with it. Flash powder blinds you; swords rain down; a collar of iron closes on your shoulders and holds you while he strikes. He is not cruel about it. He is quick. When you are down, he stands over you for a moment, breathing hard behind the mask. “I hoped it would be you,” he says. You do not understand what he means.",
+          "You understand an hour later. His fighters strip your armor and put you into a Grand Company tabard, tied tight with a sash in the colors of all three city-states. They hang a banner around your neck: an Eorzean standard, torn. Then they carry you to the Garlean side of the Wall, in plain view of the Imperial lines, and drop you over the parapet on a rope, slowly, so that every spyglass can find you.",
+          "The Imperial scouts recognize your face. They report what they see: the Warrior of Light, in Alliance colors, on the Wall. By nightfall the legions are moving. In Gridania and Ul'dah and Limsa, the councils hear that their champion has started a war in their name, and nobody can explain that it isn't true, because there you hang.",
+          "Below, in the dark of the tunnels, your friends are still looking for the Griffin, to talk peace."
+        ],
+        "title": "The Banner on the Wall",
+        "reason": "The Griffin hung you over the Wall in Alliance colors to start his war"
+      },
+      "ja": {
+        "background": [
+          "バエサルの長城は、アラミゴをエオルゼアから切り離すために帝国が築いたものだ。そしてエオルゼアは、その自分の側に留まることで満足してきた。鉄仮面は満足していない。アラミゴ解放軍を率いる仮面の男は、望もうが望むまいが同盟軍を自分の戦争に引きずり込むつもりだ。今朝、その戦士たちはグランドカンパニーの軍装をまとって長城を襲った。遠目には、エオルゼアの侵攻にしか見えない。それこそが狙いだった。",
+          "仲間たちは鉄仮面と話をつけるために長城の地下道へ入り、地上で何が起きたのか知らない。アルフィノがその後を追った。あなたは最短の道、城壁の正面を、帝国の機械を抜けて真っ直ぐ上ってきた。煙の立ちこめる長城の上で、鉄仮面が剣を抜いて待っている。鉄の仮面が、あなたのほうを向いた。"
+        ],
+        "defeat": [
+          "失うものを何も持たず、それと折り合いをつけた男の戦い方だった。閃光粉が目を灼き、剣が雨のように降り、鉄の枷が肩を締めつけて、打たれるあいだあなたを捕らえておく。残酷ではない。速いだけだ。倒れたあなたを、鉄仮面はしばらく見下ろしていた。仮面の奥で、息が荒い。「お前だといいと、思っていた」。意味は分からなかった。",
+          "一時間後に分かった。戦士たちはあなたの鎧を剥ぎ、グランドカンパニーの陣羽織を着せ、三都市の色をあしらった帯で固く縛った。首には、裂けたエオルゼアの軍旗。そして長城の帝国側、帝国軍の陣から丸見えの場所まで運び、胸壁から綱で吊り下ろす。ゆっくりと。どの遠眼鏡にも見つけてもらえるように。",
+          "帝国の斥候は、あなたの顔を知っていた。見たままを報告する。光の戦士が、同盟軍の色をまとって長城にいる、と。夜までに軍団が動き出した。グリダニアで、ウルダハで、リムサで、評議の席に報せが届く。英雄が自分たちの名で戦争を始めた、と。違うと説明できる者はいない。あなたが、そこに吊るされているのだから。",
+          "地下道の暗がりでは、仲間たちがまだ鉄仮面を捜している。和平の話をするために。"
+        ],
+        "title": "長城の旗",
+        "reason": "同盟軍の装いで長城に吊るされ、戦争の口実にされた"
+      },
+      "de": {
+        "background": [
+          "Der Baelsar-Wall wurde vom Kaiserreich gebaut, um Ala Mhigo von Eorzea abzuriegeln, und Eorzea hat sich bisher damit begnügt, auf seiner Seite zu bleiben. Der Greif begnügt sich nicht. Der maskierte Anführer der Befreiungsarmee will die Allianz in seinen Krieg hineinziehen, ob sie will oder nicht, und heute Morgen haben seine Kämpfer den Wall in den Uniformen der Staatlichen Gesellschaften gestürmt. Von Weitem sieht es genau aus wie ein Angriff Eorzeas. Darum geht es.",
+          "Deine Freunde sind in die Tunnel unter dem Wall gestiegen, um mit ihm zu reden, und wissen nicht, was oben geschieht. Alphinaud ist ihnen nach. Du hast den schnellsten Weg genommen, geradewegs die Front der Festung hinauf, durch die Maschinen des Kaiserreichs. Nun stehst du oben auf dem Wall im Rauch, und der Greif wartet mit gezogenem Schwert, die eiserne Maske dir zugewandt."
+        ],
+        "defeat": [
+          "Er kämpft wie ein Mann, der nichts mehr zu verlieren hat und seinen Frieden damit gemacht hat. Blitzpulver blendet dich, Schwerter regnen herab, ein eiserner Kragen schließt sich um deine Schultern und hält dich fest, während er zuschlägt. Grausam ist er dabei nicht. Nur schnell. Als du am Boden liegst, steht er einen Moment über dir und atmet schwer hinter der Maske. „Ich hatte gehofft, dass du es sein würdest“, sagt er. Du verstehst nicht, was er meint.",
+          "Eine Stunde später verstehst du es. Seine Leute nehmen dir die Rüstung ab und stecken dich in einen Waffenrock der Staatlichen Gesellschaften, festgezurrt mit einer Schärpe in den Farben aller drei Stadtstaaten. Um den Hals hängen sie dir ein Banner: eine zerrissene Standarte Eorzeas. Dann tragen sie dich auf die garleische Seite des Walls, in Sichtweite der kaiserlichen Linien, und lassen dich am Seil über die Brustwehr hinab, langsam, damit jedes Fernrohr dich findet.",
+          "Die kaiserlichen Späher erkennen dein Gesicht. Sie melden, was sie sehen: die Kriegerin oder den Krieger des Lichts, in den Farben der Allianz, auf dem Wall. Bei Einbruch der Nacht setzen sich die Legionen in Marsch. In Gridania, Ul'dah und Limsa erfahren die Räte, dass ihre große Hoffnung in ihrem Namen einen Krieg begonnen hat, und niemand kann erklären, dass es nicht stimmt, denn da hängst du.",
+          "Unten, im Dunkel der Tunnel, suchen deine Freunde noch immer nach dem Greifen, um über Frieden zu reden."
+        ],
+        "title": "Das Banner am Wall",
+        "reason": "Der Greif hängte dich in Allianzfarben über den Wall, um Krieg zu stiften"
+      },
+      "fr": {
+        "background": [
+          "La Muraille de Baelsar a été bâtie par l'Empire pour couper Ala Mhigo d'Éorzéa, et Éorzéa s'est contentée de rester de son côté. Le Griffon, lui, ne s'en contente pas. Le chef masqué de la résistance mhigoise entend entraîner l'Alliance dans sa guerre, qu'elle le veuille ou non, et ce matin ses combattants ont donné l'assaut à la Muraille vêtus des uniformes des Grandes Compagnies. De loin, cela ressemble trait pour trait à une invasion éorzéenne. C'est tout l'objet.",
+          "Vos amis sont descendus dans les galeries sous la Muraille pour parlementer avec lui, et ignorent ce qui se passe en surface. Alphinaud est parti à leur suite. Vous avez pris le chemin le plus court, droit le long de la façade de la forteresse, à travers les machines de l'Empire. Vous voici au sommet de la Muraille, dans la fumée, et le Griffon vous attend, l'épée tirée, son masque de fer tourné vers vous."
+        ],
+        "defeat": [
+          "Il se bat comme un homme qui n'a plus rien à perdre et qui l'a accepté. La poudre éclair vous aveugle, les épées pleuvent, un carcan de fer se referme sur vos épaules et vous tient pendant qu'il frappe. Il n'y met pas de cruauté. Seulement de la vitesse. Quand vous êtes à terre, il reste un instant au-dessus de vous, le souffle court derrière son masque. « J'espérais que ce serait vous », dit-il. Vous ne comprenez pas ce qu'il veut dire.",
+          "Vous le comprenez une heure plus tard. Ses hommes vous ôtent votre armure et vous passent un tabard des Grandes Compagnies, serré par une écharpe aux couleurs des trois cités. On vous pend au cou une bannière : un étendard éorzéen, déchiré. Puis on vous porte du côté garlemaldais de la Muraille, bien en vue des lignes impériales, et l'on vous descend au bout d'une corde par-dessus le parapet, lentement, pour que chaque longue-vue puisse vous trouver.",
+          "Les éclaireurs impériaux reconnaissent votre visage. Ils rapportent ce qu'ils voient : le héros d'Éorzéa, aux couleurs de l'Alliance, sur la Muraille. À la tombée de la nuit, les légions se mettent en marche. À Gridania, à Ul'dah et à Limsa, les conseils apprennent que leur champion a déclenché une guerre en leur nom, et personne ne peut affirmer le contraire, puisque vous êtes là, suspendu.",
+          "Plus bas, dans l'obscurité des galeries, vos amis cherchent toujours le Griffon, pour lui parler de paix."
+        ],
+        "title": "L'étendard de la Muraille",
+        "reason": "Le Griffon vous a pendu à la Muraille aux couleurs de l'Alliance"
+      },
+      "zh": {
+        "background": [
+          "巴埃萨长城是帝国为了把阿拉米格与艾欧泽亚隔开而修建的，而艾欧泽亚一直满足于待在自己这一侧。铁面公卿不满足。这位戴着面具的阿拉米格解放军首领，打算不管同盟愿不愿意，都要把它拖进自己的战争。今天早上，他的战士们穿着大国防联军的军服攻打长城。从远处看，这和艾欧泽亚出兵进攻一模一样。这正是他要的效果。",
+          "你的同伴们进了长城底下的地道，去找他谈判，并不知道地面上发生了什么。阿尔菲诺追了过去。你走的是最快的路，沿着城墙正面一路往上，穿过帝国的机械。现在你站在烟雾弥漫的长城顶上，铁面公卿拔剑等着你，那张铁面具正朝着你。"
+        ],
+        "defeat": [
+          "他打起来像一个已经一无所有、并且早已接受了这一点的人。闪光粉刺得你睁不开眼，刀剑如雨落下，一道铁枷箍住你的肩膀，让你在他出手时动弹不得。他并不残忍，只是快。你倒下后，他在你身边站了一会儿，在面具后面粗重地喘着气。“我希望来的是你。”他说。你不明白他的意思。",
+          "一个钟头后你明白了。他的战士剥下你的铠甲，给你套上大国防联军的罩袍，用一条织着三国颜色的腰带勒紧，脖子上挂一面撕破的艾欧泽亚军旗。接着他们把你抬到长城靠帝国的一侧，就在帝国军阵地看得一清二楚的地方，用绳子把你从城垛上慢慢放下去，好让每一架望远镜都能找到你。",
+          "帝国的斥候认得你的脸。他们照实回报：光之战士穿着同盟的颜色，出现在长城上。入夜之前，军团开拔了。格里达尼亚、乌尔达哈、利姆萨的议会都听说，他们的英雄以他们的名义挑起了战争。谁也无法辩解说不是这样，因为你就挂在那里。",
+          "下方漆黑的地道里，你的同伴们还在寻找铁面公卿，想跟他谈和平。"
+        ],
+        "title": "长城上的旗帜",
+        "reason": "铁面公卿让你穿上同盟的颜色挂在长城上，好挑起他的战争"
+      }
+    }
+  },
+  {
+    "battles": [2147549232],
+    "note": "Baelsar's Wall - Boss 1: magitek predator, an imperial hunting machine on the lower ramparts",
+    "text": {
+      "en": {
+        "background": [
+          "The Griffin's fighters have the top of the Wall, but the Empire still has its foot. Gaius van Baelsar filled this fortress with war machines when he built it, and the ones that guard the lower ramparts have not been told about any truce. They are not interested in uniforms. They hunt whatever moves.",
+          "You are climbing as fast as you can, because your friends are in the tunnels below and do not know what is waiting above. On the first broad terrace something steps out of a hangar on four jointed legs, sniffs the air with a row of lenses, and turns its head toward you. The magitek predator was built to run down deserters in the hills. It lowers its body and its claws flex. It has found something to chase."
+        ],
+        "defeat": [
+          "It is patient, the way a cat is patient. It lets you run, it lets you hide behind crates, it lets you think the missiles have missed, and then its claw comes around the corner. You fight it on the terrace and lose; you fight it on the stairs and lose more quickly. At last it pins you under one foot, examines you with its lenses, and decides you are the right size.",
+          "It carries you home. A predator always brings its catch home, and home is the hangar door of the Imperial garrison at the foot of the Wall. It trots there with you dangling from its jaws, sets you down on the threshold, and sits back on its haunches, expecting praise. The soldiers come out to look. “What has it brought now?” One of them pats its flank. Another goes to fetch a sack.",
+          "The garrison is delighted. You are the best thing it has caught since a mule. They write it up for the logbook, with a sketch, and the predator gets an extra ration of oil. Your gear is sorted on a table in the mess and raffled among the men. The winner of your boots wears them on duty for a week, and makes a point of standing on the parapet in them.",
+          "From then on, every time the predator goes out, the soldiers bet on what it will bring back. Nobody bets on you twice. Nobody needs to."
+        ],
+        "title": "What the Machine Dragged In",
+        "reason": "The magitek predator carried you home like a cat with a bird"
+      },
+      "ja": {
+        "background": [
+          "長城の頂は鉄仮面の戦士たちが押さえたが、その足元はまだ帝国のものだ。築いたときにガイウス・ヴァン・バエサルがこの要塞に詰め込んだ戦闘機械は、下層の城壁を守り続けている。停戦の話など聞かされていない。軍装にも興味はない。動くものなら何でも狩るのだ。",
+          "あなたは全力で上っていた。仲間は地下道にいて、上で何が待っているのかを知らない。最初の広いテラスで、格納庫から何かが歩み出た。関節のある四本脚。並んだレンズで空気の匂いを嗅ぐようにして、頭をあなたへ向ける。魔導プレデターは、山中の脱走兵を追い詰めるために造られた機械だ。体を低くし、鉤爪を曲げ伸ばしする。追いかけるものを、見つけたのだ。"
+        ],
+        "defeat": [
+          "猫のように辛抱強かった。走らせ、木箱の陰に隠れさせ、ミサイルが外れたと思わせておいて、角の向こうから鉤爪が来る。テラスで戦って負け、階段で戦ってもっと早く負けた。とうとう片足で押さえつけられ、レンズで眺め回され、ちょうどいい大きさだと判断された。",
+          "家へ持って帰るのだ。狩りをする獣は獲物を必ず家に持ち帰る。そしてこの機械の家とは、長城の麓にある帝国軍駐屯地の格納庫の扉だった。あなたを顎からぶら下げたまま小走りで運び、戸口に下ろし、後ろ脚で座って褒めてもらうのを待つ。兵士たちが見に出てきた。「今度は何を持ってきた？」ひとりが機体の脇腹を叩いてやる。もうひとりは、袋を取りに行った。",
+          "駐屯地は大喜びだった。騾馬以来の大物だ。日誌にはスケッチつきで記録され、プレデターには油が一杯余分に与えられた。装備は食堂の卓に並べられ、兵士たちのくじ引きの景品になった。靴を当てた者は一週間それを履いて勤務につき、わざわざ胸壁の上に立って見せた。",
+          "それからは、プレデターが出かけるたび、兵士たちは何を持って帰るか賭けるようになった。あなたに二度賭ける者はいない。賭ける必要もない。"
+        ],
+        "title": "機械の獲物",
+        "reason": "魔導プレデターに猫の獲物のように咥えられ、駐屯地へ持ち帰られた"
+      },
+      "de": {
+        "background": [
+          "Die Krone des Walls haben die Kämpfer des Greifen, aber seinen Fuß hält noch das Kaiserreich. Gaius van Baelsar hat diese Festung beim Bau mit Kriegsmaschinen gefüllt, und denen, die die unteren Wälle bewachen, hat niemand etwas von einer Waffenruhe gesagt. Uniformen kümmern sie nicht. Sie jagen alles, was sich bewegt.",
+          "Du kletterst, so schnell du kannst, denn deine Freunde sind in den Tunneln und wissen nicht, was oben auf sie wartet. Auf der ersten breiten Terrasse tritt etwas auf vier gelenkigen Beinen aus einem Hangar, wittert mit einer Reihe von Linsen und dreht dir den Kopf zu. Der Magitek-Prädator wurde gebaut, um Deserteure in den Bergen zu hetzen. Er duckt sich, und seine Klauen spannen sich. Er hat etwas zum Jagen gefunden."
+        ],
+        "defeat": [
+          "Er ist geduldig, wie eine Katze geduldig ist. Er lässt dich laufen, er lässt dich hinter Kisten verstecken, er lässt dich glauben, die Raketen hätten dich verfehlt, und dann kommt seine Klaue um die Ecke. Du kämpfst auf der Terrasse und verlierst, du kämpfst auf der Treppe und verlierst schneller. Schließlich drückt er dich mit einem Fuß nieder, mustert dich mit seinen Linsen und befindet, dass du die richtige Größe hast.",
+          "Er trägt dich nach Hause. Ein Jäger bringt seine Beute immer heim, und sein Heim ist das Hangartor der kaiserlichen Garnison am Fuß des Walls. Mit dir zwischen den Kiefern trabt er dorthin, legt dich auf die Schwelle und setzt sich auf die Hinterläufe, in Erwartung eines Lobs. Die Soldaten kommen heraus, um nachzusehen. „Was hat er denn jetzt wieder angeschleppt?“ Einer klopft ihm die Flanke. Ein anderer holt einen Sack.",
+          "Die Garnison ist begeistert. Seit dem Maultier hat er nichts Besseres gefangen. Man trägt es mit einer Skizze ins Logbuch ein, und der Prädator bekommt eine Extraportion Öl. Deine Ausrüstung wird in der Kantine auf einem Tisch sortiert und unter den Männern verlost. Wer deine Stiefel gewinnt, trägt sie eine Woche lang im Dienst und stellt sich damit demonstrativ auf die Brustwehr.",
+          "Von da an wetten die Soldaten jedes Mal, wenn der Prädator ausrückt, darauf, was er heimbringt. Zweimal setzt niemand auf dich. Das muss auch keiner."
+        ],
+        "title": "Was die Maschine anschleppte",
+        "reason": "Der Prädator trug dich heim wie eine Katze ihren Vogel"
+      },
+      "fr": {
+        "background": [
+          "Les combattants du Griffon tiennent le sommet de la Muraille, mais l'Empire en tient encore le pied. Gaius van Baelsar a rempli cette forteresse d'engins de guerre en la bâtissant, et l'on n'a parlé d'aucune trêve à ceux qui gardent les remparts inférieurs. Les uniformes ne les intéressent pas. Ils chassent tout ce qui bouge.",
+          "Vous grimpez aussi vite que possible, car vos amis sont dans les galeries et ignorent ce qui les attend en haut. Sur la première grande terrasse, une chose sort d'un hangar sur quatre pattes articulées, flaire l'air d'une rangée de lentilles et tourne la tête vers vous. Le prédateur magitek a été conçu pour traquer les déserteurs dans les collines. Il s'aplatit, et ses griffes se tendent. Il a trouvé de quoi chasser."
+        ],
+        "defeat": [
+          "Il est patient, comme un chat est patient. Il vous laisse courir, vous cacher derrière des caisses, croire que les missiles vous ont manqué, et puis sa griffe surgit au coin. Vous le combattez sur la terrasse et perdez ; vous le combattez dans l'escalier et perdez plus vite. Il finit par vous clouer sous une patte, vous examine de ses lentilles et décide que vous avez la bonne taille.",
+          "Il vous ramène à la maison. Un chasseur rapporte toujours sa prise, et sa maison, c'est la porte du hangar de la garnison impériale, au pied de la Muraille. Il y trottine en vous tenant entre ses mâchoires, vous dépose sur le seuil et s'assoit sur son arrière-train, en attendant les compliments. Les soldats sortent voir. « Qu'est-ce qu'il nous rapporte encore ? » L'un lui tapote le flanc. Un autre va chercher un sac.",
+          "La garnison est ravie. C'est sa plus belle prise depuis une mule. On la consigne au registre, croquis à l'appui, et le prédateur a droit à une ration d'huile supplémentaire. Votre équipement est trié sur une table du réfectoire et tiré au sort entre les hommes. Celui qui gagne vos bottes les porte une semaine durant pendant son service, en prenant soin de se montrer avec sur le parapet.",
+          "Depuis, chaque fois que le prédateur sort, les soldats parient sur ce qu'il va rapporter. Personne ne parie deux fois sur vous. Personne n'en a besoin."
+        ],
+        "title": "Ce que la machine a rapporté",
+        "reason": "Le prédateur magitek vous a rapporté au camp comme un chat son oiseau"
+      },
+      "zh": {
+        "background": [
+          "长城的顶端被铁面公卿的战士们占了，墙脚却还在帝国手里。盖乌斯·范·巴埃萨修建这座要塞时，往里面塞满了战争机械，守卫下层城墙的那些，谁也没跟它们说过什么停火。它们不在乎军服，只要会动就追。",
+          "你拼命往上爬，因为同伴们还在地道里，不知道上面有什么在等着他们。在第一层宽阔的平台上，一个东西迈着四条带关节的腿从机库里走出来，用一排镜头嗅了嗅空气，把头转向了你。魔导猎手是造来在山里追捕逃兵的。它压低身子，利爪一张一合。它找到可以追的东西了。"
+        ],
+        "defeat": [
+          "它很有耐心，就像猫那样有耐心。它让你跑，让你躲到箱子后面，让你以为导弹打偏了，然后它的爪子就从拐角伸了过来。你在平台上跟它打，输了；在楼梯上跟它打，输得更快。最后它一只脚把你按住，用镜头把你打量一番，判定你大小正合适。",
+          "它把你叼回了家。猎手总要把猎物带回家，而它的家，就是长城脚下帝国驻军的机库大门。它叼着晃晃悠悠的你一路小跑过去，把你放在门槛上，然后蹲坐下来，等着被夸奖。士兵们出来看。“这回又叼来了什么？”一个人拍了拍它的侧身，另一个去拿麻袋了。",
+          "驻军上下高兴坏了，这是它自从叼回一头骡子以来最好的收获。他们把这件事连同一幅速写记进了值勤日志，魔导猎手还多分到一份机油。你的装备摆在食堂的桌子上分了类，在士兵当中抽签分掉。抽中你靴子的那个人穿着它值了一个星期的勤，还特意站到城垛上让大家看。",
+          "从那以后，魔导猎手每次出动，士兵们都要打赌它会叼回什么。没有人第二次押你，也用不着押。"
+        ],
+        "title": "机器叼回来的东西",
+        "reason": "魔导猎手像猫叼鸟一样把你叼回驻地，赢得一份额外的机油"
+      }
+    }
+  },
+  {
+    "battles": [2147614768],
+    "note": "Baelsar's Wall - Boss 2: armored weapon, a warmachina built in the Wall's own factories, with a sensory jammer",
+    "text": {
+      "en": {
+        "background": [
+          "Halfway up, the Wall stops being a wall and becomes a factory. Gaius did not only garrison this fortress; he built his machines inside it, and the workshops are still running, with nobody at the benches. Conveyor belts carry plates of steel past you toward something being assembled in the dark.",
+          "It is finished. The armored weapon rolls out of its bay on treads, a warmachina that can take a pilot or do without one, and today it is doing without. Its sensor array turns toward you with a click. Somewhere overhead the Griffin's men are fighting, and somewhere below your friends are walking into it. The machine fires a ranging shot, adjusts, and settles its whole weight forward."
+        ],
+        "defeat": [
+          "The jammer is the worst of it. For a few seconds at a time, every motion you make is punished: lift a hand and it burns, take a step and it burns, breathe too deeply and it burns. The machine does not need to aim at you then. It only needs to wait until you move. You learn to stand still. Then it fires anyway.",
+          "When you are down, it leaves the jammer on. Then it rolls away to its bay and goes to sleep with one sensor open. You lie there for an hour, and every twitch costs you. The Imperial technicians who come to service it find you on the floor, not moving, eyes open, and understand at once. It becomes a game.",
+          "They call it Hold Still. They stand you up against the bay wall. They put an apple on your head. They tickle you with a feather, and see who can make you flinch, and the machine's sensor clicks each time and the jammer bites. The winner gets the day off. Your armor hangs on a hook as the prize board. Your weapon is used to prop the bay door.",
+          "You become very, very good at keeping still. It is the one skill anyone on the Wall will ever credit you with. When word of it reaches the Alliance, someone suggests they put you on guard duty."
+        ],
+        "title": "Hold Still",
+        "reason": "The armored weapon's jammer taught you to stand still, and the crews played"
+      },
+      "ja": {
+        "background": [
+          "半ばまで上ると、長城は城壁であることをやめ、工場になる。ガイウスはこの要塞に兵を置いただけでなく、中で機械を造らせていた。工房は今も動いている。作業台には誰もいないのに。ベルトが鋼板を運んでいき、その先の暗がりで、何かが組み上げられている。",
+          "それは、もう出来上がっていた。アームドウェポンが無限軌道を軋ませて格納区画から出てくる。操縦士を乗せることも、乗せずに動くこともできる戦闘機械で、今日は乗せていない。感知器がかちりとあなたに向いた。頭上のどこかでは鉄仮面の手勢が戦い、足下のどこかでは、仲間がそこへ向かって歩いている。機械は試射を一発放ち、照準を直し、全重量を前へ傾けた。"
+        ],
+        "defeat": [
+          "一番ひどいのは妨害装置だった。数秒のあいだ、どんな動きも罰せられる。手を上げれば灼け、一歩踏み出せば灼け、深く息を吸えば灼ける。そのあいだ機械はあなたを狙う必要もない。動くのを待つだけでいい。あなたはじっとしていることを覚えた。すると、構わず撃たれた。",
+          "倒れたあとも、妨害装置は入れっぱなしにされた。機械は格納区画に戻り、感知器をひとつ開けたまま眠りにつく。あなたは一時間そこに倒れていた。ぴくりと動くたび、代償を払う。整備に来た帝国の技師たちが、目を開けたまま動かないあなたを見つけ、たちまち察した。遊びが始まった。",
+          "遊びの名は「動くな」。あなたを区画の壁に立たせ、頭に林檎を載せ、羽根でくすぐり、誰が先にびくりとさせられるか競う。そのたびに感知器がかちりと鳴り、妨害装置が噛みついた。勝った者は一日休める。鎧は賞品掲示板として鉤に吊るされ、武器は区画の扉のつっかえ棒に使われた。",
+          "あなたは、じっとしていることにかけては、とてつもない腕前になった。長城の誰もが認める、あなたの唯一の技能だ。その噂が同盟軍にまで届くと、誰かが、見張り番にでもすればいいと言った。"
+        ],
+        "title": "動くな",
+        "reason": "妨害装置で動けなくされ、技師たちの「動くな」遊びの的にされた"
+      },
+      "de": {
+        "background": [
+          "Auf halber Höhe hört der Wall auf, ein Wall zu sein, und wird zur Fabrik. Gaius hat diese Festung nicht nur bemannt, er hat seine Maschinen auch darin bauen lassen, und die Werkstätten laufen noch, obwohl niemand an den Werkbänken sitzt. Förderbänder tragen Stahlplatten an dir vorbei, zu etwas hin, das im Dunkeln zusammengesetzt wird.",
+          "Es ist fertig. Die Panzerwaffe rollt auf Ketten aus ihrem Stellplatz, eine Kriegsmaschine, die einen Piloten aufnehmen oder ohne ihn auskommen kann, und heute kommt sie ohne aus. Ihre Sensoren schwenken mit einem Klicken zu dir. Irgendwo über dir kämpfen die Leute des Greifen, irgendwo unter dir laufen deine Freunde mitten hinein. Die Maschine gibt einen Probeschuss ab, korrigiert und verlagert ihr ganzes Gewicht nach vorn."
+        ],
+        "defeat": [
+          "Der Störsender ist das Schlimmste. Für ein paar Sekunden wird jede Bewegung bestraft: Hebst du die Hand, brennt es, machst du einen Schritt, brennt es, atmest du zu tief, brennt es. Die Maschine muss dann nicht einmal zielen. Sie muss nur warten, bis du dich rührst. Du lernst, stillzustehen. Dann schießt sie trotzdem.",
+          "Als du am Boden liegst, lässt sie den Störsender an. Dann rollt sie zurück an ihren Platz und schläft mit einem offenen Sensor ein. Eine Stunde liegst du da, und jedes Zucken kostet dich. Die kaiserlichen Techniker, die zur Wartung kommen, finden dich reglos auf dem Boden, mit offenen Augen, und begreifen sofort. Es wird ein Spiel daraus.",
+          "Es heißt „Stillhalten“. Sie stellen dich an die Wand des Stellplatzes. Sie legen dir einen Apfel auf den Kopf. Sie kitzeln dich mit einer Feder und schauen, wer dich zum Zucken bringt, und jedes Mal klickt der Sensor, und der Störsender beißt zu. Wer gewinnt, hat einen Tag frei. Deine Rüstung hängt als Preistafel an einem Haken. Deine Waffe hält das Tor offen.",
+          "Im Stillhalten wirst du sehr, sehr gut. Es ist die einzige Fähigkeit, die dir auf dem Wall jemals irgendwer zugesteht. Als die Kunde davon die Allianz erreicht, schlägt jemand vor, dich zum Wachdienst einzuteilen."
+        ],
+        "title": "Stillhalten",
+        "reason": "Der Störsender lehrte dich Stillhalten, und die Techniker spielten mit dir"
+      },
+      "fr": {
+        "background": [
+          "À mi-hauteur, la Muraille cesse d'être une muraille et devient une usine. Gaius n'a pas seulement mis une garnison dans cette forteresse ; il y a fait construire ses machines, et les ateliers tournent encore, sans personne aux établis. Des tapis roulants emportent devant vous des plaques d'acier vers une chose que l'on assemble dans le noir.",
+          "Elle est terminée. L'arme blindée sort de sa baie sur ses chenilles, une machine de guerre qui peut accueillir un pilote ou s'en passer, et qui aujourd'hui s'en passe. Ses capteurs pivotent vers vous avec un déclic. Quelque part au-dessus, les hommes du Griffon se battent ; quelque part au-dessous, vos amis marchent droit vers eux. La machine tire un coup de réglage, corrige, et porte tout son poids vers l'avant."
+        ],
+        "defeat": [
+          "Le brouilleur est le pire. Pendant quelques secondes, chaque mouvement est puni : levez la main, cela brûle ; faites un pas, cela brûle ; respirez trop fort, cela brûle. La machine n'a même plus besoin de viser. Il lui suffit d'attendre que vous bougiez. Vous apprenez à rester immobile. Elle tire quand même.",
+          "Une fois que vous êtes à terre, elle laisse le brouilleur allumé. Puis elle regagne sa baie et s'endort, un capteur ouvert. Vous restez là une heure, et chaque frémissement se paie. Les techniciens impériaux venus faire l'entretien vous trouvent par terre, immobile, les yeux ouverts, et comprennent aussitôt. Cela devient un jeu.",
+          "On l'appelle « Pas bouger ». On vous adosse au mur de la baie. On vous pose une pomme sur la tête. On vous chatouille avec une plume pour voir qui vous fera tressaillir, et chaque fois le capteur claque et le brouilleur mord. Le gagnant a sa journée. Votre armure pend à un crochet en guise de tableau des lots. Votre arme sert à caler la porte.",
+          "L'immobilité devient votre grand art. C'est le seul talent que quiconque sur la Muraille vous reconnaîtra jamais. Quand la nouvelle parvient à l'Alliance, quelqu'un suggère de vous affecter aux tours de garde."
+        ],
+        "title": "Pas bouger",
+        "reason": "Le brouilleur de l'arme blindée vous a appris l'immobilité, pour le jeu"
+      },
+      "zh": {
+        "background": [
+          "爬到一半，长城便不再像城墙，而成了一座工厂。盖乌斯不光在这座要塞里驻了兵，还让人在里面制造机械，车间至今仍在运转，工作台前却一个人也没有。传送带载着一块块钢板从你身边经过，送往黑暗中某个正在组装的东西。",
+          "它已经组装好了。武装重甲碾着履带从机位里开出来。这是一台可以由驾驶员操纵、也可以自行作战的战争机械，今天它没有驾驶员。它的传感器咔哒一声转向了你。头顶某处，铁面公卿的手下正在交战；脚下某处，你的同伴们正一步步走进去。机器先打了一发试射，修正了一下，把全身的重量压向前方。"
+        ],
+        "defeat": [
+          "最可怕的是干扰装置。每次持续几秒钟，你做任何动作都会受到惩罚：抬手，烧；迈步，烧；吸气吸深了，也烧。那时机器连瞄准都不必，只要等你动就行了。你学会了站着不动。然后它照样开了火。",
+          "你倒下之后，它没有关掉干扰装置，而是开回自己的机位，睁着一只传感器睡着了。你在那里躺了一个钟头，每抽动一下都要付出代价。前来检修的帝国技师发现你一动不动地躺在地上，睁着眼睛，马上就明白了。于是这成了一种游戏。",
+          "游戏叫“别动”。他们把你靠在机位的墙上，在你头顶放一个苹果，拿羽毛挠你，比谁能先让你哆嗦一下。每次传感器一响，干扰装置就咬你一口。赢的人可以休一天假。你的铠甲挂在钩子上当了奖品牌，你的武器被拿来顶住了机位的门。",
+          "在站着不动这件事上，你练成了绝顶的本事。这是长城上的人唯一肯承认你会的技能。消息传到同盟那边，有人提议，不如派你去站岗。"
+        ],
+        "title": "别动",
+        "reason": "武装重甲的干扰装置让你学会了一动不动，技师们拿你玩了个够"
+      }
+    }
+  }
+]

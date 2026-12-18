@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549245
+    ],
+    "note": "Famous liberator of Doma; the Swallow's Compass, old temple in the Doman wilds; Otengu, tengu with a feather fan",
+    "text": {
+      "en": {
+        "title": "The Top of the Pine",
+        "reason": "Otengu carried you to the top of a tall pine and hung you there by your belt",
+        "background": [
+          "You are the Warrior of Light, the woman who helped free Doma. The Swallow's Compass is an old temple deep in the Doman wilds. Pilgrims say that yokai, the spirits of old stories, have taken it over and attack anyone who comes. You climb the stone steps to the first courtyard. Otengu lands in front of you. It is a tengu, a winged spirit with a long red nose and a great feather fan. If you lose, the pilgrims cannot pray here."
+        ],
+        "defeat": [
+          "Otengu waves its fan. A strong wind lifts you off your feet and throws you against the temple wall. It flies above you and drops sharp feathers. One hits your shoulder. You fall in the courtyard and cannot get up.",
+          "Otengu lands beside you and laughs. “In the old days, tengu carried away travellers who walked alone,” it says. “I will keep the old custom.” It takes your belt in its claws and flies up with you. You hang below it with your arms and legs swinging. It flies over the temple roof to the tallest pine tree on the hill.",
+          "Otengu hooks your belt over a thin branch at the very top of the pine. The branch bends under you. Your feet hang in the air, and the ground is far below. Each time the wind blows, the tree sways and you swing with it. Otengu sits on the next branch and fans you to make you swing more. A pilgrim on the steps below points up at you. Then Otengu flies back to the temple and leaves you hanging at the top of the tree."
+        ]
+      },
+      "ja": {
+        "title": "松のてっぺん",
+        "reason": "オオテングはあなたを高い松のてっぺんへ運び、ベルトで枝に引っかけた",
+        "background": [
+          "あなたはドマの解放を助けた光の戦士だ。ガンエン廟は、ドマの奥深い山にある古い寺だ。参拝者たちの話では、昔話の物の怪、妖異たちが寺を乗っ取り、来る者を襲うという。あなたは石段を登り、最初の中庭に着いた。目の前に、オオテングが降り立った。赤く長い鼻と大きな羽のうちわを持つ、翼の生えた天狗だ。負ければ、参拝者たちはここで祈れない。"
+        ],
+        "defeat": [
+          "オオテングがうちわをあおぐ。強い風があなたを持ち上げ、寺の壁に叩きつけた。天狗はあなたの上を飛び、鋭い羽を落とす。一本が肩に刺さった。あなたは中庭に倒れ、起き上がれない。",
+          "オオテングはあなたの横に降りて笑った。「昔、天狗は一人で歩く旅人をさらったものだ。古いしきたりを守ってやろう」。天狗はあなたのベルトを爪でつかみ、飛び上がった。あなたは手足をぶらぶらさせながら、その下にぶら下がる。天狗は寺の屋根を越え、丘で一番高い松の木まで飛んだ。",
+          "オオテングは、松の一番上の細い枝にあなたのベルトを引っかけた。枝があなたの重さでしなる。足は宙に浮き、地面ははるか下だ。風が吹くたびに木が揺れ、あなたも一緒に揺れる。天狗は隣の枝に座り、もっと揺れるようにうちわであおいだ。下の石段で、参拝者があなたを指さした。それからオオテングは寺へ飛んで帰り、あなたを木のてっぺんにぶら下げたまま残した。"
+        ]
+      },
+      "de": {
+        "title": "Ganz oben in der Kiefer",
+        "reason": "Otengu trug dich auf eine hohe Kiefer und hängte dich an deinem Gürtel auf",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Frau, die geholfen hat, Doma zu befreien. Der Kompass der Schwalbe ist ein alter Tempel tief in der Wildnis von Doma. Pilger sagen, dass Yokai, die Geister alter Geschichten, ihn übernommen haben und jeden angreifen, der kommt. Du steigst die Steinstufen zum ersten Hof hinauf. Otengu landet vor dir. Es ist ein Tengu, ein geflügelter Geist mit langer roter Nase und einem großen Federfächer. Verlierst du, können die Pilger hier nicht mehr beten."
+        ],
+        "defeat": [
+          "Otengu schwingt seinen Fächer. Ein starker Wind hebt dich hoch und wirft dich gegen die Tempelmauer. Es fliegt über dir und lässt scharfe Federn fallen. Eine trifft deine Schulter. Du fällst in den Hof und kommst nicht mehr hoch.",
+          "Otengu landet neben dir und lacht. „Früher haben Tengu Reisende fortgetragen, die allein unterwegs waren“, sagt es. „Ich halte mich an den alten Brauch.“ Es packt deinen Gürtel mit den Krallen und fliegt mit dir hoch. Du hängst unter ihm, Arme und Beine baumeln. Es fliegt über das Tempeldach zur höchsten Kiefer auf dem Hügel.",
+          "Otengu hängt deinen Gürtel an einen dünnen Ast ganz oben in der Kiefer. Der Ast biegt sich unter dir. Deine Füße hängen in der Luft, und der Boden ist weit unten. Jedes Mal, wenn der Wind weht, schwankt der Baum, und du schwankst mit. Otengu setzt sich auf den nächsten Ast und fächelt, damit du stärker schaukelst. Unten auf den Stufen zeigt ein Pilger zu dir hinauf. Dann fliegt Otengu zurück zum Tempel und lässt dich oben im Baum hängen."
+        ]
+      },
+      "fr": {
+        "title": "En haut du pin",
+        "reason": "Ô-tengu vous a pendue en haut d'un grand pin",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, la femme qui a aidé à libérer Doma. Le Compas de l'Hirondelle est un vieux temple au fond des terres sauvages de Doma. Les pèlerins disent que des yokai, les esprits des vieilles histoires, l'ont pris et attaquent tous ceux qui viennent. Vous montez les marches de pierre jusqu'à la première cour. Ô-tengu se pose devant vous. C'est un tengu, un esprit ailé au long nez rouge, avec un grand éventail de plumes. Si vous perdez, les pèlerins ne pourront plus prier ici."
+        ],
+        "defeat": [
+          "Ô-tengu agite son éventail. Un vent fort vous soulève et vous jette contre le mur du temple. Il vole au-dessus de vous et lâche des plumes tranchantes. L'une d'elles vous touche à l'épaule. Vous tombez dans la cour et vous ne pouvez plus vous relever.",
+          "Ô-tengu se pose à côté de vous et rit. « Autrefois, les tengu emportaient les voyageurs qui marchaient seuls, dit-il. Je vais garder la vieille coutume. » Il prend votre ceinture dans ses griffes et s'envole avec vous. Vous pendez sous lui, les bras et les jambes ballants. Il vole par-dessus le toit du temple jusqu'au plus grand pin de la colline.",
+          "Ô-tengu accroche votre ceinture à une fine branche, tout en haut du pin. La branche plie sous vous. Vos pieds pendent dans le vide, et le sol est très loin en bas. Chaque fois que le vent souffle, l'arbre se balance, et vous vous balancez avec lui. Ô-tengu s'assoit sur la branche voisine et vous évente pour vous faire balancer plus fort. Sur les marches, en bas, un pèlerin vous montre du doigt. Puis Ô-tengu repart vers le temple et vous laisse pendue en haut de l'arbre."
+        ]
+      },
+      "zh": {
+        "title": "松树顶上",
+        "reason": "大天狗把你带到高高的松树顶上，用你的腰带把你挂在树枝上",
+        "background": [
+          "你是光之战士，帮助解放了多玛。岩燕庙是多玛深山里的一座古庙。香客们说，传说里的妖怪占了这座庙，见人就袭击。你登上石阶，来到第一座院子。大天狗落在你面前。它是一个长着翅膀的天狗，鼻子又长又红，手里拿着一把大羽毛扇。你要是输了，香客们就不能再来这里上香。"
+        ],
+        "defeat": [
+          "大天狗扇动扇子，一阵大风把你吹起来，撞在庙墙上。它在你头顶飞着，撒下锋利的羽毛，有一根扎中了你的肩膀。你倒在院子里，爬不起来。",
+          "大天狗落在你身边，哈哈大笑。“从前，天狗会把独自走路的旅人抓走。”它说，“我来守守老规矩。”它用爪子抓住你的腰带，带着你飞了起来。你挂在它下面，手脚乱晃。它飞过庙顶，来到山上最高的一棵松树前。",
+          "大天狗把你的腰带挂在松树最顶上的一根细枝上。树枝被你压弯了。你的脚悬在半空，地面离你很远。风一吹，松树就摇，你也跟着晃。大天狗坐在旁边的树枝上，用扇子扇你，让你晃得更厉害。下面石阶上有个香客抬头指着你。然后大天狗飞回庙里，把你挂在树顶上不管了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614781
+    ],
+    "note": "Famous liberator of Doma; the Swallow's Compass, hidden valley behind the temple; Daidarabotchi, a giant",
+    "text": {
+      "en": {
+        "title": "Flicked Away",
+        "reason": "The giant flicked you away with his finger",
+        "background": [
+          "You are the Warrior of Light. You got down from the pine tree and went on through the Swallow's Compass. Behind the temple lies a hidden valley with a small lake. Daidarabotchi lives here. It is a giant from Doman legends, so tall that its feet made the lakes of the land. It sits by the water. If you lose, you cannot reach the master of the temple."
+        ],
+        "defeat": [
+          "Daidarabotchi stands up and stamps. The ground jumps, and you fall. It picks up a rock and throws it. You roll aside, but the next stamp throws you against a tree. You cannot get up.",
+          "Daidarabotchi bends down and looks at you closely. “What is this little thing?” it says. It picks you up between its thumb and finger and holds you in front of its eye. You kick in the air. “It moves,” it says. “A bug.”",
+          "Daidarabotchi puts you down on a flat rock. It bends its finger behind its thumb and flicks you. You fly across the valley and land in the grass. It walks over in two steps, picks you up and puts you back on the rock. It flicks you again, and this time you land in the lake. It fishes you out and dries you on its sleeve. Then it flicks you again. It wants to see how far you fly. It marks each landing place with a stick. After the twelfth flick it is bored. It leaves you where you fell and sits down by the lake again."
+        ]
+      },
+      "ja": {
+        "title": "指ではじかれて",
+        "reason": "ダイダラボッチはあなたを二本の指でつまみ、何度も指ではじき飛ばした",
+        "background": [
+          "あなたは光の戦士だ。松の木から降り、ガンエン廟の先へ進んだ。寺の裏には、小さな湖のある隠れた谷がある。ここにダイダラボッチが住んでいる。ドマの伝説に出てくる巨人で、その足跡がこの国の湖になったと言われるほど大きい。巨人は水辺に座っていた。負ければ、寺の主のところへは行けない。"
+        ],
+        "defeat": [
+          "ダイダラボッチが立ち上がって足を踏み鳴らした。地面がはね、あなたは転んだ。巨人は岩を拾って投げる。あなたは転がって避けたが、次の踏み鳴らしで木に叩きつけられた。あなたは起き上がれない。",
+          "ダイダラボッチはかがんで、あなたをじっと見た。「この小さいのは何だ」。巨人はあなたを親指と人差し指でつまみ上げ、目の前にかざした。あなたは宙で足をばたつかせる。「動いた。虫か」と巨人は言った。",
+          "ダイダラボッチはあなたを平らな岩の上に置いた。そして指を親指に引っかけ、あなたをはじいた。あなたは谷を飛び、草の上に落ちた。巨人は二歩で歩いてきて、あなたをつまみ、また岩の上に戻す。もう一度はじくと、今度は湖に落ちた。巨人はあなたを拾い上げ、袖でふいて乾かした。そしてまたはじく。どこまで飛ぶか見たいのだ。巨人は落ちた場所ごとに棒を立てて印をつけた。十二回はじいたところで、巨人は飽きた。あなたを落ちた場所に置いたまま、また湖のほとりに座った。"
+        ]
+      },
+      "de": {
+        "title": "Weggeschnippt",
+        "reason": "Der Riese schnippte dich mit dem Finger weg",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist von der Kiefer heruntergekommen und gehst weiter durch den Kompass der Schwalbe. Hinter dem Tempel liegt ein verborgenes Tal mit einem kleinen See. Hier lebt Daidarabotchi. Er ist ein Riese aus den Sagen von Doma, so groß, dass seine Fußspuren die Seen des Landes gemacht haben. Er sitzt am Wasser. Verlierst du, kommst du nicht zum Herrn des Tempels."
+        ],
+        "defeat": [
+          "Daidarabotchi steht auf und stampft. Der Boden springt, und du fällst hin. Er hebt einen Felsen auf und wirft ihn. Du rollst zur Seite, aber beim nächsten Stampfen fliegst du gegen einen Baum. Du kommst nicht mehr hoch.",
+          "Daidarabotchi beugt sich herunter und sieht dich genau an. „Was ist denn das kleine Ding?“, sagt er. Er nimmt dich zwischen Daumen und Finger und hält dich vor sein Auge. Du trittst in die Luft. „Es bewegt sich“, sagt er. „Ein Käfer.“",
+          "Daidarabotchi setzt dich auf einen flachen Felsen. Er legt einen Finger hinter den Daumen und schnippt dich weg. Du fliegst über das Tal und landest im Gras. Mit zwei Schritten ist er bei dir, hebt dich auf und setzt dich zurück auf den Felsen. Er schnippt wieder, und diesmal landest du im See. Er fischt dich heraus und trocknet dich an seinem Ärmel. Dann schnippt er dich wieder. Er will sehen, wie weit du fliegst. Jeden Landeplatz markiert er mit einem Stock. Nach dem zwölften Mal ist ihm langweilig. Er lässt dich liegen, wo du gefallen bist, und setzt sich wieder an den See."
+        ]
+      },
+      "fr": {
+        "title": "D'une pichenette",
+        "reason": "Le géant vous a envoyée valser d'une pichenette",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes descendue du pin et vous continuez à travers le Compas de l'Hirondelle. Derrière le temple se cache une vallée avec un petit lac. Daidarabotchi vit ici. C'est un géant des légendes de Doma, si grand que ses pas ont creusé les lacs du pays. Il est assis au bord de l'eau. Si vous perdez, vous n'atteindrez pas le maître du temple."
+        ],
+        "defeat": [
+          "Daidarabotchi se lève et frappe du pied. Le sol saute, et vous tombez. Il ramasse un rocher et le lance. Vous roulez de côté, mais le coup de pied suivant vous projette contre un arbre. Vous ne pouvez plus vous relever.",
+          "Daidarabotchi se penche et vous regarde de près. « Qu'est-ce que c'est que cette petite chose ? » dit-il. Il vous prend entre le pouce et l'index et vous tient devant son œil. Vous donnez des coups de pied dans le vide. « Ça bouge, dit-il. Un insecte. »",
+          "Daidarabotchi vous pose sur un rocher plat. Il plie un doigt derrière son pouce et vous donne une pichenette. Vous traversez la vallée en volant et vous tombez dans l'herbe. Il arrive en deux pas, vous ramasse et vous remet sur le rocher. Il vous envoie encore, et cette fois vous tombez dans le lac. Il vous repêche et vous sèche sur sa manche. Puis il recommence. Il veut voir jusqu'où vous volez. Il marque chaque endroit où vous tombez avec un bâton. Après la douzième pichenette, il s'ennuie. Il vous laisse là où vous êtes tombée et se rassoit au bord du lac."
+        ]
+      },
+      "zh": {
+        "title": "一指弹飞",
+        "reason": "巨人大太法师用两根手指捏起你，一次又一次把你弹飞",
+        "background": [
+          "你是光之战士。你从松树上下来，继续往岩燕庙里面走。庙后面藏着一座山谷，谷里有个小湖。大太法师住在这里。它是多玛传说里的巨人，个子高得连它的脚印都变成了湖。它正坐在湖边。你要是输了，就见不到这座庙的主人。"
+        ],
+        "defeat": [
+          "大太法师站起来跺了一脚，地面一跳，你摔倒了。它捡起一块石头扔过来。你滚到一边躲开，可它再一跺脚，你就被震飞，撞在一棵树上。你爬不起来。",
+          "大太法师弯下腰，仔细地看着你。“这个小东西是什么？”它说。它用拇指和食指把你捏起来，举到眼睛前面。你的脚在空中乱踢。“会动，”它说，“是只虫子。”",
+          "大太法师把你放在一块平平的石头上，用手指扣住拇指，一弹。你飞过山谷，掉在草地上。它走两步就到了，把你捏起来，放回石头上，又一弹。这次你掉进了湖里。它把你捞出来，用袖子擦干，接着再弹。它想看看你能飞多远，每次你落下的地方，它都插一根树枝做记号。弹到第十二次，它玩腻了。它把你丢在落下的地方，又回到湖边坐下。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483709
+    ],
+    "note": "Famous liberator of Doma; the Swallow's Compass, top shrine; Qitian Dasheng, the monkey king, writes on her face",
+    "text": {
+      "en": {
+        "title": "The Monkey King Was Here",
+        "reason": "The monkey king wrote his name on your face",
+        "background": [
+          "You are the Warrior of Light. You have passed the tengu and the giant and reached the top shrine of the Swallow's Compass. Here lives the master of the temple, Qitian Dasheng. He is a monkey king from Doman legends, who calls himself the Great Sage, Equal of Heaven. He can split into many copies of himself. He sits on the roof with his staff. If you lose, the yokai will keep the temple."
+        ],
+        "defeat": [
+          "Qitian Dasheng jumps down and splits into three monkeys. All three hit you with their staffs from different sides. You block one, and the other two strike your legs and your back. You fall on the shrine steps and cannot get up.",
+          "The three monkeys become one again. Qitian Dasheng squats next to you and scratches his head. “In the old story, the monkey king wrote his name on the hand of a god to show he had been there,” he says. “You are no god. But you will do.” He takes out a brush and a pot of black ink.",
+          "Qitian Dasheng holds your chin with one hand. With the other he writes on your face. He writes on your forehead, “The Great Sage, Equal of Heaven.” On your cheeks he writes, “was here.” He blows on the ink to dry it. Then he looks at it and adds the date on your chin. He calls the other monkeys to read it. They laugh and point. Then he carries you down the steps and sets you on a stone by the pilgrims' road, so that everyone who comes up can read his writing."
+        ]
+      },
+      "ja": {
+        "title": "大聖ここに来たる",
+        "reason": "セイテンタイセイはあなたの顔に墨で「斉天大聖ここに来たる」と書き、道端に置いた",
+        "background": [
+          "あなたは光の戦士だ。天狗と巨人を越え、ガンエン廟の一番上の社に着いた。ここに寺の主、セイテンタイセイが住んでいる。ドマの伝説に出てくる猿の王で、自分を「天に斉しい大聖」と呼んでいる。自分を何匹にも分けることができる。猿の王は棒を持って屋根に座っていた。負ければ、寺は妖異たちのものになったままだ。"
+        ],
+        "defeat": [
+          "セイテンタイセイは飛び降りて、三匹の猿に分かれた。三匹が別々の方向から棒であなたを打つ。一本を受け止めても、残りの二本が脚と背中を打った。あなたは社の石段に倒れ、起き上がれない。",
+          "三匹の猿は一匹に戻った。セイテンタイセイはあなたの横にしゃがみ、頭をかいた。「昔の話では、猿の王は神の手に自分の名前を書いて、来た印にしたそうだ。お前は神ではないが、まあいい」。猿の王は筆と黒い墨の壺を取り出した。",
+          "セイテンタイセイは片手であなたのあごを押さえ、もう片方の手であなたの顔に字を書いた。額には「斉天大聖」。両方のほおには「ここに来たる」。息を吹きかけて墨を乾かす。それから見直して、あごに日付を書き足した。猿の王はほかの猿たちを呼んで読ませた。猿たちは笑って指をさした。それから猿の王はあなたを石段の下まで運び、参拝者の通る道の脇の石に座らせた。登ってくる人がみな、その字を読めるように。"
+        ]
+      },
+      "de": {
+        "title": "Der Affenkönig war hier",
+        "reason": "Qitian Dasheng schrieb „Der Große Weise war hier“ mit Tinte auf dein Gesicht",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Tengu und den Riesen hinter dir gelassen und den obersten Schrein des Kompasses der Schwalbe erreicht. Hier wohnt der Herr des Tempels, Qitian Dasheng. Er ist ein Affenkönig aus den Sagen von Doma und nennt sich den Großen Weisen, der dem Himmel gleich ist. Er kann sich in viele Affen teilen. Er sitzt mit seinem Stab auf dem Dach. Verlierst du, behalten die Yokai den Tempel."
+        ],
+        "defeat": [
+          "Qitian Dasheng springt herunter und teilt sich in drei Affen. Alle drei schlagen dich von verschiedenen Seiten mit ihren Stäben. Du wehrst einen ab, und die anderen beiden treffen deine Beine und deinen Rücken. Du fällst auf die Stufen des Schreins und kommst nicht mehr hoch.",
+          "Die drei Affen werden wieder einer. Qitian Dasheng hockt sich neben dich und kratzt sich am Kopf. „In der alten Geschichte schrieb der Affenkönig seinen Namen auf die Hand eines Gottes, um zu zeigen, dass er dort gewesen war“, sagt er. „Du bist keine Göttin. Aber du reichst.“ Er holt einen Pinsel und einen Topf schwarze Tinte hervor.",
+          "Qitian Dasheng hält mit einer Hand dein Kinn. Mit der anderen schreibt er auf dein Gesicht. Auf deine Stirn schreibt er „Der Große Weise, dem Himmel gleich“. Auf deine Wangen schreibt er „war hier“. Er pustet, damit die Tinte trocknet. Dann sieht er es an und schreibt noch das Datum auf dein Kinn. Er ruft die anderen Affen, damit sie es lesen. Sie lachen und zeigen auf dich. Dann trägt er dich die Stufen hinunter und setzt dich auf einen Stein am Pilgerweg, damit jeder, der heraufkommt, seine Schrift lesen kann."
+        ]
+      },
+      "fr": {
+        "title": "Le roi singe est passé ici",
+        "reason": "Le roi singe a écrit son nom sur votre visage",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé le tengu et le géant, et vous atteignez le sanctuaire du sommet du Compas de l'Hirondelle. Ici vit le maître du temple, Qitian Dasheng. C'est un roi singe des légendes de Doma, qui se fait appeler le Grand Sage égal du Ciel. Il peut se diviser en plusieurs copies de lui-même. Il est assis sur le toit avec son bâton. Si vous perdez, les yokai garderont le temple."
+        ],
+        "defeat": [
+          "Qitian Dasheng saute en bas et se divise en trois singes. Tous les trois vous frappent avec leurs bâtons, de trois côtés. Vous en bloquez un, et les deux autres frappent vos jambes et votre dos. Vous tombez sur les marches du sanctuaire et vous ne pouvez plus vous relever.",
+          "Les trois singes redeviennent un seul. Qitian Dasheng s'accroupit à côté de vous et se gratte la tête. « Dans la vieille histoire, le roi singe a écrit son nom sur la main d'un dieu pour montrer qu'il était passé par là, dit-il. Vous n'êtes pas une déesse. Mais vous ferez l'affaire. » Il sort un pinceau et un pot d'encre noire.",
+          "Qitian Dasheng tient votre menton d'une main. De l'autre, il écrit sur votre visage. Sur votre front, il écrit « Le Grand Sage égal du Ciel ». Sur vos joues, il écrit « est passé ici ». Il souffle sur l'encre pour la sécher. Puis il regarde et ajoute la date sur votre menton. Il appelle les autres singes pour qu'ils la lisent. Ils rient et vous montrent du doigt. Ensuite, il vous porte en bas des marches et vous assoit sur une pierre au bord du chemin des pèlerins, pour que tous ceux qui montent puissent lire son écriture."
+        ]
+      },
+      "zh": {
+        "title": "大圣到此一游",
+        "reason": "齐天大圣用墨在你脸上写了“齐天大圣到此一游”，把你放在路边",
+        "background": [
+          "你是光之战士。你打败了天狗和巨人，来到岩燕庙最高处的神殿。这座庙的主人齐天大圣住在这里。他是多玛传说里的猴王，自称“齐天大圣”，能把自己变成好几只猴子。他拿着棍子坐在屋顶上。你要是输了，这座庙就还在妖怪手里。"
+        ],
+        "defeat": [
+          "齐天大圣跳下来，变成了三只猴子。三只猴子从三个方向用棍子打你。你挡住一根，另外两根打在你的腿上和背上。你倒在神殿的石阶上，爬不起来。",
+          "三只猴子又合成了一只。齐天大圣蹲在你旁边，挠了挠头。“老故事里，猴王在神的手上写下自己的名字，证明自己来过。”他说，“你不是神，不过也凑合。”他拿出一支毛笔和一罐黑墨。",
+          "齐天大圣一只手捏住你的下巴，另一只手在你脸上写字。他在你的额头上写“齐天大圣”，在你的两边脸颊上写“到此一游”。他吹了吹，让墨干掉。他看了看，又在你的下巴上添了日期。他叫别的猴子过来念。猴子们一边念一边笑，一边指着你。然后他把你背下石阶，放在香客上山的路边一块石头上坐着，让每个上山的人都能看到他写的字。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549247
+    ],
+    "note": "Famous liberator; the Burn, crystal wasteland in Othard; Hedetet, giant crystal scorpion",
+    "text": {
+      "en": {
+        "title": "Food for Later",
+        "reason": "Hedetet stung you still and dragged you into its burrow to keep as food",
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea and the Far East. The Burn is a dead land in Othard, burned long ago and now covered with crystal. Travellers have seen strange mist and lights there, and you have come to find out why. In a crystal gorge near the entrance lives Hedetet, a giant scorpion whose shell has turned to crystal. If you lose, you will never reach the mist."
+        ],
+        "defeat": [
+          "Hedetet runs at you on its many legs. You strike its claw, but the crystal shell is too hard. Its tail comes over its head and stings you in the shoulder. Your arm goes numb, then your legs. You fall on the crystal ground and cannot move.",
+          "Hedetet taps you with its claw. You cannot move your fingers. It taps you again and clicks its claws. Then it takes your ankle in one claw and drags you across the gorge. Your head bumps over the crystals. It pulls you into a hole in the rock.",
+          "Inside the hole lie the things it has caught before: two dried goats and a dead lizard. Hedetet pushes you into the row next to the goats. It stings you once more in the leg, so you stay still longer. “For the dry season,” it clicks. It pushes some crystal sand over your legs with its claws. It touches the goats, then the lizard, then you. Then it goes out and lies down in front of the hole, with its tail toward the opening."
+        ]
+      },
+      "ja": {
+        "title": "あとで食べる分",
+        "reason": "ヘデテトは毒であなたを動けなくし、食料として巣穴に引きずり込んだ",
+        "background": [
+          "あなたは光の戦士だ。エオルゼアでも東方でも名前を知られている。ザ・バーンはオサードにある死んだ土地だ。ずっと昔に焼かれ、今はクリスタルに覆われている。そこで奇妙な霧と光を見たという旅人がいて、あなたはそのわけを確かめに来た。入り口近くのクリスタルの谷には、ヘデテトが住んでいる。殻がクリスタルになった巨大なサソリだ。負ければ、霧のところまでは行けない。"
+        ],
+        "defeat": [
+          "ヘデテトがたくさんの脚で走ってくる。あなたがはさみを打っても、クリスタルの殻は硬すぎる。尾が頭の上から回ってきて、あなたの肩を刺した。腕がしびれ、それから脚もしびれた。あなたはクリスタルの地面に倒れ、動けない。",
+          "ヘデテトがはさみであなたをつつく。あなたは指も動かせない。もう一度つつき、はさみをカチカチ鳴らした。それからはさみで足首をつかみ、谷の向こうへ引きずっていく。頭がクリスタルの上でごつごつと当たる。ヘデテトはあなたを岩の穴の中へ引き込んだ。",
+          "穴の中には、前につかまえたものが並んでいる。干からびたヤギが二頭と、死んだトカゲが一匹だ。ヘデテトはあなたをヤギの横に押し込んで並べた。もっと長く動けないように、脚をもう一度刺す。「乾いた季節のぶんだ」とはさみを鳴らす。はさみでクリスタルの砂をあなたの脚にかけた。ヤギに触れ、トカゲに触れ、それからあなたに触れる。そして穴を出て、尾を入り口に向けて、その前に寝そべった。"
+        ]
+      },
+      "de": {
+        "title": "Vorrat für später",
+        "reason": "Hedetet lähmte dich mit seinem Stachel und zog dich als Vorrat in seinen Bau",
+        "background": [
+          "Du bist die Kriegerin des Lichts, bekannt in Eorzea und im Fernen Osten. Das Kargland ist ein totes Land in Othard, vor langer Zeit verbrannt und heute mit Kristall bedeckt. Reisende haben dort seltsamen Nebel und Lichter gesehen, und du bist gekommen, um herauszufinden, warum. In einer Kristallschlucht nahe dem Eingang lebt Hedetet, ein riesiger Skorpion, dessen Panzer zu Kristall geworden ist. Verlierst du, erreichst du den Nebel nie."
+        ],
+        "defeat": [
+          "Hedetet rennt auf seinen vielen Beinen auf dich zu. Du schlägst nach seiner Schere, aber der Kristallpanzer ist zu hart. Sein Schwanz kommt über den Kopf und sticht dich in die Schulter. Dein Arm wird taub, dann deine Beine. Du fällst auf den Kristallboden und kannst dich nicht bewegen.",
+          "Hedetet stupst dich mit der Schere an. Du kannst die Finger nicht bewegen. Es stupst dich noch einmal und klappert mit den Scheren. Dann packt es deinen Knöchel mit einer Schere und schleift dich durch die Schlucht. Dein Kopf schlägt über die Kristalle. Es zieht dich in ein Loch im Felsen.",
+          "In dem Loch liegen die Dinge, die es früher gefangen hat: zwei vertrocknete Ziegen und eine tote Echse. Hedetet schiebt dich in die Reihe neben die Ziegen. Es sticht dich noch einmal ins Bein, damit du länger still bleibst. „Für die Trockenzeit“, klappert es. Mit den Scheren schiebt es Kristallsand über deine Beine. Es berührt die Ziegen, dann die Echse, dann dich. Dann geht es hinaus und legt sich vor das Loch, den Schwanz zur Öffnung."
+        ]
+      },
+      "fr": {
+        "title": "Des provisions",
+        "reason": "Hedetet vous a traînée dans son terrier pour vous manger",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, connue en Éorzéa comme en Extrême-Orient. L'Escarre est une terre morte d'Othard, brûlée il y a longtemps et couverte aujourd'hui de cristal. Des voyageurs y ont vu une brume étrange et des lumières, et vous êtes venue savoir pourquoi. Dans une gorge de cristal près de l'entrée vit Hedetet, un scorpion géant dont la carapace est devenue du cristal. Si vous perdez, vous n'atteindrez jamais la brume."
+        ],
+        "defeat": [
+          "Hedetet court vers vous sur ses nombreuses pattes. Vous frappez sa pince, mais la carapace de cristal est trop dure. Sa queue passe au-dessus de sa tête et vous pique à l'épaule. Votre bras s'engourdit, puis vos jambes. Vous tombez sur le sol de cristal et vous ne pouvez plus bouger.",
+          "Hedetet vous touche avec sa pince. Vous ne pouvez pas bouger les doigts. Il vous touche encore et fait claquer ses pinces. Puis il prend votre cheville dans une pince et vous traîne à travers la gorge. Votre tête cogne sur les cristaux. Il vous tire dans un trou du rocher.",
+          "Dans le trou se trouvent les choses qu'il a attrapées avant : deux chèvres séchées et un lézard mort. Hedetet vous pousse dans la rangée, à côté des chèvres. Il vous pique encore une fois à la jambe, pour que vous restiez immobile plus longtemps. « Pour la saison sèche », claquent ses pinces. Il pousse du sable de cristal sur vos jambes. Il touche les chèvres, puis le lézard, puis vous. Ensuite il sort et se couche devant le trou, la queue tournée vers l'entrée."
+        ]
+      },
+      "zh": {
+        "title": "留着以后吃",
+        "reason": "赫德提特用毒刺让你动不了，把你拖进洞里当存粮",
+        "background": [
+          "你是光之战士，在艾欧泽亚和东方都很有名。终末焦土是奥萨德的一片死地，很久以前被烧过，现在到处是水晶。有旅人在那里看到奇怪的雾和光，你来查清楚原因。入口附近的水晶峡谷里住着赫德提特，一只壳已经变成水晶的巨大蝎子。你要是输了，就永远到不了那片雾。"
+        ],
+        "defeat": [
+          "赫德提特用许多条腿朝你跑过来。你砍它的钳子，可水晶壳太硬了。它的尾巴从头顶弯过来，刺中了你的肩膀。你的胳膊麻了，接着两条腿也麻了。你倒在水晶地上，动不了。",
+          "赫德提特用钳子碰了碰你。你连手指都动不了。它又碰了碰你，把钳子敲得咔咔响。然后它用一只钳子夹住你的脚踝，拖着你穿过峡谷，你的头在水晶上一路磕着。它把你拖进了岩石上的一个洞里。",
+          "洞里摆着它以前抓来的东西：两只晒干的山羊和一只死蜥蜴。赫德提特把你推到山羊旁边，跟它们排成一排。它又在你腿上刺了一下，让你动不了的时间更长。“留着旱季吃。”它的钳子咔咔响着。它用钳子把水晶沙扒到你的腿上。它碰碰山羊，碰碰蜥蜴，再碰碰你。然后它走出洞去，在洞口趴下，尾巴对着洞口。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614783
+    ],
+    "note": "Famous liberator; the Burn, old Allagan machine site; defective drone that wants a missing part",
+    "text": {
+      "en": {
+        "title": "The Missing Part",
+        "reason": "A broken drone forced you into a slot as a part",
+        "background": [
+          "You are the Warrior of Light. You got past Hedetet and went deeper into the Burn. Here old Allagan machines lie half buried in the crystal. One of them still moves: a defective drone, a broken guard machine with one arm that sparks. It has been trying to repair a big dead machine beside it for thousands of years. If you lose, you will not reach the source of the mist."
+        ],
+        "defeat": [
+          "The defective drone fires a crooked beam. It misses, then hits the ground at your feet and throws you back. It rolls over you on its wheels. Its sparking arm hits your chest. You fall against the dead machine and cannot get up.",
+          "The drone scans you with a flickering light. “Part found,” its voice says. “Part number: missing.” It looks at the dead machine. There is an empty slot in its side, the size of a small barrel. The drone takes you by the arm and pulls you to the slot.",
+          "The drone pushes your feet into the slot. Then it pushes your legs in. Your shoulders do not fit. It pushes harder. “Part does not fit. Applying force,” it says. It presses you in with its arm until your knees are at your chin. The big machine does not start. “Part defective,” it says. It pulls you out and turns you around. It tries again with your head first. That does not work either. It tries five ways. At last it leaves you half inside the slot with your legs sticking out, and it writes a note on the machine: “Part wrong. Order new part.”"
+        ]
+      },
+      "ja": {
+        "title": "足りない部品",
+        "reason": "壊れたドローンはあなたを部品にして、機械の空いた穴に押し込もうとした",
+        "background": [
+          "あなたは光の戦士だ。ヘデテトを越え、ザ・バーンのさらに奥へ進んだ。ここでは古いアラグの機械が、半分クリスタルに埋もれている。その一つがまだ動いていた。デフェクティブ・ドローンだ。片腕から火花の散る、壊れた警備機械だ。何千年もの間、隣にある大きな止まった機械を直そうとしている。負ければ、霧の出どころにはたどり着けない。"
+        ],
+        "defeat": [
+          "デフェクティブ・ドローンが曲がった光線を撃つ。一発ははずれ、次は足元に当たってあなたを吹き飛ばした。ドローンは車輪であなたの上を通り、火花の散る腕で胸を打つ。あなたは止まった機械に倒れかかり、起き上がれない。",
+          "ドローンはちらつく光であなたを調べた。「部品を発見。部品番号、欠番」と声が言う。ドローンは止まった機械を見た。機械の横に、小さなたるほどの大きさの空いた穴がある。ドローンはあなたの腕をつかみ、穴のところまで引っぱった。",
+          "ドローンはあなたの足を穴に押し込んだ。次に脚を押し込む。肩が入らない。ドローンはもっと強く押す。「部品が合わない。力を加える」。膝があごにつくまで、腕であなたを押し込んだ。大きな機械は動かない。「部品不良」とドローンは言った。あなたを引き出して向きを変え、今度は頭から入れてみる。それもだめだった。五通りの入れ方を試した。最後に、ドローンはあなたを脚が飛び出したまま半分穴に入れておき、機械に書き置きをした。「部品違い。新しい部品を注文」。"
+        ]
+      },
+      "de": {
+        "title": "Das fehlende Teil",
+        "reason": "Eine Drohne stopfte dich als Ersatzteil in ein Fach",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist an Hedetet vorbeigekommen und tiefer ins Kargland gegangen. Hier liegen alte allagische Maschinen halb im Kristall begraben. Eine davon bewegt sich noch: eine defekte Drohne, eine kaputte Wachmaschine mit einem Arm, der Funken sprüht. Seit Tausenden von Jahren versucht sie, eine große tote Maschine neben sich zu reparieren. Verlierst du, erreichst du die Quelle des Nebels nicht."
+        ],
+        "defeat": [
+          "Die defekte Drohne feuert einen schiefen Strahl. Er geht daneben, dann trifft der nächste den Boden vor deinen Füßen und wirft dich zurück. Sie rollt auf ihren Rädern über dich. Ihr funkensprühender Arm trifft deine Brust. Du fällst gegen die tote Maschine und kommst nicht mehr hoch.",
+          "Die Drohne tastet dich mit flackerndem Licht ab. „Teil gefunden“, sagt ihre Stimme. „Teilenummer: fehlt.“ Sie sieht die tote Maschine an. In ihrer Seite ist ein leeres Fach, so groß wie ein kleines Fass. Die Drohne packt dich am Arm und zieht dich zum Fach.",
+          "Die Drohne schiebt deine Füße in das Fach. Dann schiebt sie deine Beine hinein. Deine Schultern passen nicht. Sie drückt fester. „Teil passt nicht. Kraft wird angewendet“, sagt sie. Sie presst dich mit dem Arm hinein, bis deine Knie am Kinn sind. Die große Maschine springt nicht an. „Teil defekt“, sagt sie. Sie zieht dich heraus und dreht dich um. Sie versucht es mit dem Kopf voran. Das geht auch nicht. Sie probiert fünf Arten. Zuletzt lässt sie dich halb im Fach stecken, die Beine schauen heraus, und schreibt einen Zettel an die Maschine: „Falsches Teil. Neues Teil bestellen.“"
+        ]
+      },
+      "fr": {
+        "title": "La pièce manquante",
+        "reason": "Un drone a voulu vous caser dans une machine",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé Hedetet et vous allez plus loin dans l'Escarre. Ici, de vieilles machines allagoises sont à moitié enterrées dans le cristal. L'une d'elles bouge encore : un drone défectueux, une machine de garde cassée dont un bras lance des étincelles. Depuis des milliers d'années, il essaie de réparer une grande machine morte à côté de lui. Si vous perdez, vous n'atteindrez pas la source de la brume."
+        ],
+        "defeat": [
+          "Le drone défectueux tire un rayon tordu. Il vous manque, puis le suivant frappe le sol à vos pieds et vous rejette en arrière. Il roule sur vous avec ses roues. Son bras plein d'étincelles vous frappe la poitrine. Vous tombez contre la machine morte et vous ne pouvez plus vous relever.",
+          "Le drone vous scanne avec une lumière qui clignote. « Pièce trouvée, dit sa voix. Numéro de pièce : manquant. » Il regarde la machine morte. Sur son côté, il y a une fente vide, grande comme un petit tonneau. Le drone vous prend par le bras et vous tire jusqu'à la fente.",
+          "Le drone pousse vos pieds dans la fente. Puis il pousse vos jambes. Vos épaules ne passent pas. Il pousse plus fort. « La pièce ne rentre pas. Application de la force », dit-il. Il vous enfonce avec son bras jusqu'à ce que vos genoux touchent votre menton. La grande machine ne démarre pas. « Pièce défectueuse », dit-il. Il vous retire et vous retourne. Il essaie la tête la première. Cela ne marche pas non plus. Il essaie de cinq façons. Enfin, il vous laisse à moitié dans la fente, les jambes dehors, et il écrit un mot sur la machine : « Mauvaise pièce. Commander une nouvelle pièce. »"
+        ]
+      },
+      "zh": {
+        "title": "缺的零件",
+        "reason": "一台坏掉的无人机把你当成零件，硬往机器的空槽里塞",
+        "background": [
+          "你是光之战士。你打败了赫德提特，往终末焦土深处走去。这里有许多古代亚拉戈的机器，一半埋在水晶里。其中一台还在动，那是次品无人机，一台坏掉的警卫机器，一条胳膊不停地冒火花。几千年来，它一直想修好旁边一台不动的大机器。你要是输了，就找不到雾的源头。"
+        ],
+        "defeat": [
+          "次品无人机射出一道歪歪扭扭的光线，没打中。下一道打在你脚边，把你掀翻了。它用轮子从你身上碾过去，冒火花的胳膊打在你胸口。你倒在那台不动的大机器上，爬不起来。",
+          "无人机用一闪一闪的光扫描你。“发现零件。”它的声音说，“零件编号：缺失。”它看了看那台大机器。机器侧面有一个空槽，有小木桶那么大。无人机抓住你的胳膊，把你拉到空槽前面。",
+          "无人机把你的脚塞进槽里，再把你的腿塞进去。你的肩膀进不去。它更用力地推。“零件不匹配。施加压力。”它说。它用胳膊往里压，一直压到你的膝盖顶住下巴。大机器没有启动。“零件不合格。”它说。它把你拉出来，换了个方向，让你头朝里再塞一次，还是不行。它一共试了五种塞法。最后它让你半截身子卡在槽里，两条腿露在外面，在机器上贴了一张纸条：“零件错误。订购新零件。”"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483711
+    ],
+    "note": "Famous liberator; the Burn, the frozen hollow where the mist comes from; mist dragon",
+    "text": {
+      "en": {
+        "title": "The Dragon's Ice Block",
+        "reason": "The dragon froze you in ice and pushed it around",
+        "background": [
+          "You are the Warrior of Light. You have passed the crystal scorpion and the broken drone. At the bottom of the Burn you find the source of the strange mist: a hollow where the ground is covered with ice. A mist dragon lives here. Its body is made of cold mist, and it can freeze anything it breathes on. If you lose, the mist will keep spreading over the land."
+        ],
+        "defeat": [
+          "The mist dragon turns into mist and disappears. It comes back behind you and breathes frost on your back. Your armor freezes stiff. You slip on the ice, and its tail knocks you down. You cannot get up.",
+          "The mist dragon breathes on you again, slowly this time. The frost grows over your legs, your arms and your body. It covers your head. You are frozen into a block of ice. Only your eyes can move. The dragon walks around the block and taps it with its claw.",
+          "The mist dragon pushes the block with its nose. The block slides across the frozen floor and hits the wall. The dragon follows it and pushes it back with its tail. The block spins around, and you see the hollow turning past you. The dragon pushes it again and again, from one wall to the other. When the block cracks, it breathes more frost on it. After a long time it pushes the block into a corner and lies down in front of it. It will play again tomorrow."
+        ]
+      },
+      "ja": {
+        "title": "竜の氷のかたまり",
+        "reason": "ミストドラゴンはあなたを氷のかたまりに閉じ込め、凍った床の上で押して遊んだ",
+        "background": [
+          "あなたは光の戦士だ。クリスタルのサソリと壊れたドローンを越えた。ザ・バーンの底で、奇妙な霧の出どころを見つけた。地面が氷に覆われたくぼ地だ。ここにはミストドラゴンが住んでいる。冷たい霧でできた体を持ち、息を吹きかけたものを何でも凍らせる竜だ。負ければ、霧はこの土地に広がり続ける。"
+        ],
+        "defeat": [
+          "ミストドラゴンは霧に変わって消えた。あなたの後ろに現れ、背中に冷たい息を吹きかける。鎧が凍って固くなった。あなたは氷の上で足をすべらせ、竜の尾があなたを倒した。あなたは起き上がれない。",
+          "ミストドラゴンはもう一度、今度はゆっくりとあなたに息を吹きかけた。霜があなたの脚を、腕を、体を覆っていく。頭まで覆った。あなたは氷のかたまりの中に閉じ込められた。動くのは目だけだ。竜はかたまりの周りを歩き、爪でこつこつとたたいた。",
+          "ミストドラゴンは鼻先でかたまりを押した。かたまりは凍った床をすべり、壁にぶつかった。竜は追いかけ、今度は尾で押し返す。かたまりがくるくる回り、くぼ地の景色があなたの前を流れていく。竜は壁から壁へ、何度も何度も押した。かたまりにひびが入ると、また霜を吹きかける。長い時間がたってから、竜はかたまりを隅へ押しやり、その前に寝そべった。明日もまた遊ぶつもりだ。"
+        ]
+      },
+      "de": {
+        "title": "Der Eisblock des Drachen",
+        "reason": "Der Drache fror dich ein und schob den Eisblock",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du hast den Kristallskorpion und die kaputte Drohne hinter dir gelassen. Ganz unten im Kargland findest du die Quelle des seltsamen Nebels: eine Senke, deren Boden mit Eis bedeckt ist. Hier lebt ein Nebeldrache. Sein Körper besteht aus kaltem Nebel, und er kann alles einfrieren, was er anhaucht. Verlierst du, breitet sich der Nebel weiter über das Land aus."
+        ],
+        "defeat": [
+          "Der Nebeldrache wird zu Nebel und verschwindet. Er taucht hinter dir wieder auf und haucht Frost auf deinen Rücken. Deine Rüstung friert steif. Du rutschst auf dem Eis aus, und sein Schwanz wirft dich um. Du kommst nicht mehr hoch.",
+          "Der Nebeldrache haucht dich noch einmal an, diesmal langsam. Der Frost wächst über deine Beine, deine Arme und deinen Körper. Er bedeckt deinen Kopf. Du bist in einen Eisblock eingefroren. Nur deine Augen können sich bewegen. Der Drache geht um den Block herum und klopft mit der Kralle daran.",
+          "Der Nebeldrache schiebt den Block mit der Nase an. Der Block gleitet über den gefrorenen Boden und stößt an die Wand. Der Drache folgt und schiebt ihn mit dem Schwanz zurück. Der Block dreht sich, und du siehst die Senke an dir vorbeiziehen. Der Drache schiebt ihn immer wieder von einer Wand zur anderen. Wenn der Block einen Riss bekommt, haucht er neuen Frost darauf. Nach langer Zeit schiebt er den Block in eine Ecke und legt sich davor. Morgen will er wieder spielen."
+        ]
+      },
+      "fr": {
+        "title": "Le bloc de glace du dragon",
+        "reason": "Le dragon vous a gelée et a poussé le bloc de glace",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous avez dépassé le scorpion de cristal et le drone cassé. Au fond de l'Escarre, vous trouvez la source de la brume étrange : un creux dont le sol est couvert de glace. Un dragon des brumes vit ici. Son corps est fait de brume froide, et il peut geler tout ce qu'il touche de son souffle. Si vous perdez, la brume continuera de s'étendre sur le pays."
+        ],
+        "defeat": [
+          "Le dragon des brumes se change en brume et disparaît. Il revient derrière vous et souffle du givre sur votre dos. Votre armure gèle et devient raide. Vous glissez sur la glace, et sa queue vous renverse. Vous ne pouvez plus vous relever.",
+          "Le dragon des brumes souffle encore sur vous, lentement cette fois. Le givre pousse sur vos jambes, vos bras et votre corps. Il couvre votre tête. Vous êtes prise dans un bloc de glace. Seuls vos yeux peuvent bouger. Le dragon fait le tour du bloc et le tape avec sa griffe.",
+          "Le dragon des brumes pousse le bloc avec son nez. Le bloc glisse sur le sol gelé et heurte le mur. Le dragon le suit et le renvoie avec sa queue. Le bloc tourne, et vous voyez le creux défiler devant vous. Le dragon le pousse encore et encore, d'un mur à l'autre. Quand le bloc se fend, il souffle du givre dessus. Après longtemps, il pousse le bloc dans un coin et se couche devant. Il jouera encore demain."
+        ]
+      },
+      "zh": {
+        "title": "龙的冰块",
+        "reason": "雾龙把你冻进一块冰里，在结冰的地面上推来推去",
+        "background": [
+          "你是光之战士。你打败了水晶蝎子和坏掉的无人机。在终末焦土的最深处，你找到了怪雾的源头：一片地面结满冰的洼地。这里住着一条雾龙。它的身体是冰冷的雾，被它吹到的东西都会结冰。你要是输了，雾会继续在这片土地上扩散。"
+        ],
+        "defeat": [
+          "雾龙化成雾消失了。它在你身后出现，朝你的背上吹了一口寒气。你的铠甲冻得硬邦邦的。你在冰上滑了一下，它的尾巴把你扫倒了。你爬不起来。",
+          "雾龙又朝你吹气，这次吹得很慢。霜从你的腿上、胳膊上、身上长出来，一直盖住你的头。你被冻在了一块冰里，只有眼睛能动。雾龙绕着冰块走了一圈，用爪子敲了敲。",
+          "雾龙用鼻子推了一下冰块。冰块在结冰的地面上滑出去，撞到墙上。雾龙追过去，用尾巴把它推回来。冰块转着圈，洼地的景色从你眼前一圈圈转过去。雾龙从这面墙推到那面墙，推了一遍又一遍。冰块一裂开，它就再吹上一层霜。过了很久，它把冰块推到角落里，在前面趴下。它明天还要接着玩。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549246
+    ],
+    "note": "Famous liberator; Saint Mocianne's Arboretum (Hard), garden poisoned by mud; Nullchu, a mud flower",
+    "text": {
+      "en": {
+        "title": "Planted Up to the Neck",
+        "reason": "Nullchu planted you in the mud up to your neck and watered you every hour",
+        "background": [
+          "You are the Warrior of Light. Saint Mocianne's Arboretum is an old garden of rare plants. Poisoned mud has spread through it, and the plants have turned into monsters. The gardeners asked you to find where the mud comes from. In the first flowerbed waits Nullchu, a huge flower that grows out of the mud. Its petals drip with poison. If you lose, the whole garden will rot."
+        ],
+        "defeat": [
+          "Nullchu spits balls of mud at you. They stick to your legs and make you slow. Its roots come out of the ground and wrap around your ankles. It pulls, and you fall into the mud. You cannot get up.",
+          "Nullchu bends its head over you. “A new plant,” it says. “It needs a good bed.” Its roots dig a deep hole in the flowerbed, between the other flowers. They pull you into it feet first and stand you upright in the hole.",
+          "The roots push the mud back into the hole around you. The mud comes up to your chest, then to your neck. Only your head sticks out of the flowerbed. Nullchu puts a little wooden sign beside you. It says, “New plant. Do not step.” Then it fills its petals with muddy water and pours it over your head. “Grow,” it says. Every hour it comes back and waters you again. It pulls the weeds from around your face. When evening comes, it ties your hair to a stick so that you grow straight."
+        ]
+      },
+      "ja": {
+        "title": "首まで植えられて",
+        "reason": "ヌルチューはあなたを首まで泥に植え、一時間ごとに水をかけた",
+        "background": [
+          "あなたは光の戦士だ。聖モシャーヌ植物園は、珍しい植物を集めた古い庭園だ。そこに毒の泥が広がり、植物たちが魔物に変わってしまった。庭師たちに頼まれて、あなたは泥の出どころを探しに来た。最初の花壇でヌルチューが待っている。泥から生えた巨大な花で、花びらから毒がしたたっている。負ければ、庭園はすべて腐ってしまう。"
+        ],
+        "defeat": [
+          "ヌルチューが泥の玉を吐きかけてくる。泥が脚にくっつき、動きが遅くなる。地面から根が出てきて、あなたの足首に巻きついた。根に引っぱられ、あなたは泥の中に倒れた。起き上がれない。",
+          "ヌルチューはあなたの上に頭を傾けた。「新しい植物だ。いい寝床がいる」。ヌルチューの根が、ほかの花の間の花壇に深い穴を掘った。根はあなたを足から穴に引き込み、まっすぐに立たせた。",
+          "根が泥を穴に戻し、あなたの周りを埋めていく。泥は胸まで、それから首まで来た。花壇から出ているのは、あなたの頭だけだ。ヌルチューはあなたの横に小さな木の札を立てた。「新しい植物。踏むな」。それから花びらに泥水をためて、あなたの頭にかけた。「育て」とヌルチューは言った。一時間ごとに戻ってきて、また水をかける。顔の周りの雑草も抜いた。夕方になると、まっすぐ育つように、あなたの髪を棒に結びつけた。"
+        ]
+      },
+      "de": {
+        "title": "Bis zum Hals eingepflanzt",
+        "reason": "Nullchu pflanzte dich bis zum Hals in den Schlamm und goss dich jede Stunde",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Das Sankt Mocianne-Arboretum ist ein alter Garten mit seltenen Pflanzen. Giftiger Schlamm hat sich darin ausgebreitet, und die Pflanzen sind zu Monstern geworden. Die Gärtner haben dich gebeten herauszufinden, woher der Schlamm kommt. Im ersten Beet wartet Nullchu, eine riesige Blume, die aus dem Schlamm wächst. Von ihren Blütenblättern tropft Gift. Verlierst du, verrottet der ganze Garten."
+        ],
+        "defeat": [
+          "Nullchu spuckt Schlammkugeln nach dir. Sie bleiben an deinen Beinen kleben und machen dich langsam. Ihre Wurzeln kommen aus dem Boden und wickeln sich um deine Knöchel. Sie ziehen, und du fällst in den Schlamm. Du kommst nicht mehr hoch.",
+          "Nullchu beugt ihren Kopf über dich. „Eine neue Pflanze“, sagt sie. „Sie braucht ein gutes Beet.“ Ihre Wurzeln graben ein tiefes Loch ins Beet, zwischen die anderen Blumen. Sie ziehen dich mit den Füßen voran hinein und stellen dich aufrecht in das Loch.",
+          "Die Wurzeln schieben den Schlamm zurück ins Loch, um dich herum. Der Schlamm steigt bis zu deiner Brust, dann bis zum Hals. Nur dein Kopf schaut aus dem Beet. Nullchu stellt ein kleines Holzschild neben dich. Darauf steht: „Neue Pflanze. Nicht betreten.“ Dann füllt sie ihre Blütenblätter mit Schlammwasser und gießt es dir über den Kopf. „Wachse“, sagt sie. Jede Stunde kommt sie zurück und gießt dich wieder. Sie zupft das Unkraut um dein Gesicht. Am Abend bindet sie dein Haar an einen Stock, damit du gerade wächst."
+        ]
+      },
+      "fr": {
+        "title": "Plantée jusqu'au cou",
+        "reason": "Nullchu vous a plantée jusqu'au cou et vous arrose",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. L'Arboretum Sainte-Mocianne est un vieux jardin de plantes rares. Une boue empoisonnée s'y est répandue, et les plantes sont devenues des monstres. Les jardiniers vous ont demandé de trouver d'où vient la boue. Dans le premier parterre attend le nullchu, une fleur énorme qui pousse dans la boue. Du poison coule de ses pétales. Si vous perdez, tout le jardin pourrira."
+        ],
+        "defeat": [
+          "Le nullchu vous crache des boules de boue. Elles collent à vos jambes et vous ralentissent. Ses racines sortent du sol et s'enroulent autour de vos chevilles. Elles tirent, et vous tombez dans la boue. Vous ne pouvez plus vous relever.",
+          "Le nullchu penche sa tête au-dessus de vous. « Une nouvelle plante, dit-il. Il lui faut un bon lit. » Ses racines creusent un trou profond dans le parterre, entre les autres fleurs. Elles vous tirent dedans, les pieds en premier, et vous mettent debout dans le trou.",
+          "Les racines repoussent la boue dans le trou, autour de vous. La boue monte jusqu'à votre poitrine, puis jusqu'à votre cou. Seule votre tête dépasse du parterre. Le nullchu plante un petit panneau de bois à côté de vous. Il y est écrit : « Nouvelle plante. Ne pas marcher dessus. » Puis il remplit ses pétales d'eau boueuse et la verse sur votre tête. « Pousse », dit-il. Toutes les heures, il revient vous arroser. Il arrache les mauvaises herbes autour de votre visage. Le soir, il attache vos cheveux à un bâton pour que vous poussiez droite."
+        ]
+      },
+      "zh": {
+        "title": "种到脖子",
+        "reason": "泥口花把你种进泥里，只露出脑袋，每个钟头给你浇一次水",
+        "background": [
+          "你是光之战士。圣茉夏娜植物园是一座种满珍稀植物的古老园子。有毒的泥浆在园子里蔓延开来，植物都变成了怪物。园丁们请你找出泥浆是从哪里来的。在第一片花坛里等着你的是泥口花，一朵从泥里长出来的巨大的花，花瓣上滴着毒液。你要是输了，整座园子都会烂掉。"
+        ],
+        "defeat": [
+          "泥口花朝你吐泥球。泥粘在你腿上，让你的动作变慢。它的根从地下钻出来，缠住你的脚踝，一拉，你就摔进了泥里。你爬不起来。",
+          "泥口花把头弯到你上面。“一株新植物，”它说，“得给它一张好床。”它的根在花坛里别的花中间挖了一个深坑，把你脚朝下拉进坑里，让你直直地站在里面。",
+          "根把泥推回坑里，填在你周围。泥漫到你的胸口，又漫到你的脖子。花坛上只露着你的脑袋。泥口花在你旁边插了一块小木牌，上面写着：“新植物，请勿踩踏。”然后它用花瓣盛满泥水，浇在你头上。“快长大。”它说。每过一个钟头，它就回来给你浇一次水，还拔掉你脸旁边的杂草。到了傍晚，它把你的头发绑在一根木棍上，好让你长得直。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614782
+    ],
+    "note": "Famous liberator; Saint Mocianne's Arboretum (Hard), deeper garden; Lakhamu, the garden's old guardian golem",
+    "text": {
+      "en": {
+        "title": "Weeds on the Heap",
+        "reason": "Lakhamu threw you on the compost heap",
+        "background": [
+          "You are the Warrior of Light. You got out of the flowerbed and went deeper into Saint Mocianne's Arboretum. Here stands Lakhamu, a guardian made of earth and stone. The old gardeners built it to keep the garden clean. The poisoned mud has made it wild, and it now attacks every living thing that is not a plant. If you lose, you cannot reach the source of the mud."
+        ],
+        "defeat": [
+          "Lakhamu raises its stone arms and slams them on the ground. Earth bursts up under your feet and throws you into the air. You land hard, and its fist strikes your back. You fall between the garden beds and cannot get up.",
+          "Lakhamu looks down at you. “Weed,” it says. “Does not belong in the bed.” It takes you by the hair and pulls you up, and pulls you out of the bed. It shakes you, and mud falls off your boots. Then it carries you to the back of the garden.",
+          "In the back of the garden is the compost heap. It is a tall, wet pile of old leaves, rotten fruit and pulled weeds. Lakhamu throws you on top of it. Then it goes back to the beds and pulls more weeds. It brings them in its arms and drops them on you, one armful after another. It turns the heap with a fork so that you go under and the leaves come on top. It pours a bucket of old kitchen waste over the heap. Then it goes back to its work in the beds and does not look at the heap again."
+        ]
+      },
+      "ja": {
+        "title": "堆肥の山の雑草",
+        "reason": "番人ラハムはあなたを雑草として引き抜き、堆肥の山に放り投げた",
+        "background": [
+          "あなたは光の戦士だ。花壇から抜け出し、聖モシャーヌ植物園の奥へ進んだ。ここにラハムが立っている。土と石でできた番人だ。昔の庭師たちが、庭をきれいに保つために作った。毒の泥のせいで暴れるようになり、今では植物以外の生き物をすべて襲う。負ければ、泥の出どころにはたどり着けない。"
+        ],
+        "defeat": [
+          "ラハムが石の腕を振り上げ、地面に叩きつけた。足元の土がはじけ、あなたは空中へ放り上げられた。強く落ちたところへ、拳が背中を打つ。あなたは花壇と花壇の間に倒れ、起き上がれない。",
+          "ラハムはあなたを見下ろした。「雑草。花壇にあってはならない」。ラハムはあなたの髪をつかみ、花壇から引き抜いた。あなたを振ると、ブーツから泥が落ちた。それからラハムはあなたを庭の奥へ運んだ。",
+          "庭の奥には堆肥の山がある。古い葉や腐った果物や抜いた雑草が積まれた、高くて湿った山だ。ラハムはあなたをその上に放り投げた。それから花壇に戻り、もっと雑草を抜いた。腕いっぱいに抱えて戻り、あなたの上に落とす。何度も何度も。フォークで山をかき混ぜ、あなたが下に、葉が上になるようにした。古い台所のくずをバケツ一杯、山の上にあける。それから花壇の仕事に戻り、もう堆肥の山を見なかった。"
+        ]
+      },
+      "de": {
+        "title": "Unkraut auf dem Haufen",
+        "reason": "Lakhamu warf dich auf den Komposthaufen",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist aus dem Beet gekommen und gehst tiefer ins Sankt Mocianne-Arboretum. Hier steht Lakhamu, ein Wächter aus Erde und Stein. Die alten Gärtner haben ihn gebaut, um den Garten sauber zu halten. Der giftige Schlamm hat ihn wild gemacht, und jetzt greift er alles Lebende an, das keine Pflanze ist. Verlierst du, erreichst du die Quelle des Schlamms nicht."
+        ],
+        "defeat": [
+          "Lakhamu hebt seine Steinarme und schlägt sie auf den Boden. Unter deinen Füßen bricht die Erde auf und wirft dich in die Luft. Du landest hart, und seine Faust trifft deinen Rücken. Du fällst zwischen die Beete und kommst nicht mehr hoch.",
+          "Lakhamu sieht auf dich herab. „Unkraut“, sagt er. „Gehört nicht ins Beet.“ Er packt dich an den Haaren und zieht dich hoch, aus dem Beet heraus. Er schüttelt dich, und Schlamm fällt von deinen Stiefeln. Dann trägt er dich in den hinteren Teil des Gartens.",
+          "Hinten im Garten ist der Komposthaufen. Er ist ein hoher, nasser Haufen aus alten Blättern, faulem Obst und ausgerissenem Unkraut. Lakhamu wirft dich oben darauf. Dann geht er zurück zu den Beeten und reißt mehr Unkraut aus. Er bringt es in den Armen und wirft es auf dich, einen Armvoll nach dem anderen. Er wendet den Haufen mit einer Gabel, damit du nach unten kommst und die Blätter nach oben. Er schüttet einen Eimer alte Küchenabfälle darüber. Dann geht er zurück an seine Arbeit in den Beeten und sieht den Haufen nicht mehr an."
+        ]
+      },
+      "fr": {
+        "title": "Mauvaise herbe sur le tas",
+        "reason": "Lakhamu vous a jetée sur le tas de compost",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes sortie du parterre et vous allez plus loin dans l'Arboretum Sainte-Mocianne. Ici se tient Lakhamu, un gardien fait de terre et de pierre. Les anciens jardiniers l'ont construit pour garder le jardin propre. La boue empoisonnée l'a rendu sauvage, et il attaque maintenant tout ce qui vit et n'est pas une plante. Si vous perdez, vous n'atteindrez pas la source de la boue."
+        ],
+        "defeat": [
+          "Lakhamu lève ses bras de pierre et les abat sur le sol. La terre éclate sous vos pieds et vous lance en l'air. Vous retombez durement, et son poing vous frappe dans le dos. Vous tombez entre les parterres et vous ne pouvez plus vous relever.",
+          "Lakhamu vous regarde d'en haut. « Mauvaise herbe, dit-il. N'a rien à faire dans le parterre. » Il vous prend par les cheveux et vous arrache du sol, hors du parterre. Il vous secoue, et la boue tombe de vos bottes. Puis il vous porte au fond du jardin.",
+          "Au fond du jardin se trouve le tas de compost. C'est un tas haut et mouillé de vieilles feuilles, de fruits pourris et de mauvaises herbes arrachées. Lakhamu vous jette dessus. Puis il retourne aux parterres et arrache d'autres mauvaises herbes. Il les apporte dans ses bras et les laisse tomber sur vous, une brassée après l'autre. Il retourne le tas avec une fourche pour que vous passiez dessous et que les feuilles passent dessus. Il verse un seau de vieux déchets de cuisine sur le tas. Puis il retourne à son travail dans les parterres et ne regarde plus le tas."
+        ]
+      },
+      "zh": {
+        "title": "堆肥上的杂草",
+        "reason": "守卫拉哈穆把你当杂草拔起来，扔到了堆肥堆上",
+        "background": [
+          "你是光之战士。你从花坛里脱身，往圣茉夏娜植物园深处走去。这里站着拉哈穆，一个用泥土和石头做成的守卫。从前的园丁造了它，让它保持园子干净。有毒的泥浆让它发了狂，现在它攻击所有不是植物的活东西。你要是输了，就找不到泥浆的源头。"
+        ],
+        "defeat": [
+          "拉哈穆举起石头胳膊，砸在地上。你脚下的土炸开，把你抛到空中。你重重地摔下来，它的拳头又打在你背上。你倒在花坛之间，爬不起来。",
+          "拉哈穆低头看着你。“杂草，”它说，“不该长在花坛里。”它揪住你的头发，把你从花坛里拔了起来。它抖了抖你，泥从你的靴子上掉下来。然后它把你带到园子后面。",
+          "园子后面有一个堆肥堆，是一大堆湿漉漉的烂叶子、烂水果和拔下来的杂草。拉哈穆把你扔到上面。然后它回到花坛去，又拔了很多杂草，抱回来扔在你身上，一抱又一抱。它用叉子翻动堆肥，把你翻到下面，把叶子翻到上面。它又提来一桶厨房里的剩菜剩饭，倒在堆肥上。然后它回到花坛干活，再也没有看那堆肥一眼。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483710
+    ],
+    "note": "Famous liberator; Saint Mocianne's Arboretum (Hard), the rotting pool at the bottom; Tokkapchi, the mud monster that poisons the garden",
+    "text": {
+      "en": {
+        "title": "Swallowed and Spat Out",
+        "reason": "Tokkapchi swallowed you into its mud body and spat you out, again and again",
+        "background": [
+          "You are the Warrior of Light. You climbed off the compost heap and found the source of the poisoned mud at the bottom of Saint Mocianne's Arboretum. In a pool of black, stinking mud lives Tokkapchi. It is a huge monster made of rotting mud, with a wide mouth. Everything it touches rots. If you lose, the mud will keep flowing into the garden."
+        ],
+        "defeat": [
+          "Tokkapchi rises out of the pool and throws waves of mud at you. The mud fills your boots and pulls at your legs. It spits a stream of rotten water into your face. You cannot see. It swings its arm of mud, and you fall into the pool. You cannot get up.",
+          "Tokkapchi opens its wide mouth over you. It sucks you in. You are inside its body, in thick, warm mud. You cannot breathe. Then its body shakes. It spits you out onto the bank. “Bitter,” it says. “Too much armor.”",
+          "Tokkapchi pulls you back with its arm. It swallows you again, and this time it holds you longer. Again it spits you out, onto the bank. “Still bitter,” it says. It rolls you in the mud to make you softer. Then it swallows you a third time. Each time it spits you out, you are covered with more black mud, and the smell is worse. After the fifth time, it gives up. It pushes you into a corner of the pool and leaves you there, half in the mud, so that you can soften for tomorrow."
+        ]
+      },
+      "ja": {
+        "title": "飲み込まれては吐き出され",
+        "reason": "トカップチはあなたを泥の体に飲み込み、何度も吐き出した",
+        "background": [
+          "あなたは光の戦士だ。堆肥の山からはい出し、聖モシャーヌ植物園の底で毒の泥の出どころを見つけた。黒くて臭い泥の池に、トカップチが住んでいる。大きな口を持つ、腐った泥でできた巨大な魔物だ。触れたものはすべて腐る。負ければ、泥は庭へ流れ込み続ける。"
+        ],
+        "defeat": [
+          "トカップチが池から立ち上がり、泥の波をぶつけてくる。泥がブーツに入り、脚を引っぱる。腐った水を顔に吐きかけられ、何も見えない。泥の腕が振られ、あなたは池に落ちた。起き上がれない。",
+          "トカップチはあなたの上で大きな口を開けた。あなたは吸い込まれた。体の中の、どろりとした温かい泥の中だ。息ができない。そのとき魔物の体が震え、あなたは岸へ吐き出された。「苦い。鎧が多すぎる」とトカップチは言った。",
+          "トカップチは腕であなたを引き戻し、もう一度飲み込んだ。今度は長く口の中に入れておく。そしてまた岸へ吐き出した。「まだ苦い」。あなたをやわらかくするために、泥の中で転がす。それから三度目に飲み込んだ。吐き出されるたびに、あなたは黒い泥にまみれ、においはひどくなった。五回目で、トカップチはあきらめた。あなたを池の隅へ押しやり、明日までにやわらかくなるように、半分泥に沈めたままにしておいた。"
+        ]
+      },
+      "de": {
+        "title": "Verschluckt und ausgespuckt",
+        "reason": "Tokkapchi verschluckte dich und spuckte dich aus",
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du bist vom Komposthaufen geklettert und hast ganz unten im Sankt Mocianne-Arboretum die Quelle des giftigen Schlamms gefunden. In einem Becken aus schwarzem, stinkendem Schlamm lebt Tokkapchi. Es ist ein riesiges Monster aus faulendem Schlamm, mit einem breiten Maul. Alles, was es berührt, verfault. Verlierst du, fließt der Schlamm weiter in den Garten."
+        ],
+        "defeat": [
+          "Tokkapchi steigt aus dem Becken und wirft Schlammwellen nach dir. Der Schlamm füllt deine Stiefel und zieht an deinen Beinen. Es spuckt dir fauliges Wasser ins Gesicht. Du siehst nichts mehr. Es schwingt seinen Schlammarm, und du fällst ins Becken. Du kommst nicht mehr hoch.",
+          "Tokkapchi öffnet sein breites Maul über dir. Es saugt dich ein. Du steckst in seinem Körper, in dickem, warmem Schlamm. Du kannst nicht atmen. Dann zittert sein Körper. Es spuckt dich ans Ufer. „Bitter“, sagt es. „Zu viel Rüstung.“",
+          "Tokkapchi zieht dich mit dem Arm zurück. Es verschluckt dich wieder, und diesmal behält es dich länger. Wieder spuckt es dich ans Ufer. „Immer noch bitter“, sagt es. Es wälzt dich im Schlamm, damit du weicher wirst. Dann verschluckt es dich ein drittes Mal. Jedes Mal, wenn es dich ausspuckt, bist du mit mehr schwarzem Schlamm bedeckt, und der Gestank ist schlimmer. Nach dem fünften Mal gibt es auf. Es schiebt dich in eine Ecke des Beckens und lässt dich dort halb im Schlamm liegen, damit du bis morgen weich wirst."
+        ]
+      },
+      "fr": {
+        "title": "Avalée et recrachée",
+        "reason": "Tokkapchi vous a avalée et recrachée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous êtes descendue du tas de compost et vous avez trouvé la source de la boue empoisonnée, au fond de l'Arboretum Sainte-Mocianne. Dans un bassin de boue noire et puante vit Tokkapchi. C'est un énorme monstre de boue pourrie, avec une large bouche. Tout ce qu'il touche pourrit. Si vous perdez, la boue continuera de couler dans le jardin."
+        ],
+        "defeat": [
+          "Tokkapchi sort du bassin et vous lance des vagues de boue. La boue remplit vos bottes et tire sur vos jambes. Il vous crache de l'eau pourrie au visage. Vous ne voyez plus rien. Il balance son bras de boue, et vous tombez dans le bassin. Vous ne pouvez plus vous relever.",
+          "Tokkapchi ouvre sa large bouche au-dessus de vous. Il vous aspire. Vous êtes dans son corps, dans une boue épaisse et chaude. Vous ne pouvez pas respirer. Puis son corps tremble. Il vous recrache sur le bord. « Amère, dit-il. Trop d'armure. »",
+          "Tokkapchi vous ramène avec son bras. Il vous avale encore, et cette fois il vous garde plus longtemps. De nouveau, il vous recrache sur le bord. « Encore amère », dit-il. Il vous roule dans la boue pour vous rendre plus molle. Puis il vous avale une troisième fois. Chaque fois qu'il vous recrache, vous êtes couverte de plus de boue noire, et l'odeur est pire. Après la cinquième fois, il abandonne. Il vous pousse dans un coin du bassin et vous laisse là, à moitié dans la boue, pour que vous soyez molle demain."
+        ]
+      },
+      "zh": {
+        "title": "吞了又吐",
+        "reason": "枯腐泥妖把你吞进泥做的身体里，又一次次吐出来",
+        "background": [
+          "你是光之战士。你从堆肥堆上爬下来，在圣茉夏娜植物园的最底层找到了毒泥的源头。一池又黑又臭的泥浆里住着枯腐泥妖。它是一个用腐烂的泥浆构成的巨大怪物，长着一张大嘴。它碰到的东西都会烂掉。你要是输了，毒泥会一直流进园子里。"
+        ],
+        "defeat": [
+          "枯腐泥妖从池子里站起来，朝你掀起一道道泥浪。泥灌进你的靴子，拖着你的腿。它朝你脸上喷了一口臭水，你什么也看不见了。它挥起泥做的胳膊，你掉进了池子里，爬不起来。",
+          "枯腐泥妖在你头顶张开大嘴，把你吸了进去。你在它的身体里，四周是又稠又热的泥，喘不上气。接着它的身体一抖，把你吐到了岸上。“苦的，”它说，“铠甲太多了。”",
+          "枯腐泥妖用胳膊把你拉回来，又把你吞了下去，这次含得更久。它又把你吐到岸上。“还是苦。”它说。它把你放在泥里滚来滚去，想把你泡软。然后它第三次把你吞了下去。每吐出来一次，你身上的黑泥就更多，臭味也更重。吐到第五次，它放弃了。它把你推到池子的角落里，让你半截泡在泥里，等明天泡软了再说。"
+        ]
+      }
+    }
+  }
+]

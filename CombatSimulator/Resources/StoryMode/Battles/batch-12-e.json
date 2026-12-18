@@ -1,0 +1,367 @@
+[
+  {
+    "battles": [
+      2147549272
+    ],
+    "note": "the Fell Court of Troia - Boss 1: evil dreamer",
+    "text": {
+      "en": {
+        "background": [
+          "The voidgate in Alzadaal's vault has been widened at last, and you have gone through with Y'shtola, Estinien and Varshahn, protected by a warding scale against the darkness that turns all who stay too long. On the other side lies the Thirteenth. The first thing you find there is a castle, and the castle has been waiting for guests a long time.",
+          "Its halls are full of things that want your aether, and some of them are patient about it. In a chamber with no windows hang the evil dreamers, a cluster of eyes that never quite close. They do not tear their prey apart. They put it to sleep and feed on whatever it dreams, slowly, for as long as it lasts. Somewhere beyond them is the trail of Vrtra's lost sister. The eyes turn toward you, one after another, and blink."
+        ],
+        "defeat": [
+          "The weight comes first, in your eyelids. You fight it, and there are more eyes, and every one of them is heavier to look at than the last. You strike at one and hit your own shadow. Then you are lying down, and it is not unpleasant. The dreamers gather above you in a ring, very close, like people round a cradle. One of them blinks slowly. You close your eyes in answer, and that is the end of the fight.",
+          "In the dream you win. The eyes burst, the castle falls, Azdaja comes flying out of the dark, and you ride home over Radz-at-Han to bells and flowers. It is a beautiful dream, and so they make you dream it again, and again, a little thinner each time, the flowers grayer, the bells farther away. That is how they feed. Outside, Y'shtola is shaking you by the shoulders. Your face is smiling. She cannot get through to whatever is smiling.",
+          "When the warding scale gives out, she has to choose, and she chooses to take the others home. The gate in the vault is shut behind them. In the windowless chamber you go on winning, a hundred times a night, while the dreamers grow fat and lazy, and the dream loses its colors one by one. Somewhere near the end there is no Azdaja in it anymore, and then no Radz-at-Han, and at last only you, walking home across a gray plain to a city that is not there, still smiling."
+        ],
+        "title": "Winning in Your Sleep",
+        "reason": "The evil dreamers fed on your dream of victory, night after night"
+      },
+      "ja": {
+        "background": [
+          "アルザダールの宝物殿にあるヴォイドの門はついに押し広げられ、あなたはヤ・シュトラ、エスティニアン、ヴァルシャンとともにそこをくぐった。長く留まる者を変えてしまう闇から身を守るのは、護魂の霊鱗だ。向こう側は第十三世界。最初に見つかったのは城で、城は長いこと客を待ちわびていた。",
+          "広間という広間には、あなたのエーテルを欲しがるものが満ちている。中には、気の長いものもいた。窓のない一室に浮かんでいるのはドリームエビル。閉じきることのない目玉の群れだ。獲物を引き裂きはしない。眠らせて、その見る夢を、尽きるまでゆっくりと啜るのだ。この先のどこかに、ヴリトラの姉へと続く手がかりがある。目玉がひとつ、またひとつとこちらを向き、瞬いた。"
+        ],
+        "defeat": [
+          "最初に来たのは、瞼の重さだった。抗ううちに目玉は増え、どれも前のものより見ているのがつらい。ひとつに斬りつけると、自分の影を斬っていた。それから、あなたは横になっていた。不快ではない。ドリームエビルたちが、揺り籠をのぞき込む人々のように、すぐ上で輪になる。一体が、ゆっくりと瞬いた。あなたも目を閉じて応え、それで戦いは終わった。",
+          "夢の中では、あなたが勝つ。目玉は弾け、城は崩れ、闇の中からアジュダヤが飛び出してきて、あなたは鐘と花に迎えられながらラザハンの上空を帰っていく。美しい夢だ。だから彼らは、それをもう一度、さらにもう一度見せた。そのたびに少しずつ薄くなり、花は灰色に、鐘は遠くなっていく。それが、彼らの食べ方なのだ。外では、ヤ・シュトラがあなたの肩を揺さぶっている。あなたの顔は微笑んでいた。微笑んでいる何かに、彼女の声は届かない。",
+          "護魂の霊鱗が持たなくなったとき、彼女は選ばねばならず、仲間を連れ帰るほうを選んだ。宝物殿の門は、彼らの後ろで閉ざされた。窓のない部屋で、あなたは一晩に百回勝ち続ける。夢喰いたちは肥え太って怠惰になり、夢からは色がひとつずつ抜けていく。終わり近くには、もうアジュダヤがいない。やがてラザハンもなくなり、最後に残るのは、灰色の野をどこにもない都へ向かって歩いていく、微笑んだままのあなただけだった。"
+        ],
+        "title": "眠りの中の勝利",
+        "reason": "ドリームエビルに勝利の夢を見せられ、夜ごとそれを喰われ続けた"
+      },
+      "de": {
+        "background": [
+          "Das Portal in Alzadaals Schatzkammer ist endlich geweitet, und du bist mit Y'shtola, Estinien und Varshahn hindurchgegangen, geschützt von einer Schutzschuppe gegen die Finsternis, die jeden verwandelt, der zu lange bleibt. Auf der anderen Seite liegt die Dreizehnte. Das Erste, was ihr dort findet, ist ein Schloss, und das Schloss wartet schon lange auf Gäste.",
+          "In seinen Hallen wimmelt es von Dingen, die deinen Äther wollen, und manche davon sind geduldig. In einer fensterlosen Kammer schweben die bösen Träumer, eine Traube aus Augen, die sich nie ganz schließen. Sie zerreißen ihre Beute nicht. Sie schläfern sie ein und nähren sich von dem, was sie träumt, langsam, solange es reicht. Irgendwo hinter ihnen liegt die Spur von Vrtras verschollener Schwester. Die Augen wenden sich dir zu, eines nach dem anderen, und blinzeln."
+        ],
+        "defeat": [
+          "Zuerst kommt die Schwere, in den Lidern. Du wehrst dich, und es werden mehr Augen, und jedes ist schwerer anzusehen als das vorige. Du schlägst nach einem und triffst deinen eigenen Schatten. Dann liegst du, und es ist nicht unangenehm. Die Träumer versammeln sich im Kreis über dir, ganz nah, wie Leute um eine Wiege. Einer blinzelt langsam. Du schließt zur Antwort die Augen, und damit ist der Kampf vorbei.",
+          "Im Traum gewinnst du. Die Augen platzen, das Schloss fällt, Azdaja fliegt aus der Dunkelheit hervor, und du ziehst unter Glocken und Blumen über Radz-at-Han heim. Es ist ein schöner Traum, und darum lassen sie ihn dich wieder träumen, und wieder, jedes Mal ein wenig dünner, die Blumen grauer, die Glocken ferner. So fressen sie. Draußen rüttelt Y'shtola dich an den Schultern. Dein Gesicht lächelt. An das, was da lächelt, kommt sie nicht heran.",
+          "Als die Schutzschuppe versagt, muss sie wählen, und sie wählt, die anderen heimzubringen. Das Tor in der Schatzkammer schließt sich hinter ihnen. In der fensterlosen Kammer gewinnst du weiter, hundertmal pro Nacht, während die Träumer fett und träge werden und der Traum eine Farbe nach der anderen verliert. Gegen Ende kommt keine Azdaja mehr darin vor, dann kein Radz-at-Han, und zuletzt nur noch du, wie du über eine graue Ebene heimwärts gehst, zu einer Stadt, die nicht da ist, und immer noch lächelst."
+        ],
+        "title": "Im Schlaf gesiegt",
+        "reason": "Die bösen Träumer zehrten Nacht für Nacht von deinem Siegestraum"
+      },
+      "fr": {
+        "background": [
+          "La porte du néant, dans le palais d'Alzadaal, a enfin été élargie, et vous l'avez franchie avec Y'shtola, Estinien et Varshahn, protégés par une écaille contre les ténèbres qui transforment quiconque s'attarde. De l'autre côté s'étend le Treizième. La première chose que vous y trouvez est un château, et ce château attend des invités depuis bien longtemps.",
+          "Ses salles grouillent de choses qui veulent votre éther, et certaines savent attendre. Dans une chambre sans fenêtres flottent les rêveurs maudits, une grappe d'yeux qui ne se ferment jamais tout à fait. Ils ne déchirent pas leur proie. Ils l'endorment et se nourrissent de ses rêves, lentement, tant qu'il en reste. Quelque part au-delà se trouve la piste de la sœur disparue de Vrtra. Les yeux se tournent vers vous, l'un après l'autre, et clignent."
+        ],
+        "defeat": [
+          "D'abord vient le poids, dans les paupières. Vous luttez, et les yeux se multiplient, chacun plus lourd à regarder que le précédent. Vous frappez l'un d'eux et touchez votre propre ombre. Puis vous voilà allongé, et ce n'est pas désagréable. Les rêveurs se rassemblent en cercle au-dessus de vous, tout près, comme on se penche sur un berceau. L'un d'eux cligne lentement. Vous fermez les yeux pour lui répondre, et le combat s'arrête là.",
+          "En rêve, vous gagnez. Les yeux éclatent, le château s'écroule, Azdaja jaillit des ténèbres, et vous rentrez au-dessus de Radz-at-Han sous les cloches et les fleurs. C'est un beau rêve, alors ils vous le font refaire, et encore, un peu plus mince chaque fois, les fleurs plus grises, les cloches plus lointaines. C'est ainsi qu'ils mangent. Dehors, Y'shtola vous secoue par les épaules. Votre visage sourit. Ce qui sourit là ne l'entend pas.",
+          "Quand l'écaille protectrice lâche, il lui faut choisir, et elle choisit de ramener les autres. La porte du palais se referme derrière eux. Dans la chambre sans fenêtres, vous continuez de gagner, cent fois par nuit, tandis que les rêveurs s'empâtent et s'alanguissent et que le rêve perd ses couleurs une à une. Vers la fin, il n'y a plus d'Azdaja dedans, puis plus de Radz-at-Han, et enfin plus que vous, qui rentrez à travers une plaine grise vers une ville qui n'existe pas, toujours souriant."
+        ],
+        "title": "Victoire en songe",
+        "reason": "Nuit après nuit, les rêveurs maudits ont mangé votre victoire rêvée"
+      },
+      "zh": {
+        "background": [
+          "阿尔扎达尔宝物殿里的虚无界之门终于扩大了，你与雅·修特拉、埃斯蒂尼安和瓦尔桑一同穿门而过，身上带着护魂灵鳞，抵御那种会把久留之人变成异物的黑暗。门的另一边是第十三世界。你们最先找到的是一座城堡，而这座城堡，已经等客人等了很久。",
+          "城里的大厅挤满了想要你以太的东西，其中有些很有耐心。在一间没有窗户的屋子里，飘着一团梦祸，那是一簇永远合不拢的眼珠。它们不撕碎猎物，只让猎物睡去，然后一点一点吸食它做的梦，直到吸干为止。在它们身后的某处，有通往弗栗多失踪姐姐的线索。眼珠一只接一只转向你，眨了眨。"
+        ],
+        "defeat": [
+          "最先压下来的是眼皮的分量。你拼命抵抗，眼珠却越来越多，每一只都比上一只更叫人睁不开眼。你朝其中一只砍去，砍中的却是自己的影子。接着，你已经躺下了，感觉居然不坏。梦祸们在你上方围成一圈，挨得很近，就像一群人围着摇篮往里瞧。其中一只慢慢地眨了下眼。你闭上眼睛回应它，这场战斗就到此为止了。",
+          "梦里，你赢了。眼珠一个个爆开，城堡倒塌，阿珠达雅从黑暗中飞了出来，你在钟声和鲜花中飞越拉札罕凯旋。这是个美梦，所以它们让你再做一遍，再做一遍，每做一遍就淡一点，花更灰了，钟声更远了。它们就是这样进食的。外头，雅·修特拉抓着你的肩膀使劲摇晃。你的脸在微笑。她的声音，传不进那个正在微笑的东西里。",
+          "护魂灵鳞撑不住的时候，她只能二选一，她选择把其他人带回去。宝物殿的门在他们身后关上了。在那间没有窗户的屋子里，你继续一夜赢上一百次，梦祸们吃得又肥又懒，梦里的颜色一种接一种地褪去。快到尽头时，梦里已经没有阿珠达雅，接着没有了拉札罕，最后只剩下你自己，面带微笑，穿过一片灰色的原野，走向一座并不存在的城市。"
+        ],
+        "title": "睡梦中的胜利",
+        "reason": "梦祸让你一遍遍梦见胜利，再一夜一夜地把这个梦吃掉"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614808
+    ],
+    "note": "the Fell Court of Troia - Boss 2: Beatrice, the castle's mistress",
+    "text": {
+      "en": {
+        "background": [
+          "Deeper inside, the castle remembers that it once was grand. There are chandeliers, a staircase meant for entrances, a long gallery where the paintings have no faces. Every servant you cut down on the way was dressed for a reception. Someone here keeps up appearances.",
+          "That someone is Beatrice, the mistress of the Fell Court, who receives you in the great hall as if she had sent the invitation herself. She is very old and very hungry, and she has a gift: she sees how a guest will die before the guest does, and has never yet been wrong. She smiles at you over her fan. She knows already. She would simply enjoy watching you find out."
+        ],
+        "defeat": [
+          "She tells you everything in advance, and that is the worst of it. “Now you will step to the left.” You step to the left, and the floor there is waiting. “Now the eye.” The great eye opens over the hall, and you look, because she said you would. Every blow lands exactly where she has announced it, as if you were reading your own part from her script. At the end she lowers the fan. “There. On your face, by the third pillar. Just as I said.”",
+          "A mistress does not waste a guest. She has the servants take your weapon for the trophy wall and your boots for the hounds, and then she has you laid out flat across the great doorway, face down, arms neatly at your sides. Every voidsent that comes to her court must cross you to enter. They are told to wipe their feet. They do, thoroughly, for the house is strict about mud, and some of the larger ones take a second turn because they enjoy it.",
+          "Y'shtola and the others try the door once more and are turned back by the welcome on the mat. Beatrice entertains every evening now, since everyone wants to see the hero who lies in the doorway, and her hall has never been so full. Somewhere below, the thing that will later eat her is listening to the music and growing jealous. Vrtra waits beside his gate. In his sister's direction there is only a long, polished floor, and you at the start of it."
+        ],
+        "title": "Please Wipe Your Feet",
+        "reason": "Beatrice foretold every blow, then laid you across her doorway as a mat"
+      },
+      "ja": {
+        "background": [
+          "奥へ進むほど、城はかつての栄華を思い出していく。燭台、登場のための大階段、顔のない肖像画が並ぶ長い回廊。途中で斬り伏せてきた従者たちは、みな宴の装いをしていた。ここには、体裁を保とうとする誰かがいる。",
+          "その誰かがベアトリーチェ。トロイアコートの女主人で、まるで自分が招待状を出したかのように、大広間であなたを迎えた。ひどく年老い、ひどく飢えていて、ひとつの才を持っている。客がどう死ぬかを、本人より先に見通すのだ。外れたことは一度もない。扇の向こうで、彼女は微笑んでいる。もう知っているのだ。ただ、あなたがそれを知っていく様を、眺めて楽しみたいだけだった。"
+        ],
+        "defeat": [
+          "彼女は何もかもを先に告げた。それが何より堪えた。「次は左へ一歩」。あなたは左へ一歩出る。そこで床が待っている。「次は、瞳を」。広間の上に巨大な目が開き、あなたは見てしまう。見ると言われたからだ。どの一撃も、告げられたとおりの場所に落ちる。まるで、彼女の書いた台本で自分の役を読み上げているように。最後に、彼女は扇を下ろした。「ほら。三本目の柱の傍で、うつ伏せに。申し上げたとおりでしょう」",
+          "女主人たる者、客を無駄にはしない。従者に命じて、武器は戦利品の壁へ、靴は猟犬へ。それからあなたを大扉の敷居に、うつ伏せに、両腕をきちんと脇につけて寝かせた。宮廷を訪れる妖異は、誰もがあなたを踏み越えて入らねばならない。足を拭くように、と言いつけられる。彼らは念入りに拭いた。この家は泥にうるさいのだ。大柄な何体かは、楽しくなって二度拭いていった。",
+          "ヤ・シュトラたちはもう一度扉を目指したが、敷物の上の歓迎に押し返された。ベアトリーチェは今や毎晩のように客を招く。戸口に寝そべる英雄を誰もが見たがり、広間がこれほど賑わったことはない。はるか下では、のちに彼女を喰らうことになる何かが、その楽の音を聞いて妬ましがっていた。ヴリトラは門の傍で待ち続けている。姉のいる方角には、磨き上げられた長い床があるだけで、その始まりに、あなたが敷かれている。"
+        ],
+        "title": "お足元をお拭きください",
+        "reason": "ベアトリーチェに一撃ごとに予言され、戸口の敷物にされた"
+      },
+      "de": {
+        "background": [
+          "Weiter innen erinnert sich das Schloss daran, dass es einst prächtig war. Es gibt Kronleuchter, eine Treppe für große Auftritte, eine lange Galerie mit Gemälden ohne Gesichter. Jeder Diener, den du auf dem Weg niedergestreckt hast, war für einen Empfang gekleidet. Hier legt jemand Wert auf den Schein.",
+          "Dieser Jemand ist Beatrice, Herrin des Schwarzen Hofes, die dich im großen Saal empfängt, als hätte sie die Einladung selbst verschickt. Sie ist sehr alt und sehr hungrig und hat eine Gabe: Sie sieht, wie ein Gast sterben wird, bevor der Gast es weiß, und hat sich noch nie geirrt. Über ihren Fächer hinweg lächelt sie dich an. Sie weiß es bereits. Sie möchte nur gern zusehen, wie du es herausfindest."
+        ],
+        "defeat": [
+          "Sie sagt dir alles im Voraus, und das ist das Schlimmste. „Jetzt trittst du nach links.“ Du trittst nach links, und dort wartet der Boden. „Jetzt das Auge.“ Über dem Saal öffnet sich das große Auge, und du schaust hin, weil sie gesagt hat, dass du hinschauen wirst. Jeder Schlag landet genau da, wo sie ihn angekündigt hat, als läsest du deine eigene Rolle aus ihrem Textbuch. Am Ende senkt sie den Fächer. „Bitte. Bäuchlings, beim dritten Pfeiler. Wie ich sagte.“",
+          "Eine Herrin verschwendet keinen Gast. Die Diener nehmen deine Waffe für die Trophäenwand und deine Stiefel für die Hunde, und dann lässt sie dich quer vor das große Portal legen, mit dem Gesicht nach unten, die Arme ordentlich an den Seiten. Jeder Nichtsgesandte, der an ihren Hof kommt, muss über dich hinweg. Man bittet sie, sich die Füße abzutreten. Sie tun es gründlich, denn das Haus ist streng, was Schmutz angeht, und einige der größeren drehen eine zweite Runde, weil es ihnen Spaß macht.",
+          "Y'shtola und die anderen versuchen es noch einmal am Tor und werden vom Willkommen auf der Matte zurückgeschlagen. Beatrice gibt jetzt jeden Abend Gesellschaften, denn alle wollen die Heldengestalt sehen, die in der Tür liegt, und ihr Saal war nie so voll. Irgendwo darunter lauscht das Ding, das sie später fressen wird, der Musik und wird neidisch. Vrtra wartet an seinem Tor. In Richtung seiner Schwester liegt nur ein langer, blank polierter Boden, und an dessen Anfang du."
+        ],
+        "title": "Bitte Füße abtreten",
+        "reason": "Beatrice sagte jeden Schlag voraus und legte dich als Matte vor ihre Tür"
+      },
+      "fr": {
+        "background": [
+          "Plus on avance, plus le château se souvient d'avoir été grand. Il y a des chandeliers, un escalier fait pour les entrées remarquées, une longue galerie de portraits sans visage. Chaque domestique abattu en chemin était vêtu pour une réception. Quelqu'un, ici, sauve les apparences.",
+          "Ce quelqu'un, c'est Béatrice, maîtresse du Château de Troïa, qui vous reçoit dans la grande salle comme si elle avait elle-même lancé l'invitation. Elle est très vieille, elle a très faim, et elle a un don : elle voit comment mourra un invité avant qu'il le sache, et ne s'est jamais trompée. Elle vous sourit par-dessus son éventail. Elle sait déjà. Elle aimerait seulement vous regarder le découvrir."
+        ],
+        "defeat": [
+          "Elle vous annonce tout d'avance, et c'est le pire. « À présent, un pas à gauche. » Vous faites un pas à gauche, et le sol vous y attend. « À présent, l'œil. » Le grand œil s'ouvre au-dessus de la salle, et vous regardez, puisqu'elle a dit que vous regarderiez. Chaque coup tombe exactement où elle l'a prédit, comme si vous lisiez votre rôle dans son livret. À la fin, elle abaisse l'éventail. « Voilà. Face contre terre, près du troisième pilier. Comme je l'avais dit. »",
+          "Une maîtresse de maison ne gaspille pas un invité. Les domestiques emportent votre arme pour le mur des trophées et vos bottes pour les chiens, puis elle vous fait étendre en travers du grand portail, face au sol, bras sagement le long du corps. Toute créature qui vient à sa cour doit passer sur vous pour entrer. On la prie de s'essuyer les pieds. Elle s'exécute avec soin, car la maison est stricte sur la boue, et quelques-unes des plus grosses repassent, parce que cela les amuse.",
+          "Y'shtola et les autres retentent la porte et sont repoussés par l'accueil sur le paillasson. Béatrice reçoit tous les soirs, maintenant, car chacun veut voir la figure héroïque couchée sur le seuil, et sa salle n'a jamais été si pleine. Quelque part en dessous, la chose qui la dévorera un jour écoute la musique et devient jalouse. Vrtra attend près de sa porte. Du côté de sa sœur, il n'y a qu'un long sol bien ciré, et vous à son commencement."
+        ],
+        "title": "Essuyez-vous les pieds",
+        "reason": "Béatrice a prédit chaque coup, puis vous a étendu en paillasson"
+      },
+      "zh": {
+        "background": [
+          "越往里走，这座城堡就越想起自己曾经的辉煌。有枝形吊灯，有专为隆重登场而设的大楼梯，还有一条长长的画廊，画上的人都没有脸。一路上被你砍倒的仆从，个个穿着赴宴的衣裳。这里有人很讲究体面。",
+          "讲究体面的，便是贝雅特丽齐，特罗亚宫廷的女主人。她在大厅里迎接你，仿佛请帖是她亲自发出去的。她非常老，非常饿，还有一样本事：客人会怎么死，她总比客人自己先看见，而且从没看错过。她隔着扇子对你微笑。她已经知道了，只是想欣赏一下你怎么一点点知道。"
+        ],
+        "defeat": [
+          "她把一切都提前说了出来，这才是最难受的。“现在，你会往左迈一步。”你往左迈了一步，地面就在那里等着你。“现在，看那只眼睛。”大厅上空睁开一只巨眼，你看了过去，因为她说过你会看。每一击都恰好落在她预告的地方，就好像你在照着她写好的剧本念自己的台词。最后，她放下扇子。“瞧。趴在第三根柱子旁边，跟我说的一模一样。”",
+          "做女主人的，从不浪费客人。她叫仆从把你的武器挂上战利品墙，靴子丢给猎犬，然后让你横躺在正门门口，脸朝下，两臂规规矩矩地贴在身侧。凡是来赴宴的妖异，都得踩着你才能进门。门口有人提醒它们擦擦脚。它们擦得十分仔细，因为这家对泥巴向来严格，几个块头大的觉得有趣，还特地回头再擦了一遍。",
+          "雅·修特拉他们又试着闯了一次门，却被门垫上的“欢迎”挡了回去。如今贝雅特丽齐每晚都要设宴，因为人人都想看看躺在门口的那位英雄，她的大厅从没这么热闹过。在地底深处，那个日后会把她吃掉的东西听着乐声，心里越来越嫉妒。弗栗多还守在门边等待。朝他姐姐的方向望去，只有一条擦得锃亮的长长地板，而地板的起点，铺着的就是你。"
+        ],
+        "title": "进门请擦脚",
+        "reason": "贝雅特丽齐预言了你挨的每一击，然后把你铺在门口当了门垫"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483737
+    ],
+    "note": "Lapis Manalis - Cagnazzo, at the voidgate in the mountain",
+    "text": {
+      "en": {
+        "background": [
+          "Voidsent have been pouring into Garlemald from the mountains in the east, and Vrtra has felt something of his sister up there. So you took the snowcraft up to Lapis Manalis, an abandoned village of the reapers, who once called voidsent on purpose, and went down through its frozen halls into the heart of the mountain.",
+          "At the bottom you found the gate, and the one who keeps it: Cagnazzo, archfiend of water and the third of Golbez's four, a great armored shape squatting in a pool of black water, as pleased with himself as a frog in a well. Varshahn's sister is close; you can feel it. Cagnazzo can see that you feel it, and he finds it very funny. He lets you come nearer. He has always liked to talk before a meal."
+        ],
+        "defeat": [
+          "He fights from his shell, and he fights with water. The pool rises to your knees, your waist, your chin, and each time you surface a fresh wave is already curling over you. “Kakaka! Swim, swim, little hero!” When you can no longer swim he lets the water drop all at once, and you are left lying on the wet stone like a fish on a jetty, and he waddles round you twice, delighted.",
+          "Then he decides you are worth sending back. He takes you by the collar, sets you in the shallows, and freezes the water around you into a block, clear as glass, with you inside, upright, mouth a little open. He paints a word on the ice in his own crooked script. Your companions are made to watch him slide you to the gate. “A present for your little dragon,” he says, “so he knows what's coming.” Then the flood takes you through.",
+          "You arrive at Tertium the next morning with the meltwater, a pillar of ice that came down the river in the night and stopped against the station pier. Children are the first to find you. They knock on the ice. The soldiers have to chip you out with picks, slowly, so as not to break you, and the whole camp stands round to watch. Varshahn arrives too late and reads the word on the ice. It says: NEXT. He does not speak again that day, and nobody else goes up the mountain."
+        ],
+        "title": "Delivered on Ice",
+        "reason": "Cagnazzo froze you in a block of ice and floated you back to Tertium"
+      },
+      "ja": {
+        "background": [
+          "東の山からガレマルドへ妖異がなだれ込み、ヴリトラはその奥に姉の気配を感じ取った。だからあなたたちは魔導雪車で山を登り、ラピス・マナリスへ向かった。かつて鎌を手に妖異を使役した者たちの、打ち捨てられた村だ。凍りついた広間を抜け、山の芯へと下りていく。",
+          "その底に門があり、門を守る者がいた。カイナッツォ。水の四天王にして、ゴルベーザに仕える四人のひとり。黒い水溜まりに居座る鎧の塊で、井戸の中の蛙のように得意げだ。ヴァルシャンの姉はすぐ近くにいる。あなたにもそれがわかる。そして、わかっていることがカイナッツォには見えていて、それが可笑しくてたまらないらしい。もっと近くへ来い、と手招きする。食事の前に喋るのが、昔から好きなのだ。"
+        ],
+        "defeat": [
+          "甲羅の中から、水で戦う。水が膝に、腰に、顎にまで上がり、顔を出すたびに、新しい波がもう覆いかぶさってくる。「カカカッ！　泳げ泳げ、ちっぽけな英雄！」泳げなくなると、水をいっぺんに引かせた。あなたは桟橋に上げられた魚のように濡れた石の上に転がり、カイナッツォは大喜びで、その周りをよたよたと二周した。",
+          "それから、送り返すだけの値打ちがあると決めた。襟首を掴んで浅瀬に立たせ、周りの水を凍らせて、硝子のように澄んだ塊にする。あなたはその中に、立ったまま、口を少し開けて閉じ込められた。氷の表面に、ひとつの言葉が歪んだ字で書かれる。仲間たちは、あなたが門まで押し滑らされていくのを見せつけられた。「ちびドラゴンへの土産だ。何が来るか、わかるようにな」。そして、鉄砲水があなたを門の向こうへ運んだ。",
+          "翌朝、雪解け水とともに、あなたはテルティウム駅に着いた。夜のうちに川を流れ下り、駅の桟橋に引っかかった氷の柱として。最初に見つけたのは子供たちで、こんこんと氷を叩いた。兵士たちは鶴嘴で少しずつ削り出さねばならない。中身を割らないように、ゆっくりと。野営地中の人間が、それを取り囲んで見物した。遅れて着いたヴァルシャンが、氷に書かれた言葉を読む。「次」。その日、彼はもう口をきかなかった。山へ登る者も、二度と出なかった。"
+        ],
+        "title": "氷詰めの届け物",
+        "reason": "カイナッツォに氷漬けにされ、テルティウムまで川を流された"
+      },
+      "de": {
+        "background": [
+          "Aus den Bergen im Osten strömen Nichtsgesandte nach Garlemald, und Vrtra hat dort oben etwas von seiner Schwester gespürt. Also seid ihr mit dem Schneegleiter nach Lapis Manalis hinaufgefahren, in ein verlassenes Dorf der Sensenmeister, die einst mit voller Absicht Nichtsgesandte riefen, und durch seine gefrorenen Hallen ins Herz des Berges hinabgestiegen.",
+          "Ganz unten habt ihr das Tor gefunden und den, der es hütet: Cagnazzo, Erzunhold des Wassers und dritter von Golbez' vieren, eine große gepanzerte Gestalt, die in einem Becken schwarzen Wassers hockt, selbstzufrieden wie ein Frosch im Brunnen. Varshahns Schwester ist nah, das spürst du. Cagnazzo sieht, dass du es spürst, und findet es sehr komisch. Er lässt dich näher kommen. Vor dem Essen hat er schon immer gern geplaudert."
+        ],
+        "defeat": [
+          "Er kämpft aus seinem Panzer heraus, und er kämpft mit Wasser. Das Becken steigt dir bis an die Knie, die Hüfte, das Kinn, und jedes Mal, wenn du auftauchst, rollt schon die nächste Welle über dich. „Kakaka! Schwimm, schwimm, kleiner Held!“ Als du nicht mehr schwimmen kannst, lässt er das Wasser auf einen Schlag fallen, und du liegst auf dem nassen Stein wie ein Fisch auf dem Steg, und er watschelt zweimal entzückt um dich herum.",
+          "Dann beschließt er, dass du es wert bist, zurückgeschickt zu werden. Er packt dich am Kragen, stellt dich ins Flachwasser und lässt das Wasser um dich herum zu einem Block gefrieren, klar wie Glas, du darin, aufrecht, mit leicht offenem Mund. Mit krakeliger Schrift malt er ein Wort aufs Eis. Deine Gefährten müssen zusehen, wie er dich zum Tor schiebt. „Ein Geschenk für euren kleinen Drachen“, sagt er, „damit er weiß, was kommt.“ Dann reißt dich die Flut hindurch.",
+          "Am nächsten Morgen kommst du mit dem Schmelzwasser in Tertium an, eine Eissäule, die nachts den Fluss heruntertrieb und am Bahnhofssteg hängen blieb. Kinder finden dich zuerst. Sie klopfen aufs Eis. Die Soldaten müssen dich mit Spitzhacken herausschlagen, langsam, damit du nicht zerbrichst, und das ganze Lager steht im Kreis und schaut zu. Varshahn kommt zu spät und liest das Wort auf dem Eis. Es lautet: NÄCHSTER. An diesem Tag spricht er kein Wort mehr, und niemand sonst steigt auf den Berg."
+        ],
+        "title": "Frisch auf Eis",
+        "reason": "Cagnazzo fror dich in einen Eisblock und schickte dich nach Tertium"
+      },
+      "fr": {
+        "background": [
+          "Des créatures du néant déferlent sur Garlemald depuis les montagnes de l'est, et Vrtra a senti là-haut quelque chose de sa sœur. Vous êtes donc monté en motoneige jusqu'à Lapis Manalis, village abandonné des faucheurs, qui jadis appelaient le néant à dessein, et vous êtes descendu par ses salles gelées jusqu'au cœur de la montagne.",
+          "Tout au fond, vous avez trouvé la porte, et celui qui la garde : Cagnazzo, archidémon de l'eau, troisième des quatre de Golbez, grande masse cuirassée accroupie dans un bassin d'eau noire, content de lui comme une grenouille au fond d'un puits. La sœur de Varshahn est tout près, vous le sentez. Cagnazzo voit que vous le sentez, et il trouve cela très drôle. Il vous laisse approcher. Il a toujours aimé bavarder avant de manger."
+        ],
+        "defeat": [
+          "Il se bat depuis sa carapace, et il se bat avec l'eau. Le bassin vous monte aux genoux, à la taille, au menton, et chaque fois que vous refaites surface, une nouvelle vague s'enroule déjà au-dessus de vous. « Kakaka ! Nage, nage, petit héros ! » Quand vous ne pouvez plus nager, il fait retomber l'eau d'un coup, et vous restez étendu sur la pierre mouillée comme un poisson sur un ponton, tandis qu'il vous tourne deux fois autour en se dandinant, ravi.",
+          "Puis il juge que vous valez la peine d'être renvoyé. Il vous prend par le col, vous plante dans les hauts-fonds et fige l'eau autour de vous en un bloc clair comme du verre, avec vous dedans, debout, la bouche entrouverte. Il peint un mot sur la glace, de son écriture de travers. Vos compagnons doivent le regarder vous pousser jusqu'à la porte. « Un cadeau pour votre petit dragon, dit-il. Qu'il sache ce qui l'attend. » Puis le flot vous emporte de l'autre côté.",
+          "Vous arrivez à Tertium le lendemain matin avec l'eau de fonte, un pilier de glace descendu par la rivière pendant la nuit et venu buter contre la jetée de la gare. Ce sont des enfants qui vous trouvent. Ils frappent sur la glace. Les soldats doivent vous dégager au pic, lentement, pour ne pas vous briser, et tout le camp fait cercle pour regarder. Varshahn arrive trop tard et lit le mot sur la glace. Il dit : SUIVANT. Il ne prononce plus un mot de la journée, et personne d'autre ne monte à la montagne."
+        ],
+        "title": "Livré sur glace",
+        "reason": "Cagnazzo vous a pris dans un bloc de glace et renvoyé à Tertium"
+      },
+      "zh": {
+        "background": [
+          "妖异正从东边的群山涌入加雷马，而弗栗多在那山里感觉到了姐姐的气息。于是你们乘魔导雪车上山，来到冥魂石洞。这里原是钐镰客的村落，他们曾经特意召唤妖异，如今早已人去楼空。你们穿过冰封的厅堂，一路下到大山的腹地。",
+          "最底下有一扇门，还有一个守门的：凯纳槽，水之四天王，高贝扎麾下四人中的第三位。一大坨披着甲壳的身躯蹲在一潭黑水里，得意得像井底的青蛙。瓦尔桑的姐姐就在附近，你感觉得到。凯纳槽看得出你感觉到了，觉得这事好笑极了。他招手让你走近些。吃饭前聊几句，是他一贯的爱好。"
+        ],
+        "defeat": [
+          "他缩在壳里打，用水打。水漫过你的膝盖，漫过腰，漫到下巴，你每次探出头来，下一个浪头已经卷在头顶了。“咔咔咔！游啊，游啊，小英雄！”等你再也游不动了，他让水一下子全退了下去，你躺在湿漉漉的石头上，像一条被扔上码头的鱼，而他乐不可支，摇摇摆摆地绕着你走了两圈。",
+          "然后，他认定你值得送回去。他揪着你的领子把你立在浅水里，把四周的水冻成一大块冰，透明得像玻璃，你就站在里面，嘴巴微微张着。他用歪歪扭扭的字在冰面上写了一个词。你的同伴们被迫看着他把你推到门口。“给你们那条小龙的礼物，”他说，“好让他知道接下来轮到谁。”随后，一股洪水把你冲过了那扇门。",
+          "第二天早上，你随着雪水到了第三站，成了一根夜里顺河漂下来、卡在车站栈桥上的冰柱。最先发现你的是孩子们，他们咚咚地敲着冰。士兵们只能拿镐子一点点凿，慢慢地，免得把你凿碎，整个营地的人都围成一圈看着。瓦尔桑来迟了，他读了冰上写的那个词：下一个。那一整天，他再没开过口。此后，也再没有人上山了。"
+        ],
+        "title": "冰镇快递",
+        "reason": "凯纳槽把你冻进冰块，顺着河水寄回了第三站"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549273
+    ],
+    "note": "Lapis Manalis - Boss 1: Albion",
+    "text": {
+      "en": {
+        "background": [
+          "The snowcraft could take you only so far. The rest of the way up to the reapers' village is on foot, through drifts as deep as a house, with Alphinaud and Alisaie arguing about the route and Zero walking ahead as if the cold did not concern her. Up here, between the peaks, the mountain still belongs to the animals.",
+          "Their lord is Albion, a great white beast with a mane of frost, whom the herds of the mountain follow as they follow the weather. You are crossing its pass. It has noticed. It stands on the ridge above you and lifts its head, and down every slope at once the animals come running: elk, yaks, wolves, things with tusks, more than you can count. It does not intend to fight you itself. It intends to let the mountain do it."
+        ],
+        "defeat": [
+          "The first herd runs over you, the second one runs over you, and by the third you have stopped counting hooves. Albion calls, and the animals come; it stamps, and the ice opens; it calls again, and the next wave pours down the slope. You are trampled from the left, then from the right, and somewhere in between Albion itself steps carefully over you, as a king steps over a puddle, and does not look down.",
+          "When the animals have gone by, it comes back to look. It sniffs you from boots to crown, then rolls you over with its muzzle and begins, slowly, to push you up the slope. At the ridge it leaves you sitting against a rock, facing the pass, like a cairn. That is where the herds now gather every evening on their way to water. They file past you one by one. Each of them stops, sniffs, and steps over you, and the young ones are taught to do the same.",
+          "Alisaie wants to go back for you, and Zero tells her, not unkindly, that it would cost too much. So the party turns round. The snowcraft goes back to Tertium half empty and without having reached the village. Down in the dark under the mountain the gate stays open, and the voidsent go on coming through it, past the beasts, past the cairn on the ridge, which by now has a little snow on its shoulders and a nest of mountain birds in its helm."
+        ],
+        "title": "Cairn on the Ridge",
+        "reason": "Albion sent every beast of the mountain over you, then set you up as a cairn"
+      },
+      "ja": {
+        "background": [
+          "魔導雪車で行けるのは途中までだった。そこから鎌使いの村までは、家ほどの深さの吹きだまりを歩くしかない。アルフィノとアリゼーは道筋で言い争い、ゼロは寒さなど自分には関係ないとでもいうように、先頭を歩いていく。峰々の間のこの高みでは、山はまだ獣たちのものだ。",
+          "その王がアルビオン。霜のたてがみをまとった巨大な白い獣で、山の群れは天候に従うようにこれに従う。あなたたちは、その峠を越えようとしている。獣はそれに気づいた。頭上の尾根に立って首をもたげると、あらゆる斜面から一斉に獣たちが駆け下りてくる。大鹿、ヤク、狼、牙のある何か。数えきれない。自ら戦うつもりはないのだ。山に任せるつもりなのだ。"
+        ],
+        "defeat": [
+          "最初の群れがあなたの上を駆け抜け、二番目の群れも駆け抜け、三番目あたりで蹄を数えるのをやめた。アルビオンが呼べば獣が来る。踏み鳴らせば氷が割れる。また呼べば、次の波が斜面を流れ下ってくる。左から踏まれ、右から踏まれ、その合間のどこかで、アルビオン自身が慎重にあなたを跨いでいった。王が水たまりを跨ぐように。下は見もしなかった。",
+          "群れが過ぎると、獣は戻ってきて眺めた。靴から頭のてっぺんまで嗅ぎ、鼻面で転がし、ゆっくりと斜面の上へ押し上げていく。尾根に着くと、峠のほうを向かせて岩にもたせかけ、そのまま置いていった。道標の石積みのように。今では毎夕、水場へ向かう群れがそこに集まる。一頭ずつ、あなたの前を通っていく。どの獣も立ち止まり、嗅ぎ、あなたを跨いで行く。若い獣たちも、そうするように教えられた。",
+          "アリゼーは引き返そうとしたが、ゼロが、冷たくではなく、それは代償が大きすぎると告げた。一行は向きを変えた。魔導雪車は村にたどり着くことなく、半分空のままテルティウムへ戻っていく。山の下の暗がりでは門が開いたままで、妖異は今も獣たちの間を抜け、尾根の石積みの脇を通って、やって来る。石積みの肩には少し雪が積もり、兜には山鳥が巣をかけていた。"
+        ],
+        "title": "尾根の道標",
+        "reason": "アルビオンに山中の獣をけしかけられ、尾根の石積みにされた"
+      },
+      "de": {
+        "background": [
+          "Der Schneegleiter brachte euch nur ein Stück weit. Der Rest des Weges zum Dorf der Sensenmeister ist zu Fuß zu machen, durch Wehen so hoch wie Häuser, während Alphinaud und Alisaie über die Route streiten und Zero vorangeht, als ginge sie die Kälte nichts an. Hier oben zwischen den Gipfeln gehört der Berg noch den Tieren.",
+          "Ihr Herr ist Albion, ein großes weißes Tier mit einer Mähne aus Reif, dem die Herden des Berges folgen wie dem Wetter. Ihr überquert seinen Pass. Es hat es bemerkt. Es steht auf dem Grat über dir und hebt den Kopf, und von allen Hängen zugleich kommen die Tiere herabgerannt: Elche, Yaks, Wölfe, Dinge mit Stoßzähnen, mehr, als du zählen kannst. Selbst kämpfen will es nicht. Es will das dem Berg überlassen."
+        ],
+        "defeat": [
+          "Die erste Herde rennt über dich hinweg, die zweite rennt über dich hinweg, und bei der dritten hörst du auf, Hufe zu zählen. Albion ruft, und die Tiere kommen; es stampft, und das Eis bricht auf; es ruft wieder, und die nächste Welle ergießt sich den Hang hinab. Du wirst von links niedergetrampelt, dann von rechts, und irgendwo dazwischen steigt Albion selbst vorsichtig über dich hinweg, wie ein König über eine Pfütze, ohne hinabzusehen.",
+          "Als die Tiere vorbei sind, kommt es zurück, um nachzusehen. Es beschnuppert dich von den Stiefeln bis zum Scheitel, rollt dich mit der Schnauze herum und beginnt, dich langsam den Hang hinaufzuschieben. Am Grat lässt es dich an einem Felsen sitzen, das Gesicht dem Pass zugewandt, wie einen Steinmann. Dort versammeln sich jetzt jeden Abend die Herden auf dem Weg zur Tränke. Einzeln ziehen sie an dir vorbei. Jedes Tier bleibt stehen, schnuppert und steigt über dich hinweg, und den Jungen bringt man es ebenso bei.",
+          "Alisaie will zurück und dich holen, und Zero sagt ihr, nicht unfreundlich, dass das zu teuer würde. Also kehrt die Gruppe um. Der Schneegleiter fährt halb leer nach Tertium zurück, ohne das Dorf erreicht zu haben. Unten im Dunkel unter dem Berg bleibt das Tor offen, und die Nichtsgesandten kommen weiter hindurch, an den Tieren vorbei, am Steinmann auf dem Grat vorbei, der inzwischen ein wenig Schnee auf den Schultern hat und ein Nest von Bergvögeln im Helm."
+        ],
+        "title": "Der Steinmann am Grat",
+        "reason": "Albion jagte alle Tiere des Berges über dich und stellte dich als Wegmal auf"
+      },
+      "fr": {
+        "background": [
+          "La motoneige n'a pu vous mener qu'à mi-chemin. Le reste de la montée jusqu'au village des faucheurs se fait à pied, dans des congères hautes comme des maisons, Alphinaud et Alisaie se disputant l'itinéraire, Zero marchant en tête comme si le froid ne la regardait pas. Ici, entre les sommets, la montagne appartient encore aux bêtes.",
+          "Leur seigneur est Albion, grande bête blanche à crinière de givre, que les troupeaux suivent comme ils suivent le temps. Vous traversez son col. Il l'a remarqué. Il se dresse sur la crête au-dessus de vous et lève la tête, et de toutes les pentes à la fois, les bêtes dévalent : élans, yacks, loups, choses à défenses, plus que vous n'en pouvez compter. Il n'a pas l'intention de vous combattre lui-même. Il compte laisser faire la montagne."
+        ],
+        "defeat": [
+          "Le premier troupeau vous passe dessus, le deuxième aussi, et au troisième vous cessez de compter les sabots. Albion appelle, et les bêtes viennent ; il frappe du pied, et la glace s'ouvre ; il appelle encore, et la vague suivante se déverse sur la pente. On vous piétine par la gauche, puis par la droite, et quelque part entre les deux, Albion lui-même vous enjambe avec précaution, comme un roi enjambe une flaque, sans baisser les yeux.",
+          "Quand les bêtes sont passées, il revient voir. Il vous flaire des bottes jusqu'au sommet du crâne, vous retourne du museau et entreprend de vous pousser lentement vers le haut de la pente. Sur la crête, il vous laisse assis contre un rocher, face au col, comme un cairn. C'est là que les troupeaux se rassemblent chaque soir sur le chemin de l'abreuvoir. Ils défilent un par un. Chaque bête s'arrête, renifle et vous enjambe, et l'on apprend aux petits à faire de même.",
+          "Alisaie veut retourner vous chercher, et Zero lui dit, sans dureté, que cela coûterait trop cher. Le groupe fait donc demi-tour. La motoneige redescend à Tertium à moitié vide, sans avoir atteint le village. Tout en bas, dans le noir sous la montagne, la porte reste ouverte, et les créatures du néant continuent d'en sortir, passant entre les bêtes, passant devant le cairn de la crête, qui porte maintenant un peu de neige sur les épaules et un nid d'oiseaux dans son casque."
+        ],
+        "title": "Le cairn de la crête",
+        "reason": "Albion a lancé sur vous toutes les bêtes du mont, puis fait de vous un cairn"
+      },
+      "zh": {
+        "background": [
+          "魔导雪车只能把你们送到半路。剩下通往钐镰客村落的那段路得靠两条腿，雪堆深得能没过一栋房子。阿尔菲诺和阿莉塞为走哪条路争个不停，零走在最前面，好像寒冷与她毫无关系。在这群峰之间的高处，大山还归野兽所有。",
+          "它们的王是白雪兽，一头霜作鬃毛的巨大白兽。山里的兽群追随它，就像追随天气。你们正在穿越它的山口，它已经察觉了。它站在你们头顶的山脊上，昂起头来，于是每一面山坡上同时冲下了兽群：驼鹿、牦牛、狼，还有长着獠牙的什么东西，多得数也数不清。它并不打算亲自跟你打。它打算让大山来收拾你。"
+        ],
+        "defeat": [
+          "第一群从你身上踩过去，第二群也从你身上踩过去，到了第三群，你已经不再数蹄子了。白雪兽一声呼唤，兽群便来；它一跺脚，冰面便裂；它再一声呼唤，下一波又顺着山坡倾泻而下。你先是被从左边踩过，又被从右边踩过，其间某一刻，白雪兽自己也小心翼翼地从你身上跨了过去，就像国王跨过一个水洼，连头都没低一下。",
+          "兽群过去之后，它回来看了看。它从你的靴子一路嗅到头顶，用鼻子把你翻了个面，然后慢吞吞地把你往坡上推。到了山脊，它让你靠着一块岩石坐好，脸朝着山口，像一座路标石堆。从此每天傍晚，去饮水的兽群都在这里聚集，一头接一头从你面前走过。每一头都会停下来，嗅一嗅，再跨过你，小兽们也被教着这么做。",
+          "阿莉塞想回去接你，零却对她说，语气并不冷淡：那代价太大了。于是一行人掉头折返。魔导雪车没能抵达村子，载着半车空座回了第三站。大山底下的黑暗里，那扇门一直开着，妖异们仍在源源不断地钻出来，穿过兽群，经过山脊上那座石堆。如今石堆的肩头积了一点雪，头盔里还住进了一窝山鸟。"
+        ],
+        "title": "山脊上的石堆",
+        "reason": "白雪兽唤来满山野兽从你身上踏过，再把你摆成了路标"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614809
+    ],
+    "note": "Lapis Manalis - Boss 2: Galatea Magna",
+    "text": {
+      "en": {
+        "background": [
+          "Lapis Manalis is empty. The reapers who lived here, the Garleans who bound voidsent to their will and went to war with them, left long ago, and the mines below the village have been sealed. Only their tools have stayed behind: scythes on the walls, chains in the floors, and in the deepest workshop the dolls.",
+          "Galatea Magna was built to keep the voidsent in line, a great porcelain-faced puppet with a scythe in each hand and empty glass eyes. Nobody has told it that its makers are gone. It still keeps the workshop tidy and the table laid for them, every evening, as it was taught. When you come in, it turns its head with a click. You are not one of its makers. You are, however, the right size to sit at the table."
+        ],
+        "defeat": [
+          "It fights the way it was taught to deal with a voidsent that gets loose: with chains first, then the scythe, then the chains again. The chains find you wherever you stand. Its eyes glitter and you cannot move, and the scythe sweeps past so close that you feel the draught of it on your neck, then not so close. When you fall it stops immediately, as though somebody had said a word, and stands quite still for a while, considering what the rules say now.",
+          "The rules say that guests are to be seated. It lifts you very gently by the arms and carries you to the long table, where the other dolls are already waiting, small ones in their reapers' cloaks, cracked faces turned toward the head of the table. You are given the chair at the end. It sets a cup in front of you and pours. It is snow. It tucks a napkin into your collar. Then it takes its own place, folds its hands, and the meal begins, as it has every evening for years.",
+          "Every so often your head tips forward, and Galatea Magna comes round the table and sets it upright again with two fingers, the way one adjusts a doll. Alphinaud and Alisaie, hiding behind the door, can see you there among the porcelain faces, and there is no way in that does not pass the scythe. In Tertium they mark the mountain off as lost. In the workshop the cups are refilled, and you sit at the head of a table of dolls, the only guest it has ever had."
+        ],
+        "title": "Guest at the Dolls' Table",
+        "reason": "Galatea Magna sat you among its dolls and poured you tea made of snow"
+      },
+      "ja": {
+        "background": [
+          "ラピス・マナリスには誰もいない。妖異を意のままに従え、それを率いて戦に出た帝国の鎌使いたちは、とうの昔にここを去り、村の下の坑道は封じられた。残っているのは道具だけだ。壁の大鎌、床の鎖、そして最も深い工房に、人形たちがいる。",
+          "ガラテア・マグナは、妖異を統べるために造られた。陶器の顔に硝子の目、両の手に大鎌を持つ巨大な人形だ。作り手たちがもういないことを、誰も教えてはいない。だから今も工房を片づけ、毎夕、教えられたとおりに彼らのための食卓を整えている。あなたが入っていくと、かちりと音を立てて首を巡らせた。あなたは作り手ではない。だが、食卓につくのにちょうどいい大きさではあった。"
+        ],
+        "defeat": [
+          "解き放たれた妖異を扱うときに教わったとおりの戦い方だった。まず鎖、次に鎌、そしてまた鎖。どこに立っても、鎖が見つけてくる。硝子の目がきらりと光るとあなたは動けなくなり、鎌が首筋に風を感じるほどすれすれを過ぎていく。やがて、すれすれではなくなる。あなたが倒れると、誰かが合図の言葉でも口にしたように、人形はぴたりと止まった。そしてしばらくじっと立ち、今はどの決まりに従うべきかを考えていた。",
+          "決まりによれば、客は席に案内するものだ。人形はひどく優しくあなたの両腕を持ち上げ、長い食卓へ運んだ。そこではほかの人形たちが待っている。鎌使いの外套をまとった小さな人形たちが、ひびの入った顔を上座へ向けていた。あなたにはいちばん端の椅子が与えられた。目の前に杯が置かれ、注がれる。雪だった。襟元にナプキンが挟まれる。それから人形は自分の席に着いて手を組み、食事が始まった。もう何年も、毎夕そうしてきたように。",
+          "ときおり、あなたの頭が前に傾く。するとガラテア・マグナが卓を回ってきて、人形の具合を直すように、二本の指でまっすぐに戻した。扉の陰に隠れたアルフィノとアリゼーには、陶器の顔の間に座るあなたが見えている。だが、鎌の傍を通らずに中へ入る道はない。テルティウムでは、あの山は失われたものとして地図に印がつけられた。工房では杯に雪が注ぎ足され、あなたは人形たちの食卓の端に座っている。あの人形が迎えた、ただひとりの客として。"
+        ],
+        "title": "人形たちの晩餐",
+        "reason": "ガラテア・マグナに人形たちの食卓へ座らされ、雪の茶を注がれた"
+      },
+      "de": {
+        "background": [
+          "Lapis Manalis ist leer. Die Sensenmeister, die hier lebten, Garlear, die Nichtsgesandte an ihren Willen banden und mit ihnen in den Krieg zogen, sind längst fort, und die Stollen unter dem Dorf wurden versiegelt. Nur ihr Werkzeug ist geblieben: Sensen an den Wänden, Ketten im Boden und in der tiefsten Werkstatt die Puppen.",
+          "Galatea Magna wurde gebaut, um Nichtsgesandte in Schach zu halten, eine große Puppe mit Porzellangesicht, einer Sense in jeder Hand und leeren Glasaugen. Niemand hat ihr gesagt, dass ihre Erbauer fort sind. Noch immer hält sie die Werkstatt in Ordnung und deckt jeden Abend für sie den Tisch, so wie man es ihr beigebracht hat. Als du eintrittst, dreht sie mit einem Klicken den Kopf. Du gehörst nicht zu ihren Erbauern. Für einen Platz am Tisch hast du allerdings genau die richtige Größe."
+        ],
+        "defeat": [
+          "Sie kämpft so, wie man es ihr für einen entlaufenen Nichtsgesandten beigebracht hat: erst mit Ketten, dann mit der Sense, dann wieder mit Ketten. Die Ketten finden dich, wo immer du stehst. Ihre Augen funkeln, und du kannst dich nicht rühren, und die Sense fährt so dicht vorbei, dass du den Luftzug im Nacken spürst, dann nicht mehr ganz so dicht. Als du fällst, hält sie sofort inne, als hätte jemand ein Wort gesagt, und steht eine Weile ganz still, um zu überlegen, was die Regeln jetzt vorschreiben.",
+          "Die Regeln schreiben vor, dass Gäste Platz nehmen. Sehr sanft hebt sie dich an den Armen hoch und trägt dich an die lange Tafel, wo die anderen Puppen schon warten, kleine in Sensenmeistermänteln, die gesprungenen Gesichter dem Kopfende zugewandt. Du bekommst den Stuhl am Ende. Sie stellt dir eine Tasse hin und schenkt ein. Es ist Schnee. Sie steckt dir eine Serviette in den Kragen. Dann setzt sie sich auf ihren eigenen Platz, faltet die Hände, und das Mahl beginnt, wie jeden Abend seit Jahren.",
+          "Hin und wieder kippt dir der Kopf nach vorn, und Galatea Magna kommt um den Tisch und richtet ihn mit zwei Fingern wieder auf, so wie man eine Puppe zurechtrückt. Alphinaud und Alisaie, hinter der Tür versteckt, sehen dich dort zwischen den Porzellangesichtern, und es gibt keinen Weg hinein, der nicht an der Sense vorbeiführt. In Tertium verzeichnet man den Berg als verloren. In der Werkstatt werden die Tassen nachgefüllt, und du sitzt am Ende einer Puppentafel, der einzige Gast, den sie je hatte."
+        ],
+        "title": "Zu Gast bei den Puppen",
+        "reason": "Galatea Magna setzte dich an ihre Puppentafel und schenkte Schnee ein"
+      },
+      "fr": {
+        "background": [
+          "Lapis Manalis est vide. Les faucheurs qui vivaient ici, ces Garlemaldais qui pliaient les créatures du néant à leur volonté et partaient en guerre avec elles, sont partis depuis longtemps, et les galeries sous le village ont été scellées. Seuls leurs outils sont restés : des faux aux murs, des chaînes dans le sol et, dans l'atelier le plus profond, les poupées.",
+          "Galatea Magna fut construite pour tenir le néant en respect : une grande marionnette au visage de porcelaine, une faux dans chaque main, des yeux de verre vides. Personne ne lui a dit que ses créateurs n'étaient plus là. Elle tient toujours l'atelier en ordre et dresse pour eux la table chaque soir, comme on le lui a appris. Quand vous entrez, elle tourne la tête avec un déclic. Vous n'êtes pas de ses créateurs. Vous avez, en revanche, la bonne taille pour vous asseoir à table."
+        ],
+        "defeat": [
+          "Elle se bat comme on lui a appris à traiter une créature échappée : d'abord les chaînes, puis la faux, puis les chaînes encore. Les chaînes vous trouvent où que vous soyez. Ses yeux scintillent et vous ne pouvez plus bouger, et la faux passe si près que vous en sentez le souffle sur votre nuque, puis plus si près. Quand vous tombez, elle s'arrête net, comme si quelqu'un avait dit un mot, et reste un moment immobile, à se demander ce que prévoient maintenant les règles.",
+          "Les règles prévoient qu'on installe les invités. Elle vous soulève très doucement par les bras et vous porte jusqu'à la longue table où attendent déjà les autres poupées, petites, en capes de faucheurs, leurs visages fêlés tournés vers le haut bout. On vous donne la chaise du bout. Elle pose une tasse devant vous et sert. C'est de la neige. Elle vous glisse une serviette dans le col. Puis elle prend sa propre place, joint les mains, et le repas commence, comme chaque soir depuis des années.",
+          "De temps à autre, votre tête bascule en avant, et Galatea Magna fait le tour de la table pour la redresser de deux doigts, comme on arrange une poupée. Cachés derrière la porte, Alphinaud et Alisaie vous voient parmi les visages de porcelaine, et il n'est aucun chemin pour entrer qui ne passe devant la faux. À Tertium, on raye la montagne de la carte. Dans l'atelier, on remplit les tasses, et vous êtes assis au bout d'une table de poupées, seul invité qu'elle ait jamais reçu."
+        ],
+        "title": "À la table des poupées",
+        "reason": "Galatea Magna vous a assis parmi ses poupées et servi du thé de neige"
+      },
+      "zh": {
+        "background": [
+          "冥魂石洞空无一人。住在这里的钐镰客，那些把妖异驯服成手下、带着它们上战场的加雷马人，早就离开了，村子底下的坑道也被封死了。留下来的只有他们的工具：墙上的大镰，地上的锁链，还有最深处那间工坊里的人偶。",
+          "大型伽拉忒亚人偶是造来管束妖异的，瓷做的脸，玻璃做的眼睛，空洞无神，两手各握一把大镰。没有人告诉过它，造它的人已经不在了。所以它至今仍把工坊收拾得整整齐齐，每天傍晚照着当年教的样子，替他们摆好餐桌。你一进门，它的脑袋咔哒一声转了过来。你不是造它的人。不过，你的个头倒正适合上桌。"
+        ],
+        "defeat": [
+          "它的打法，就是当年教它对付挣脱的妖异时的那一套：先锁链，再镰刀，然后又是锁链。无论你站在哪儿，锁链都能找到你。它的玻璃眼一闪，你就动弹不得，镰刀贴着你的脖颈掠过，近得能感觉到那阵风，后来就不只是近了。你倒下的那一刻，它立刻停了手，像是有人发了口令，然后一动不动地站了一阵，琢磨眼下规矩该怎么办。",
+          "规矩说，客人要请入座。它非常轻柔地托起你的双臂，把你抱到长桌边，其他人偶已经在那里等着了，都是些披着钐镰客斗篷的小人偶，一张张有裂纹的脸朝着桌首。你分到了桌尾的那把椅子。它在你面前放下一只杯子，斟满。是雪。它又把一块餐巾掖进你的衣领，然后回到自己的座位，两手交叠，晚餐开始了，就像这么多年来的每一个傍晚。",
+          "你的头时不时往前一耷拉，大型伽拉忒亚人偶就绕过桌子走来，用两根手指把它扶正，就像摆弄一只人偶。阿尔菲诺和阿莉塞躲在门后，看得见你坐在一张张瓷脸中间，可是要进去，无论走哪条路都得经过那把镰刀。第三站那边，已经把这座山标成了失地。工坊里，杯子又斟满了雪，你坐在人偶们的长桌尽头，是它迎来过的唯一一位客人。"
+        ],
+        "title": "人偶们的晚宴",
+        "reason": "大型伽拉忒亚人偶请你入席，坐在一群人偶中间，给你斟了一杯雪"
+      }
+    }
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      12
+    ],
+    "note": "Adventurer Gridania begins to trust; Guardian Tree, Central Shroud; Quzal Huatotl and Ixal; allies Galfrid, Yda, Papalymo",
+    "text": {
+      "en": {
+        "title": "Feathers Stuck On",
+        "reason": "The Ixal stuck feathers all over you and called you a chick",
+        "background": [
+          "You are a young adventurer whom Gridania has begun to trust. The Guardian Tree is the oldest tree in the forest of the Central Shroud, and every Gridanian holds it sacred. The bird-men called Ixal have surrounded it in great numbers. Their leader, Quzal Huatotl the Shrieker, says they will cut a crystal out of the tree as an offering to their god. Galfrid, Yda and Papalymo fight with you. You hold the center of the line. If you lose, the Ixal will cut into the sacred tree."
+        ],
+        "defeat": [
+          "The Ixal come in waves. You hold the center, but they fly over the line and land behind you. Their leader swoops down and strikes you with his talons. A spear hits your leg. You fall at the roots of the sacred tree.",
+          "The Ixal gather round you and screech. Their leader, Quzal Huatotl the Shrieker, looks at you with his head on one side. “No feathers,” he says. “A bald chick that fell out of the nest.” He pulls a handful of feathers from a dead bird and tells his warriors to bring pine sap from the tree.",
+          "The warriors smear sap on your arms, your shoulders and your hair. Then they stick the feathers on, one by one. They argue about where each feather should go. One sticks a long feather in your hair like a crest. Another sticks small ones on your cheeks. When they are done, the leader flaps his wings at you. “Fly, chick,” he says. You cannot move. The Ixal laugh their screeching laugh. Galfrid, Yda and Papalymo are pushed back. Then the Ixal turn to the tree with their axes."
+        ]
+      },
+      "ja": {
+        "title": "羽根をつけられて",
+        "reason": "イクサル族はあなたの体じゅうに羽根を貼りつけ、ひなと呼んだ",
+        "background": [
+          "あなたはグリダニアで信頼され始めた若い冒険者だ。守護の大樹は黒衣森の中央森林で一番古い木で、グリダニアの人々はみな神聖なものとして敬っている。鳥人イクサルが大勢でその木を取り囲んだ。頭目の高声のクザル・ファトトルは、木の中からクリスタルを切り出して自分たちの神に捧げると言っている。ガルフリッド、イダ、パパリモがあなたと共に戦う。あなたは陣の真ん中を任された。負ければ、イクサルは神聖な木に刃を入れる。"
+        ],
+        "defeat": [
+          "イクサル族が波のように押し寄せてくる。あなたは陣の中央を守るが、彼らは陣を飛び越え、あなたの後ろに降りる。族長が舞い降り、鉤爪であなたを打つ。槍が足に刺さる。あなたは聖なる木の根元に倒れる。",
+          "イクサル族があなたを囲み、甲高く鳴く。族長の金切り声のクザル・フアトトルが首をかしげてあなたを見る。「羽根がない。巣から落ちた、はげたひなだ」。族長は死んだ鳥から羽根をひとつかみ抜き、戦士たちに木から松やにを取ってこいと言う。",
+          "戦士たちはあなたの腕に、肩に、髪に松やにを塗る。それから羽根を一本ずつ貼りつけていく。どこにどの羽根をつけるかで、彼らは言い争う。一人はあなたの髪に長い羽根を一本立て、とさかのようにする。別の一人はあなたのほおに小さな羽根を貼る。終わると、族長はあなたに向かって翼をばたつかせる。「飛べ、ひな」。あなたは動けない。イクサル族が甲高い声で笑う。ガルフリッドとイダとパパリモは押し返されている。それからイクサル族は斧を手に、木の方へ向かう。"
+        ]
+      },
+      "de": {
+        "title": "Mit Federn beklebt",
+        "reason": "Die Ixal klebten dir überall Federn an und nannten dich ein Küken",
+        "background": [
+          "Du bist eine junge Abenteurerin, der Gridania zu vertrauen beginnt. Der Schutzbaum ist der älteste Baum im Tiefen Wald, und alle Leute aus Gridania halten ihn heilig. Die Vogelwesen namens Ixal haben ihn in großer Zahl umstellt. Ihr Anführer Quzal Huatotl sagt, sie werden einen Kristall aus dem Baum schneiden und ihrem Gott opfern. Galfrid, Yda und Papalymo kämpfen mit dir. Du hältst die Mitte der Linie. Wenn du verlierst, schneiden die Ixal in den heiligen Baum."
+        ],
+        "defeat": [
+          "Die Ixal kommen in Wellen. Du hältst die Mitte, aber sie fliegen über die Linie und landen hinter dir. Ihr Anführer stößt herab und trifft dich mit seinen Krallen. Ein Speer trifft dein Bein. Du fällst zwischen die Wurzeln des heiligen Baumes.",
+          "Die Ixal umringen dich und kreischen. Ihr Anführer, Quzal Huatotl der Schreier, legt den Kopf schief und sieht dich an. „Keine Federn“, sagt er. „Ein federloses Küken, das aus dem Nest gefallen ist.“ Er rupft einem toten Vogel eine Handvoll Federn aus und lässt seine Krieger Harz vom Baum holen.",
+          "Die Krieger schmieren Harz auf deine Arme, deine Schultern und dein Haar. Dann kleben sie die Federn an, eine nach der anderen. Sie streiten, wohin jede Feder gehört. Einer steckt dir eine lange Feder ins Haar wie einen Kamm. Ein anderer klebt dir kleine auf die Wangen. Als sie fertig sind, schlägt der Anführer vor dir mit den Flügeln. „Flieg, Küken“, sagt er. Du kannst dich nicht bewegen. Die Ixal lachen ihr kreischendes Lachen. Galfrid, Yda und Papalymo werden zurückgedrängt. Dann gehen die Ixal mit ihren Äxten auf den Baum zu."
+        ]
+      },
+      "fr": {
+        "title": "Couverte de plumes",
+        "reason": "Les Ixal vous ont collé des plumes partout et vous ont appelée oisillon",
+        "background": [
+          "Vous êtes une jeune aventurière en qui Gridania commence à avoir confiance. L'Arbre gardien est le plus vieil arbre de la Forêt centrale, et tous les Gridaniens le tiennent pour sacré. Les hommes-oiseaux appelés Ixal l'ont encerclé en grand nombre. Leur chef, Quzal Huatotl le hurleur, dit qu'ils vont tailler un cristal dans l'arbre pour l'offrir à leur dieu. Galfrid, Yda et Papalymo se battent avec vous. Vous tenez le centre de la ligne. Si vous perdez, les Ixal entailleront l'arbre sacré."
+        ],
+        "defeat": [
+          "Les Ixal arrivent par vagues. Vous tenez le centre, mais ils volent par-dessus la ligne et se posent derrière vous. Leur chef fond sur vous et vous frappe de ses serres. Une lance vous touche à la jambe. Vous tombez entre les racines de l’arbre sacré.",
+          "Les Ixal vous entourent et poussent des cris aigus. Leur chef, Quzal Huatotl le Hurleur, penche la tête et vous regarde. « Pas de plumes, dit-il. Un oisillon sans plumes tombé du nid. » Il arrache une poignée de plumes à un oiseau mort et envoie ses guerriers chercher de la résine sur l’arbre.",
+          "Les guerriers étalent la résine sur vos bras, vos épaules et vos cheveux. Puis ils collent les plumes une par une. Ils se disputent pour savoir où va chaque plume. L’un vous plante une longue plume dans les cheveux, comme une crête. Un autre vous en colle des petites sur les joues. Quand ils ont fini, le chef bat des ailes devant vous. « Vole, oisillon », dit-il. Vous ne pouvez pas bouger. Les Ixal rient de leur rire aigu. Galfrid, Yda et Papalymo sont repoussés. Puis les Ixal marchent vers l’arbre avec leurs haches."
+        ]
+      },
+      "zh": {
+        "title": "粘满羽毛",
+        "reason": "伊克萨尔族在你身上粘满羽毛，叫你雏鸟",
+        "background": [
+          "你是开始受到格里达尼亚信任的年轻冒险者。守护大树是黑衣森林中央林区最古老的树，每个格里达尼亚人都把它当作圣物。大批鸟人族伊克萨尔包围了这棵树。他们的头领高鸣者库扎尔·法托特尔说，要从树里砍出一块水晶献给他们的神。加尔弗里德、伊达和帕帕力莫和你一起战斗。你守在阵线正中间。你要是输了，伊克萨尔就会砍开这棵神圣的大树。"
+        ],
+        "defeat": [
+          "伊克萨尔族一波接一波地冲上来。你守住阵线中间，可是他们从阵线上空飞过去，落在你背后。他们的头领俯冲下来，用爪子抓中了你。一支长矛刺中你的腿。你倒在圣树的树根旁边。",
+          "伊克萨尔族围住你，尖声大叫。头领高鸣者库扎尔·法托特尔歪着头看你。“没有羽毛，”他说，“一只从窝里掉出来的秃毛雏鸟。”他从一只死鸟身上拔下一把羽毛，叫战士们去树上取松脂。",
+          "战士们把松脂抹在你的胳膊上、肩膀上和头发上。然后他们把羽毛一根一根粘上去。他们为每根羽毛该粘在哪里争吵。一个战士在你头发里插了一根长羽毛，像鸡冠一样。另一个在你脸颊上粘了几根小羽毛。粘完以后，头领对着你扇了扇翅膀。“飞啊，雏鸟，”他说。你动不了。伊克萨尔族发出尖利的笑声。加尔弗里德、伊达和帕帕力莫被逼退了。然后伊克萨尔族拿着斧头朝大树走去。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      36
+    ],
+    "note": "Adventurer Limsa begins to trust; Swiftperch, Western La Noscea; Baenryss of the Deep and Serpent Reavers; allies Ryssfloh, Yellowjacket, Y'shtola",
+    "text": {
+      "en": {
+        "title": "In the Net with the Fish",
+        "reason": "The pirates netted you with the day's catch and hauled you up the beach",
+        "background": [
+          "You are a young adventurer whom Limsa Lominsa has begun to trust. The Serpent Reavers, pirates who serve the Sahagin fish-men, want to take people from a small village in Western La Noscea as offerings to the Sahagin's god. The navy is fighting elsewhere. Only a few soldiers in yellow jackets, Y'shtola and you are left to defend the village. The pirates come up from the beach. Their leader, Baenryss of the Deep, has lived with the Sahagin so long that he smells of fish. If you lose, the villagers will be carried off."
+        ],
+        "defeat": [
+          "The pirates come up the beach in a crowd. You fight at the water's edge, and the waves pull at your feet. A pirate throws a weighted net over you. You cut part of it, but Baenryss of the Deep strikes you with a club. You fall in the wet sand.",
+          "Baenryss leans over you. He smells of fish. “The Sahagin like their offerings fresh,” he says. His men pull the net tight around you. Then they bring the net they used that morning, full of fish, and empty it on top of you. Fish slap against your face and slide into your armor. They tie both nets together.",
+          "“Pull,” Baenryss says. Four pirates take the ropes and haul the net up the beach, with you and the fish inside. At the top they stop and sort the catch. They pick out the small fish and throw them back into the sea. They pick you up, look at you and put you back with the big fish. “Keep that one,” Baenryss says. “It is not worth much, but it is big.” Y'shtola is pushed back by the pirates. They leave you in the net, and go up to the village to take the people."
+        ]
+      },
+      "ja": {
+        "title": "魚と一緒に網の中",
+        "reason": "海賊たちはあなたをその日の獲物と一緒に網に入れ、浜を引きずった",
+        "background": [
+          "あなたはリムサ・ロミンサで信頼され始めた若い冒険者だ。魚人サハギン族に仕える海賊団「海蛇の舌」が、西ラノシアの小さな村の人々を、サハギン族の神への生贄としてさらおうとしている。海軍はよそで戦っている。村を守るのは、黄色い上着の兵士が数人と、ヤ・シュトラと、あなただけだ。海賊たちが浜から上がってくる。頭目の溺没のベーンリスは、長くサハギン族と暮らしていたので、魚のにおいがする。負ければ、村人たちは連れ去られる。"
+        ],
+        "defeat": [
+          "海賊たちが浜から群れになって上がってくる。あなたは波打ちぎわで戦い、波が足を引く。一人の海賊が重りのついた網をあなたに投げる。あなたは網の一部を切るが、深淵のバエンリスがこん棒であなたを打つ。あなたはぬれた砂の上に倒れる。",
+          "バエンリスがあなたの上にかがみこむ。魚のにおいがする。「サハギン族は生きのいい捧げものが好きでな」と彼は言う。手下たちが網をあなたの周りで締める。それから、朝に使った魚でいっぱいの網を持ってきて、あなたの上に空ける。魚があなたの顔をたたき、鎧の中にすべりこむ。手下たちは二つの網を結び合わせる。",
+          "「引け」とバエンリスが言う。四人の海賊が縄を取り、あなたと魚の入った網を浜の上へ引きずっていく。上まで来ると、海賊たちは止まって獲物をより分ける。小さな魚を拾って海へ投げ返す。あなたを持ち上げて眺め、大きな魚の方へ戻す。「そいつは取っておけ」とバエンリスは言う。「値打ちはないが、でかい」。ヤ・シュトラは海賊たちに押し返されている。海賊たちはあなたを網に入れたまま、村人を連れていくために村へ上がっていく。"
+        ]
+      },
+      "de": {
+        "title": "Im Netz mit den Fischen",
+        "reason": "Die Piraten zogen dich mit dem Fang im Netz den Strand hinauf",
+        "background": [
+          "Du bist eine junge Abenteurerin, der Limsa Lominsa zu vertrauen beginnt. Die Piraten der Seeschlangen dienen den Sahagin, einem Volk von Fischmenschen. Sie wollen Leute aus einem kleinen Dorf im Westlichen La Noscea als Opfer für den Gott der Sahagin holen. Die Flotte kämpft anderswo. Nur ein paar Soldaten in gelben Jacken, Y'shtola und du verteidigen das Dorf. Die Piraten kommen vom Strand herauf. Ihr Anführer Baenryss hat so lange bei den Sahagin gelebt, dass er nach Fisch riecht. Wenn du verlierst, werden die Dorfleute verschleppt."
+        ],
+        "defeat": [
+          "Die Piraten kommen in einem Haufen den Strand herauf. Du kämpfst am Wasser, und die Wellen ziehen an deinen Füßen. Ein Pirat wirft ein beschwertes Netz über dich. Du zerschneidest einen Teil davon, aber Baenryss aus der Tiefe trifft dich mit einer Keule. Du fällst in den nassen Sand.",
+          "Baenryss beugt sich über dich. Er riecht nach Fisch. „Die Sahagin mögen ihre Opfer frisch“, sagt er. Seine Männer ziehen das Netz um dich fest. Dann holen sie das Netz von heute Morgen, voller Fische, und leeren es über dir aus. Fische klatschen dir ins Gesicht und rutschen in deine Rüstung. Sie binden beide Netze zusammen.",
+          "„Zieht“, sagt Baenryss. Vier Piraten nehmen die Seile und ziehen das Netz mit dir und den Fischen den Strand hinauf. Oben halten sie an und sortieren den Fang. Die kleinen Fische suchen sie heraus und werfen sie ins Meer zurück. Dich heben sie hoch, sehen dich an und legen dich zurück zu den großen Fischen. „Die behalten wir“, sagt Baenryss. „Viel wert ist sie nicht, aber groß.“ Y'shtola wird von den Piraten zurückgedrängt. Sie lassen dich im Netz liegen und gehen ins Dorf hinauf, um die Leute zu holen."
+        ]
+      },
+      "fr": {
+        "title": "Dans le filet avec les poissons",
+        "reason": "Les pirates vous ont prise au filet avec les poissons",
+        "background": [
+          "Vous êtes une jeune aventurière en qui Limsa Lominsa commence à avoir confiance. Les pillards du serpent, des pirates au service des hommes-poissons sahuagins, veulent prendre les habitants d'un petit village de Noscea occidentale pour les offrir au dieu des Sahuagins. La flotte se bat ailleurs. Il ne reste que quelques soldats en casaque jaune, Y'shtola et vous pour défendre le village. Les pirates montent de la plage. Leur chef, Baenryss le noyé, a vécu si longtemps avec les Sahuagins qu'il sent le poisson. Si vous perdez, les villageois seront emmenés."
+        ],
+        "defeat": [
+          "Les pirates montent de la plage en foule. Vous vous battez au bord de l’eau, et les vagues tirent vos pieds. Un pirate jette sur vous un filet lesté. Vous en coupez une partie, mais Baenryss des Profondeurs vous frappe avec une massue. Vous tombez dans le sable mouillé.",
+          "Baenryss se penche sur vous. Il sent le poisson. « Les Sahagins aiment leurs offrandes bien fraîches », dit-il. Ses hommes serrent le filet autour de vous. Puis ils apportent le filet du matin, plein de poissons, et le vident sur vous. Les poissons vous claquent sur le visage et glissent dans votre armure. Ils attachent les deux filets ensemble.",
+          "« Tirez », dit Baenryss. Quatre pirates prennent les cordes et traînent le filet sur la plage, avec vous et les poissons dedans. En haut, ils s’arrêtent et trient la pêche. Ils sortent les petits poissons et les rejettent à la mer. Ils vous soulèvent, vous regardent et vous remettent avec les gros poissons. « Celle-là, on la garde, dit Baenryss. Elle ne vaut pas grand-chose, mais elle est grosse. » Y’shtola est repoussée par les pirates. Ils vous laissent dans le filet et montent au village pour prendre les habitants."
+        ]
+      },
+      "zh": {
+        "title": "和鱼一起进网",
+        "reason": "海盗们把你和当天的渔获一起装进网里，拖上了海滩",
+        "background": [
+          "你是开始受到利姆萨·罗敏萨信任的年轻冒险者。海蛇之舌是一伙替鱼人族沙哈金卖命的海盗，他们要从西拉诺西亚的一个小村子抓人，献给沙哈金族的神。海军在别处作战。守村子的只有几个穿黄衣服的士兵、雅·修特拉和你。海盗们从海滩上走上来。他们的头目溺水鬼贝恩利斯跟沙哈金族一起生活得太久，身上有一股鱼腥味。你要是输了，村民们就会被抓走。"
+        ],
+        "defeat": [
+          "海盗们成群地从海滩上走上来。你在水边作战，海浪拉扯着你的脚。一个海盗把一张带坠子的网撒到你身上。你割破了一部分，溺水鬼贝恩利斯用木棒打中了你。你倒在湿沙子里。",
+          "贝恩利斯弯下腰看着你，身上一股鱼腥味。“沙哈金族喜欢新鲜的祭品，”他说。他的手下把网在你身上收紧。然后他们拿来早上打的一网鱼，全倒在你身上。鱼拍打着你的脸，滑进你的盔甲里。他们把两张网绑在一起。",
+          "“拉，”贝恩利斯说。四个海盗抓起绳子，把装着你和鱼的网往海滩上拖。到了上面，他们停下来挑拣渔获。他们把小鱼挑出来，扔回海里。他们把你提起来看了看，又放回大鱼中间。“这个留着，”贝恩利斯说，“不值什么钱，但是个头大。”雅·修特拉被海盗们逼退了。他们把你留在网里，上村子去抓人了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      38
+    ],
+    "note": "Adventurer becoming known in Ul'dah; the Unholy Heir, Central Thanalan; Garibald and outlaws; allies Owyne, Papashan, Sultansworn",
+    "text": {
+      "en": {
+        "title": "Queen for a Moment",
+        "reason": "The outlaws put the stolen crown on your head and bowed to you in mockery",
+        "background": [
+          "You are an adventurer whose name is becoming known in Ul'dah. The crown of Ul'dah has been stolen from the royal vault. Owyne, the royal guard who was on watch that night, has received a ransom note. You go with him to a ruined place in Central Thanalan to pay. Garibald, the outlaw leader, waits there with a bowman, a brawler and a spellweaver. Garibald laughs at the payment and calls off the deal. Owyne tells you to run. If you lose, Owyne and the crown are both lost."
+        ],
+        "defeat": [
+          "The bowman shoots at you from the rocks. The brawler gets close and punches you in the stomach. The spellweaver's fire hits your back. Garibald finishes it with the pommel of his sword. You fall in the dust.",
+          "Garibald takes the stolen crown out of a bag. He turns it in his hands. “Everyone in Ul'dah is looking for this,” he says. “Let us see whose head it fits.” He kneels and puts the crown on your head. It slips over one eye. He pushes it straight. “Long live the queen,” he says.",
+          "The outlaws bow to you, one after another. “Your Majesty,” says the brawler, and bows so low that his nose almost touches yours. “What are your orders, Your Majesty?” asks the bowman. You say nothing. “The queen is tired,” Garibald says. “The queen cannot stand.” They laugh. The spellweaver asks you to bless him, takes your hand and puts it on his head. When they have had enough, Garibald takes the crown back and puts it in the bag. “Your reign is over,” he says. They tie up Owyne, the royal guard, and walk away with the crown."
+        ]
+      },
+      "ja": {
+        "title": "ひとときの女王",
+        "reason": "無法者たちは盗んだ王冠をあなたにかぶせ、ふざけておじぎをした",
+        "background": [
+          "あなたはウルダハで名前を知られ始めた冒険者だ。ウルダハの王冠が宝物庫から盗まれた。その夜の見張りだった近衛騎士オワインのもとに、身代金を要求する手紙が届いた。あなたは彼と一緒に、身代金を払うため中央ザナラーンの廃墟へ向かう。そこでは無法者の頭、外道のガリバルドが、弓術士、格闘士、幻術士を連れて待っている。ガリバルドは差し出された支払いを見て笑い、取引をやめると言う。オワインはあなたに逃げろと言う。負ければ、オワインも王冠も失われる。"
+        ],
+        "defeat": [
+          "弓使いが岩の上からあなたを射る。格闘士が近づき、あなたの腹を殴る。呪術士の炎があなたの背中に当たる。ガリバルドが剣の柄頭でとどめを刺す。あなたは砂ぼこりの中に倒れる。",
+          "ガリバルドが袋から盗んだ王冠を取り出す。手の中でそれを回す。「ウルダハじゅうがこれを探している。誰の頭に合うか見てみよう」。ガリバルドはひざをつき、王冠をあなたの頭にかぶせる。王冠は片目の上までずり落ちる。ガリバルドはそれをまっすぐに直す。「女王陛下ばんざい」と彼は言う。",
+          "無法者たちが一人ずつあなたにおじぎをする。「陛下」と格闘士が言い、鼻があなたの鼻につきそうなほど深く頭を下げる。「ご命令は、陛下？」と弓使いが聞く。あなたは何も言わない。「女王はお疲れだ」とガリバルドが言う。「女王は立てないのだ」。彼らは笑う。呪術士は祝福してくださいと言って、あなたの手を取り、自分の頭にのせる。気がすむと、ガリバルドは王冠を取り返して袋に入れる。「おまえの治世は終わりだ」。無法者たちは近衛兵のオワインを縛り上げ、王冠を持って立ち去る。"
+        ]
+      },
+      "de": {
+        "title": "Königin für einen Augenblick",
+        "reason": "Die Gesetzlosen setzten dir die Krone auf und verneigten sich",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name in Ul'dah bekannt wird. Die Krone von Ul'dah wurde aus der königlichen Schatzkammer gestohlen. Owyne, der Leibwächter, der in jener Nacht Wache hatte, hat eine Lösegeldforderung bekommen. Du gehst mit ihm zu einer Ruine im Zentralen Thanalan, um zu bezahlen. Dort wartet Garibald, der Anführer der Gesetzlosen, mit einem Schützen, einem Boxer und einem Hexer. Garibald lacht über die Bezahlung und lässt den Handel platzen. Owyne sagt dir, du sollst fliehen. Wenn du verlierst, sind Owyne und die Krone verloren."
+        ],
+        "defeat": [
+          "Der Bogenschütze schießt von den Felsen auf dich. Der Faustkämpfer kommt nah heran und schlägt dir in den Magen. Das Feuer des Zauberers trifft deinen Rücken. Garibald erledigt den Rest mit dem Knauf seines Schwertes. Du fällst in den Staub.",
+          "Garibald holt die gestohlene Krone aus einem Beutel. Er dreht sie in den Händen. „Ganz Ul'dah sucht danach“, sagt er. „Mal sehen, auf wessen Kopf sie passt.“ Er kniet sich hin und setzt dir die Krone auf. Sie rutscht dir über ein Auge. Er rückt sie gerade. „Lang lebe die Königin“, sagt er.",
+          "Die Gesetzlosen verneigen sich vor dir, einer nach dem anderen. „Majestät“, sagt der Faustkämpfer und verbeugt sich so tief, dass seine Nase fast deine berührt. „Was befehlt Ihr, Majestät?“, fragt der Bogenschütze. Du sagst nichts. „Die Königin ist müde“, sagt Garibald. „Die Königin kann nicht stehen.“ Sie lachen. Der Zauberer bittet dich um deinen Segen, nimmt deine Hand und legt sie auf seinen Kopf. Als sie genug haben, nimmt Garibald die Krone zurück und steckt sie in den Beutel. „Deine Herrschaft ist vorbei“, sagt er. Sie fesseln Owyne, den Leibwächter, und gehen mit der Krone davon."
+        ]
+      },
+      "fr": {
+        "title": "Reine un instant",
+        "reason": "Les bandits vous ont mis la couronne et se sont inclinés",
+        "background": [
+          "Vous êtes une aventurière dont le nom commence à être connu à Ul'dah. La couronne d'Ul'dah a été volée dans la salle du trésor royal. Owyne, le garde royal qui veillait cette nuit-là, a reçu une demande de rançon. Vous allez avec lui jusqu'à des ruines du Thanalan central pour payer. Garibald, le chef des hors-la-loi, y attend avec un archer, un pugiliste et un élémentaliste. Garibald se moque du paiement et annule l'échange. Owyne vous dit de fuir. Si vous perdez, Owyne et la couronne seront perdus."
+        ],
+        "defeat": [
+          "L’archer vous tire dessus depuis les rochers. Le pugiliste s’approche et vous frappe au ventre. Le feu de l’occultiste vous touche dans le dos. Garibald termine avec le pommeau de son épée. Vous tombez dans la poussière.",
+          "Garibald sort la couronne volée d’un sac. Il la tourne entre ses mains. « Tout Ul’dah la cherche, dit-il. Voyons sur quelle tête elle va. » Il s’agenouille et vous pose la couronne sur la tête. Elle glisse sur un œil. Il la remet droite. « Vive la reine », dit-il.",
+          "Les hors-la-loi s’inclinent devant vous, l’un après l’autre. « Majesté », dit le pugiliste, et il s’incline si bas que son nez touche presque le vôtre. « Quels sont vos ordres, Majesté ? » demande l’archer. Vous ne dites rien. « La reine est fatiguée, dit Garibald. La reine ne peut pas se lever. » Ils rient. L’occultiste vous demande de le bénir, prend votre main et la pose sur sa tête. Quand ils en ont assez, Garibald reprend la couronne et la remet dans le sac. « Ton règne est fini », dit-il. Ils attachent Owyne, le garde royal, et s’en vont avec la couronne."
+        ]
+      },
+      "zh": {
+        "title": "当了一会儿女王",
+        "reason": "不法之徒把偷来的王冠戴在你头上，假装向你行礼",
+        "background": [
+          "你是在乌尔达哈渐渐有了名气的冒险者。乌尔达哈的王冠从王宫宝库里被偷走了。那天夜里值班的近卫骑士欧文收到了一封勒索信。你跟他一起去中萨纳兰的一片废墟付赎金。不法之徒的头目堕落者加里巴尔德带着一个弓箭手、一个格斗家和一个幻术师在那里等着。加里巴尔德看了看带来的东西，笑着说这笔交易不做了。欧文叫你快跑。你要是输了，欧文和王冠就都完了。"
+        ],
+        "defeat": [
+          "弓箭手从岩石上向你射箭。格斗家冲到你跟前，一拳打在你肚子上。幻术师的火焰打中你的后背。加里巴尔德用剑柄给了你最后一下。你倒在尘土里。",
+          "加里巴尔德从袋子里拿出偷来的王冠，在手里转了转。“全乌尔达哈都在找这个，”他说，“看看它合谁的头。”他跪下来，把王冠戴在你头上。王冠滑下来遮住了一只眼睛。他把它扶正。“女王万岁，”他说。",
+          "不法之徒们一个接一个向你行礼。“陛下，”格斗家说，他的腰弯得那么低，鼻子差点碰到你的鼻子。“陛下有什么吩咐？”弓箭手问。你什么也没说。“女王累了，”加里巴尔德说，“女王站不起来。”他们哈哈大笑。幻术师请你为他祝福，拿起你的手放在自己头上。他们玩够了，加里巴尔德就把王冠拿回来，放进袋子里。“你的统治结束了，”他说。他们把近卫骑士欧文绑起来，带着王冠走了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      44
+    ],
+    "note": "Approved sample, handling kept on the spot; Steps of Nald, Ul'dah; three drunk bodyguards",
+    "text": {
+      "en": {
+        "title": "The Drinkers' Bench",
+        "reason": "The drunk bodyguards sat on your back and drank as if you were a bench",
+        "background": [
+          "You are a young adventurer, new to Ul'dah. A few days ago you defeated the giant in Copperbell Mines, and people in the city are starting to know your name. Today, on the Steps of Nald, a rich merchant says a refugee girl stole a piece of his meat. He sends his three drunk bodyguards to beat her. People walking past pretend not to see. You step in and stop them. If you lose, the girl will be taken away as a thief."
+        ],
+        "defeat": [
+          "The bodyguards are drunk, but there are three of them and they are strong. You knock one down. The other two grab you from behind and push you to the ground. They kick you until you cannot stand.",
+          "The merchant looks at you. “This is the adventurer who beat the giant?” he says to the crowd. “She cannot even beat my bodyguards.” The bodyguards are tired and want to sit down. There is no bench on the steps. One of them looks at you and laughs. He sits down on your back. The second one sits next to him. The third sits on your legs.",
+          "The merchant sends a boy for a jug of ale. The bodyguards pass it between them. They drink and talk, and when they laugh, they bounce on you. When one wants to sit more comfortably, he moves around on your back. Ale drips on your neck. One of them puts his mug down on your head and leaves it there. People walking past look at you and walk on. When the jug is empty, the bodyguards stand up and stretch. The guards take the refugee girl away in chains for theft."
+        ]
+      },
+      "ja": {
+        "title": "酔っぱらいの腰かけ",
+        "reason": "酔った用心棒たちはあなたの背中に座り、腰かけにして酒を飲んだ",
+        "background": [
+          "あなたはウルダハに来て間もない若い冒険者だ。数日前、カッパーベル銅山で巨人を倒し、街では少しずつ名前が知られ始めている。今日、ナル回廊で、金持ちの商人が、難民の娘に肉を一切れ盗まれたと言い出した。商人は酔った用心棒三人に娘を殴らせようとする。通りがかりの人々は見て見ぬふりをする。あなたは前に出て、彼らを止めた。負ければ、娘は泥棒として連れて行かれる。"
+        ],
+        "defeat": [
+          "用心棒たちは酔っているが、三人もいるうえに力も強い。あなたは一人を倒す。残りの二人に後ろからつかまれ、地面に押し倒される。あなたは立てなくなるまで蹴られる。",
+          "商人があなたを見る。「これが巨人を倒した冒険者か？」と彼は野次馬に言う。「わしの用心棒にも勝てんではないか」。用心棒たちは疲れて、座りたがっている。階段には腰かけがない。一人があなたを見て笑う。彼はあなたの背中に腰を下ろす。二人目がその隣に座る。三人目はあなたの足の上に座る。",
+          "商人は少年にエールの水差しを取りに行かせる。用心棒たちはそれを回し飲みする。飲んでしゃべり、笑うたびにあなたの上ではずむ。座り心地を直したいときは、あなたの背中の上で尻を動かす。エールがあなたの首にしたたる。一人はジョッキをあなたの頭の上に置き、そのままにする。通りがかった人々はあなたを見て、そのまま歩いていく。水差しが空になると、用心棒たちは立ち上がって伸びをする。難民の少女は盗みの罪で衛兵に鎖でつながれ、連れていかれる。"
+        ]
+      },
+      "de": {
+        "title": "Die Bank der Trinker",
+        "reason": "Die Betrunkenen saßen auf deinem Rücken wie auf einer Bank",
+        "background": [
+          "Du bist eine junge Abenteurerin und neu in Ul'dah. Vor ein paar Tagen hast du in den Kupferglocken-Mine den Riesen besiegt, und die Leute in der Stadt kennen allmählich deinen Namen. Heute behauptet ein reicher Händler im Nald-Kreuzgang, ein Flüchtlingsmädchen hat ihm ein Stück Fleisch gestohlen. Er schickt seine drei betrunkenen Leibwächter los, um sie zu schlagen. Die Leute gehen vorbei und tun, als sehen sie nichts. Du trittst dazwischen und hältst sie auf. Wenn du verlierst, wird das Mädchen als Diebin weggebracht."
+        ],
+        "defeat": [
+          "Die Leibwächter sind betrunken, aber sie sind zu dritt und stark. Du schlägst einen nieder. Die anderen beiden packen dich von hinten und drücken dich zu Boden. Sie treten dich, bis du nicht mehr stehen kannst.",
+          "Der Kaufmann sieht dich an. „Das ist die Abenteurerin, die den Riesen besiegt hat?“, sagt er zu den Leuten. „Sie kann nicht einmal meine Leibwächter besiegen.“ Die Leibwächter sind müde und wollen sitzen. Auf den Stufen gibt es keine Bank. Einer sieht dich an und lacht. Er setzt sich auf deinen Rücken. Der zweite setzt sich neben ihn. Der dritte setzt sich auf deine Beine.",
+          "Der Kaufmann schickt einen Jungen nach einem Krug Bier. Die Leibwächter reichen ihn herum. Sie trinken und reden, und wenn sie lachen, wippen sie auf dir. Wenn einer bequemer sitzen will, rutscht er auf deinem Rücken herum. Bier tropft dir in den Nacken. Einer stellt seinen Becher auf deinen Kopf und lässt ihn dort stehen. Leute gehen vorbei, sehen dich an und gehen weiter. Als der Krug leer ist, stehen die Leibwächter auf und strecken sich. Die Wachen führen das Flüchtlingsmädchen wegen Diebstahls in Ketten ab."
+        ]
+      },
+      "fr": {
+        "title": "Le banc des buveurs",
+        "reason": "Les ivrognes se sont assis sur votre dos comme sur un banc",
+        "background": [
+          "Vous êtes une jeune aventurière, arrivée depuis peu à Ul'dah. Il y a quelques jours, vous avez vaincu le géant des mines de Clochecuivre, et les gens de la ville commencent à connaître votre nom. Aujourd'hui, dans le Faubourg de Nald, un riche marchand dit qu'une jeune réfugiée lui a volé un morceau de viande. Il envoie ses trois gardes du corps ivres la battre. Les passants font semblant de ne rien voir. Vous vous interposez et vous les arrêtez. Si vous perdez, la fille sera emmenée comme voleuse."
+        ],
+        "defeat": [
+          "Les gardes du corps sont ivres, mais ils sont trois et ils sont forts. Vous en assommez un. Les deux autres vous attrapent par-derrière et vous poussent au sol. Ils vous donnent des coups de pied jusqu’à ce que vous ne puissiez plus vous lever.",
+          "Le marchand vous regarde. « C’est elle, l’aventurière qui a battu le géant ? dit-il à la foule. Elle ne peut même pas battre mes gardes. » Les gardes du corps sont fatigués et veulent s’asseoir. Il n’y a pas de banc sur les marches. L’un d’eux vous regarde et rit. Il s’assoit sur votre dos. Le deuxième s’assoit à côté de lui. Le troisième s’assoit sur vos jambes.",
+          "Le marchand envoie un garçon chercher une cruche de bière. Les gardes se la passent. Ils boivent et parlent, et quand ils rient, ils rebondissent sur vous. Quand l’un veut être mieux assis, il se tortille sur votre dos. La bière coule dans votre cou. L’un d’eux pose sa chope sur votre tête et la laisse là. Les passants vous regardent et continuent leur chemin. Quand la cruche est vide, les gardes se lèvent et s’étirent. Les gardes de la ville emmènent la jeune réfugiée enchaînée, pour vol."
+        ]
+      },
+      "zh": {
+        "title": "醉汉的板凳",
+        "reason": "喝醉的保镖们坐在你背上喝酒，把你当成板凳",
+        "background": [
+          "你是刚来乌尔达哈不久的年轻冒险者。前几天你在铜铃铜山打倒了巨人，城里开始有人知道你的名字。今天在现世回廊，一个富商说一个难民女孩偷了他一块肉，叫三个喝醉的保镖去打她。路过的人都假装没看见。你走上前去拦住了他们。你要是输了，女孩会被当成小偷抓走。"
+        ],
+        "defeat": [
+          "保镖们虽然喝醉了，但人多，力气也大。你打倒了一个。另外两个从背后抓住你，把你按倒在地上，一直踢到你站不起来。",
+          "商人看着你，对围观的人说：“这就是打倒巨人的冒险者？连我的保镖都打不过。”保镖们累了，想坐下来。台阶上没有板凳。其中一个看着你笑了。他一屁股坐在你的背上。第二个坐在他旁边。第三个坐在你的腿上。",
+          "商人叫一个小男孩去拿一壶麦酒。保镖们传着喝。他们边喝边聊，一笑就在你身上颠。谁想坐得舒服点，就在你背上挪来挪去。麦酒滴在你的脖子上。有一个人把酒杯放在你头上，就那么放着。路过的人看你一眼，又走了。酒壶喝空了，保镖们站起来伸了个懒腰。那个难民女孩被卫兵铐走了，罪名是偷窃。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      45
+    ],
+    "note": "Adventurer becoming known in Ul'dah; Invisible City, Eastern Thanalan; Hatsugg Chah and Amalj'aa; Immortal Flames allies, one traitor",
+    "text": {
+      "en": {
+        "title": "The Preacher's Pulpit",
+        "reason": "Hatsugg Chah stood on your back and preached to the lizardmen",
+        "background": [
+          "You are an adventurer who is becoming known in Ul'dah. People have been disappearing from Thanalan. A man in priest's robes sold them to the Amalj'aa, a race of lizardmen. The Immortal Flames, Ul'dah's army, caught him and now use him as bait. You wait with a few soldiers in the ruins of Eastern Thanalan to catch the lizardmen who come for him. But one of the soldiers is a traitor. The Amalj'aa rise from the ruins on every side, led by their preacher, Hatsugg Chah. If you lose, you and the soldiers will be taken as offerings."
+        ],
+        "defeat": [
+          "The Amalj'aa come from every side. The traitor among the soldiers stabs the man next to you. You turn to help, and a lizardman's club hits your back. Fire from the preacher's staff throws you down. You lie on the broken stones.",
+          "Hatsugg Chah walks over to you. He is the preacher of the Amalj'aa, and he wants his warriors to hear him. There is no high place in the ruins. He looks at you and puts one foot on your back. Then he climbs up and stands on you with both feet. “Look,” he says to the lizardmen. “The fire god gives us the strong.”",
+          "He preaches. He talks about the fire god, about offerings, about the weakness of men. At each important word he stamps on your back. When he wants his warriors to cheer, he stamps twice. You try to crawl, and he shifts his weight to keep you down. The warriors cheer when he stamps. The sermon is long. When it ends, he steps down and wipes his feet on your arm. The Amalj'aa tie up you and the soldiers as offerings for their god."
+        ]
+      },
+      "ja": {
+        "title": "説教台",
+        "reason": "ハツグ・チャーはあなたの背中に立ち、トカゲ人たちに説教をした",
+        "background": [
+          "あなたはウルダハで名前を知られ始めた冒険者だ。ザナラーンで人々が消えている。僧の服を着た男が、彼らを蜥蜴人アマルジャ族に売っていたのだ。ウルダハの軍、不滅隊はその男を捕まえ、今は囮に使っている。あなたは数人の兵士と一緒に東ザナラーンの廃墟に隠れ、男を迎えに来るアマルジャを捕まえようとしている。だが兵士の一人は裏切り者だった。廃墟の四方からアマルジャが立ち上がる。率いるのは説教者、福音のハツグ・チャーだ。負ければ、あなたも兵士たちも生贄にされる。"
+        ],
+        "defeat": [
+          "アマルジャ族が四方から迫ってくる。兵士の中の裏切り者が、あなたの隣の男を刺す。あなたが助けようと振り向いたとき、トカゲ人のこん棒があなたの背中に当たる。説教師の杖から出た炎に、あなたは打ち倒される。あなたは崩れた石の上に横たわる。",
+          "ハツグ・チャーがあなたのところへ歩いてくる。彼はアマルジャ族の説教師で、戦士たちに自分の声を聞かせたい。廃墟には高い場所がない。彼はあなたを見て、片足をあなたの背中にのせる。それからよじ登り、両足であなたの上に立つ。「見よ」と彼はトカゲ人たちに言う。「火の神は我らに強き者を与えたもう」。",
+          "彼は説教を始める。火の神のこと、捧げもののこと、人間の弱さのことを語る。大事な言葉のたびに、あなたの背中を踏み鳴らす。戦士たちに歓声を上げさせたいときは、二度踏む。あなたが這おうとすると、彼は体重をかけてあなたを押さえつける。彼が踏むたびに、戦士たちが歓声を上げる。説教は長い。終わると、彼は降りて、あなたの腕で足をぬぐう。アマルジャ族は、あなたと兵士たちを神への捧げものとして縛り上げる。"
+        ]
+      },
+      "de": {
+        "title": "Die Kanzel des Predigers",
+        "reason": "Hatsugg Chah stand auf deinem Rücken und predigte den Echsenmenschen",
+        "background": [
+          "Du bist eine Abenteurerin, deren Name in Ul'dah bekannt wird. In Thanalan verschwinden Menschen. Ein Mann in Priestergewand hat sie an die Amalj'aa verkauft, ein Volk von Echsenmenschen. Die Legion der Unsterblichen, die Armee von Ul'dah, hat ihn gefasst und benutzt ihn jetzt als Köder. Du wartest mit ein paar Soldaten in den Ruinen des Östlichen Thanalan, um die Echsenmenschen zu fangen, die ihn abholen. Aber einer der Soldaten ist ein Verräter. Von allen Seiten steigen die Amalj'aa aus den Ruinen, angeführt von ihrem Prediger Hatsugg Chah. Wenn du verlierst, werdet du und die Soldaten geopfert."
+        ],
+        "defeat": [
+          "Die Amalj'aa kommen von allen Seiten. Der Verräter unter den Soldaten sticht den Mann neben dir nieder. Du drehst dich um, um zu helfen, und die Keule eines Echsenmenschen trifft deinen Rücken. Feuer aus dem Stab des Predigers wirft dich nieder. Du liegst auf den zerbrochenen Steinen.",
+          "Hatsugg Chah kommt zu dir. Er ist der Prediger der Amalj'aa, und seine Krieger sollen ihn hören. In den Ruinen gibt es keinen hohen Platz. Er sieht dich an und stellt einen Fuß auf deinen Rücken. Dann steigt er hinauf und steht mit beiden Füßen auf dir. „Seht“, sagt er zu den Echsenmenschen. „Der Feuergott gibt uns die Starken.“",
+          "Er predigt. Er spricht über den Feuergott, über Opfer und über die Schwäche der Menschen. Bei jedem wichtigen Wort stampft er auf deinen Rücken. Wenn seine Krieger jubeln sollen, stampft er zweimal. Du versuchst zu kriechen, und er verlagert sein Gewicht, damit du liegen bleibst. Die Krieger jubeln, wenn er stampft. Die Predigt ist lang. Als sie vorbei ist, steigt er herunter und wischt sich die Füße an deinem Arm ab. Die Amalj'aa fesseln dich und die Soldaten als Opfer für ihren Gott."
+        ]
+      },
+      "fr": {
+        "title": "La chaire du prêcheur",
+        "reason": "Hatsugg Chah est monté sur votre dos pour prêcher aux hommes-lézards",
+        "background": [
+          "Vous êtes une aventurière dont le nom commence à être connu à Ul'dah. Des gens disparaissent du Thanalan. Un homme en robe de prêtre les vendait aux Amalj'aa, un peuple d'hommes-lézards. Les Immortels, l'armée d'Ul'dah, l'ont attrapé et s'en servent maintenant comme appât. Vous attendez avec quelques soldats dans les ruines du Thanalan oriental pour capturer les hommes-lézards qui viendront le chercher. Mais l'un des soldats est un traître. Les Amalj'aa se lèvent des ruines de tous les côtés, menés par leur prêcheur, Hatsugg Chah. Si vous perdez, vous et les soldats serez offerts en sacrifice."
+        ],
+        "defeat": [
+          "Les Amalj’aa arrivent de tous les côtés. Le traître parmi les soldats poignarde l’homme à côté de vous. Vous vous retournez pour l’aider, et la massue d’un homme-lézard vous frappe dans le dos. Le feu du bâton du prêcheur vous jette à terre. Vous restez étendue sur les pierres brisées.",
+          "Hatsugg Chah s’approche. C’est le prêcheur des Amalj’aa, et il veut que ses guerriers l’entendent. Il n’y a pas d’endroit élevé dans les ruines. Il vous regarde et pose un pied sur votre dos. Puis il monte et se tient debout sur vous, des deux pieds. « Regardez, dit-il aux hommes-lézards. Le dieu du feu nous donne les forts. »",
+          "Il prêche. Il parle du dieu du feu, des offrandes et de la faiblesse des hommes. À chaque mot important, il frappe du pied sur votre dos. Quand il veut que ses guerriers l’acclament, il frappe deux fois. Vous essayez de ramper, et il déplace son poids pour vous garder au sol. Les guerriers crient de joie à chaque coup de pied. Le sermon est long. À la fin, il descend et s’essuie les pieds sur votre bras. Les Amalj’aa attachent les soldats et vous, comme offrandes pour leur dieu."
+        ]
+      },
+      "zh": {
+        "title": "传教的台子",
+        "reason": "哈茨古·春站在你背上，向蜥蜴人传教",
+        "background": [
+          "你是在乌尔达哈渐渐有了名气的冒险者。萨纳兰一直有人失踪。一个穿着祭司袍的男人把他们卖给了蜥蜴人族。乌尔达哈的军队恒辉队抓住了他，现在拿他当诱饵。你和几个士兵埋伏在东萨纳兰的废墟里，准备抓来接他的蜥蜴人。可是士兵里有一个叛徒。蜥蜴人从废墟四周站了起来，带头的是他们的传教者福音使者哈茨古·春。你要是输了，你和士兵们都会被当成祭品。"
+        ],
+        "defeat": [
+          "蜥蜴人从四面八方围上来。士兵里的叛徒刺倒了你身边的人。你转身去救，一个蜥蜴人的木棒打在你背上。传教者法杖里喷出的火把你打倒了。你躺在碎石上。",
+          "哈茨古·春朝你走过来。他是蜥蜴人的传教者，想让战士们都听见他说话。废墟里没有高的地方。他看了看你，把一只脚踩在你背上。接着他爬上来，两只脚都站在你身上。“看哪，”他对蜥蜴人说，“火神把强者赐给了我们。”",
+          "他开始传教。他讲火神，讲祭品，讲人类有多么软弱。每说到要紧的地方，他就在你背上跺一脚。他想让战士们欢呼的时候，就跺两脚。你想往前爬，他就把身体的重量压下来，不让你动。他每跺一脚，战士们就欢呼一声。他讲了很久。讲完以后，他走下来，在你的胳膊上擦了擦脚。蜥蜴人把你和士兵们都绑起来，当作献给神的祭品。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      46
+    ],
+    "note": "Ifrit's slayer, about to join the Twin Adder; East Shroud; imperial decurion and squad; Twin Adder allies; Wedge",
+    "text": {
+      "en": {
+        "title": "An Oath to the Empire",
+        "reason": "The decurion made you repeat an oath to the Empire, word by word",
+        "background": [
+          "You are an adventurer who has just defeated Ifrit, the god of the Amalj'aa. You came to Gridania's military headquarters to join the Order of the Twin Adder. Before you can take the oath, news comes that the Garlean Empire has shot down an airship in the East Shroud. Its pilot, a small engineer named Wedge, is still with the ship. An imperial decurion and his soldiers want to take both the ship and Wedge. You and some soldiers of the Order attack them. If you lose, Wedge and the ship will be taken to the Empire."
+        ],
+        "defeat": [
+          "The decurion's soldiers fire from behind the wrecked airship. You run at them through the trees. A shot hits your shoulder. The decurion meets you with his sword and knocks your weapon away. His soldiers hold you on the ground.",
+          "The decurion looks at you. “You came to swear an oath today, I hear,” he says. “You will swear one. To the Empire.” He takes out a small book and opens it. “Repeat after me. I swear to serve the Emperor.” You say nothing. He puts his boot on your hand and presses. “Again. I swear to serve the Emperor.”",
+          "You say the words. He reads the next line, and you repeat it. When you speak too softly, he presses harder and makes you say it louder, so that the Twin Adder soldiers can hear. The oath is long. It says that the people of Eorzea are weak and need to be ruled. You repeat that too. At the end he closes the book. “Welcome to the Empire,” he says. His soldiers salute you and laugh. Then they tie up Wedge, the small engineer, and begin to lift the airship onto their carrier."
+        ]
+      },
+      "ja": {
+        "title": "帝国への誓い",
+        "reason": "十人隊長はあなたに帝国への誓いの言葉を一語ずつ言わせた",
+        "background": [
+          "あなたは、アマルジャ族の神イフリートを倒したばかりの冒険者だ。グリダニアの軍の本部に来て、双蛇党に入る誓いを立てようとしていた。その前に知らせが届く。ガレマール帝国が黒衣森の東部森林で飛空艇を撃ち落としたのだ。操縦していた小柄な技師ウェッジは、まだ船のそばにいる。帝国のデクリオンと兵士たちは、船とウェッジの両方を連れ去ろうとしている。あなたは双蛇党の兵士たちと攻めかかる。負ければ、ウェッジと船は帝国に連れて行かれる。"
+        ],
+        "defeat": [
+          "十人隊長の兵士たちが、墜ちた飛空艇の陰から撃ってくる。あなたは木々の間を抜けて突っこむ。弾が肩に当たる。十人隊長が剣であなたを迎え撃ち、武器を弾き飛ばす。兵士たちがあなたを地面に押さえつける。",
+          "十人隊長があなたを見る。「今日は誓いを立てに来たそうだな。立てさせてやろう。帝国への誓いをな」。彼は小さな本を取り出して開く。「後に続いて言え。我は皇帝陛下にお仕えすることを誓う」。あなたは黙っている。彼はブーツであなたの手を踏み、体重をかける。「もう一度。我は皇帝陛下にお仕えすることを誓う」。",
+          "あなたはその言葉を口にする。彼は次の行を読み、あなたはそれを繰り返す。声が小さすぎると、彼はもっと強く踏み、双蛇党の兵士たちに聞こえるように大きな声で言わせる。誓いは長い。エオルゼアの民は弱く、支配されねばならない、と書いてある。あなたはそれも繰り返す。最後に彼は本を閉じる。「帝国へようこそ」。兵士たちがあなたに敬礼して笑う。それから彼らは小柄な技師ウェッジを縛り上げ、飛空艇を運搬機に載せはじめる。"
+        ]
+      },
+      "de": {
+        "title": "Ein Eid auf das Kaiserreich",
+        "reason": "Der Decurio ließ dich Wort für Wort einen Eid auf das Kaiserreich sprechen",
+        "background": [
+          "Du bist eine Abenteurerin, die gerade Ifrit besiegt hat, den Gott der Amalj'aa. Du bist ins Hauptquartier der Armee von Gridania gekommen, um der Bruderschaft der Morgenviper beizutreten. Bevor du den Eid ablegen kannst, kommt die Nachricht: Das Garleische Kaiserreich hat im Ostwald ein Luftschiff abgeschossen. Sein Pilot, ein kleiner Ingenieur namens Wedge, ist noch beim Schiff. Ein kaiserlicher Decurio und seine Soldaten wollen das Schiff und Wedge mitnehmen. Du greifst sie mit ein paar Soldaten der Bruderschaft an. Wenn du verlierst, werden Wedge und das Schiff ins Kaiserreich gebracht."
+        ],
+        "defeat": [
+          "Die Soldaten des Decurio schießen hinter dem abgestürzten Luftschiff hervor. Du rennst zwischen den Bäumen auf sie zu. Ein Schuss trifft deine Schulter. Der Decurio stellt sich dir mit dem Schwert entgegen und schlägt dir die Waffe weg. Seine Soldaten halten dich am Boden fest.",
+          "Der Decurio sieht dich an. „Du wolltest heute einen Eid schwören, habe ich gehört“, sagt er. „Du wirst einen schwören. Auf das Kaiserreich.“ Er holt ein kleines Buch hervor und schlägt es auf. „Sprich mir nach. Ich schwöre, dem Kaiser zu dienen.“ Du sagst nichts. Er stellt seinen Stiefel auf deine Hand und drückt. „Noch einmal. Ich schwöre, dem Kaiser zu dienen.“",
+          "Du sprichst die Worte. Er liest die nächste Zeile vor, und du sprichst sie nach. Wenn du zu leise sprichst, drückt er fester und lässt dich lauter sprechen, damit die Soldaten der Bruderschaft der Morgenviper es hören. Der Eid ist lang. Darin steht, dass die Menschen von Eorzea schwach sind und regiert werden müssen. Auch das sprichst du nach. Am Ende klappt er das Buch zu. „Willkommen im Kaiserreich“, sagt er. Seine Soldaten salutieren vor dir und lachen. Dann fesseln sie Wedge, den kleinen Techniker, und beginnen, das Luftschiff auf ihren Transporter zu heben."
+        ]
+      },
+      "fr": {
+        "title": "Un serment à l’Empire",
+        "reason": "Le décurion vous a fait répéter mot à mot un serment à l’Empire",
+        "background": [
+          "Vous êtes une aventurière qui vient de vaincre Ifrit, le dieu des Amalj'aa. Vous êtes venue au quartier général de l'armée de Gridania pour entrer dans l'ordre des Deux Vipères. Avant que vous prêtiez serment, une nouvelle arrive : l'Empire garlemaldais a abattu un aéronef dans la Forêt de l'est. Son pilote, un petit ingénieur nommé Wedge, est encore près de l'appareil. Un décurion impérial et ses soldats veulent emmener l'appareil et Wedge. Vous les attaquez avec quelques soldats de l'ordre. Si vous perdez, Wedge et l'appareil seront emmenés dans l'Empire."
+        ],
+        "defeat": [
+          "Les soldats du décurion tirent depuis l’aéronef abattu. Vous courez vers eux entre les arbres. Un tir vous touche à l’épaule. Le décurion vous attend avec son épée et fait sauter votre arme. Ses soldats vous maintiennent au sol.",
+          "Le décurion vous regarde. « Tu venais prêter serment aujourd’hui, paraît-il, dit-il. Tu vas en prêter un. À l’Empire. » Il sort un petit livre et l’ouvre. « Répète après moi. Je jure de servir l’Empereur. » Vous ne dites rien. Il pose sa botte sur votre main et appuie. « Encore. Je jure de servir l’Empereur. »",
+          "Vous dites les mots. Il lit la ligne suivante, et vous la répétez. Quand vous parlez trop bas, il appuie plus fort et vous fait parler plus haut, pour que les soldats des Deux Vipères entendent. Le serment est long. Il dit que les peuples d’Éorzéa sont faibles et doivent être gouvernés. Vous répétez cela aussi. À la fin, il referme le livre. « Bienvenue dans l’Empire », dit-il. Ses soldats vous saluent et rient. Puis ils attachent Wedge, le petit mécanicien, et commencent à charger l’aéronef sur leur transporteur."
+        ]
+      },
+      "zh": {
+        "title": "向帝国宣誓",
+        "reason": "十夫长逼你一句一句念出向帝国效忠的誓词",
+        "background": [
+          "你是刚刚打倒了蜥蜴人之神伊弗利特的冒险者。你来到格里达尼亚的军队总部，准备加入双蛇党。还没来得及宣誓，就传来消息：加雷马帝国在黑衣森林东部林区打下了一艘飞空艇。驾驶它的小个子技师魏吉还守在船边。一个帝国十夫长带着士兵，要把船和魏吉一起带走。你和几个双蛇党的士兵向他们发起进攻。你要是输了，魏吉和飞空艇就会被带到帝国去。"
+        ],
+        "defeat": [
+          "十夫长的士兵躲在坠毁的飞空艇后面开枪。你穿过树林冲向他们。一枪打中了你的肩膀。十夫长用剑迎上来，把你的武器打飞了。他的士兵把你按在地上。",
+          "十夫长看着你。“听说你今天是来宣誓的，”他说，“那就宣誓吧，向帝国宣誓。”他拿出一本小册子翻开。“跟着我念：我发誓为皇帝效忠。”你一句话也不说。他用靴子踩住你的手，往下压。“再来：我发誓为皇帝效忠。”",
+          "你念了。他念下一句，你跟着念。你的声音太小，他就踩得更重，逼你大声念，让双蛇党的士兵们都听见。誓词很长，里面说艾欧泽亚的人软弱，需要被统治。这句你也念了。最后他合上册子。“欢迎加入帝国，”他说。他的士兵向你敬礼，哈哈大笑。然后他们把小个子技师魏吉绑起来，开始把飞空艇抬上运输机。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      48
+    ],
+    "note": "Ifrit's slayer, about to join the Maelstrom; Lower La Noscea; imperial decurion and squad; Maelstrom allies; Biggs and Wedge",
+    "text": {
+      "en": {
+        "title": "The Rat Box",
+        "reason": "The decurion shut you in a crate as a rat of Limsa and nailed it shut",
+        "background": [
+          "You are an adventurer who has just defeated Ifrit, the god of the Amalj'aa. You came to the headquarters of Limsa Lominsa's navy, the Maelstrom, to join it. Before you can sign your name, the alarm comes: the Garlean Empire has shot down an airship near the cliffs of Lower La Noscea. A small engineer named Wedge is still on board. A decurion and his soldiers stand around the ship. He calls the people of Limsa rats. You and a few Maelstrom soldiers attack. If you lose, Wedge and the ship will be taken."
+        ],
+        "defeat": [
+          "The decurion's soldiers hold the cliff path. You charge with the Maelstrom soldiers, but their shots drive the others back. You go on alone. The decurion's sword cuts your arm, and his shield knocks you down on the rocks.",
+          "The decurion looks down at you. “Another rat from Limsa,” he says. “Rats belong in a box.” His soldiers empty a supply crate from the airship. It is small, with a few holes in the sides. They pick you up and push you inside. You have to pull your knees up to your chin to fit.",
+          "The decurion takes a hammer and nails the lid shut. Each nail is loud. Then he knocks on the side of the crate. “Squeak,” he says. You say nothing. The soldiers kick the crate and say they hear a rat. They poke a stick through the holes and laugh when it hits you. One of them paints “RAT” on the lid. The decurion tells them to leave the crate on the cliff for the Maelstrom to find. Then they pull Wedge out of the airship and start to tow it away."
+        ]
+      },
+      "ja": {
+        "title": "ネズミの箱",
+        "reason": "十人隊長はあなたをリムサのネズミと呼び、木箱に入れて釘で閉じた",
+        "background": [
+          "あなたは、アマルジャ族の神イフリートを倒したばかりの冒険者だ。リムサ・ロミンサの海軍、黒渦団に入るため、その本部に来ていた。名前を書く前に、知らせが届く。ガレマール帝国が低地ラノシアの崖の近くで飛空艇を撃ち落としたのだ。小柄な技師ウェッジがまだ中にいる。帝国のデクリオンと兵士たちが船を囲んでいる。デクリオンはリムサの人々をネズミと呼ぶ。あなたは黒渦団の兵士数人と攻めかかる。負ければ、ウェッジと船は連れ去られる。"
+        ],
+        "defeat": [
+          "十人隊長の兵士たちが崖の道を押さえている。あなたは黒渦団の兵士たちと突撃するが、敵の弾に仲間は押し戻される。あなたは一人で進む。十人隊長の剣があなたの腕を斬り、盾があなたを岩の上に打ち倒す。",
+          "十人隊長があなたを見下ろす。「またリムサのネズミか。ネズミは箱に入れるものだ」。兵士たちが飛空艇から補給品の木箱を一つ空にする。小さな箱で、側面にいくつか穴が開いている。兵士たちはあなたを持ち上げ、その中に押しこむ。入るためには、ひざをあごまで引き寄せなければならない。",
+          "十人隊長はかなづちを取り、ふたを釘で打ちつける。釘を打つ音が一本ずつ大きく響く。それから箱の横をたたく。「チューと鳴け」と彼は言う。あなたは何も言わない。兵士たちは箱を蹴り、ネズミの声がすると言う。彼らは穴から棒を突き入れ、それがあなたに当たると笑う。一人がふたに「ネズミ」と書く。十人隊長は、黒渦団が見つけられるように箱を崖の上に置いていけと命じる。それから兵士たちはウェッジを飛空艇から引きずり出し、船を引いていきはじめる。"
+        ]
+      },
+      "de": {
+        "title": "Die Rattenkiste",
+        "reason": "Der Decurio nagelte dich als Ratte von Limsa in eine Kiste",
+        "background": [
+          "Du bist eine Abenteurerin, die gerade Ifrit besiegt hat, den Gott der Amalj'aa. Du bist ins Hauptquartier des Mahlstroms gekommen, der Flotte von Limsa Lominsa, um beizutreten. Bevor du unterschreiben kannst, kommt der Alarm: Das Garleische Kaiserreich hat bei den Klippen im Unteren La Noscea ein Luftschiff abgeschossen. Ein kleiner Ingenieur namens Wedge ist noch an Bord. Ein Decurio und seine Soldaten stehen um das Schiff. Er nennt die Leute aus Limsa Ratten. Du greifst mit ein paar Soldaten des Mahlstroms an. Wenn du verlierst, werden Wedge und das Schiff mitgenommen."
+        ],
+        "defeat": [
+          "Die Soldaten des Decurio halten den Klippenweg. Du stürmst mit den Soldaten der Mahlstrom-Flotte los, aber ihre Schüsse treiben die anderen zurück. Du gehst allein weiter. Das Schwert des Decurio schneidet in deinen Arm, und sein Schild wirft dich auf die Felsen.",
+          "Der Decurio sieht auf dich herab. „Noch eine Ratte aus Limsa“, sagt er. „Ratten gehören in eine Kiste.“ Seine Soldaten leeren eine Vorratskiste aus dem Luftschiff. Sie ist klein und hat ein paar Löcher an den Seiten. Sie heben dich hoch und stopfen dich hinein. Du musst die Knie bis zum Kinn anziehen, damit du hineinpasst.",
+          "Der Decurio nimmt einen Hammer und nagelt den Deckel zu. Jeder Nagel ist laut. Dann klopft er an die Kiste. „Piep“, sagt er. Du sagst nichts. Die Soldaten treten gegen die Kiste und sagen, sie hören eine Ratte. Sie stecken einen Stock durch die Löcher und lachen, wenn er dich trifft. Einer malt „RATTE“ auf den Deckel. Der Decurio befiehlt, die Kiste auf der Klippe stehen zu lassen, damit die Mahlstrom-Flotte sie findet. Dann ziehen sie Wedge aus dem Luftschiff und schleppen es fort."
+        ]
+      },
+      "fr": {
+        "title": "La caisse à rat",
+        "reason": "Le décurion vous a enfermée dans une caisse comme un rat de Limsa",
+        "background": [
+          "Vous êtes une aventurière qui vient de vaincre Ifrit, le dieu des Amalj'aa. Vous êtes venue au quartier général du Maelstrom, la flotte de Limsa Lominsa, pour vous engager. Avant que vous puissiez signer, l'alarme sonne : l'Empire garlemaldais a abattu un aéronef près des falaises de Basse-Noscea. Un petit ingénieur nommé Wedge est encore à bord. Un décurion et ses soldats entourent l'appareil. Il traite les gens de Limsa de rats. Vous attaquez avec quelques soldats du Maelstrom. Si vous perdez, Wedge et l'appareil seront emmenés."
+        ],
+        "defeat": [
+          "Les soldats du décurion tiennent le chemin de la falaise. Vous chargez avec les soldats du Maelstrom, mais leurs tirs repoussent les autres. Vous continuez seule. L’épée du décurion vous entaille le bras, et son bouclier vous jette sur les rochers.",
+          "Le décurion vous regarde de haut. « Encore un rat de Limsa, dit-il. Les rats, ça se met en caisse. » Ses soldats vident une caisse de ravitaillement de l’aéronef. Elle est petite, avec quelques trous sur les côtés. Ils vous soulèvent et vous poussent dedans. Vous devez remonter vos genoux jusqu’au menton pour y tenir.",
+          "Le décurion prend un marteau et cloue le couvercle. Chaque clou fait un bruit sec. Puis il frappe sur le côté de la caisse. « Couine », dit-il. Vous ne dites rien. Les soldats donnent des coups de pied dans la caisse et disent qu’ils entendent un rat. Ils passent un bâton par les trous et rient quand il vous touche. L’un d’eux peint « RAT » sur le couvercle. Le décurion leur dit de laisser la caisse sur la falaise pour que le Maelstrom la trouve. Puis ils sortent Wedge de l’aéronef et commencent à l’emporter."
+        ]
+      },
+      "zh": {
+        "title": "老鼠箱",
+        "reason": "十夫长说你是利姆萨的老鼠，把你关进木箱钉死",
+        "background": [
+          "你是刚刚打倒了蜥蜴人之神伊弗利特的冒险者。你来到利姆萨·罗敏萨海军黑涡团的总部，准备加入。还没来得及签名，警报就响了：加雷马帝国在拉诺西亚低地的悬崖附近打下了一艘飞空艇。小个子技师魏吉还在船上。一个帝国十夫长带着士兵围着飞空艇。他管利姆萨的人叫老鼠。你和几个黑涡团的士兵冲了上去。你要是输了，魏吉和飞空艇就会被带走。"
+        ],
+        "defeat": [
+          "十夫长的士兵守着悬崖上的小路。你和黑涡团的士兵一起冲锋，可是敌人的枪把其他人打退了。你一个人往前冲。十夫长的剑划破了你的胳膊，他的盾牌把你撞倒在岩石上。",
+          "十夫长低头看着你。“又一只利姆萨的老鼠，”他说，“老鼠就该关在箱子里。”他的士兵从飞空艇上搬下一个补给箱，把里面的东西倒空。箱子很小，侧面有几个洞。他们把你抬起来塞进去。你得把膝盖缩到下巴底下才装得进去。",
+          "十夫长拿起锤子，把盖子钉死。每钉一颗钉子都很响。然后他敲了敲箱子。“叫一声，吱吱，”他说。你什么也没说。士兵们踢着箱子，说听见老鼠叫了。他们把木棍从洞里捅进去，捅到你就哈哈大笑。有一个人在盖子上写了“老鼠”两个字。十夫长叫他们把箱子留在悬崖上，让黑涡团来找。然后他们把魏吉从飞空艇里拖出来，开始把船拖走。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      47
+    ],
+    "note": "Ifrit's slayer, about to join the Immortal Flames; Western Thanalan; imperial decurion and squad; Flames allies; Biggs and Wedge",
+    "text": {
+      "en": {
+        "title": "Your Letters Read Aloud",
+        "reason": "The decurion read your private letters aloud to his laughing soldiers",
+        "background": [
+          "You are an adventurer who has just defeated Ifrit, the god of the Amalj'aa. You are about to join the Immortal Flames, Ul'dah's army. A runner brings news: the Garlean Empire has shot down an airship in Western Thanalan and means to take it with its two engineers. You ride out with a few soldiers of the Flames. A decurion waits beside the ship with his soldiers. He sees that you are the only one without a uniform and decides to start with you. If you lose, the ship and the engineers will be taken."
+        ],
+        "defeat": [
+          "The decurion's soldiers aim at you first, because you wear no uniform. You dodge the first shots. Then the decurion himself comes at you. His blade cuts your side, and his kick sends you into the sand. Two soldiers hold you down.",
+          "“No uniform,” the decurion says. “A volunteer. Let us see who she is.” His soldiers search you. They find a packet of letters in your pouch, tied with string. He unties it and opens the first one. “From her mother,” he says. He reads it aloud. “Eat properly. Do not be too brave. Come home if it is too hard.”",
+          "The soldiers laugh. He opens the next letter, from an old friend, and reads that too. He reads the letter you wrote and never sent, about how afraid you were before your first fight. He reads every word slowly and loudly. The soldiers of the Flames lie wounded and hear it all. When he is done, he throws the letters in the sand. “Go home to your mother,” he says. The soldiers drop the letters on you as they walk past. Then they take Biggs and Wedge and the airship away."
+        ]
+      },
+      "ja": {
+        "title": "読み上げられた手紙",
+        "reason": "十人隊長はあなたの私的な手紙を、笑う兵士たちの前で読み上げた",
+        "background": [
+          "あなたは、アマルジャ族の神イフリートを倒したばかりの冒険者だ。ウルダハの軍、不滅隊の本部で、入隊の署名をしようとしていた。そこへ伝令が知らせを持ってくる。ガレマール帝国が西ザナラーンで飛空艇を撃ち落とし、持ち去ろうとしているのだ。その船と、二人の技師ビッグスとウェッジは、とても大切だ。あなたは不滅隊の兵士数人と馬で向かう。船のそばで、帝国のデクリオンが兵士を連れて待っている。彼は、軍服を着ていないのがあなた一人だと見て、あなたから片づけることにする。負ければ、船と技師たちは連れ去られる。"
+        ],
+        "defeat": [
+          "軍服を着ていないあなたを、十人隊長の兵士たちは真っ先に狙う。あなたは最初の弾をよける。それから十人隊長自身があなたに向かってくる。刃があなたの脇腹を斬り、蹴りがあなたを砂の上に倒す。二人の兵士があなたを押さえつける。",
+          "「軍服なしか」と十人隊長が言う。「志願兵だな。どんな女か見てみよう」。兵士たちがあなたの持ち物を調べる。袋の中から、ひもで束ねた手紙が見つかる。十人隊長はひもをほどき、一通目を開く。「母親からだ」。彼はそれを声に出して読む。「ちゃんと食べなさい。無理をしないで。つらかったら帰ってきなさい」。",
+          "兵士たちが笑う。十人隊長は次の手紙を開く。古い友だちからの手紙だ。それも読み上げる。あなたが書いて出さなかった手紙も読む。初めての戦いの前にどれほど怖かったかを書いた手紙だ。彼は一語一語をゆっくり、大きな声で読む。不滅隊の兵士たちは傷ついて倒れたまま、すべてを聞いている。読み終わると、彼は手紙を砂の上に投げ捨てる。「母親のところへ帰れ」。兵士たちは通りすぎながら、手紙をあなたの上に落としていく。それから彼らはビッグスとウェッジと飛空艇を連れ去る。"
+        ]
+      },
+      "de": {
+        "title": "Deine Briefe vorgelesen",
+        "reason": "Der Decurio las deine Briefe laut vor, und seine Soldaten lachten",
+        "background": [
+          "Du bist eine Abenteurerin, die gerade Ifrit besiegt hat, den Gott der Amalj'aa. Du bist im Hauptquartier der Legion der Unsterblichen, der Armee von Ul'dah, und willst gerade unterschreiben und beitreten. Da bringt ein Bote die Nachricht: Das Garleische Kaiserreich hat im Westlichen Thanalan ein Luftschiff abgeschossen und will es mitnehmen. Das Schiff und seine beiden Ingenieure, Biggs und Wedge, sind sehr wichtig. Du reitest mit ein paar Soldaten der Legion los. Ein Decurio wartet mit seinen Soldaten neben dem Schiff. Er sieht, dass du als Einzige keine Uniform trägst, und beschließt, mit dir anzufangen. Wenn du verlierst, werden Schiff und Ingenieure mitgenommen."
+        ],
+        "defeat": [
+          "Die Soldaten des Decurio zielen zuerst auf dich, weil du keine Uniform trägst. Den ersten Schüssen weichst du aus. Dann kommt der Decurio selbst auf dich zu. Seine Klinge schneidet dir in die Seite, und sein Tritt wirft dich in den Sand. Zwei Soldaten halten dich fest.",
+          "„Keine Uniform“, sagt der Decurio. „Eine Freiwillige. Mal sehen, wer sie ist.“ Seine Soldaten durchsuchen dich. In deinem Beutel finden sie ein Bündel Briefe, mit einer Schnur zusammengebunden. Er knotet es auf und öffnet den ersten Brief. „Von ihrer Mutter“, sagt er. Er liest laut vor: „Iss ordentlich. Sei nicht zu mutig. Komm nach Hause, wenn es zu schwer ist.“",
+          "Die Soldaten lachen. Er öffnet den nächsten Brief, von einer alten Freundin, und liest auch ihn vor. Er liest den Brief, den du geschrieben und nie abgeschickt hast, darüber, wie viel Angst du vor deinem ersten Kampf hattest. Er liest jedes Wort langsam und laut. Die Soldaten der Legion der Unsterblichen liegen verwundet da und hören alles. Als er fertig ist, wirft er die Briefe in den Sand. „Geh nach Hause zu deiner Mutter“, sagt er. Die Soldaten lassen die Briefe auf dich fallen, als sie vorbeigehen. Dann nehmen sie Biggs, Wedge und das Luftschiff mit."
+        ]
+      },
+      "fr": {
+        "title": "Vos lettres lues à voix haute",
+        "reason": "Le décurion a lu vos lettres à voix haute devant ses soldats",
+        "background": [
+          "Vous êtes une aventurière qui vient de vaincre Ifrit, le dieu des Amalj'aa. Vous êtes au quartier général des Immortels, l'armée d'Ul'dah, sur le point de signer pour les rejoindre. Un messager apporte alors une nouvelle : l'Empire garlemaldais a abattu un aéronef en Thanalan occidental et veut l'emporter. L'appareil et ses deux ingénieurs, Biggs et Wedge, sont très importants. Vous partez à cheval avec quelques soldats des Immortels. Un décurion attend à côté de l'appareil avec ses soldats. Il voit que vous êtes la seule sans uniforme et décide de commencer par vous. Si vous perdez, l'appareil et les ingénieurs seront emmenés."
+        ],
+        "defeat": [
+          "Les soldats du décurion vous visent en premier, parce que vous ne portez pas d’uniforme. Vous évitez les premiers tirs. Puis le décurion lui-même vient sur vous. Sa lame vous entaille le flanc, et son coup de pied vous envoie dans le sable. Deux soldats vous maintiennent au sol.",
+          "« Pas d’uniforme, dit le décurion. Une volontaire. Voyons qui elle est. » Ses soldats vous fouillent. Dans votre sacoche, ils trouvent un paquet de lettres attachées par une ficelle. Il défait le nœud et ouvre la première. « De sa mère », dit-il. Il la lit à voix haute : « Mange bien. Ne sois pas trop courageuse. Rentre à la maison si c’est trop dur. »",
+          "Les soldats rient. Il ouvre la lettre suivante, d’une vieille amie, et la lit aussi. Il lit la lettre que vous avez écrite sans jamais l’envoyer, où vous dites combien vous aviez peur avant votre premier combat. Il lit chaque mot lentement et fort. Les soldats des Immortels sont étendus, blessés, et entendent tout. Quand il a fini, il jette les lettres dans le sable. « Rentre chez ta mère », dit-il. Les soldats laissent tomber les lettres sur vous en passant. Puis ils emmènent Biggs, Wedge et l’aéronef."
+        ]
+      },
+      "zh": {
+        "title": "当众念信",
+        "reason": "十夫长把你的私信大声念给笑着的士兵听",
+        "background": [
+          "你是刚刚打倒了蜥蜴人之神伊弗利特的冒险者。你在乌尔达哈的军队恒辉队的总部，正要签名入队。这时一个传令兵带来消息：加雷马帝国在西萨纳兰打下了一艘飞空艇，要把它运走。这艘船和它的两个技师比格斯与魏吉非常重要。你和几个恒辉队的士兵骑马赶过去。一个帝国十夫长带着士兵等在飞空艇旁边。他看出你是唯一一个没穿军装的人，决定先对付你。你要是输了，飞空艇和技师们就会被带走。"
+        ],
+        "defeat": [
+          "十夫长的士兵先瞄准你，因为你没穿军装。你躲开了第一轮射击。接着十夫长亲自冲过来。他的刀划破了你的腰，一脚把你踢倒在沙子里。两个士兵按住了你。",
+          "“没穿军装，”十夫长说，“是个志愿兵。看看她是谁。”他的士兵搜你的身，在你的口袋里找到一叠用绳子捆着的信。他解开绳子，打开第一封。“她母亲写的，”他说。他大声念了出来：“好好吃饭。别太逞强。太辛苦了就回家来。”",
+          "士兵们笑了。他打开下一封，是一个老朋友写的，也念了出来。他还念了你写好却没寄出去的那封信，信里说你第一次战斗之前有多害怕。他每个字都念得又慢又响。恒辉队的士兵们受了伤躺在地上，全都听见了。念完以后，他把信扔在沙子里。“回家找你妈妈去吧，”他说。士兵们从你身边走过时，把信丢在你身上。然后他们带走了比格斯、魏吉和飞空艇。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      57
+    ],
+    "note": "Adventurer known in the three cities; Bramble Patch, East Shroud; sylph budnapper and touched sylphs; allies Yda, Papalymo; Claxio",
+    "text": {
+      "en": {
+        "title": "Tucked into Bed",
+        "reason": "The sylphs put you to sleep, tucked you into a bed of leaves and sang to you",
+        "background": [
+          "You are an adventurer who is known in all three cities. The sylphs are a small forest people in the East Shroud. A young sylph named Claxio ran away from home. You, Yda and Papalymo have come to bring him back. But other sylphs found him first. Their minds belong to their god, and they want to take him to serve it. They have brought a budnapper, a sylph that puts the unwilling to sleep. If you lose, Claxio will be taken away."
+        ],
+        "defeat": [
+          "The touched sylphs fly around you. They are small and quick, and your blows miss them. The budnapper waves its flower and blows a sweet dust in your face. Your legs grow heavy. You fall to your knees, and then on your side.",
+          "You are asleep, but you can still hear. The sylphs come down and look at you. “Poor tired one,” they say. “Let us put her to bed.” They pull your weapon out of your hand and put it away. They gather leaves and moss and make a bed. They roll you onto it and pull a blanket of big leaves up to your chin.",
+          "The budnapper sits by your head and sings a lullaby. The other sylphs join in. When your eyelids move, the budnapper blows more dust in your face, and you sleep again. They put a mushroom under your head for a pillow and a snail on your chest to keep you company. They tell you to sleep for a long, long time. Yda and Papalymo fight their way through the sylphs, but they are too late. The sylphs fly away with Claxio, the young sylph, still singing."
+        ]
+      },
+      "ja": {
+        "title": "寝かしつけられて",
+        "reason": "シルフ族はあなたを眠らせ、葉っぱの寝床に寝かせて子守歌を歌った",
+        "background": [
+          "あなたは三つの国で知られた冒険者だ。シルフ族は黒衣森の東部森林に住む小さな森の民だ。若いシルフのクリュティオスが家出をした。あなたとイダとパパリモは、彼を連れ戻しに来た。だが、別のシルフたちが先に彼を見つけていた。彼らは心を自分たちの神に奪われていて、クリュティオスを神に仕えさせるため連れて行こうとしている。嫌がる者を眠らせるシルフ、キッドナッパーも連れてきている。負ければ、クリュティオスは連れ去られる。"
+        ],
+        "defeat": [
+          "心を奪われたシルフ族があなたの周りを飛び回る。小さくてすばしこく、あなたの攻撃は当たらない。眠りを運ぶシルフが花を振り、甘い粉をあなたの顔に吹きかける。足が重くなる。あなたはひざをつき、それから横に倒れる。",
+          "あなたは眠っているが、耳はまだ聞こえる。シルフ族が降りてきて、あなたを眺める。「かわいそうに、疲れているのね。寝かせてあげましょう」。彼らはあなたの手から武器を抜き取り、片づける。葉っぱとコケを集めて寝床を作る。あなたをその上に転がし、大きな葉の毛布をあごまでかける。",
+          "眠りを運ぶシルフがあなたの頭のそばに座り、子守歌を歌う。ほかのシルフたちも一緒に歌う。あなたのまぶたが動くと、そのシルフがまた粉を吹きかけ、あなたはまた眠る。彼らはあなたの頭の下にキノコを置いて枕にし、さびしくないようにと胸の上にカタツムリを一匹のせる。長い長い間眠っていなさい、と彼らは言う。イダとパパリモがシルフたちをかき分けて進んでくるが、間に合わない。シルフ族は歌いながら、若いシルフのクリュティオスを連れて飛び去る。"
+        ]
+      },
+      "de": {
+        "title": "Ins Bett gesteckt",
+        "reason": "Die Sylphen legten dich schlafend ins Blätterbett und sangen",
+        "background": [
+          "Du bist eine Abenteurerin, die man in allen drei Städten kennt. Die Sylphen sind ein kleines Waldvolk im Ostwald. Ein junger Sylph namens Claxio ist von zu Hause weggelaufen. Du, Yda und Papalymo seid gekommen, um ihn zurückzuholen. Aber andere Sylphen haben ihn zuerst gefunden. Ihr Geist gehört ihrem Gott, und sie wollen Claxio mitnehmen, damit er ihm dient. Sie haben eine Knospenschlummerin dabei, eine Sylphe, die Unwillige einschläfert. Wenn du verlierst, wird Claxio weggebracht."
+        ],
+        "defeat": [
+          "Die besessenen Sylphen fliegen um dich herum. Sie sind klein und schnell, und deine Schläge gehen daneben. Der Knospenräuber schwenkt seine Blume und bläst dir einen süßen Staub ins Gesicht. Deine Beine werden schwer. Du fällst auf die Knie und dann auf die Seite.",
+          "Du schläfst, aber du kannst noch hören. Die Sylphen kommen herunter und sehen dich an. „Die Arme ist müde“, sagen sie. „Bringen wir sie ins Bett.“ Sie ziehen dir die Waffe aus der Hand und legen sie weg. Sie sammeln Blätter und Moos und machen ein Bett. Sie rollen dich darauf und ziehen eine Decke aus großen Blättern bis zu deinem Kinn.",
+          "Der Knospenräuber setzt sich neben deinen Kopf und singt ein Schlaflied. Die anderen Sylphen singen mit. Wenn sich deine Augenlider bewegen, bläst er dir mehr Staub ins Gesicht, und du schläfst wieder ein. Sie legen dir einen Pilz als Kissen unter den Kopf und eine Schnecke auf die Brust, damit du nicht allein bist. Sie sagen, du sollst lange, lange schlafen. Yda und Papalymo kämpfen sich durch die Sylphen, aber sie kommen zu spät. Die Sylphen fliegen singend mit Claxio, dem jungen Sylphen, davon."
+        ]
+      },
+      "fr": {
+        "title": "Mise au lit",
+        "reason": "Les sylphes vous ont endormie, couchée dans un lit de feuilles et bercée",
+        "background": [
+          "Vous êtes une aventurière connue dans les trois cités. Les sylphes sont un petit peuple de la Forêt de l'est. Un jeune sylphe nommé Claxio s'est enfui de chez lui. Vous, Yda et Papalymo êtes venus le ramener. Mais d'autres sylphes l'ont trouvé avant vous. Leur esprit appartient à leur dieu, et ils veulent l'emmener pour qu'il le serve. Ils ont amené un kidnappeur, un sylphe qui endort ceux qui refusent de suivre. Si vous perdez, Claxio sera emmené."
+        ],
+        "defeat": [
+          "Les sylphes possédés volent autour de vous. Ils sont petits et rapides, et vos coups les manquent. Le voleur de bourgeons agite sa fleur et vous souffle au visage une poussière sucrée. Vos jambes deviennent lourdes. Vous tombez à genoux, puis sur le côté.",
+          "Vous dormez, mais vous entendez encore. Les sylphes descendent et vous regardent. « La pauvre, elle est fatiguée, disent-ils. Mettons-la au lit. » Ils retirent l’arme de votre main et la rangent. Ils ramassent des feuilles et de la mousse et font un lit. Ils vous roulent dessus et remontent une couverture de grandes feuilles jusqu’à votre menton.",
+          "Le voleur de bourgeons s’assoit près de votre tête et chante une berceuse. Les autres sylphes chantent avec lui. Quand vos paupières bougent, il vous souffle encore de la poussière au visage, et vous vous rendormez. Ils mettent un champignon sous votre tête comme oreiller et un escargot sur votre poitrine pour vous tenir compagnie. Ils vous disent de dormir longtemps, très longtemps. Yda et Papalymo se fraient un chemin à travers les sylphes, mais ils arrivent trop tard. Les sylphes s’envolent en chantant avec Claxio, le jeune sylphe."
+        ]
+      },
+      "zh": {
+        "title": "被哄睡觉",
+        "reason": "森精们让你睡着，把你放在树叶床上，给你唱摇篮曲",
+        "background": [
+          "你是三国都知道名字的冒险者。森精是住在黑衣森林东部林区的小个子森林民族。一个叫克吕提俄斯的年轻森精离家出走了。你和伊达、帕帕力莫来带他回去。可是别的森精先找到了他。它们的心已经被它们的神夺走，想把克吕提俄斯带去侍奉神。它们还带来了一只睡蕾之森精，专门让不肯走的人睡着。你要是输了，克吕提俄斯就会被带走。"
+        ],
+        "defeat": [
+          "被夺走心智的森精们围着你飞来飞去。它们又小又快，你怎么打也打不中。睡蕾之森精摇着花，往你脸上吹了一口甜甜的粉末。你的腿越来越沉。你跪了下去，接着侧身倒在地上。",
+          "你睡着了，可是还听得见。森精们飞下来看着你。“可怜的孩子，累坏了，”它们说，“我们哄她睡觉吧。”它们把武器从你手里抽走，放到一边。它们收集树叶和青苔，铺了一张床，把你滚到床上，又拉过一条大树叶做的被子，一直盖到你的下巴。",
+          "睡蕾之森精坐在你头边，唱起了摇篮曲。别的森精也跟着唱。你的眼皮一动，它就再往你脸上吹粉末，你又睡过去。它们在你头下放了一朵蘑菇当枕头，又在你胸口放了一只蜗牛陪你。它们叫你睡很久很久。伊达和帕帕力莫从森精中间杀了过来，可是已经晚了。森精们一边唱歌，一边带着年轻的森精克吕提俄斯飞走了。"
+        ]
+      }
+    }
+  }
+]

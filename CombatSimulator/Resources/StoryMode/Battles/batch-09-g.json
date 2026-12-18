@@ -1,0 +1,314 @@
+[
+  {
+    "battles": [
+      2147513707
+    ],
+    "note": "Sigmascape V1.0 - the Phantom Train, first subject of the Sigmascape, faced without any analysis",
+    "text": {
+      "en": {
+        "background": [
+          "Omega has called you back. The Deltascape was only the first test world; now the machine wants to see what you make of the Sigmascape, and this time there is no reference point inside. Cid has nothing to tell you about the enemy. Nero has nothing either, which annoys him more. Alpha will hand you his authorization at the threshold, as before, and after that you are on your own.",
+          "Beyond the shell lies a railway station in the rain. The lamps are lit, the clock has no hands, and there are no rails, only two dark lines across a gravel bed that vanish into fog in both directions. Somewhere out there a whistle sounds, high and long, and again, closer. The platform begins to tremble. A light rises out of the fog, and behind it something black and old and hungry, with faces at every window. The Phantom Train does not stop at stations. It collects."
+        ],
+        "defeat": [
+          "It comes through you once, and every window you see on the way is full of faces that are glad to see you. It comes back the other way. The ghosts it carries reach out of the carriages as it passes and take hold of whatever they can reach. Then the train stops, for the first time in the history of that station, and the doors slide open, and it waits, with its lamps dimmed, quite politely, for you to board.",
+          "You do not board. You are loaded. Gloved hands lift you up the steps and a conductor with no face punches your ticket, which is to say your hand. You are given a seat by the window. The passengers on either side lean their heads on your shoulders. There are a great many passengers, all of them from somewhere, all of them going nowhere, and they whisper to you the whole night through about the families who are still waiting at home.",
+          "Your gear is checked as luggage and put in the van with all the other luggage nobody ever collected. Your weapon goes up on the rack. At every stop the conductor walks the length of the train and announces the next destination, which is always the same one. Cid watches the monitor. After the eleventh loop, when your face goes past at the window again, smiling now, like the others, he turns the screen off.",
+          "Omega enters the result in its table and marks Alpha group for retirement. Nero says nothing for a long time, then explains that he must check something in the workshop, and is not seen again that day. And on dark nights near the Yawn, the people of Rhalgr's Reach have started to hear a whistle that does not belong to any train in Eorzea, and the old ones bar their doors."
+        ],
+        "title": "One Way, No Return",
+        "reason": "The Phantom Train took you aboard and punched your ticket for good"
+      },
+      "ja": {
+        "background": [
+          "オメガがまた呼んでいる。デルタは最初の被検世界にすぎなかった。今度はシグマで何をしてみせるか見たいというのだが、今回は内部に参照点がない。シドには敵について話せることが何もない。ネロにもないが、そのことがネロにはいっそう腹立たしい。アルファは以前と同じく入口で権限を渡してくれる。その先は、あなた一人だ。",
+          "殻の向こうには、雨の駅があった。灯りはともり、時計には針がなく、線路もない。砂利の上を二本の黒い筋が走り、両方向とも霧に消えている。どこか遠くで汽笛が鳴った。高く、長く。もう一度、今度は近くで。ホームが震え始める。霧の中から光が浮かび、その後ろに、黒く、古く、飢えたものが続く。窓という窓に顔が並んでいた。魔列車は駅に停まらない。集めて回るのだ。"
+        ],
+        "defeat": [
+          "列車は一度あなたを突き抜けた。その途中で見えた窓はどれも、あなたに会えて嬉しそうな顔でいっぱいだった。それから反対向きに戻ってくる。運ばれる亡霊たちが、すれ違いざまに客車から腕を伸ばし、手の届くものを掴んでいく。やがて列車は、その駅の歴史で初めて停まった。扉が滑るように開き、灯りを落として、実に礼儀正しく、あなたの乗車を待っている。",
+          "乗ったのではない。積み込まれたのだ。手袋の手があなたを段に引き上げ、顔のない車掌が切符を、つまりあなたの手を、鋏で切った。窓際の席が与えられる。両隣の乗客が、あなたの肩に頭をもたせかけてきた。乗客はおびただしく、誰もがどこかから来て、誰もがどこへも行かない。夜通し、故郷でまだ待っている家族の話を、あなたの耳に囁き続けた。",
+          "装備は手荷物として預けられ、誰も受け取りに来なかったほかの荷物と一緒に荷物車へ収まった。武器は網棚に載せられた。駅に着くたびに車掌は車両の端から端まで歩き、次の行き先を告げる。いつも同じ行き先だ。シドは端末を見ていた。十一周目、窓辺を過ぎるあなたの顔が、ほかの乗客と同じように微笑んでいたとき、彼は画面を消した。",
+          "オメガは結果を表に書き入れ、アルファ群に引退の印をつけた。ネロは長いこと黙り込み、それから工房で確かめることがあると言い、その日は二度と姿を見せなかった。そしてヤーンの大穴に近い闇の夜、ラールガーズリーチの人々は、エオルゼアのどの列車のものでもない汽笛を聞くようになった。年寄りたちは、戸に閂をかける。"
+        ],
+        "title": "片道切符",
+        "reason": "魔列車に積み込まれ、二度と戻れない切符を切られた"
+      },
+      "de": {
+        "background": [
+          "Omega hat dich zurückgerufen. Die Deltametrie war nur die erste Testwelt; nun will die Maschine sehen, was du aus der Sigmametrie machst, und diesmal gibt es im Inneren keinen Bezugspunkt. Cid kann dir nichts über den Gegner sagen. Nero auch nicht, was ihn noch mehr ärgert. Alpha wird dir an der Schwelle wie zuvor seine Berechtigung übertragen, und danach bist du auf dich allein gestellt.",
+          "Hinter der Schale liegt ein Bahnhof im Regen. Die Lampen brennen, die Uhr hat keine Zeiger, und es gibt keine Schienen, nur zwei dunkle Linien über einem Schotterbett, die in beiden Richtungen im Nebel verschwinden. Irgendwo da draußen ertönt ein Pfiff, hoch und lang, und noch einmal, näher. Der Bahnsteig beginnt zu zittern. Ein Licht steigt aus dem Nebel und dahinter etwas Schwarzes, Altes, Hungriges, mit Gesichtern an jedem Fenster. Der Phantomzug hält nicht an Bahnhöfen. Er sammelt ein."
+        ],
+        "defeat": [
+          "Einmal fährt er durch dich hindurch, und jedes Fenster, das du dabei siehst, ist voller Gesichter, die sich freuen, dich zu sehen. Er kommt in der anderen Richtung zurück. Die Geister, die er befördert, greifen im Vorbeifahren aus den Wagen und packen, was sie erreichen können. Dann hält der Zug, zum ersten Mal in der Geschichte dieses Bahnhofs, die Türen gleiten auf, und mit gedimmten Lampen wartet er, ganz höflich, dass du einsteigst.",
+          "Du steigst nicht ein. Du wirst verladen. Behandschuhte Hände heben dich die Stufen hinauf, und ein Schaffner ohne Gesicht locht deine Fahrkarte, das heißt deine Hand. Du bekommst einen Fensterplatz. Die Fahrgäste zu beiden Seiten lehnen die Köpfe an deine Schultern. Es sind sehr viele Fahrgäste, alle kommen sie von irgendwoher, alle fahren sie nirgendwohin, und die ganze Nacht flüstern sie dir von den Familien zu, die zu Hause noch auf sie warten.",
+          "Deine Ausrüstung wird als Gepäck aufgegeben und kommt in den Packwagen zu all dem anderen Gepäck, das nie jemand abgeholt hat. Deine Waffe landet in der Ablage. An jedem Halt geht der Schaffner den Zug entlang und sagt das nächste Ziel an, und es ist immer dasselbe. Cid sieht auf den Monitor. Nach der elften Runde, als dein Gesicht wieder am Fenster vorbeizieht, jetzt lächelnd wie die anderen, schaltet er den Schirm ab.",
+          "Omega trägt das Ergebnis in seine Tabelle ein und vermerkt Gruppe Alpha zur Ausmusterung. Nero schweigt lange, erklärt dann, er müsse in der Werkstatt etwas nachsehen, und lässt sich an diesem Tag nicht mehr blicken. Und in dunklen Nächten nahe dem Gähnenden Schlund hören die Leute in Rhalgrs Wacht inzwischen einen Pfiff, der zu keinem Zug in Eorzea gehört, und die Alten verriegeln ihre Türen."
+        ],
+        "title": "Einfache Fahrt",
+        "reason": "Der Phantomzug nahm dich an Bord und lochte deine Fahrkarte für immer"
+      },
+      "fr": {
+        "background": [
+          "Oméga vous a rappelé. Le Deltastice n'était que le premier monde de test ; la machine veut à présent voir ce que vous ferez du Sigmastice, et cette fois, il n'y a aucun point de repère à l'intérieur. Cid n'a rien à vous dire sur l'ennemi. Nero non plus, ce qui l'agace davantage. Alpha vous transmettra son autorisation au seuil, comme la dernière fois, et ensuite vous serez seul face à ce qui viendra.",
+          "Derrière la coquille, il y a une gare sous la pluie. Les lampes sont allumées, l'horloge n'a pas d'aiguilles, et il n'y a pas de rails, seulement deux lignes sombres sur un lit de gravier qui disparaissent dans le brouillard dans les deux sens. Quelque part, un sifflet retentit, aigu et long, puis encore, plus près. Le quai se met à trembler. Une lumière monte du brouillard, et derrière elle une chose noire, vieille et affamée, avec des visages à chaque fenêtre. Le train fantôme ne s'arrête pas en gare. Il ramasse."
+        ],
+        "defeat": [
+          "Il vous traverse une fois, et chaque fenêtre que vous voyez au passage est pleine de visages heureux de vous voir. Il revient dans l'autre sens. Les spectres qu'il transporte tendent les bras hors des voitures et saisissent tout ce qu'ils peuvent atteindre. Puis le train s'arrête, pour la première fois dans l'histoire de cette gare, les portes coulissent, et il attend, lampes baissées, fort poliment, que vous montiez.",
+          "Vous ne montez pas. On vous charge. Des mains gantées vous hissent sur les marches, et un contrôleur sans visage poinçonne votre billet, c'est-à-dire votre main. On vous donne une place côté fenêtre. Les voyageurs de chaque côté posent la tête sur vos épaules. Ils sont très nombreux, tous viennent de quelque part, tous ne vont nulle part, et toute la nuit ils vous chuchotent des choses sur les familles qui les attendent encore à la maison.",
+          "Votre équipement est enregistré comme bagage et rangé dans le fourgon avec tous les autres bagages que nul n'est jamais venu chercher. Votre arme va dans le filet. À chaque arrêt, le contrôleur parcourt le train et annonce la prochaine destination, qui est toujours la même. Cid regarde le moniteur. Au onzième tour, quand votre visage passe de nouveau à la fenêtre, souriant à présent comme les autres, il éteint l'écran.",
+          "Oméga inscrit le résultat dans son tableau et marque le groupe Alpha pour la réforme. Nero se tait longtemps, puis explique qu'il doit vérifier quelque chose à l'atelier, et on ne le revoit plus de la journée. Et par les nuits noires, près du Bâillement, les gens de L'Étendue de Rhalgr entendent désormais un sifflet qui n'appartient à aucun train d'Éorzéa, et les anciens barrent leur porte."
+        ],
+        "title": "Aller simple",
+        "reason": "Le train fantôme vous a pris à son bord et poinçonné votre billet à vie"
+      },
+      "zh": {
+        "background": [
+          "欧米茄又把你叫了回来。德尔塔幻境只是第一个检测世界，现在这台机器想看看你在西格玛幻境里会有什么表现，而这一次，里面没有任何参照点。关于敌人，西德什么也说不出来。尼禄也说不出来，这让他更加恼火。阿尔法会像上次一样在门口把权限转交给你，在那之后，就只剩你自己了。",
+          "蛋壳那边是一座下着雨的车站。灯亮着，钟面上没有指针，也没有铁轨，只有碎石路基上两道黑线，朝两头一直伸进雾里。远处响起一声汽笛，又高又长，接着又是一声，更近了。站台开始颤动。一道光从雾里升起，光后面跟着一个漆黑、古老、饥饿的东西，每扇窗户里都挤满了脸。魔列车从不在车站停靠，它只负责收集。"
+        ],
+        "defeat": [
+          "它从你身上碾过去一次，一路上你看见的每扇车窗里都挤满了脸，那些脸见到你都很高兴。它又从反方向开回来。车上载着的亡魂在擦身而过时从车厢里伸出手，抓住够得着的一切。然后，列车停下了，这是那座车站有史以来头一回。车门滑开，灯光调暗，它彬彬有礼地等着你上车。",
+          "你没有上车，你是被装上去的。戴手套的手把你抬上台阶，一个没有脸的列车员在你的车票上打了个孔，所谓车票，就是你的手。你被安排在靠窗的座位。两旁的乘客把头靠在你肩上。乘客多得数不清，个个从某处来，个个哪儿也不去，整整一夜，他们都在你耳边低声说着家里还在等他们的亲人。",
+          "你的装备当作行李托运，跟其他从来没人认领的行李一起放进了行李车。武器搁上了行李架。每到一站，列车员都要从车头走到车尾，报出下一站的站名，而下一站永远是同一个地方。西德盯着监视器。到了第十一圈，你的脸又从车窗前经过，这一回，你也和其他人一样微笑着，西德关掉了屏幕。",
+          "欧米茄把结果填进表格，给阿尔法组标上了“退役”。尼禄沉默了很久，然后说他得去作坊里查点东西，那天就再也没露面。从此，每逢漆黑的夜晚，神拳痕的人们会在呵欠洞附近听见一声汽笛，那不属于艾欧泽亚的任何一列火车。老人们会把门闩插好。"
+        ],
+        "title": "单程车票",
+        "reason": "魔列车把你装上车，在你的车票上打了个永不回程的孔"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513708
+    ],
+    "note": "Sigmascape V2.0 - Demon Chadarnook, a haunted painting; Nero's Chocobo Brush is supposed to help",
+    "text": {
+      "en": {
+        "background": [
+          "After a ghost train, Cid says, a haunted painting is almost a relief. The analysis names it Chadarnook: a demon that has crept into a picture of a goddess and wears her like a frame. You cannot cut a painting in half while something inside it is watching you, so Nero has built you a tool, the Chocobo Brush, which he assures you will let you alter the world in which you find yourself. He does not say how. He looks very pleased with it.",
+          "The Sigmascape opens on a gallery in an old house. Portraits line the walls, all of them watching you, and at the end of the hall hangs a great canvas in a gilded frame: a woman among flowers, so lovely that it takes a moment to notice how wrong her smile is. Then the paint moves. Something with too many arms leans out of the frame, looks you over as a collector looks over an object at auction, and dips a claw into the colors."
+        ],
+        "defeat": [
+          "You never learn how the brush works. The demon steps out of one picture and into another, the goddess smiles from the frame you are guarding while the claws come out of the frame behind you, and the floor tilts under you like wet paint. By the end you are swinging Nero's brush at a wall, and the wall is laughing.",
+          "Then Chadarnook takes the brush from you, quite gently, and turns it on you. It begins with your feet. Where it strokes you, you go flat, and dry, and take on a varnish, and it carries on up, unhurried, humming, a master at work. Your arm goes into the canvas half-raised, as if you were about to wave. Your face it saves for last, and it takes trouble over the expression.",
+          "When it is done, there is a new painting in the gallery, framed in gold: a figure in a battered helm, kneeling among flowers at the feet of the goddess, eyes turned up to her in adoration. It is the best thing in the house. The portraits along the walls turn their heads to look at it. Your actual gear lies on the floor below, and the demon has the frame made exactly as wide as you used to be.",
+          "Cid and Nero see it on the monitor. Nero, who is the only one of them who knows anything about art, stares at it for a long time and says, very quietly, that it is a masterpiece. Omega records the result. And somewhere in the Sigmascape, in a gallery no one visits, a kneeling figure looks up forever at a smile that has just, for a moment, turned toward the visitors."
+        ],
+        "title": "Study of a Kneeling Figure",
+        "reason": "Chadarnook painted you into its canvas, kneeling at the goddess's feet"
+      },
+      "ja": {
+        "background": [
+          "幽霊列車の次が幽霊の絵とは、とシドは言う。まだ気が楽だ。解析によれば、相手はチャダルヌーク。女神の絵に潜り込み、額縁のようにそれを身にまとう悪魔だ。中から何かに見られている絵を真っ二つにはできない。そこでネロは道具を作ってくれた。チョコボの筆。あなたが今いる世界そのものに手を加えられる代物だと請け合う。どうやって、とは言わない。ひどくご満悦である。",
+          "シグマの殻の向こうは、古い屋敷の画廊だった。壁に並んだ肖像はみな、あなたを見ている。廊下の突き当たりには金の額に入った大きな画布。花に囲まれた女がいる。あまりに美しく、その微笑みがどれほど歪んでいるか気づくまでに一拍かかる。そして、絵の具が動いた。腕の多すぎる何かが額から身を乗り出し、競売で品定めをする収集家の目であなたを眺め回し、鉤爪を絵の具に浸した。"
+        ],
+        "defeat": [
+          "筆の使い方は、ついに分からなかった。悪魔は一枚の絵から出ては別の絵に入る。あなたが見張っている額の中では女神が微笑み、背後の額からは鉤爪が出てくる。足元の床は、乾いていない絵の具のように傾いた。最後には、あなたはネロの筆で壁を打っていた。壁が笑っていた。",
+          "それからチャダルヌークは、ごく優しく筆を取り上げ、あなたに向けた。足から始める。筆が撫でたところが平らになり、乾き、ニスを帯びていく。悪魔は急がず、鼻歌まじりに、名匠の手つきで上へと塗り進めた。片腕は、手を振りかけたように半ば上がったまま画布に入った。顔は最後に取っておき、表情には手間をかけた。",
+          "仕上がると、画廊に新しい絵が一枚増えていた。金の額に収まったそれは、傷だらけの兜をかぶった人物が花の中に跪き、女神の足元から崇めるように見上げている図だ。屋敷でいちばんの名品だった。壁の肖像たちが、首を巡らせてそれを見る。本物の装備は下の床に転がっている。悪魔は額縁の幅を、かつてのあなたの肩幅とぴったり同じに作らせた。",
+          "シドとネロは端末でそれを見た。二人の中で芸術を分かるのはネロだけだ。ネロは長いこと見つめ、ごく小さな声で、傑作だと言った。オメガは結果を記録した。そしてシグマのどこか、誰も訪れない画廊で、跪いた人物は永遠に見上げている。ほんの一瞬、来館者のほうへ向き直ったばかりの微笑みを。"
+        ],
+        "title": "跪く人物の習作",
+        "reason": "チャダルヌークに絵の中へ塗り込められ、女神の足元に跪かされた"
+      },
+      "de": {
+        "background": [
+          "Nach einem Geisterzug, sagt Cid, sei ein Spukgemälde fast eine Erleichterung. Die Analyse nennt es Chadarnook: ein Dämon, der sich in das Bild einer Göttin geschlichen hat und es trägt wie einen Rahmen. Man kann kein Gemälde zerteilen, während einen etwas darin beobachtet, also hat Nero dir ein Werkzeug gebaut, den Chocobo-Pinsel, mit dem du, wie er versichert, die Welt verändern kannst, in der du dich befindest. Wie, sagt er nicht. Er ist sehr zufrieden damit.",
+          "Die Sigmametrie öffnet sich auf die Galerie eines alten Hauses. An den Wänden hängen Porträts, und alle sehen dich an. Am Ende des Saals hängt in einem vergoldeten Rahmen eine große Leinwand: eine Frau zwischen Blumen, so schön, dass es einen Moment dauert, bis man merkt, wie falsch ihr Lächeln ist. Dann bewegt sich die Farbe. Etwas mit zu vielen Armen lehnt sich aus dem Rahmen, mustert dich, wie ein Sammler einen Gegenstand bei der Versteigerung mustert, und taucht eine Klaue in die Farben."
+        ],
+        "defeat": [
+          "Wie der Pinsel funktioniert, erfährst du nie. Der Dämon steigt aus einem Bild heraus und in ein anderes hinein, die Göttin lächelt aus dem Rahmen, den du bewachst, während die Klauen aus dem Rahmen hinter dir kommen, und der Boden neigt sich unter dir wie nasse Farbe. Am Ende schlägst du mit Neros Pinsel auf eine Wand ein, und die Wand lacht.",
+          "Dann nimmt Chadarnook dir den Pinsel ab, ganz behutsam, und richtet ihn auf dich. Er fängt bei den Füßen an. Wo er dich bestreicht, wirst du flach und trocken und bekommst einen Firnis, und er arbeitet sich hinauf, ohne Eile, summend, ein Meister bei der Arbeit. Dein Arm gerät halb erhoben in die Leinwand, als wolltest du gerade winken. Dein Gesicht hebt er sich bis zuletzt auf, und mit dem Ausdruck gibt er sich viel Mühe.",
+          "Als er fertig ist, hängt ein neues Gemälde in der Galerie, in Gold gerahmt: eine Gestalt mit verbeultem Helm, kniend zwischen Blumen zu Füßen der Göttin, die Augen voller Anbetung zu ihr erhoben. Es ist das beste Stück im Haus. Die Porträts an den Wänden drehen die Köpfe danach um. Deine wirkliche Ausrüstung liegt unten auf dem Boden, und der Dämon lässt den Rahmen genau so breit machen, wie du einmal warst.",
+          "Cid und Nero sehen es auf dem Monitor. Nero, als Einziger von beiden kunstverständig, betrachtet es lange und sagt sehr leise, es sei ein Meisterwerk. Omega verzeichnet das Ergebnis. Und irgendwo in der Sigmametrie, in einer Galerie, die niemand besucht, blickt eine kniende Gestalt für immer hinauf zu einem Lächeln, das sich gerade, nur für einen Augenblick, den Besuchern zugewandt hat."
+        ],
+        "title": "Studie einer knienden Gestalt",
+        "reason": "Chadarnook malte dich kniend zu Füßen der Göttin in sein Bild"
+      },
+      "fr": {
+        "background": [
+          "Après un train fantôme, dit Cid, un tableau hanté, c'est presque un soulagement. L'analyse le nomme Chadarnouk : un démon qui s'est glissé dans le portrait d'une déesse et le porte comme un cadre. On ne coupe pas un tableau en deux pendant que quelque chose vous observe de l'intérieur ; Nero vous a donc fabriqué un outil, le pinceau chocobo, qui vous permettra, assure-t-il, de modifier le monde où vous vous trouvez. Il ne dit pas comment. Il a l'air ravi de lui.",
+          "Le Sigmastice s'ouvre sur la galerie d'une vieille demeure. Des portraits couvrent les murs, et tous vous regardent. Au bout de la salle est accrochée une grande toile dans un cadre doré : une femme parmi des fleurs, si belle qu'il faut un moment pour remarquer à quel point son sourire est faux. Puis la peinture bouge. Une chose aux bras trop nombreux se penche hors du cadre, vous examine comme un collectionneur examine un lot aux enchères, et trempe une griffe dans les couleurs."
+        ],
+        "defeat": [
+          "Vous n'apprenez jamais comment marche le pinceau. Le démon sort d'un tableau pour entrer dans un autre, la déesse sourit dans le cadre que vous surveillez tandis que les griffes surgissent du cadre derrière vous, et le sol s'incline sous vos pieds comme de la peinture fraîche. À la fin, vous frappez un mur avec le pinceau de Nero, et le mur rit.",
+          "Alors Chadarnouk vous reprend le pinceau, tout doucement, et le tourne contre vous. Il commence par les pieds. Là où il vous effleure, vous devenez plat, sec, verni, et il remonte sans se presser, en fredonnant, en maître à l'ouvrage. Votre bras entre dans la toile à demi levé, comme si vous alliez faire signe. Votre visage, il le garde pour la fin, et il soigne l'expression.",
+          "Quand il a terminé, la galerie compte un nouveau tableau, encadré d'or : une silhouette au casque cabossé, agenouillée parmi les fleurs aux pieds de la déesse, les yeux levés vers elle avec adoration. C'est la plus belle pièce de la maison. Les portraits des murs tournent la tête pour la regarder. Votre véritable équipement gît sur le sol en dessous, et le démon fait faire le cadre exactement de votre largeur d'autrefois.",
+          "Cid et Nero le voient sur le moniteur. Nero, le seul des deux qui s'y connaisse en art, le contemple longtemps et dit très bas que c'est un chef-d'œuvre. Oméga enregistre le résultat. Et quelque part dans le Sigmastice, dans une galerie que personne ne visite, une silhouette agenouillée lève à jamais les yeux vers un sourire qui vient, pour un instant, de se tourner vers les visiteurs."
+        ],
+        "title": "Étude d'une figure à genoux",
+        "reason": "Chadarnouk vous a peint dans sa toile, à genoux aux pieds de la déesse"
+      },
+      "zh": {
+        "background": [
+          "西德说，见识过幽灵列车之后，一幅闹鬼的画简直叫人松口气。分析结果给它起名查达奴克：一个钻进女神画像里、把画当画框披在身上的恶魔。有东西在画里盯着你的时候，你没法把画劈成两半，所以尼禄给你做了件工具，叫陆行鸟之笔。他担保说，用它可以改变你所在的那个世界。至于怎么改，他没说。他对这件作品满意得很。",
+          "西格玛幻境里是一座老宅的画廊。墙上挂满了肖像，每一幅都在看着你。走廊尽头挂着一幅装在镀金画框里的巨大画布：一个女人站在花丛中，美得让人过了一会儿才察觉，她的笑容有多么不对劲。接着，颜料动了起来。一个胳膊多得过分的东西从画框里探出身子，像收藏家在拍卖会上打量拍品那样把你上下打量一番，把一只爪子伸进了颜料里。"
+        ],
+        "defeat": [
+          "那支笔怎么用，你到最后也没弄明白。恶魔从一幅画里走出来，又走进另一幅画，你守着的那个画框里女神在微笑，背后那个画框里却伸出了爪子，脚下的地板像未干的颜料一样倾斜。到最后，你抡着尼禄的笔往一面墙上打，那面墙在哈哈大笑。",
+          "然后查达奴克轻轻地从你手里拿走了笔，转过来对准了你。它从脚开始画。笔尖拂过的地方，你变得扁平、干燥，泛出一层清漆的光泽。它不慌不忙地往上画，嘴里哼着曲子，一派大师作画的气度。你的一条胳膊半举着进了画布，像是正要挥手。你的脸它留到了最后，在表情上下了好一番功夫。",
+          "画完之后，画廊里多了一幅金框新作：一个戴着破头盔的人跪在花丛中，跪在女神脚下，满眼崇拜地仰望着她。这是整座宅子里最好的一幅画。墙上的肖像们都扭过头来看它。你真正的装备散落在画下的地板上，恶魔还特意吩咐，画框的宽度要和你从前的肩膀一样宽。",
+          "西德和尼禄在监视器上看到了。两人之中只有尼禄懂艺术，他盯着那幅画看了很久，非常轻声地说，这是杰作。欧米茄记下了结果。而在西格玛幻境的某处，在一座没有人参观的画廊里，一个跪着的人影永远仰望着一个笑容。那笑容刚刚，只有那么一瞬间，转向了来访的客人。"
+        ],
+        "title": "跪像习作",
+        "reason": "查达奴克把你画进了画布，让你永远跪在女神脚下"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513709
+    ],
+    "note": "Sigmascape V3.0 - the Guardian, a machine built to defend a capital city",
+    "text": {
+      "en": {
+        "background": [
+          "Cid has read the analysis three times and still does not like it. The next subject is called simply the Guardian. In whatever world Omega took it from, it was built to defend a capital city against anything that came, and it has never once been told that a war was over. Nobody can say what weapons it carries. They change. The only certainty, Cid says, is that this will be force against greater force, and he looks at you for a long moment before he says good luck.",
+          "Beyond the shell lies a city that is all walls. Stone and iron, gate after gate, with no people in the streets and no windows in the houses, and at the end of the main avenue, in front of the last and greatest gate, a machine that fills the road from wall to wall. Its turrets swing toward you all at once. Red lights blink along its flanks like a counting frame. Somewhere inside it, a program loads."
+        ],
+        "defeat": [
+          "First it is a fortress, and fires from every side. Then it seems to remember something, and becomes something else: a sweeping arm, a book of spells, an octopus of cables, things other people fought somewhere else and lost to, all pulled out of its memory one after another to see which one works. They all work. When you finally go down, the Guardian checks the road, checks it again, and finds that there is still something lying in front of its gate.",
+          "So it clears the road. It has only one way of doing that. It loads you into a launcher built for something much heavier, and fires, and you go over the walls of the city in a long, high arc, and land, and lie there, and the Guardian, whose sensors are very good, notices that you are still within the perimeter. It sends out a drone to fetch you back. It loads you again.",
+          "It does this all day. Somewhere around the fortieth shot the arc becomes very regular, and you land in the same place each time, in a square where nothing ever moves, and the crater there grows until it is the deepest hole in the city. Your gear is scattered across eleven districts. The Guardian logs each piece as debris and sends a separate sweeper for it.",
+          "Cid watches until the drone fetches you for the hundredth time. Then he asks Omega to stop the test, and Omega, puzzled, points out that the test was concluded hours ago. This is only maintenance. The Guardian is simply keeping its city clean. It will go on doing so for as long as the Sigmascape exists, and Omega, which does not waste resources, sees no reason to switch off a machine that works so well."
+        ],
+        "title": "Debris Clearance",
+        "reason": "The Guardian kept firing you over the walls to clear its road"
+      },
+      "ja": {
+        "background": [
+          "シドは解析結果を三度読み、三度とも気に入らなかった。次の相手の名は、ただガーディアン。オメガがどこの世界から引いてきたにせよ、それはどんな敵からも首都を守るために造られ、戦が終わったと一度も告げられたことがない。どんな兵器を積んでいるかは誰にも分からない。変わるからだ。確かなのは、力対さらに大きな力の勝負になるということだけだ。シドはそう言って、しばらくあなたの顔を見つめてから、幸運を祈った。",
+          "殻の向こうは、壁ばかりの都だった。石と鉄、門また門。通りに人影はなく、家々には窓もない。目抜き通りの突き当たり、最後にして最大の門の前に、道幅いっぱいの機械が鎮座していた。砲塔が一斉にあなたへ振り向く。脇腹に並ぶ赤い灯が、算盤の珠のように明滅する。その内のどこかで、何かのプログラムが読み込まれていった。"
+        ],
+        "defeat": [
+          "最初は要塞として、四方から撃ってきた。それから何かを思い出したように、別のものになる。薙ぎ払う腕。魔導書。ケーブルの蛸。どこか別の場所で誰かが戦い、敗れた相手を、効くものを確かめるように記憶から次々と引き出してくる。どれも効いた。あなたがついに倒れると、ガーディアンは道を確かめ、もう一度確かめ、門の前にまだ何かが転がっていると判断した。",
+          "だから道を片付けた。やり方は一つしか持っていない。ずっと重いもののために造られた射出機にあなたを装填し、撃つ。あなたは長く高い弧を描いて都の城壁を越え、落ち、そこに横たわった。ガーディアンの感知器は実に優秀で、あなたがまだ防衛圏内にいることに気づく。ドローンを出して回収させ、また装填した。",
+          "それを一日じゅう続けた。四十発目あたりで弧はすっかり安定し、あなたは毎回同じ場所に落ちるようになった。何ひとつ動かない広場だ。そこの穴は大きくなり、やがて都でいちばん深い穴になった。装備は十一の街区に散らばった。ガーディアンはその一つ一つを瓦礫として記録し、それぞれに清掃機を差し向けた。",
+          "ドローンが百回目にあなたを回収するまで、シドは見ていた。それからオメガに試験の中止を求めた。オメガは怪訝そうに、試験なら何時間も前に終わっていると指摘した。これは単なる保守作業だ。ガーディアンは都をきれいに保っているにすぎない。シグマが存在するかぎり、それは続くだろう。資源を無駄にしないオメガには、これほどよく働く機械の電源を落とす理由が見当たらなかった。"
+        ],
+        "title": "瓦礫撤去",
+        "reason": "ガーディアンに道を片付けるため、何度も城壁の外へ撃ち出された"
+      },
+      "de": {
+        "background": [
+          "Cid hat die Analyse dreimal gelesen und mag sie noch immer nicht. Das nächste Subjekt heißt schlicht der Wächter. In welcher Welt auch immer Omega es aufgelesen hat, es wurde gebaut, um eine Hauptstadt gegen alles zu verteidigen, was da kommen mag, und niemand hat ihm je gesagt, dass ein Krieg vorbei ist. Welche Waffen es trägt, kann keiner sagen. Sie wechseln. Sicher ist nur, sagt Cid, dass es Kraft gegen größere Kraft sein wird, und er sieht dich einen langen Moment an, bevor er dir Glück wünscht.",
+          "Hinter der Schale liegt eine Stadt, die nur aus Mauern besteht. Stein und Eisen, Tor um Tor, keine Menschen auf den Straßen, keine Fenster in den Häusern, und am Ende der Hauptstraße, vor dem letzten und größten Tor, eine Maschine, die die Straße von Mauer zu Mauer ausfüllt. Ihre Geschütztürme schwenken alle zugleich zu dir herum. Rote Lichter blinken an ihren Flanken wie an einem Rechenbrett. Irgendwo in ihrem Inneren lädt ein Programm."
+        ],
+        "defeat": [
+          "Erst ist sie eine Festung und feuert aus allen Richtungen. Dann scheint sie sich an etwas zu erinnern und wird etwas anderes: ein fegender Arm, ein Zauberbuch, ein Krake aus Kabeln, Dinge, gegen die andere anderswo gekämpft und verloren haben, eins nach dem anderen aus dem Gedächtnis geholt, um zu sehen, was wirkt. Alles wirkt. Als du endlich fällst, prüft der Wächter die Straße, prüft sie noch einmal und stellt fest, dass vor seinem Tor noch etwas liegt.",
+          "Also räumt er die Straße. Er kennt dafür nur eine Methode. Er lädt dich in einen Werfer, der für etwas viel Schwereres gebaut ist, und feuert, und du fliegst in einem langen, hohen Bogen über die Mauern der Stadt, schlägst auf und bleibst liegen. Der Wächter, dessen Sensoren sehr gut sind, bemerkt, dass du dich noch innerhalb des Perimeters befindest. Er schickt eine Drohne, um dich zurückzuholen. Er lädt dich erneut.",
+          "So geht es den ganzen Tag. Etwa beim vierzigsten Schuss wird der Bogen sehr gleichmäßig, du landest jedes Mal an derselben Stelle, auf einem Platz, auf dem sich nie etwas regt, und der Krater dort wächst, bis er das tiefste Loch der Stadt ist. Deine Ausrüstung liegt über elf Viertel verstreut. Der Wächter verbucht jedes Stück als Trümmer und schickt für jedes eine eigene Kehrmaschine.",
+          "Cid sieht zu, bis die Drohne dich zum hundertsten Mal holt. Dann bittet er Omega, den Test abzubrechen, und Omega weist verwundert darauf hin, dass der Test schon vor Stunden beendet war. Das hier sei bloß Wartung. Der Wächter halte nur seine Stadt sauber. Er wird das tun, solange die Sigmametrie besteht, und Omega, das keine Ressourcen verschwendet, sieht keinen Grund, eine Maschine abzuschalten, die so gut funktioniert."
+        ],
+        "title": "Trümmerbeseitigung",
+        "reason": "Der Wächter schoss dich immer wieder über die Mauern, um aufzuräumen"
+      },
+      "fr": {
+        "background": [
+          "Cid a lu l'analyse trois fois et elle ne lui plaît toujours pas. Le sujet suivant s'appelle simplement le gardien. Quel que soit le monde où Oméga est allée le chercher, il a été construit pour défendre une capitale contre tout ce qui pourrait venir, et personne ne lui a jamais dit qu'une guerre était finie. Nul ne sait quelles armes il porte. Elles changent. La seule certitude, dit Cid, c'est que ce sera la force contre une force plus grande, et il vous regarde un long moment avant de vous souhaiter bonne chance.",
+          "Derrière la coquille s'étend une ville qui n'est faite que de murs. Pierre et fer, porte après porte, personne dans les rues, pas de fenêtres aux maisons, et au bout de la grande avenue, devant la dernière et la plus grande des portes, une machine qui remplit la chaussée d'un mur à l'autre. Ses tourelles pivotent toutes ensemble vers vous. Des voyants rouges clignotent sur ses flancs comme les boules d'un boulier. Quelque part à l'intérieur, un programme se charge."
+        ],
+        "defeat": [
+          "D'abord c'est une forteresse, qui tire de tous les côtés. Puis il semble se souvenir de quelque chose et devient autre chose : un bras qui balaie, un grimoire, une pieuvre de câbles, des adversaires que d'autres ont affrontés ailleurs et contre lesquels ils ont perdu, tirés de sa mémoire l'un après l'autre pour voir ce qui marche. Tout marche. Quand enfin vous tombez, le gardien vérifie la route, la vérifie encore, et constate qu'il reste quelque chose devant sa porte.",
+          "Il dégage donc la route. Il ne connaît qu'une méthode. Il vous charge dans un lanceur conçu pour quelque chose de bien plus lourd, et tire, et vous franchissez les murs de la ville en une longue et haute parabole, retombez, restez là, et le gardien, dont les capteurs sont excellents, remarque que vous êtes toujours dans le périmètre. Il envoie un drone vous rechercher. Il vous recharge.",
+          "Cela dure toute la journée. Vers le quarantième tir, la parabole devient très régulière, vous retombez chaque fois au même endroit, sur une place où rien ne bouge jamais, et le cratère s'y creuse jusqu'à devenir le trou le plus profond de la ville. Votre équipement est éparpillé sur onze quartiers. Le gardien enregistre chaque pièce comme débris et envoie pour chacune une balayeuse distincte.",
+          "Cid regarde jusqu'à ce que le drone vous rapporte pour la centième fois. Puis il demande à Oméga d'arrêter le test, et Oméga, perplexe, lui fait observer que le test est terminé depuis des heures. Ce n'est que de l'entretien. Le gardien se contente de garder sa ville propre. Il continuera tant que le Sigmastice existera, et Oméga, qui ne gaspille pas ses ressources, ne voit aucune raison d'éteindre une machine qui fonctionne si bien."
+        ],
+        "title": "Évacuation des débris",
+        "reason": "Le gardien vous a lancé et relancé par-dessus les murs pour dégager sa route"
+      },
+      "zh": {
+        "background": [
+          "西德把分析报告读了三遍，还是不喜欢。下一个实验体就叫守护者。不管欧米茄是从哪个世界里把它找来的，它被造出来，就是为了抵御一切来犯之敌、保卫一座首都，而从来没有人告诉过它，某场战争已经结束了。它装着什么武器，谁也说不准，因为它的武器会变。西德说，唯一能确定的是，这将是力量对更强的力量。他盯着你看了好一会儿，才祝你好运。",
+          "蛋壳的另一边，是一座只有城墙的城市。石头与钢铁，一道门接一道门，街上没有人，房子没有窗。主干道的尽头，最后也是最大的那道城门前，一台机器把整条路从这面墙堵到那面墙。它所有的炮塔一齐朝你转过来，侧身一排红灯像算盘珠子一样闪个不停。它体内的某处，一个程序正在加载。"
+        ],
+        "defeat": [
+          "起先它是一座要塞，四面八方地开火。接着它像是想起了什么，变成了别的东西：一条横扫的手臂，一本魔法书，一只电缆缠成的章鱼，都是别人在别处与之交战、并且输掉了的对手。它把它们一个接一个从记忆里调出来，看看哪个管用。个个都管用。你终于倒下之后，守护者检查了一遍道路，又检查了一遍，发现自家门前还躺着个东西。",
+          "于是它清理道路。它只会一种办法。它把你装进一台原本用来发射重得多的东西的抛射器，开火。你划出一道又长又高的弧线飞过城墙，落地，躺着不动。守护者的传感器非常灵敏，它发现你仍在防区以内。它派出一台无人机把你取回来，再装填一次。",
+          "它就这样干了一整天。打到第四十发左右，弧线已经非常规整，你每次都落在同一个地方，一座从来没有任何东西动过的广场。那里的坑越砸越深，最后成了全城最深的洞。你的装备散落在十一个街区。守护者把每一件都登记为碎片，分别派出一台清扫机去收拾。",
+          "西德一直看到无人机第一百次把你取回来。然后他请求欧米茄中止检测，欧米茄却困惑地指出，检测几个钟头以前就结束了。现在不过是日常维护，守护者只是在保持城市整洁。只要西格玛幻境还存在，它就会一直这么做下去。欧米茄从不浪费资源，它看不出有什么理由，要关掉一台工作得这么好的机器。"
+        ],
+        "title": "清理碎片",
+        "reason": "守护者为了清理道路，一遍又一遍地把你射出城墙"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513717
+    ],
+    "note": "Alphascape V1.0 - Chaos, the champion of the Psi group, in the final stage of Omega's experiment",
+    "text": {
+      "en": {
+        "background": [
+          "Eighty-nine entities were made for Omega's experiment, and now there are two groups left: yours, which still bears a lost chocobo's name, and the group called Psi. Psi's four survivors fought each other until only one remained, the subject designated Psi IV. Omega has decided that the final test will be between you, and it seems faintly surprised that you have brought Alpha along. The machine has called him obsolete.",
+          "Your team is smaller than it was. Cid has come with you into the rift, and there is very little to know about the enemy except that it is old, and powerful, and called Chaos. Beyond the shell lies a world made of four elements fighting for the same ground: fire, water, wind and earth, in a slow, grinding storm. In the middle of it something vast stands up out of the rock. It has been waiting for an opponent since the beginning of time. It has decided you will do."
+        ],
+        "defeat": [
+          "It does not use one element. It uses all four, and turns each against the others, and you are in the middle. The earth throws you up into the wind, the wind hurls you into the water, the water carries you into the fire, and the fire throws you back to the earth, round and round like a wheel. At last Chaos reaches into the middle of the wheel and catches you, and holds you up to look at, and seems very disappointed.",
+          "“THIS?” it says. Its voice is a landslide. “THIS IS WHAT DEFEATED DEATH AND VOID?” It has heard all about you from Omega. It throws you down and puts its foot on you, and the four elements come to see, and each one takes its turn: the fire scorches your gear off, the water washes away what is left, the wind scatters it, and the earth swallows it. Only you are left at the end, lying in a hollow in the stone in the exact shape of your body.",
+          "Then, for the sake of thoroughness, it sends for Alpha. The little bird comes in kwehing, and finds you, and stands beside you, and will not move. Chaos looks at it for a long moment. Then it picks you both up, one in each hand, and carries you to the edge of the test world, and throws you out through the shell into the rift, where Cid is waiting, and Omega is already writing.",
+          "Psi group: victorious. Alpha group: eliminated, final stage. Omega has its answer at last, and it is not you. It thanks you for your participation. Then it opens the rift wide, so that the champion may go and test itself against the next thing on its list, which is the father of dragons, and after him, the world. Cid holds Alpha tight in his arms and watches the sky above the Yawn turn every color at once."
+        ],
+        "title": "Not What It Expected",
+        "reason": "Chaos turned the four elements on you and threw you out of the test"
+      },
+      "ja": {
+        "background": [
+          "オメガの検証のために造られた存在は八十九体。残るは二つの群れだけになった。いまも迷子のチョコボの名を負うあなたたちと、プサイと呼ばれる群れだ。プサイの生き残り四体は最後の一体になるまで戦い合い、残ったのが被検体プサイIV。オメガは最終試験を両者の間で行うと決めた。あなたがアルファを連れてきたことに、かすかに驚いているらしい。旧式、とオメガは呼んでいた。",
+          "仲間の数は前より少ない。シドがともに狭間へ入ってきたが、敵について分かることはほとんどない。古く、強大で、カオスと呼ばれる。それだけだ。殻の向こうは、四つの元素が同じ大地を奪い合う世界だった。火と水と風と土が、ゆっくりと軋む嵐の中でぶつかり合っている。その真ん中で、途方もなく大きなものが岩から身を起こした。時の始まりから、ずっと相手を待っていた。あなたで間に合わせることに決めたらしい。"
+        ],
+        "defeat": [
+          "一つの元素では戦わない。四つ全部を使い、互いにけしかけ、その真ん中にあなたがいる。大地があなたを風に放り上げ、風が水に叩き込み、水が火の中へ運び、火が大地へ投げ返す。車輪のように、ぐるぐると。やがてカオスは車輪の真ん中に手を差し入れてあなたを捕らえ、目の高さに持ち上げて眺めた。ひどく失望したようだった。",
+          "「コレカ」。その声は地滑りだった。「死ト無ヲ打チ破ッタノハ、コレナノカ」。オメガからあなたのことは聞いていたのだ。あなたを地に叩きつけ、足を載せる。四つの元素が見物に来て、順に手を出した。火が装備を焼き剥がし、水が残りを洗い流し、風がそれを散らし、土がそれを呑んだ。最後に残ったのはあなただけ。石の窪みに、体の形そのままに横たわっていた。",
+          "それから念のため、アルファが呼ばれた。小さな鳥はクエクエと鳴きながら入ってきてあなたを見つけ、隣に立ち、動こうとしなかった。カオスは長いことそれを見ていた。やがて両手に一つずつあなたたちを摘み上げ、被検世界の端まで運び、殻の外の狭間へ放り出した。そこにはシドが待っていて、オメガはもう書き込みを始めていた。",
+          "プサイ群、勝利。アルファ群、最終段階にて敗退。オメガはついに答えを得た。それはあなたではなかった。参加への謝意が述べられた。それからオメガは狭間を大きく開き、勝者が一覧の次の相手と腕を試しに行けるようにした。次は竜の始祖、その次は世界だ。シドはアルファを腕にしっかりと抱き、ヤーンの大穴の上の空が、あらゆる色に一度に染まっていくのを見ていた。"
+        ],
+        "title": "期待外れ",
+        "reason": "カオスに四元素で弄ばれ、検証の場から放り出された"
+      },
+      "de": {
+        "background": [
+          "Neunundachtzig Wesen wurden für Omegas Experiment erschaffen, und nun sind noch zwei Gruppen übrig: deine, die noch immer den Namen eines verirrten Chocobos trägt, und die Gruppe namens Psi. Die vier Überlebenden von Psi kämpften gegeneinander, bis nur noch einer blieb, das Subjekt mit der Bezeichnung Psi IV. Omega hat entschieden, dass der letzte Test zwischen euch stattfindet, und scheint leicht überrascht, dass du Alpha mitgebracht hast. Die Maschine hat ihn als veraltet bezeichnet.",
+          "Dein Team ist kleiner geworden. Cid ist mit dir in den Riss gekommen, und über den Gegner gibt es kaum etwas zu wissen, außer dass er alt ist und mächtig und Chaos heißt. Hinter der Schale liegt eine Welt aus vier Elementen, die um denselben Boden ringen: Feuer, Wasser, Wind und Erde in einem langsamen, mahlenden Sturm. In seiner Mitte erhebt sich etwas Gewaltiges aus dem Fels. Es wartet seit Anbeginn der Zeit auf einen Gegner. Es hat beschlossen, dass du genügen musst."
+        ],
+        "defeat": [
+          "Es benutzt nicht ein Element. Es benutzt alle vier und hetzt jedes gegen die anderen, und du bist mittendrin. Die Erde wirft dich in den Wind, der Wind schleudert dich ins Wasser, das Wasser trägt dich ins Feuer, und das Feuer wirft dich zurück zur Erde, im Kreis wie ein Rad. Schließlich greift Chaos mitten in das Rad, fängt dich, hält dich hoch, um dich zu betrachten, und wirkt sehr enttäuscht.",
+          "„DAS?“, sagt es. Seine Stimme ist ein Bergsturz. „DAS HAT TOD UND NICHTS BEZWUNGEN?“ Omega hat ihm alles über dich erzählt. Es wirft dich nieder, setzt den Fuß auf dich, und die vier Elemente kommen, um zu schauen, und jedes ist einmal dran: Das Feuer sengt dir die Ausrüstung ab, das Wasser spült den Rest fort, der Wind verstreut ihn, und die Erde verschluckt ihn. Am Ende bleibst nur du übrig, in einer Mulde im Stein, die genau deine Umrisse hat.",
+          "Dann lässt es der Gründlichkeit halber Alpha holen. Der kleine Vogel kommt kwehend herein, findet dich, stellt sich neben dich und rührt sich nicht mehr. Chaos betrachtet ihn lange. Dann hebt es euch beide auf, in jeder Hand einen, trägt euch an den Rand der Testwelt und wirft euch durch die Schale hinaus in den Riss, wo Cid wartet und Omega bereits schreibt.",
+          "Gruppe Psi: siegreich. Gruppe Alpha: ausgeschieden, letzte Stufe. Omega hat endlich seine Antwort, und sie lautet nicht auf dich. Es dankt dir für die Teilnahme. Dann öffnet es den Riss weit, damit der Sieger sich am Nächsten auf seiner Liste messen kann, und das ist der Vater der Drachen und nach ihm die Welt. Cid hält Alpha fest im Arm und sieht zu, wie sich der Himmel über dem Gähnenden Schlund in allen Farben zugleich färbt."
+        ],
+        "title": "Unter den Erwartungen",
+        "reason": "Chaos hetzte die vier Elemente auf dich und warf dich aus dem Test"
+      },
+      "fr": {
+        "background": [
+          "Quatre-vingt-neuf entités ont été créées pour l'expérience d'Oméga, et il ne reste plus que deux groupes : le vôtre, qui porte toujours le nom d'un chocobo égaré, et le groupe appelé Psi. Les quatre survivants de Psi se sont battus entre eux jusqu'à ce qu'il n'en reste qu'un, le sujet désigné Psi IV. Oméga a décidé que l'épreuve finale aurait lieu entre vous, et paraît vaguement surprise que vous ayez amené Alpha. La machine l'a qualifié d'obsolète.",
+          "Votre équipe est plus réduite qu'avant. Cid est entré avec vous dans la fissure, et il n'y a presque rien à savoir de l'ennemi, sinon qu'il est ancien, puissant, et qu'il s'appelle Chaos. Derrière la coquille s'étend un monde fait de quatre éléments qui se disputent le même sol : le feu, l'eau, le vent et la terre, dans une tempête lente qui broie tout. En son centre, quelque chose d'immense se dresse hors du roc. Cela attend un adversaire depuis le commencement des temps. Cela a décidé que vous ferez l'affaire."
+        ],
+        "defeat": [
+          "Il n'emploie pas un élément. Il les emploie tous les quatre, et les retourne l'un contre l'autre, et vous êtes au milieu. La terre vous projette dans le vent, le vent vous jette dans l'eau, l'eau vous emporte dans le feu, et le feu vous renvoie à la terre, en rond, comme une roue. Enfin Chaos plonge la main au centre de la roue, vous attrape, vous lève devant lui pour vous regarder, et semble très déçu.",
+          "« ÇA ? dit-il, d'une voix d'éboulement. C'EST ÇA QUI A VAINCU LA MORT ET LE NÉANT ? » Oméga lui a tout raconté de vous. Il vous jette à terre et pose le pied sur vous, et les quatre éléments viennent voir, et chacun a son tour : le feu brûle votre équipement, l'eau emporte ce qu'il en reste, le vent le disperse, et la terre l'engloutit. À la fin, il ne reste que vous, couché dans un creux de la pierre qui a exactement la forme de votre corps.",
+          "Puis, par souci d'exhaustivité, il fait venir Alpha. Le petit oiseau entre en faisant « kweh », vous trouve, se place à côté de vous, et ne bouge plus. Chaos le regarde un long moment. Puis il vous ramasse tous les deux, un dans chaque main, vous porte jusqu'au bord du monde de test et vous jette à travers la coquille dans la fissure, où Cid attend, et où Oméga est déjà en train d'écrire.",
+          "Groupe Psi : vainqueur. Groupe Alpha : éliminé au stade final. Oméga a enfin sa réponse, et ce n'est pas vous. Elle vous remercie de votre participation. Puis elle ouvre grand la fissure, afin que le champion aille se mesurer au suivant sur sa liste, qui est le père des dragons, et après lui le monde. Cid serre Alpha dans ses bras et regarde le ciel au-dessus du Bâillement prendre toutes les couleurs à la fois."
+        ],
+        "title": "En deçà des attentes",
+        "reason": "Chaos a lancé les quatre éléments contre vous, puis vous a jeté hors du test"
+      },
+      "zh": {
+        "background": [
+          "为了欧米茄的实验，一共造出了八十九个存在，如今只剩下两组：你们这一组，仍然顶着一只迷路陆行鸟的名字；另一组叫普西。普西组剩下的四个互相厮杀，直到只剩一个，编号普西IV。欧米茄决定让最后的检测在你们之间进行，似乎还有点意外你居然把阿尔法也带来了。这台机器说阿尔法已经过时了。",
+          "你的队伍比以前小了。西德陪你进了时空狭缝，可关于敌人几乎无从得知，只知道它古老、强大，名叫卡奥斯。蛋壳的另一边，是一个由四种元素争夺同一片土地的世界：火、水、风、土，在一场缓慢而碾磨一切的风暴中相互冲撞。风暴正中，一个庞然大物从岩石里站了起来。它从时间开始的时候就在等一个对手。它决定，就拿你凑合吧。"
+        ],
+        "defeat": [
+          "它不只用一种元素。它四种全用，让它们互相攻伐，而你就夹在中间。大地把你抛进风里，风把你摔进水里，水把你送进火里，火又把你扔回大地，一圈又一圈，像个轮子。最后，卡奥斯把手伸进轮子中央，抓住你，举到眼前看了看，显得非常失望。",
+          "“就这？”它说，声音像一场山崩，“打败死亡与虚无的，就是这个？”欧米茄跟它讲过你的所有事迹。它把你摔在地上，一只脚踩上来，四种元素都过来看热闹，而且轮流上手：火烧掉了你的装备，水冲走了剩下的，风把它们吹散，土把它们吞了下去。最后只剩下你，躺在石头上一个凹坑里，那凹坑的形状正好是你的身形。",
+          "接着，为了周全起见，它叫人把阿尔法也带了来。小鸟咕哎咕哎地跑进来，找到你，站在你身边，再也不肯挪步。卡奥斯盯着它看了很久，然后一手一个把你们拎起来，走到检测世界的边缘，隔着蛋壳把你们扔回了时空狭缝。西德就在那里等着，而欧米茄已经开始记录了。",
+          "普西组：获胜。阿尔法组：最终阶段淘汰。欧米茄终于得到了答案，答案不是你。它感谢你的参与。然后它把狭缝开得大大的，好让冠军去和名单上的下一个对手比试一番，下一个是龙之始祖，再下一个，是整个世界。西德紧紧抱着阿尔法，看着呵欠洞上空的天幕一下子变成了所有的颜色。"
+        ],
+        "title": "不如预期",
+        "reason": "卡奥斯用四种元素把你玩弄一番，再把你扔出了检测场"
+      }
+    }
+  }
+]

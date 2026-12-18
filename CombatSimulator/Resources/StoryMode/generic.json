@@ -1,0 +1,471 @@
+{
+  "beast": {
+    "en": {
+      "background": [
+        "Everyone nearby gives this ground a wide berth: {place}. Herders lost animals here first, then dogs, then each other. The name they whisper is {enemy}, and nobody who whispers it has been close enough to say more.",
+        "The tracks are fresh, the bones are not. You have been asked to end it. Whatever waits ahead has already caught your scent, and it has not run."
+      ],
+      "defeat": [
+        "Beasts do not boast, but they do play. The blow that ends the fight is not the last one. It nudges you, finds that you no longer bite back, and the game begins: you are tossed up, caught, dragged through the brush by one leg, dropped, and tossed again, limp as a rag doll. When you land badly it waits, hopeful, for you to try and crawl.",
+        "Its young are let in on the fun. They worry your straps apart and scatter your gear across the ground, and one of them falls asleep on your pack. Toward evening the beast hauls you to the nearest road and leaves you there in plain sight, the way a cat leaves a mouse on the doorstep.",
+        "The villagers find you in the morning. They walk around you in a ring, and somebody's child pokes you with a stick. Then they look at the treeline, pick up what they can carry, and abandon the village before noon. The next one will be empty within the week."
+      ],
+      "title": "The Beast's Toy",
+      "reason": "{enemy}: not hungry, only bored, and you were what it played with"
+    },
+    "ja": {
+      "background": [
+        "{place}。近隣の者は、誰もこの地に近づこうとしない。はじめに家畜が消え、次に番犬が、やがて人が消えた。囁かれる名は「{enemy}」。それ以上を語れるほど近づいて、戻った者はいない。",
+        "足跡は新しく、散らばる骨は古い。終わらせてほしいと頼まれて、あなたはここに立っている。この先で待つものは、とうにあなたの匂いを嗅ぎつけ、そして逃げなかった。"
+      ],
+      "defeat": [
+        "獣は勝ち誇らない。だが、遊びはする。勝負を決めた一撃は、最後の一撃ではなかった。鼻先であなたをつつき、もう噛みつき返してこないと知ると、遊びが始まる。放り上げ、受け止め、片足をくわえて藪の中を引きずり、落とし、また放る。糸の切れた人形のように落ちたあなたが、這おうとするのを期待して待っていた。",
+        "子らも遊びに加わった。革帯を噛みちぎり、装備をあたりに撒き散らし、一匹はあなたの荷物の上で眠り込む。夕暮れ、獣はあなたをいちばん近い街道まで引きずっていき、よく見える場所に置き去りにした。猫が戸口に鼠を置いていくように。",
+        "朝になり、村人があなたを見つけた。遠巻きに輪を作って歩き、どこかの子供が棒でつつく。それから皆で森の端を見やり、持てるだけの物を持って、昼前には村を捨てた。隣の村が空になるのも、七日とかからないだろう。"
+      ],
+      "title": "獣の玩具",
+      "reason": "「{enemy}」は腹も空いておらず、ただ退屈しのぎにあなたを弄んだ"
+    },
+    "de": {
+      "background": [
+        "Um diesen Ort macht jeder in der Gegend einen weiten Bogen: {place}. Erst verloren die Hirten hier ihr Vieh, dann ihre Hunde, dann einander. Man flüstert einen Namen: {enemy}. Wer ihn flüstert, war nie nah genug, um mehr zu sagen.",
+        "Die Spuren sind frisch, die Knochen sind es nicht. Du sollst dem ein Ende machen. Was da vorn wartet, hat deine Witterung längst aufgenommen, und es ist nicht davongelaufen."
+      ],
+      "defeat": [
+        "Bestien prahlen nicht, aber sie spielen. Der Hieb, der den Kampf beendet, ist nicht der letzte. Es stupst dich an, merkt, dass du nicht mehr zurückbeißt, und das Spiel beginnt: Du wirst hochgeworfen, aufgefangen, an einem Bein durchs Gestrüpp geschleift, fallen gelassen und wieder geworfen, schlaff wie eine Stoffpuppe. Nach jeder Landung wartet es voller Hoffnung, ob du noch zu kriechen versuchst.",
+        "Auch die Jungen dürfen mitmachen. Sie zerren deine Riemen auseinander, verstreuen deine Ausrüstung, und eines schläft auf deinem Rucksack ein. Gegen Abend schleift dich die Bestie zur nächsten Straße und lässt dich gut sichtbar liegen, so wie eine Katze die Maus vor die Tür legt.",
+        "Am Morgen finden dich die Dorfbewohner. Sie gehen im Kreis um dich herum, und irgendein Kind stößt dich mit einem Stock an. Dann blicken sie zum Waldrand, nehmen mit, was sie tragen können, und verlassen das Dorf noch vor Mittag. Das nächste wird binnen einer Woche leer stehen."
+      ],
+      "title": "Spielzeug der Bestie",
+      "reason": "{enemy}: nicht hungrig, bloß gelangweilt, und du warst das Spielzeug"
+    },
+    "fr": {
+      "background": [
+        "Tout le monde, par ici, évite ces lieux : {place}. Les bergers y ont d'abord perdu des bêtes, puis des chiens, puis des compagnons. On murmure un nom : {enemy}. Nul de ceux qui le murmurent n'a approché d'assez près pour en dire plus.",
+        "Les traces sont fraîches, les os ne le sont pas. On vous a demandé d'en finir. Ce qui vous attend plus loin a déjà flairé votre odeur, et n'a pas pris la fuite."
+      ],
+      "defeat": [
+        "Les bêtes ne se vantent pas, mais elles jouent. Le coup qui met fin au combat n'est pas le dernier. Un museau vous pousse, constate que vous ne mordez plus, et le jeu commence : on vous lance en l'air, on vous rattrape, on vous traîne par une jambe dans les fourrés, on vous lâche et on recommence, comme une poupée de chiffon. Après chaque chute, la créature attend, pleine d'espoir, que vous essayiez de ramper.",
+        "Ses petits se joignent à la fête. Ils déchirent vos sangles, éparpillent votre équipement, et l'un d'eux s'endort sur votre sac. Vers le soir, on vous traîne jusqu'à la route la plus proche et on vous y laisse bien en vue, comme un chat dépose une souris sur le seuil.",
+        "Au matin, les villageois vous trouvent. Ils font cercle, et un enfant vous pique du bout d'un bâton. Puis ils regardent la lisière, prennent ce qu'ils peuvent porter et abandonnent le village avant midi. Le suivant sera vide avant la fin de la semaine."
+      ],
+      "title": "Le jouet de la bête",
+      "reason": "{enemy} : aucune faim, juste de l'ennui, et vous en guise de jouet"
+    },
+    "zh": {
+      "background": [
+        "{place}，附近的人都绕着这里走。起初丢的是牲口，后来是狗，再后来是人。人们压低声音说出的名字，是“{enemy}”。说这话的人，谁也没敢靠近到能再多说一句的地步。",
+        "脚印是新的，骨头却是旧的。有人请你来做个了断。前面等着你的那个东西早就闻到了你的气味，而它并没有逃走。"
+      ],
+      "defeat": [
+        "野兽不会夸耀，但它们会玩。分出胜负的那一下，并不是最后一下。它用鼻尖拱了拱你，发现你不会再咬回来，游戏就开始了：抛起来，接住，叼着一条腿在灌木丛里拖，丢下，再抛。你软得像个布娃娃，每次落地，它都满怀期待地等着，看你会不会试着爬走。",
+        "幼崽们也来凑热闹。它们咬断你的皮带，把装备甩得满地都是，还有一只趴在你的行囊上睡着了。傍晚时分，它把你拖到最近的大路上，丢在最显眼的地方，就像猫把老鼠摆在门口。",
+        "早上，村民们发现了你。他们远远围成一圈绕着走，不知谁家的孩子拿棍子戳了戳你。然后大家望了望林子的边缘，收拾起拿得动的东西，不到中午就弃村而去。用不了七天，下一个村子也会空下来。"
+      ],
+      "title": "野兽的玩具",
+      "reason": "“{enemy}”并不饿，只是闲得无聊，拿你解了闷"
+    }
+  },
+  "humanoid": {
+    "en": {
+      "background": [
+        "There is a price to be paid at {place}, and somebody has been collecting it. The name on every tongue is {enemy}: skilled, well armed, and used to seeing others kneel. Words have been tried already. The people who carried them did not come back.",
+        "Now it is down to steel. You were chosen because you have never lost a fight that mattered. Across the ground your opponent looks you over, unhurried, and smiles as though the result had been posted in advance."
+      ],
+      "defeat": [
+        "You are beaten slowly, and with commentary. Every opening you think you see has been left there for you, and each time you reach for it there is a laugh and a fresh bruise. “And this was the best they could find?” When your knees give way, a boot on your shoulder helps you the rest of the way down.",
+        "Spoils are shared out on the spot. Your weapon is held up, judged, and handed to a servant. Your armor is unbuckled and tried on by people who make a show of staggering under it. Then your wrists are tied, a rope is thrown over a beam, and you are hoisted above the square with a board around your neck on which your name is spelled wrong.",
+        "The townsfolk are made to come and look, and by the third day they come without being made to. Some throw cabbage. Some walk over your shadow for luck. Those who had been sharpening old swords in their cellars wrap them up again and bury them deep. Nobody else will stand up here, not after seeing what standing up looks like."
+      ],
+      "title": "Hung Out for the Crowd",
+      "reason": "{enemy}: your gear shared out, your body hoisted over the square"
+    },
+    "ja": {
+      "background": [
+        "{place}では、通るにも生きるにも代償が要る。それを取り立てている者がいるのだ。誰もが口にする名は「{enemy}」。腕が立ち、武装も整い、人がひざまずくのを見慣れている。話し合いはもう試された。言葉を携えていった者は、戻ってこなかった。",
+        "あとは刃で決めるしかない。選ばれたのはあなただ。大事な勝負に負けたことがないから。向かい合った相手は、急ぐ様子もなくあなたを眺め、結果など先に貼り出してあるとでも言いたげに笑った。"
+      ],
+      "defeat": [
+        "じっくりと、解説つきで叩きのめされた。見えたと思った隙は、すべてわざと置かれたものだ。手を伸ばすたびに笑い声が上がり、痣がひとつ増える。「これでも、いちばんましなのを寄越したのか？」膝が折れると、肩に載せられた靴が、残りの高さを踏み下ろした。",
+        "戦利品はその場で山分けになった。武器は掲げられ、品定めされ、下働きにくれてやられる。鎧は外され、重さによろける芝居をしながら、代わる代わる試着された。それから両手首を縛られ、梁に縄が掛けられ、あなたは広場の上へ吊り上げられる。首から下げた板の名前は、綴りが間違っていた。",
+        "町の者は見に来るよう命じられ、三日目には命じられなくても来るようになった。野菜を投げる者がいる。縁起を担いで影を踏んでいく者がいる。地下室で古い剣を研いでいた者たちは、それを布でくるみ直し、深く埋めた。もう誰も立ち上がらない。立ち上がった者がどうなるかを、見てしまったのだから。"
+      ],
+      "title": "広場の見せしめ",
+      "reason": "「{enemy}」に装備を山分けされ、広場の上に吊るされた"
+    },
+    "de": {
+      "background": [
+        "Wer hier lebt, zahlt einen Preis: {place}. Und jemand treibt ihn ein. Alle nennen denselben Namen: {enemy}. Geübt, gut bewaffnet und daran gewöhnt, andere knien zu sehen. Mit Worten hat man es schon versucht. Wer sie überbrachte, kam nicht zurück.",
+        "Nun muss der Stahl entscheiden. Man hat dich gewählt, weil du noch keinen Kampf verloren hast, auf den es ankam. Dein Gegenüber mustert dich ohne Eile und lächelt, als hinge das Ergebnis schon aus."
+      ],
+      "defeat": [
+        "Du wirst langsam geschlagen, und mit Kommentar. Jede Lücke, die du zu sehen glaubst, wurde für dich offen gelassen, und jedes Mal, wenn du danach greifst, gibt es Gelächter und einen neuen blauen Fleck. „Und das war das Beste, was sie finden konnten?“ Als deine Knie nachgeben, hilft dir ein Stiefel auf der Schulter das letzte Stück nach unten.",
+        "Die Beute wird gleich an Ort und Stelle verteilt. Deine Waffe wird hochgehalten, begutachtet und einem Diener geschenkt. Deine Rüstung schnallt man dir ab, und reihum probiert man sie an und tut, als bräche man darunter zusammen. Dann bindet man dir die Handgelenke, wirft ein Seil über einen Balken und zieht dich über dem Platz hoch, mit einem Schild um den Hals, auf dem dein Name falsch geschrieben ist.",
+        "Die Leute werden gezwungen, hinzusehen, und am dritten Tag kommen sie schon von selbst. Manche werfen Kohl. Manche treten für das Glück auf deinen Schatten. Wer im Keller alte Schwerter geschliffen hat, wickelt sie wieder ein und vergräbt sie tief. Hier wird niemand mehr aufstehen, jetzt, da jeder gesehen hat, wie Aufstehen aussieht."
+      ],
+      "title": "Ausgestellt auf dem Platz",
+      "reason": "{enemy}: deine Ausrüstung verteilt, dein Körper über dem Platz aufgehängt"
+    },
+    "fr": {
+      "background": [
+        "Ici, tout se paie : {place}. Et quelqu'un vient encaisser. Un seul nom est sur toutes les lèvres : {enemy}. De l'adresse, de bonnes armes, et l'habitude de voir les autres à genoux. On a déjà essayé la parole. Ceux qui la portaient ne sont pas revenus.",
+        "Il ne reste que l'acier. On vous a choisi parce que vous n'avez jamais perdu un combat qui comptait. En face, on vous examine sans hâte, avec le sourire de qui connaît déjà le résultat."
+      ],
+      "defeat": [
+        "La correction est lente, et commentée. Chaque ouverture que vous croyez voir a été laissée là pour vous, et chaque fois que vous y tendez la main, il y a un rire et un bleu de plus. « Et c'est ce qu'ils avaient de mieux ? » Quand vos genoux cèdent, une botte sur l'épaule vous aide à descendre le reste.",
+        "On partage le butin sur place. Votre arme est brandie, jugée, donnée à un domestique. On déboucle votre armure, on l'essaie à tour de rôle en feignant de tituber sous son poids. Puis on vous lie les poignets, on jette une corde par-dessus une poutre et l'on vous hisse au-dessus de la place, une pancarte au cou où votre nom est mal orthographié.",
+        "On force les habitants à venir voir, et dès le troisième jour, ils viennent d'eux-mêmes. Certains lancent des choux. D'autres marchent sur votre ombre, pour la chance. Ceux qui aiguisaient de vieilles épées dans leur cave les remballent et les enterrent profondément. Plus personne ne se lèvera ici, maintenant que chacun a vu à quoi cela ressemble."
+      ],
+      "title": "En vitrine sur la place",
+      "reason": "{enemy} : équipement partagé, votre corps hissé au-dessus de la place"
+    },
+    "zh": {
+      "background": [
+        "在{place}，活着是要付代价的，而有人正在收账。人人嘴里都是同一个名字：“{enemy}”。身手了得，装备精良，早已看惯了别人下跪。话已经谈过了，带话去的人没有回来。",
+        "剩下的只能靠刀剑解决。他们选中了你，因为真正要紧的仗，你还从来没有输过。对面的人不慌不忙地打量着你，微微一笑，仿佛结果早就张榜公布了。"
+      ],
+      "defeat": [
+        "你被打得很慢，而且还配着解说。你以为看见的每一个破绽，都是特意留给你的；你每伸一次手，就换来一阵笑声和一块新的淤青。“这就是他们能找到的最好的货色？”你膝盖一软，一只踩在肩上的靴子便帮你走完了剩下的高度。",
+        "战利品当场就分了。你的武器被举起来品评一番，赏给了下人。你的铠甲被解下来轮流试穿，人人都装作被压得东倒西歪。随后你的手腕被绑住，绳子抛过横梁，你被吊到了广场上空，脖子上挂着一块牌子，连你的名字都写错了。",
+        "镇上的人被逼着来看，到了第三天，不用人逼也自己来了。有人扔烂菜叶，有人专门踩一踩你的影子讨个吉利。那些躲在地窖里磨旧剑的人，又把剑裹好，深深埋进土里。这里不会再有人站出来了，因为大家都看见了站出来是什么下场。"
+      ],
+      "title": "广场上的示众者",
+      "reason": "“{enemy}”分光了你的装备，把你吊在广场上示众"
+    }
+  },
+  "primal": {
+    "en": {
+      "background": [
+        "Enough prayers, enough crystals, and enough despair, and something answers. This time what answered is called {enemy}, and the place where it holds court is {place}. The faithful call it a god. The land around it, drained of aether and turning gray, calls it nothing anymore.",
+        "Armies are of no use here, since soldiers sent against such a being return as its worshipers. So they have sent you. The air tastes of lightning, the chanting has stopped, and a gaze older than your nations settles upon you."
+      ],
+      "defeat": [
+        "You strike a god, and the god notices, and that is all you achieve. The answer lifts you off the ground and does not put you down. You are turned about in the air like a trinket, dashed against the stone, drawn up again, and asked in a voice that shakes your teeth whether this was meant as an insult or a prayer.",
+        "Then it loses interest, and the worshipers take over. They break up your gear for relics. They lay you on the steps before the altar, where every pilgrim must tread on you to come nearer, and the stone around you is soon worn bright by their feet. The hymn about your defeat has nine verses, and the last one is a list of your mistakes.",
+        "Word gets out that the champion could not so much as make it bleed. Those who had held out against the new faith begin, quietly, to learn the words. With every voice the god grows, the fields for malms around turn to dust, and no one can think of another name to send."
+      ],
+      "title": "Doorstep of a God",
+      "reason": "{enemy}: your challenge forgotten, your body laid on the altar steps"
+    },
+    "ja": {
+      "background": [
+        "祈りと、クリスタルと、絶望。それが足りるだけ集まれば、何かが応える。今度応えたものの名は「{enemy}」。{place}に座し、君臨している。信徒はそれを神と呼ぶ。エーテルを吸い尽くされ、灰色に枯れてゆく大地は、もう何とも呼ばない。",
+        "軍勢は役に立たない。差し向けた兵は、信徒となって帰ってくるからだ。だから、あなたが送られた。空気は稲妻の味がする。祈りの声がやみ、国々よりも古い眼差しが、ゆっくりとあなたの上に据えられた。"
+      ],
+      "defeat": [
+        "神を斬りつけ、神がそれに気づいた。成し遂げたのは、それだけだった。返礼はあなたを地面から持ち上げ、そのまま下ろさない。飾り物のように宙で回され、石に叩きつけられ、また引き上げられ、歯の根まで響く声で問われる。今のは侮辱のつもりか、それとも祈りか、と。",
+        "やがて神は興味を失い、あとは信徒が引き継いだ。装備は聖遺物として砕き分けられる。あなたは祭壇へ続く階段に寝かされ、巡礼者は皆、あなたを踏まねば先へ進めない。まわりの石は、彼らの足でほどなく艶を帯びた。敗北を歌う賛歌は九番まであり、最後の一番には、あなたの失敗がすべて並んでいる。",
+        "英雄は血の一滴も流させられなかった。その話はすぐに広まった。新しい信仰を拒んでいた者たちも、人目を忍んで祈りの文句を覚え始める。声がひとつ増えるたび、神は大きくなり、見渡すかぎりの畑が砂に変わっていく。次に送るべき名を、もう誰も思いつかなかった。"
+      ],
+      "title": "神の踏み石",
+      "reason": "「{enemy}」に忘れ去られ、祭壇の階段で巡礼者に踏まれ続ける"
+    },
+    "de": {
+      "background": [
+        "Genug Gebete, genug Kristalle und genug Verzweiflung, und etwas antwortet. Diesmal trägt die Antwort einen Namen: {enemy}. Hier hält das Wesen Hof: {place}. Die Gläubigen nennen es einen Gott. Das Land ringsum, des Äthers beraubt und grau geworden, nennt es gar nicht mehr.",
+        "Heere helfen hier nicht, denn Soldaten, die man gegen ein solches Wesen schickt, kehren als seine Anbeter zurück. Also hat man dich geschickt. Die Luft schmeckt nach Blitz, der Gesang ist verstummt, und ein Blick, der älter ist als eure Reiche, senkt sich auf dich."
+      ],
+      "defeat": [
+        "Du schlägst nach einem Gott, und der Gott bemerkt es, und mehr erreichst du nicht. Die Antwort hebt dich vom Boden und setzt dich nicht wieder ab. Du wirst in der Luft gedreht wie ein Schmuckstück, gegen den Stein geschmettert, wieder hochgezogen und mit einer Stimme, die dir die Zähne klappern lässt, gefragt, ob das eine Beleidigung sein sollte oder ein Gebet.",
+        "Dann erlischt das Interesse, und die Gläubigen übernehmen. Sie zerschlagen deine Ausrüstung zu Reliquien. Dich legen sie auf die Stufen vor dem Altar, wo jeder Pilger auf dich treten muss, um näher zu kommen, und bald ist der Stein um dich herum von ihren Füßen blank geschliffen. Die Hymne über deine Niederlage hat neun Strophen, und die letzte zählt deine Fehler auf.",
+        "Es spricht sich herum, dass die große Hoffnung dem Gott nicht einmal einen Kratzer beibringen konnte. Wer sich dem neuen Glauben bisher verweigert hat, lernt nun heimlich die Worte. Mit jeder Stimme wächst der Gott, meilenweit zerfallen die Felder zu Staub, und niemandem fällt ein weiterer Name ein, den man schicken könnte."
+      ],
+      "title": "Fußabtreter eines Gottes",
+      "reason": "{enemy}: dein Angriff vergessen, dein Körper auf den Altarstufen"
+    },
+    "fr": {
+      "background": [
+        "Assez de prières, assez de cristaux, assez de désespoir, et quelque chose répond. Cette fois, la réponse porte un nom : {enemy}. Son trône se dresse ici : {place}. Les fidèles parlent d'un dieu. La terre alentour, vidée de son éther, devenue grise, ne parle plus.",
+        "Les armées n'y peuvent rien, car les soldats qu'on envoie contre un tel être reviennent l'adorer. Alors c'est vous qu'on envoie. L'air a un goût de foudre, les chants se sont tus, et un regard plus ancien que vos nations se pose sur vous."
+      ],
+      "defeat": [
+        "Vous frappez un dieu, le dieu le remarque, et vous n'obtiendrez rien de plus. La réponse vous arrache au sol et ne vous y repose pas. On vous retourne dans les airs comme un bibelot, on vous fracasse contre la pierre, on vous relève, et une voix à faire claquer les dents vous demande si c'était là une insulte ou une prière.",
+        "Puis l'intérêt retombe, et les fidèles prennent le relais. Ils brisent votre équipement pour en faire des reliques. Ils vous couchent sur les marches de l'autel, où chaque pèlerin doit vous fouler pour s'approcher, et la pierre autour de vous brille bientôt, polie par leurs pas. L'hymne de votre défaite compte neuf couplets, et le dernier énumère vos erreurs.",
+        "On apprend que le grand espoir du royaume n'a même pas fait saigner le dieu. Ceux qui résistaient à la foi nouvelle en apprennent les mots en silence. À chaque voix, la divinité grandit, les champs tombent en poussière à des lieues à la ronde, et personne ne trouve plus de nom à envoyer."
+      ],
+      "title": "Le marchepied du dieu",
+      "reason": "{enemy} : votre défi oublié, votre corps couché devant l'autel"
+    },
+    "zh": {
+      "background": [
+        "只要祈祷够多，水晶够多，绝望也够多，就会有什么东西回应。这一次回应的，名叫“{enemy}”，盘踞在{place}。信徒们称之为神。而周围的大地被抽干了以太，一片灰败，已经什么都称呼不出来了。",
+        "军队在这里毫无用处，派去对付它的士兵，回来时都成了信徒。所以他们派了你。空气里有雷电的味道，吟唱声停了，一道比你们所有国家都更古老的目光，缓缓落在你的身上。"
+      ],
+      "defeat": [
+        "你砍了神一刀，神注意到了，你的成就也就到此为止。回应把你从地上提了起来，再也没有放下。你像个小摆件似的在半空中被翻来覆去地看，被砸向岩石，又被拎起来，一个震得牙齿打颤的声音问你：方才那一下，是冒犯，还是祈祷？",
+        "随后神失去了兴趣，剩下的交给了信徒。他们把你的装备敲碎，当作圣物分了。他们把你横放在祭坛前的台阶上，每个朝圣者都得踩着你才能走近，没过多久，你四周的石头就被脚底磨得发亮。歌颂你落败的圣歌一共九段，最后一段专门列举你犯过的错。",
+        "消息传开了：那位英雄连让它流一滴血都没做到。先前不肯信的人，也开始悄悄学起祷词来。每多一个声音，神就更大一分，方圆百里的田地化为尘土。至于下一个该派谁去，谁也想不出名字了。"
+      ],
+      "title": "神明的垫脚石",
+      "reason": "“{enemy}”早忘了你的挑战，信徒们踩着你走向祭坛"
+    }
+  },
+  "machine": {
+    "en": {
+      "background": [
+        "Somebody built this, and gave it one task, and then was no longer there to tell it to stop. The plate on its housing reads {enemy}. It has been guarding, sorting, or correcting whatever enters {place} ever since, and it does not distinguish between an intruder and a guest.",
+        "There is no one to bargain with and nothing to frighten. Lamps wake along its flank, one after another. A dry voice, or perhaps only a relay closing, begins to count."
+      ],
+      "defeat": [
+        "It does not hate you. That would at least be company. It measures your reach, your speed, and the force of your best blow, finds the sum too small, and corrects you. You are struck at the same angle eleven times, because the first ten gave good results. When you stop moving, it lifts you by one arm, shakes you, records the rattle, and drops you for comparison.",
+        "Next comes processing. Clamps strip your gear and sort it by weight. A chute delivers you onto a belt, the belt brings you round, and the arm that felled you picks you up again for another series. This goes on all night. Toward dawn you are stamped DEFECTIVE and put out with the scrap.",
+        "The scrap heap lies beside the road. Carters slow down to stare. Children balance along you on their way to market, and somebody hangs a lantern from your outstretched hand, because it is dark there and you are not using it. Behind the wall the lamps stay lit. Having learned how champions break, the machine has begun to make more of itself."
+      ],
+      "title": "Stamped Defective",
+      "reason": "{enemy}: tested to failure, stripped, sorted, and put out with the scrap"
+    },
+    "ja": {
+      "background": [
+        "誰かがこれを造り、役目をひとつだけ与え、やめろと命じる前にいなくなった。銘板に刻まれた名は「{enemy}」。以来ずっと{place}を守り、入り込むものを選り分け、正し続けている。侵入者と客人の区別は、つけていない。",
+        "交渉する相手はおらず、怯えさせる心もない。脇腹の灯りがひとつ、またひとつと目を覚ます。乾いた声が、あるいはただ継電器が閉じる音が、数を数え始めた。"
+      ],
+      "defeat": [
+        "憎まれてはいない。憎しみなら、まだ話し相手になっただろう。間合いを測り、速さを測り、渾身の一撃の重さを測り、合計が足りないと判断して、あなたを訂正する。同じ角度から十一度打たれた。はじめの十度で、良好な結果が出たからだ。動かなくなると腕を掴んで持ち上げ、振り、鳴る音を記録し、比較のためにもう一度落とした。",
+        "次は処理工程だった。万力が装備を外し、重さごとに仕分ける。滑り台があなたを運搬帯へ送り、運搬帯があなたをひと回りさせ、倒したときと同じ腕が、次の試験のために拾い上げる。それが一晩中続いた。夜明け頃、「不良品」の刻印を押され、屑鉄と一緒に外へ出された。",
+        "屑の山は街道の脇にある。荷馬車は速度を落として見物していく。子供たちは市場へ行く道すがら、あなたの上を綱渡りのように歩く。伸びたままの手には、誰かが角灯を掛けた。そこは暗いし、どうせ使っていないのだから。壁の向こうの灯りは消えない。英雄の壊し方を学んだ機械は、自分の数を増やし始めている。"
+      ],
+      "title": "不良品",
+      "reason": "「{enemy}」に壊れるまで試験され、仕分けられ、屑鉄と捨てられた"
+    },
+    "de": {
+      "background": [
+        "Jemand hat das hier gebaut, ihm eine einzige Aufgabe gegeben und war dann nicht mehr da, um es anzuhalten. Auf dem Gehäuse steht: {enemy}. Seither bewacht, sortiert oder berichtigt es alles, was diesen Ort betritt: {place}. Zwischen Eindringling und Gast unterscheidet es nicht.",
+        "Es gibt niemanden, mit dem man verhandeln, und nichts, was man einschüchtern könnte. An der Flanke erwacht ein Licht nach dem anderen. Eine trockene Stimme, vielleicht auch nur ein Relais, beginnt zu zählen."
+      ],
+      "defeat": [
+        "Es hasst dich nicht. Das wäre wenigstens Gesellschaft. Es misst deine Reichweite, dein Tempo und die Wucht deines besten Hiebs, findet die Summe zu klein und berichtigt dich. Elfmal wirst du im selben Winkel getroffen, denn die ersten zehn Male lieferten gute Werte. Als du dich nicht mehr bewegst, hebt es dich an einem Arm hoch, schüttelt dich, zeichnet das Klappern auf und lässt dich zum Vergleich noch einmal fallen.",
+        "Danach folgt die Verarbeitung. Klammern nehmen dir die Ausrüstung ab und sortieren sie nach Gewicht. Eine Rutsche befördert dich auf ein Band, das Band bringt dich im Kreis zurück, und derselbe Arm, der dich gefällt hat, greift dich für die nächste Messreihe. So geht es die ganze Nacht. Gegen Morgen bekommst du den Stempel MANGELHAFT und landest beim Schrott.",
+        "Der Schrotthaufen liegt an der Straße. Fuhrleute bremsen ab und glotzen. Kinder balancieren auf dem Weg zum Markt über dich hinweg, und jemand hängt eine Laterne an deine ausgestreckte Hand, denn dort ist es dunkel, und du brauchst sie gerade nicht. Hinter der Mauer brennen die Lichter weiter. Die Maschine weiß jetzt, wie Helden kaputtgehen, und hat begonnen, sich zu vervielfältigen."
+      ],
+      "title": "Stempel: Mangelhaft",
+      "reason": "{enemy}: bis zum Versagen geprüft, zerlegt, sortiert, zum Schrott gelegt"
+    },
+    "fr": {
+      "background": [
+        "Quelqu'un a construit cela, lui a confié une seule tâche, puis n'a plus été là pour l'arrêter. La plaque indique : {enemy}. Depuis, la machine garde, trie ou corrige tout ce qui entre ici : {place}. Elle ne fait aucune différence entre un intrus et un invité.",
+        "Personne avec qui négocier, rien à intimider. Sur son flanc, des voyants s'éveillent l'un après l'autre. Une voix sèche, ou peut-être un simple relais qui se ferme, se met à compter."
+      ],
+      "defeat": [
+        "Elle ne vous hait pas. Ce serait au moins de la compagnie. Elle mesure votre allonge, votre vitesse, la force de votre meilleur coup, juge le total insuffisant et vous corrige. On vous frappe onze fois sous le même angle, parce que les dix premières ont donné de bons résultats. Quand vous ne bougez plus, elle vous soulève par un bras, vous secoue, enregistre le bruit, et vous lâche à titre de comparaison.",
+        "Vient ensuite le traitement. Des pinces retirent votre équipement et le trient par poids. Une glissière vous dépose sur un tapis roulant, le tapis vous ramène, et le bras qui vous a fait tomber vous reprend pour une nouvelle série. Cela dure toute la nuit. Vers l'aube, on vous tamponne « DÉFECTUEUX » et l'on vous sort avec la ferraille.",
+        "Le tas de ferraille borde la route. Les charretiers ralentissent pour regarder. Les enfants jouent les funambules sur vous en allant au marché, et quelqu'un accroche une lanterne à votre main tendue, car il fait sombre à cet endroit et vous ne vous en servez pas. Derrière le mur, les voyants restent allumés. La machine sait maintenant comment se cassent les héros, et elle a commencé à se multiplier."
+      ],
+      "title": "Pièce défectueuse",
+      "reason": "{enemy} : essais jusqu'à la rupture, tri, puis le tas de ferraille"
+    },
+    "zh": {
+      "background": [
+        "有人造出了它，交给它一项任务，然后还没来得及叫它停下，人就不在了。外壳铭牌上刻着“{enemy}”。从那以后，它一直守在{place}，把所有进来的东西逐一分拣、纠正，至于来的是入侵者还是客人，它从不区分。",
+        "没有谁可以谈判，也没有什么可以吓唬。它侧面的灯一盏接一盏地醒来。一个干巴巴的声音，或者只是继电器合上的声响，开始计数了。"
+      ],
+      "defeat": [
+        "它并不恨你。要是恨，好歹还算有个伴。它量了你的攻击距离，量了你的速度，量了你最重的一击，认定总和不达标，于是对你进行纠正。你从同一个角度挨了十一下，因为前十下的数据很好。等你不动了，它拎起你一条胳膊晃了晃，录下响声，又把你摔下去一次，以供比对。",
+        "接下来是处理工序。夹钳拆下你的装备，按重量分类。滑槽把你送上传送带，传送带把你转回来，打倒你的那条机械臂又把你捡起来，做下一组测试。就这样持续了一整夜。天快亮时，你被盖上“次品”的戳，和废铁一起丢了出去。",
+        "废料堆就在大路旁。赶车的人放慢速度盯着看。孩子们去集市时，把你当独木桥踩着走过去。有人在你伸出的手上挂了一盏灯笼，反正那里黑，你又用不着那只手。围墙后面，灯一直亮着。机器已经学会了英雄是怎样坏掉的，于是开始制造更多的自己。"
+      ],
+      "title": "次品",
+      "reason": "“{enemy}”把你测试到报废，拆解分类，同废铁一起丢掉"
+    }
+  },
+  "undead": {
+    "en": {
+      "background": [
+        "The living left long ago. What stayed behind at {place} does not sleep, does not eat, and has had a very long time to grow lonely. The old books give it a name, {enemy}, and then advise the reader to close the book.",
+        "Candles light themselves as you pass. Somewhere ahead a door that was nailed shut stands open. You are expected, and that is worse than being hunted, because it means that somebody has made plans for you."
+      ],
+      "defeat": [
+        "You land blow after blow, and each is received like a compliment. The cold climbs from your fingers to your elbows to your heart, and when you fall there is applause from an audience you cannot see. “Oh, do get up. The evening has hardly begun.” And you do get up, though it is not you who is doing it.",
+        "Your body is walked around the hall on strings of shadow, a fresh toy for old company. It is made to curtsy, to dance, to tumble down the stairs and climb them again. Your armor is hung on a rack among hundreds of others. The portraits are turned to the wall so that they can laugh without being seen.",
+        "When the game palls they set you in the window facing the village, one hand raised as if to beckon. Night after night the people see a familiar hero up there, waving. The first to walk up the hill is a child, then a search party, then the whole street. By winter every window of the old place is lit, and there is nobody left in the village to wonder why."
+      ],
+      "title": "A Doll for the Dead",
+      "reason": "{enemy}: your body walked about on strings, then set in the window"
+    },
+    "ja": {
+      "background": [
+        "生者はとうに去った。{place}に残ったものは、眠らず、食べず、寂しさを募らせる時間だけは、いくらでもあった。古い書物はその名を「{enemy}」と記し、そのすぐあとに、本を閉じるよう読者に勧めている。",
+        "通り過ぎるそばから、蝋燭がひとりでに灯る。行く手のどこかで、釘で打ちつけられていたはずの扉が開いている。あなたは待たれているのだ。追われるよりもたちが悪い。誰かが、あなたのために趣向を凝らしているということなのだから。"
+      ],
+      "defeat": [
+        "いくら打ち込んでも、そのたびに褒め言葉のように受け取られた。冷たさが指から肘へ、肘から心臓へと這い上がり、倒れたとき、姿の見えない観客から拍手が湧いた。「さあ、起きて。夜はまだ始まったばかりですよ」。そして、あなたは起き上がる。起こしているのは、あなたではないけれど。",
+        "影の糸に吊られ、体は広間を歩かされた。古い仲間たちのための、新しい玩具。お辞儀をさせられ、踊らされ、階段を転げ落ちては、また上らされる。鎧は、何百と並ぶ鎧掛けのひとつに加えられた。壁の肖像画は裏返されている。見られずに笑えるように。",
+        "遊びに飽きると、村を見下ろす窓辺に飾られた。手招きをするように、片手を上げた格好で。夜ごと村人たちは、見覚えのある英雄が窓で手を振るのを目にする。最初に坂を上ったのは子供、次は捜索の一団、やがて通りの住人すべて。冬になる頃には古い館の窓という窓に灯りがともり、村にはもう、それを不思議がる者もいなかった。"
+      ],
+      "title": "亡者の人形",
+      "reason": "「{enemy}」に影の糸で踊らされ、しまいに窓辺へ飾られた"
+    },
+    "de": {
+      "background": [
+        "Die Lebenden sind längst fort von hier: {place}. Was geblieben ist, schläft nicht, isst nicht und hatte sehr viel Zeit, einsam zu werden. Die alten Bücher kennen einen Namen dafür, {enemy}, und raten gleich danach, das Buch zu schließen.",
+        "Kerzen entzünden sich von selbst, während du vorübergehst. Irgendwo vor dir steht eine Tür offen, die vernagelt war. Du wirst erwartet, und das ist schlimmer, als gejagt zu werden, denn es bedeutet, dass jemand Pläne mit dir hat."
+      ],
+      "defeat": [
+        "Du landest Hieb um Hieb, und jeder wird entgegengenommen wie ein Kompliment. Die Kälte steigt dir von den Fingern in die Ellbogen und ins Herz, und als du fällst, applaudiert ein Publikum, das du nicht sehen kannst. „Aber steh doch auf. Der Abend hat kaum begonnen.“ Und du stehst auf, nur bist nicht du es, der das tut.",
+        "An Fäden aus Schatten wird dein Körper durch den Saal geführt, ein neues Spielzeug für alte Gesellschaft. Er muss knicksen, tanzen, die Treppe hinunterpurzeln und wieder hinaufsteigen. Deine Rüstung kommt auf einen Ständer zu Hunderten anderen. Die Porträts werden zur Wand gedreht, damit sie ungesehen lachen können.",
+        "Als das Spiel fade wird, setzt man dich ins Fenster zum Dorf hin, eine Hand erhoben wie zum Winken. Nacht für Nacht sehen die Leute dort oben ein vertrautes Gesicht, das sie ruft. Als Erstes geht ein Kind den Hügel hinauf, dann ein Suchtrupp, dann die ganze Straße. Im Winter sind alle Fenster des alten Gemäuers erleuchtet, und im Dorf ist niemand mehr übrig, der sich darüber wundert."
+      ],
+      "title": "Puppe der Toten",
+      "reason": "{enemy}: dein Körper tanzt an Fäden und sitzt nun winkend im Fenster"
+    },
+    "fr": {
+      "background": [
+        "Les vivants sont partis depuis longtemps : {place}. Ce qui est resté ne dort pas, ne mange pas, et a eu tout le temps de souffrir de la solitude. Les vieux livres lui donnent un nom, {enemy}, puis conseillent au lecteur de refermer l'ouvrage.",
+        "Les bougies s'allument toutes seules sur votre passage. Quelque part devant vous, une porte que l'on avait clouée est ouverte. On vous attend, et c'est pire que d'être une proie, car cela veut dire que l'on a des projets pour vous."
+      ],
+      "defeat": [
+        "Vous portez coup sur coup, et chacun est reçu comme un compliment. Le froid monte de vos doigts à vos coudes, de vos coudes à votre cœur, et votre chute est saluée par les applaudissements d'un public invisible. « Mais relevez-vous donc. La soirée commence à peine. » Et votre corps se relève, seulement ce n'est pas vous qui le décidez.",
+        "Des fils d'ombre le promènent à travers la salle, nouveau jouet pour une vieille compagnie. On lui fait faire la révérence, danser, dégringoler l'escalier et le remonter. Votre armure rejoint des centaines d'autres sur un râtelier. On retourne les portraits contre le mur, pour qu'ils puissent rire sans être vus.",
+        "Quand le jeu lasse, on vous installe à la fenêtre qui donne sur le village, une main levée comme pour appeler. Nuit après nuit, les gens voient là-haut un visage familier qui leur fait signe. Le premier à gravir la colline est un enfant, puis une équipe de recherche, puis toute la rue. L'hiver venu, chaque fenêtre de la vieille demeure est éclairée, et il ne reste personne au village pour s'en étonner."
+      ],
+      "title": "La poupée des morts",
+      "reason": "{enemy} : votre corps danse au bout des fils, puis trône à la fenêtre"
+    },
+    "zh": {
+      "background": [
+        "活人早就走光了。留在{place}的那个东西不睡觉，也不吃饭，唯独有的是时间，去慢慢变得寂寞。古书上记着它的名字，“{enemy}”，紧接着便劝读者把书合上。",
+        "你每走过一处，蜡烛就自己亮起来。前方某个地方，一扇本已钉死的门正敞开着。有谁在等你，这比被追猎还要糟糕，因为这说明，有人已经替你做好了安排。"
+      ],
+      "defeat": [
+        "你一下又一下地击中，每一下都被当成了恭维。寒意从指尖爬到手肘，再从手肘爬进心口。你倒下的时候，看不见的观众席上响起了掌声。“快起来呀，今晚才刚刚开始呢。”于是你站了起来，只不过，让你站起来的并不是你自己。",
+        "影子织成的丝线牵着你的身体在大厅里走来走去，老伙伴们有了新玩具。它被迫行礼，跳舞，从楼梯上滚下去，再一级级爬上来。你的铠甲被挂上架子，和另外几百副挤在一起。墙上的肖像画都被翻了个面，好让画里的人笑的时候不被看见。",
+        "玩够了，他们把你摆在面朝村子的窗前，一只手抬着，像在招呼谁。一夜又一夜，村里人都看见那位熟悉的英雄在上面招手。第一个走上山坡的是个孩子，接着是搜寻的队伍，再后来是整条街的人。到了冬天，老宅的每一扇窗都亮着灯，而村子里，已经没有人留下来觉得奇怪了。"
+      ],
+      "title": "亡者的人偶",
+      "reason": "“{enemy}”用影线牵着你起舞，玩腻后把你摆在了窗前"
+    }
+  },
+  "dragon": {
+    "en": {
+      "background": [
+        "Dragons remember. A grudge that your histories give half a line is, to them, yesterday afternoon. The one you have come for is called {enemy}, and the sky over {place} has belonged to it for longer than your oldest wall has stood.",
+        "Scorched banners mark how far the last hunters got. You have come farther than they did. Above you something vast shifts its weight on the rock, and a pebble rolls down and stops at your feet, like an invitation."
+      ],
+      "defeat": [
+        "One sweep of the tail sends your weapon over the edge, and the next sends you after it. You do not hit the ground. You are plucked out of the air by the scruff, carried up until the land is a map, and let go, and caught again, and let go. A dragon has all the time in the world, and nobody has given it a plaything in a hundred years.",
+        "When your arms no longer flail it settles on a ledge and goes through you as one goes through a parcel. The shiny pieces of your gear are added to the hoard. You are not shiny, so you go under a hind claw, to be leaned on. “Once they sent me heroes,” it rumbles, to no one in particular, and yawns.",
+        "In the evening it passes low over the nearest town with you dangling from its jaws, once for each gate, so that no one need rely on rumor. Then it drops you on the roof of the town hall. The garrison does not sound the alarm. Nobody sees the use. The following spring a tribute cart rolls up the mountain, and every spring after that."
+      ],
+      "title": "Dropped from on High",
+      "reason": "{enemy}: your gear joined the hoard, you were thrown on a town roof"
+    },
+    "ja": {
+      "background": [
+        "竜は忘れない。人の史書が半行で済ませた恨みも、竜にとっては昨日の昼下がりのことだ。あなたが討ちに来た竜の名は「{enemy}」。{place}の空は、人のいちばん古い城壁が築かれるより前から、この竜のものだった。",
+        "焦げた旗が、前の狩人たちがどこまで辿り着いたかを示している。あなたはその先まで来た。頭上の岩で、途方もなく大きな何かが身じろぎする。小石がひとつ転がり落ち、招くように、あなたの足元で止まった。"
+      ],
+      "defeat": [
+        "尾の一薙ぎで武器が崖を越え、次の一薙ぎで、あなたもそのあとを追った。地面には届かない。襟首を摘まれて空へ運ばれ、大地が地図のように見える高さで放され、拾われ、また放される。竜には時間がいくらでもあり、玩具をもらうのは百年ぶりだった。",
+        "腕をばたつかせることもなくなると、竜は岩棚に降り、包みでも開けるようにあなたを検めた。光る装備は財宝の山に加えられる。あなた自身は光らないので、後ろ足の下に敷かれ、体重を預けられた。「昔は、英雄というものを寄越したのだがな」。誰にともなくそう唸り、竜は欠伸をした。",
+        "夕刻、竜はあなたを顎から下げたまま、最寄りの町の上を低く飛んだ。噂に頼らずとも済むよう、門の数だけ、ゆっくりと。それから町役場の屋根へ落としていく。守備隊は警鐘を鳴らさなかった。鳴らす意味を、誰も思いつかなかったからだ。翌年の春、貢ぎ物を積んだ荷車が山を登った。その次の春も、そのまた次の春も。"
+      ],
+      "title": "空からの落とし物",
+      "reason": "「{enemy}」は装備を宝の山に加え、あなたを町の屋根へ捨てた"
+    },
+    "de": {
+      "background": [
+        "Drachen vergessen nicht. Ein Groll, der euren Chroniken eine halbe Zeile wert ist, ist für sie gestern Nachmittag gewesen. Der Name, dessentwegen du gekommen bist, lautet {enemy}. Schon bevor eure älteste Mauer stand, gehörte diesem Drachen der Himmel hier: {place}.",
+        "Versengte Banner zeigen, wie weit die letzten Jäger gekommen sind. Du bist weiter gekommen. Über dir verlagert etwas Gewaltiges sein Gewicht auf dem Fels, und ein Steinchen rollt herab und bleibt vor deinen Füßen liegen wie eine Einladung."
+      ],
+      "defeat": [
+        "Ein Schwanzhieb schickt deine Waffe über die Kante, der nächste schickt dich hinterher. Den Boden erreichst du nicht. Du wirst am Kragen aus der Luft gepflückt, hinaufgetragen, bis das Land wie eine Karte aussieht, losgelassen, gefangen und wieder losgelassen. Ein Drache hat alle Zeit der Welt, und seit hundert Jahren hat ihm niemand mehr ein Spielzeug gebracht.",
+        "Als deine Arme nicht mehr rudern, lässt er sich auf einem Vorsprung nieder und sieht dich durch wie ein Paket. Was an deiner Ausrüstung glänzt, kommt zum Hort. Du glänzt nicht, also kommst du unter die Hinterklaue, als Stütze. „Früher schickten sie mir Helden“, grollt er vor sich hin und gähnt.",
+        "Am Abend fliegt er tief über die nächste Stadt, und du baumelst aus seinem Maul, einmal für jedes Tor, damit sich niemand auf Gerüchte verlassen muss. Dann lässt er dich auf das Rathausdach fallen. Die Garnison schlägt keinen Alarm. Niemand sieht darin noch einen Sinn. Im Frühling darauf rollt ein Wagen mit Tribut den Berg hinauf, und in jedem Frühling danach wieder."
+      ],
+      "title": "Vom Himmel gefallen",
+      "reason": "{enemy}: deine Ausrüstung liegt im Hort und du auf dem Rathausdach"
+    },
+    "fr": {
+      "background": [
+        "Les dragons se souviennent. Une rancune à laquelle vos chroniques accordent une demi-ligne date pour eux d'hier après-midi. Vous êtes ici pour un nom : {enemy}. Bien avant que votre plus vieux rempart ne soit debout, ce ciel appartenait déjà à ce dragon : {place}.",
+        "Des bannières roussies montrent jusqu'où sont allés les derniers chasseurs. Vous avez fait mieux. Au-dessus de vous, une masse immense change d'appui sur le roc, et un caillou dévale la pente pour s'arrêter à vos pieds, comme une invitation."
+      ],
+      "defeat": [
+        "Un revers de queue envoie votre arme dans le vide, le suivant vous envoie la rejoindre. Vous ne touchez pas le sol. On vous cueille en plein air par le col, on vous emporte si haut que la terre ressemble à une carte, on vous lâche, on vous rattrape, on vous lâche encore. Un dragon a tout son temps, et nul ne lui avait offert de jouet depuis cent ans.",
+        "Quand vos bras cessent de battre l'air, il se pose sur une corniche et vous examine comme on déballe un colis. Ce qui brille dans votre équipement rejoint le trésor. Vous ne brillez pas, vous finissez donc sous une patte arrière, en guise d'appui. « Autrefois, on m'envoyait des héros », gronde-t-il pour lui-même, et il bâille.",
+        "Le soir, il survole la ville la plus proche à basse altitude, votre corps pendu à sa gueule, un passage par porte, pour que nul n'ait à se fier aux rumeurs. Puis il vous laisse tomber sur le toit de l'hôtel de ville. La garnison ne sonne pas l'alarme. Personne n'en voit l'utilité. Au printemps suivant, une charrette chargée du tribut gravit la montagne, et chaque printemps depuis."
+      ],
+      "title": "Tombé du ciel",
+      "reason": "{enemy} : votre équipement au trésor, votre corps sur le toit de la mairie"
+    },
+    "zh": {
+      "background": [
+        "龙是不会忘记的。你们的史书上只占半行的旧怨，对它们来说就像昨天下午的事。你此行要找的龙名叫“{enemy}”。早在人类最古老的城墙砌起之前，{place}的天空就已经属于它了。",
+        "烧焦的旗帜标出了上一批猎手走到了哪里，而你走得比他们更远。头顶的岩石上，一个庞然大物挪了挪身子，一颗小石子滚落下来，停在你的脚边，像是一份邀请。"
+      ],
+      "defeat": [
+        "第一下甩尾把你的武器扫下了悬崖，第二下让你也跟了上去。你没有落到地上。它叼住你的后领，带着你一路飞到大地看起来像张地图的高度，松开，接住，再松开。龙有的是时间，而且已经有一百年没人给它送过玩具了。",
+        "等你的手臂不再扑腾，它落到一处岩架上，像拆包裹一样把你翻检了一遍。装备里会发光的，都归进了宝藏。你不发光，于是被垫在了后爪底下，当个靠垫。“从前，他们送来的可都是英雄啊。”它自言自语地低吼了一句，打了个哈欠。",
+        "傍晚，它叼着你低低地飞过最近的城镇，有几座城门就飞几圈，免得有人只能靠传闻。最后，它把你丢在了镇公所的屋顶上。守军没有敲响警钟，因为谁也想不出敲了有什么用。第二年春天，一辆满载贡品的大车驶上了山。从那以后，年年春天都是如此。"
+      ],
+      "title": "天上掉下来的",
+      "reason": "“{enemy}”收走了你的装备，把你丢在镇公所的屋顶上"
+    }
+  },
+  "other": {
+    "en": {
+      "background": [
+        "Nobody agrees on what it is. Those who have seen it describe different things, and go on describing them when asked to stop. It has a name at least, {enemy}, and it has a place, {place}, where paths now lead that used to lead elsewhere.",
+        "Steel may work on it, or may not. You have come to find out, because the alternative is to wait until it comes to ask about you. It has no face that you can read. All the same, you could swear that it looks pleased to have company."
+      ],
+      "defeat": [
+        "Your weapon goes in and nothing comes out. Then the ground is where the sky was, and you fall sideways for a while, and it catches you, and has you fall again a little differently. It is curious about you. It folds your arms one way and then the other, lifts your chin, lets go, watches the head drop, and repeats this with great care, as a child repeats a new word.",
+        "It keeps what it finds interesting. Your boots, your blade, your buckles hang in the air about it in a slow ring, sorted by some rule you will never learn. What is left of you it stands upright at the edge of the road, propped from behind, a scarecrow in the exact pose in which you lost.",
+        "Travelers take you for a signpost, then for a joke, then begin to take another road. When the wind moves your sleeve they make the sign against evil. Somebody does come at last to take you down, stays a little too long, and stands beside you now in a pose of their own. There will be a whole row by the end of the year."
+      ],
+      "title": "Scarecrow by the Road",
+      "reason": "{enemy}: it took you apart out of curiosity and stood you up for show"
+    },
+    "ja": {
+      "background": [
+        "それが何なのか、誰の話も一致しない。見た者はそれぞれ違うものを語り、やめろと言われても語り続ける。せめて名前だけはある。「{enemy}」。居場所もある。{place}。かつて別の場所へ通じていた道が、いまはみな、そこへ通じている。",
+        "刃が効くかもしれないし、効かないかもしれない。確かめに来たのは、待っていれば向こうがあなたを訪ねてくるからだ。表情を読める顔はない。それでも、客が来たことを喜んでいるように見えた。"
+      ],
+      "defeat": [
+        "刃は入った。何も出てこなかった。次の瞬間、空のあった場所に地面があり、あなたはしばらく横向きに落ち、受け止められ、今度は少し違うふうに落とされた。それは、あなたに興味があるのだ。腕をこちらに曲げ、あちらに曲げ、顎を持ち上げ、手を離し、頭ががくりと垂れるのを眺める。新しい言葉を覚えた子供のように、丁寧に、何度でも。",
+        "気に入ったものは手元に残す。靴も、刃も、留め金も、それのまわりの宙をゆっくりと輪になって回っている。どんな決まりで並んでいるのかは、永遠にわからない。残ったあなたは道端に立てられ、後ろからつっかいをされた。負けた瞬間の姿勢そのままの、案山子として。",
+        "旅人ははじめ道標だと思い、次に悪ふざけだと思い、やがて別の道を選ぶようになった。風があなたの袖を揺らすと、魔除けの印を切る。ようやく誰かが下ろしに来てくれたが、少し長居をしすぎた。いまはあなたの隣で、自分なりの姿勢で立っている。年の終わりには、ずらりと列ができているだろう。"
+      ],
+      "title": "道端の案山子",
+      "reason": "「{enemy}」の好奇心に弄ばれ、道端に立てて飾られた"
+    },
+    "de": {
+      "background": [
+        "Niemand ist sich einig, was es ist. Wer es gesehen hat, beschreibt jedes Mal etwas anderes und hört auch auf Bitten nicht damit auf. Immerhin hat es einen Namen: {enemy}. Und es hat einen Ort: {place}. Dorthin führen jetzt Wege, die früher woandershin führten.",
+        "Vielleicht hilft Stahl dagegen, vielleicht nicht. Du bist hier, um es herauszufinden, denn sonst müsstest du warten, bis es nach dir fragt. Es hat kein Gesicht, in dem man lesen könnte. Trotzdem könntest du schwören, dass es sich über den Besuch freut."
+      ],
+      "defeat": [
+        "Deine Waffe dringt ein, und nichts kommt heraus. Dann ist der Boden dort, wo der Himmel war, du fällst eine Weile seitwärts, es fängt dich auf und lässt dich noch einmal fallen, ein wenig anders. Es ist neugierig auf dich. Es faltet deine Arme in die eine Richtung, dann in die andere, hebt dein Kinn, lässt los, sieht zu, wie der Kopf herabsinkt, und wiederholt das mit großer Sorgfalt wie ein Kind ein neues Wort.",
+        "Was ihm gefällt, behält es. Deine Stiefel, deine Klinge, deine Schnallen schweben in einem langsamen Ring um es herum, geordnet nach einer Regel, die du nie erfahren wirst. Den Rest von dir stellt es aufrecht an den Straßenrand, von hinten gestützt, eine Vogelscheuche in genau der Haltung, in der du verloren hast.",
+        "Reisende halten dich für einen Wegweiser, dann für einen Scherz, dann nehmen sie einen anderen Weg. Bewegt der Wind deinen Ärmel, schlagen sie ein Zeichen gegen das Böse. Schließlich kommt doch jemand, um dich herunterzuholen, bleibt ein wenig zu lange und steht nun neben dir, in ganz eigener Haltung. Bis Jahresende wird es eine ganze Reihe sein."
+      ],
+      "title": "Vogelscheuche am Weg",
+      "reason": "{enemy}: aus Neugier zerlegt und als Vogelscheuche aufgestellt"
+    },
+    "fr": {
+      "background": [
+        "Personne ne s'accorde sur ce que c'est. Ceux qui l'ont vu décrivent tous autre chose, et continuent de décrire quand on les prie d'arrêter. Il y a au moins un nom : {enemy}. Et il y a un lieu : {place}. Des chemins y mènent, qui menaient autrefois ailleurs.",
+        "L'acier y peut peut-être quelque chose, peut-être pas. Vous venez vous en assurer, car sinon il faudrait attendre que la chose vienne s'enquérir de vous. Elle n'a pas de visage que l'on puisse lire. Vous jureriez pourtant qu'elle se réjouit d'avoir de la visite."
+      ],
+      "defeat": [
+        "Votre arme entre, et rien ne sort. Puis le sol se trouve là où était le ciel, vous tombez de côté un moment, la chose vous rattrape et vous fait tomber encore, un peu différemment. Vous piquez sa curiosité. Elle plie vos bras dans un sens, puis dans l'autre, soulève votre menton, lâche, regarde la tête retomber, et recommence avec grand soin, comme un enfant répète un mot nouveau.",
+        "Elle garde ce qui l'intéresse. Vos bottes, votre lame, vos boucles flottent autour d'elle en un anneau lent, rangées selon une règle que vous ne connaîtrez jamais. Le reste, c'est-à-dire vous, elle le plante debout au bord de la route, calé par-derrière : un épouvantail, dans la pose exacte de votre défaite.",
+        "Les voyageurs vous prennent pour un poteau indicateur, puis pour une farce, puis choisissent une autre route. Quand le vent agite votre manche, ils font un signe contre le mauvais sort. Quelqu'un finit par venir vous décrocher, s'attarde un peu trop, et se dresse maintenant à côté de vous, dans une pose bien à soi. D'ici la fin de l'année, il y en aura toute une rangée."
+      ],
+      "title": "L'épouvantail",
+      "reason": "{enemy} : par simple curiosité, vous voilà épouvantail au bord de la route"
+    },
+    "zh": {
+      "background": [
+        "它到底是什么，谁的说法都对不上。见过它的人各说各的，叫他们别说了，他们还是停不下来。至少它有个名字，“{enemy}”；也有个所在，{place}。那些从前通往别处的路，如今全都通向那里。",
+        "刀剑也许管用，也许不管用。你来就是为了弄个明白，因为不来的话，就只能等着它来打听你了。它没有一张能让人读懂的脸。可你敢发誓，有客上门，它看上去挺高兴的。"
+      ],
+      "defeat": [
+        "你的武器刺了进去，什么也没有流出来。紧接着，原本是天的地方变成了地，你横着掉了一会儿，被它接住，又换了个略微不同的方式让你再掉一次。它对你很好奇。它把你的胳膊往这边折折，往那边折折，抬起你的下巴，松手，看着脑袋耷拉下来，然后小心翼翼地再来一遍，就像小孩子反复念一个新学会的词。",
+        "它看中的东西就留下了。你的靴子、刀刃、扣环，绕着它在半空中排成一圈缓缓转动，按的是什么规矩，你永远不会知道。剩下的你，被它竖在路边，从背后撑住，成了一个稻草人，姿势和你落败的那一刻分毫不差。",
+        "过路人起初以为你是路牌，后来以为是谁的恶作剧，再后来就改走别的路了。风一吹动你的袖子，他们就赶紧比划个驱邪的手势。终于有人来放你下来，却多待了那么一会儿，于是现在也站在你旁边，摆着属于自己的姿势。到了年底，大概能排成一整排。"
+      ],
+      "title": "路边的稻草人",
+      "reason": "“{enemy}”出于好奇把你摆弄够了，竖在路边当稻草人"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "battles": [
+      2147513697
+    ],
+    "note": "Deltascape V1.0 - Alte Roite, the first subject of Omega's experiment",
+    "text": {
+      "en": {
+        "background": [
+          "There were eighty-nine candidates. Omega, the machine that came from beyond the stars and once fought the father of dragons to a standstill, wishes to know which creature in existence is the strongest, and it has gone about the matter as it goes about everything, with a table. You are entered near the bottom, under Alpha, after the lost yellow chocobo who led you here. “Provisionally,” Omega has added.",
+          "So you stand with Cid and Nero in the rift between dimensions, before an egg the size of a castle with a castle inside it, and have no choice but to go in. As long as you play along, Omega stays here. If you refuse, it will look for its answer in Eorzea. Alpha says “Kweh,” which is meant to be encouraging. In the courtyard of a fortress no one ever built, something has been set down to wait for you: a dragon so old that moss grows on its eyelids. Its name is Alte Roite. It opens one of them."
+        ],
+        "defeat": [
+          "It turns out that old does not mean slow. The blaze fills the courtyard from wall to wall, the wind that follows it carries you out of it and into the keep, and when you get up, the tail is already there. “Test one concluded,” says a monitor floating over the battlements. “Duration: forty-one seconds. <beep> Result implausible. Repeating test.”",
+          "Protocol demands three valid measurements. So you are carried back to the starting mark by a beam of light and stood up. You fall over before the signal sounds. “False start,” notes Omega. The dragon, who had settled down already, sighs so that the flags flutter, hauls itself to its feet again, and swats you. Twenty-nine seconds. The third time it does not get up. It merely rolls over, in its sleep, onto you.",
+          "There you stay, for moving a test subject is not provided for. Alte Roite finds you lumpy. In the course of the night it plucks you out from under its belly, turns you, pats you into shape with a claw, and puts you under its chin instead. Cid, shouting from outside the shell for hours, gets only a number and the reply that his call is important.",
+          "In the morning the table is brought up to date. Alpha group: eliminated, round one. Rank: eighty-nine of eighty-nine. “Conclusion: local life unsuitable as a benchmark. Extending search to entire planet.” And outside, over the Yawn, the sky begins to fold like paper. The dragon is switched off at the same moment. The last to leave is a small yellow bird who tugs at your sleeve, and tugs, and does not understand why you won't come along."
+        ],
+        "title": "Eighty-Ninth of Eighty-Nine",
+        "reason": "Alte Roite beat you three times for the record and kept you as a pillow"
+      },
+      "ja": {
+        "background": [
+          "候補は八十九体。星の彼方から来て、かつて竜の始祖と互角に渡り合った機械オメガは、この世で最も強い生命はどれかを知りたがっている。そして何事にもそうするように、表を作って取りかかった。あなたの欄は下のほうにある。迷子の黄色いチョコボにちなんで、名はアルファ。オメガはその横に「仮」と書き添えていた。",
+          "こうしてあなたは、シドやネロとともに次元の狭間に立っている。目の前には、城を一つ呑み込んだ、城ほどもある卵。入らないという道はない。付き合っているかぎり、オメガはここを動かない。断れば、答えを捜しにエオルゼアへ出ていく。アルファが「クエッ」と鳴いた。励ましているつもりらしい。誰も建てたことのない城の中庭に、あなたを待つために何かが据えられていた。瞼に苔が生えるほど年を経た竜、アルテ・ロイテ。その片方の瞼が、開いた。"
+        ],
+        "defeat": [
+          "老いていることと遅いことは、別だったらしい。炎が中庭を壁から壁まで満たし、追ってきた風があなたを天守に叩きつけ、起き上がったときには尾がもう来ていた。「第一回試験、終了」。胸壁の上に浮かぶ端末が告げる。「所要時間、四十一秒。……ピッ。結果ニ疑義アリ。再試験ヲ実施」",
+          "規定では、有効な測定が三回要る。光線があなたを開始線まで運び、立たせた。合図の前に倒れた。「フライング」とオメガが記録する。もう寝そべっていた老竜は、旗がはためくほどのため息をつき、よいしょと体を起こし、あなたをはたいた。二十九秒。三回目は、もう起きなかった。眠ったまま寝返りを打ち、それがあなたの上だった。",
+          "被検体を動かす手順は定められていないので、そのままになった。アルテ・ロイテには、ごつごつして具合が悪い。夜のうちに腹の下から摘み出し、裏返し、爪でぽんぽんと形を整え、今度は顎の下に敷いた。殻の外から何時間も呼びかけたシドのもとに届いたのは、受付番号と、順番にお繋ぎしています、という返事だけだった。",
+          "朝、表が更新される。アルファ群、一回戦敗退。順位、八十九体中八十九位。「結論。現地生命体ハ、比較対象トシテ不適。探索範囲ヲ全惑星ニ拡大スル」。ヤーンの大穴の上で、空が紙のように折れ始めた。同じ瞬間、竜も電源を落とされた。最後まで残ったのは小さな黄色い鳥だ。袖を引き、また引き、どうしてついて来ないのか、分からずにいる。"
+        ],
+        "title": "八十九体中、八十九位",
+        "reason": "アルテ・ロイテに規定どおり三度叩かれ、顎の下の枕にされた"
+      },
+      "de": {
+        "background": [
+          "Neunundachtzig Kandidaten waren es. Omega, die Maschine, die von jenseits der Sterne kam und sich einst mit dem Vater der Drachen maß, möchte wissen, welches Wesen das stärkste von allen ist, und hat die Sache angepackt wie alles: mit einer Tabelle. Du stehst ziemlich weit unten, unter Alpha, benannt nach dem verirrten gelben Chocobo, der dich hergeführt hat. „Vorläufig“, hat Omega dazugeschrieben.",
+          "Nun stehst du mit Cid und Nero im Interdimensionalen Riss, vor einem Ei, so groß wie ein Schloss, in dem sich ein Schloss befindet, und hast keine andere Wahl, als hineinzugehen. Solange du mitspielst, bleibt Omega hier. Weigerst du dich, sucht es seine Antwort in Eorzea. Alpha sagt „Kweh“, was wohl aufmunternd gemeint ist. Im Hof einer Festung, die nie jemand gebaut hat, wurde etwas abgestellt, das auf dich warten soll: ein Drache, so alt, dass ihm Moos auf den Augenlidern wächst. Er heißt Alte Roite. Eines der Lider hebt sich."
+        ],
+        "defeat": [
+          "Alt, so zeigt sich, heißt nicht langsam. Das Feuer füllt den Hof von Wand zu Wand, der Wind danach trägt dich hinaus und gegen den Bergfried, und als du aufstehst, ist der Schwanz schon da. „Test eins beendet“, meldet ein Monitor, der über den Zinnen schwebt. „Dauer: einundvierzig Sekunden. <pieps> Ergebnis unplausibel. Test wird wiederholt.“",
+          "Das Protokoll verlangt drei gültige Messungen. Also trägt dich ein Lichtstrahl zur Startmarke zurück und stellt dich hin. Noch vor dem Signal fällst du um. „Fehlstart“, vermerkt Omega. Der Drache, der sich bereits hingelegt hatte, seufzt, dass die Fahnen flattern, stemmt sich noch einmal hoch und gibt dir einen Klaps. Neunundzwanzig Sekunden. Beim dritten Mal steht er nicht mehr auf. Er dreht sich nur im Schlaf um, und zwar auf dich.",
+          "Dort bleibst du, denn das Umlagern von Testsubjekten ist nicht vorgesehen. Alte Roite findet dich klumpig. Im Lauf der Nacht zupft er dich unter seinem Bauch hervor, wendet dich, klopft dich mit einer Kralle in Form und schiebt dich lieber unters Kinn. Cid, der stundenlang von draußen gegen die Schale ruft, bekommt nur eine Nummer und die Auskunft, sein Anliegen sei wichtig.",
+          "Am Morgen wird die Tabelle aktualisiert. Gruppe Alpha: ausgeschieden, erste Runde. Rang: neunundachtzig von neunundachtzig. „Schlussfolgerung: Einheimische Lebensformen als Maßstab ungeeignet. Suche wird auf den gesamten Planeten ausgeweitet.“ Draußen über dem Gähnenden Schlund beginnt der Himmel sich zu falten wie Papier. Im selben Moment wird auch der Drache abgeschaltet. Zuletzt bleibt ein kleiner gelber Vogel, der an deinem Ärmel zieht und zieht und nicht versteht, warum du nicht mitkommst."
+        ],
+        "title": "Rang 89 von 89",
+        "reason": "Alte Roite schlug dich dreimal fürs Protokoll und nahm dich als Kissen"
+      },
+      "fr": {
+        "background": [
+          "Ils étaient quatre-vingt-neuf candidats. Oméga, la machine venue d'au-delà des étoiles qui tint jadis tête au père des dragons, veut savoir quelle créature est la plus puissante qui soit, et s'y est prise comme toujours : avec un tableau. Vous y figurez vers le bas, sous le nom d'Alpha, celui du petit chocobo jaune égaré qui vous a mené ici. « À titre provisoire », a ajouté Oméga.",
+          "Vous voilà donc avec Cid et Nero dans la fissure interdimensionnelle, devant un œuf gros comme un château qui contient un château, sans autre choix que d'y entrer. Tant que vous jouez le jeu, Oméga reste là. Si vous refusez, elle ira chercher sa réponse en Éorzéa. Alpha dit « Kweh », ce qui se veut encourageant. Dans la cour d'une forteresse que nul n'a jamais bâtie, on a posé quelque chose qui vous attend : un dragon si vieux que la mousse lui pousse sur les paupières. Il s'appelle Alte Roite. L'une des paupières se soulève."
+        ],
+        "defeat": [
+          "Vieux, apprend-on, ne veut pas dire lent. Le feu remplit la cour d'un mur à l'autre, le vent qui suit vous emporte contre le donjon, et quand vous vous relevez, la queue est déjà là. « Test numéro un terminé, annonce un moniteur qui flotte au-dessus des créneaux. Durée : quarante et une secondes. <bip> Résultat non plausible. Le test va être répété. »",
+          "Le protocole exige trois mesures valables. Un rayon de lumière vous rapporte donc à la marque de départ et vous met debout. Vous tombez avant le signal. « Faux départ », note Oméga. Le dragon, qui s'était déjà recouché, soupire à faire claquer les drapeaux, se hisse de nouveau sur ses pattes et vous donne une claque. Vingt-neuf secondes. La troisième fois, il ne se lève plus. Il se retourne simplement dans son sommeil, et c'est sur vous.",
+          "Vous y restez, car rien n'est prévu pour déplacer un sujet. Alte Roite vous trouve bosselé. Au cours de la nuit, il vous extirpe de sous son ventre, vous retourne, vous tapote d'une griffe pour vous donner une meilleure forme et vous glisse plutôt sous son menton. Cid, qui s'époumone des heures durant devant la coquille, n'obtient qu'un numéro d'attente et l'assurance que son appel est important.",
+          "Au matin, le tableau est mis à jour. Groupe Alpha : éliminé au premier tour. Rang : quatre-vingt-neuf sur quatre-vingt-neuf. « Conclusion : les formes de vie locales ne peuvent servir d'étalon. Extension des recherches à la planète entière. » Dehors, au-dessus du Bâillement, le ciel se met à se plier comme du papier. Au même instant, on éteint aussi le dragon. Le dernier à partir est un petit oiseau jaune qui tire sur votre manche, qui tire encore, et ne comprend pas pourquoi vous ne venez pas."
+        ],
+        "title": "89e sur 89",
+        "reason": "Alte Roite vous a battu trois fois, puis vous a pris pour oreiller"
+      },
+      "zh": {
+        "background": [
+          "候选者一共八十九名。来自群星彼方、曾与龙之始祖打成平手的机械欧米茄，想知道世上究竟哪一种生命最强。它办这件事的方式和办其他事情一样，先列一张表。你的名字排在靠下的位置，归在阿尔法组，那是把你带到这里来的那只迷路的黄色陆行鸟的名字。欧米茄还在旁边加注了两个字：暂定。",
+          "于是，你和西德、尼禄一起站在时空狭缝里，面前是一枚城堡那么大的蛋，蛋里装着一座城堡，而你除了进去别无选择。只要你肯陪它玩下去，欧米茄就会待在这里。你若拒绝，它就要去艾欧泽亚找答案。阿尔法叫了一声“咕哎”，大概是在给你打气。在那座从来没有人建造过的城堡庭院里，有样东西被摆在那儿等着你：一条老得眼皮上长出青苔的龙，名字就叫老者。其中一只眼皮，抬了起来。"
+        ],
+        "defeat": [
+          "原来老和慢是两回事。火焰从这面墙铺到那面墙，灌满了整个庭院，随后的狂风把你卷起来拍在主楼上，等你爬起身，尾巴已经到了。“第一次检测结束。”飘在城垛上空的监视器宣布，“用时四十一秒。哔。结果可信度过低，重新检测。”",
+          "按规程，必须取得三次有效数据。于是一道光束把你送回起点，扶你站好。信号还没响，你就倒了。“抢跑一次。”欧米茄记录在案。老龙本来已经趴下了，这会儿叹了口气，吹得旗子哗哗直响，慢吞吞撑起身子，给了你一巴掌。二十九秒。到了第三次，它索性不起来了，只是在睡梦中翻了个身，正好翻到你身上。",
+          "你就留在了那里，因为规程里没有搬动实验体这一项。老者嫌你硌得慌。半夜里，它把你从肚子底下抠出来，翻个面，拿爪子拍拍松，改垫在下巴底下。西德在蛋壳外面喊了好几个钟头，只得到一个号码，以及一句“您的来电对我们很重要”。",
+          "第二天早上，表格更新了。阿尔法组：首轮淘汰。名次：八十九名中的第八十九名。“结论：本地生命不适合作为参照。搜索范围扩大至整颗行星。”呵欠洞上空，天幕像纸一样折了起来。同一时刻，那条龙也被关掉了。最后留下的，是一只小小的黄鸟，它扯扯你的袖子，又扯扯，怎么也不明白，你为什么不肯跟它一起走。"
+        ],
+        "title": "八十九名中的第八十九名",
+        "reason": "老者按规程打倒你三次，然后拿你垫着下巴睡觉"
+      }
+    }
+  }
+]

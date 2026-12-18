@@ -1,0 +1,473 @@
+[
+  {
+    "battles": [
+      2147503652,
+      2147503656
+    ],
+    "note": "the Bowl of Embers (Hard) and (Extreme) - Ifrit, summoned again after the fall of the Ultima Weapon",
+    "text": {
+      "en": {
+        "background": [
+          "The bells were still ringing for the fall of the Ultima Weapon when Thancred came looking for you. While Eorzea danced, the Amalj'aa had been hauling crystals to the Bowl of Embers by the cartload, and this time they did not stint. Ifrit is back, and he has fed as he never fed before.",
+          "Flame Commander Swift told you where the road begins: an aetheryte of the beastmen, deep in their stronghold of Zahar'ak. You fought your way to it through the whole garrison, so all of them know exactly who has come to call. The Lord of the Inferno knows as well. He has been killed by you once already, and a god does not enjoy remembering that. The ground of the Bowl has begun to glow at the edges. He is in no hurry to come up. He would like you to feel the heat first."
+        ],
+        "defeat": [
+          "“AGAIN THE INSECT,” says Ifrit, and that is all the conversation you get. Your blade, so famous for killing him, skips off a hide that has drunk a mountain of crystal. He does not burn you. Burning is quick. He sets one claw on your chest and rolls you through the hot ash along the rim of the Bowl, back and forth, as a baker rolls dough, until you have stopped being a threat, then a nuisance, and finally a shape.",
+          "His faithful are allowed to keep the shape. In Zahar'ak there is a long slope of cinders below the palisade, and the hatchlings of the tribe have never owned a proper sled. They bend up the rim of your shield, lash you to it on your back, and go down four at a time, shrieking, with a drum on your knees. At the bottom a drake hauls you up again. The line of children reaches past the gate. Old warriors who lost brothers to you stand by with folded arms, and they laugh until they have to sit down.",
+          "Captured traders from the Highbridge road are brought up to see. “This is your slayer of gods,” says the priest, and has them push.",
+          "By the third evening the shield is worn through and nobody can find your boots. The tale goes down to Ul'dah with the ransom demands, and the Syndicate pays in crystals, quietly, caravan after caravan. Each of them ends in the Bowl of Embers, and each makes the Lord of the Inferno a little larger."
+        ],
+        "title": "Sledding at Zahar'ak",
+        "reason": "Ifrit rolled you flat, and the Amalj'aa hatchlings rode you down the cinders"
+      },
+      "ja": {
+        "background": [
+          "アルテマウェポン撃破を祝う鐘がまだ鳴っているうちに、サンクレッドがあなたを訪ねてきた。エオルゼアが浮かれ踊っている間、アマルジャ族は荷車いっぱいのクリスタルを炎帝祭跡へ運び込んでいたのだという。今度は出し惜しみをしなかった。イフリートは蘇り、かつてないほど腹を満たしている。",
+          "道の入口は、不滅隊のスウィフト大闘佐が教えてくれた。ザハラクの砦の奥深くにある、獣人のエーテライトだ。守備隊を丸ごと相手にして切り開いた道だから、誰が来たかは砦じゅうが知っている。炎神もまた知っている。一度はあなたに討たれた身であり、神というものは、その手の記憶を好まない。祭跡の地面の縁が赤く光りはじめた。すぐに出てくる気はないらしい。まず熱さを味わわせたいのだ。"
+        ],
+        "defeat": [
+          "『またあの虫けらか』。イフリートの言葉はそれだけだった。神を殺したと名高い武器は、山ひとつ分のクリスタルを呑んだ外皮の上を滑っていく。焼き殺しはしない。焼けばすぐに終わる。炎神は爪を一本あなたの胸に載せ、祭跡の縁の熱い灰の中を、パン屋が生地を延ばすように、行きつ戻りつ転がした。脅威でなくなり、厄介ですらなくなり、しまいにはただの形になるまで。",
+          "その形は、信徒たちに下げ渡された。ザハラクの柵の下には長い灰の坂があるが、一族の子らは、まともな橇というものを持ったことがない。そこで盾の縁を曲げ、あなたを仰向けに縛りつけ、四人ずつまたがって、膝の上で太鼓を打ち鳴らしながら滑り降りた。下に着けば火蛟が引き上げる。順番待ちの列は門の外まで延びた。あなたに兄弟を討たれた古参の戦士たちは、腕組みをして眺めていたが、やがて笑いすぎて座り込んだ。",
+          "街道で捕まった商人たちも、見物に引き出された。「これがお前たちの神殺しだ」。祭司はそう言って、彼らに橇を押させた。",
+          "三日目の夕方、盾は擦り切れ、靴はどこへ行ったか分からなくなった。身代金の要求とともに話はウルダハへ届き、砂蠍衆はこっそりとクリスタルで支払う。隊商がひとつ、またひとつ。どれも行き着く先は炎帝祭跡で、そのたびに炎神は、少しずつ大きくなっていった。"
+        ],
+        "title": "ザハラクの橇遊び",
+        "reason": "炎神に転がされた末、アマルジャの子らに橇代わりに乗り回された"
+      },
+      "de": {
+        "background": [
+          "Noch läuteten die Glocken zum Sieg über die Ultima-Waffe, da stand Thancred vor dir. Während Eorzea tanzte, haben die Amalj'aa karrenweise Kristalle zum Grab der Lohe geschafft, und diesmal haben sie nicht gespart. Ifrit ist zurück, satter als je zuvor.",
+          "Wo der Weg beginnt, hat dir Swift von den Unsterblichen gesagt: an einem Ätheryten der Echsenmenschen, tief in ihrer Feste Zahar'ak. Du hast dich durch die ganze Garnison gekämpft, also weiß dort jeder, wer zu Besuch kommt. Auch der Herr des Infernos weiß es. Einmal hast du ihn schon getötet, und Götter erinnern sich an so etwas ungern. Der Boden beginnt am Rand zu glühen. Er hat es nicht eilig, heraufzukommen. Du sollst die Hitze erst einmal spüren."
+        ],
+        "defeat": [
+          "„SCHON WIEDER DAS INSEKT“, sagt Ifrit, und mehr hat er nicht mit dir zu besprechen. Deine Waffe, die berühmte, die ihn einst gefällt hat, rutscht an einer Haut ab, die einen Berg Kristall getrunken hat. Er verbrennt dich nicht. Verbrennen geht schnell. Er legt dir eine Klaue auf die Brust und rollt dich durch die heiße Asche am Kraterrand, hin und her wie ein Bäcker den Teig, bis du keine Gefahr mehr bist, dann keine Plage mehr, und zuletzt nur noch eine Form.",
+          "Die Form dürfen seine Getreuen behalten. In Zahar'ak gibt es unter der Palisade einen langen Aschehang, und einen richtigen Schlitten haben die Kinder des Stammes nie besessen. Also biegen sie den Rand deines Schildes hoch, schnallen dich rücklings darauf und sausen zu viert hinunter, kreischend, mit einer Trommel auf deinen Knien. Unten zieht dich ein Drakon wieder hinauf. Die Schlange der Kinder reicht bis vors Tor. Alte Krieger, die Brüder an dich verloren haben, sehen mit verschränkten Armen zu und lachen, bis sie sich setzen müssen.",
+          "Auch gefangene Händler werden zum Schauen heraufgeführt. „Das ist euer Götterschlächter“, sagt der Priester und lässt sie anschieben.",
+          "Am dritten Abend ist der Schild durchgescheuert, und deine Stiefel findet keiner mehr. Mit den Lösegeldforderungen kommt die Geschichte nach Ul'dah, und das Syndikat zahlt, in Kristallen und ohne Aufsehen, Karawane um Karawane. Jede endet im Grab der Lohe, und jede macht den Herrn des Infernos ein Stück größer."
+        ],
+        "title": "Schlittenfahrt in Zahar'ak",
+        "reason": "Ifrit walzte dich platt, und Amalj'aa-Kinder fuhren auf dir Schlitten"
+      },
+      "fr": {
+        "background": [
+          "Les cloches sonnaient encore la chute de l'Ultima Arma quand Thancred est venu vous trouver. Pendant qu'Éorzéa dansait, les Amalj'aa charriaient des cristaux par tombereaux jusqu'au Cratère des tisons, et cette fois ils n'ont pas lésiné. Ifrit est de retour, repu comme il ne l'a jamais été.",
+          "Swift, des Immortels, vous a indiqué où commence la route : une éthérite des hommes-bêtes, tout au fond de leur bastion de Zahar'ak. Vous y êtes parvenu au prix d'un combat contre la garnison entière ; chacun sait donc là-bas qui vient en visite. Le Seigneur des flammes le sait aussi. Vous l'avez déjà tué une fois, et les dieux n'aiment guère ce genre de souvenir. Le sol rougeoie sur les bords. Il ne se presse pas de monter. Il tient à ce que vous sentiez d'abord la chaleur."
+        ],
+        "defeat": [
+          "« ENCORE L'INSECTE », dit Ifrit, et la conversation s'arrête là. Votre arme, si célèbre pour l'avoir abattu, dérape sur un cuir qui a bu une montagne de cristaux. Il ne vous brûle pas. Brûler, c'est trop rapide. Il pose une griffe sur votre poitrine et vous roule dans la cendre chaude, au bord du cratère, dans un sens puis dans l'autre, comme un boulanger roule sa pâte, jusqu'à ce que vous ne soyez plus un danger, puis plus une gêne, et enfin plus qu'une forme.",
+          "La forme, il l'abandonne à ses fidèles. Sous la palissade de Zahar'ak descend une longue pente de cendres, et les petits de la tribu n'ont jamais eu de vraie luge. Ils recourbent le bord de votre bouclier, vous y sanglent sur le dos et dévalent la pente à quatre, en hurlant, un tambour sur vos genoux. En bas, un draconide vous remonte. La file d'enfants va jusqu'au-delà de la porte. De vieux guerriers à qui vous avez pris un frère regardent, les bras croisés, et finissent par rire au point de devoir s'asseoir.",
+          "On fait monter des marchands capturés sur la route, pour qu'ils voient. « Voilà votre tueur de dieux », dit le prêtre, et il leur ordonne de pousser.",
+          "Au troisième soir, le bouclier est usé jusqu'à la trame et nul ne sait où sont passées vos bottes. L'histoire descend à Ul'dah avec les demandes de rançon, et le Syndicat paie, en cristaux, sans bruit, caravane après caravane. Toutes finissent au Cratère des tisons, et chacune rend le Seigneur des flammes un peu plus grand."
+        ],
+        "title": "La luge de Zahar'ak",
+        "reason": "Ifrit vous a roulé dans la cendre ; les petits Amalj'aa en ont fait une luge"
+      },
+      "zh": {
+        "background": [
+          "庆祝究极神兵覆灭的钟声还没停，桑克瑞德就找上了你。整个艾欧泽亚都在跳舞的时候，蜥蜴人族正一车一车地往炎帝陵运水晶，而且这回毫不吝惜。伊弗利特回来了，肚子从来没有填得这么饱过。",
+          "路从哪里走，是恒辉队的斯威夫特正耀校告诉你的：不悔战阵的最深处，有一座兽人的以太之光。你一路杀穿了整个守备队才走到那里，所以如今整座要塞都知道是谁登门了。火神也知道。他已经被你杀过一回，神可不喜欢记着这种事。炎帝陵的地面从边缘开始泛红。他并不急着现身，想先让你尝尝这股热气。"
+        ],
+        "defeat": [
+          "“又是那只虫子。”伊弗利特说。你们之间的谈话就到此为止。你那把因弑神而闻名的武器，从一层喝饱了整座山水晶的硬皮上滑了过去。他没有烧死你，烧死太快了。他伸出一根爪子按住你的胸口，在陵地边缘滚烫的灰里推过来、推过去，像面包师傅擀面一样，直到你不再是威胁，后来连麻烦也算不上，最后只剩下一个形状。",
+          "这个形状，赏给了他的信徒。不悔战阵的栅栏外有一道长长的灰坡，而部族里的孩子从来没有过一架像样的雪橇。于是他们把你的盾牌边缘扳弯，让你仰面朝天绑在上头，四个四个地骑上去，尖叫着往下冲，还把鼓搁在你膝盖上敲。滑到底，再由火蛟拖上来。排队的孩子一直排到了大门外。几个折了兄弟在你手里的老战士，起初抱着胳膊看，后来笑得不得不坐到地上。",
+          "在商道上抓来的商人也被押上来开眼界。“这就是你们的弑神者。”祭司说完，便叫他们帮着推一把。",
+          "到第三天傍晚，盾牌磨穿了，你的靴子也不知丢到了哪里。这故事跟着勒索信一起传进了乌尔达哈，砂蝎众不声不响地付了赎金，付的是水晶，一支商队接着一支商队。它们最后都进了炎帝陵，每来一支，火神便又大了一圈。"
+        ],
+        "title": "不悔战阵的雪橇",
+        "reason": "被火神擀平之后，又让蜥蜴人的孩子们当雪橇骑下了灰坡"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513650
+    ],
+    "note": "the Binding Coil of Bahamut - Turn 1 - Caduceus, a giant serpent (the sheet calls it humanoid)",
+    "text": {
+      "en": {
+        "background": [
+          "Everyone has a story about how the Calamity ended. Alisaie has noticed that no two of them agree. Where did the dragon go, and what did her grandfather Louisoix do, there at the last? She has left her brother's company to find out, and she believes the answer lies beneath Castrum Occidens, where a splinter of the red moon Dalamud drove itself into the island of Vylbrand and left caverns the Empire has been probing ever since.",
+          "You took the castrum and found the way down. The light comes from corrupted crystal, and the silence is wrong. Empty boots lie on the path, imperial issue, many pairs. Then a part of the cavern floor that you had taken for rock slides past your feet, scale upon scale, and goes on sliding. Far ahead, where it begins, Caduceus raises its head. Nothing beyond this point has been seen by anyone who lived to describe it, and Alisaie's question is beyond this point."
+        ],
+        "defeat": [
+          "It does not chew. One moment there is a wide pink dark coming down over you, and the next there is only the dark. The serpent lies still and waits for you to stop moving about. It has eaten a good part of a garrison in this way and is in no hurry. Behind you your companions are calling your name, and the last thing you hear is Alisaie's voice, telling them not to run.",
+          "Then Caduceus thinks better of it. It may be the armor, or the taste of so many fights. It heaves, all the way along that enormous length, and you come back up onto the stones in a puddle, whole, limp, and minus one boot. It looks at you with its tongue flickering. It nudges you. It tries again from the other end, out of thoroughness, and spits you out farther. Even among worms, there are things one does not finish.",
+          "So it keeps you for the warmth instead. It winds itself about you in three slow loops and dozes, your head and one arm hanging out, and that is how the Garlean survey team finds you when it dares come back. They draw you into their chart as a landmark, with an arrow: turn left here.",
+          "Alisaie gets out with a limp and no answer. She writes that down too, because she writes everything down. Below the serpent, below the chart, in a place where nobody will go now, something vast that everyone believes dead goes on mending itself, one breath at a time."
+        ],
+        "title": "Even the Snake Said No",
+        "reason": "Caduceus swallowed you twice, spat you out twice and slept on the rest"
+      },
+      "ja": {
+        "background": [
+          "第七霊災がどう終わったのか、語れる者はいくらでもいる。だが、話がどれひとつ噛み合わないことに、アリゼーは気づいた。あの竜はどこへ消えたのか。祖父ルイゾワは、最期に何をしたのか。それを確かめるため兄のもとを離れた彼女は、答えがカストルム・オクシデンスの地下にあると見ている。赤い月ダラガブの破片がバイルブランド島に突き刺さり、帝国が今も調べつづけている大空洞だ。",
+          "基地を突破し、降り口も見つけた。あたりを照らすのは偏属性クリスタルの光で、静けさが妙に重い。道には、中身のない帝国軍の靴が何足も転がっている。やがて、岩だと思っていた足元の地面が、鱗を連ねて滑りはじめ、いつまでも滑りつづけた。そのはるか先で、カドゥケウスが鎌首をもたげる。ここから奥を見て、生きて語った者はいない。そしてアリゼーの問いの答えは、ここから奥にある。"
+        ],
+        "defeat": [
+          "噛みはしなかった。桃色の闇が頭から覆いかぶさってきて、次の瞬間には、ただの闇になっていた。大蛇はじっと横たわり、中の獲物が動かなくなるのを待つ。守備隊のあらかたを、こうして平らげてきたのだ。急ぐことはない。背後で仲間があなたの名を呼んでいる。最後に聞こえたのは、逃げるな、と皆を叱るアリゼーの声だった。",
+          "ところが、カドゥケウスは考え直した。鎧のせいか、数えきれない戦いの味のせいか。長大な体の端から端まで波が走り、あなたは水たまりとともに石の上へ戻された。五体は揃い、ぐったりとして、靴が片方ない。蛇は舌をちらつかせて見つめ、鼻先でつつき、念のため、今度は反対側から試した。そして、もっと遠くへ吐き出した。長虫にも、食べきれないものはある。",
+          "仕方なく、暖を取るのに使うことにしたらしい。三重にゆるく巻きついて、うとうとと眠りはじめる。頭と片腕だけが、とぐろの外に垂れていた。恐る恐る戻ってきた帝国の調査隊は、その姿を見つけ、地図に目印として書き込んだ。矢印つきで、ここを左折、と。",
+          "アリゼーは足を引きずって地上へ戻った。答えはなし、と手帳に記す。何でも書き留める娘なのだ。大蛇の下、地図の描かれていないその下、もう誰も降りていかない場所で、死んだと信じられている巨大なものが、ひと息ごとに傷を癒やしつづけている。"
+        ],
+        "title": "蛇も食わない",
+        "reason": "大蛇に二度呑まれて二度吐き出され、最後は寝床の詰め物にされた"
+      },
+      "de": {
+        "background": [
+          "Jeder kann erzählen, wie die Siebte Katastrophe endete. Alisaie ist aufgefallen, dass keine zwei Geschichten übereinstimmen. Wohin ist der Drache verschwunden, und was hat ihr Großvater Louisoix zuletzt getan? Um das herauszufinden, geht sie ihren eigenen Weg, ohne den Bruder. Sie vermutet die Antwort unter Castrum Occidens, wo sich ein Splitter des roten Mondes Dalamud in die Insel Vylbrand gebohrt und Höhlen aufgerissen hat, die das Kaiserreich bis heute untersucht.",
+          "Ihr habt das Castrum genommen und den Abstieg gefunden. Verderbte Kristalle leuchten, und die Stille stimmt nicht. Auf dem Weg liegen leere Stiefel, kaiserliche, viele Paare. Dann gleitet ein Stück Höhlenboden, das du für Fels gehalten hast, an deinen Füßen vorbei, Schuppe um Schuppe, und hört nicht auf zu gleiten. Weit vorn, wo es anfängt, hebt Caduceus den Kopf. Was dahinter liegt, hat noch niemand gesehen, der davon berichten konnte, und dahinter liegt Alisaies Antwort."
+        ],
+        "defeat": [
+          "Sie kaut nicht. Eben senkt sich noch ein weites, rosiges Dunkel über dich, dann ist es nur noch dunkel. Die Schlange liegt still und wartet, bis du dich nicht mehr rührst. So hat sie schon eine halbe Garnison gegessen, sie hat Zeit. Hinter dir rufen deine Gefährten deinen Namen, und das Letzte, was du hörst, ist Alisaies Stimme, die ihnen verbietet davonzulaufen.",
+          "Dann überlegt Caduceus es sich anders. Vielleicht liegt es an der Rüstung, vielleicht schmeckst du nach zu vielen Kämpfen. Durch den ganzen ungeheuren Leib läuft ein Würgen, und du landest in einer Pfütze wieder auf den Steinen, ganz, schlaff und um einen Stiefel ärmer. Sie züngelt dich an. Sie stupst dich. Der Gründlichkeit halber versucht sie es vom anderen Ende noch einmal und spuckt dich diesmal weiter. Auch unter Würmern gibt es Dinge, die man stehen lässt.",
+          "Also behält sie dich als Wärmflasche. In drei trägen Schlingen legt sie sich um dich und döst, dein Kopf und ein Arm hängen heraus, und so findet dich der kaiserliche Vermessungstrupp, als er sich wieder hinuntertraut. Er trägt dich in seine Karte ein, mit einem Pfeil: hier links.",
+          "Alisaie kommt hinkend heraus und ohne Antwort. Auch das schreibt sie auf, sie schreibt alles auf. Unter der Schlange, unter allem, was die Karte zeigt, wo nun niemand mehr hingeht, flickt sich etwas Riesiges, das alle für tot halten, Atemzug um Atemzug wieder zusammen."
+        ],
+        "title": "Zweimal ausgespuckt",
+        "reason": "Caduceus fand dich ungenießbar und benutzte dich als Wärmflasche"
+      },
+      "fr": {
+        "background": [
+          "Chacun a son récit de la fin du Fléau. Alisaie a remarqué qu'il n'y en a pas deux qui concordent. Où est passé le dragon, et qu'a fait son grand-père Louisoix, au dernier instant ? Pour le savoir, elle est partie de son côté, sans son frère. La réponse se trouve selon elle sous Castrum Occidens, là où un éclat de Dalamud, la lune rouge, s'est fiché dans l'île de Vylbrand en ouvrant des cavernes que l'Empire sonde encore.",
+          "Vous avez pris le castrum et trouvé la descente. Des cristaux corrompus éclairent la voie, et le silence n'est pas normal. Des bottes vides traînent sur le chemin, des bottes impériales, par dizaines. Puis un pan du sol que vous preniez pour de la roche glisse devant vos pieds, écaille après écaille, et n'en finit pas de glisser. Loin devant, là où il commence, Caducée dresse la tête. Nul n'a vu la suite et vécu pour la décrire, et c'est dans la suite que se trouve la réponse d'Alisaie."
+        ],
+        "defeat": [
+          "Il ne mâche pas. Une large obscurité rose descend sur vous, puis il n'y a plus que l'obscurité. Le serpent reste immobile et attend que vous cessiez de remuer. Il a mangé de la sorte une bonne moitié de garnison, rien ne presse. Derrière, vos compagnons crient votre nom, et la dernière chose que vous entendez est la voix d'Alisaie qui leur défend de fuir.",
+          "Et puis Caducée se ravise. C'est peut-être l'armure, ou le goût de trop de batailles. Un hoquet parcourt toute l'immense longueur, et vous revoilà sur les pierres, dans une flaque, au complet, sans force, une botte en moins. Il vous regarde en dardant la langue. Il vous pousse du museau. Par acquit de conscience, il réessaie par l'autre bout, et vous recrache plus loin. Même chez les serpents, il y a des plats qu'on ne finit pas.",
+          "Il vous garde donc pour la chaleur. Il vous entoure de trois anneaux paresseux et somnole, votre tête et un bras dépassant de l'ensemble. C'est ainsi que vous trouvent les géomètres de l'Empire quand ils osent redescendre. Ils vous reportent sur leur carte, en guise de repère, avec une flèche : ici, à gauche.",
+          "Alisaie ressort en boitant, sans réponse. Elle le note, car elle note tout. Sous le serpent, sous la carte, là où plus personne n'ira désormais, une chose immense que l'on croit morte continue de se réparer, souffle après souffle."
+        ],
+        "title": "Même le serpent a dit non",
+        "reason": "Caducée vous a recraché deux fois, puis gardé comme bouillotte"
+      },
+      "zh": {
+        "background": [
+          "第七灵灾是怎么结束的，人人都能讲上一段。可阿莉塞发现，没有哪两段对得上。那条龙去了哪里？祖父路易索瓦在最后一刻究竟做了什么？为了弄清楚，她离开哥哥独自行动，并认定答案就在帝国西方堡的地底。红色的卫月碎裂时，有一块碎片扎进了瓦尔布兰德岛，砸出一片巨大的洞窟，帝国军至今还在里面勘查。",
+          "你们攻下了基地，也找到了下去的路。四周只有偏属性水晶发出的光，静得很不对劲。路上散落着许多双空靴子，都是帝国军的制式。接着，你以为是岩石的那片地面，从脚边滑了过去，一片鳞接着一片鳞，滑个没完。在很远的前方，它开始的地方，神杖巨蛇昂起了头。再往里是什么样子，没有一个活人说得上来，而阿莉塞要的答案，就在再往里的地方。"
+        ],
+        "defeat": [
+          "它不嚼。一片粉红色的黑暗当头罩下，然后就只剩下黑暗了。巨蛇一动不动地躺着，等你在里面安静下来。大半支守备队就是这样进了它的肚子，它一点也不着急。身后，同伴们喊着你的名字。你最后听见的，是阿莉塞的声音，她在喝令大家不许跑。",
+          "可是神杖巨蛇改了主意。也许是铠甲硌得慌，也许是你身上打过的仗太多，味道不对。一阵痉挛从那长得没边的身子里一路涌过来，你便连同一滩水回到了石地上，完完整整，软成一团，少了一只靴子。它吐着信子打量你，拿鼻尖拱了拱。出于认真，它又从另一头试了一次，这回吐得更远。就算是长虫，也有吃不下去的东西。",
+          "于是它留着你取暖。它懒洋洋地绕了三圈，把你盘在中间，打起了盹，你的脑袋和一条胳膊垂在外头。帝国的勘查队壮着胆子摸回来时，看到的就是这副光景。他们把你画进了地图当路标，旁边标个箭头：此处左转。",
+          "阿莉塞一瘸一拐地回到地面，没有带回答案。她把这一条也记了下来，她什么都记。在巨蛇下面，在地图画不到的下面，在从此再没有人会去的地方，那个人人都以为已经死掉的庞然大物，正一口气一口气地，把自己修补完整。"
+        ],
+        "title": "连蛇都不肯吃",
+        "reason": "被神杖巨蛇吞了两回、吐了两回，最后盘在身下当暖炉"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513655
+    ],
+    "note": "the Second Coil of Bahamut - Turn 1 - Rafflesia, in Dalamud's Shadow",
+    "text": {
+      "en": {
+        "background": [
+          "Now you know what sleeps under Eorzea. Bahamut did not die in the Calamity. He lies in pieces deep in the earth, and Allagan machines the size of warships are knitting him whole. There are three coils to be shut down. The first is done; the way to the second begins in the North Shroud, where a giant shard of Dalamud stands in the ground like a nail.",
+          "Alphinaud met you at Fallgourd Float, asked you to look after his sister, and slipped away before she could see him. Alisaie would be furious. In the shadow of the shard the forest has gone strange: the green is too green, the air sweet and thick. Nothing has been pruned here since the moon fell. At the center of it all sits a flower as broad as a house, with slugs and bees for courtiers, and it turns its face toward you as other flowers turn toward the sun."
+        ],
+        "defeat": [
+          "It is the smell that does it, like fruit left in a warm cupboard. You step where you should not, a bramble takes you by the ankle, and the great blossom folds shut over you with a soft, wet clap. For a time there is a bulge in the stem, kicking. Then there is only a bulge. The bees settle again. Rafflesia sways a little from side to side, like somebody who has dined well.",
+          "When it opens, you are lying in a cup of syrup with your straps dissolved and your armor gone green, and the plant begins to garden with you. Vines lift you out, shake off the drips, and bed you in the moss among the roots, on your back. They are careful. They tuck your arms in. One creeper goes up through your gauntlet and puts out a bud at the fingertip. A slug makes its slow way across your face, and nothing in you objects.",
+          "Alisaie stands at the edge of the clearing. She cuts and cuts, and for every tendril that falls three come up out of you, fresh and thriving. “It's growing better than before,” she says, quite calmly, and then she has to sit down.",
+          "By the next new moon there is a young Rafflesia where you were, wearing one of your boots like a flowerpot. The scouts at Alder Springs report a sweet scent on the wind. Nobody reaches the second coil. And Alphinaud, who made you promise, hears from his sister's own hand, in one line, how the promise was kept."
+        ],
+        "title": "Good Soil",
+        "reason": "Rafflesia digested you by half, then planted you among its roots"
+      },
+      "ja": {
+        "background": [
+          "エオルゼアの地の底に何が眠っているのか、あなたはもう知っている。バハムートは霊災で滅びてはいなかった。傷ついた体を地中深くに横たえ、戦艦ほどもあるアラグの機械に、少しずつ繕われているのだ。止めるべき拘束艦は三つ。ひとつ目は止めた。ふたつ目への道は、黒衣森の北部森林、ダラガブの巨大な破片が釘のように突き立つ場所から始まる。",
+          "フォールゴウドで待っていたのはアルフィノだった。妹を頼む、とだけ言い、見つかる前に姿を消す。知ればアリゼーは怒るだろう。破片の陰では、森の様子がおかしくなっている。緑は緑すぎ、空気は甘く重い。月が落ちてから、ここを刈り込んだ者はいない。その中心に、家ほどもある花が、蛞蝓と蜂を廷臣のように従えて座っていた。よその花が太陽を向くように、その花は、あなたのほうへ顔を向ける。"
+        ],
+        "defeat": [
+          "匂いにやられた。暖かい戸棚に忘れられた果物のような匂いだ。踏んではならない場所を踏み、茨に足首を取られたところで、巨大な花びらが頭上で、ぱふり、と湿った音を立てて閉じた。茎にふくらみができて、しばらくは蹴っていた。やがて、ただのふくらみになる。蜂たちは元の場所へ戻った。ラフレシアは、よい食事を終えた人のように、ゆったりと左右に揺れた。",
+          "花が開くと、あなたは蜜の杯の中に横たわっていた。革帯は溶け、鎧は緑に曇っている。ここから、花の庭仕事が始まった。蔓があなたを持ち上げ、しずくを切り、根の間の苔に仰向けに寝かせる。手つきは丁寧だった。腕までそっと脇に揃えてくれる。一本の蔓は籠手の中を伸びていき、指先でつぼみをつけた。蛞蝓が顔の上をゆっくりと横切っていく。あなたの中に、嫌がるものはもうなかった。",
+          "空き地の縁で、アリゼーが剣を振るっていた。切っても切っても、一本落とすたびに三本が、瑞々しくあなたから伸びてくる。「……前より、よく育ってるじゃない」。ひどく落ち着いた声で言い、それから、その場に座り込んだ。",
+          "次の新月には、あなたのいた場所に若いラフレシアが咲いていた。靴の片方を、植木鉢のように履いて。アルダースプリングスの斥候は、風に甘い香りが混じると報告する。ふたつ目の拘束艦にたどり着いた者はいない。約束をさせたアルフィノは、それがどう守られたかを、妹の手で書かれたただ一行から知った。"
+        ],
+        "title": "よい土になる",
+        "reason": "ラフレシアに半分消化され、残りは根元に植えられて肥やしになった"
+      },
+      "de": {
+        "background": [
+          "Nun weißt du, was unter Eorzea schläft. Bahamut ist in der Katastrophe nicht gestorben. Zerschlagen liegt er tief in der Erde, und allagische Maschinen, groß wie Kriegsschiffe, flicken ihn wieder zusammen. Drei davon müssen abgeschaltet werden. Die erste steht still. Der Weg zur zweiten beginnt im Nordwald, wo ein gewaltiger Splitter von Dalamud wie ein Nagel im Boden steckt.",
+          "Am Herbstkürbis-See hat Alphinaud dich abgepasst. Du sollst auf seine Schwester achtgeben, sagte er, und war fort, bevor sie ihn sehen konnte. Alisaie wäre außer sich. Im Schatten des Splitters ist der Wald sonderbar geworden, das Grün zu grün, die Luft süß und schwer. Seit der Mond fiel, hat hier niemand etwas beschnitten. In der Mitte sitzt eine Blume, breit wie ein Haus, mit Schnecken und Bienen als Hofstaat, und sie wendet dir das Gesicht zu wie andere Blumen der Sonne."
+        ],
+        "defeat": [
+          "Es liegt am Geruch, wie Obst, das man in einem warmen Schrank vergessen hat. Du trittst, wohin du nicht treten solltest, eine Ranke fasst dich am Knöchel, und die riesige Blüte klappt mit einem weichen, nassen Schmatzen über dir zu. Eine Zeit lang steckt eine Beule im Stängel, die tritt. Dann steckt da nur noch eine Beule. Die Bienen setzen sich wieder. Rafflesia wiegt sich sacht hin und her wie jemand, der gut gegessen hat.",
+          "Als sie sich öffnet, liegst du in einem Kelch voll Sirup, deine Riemen sind aufgelöst, deine Rüstung ist grün angelaufen, und die Pflanze fängt mit dir zu gärtnern an. Ranken heben dich heraus, schütteln dich ab und betten dich rücklings ins Moos zwischen den Wurzeln. Sie sind sorgfältig. Sie legen dir die Arme an. Ein Trieb wächst durch deinen Handschuh und setzt an der Fingerspitze eine Knospe an. Eine Schnecke kriecht gemächlich über dein Gesicht, und nichts in dir hat etwas dagegen.",
+          "Am Rand der Lichtung steht Alisaie. Sie schlägt und schlägt, und für jede Ranke, die fällt, treiben drei neue aus dir, frisch und kräftig. „Es wächst besser als vorher“, sagt sie ganz ruhig, und dann muss sie sich setzen.",
+          "Beim nächsten Neumond blüht dort, wo du warst, eine junge Rafflesia, einen deiner Stiefel als Blumentopf am Fuß. Die Späher am Erlenbrunnen melden süßen Duft im Wind. Bis zur zweiten Maschine kommt niemand mehr. Und Alphinaud, der dir das Versprechen abgenommen hat, erfährt aus einer einzigen Zeile seiner Schwester, wie es gehalten wurde."
+        ],
+        "title": "Guter Boden",
+        "reason": "Rafflesia verdaute dich zur Hälfte und pflanzte den Rest in ihr Beet"
+      },
+      "fr": {
+        "background": [
+          "Vous savez désormais ce qui dort sous Éorzéa. Bahamut n'a pas péri lors du Fléau. Il gît, brisé, au fond de la terre, et des machines allagoises grandes comme des navires de guerre le recousent. Il faut en arrêter trois. La première s'est tue. Le chemin de la deuxième commence dans la Forêt du nord, là où un éclat géant de Dalamud est planté dans le sol comme un clou.",
+          "Alphinaud vous attendait au Radeau de la Calebasse. Il vous a demandé de veiller sur sa sœur et s'est éclipsé avant qu'elle ne le voie. Alisaie en serait furieuse. À l'ombre de l'éclat, la forêt est devenue étrange : le vert y est trop vert, l'air sucré, épais. Personne n'y a rien taillé depuis la chute de la lune. Au centre trône une fleur large comme une maison, avec des limaces et des abeilles pour courtisans, et elle tourne la tête vers vous comme d'autres fleurs se tournent vers le soleil."
+        ],
+        "defeat": [
+          "C'est l'odeur qui vous perd, une odeur de fruits oubliés dans un placard tiède. Vous posez le pied où il ne faut pas, une ronce vous saisit la cheville, et l'immense corolle se referme sur vous avec un claquement mou et mouillé. Pendant un moment, il y a dans la tige une bosse qui donne des coups de pied. Puis il n'y a plus qu'une bosse. Les abeilles se reposent. La rafflesia se balance doucement, comme quelqu'un qui a bien dîné.",
+          "Quand elle s'ouvre, vous baignez dans une coupe de sirop, vos sangles dissoutes, votre armure verdie, et la plante se met à jardiner avec vous. Des lianes vous soulèvent, vous égouttent, vous couchent sur le dos dans la mousse, entre les racines. Elles sont soigneuses. Elles vous rangent les bras. L'une d'elles remonte dans votre gantelet et fait un bourgeon au bout du doigt. Une limace traverse lentement votre visage, et rien en vous ne proteste.",
+          "Au bord de la clairière, Alisaie tranche, tranche encore, et pour chaque vrille qui tombe il en sort trois de vous, fraîches et vigoureuses. « Elle pousse mieux qu'avant », dit-elle très calmement, et puis il lui faut s'asseoir.",
+          "À la nouvelle lune suivante, une jeune rafflesia fleurit à votre place, une de vos bottes en guise de pot. Les éclaireurs des Sources de l'Aulne signalent un parfum sucré dans le vent. Personne n'atteindra la deuxième machine. Et Alphinaud, à qui vous aviez fait une promesse, apprend en une seule ligne, de la main de sa sœur, comment elle a été tenue."
+        ],
+        "title": "Une bonne terre",
+        "reason": "La rafflesia vous a digéré à moitié, puis repiqué entre ses racines"
+      },
+      "zh": {
+        "background": [
+          "艾欧泽亚的地底下睡着什么，你如今已经知道了。巴哈姆特并没有死在灵灾里。它残破的身躯躺在地层深处，大如战舰的亚拉戈机械正一点一点把它缝补起来。要关掉的拘束舰还有好几艘，第一处已经停下，通往第二处的路，始于黑衣森林北部林区，那里有一块巨大的卫月碎片，像根钉子一样插在大地上。",
+          "在秋瓜浮村等着你的是阿尔菲诺。他托你照看妹妹，然后赶在她看见之前溜走了。阿莉塞要是知道，准会大发脾气。碎片的阴影下，森林变得不太对劲：绿得过了头，空气又甜又稠。自从月亮落下来，这里就再没有人修剪过。正中央坐着一朵房子那么大的花，蛞蝓和蜜蜂是它的朝臣。别的花朝着太阳转，它却朝着你，把脸转了过来。"
+        ],
+        "defeat": [
+          "坏就坏在那股味道，像忘在暖烘烘的橱柜里的水果。你踩了不该踩的地方，荆条缠住脚踝，巨大的花瓣噗的一声，软乎乎、湿漉漉地在你头顶合上了。花茎上鼓起一个包，起初还在蹬腿，后来便只是一个包。蜜蜂们重新落定。大王花轻轻地左右摇晃，像个刚吃完一顿好饭的人。",
+          "等它再张开，你躺在一杯糖浆里，皮带化了，铠甲也泛了绿。接着，这朵花开始拿你种起了园子。藤蔓把你捞出来，沥干，仰面安放在根须间的青苔上。它们很细心，连胳膊都替你摆好了。有一根藤顺着护手往上长，在指尖结出一个花苞。一只蛞蝓慢吞吞地从你脸上爬过去，你身上已经没有什么会表示反对了。",
+          "阿莉塞站在空地边上，砍了又砍。每砍断一根，就有三根从你身上冒出来，水灵灵的，长势喜人。“长得比之前还好。”她非常平静地说，然后一下子坐到了地上。",
+          "到下一个新月，你躺过的地方开出了一株小大王花，脚下套着你的一只靴子，权当花盆。桤木泉的斥候报告说，风里有股甜味。再没有人走到过第二艘拘束舰。而那个让你许下承诺的阿尔菲诺，从妹妹亲手写的一行字里，得知了这个承诺是怎样兑现的。"
+        ],
+        "title": "一捧好土",
+        "reason": "被大王花消化了一半，剩下的种在根边做了花肥"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513664
+    ],
+    "note": "the Final Coil of Bahamut - Turn 1 - Imdugud, on the central decks of the internment hulk",
+    "text": {
+      "en": {
+        "background": [
+          "The worst of it is not the dragon. The worst of it is that Louisoix is down here, alive after a fashion, and that he has given himself to Bahamut. Alisaie has seen her grandfather and knows she may have to strike him down. She is going regardless. This time Alphinaud is going with her; it was he who helped bend the laws of aetherial travel far enough to open a way in, and he has stopped telling her to be careful.",
+          "From Dalamud's Talons in northern Thanalan you were flung straight into the hull of an Allagan hulk. Two of these ships still feed the dreadwyrm, and the bridge of this one lies somewhere above. The central decks hum. Every rivet stands on end. Coiled in the middle of that hum is Imdugud, a winged beast the Allagans left behind, horned and crackling. The twins look to you, and for once they do it at the same moment."
+        ],
+        "defeat": [
+          "Lightning does not push you over. It asks every muscle you have the same question at once, and you lie down to think about it. Imdugud paws at the deck. It has been alone with the machines for an age, and you are the first thing in all that time that moved by itself. It leans in and touches you with the tip of one horn. Your leg kicks. It jumps back, delighted.",
+          "It tries the other horn. An arm flies up, as if you knew the answer. It finds the spot that makes you sit, and the spot that makes you fall, and one that has both your heels drumming on the plates, and it goes from one to the next faster and faster until you are dancing on the floor of that ship like water on a hot pan, with nobody at home to be ashamed of it. When the sparks run low, it trots off along the deck to charge itself anew, and you can hear it hurrying.",
+          "“Stop it!” Alisaie screams. “There's no one there, can't you see there's no one there!” Alphinaud has her by both arms. He pulls her backward toward the light, and behind them your hand, jerking, waves good-bye.",
+          "They never speak of it, and from that day they hardly speak at all. Each thinks the other should have been quicker. In the depths, the two remaining hulks work on without hindrance. Louisoix, who once gave everything to save this land, counts the dragon's heartbeats for him, and they are getting stronger."
+        ],
+        "title": "Dancing for Imdugud",
+        "reason": "The beast prodded your limp body with lightning to watch the limbs jump"
+      },
+      "ja": {
+        "background": [
+          "いちばん辛いのは、竜のことではない。祖父ルイゾワがこの地の底で、ある意味では生きており、しかもバハムートにその身を捧げている。それがいちばん辛い。アリゼーは祖父の姿を目にし、この手で討つことになるかもしれないと知った。それでも行くという。今度はアルフィノも一緒だ。エーテル移動の理を限界まで曲げ、内部への道を開いた当人であり、もう妹に、気をつけろとは言わなくなった。",
+          "北ザナラーンのダラガブの爪から、あなたたちはアラグの拘束艦の腹の中へ放り込まれた。巨竜を養いつづける艦はあと二隻。この艦の艦橋は、どこか上のほうにある。艦体中央部には低い唸りが満ち、鋲という鋲が逆立つようだ。その唸りの真ん中に、アラグの遺した翼ある獣、イムドゥグドがうずくまっている。角が、ぱちりと爆ぜた。双子があなたを見る。珍しく、ふたり同時に。"
+        ],
+        "defeat": [
+          "雷は、人を突き倒すのではない。体じゅうの筋肉に同じ問いを一度に投げかけるので、あなたは横になって考えるほかなくなる。イムドゥグドは甲板を前足で掻いた。気の遠くなるような歳月を、機械だけを相手に過ごしてきた獣だ。ひとりでに動くものを見たのは、あなたが初めてだった。身を乗り出し、角の先でちょんと触れる。あなたの脚が跳ねた。獣は大喜びで飛びのいた。",
+          "もう一方の角で試す。答えが分かったとでもいうように、腕が勢いよく挙がった。起き上がる場所、倒れる場所、両の踵が鉄板を打ち鳴らす場所。ひとつずつ見つけては、次から次へと、だんだん速くつついていく。熱した鍋に落ちた水滴のように、あなたは床の上で踊った。それを恥じる者は、もう中にはいない。火花が乏しくなると、獣は蓄え直しに甲板の奥へ駆けていく。待ちきれない足音が、よく聞こえた。",
+          "「やめて！」アリゼーが叫ぶ。「もう誰もいないの、そこにはもう、誰もいないのよ！」アルフィノが両腕を掴み、光のほうへ引きずっていく。ふたりの背後で、あなたの手がひくりと動き、別れを告げるように振られた。",
+          "双子はこのことを口にしない。それどころか、あの日からほとんど口をきかない。もっと早く動けたはずだと、互いに思っているのだ。地の底では、残る二隻の拘束艦が滞りなく働いている。かつてこの大地のためにすべてを投げ出した老賢者は、今、竜の鼓動をその傍らで数えている。日ごとに強くなる、と。"
+        ],
+        "title": "雷獣の踊り子",
+        "reason": "力尽きた体を雷の角でつつかれ、手足が跳ねるのを面白がられた"
+      },
+      "de": {
+        "background": [
+          "Das Schlimmste ist nicht der Drache. Das Schlimmste ist, dass Louisoix dort unten auf gewisse Weise am Leben ist und sich Bahamut verschrieben hat. Alisaie hat ihren Großvater gesehen und weiß, dass sie ihn vielleicht niederstrecken muss. Sie geht trotzdem. Diesmal kommt Alphinaud mit. Er hat geholfen, die Gesetze der Ätherreise so weit zu verbiegen, dass ein Weg ins Innere entstand, und er sagt ihr nicht mehr, sie solle vorsichtig sein.",
+          "Von Dalamuds Klauen im nördlichen Thanalan hat es euch geradewegs in den Bauch eines allagischen Verkeilungshulks geschleudert. Zwei dieser Schiffe nähren den Drachen noch, und die Brücke von diesem liegt irgendwo über euch. Die zentralen Decks brummen, jede Niete scheint sich zu sträuben. Mitten in diesem Brummen kauert Imdugud, ein geflügeltes Untier, das die Allager zurückgelassen haben, gehörnt und knisternd. Die Zwillinge sehen dich an, ausnahmsweise beide zugleich."
+        ],
+        "defeat": [
+          "Ein Blitz stößt dich nicht um. Er stellt allen deinen Muskeln gleichzeitig dieselbe Frage, und du legst dich hin, um darüber nachzudenken. Imdugud scharrt auf dem Deck. Ein Zeitalter lang war das Tier mit den Maschinen allein, und du bist das Erste, was sich seither von selbst bewegt hat. Es beugt sich vor und tippt dich mit einer Hornspitze an. Dein Bein schlägt aus. Begeistert springt es zurück.",
+          "Es versucht das andere Horn. Ein Arm schnellt hoch, als wüsstest du die Antwort. Es findet die Stelle, bei der du dich aufsetzt, die, bei der du umfällst, und eine, bei der beide Fersen auf die Platten trommeln, und tippt sie der Reihe nach an, schneller und immer schneller, bis du auf dem Schiffsboden tanzt wie ein Wassertropfen in der heißen Pfanne. Es ist niemand mehr da, der sich dafür schämen könnte. Gehen ihm die Funken aus, trabt es davon, um sich neu aufzuladen, und man hört, wie es sich beeilt.",
+          "„Hör auf!“, schreit Alisaie. „Da ist niemand mehr, siehst du nicht, dass da niemand mehr ist!“ Alphinaud hat sie an beiden Armen und zieht sie rückwärts ins Licht. Hinter ihnen zuckt deine Hand und winkt zum Abschied.",
+          "Die Zwillinge reden nie darüber, und seit jenem Tag reden sie überhaupt kaum noch. Jeder denkt vom anderen, er hätte schneller sein müssen. In der Tiefe arbeiten die letzten beiden Schiffe ungestört weiter. Und Louisoix, der einst alles gab, um dieses Land zu retten, zählt seinem Herrn die Herzschläge. Sie werden kräftiger."
+        ],
+        "title": "Tanz für Imdugud",
+        "reason": "Das Tier stupste dich mit Blitzen an, um deine Glieder hüpfen zu sehen"
+      },
+      "fr": {
+        "background": [
+          "Le pire n'est pas le dragon. Le pire, c'est que Louisoix est là-dessous, en vie d'une certaine façon, et qu'il s'est donné à Bahamut. Alisaie a vu son grand-père et sait qu'elle devra peut-être l'abattre. Elle y va quand même. Cette fois, Alphinaud l'accompagne : c'est lui qui a aidé à tordre les lois du voyage éthéré jusqu'à ouvrir un passage, et il ne lui dit plus d'être prudente.",
+          "Des Griffes de Dalamud, dans le Thanalan septentrional, vous avez été projetés droit dans le ventre d'un vaisseau allagois. Deux de ces nefs nourrissent encore le dragon, et le pont de celle-ci se trouve quelque part au-dessus. Le secteur central bourdonne, et l'on dirait que chaque rivet se hérisse. Au milieu de ce bourdonnement est tapi Imdugud, une bête ailée laissée là par les Allagois, cornue, crépitante. Les jumeaux vous regardent, et pour une fois ils le font ensemble."
+        ],
+        "defeat": [
+          "La foudre ne vous renverse pas. Elle pose la même question à tous vos muscles en même temps, et vous vous allongez pour y réfléchir. Imdugud gratte le pont. Il a passé une éternité seul avec les machines, et vous êtes depuis lors la première chose qui ait bougé d'elle-même. Il se penche et vous touche du bout d'une corne. Votre jambe rue. Il bondit en arrière, ravi.",
+          "Il essaie l'autre corne. Un bras se lève d'un coup, comme si vous connaissiez la réponse. Il trouve l'endroit qui vous fait asseoir, celui qui vous fait tomber, celui qui fait tambouriner vos deux talons sur la tôle, et passe de l'un à l'autre, vite, de plus en plus vite, jusqu'à vous faire danser sur le plancher comme une goutte d'eau dans une poêle brûlante. Il n'y a plus personne à l'intérieur pour en avoir honte. Quand les étincelles viennent à manquer, il trotte au fond du pont se recharger, et on l'entend se dépêcher.",
+          "« Arrête ! crie Alisaie. Il n'y a plus personne, tu ne vois donc pas qu'il n'y a plus personne ! » Alphinaud la tient par les deux bras et l'entraîne à reculons vers la lumière. Derrière eux, votre main tressaute et leur fait au revoir.",
+          "Les jumeaux n'en parlent jamais, et depuis ce jour ils ne se parlent presque plus. Chacun pense que l'autre aurait dû être plus rapide. Dans les profondeurs, les deux derniers vaisseaux travaillent sans être dérangés. Louisoix, qui donna jadis tout pour sauver cette terre, compte pour son maître les battements de son cœur. Ils se renforcent."
+        ],
+        "title": "Une danse pour Imdugud",
+        "reason": "La bête vous piquait de sa foudre pour voir vos membres tressauter"
+      },
+      "zh": {
+        "background": [
+          "最难受的不是那条龙。最难受的是，路易索瓦就在这下面，以某种方式活着，而且已经把自己献给了巴哈姆特。阿莉塞见过了祖父，也知道自己或许不得不亲手打倒他。她还是要去。这一次，阿尔菲诺也跟来了。是他出力把以太传送的法则拧到了极限，才打开一条通进内部的路，而他也不再叮嘱妹妹小心了。",
+          "从北萨纳兰的卫月爪痕，你们被直接抛进了一艘亚拉戈拘束舰的肚子里。还在供养那条龙的船只剩两艘，这一艘的舰桥在上面某个地方。舰体中央充满低沉的嗡鸣，每颗铆钉都像是竖了起来。嗡鸣的正中，伏着亚拉戈人留下的一头带翅膀的野兽，伊姆都古德，犄角上噼啪作响。双胞胎朝你看过来，难得有这么一次，是同时的。"
+        ],
+        "defeat": [
+          "雷电不是把你推倒的。它向你全身的肌肉同时提了同一个问题，你只好躺下来慢慢想。伊姆都古德用前爪刨了刨甲板。它独自跟机器待了不知多少年，在这漫长的岁月里，你是头一个自己会动的东西。它探过身子，用角尖轻轻碰了碰你。你的腿一蹬。它高兴得往后一跳。",
+          "它换另一只角来试。你的胳膊唰地举了起来，仿佛知道答案似的。它找到了让你坐起来的地方，让你倒下去的地方，还有一处能让你两只脚跟在铁板上咚咚打鼓，于是挨个儿点过去，越点越快，直到你在船板上跳起舞来，像滴在热锅里的水珠。里头已经没有人会为此难为情了。火花快用完时，它便一溜小跑到甲板那头去重新蓄电，听得出来，它跑得很急。",
+          "“住手！”阿莉塞尖叫道，“那里面已经没有人了，你看不出来吗，已经没有人了！”阿尔菲诺死死拉住她的两条胳膊，倒退着把她往光里拖。在他们身后，你的手抽动着，像是在挥手道别。",
+          "双胞胎从不提起这件事。从那天起，他们几乎什么都不提了，各自都觉得，对方本该再快一点。地底深处，剩下的两艘拘束舰照常运转，再没人来打扰。曾为这片大地付出一切的路易索瓦，正替他的主人数着心跳。一天比一天有力。"
+        ],
+        "title": "雷兽的舞伴",
+        "reason": "雷兽用犄角点着你玩，就为看你的手脚一下一下地蹦"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503660,
+      2147503659
+    ],
+    "note": "Thornmarch (Extreme) and (Hard) - Good King Moggle Mog XII and the Mogglesguard",
+    "text": {
+      "en": {
+        "background": [
+          "Moogles tell their children of Good King Moggle Mog XII, who let down a rope from the heavens so that his people might climb to safety. It is a lovely story. The trouble is that the Mogglesguard, frightened by all that has befallen the Twelveswood, prayed over it with crystals until somebody answered.",
+          "Kuplo Kopp gave them a scolding. They took it to heart, wept, and called up something worse. The creature on the throne in Thornmarch styles himself the Great King now and has announced that all who do evil in the forest shall tremble, beginning with you. Commander Vorsaile explained the matter in Gridania with the face of a man who has toothache. Do not be deceived by the pompoms. Seven knights of the realm stand before that throne, and every one of them would die for it, kupo."
+        ],
+        "defeat": [
+          "You are beaten by a choir. That will be the part people ask about. The archer sings as he shoots, the healer undoes your work with a pirouette, and the king himself, vast and round, comes down on you from a great height, to a roll of drums. “We are victorious, kupo!” The sceptre taps you on the forehead. You do not stir. The sceptre taps harder. Then the court holds council on what is to be done with a villain who will not stand up to be banished.",
+          "Moogles deliver letters. It is what they do. They stuff you into the largest mailbag in the forest with your feet sticking out, tie it with a ribbon, and stamp the royal seal on your sole. To Gridania, with Our displeasure. Two of them fly it and drop it often. But there is not enough postage on the thing, and the Adders' Nest refuses to pay the difference. Neither does Ul'dah wish to have you. Limsa Lominsa declines in writing.",
+          "So you travel. For eleven days you go up and down Eorzea in that sack, left out in the rain on doorsteps, sat on at ferry docks, returned, forwarded, returned. Children learn to know the feet. At each stop another stamp is added to your sole, until it comes out at last on the far side: RETURN TO SENDER, KUPO.",
+          "The king has you set up in the throne room for a doorstop and dictates his next decree. Every axe in the Twelveswood is forfeit. Every cottage is to be pulled down. And Kuplo Kopp, who begged you to come, licks the stamps with the tears running down his nose."
+        ],
+        "title": "Return to Sender, Kupo",
+        "reason": "The king had you posted to Gridania, and nobody would pay the postage"
+      },
+      "ja": {
+        "background": [
+          "モーグリ族の子らは、善王モグル・モグXII世の昔話を聞いて育つ。天から綱を垂らし、民を救ったという優しい王さまの話だ。困ったことに、森の物騒さに怯えた家臣団が、クリスタルを積み上げてその昔話に祈りつづけ、とうとう返事が来てしまった。",
+          "クポロ・コップは家臣団を叱った。家臣団は深く反省して泣き、そして、もっとひどいものを呼んだ。茨の園の玉座に収まったそれは、今や「極王」を名乗り、森で悪さをする者はことごとく震え上がるがよいと宣言している。手始めに、あなたからだ。グリダニアで事情を話すボルセル大牙佐は、歯痛をこらえるような顔だった。ぼんぼりに騙されてはならない。玉座の前には七匹の騎士が並び、どの一匹も、王のためなら命を捨てる覚悟でいる。クポ。"
+        ],
+        "defeat": [
+          "合唱隊に負けたのである。あとあと人に訊かれるのは、きっとそこだろう。弓兵は歌いながら射ち、癒し手はくるりと回ってあなたの働きを帳消しにし、丸くて大きな王その人が、太鼓の連打に合わせて天から降ってきた。「勝ったクポ！」王笏が額をこつんと叩く。あなたは動かない。もう少し強く、こつん。それから宮廷では会議が開かれた。追放を申し渡そうにも、立とうとしない悪党を、どう始末すべきか。",
+          "モーグリといえば郵便である。森でいちばん大きな郵袋に詰められ、足だけがはみ出した。リボンで口を縛り、靴の裏に王家の印を押す。宛先、グリダニア。差出人の不興を添えて。二匹がかりで運んでは、よく落とした。ところが切手が足りず、双蛇党は不足分を払わないという。ウルダハも要らないという。リムサ・ロミンサからは、丁重な断り状が来た。",
+          "そうして、旅が始まった。十一日の間、袋に入ったままエオルゼアを行きつ戻りつし、雨の軒先に置かれ、渡し場で腰掛けにされ、戻され、回され、また戻された。子供たちは、あの足を見覚えてしまう。行く先々で靴の裏に判がひとつずつ増え、最後に押されたのがこれだった。「差出人に返送クポ」。",
+          "王はあなたを玉座の間の戸押さえに据え、次の勅令を口述した。森の斧はすべて没収。家はすべて取り壊し。助けてほしいとあなたに頼んだクポロ・コップは、鼻の先から涙を垂らしながら、布告に貼る切手を舐めている。"
+        ],
+        "title": "返送クポ",
+        "reason": "郵袋に詰めて送り出されたが、どの国も不足料金を払わなかった"
+      },
+      "de": {
+        "background": [
+          "Mogrys erzählen ihren Kindern von König Mogul Mog XII., der einst ein Seil vom Himmel herabließ, damit sein Volk sich retten konnte. Eine schöne Geschichte. Leider hat die Mogrygarde, verängstigt von allem, was dem Finsterwald zugestoßen ist, so lange mit Kristallen vor ihr gebetet, bis jemand geantwortet hat.",
+          "Kuplo Kopp hat ihnen die Leviten gelesen. Sie nahmen es sich zu Herzen, weinten und riefen etwas noch Schlimmeres herbei. Was nun im Dornmarsch auf dem Thron sitzt, nennt sich Großkönig und hat verkündet, dass alle Übeltäter im Wald erzittern sollen, angefangen mit dir. Vorsaile Heuloix hat dir das in Gridania mit einem Gesicht erklärt, als hätte er Zahnweh. Lass dich von den Bommeln nicht täuschen. Vor dem Thron stehen sieben Ritter, und jeder von ihnen würde dafür sterben, Kupo."
+        ],
+        "defeat": [
+          "Besiegt hat dich ein Chor. Danach wird man später fragen. Der Schütze singt beim Schießen, die Heilerin macht deine Arbeit mit einer Pirouette zunichte, und der König selbst, gewaltig und kugelrund, kommt unter Trommelwirbel aus großer Höhe auf dich herab. „Sieg, Kupo!“ Das Zepter klopft dir an die Stirn. Du rührst dich nicht. Das Zepter klopft fester. Dann berät der Hofstaat, was man mit einem Schurken macht, der zur Verbannung nicht aufstehen will.",
+          "Mogrys tragen Briefe aus, das ist nun einmal ihr Beruf. Sie stopfen dich in den größten Postsack des Waldes, die Füße schauen heraus, Schleife drum, das königliche Siegel auf die Stiefelsohle. Nach Gridania, mit allerhöchstem Missfallen. Zwei Mann fliegen den Sack und lassen ihn oft fallen. Doch er ist nicht ausreichend frankiert, und die Bruderschaft weigert sich, das Strafporto zu zahlen. Ul'dah will dich ebenso wenig. Limsa Lominsa lehnt schriftlich ab.",
+          "Also gehst du auf Reisen. Elf Tage lang fährst du in diesem Sack kreuz und quer durch Eorzea, liegst im Regen vor fremden Türen, dienst am Fähranleger als Sitzbank, wirst zurückgeschickt, nachgesandt, zurückgeschickt. Die Kinder kennen inzwischen die Füße. Bei jedem Halt kommt ein Stempel auf die Sohle, zuletzt dieser: ZURÜCK AN ABSENDER, KUPO.",
+          "Der König stellt dich als Türstopper in den Thronsaal und diktiert seinen nächsten Erlass. Jede Axt im Finsterwald wird eingezogen. Jede Hütte wird abgerissen. Und Kuplo Kopp, der dich um Hilfe gebeten hat, leckt die Marken an, während ihm die Tränen von der Nase tropfen."
+        ],
+        "title": "Zurück an Absender, Kupo",
+        "reason": "Als Paket verschickt, und keine Stadt wollte das Strafporto zahlen"
+      },
+      "fr": {
+        "background": [
+          "Les Mogs racontent à leurs petits l'histoire du bon roi Moggle Mog XII, qui laissa pendre une corde du haut du ciel pour sauver son peuple. C'est une jolie histoire. L'ennui, c'est que ses vassaux, effrayés par tout ce qui arrive à Sombrelinceul, l'ont priée à grand renfort de cristaux jusqu'à ce que quelqu'un réponde.",
+          "Kuplo Kopp leur a passé un savon. Ils l'ont pris à cœur, ont pleuré, puis ont invoqué quelque chose de pire. Ce qui siège à présent sur le trône de la Lisière de ronces se fait appeler le Grand Roi et a proclamé que tous les méchants de la forêt trembleraient, à commencer par vous. À Gridania, Vorsaile Heuloix vous a exposé l'affaire avec la mine d'un homme qui a mal aux dents. Ne vous fiez pas aux pompons. Sept chevaliers se tiennent devant ce trône, et chacun mourrait pour lui, kupo."
+        ],
+        "defeat": [
+          "C'est une chorale qui vous a battu ; voilà ce dont on vous reparlera. L'archer chante en tirant, la guérisseuse défait votre ouvrage d'une pirouette, et le roi en personne, immense et tout rond, vous tombe dessus de très haut, sur un roulement de tambour. « Victoire, kupo ! » Le sceptre vous tapote le front. Vous ne bougez pas. Le sceptre tapote plus fort. Puis la cour tient conseil : que faire d'un malfaiteur qui refuse de se lever pour être banni ?",
+          "Les Mogs portent le courrier, c'est leur métier. Ils vous fourrent dans le plus grand sac postal de la forêt, les pieds dépassant, nouent un ruban et apposent le sceau royal sur votre semelle. Pour Gridania, avec tout Notre mécontentement. Ils volent à deux pour le porter et le lâchent souvent. Mais il n'est pas assez affranchi, et les Deux Vipères refusent de payer la surtaxe. Ul'dah ne veut pas de vous non plus. Limsa Lominsa décline par écrit.",
+          "Alors vous voyagez. Onze jours durant, vous sillonnez Éorzéa dans ce sac, sous la pluie devant des portes inconnues, sous les fesses des voyageurs au débarcadère, réexpédié, retourné, réexpédié. Les enfants finissent par connaître ces pieds. Chaque étape ajoute un tampon sur la semelle, et le dernier dit : RETOUR À L'ENVOYEUR, KUPO.",
+          "Le roi vous fait caler la porte de la salle du trône et dicte son prochain édit. Toutes les haches de Sombrelinceul sont confisquées. Toutes les chaumières seront abattues. Et Kuplo Kopp, qui vous avait supplié de venir, lèche les timbres tandis que les larmes lui coulent du nez."
+        ],
+        "title": "Retour à l'envoyeur, kupo",
+        "reason": "Vous avez fini en colis, et aucune cité n'a voulu payer la surtaxe"
+      },
+      "zh": {
+        "background": [
+          "莫古力族的孩子，都是听着贤王莫古尔·莫古十二世的故事长大的。传说他从天上垂下一根绳子，救了自己的子民。故事是个好故事，麻烦在于，黑衣森林近来祸事不断，吓坏了的莫古力家臣团便堆起水晶，对着这个故事祈祷，祈祷着祈祷着，真有人答应了。",
+          "库啵洛·叩普把他们训了一顿。他们深刻反省，大哭一场，然后召出了一个更厉害的。如今坐在荆棘之园王座上的那位自封霸王，宣布要让森林里所有的坏蛋发抖，就从你开始。在格里达尼亚，沃尔赛勒向你说明情况时，脸上的表情活像牙疼。可别被那些绒球骗了。王座前站着七位骑士，每一位都甘愿为王去死，库啵。"
+        ],
+        "defeat": [
+          "打败你的是一支合唱团。日后别人要问的，大概就是这一点。弓手一边射一边唱，治疗师转个圈就让你前功尽弃，那位又大又圆的国王，则伴着一阵急鼓，从高高的天上一屁股坐了下来。“胜利了，库啵！”权杖敲敲你的脑门，你没动。权杖又敲得重了些。接着，满朝文武开了个会：一个坏蛋要被流放了，却怎么也不肯站起来，这该如何是好？",
+          "莫古力嘛，就是送信的。他们把你塞进全森林最大的邮袋，两只脚露在外头，扎上缎带，在你的靴底盖了王室大印。寄往格里达尼亚，并附上朕的不悦。两只莫古力合力抬着飞，时不时掉下来一回。可是邮票没贴够，双蛇党拒绝补那点差额。乌尔达哈也说不要。利姆萨·罗敏萨回了一封措辞客气的谢绝函。",
+          "于是你开始了旅行。整整十一天，你待在袋子里走遍了艾欧泽亚，淋着雨躺在别人家门口，在渡口给人当凳子坐，退回，转寄，再退回。孩子们都认得那两只脚了。每到一站，靴底便多一个戳，最后盖上去的那个写着：退回寄件人，库啵。",
+          "国王拿你抵住了王座厅的大门，接着口授下一道圣旨：森林里的斧头一律没收，房屋一律拆除。当初求你来帮忙的库啵洛·叩普，正一张一张地舔着布告上的邮票，眼泪顺着鼻尖往下滴。"
+        ],
+        "title": "退回寄件人，库啵",
+        "reason": "被装进邮袋寄遍三国，哪一国都不肯补那点邮资"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503666,
+      2147503665
+    ],
+    "note": "the Whorleater (Extreme) and (Hard) - Leviathan",
+    "text": {
+      "en": {
+        "background": [
+          "The Sahagin mourned their god for about as long as it takes a tide to turn. Then they did as the Ascians had taught them, with blood and with crystals, and Leviathan is in the sea again, bigger than any wave the Maelstrom has charts for.",
+          "In Limsa Lominsa they know what that means. One great surge, and the lower decks are gone, the fishers first. So the Maelstrom sends out the Whorleater once more: two hulls lashed together, stuffed with corrupted crystals that blunt the water's force, and between the hulls a strip of deck hardly wide enough for a brawl. Sergeant Styrnlona saw you off at the Moraby Drydocks, shouting over the wind. The towing ship has cut its line and is running for home. The sea around you has gone perfectly smooth, and something under it is swimming in circles."
+        ],
+        "defeat": [
+          "He goes under, the deck leans, and you are still looking to port when he comes up to starboard. The blow carries you off the planks in a wall of green water. You do not land. A fin the size of a mainsail sends you back the other way. For a while the Lord of the Whorl amuses himself by passing you over the Whorleater and beneath it, over and beneath, as a juggler shows off a single ball, and at every turn the Sahagin in the swell smack the water with their spears.",
+          "Then he sinks the ship, and forgets you. The sea does not. It takes you up to Limsa on the evening flood and lays you on the steps of the lower decks with weed in your hair and a crab in your collar. The ebb fetches you away. The flood brings you back. After the third day the dockhands have a pole set aside for you. “Mornin', champion,” they say, and shove you off before the fishwives come. Somebody has had the belt, somebody else the boots, and a limpet has settled on your shoulder plate for good.",
+          "Nobody laughs on the fifth morning, because on the fifth morning the ebb goes out and does not stop. The harbor lies bare to the mud. The boats lean over on their keels. Bells begin on every tower, and people run uphill with whatever they were holding.",
+          "You are the first thing the great wave brings. It carries you in over the breakwater, over the docks and the fish market, high as a figure on a float, and sets you down, at last, on the roof of Maelstrom Command. From there you would have an excellent view. There is nothing below it anymore but the sea."
+        ],
+        "title": "In with the Tide",
+        "reason": "Leviathan juggled you overboard, and every tide washed you back to Limsa"
+      },
+      "ja": {
+        "background": [
+          "サハギン族が神の死を嘆いたのは、潮がひとつ変わるまでの間だけだった。それからアシエンに教わったとおり、血とクリスタルを捧げ、水神はふたたび海にいる。黒渦団のどの海図にもない、大波より大きな姿で。",
+          "それが何を意味するか、リムサ・ロミンサの者なら知っている。大海嘯がひとつ来れば、下甲板層は漁師の家から順に消える。だから黒渦団は、もう一度あの双胴船を出した。二隻の船体を縛り合わせ、水の力を鈍らせる偏属性クリスタルを腹いっぱいに詰めた船だ。船体の間に渡した甲板は、喧嘩をするにも狭い。モラビー造船廠では、スティルンロナ甲曹長が風に負けない声で見送ってくれた。曳航船はもう綱を切り、港へ逃げ帰っている。周りの海は、鏡のように凪いだ。その下で、何かが輪を描いて泳いでいる。"
+        ],
+        "defeat": [
+          "水神が潜り、甲板が傾いだ。左舷を見ていたあなたの右から、それは上がってくる。緑の水壁に攫われ、体が板を離れた。落ちはしなかった。主帆ほどもある鰭が、反対側へ打ち返したのだ。船の上を越え、下をくぐり、また上を越え、下をくぐる。曲芸師がたったひとつの玉を見せびらかすような遊びが、しばらく続いた。ひと巡りするたびに、波間のサハギンたちが槍で水面を叩いて囃した。",
+          "やがて船を沈めると、水神はあなたを忘れた。海のほうは忘れない。夕方の上げ潮に乗せてリムサまで運び、下甲板層の石段に、髪に海藻を絡ませ、襟に蟹を入れて横たえた。引き潮が取りに来る。上げ潮が返しに来る。三日も経つと、港の人足はあなた専用の竿を用意していた。「おはよう、英雄さん」。魚売りの女たちが来る前に、そう言って沖へ押し戻す。帯は誰かが、靴は別の誰かがもらい、肩当てには笠貝がひとつ、すっかり腰を落ち着けた。",
+          "五日目の朝は、誰も笑わなかった。潮が引いて、引いて、止まらなかったからだ。港は泥の底まで剥き出しになり、小舟が竜骨を見せて倒れる。すべての塔で鐘が鳴りだし、人々は手にしていたものを持ったまま、坂の上へ走った。",
+          "大波が真っ先に運んできたのは、あなただった。防波堤を越え、桟橋を越え、魚市場を越え、山車の人形のように高々と掲げて、黒渦団の司令部の屋根の上に、ようやく下ろしてくれる。眺めは素晴らしいはずだ。その下にはもう、海しかない。"
+        ],
+        "title": "潮の忘れ物",
+        "reason": "水神に船ごと弄ばれ、満ち潮のたびにリムサの港へ打ち上げられた"
+      },
+      "de": {
+        "background": [
+          "Die Sahagin haben um ihren Gott ungefähr so lange getrauert, wie eine Tide zum Kippen braucht. Dann taten sie, was die Ascians sie gelehrt hatten, mit Blut und mit Kristallen, und nun ist Leviathan wieder im Meer, größer als jede Welle, für die der Mahlstrom Karten hat.",
+          "In Limsa Lominsa weiß man, was das heißt. Eine einzige große Flut, und die Unteren Decks sind fort, die Fischer zuerst. Also schickt der Mahlstrom noch einmal den Wogenbrecher hinaus: zwei zusammengezurrte Rümpfe voll verderbter Kristalle, die dem Wasser die Kraft nehmen, und dazwischen ein Streifen Deck, kaum breit genug für eine Prügelei. An den Moraby-Trockendocks hat dich Styrnlona gegen den Wind verabschiedet. Das Schleppschiff hat die Leine gekappt und flieht nach Hause. Das Meer ringsum ist spiegelglatt geworden, und darunter zieht etwas seine Kreise."
+        ],
+        "defeat": [
+          "Er taucht, das Deck kippt, und du schaust noch nach Backbord, als er an Steuerbord heraufkommt. Eine Wand aus grünem Wasser reißt dich von den Planken. Du landest nicht. Eine Flosse, groß wie ein Hauptsegel, schlägt dich zurück. Eine Weile vertreibt sich der Herr der Wogen die Zeit damit, dich über den Wogenbrecher zu werfen und unter ihm durch, drüber und drunter, wie ein Jongleur, der mit einem einzigen Ball angibt. Bei jeder Runde klatschen die Sahagin in der Dünung mit den Speeren aufs Wasser.",
+          "Dann versenkt er das Schiff und vergisst dich. Das Meer vergisst dich nicht. Mit der Abendflut trägt es dich nach Limsa und legt dich auf die Stufen der Unteren Decks, Tang im Haar, eine Krabbe im Kragen. Die Ebbe holt dich ab. Die Flut bringt dich zurück. Nach dem dritten Tag haben die Hafenarbeiter eine eigene Stange für dich. „Morgen, Champion“, sagen sie und schieben dich fort, bevor die Fischfrauen kommen. Den Gürtel hat einer genommen, die Stiefel ein anderer, und auf deinem Schulterstück ist eine Napfschnecke heimisch geworden.",
+          "Am fünften Morgen lacht niemand, denn am fünften Morgen geht das Wasser hinaus und hört nicht auf damit. Der Hafen liegt trocken bis auf den Schlamm. Die Boote kippen auf die Seite. Von allen Türmen läutet es, und die Leute rennen bergauf, mit dem, was sie gerade in der Hand hatten.",
+          "Das Erste, was die große Welle bringt, bist du. Hoch wie eine Figur auf einem Festwagen trägt sie dich über die Mole, über die Anleger, über den Fischmarkt und setzt dich endlich ab, auf dem Dach des Flottenkommandos. Die Aussicht wäre großartig. Darunter ist nur noch Meer."
+        ],
+        "title": "Mit der Flut zurück",
+        "reason": "Leviathan spielte mit dir Ball, und jede Flut spülte dich zurück nach Limsa"
+      },
+      "fr": {
+        "background": [
+          "Les Sahuagins ont pleuré leur dieu le temps que la marée se renverse. Puis ils ont suivi les leçons des Asciens, avec du sang et des cristaux, et Léviathan est de nouveau dans la mer, plus grand que toutes les vagues portées sur les cartes du Maelstrom.",
+          "À Limsa Lominsa, on sait ce que cela signifie. Une seule grande lame, et l'Entrepont disparaît, en commençant par les pêcheurs. Le Maelstrom fait donc ressortir le Briseur de marées : deux coques arrimées l'une à l'autre, bourrées de cristaux corrompus qui émoussent la force de l'eau, et entre elles une bande de pont à peine assez large pour une rixe. Au chantier naval de Moraby, Styrnlona vous a salué en criant contre le vent. Le remorqueur a tranché l'amarre et file vers la côte. Autour de vous, la mer est devenue parfaitement lisse, et quelque chose y nage en rond."
+        ],
+        "defeat": [
+          "Il plonge, le pont penche, et vous regardez encore à bâbord quand il surgit à tribord. Un mur d'eau verte vous arrache aux planches. Vous ne retombez pas. Une nageoire grande comme une grand-voile vous renvoie de l'autre côté. Pendant un moment, le Seigneur des tourbillons s'amuse à vous faire passer au-dessus du navire, puis au-dessous, puis au-dessus, comme un jongleur fier de sa seule balle, et à chaque tour les Sahuagins, dans la houle, frappent l'eau de leurs lances.",
+          "Ensuite il coule le bateau et vous oublie. La mer, elle, n'oublie pas. Le flot du soir vous ramène à Limsa et vous couche sur les marches de l'Entrepont, des algues dans les cheveux, un crabe dans le col. Le jusant vient vous reprendre. Le flot vous rapporte. Au bout de trois jours, les dockers ont une perche rien que pour vous. « Bonjour, champion », disent-ils, et ils vous repoussent au large avant l'arrivée des poissonnières. Quelqu'un a eu la ceinture, un autre les bottes, et une patelle s'est installée à demeure sur votre épaulière.",
+          "Le cinquième matin, personne ne rit, car le cinquième matin la mer se retire et ne s'arrête plus. Le port est à sec jusqu'à la vase. Les barques se couchent sur le flanc. Les cloches s'ébranlent à toutes les tours, et les gens courent vers les hauteurs avec ce qu'ils avaient en main.",
+          "La première chose qu'apporte la grande vague, c'est vous. Elle vous fait passer la digue, les quais, le marché aux poissons, bien haut, comme une figure de char, et vous dépose enfin sur le toit du quartier général du Maelstrom. De là, la vue serait superbe. En dessous, il n'y a plus que la mer."
+        ],
+        "title": "Au gré des marées",
+        "reason": "Léviathan a jonglé avec vous, et chaque marée vous a rendu à Limsa"
+      },
+      "zh": {
+        "background": [
+          "鱼人族为他们的神哀悼的时间，大约跟一次潮水转向差不多长。随后他们便照着无影教的法子，献上鲜血和水晶，于是利维亚桑又回到了海里，比黑涡团任何一张海图上标过的浪都大。",
+          "利姆萨·罗敏萨的人都明白这意味着什么。只要一场大海啸，下层甲板便没了，最先没的是渔民家。所以黑涡团再次派出了那艘双体船：两具船壳捆在一起，船舱里塞满能削弱水势的偏属性水晶，中间那条甲板窄得连打群架都嫌挤。在莫拉比造船厂，修缇恩隆纳顶着大风，扯着嗓子给你们送行。拖船已经砍断缆绳，掉头往回跑了。四周的海面忽然平得像镜子，底下有什么东西，正一圈一圈地游着。"
+        ],
+        "defeat": [
+          "水神一潜，甲板一歪，你还望着左舷，它已经从右舷冒了出来。一堵绿色的水墙把你卷离了船板。你没有落下来，一片主帆那么大的鳍又把你拍了回去。有好一阵子，水神就这样自得其乐：让你从船顶上飞过去，再从船底下钻回来，上面一趟，下面一趟，像个杂耍艺人在炫耀他唯一的一只球。每转一轮，浪里的鱼人们便用长枪拍打水面喝彩。",
+          "后来它弄沉了船，也就把你忘了。大海却没有忘。晚上涨潮时，海水把你送回利姆萨，搁在下层甲板的石阶上，头发里缠着海草，领子里夹着螃蟹。退潮把你领走，涨潮又把你送回。三天下来，码头工人专门给你备了一根竿子。“早啊，大英雄。”他们说着，赶在鱼贩子出摊之前把你顶回海里。腰带有人拿了，靴子也有人拿了，一只帽贝在你的肩甲上安了家，不打算走了。",
+          "第五天早上，没有人笑得出来，因为那天的潮水退啊退啊，怎么也不停。港口一直露到了泥底，小船一条条歪倒在地上。所有塔楼的钟都响了起来，人们手里原本拿着什么，就拿着什么往高处跑。",
+          "巨浪最先送来的，是你。它像抬着花车上的人偶一样，把你高高举过防波堤，举过栈桥，举过鱼市，最后总算放了下来，放在黑涡团军令部的屋顶上。从那里望出去，景色本该极好。只是底下除了海，什么也没有了。"
+        ],
+        "title": "随潮水而来",
+        "reason": "被水神当球抛了半天，又随着每次涨潮漂回利姆萨的码头"
+      }
+    }
+  }
+]

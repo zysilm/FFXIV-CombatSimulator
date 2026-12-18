@@ -1,0 +1,570 @@
+[
+  {
+    "battles": [2147503725, 2147503726],
+    "note": "the Mothercrystal / the Minstrel's Ballad: Hydaelyn's Call - Hydaelyn. She tests, she does not hate: defeat is disgrace.",
+    "text": {
+      "en": {
+        "background": [
+          "She has been calling you since the first day of your journey. Hear, feel, think. You have followed that voice over battlefields and oceans and to other worlds, and now, at the very bottom of the aetherial sea, you stand before the one it belongs to. Hydaelyn is smaller than you imagined, and much more tired, and she greets you by name.",
+          "There are two ways, she says. The moon was built as a ship, and it can carry your people away from the dying star. Or you can go to the edge of the universe, where Meteion nests, and answer despair to its face. But she has seen how men break, and she will not send you out there on hope alone. So she rises, shield and blade of light in hand, and asks you to show her that you are strong enough to be allowed to try."
+        ],
+        "defeat": [
+          "She does not mock you. You wait for it, and it would help. Light comes down on you like surf, and each time you are on your knees she lowers her blade and gives you time. “Once more, my child.” You get up. “Once more.” The Scions cannot look. She counts nothing and reproaches you with nothing, and after the ninth time she says, very softly, that it is enough, as one says it to a small child who insists on carrying the bucket.",
+          "She has you taken home. The light itself bears you up the long shaft into Labyrinthos, stretched out flat, hands folded, boots side by side, and puts you down at the feet of Fourchenault and half the Forum, who have been waiting there with sharpened pens. Nobody laughs. Somebody coughs. A Loporrit bends over you, checks a long list, ties a paper tag to your bootlace, and pats your knee. It has a cabin number on it, and a carrot.",
+          "For that is what it means. There will be no journey to the edge of the universe. They carry you aboard the moon past the whole of mankind standing in line with its bundles, and the line, having been told about you for years, has a good long look. From the window you can watch the world you were meant to save grow dark, town after town. On the first evening there is a concert. They have kept a seat for you in the front row, next to the children."
+        ],
+        "title": "Passenger With a Paper Tag",
+        "reason": "Hydaelyn gave you nine chances, then sent you up to the ark with the rest"
+      },
+      "ja": {
+        "background": [
+          "旅の最初の日から、彼女は呼び続けていた。聞いて、感じて、考えて、と。その声を追って戦場を越え、海を越え、別の世界まで渡り、いまあなたは星海の底の底で、声の主の前に立っている。ハイデリンは思っていたより小さく、はるかに疲れて見えた。そして、あなたを名前で呼んだ。",
+          "道はふたつある、と彼女は言う。月は船として造られた。滅びゆく星から、人々を乗せて逃げることができる。あるいは、メーティオンの巣がある宇宙の果てへ赴き、絶望に面と向かって答えを返すか。けれど彼女は、人の心が折れるさまを見すぎてきた。望みだけを持たせて送り出すつもりはない。だから光の盾と剣を手に立ち上がり、挑むに足る強さを見せてほしいと、あなたに求めるのだ。"
+        ],
+        "defeat": [
+          "嘲ってはくれなかった。いっそ嘲られたほうが楽なのに。光が波濤のように落ちてきて、膝をつくたび、彼女は剣を下げて待ってくれる。「さあ、もう一度」。立つ。「もう一度」。暁の仲間たちは、見ていられずに目を伏せた。数えもせず、責めもせず、九度目のあと、彼女はごく静かに、もう十分です、と言った。どうしても水桶を自分で運ぶと言い張る幼子に、そう言い聞かせるように。",
+          "そして、家まで送らせた。光そのものがあなたを横たえ、手を組ませ、靴を揃えて、長い縦穴をラヴィリンソスまで運び上げる。降ろされたのは、筆を削って待っていたフルシュノと議員たちの足元だった。誰も笑わない。誰かが咳払いをした。レポリットがひとり屈み込み、長い名簿を確かめ、あなたの靴紐に紙の札を結びつけて、膝をぽんと叩く。札には船室の番号と、人参の絵が描いてあった。",
+          "つまりは、そういうことだ。宇宙の果てへの旅はもうない。荷物を抱えて月への列に並ぶ全人類の横を、あなたは担がれていく。英雄の話を何年も聞かされてきた列は、この機会にじっくりと見物した。船窓からは、救うはずだった世界の灯が、町ひとつずつ消えていくのが見える。最初の晩には演奏会がある。あなたの席は、最前列に取ってあった。子供たちの隣に。"
+        ],
+        "title": "荷札つきの乗客",
+        "reason": "九度も立たせてもらった末に、ハイデリンの手で避難船へ送り返された"
+      },
+      "de": {
+        "background": [
+          "Seit dem ersten Tag deiner Reise ruft sie dich. Höre, fühle, denke. Dieser Stimme bist du über Schlachtfelder und Meere und in andere Welten gefolgt, und nun stehst du am tiefsten Punkt des Sternengrunds vor der, der sie gehört. Hydaelyn ist kleiner, als du gedacht hast, und viel müder, und sie begrüßt dich mit deinem Namen.",
+          "Es gebe zwei Wege, sagt sie. Der Mond wurde als Schiff gebaut und kann die Menschen von dem sterbenden Stern forttragen. Oder du gehst an den Rand des Universums, wo Meteion nistet, und gibst der Verzweiflung ins Gesicht eine Antwort. Doch sie hat gesehen, wie Menschen zerbrechen, und wird dich nicht nur mit Hoffnung im Gepäck dorthin schicken. Also erhebt sie sich, Schild und Klinge aus Licht in den Händen, und bittet dich, ihr zu zeigen, dass du stark genug bist, es auch nur zu versuchen."
+        ],
+        "defeat": [
+          "Sie verspottet dich nicht. Du wartest darauf, es würde helfen. Das Licht stürzt auf dich herab wie Brandung, und jedes Mal, wenn du auf den Knien liegst, senkt sie die Klinge und lässt dir Zeit. „Noch einmal, mein Kind.“ Du stehst auf. „Noch einmal.“ Deine Gefährten können nicht hinsehen. Sie zählt nicht mit und wirft dir nichts vor, und nach dem neunten Mal sagt sie ganz leise, dass es genug sei, so wie man es zu einem Kleinkind sagt, das unbedingt den Eimer tragen will.",
+          "Sie lässt dich nach Hause bringen. Das Licht selbst trägt dich den langen Schacht hinauf ins Labyrinthos, ausgestreckt, die Hände gefaltet, die Stiefel ordentlich nebeneinander, und legt dich Fourchenault und dem halben Rat vor die Füße, die mit gespitzten Federn gewartet haben. Niemand lacht. Jemand hüstelt. Ein Loporrit beugt sich über dich, geht eine lange Liste durch, bindet dir einen Papieranhänger an den Schnürsenkel und tätschelt dir das Knie. Darauf stehen eine Kabinennummer und eine Karotte.",
+          "Denn genau das heißt es. Eine Reise an den Rand des Universums wird es nicht geben. Man trägt dich auf den Mond, vorbei an der gesamten Menschheit, die mit ihren Bündeln Schlange steht, und da man ihr jahrelang von dir erzählt hat, sieht die Schlange sehr genau hin. Durchs Fenster kannst du verfolgen, wie die Welt, die du retten solltest, Stadt um Stadt dunkel wird. Am ersten Abend gibt es ein Konzert. Man hat dir einen Platz in der ersten Reihe freigehalten, neben den Kindern."
+        ],
+        "title": "Fahrgast mit Anhänger",
+        "reason": "Neunmal ließ Hydaelyn dich aufstehen, dann schickte sie dich zur Arche"
+      },
+      "fr": {
+        "background": [
+          "Elle vous appelle depuis le premier jour de votre voyage. Écoute, ressens, pense. Vous avez suivi cette voix par-delà les champs de bataille, les mers et les mondes, et vous voici, au plus profond de la Mer des étoiles, devant celle à qui elle appartient. Hydaelyn est plus petite que vous ne l'imaginiez, et bien plus lasse, et elle vous salue par votre nom.",
+          "Il y a deux voies, dit-elle. La lune fut bâtie comme un navire et peut emporter votre peuple loin de l'astre mourant. Ou bien vous pouvez aller au bord de l'univers, où niche Météion, et répondre en face au désespoir. Mais elle a trop vu les hommes se briser pour vous y envoyer avec l'espoir pour seul bagage. Elle se lève donc, bouclier et lame de lumière en main, et vous demande de lui montrer que vous avez la force d'essayer."
+        ],
+        "defeat": [
+          "Elle ne se moque pas. Vous attendez que cela vienne, et cela aiderait. La lumière s'abat sur vous comme un ressac, et chaque fois que vos genoux touchent le sol, elle abaisse sa lame et vous laisse le temps. « Encore une fois, mon enfant. » Vous vous relevez. « Encore une fois. » Vos compagnons détournent les yeux. Elle ne compte pas, ne reproche rien, et après la neuvième fois, elle dit tout bas que cela suffit, comme on le dit au tout-petit qui tient à porter le seau.",
+          "Elle vous fait ramener chez vous. La lumière elle-même vous remonte par le long puits jusqu'au Labyrinthos, à plat, mains croisées, bottes bien parallèles, et vous dépose aux pieds de Fourchenault et de la moitié du Conseil, qui attendaient, plume taillée. Personne ne rit. Quelqu'un toussote. Un Loporrite se penche, consulte une longue liste, noue une étiquette à votre lacet et vous tapote le genou. On y lit un numéro de cabine, à côté d'une carotte.",
+          "Car c'est bien de cela qu'il s'agit. Il n'y aura pas de voyage au bord de l'univers. On vous porte à bord de la lune en longeant l'humanité entière, qui fait la queue avec ses ballots, et la queue, à qui l'on parle de vous depuis des années, prend le temps de bien regarder. Par le hublot, vous pouvez voir s'éteindre, ville après ville, le monde que vous deviez sauver. Le premier soir, il y a un concert. On vous a gardé une place au premier rang, à côté des enfants."
+        ],
+        "title": "Bagage étiqueté",
+        "reason": "Neuf fois Hydaelyn vous a laissé vous relever, puis renvoyé vers l'arche"
+      },
+      "zh": {
+        "background": [
+          "从你启程的第一天起，她就一直在呼唤你。去听，去感受，去思考。你循着这个声音走过战场，渡过大海，去过别的世界，如今终于在星海最深最深的地方，站到了声音的主人面前。海德林比你想象的要小，也疲惫得多。她叫出了你的名字。",
+          "她说，有两条路。月球本就是当成船来造的，可以载着人们离开这颗将死的星球；或者，你可以前往宇宙的尽头，到梅蒂恩的巢里去，当面回答绝望。可是她见过太多人是怎么垮掉的，不肯让你只揣着一份希望就上路。于是她站起身来，手持光之盾与剑，请你让她看看，你有没有强到可以去试一试的地步。"
+        ],
+        "defeat": [
+          "她没有嘲笑你。你一直在等她嘲笑，那样反倒好受些。光像海浪一样劈头盖脸地砸下来，每次你跪倒在地，她就垂下剑，给你时间。“再来一次吧，孩子。”你站起来。“再来一次。”拂晓的同伴们都不忍心看。她不计数，也不责备。到第九次之后，她非常轻地说，够了，那口气，就像在哄一个非要自己提水桶的小娃娃。",
+          "她让人送你回家。光亲自托着你，沿着长长的竖井升回迷津，把你放得平平整整，双手交叠，靴子并齐，搁在富尔什诺和半个议会的脚边，他们早已削好了笔等在那里。没有人笑。有人咳了一声。一只兔兔族弯下腰，对了对长长的名单，把一张纸签系在你的鞋带上，又拍了拍你的膝盖。纸签上写着舱房号码，旁边画了根胡萝卜。",
+          "没错，就是这个意思。再也不会有什么前往宇宙尽头的旅程了。全人类背着包袱排队登月，你被人抬着从队伍旁边经过。这支队伍听了你好多年的故事，趁这机会看了个仔细。从舷窗望出去，你可以看着那个本该由你拯救的世界，一座城一座城地暗下去。第一天晚上有音乐会。他们在最前排给你留了个位子，就挨着孩子们。"
+        ],
+        "title": "系着行李签的乘客",
+        "reason": "海德林让你站起来九次，最后温柔地把你送上了逃难的船"
+      }
+    }
+  },
+  {
+    "battles": [2147488712],
+    "note": "Generational Bonding (Hildibrand) - Suprae-Lugae, in the Tower of Babil",
+    "text": {
+      "en": {
+        "background": [
+          "It was going to be a quiet day of hunting for PuPu's lost friend and his flying saucer. Then a young man smelling strongly of cheese came running through the snow: Nashu Mhakaracca has been kidnapped! The culprit is Doctor Lugae, whose mortal remains you have by now scattered over a good part of Garlemald. He wants you, in person, at the magitek servicing facility in the Tower of Babil.",
+          "He gets Hildibrand instead, and Godbert, who did not read the note to the end. While father and son disarm the hired thugs, the doctor reveals what he has built this time: a new and improved body, several fulms taller than the last, with his own head on top of it and a great deal of piping. He calls himself Suprae-Lugae. Nashu is asleep in the corner. She seems comfortable."
+        ],
+        "defeat": [
+          "“Wee hee hee! Beaten by a head! Say it! Say, I was beaten by a head!” You cannot say it, because Suprae-Lugae is sitting on you. He gets up, steam hissing from every joint, and sits down again, to be sure. Hildibrand, who leapt to your rescue with a ringing cry, has gone through the ceiling, and only his legs are still taking part in the fight. Godbert was called away by a customer.",
+          "The doctor is a scientist, and this must be documented. He props you on a crate, sets a dented funnel on your head, and has his one remaining thug draw the two of you from three sides. He is never satisfied with his nose. Then the machines are tested on you, for science: the boot stretcher, the automatic moustache waxer, the catapult. The catapult, it turns out, works best of all. It had been calibrated for Radz-at-Han, and it is out by only a few yalms.",
+          "You come down on Delion's desk on the day of going to press. By evening hawkers are shouting it through the bazaar: HERO LOSES TO HEAD, with a drawing, page one, reprint by popular demand. Children play it in the alleys. Nobody wants to be you. The saucer is never found, PuPu goes on waiting by himself, and when Nashu finally wakes she yawns, reads the paper, and asks whether that poor person with the funnel has any family."
+        ],
+        "title": "Hero Loses to Head",
+        "reason": "Suprae-Lugae sat on you, drew you, and catapulted you onto the front page"
+      },
+      "ja": {
+        "background": [
+          "コヨコヨの行方知れずの仲間と空飛ぶ円盤を捜す、のどかな一日になるはずだった。そこへ、やけにチーズ臭い若者が雪の中を駆けてくる。ナシュ・マカラッカがさらわれた！　犯人はルゲイエ博士。これまでにあなたたちが、ガレマルドのかなりの範囲へばら撒いてきた男である。バブイルの塔の魔導整備庫まで、あなた本人が来い、というのが要求だった。",
+          "だが先に着いたのは、ヒルディブランドと、伝言を最後まで聞かなかったゴッドベルトだった。雇われの荒くれどもを親子が景気よく片づけていく間に、博士は今回の発明を披露する。前のものより数ヤルム高い、改良された新しい体。てっぺんに自分の頭を載せ、あとはほとんど配管である。その名もスーパールゲイエ。ナシュは隅で眠っている。寝心地は悪くなさそうだ。"
+        ],
+        "defeat": [
+          "「ヒャヒャヒャ！　頭ひとつに負けた！　言ってみろ、頭ひとつに負けましたと！」言えない。スーパールゲイエが、あなたの上に座っているからだ。関節という関節から蒸気を噴いて立ち上がり、念のためもう一度座った。高らかな叫びとともに助けに跳んだヒルディブランドは天井を突き抜け、今も戦いに参加しているのは両脚だけである。ゴッドベルトは、客に呼ばれて帰った。",
+          "博士は科学者である。記録は残さねばならない。あなたを木箱に立てかけ、へこんだ漏斗を頭にかぶせ、ひとりだけ残った手下に、並んだ姿を三方向から写生させた。何度描かせても、自分の鼻が気に入らないらしい。それから科学のため、発明品が次々とあなたで試される。長靴伸ばし機。自動髭整え機。投石機。いちばん出来がよかったのは投石機だ。狙いはラザハンで、誤差は数ヤルムしかなかった。",
+          "落ちた先は、締め切り当日のデリオンの机の上だった。夕方には売り子がバザール中に声を張り上げている。『オカルトファン』号外、英雄、頭に敗れる！　挿絵つき、好評につき増刷。路地では子供たちがその場面を演じて遊んだが、あなたの役だけは誰もやりたがらない。円盤はとうとう見つからず、コヨコヨはひとりで待ち続けた。ようやく目を覚ましたナシュは、あくびをして紙面を読み、この漏斗の人にはご家族がいらっしゃるんですか、と尋ねた。"
+        ],
+        "title": "英雄、頭に敗れる",
+        "reason": "スーパールゲイエに座られ、写生され、投石機で一面記事へ飛ばされた"
+      },
+      "de": {
+        "background": [
+          "Es sollte ein ruhiger Tag werden, auf der Suche nach Koyo-Koyos verschollenem Freund und dessen fliegender Untertasse. Dann kam ein junger Mann durch den Schnee gerannt, der stark nach Käse roch: Nashu Mhakaracca ist entführt! Der Täter heißt Doktor Lugae, und seine sterblichen Überreste habt ihr inzwischen über halb Garlemald verteilt. Er verlangt dich, und zwar persönlich, in der Magitek-Wartungseinrichtung im Turm von Babil.",
+          "Er bekommt Hildibrand, dazu Godbert, der sich die Nachricht nicht bis zum Ende angehört hat. Während Vater und Sohn gut gelaunt die gemieteten Schläger abräumen, enthüllt der Doktor, was er diesmal gebaut hat: einen neuen, verbesserten Körper, mehrere Fulm höher als der letzte, obenauf sein eigener Kopf und ringsum sehr viele Rohre. Er nennt sich Suprae-Lugae. Nashu schläft in der Ecke. Sie scheint es bequem zu haben."
+        ],
+        "defeat": [
+          "„Hehehe! Von einem Kopf besiegt! Sag es! Sag: Ein Kopf hat mich besiegt!“ Du kannst es nicht sagen, denn Suprae-Lugae sitzt auf dir. Er steht auf, Dampf zischt aus allen Gelenken, und er setzt sich sicherheitshalber noch einmal. Hildibrand, der dir mit einem schallenden Schrei zu Hilfe sprang, steckt in der Decke, nur seine Beine nehmen noch am Kampf teil. Godbert musste weg, ein Kunde.",
+          "Der Doktor ist Wissenschaftler, so etwas gehört dokumentiert. Er lehnt dich an eine Kiste, setzt dir einen verbeulten Trichter auf und lässt euch beide vom letzten verbliebenen Schläger von drei Seiten zeichnen. Mit seiner Nase ist er nie zufrieden. Dann werden an dir die Maschinen erprobt, der Forschung zuliebe: der Stiefelweiter, der automatische Schnurrbartwichser, das Katapult. Am besten funktioniert das Katapult. Es war auf Radz-at-Han eingestellt und liegt nur ein paar Yalm daneben.",
+          "Du landest auf Delions Schreibtisch, am Tag des Redaktionsschlusses. Abends brüllen es die Zeitungsjungen durch den Basar: HELD VERLIERT GEGEN KOPF, der „Okkultist“ mit Zeichnung auf Seite eins, Nachdruck wegen großer Nachfrage. Kinder spielen es in den Gassen nach. Niemand will du sein. Die Untertasse wird nie gefunden, Koyo-Koyo wartet allein weiter, und als Nashu endlich aufwacht, gähnt sie, liest die Zeitung und fragt, ob dieser arme Mensch mit dem Trichter Familie hat."
+        ],
+        "title": "Besiegt von einem Kopf",
+        "reason": "Suprae-Lugae saß auf dir und schoss dich per Katapult auf die Titelseite"
+      },
+      "fr": {
+        "background": [
+          "La journée s'annonçait paisible : chercher l'ami disparu de Koyo K et sa soucoupe volante. Puis un jeune homme qui sentait fort le fromage est arrivé en courant dans la neige : Nashu Mhakaracca a été enlevée ! Le coupable est le docteur Lugae, dont vous avez déjà éparpillé les restes sur une bonne partie de Garlemald. Il vous réclame en personne à l'entrepôt de maintenance magitek de la Tour de Babil.",
+          "À votre place, il reçoit d'abord Hildibrand, ainsi que Godbert, qui n'a pas écouté le message jusqu'au bout. Pendant que le père et le fils expédient gaiement les gros bras à gages, le docteur dévoile sa dernière œuvre : un corps neuf, amélioré, plus haut que le précédent de plusieurs fulms, avec sa propre tête au sommet et énormément de tuyauterie. Il se fait appeler Super Lugae. Nashu dort dans un coin. Elle a l'air bien installée."
+        ],
+        "defeat": [
+          "« Hé hé hé ! Une tête ! Tu as perdu contre une tête ! Dis-le ! Dis : j'ai perdu contre une tête ! » Vous ne pouvez pas le dire, Super Lugae est assis sur vous. Il se lève, la vapeur sifflant par toutes ses jointures, et se rassied, par acquit de conscience. Hildibrand, qui a bondi à votre secours dans un cri retentissant, a traversé le plafond, et seules ses jambes prennent encore part au combat. Godbert a dû partir : un client.",
+          "Le docteur est un savant, et cela mérite d'être documenté. Il vous cale contre une caisse, vous coiffe d'un entonnoir cabossé et fait dessiner la scène sous trois angles par le seul gros bras qui lui reste. Son nez ne lui convient jamais. Puis, pour la science, il essaie ses machines sur vous : l'élargisseur de bottes, la cireuse à moustache automatique, la catapulte. C'est la catapulte qui marche le mieux. Elle était réglée sur Radz-at-Han et ne se trompe que de quelques yalms.",
+          "Vous atterrissez sur le bureau de Delion, le jour du bouclage. Le soir même, on s'égosille dans tout le bazar : UNE TÊTE TERRASSE L'ESPOIR DU MONDE, L'Occultophile, dessin en une, réimpression à la demande générale. Les enfants rejouent la scène dans les ruelles. Personne ne veut faire votre rôle. La soucoupe ne sera jamais retrouvée, Koyo K continue d'attendre tout seul, et quand Nashu s'éveille enfin, elle bâille, lit le journal et demande si la pauvre personne à l'entonnoir a de la famille."
+        ],
+        "title": "Une tête de trop",
+        "reason": "Super Lugae s'est assis sur vous, puis vous a catapulté à la une"
+      },
+      "zh": {
+        "background": [
+          "今天本来该是清闲的一天，帮可幽可幽找找失踪的同伴和他的飞碟就好。谁知一个浑身奶酪味的年轻人踏着雪狂奔而来：娜修·玛卡拉卡被绑架了！主谋是卢格博士，此人的残骸早就被你们撒遍了小半个加雷马。他指名道姓，要你亲自到巴别塔的魔导整备库去。",
+          "结果先等来的是希尔迪布兰德，还有没把口信听完的戈德伯特。父子俩兴高采烈地收拾雇来的打手，博士则亮出了这回的杰作：一具全新改良的身体，比上一具高出好几星尺，顶上安着他自己的脑袋，其余的部分基本上全是管子。他自称“超威卢格”。娜修在角落里睡着了，看样子还睡得挺香。"
+        ],
+        "defeat": [
+          "“嘻嘻嘻！你输给了一颗头！快说！说‘我输给了一颗头’！”你说不了，因为超威卢格正坐在你身上。他站起来，每个关节都嘶嘶地喷着蒸汽，然后为了保险起见，又坐了一次。希尔迪布兰德大叫一声飞身来救，一头扎穿了天花板，如今还在参战的只剩下两条腿。戈德伯特呢，有位客人找，先走了。",
+          "博士是搞科学的，这种大事必须留下记录。他把你靠在木箱上，往你头上扣了个瘪掉的漏斗，叫仅剩的那名打手从三个角度给你们俩画像，可怎么画他都不满意自己的鼻子。接下来，为了科学，他把发明挨个拿你试了一遍：靴子扩大机，全自动胡子打蜡机，投石机。效果最好的是投石机，本来就对准了拉札罕，误差不过几星码。",
+          "你砸在了德里昂的书桌上，那天正好是截稿日。傍晚，报童已经在集市上扯着嗓子吆喝：英雄惨败，对手是一颗头！头版配图，应读者要求加印！巷子里的孩子们学着演这一出，只是谁都不肯演你。飞碟终究没有找到，可幽可幽还在独自等着。娜修总算睡醒了，打了个哈欠，看完报纸，问了一句：这位戴漏斗的可怜人，家里还有人吗？"
+        ],
+        "title": "英雄输给了一颗头",
+        "reason": "超威卢格坐在你身上画了像，再用投石机把你射上了头版"
+      }
+    }
+  },
+  {
+    "battles": [2147488710],
+    "note": "Where Everything Begins - Scarmiglione again, in the throne room of Troia, with Zero looking on",
+    "text": {
+      "en": {
+        "background": [
+          "In the dungeon of Troia you have found somebody who can do more than howl: Zero, only half voidsent, a tall figure in a dark coat who remembers when this world still had light. She has explained its single rule to you. Nothing is given. Whatever you want, you pay for, and Y'shtola has been paying for answers with her own aether.",
+          "The next installment falls due in the throne room, where it should be safe. It is not safe. You killed Scarmiglione here not long ago, but in the Thirteenth nobody stays dead, and the archfiend has crept back together, larger and fouler, and in excellent humor. Up he comes between the flagstones with his servants behind him. Zero steps aside and leans against a pillar. Fighting was never part of the bargain."
+        ],
+        "defeat": [
+          "You cut him down, and he gets up. You burn him, and the ash gets up. It is like bailing out a swamp. Around the fifth time he catches your wrist in passing, almost kindly, and leans his whole rotten weight on you until you fold. “Hurh hurh. Tired, are we? We don't get tired here. Nor die. You'll like it, once you've stopped minding.” By the pillar Zero watches with folded arms. Nobody has named her a price.",
+          "And since everything has a price here, Scarmiglione holds a sale. He knocks on the throne with a thighbone and calls the court together. You are gone through lot by lot. Your weapon fetches three teeth. Your boots go to a thing that has no feet. The voidsent crowd around, poking and sniffing and shaking their heads over the quality, and the last warmth in you is sold off by the spoonful to a shivering little imp, who complains that it is not very warm at all.",
+          "What is left when all have gone is put down in front of Zero, as the balance of what you owe her. She looks at it for some time. “That isn't enough,” she says, and goes back to her cell, and shuts the door from the inside. Nobody ever tells her that there are people who give without being asked. The archfiend sweeps you under the throne with his foot. Far off a dragon named Azdaja is still waiting, and Golbez's other three have not even had to rise from their chairs."
+        ],
+        "title": "Sold by the Spoonful",
+        "reason": "Scarmiglione auctioned you off in lots, and Zero would not take the rest"
+      },
+      "ja": {
+        "background": [
+          "トロイアの地下牢で、唸る以外のことができる相手に出会った。ゼロ。半分だけが妖異で、黒い外套をまとい、この世界にまだ光があった頃を覚えている。彼女は、ここにあるたったひとつのルールを教えてくれた。ただで与えられるものは、何もない。望むなら対価を払え、と。ヤ・シュトラは答えの代金を、自分のエーテルで支払ってきた。",
+          "次の支払いは玉座の間で、という約束だった。そこなら安全なはずだから。安全ではなかった。スカルミリョーネは、少し前にここで倒した相手だ。だが第十三世界では、誰も死んだままではいられない。四天王は這い集まって元に戻り、前より大きく、前より臭く、しかもたいそう上機嫌だった。手下を引き連れて床石の間から湧いて出る。ゼロは脇へ退き、柱にもたれた。戦うことは、取引に入っていない。"
+        ],
+        "defeat": [
+          "斬れば、起き上がる。焼けば、灰が起き上がる。沼の水を桶で掻い出すようなものだ。五度目あたりで、すれ違いざまに手首を掴まれた。優しいと言ってもいい手つきで。それから腐った巨体の重みをすっかり預けられ、あなたは折れ崩れた。「ヒヒ、くたびれたかァ？　ここじゃ誰もくたびれねえ。死にもしねえ。気にするのをやめりゃ、いいとこだぜェ」。柱の傍らで、ゼロは腕を組んで眺めている。誰も、彼女に値を示さなかったのだ。",
+          "何にでも対価のつく世界である。スカルミリョーネは競売を始めた。大腿骨で玉座を叩き、宮廷の者を呼び集め、あなたを一品ずつ売りに出す。武器は歯が三本。靴は、足のない何かが競り落とした。妖異たちは群がってつつき、嗅ぎ、質が悪いと首を振る。最後に残った体のぬくもりは、震えている小さなインプに匙で量り売りされた。ちっとも温かくない、と文句を言われながら。",
+          "客が帰ったあとの残りものが、ゼロの前に置かれた。あなたが彼女に負っている代金の、残り分として。彼女はしばらくそれを見ていた。「足りない」。そう言って牢へ戻り、内側から扉を閉める。頼まれなくても与える人間がいるのだと、彼女に教える者は、もう現れない。四天王は、足であなたを玉座の下へ掃き込んだ。遠いどこかで、アジュダヤという名の竜がまだ待っている。ゴルベーザに仕える残りの三人は、椅子から立つ必要すらなかった。"
+        ],
+        "title": "匙で量り売り",
+        "reason": "スカルミリョーネに競売にかけられ、売れ残りはゼロにも断られた"
+      },
+      "de": {
+        "background": [
+          "Im Kerker von Troia bist du jemandem begegnet, der mehr kann als heulen: Zero, nur zur Hälfte Nichtsgesandte, eine große Gestalt in dunklem Mantel, die noch weiß, wie es war, als diese Welt Licht hatte. Sie hat dir die einzige Regel erklärt, die hier gilt. Geschenkt wird nichts. Wer etwas will, bezahlt, und Y'shtola hat die Antworten bisher mit ihrem eigenen Äther bezahlt.",
+          "Die nächste Rate ist im Thronsaal fällig, dort sollte es sicher sein. Es ist nicht sicher. Scarmiglione hast du genau hier vor Kurzem erschlagen, aber in der Dreizehnten bleibt niemand tot, und der Erzunhold ist wieder zusammengekrochen, größer, fauliger und bester Laune. Samt Gefolge quillt er zwischen den Bodenplatten hervor. Zero tritt beiseite und lehnt sich an eine Säule. Vom Kämpfen war nie die Rede."
+        ],
+        "defeat": [
+          "Du haust ihn um, und er steht auf. Du verbrennst ihn, und die Asche steht auf. Es ist, als schöpfte man einen Sumpf aus. Beim fünften Mal etwa greift er im Vorbeigehen nach deinem Handgelenk, beinahe freundlich, und lehnt sich mit seinem ganzen verrotteten Gewicht auf dich, bis du einknickst. „Hurr hurr. Müde? Hier wird keiner müde. Gestorben wird auch nicht. Schön ist das, wenn's dir erst mal egal ist.“ An der Säule schaut Zero mit verschränkten Armen zu. Niemand hat ihr einen Preis genannt.",
+          "Und weil hier alles einen Preis hat, veranstaltet Scarmiglione eine Versteigerung. Er klopft mit einem Schenkelknochen auf den Thron und ruft den Hof zusammen. Posten für Posten kommst du unter den Hammer. Deine Waffe bringt drei Zähne. Die Stiefel gehen an etwas, das keine Füße hat. Die Nichtsgesandten drängen sich, stochern, schnuppern und schütteln den Kopf über die Qualität, und der letzte Rest Wärme in dir wird löffelweise an einen schlotternden kleinen Imp verkauft, der sich beschwert, so warm sei das gar nicht.",
+          "Was übrig bleibt, als alle gegangen sind, legt man Zero hin, zur Begleichung deiner Schulden. Sie betrachtet es eine Weile. „Das reicht nicht“, sagt sie, geht zurück in ihre Zelle und schließt die Tür von innen. Dass es Leute gibt, die geben, ohne gefragt zu werden, wird ihr nun niemand mehr beibringen. Der Erzunhold schiebt dich mit dem Fuß unter den Thron. Irgendwo wartet noch immer ein Drache namens Azdaja, und Golbez' andere drei mussten sich nicht einmal aus ihren Sesseln erheben."
+        ],
+        "title": "Löffelweise verkauft",
+        "reason": "Scarmiglione versteigerte dich in Posten, den Rest wollte auch Zero nicht"
+      },
+      "fr": {
+        "background": [
+          "Dans les geôles de Troïa, vous avez trouvé quelqu'un qui sait faire autre chose que hurler : Zero, créature du néant à moitié seulement, haute silhouette au manteau sombre, qui se souvient du temps où ce monde avait encore de la lumière. Elle vous en a expliqué l'unique règle. Rien n'est donné. Ce que l'on veut, on le paie, et Y'shtola paie les réponses de son propre éther.",
+          "Le prochain versement est dû dans la salle du trône, où l'on devrait être en sécurité. On ne l'est pas. Scarmiglione y est tombé sous vos coups il y a peu, mais dans le Treizième, personne ne reste mort. L'archidémon s'est rassemblé en rampant, plus grand, plus putride, et d'excellente humeur. Il suinte d'entre les dalles, ses serviteurs à sa suite. Zero s'écarte et s'adosse à un pilier. Se battre n'a jamais fait partie du marché."
+        ],
+        "defeat": [
+          "Vous l'abattez, il se relève. Vous le brûlez, et c'est la cendre qui se relève. Autant vider un marais à l'écope. Vers la cinquième fois, il vous prend le poignet au passage, presque gentiment, et pèse sur vous de toute sa masse pourrie jusqu'à ce que vous pliiez. « Heurh heurh. Un coup de fatigue ? Ici, on se fatigue pas. On meurt pas non plus. C'est bien, tu verras, une fois que ça te fera plus rien. » Près du pilier, Zero regarde, bras croisés. Personne ne lui a proposé de prix.",
+          "Et puisque tout a un prix, Scarmiglione organise une vente. Il cogne sur le trône avec un fémur et convoque la cour. On vous écoule lot par lot. Votre arme part pour trois dents. Vos bottes échoient à une chose sans pieds. Les créatures se pressent, palpent le tissu, reniflent, hochent la tête devant la qualité, et le dernier reste de chaleur que vous aviez est vendu à la cuillère à un diablotin grelottant, qui se plaint que ce n'est même pas chaud.",
+          "Ce qui reste, une fois la salle vide, on le dépose devant Zero, pour solde de votre dette. Elle l'examine un moment. « Ce n'est pas assez », dit-elle, et elle retourne dans sa cellule et referme la porte de l'intérieur. Que certains donnent sans qu'on leur demande rien, plus personne ne le lui apprendra. L'archidémon vous pousse du pied sous le trône. Quelque part, une dragonne nommée Azdaja attend toujours, et les trois autres de Golbez n'ont même pas eu à quitter leur fauteuil."
+        ],
+        "title": "Vendu à la cuillère",
+        "reason": "Scarmiglione vous a vendu aux enchères, et Zero a refusé le reste"
+      },
+      "zh": {
+        "background": [
+          "在特罗亚的地牢里，你们遇到了一个不光会嚎叫的家伙：零，一半是妖异，披着黑色外套，还记得这个世界有光的时候。她向你们讲明了这里唯一的规矩：没有什么是白给的。想要什么，就得付出代价。一直以来，雅·修特拉都在用自己的以太换取答案。",
+          "说好下一笔账在王座大厅里付，那里应该是安全的。结果并不安全。不久前你就是在这儿杀死了斯卡米留尼，可在第十三世界，谁也不会一直死着。这位四天王又一点点爬拢成形，个头更大，气味更冲，心情却好得很，带着一众仆从从石板缝里冒了出来。零退到一旁，往柱子上一靠。打架这一项，从来不在交易里头。"
+        ],
+        "defeat": [
+          "你把他砍倒，他爬起来。你把他烧了，灰爬起来。这就好比拿瓢去舀干一片沼泽。大约到第五回，他顺手抓住了你的手腕，动作几乎称得上和气，然后把整个腐烂的身躯压上来，直压到你折倒在地。“呼呼呼，累啦？我们这儿谁都不会累，也不会死。等你什么都不在乎了，就知道这地方有多好啦。”零抱着胳膊在柱子边看着。没有人向她出过价。",
+          "既然在这里样样东西都有价钱，斯卡米留尼便办起了拍卖会。他拿一根大腿骨敲敲王座，把满朝妖异都叫了过来，将你一件一件地拍卖。武器卖了三颗牙。靴子被一个根本没有脚的家伙买走。妖异们围上来又戳又闻，对成色直摇头。你身上最后那点热气，被一勺一勺地卖给了一只冻得哆嗦的小鬼，它还抱怨说一点儿也不暖和。",
+          "客人散尽，剩下的东西摆到了零的面前，算是抵你欠她的账。她看了好一会儿。“不够。”她说完，便走回牢房，从里面关上了门。世上也有不用开口就肯给予的人，这件事，再也不会有谁来教她了。斯卡米留尼用脚一拨，把你扫到了王座底下。遥远的某处，一条名叫阿珠达雅的龙还在等待，而高贝扎手下的另外三位，连椅子都不必离开。"
+        ],
+        "title": "论勺出售",
+        "reason": "斯卡米留尼把你拆开拍卖，卖剩下的抵给零，零还嫌不够"
+      }
+    }
+  },
+  {
+    "battles": [2147488713],
+    "note": "An Unforeseen Bargain - Andromalius, outside Tertium in Garlemald",
+    "text": {
+      "en": {
+        "background": [
+          "Voidsent are pouring down from the mountains in the east, more than anyone in Garlemald has ever seen, and all who are not in Tertium must be fetched there before dark. Zero has refused to help. Death is final in this world, and nobody has made her a decent offer. But Jullus once gave her a hot buuz, and for that, she admits, she owes a spell of standing guard.",
+          "When a supply column on its way to Camp Broken Glass went silent, she set off by herself to find it. She has saved two soldiers. Now she is kneeling in the snow, her strength gone, and over her stands Andromalius, whom all the rest obey. You and the twins have come running with no bargain at all. It clearly puzzles her. It does not puzzle Andromalius, who sees one meal turning into four."
+        ],
+        "defeat": [
+          "You get there in time to stand in front of her, and that is as far as it goes. Andromalius does not trouble with a duel. He lets the pack wash over you first, imps on your arms, something heavy on your legs, and then wades in himself and knocks you out of the heap with one sweep, as a man clears a table. You hear Alisaie shout your name. Then your face is in the snow, and it is surprisingly quiet down there.",
+          "They are cold, and the young ones are playful. One of them discovers that your breastplate runs very well. Soon they are hauling you up the slope by your belt, again and again, four or five of them climb aboard, and down you go, backward, shrieking voidsent on your chest, over the buried rails, over a signal post, all the way to the platform. Andromalius looks on from above like a father at the fair. The track gets smoother with each run.",
+          "That is how Tertium first sees them come: riding. Jullus bars the station doors with a bench and holds them for nearly an hour. Out in the snow Zero turns over what has fallen from your pack, half a loaf, frozen hard. She thinks about it for a long time. Somebody came who owed her nothing, and here is what it was worth. So the rule was right after all. She eats the bread, gets up, and walks away from the lights."
+        ],
+        "title": "The Sled of Tertium",
+        "reason": "Andromalius's brood rode you downhill, right up to the station doors"
+      },
+      "ja": {
+        "background": [
+          "東の山を越えて、妖異が押し寄せている。ガレマルドの誰も見たことのない数だ。テルティウム駅の外にいる者は、日暮れまでに全員連れ戻さねばならない。ゼロは手を貸すことを断った。この世界の死は取り返しがつかないし、まともな対価を示した者もいない。ただ、ユルスが温かいパンをひとつくれたことがある。その分の見張りくらいは引き受ける、と彼女は認めた。",
+          "キャンプ・ブロークングラスへ向かった輸送部隊との連絡が途絶えると、彼女はひとりで捜しに出た。兵士をふたり助け、いまは力尽きて雪に膝をついている。見下ろしているのは、群れのすべてが従うもの、アンドロマリウス。あなたと双子は、何の取引もなしに駆けつけた。彼女には、それがどうにも解せないらしい。アンドロマリウスのほうは、何の疑問も抱いていない。一人前の食事が、四人前に増えただけだ。"
+        ],
+        "defeat": [
+          "彼女の前に立つところまでは、間に合った。だが、そこまでだった。アンドロマリウスは一騎討ちなどという面倒はしない。まず群れを浴びせかける。腕にインプが、脚に何か重いものがぶら下がったところへ自ら踏み込み、食卓の皿を払うように、ひと薙ぎであなたを叩き出した。アリゼーがあなたの名を叫ぶ。次の瞬間、顔は雪に埋まっていた。そこは意外なほど静かだった。",
+          "妖異たちは凍えていて、若いものは遊びたい盛りだった。そのうちの一匹が、あなたの胸当ては実によく滑るということを発見する。たちまち、ベルトを掴んで坂の上まで引き上げられた。四、五匹が歓声を上げて乗り込み、あなたは後ろ向きに滑り落ちる。埋もれた線路を越え、信号柱を越え、駅の乗り場まで。それが何度も繰り返される。アンドロマリウスは、縁日に子を連れてきた父親のように上から眺めていた。坂は、滑るたびに滑らかになっていく。",
+          "だから、テルティウム駅の人々が最初に見た敵は、橇に乗っていた。ユルスは長椅子で扉を塞ぎ、一刻近く持ちこたえた。雪の中でゼロは、あなたの荷からこぼれたものを手に取る。凍りついた、半分のパン。長いこと考えた。何の借りもない相手が来て、その値打ちがこれだ。なら、やはりルールは正しかったのだ。彼女はパンを食べ、立ち上がり、灯りのないほうへ歩き去った。"
+        ],
+        "title": "テルティウムの橇",
+        "reason": "アンドロマリウスの群れに橇にされ、駅の扉まで乗りつけられた"
+      },
+      "de": {
+        "background": [
+          "Aus den Bergen im Osten strömen Nichtsgesandte, mehr, als man in Garlemald je gesehen hat, und wer nicht in Tertium ist, muss vor Einbruch der Dunkelheit dorthin geholt werden. Zero hat ihre Hilfe verweigert. In dieser Welt ist der Tod endgültig, und niemand hat ihr ein vernünftiges Angebot gemacht. Allerdings hat Jullus ihr einmal eine heiße Buuds geschenkt, und dafür, das räumt sie ein, schuldet sie ihm ein wenig Wache.",
+          "Als ein Versorgungstrupp auf dem Weg nach Camp Splitterglas verstummte, zog sie allein los, um ihn zu suchen. Zwei Soldaten hat sie gerettet. Jetzt kniet sie im Schnee, am Ende ihrer Kraft, und über ihr steht Andromalius, dem alle anderen gehorchen. Du und die Zwillinge, ihr seid ohne jeden Handel herbeigerannt. Das verwirrt sie sichtlich. Andromalius verwirrt es nicht, er sieht nur, wie aus einer Mahlzeit vier werden."
+        ],
+        "defeat": [
+          "Du schaffst es rechtzeitig, dich vor sie zu stellen, und dabei bleibt es. Mit einem Zweikampf hält Andromalius sich nicht auf. Erst lässt er das Rudel über dich hinwegschwappen, Imps an den Armen, etwas Schweres an den Beinen, dann watet er selbst hinein und wischt dich mit einem einzigen Schlag aus dem Haufen, wie man einen Tisch abräumt. Du hörst Alisaie deinen Namen rufen. Dann liegt dein Gesicht im Schnee, und dort unten ist es erstaunlich still.",
+          "Die Biester frieren, und die jungen sind verspielt. Eines entdeckt, dass dein Brustpanzer ausgezeichnet rutscht. Schon zerren sie dich am Gürtel den Hang hinauf, wieder und wieder, vier oder fünf steigen auf, und ab geht es, rückwärts, kreischende Nichtsgesandte auf der Brust, über die verschütteten Gleise, über einen Signalmast, bis an den Bahnsteig. Andromalius schaut von oben zu wie ein Vater auf dem Jahrmarkt. Mit jeder Fahrt wird die Bahn glatter.",
+          "So sieht man sie in Tertium zum ersten Mal kommen: rodelnd. Jullus verrammelt die Bahnhofstüren mit einer Bank und hält sie fast eine Stunde lang. Draußen im Schnee hebt Zero auf, was dir aus dem Gepäck gefallen ist, ein halbes Brot, steinhart gefroren. Sie denkt lange darüber nach. Da ist jemand gekommen, der ihr nichts schuldete, und das hier war es wert. Die Regel stimmt also doch. Sie isst das Brot, steht auf und geht davon, weg von den Lichtern."
+        ],
+        "title": "Der Schlitten von Tertium",
+        "reason": "Andromalius' Brut rodelte auf dir den Hang hinab bis vor den Bahnhof"
+      },
+      "fr": {
+        "background": [
+          "Des créatures du néant déferlent des montagnes de l'est, plus nombreuses qu'on n'en a jamais vu à Garlemald, et quiconque se trouve hors de la gare de Tertium doit y être ramené avant la nuit. Zero a refusé d'aider. Dans ce monde-ci, la mort est définitive, et personne ne lui a fait d'offre sérieuse. Mais Jullus lui a donné un jour une brioche chaude, et pour cela, elle l'admet, elle lui doit bien un tour de garde.",
+          "Quand un convoi parti pour le camp Bris-de-glace a cessé de répondre, elle est allée le chercher seule. Elle a sauvé deux soldats. À présent, elle est à genoux dans la neige, à bout de forces, et au-dessus d'elle se dresse Andromalius, à qui tous les autres obéissent. Les jumeaux et vous avez accouru sans avoir rien négocié. Cela la laisse perplexe. Andromalius, lui, ne s'étonne pas : il voit un repas en devenir quatre."
+        ],
+        "defeat": [
+          "Vous arrivez à temps pour vous placer devant elle, et cela s'arrête là. Andromalius ne s'embarrasse pas d'un duel. Il laisse d'abord la meute vous submerger, des diablotins aux bras, quelque chose de lourd aux jambes, puis il s'avance et vous fait voler hors du tas d'un seul revers, comme on débarrasse une table. Vous entendez Alisaie crier votre nom. Puis votre visage est dans la neige, et il y fait étonnamment calme.",
+          "Elles ont froid, et les plus jeunes sont joueuses. L'une découvre que votre plastron glisse à merveille. Bientôt, on vous hisse en haut de la pente par la ceinture, encore et encore, quatre ou cinq bêtes embarquent, et vous voilà qui dévalez à reculons, une grappe hurlante sur la poitrine, par-dessus les rails ensevelis, par-dessus un poteau de signalisation, jusqu'au quai. D'en haut, Andromalius regarde comme un père à la foire. À chaque descente, la piste est plus lisse.",
+          "C'est ainsi que Tertium les voit arriver : en luge. Jullus barre les portes de la gare avec un banc et tient près d'une heure. Dehors, dans la neige, Zero ramasse ce qui est tombé de votre sac, une moitié de pain, dure comme pierre. Elle y réfléchit longtemps. Quelqu'un est venu qui ne lui devait rien, et voilà ce que cela valait. La règle était donc juste. Elle mange le pain, se lève, et s'éloigne des lumières."
+        ],
+        "title": "La luge de Tertium",
+        "reason": "La meute d'Andromalius a dévalé la pente sur vous jusqu'à la gare"
+      },
+      "zh": {
+        "background": [
+          "妖异正从东边的群山涌下来，数量之多，加雷马从没有人见过。凡是不在第三站里的人，天黑之前都得接回来。零拒绝帮忙。在这个世界，死了就是死了，而且谁也没给她开过像样的价码。不过，尤卢斯曾经给过她一块热面包，她承认，看在这份上，站一会儿岗还是应该的。",
+          "后来，一支前往碎璃营地的运输队断了联系，她便独自出去寻找。她救下了两名士兵，如今却力竭跪倒在雪地里，居高临下看着她的，是所有妖异都听命于它的安杜马利乌士。你和双胞胎什么交易都没谈，就这么跑来了。她显然想不明白。安杜马利乌士倒没什么想不明白的，它只看见一份餐变成了四份。"
+        ],
+        "defeat": [
+          "你赶在最后一刻挡到了她身前，但也就到此为止了。安杜马利乌士懒得跟你单挑。它先让兽群把你淹没，胳膊上挂满小鬼，腿上吊着个沉甸甸的什么东西，然后亲自踏进来，一巴掌把你从堆里扫飞，就像收拾桌上的盘子。你听见阿莉塞在喊你的名字。接着，你的脸就埋进了雪里，那下面倒是安静得出奇。",
+          "妖异们冻得够呛，年幼的又贪玩。其中一只发现，你的胸甲滑起来特别顺溜。于是它们揪着你的腰带把你拖上山坡，四五只一拥而上，哧溜一声，你便倒着滑了下去，胸口坐着一串吱哇乱叫的妖异，越过埋在雪里的铁轨，越过信号杆，一直冲到站台跟前。一趟又一趟。安杜马利乌士站在坡顶看着，活像个带孩子逛庙会的父亲。雪道越滑越光溜了。",
+          "所以第三站的人们头一眼看到的敌人，是坐着雪橇来的。尤卢斯用长椅顶住车站大门，守了将近一个钟头。雪地里，零捡起从你行囊里掉出来的东西，半块面包，冻得像石头。她想了很久。来了一个什么都不欠她的人，到头来就值这么多。这么说，那条规矩果然是对的。她把面包吃掉，站起身，朝着没有灯火的方向走去。"
+        ],
+        "title": "第三站的雪橇",
+        "reason": "安杜马利乌士的兽群坐在你身上滑雪，一路滑到了车站门口"
+      }
+    }
+  },
+  {
+    "battles": [2147488715],
+    "note": "The Game Is Afoot - giant colibri on the Isle of Haam, with Wuk Lamat. In the game Krile arrives in time.",
+    "text": {
+      "en": {
+        "background": [
+          "Wuk Lamat has crossed an ocean to find someone to stand by her in the contest for the throne of Tural, and she wants to see you at work first. A hunt, she says, is the quickest way to get to know a person. Erenville happened to have something suitable: on the Isle of Haam the animals have turned vicious, and the researchers there would like to know what has frightened them.",
+          "You have pulled several scholars out of several thornbushes, with G'raha Tia cheering you on, and now you are at the foot of the great waterfall. There hovers the culprit. It is a colibri. It is also the size of a fishing boat. Wuk Lamat laughs out loud with delight and reaches for her axe. It is only a bird, after all. A nation's delegate is watching, and nothing could be simpler than making a good impression."
+        ],
+        "defeat": [
+          "You never hit it once. It hangs in the air before you, humming, and when you strike it is hanging a little to the left. Then the beak comes down on your helm, fast as a woodpecker's, and you hear bells. It picks you up by the straps of your pack and hovers there with you, looking you in the face from very close. You swing gently. The entire island has gone silent in order not to miss anything.",
+          "Then it discovers the waterfall, or rather, what you are good for. Colibri like to bathe, and they like to have something to rub against. It dips you in the pool, scrubs its neck with you, dips you again, and does the other side. After that it whets its beak on your breastplate. From behind a rock comes the scratch of pens. “Remarkable,” breathes a researcher. “It is using a tool!”",
+          "Krile's paintbrush finally drives it off, and Wuk Lamat carries you to the boat under one arm. She is very nice about it. She says that it was a big bird. She says you could not have known about the beak. At the Last Stand there is no roast, only soup, and halfway through the soup she asks Erenville, quietly and in her own language, whether he knows of anybody else. She sails home alone. Before the season is out, word comes that Tural has a new Dawnservant, and that his ships are looking for a war."
+        ],
+        "title": "First Impression",
+        "reason": "The colibri bathed with you as its sponge, before the eyes of Wuk Lamat"
+      },
+      "ja": {
+        "background": [
+          "ウクラマトは、トラルの王位をかけた継承の儀でともに戦う仲間を探しに、海を越えてやって来た。だがその前に、あなたの戦いぶりを見ておきたいという。相手を知るには、狩りがいちばん手っ取り早いのだそうだ。都合のいいことに、エレンヴィルには心当たりがあった。ハーム島の動物たちが急に気を荒立て、何に怯えているのか調べてほしいと、研究者たちが訴えているのだ。",
+          "グ・ラハ・ティアの声援を背に、何人もの学者を何箇所もの茨の茂みから引っぱり出し、あなたは大滝の下へたどり着いた。犯人は、そこに浮かんでいた。コリブリだ。ただし漁船ほどの大きさがある。ウクラマトは嬉しそうに声を上げて笑い、斧に手をかけた。なに、たかが鳥ではないか。一国の王女が見ている前で、好印象を残すのにこれほど簡単な相手もない。"
+        ],
+        "defeat": [
+          "一度も当たらなかった。羽音を立てて目の前に浮かんでいるのに、斬りつけると、少し左に浮かんでいる。それから嘴が、啄木鳥の速さで兜に降ってきた。頭の中で鐘が鳴る。鳥はあなたの荷袋の紐を咥えて宙に留まり、鼻先が触れそうな近さでまじまじと顔を覗き込んだ。あなたは静かに揺れている。島中が、ひとつも見逃すまいと静まり返っていた。",
+          "そこで鳥は滝に気づいた。正しくは、あなたの使い道に気づいた。コリブリは水浴びが好きで、その際、体をこすりつけるものがあると、なお好い。滝壺に浸し、首をこすり、また浸して、反対側をこする。すっかり綺麗になると、仕上げにあなたの胸当てで嘴を研いだ。岩陰から、せわしない筆の音が聞こえる。「素晴らしい」。研究者が息を呑んだ。「道具を使っている！」",
+          "ようやく着いたクルルの絵筆が、鳥を追い払った。ウクラマトはあなたを小脇に抱えて船まで運んでくれる。とても優しかった。でっかい鳥だったもんな、と言い、あの嘴は誰だって読めないって、と言った。ラストスタンドの食卓に焼き鳥はなく、汁物だけが並んだ。その汁物の途中で、彼女はエレンヴィルに、故郷の言葉で小さく尋ねる。ほかに誰か、心当たりはないか、と。彼女はひとりで帰っていった。季節が変わらぬうちに、トラルに新しい連王が立ち、その船団が戦を探しているという報せが届いた。"
+        ],
+        "title": "第一印象",
+        "reason": "ウクラマトの見ている前で、巨大コリブリの水浴びの垢すりにされた"
+      },
+      "de": {
+        "background": [
+          "Wuk Lamat hat einen Ozean überquert, um jemanden zu finden, der ihr im Wettstreit um den Thron von Tural beisteht, und vorher will sie dich in Aktion sehen. Auf der Jagd, sagt sie, lernt man einen Menschen am schnellsten kennen. Zufällig wusste Erenville etwas Passendes: Auf der Insel Haam sind die Tiere plötzlich bösartig geworden, und die Forscher dort wüssten gern, wovor sie sich fürchten.",
+          "Unter den Anfeuerungsrufen von G'raha Tia hast du mehrere Gelehrte aus mehreren Dornbüschen gezogen und stehst nun am Fuß des großen Wasserfalls. Dort schwebt der Schuldige. Es ist ein Kolibri. Er ist allerdings so groß wie ein Fischerboot. Wuk Lamat lacht laut auf vor Freude und greift zur Axt. Es ist doch nur ein Vogel. Die Gesandte einer ganzen Nation sieht zu, und nie war es leichter, einen guten Eindruck zu machen."
+        ],
+        "defeat": [
+          "Du triffst ihn kein einziges Mal. Er hängt summend vor dir in der Luft, und wenn du zuschlägst, hängt er ein wenig weiter links. Dann fährt der Schnabel auf deinen Helm herab, schnell wie bei einem Specht, und du hörst Glocken. Er packt dich an den Riemen deines Rucksacks und bleibt mit dir in der Luft stehen, um dir aus nächster Nähe ins Gesicht zu sehen. Du schaukelst sacht. Die ganze Insel ist verstummt, um nichts zu verpassen.",
+          "Dann entdeckt er den Wasserfall oder vielmehr, wozu du gut bist. Kolibris baden gern, und sie haben gern etwas, woran sie sich schrubben können. Er taucht dich ins Becken, reibt sich mit dir den Hals, taucht dich noch einmal ein und nimmt sich die andere Seite vor. Anschließend wetzt er an deinem Brustpanzer den Schnabel. Hinter einem Felsen kratzen Federn. „Bemerkenswert“, haucht ein Forscher. „Er benutzt ein Werkzeug!“",
+          "Kriles Pinsel verjagt ihn schließlich, und Wuk Lamat trägt dich unter dem Arm zum Boot. Sie ist sehr nett. Es sei ja auch ein großer Vogel gewesen, sagt sie. Mit dem Schnabel habe niemand rechnen können. In der Letzten Bastion gibt es keinen Braten, nur Suppe, und mitten in der Suppe fragt sie Erenville leise und in ihrer eigenen Sprache, ob er vielleicht noch jemand anderen kenne. Sie segelt allein heim. Noch vor dem Ende der Jahreszeit heißt es, Tural habe einen neuen Herrscher, und seine Schiffe suchten nach einem Krieg."
+        ],
+        "title": "Der erste Eindruck",
+        "reason": "Der Riesen-Kolibri nahm dich als Badeschwamm, und Wuk Lamat sah zu"
+      },
+      "fr": {
+        "background": [
+          "Wuk Lamat a traversé un océan pour trouver qui l'épaulera dans la course au trône du Tural, et elle veut d'abord vous voir à l'œuvre. Une chasse, dit-elle, voilà le plus court chemin pour connaître quelqu'un. Erenville avait justement ce qu'il fallait : sur l'Île de Haam, les animaux sont devenus agressifs, et les chercheurs aimeraient savoir ce qui les a effrayés.",
+          "Encouragé par G'raha Tia, votre petit groupe a extrait plusieurs savants de plusieurs buissons d'épines, et vous voici au pied de la grande cascade. Le coupable y fait du surplace. C'est un colibri. C'est aussi un colibri de la taille d'un bateau de pêche. Wuk Lamat éclate d'un rire ravi et empoigne sa hache. Après tout, ce n'est qu'un oiseau. La princesse de toute une nation vous regarde, et rien n'est plus simple que de faire bonne impression."
+        ],
+        "defeat": [
+          "Vous ne le touchez pas une seule fois. Il est suspendu devant vous, il bourdonne, et quand vous frappez, il est suspendu un peu plus à gauche. Puis le bec s'abat sur votre casque à la vitesse d'un pivert, et vous entendez des cloches. Il vous soulève par les bretelles de votre sac et reste là, en vol, à vous dévisager de tout près. Vous vous balancez doucement. L'île entière s'est tue pour ne rien manquer.",
+          "Alors il remarque la cascade, ou plutôt votre utilité. Les colibris aiment se baigner, et ils aiment avoir de quoi se frotter. Il vous trempe dans le bassin, se récure le cou, vous retrempe et passe à l'autre côté. Pour finir, il s'aiguise le bec sur votre plastron. Derrière un rocher, des plumes grattent le papier. « Remarquable, souffle un chercheur. Il se sert d'un outil ! »",
+          "Le pinceau de Krile finit par le chasser, et Wuk Lamat vous porte sous le bras jusqu'au bateau. Elle est très gentille. C'était un gros oiseau, dit-elle. Le bec, personne n'aurait pu le prévoir. Au Dernier Rempart, il n'y a pas de rôti, seulement de la soupe, et au milieu de la soupe, elle demande à Erenville, tout bas et dans leur langue, s'il ne connaîtrait pas quelqu'un d'autre. Elle repart seule. La saison n'est pas finie qu'on apprend que le Tural a un nouveau souverain, et que ses navires se cherchent une guerre."
+        ],
+        "title": "Première impression",
+        "reason": "Le colibri géant s'est lavé avec vous sous les yeux de Wuk Lamat"
+      },
+      "zh": {
+        "background": [
+          "乌克·拉玛特漂洋过海而来，想找一个能陪她角逐图拉尔王位的伙伴。不过在那之前，她要先看看你的身手。她说，想了解一个人，最快的办法就是一起打一次猎。埃伦维尔手头正好有件合适的差事：哈姆岛上的动物忽然变得凶暴起来，那里的研究员想弄清楚，究竟是什么吓着了它们。",
+          "在古·拉哈·提亚的加油声中，你们从好几丛荆棘里拔出了好几位学者，终于来到大瀑布脚下。罪魁祸首就悬停在那里。是一只蜂鸟，只不过有一条渔船那么大。乌克·拉玛特高兴得哈哈大笑，伸手就去拿斧子。说到底，不就是只鸟吗？一国的王女正在旁边看着，想给人留个好印象，没有比这更容易的了。"
+        ],
+        "defeat": [
+          "你一下也没打中。它嗡嗡地悬在你面前，你一出手，它就悬在稍微偏左一点的地方。接着，鸟喙像啄木鸟一样朝你的头盔上啄下来，你只听见满脑袋的钟响。它叼住你背包的带子，提着你停在半空，凑得极近地端详你的脸。你轻轻地晃来晃去。整座岛都安静了，生怕漏看了什么。",
+          "然后它发现了瀑布，准确地说，是发现了你的用处。蜂鸟爱洗澡，洗的时候最好再有个东西能蹭一蹭。它把你往水潭里一蘸，拿来搓脖子，再蘸一下，换另一边搓。洗完之后，又在你的胸甲上磨了磨嘴。岩石后面传来沙沙的写字声。“了不起，”一位研究员屏住呼吸，“它会使用工具！”",
+          "最后是可露儿赶到，挥着画笔把它赶跑了。乌克·拉玛特把你夹在胳膊底下，一路夹回船上。她非常体贴，说那只鸟确实挺大的，又说那张嘴谁也料不到。当晚的背水咖啡厅没有烤肉，只有汤。汤喝到一半，她用家乡话悄悄问埃伦维尔，还认不认识别的什么人。她独自坐船回去了。还没等换季，就有消息传来：图拉尔立了新的连王，他的船队正在四处找仗打。"
+        ],
+        "title": "第一印象",
+        "reason": "当着乌克·拉玛特的面，你被巨大蜂鸟拿去当了搓澡巾"
+      }
+    }
+  },
+  {
+    "battles": [2147483732],
+    "note": "the Dead Ends - Ra-la, third vision: the world of the Nibirun",
+    "text": {
+      "en": {
+        "background": [
+          "At the edge of the universe Meteion shows you what she found there. You have walked through a world that died of sickness and another that died of war. The third is beautiful. There is grass, a mild evening sun, music. Nobody here is ill, nobody is hungry, nobody has quarreled for a thousand years.",
+          "The Nibirun had overcome everything, sorrow along with the rest, and found one day that nothing remained to get up for. So they made Ra-la, a great winged creature that grants whoever asks a gentle end, and they hold its work to be the last kindness in existence. They sit waiting in the meadows with garlands in their hair. This is the final argument on the road to Meteion's nest, and it is a friendly one. They smile at you. They are sure you must be tired."
+        ],
+        "defeat": [
+          "It is not even painful, and that is the insult. Ra-la spreads its wings, the light turns to honey, and your weapon becomes so heavy that setting it down is the most natural thing in the world. You fight for a while longer out of manners. “There now,” say the people in the grass, kindly, as you go to one knee. “There now. See how well they're doing.” When you fall over they clap, softly, so as not to disturb you.",
+          "They take such care of you. Your boots are unlaced and placed beside a hundred other pairs. Your armor is unbuckled and watered, since somebody has planted it with daisies. They comb the battle out of your hair, set a garland on it, and lay you in the row, third from the left, and turn up the corners of your mouth with two fingers, because you were the only one not smiling. Anyone who still has a question is brought to look at you. “This one came all the way across the stars to argue,” they say. “And look.”",
+          "Children, if there were still children, would be told about it. One after another the waiting lie down beside you, quite convinced now. Above the meadow Meteion's song gains another voice, and it sounds like yours. On a small blue world at the other end of the sky they are holding out, hour by hour, because someone promised to come back. You look very peaceful. Of everything that has been done to you, that is the thing your friends could not have forgiven."
+        ],
+        "title": "Third from the Left",
+        "reason": "Ra-la lulled you to sleep, and they laid you in the row with a garland"
+      },
+      "ja": {
+        "background": [
+          "宇宙の果てで、メーティオンは自分が見つけてきたものをあなたに見せる。病で滅んだ世界を抜け、戦で滅んだ世界を抜けてきた。三つ目は、美しかった。草が揺れ、穏やかな夕陽が射し、音楽が流れている。ここには病人も飢えた者もいない。争いも、もう千年は起きていない。",
+          "ニビラーンの民は、すべてを乗り越えた。悲しみさえも。そしてある日、起き上がる理由がひとつも残っていないことに気づいた。だから彼らはラーラーを造った。望む者に安らかな終わりを授ける、大いなる翼の生き物を。その務めこそ、この世に残った最後の優しさなのだと信じて。人々は髪に花冠を載せ、草原に座って順番を待っている。メーティオンの巣へ至る道の、これが最後の反論であり、しかもたいそう友好的だった。彼らはあなたに微笑みかける。さぞお疲れでしょう、と。"
+        ],
+        "defeat": [
+          "痛みすらない。それが、何よりの屈辱だった。ラーラーが翼を広げ、光が蜜のようにとろりと変わる。武器はひどく重くなり、下に置くことがこの世でいちばん自然に思えた。礼儀として、もうしばらくは戦った。「よしよし」と、草の上の人々が優しく言う。片膝をつくと、「よしよし、上手にできていますよ」。倒れ込むと、彼らは拍手をした。あなたを起こさないよう、そっと。",
+          "それは親切に世話をしてくれた。靴紐を解き、百足もの靴の隣にきちんと揃える。鎧は外され、水をやられた。誰かがそこに雛菊を植えたからだ。髪から戦いの汚れを梳き落とし、花冠を載せ、列の左から三番目に寝かせてくれる。そして、ひとりだけ微笑んでいなかったあなたの口の端を、二本の指で持ち上げた。まだ迷いのある者がいると、あなたのところへ連れてくる。「この方はね、はるばる星を越えて、反論しにいらしたんですよ。それが、ほら」",
+          "すっかり納得した顔で、待っていた人々がひとり、またひとりと隣に横たわっていく。草原の上を流れるメーティオンの歌に、新しい声が加わった。あなたの声によく似ている。空の反対側の小さな青い星では、今も人々が一刻一刻を耐えている。必ず戻ると、誰かが約束したからだ。あなたは、とても安らかな顔をしている。あなたがされたことのなかで、仲間たちが決して許せないのは、きっとその顔だろう。"
+        ],
+        "title": "左から三番目",
+        "reason": "ラーラーに優しく眠らされ、花冠を載せられて列に並べられた"
+      },
+      "de": {
+        "background": [
+          "Am Rand des Universums zeigt Meteion dir, was sie dort gefunden hat. Du bist durch eine Welt gegangen, die an einer Seuche starb, und durch eine, die am Krieg starb. Die dritte ist schön. Es gibt Gras, eine milde Abendsonne, Musik. Niemand hier ist krank, niemand hungert, und gestritten hat seit tausend Jahren keiner.",
+          "Die Nibirun hatten alles überwunden, auch die Trauer, und stellten eines Tages fest, dass es nichts mehr gab, wofür man aufstehen müsste. Also schufen sie Ra-la, ein großes geflügeltes Wesen, das jedem, der darum bittet, ein sanftes Ende schenkt, und halten das für die letzte Freundlichkeit, die es noch gibt. Mit Blumenkränzen im Haar sitzen sie auf den Wiesen und warten. Es ist das letzte Argument vor Meteions Nest, und es ist ein freundliches. Sie lächeln dir zu. Du bist doch bestimmt müde."
+        ],
+        "defeat": [
+          "Es tut nicht einmal weh, und das ist die Beleidigung. Ra-la breitet die Schwingen aus, das Licht wird zu Honig und deine Waffe so schwer, dass nichts auf der Welt natürlicher wäre, als sie abzulegen. Anstandshalber kämpfst du noch ein Weilchen. „Na also“, sagen die Leute im Gras gütig, als du in die Knie gehst. „Na also. Das klappt doch schon prima.“ Als du umfällst, klatschen sie, ganz leise, um dich nicht zu stören.",
+          "Sie kümmern sich so liebevoll. Deine Stiefel werden aufgeschnürt und neben hundert andere Paare gestellt. Deine Rüstung wird abgenommen und gegossen, denn jemand hat Gänseblümchen hineingepflanzt. Sie kämmen dir die Schlacht aus dem Haar, setzen dir einen Kranz auf, legen dich in die Reihe, dritter Platz von links, und schieben dir mit zwei Fingern die Mundwinkel hoch, weil du nicht gelächelt hast. Wer noch eine Frage hat, wird zu dir geführt. „Dieser Gast kam quer durch die Sterne, um zu widersprechen“, sagen sie. „Und nun seht.“",
+          "Einer nach dem anderen legen sich die Wartenden neben dich, jetzt völlig überzeugt. In Meteions Lied über der Wiese mischt sich eine neue Stimme, und sie klingt wie deine. Auf einer kleinen blauen Welt am anderen Ende des Himmels halten sie noch aus, Stunde um Stunde, weil jemand versprochen hat zurückzukommen. Du siehst sehr friedlich aus. Von allem, was man dir angetan hat, ist es das, was deine Freunde nie verziehen hätten."
+        ],
+        "title": "Dritter Platz von links",
+        "reason": "Ra-la wiegte dich in den Schlaf, dann legte man dich bekränzt ins Gras"
+      },
+      "fr": {
+        "background": [
+          "Au bord de l'univers, Météion vous montre ce qu'elle y a trouvé. Vous avez traversé un monde mort de maladie, puis un monde mort de guerre. Le troisième est beau. Il y a de l'herbe, un doux soleil du soir, de la musique. Ici, nul n'est malade, nul n'a faim, et nul ne s'est querellé depuis mille ans.",
+          "Les Nibiréens avaient tout surmonté, même le chagrin, et un jour, ils se sont aperçus qu'il ne restait aucune raison de se lever. Alors ils ont créé Ra-la, grande créature ailée qui accorde une fin paisible à qui la demande, et ils tiennent cela pour la dernière bonté qui existe. Ils attendent dans les prés, des guirlandes dans les cheveux. C'est l'ultime argument avant le nid de Météion, et c'est un argument aimable. Ils vous sourient. Vous devez avoir bien besoin de repos."
+        ],
+        "defeat": [
+          "Cela ne fait même pas mal, et c'est bien là l'insulte. Ra-la ouvre les ailes, la lumière devient miel, et votre arme si lourde que rien ne paraît plus naturel que de la poser. Vous continuez un peu, par politesse. « Là, là », disent gentiment les gens dans l'herbe quand votre genou fléchit. « Là. C'est très bien. » Quand vous tombez, ils applaudissent, du bout des doigts, pour ne pas vous déranger.",
+          "Ils s'occupent si bien de vous. On délace vos bottes pour les ranger près de cent autres paires. On déboucle votre armure et on l'arrose, car quelqu'un y a planté des pâquerettes. On peigne la bataille hors de vos cheveux, on y pose une guirlande, on vous couche dans la rangée, troisième place à partir de la gauche, et de deux doigts on vous relève le coin des lèvres, parce que vous ne souriiez pas. Qui doute encore est amené devant vous. « Voyez, disent-ils. Tout ce chemin à travers les étoiles pour nous contredire. »",
+          "L'un après l'autre, ceux qui attendaient s'étendent à vos côtés, tout à fait convaincus. Au-dessus du pré, le chant de Météion gagne une voix, et l'on dirait la vôtre. À l'autre bout du ciel, sur un petit monde bleu, on tient bon, heure après heure, parce que quelqu'un a promis de revenir. Vous avez l'air si paisible. De tout ce qu'on vous a fait, c'est cela que vos amis n'auraient jamais pu pardonner."
+        ],
+        "title": "Troisième à gauche",
+        "reason": "Ra-la vous a bercé, et l'on vous a couché dans le rang, fleurs au front"
+      },
+      "zh": {
+        "background": [
+          "在宇宙的尽头，梅蒂恩把自己找到的东西展示给你看。你走过了一个死于疫病的世界，又走过了一个死于战争的世界。第三个很美。青草，和煦的夕阳，还有音乐。这里没有人生病，没有人挨饿，一千年来连一场口角都没有。",
+          "尼比仑人克服了一切，连悲伤也克服了。直到有一天他们发现，再没有什么事值得早上起床。于是他们造出了拉啦，一只巨大的有翼生物，谁开口请求，它就赐给谁一个温柔的终结。在他们看来，这是世上仅剩的善意。他们头戴花环，坐在草地上等着轮到自己。通往梅蒂恩之巢的路上，这是最后一个论点，而且态度十分友善。他们朝你微笑。你一路走来，一定很累了吧。"
+        ],
+        "defeat": [
+          "连疼都不疼，这才是最大的侮辱。拉啦张开翅膀，光线变得像蜂蜜一样稠，你的武器越来越沉，沉得让人觉得，把它放下才是天底下最自然的事。出于礼貌，你又撑着打了一会儿。“对啦，对啦。”你单膝跪下时，草地上的人们和蔼地说，“做得真好。”你倒下时，他们鼓起掌来，拍得很轻，免得吵着你。",
+          "他们照顾得真周到。有人替你解开鞋带，把靴子摆到上百双鞋子旁边。有人卸下你的铠甲，还给它浇了水，因为里面已经种上了雏菊。他们把战斗的痕迹从你头发里一点点梳掉，戴上花环，让你躺进队列里，左边数起第三个，再用两根手指把你的嘴角往上推了推，因为只有你没在笑。谁要是还有疑问，就领到你跟前来看一看。“这一位啊，千里迢迢穿过星海，来跟我们争论呢。”他们说，“您瞧瞧。”",
+          "等待的人们一个接一个在你身旁躺下，这回是彻底信服了。草地上空，梅蒂恩的歌声里多了一个嗓音，听上去很像你的。天空另一头那颗小小的蓝色星球上，人们还在一个钟头一个钟头地硬撑着，因为有人答应过一定会回去。你的神情十分安详。在你遭遇的所有事情里，你的朋友们永远无法原谅的，大概就是这一件。"
+        ],
+        "title": "左边数起第三个",
+        "reason": "拉啦温柔地哄你睡去，人们给你戴上花环，摆进了队列"
+      }
+    }
+  },
+  {
+    "battles": [2147549268],
+    "note": "the Dead Ends - Boss 1: caustic Grebuloff, first vision: a world dying of plague",
+    "text": {
+      "en": {
+        "background": [
+          "Meteion's nest lies at the edge of the universe, and the way there leads through the ends of other worlds. She has kept them all, as another child might keep pressed flowers. You asked for an answer to despair. Very well, she says; first listen to those who asked before you.",
+          "The first of these worlds belonged to the Grebuloffs, and it rots. A sickness got into the water, into the air, into them. They ran out of cures and then out of healers, and at the last the healthy barred their doors and burned whoever coughed. You have come too late by ages. Yet here they are, replaying their final days, and one of them, half dissolved, is dragging itself toward you through the slime. It does not want to fight, particularly. It wants not to be alone with this."
+        ],
+        "defeat": [
+          "It dies at you. That is the only way to put it. It bursts and weeps and spatters, and whatever it touches smokes, and you are coughing before you have struck your third blow. Your legs turn to wet string. The creature seems relieved. It settles down heavily next to you in the warm green muck and wheezes in time with your wheezing, like two old people on a bench, until only one of you is left to do it.",
+          "Then come the carts. In the memory of this world it is evening, and evening is when they collect. Two hooded figures with hooks and wet cloths over their mouths turn you over. Nobody you know, says one hook to the other. They chalk a number on your breastplate, get it wrong, wipe it off with your sleeve, and write it again. You are slung on top of the load, head down, boots dragging, and wheeled from house to house, and at every house a window is pulled shut.",
+          "The pit has been open for a long time. A voice reads out the day's tally, rounded up. Beyond the rim Meteion sits with her knees drawn up and hums, not gloating, only a little sadder, as if she had hoped that just once it might turn out otherwise. She enters you in her collection under this world, though you were never from here. And every time the vision starts again, for whoever may come after, there is one more cough in the dark, and one cart has a traveler's boots on it."
+        ],
+        "title": "Rounded Up in the Tally",
+        "reason": "You died of a dead world's plague and were carted off with a number"
+      },
+      "ja": {
+        "background": [
+          "メーティオンの巣は宇宙の果てにある。そこへ至る道は、ほかの世界の終わりを通り抜けていく。彼女はそれを残らず取ってあった。押し花を集める子供のように。絶望への答えが欲しいの？　それなら、と彼女は言う。先に同じことを尋ねた人たちの話を、まず聞いて、と。",
+          "最初の世界はグレビュオフの民のもので、腐りかけていた。病が水に入り、大気に入り、彼ら自身に入り込んだのだ。薬が尽き、癒し手が尽き、しまいには、健やかな者が扉に閂をかけ、咳をした者を焼いた。あなたが来たのは、幾時代も遅い。それでも彼らはここにいて、最後の日々を繰り返している。そのひとりが、半ば溶けた体で、粘液の中をこちらへ這ってくる。とりたてて戦いたいわけではない。ただ、これを抱えたままひとりでいるのが、嫌なのだ。"
+        ],
+        "defeat": [
+          "それは、あなたに向かって死んだ。そうとしか言いようがない。弾け、垂れ、飛び散り、触れたものはすべて煙を上げる。三太刀目を振るう前に、もう咳が出ていた。脚が濡れた紐のように萎える。相手は、どこかほっとしたようだった。生温かい緑の泥の中へどっかりと腰を据え、あなたの荒い息に合わせてぜいぜいと息をする。長椅子に並んだ老人のように。やがて、息をしているのは片方だけになった。",
+          "それから、荷車が来る。この世界の記憶では今は夕暮れで、回収は夕暮れと決まっていた。濡れ布で口を覆った頭巾姿がふたり、鉤であなたをひっくり返す。知った顔か、いや、知らない。胸当てに白墨で番号を書き、間違え、あなたの袖で拭いて書き直す。山の上へ放り上げられ、頭を下に、靴を引きずったまま、家から家へと運ばれていく。どの家でも、窓がぴしゃりと閉まった。",
+          "穴はもうずっと開いたままだった。誰かが、その日の数を切り上げて読み上げる。縁の向こうで、メーティオンが膝を抱えて歌を口ずさんでいた。勝ち誇ってはいない。ただ、前より少しだけ寂しそうだ。一度くらいは違う終わり方をするかもしれないと、望みをかけていたように。彼女はあなたを、生まれでもないこの世界の項に加えた。そして次の誰かのために幻が始まるたび、闇の中の咳はひとつ多く、荷車の一台からは、旅人の靴が垂れている。"
+        ],
+        "title": "切り上げられた死者",
+        "reason": "滅んだ世界の病に倒れ、番号を書かれて死体の荷車に積まれた"
+      },
+      "de": {
+        "background": [
+          "Meteions Nest liegt am Rand des Universums, und der Weg dorthin führt durch das Ende anderer Welten. Sie hat sie alle aufgehoben, wie ein anderes Kind Blumen presst. Du suchst eine Antwort auf die Verzweiflung? Gut, sagt sie, dann hör erst einmal denen zu, die vor dir gefragt haben.",
+          "Die erste dieser Welten gehörte den Grebuloff, und sie verfault. Eine Seuche kam ins Wasser, in die Luft, in sie selbst. Erst gingen die Heilmittel aus, dann die Heiler, und zuletzt verriegelten die Gesunden ihre Türen und verbrannten jeden, der hustete. Du kommst um Zeitalter zu spät. Trotzdem sind sie hier und wiederholen ihre letzten Tage, und einer von ihnen schleppt sich, schon halb zerflossen, durch den Schleim auf dich zu. Kämpfen will er eigentlich nicht. Er will nur damit nicht allein sein."
+        ],
+        "defeat": [
+          "Er stirbt dich an. Anders kann man es nicht sagen. Er platzt und trieft und spritzt, was er berührt, raucht, und du hustest, noch ehe du den dritten Hieb getan hast. Deine Beine werden zu nassem Bindfaden. Das Wesen wirkt erleichtert. Schwer lässt es sich neben dir im warmen grünen Matsch nieder und röchelt im Takt mit dir, wie zwei alte Leute auf einer Bank, bis nur noch einer von euch beiden es tut.",
+          "Dann kommen die Karren. In der Erinnerung dieser Welt ist es Abend, und abends wird eingesammelt. Zwei Vermummte mit Haken und feuchten Tüchern vor dem Mund drehen dich um. Kennst du den? Nein. Sie schreiben dir mit Kreide eine Nummer auf den Brustpanzer, verschreiben sich, wischen es mit deinem Ärmel ab und schreiben es neu. Du landest obenauf, Kopf nach unten, die Stiefel schleifen, und wirst von Haus zu Haus gerollt, und an jedem Haus schlägt ein Fenster zu.",
+          "Die Grube steht schon lange offen. Eine Stimme verliest die Tageszahl, aufgerundet. Jenseits des Randes sitzt Meteion mit angezogenen Knien und summt, nicht triumphierend, nur ein wenig trauriger, als hätte sie gehofft, dass es ein einziges Mal anders ausgeht. Sie ordnet dich in ihrer Sammlung unter dieser Welt ein, obwohl du nie von hier warst. Und jedes Mal, wenn das Trugbild für den Nächsten von vorn beginnt, hustet es im Dunkeln einmal öfter, und von einem der Karren hängen die Stiefel eines Reisenden."
+        ],
+        "title": "Aufgerundet",
+        "reason": "Die Seuche einer toten Welt holte dich, und der Leichenkarren kam"
+      },
+      "fr": {
+        "background": [
+          "Le nid de Météion se trouve au bord de l'univers, et l'on y va en traversant la fin d'autres mondes. Elle les a tous gardés, comme une autre enfant garderait des fleurs séchées. Vous cherchez une réponse au désespoir ? Soit, dit-elle. Écoutez d'abord ceux qui l'ont cherchée avant vous.",
+          "Le premier de ces mondes était celui des Grébuloffs, et il pourrit. Un mal est entré dans l'eau, dans l'air, en eux. Les remèdes ont manqué, puis les guérisseurs, et à la fin, les bien portants ont barricadé leurs portes et brûlé quiconque toussait. Vous arrivez avec des âges de retard. Ils sont pourtant là, à rejouer leurs derniers jours, et l'un d'eux, à demi dissous, se traîne vers vous dans la vase. Il ne tient pas spécialement à se battre. Il ne veut pas rester seul avec ça."
+        ],
+        "defeat": [
+          "Il vous meurt dessus. On ne saurait le dire autrement. Il éclate, il suinte, il éclabousse, tout ce qu'il touche fume, et vous toussez avant d'avoir porté votre troisième coup. Vos jambes deviennent de la ficelle mouillée. La créature paraît soulagée. Elle s'installe pesamment à côté de vous dans la boue tiède et verte et se met à râler en mesure, comme deux vieux sur un banc, jusqu'à ce qu'il n'y en ait plus qu'un pour le faire.",
+          "Puis viennent les charrettes. Dans le souvenir de ce monde, c'est le soir, et le soir, on ramasse. Deux silhouettes encapuchonnées, un linge humide sur la bouche, vous retournent avec leurs crochets. Tu connais ? Non. Elles tracent à la craie un numéro sur votre plastron, se trompent, l'effacent avec votre manche et le refont. On vous hisse au sommet du chargement, tête en bas, bottes traînantes, et l'on vous roule de maison en maison, et à chaque maison, une fenêtre claque.",
+          "La fosse est ouverte depuis longtemps. Une voix lit le total du jour, arrondi. Au-delà du bord, Météion, les genoux ramenés contre elle, fredonne, sans triompher, juste un peu plus triste, comme si elle avait espéré qu'une fois, une seule, cela finisse autrement. Elle vous range dans sa collection avec ce monde, qui n'a jamais été le vôtre. Et chaque fois que la vision recommence pour qui viendra ensuite, il y a dans le noir une toux de plus, et à l'une des charrettes pendent des bottes de voyage."
+        ],
+        "title": "Total arrondi",
+        "reason": "La peste d'un monde mort vous a pris, et la charrette est passée"
+      },
+      "zh": {
+        "background": [
+          "梅蒂恩的巢在宇宙的尽头，通往那里的路，要穿过一个又一个世界的末日。她把它们全都收藏了起来，就像别的孩子收集压花一样。你想找到对绝望的回答？那好，她说，先听听那些比你更早发问的人怎么说吧。",
+          "第一个世界属于格雷布洛弗人，它正在腐烂。疫病进了水里，进了空气里，进了他们自己的身体里。先是药用完了，接着大夫也用完了，到最后，健康的人闩上门，把每一个咳嗽的人拖去烧掉。你来晚了不知多少个时代。可他们还在这里，一遍遍重演着最后的日子。其中一个，身子已经化了一半，正从黏液里朝你爬过来。它倒也不是特别想打架，它只是不想一个人待着受这份罪。"
+        ],
+        "defeat": [
+          "它冲着你死了。除此之外，实在没有别的说法。它爆开，淌水，四处飞溅，沾到什么什么就冒烟。你第三下还没砍出去，就已经咳了起来，两条腿软得像湿透的绳子。那东西倒像是松了口气，沉甸甸地在你身旁温热的绿泥里坐下，跟着你的喘息一起呼哧呼哧地喘，像长椅上并排坐着的两个老人。喘到后来，就只剩下一个在喘了。",
+          "然后，板车来了。在这个世界的记忆里，此刻是傍晚，而傍晚是收尸的时候。两个蒙着湿布、戴着兜帽的人用钩子把你翻过来。认识吗？不认识。他们用粉笔在你胸甲上写了个号码，写错了，拿你的袖子擦掉，重新写过。你被甩到车堆顶上，头朝下，靴子拖在地上，一家一家地推过去。每到一家，就有一扇窗户砰地关上。",
+          "大坑已经敞开很久了。有个声音在念当天的数目，凑了个整。坑沿外面，梅蒂恩抱着膝盖哼着歌，并没有得意，只是比先前更难过了一点，仿佛她也曾盼过，哪怕只有一次，结局能不一样。她把你归进了这个世界的那一页，虽然你从来就不是这里的人。从此，每当幻象为下一位来客重新开始，黑暗里总会多出一声咳嗽，而其中一辆板车上，耷拉着一双旅人的靴子。"
+        ],
+        "title": "凑整的那一个",
+        "reason": "你染上了亡世的瘟疫，被粉笔编上号，扔上了运尸的板车"
+      }
+    }
+  },
+  {
+    "battles": [2147614804],
+    "note": "the Dead Ends - Boss 2: Peacekeeper, second vision: a world that died of war",
+    "text": {
+      "en": {
+        "background": [
+          "The second world Meteion kept for you is gray with ash. Two sides fought here for so long that the reasons wore away, and in the end each side built weapons to spare its children from having to fight. The weapons were excellent. There are no children.",
+          "You walk between shell craters while loudspeakers, quite undamaged, urge both armies to lay down their arms. Nobody is left to do so. Only the machine that was built to put an end to the war still makes its rounds, and it did put an end to it. The Peacekeeper has not had a hostile contact in ages. Now its lamps swing round and settle on you, an armed person of unknown allegiance, standing upright in a pacified zone."
+        ],
+        "defeat": [
+          "“Lay down your weapon,” says the Peacekeeper, and shoots it out of your hand. “Thank you for your cooperation.” It is courteous to the last. Each salvo is announced beforehand, with the recommended distance, and the recommended distance is always a little farther than you can run. When you raise your arms it registers two raised objects and neutralizes those. When you lie still it fires once more, and wishes you a safe day.",
+          "Then peace breaks out. The loudspeakers play an anthem with a scratch in it. Four small drones gather you up and set you down in the middle of the square, at the foot of a monument that has been waiting for its figure, and the Peacekeeper bends an iron bar around your chest so that you will stand. A plaque is stamped out. THE LAST ENEMY. Now that the final belligerent has been found, the war can officially be declared over. The machine salutes you. It has been looking forward to this for nine hundred years.",
+          "Every morning at eight it is declared over again. Confetti made of old ration cards drifts down on your helm, the anthem sticks at the same place, and a recorded crowd cheers two nations that no longer exist. Meteion listens from a burned-out window with her chin in her hands. “They were so happy with it,” she says to nobody. “You see? This was the best they could do.” Beyond her lies the way to the nest, which no one is walking now."
+        ],
+        "title": "Monument to the Last Enemy",
+        "reason": "The Peacekeeper shot you politely and declares peace over you each dawn"
+      },
+      "ja": {
+        "background": [
+          "メーティオンが取ってあったふたつ目の世界は、灰で覆われていた。理由が擦り切れてしまうほど長く、ふたつの国が戦い続けた場所だ。しまいには、わが子を戦場に出さずに済むようにと、双方が兵器を造った。優れた兵器だった。子供は、もうどこにもいない。",
+          "砲弾の穴の間を歩くあなたの頭上で、傷ひとつない拡声器が、両軍に武器を捨てるよう呼びかけ続けている。捨てる者は残っていない。今も巡回しているのは、戦争を終わらせるために造られた機械だけだ。そして確かに、それは戦争を終わらせた。敵対反応は、もう幾時代も途絶えている。そのピースキーパーの灯が、ゆっくりと巡り、あなたの上で止まった。平定済みの区域に、所属不明の武装した者がひとり、立っている。"
+        ],
+        "defeat": [
+          "「武器を捨ててください」。ピースキーパーはそう告げて、あなたの手から武器を撃ち飛ばした。「ご協力に感謝します」。最後まで礼儀正しかった。斉射の前には必ず予告があり、推奨される避難距離まで教えてくれる。その距離は、いつも走れるより少しだけ遠い。両手を挙げれば、挙がったものがふたつ検知され、それぞれ無力化された。動かなくなると、もう一発撃ってから、安全な一日を、と言った。",
+          "そして、平和が訪れた。拡声器が、途中に傷のある国歌を流し始める。小さな飛行機械が四つであなたを運び、広場の真ん中、像が載るのを待ち続けていた台座に据えた。立っていられるように、ピースキーパーが鉄の棒を曲げて胸に回す。銘板が打ち出された。「最後の敵」。最後の交戦者が見つかった以上、戦争は正式に終結を宣言できるのだ。機械は敬礼した。九百年、この日を待っていた。",
+          "終戦は、毎朝八時に改めて宣言される。古い配給券で作った紙吹雪が兜に降り、国歌は同じところで引っかかり、録音された群衆が、もう存在しないふたつの国に歓声を送る。焼け落ちた窓辺で、メーティオンが頬杖をついて聞いていた。「みんな、すごく喜んでたんだよ」と、誰にともなく言う。「ね？　これが、あの人たちにできた、いちばんいいことだったの」。その後ろには巣へ続く道が延びている。歩く者は、もういない。"
+        ],
+        "title": "最後の敵の記念像",
+        "reason": "ピースキーパーに丁重に撃たれ、毎朝八時の終戦宣言の像にされた"
+      },
+      "de": {
+        "background": [
+          "Die zweite Welt, die Meteion für dich aufgehoben hat, ist grau vor Asche. Zwei Seiten haben hier so lange gekämpft, dass sich die Gründe abgenutzt haben, und am Ende baute jede Seite Waffen, um ihren Kindern das Kämpfen zu ersparen. Die Waffen waren ausgezeichnet. Kinder gibt es keine mehr.",
+          "Du gehst zwischen Granattrichtern umher, während unversehrte Lautsprecher beide Armeen auffordern, die Waffen niederzulegen. Es ist niemand mehr da, der das tun könnte. Nur die Maschine, die den Krieg beenden sollte, dreht noch ihre Runden, und beendet hat sie ihn ja. Seit Ewigkeiten hatte der Friedenswächter keinen Feindkontakt. Nun schwenken seine Lampen herum und bleiben an dir hängen, einer bewaffneten Person unbekannter Zugehörigkeit, die aufrecht in einer befriedeten Zone steht."
+        ],
+        "defeat": [
+          "„Legen Sie die Waffe nieder“, sagt der Friedenswächter und schießt sie dir aus der Hand. „Vielen Dank für Ihre Mitarbeit.“ Er bleibt höflich bis zuletzt. Jede Salve wird vorher angekündigt, samt empfohlenem Sicherheitsabstand, und der ist immer ein wenig weiter, als du rennen kannst. Als du die Arme hebst, erfasst er zwei erhobene Objekte und neutralisiert sie. Als du still liegst, feuert er noch einmal und wünscht dir einen sicheren Tag.",
+          "Dann bricht der Frieden aus. Die Lautsprecher spielen eine Hymne mit einem Kratzer darin. Vier kleine Drohnen sammeln dich auf und stellen dich mitten auf den Platz, auf einen Sockel, der schon lange auf seine Figur wartet, und der Friedenswächter biegt dir eine Eisenstange um die Brust, damit du stehen bleibst. Eine Plakette wird gestanzt. DER LETZTE FEIND. Da nun der letzte Kriegsteilnehmer gefunden ist, kann der Krieg offiziell für beendet erklärt werden. Die Maschine salutiert. Darauf hat sie sich neunhundert Jahre lang gefreut.",
+          "Jeden Morgen um acht wird er aufs Neue für beendet erklärt. Konfetti aus alten Lebensmittelmarken rieselt auf deinen Helm, die Hymne hängt an derselben Stelle, und eine Menge vom Band bejubelt zwei Nationen, die es nicht mehr gibt. In einem ausgebrannten Fenster hört Meteion zu, das Kinn in die Hände gestützt. „Sie haben sich so darüber gefreut“, sagt sie zu niemandem. „Siehst du? Etwas Besseres ist ihnen nicht eingefallen.“ Hinter ihr liegt der Weg zum Nest, und keiner geht ihn mehr."
+        ],
+        "title": "Denkmal des letzten Feinds",
+        "reason": "Der Friedenswächter erschoss dich höflich und feiert jeden Morgen Frieden"
+      },
+      "fr": {
+        "background": [
+          "Le deuxième monde que Météion a gardé pour vous est gris de cendres. Deux camps s'y sont battus si longtemps que les raisons se sont usées, et à la fin, chacun a construit des armes pour épargner à ses enfants d'avoir à se battre. Les armes étaient excellentes. Il n'y a plus d'enfants.",
+          "Vous marchez entre les trous d'obus tandis que des haut-parleurs intacts invitent les deux armées à déposer les armes. Il ne reste personne pour le faire. Seule la machine conçue pour mettre fin à la guerre poursuit sa ronde, et elle y a bel et bien mis fin. Voilà des âges que le Pacificateur n'a plus eu de contact hostile. À présent, ses lampes pivotent et s'arrêtent sur vous : individu armé, allégeance inconnue, debout en zone pacifiée."
+        ],
+        "defeat": [
+          "« Veuillez déposer votre arme », dit le Pacificateur, et d'un tir il vous la fait sauter des mains. « Merci de votre coopération. » Il reste courtois jusqu'au bout. Chaque salve est annoncée, avec la distance de sécurité recommandée, laquelle est toujours un peu plus grande que ce que vous pouvez courir. Vous levez les bras : il détecte deux objets levés et les neutralise. Vous ne bougez plus : il tire encore une fois et vous souhaite une journée sans danger.",
+          "Puis la paix éclate. Les haut-parleurs jouent un hymne rayé. Quatre petits drones vous ramassent et vous posent au milieu de la place, sur un socle qui attendait depuis longtemps sa statue, et le Pacificateur courbe une barre de fer autour de votre poitrine pour que vous teniez droit. On emboutit une plaque : LE DERNIER ENNEMI. L'ultime belligérant étant retrouvé, la guerre peut être officiellement déclarée finie. La machine vous salue. Elle s'en réjouissait depuis neuf cents ans.",
+          "Chaque matin, à huit heures, on la déclare finie à nouveau. Des confettis découpés dans de vieux tickets de rationnement pleuvent sur votre casque, l'hymne accroche au même endroit, et une foule enregistrée acclame deux nations qui n'existent plus. D'une fenêtre calcinée, Météion écoute, le menton dans les mains. « Ils en étaient si contents, dit-elle à personne. Tu vois ? C'est ce qu'ils ont su faire de mieux. » Derrière elle s'ouvre le chemin du nid, où plus personne ne marche."
+        ],
+        "title": "Au dernier ennemi",
+        "reason": "Le Pacificateur vous a abattu poliment et fête la paix chaque matin"
+      },
+      "zh": {
+        "background": [
+          "梅蒂恩为你留着的第二个世界，满目灰烬。两个国家在这里打了太久，久到连开战的理由都磨没了。到最后，双方都造起了兵器，为的是不让自己的孩子再上战场。兵器造得非常出色。孩子倒是一个也没有了。",
+          "你走在弹坑之间，完好无损的扩音器还在呼吁两军放下武器。已经没有人可以放下武器了。只有那台为终结战争而造的机器，仍在照常巡逻，而它也确实终结了战争。和平捍卫者已经许多个时代没有发现过敌情。此刻，它的探灯缓缓转过来，停在了你身上：一名所属不明的武装人员，直立于已平定区域内。"
+        ],
+        "defeat": [
+          "“请放下武器。”和平捍卫者说着，一枪把你手里的武器打飞了。“感谢您的配合。”它自始至终彬彬有礼。每次齐射之前都有预告，还附上建议撤离距离，而这个距离，总比你跑得到的地方再远那么一点。你举起双手，它检测到两个举起的物体，便分别予以清除。你躺着不动了，它又补了一发，祝你度过平安的一天。",
+          "于是，和平降临了。扩音器奏起国歌，唱片上有道划痕。四架小飞行器把你收拢起来，安放到广场正中的基座上，那基座已经等它的雕像等了很久。为了让你站稳，和平捍卫者弯了一根铁条箍在你胸前，又当场冲压出一块铭牌：最后的敌人。既然最后一名交战者已经找到，战争就可以正式宣告结束了。机器向你敬了个礼。为了这一天，它盼了九百年。",
+          "每天早晨八点，战争都要重新宣告结束一次。用旧粮票剪成的彩纸屑飘落在你的头盔上，国歌总在同一个地方卡住，录音里的人群向两个早已不存在的国家欢呼。梅蒂恩坐在烧空了的窗台上，双手托腮听着。“他们当时可高兴了，”她自言自语，“你看，他们能做到的最好的事，就是这个了。”在她身后，通往巢穴的路还在那里，只是再也没有人走了。"
+        ],
+        "title": "最后一个敌人的纪念像",
+        "reason": "和平捍卫者礼貌地击毙了你，每天早上八点对着你宣布停战"
+      }
+    }
+  }
+]

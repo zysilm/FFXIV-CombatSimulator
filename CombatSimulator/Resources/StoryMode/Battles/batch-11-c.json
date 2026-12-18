@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [2147513753],
+    "note": "the Tower at Paradigm's Breach, final boss - Her Inflorescence",
+    "text": {
+      "en": {
+        "background": [
+          "The tower has no roof. It ends where the sky should begin, and there the white sphere hangs that all of this has come from: the androids who burned Komra, the copied factory, the pale walls that rose in a single night over the Duergar Mountains. A girl in red was waiting beside it. There were many of her, and each of them went into the light.",
+          "Now the sphere opens like a bud. What unfolds from it is taller than the tower, shaped like a woman and white as paper, and behind her head something is tearing the heavens open from the other side. 2B and 9S raise their swords next to you. Anogg stands very still and looks as if she had recognized someone. If this flower is allowed to bloom to the end, there will be no Norvrandt left for it to bloom in."
+        ],
+        "defeat": [
+          "She lifts you by the collar between two fingers, as one would pick something out of a meadow. Then she begins to pluck. A pauldron. A greave. She lets each piece fall, and from the mouths of all the girls in red comes a soft double voice, counting it off: it ends, it ends not, it ends. She is in no hurry. A game like this is decided by the number of petals, and you wore a great many buckles.",
+          "When there is nothing left to take, the last word is “ends.” It seems to please her. She turns you a little by the stalk, notices that you have wilted, and drops you over the edge. It is a long tower. White leaves snow down around you the entire way, and the dwarves at the bottom, who were told to look up and hope, get to see first a helmet, then boots, then you.",
+          "She stoops once more, for she is tidy. She lays you between two slabs of the fallen battlements and presses down with the flat of her hand. That is how one keeps a flower from a place to which one will never return.",
+          "Konogg pulls at the slab until his fingers bleed. He keeps calling for his sister, who has gone up, and is told by the others to hush. It has become so quiet. The gate in the sky stands open, the sea of Kholusia is turning white from the horizon inward, and one after another the villages stop answering."
+        ],
+        "title": "A Pressed Flower",
+        "reason": "She plucked you like a daisy, piece by piece, until the world was lost"
+      },
+      "ja": {
+        "background": [
+          "塔に屋根はなかった。空が始まるはずのところで途切れ、そこに「白い球」が浮かんでいる。コメラを焼いたアンドロイドも、複製された工場も、ドヴェルガル山脈に一夜で生えた白い壁も、すべてはここから出てきた。傍らには赤い服の少女が待っていた。少女は何人もいて、ひとり残らず光の中へ入っていった。",
+          "いま、球は蕾のように開いていく。現れたものは塔よりも高く、女の形をして紙のように白い。その頭の後ろで、何かが向こう側から天を引き裂こうとしていた。２Ｂと９Ｓが隣で剣を構える。アノッグは身じろぎもせず、知った顔でも見つけたような目をしていた。この花が咲ききってしまえば、咲く場所であるノルヴラントのほうが、もう残らない。"
+        ],
+        "defeat": [
+          "二本の指が、あなたの襟をつまんだ。野原で何かを摘むような手つきだった。それから、むしり始める。肩当てを一枚。脛当てを一枚。はらりと落ちるたびに、赤い少女たちの口から重なり合った声がこぼれ、数えていく。終わる。終わらない。終わる。急ぐ様子はない。この遊びは花びらの枚数で決まるもので、あなたは留め具をずいぶんたくさん着けていた。",
+          "むしるものがなくなったとき、最後の言葉は「終わる」だった。満足そうに見えた。茎を持つようにあなたをくるりと回し、萎れていると気づくと、縁の外で指を離す。長い塔だった。落ちる間ずっと、白い葉が雪のように舞っていた。空を見上げて望みを持てと言われていた麓のドワーフたちは、まず兜を、次に靴を、それからあなたを見た。",
+          "神はもう一度だけ身を屈めた。きちんとした性分らしい。崩れた胸壁の石板を二枚選び、その間にあなたを挟んで、手のひらで静かに押した。二度と来ることのない場所の花は、そうやって取っておくものだ。",
+          "コノッグは指から血が出るまで石板を引っ張っていた。上へ行ったきりの姉を呼び続け、周りの者にしいっと窘められる。あたりが、あまりに静かになっていたからだ。空の門は開いたまま、コルシアの海は水平線のほうから白くなり、村がひとつずつ、呼びかけに答えなくなっていった。"
+        ],
+        "title": "押し花",
+        "reason": "花占いのように一枚ずつむしられ、占いは「終わる」と出た"
+      },
+      "de": {
+        "background": [
+          "Der Turm hat kein Dach. Er hört dort auf, wo der Himmel anfangen sollte, und dort hängt die weiße Kugel, aus der das alles gekommen ist: die Androiden, die Komra verbrannten, die kopierte Fabrik, die bleichen Mauern, die in einer einzigen Nacht über dem Duergar-Gebirge aufragten. Daneben hat ein Mädchen in Rot gewartet. Es gab viele von ihr, und jede einzelne ist ins Licht gegangen.",
+          "Nun öffnet sich die Kugel wie eine Knospe. Was sich entfaltet, ist höher als der Turm, hat die Gestalt einer Frau und ist weiß wie Papier, und hinter ihrem Haupt reißt etwas von der anderen Seite her den Himmel auf. 2B und 9S heben neben dir die Schwerter. Anogg steht ganz still, als hätte sie jemanden wiedererkannt. Blüht diese Blume zu Ende, dann gibt es kein Norvrandt mehr, in dem sie blühen könnte."
+        ],
+        "defeat": [
+          "Mit zwei Fingern nimmt sie dich am Kragen, wie man auf einer Wiese etwas pflückt. Dann fängt sie an zu zupfen. Ein Schulterstück. Eine Beinschiene. Jedes Teil lässt sie fallen, und aus den Mündern all der Mädchen in Rot zählt eine leise, doppelte Stimme mit: Es endet, es endet nicht, es endet. Sie hat es nicht eilig. So ein Spiel entscheidet sich an der Zahl der Blütenblätter, und du trägst sehr viele Schnallen.",
+          "Als nichts mehr zu zupfen ist, lautet das letzte Wort „endet“. Das scheint ihr zu gefallen. Sie dreht dich ein wenig am Stiel, merkt, dass du verwelkt bist, und lässt dich über den Rand fallen. Es ist ein langer Turm. Die ganze Zeit schneien weiße Blätter um dich her, und die Zwerge unten, denen man gesagt hat, sie sollten hinaufschauen und hoffen, sehen erst einen Helm, dann Stiefel, dann dich.",
+          "Noch einmal beugt sie sich herab, denn sie hat Sinn für Ordnung. Sie legt dich zwischen zwei Platten der eingestürzten Zinnen und drückt mit der flachen Hand darauf. So bewahrt man eine Blume von einem Ort, an den man nie zurückkehren wird.",
+          "Konogg zerrt an der Platte, bis ihm die Finger bluten. Er ruft nach seiner Schwester, die hinaufgegangen ist, und die anderen machen Scht, weil es so still geworden ist. Das Tor im Himmel steht offen, das Meer um Kholusia wird vom Horizont her weiß, und ein Dorf nach dem anderen gibt keine Antwort mehr."
+        ],
+        "title": "Gepresste Blume",
+        "reason": "Sie zupfte dich Stück für Stück, und am Ende hieß es: Es endet"
+      },
+      "fr": {
+        "background": [
+          "La tour n'a pas de toit. Elle s'arrête là où le ciel devrait commencer, et c'est là que flotte la sphère blanche d'où tout est sorti : les androïdes qui ont brûlé Komra, la réplique de l'usine, ces murs pâles dressés en une nuit au-dessus des montagnes des Duergars. Une fillette en rouge attendait à côté. Elles étaient nombreuses, toutes pareilles, et toutes sont entrées dans la lumière.",
+          "À présent, la sphère s'ouvre comme un bouton. Ce qui s'en déploie est plus haut que la tour, a la forme d'une femme et la blancheur du papier, et derrière sa tête, quelque chose déchire le ciel depuis l'autre côté. 2B et 9S lèvent leurs épées près de vous. Anogg ne bouge plus, comme si elle venait de reconnaître quelqu'un. Si cette fleur achève d'éclore, il ne restera plus de Norvrandt où fleurir."
+        ],
+        "defeat": [
+          "Elle vous prend par le col entre deux doigts, comme on cueille quelque chose dans un pré. Puis elle effeuille. Une épaulière. Une jambière. Elle laisse tomber chaque pièce, et de la bouche de toutes les fillettes en rouge sort une voix douce et double, qui compte : ça finit, ça ne finit pas, ça finit. Elle n'est pas pressée. Ce jeu-là se décide au nombre de pétales, et vous portiez beaucoup de boucles.",
+          "Quand il n'y a plus rien à ôter, le dernier mot est « finit ». Cela semble lui plaire. Elle vous fait tourner un peu par la tige, constate que vous avez fané et vous lâche dans le vide. La tour est haute. Des feuilles blanches neigent autour de vous jusqu'en bas, et les Nains, à qui l'on avait dit de lever les yeux et d'espérer, voient arriver un casque, puis des bottes, puis vous.",
+          "Elle se penche encore une fois, car elle a le goût du soin. Elle vous glisse entre deux dalles du parapet écroulé et appuie du plat de la main. C'est ainsi que l'on garde une fleur d'un endroit où l'on ne reviendra jamais.",
+          "Konogg tire sur la dalle jusqu'à s'en faire saigner les doigts. Il appelle sa sœur, partie là-haut, et les autres lui font signe de se taire, tant le silence est devenu grand. La porte du ciel reste ouverte, la mer de Kholusia blanchit depuis l'horizon, et l'un après l'autre, les villages cessent de répondre."
+        ],
+        "title": "Fleur séchée",
+        "reason": "Elle vous a effeuillé comme une marguerite, et le compte était mauvais"
+      },
+      "zh": {
+        "background": [
+          "这座塔没有屋顶，它在本该是天空开始的地方戛然而止，白色的球体就浮在那里。烧毁古姆拉村的人造人，被复制出来的工厂，一夜之间耸立在侏儒山脉上的惨白高墙，统统都是从它里面出来的。球旁边等着一个红衣少女。她有许许多多个，而每一个都走进了光里。",
+          "此刻，球体像花苞一样绽开了。从里面舒展开来的东西比塔还要高，形貌像个女人，身子白得像纸，在她脑后，有什么正从另一头把天撕开。2B和9S在你身旁举起了剑。阿诺古一动不动地站着，那眼神仿佛认出了什么人。倘若让这朵花一直开到最后，世上就不会再有一个诺弗兰特可供它开放了。"
+        ],
+        "defeat": [
+          "她用两根手指捏住你的衣领，就像在草地上随手摘了朵什么。然后她开始一片一片地揪。一块肩甲，一块护腿。每揪下来一片就松手让它飘落，而所有红衣少女的嘴里便传出轻柔的重叠的嗓音，替她数着：会完，不会完，会完。她一点也不着急。这种游戏全看花瓣的数目，而你身上的搭扣实在不少。",
+          "等到再没有东西可揪，最后落在口中的是“会完”。她似乎很满意，捏着花茎似的把你转了半圈，发现你已经蔫了，便在塔沿外松开了手。塔很高。白色的叶片一路像雪一样绕着你飞。人们曾叫塔下的矮人们抬头仰望，不要放弃希望，于是他们先看见一顶头盔，再看见一双靴子，最后看见了你。",
+          "她又弯下一次腰，因为她做事讲究。她把你夹在两块塌下来的城垛石板中间，用手掌轻轻压平。对于一个再也不会回来的地方，人们就是这样留住那里的一朵花的。",
+          "科诺古去搬那块石板，直到十根手指都渗出血来。他不停地喊着上了塔的姐姐，旁人叫他小声些，因为四周实在太静了。天上的门还敞着，珂露西亚的海从天际线那边开始一点点变白，而村庄一个接一个地，不再有人应声了。"
+        ],
+        "title": "一朵压花",
+        "reason": "她像揪花瓣占卜一样把你一片片揪光，最后一片是“会完”"
+      }
+    }
+  },
+  {
+    "battles": [2147579289],
+    "note": "the Tower at Paradigm's Breach, boss 1 - Knave of Hearts",
+    "text": {
+      "en": {
+        "background": [
+          "From outside, the tower is a needle of white stone. From inside, it is whatever it pleases. 9S says the place is made of memories that have been copied and badly stacked, and that nobody should trust the walls. You have come with him, with 2B and with Anogg to reach the sphere at the top before it finishes what the androids began in Komra.",
+          "The first hall belongs to a child, or to what a machine thinks a child is. The Knave of Hearts is as big as a barn, round-limbed and pale, with a head that seems too heavy for him, and he is sitting among tumbled blocks, each of them the size of a wagon. He claps when he sees you. He has been alone in here with his toys. Now there are new ones."
+        ],
+        "defeat": [
+          "He plays the way small children play, with his whole weight. He jumps because he is happy, and the floor jumps with him. He hugs you, and several things give way. He hides behind a block that does not cover him and expects to be looked for, and when you do not come, since you are lying under the previous block, he fetches you and shows you where he was.",
+          "Then he builds. It is to be a tower, as tall as the one outside, with you at the very top. He sets you down carefully, sitting, with your hands in your lap. You slump. He sits you up. You slump again. He leans his big face close and gives a puff, only to see, and down it all comes, and he laughs until the hall rings and starts over with the first block. There is no bedtime in this place.",
+          "Somewhere in the ninth or tenth tower he finds that your armor comes off and your arms do not go back the way he turned them. His mouth begins to tremble. He lays you in a corner with your face to the wall, where broken toys go, and puts a block in front so that nobody will notice.",
+          "2B and 9S have to leave you there. The two of them fight on up the tower without you, and it is precisely one too few. At night the dwarves of Komra see lights behind the white walls, pulsing slowly, and hear from far up something like a lullaby, sung by a voice that has never been put to bed."
+        ],
+        "title": "Broken Toy",
+        "reason": "The Knave of Hearts built with you, broke you and hid you in a corner"
+      },
+      "ja": {
+        "background": [
+          "外から見れば、塔は白い石の針だ。中に入れば、塔は気の向くままの姿になる。写し取った記憶を雑に積み上げてできた場所だから、壁を信用してはいけない、と９Ｓは言う。てっぺんにある白い球が、コメラで始めたことを終わらせてしまう前に辿り着かなければならない。あなたは９Ｓと２Ｂ、そしてアノッグとともに、ここへ来た。",
+          "最初の広間は、子供の部屋だった。あるいは、機械が考えた子供の。ジャックは納屋ほどもあり、手足は丸く、肌は白く、頭は重たくて支えきれないように見える。荷馬車ほどの積み木が散らばった真ん中に座り込んで、あなたを見ると、ぱちぱちと手を叩いた。ずっとひとりで、玩具と一緒だったのだ。新しい玩具が来た。"
+        ],
+        "defeat": [
+          "小さな子供がするように、彼は全身の重さで遊んだ。嬉しいから跳ねる。すると床も跳ねる。抱きしめられると、体のあちこちで何かが外れた。体のはみ出した積み木の陰に隠れ、探しに来てくれるのを待っている。あなたは一つ前の積み木の下にいるので、探しには行けない。すると自分から迎えに来て、ここにいたんだよ、と場所を見せてくれた。",
+          "それから、積み木が始まった。外の塔と同じくらい高くして、てっぺんにあなたを飾るのだ。膝に手を置いて、そうっと座らせる。あなたは傾く。起こす。また傾く。大きな顔を近づけ、試しにふうっと息を吹きかけると、全部が崩れ落ちた。広間が震えるほど笑って、一段目からやり直す。ここには、寝る時間というものがない。",
+          "九つ目か十つ目の塔の途中で、彼は鎧が取れてしまうこと、そして、ひねった腕が元に戻らないことに気づいた。口元がふるふると震え出す。壊れた玩具はそうすると決めているのか、あなたを部屋の隅に、顔を壁へ向けて寝かせた。ばれないように、その前へ積み木をひとつ置いた。",
+          "２Ｂと９Ｓは、あなたを置いていくしかなかった。ふたりだけで塔を登り続け、そして、ちょうどひとり分だけ足りなかった。夜になると、コメラのドワーフたちは白い壁の奥で灯りがゆっくり明滅するのを見る。遥か上のほうから、子守唄のようなものが聞こえてくる。一度も寝かしつけてもらったことのない声だった。"
+        ],
+        "title": "壊れたおもちゃ",
+        "reason": "ジャックの積み木遊びに使われ、壊れて部屋の隅に隠された"
+      },
+      "de": {
+        "background": [
+          "Von außen ist der Turm eine Nadel aus weißem Stein. Von innen ist er, was ihm gerade einfällt. 9S sagt, der Ort bestehe aus Erinnerungen, die jemand kopiert und schlecht gestapelt habe, und den Wänden solle man nicht trauen. Mit ihm, mit 2B und mit Anogg willst du die Kugel an der Spitze erreichen, ehe sie vollendet, was die Androiden in Komra begonnen haben.",
+          "Der erste Saal gehört einem Kind oder dem, was eine Maschine für ein Kind hält. Der Herzbube ist groß wie eine Scheune, bleich und rundlich, mit einem Kopf, der ihm zu schwer scheint, und er sitzt zwischen umgekippten Bauklötzen, jeder so groß wie ein Wagen. Als er dich sieht, klatscht er in die Hände. Er war hier drin ganz allein mit seinem Spielzeug. Jetzt gibt es neues."
+        ],
+        "defeat": [
+          "Er spielt, wie kleine Kinder spielen, mit dem ganzen Gewicht. Er hüpft, weil er sich freut, und der Boden hüpft mit. Er drückt dich an sich, und mehreres gibt nach. Er versteckt sich hinter einem Klotz, der ihn nicht verdeckt, und will gesucht werden. Als du nicht kommst, weil du unter dem vorigen Klotz liegst, holt er dich und zeigt dir, wo er gewesen ist.",
+          "Dann wird gebaut. Ein Turm soll es werden, so hoch wie der draußen, mit dir auf der Spitze. Behutsam setzt er dich hin, die Hände im Schoß. Du kippst. Er richtet dich auf. Du kippst wieder. Er beugt das große Gesicht heran und pustet, nur um zu sehen, was passiert. Alles stürzt ein, er lacht, dass der Saal dröhnt, und fängt mit dem ersten Klotz von vorn an. Eine Schlafenszeit gibt es hier nicht.",
+          "Beim neunten oder zehnten Turm merkt er, dass deine Rüstung abgeht und dass deine Arme nicht mehr so stehen wie vorher. Seine Unterlippe beginnt zu zittern. Er legt dich mit dem Gesicht zur Wand in eine Ecke, wo kaputtes Spielzeug hinkommt, und schiebt einen Klotz davor, damit es niemand merkt.",
+          "2B und 9S müssen dich zurücklassen. Zu zweit kämpfen sie sich weiter hinauf, und es ist genau einer zu wenig. Nachts sehen die Zwerge von Komra hinter den weißen Mauern ein Licht langsam an- und abschwellen, und von weit oben klingt etwas wie ein Schlaflied, gesungen von einer Stimme, die nie jemand zu Bett gebracht hat."
+        ],
+        "title": "Kaputtes Spielzeug",
+        "reason": "Der Herzbube baute mit dir Türme und versteckte dich dann in der Ecke"
+      },
+      "fr": {
+        "background": [
+          "De dehors, la tour est une aiguille de pierre blanche. De dedans, elle est ce qui lui chante. 9S explique que l'endroit est fait de souvenirs copiés et mal empilés, et qu'il ne faut pas se fier aux murs. Vous êtes là avec lui, avec 2B et avec Anogg pour atteindre la sphère, au sommet, avant qu'elle n'achève ce que les androïdes ont commencé à Komra.",
+          "La première salle appartient à un enfant, ou à ce qu'une machine prend pour un enfant. Jack est grand comme une grange, pâle, tout en rondeurs, avec une tête qui paraît trop lourde pour lui, et il est assis au milieu de cubes renversés gros comme des chariots. En vous voyant, il bat des mains. Il était seul ici avec ses jouets. En voilà de nouveaux."
+        ],
+        "defeat": [
+          "Il joue comme jouent les tout-petits, de tout son poids. Il saute parce qu'il est content, et le sol saute avec lui. Il vous serre dans ses bras, et plusieurs choses cèdent. Il se cache derrière un cube qui ne le cache pas et attend qu'on le cherche. Comme vous ne venez pas, puisque vous êtes sous le cube précédent, il va vous chercher et vous montre où il était.",
+          "Ensuite, il construit. Ce sera une tour, aussi haute que celle de dehors, avec vous tout en haut. Il vous assoit délicatement, les mains sur les genoux. Vous penchez. Il vous redresse. Vous penchez encore. Il approche son gros visage et souffle, pour voir, et tout s'écroule, et il rit à en faire vibrer la salle, puis recommence au premier cube. Ici, l'heure du coucher n'existe pas.",
+          "Vers la neuvième ou la dixième tour, il découvre que votre armure s'enlève et que vos bras ne reviennent pas comme ils étaient. Sa bouche se met à trembler. Il vous couche dans un coin, face au mur, là où vont les jouets cassés, et pousse un cube devant pour que personne ne s'en aperçoive.",
+          "2B et 9S doivent vous laisser là. Ils continuent l'ascension à deux, et il manque exactement une personne. La nuit, les Nains de Komra voient derrière les murs blancs des lueurs qui s'enflent et s'éteignent lentement, et entendent descendre de très haut une sorte de berceuse, chantée par une voix que personne n'a jamais bordée."
+        ],
+        "title": "Le jouet cassé",
+        "reason": "Jack a joué aux cubes avec vous, puis vous a caché dans un coin"
+      },
+      "zh": {
+        "background": [
+          "从外面看，这座塔是一根白石头的针；走到里面，它爱是什么样就是什么样。9S说，这地方是用复制来的记忆胡乱堆成的，墙壁一概信不得。你和他、2B还有阿诺古一起上来，是要赶在塔顶的白色球体把人造人在古姆拉村开了头的事做完之前，抢先到它面前。",
+          "头一间大厅住着个孩子，或者说，住着机器心目中的孩子。杰克有一座谷仓那么大，白白胖胖，手脚滚圆，脑袋沉得像是自己都撑不住。他坐在一地翻倒的积木当中，每块积木都有马车那么大。看见你，他高兴得拍起手来。他一直一个人待在这里，只有玩具作伴。现在，来新玩具了。"
+        ],
+        "defeat": [
+          "他玩起来跟所有的小小孩一样，全身的分量都用上。他高兴得蹦，地板也跟着蹦。他抱了抱你，你身上好几处地方就松脱了。他躲到一块根本挡不住他的积木后面，等着你去找。你没有去，因为你正躺在前一块积木底下，于是他亲自过来把你接了去，指给你看他刚才藏在哪儿。",
+          "接着他开始搭积木。要搭一座塔，跟外面那座一样高，把你摆在最顶上。他小心翼翼地让你坐好，两只手搁在膝头。你歪了，他扶正，你又歪了。他把大脸凑过来，想试试看，呼地吹了一口气，整座塔哗啦啦全塌了。他笑得大厅嗡嗡直响，又从第一块重新搭起。在这个地方，是没有睡觉时间的。",
+          "搭到第九座还是第十座的时候，他发现你的铠甲会掉，你的胳膊拧过去就拧不回来了。他的嘴角开始发抖。坏掉的玩具该放在墙角，他就让你面朝墙躺在那里，又推了一块积木挡在前面，免得被谁看见。",
+          "2B和9S只能把你留下。他们两个人继续往上打，不多不少，正好差了一个人。夜里，古姆拉的矮人们看见白墙后面有光，缓缓地亮起来，又缓缓地暗下去。从极高的地方飘来一支像是摇篮曲的调子，唱歌的那个声音，从来没有被谁哄睡过。"
+        ],
+        "title": "玩坏的玩具",
+        "reason": "杰克拿你搭积木，玩坏了便藏进墙角，拿积木挡了起来"
+      }
+    }
+  },
+  {
+    "battles": [2147513726],
+    "note": "Eden's Gate: Resurrection - Eden Prime",
+    "text": {
+      "en": {
+        "background": [
+          "The Empty has no birds, no wind to speak of and no color. A century ago the Flood of Light stopped here, and the thing that brought it lies at the bottom of a crater where it fell: the first of all sin eaters, as long as a city. Any sensible person would have left it alone. Ryne gave it a name. She calls it Eden, and she wants to use its power to make the dead land grow again.",
+          "Thancred does not like the plan, and he has said so. Yet somewhere inside the beast there beats a core which might be steered, and whoever is to steer it must first get in alive. Only you can slay a Warden's kind without becoming one. So you are the first to go, alone with those who follow you, and in the white heart of the creature something spreads its wings. It looks like Eden. It has been expecting a thief."
+        ],
+        "defeat": [
+          "Light can be heavy. It settles on you with every beat of those wings, and when you are on your knees, Eden Prime does not strike, but pours. It fills you up as one fills a jug. You hear nothing anymore, and then you are very light indeed. You have the odd impression that your feet are no longer touching the floor.",
+          "They are not. You have wings, two of them, stubby ones, and they do not suit you. Of all the sin eaters it has ever made you are the smallest and the roundest, hardly a hand above the ground, with your own belt still buckled around your middle and nothing left inside that could be ashamed. The Prime regards the result. A general was lost here and a pageboy has been gained.",
+          "So you are put to use. You hover beside the entrance. When something approaches, you ring. You have no voice for it, so you bump your head against the crystal wall, which gives a clear and rather pretty note. Other, larger eaters glide past you without turning. One of them hangs your helmet over your wing, like a cloak in a hallway.",
+          "After three days Ryne no longer waits for permission. She comes with daggers drawn and Thancred behind her, and at the threshold of the core a fat little angel in boots she knows bumps its head against the wall, again and again, to say that there are visitors."
+        ],
+        "title": "Eden's Doorbell",
+        "reason": "Eden Prime poured you full of Light and posted you at the door"
+      },
+      "ja": {
+        "background": [
+          "無の大地には鳥がいない。風らしい風もなく、色もない。百年前、光の氾濫はここで止まった。それを引き起こしたものは、落ちた場所に大穴を穿って、今もその底に横たわっている。街ひとつほどもある、最初の罪喰い。まともな者なら近づきもしないだろう。リーンはそれに名前をつけた。エデン。その力で、死んだ大地をもう一度芽吹かせたいのだという。",
+          "サンクレッドは気が進まず、そう口にもした。だが、あの巨体のどこかには、操れるかもしれない核がある。操るには、まず誰かが生きて中へ入らなければならない。大罪喰いの類を倒して、自分がそうならずに済むのはあなただけだ。だから先頭に立つのはあなたになる。白い心臓部で、何かが翼を広げた。エデンによく似た姿をしている。盗人が来るのを、待っていたのだ。"
+        ],
+        "defeat": [
+          "光にも重さがある。羽ばたきのたびに、それが体へ降り積もっていく。膝をついたとき、エデン・プライムは打ちかかってこなかった。注いだのだ。水差しを満たすように、あなたの中へ。何も聞こえなくなり、それから、体がひどく軽くなる。どうも、足が床についていないような気がした。",
+          "気のせいではない。翼が生えていた。短いのが二枚、ちっとも似合っていない。エデンがこれまでに生んだ罪喰いの中で、あなたはいちばん小さく、いちばん丸い。床から手のひらほど浮かんだ胴には、自分の帯がまだ締まっていて、恥ずかしがる心はもう中に残っていなかった。エデン・プライムは出来栄えを眺めた。将をひとり失わせ、小姓をひとり手に入れたわけである。",
+          "さっそく仕事が与えられた。入口の脇に浮かび、誰かが近づいたら知らせる役だ。声が出ないので、水晶の壁に頭をぶつける。澄んだ、なかなかよい音がした。大きな罪喰いたちは、脇目も振らずに滑り過ぎていく。そのうちの一体が、玄関に外套を掛けるような調子で、あなたの翼にあなたの兜を引っかけていった。",
+          "三日が過ぎ、リーンは許しを待つのをやめた。短剣を抜き、サンクレッドを従えて乗り込んでくる。核の手前で、見覚えのある長靴を履いた小さな丸い天使が、壁に頭をぶつけていた。こつん、こつんと、来客を告げるために、何度でも。"
+        ],
+        "title": "エデンの呼び鈴",
+        "reason": "光を注がれて丸い罪喰いに変わり、来客を知らせる役になった"
+      },
+      "de": {
+        "background": [
+          "In der Großen Leere gibt es keine Vögel, kaum Wind und keine Farben. Vor hundert Jahren kam hier die Flut des Lichts zum Stehen, und das Wesen, das sie brachte, liegt noch immer in dem Krater, den sein Sturz geschlagen hat: der erste aller Sündenvertilger, lang wie eine Stadt. Wer bei Verstand ist, lässt ihn in Ruhe. Ryne hat ihm einen Namen gegeben. Eden nennt sie ihn, und mit seiner Kraft will sie das tote Land wieder grünen lassen.",
+          "Thancred gefällt der Plan nicht, und er hat es gesagt. Doch irgendwo im Inneren schlägt ein Kern, der sich vielleicht lenken lässt, und wer ihn lenken will, muss erst einmal lebend hineinkommen. Nur du kannst so ein Wesen erschlagen, ohne selbst eines zu werden. Also gehst du voran, und im weißen Herzen des Riesen breitet etwas die Schwingen aus. Es sieht aus wie Eden. Es hat mit Dieben gerechnet."
+        ],
+        "defeat": [
+          "Licht kann schwer sein. Mit jedem Schlag dieser Schwingen legt es sich auf dich, und als du auf die Knie sinkst, schlägt Prim-Eden nicht zu. Es gießt. Es füllt dich wie einen Krug. Du hörst nichts mehr, und dann wirst du auf einmal sehr leicht. Dir ist, als berührten deine Füße den Boden nicht mehr.",
+          "Das tun sie auch nicht. Du hast Flügel, zwei Stück, Stummel eigentlich, und sie stehen dir nicht. Unter allen Sündenvertilgern, die Eden je hervorgebracht hat, bist du der kleinste und der rundeste. Du schwebst kaum eine Handbreit über dem Boden, den eigenen Gürtel noch um den Bauch, und in dir ist nichts mehr, das sich schämen könnte. Prim-Eden betrachtet das Ergebnis. So wird aus einem Feldherrn ein Laufbursche.",
+          "Eine Aufgabe findet sich auch. Du schwebst neben dem Eingang, und wenn jemand kommt, klingelst du. Eine Stimme hast du dafür nicht, also stößt du mit dem Kopf gegen die Kristallwand, und das gibt einen klaren, recht hübschen Ton. Die großen Vertilger gleiten an dir vorbei, ohne sich umzudrehen. Einer hängt dir deinen Helm über den Flügel wie einen Mantel an die Garderobe.",
+          "Nach drei Tagen wartet Ryne nicht länger auf Erlaubnis. Sie kommt mit gezogenen Dolchen und Thancred im Rücken, und an der Schwelle zum Kern schlägt ein dickes Engelchen, dessen Stiefel sie kennt, den Kopf gegen die Wand, wieder und wieder, um Besuch zu melden."
+        ],
+        "title": "Edens Türglocke",
+        "reason": "Prim-Eden goss dich voll Licht und stellte dich als Klingel an die Tür"
+      },
+      "fr": {
+        "background": [
+          "Le Grand Vide n'a ni oiseaux, ni vent digne de ce nom, ni couleurs. Il y a cent ans, le Déluge de Lumière s'est arrêté ici, et la chose qui l'a déclenché gît toujours au fond du cratère creusé par sa chute : le premier de tous les purgateurs, long comme une ville. N'importe qui de sensé l'aurait laissé dormir. Ryne lui a donné un nom. Elle l'appelle Éden, et elle veut se servir de sa puissance pour faire reverdir la terre morte.",
+          "Thancred n'aime pas ce plan, et il l'a dit. Mais quelque part dans la bête bat un cœur que l'on pourrait peut-être diriger, et il faut d'abord que quelqu'un y entre vivant. Personne d'autre que vous ne peut abattre un être de cette espèce sans en devenir un. Vous passez donc devant, et dans le cœur blanc du géant, quelque chose déploie ses ailes. Cela ressemble à Éden. Cela s'attendait à des voleurs."
+        ],
+        "defeat": [
+          "La lumière peut être lourde. À chaque battement de ces ailes, elle se dépose sur vous, et lorsque vos genoux touchent le sol, Primo-Éden ne frappe pas : il verse. Il vous remplit comme on remplit une cruche. Vous n'entendez plus rien, puis vous vous sentez soudain d'une grande légèreté. Vous avez la curieuse impression que vos pieds ne touchent plus terre.",
+          "De fait, ils n'y touchent plus. Vous avez des ailes, deux moignons d'ailes plutôt, et elles ne vous vont pas. De tous les purgateurs qu'Éden ait jamais produits, vous voici le plus petit et le plus rond, à peine à une paume du sol, votre propre ceinture toujours bouclée autour du ventre, et plus rien au-dedans qui puisse avoir honte. Primo-Éden considère l'ouvrage. Il a perdu un adversaire et gagné un petit valet.",
+          "On vous trouve aussitôt un emploi. Vous flottez à côté de l'entrée, et quand quelqu'un approche, vous sonnez. Faute de voix, vous vous cognez la tête contre la paroi de cristal, qui rend une note claire et plutôt jolie. Les grands purgateurs passent en glissant sans se retourner. L'un d'eux suspend votre casque à votre aile, comme un manteau dans une entrée.",
+          "Au bout de trois jours, Ryne n'attend plus de permission. Elle arrive dagues au poing, Thancred derrière elle, et au seuil du cœur, un angelot dodu, chaussé de bottes qu'elle connaît, se cogne la tête contre le mur, encore et encore, pour annoncer de la visite."
+        ],
+        "title": "La sonnette d'Éden",
+        "reason": "Primo-Éden vous a rempli de Lumière et posté à l'entrée en angelot"
+      },
+      "zh": {
+        "background": [
+          "空无大地上没有鸟，几乎没有风，也没有颜色。一百年前，光之泛滥就停在了这里，而引发它的那个东西，至今还躺在自己砸出来的大坑底下：世上第一只食罪灵，长得像一座城。头脑清醒的人都会离它远远的，琳却给它起了个名字，叫伊甸。她想借它的力量，让死去的大地重新长出草木。",
+          "桑克瑞德不赞成这个计划，而且也直说了。可是那巨兽体内跳动着一颗核心，说不定能够操控，而要操控它，先得有人活着走进去。杀死这一类东西又不会变成它们的，只有你一个。于是由你打头阵。在巨兽雪白的心脏里，有什么展开了翅膀。它长得很像伊甸。它早就料到会有贼来。"
+        ],
+        "defeat": [
+          "光也是有分量的。那双翅膀每扇动一次，光就往你身上落一层。等你跪倒在地，至尊伊甸没有再打下来，而是往你身子里灌，就像往水罐里倒水一样。你渐渐什么也听不见了，然后突然觉得浑身轻飘飘的，恍惚间，脚好像没有挨着地。",
+          "确实没有挨着。你长出了翅膀，短短的两片，跟你一点也不相称。在伊甸造出来的所有食罪灵里，你是最小的一只，也是最圆的一只，离地只有一巴掌高，肚子上还系着自己的腰带，里面却已经没有什么能觉得丢脸的东西了。至尊伊甸打量着自己的作品。世上少了一员大将，它多了一名小听差。",
+          "差事马上就派下来了。你飘在入口旁边，有谁走近，你就负责通报。你发不出声音，只好拿脑袋去撞水晶墙，撞出来的声音倒清脆悦耳。大个子的食罪灵一只只从你身边滑过，头也不回。其中一只顺手把你的头盔挂在了你的翅膀上，就像进门时把斗篷挂上衣架。",
+          "过了三天，琳不再等任何人点头了。她拔出短剑闯了进来，桑克瑞德紧跟在后。在核心的门槛前，有个圆滚滚的小天使，脚上穿着一双她认得的靴子，正一下又一下地拿头撞着墙，告诉里面：有客人来了。"
+        ],
+        "title": "伊甸的门铃",
+        "reason": "被至尊伊甸灌满了光，变成圆滚滚的小天使，守在门口通报"
+      }
+    }
+  },
+  {
+    "battles": [2147513730],
+    "note": "Eden's Gate: Descent - Voidwalker",
+    "text": {
+      "en": {
+        "background": [
+          "Ryne has done it. She fought the first sin eater for its own body, will against will, and now Eden hangs obediently in the pale sky over the Empty, higher than any airship has gone. There would have been a little celebration at the camp. It was cut short by a shiver of darkness, in a land where there has been nothing but Light for a hundred years.",
+          "Voidsent are pouring into the creature's lower halls, and Thancred and Urianger have run to hold them back. Something else is coming from above. It lands on Eden's upper deck without haste, a figure wrapped in shadow with an enormous hammer over its shoulder, and it looks about like a guest who finds the inn beneath her. Whatever she wants here, it lies behind you."
+        ],
+        "defeat": [
+          "“Is that how one fights these days?” The voice is a girl's, and bored to tears. The hammer is neither. It catches you at the hip and sends you skating the full length of the deck, and the Voidwalker strolls after you, dragging its head along the plates with a noise like a cellar door. She taps you to see if you roll well. You do.",
+          "It turns out that there are ways to pass an afternoon even in a place as dull as this. She bends a few shades into hoops and stands them along the deck. Then she takes her stance, sights along the handle, and plays. You go through the first hoop and the second. You clip the third and she clicks her tongue, at you, not at herself. The shades are obliged to clap. They have very soft hands.",
+          "She needs eleven strokes for the course and finds that disappointing. “It is the ball,” she says. She has the shades take off everything that spoils the run, the buckles, the pack, the boots, and goes round again. Ten. The last stroke she does not aim at all. It is simply the end of the deck, and after it there is a great deal of sky.",
+          "Ryne feels you fall past, for she feels everything that Eden feels. She lets go for a single heartbeat. That is enough. The first sin eater tilts, remembers what it is, and turns its wings toward the last green strip of Norvrandt, while up on the deck a small, cross voice asks if nobody is going to bring some tea."
+        ],
+        "title": "Eleven Strokes",
+        "reason": "The Voidwalker played croquet with you and knocked you off Eden's deck"
+      },
+      "ja": {
+        "background": [
+          "リーンはやり遂げた。最初の罪喰いと、その体を賭けて意志と意志で競い合い、いまエデンはおとなしく、無の大地の白い空に浮かんでいる。どんな飛空艇も届かない高さだ。野営地ではささやかな祝いが開かれるはずだった。それを遮ったのは、闇の気配である。百年のあいだ、光のほかに何もなかったこの土地で。",
+          "下層には妖異が雪崩れ込み、サンクレッドとウリエンジェが食い止めに走った。もうひとつ、上から来るものがある。それは慌てる様子もなく、エデンの甲板へ降り立った。影をまとい、途方もなく大きな槌を肩に担いだ人影だ。安宿に案内された客のような目つきで、あたりを見回している。目当てのものが何であれ、それはあなたの後ろにあった。"
+        ],
+        "defeat": [
+          "「いまどきは、そうやって戦うものなの？」少女の声だ。退屈で死にそうだと言わんばかりの。槌のほうは少しも退屈ではなかった。腰のあたりに食らって、甲板の端から端まで滑っていく。ヴォイドウォーカーは散歩の足取りで追ってきた。引きずられた槌の頭が、地下室の戸のような音を立てる。よく転がるか、こつんとつついて確かめられた。よく転がった。",
+          "こんなつまらない場所にも、午後の潰しようはあるものらしい。彼女は影を何体か折り曲げて輪にし、甲板に並べて立たせた。足の位置を決め、柄に沿って狙いを定め、打つ。あなたは一つ目の輪をくぐり、二つ目もくぐった。三つ目の縁に当たると、舌打ちが聞こえた。自分の腕にではなく、あなたにだ。影たちは拍手をさせられた。とても柔らかい手だった。",
+          "一巡りに十一打。不満らしい。「球が悪いのよ」。転がりを邪魔するもの、留め具、背嚢、長靴を影たちに外させて、もう一巡。十打。最後の一打は、狙いもつけていない。そこで甲板が終わっていただけのことだ。その先には、たっぷりと空があった。",
+          "脇を落ちていくあなたに、リーンは気づいた。エデンが感じるものは、すべて彼女にも伝わるからだ。鼓動ひとつ分だけ、手綱が緩む。それで充分だった。最初の罪喰いはぐらりと傾き、自分が何であったかを思い出し、ノルヴラントに残された最後の緑へと翼を向ける。甲板の上では小さな声が、誰もお茶を淹れてくれないのかと、むくれていた。"
+        ],
+        "title": "十一打",
+        "reason": "ヴォイドウォーカーの槌に打たれ、球遊びの末に空へ落とされた"
+      },
+      "de": {
+        "background": [
+          "Ryne hat es geschafft. Sie hat mit dem ersten Sündenvertilger um seinen eigenen Leib gerungen, Wille gegen Wille, und nun hängt Eden gehorsam am bleichen Himmel über der Großen Leere, höher, als je ein Luftschiff kam. Im Lager hätte es eine kleine Feier gegeben. Ein Schauder von Dunkelheit kam dazwischen, in einem Land, in dem es seit hundert Jahren nichts als Licht gibt.",
+          "In die unteren Hallen strömen Nichtsgesandte, und Thancred und Urianger sind losgerannt, um sie aufzuhalten. Etwas anderes kommt von oben. Ohne Eile landet es auf Edens Deck, eine Gestalt, in Schatten gehüllt, mit einem gewaltigen Hammer über der Schulter, und sieht sich um wie ein Gast, dem die Herberge nicht gut genug ist. Was immer sie hier sucht, liegt hinter dir."
+        ],
+        "defeat": [
+          "„So kämpft man also heutzutage?“ Es ist die Stimme eines Mädchens, und sie langweilt sich zu Tode. Der Hammer ist weniger langweilig. Er erwischt dich an der Hüfte und lässt dich über das ganze Deck schlittern, und die Nichtswandlerin schlendert hinterher und schleift den Hammerkopf über die Platten, dass es klingt wie eine Kellertür. Sie tippt dich an, um zu sehen, ob du gut rollst. Du rollst gut.",
+          "Auch an einem so öden Ort lässt sich also ein Nachmittag herumbringen. Sie biegt ein paar Schatten zu Toren und stellt sie auf dem Deck auf. Dann nimmt sie Haltung an, peilt am Stiel entlang und spielt. Durchs erste Tor gehst du glatt, durchs zweite auch. Am dritten bleibst du hängen, und sie schnalzt mit der Zunge, deinetwegen, nicht ihretwegen. Die Schatten haben zu klatschen. Sie haben sehr weiche Hände.",
+          "Elf Schläge braucht sie für die Runde und ist enttäuscht. „Es liegt an der Kugel.“ Sie lässt die Schatten alles abnehmen, was beim Rollen stört, die Schnallen, den Rucksack, die Stiefel, und fängt von vorn an. Zehn. Beim letzten Schlag zielt sie gar nicht mehr. Dort ist einfach das Deck zu Ende, und dahinter kommt sehr viel Himmel.",
+          "Ryne spürt dich vorbeifallen, denn sie spürt alles, was Eden spürt. Einen Herzschlag lang lässt sie los. Das genügt. Der erste Sündenvertilger neigt sich, besinnt sich darauf, was er ist, und dreht die Schwingen dem letzten grünen Streifen von Norvrandt zu. Oben auf dem Deck fragt eine kleine, verdrossene Stimme, ob ihr hier denn niemand einen Tee bringt."
+        ],
+        "title": "Elf Schläge",
+        "reason": "Die Nichtswandlerin spielte Krocket mit dir, bis das Deck zu Ende war"
+      },
+      "fr": {
+        "background": [
+          "Ryne a réussi. Elle a disputé au premier purgateur son propre corps, volonté contre volonté, et maintenant Éden flotte docilement dans le ciel pâle du Grand Vide, plus haut qu'aucun navire volant. On aurait un peu fêté cela au camp. Un frisson de ténèbres en a décidé autrement, dans une contrée où il n'y a plus que de la lumière depuis cent ans.",
+          "Des créatures du néant envahissent les salles basses, et Thancred et Urianger ont couru les contenir. Autre chose arrive d'en haut. Cela se pose sans hâte sur le pont d'Éden : une silhouette drapée d'ombre, un énorme marteau sur l'épaule, qui regarde autour d'elle comme une cliente à qui l'auberge ne convient pas. Quoi qu'elle soit venue chercher, c'est derrière vous que cela se trouve."
+        ],
+        "defeat": [
+          "« C'est ainsi que l'on se bat, de nos jours ? » La voix est celle d'une jeune fille qui s'ennuie à mourir. Le marteau, lui, n'a rien d'ennuyeux. Il vous prend à la hanche et vous envoie glisser d'un bout à l'autre du pont, et la marcheuse du néant vous suit en flânant, la tête de l'arme raclant les plaques avec un bruit de porte de cave. Elle vous donne une petite tape pour voir si vous roulez bien. Vous roulez bien.",
+          "Même en un lieu aussi morne, il y a donc moyen d'occuper un après-midi. Elle plie quelques ombres en arceaux et les dispose le long du pont. Puis elle se met en position, vise le long du manche et joue. Vous passez le premier arceau, puis le deuxième. Vous heurtez le troisième, et elle claque la langue, contre vous, pas contre elle-même. Les ombres sont priées d'applaudir. Elles ont les mains très douces.",
+          "Il lui faut onze coups pour le parcours, et elle en est déçue. « C'est la boule. » Elle fait ôter par les ombres tout ce qui gêne le roulement, les boucles, le sac, les bottes, et recommence. Dix. Pour le dernier coup, elle ne vise même pas. C'est simplement là que le pont s'arrête, et après le pont, il y a beaucoup de ciel.",
+          "Ryne vous sent tomber, car elle sent tout ce que sent Éden. Elle lâche prise le temps d'un battement de cœur. C'est assez. Le premier purgateur s'incline, se souvient de ce qu'il est, et tourne ses ailes vers la dernière bande verte de Norvrandt, tandis que là-haut, sur le pont, une petite voix fâchée demande si personne ne va se décider à lui servir du thé."
+        ],
+        "title": "Onze coups",
+        "reason": "La marcheuse du néant a joué au croquet avec vous, jusqu'au vide"
+      },
+      "zh": {
+        "background": [
+          "琳做到了。她与世上第一只食罪灵争夺它自己的身体，意志对意志，终于赢了下来。此刻，伊甸温顺地悬在空无大地苍白的天空中，比任何飞空艇飞得都高。营地里本来要小小庆祝一番，却被一阵黑暗的寒意打断了，而这片土地上，一百年来除了光什么也没有。",
+          "妖异涌进了伊甸的下层，桑克瑞德和于里昂热已经赶去拦截。另有什么东西从上面来了。它不慌不忙地落在甲板上，那是个裹在影子里的人形，肩上扛着一柄大得吓人的锤子，左顾右盼，活像一位嫌客栈太寒酸的客人。不管她是冲什么来的，那样东西就在你身后。"
+        ],
+        "defeat": [
+          "“现在的人，就是这样打架的吗？”是个少女的嗓音，听上去无聊得要命。那柄锤子可一点也不无聊。它扫中你的腰，你贴着地面从甲板这头一直滑到那头。虚无行者散着步跟过来，锤头拖在铁板上，响得像开地窖的门。她拿锤子轻轻碰了碰你，看看好不好滚。挺好滚的。",
+          "原来在这么乏味的地方，也是有办法打发一个下午的。她把几个影子弯成拱门，沿着甲板一一立好，然后摆好姿势，顺着锤柄瞄准，挥杆。你穿过了第一道门，又穿过第二道，到第三道时擦到了边。她啧了一声，怪的是你，不是她自己。影子们奉命鼓掌，它们的手都软绵绵的。",
+          "打完一圈用了十一杆，她不太满意。“是球不好。”她吩咐影子们把妨碍滚动的东西，搭扣、背包、靴子，统统拆掉，再来一圈。十杆。最后一杆她连瞄都没瞄，只不过甲板正好到那儿为止，再往前，便是好大一片天空。",
+          "琳感觉到你从旁边掉了下去，因为伊甸感觉到的一切她都能感觉到。仅仅是一次心跳的工夫，她松了手。这就够了。世上第一只食罪灵身子一歪，想起了自己是什么，于是转动翅膀，朝诺弗兰特仅剩的那一线绿色飞去。而在甲板上，有个小小的声音气鼓鼓地问，怎么没有人给她端杯茶来。"
+        ],
+        "title": "一圈十一杆",
+        "reason": "虚无行者抡着锤子把你当球打，最后一杆打下了伊甸"
+      }
+    }
+  },
+  {
+    "battles": [2147513728],
+    "note": "Eden's Gate: Inundation - Leviathan",
+    "text": {
+      "en": {
+        "background": [
+          "Before anything can grow in the Empty, there has to be water. Urianger has explained how it is to be done, at length, and it amounts to this: the element must be given a body, the body must be beaten, and what is set free will fill the land. The body will be borrowed from your memory. You have fought the Lord of the Whorl before. You need only think of him.",
+          "So Eden has carried you to the Nereus Trench, once the deepest place in all the oceans of the First and now a dry white crack in a dry white world. Ryne stretches out her hands. You think of the stench of salt, of a deck tipping, of something very long passing beneath the keel. It is a good memory, better than you would wish. Far below in the trench you hear a sound that no one has heard here in a century. Surf."
+        ],
+        "defeat": [
+          "The trouble with a foe made out of your memory is that he is exactly as terrible as you remember. Leviathan takes the platform in one pass. The second wave has the whole weight of the trench behind it, and you go over the side with your mouth open. He draws you down through water that did not exist this morning, rolls you along the ancient seabed like a pebble, and wears you smooth.",
+          "He is a sea with a will, and he has not had a shore in a long time. He throws you at one. He takes you back. He throws you again, a little further up, so as to see how far he reaches now. Crabs that are no more than thoughts about crabs try on your boots. When he has reached the very top of the trench, he lets go of the shape he was lent, sinks into the sand, and leaves behind one puddle, with you in it.",
+          "Scavengers from Mord Souq find it first. The bodies that the Empty gives back are usually bleached and dusty. Nobody living has ever seen one that had drowned. They load you onto a sledge with a good deal of care, and by the evening there is a tent in the market, and a queue. Two coins to look at the wet one. Three to touch the sleeve. A grandmother wrings out your hem into a cup and cries, because it tastes of salt, as in the songs.",
+          "Ryne does not try again. The puddle dries by the end of the week. The map of the Empty, on which she had already drawn a lake in blue ink, is folded up, and in the Crystarium they stop saying “when” and go back to “if.”"
+        ],
+        "title": "Drowned in the Desert",
+        "reason": "Leviathan drowned you in a wasteland, and the market charged admission"
+      },
+      "ja": {
+        "background": [
+          "無の大地に何かを育てるには、まず水が要る。その方法をウリエンジェは長々と説明してくれたが、要するにこうだ。属性に体を与え、その体を打ち倒せば、解き放たれた力が大地を満たす。体は、あなたの記憶から借りる。水神とは前に戦ったことがあるのだから、思い浮かべるだけでいい。",
+          "エデンに運ばれてきた先はネレウス海淵。第一世界のあらゆる海でいちばん深かった場所も、今では白く乾いた世界の、白く乾いた裂け目でしかない。リーンが両手を差し伸べる。あなたは思い出す。潮の匂い、傾く甲板、船底の下を通り過ぎていく、途方もなく長いもの。よくできた記憶だ。困るほどに。裂け目の底から、この地で百年ぶりの音が聞こえてきた。波の音だった。"
+        ],
+        "defeat": [
+          "自分の記憶から作った敵の困るところは、覚えているとおりに恐ろしいことだ。リヴァイアサンは一度目の突進で足場をさらった。二度目の波は、海淵の重さを丸ごと背負っていた。口を開けたまま縁を越え、今朝までこの世になかった水の中を引きずり下ろされる。太古の海底を小石のように転がされ、角という角が取れて、つるつるになるまで磨かれた。",
+          "それは意志を持った海で、長いこと岸に触れていなかった。だからあなたを岸へ投げる。さらって戻す。もう少し上へ投げる。いまの自分がどこまで届くのかを、確かめるためだ。蟹についての記憶でしかない蟹たちが、あなたの長靴を試しに履いてみている。海淵のいちばん上まで届くと、借り物の姿をほどいて砂に沁み込み、水溜まりをひとつだけ残していった。あなたは、その中にいた。",
+          "見つけたのはモルド・スークの拾い屋たちだった。無の大地から出てくる亡骸は、たいてい白く乾いて埃をかぶっている。溺れた者など、生きている誰ひとり見たことがない。ずいぶん丁寧に橇へ載せられ、日暮れには市場に天幕が張られ、行列ができていた。濡れたのを見るなら二枚、袖に触るなら三枚。ひとりの老婆が裾の水を杯に絞って舐め、泣いた。唄に聞いたとおり、塩の味がしたからだ。",
+          "リーンが再び試みることはなかった。水溜まりは七日ともたずに乾いた。青い墨で湖を描き込んであった無の大地の地図は畳まれ、クリスタリウムの人々は「その日が来たら」と言うのをやめて、また「もしも」と言うようになった。"
+        ],
+        "title": "荒野の溺死者",
+        "reason": "水のない大地で溺れ、濡れた亡骸は市場の見世物になった"
+      },
+      "de": {
+        "background": [
+          "Bevor in der Großen Leere etwas wachsen kann, braucht es Wasser. Urianger hat ausführlich erklärt, wie das gehen soll, und es läuft auf Folgendes hinaus: Man gibt dem Element einen Leib, man bezwingt den Leib, und was dabei frei wird, strömt ins Land. Den Leib leiht man sich aus deiner Erinnerung. Du hast schon einmal gegen den Herrn der Wogen gekämpft. Du musst nur an ihn denken.",
+          "So hat Eden dich zum Nereus-Graben getragen, einst die tiefste Stelle aller Meere dieser Welt, heute ein trockener weißer Riss in einer trockenen weißen Einöde. Ryne streckt die Hände aus. Du denkst an den Geruch von Salz, an ein kippendes Deck, an etwas sehr Langes, das unter dem Kiel hindurchzieht. Es ist eine gute Erinnerung, besser, als dir lieb ist. Tief unten im Graben erklingt ein Geräusch, das hier seit hundert Jahren niemand mehr gehört hat. Brandung."
+        ],
+        "defeat": [
+          "Das Dumme an einem Gegner aus der eigenen Erinnerung ist, dass er genau so schrecklich ist, wie man ihn im Gedächtnis hat. Leviathan räumt die Plattform mit einem einzigen Vorstoß ab. Die zweite Welle hat das ganze Gewicht des Grabens hinter sich, und du gehst mit offenem Mund über Bord. Er zieht dich hinab durch Wasser, das es heute Morgen noch nicht gab, und rollt dich über den uralten Meeresgrund wie einen Kiesel, bis du glatt bist.",
+          "Er ist ein Meer mit eigenem Willen, und er hatte lange keine Küste. Also wirft er dich an eine. Holt dich zurück. Wirft dich wieder, ein Stück höher, um zu sehen, wie weit er jetzt reicht. Krebse, die nichts als Gedanken an Krebse sind, probieren deine Stiefel an. Als er den oberen Rand des Grabens erreicht hat, legt er die geborgte Gestalt ab, versickert im Sand und lässt eine Pfütze übrig, mit dir darin.",
+          "Plünderer aus Mordh Souq finden sie zuerst. Was die Leere sonst an Leichen hergibt, ist bleich und staubig. Jemanden, der ertrunken ist, hat noch kein Lebender gesehen. Sie laden dich mit großer Sorgfalt auf einen Schlitten, und am Abend steht auf dem Markt ein Zelt, davor eine Schlange. Zwei Münzen fürs Ansehen. Drei, um den nassen Ärmel anzufassen. Eine Großmutter wringt deinen Saum in einen Becher aus und weint, weil es nach Salz schmeckt wie in den Liedern.",
+          "Ryne versucht es kein zweites Mal. Vor Ende der Woche ist die Pfütze trocken. Auf der Karte der Großen Leere hatte sie schon mit blauer Tinte einen See eingezeichnet. Nun wird sie zusammengefaltet, und in Crystarium sagt man nicht mehr „wenn es so weit ist“, sondern wieder „falls“."
+        ],
+        "title": "In der Wüste ertrunken",
+        "reason": "Leviathan ertränkte dich im Ödland, und der Markt nahm Eintritt dafür"
+      },
+      "fr": {
+        "background": [
+          "Avant que quoi que ce soit ne pousse dans le Grand Vide, il faut de l'eau. Urianger a expliqué la méthode, longuement, et elle se résume à ceci : on donne un corps à l'élément, on terrasse ce corps, et ce qui s'en libère irrigue la terre. Le corps, on l'emprunte à votre mémoire. Vous avez déjà affronté le seigneur des flots. Il vous suffit de penser à lui.",
+          "Éden vous a donc porté jusqu'à la fosse de Nérée, jadis le point le plus profond de tous les océans de ce monde, aujourd'hui une fissure blanche et sèche dans un désert blanc et sec. Ryne tend les mains. Vous pensez à l'odeur du sel, à un pont qui bascule, à quelque chose de très long qui passe sous la quille. C'est un bon souvenir, meilleur que vous ne le voudriez. Tout au fond de la fosse monte un bruit que personne n'a entendu ici depuis un siècle. Le ressac."
+        ],
+        "defeat": [
+          "L'ennui, avec un ennemi tiré de votre mémoire, c'est qu'il est exactement aussi terrible que dans vos souvenirs. Léviathan rafle la plateforme en un passage. La deuxième vague a tout le poids de la fosse derrière elle, et vous basculez par-dessus bord, la bouche ouverte. Il vous entraîne dans une eau qui n'existait pas ce matin, vous roule sur l'antique fond marin comme un galet, et vous polit.",
+          "C'est une mer douée de volonté, et il y a longtemps qu'elle n'a pas eu de rivage. Elle vous jette donc sur l'un d'eux. Vous reprend. Vous rejette, un peu plus haut, pour voir jusqu'où elle va désormais. Des crabes qui ne sont que des idées de crabes essaient vos bottes. Une fois au sommet de la fosse, elle quitte la forme qu'on lui avait prêtée, s'enfonce dans le sable et laisse derrière elle une flaque, avec vous dedans.",
+          "Des récupérateurs de Mord Souq la découvrent les premiers. Les corps que rend le Vide sont d'ordinaire blanchis et poussiéreux. Une personne noyée, nul vivant n'en a jamais vu. Ils vous chargent sur un traîneau avec beaucoup d'égards, et le soir même il y a une tente au marché, et une file d'attente. Deux pièces pour regarder. Trois pour toucher la manche mouillée. Une grand-mère essore votre ourlet dans une tasse et pleure, parce que c'est salé, comme dans les chansons.",
+          "Ryne ne réessaie pas. La flaque est sèche avant la fin de la semaine. On replie la carte du Grand Vide, où elle avait déjà dessiné un lac à l'encre bleue, et à Cristarium, on cesse de dire « quand » pour revenir à « si »."
+        ],
+        "title": "Noyade au désert",
+        "reason": "Léviathan vous a noyé en plein désert, et le marché a vendu des billets"
+      },
+      "zh": {
+        "background": [
+          "想让空无大地上长出东西，首先得有水。于里昂热花了很长时间解释该怎么做，说到底是这么回事：给属性一个躯体，再把这个躯体打倒，释放出来的力量就会流遍大地。躯体从你的记忆里借。你跟水神交过手，只要在脑子里想着他就行。",
+          "于是伊甸载着你来到了涅柔斯海渊。这里曾是第一世界所有大海中最深的地方，如今不过是干枯的白色世界里，一道干枯的白色裂缝。琳伸出了双手。你回想起海盐的腥味，倾斜的甲板，还有龙骨底下缓缓游过的那个极长极长的东西。这段记忆很清晰，清晰得让人有点后悔。海渊深处传来一种声音，一百年来没有人在这里听到过。那是海浪。"
+        ],
+        "defeat": [
+          "用自己的记忆造出来的敌人有个麻烦，就是你记得他有多可怕，他便有多可怕。利维亚桑只冲了一次，就扫空了整个立足之地。第二道浪背后压着整条海渊的分量，你张着嘴翻了下去。他拖着你穿过今天早上还不存在的海水，让你像小石子一样在远古的海床上滚来滚去，直到棱角全都磨平。",
+          "他是一片有意志的海，很久很久没有碰到过岸了。所以他把你抛上岸，卷回来，再抛上去，抛得更高一点，好看看自己如今能够到哪里。几只螃蟹其实不过是关于螃蟹的念头，也凑过来试穿你的靴子。等到浪头一直漫上海渊的顶端，他便卸下借来的躯体，渗进了沙子里，只留下一洼水，水里泡着你。",
+          "最先发现那洼水的，是鼹灵集市的拾荒人。空无大地还回来的尸骨向来又白又干，落满灰尘，淹死的人，活着的人里谁也没有见过。他们小心翼翼地把你抬上雪橇，到了傍晚，集市上就支起了一顶帐篷，门口排起长队。看一眼湿的，两枚钱；摸一下袖子，三枚。一位老婆婆把你衣摆上的水拧进杯子里尝了尝，哭了起来，因为是咸的，跟歌里唱的一样。",
+          "琳没有再试第二次。不到七天，那洼水就干了。她原本已经用蓝墨水在空无大地的地图上画好了一片湖，如今地图被叠了起来。而水晶都的人们不再说“等到那一天”，又改口说起了“要是有那么一天”。"
+        ],
+        "title": "淹死在荒漠里的人",
+        "reason": "在滴水不存的大地上淹死，被摆进集市的帐篷里收钱展览"
+      }
+    }
+  },
+  {
+    "battles": [2147513732],
+    "note": "Eden's Gate: Sepulture - Titan",
+    "text": {
+      "en": {
+        "background": [
+          "It worked. There is a lake in the Empty now, a real one, and the first night Thancred was caught standing at its edge with his boots off. After water comes earth. For that Eden has brought you to Atlas Peak, which was the highest mountain of the First while there was anyone to climb it, and which still sticks out of the white desert like the last tooth in an old jaw.",
+          "Again the element must have a body, and again it is taken from you. You recall the Lord of Crags as you met him on the Source: the weight, the voice, the ground that could not be relied upon. Ryne nods and shuts her eyes. Memory is a generous sculptor, however, and up here the aether has been waiting for a hundred years. The whole summit shrugs. This Titan is bigger than yours was. And from somewhere he has got wheels."
+        ],
+        "defeat": [
+          "Nobody expects a mountain to accelerate. Titan folds in his limbs, drops onto four rumbling stone wheels, and goes over you with a noise like a quarry falling downstairs. You are still wondering about the wheels when he has rounded the summit and is coming back. He seems to have discovered the bend, and he is fond of it. He takes it a little tighter each time.",
+          "By the twentieth lap you are no obstacle any longer. You are surface. He has you rolled in between the gravel and a strip of old lava, and where you lie the track is now the smoothest of all. He notices, slows down, unfolds a hand and strokes the spot with a thumb as broad as a door. There is nothing cruel about it. It is how a mason touches a good joint.",
+          "A hill wants a marker, so he finishes the job. He peels you off the road, stands you up at the highest point, and piles stones around you to the chin, so that the wind cannot have you. He sets your weapon crosswise on top. Then he sits down on his mountain with his back against yours, satisfied, and goes to sleep, which is to say that he turns into landscape.",
+          "The earth of the Empty stays dead under its new lake, so the water finds nothing to hold it and turns to milk-white mud. Now and then a pilgrim still makes the climb, having heard that there was once hope up there. It is the custom to add a pebble. By now only your hair is showing, and people take it for a bit of dry grass, and are glad."
+        ],
+        "title": "Cairn of Atlas Peak",
+        "reason": "Titan drove laps over you and walled you up as a summit marker"
+      },
+      "ja": {
+        "background": [
+          "うまくいった。無の大地に、本物の湖がひとつ生まれたのだ。最初の晩、長靴を脱いで水際に立っているサンクレッドが目撃されている。水の次は、土である。エデンに運ばれてきたのはアトラス山の頂。登る者がいた頃には第一世界の最高峰だった山で、今も、年寄りの顎に残った最後の一本の歯のように、白い荒野から突き出している。",
+          "今度も属性に体を与えなければならず、今度もそれはあなたから取られる。原初世界で出会ったとおりの岩神を思い起こす。重さを、声を、当てにならない足元を。リーンは頷いて目を閉じた。だが、記憶というものは気前のいい彫刻家で、しかもこの山のエーテルは百年も出番を待っていた。山頂全体が肩をすくめる。このタイタンは、あなたの知るものより大きい。そのうえ、どこで手に入れたのか、車輪がついていた。"
+        ],
+        "defeat": [
+          "山が加速するとは、誰も思わない。タイタンは手足を畳み、轟く四つの石の車輪で地に降りると、採石場が階段を転げ落ちるような音を立ててあなたの上を通過した。車輪とはどういうことだ、とまだ考えているうちに、山頂を一周して戻ってくる。どうやら曲がり角というものを発見し、気に入ったらしい。周回のたびに、内側へ、内側へと攻めていった。",
+          "二十周を過ぎる頃には、もう障害物でさえない。あなたは路面だった。砂利と古い溶岩の間にすっかり押し込まれ、走路はあなたのところがいちばん滑らかになっていた。岩神はそれに気づいて速度を落とし、手を伸ばし、扉ほどもある親指でそこを撫でた。酷いことをしているつもりは、まるでない。石工がよく合った継ぎ目に触れる、あの手つきだった。",
+          "山には目印が要る。仕上げが始まった。路面から剥がしたあなたを、いちばん高い場所に立たせ、風に持っていかれぬように石を顎まで積み上げ、そのてっぺんに武器を横たえる。それから、背中合わせに腰を下ろして満足げに眠った。つまり、景色に戻った。",
+          "無の大地の土は、新しい湖の下で死んだままだった。水は留まる場所を見つけられず、乳のように白い泥に変わった。それでもときおり、あの山の上には希望があったそうだと聞いて登ってくる者がいる。小石をひとつ積んで帰るのが習わしだ。今では髪の先しか見えていない。人々はそれを枯れ草だと思い、草が生えたと喜んで山を下りる。"
+        ],
+        "title": "アトラス山の道標",
+        "reason": "タイタンの車輪に二十周轢かれ、山頂の石積みに埋められた"
+      },
+      "de": {
+        "background": [
+          "Es hat funktioniert. In der Großen Leere gibt es jetzt einen See, einen echten, und in der ersten Nacht hat man Thancred ohne Stiefel an seinem Ufer erwischt. Auf das Wasser folgt die Erde. Dafür hat Eden dich auf den Atlas-Gipfel gebracht, den höchsten Berg dieser Welt, solange es noch jemanden gab, der auf Berge stieg. Noch immer ragt er aus der weißen Wüste wie der letzte Zahn aus einem alten Kiefer.",
+          "Wieder braucht das Element einen Leib, und wieder nimmt man ihn von dir. Du rufst dir den Herrn der Schluchten ins Gedächtnis, wie du ihn in deiner Welt getroffen hast: das Gewicht, die Stimme, den Boden, auf den kein Verlass war. Ryne nickt und schließt die Augen. Das Gedächtnis ist allerdings ein großzügiger Bildhauer, und der Äther hier oben hat hundert Jahre lang gewartet. Der ganze Gipfel zuckt mit den Schultern. Dieser Titan ist größer als deiner. Und irgendwoher hat er Räder."
+        ],
+        "defeat": [
+          "Niemand rechnet damit, dass ein Berg beschleunigt. Titan klappt die Glieder ein, kracht auf vier grollende Steinräder und fährt über dich hinweg, und es klingt wie ein Steinbruch, der die Treppe hinunterfällt. Du denkst noch über die Räder nach, da hat er den Gipfel umrundet und kommt zurück. Er hat offenbar die Kurve entdeckt, und sie macht ihm Freude. Er nimmt sie jedes Mal ein bisschen enger.",
+          "Ab der zwanzigsten Runde bist du kein Hindernis mehr. Du bist Belag. Er hat dich zwischen Schotter und alter Lava eingewalzt, und dort, wo du liegst, ist die Bahn jetzt am glattesten. Es fällt ihm auf. Er bremst, streckt eine Hand aus und streicht mit einem türbreiten Daumen über die Stelle. Grausam ist das nicht gemeint. So berührt ein Maurer eine gelungene Fuge.",
+          "Auf einen Gipfel gehört ein Zeichen, also macht er die Sache fertig. Er löst dich von der Bahn, stellt dich am höchsten Punkt auf und schichtet Steine um dich bis zum Kinn, damit der Wind dich nicht holt. Obenauf legt er quer deine Waffe. Dann setzt er sich Rücken an Rücken mit dir auf seinen Berg und schläft zufrieden ein, das heißt, er wird wieder Landschaft.",
+          "Die Erde der Leere bleibt tot unter ihrem neuen See, das Wasser findet keinen Halt und wird zu milchweißem Schlamm. Ab und zu steigt noch jemand hinauf, der gehört hat, dort oben habe es einmal Hoffnung gegeben. Es ist Brauch, einen Kiesel dazuzulegen. Inzwischen schaut nur noch dein Haar heraus. Die Leute halten es für ein Büschel Gras und freuen sich."
+        ],
+        "title": "Der Steinmann",
+        "reason": "Titan walzte dich zwanzig Runden lang und mauerte dich am Gipfel ein"
+      },
+      "fr": {
+        "background": [
+          "Cela a marché. Il y a maintenant un lac dans le Grand Vide, un vrai, et la première nuit, on a surpris Thancred sans ses bottes sur la rive. Après l'eau vient la terre. Éden vous a donc mené au sommet du mont Atlas, le plus haut de ce monde du temps où il restait des gens pour gravir les montagnes, et qui dépasse encore du désert blanc comme la dernière dent d'une vieille mâchoire.",
+          "Une fois encore, il faut un corps à l'élément, et une fois encore, c'est chez vous qu'on le prend. Vous vous remémorez le seigneur des rocs tel que vous l'avez connu dans votre monde : le poids, la voix, ce sol sur lequel on ne pouvait pas compter. Ryne hoche la tête et ferme les yeux. Mais la mémoire est un sculpteur généreux, et l'éther d'ici attend depuis cent ans. Le sommet tout entier hausse les épaules. Ce Titan est plus grand que le vôtre. Et il s'est procuré des roues."
+        ],
+        "defeat": [
+          "Personne ne s'attend à ce qu'une montagne accélère. Titan replie ses membres, retombe sur quatre roues de pierre et vous passe dessus avec un fracas de carrière qui dégringole un escalier. Vous en êtes encore à vous interroger sur les roues qu'il a fait le tour du sommet et revient. Il semble avoir découvert le virage, et il y prend goût. À chaque tour, il le serre un peu plus.",
+          "Au vingtième, vous n'êtes plus un obstacle. Vous êtes un revêtement. Il vous a laminé entre le gravier et une vieille coulée de lave, et c'est à l'endroit où vous êtes que la piste est la plus lisse. Il le remarque, ralentit, déplie une main et passe sur l'endroit un pouce large comme une porte. Il n'y met aucune cruauté. C'est le geste d'un maçon devant un joint réussi.",
+          "Il faut un repère à un sommet, alors il termine l'ouvrage. Il vous décolle de la piste, vous dresse au point le plus haut et empile des pierres autour de vous jusqu'au menton, pour que le vent ne vous emporte pas. Il pose votre arme en travers, tout en haut. Puis il s'assoit sur sa montagne, dos contre vous, et s'endort satisfait, c'est-à-dire qu'il redevient paysage.",
+          "La terre du Vide reste morte sous son nouveau lac, l'eau n'y trouve rien pour la retenir et se change en boue laiteuse. De temps à autre, quelqu'un monte encore, ayant entendu dire qu'il y avait eu là-haut de l'espoir. La coutume veut qu'on ajoute un caillou. On ne voit plus désormais que vos cheveux. Les gens les prennent pour une touffe d'herbe, et s'en réjouissent."
+        ],
+        "title": "Le cairn du mont Atlas",
+        "reason": "Titan a fait vingt tours sur vous, puis vous a muré dans un cairn"
+      },
+      "zh": {
+        "background": [
+          "成功了。空无大地上如今有了一片湖，货真价实的湖，头一天夜里，有人撞见桑克瑞德脱了靴子站在水边。水之后轮到土。为此，伊甸把你带到了阿特拉斯山顶。当年还有人爬山的时候，这里是第一世界的最高峰，现在它依旧从白茫茫的荒野里戳出来，像老人嘴里剩下的最后一颗牙。",
+          "属性又需要一个躯体，这回还是从你身上取。你回想着在原初世界遇见的那位岩神：他的重量，他的嗓门，还有靠不住的脚下。琳点点头，闭上了眼睛。只是记忆这位雕刻师向来大方，而山上的以太又已经苦等了一百年。整座山顶耸了耸肩。这个泰坦比你认识的那个更大，而且不知从哪里弄来了一副轮子。"
+        ],
+        "defeat": [
+          "谁也想不到一座山还会加速。泰坦收起手脚，四只隆隆作响的石轮往地上一落，便从你身上碾了过去，那动静就像一座采石场滚下了楼梯。你还在琢磨轮子是怎么回事，他已经绕山顶转了一圈，又回来了。他似乎刚刚发现了拐弯的乐趣，而且颇为上瘾，一圈比一圈贴得更紧。",
+          "到第二十圈，你已经算不上障碍物了。你是路面。你被严严实实地压进了碎石和旧熔岩之间，整条跑道上，就数你躺着的那一段最平整。他注意到了，放慢速度，伸出手，用门板那么宽的拇指在那里摸了摸。他并没有什么恶意，泥瓦匠摸到一条严丝合缝的砖缝时，也是这个样子。",
+          "山顶总该有个标记，他索性把活儿干完。他把你从路面上揭下来，竖在最高的地方，再往四周垒石头，一直垒到下巴，免得被风刮走，最后把你的武器横放在顶上。然后他背靠着你坐下来，心满意足地睡着了，也就是说，他又变回了风景。",
+          "在那片新生的湖底下，空无大地的土依然是死的，湖水无处可依，渐渐化成了乳白色的泥浆。偶尔还有人爬上来，因为听说山上曾经有过希望。按照习俗，每个人要添一块小石子。如今露在外面的只剩下你的一撮头发，人们以为那是一丛枯草，以为终于长草了，便高高兴兴地下山去了。"
+        ],
+        "title": "阿特拉斯山顶的石堆",
+        "reason": "被泰坦的石轮碾了二十圈，又被砌进山顶的石堆里当路标"
+      }
+    }
+  }
+]

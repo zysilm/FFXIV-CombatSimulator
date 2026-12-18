@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147513770],
+    "note": "Abyssos: The Eighth Circle - Hephaistos",
+    "text": {
+      "en": {
+        "background": [
+          "At the bottom of Tartaros lies a laboratory that appears on no plan of Pandæmonium. The chief keyward before Lahabrea built it, and it was she who wanted it kept secret: Athena, his wife, Erichthonios's mother. All the world believes that she died of an accident. Hephaistos, who wears Lahabrea's own face under his madness, intends to bring her back.",
+          "For that he needs someone of her blood. Erichthonios stands in a ring of runes with empty eyes and does not turn his head when you call. Themis and Lahabrea have followed you down as far as they could. The warders who were turned into monsters along the way were only practice, it seems, sketches for one perfect work. The furnace is lit. Hephaistos has noticed that visitors have come, and he is displeased, as any craftsman is who is disturbed just before the casting."
+        ],
+        "defeat": [
+          "He takes you for material from the beginning. Fire first, to see what melts. Then a blow that would have forged a blade from anything better, and you lie on the plates glowing at the edges. Hephaistos grows a serpent's body for the second test and a beast's for the third, and between them he talks to himself. “Brittle. Porous. Who mixed this?” You are lifted with tongs, turned in the light, and tapped for cracks.",
+          "Still, nothing is thrown out in a good workshop. He puts you on the scales as a counterweight for the purer ingredients. He props the furnace door open with you. Your weapon stirs the crucible until it bends, and your armor goes in by the spoonful, as flux. At one point he sends his servant to clear the slag off the floor. The servant is Erichthonios. He takes you by the ankles and drags you to the heap in the corner without once looking at your face.",
+          "Thus you have the best view of the resurrection, over there among the sweepings. Light climbs the runes, the young man at their center becomes thin as paper, and a woman's voice draws a first breath. Athena opens her eyes. She looks at her husband, at her son, at the years of work around her, and asks what that thing in the corner is. “Scrap,” says Hephaistos happily. She has already stopped listening.",
+          "Lahabrea kneels outside a ward that he himself once designed to be unbreakable. Themis leads him away when the walls begin to shake. The ancients had a lot of time, and Athena does not require all of it. By the time your own age would have begun, there is no one left to name it."
+        ],
+        "title": "Slag",
+        "reason": "Hephaistos tested you as raw material and threw you on the scrap heap"
+      },
+      "ja": {
+        "background": [
+          "最下層のさらに底に、パンデモニウムのどの図面にもない研究棟がある。作らせたのはラハブレアの前任の長官、そして彼の妻であり、エリクトニオスの母でもあるアテナだった。秘密にしておくよう命じたのも彼女だ。世間では、事故で死んだことになっている。狂気の下にラハブレアと同じ顔を持つ男、ヘファイストスは、その彼女を蘇らせるつもりでいた。",
+          "そのためには、血を分けた者が要る。エリクトニオスは術式の輪の中に虚ろな目で立ち、呼びかけても振り向かない。テミスとラハブレアは、来られるところまで共に来てくれた。道中で怪物に変えられていた獄卒長たちは、たったひとつの傑作のための習作にすぎなかったらしい。炉には火が入っている。来客に気づいたヘファイストスは眉をひそめた。鋳込みの直前に声をかけられた職人なら、誰でもする顔だった。"
+        ],
+        "defeat": [
+          "初めから、材料として扱われていた。まず火だ。何が融けるかを見る。次に、もっとましな素材なら一振りの剣になったであろう一撃。あなたは縁を赤く光らせて床に転がった。ヘファイストスは二度目の試験に蛇の体を、三度目に獣の体を生やし、合間に独り言を言う。「脆い。巣が入っている。誰だ、これを調合したのは」。火箸でつまみ上げて明かりに透かし、ひびがないか、こつこつと叩いた。",
+          "だが、良い工房に捨てるものはない。もっと純度の高い材料を量るとき、あなたは天秤の反対側に載せられた。炉の扉が閉まらないよう挟まれもした。武器は曲がるまで坩堝をかき混ぜ、鎧は融剤として匙で少しずつ入れられた。そのうち、床の鉱滓を片付けるよう助手が呼ばれる。エリクトニオスだった。彼はあなたの足首を掴んで隅の山まで引きずっていき、一度も顔を見なかった。",
+          "おかげで、掃き集められた屑の中から、蘇生の瞬間がいちばんよく見えた。光が術式を駆け上がり、中心の青年が紙のように薄くなり、女の声が最初の息を吸う。アテナは目を開いた。夫を見て、息子を見て、積み重ねられた歳月の成果を見回し、それから、隅のあれは何かと尋ねた。「屑だ」とヘファイストスは嬉しそうに答えた。彼女はもう聞いていなかった。",
+          "ラハブレアは、かつて自ら破れぬように設計した結界の前に膝をついている。壁が揺れ始め、テミスが彼を連れ出した。古代人には時間がいくらでもあり、アテナはその全部を必要とはしなかった。あなたの時代が始まるはずだった頃には、それに名をつける者さえ、もう残っていない。"
+        ],
+        "title": "工房の鉱滓",
+        "reason": "ヘファイストスに素材として試され、不良品の山に捨てられた"
+      },
+      "de": {
+        "background": [
+          "Am Grund von Tartaros liegt ein Labor, das auf keinem Plan des Pandæmoniums verzeichnet ist. Gebaut und geheim gehalten hat es Lahabreas Vorgängerin im Amt: Athena, seine Frau und Erichthonios' Mutter. Alle Welt glaubt, sie sei bei einem Unfall gestorben. Hephaistos, der unter seinem Wahn Lahabreas eigenes Gesicht trägt, will sie zurückholen.",
+          "Dazu braucht er jemanden von ihrem Blut. Erichthonios steht mit leeren Augen in einem Ring aus Runen und dreht nicht einmal den Kopf, als du rufst. Themis und Lahabrea sind dir gefolgt, so weit sie konnten. Die Kerkermeister, die unterwegs zu Ungeheuern wurden, waren offenbar nur Skizzen für das eine, vollkommene Werk. Der Ofen brennt. Hephaistos bemerkt den Besuch und verzieht das Gesicht, wie jeder Handwerker, den man kurz vor dem Guss stört."
+        ],
+        "defeat": [
+          "Von Anfang an bist du für ihn Material. Erst Feuer, um zu sehen, was schmilzt. Dann ein Hieb, der aus etwas Besserem eine Klinge geschmiedet hätte, und du liegst auf den Platten und glühst an den Rändern. Für die zweite Probe lässt Hephaistos sich einen Schlangenleib wachsen, für die dritte den eines Tieres, und dazwischen führt er Selbstgespräche. „Spröde. Porös. Wer hat das angerührt?“ Mit der Zange wirst du hochgehoben, gegen das Licht gedreht und auf Risse abgeklopft.",
+          "Doch in einer guten Werkstatt kommt nichts weg. Er legt dich auf die Waage, als Gegengewicht für die reineren Zutaten. Er klemmt dich in die Ofentür, damit sie offen bleibt. Deine Waffe rührt im Tiegel, bis sie sich verbiegt, und deine Rüstung wandert löffelweise als Flussmittel hinein. Irgendwann schickt er seinen Gehilfen, die Schlacke vom Boden zu räumen. Der Gehilfe ist Erichthonios. Er packt dich an den Knöcheln, schleift dich zum Haufen in der Ecke und sieht dir kein einziges Mal ins Gesicht.",
+          "So hast du, dort im Kehricht, den besten Blick auf die Auferstehung. Licht klettert an den Runen hoch, der junge Mann in der Mitte wird dünn wie Papier, und eine Frauenstimme holt zum ersten Mal Atem. Athena schlägt die Augen auf. Sie sieht ihren Mann an, ihren Sohn, die Arbeit all der Jahre, und fragt, was das da in der Ecke sei. „Ausschuss“, sagt Hephaistos glücklich. Sie hört schon nicht mehr zu.",
+          "Lahabrea kniet vor einem Bannkreis, den er einst selbst so entworfen hat, dass ihn niemand brechen kann. Als die Wände zu beben beginnen, führt Themis ihn fort. Die Alten hatten unendlich viel Zeit, und Athena braucht nicht einmal alle davon. Als deine eigene Zeit hätte anbrechen sollen, ist niemand mehr da, der ihr einen Namen gäbe."
+        ],
+        "title": "Schlacke",
+        "reason": "Hephaistos prüfte dich als Werkstoff und warf dich zum Ausschuss"
+      },
+      "fr": {
+        "background": [
+          "Tout au fond du dernier cercle se trouve un laboratoire qui ne figure sur aucun plan du Pandæmonium. Celle qui l'a fait bâtir, et tenir secret, dirigeait la prison avant Lahabrea : Athéna, son épouse, la mère d'Érichthonios. On la croit morte dans un accident. Héphaïstos, qui porte sous sa folie le visage même de Lahabrea, compte la faire revenir.",
+          "Il lui faut pour cela quelqu'un de son sang. Érichthonios se tient dans un cercle de runes, le regard vide, et ne tourne pas la tête à votre appel. Thémis et Lahabrea vous ont accompagné aussi loin qu'ils l'ont pu. Les responsables de cercle changés en monstres n'étaient, semble-t-il, que des esquisses en vue d'une seule œuvre parfaite. Le four est allumé. Héphaïstos s'aperçoit qu'il a de la visite, et il fait la moue de tout artisan qu'on dérange au moment de couler le métal."
+        ],
+        "defeat": [
+          "Pour lui, vous êtes un matériau dès le départ. Le feu d'abord, pour voir ce qui fond. Puis un coup qui aurait tiré une lame de quelque chose de meilleur, et vous voilà sur les dalles, les bords rougeoyants. Héphaïstos se fait pousser un corps de serpent pour le deuxième essai, un corps de fauve pour le troisième, et parle tout seul dans l'intervalle. « Cassant. Poreux. Qui a préparé ce mélange ? » On vous soulève avec des pinces, on vous examine au jour, on vous tapote à la recherche de fêlures.",
+          "Mais un bon atelier ne perd rien. Il vous met sur la balance pour faire contrepoids aux ingrédients plus purs. Il cale la porte du four avec vous. Votre arme remue le creuset jusqu'à se tordre, et votre armure y passe à la cuillère, en guise de fondant. Il envoie enfin son aide débarrasser le sol des scories. L'aide, c'est Érichthonios. Il vous prend par les chevilles et vous traîne jusqu'au tas, dans le coin, sans regarder une seule fois votre visage.",
+          "Parmi les balayures, vous avez donc la meilleure vue sur la résurrection. La lumière grimpe le long des runes, le jeune homme au centre devient mince comme du papier, et une voix de femme prend son premier souffle. Athéna ouvre les yeux. Elle regarde son mari, son fils, l'ouvrage de tant d'années, et demande ce qu'est cette chose, là, dans le coin. « Un rebut », répond Héphaïstos, radieux. Elle n'écoute déjà plus.",
+          "Lahabrea est à genoux devant une barrière qu'il a lui-même conçue jadis pour être infranchissable. Thémis l'emmène quand les murs commencent à trembler. Les anciens avaient beaucoup de temps, et Athéna n'a pas besoin de tout. À l'heure où votre époque aurait dû commencer, il n'y a plus personne pour lui donner un nom."
+        ],
+        "title": "Bon pour la casse",
+        "reason": "Héphaïstos vous a testé comme matériau, puis jeté parmi les scories"
+      },
+      "zh": {
+        "background": [
+          "在绝地之狱的最底部，有一处万魔殿任何图纸上都找不到的研究层。建造它、又下令保密的，是拉哈布雷亚的前任管理者雅典娜，她是他的妻子，也是埃里克特翁尼亚斯的母亲。世人都以为她死于一场事故。而赫淮斯托斯，那个在疯狂底下长着和拉哈布雷亚同一张脸的人，打算让她回来。",
+          "为此，他需要一个流着她的血的人。埃里克特翁尼亚斯目光空洞地站在术式的圆环里，你怎么喊他都不回头。特弥斯和拉哈布雷亚陪你走到了他们能到的最远处。一路上那些被变成怪物的狱卒长，看来不过是为了一件完美作品所打的草稿。炉火已经点燃。赫淮斯托斯发现有客人来了，皱起了眉头，任何一个匠人在浇铸前一刻被打扰，都是这副表情。"
+        ],
+        "defeat": [
+          "从一开始，你在他眼里就只是材料。先上火，看看什么会化。接着是一记重击，要是换成好点的料子，这一下足够打出一把剑来，而你只是躺在地板上，边缘发着红光。赫淮斯托斯为第二项测试长出了蛇身，为第三项长出了兽身，中间自言自语个不停：“太脆。有气孔。这是谁配的？”你被钳子夹起来，对着光转了转，又被敲了几下，听听有没有裂纹。",
+          "不过在好作坊里，没有什么是该扔的。称量更纯净的原料时，他拿你当砝码。炉门老是自己关上，他就拿你顶着。你的武器用来搅拌坩埚，一直搅到弯掉；你的铠甲一勺一勺地加进去当助熔剂。后来他叫助手把地上的矿渣清一清。助手就是埃里克特翁尼亚斯。他抓着你的脚踝，把你拖到墙角那堆垃圾上，从头到尾没有看过你的脸。",
+          "于是在那堆扫拢的碎屑里，你占到了观看复活的最佳位置。光沿着术式向上攀爬，圆环中央的青年变得像纸一样薄，一个女人的声音吸进了第一口气。雅典娜睁开眼睛，看看丈夫，看看儿子，看看四周这许多年的成果，然后问，墙角那个是什么。“废料。”赫淮斯托斯幸福地回答。她已经没在听了。",
+          "拉哈布雷亚跪在一道结界外，那是他从前亲手设计的，为的就是谁也打不破。墙壁开始摇晃时，特弥斯把他带走了。古代人有的是时间，而雅典娜连全部的时间都用不着。到了你的时代本该开始的那一天，已经没有人来给它起名字了。"
+        ],
+        "title": "墙角的矿渣",
+        "reason": "赫淮斯托斯把你当原料试了个遍，判为废料，扔进墙角"
+      }
+    }
+  },
+  {
+    "battles": [2147513774],
+    "note": "Anabaseios: The Ninth Circle - Kokytos",
+    "text": {
+      "en": {
+        "background": [
+          "Pandæmonium ought to be twelve thousand years in the past. This morning the observers looked down into the aetherial sea and saw it floating there, black and complete, as if somebody had hung the picture back on its nail. Claudien checked the instruments twice. Then something came out of its gates and began to eat.",
+          "What it eats are souls. The dead drift through those depths on their way to being born again, and Kokytos trawls among them with its mouth open. It keeps what it swallows. It has a swordsman's stance from one, a mage's flame from another, and fangs from something that was never human. Every life it takes is a child that will not be born. You have gone down to the Aetherial Slough, where nothing living belongs, to put an end to the meal."
+        ],
+        "defeat": [
+          "You fight one of them at a time and still you are outnumbered. The martial artist breaks your guard. Before you can regain it there is a sorcerer in the same skin, then a beast, then something with two heads that disagree about which of you is the starter. Each is an old master with nothing left but the trick he was known for. When the last of them has had his turn you are floating on your back, and the current does not bother to turn you over.",
+          "Then Kokytos opens its mouth and tries you on. It is the cruelest thing it could have done, and it means nothing by it. The huge body shakes itself, and all at once it stands the way you stand. It lifts its arms into your guard. It even makes the same mistake, the one that has just killed you. For a few breaths the aetherial sea sees your whole art performed by a monster, quite accurately, and it looks ridiculous.",
+          "The creature seems to think so as well. It drops the stance in the middle of a swing, spits, and goes back to being the swordsman. Somewhere in that larder of heroes you have been given the lowest shelf. Your body, with no one in it, drifts off among the silt, gets caught on the prison's railing, and stays there, nodding to the souls as they go by. A few of them cling to you for safety. That is where it looks first.",
+          "Up in Labyrinthos the needles sink, one after another, and Nemjiji stops reading them out. There are fewer births in spring, and in autumn there are none. The cradle-makers go first, and then the schools. Nobody sees a monster or hears a battle. The world simply grows older, all of it together, and wonders why it is so quiet."
+        ],
+        "title": "Tried On, Discarded",
+        "reason": "Kokytos ate your soul, tried out your stance and spat it out again"
+      },
+      "ja": {
+        "background": [
+          "パンデモニウムは、一万二千年の昔にあるはずのものだ。それが今朝、星海を覗き込んだ観測員の目に、欠けるところなく黒々と浮かんでいるのが見えた。外した絵を、誰かが元の釘に掛け直したかのように。クローディエンは計器を二度確かめた。それから門を出てきた何かが、食事を始めた。",
+          "食べているのは魂である。死者はあの深みを漂いながら、次に生まれる時を待っている。コキュートスはその中を、口を開けて泳ぎ回る。呑んだものは手放さない。ある者からは剣士の構えを、ある者からは魔道士の炎を、人ですらなかった何かからは牙を得た。ひとつ呑まれるごとに、生まれるはずの子がひとり消える。この食事を終わらせるため、あなたは生者のいるべきでない星海の滞留域へ降りてきた。"
+        ],
+        "defeat": [
+          "相手は常にひとりなのに、多勢に無勢だった。拳士に構えを崩され、立て直す前に、同じ皮の中身は魔道士になっている。次は獣。次は双頭の何かで、どちらの首が先にあなたを食べるかで揉めていた。どれもかつての達人で、名を売った技のほかには何も残っていない。最後のひとりの番が済んだとき、あなたは仰向けに浮かんでいた。流れは、裏返す手間さえかけてくれなかった。",
+          "それからコキュートスは口を開き、あなたを試着した。これほど残酷なことはないが、本人に悪気はない。巨体がひとつ身震いすると、立ち方があなたになった。腕が上がり、あなたの構えをとる。たった今あなたを死なせたあの癖まで、そっくりそのままだった。ほんのしばらく、星海の魂たちは、あなたの技のすべてを怪物が演じるのを見た。忠実だった。そして、滑稽だった。",
+          "怪物もそう思ったらしい。振りかぶった途中で構えを捨て、ぺっと吐き、剣士に戻った。英雄ばかりの食料庫で、あなたに割り当てられたのはいちばん下の棚である。中身のなくなった体は澱の中を流れていき、獄の手すりに引っかかって、通りすぎる魂にいつまでも会釈をしている。守ってもらおうとすがりつく魂もあった。怪物は、まずそこから探しにくる。",
+          "ラヴィリンソスの計器の針がひとつずつ沈み、ネムジジは数字を読み上げるのをやめた。春に生まれる子が減り、秋には途絶えた。揺り籠職人が店を畳み、次に学校が閉まる。怪物を見た者も、戦いの音を聞いた者もいない。ただ世界中が一緒に歳をとり、どうしてこんなに静かなのだろうと首をかしげている。"
+        ],
+        "title": "試着、のち返品",
+        "reason": "コキュートスに魂を呑まれ、技を真似られた末に吐き捨てられた"
+      },
+      "de": {
+        "background": [
+          "Das Pandæmonium gehört in eine Zeit vor zwölftausend Jahren. Heute Morgen blickten die Beobachter in den Sternengrund hinab, und da trieb es, schwarz und unversehrt, als hätte jemand ein Bild zurück an seinen Nagel gehängt. Claudien prüfte die Instrumente zweimal. Dann kam etwas aus den Pforten und fing an zu fressen.",
+          "Es frisst Seelen. Durch jene Tiefen treiben die Toten, bis sie wiedergeboren werden, und Kokytos zieht mit offenem Maul zwischen ihnen hindurch. Was er schluckt, behält er. Vom einen hat er die Haltung eines Schwertkämpfers, vom anderen die Flammen eines Magiers und von etwas, das nie ein Mensch war, die Zähne. Jede verschlungene Seele ist ein Kind, das nicht geboren wird. Du bist dorthin hinabgestiegen, wo nichts Lebendes hingehört, um dieser Mahlzeit ein Ende zu machen."
+        ],
+        "defeat": [
+          "Du kämpfst immer nur gegen einen und bist trotzdem in der Unterzahl. Der Faustkämpfer sprengt deine Deckung. Bevor du sie wieder oben hast, steckt ein Zauberer in derselben Haut, dann ein Raubtier, dann etwas mit zwei Köpfen, die uneins sind, wer zuerst abbeißen darf. Sie alle waren einmal Meister, und geblieben ist ihnen nur der eine Kniff, für den man sie kannte. Als der Letzte an der Reihe war, treibst du auf dem Rücken, und die Strömung macht sich nicht die Mühe, dich umzudrehen.",
+          "Da öffnet Kokytos das Maul und probiert dich an. Grausameres hätte er nicht tun können, und er meint es nicht einmal böse. Der riesige Leib schüttelt sich, und auf einmal steht er da, wie du dastehst. Er hebt die Arme zu deiner Deckung. Er macht sogar denselben Fehler, an dem du eben gestorben bist. Ein paar Atemzüge lang sieht der Sternengrund deine ganze Kunst, vorgeführt von einem Ungeheuer, recht getreu, und sie sieht lächerlich aus.",
+          "Das scheint auch Kokytos zu finden. Mitten im Schwung lässt er es bleiben, spuckt aus und ist wieder der Schwertkämpfer. In dieser Speisekammer voller Helden hast du das unterste Fach bekommen. Dein Körper, in dem niemand mehr wohnt, treibt durch den Schlick davon, verfängt sich am Geländer des Gefängnisses und nickt dort den vorüberziehenden Seelen zu. Manche klammern sich schutzsuchend an dich. Da sucht er zuerst.",
+          "In Labyrinthos sinken die Zeiger, einer nach dem anderen, und Nemjiji hört auf, sie vorzulesen. Im Frühling kommen weniger Kinder zur Welt, im Herbst keine mehr. Erst schließen die Wiegenmacher, dann die Schulen. Niemand hat ein Ungeheuer gesehen, niemand einen Kampf gehört. Die Welt wird einfach älter, alle miteinander, und wundert sich, warum es so still ist."
+        ],
+        "title": "Passt nicht",
+        "reason": "Kokytos probierte deine Seele an und spuckte sie wieder aus"
+      },
+      "fr": {
+        "background": [
+          "Le Pandæmonium devrait se trouver douze mille ans en arrière. Ce matin, les observateurs ont regardé au fond de la Mer des étoiles, et il y flottait, noir, intact, comme un tableau que l'on aurait raccroché à son clou. Claudien a vérifié les instruments deux fois. Puis quelque chose est sorti des portes et s'est mis à manger.",
+          "Il mange des âmes. Les morts dérivent dans ces profondeurs en attendant de renaître, et Cocyte passe parmi eux la gueule ouverte. Ce qu'il avale, il le garde : de l'un, la garde d'un bretteur ; de l'autre, les flammes d'un mage ; de quelque chose qui ne fut jamais humain, les crocs. Chaque âme engloutie est un enfant qui ne naîtra pas. Vous voici dans la Nappe stagnante, où rien de vivant n'a sa place, pour mettre fin au repas."
+        ],
+        "defeat": [
+          "Vous n'affrontez qu'un adversaire à la fois, et pourtant ils sont trop nombreux. Le lutteur brise votre garde. Avant que vous l'ayez relevée, il y a un sorcier dans la même peau, puis un fauve, puis une chose à deux têtes qui se querellent pour la première bouchée. Tous furent des maîtres, et il ne leur reste que le tour qui les rendit célèbres. Quand le dernier a eu son tour, vous flottez sur le dos, et le courant ne se donne pas la peine de vous retourner.",
+          "Alors Cocyte ouvre la gueule et vous essaie. Il n'aurait rien pu faire de plus cruel, et il n'y met aucune malice. L'énorme corps s'ébroue, et soudain il se tient comme vous vous tenez. Il lève les bras dans votre garde. Il commet jusqu'à la même erreur, celle qui vient de vous tuer. Le temps de quelques souffles, les morts voient tout votre art exécuté par un monstre, assez fidèlement, et c'est ridicule.",
+          "La créature paraît du même avis. Elle abandonne au milieu du geste, crache, et redevient le bretteur. Dans ce garde-manger rempli de héros, on vous a donné l'étagère du bas. Votre corps, où plus personne n'habite, s'en va dans la vase, se prend à la rambarde de la prison et y reste, à saluer du menton les âmes qui passent. Certaines s'y agrippent pour être à l'abri. C'est là que Cocyte cherche en premier.",
+          "Au Labyrinthos, les aiguilles retombent une à une, et Nemjiji cesse de les lire à voix haute. Au printemps, il naît moins d'enfants, à l'automne, plus aucun. Les fabricants de berceaux ferment, puis les écoles. Nul n'a vu de monstre, nul n'a entendu de bataille. Le monde vieillit, voilà tout, d'un seul bloc, et se demande pourquoi il fait si calme."
+        ],
+        "title": "Essayé, rejeté",
+        "reason": "Cocyte a avalé votre âme, imité votre garde, puis tout recraché"
+      },
+      "zh": {
+        "background": [
+          "万魔殿本该留在一万两千年以前。可是今天早晨，观测员往星海里望去，却看见它漂在那里，漆黑而完整，仿佛有人把一幅旧画重新挂回了原来的钉子上。克劳狄恩把仪器检查了两遍。接着，有什么东西走出大门，开始进食。",
+          "它吃的是灵魂。死者在那片深处漂流，等待着再次降生，而科库托斯就张着嘴在他们中间穿行。吞下去的，它就留着：从这一个身上得了剑士的架势，从那一个身上得了魔道士的火焰，又从某个从来不是人的东西身上得了獠牙。每吞掉一个灵魂，世上就少生一个孩子。为了终止这顿饭，你来到了活物本不该来的滞淀海域。"
+        ],
+        "defeat": [
+          "对手始终只有一个，你却寡不敌众。拳师打散了你的架势，还没等你重新摆好，同一副皮囊里已经换成了术士，然后是野兽，再然后是个双头的家伙，两颗头正为谁先下口争执不下。他们都曾是一代宗师，如今除了那手成名绝技，什么也没剩下。等最后一位也轮过了，你仰面漂在那里，水流连替你翻个身都嫌麻烦。",
+          "然后，科库托斯张开嘴，把你试穿了一下。没有比这更残忍的事了，而它并无恶意。庞大的身躯抖了一抖，忽然间，它站成了你的样子。它抬起双臂，摆出你的架势，就连刚刚害死你的那个老毛病，也学得分毫不差。有那么几个呼吸的工夫，星海里的亡魂看着一只怪物把你毕生的本事演了一遍。学得很像，也很可笑。",
+          "怪物似乎也这么觉得。招式才使到一半，它就丢开了，啐了一口，又变回那个剑士。在那间装满英雄的食品柜里，你分到的是最下面一层。你那具里头已经没有人的身体在淤泥中漂走，挂在监狱的栏杆上，对着过往的灵魂一下一下地点头。有些灵魂贴到你身边，想求个庇护。它每次都先来这里找。",
+          "迷津的仪表指针一根接一根地垂了下去，尼姆吉吉不再念出读数。春天，出生的孩子少了；到了秋天，一个也没有了。先关门的是做摇篮的铺子，后来是学校。没有人见过怪物，也没有人听见过战斗。整个世界只是一起慢慢变老，并且纳闷，怎么会这样安静。"
+        ],
+        "title": "试穿一下就退货",
+        "reason": "科库托斯吞了你的灵魂，学了学你的架势，嫌弃地吐了出来"
+      }
+    }
+  },
+  {
+    "battles": [2147513778],
+    "note": "Anabaseios: The Eleventh Circle - Themis",
+    "text": {
+      "en": {
+        "background": [
+          "You have mourned him already, though you knew him under another name by then. The young man in white who waits in the Chamber of Fourteen is Themis as he was in Elpis, with the same quiet voice and the same good manners. Athena has shaped him out of memory and aether. She wishes to learn where your strength comes from, and has thought of no better instrument than a friend.",
+          "He cannot refuse her. He has told you so with regret, and has also told you, since he does not lie, that a part of him has always wanted to know which of you is the better. Fourteen empty seats look down upon the floor where the star's affairs were once settled. The scales are set. If you can exhaust him, her hold will break, and you will walk on side by side. He bows to you before he begins."
+        ],
+        "defeat": [
+          "He fights as he does everything, fairly, and it is over soon. Light on the one hand, darkness on the other, and you are weighed between them and found to be short. Themis lowers his arms at once. He would leave it at that. But from somewhere above the benches a woman's voice says, with interest, “Go on. The sentence has not been read.” And his hand rises again, though his face asks your pardon.",
+          "So the court sits. You are set upon the stool of the accused and, since you slide from it, tied there by the sash. The fourteen seats fill up with shades that have no features. Themis must read out the charges in his clear voice: that you claimed to be a hero. That others believed it. That the evidence has been examined. After each the shades nod together. He must ask whether you have anything to say in your defense, and must wait the prescribed time for an answer.",
+          "He confiscates your arms by order and your armor by order, and lays each piece upon the evidence table with the label facing forward. Athena comes down to inspect them. She picks up a glove, measures it against her own hand, and puts it back. “So there is no secret,” she says. “How dull.” She does not look at what is on the stool. Nor does she trouble to dismiss the court.",
+          "So it goes on sitting. When her patience with this world runs out and the sea begins to boil, Themis is still at his place, for nobody has told him he may go. Every day he opens the session, establishes that the accused is present, and postpones the sentence until tomorrow. It is the only thing he is still able to do for you."
+        ],
+        "title": "Court Is in Session",
+        "reason": "Themis was made to try you before fourteen empty seats, and you lost"
+      },
+      "ja": {
+        "background": [
+          "彼のことは、もう一度弔っている。別の名で知っていた頃に。十四座の間で待つ白い衣の青年は、エルピスで出会った日のままのテミスだった。静かな声も、礼儀正しさも変わらない。記憶とエーテルから彼を象ったのはアテナである。あなたの強さの源を知りたい彼女は、友ほど都合のいい道具はないと考えた。",
+          "彼は逆らえない。申し訳なさそうにそう告げ、それから、嘘のつけない人らしく付け加えた。あなたと自分とどちらが上か、知りたいと思う心もどこかにあったのだ、と。かつて星の行く末が決められた床を、十四の空席が見下ろしている。天秤は整えられた。彼の力を尽きさせれば、縛めは解け、また並んで歩ける。始める前に、彼は一礼した。"
+        ],
+        "defeat": [
+          "何をするにも公正な彼は、戦いもまた公正で、決着は早かった。片手に光、片手に闇。あなたはその間で量られ、足りないとわかった。テミスはすぐに腕を下ろす。そこで終わらせるつもりだったのだ。だが席の上のどこかから、女の声が興味深げに言った。「続けなさい。判決がまだよ」。彼の手が再び上がる。顔だけが、許してほしいと言っていた。",
+          "こうして法廷が開かれた。あなたは被告の椅子に座らされ、滑り落ちるので飾り帯で縛りつけられた。十四の席は、目鼻のない影で埋まっていく。テミスは澄んだ声で罪状を読み上げなければならなかった。ひとつ、英雄を名乗ったこと。ひとつ、人々にそう信じさせたこと。ひとつ、証拠はすべて検められたこと。そのつど影たちが揃ってうなずく。弁明はあるかと問い、彼は定められた時間だけ、返事を待った。",
+          "規定により武器が没収され、規定により鎧が没収され、一点ずつ、札を正面に向けて証拠台に並べられた。降りてきたアテナがそれを見て回る。手袋を取り上げ、自分の手と大きさを比べて、元に戻した。「何の秘密もなかったのね。つまらない」。椅子の上のものには目もくれず、閉廷を告げることさえしなかった。",
+          "だから、法廷はまだ続いている。彼女がこの世界に飽き、星海が煮え始めてからも、もう下がっていいと言う者がいないので、テミスは席に着いたままだ。毎日、開廷を宣し、被告の出席を確認し、判決を明日に延ばす。あなたのために彼がしてやれることは、もうそれしかない。"
+        ],
+        "title": "判決は明日まで延期",
+        "reason": "十四の空席の前で、友テミスの口から罪状を読み上げられた"
+      },
+      "de": {
+        "background": [
+          "Du hast schon einmal um ihn getrauert, nur kanntest du ihn da unter anderem Namen. Der junge Mann in Weiß, der in der Halle der Vierzehn Sitze wartet, ist Themis, wie er in Elpis war, mit derselben ruhigen Stimme und denselben guten Manieren. Geformt hat ihn Athena, aus Erinnerung und Äther. Sie will wissen, woher deine Kraft kommt, und ein besseres Werkzeug als ein Freund ist ihr nicht eingefallen.",
+          "Er kann sich ihr nicht widersetzen. Mit Bedauern hat er dir das gesagt und, weil er nicht lügt, auch dies: Ein Teil von ihm wollte schon immer wissen, wer von euch beiden besser ist. Vierzehn leere Sitze blicken auf den Boden herab, auf dem einst über den Stern entschieden wurde. Die Waage steht bereit. Erschöpfst du ihn, bricht ihr Bann, und ihr geht Seite an Seite weiter. Bevor er anfängt, verbeugt er sich vor dir."
+        ],
+        "defeat": [
+          "Er kämpft, wie er alles tut, nämlich gerecht, und es ist bald vorbei. Licht in der einen Hand, Finsternis in der anderen, dazwischen wirst du gewogen und für zu leicht befunden. Themis lässt sofort die Arme sinken. Er würde es dabei belassen. Doch irgendwo über den Bänken sagt eine Frauenstimme interessiert: „Weiter. Das Urteil ist noch nicht verlesen.“ Und seine Hand hebt sich wieder, während sein Gesicht dich um Verzeihung bittet.",
+          "So tritt das Gericht zusammen. Man setzt dich auf den Schemel der Anklage, und weil du herunterrutschst, bindet man dich mit einer Schärpe fest. Die vierzehn Sitze füllen sich mit Schatten ohne Gesicht. Themis muss mit seiner klaren Stimme die Punkte verlesen: dass du dich als Held ausgegeben hast. Dass andere es glaubten. Dass die Beweise geprüft wurden. Nach jedem nicken die Schatten im Takt. Er muss fragen, ob du etwas zu deiner Verteidigung zu sagen hast, und die vorgeschriebene Zeit auf Antwort warten.",
+          "Laut Verfügung zieht er deine Waffen ein und laut Verfügung deine Rüstung und legt alles Stück für Stück auf den Beweistisch, das Etikett nach vorn. Athena kommt herunter, um es zu begutachten. Sie nimmt einen Handschuh, misst ihn an ihrer eigenen Hand und legt ihn zurück. „Es gibt also gar kein Geheimnis“, sagt sie. „Wie öde.“ Was da auf dem Schemel sitzt, sieht sie nicht an. Das Gericht zu entlassen, hält sie auch nicht für nötig.",
+          "Also tagt es weiter. Als ihr die Geduld mit dieser Welt ausgeht und der Sternengrund zu kochen beginnt, ist Themis noch immer auf seinem Platz, denn niemand hat ihm gesagt, er dürfe gehen. Jeden Tag eröffnet er die Sitzung, stellt fest, dass die angeklagte Person anwesend ist, und vertagt das Urteil auf morgen. Mehr kann er nicht mehr für dich tun."
+        ],
+        "title": "Urteil vertagt",
+        "reason": "Vor vierzehn leeren Sitzen musste Themis die Anklage gegen dich lesen"
+      },
+      "fr": {
+        "background": [
+          "Vous avez déjà porté son deuil, mais vous le connaissiez alors sous un autre nom. Le jeune homme en blanc qui attend dans le Prétoire des Quatorze est Thémis tel qu'il était à Elpis, avec la même voix posée et les mêmes bonnes manières. Athéna l'a façonné de souvenirs et d'éther. Elle veut savoir d'où vient votre force, et n'a pas trouvé de meilleur instrument qu'un ami.",
+          "Il ne peut pas lui désobéir. Il vous l'a dit avec regret et, parce qu'il ne ment pas, il a ajouté qu'une part de lui avait toujours voulu savoir lequel de vous deux l'emporterait. Quatorze sièges vides dominent le sol où se réglaient jadis les affaires de la planète. La balance est prête. Épuisez-le, l'emprise cédera, et vous reprendrez la route côte à côte. Avant de commencer, il s'incline."
+        ],
+        "defeat": [
+          "Il se bat comme il fait toute chose, loyalement, et c'est vite fini. La lumière d'un côté, les ténèbres de l'autre, vous voilà sur la balance, et vous ne faites pas le poids. Thémis baisse aussitôt les bras. Il s'en tiendrait là. Mais quelque part au-dessus des gradins, une voix de femme dit avec intérêt : « Continue. La sentence n'a pas été lue. » Et sa main se relève, tandis que son visage vous demande pardon.",
+          "Le tribunal siège donc. On vous installe sur la sellette et, comme vous en glissez, on vous y attache avec une écharpe. Les quatorze sièges se remplissent d'ombres sans traits. Thémis doit énoncer les griefs de sa voix claire : que vous avez passé pour une légende. Que d'autres y ont cru. Que les preuves ont été examinées. Après chacun, les ombres hochent la tête en mesure. Il doit demander si vous avez quelque chose à dire pour votre défense, et attendre la réponse le temps réglementaire.",
+          "Par ordonnance il confisque vos armes, par ordonnance votre armure, et il aligne chaque pièce sur la table, l'étiquette bien en face. Athéna descend les examiner. Elle prend un gant, le mesure à sa propre main, le repose. « Il n'y a donc pas de secret. Quel ennui. » Elle n'a pas un regard pour la sellette. Elle ne songe pas non plus à lever l'audience.",
+          "L'audience se poursuit donc. Quand sa patience envers ce monde s'épuise et que la Mer des étoiles se met à bouillir, Thémis est encore à sa place, car nul ne lui a dit qu'il pouvait partir. Chaque jour, il ouvre la séance, constate la présence de l'accusation et de la défense, et renvoie la sentence au lendemain. C'est tout ce qu'il peut encore faire pour vous."
+        ],
+        "title": "L'audience continue",
+        "reason": "Devant quatorze sièges vides, Thémis a dû lire votre acte d'accusation"
+      },
+      "zh": {
+        "background": [
+          "你早已为他哀悼过一回，只是那时你知道的是他的另一个名字。在十四席大堂里等着你的白衣青年，正是厄尔庇斯时的特弥斯，还是那样平和的嗓音，还是那样周到的礼数。雅典娜用记忆和以太塑造了他。她想知道你的力量从何而来，而在她看来，没有比朋友更好用的工具了。",
+          "他无法违抗她。他抱歉地告诉了你这一点，又因为从不说谎，便补充道，在内心某处，他也一直想知道你们两人究竟谁更强。十四张空椅子俯视着地面，从前，星球的大事就在这里裁定。天平已经摆好。只要能耗尽他的力量，束缚就会解开，你们又可以并肩前行。开始之前，他先向你行了一礼。"
+        ],
+        "defeat": [
+          "他做什么都公正，战斗也不例外，所以很快就结束了。一手是光，一手是暗，你被放在中间称了称，分量不够。特弥斯立刻放下了手臂，他本想到此为止。可是坐席上方的某个地方，一个女人的声音饶有兴致地说：“继续啊，判决还没宣读呢。”他的手又抬了起来，只有那张脸在请求你原谅。",
+          "于是法庭开庭了。你被安置在被告席上，因为老是往下滑，便用绶带绑住。十四张椅子渐渐坐满了没有五官的影子。特弥斯不得不用他清澈的声音宣读罪状：其一，自称英雄；其二，使他人信以为真；其三，证据业已查验完毕。每读一条，影子们就整齐地点一次头。他还必须问你有没有什么要辩解的，并且按照规定的时长，等候你的回答。",
+          "依照规定，没收武器；依照规定，没收铠甲。每一件都整整齐齐摆上证物台，标签朝前。雅典娜走下来查看，拿起一只手套，和自己的手比了比大小，又放了回去。“原来什么秘密都没有，”她说，“真无聊。”被告席上的东西她看都没看一眼，也懒得宣布退庭。",
+          "所以法庭至今还开着。后来她对这个世界失去了耐心，星海开始沸腾，特弥斯却仍坐在原处，因为没有人告诉他可以走了。每一天，他都宣布开庭，确认被告到场，然后把判决推迟到明天。他还能为你做的，也只剩这一件事了。"
+        ],
+        "title": "判决推迟到明天",
+        "reason": "在十四张空椅子前，特弥斯被迫一条条宣读你的罪状"
+      }
+    }
+  },
+  {
+    "battles": [2147513780],
+    "note": "Anabaseios: The Twelfth Circle - Athena",
+    "text": {
+      "en": {
+        "background": [
+          "Here is the beginning of it all. The warders turned to monsters, the parent who was no parent, the beast that fed on the dead: each was one step in a single long calculation, and Athena has reached the last line. She means to become a god. She does not mean a being that people pray to, but something for which people are no longer necessary.",
+          "Twelve thousand years of sleep have not tired her ambition in the least. Her husband she regarded as a colleague, her son as a vessel, and neither word troubled her. Pandæmonium has been rebuilt around her in the aetherial sea, and she has taken her place at its heart, on what she is pleased to call a throne. She is glad that you have come. She has calculated with an error of measurement in you, and would like to see it disappear before she begins."
+        ],
+        "defeat": [
+          "Athena does not raise her voice. “Stand there, please.” A wing sweeps you to where she wants you, a square of light locks you in, and whatever you attempt, she already has the column prepared in which to enter it. When you fall she bends over with real attention. “Is that where it stops? Would you do it again?” You would not, but her chains set you on your feet, and you do it again eleven times, so that she has an average.",
+          "The average is disappointing. She puts your courage in one dish and your friendships in another, two small flickering lights, and holds each against the sun to see whether there is any more behind it. “They told me that this was the remarkable part.” Both are poured away. She reduces you to the size of a chess piece and stands you on her table, at the far edge, behind the failed phoenix, behind the failed carbuncle, with a slip of paper under your foot. It says: Control group.",
+          "You are there when she finishes. It is not a battle and there is no thunder. She ticks something off, the sea of souls turns around her like water around a drain, and each life there ever was goes into the sum. Claudien has just enough time to understand whose voice it was that he used to hear in the crystal. Nobody is punished, nobody is hated. They have merely been used up.",
+          "Afterwards there is a god and there is nothing else. She looks for a while at all the space. Then, since she has nobody left to show it to, she turns the little figure at the edge of the table round to face her, and begins to explain from the beginning how she did it."
+        ],
+        "title": "Control Group",
+        "reason": "Athena repeated your death eleven times to work out the average"
+      },
+      "ja": {
+        "background": [
+          "すべては、ここから始まっていた。怪物に変えられた獄卒たち、親とも呼べぬ親、死者を喰らう獣。どれもがひとつの長い計算の途中の一行で、アテナはいま、最後の行に達した。彼女は神になるつもりでいる。人が祈る相手のことではない。もう人を必要としない存在、という意味だ。",
+          "一万二千年の眠りも、その野心を少しも鈍らせなかった。夫は同僚、息子は器。そう呼ぶことに、彼女は何の引っかかりも覚えない。星海には彼女を囲んでパンデモニウムが建て直され、その中心で、本人が玉座と呼ぶ場所に収まっている。あなたが来たことを、彼女は喜んだ。計算に残る測定誤差がひとつあり、始める前に消しておきたかったのだ。"
+        ],
+        "defeat": [
+          "アテナは声を荒らげない。「そこに立って」。翼のひと払いで望みの位置に運ばれ、光の升目に閉じ込められる。何を試みようと、それを書き込む欄はもう用意されていた。倒れると、彼女は心から興味深そうに身をかがめる。「そこで止まるの？　もう一度できる？」。できなかったが、鎖に立たされ、あと十一回やった。平均を出すためである。",
+          "平均は期待外れだった。勇気をひとつの皿に、絆をもうひとつの皿に取り分ける。揺らめく小さな灯をそれぞれ日に透かし、奥に何か隠れていないかと確かめた。「ここが特別なのだと聞いていたのに」。どちらも流しに捨てられた。それからあなたを駒ほどの大きさに縮め、机のいちばん端に立たせる。不死鳥の失敗作の後ろ、宝石獣の失敗作の後ろだ。足の下に敷かれた紙片には、対照群、とあった。",
+          "その場所から、あなたは完成に立ち会った。戦いではなかったし、雷鳴も轟かない。彼女が何かに印をつけると、魂の海は排水口に吸い込まれる水のように回り始め、かつて在ったすべての命が合計に足されていく。あの結晶から聞こえていたのが誰の声だったのか、クローディエンには、それを悟るだけの時間しかなかった。誰も罰せられず、誰も憎まれなかった。使い切られただけである。",
+          "あとには神がいて、それ以外は何もない。彼女はしばらく、空いた場所を眺めていた。それから、見せる相手がひとりも残っていないことに気づき、机の端の小さな駒をこちらに向け直して、どうやって成し遂げたかを初めから説明し始めた。"
+        ],
+        "title": "対照群",
+        "reason": "平均値を出したいアテナに、十一回続けて負けさせられた"
+      },
+      "de": {
+        "background": [
+          "Hier hat alles angefangen. Die Wärter, die zu Ungeheuern wurden, die Mutter, die keine war, die Bestie, die sich von Toten nährte: Jedes davon war ein Schritt in einer einzigen langen Rechnung, und Athena ist bei der letzten Zeile angelangt. Sie will ein Gott werden. Damit meint sie nichts, wozu man betet. Sie meint etwas, wofür man keine Menschen mehr braucht.",
+          "Zwölftausend Jahre Schlaf haben ihren Ehrgeiz kein bisschen ermüdet. Ihr Mann war ihr ein Kollege, ihr Sohn ein Gefäß, und an keinem der Worte hat sie sich je gestoßen. Im Sternengrund ist das Pandæmonium um sie herum neu entstanden, und in seinem Herzen hat sie Platz genommen, auf dem, was sie einen Thron zu nennen beliebt. Dass du kommst, freut sie. Du bist der letzte Messfehler in ihrer Rechnung, und den möchte sie beseitigen, bevor sie beginnt."
+        ],
+        "defeat": [
+          "Athena wird nicht laut. „Stell dich bitte dorthin.“ Ein Flügel schiebt dich an die gewünschte Stelle, ein Quadrat aus Licht schließt dich ein, und was du auch versuchst, die Spalte, in die sie es einträgt, ist schon gezogen. Als du fällst, beugt sie sich mit aufrichtiger Aufmerksamkeit über dich. „Hier hört es auf? Könntest du das wiederholen?“ Du könntest nicht, aber ihre Ketten stellen dich auf die Füße, und du wiederholst es elfmal, damit sie einen Mittelwert hat.",
+          "Der Mittelwert enttäuscht. Sie gibt deinen Mut in eine Schale und deine Freundschaften in eine andere, zwei kleine flackernde Lichter, und hält beide gegen die Sonne, ob noch etwas dahintersteckt. „Man sagte mir, das sei das Besondere daran.“ Beides wird weggegossen. Dann verkleinert sie dich auf die Größe einer Schachfigur und stellt dich an den äußersten Rand ihres Tisches, hinter den missratenen Phönix und hinter den missratenen Karfunkel, mit einem Zettel unter dem Fuß. Darauf steht: Kontrollgruppe.",
+          "Von dort aus siehst du, wie sie fertig wird. Es ist keine Schlacht, und es donnert nicht. Sie hakt etwas ab, das Meer der Seelen dreht sich um sie wie Wasser um einen Abfluss, und jedes Leben, das es je gab, geht in die Summe ein. Claudien bleibt gerade genug Zeit, zu begreifen, wessen Stimme er da immer im Kristall gehört hat. Niemand wird bestraft, niemand gehasst. Sie sind nur aufgebraucht.",
+          "Danach gibt es einen Gott und sonst nichts. Eine Weile betrachtet sie den vielen Platz. Dann, weil niemand mehr da ist, dem sie es zeigen könnte, dreht sie die kleine Figur am Tischrand zu sich um und fängt an, ihr von Anfang an zu erklären, wie sie es gemacht hat."
+        ],
+        "title": "Kontrollgruppe",
+        "reason": "Elfmal ließ Athena dich verlieren, nur um den Mittelwert zu kennen"
+      },
+      "fr": {
+        "background": [
+          "Tout est parti d'ici. Les geôliers changés en monstres, la mère qui n'en était pas une, la bête qui se nourrissait des morts : autant d'étapes d'un seul long calcul, et Athéna en est à la dernière ligne. Elle veut devenir un dieu. Non pas un être que l'on prie, mais quelque chose pour quoi les hommes ne sont plus nécessaires.",
+          "Douze mille ans de sommeil n'ont pas émoussé son ambition. Son mari était un collègue, son fils un récipient, et ni l'un ni l'autre de ces mots ne l'a jamais gênée. Le Pandæmonium s'est rebâti autour d'elle dans la Mer des étoiles, et elle a pris place en son cœur, sur ce qu'il lui plaît d'appeler un trône. Votre venue la réjouit. Vous êtes la dernière erreur de mesure dans son calcul, et elle aimerait la voir disparaître avant de commencer."
+        ],
+        "defeat": [
+          "Athéna n'élève pas la voix. « Placez-vous là, je vous prie. » Une aile vous pousse à l'endroit voulu, un carré de lumière vous y enferme, et quoi que vous tentiez, la colonne où elle le notera est déjà tracée. À votre chute, elle se penche avec une attention sincère. « C'est là que cela s'arrête ? Pourriez-vous recommencer ? » Vous ne pourriez pas, mais ses chaînes vous remettent debout, et vous recommencez onze fois, pour qu'elle ait une moyenne.",
+          "La moyenne est décevante. Elle verse votre courage dans une coupelle et vos amitiés dans une autre, deux petites lueurs tremblantes, et les regarde à contre-jour, au cas où il y aurait quelque chose derrière. « On m'avait pourtant dit que c'était là l'intéressant. » Les deux finissent à l'évier. Puis elle vous réduit à la taille d'un pion et vous pose au bord de sa table, derrière le phénix manqué, derrière le Carbuncle manqué, un bout de papier sous le pied. On y lit : groupe témoin.",
+          "De là, vous la voyez achever. Ce n'est pas une bataille, il n'y a pas de tonnerre. Elle coche une case, l'océan des âmes tourne autour d'elle comme l'eau autour d'une bonde, et toute vie qui fut jamais entre dans la somme. Claudien a tout juste le temps de comprendre à qui était la voix qu'il entendait dans le cristal. Personne n'est puni, personne n'est haï. On les a utilisés jusqu'au bout, rien de plus.",
+          "Ensuite, il y a un dieu, et rien d'autre. Elle considère un moment toute cette place. Puis, comme il ne reste personne à qui la montrer, elle tourne vers elle la petite figurine au bord de la table et entreprend de lui expliquer, depuis le début, comment elle s'y est prise."
+        ],
+        "title": "Groupe témoin",
+        "reason": "Athéna vous a fait perdre onze fois pour calculer la moyenne"
+      },
+      "zh": {
+        "background": [
+          "一切都是从这里开始的。变成怪物的狱卒，算不上母亲的母亲，以亡魂为食的野兽，都只是同一道漫长算式中的一步，而雅典娜已经写到了最后一行。她要成为神。她指的不是受人祈祷的那种神，而是一种再也不需要人的东西。",
+          "一万两千年的沉睡丝毫没有磨去她的野心。丈夫是同事，儿子是容器，她从不觉得这两个词有什么不妥。万魔殿在星海中围绕着她重新建起，她在正中央坐了下来，坐在她自己称之为神座的地方。你来了，她很高兴。在她的计算里，你是最后一点测量误差，她希望在动手之前把它抹掉。"
+        ],
+        "defeat": [
+          "雅典娜从不提高嗓门。“请站到那边去。”羽翼一扫，你就到了她要你去的位置，一方光格把你锁在里面，无论你尝试什么，记录它的那一栏都早已画好。你倒下时，她俯下身，是真的很感兴趣：“到这里就停了？能再来一次吗？”你不能，但锁链把你拉了起来，于是你又重来了十一次，好让她取个平均值。",
+          "平均值令人失望。她把你的勇气倒进一只碟子，把你的羁绊倒进另一只，两点摇曳的微光，她分别举起来对着太阳照了照，看后面是不是还藏着什么。“我听说特别之处就在这里呢。”两碟都倒掉了。然后她把你缩成一枚棋子那么大，摆在桌子最边上，排在失败的不死鸟后面，失败的宝石兽后面，脚下压着一张纸条，写着：对照组。",
+          "你就站在那里，看着她大功告成。没有厮杀，也没有雷鸣。她在某处打了个勾，灵魂之海便绕着她旋转起来，像水流向排水口，曾经存在过的每一个生命都被加进了总和里。克劳狄恩只来得及明白一件事：他一直以来在水晶里听见的，究竟是谁的声音。没有谁受到惩罚，也没有谁被憎恨，他们只是用完了。",
+          "后来，世上有了一位神，除此之外什么也没有。她对着这一大片空地看了一会儿。接着，因为再也没有人可以展示，她把桌边的小棋子转过来，让它面朝自己，从头开始讲解她是怎么做到的。"
+        ],
+        "title": "对照组",
+        "reason": "雅典娜让你连输十一次，只是为了算一个平均值"
+      }
+    }
+  },
+  {
+    "battles": [2147503727, 2147503731],
+    "note": "the Final Day / the Minstrel's Ballad: Endsinger's Aria - the Endsinger",
+    "text": {
+      "en": {
+        "background": [
+          "Long ago, in a garden in the age of the ancients, a man made small blue birds and sent them to every star there was, to ask what people live for. Meteion and her sisters did as they were told. They found dead worlds, and dying ones, and worlds that begged them for an end. No one ever had a better answer. So they stopped asking, and began to sing, so that nobody need ever suffer again.",
+          "You have come to the edge of everything to contradict them. Your friends gave themselves, one after another, so that there would be a road under your feet. The last stretch you have ridden on the back of a dragon who has reasons of his own. Ahead, where no light reaches, the sisters have become one. The Endsinger draws breath. All that can be set against her song is a feeling, and you have to carry it there alone."
+        ],
+        "defeat": [
+          "She does not hate you. That would be something to hold on to. She throws a dead planet at you, as one might hold up an argument, then a second, and each was once full of people who thought as you do. You answer as well as you can. Around the fifth world your arm grows heavy. Around the seventh the light in you flickers, just for an instant, and it is the instant that she has been waiting for since before your kind had names.",
+          "“There,” sing a thousand small voices, not unkindly. “Now you know as well.” The dragon makes one more pass to snatch you up, finds that there is nothing in his claws that still wants to fight, and is so disgusted that he drops you. You fall for a long time. There is no bottom here, only the birds, who come fluttering to look at you, peck at the charm a friend had pinned to your collar, and quarrel gently over who shall have it.",
+          "They arrange you among the others. That is what the dark out here is for: it is a collection. The dragons who despaired, the scholars who found perfection dull, the machines who won every war, and now a small traveler in dented armor, knees drawn up, with a lantern that has gone out. Nothing is written beside you. The sisters merely use you as an example when they practice the passage about hope.",
+          "Then they take up the song again from the beginning, and this time there is no one to interrupt. In Radz-at-Han the sky catches fire at breakfast. In Old Sharlayan they go on looking upward for the length of a whole evening, as they had promised you. The last thing to be heard on Etheirys is not a scream. It is a child, humming the tune."
+        ],
+        "title": "The Last Verse",
+        "reason": "You had no answer for the Endsinger, and now she sings about you"
+      },
+      "ja": {
+        "background": [
+          "古代の昔、ある庭園で、ひとりの男が青い小鳥たちを創り、天にある限りの星へ飛ばした。人は何のために生きるのか、尋ねてくるように、と。メーティオンとその姉妹は言いつけを守った。見つけたのは死んだ星と、死にゆく星と、終わらせてくれとすがる星ばかり。誰ひとり、それよりましな答えを持たなかった。だから鳥たちは尋ねるのをやめ、歌い始めた。もう誰も苦しまなくて済むように。",
+          "あなたは、それに異を唱えるために万物の果てまで来た。仲間たちはひとり、またひとりと身を差し出し、足の下に道を敷いてくれた。最後の道のりは、思惑の知れない竜の背に乗って越えた。光の届かない先で、姉妹はひとつの姿になっている。終焉を謳うものが、息を吸う。その歌に対抗できるものは、心ひとつしかない。それを、ひとりで運んでいかねばならない。"
+        ],
+        "defeat": [
+          "憎んでくれてはいなかった。憎まれたなら、まだ掴まるところもあっただろう。彼女は反論でも示すように、死んだ星をひとつ投げてよこし、もうひとつ投げた。どの星にも、かつてはあなたと同じ考えの人々が満ちていたのだ。あなたは懸命に答えた。五つ目で腕が重くなった。七つ目で、胸の灯がほんの一瞬だけ揺れた。人がまだ名も持たぬ頃から、彼女が待っていた一瞬だった。",
+          "『ほら』と、千の小さな声が歌う。意地の悪い響きではない。『これで、あなたにもわかったでしょう』。竜がもう一度だけ舞い戻って掴み上げたが、爪の中にあるものに戦う気がもうないと知ると、心底うんざりして放り捨てた。あなたは長いこと落ちた。底はない。鳥たちが羽ばたいて見物に集まり、友が襟に留めてくれたお守りをついばみ、誰がもらうかでそっと揉めた。",
+          "やがて、ほかのものたちの間に並べられた。この闇は、そのためにある。収集棚なのだ。絶望した竜たち、完全さに飽きた賢者たち、すべての戦に勝った機械たち。その隣に、へこんだ鎧で膝を抱え、消えた角灯を持つ小さな旅人がひとり。説明書きはない。ただ、姉妹が希望の節を練習するとき、お手本として使われる。",
+          "それから歌は初めに戻り、今度は遮る者がいなかった。ラザハンでは朝食の時間に空が燃えた。オールド・シャーレアンの人々は、あなたと約束したとおり、夕暮れの間ずっと空を見上げ続けた。この星で最後に聞こえたのは、悲鳴ではない。その節を口ずさむ、子供の声だった。"
+        ],
+        "title": "最後の一節",
+        "reason": "終焉を謳うものに返す答えがなく、歌の題材にされてしまった"
+      },
+      "de": {
+        "background": [
+          "Vor langer Zeit, in einem Garten der Alten, schuf ein Mann kleine blaue Vögel und schickte sie zu allen Sternen, um zu fragen, wofür man lebt. Meteion und ihre Schwestern taten, wie ihnen geheißen. Sie fanden tote Welten, sterbende Welten und Welten, die sie anflehten, es zu beenden. Eine bessere Antwort hatte niemand. Also hörten sie auf zu fragen und fingen an zu singen, damit keiner mehr leiden muss.",
+          "Du bist an den Rand von allem gereist, um ihnen zu widersprechen. Deine Gefährten haben sich hingegeben, einer nach dem anderen, damit du einen Weg unter den Füßen hast. Das letzte Stück bist du auf dem Rücken eines Drachen geritten, der seine eigenen Gründe hat. Vorn, wo kein Licht hinreicht, sind die Schwestern eins geworden. Die Endsängerin holt Atem. Gegen ihr Lied hilft nichts als ein Gefühl, und das musst du allein dorthin tragen."
+        ],
+        "defeat": [
+          "Sie hasst dich nicht. Daran könnte man sich wenigstens festhalten. Sie wirft einen toten Planeten nach dir, so wie man ein Argument vorbringt, dann noch einen, und jeder war einmal voller Leute, die dachten wie du. Du antwortest, so gut du kannst. Um die fünfte Welt herum wird dein Arm schwer. Bei der siebten flackert das Licht in dir, nur einen Augenblick lang, und es ist der Augenblick, auf den sie wartet, seit deinesgleichen noch keine Namen hatte.",
+          "„Siehst du“, singen tausend kleine Stimmen, gar nicht unfreundlich. „Jetzt weißt du es auch.“ Noch einmal stößt der Drache herab und packt dich, merkt, dass in seinen Klauen nichts mehr kämpfen will, und lässt dich angewidert fallen. Du fällst lange. Einen Grund gibt es hier nicht, nur die Vögel, die herbeiflattern, um dich anzusehen. Sie picken an dem Glücksbringer, den dir jemand an den Kragen gesteckt hat, und streiten sich leise, wer ihn haben darf.",
+          "Dann ordnen sie dich zwischen die anderen ein. Denn dafür ist die Dunkelheit hier draußen da: Sie ist eine Sammlung. Die Drachen, die verzweifelten. Die Gelehrten, denen das Vollkommene zu langweilig wurde. Die Maschinen, die jeden Krieg gewannen. Und nun etwas Kleines in verbeulter Rüstung, mit angezogenen Knien und einer erloschenen Laterne. Ein Schild gibt es nicht. Nur wenn die Schwestern die Stelle über die Hoffnung üben, dienst du als Beispiel.",
+          "Danach beginnen sie das Lied von vorn, und diesmal unterbricht sie keiner. In Radz-at-Han fängt der Himmel beim Frühstück Feuer. In Alt-Sharlayan schauen sie noch einen ganzen Abend lang hinauf, wie sie es dir versprochen hatten. Das Letzte, was man auf diesem Stern hört, ist kein Schrei. Es ist ein Kind, das die Melodie summt."
+        ],
+        "title": "Die letzte Strophe",
+        "reason": "Du hattest keine Antwort für die Endsängerin. Nun singt sie von dir"
+      },
+      "fr": {
+        "background": [
+          "Il y a très longtemps, dans un jardin des anciens, un homme créa de petits oiseaux bleus et les envoya vers toutes les étoiles demander pourquoi l'on vit. Météion et ses sœurs firent ce qu'on leur disait. Elles trouvèrent des mondes morts, des mondes mourants, et des mondes qui les suppliaient d'en finir. Personne n'avait de meilleure réponse. Elles cessèrent donc de demander et se mirent à chanter, pour que plus personne n'ait à souffrir.",
+          "Vous voici au bord de tout pour les contredire. Vos compagnons se sont donnés l'un après l'autre afin qu'il y ait un chemin sous vos pieds. La dernière étape, vous l'avez faite sur le dos d'un dragon qui a ses propres raisons. Là-bas, où nulle lumière n'arrive, les sœurs ne font plus qu'une. Le chantre de l'anéantissement prend son souffle. Rien ne tient contre son chant qu'un sentiment, et il vous faut l'y porter sans l'aide de personne."
+        ],
+        "defeat": [
+          "Elle ne vous hait pas. La haine offrirait au moins une prise. Elle vous jette une planète morte comme on avance un argument, puis une autre, et toutes furent un jour pleines de gens qui pensaient comme vous. Vous répondez de votre mieux. Vers le cinquième monde, votre bras s'alourdit. Au septième, la lumière en vous vacille, le temps d'un battement de cils, et c'est ce battement qu'elle attend depuis que les vôtres n'avaient pas encore de nom.",
+          "« Voilà, chantent mille petites voix, sans méchanceté. Maintenant, vous savez, vous aussi. » Le dragon repasse une fois pour vous saisir, s'aperçoit que ce qu'il tient dans ses serres n'a plus envie de se battre, et vous lâche, écœuré. Vous tombez longtemps. Il n'y a pas de fond, rien que les oiseaux, qui viennent voleter autour de vous, picorent le porte-bonheur épinglé à votre col par un ami et se disputent doucement pour l'avoir.",
+          "Puis elles vous rangent parmi les autres. Car c'est à cela que sert l'obscurité, ici : c'est une collection. Les dragons qui ont désespéré, les sages que la perfection ennuyait, les machines qui ont gagné toutes les guerres, et à présent une petite silhouette en armure cabossée, les genoux repliés, avec une lanterne éteinte. Aucune légende. Les sœurs se servent de vous comme exemple quand elles travaillent le passage sur l'espoir.",
+          "Elles reprennent ensuite le chant depuis le début, et nul ne les interrompt. À Radz-at-Han, le ciel prend feu à l'heure du petit déjeuner. À Vieille Sharlayan, on regarde en l'air toute une soirée encore, comme on vous l'avait promis. Le dernier son qu'on entende sur cette planète n'est pas un cri. C'est un enfant qui fredonne l'air."
+        ],
+        "title": "Dernier couplet",
+        "reason": "Sans réponse à lui donner, vous n'êtes plus qu'un vers de son chant"
+      },
+      "zh": {
+        "background": [
+          "很久以前，在古代人的一座园子里，有个人创造了一群蓝色的小鸟，让它们飞向天上所有的星星，去问一问人为什么而活。梅蒂恩和她的姐妹们照做了。她们找到的，是死去的世界、垂死的世界，还有哀求她们给个了断的世界，没有谁给得出更好的答案。于是她们不再提问，开始歌唱，好让任何人都不必再受苦。",
+          "你来到万物的尽头，为的是告诉她们：不对。同伴们一个接一个献出自己，在你脚下铺出一条路。最后一程，你骑在一条另有打算的龙背上。前方，光到不了的地方，姐妹们已合为一体，讴歌终结之物正在吸气。能够对抗那首歌的，只有一份心意，而你必须独自把它带到那里。"
+        ],
+        "defeat": [
+          "她并不恨你。要是恨，你至少还有个可以抓住的东西。她朝你扔来一颗死去的星球，就像摆出一条论据，接着又是一颗，每一颗上面都曾住满了和你想法一样的人。你尽力作答。到第五个世界时，你的手臂沉了下来；到第七个，你心里的光晃了一下，只有一刹那。而这一刹那，从人类还没有名字的时候起，她就在等了。",
+          "“看，”千百个细小的声音唱道，语气并不刻薄，“现在你也明白了吧。”龙折返回来，最后一次把你抓起，却发现爪子里的东西已经不想再战，便厌恶地松开了爪。你坠落了很久。这里没有底，只有小鸟们扑扇着翅膀飞来看你，啄着朋友别在你领口的护身符，轻声细语地争着该归谁。",
+          "然后，她们把你和其他的摆在一起。这片黑暗原来是派这个用场的，它是一座陈列室。有绝望的龙族，有嫌完美太乏味的贤者，有赢下每一场战争的机械，如今又添了一个小小的旅人，铠甲凹凸不平，抱着膝盖，提着一盏熄灭的灯。旁边没有任何说明。只有当姐妹们练习唱到希望那一段时，才会拿你当个例子。",
+          "接着，歌从头唱起，这一次没有人打断。在拉札罕，天空在早饭时分烧了起来。在旧萨雷安，人们仍旧仰望天空，整整望了一个傍晚，他们答应过你的。这颗星球上最后能听见的，不是尖叫，而是一个孩子，正哼着那支曲子。"
+        ],
+        "title": "歌里的最后一段",
+        "reason": "你答不上讴歌终结之物的问题，从此成了她歌里的例子"
+      }
+    }
+  },
+  {
+    "battles": [2147503732, 2147503733],
+    "note": "Storm's Crown - Barbariccia, archfiend of wind",
+    "text": {
+      "en": {
+        "background": [
+          "Scarmiglione would not stay dead until Zero locked him up in a crystal. That was supposed to be the end of it. But in the Thirteenth news travels on the wind, and the wind has a mistress. Barbariccia, another of the four archfiends who serve Golbez, came in person to see who had put her colleague away, looked you over, and laughed.",
+          "She says that she knows where the great wyrm Azdaja is. She may even tell you, if you amuse her. With that she was off again, trailing golden hair behind her by the furlong, and that hair now stands before you as a fortress. It turns, it roars, it is a tower built of braids and hurricane, and it is moving. Y'shtola thinks it is a trap. Everybody thinks it is a trap. You have no other lead, and so you climb in."
+        ],
+        "defeat": [
+          "The wind you could have managed. It is the hair. It comes through the floor, through the walls, it has your ankles, your elbows, and your weapon, and it pulls in as many directions as there are. “Hold still, you'll make it tangle!” Barbariccia swings you by a single strand, lets you whirl till the tower is a golden blur, and cracks you against her own battlements like a wet sheet. When the last breath has been beaten out of you she is hardly warm.",
+          "Then something about you catches her eye. You dangle rather prettily. She holds you up to her temple, turns her head from left to right before a polished shield, and calls in two lesser fiends for an opinion. They are wise enough to be delighted. So you are knotted in above the left ear, next to a knight's gauntlet and the rudder of a ship, and your armor, which clashes with the gold, is thrown to the wind piece by piece.",
+          "There you stay. Wherever the archfiend goes you go too, bobbing along behind at the speed of a storm, knocking against the gauntlet at each turn of her head. You attend her wars. Voidsent who are to be torn apart find their eyes resting on you. In the evening she takes you out, sweeps the sand from under her seat with you, and puts you in again for the next day. “This old thing?” she says to Rubicante. “It came looking for me.”",
+          "About Azdaja she never does tell. Estinien brings the others out through the rift, one fewer than went in, and Vrtra sits before the closed gate and asks them to repeat whether there was truly no word of her. Golbez's plans lose not a single day. And on gusty nights in Thavnair the void breathes through the cracks, and one can hear a buckle clinking."
+        ],
+        "title": "Hair Ornament",
+        "reason": "Barbariccia beat you, tied you into her hair and wore you for a season"
+      },
+      "ja": {
+        "background": [
+          "ゼロが水晶に封じるまで、スカルミリョーネは何度でも起き上がってきた。それで片付いたはずだった。だが第十三世界の噂は風に乗り、その風には女主人がいる。ゴルベーザに仕える四天王のひとり、バルバリシアだ。同輩を片付けたのがどんな者か、わざわざ本人が見に来て、あなたを上から下まで眺め、笑った。",
+          "竜のアジュダヤの居場所なら知っている、と彼女は言う。楽しませてくれたら教えてあげてもいい、と。そして金の髪をどこまでも引いて飛び去り、今、その髪が塔となってそびえている。編み髪と暴風で建てた塔は、唸り、回り、しかも動いていた。罠だとヤ・シュトラは言う。誰の目にも罠だった。だが、ほかに手がかりはない。あなたは中へ踏み込んだ。"
+        ],
+        "defeat": [
+          "風だけなら何とかなった。問題は髪だ。床から、壁から湧き出し、足首も肘も武器も捕らえて、あらゆる方向へ引っ張る。「暴れないで、もつれるじゃない！」。バルバリシアは一筋の髪であなたを吊るし、塔が金色の筋にしか見えなくなるまで振り回し、濡れた敷布のように自分の城壁へ叩きつけた。最後の息が尽きた頃、彼女はようやく体が温まってきたところだった。",
+          "そこで、ふと目を留めた。揺れ方が、なかなか悪くない。こめかみのあたりに掲げ、磨いた盾に映して右を向き、左を向く。下級の妖異を二匹呼んで意見を求めると、賢明にも二匹とも大喜びした。こうしてあなたは左耳の上に結わえつけられた。隣は騎士の籠手と、船の舵である。鎧は金髪に合わないと言われ、一枚ずつ風に捨てられた。",
+          "それきり、そのままだ。彼女がどこへ行こうと、嵐の速さで後ろを跳ね、頭を振るたび籠手にぶつかる。戦にも必ず連れていかれた。これから八つ裂きにされる妖異の視線が、最後にあなたの上で止まる。夜になると外され、椅子の下の砂を掃くのに使われ、翌朝また挿される。「これ？」と彼女はルビカンテに言った。「向こうから会いに来たのよ」",
+          "アジュダヤの話は、とうとうしてくれなかった。エスティニアンは来たときよりひとり少ない仲間を連れて裂け目を抜け、ヴリトラは閉じた門の前で、本当に何の便りもなかったのかと、もう一度だけ尋ねた。ゴルベーザの計画は一日たりとも遅れない。サベネア島に突風の吹く夜には、虚無の隙間風に混じって、留め金の鳴る音がする。"
+        ],
+        "title": "魔女の髪飾り",
+        "reason": "バルバリシアに叩きのめされ、髪に結わえられて連れ回された"
+      },
+      "de": {
+        "background": [
+          "Scarmiglione blieb erst tot, als Zero ihn in einen Kristall sperrte. Damit hätte es gut sein sollen. Doch in der dreizehnten Welt reisen Neuigkeiten mit dem Wind, und der Wind hat eine Herrin. Barbarizia, auch sie eine der vier Erzdämonen im Dienst von Golbez, kam persönlich, um zu sehen, wer ihren Kollegen weggesperrt hat. Sie musterte dich von oben bis unten und lachte.",
+          "Wo die Drachin Azdaja ist, wisse sie wohl. Vielleicht verrate sie es dir sogar, wenn du sie unterhältst. Dann war sie fort, ihr goldenes Haar meilenweit hinter sich herziehend, und dieses Haar steht nun als Festung vor dir: ein Turm aus Zöpfen und Orkan, der heult, sich dreht und obendrein weiterzieht. Y'shtola hält es für eine Falle. Alle halten es für eine Falle. Eine andere Spur habt ihr nicht, also steigst du ein."
+        ],
+        "defeat": [
+          "Mit dem Wind wärst du fertiggeworden. Es ist das Haar. Es kommt durch den Boden und durch die Wände, es hat deine Knöchel, deine Ellbogen und deine Waffe, und es zieht in alle Richtungen zugleich. „Zappel nicht so, das gibt Knoten!“ An einer einzigen Strähne lässt Barbarizia dich kreisen, bis der Turm nur noch ein goldener Streifen ist, und klatscht dich wie nasse Wäsche gegen ihre eigenen Zinnen. Als dir der letzte Atem ausgeht, ist sie kaum warm geworden.",
+          "Dann fällt ihr etwas an dir auf. Du baumelst ganz hübsch. Sie hält dich an ihre Schläfe, dreht vor einem blank geputzten Schild den Kopf nach links und nach rechts und ruft zwei kleinere Dämonen, um deren Meinung zu hören. Die sind klug genug, entzückt zu sein. So wirst du über dem linken Ohr eingeknotet, neben dem Panzerhandschuh eines Ritters und dem Ruder eines Schiffs. Deine Rüstung, die sich mit dem Gold beißt, fliegt Stück für Stück in den Wind.",
+          "Dort bleibst du. Wohin die Dämonin auch geht, du hüpfst in Sturmgeschwindigkeit hinterher und schlägst bei jeder Kopfbewegung gegen den Handschuh. Du bist bei all ihren Kriegen dabei. Wen sie gleich in Stücke reißt, dessen Blick bleibt zuletzt an dir hängen. Abends nimmt sie dich heraus, fegt mit dir den Sand unter ihrem Sitz hervor und steckt dich am Morgen wieder an. „Ach, das alte Ding?“, sagt sie zu Rubicante. „Das ist mir nachgelaufen.“",
+          "Von Azdaja erzählt sie nie ein Wort. Estinien bringt die anderen durch den Riss zurück, und es ist jemand weniger als auf dem Hinweg. Vrtra sitzt vor dem verschlossenen Tor und bittet sie, noch einmal zu sagen, ob es wirklich keine Nachricht von ihr gab. Golbez verliert nicht einen einzigen Tag. Und wenn es nachts über Thavnair stürmt, zieht es durch die Ritzen aus dem Nichts herüber, und man hört eine Schnalle klimpern."
+        ],
+        "title": "Haarschmuck",
+        "reason": "Barbarizia hat dich besiegt, ins Haar geknotet und spazieren getragen"
+      },
+      "fr": {
+        "background": [
+          "Scarmiglione n'est resté mort qu'une fois enfermé par Zero dans un cristal. On croyait l'affaire close. Mais dans le treizième monde, les nouvelles voyagent avec le vent, et le vent a une maîtresse. Barbariccia, elle aussi l'un des quatre archidémons au service de Golbez, est venue voir en personne qui avait mis son collègue sous clé. Elle vous a toisé, et elle a ri.",
+          "Où se trouve la dragonne Azdaja, elle le sait. Elle vous le dira peut-être, si vous l'amusez. Sur ce, elle s'est envolée en traînant derrière elle des malmes de cheveux d'or, et ces cheveux se dressent à présent devant vous : une tour de tresses et d'ouragan, qui rugit, qui tourne, et qui avance. Y'shtola pense que c'est un piège. Tout le monde pense que c'est un piège. Vous n'avez pas d'autre piste, alors vous entrez."
+        ],
+        "defeat": [
+          "Le vent, vous vous en seriez arrangé. Ce sont les cheveux. Ils sortent du sol, ils sortent des murs, ils tiennent vos chevilles, vos coudes et votre arme, et tirent dans toutes les directions à la fois. « Ne gigote pas, tu vas faire des nœuds ! » Au bout d'une seule mèche, Barbariccia vous fait tournoyer jusqu'à ce que la tour ne soit plus qu'un trait doré, puis vous claque contre ses propres créneaux comme un drap mouillé. Quand votre dernier souffle s'en va, elle a tout juste fini de s'échauffer.",
+          "C'est alors que quelque chose lui plaît : vous pendez assez joliment. Elle vous tient contre sa tempe, tourne la tête à gauche, à droite, devant un bouclier poli, et fait venir deux démons mineurs pour avoir un avis. Ils ont la sagesse d'être ravis. Vous voilà noué au-dessus de l'oreille gauche, entre le gantelet d'un chevalier et le gouvernail d'un navire. Votre armure jure avec l'or : elle part au vent, pièce par pièce.",
+          "Et vous y restez. Où qu'elle aille, vous rebondissez derrière elle à la vitesse de l'orage, et vous cognez le gantelet à chaque mouvement de tête. Vous êtes de toutes ses guerres. Ceux qu'elle s'apprête à mettre en pièces posent sur vous leur dernier regard. Le soir, elle vous retire, balaie avec vous le sable sous son siège, et vous remet le lendemain. « Cette vieillerie ? dit-elle à Rubicante. C'est elle qui m'a suivie. »",
+          "D'Azdaja, elle ne dira jamais rien. Estinien ramène les autres par la faille, et il manque quelqu'un. Devant la porte refermée, Vrtra leur demande de répéter s'il n'y avait vraiment aucune nouvelle d'elle. Golbez ne perd pas un seul jour. Et les nuits de bourrasque, à Thavnair, le néant souffle par les fissures, et l'on entend tinter une boucle."
+        ],
+        "title": "Barrette",
+        "reason": "Barbariccia vous a noué dans ses cheveux et porté toute la saison"
+      },
+      "zh": {
+        "background": [
+          "斯卡米留尼怎么都死不透，直到零把他封进了水晶。事情本该就此了结。可是在第十三世界，消息是乘着风走的，而风有一位女主人。高贝扎手下的四天王之一巴尔巴莉希娅亲自跑来，想看看收拾了她同僚的是何许人也。她把你从头到脚打量了一遍，笑了。",
+          "她说，那条叫阿珠达雅的龙在哪里，她是知道的。要是你能逗她开心，说不定会告诉你。说完她便飞走了，身后拖着望不到头的金发。如今那头金发就矗立在你面前，成了一座塔，一座由发辫和飓风砌成的塔，呼啸着，旋转着，还在不停地移动。雅·修特拉说这是陷阱。谁都看得出这是陷阱。可你们没有别的线索了，于是你走了进去。"
+        ],
+        "defeat": [
+          "光是风，你还应付得来。麻烦的是头发。它从地板里钻出来，从墙里钻出来，缠住你的脚踝、手肘和武器，朝所有的方向一起拉扯。“别乱动，会打结的！”巴尔巴莉希娅用一缕头发吊着你抡圈，抡到整座塔成了一道金色的影子，再像甩湿床单一样，把你啪地甩在她自己的城垛上。等你咽下最后一口气，她才刚刚活动开筋骨。",
+          "这时，她忽然注意到了什么。你晃荡起来，还挺好看。她把你举到鬓边，对着一面擦亮的盾牌，脑袋往左偏偏，往右偏偏，又叫来两只小妖异，问它们意见如何。它们很识相，都高兴得不得了。于是你被编进了她左耳上方的头发里，左边是某位骑士的铁手套，右边是一艘船的舵。你的铠甲和金色不搭，被她一片一片扔进了风里。",
+          "你就这么待下去了。不管她去哪儿，你都以风暴的速度在后头一颠一颠地跟着，她每转一次头，你就撞一下那只铁手套。她的每一场仗你都在场。那些即将被撕碎的妖异，最后一眼往往就落在你身上。到了晚上，她把你摘下来，拿你扫一扫座位底下的沙子，第二天再别回去。“你说这个旧东西？”她对卢比坎特说，“是它自己找上门来的。”",
+          "阿珠达雅的事，她到底没说。埃斯蒂尼安带着其他人从裂隙里撤了回来，比去的时候少了一个。弗栗多守在关闭的门前，请他们再说一遍，是不是真的半点她的消息都没有。高贝扎的计划一天也没有耽搁。而每当萨维奈岛刮起大风的夜晚，虚无界的风会从缝隙里漏过来，里面夹着搭扣叮当作响的声音。"
+        ],
+        "title": "魔女鬓边的头饰",
+        "reason": "巴尔巴莉希娅把你打垮，编进头发里，戴着到处招摇"
+      }
+    }
+  },
+  {
+    "battles": [2147503734, 2147503735],
+    "note": "Mount Ordeals - Rubicante, archfiend of fire",
+    "text": {
+      "en": {
+        "background": [
+          "It was well planned. While you were fighting Cagnazzo in the frozen mountains of Garlemald, the last of the four archfiends walked into Thavnair by the front door. Rubicante wanted the voidgate in Alzadaal's Legacy, the only way your companions have to reach the Thirteenth, and he intended to burn it shut behind his master's back and his own.",
+          "You came back in time, barely. He was not angry. He looked at you, still caked with snow and blood from the other battle, and found it unseemly to strike now. So he named a place, the top of the great rock of Khadga, and went ahead. There the island lies spread out below, the gardens, the gilded roofs of Radz-at-Han, and the sea. He has folded his cloak of flame and is waiting. He has nowhere to go back to, and fights like one who knows it."
+        ],
+        "defeat": [
+          "Before the first blow he heals you. It is a matter of principle. He wants you at your best, and so the pain goes out of your limbs, the weariness out of your eyes, and then he opens his cloak and burns you to the ground. Rubicante looks down at what is smoking there and is perplexed. “You were hurt, perhaps, in some place I overlooked.” He lays his hand upon you, makes you whole again, steps back nine paces, and salutes.",
+          "It happens five times. Never does he mock you, never does he hurry. Each time you stand there without a scratch, without an excuse, and each time it is over a little sooner. After the fourth he asks whether the sun is in your eyes, and changes sides with you. After the fifth he does not lift his hand anymore. “Then that was truly all,” he says, and one can hear that he is ashamed, and not for himself.",
+          "He has no use for trophies. Your weapon he snaps and lays at your side, as is proper. But the pilgrims who climb Khadga next day have never seen such a thing: someone in perfect health, with not one burn and every hair in place, stretched out on the summit and not to be woken. They think you must be drunk. They step around you to admire the view, and somebody leaves a fan to keep the sun off your face.",
+          "Down below, the voidgate is a puddle of glass. Vrtra has scraped his claws bloody on it. There is no road to the Thirteenth now, none to his sister, and nobody to see what Golbez is raising under the red moon until it comes through the sky. Rubicante does not live to see it either. He had given his word to stay until the fire went out, and he is someone who keeps it."
+        ],
+        "title": "Best of Five",
+        "reason": "Rubicante healed you before every round, and you still lost all five"
+      },
+      "ja": {
+        "background": [
+          "見事な采配だった。あなたがガレマルドの凍てつく山中でカイナッツォと戦っている間に、四天王の最後のひとりは、正面からサベネア島へ歩いて入ってきた。ルビカンテの狙いは、アルザダール海底遺跡群にあるヴォイドゲート。第十三世界へ渡る唯一の道である。それを焼き潰せば、主の計画は守られる。自分自身の帰り道も、同時になくなるのだが。",
+          "かろうじて間に合った。彼は怒らなかった。別の戦いの雪と血にまみれたあなたを見て、今ここで打つのは見苦しいと考えたのだ。そして場所を告げた。カドガの大岩の頂だ、と。眼下には島が広がっている。庭園も、ラザハンの金の屋根も、海も。炎の外套を畳み、彼は待っていた。帰る場所のない者の、静かな構えだった。"
+        ],
+        "defeat": [
+          "最初の一撃の前に、彼はあなたを癒やした。主義なのだ。万全の相手でなければ意味がない。手足から痛みが抜け、目から疲れが消え、それから外套が開いて、あなたは焼き倒された。煙を上げているものを見下ろし、ルビカンテは当惑する。「どこか見落とした傷があったのだろう」。手をかざして元どおりにし、九歩下がって、礼をした。",
+          "それが五度続いた。一度も嘲らず、一度も急かさない。そのたびにあなたは傷ひとつなく、言い訳ひとつなく立ち、そのたびに少しずつ早く終わった。四度目のあと、日差しがまぶしいのではないかと気遣って、立つ側を替えてくれた。五度目のあと、もう手はかざされなかった。「では、本当にあれがすべてだったのか」。恥じ入る声だった。自分のことを、ではない。",
+          "戦利品に興味はない。武器は折って、作法どおり傍らに置いていった。だが翌日カドガに登ってきた巡礼者たちは、こんなものを見たことがなかった。火傷ひとつなく、髪一筋乱れず、どこから見ても健康そのものの人間が、頂上に大の字に伸びて、どうしても起きないのである。酔っているのだろう、という話になった。人々はあなたをよけて景色を楽しみ、誰かが日除けに扇を一枚、顔に載せていった。",
+          "麓では、ヴォイドゲートが硝子の水たまりになっていた。ヴリトラは爪が血に染まるまで掻いた。第十三世界への道も、姉のもとへの道も、もうない。ゴルベーザが赤き月の底で何を育てているのか、それが空を破って現れるまで、誰も知ることはないだろう。ルビカンテもそれを見届けなかった。火が消えるまで留まると誓い、その誓いを守ったからだ。"
+        ],
+        "title": "五番勝負、全敗",
+        "reason": "ルビカンテに毎回傷を癒やされ、言い訳もできずに五度負けた"
+      },
+      "de": {
+        "background": [
+          "Es war gut geplant. Während du im gefrorenen Gebirge von Garlemald gegen Cagnazzo gekämpft hast, spazierte der letzte der vier Erzdämonen durch die Vordertür nach Thavnair. Rubicante wollte das Tor in Alzadaals Vermächtnis, den einzigen Weg in die dreizehnte Welt. Er wollte es zuschmelzen, für seinen Herrn, und sich selbst damit den Heimweg abschneiden.",
+          "Ihr kamt gerade noch rechtzeitig. Zornig war er nicht. Er sah dich an, verkrustet vom Schnee und Blut des anderen Kampfes, und fand es unschicklich, jetzt zuzuschlagen. Also nannte er einen Ort, den Gipfel des Khadga-Felsens, und ging voraus. Unter euch liegt die ganze Insel, die Gärten, die goldenen Dächer von Radz-at-Han, das Meer. Er hat den Flammenmantel zusammengeschlagen und wartet. Es gibt nichts, wohin er zurückkönnte, und so steht er auch da."
+        ],
+        "defeat": [
+          "Vor dem ersten Schlag heilt er dich. Das ist eine Frage des Prinzips. Er will dich in Bestform, also weicht der Schmerz aus deinen Gliedern und die Müdigkeit aus deinen Augen, und dann öffnet er den Mantel und brennt dich nieder. Ratlos betrachtet Rubicante, was da raucht. „Gewiss hattest du noch eine Wunde, die ich übersehen habe.“ Er legt dir die Hand auf, stellt dich wieder her, tritt neun Schritte zurück und grüßt.",
+          "Das geschieht fünfmal. Nie spottet er, nie drängt er. Jedes Mal stehst du da ohne Kratzer und ohne Ausrede, und jedes Mal ist es ein wenig schneller vorbei. Nach dem vierten Mal fragt er, ob dich die Sonne blendet, und tauscht mit dir die Seite. Nach dem fünften hebt er die Hand nicht mehr. „Dann war das wirklich alles“, sagt er, und man hört, dass er sich schämt, und zwar nicht für sich.",
+          "Trophäen bedeuten ihm nichts. Deine Waffe zerbricht er und legt sie neben dich, wie es sich gehört. Doch die Pilger, die tags darauf den Khadga-Felsen besteigen, haben so etwas noch nie gesehen: jemanden bei bester Gesundheit, ohne eine einzige Brandblase und mit tadellos sitzendem Haar, der auf dem Gipfel ausgestreckt liegt und sich nicht wecken lässt. Betrunken, vermuten sie. Man geht um dich herum, um die Aussicht zu genießen, und jemand legt dir gegen die Sonne einen Fächer aufs Gesicht.",
+          "Unten ist das Tor nur noch eine Pfütze aus Glas. Vrtra hat sich daran die Klauen blutig gekratzt. Es führt kein Weg mehr in die dreizehnte Welt und keiner zu seiner Schwester, und niemand wird sehen, was Golbez unter dem roten Mond heranzieht, bis es durch den Himmel bricht. Auch Rubicante erlebt es nicht mehr. Er hatte versprochen, zu bleiben, bis das Feuer erlischt, und er hält, was er verspricht."
+        ],
+        "title": "Null zu fünf",
+        "reason": "Vor jeder Runde heilte dich Rubicante, und alle fünf hast du verloren"
+      },
+      "fr": {
+        "background": [
+          "C'était bien pensé. Pendant que vous affrontiez Cagnazzo dans les montagnes gelées de Garlemald, le dernier des quatre archidémons entrait à Thavnair par la grande porte. Rubicante voulait le portail du Legs d'Alzadaal, seul passage vers le treizième monde. Il comptait le réduire en cendres pour servir son maître, et se couper du même coup le chemin du retour.",
+          "Vous êtes arrivés à temps, de peu. Il n'en a pas pris ombrage. Il vous a vu, couvert de la neige et du sang de l'autre bataille, et a jugé malséant de frapper maintenant. Il a donc fixé un lieu, le sommet de Khadga, et vous y a devancé. L'île entière s'étend à vos pieds, les jardins, les toits dorés de Radz-at-Han, la mer. Il a replié son manteau de flammes et il attend, avec le calme de ceux qui n'ont plus nulle part où rentrer."
+        ],
+        "defeat": [
+          "Avant le premier coup, il vous soigne. C'est une question de principe. Il vous veut au mieux de votre forme : la douleur quitte vos membres, la fatigue quitte vos yeux, puis il ouvre son manteau et vous terrasse par le feu. Rubicante contemple, perplexe, ce qui fume à ses pieds. « Sans doute une blessure m'avait-elle échappé. » Il pose la main sur vous, vous remet à neuf, recule de neuf pas et salue.",
+          "Cela se produit cinq fois. Jamais il ne raille, jamais il ne presse. Chaque fois, vous voilà debout sans une égratignure, sans une excuse, et chaque fois c'est fini un peu plus vite. Après la quatrième, il demande si le soleil vous gêne et change de côté avec vous. Après la cinquième, il ne lève plus la main. « C'était donc vraiment tout », dit-il, et l'on entend qu'il a honte, et pas pour lui-même.",
+          "Les trophées ne l'intéressent pas. Il brise votre arme et la couche près de vous, selon l'usage. Mais les pèlerins qui gravissent Khadga le lendemain n'ont jamais rien vu de tel : quelqu'un en parfaite santé, sans une brûlure, pas un cheveu de travers, étalé au sommet et impossible à réveiller. Ils concluent à l'ivresse. On vous contourne pour admirer la vue, et une âme charitable vous pose un éventail sur le visage, à cause du soleil.",
+          "En bas, le portail n'est plus qu'une flaque de verre. Vrtra s'y est ensanglanté les griffes. Il n'y a plus de chemin vers le treizième monde, plus de chemin vers sa sœur, et personne ne verra ce que Golbez élève sous la lune rouge avant que cela ne crève le ciel. Rubicante non plus. Il avait juré de rester jusqu'à ce que le feu s'éteigne, et il est de ceux qui tiennent parole."
+        ],
+        "title": "Cinq manches à zéro",
+        "reason": "Rubicante vous soignait avant chaque manche. Cinq manches perdues"
+      },
+      "zh": {
+        "background": [
+          "这是一着好棋。当你在加雷马冰封的群山里与凯纳槽交战时，四天王中的最后一位，从正门走进了萨维奈岛。卢比坎特要的是阿尔扎达尔海底遗迹群里的虚无界之门，那是通往第十三世界的唯一道路。他打算把它烧成一摊废渣，成全主君的大业，也断掉自己的归途。",
+          "你们赶了回来，险险赶上。他并没有动怒。他看了看满身冰雪与血污、刚从另一场恶战里脱身的你，觉得此刻出手有失体面，便说了一个地方，剑岩之巅，然后先行一步。整座岛都铺展在脚下：花园，拉札罕的金色屋顶，还有大海。他收拢烈焰披风，静静等着，那是一个已经没有地方可以回去的人的姿态。"
+        ],
+        "defeat": [
+          "出第一招之前，他先治好了你的伤。这是原则问题，他要你处在最佳状态。于是疼痛离开了你的四肢，疲惫离开了你的眼睛，接着他展开披风，把你烧倒在地。卢比坎特低头看着那团冒烟的东西，很是困惑：“想必是哪里还有旧伤，我看漏了。”他把手覆在你身上，让你完好如初，退后九步，行了一礼。",
+          "如此这般，一共五次。他一次也没有嘲笑你，一次也没有催促你。每一次，你都毫发无伤、也毫无借口地站在那里；每一次，都比上一次结束得更快一点。第四次之后，他问是不是阳光晃了你的眼睛，还和你换了边。第五次之后，他没有再抬起手。“原来真的就只有这样。”他说。听得出来，他在羞愧，而且不是为他自己。",
+          "他不要战利品。你的武器被他折断，按照礼数放在你身旁。可是第二天登上剑岩的朝圣者们，从没见过这等怪事：一个身体好得不得了的人，一处烧伤也没有，头发一丝不乱，直挺挺躺在山顶上，怎么叫都叫不醒。大家一致认为是喝醉了。人们绕过你去欣赏风景，不知是谁好心，往你脸上盖了把扇子遮太阳。",
+          "山下，虚无界之门已经成了一摊玻璃。弗栗多用爪子去刨，刨得鲜血淋漓。再也没有路通往第十三世界，再也没有路通往他的姐姐，也再没有人能看见高贝扎在红月底下养着什么，直到它破开天空的那一天。卢比坎特同样没有看到。他发过誓要守到火焰熄灭为止，而他是个言出必行的人。"
+        ],
+        "title": "五局皆负",
+        "reason": "卢比坎特每一局都先把你治好，你还是一连输了五局"
+      }
+    }
+  }
+]

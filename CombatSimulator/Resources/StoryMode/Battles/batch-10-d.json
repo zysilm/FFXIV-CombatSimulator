@@ -1,0 +1,159 @@
+[
+  {
+    "battles": [
+      2147488679
+    ],
+    "note": "Coming Clean - Ran'jit at Nabaath Areng. In the game Thancred fights him; here the player stands at his side / in his place.",
+    "text": {
+      "en": {
+        "background": [
+          "The trolley runs again, thanks to Magnus, one borrowed Talos and a good deal of swearing, and it has carried you out to the very edge of the world. Beyond Nabaath Areng the Flood of Light stands frozen in midair like a wave of glass. Somewhere out there waits the first Minfilia, who stopped it. The girl who bears her name has to go and speak with her, and then decide which of the two of them will come back.",
+          "A second car was not far behind. General Ran'jit has followed his ward to the end of the line, and he means to take her home and lock the door. Thancred has told the girl to run and not turn round. He ought to have told her something else as well, and knows it. He can hardly stand. So you step onto the sand in his place, between an old man who has lost too many daughters and the one who is left."
+        ],
+        "defeat": [
+          "You have learned since Laxan Loft. It makes a difference of about a minute. Then the dragon of smoke takes hold of one arm and the general of the other, and you find out that he was being considerate the last time. “How many of them have you buried?” he asks, striking at each word. “I know the number. You do not even know the name.” Your weapon sticks in the sand, upright, a long way off, like something that marks a spot.",
+          "He does not look at you again. His men do the rest, and they have been sweating in that car all day. They lash you to the buffer of the trolley, face forward, like the ram's head on a chariot, wedge the brake lever open with your own scabbard, and give it a shove. “Last stop, everybody out!” The line runs downhill all the way to Twine. You pass through every mining village of Amh Araeng with sparks flying from the wheels, and at each crossing somebody takes off their hat to you by mistake.",
+          "Thancred gets as far as the first dune on his hands and knees. He hears her voice behind it, calm and polite, saying that she will come along if they leave him alive. He tries to call out what he ought to have told her. There is too much sand in his mouth.",
+          "At the bottom the trolley jumps the rails and buries its nose in the scrap heap, and Magnus finds you there under a wheel that is still turning. The glass wave stands at the edge of the world. No one has asked it anything. In Eulmore a key is turned twice, and an old man sits down in front of the door with his hands on his knees and listens until he can hear her breathing."
+        ],
+        "title": "End of the Line",
+        "reason": "Ran'jit beat you; his men rode you down the rails as a figurehead"
+      },
+      "ja": {
+        "background": [
+          "トロッコはまた走っている。マグヌスと、借り物のタロース一体と、山ほどの悪態のおかげだ。それがあなたを、世界の果てまで運んでくれた。廃都ナバスアレンの向こうには、光の氾濫が硝子の波のように凍りついて立っている。それを止めた最初のミンフィリアが、あの先のどこかで待っているのだ。同じ名を背負った少女は、会いに行き、話さなければならない。そして、ふたりのうちどちらが帰ってくるのかを決めるのだ。",
+          "後続のもう一台は、そう遠くなかった。ランジート将軍は養い子を追って線路の終わりまで来た。連れ帰って、扉に鍵をかけるつもりでいる。走れ、振り向くな、とサンクレッドは少女に言った。言うべきことは他にもあった。本人もわかっている。だが彼はもう立つのもやっとだ。だから、あなたが代わりに砂の上へ出る。娘を亡くしすぎた老人と、残ったひとりの間に。"
+        ],
+        "defeat": [
+          "ラクサン城のときより、あなたは学んでいる。その差は、およそ一分だった。やがて煙の竜が片腕を、将軍がもう片腕を取り、前回は手加減されていたのだとわかる。「貴様らは、あれを何人葬った」。一語ごとに拳が落ちた。「私は数を知っている。貴様らは、名前さえ知らん」。あなたの武器は遠くの砂に突き立っていた。まるで、そこに何かがあると示す目印のように。",
+          "彼は二度とあなたを見なかった。あとは兵士たちの仕事である。一日中、蒸し風呂のような車に揺られてきた連中だ。戦車の船首像よろしく、あなたを前向きにトロッコの緩衝器へ縛りつけ、あなたの鞘を挟んで制動棒を殺し、全員でひと押しした。「終点だ、お降りの方はお早めに！」。線路はトゥワインまで、ずっと下りだった。車輪から火花を散らしながら、あなたはアム・アレーンじゅうの鉱山の村を駆け抜けていく。踏切のたびに、誰かが何かと間違えて帽子を取った。",
+          "サンクレッドは這って、最初の砂丘まで行った。その向こうで、落ち着いた、礼儀正しい声がする。あの人を生かしておいてくれるなら、一緒に行きます、と。言うべきだったことを、彼は叫ぼうとした。口の中は砂だらけだった。",
+          "坂の底でトロッコは脱線し、鉄屑の山に鼻先を突っ込んだ。まだ回っている車輪の下から、マグヌスがあなたを見つける。世界の果てには硝子の波が立ったままで、もう誰も、何も問いかけには来ない。ユールモアでは鍵が二度回された。老人は扉の前に腰を下ろし、膝に手を置いて、寝息が聞こえてくるまで耳を澄ませている。"
+        ],
+        "title": "終点",
+        "reason": "ランジートに敗れ、トロッコの先に縛られて坂を下っていった"
+      },
+      "de": {
+        "background": [
+          "Die Lore fährt wieder, dank Magnus, einem geliehenen Talos und reichlich Flüchen, und sie hat dich bis an den Rand der Welt gebracht. Hinter Nabaath Areng steht die Flut des Lichts erstarrt in der Luft wie eine Woge aus Glas. Irgendwo dort draußen wartet die erste Minfilia, die sie aufgehalten hat. Das Mädchen, das ihren Namen trägt, muss zu ihr gehen und mit ihr sprechen, und dann muss sich entscheiden, welche von beiden zurückkommt.",
+          "Ein zweiter Wagen war nicht weit dahinter. General Ran'jit ist seinem Mündel bis ans Ende der Strecke gefolgt, um sie heimzuholen und die Tür abzuschließen. Lauf, dreh dich nicht um, hat Thancred ihr gesagt. Er hätte ihr noch etwas anderes sagen müssen, und das weiß er. Er kann kaum noch stehen. Also trittst du an seiner Stelle auf den Sand, zwischen einen alten Mann, der zu viele Töchter verloren hat, und die eine, die übrig ist."
+        ],
+        "defeat": [
+          "Seit Burg Selard hast du dazugelernt. Das macht ungefähr eine Minute aus. Dann packt der Drache aus Rauch den einen Arm und der General den anderen, und du merkst, wie rücksichtsvoll er beim letzten Mal war. „Wie viele von ihnen habt ihr begraben?“, fragt er und schlägt bei jedem Wort zu. „Ich kenne die Zahl. Ihr kennt nicht einmal ihren Namen.“ Deine Waffe steckt weit weg aufrecht im Sand, als sollte sie eine Stelle bezeichnen.",
+          "Er sieht dich nicht noch einmal an. Den Rest besorgen seine Leute, die den ganzen Tag in diesem Wagen geschwitzt haben. Mit dem Gesicht nach vorn binden sie dich an den Puffer der Lore wie den Widderkopf an einen Streitwagen, verkeilen die Bremse mit deiner eigenen Waffenscheide und schieben an. „Endstation, alles aussteigen!“ Bis Pfotenschlag geht es nur bergab. Mit funkensprühenden Rädern fährst du durch sämtliche Minendörfer von Amh Araeng, und an jedem Übergang nimmt jemand aus Versehen den Hut vor dir ab.",
+          "Thancred kommt auf allen vieren bis zur ersten Düne. Dahinter hört er ihre Stimme, ruhig und höflich: Sie werde mitkommen, wenn man ihn am Leben lasse. Er will ihr zurufen, was er ihr hätte sagen müssen. Er hat zu viel Sand im Mund.",
+          "Ganz unten springt die Lore aus den Schienen und bohrt sich in den Schrotthaufen, und dort findet dich Magnus unter einem Rad, das sich noch dreht. Am Rand der Welt steht die gläserne Woge. Niemand hat sie etwas gefragt. In Eulmore dreht sich ein Schlüssel zweimal im Schloss. Ein alter Mann setzt sich vor die Tür, die Hände auf den Knien, und lauscht, bis er sie atmen hört."
+        ],
+        "title": "Endstation",
+        "reason": "Ran'jit besiegte dich, seine Leute banden dich vorn an die Lore"
+      },
+      "fr": {
+        "background": [
+          "Le wagonnet roule à nouveau, grâce à Magnus, à un talos d'emprunt et à une quantité respectable de jurons, et il vous a porté jusqu'au bord du monde. Au-delà de Nabaath Areng, le Déluge de Lumière se dresse, figé en plein ciel comme une vague de verre. Quelque part là-bas attend la première Minfilia, celle qui l'arrêta. La jeune fille qui porte son nom doit aller lui parler, et il faudra décider laquelle des deux reviendra.",
+          "Un second wagon suivait de près. Le général Ran'jit a pisté sa pupille jusqu'au bout de la ligne, et il compte la ramener et fermer la porte à clé. Cours, ne te retourne pas, a dit Thancred à la petite. Il aurait dû lui dire autre chose aussi, et il le sait. Il tient à peine sur ses jambes. C'est donc vous qui avancez sur le sable à sa place, entre un vieil homme qui a perdu trop de filles et celle qui reste."
+        ],
+        "defeat": [
+          "Depuis le château de Ganlag, vous avez appris. Cela fait une différence d'une minute environ. Puis le dragon de fumée vous saisit un bras, le général l'autre, et vous découvrez combien il vous avait ménagé la dernière fois. « Combien d'entre elles avez-vous enterrées ? » Il frappe à chaque mot. « Moi, je connais le nombre. Vous ne connaissez même pas son nom. » Votre arme est plantée dans le sable, toute droite, très loin, comme pour signaler un emplacement.",
+          "Il ne vous regarde plus. Ses hommes s'occupent du reste, et ils ont transpiré dans ce wagon toute la journée. Ils vous ficellent au tampon du wagonnet, face à la route, comme une tête de bélier sur un char, calent le frein ouvert avec votre propre fourreau, et poussent tous ensemble. « Terminus, tout le monde descend ! » La voie est en pente jusqu'à Queues-liées. Vous traversez tous les villages de mineurs d'Amh Araeng dans une gerbe d'étincelles, et à chaque passage à niveau quelqu'un se découvre, par erreur.",
+          "Thancred se traîne à quatre pattes jusqu'à la première dune. Derrière, il entend sa voix, calme et polie : elle les suivra, si on lui laisse la vie, à lui. Il veut crier ce qu'il aurait dû lui dire. Il a trop de sable dans la bouche.",
+          "Tout en bas, le wagonnet saute des rails et pique du nez dans un tas de ferraille. Magnus vous y trouve, sous une roue qui tourne encore. Au bord du monde, la vague de verre est toujours là. Personne ne lui a rien demandé. À Eulmore, une clé fait deux tours dans une serrure. Un vieil homme s'assoit devant la porte, les mains sur les genoux, et tend l'oreille jusqu'à ce qu'il l'entende respirer."
+        ],
+        "title": "Terminus",
+        "reason": "Ran'jit vous a vaincu, et ses hommes vous ont lancé sur les rails"
+      },
+      "zh": {
+        "background": [
+          "矿车又能跑了，这得感谢玛格努斯、一台借来的塔罗斯，还有数不清的粗话。它把你一路送到了世界的边缘。废都拿巴示艾兰再往前，光之泛滥凝固在半空中，像一道玻璃做的巨浪。当年阻止了它的初代敏菲利亚，就在那边的某个地方等着。背负着同一个名字的少女得去见她，跟她谈一谈，然后决定她们两个当中，究竟谁回来。",
+          "第二辆车离得并不远。兰吉特将军追着自己养大的孩子，一直追到了铁路的尽头，打算把她带回家，锁上门。桑克瑞德对少女说，快跑，别回头。他本该还有一句话要说，他自己也明白。可他连站都快站不住了。于是你替他踏上沙地，站在一个失去过太多女儿的老人，和剩下的最后一个女儿中间。"
+        ],
+        "defeat": [
+          "比起在拉克汕城那次，你长进了不少，大约能多撑一分钟。然后，烟雾凝成的龙抓住你一条胳膊，将军抓住另一条，你这才知道上一次他有多手下留情。“你们埋葬过几个？”他每说一个词，就落下一拳，“人数，我记得清清楚楚。而你们，连她叫什么都不知道。”你的武器远远地插在沙子里，笔直笔直的，像是在标记一个位置。",
+          "他再没看你第二眼。剩下的事交给士兵，他们在那辆闷热的车里捂了一整天的汗。他们把你脸朝前绑在矿车的缓冲器上，像古代战车头上的羊头，又拿你自己的刀鞘把刹车杆卡死，一起用力一推：“终点站到了，各位请下车！”铁轨一路下坡，直通络尾聚落。你火星四溅地穿过安穆·艾兰的一座座矿村，每过一个道口，都有人误会了什么，朝你脱帽致意。",
+          "桑克瑞德手脚并用，爬到了第一座沙丘。沙丘那头传来她的声音，平静而有礼貌：只要你们放过他，我就跟你们走。他想把那句早该说的话喊出来，可嘴里全是沙子。",
+          "到了坡底，矿车冲出轨道，一头扎进废铁堆。玛格努斯找到你的时候，压在你身上的轮子还在转。世界的边缘，那道玻璃巨浪依然立着，再没有人去问它什么。游末邦里，一把钥匙在锁孔中转了两圈。一个老人在门前坐下，两手搁在膝盖上，侧耳听着，直到听见她均匀的呼吸声。"
+        ],
+        "title": "终点站到了",
+        "reason": "兰吉特打败了你，他的兵把你绑上矿车，一路推下了坡"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503712,
+      2147503713
+    ],
+    "note": "the Crown of the Immaculate (and Extreme) - Innocence (Vauthry)",
+    "text": {
+      "en": {
+        "background": [
+          "Vauthry was told before he was born that he was a god. His father had made a bargain for him, his mother carried man and Lightwarden in one body, and from his first day nobody contradicted him. He believes to this moment that he is good. He has fed the hungry, after all. He only never mentioned with what.",
+          "Now you have followed him to the top of his flying mountain, where he sits on a throne of light and weeps with indignation. How can they not be grateful? Then the great soft body cracks open like an egg, and something young and beautiful steps out, winged and without a blemish. Innocence, he calls himself. The last Lightwarden of the First has promised to take every sin from the world, together with everybody who could commit one. He raises his sword. He looks almost happy for you."
+        ],
+        "defeat": [
+          "He does not defeat you, he would like that understood. He forgives you. He forgives you with a lance of light through the guard, and with a ring of blades, and when you get up again he is saddened, and forgives you harder. “There is no need to struggle. You were made wrong. It is not your fault.” Then, at last, you lie still, and he wipes his sword on a cloud and asks for the congregation.",
+          "There must be a trial, because he is just. The white host lines up along the balustrades in rows. He is the judge and the witnesses, and he also speaks for you, in a small, squeaky voice, confessing to ingratitude, to nighttime, and to having upset him at table. He finds it so moving that he needs a moment. The verdict is mercy. Your weapon is broken over your head. Your armor, being soiled with deeds, is thrown to the host, who scour it until there is nothing left.",
+          "All who serve him receive a name. He considers for a long while, with his finger at his perfect lips, and then writes it on your brow with light: forgiven impudence. The host murmurs the name. Something white begins to come up through the cracks in you, and the Light of five Wardens, which you had been holding down with the last of your strength, hears itself called and stands up.",
+          "On the ground the people of Norvrandt see the great Talos let go. The sky, which had been dark and full of stars for a few short weeks, turns white from the horizon inward, like an eye rolling back. And one thing after another grows quiet, the sea, the dwarves' hammers, the bells of the Crystarium. In all the world there is not a sin left, nor anybody to ask if this was good."
+        ],
+        "title": "Forgiven Impudence",
+        "reason": "Innocence held a trial over you, pardoned you, and gave you a new name"
+      },
+      "ja": {
+        "background": [
+          "お前は神だ、とヴァウスリーは生まれる前から告げられていた。父が取引をし、母の胎の中で、人と大罪喰いがひとつの体に宿った。生まれたその日から、彼に逆らった者はいない。彼は今この瞬間も、自分は善いことをしてきたと信じている。飢えた者に食べさせてやったではないか。何を食べさせたのかを、言わなかっただけで。",
+          "あなたは空飛ぶ山の頂まで追ってきた。光の玉座に座った彼は、憤りのあまり泣いている。どうして感謝しないのだ、と。やがて大きく柔らかな体が卵のように割れ、中から若く美しいものが歩み出た。翼を持ち、染みひとつない。イノセンス、と彼は名乗る。第一世界最後の大罪喰いは、世界からすべての罪を取り除くと約束した。罪を犯しうる者も、ひとり残らず。剣が上がる。彼は、あなたのために喜んでいるようにさえ見えた。"
+        ],
+        "defeat": [
+          "打ち負かしたのではない、そこは誤解しないでほしい、と彼は言う。赦したのだ。光の槍で構えごと貫いて赦し、剣の輪で赦し、それでもあなたが起き上がると、悲しそうな顔をして、もっと強く赦した。「抗わなくていい。君は間違って作られてしまったんだ。君のせいじゃない」。ようやく動かなくなったあなたを前に、彼は雲で剣を拭い、会衆を呼び集めた。",
+          "公正な者として、裁判は開かねばならない。白い群れが欄干に沿って列を作る。裁くのも証言するのも彼だった。あなたの弁護も引き受け、小さな裏声で代わりに罪を認めてみせた。恩知らずの罪。夜の罪。食事中の彼を不愉快にした罪。自分で演じて胸がいっぱいになり、少し間が必要だった。判決は、慈悲。武器はあなたの頭上で折られ、行いに汚れた鎧は群れに投げ与えられて、何もなくなるまで磨かれた。",
+          "彼に仕える者は皆、名を授かる。完璧な唇に指を当てて長く考え、彼はあなたの額に光で書いた。フォーギヴン・インピュデンス。赦された無礼。群れがその名を囁く。あなたのひび割れから、白いものが湧き上がってきた。最後の力で押さえつけていた大罪喰い五体分の光が、名を呼ばれたと思って、立ち上がったのだ。",
+          "地上の人々は、大タロースの手が離れるのを見た。ほんの数週間だけ暗く、星で満ちていた空が、地平から内側へ、白目を剥くように白くなっていく。海が、ドワーフの槌が、クリスタリウムの鐘が、ひとつまたひとつと静かになる。世界のどこにも、もう罪は残っていない。これでよかったのかと尋ねる者も、残っていない。"
+        ],
+        "title": "赦された無礼",
+        "reason": "イノセンスの裁判で慈悲を下され、額に新しい名を書かれた"
+      },
+      "de": {
+        "background": [
+          "Dass er ein Gott sei, sagte man Vauthry schon vor der Geburt. Sein Vater hatte einen Handel geschlossen, im Leib der Mutter wuchsen Mensch und Lichtbringer zu einem zusammen, und vom ersten Tag an widersprach ihm niemand. Bis zu dieser Stunde hält er sich für gut. Er hat doch die Hungrigen gespeist. Er hat nur nie erwähnt, womit.",
+          "Nun bist du ihm auf den Gipfel seines fliegenden Berges gefolgt, wo er auf einem Thron aus Licht sitzt und vor Entrüstung weint. Wie können sie bloß so undankbar sein? Dann springt der große, weiche Leib auf wie ein Ei, und heraus tritt etwas Junges, Schönes, geflügelt und ohne Makel. Innozenz nennt er sich. Der letzte Lichtbringer der Ersten Welt hat versprochen, alle Sünde aus der Welt zu nehmen, samt allen, die eine begehen könnten. Er hebt das Schwert. Fast sieht er aus, als freute er sich für dich."
+        ],
+        "defeat": [
+          "Er besiegt dich nicht, darauf legt er Wert. Er vergibt dir. Er vergibt dir mit einer Lanze aus Licht mitten durch die Deckung, mit einem Kranz aus Klingen, und als du wieder aufstehst, ist er betrübt und vergibt dir kräftiger. „Du musst dich nicht wehren. Man hat dich falsch gemacht. Du kannst nichts dafür.“ Dann liegst du endlich still, und er wischt das Schwert an einer Wolke ab und lässt die Gemeinde kommen.",
+          "Eine Verhandlung muss sein, er ist ja gerecht. Die weiße Schar reiht sich an den Balustraden auf. Er ist der Richter und sämtliche Zeugen, und für dich spricht er auch, mit einem kleinen Piepsstimmchen: Du gestehst den Undank, die Nacht und dass du ihm das Essen verdorben hast. Das rührt ihn so, dass er einen Moment braucht. Das Urteil lautet Gnade. Über deinem Kopf wird deine Waffe zerbrochen. Deine Rüstung, von Taten befleckt, wirft man der Schar hin, die sie scheuert, bis nichts mehr davon da ist.",
+          "Wer ihm dient, erhält einen Namen. Lange überlegt er, den Finger an den makellosen Lippen, dann schreibt er ihn dir mit Licht auf die Stirn: Geläuterte Frechheit. Die Schar murmelt den Namen nach. Durch die Risse in dir steigt etwas Weißes auf. Das Licht von fünf Lichtbringern, das du mit letzter Kraft niedergehalten hattest, hört sich gerufen und steht auf.",
+          "Unten sehen die Menschen von Norvrandt, wie der große Talos loslässt. Der Himmel, der ein paar kurze Wochen lang dunkel und voller Sterne war, wird weiß, vom Rand nach innen, wie ein Auge, das sich verdreht. Eins nach dem anderen verstummt: das Meer, die Hämmer der Zwerge, die Glocken von Crystarium. Auf der ganzen Welt ist keine Sünde mehr und auch niemand, der fragen könnte, ob das gut war."
+        ],
+        "title": "Geläuterte Frechheit",
+        "reason": "Innozenz hielt Gericht, begnadigte dich und gab dir einen Namen"
+      },
+      "fr": {
+        "background": [
+          "Avant même sa naissance, on a dit à Vauthry qu'il était un dieu. Son père avait conclu un marché, sa mère porta dans un seul corps l'homme et le grand purgateur, et depuis son premier jour, nul ne l'a contredit. À cette heure encore, il se croit bon. N'a-t-il pas nourri les affamés ? Il a seulement omis de dire avec quoi.",
+          "Vous l'avez suivi au sommet de sa montagne volante, où il pleure d'indignation sur un trône de lumière. Comment peut-on être aussi ingrat ? Puis le grand corps mou se fend comme un œuf, et il en sort quelque chose de jeune et de beau, ailé, sans une tache. Innocence, dit-il. Le dernier grand purgateur du Premier Monde a promis d'ôter d'ici tout péché, avec tous ceux qui seraient capables d'en commettre un. Il lève son épée. On dirait presque qu'il se réjouit pour vous."
+        ],
+        "defeat": [
+          "Il ne vous bat pas, il tient à ce que ce soit clair. Il vous pardonne. Il vous pardonne d'une lance de lumière à travers la garde, puis d'une couronne de lames, et quand vous vous relevez, il s'attriste et vous pardonne plus fort. « Inutile de lutter. On vous a mal fait. Ce n'est pas votre faute. » Vous voilà enfin immobile ; il essuie son épée sur un nuage et fait venir les fidèles.",
+          "Il faut un procès, puisqu'il est juste. La troupe blanche se range le long des balustrades. Il est le juge et tous les témoins, et il parle aussi pour vous, d'une petite voix de fausset : vous avouez l'ingratitude, la nuit, et de lui avoir gâché son repas. Il en est si ému qu'il lui faut un instant. Le verdict est la clémence. On brise votre arme au-dessus de votre tête. Votre armure, souillée par vos actes, est jetée à la troupe, qui la récure jusqu'à ce qu'il n'en reste rien.",
+          "Quiconque le sert reçoit un nom. Il réfléchit longuement, un doigt sur ses lèvres parfaites, puis l'écrit en lumière sur votre front : insolence pardonnée. La troupe murmure ce nom. Par vos fêlures monte quelque chose de blanc. La Lumière de cinq grands purgateurs, que vous reteniez avec vos dernières forces, s'entend appeler et se lève.",
+          "En bas, les gens de Norvrandt voient le grand talos lâcher prise. Le ciel, qui avait été noir et plein d'étoiles pendant quelques courtes semaines, blanchit du bord vers le centre, comme un œil qui se révulse. L'une après l'autre, les choses se taisent : la mer, les marteaux des nains, les cloches de Cristarium. Il ne reste plus un péché dans le monde entier, ni personne pour demander si c'était bien."
+        ],
+        "title": "Insolence pardonnée",
+        "reason": "Innocence vous a offert un procès, sa clémence et un nouveau nom"
+      },
+      "zh": {
+        "background": [
+          "沃斯里还没出生，就有人告诉他，你是神。父亲替他做了笔交易，母亲的身体里，人与灵光卫长成了一个。从出生第一天起，就没有人违逆过他。直到此刻，他仍然相信自己是个好人。他不是喂饱了那些挨饿的人吗？只不过一直没说，喂的是什么。",
+          "你追着他来到飞天火山的顶端。他坐在光的王座上，气得直掉眼泪：他们怎么能这样不知感恩？接着，那具肥软的巨大身躯像蛋壳一样裂开，走出来一个年轻俊美、生着双翼、毫无瑕疵的东西。他自称无瑕灵君。第一世界最后的灵光卫许下诺言，要除去世上一切罪恶，连同所有可能犯罪的人。他举起了剑。看他的表情，简直像是在替你高兴。"
+        ],
+        "defeat": [
+          "他要说清楚，他没有打败你，他是在宽恕你。他用光之长枪刺穿你的架势，宽恕了你；用一圈剑刃宽恕了你；你爬了起来，他很难过，于是更加用力地宽恕你。“不用挣扎。是把你造出来的人弄错了，不怪你。”你终于不动了。他在一朵云上擦了擦剑，吩咐召集会众。",
+          "审判还是要有的，因为他很公正。白色的群体沿着栏杆排成一列列。法官是他，证人也全是他，连替你说话的都是他。他捏着尖细的小嗓子代你认罪：忘恩负义之罪，黑夜之罪，以及害他没吃好饭之罪。演到动情处，他自己都需要缓一缓。判决是：慈悲。你的武器在你头顶上被折断。你的铠甲沾满了所作所为，被扔给那群东西，擦啊擦，一直擦到什么都不剩。",
+          "凡是侍奉他的，都会得到一个名字。他把手指按在完美的嘴唇上，想了很久，然后用光写在你的额头上：得到宽恕的无礼。那群东西低声念着这个名字。有什么白色的东西，从你身上的裂缝里冒了出来。你拼着最后一丝力气压住的、五只灵光卫的光，听见有人叫它，便站了起来。",
+          "地面上的人们看见，大塔罗斯松开了手。只黑了短短几个星期、刚刚布满星星的天空，从地平线往中间一点点变白，像一只翻上去的眼睛。大海，矮人的锤声，水晶都的钟，一样接一样地安静下来。全世界再也找不出一桩罪恶，也再找不出一个人来问一声，这样真的好吗。"
+        ],
+        "title": "得到宽恕的无礼",
+        "reason": "无瑕灵君开庭审你，判你慈悲，又在你额头写了个新名字"
+      }
+    }
+  }
+]

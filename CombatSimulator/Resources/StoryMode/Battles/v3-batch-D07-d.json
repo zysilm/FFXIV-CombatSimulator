@@ -1,0 +1,546 @@
+[
+  {
+    "battles": [
+      2147614818
+    ],
+    "note": "Warrior of Light; Tender Valley, second boss Anthracite, old furnace golem",
+    "text": {
+      "en": {
+        "title": "The Coal Shovel",
+        "reason": "Anthracite used you as a shovel to feed coal into its furnace",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, exploring Tender Valley for a professor from Sharlayan. You have passed the sabotenders at the well and reached the first ruins of the Yok Huy giants. Inside an old forge works Anthracite, a stone golem with a furnace burning in its chest. It eats coal to keep its fire going, and it attacks anyone who comes near its coal heap. If you lose, the deeper ruins stay closed."
+        ],
+        "defeat": [
+          "Anthracite opens its chest and blows out hot ash. The heat dries your mouth and burns your eyes. Its heavy stone arm hits you across the forge. You land on the coal heap, and black dust covers you. You cannot get up.",
+          "Anthracite looks at its empty furnace. Then it looks at you. It takes you by the ankles with one big hand and lifts you upside down. It swings you into the coal heap, so that your arms and shoulders scoop up a load of coal. Then it swings you over to its open chest and shakes you. The coal falls out of your arms into the fire.",
+          "Anthracite works like this for a long time. Scoop, swing, shake. Scoop, swing, shake. Your hair and face turn black with coal dust. Your armor scrapes on the coal. The fire roars higher with every load, and Anthracite hums with pleasure. When the furnace is full, it drops you back on the heap and leans against the wall to rest. You lie on the coal, black from head to foot, until the professor's guides come into the forge and do not recognize you at first."
+        ]
+      },
+      "ja": {
+        "title": "石炭のシャベル",
+        "reason": "アンスラサイトはあなたの足首を持ち、炉に石炭を入れるシャベルにした",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。シャーレアンの教授のために、サボテンダーバレーを調べている。泉のサボテンダーたちを越え、ヨカフイ族の巨人たちの最初の遺跡に着いた。古い鍛冶場の中では、アンスラサイトが働いている。胸の中で炉が燃えている石のゴーレムだ。火を絶やさないために石炭を食べ、石炭の山に近づく者には誰にでも襲いかかる。負ければ、奥の遺跡は閉ざされたままだ。"
+        ],
+        "defeat": [
+          "アンスラサイトが胸を開き、熱い灰を吹き出す。熱で口がかわき、目が焼ける。重い石の腕があなたを鍛冶場の向こうまで打ち飛ばす。あなたは石炭の山に落ち、黒い粉におおわれる。起き上がれない。",
+          "アンスラサイトは空っぽの炉を見る。それからあなたを見る。大きな片手であなたの足首をつかみ、逆さに持ち上げる。あなたを石炭の山にふりこみ、腕と肩で石炭をすくわせる。それから開いた胸の前までふり上げ、ゆさぶる。石炭があなたの腕からこぼれ、火の中へ落ちる。",
+          "アンスラサイトは長いあいだこうして働く。すくって、ふって、ゆさぶる。すくって、ふって、ゆさぶる。あなたの髪と顔は石炭の粉で真っ黒になる。鎧が石炭にこすれる。一回ごとに火は高く燃え上がり、アンスラサイトはうれしそうにうなる。炉がいっぱいになると、あなたを山の上に落とし、壁にもたれて休む。あなたは頭から足まで真っ黒になって石炭の上に横たわる。教授の案内人たちが鍛冶場に入ってきても、はじめはあなただとわからない。"
+        ]
+      },
+      "de": {
+        "title": "Die Kohlenschaufel",
+        "reason": "Anthrazit schaufelte mit dir Kohle in seinen Ofen",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und erkundest die Kaktorsenke für einen Professor aus Sharlayan. Du hast die Kaktoren an der Quelle hinter dir und die ersten Ruinen der Yok-Huy-Riesen erreicht. In einer alten Schmiede arbeitet Anthrazit, ein Steingolem mit einem Ofen, der in seiner Brust brennt. Er frisst Kohle, um sein Feuer zu nähren, und greift jeden an, der seinem Kohlenhaufen nahe kommt. Wenn du verlierst, bleiben die tieferen Ruinen verschlossen."
+        ],
+        "defeat": [
+          "Anthrazit öffnet seine Brust und bläst heiße Asche aus. Die Hitze trocknet deinen Mund und brennt in deinen Augen. Sein schwerer Steinarm schlägt dich quer durch die Schmiede. Du landest auf dem Kohlenhaufen, und schwarzer Staub bedeckt dich. Du kannst nicht aufstehen.",
+          "Anthrazit sieht seinen leeren Ofen an. Dann sieht er dich an. Er packt dich mit einer großen Hand an den Knöcheln und hebt dich kopfüber hoch. Er schwingt dich in den Kohlenhaufen, sodass deine Arme und Schultern eine Ladung Kohle aufnehmen. Dann schwingt er dich zu seiner offenen Brust und schüttelt dich. Die Kohle fällt aus deinen Armen ins Feuer.",
+          "Anthrazit arbeitet lange so. Schaufeln, schwingen, schütteln. Schaufeln, schwingen, schütteln. Deine Haare und dein Gesicht werden schwarz vom Kohlenstaub. Deine Rüstung kratzt über die Kohle. Das Feuer lodert mit jeder Ladung höher, und Anthrazit brummt zufrieden. Als der Ofen voll ist, lässt er dich auf den Haufen fallen und lehnt sich zum Ausruhen an die Wand. Du liegst auf der Kohle, schwarz von Kopf bis Fuß, bis die Führer des Professors in die Schmiede kommen und dich zuerst nicht erkennen."
+        ]
+      },
+      "fr": {
+        "title": "La pelle à charbon",
+        "reason": "Anthracite s'est servi de vous comme pelle à charbon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous explorez la Vallée des Pampas pour un professeur de Sharlayan. Vous avez passé les pampas du puits et atteint les premières ruines des géants yok huy. Dans une vieille forge travaille Anthracite, un golem de pierre avec un fourneau qui brûle dans sa poitrine. Il mange du charbon pour garder son feu et attaque quiconque approche de son tas de charbon. Si vous perdez, les ruines plus profondes restent fermées."
+        ],
+        "defeat": [
+          "Anthracite ouvre sa poitrine et souffle de la cendre brûlante. La chaleur vous sèche la bouche et vous brûle les yeux. Son lourd bras de pierre vous projette à travers la forge. Vous atterrissez sur le tas de charbon, et une poussière noire vous couvre. Vous ne pouvez pas vous relever.",
+          "Anthracite regarde son fourneau vide. Puis il vous regarde. Il vous prend par les chevilles d'une grande main et vous soulève la tête en bas. Il vous balance dans le tas de charbon, pour que vos bras et vos épaules ramassent une charge. Puis il vous balance jusqu'à sa poitrine ouverte et vous secoue. Le charbon tombe de vos bras dans le feu.",
+          "Anthracite travaille ainsi longtemps. Ramasser, balancer, secouer. Ramasser, balancer, secouer. Vos cheveux et votre visage deviennent noirs de poussière de charbon. Votre armure racle le charbon. Le feu monte plus haut à chaque charge, et Anthracite bourdonne de plaisir. Quand le fourneau est plein, il vous laisse tomber sur le tas et s'adosse au mur pour se reposer. Vous restez sur le charbon, noire de la tête aux pieds, jusqu'à ce que les guides du professeur entrent dans la forge et ne vous reconnaissent pas d'abord."
+        ]
+      },
+      "zh": {
+        "title": "煤铲",
+        "reason": "硬煤精抓着你的脚踝，拿你当铲子往自己的炉膛里铲煤",
+        "background": [
+          "你是光之战士，世界的英雄，正在为萨雷安的一位教授探索仙人刺谷。你过了泉边的仙人刺，来到尤卡巨人族的第一片遗迹。一座古老的锻造坊里，硬煤精正在干活，它是一个胸口里烧着炉火的石头魔像。它靠吃煤让火一直烧着，谁靠近它的煤堆，它就攻击谁。你要是输了，更深处的遗迹就进不去。"
+        ],
+        "defeat": [
+          "硬煤精打开胸口，喷出滚烫的灰。热气烤干了你的嘴，熏得你眼睛发疼。它沉重的石头胳膊把你打飞到锻造坊的另一头。你落在煤堆上，满身都是黑灰。你爬不起来。",
+          "硬煤精看看自己空空的炉膛，又看看你。它用一只大手抓住你的脚踝，把你倒提起来。它把你往煤堆里一甩，让你的胳膊和肩膀铲起一堆煤。然后它把你甩到自己敞开的胸口前，抖一抖。煤从你怀里掉进了火里。",
+          "硬煤精就这样干了很久。铲，甩，抖。铲，甩，抖。你的头发和脸都被煤灰染黑了。你的盔甲在煤上刮来刮去。每铲进去一次，火就烧得更旺，硬煤精高兴地哼哼着。炉膛满了，它把你丢回煤堆上，靠着墙休息。你躺在煤上，从头到脚一片漆黑，一直到教授的向导们走进锻造坊，他们一开始都没认出你来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483746
+    ],
+    "note": "Warrior of Light; Tender Valley, last boss, the so-called greatest serpent of Tural",
+    "text": {
+      "en": {
+        "title": "Too Hard to Swallow",
+        "reason": "The great serpent tried to swallow you, failed, and spat you out",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the end of Tender Valley. You have passed the sabotenders and the furnace golem and reached the inner temple of the Yok Huy ruins. People of the valley tell stories of a giant snake here and call it the greatest serpent of Tural, though nobody is sure it is. It is real, and it is very large. If you lose, the professor's study of the ruins ends here."
+        ],
+        "defeat": [
+          "The serpent comes out of the temple pool faster than you think a thing so big can move. Its tail sweeps you off your feet. Its body wraps around you and squeezes until the air leaves your chest. It drops you on the temple floor, and you cannot rise.",
+          "The serpent opens its mouth very wide. It takes your head in first. Its jaws work, and you slide in up to the shoulders. Your armor scrapes against its throat. It stops, chokes, and pushes you back out. It turns you around with its nose and tries from the feet. You slide in to the waist. Your breastplate sticks again. It coughs you out onto the floor.",
+          "The serpent does not give up. It tries from the head again, then from the side, then with your arms held to your body by its coils. Each time the armor sticks, and each time it coughs you out, wetter than before. In the end it lies down beside you, tired, and looks at you for a long time. Then it flicks you away with its tail into the cactus bushes by the temple wall and goes back into the pool. You lie among the needles until the professor's guides find you."
+        ]
+      },
+      "ja": {
+        "title": "かたくて呑めない",
+        "reason": "大蛇はあなたを頭からも足からも呑もうとして失敗し、吐き出した",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。今、サボテンダーバレーのいちばん奥にいる。サボテンダーたちと炉のゴーレムを越え、ヨカフイ族の遺跡の奥の神殿に着いた。谷の人々は、ここにいる巨大な蛇の話をして、それをトラルの大蛇と呼ぶ。本当にそうなのか、誰も確かではない。だが蛇は本当にいて、とても大きい。負ければ、教授の遺跡の調査はここで終わる。"
+        ],
+        "defeat": [
+          "大蛇が神殿の池から出てくる。あんなに大きなものがこれほど速く動けるとは思えないほどだ。尾があなたの足をすくう。体があなたに巻きつき、胸から空気がぬけるまでしめつける。神殿の床にあなたを落とし、あなたは起き上がれない。",
+          "大蛇が口を大きく大きく開ける。まずあなたの頭から入れる。あごが動き、あなたは肩まですべりこむ。鎧がのどにこすれる。大蛇は止まり、むせ、あなたを押しもどす。鼻であなたの向きを変え、足から試す。あなたは腰まですべりこむ。胸当てがまたつかえる。大蛇はせきこんで、あなたを床に吐き出す。",
+          "大蛇はあきらめない。また頭から、それから横から、それから体であなたの腕を巻いて押さえて試す。そのたびに鎧がつかえ、そのたびに前よりぬれて吐き出される。とうとう大蛇は疲れてあなたの隣に寝そべり、長いあいだあなたを見る。それから尾ではじいて、神殿の壁ぎわのサボテンのしげみへあなたを飛ばし、池へもどっていく。あなたは教授の案内人たちが見つけてくれるまで、とげの中に横たわっている。"
+        ]
+      },
+      "de": {
+        "title": "Zu hart zum Schlucken",
+        "reason": "Die große Schlange wollte dich schlucken und spuckte dich wieder aus",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, am Ende der Kaktorsenke. Du hast die Kaktoren und den Ofengolem hinter dir und den inneren Tempel der Yok-Huy-Ruinen erreicht. Die Leute im Tal erzählen von einer riesigen Schlange hier und nennen sie die größte Schlange von Tural, obwohl niemand sicher ist, dass sie es ist. Sie ist echt, und sie ist sehr groß. Wenn du verlierst, endet die Erforschung der Ruinen hier."
+        ],
+        "defeat": [
+          "Die Schlange kommt schneller aus dem Tempelbecken, als du es einem so großen Wesen zugetraut hättest. Ihr Schwanz fegt dich von den Füßen. Ihr Körper windet sich um dich und drückt zu, bis die Luft aus deiner Brust weicht. Sie lässt dich auf den Tempelboden fallen, und du kannst nicht aufstehen.",
+          "Die Schlange öffnet das Maul sehr weit. Zuerst nimmt sie deinen Kopf. Ihre Kiefer arbeiten, und du rutschst bis zu den Schultern hinein. Deine Rüstung schabt an ihrem Schlund. Sie hält inne, würgt und schiebt dich wieder hinaus. Sie dreht dich mit der Nase um und versucht es von den Füßen her. Du rutschst bis zur Hüfte hinein. Dein Brustpanzer bleibt wieder hängen. Sie hustet dich auf den Boden.",
+          "Die Schlange gibt nicht auf. Sie versucht es wieder vom Kopf her, dann von der Seite, dann mit deinen Armen, die ihre Windungen an deinen Körper drücken. Jedes Mal bleibt die Rüstung hängen, und jedes Mal hustet sie dich aus, nasser als zuvor. Schließlich legt sie sich müde neben dich und sieht dich lange an. Dann schnippt sie dich mit dem Schwanz in die Kakteen an der Tempelmauer und kehrt ins Becken zurück. Du liegst zwischen den Nadeln, bis die Führer des Professors dich finden."
+        ]
+      },
+      "fr": {
+        "title": "Trop dure à avaler",
+        "reason": "Le grand serpent n'a pas pu vous avaler et vous a recrachée",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au bout de la Vallée des Pampas. Vous avez passé les pampas et le golem-fourneau et atteint le temple intérieur des ruines yok huy. Les gens de la vallée racontent qu'un serpent géant vit ici et l'appellent le grand serpent du Tural, même si personne n'en est sûr. Il existe, et il est très grand. Si vous perdez, l'étude des ruines du professeur s'arrête ici."
+        ],
+        "defeat": [
+          "Le serpent sort du bassin du temple plus vite que vous ne l'auriez cru possible pour une créature si grande. Sa queue vous fauche les pieds. Son corps s'enroule autour de vous et serre jusqu'à vider l'air de votre poitrine. Il vous laisse tomber sur le sol du temple, et vous ne pouvez pas vous relever.",
+          "Le serpent ouvre la gueule très grand. Il prend d'abord votre tête. Ses mâchoires travaillent, et vous glissez dedans jusqu'aux épaules. Votre armure racle sa gorge. Il s'arrête, s'étrangle et vous repousse dehors. Il vous retourne du museau et essaie par les pieds. Vous glissez dedans jusqu'à la taille. Votre plastron bloque encore. Il vous recrache sur le sol en toussant.",
+          "Le serpent n'abandonne pas. Il essaie encore par la tête, puis par le côté, puis en vous serrant les bras contre le corps avec ses anneaux. Chaque fois l'armure bloque, et chaque fois il vous recrache, plus mouillée qu'avant. À la fin, il se couche à côté de vous, fatigué, et vous regarde longtemps. Puis d'un coup de queue il vous envoie dans les cactus près du mur du temple et retourne dans le bassin. Vous restez parmi les aiguilles jusqu'à ce que les guides du professeur vous trouvent."
+        ]
+      },
+      "zh": {
+        "title": "太硬咽不下",
+        "reason": "大蛇从头和脚两头都试着吞你，吞不下去，就把你吐了出来",
+        "background": [
+          "你是光之战士，世界的英雄，现在你到了仙人刺谷的尽头。你过了仙人刺和炉火魔像，来到尤卡巨人族遗迹深处的神殿。山谷里的人说这里有一条巨蛇，叫它图拉尔的大蛇，可是谁也说不准是不是真的。它确实存在，而且非常大。你要是输了，教授对遗迹的调查就到此为止。"
+        ],
+        "defeat": [
+          "大蛇从神殿的水池里钻出来，快得让你不敢相信这么大的东西能动得这么快。它的尾巴扫倒了你。它的身体缠住你，越勒越紧，直到你胸口里的气都被挤了出去。它把你丢在神殿的地上，你站不起来了。",
+          "大蛇把嘴张得非常非常大。它先吞你的头。它的上下颚一动一动，你滑进去一直到肩膀。你的盔甲刮着它的喉咙。它停住了，噎了一下，把你推了出来。它用鼻子把你掉个头，从脚开始吞。你滑进去一直到腰。胸甲又卡住了。它咳嗽着把你吐到地上。",
+          "大蛇没有放弃。它又从头开始吞，然后从侧面吞，然后用身体把你的胳膊缠紧了再吞。每一次盔甲都会卡住，每一次它都把你咳出来，你身上一次比一次湿。最后它累了，在你旁边躺下，盯着你看了很久。然后它用尾巴一甩，把你甩进神殿墙边的仙人掌丛里，自己回到了水池里。你躺在仙人掌的刺中间，一直躺到教授的向导们找到你。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549283
+    ],
+    "note": "Warrior of Light; Strayborough Deadwalk, first boss His Royal Headness Leonogg I",
+    "text": {
+      "en": {
+        "title": "The King's Mascot",
+        "reason": "Leonogg put a big paper head on you and made you his clown",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. Alexandria keeps the memories of its dead in a land of light, and one lost district of it has come back after many years: Strayborough, a park for games and rides. But its people are now restless ghosts. You have gone through the gate to give them peace. In the first square sits His Royal Headness Leonogg I, a ghost king with a head as big as a cart. If you lose, the ghosts of the park stay in pain."
+        ],
+        "defeat": [
+          "Leonogg bounces his great head across the square. Each time it lands, the ground shakes and you stumble. Toy soldiers march out of the stalls and poke you with spears. His head lands on you and rolls over you. You lie flat on the stones, and the ghost children laugh.",
+          "Leonogg calls for a gift from the costume stall. His toy soldiers bring a huge paper head with a painted grin and a crown made of paper. They pull it over your head. It is heavy and smells of old glue. You can see only through two small holes in its eyes. Leonogg claps. “Now you are a proper royal head, too! Small body, big head, just like me!”",
+          "The toy soldiers drag you to the foot of his throne and sit you on the step. When your big head falls forward, they push it back up. Leonogg makes you nod to his guests. Each time the ghost children laugh, he makes you nod again. He calls you his royal clown and puts a bell on your wrist so that it rings when you move. You sit at the foot of the throne all night in the paper head, and the ghosts of the park stay in pain."
+        ]
+      },
+      "ja": {
+        "title": "王さまのマスコット",
+        "reason": "ノッギン・ザ・ナイスヘッドはあなたに大きな張り子の頭をかぶせ、玉座の下の道化にした",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。アレクサンドリアは死者たちの記憶を光の国に保っている。その中の失われた一つの地区が、何年もたってもどってきた。遊びと乗り物の公園、ストレイバローだ。だがそこの人々は、今は安らげない亡霊になっている。あなたは彼らを安らがせるために門をくぐった。最初の広場には、荷車ほども大きな頭を持つ亡霊の王、ノッギン・ザ・ナイスヘッドが座っている。負ければ、公園の亡霊たちは苦しんだままだ。"
+        ],
+        "defeat": [
+          "ノッギンが大きな頭を広場ではずませる。頭が落ちるたびに地面がゆれ、あなたはよろめく。おもちゃの兵隊たちが屋台から行進してきて、槍であなたをつつく。頭があなたの上に落ち、あなたの上を転がる。あなたは石の上にべったり倒れ、亡霊の子どもたちが笑う。",
+          "ノッギンは衣装の屋台から贈り物を持ってこさせる。おもちゃの兵隊たちが、笑い顔をかいた大きな張り子の頭と、紙の冠を運んでくる。それをあなたの頭にかぶせる。重くて、古い糊のにおいがする。目の小さな二つの穴からしか外が見えない。ノッギンが手をたたく。「これでお前も立派な王さま頭だ！体は小さく頭は大きく、わしと同じだ！」",
+          "おもちゃの兵隊たちはあなたを玉座の下まで引きずり、段に座らせる。大きな頭が前に倒れると、押しもどす。ノッギンはあなたに、客たちへおじぎをさせる。亡霊の子どもたちが笑うたびに、またおじぎをさせる。彼はあなたを王の道化と呼び、動くと鳴るように、あなたの手首に鈴をつける。あなたは一晩じゅう張り子の頭をかぶって玉座の下に座っている。公園の亡霊たちは苦しんだままだ。"
+        ]
+      },
+      "de": {
+        "title": "Das Maskottchen des Königs",
+        "reason": "Leokopf setzte dir einen Pappkopf auf und machte dich zum Narren",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. Alexandria bewahrt die Erinnerungen seiner Toten in einem Land aus Licht auf, und ein verlorener Bezirk davon ist nach vielen Jahren zurückgekehrt: ein Park für Spiele und Fahrgeschäfte. Doch seine Bewohner sind jetzt ruhelose Geister. Du bist durch das Tor gegangen, um ihnen Frieden zu geben. Auf dem ersten Platz sitzt S.K.H. Leokopf I., ein Geisterkönig mit einem Kopf so groß wie ein Karren. Wenn du verlierst, bleiben die Geister des Parks in ihrer Qual."
+        ],
+        "defeat": [
+          "Leokopf lässt seinen großen Kopf über den Platz hüpfen. Jedes Mal, wenn er landet, bebt der Boden, und du stolperst. Spielzeugsoldaten marschieren aus den Buden und stechen dich mit Speeren. Sein Kopf landet auf dir und rollt über dich hinweg. Du liegst flach auf den Steinen, und die Geisterkinder lachen.",
+          "Leokopf lässt ein Geschenk aus der Kostümbude holen. Seine Spielzeugsoldaten bringen einen riesigen Pappkopf mit gemaltem Grinsen und eine Krone aus Papier. Sie ziehen ihn dir über den Kopf. Er ist schwer und riecht nach altem Leim. Du siehst nur durch zwei kleine Löcher in seinen Augen. Leokopf klatscht. „Jetzt bist du auch ein richtiger königlicher Kopf! Kleiner Körper, großer Kopf, genau wie ich!“",
+          "Die Spielzeugsoldaten schleifen dich an den Fuß seines Throns und setzen dich auf die Stufe. Wenn dein großer Kopf nach vorn fällt, schieben sie ihn wieder hoch. Leokopf lässt dich seinen Gästen zunicken. Jedes Mal, wenn die Geisterkinder lachen, lässt er dich wieder nicken. Er nennt dich seinen königlichen Narren und hängt dir ein Glöckchen ans Handgelenk, damit es klingelt, wenn du dich bewegst. Du sitzt die ganze Nacht im Pappkopf am Fuß des Throns, und die Geister des Parks bleiben in ihrer Qual."
+        ]
+      },
+      "fr": {
+        "title": "La mascotte du roi",
+        "reason": "Boubouille vous a mis une tête en carton, comme à un bouffon",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. Alexandrie garde les souvenirs de ses morts dans un pays de lumière, et un quartier perdu de ce pays est revenu après bien des années : le Parc-aux-Errants, un parc de jeux et de manèges. Mais ses habitants sont maintenant des fantômes sans repos. Vous avez passé la porte pour leur rendre la paix. Sur la première place est assis Sa Cabochesté Boubouille Ier, un roi fantôme à la tête grosse comme une charrette. Si vous perdez, les fantômes du parc restent dans leur souffrance."
+        ],
+        "defeat": [
+          "Boubouille fait rebondir sa grosse tête à travers la place. Chaque fois qu'elle retombe, le sol tremble et vous trébuchez. Des soldats-jouets sortent des stands au pas et vous piquent de leurs lances. Sa tête retombe sur vous et roule sur vous. Vous êtes étendue sur les pavés, et les enfants fantômes rient.",
+          "Boubouille fait apporter un cadeau du stand de costumes. Ses soldats-jouets apportent une énorme tête en carton au sourire peint et une couronne en papier. Ils vous l'enfilent sur la tête. Elle est lourde et sent la vieille colle. Vous ne voyez que par deux petits trous dans ses yeux. Boubouille applaudit. « Vous voilà une vraie tête royale, vous aussi ! Petit corps, grosse tête, comme moi ! »",
+          "Les soldats-jouets vous traînent au pied de son trône et vous assoient sur la marche. Quand votre grosse tête tombe en avant, ils la redressent. Boubouille vous fait saluer ses invités de la tête. Chaque fois que les enfants fantômes rient, il vous fait saluer encore. Il vous appelle son bouffon royal et vous attache une clochette au poignet pour qu'elle sonne quand vous bougez. Vous restez assise toute la nuit dans la tête en carton au pied du trône, et les fantômes du parc restent dans leur souffrance."
+        ]
+      },
+      "zh": {
+        "title": "国王的吉祥物",
+        "reason": "好脑袋大王给你套上一个巨大的纸糊脑袋，让你在宝座下当小丑",
+        "background": [
+          "你是光之战士，世界的英雄。亚历山德里亚把死者的记忆保存在一片光之国度里，其中一个失落了很多年的街区如今又回来了：迷途鬼区，一座有游戏和游乐设施的乐园。可是那里的人们现在都成了不得安息的亡灵。你走进大门，要让他们安息。第一个广场上坐着好脑袋大王，一个脑袋有马车那么大的亡灵国王。你要是输了，乐园里的亡灵就会一直痛苦下去。"
+        ],
+        "defeat": [
+          "好脑袋大王让他的大脑袋在广场上弹来弹去。脑袋每落一次地，地面就抖一下，你就踉跄一下。玩具士兵从摊位里列队走出来，用长矛戳你。他的脑袋落在你身上，从你身上滚过去。你趴在石板上，亡灵小孩们哈哈大笑。",
+          "好脑袋大王叫人从服装摊上拿一件礼物来。玩具士兵们抬来一个巨大的纸糊脑袋，上面画着咧嘴笑的脸，还有一顶纸做的王冠。他们把它套在你头上。纸脑袋很沉，有一股旧胶水的味道。你只能从它眼睛上的两个小洞往外看。好脑袋大王拍着手。“现在你也是一颗气派的王家脑袋啦！身子小小，脑袋大大，跟我一模一样！”",
+          "玩具士兵们把你拖到他的宝座下面，让你坐在台阶上。你的大脑袋往前一栽，他们就把它推回去。好脑袋大王让你向他的客人们点头。亡灵小孩们每笑一次，他就让你再点一次头。他叫你王家小丑，在你手腕上系了一个铃铛，你一动它就响。你戴着纸糊脑袋在宝座下坐了一整夜，乐园里的亡灵们还在痛苦之中。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614819
+    ],
+    "note": "Warrior of Light; Strayborough Deadwalk, second boss Jack-in-the-Pot",
+    "text": {
+      "en": {
+        "title": "Tea for One",
+        "reason": "Jack-in-the-Pot poured tea over your head all night",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, in the ghost park of Strayborough. You have passed the square of the big-headed king and reached the park's old tea garden. Here Jack-in-the-Pot lives, a ghost clown who jumps out of a giant teapot. He loves tea parties more than anything, but no guest has come for years. If you lose, the ghosts of the park stay in pain."
+        ],
+        "defeat": [
+          "Jack-in-the-Pot jumps out of his pot and back in again, always somewhere you do not expect. Spinning teacups as big as wagons roll across the garden. One knocks you down, and another rolls over your legs. Hot tea splashes from the pot and burns your hands. You lie on the grass and cannot rise.",
+          "Jack-in-the-Pot jumps out beside you and claps his hands. “A guest! At last, a guest!” He pulls a chair to his table and sets you on it. Your head falls onto the tablecloth. He props it up with a sugar bowl. He puts a teacup upside down on your head like a hat. Then he lifts his teapot. “Tea?”",
+          "He pours. The tea runs over the cup on your head, down your hair, and into your collar. It is warm, not hot. He looks at you and frowns. “You did not drink it.” He pours again. And again. Every time, he asks if you would like more, and you cannot answer, so he pours more. Your hair is soaked, your armor drips, and a brown puddle spreads under your chair. Jack-in-the-Pot sings while he pours. The tea party goes on all night, and the ghosts of the park stay in pain."
+        ]
+      },
+      "ja": {
+        "title": "一人きりのお茶会",
+        "reason": "ジャック・イン・ザ・ポットはあなたをお茶の席に座らせ、何度も頭からお茶を注いだ",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。今、亡霊の公園ストレイバローにいる。大きな頭の王の広場を越え、公園の古い茶の庭に着いた。ここには、巨大なティーポットから飛び出す亡霊の道化、ジャック・イン・ザ・ポットが住んでいる。何よりもお茶会が好きだが、もう何年も客が来ていない。負ければ、公園の亡霊たちは苦しんだままだ。"
+        ],
+        "defeat": [
+          "ジャック・イン・ザ・ポットはポットから飛び出してはもどり、いつも思いもよらない場所に現れる。荷車ほどもある回るティーカップが庭を転がってくる。一つがあなたを倒し、別の一つがあなたの脚の上を転がる。熱いお茶がポットからはねて、手を焼く。あなたは芝生の上に倒れ、起き上がれない。",
+          "ジャック・イン・ザ・ポットがあなたの隣に飛び出し、手をたたく。「お客さまだ！やっとお客さまだ！」彼は椅子をテーブルに引きよせ、あなたを座らせる。あなたの頭がテーブルクロスの上に落ちる。彼は砂糖つぼで支えて頭を起こす。ティーカップを逆さにして、帽子のようにあなたの頭にのせる。それからティーポットを持ち上げる。「お茶はいかが？」",
+          "彼は注ぐ。お茶は頭の上のカップを越えて流れ、髪をつたって襟の中へ入る。温かいが、熱くはない。彼はあなたを見て顔をしかめる。「飲まなかったね」。また注ぐ。また注ぐ。そのたびに、もう少しいかがと聞き、あなたが答えられないので、もっと注ぐ。髪はびしょぬれになり、鎧からしずくが垂れ、椅子の下に茶色の水たまりが広がる。ジャック・イン・ザ・ポットは注ぎながら歌う。お茶会は一晩じゅう続き、公園の亡霊たちは苦しんだままだ。"
+        ]
+      },
+      "de": {
+        "title": "Tee für eine",
+        "reason": "Polteegeist goss dir die ganze Nacht Tee über den Kopf",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, im Geisterpark. Du hast den Platz des großköpfigen Königs hinter dir und den alten Teegarten des Parks erreicht. Hier lebt Polteegeist, ein Geisterclown, der aus einer riesigen Teekanne springt. Er liebt Teegesellschaften mehr als alles andere, aber seit Jahren ist kein Gast gekommen. Wenn du verlierst, bleiben die Geister des Parks in ihrer Qual."
+        ],
+        "defeat": [
+          "Polteegeist springt aus seiner Kanne und wieder hinein, immer dort, wo du ihn nicht erwartest. Sich drehende Teetassen, so groß wie Wagen, rollen durch den Garten. Eine wirft dich um, eine andere rollt über deine Beine. Heißer Tee spritzt aus der Kanne und verbrennt dir die Hände. Du liegst im Gras und kannst nicht aufstehen.",
+          "Polteegeist springt neben dir heraus und klatscht in die Hände. „Ein Gast! Endlich ein Gast!“ Er zieht einen Stuhl an seinen Tisch und setzt dich darauf. Dein Kopf fällt auf die Tischdecke. Er stützt ihn mit einer Zuckerdose ab. Er stülpt dir eine Teetasse wie einen Hut auf den Kopf. Dann hebt er seine Teekanne. „Tee?“",
+          "Er gießt ein. Der Tee läuft über die Tasse auf deinem Kopf, durch deine Haare und in deinen Kragen. Er ist warm, nicht heiß. Er sieht dich an und runzelt die Stirn. „Du hast nicht getrunken.“ Er gießt wieder ein. Und wieder. Jedes Mal fragt er, ob du noch mehr möchtest, und du kannst nicht antworten, also gießt er mehr ein. Deine Haare sind durchnässt, deine Rüstung tropft, und eine braune Pfütze breitet sich unter deinem Stuhl aus. Polteegeist singt beim Eingießen. Die Teegesellschaft dauert die ganze Nacht, und die Geister des Parks bleiben in ihrer Qual."
+        ]
+      },
+      "fr": {
+        "title": "Thé pour une",
+        "reason": "Le diablothé vous a versé du thé sur la tête toute la nuit",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, dans le parc fantôme. Vous avez passé la place du roi à la grosse tête et atteint le vieux jardin de thé du parc. Ici vit le diablothé, un clown fantôme qui jaillit d'une théière géante. Il aime les goûters plus que tout, mais aucun invité n'est venu depuis des années. Si vous perdez, les fantômes du parc restent dans leur souffrance."
+        ],
+        "defeat": [
+          "Le diablothé jaillit de sa théière et y replonge, toujours là où vous ne l'attendez pas. Des tasses tournantes grosses comme des chariots roulent dans le jardin. L'une vous renverse, une autre roule sur vos jambes. Du thé brûlant gicle de la théière et vous brûle les mains. Vous êtes étendue dans l'herbe et ne pouvez pas vous relever.",
+          "Le diablothé jaillit à côté de vous et frappe dans ses mains. « Une invitée ! Enfin une invitée ! » Il tire une chaise jusqu'à sa table et vous y assoit. Votre tête tombe sur la nappe. Il la cale avec un sucrier. Il pose une tasse retournée sur votre tête comme un chapeau. Puis il lève sa théière. « Du thé ? »",
+          "Il verse. Le thé coule par-dessus la tasse posée sur votre tête, dans vos cheveux et dans votre col. Il est tiède, pas brûlant. Il vous regarde et fronce les sourcils. « Vous n'avez pas bu. » Il verse encore. Et encore. Chaque fois, il demande si vous en voulez plus, et vous ne pouvez pas répondre, alors il en verse plus. Vos cheveux sont trempés, votre armure goutte, et une flaque brune s'étend sous votre chaise. Le diablothé chante en versant. Le goûter dure toute la nuit, et les fantômes du parc restent dans leur souffrance."
+        ]
+      },
+      "zh": {
+        "title": "一个人的茶会",
+        "reason": "茶壶里的小丑让你坐在茶桌旁，一遍又一遍往你头上倒茶",
+        "background": [
+          "你是光之战士，世界的英雄，现在你在亡灵乐园迷途鬼区里。你过了大头国王的广场，来到乐园的旧茶园。这里住着茶壶里的小丑，一个从巨大茶壶里蹦出来的亡灵小丑。他最喜欢开茶会，可是已经好多年没有客人来了。你要是输了，乐园里的亡灵就会一直痛苦下去。"
+        ],
+        "defeat": [
+          "茶壶里的小丑从壶里蹦出来，又缩回去，每次都出现在你想不到的地方。马车那么大的旋转茶杯在茶园里滚来滚去。一个把你撞倒，另一个从你腿上碾过去。滚烫的茶从壶里溅出来，烫伤了你的手。你倒在草地上，站不起来。",
+          "茶壶里的小丑在你身边蹦出来，拍着手。“客人！终于来客人了！”他拉过一把椅子放到茶桌边，让你坐上去。你的头栽在桌布上。他拿糖罐把你的头垫起来。他把一只茶杯倒扣在你头上，像一顶帽子。然后他举起茶壶。“喝茶吗？”",
+          "他倒了。茶从你头上的杯子上漫出来，顺着头发流进你的衣领。茶是温的，不烫。他看着你，皱起眉头。“你没喝呀。”他又倒。又倒。每一次他都问你还要不要，你答不上来，他就再倒。你的头发湿透了，盔甲往下滴水，椅子底下积了一摊褐色的水。茶壶里的小丑一边倒一边唱歌。茶会开了一整夜，乐园里的亡灵们还在痛苦之中。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483747
+    ],
+    "note": "Warrior of Light; Strayborough Deadwalk, last boss Träumerei",
+    "text": {
+      "en": {
+        "title": "Round and Round",
+        "reason": "Träumerei tied you to a carousel horse and spun it all night",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the heart of the ghost park Strayborough. You have passed the big-headed king and the tea garden. In the middle of the park stands a great carousel, and above it floats Träumerei, a huge spirit made of the park's old dreams. It wants the park to go on forever, with its ghosts riding and riding. If you lose, the ghosts of the park never find peace."
+        ],
+        "defeat": [
+          "Träumerei sends the carousel's painted horses galloping at you through the air. Music plays so loud that you cannot think. A horse hits your shoulder, another your back. Bright lights burst around you. You fall against the carousel's step, and the music goes on.",
+          "Träumerei lifts you with ribbons of light and sets you on a painted horse. You slump over its neck. The ribbons tie your wrists to the golden pole and your ankles to the stirrups. “A new rider,” Träumerei sings. “Every rider wants one more turn.” It starts the carousel.",
+          "The carousel turns. Your horse goes up and down. The music plays the same tune again and again. Ghost children ride the horses in front of you and behind you, laughing. When the ride slows, Träumerei pushes it faster. When you slide sideways, the ribbons pull you straight. The lights spin, and you cannot tell which way you are facing. The ride does not stop at the end of the tune, or at the end of the hour, or at the end of the night. In the morning the carousel is still turning, and the ghosts of the park never find peace."
+        ]
+      },
+      "ja": {
+        "title": "ぐるぐる",
+        "reason": "トロイメライはあなたを回転木馬にしばりつけ、一晩じゅう回し続けた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。今、亡霊の公園ストレイバローの中心にいる。大きな頭の王と茶の庭を越えてきた。公園の真ん中には大きな回転木馬があり、その上に、公園の古い夢からできた巨大な霊、トロイメライが浮かんでいる。公園がいつまでも続き、亡霊たちが乗り続けることを望んでいる。負ければ、公園の亡霊たちは決して安らげない。"
+        ],
+        "defeat": [
+          "トロイメライが回転木馬の色を塗った馬たちを、宙を駆けさせてあなたに向かわせる。音楽が大きすぎて、何も考えられない。一頭があなたの肩に、別の一頭が背中にぶつかる。まぶしい光があなたのまわりではじける。あなたは回転木馬の段に倒れこみ、音楽は鳴り続ける。",
+          "トロイメライが光のリボンであなたを持ち上げ、色を塗った馬の上にのせる。あなたは馬の首にもたれかかる。リボンがあなたの手首を金色の柱に、足首をあぶみにしばる。「新しいお客さま」とトロイメライが歌う。「どのお客さまも、もう一回乗りたがる」。そして回転木馬を動かす。",
+          "回転木馬が回る。あなたの馬が上がっては下がる。音楽は同じ曲を何度もくり返す。あなたの前の馬にも後ろの馬にも、亡霊の子どもたちが乗って笑っている。速さが落ちると、トロイメライがもっと速く押す。あなたが横にずり落ちると、リボンがまっすぐに引きもどす。光が回り、自分がどちらを向いているのかもわからない。乗り物は曲が終わっても、一時間たっても、夜が明けても止まらない。朝になっても回転木馬は回っていて、公園の亡霊たちは決して安らげない。"
+        ]
+      },
+      "de": {
+        "title": "Rundherum",
+        "reason": "Träumerei band dich an ein Karussellpferd und drehte es die Nacht lang",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, im Herzen des Geisterparks. Du hast den großköpfigen König und den Teegarten hinter dir. In der Mitte des Parks steht ein großes Karussell, und darüber schwebt Träumerei, ein riesiger Geist aus den alten Träumen des Parks. Er will, dass der Park für immer weitergeht und seine Geister fahren und fahren. Wenn du verlierst, finden die Geister des Parks nie Frieden."
+        ],
+        "defeat": [
+          "Träumerei lässt die bemalten Pferde des Karussells durch die Luft auf dich zugaloppieren. Die Musik ist so laut, dass du nicht denken kannst. Ein Pferd trifft deine Schulter, ein anderes deinen Rücken. Helle Lichter platzen um dich herum. Du fällst gegen die Stufe des Karussells, und die Musik spielt weiter.",
+          "Träumerei hebt dich mit Lichtbändern hoch und setzt dich auf ein bemaltes Pferd. Du sinkst über seinen Hals. Die Bänder binden deine Handgelenke an die goldene Stange und deine Knöchel an die Steigbügel. „Ein neuer Reiter“, singt Träumerei. „Jeder Reiter will noch eine Runde.“ Es setzt das Karussell in Gang.",
+          "Das Karussell dreht sich. Dein Pferd geht auf und ab. Die Musik spielt dieselbe Melodie wieder und wieder. Geisterkinder reiten die Pferde vor dir und hinter dir und lachen. Wenn die Fahrt langsamer wird, schiebt Träumerei sie schneller an. Wenn du zur Seite rutschst, ziehen die Bänder dich gerade. Die Lichter drehen sich, und du weißt nicht mehr, wohin du schaust. Die Fahrt hält nicht am Ende der Melodie, nicht am Ende der Stunde und nicht am Ende der Nacht. Am Morgen dreht sich das Karussell noch immer, und die Geister des Parks finden nie Frieden."
+        ]
+      },
+      "fr": {
+        "title": "Encore un tour",
+        "reason": "Träumerei vous a attachée à un manège qui a tourné toute la nuit",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au cœur du Parc-aux-Errants. Vous avez passé le roi à la grosse tête et le jardin de thé. Au milieu du parc se dresse un grand manège, et au-dessus flotte Träumerei, un immense esprit fait des vieux rêves du parc. Il veut que le parc dure toujours et que ses fantômes tournent sans fin. Si vous perdez, les fantômes du parc ne trouveront jamais la paix."
+        ],
+        "defeat": [
+          "Träumerei fait galoper vers vous à travers les airs les chevaux peints du manège. La musique est si forte que vous ne pouvez plus penser. Un cheval heurte votre épaule, un autre votre dos. Des lumières vives éclatent autour de vous. Vous tombez contre la marche du manège, et la musique continue.",
+          "Träumerei vous soulève avec des rubans de lumière et vous pose sur un cheval peint. Vous vous affaissez sur son encolure. Les rubans attachent vos poignets à la barre dorée et vos chevilles aux étriers. « Une nouvelle cavalière, chante Träumerei. Chaque cavalier veut un tour de plus. » Il met le manège en marche.",
+          "Le manège tourne. Votre cheval monte et descend. La musique joue le même air encore et encore. Des enfants fantômes montent les chevaux devant et derrière vous en riant. Quand le manège ralentit, Träumerei le pousse plus vite. Quand vous glissez sur le côté, les rubans vous redressent. Les lumières tournent, et vous ne savez plus de quel côté vous regardez. Le manège ne s'arrête ni à la fin de l'air, ni à la fin de l'heure, ni à la fin de la nuit. Au matin, le manège tourne toujours, et les fantômes du parc ne trouvent jamais la paix."
+        ]
+      },
+      "zh": {
+        "title": "转啊转",
+        "reason": "梦像把你绑在旋转木马上，让木马转了一整夜",
+        "background": [
+          "你是光之战士，世界的英雄，现在你到了亡灵乐园迷途鬼区的中心。你过了大头国王和茶园。乐园正中间有一座巨大的旋转木马，上空飘着梦像，一个由乐园旧日的梦组成的巨大灵体。它希望乐园永远开下去，让亡灵们一直坐一直玩。你要是输了，乐园里的亡灵就永远得不到安息。"
+        ],
+        "defeat": [
+          "梦像让旋转木马上那些涂着彩漆的木马从空中朝你奔过来。音乐响得你没法思考。一匹木马撞上你的肩膀，另一匹撞上你的背。耀眼的光在你周围炸开。你倒在旋转木马的台阶上，音乐还在响。",
+          "梦像用光带把你托起来，放在一匹彩漆木马上。你趴在木马的脖子上。光带把你的手腕绑在金色的杆子上，把你的脚踝绑在脚蹬上。“新客人来啦，”梦像唱着，“每位客人都想再坐一圈。”它让旋转木马转了起来。",
+          "旋转木马转着。你的木马一上一下。音乐把同一支曲子放了一遍又一遍。你前面和后面的木马上坐着亡灵小孩，他们在笑。木马转慢了，梦像就把它推快。你往旁边滑，光带就把你拉正。灯光旋转着，你分不清自己面朝哪边。曲子放完了，木马没有停；一个小时过去了，没有停；一夜过去了，也没有停。到了早上，旋转木马还在转，乐园里的亡灵永远得不到安息。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549284
+    ],
+    "note": "Warrior of Light; Yuweyawata Field Station, first boss Lindblum zaghnal; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "In the Feeding Trough",
+        "reason": "The zaghnal dropped you in its feeding trough and ate around you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, helping Wuk Lamat learn the truth about her brother's past. Long ago, a village in the north of the dome was attacked by a terrible beast, and people say Zoraal Ja kept a secret research station there. You have found the ruined station of Yuweyawata. In its old animal pens, a huge horned beast called a Lindblum zaghnal still lives. If you lose, the station's secret stays buried."
+        ],
+        "defeat": [
+          "The zaghnal lowers its horns and charges. You jump aside once, twice. The third time its horns catch you and throw you over its back. It turns and stamps the ground, and the shock knocks you flat. It charges again and pins you against the fence.",
+          "The zaghnal sniffs you. It takes your belt in its teeth and lifts you off the ground. It carries you across the pen to a long stone trough full of old hay, where the station's keepers once fed it. It drops you into the trough and pushes you down into the hay with its nose until you lie flat.",
+          "The zaghnal starts to eat. It pulls hay out from around you and chews it. When it reaches you, it nibbles at your sleeve, decides it is not food, and pushes you aside to reach the hay under you. It eats all around you, slowly, all afternoon. Hay sticks in your hair and your armor. When it is full, it lies down next to the trough and sleeps with its head across your legs. Wuk Lamat has to wait until morning, when the beast wakes and wanders off, before she can pull you out."
+        ]
+      },
+      "ja": {
+        "title": "えさ箱の中",
+        "reason": "ザグナルはあなたをえさ箱まで運び、干し草の中に落とした",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ウクラマトが兄の過去の真実を知るのを助けている。昔、ドームの北にある村が恐ろしい獣に襲われた。ゾラージャはそこに秘密の研究所を持っていたという。あなたたちは廃墟になった研究所ユウェヤーワータを見つけた。古い獣舎には、リンドブルム・ザグナルという角のある巨大な獣が今も住んでいる。負ければ、研究所の秘密は埋もれたままだ。"
+        ],
+        "defeat": [
+          "ザグナルが角を下げて突進してくる。一度、二度と横へよける。三度目に角があなたをとらえ、背中ごしに投げ飛ばす。ザグナルはふり向いて地面を踏みならし、その衝撃であなたは倒れる。また突進し、あなたを柵に押しつける。",
+          "ザグナルがあなたのにおいをかぐ。あなたのベルトを歯でくわえ、地面から持ち上げる。獣舎を横切り、古い干し草でいっぱいの長い石のえさ箱まで運ぶ。かつて研究所の世話係がえさをやっていた場所だ。あなたをえさ箱に落とし、あなたが平らになるまで鼻で干し草の中へ押しこむ。",
+          "ザグナルは食べはじめる。あなたのまわりから干し草を引き出してかむ。あなたのところまで来ると、袖をかじり、食べ物ではないと決めて、下の干し草を食べるためにあなたを押しのける。午後じゅう、ゆっくりとあなたのまわりをすっかり食べる。干し草があなたの髪と鎧にはりつく。腹がいっぱいになると、えさ箱の横に寝そべり、あなたの脚の上に頭をのせて眠る。ウクラマトは、獣が目を覚ましてどこかへ行く朝まで待たなければ、あなたを引き出せない。"
+        ]
+      },
+      "de": {
+        "title": "Im Futtertrog",
+        "reason": "Der Zaghnal warf dich in seinen Futtertrog und fraß um dich herum",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und hilfst Wuk Lamat, die Wahrheit über die Vergangenheit ihres Bruders zu erfahren. Vor langer Zeit wurde ein Dorf im Norden der Kuppel von einem schrecklichen Tier angegriffen, und man sagt, Zoraal Ja habe dort eine geheime Forschungsstation gehabt. Ihr habt die verfallene Station Yuweyawata gefunden. In ihren alten Tiergehegen lebt noch ein riesiges gehörntes Tier, ein Lindblum-Zaghnal. Wenn du verlierst, bleibt das Geheimnis der Station begraben."
+        ],
+        "defeat": [
+          "Der Zaghnal senkt die Hörner und stürmt los. Du springst einmal, zweimal zur Seite. Beim dritten Mal erwischen dich seine Hörner und werfen dich über seinen Rücken. Er dreht sich um und stampft auf, und der Stoß wirft dich flach zu Boden. Er stürmt wieder los und drückt dich gegen den Zaun.",
+          "Der Zaghnal beschnuppert dich. Er nimmt deinen Gürtel zwischen die Zähne und hebt dich vom Boden. Er trägt dich quer durch das Gehege zu einem langen Steintrog voller altem Heu, wo die Pfleger der Station ihn einst fütterten. Er lässt dich in den Trog fallen und drückt dich mit der Nase ins Heu, bis du flach liegst.",
+          "Der Zaghnal beginnt zu fressen. Er zieht Heu um dich herum heraus und kaut es. Als er bei dir ankommt, knabbert er an deinem Ärmel, entscheidet, dass das kein Futter ist, und schiebt dich beiseite, um an das Heu unter dir zu kommen. Er frisst den ganzen Nachmittag langsam um dich herum. Heu klebt in deinen Haaren und deiner Rüstung. Als er satt ist, legt er sich neben den Trog und schläft, den Kopf über deinen Beinen. Wuk Lamat muss bis zum Morgen warten, wenn das Tier aufwacht und davonzieht, bevor sie dich herausziehen kann."
+        ]
+      },
+      "fr": {
+        "title": "Dans la mangeoire",
+        "reason": "Le zaghnal vous a jetée dans sa mangeoire et a mangé autour de vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous aidez Wuk Lamat à découvrir la vérité sur le passé de son frère. Il y a longtemps, un village au nord du dôme a été attaqué par une bête terrible, et l'on dit que Zoraal Ja y avait un centre de recherche secret. Vous avez trouvé le centre en ruine de Yuweyawata. Dans ses vieux enclos vit encore une énorme bête à cornes, un zaghnal de Lindblum. Si vous perdez, le secret du centre reste enterré."
+        ],
+        "defeat": [
+          "Le zaghnal baisse les cornes et charge. Vous vous écartez une fois, deux fois. La troisième fois, ses cornes vous attrapent et vous lancent par-dessus son dos. Il se retourne et frappe le sol, et le choc vous jette à plat. Il charge encore et vous écrase contre la clôture.",
+          "Le zaghnal vous renifle. Il prend votre ceinture entre ses dents et vous soulève du sol. Il vous porte à travers l'enclos jusqu'à une longue mangeoire de pierre pleine de vieux foin, où les gardiens du centre le nourrissaient autrefois. Il vous laisse tomber dans la mangeoire et vous enfonce dans le foin avec son museau jusqu'à ce que vous soyez à plat.",
+          "Le zaghnal se met à manger. Il tire le foin autour de vous et le mâche. Quand il arrive à vous, il mordille votre manche, décide que ce n'est pas de la nourriture et vous pousse de côté pour atteindre le foin en dessous. Il mange tout autour de vous, lentement, tout l'après-midi. Le foin se colle à vos cheveux et à votre armure. Quand il est rassasié, il se couche à côté de la mangeoire et dort, la tête posée sur vos jambes. Wuk Lamat doit attendre le matin, quand la bête se réveille et s'éloigne, pour pouvoir vous tirer de là."
+        ]
+      },
+      "zh": {
+        "title": "食槽里",
+        "reason": "扎戈斧龙把你叼到自己的食槽边，丢进了干草堆里",
+        "background": [
+          "你是光之战士，世界的英雄，正在帮乌克·拉玛特查清她哥哥过去的真相。很久以前，穹顶北边的一个村子遭到一头可怕野兽的袭击，据说佐拉加在那里有一座秘密研究站。你们找到了已经成为废墟的玉韦亚瓦塔研究站。在它从前的兽栏里，还住着一头长角的巨兽，林德布鲁姆扎戈斧龙。你要是输了，研究站的秘密就会一直埋在地下。"
+        ],
+        "defeat": [
+          "扎戈斧龙低下角冲了过来。你躲开了一次，两次。第三次，它的角挑住你，把你从它背上甩了过去。它转过身，用蹄子跺地，震得你趴倒在地。它又冲过来，把你顶在栅栏上。",
+          "扎戈斧龙闻了闻你。它用牙咬住你的腰带，把你从地上叼起来。它叼着你穿过兽栏，走到一个装满了旧干草的长石槽前，那是从前研究站的饲养员喂它的地方。它把你丢进石槽，用鼻子把你往干草里拱，直到你平躺下去。",
+          "扎戈斧龙开始吃东西。它从你身边扯出干草来嚼。嚼到你这里，它啃了啃你的袖子，觉得这不是吃的，就把你拱到一边，去吃你身子底下的干草。它绕着你慢慢地吃，吃了一下午。干草粘在你的头发上和盔甲上。吃饱了，它在石槽边躺下来，把头搁在你的腿上睡着了。乌克·拉玛特只能等到早上，等那头野兽醒来走开，才能把你拉出来。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614820
+    ],
+    "note": "Warrior of Light; Yuweyawata Field Station, second boss Overseer Kanilokka, undead station chief; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "The New Cleaner",
+        "reason": "Kanilokka's ghosts made you scrub his laboratory floor",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, in the ruined research station of Yuweyawata with Wuk Lamat. You have passed the animal pens and reached the station's main laboratory. Its old chief, Overseer Kanilokka, did cruel experiments on the people of the village here. He is dead, but he has not left. He still walks the laboratory and gives orders to the ghosts of his workers. If you lose, his laboratory keeps its secrets."
+        ],
+        "defeat": [
+          "Kanilokka raises his hands, and the ghosts of the station rise around you. They grab your arms and your legs with cold hands. Kanilokka's spells burn through your armor. The ghosts pull you down onto the stone floor and hold you there.",
+          "Kanilokka looks at the floor around you. It is covered in dust and old stains. “This laboratory is a disgrace,” he says. “The last cleaner died twenty years ago. You will do.” He drops a scrubbing brush beside you and pins a worker's badge to your collar. The ghosts put the brush in your hands. “Start at the door. I expect it spotless.”",
+          "You cannot move your arms by yourself. The ghosts move them for you. Their cold hands push yours, and the brush goes back and forth across the stones. They drag you along the floor on your knees, row by row. When you slump forward, they lift you back up. Kanilokka walks behind you and points at spots you have missed, and the ghosts make you scrub them again. Wuk Lamat is held at the door by more ghosts. You scrub the laboratory floor all night, and Kanilokka keeps his secrets."
+        ]
+      },
+      "ja": {
+        "title": "新しい掃除係",
+        "reason": "所長カニロッカはあなたに研究室の床をみがかせ、亡霊にブラシを動かさせた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ウクラマトとともに、廃墟となった研究所ユウェヤーワータにいる。獣舎を越え、研究所の中央研究室に着いた。かつての所長カニロッカは、ここで村の人々に残酷な実験をした。彼は死んでいるが、去ってはいない。今も研究室を歩き回り、働いていた者たちの亡霊に命令している。負ければ、研究室の秘密は守られたままだ。"
+        ],
+        "defeat": [
+          "カニロッカが両手を上げると、研究所の亡霊たちがあなたのまわりに現れる。冷たい手であなたの腕と脚をつかむ。カニロッカの呪文が鎧を焼きぬける。亡霊たちはあなたを石の床に引き倒し、押さえつける。",
+          "カニロッカはあなたのまわりの床を見る。ほこりと古いしみでおおわれている。「この研究室はひどいありさまだ」と彼は言う。「前の掃除係は二十年前に死んだ。お前でいい」。彼はあなたの横に掃除用のブラシを落とし、あなたの襟に職員の札をとめる。亡霊たちがブラシをあなたの手に持たせる。「扉からはじめろ。しみ一つ残すな」。",
+          "あなたは自分で腕を動かせない。亡霊たちが代わりに動かす。冷たい手があなたの手を押し、ブラシが石の上を行ったり来たりする。亡霊たちはあなたをひざをついたまま床の上で引きずり、一列ずつ進ませる。あなたが前に倒れると、また起こす。カニロッカはあなたの後ろを歩き、みがき残した場所を指さす。亡霊たちはあなたにそこをもう一度みがかせる。ウクラマトは扉のところで別の亡霊たちに押さえられている。あなたは一晩じゅう研究室の床をみがき、カニロッカは秘密を守り続ける。"
+        ]
+      },
+      "de": {
+        "title": "Die neue Putzkraft",
+        "reason": "Kanilokkas Geister ließen dich seinen Laborboden schrubben",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, mit Wuk Lamat in der verfallenen Forschungsstation Yuweyawata. Du hast die Tiergehege hinter dir und das Hauptlabor der Station erreicht. Sein alter Leiter, Forschungsleiter Kanilokka, hat hier grausame Versuche an den Leuten des Dorfes gemacht. Er ist tot, aber er ist nicht gegangen. Er geht noch immer durch das Labor und gibt den Geistern seiner Arbeiter Befehle. Wenn du verlierst, behält sein Labor seine Geheimnisse."
+        ],
+        "defeat": [
+          "Kanilokka hebt die Hände, und die Geister der Station erheben sich um dich. Sie packen deine Arme und Beine mit kalten Händen. Kanilokkas Zauber brennen durch deine Rüstung. Die Geister ziehen dich auf den Steinboden und halten dich dort fest.",
+          "Kanilokka betrachtet den Boden um dich herum. Er ist voller Staub und alter Flecken. „Dieses Labor ist eine Schande“, sagt er. „Die letzte Putzkraft ist vor zwanzig Jahren gestorben. Du wirst genügen.“ Er lässt eine Scheuerbürste neben dich fallen und steckt dir ein Arbeiterabzeichen an den Kragen. Die Geister legen dir die Bürste in die Hände. „Fang an der Tür an. Ich erwarte, dass er blitzblank ist.“",
+          "Du kannst deine Arme nicht selbst bewegen. Die Geister bewegen sie für dich. Ihre kalten Hände schieben deine, und die Bürste fährt über die Steine hin und her. Sie schleifen dich auf den Knien über den Boden, Reihe um Reihe. Wenn du nach vorn sinkst, heben sie dich wieder hoch. Kanilokka geht hinter dir und zeigt auf Stellen, die du übersehen hast, und die Geister lassen dich sie noch einmal schrubben. Wuk Lamat wird an der Tür von weiteren Geistern festgehalten. Du schrubbst die ganze Nacht den Laborboden, und Kanilokka behält seine Geheimnisse."
+        ]
+      },
+      "fr": {
+        "title": "La nouvelle femme de ménage",
+        "reason": "Les fantômes de Kanilokka vous ont fait frotter le sol",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, dans le centre de recherche en ruine de Yuweyawata avec Wuk Lamat. Vous avez passé les enclos et atteint le laboratoire principal du centre. Son ancien directeur, Kanilokka, a fait ici des expériences cruelles sur les gens du village. Il est mort, mais il n'est pas parti. Il marche toujours dans le laboratoire et donne des ordres aux fantômes de ses employés. Si vous perdez, son laboratoire garde ses secrets."
+        ],
+        "defeat": [
+          "Kanilokka lève les mains, et les fantômes du centre se dressent autour de vous. Ils saisissent vos bras et vos jambes de leurs mains froides. Les sorts de Kanilokka brûlent à travers votre armure. Les fantômes vous tirent au sol et vous y maintiennent.",
+          "Kanilokka regarde le sol autour de vous. Il est couvert de poussière et de vieilles taches. « Ce laboratoire est une honte, dit-il. La dernière femme de ménage est morte il y a vingt ans. Vous ferez l'affaire. » Il laisse tomber une brosse à récurer à côté de vous et épingle un badge d'employée à votre col. Les fantômes vous mettent la brosse dans les mains. « Commencez par la porte. Je le veux impeccable. »",
+          "Vous ne pouvez pas bouger les bras toute seule. Les fantômes les bougent pour vous. Leurs mains froides poussent les vôtres, et la brosse va et vient sur les pierres. Ils vous traînent à genoux sur le sol, rangée après rangée. Quand vous basculez en avant, ils vous redressent. Kanilokka marche derrière vous et montre les endroits oubliés, et les fantômes vous les font frotter encore. Wuk Lamat est retenue à la porte par d'autres fantômes. Vous frottez le sol du laboratoire toute la nuit, et Kanilokka garde ses secrets."
+        ]
+      },
+      "zh": {
+        "title": "新来的清洁工",
+        "reason": "卡尼洛喀站长让你擦实验室的地板，他的亡灵们握着你的手推刷子",
+        "background": [
+          "你是光之战士，世界的英雄，正和乌克·拉玛特在已成废墟的玉韦亚瓦塔研究站里。你过了兽栏，来到研究站的主实验室。从前的站长卡尼洛喀在这里对村里的人做过残忍的实验。他已经死了，却没有离开。他还在实验室里走来走去，对着工作人员的亡灵发号施令。你要是输了，他的实验室就会守住它的秘密。"
+        ],
+        "defeat": [
+          "卡尼洛喀举起双手，研究站里的亡灵们在你周围冒了出来。它们用冰冷的手抓住你的胳膊和腿。卡尼洛喀的咒语烧穿了你的盔甲。亡灵们把你拉倒在石头地上，按住不放。",
+          "卡尼洛喀看着你周围的地板。上面全是灰尘和陈年的污渍。“这间实验室真是丢人，”他说，“上一个清洁工二十年前就死了。你来干正合适。”他把一把刷子丢在你身边，在你的衣领上别了一个工作人员的徽章。亡灵们把刷子塞进你手里。“从门口开始擦。我要它一尘不染。”",
+          "你自己动不了胳膊。亡灵们替你动。它们冰冷的手推着你的手，刷子在石板上来回地刷。它们让你跪着，在地上一排一排地拖着你往前挪。你往前一栽，它们就把你扶起来。卡尼洛喀跟在你身后，指着你漏掉的地方，亡灵们就让你再擦一遍。乌克·拉玛特被更多的亡灵拦在门口。你擦了一整夜实验室的地板，卡尼洛喀守住了他的秘密。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483748
+    ],
+    "note": "Warrior of Light; Yuweyawata Field Station, last boss Lunipyati; Wuk Lamat",
+    "text": {
+      "en": {
+        "title": "Washed Like a Cub",
+        "reason": "Lunipyati washed you with its tongue all night like a cub",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the end of the research station of Yuweyawata with Wuk Lamat. You have passed the pens and the laboratory and reached the cave behind the station. Lunipyati lives here, a huge beast with a mane of stone. Long ago the station took its cubs away, and it has waited in the cave ever since. It attacks anyone who comes in. If you lose, you will never learn what happened here."
+        ],
+        "defeat": [
+          "Lunipyati roars, and stones fall from the roof of the cave. It leaps at you and knocks you down with one paw. You roll away, and its other paw catches you. It presses you flat on the cave floor. Its weight is too much, and you stop moving.",
+          "Lunipyati brings its huge head down and sniffs you. Something changes in its eyes. It makes a low sound, the sound a mother makes to a cub. Then it starts to wash you with its tongue, the way it once washed its young. The tongue is rough and wet and as wide as your back. It licks your face and your hair stands up in wet spikes.",
+          "When you try to crawl away, it pulls you back with its paw and goes on. It washes your arms, your back, your boots. It turns you over to wash the other side. Your hair is soaked and sticky. Every time you push at its nose, it makes the low sound again and holds you tighter. It washes you all night. Wuk Lamat comes near, and it growls at her until she steps back. In the morning Lunipyati lies down around you and sleeps, keeping its new cub close, and will not let you go."
+        ]
+      },
+      "ja": {
+        "title": "子どものように洗われて",
+        "reason": "ルニピャティはあなたを押さえつけ、一晩じゅう子どものようにざらざらの舌でなめ洗った",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。ウクラマトとともに、研究所ユウェヤーワータの奥にいる。獣舎と研究室を越え、研究所の裏の洞窟に着いた。ここには、石のたてがみを持つ巨大な獣ルニピャティが住んでいる。昔、研究所はその子どもたちを連れ去った。それ以来、ルニピャティは洞窟で待ち続けている。入ってくる者には誰にでも襲いかかる。負ければ、ここで何があったのかを知ることはできない。"
+        ],
+        "defeat": [
+          "ルニピャティがほえると、洞窟の天井から石が落ちてくる。あなたに飛びかかり、前足一本で打ち倒す。あなたは転がって逃げるが、もう一方の前足につかまる。洞窟の床にべったり押さえつけられる。重すぎて、あなたは動けなくなる。",
+          "ルニピャティが巨大な頭を下ろし、あなたのにおいをかぐ。その目の中で何かが変わる。低い声を出す。母親が子どもにかける声だ。それから、かつて子どもたちを洗ったように、舌であなたを洗いはじめる。舌はざらざらしていて、ぬれていて、あなたの背中ほども広い。顔をなめられ、あなたの髪はぬれてとがったたばになって立つ。",
+          "あなたがはって逃げようとすると、前足で引きもどして続ける。腕を、背中を、ブーツを洗う。反対側を洗うために、あなたをひっくり返す。髪はびしょぬれで、べたべたする。あなたが鼻を押しのけるたびに、また低い声を出し、もっと強く抱えこむ。一晩じゅうあなたを洗う。ウクラマトが近づくと、ルニピャティはうなり、彼女は下がるしかない。朝になると、ルニピャティはあなたを囲むように寝そべり、新しい子どもをそばに置いて眠る。あなたを放そうとはしない。"
+        ]
+      },
+      "de": {
+        "title": "Gewaschen wie ein Junges",
+        "reason": "Lunipyati wusch dich die ganze Nacht mit der Zunge wie ein Junges",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, mit Wuk Lamat am Ende der Forschungsstation Yuweyawata. Du hast die Gehege und das Labor hinter dir und die Höhle hinter der Station erreicht. Hier lebt Lunipyati, ein riesiges Tier mit einer Mähne aus Stein. Vor langer Zeit hat die Station ihm seine Jungen weggenommen, und seitdem wartet es in der Höhle. Es greift jeden an, der hereinkommt. Wenn du verlierst, erfährst du nie, was hier geschehen ist."
+        ],
+        "defeat": [
+          "Lunipyati brüllt, und Steine fallen von der Höhlendecke. Es springt dich an und wirft dich mit einer Pranke um. Du rollst weg, und seine andere Pranke erwischt dich. Es drückt dich flach auf den Höhlenboden. Sein Gewicht ist zu groß, und du hörst auf, dich zu bewegen.",
+          "Lunipyati senkt seinen riesigen Kopf und beschnuppert dich. Etwas in seinen Augen verändert sich. Es macht einen tiefen Laut, den Laut, den eine Mutter für ihr Junges macht. Dann beginnt es, dich mit der Zunge zu waschen, so wie es einst seine Jungen wusch. Die Zunge ist rau und nass und so breit wie dein Rücken. Sie leckt dir übers Gesicht, und deine Haare stehen in nassen Spitzen ab.",
+          "Wenn du wegkriechen willst, zieht es dich mit der Pranke zurück und macht weiter. Es wäscht deine Arme, deinen Rücken, deine Stiefel. Es dreht dich um, um die andere Seite zu waschen. Deine Haare sind durchnässt und klebrig. Jedes Mal, wenn du gegen seine Nase drückst, macht es wieder den tiefen Laut und hält dich fester. Es wäscht dich die ganze Nacht. Wuk Lamat kommt näher, und es knurrt sie an, bis sie zurückweicht. Am Morgen legt sich Lunipyati um dich herum und schläft, sein neues Junges dicht bei sich, und lässt dich nicht gehen."
+        ]
+      },
+      "fr": {
+        "title": "Lavée comme un petit",
+        "reason": "Lunipyati vous a lavée de sa langue toute la nuit, comme un petit",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au bout du centre de recherche de Yuweyawata avec Wuk Lamat. Vous avez passé les enclos et le laboratoire et atteint la grotte derrière le centre. Ici vit Lunipyati, une bête énorme à la crinière de pierre. Il y a longtemps, le centre lui a enlevé ses petits, et depuis elle attend dans la grotte. Elle attaque quiconque entre. Si vous perdez, vous ne saurez jamais ce qui s'est passé ici."
+        ],
+        "defeat": [
+          "Lunipyati rugit, et des pierres tombent du plafond de la grotte. Elle bondit sur vous et vous renverse d'une patte. Vous roulez de côté, et son autre patte vous attrape. Elle vous écrase à plat sur le sol de la grotte. Son poids est trop grand, et vous cessez de bouger.",
+          "Lunipyati baisse son énorme tête et vous renifle. Quelque chose change dans ses yeux. Elle émet un son grave, le son qu'une mère fait pour son petit. Puis elle se met à vous laver avec sa langue, comme elle lavait autrefois ses petits. La langue est rêche, mouillée et aussi large que votre dos. Elle vous lèche le visage, et vos cheveux se dressent en mèches mouillées.",
+          "Quand vous essayez de ramper plus loin, elle vous ramène de sa patte et continue. Elle lave vos bras, votre dos, vos bottes. Elle vous retourne pour laver l'autre côté. Vos cheveux sont trempés et collants. Chaque fois que vous repoussez son museau, elle émet encore le son grave et vous serre plus fort. Elle vous lave toute la nuit. Wuk Lamat s'approche, et elle gronde jusqu'à ce qu'elle recule. Au matin, Lunipyati se couche en rond autour de vous et dort, gardant son nouveau petit tout près, et ne vous laisse pas partir."
+        ]
+      },
+      "zh": {
+        "title": "像幼崽一样被舔",
+        "reason": "鲁尼皮亚提把你按住，用粗糙的舌头像舔幼崽一样舔了你一整夜",
+        "background": [
+          "你是光之战士，世界的英雄，正和乌克·拉玛特一起走到玉韦亚瓦塔研究站的尽头。你过了兽栏和实验室，来到研究站后面的洞穴。这里住着鲁尼皮亚提，一头长着石头鬃毛的巨兽。很久以前，研究站把它的幼崽抓走了，从那以后它一直在洞里等着。谁进来，它就攻击谁。你要是输了，就永远不会知道这里发生过什么。"
+        ],
+        "defeat": [
+          "鲁尼皮亚提一声咆哮，洞顶上的石头纷纷落下。它扑向你，一爪子把你拍倒。你滚开了，它的另一只爪子又按住了你。它把你压平在洞穴的地上。它太重了，你动不了了。",
+          "鲁尼皮亚提把巨大的脑袋低下来闻你。它眼睛里的神情变了。它发出一声低低的叫声，那是母亲对幼崽发出的声音。然后它开始用舌头给你洗身子，就像它从前给自己的幼崽洗那样。它的舌头又粗又湿，有你的后背那么宽。它舔过你的脸，你的头发湿成一绺一绺地竖了起来。",
+          "你想爬走，它就用爪子把你拖回来，接着舔。它舔你的胳膊，你的背，你的靴子。它把你翻过来，舔另一面。你的头发湿透了，黏糊糊的。你每推一次它的鼻子，它就再发出那声低叫，把你搂得更紧。它舔了你一整夜。乌克·拉玛特一走近，它就冲她低吼，她只好退开。到了早上，鲁尼皮亚提把身子圈在你周围睡下，把它的新幼崽紧紧护在身边，不肯放你走。"
+        ]
+      }
+    }
+  }
+]

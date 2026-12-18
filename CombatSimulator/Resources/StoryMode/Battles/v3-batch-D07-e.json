@@ -1,0 +1,614 @@
+[
+  {
+    "battles": [
+      2147549285
+    ],
+    "note": "Warrior of Light; the Underkeep under Everkeep, first boss gargant",
+    "text": {
+      "en": {
+        "title": "Grazed On",
+        "reason": "The gargant chewed your hair and cloak like grass and spat them out",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. Under the great tower of Alexandria lie the ruins of the old royal castle, and from somewhere deep inside them a strange voice is sending messages. You and your friends have gone down to find out who it is. In the first flooded hall, overgrown with moss and long grass, lives a gargant, a huge, slow insect that eats plants. It knocks down anything that walks through its meadow. If you lose, the voice below goes on unanswered."
+        ],
+        "defeat": [
+          "The gargant is slow, but it is as big as a hut. It rears up and drops its front legs on you. You roll away, and its back legs knock you into the grass. It swings its head and hits you against a broken column. You lie in the long grass and cannot get up.",
+          "The gargant lowers its head and sniffs at you. Its mouth parts move. It takes the end of your cloak and chews it, slowly, the way it chews grass. It pulls more of the cloak in. Then it stops, makes a face, and spits it out, wet and full of holes. It moves on to your hair.",
+          "It chews a mouthful of your hair, thinks about it, and spits it out. It tries again from the other side. It spits that out too. It tries your sleeve, your belt, the strap of your boot. Each time it chews for a while and spits the thing out, wet and sticky. Your hair is a wet tangle full of chewed grass. In the end the gargant decides you are bad grass and walks away to graze in the corner. Your friends find you lying there, wet from head to foot, and must clean you up before you can go on."
+        ]
+      },
+      "ja": {
+        "title": "草の代わり",
+        "reason": "ガルガントはあなたの髪とマントを草のようにかみ、吐き出した",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。アレクサンドリアの大きな塔の下には、古い王城の跡が埋まっている。そのどこか奥深くから、奇妙な声が通信を送ってくる。あなたと仲間たちは、それが誰なのかを確かめるために降りてきた。苔と長い草におおわれた最初の水びたしの広間には、ガルガントが住んでいる。植物を食べる、大きくてのろい虫だ。草地を歩くものは何でも打ち倒す。負ければ、下の声には誰も答えられない。"
+        ],
+        "defeat": [
+          "ガルガントは動きはのろいが、小屋ほどの大きさがある。後ろ脚で立ち上がり、前脚をあなたの上に落とす。あなたは転がってよけるが、後ろ脚に打たれて草の中に倒れる。ガルガントが頭をふり、あなたをこわれた柱にたたきつける。あなたは長い草の中に横たわり、起き上がれない。",
+          "ガルガントが頭を下げ、あなたのにおいをかぐ。口の部分が動く。あなたのマントのはしをくわえ、草をかむようにゆっくりとかむ。マントをもっと引きこむ。それから止まって、いやな顔をし、吐き出す。マントはぬれて穴だらけだ。ガルガントは次にあなたの髪に向かう。",
+          "あなたの髪をひと口かみ、少し考えて、吐き出す。反対側からもう一度試す。それも吐き出す。袖、ベルト、ブーツのひもを試す。そのたびにしばらくかんでから、ぬれてべたべたになったものを吐き出す。あなたの髪は、かんだ草がからまったぬれたかたまりになる。最後にガルガントは、あなたをまずい草だと決めて、隅へ草を食べに行く。仲間たちが見つけたとき、あなたは頭から足までぬれてそこに横たわっている。先へ進む前に、仲間たちはあなたをきれいにしなければならない。"
+        ]
+      },
+      "de": {
+        "title": "Abgegrast",
+        "reason": "Der Gargant kaute deine Haare und deinen Umhang wie Gras",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. Unter dem großen Turm von Alexandria liegen die Ruinen der alten Königsburg, und von irgendwo tief darin sendet eine fremde Stimme Botschaften. Du und deine Freunde seid hinabgestiegen, um herauszufinden, wer es ist. In der ersten überfluteten Halle, überwachsen mit Moos und langem Gras, lebt ein Gargant, ein riesiges, langsames Insekt, das Pflanzen frisst. Es wirft alles um, was durch seine Wiese geht. Wenn du verlierst, bleibt die Stimme unten ohne Antwort."
+        ],
+        "defeat": [
+          "Der Gargant ist langsam, aber so groß wie eine Hütte. Er bäumt sich auf und lässt die Vorderbeine auf dich fallen. Du rollst weg, und seine Hinterbeine werfen dich ins Gras. Er schwingt den Kopf und schlägt dich gegen eine zerbrochene Säule. Du liegst im langen Gras und kannst nicht aufstehen.",
+          "Der Gargant senkt den Kopf und beschnuppert dich. Seine Mundteile bewegen sich. Er nimmt das Ende deines Umhangs und kaut darauf, langsam, so wie er Gras kaut. Er zieht mehr vom Umhang hinein. Dann hält er inne, verzieht das Gesicht und spuckt ihn aus, nass und voller Löcher. Er macht mit deinen Haaren weiter.",
+          "Er kaut einen Mundvoll deiner Haare, denkt nach und spuckt sie aus. Er versucht es von der anderen Seite. Auch das spuckt er aus. Er versucht deinen Ärmel, deinen Gürtel, den Riemen deines Stiefels. Jedes Mal kaut er eine Weile und spuckt das Ding nass und klebrig aus. Deine Haare sind ein nasses Gewirr voller zerkautem Gras. Schließlich entscheidet der Gargant, dass du schlechtes Gras bist, und geht in die Ecke grasen. Deine Freunde finden dich dort liegen, nass von Kopf bis Fuß, und müssen dich säubern, bevor ihr weitergehen könnt."
+        ]
+      },
+      "fr": {
+        "title": "Broutée",
+        "reason": "Le gargant a mâché vos cheveux et votre cape comme de l'herbe",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. Sous la grande tour d'Alexandrie se trouvent les ruines de l'ancien château royal, et quelque part tout au fond, une voix étrange envoie des messages. Vos amis et vous êtes descendus pour découvrir qui c'est. Dans la première salle inondée, envahie de mousse et de hautes herbes, vit un gargant, un énorme insecte lent qui mange les plantes. Il renverse tout ce qui traverse sa prairie. Si vous perdez, la voix d'en bas reste sans réponse."
+        ],
+        "defeat": [
+          "Le gargant est lent, mais il est aussi grand qu'une cabane. Il se cabre et laisse retomber ses pattes avant sur vous. Vous roulez de côté, et ses pattes arrière vous renversent dans l'herbe. Il balance la tête et vous frappe contre une colonne brisée. Vous êtes étendue dans les hautes herbes et ne pouvez pas vous relever.",
+          "Le gargant baisse la tête et vous renifle. Les pièces de sa bouche bougent. Il prend le bout de votre cape et le mâche, lentement, comme il mâche l'herbe. Il en tire davantage. Puis il s'arrête, fait la grimace et la recrache, mouillée et pleine de trous. Il passe à vos cheveux.",
+          "Il mâche une bouchée de vos cheveux, réfléchit et la recrache. Il réessaie de l'autre côté. Il recrache aussi. Il essaie votre manche, votre ceinture, la sangle de votre botte. Chaque fois, il mâche un moment et recrache la chose, mouillée et collante. Vos cheveux sont un enchevêtrement mouillé plein d'herbe mâchée. À la fin, le gargant décide que vous êtes de la mauvaise herbe et va brouter dans le coin. Vos amis vous trouvent étendue là, mouillée de la tête aux pieds, et doivent vous nettoyer avant de continuer."
+        ]
+      },
+      "zh": {
+        "title": "被当成了草",
+        "reason": "高康特把你的头发和披风当草嚼，嚼了又吐出来",
+        "background": [
+          "你是光之战士，世界的英雄。亚历山德里亚的大塔底下埋着古老王城的遗迹，有一个奇怪的声音正从遗迹深处的某个地方发出讯息。你和同伴们下去查明是谁。第一座积水的大厅里长满了青苔和长草，住着一只高康特，一种又大又慢、吃植物的虫子。谁走进它的草地，它就把谁撞倒。你要是输了，下面那个声音就没人去回应。"
+        ],
+        "defeat": [
+          "高康特动作很慢，可是有一间小屋那么大。它抬起前身，把两条前腿砸在你身上。你滚开了，它的后腿又把你踢进草丛里。它一甩头，把你撞在一根断掉的石柱上。你躺在长草里，站不起来了。",
+          "高康特低下头闻你。它的口器动了动。它咬住你披风的一角，慢慢地嚼，就像嚼草一样。它又把更多的披风扯进嘴里。然后它停下来，露出嫌弃的样子，把披风吐了出来，披风湿透了，全是洞。它又去嚼你的头发。",
+          "它嚼了一口你的头发，想了想，吐了出来。它换到另一边再嚼，又吐了出来。它试了你的袖子、你的腰带、你的靴带。每一样它都嚼上一会儿，再吐出来，湿乎乎黏糊糊的。你的头发成了一团湿乱的毛，里面夹着嚼碎的草。最后高康特认定你是难吃的草，走到角落里吃草去了。同伴们找到你的时候，你从头到脚湿淋淋地躺在那里，他们得先把你收拾干净，才能继续往前走。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614821
+    ],
+    "note": "Warrior of Light; the Underkeep, second boss soldier S0",
+    "text": {
+      "en": {
+        "title": "On Patrol",
+        "reason": "Soldier S0 chained you to its arm and dragged you on patrol",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, in the ruins under the great tower of Alexandria. You have passed the gargant's meadow and reached the old castle's guard halls. Soldier S0 still walks here, a guard machine of the old kingdom. It has walked the same patrol route for hundreds of years, and nobody has told it that the kingdom is gone. It arrests anyone it finds. If you lose, the strange voice below goes on unanswered."
+        ],
+        "defeat": [
+          "Soldier S0 fires bolts of light from its arm and moves like a trained guard. You get one hit in. It answers with three. Its shield hits your face, and its boot sweeps your legs. You fall on the cold floor of the guard hall.",
+          "Soldier S0 kneels and fastens a metal cuff around your wrist. The other end of the chain is fixed to its own arm. “Intruder detained,” it says. “Returning to patrol.” It stands up and starts walking. You are pulled across the floor behind it, on your side, then on your back.",
+          "Soldier S0 walks its patrol route exactly as it has for hundreds of years. Down the long hall, through the gate, up the stairs, along the wall, down the stairs again. It never changes its speed. On the stairs your knees knock on every step. At each corner it stops, looks around, says “All clear,” and walks on. It does the route again, and again. Your friends find the trail your armor has scratched in the dust and follow it around in circles. At midnight Soldier S0 is still walking, and you are still behind it."
+        ]
+      },
+      "ja": {
+        "title": "巡回",
+        "reason": "ソルジャーS0はあなたを自分の腕に鎖でつなぎ、何時間も巡回路を引きずり回した",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。アレクサンドリアの大きな塔の下の遺跡にいる。ガルガントの草地を越え、古い城の衛兵の広間に着いた。ここでは今も、古い王国の警備機械ソルジャーS0が歩いている。何百年も同じ巡回路を歩いてきて、王国がもうないことを誰からも聞かされていない。見つけた者は誰でも捕まえる。負ければ、下の奇妙な声には誰も答えられない。"
+        ],
+        "defeat": [
+          "ソルジャーS0は腕から光の弾を撃ち、訓練された衛兵のように動く。あなたは一撃入れる。相手は三撃で返す。盾があなたの顔を打ち、ブーツがあなたの脚を払う。あなたは衛兵の広間の冷たい床に倒れる。",
+          "ソルジャーS0がひざをつき、あなたの手首に金属の輪をはめる。鎖のもう一方の端は、自分の腕につながっている。「侵入者を拘束」と言う。「巡回にもどる」。立ち上がって歩きはじめる。あなたはその後ろで、横向きに、それからあおむけに、床の上を引きずられていく。",
+          "ソルジャーS0は、何百年もそうしてきたとおりに、巡回路を正確に歩く。長い廊下を進み、門をくぐり、階段を上り、壁ぞいに歩き、また階段を下りる。速さは一度も変わらない。階段では、あなたのひざが一段ごとにぶつかる。角に来るたびに止まり、あたりを見回して「異常なし」と言い、また歩く。同じ道を何度も、何度も回る。仲間たちは、あなたの鎧がほこりの上にひっかいた跡を見つけ、それを追って同じところをぐるぐる回る。真夜中になっても、ソルジャーS0はまだ歩いていて、あなたはまだその後ろにいる。"
+        ]
+      },
+      "de": {
+        "title": "Auf Streife",
+        "reason": "Soldat S0 kettete dich an seinen Arm und schleifte dich auf Streife",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, in den Ruinen unter dem großen Turm von Alexandria. Du hast die Wiese des Gargant hinter dir und die Wachhallen der alten Burg erreicht. Hier geht noch Soldat S0 umher, eine Wachmaschine des alten Königreichs. Er geht seit Hunderten von Jahren dieselbe Streife, und niemand hat ihm gesagt, dass das Königreich nicht mehr besteht. Er verhaftet jeden, den er findet. Wenn du verlierst, bleibt die fremde Stimme unten ohne Antwort."
+        ],
+        "defeat": [
+          "Soldat S0 feuert Lichtbolzen aus seinem Arm und bewegt sich wie eine geschulte Wache. Du landest einen Treffer. Er antwortet mit drei. Sein Schild trifft dein Gesicht, sein Stiefel fegt deine Beine weg. Du fällst auf den kalten Boden der Wachhalle.",
+          "Soldat S0 kniet sich hin und legt dir eine Metallschelle ums Handgelenk. Das andere Ende der Kette ist an seinem eigenen Arm befestigt. „Eindringling festgenommen“, sagt er. „Kehre zur Streife zurück.“ Er steht auf und geht los. Du wirst hinter ihm über den Boden gezogen, auf der Seite, dann auf dem Rücken.",
+          "Soldat S0 geht seine Streife genau so, wie er es seit Hunderten von Jahren tut. Die lange Halle hinab, durch das Tor, die Treppe hinauf, an der Mauer entlang, die Treppe wieder hinunter. Er ändert nie sein Tempo. Auf der Treppe schlagen deine Knie an jede Stufe. An jeder Ecke hält er an, sieht sich um, sagt „Alles ruhig“ und geht weiter. Er geht die Runde wieder und wieder. Deine Freunde finden die Spur, die deine Rüstung in den Staub gekratzt hat, und folgen ihr im Kreis. Um Mitternacht geht Soldat S0 noch immer, und du bist noch immer hinter ihm."
+        ]
+      },
+      "fr": {
+        "title": "En patrouille",
+        "reason": "La soldate S0 vous a enchaînée et traînée le long de sa ronde",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, dans les ruines sous la grande tour d'Alexandrie. Vous avez passé la prairie du gargant et atteint les salles de garde du vieux château. La soldate S0 y marche encore, une machine de garde de l'ancien royaume. Elle fait la même ronde depuis des centaines d'années, et personne ne lui a dit que le royaume n'existe plus. Elle arrête tous ceux qu'elle trouve. Si vous perdez, la voix étrange d'en bas reste sans réponse."
+        ],
+        "defeat": [
+          "La soldate S0 tire des traits de lumière de son bras et bouge comme une garde entraînée. Vous placez un coup. Elle en rend trois. Son bouclier vous frappe au visage, et sa botte vous fauche les jambes. Vous tombez sur le sol froid de la salle de garde.",
+          "La soldate S0 s'agenouille et vous passe un bracelet de métal au poignet. L'autre bout de la chaîne est fixé à son propre bras. « Intruse détenue, dit-elle. Reprise de la patrouille. » Elle se relève et se met à marcher. Vous êtes tirée sur le sol derrière elle, sur le côté, puis sur le dos.",
+          "La soldate S0 fait sa ronde exactement comme depuis des centaines d'années. Le long couloir, la porte, l'escalier, le long du mur, l'escalier de nouveau. Elle ne change jamais d'allure. Dans l'escalier, vos genoux heurtent chaque marche. À chaque angle, elle s'arrête, regarde autour d'elle, dit « Rien à signaler » et repart. Elle refait la ronde, encore et encore. Vos amis trouvent la trace que votre armure a grattée dans la poussière et la suivent en rond. À minuit, la soldate S0 marche toujours, et vous êtes toujours derrière elle."
+        ]
+      },
+      "zh": {
+        "title": "巡逻",
+        "reason": "士兵S0用锁链把你拴在自己胳膊上，拖着你沿巡逻路线走了好几个小时",
+        "background": [
+          "你是光之战士，世界的英雄，正在亚历山德里亚大塔底下的遗迹里。你过了高康特的草地，来到古城的卫兵大厅。士兵S0还在这里巡逻，它是古王国的一台警卫机械。它几百年来一直走同一条巡逻路线，没有人告诉过它王国早就不在了。它发现谁，就逮捕谁。你要是输了，下面那个奇怪的声音就没人去回应。"
+        ],
+        "defeat": [
+          "士兵S0从胳膊上射出光弹，动作像一个训练有素的卫兵。你打中它一下，它就回你三下。它的盾牌砸在你脸上，它的靴子扫倒了你的腿。你倒在卫兵大厅冰冷的地板上。",
+          "士兵S0跪下来，在你的手腕上扣了一个金属铐子。锁链的另一头拴在它自己的胳膊上。“入侵者已拘押，”它说，“恢复巡逻。”它站起身，开始走。你被它拖在身后，在地上滑着，先是侧着，后来是仰着。",
+          "士兵S0走着它的巡逻路线，跟几百年来一模一样。走过长长的走廊，穿过大门，走上楼梯，沿着城墙走，再走下楼梯。它的速度从来不变。上下楼梯的时候，你的膝盖磕在每一级台阶上。每到一个拐角，它就停下来，四下看看，说一声“一切正常”，再接着走。它走完一圈又一圈。同伴们找到了你的盔甲在灰尘上划出的痕迹，跟着痕迹兜圈子。到了半夜，士兵S0还在走，你还在它身后。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483749
+    ],
+    "note": "Warrior of Light; the Underkeep, last boss Valia Pira, castle defense obelisk",
+    "text": {
+      "en": {
+        "title": "Bricked In",
+        "reason": "Valia Pira walled you up inside the castle wall",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, at the bottom of the ruins under Alexandria's great tower. You have passed the meadow and the guard halls and reached the old throne room. The strange voice comes from below its floor. The room is guarded by Valia Pira, a tall pillar machine that the old kingdom built to defend the castle. It can move the stones of the walls as if they were alive. If you lose, the voice below goes on unanswered."
+        ],
+        "defeat": [
+          "Valia Pira hums, and the floor stones rise and fall like waves. Beams of light shoot from its sides. Blocks fly out of the walls and fly at you. One hits your back. Another hits your legs. You fall in a corner of the throne room and cannot rise.",
+          "Valia Pira turns toward you. The wall behind you opens, block by block, into a narrow gap. Stones push you into the gap until your back is against the old wall inside. Then the blocks come back. One sets itself in front of your feet. One in front of your knees. One in front of your waist. Valia Pira lays them like a mason, one row after another, closer and closer to your face.",
+          "When it reaches your head, it leaves one gap open, as wide as two fingers, in front of your eyes. Through it you can see the throne room. The rest of you is inside the castle wall, standing, with stone pressed close on every side. Valia Pira hums and turns back to the middle of the room. Your friends come in and do not see you. They walk past the wall, and you cannot call loud enough through the stone. They go back up to look for you, and the voice below goes on unanswered."
+        ]
+      },
+      "ja": {
+        "title": "壁の中",
+        "reason": "ヴァリア・ピラはあなたのまわりに石を積み、城の壁の中に閉じこめた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。アレクサンドリアの大きな塔の下の遺跡の、いちばん底にいる。草地と衛兵の広間を越え、古い玉座の間に着いた。奇妙な声は、この床の下から聞こえてくる。部屋を守っているのはヴァリア・ピラだ。古い王国が城を守るために造った、背の高い柱の機械だ。壁の石を、生きているもののように動かすことができる。負ければ、下の声には誰も答えられない。"
+        ],
+        "defeat": [
+          "ヴァリア・ピラがうなると、床の石が波のように上がっては下がる。両脇から光の線が放たれる。壁から石のかたまりが飛び出し、あなたに向かってくる。一つが背中に当たる。別の一つが脚に当たる。あなたは玉座の間の隅に倒れ、起き上がれない。",
+          "ヴァリア・ピラがあなたのほうを向く。あなたの後ろの壁が、石一つずつ開いて、せまいすき間になる。石があなたをすき間に押しこみ、背中が中の古い壁に当たる。それから石がもどってくる。一つがあなたの足の前におさまる。一つがひざの前に。一つが腰の前に。ヴァリア・ピラは石工のように、一段ずつ積んでいく。だんだんあなたの顔に近づいてくる。",
+          "頭の高さまで来ると、目の前に指二本分の幅のすき間を一つだけ残す。そこから玉座の間が見える。あなたの体の残りは城の壁の中にあり、立ったまま、四方から石に押しつけられている。ヴァリア・ピラはうなり、部屋の真ん中へもどる。仲間たちが入ってくるが、あなたに気づかない。壁の前を通りすぎていく。石ごしでは、あなたの声はとどかない。仲間たちはあなたを探しに上へもどっていき、下の声には誰も答えない。"
+        ]
+      },
+      "de": {
+        "title": "Eingemauert",
+        "reason": "Der Mechalith mauerte dich in die Burgmauer ein",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, am Grund der Ruinen unter Alexandrias großem Turm. Du hast die Wiese und die Wachhallen hinter dir und den alten Thronsaal erreicht. Die fremde Stimme kommt von unter seinem Boden. Den Saal bewacht der Mechalith, eine hohe Säulenmaschine, die das alte Königreich zur Verteidigung der Burg gebaut hat. Er kann die Steine der Wände bewegen, als wären sie lebendig. Wenn du verlierst, bleibt die Stimme unten ohne Antwort."
+        ],
+        "defeat": [
+          "Der Mechalith summt, und die Bodensteine heben und senken sich wie Wellen. Lichtstrahlen schießen aus seinen Seiten. Blöcke fliegen aus den Wänden auf dich zu. Einer trifft deinen Rücken. Ein anderer deine Beine. Du fällst in einer Ecke des Thronsaals und kannst nicht aufstehen.",
+          "Der Mechalith wendet sich dir zu. Die Wand hinter dir öffnet sich Block für Block zu einem schmalen Spalt. Steine schieben dich in den Spalt, bis dein Rücken an der alten Mauer dahinter liegt. Dann kommen die Blöcke zurück. Einer setzt sich vor deine Füße. Einer vor deine Knie. Einer vor deine Hüfte. Der Mechalith setzt sie wie ein Maurer, eine Reihe nach der anderen, immer näher an dein Gesicht.",
+          "Als er deinen Kopf erreicht, lässt er vor deinen Augen einen Spalt offen, zwei Finger breit. Durch ihn siehst du den Thronsaal. Der Rest von dir steckt in der Burgmauer, stehend, mit Stein dicht an jeder Seite. Der Mechalith summt und kehrt in die Mitte des Saals zurück. Deine Freunde kommen herein und sehen dich nicht. Sie gehen an der Mauer vorbei, und du kannst durch den Stein nicht laut genug rufen. Sie gehen wieder hinauf, um dich zu suchen, und die Stimme unten bleibt ohne Antwort."
+        ]
+      },
+      "fr": {
+        "title": "Emmurée",
+        "reason": "L'Obélisk vous a emmurée dans la muraille du château",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, au fond des ruines sous la grande tour d'Alexandrie. Vous avez passé la prairie et les salles de garde et atteint l'ancienne salle du trône. La voix étrange vient de sous son sol. La salle est gardée par l'Obélisk, une haute machine en forme de pilier que l'ancien royaume a construite pour défendre le château. Il peut déplacer les pierres des murs comme si elles étaient vivantes. Si vous perdez, la voix d'en bas reste sans réponse."
+        ],
+        "defeat": [
+          "L'Obélisk bourdonne, et les dalles du sol montent et descendent comme des vagues. Des rayons de lumière jaillissent de ses flancs. Des blocs sortent des murs et volent vers vous. L'un frappe votre dos. Un autre vos jambes. Vous tombez dans un coin de la salle du trône et ne pouvez pas vous relever.",
+          "L'Obélisk se tourne vers vous. Le mur derrière vous s'ouvre, bloc après bloc, en une fente étroite. Des pierres vous poussent dans la fente jusqu'à ce que votre dos touche le vieux mur à l'intérieur. Puis les blocs reviennent. L'un se pose devant vos pieds. Un autre devant vos genoux. Un autre devant votre taille. L'Obélisk les pose comme un maçon, une rangée après l'autre, de plus en plus près de votre visage.",
+          "Quand il arrive à votre tête, il laisse une seule fente ouverte, large de deux doigts, devant vos yeux. Par elle, vous voyez la salle du trône. Le reste de votre corps est dans la muraille du château, debout, la pierre serrée de tous les côtés. L'Obélisk bourdonne et retourne au milieu de la salle. Vos amis entrent et ne vous voient pas. Ils passent devant le mur, et vous ne pouvez pas crier assez fort à travers la pierre. Ils remontent pour vous chercher, et la voix d'en bas reste sans réponse."
+        ]
+      },
+      "zh": {
+        "title": "砌进墙里",
+        "reason": "灵变柱在你四周砌起石墙，把你封在了城墙里面",
+        "background": [
+          "你是光之战士，世界的英雄，现在你到了亚历山德里亚大塔底下遗迹的最深处。你过了草地和卫兵大厅，来到古老的王座大厅。那个奇怪的声音就是从这里的地板下面传出来的。守着大厅的是灵变柱，一台古王国为了守卫城堡而造的高大石柱机械。它能让墙上的石块像活的一样移动。你要是输了，下面那个声音就没人去回应。"
+        ],
+        "defeat": [
+          "灵变柱嗡嗡作响，地上的石板像波浪一样起伏。光束从它两侧射出。石块从墙里飞出来，朝你砸过来。一块砸在你背上。另一块砸在你腿上。你倒在王座大厅的一个角落里，站不起来了。",
+          "灵变柱转向你。你身后的墙一块一块地打开，露出一道窄窄的缝。石块把你推进缝里，直到你的背贴上里面的旧墙。然后石块又回来了。一块落在你脚前。一块落在你膝盖前。一块落在你腰前。灵变柱像泥瓦匠一样，一层一层地砌，离你的脸越来越近。",
+          "砌到你头的位置，它在你眼睛前面留了一道两指宽的缝。透过这道缝，你能看见王座大厅。你身体的其余部分都在城墙里，站着，四面的石头紧紧贴着你。灵变柱嗡嗡响着，回到大厅中央。同伴们走进来，没有看见你。他们从墙前走过去，隔着石头，你喊不出足够大的声音。他们回到上面去找你，下面那个声音还是没人回应。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549286
+    ],
+    "note": "Warrior of Light; the Meso Terminal, first boss memory of a chirurgeon general",
+    "text": {
+      "en": {
+        "title": "Bandaged",
+        "reason": "A doctor's memory wrapped you in bandages from head to foot",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. The lights of Alexandria's land of memories have gone dark, and at its center stands the Meso Terminal, a great tower where the memories of the dead are kept. The man who calls himself the maker of mankind's future waits at its top. You are climbing to face him. On the first floor, the memory of a chief army doctor still works, treating soldiers who are no longer there. If you lose, his crimes go on."
+        ],
+        "defeat": [
+          "The chirurgeon general's memory moves between beds of light and throws bottles and needles at you. Its machines spray clouds that make you dizzy. A cart of instruments rolls into you and knocks you down. You lie among the empty beds and cannot rise.",
+          "The memory stands over you and looks at you closely. “Wounded,” it says. “Many wounds. Bandages.” It takes a roll of white cloth from its cart and starts to wrap you. It starts at your feet. It wraps your ankles together. Then your legs, round and round, tightly. Then your hands, held flat to your sides. It works fast, the way it once worked on a battlefield with many wounded waiting.",
+          "It wraps your body, your shoulders and your neck. It uses roll after roll. It wraps your head and leaves only small holes for your nose and your eyes. When it finishes, you are white from head to foot and cannot move a finger. The memory lifts you onto a bed of light, writes something on a card, and hangs it from your toe. “Next patient,” it calls, and turns away to an empty bed. You lie there wrapped, and your friends must climb the tower without you."
+        ]
+      },
+      "ja": {
+        "title": "包帯",
+        "reason": "医療長の記憶はあなたを頭から足まで包帯で巻き、次の患者を呼んだ",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。アレクサンドリアの記憶の国の明かりは消え、その中心に死者たちの記憶を収める大きな塔、メインターミナルが立っている。人類の未来の設計者を名のる男が、その頂上で待っている。あなたは彼と対決するために登っている。一階では、軍の医療長の記憶が今も働いている。もういない兵士たちを手当てしているのだ。負ければ、彼の悪事は続く。"
+        ],
+        "defeat": [
+          "医療長の記憶が光の寝台の間を動き回り、あなたに瓶や針を投げつける。機械がめまいのする霧をふき出す。器具をのせた台車が転がってきて、あなたを倒す。あなたは空の寝台の間に倒れ、起き上がれない。",
+          "記憶があなたの上に立ち、近くからじっと見る。「負傷者だ」と言う。「傷が多い。包帯を」。台車から白い布の巻きを取り、あなたを巻きはじめる。足から始める。足首をまとめて巻く。それから脚を、ぐるぐると、きつく。それから両手を、脇にぴったりつけて。かつて多くの負傷者が待つ戦場でそうしたように、すばやく働く。",
+          "体を、肩を、首を巻く。何巻も何巻も使う。頭を巻き、鼻と目のための小さな穴だけを残す。終わったとき、あなたは頭から足まで真っ白で、指一本動かせない。記憶はあなたを光の寝台に持ち上げ、札に何かを書いて、あなたの足の指にぶら下げる。「次の患者」と呼び、空の寝台のほうへ向きを変える。あなたは巻かれたまま横たわり、仲間たちはあなたなしで塔を登るしかない。"
+        ]
+      },
+      "de": {
+        "title": "Verbunden",
+        "reason": "Die Erinnerung eines Arztes wickelte dich ganz in Verbände",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. Die Lichter von Alexandrias Land der Erinnerungen sind erloschen, und in seiner Mitte steht das Meso-System, ein großer Turm, in dem die Erinnerungen der Toten aufbewahrt werden. Der Mann, der sich den Schöpfer der Zukunft der Menschheit nennt, wartet an seiner Spitze. Du steigst hinauf, um ihm entgegenzutreten. Im ersten Stock arbeitet noch die Erinnerung eines obersten Armeearztes und behandelt Soldaten, die nicht mehr da sind. Wenn du verlierst, gehen seine Verbrechen weiter."
+        ],
+        "defeat": [
+          "Die Erinnerung des Feldchirurgen bewegt sich zwischen Betten aus Licht und wirft Flaschen und Nadeln nach dir. Seine Maschinen sprühen Wolken, die dich schwindlig machen. Ein Wagen voller Instrumente rollt in dich hinein und wirft dich um. Du liegst zwischen den leeren Betten und kannst nicht aufstehen.",
+          "Die Erinnerung steht über dir und sieht dich genau an. „Verwundet“, sagt sie. „Viele Wunden. Verbände.“ Sie nimmt eine Rolle weißen Stoff von ihrem Wagen und beginnt, dich einzuwickeln. Sie fängt bei deinen Füßen an. Sie wickelt deine Knöchel zusammen. Dann deine Beine, rundherum, fest. Dann deine Hände, flach an deine Seiten gelegt. Sie arbeitet schnell, so wie sie einst auf einem Schlachtfeld arbeitete, wo viele Verwundete warteten.",
+          "Sie wickelt deinen Körper, deine Schultern und deinen Hals. Sie braucht Rolle um Rolle. Sie wickelt deinen Kopf und lässt nur kleine Löcher für Nase und Augen. Als sie fertig ist, bist du weiß von Kopf bis Fuß und kannst keinen Finger bewegen. Die Erinnerung hebt dich auf ein Bett aus Licht, schreibt etwas auf eine Karte und hängt sie an deinen Zeh. „Der Nächste“, ruft sie und wendet sich einem leeren Bett zu. Du liegst eingewickelt da, und deine Freunde müssen den Turm ohne dich hinaufsteigen."
+        ]
+      },
+      "fr": {
+        "title": "Bandée",
+        "reason": "La mémoire d'un médecin vous a bandée de la tête aux pieds",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. Les lumières du pays des souvenirs d'Alexandrie se sont éteintes, et en son centre se dresse le Mésoterminal, une grande tour où sont gardés les souvenirs des morts. L'homme qui se dit l'architecte de l'avenir de l'humanité attend au sommet. Vous montez pour l'affronter. Au premier étage, la mémoire d'un chef de clinique de l'armée travaille encore, soignant des soldats qui ne sont plus là. Si vous perdez, ses crimes continuent."
+        ],
+        "defeat": [
+          "La mémoire du chef de clinique se déplace entre des lits de lumière et vous lance des flacons et des aiguilles. Ses machines crachent des nuages qui vous donnent le vertige. Un chariot d'instruments roule sur vous et vous renverse. Vous êtes étendue parmi les lits vides et ne pouvez pas vous relever.",
+          "La mémoire se tient au-dessus de vous et vous regarde de près. « Blessée, dit-elle. Beaucoup de blessures. Des bandages. » Elle prend un rouleau de tissu blanc sur son chariot et commence à vous envelopper. Elle commence par vos pieds. Elle attache vos chevilles ensemble. Puis vos jambes, tour après tour, serré. Puis vos mains, posées à plat contre vos flancs. Elle travaille vite, comme autrefois sur un champ de bataille où beaucoup de blessés attendaient.",
+          "Elle enveloppe votre corps, vos épaules et votre cou. Elle utilise rouleau après rouleau. Elle enveloppe votre tête et ne laisse que de petits trous pour le nez et les yeux. Quand elle a fini, vous êtes blanche de la tête aux pieds et ne pouvez pas bouger un doigt. La mémoire vous hisse sur un lit de lumière, écrit quelque chose sur une carte et l'accroche à votre orteil. « Patient suivant », appelle-t-elle, et elle se tourne vers un lit vide. Vous restez là, enveloppée, et vos amis doivent gravir la tour sans vous."
+        ]
+      },
+      "zh": {
+        "title": "缠满绷带",
+        "reason": "医师长的记忆用绷带把你从头缠到脚，然后喊下一个病人",
+        "background": [
+          "你是光之战士，世界的英雄。亚历山德里亚记忆之国的灯光已经熄灭，在它的正中央矗立着中央终端，一座保存死者记忆的高塔。那个自称人类未来设计者的男人就在塔顶等着。你正一路往上爬，要去和他对决。在第一层，一个军队医师长的记忆还在工作，给那些早已不在的士兵治伤。你要是输了，他的罪行就会继续下去。"
+        ],
+        "defeat": [
+          "医师长的记忆在一张张光做的病床之间走来走去，朝你扔药瓶和针。它的机器喷出让人头晕的雾气。一辆装满器械的推车撞过来，把你撞倒了。你躺在空病床之间，站不起来。",
+          "记忆站在你身边，凑近了仔细看你。“伤员，”它说，“伤口很多。绷带。”它从推车上拿起一卷白布，开始给你缠。它从你的脚开始缠。它把你的两只脚踝缠在一起。然后是你的腿，一圈又一圈，缠得紧紧的。然后是你的手，平贴在身体两边。它干得很快，就像从前在战场上、有很多伤员等着的时候那样。",
+          "它缠你的身体，你的肩膀，你的脖子。它用了一卷又一卷。它缠你的头，只给鼻子和眼睛留了几个小洞。缠完了，你从头到脚一片白，连一根手指都动不了。记忆把你抬到一张光做的病床上，在一张卡片上写了些什么，挂在你的脚趾上。“下一个病人，”它喊着，转身走向一张空床。你被缠着躺在那里，同伴们只好丢下你去爬塔。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614822
+    ],
+    "note": "Warrior of Light; the Meso Terminal, second boss, memories of four headsmen (crimson, yellow, blue, green)",
+    "text": {
+      "en": {
+        "title": "Four Headsmen, No Agreement",
+        "reason": "Four headsmen put you on the block and argued all night",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, climbing the Meso Terminal, the tower of memories. You have passed the doctor's ward and reached a hall where Alexandria once punished its criminals. Four memories of executioners still work here, one in crimson, one in yellow, one in blue and one in green. Each was the best headsman of his day, and each is very proud. If you lose, the man at the top of the tower goes on with his crimes."
+        ],
+        "defeat": [
+          "The four headsmen come at you from four sides with four great axes. You block the crimson axe and the yellow one hits your shield. The blue one sweeps your legs, and the green one knocks you flat with the handle. You lie on the stones of the hall and cannot rise.",
+          "The headsmen lift you and lay you over the old wooden block in the middle of the hall. Your neck rests on the worn groove. Then they stop. “I'll do it,” says the crimson one. “I caught her.” “I caught her,” says the yellow one. “My axe is sharper,” says the blue one. “My hand is steadier,” says the green one. They stand around you with their axes and glare at each other.",
+          "The argument goes on. The crimson one says the hood must go over your head first and pulls it on. The yellow one says that is not the custom and pulls it off. The blue one turns you around to face the other way. The green one turns you back. They each measure the swing with their axe over your neck, slowly, and stop to argue about who swung best. You lie on the block with your arms hanging down while they shout. The argument has not ended when the lights of the tower go out for the night."
+        ]
+      },
+      "ja": {
+        "title": "四人の処刑人",
+        "reason": "四人の処刑人の記憶はあなたを台にのせ、誰がやるかで一晩じゅう言い争った",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。記憶の塔メインターミナルを登っている。医療長の病棟を越え、かつてアレクサンドリアが罪人を罰した広間に着いた。ここでは今も、四人の処刑人の記憶が働いている。緋の一人、黄の一人、蒼の一人、翠の一人だ。それぞれがその時代でいちばんの処刑人で、みなとても誇り高い。負ければ、塔の頂上の男は悪事を続ける。"
+        ],
+        "defeat": [
+          "四人の処刑人が、四つの大きな斧を持って四方から向かってくる。緋の斧を防ぐと、黄の斧があなたの盾を打つ。蒼があなたの脚を払い、翠が柄であなたを打ち倒す。あなたは広間の石の上に倒れ、起き上がれない。",
+          "処刑人たちはあなたを持ち上げ、広間の真ん中にある古い木の台にのせる。あなたの首はすり減ったくぼみにのる。そこで彼らは止まる。「おれがやる」と緋の者が言う。「おれが捕まえた」。「おれが捕まえた」と黄の者が言う。「おれの斧のほうが鋭い」と蒼の者が言う。「おれの手のほうが確かだ」と翠の者が言う。四人は斧を持ってあなたのまわりに立ち、にらみ合う。",
+          "言い争いは続く。緋の者が、まず頭に頭巾をかぶせるべきだと言ってかぶせる。黄の者が、それはしきたりではないと言って取る。蒼の者があなたを反対向きにする。翠の者がまたもどす。四人はそれぞれ、あなたの首の上でゆっくりと斧のふりを確かめ、誰のふりがいちばんかで止まって言い争う。あなたは両腕を垂らしたまま台の上に横たわり、彼らは怒鳴り合う。塔の明かりが夜に消えても、言い争いは終わっていない。"
+        ]
+      },
+      "de": {
+        "title": "Vier Henker, keine Einigung",
+        "reason": "Vier Henker legten dich auf den Block und stritten die Nacht lang",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und steigst das Meso-System hinauf, den Turm der Erinnerungen. Du hast die Station des Arztes hinter dir und eine Halle erreicht, in der Alexandria einst seine Verbrecher bestrafte. Vier Erinnerungen von Henkern arbeiten hier noch: einer in Blutrot, einer in Gelb, einer in Blau und einer in Grün. Jeder war der beste Henker seiner Zeit, und jeder ist sehr stolz. Wenn du verlierst, setzt der Mann oben im Turm seine Verbrechen fort."
+        ],
+        "defeat": [
+          "Die vier Henker kommen von vier Seiten mit vier großen Äxten auf dich zu. Du blockst die rote Axt, und die gelbe trifft deinen Schild. Der Blaue fegt deine Beine weg, und der Grüne wirft dich mit dem Stiel flach. Du liegst auf den Steinen der Halle und kannst nicht aufstehen.",
+          "Die Henker heben dich hoch und legen dich über den alten Holzblock in der Mitte der Halle. Dein Hals liegt in der abgenutzten Kerbe. Dann halten sie inne. „Ich mach es“, sagt der Rote. „Ich hab sie gefangen.“ „Ich hab sie gefangen“, sagt der Gelbe. „Meine Axt ist schärfer“, sagt der Blaue. „Meine Hand ist ruhiger“, sagt der Grüne. Sie stehen mit ihren Äxten um dich herum und funkeln einander an.",
+          "Der Streit geht weiter. Der Rote sagt, zuerst müsse die Kapuze über deinen Kopf, und zieht sie dir über. Der Gelbe sagt, das sei nicht Brauch, und zieht sie wieder ab. Der Blaue dreht dich in die andere Richtung. Der Grüne dreht dich zurück. Jeder misst langsam mit seiner Axt den Schwung über deinem Hals und hält inne, um zu streiten, wer am besten geschwungen hat. Du liegst mit hängenden Armen auf dem Block, während sie schreien. Der Streit ist noch nicht vorbei, als die Lichter des Turms für die Nacht erlöschen."
+        ]
+      },
+      "fr": {
+        "title": "Quatre bourreaux, aucun accord",
+        "reason": "Quatre bourreaux vous ont mise au billot et se sont disputés",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous gravissez le Mésoterminal, la tour des souvenirs. Vous avez passé le service du médecin et atteint une salle où Alexandrie punissait autrefois ses criminels. Quatre mémoires de bourreaux y travaillent encore : un rouge, un jaune, un bleu et un vert. Chacun fut le meilleur bourreau de son temps, et chacun est très fier. Si vous perdez, l'homme au sommet de la tour poursuit ses crimes."
+        ],
+        "defeat": [
+          "Les quatre bourreaux arrivent sur vous de quatre côtés avec quatre grandes haches. Vous parez la hache rouge, et la jaune frappe votre bouclier. Le bleu vous fauche les jambes, et le vert vous plaque au sol avec le manche. Vous êtes étendue sur les pierres de la salle et ne pouvez pas vous relever.",
+          "Les bourreaux vous soulèvent et vous couchent sur le vieux billot de bois au milieu de la salle. Votre cou repose dans l'entaille usée. Puis ils s'arrêtent. « C'est moi qui le fais, dit le rouge. C'est moi qui l'ai attrapée. » « C'est moi qui l'ai attrapée », dit le jaune. « Ma hache est plus tranchante », dit le bleu. « Ma main est plus sûre », dit le vert. Ils se tiennent autour de vous avec leurs haches et se toisent.",
+          "La dispute continue. Le rouge dit qu'il faut d'abord vous mettre la cagoule et vous l'enfile. Le jaune dit que ce n'est pas la coutume et l'enlève. Le bleu vous tourne dans l'autre sens. Le vert vous remet comme avant. Chacun mesure lentement son élan avec sa hache au-dessus de votre cou, puis s'arrête pour se disputer sur qui a le meilleur geste. Vous êtes couchée sur le billot, les bras pendants, pendant qu'ils crient. La dispute n'est pas finie quand les lumières de la tour s'éteignent pour la nuit."
+        ]
+      },
+      "zh": {
+        "title": "四个处刑人吵个不停",
+        "reason": "四个处刑人的记忆把你按在木墩上，为了由谁动手吵了一整夜",
+        "background": [
+          "你是光之战士，世界的英雄，正在攀登记忆之塔中央终端。你过了医师长的病房，来到一座大厅，亚历山德里亚从前在这里惩罚罪犯。四个处刑人的记忆还在这里工作：一个绯红，一个黄褐，一个苍蓝，一个翠绿。每一个都是他那个时代最好的处刑人，每一个都非常骄傲。你要是输了，塔顶上的那个男人就会继续犯下罪行。"
+        ],
+        "defeat": [
+          "四个处刑人拿着四把大斧，从四个方向朝你逼过来。你挡住了绯红的斧子，黄褐的斧子就砍在你的盾上。苍蓝的扫倒了你的腿，翠绿的用斧柄把你砸趴下。你躺在大厅的石板上，站不起来了。",
+          "处刑人们把你抬起来，按在大厅正中那个旧木墩上。你的脖子枕在磨得发亮的凹槽里。然后他们停住了。“我来，”绯红的说，“是我抓住她的。”“是我抓住她的，”黄褐的说。“我的斧子更快，”苍蓝的说。“我的手更稳，”翠绿的说。他们拿着斧子站在你周围，互相瞪着。",
+          "他们一直吵下去。绯红的说得先给你套上头罩，就给你套上了。黄褐的说这不合规矩，又把头罩摘了。苍蓝的把你转向另一边。翠绿的又把你转回来。他们每个人都举着斧子在你脖子上方慢慢比划挥斧的架势，然后停下来争论谁比划得最好。你垂着两条胳膊趴在木墩上，听着他们吵嚷。塔里的灯在夜里熄灭的时候，他们还没有吵完。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483750
+    ],
+    "note": "Warrior of Light; the Meso Terminal, last boss Immortal Remains, memories of many people",
+    "text": {
+      "en": {
+        "title": "Again From the Start",
+        "reason": "The Remains made you live your fall four hundred times",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, near the top of the Meso Terminal, the tower of memories. You have passed the doctor's ward and the hall of the headsmen. In the last hall before the top, the memories of countless people have melted together into one great shape called the Immortal Remains. It is made of moments that people could not let go of. It wants more moments to keep. If you lose, the man at the top of the tower goes on with his crimes."
+        ],
+        "defeat": [
+          "The Remains change shape again and again. A hand made of many hands strikes you. A wave of voices knocks you back. Light falls from above, and you are caught under it. You fall to the floor of the hall, face down.",
+          "The Remains lean over you. “This moment,” they say in many voices at once. “We will keep this one.” Light closes around you. Suddenly you are standing again, your weapon in your hand, in the same place where you stood a minute ago. The hand made of hands strikes you. The wave of voices knocks you back. The light falls. You fall to the floor, face down.",
+          "Then you are standing again. The same hand, the same wave, the same light, the same fall. Each time you know what is coming, and each time you cannot stop it, because the moment is already written. Each time you feel the floor hit your face. The Remains watch and keep each copy. Your friends see you fall, stand, and fall in the same place, over and over, and they cannot reach you through the light. By the time the tower's lights go out, you have fallen four hundred times, and the moment starts again."
+        ]
+      },
+      "ja": {
+        "title": "また最初から",
+        "reason": "ある人々の記憶はあなたが倒れる瞬間を記憶にとらえ、何度もくり返させた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。記憶の塔メインターミナルの頂上近くにいる。医療長の病棟と処刑人の広間を越えてきた。頂上の手前の最後の広間では、数えきれない人々の記憶が溶け合って、一つの大きな形になっている。ある人々の記憶と呼ばれるものだ。人々が手放せなかった瞬間でできている。もっと多くの瞬間をとっておきたがっている。負ければ、塔の頂上の男は悪事を続ける。"
+        ],
+        "defeat": [
+          "記憶は何度も形を変える。たくさんの手でできた手があなたを打つ。声の波があなたを押しもどす。上から光が落ちてきて、あなたはその下にとらえられる。あなたは広間の床にうつぶせに倒れる。",
+          "記憶があなたの上にかがみこむ。「この瞬間」と、たくさんの声で同時に言う。「これをとっておこう」。光があなたを包む。不意に、あなたはまた立っている。武器を手に、一分前に立っていたのと同じ場所に。手でできた手があなたを打つ。声の波があなたを押しもどす。光が落ちる。あなたは床にうつぶせに倒れる。",
+          "そして、また立っている。同じ手、同じ波、同じ光、同じ倒れ方。毎回、何が来るかわかっているのに、毎回止められない。その瞬間はもう書かれてしまっているからだ。毎回、床が顔に当たるのを感じる。記憶はそれを眺め、写しを一つずつとっておく。仲間たちは、あなたが同じ場所で倒れ、立ち、また倒れるのを何度も見るが、光にはばまれて近づけない。塔の明かりが消えるころには、あなたは四百回倒れている。そしてまた、その瞬間が始まる。"
+        ]
+      },
+      "de": {
+        "title": "Noch einmal von vorn",
+        "reason": "Der Erinnerungsschmelz ließ dich deinen Sturz vierhundertmal erleben",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, nahe der Spitze des Meso-Systems, des Turms der Erinnerungen. Du hast die Station des Arztes und die Halle der Henker hinter dir. In der letzten Halle vor der Spitze sind die Erinnerungen unzähliger Menschen zu einer großen Gestalt verschmolzen, dem Erinnerungsschmelz. Er besteht aus Augenblicken, die Menschen nicht loslassen konnten. Er will mehr Augenblicke behalten. Wenn du verlierst, setzt der Mann oben im Turm seine Verbrechen fort."
+        ],
+        "defeat": [
+          "Der Erinnerungsschmelz ändert wieder und wieder seine Gestalt. Eine Hand aus vielen Händen schlägt dich. Eine Welle aus Stimmen wirft dich zurück. Licht fällt von oben, und du bist darunter gefangen. Du fällst mit dem Gesicht nach unten auf den Boden der Halle.",
+          "Der Erinnerungsschmelz beugt sich über dich. „Dieser Augenblick“, sagt er mit vielen Stimmen zugleich. „Den behalten wir.“ Licht schließt sich um dich. Plötzlich stehst du wieder, die Waffe in der Hand, an derselben Stelle wie vor einer Minute. Die Hand aus Händen schlägt dich. Die Welle aus Stimmen wirft dich zurück. Das Licht fällt. Du fällst mit dem Gesicht nach unten auf den Boden.",
+          "Dann stehst du wieder. Dieselbe Hand, dieselbe Welle, dasselbe Licht, derselbe Sturz. Jedes Mal weißt du, was kommt, und jedes Mal kannst du es nicht aufhalten, denn der Augenblick ist schon geschrieben. Jedes Mal spürst du, wie der Boden dein Gesicht trifft. Der Erinnerungsschmelz sieht zu und behält jede Kopie. Deine Freunde sehen dich an derselben Stelle fallen, stehen und fallen, immer wieder, und sie kommen nicht durch das Licht zu dir. Als die Lichter des Turms erlöschen, bist du vierhundertmal gefallen, und der Augenblick beginnt von Neuem."
+        ]
+      },
+      "fr": {
+        "title": "Encore depuis le début",
+        "reason": "La Memoria populi vous a fait revivre votre chute sans fin",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, près du sommet du Mésoterminal, la tour des souvenirs. Vous avez passé le service du médecin et la salle des bourreaux. Dans la dernière salle avant le sommet, les souvenirs d'innombrables personnes ont fondu en une seule grande forme appelée la Memoria populi. Elle est faite d'instants que les gens n'ont pas pu laisser partir. Elle veut garder d'autres instants. Si vous perdez, l'homme au sommet de la tour poursuit ses crimes."
+        ],
+        "defeat": [
+          "La Memoria populi change de forme encore et encore. Une main faite de nombreuses mains vous frappe. Une vague de voix vous repousse. Une lumière tombe d'en haut, et vous êtes prise dessous. Vous tombez face contre le sol de la salle.",
+          "La Memoria populi se penche sur vous. « Cet instant, dit-elle de nombreuses voix à la fois. Nous garderons celui-ci. » La lumière se referme autour de vous. Soudain, vous êtes de nouveau debout, l'arme à la main, au même endroit qu'une minute plus tôt. La main faite de mains vous frappe. La vague de voix vous repousse. La lumière tombe. Vous tombez face contre le sol.",
+          "Puis vous êtes de nouveau debout. La même main, la même vague, la même lumière, la même chute. Chaque fois vous savez ce qui vient, et chaque fois vous ne pouvez pas l'arrêter, parce que l'instant est déjà écrit. Chaque fois vous sentez le sol frapper votre visage. La Memoria populi regarde et garde chaque copie. Vos amis vous voient tomber, vous relever et tomber au même endroit, encore et encore, et ils ne peuvent pas vous atteindre à travers la lumière. Quand les lumières de la tour s'éteignent, vous êtes tombée quatre cents fois, et l'instant recommence."
+        ]
+      },
+      "zh": {
+        "title": "再从头来",
+        "reason": "某些人的记忆把你倒下的那一刻存进记忆里，让你一遍又一遍地重来",
+        "background": [
+          "你是光之战士，世界的英雄，已经快到记忆之塔中央终端的塔顶了。你过了医师长的病房和处刑人的大厅。在塔顶前的最后一座大厅里，无数人的记忆融成了一个巨大的形体，叫某些人的记忆。它是由人们放不下的一个个瞬间组成的。它想留住更多的瞬间。你要是输了，塔顶上的那个男人就会继续犯下罪行。"
+        ],
+        "defeat": [
+          "那团记忆一次又一次地变换形状。一只由许多只手组成的手打在你身上。一阵由许多声音组成的浪把你推了回去。光从上面落下来，把你罩在下面。你脸朝下倒在大厅的地上。",
+          "记忆俯身看着你。“这一刻，”它用许多声音同时说，“我们要留下这一刻。”光把你包围起来。突然间，你又站着了，手里拿着武器，站在一分钟前站的同一个地方。那只由手组成的手打在你身上。那阵声音的浪把你推了回去。光落了下来。你脸朝下倒在地上。",
+          "然后你又站着了。同样的手，同样的浪，同样的光，同样地倒下。每一次你都知道接下来会发生什么，每一次你都阻止不了，因为这一刻已经写好了。每一次你都感觉到地面撞上你的脸。记忆看着，把每一份都留了下来。同伴们看着你在同一个地方倒下、站起、又倒下，一遍又一遍，可是隔着那道光，他们到不了你身边。到塔里的灯熄灭的时候，你已经倒下了四百次，那一刻又从头开始了。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147549287
+    ],
+    "note": "Warrior of Light; Mistwake, the Ninth's Mist Continent toward Treno, first boss Treno catoblepas",
+    "text": {
+      "en": {
+        "title": "The Scratching Post",
+        "reason": "The catoblepas turned your feet to stone and scratched on you",
+        "background": [
+          "You are the Warrior of Light, the hero of the world. You and your friends have gone through to the Ninth, a world under a stormy sky. Its Mist Continent was once home to the Kingdom of Alexandria and its neighbors. You are making your way through the storm to the nearest old city, Treno, hoping to find people there. On the misty road, a Treno catoblepas blocks the way, a heavy beast whose eyes turn living things to stone. If you lose, you never reach Treno."
+        ],
+        "defeat": [
+          "The catoblepas keeps its huge head low to the ground. When it lifts it, its eyes shine. You look away, but not fast enough. Your feet turn grey and heavy, and you cannot move them. The beast swings its head into you. You fall back, but your stone feet hold you up, and you hang there with your body bent back.",
+          "The catoblepas walks around you slowly. It sniffs at your stone feet. Then it turns its side to you, pushes its thick, rough hide against your body, and begins to rub. It rubs up and down, the way cattle rub against a fence post. Your armor scrapes along its hide. Your body sways like a reed, but your stone feet hold you in place.",
+          "When one side is done, it turns and rubs the other. Then it backs up and rubs its rump against you. Mud and loose hair from its hide cover your armor and your face. Your arms flop against its side with every push. It grunts with pleasure. Other catoblepas come out of the mist and wait their turn. All afternoon the herd uses you as a scratching post. When night falls, your feet are still stone, and your friends must carry you away from the road to Treno."
+        ]
+      },
+      "ja": {
+        "title": "かゆいところ",
+        "reason": "カトブレパスはあなたの足を石に変え、皮をこすりつけるための柱にした",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。あなたと仲間たちは、嵐の空の下にある第九世界へ渡った。その霧の大陸には、かつてアレクサンドリア王国とその隣国があった。あなたたちは人がいることを願って、嵐の中をいちばん近い古い都トレノへ向かっている。霧の道では、トレノ・カトブレパスが行く手をふさいでいる。目で生き物を石に変える、重い獣だ。負ければ、トレノには決してたどり着けない。"
+        ],
+        "defeat": [
+          "カトブレパスは大きな頭を地面すれすれに下げている。頭を上げると、目が光る。あなたは目をそらすが、間に合わない。足が灰色になって重くなり、動かせなくなる。獣が頭をあなたにぶつける。あなたは後ろへ倒れかけるが、石の足があなたを支え、体を後ろにそらしたまま止まる。",
+          "カトブレパスはゆっくりとあなたのまわりを歩く。石になった足のにおいをかぐ。それから横腹をあなたに向け、厚くざらざらした皮をあなたの体に押しつけて、こすりはじめる。牛が柵の柱に体をこすりつけるように、上へ下へとこする。鎧が皮にこすれる。あなたの体は葦のようにゆれるが、石の足がその場にとどめている。",
+          "片側が終わると、向きを変えて反対側をこする。それから後ずさりして、尻をあなたにこすりつける。皮の泥と抜け毛があなたの鎧と顔をおおう。押されるたびに、あなたの腕が獣の横腹にぶつかる。獣は気持ちよさそうにうなる。ほかのカトブレパスたちも霧の中から出てきて、順番を待つ。午後じゅう、群れはあなたをかゆいところをかく柱として使う。夜になっても足は石のままで、仲間たちはあなたをかついで、トレノへの道から引き返すしかない。"
+        ]
+      },
+      "de": {
+        "title": "Der Kratzpfahl",
+        "reason": "Der Catblepus machte deine Füße zu Stein und rieb sich an dir",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt. Du und deine Freunde seid in den Neunten übergetreten, eine Welt unter stürmischem Himmel. Ihr Nebelkontinent war einst die Heimat des Königreichs Alexandria und seiner Nachbarn. Ihr kämpft euch durch den Sturm zur nächsten alten Stadt, Treno, in der Hoffnung, dort Menschen zu finden. Auf der nebligen Straße versperrt ein Treno-Catblepus den Weg, ein schweres Tier, dessen Augen Lebendiges zu Stein machen. Wenn du verlierst, erreichst du Treno nie."
+        ],
+        "defeat": [
+          "Der Catblepus hält seinen riesigen Kopf dicht am Boden. Wenn er ihn hebt, leuchten seine Augen. Du siehst weg, aber nicht schnell genug. Deine Füße werden grau und schwer, und du kannst sie nicht bewegen. Das Tier schwingt den Kopf gegen dich. Du kippst nach hinten, aber deine Steinfüße halten dich, und du hängst mit zurückgebogenem Körper da.",
+          "Der Catblepus geht langsam um dich herum. Er beschnuppert deine Steinfüße. Dann dreht er dir die Seite zu, drückt sein dickes, raues Fell gegen deinen Körper und beginnt sich zu reiben. Er reibt sich auf und ab, so wie sich Rinder an einem Zaunpfahl reiben. Deine Rüstung schabt an seinem Fell entlang. Dein Körper schwankt wie ein Schilfrohr, aber deine Steinfüße halten dich fest.",
+          "Als eine Seite fertig ist, dreht er sich und reibt die andere. Dann geht er rückwärts und reibt sein Hinterteil an dir. Schlamm und lose Haare aus seinem Fell bedecken deine Rüstung und dein Gesicht. Deine Arme schlagen bei jedem Stoß gegen seine Seite. Er grunzt zufrieden. Andere Catblepus kommen aus dem Nebel und warten, bis sie dran sind. Den ganzen Nachmittag benutzt die Herde dich als Kratzpfahl. Als die Nacht kommt, sind deine Füße noch immer Stein, und deine Freunde müssen dich von der Straße nach Treno forttragen."
+        ]
+      },
+      "fr": {
+        "title": "Le poteau à gratter",
+        "reason": "Le catoblépas a pétrifié vos pieds et s'est frotté contre vous",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde. Vos amis et vous êtes passés dans le Neuvième, un monde sous un ciel d'orage. Son continent de la Brume abritait autrefois le royaume d'Alexandrie et ses voisins. Vous traversez la tempête vers la vieille cité la plus proche, Tréno, en espérant y trouver des gens. Sur la route brumeuse, un catoblépas de Tréno bloque le passage, une bête lourde dont les yeux changent les vivants en pierre. Si vous perdez, vous n'atteindrez jamais Tréno."
+        ],
+        "defeat": [
+          "Le catoblépas garde son énorme tête au ras du sol. Quand il la lève, ses yeux brillent. Vous détournez le regard, mais pas assez vite. Vos pieds deviennent gris et lourds, et vous ne pouvez plus les bouger. La bête balance la tête contre vous. Vous basculez en arrière, mais vos pieds de pierre vous retiennent, et vous restez pliée en arrière.",
+          "Le catoblépas tourne lentement autour de vous. Il renifle vos pieds de pierre. Puis il vous présente son flanc, presse son cuir épais et rugueux contre votre corps et se met à se frotter. Il se frotte de haut en bas, comme le bétail contre un poteau de clôture. Votre armure racle son cuir. Votre corps oscille comme un roseau, mais vos pieds de pierre vous tiennent en place.",
+          "Quand un côté est fait, il se tourne et frotte l'autre. Puis il recule et frotte sa croupe contre vous. La boue et les poils de son cuir couvrent votre armure et votre visage. Vos bras battent contre son flanc à chaque poussée. Il grogne de plaisir. D'autres catoblépas sortent de la brume et attendent leur tour. Tout l'après-midi, le troupeau se sert de vous comme poteau à gratter. Quand la nuit tombe, vos pieds sont toujours de pierre, et vos amis doivent vous emporter loin de la route de Tréno."
+        ]
+      },
+      "zh": {
+        "title": "蹭痒的柱子",
+        "reason": "卡托布莱帕斯把你的脚变成石头，拿你来蹭身上的痒",
+        "background": [
+          "你是光之战士，世界的英雄。你和同伴们来到了第九世界，一个笼罩在暴风雨天空下的世界。这里的雾之大陆从前是亚历山德里亚王国和邻国的家园。你们正冒着暴风雨，赶往最近的一座古城特雷诺，希望在那里找到人。在雾气弥漫的路上，一头特雷诺卡托布莱帕斯挡住了去路，那是一种身体笨重的野兽，眼睛能把活物变成石头。你要是输了，就永远到不了特雷诺。"
+        ],
+        "defeat": [
+          "卡托布莱帕斯把巨大的脑袋垂得贴近地面。它一抬头，眼睛就发光。你把目光移开，可是慢了一步。你的脚变得灰白沉重，动不了了。野兽一甩头撞在你身上。你往后倒，可是石头脚把你钉在原地，你就这样仰着身子挂在那里。",
+          "卡托布莱帕斯慢慢地绕着你走。它闻了闻你的石头脚。然后它侧过身子，把又厚又糙的皮贴在你身上，开始蹭。它上上下下地蹭，就像牛在栅栏柱子上蹭痒一样。你的盔甲刮着它的皮。你的身子像芦苇一样晃来晃去，可是石头脚把你牢牢地固定在原地。",
+          "一边蹭完了，它转过身来蹭另一边。然后它往后退，用屁股在你身上蹭。它皮上的泥和掉下来的毛糊满了你的盔甲和脸。它每推一下，你的胳膊就拍在它身上。它舒服地哼哼着。别的卡托布莱帕斯也从雾里走出来，排队等着。整个下午，这群野兽都拿你当蹭痒的柱子。到了晚上，你的脚还是石头，同伴们只好把你抬离了去特雷诺的路。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614823
+    ],
+    "note": "Warrior of Light; Mistwake, second boss Amdusias",
+    "text": {
+      "en": {
+        "title": "The Drum",
+        "reason": "Amdusias played marches on your armor until dawn",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, crossing the Mist Continent of the Ninth toward the old city of Treno. You have passed the catoblepas on the misty road and reached a broken bridge over a dry riverbed. Amdusias waits there, a horned fiend who was a court musician long ago. He loves loud music and has had no instrument for a very long time. If you lose, you never reach Treno."
+        ],
+        "defeat": [
+          "Amdusias beats his staff on the ground, and every beat sends a shock through the bridge. The noise is so loud your ears ring. Lightning falls in time with his music. One bolt hits your shield, the next your shoulder. You fall on the stones of the bridge and cannot rise.",
+          "Amdusias walks over and taps your breastplate with his staff. It rings. He taps your shoulder piece. It rings higher. He taps your helmet. It rings lower. He smiles. “An instrument. At last.” He kneels, rolls you onto your back, and lays your arms out flat so they do not dampen the sound.",
+          "Amdusias plays. He beats a march on your breastplate, a fast rhythm on your shoulders, a slow beat on your helmet. Every blow shakes your whole body. When the sound is not right, he moves you a little and tries again. He plays songs from the old court, one after another, and sings along. The fiends of the riverbed gather to listen and stamp their feet. Your ears ring, and your head aches. Amdusias plays until dawn and then begins again, and you never reach Treno."
+        ]
+      },
+      "ja": {
+        "title": "太鼓",
+        "reason": "アムドゥシアスは夜明けまで、杖であなたの鎧を打って行進曲を奏でた",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。第九世界の霧の大陸を横切り、古い都トレノへ向かっている。霧の道のカトブレパスを越え、かれた川床にかかるこわれた橋に着いた。そこでアムドゥシアスが待っている。角のある妖異で、昔は宮廷の楽士だった。大きな音の音楽が好きで、もうずいぶん長いあいだ楽器を持っていない。負ければ、トレノには決してたどり着けない。"
+        ],
+        "defeat": [
+          "アムドゥシアスが杖で地面を打つ。一打ごとに橋に衝撃が走る。音が大きすぎて、耳が鳴る。彼の音楽に合わせて雷が落ちる。一つがあなたの盾に、次があなたの肩に当たる。あなたは橋の石の上に倒れ、起き上がれない。",
+          "アムドゥシアスが歩いてきて、杖であなたの胸当てを軽くたたく。鳴る。肩当てをたたく。高く鳴る。兜をたたく。低く鳴る。彼はほほえむ。「楽器だ。やっとだ」。ひざをつき、あなたをあおむけにし、音をにぶらせないように両腕を平らに広げる。",
+          "アムドゥシアスが演奏する。胸当てで行進曲を打ち、肩で速い拍子を、兜でゆっくりした拍子を打つ。一打ごとにあなたの全身がゆれる。音が気に入らないと、あなたを少し動かしてやり直す。古い宮廷の曲を次から次へと奏で、いっしょに歌う。川床の妖異たちが集まってきて聞き入り、足を踏み鳴らす。あなたの耳は鳴り、頭が痛む。アムドゥシアスは夜明けまで演奏し、それからまた最初から始める。あなたはトレノには決してたどり着けない。"
+        ]
+      },
+      "de": {
+        "title": "Die Trommel",
+        "reason": "Amdusias spielte bis zum Morgen Märsche auf deiner Rüstung",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, und durchquerst den Nebelkontinent des Neunten zur alten Stadt Treno. Du hast den Catblepus auf der nebligen Straße hinter dir und eine zerbrochene Brücke über einem trockenen Flussbett erreicht. Dort wartet Amdusias, ein gehörnter Dämon, der vor langer Zeit Hofmusiker war. Er liebt laute Musik und hat seit sehr langer Zeit kein Instrument mehr. Wenn du verlierst, erreichst du Treno nie."
+        ],
+        "defeat": [
+          "Amdusias schlägt mit seinem Stab auf den Boden, und jeder Schlag schickt einen Stoß durch die Brücke. Der Lärm ist so laut, dass deine Ohren klingeln. Blitze fallen im Takt seiner Musik. Einer trifft deinen Schild, der nächste deine Schulter. Du fällst auf die Steine der Brücke und kannst nicht aufstehen.",
+          "Amdusias kommt herüber und klopft mit dem Stab auf deinen Brustpanzer. Er klingt. Er klopft auf dein Schulterstück. Es klingt höher. Er klopft auf deinen Helm. Er klingt tiefer. Er lächelt. „Ein Instrument. Endlich.“ Er kniet sich hin, rollt dich auf den Rücken und legt deine Arme flach aus, damit sie den Klang nicht dämpfen.",
+          "Amdusias spielt. Er schlägt einen Marsch auf deinem Brustpanzer, einen schnellen Rhythmus auf deinen Schultern, einen langsamen Takt auf deinem Helm. Jeder Schlag erschüttert deinen ganzen Körper. Wenn der Klang nicht stimmt, verschiebt er dich ein wenig und versucht es wieder. Er spielt Lieder vom alten Hof, eines nach dem anderen, und singt mit. Die Dämonen des Flussbetts versammeln sich, um zuzuhören, und stampfen mit den Füßen. Deine Ohren klingeln, und dein Kopf schmerzt. Amdusias spielt bis zum Morgen und beginnt dann von vorn, und du erreichst Treno nie."
+        ]
+      },
+      "fr": {
+        "title": "Le tambour",
+        "reason": "Amdusias a joué des marches sur votre armure jusqu'à l'aube",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, et vous traversez le continent de la Brume du Neuvième vers la vieille cité de Tréno. Vous avez passé le catoblépas sur la route brumeuse et atteint un pont brisé au-dessus d'un lit de rivière à sec. Amdusias y attend, un démon cornu qui fut autrefois musicien de la cour. Il aime la musique forte et n'a plus d'instrument depuis très longtemps. Si vous perdez, vous n'atteindrez jamais Tréno."
+        ],
+        "defeat": [
+          "Amdusias frappe le sol de son bâton, et chaque coup envoie une secousse à travers le pont. Le bruit est si fort que vos oreilles sifflent. La foudre tombe au rythme de sa musique. Un éclair frappe votre bouclier, le suivant votre épaule. Vous tombez sur les pierres du pont et ne pouvez pas vous relever.",
+          "Amdusias s'approche et tapote votre plastron de son bâton. Il sonne. Il tapote votre épaulière. Elle sonne plus aigu. Il tapote votre casque. Il sonne plus grave. Il sourit. « Un instrument. Enfin. » Il s'agenouille, vous roule sur le dos et étend vos bras à plat pour qu'ils n'étouffent pas le son.",
+          "Amdusias joue. Il bat une marche sur votre plastron, un rythme rapide sur vos épaules, un battement lent sur votre casque. Chaque coup secoue tout votre corps. Quand le son n'est pas juste, il vous déplace un peu et recommence. Il joue les airs de l'ancienne cour, l'un après l'autre, et chante avec. Les démons du lit de la rivière se rassemblent pour écouter et tapent du pied. Vos oreilles sifflent, et votre tête vous fait mal. Amdusias joue jusqu'à l'aube puis recommence, et vous n'atteignez jamais Tréno."
+        ]
+      },
+      "zh": {
+        "title": "鼓",
+        "reason": "安度西亚斯用法杖在你的盔甲上敲进行曲，一直敲到天亮",
+        "background": [
+          "你是光之战士，世界的英雄，正穿过第九世界的雾之大陆，赶往古城特雷诺。你过了雾路上的卡托布莱帕斯，来到一座横跨干涸河床的断桥。安度西亚斯在那里等着，他是一个长角的妖异，很久以前是宫廷乐师。他喜欢响亮的音乐，已经很久很久没有乐器了。你要是输了，就永远到不了特雷诺。"
+        ],
+        "defeat": [
+          "安度西亚斯用法杖敲击地面，每敲一下，桥身就震一下。声音大得你耳朵嗡嗡作响。雷电随着他的音乐节拍落下来。一道打在你的盾上，下一道打在你肩上。你倒在桥的石板上，站不起来了。",
+          "安度西亚斯走过来，用法杖敲了敲你的胸甲。它响了。他敲了敲你的护肩，声音更高。他敲了敲你的头盔，声音更低。他笑了。“乐器。终于有了。”他跪下来，把你翻成仰躺，把你的两条胳膊平平摊开，免得它们挡住声音。",
+          "安度西亚斯开始演奏。他在你的胸甲上敲进行曲，在你的肩膀上敲快节奏，在你的头盔上敲慢拍子。每敲一下，你全身都跟着震动。声音不对，他就把你挪一挪再敲。他一首接一首地演奏古时宫廷里的曲子，还跟着唱。河床里的妖异们聚过来听，跟着跺脚。你的耳朵嗡嗡响，头也疼。安度西亚斯一直敲到天亮，然后又从头开始，你永远没能到达特雷诺。"
+        ]
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483751
+    ],
+    "note": "Warrior of Light; Mistwake, last boss thundergust griffin",
+    "text": {
+      "en": {
+        "title": "Cat and Mouse",
+        "reason": "The griffin let you crawl away and pounced on you each time",
+        "background": [
+          "You are the Warrior of Light, the hero of the world, almost at the end of the misty road to Treno. You have passed the catoblepas and the fiend of the bridge. The last pass before the city runs along a cliff where a thundergust griffin lives, a great beast with the body of a lion and the wings of an eagle. Lightning crackles in its feathers. It hunts on the pass. If you lose, you never reach Treno."
+        ],
+        "defeat": [
+          "The griffin dives out of the storm. Lightning flashes from its wings and strikes the ground around you. Its claws knock you off your feet. It rises, dives again, and hits you with its whole weight. You roll to the edge of the cliff and lie there, out of breath.",
+          "The griffin lands and folds its wings. It looks at you the way a cat looks at a mouse. It sits back and waits. You start to crawl away along the path, toward Treno. You get ten steps. Then the griffin leaps, lands on you with one paw, and drags you back to where you started. It sits back again and waits.",
+          "You crawl again. This time you get fifteen steps. The griffin lets you go a little farther, then pounces and drags you back. It does this again and again. Sometimes it lets you crawl almost out of sight, then flies over you and lands in front of you. Sometimes it pats you with its paw to make you crawl faster. Each time you end up in the same place, a little more scraped and tired. When the light fades, you stop crawling. The griffin nudges you, but you do not move, and it loses interest. Your friends find you at the start of the pass, and Treno is still out of reach."
+        ]
+      },
+      "ja": {
+        "title": "猫とねずみ",
+        "reason": "グリフォンはあなたに何度もはって逃げさせ、そのたびに飛びかかって引きもどした",
+        "background": [
+          "あなたは光の戦士で、世界の英雄だ。トレノへの霧の道の、ほとんど終わりまで来ている。カトブレパスと橋の妖異を越えてきた。都の手前の最後の峠は、サンダーグリフォンが住む崖にそって続いている。獅子の体と鷲の翼を持つ大きな獣で、羽の中で雷がぱちぱちと鳴っている。この峠で狩りをする。負ければ、トレノには決してたどり着けない。"
+        ],
+        "defeat": [
+          "グリフォンが嵐の中から急降下してくる。翼から稲妻がひらめき、あなたのまわりの地面を打つ。爪があなたの足をすくう。舞い上がり、また降下し、体ごとあなたにぶつかる。あなたは崖のふちまで転がり、息を切らして横たわる。",
+          "グリフォンが降り立ち、翼をたたむ。猫がねずみを見るように、あなたを見る。腰を下ろして待つ。あなたはトレノのほうへ、道にそってはって逃げはじめる。十歩進む。するとグリフォンが飛びかかり、前足一本であなたを押さえ、出発した場所まで引きずりもどす。また腰を下ろして待つ。",
+          "あなたはまたはう。今度は十五歩進む。グリフォンは少し遠くまで行かせてから、飛びかかって引きもどす。それが何度もくり返される。ときにはほとんど見えなくなるところまではわせてから、あなたの上を飛びこえて目の前に降りる。ときには前足であなたをつついて、もっと速くはわせる。毎回、あなたは同じ場所にもどされ、少しずつすりむけて疲れていく。日が暮れると、あなたははうのをやめる。グリフォンが鼻でつつくが、あなたは動かず、グリフォンは興味をなくす。仲間たちは峠の入り口であなたを見つける。トレノはまだ遠い。"
+        ]
+      },
+      "de": {
+        "title": "Katz und Maus",
+        "reason": "Der Greif ließ dich wegkriechen und sprang dich jedes Mal an",
+        "background": [
+          "Du bist die Kriegerin des Lichts, die Heldin der Welt, fast am Ende der nebligen Straße nach Treno. Du hast den Catblepus und den Dämon der Brücke hinter dir. Der letzte Pass vor der Stadt führt an einer Klippe entlang, an der ein Donnergreif lebt, ein großes Tier mit dem Körper eines Löwen und den Flügeln eines Adlers. Blitze knistern in seinen Federn. Er jagt auf dem Pass. Wenn du verlierst, erreichst du Treno nie."
+        ],
+        "defeat": [
+          "Der Greif stößt aus dem Sturm herab. Blitze zucken aus seinen Flügeln und schlagen um dich herum ein. Seine Krallen reißen dich von den Füßen. Er steigt auf, stößt wieder herab und trifft dich mit seinem ganzen Gewicht. Du rollst bis an den Rand der Klippe und liegst dort atemlos.",
+          "Der Greif landet und faltet die Flügel. Er sieht dich an wie eine Katze eine Maus. Er setzt sich und wartet. Du beginnst, den Pfad entlang in Richtung Treno davonzukriechen. Du schaffst zehn Schritte. Dann springt der Greif, landet mit einer Pranke auf dir und zieht dich dorthin zurück, wo du angefangen hast. Er setzt sich wieder und wartet.",
+          "Du kriechst wieder. Diesmal schaffst du fünfzehn Schritte. Der Greif lässt dich ein wenig weiter kommen, dann springt er und zieht dich zurück. Das tut er wieder und wieder. Manchmal lässt er dich fast außer Sicht kriechen, dann fliegt er über dich hinweg und landet vor dir. Manchmal stupst er dich mit der Pranke an, damit du schneller kriechst. Jedes Mal landest du an derselben Stelle, ein wenig mehr zerschrammt und müde. Als das Licht schwindet, hörst du auf zu kriechen. Der Greif stupst dich an, aber du bewegst dich nicht, und er verliert das Interesse. Deine Freunde finden dich am Anfang des Passes, und Treno ist noch immer außer Reichweite."
+        ]
+      },
+      "fr": {
+        "title": "Le chat et la souris",
+        "reason": "Le griffon vous laissait ramper, puis vous rattrapait d'un bond",
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, l'héroïne du monde, presque au bout de la route brumeuse de Tréno. Vous avez passé le catoblépas et le démon du pont. Le dernier col avant la cité longe une falaise où vit un griffon de foudre, une grande bête au corps de lion et aux ailes d'aigle. La foudre crépite dans ses plumes. Il chasse sur le col. Si vous perdez, vous n'atteindrez jamais Tréno."
+        ],
+        "defeat": [
+          "Le griffon plonge hors de la tempête. Des éclairs jaillissent de ses ailes et frappent le sol autour de vous. Ses serres vous renversent. Il remonte, plonge encore et vous percute de tout son poids. Vous roulez jusqu'au bord de la falaise et restez là, à bout de souffle.",
+          "Le griffon se pose et replie ses ailes. Il vous regarde comme un chat regarde une souris. Il s'assoit et attend. Vous commencez à ramper le long du sentier, vers Tréno. Vous faites dix pas. Puis le griffon bondit, retombe sur vous d'une patte et vous ramène là où vous avez commencé. Il se rassoit et attend.",
+          "Vous rampez encore. Cette fois, vous faites quinze pas. Le griffon vous laisse aller un peu plus loin, puis bondit et vous ramène. Il recommence encore et encore. Parfois il vous laisse ramper presque hors de vue, puis vole au-dessus de vous et se pose devant vous. Parfois il vous tapote de la patte pour que vous rampiez plus vite. Chaque fois, vous finissez au même endroit, un peu plus écorchée et fatiguée. Quand la lumière baisse, vous cessez de ramper. Le griffon vous pousse du bec, mais vous ne bougez pas, et il perd tout intérêt. Vos amis vous trouvent au début du col, et Tréno reste hors d'atteinte."
+        ]
+      },
+      "zh": {
+        "title": "猫捉老鼠",
+        "reason": "雷狮鹫一次又一次放你爬走，每次都扑上去把你拖回原处",
+        "background": [
+          "你是光之战士，世界的英雄，通往特雷诺的雾路已经快走到头了。你过了卡托布莱帕斯和断桥上的妖异。城前的最后一道山口沿着悬崖延伸，崖上住着一头雷狮鹫，一种狮子身子、老鹰翅膀的巨兽。它的羽毛里噼噼啪啪地闪着雷电。它在山口上捕猎。你要是输了，就永远到不了特雷诺。"
+        ],
+        "defeat": [
+          "雷狮鹫从暴风雨中俯冲下来。闪电从它的翅膀上劈出，打在你周围的地上。它的爪子把你掀翻在地。它飞起来，又俯冲下来，用全身的重量撞在你身上。你滚到了悬崖边上，躺在那里喘不过气来。",
+          "雷狮鹫落下来，收起翅膀。它看着你，就像猫看着老鼠。它往后一坐，等着。你开始沿着小路朝特雷诺的方向爬。你爬了十步。雷狮鹫一跃而起，一只爪子按在你身上，把你拖回了出发的地方。它又往后一坐，等着。",
+          "你又爬。这一次你爬了十五步。雷狮鹫让你多爬了一段，然后扑上来把你拖回去。它一次又一次地这样做。有时它让你爬到快看不见的地方，再从你头顶飞过去，落在你面前。有时它用爪子拍拍你，让你爬快一点。每一次你都回到同一个地方，身上又多了几道擦伤，又累了几分。天色暗下来的时候，你不再爬了。雷狮鹫用嘴拱了拱你，你没有动，它就没了兴趣。同伴们在山口的起点找到了你，特雷诺还是遥不可及。"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,628 @@
+[
+  {
+    "battles": [
+      2147549270
+    ],
+    "note": "the Praetorium, first boss - Mark II magitek colossus",
+    "text": {
+      "en": {
+        "background": [
+          "The field is down, and the Praetorium can no longer hide behind it. On the plain the Immortal Flames are holding the remains of the garrison in check, and the Enterprise has set you down on the hull of the fortress within the fortress, with Cid at the wheel shouting good wishes after you. Somewhere below lies the workshop of the Ultima Weapon. The way there runs through corridors built for machines.",
+          "The first of them is waiting at the end of the hangar deck. The magitek colossus of the second series is the pride of the XIVth Legion's workshops, twice the height of a house and armored like a bastion, and it can walk through a city wall as easily as a man walks through a curtain. It is meant to clear a path for the Ultima Weapon when it marches. For now it is clearing the path of you. Its searchlight eye opens. Its feet begin to move, and the deck trembles like a drum."
+        ],
+        "defeat": [
+          "It does not even stoop for you. It steps. There is a noise like a dropped anvil, and then you are part of the floor, pressed into the deck plates where the rivets have left their pattern on your armor. The colossus walks on, because its program has no word for looking back, and you go with it. Something on your gear has caught in the tread of its heel.",
+          "So you take your first tour of the Praetorium, from below. Every few steps the heel comes down and you come down with it. You go the whole length of the hangar. You go up the ramp to the gun deck and down again. The engineers in their overalls fall silent as it passes and then laugh, and one of them runs along behind it with a bucket of chalk and draws round you each time you touch the plates, until the whole deck is full of your outline, some upside down.",
+          "At the end of its round the colossus is parked for the night, and they need a crowbar. A sergeant keeps your belt buckle as a souvenir. He says it is the only thing he has ever seen survive that heel.",
+          "The Enterprise circles for an hour above the fortress, waiting for a signal that does not come, and when the guns begin to turn toward it, it has to go. The chalk figures are not washed off. The XIVth Legion likes to show visitors the deck where an Eorzean champion went for a walk, and the drawings are retraced every spring with fresh chalk, so that the colors stay bright."
+        ],
+        "title": "Stuck to Its Heel",
+        "reason": "Trodden flat, then carried round the hangar on the colossus's heel"
+      },
+      "ja": {
+        "background": [
+          "障壁は落ち、魔導城プラエトリウムはもう、その陰に隠れていられない。平原では不滅隊が守備隊の残りを抑え込み、エンタープライズはシドの舵で城中の城の外殻へあなたを降ろすと、威勢のいい声援を背に浴びせて離れていった。アルテマウェポンの工房はこの下のどこかにある。そこへ続くのは、機械のために造られた通路だ。",
+          "その最初の一体が、格納甲板の奥で待っていた。魔導コロッサスII。第XIV軍団の工廠の誇りで、家二軒分の高さがあり、堡塁のような装甲を持つ。人が帳をくぐるように、城壁を歩いて抜けられる代物だ。アルテマウェポンが進軍するとき、その露払いをするために造られた。今は、あなたを払いのけるために動いている。探照灯の目が開いた。足が動きだし、甲板が太鼓のように震える。"
+        ],
+        "defeat": [
+          "身をかがめもしなかった。ただ、踏んだ。金床を取り落としたような音がして、あなたは床の一部になっていた。甲板の鋼板にめり込み、鎧には鋲の模様がそっくり写っている。巨兵はそのまま歩きつづけた。振り返るという言葉が、その頭脳にはないのだ。そして、あなたも一緒に動いた。装備のどこかが、踵の溝に引っかかっていたのである。",
+          "こうして、あなたはプラエトリウムを初めて見て回った。下から。何歩かごとに踵が下り、あなたも一緒に下りる。格納庫の端から端まで。砲甲板への斜路を上り、また下る。作業着の技師たちは、それが通るたびに黙り込み、通り過ぎてから笑った。ひとりが白墨の桶を持って後を追いかけ、あなたが床に着くたびに、その輪郭をなぞっていく。やがて甲板一面が、あなたの形で埋まった。逆さまのものも、いくつかあった。",
+          "巡回を終えた巨兵は、夜のために停められる。あなたを剥がすには、鉄梃が要った。帯の留め金は、軍曹が記念に取っておいた。あの踵の下を生き延びた物は、これが初めてだそうだ。",
+          "エンタープライズは、来ない合図を待って砦の上を一時間旋回し、砲がこちらを向きはじめると、去るほかなかった。白墨の形は、拭き取られなかった。エオルゼアの英雄が散歩をした甲板として、第XIV軍団は来客にそこを見せたがる。色が褪せないよう、毎年春になると、新しい白墨でなぞり直されている。"
+        ],
+        "title": "巨兵の踵にて",
+        "reason": "巨兵に踏まれて踵に貼りつき、格納庫じゅうを連れ回された"
+      },
+      "de": {
+        "background": [
+          "Das Feld ist gefallen, und das Praetorium kann sich nicht mehr dahinter verstecken. Auf der Ebene halten die Unsterblichen die Reste der Garnison in Schach, und die Enterprise hat dich auf der Hülle der Festung in der Festung abgesetzt, Cid am Steuer, der dir Glückwünsche hinterherruft. Irgendwo unten liegt das Dock der Ultima-Waffe. Der Weg dorthin führt durch Gänge, die für Maschinen gebaut wurden.",
+          "Die erste wartet am Ende des Hangardecks. Der Magitek-Colossus der zweiten Stufe ist der Stolz der Werkstätten der XIV. Legion, doppelt so hoch wie ein Haus und gepanzert wie eine Bastion, und er geht durch eine Stadtmauer wie ein Mensch durch einen Vorhang. Er soll der Ultima-Waffe den Weg bahnen, wenn sie losmarschiert. Vorerst bahnt er sich einen Weg durch dich. Sein Scheinwerferauge öffnet sich. Seine Füße setzen sich in Bewegung, und das Deck bebt wie eine Trommel."
+        ],
+        "defeat": [
+          "Er bückt sich nicht einmal nach dir. Er tritt. Es klingt, als fiele ein Amboss, und dann bist du ein Teil des Bodens, in die Deckplatten gedrückt, und die Nieten haben ihr Muster in deiner Rüstung hinterlassen. Der Colossus geht weiter, denn in seinem Programm gibt es kein Wort für Zurückschauen, und du gehst mit. Etwas an deiner Ausrüstung hat sich im Profil seiner Ferse verhakt.",
+          "So machst du deinen ersten Rundgang durch das Praetorium, von unten. Alle paar Schritte senkt sich die Ferse, und du senkst dich mit. Ihr geht die ganze Länge des Hangars ab. Ihr geht die Rampe zum Geschützdeck hinauf und wieder hinunter. Die Mechaniker in ihren Overalls verstummen, wenn er vorbeikommt, und lachen danach, und einer läuft mit einem Eimer Kreide hinterher und zieht jedes Mal deinen Umriss nach, wenn du die Platten berührst, bis das ganze Deck voll ist von dir, manche Umrisse kopfüber.",
+          "Am Ende seiner Runde wird der Colossus für die Nacht abgestellt, und man braucht ein Brecheisen. Ein Feldwebel behält deine Gürtelschnalle als Andenken. Er sagt, sie sei das Einzige, was er je unter dieser Ferse hat überleben sehen.",
+          "Eine Stunde lang kreist die Enterprise über der Festung und wartet auf ein Zeichen, das nicht kommt, und als die Geschütze sich nach ihr drehen, muss sie fort. Die Kreidefiguren wäscht niemand ab. Die XIV. Legion zeigt Besuchern gern das Deck, auf dem ein Held Eorzeas spazieren ging, und jeden Frühling werden die Umrisse mit frischer Kreide nachgezogen, damit sie schön leuchten."
+        ],
+        "title": "An der Ferse des Colossus",
+        "reason": "Plattgetreten und an seiner Ferse durch den ganzen Hangar getragen"
+      },
+      "fr": {
+        "background": [
+          "Le champ est tombé, et le Praetorium ne peut plus se cacher derrière. Dans la plaine, les Immortels tiennent en respect les restes de la garnison, et l'Entreprise vous a déposé sur la coque de cette forteresse dans la forteresse, Cid à la barre criant ses vœux dans votre dos. Quelque part en bas se trouve l'atelier de l'Ultima Arma. On y accède par des couloirs construits pour des machines.",
+          "La première attend au bout du pont-hangar. Le colosse magitek de deuxième série fait la fierté des ateliers de la XIVe légion : deux fois haut comme une maison, cuirassé comme un bastion, il traverse un rempart aussi aisément qu'un homme écarte un rideau. Il doit ouvrir la voie à l'Ultima Arma quand elle se mettra en marche. Pour l'heure, c'est de vous qu'il dégage la voie. Son œil-projecteur s'ouvre. Ses pieds s'ébranlent, et le pont vibre comme un tambour."
+        ],
+        "defeat": [
+          "Il ne se baisse même pas pour vous. Il marche. On entend comme une enclume qui tombe, et vous voilà partie intégrante du sol, enfoncé dans les tôles du pont, les rivets imprimés en motif sur votre armure. Le colosse poursuit son chemin, car son programme n'a pas de mot pour « regarder derrière », et vous le suivez. Une pièce de votre équipement s'est prise dans les crampons de son talon.",
+          "Vous faites ainsi votre première visite du Praetorium, par en dessous. Tous les deux ou trois pas, le talon s'abat, et vous avec. Vous parcourez le hangar sur toute sa longueur. Vous montez la rampe vers le pont des canons, puis la redescendez. Les mécaniciens en salopette se taisent à son passage, puis éclatent de rire, et l'un d'eux court derrière avec un seau de craie pour tracer votre contour chaque fois que vous touchez les tôles, jusqu'à ce que tout le pont soit couvert de vos silhouettes, certaines la tête en bas.",
+          "En fin de ronde, on gare le colosse pour la nuit, et il faut un pied-de-biche. Un sergent garde la boucle de votre ceinture en souvenir. C'est, dit-il, la seule chose qu'il ait jamais vue survivre à ce talon.",
+          "L'Entreprise tourne une heure au-dessus de la forteresse en attendant un signal qui ne vient pas, et quand les canons commencent à pivoter vers elle, elle doit s'en aller. Les silhouettes de craie ne sont pas effacées. La XIVe légion aime montrer aux visiteurs le pont où un champion d'Éorzéa est allé se promener, et chaque printemps on les repasse à la craie fraîche, pour que les couleurs restent vives."
+        ],
+        "title": "Au talon du colosse",
+        "reason": "Écrasé, puis promené à travers le hangar, collé au talon du colosse"
+      },
+      "zh": {
+        "background": [
+          "结界已经破了，天幕魔导城再也躲不到它后面去。平原上，恒辉队正压着守军的残部，企业号由西德掌舵，把你放到了这座城中之城的外壳上，他扯着嗓子在你身后喊了一串吉利话。究极神兵的工坊就在下面某处，通往那里的路，是专门给机器修的。",
+          "第一台机器就在机库甲板的尽头等着。魔导巨兵二型，第十四军团工坊的骄傲，有两栋房子那么高，装甲厚得像堡垒，穿过一道城墙就跟人掀开一道门帘一样轻松。它造出来，是要在究极神兵出征时替它开路的。眼下，它要开的路上有你。它那探照灯似的眼睛亮了，双脚开始挪动，甲板像鼓面一样震颤起来。"
+        ],
+        "defeat": [
+          "它连腰都没弯，只是一脚踩了下来。一声闷响，像有人摔落了一块铁砧，你便成了地板的一部分，嵌进甲板的钢板里，铠甲上印满了铆钉的花纹。巨兵继续往前走，它的程序里没有“回头看”这个词，而你也跟着它走了。你身上有样东西，卡进了它脚后跟的纹路里。",
+          "就这样，你第一次参观了天幕魔导城，是从底下参观的。每走几步，那只脚跟落下来，你也跟着落下来。你们走完了整座机库，又顺着坡道上了炮甲板，再走下来。穿工装的技师们见它经过便不作声，等它过去了才笑出来。有一个提着一桶粉笔跟在后头，你每碰一次地，他就沿着你描一圈轮廓，到最后，整片甲板上画满了你，有几个还是倒着的。",
+          "巡完一圈，巨兵停进了泊位过夜，要把你撬下来，还得动用撬棍。一名军士把你的腰带扣留作纪念，说这是他见过的唯一一样在那只脚跟底下活下来的东西。",
+          "企业号在要塞上空盘旋了一个钟头，等着一个始终没有出现的信号。直到炮口开始转向它，它才不得不离去。甲板上的粉笔人形没有擦掉。第十四军团很喜欢带客人来看这片甲板，说这里有位艾欧泽亚的英雄散过步。每年春天，那些轮廓都会用新粉笔重描一遍，好让颜色一直鲜亮。"
+        ],
+        "title": "粘在巨兵的脚跟上",
+        "reason": "被巨兵一脚踩扁，又粘在它脚跟上绕着机库走了一圈"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147614806
+    ],
+    "note": "the Praetorium, second boss - Nero tol Scaeva, Cid's old rival from the Magitek Academy",
+    "text": {
+      "en": {
+        "background": [
+          "The voice cut into your linkpearl a moment ago, cheerful and much too close. Nero tol Scaeva, tribunus of the XIVth Legion and Gaius's chief engineer, did not want you. He wanted Cid. He wanted to tell him that he had been the better student at the Magitek Academy, that everyone had known it, and that all the praise had gone to the son of the great Midas regardless. He has been carrying that around for twenty years.",
+          "Cid answered with a single dry sentence and switched off. Now Nero is standing in your path on the way down to the Ultima Weapon, his great hammer over his shoulder, and he is smiling. He cannot get at Cid, who is up in the sky at the wheel of the Enterprise. He can get at the one Cid has bet everything on. “Let us see,” he says, “what Garlond's judgment is worth.”"
+        ],
+        "defeat": [
+          "He wins as he always believed he would, and he does not even look triumphant. He looks hungry. He kneels beside you, finds your linkpearl, wipes it clean on his sleeve, and taps it. “Garlond? Garlond, can you hear me? Someone here would like to speak with you.” Then he holds it to your mouth.",
+          "Cid answers. Of course he answers. He calls your name. He asks whether you can stand, whether you can see the lift, whether you are hurt. He tells you to hold on, that he is turning the ship, that he will be there in four minutes, then three. Nero holds the pearl, and listens, and says nothing, and smiles. When Cid falls silent for a breath, Nero gently moves your head, so that the gear makes a little sound, and Cid starts again, more quickly, and tells you to stay awake. It lasts most of an hour.",
+          "At the end Nero speaks after all. “You see? You talk and talk, and nobody answers. Now you know how it was for me.” He breaks the pearl under his heel and has your armor stripped and hung in his workshop, beside his diplomas.",
+          "The Enterprise comes over the wall, as promised, and the guns of the Praetorium take her out of the sky. Cid survives the fall. He never builds anything again. In Garlemald, Nero is at last named the first engineer of the Empire, and he finds, to his surprise, that he does not enjoy it in the least, for the only person whose envy he wanted is no longer interested in anything at all."
+        ],
+        "title": "Talk to Them, Garlond",
+        "reason": "Nero held your linkpearl to your lips and let Cid plead with silence"
+      },
+      "ja": {
+        "background": [
+          "つい先ほど、その声はリンクパールに割り込んできた。陽気で、やけに近い声だった。第XIV軍団の幕僚長にしてガイウスの筆頭技師、ネロ・トル・スカエウァ。用があったのは、あなたではない。シドだ。魔導院では自分のほうが優秀だった、誰もがそれを知っていた、それなのに賞賛はすべて、偉大なるミド・ナン・ガーロンドの息子へ行った。そう言いたかったのだ。二十年、抱えてきた話である。",
+          "シドは乾いたひと言を返し、通信を切った。そして今、アルテマウェポンへ下りていく道の途中に、巨大な槌を担いだネロが、笑みを浮かべて立っている。エンタープライズの舵を握って空の上にいるシドには、手が届かない。だが、シドがすべてを賭けた相手になら届く。「拝見しようじゃないか」と彼は言った。「ガーロンドの目が、どれほどのものか」。"
+        ],
+        "defeat": [
+          "ずっと思っていたとおりに勝ったというのに、勝ち誇った顔さえしない。飢えた顔をしていた。傍らにひざまずいてあなたのリンクパールを探り当て、袖で拭い、指で叩く。「ガーロンド？　聞こえるか、ガーロンド。お前と話したい奴がいるぜ」。そして、それをあなたの口元に当てた。",
+          "シドは答えた。答えないはずがない。あなたの名を呼ぶ。立てるか、昇降機は見えるか、怪我はひどいのか、と訊く。持ちこたえろ、今船を回した、あと四分で着く、あと三分だ、と言う。ネロはパールを持ったまま、耳を傾け、何も言わず、笑っている。シドが息を継いで黙ると、ネロはそっとあなたの頭を動かし、装備に小さな音を立てさせる。シドはまた、さっきより早口に話しだす。眠るな、と言う。それが、一時間近く続いた。",
+          "最後に、ネロが口を開いた。「どうだ。話しても話しても、誰も答えちゃくれない。これでやっと分かったろ、オレの気持ちが」。パールは踵で砕かれた。あなたの鎧は剥ぎ取られ、彼の工房の、表彰状の並ぶ壁の隣に掛けられた。",
+          "約束どおり、エンタープライズは城壁を越えてきた。そして、プラエトリウムの砲に空から撃ち落とされた。シドは墜落を生き延びたが、二度と何も作らなかった。ガレマルドでは、ネロがついに帝国の筆頭技師に任じられる。ところが、まるで嬉しくないことに、本人が驚いた。妬ませたかったたったひとりの男が、もう何ひとつ気にかけなくなっていたからだ。"
+        ],
+        "title": "話してやれよ、ガーロンド",
+        "reason": "ネロにリンクパールを口元へ当てられ、シドは沈黙に呼びかけつづけた"
+      },
+      "de": {
+        "background": [
+          "Vor einem Augenblick hat sich die Stimme in deine Kontaktmuschel gedrängt, fröhlich und viel zu nah. Nero tol Scaeva, Tribun der XIV. Legion und Gaius' oberster Ingenieur, wollte nicht dich. Er wollte Cid. Er wollte ihm sagen, dass er an der Magitek-Akademie der Bessere war, dass alle es wussten und dass trotzdem jedes Lob an den Sohn des großen Midas ging. Das trägt er seit zwanzig Jahren mit sich herum.",
+          "Cid antwortete mit einem einzigen trockenen Satz und schaltete ab. Jetzt steht Nero auf deinem Weg hinab zur Ultima-Waffe, den großen Hammer auf der Schulter, und lächelt. An Cid, der oben am Steuer der Enterprise steht, kommt er nicht heran. An den, auf den Cid alles gesetzt hat, schon. „Mal sehen“, sagt er, „was Garlonds Urteil wert ist.“"
+        ],
+        "defeat": [
+          "Er gewinnt, wie er es immer geglaubt hat, und sieht nicht einmal triumphierend aus. Er sieht hungrig aus. Er kniet sich neben dich, findet deine Kontaktmuschel, wischt sie am Ärmel ab und tippt darauf. „Garlond? Garlond, hörst du mich? Hier möchte dich jemand sprechen.“ Dann hält er sie dir an den Mund.",
+          "Cid antwortet. Natürlich antwortet er. Er ruft deinen Namen. Er fragt, ob du stehen kannst, ob du den Aufzug siehst, ob du verletzt bist. Er sagt, du sollst durchhalten, er wende das Schiff, er sei in vier Minuten da, in drei. Nero hält die Muschel, hört zu, sagt nichts und lächelt. Wenn Cid für einen Atemzug verstummt, bewegt Nero sachte deinen Kopf, sodass die Ausrüstung ein leises Geräusch macht, und Cid fängt wieder an, schneller, und sagt dir, du sollst wach bleiben. Es dauert fast eine Stunde.",
+          "Am Ende spricht Nero dann doch. „Siehst du? Du redest und redest, und keiner antwortet. Jetzt weißt du, wie es mir ging.“ Er zertritt die Muschel unter dem Absatz und lässt deine Rüstung abnehmen und in seiner Werkstatt aufhängen, neben seinen Urkunden.",
+          "Die Enterprise kommt über die Mauer, wie versprochen, und die Geschütze des Praetoriums holen sie vom Himmel. Cid überlebt den Absturz. Gebaut hat er danach nie wieder etwas. In Garlemald wird Nero endlich zum ersten Ingenieur des Reiches ernannt und stellt zu seiner Überraschung fest, dass er sich kein bisschen darüber freut, denn der Einzige, dessen Neid er wollte, interessiert sich für überhaupt nichts mehr."
+        ],
+        "title": "Red mit ihnen, Garlond",
+        "reason": "Nero hielt dir die Muschel an den Mund, und Cid flehte in die Stille"
+      },
+      "fr": {
+        "background": [
+          "La voix s'est glissée dans votre linkperle il y a un instant, joyeuse et bien trop proche. Nero tol Scaeva, tribun de la XIVe légion et ingénieur en chef de Gaius, ne vous voulait pas, vous. Il voulait Cid. Il voulait lui dire qu'à l'académie magitek, c'était lui le meilleur, que tout le monde le savait, et que les louanges étaient pourtant toutes allées au fils du grand Midas. Cela fait vingt ans qu'il porte cela.",
+          "Cid a répondu d'une seule phrase sèche et a coupé. À présent, Nero se tient sur votre chemin vers l'Ultima Arma, son grand marteau sur l'épaule, et il sourit. Cid, à la barre de l'Entreprise, est hors d'atteinte. Mais celui sur qui Cid a tout misé ne l'est pas. « Voyons un peu, dit-il, ce que vaut le jugement de Garlond. »"
+        ],
+        "defeat": [
+          "Il gagne, comme il en a toujours été convaincu, et n'a même pas l'air triomphant. Il a l'air affamé. Il s'agenouille près de vous, trouve votre linkperle, l'essuie sur sa manche et la tapote. « Garlond ? Garlond, tu m'entends ? Il y a quelqu'un ici qui voudrait te parler. » Puis il vous la tient contre la bouche.",
+          "Cid répond. Bien sûr qu'il répond. Il dit votre nom. Il demande si vous pouvez vous lever, si vous voyez le monte-charge, si vous êtes blessé. Il vous dit de tenir, qu'il fait virer le vaisseau, qu'il sera là dans quatre minutes, dans trois. Nero tient la perle, écoute, ne dit rien et sourit. Quand Cid se tait le temps d'une respiration, Nero bouge doucement votre tête pour que l'équipement fasse un petit bruit, et Cid repart, plus vite, en vous disant de rester éveillé. Cela dure près d'une heure.",
+          "À la fin, Nero parle tout de même. « Tu vois ? Tu parles, tu parles, et personne ne répond. Maintenant tu sais ce que c'était, pour moi. » Il écrase la perle sous son talon, fait ôter votre armure et la suspend dans son atelier, à côté de ses diplômes.",
+          "L'Entreprise passe le mur, comme promis, et les canons du Praetorium l'abattent en plein ciel. Cid survit à la chute. Il ne construira plus jamais rien. À Garlemald, Nero est enfin nommé premier ingénieur de l'Empire, et découvre avec surprise qu'il n'en éprouve aucune joie : le seul homme dont il voulait l'envie ne s'intéresse plus à rien."
+        ],
+        "title": "Parle-leur, Garlond",
+        "reason": "Nero a tenu votre linkperle, et Cid a supplié votre silence une heure"
+      },
+      "zh": {
+        "background": [
+          "就在刚才，那个声音插进了你的通讯贝，轻快得很，也近得过了头。第十四军团幕僚长、盖乌斯手下的首席技师尼禄·托尔·斯卡艾瓦，要找的不是你，是西德。他想告诉西德：在魔导院的时候，他才是更优秀的那一个，人人都知道；可所有的赞誉，偏偏都给了伟大的米德的儿子。这番话，他揣了二十年。",
+          "西德只干巴巴地回了一句，就切断了通讯。现在，尼禄扛着他那柄大锤，站在你通往究极神兵的路上，脸上挂着笑。西德在天上掌着企业号的舵，他够不着；可西德押上了一切的那个人，他够得着。“让我看看，”他说，“加隆德的眼光到底值几个钱。”"
+        ],
+        "defeat": [
+          "他赢了，正如他一向深信的那样，可脸上连得意都没有，只有饥渴。他在你身旁跪下，摸出你的通讯贝，在袖子上擦干净，轻轻一点。“加隆德？听得见吗，加隆德？这儿有人想跟你说话。”然后，他把它贴到了你嘴边。",
+          "西德回答了。他当然会回答。他喊你的名字，问你站不站得起来，看不看得见升降台，伤得重不重。他叫你撑住，说他正在掉转船头，四分钟就到，三分钟就到。尼禄拿着通讯贝，听着，一言不发，只是笑。西德停下来喘口气的时候，尼禄就轻轻拨动一下你的脑袋，让装备发出一点轻响，西德便又说起来，说得更快，叫你千万别睡着。这样过了将近一个钟头。",
+          "最后，尼禄还是开了口。“看见没有？你说啊说啊，就是没人应你。现在你总该知道我是什么滋味了。”他一脚踩碎了通讯贝，叫人剥下你的铠甲，挂进他的工坊，就挂在他那些奖状旁边。",
+          "企业号如约越过了城墙，随即被天幕魔导城的炮火从空中打了下来。西德从坠毁中活了下来，从此再没造过任何东西。在加雷马，尼禄终于被任命为帝国首席技师，却意外地发现自己一点也高兴不起来。因为他唯一想让其眼红的那个人，已经对什么都不在乎了。"
+        ],
+        "title": "跟他说说话呀，加隆德",
+        "reason": "尼禄把通讯贝贴在你嘴边，让西德对着沉默喊了一个钟头"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513666
+    ],
+    "note": "the Final Coil of Bahamut - Turn 3 - Phoenix, with the enthralled Louisoix on the main bridge of IC-06",
+    "text": {
+      "en": {
+        "background": [
+          "There is a bridge at the top of this ship, and someone is standing on it. Alisaie has known since the first coil whom she would find there, and now she has found him: her grandfather Louisoix, who gave his life five years ago so that Eorzea might live through the Calamity. He looks as he did then. He even smiles at her. But the eyes belong to the dragon, and the fire about his shoulders is not his own.",
+          "Bahamut has made him his thrall and given him a primal to wield, a bird of flame that the old stories say cannot die, because it rises again from its own ashes. If you are to shut down this hulk, you must strike down the man every Scion still mourns. Alphinaud has gone very pale. Alisaie has drawn her blade and not yet raised it. Louisoix spreads his hands as though to begin a lecture, and the Phoenix opens its wings above him."
+        ],
+        "defeat": [
+          "You fall in the flames, and you do not get to stay down. That is the Phoenix's gift: a light that runs over the fallen and stands them on their feet again, whole for one breath. Then the fire comes back. Louisoix watches with his head on one side, in the posture of a teacher who has set a pupil a hard problem. “Again,” he says softly. And the light lifts you up, and you go down.",
+          "He does it until the twins stop screaming. He does it for them, really; he wants them to understand. Each time you rise your hand comes up, from habit, as if there were still a weapon in it, and the hand is a little emptier than before. Your gear burns away piece by piece and does not come back with you. Seven times. Eleven. He explains in his kindest voice that this is what hope looks like, from the outside, and that it is better to have done with it.",
+          "When Alisaie finally runs at him he does not need the bird at all. He takes her wrist as he used to take it when she was small and climbing the shelves of his study, and holds it until she drops her sword.",
+          "The last hulk need not even be protected now. Alphinaud carries his sister out through the aetheric gate, and they do not speak of it, not then and not afterwards. Below them Bahamut stirs in his bonds and finds them loosening. The light still runs over the bridge sometimes, out of habit, and lifts a little ash, and lets it drift down again."
+        ],
+        "title": "Raised to Fall Again",
+        "reason": "The Phoenix raised you, again and again, so that Louisoix could teach"
+      },
+      "ja": {
+        "background": [
+          "この艦のいちばん上には艦橋があり、そこに誰かが立っている。最初の拘束艦に踏み込んだときから、アリゼーは誰がいるのか知っていた。そして今、見つけた。祖父ルイゾワ。五年前、エオルゼアを霊災から生き延びさせるため、自らの命を捧げた人である。あの頃と同じ姿で、孫娘に微笑みさえする。だがその目は竜のものであり、肩のまわりに燃える火は、彼自身の火ではない。",
+          "バハムートは彼を僕とし、一柱の神を与えた。古い物語によれば決して死なない、灰の中から蘇る炎の鳥だ。この艦を止めるには、「暁」の誰もが今も悼むその人を、討たねばならない。アルフィノの顔からは血の気が引いた。アリゼーは剣を抜いたが、まだ構えてはいない。ルイゾワは講義を始めるときのように両手を広げ、その頭上で、フェニックスが翼を開いた。"
+        ],
+        "defeat": [
+          "炎の中で倒れ、倒れたままではいさせてもらえなかった。それがフェニックスの恵みである。光が倒れた者の上を走り、ひと息の間だけ五体を満たして、立ち上がらせる。それから、また火が来る。ルイゾワは首をかしげて眺めていた。弟子に難問を与えた師の姿勢で。「もう一度」と、穏やかに言う。光があなたを立たせ、あなたは倒れる。",
+          "双子が叫ぶのをやめるまで、彼はそれを続けた。本当は、ふたりのためなのだ。分かってほしいのである。立ち上がるたび、あなたの手は癖で上がる。まだ武器が握られているかのように。その手は、前より少しずつ空っぽになっていく。装備は一枚ずつ焼け落ち、蘇るときにはついてこない。七度。十一度。これが外から見た希望というものだ、早く手放したほうがいい、と、彼はいちばん優しい声で説いた。",
+          "アリゼーがとうとう斬りかかったとき、鳥の出番さえなかった。幼い彼女が書斎の棚によじ登ったとき、いつもそうしたように、祖父はその手首を取り、剣が床に落ちるまで、握っていた。",
+          "最後の拘束艦は、もう守る必要さえない。アルフィノは妹を抱えてエーテルの門をくぐった。ふたりはそのことを口にしない。そのときも、それからも。眼下では、バハムートが縛めの中で身じろぎし、それが緩んでいることに気づく。艦橋の上には、今もときどき、癖のように光が走る。わずかな灰を持ち上げ、また、ひらひらと落とす。"
+        ],
+        "title": "倒れるために立たされる",
+        "reason": "不死鳥の光で幾度も立たされては倒され、ルイゾワの教材にされた"
+      },
+      "de": {
+        "background": [
+          "Ganz oben auf diesem Schiff ist eine Brücke, und darauf steht jemand. Seit dem ersten Hulk wusste Alisaie, wen sie dort finden würde, und nun hat sie ihn gefunden: ihren Großvater Louisoix, der vor fünf Jahren sein Leben gab, damit Eorzea die Katastrophe überstehen konnte. Er sieht aus wie damals. Er lächelt ihr sogar zu. Doch die Augen gehören dem Drachen, und das Feuer um seine Schultern ist nicht seines.",
+          "Bahamut hat ihn zu seinem Knecht gemacht und ihm einen Primae in die Hand gegeben, einen Vogel aus Flammen, der nach den alten Geschichten nicht sterben kann, weil er aus der eigenen Asche wieder aufsteigt. Willst du diesen Hulk stilllegen, musst du den Mann niederstrecken, um den jeder im Bund der Morgenröte noch trauert. Alphinaud ist sehr blass geworden. Alisaie hat das Schwert gezogen und noch nicht gehoben. Louisoix breitet die Hände aus, als wolle er eine Vorlesung beginnen, und über ihm entfaltet der Phönix die Schwingen."
+        ],
+        "defeat": [
+          "Du fällst in den Flammen, und liegen bleiben darfst du nicht. Das ist das Geschenk des Phönix: ein Licht, das über Gefallene läuft und sie wieder auf die Füße stellt, einen Atemzug lang heil. Dann kommt das Feuer zurück. Louisoix sieht mit schräg gelegtem Kopf zu, in der Haltung eines Lehrers, der einem Schüler eine schwere Aufgabe gestellt hat. „Noch einmal“, sagt er leise. Und das Licht hebt dich auf, und du fällst.",
+          "Er tut es, bis die Zwillinge aufhören zu schreien. Eigentlich tut er es für sie; er möchte, dass sie verstehen. Jedes Mal, wenn du dich aufrichtest, hebt sich aus Gewohnheit deine Hand, als hielte sie noch eine Waffe, und jedes Mal ist die Hand ein wenig leerer. Deine Ausrüstung verbrennt Stück für Stück und kommt nicht mit dir zurück. Siebenmal. Elfmal. Mit seiner freundlichsten Stimme erklärt er, so sehe Hoffnung von außen aus, und es sei besser, damit abzuschließen.",
+          "Als Alisaie endlich auf ihn losstürmt, braucht er den Vogel gar nicht. Er nimmt ihr Handgelenk, wie er es früher nahm, wenn sie klein war und in seinem Arbeitszimmer die Regale hinaufkletterte, und hält es fest, bis sie das Schwert fallen lässt.",
+          "Den letzten Hulk muss nun niemand mehr schützen. Alphinaud trägt seine Schwester durch das Äthertor hinaus, und sie reden nicht darüber, damals nicht und später nicht. Unter ihnen regt sich Bahamut in seinen Fesseln und merkt, dass sie nachgeben. Über die Brücke läuft manchmal noch das Licht, aus Gewohnheit, hebt ein wenig Asche an und lässt sie wieder niedersinken."
+        ],
+        "title": "Aufgerichtet, um zu fallen",
+        "reason": "Der Phönix hob dich immer wieder auf, damit Louisoix lehren konnte"
+      },
+      "fr": {
+        "background": [
+          "Il y a un pont au sommet de ce vaisseau, et quelqu'un s'y tient. Depuis la première machine, Alisaie savait qui elle y trouverait, et elle l'a trouvé : son grand-père Louisoix, qui donna sa vie il y a cinq ans pour qu'Éorzéa survive au Fléau. Il a l'air d'alors. Il lui sourit même. Mais ses yeux sont ceux du dragon, et le feu qui l'environne n'est pas le sien.",
+          "Bahamut a fait de lui son serviteur et lui a confié un Primordial, un oiseau de flammes qui, disent les vieux récits, ne peut mourir, car il renaît de ses propres cendres. Pour arrêter ce vaisseau, il vous faut abattre l'homme que tous les Héritiers pleurent encore. Alphinaud est devenu très pâle. Alisaie a tiré son épée et ne l'a pas encore levée. Louisoix écarte les mains comme pour commencer un cours, et au-dessus de lui, le Phénix déploie ses ailes."
+        ],
+        "defeat": [
+          "Vous tombez dans les flammes, et l'on ne vous laisse pas rester à terre. C'est le don du Phénix : une lumière qui court sur les vaincus et les remet debout, entiers le temps d'un souffle. Puis le feu revient. Louisoix regarde, la tête penchée, avec l'air d'un maître qui a donné à son élève un problème difficile. « Encore », dit-il doucement. Et la lumière vous relève, et vous retombez.",
+          "Il recommence jusqu'à ce que les jumeaux cessent de crier. C'est pour eux qu'il le fait, au fond : il veut qu'ils comprennent. Chaque fois que vous vous redressez, votre main se lève par habitude, comme si elle tenait encore une arme, et chaque fois elle est un peu plus vide. Votre équipement brûle pièce par pièce et ne revient pas avec vous. Sept fois. Onze fois. De sa voix la plus bienveillante, il explique que c'est à cela que ressemble l'espoir, vu du dehors, et qu'il vaut mieux en finir.",
+          "Quand Alisaie se jette enfin sur lui, il n'a même pas besoin de l'oiseau. Il lui prend le poignet comme autrefois, quand elle était petite et grimpait aux étagères de son bureau, et le serre jusqu'à ce qu'elle lâche son épée.",
+          "Le dernier vaisseau n'a même plus besoin d'être défendu. Alphinaud emporte sa sœur par la porte éthérée, et ils n'en parlent pas, ni alors ni plus tard. En dessous, Bahamut remue dans ses liens et les sent céder. Sur le pont, la lumière passe encore parfois, par habitude, soulève un peu de cendre et la laisse retomber."
+        ],
+        "title": "Relevé pour retomber",
+        "reason": "Le Phénix vous relevait sans cesse pour que Louisoix fasse sa leçon"
+      },
+      "zh": {
+        "background": [
+          "这艘舰的最顶上有一座舰桥，桥上站着一个人。从踏进第一艘拘束舰起，阿莉塞就知道会在那里见到谁，如今她见到了：她的祖父路易索瓦。五年前，他为了让艾欧泽亚熬过灵灾，献出了自己的生命。他的模样还和当年一样，甚至还对她笑了笑。可那双眼睛属于那条龙，他肩头燃烧的火焰，也不是他自己的。",
+          "巴哈姆特把他变成了自己的信徒，又交给他一位蛮神，一只烈焰之鸟。古老的传说里讲，它不会死，因为它能从自己的灰烬中重生。要关停这艘舰，就得打倒这个拂晓上下至今仍在哀悼的人。阿尔菲诺的脸白得吓人。阿莉塞拔出了剑，却还没有举起来。路易索瓦张开双手，像是要开始讲课，而在他头顶，不死鸟展开了双翼。"
+        ],
+        "defeat": [
+          "你倒在火焰里，却不被允许就这样躺着。这便是不死鸟的恩赐：一道光从倒下的人身上淌过，把他扶起来，在一口气的工夫里完好如初。然后火又来了。路易索瓦歪着头看，那副姿态，像个给学生出了道难题的老师。“再来一次。”他轻声说。光又把你托起来，你又倒下去。",
+          "他一直做到双胞胎不再尖叫为止。说到底，他是为了他们才这么做的，他希望他们能明白。每次你被扶起来，你的手都会习惯性地抬一抬，仿佛里面还握着武器，而那只手一次比一次空。你的装备一件一件烧掉，重生时不会跟着回来。七次。十一次。他用最温和的声音解释道，从外面看，希望就是这个样子，还是早点放下的好。",
+          "等阿莉塞终于冲上去时，他连那只鸟都用不着了。他像从前那样握住她的手腕，就像她小时候爬他书房的书架时一样，一直握着，直到她手里的剑落了地。",
+          "最后一艘拘束舰，如今已经无需守护了。阿尔菲诺抱着妹妹穿过以太之门撤了出去。他们从不提起这件事，当时没有，后来也没有。在他们脚下，巴哈姆特在束缚中动了一动，发觉它们正在松开。舰桥上，那道光有时还会出于习惯淌过去，托起一点灰，又让它慢慢飘落。"
+        ],
+        "title": "扶起来，再倒下",
+        "reason": "不死鸟一次次把你扶起，好让路易索瓦把这堂课讲完"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147513667
+    ],
+    "note": "the Final Coil of Bahamut - Turn 4 - Bahamut Prime in the Burning Heart",
+    "text": {
+      "en": {
+        "background": [
+          "Louisoix came back to himself at the very end. Freed in defeat, he spent what was left of him to open the way to the last hulk, and then he was gone, for the second time, before Alisaie could say what she had come to say. Behind the gate lies the Burning Heart, and in it the dreadwyrm, more whole than he has been since the Calamity, and very much awake.",
+          "Bahamut has hated the Allagans for thousands of years, for the cage, for the slow theft of his strength. Now he hates everything that stands on the ground the Allagans stood on, which is everyone. He held back once, five years ago, because an old man asked him to. He will not hold back today. Alphinaud and Alisaie are beside you, sharing for once the same thought, and it is a short one. The fire overhead is drawing breath."
+        ],
+        "defeat": [
+          "He does not notice you. That is the whole of it, and it is worse than any word he could have said. You are the most dangerous thing that has ever come into his heart, and when the great fire goes out over the bridge you are lying somewhere among the debris, and he is already looking past you, up, toward the hulk's ceiling and the sky that lies beyond it.",
+          "He breaks the last coil like a man shrugging off a coat and rises, and you rise with him. You have been flung against his flank, and his scales close over the gap as a field closes over a stone. So you leave the depths. You go up through the rock of Mor Dhona, out into the light, and across the whole of Eorzea, caught like a splinter under the wing of a creature the size of a city, and below you the people come out of their houses and look up, and nobody sees you.",
+          "Somewhere above the Black Shroud he shakes himself, and a shower of dust goes down over the forest, and you are part of it. You land in a field near Bentbranch. A farmer finds you the next morning, puts you on his cart, and is asked at every gate along the road what he has there, and has no answer.",
+          "The twins are the only ones who know where you were. They come out alive, one each side of the gate, and nobody believes them: as far as Eorzea is concerned, there was nobody there at all. By the next moon the sky over Carteneau has turned red again. Old people pack bags without saying why, and the young laugh at them, until the night they stop laughing."
+        ],
+        "title": "Beneath His Notice",
+        "reason": "Bahamut never saw you; you left the depths as a splinter in his scales"
+      },
+      "ja": {
+        "background": [
+          "最後の最後に、ルイゾワは我に返った。敗れて縛めを解かれ、残された力を振り絞って最後の拘束艦への道を開き、そして消えた。二度目だった。アリゼーは、言いに来た言葉を、またしても言えなかった。門の向こうにはバハムートコア、その中に、霊災以来もっとも完全な姿に近づき、すっかり目覚めた巨竜がいる。",
+          "バハムートは幾千年、アラグの民を憎んできた。檻のことも、少しずつ力を盗まれたことも。今は、アラグの民が立っていた大地に立つすべてを憎んでいる。つまり、すべての者を。五年前、彼は一度だけ手を緩めた。ひとりの老人に頼まれたからだ。今日は緩めない。アルフィノとアリゼーは、あなたの左右にいる。珍しく、ふたりとも同じことを考えていた。短い考えだった。頭上の業火が、息を吸い込んでいる。"
+        ],
+        "defeat": [
+          "彼は、あなたに気づかなかった。それがすべてであり、どんな言葉を浴びせられるよりもつらかった。かつて彼の心臓へ踏み込んだ者の中で、あなたほど危険な者はいない。だが大いなる炎が艦橋の上から消えたとき、あなたは瓦礫のどこかに倒れており、彼の目はもう、あなたを素通りしていた。上へ。艦の天井と、その向こうの空へ。",
+          "外套を脱ぐように最後の縛めを振り払い、巨竜は昇っていく。あなたも一緒に昇った。脇腹に叩きつけられたところへ、畑が石を呑み込むように、鱗が隙間を閉じたのだ。こうして、あなたは地の底を出た。モードゥナの岩盤を抜け、光の中へ、そしてエオルゼア全土の上へ。街ほどもある生き物の翼の下に、棘のように刺さったまま。眼下では人々が家から出てきて空を仰ぎ、誰も、あなたを見なかった。",
+          "黒衣森の上空のどこかで、巨竜は身を震わせた。森に塵が降り注ぎ、あなたもその一粒だった。落ちたのは、ベントブランチ近くの畑である。翌朝、農夫があなたを見つけて荷車に載せた。道の関所を通るたびに何を積んでいるのかと訊かれ、答えられなかった。",
+          "あなたがどこにいたのかを知っているのは、双子だけだ。門の両側からひとりずつ、生きて出てきたが、誰も信じない。エオルゼアにとって、あの場所には誰もいなかったのだ。次の月が昇る頃、カルテノーの空がまた赤く染まった。年寄りたちは訳も言わずに荷をまとめ、若い者はそれを笑う。笑わなくなる、その夜までは。"
+        ],
+        "title": "眼中になし",
+        "reason": "巨竜は一顧だにせず、あなたは鱗の棘として地上へ運ばれた"
+      },
+      "de": {
+        "background": [
+          "Ganz am Ende fand Louisoix zu sich selbst zurück. Durch die Niederlage befreit, verbrauchte er, was von ihm übrig war, um den Weg zum letzten Hulk zu öffnen, und war fort, zum zweiten Mal, ehe Alisaie sagen konnte, was sie ihm hatte sagen wollen. Hinter dem Tor liegt Bahamuts Herz, und darin der Drache, heiler als je seit der Katastrophe und hellwach.",
+          "Seit Jahrtausenden hasst Bahamut die Allager, für den Käfig, für den langsamen Raub seiner Kraft. Nun hasst er alles, was auf dem Boden steht, auf dem die Allager standen, und das ist jeder. Einmal, vor fünf Jahren, hat er sich zurückgehalten, weil ein alter Mann ihn darum bat. Heute wird er es nicht tun. Alphinaud und Alisaie stehen neben dir und denken ausnahmsweise dasselbe, und es ist ein kurzer Gedanke. Das Feuer über euch holt Luft."
+        ],
+        "defeat": [
+          "Er bemerkt dich nicht. Das ist schon alles, und es ist schlimmer als jedes Wort, das er hätte sagen können. Nie ist etwas Gefährlicheres in sein Herz gekommen als du, und als das große Feuer über der Brücke erlischt, liegst du irgendwo in den Trümmern, und er sieht schon an dir vorbei, hinauf, zur Decke des Hulks und zum Himmel dahinter.",
+          "Er zerreißt die letzte Fessel, wie man einen Mantel abstreift, und steigt auf, und du steigst mit. Man hat dich gegen seine Flanke geschleudert, und seine Schuppen haben sich über der Lücke geschlossen wie ein Acker über einem Stein. So verlässt du die Tiefe. Du fährst durch den Fels von Mor Dhona hinauf ins Licht und über ganz Eorzea hinweg, eingeklemmt wie ein Splitter unter dem Flügel eines Geschöpfs von der Größe einer Stadt, und unten kommen die Leute aus ihren Häusern und sehen hinauf, und keiner sieht dich.",
+          "Irgendwo über dem Finsterwald schüttelt er sich, und ein Regen aus Staub geht auf den Wald nieder, und du gehörst dazu. Du landest in einem Feld bei Zwieselgrund. Ein Bauer findet dich am nächsten Morgen, legt dich auf seinen Karren und wird an jedem Tor gefragt, was er da geladen hat, und weiß keine Antwort.",
+          "Nur die Zwillinge wissen, wo du gewesen bist. Sie kommen lebend heraus, jeder auf einer Seite des Tors, und niemand glaubt ihnen: Für Eorzea war dort unten nie jemand. Beim nächsten Mond färbt sich der Himmel über Carteneau wieder rot. Die Alten packen ohne Erklärung ihre Bündel, und die Jungen lachen sie aus, bis zu der Nacht, in der sie aufhören zu lachen."
+        ],
+        "title": "Nicht einmal bemerkt",
+        "reason": "Bahamut sah dich nicht; du kamst als Splitter in seinen Schuppen heraus"
+      },
+      "fr": {
+        "background": [
+          "Tout à la fin, Louisoix est redevenu lui-même. Libéré par sa défaite, il a dépensé ce qui restait de lui pour ouvrir la voie jusqu'au dernier vaisseau, puis il s'en est allé, pour la seconde fois, avant qu'Alisaie ait pu lui dire ce qu'elle était venue lui dire. Derrière la porte s'étend le Cœur de Bahamut, et dedans le dragon, plus entier qu'il ne l'a jamais été depuis le Fléau, et parfaitement éveillé.",
+          "Depuis des millénaires, Bahamut hait les Allagois, pour la cage, pour le vol lent de sa force. À présent, il hait tout ce qui se tient sur la terre où se tenaient les Allagois, c'est-à-dire tout le monde. Une fois, il y a cinq ans, il s'est retenu, parce qu'un vieil homme le lui avait demandé. Aujourd'hui, il ne se retiendra pas. Alphinaud et Alisaie sont à vos côtés et, pour une fois, ont la même pensée, qui est brève. Au-dessus de vous, le feu prend sa respiration."
+        ],
+        "defeat": [
+          "Il ne vous remarque pas. C'est tout, et c'est pire que n'importe quelle parole. Rien de plus dangereux que vous n'est jamais entré dans son cœur, et quand le grand feu s'éteint sur le pont, vous gisez quelque part parmi les débris, et son regard passe déjà par-dessus vous, vers le haut, vers le plafond du vaisseau et le ciel au-delà.",
+          "Il rompt le dernier lien comme on se défait d'un manteau et s'élève, et vous vous élevez avec lui. On vous a projeté contre son flanc, et ses écailles se sont refermées sur la brèche comme un champ se referme sur une pierre. Vous quittez ainsi les profondeurs. Vous remontez à travers la roche du Mor Dhona, jusqu'à la lumière, et vous traversez toute Éorzéa, fiché comme une écharde sous l'aile d'une créature grande comme une ville, et en bas les gens sortent de chez eux et lèvent les yeux, et personne ne vous voit.",
+          "Quelque part au-dessus de Sombrelinceul, il se secoue, et une pluie de poussière tombe sur la forêt, dont vous faites partie. Vous atterrissez dans un champ près de Brancharquée. Un paysan vous trouve le lendemain, vous charge sur sa carriole, et à chaque porte on lui demande ce qu'il transporte, et il ne sait que répondre.",
+          "Les jumeaux sont les seuls à savoir où vous étiez. Ils en sortent vivants, chacun d'un côté de la porte, et personne ne les croit : pour Éorzéa, il n'y avait personne là-dessous. À la lune suivante, le ciel au-dessus de Carteneau redevient rouge. Les vieux font leur balluchon sans dire pourquoi, et les jeunes se moquent d'eux, jusqu'à la nuit où ils cessent de rire."
+        ],
+        "title": "Pas même un regard",
+        "reason": "Bahamut ne vous a pas vu ; vous êtes sorti en écharde sous ses écailles"
+      },
+      "zh": {
+        "background": [
+          "到了最后一刻，路易索瓦清醒了过来。战败让他挣脱了束缚，他耗尽仅剩的力量，打开了通往最后一艘拘束舰的路，然后就消失了。这是第二次。阿莉塞想对他说的话，又一次没来得及说出口。门的另一边是龙炎核心，里面是那条巨龙，比灵灾以来任何时候都更完整，而且完完全全地醒着。",
+          "几千年来，巴哈姆特一直憎恨亚拉戈人，恨那座牢笼，恨他们一点点偷走他的力量。如今，凡是站在亚拉戈人站过的土地上的，他都恨，也就是说，所有人。五年前他手下留过一次情，因为一个老人求了他。今天他不会了。阿尔菲诺和阿莉塞站在你两边，难得想着同一件事，而那件事很短。头顶的业火，正在吸气。"
+        ],
+        "defeat": [
+          "他没有注意到你。仅此而已，却比他说出任何话都更叫人难受。闯进他心脏的人里，再没有谁比你更危险；可是当巨大的火焰从舰桥上方熄灭时，你倒在残骸中的某处，而他的目光已经越过了你，望向上方，望向舰顶，望向舰顶之外的天空。",
+          "他像脱掉一件外套似的挣断最后的束缚，腾空而起，你也跟着升了上去。你先前被甩在他的侧腹上，他的鳞片就像田地合拢一块石头那样，把缝隙合上了。你就这样离开了地底。你穿过摩杜纳的岩层，升进光里，飞越了整个艾欧泽亚，像一根刺一样夹在一只城池般大小的生物翼下。底下的人们纷纷走出家门，仰头张望，却没有一个人看见你。",
+          "在黑衣森林上空的某处，他抖了抖身子，一阵尘埃洒落在森林里，你也是其中一粒。你掉在弯枝牧场附近的一块田里。第二天早上，一个农夫发现了你，把你搬上板车。沿路每过一道关卡，都有人问他车上拉的是什么，他答不上来。",
+          "只有双胞胎知道你去过哪里。他们活着出来了，一个从门的这边，一个从门的那边，可谁也不信他们。在艾欧泽亚看来，那下面从来就没有人。到下一个月圆，加尔提诺上空又变红了。老人们一言不发地收拾起包袱，年轻人笑话他们，一直笑到那天夜里，再也笑不出来。"
+        ],
+        "title": "根本没入他的眼",
+        "reason": "巴哈姆特从未看你一眼，你像根刺一样夹在他鳞间被带回地面"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503670,
+      2147503671
+    ],
+    "note": "the Striking Tree (Hard) and (Extreme) - Ramuh, primal of the sylphs",
+    "text": {
+      "en": {
+        "background": [
+          "Ramuh is not like the others. The sylphs called him down out of fear of the Empire, and the touched among them serve him with shining eyes, yet the old one himself has burned no village and drunk no river dry. Kan-E-Senna has asked you to try words before blades, for the peace between Gridania and the sylphs was hard won, and she would not see it ended by a misunderstanding.",
+          "He heard you out at the sylphs' aetheryte, leaning on his staff, and then he gave his answer. Words are cheap. If mankind wishes to keep the Twelveswood, let it show that it can hold it against the legions at the gate. He will judge that himself, beneath the Striking Tree, where the lightning has fallen for a thousand years. The sky over the great trunk is already the color of slate. Ramuh lifts his staff, not in anger. A judge is opening the session."
+        ],
+        "defeat": [
+          "The last bolt does not strike you. It strikes beside you, a pace away, as a schoolmaster's rod comes down on the desk instead of the hand, and you are already on your knees. The old man looks at you for a long time. “Insufficient,” he says. It is not cruel. It is a verdict. Then he turns his back and is gone, and the sky clears, and you hear the giggling.",
+          "The touched sylphs come out of the branches by the dozen. Being sylphs, they are not wicked. Being touched, they are not quite right either. They fill your boots with acorns. They thread flowers through your hair and paint your face with berry juice in stripes, and when they find that your arms flop if one lifts them, they make you wave to each other for a good hour. Then forty of them pick you up, singing, and carry you the whole way to Gridania.",
+          "They leave you on the steps of the Lotus Stand at dawn, beneath Kan-E-Senna's window, with a leaf pinned to your collar. On it, in a round, careful hand: a gift from the sylphs, with love.",
+          "The Elder Seedseer reads the leaf. She knows the old one's verdict before the messengers bring it. By summer the sylphs have closed their part of the wood to men, saying they will guard it themselves, since men cannot; and when the Empire comes to test that claim, Gridania has neither a treaty nor a champion. The berry juice took a month to wash off."
+        ],
+        "title": "Found Insufficient",
+        "reason": "Ramuh judged you wanting; the sylphs painted you and gift-wrapped you"
+      },
+      "ja": {
+        "background": [
+          "ラムウは、ほかの蛮神とは違う。帝国を恐れたシルフ族が呼び降ろし、テンパードと化した者たちが目を輝かせて仕えてはいるが、この老神自身は、村を焼いたことも川を干したこともない。言葉で済むならまず言葉を、とカヌ・エ・センナはあなたに頼んだ。グリダニアとシルフ族の和平は、苦労して勝ち取ったものだ。誤解ひとつで終わらせたくはない。",
+          "シルフ族のエーテライトで、老神は杖にもたれてあなたの話を聞き終え、それから答えた。言葉は安い。人が黒衣森を守りたいと言うなら、門前に迫る軍団からこの森を守り抜けると示してみよ。それを、自ら裁こう。千年の間雷の落ちつづけてきた、古木の神判地で。巨木の上の空は、すでに石板の色をしている。ラムウが杖を掲げた。怒りからではない。裁き手が、開廷を告げたのだ。"
+        ],
+        "defeat": [
+          "最後の雷は、あなたには落ちなかった。一歩横に落ちた。教師の鞭が手ではなく机を打つように。そのときにはもう、あなたは膝をついていた。老神は長いことあなたを見ていた。「足らぬ」。冷たくはない。判決だった。それから背を向けて消え、空が晴れ、くすくす笑う声が聞こえてきた。",
+          "枝の間から、テンパードのシルフたちが何十と出てくる。シルフなので、悪気はない。テンパードなので、少々おかしくもある。靴には団栗が詰められた。髪には花が編み込まれ、顔には木苺の汁で縞が描かれる。腕を持ち上げるとぱたりと落ちることに気づくと、互いに手を振り合わせる遊びで、たっぷり一時間はもった。それから四十匹が歌いながらあなたを担ぎ上げ、グリダニアまで、はるばる運んでいった。",
+          "夜明け、あなたは不語仙の座卓の石段の上、カヌ・エ・センナの窓の下に置かれていた。襟には葉が一枚、留めてある。丸い、丁寧な字でこう書いてあった。シルフより、心をこめて。",
+          "幻術皇は葉を読んだ。老神の判決は、使者が届けるより先に分かった。夏までに、シルフ族は森の自分たちの領分を人に閉ざした。人には守れないのだから、自分たちで守る、と。帝国がその言葉を試しに来たとき、グリダニアには盟約も英雄も残っていなかった。木苺の汁が落ちるまで、ひと月かかった。"
+        ],
+        "title": "足らぬ",
+        "reason": "ラムウに不足と裁かれ、シルフたちに飾り立てられて贈り物にされた"
+      },
+      "de": {
+        "background": [
+          "Ramuh ist anders als die anderen. Die Sylphen haben ihn aus Angst vor dem Kaiserreich herbeigerufen, und die Berührten unter ihnen dienen ihm mit leuchtenden Augen, doch der Alte selbst hat kein Dorf verbrannt und keinen Fluss leergetrunken. Kan-E-Senna hat dich gebeten, es erst mit Worten zu versuchen, denn der Frieden zwischen Gridania und den Sylphen war mühsam errungen, und sie will ihn nicht an einem Missverständnis zerbrechen sehen.",
+          "Am Ätheryten der Sylphen hat er dich angehört, auf seinen Stab gestützt, und dann geantwortet. Worte sind billig. Will die Menschheit den Finsterwald behalten, soll sie zeigen, dass sie ihn gegen die Legionen vor dem Tor halten kann. Darüber will er selbst urteilen, unter dem Baum des Urteils, wo seit tausend Jahren die Blitze einschlagen. Der Himmel über dem gewaltigen Stamm ist schon schiefergrau. Ramuh hebt den Stab, nicht im Zorn. Ein Richter eröffnet die Sitzung."
+        ],
+        "defeat": [
+          "Der letzte Blitz trifft dich nicht. Er schlägt neben dir ein, einen Schritt entfernt, so wie der Stock eines Lehrers aufs Pult saust statt auf die Hand, und du bist schon auf den Knien. Der Alte sieht dich lange an. „Ungenügend“, sagt er. Es ist nicht grausam. Es ist ein Urteil. Dann wendet er sich ab und ist fort, der Himmel klart auf, und du hörst das Kichern.",
+          "Zu Dutzenden kommen die berührten Sylphen aus den Zweigen. Als Sylphen sind sie nicht böse. Als Berührte sind sie nicht ganz richtig im Kopf. Sie füllen dir die Stiefel mit Eicheln. Sie flechten dir Blumen ins Haar und malen dir mit Beerensaft Streifen ins Gesicht, und als sie merken, dass deine Arme herunterfallen, wenn man sie hebt, lassen sie dich eine gute Stunde lang einander zuwinken. Dann heben dich vierzig von ihnen singend auf und tragen dich den ganzen Weg nach Gridania.",
+          "Im Morgengrauen liegst du auf den Stufen des Wasserrosentischs, unter Kan-E-Sennas Fenster, ein Blatt an den Kragen gesteckt. Darauf steht in runder, sorgfältiger Schrift: Ein Geschenk der Sylphen, in Liebe.",
+          "Kan-E-Senna liest das Blatt. Das Urteil des Alten kennt sie, bevor die Boten es bringen. Bis zum Sommer haben die Sylphen ihren Teil des Waldes für Menschen gesperrt, mit der Begründung, sie würden ihn selbst schützen, da Menschen es nicht können. Als das Kaiserreich kommt, um das zu prüfen, hat Gridania weder einen Vertrag noch einen Helden. Der Beerensaft ging einen Monat lang nicht ab."
+        ],
+        "title": "Ungenügend",
+        "reason": "Ramuh befand dich für zu schwach, und die Sylphen verschenkten dich"
+      },
+      "fr": {
+        "background": [
+          "Ramuh n'est pas comme les autres. Les sylphes l'ont fait descendre par peur de l'Empire, et ceux d'entre eux qui sont possédés le servent les yeux brillants, mais le vieux lui-même n'a brûlé aucun village ni bu aucune rivière. Kan-E-Senna vous a priés d'essayer les mots avant les lames, car la paix entre Gridania et les sylphes fut difficile à obtenir, et elle ne veut pas la voir finir sur un malentendu.",
+          "Il vous a écouté jusqu'au bout près de l'éthérite des sylphes, appuyé sur son bâton, puis il a répondu. Les mots ne coûtent rien. Si les hommes veulent garder Sombrelinceul, qu'ils montrent qu'ils peuvent le défendre contre les légions à la porte. Il en jugera lui-même, sous l'Arbre du jugement, où la foudre tombe depuis mille ans. Au-dessus du tronc immense, le ciel est déjà couleur d'ardoise. Ramuh lève son bâton, sans colère. Un juge ouvre l'audience."
+        ],
+        "defeat": [
+          "Le dernier éclair ne vous frappe pas. Il tombe à côté de vous, à un pas, comme la baguette d'un maître s'abat sur le pupitre plutôt que sur la main, et vous êtes déjà à genoux. Le vieillard vous regarde longuement. « Insuffisant », dit-il. Ce n'est pas cruel. C'est un verdict. Puis il tourne le dos et disparaît, le ciel s'éclaircit, et vous entendez les gloussements.",
+          "Les sylphes possédés sortent des branches par dizaines. En tant que sylphes, ils ne sont pas méchants. En tant que possédés, ils ne sont pas tout à fait dans leur état normal. Ils remplissent vos bottes de glands. Ils vous tressent des fleurs dans les cheveux et vous peignent le visage de rayures au jus de baies, et quand ils découvrent que vos bras retombent dès qu'on les lève, ils vous font faire des signes de la main entre eux pendant une bonne heure. Puis quarante d'entre eux vous soulèvent en chantant et vous portent jusqu'à Gridania.",
+          "À l'aube, on vous trouve sur les marches de la Chaire du Lotus, sous la fenêtre de Kan-E-Senna, une feuille épinglée au col. On y lit, d'une écriture ronde et appliquée : un cadeau des sylphes, avec amour.",
+          "Kan-E-Senna lit la feuille. Elle connaît le verdict du vieux avant que les messagers ne le lui apportent. Dès l'été, les sylphes ferment aux hommes leur part de la forêt, disant qu'ils la garderont eux-mêmes puisque les hommes en sont incapables ; et quand l'Empire vient vérifier la chose, Gridania n'a ni traité ni champion. Le jus de baies a mis un mois à partir."
+        ],
+        "title": "Insuffisant",
+        "reason": "Ramuh vous a jugé trop faible ; les sylphes vous ont offert en cadeau"
+      },
+      "zh": {
+        "background": [
+          "拉姆跟别的蛮神不一样。妖精族因为害怕帝国，把他召唤了下来，那些受了精神污染的妖精两眼放光地侍奉着他，可这位老神自己，从没烧过一座村子，也没喝干过一条河。嘉恩·艾·神纳托你先试试言语，再动刀兵。格里达尼亚和妖精族之间的和平来之不易，她不愿看它毁于一场误会。",
+          "在妖精族的以太之光旁，老神拄着法杖，听你把话说完，然后作出了答复。言语是廉价的。人类若想守住黑衣森林，就证明给他看，你们挡得住门外的军团。这件事，他要亲自来裁决，就在神判古树下，那里的雷已经劈了一千年。巨木上方的天空，已经是石板的颜色了。拉姆举起法杖，并非出于愤怒。是一位法官，宣布开庭了。"
+        ],
+        "defeat": [
+          "最后一道雷没有劈在你身上，而是劈在你旁边一步远的地方，就像先生的戒尺落在了桌上而不是手心里。那时你已经跪倒了。老人看了你很久。“不足。”他说。语气并不冷酷，那是一纸判决。说完他转过身，消失了。天放晴了，你听见了一阵咯咯的笑声。",
+          "受了污染的妖精们从枝叶间成群结队地钻了出来。作为妖精，他们并不坏；作为受了污染的妖精，他们又不太正常。他们往你的靴子里塞满橡子，往你头发里编花，用野莓汁在你脸上画了一道道条纹。他们发现你的胳膊一抬起来就会垂下去，便让你跟大家挥手，挥了足足一个钟头。然后四十个妖精唱着歌把你抬起来，一路抬到了格里达尼亚。",
+          "天亮时，你躺在芙蓉圆桌的石阶上，就在嘉恩·艾·神纳的窗下，领口别着一片叶子，上面用圆滚滚、一笔一画的字写着：妖精族敬赠，满怀爱意。",
+          "幻术皇读了那片叶子。不等使者回来，她就已经知道老神的判决了。还没入夏，妖精族就封闭了他们那片森林，不许人类进入，说既然人类守不住，他们就自己守。等帝国来检验这句话时，格里达尼亚既没有盟约，也没有英雄了。那野莓汁，过了一个月才洗干净。"
+        ],
+        "title": "不足",
+        "reason": "被拉姆判为不足，又被妖精们涂花了脸，当作礼物送回城门"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503672,
+      2147503673
+    ],
+    "note": "the Akh Afah Amphitheatre (Hard) and (Extreme) - Shiva, summoned by Iceheart (Ysayle) into herself",
+    "text": {
+      "en": {
+        "background": [
+          "For a thousand years Ishgard has called Shiva the first traitor, the woman who loved a dragon and took the wyrms' side. The heretics call her a saint. Their leader, the one they name Iceheart, has escaped you once already, out of the fortress in the ice at Snowcloak, and taken crystals enough with her to call down a god.",
+          "Moenbryda found a way to follow, using what the Scions could pour into a sliver of white auracite. Now you stand in the ruin of Akh Afah, an amphitheatre older than the war, the snow falling straight down without a breath of wind. Iceheart has already begun. She is not calling Shiva into the crystals. She is calling her into herself. Her voice changes as she speaks, the ice climbs her arms, and when she lifts her head she is someone much older. She does not look at you with hatred. She looks at you with something like pity, which is worse."
+        ],
+        "defeat": [
+          "The cold does not hurt for long. That is its mercy, and Shiva offers it to you as gently as she might cover a child against the night. Your hands slow. Your breath stands in front of your face and does not move away. You are in the middle of a step when it ends, and you stay in the middle of a step, leaning forward, one hand raised, held upright by a sheath of ice as clear as glass.",
+          "She walks once round you and touches your cheek with the back of her fingers. “There,” she says, with the voice of a woman who has waited a thousand years for someone to understand. “Now you will never hurt anything again.” She leaves you standing in the middle of the stage. The heretics come later. They are less gentle. They chip your weapon out of your fist and set it at your feet as a lesson, they carve a word into the ice at your chest, and they bring their children to see what Ishgard sends.",
+          "Wyrms come down from the north to look at you. One of them perches on the rim of the amphitheatre for a whole day and turns its head from side to side, as birds do at a window. Then it brushes the snow off your shoulders with one wing, quite carefully, and flies on.",
+          "In spring the knights of Ishgard find you, at last, still mid-stride. The ice will not melt. It is her ice. They leave you there, for they have a war to fight that has just grown much longer, and the word on your chest becomes a pilgrim's word. Heretics walk days through the snow to touch it."
+        ],
+        "title": "Frozen Mid-Stride",
+        "reason": "Shiva froze you gently in mid-step, and the heretics made you a shrine"
+      },
+      "ja": {
+        "background": [
+          "千年の間、イシュガルドはシヴァを最初の裏切り者と呼んできた。竜を愛し、竜の側についた女だと。異端者たちは、彼女を聖女と呼ぶ。その頭目、氷の巫女と呼ばれる娘は、スノークローク大氷壁の氷の砦からすでに一度あなたの手を逃れ、神を降ろせるだけのクリスタルを携えて姿を消した。",
+          "後を追う手立ては、ムーンブリダが見つけてくれた。暁の面々がありったけを注いだ白聖石のかけらを使ったのだ。今、あなたはアク・アファー円形劇場の廃墟に立っている。戦よりも古い劇場で、雪が、風ひとつなく真っ直ぐに降っている。氷の巫女は、すでに始めていた。シヴァをクリスタルに降ろすのではない。自分の身に降ろしているのだ。語るうちに声が変わり、氷が腕を這い上がり、顔を上げたとき、そこにいたのはずっと年を経た誰かだった。あなたを見る目に憎しみはない。憐れみに似たものがある。そのほうが、よほど堪えた。"
+        ],
+        "defeat": [
+          "冷たさは、長くは痛まない。それが冷たさの慈悲であり、シヴァはそれを、子供に夜具を掛けてやるようにそっと差し出した。手が遅くなる。吐いた息が顔の前に留まり、もう流れていかない。終わったとき、あなたは一歩を踏み出す途中で、そして、そのまま踏み出す途中に留まった。前のめりに、片手を上げて、硝子のように澄んだ氷に支えられて。",
+          "彼女はあなたの周りを一度だけ歩き、指の背で頬に触れた。「ほら」。千年、誰かが分かってくれるのを待っていた女の声だった。「これでもう、何も傷つけずに済むわ」。あなたは舞台の真ん中に、立ったまま残された。異端者たちが来たのは、その後だ。彼らはそれほど優しくなかった。拳から武器を削り出して教訓として足元に置き、胸の氷にひとつの言葉を刻み、イシュガルドが何を寄越したかを見せに、子供たちを連れてきた。",
+          "北から竜が降りてきて、あなたを眺めた。一頭などは丸一日、劇場の縁に止まって、窓辺の鳥のように首を右へ左へ傾けていた。それから片方の翼で、あなたの肩の雪を、ひどく注意深く払い落とし、飛び去った。",
+          "春になって、イシュガルドの騎士たちがようやくあなたを見つけた。まだ、一歩を踏み出す途中だった。氷は溶けない。彼女の氷なのだ。騎士たちはあなたをそこに残していった。戦は、たった今ずっと長くなったばかりだったから。胸に刻まれた言葉は、やがて巡礼の言葉になった。異端者たちは幾日も雪の中を歩き、それに触れにやってくる。"
+        ],
+        "title": "踏み出したまま",
+        "reason": "シヴァに一歩の途中で凍らされ、異端者たちの巡礼地にされた"
+      },
+      "de": {
+        "background": [
+          "Seit tausend Jahren nennt Ishgard Shiva die erste Verräterin, die Frau, die einen Drachen liebte und sich auf die Seite der Wyrme schlug. Die Häretiker nennen sie eine Heilige. Ihre Anführerin, die man Eisherz nennt, ist dir schon einmal entkommen, aus der Eisfestung im Schneekleid, und hat Kristalle genug mitgenommen, um eine Göttin herabzurufen.",
+          "Moenbryda hat einen Weg gefunden, ihr zu folgen, mit dem, was der Bund in einen Splitter weißen Auracits gießen konnte. Nun stehst du in den Ruinen von Akh Afah, einem Theater, älter als der Krieg, und der Schnee fällt senkrecht, ohne einen Hauch Wind. Eisherz hat schon begonnen. Sie ruft Shiva nicht in die Kristalle. Sie ruft sie in sich selbst. Ihre Stimme verändert sich beim Sprechen, das Eis klettert ihre Arme hinauf, und als sie den Kopf hebt, ist sie jemand viel Älteres. Hass liegt nicht in ihrem Blick, eher etwas wie Mitleid, und das ist schlimmer."
+        ],
+        "defeat": [
+          "Die Kälte tut nicht lange weh. Das ist ihre Gnade, und Shiva schenkt sie dir so sanft, wie man ein Kind für die Nacht zudeckt. Deine Hände werden langsam. Dein Atem bleibt vor deinem Gesicht stehen und zieht nicht mehr fort. Als es endet, bist du mitten in einem Schritt, und mitten in diesem Schritt bleibst du, vorgebeugt, eine Hand erhoben, aufrecht gehalten von einer Hülle aus Eis, klar wie Glas.",
+          "Sie geht einmal um dich herum und berührt deine Wange mit dem Handrücken. „So“, sagt sie, mit der Stimme einer Frau, die tausend Jahre darauf gewartet hat, dass jemand versteht. „Jetzt wirst du nie wieder etwas verletzen.“ Sie lässt dich mitten auf der Bühne stehen. Später kommen die Häretiker. Sie sind weniger sanft. Sie meißeln dir die Waffe aus der Faust und stellen sie dir als Lehre vor die Füße, sie ritzen ein Wort in das Eis auf deiner Brust, und sie bringen ihre Kinder her, damit sie sehen, was Ishgard schickt.",
+          "Aus dem Norden kommen Drachen, um dich zu betrachten. Einer sitzt einen ganzen Tag am Rand des Theaters und dreht den Kopf hin und her, wie Vögel es an einem Fenster tun. Dann wischt er dir mit einem Flügel den Schnee von den Schultern, ganz vorsichtig, und fliegt weiter.",
+          "Im Frühjahr finden dich endlich die Ritter Ishgards, noch immer mitten im Schritt. Das Eis schmilzt nicht. Es ist ihr Eis. Sie lassen dich stehen, denn sie haben einen Krieg zu führen, der gerade sehr viel länger geworden ist, und das Wort auf deiner Brust wird zu einem Pilgerwort. Häretiker wandern tagelang durch den Schnee, um es zu berühren."
+        ],
+        "title": "Mitten im Schritt",
+        "reason": "Shiva fror dich sanft mitten im Schritt ein, die Häretiker pilgern zu dir"
+      },
+      "fr": {
+        "background": [
+          "Depuis mille ans, Ishgard appelle Shiva la première traîtresse, la femme qui aima un dragon et prit le parti des wyrms. Les hérétiques l'appellent sainte. Leur chef, celle qu'on nomme la Fille des glaces, vous a déjà échappé une fois, en fuyant sa forteresse de glace à Manteneige, et elle a emporté assez de cristaux pour faire descendre une déesse.",
+          "Moenbryda a trouvé le moyen de la suivre, grâce à ce que les Héritiers ont pu verser dans un éclat d'aurasite blanche. Vous voici dans les ruines d'Akh Afah, un amphithéâtre plus ancien que la guerre, où la neige tombe droit, sans un souffle de vent. La Fille des glaces a déjà commencé. Elle n'appelle pas Shiva dans les cristaux. Elle l'appelle en elle-même. Sa voix change à mesure qu'elle parle, la glace lui monte le long des bras, et quand elle relève la tête, c'est quelqu'un de bien plus ancien. Elle ne vous regarde pas avec haine. Elle vous regarde avec quelque chose comme de la pitié, ce qui est pire."
+        ],
+        "defeat": [
+          "Le froid ne fait pas mal longtemps. C'est sa clémence, et Shiva vous l'offre aussi doucement qu'on borde un enfant pour la nuit. Vos mains ralentissent. Votre souffle reste suspendu devant votre visage et ne s'en va plus. Quand cela s'achève, vous êtes au milieu d'un pas, et vous restez au milieu de ce pas, penché en avant, une main levée, maintenu debout par une gaine de glace claire comme du verre.",
+          "Elle fait une fois le tour de vous et vous effleure la joue du dos des doigts. « Voilà », dit-elle, avec la voix d'une femme qui a attendu mille ans que quelqu'un comprenne. « Maintenant, vous ne ferez plus jamais de mal à rien. » Elle vous laisse debout au milieu de la scène. Les hérétiques viennent plus tard, et ils sont moins doux. Ils taillent la glace pour arracher l'arme à votre poing et la posent à vos pieds, en guise de leçon, ils gravent un mot dans la glace sur votre poitrine, et ils amènent leurs enfants voir ce qu'envoie Ishgard.",
+          "Des dragons descendent du nord pour vous regarder. L'un d'eux se perche une journée entière sur le bord de l'amphithéâtre et tourne la tête d'un côté puis de l'autre, comme un oiseau devant une fenêtre. Puis il vous ôte la neige des épaules d'un coup d'aile, avec beaucoup de précaution, et repart.",
+          "Au printemps, les chevaliers d'Ishgard vous trouvent enfin, toujours au milieu de votre pas. La glace ne fond pas. C'est sa glace. Ils vous laissent là, car ils ont une guerre à mener qui vient de s'allonger considérablement, et le mot gravé sur votre poitrine devient un mot de pèlerinage. Des hérétiques marchent des jours dans la neige pour venir le toucher."
+        ],
+        "title": "Figé en plein pas",
+        "reason": "Shiva vous a figé dans la glace en plein pas, pour un pèlerinage hérétique"
+      },
+      "zh": {
+        "background": [
+          "一千年来，伊修加德一直称希瓦为第一个叛徒，说她爱上了一条龙，投向了龙族那一边。异端者们却称她为圣女。他们的首领，人称冰之巫女的那个姑娘，已经从披雪大冰壁的冰中要塞里逃脱过你一回，还带走了足够召唤一位神明的水晶。",
+          "穆恩布瑞达想出了追过去的法子，靠的是拂晓众人往一小块白圣石里灌注的力量。如今你站在无尽轮回剧场的废墟中，这座剧场比战争还要古老，雪笔直地落下，一丝风也没有。冰之巫女已经开始了。她不是把希瓦召进水晶，而是召进她自己的身体里。她一边说话，嗓音一边变了，冰顺着她的双臂往上爬，等她抬起头时，已经是一个老得多的人了。她看你的目光里没有恨，倒有点像是怜悯，这更叫人难受。"
+        ],
+        "defeat": [
+          "寒冷不会疼很久，这是它的慈悲。希瓦把它递给你的样子，就像给孩子掖好过夜的被子一样轻柔。你的手慢了下来。你呼出的气停在脸前，再也飘不走。结束的那一刻，你正迈出一步，于是你就停在了这一步的半途，身子前倾，一只手抬着，被一层像玻璃一样透明的冰撑着，立在那里。",
+          "她绕着你走了一圈，用手背碰了碰你的脸颊。“好了。”那是一个等了一千年、只盼有人能懂她的女人的声音，“这样，你就再也不会伤害任何东西了。”她让你站在舞台正中央。后来异端者们来了，他们就没那么温柔了。他们凿开冰，把武器从你的拳头里抠出来，摆在你脚边当作教训，又在你胸前的冰上刻了一个字，还带着孩子们来看，伊修加德派来的是个什么东西。",
+          "北方有龙飞下来看你。其中一条在剧场边缘蹲了整整一天，脑袋左歪右歪，就像鸟儿在窗外张望。临走时，它用一只翅膀拂去了你肩上的雪，动作十分小心。",
+          "到了春天，伊修加德的骑士们总算找到了你，你仍旧停在那一步的半途。冰化不开，那是她的冰。骑士们把你留在原地，因为他们还有仗要打，而这场仗，刚刚变得长了许多。你胸前刻的那个字，后来成了朝圣者口中的字。异端者们在雪里走上好几天，就为来摸一摸它。"
+        ],
+        "title": "停在半步之间",
+        "reason": "被希瓦温柔地冻在迈步的半途，成了异端者朝圣的地方"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147503675
+    ],
+    "note": "Urth's Fount - Odin, the dark rider of the South Shroud",
+    "text": {
+      "en": {
+        "background": [
+          "Ever since the Calamity there has been talk in the Twelveswood of a rider in black who comes out of the fog, asks for nothing, and leaves nobody standing. Most of the tales were drink and fear. This one has a body count. Seedseer O-App-Pesi went to the elementals to ask what it was and came back grey: it is Odin, an elder primal, the one that an Allagan hero is said to have sealed away at Urth's Fount in the Third Astral Era.",
+          "Nobody prays to him. Nobody has summoned him. He has simply come back, and how he keeps his strength without worshippers is a question for scholars. Your question is simpler. The fog has come down over the South Shroud in the middle of the afternoon, and within it hooves are moving, eight of them. He has chosen you, as he chooses everyone: one rider, one blade, and an offer to settle it."
+        ],
+        "defeat": [
+          "He does not speak. He sheathes the great blade, leans down from the saddle, and ties a rope around your ankles with the neat knot of a man who has done it many hundreds of times. Then he rides on. He does not ride away. He rides on with you, at a walk, behind him, as a hunter brings home what he has taken, through the night of the South Shroud.",
+          "It goes on for nine nights. By day he vanishes into the fog, and you lie where he left you, in a ditch, on a bridge, once on the threshold of a woodcutter's hut. At dusk he comes back without hurry and picks up the rope. Your armor is gone by the second night, worn off by roots and stones. The villagers of Quarrymill learn to bar their doors when they hear the hooves, and then to open their shutters a crack, because one has to see, and in the morning they talk about the thing behind the horse and how small it has grown.",
+          "On the tenth night he leaves you at Urth's Fount, at the edge of the water where he himself once lay sealed for an age, and rides away without the rope. The elementals do not come near.",
+          "The Wood Wailers report it as a ninth victim. O-App-Pesi corrects them; it was the first to fight, and the first to have been carried. People take the meaning. From then on, when the fog comes down, travelers in the South Shroud lay their weapons in the road and stand back, and the rider, finding nothing to answer him, simply keeps riding, closer to Gridania each night."
+        ],
+        "title": "Behind the Eight Hooves",
+        "reason": "Odin tied you to his saddle and dragged you through the Shroud nine nights"
+      },
+      "ja": {
+        "background": [
+          "霊災このかた、黒衣森にはひとつの噂がある。霧の中から黒い騎士が現れ、何も求めず、ひとりも立たせたまま帰さない、と。噂の大半は酒と恐怖の産物だった。だが、これには死者が出ている。精霊に問いに行った角尊オ・アパ・ペシは、顔を灰色にして戻ってきた。正体はオーディン。第三星暦にアラグの英雄がウルズの泉に封じたと伝わる、古の蛮神だという。",
+          "祈る者はいない。呼んだ者もいない。ただ、戻ってきたのだ。信徒もなしにどうやって力を保っているのかは、学者の考えることである。あなたの問題は、もっと単純だ。昼下がりの南部森林に、霧が下りてきた。その中で蹄が動いている。八つの蹄が。騎士はあなたを選んだ。誰に対してもそうするように。騎手ひとり、剣ひと振り、そして決着の申し出。"
+        ],
+        "defeat": [
+          "騎士は口をきかない。大剣を収め、鞍から身をかがめ、何百回となくやってきた者の手つきで、あなたの足首に縄を結んだ。それから馬を進める。去っていくのではない。狩人が獲物を持ち帰るように、あなたを後ろに引いたまま、並足で、南部森林の夜の中を進んでいくのだ。",
+          "それが九晩続いた。昼のあいだ騎士は霧に消え、あなたは置かれた場所に横たわっている。溝の中、橋の上、一度は樵の小屋の戸口に。日が暮れると、急ぐでもなく戻ってきて、縄を拾い上げる。鎧は二晩目にはなくなっていた。木の根と石に、削り取られたのだ。クォーリーミルの村人は、蹄の音が聞こえると戸に閂をかけるようになり、やがて鎧戸を細く開けるようになった。見ずにはいられないのだ。朝になると、馬の後ろのものが、ずいぶん小さくなったと語り合った。",
+          "十晩目、騎士はあなたをウルズの泉に置いていった。かつて自らが幾世も封じられていた、その水際に。そして縄を持たずに去った。精霊たちは、近寄ろうともしなかった。",
+          "鬼哭隊は九人目の犠牲者として報告した。オ・アパ・ペシはそれを正した。最初に戦った者で、最初に連れ回された者だ、と。人々はその意味を悟った。以来、霧が下りると、南部森林の旅人は武器を道に置いて退くようになった。応じる者のいない騎士は、ただ進みつづける。一夜ごとに、グリダニアへ近づきながら。"
+        ],
+        "title": "八つの蹄の後ろで",
+        "reason": "オーディンの鞍に縄で繋がれ、九晩、森じゅうを引き回された"
+      },
+      "de": {
+        "background": [
+          "Seit der Katastrophe erzählt man sich im Finsterwald von einem schwarzen Reiter, der aus dem Nebel kommt, nichts verlangt und niemanden stehen lässt. Die meisten Geschichten waren Schnaps und Angst. Diese hier hat Tote. Die Druidin O-App-Pesi hat die Elementare gefragt, was es ist, und kam grau im Gesicht zurück: Es ist Odin, ein uralter Primae, den ein Held der Allager in der Dritten Ära des Lichts an Urths Quelle versiegelt haben soll.",
+          "Niemand betet zu ihm. Niemand hat ihn gerufen. Er ist einfach zurückgekehrt, und woher er ohne Anbeter seine Kraft nimmt, ist eine Frage für Gelehrte. Deine Frage ist einfacher. Mitten am Nachmittag hat sich der Nebel über den Südwald gelegt, und darin bewegen sich Hufe, acht an der Zahl. Er hat dich gewählt, wie er jeden wählt: ein Reiter, eine Klinge, und das Angebot, es auszutragen."
+        ],
+        "defeat": [
+          "Er spricht nicht. Er steckt die große Klinge weg, beugt sich aus dem Sattel und bindet dir einen Strick um die Knöchel, mit dem sauberen Knoten eines Mannes, der das schon viele hundert Mal getan hat. Dann reitet er weiter. Er reitet nicht davon. Er reitet mit dir weiter, im Schritt, dich hinter sich, wie ein Jäger seine Beute heimbringt, durch die Nacht des Südwalds.",
+          "So geht es neun Nächte lang. Bei Tag verschwindet er im Nebel, und du liegst, wo er dich gelassen hat, in einem Graben, auf einer Brücke, einmal auf der Schwelle einer Holzfällerhütte. In der Dämmerung kommt er ohne Eile zurück und nimmt den Strick wieder auf. Deine Rüstung ist in der zweiten Nacht fort, abgeschliffen von Wurzeln und Steinen. Die Leute in Mühlenbruch lernen, die Türen zu verriegeln, wenn sie die Hufe hören, und dann, die Läden einen Spalt zu öffnen, denn man muss es ja sehen, und morgens reden sie über das Ding hinter dem Pferd und wie klein es geworden ist.",
+          "In der zehnten Nacht lässt er dich an Urths Quelle zurück, am Rand des Wassers, wo er selbst einst ein Zeitalter lang versiegelt lag, und reitet ohne den Strick davon. Die Elementare kommen nicht näher.",
+          "Das Klageregiment meldet dich als neuntes Opfer. O-App-Pesi berichtigt: das erste Opfer, das kämpfte, und das erste, das er mitnahm. Die Leute verstehen. Seither legen Reisende im Südwald, wenn der Nebel fällt, ihre Waffen auf den Weg und treten zurück, und der Reiter, der niemanden findet, der ihm antwortet, reitet einfach weiter, jede Nacht ein Stück näher an Gridania."
+        ],
+        "title": "Hinter den acht Hufen",
+        "reason": "Odin band dich an den Sattel und schleifte dich neun Nächte durch den Wald"
+      },
+      "fr": {
+        "background": [
+          "Depuis le Fléau, on parle à Sombrelinceul d'un cavalier noir qui sort du brouillard, ne demande rien et ne laisse personne debout. La plupart des récits venaient de l'alcool et de la peur. Celui-ci a des morts à son actif. La Main du conseil O-App-Pesi est allée interroger les élémentaux et en est revenue grise : c'est Odin, un Primordial ancestral, celui qu'un héros allagois aurait scellé à la Fontaine d'Urth à la Troisième ère astrale.",
+          "Personne ne le prie. Personne ne l'a invoqué. Il est simplement revenu, et la manière dont il garde sa force sans adorateurs est une question pour les savants. La vôtre est plus simple. En plein après-midi, le brouillard est tombé sur la Forêt du sud, et dedans des sabots se déplacent, huit en tout. Il vous a choisi, comme il choisit tout le monde : un cavalier, une lame, et l'offre d'en finir."
+        ],
+        "defeat": [
+          "Il ne parle pas. Il rengaine la grande lame, se penche de sa selle et vous noue une corde aux chevilles, d'un nœud net, celui d'un homme qui l'a fait des centaines de fois. Puis il repart. Il ne s'en va pas : il repart avec vous, au pas, vous traînant derrière lui comme un chasseur ramène sa prise, à travers la nuit de la Forêt du sud.",
+          "Cela dure neuf nuits. Le jour, il disparaît dans le brouillard, et vous restez où il vous a laissé, dans un fossé, sur un pont, une fois sur le seuil d'une cabane de bûcheron. Au crépuscule, il revient sans se presser et ramasse la corde. Dès la deuxième nuit, votre armure n'est plus là, usée par les racines et les pierres. Les gens du Moulin de la Carrière apprennent à barrer leur porte quand ils entendent les sabots, puis à entrouvrir les volets, parce qu'il faut bien voir, et le matin ils parlent de la chose derrière le cheval et de combien elle a diminué.",
+          "La dixième nuit, il vous laisse à la Fontaine d'Urth, au bord de l'eau où lui-même resta scellé pendant une ère, et repart sans la corde. Les élémentaux ne s'approchent pas.",
+          "La Garde forestière vous compte comme neuvième victime. O-App-Pesi rectifie : la première à se battre, et la première à être emportée. Les gens comprennent. Depuis, quand le brouillard tombe, les voyageurs de la Forêt du sud déposent leurs armes sur le chemin et reculent, et le cavalier, ne trouvant personne pour lui répondre, poursuit sa route, chaque nuit un peu plus près de Gridania."
+        ],
+        "title": "Derrière les huit sabots",
+        "reason": "Odin vous a traîné attaché à sa selle neuf nuits à travers la forêt"
+      },
+      "zh": {
+        "background": [
+          "自灵灾以来，黑衣森林里一直流传着一个黑衣骑士的故事：他从雾里出来，什么也不要，却不让任何人站着回去。这类故事大多是酒和恐惧编出来的，可这一个是有死人的。角尊奥·阿帕·佩西去问了元灵，回来时脸色灰白：那是奥丁，一位古老的蛮神，传说在第三星历时被一位亚拉戈英雄封印在了兀尔德泉。",
+          "没有人向他祈祷，也没有人召唤他，他就这么回来了。没有信徒，他靠什么维持力量，那是学者们该操心的事。你的问题要简单得多。午后时分，浓雾罩住了黑衣森林南部林区，雾里有蹄子在走动，一共八只。他选中了你，就像他选中每一个人那样：一个骑士，一把剑，一个了断的邀约。"
+        ],
+        "defeat": [
+          "他不说话。他收起巨剑，从马鞍上俯下身，在你的脚踝上系了根绳子，打的结干净利落，一看就是做过成百上千回的人。然后他继续往前走。不是离开，而是带着你往前走，慢慢地，让你拖在后头，就像猎人把猎物带回家那样，穿过南部林区的黑夜。",
+          "这样过了九夜。白天他消失在雾里，你就躺在他撂下你的地方，有时在沟里，有时在桥上，有一回在一间樵夫小屋的门槛上。天一擦黑，他便不慌不忙地回来，拾起那根绳子。到第二夜，你的铠甲就没了，是被树根和石头磨掉的。石场水车的村民们一听见马蹄声就闩上门，后来又忍不住把百叶窗推开一条缝，因为总得看一看。到了早上，他们便议论马后面拖着的那个东西，说它变得好小了。",
+          "第十夜，他把你留在了兀尔德泉，就在他自己曾被封印了一个时代的那片水边，然后没带绳子，骑马走了。元灵们都不肯靠近。",
+          "鬼哭队把你报成第九名遇害者。奥·阿帕·佩西纠正说：你是第一个应战的，也是第一个被他带走的。人们明白了这话的意思。从此以后，每当起雾，南部林区的旅人都会把兵器放在路上，退到一旁。而那个骑士，找不到一个回应他的人，便只是继续往前走，一夜比一夜离格里达尼亚更近。"
+        ],
+        "title": "八蹄之后",
+        "reason": "被奥丁拴在马鞍后，在森林里拖了整整九夜"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147483671
+    ],
+    "note": "Hullbreaker Isle, final fight - the kraken guarding Mistbeard's hoard",
+    "text": {
+      "en": {
+        "background": [
+          "For centuries the fog over the edge of the Cieldalaes swallowed ships, and nobody who went looking for what lay inside it came back. Since the Calamity the fog sometimes lifts, and a merchantman that blundered in on a clear day saw two things: an island, and the wreck of the Haar, flagship of the pirate Mistbeard, whose hoard every tavern in Limsa has been dreaming of for two hundred years. Now everybody with a boat and a shovel wants passage.",
+          "You came for a share like everyone else. You have climbed past the ape in the jungle and the serpent in the flooded caves, and now you stand on the shore of the inner bay, where the old wrecks lie stacked like firewood. Something has been stacking them. The water in the bay is far too still. Then the first arm rises, thick as a mainmast and longer, and settles on the rocks beside you, and then a second, and you understand what a hullbreaker is."
+        ],
+        "defeat": [
+          "The arms take you one at a time, a wrist here, an ankle there, until there is no part of you that is not being held. Then the kraken wrings you, slowly, the way a sailor wrings out a wet shirt, and you hear every buckle you own give way, in order. It lifts you up dripping and holds you against the sky to look at you with an eye the size of a barrel. It does not find what it wants.",
+          "So it puts you with the rest of its things. The kraken keeps a treasure chamber of its own, in a cave under the wreck of the Haar, and it is particular about it. It opens the great chest, the one every chart and every song has been about, and lays you inside on a bed of doubloons and rusted cutlasses, and arranges your arms, and shuts the lid with the tip of one arm. Then it settles against the cave mouth to guard you.",
+          "Treasure hunters arrive within the month. They fight their way past the beast with heavy losses, reach the chest at last, sweating, and throw back the lid with a shout. Then they stand there. Then one of them takes a gold coin from under your shoulder, quite carefully, and they close it again.",
+          "The story is sung in Limsa Lominsa before the year is out, and it is the only song about Mistbeard's hoard that has ever been true. The fog closes over the isle again. Every so often, they say, it lifts for a day, and someone else goes, and opens the chest, and does not take very much."
+        ],
+        "title": "The Real Treasure",
+        "reason": "The kraken wrung you out and locked you inside Mistbeard's treasure chest"
+      },
+      "ja": {
+        "background": [
+          "何百年もの間、シェルダレー諸島の外れにかかる霧は船を呑み込み、その中を探しに行った者は誰ひとり戻らなかった。霊災以来、霧はときおり晴れる。晴れた日に迷い込んだ商船が見たものはふたつ。島がひとつと、海賊霧髭の旗艦ハール号の残骸だ。リムサの酒場が二百年夢見てきた、あの財宝の持ち主の。今では、舟と鋤を持つ者なら誰もが渡りたがっている。",
+          "あなたも皆と同じく、分け前を求めて来た。密林の猿を越え、水に沈んだ洞窟の大蛇を越え、今、内湾の岸に立っている。古い難破船が、薪のように積み上げられた浜だ。誰かが、積み上げたのである。湾の水は静かすぎる。やがて、最初の一本が持ち上がった。主檣よりも太く、長い腕が、あなたの傍らの岩に下りる。もう一本。ハルブレーカー、船壊しの名の意味が、ようやく分かった。"
+        ],
+        "defeat": [
+          "腕はひとつずつ、あなたを捕らえていった。手首を、足首を。やがて、掴まれていないところはどこにもなくなる。それから大海魔はあなたを、ゆっくりと絞った。水夫が濡れた襯衣を絞るように。持っていた留め具が、ひとつ残らず、順番に弾けていく音が聞こえた。滴を垂らすあなたを空にかざし、樽ほどもある目で、眺める。探しているものは、見つからなかった。",
+          "そこで、ほかの持ち物と一緒にしまうことにした。クラーケンは、ハール号の残骸の下の洞窟に、自前の宝物庫を持っており、そこには細かくこだわる。どの海図もどの歌も語ってきた、あの大きな宝箱を開け、金貨と錆びた舶刀の寝床にあなたを横たえ、腕の形を整え、腕の先で蓋を閉めた。それから洞窟の入口に身を落ち着け、あなたの番をはじめた。",
+          "ひと月と経たずに、宝探したちがやって来た。大きな犠牲を払って化け物の脇をすり抜け、汗だくで宝箱にたどり着き、歓声とともに蓋を跳ね上げる。そして、立ち尽くした。やがてひとりが、あなたの肩の下から金貨を一枚、ひどく慎重に抜き取ると、皆でまた蓋を閉めた。",
+          "その年が暮れる前に、リムサ・ロミンサでこの話が歌になった。霧髭の財宝を歌った歌のうち、本当のことを歌ったのは、これだけだ。霧はまた島を閉ざした。それでも時おり一日だけ晴れ、誰かが渡り、宝箱を開け、ほんの少しだけ持ち帰るという。"
+        ],
+        "title": "本物の財宝",
+        "reason": "大海魔に絞り上げられ、霧髭の宝箱の中にしまい込まれた"
+      },
+      "de": {
+        "background": [
+          "Jahrhundertelang verschluckte der Nebel am Rand der Cieldaläen Schiffe, und wer nachsehen wollte, was darin lag, kam nie zurück. Seit der Katastrophe lichtet sich der Nebel manchmal, und ein Handelsschiff, das an einem klaren Tag hineingeriet, sah zwei Dinge: eine Insel und das Wrack der Küstennebel, des Flaggschiffs von Rauschebart, dem Piraten, von dessen Schatz jede Schenke in Limsa seit zweihundert Jahren träumt. Nun will jeder mit Boot und Schaufel hinüber.",
+          "Du bist gekommen wie alle anderen, um deinen Anteil zu holen. Du bist am Affen im Dschungel vorbei und an der Seeschlange in den überfluteten Höhlen, und nun stehst du am Ufer der inneren Bucht, wo die alten Wracks wie Brennholz gestapelt liegen. Irgendetwas hat sie gestapelt. Das Wasser in der Bucht ist viel zu still. Dann hebt sich der erste Arm, dick wie ein Großmast und länger, und legt sich neben dir auf die Felsen, dann ein zweiter, und du verstehst, woher die Insel ihren Namen hat."
+        ],
+        "defeat": [
+          "Die Arme nehmen dich einen nach dem anderen, hier ein Handgelenk, da einen Knöchel, bis kein Teil von dir mehr frei ist. Dann wringt der Aquadon dich aus, langsam, wie ein Matrose ein nasses Hemd, und du hörst jede deiner Schnallen nachgeben, der Reihe nach. Er hebt dich tropfend in die Höhe und hält dich gegen den Himmel, um dich mit einem Auge, groß wie ein Fass, zu betrachten. Was er sucht, findet er nicht.",
+          "Also legt er dich zu seinen übrigen Sachen. Der Aquadon hält sich eine eigene Schatzkammer, in einer Höhle unter dem Wrack der Küstennebel, und er ist darin sehr genau. Er öffnet die große Truhe, die, von der jede Karte und jedes Lied erzählt, legt dich auf ein Bett aus Dublonen und verrosteten Entermessern, ordnet deine Arme und schließt den Deckel mit der Spitze eines Fangarms. Dann lässt er sich vor dem Höhleneingang nieder, um dich zu bewachen.",
+          "Noch im selben Monat kommen Schatzsucher. Unter schweren Verlusten kämpfen sie sich an dem Untier vorbei, erreichen schwitzend die Truhe und reißen mit einem Jubelschrei den Deckel auf. Dann stehen sie da. Dann zieht einer ganz vorsichtig eine Goldmünze unter deiner Schulter hervor, und sie machen den Deckel wieder zu.",
+          "Noch vor Jahresende singt man die Geschichte in Limsa Lominsa, und es ist das einzige Lied über Rauschebarts Schatz, das je gestimmt hat. Der Nebel schließt sich wieder über der Insel. Ab und zu, heißt es, lichtet er sich für einen Tag, und jemand fährt hinüber, öffnet die Truhe und nimmt nicht sehr viel mit."
+        ],
+        "title": "Der wahre Schatz",
+        "reason": "Der Aquadon wrang dich aus und schloss dich in Rauschebarts Schatztruhe ein"
+      },
+      "fr": {
+        "background": [
+          "Pendant des siècles, le brouillard qui borde les îles de Cieldalaes a avalé les navires, et nul de ceux qui sont allés voir ce qu'il cachait n'est revenu. Depuis le Fléau, il se lève parfois, et un navire marchand égaré par temps clair y a vu deux choses : une île, et l'épave du Frimas, vaisseau amiral du pirate Barbe-Brume, dont le trésor fait rêver toutes les tavernes de Limsa depuis deux cents ans. À présent, quiconque possède une barque et une pelle veut faire la traversée.",
+          "Vous êtes venu chercher votre part, comme tout le monde. Vous avez dépassé le singe de la jungle et le serpent des grottes noyées, et vous voici sur la rive de la baie intérieure, où les vieilles épaves sont empilées comme du bois de chauffe. Quelque chose les a empilées. L'eau de la baie est bien trop calme. Puis le premier bras se dresse, épais comme un grand mât et plus long encore, et se pose sur les rochers près de vous, puis un deuxième, et vous comprenez d'où l'île tire son nom."
+        ],
+        "defeat": [
+          "Les bras vous prennent un à un, un poignet ici, une cheville là, jusqu'à ce qu'aucune partie de vous ne soit libre. Puis le Kraken vous tord, lentement, comme un marin essore une chemise mouillée, et vous entendez céder chacune de vos boucles, dans l'ordre. Il vous soulève tout ruisselant et vous tient contre le ciel pour vous examiner d'un œil grand comme un tonneau. Il ne trouve pas ce qu'il cherche.",
+          "Il vous range donc avec ses autres affaires. Le Kraken a son propre trésor, dans une grotte sous l'épave du Frimas, et il y tient beaucoup. Il ouvre le grand coffre, celui dont parlent toutes les cartes et toutes les chansons, vous couche sur un lit de doublons et de sabres rouillés, arrange vos bras et referme le couvercle du bout d'un tentacule. Puis il s'installe à l'entrée de la grotte pour vous garder.",
+          "Des chasseurs de trésor arrivent dans le mois. Ils passent la bête au prix de lourdes pertes, atteignent enfin le coffre en sueur et en soulèvent le couvercle avec un cri de triomphe. Puis ils restent là. Puis l'un d'eux retire très délicatement une pièce d'or de sous votre épaule, et ils referment.",
+          "Avant la fin de l'année, on chante l'histoire à Limsa Lominsa, et c'est la seule chanson sur le trésor de Barbe-Brume qui ait jamais dit vrai. Le brouillard se referme sur l'île. De temps à autre, dit-on, il se lève pour un jour, et quelqu'un y va, ouvre le coffre, et ne prend pas grand-chose."
+        ],
+        "title": "Le vrai trésor",
+        "reason": "Le Kraken vous a essoré, puis enfermé dans le coffre de Barbe-Brume"
+      },
+      "zh": {
+        "background": [
+          "几百年来，谢尔达莱群岛边缘的那片浓雾吞没了无数船只，进去找寻雾中之物的人，没有一个回来过。灵灾之后，雾偶尔会散开。有艘商船在一个晴天误闯进去，看见了两样东西：一座岛，还有海盗雾须王的旗舰海雾号的残骸。雾须王的宝藏，利姆萨的每一家酒馆都梦了两百年。如今，凡是有条船、有把锹的人，都想搭个船过去。",
+          "你也跟大家一样，是来分一杯羹的。你越过了丛林里的巨猿，越过了水淹洞窟里的海蛇，此刻站在内湾的岸边。岸上的旧船残骸像柴火一样一摞一摞地码着。是有什么东西把它们码起来的。湾里的水静得过了头。接着，第一条腕足抬了起来，比主桅还粗、还长，搭在你身旁的礁石上；然后是第二条。你总算明白，“破舰”这两个字是怎么来的了。"
+        ],
+        "defeat": [
+          "腕足一条一条缠上来，这里一只手腕，那里一只脚踝，直到你浑身上下再没有一处空着。然后克拉肯慢慢地拧你，就像水手拧一件湿衬衫，你听见身上的扣子一个接一个地崩开，井然有序。它把滴着水的你高高举起，对着天空，用一只木桶那么大的眼睛端详。它要找的东西，没有找到。",
+          "于是它把你和它的其他收藏放在一起。克拉肯在海雾号残骸底下的洞里有一座自己的宝库，而且十分讲究。它打开那只大宝箱，就是每张海图、每首歌谣都在讲的那一只，让你躺在一床金币和锈弯刀上，把你的胳膊摆好，再用腕足尖合上了盖子。然后它守在洞口，替你站岗。",
+          "不出一个月，寻宝猎人就来了。他们损失惨重才从那怪物身边闯过去，满头大汗地摸到宝箱跟前，欢呼一声掀开了盖子。然后他们就那么站着。过了一会儿，其中一个小心翼翼地从你肩膀底下抽出一枚金币，大家又把盖子合上了。",
+          "年底之前，利姆萨·罗敏萨就有人唱起了这个故事。在所有唱雾须王宝藏的歌里，只有这一首说的是真话。浓雾又合拢了。据说每隔一阵子，它会散开一天，就有人过去，打开宝箱，拿走一点点，不多。"
+        ],
+        "title": "真正的宝藏",
+        "reason": "被克拉肯拧干，锁进了雾须王的宝箱里"
+      }
+    }
+  }
+]

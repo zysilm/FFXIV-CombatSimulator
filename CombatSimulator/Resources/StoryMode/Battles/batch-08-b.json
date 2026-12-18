@@ -1,0 +1,458 @@
+[
+  {
+    "battles": [162],
+    "note": "Shades of Shatotto (black mage quest) - Shatotto in Lalai's body, Nald's Reflection",
+    "text": {
+      "en": {
+        "background": [
+          "With both Books of Nald'thal back in her hands, Lalai found something her late master Ququruka had hidden in them: an incantation with no explanation, only the instruction to speak it at Nald's Reflection. Anyone sensible would have slept on it. Lalai was halfway to southern Thanalan before you had your boots on.",
+          "You spoke the words. A wisp of light rose from the vessel in the statue's arms, drifted past you, decided against you, and struck Lalai full in the chest. What opened her eyes a moment later was not Lalai. Shatotto, mother of black magic, has been dead for two thousand three hundred years and has no time for small talk. Something terrible is coming, she has need of a capable servant, and the quickest way to find out whether you are one is to try to blow you to pieces."
+        ],
+        "defeat": [
+          "“Oh dear,” says Shatotto, when the smoke clears. “Was that you? I thought that was the rubbish going up.” She had meant to warm up with that spell. She fires off two more while you are in the air, since they were already prepared and it would be a shame to waste them, and you come down behind the altar with your sleeves on fire. She looks at the stain on the wall, then at you, and sighs like a customer who has been sold the wrong size.",
+          "The shrine has not been cleaned since her day, which offends her. A flick of the staff lifts you off the floor by the collar, upside down, and sweeps you along the aisles. You are quite good at it. Your hair gets into the corners. She does the steps, the pedestals and Nald's feet, humming, and then a pair of gemstone golems shake you out at the door and beat the dust from you against the doorpost, first one side and then the other.",
+          "When the body she is borrowing begins to yawn, she props you against the statue with your weapon laid over your knees in two halves and writes on your forehead in soot, in a script nobody has used for two millennia. Lalai wakes with sore arms and translates it out loud before she can stop herself: “Unsuitable. Send another.”",
+          "There is no other. The warning Shatotto came to deliver goes unspoken, since she saw no one worth telling, and Lalai can only report that the mother of black magic was very disappointed. Some nights later, the stargazers at Ul'dah notice a new light in the sky. It is larger the next evening, and larger again the one after that."
+        ],
+        "title": "Unsuitable. Send Another.",
+        "reason": "Shatotto found you wanting, then swept Nald's shrine with you"
+      },
+      "ja": {
+        "background": [
+          "「ナルの書」と「ザルの書」がふたたび揃い、ラライはそこに、亡き師ククルカが隠した一節を見つけ出した。由来も効果も記されていない呪文で、添え書きはただひとつ、ナルの祠で唱えよとあるだけ。分別のある者なら一晩考えるところだ。あなたが靴を履き終えた頃には、ラライはもう南ザナラーンへの道を半ばまで進んでいた。",
+          "あなたは呪文を唱えた。神像の抱える水瓶から光がひとすじ立ちのぼり、あなたの前で止まり、やめておこうとばかりに逸れて、ラライの胸を撃つ。次に目を開いたのは、もう彼女ではなかった。シャトト。二千三百年前に世を去った、黒魔法の開祖である。恐るべき災いが迫っており、働ける者が要る。使えるかどうかを確かめる近道は、粉々にしてみることだ。挨拶もそこそこに、彼女は杖を向けた。"
+        ],
+        "defeat": [
+          "「あら」。煙が晴れると、シャトトは小首を傾げた。「いまのは、あなたでしたか。てっきり、塵が燃えたのかと……」。ほんの肩慣らしのつもりだったのだ。せっかく用意したのですから、と宙に浮いたあなたへさらに二発を見舞い、あなたは袖を燃やしながら祭壇の裏に落ちた。壁の焦げ跡を眺め、次にあなたを眺め、彼女は寸法違いの品を掴まされた客のようなため息をつく。",
+          "祠は彼女の時代から掃除されていないらしく、それがお気に召さなかった。杖がひと振りされると、あなたの体は襟の後ろを吊られて逆さに浮き、参道の端から端へと滑り出す。なかなかの掃き心地だったようだ。髪が隅の埃までよく取る。鼻歌まじりに階段を掃き、台座を掃き、ナル神の足元まで掃き終えると、二体のジェムビーストがあなたを戸口へ運び、柱に打ちつけて埃を払った。表と、裏と。",
+          "借り物の体があくびを始めた。シャトトはあなたを神像にもたせかけ、二つに折れた武器を膝に載せ、煤をつけた指で額に何かを書きつける。二千年前に絶えた文字だ。腕の筋肉痛とともに目を覚ましたラライは、止める間もなく声に出して訳してしまった。「不適。次の者を寄越すこと」",
+          "次の者などいない。告げるに値する相手が見当たらなかったため、彼女が伝えに来たはずの警告は語られずに終わった。ラライに報告できるのは、黒魔法の開祖がひどくがっかりしていたということだけである。幾晩か過ぎ、ウルダハの星読みが、空に見慣れぬ光を見つけた。次の夜、光は大きくなっていた。その次の夜には、さらに。"
+        ],
+        "title": "不適。次の者を",
+        "reason": "シャトトに落第を言い渡され、箒代わりに祠を掃かされた"
+      },
+      "de": {
+        "background": [
+          "Seit beide Bücher des Nald'thal wieder in ihren Händen sind, hat Lalai darin etwas gefunden, das ihr verstorbener Meister Ququruka versteckt hatte: eine Formel ohne jede Erklärung, nur mit der Anweisung, sie an Nalds Besinnung zu sprechen. Vernünftige Leute hätten eine Nacht darüber geschlafen. Lalai war schon halb im südlichen Thanalan, bevor du deine Stiefel anhattest.",
+          "Du hast die Worte gesprochen. Aus dem Krug im Arm der Statue stieg ein Licht auf, schwebte vor dich hin, entschied sich gegen dich und fuhr Lalai mitten in die Brust. Was danach die Augen aufschlug, war nicht Lalai. Shatotto, die Begründerin der Schwarzmagie, ist seit zweitausenddreihundert Jahren tot und hat keine Zeit für Geplauder. Ein Unheil naht, sie braucht jemanden, der etwas taugt, und am schnellsten findet sie das heraus, indem sie versucht, dich in Stücke zu sprengen."
+        ],
+        "defeat": [
+          "„Ach“, sagt Shatotto, als sich der Rauch verzieht. „Warst du das? Ich dachte, da verbrennt Abfall.“ Der Zauber war zum Aufwärmen gedacht. Solange du noch in der Luft bist, schickt sie zwei weitere hinterher, weil sie schon vorbereitet waren und es schade darum wäre, und du landest mit brennenden Ärmeln hinter dem Altar. Sie betrachtet den Fleck an der Wand, dann dich, und seufzt wie eine Kundin, der man die falsche Größe verkauft hat.",
+          "Das Heiligtum ist seit ihrer Zeit nicht mehr geputzt worden, und das kränkt sie. Ein Schlenker mit dem Stab hebt dich am Kragen vom Boden, kopfüber, und fegt dich die Gänge entlang. Du machst das gar nicht schlecht. Dein Haar kommt in jede Ecke. Summend nimmt sie sich die Stufen vor, die Sockel und Nalds Füße, und zum Schluss tragen dich zwei Kristallgolems zur Tür und klopfen dich am Pfosten aus, erst die eine Seite, dann die andere.",
+          "Als der geborgte Körper zu gähnen beginnt, lehnt sie dich an die Statue, legt dir deine Waffe in zwei Hälften über die Knie und schreibt dir mit Ruß etwas auf die Stirn, in einer Schrift, die seit zwei Jahrtausenden niemand mehr benutzt. Lalai erwacht mit Muskelkater in den Armen und übersetzt es laut, ehe sie sich bremsen kann: „Ungeeignet. Bitte Ersatz schicken.“",
+          "Es gibt keinen Ersatz. Die Warnung, deretwegen Shatotto gekommen war, bleibt unausgesprochen, denn sie hat niemanden gesehen, dem sie sich zu sagen lohnte. Lalai kann nur berichten, dass die Mutter der Schwarzmagie sehr enttäuscht war. Einige Nächte später bemerken die Sterndeuter von Ul'dah ein neues Licht am Himmel. Am nächsten Abend ist es größer. Am übernächsten noch größer."
+        ],
+        "title": "Ersatz erbeten",
+        "reason": "Shatotto fand dich ungeeignet und fegte mit dir Nalds Heiligtum"
+      },
+      "fr": {
+        "background": [
+          "Depuis que les deux grimoires de Nald et de Thal sont réunis entre ses mains, Lalai y a découvert ce que son défunt maître Ququruka avait caché : une incantation sans la moindre explication, avec pour seule consigne de la prononcer à la Thébaïde de Nald. Toute personne sensée aurait attendu le lendemain. Vous n'aviez pas fini de lacer vos bottes que Lalai filait déjà vers le Thanalan méridional.",
+          "Vous avez dit les mots. Une lueur est sortie de l'amphore que tient la statue, s'est arrêtée devant vous, s'est ravisée, et a frappé Lalai en pleine poitrine. Ce qui a rouvert les yeux n'était plus Lalai. Shatotto, mère de la magie noire, est morte depuis deux mille trois cents ans et n'a pas de temps à perdre en politesses. Une catastrophe approche, il lui faut quelqu'un de compétent, et le plus simple pour juger de vos talents est encore d'essayer de vous pulvériser."
+        ],
+        "defeat": [
+          "« Tiens, fait Shatotto quand la fumée se dissipe. C'était vous ? J'ai cru qu'on brûlait des ordures. » Ce sort n'était qu'un échauffement. Elle en expédie deux autres pendant que vous êtes en l'air, puisqu'ils étaient prêts et que ce serait du gâchis, et vous retombez derrière l'autel, les manches en feu. Elle regarde la tache sur le mur, puis vous, et soupire comme une cliente à qui l'on a vendu la mauvaise taille.",
+          "Le sanctuaire n'a pas été nettoyé depuis son époque, ce qui l'offense. D'un coup de bâton, elle vous soulève par le col, la tête en bas, et vous fait balayer les allées. Vous vous en tirez plutôt bien. Vos cheveux vont chercher la poussière dans les coins. En fredonnant, elle fait les marches, les socles et les pieds de Nald, puis deux golems de gemme vous portent à la porte et vous battent contre le montant comme un tapis, un côté après l'autre.",
+          "Quand le corps qu'elle emprunte se met à bâiller, elle vous adosse à la statue, pose sur vos genoux votre arme en deux morceaux et vous écrit sur le front, à la suie, quelques mots dans une écriture oubliée depuis deux millénaires. Lalai se réveille avec des courbatures et traduit tout haut avant d'avoir pu se retenir : « Ne convient pas. Prière d'en envoyer un autre. »",
+          "Il n'y en a pas d'autre. L'avertissement que Shatotto venait apporter n'a pas été prononcé, faute d'une personne digne de l'entendre, et Lalai ne peut rapporter qu'une chose : la mère de la magie noire était très déçue. Quelques nuits plus tard, les astronomes d'Ul'dah remarquent une lumière nouvelle dans le ciel. Le lendemain, elle a grossi. Le surlendemain aussi."
+        ],
+        "title": "Ne convient pas",
+        "reason": "Shatotto ne vous a trouvé d'utilité que comme balai"
+      },
+      "zh": {
+        "background": [
+          "纳尔与札尔两本书重归一处之后，菈菈伊在里面找到了亡师库库鲁卡藏下的东西：一段没有任何说明的咒文，只注了一句，要到纳尔神祠去念。懂得三思的人，好歹会先睡上一晚。可你靴子还没穿好，菈菈伊就已经在去南萨纳兰的半路上了。",
+          "你念出了咒文。一缕光从神像怀中的水瓶里升起，飘到你面前停了停，像是改了主意，一扭头撞进了菈菈伊的胸口。再睁开眼睛的，已经不是她了。那是黑魔法的始祖瑕托托，死了两千三百年，没工夫跟人寒暄。大难将至，她需要一个能派上用场的人，而要弄清你中不中用，最快的办法，就是试试能不能把你炸成碎片。"
+        ],
+        "defeat": [
+          "“哎呀，”烟雾散去，瑕托托歪了歪头，“刚才那是你？我还以为是谁在烧垃圾呢。”那道魔法原本只是热热身。趁你还在半空，她又补了两发，因为已经准备好了，不用掉怪可惜的。你袖子上冒着火苗，落在祭坛后面。她看看墙上的焦痕，又看看你，叹了口气，神情活像个买错了尺码的客人。",
+          "神祠从她那个年代起就没人打扫过，这让她很不高兴。她法杖一挥，你便被提着后领倒吊起来，贴着过道一路扫了过去。你扫起地来倒是出人意料地好用，头发连墙角的灰都带得出来。她哼着小曲，扫完台阶扫底座，连纳尔神的脚边也没放过。末了，两尊宝石巨像把你抬到门口，抵着门柱拍打灰尘，拍完正面拍反面。",
+          "借来的身体打起了哈欠。她把你靠在神像上，将你断成两截的武器横放在你膝头，蘸着煤灰在你额头上写了一行字，用的是两千年前就已失传的文字。菈菈伊醒来时胳膊酸痛，一时没忍住，把那行字念了出来：“不合格，请另换一个。”",
+          "没有另一个可换了。瑕托托本是来示警的，可她没见着值得一说的人，那番警告便没有说出口。菈菈伊能转告大家的，只有黑魔法的始祖非常失望这一件事。几天后的夜里，乌尔达哈的观星者在天上发现了一点陌生的光。第二天晚上，它变大了。第三天晚上，又大了一圈。"
+        ],
+        "title": "不合格，请另换",
+        "reason": "瑕托托嫌你不中用，倒提着你把纳尔神祠扫了一遍"
+      }
+    }
+  },
+  {
+    "battles": [173],
+    "note": "The Mongrel and the Knight (machinist quest) - Baroness Melisie and her renegade inquisitors, Foundation",
+    "text": {
+      "en": {
+        "background": [
+          "Hrunting came home with a surprise in the hilt. Stephanivien opened it up and found a training bomb, too weak to kill anyone and just strong enough to ruin a solemn ceremony under Ser Aymeric's nose. The blame was meant for Hilda's Hounds. If commoners with firearms cannot even return a sword without an explosion, who would let them keep the firearms?",
+          "Muscadain of the Temple Knights proposed to let the plotters press their button and see who came looking. The signal led down into the Brume, to a lady with clean gloves and a detonator in her hand. Baroness Melisie was once an inquisitor, and in her mind she still is. Ishgard belongs to those who were born to it. Her knights close up around her, the inquisitors behind them raise their staves, and she gives you the look one gives a thing on the sole of a shoe."
+        ],
+        "defeat": [
+          "The baroness does not fence with commoners. She has people for that. Her knights pen you in with their shields while the inquisitors take turns, and whenever you fight your way to the front she steps back and dabs at her sleeve. When you finally drop she laughs, high and far too long, with her hair coming down. “You have defiled my Ishgard, and you have done it in those boots!”",
+          "Then she notices the street. It has thawed that day, and between her and her carriage lies a broad brown puddle. She looks at the puddle, and at her shoes, and at you. The knights understand at once. You are laid across it, face down, and the Baroness Melisie goes over you on a gloved hand, one heel and then the other, and after her the inquisitors, and after them, for tidiness, the footmen with the luggage.",
+          "She has it put about that you were struck by your own bomb. It is an easy story to believe, since there you lie in the Brume with black hands and a hole in your coat. The weapon they took from you is nailed up in the Forum with a notice beneath it on the dangers of giving tools to the simple. Ladies bring their children to see it. Stephanivien's manufactory is closed for inspection, and the inspection does not end.",
+          "Hilda gets a choice between a cell and the road, and Muscadain, who trusted a mongrel's friends, is relieved of his sword in front of his own men. Ser Aymeric keeps his title and loses his majority. Up in the Pillars they light the good candles. Down here they learn once more to step off the pavement when a carriage comes."
+        ],
+        "title": "Mind the Puddle, My Lady",
+        "reason": "Baroness Melisie used you to cross the street with dry shoes"
+      },
+      "ja": {
+        "background": [
+          "戻ってきたフルンティングの柄には、余計なものが入っていた。分解したステファニヴィアンが見つけたのは、小さな訓練用の爆弾。人を殺す力はないが、アイメリク卿の目の前で厳粛な式典を台無しにするには十分だ。罪は、ヒルダの銃士隊に着せられるはずだった。剣ひとつ満足に返せない平民に、誰が銃など持たせておくものか、というわけである。",
+          "ならば敵にその釦を押させ、誰が様子を見に来るか確かめよう。神殿騎士ミュースカダンはそう提案した。信号を追って下りた雲霧街で待っていたのは、染みひとつない手袋に起爆装置を握る貴婦人だった。メリジ男爵夫人。かつての異端審問官であり、本人の中では今もそうである。皇都は、そこに生まれる資格を持った者たちのもの。騎士が周りを固め、審問官たちが杖を掲げ、夫人は靴底についた何かを見る目であなたを見た。"
+        ],
+        "defeat": [
+          "男爵夫人は平民と剣を交えたりはしない。そのための人手がある。騎士たちが盾であなたを囲い込み、審問官が代わる代わる打ち据えた。囲みを破って迫るたび、夫人は一歩下がって袖の埃を払う。とうとうあなたが倒れると、彼女は甲高い声で、結い髪が崩れるほど長く笑い続けた。「よくも私のイシュガルドを汚してくれたわね、しかも、そんな靴で！」",
+          "それから、往来に目を留めた。昼のうちに雪が解け、馬車までの間に、茶色い水たまりが広がっている。夫人は水たまりを見て、自分の靴を見て、あなたを見た。騎士たちは言われる前に察した。水の上に、うつ伏せに渡されたあなたの背を、メリジ男爵夫人は手を取られて、踵をひとつずつ下ろしながら渡っていく。続いて審問官たちが。そのあとから、ついでとばかりに、荷物を抱えた従僕たちが。",
+          "あなたは自分の爆弾で吹き飛んだのだと、噂が流された。手を黒く汚し、上着に穴を空けて雲霧街に転がっているのだから、信じるのはたやすい。取り上げられた武器は広場に釘で打ちつけられ、「愚か者に道具を与えることの危うさについて」と題した告示が添えられた。貴婦人たちが子供を連れて見物に来る。スカイスチール機工房は検査のため閉鎖され、検査はいつまでも終わらなかった。",
+          "ヒルダは牢か追放かを選ばされた。雑種の仲間などを信じたミュースカダンは、部下の前で剣を取り上げられた。アイメリク卿の手元には地位だけが残り、議場での味方は消えた。上層では、上等な蝋燭に火が灯る。そして下層の人々は、馬車が来たら道の端へ避けることを、もう一度覚え直すのである。"
+        ],
+        "title": "奥方様、足元に",
+        "reason": "メリジ男爵夫人が靴を濡らさぬよう、水たまりの橋にされた"
+      },
+      "de": {
+        "background": [
+          "Das Hrunting kam mit einer Überraschung im Griff zurück. Stephanivien nahm es auseinander und fand eine kleine Übungsbombe, zu schwach, um jemanden zu töten, und gerade stark genug, um vor Aymerics Augen eine feierliche Zeremonie zu verderben. Die Schuld war Hildas Himmelhunden zugedacht. Wenn gemeines Volk mit Feuerwaffen nicht einmal ein Schwert zurückgeben kann, ohne dass es knallt, wer lässt ihm dann die Feuerwaffen?",
+          "Muscadain von den Tempelrittern schlug vor, die Verschwörer ihren Knopf ruhig drücken zu lassen und zu sehen, wer nachschaut. Das Signal führte hinunter in die Schwaden, zu einer Dame mit sauberen Handschuhen und einem Zünder in der Hand. Baronin Melisie war früher Inquisitorin, und in ihrem Kopf ist sie es noch. Ishgard gehört denen, die dafür geboren sind. Ihre Ritter schließen die Reihen, die Inquisitoren heben die Stäbe, und sie sieht dich an wie etwas, das an einer Schuhsohle klebt."
+        ],
+        "defeat": [
+          "Die Baronin ficht nicht mit dem Pöbel. Dafür hat sie Leute. Ihre Ritter pferchen dich mit den Schilden ein, während die Inquisitoren sich abwechseln, und jedes Mal, wenn du dich nach vorn durchkämpfst, tritt sie einen Schritt zurück und tupft an ihrem Ärmel. Als du endlich fällst, lacht sie, schrill und viel zu lange, bis ihr die Frisur herunterkommt. „Du hast mein Ishgard besudelt, und das in DIESEN Stiefeln!“",
+          "Dann fällt ihr die Straße auf. Es hat getaut, und zwischen ihr und ihrer Kutsche liegt eine breite braune Pfütze. Sie betrachtet die Pfütze, ihre Schuhe und dich. Die Ritter verstehen sofort. Man legt dich quer darüber, mit dem Gesicht nach unten, und Baronin Melisie schreitet an einer behandschuhten Hand über dich hinweg, erst der eine Absatz, dann der andere. Ihr folgen die Inquisitoren, und ihnen folgen, der Ordnung halber, die Lakaien mit dem Gepäck.",
+          "Sie lässt verbreiten, deine eigene Bombe habe dich erwischt. Das glaubt sich leicht, denn da liegst du ja in den Schwaden, mit schwarzen Händen und einem Loch im Mantel. Deine Waffe wird auf dem Sankt Valeroyant-Platz angenagelt, darunter hängt ein Aushang über die Gefahr, einfachen Gemütern Werkzeug zu geben. Damen kommen mit ihren Kindern, um es anzusehen. Die Himmelsstahl-Werkstätte wird zur Überprüfung geschlossen, und die Überprüfung hört nicht auf.",
+          "Hilda darf zwischen Zelle und Landstraße wählen. Muscadain, der den Freunden eines Bastards vertraut hat, muss vor seinen eigenen Männern das Schwert abgeben. Aymeric behält seinen Titel und verliert seine Mehrheit. Oben zündet man die guten Kerzen an. Unten lernt man wieder, vom Pflaster zu treten, wenn eine Kutsche kommt."
+        ],
+        "title": "Vorsicht, Pfütze",
+        "reason": "Baronin Melisie ging trockenen Fußes über dich zu ihrer Kutsche"
+      },
+      "fr": {
+        "background": [
+          "Hrunting est revenue avec une surprise dans la poignée. En la démontant, Stephanivien y a trouvé une petite bombe d'exercice, trop faible pour tuer, juste assez forte pour gâcher une cérémonie solennelle sous le nez d'Aymeric. Les coupables étaient désignés d'avance : les Tirailleurs de Hilda. Si des gens du peuple ne savent même pas rendre une épée sans que tout explose, qui leur laissera leurs fusils ?",
+          "Muscadain, des templiers, a proposé de laisser les comploteurs appuyer sur leur bouton et de voir qui viendrait aux nouvelles. Le signal menait à Brouillasse, jusqu'à une dame aux gants immaculés, un détonateur à la main. La baronne Melisie fut inquisitrice, et dans sa tête elle l'est toujours. Ishgard appartient à ceux qui sont nés pour elle. Ses chevaliers serrent les rangs, les inquisiteurs lèvent leurs bâtons, et elle vous regarde comme une chose collée sous une semelle."
+        ],
+        "defeat": [
+          "La baronne ne croise pas le fer avec la populace. Elle a du personnel pour cela. Ses chevaliers vous enferment entre leurs boucliers pendant que les inquisiteurs se relaient, et chaque fois que vous percez jusqu'à elle, elle recule d'un pas et époussette sa manche. Quand vous tombez enfin, elle rit, d'un rire aigu et beaucoup trop long, jusqu'à en perdre ses épingles. « Vous avez souillé mon Ishgard, et avec ces bottes, encore ! »",
+          "Puis elle remarque la rue. Le dégel a laissé, entre elle et son carrosse, une large flaque brune. Elle regarde la flaque, ses souliers, et vous. Les chevaliers comprennent sans qu'on leur dise rien. On vous couche en travers, face contre l'eau, et la baronne Melisie passe sur vous, une main gantée dans la sienne, un talon après l'autre. Les inquisiteurs la suivent, puis, par souci d'ordre, les laquais et les bagages.",
+          "Elle fait courir le bruit que votre propre bombe vous a soufflé. On le croit sans peine, puisque vous voilà à Brouillasse, les mains noires et un trou dans le manteau. On cloue votre arme sur la place Saint-Valeroyant, au-dessus d'un avis sur le danger de confier des outils aux simples d'esprit. Des dames amènent leurs enfants le voir. La manufacture de Cielacier est fermée pour inspection, et l'inspection n'en finit pas.",
+          "À Hilda, on laisse le choix entre le cachot et la route. Muscadain, qui a fait confiance aux amis d'une bâtarde, doit rendre son épée devant ses propres hommes. Aymeric garde son titre et perd sa majorité. En haut, on allume les belles bougies. En bas, on réapprend à descendre du pavé quand passe un carrosse."
+        ],
+        "title": "La flaque de la baronne",
+        "reason": "Melisie vous a passé sur le dos pour garder ses souliers au sec"
+      },
+      "zh": {
+        "background": [
+          "寻回来的赫伦汀，剑柄里多了样东西。斯特凡尼维安拆开一看，是枚小小的训练用炸弹，炸不死人，却足够在艾默里克面前毁掉一场庄严的仪式。黑锅是替希尔达的火枪队准备好的：连送还一把剑都能闹出爆炸来的平民，谁还会让他们继续拿着火枪？",
+          "神殿骑士米斯卡丹提议将计就计，让幕后的人尽管按下按钮，看看谁会来打探动静。信号一路通向云雾街，尽头站着一位手套雪白的贵妇人，手里正握着引爆器。梅莉西男爵夫人曾是异端审问官，在她自己心里，她至今仍是。皇都只属于生来就配得上它的人。骑士们在她身边收拢，审问官们举起了法杖，而她看你的眼神，就像在看鞋底上粘的什么东西。"
+        ],
+        "defeat": [
+          "男爵夫人是不屑于跟平民动手的，这种事自有下人去做。骑士们用盾牌把你圈在当中，审问官们轮番上阵。每当你杀到跟前，她便后退一步，掸掸袖子上的灰。等你终于倒下，她笑了起来，笑声又尖又长，笑到发髻都散了。“你弄脏了我的伊修加德，还是穿着这种靴子！”",
+          "然后她注意到了街面。白天化了雪，从她脚下到马车之间，是好大一片黄褐色的泥水。她看看水洼，看看自己的鞋，又看看你。骑士们不用吩咐就懂了。你被脸朝下横架在水上，梅莉西男爵夫人搭着一只戴手套的手，一只鞋跟，又一只鞋跟，从你背上走了过去。审问官们跟在后面，再后面，为了整齐起见，是提着行李的仆人们。",
+          "她放出话去，说你是被自己的炸弹炸翻的。这话很容易叫人相信，毕竟你就躺在云雾街上，两手漆黑，外套上还有个窟窿。你的武器被钉在广场上，底下贴着一张告示，专论“把工具交给愚民的危险”。夫人小姐们带着孩子前来参观。天钢机工房停业接受检查，而这检查再也没有结束。",
+          "希尔达得在牢房和流放之间选一个。米斯卡丹信错了杂种的朋友，当着自己部下的面交出了佩剑。艾默里克保住了头衔，却失去了议会里的多数。上层的人家点起了上好的蜡烛。而下层的人们，又重新学会了马车来时要从石板路上让开。"
+        ],
+        "title": "夫人，小心水洼",
+        "reason": "梅莉西男爵夫人拿你垫脚，鞋也没湿就过了泥水坑"
+      }
+    }
+  },
+  {
+    "battles": [2147488661],
+    "note": "Curious Gorge Meets His Match (warrior quest) - Dorgono lost to her inner beast, Wolves' Den Pier",
+    "text": {
+      "en": {
+        "background": [
+          "The Maelstrom's warriors have made such a name for themselves that an anonymous band of marauders challenged them to a bout at the Wolves' Den, and insisted that you attend. The mystery lasted as long as it took to recognize Wyrnzoen of the Marauders' Guild behind a very bad disguise. It was a fine scrap among friends, and when the dust settled everyone was laughing.",
+          "Everyone but one. The newest recruit, an Au Ra named Dorgono, did not lower her axe. Nothing looks out of her eyes now but the inner beast, which she carries and has never learned to rein in. She has already thrown Wyrnzoen off the pier, and Broenbhar after him, and then Curious Gorge himself, who hit the water looking more smitten than hurt. That leaves Broken Mountain, and you."
+        ],
+        "defeat": [
+          "She does not know who you are, and it makes no difference to her. The axe goes spinning into the sea after the second exchange, because she has found something better to hit things with. She has you by the ankles. With you she batters down a stack of crates, a signal post and most of the railing, and when Broken Mountain tries to step in she hits him with you as well, twice, and over he goes to join his brother.",
+          "The beast inside her does not recognize an end. She hurls you off the pier, roars at the splash, jumps in after you, drags you up the ladder by one arm, and begins again from the beginning. The regulars of the Wolves' Den have come out onto the steps with their ale. By the fourth round they are betting on distance, and somebody has chalked marks on the planks. Your best is eleven yalms. A gull that has been waiting patiently gets your lunch.",
+          "It ends when she falls asleep. She simply sits down, yawns, and drops off with her head on you as if you were a saddlebag. In the gray of the morning she wakes, sees what she is lying on, sees the pier, and makes a small sound nobody there ever wants to hear again. She combs the seaweed out of your hair with her fingers. She folds what is left of your armor in a neat pile beside you. Then she walks away up the beach.",
+          "The Qerel cast her out for this very thing, and now she has proof that they were right. No one finds her. Curious Gorge stops training, and then stops getting up. The Maelstrom quietly strikes its warriors from the rolls, for what good is a weapon that picks up its friends and breaks the pier with them?"
+        ],
+        "title": "Personal Best: Eleven Yalms",
+        "reason": "Dorgono lost her axe and finished wrecking the pier with you"
+      },
+      "ja": {
+        "background": [
+          "黒渦団の戦士隊の名が広まったせいで、素性を隠した斧術士の一団が、ウルヴズジェイルでの手合わせを申し込んできた。しかも、あなたの同席を名指しで求めて。謎は、ひどい変装の向こうに斧術士ギルドのヴィルンズーンの顔を見つけるまでしか保たなかった。気の置けない者同士の愉快な殴り合いで、埃が収まる頃には誰もが笑っていた。",
+          "ひとりを除いて。入ったばかりの新人、アウラのドルゴノが斧を下ろさない。身のうちに抱えながら御し方を学べなかった「原初の魂」が、いまや彼女の目の奥からこちらを覗いている。ヴィルンズーンはもう桟橋から投げ落とされた。続いてブルーンバルが、そしてキュリアス・ゴージまでもが。水に落ちる彼の顔は、痛そうというより、見惚れているように見えた。残るはブロークン・マウンテンと、あなただけだ。"
+        ],
+        "defeat": [
+          "彼女にはあなたが誰だか分からないし、分かったところで同じことだった。二合打ち合うと、斧は海へ飛んでいった。もっと殴りやすいものを見つけたからだ。あなたの足首である。あなたを振り回して木箱の山を崩し、信号柱をへし折り、欄干をほとんど薙ぎ払った。割って入ろうとしたブロークン・マウンテンもあなたで二度殴られ、弟のいる海へ落ちていく。",
+          "内なる獣は、終わりというものを知らない。あなたを桟橋から放り投げ、水柱に向かって吠え、自分も飛び込み、片腕を掴んで梯子を引きずり上げ、また一から始める。ウルヴズジェイルの常連たちが、麦酒を片手に石段へ出てきた。四度目には飛距離が賭けの対象になり、誰かが床板に白墨で目盛りを引く。あなたの最高記録は十一ヤルム。辛抱強く待っていた鴎が、あなたの弁当をさらっていった。",
+          "終わったのは、彼女が眠ったからだ。すとんと座り込み、欠伸をひとつして、鞍袋でも枕にするように、あなたに頭を載せて寝息を立て始めた。夜明けの灰色の光の中で目を覚ました彼女は、自分が何を枕にしているかを見て、桟橋を見て、居合わせた者が二度と聞きたくないと思うような、小さな声を漏らした。指であなたの髪から海藻を梳き取り、壊れた鎧の残りをきちんと畳んで傍らに積む。そして、浜辺のほうへ歩き去った。",
+          "一族が彼女を追い出したのも、まさにこのためだった。彼らは正しかったのだと、これで証が立ってしまった。行方を知る者はいない。キュリアス・ゴージは稽古をやめ、やがて起き上がることもやめた。黒渦団は、戦士隊の名をひっそりと名簿から消した。味方を拾い上げて桟橋を壊す武器など、誰に使えるというのか。"
+        ],
+        "title": "自己記録十一ヤルム",
+        "reason": "斧を失くしたドルゴノに足首を掴まれ、桟橋を壊す道具にされた"
+      },
+      "de": {
+        "background": [
+          "Die Krieger des Mahlstroms haben sich einen solchen Namen gemacht, dass eine Gruppe unbekannter Marodeure sie zu einem Kampf an der Wolfshöhle herausforderte und darauf bestand, dass auch du kommst. Das Rätsel hielt genau so lange, bis unter einer sehr schlechten Verkleidung Wyrnzoen von der Marodeurgilde zu erkennen war. Es wurde eine prächtige Rauferei unter Freunden, und als der Staub sich legte, lachten alle.",
+          "Alle bis auf eine. Die jüngste Rekrutin, eine Au Ra namens Dorgono, senkte die Axt nicht. Aus ihren Augen blickt nur noch die Urkraft, die sie in sich trägt und nie zu zügeln gelernt hat. Wyrnzoen hat sie schon vom Pier geworfen, Broenbhar gleich hinterher und dann Wissbegierige Klamm, der im Fallen eher verliebt als verletzt aussah. Bleiben noch Gebrochener Berg und du."
+        ],
+        "defeat": [
+          "Sie weiß nicht, wer du bist, und es wäre ihr auch gleich. Nach dem zweiten Schlagabtausch fliegt die Axt ins Meer, denn sie hat etwas gefunden, womit es sich besser zuschlagen lässt. Sie hat dich an den Knöcheln. Mit dir zertrümmert sie einen Kistenstapel, einen Signalmast und fast das ganze Geländer. Als Gebrochener Berg dazwischengehen will, schlägt sie auch ihn mit dir, zweimal, und er fliegt hinterher zu seinem Bruder.",
+          "Die Bestie in ihr kennt kein Ende. Sie schleudert dich vom Pier, brüllt das Platschen an, springt dir nach, zerrt dich an einem Arm die Leiter hoch und fängt von vorn an. Die Stammgäste der Wolfshöhle sind mit ihren Krügen auf die Stufen getreten. Ab der vierten Runde wetten sie auf die Weite, und jemand malt mit Kreide Striche auf die Planken. Deine Bestleistung sind elf Yalme. Eine Möwe, die geduldig gewartet hat, bekommt dein Mittagessen.",
+          "Es endet, weil sie einschläft. Sie setzt sich einfach hin, gähnt und nickt ein, den Kopf auf dir, als wärst du eine Satteltasche. Im Morgengrauen wacht sie auf, sieht, worauf sie liegt, sieht den Pier und gibt einen kleinen Laut von sich, den keiner der Anwesenden je wieder hören möchte. Sie kämmt dir mit den Fingern den Tang aus den Haaren. Was von deiner Rüstung übrig ist, legt sie ordentlich gestapelt neben dich. Dann geht sie den Strand hinauf davon.",
+          "Genau deswegen hat ihr Stamm sie verstoßen, und jetzt hat sie den Beweis, dass er recht hatte. Niemand findet sie. Wissbegierige Klamm hört auf zu trainieren, und dann hört er auf aufzustehen. Still und leise streicht der Mahlstrom seine Krieger aus den Listen. Wem nützt eine Waffe, die ihre Freunde packt und mit ihnen den Pier zerlegt?"
+        ],
+        "title": "Bestweite: elf Yalme",
+        "reason": "Dorgono verlor ihre Axt und zerlegte den Pier lieber mit dir"
+      },
+      "fr": {
+        "background": [
+          "Les guerriers du Maelstrom se sont fait un tel nom qu'une bande anonyme de maraudeurs les a défiés à l'Antre des loups, en exigeant votre présence. Le mystère a duré le temps de reconnaître, sous un fort mauvais déguisement, Wyrnzoen de la guilde des maraudeurs. Ce fut une belle empoignade entre amis, et quand la poussière est retombée, tout le monde riait.",
+          "Tout le monde, sauf une. La dernière recrue, une Ao Ra nommée Dorgono, n'a pas baissé sa hache. Dans ses yeux, il ne reste que la bête intérieure, qu'elle porte en elle et n'a jamais appris à tenir. Elle a déjà jeté Wyrnzoen à l'eau, puis Broenbhar, puis Curious Gorge en personne, qui semblait plus amoureux que meurtri au moment de toucher la surface. Restent Broken Mountain et vous."
+        ],
+        "defeat": [
+          "Elle ne sait pas qui vous êtes, et cela n'y changerait rien. Au deuxième échange, la hache part en tournoyant dans la mer, car elle a trouvé mieux pour cogner. Elle vous tient par les chevilles. Avec vous, elle démolit une pile de caisses, un mât de signal et presque toute la rambarde, et quand Broken Mountain tente de s'interposer, c'est encore avec vous qu'elle le frappe, deux fois, avant qu'il aille rejoindre son frère.",
+          "La bête, en elle, ignore ce qu'est une fin. Elle vous lance depuis la jetée, rugit contre l'éclaboussure, plonge à votre suite, vous hisse à l'échelle par un bras et reprend tout depuis le début. Les habitués de l'Antre des loups sont sortis sur les marches avec leur bière. À la quatrième manche, ils parient sur la distance, et quelqu'un a tracé des repères à la craie sur les planches. Votre record est de onze yalms. Une mouette qui attendait patiemment hérite de votre déjeuner.",
+          "Cela s'arrête parce qu'elle s'endort. Elle s'assied, bâille et s'assoupit, la tête posée sur vous comme sur une sacoche de selle. Dans la grisaille du matin, elle se réveille, voit sur quoi elle est couchée, voit la jetée, et laisse échapper un petit son que personne ici ne veut plus jamais entendre. Elle retire une à une les algues de vos cheveux. Elle empile avec soin, à côté de vous, ce qui reste de votre armure. Puis elle s'éloigne sur la plage.",
+          "C'est précisément pour cela que les siens l'avaient chassée, et elle tient maintenant la preuve qu'ils avaient raison. Nul ne la retrouve. Curious Gorge cesse de s'entraîner, puis cesse de se lever. Sans bruit, le Maelstrom raye ses guerriers des registres. À quoi bon une arme qui ramasse ses amis pour démolir la jetée ?"
+        ],
+        "title": "Un record de onze yalms",
+        "reason": "Dorgono a perdu sa hache et fini de casser la jetée avec vous"
+      },
+      "zh": {
+        "background": [
+          "黑涡团战士部队的名声越传越响，竟引来一伙匿名的斧术师，要在狼狱停船场跟他们比试，还点名要你到场。这个谜没能维持多久，因为那副蹩脚的伪装底下，分明是斧术师行会的威尔恩兹恩。一场朋友之间的痛快架打下来，尘埃落定，人人都在笑。",
+          "只有一个人没笑。新来的敖龙族姑娘朵尔格诺没有放下斧子。她体内的原初之魂从未学会驾驭，此刻正从她的眼睛里往外看。威尔恩兹恩已经被她扔下了栈桥，接着是布伦巴尔，然后是居里斯·高吉。他掉进水里的时候，脸上的表情与其说是疼，不如说是着了迷。现在只剩下布罗肯·马乌恩坦，还有你。"
+        ],
+        "defeat": [
+          "她认不出你是谁，认出来也是一样。两个回合下来，斧子打着旋飞进了海里，因为她找到了更趁手的家伙：你的脚踝。她抡着你，砸塌了一堆木箱，砸断了一根信号杆，又扫掉了大半截栏杆。布罗肯·马乌恩坦想上来拦，也挨了她两下，用的还是你，随后便飞出去跟他弟弟作伴了。",
+          "她体内的野兽不懂什么叫结束。她把你从栈桥上扔出去，冲着水花咆哮，自己也跳下去，拽着你一条胳膊爬上梯子，再从头来过。狼狱的常客们端着麦酒，站到台阶上来看热闹。到了第四轮，他们开始赌你能飞多远，还有人用粉笔在木板上画好了刻度。你的最好成绩是十一亚尔姆。一只耐心等了半天的海鸥，叼走了你的午饭。",
+          "最后是因为她睡着了，这事才算完。她一屁股坐下，打了个哈欠，把你当马鞍袋似的往头底下一枕，就睡了过去。天蒙蒙亮时她醒过来，看清了自己枕着的是什么，又看了看栈桥，喉咙里发出一声很轻的声音，在场的人谁也不想再听见第二次。她用手指把你头发里的海藻一根根理出来，把你剩下的铠甲叠得整整齐齐放在旁边，然后沿着沙滩走远了。",
+          "当年族人赶她走，为的正是这个。如今她有了证据，证明他们没有错。谁也没能找到她。居里斯·高吉先是不再训练，后来连床也不起了。黑涡团悄悄把战士部队从名册上划掉了。一件会抄起自己人去砸栈桥的武器，又有谁用得起呢？"
+        ],
+        "title": "最佳成绩：十一亚尔姆",
+        "reason": "朵尔格诺丢了斧子，干脆抡起你，把停船场砸了个稀巴烂"
+      }
+    }
+  },
+  {
+    "battles": [2147488654],
+    "note": "In Thal's Name (paladin quest) - Ul Cup preliminaries: Bartholomew, the Bronze Bull, Handeloup",
+    "text": {
+      "en": {
+        "background": [
+          "The Ul Cup fills the Coliseum to the last step, and for once the Gladiators' Guild has someone in it worth cheering. Mylla has entered you in Thal's half of the draw and herself in the other. If both of you win through, guildmaster and pupil will meet in the final, in front of everyone who ever said that the guild was past its best.",
+          "Three fights stand between you and that day. First comes Bartholomew of the Silver Sallet, carrying the honor of the Sultansworn. Then the Bronze Bull, a veteran who knows every stone of this arena and has bounced most of his opponents off it. Last, Ser Handeloup of the Temple Knights, who has brought techniques from Ishgard that nobody here has seen. They are decent people, all three. The commentators clear their throats, and the gate goes up."
+        ],
+        "defeat": [
+          "It is all perfectly sporting, and that makes it worse. Bartholomew knocks you down, apologizes, and offers you a hand. The crowd gives you another chance, and the Bronze Bull drives you through the sand with his shoulder like a plow, then asks the marshal in a worried voice whether you are supposed to bend that way. Someone decides it would be a pity to stop now, so in comes Handeloup, who salutes you so beautifully that you are still admiring the salute when the flat of his sword arrives.",
+          "“And there goes our local hope,” says Adrien over the loudhailer. “Quite far, too,” says Dourmeadow. They go through it again, slowly, for those who were buying nuts. You have come to rest head down against the barrier below the cheap seats, where the spectators can lean over and advise you. There is another bout in five minutes. Two sweepers come out with their rakes, work around you for a while, and then, since the sand must be even, rake you over to the side with it.",
+          "Outside, the vendors had been selling little wooden figures of you, one arm raised. By the third bell they are two for a gil, by the fifth they are free with a skewer, and by evening children are laying them on their backs in the gutter and counting to ten. Your three opponents visit the infirmary with fruit. They tell you that you did very well. All three look at the floor as they say it.",
+          "Mylla wins her half. She stands in the final against a stranger, searching the stands for her pupil's face, and loses on points. The next morning, parents come to the guild to fetch their sons and daughters, very politely. There is a waiting list for the Sultansworn now. The training hall has a fine echo."
+        ],
+        "title": "Two for a Gil",
+        "reason": "Knocked out of the Ul Cup and raked off the sand before the next bout"
+      },
+      "ja": {
+        "background": [
+          "ウル王杯闘技会は、コロセウムを最上段まで埋め尽くした。剣術士ギルドにも、久しぶりに声援を送る相手がいる。ミラはあなたをザル・ブロックに、自分をもう一方のブロックに登録した。ふたりとも勝ち上がれば、決勝でまみえるのは師と弟子。あのギルドは落ち目だと言ってきた連中の、目の前でだ。",
+          "その日まで、あと三試合。初戦は銀冑のバーソロミュー、背負うは銀冑団の誇り。続いてブロンズ・ブル。この闘技場の石の一つ一つを知り尽くし、対戦相手のほとんどをその石に叩きつけてきた古強者だ。最後は神殿騎士アンドゥルー。この土地の誰も見たことのない、イシュガルドの剣技を携えてきた。三人とも、気持ちのいい人物である。実況席で咳払いがひとつ、そして格子門が上がった。"
+        ],
+        "defeat": [
+          "どこまでも正々堂々としていたから、なおさらこたえた。バーソロミューはあなたを打ち倒し、詫びを言って、手を差し伸べた。観客の温情でもう一度機会をもらうと、今度はブロンズ・ブルが肩であなたを押し、鋤のように砂を掘り返していく。そして審判に、この人はこっちへ曲がっても平気なのかと、心配そうに尋ねた。ここでやめるのも惜しいという話になり、アンドゥルーが登場する。その礼があまりに見事で、見惚れているうちに、剣の平が届いた。",
+          "「我らが地元の星が飛びました」と実況のエイドリエン。「ずいぶん飛んだなあ」と相方。木の実を買っていて見逃した客のために、ふたりは一部始終をゆっくり語り直してくれた。あなたは安い席の真下の壁に、頭を下にして止まっている。観客が身を乗り出し、口々に助言をくれた。次の試合まで五分。砂ならしの係がふたり、しばらくはあなたを避けて熊手を動かしていたが、平らにならないので、結局あなたごと端へ掻き寄せた。",
+          "場外の屋台には、腕を掲げたあなたの木彫り人形が並んでいた。三の鐘には二つで一ギル、五の鐘には串焼きのおまけになり、日暮れには子供たちが溝のそばに仰向けに並べ、十まで数えて遊んでいた。三人の対戦相手は、果物を提げて医務室を見舞ってくれた。いい試合だった、と三人とも言った。三人とも、床を見ながら。",
+          "ミラは自分のブロックを制した。決勝の砂の上で、見知らぬ相手と向かい合いながら、弟子の顔を客席に探し、判定で敗れた。翌朝、親たちが息子や娘を迎えにギルドへやってきた。みな、とても丁寧だった。いまでは銀冑団に入団待ちの列ができている。ギルドの稽古場は、声がよく響くようになった。"
+        ],
+        "title": "人形二つで一ギル",
+        "reason": "ウル王杯の予選で散り、次の試合の前に砂ごと熊手で片づけられた"
+      },
+      "de": {
+        "background": [
+          "Das Turnier füllt das Kolosseum bis zur obersten Stufe, und endlich hat auch die Gladiatorengilde wieder jemanden, dem man zujubeln kann. Mylla hat dich in der Thal-Gruppe gemeldet und sich selbst in der anderen. Kommt ihr beide durch, stehen sich im Endkampf Gildenmeisterin und Schützling gegenüber, vor all jenen, die immer gesagt haben, die Gilde habe ihre besten Tage hinter sich.",
+          "Drei Kämpfe trennen dich von diesem Tag. Zuerst Bartholomew Silberschaller, der die Ehre der Palastwache trägt. Dann Bronzener Bulle, ein alter Hase, der jeden Stein dieser Arena kennt und die meisten seiner Gegner schon dagegengeworfen hat. Zuletzt Handeloup von den Tempelrittern, der aus Ishgard Techniken mitbringt, die hier noch niemand gesehen hat. Anständige Leute, alle drei. Die Kommentatoren räuspern sich, und das Gatter geht hoch."
+        ],
+        "defeat": [
+          "Es geht vollkommen fair zu, und das macht es schlimmer. Bartholomew schlägt dich nieder, entschuldigt sich und reicht dir die Hand. Das Publikum gönnt dir noch einen Versuch, und Bronzener Bulle schiebt dich mit der Schulter durch den Sand wie einen Pflug. Danach fragt er besorgt den Kampfrichter, ob du dich in diese Richtung biegen darfst. Jetzt aufzuhören wäre schade, findet jemand, und so kommt Handeloup an die Reihe. Er salutiert so schön, dass du noch den Salut bewunderst, als die flache Seite seiner Klinge eintrifft.",
+          "„Und da fliegt unsere Lokalhoffnung“, sagt Adrien durch den Trichter. „Ganz schön weit sogar“, sagt sein Kollege. Für alle, die gerade Nüsse kauften, gehen sie es noch einmal langsam durch. Du bist kopfüber an der Bande unter den billigen Plätzen liegen geblieben, wo sich die Zuschauer herunterbeugen und dir Ratschläge geben können. In fünf Minuten beginnt der nächste Kampf. Zwei Männer mit Rechen kommen heraus, arbeiten eine Weile um dich herum und rechen dich dann, weil der Sand eben sein muss, mit zur Seite.",
+          "Draußen hatten die Händler kleine Holzfiguren von dir verkauft, mit erhobenem Arm. Zur dritten Glocke kosten zwei davon einen Gil, zur fünften gibt es sie zum Fleischspieß dazu, und am Abend legen Kinder sie im Rinnstein auf den Rücken und zählen bis zehn. Deine drei Gegner kommen mit Obst ins Krankenzimmer. Du hättest dich sehr gut geschlagen, sagen sie. Alle drei sehen dabei auf den Boden.",
+          "Mylla gewinnt ihre Gruppe. Im Endkampf steht sie jemand Fremdem gegenüber, sucht auf den Rängen nach deinem Gesicht und verliert nach Punkten. Am nächsten Morgen holen Eltern ihre Söhne und Töchter aus der Gilde ab, sehr höflich. Bei der Palastwache gibt es jetzt eine Warteliste. Im Übungssaal der Gilde hallt es wunderbar."
+        ],
+        "title": "Zwei Stück ein Gil",
+        "reason": "Im Vorkampf ausgeschieden und samt dem Sand zur Seite gerecht"
+      },
+      "fr": {
+        "background": [
+          "Le grand tournoi remplit le Colisée jusqu'au dernier gradin, et la guilde des gladiateurs tient enfin quelqu'un à acclamer. Mylla vous a fait inscrire dans le groupe de Thal et elle-même dans l'autre. Si chacun franchit les éliminatoires, maîtresse et élève se retrouveront en finale, sous les yeux de ceux qui disent depuis des années que la guilde a fait son temps.",
+          "Trois combats vous en séparent. D'abord Bartholomew, le casque d'argent, qui porte l'honneur de son corps. Ensuite Bronze Bull, un vétéran qui connaît chaque pierre de cette arène pour y avoir fait rebondir la plupart de ses adversaires. Enfin Handeloup, le templier, venu d'Ishgard avec des techniques que personne ici n'a jamais vues. De braves gens, tous les trois. Les commentateurs s'éclaircissent la voix, et la herse se lève."
+        ],
+        "defeat": [
+          "Tout se passe dans les règles, et c'est bien le pire. Bartholomew vous envoie au sol, s'excuse et vous tend la main. Le public vous accorde une seconde chance, et Bronze Bull vous pousse de l'épaule à travers le sable comme un soc de charrue, avant de demander à l'arbitre, l'air inquiet, s'il est normal que vous pliiez dans ce sens. Quelqu'un juge qu'il serait dommage de s'arrêter là. Entre donc Handeloup, dont le salut est si beau que vous l'admirez encore quand le plat de sa lame arrive.",
+          "« Et voilà notre espoir local qui s'envole, dit Adrien dans le porte-voix. — Assez loin, même », ajoute son compère. Ils reprennent toute l'action au ralenti pour ceux qui achetaient des noix. Votre course s'est achevée contre la barrière, la tête en bas, juste sous les places bon marché, d'où l'on peut se pencher et vous prodiguer des conseils. Le prochain combat est dans cinq minutes. Deux hommes arrivent avec des râteaux, vous contournent un moment, puis, comme le sable doit être plat, vous ratissent avec le reste jusqu'au bord.",
+          "Dehors, les marchands vendaient des figurines de bois à votre image, le bras levé. À la troisième cloche, c'est deux pour un gil. À la cinquième, on les offre avec une brochette. Le soir, des enfants les couchent sur le dos dans le caniveau et comptent jusqu'à dix. Vos trois adversaires passent à l'infirmerie avec des fruits. Ils vous disent que c'était très bien. Tous trois regardent le plancher en le disant.",
+          "Mylla remporte son groupe. En finale, face à quelqu'un qu'elle ne connaît pas, elle cherche votre visage dans les gradins et perd aux points. Le lendemain matin, des parents viennent reprendre leurs fils et leurs filles à la guilde, très poliment. Il y a désormais une liste d'attente chez les casques d'argent. Dans la salle d'entraînement de la guilde, l'écho est excellent."
+        ],
+        "title": "Deux pour un gil",
+        "reason": "Hors du tournoi, puis un coup de râteau pour vous sortir avec le sable"
+      },
+      "zh": {
+        "background": [
+          "乌尔王杯把斗技场塞得满满当当，连最高一级台阶都坐了人。剑术师行会总算也有了一个值得喝彩的名字。密拉替你报了札尔组，自己报了另一组。你们若是都能赢到底，决赛便是行会会长对上自己的弟子，正好让那些说行会早已没落的人睁大眼睛看看。",
+          "在那之前，还有三场要打。头一位是银胄骑士巴塞洛缪，肩上扛着银胄团的荣誉。接着是布隆兹·布尔，这位老将熟悉斗技场里的每一块石头，因为他的对手大多在上面弹过一下。最后是神殿骑士昂德卢，带来了此地无人见过的伊修加德剑技。三个都是正派人。解说席上清了清嗓子，闸门升了起来。"
+        ],
+        "defeat": [
+          "从头到尾都堂堂正正，所以才格外难堪。巴塞洛缪把你打倒，道了声歉，伸手拉你起来。观众发善心，再给你一次机会，布隆兹·布尔便用肩膀顶着你，像推犁头一样把沙地犁了一遍，然后忧心忡忡地问裁判，这人往这个方向弯要不要紧。有人觉得就此打住未免可惜，于是昂德卢登场了。他行礼的姿势实在漂亮，你还在欣赏，剑面已经到了。",
+          "“咱们本地的希望飞出去啦。”解说员阿德里安说。“飞得还挺远。”他的搭档说。两人又放慢速度，替刚才去买坚果的观众从头讲了一遍。你头朝下停在便宜座位底下的围栏边，看客们正好探下身来，七嘴八舌地给你出主意。下一场还有五分钟就要开始。两个平沙的杂役拿着耙子出来，先是绕着你耙了一会儿，可沙面总得弄平，最后索性连你一起耙到了边上。",
+          "场外的小贩原本在卖你的小木人，高举一只手的那种。第三声钟响时，一金币两个；第五声钟响时，买烤串就送；到了傍晚，孩子们把小木人仰面摆在水沟边，一齐从一数到十。三位对手提着水果到医务室来看你，都说你打得很好。说这话时，三个人都盯着地板。",
+          "密拉赢下了自己那一组。决赛场上，她面对着一个陌生的对手，目光却在看台上寻找弟子的脸，最后以点数落败。第二天一早，家长们来行会接走自家的孩子，个个都客客气气。如今想进银胄团还得排队等候，而行会的练功房里，回声格外清亮。"
+        ],
+        "title": "一金币买两个",
+        "reason": "乌尔王杯预赛落败，赶在下一场开打前被耙子耙到了场边"
+      }
+    }
+  },
+  {
+    "battles": [174],
+    "note": "One Autumn's Secret (bard quest) - Nourval and the masked old guard at Gyr Kehim",
+    "text": {
+      "en": {
+        "background": [
+          "Every child in Gridania can sing of Vainchelon, the general who faced Ala Mhigo's Gylbarde in the Autumn War. Somewhere in the Fringes lay Gylbarde's own journal, with the part that never made it into the songs, and Sanson and Guydelot had been sent to find it. They were not alone. Masked bandits were turning over the same ruins, and the helpful Nourval was a little too well informed about them.",
+          "So Sanson let him believe that the coast was clear, and Nourval ran straight to his friends at Gyr Kehim. You arrived in time to see them hand him the book, and to hear what he wants it for. He means to teach Gridania to hate Ala Mhigo again, in the very year when both stand shoulder to shoulder against the Empire. He has noticed you. He puts the journal inside his coat, takes up his lance, and calls the rest of them out of the ruin."
+        ],
+        "defeat": [
+          "The arrows are poisoned, which Sanson points out with great clarity just after the first one hits you. Your fingers go numb, then your knees. Nourval walks through what is left of your guard with a thrust his family has been polishing for generations, and you sit down in the dust with the feeling that you have forgotten something. “How fortunate,” he says, turning your face to the light. “Everyone knows this one. I could not have asked for better.”",
+          "He has an eye for the stage. Your armor is taken off you and dented in the right places. An Ala Mhigan griffin badge is pressed into your fist, and it takes three of them to fold the fingers shut. Then he buttons his collar, rubs dust on his own cheek, and carries you home to Gridania in his arms.",
+          "You lie in state for three days at Mih Khetto's Amphitheatre, poisoned into stillness, with lilies. The whole city files past. Old women you have never met tell each other how you spoke of peace up to the very end, and how those griffin-waving savages thanked you for it. Pickpockets do good business. Someone steals a lily, then someone steals your ring. Nourval speaks at the bier each evening, in a voice that breaks at exactly the right word, and every evening the crowd is bigger.",
+          "Sanson's report calls him a liar and is filed under grief. On the fourth morning, a boy throws a stone through the window of an Ala Mhigan cobbler, and by nightfall there is no Ala Mhigan shop left with a window in it. The Twin Adder recalls its companies from the front. In Gyr Abania, soldiers of the Resistance look along the wall at the empty places where their allies stood, and the Empire, which has not lost a man, moves its tents forward."
+        ],
+        "title": "A Most Useful Martyr",
+        "reason": "Nourval wept over you in public and started a hatred with your name"
+      },
+      "ja": {
+        "background": [
+          "紅葉戦争でアラミゴの将ギルバルドと渡り合ったグリダニアの将、バンシュロン。その歌なら、この森の子供は誰でも歌える。だが歌にならなかった部分が、ギルバルド自身の手記に残され、ギラバニア辺境地帯のどこかに眠っていた。サンソンとギドゥロが受けた任務は、それを見つけること。しかし、同じ遺跡を覆面の賊が掘り返しており、親切なヌールヴァルは彼らについて少しばかり詳しすぎた。",
+          "そこでサンソンは、いまなら誰にも見られないと彼に思い込ませた。ヌールヴァルはまっすぐ、ギルケヒム僧園で待つ仲間のもとへ走る。追いついたあなたが目にしたのは手記を受け取る姿、耳にしたのはその使い道だった。グリダニアの民に、アラミゴへの憎しみを思い出させる。両者が肩を並べて帝国と戦う、この時期に。彼があなたに気づいた。手記を懐に収め、槍を取り、廃墟に潜む残りの者たちを呼び寄せる。"
+        ],
+        "defeat": [
+          "矢には毒が塗ってある。サンソンがよく通る声で教えてくれたのは、一本目が刺さった直後だった。指が痺れ、次に膝が痺れる。ヌールヴァルは一族が代々磨いてきた一突きで、残りわずかな守りを通り抜けた。何かを忘れているような気分で、あなたは土埃の上に座り込む。「運がいい」。彼はあなたの顔を明るいほうへ向けた。「誰もが知っている顔だ。これ以上は望めない」",
+          "この男には舞台の才があった。あなたの鎧を脱がせ、しかるべき場所をへこませる。握り込ませたのは、アラミゴのグリフィンの徽章。指を折り曲げるのに三人がかりだった。それから自分の襟を正し、頬に土をなすりつけ、あなたを両腕に抱いてグリダニアへ帰っていった。",
+          "毒で身じろぎひとつできないまま、あなたはミィ・ケット野外音楽堂に三日間、百合の花に囲まれて安置された。街中の人々が列をなして通り過ぎる。会ったこともない老婆たちが、あの方は最後まで平和を説いていらしたのに、グリフィンを振りかざす野蛮人どもの仕打ちときたら、と囁き合う。掏摸は大いに稼いだ。誰かが百合を一輪盗み、別の誰かがあなたの指輪を盗む。夕べごとに棺の傍らでヌールヴァルが語り、その声は狙いすました一語で詰まり、聴衆は夕べごとに増えていった。",
+          "サンソンの報告書は彼を嘘つきと断じたが、悲しみのあまりの錯乱として処理された。四日目の朝、少年がアラミゴ人の靴屋の窓に石を投げた。夜には、窓の残っているアラミゴ人の店はひとつもなかった。双蛇党は前線から部隊を呼び戻す。ギラバニアでは解放軍の兵たちが、味方の立っていた空白を見渡していた。ひとりの兵も失っていない帝国が、天幕を前へ進める。"
+        ],
+        "title": "都合のいい殉教者",
+        "reason": "ヌールヴァルの涙の演説の飾りにされ、憎しみの旗印となった"
+      },
+      "de": {
+        "background": [
+          "In Gridania kann jedes Kind von Vainchelon singen, dem General, der im Purpurlaubkrieg gegen Gylbarde von Ala Mhigo antrat. Irgendwo im Abanischen Grenzland lag Gylbardes eigenes Tagebuch, mit dem Teil, der es nie in die Lieder geschafft hat, und Sanson und Guydelot sollten es finden. Sie waren nicht allein. Maskierte Banditen durchwühlten dieselben Ruinen, und der hilfsbereite Nourval wusste über sie ein wenig zu gut Bescheid.",
+          "Also ließ Sanson ihn glauben, die Luft sei rein, und Nourval rannte geradewegs zu seinen Freunden in Gyr Kehim. Du kamst rechtzeitig, um zu sehen, wie sie ihm das Buch übergaben, und zu hören, wofür er es braucht: Er will Gridania wieder beibringen, Ala Mhigo zu hassen, ausgerechnet jetzt, da beide Schulter an Schulter gegen das Kaiserreich stehen. Nun hat er dich bemerkt. Er steckt das Tagebuch in den Mantel, greift zur Lanze und ruft den Rest seiner Leute aus der Ruine."
+        ],
+        "defeat": [
+          "Die Pfeile sind vergiftet. Sanson weist sehr deutlich darauf hin, kurz nachdem dich der erste getroffen hat. Deine Finger werden taub, dann die Knie. Mit einem Stoß, an dem seine Familie seit Generationen feilt, geht Nourval durch das, was von deiner Deckung übrig ist, und du setzt dich in den Staub mit dem Gefühl, etwas vergessen zu haben. „Welch ein Glück“, sagt er und dreht dein Gesicht ins Licht. „Das hier kennt jeder. Etwas Besseres hätte ich mir nicht wünschen können.“",
+          "Er hat Sinn für die Bühne. Man nimmt dir die Rüstung ab und verbeult sie an den richtigen Stellen. In die Faust drückt man dir ein Greifenabzeichen aus Ala Mhigo, und es braucht drei Mann, um dir die Finger zu schließen. Dann knöpft er sich den Kragen zu, reibt sich Staub auf die Wange und trägt dich auf seinen Armen heim nach Gridania.",
+          "Drei Tage liegst du aufgebahrt in Mih Khettos Amphitheater, reglos vom Gift, zwischen Lilien. Die ganze Stadt zieht an dir vorbei. Alte Frauen, denen du nie begegnet bist, erzählen einander, wie du bis zuletzt vom Frieden gesprochen hast und wie dir diese Wilden mit ihrem Greifen das gedankt haben. Die Taschendiebe verdienen gut. Jemand stiehlt eine Lilie, ein anderer deinen Ring. Jeden Abend spricht Nourval an der Bahre, mit einer Stimme, die genau beim richtigen Wort bricht, und jeden Abend kommen mehr.",
+          "Sansons Bericht nennt ihn einen Lügner und wird als Ausdruck der Trauer abgelegt. Am vierten Morgen wirft ein Junge einem mhigischen Schuster einen Stein ins Fenster, und am Abend hat kein mhigischer Laden mehr eine Scheibe. Die Bruderschaft der Morgenviper ruft ihre Kompanien von der Front zurück. In Gyr Abania blicken die Kämpfer des Widerstands auf die leeren Stellen, wo ihre Verbündeten standen, und das Kaiserreich, das keinen einzigen Mann verloren hat, rückt seine Zelte vor."
+        ],
+        "title": "Ein nützliches Opfer",
+        "reason": "Nourval weinte öffentlich um dich und säte damit neuen Hass"
+      },
+      "fr": {
+        "background": [
+          "À Gridania, n'importe quel enfant sait chanter Vainchelon, le général qui affronta Gylbarde d'Ala Mhigo pendant la Guerre des Érables. Quelque part dans Les Marges dormait le journal de Gylbarde lui-même, avec ce que les chansons ont omis, et Sanson et Guydelot avaient pour mission de le retrouver. Ils n'étaient pas seuls. Des brigands masqués fouillaient les mêmes ruines, et l'obligeant Nourval en savait un peu trop long sur eux.",
+          "Sanson lui a donc laissé croire que la voie était libre, et Nourval a couru droit à Gyr Kehim rejoindre ses amis. Vous arrivez à temps pour les voir lui remettre le livre et pour apprendre ce qu'il compte en faire : réapprendre à Gridania la haine d'Ala Mhigo, au moment même où l'une et l'autre luttent côte à côte contre l'Empire. Il vient de vous remarquer. Il glisse le journal dans son manteau, empoigne sa lance et appelle le reste de la bande hors des ruines."
+        ],
+        "defeat": [
+          "Les flèches sont empoisonnées, ce que Sanson signale d'une voix très claire juste après que la première vous a atteint. Vos doigts s'engourdissent, puis vos genoux. D'une botte que sa famille polit depuis des générations, Nourval traverse ce qui vous reste de garde, et vous vous asseyez dans la poussière avec l'impression d'avoir oublié quelque chose. « Quelle chance, dit-il en tournant votre visage vers la lumière. Tout le monde connaît cette tête-là. Je ne pouvais rêver mieux. »",
+          "L'homme a le sens du théâtre. On vous retire votre armure et on la cabosse aux bons endroits. On vous glisse dans le poing un insigne au griffon d'Ala Mhigo, et il faut s'y mettre à trois pour refermer vos doigts. Puis il boutonne son col, se frotte un peu de terre sur la joue et vous ramène à Gridania dans ses bras.",
+          "Pendant trois jours, le poison vous tenant immobile, on vous expose parmi les lys à l'amphithéâtre de Mih Khetto. Toute la ville défile. Des vieilles que vous n'avez jamais vues se racontent que vous parliez de paix jusqu'à la fin, et comment ces sauvages au griffon vous en ont remercié. Les tire-laine font de bonnes affaires. On vole un lys, puis on vole votre bague. Chaque soir, Nourval parle près du catafalque, d'une voix qui se brise exactement au bon mot, et chaque soir la foule grossit.",
+          "Le rapport de Sanson le traite de menteur ; on le classe au compte du chagrin. Le quatrième matin, un gamin jette une pierre dans la vitrine d'un cordonnier mhigois. À la nuit, plus une seule échoppe mhigoise n'a de carreaux. L'ordre des Deux Vipères rappelle ses compagnies du front. À Gyr Abania, les résistants contemplent les places vides où se tenaient leurs alliés, et l'Empire, qui n'a pas perdu un homme, avance ses tentes."
+        ],
+        "title": "Un martyr bien utile",
+        "reason": "Nourval vous a pleuré en public et a bâti sa haine sur votre nom"
+      },
+      "zh": {
+        "background": [
+          "在格里达尼亚，随便哪个孩子都会唱万舍隆的歌。那位将领曾在红叶战争中与阿拉米格的吉尔巴德对阵。而歌里没有唱到的部分，都写在吉尔巴德本人的日记里，沉睡在基拉巴尼亚边区的某个地方。桑松和吉德洛奉命去找它。可是有一伙蒙面盗贼也在翻掘同一片遗迹，而热心的努尔瓦尔，对他们未免了解得太清楚了一点。",
+          "于是桑松故意让他以为没人盯着。努尔瓦尔果然一路直奔幻我园，去见他的同伙。你赶到时，正看见他们把日记交到他手里，也听见了他要拿它做什么：他要让格里达尼亚的人重新学会仇恨阿拉米格，偏偏是在双方并肩对抗帝国的这个时候。他发现了你，把日记揣进怀里，抄起长枪，冲着废墟招呼剩下的人出来。"
+        ],
+        "defeat": [
+          "箭上有毒。桑松提醒得清清楚楚，就在第一支箭射中你之后。先是手指麻了，接着是膝盖。努尔瓦尔使出家族打磨了好几代的一枪，穿过你仅剩的防守，你一屁股坐在尘土里，总觉得好像忘了什么事。“运气真好，”他把你的脸转向亮处，“这张脸人人都认得。再合适不过了。”",
+          "此人很有排戏的天分。他叫人卸下你的铠甲，在该凹的地方敲出坑来，又往你拳头里塞了一枚阿拉米格的狮鹫徽章，三个人一起用力才把你的手指掰拢。然后他扣好领口，往自己脸上抹了把土，双手抱着你，回到了格里达尼亚。",
+          "毒让你一动也不能动。你在米·凯特露天剧场的百合花丛里停放了三天，全城的人排着队从你面前走过。从没见过你的老太太们互相念叨，说你直到最后一刻还在讲和平，那帮举狮鹫旗的野蛮人却是这样报答你的。扒手们生意兴隆。有人偷走了一枝百合，又有人偷走了你的戒指。每天傍晚，努尔瓦尔都在灵床边讲话，声音总是恰好在该哽咽的那个词上哽住，而听的人一晚比一晚多。",
+          "桑松的报告说他是骗子，上头却批了“悲痛过度”，归档了事。第四天早上，一个男孩朝阿拉米格鞋匠的窗户扔了块石头。到了夜里，城里再没有一家阿拉米格人的铺子还留着完整的窗户。双蛇党从前线召回了部队。在基拉巴尼亚，解放军的士兵们望着盟友空出来的位置，而一兵一卒都没有损失的帝国军，把营帐又往前挪了一程。"
+        ],
+        "title": "好用的殉道者",
+        "reason": "努尔瓦尔抱着你当众痛哭，用你的名字点燃了两国的仇恨"
+      }
+    }
+  },
+  {
+    "battles": [151],
+    "note": "A Beacon for Bad Things (white mage quest) - aether-starved voidsent drawn by Gatty, the Fringes",
+    "text": {
+      "en": {
+        "background": [
+          "For days Sylphie has been trying to get close enough to speak to a girl named Gatty, and for days the girl has run. The elementals whisper uneasily wherever she has been. This time they led the two of you south, into the dark of Dimwold, where a huntress stepped out from the trees with an arrow on the string and told Sylphie to go home.",
+          "Then the huntress swayed, and sank to her knees. Gatty burst out of hiding to reach her mother, her hat fell off, and everyone saw the horns. She is a Padjal, raised in secret, and nobody has ever taught her to hold the power she was born with. In her terror it pours out of her like water through a broken dam, and the air is beginning to crack. Things on the other side have been starving for a very long time. They can smell her."
+        ],
+        "defeat": [
+          "They come out of the cracks on all fours, too hungry to snarl. You hold them off the girl for as long as you can, and then they find out that there is aether in you, too. It is not much of a meal. The vodoriga drinks the aether out of you like a dog at a puddle, the imps push one another away from the best places, and the gargoyle holds you by the scruff at arm's length and shakes you, as one shakes a flask to hear whether there is anything left.",
+          "Once fed, the imps discover that they can play. One wears your boot on its head. Two others have your belt, one at each end, and you are still in the middle. They drag you through the brambles, up a fallen trunk and off the other side, shrieking, and then they all sit on you and bounce. Nearby a small ring of them acts out the fight. The smallest plays you. It falls over, and over, and over.",
+          "Sylphie gets the mother away. She has only two hands. Gatty is found at dawn by a patrol of Wood Wailers, sitting beside you in the trampled ferns, pulling thorns out of your sleeve and saying that she is sorry. Her horns are there for anyone to see. They are gentle with her, and very firm.",
+          "So Gridania gets its Padjal back, and Sanche, when she wakes, gets an empty hut. Sylphie puts in a word at the Conjurers' Guild and is thanked for her concern. Nobody mends the crack in Dimwold, since nobody has been told of it. It is hardly wider than a door. On windless nights something stands behind it, licking its fingers, and the farmers of the Fringes have begun to miss their goats."
+        ],
+        "title": "Hardly a Meal",
+        "reason": "Starving voidsent drank you dry, then the imps bounced on the husk"
+      },
+      "ja": {
+        "background": [
+          "ガッティという少女に声の届く距離まで近づこうと、シルフィーはもう何日も奮闘し、少女は何日も逃げ続けている。彼女が通ったあとでは、精霊たちの囁きが落ち着かない。今度の声はふたりを南へ、夜の森の暗がりへと導いた。木立から弓に矢をつがえた女猟師が現れ、帰れ、とシルフィーに言い放つ。",
+          "その猟師がよろめき、膝をついた。隠れていたガッティが母に駆け寄り、弾みで帽子が落ちる。そこにあったのは、角だった。隠して育てられた角尊の子。生まれ持った力の抑え方を、誰にも教わっていない。怯えた少女から力は堰を切ったようにあふれ出し、空気そのものに罅が入り始めている。向こう側の者たちは、途方もなく長いあいだ飢えてきた。その鼻が、彼女の匂いを嗅ぎつけた。"
+        ],
+        "defeat": [
+          "罅から四つん這いで這い出てきた妖異どもは、唸る余裕もないほど飢えていた。あなたは力の続くかぎり少女から遠ざけたが、やがて彼らは、あなたの中にもエーテルがあることに気づく。大した食事ではない。ヴォドリガは水たまりの水を飲む犬のようにあなたのエーテルを啜り、インプたちはいい場所を取り合い、ガーゴイルはあなたの襟首をつまみ上げて振った。空の水筒に残りがないか、音で確かめるように。",
+          "腹が満ちると、インプどもは遊びというものを思い出した。一匹はあなたの靴を頭にかぶっている。二匹はあなたの帯の両端を握り、あなたはまだその真ん中に巻かれている。甲高い声を上げて茨の中を引き回し、倒木の上を越えて向こう側へ落とし、それから全員で上に乗って飛び跳ねた。少し離れたところでは、小さな輪ができて先ほどの戦いを演じている。あなたの役は、いちばん小さいやつだ。転んで、転んで、また転んだ。",
+          "シルフィーは母親を逃がした。手は二本しかない。夜明け、鬼哭隊の見回りが見つけたとき、ガッティは踏み荒らされた羊歯の中であなたの隣に座り、袖に刺さった棘を抜きながら、ごめんなさいと繰り返していた。角は、誰の目にも明らかだった。隊士たちは優しく、そして有無を言わせなかった。",
+          "こうしてグリダニアは角尊を取り戻し、目を覚ましたサンチェに残されたのは、空っぽの小屋だった。幻術士ギルドに掛け合ったシルフィーは、お気遣いに感謝するとだけ言われた。夜の森の罅を塞ぐ者はいない。誰にも知らされていないからだ。幅は、戸口ほどもない。風のない夜、その向こうに何かが立ち、指を舐めている。辺境の農夫たちは近頃、山羊の数が合わないとこぼすようになった。"
+        ],
+        "title": "腹の足しにもならず",
+        "reason": "飢えた妖異にエーテルを吸い尽くされ、抜け殻の上でインプが跳ねた"
+      },
+      "de": {
+        "background": [
+          "Seit Tagen versucht Sylphie, nahe genug an ein Mädchen namens Gatty heranzukommen, um mit ihm zu reden, und seit Tagen läuft das Mädchen davon. Wo es gewesen ist, flüstern die Elementargeister unruhig. Diesmal führten sie euch nach Süden in das Dunkel des Dysterwaldts. Dort trat eine Jägerin zwischen den Bäumen hervor, den Pfeil auf der Sehne, und riet Sylphie, nach Hause zu gehen.",
+          "Dann schwankte die Jägerin und sank auf die Knie. Gatty stürzte aus ihrem Versteck zu ihrer Mutter, der Hut fiel ihr vom Kopf, und alle sahen die Hörner. Sie ist eine Padjal, heimlich aufgezogen, und niemand hat sie je gelehrt, die Kraft zu halten, mit der sie geboren wurde. Vor Schreck strömt sie aus ihr heraus wie Wasser durch einen gebrochenen Damm, und die Luft bekommt Risse. Auf der anderen Seite hungert man schon sehr lange. Jetzt hat man sie gewittert."
+        ],
+        "defeat": [
+          "Auf allen vieren kriechen sie aus den Rissen, zu hungrig, um zu knurren. Du hältst sie von dem Mädchen fern, solange du kannst, und dann stellen sie fest, dass auch in dir Äther steckt. Viel ist es nicht. Der Vodoriga schlabbert deinen Äther wie ein Hund eine Pfütze, die Imps schubsen einander von den besten Plätzen, und der Gargoyle hält dich am Kragen von sich weg und schüttelt dich, wie man eine Feldflasche schüttelt, um zu hören, ob noch etwas drin ist.",
+          "Satt geworden, entdecken die Imps, dass sie spielen können. Einer trägt deinen Stiefel auf dem Kopf. Zwei andere haben deinen Gürtel, jeder ein Ende, und du steckst noch in der Mitte. Kreischend zerren sie dich durchs Dornengestrüpp, einen umgestürzten Stamm hinauf und auf der anderen Seite wieder hinunter, und dann setzen sie sich alle auf dich und hüpfen. Ein Stück weiter spielt ein kleiner Kreis von ihnen den Kampf nach. Der Kleinste ist du. Er fällt um. Und noch einmal. Und noch einmal.",
+          "Sylphie bringt die Mutter fort. Sie hat eben nur zwei Hände. Im Morgengrauen findet eine Streife des Klageregiments Gatty neben dir im zertrampelten Farn, wo sie dir Dornen aus dem Ärmel zieht und sagt, dass es ihr leidtut. Die Hörner sind nicht zu übersehen. Die Wachen gehen sanft mit ihr um, und sehr bestimmt.",
+          "So bekommt Gridania seine Padjal zurück, und Gattys Mutter bekommt, als sie erwacht, eine leere Hütte. Sylphie legt bei der Druidengilde ein gutes Wort ein, und man dankt ihr für ihre Anteilnahme. Den Riss im Dysterwaldt schließt niemand, denn niemand hat davon erfahren. Er ist kaum breiter als eine Tür. In windstillen Nächten steht etwas dahinter und leckt sich die Finger, und den Bauern im Grenzland fehlen neuerdings Ziegen."
+        ],
+        "title": "Kaum eine Mahlzeit",
+        "reason": "Hungrige Nichtsgesandte leerten dich, dann hüpften die Imps auf dir"
+      },
+      "fr": {
+        "background": [
+          "Voilà des jours que Sylphie tente d'approcher une fillette du nom de Gatty, et des jours que la fillette s'enfuit. Partout où elle passe, les élémentaires murmurent avec inquiétude. Cette fois, ils vous ont menés au sud, dans la pénombre de Ternebois, où une chasseuse est sortie d'entre les arbres, une flèche encochée, pour conseiller à Sylphie de rentrer chez elle.",
+          "Puis la chasseuse a vacillé et mis un genou à terre. Gatty a jailli de sa cachette pour rejoindre sa mère, son chapeau est tombé, et chacun a vu les cornes. C'est une Padjal, élevée en secret, à qui personne n'a jamais appris à contenir le don qu'elle a reçu en naissant. Sous l'effet de la peur, il s'échappe d'elle comme l'eau d'un barrage rompu, et l'air commence à se fendre. De l'autre côté, on meurt de faim depuis très longtemps. On vient de flairer sa trace."
+        ],
+        "defeat": [
+          "Ils sortent des fissures à quatre pattes, trop affamés pour gronder. Vous les tenez à l'écart de l'enfant aussi longtemps que possible, puis ils s'aperçoivent qu'il y a aussi de l'éther en vous. Maigre repas. Le vodoriga lape votre éther comme un chien lape une flaque, les imps se bousculent aux meilleures places, et la gargouille vous tient par la peau du cou, à bout de bras, et vous secoue comme on secoue une gourde pour savoir s'il en reste.",
+          "Le ventre plein, les imps découvrent qu'ils savent jouer. L'un porte votre botte sur la tête. Deux autres tiennent votre ceinture, chacun par un bout, et vous êtes toujours au milieu. Ils vous traînent à grands cris dans les ronces, par-dessus un tronc couché et de l'autre côté, puis ils s'asseyent tous sur vous et sautent sur place. Un peu plus loin, un petit cercle rejoue le combat. C'est le plus petit qui tient votre rôle. Il tombe. Il retombe. Il retombe encore.",
+          "Sylphie met la mère à l'abri. Elle n'a que deux mains. À l'aube, une patrouille de vigiles sombres trouve Gatty assise près de vous dans les fougères piétinées, occupée à retirer les épines de votre manche en demandant pardon. Ses cornes sont bien visibles. Les gardes sont très doux avec elle, et très fermes.",
+          "Gridania récupère donc sa Padjal, et Sanche, à son réveil, retrouve une cabane vide. Sylphie plaide sa cause à la guilde des élémentalistes ; on la remercie de sa sollicitude. Personne ne referme la fissure de Ternebois, puisque personne n'en a été averti. Elle est à peine plus large qu'une porte. Les nuits sans vent, quelque chose se tient derrière et se lèche les doigts, et depuis peu, il manque des chèvres aux fermiers des Marges."
+        ],
+        "title": "Un bien maigre repas",
+        "reason": "Les démons vous ont vidé de votre éther, et les imps ont sauté dessus"
+      },
+      "zh": {
+        "background": [
+          "希尔菲想跟那个叫嘉蒂的女孩说上一句话，追了好几天，女孩也躲了好几天。凡是她经过的地方，精灵的低语都透着不安。这一回，低语把你们引向南边，走进了昏暗林的深处。一个女猎人从树后走出来，箭搭在弦上，叫希尔菲回家去。",
+          "话音刚落，女猎人身子一晃，跪倒在地。嘉蒂从藏身处冲出来扑向母亲，帽子掉了，所有人都看见了那对角。她是角尊，是被人偷偷养大的角尊，从没有谁教过她怎样收住与生俱来的力量。惊恐之下，那力量像决了堤的水一样从她身上涌出来，连空气都开始出现裂缝。裂缝另一边的东西已经饿了很久很久，现在，它们闻到了她的气味。"
+        ],
+        "defeat": [
+          "它们手脚并用地从裂缝里爬出来，饿得连吼都顾不上吼。你拼尽全力把它们挡在女孩之外，可它们很快就发现，你身上也有以太。这顿饭实在算不上丰盛。石像魔像狗舔水洼一样吸你的以太，小魔精们为了好位置推来搡去，石像鬼捏着你的后领，伸直胳膊晃了晃，就像晃一只水壶，听听里面还有没有剩的。",
+          "吃饱以后，小魔精们想起了玩耍这回事。有一只把你的靴子戴在头上。另外两只各拽着你腰带的一头，而你还系在当中。它们尖声叫着，拖着你穿过荆棘丛，翻上一根倒下的树干，从另一头摔下去，然后一拥而上坐在你身上蹦。不远处还有一小圈魔精在重演刚才的战斗，演你的是个头最小的那只。它倒下了，又倒下了，再一次倒下了。",
+          "希尔菲把母亲救走了。她毕竟只有两只手。天亮时，巡逻的鬼哭队在被踩烂的蕨丛里找到了嘉蒂。她坐在你身旁，一根一根地从你袖子上拔刺，嘴里不停地说对不起。那对角，谁都看得清清楚楚。士兵们待她很温和，也很坚决。",
+          "于是格里达尼亚找回了它的角尊，而珊琪醒来时，守着一间空荡荡的小屋。希尔菲到幻术师行会去求情，得到的答复是感谢她的关心。昏暗林里的那道裂缝没有人去补，因为没有人知道它还在。它不过一扇门那么宽。没有风的夜晚，总有什么东西站在后面舔着手指。边区的农夫们最近开始抱怨，山羊的数目怎么也对不上。"
+        ],
+        "title": "还不够塞牙缝",
+        "reason": "饥饿的妖异吸干了你的以太，小魔精又在你身上蹦了个痛快"
+      }
+    }
+  }
+]

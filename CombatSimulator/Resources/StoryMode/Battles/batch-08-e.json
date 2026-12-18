@@ -1,0 +1,534 @@
+[
+  {
+    "battles": [2147549236],
+    "note": "the Sirensong Sea, Boss 1 - Lugat, on the wreck-strewn shore",
+    "text": {
+      "en": {
+        "background": [
+          "The sea was as flat as a plate when the Misery began to slide sideways. No wind, no oars, and Carvallain's helmsman hanging on a wheel that no longer meant anything. Alphinaud wished aloud that the sailors would stop whispering. Alisaie saw no use in struggling: let the current take you wherever it wants, and then find whoever is behind it and make them sorry.",
+          "It wanted you here. Around an island on no chart lie the ships of a hundred years, stacked rib over rib, and you have gone ashore across their decks. The dead that walk about in them were a nuisance and nothing more. But in the hollow where the hulks stand closest, the water is breathing. Something lives there that has grown fat on everything the current ever brought, and it has heard your boots on the planks."
+        ],
+        "defeat": [
+          "It claps. There is no other word for it. Two great wet limbs come together with you in the middle, and then it draws a breath, and the whole bay comes in after you, barrels, spars, seaweed and all. You go down Lugat's throat feet first. It is dark in there, with a smell you will never be able to describe to anyone, and you have just found something to brace yourself against when it changes its mind.",
+          "You do not agree with it. Out you come in a high arc, hit a mainmast, and slide down into the shallows, and there it has you again. In and out, three times, four times, with the stubborn hope of an old dog and a hot potato. In between it applauds. The wrecks fill up with spectators. Drowned men lean on the gunwales, chins on their hands, for there has been no entertainment here since the last ship.",
+          "In the end it settles for keeping you in its cheek. From the masthead of the Misery the lookout can see it lolling in the sun, with one arm sticking out between its lips, waving a little whenever it chews. Nobody aboard can be found to go and fetch that arm. Carvallain has the boats hauled in and the crew counted. “We came to take passengers to Kugane,” he says. “We are short one passenger.”",
+          "They are short a good deal more. The current does not let go merely because someone has been eaten. A week later, on a windless night, the Misery settles down among the others, quite gently, stern first, and in the hollow the water takes a deep breath."
+        ],
+        "title": "Not to Its Taste",
+        "reason": "Lugat swallowed you and spat you out until it settled on chewing"
+      },
+      "ja": {
+        "background": [
+          "皿のように平らな海で、ミゼリー号が横へ滑り出した。風はなく、櫂もなく、カルヴァランの舵取りは、もう何の意味もない舵輪にしがみついている。アルフィノは、船乗りたちに囁き合うのをやめてほしいと声に出して願った。アリゼーは、もがくだけ無駄だと言う。流されるところまで流されて、それから仕掛けた相手を見つけ、後悔させてやればいい。",
+          "行き着いた先が、ここだった。海図にない島の周りに、百年分の船が肋骨を重ね合うように積もっている。あなたはその甲板を渡って上陸した。中をうろつく死者たちは、煩わしいだけの相手だ。だが、残骸がいちばん密に立ち並ぶ窪みで、水が息をしている。海流の運ぶものを片端から喰って肥え太った何かが、そこに棲んでいる。板を踏むあなたの靴音を、もう聞きつけていた。"
+        ],
+        "defeat": [
+          "それは、拍手をした。ほかに言いようがない。濡れた巨大な腕が二本、あなたを挟んで打ち合わされる。それから息を吸い込むと、湾がまるごと、樽も帆桁も海藻も一緒くたに、あなたのあとからついてきた。ルガトの喉を、足から先に下っていく。中は暗く、生涯誰にも説明できそうにない匂いがした。ようやく突っ張れる場所を見つけたとき、相手の気が変わった。",
+          "口に合わなかったらしい。高い弧を描いて吐き出され、帆柱にぶつかり、浅瀬へ滑り落ちたところを、また吸い込まれる。入っては出て、三度、四度。熱い芋を諦めきれない老犬さながらだった。合間には拍手が入る。残骸の船べりに、見物客が集まってきた。溺れ死んだ男たちが頬杖をつき、並んで眺めている。前の船が来て以来、娯楽というものがなかったのだ。",
+          "結局、頬の内側に入れておくことで落ち着いた。ミゼリー号の檣頭からは、日向に寝そべるその姿がよく見える。唇の間から腕が一本はみ出し、噛むたびに小さく手を振っていた。あれを取りに行こうという者は、船にひとりもいない。カルヴァランは小舟を引き揚げさせ、人数を数えた。「クガネまで客を運ぶ約束だったが、どうやら、客がひとり足りぬらしい」",
+          "足りなくなるのは、それだけでは済まない。誰かが喰われたからといって、海流は手を離してはくれないのだ。一週間後の凪いだ夜、ミゼリー号は艫のほうから、とても静かに、ほかの船たちの間へ沈み込んだ。窪みの水が、深々と息を吸う。"
+        ],
+        "title": "お口に合わず",
+        "reason": "ルガトに幾度も呑まれては吐かれ、しまいに頬の中へ収まった"
+      },
+      "de": {
+        "background": [
+          "Die See war glatt wie ein Teller, als die Misery seitwärts zu rutschen begann. Kein Wind, kein Ruder, und Carvallains Steuermann hing an einem Rad, das nichts mehr zu sagen hatte. Alphinaud wünschte sich laut, die Matrosen würden aufhören zu flüstern. Alisaie hielt nichts vom Strampeln: Soll die Strömung euch doch hinbringen, wo sie will. Dann sucht man den Schuldigen und sorgt dafür, dass es ihm leidtut.",
+          "Hierher wollte sie. Rund um eine Insel, die auf keiner Karte steht, liegen die Schiffe von hundert Jahren, Rippe über Rippe gestapelt, und über ihre Decks bist du an Land gegangen. Die Toten, die darin umhergehen, waren lästig, mehr nicht. Doch in der Senke, wo die Wracks am dichtesten stehen, atmet das Wasser. Dort haust etwas, das sich an allem fett gefressen hat, was die Strömung je gebracht hat. Deine Schritte auf den Planken hat es schon gehört."
+        ],
+        "defeat": [
+          "Es klatscht. Anders kann man es nicht nennen. Zwei riesige nasse Gliedmaßen schlagen zusammen, mit dir in der Mitte. Dann holt es Luft, und die ganze Bucht kommt dir hinterher, samt Fässern, Spieren und Seetang. Mit den Füßen voran geht es Lugats Schlund hinunter. Dort ist es dunkel, es riecht, wie du es nie jemandem wirst beschreiben können, und gerade als du etwas gefunden hast, um dich dagegenzustemmen, überlegt es sich die Sache anders.",
+          "Du bekommst ihm nicht. In hohem Bogen kommst du wieder heraus, triffst einen Großmast, rutschst ins Flachwasser, und da hat es dich schon wieder. Rein und raus, dreimal, viermal, mit der sturen Hoffnung eines alten Hundes, der eine heiße Kartoffel gefunden hat. Zwischendurch applaudiert es. Auf den Wracks finden sich Zuschauer ein. Ertrunkene lehnen an der Reling, das Kinn in die Hände gestützt, denn seit dem letzten Schiff ist hier nichts mehr geboten worden.",
+          "Schließlich einigt es sich mit sich selbst darauf, dich in der Backe zu behalten. Der Ausguck der Misery sieht es in der Sonne dösen. Zwischen den Lippen schaut ein Arm heraus, der ein wenig winkt, wenn es kaut. Niemand an Bord findet sich bereit, diesen Arm zu holen. Carvallain lässt die Boote einziehen und durchzählen. „Wir sollten Passagiere nach Kugane bringen“, sagt er. „Uns fehlt ein Passagier.“",
+          "Es wird ihnen noch einiges mehr fehlen. Die Strömung lässt nicht los, bloß weil jemand gefressen wurde. Eine Woche später, in einer windstillen Nacht, setzt sich die Misery ganz sacht zwischen die anderen Schiffe, mit dem Heck zuerst, und in der Senke holt das Wasser tief Luft."
+        ],
+        "title": "Nicht nach Geschmack",
+        "reason": "Lugat schluckte dich und spuckte dich aus, bis er nur noch kaute"
+      },
+      "fr": {
+        "background": [
+          "La mer était plate comme une assiette quand le Misère s'est mis à glisser de côté. Pas de vent, pas de rames, et le timonier de Carvallain accroché à une barre qui ne signifiait plus rien. Alphinaud souhaitait tout haut que les marins cessent de chuchoter. Alisaie jugeait inutile de se débattre : que le courant vous mène où il veut, on trouvera bien le responsable et on lui fera regretter.",
+          "C'est ici qu'il vous voulait. Autour d'une île absente de toutes les cartes s'entassent les navires d'un siècle entier, côtes contre côtes, et vous avez gagné la terre en passant par leurs ponts. Les morts qui s'y promènent n'étaient qu'un désagrément. Mais dans le creux où les épaves se serrent le plus, l'eau respire. Quelque chose y vit, engraissé de tout ce que le courant a jamais apporté, et il a entendu vos bottes sur les planches."
+        ],
+        "defeat": [
+          "Cela applaudit. Il n'y a pas d'autre mot. Deux énormes membres ruisselants se referment sur vous avec un claquement, puis la chose inspire, et toute la baie vous suit, tonneaux, vergues et algues compris. Vous descendez le gosier de Lugat les pieds devant. Il y fait noir, il y règne une odeur que vous ne pourrez jamais décrire à personne, et vous veniez tout juste de trouver où vous caler quand la bête change d'avis.",
+          "Vous ne lui réussissez pas. Vous ressortez en décrivant une belle courbe, heurtez un grand mât, glissez dans les hauts-fonds, et la voilà qui vous reprend. Dedans, dehors, trois fois, quatre fois, avec l'espoir têtu d'un vieux chien devant une pomme de terre brûlante. Entre deux essais, elle applaudit. Les épaves se garnissent de spectateurs. Des noyés s'accoudent aux bastingages, le menton dans les mains : il n'y avait pas eu de distraction depuis le dernier navire.",
+          "Elle finit par se résoudre à vous garder dans la joue. Du haut du mât, la vigie du Misère la voit paresser au soleil, un bras dépassant entre les lèvres, qui salue un peu chaque fois qu'elle mâche. Il ne se trouve personne à bord pour aller chercher ce bras. Carvallain fait remonter les canots et compter l'équipage. « Nous devions mener des passagers à Kugane, dit-il. Il nous en manque un. »",
+          "Il leur manquera bien davantage. Le courant ne lâche pas prise sous prétexte que quelqu'un s'est fait manger. Une semaine plus tard, par une nuit sans vent, le Misère s'installe tout doucement parmi les autres, la poupe la première, et dans le creux, l'eau prend une profonde inspiration."
+        ],
+        "title": "Pas à son goût",
+        "reason": "Lugat vous a gobé, recraché, regobé, puis gardé dans la joue"
+      },
+      "zh": {
+        "background": [
+          "海面平得像只盘子，惨境号却开始往旁边滑。没有风，没有桨，卡尔瓦兰的舵手死死抱着那只已经毫无用处的舵轮。阿尔菲诺大声希望水手们别再窃窃私语了。阿莉塞则认为挣扎无益：海流爱带你们去哪儿就去哪儿，到时候把捣鬼的家伙揪出来，让它后悔就是了。",
+          "它要带你们来的就是这里。一座海图上没有的岛，四周堆着一百年来的船，肋骨叠着肋骨，你是踩着它们的甲板上岸的。在里头游荡的死人不过有些烦人罢了。可是在残骸挤得最密的那片洼地里，水在呼吸。有个东西住在那儿，凡是海流送来的，它来者不拒，吃得浑身肥胖。你踩在木板上的靴子声，它已经听见了。"
+        ],
+        "defeat": [
+          "它鼓起了掌。除此之外，真没有别的说法。两条湿漉漉的巨大肢体一拍，你正好夹在中间。接着它吸了一口气，整个海湾便跟在你后头涌了进来，木桶、帆桁、海藻，一样不落。你脚朝下滑进了卢加特的喉咙。里面黑咕隆咚，那股气味你这辈子都没法向任何人形容。你刚摸到一处可以撑住身子的地方，它却改了主意。",
+          "它吃不惯你。你划出一道高高的弧线飞出来，撞上一根主桅，滑进浅滩，立刻又被它吸了回去。进去，出来，三回，四回，那股执着劲儿，活像一条老狗对着一只烫嘴的土豆。每吐完一次，它还要鼓鼓掌。残骸上渐渐坐满了观众。淹死的水手们趴在船舷上，双手托着下巴，自从上一艘船来过之后，这里就再没有过什么消遣。",
+          "最后它打定主意，把你含在腮帮子里。从惨境号的桅杆顶上望去，能看见它懒洋洋地晒着太阳，嘴唇之间伸出一条胳膊，每嚼一下，那条胳膊就轻轻挥一挥。船上找不出一个愿意去把它捞回来的人。卡尔瓦兰下令收起小艇，清点人数。“说好了送客人去黄金港，”他说，“现在客人少了一位。”",
+          "往后要少的可不止这些。海流并不会因为吃掉了一个人就松手。一星期后的某个无风之夜，惨境号船尾朝下，十分轻柔地坐进了那些船当中，而洼地里的水，深深地吸了一口气。"
+        ],
+        "title": "不合口味",
+        "reason": "卢加特把你吞了吐、吐了吞，最后干脆含在腮帮子里慢慢嚼"
+      }
+    }
+  },
+  {
+    "battles": [2147614772],
+    "note": "the Sirensong Sea, Boss 2 - the Governor, undead warden of a lost prison transport",
+    "text": {
+      "en": {
+        "background": [
+          "There were papers in the captain's cabin, gone soft as cheese but still legible in places. The people of this island were never castaways by choice. They were prisoners sent from overseas to build a lighthouse, with guards to watch them and one man to watch the guards, and the ship that was to fetch everybody home did not come. They waited. Then they starved. Then, one after another, they got up again and went on waiting.",
+          "The man in charge got up too. You find the Governor in his yard among the gravestones, where he has been calling the roll every night for a century. The numbers never change, for no one is ever let out. He turns his hollow face from the list and runs a finger down the column, and then further down, to the empty line at the bottom. The shadows on the ground are lying the wrong way."
+        ],
+        "defeat": [
+          "He steps on your shadow, and that is the end of you. It comes off the stones like a wet stocking, gets up, dusts its knees, and looks to the Governor for orders. You strike at him and find that nothing you do has any weight to it. Your own shadow walks round behind you, takes you by the ankles, and starts pulling, and it is stronger than you, as if it had been waiting for this since you were born.",
+          "The Governor leads the way with a lantern. You are drawn through the yard on your back past every cell, so that the prisoners may see the new one, and they drum on the bars with their spoons. He stops at a plot beside the wall. Regulations call for a depth of one fulm eight, and your shadow digs it with your weapon, badly, and has to do it twice. Your helm, your boots and your purse are entered in the ledger as personal effects, to be returned on release.",
+          "There is trouble about the name. He has no name for you, so he gives you a spare one, from a stone with nobody under it. Every night from then on he holds the lantern over you and calls it out. “Absent,” answers your shadow. He notes it down, and the penalty for being absent is another hundred years.",
+          "Your friends get as far as the gate. They see somebody they know standing at attention in the last row, black from head to foot, and call your name, and it does not turn its head. Up in the lighthouse the singing goes on. The Misery never sails from here, and since there were eleven aboard whom nobody will miss, the Governor is able to open a fresh page."
+        ],
+        "title": "Absent at Roll Call",
+        "reason": "The Governor took your shadow, and it dug your grave with your own arms"
+      },
+      "ja": {
+        "background": [
+          "船長室には書類が残っていた。乾酪のように柔らかくなっていたが、ところどころはまだ読める。この島の者たちは、漂着したわけではなかった。海の向こうから灯台を建てるために送られた囚人と、それを見張る看守と、看守を見張る男がひとり。全員を連れ帰るはずの船は、来なかった。彼らは待った。それから飢えた。それからひとりずつ起き上がり、また待つことにした。",
+          "責任者も、起き上がった。墓石の並ぶ庭で、あなたはガバナーを見つける。百年のあいだ毎晩、そこで点呼を取ってきた男だ。誰ひとり出してはもらえないから、数が変わることもない。男は名簿から虚ろな顔を上げ、欄を指でなぞり、もっと下へ、いちばん下の空いた一行までたどっていった。地面に落ちた影が、どれもおかしな方角に伸びている。"
+        ],
+        "defeat": [
+          "ガバナーがあなたの影を踏んだ。それで、あなたは終わりだった。影は濡れた靴下のように石畳から剥がれ、立ち上がり、膝の埃を払い、指示を仰ぐように主を見る。斬りかかっても、もう何をしても重みが伴わない。影が背後に回り、足首を掴んで引き始めた。あなたより力が強い。生まれたときから、このときを待っていたかのようだった。",
+          "ガバナーが灯りを掲げて先に立つ。新入りが見えるように、仰向けのまま牢という牢の前を引かれていくと、囚人たちは匙で格子を打ち鳴らした。塀ぎわの一画で足が止まる。規則では、深さ一フルム八イルム。影はあなたの武器で掘ったが、手際が悪く、やり直しになった。兜、靴、財布は、「私物、釈放時に返還」と帳簿に記された。",
+          "名前のことで、少々手間取った。あなたの名は名簿にない。そこで、下に誰もいない墓石から、余っていた名をひとつ与えられた。それから毎晩、彼は灯りをかざしてその名を呼ぶ。「欠席」と、影が答える。彼はそれを書き留める。無断欠席の罰は、刑期の追加、百年だった。",
+          "仲間たちは門までたどり着いた。最後の列に、見覚えのある誰かが直立している。頭から爪先まで真っ黒で、名を呼んでも振り向かない。灯台の上では、歌が続いていた。ミゼリー号がここから出ていくことは、二度とない。船には、いなくなっても気づかれそうにない者が十一人乗っていた。おかげでガバナーは、久しぶりに新しい頁を開くことができた。"
+        ],
+        "title": "点呼に欠席",
+        "reason": "ガバナーに影を奪われ、その影に自分の墓を掘られた"
+      },
+      "de": {
+        "background": [
+          "In der Kapitänskajüte lagen Papiere, weich wie Käse, aber stellenweise noch lesbar. Die Leute auf dieser Insel waren keine Schiffbrüchigen. Es waren Sträflinge von jenseits des Meeres, die einen Leuchtturm bauen sollten, dazu Wachen, die auf sie aufpassten, und ein Mann, der auf die Wachen aufpasste. Das Schiff, das alle wieder abholen sollte, kam nicht. Sie warteten. Dann verhungerten sie. Dann standen sie einer nach dem anderen wieder auf und warteten weiter.",
+          "Auch der Mann an der Spitze stand wieder auf. Du findest den Friedhofsvorsteher in seinem Hof zwischen den Grabsteinen, wo er seit hundert Jahren jede Nacht den Appell abhält. Die Zahl ändert sich nie, denn entlassen wird hier niemand. Er hebt das hohle Gesicht von der Liste, fährt mit dem Finger die Spalte hinunter und noch weiter, bis zur leeren Zeile ganz unten. Die Schatten auf dem Boden fallen in die falsche Richtung."
+        ],
+        "defeat": [
+          "Er tritt auf deinen Schatten, und damit bist du erledigt. Der Schatten löst sich von den Steinen wie ein nasser Strumpf, steht auf, klopft sich die Knie ab und blickt den Vorsteher an, als warte er auf Befehle. Du schlägst zu und merkst, dass nichts mehr Gewicht hat, was du tust. Da geht dein eigener Schatten um dich herum, packt dich an den Knöcheln und zieht. Er ist stärker als du. Es ist, als hätte er seit deiner Geburt darauf gewartet.",
+          "Der Vorsteher geht mit der Laterne voran. Auf dem Rücken wirst du an jeder Zelle vorbeigeschleift, damit alle den Neuzugang sehen, und die Gefangenen trommeln mit Löffeln an die Gitter. An einem Platz bei der Mauer bleibt er stehen. Die Vorschrift verlangt eine Tiefe von einem Fulm und acht Ilm. Dein Schatten gräbt mit deiner Waffe, stellt sich ungeschickt an und muss noch einmal von vorn beginnen. Helm, Stiefel und Geldbeutel werden ins Buch eingetragen: persönliche Habe, auszuhändigen bei Entlassung.",
+          "Mit dem Namen gibt es Schwierigkeiten. Deiner steht nicht auf der Liste, also bekommst du einen übrigen, von einem Stein, unter dem niemand liegt. Von da an hält er jede Nacht die Laterne über dich und ruft ihn auf. „Abwesend“, antwortet dein Schatten. Er schreibt es auf. Auf unerlaubtes Fehlen stehen hundert Jahre zusätzlich.",
+          "Deine Gefährten kommen bis ans Tor. In der letzten Reihe steht jemand stramm, der ihnen bekannt vorkommt, schwarz von Kopf bis Fuß. Sie rufen deinen Namen, und der Kopf dreht sich nicht um. Oben im Leuchtturm geht das Singen weiter. Die Misery läuft von hier nie wieder aus. An Bord waren elf, die niemand vermissen wird, und so kann der Vorsteher endlich wieder eine neue Seite anfangen."
+        ],
+        "title": "Beim Appell gefehlt",
+        "reason": "Der Friedhofsvorsteher nahm deinen Schatten, und der grub dein Grab"
+      },
+      "fr": {
+        "background": [
+          "Il restait des papiers dans la cabine du capitaine, mous comme du fromage mais encore lisibles par endroits. Les gens de cette île n'étaient pas des naufragés. C'étaient des bagnards venus d'outre-mer pour bâtir un phare, avec des gardes pour les surveiller et un homme pour surveiller les gardes. Le navire qui devait ramener tout le monde n'est pas venu. Ils ont attendu. Puis ils sont morts de faim. Puis, l'un après l'autre, ils se sont relevés, et ils ont continué d'attendre.",
+          "Le responsable s'est relevé aussi. Vous trouvez le Gouverneur dans sa cour, parmi les tombes, où il fait l'appel chaque nuit depuis un siècle. Le compte ne varie jamais, car on ne libère personne. Il lève du registre son visage creux, descend la colonne du bout du doigt, et descend encore, jusqu'à la ligne vide tout en bas. Sur le sol, les ombres ne sont pas couchées du bon côté."
+        ],
+        "defeat": [
+          "Il marche sur votre ombre, et c'en est fait de vous. Elle se décolle des dalles comme un bas mouillé, se lève, s'époussette les genoux et regarde le Gouverneur pour prendre ses ordres. Vous frappez, et plus rien de ce que vous faites n'a de poids. Votre propre ombre passe derrière vous, vous saisit par les chevilles et se met à tirer. Elle est plus forte que vous, comme si elle attendait cela depuis votre naissance.",
+          "Le Gouverneur ouvre la marche, une lanterne à la main. On vous tire sur le dos devant chaque cellule pour que tous voient la nouvelle tête, et les prisonniers tambourinent aux barreaux avec leurs cuillères. Il s'arrête devant un emplacement, près du mur. Le règlement exige un fulm et huit ilms de profondeur. Votre ombre creuse avec votre arme, s'y prend mal et doit recommencer. Casque, bottes et bourse sont inscrits au registre : effets personnels, à restituer lors de la libération.",
+          "Le nom pose problème. Le vôtre n'est pas sur la liste, alors on vous en donne un de rechange, pris sur une pierre sous laquelle il n'y a personne. Chaque nuit désormais, il lève la lanterne au-dessus de vous et l'appelle. « Absence », répond votre ombre. Il le note. Toute absence non justifiée est punie de cent ans supplémentaires.",
+          "Vos amis arrivent jusqu'à la grille. Au dernier rang, quelqu'un qu'ils croient connaître se tient au garde-à-vous, noir des pieds à la tête. Ils crient votre nom, et cela ne se retourne pas. Là-haut, dans le phare, le chant continue. Le Misère ne repartira jamais d'ici. Il y avait à bord onze hommes que nul ne réclamera, et le Gouverneur peut enfin entamer une page neuve."
+        ],
+        "title": "Absence à l'appel",
+        "reason": "Le Gouverneur a pris votre ombre, et elle a creusé votre tombe"
+      },
+      "zh": {
+        "background": [
+          "船长室里还留着些文件，软得像奶酪，有几处勉强能读。这岛上的人并不是遇难漂来的。他们是海对岸送来修灯塔的囚犯，还有看守囚犯的狱卒，以及看守狱卒的那个人。说好来接所有人回去的船，始终没有来。他们等着，后来饿死了，再后来，一个接一个地重新爬起来，继续等。",
+          "管事的那位也爬了起来。你在墓碑林立的院子里找到了狱长，一百年来，他每晚都在这里点名。人数从来没有变过，因为谁也不会被放出去。他从名册上抬起空洞的脸，手指顺着那一栏往下滑，再往下滑，一直滑到最底下那行空白。地上的影子，全都朝着不对的方向躺着。"
+        ],
+        "defeat": [
+          "他踩住了你的影子，你就完了。影子像湿袜子一样从石板上揭下来，站直身子，拍拍膝盖，看向狱长，等候吩咐。你挥出武器，却发现自己无论做什么，都没了分量。你自己的影子绕到你身后，抓住你的脚踝，动手往前拖。它力气比你大，仿佛从你出生那天起，它就在等着这一刻。",
+          "狱长提着灯走在前头。你仰面朝天，从每间牢房门口被拖过，好让大家都看看新来的，囚犯们拿勺子把铁栏敲得叮当响。到了墙根下的一块空地，他停住脚步。规章要求深一尺八寸，影子用你的武器来挖，手脚笨拙，只好返工重来。头盔、靴子、钱袋，都一一记在账上：“私人物品，释放时归还。”",
+          "名字那一栏出了点麻烦。名册上没有你，于是他从一块底下没埋人的墓碑上，拣了个多余的名字给你。从此每天夜里，他都提着灯站在你上方，喊那个名字。“缺席。”你的影子答道。他一笔一画地记下来。无故缺席，加刑一百年。",
+          "同伴们一直找到了大门口。最后一排有个人站得笔直，看着眼熟，从头到脚一片漆黑。他们喊你的名字，那颗头没有转过来。灯塔上的歌声仍在继续。惨境号再也没能从这里开出去。船上有十一个人，就算不见了也不会有谁惦记，狱长总算又可以翻开新的一页了。"
+        ],
+        "title": "点名缺席",
+        "reason": "狱长夺走你的影子，又叫它拿你的武器给你挖了坟"
+      }
+    }
+  },
+  {
+    "battles": [179],
+    "note": "A Test of Courage (Kojin quest) - the Red bukan before Hirumaki's treasure hall, Isle of Zekki",
+    "text": {
+      "en": {
+        "background": [
+          "To the Kojin, every treasure has a soul in it, and Tsukumo is the proof, a doll that got up one day and started talking. The Red Kojin stole him for their collection on the Isle of Zekki. Kabuto of the Blue, who is afraid of nearly everything, has decided that he is not going to be afraid of this. It took him a whole day to ask his brothers for help, and then every one of them came.",
+          "While they make a nuisance of themselves all round the island, you and Kabuto have slipped in from below and fought your way through the Red's galleries, with a borrowed blessing or two from the vault of the Blue. General Hirumaki is just ahead, in the Air of the Opulent, with Tsukumo. Between you and that door stands his bukan, a warrior as broad as the corridor, with striped rays gliding at his shoulders. He is appraising you. It is a habit with the Red."
+        ],
+        "defeat": [
+          "The bukan is slow, and it does not matter. He fills the passage from wall to wall and simply keeps walking, and the rays come over the top of him whenever you think you have found a gap. Your blows ring on his shell like somebody knocking at the wrong door. When he has walked you into the last corner, he turns round and sits down.",
+          "A Red Kojin never throws a find away before it has been valued. They carry you into the treasure hall and set you on the appraiser's table, under the good lamp. He lifts your arm and lets it drop. He taps your teeth. He blows into your ear and listens. “No soul worth mentioning,” he announces. “Assembled recently, from several regions. Dented.” There is a discussion about whether the buckles might be silver. They are not. In the end you are put on the shelf for mixed lots, with a paper tag: ten gil, or free with any purchase.",
+          "From up there you have a good view of the duel. Kabuto walks in alone with his knees knocking and raises his sword against Hirumaki for the sake of a doll. He does not last long. No one laughs louder than the bukan. On the general's table Tsukumo has said something very softly, and now he is only wood, and his price goes down by half.",
+          "The Blue come back to Tamamizu without Kabuto, and old Bunchin shuts the vault and the village gate. A smuggler buys a box of lamps at the Red's next market and is made to take you along. He leaves you on the pier at Kugane. He had looked you over carefully, he tells the harbormaster, but there was really nowhere one could have put it."
+        ],
+        "title": "Free with Any Purchase",
+        "reason": "The Red Kojin had you appraised and shelved you with the mixed lots"
+      },
+      "ja": {
+        "background": [
+          "宝にはみな魂が宿る。コウジン族はそう信じており、その証がツクモだ。ある日むくりと起き上がって喋り出した人形である。そのツクモを、紅甲羅がゼッキ島の蒐集品に加えようと盗み出した。大抵のものを怖がる碧甲羅のカブトが、このことだけは怖がるまいと決めた。仲間に助けを乞うのに丸一日かかり、そして、全員が来た。",
+          "仲間たちが島の周りで騒ぎを起こす隙に、あなたとカブトは下から忍び込み、碧の宝物庫から借りた宝の加護を頼りに、紅甲羅の回廊を切り抜けてきた。将軍ヒルマキとツクモは、この先の「タカラモチの棲処」にいる。その扉の前に、武官が立ちはだかった。通路と同じだけの幅があり、両肩のあたりにはシマエイが滑るように泳ぐ。男は、あなたを値踏みしている。紅甲羅の癖なのだ。"
+        ],
+        "defeat": [
+          "武官は鈍重だったが、問題にはならなかった。壁から壁まで通路を塞ぎ、ただ歩いてくるだけなのだ。隙を見つけたと思うたび、その頭上をエイが越えてくる。あなたの攻撃は、留守宅の戸を叩くような音を立てて甲羅に弾かれた。とうとう最後の角まで追い詰めると、武官は後ろを向き、腰を下ろした。",
+          "紅甲羅は、拾い物を鑑定せずに捨てたりはしない。あなたは宝物殿に運び込まれ、鑑定台の上、いちばん良い灯りの下へ置かれた。鑑定士が腕を持ち上げ、落としてみる。歯を叩く。耳に息を吹き込み、反響を聞く。「魂は、申し上げるほどのものにあらず。近年の作。諸国の部品の寄せ集め。へこみあり」。留め金は銀ではないかと議論になったが、違った。結局、がらくたの棚に上げられ、紙の札が下がる。「十ギル。または、お買い上げの方に進呈」",
+          "棚の上からは、決闘がよく見えた。膝を震わせたカブトがひとりで入ってきて、人形ひとつのために、ヒルマキに刀を向ける。長くは保たなかった。誰よりも大声で笑ったのは、あの武官だ。将軍の卓の上で、ツクモが何事か小さく呟き、それきりただの木になった。値が、半分に下がる。",
+          "碧甲羅の者たちはカブト抜きでタマミズに戻り、長老ブンチンは、宝物庫と里の門を閉ざした。紅甲羅の次の市で、ある密輸商が洋灯をひと箱買い、おまけのあなたを押しつけられた。クガネの波止場に、あなたは置き去りにされる。商人が港の役人に語ったところでは、よくよく眺めてはみたものの、どうにも飾る場所が思いつかなかったそうだ。"
+        ],
+        "title": "お買い上げの方に進呈",
+        "reason": "紅甲羅に鑑定され、がらくた棚で十ギルの値札を下げられた"
+      },
+      "de": {
+        "background": [
+          "Für die Kojin wohnt in jedem Schatz eine Seele, und Tsukumo ist der Beweis: eine Puppe, die eines Tages aufstand und zu reden begann. Die Rotpanzer haben ihn für ihre Sammlung auf Zekki gestohlen. Kabuto von den Blaupanzern, der sich vor fast allem fürchtet, hat beschlossen, sich davor nicht zu fürchten. Er brauchte einen ganzen Tag, um seine Brüder um Hilfe zu bitten, und dann kamen sie alle.",
+          "Während sie rings um die Insel Ärger machen, seid Kabuto und du von unten eingedrungen und habt euch durch die Gänge der Rotpanzer gekämpft, mit dem geliehenen Segen einiger Schätze der Blaupanzer. Gleich da vorn, am Platz der Schätze, wartet General Hirumaki mit Tsukumo. Vor der Tür steht sein Bukan, ein Krieger so breit wie der Gang, und um seine Schultern gleiten gestreifte Rochen. Er schätzt gerade deinen Wert. Das ist bei den Rotpanzern so eine Angewohnheit."
+        ],
+        "defeat": [
+          "Der Bukan ist langsam, und es spielt keine Rolle. Er füllt den Gang von Wand zu Wand und geht einfach weiter, und immer wenn du eine Lücke entdeckst, kommen die Rochen über ihn hinweg. Deine Hiebe klingen auf seinem Panzer, als klopfte jemand an die falsche Tür. Als er dich in die letzte Ecke geschoben hat, dreht er sich um und setzt sich.",
+          "Ein Rotpanzer wirft nie einen Fund weg, ehe er geschätzt ist. Sie tragen dich in die Schatzhalle und legen dich auf den Tisch des Gutachters, unter die gute Lampe. Er hebt deinen Arm und lässt ihn fallen. Er klopft an deine Zähne. Er pustet dir ins Ohr und horcht. „Keine nennenswerte Seele“, verkündet er. „Jüngere Arbeit, Teile aus verschiedenen Gegenden. Verbeult.“ Man streitet, ob die Schnallen aus Silber sein könnten. Sind sie nicht. Am Ende kommst du ins Regal mit dem Krimskrams, mit einem Zettel: zehn Gil oder gratis zu jedem Einkauf.",
+          "Von dort oben hat man eine gute Sicht auf das Duell. Mit schlotternden Knien kommt Kabuto allein herein und hebt einer Puppe zuliebe sein Schwert gegen Hirumaki. Er hält nicht lange durch. Am lautesten lacht der Bukan. Auf dem Tisch des Generals hat Tsukumo ganz leise noch etwas gesagt, und jetzt ist er nur noch Holz. Sein Preis sinkt um die Hälfte.",
+          "Die Blaupanzer kehren ohne Kabuto nach Tamamizu zurück, und der alte Bunchin schließt die Schatzkammer und das Dorftor. Beim nächsten Markt der Rotpanzer kauft ein Schmuggler eine Kiste Lampen und muss dich mitnehmen. Er lässt dich auf dem Pier von Kugane liegen. Er habe dich gründlich betrachtet, sagt er zum Hafenmeister, aber ihm sei beim besten Willen kein Platz eingefallen, wo man so etwas hinstellt."
+        ],
+        "title": "Gratis zu jedem Kauf",
+        "reason": "Die Rotpanzer schätzten deinen Wert und stellten dich zum Krimskrams"
+      },
+      "fr": {
+        "background": [
+          "Pour les Kojins, tout trésor abrite une âme, et Tsukumo en est la preuve : une poupée qui, un beau jour, s'est levée et s'est mise à parler. Les Rouges l'ont volée pour leur collection de l'île de Zekki. Kabuto, des Verts, qui a peur d'à peu près tout, a décidé que de cela, il n'aurait pas peur. Il lui a fallu une journée entière pour demander de l'aide à ses frères, et ils sont tous venus.",
+          "Tandis qu'ils sèment la pagaille autour de l'île, Kabuto et vous êtes entrés par en dessous et avez traversé les galeries des Rouges, avec la bénédiction de quelques trésors prêtés par les Verts. Le général Hirumaki est juste derrière, au Séjour des opulents, avec Tsukumo. Devant la porte se tient son bukan, un guerrier large comme le couloir, des raies rayées glissant autour de ses épaules. Il est en train de vous estimer. Chez les Rouges, c'est une manie."
+        ],
+        "defeat": [
+          "Le bukan est lent, et cela n'a aucune importance. Il emplit le passage d'un mur à l'autre et se contente d'avancer, et chaque fois que vous croyez tenir une ouverture, les raies arrivent par-dessus lui. Vos coups sonnent sur sa carapace comme si l'on frappait à la mauvaise porte. Quand il vous a repoussé dans le dernier coin, il se retourne et il s'assied.",
+          "Un Rouge ne jette jamais une trouvaille sans l'avoir fait expertiser. On vous porte dans la salle aux trésors, sur la table de l'expert, sous la bonne lampe. Il lève votre bras et le laisse retomber. Il tapote vos dents. Il souffle dans votre oreille et il écoute. « Âme négligeable, déclare-t-il. Facture récente, pièces de provenances diverses. Cabossé. » On débat : les boucles seraient-elles en argent ? Elles ne le sont pas. Vous finissez sur l'étagère des lots dépareillés, avec une étiquette en papier : dix gils, ou offert pour tout achat.",
+          "De là-haut, on voit très bien le duel. Kabuto entre seul, les genoux tremblants, et lève son sabre contre Hirumaki pour l'amour d'une poupée. Il ne tient pas longtemps. Personne ne rit plus fort que le bukan. Sur la table du général, Tsukumo a murmuré quelque chose, et ce n'est plus que du bois. Son prix baisse de moitié.",
+          "Les Verts rentrent à Tamamizu sans Kabuto, et le vieux Bunchin ferme la salle des trésors et la porte du village. Au marché suivant des Rouges, un contrebandier achète une caisse de lampes, et l'on vous impose à lui en prime. Il vous laisse sur le quai de Kugane. Il a bien regardé, explique-t-il au maître du port, mais il n'a vraiment pas vu où l'on aurait pu mettre ça."
+        ],
+        "title": "Offert pour tout achat",
+        "reason": "Les Rouges vous ont fait expertiser, puis rangé aux lots dépareillés"
+      },
+      "zh": {
+        "background": [
+          "甲人族相信，每件宝物里都住着一个灵魂，付丧就是证明。他本是个人偶，有一天忽然爬起来开口说话了。红甲族把他偷去了绝鬼岛，要添进自己的收藏。碧甲族的武盔几乎什么都怕，这一回却下定决心，唯独这件事不能怕。他花了整整一天去求同伴们帮忙，结果大家全都来了。",
+          "趁着他们在岛的四周大吵大闹，你和武盔从水下潜了进来，借着碧甲族宝物的几分加护，一路杀穿了红甲族的长廊。大将蛭卷就在前面的富豪居里，付丧也在。可门口守着他的武官，身子跟走廊一样宽，肩膀两边还有斑鳐悠悠地游来游去。他正在给你估价。红甲族就是有这个毛病。"
+        ],
+        "defeat": [
+          "武官动作很慢，不过这不碍事。他把走廊塞得严严实实，只管往前走就行，每当你以为找到了空当，斑鳐便从他头顶上翻过来。你的攻击落在他的甲壳上，听着就像有人敲错了门。等他把你挤进最后一个墙角，他转过身去，坐了下来。",
+          "红甲族捡到东西，不估过价是绝不会扔的。他们把你抬进宝物殿，搁在鉴定师的台子上，用的是最亮的那盏灯。鉴定师抬起你的胳膊，再松开手。他敲敲你的牙，又往你耳朵里吹口气，听听回响。“灵魂嘛，不值一提，”他宣布，“近年的做工，各地零件拼凑而成，有磕碰。”大家争论了一番，扣子会不会是银的。不是。最后你被放上杂货架，挂了张纸签：“十金币，或随货赠送。”",
+          "从架子上看决斗，视野倒是极好。武盔一个人走了进来，膝盖直打颤，为了一只人偶，朝蛭卷举起了刀。他没能撑多久。笑得最响的就是那位武官。大将的桌上，付丧轻轻地说了句什么，随后便只是一块木头了。他的价钱，跌了一半。",
+          "碧甲族的人回到碧玉水，其中没有武盔。长老文镇关上了宝库，也关上了村门。红甲族下一次开市时，有个走私商买了一箱灯，硬是被搭上了你。他把你撂在黄金港的码头上，对港务官解释说，他翻来覆去地看过了，可实在想不出，这东西能往哪儿摆。"
+        ],
+        "title": "随货赠送",
+        "reason": "红甲族给你估完价，挂上十金币的纸签，搁进了杂货架"
+      }
+    }
+  },
+  {
+    "battles": [2147483698],
+    "note": "Shisui of the Violet Tides, last boss - Shisui Yohi, the voidsent that rules the sunken palace",
+    "text": {
+      "en": {
+        "background": [
+          "A stranger dressed all in black came to the palace some days ago and offered his blessing. What he called down on it was something else. It poured through the halls of Shisui like ink through water, took the guards and the maids, and settled at last in the Ruby Princess. Shiosai, the high priest, got the others out, sealed the doors, and made ready to break the dome and drown his own princess, so that nothing in there should ever reach the village.",
+          "He has given you until the seal breaks. You have come through the whole drowned court, and the princess lies behind you, herself again and breathing. But what rode her has not gone far. It has withdrawn to the innermost hall, where it no longer needs a borrowed face. Shisui Yohi is enormous, and draped in the mist as if in court robes. She receives you as a queen receives a late tribute."
+        ],
+        "defeat": [
+          "She looks at you, and you forget which way the door is. You run from her and arrive in front of her. The fog comes in, then the water, then something with teeth that answers to the title of lady-in-waiting. Each time you surface she is seated in the same place with the same small smile, and when she has seen enough she lays a single long nail on your head, and presses until you kneel.",
+          "The maids had been setting out the dolls for the festival when the palace fell, red steps, gilded screens, all the little people of the court in order of rank. Yohi has kept it up, with improvements. The guards sit on the third step now. You are dressed for it. Your armor goes to a fish, and they put you in a paper collar and a lacquered hat that is too small, paint two round spots on your cheeks, and set you on the very lowest step, among the footmen. You are the one who carries the umbrella.",
+          "From then on you are dusted on Fridays. The voidsent take their children past and explain who everybody is. No one can remember what you are supposed to be called, and the sharks have a joke about you. Yohi herself comes by now and then to move your hand a finger's breadth to the left. She has excellent taste. It is the one thing about her that everyone will tell you.",
+          "Shiosai waits by the seal with a hammer in his lap until it cracks, and he swings a moment too late. She walks into Sui-no-Sato on the evening tide. The villagers who wanted no part of the world above now have no part in anything. The Yasakani-no-Magatama hangs round her neck, there is no more talk of buying the favor of the Kojin with it, and she has ordered a much longer flight of steps."
+        ],
+        "title": "The Doll with the Umbrella",
+        "reason": "Shisui Yohi set you on the bottom step of her doll display"
+      },
+      "ja": {
+        "background": [
+          "数日前、黒ずくめの男が宮殿を訪れ、加護を授けようと申し出た。だが呼び下ろされたのは、まるで別のものだった。それは水に落とした墨のように紫水宮の広間に広がり、衛士を、女官を呑み、最後に紅玉姫の中へ収まった。祭司長シオサイは残る者を逃がして扉を封じ、天蓋を砕いて姫もろとも水に沈める覚悟を固めていた。中のものを、決して里へ行かせぬために。",
+          "封印が破れるまで。それが、あなたに与えられた時間だ。沈みゆく宮廷を駆け抜け、いま姫はあなたの背後で、正気を取り戻して息をしている。しかし、彼女に取り憑いていたものは遠くへは行っていない。借り物の顔など要らぬ最奥の広間へ退いただけだ。霧を十二単のようにまとう巨大な影、紫水妖妃。遅れて届いた貢ぎ物を受け取る女王のように、彼女はあなたを迎えた。"
+        ],
+        "defeat": [
+          "彼女と目が合うと、扉がどちらにあったのか思い出せなくなった。逃げたはずが、行き着いた先は彼女の御前である。霧が来て、水が来て、典侍の名で呼ばれる、歯の生えた何かが来た。水面に顔を出すたび、彼女は同じ場所に座し、同じ小さな笑みを浮かべている。やがて見飽きると、長い爪を一本だけあなたの頭に載せ、膝をつくまで押し下げた。",
+          "宮殿が落ちたとき、女官たちはちょうど雛飾りを並べているところだった。緋の段、金の屏風、位の順に並ぶ小さな宮廷の人々。妖妃はそれを残し、手を加えていた。いまでは三段目に、本物の衛士が座っている。あなたにも支度が施された。鎧は魚にくれてやり、紙の襟をつけ、小さすぎる烏帽子を載せ、頬に丸い紅をふたつ差して、いちばん下の段、仕丁のあいだに据えられる。傘を持つ役だった。",
+          "以来、決まった日に埃を払ってもらえる。妖異たちは子を連れて通りかかり、これが誰、あれが誰と教えて聞かせるが、あなたの名だけは誰も思い出せない。鱶たちの間では、あなたを種にした冗談が流行っているらしい。時折、妖妃みずから足を運び、あなたの手を指一本ぶん左へ直していく。趣味だけは素晴らしい。彼女について、それだけは誰もが認めるところだ。",
+          "シオサイは槌を膝に置いて封印の前で待ち続け、罅が入ったときには、振り下ろすのが一瞬遅かった。夕潮とともに、妖妃はスイの里へ入った。外の世と関わりを断とうとした里人たちは、いまや何ものとも関わりがない。八尺瓊勾玉は彼女の胸元で輝き、それを手土産に碧甲羅の助力を得る話も、もう誰もしない。もっとずっと長い雛段を作れと、彼女は命じたそうだ。"
+        ],
+        "title": "傘持ちの雛人形",
+        "reason": "紫水妖妃の雛飾りに加えられ、いちばん下の段に座らされた"
+      },
+      "de": {
+        "background": [
+          "Vor einigen Tagen kam ein Fremder ganz in Schwarz in den Palast und bot seinen Segen an. Was er herabrief, war etwas anderes. Wie Tinte durch Wasser strömte es durch die Hallen von Shisui, nahm die Wachen und die Zofen und ließ sich zuletzt in der Rubinprinzessin nieder. Shiosai, der Hohepriester, brachte die Übrigen hinaus, versiegelte die Türen und machte sich bereit, die Kuppel zu zerschlagen und die eigene Herrin zu ertränken, damit nichts von dort drinnen je das Dorf erreicht.",
+          "Bis das Siegel bricht, hat er dir gegeben. Du hast den ganzen versunkenen Hof hinter dir, und hinter dir liegt auch die Prinzessin, wieder sie selbst, und atmet. Doch was sie ritt, ist nicht weit gekommen. Es hat sich in die innerste Halle zurückgezogen, wo es kein geliehenes Gesicht mehr braucht. Shisui Yohi ist riesig und trägt den Nebel wie ein Hofgewand. Sie empfängt dich, wie eine Königin einen verspäteten Tribut empfängt."
+        ],
+        "defeat": [
+          "Sie sieht dich an, und du weißt nicht mehr, wo die Tür ist. Du läufst vor ihr davon und kommst vor ihr an. Erst kommt der Nebel, dann das Wasser, dann etwas mit Zähnen, das sich Hofdame nennen lässt. Sooft du auftauchst, sitzt sie am selben Platz mit demselben kleinen Lächeln. Als sie genug gesehen hat, legt sie dir einen einzigen langen Fingernagel auf den Kopf und drückt, bis du kniest.",
+          "Als der Palast fiel, bauten die Zofen gerade die Puppen fürs Fest auf: rote Stufen, vergoldete Wandschirme, die kleinen Leute des Hofes, dem Rang nach geordnet. Yohi hat das beibehalten und verbessert. Auf der dritten Stufe sitzen nun die Wachen. Auch dich macht man zurecht. Deine Rüstung bekommt ein Fisch. Man setzt dir einen Papierkragen um und einen zu kleinen Lackhut auf, malt dir zwei runde Flecken auf die Wangen und stellt dich auf die allerunterste Stufe zu den Dienern. Du bist die Figur mit dem Schirm.",
+          "Fortan wirst du an festen Tagen abgestaubt. Die Nichtsgesandten kommen mit ihrem Nachwuchs vorbei und erklären, wer wer ist. Wie du heißt, fällt keinem ein, und die Haie haben einen Witz über dich. Ab und zu kommt Yohi selbst und rückt deine Hand um Fingerbreite nach links. Geschmack hat sie. Das ist das Einzige, was alle über sie sagen.",
+          "Shiosai wartet mit dem Hammer auf den Knien am Siegel, bis es reißt, und schlägt einen Augenblick zu spät zu. Mit der Abendflut zieht sie in Sui no Sato ein. Die Dorfbewohner wollten nichts mit der Welt dort oben zu tun haben. Nun haben sie mit gar nichts mehr zu tun. Das Yasakani-no-Magatama hängt an Yohis Hals, niemand spricht mehr davon, damit die Blaupanzer zu gewinnen, und sie hat eine sehr viel längere Treppe in Auftrag gegeben."
+        ],
+        "title": "Die Puppe mit Schirm",
+        "reason": "Shisui Yohi stellte dich auf die unterste Stufe ihrer Puppentreppe"
+      },
+      "fr": {
+        "background": [
+          "Il y a quelques jours, un étranger vêtu de noir s'est présenté au palais pour offrir sa bénédiction. Ce qu'il a appelé d'en haut était tout autre chose. Cela s'est répandu dans les salles comme de l'encre dans l'eau, a pris les gardes, puis les suivantes, et s'est enfin logé dans la Princesse de Rubis. Shiosai, le grand prêtre, a fait sortir les autres, scellé les portes et s'est préparé à briser le dôme pour noyer sa propre princesse, afin que rien de tout cela n'atteigne jamais le village.",
+          "Il vous a donné jusqu'à la rupture du sceau. Vous avez traversé toute la cour engloutie, et la princesse est derrière vous, redevenue elle-même, qui respire. Mais ce qui la chevauchait n'est pas allé loin. La chose s'est retirée dans la salle la plus profonde, là où elle n'a plus besoin d'un visage d'emprunt. Shisui Yohi est immense et porte la brume comme une robe de cour. Elle vous reçoit comme une reine reçoit un tribut en retard."
+        ],
+        "defeat": [
+          "Elle vous regarde, et vous ne savez plus de quel côté est la porte. Vous la fuyez, et vous arrivez devant elle. La brume vient, puis l'eau, puis quelque chose avec des dents qui porte le titre de dame d'honneur. Chaque fois que vous refaites surface, elle est assise au même endroit, avec le même petit sourire. Quand elle en a vu assez, elle pose sur votre tête un seul ongle, très long, et appuie jusqu'à ce que vous vous agenouilliez.",
+          "À la chute du palais, les suivantes installaient les poupées de la fête : des gradins rouges, des paravents dorés, tout le petit peuple de la cour rangé selon son rang. Yohi a conservé la chose, en l'améliorant. Les gardes sont assis maintenant au troisième gradin. On vous apprête. Votre armure échoit à un poisson. On vous passe une collerette de papier, on vous coiffe d'un chapeau laqué trop petit, on vous peint deux ronds sur les joues, et l'on vous place tout en bas, parmi les valets. C'est vous qui tenez le parasol.",
+          "Dès lors, on vous époussette à jour fixe. Les néantides passent avec leurs petits et leur expliquent qui est qui. Personne ne se rappelle comment vous êtes censé vous appeler, et les requins ont une plaisanterie à votre sujet. Yohi vient parfois en personne déplacer votre main d'un doigt vers la gauche. Elle a un goût exquis. C'est la seule chose que tout le monde dise d'elle.",
+          "Shiosai attend près du sceau, un marteau sur les genoux, jusqu'à ce qu'il se fende, et frappe un instant trop tard. Avec la marée du soir, elle entre à Sui-no-Sato. Les villageois ne voulaient rien avoir affaire avec le monde d'en haut. Ils n'ont plus affaire à rien. Le Yasakani-no-Magatama brille à son cou, nul ne parle plus de s'en servir pour gagner l'appui des Verts, et elle a commandé un escalier beaucoup plus long."
+        ],
+        "title": "La poupée au parasol",
+        "reason": "Shisui Yohi vous a mis tout en bas de ses gradins de poupées"
+      },
+      "zh": {
+        "background": [
+          "几天前，一个浑身黑衣的男人来到宫中，说要赐下加护。可他召来的却是别的东西。那东西像墨汁入水一般漫过紫水宫的殿堂，吞了卫士，吞了宫女，最后落在了红玉公主身上。大祭司潮骚把其余的人救了出去，封死宫门，随时准备敲碎穹顶，连同自己的公主一起沉入水底，绝不让里面的东西进到村子里去。",
+          "他给你的期限，是封印破裂之前。你一路闯过了整座沉沦的宫廷，公主就躺在你身后，已经恢复神智，还有呼吸。可附在她身上的东西并没有走远，只是退进了最深处的大殿，在那里，它用不着再借别人的脸。紫水妖妃身形巨大，把雾气当作宫装披在身上。她接见你的模样，就像女王在接收一份迟到的贡品。"
+        ],
+        "defeat": [
+          "她看了你一眼，你就想不起门在哪边了。你转身逃开，却逃到了她面前。雾来了，水来了，然后来了个长着牙、担着女官头衔的东西。每次你浮出水面，她都坐在同一个位置，带着同样浅浅的微笑。等她看够了，便伸出一根长长的指甲，搁在你头顶上，往下按，直到你跪下为止。",
+          "宫殿沦陷那天，宫女们正在摆放过节用的人偶：大红的台阶，描金的屏风，宫廷里的小人儿按品级一层层坐好。妖妃把它留了下来，还作了改进，如今第三层上坐的是真正的卫士。你也被收拾了一番。铠甲赏给了一条鱼，他们给你围上纸领子，扣上一顶小得戴不住的漆帽，脸颊上点了两团圆圆的胭脂，摆在最底下一层的杂役中间。你是举伞的那一个。",
+          "从那以后，每逢固定的日子，就有人来替你掸灰。妖异们带着孩子路过，一个个指给它们看，这是谁，那是谁，唯独想不起你该叫什么。鲨鱼们之间还流传着一个拿你打趣的笑话。妖妃偶尔亲自过来，把你的手往左挪上一指宽。她的品味实在没得挑，关于她，这是大家唯一肯异口同声说的话。",
+          "潮骚把锤子搁在膝上，守在封印旁边，等到裂缝出现，他挥下去时却晚了一步。傍晚涨潮时分，妖妃走进了翠水乡。那些不愿跟外界扯上关系的村民，如今跟什么都没有关系了。八尺琼勾玉挂在她的颈间，再也没有人提起要用它去换碧甲族的援手。据说，她又吩咐下去，要把台阶造得更长，长得多。"
+        ],
+        "title": "举伞的人偶",
+        "reason": "紫水妖妃给你抹上胭脂，摆在了人偶台阶的最底层"
+      }
+    }
+  },
+  {
+    "battles": [2147549234],
+    "note": "Shisui of the Violet Tides, Boss 1 - Amikiri, the net-cutter at the gates",
+    "text": {
+      "en": {
+        "background": [
+          "The Raen who built Shisui were running from a war, and they ran so far down that no war could follow. For generations it was the most peaceful house in the world. Now Kurenai has come to you in secret, because her sister the Ruby Princess is inside it with a voidsent in her head, and because the village would sooner drown the palace than let strangers help. You promised her that you would be quick.",
+          "You have the priest's scroll, the doors have opened, and violet light ripples over empty floors. The fish are still in the corridors, though they no longer behave like fish. Where the causeway narrows, the paving has been broken up into a burrow, and round its mouth lies a tidy ring of cracked things: crab claws, shield bosses, a guardsman's helmet. The fishermen of the Ruby Sea call the creature Amikiri, the one that cuts the nets."
+        ],
+        "defeat": [
+          "It spits, and your boots stay where they are. You are still tugging at them when Amikiri comes out of its hole sideways, folds its forelimbs like a man about to say grace, and hits you. It makes the sound of a door slamming in an empty house. Your breastplate has a dent the size of a soup bowl. It turns you a little and hits you on the other side. It has opened a great many shells in its life, and takes a craftsman's pride in not spoiling them.",
+          "The shell comes off in good order, first the left half and then the right. Then comes the disappointment. It prods at what was inside, with no great hope. It tastes a sleeve. You would swear that it looks into the empty armor once more, to see whether it has overlooked something. The little ones crowd round, are each allowed a nibble at your gloves, and go away again. The armor it keeps. Your helm completes the ring, at the very front, where it can be seen from the causeway.",
+          "What is left over, it sweeps out with its tail. You drift up past the painted ceilings, turning slowly, through a hole in the roof and over the rooftops of Sui-no-Sato, and the villagers stop at their doors and follow you with their eyes. “We told them not to come,” says somebody's grandmother. A small boy ties a string to your foot and is made to let go.",
+          "Kurenai stands at the entrance until her lamp runs out. No one comes to relieve her of hoping. Within the hour the high priest has called for his hammer, and the people of Sui-no-Sato are asked to stay indoors, since there will be a loud noise, and after it no more princess."
+        ],
+        "title": "Nothing in the Shell",
+        "reason": "Amikiri cracked you open like a crab, then swept you out of its burrow"
+      },
+      "ja": {
+        "background": [
+          "紫水宮を建てた人々は、戦から逃げてきた。どんな戦も追ってこられないほど深くまで。以来幾世代、そこは世界でいちばん静かな家だった。だが今、クレナイが人目を忍んであなたを訪ねてきた。姉の紅玉姫が、頭に妖異を棲まわせたまま中にいる。そして里の者たちは、よそ者の手を借りるくらいなら、宮殿ごと水に沈めるつもりでいるという。急ぐと、あなたは約束した。",
+          "祭司の巻物で扉は開き、人けのない床に菫色の光が揺れている。回廊にはまだ魚たちがいるが、もう魚らしくは振る舞わない。参道の狭まるあたりで敷石が掘り返され、巣穴が口を開けていた。その周りに、割られたものが几帳面な輪を描いている。蟹の鋏、盾の鋲、衛士の兜。紅玉海の漁師たちは、それをアミキリと呼ぶ。網を切るもの、と。"
+        ],
+        "defeat": [
+          "唾を吐きかけられると、靴が床から離れなくなった。引き抜こうともがくうちに、アミキリが横歩きで穴から出てくる。食前の祈りでも捧げるように前脚を畳み、そして打った。空き家で扉が閉まるような音がした。胸当てに、椀ほどのへこみができている。あなたの向きを少し変え、反対側も打つ。生涯で数えきれぬほどの殻を開けてきたこの生き物は、中身を傷めないことに、職人の誇りを持っているらしい。",
+          "殻はきれいに外れた。まず左半分、それから右半分。続いて、落胆がやってくる。中から出てきたものを、期待もせずにつつき、袖をひと口味見する。見落としがないかと、空になった鎧をもう一度覗き込んだ、としか思えない。子供らしいのが集まってきて、ひとりずつ手袋をかじらせてもらい、また去っていった。鎧は取っておくことにしたようだ。兜は輪のいちばん手前、参道からよく見えるところに収まり、飾りつけが完成した。",
+          "余りは、尾で外へ掃き出された。あなたはゆっくりと回りながら、彩色された天井をかすめ、屋根の穴を抜け、スイの里の家並みの上を漂っていく。戸口に立った里人たちが、目で追った。「だから、来るなと言ったのに」と、どこかの祖母が言う。男の子があなたの足に紐を結びつけ、放しなさいと叱られた。",
+          "クレナイは、灯りの油が尽きるまで入口に立っていた。もう望みを捨ててよいと告げに来る者は、いなかった。一刻と経たぬうちに、祭司長は槌を持ってこさせる。里の人々には、家から出ないようにとの触れが回った。大きな音がするからだ。そしてそのあとには、もう姫はいない。"
+        ],
+        "title": "殻の中身は外れ",
+        "reason": "アミキリに蟹のように殻を割られ、残りは巣穴から掃き出された"
+      },
+      "de": {
+        "background": [
+          "Die Raen, die Shisui erbauten, flohen vor einem Krieg, und sie flohen so tief hinab, dass ihnen kein Krieg folgen konnte. Über Generationen war es das friedlichste Haus der Welt. Nun ist Kurenai heimlich zu dir gekommen, weil ihre Schwester, die Rubinprinzessin, dort drinnen sitzt, mit einem Nichtsgesandten im Kopf, und weil das Dorf den Palast lieber ertränken will, als sich von Fremden helfen zu lassen. Du hast ihr versprochen, dich zu beeilen.",
+          "Die Schriftrolle des Priesters hat die Türen geöffnet, und violettes Licht kräuselt sich über leere Böden. In den Gängen sind noch Fische, aber sie benehmen sich nicht mehr wie Fische. Wo der Weg schmaler wird, ist das Pflaster zu einer Höhle aufgebrochen, und um ihren Eingang liegt ein ordentlicher Kranz aus geknackten Dingen: Krebsscheren, Schildbuckel, der Helm eines Wächters. Die Fischer der Rubinsee nennen das Wesen Amikiri, den Netzschneider."
+        ],
+        "defeat": [
+          "Es spuckt, und deine Stiefel bleiben, wo sie sind. Du zerrst noch daran, als Amikiri seitwärts aus dem Loch kommt, die Vorderbeine faltet wie jemand vor dem Tischgebet und zuschlägt. Es klingt wie eine Tür, die in einem leeren Haus ins Schloss fällt. Dein Brustharnisch hat eine Delle, so groß wie eine Suppenschüssel. Es dreht dich ein wenig und schlägt auf die andere Seite. Es hat in seinem Leben sehr viele Schalen geöffnet und legt Wert darauf, dabei den Inhalt nicht zu verderben.",
+          "Die Schale geht sauber ab, erst die linke Hälfte, dann die rechte. Dann kommt die Enttäuschung. Ohne große Hoffnung stupst es an, was darin war. Es kostet einen Ärmel. Du könntest schwören, dass es noch einmal in die leere Rüstung schaut, ob es nichts übersehen hat. Die Kleinen drängeln heran, jedes darf an deinen Handschuhen knabbern, und sie gehen wieder. Die Rüstung behält es. Dein Helm vervollständigt den Kranz, ganz vorn, wo man ihn vom Weg aus sieht.",
+          "Den Rest fegt es mit dem Schwanz hinaus. Langsam kreiselnd treibst du an den bemalten Decken entlang, durch ein Loch im Dach und über die Dächer von Sui no Sato, und die Leute bleiben in ihren Türen stehen und sehen dir nach. „Wir haben ja gesagt, sie sollen nicht kommen“, sagt irgendjemandes Großmutter. Ein kleiner Junge bindet dir eine Schnur an den Fuß und muss wieder loslassen.",
+          "Kurenai steht am Eingang, bis ihre Lampe leer ist. Niemand kommt, um ihr die Hoffnung abzunehmen. Binnen einer Stunde hat der Hohepriester nach seinem Hammer geschickt. Die Bewohner von Sui no Sato werden gebeten, im Haus zu bleiben, denn es wird gleich sehr laut, und danach gibt es keine Prinzessin mehr."
+        ],
+        "title": "Viel Schale, kein Krebs",
+        "reason": "Amikiri knackte dich wie einen Krebs und fegte den Rest hinaus"
+      },
+      "fr": {
+        "background": [
+          "Les Raens qui ont bâti Shisui fuyaient une guerre, et ils ont fui si profond qu'aucune guerre n'a pu les suivre. Pendant des générations, ce fut la maison la plus paisible du monde. Kurenai est venue vous trouver en cachette : sa sœur, la Princesse de Rubis, est enfermée là-dedans avec un néantide dans la tête, et le village aime mieux noyer le palais que d'accepter l'aide d'étrangers. Vous lui avez promis de faire vite.",
+          "Le rouleau du prêtre a ouvert les portes, et une lumière violette ondule sur des sols déserts. Il y a encore des poissons dans les couloirs, mais ils ne se conduisent plus en poissons. Là où la chaussée se resserre, on a défoncé les dalles pour creuser un terrier. Autour de l'entrée, un cercle bien net de choses brisées : des pinces de crabe, des umbos de bouclier, le casque d'un garde. Les pêcheurs de la Mer de Rubis appellent cette créature Amikiri, le coupeur de filets."
+        ],
+        "defeat": [
+          "Il crache, et vos bottes restent où elles sont. Vous tirez encore dessus quand Amikiri sort de son trou en crabe, joint les pattes de devant comme pour dire le bénédicité, et frappe. On dirait une porte qui claque dans une maison vide. Votre plastron a un creux grand comme un bol de soupe. Il vous tourne un peu et frappe de l'autre côté. Il a ouvert bien des coquilles dans sa vie, et met un point d'honneur à ne jamais abîmer la chair.",
+          "La coquille se détache proprement, la moitié gauche, puis la droite. Vient alors la déception. Il tâte sans grand espoir ce qu'il y avait à l'intérieur. Il goûte une manche. Vous jureriez qu'il regarde une seconde fois dans l'armure vide, pour vérifier qu'il n'a rien oublié. Les petits accourent, chacun a le droit de mordiller vos gants, et ils repartent. L'armure, il la garde. Votre casque complète le cercle, tout devant, là où on le voit depuis la chaussée.",
+          "Le reste, il le balaie dehors d'un coup de queue. Tournant lentement sur vous-même, vous dérivez le long des plafonds peints, par un trou du toit, au-dessus des maisons de Sui-no-Sato, et les gens, sur le pas de leur porte, vous suivent des yeux. « On leur avait bien dit de ne pas venir », soupire une grand-mère. Un petit garçon vous attache une ficelle au pied ; on lui ordonne de lâcher.",
+          "Kurenai reste à l'entrée jusqu'à ce que sa lampe s'éteigne. Personne ne vient la délivrer de son espoir. Dans l'heure, le grand prêtre a fait chercher son marteau. Les habitants sont priés de rester chez eux, car il va y avoir un grand bruit, et après ce bruit, plus de princesse."
+        ],
+        "title": "Rien dans la coquille",
+        "reason": "Amikiri vous a décortiqué comme un crabe et a balayé le reste"
+      },
+      "zh": {
+        "background": [
+          "建造紫水宫的人是为了躲避战火。他们一直逃到深海之下，深得连战争也追不上来。此后多少代人，这里都是世上最太平的一处宅院。如今，红悄悄找到了你。她的姐姐红玉公主还在宫里，脑子里住着个妖异，而村里人宁可把整座宫殿淹掉，也不肯让外人插手。你答应过她，会快去快回。",
+          "祭司的卷轴打开了宫门，空荡荡的地面上荡漾着紫光。回廊里还有鱼，只是举止早已不像鱼了。神道收窄的地方，铺路石被掀开，刨成了一个洞穴，洞口周围整整齐齐地摆着一圈被敲开的东西：蟹钳、盾牌上的铆钉、卫士的头盔。红玉海的渔夫把这东西叫作切网虾蛄，专门切断渔网的家伙。"
+        ],
+        "defeat": [
+          "它啐了一口，你的靴子便留在了原地。你还在使劲往外拔，切网虾蛄已经横着爬出洞来，像做饭前祷告似的收拢前肢，然后打了出去。那声音，就像空屋子里有一扇门砰地关上。你的胸甲凹下去汤碗那么大一块。它把你稍稍转了个方向，又在另一边来了一下。它这辈子开过的壳数也数不清，从不弄坏里头的肉，这是手艺人的骄傲。",
+          "壳卸得很干净，先是左半边，再是右半边。接着便是失望。它不抱什么希望地戳了戳里面的东西，尝了一口袖子。你敢发誓，它又往空铠甲里看了一眼，看看是不是漏掉了什么。几只小的围上来，每只获准啃一口你的手套，啃完就走了。铠甲它留下了。你的头盔补上了那个圆圈的缺口，就摆在最前头，从神道上一眼便能望见。",
+          "剩下的，被它一尾巴扫了出去。你慢悠悠地打着转，擦过彩绘的天花板，穿过屋顶的破洞，飘在翠水乡的一片屋檐上空。村民们停在门口，目光跟着你移动。“早说了叫他们别来。”不知谁家的奶奶说道。有个小男孩在你脚上系了根绳子，被大人喝令松手。",
+          "红守在宫门口，一直守到灯油燃尽，也没有人来告诉她，可以不必再盼了。不到一个时辰，大祭司便叫人取来了锤子。翠水乡的人们接到通知，请待在家中，因为待会儿会有一声巨响，而那声巨响过后，就不再有公主了。"
+        ],
+        "title": "有壳没肉",
+        "reason": "切网虾蛄像剥螃蟹一样敲开你的铠甲，剩下的扫出了洞口"
+      }
+    }
+  },
+  {
+    "battles": [2147614770],
+    "note": "Shisui of the Violet Tides, Boss 2 - the Ruby Princess, possessed; the boxes that steal years",
+    "text": {
+      "en": {
+        "background": [
+          "She was the one who kept Sui-no-Sato out of the war. When Doma fell twenty-five years ago the Ruby Princess let the gates be closed, and the sea stayed quiet. Her people have never had cause to doubt her. That is why the village is being told that she has withdrawn for a private ceremony, and why her sister looked at the ground when she told you the truth.",
+          "Beyond the net-cutter's burrow the halls grow richer and the water warmer. Music is playing. The Ruby Princess sits among four lacquered boxes, dressed for a feast, and turns her lovely face to you, and what looks out of it is not a person. If you hurt her, you are hurting Kurenai's sister. If you listen to her, you will stay for dinner, and everyone in the old tales knows how long a dinner lasts in a palace under the sea."
+        ],
+        "defeat": [
+          "“But you must be tired,” says the princess, and you are. You have tried so hard not to strike her that she has had all the time in the world to strike you. One kick has put you among the boxes, and a lid has come off. It is only smoke. It smells of old festivals. When it clears, the weapon in your hand weighs as much as a door, your back has bent by itself, and the hair that falls over your eyes is white as salt.",
+          "She is charming about it. She has a cushion brought for your poor knees and rice gruel for your teeth, and the enthralled maids take turns feeding you with a spoon. They shout, because you have become hard of hearing. “AND WHAT DID WE DO WHEN WE WERE YOUNG?” You tell them about dragons. They wink at each other. Your armor is far too heavy for you now, and they hang it up where you can see it and ask you every morning whose it might have been.",
+          "On the third day she grows bored, and the court sends you home with a gift, as is the custom. A turtle puts you down on the beach at Isari. You sit in the sand with a lacquered box on your lap, telling the fishermen that you have to see Lord Hien at once, for it is urgent. They are kind. They are always kind to the old ones the sea brings. Somebody's children lead you up and down by the sleeve until supper.",
+          "Alisaie passes within three yalms of you. She is asking everybody on the beach about a friend, and describing that friend, and you lift your hand. She nods politely, and goes on to the next boat. Beneath the waves the hammer falls that evening. The old people at Isari say later that the one with the box was looking at the water at that moment, and began to cry, but could not tell them why."
+        ],
+        "title": "Home from the Palace",
+        "reason": "The princess's box took fifty years from you, and no friend knew you"
+      },
+      "ja": {
+        "background": [
+          "スイの里を戦から遠ざけてきたのは、彼女だった。二十五年前、ドマが落ちたとき、紅玉姫は門を閉ざすことを決め、海は静かなままだった。民が姫を疑ったことは、一度もない。だからこそ里には、姫は籠もって内々の祭祀を執り行っていると伝えられた。真実を打ち明けたクレナイが、地面ばかり見ていたのも、そのためだ。",
+          "網切りの巣穴を越えると、広間はいっそう華やかに、水はいっそう温かくなる。楽の音が聞こえた。四つの漆塗りの玉手箱に囲まれ、宴の装いで座る紅玉姫が、美しい顔をこちらへ向ける。その奥から覗いているのは、人ではない。傷つければ、クレナイの姉を傷つけることになる。耳を貸せば、宴に引き留められるだろう。海の底の宮殿の宴がどれほど長く続くかは、昔話を知る者なら、誰でも知っている。"
+        ],
+        "defeat": [
+          "「さぞ、お疲れでしょう」と姫が言い、あなたは確かに疲れていた。彼女を打つまいと苦心するあいだに、打つ時間をたっぷり与えてしまったのだ。一蹴りで箱のあいだへ転がり込むと、蓋がひとつ外れた。ただの煙だった。遠い昔の祭りの匂いがする。晴れたとき、手の武器は扉ほどにも重く、背はひとりでに曲がり、目の前に垂れてきた髪は、塩のように白かった。",
+          "姫はどこまでも愛想がよかった。痛む膝に座布団を、歯のために粥を用意させ、魅入られた女官たちが交代で匙を口に運んでくれる。耳が遠くなったので、彼女たちは大声を出した。「お若い頃はァ、何をなさっていたんですかァ？」竜と戦った、とあなたは答える。女官たちは目配せを交わした。重すぎて着られなくなった鎧は、よく見えるところに掛けてある。どなたのだったのでしょうねえ、と毎朝訊かれた。",
+          "三日目、姫は飽き、宮廷の作法どおり、手土産を持たせてあなたを帰した。亀が、イサリ村の浜に下ろしてくれた。漆塗りの箱を膝に砂の上に座り、ヒエン殿にお目通りを、急ぎの用なのだ、と漁師たちに訴える。彼らは優しかった。海が連れてくる年寄りには、いつも優しいのだ。夕飯どきまで、どこかの子供たちが袖を引いて、浜を行ったり来たりさせてくれた。",
+          "アリゼーが、三ヤルムと離れていないところを通りかかった。浜の者を片端から捕まえては、仲間を捜していると言い、その姿を細かく語って聞かせている。あなたは手を上げた。彼女は丁寧に会釈して、次の舟へ向かった。その夕べ、波の下で槌が振り下ろされる。のちに村の老人たちが語るには、箱を抱えたあの人は、ちょうどそのとき海を見ていて、急に泣き出したという。なぜなのか、本人にも言えなかったそうだ。"
+        ],
+        "title": "紫水宮からの土産",
+        "reason": "玉手箱の煙で老いさらばえ、仲間にすら気づいてもらえなかった"
+      },
+      "de": {
+        "background": [
+          "Sie war es, die Sui no Sato aus dem Krieg heraushielt. Als Doma vor fünfundzwanzig Jahren fiel, ließ die Rubinprinzessin die Tore schließen, und die See blieb ruhig. Ihr Volk hatte nie Grund, an ihr zu zweifeln. Darum erzählt man im Dorf, sie habe sich zu einer stillen Zeremonie zurückgezogen, und darum sah ihre Schwester zu Boden, als sie dir die Wahrheit sagte.",
+          "Hinter der Höhle des Netzschneiders werden die Hallen prächtiger und das Wasser wärmer. Musik erklingt. Zwischen vier lackierten Kästchen sitzt die Rubinprinzessin, gekleidet wie für ein Fest, und wendet dir ihr schönes Gesicht zu, und was daraus hervorschaut, ist kein Mensch. Tust du ihr weh, tust du Kurenais Schwester weh. Hörst du ihr zu, bleibst du zum Essen, und wer die alten Märchen kennt, weiß, wie lange ein Essen in einem Palast unter dem Meer dauert."
+        ],
+        "defeat": [
+          "„Du musst ja ganz müde sein“, sagt die Prinzessin, und du bist es. Du hast dir solche Mühe gegeben, sie nicht zu treffen, dass sie alle Zeit der Welt hatte, dich zu treffen. Ein Tritt hat dich zwischen die Kästchen geworfen, und ein Deckel ist aufgesprungen. Es ist nur Rauch. Er riecht nach längst vergangenen Festen. Als er sich verzieht, wiegt die Waffe in deiner Hand so viel wie eine Tür, dein Rücken hat sich von selbst gekrümmt, und das Haar, das dir in die Augen fällt, ist weiß wie Salz.",
+          "Sie ist reizend zu dir. Sie lässt ein Kissen für deine armen Knie bringen und Reisbrei für deine Zähne, und die verzauberten Zofen füttern dich abwechselnd mit dem Löffel. Sie schreien, denn du hörst schlecht. „UND WAS HABEN WIR GEMACHT, ALS WIR JUNG WAREN?“ Du erzählst ihnen von Drachen. Sie zwinkern einander zu. Deine Rüstung ist dir viel zu schwer geworden. Man hängt sie auf, wo du sie sehen kannst, und fragt dich jeden Morgen, wem die wohl einmal gehört hat.",
+          "Am dritten Tag langweilt sie sich, und der Hof schickt dich mit einem Geschenk nach Hause, wie es der Brauch ist. Eine Schildkröte setzt dich am Strand von Isari ab. Da sitzt du im Sand, das Lackkästchen auf dem Schoß, und erklärst den Fischern, du müsstest sofort zu Fürst Hien, es sei dringend. Sie sind freundlich. Zu den Alten, die das Meer bringt, sind sie immer freundlich. Irgendjemandes Kinder führen dich bis zum Abendbrot am Ärmel auf und ab.",
+          "Keine drei Yalme von dir entfernt geht Alisaie vorbei. Sie fragt jeden am Strand nach jemandem aus eurer Gruppe und beschreibt dich genau, und du hebst die Hand. Sie nickt höflich und geht zum nächsten Boot. Am selben Abend fällt unter den Wellen der Hammer. Die Alten von Isari sagen später, der Mensch mit dem Kästchen habe in diesem Moment aufs Wasser geschaut und angefangen zu weinen, aber nicht sagen können, warum."
+        ],
+        "title": "Heim aus dem Palast",
+        "reason": "Ein Kästchen machte dich uralt, und keiner deiner Freunde erkannte dich"
+      },
+      "fr": {
+        "background": [
+          "C'est elle qui a tenu Sui-no-Sato à l'écart de la guerre. Quand Doma est tombée, il y a vingt-cinq ans, la Princesse de Rubis a fait fermer les portes, et la mer est restée calme. Son peuple n'a jamais eu de raison de douter d'elle. Voilà pourquoi l'on raconte au village qu'elle s'est retirée pour une cérémonie intime, et pourquoi sa sœur regardait le sol en vous disant la vérité.",
+          "Passé le terrier du coupeur de filets, les salles se font plus riches et l'eau plus tiède. On entend de la musique. La Princesse de Rubis est assise entre quatre coffrets laqués, parée pour un festin. Elle tourne vers vous son beau visage, et ce qui regarde à travers lui n'est pas une personne. La blesser, c'est blesser la sœur de Kurenai. L'écouter, c'est rester dîner, et quiconque connaît les vieux contes sait combien de temps dure un dîner dans un palais sous la mer."
+        ],
+        "defeat": [
+          "« Mais vous devez avoir sommeil », dit la princesse, et c'est vrai. Vous avez mis tant de soin à ne pas la frapper qu'elle a eu tout loisir de vous frapper, vous. Un coup de pied vous a envoyé parmi les coffrets, et un couvercle a sauté. Ce n'est que de la fumée. Elle sent les fêtes d'autrefois. Quand elle se dissipe, l'arme que vous tenez pèse autant qu'une porte, votre dos s'est voûté tout seul, et les cheveux qui vous tombent sur les yeux sont blancs comme le sel.",
+          "Elle se montre charmante. Elle fait apporter un coussin pour vos pauvres genoux et de la bouillie de riz pour vos dents, et les suivantes envoûtées vous nourrissent à tour de rôle, à la cuillère. Elles crient, car vous êtes maintenant dur d'oreille. « ET QU'EST-CE QU'ON FAISAIT, QUAND ON ÉTAIT JEUNE ? » Vous leur parlez de dragons. Elles échangent des clins d'œil. Votre armure, devenue bien trop lourde, est accrochée là où vous pouvez la voir, et chaque matin on vous demande à qui elle a bien pu appartenir.",
+          "Le troisième jour, elle se lasse, et la cour vous renvoie chez vous avec un présent, comme le veut l'usage. Une tortue vous dépose sur la plage d'Isari. Vous voilà dans le sable, un coffret laqué sur les genoux, à expliquer aux pêcheurs que vous devez voir le seigneur Hien immédiatement, que c'est urgent. Ils sont gentils. Ils sont toujours gentils avec les vieilles gens que la mer leur apporte. Des enfants vous promènent par la manche jusqu'à l'heure du souper.",
+          "Alisaie passe à moins de trois yalms. Elle interroge tout le monde sur la plage, elle cherche quelqu'un, elle vous décrit trait pour trait, et vous levez la main. Elle vous salue poliment et va vers la barque suivante. Ce soir-là, sous les vagues, le marteau s'abat. Les anciens d'Isari diront plus tard que la personne au coffret regardait l'eau à cet instant précis, et qu'elle s'est mise à pleurer sans pouvoir leur dire pourquoi."
+        ],
+        "title": "Retour du palais",
+        "reason": "Un coffret vous a volé cinquante ans, et nul ami ne vous a reconnu"
+      },
+      "zh": {
+        "background": [
+          "让翠水乡远离战火的人，正是她。二十五年前多玛陷落时，红玉公主下令关闭大门，海底从此风平浪静。她的子民从没有过怀疑她的理由。正因如此，村里得到的说法是，公主闭门不出，在主持一场不对外的祭礼；也正因如此，妹妹红向你说出真相时，眼睛一直看着地面。",
+          "过了切网虾蛄的洞穴，殿堂越来越华丽，海水也越来越暖。乐声响了起来。红玉公主一身赴宴的盛装，坐在四只漆盒中间，朝你转过那张美丽的脸，而从那张脸后面望出来的，并不是人。你若伤了她，伤的就是红的姐姐。你若听她说下去，就会被留下来用膳。听过老故事的人都知道，海底宫殿的一顿饭，要吃上多久。"
+        ],
+        "defeat": [
+          "“想必您累了吧。”公主说，你确实累了。你费尽心思不去打她，结果让她有了大把的时间来打你。她一脚把你踢进漆盒堆里，有只盒盖弹开了。不过是一股烟罢了，闻着像很久很久以前的节日。烟散之后，你手里的武器沉得像一扇门，背不由自主地驼了下去，垂到眼前的头发，白得像盐。",
+          "她待你十分周到，吩咐给你可怜的膝盖拿个软垫，给你的牙口熬一碗米粥。中了邪的宫女们轮流拿勺子喂你，说话都用喊的，因为你耳朵背了。“您年轻的时候呀——是做什么的呀？”你告诉她们，你跟龙打过仗。她们彼此挤了挤眼睛。铠甲你早已穿不动，她们就把它挂在你看得见的地方，每天早上都要问你一遍：这是从前哪位的呀？",
+          "到了第三天，她腻了，宫里便按照规矩，送你一份礼物，打发你回家。一只海龟把你驮到了渔村的沙滩上。你坐在沙子里，膝头搁着一只漆盒，对渔夫们说，你必须马上去见飞燕大人，事情非常紧急。他们很和气。凡是大海送来的老人，他们一向都很和气。不知谁家的孩子牵着你的袖子，陪你在沙滩上走来走去，直到吃晚饭。",
+          "阿莉塞从你身边走过，离你还不到三亚尔姆。她逢人就打听一位同伴，把那位同伴的模样说得仔仔细细。你举起了手。她礼貌地点点头，走向了下一条船。当天傍晚，海浪之下，锤子落了下来。渔村的老人们后来说起，那一刻，抱着盒子的那位正望着海面，忽然哭了起来，问是为什么，却怎么也说不上来。"
+        ],
+        "title": "宫中带回的礼物",
+        "reason": "漆盒里的烟夺走了你五十年光阴，连同伴都认不出你来"
+      }
+    }
+  },
+  {
+    "battles": [2147503694, 2147503695],
+    "note": "the Pool of Tribute (normal and Extreme) - Susano, lord of the revel, in the Blessed Treasury",
+    "text": {
+      "en": {
+        "background": [
+          "The plan was to make a nuisance of yourselves on the Isle of Zekki, so that the Red Kojin would forget about fighting for the Empire. It succeeded beautifully. Then you came to their treasure vault with the Yasakani-no-Magatama in your bag, and it turned out that two of the other sacred treasures were already lying there. The three had not been together in a very long time. They were happy to see each other.",
+          "There was a pillar of light, a smell of thunder, and an enormous voice asking who had woken it and whether there was anything to drink. The Red threw themselves on their bellies and began to pray for the strength to crush their enemies. Susano heard them out, scratched his chin, and looked over their shells at you. The lord of the storm does not mind granting a wish. But he has slept an age, his arms are stiff, and first of all he wants to dance."
+        ],
+        "defeat": [
+          "“MORE! FASTER! AH, BUT THOU ART LITTLE, AND THOU STINGEST!” He is enjoying himself enormously, and it is the worst thing that could have happened to you. Every time you go down he scoops you up on a wave and sets you back on your feet. Then his sword comes out of the sea, and goes on coming out of the sea. You catch it between your hands. You hold it. For three heartbeats a hero stands against a god, and the Red Kojin forget to breathe, and then your elbows fold.",
+          "“OH,” says Susano, with real regret. He nudges you with his toe. He holds you up to his ear and shakes you, and something in your armor rattles in rather an interesting way. He tries it again, on the beat. “HA! SO THE MERRIMENT NEED NOT END!” He lays you across two treasure chests, picks up a pair of broken masts for sticks, and begins to drum.",
+          "It goes on until sunrise. Breastplate for the low notes, helm for the high. The Red dance because they are told to, round and round the vault, and whoever tires is pelted with prayer beads. Sea kami come up through the floor to see what the noise is about and stay. Nobody has ever heard such a rhythm. Toward morning your breastplate goes flat, and he tightens the straps and tunes it, humming, with his great tongue between his teeth.",
+          "When the sun is up, he remembers the prayers. The Ruby Sea stands on end from shore to shore. Onokoro goes first, with all its pirates, and then the fishing boats of Isari, and then the quays of Kugane, and he rides on top of it with you slung around his neck by the belt, beating time. On the coast of Doma they believe at first that it is thunder."
+        ],
+        "title": "The Drum of the Storm God",
+        "reason": "You fell mid-dance, so Susano laid you flat and beat time on you"
+      },
+      "ja": {
+        "background": [
+          "ゼッキ島で派手に暴れ、紅甲羅が帝国に手を貸すどころではないようにする。それが作戦であり、見事に当たった。ただ、彼らの宝物殿に踏み込んだとき、あなたの荷物には八尺瓊勾玉が入っていて、ほかの神器がふたつ、すでにそこに眠っていたのである。三つが揃うのは、気の遠くなるほど久しぶりのことだ。再会を、喜んだらしい。",
+          "光の柱が立ち、雷の匂いがして、途方もない大声が、起こしたのは誰だ、酒はあるかと尋ねた。紅甲羅は腹這いになり、敵を打ち砕く力を、と祈り始める。スサノオはひととおり聞いてやり、顎を掻き、並んだ甲羅の向こうにいるあなたに目を留めた。嵐の主は、願いを叶えることを嫌がりはしない。だが長らく眠っていて、腕が鈍っている。まずは何より、ひと暴れ、踊りたいのだ。"
+        ],
+        "defeat": [
+          "『もっとだ！　もっと速く！　ちいさき者よ、チクリとくるではないか！』神は心底楽しんでおり、あなたにとってこれほど悪い話はなかった。倒れるたびに波で掬い上げられ、また立たされる。やがて海から剣が抜き放たれた。いつまで経っても、まだ抜けている途中だった。振り下ろされたそれを、あなたは両手で挟み止めた。心臓が三度打つあいだ、ひとりの英雄が神を支え、紅甲羅は息をするのも忘れた。それから、肘が折れた。",
+          "『おう……』スサノオは、本気で残念がった。爪先でつつき、耳元に持ち上げて振ってみる。鎧の中で何かが、なかなか面白い音を立てた。もう一度、今度は拍子に合わせて。『わっはっは！　これならば、宴は終わらぬわ！』千両箱をふたつ並べてその上にあなたを渡し、折れた帆柱を二本、撥の代わりに握って、神は太鼓を打ち始めた。",
+          "夜が明けるまで続いた。低い音は胸当て、高い音は兜。紅甲羅は踊れと命じられ、宝物殿をぐるぐると回って踊り続ける。へばった者には数珠が飛んだ。何の騒ぎかと、海の神々が床下から顔を出し、そのまま居着いてしまう。こんな調子は誰も聴いたことがなかった。明け方、胸当ての音が狂ってくると、神は鼻歌まじりに革帯を締め直し、舌の先を出して、丁寧に調律した。",
+          "日が昇ってから、祈りのことを思い出した。紅玉海が、岸から岸まで立ち上がる。まずオノコロ島が海賊衆もろとも消え、次にイサリ村の漁船が、それからクガネの波止場が消えた。その波の天辺に神は乗り、帯で首から提げたあなたを、上機嫌で打ち鳴らしている。ドマの岸辺の人々は、初め、遠雷だと思ったそうだ。"
+        ],
+        "title": "嵐神の太鼓",
+        "reason": "舞の途中で倒れ、スサノオに宝箱の上で夜通し打ち鳴らされた"
+      },
+      "de": {
+        "background": [
+          "Der Plan war, auf Zekki so viel Ärger zu machen, dass die Rotpanzer keine Zeit mehr hätten, für das Kaiserreich zu kämpfen. Er ging wunderbar auf. Dann kamt ihr in ihre Schatzkammer, mit dem Yasakani-no-Magatama im Gepäck, und es stellte sich heraus, dass zwei der anderen heiligen Schätze schon dort lagen. Die drei waren sehr lange nicht mehr beisammen gewesen. Sie freuten sich über das Wiedersehen.",
+          "Eine Lichtsäule schoss empor, es roch nach Gewitter, und eine ungeheure Stimme fragte, wer sie geweckt habe und ob es etwas zu trinken gebe. Die Rotpanzer warfen sich auf den Bauch und beteten um die Kraft, ihre Feinde zu zermalmen. Susano hörte sie an, kratzte sich am Kinn und sah über ihre Panzer hinweg auf dich. Der Herr der Stürme hat nichts dagegen, Wünsche zu erfüllen. Aber er hat ein Zeitalter lang geschlafen, seine Arme sind steif, und als Allererstes will er tanzen."
+        ],
+        "defeat": [
+          "„MEHR! SCHNELLER! AH, KLEIN BIST DU, ABER DU PIKST!“ Er amüsiert sich königlich, und etwas Schlimmeres hätte dir nicht passieren können. Sooft du fällst, schöpft er dich mit einer Welle auf und stellt dich wieder hin. Dann zieht er sein Schwert aus dem Meer, und es hört gar nicht mehr auf, aus dem Meer zu kommen. Du fängst die Klinge zwischen den Händen. Du hältst sie. Drei Herzschläge lang stemmst du dich gegen einen Gott, und die Rotpanzer vergessen zu atmen. Dann knicken deine Ellbogen ein.",
+          "„OH“, sagt Susano, und es tut ihm wirklich leid. Er stupst dich mit der Zehe. Er hält dich ans Ohr und schüttelt dich, und in deiner Rüstung scheppert etwas auf ganz reizvolle Weise. Er versucht es noch einmal, diesmal im Takt. „HA! SO MUSS DAS FEST NICHT ENDEN!“ Er legt dich quer über zwei Schatztruhen, nimmt zwei zerbrochene Masten als Schlägel und beginnt zu trommeln.",
+          "Es geht bis Sonnenaufgang. Der Harnisch für die tiefen Töne, der Helm für die hohen. Die Rotpanzer tanzen auf Befehl, immer im Kreis durch die Schatzkammer, und wer müde wird, den bewirft er mit Gebetsperlen. Meeresgeister kommen durch den Boden, um zu sehen, was da so lärmt, und bleiben. Solch einen Rhythmus hat noch keiner gehört. Gegen Morgen klingt dein Harnisch verstimmt. Da zieht er summend die Riemen nach und stimmt ihn, die Zungenspitze zwischen den Zähnen.",
+          "Als die Sonne oben steht, fallen ihm die Gebete wieder ein. Von Küste zu Küste richtet sich die Rubinsee auf. Zuerst verschwindet Onokoro mit all seinen Piraten, dann die Fischerboote von Isari, dann die Kais von Kugane, und obenauf reitet er, dich am Gürtel um den Hals gehängt, und schlägt den Takt. An der Küste von Doma hält man es anfangs für Donner."
+        ],
+        "title": "Trommel des Sturmgotts",
+        "reason": "Du fielst mitten im Tanz, da nahm Susano dich als Trommel"
+      },
+      "fr": {
+        "background": [
+          "Il s'agissait de mettre une telle pagaille sur l'île de Zekki que les Kojins de la tribu des Rouges en oublieraient de se battre pour l'Empire. Ce fut un triomphe. Puis vous êtes entrés dans leur salle aux trésors, le Yasakani-no-Magatama dans votre sac, et il s'est avéré que deux autres trésors sacrés s'y trouvaient déjà. Tous trois ne s'étaient pas vus depuis fort longtemps. Ils ont été heureux de se retrouver.",
+          "Il y eut une colonne de lumière, une odeur d'orage, et une voix énorme qui demandait qui l'avait réveillée et s'il y avait à boire. Les Rouges se sont jetés à plat ventre et ont imploré la force d'écraser leurs ennemis. Susano les a écoutés, s'est gratté le menton et vous a regardé par-dessus leurs carapaces. Le maître des tempêtes veut bien exaucer un vœu. Mais il a dormi tout un âge, ses bras sont engourdis, et avant toute chose, il a envie de danser."
+        ],
+        "defeat": [
+          "« ENCORE ! PLUS VITE ! AH, TU ES MINUSCULE, MAIS TU PIQUES ! » Il s'amuse énormément, et rien de pire ne pouvait vous arriver. Chaque fois que vous tombez, il vous cueille sur une vague et vous remet d'aplomb. Puis son épée sort de la mer, et continue de sortir de la mer. Vous attrapez la lame entre vos paumes. Vous la tenez. Le temps de trois battements de cœur, vous résistez à un dieu, et les Rouges en oublient de respirer. Puis vos coudes plient.",
+          "« OH », fait Susano, sincèrement désolé. Il vous pousse de l'orteil. Il vous porte à son oreille et vous secoue, et quelque chose, dans votre armure, tinte de manière assez intéressante. Il recommence, en rythme cette fois. « HA ! LA FÊTE N'EST DONC PAS FINIE ! » Il vous couche en travers de deux coffres, empoigne deux mâts brisés en guise de baguettes, et se met à tambouriner.",
+          "Cela dure jusqu'au lever du soleil. Le plastron pour les graves, le casque pour les aigus. Les Rouges dansent parce qu'on le leur ordonne, en rond, tout autour de la salle, et qui ralentit reçoit des chapelets en pleine carapace. Des divinités marines montent par le plancher voir d'où vient ce vacarme, et elles restent. Nul n'a jamais entendu pareille cadence. Vers le matin, votre plastron sonne faux. Il resserre les sangles et l'accorde en fredonnant, le bout de la langue entre les dents.",
+          "Quand le soleil est haut, les prières lui reviennent. D'une rive à l'autre, la Mer de Rubis se dresse. Onokoro disparaît la première avec tous ses pirates, puis les barques d'Isari, puis les quais de Kugane. Lui chevauche la crête, vous portant au cou par la ceinture, et bat la mesure. Sur la côte de Doma, on croit d'abord que c'est le tonnerre."
+        ],
+        "title": "Le tambour du dieu",
+        "reason": "Votre chute a coupé la danse, alors Susano a tambouriné sur vous"
+      },
+      "zh": {
+        "background": [
+          "原本的计划，是在绝鬼岛上大闹一场，叫红甲族没空去替帝国卖命。计划大获成功。后来你们闯进了他们的宝物殿，行囊里装着八尺琼勾玉，这才发现另外两件神器早就躺在那儿了。三件神器已经不知有多久没有聚到一起，久别重逢，它们很是高兴。",
+          "一道光柱冲天而起，空气里满是雷雨的气味，一个震耳欲聋的声音问道，是谁把它叫醒的，这儿有没有酒。红甲族趴了一地，祈求碾碎敌人的力量。须佐之男听他们说完，挠挠下巴，目光越过一片龟甲，落在了你身上。风暴之主并不介意替人实现愿望，只是他睡了太久太久，胳膊都僵了。在那之前，他最想做的，是先痛痛快快地跳一场。"
+        ],
+        "defeat": [
+          "“再来！再快些！哈，小小的一只，倒还挺扎手！”他玩得开心极了，而对你来说，没有比这更糟的事。你每倒下一次，他就掀起一道浪把你托起来，让你重新站好。接着他从海里拔剑，拔了许久，还在往外拔。剑落下来时，你用双掌夹住了它，撑住了。整整三次心跳的工夫，一个英雄顶住了一位神明，红甲族连呼吸都忘了。然后，你的胳膊肘弯了下去。",
+          "“哦……”须佐之男是真心觉得可惜。他拿脚趾拨了拨你，又把你拎到耳边晃了晃，铠甲里有什么东西叮当一响，声音倒颇有意思。他又晃了一下，这回合上了拍子。“哈哈！如此说来，宴会还不用散！”他把你横架在两只宝箱上，抓起两根断桅当鼓槌，咚咚地敲了起来。",
+          "这一敲就敲到了日出。低音敲胸甲，高音敲头盔。红甲族奉命跳舞，绕着宝物殿一圈又一圈，谁要是跳累了，念珠便会迎面飞来。海里的众神听见动静，从地板底下冒出头来瞧热闹，瞧着瞧着就不走了。这样的节奏，谁都没有听过。快天亮时，胸甲的音跑了调，他便哼着曲子勒紧皮带，舌尖抵着牙齿，仔仔细细给你调准了音。",
+          "太阳升高之后，他才想起祈愿的事。整片红玉海从这岸到那岸，齐刷刷地立了起来。最先消失的是自凝岛，连同岛上所有的海盗，接着是渔村的渔船，再接着是黄金港的码头。而他骑在浪尖上，用腰带把你挂在脖子前，兴高采烈地打着拍子。多玛海岸上的人们起初还以为，那是远处在打雷。"
+        ],
+        "title": "风暴之神的鼓",
+        "reason": "你舞到一半便倒下了，须佐之男拿你当鼓敲了个通宵"
+      }
+    }
+  }
+]
