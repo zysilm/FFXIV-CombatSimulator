@@ -252,7 +252,13 @@ internal sealed class ReplayWorld : IHostWorldQuery
             source.Diverged("the live hair cast a ray (not recorded)");
             return false;
         }
-        var r = source.Take(RecordType.Raycast);
+        // Older recordings have no uphill probes. Never consume a later rig-build ray for one.
+        const int handoffTerrain = 6;
+        var probe = (int)site == handoffTerrain;
+        var r = probe
+            ? source.Take(RecordType.Raycast, x => x[0].AsInt == handoffTerrain, inFrameOnly: true)
+            : source.Take(RecordType.Raycast);
+        if (probe && r == null) return false;
         if (r == null)
         {
             source.Diverged($"raycast {site} from {Rec.F(origin)}, none recorded");

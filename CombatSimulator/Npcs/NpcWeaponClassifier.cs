@@ -34,6 +34,7 @@ public static unsafe class NpcWeaponClassifier
         98,  // Scholar's arm
         105, // Blue mage's arm
         109, // Sage's arm
+        111, // Pictomancer's arm
     };
 
     private static readonly HashSet<WeaponModelKey> PhysicalRangedWeaponModels = new()
@@ -48,7 +49,7 @@ public static unsafe class NpcWeaponClassifier
     // Keyed by weapon MODEL SET id (the model's primary/set number, e.g. 2201 = katana), NOT the
     // full (Id,Type,Variant) triple. A set belongs to exactly one weapon category/job, so any NPC
     // weapon that reuses a player weapon set resolves — even if its exact variant has no Item row.
-    // (Truly bespoke NPC-only sets still don't resolve; that's the data-layer floor.)
+    // (Bespoke NPC-only sets fall back to their model block, see WeaponModelBlockSize.)
     private static readonly Dictionary<ushort, NpcAttackStyle> itemCategoryCache = new();
     // weapon set id -> the ClassJob that equips it (Item.ClassJobUse). 0 = no/ambiguous job.
     private static readonly Dictionary<ushort, uint> itemJobCache = new();
@@ -56,8 +57,34 @@ public static unsafe class NpcWeaponClassifier
     // shared between a base class and its job (GLA swords vs PLD swords use the same model sets).
     private static readonly Dictionary<uint, uint> jobParents = new();
 
+    // Weapon model ids are allocated in blocks of 100 per weapon class (02xx swords, 06xx bows,
+    // 20xx guns, 29xx brushes, …). A bespoke NPC-only model (no Item uses it) still sits in its
+    // class's block, so its job is read from the block: every NAMED player item with a job, grouped
+    // by primary id / 100 and resolved with the same class-line rule as a single set. Blocks whose
+    // items span unrelated lines, or that hold no player item at all, stay unresolved (auto-attack).
+    public const int WeaponModelBlockSize = 100;
+
+    /// <summary>A weapon model block as derived from the player catalogue.</summary>
+    public readonly record struct WeaponBlock(int Block, uint JobId, NpcAttackStyle Style, int CatalogueModels);
+
+    /// <summary>What the classifier makes of a main-hand model no player item uses.</summary>
+    public readonly record struct NpcOnlyWeapon(ushort ModelId, int Block, uint JobId, int CatalogueModels);
+
+    private static readonly Dictionary<int, WeaponBlock> blockTable = new();
+    // Build-time only: per block, the jobs, distinct model ids and weapon styles of its named items.
+    private static readonly Dictionary<int, BlockClaims> blockClaims = new();
+
+    private sealed class BlockClaims
+    {
+        public readonly HashSet<uint> Jobs = new();
+        public readonly HashSet<ushort> Models = new();
+        public readonly HashSet<NpcAttackStyle> Styles = new();
+    }
+
     /// <summary>Pugilist-line job used for bare-handed humanoids — no weapon means fists.</summary>
     public const uint MonkJobId = 20;
+    private const uint MachinistJobId = 31;
+    private const int NpcGunBlock = 13;
     private static Func<ExcelSheet<Item>?>? itemSheet;
     private static Func<ExcelSheet<ClassJob>?>? classJobSheet;
     private static Func<ExcelSheet<ModelChara>?>? modelCharaSheet;
@@ -83,6 +110,8 @@ public static unsafe class NpcWeaponClassifier
         itemJobCache.Clear();
         jobParents.Clear();
         jobClaims.Clear();
+        blockTable.Clear();
+        blockClaims.Clear();
         cacheBuilt = false;
     }
 
@@ -112,8 +141,8 @@ public static unsafe class NpcWeaponClassifier
 
     /// <summary>
     /// Resolve the ClassJob that equips this character's main-hand weapon, via the weapon model →
-    /// Item.ClassJobUse map. Returns 0 when the weapon is not a real equippable item (monster /
-    /// NPC-only weapon) or the job is ambiguous — the caller then treats the enemy as monster/auto.
+    /// Item.ClassJobUse map (an NPC-only model: its model block). Returns 0 when neither gives one
+    /// job (monster weapon, NPC-only block, ambiguous) — the caller then treats the enemy as monster/auto.
     /// </summary>
     public static uint DetectJobFromCharacter(Character* character)
     {
@@ -173,7 +202,10 @@ public static unsafe class NpcWeaponClassifier
     private static uint DetectJobFromWeapon(ushort id, ushort type, ushort variant)
     {
         EnsureItemCategoryCache();
-        return itemJobCache.TryGetValue(id, out var job) ? job : 0u;
+        if (itemJobCache.TryGetValue(id, out var job))
+            return job;
+        // NPC-only model: the job of its block (0 when the block has no single job).
+        return blockTable.TryGetValue(id / WeaponModelBlockSize, out var block) ? block.JobId : 0u;
     }
 
     private static NpcAttackStyle DetectFromWeapon(ushort id, ushort type, ushort variant)
@@ -184,7 +216,40 @@ public static unsafe class NpcWeaponClassifier
         if (PhysicalRangedWeaponModels.Contains(new WeaponModelKey(id, type, variant)))
             return NpcAttackStyle.Ranged;
 
+        // NPC-only model: the style of the block its job came from, so style and job agree.
+        if (id != 0 && !itemJobCache.ContainsKey(id) &&
+            blockTable.TryGetValue(id / WeaponModelBlockSize, out var block) && block.JobId != 0)
+            return block.Style;
+
         return NpcAttackStyle.Auto;
+    }
+
+    /// <summary>
+    /// The block inference for a main-hand model no player item uses; null when the weapon is empty
+    /// or is a catalogue model (the exact lookup decides those). JobId 0 = no single job for the block.
+    /// </summary>
+    public static NpcOnlyWeapon? DescribeNpcOnlyWeapon(ulong packedWeapon)
+    {
+        var id = (ushort)packedWeapon;
+        if (id == 0)
+            return null;
+        EnsureItemCategoryCache();
+        if (itemJobCache.ContainsKey(id))
+            return null;
+        var b = id / WeaponModelBlockSize;
+        return blockTable.TryGetValue(b, out var block)
+            ? new NpcOnlyWeapon(id, b, block.JobId, block.CatalogueModels)
+            : new NpcOnlyWeapon(id, b, 0, 0);
+    }
+
+    /// <summary>The derived block table (block → job, style, catalogue model count), for the offline checks.</summary>
+    public static IReadOnlyDictionary<int, WeaponBlock> WeaponBlocks
+    {
+        get
+        {
+            EnsureItemCategoryCache();
+            return blockTable;
+        }
     }
 
     private static bool TryDetectFromItemCategory(ushort setId, out NpcAttackStyle style)
@@ -231,13 +296,19 @@ public static unsafe class NpcWeaponClassifier
             {
                 // Job map: any item that declares an equipping job and carries a weapon model.
                 var job = item.ClassJobUse.RowId;
+                var style = ClassifyItemCategory(item.ItemUICategory.RowId);
                 if (job != 0)
                 {
                     AddModelJob(item.ModelMain, job);
                     AddModelJob(item.ModelSub, job);
+                    // Unnamed rows are placeholders no player holds; they do not speak for a block.
+                    if (!item.Name.IsEmpty)
+                    {
+                        AddBlockClaim(item.ModelMain, job, style);
+                        AddBlockClaim(item.ModelSub, job, style);
+                    }
                 }
 
-                var style = ClassifyItemCategory(item.ItemUICategory.RowId);
                 if (style == NpcAttackStyle.Auto)
                     continue;
 
@@ -255,9 +326,32 @@ public static unsafe class NpcWeaponClassifier
             }
             jobClaims.Clear();
 
+            var blocksResolved = 0;
+            foreach (var (b, claims) in blockClaims)
+            {
+                var blockJob = ResolveClaims(claims.Jobs);
+                // One style per block (all its items ranged, or all magic, or all melee/other).
+                var blockStyle = NpcAttackStyle.Auto;
+                if (claims.Styles.Count == 1)
+                    foreach (var only in claims.Styles) blockStyle = only;
+                blockTable[b] = new WeaponBlock(b, blockJob, blockJob != 0 ? blockStyle : NpcAttackStyle.Auto,
+                    claims.Models.Count);
+                if (blockJob != 0) blocksResolved++;
+            }
+            blockClaims.Clear();
+
+            // 13xx holds only NPC-only pistols (Merlwyb, Rhoswen, pirates: 67 NPCs, all gun wielders), so no
+            // player item speaks for it; set by hand (user decision 2026-12-18): machinist, ranged.
+            if (!blockTable.ContainsKey(NpcGunBlock))
+            {
+                blockTable[NpcGunBlock] = new WeaponBlock(NpcGunBlock, MachinistJobId, NpcAttackStyle.Ranged, 0);
+                blocksResolved++;
+            }
+
             pluginLog?.Info(
                 $"NPC weapon caches built: {itemCategoryCache.Count} style mappings, " +
-                $"{itemJobCache.Count} job mappings ({poisoned} ambiguous).");
+                $"{itemJobCache.Count} job mappings ({poisoned} ambiguous), " +
+                $"{blocksResolved}/{blockTable.Count} model blocks with one job.");
         }
         catch (Exception ex)
         {
@@ -303,6 +397,20 @@ public static unsafe class NpcWeaponClassifier
     //  - sibling jobs of one base (ACN/SMN/SCH grimoires)   → resolve to the common BASE class
     //    (its kit is the shared subset — stable and sensible for a book-wielding NPC);
     //  - genuinely unrelated lines on one set → ambiguous (0), auto-attack only.
+    private static void AddBlockClaim(ulong packedModel, uint job, NpcAttackStyle style)
+    {
+        var setId = UnpackModel(packedModel).Id;
+        if (setId == 0)
+            return;
+
+        var b = setId / WeaponModelBlockSize;
+        if (!blockClaims.TryGetValue(b, out var claims))
+            blockClaims[b] = claims = new BlockClaims();
+        claims.Jobs.Add(job);
+        claims.Models.Add(setId);
+        claims.Styles.Add(style);
+    }
+
     private static uint ResolveClaims(HashSet<uint> jobs)
     {
         if (jobs.Count == 1)

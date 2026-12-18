@@ -53,6 +53,9 @@ public sealed class ActiveTelegraph
     internal NpcStrikeBudget? Burst;
     internal NpcModelActionSelection? PreparedSwing;
     public bool WindupAnimationPlayed;
+    internal ushort ReleaseTimeline;
+    internal string? ReleasePath;
+    internal float ReleaseAt, ReleaseElapsed;
     /// <summary>Action row that authored the selected model-family windup; used only for VFX.</summary>
     public uint ModelVfxActionId;
     /// <summary>The selected model-family timeline scheduled its own native VFX track.</summary>
@@ -100,6 +103,8 @@ public sealed class TelegraphSystem
     private readonly List<ActiveTelegraph> active = new();
     // Borrowed area rows already announced in the log (one line per row per session).
     private readonly HashSet<uint> loggedBorrowedAreas = new();
+    // Projectile strikes already announced in the log (one line per action and timeline per session).
+    private readonly HashSet<(uint Action, ushort Timeline)> loggedProjectileStrikes = new();
 
     public IReadOnlyList<ActiveTelegraph> Active => active;
 
@@ -137,18 +142,35 @@ public sealed class TelegraphSystem
         // Select once before scheduling, including when playback waits for a cast.
         NpcModelActionSelection? prepared = null;
         int[] frames = Array.Empty<int>();
+        int? projectileFlyText = null;
         if (config.ActionEnemyWindupSwing && (req.Style == NpcAttackStyle.Melee ||
             (req.IsAutoAttack && req.Style == NpcAttackStyle.Auto)))
-            prepared = animationController.PrepareWindup(source, req.ActionId, out frames);
+            prepared = animationController.PrepareWindup(source, req.ActionId, out frames, out projectileFlyText);
         float initialSpeed = frames.Length > 0 ? animationController.SwingRate(source.SimulatedEntityId) : 1f;
         var (windup, normalizedLeadIn) = NpcStrikeTiming.Plan(
             frames.Length > 0 ? frames[0] : 0, defaultWindup, req.CastTime,
             initialSpeed, motionCue: frames.Length > 0);
+        if (projectileFlyText is { } fly && prepared is { } swing && loggedProjectileStrikes.Add((req.IsAutoAttack ? swing.ActionId : req.ActionId, swing.TimelineId)))
+            log.Info($"Telegraph: {source.Name}'s " +
+                     (req.IsAutoAttack
+                         ? swing.ActionId != 0 ? $"auto-attack (borrowed action {swing.ActionId})" : $"auto-attack (timeline {swing.TimelineId})"
+                         : $"skill {req.ActionId}") +
+                     (frames.Length > 0
+                         ? $": strike at C011 f{frames[0]} (projectile), windup {windup:F2}s."
+                         : $": {(fly >= 0 ? $"C011 f{fly} outside frames {NpcStrikeTiming.FirstStrikeFrame}..{NpcStrikeTiming.LastStrikeFrame}" : "no C011")} (projectile), fixed windup {windup:F2}s."));
+        var release = (req.Style is NpcAttackStyle.Ranged or NpcAttackStyle.Magic ||
+            (req.IsAutoAttack && req.Style == NpcAttackStyle.Auto && frames.Length == 0))
+            ? animationController.PrepareRangedRelease(source, req.ActionId, req.IsAutoAttack)
+            : null;
+        float releaseAt = 0f;
+        if (release is { } shot)
+            (normalizedLeadIn, releaseAt) = NpcStrikeTiming.Release(shot.Impact, windup, normalizedLeadIn);
+
         source.State.AnimationLock = MathF.Max(source.State.AnimationLock, normalizedLeadIn + windup / (initialSpeed > 0f ? initialSpeed : 1f));
         var windupAnimationPlayed = false;
         var modelVfxActionId = 0u;
         var modelTimelineOwnsVfx = false;
-        if (normalizedLeadIn <= 0f)
+        if (release == null && normalizedLeadIn <= 0f)
             windupAnimationPlayed = TryPlayWindupAnimation(
                 source,
                 req, prepared,
@@ -193,6 +215,9 @@ public sealed class TelegraphSystem
             TargetIsPlayer = target.IsPlayer,
             Outcome = TelegraphOutcome.Pending,
             PreparedSwing = prepared,
+            ReleaseTimeline = release?.Timeline ?? 0,
+            ReleasePath = release?.Path,
+            ReleaseAt = releaseAt,
             WindupAnimationPlayed = windupAnimationPlayed,
             ModelVfxActionId = modelVfxActionId,
             ModelTimelineOwnsVfx = modelTimelineOwnsVfx,
@@ -233,6 +258,20 @@ public sealed class TelegraphSystem
             }
             UpdatePlayerThreat(t);
 
+            if (t.ReleasePath is { } releasePath)
+            {
+                t.ReleaseElapsed += dt;
+                if (t.ReleaseElapsed >= t.ReleaseAt)
+                {
+                    t.ReleasePath = null;
+                    t.WindupAnimationPlayed = animationController.PlayRangedRelease(t.Source,
+                        t.Request.TargetId <= uint.MaxValue ? (uint)t.Request.TargetId : 0,
+                        t.ReleaseTimeline, releasePath);
+                    t.ModelTimelineOwnsVfx = t.WindupAnimationPlayed &&
+                        animationController.HasReleaseVfx(releasePath);
+                }
+            }
+
             var windupDt = dt;
             if (!t.IsApproachActive)
             {
@@ -242,7 +281,7 @@ public sealed class TelegraphSystem
 
                 windupDt = MathF.Max(0f, t.LeadInElapsed - t.LeadInTotal);
                 t.LeadInElapsed = t.LeadInTotal;
-                if (!t.WindupAnimationPlayed)
+                if (t.ReleaseTimeline == 0 && !t.WindupAnimationPlayed)
                     t.WindupAnimationPlayed = TryPlayWindupAnimation(
                         t.Source,
                         t.Request, t.PreparedSwing,

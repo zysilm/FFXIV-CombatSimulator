@@ -49,6 +49,24 @@ public sealed class NpcTimelineVfxTrackProvider
         return strikeFrames.GetValueOrDefault(tmbPath) ?? Array.Empty<int>();
     }
 
+    private readonly Dictionary<string, int> flyTextFrames = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>The first enabled fly-text (C011) frame of the timeline, or -1.</summary>
+    internal int FlyTextFrame(string tmbPath)
+    {
+        GetTrack(tmbPath);
+        return flyTextFrames.TryGetValue(tmbPath, out var frame) ? frame : -1;
+    }
+
+    private readonly HashSet<string> projectileTimelines = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>Whether the timeline launches a caster-to-target flight (its strike is then its fly-text frame).</summary>
+    internal bool HasProjectile(string tmbPath)
+    {
+        GetTrack(tmbPath);
+        return projectileTimelines.Contains(tmbPath);
+    }
+
     private readonly Dictionary<string, NpcTimelineVfxRole> roleCache =
         new(StringComparer.OrdinalIgnoreCase);
 
@@ -94,7 +112,12 @@ public sealed class NpcTimelineVfxTrackProvider
                 if (size < 8 || size > data.Length - offset) { timing.Reject(); break; }
 
                 if (HasMagic(data, offset, "C011") && size == 20 && ReadInt32(data, offset + 12) == 1)
-                    timing.FlyText(ReadInt16(data, offset + 10));
+                {
+                    int flyFrame = ReadInt16(data, offset + 10);
+                    timing.FlyText(flyFrame);
+                    if (!flyTextFrames.TryGetValue(tmbPath, out var firstFly) || flyFrame < firstFly)
+                        flyTextFrames[tmbPath] = flyFrame;
+                }
 
                 var isVfx = HasMagic(data, offset, "C012");
                 var isAsyncVfx = HasMagic(data, offset, "C173");
@@ -108,7 +131,7 @@ public sealed class NpcTimelineVfxTrackProvider
                     if (path != null)
                     {
                         var role = ResolveRole(path);
-                        if ((role & NpcTimelineVfxRole.Projectile) != 0) timing.Reject();
+                        if ((role & NpcTimelineVfxRole.Projectile) != 0) timing.Projectile();
                         if ((role & NpcTimelineVfxRole.Attack) != 0) timing.Attack(frame);
                         if ((role & NpcTimelineVfxRole.Impact) != 0) timing.Impact(frame);
                         var lifetime = Math.Clamp(
@@ -129,6 +152,7 @@ public sealed class NpcTimelineVfxTrackProvider
             int[] frames = timing.Frame > 0 ? [timing.Frame] : timing.Contacts();
             if (frames.Length == 0 && !timing.Rejected) frames = NpcMotionCues.Resolve(tmbPath, data);
             if (frames.Length > 0) strikeFrames[tmbPath] = frames;
+            if (timing.IsProjectile) projectileTimelines.Add(tmbPath);
             log.Debug($"NPC strike timing: {tmbPath} frames=[{string.Join(",", frames)}]");
             if (events.Count == 0)
                 return Array.Empty<NpcTimelineVfxEvent>();

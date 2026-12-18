@@ -482,6 +482,11 @@ public unsafe partial class NpcSpawner : IDisposable
             var jobId = weaponUsesHumanJob
                 ? NpcWeaponClassifier.DetectJobFromPackedWeapon(mainHandWeapon)
                 : 0u;
+            // A bespoke NPC-only weapon takes the job of its model block (or none): say which.
+            if (weaponUsesHumanJob && NpcWeaponClassifier.DescribeNpcOnlyWeapon(mainHandWeapon) is { } npcOnly)
+                log.Info(npcOnly.JobId != 0
+                    ? $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; block {npcOnly.Block} → job {npcOnly.JobId} ({npcOnly.CatalogueModels} catalogue models in block), style={weaponStyle}"
+                    : $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; no single job for block {npcOnly.Block}; auto-attack only");
             // A bare-handed humanoid ENpc fights with its fists — pugilist/monk kit.
             if (jobId == 0 && mainHandWeapon == 0 && weaponUsesHumanJob)
                 jobId = NpcWeaponClassifier.MonkJobId;

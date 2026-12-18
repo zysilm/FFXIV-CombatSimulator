@@ -4,6 +4,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Numerics;
 using System.Runtime.InteropServices;
 using CombatSimulator.Npcs;
@@ -802,6 +803,7 @@ public unsafe class AnimationController : IDisposable
         skillEffects.Reset();
         pendingTargetVfx.Clear();
         pendingNpcTimelineVfx.Clear();
+        windupProjectiles.Clear();
         for (var i = trackedActorVfx.Count - 1; i >= 0; i--)
             RemoveTrackedActorVfxAt(i);
         trackedActorVfx.Clear();
@@ -867,6 +869,7 @@ public unsafe class AnimationController : IDisposable
 
         try
         {
+            DropWindupProjectiles(request);
             if (config.EnableCharacterVfx || config.EnableTargetVfx)
                 SpawnActionVfx(request);
         }
@@ -1439,6 +1442,17 @@ public unsafe class AnimationController : IDisposable
         }
     }
 
+    private string? LiteralTmbPath(ushort timelineId)
+    {
+        if (timelineId == 0)
+            return null;
+        var key = dataManager.GetExcelSheet<Lumina.Excel.Sheets.ActionTimeline>()?.GetRowOrDefault(timelineId)?.Key.ExtractText();
+        if (string.IsNullOrWhiteSpace(key) || key.Contains('['))
+            return null;
+        var path = $"chara/action/{key}.tmb";
+        return dataManager.FileExists(path) ? path : null;
+    }
+
     private void PlayMonsterRangedAttackTimeline(uint sourceEntityId)
     {
         if (monsterRangedAutoAttackTimeline == 0)
@@ -1533,12 +1547,19 @@ public unsafe class AnimationController : IDisposable
         ushort timelineId,
         uint sourceEntityId,
         uint targetEntityId,
-        bool followSwing = false)
+        bool followSwing = false,
+        NpcTimelineVfxRole? only = null)
     {
         var tmbPath = npcModelActionTimelines.ResolveTmbPath(modelCharaId, timelineId);
         if (tmbPath == null)
             return false;
 
+        return ScheduleNpcTimelineVfx(tmbPath, sourceEntityId, targetEntityId, followSwing, only);
+    }
+
+    private bool ScheduleNpcTimelineVfx(string tmbPath, uint sourceEntityId, uint targetEntityId,
+        bool followSwing = false, NpcTimelineVfxRole? only = null)
+    {
         var track = npcTimelineVfxTracks.GetTrack(tmbPath);
         if (track.Count == 0)
             return true;
@@ -1550,6 +1571,8 @@ public unsafe class AnimationController : IDisposable
 
         foreach (var timelineEvent in track)
         {
+            if (only is { } role && (timelineEvent.Role & role) == 0)
+                continue;
             if (!ShouldPlayNpcTimelineVfx(timelineEvent.Role))
                 continue;
 
@@ -1574,6 +1597,51 @@ public unsafe class AnimationController : IDisposable
         while (pendingNpcTimelineVfx.Count > 512)
             pendingNpcTimelineVfx.RemoveAt(0);
         return true;
+    }
+
+    // Projectiles a windup launched on the timeline's clock: caster address → the Action row whose
+    // swing it was and the projectile AVFX paths. That swing's VFX-only strike leaves them out.
+    private readonly Dictionary<nint, (uint ActionId, string[] Paths)> windupProjectiles = new();
+
+    /// <summary>
+    /// A windup that plays a real Action row's family timeline leaves the row's VFX to the strike — but a
+    /// projectile spawned at the strike would only leave the caster when it should land. Launch the
+    /// timeline's own projectile events at their frames instead (following the swing's speed), so the
+    /// flight ends at the fly-text frame the strike resolves on, and keep the strike from launching it again.
+    /// </summary>
+    private void LaunchWindupProjectiles(Character* caster, uint modelCharaId, NpcModelActionSelection modelAction,
+        uint sourceEntityId, uint targetEntityId)
+    {
+        var tmbPath = npcModelActionTimelines.ResolveTmbPath(modelCharaId, modelAction.TimelineId);
+        if (tmbPath == null || !npcTimelineVfxTracks.HasProjectile(tmbPath))
+            return;
+
+        var paths = new List<string>();
+        foreach (var timelineEvent in npcTimelineVfxTracks.GetTrack(tmbPath))
+            if ((timelineEvent.Role & NpcTimelineVfxRole.Projectile) != 0 &&
+                !paths.Contains(timelineEvent.Path, StringComparer.OrdinalIgnoreCase))
+                paths.Add(timelineEvent.Path);
+        if (paths.Count == 0)
+            return;
+
+        windupProjectiles[(nint)caster] = (modelAction.ActionId, paths.ToArray());
+        ScheduleNpcTimelineVfx(modelCharaId, modelAction.TimelineId, sourceEntityId, targetEntityId,
+            followSwing: true, only: NpcTimelineVfxRole.Projectile);
+    }
+
+    /// <summary>The strike of a swing that launched its own projectile: the same AVFX does not fly again.</summary>
+    private void DropWindupProjectiles(ActionEffectRequest request)
+    {
+        if (windupProjectiles.Count == 0 || request.IsSourcePlayer)
+            return;
+        var (casterAddr, _) = ResolveActorAddress(request.SourceEntityId, false);
+        if (casterAddr == 0 || !windupProjectiles.Remove(casterAddr, out var launched) ||
+            launched.ActionId != request.ActionId)
+            return;
+
+        bool Keep(string path) => !launched.Paths.Contains(path, StringComparer.OrdinalIgnoreCase);
+        request.CasterVfxPaths = request.CasterVfxPaths.Where(Keep).ToList();
+        request.TargetVfxPaths = request.TargetVfxPaths.Where(Keep).ToList();
     }
 
     private bool ShouldPlayNpcTimelineVfx(NpcTimelineVfxRole role)
@@ -2204,6 +2272,33 @@ public unsafe class AnimationController : IDisposable
             out _);
     }
 
+    internal (ushort Timeline, string Path, float Impact)? PrepareRangedRelease(SimulatedNpc npc, uint actionId, bool auto)
+    {
+        var caster = FindCharacter(npc.SimulatedEntityId, false);
+        if (caster == null || !NpcWeaponClassifier.IsHumanSkeleton(caster)) return null;
+        if (auto && NpcWeaponClassifier.DetectFromCharacter(caster) != NpcAttackStyle.Ranged) return null;
+        ushort timeline = auto ? ResolveActionTimelineKey("battle/auto_attack_shot1") : PreferredWindup(actionId);
+        if (timeline == 0) return null;
+        var key = dataManager.GetExcelSheet<ActionTimeline>()?.GetRowOrDefault(timeline)?.Key.ExtractText();
+        if (string.IsNullOrEmpty(key) || key.Contains("[SKL_ID]", StringComparison.Ordinal)) return null;
+        var path = $"chara/action/{key}.tmb";
+        var frames = npcTimelineVfxTracks.StrikeFrames(path);
+        if (frames.Length != 1 && !auto) return null;
+        return (timeline, path, frames.Length == 1 ? frames[0] / 30f : .6f);
+    }
+
+    internal bool HasReleaseVfx(string path) => npcTimelineVfxTracks.GetTrack(path).Count > 0;
+
+    internal bool PlayRangedRelease(SimulatedNpc npc, uint target, ushort timeline, string path)
+    {
+        var caster = FindCharacter(npc.SimulatedEntityId, false);
+        if (caster == null) return false;
+        emotePlayer.PlayOneShot(caster, timeline, target);
+        if (HasReleaseVfx(path))
+            ScheduleNpcTimelineVfx(path, npc.SimulatedEntityId, target);
+        return true;
+    }
+
     private ushort PreferredWindup(uint actionId)
     {
         var action = dataManager.GetExcelSheet<Lumina.Excel.Sheets.Action>()
@@ -2224,15 +2319,22 @@ public unsafe class AnimationController : IDisposable
         return swingRates[entityId] = actor == null ? 1f : NpcStrikeTiming.Rate(actor->Timeline.OverallSpeed);
     }
 
-    internal NpcModelActionSelection PrepareWindup(SimulatedNpc npc, uint actionId, out int[] frames)
+    /// <param name="projectileFlyText">For a timeline that launches a projectile, its fly-text (C011) frame
+    /// (-1 when it has none); null otherwise. Only for the log line that names where the strike came from.</param>
+    internal NpcModelActionSelection PrepareWindup(SimulatedNpc npc, uint actionId, out int[] frames, out int? projectileFlyText)
     {
         frames = Array.Empty<int>();
+        projectileFlyText = null;
         var actor = FindCharacter(npc.SimulatedEntityId, isPlayer: false);
         if (actor == null || actor->ModelContainer.ModelCharaId <= 0) return default;
         var model = (uint)actor->ModelContainer.ModelCharaId;
         var selection = SelectWindup(model, actionId);
         if (selection.TimelineId != 0 && npcModelActionTimelines.ResolveTmbPath(model, selection.TimelineId) is { } path)
+        {
             frames = npcTimelineVfxTracks.StrikeFrames(path);
+            if (npcTimelineVfxTracks.HasProjectile(path))
+                projectileFlyText = npcTimelineVfxTracks.FlyTextFrame(path);
+        }
         return selection;
     }
 
@@ -2253,6 +2355,7 @@ public unsafe class AnimationController : IDisposable
         modelTimelineOwnsVfx = false;
         var casterPtr = FindCharacter(npc.SimulatedEntityId, isPlayer: false);
         if (casterPtr == null) return false;
+        windupProjectiles.Remove((nint)casterPtr);
 
         var modelCharaId = casterPtr->ModelContainer.ModelCharaId;
         if (modelCharaId > 0)
@@ -2269,6 +2372,11 @@ public unsafe class AnimationController : IDisposable
                         modelAction.TimelineId,
                         npc.SimulatedEntityId,
                         targetEntityId, followSwing: true);
+                }
+                else
+                {
+                    LaunchWindupProjectiles(casterPtr, (uint)modelCharaId, modelAction,
+                        npc.SimulatedEntityId, targetEntityId);
                 }
                 return true;
             }
