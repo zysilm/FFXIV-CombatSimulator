@@ -60,7 +60,6 @@ public interface IEnemyAttackSettings
     float ActionWindupSeconds { get; }
     bool ActionEnemyWindupSwing { get; }
     bool EnemyMonsterRealSkills { get; }
-    bool EnemyTelegraphRealShapes { get; }
     float GuardLateTolerance { get; }
 }
 

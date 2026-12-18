@@ -30,6 +30,8 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
     public const float PlayerTriggeredEngageDelay = 0.5f;
 
     private readonly Func<nint, bool> isExternallyControlled;
+    // Where an enemy winding up an attack faces (TelegraphSystem.TryGetWindupAim); while it has one it stands still.
+    private readonly Func<uint, Vector3?> windupAim;
     // Enemies the crowd has set running, with the look to clear when they stop.
     private readonly Dictionary<nint, ActorVisualState> movingNpcs = new();
     private readonly HashSet<nint> passiveEnemyAddresses = new();
@@ -56,11 +58,13 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         IPluginLog log,
         Action<List<Vector3>>? collectPartyPositions,
         Func<nint, bool>? isExternallyControlled = null,
-        Func<uint, bool>? isTelegraphBusy = null)
+        Func<uint, bool>? isTelegraphBusy = null,
+        Func<uint, Vector3?>? windupAim = null)
         : base(combatEngine, world, attackSink, config, log, isTelegraphBusy)
     {
         this.collectPartyPositions = collectPartyPositions;
         this.isExternallyControlled = isExternallyControlled ?? (_ => false);
+        this.windupAim = windupAim ?? (_ => null);
         stepSink = new EnemyStepSink(this);
 
         combatEngine.OnSimulationStarted += ScheduleAutoEngage;
@@ -620,6 +624,12 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
                 npc.WalkPace = true;
             }
         }
+        else if (fighting && windupAim(npc.SimulatedEntityId) != null)
+        {
+            // Winding up an attack: it stands where its area was snapshotted until the strike, so the drawn
+            // area stays where the hit is judged (TelegraphSystem.TryGetWindupAim). Reach is looked at again after.
+            npc.ReachTarget = reachTarget;
+        }
         else if (fighting && target is { IsAlive: true })
         {
             var targetPos = combatEngine.GetSimulatedEntityPosition(target);
@@ -694,7 +704,9 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
             else
             {
                 StopApproachMoveAnim(npc);
-                if (combatEngine.GetNpcTarget(npc) is { IsAlive: true } target)
+                if (windupAim(npc.SimulatedEntityId) is { } aim)
+                    ForceRotateToward(npc, aim, deltaTime);
+                else if (combatEngine.GetNpcTarget(npc) is { IsAlive: true } target)
                     ForceRotateToward(npc, combatEngine.GetSimulatedEntityPosition(target), deltaTime);
             }
         }
@@ -815,9 +827,10 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         var targetPos = combatEngine.GetSimulatedEntityPosition(simulatedTarget);
         var distToTarget = CrowdGap(npc, simulatedTarget, npcPos, targetPos);
 
-        // The crowd pass faces the enemies it moves; one standing off the mesh faces its target here.
+        // The crowd pass faces the enemies it moves; one standing off the mesh faces its target here
+        // (winding up: where the target stood when its area was snapshotted).
         if (!npc.CrowdDriven)
-            ForceRotateToward(npc, targetPos, deltaTime);
+            ForceRotateToward(npc, windupAim(npc.SimulatedEntityId) ?? targetPos, deltaTime);
 
         // Out of reach: the crowd is walking it in.
         if (distToTarget > ReachNow(npc))
@@ -864,16 +877,15 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
 
     /// <summary>
     /// Cast time actually used. Generated kits keep <see cref="NpcSkill.CastTime"/> at 0 (a cast
-    /// with nothing on screen was 3 silent seconds); with real-shape telegraphs on, a skill that has a
-    /// drawable area gets its real cast back as a dodgeable windup. Skills with no area stay instant.
+    /// with nothing on screen was 3 silent seconds); a skill that has a drawable area gets its real cast
+    /// back as a dodgeable windup. Skills with no area stay instant.
     /// </summary>
     // Real casts longer than this are shortened to it.
     private const float EnemyMaxCastSeconds = 5f;
 
     private float EffectiveCastTime(NpcSkill skill)
     {
-        if (skill.CastTime > 0f || skill.NativeCastTime <= 0f ||
-            !config.EnemyTelegraphRealShapes)
+        if (skill.CastTime > 0f || skill.NativeCastTime <= 0f)
             return skill.CastTime;
 
         var data = combatEngine.GetActionData(skill.ActionId);

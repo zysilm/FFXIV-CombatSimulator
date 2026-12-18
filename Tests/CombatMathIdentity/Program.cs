@@ -272,7 +272,6 @@ sealed class FakeSettings(OrigConfig c) : ICombatAiSettings
     public bool EnableNpcTargetPlayer => true;
     public float ActionEnemyAttackSpeed => c.ActionEnemyAttackSpeed;
     public float NpcSkillRateLimit => 5f;
-    public bool EnemyTelegraphRealShapes => true;
     public bool EnableNpcScale => c.EnableNpcScale;
     public float NpcScale => c.NpcScale;
     public float NpcAttackRangeScale => c.NpcAttackRangeScale;

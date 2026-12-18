@@ -13,8 +13,8 @@ namespace CombatSimulator.Gui;
 
 /// <summary>
 /// Draws every live enemy attack area (<see cref="EnemyAreaMarkers"/>) in its real shape —
-/// circle, cone, rectangle or donut — projected onto the ground the same way
-/// <see cref="TelegraphOverlay"/> projects its circles. A translucent fill grows from the origin
+/// circle, cone, rectangle or donut — projected onto the ground through the game's world-to-screen.
+/// It is the only drawing of enemy attacks. A translucent fill grows from the origin
 /// with the cast/windup progress over the full outline, so the zone reads as "filling up". The
 /// outline is the exact area the hit test uses.
 /// </summary>
@@ -44,9 +44,9 @@ public sealed class EnemyAreaOverlay
         var drawList = ImGui.GetBackgroundDrawList();
         foreach (var m in list)
         {
-            // Single-target strike circles are the legacy telegraph, still governed by its own
-            // "Show telegraph circles" switch; only real areas are always drawn.
-            if (!m.Shape.IsArea && !config.ShowTelegraphs)
+            // Ranged/magic single-target circles and melee swings (as frequent as auto-attacks) follow
+            // "Show telegraph circles"; skill and borrowed areas are always drawn.
+            if ((!m.Shape.IsArea || m.Shape.IsSwing) && !config.ShowTelegraphs)
                 continue;
             DrawMarker(drawList, m);
         }

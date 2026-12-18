@@ -2296,7 +2296,8 @@ public partial class MainWindow : IDisposable
             config.ShowTelegraphs = showTele;
             config.Save();
         }
-        HelpMarker("Draw ground danger zones under enemy attacks.");
+        HelpMarker("Also draw the small areas of ordinary enemy attacks: melee swings and single-target circles.\n" +
+                   "Skill areas are always drawn.");
 
         var osu = config.OsuCircleEnabled;
         if (ImGui.Checkbox("Show parry circle", ref osu))

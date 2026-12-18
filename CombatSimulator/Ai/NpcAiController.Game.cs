@@ -28,7 +28,8 @@ public unsafe partial class NpcAiController
         NpcCorpseFootIkSolver footIkSolver,
         Action<List<Vector3>>? collectPartyPositions,
         Func<nint, bool>? isExternallyControlled = null,
-        Func<uint, bool>? isTelegraphBusy = null)
+        Func<uint, bool>? isTelegraphBusy = null,
+        Func<uint, Vector3?>? windupAim = null)
         : this(
             combatEngine,
             new GameCombatWorld(Core.Services.ObjectTable, null, animationController, movementBlockHook, footIkSolver),
@@ -37,7 +38,8 @@ public unsafe partial class NpcAiController
             log,
             collectPartyPositions,
             isExternallyControlled,
-            isTelegraphBusy)
+            isTelegraphBusy,
+            windupAim)
     {
     }
 }

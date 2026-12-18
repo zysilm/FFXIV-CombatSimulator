@@ -7,8 +7,8 @@ using Dalamud.Bindings.ImGui;
 
 namespace CombatSimulator.Gui;
 
-// Enemy skills (what enemies use, how it is telegraphed, how it resolves). Drawn inside the map
-// enemies section right after the humanoid kit size.
+// Enemy skills (what enemies use). Drawn inside the map enemies section right after the humanoid kit size.
+// Their areas are always drawn in their real shape by the plugin (no option).
 public partial class MainWindow
 {
     private void DrawEnemySkillsSection()
@@ -26,8 +26,6 @@ public partial class MainWindow
         }
     }
 
-    private static readonly string[] EnemyAreaMarkerLabels = { "Drawn outlines", "Classic circles" };
-
     private void DrawEnemySkillsContent()
     {
         ImGui.TextDisabled("Apply to enemies added after a change");
@@ -42,15 +40,5 @@ public partial class MainWindow
         }
         HelpMarker("Most real skills kept per monster (their own species' skills: area, cast, animation).\n" +
                    "Area skills are preferred, plus one single-target attack. 0 = monsters auto-attack only.");
-
-        var markers = config.EnemyTelegraphRealShapes ? 0 : 1;
-        ImGui.SetNextItemWidth(180f);
-        if (ImGui.Combo("Area markers##enemySkills", ref markers, EnemyAreaMarkerLabels, EnemyAreaMarkerLabels.Length))
-        {
-            config.EnemyTelegraphRealShapes = markers == 0;
-            config.Save();
-        }
-        HelpMarker("Drawn outlines: areas take their real shape (cone, line, donut, circle), drawn by the plugin.\n" +
-                   "Classic circles: every attack uses a simple circle. Real cast times only apply to real shapes.");
     }
 }

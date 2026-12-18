@@ -163,10 +163,9 @@ public partial class ActionDataProvider
         // from the file anymore; the virtual action model owns damage and MP pricing globally.
         ApplyDatabaseOverride(actionId, data);
 
-        // Area details the shape alone can't carry: the omen's cone angle and the donut hole.
-        ResolveConeAngle(action, data);
-        if (data.Shape == AoeShape.Donut)
-            data.InnerRadius = data.Radius * CastTypeMapping.DonutInnerFraction;
+        // Area details the shape alone can't carry, as the game's ground marker draws them: the omen's cone
+        // angle and donut hole, the rectangle's width.
+        ResolveOmenDetails(action, data);
 
         // Combat potency is not reliably exposed by the client sheets. Use the action-game
         // model for both MP price and damage potency after geometry overrides are applied.
@@ -270,23 +269,36 @@ public partial class ActionDataProvider
     }
 
     /// <summary>
-    /// The Omen sheet names the ground marker the game draws under a cast (e.g. gl_fan090_1bf).
-    /// The name carries the cone's full angle, which the Action sheet itself does not.
+    /// The Omen sheet names the ground marker the game draws under a cast (gl_fan090_1bf, gl_sircle_2010bf,
+    /// general02f). Its name carries the cone's full angle and the donut's two radii, which the Action sheet
+    /// does not (<see cref="CastTypeMapping.Details"/>). An enemy row that has to make one up says so once (the
+    /// row is cached); player rows have no omens and are not logged.
     /// </summary>
-    private void ResolveConeAngle(Action action, ActionData data)
+    private void ResolveOmenDetails(Action action, ActionData data)
     {
+        string? omen = null;
         try
         {
-            var name = action.Omen.ValueNullable?.Path.ExtractText();
-            if (string.IsNullOrWhiteSpace(name))
-                return;
-
-            data.ConeAngleDeg = CastTypeMapping.ParseConeAngleDeg(name);
+            omen = action.Omen.ValueNullable?.Path.ExtractText();
         }
         catch (Exception ex)
         {
-            log.Warning(ex, $"[VFX] Failed to read the cone angle for action {data.ActionId}");
+            log.Warning(ex, $"[Area] Failed to read the omen of action {data.ActionId}");
         }
+
+        var details = CastTypeMapping.Details(data.Shape, data.Radius, data.Width, omen);
+        data.ConeAngleDeg = details.ConeAngleDeg;
+        data.InnerRadius = details.InnerRadius;
+        data.Width = details.Width;
+        if (details.Fallback != null && !data.IsPlayerAction && data.Radius > 0f)
+            log.Info($"[Area] Action {data.ActionId} '{data.Name}' ({data.Shape}, r{data.Radius:0.#}): no game data for the " +
+                     $"{details.Fallback}; using the default.");
+        if (!data.IsPlayerAction && CastTypeMapping.OmenKind(omen) is { } drawn && !SameKind(drawn, data.Shape))
+            log.Info($"[Area] Action {data.ActionId} '{data.Name}': omen '{omen}' draws a {drawn}, CastType {data.CastType} " +
+                     $"resolves a {data.Shape}; the CastType decides the hit.");
+
+        static bool SameKind(AoeShape drawn, AoeShape shape)
+            => drawn == shape || (drawn == AoeShape.Circle && shape is AoeShape.CircleSelf or AoeShape.GroundCircle);
     }
 
     /// <summary>

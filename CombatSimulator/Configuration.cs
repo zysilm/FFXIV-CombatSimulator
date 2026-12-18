@@ -628,6 +628,9 @@ public partial class Configuration : IPluginConfiguration
         // Enemy skills' "Game omens" area markers and "Outline over omen", removed (2026-12-13, user's decision: the
         // game's omen never lined up with the area). A saved Game omens choice keeps real shapes, i.e. Drawn outlines.
         "EnemyNativeOmenVfx", "EnemyAreaOverlayWithOmen",
+        // Enemy skills' "Area markers" (Drawn outlines / Classic circles), removed (2026-12-18, user's decision): drawn
+        // outlines are the only behaviour; a saved Classic circles is ignored.
+        "EnemyTelegraphRealShapes",
         // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
         "GuidedCollapse",
         // Ragdoll pages, simplified 2026-11 (values fixed in RagdollTuning or the ON side of a switch).

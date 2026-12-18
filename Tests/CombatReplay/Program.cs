@@ -162,7 +162,6 @@ sealed record Settings : ICombatAiSettings
     public bool EnableNpcTargetPlayer { get; init; } = true;
     public float ActionEnemyAttackSpeed { get; init; } = 1.6f;
     public float NpcSkillRateLimit { get; init; } = 5f;
-    public bool EnemyTelegraphRealShapes { get; init; } = true;
     public bool EnableNpcScale { get; init; } = true;
     public float NpcScale { get; init; } = 0.99f;
     public float NpcAttackRangeScale { get; init; } = 1f;

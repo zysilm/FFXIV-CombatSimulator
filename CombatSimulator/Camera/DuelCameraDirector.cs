@@ -660,7 +660,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
                 if (guarded.Add(t)) Beat(DuelBeat.Guard);
             }
             else if (!t.Resolved && t.IsApproachActive && !t.Request.IsAutoAttack &&
-                     (t.WindupTotal >= BigWindup || t.Radius >= BigRadius) &&
+                     (t.WindupTotal >= BigWindup || (t.Shape.IsArea && !t.Shape.IsSwing && t.Shape.Radius >= BigRadius)) &&
                      t.WindupTotal - t.WindupElapsed <= ThreatLead && threatened.Add(t))
             {
                 Beat(DuelBeat.Threat);

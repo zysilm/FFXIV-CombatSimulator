@@ -21,19 +21,19 @@ public enum TelegraphOutcome
 }
 
 /// <summary>
-/// A live enemy attack telegraph: a danger circle snapshotted at the target's position
-/// when committed. The osu-style approach circle reads off <see cref="Progress"/> and the
-/// grace state. The enemy's real attack (swing + impact sound + hit-reaction) only fires at
-/// the strike moment via <see cref="CombatEngine.ProcessNpcAction"/>, so it stays in sync
-/// with the circle closing. Guard is double-sided: a press lands if the guard window is active
-/// at the strike (early tolerance) or within the post-strike grace (late tolerance).
+/// A live enemy attack telegraph: the attack's area snapshotted when committed (<see cref="Shape"/>). The
+/// osu-style approach circle reads off <see cref="Progress"/> and the grace state. The enemy's real attack
+/// (swing + impact sound + hit-reaction) only fires at the strike moment via
+/// <see cref="CombatEngine.ProcessNpcAction"/>, so it stays in sync with the circle closing. Guard is
+/// double-sided: a press lands if the guard window is active at the strike (early tolerance) or within the
+/// post-strike grace (late tolerance).
 /// </summary>
 public sealed class ActiveTelegraph
 {
     public SimulatedNpc Source = null!;
     public NpcAttackRequest Request;
-    public Vector3 AnchorPos;
-    public float Radius;
+    /// <summary>Where the target stood at the snapshot: the enemy faces it, and stands still, until the strike.</summary>
+    public Vector3 AimPoint;
     public float LeadInTotal;
     public float LeadInElapsed;
     public float WindupTotal;
@@ -56,9 +56,8 @@ public sealed class ActiveTelegraph
     public bool InGrace;
     public float GraceRemaining;
     public float GraceTotal;
-    /// <summary>Real-shape snapshot (only when real-shape telegraphs are on); see <see cref="TelegraphShape"/>.</summary>
+    /// <summary>The area drawn and judged, snapshotted at commit; see <see cref="TelegraphShape"/>.</summary>
     public TelegraphShape Shape;
-    public bool HasShape;
     /// <summary>
     /// Action row the area came from: the request's own, or — for an auto-attack that
     /// borrowed an area row's animation — that row (<see cref="EnemyAttackArea.Source"/>).
@@ -74,12 +73,14 @@ public sealed class ActiveTelegraph
 
 /// <summary>
 /// Owns active enemy telegraphs: windup → strike (with a late-guard grace) → recovery.
-/// The hit is tested against the target's live position; hits reuse CombatEngine.ProcessNpcAction
-/// so the full attack (swing, impact sound, hit-reaction, flytext) plays at the strike.
+/// The area is the snapshot taken at commit, drawn as it is; the enemy faces where the target stood then and
+/// does not walk until the strike (<see cref="TryGetWindupAim"/>), so the drawn area, the swing and the hit
+/// agree and stepping out of the drawn area dodges. Who is hit is tested against the live positions in that
+/// fixed area; hits reuse CombatEngine.ProcessNpcAction so the full attack (swing, impact sound,
+/// hit-reaction, flytext) plays at the strike.
 /// </summary>
 public sealed class TelegraphSystem
 {
-    private const float MeleeStrikeRadius = 2.5f;
     private const float RecoveryDuration = 0.3f;
 
     private readonly CombatEngine combatEngine;
@@ -158,36 +159,26 @@ public sealed class TelegraphSystem
                 castVfxPlayed = animationController.PlayNpcCastVfx(source, castData);
         }
 
-        // Real shape: snapshot the action's own area now (origin, facing, size), draw it, and hit
-        // against exactly it at the strike. Off ⇒ the legacy circle on the target below.
-        // An auto-attack that plays a borrowed area row's animation takes that row's area too.
-        var hasShape = false;
-        var shape = default(TelegraphShape);
-        var areaActionId = req.ActionId;
-
-        if (config.EnemyTelegraphRealShapes)
-        {
-            shape = SnapshotShape(combatEngine, source, req, target, prepared?.ActionId ?? 0, out areaActionId);
-            hasShape = true;
-            if (req.IsAutoAttack && shape.IsArea && loggedBorrowedAreas.Add(areaActionId))
-                log.Info($"Telegraph: {source.Name}'s auto-attack takes the area of borrowed action {areaActionId} " +
-                         $"({shape.Kind} r{shape.Radius:F1} w{shape.Width:F1} {float.RadiansToDegrees(shape.HalfAngleRad * 2f):F0}°, " +
-                         $"windup {windup:F2}s).");
-        }
+        // Snapshot the attack's area now (origin, facing, size), draw it, and hit against exactly it at
+        // the strike. An auto-attack that plays a borrowed area row's animation takes that row's area; a
+        // melee swing with no area sweeps a frontal cone; ranged/magic single-target hits the target alone.
+        var shape = SnapshotShape(combatEngine, source, req, target, prepared?.ActionId ?? 0, out var areaActionId);
+        if (req.IsAutoAttack && shape.IsArea && !shape.IsSwing && loggedBorrowedAreas.Add(areaActionId))
+            log.Info($"Telegraph: {source.Name}'s auto-attack takes the area of borrowed action {areaActionId} " +
+                     $"({shape.Kind} r{shape.Radius:F1} w{shape.Width:F1} {float.RadiansToDegrees(shape.HalfAngleRad * 2f):F0}°, " +
+                     $"windup {windup:F2}s).");
 
         // The enemy's real swing fires at the strike (when the circle closes), so it stays
         // synced with the telegraph and keeps its impact sound/reaction.
         var telegraph = new ActiveTelegraph
         {
             Shape = shape,
-            HasShape = hasShape,
             AreaActionId = areaActionId,
             Frames = frames,
             Burst = frames.Length > 1 ? new NpcStrikeBudget(frames.Length) : null,
             Source = source,
             Request = req,
-            AnchorPos = combatEngine.GetSimulatedEntityPosition(target),
-            Radius = req.Radius > 0 ? req.Radius : MeleeStrikeRadius,
+            AimPoint = combatEngine.GetSimulatedEntityPosition(target),
             LeadInTotal = normalizedLeadIn,
             LeadInElapsed = 0f,
             WindupTotal = MathF.Max(0.01f, windup),
@@ -205,11 +196,8 @@ public sealed class TelegraphSystem
     }
 
     private void AddMarker(ActiveTelegraph t)
-    {
-        if (t.HasShape)
-            t.MarkerId = markers.Add(t.Source.SimulatedEntityId, t.AreaActionId,
-                t.Shape, t.LeadInTotal + t.WindupTotal, telegraph: t);
-    }
+        => t.MarkerId = markers.Add(t.Source.SimulatedEntityId, t.AreaActionId,
+            t.Shape, t.LeadInTotal + t.WindupTotal, telegraph: t);
 
     public void Tick(float dt)
     {
@@ -315,22 +303,19 @@ public sealed class TelegraphSystem
         }
     }
 
+    /// <summary>Whether the target stands in the snapshotted area (its centre point, as before).</summary>
     private bool IsInside(ActiveTelegraph t, SimulatedEntityState target)
-    {
-        var pos = combatEngine.GetSimulatedEntityPosition(target);
-        return t.HasShape
-            ? t.Shape.Contains(pos)
-            : CombatGeometry.IsInsideCircle(t.AnchorPos, pos, t.Radius);
-    }
+        => t.Shape.Contains(combatEngine.GetSimulatedEntityPosition(target));
 
-    /// <summary>Real-shape areas resolve everyone standing in them, not just the primary.</summary>
-    private static bool HasArea(ActiveTelegraph t) => EnemyAttackArea.HitArea(t.HasShape, t.Shape) != null;
+    /// <summary>Areas (skills, borrowed rows, melee swings) resolve everyone standing in them, not just the primary.</summary>
+    private static bool HasArea(ActiveTelegraph t) => EnemyAttackArea.HitArea(t.Shape) != null;
 
     /// <summary>
     /// Snapshot the area of an enemy attack against <paramref name="target"/> (<see cref="EnemyAttackArea"/>):
     /// a skill's own row, or for an auto-attack the area row whose animation it borrowed
-    /// (<paramref name="borrowedActionId"/>, the attack pool's ActionId); anything else is the circle on the
-    /// target. <paramref name="areaActionId"/> is the row the area came from (logged once per borrowed row).
+    /// (<paramref name="borrowedActionId"/>, the attack pool's ActionId); otherwise a melee swing's frontal cone
+    /// or, ranged/magic, the circle on the target. <paramref name="areaActionId"/> is the row the area came from
+    /// (logged once per borrowed row).
     /// </summary>
     public static TelegraphShape SnapshotShape(
         CombatEngine engine, SimulatedNpc source, in NpcAttackRequest req, SimulatedEntityState target,
@@ -347,7 +332,26 @@ public sealed class TelegraphSystem
             engine.GetSimulatedEntityPosition(source.State),
             source.HitboxRadius,
             engine.GetSimulatedEntityPosition(target),
-            MeleeStrikeRadius);
+            EnemyAttackArea.IsMeleeSwing(req.Style, source.Behavior.AutoAttackStyle),
+            source.Behavior.AutoAttackRange);
+    }
+
+    /// <summary>
+    /// The point an enemy winding up an attack faces: where its target stood at the snapshot, so the swing
+    /// goes where the area was drawn. While this is true the enemy also stands still (the AI gives it no
+    /// walking goal); it is false once the strike has resolved.
+    /// </summary>
+    public bool TryGetWindupAim(uint npcSimId, out Vector3 aim)
+    {
+        foreach (var t in active)
+        {
+            if (t.Resolved || t.Source.SimulatedEntityId != npcSimId)
+                continue;
+            aim = t.AimPoint;
+            return true;
+        }
+        aim = default;
+        return false;
     }
 
     private static ActionArea? AreaOf(ActionData? data)
@@ -361,14 +365,14 @@ public sealed class TelegraphSystem
             suppressCastVfx: t.CastVfxPlayed,
             modelVfxActionId: t.ModelVfxActionId,
             modelTimelineOwnsVfx: t.ModelTimelineOwnsVfx,
-            area: EnemyAttackArea.HitArea(t.HasShape, t.Shape),
+            area: EnemyAttackArea.HitArea(t.Shape),
             excludeTargetId: excludeTargetId, burst: t.Burst);
 
     private void DoGuard(ActiveTelegraph t)
     {
         playerPerfectGuard();
-        // The guard protects the player, not the whole party: companions still standing in a
-        // real area take the hit (the full swing then plays through the strike).
+        // The guard protects the player, not the whole party: companions still standing in the
+        // area (a melee swing's included) take the hit (the full swing then plays through the strike).
         var struckOthers = HasArea(t) && ResolveStrike(t, t.Request.TargetId).Success;
         if (!t.WindupAnimationPlayed && !struckOthers)
             PlayWhiffSwing(t);

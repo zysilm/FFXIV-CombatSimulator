@@ -170,7 +170,10 @@ internal sealed class CombatModule
             addr => devExperimental.ControlsNpc(addr) || enemyControlController.ControlsNpc(addr),
             // Don't commit a new attack while this enemy already has a live telegraph (fixes the
             // double-swing where the old 0.6s animation lock expired mid-animation).
-            telegraphSystem.IsBusy);
+            telegraphSystem.IsBusy,
+            // Winding up, an enemy faces where its area was aimed and stands still, so the drawn area,
+            // the swing and the hit agree.
+            id => telegraphSystem.TryGetWindupAim(id, out var aim) ? aim : null);
         npcAiController.Crowd = crowdMover;
         companionManager.Crowd = crowdMover;
         npcSpawner.Navmesh = vnavmeshIpc;

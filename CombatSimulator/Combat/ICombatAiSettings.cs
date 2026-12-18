@@ -23,7 +23,6 @@ public interface ICombatAiSettings : ICombatRosterSettings
     bool EnableNpcTargetPlayer { get; }
     float ActionEnemyAttackSpeed { get; }
     float NpcSkillRateLimit { get; }
-    bool EnemyTelegraphRealShapes { get; }
     bool EnableNpcScale { get; }
     float NpcScale { get; }
     float NpcAttackRangeScale { get; }

@@ -3,6 +3,7 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
+using System.Text.RegularExpressions;
 
 namespace CombatSimulator.Simulation;
 
@@ -40,13 +41,19 @@ public enum AoeShape
 /// per-encounter data we do not have.</item>
 /// </list>
 /// </summary>
-public static class CastTypeMapping
+public static partial class CastTypeMapping
 {
-    /// <summary>Default full cone angle when the omen name does not say (matches the old fixed 90°).</summary>
+    /// <summary>
+    /// Full cone angle when nothing says: a cone row without a fan omen (the game draws no marker for it and
+    /// keeps the angle on the server). 90° is the commonest fan omen on monster cones.
+    /// </summary>
     public const float DefaultConeAngleDeg = 90f;
 
-    /// <summary>The sheet has no donut inner radius; this fraction of the outer radius stands in.</summary>
+    /// <summary>Donut hole as a fraction of the outer radius when the omen names no radii.</summary>
     public const float DonutInnerFraction = 0.4f;
+
+    /// <summary>Rectangle width when the row has no XAxisModifier (the old fixed 4 m).</summary>
+    public const float DefaultLineWidth = 4f;
 
     public static AoeShape Map(byte castType, float range, bool canTargetHostile) => castType switch
     {
@@ -73,21 +80,97 @@ public static class CastTypeMapping
     public static bool IsCharge(byte castType) => castType == 8;
 
     /// <summary>
-    /// Full cone angle from an omen name such as <c>gl_fan090_1bf</c> / <c>er_gl_fan120_1bf</c>.
-    /// Measured omen angles: 30, 60, 90, 120, 135, 150, 180, 270.
+    /// Full cone angle the omen draws, from its name: <c>gl_fan090_1bf</c>, <c>er_gl_fan120_1bf</c>, <c>m0070_fan180_0h</c>,
+    /// <c>x6d3_b1_fan240_p1</c>, <c>gl_fan270_0100af</c>. Null when the name carries no fan angle.
     /// </summary>
-    public static float ParseConeAngleDeg(string? omenPath)
+    public static float? ParseConeAngleDeg(string? omenPath)
     {
         if (string.IsNullOrEmpty(omenPath))
-            return DefaultConeAngleDeg;
-
-        var idx = omenPath.IndexOf("fan", StringComparison.OrdinalIgnoreCase);
-        if (idx < 0 || idx + 6 > omenPath.Length)
-            return DefaultConeAngleDeg;
-
-        var digits = omenPath.AsSpan(idx + 3, 3);
-        if (!int.TryParse(digits, out var deg) || deg < 10 || deg > 360)
-            return DefaultConeAngleDeg;
+            return null;
+        var m = FanAngle().Match(omenPath);
+        if (!m.Success || !int.TryParse(m.Groups[1].ValueSpan, out var deg) || deg < 10 || deg > 360)
+            return null;
         return deg;
     }
+
+    /// <summary>
+    /// Donut hole as a fraction of the outer radius, from the omen's name. A donut omen is one texture scaled by
+    /// EffectRange whose name gives its two radii: <c>gl_sircle_2010bf</c> (20 / 10 → 0.5, on r20 rows),
+    /// <c>gl_sircle_6005at1</c> (60 / 5, r60), <c>gl_sircle_1203bf</c> (12 / 3, r12), <c>er_sicle_4010_n1</c>,
+    /// <c>gl_circle4006_o0g</c>, <c>m0237_don3010_o0m1</c>, <c>m0830_donut50_7_dark_01k1</c> (50 / 7). Null otherwise.
+    /// </summary>
+    public static float? ParseDonutInnerFraction(string? omenPath)
+    {
+        if (string.IsNullOrEmpty(omenPath))
+            return null;
+        var m = DonutRadii().Match(omenPath);
+        if (!m.Success)
+            m = DonutRadiiSplit().Match(omenPath);
+        if (!m.Success || !int.TryParse(m.Groups[1].ValueSpan, out var outer) || !int.TryParse(m.Groups[2].ValueSpan, out var inner))
+            return null;
+        return outer > 0 && inner > 0 && inner < outer ? (float)inner / outer : null;
+    }
+
+    /// <summary>
+    /// What an omen's name says the area is, to cross-check the CastType: a fan → cone, donut radii → donut,
+    /// <c>general02…</c> → rectangle, <c>general_1…</c> → circle; null for a bespoke omen.
+    /// </summary>
+    public static AoeShape? OmenKind(string? omenPath)
+    {
+        if (string.IsNullOrEmpty(omenPath))
+            return null;
+        if (ParseDonutInnerFraction(omenPath) != null)
+            return AoeShape.Donut;
+        if (ParseConeAngleDeg(omenPath) != null)
+            return AoeShape.Cone;
+        if (omenPath.Contains("general02", StringComparison.OrdinalIgnoreCase))
+            return AoeShape.Line;
+        if (omenPath.Contains("general_1", StringComparison.OrdinalIgnoreCase))
+            return AoeShape.Circle;
+        return null;
+    }
+
+    /// <summary>
+    /// The area details an Action row's columns leave open, as the game draws them: the cone angle and the donut
+    /// hole from the row's omen, the rectangle width from XAxisModifier (<paramref name="width"/>). Where nothing
+    /// says, the defaults above stand in and <see cref="OmenDetails.Fallback"/> names what was made up (the caller
+    /// logs it once per row).
+    /// </summary>
+    public static OmenDetails Details(AoeShape shape, float radius, float width, string? omenPath)
+    {
+        switch (shape)
+        {
+            case AoeShape.Cone:
+                return ParseConeAngleDeg(omenPath) is { } angle
+                    ? new OmenDetails(angle, 0f, width, null)
+                    : new OmenDetails(DefaultConeAngleDeg, 0f, width,
+                        $"cone angle {DefaultConeAngleDeg:0} deg (omen '{omenPath}' has no fan angle)");
+            case AoeShape.Donut:
+                return ParseDonutInnerFraction(omenPath) is { } fraction
+                    ? new OmenDetails(DefaultConeAngleDeg, radius * fraction, width, null)
+                    : new OmenDetails(DefaultConeAngleDeg, radius * DonutInnerFraction, width,
+                        $"donut hole {DonutInnerFraction:0.0#} x radius (omen '{omenPath}' names no radii)");
+            case AoeShape.Line:
+                return width > 0f
+                    ? new OmenDetails(DefaultConeAngleDeg, 0f, width, null)
+                    : new OmenDetails(DefaultConeAngleDeg, 0f, DefaultLineWidth, $"width {DefaultLineWidth:0} m (XAxisModifier 0)");
+            default:
+                return new OmenDetails(DefaultConeAngleDeg, 0f, width, null);
+        }
+    }
+
+    [GeneratedRegex(@"fan_?(\d{2,3})(?!\d)", RegexOptions.IgnoreCase)]
+    private static partial Regex FanAngle();
+
+    [GeneratedRegex(@"(?:sircle|sicle|circle|don)_?(\d{2})(\d{2})(?!\d)", RegexOptions.IgnoreCase)]
+    private static partial Regex DonutRadii();
+
+    [GeneratedRegex(@"donut(\d{1,3})_(\d{1,3})(?!\d)", RegexOptions.IgnoreCase)]
+    private static partial Regex DonutRadiiSplit();
 }
+
+/// <summary>
+/// An Action row's area details (<see cref="CastTypeMapping.Details"/>): full cone angle (degrees), donut hole
+/// radius, rectangle width, and what was made up for lack of data (null when nothing was).
+/// </summary>
+public readonly record struct OmenDetails(float ConeAngleDeg, float InnerRadius, float Width, string? Fallback);

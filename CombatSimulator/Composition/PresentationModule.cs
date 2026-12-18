@@ -33,7 +33,6 @@ internal sealed class PresentationModule
     private CombatLogWindow combatLogWindow = null!;
     private RagdollDebugOverlay ragdollDebugOverlay = null!;
     private CombatLinkOverlay combatLinkOverlay = null!;
-    private TelegraphOverlay telegraphOverlay = null!;
     private EnemyAreaOverlay enemyAreaOverlay = null!;
     private OsuParryOverlay osuParryOverlay = null!;
     private ReticleOverlay reticleOverlay = null!;
@@ -137,7 +136,6 @@ internal sealed class PresentationModule
         combatLogWindow = new CombatLogWindow(combatEngine);
         ragdollDebugOverlay = new RagdollDebugOverlay(ragdollController, dismembermentController, mainWindow, config, gameGui, clientState);
         combatLinkOverlay = new CombatLinkOverlay(npcSelector, combatEngine, boneTransformService, gameGui, config);
-        telegraphOverlay = new TelegraphOverlay(telegraphSystem, gameGui, config);
         hpBarOverlay.ExternalCast = npc =>
             telegraphSystem.TryGetCast(npc.SimulatedEntityId, out var castActionId, out var castProgress)
                 ? (actionDataProvider.GetActionData(castActionId)?.Name ?? "Casting", castProgress)
@@ -220,9 +218,8 @@ internal sealed class PresentationModule
             if (config.ShowCombatLinkArcs)
                 combatLinkOverlay.Draw();
 
-            if (config.ShowTelegraphs)
-                telegraphOverlay.Draw();
-            // Real-shape enemy areas (any mode); empty unless an enemy-skill option registered one.
+            // Enemy attack areas, the only drawing of enemy attacks (single-target circles and melee swings follow
+            // "Show telegraph circles" inside).
             enemyAreaOverlay.Draw();
 
             osuParryOverlay.Draw();

@@ -34,6 +34,33 @@ public readonly record struct TelegraphShape(
     /// <summary>True when the shape came from a real area (not the single-target fallback circle).</summary>
     public bool IsArea { get; init; }
 
+    /// <summary>
+    /// A melee swing's frontal area (<see cref="Swing"/>): a real area (everyone in it is struck), drawn like the
+    /// single-target circles it replaced (only with the telegraph circles switched on).
+    /// </summary>
+    public bool IsSwing { get; init; }
+
+    /// <summary>Full angle of a melee swing's frontal cone: the commonest frontal-cleave omen (gl_fan090).</summary>
+    public const float SwingAngleDeg = 90f;
+
+    /// <summary>
+    /// A melee swing (auto-attack or single-target melee skill): a <see cref="SwingAngleDeg"/> cone from the
+    /// caster aimed at the target, reaching <paramref name="reach"/> past the caster's hitbox edge plus a
+    /// standard body (<see cref="SwingBodyRadius"/>) — the auto-attack range measured between bodies, as the game
+    /// measures it. It always reaches the target as it stands at the snapshot.
+    /// </summary>
+    public static TelegraphShape Swing(Vector3 caster, float casterHitbox, Vector3 target, float reach)
+    {
+        var dx = target.X - caster.X;
+        var dz = target.Z - caster.Z;
+        var radius = MathF.Max(MathF.Max(0f, casterHitbox) + MathF.Max(0f, reach) + SwingBodyRadius, MathF.Sqrt(dx * dx + dz * dz));
+        return new TelegraphShape(TelegraphKind.Cone, caster, YawToward(caster, target), radius, 0f, 0f,
+            float.DegreesToRadians(SwingAngleDeg) * 0.5f) { IsArea = true, IsSwing = true };
+    }
+
+    /// <summary>The hitbox radius of a player-sized body (the player's and companions' is 0.5).</summary>
+    public const float SwingBodyRadius = 0.5f;
+
     public Vector2 Forward2D => new(MathF.Sin(Rotation), MathF.Cos(Rotation));
 
     public bool Contains(Vector3 point)
@@ -64,7 +91,7 @@ public readonly record struct TelegraphShape(
         }
     }
 
-    public float HalfWidth => MathF.Max(Width > 0f ? Width : 4f, 0.5f) * 0.5f;
+    public float HalfWidth => MathF.Max(Width > 0f ? Width : CastTypeMapping.DefaultLineWidth, 0.5f) * 0.5f;
 
     /// <summary>Game yaw facing from <paramref name="from"/> to <paramref name="to"/> (0 when they coincide).</summary>
     public static float YawToward(Vector3 from, Vector3 to)

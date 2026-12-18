@@ -67,10 +67,34 @@ Check(CastTypeMapping.Map(6, 100, false) == AoeShape.Single && CastTypeMapping.M
 Check(CastTypeMapping.Map(2) == AoeShape.Circle, "context-free 2 keeps the aimed form");
 Check(CastTypeMapping.AddsCasterHitbox(3) && CastTypeMapping.AddsCasterHitbox(4) && CastTypeMapping.AddsCasterHitbox(5), "3/4/5 add hitbox");
 Check(!CastTypeMapping.AddsCasterHitbox(12) && !CastTypeMapping.AddsCasterHitbox(13) && !CastTypeMapping.AddsCasterHitbox(2), "12/13/2 do not");
+// ---- Omen details (CastTypeMapping.Details): what the game's ground marker draws ----
 Check(CastTypeMapping.ParseConeAngleDeg("gl_fan090_1bf") == 90, "fan090");
 Check(CastTypeMapping.ParseConeAngleDeg("er_gl_fan120_1bf") == 120, "er fan120");
-Check(CastTypeMapping.ParseConeAngleDeg("gl_fan270_1bf") == 270, "fan270");
-Check(CastTypeMapping.ParseConeAngleDeg("general_1bf") == 90 && CastTypeMapping.ParseConeAngleDeg(null) == 90 && CastTypeMapping.ParseConeAngleDeg("xfan") == 90, "fallback 90");
+Check(CastTypeMapping.ParseConeAngleDeg("gl_fan270_0100af") == 270, "fan270 with a trailing number");
+Check(CastTypeMapping.ParseConeAngleDeg("m0070_fan180_0h") == 180 && CastTypeMapping.ParseConeAngleDeg("x6d3_b1_fan240_p1") == 240, "family fans");
+Check(CastTypeMapping.ParseConeAngleDeg("gl_fan020_0f") == 20, "fan020");
+Check(CastTypeMapping.ParseConeAngleDeg("general_1bf") == null && CastTypeMapping.ParseConeAngleDeg(null) == null && CastTypeMapping.ParseConeAngleDeg("xfan") == null, "no fan angle");
+Check(CastTypeMapping.ParseDonutInnerFraction("gl_sircle_2010bf") == 0.5f, "sircle 20/10");
+Check(CastTypeMapping.ParseDonutInnerFraction("gl_sircle_6005at1") == 5f / 60f, "sircle 60/5");
+Check(CastTypeMapping.ParseDonutInnerFraction("er_sicle_4010_n1") == 0.25f && CastTypeMapping.ParseDonutInnerFraction("gl_circle4006_o0g") == 0.15f, "sicle / circle spellings");
+Check(CastTypeMapping.ParseDonutInnerFraction("m0237_don3010_o0m1") == 1f / 3f && CastTypeMapping.ParseDonutInnerFraction("m0830_donut50_7_dark_01k1") == 7f / 50f, "family donuts");
+Check(CastTypeMapping.ParseDonutInnerFraction("m0559donut_o0v") == null && CastTypeMapping.ParseDonutInnerFraction("general_1bf") == null && CastTypeMapping.ParseDonutInnerFraction("gl_circle_water01e1") == null, "no radii");
+Check(CastTypeMapping.OmenKind("gl_fan120_1bf") == AoeShape.Cone && CastTypeMapping.OmenKind("gl_sircle_3020bf") == AoeShape.Donut &&
+      CastTypeMapping.OmenKind("general02f") == AoeShape.Line && CastTypeMapping.OmenKind("er_general_1f") == AoeShape.Circle &&
+      CastTypeMapping.OmenKind("m0119_trap_01t") == null, "omen kinds");
+var fan120 = CastTypeMapping.Details(AoeShape.Cone, 8, 0, "gl_fan120_1bf");
+Check(fan120.ConeAngleDeg == 120 && fan120.Fallback == null, "cone angle from the omen");
+var bareCone = CastTypeMapping.Details(AoeShape.Cone, 8, 0, null);
+Check(bareCone.ConeAngleDeg == 90 && bareCone.Fallback != null, "cone without a fan omen: 90, reported");
+var ring2010 = CastTypeMapping.Details(AoeShape.Donut, 20, 0, "gl_sircle_2010bf");
+Check(ring2010.InnerRadius == 10 && ring2010.Fallback == null, "donut hole from the omen");
+var ring6005 = CastTypeMapping.Details(AoeShape.Donut, 60, 0, "gl_sircle_6005at1");
+Check(MathF.Abs(ring6005.InnerRadius - 5) < 1e-4f, "60/5 donut hole 5 m");
+var bareRing = CastTypeMapping.Details(AoeShape.Donut, 10, 0, "");
+Check(bareRing.InnerRadius == 4 && bareRing.Fallback != null, "donut without radii: 0.4 R, reported");
+Check(CastTypeMapping.Details(AoeShape.Line, 40, 8, "general02f") is { Width: 8, Fallback: null }, "rect width = XAxisModifier");
+Check(CastTypeMapping.Details(AoeShape.Line, 40, 0, "general02f") is { Width: 4, Fallback: not null }, "rect width 0: 4 m, reported");
+Check(CastTypeMapping.Details(AoeShape.CircleSelf, 6, 0, "general_1bf").Fallback == null, "circles need nothing");
 
 // ---- Geometry primitives ----
 var o = Vector3.Zero;
@@ -169,15 +193,16 @@ var moved = new Vector3(14, 0, 10);
 Check(!breath.Contains(moved), "moving out after snapshot dodges");
 
 // ---- Auto-attack that borrowed a family row: its area is the row's (EnemyAttackArea) ----
-// Rows as ActionDataProvider reads them (shape from CastType, cone angle from the omen, donut hole 0.4 R).
+// Rows as ActionDataProvider reads them (shape from CastType, cone angle and donut hole from the omen).
 var foulBreath = new ActionArea(AoeShape.Cone, 3, 6, 0, 90, 0);
 var realmShaker = new ActionArea(AoeShape.CircleSelf, 5, 6, 0, 90, 0);
 var silkscreen = new ActionArea(AoeShape.Line, 4, 15, 4, 90, 0);
 var aimedCircle = new ActionArea(AoeShape.Circle, 2, 5, 0, 90, 0);
 var ring = new ActionArea(AoeShape.Donut, 10, 10, 0, 90, 4);
-var swing = new ActionArea(AoeShape.Single, 1, 0, 0, 90, 0);
-TelegraphShape Auto(ActionArea? borrowed) =>
-    EnemyAttackArea.Snapshot(EnemyAttackArea.Source(true, null, borrowed), 0f, caster, hb, tgt, 2.5f);
+var singleRow = new ActionArea(AoeShape.Single, 1, 0, 0, 90, 0);
+const float autoRange = 3f;   // the sheet's melee auto-attack range (886 monster "attack" rows: Range 3)
+TelegraphShape Auto(ActionArea? borrowed, bool melee = true) =>
+    EnemyAttackArea.Snapshot(EnemyAttackArea.Source(true, null, borrowed), 0f, caster, hb, tgt, melee, autoRange);
 // Borrowed area row → the same shape a real skill with that row gets (one path: TelegraphShape.Build).
 var autoBreath = Auto(foulBreath);
 Check(autoBreath == breath, "borrowed cone = the skill's cone (caster-anchored, aimed at the target, hitbox added)");
@@ -186,36 +211,79 @@ Check(Auto(silkscreen) == silk, "borrowed rect from the caster toward the target
 Check(Auto(aimedCircle) == fire2, "borrowed aimed circle sits on the target");
 Check(Auto(ring) == donut, "borrowed donut on the caster");
 // The hit resolves against exactly that area: an ally beside the target inside the cone is struck, one behind the caster is not.
-Check(EnemyAttackArea.HitArea(true, autoBreath) is { } hitArea && hitArea == autoBreath, "hit uses the drawn area");
+Check(EnemyAttackArea.HitArea(autoBreath) is { } hitArea && hitArea == autoBreath, "hit uses the drawn area");
 var allyInside = new Vector3(11, 0, 15);
 var allyBehind = new Vector3(10, 0, 7);
 Check(autoBreath.Contains(allyInside) && !autoBreath.Contains(allyBehind), "allies in the area are hit, others not");
-// Single-target row, family timeline without a row (ActionId 0 → no data), plain auto → the 2.5 m circle on the target.
-foreach (var (what, borrowed) in new (string, ActionArea?)[] { ("single-target row", swing), ("no row", null) })
-{
-    var circle = Auto(borrowed);
-    Check(!circle.IsArea && circle.Kind == TelegraphKind.Circle && circle.Origin == tgt && circle.Radius == 2.5f, $"{what}: circle");
-    Check(EnemyAttackArea.HitArea(true, circle) == null, $"{what}: hits the primary only");
-}
 // An auto-attack never takes the request's skill row; a skill keeps its own row (borrowed ignored).
 Check(EnemyAttackArea.Source(true, foulBreath, null) == null, "auto ignores a skill row");
 Check(EnemyAttackArea.Source(false, silkscreen, foulBreath) == silkscreen, "skill keeps its own row");
-Check(EnemyAttackArea.Source(false, null, foulBreath) == null, "skill without data stays a circle");
+Check(EnemyAttackArea.Source(false, null, foulBreath) == null, "skill without data has no row area");
 // A sized single-target skill still becomes a caster circle (ProcessNpcAction's reading).
-var sized = EnemyAttackArea.Snapshot(swing, 4f, caster, hb, tgt, 2.5f);
-Check(sized.IsArea && sized.Origin == caster && sized.Radius == 4f, "request radius → caster circle");
-// Real shapes off: TelegraphSystem takes no snapshot (HasShape false) → no area, the legacy circle.
-Check(EnemyAttackArea.HitArea(false, autoBreath) == null, "real shapes off → circle, primary only");
+var sized = EnemyAttackArea.Snapshot(singleRow, 4f, caster, hb, tgt, true, autoRange);
+Check(sized.IsArea && !sized.IsSwing && sized.Origin == caster && sized.Radius == 4f, "request radius → caster circle");
 // Size limit: what the kit already caps (radius 15, length 20), plus rectangle width 15.
 Check(EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.CircleSelf, 5, 15, 0, 90, 0)), "15 m circle kept");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.CircleSelf, 2, 30, 0, 90, 0)), "30 m circle → circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.CircleSelf, 2, 30, 0, 90, 0)), "30 m circle not borrowed");
 Check(EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 12, 20, 6, 90, 0)), "20 x 6 line kept (Ultima Blow)");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)), "40 m wide sweep (m0934) → circle");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 4, 25, 4, 90, 0)), "25 m line → circle");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 8, 0, 8, 90, 0)), "charge → circle");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.GroundCircle, 7, 5, 0, 90, 0)), "ground circle → circle");
-Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Cone, 3, 0, 0, 90, 0)), "sizeless cone → circle");
-Check(!Auto(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)).IsArea, "oversized borrowed row draws the circle");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)), "40 m wide sweep (m0934) not borrowed");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 4, 25, 4, 90, 0)), "25 m line not borrowed");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Line, 8, 0, 8, 90, 0)), "charge not borrowed");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.GroundCircle, 7, 5, 0, 90, 0)), "ground circle not borrowed");
+Check(!EnemyAttackArea.IsBorrowable(new ActionArea(AoeShape.Cone, 3, 0, 0, 90, 0)), "sizeless cone not borrowed");
+Check(Auto(new ActionArea(AoeShape.Line, 12, 20, 40, 90, 0)).IsSwing, "oversized borrowed row: the melee swing");
+
+// ---- Melee swing: an attack with no area sweeps a frontal cone (TelegraphShape.Swing) ----
+// Single-target row, family timeline without a row (ActionId 0 → no data), plain auto-attack.
+foreach (var (what, borrowed) in new (string, ActionArea?)[] { ("single-target row", singleRow), ("no row", null) })
+{
+    var sw = Auto(borrowed);
+    Check(sw.IsArea && sw.IsSwing && sw.Kind == TelegraphKind.Cone && sw.Origin == caster, $"{what}: frontal cone from the caster");
+    Check(MathF.Abs(float.RadiansToDegrees(sw.HalfAngleRad * 2f) - TelegraphShape.SwingAngleDeg) < 1e-3f, $"{what}: 90°");
+    Check(MathF.Abs(sw.Radius - (hb + autoRange + 0.5f)) < 1e-5f, $"{what}: hitbox + auto range + a body (4.5 m)");
+    Check(EnemyAttackArea.HitArea(sw) == sw, $"{what}: hits everyone in it");
+}
+var meleeSwing = Auto(null);
+// Target 4 m in front (+Z). A companion beside the target (1.5 m to its side) is swept, one behind the enemy is not,
+// nor one far beside the enemy (outside the 90° cone), nor one past the reach.
+Check(meleeSwing.Contains(tgt), "the target is in its own swing");
+var besideTarget = new Vector3(11.5f, 0, 14);
+Check(meleeSwing.Contains(besideTarget), "companion beside the target is struck");
+Check(!meleeSwing.Contains(new Vector3(10, 0, 8)), "companion behind the enemy is not");
+Check(!meleeSwing.Contains(new Vector3(13.5f, 0, 10.5f)), "companion level with the enemy, to its side, is not");
+Check(!meleeSwing.Contains(new Vector3(10, 0, 14.6f)), "companion past the reach is not");
+// Ranged / magic single-target attacks stay single-target: the circle on the target, the target alone.
+foreach (var (what, style, auto) in new[] { ("ranged", NpcAttackStyle.Ranged, NpcAttackStyle.Ranged), ("magic", NpcAttackStyle.Magic, NpcAttackStyle.Melee), ("ranged enemy's auto", NpcAttackStyle.Auto, NpcAttackStyle.Ranged), ("caster's auto", NpcAttackStyle.Auto, NpcAttackStyle.Magic) })
+{
+    var oneTarget = Auto(null, EnemyAttackArea.IsMeleeSwing(style, auto));
+    Check(!oneTarget.IsArea && oneTarget.Kind == TelegraphKind.Circle && oneTarget.Origin == tgt && oneTarget.Radius == EnemyAttackArea.SingleTargetRadius, $"{what}: circle on the target");
+    Check(EnemyAttackArea.HitArea(oneTarget) == null, $"{what}: hits the primary only");
+}
+Check(EnemyAttackArea.IsMeleeSwing(NpcAttackStyle.Melee, NpcAttackStyle.Ranged) && EnemyAttackArea.IsMeleeSwing(NpcAttackStyle.Auto, NpcAttackStyle.Melee) &&
+      EnemyAttackArea.IsMeleeSwing(NpcAttackStyle.Auto, NpcAttackStyle.Auto), "melee styles swing");
+// A big enemy reaches further from its centre, by its hitbox; a target already further than that is still in it.
+var bigSwing = TelegraphShape.Swing(caster, 3f, tgt, autoRange);
+Check(bigSwing.Radius == 6.5f, "big enemy: 3 + 3 + 0.5");
+var farTarget = new Vector3(10, 0, 16);
+Check(TelegraphShape.Swing(caster, 0.5f, farTarget, autoRange).Contains(farTarget), "the swing always reaches the target it was aimed at");
+
+// ---- Strike and guard/dodge decisions use the same area ----
+// TelegraphSystem.IsInside is Shape.Contains on the target's position, the same call HitSettlement makes for
+// every candidate: the guarded/dodged/hit decision and who is struck cannot disagree.
+static string Outcome(TelegraphShape s, Vector3 target, bool guarding)
+    => !s.Contains(target) ? "dodged" : guarding ? "guarded" : "hit";
+static IEnumerable<string> Struck(TelegraphShape s, (string Name, Vector3 At)[] party, string? exclude)
+    => EnemyAttackArea.HitArea(s) is { } area
+        ? party.Where(p => p.Name != exclude && area.Contains(p.At)).Select(p => p.Name)
+        : party.Take(1).Where(p => p.Name != exclude && s.Contains(p.At)).Select(p => p.Name);
+var party = new[] { ("player", tgt), ("beside", besideTarget), ("behind", new Vector3(10, 0, 8)) };
+Check(Outcome(meleeSwing, tgt, guarding: false) == "hit" && Struck(meleeSwing, party, null).SequenceEqual(new[] { "player", "beside" }), "swing hits the player and the companion beside");
+Check(Outcome(meleeSwing, tgt, guarding: true) == "guarded" && Struck(meleeSwing, party, "player").SequenceEqual(new[] { "beside" }), "guarded: the companion beside is still hit");
+var stepped = new Vector3(14.5f, 0, 11);   // the player steps out sideways during the windup
+Check(Outcome(meleeSwing, stepped, guarding: true) == "dodged", "stepping out of the drawn swing dodges (guard not needed)");
+Check(Outcome(breath, stepped, guarding: false) == "dodged" && Outcome(breath, tgt, false) == "hit", "same rule for a skill cone");
+var rangedCircle = Auto(null, melee: false);
+Check(Struck(rangedCircle, party, null).SequenceEqual(new[] { "player" }), "ranged single: the target alone");
 
 // ---- HP phases ----
 var phased = new List<NpcSkill>
