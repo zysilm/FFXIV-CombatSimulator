@@ -46,6 +46,7 @@ public unsafe partial class NpcSpawner : IDisposable
     private uint nextEntityId = 0xF0000001;
 
     private const int MaxPendingFrames = 120;
+    private int opponentsInFight;
 
     public IReadOnlyList<SimulatedNpc> SpawnedNpcs => spawnedNpcs;
     public int PendingCount => pendingSpawns.Count + spawnQueue.Count;
@@ -153,6 +154,14 @@ public unsafe partial class NpcSpawner : IDisposable
     /// </summary>
     public void Tick()
     {
+        // Counted before the first is made: all of a battle are queued together, and each is sized for the whole fight.
+        if (!spawnQueue.IsEmpty)
+        {
+            opponentsInFight = PendingCount - PendingAllyCount;
+            foreach (var npc in spawnedNpcs)
+                if (npc.State.IsAlive) opponentsInFight++;
+        }
+
         while (spawnQueue.TryDequeue(out var request))
         {
             ProcessSpawnRequest(request);
@@ -503,7 +512,8 @@ public unsafe partial class NpcSpawner : IDisposable
             var npcTier = EnemyStrength.ResolveTier(request.Tier, request.BNpcBaseId);
             var behavior = actionProfileProvider.Create(npcName, jobId, weaponStyle, npcLevel, request.BNpcBaseId,
                 (uint)Math.Max(0, character->ModelContainer.ModelCharaId));
-            int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel, weaponUsesHumanJob && !request.Ally);
+            int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel, weaponUsesHumanJob && !request.Ally,
+                opponentsInFight);
             if (weaponStyle is NpcAttackStyle.Ranged or NpcAttackStyle.Magic || jobId != 0)
                 log.Info($"NPC weapon classify '{npcName}' from ENpcBase: packedMainHand=0x{mainHandWeapon:X} -> style={weaponStyle}, job={jobId}");
 

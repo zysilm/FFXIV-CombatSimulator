@@ -495,11 +495,11 @@ var cases = new (string, Action)[]
         Check(CombatBudgetModel.EnemyMaxHp(1, EnemyTier.Weak, true, 0.0001f) >= 1, "enemy HP floor");
         foreach (var ranged in new[] { false, true })
         {
-            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Boss, ranged) == 180_000, "a human boss has the player's HP");
-            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Elite, ranged) <= 180_000, "a human elite has no more than a human boss");
-            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Normal, ranged) == CombatBudgetModel.EnemyMaxHp(180_000, EnemyTier.Normal, ranged), "a normal human is unchanged");
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Boss, ranged, 4) == 180_000 && CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Boss, ranged, 2) == 360_000 && CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Boss, ranged, 1) == 540_000, "a human boss alone has three times the player's HP, one of a group its own");
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Elite, ranged, 1) <= 180_000, "a human elite has no more than a human boss");
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Normal, ranged, 1) == CombatBudgetModel.EnemyMaxHp(180_000, EnemyTier.Normal, ranged), "a normal human is unchanged");
         }
-        Check(CombatBudgetModel.HumanEnemyMaxHp(160_000, EnemyTier.Boss, false, 1e9f) == int.MaxValue, "human boss HP overflow");
+        Check(CombatBudgetModel.HumanEnemyMaxHp(160_000, EnemyTier.Boss, false, 1, 1e9f) == int.MaxValue, "human boss HP overflow");
     }),
 };
 

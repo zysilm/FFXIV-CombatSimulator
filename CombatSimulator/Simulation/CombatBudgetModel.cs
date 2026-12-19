@@ -178,13 +178,20 @@ public static class CombatBudgetModel
     }
 
     /// <summary>
-    /// Maximum HP of a human enemy: never more than the player's own. It attacks with a whole job kit, far more
-    /// often than a monster, so a long fight cannot be guarded through (2026-12-19, user decision). A boss has exactly
-    /// the player's HP, at range too; the other tiers keep theirs up to that. Damage is not changed.
+    /// A human boss's HP in times the player's, by how many opponents the fight has (2026-12-19, user decision):
+    /// one alone can be guarded against and died to two counters, several at once cannot and must fall fast.
     /// </summary>
-    public static int HumanEnemyMaxHp(float playerMaxHp, EnemyTier tier, bool ranged, float levelFactor = 1f)
+    public static float HumanBossHpShare(int opponents) => opponents switch { <= 1 => 3f, 2 => 2f, _ => 1f };
+
+    /// <summary>
+    /// Maximum HP of a human enemy. It attacks with a whole job kit, far more often than a monster, so a long fight
+    /// cannot be guarded through: a boss has <see cref="HumanBossHpShare"/> times the player's HP, at range too; the
+    /// other tiers keep theirs up to the player's own. Damage is not changed.
+    /// </summary>
+    public static int HumanEnemyMaxHp(float playerMaxHp, EnemyTier tier, bool ranged, int opponents, float levelFactor = 1f)
     {
-        var own = MathF.Max(1f, playerMaxHp) * MathF.Max(0.0001f, levelFactor);
+        var own = MathF.Max(1f, playerMaxHp) * MathF.Max(0.0001f, levelFactor)
+                  * (tier == EnemyTier.Boss ? HumanBossHpShare(opponents) : 1f);
         var cap = own >= int.MaxValue ? int.MaxValue : (int)MathF.Max(1f, MathF.Round(own));
         return tier == EnemyTier.Boss ? cap : Math.Min(cap, EnemyMaxHp(playerMaxHp, tier, ranged, levelFactor));
     }
