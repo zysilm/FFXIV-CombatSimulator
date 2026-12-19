@@ -177,11 +177,13 @@ internal static class GameData
         Check(kinds["Quest battle"].SequenceEqual(new[] { 185, 0, 20, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 25, 0, 68, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96 + 19 + 22, 0 }), "map kind counts");
+        Check(kinds["Masked Carnivale"].SequenceEqual(new[] { 0, 0, FieldDuties.Stages, 0 }) && kinds["Save the Queen"].SequenceEqual(new[] { 0, 0, FieldDuties.Queen, 0 }) &&
+            kinds["Variant Dungeon"].SequenceEqual(new[] { 0, 0, FieldDuties.Variants + FieldDuties.VariantRooms, 0 }), "map kind counts of the field duties");
 
         // Duty kind = the duty finder's ContentType (2 dungeon, 4 trial, 5 raid), never the id range.
         var finder = game.GetExcelSheet<ContentFinderCondition>()!.Where(c => c.ContentLinkType == 1 && c.Content.RowId != 0)
             .GroupBy(c => c.Content.RowId).ToDictionary(g => g.Key, g => g.First());
-        foreach (var d in DutyBattle.All.Concat(DutyBattle.Intermediate))
+        foreach (var d in DutyBattle.All.Concat(DutyBattle.Intermediate).Where(d => d.Type != DutyType.SaveTheQueen))
             Check(finder.TryGetValue(d.Instance, out var cfc) && cfc.ContentType.RowId == (uint)d.Type &&
                 cfc.TerritoryType.RowId == d.Zone, $"{d.Title}: content type {(uint)d.Type}");
         // Round 4 additions (instance, room; 0 = final): dungeon and raid rooms, four raid openings, and
@@ -219,6 +221,8 @@ internal static class GameData
 
         // The raids added from the full list: collision landing, ground around the spawn, bases.
         RaidBattles.Run(game, Map, Check, Actor);
+        // The Masked Carnivale, Save the Queen and the Variant dungeons.
+        FieldDuties.Run(game, Map, Check, Actor);
 
         // The filter reads the journal's own grouping.
         var sections = game.GetExcelSheet<JournalSection>()!;
@@ -251,7 +255,7 @@ internal static class GameData
         // literals; Japanese resolves every title and every character.
         BattleNames Names(Lumina.Data.Language l) => BattleNames.Build(QuestRosterMap.Profiles,
             game.GetExcelSheet<Quest>(l)!, game.GetExcelSheet<QuestBattle>(l)!, game.GetExcelSheet<ContentFinderCondition>(l)!,
-            game.GetExcelSheet<BNpcName>(l)!, game.GetExcelSheet<ENpcResident>(l)!);
+            game.GetExcelSheet<BNpcName>(l)!, game.GetExcelSheet<ENpcResident>(l)!, game.GetExcelSheet<Addon>(l)!);
         var english = Names(Lumina.Data.Language.English);
         var japanese = Names(Lumina.Data.Language.Japanese);
         // Every client language reads the same rows: all titles and characters come from the sheets.

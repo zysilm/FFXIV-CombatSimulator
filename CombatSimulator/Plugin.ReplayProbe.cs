@@ -182,7 +182,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var dutyCount = 0;
         foreach (var duty in DutyBattle.All)
         {
-            if (sheet.GetRowOrDefault(duty.Journal) is not { } entry ||
+            // No journal row (Journal 0): the Carnivale, Save the Queen and Variant entries have no opening to replay.
+            if (duty.Journal == 0 || sheet.GetRowOrDefault(duty.Journal) is not { } entry ||
                 entry.Cutscene[0].RowId != duty.Cut ||
                 instances.GetRowOrDefault(duty.Instance) is not { } instance ||
                 instance.Cutscene.RowId != duty.Cut) continue;

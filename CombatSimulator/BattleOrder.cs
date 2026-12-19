@@ -103,6 +103,10 @@ internal sealed class BattleOrder
         var finder = new Dictionary<uint, ContentFinderCondition>();
         foreach (var row in duties)
             if (row.ContentLinkType == 1 && row.Content.RowId != 0) finder.TryAdd(row.Content.RowId, row);
+        // Save the Queen: duty finder rows of ContentType 29 link to a PublicContent row (link type 3).
+        var publics = new Dictionary<uint, ContentFinderCondition>();
+        foreach (var row in duties)
+            if (row.ContentType.RowId == 29 && row.ContentLinkType == 3) publics.TryAdd(row.Content.RowId, row);
         var unlock = new Dictionary<uint, uint>();
         foreach (var q in quests)
             if (q.InstanceContentUnlock.RowId != 0 && q.Name.ExtractText().Length > 0 &&
@@ -115,12 +119,17 @@ internal sealed class BattleOrder
         {
             if (DutyBattle.Find(roster.Battle) is { } d)
             {
-                finder.TryGetValue(d.Instance, out var cfc);
+                // Save the Queen's duty finder row links to a PublicContent row (link 3, ContentType 29), not to an instance.
+                ContentFinderCondition cfc = default;
+                if (d.Type == DutyType.SaveTheQueen) publics.TryGetValue(d.ContentRow, out cfc);
+                else finder.TryGetValue(d.Instance, out cfc);
                 int room = RoomOrder(d);
-                // Duties unlocked together keep their duty finder order.
-                uint order = cfc.RowId == 0 ? d.Instance : cfc.SortKey;
+                // Duties unlocked together keep their duty finder order; the fights of one field operation their scene order.
+                uint order = cfc.RowId == 0 || d.Type == DutyType.SaveTheQueen ? d.Instance : cfc.SortKey;
                 Key key;
-                if (unlock.TryGetValue(d.Instance, out var by)) key = QuestKey(by, 1, roster.Battle, room) with { Owner = order };
+                // The Carnivale's stages are opened by a quest of their own expansion (DutyBattle.UnlockQuest).
+                var opener = d.Type == DutyType.SaveTheQueen ? 0 : unlock.TryGetValue(d.Instance, out var by) ? by : d.UnlockQuest;
+                if (opener != 0) key = QuestKey(opener, 1, roster.Battle, room) with { Owner = order };
                 else
                 {
                     var expansion = cfc.TerritoryType.ValueNullable?.ExVersion.RowId ?? 0;
@@ -128,7 +137,7 @@ internal sealed class BattleOrder
                     key = new(AtLevel(expansion, level), 1, level, int.MaxValue, order, room, roster.Battle);
                 }
                 storyKeys.Add((roster.Battle, key));
-                dutyKeys.Add((roster.Battle, (cfc.RowId == 0 ? int.MaxValue : cfc.SortKey, room, roster.Battle)));
+                dutyKeys.Add((roster.Battle, (cfc.RowId == 0 ? int.MaxValue : d.Type == DutyType.SaveTheQueen ? (int)d.Instance : cfc.SortKey, room, roster.Battle)));
                 continue;
             }
             var quest = QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id));

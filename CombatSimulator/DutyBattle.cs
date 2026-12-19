@@ -6,7 +6,9 @@ using System.Numerics;
 namespace CombatSimulator;
 
 // ContentFinderCondition.ContentType of the duty: the row ids the game uses.
-internal enum DutyType : byte { Dungeon = 2, Trial = 4, Raid = 5 }
+// Masked Carnivale stages (27) and Variant dungeons (30) are instance content like the others. Save the Queen (29)
+// is public content: its Instance is 50000 + PublicContent row * 100 + scene, a number of the simulator only (ContentRow).
+internal enum DutyType : byte { Dungeon = 2, Trial = 4, Raid = 5, Carnivale = 27, SaveTheQueen = 29, VariantDungeon = 30 }
 
 // InstanceContent and QuestBattle row IDs overlap. The high bit only belongs
 // to the simulator key. Never send it to the game or to Hyperborea.
@@ -46,8 +48,17 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
     // Set per list below and checked against ContentFinderCondition.ContentType by Tests/QuestBattle.
     internal DutyType Type { get; private init; }
     internal bool Dungeon => Type == DutyType.Dungeon;
+    // The quest that opens the duty where its territory does not say (Carnivale stages 26 to 32 stand in the first
+    // expansion's territory): the duty has that quest's expansion and is ordered after it.
+    internal uint UnlockQuest { get; private init; }
+    // The row the duty finder row links to: the instance, or the PublicContent row of Save the Queen.
+    internal uint ContentRow => Type == DutyType.SaveTheQueen ? (Instance - 50000) / 100 : Instance;
     // English kind word. Part of saved "[CutScene] <Kind> - <Title>" profile names, so never localized.
-    internal string Kind => Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" };
+    internal string Kind => Type switch
+    {
+        DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", DutyType.VariantDungeon => "Variant Dungeon",
+        DutyType.SaveTheQueen => "Save the Queen", DutyType.Carnivale => "Masked Carnivale", _ => "Raid",
+    };
     internal QuestRoster Roster => new(Key, RoomNumber == 0 ? Cut : 0, Title, Bosses, []);
 
     // One representative encounter per unique journal opening. Anchor is the
@@ -765,8 +776,224 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(19191, 14378, "Lindwurm", true)]),
     ];
 
+    // Masked Carnivale stages, Save the Queen fights and Variant dungeon bosses (2026-12-19). Landing points are checked on the
+    // game's collision files (Tests/QuestBattle/FieldDuties.cs), not on a navmesh.
+    // The Masked Carnivale: one arena (territory 796, centre 100/2/100) for all 32 stages. The stage's enemies are the
+    // briefing's list; counts are ours (the client data has none). UnlockQuest is the quest that opens the stage.
+    private static DutyBattle Stage(uint number, string name, uint unlockQuest, QuestActor[] enemies)
+        => new(35000 + number, 0, 796, 0, 0, $"Stage {number}: {name}", enemies, new Vector3(100f, 2f, 100f)) { UnlockQuest = unlockQuest };
+
+    // A Variant dungeon boss room. The title is final as the list shows it (no "Boss N:"); room 0 is the hidden last boss
+    // (the opening entry), rooms 1 to 5 the others, in list order.
+    private static DutyBattle VariantRoom(uint instance, uint number, string title, Vector3 point, QuestActor[] bosses)
+        => Openings[instance] with { RoomNumber = number, Anchor = 0, LayoutPoint = point, Bosses = bosses, Title = title };
+
+    private static DutyBattle[] Stages() =>
+    [
+        Stage(1, "All's Well That Starts Well", 68734,
+            [new(9661, 8076, "arena slime"), new(9661, 8076, "arena slime"), new(9662, 8077, "arena dullahan")]),
+        Stage(2, "Much Ado About Pudding", 68734,
+            [new(9665, 8079, "arena gelato"), new(9669, 8083, "arena flan"), new(9667, 8081, "arena licorice")]),
+        Stage(3, "Waiting for Golem", 68734,
+            [new(9684, 8084, "Zipacna", true)]),
+        Stage(4, "Gentlemen Prefer Swords", 68734,
+            [new(9685, 8087, "Kreios", true), new(9686, 8088, "arena beetle"), new(9686, 8088, "arena beetle")]),
+        Stage(5, "The Threepenny Turtles", 68734,
+            [new(9676, 8089, "brotherly gil turtle", true)]),
+        Stage(6, "Eye Society", 68734,
+            [new(9677, 8090, "arena catoblepas"), new(9984, 8091, "arena mandragora"), new(9984, 8091, "arena mandragora"), new(9678, 8092, "arena eye")]),
+        Stage(7, "A Chorus Slime", 68734,
+            [new(9990, 8095, "gladiatorial node", true), new(9990, 8095, "gladiatorial node", true), new(9987, 8094, "lava slime"), new(9987, 8094, "lava slime"), new(9987, 8094, "lava slime")]),
+        Stage(8, "Bomb-edy of Errors", 68734,
+            [new(9995, 8098, "arena Progenitrix", true), new(9994, 8097, "arena snoll"), new(9992, 8140, "arena cherry bomb"), new(9992, 8140, "arena cherry bomb")]),
+        Stage(9, "To Kill a Mockingslime", 68734,
+            [new(9261, 8099, "Guimauve", true), new(10006, 8083, "arena flan"), new(10006, 8083, "arena flan")]),
+        Stage(10, "A Little Knight Music", 68734,
+            [new(10007, 8100, "Crom Dubh", true)]),
+        Stage(11, "Some Like It Excruciatingly Hot", 68734,
+            [new(9981, 8101, "arena gas bomb"), new(9981, 8101, "arena gas bomb"), new(9981, 8101, "arena gas bomb"), new(9981, 8101, "arena gas bomb")]),
+        Stage(12, "The Plant-om of the Opera", 68734,
+            [new(10011, 8102, "Hydnora", true), new(10010, 8103, "arena roselet"), new(10010, 8103, "arena roselet"), new(10010, 8103, "arena roselet"), new(10010, 8103, "arena roselet")]),
+        Stage(13, "Beauty and a Beast", 68734,
+            [new(9976, 8107, "Carmilla", true), new(9975, 8106, "arena succubus")]),
+        Stage(14, "Blobs in the Woods", 68734,
+            [new(10013, 8108, "arena jam"), new(10013, 8108, "arena jam"), new(10013, 8108, "arena jam")]),
+        Stage(15, "The Me Nobody Nodes", 68734,
+            [new(9977, 8109, "bestial node", true), new(9978, 8110, "arena shabti"), new(9979, 8111, "arena serpent"), new(9979, 8111, "arena serpent")]),
+        Stage(16, "Sunset Bull-evard", 68734,
+            [new(9972, 8113, "Tikbalang", true), new(9970, 8112, "arena cyclops")]),
+        Stage(17, "The Sword of Music", 68734,
+            [new(10017, 8087, "Kreios", true), new(10015, 8114, "right claw"), new(10016, 8115, "left claw")]),
+        Stage(18, "Midsummer Night's Explosion", 68734,
+            [new(10020, 8116, "arena manticore"), new(10020, 8116, "arena manticore"), new(10022, 4916, "firesand keg"), new(10022, 4916, "firesand keg"), new(10022, 4916, "firesand keg")]),
+        Stage(19, "On a Clear Day You Can Smell Forever", 68734,
+            [new(10024, 8117, "Reflective Rebekkah", true), new(10025, 8118, "hot hip"), new(10025, 8118, "hot hip")]),
+        Stage(20, "Miss Typhon", 68734,
+            [new(10028, 3046, "Typhon", true), new(10029, 3047, "Ultros", true)]),
+        Stage(21, "Chimera on a Hot Tin Roof", 68734,
+            [new(10032, 8121, "Apademak", true)]),
+        Stage(22, "Here Comes the Boom", 68734,
+            [new(9982, 8123, "the Forefather", true), new(9980, 8122, "arena grenade"), new(9980, 8122, "arena grenade"), new(9980, 8122, "arena grenade")]),
+        Stage(23, "Behemoths and Broomsticks", 68734,
+            [new(10034, 8124, "kronprinz behemoth", true)]),
+        Stage(24, "Amazing Technicolor Pit Fiends", 68734,
+            [new(10041, 8125, "Epilogi", true), new(10037, 8127, "arena magus"), new(10037, 8127, "arena magus")]),
+        Stage(25, "Dirty Rotten Azulmagia", 68734,
+            [new(9856, 8129, "Azulmagia", true)]),
+        Stage(26, "Papa Mia", 69272,
+            [new(11352, 9231, "Papa Humbaba", true), new(11353, 9232, "thunderhead"), new(11353, 9232, "thunderhead")]),
+        Stage(27, "Lock up Your Snorters", 69272,
+            [new(11512, 3046, "Typhon", true)]),
+        Stage(28, "Dangerous When Dead", 69272,
+            [new(11474, 9233, "Durinn", true), new(11478, 9237, "undead warrior"), new(11478, 9237, "undead warrior")]),
+        Stage(29, "Red, Fraught, and Blue", 69272,
+            [new(11357, 9241, "shikigami of the undertow", true), new(11358, 9242, "right hand of the undertow"), new(11359, 9243, "left hand of the undertow")]),
+        Stage(30, "The Catch of the Siegfried", 69272,
+            [new(11372, 9245, "Siegfried", true), new(11373, 9245, "Siegfried"), new(11374, 9245, "Siegfried"), new(11375, 9245, "Siegfried")]),
+        Stage(31, "Anything Gogo's", 69529,
+            [new(12535, 9908, "Gogo, Master of Mimicry", true)]),
+        Stage(32, "A Golden Opportunity", 70313,
+            [new(16295, 12471, "Goldor", true), new(16300, 12472, "gilded crystal"), new(16297, 12475, "gilded golem"), new(16296, 12474, "gilded marionette"), new(16298, 12476, "gilded cyclops")]),
+    ];
+
+    // Save the Queen. Instance = 50000 + PublicContent row * 100 + scene (the scene numbers of the field operation's
+    // events); Zone = the field operation's territory (920 Southern Front, 975 Zadnor and the Dalriada) or the duty
+    // (936 Delubrum Reginae, 937 Savage).
+    private static DutyBattle[] Queen() =>
+    [
+        new(52701, 0, 920, 0, 0, "The Bozjan Southern Front - Kill It with Fire: Peerifool",
+            [new(11823, 9391, "Peerifool", true)], new Vector3(-90f, 18f, 700f)),
+        new(52702, 0, 920, 0, 0, "The Bozjan Southern Front - The Baying of the Hound(s): Canis Dirus",
+            [new(11878, 9394, "Canis Dirus", true)], new Vector3(154f, 14f, 785f)),
+        new(52703, 0, 920, 0, 0, "The Bozjan Southern Front - Vigil for the Lost: Vigilia",
+            [new(11709, 9396, "Vigilia", true)], new Vector3(451f, 4.09f, 830f)),
+        new(52704, 0, 920, 0, 0, "The Bozjan Southern Front - Aces High: Gabriel",
+            [new(11703, 9398, "Gabriel", true)], new Vector3(631f, 23f, 687f)),
+        new(52705, 0, 920, 0, 0, "The Bozjan Southern Front - The Shadow of Death's Hand: Akbaba",
+            [new(11687, 9400, "Akbaba", true)], new Vector3(825f, 15.15f, 640f)),
+        new(52706, 0, 920, 0, 0, "The Bozjan Southern Front - The Final Furlong: Spartoi",
+            [new(11707, 9405, "Spartoi", true)], new Vector3(644f, 56f, 228f)),
+        new(52707, 0, 920, 0, 0, "The Bozjan Southern Front - The Hunt for Red Choctober: Red Comet",
+            [new(11880, 9407, "Red Comet", true)], new Vector3(393f, 42f, 268f)),
+        new(52708, 0, 920, 0, 0, "The Bozjan Southern Front - Beast of Man: Lyon the Beast King",
+            [new(11917, 9409, "Lyon the Beast King", true)], new Vector3(211f, 36.02f, 380f)),
+        new(52710, 0, 920, 0, 0, "The Bozjan Southern Front - Patriot Games: Patriot",
+            [new(11796, 9417, "Patriot", true)], new Vector3(-240f, 38.9f, 414f)),
+        new(52712, 0, 920, 0, 0, "The Bozjan Southern Front - And the Flames Went Higher: Sartauvoir the Inferno",
+            [new(11886, 9384, "Sartauvoir the Inferno", true)], new Vector3(-15f, 6f, 145f)),
+        new(52713, 0, 920, 0, 0, "The Bozjan Southern Front - Metal Fox Chaos: Dáinsleif",
+            [new(11701, 9424, "Dáinsleif", true)], new Vector3(-234f, -0.18f, 262f)),
+        new(52715, 0, 920, 0, 0, "The Bozjan Southern Front - Where Strode the Behemoth: Chlevnik",
+            [new(11723, 9427, "Chlevnik", true)], new Vector3(231f, 2.52f, 95f)),
+        new(52741, 0, 920, 0, 0, "The Battle of Castrum Lacus Litore - Breaching the Front Gate: Brionac",
+            [new(11980, 9436, "Brionac", true), new(11987, 9439, "4th Legion helldiver", true)], new Vector3(80f, 230f, -180f)),
+        new(52742, 0, 920, 0, 0, "The Battle of Castrum Lacus Litore - Prisoner Rescue: Albeleo the Maleficent",
+            [new(12038, 9433, "Albeleo the Maleficent", true), new(12042, 9434, "Albeleo's Hrodvitnir"), new(12039, 9680, "Albeleo's Canis Dirus")], new Vector3(80f, 230.5f, -372f)),
+        new(52743, 0, 920, 0, 0, "The Battle of Castrum Lacus Litore - Adrammelech",
+            [new(11777, 9442, "Adrammelech", true)], new Vector3(80f, 240f, -606f)),
+        new(52744, 0, 920, 0, 0, "The Battle of Castrum Lacus Litore - Beasts of the IVth Legion: Dawon",
+            [new(11965, 9452, "Dawon", true), new(11968, 9455, "tamed beetle"), new(11968, 9455, "tamed beetle"), new(11970, 9457, "tamed manticore"), new(11969, 9456, "tamed coeurl")], new Vector3(80f, 254.5f, -809f)),
+        new(52745, 0, 920, 0, 0, "The Battle of Castrum Lacus Litore - Beasts of the IVth Legion: Lyon the Beast King",
+            [new(11963, 9409, "Lyon the Beast King", true)], new Vector3(80f, 254.5f, -839f)),
+        new(53001, 0, 936, 0, 0, "Delubrum Reginae - Trinity Seeker",
+            [new(12593, 9834, "trinity seeker", true)], new Vector3(0f, 8f, 279f)),
+        new(53002, 0, 936, 0, 0, "Delubrum Reginae - Dahu",
+            [new(12454, 9751, "dahu", true)], new Vector3(82f, 12f, 140f)),
+        new(53003, 0, 936, 0, 0, "Delubrum Reginae - Queen's Guard",
+            [new(12474, 9838, "queen's knight", true), new(12476, 9840, "queen's warrior", true), new(12479, 9843, "queen's soldier", true), new(12481, 9849, "queen's gunner", true)], new Vector3(244f, -86f, -160f)),
+        new(53004, 0, 936, 0, 0, "Delubrum Reginae - Bozjan Phantom",
+            [new(12460, 9755, "Bozjan phantom", true)], new Vector3(202f, -97f, -374f)),
+        new(53005, 0, 936, 0, 0, "Delubrum Reginae - Trinity Avowed",
+            [new(12508, 9853, "trinity avowed", true)], new Vector3(-272f, -182f, -78f)),
+        new(53006, 0, 936, 0, 0, "Delubrum Reginae - The Queen",
+            [new(12555, 9863, "the Queen", true)], new Vector3(-272f, -175f, -415f)),
+        new(53107, 0, 937, 0, 0, "Delubrum Reginae - Stygimoloch Warrior",
+            [new(12459, 9754, "stygimoloch warrior", true)], new Vector3(-160f, 30f, 80f)),
+        new(53319, 0, 975, 0, 0, "Zadnor - The Broken Blade: Hypertuned Dabog",
+            [new(12897, 9958, "Hypertuned Dabog", true)], new Vector3(250f, 305.3f, 710f)),
+        new(53320, 0, 975, 0, 0, "Zadnor - From Beyond the Grave: 4th-make Shemhazai",
+            [new(11829, 9931, "4th-make Shemhazai", true)], new Vector3(-60f, 303.52f, 800f)),
+        new(53321, 0, 975, 0, 0, "Zadnor - With Diremite and Main: Hedetet",
+            [new(12748, 9969, "Hedetet", true)], new Vector3(-220f, 282.36f, 530f)),
+        new(53323, 0, 975, 0, 0, "Zadnor - Head of the Snake: Menenius sas Lanatus",
+            [new(12740, 9695, "Menenius sas Lanatus", true)], new Vector3(-810f, 260.3f, 520f)),
+        new(53324, 0, 975, 0, 0, "Zadnor - There Would Be Blood: Hanbi",
+            [new(12698, 10064, "Hanbi", true)], new Vector3(-390f, 238.7f, 230f)),
+        new(53325, 0, 975, 0, 0, "Zadnor - Never Cry Wolf: Hrodvitnir",
+            [new(12700, 9941, "Hrodvitnir", true)], new Vector3(-830f, 250.3f, 190f)),
+        new(53326, 0, 975, 0, 0, "Zadnor - Time to Burn: 4th-make Belias",
+            [new(12744, 9930, "4th-make Belias", true)], new Vector3(-550f, 244.92f, 0f)),
+        new(53328, 0, 975, 0, 0, "Zadnor - Worn to a Shadow: alkonost",
+            [new(12752, 9973, "alkonost", true), new(12753, 9974, "alkonost's shadow")], new Vector3(-480f, 331.3f, -690f)),
+        new(53329, 0, 975, 0, 0, "Zadnor - A Familiar Face: 4th-make Hashmal",
+            [new(11730, 9693, "4th-make Hashmal", true)], new Vector3(330f, 300.3f, 390f)),
+        new(53330, 0, 975, 0, 0, "Zadnor - Looks to Die For: Ayida",
+            [new(12745, 9925, "Ayida", true)], new Vector3(-200f, 301.6f, -580f)),
+        new(53331, 0, 975, 0, 0, "Zadnor - Taking the Lyon's Share: Lyon the Beast King",
+            [new(12737, 9409, "Lyon the Beast King", true)], new Vector3(50f, 307.6f, -410f)),
+        new(53341, 0, 975, 0, 0, "The Dalriada - Breaching the Dalriada: Sartauvoir the Inferno",
+            [new(12880, 9384, "Sartauvoir the Inferno", true)], new Vector3(222f, 302f, -600f)),
+        new(53342, 0, 975, 0, 0, "The Dalriada - Breaching the Dalriada: 4th Legion blackburn",
+            [new(12991, 10212, "4th Legion blackburn", true), new(13000, 10207, "4th Legion augur"), new(13000, 10207, "4th Legion augur"), new(13003, 10204, "tamed alkonost", true)], new Vector3(222f, 302f, -672.5f)),
+        new(53343, 0, 975, 0, 0, "The Dalriada - 4th-make Cuchulainn",
+            [new(12715, 10004, "4th-make Cuchulainn", true)], new Vector3(650f, -398f, -187f)),
+        new(53345, 0, 975, 0, 0, "The Dalriada - Saunion and Dawon the Younger",
+            [new(12765, 10192, "saunion", true), new(12766, 10006, "Dawon the Younger", true)], new Vector3(650f, -403f, -640f)),
+        new(53346, 0, 975, 0, 0, "The Dalriada - Allagan Harrier: The Diablo Armament",
+            [new(12723, 10007, "the Diablo Armament", true)], new Vector3(-720f, -540f, -760f)),
+    ];
+
+    private static DutyBattle[] Variants() =>
+    [
+        new(36001, 0, 1069, 0, 0, "The Sil'dihn Subterrane - Thorne Knight",
+            [new(14615, 11419, "Thorne Knight", true)], new Vector3(289f, 24.5f, -214f)),
+        new(36002, 0, 1137, 0, 0, "Mount Rokkon - Tsukumogami: Enenra",
+            [new(16045, 12393, "Enenra", true)], new Vector3(900f, 90f, -900f)),
+        new(36003, 0, 1176, 0, 0, "Aloalo Island - Forgotten Figure: Loquloqui",
+            [new(16342, 12636, "Loquloqui", true)], new Vector3(950f, 100f, -860f)),
+        new(36004, 0, 1315, 0, 0, "The Merchant's Tale - Deadly Dandan",
+            [new(19151, 14475, "Deadly Dandan", true)], new Vector3(435f, -30f, 702f)),
+    ];
+
+    private static DutyBattle[] VariantRooms() =>
+    [
+        VariantRoom(36001, 1, "The Sil'dihn Subterrane - Geryon the Steer", new Vector3(-213f, -32f, 101f),
+            [new(14731, 11442, "Geryon the Steer", true)]),
+        VariantRoom(36001, 2, "The Sil'dihn Subterrane - Silkie", new Vector3(-335f, -29f, -151f),
+            [new(14831, 11369, "silkie", true)]),
+        VariantRoom(36001, 3, "The Sil'dihn Subterrane - Shadowcaster Zeless Gah", new Vector3(289f, 33f, -104f),
+            [new(14761, 11393, "Shadowcaster Zeless Gah", true)]),
+        VariantRoom(36001, 4, "The Sil'dihn Subterrane - Gladiator of Sil'dih", new Vector3(-35f, 21f, -251f),
+            [new(14751, 11387, "gladiator of Sil'dih", true)]),
+        VariantRoom(36002, 1, "Mount Rokkon - Yozakura the Fleeting", new Vector3(-775f, 41f, 21f),
+            [new(16091, 12325, "Yozakura the Fleeting", true), new(16092, 12326, "mirrored Yozakura")]),
+        VariantRoom(36002, 2, "Mount Rokkon - Mononoke: Moko the Restless", new Vector3(-700f, -20f, 540f),
+            [new(16257, 12357, "Moko the Restless", true)]),
+        VariantRoom(36002, 3, "Mount Rokkon - Mononoke: Gorai the Uncaged", new Vector3(741f, 91f, -190f),
+            [new(16220, 12373, "Gorai the Uncaged", true)]),
+        VariantRoom(36002, 4, "Mount Rokkon - Mononoke: Shishio", new Vector3(-40f, 360f, -300f),
+            [new(16192, 12428, "Shishio", true)]),
+        VariantRoom(36003, 2, "Aloalo Island - Soul of the South Seas: Ketuduke", new Vector3(-790f, 14f, -372f),
+            [new(16529, 12605, "Ketuduke", true), new(16534, 12531, "Zeal-blind Zozone")]),
+        VariantRoom(36003, 3, "Aloalo Island - Timeless Guardian: The Lala", new Vector3(135f, 182f, -854f),
+            [new(16441, 12639, "lala", true)]),
+        VariantRoom(36003, 4, "Aloalo Island - Long-lost Faerie: Statice", new Vector3(650f, 33f, -833f),
+            [new(16464, 12506, "Statice", true)]),
+        VariantRoom(36004, 1, "The Merchant's Tale - Genie of the Lamp", new Vector3(160f, -38f, 787f),
+            [new(18535, 14396, "Genie of the Lamp", true)]),
+        VariantRoom(36004, 2, "The Merchant's Tale - Rukhkh", new Vector3(5f, -50f, -530f),
+            [new(19157, 14377, "Rukhkh", true)]),
+        VariantRoom(36004, 3, "The Merchant's Tale - Pari of Plenty", new Vector3(-760f, -54f, -790f),
+            [new(19048, 14274, "Pari of Plenty", true)]),
+        VariantRoom(36004, 4, "The Merchant's Tale - Darya the Sea-maid", new Vector3(375f, -30f, 530f),
+            [new(19087, 14291, "Darya the Sea-maid", true)]),
+        VariantRoom(36004, 5, "The Merchant's Tale - Lone Swordmaster", new Vector3(170f, -16f, -801f),
+            [new(19218, 14323, "Lone Swordmaster", true)]),
+    ];
+
     private static DutyBattle[] Of(DutyType type, DutyBattle[] list) => Array.ConvertAll(list, d => d with { Type = type });
-    internal static readonly DutyBattle[] All = [.. Of(DutyType.Dungeon, Dungeons), .. Of(DutyType.Trial, Trials), .. Of(DutyType.Raid, Raids)];
+    internal static readonly DutyBattle[] All = [.. Of(DutyType.Dungeon, Dungeons), .. Of(DutyType.Trial, Trials), .. Of(DutyType.Raid, Raids),
+        .. Of(DutyType.Carnivale, Stages()), .. Of(DutyType.SaveTheQueen, Queen()), .. Of(DutyType.VariantDungeon, Variants())];
 
     private static readonly Dictionary<uint, DutyBattle> Openings = All.ToDictionary(d => d.Instance);
 
@@ -1165,6 +1392,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         Room(30163, 1, new(0f, 30f, -720f), [new(19871, 14778, "Shantotto the Demon", true)]),
         Room(30163, 2, new(0f, -450f, 390.2f), [new(19804, 14529, "Alexander Resurrected", true)]),
         Room(30163, 3, new(-820f, -900f, -820f), [new(19950, 14779, "Promathia", true)]),
+        // Variant dungeon rooms (titles final, see VariantRoom).
+        .. VariantRooms(),
     ];
 
     private static readonly Dictionary<uint, DutyBattle> ByKey = All.Concat(Intermediate).ToDictionary(d => d.Key);

@@ -20,10 +20,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
     private FightEntry? selectedFight;
     private static readonly string[] ChapterNames = ["All chapters", "A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
     // Quests are listed by journal group, so every choice can match something.
-    private static readonly string[] FightKindNames = [.. QuestCategory.Names, "Dungeon", "Trial", "Raid"];
+    // New kinds are only ever appended: the filter is an index.
+    private static readonly string[] FightKindNames = [.. QuestCategory.Names, "Dungeon", "Trial", "Raid", "Variant Dungeon", "Save the Queen", "Masked Carnivale"];
     private static int DutyKind(DutyBattle duty) => QuestCategory.Names.Length + duty.Type switch
     {
-        DutyType.Dungeon => 0, DutyType.Trial => 1, _ => 2,
+        DutyType.Dungeon => 0, DutyType.Trial => 1, DutyType.VariantDungeon => 3, DutyType.SaveTheQueen => 4, DutyType.Carnivale => 5, _ => 2,
     };
     private static string[]? chapters, fightKinds;
     private static BattleNames? battleNames;
@@ -35,7 +36,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
     private static BattleNames Names => battleNames ??= BattleNames.Build(QuestRosterMap.Profiles,
         Services.DataManager.GetExcelSheet<Quest>(), Services.DataManager.GetExcelSheet<QuestBattle>(),
         Services.DataManager.GetExcelSheet<ContentFinderCondition>(), Services.DataManager.GetExcelSheet<BNpcName>(),
-        Services.DataManager.GetExcelSheet<ENpcResident>());
+        Services.DataManager.GetExcelSheet<ENpcResident>(), Services.DataManager.GetExcelSheet<Addon>());
 
     private static BattleOrder Order => battleOrder ??= BattleOrder.Build(QuestRosterMap.Profiles,
         Services.DataManager.GetExcelSheet<Quest>(), Services.DataManager.GetExcelSheet<QuestBattle>(),
@@ -75,6 +76,9 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var kind = duty == null ? 2 : DutyKind(duty);
         var zone = FieldBattle.Find(PreBattle.QuestBattleOf(roster.Battle))?.EventZone ?? map?.Zone ?? 0;
         var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
+        // A Carnivale stage has the expansion of the quest that opens it (its arena is in the first expansion's territory).
+        if (duty is { UnlockQuest: not 0 } && Services.DataManager.GetExcelSheet<Quest>().GetRowOrDefault(duty.UnlockQuest) is { } opener)
+            expansion = opener.Expansion.RowId;
         // A quest belongs to its own expansion and journal group, wherever it is fought.
         var questId = QuestCategory.QuestOf(roster.Battle,
             id => Services.DataManager.GetExcelSheet<QuestBattle>().GetRowOrDefault(id));
@@ -87,7 +91,8 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var names = Names;
         var title = names.Title(roster);
         var actors = names.Actors(roster.Enemies.Concat(roster.Allies), " ");
-        var label = duty is { RoomNumber: 0 } && (duty.Dungeon || DutyBattle.HasRooms(duty.Instance))
+        // A Variant dungeon title already names its boss: its rooms and its last boss are listed as they are.
+        var label = duty is { RoomNumber: 0, Type: not DutyType.VariantDungeon } && (duty.Dungeon || DutyBattle.HasRooms(duty.Instance))
             ? $"{title} - Final Boss: {names.Actors(roster.Enemies, " & ")}"
             : title;
         // The English title stays searchable on every client.

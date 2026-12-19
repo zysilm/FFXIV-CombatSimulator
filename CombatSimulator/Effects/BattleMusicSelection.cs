@@ -18,8 +18,10 @@ internal static class BattleMusicSelection
         battle = questBattle;
         if (FieldBattle.Find(battle) is { } fieldBattle && instance(fieldBattle.Instance) is { } solo &&
             solo.InstanceContentType.RowId == 7 && Valid(solo.BGM.RowId)) return solo.BGM.RowId;
-        if (DutyBattle.Find(battle) is { } duty && instance(duty.Instance) is { } content &&
-            content.Cutscene.RowId == duty.Cut)
+        // Save the Queen is public content: its Instance is a number of ours, not an InstanceContent row, so it plays the
+        // map's own battle music below. The Carnivale and Variant dungeons have no opening scene (Cut 0): their instance row decides.
+        if (DutyBattle.Find(battle) is { Type: not DutyType.SaveTheQueen } duty && instance(duty.Instance) is { } content &&
+            (content.Cutscene.RowId == duty.Cut || duty.Type is DutyType.Carnivale or DutyType.VariantDungeon))
         {
             // Dungeons usually specify exploration music. Use the expansion's boss theme.
             var music = duty.Zone switch

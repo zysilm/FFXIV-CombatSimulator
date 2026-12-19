@@ -193,23 +193,26 @@ Check(new[] { (154u, 664u), (156u, 667u), (164u, 675u), (169u, 678u), (182u, 760
     .All(p => QuestMapAnchors.FieldAnchored(p.Item1) is { } npc && npc.EventZone == p.Item2 && npc.Object > 1000000 && QuestMapAnchors.Lookup(p.Item1).Zone > 0));
 // A name pair the snapshot lacks, proved by the quest battle script (The Power to Protect).
 Check(CombatSimulator.Npcs.BattleNpcNameResolver.ProvenPairs.Contains((7115u, 6299u)) && QuestBattleCatalog.Rosters.Single(r => r.Battle == 153).Enemies[0] is { BaseId: 7115, NameId: 6299 });
+// The dungeons, trials and raids; the Carnivale, Save the Queen and Variant dungeon lists are checked in FieldDuties.cs.
+var classic = DutyBattle.All.Where(d => d.Type is DutyType.Dungeon or DutyType.Trial or DutyType.Raid).ToArray();
+Check(DutyBattle.All.Length == classic.Length + FieldDuties.Stages + FieldDuties.Queen + FieldDuties.Variants);
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71 + 19);
-Check(DutyBattle.All.All(d => d.Kind == d.Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" }));
+Check(classic.All(d => d.Kind == d.Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" }));
 // The kind no longer follows the instance range: every raid is a 30000 row, every earlier entry keeps its kind.
-Check(DutyBattle.All.All(d => d.Type == (d.Instance < 20000 ? DutyType.Dungeon : d.Instance < 30000 || d.Instance == 64013 ? DutyType.Trial : DutyType.Raid)));
+Check(classic.All(d => d.Type == (d.Instance < 20000 ? DutyType.Dungeon : d.Instance < 30000 || d.Instance == 64013 ? DutyType.Trial : DutyType.Raid)));
 Check(QuestRosterMap.Profiles.Select(p => p.Battle).Distinct().Count() == QuestRosterMap.Profiles.Length);
 // Two raid turns have no opening scene and no journal row in the instance data: zero, so only the others are compared.
-Check(DutyBattle.All.Count(d => d.Cut == 0) == 2 && DutyBattle.All.Count(d => d.Journal == 0) == 2 &&
-    DutyBattle.All.Where(d => d.Cut == 0).Select(d => d.Instance).OrderBy(i => i).SequenceEqual(new uint[] { 30005, 30008 }));
-Check(DutyBattle.All.Where(d => d.Cut != 0).Select(d => d.Cut).Distinct().Count() == DutyBattle.All.Length - 2);
-Check(DutyBattle.All.Where(d => d.Journal != 0).Select(d => d.Journal).Distinct().Count() == DutyBattle.All.Length - 2);
+Check(classic.Count(d => d.Cut == 0) == 2 && classic.Count(d => d.Journal == 0) == 2 &&
+    classic.Where(d => d.Cut == 0).Select(d => d.Instance).OrderBy(i => i).SequenceEqual(new uint[] { 30005, 30008 }));
+Check(classic.Where(d => d.Cut != 0).Select(d => d.Cut).Distinct().Count() == classic.Length - 2);
+Check(classic.Where(d => d.Journal != 0).Select(d => d.Journal).Distinct().Count() == classic.Length - 2);
 Check(DutyBattle.All.Count(d => d.LandingY.HasValue) == 21);
 Check(DutyBattle.Find(0x80000000u | 95)?.LandingY == -474f);
 Check(DutyBattle.Find(0x80000000u | 97)?.LandingY == 12f);
 Check(DutyBattle.Find(0x80000000u | 83)?.LandingY == 55.25f);
-foreach (var duty in DutyBattle.All)
+foreach (var duty in classic)
 {
     Check((duty with { Anchor = 0 }).LandingY == null);
     Check(duty.Key != duty.Instance && DutyBattle.Find(duty.Key) == duty);
@@ -220,12 +223,12 @@ foreach (var duty in DutyBattle.All)
     Check(duty.Bosses.Length > 0 && duty.Bosses.Any(a => a.Boss) && duty.Bosses.All(a => a.NameId > 0 && a.BaseId > 0));
     Check(duty.Bosses.All(a => a.Boss) || duty.Bosses[0].Boss && duty.Instance is 30005 or 30022 or 30135);
 }
-Check(DutyBattle.Intermediate.Length == 229 + 22);
+Check(DutyBattle.Intermediate.Length == 229 + 22 + FieldDuties.VariantRooms);
 Check(DutyBattle.Intermediate.Count(d => d.Dungeon) == 204 && DutyBattle.Intermediate.Count(d => d.Type == DutyType.Raid) == 25 + 22);
-Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 111 + 7);
+Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 111 + 7 + 4);
 Check(DutyBattle.Intermediate.Select(d => d.Key).Distinct().Count() == DutyBattle.Intermediate.Length);
 Check(DutyBattle.Intermediate.All(d => DutyBattle.HasRooms(d.Instance)) && !DutyBattle.HasRooms(68) && DutyBattle.HasRooms(30058));
-foreach (var room in DutyBattle.Intermediate)
+foreach (var room in DutyBattle.Intermediate.Where(d => d.Type is DutyType.Dungeon or DutyType.Trial or DutyType.Raid))
 {
     var opening = DutyBattle.All.Single(d => d.Instance == room.Instance);
     Check(room.Type == opening.Type && room.Type != DutyType.Trial && room.RoomNumber is >= 1 and <= 4 && (room.RoomNumber < 4 || room.Instance == 30047) && room.Zone == opening.Zone);
@@ -238,5 +241,7 @@ foreach (var room in DutyBattle.Intermediate)
 }
 Check(DutyBattle.Intermediate.Single(d => d.Instance == 100 && d.RoomNumber == 2).Bosses.Single().BaseId == 17994);
 Check(DutyBattle.Intermediate.Single(d => d.Instance == 71 && d.RoomNumber == 1).Bosses.Length == 2);
+Check(DutyBattle.Intermediate.All(d => DutyBattle.HasRooms(d.Instance)) && DutyBattle.HasRooms(36004) && !DutyBattle.HasRooms(35001));
+FieldDuties.CheckCatalogue(Check);
 Console.WriteLine($"Passed {checks} quest battle checks.");
 GameData.Run();

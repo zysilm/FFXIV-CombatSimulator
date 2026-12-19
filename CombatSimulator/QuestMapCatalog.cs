@@ -47,10 +47,16 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
         }
         if (DutyBattle.Find(battle) is { } duty)
         {
+            // Instance content (link 1): dungeons, trials, raids, Variant dungeons (4, or 57 and 58 for the criterion
+            // versions) and the Masked Carnivale arena (45). Save the Queen is public content (link 3, ContentType 29):
+            // the field operation maps (48) and the Delubrum Reginae duties (52, 53); its content row is the PublicContent row.
+            bool queen = duty.Type == DutyType.SaveTheQueen;
             if (territory(duty.Zone) is not { } zoneRow || zoneRow.RowId != duty.Zone ||
-                zoneRow.TerritoryIntendedUse.RowId is not (3 or 8 or 10 or 16 or 17) || !zoneRow.IsInUse || zoneRow.IsPvpZone ||
+                zoneRow.TerritoryIntendedUse.RowId is not (3 or 4 or 8 or 10 or 16 or 17 or 45 or 48 or 52 or 53 or 57 or 58) ||
+                queen != (zoneRow.TerritoryIntendedUse.RowId is 48 or 52 or 53) || !zoneRow.IsInUse || zoneRow.IsPvpZone ||
                 zoneRow.ContentFinderCondition.ValueNullable is not { } content ||
-                content.ContentLinkType != 1 || content.Content.RowId != duty.Instance ||
+                content.ContentLinkType != (queen ? 3 : 1) || (content.Content.RowId != duty.ContentRow && !SharedArena(duty, content)) ||
+                queen != (content.ContentType.RowId == 29) ||
                 content.TerritoryType.RowId != duty.Zone || zoneRow.Bg.ExtractText().Length == 0) return null;
 
             Vector3 position;
@@ -113,6 +119,11 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
         }
         return new(zone, at, t.PlaceName.Value.Name.ExtractText(), placed || l.Type != 40, taskMap);
     }
+
+    // The Masked Carnivale's 32 stages are fought in one territory (796), whose own duty finder row is the first stage:
+    // any stage of the arena stands on it (Tests/QuestBattle checks each stage's own duty finder row).
+    private static bool SharedArena(DutyBattle duty, ContentFinderCondition content)
+        => duty.Type == DutyType.Carnivale && content.ContentType.RowId == 27 && content.Content.RowId is >= 35001 and <= 35032;
 
     // What Fight Only can offer: the open-world map, the event map, either or both.
     internal static (QuestMap? Normal, QuestMap? Event) ResolveBoth(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level)

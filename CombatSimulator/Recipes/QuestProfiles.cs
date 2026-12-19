@@ -29,7 +29,7 @@ internal static class QuestProfiles
             {
                 Quest = roster,
                 Name = name,
-                Description = (roster.Cut == 0 ? "Fight only" : duty == null ? $"Quest Battle {PreBattle.QuestBattleOf(roster.Battle)}" : $"{duty.Kind} boss battle {duty.Instance}") +
+                Description = (roster.Cut == 0 ? "Fight only" : duty == null ? $"Quest Battle {PreBattle.QuestBattleOf(roster.Battle)}" : duty.Type == DutyType.Carnivale ? $"{duty.Kind} stage {duty.Instance - 35000}" : $"{duty.Kind} boss battle {duty.Instance}") +
                     (roster.Cut == 0 ? ". " : $" / Scene {roster.Cut}. ") +
                     "Opponents: " + string.Join(", ", roster.Enemies.Select(a => a.Name)) +
                     (roster.Allies.Length == 0 ? ". Solo." : ". Allies: " + string.Join(", ", roster.Allies.Select(a => a.Name)) + "."),

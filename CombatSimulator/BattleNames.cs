@@ -27,6 +27,10 @@ internal sealed class BattleNames
     private static string Keep(string shown, string literal) =>
         string.Equals(shown, literal, StringComparison.OrdinalIgnoreCase) ? literal : shown;
 
+    // The enemies a title names: the bosses, each once (a fight with several of one kind lists it once).
+    private static IEnumerable<QuestActor> Leaders(QuestActor[] enemies)
+        => (enemies.Any(e => e.Boss) ? enemies.Where(e => e.Boss) : enemies).DistinctBy(e => (e.BaseId, e.NameId));
+
     private static string? Text(Lumina.Text.ReadOnly.ReadOnlySeString text)
     {
         var s = text.ExtractText().Trim();
@@ -38,14 +42,23 @@ internal sealed class BattleNames
     // quest battle: the quest's name and its lead enemies (their English label on English clients). Actors: the
     // battle NPC name, or the event NPC resident when NameId is zero.
     internal static BattleNames Build(IEnumerable<QuestRoster> rosters, ExcelSheet<Quest> quests, ExcelSheet<QuestBattle> battles,
-        ExcelSheet<ContentFinderCondition> duties, ExcelSheet<BNpcName> battleNames, ExcelSheet<ENpcResident> residents)
+        ExcelSheet<ContentFinderCondition> duties, ExcelSheet<BNpcName> battleNames, ExcelSheet<ENpcResident> residents,
+        ExcelSheet<Addon>? addons = null)
     {
         var names = new BattleNames();
         // Duty finder rows that open an instance: ContentLinkType 1, Content = InstanceContent row.
         var dutyNames = new Dictionary<uint, string>();
+        // Save the Queen: the duty finder rows of ContentType 29 link to a PublicContent row.
+        var publicNames = new Dictionary<uint, string>();
+        var english = duties.Language == Lumina.Data.Language.English;
+        // Addon 6647 is the plain word "Stage" (Stage N of the Masked Carnivale).
+        var stage = addons?.GetRowOrDefault(6647) is { } word && Text(word.Text) is { } w ? w : "Stage";
         foreach (var row in duties)
             if (row.ContentLinkType == 1 && row.Content.RowId != 0 && Text(row.Name) is { } name)
                 dutyNames.TryAdd(row.Content.RowId, name);
+        foreach (var row in duties)
+            if (row.ContentLinkType == 3 && row.ContentType.RowId == 29 && Text(row.Name) is { } name)
+                publicNames.TryAdd(row.Content.RowId, name);
 
         var list = rosters.ToArray();
         foreach (var actor in list.SelectMany(r => r.Enemies.Concat(r.Allies)))
@@ -63,9 +76,28 @@ internal sealed class BattleNames
             var main = pre?.Battle ?? roster.Battle;
             if (DutyBattle.Find(main) is { } duty)
             {
-                if (dutyNames.TryGetValue(duty.Instance, out var dutyName))
-                    title = duty.RoomNumber == 0 ? dutyName
-                        : $"{dutyName} - Boss {duty.RoomNumber}: {names.Actors(duty.Bosses, " & ")}";
+                if (duty.Type == DutyType.SaveTheQueen)
+                {
+                    // The field operation's own name and the enemies. English clients show the catalogue's own title.
+                    if (!english && publicNames.TryGetValue(duty.ContentRow, out var area))
+                        title = $"{area} - {names.Actors(Leaders(duty.Bosses), " & ")}";
+                }
+                else if (dutyNames.TryGetValue(duty.Instance, out var dutyName))
+                {
+                    if (duty.Type == DutyType.Carnivale)
+                    {
+                        // "Stage N: <name>"; the word comes from the client's own Addon row.
+                        if (!english) title = $"{stage} {duty.Instance - 35000}: {dutyName}";
+                    }
+                    else if (duty.Type == DutyType.VariantDungeon)
+                    {
+                        // The room titles are "<duty> - <boss>"; English keeps the catalogue's subtitles (Mononoke: ...).
+                        if (!english) title = $"{dutyName} - {names.Actors(Leaders(duty.Bosses), " & ")}";
+                    }
+                    else
+                        title = duty.RoomNumber == 0 ? dutyName
+                            : $"{dutyName} - Boss {duty.RoomNumber}: {names.Actors(duty.Bosses, " & ")}";
+                }
             }
             else if (FieldBattle.Find(main) is { } field)
                 title = dutyNames.GetValueOrDefault(field.Instance);
