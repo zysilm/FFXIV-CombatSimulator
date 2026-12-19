@@ -5,6 +5,8 @@ public partial class Configuration
 {
     /// <summary>Fight Only battles open with their story and end a defeat with it. Off by default; turning it on asks first.</summary>
     public bool StoryModeEnabled { get; set; }
+    /// <summary>This installation has voted on story mode (<see cref="StoryMode.StoryVote"/>).</summary>
+    public bool StoryModeVoted { get; set; }
     /// <summary>"auto", or a code of <see cref="StoryMode.StoryLanguage.Codes"/>.</summary>
     public string StoryModeLanguage { get; set; } = StoryMode.StoryLanguage.Auto;
     private int storyModeTextScale = 100;

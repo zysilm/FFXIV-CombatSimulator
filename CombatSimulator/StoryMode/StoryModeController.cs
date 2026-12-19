@@ -21,11 +21,13 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
     private const string ResourcePrefix = "CombatSimulator.Resources.StoryMode.";
     private const string AskPopup = "Story###storyModeAsk";
     private const string ConsentPopup = "Story mode###storyModeConsent";
+    private const string VotePopup = "Vote###storyModeVote";
 
     internal readonly StoryFlow Flow = new();
     // Read once, by whichever needs it first: a popup or the font build (which runs on another thread).
     private readonly Lazy<StoryBook> book = new(() => LoadBook(log));
     private readonly StoryConsent consent = new();
+    private readonly StoryVote vote = new(config, log);
     private IFontHandle? chineseFont;
     private (uint Battle, uint Zone, string Language, StoryText Text)? shown;
     private bool askOpened, consentOpened;
@@ -52,17 +54,44 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
 
     // ── Start ──
 
-    /// <summary>The checkbox. Off at once; on only after the confirmation (<see cref="DrawConsent"/>).</summary>
+    /// <summary>The checkbox and the vote beside it. Off at once; on only after the confirmation (<see cref="DrawConsent"/>).</summary>
     internal void DrawOption()
     {
         var on = config.StoryModeEnabled;
-        if (!ImGui.Checkbox("Story mode", ref on)) return;
+        var clicked = ImGui.Checkbox("Story mode", ref on);
+        ImGui.SameLine();
+        if (ImGui.Button("Vote for this feature")) ImGui.OpenPopup(VotePopup);
+        if (ImGui.BeginPopup(VotePopup))
+        {
+            DrawVote();
+            ImGui.EndPopup();
+        }
+        if (!clicked) return;
         config.StoryModeEnabled = consent.Ticked(on); // off either way: on waits for the answer
         consentOpened = false;
         if (on) return;
         config.Save();
         Flow.Clear();
         log.Info("StoryMode: turned off");
+    }
+
+    // In the vote popup and in the confirmation popup.
+    private void DrawVote()
+    {
+        ImGui.TextUnformatted("Should story mode be removed?");
+        var now = vote.Now();
+        if (now == StoryVote.State.Done) { ImGui.TextDisabled("Thanks for voting."); return; }
+        ImGui.BeginDisabled(now == StoryVote.State.Sending);
+        if (ImGui.Button("Yes, remove it")) vote.Send(remove: true);
+        ImGui.SameLine();
+        if (ImGui.Button("No, keep it")) vote.Send(remove: false);
+        ImGui.EndDisabled();
+        ImGui.TextDisabled(now switch
+        {
+            StoryVote.State.Sending => "Sending...",
+            StoryVote.State.Failed => "Could not reach GitHub. Please try again.",
+            _ => "One vote, no account needed. Counted through GitHub.",
+        });
     }
 
     /// <summary>True when the start waits for the popup; otherwise it goes on as if story mode did not exist.</summary>
@@ -112,6 +141,8 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
             ImGui.SameLine();
             if (ImGui.Button("Cancel")) answer = false;
             if (answer != null) ImGui.CloseCurrentPopup();
+            ImGui.Separator();
+            DrawVote();
             ImGui.EndPopup();
         }
         if (answer is not { } turnOn || consent.Answer(turnOn) is not { } enabled) return;
@@ -295,5 +326,9 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
         }
     }));
 
-    public void Dispose() => chineseFont?.Dispose();
+    public void Dispose()
+    {
+        vote.Dispose();
+        chineseFont?.Dispose();
+    }
 }

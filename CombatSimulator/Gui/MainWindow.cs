@@ -1289,9 +1289,6 @@ public partial class MainWindow : IDisposable
     private static void WarLabel(string text) => ImGui.TextUnformatted(text);
 
     internal Action? DrawFightOnly { get; set; }
-    internal Action? DrawStoryOption { get; set; }
-    /// <summary>Height of the War Selector's last section, which the battle list above it leaves free.</summary>
-    internal float WarSelectorFooter { get; private set; }
 
     private void DrawWarSelector()
     {
@@ -1305,16 +1302,6 @@ public partial class MainWindow : IDisposable
         ImGui.Spacing();
         WarCard("Optional plugins", DrawScenePlugins);
         if (DrawFightOnly != null) WarCard("Start a Battle", DrawFightOnly);
-
-        if (DrawStoryOption == null) return;
-        var top = ImGui.GetCursorPosY();
-        if (ImGui.CollapsingHeader("Experimental##warSelectorExperimental"))
-        {
-            ImGui.Indent();
-            DrawStoryOption();
-            ImGui.Unindent();
-        }
-        WarSelectorFooter = ImGui.GetCursorPosY() - top;
     }
 
     private static void DrawScenePlugins()
