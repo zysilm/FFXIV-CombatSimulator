@@ -15,6 +15,33 @@ namespace CombatSimulator.Animation;
 /// </summary>
 internal static class StructuralMeshSampler
 {
+    /// <summary>The soft tissue of one skeleton: which bones carry it, and the surface <see cref="Collect"/> finds on it
+    /// for each trunk segment it hangs from.</summary>
+    public sealed class SoftTissue
+    {
+        /// <summary>Bone name to the fitted segment it hangs from and its root's reference position.</summary>
+        public readonly Dictionary<string, (string Trunk, Vector3 Pivot)> Bones = new(StringComparer.Ordinal);
+        public readonly Dictionary<string, List<StructuralMeshFitter.Sample>> Surface = new(StringComparer.Ordinal);
+        public static Vector3 Forward => FfxivHumanoidProfile.Profile.Forward;
+
+        /// <summary>The profile's soft tissue bones and every bone under them (a body mod may carry the skin there).</summary>
+        public SoftTissue(string[] boneNames, int[] boneParents, Matrix4x4[] reference, IReadOnlySet<string> segments)
+        {
+            for (var i = 0; i < boneNames.Length; i++)
+            {
+                var root = i;
+                while (root >= 0 && !FfxivHumanoidProfile.Profile.Classes.SoftTissue.Matches(boneNames[root]))
+                    root = boneParents[root];
+                if (root < 0) continue;
+                var trunk = boneParents[root];
+                while (trunk >= 0 && !segments.Contains(boneNames[trunk]))
+                    trunk = boneParents[trunk];
+                if (trunk >= 0)
+                    Bones.TryAdd(boneNames[i], (boneNames[trunk], reference[root].Translation));
+            }
+        }
+    }
+
     /// <summary>
     /// The race deformer's matrices for a model's bones. Bones the deformer does not list take
     /// their nearest listed ancestor's, found through the character's skeleton.
@@ -57,10 +84,12 @@ internal static class StructuralMeshSampler
     /// Given the model's bone names, the matrices that reshape it for the character's race, or null
     /// when it is worn by the race it was made for. Returning false omits the model.
     /// </param>
+    /// <param name="soft">The skeleton's soft tissue; its surface is also noted as it lies pressed flat.</param>
     /// <returns>Number of samples added.</returns>
     public static int Collect(ModelGeometryData data, uint attributes, bool[] activeShapes,
         Func<string[], (bool Supported, Matrix4x4[]? Matrices)>? raceDeformation,
-        IReadOnlySet<string> targetBones, Dictionary<string, List<StructuralMeshFitter.Sample>> samples)
+        IReadOnlySet<string> targetBones, Dictionary<string, List<StructuralMeshFitter.Sample>> samples,
+        SoftTissue? soft = null)
     {
         if (data.Lods.Length == 0)
             return 0;
@@ -131,13 +160,26 @@ internal static class StructuralMeshSampler
         {
             if (!(area[i] > 0f))
                 continue;
+            var position = vertices[i].WorldPosition;
+            var press = Vector3.Zero;
+            if (soft != null)
+                foreach (var influence in vertices[i].Influences)
+                {
+                    if ((uint)influence.BoneIndex >= (uint)names.Length ||
+                        !soft.Bones.TryGetValue(names[influence.BoneIndex], out var tissue))
+                        continue;
+                    press += StructuralMeshFitter.PressOf(position, tissue.Pivot, SoftTissue.Forward, influence.Weight);
+                    if (!soft.Surface.TryGetValue(tissue.Trunk, out var surface))
+                        soft.Surface[tissue.Trunk] = surface = new List<StructuralMeshFitter.Sample>();
+                    surface.Add(new StructuralMeshFitter.Sample(position, influence.Weight, area[i]));
+                }
             foreach (var influence in vertices[i].Influences)
             {
                 if ((uint)influence.BoneIndex >= (uint)names.Length || !targetBones.Contains(names[influence.BoneIndex]))
                     continue;
                 if (!samples.TryGetValue(names[influence.BoneIndex], out var list))
                     samples[names[influence.BoneIndex]] = list = new List<StructuralMeshFitter.Sample>();
-                list.Add(new StructuralMeshFitter.Sample(vertices[i].WorldPosition, influence.Weight, area[i]));
+                list.Add(new StructuralMeshFitter.Sample(position, influence.Weight, area[i], press));
                 added++;
             }
         }

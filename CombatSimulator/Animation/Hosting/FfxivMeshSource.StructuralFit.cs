@@ -154,6 +154,7 @@ internal sealed unsafe partial class FfxivMeshSource
                 boneIndex.TryAdd(boneNames[i], i);
 
             var samples = new Dictionary<string, List<StructuralMeshFitter.Sample>>(StringComparer.Ordinal);
+            var soft = new StructuralMeshSampler.SoftTissue(boneNames, boneParents, referenceModel, StructuralFitBones);
             foreach (var model in models)
             {
                 var sourceRace = model.SourceRace;
@@ -161,7 +162,7 @@ internal sealed unsafe partial class FfxivMeshSource
                     sourceRace == targetRace || deformer == null
                         ? null
                         : names => StructuralMeshSampler.RaceDeformation(deformer, sourceRace, targetRace, names, boneNames, boneParents),
-                    StructuralFitBones, samples);
+                    StructuralFitBones, samples, soft);
             }
 
             Vector3? At(string name) => boneIndex.TryGetValue(name, out var i) ? referenceModel[i].Translation : null;
@@ -177,7 +178,11 @@ internal sealed unsafe partial class FfxivMeshSource
                 }
                 if (StructuralMeshFitter.TryFit(target, referenceHeight, referenceModel[bone], referenceModel[child].Translation,
                         boneSamples, trunkAxis, out var fit, out var reason))
+                {
+                    if (soft.Surface.TryGetValue(target.Bone, out var softSurface))
+                        StructuralMeshFitter.MeasureSoftGive(fit, referenceModel[bone], softSurface, StructuralMeshSampler.SoftTissue.Forward);
                     fits[target.Bone] = fit;
+                }
                 else
                     notes.Add($"{target.Bone}: {reason}");
             }
