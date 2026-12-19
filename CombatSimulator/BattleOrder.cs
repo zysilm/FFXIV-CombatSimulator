@@ -47,7 +47,9 @@ internal sealed class BattleOrder
 
     // The final boss after every numbered room.
     // Each earlier fight (Pre N) of a room sits directly before it, in number order (the main entry is part 255).
-    private static long RoomOrder(DutyBattle d, PreBattle? pre) => (d.RoomNumber == 0 ? int.MaxValue : (long)d.RoomNumber) * 256 + (pre?.Number ?? 255);
+    // The instance leads, so two duties with the same Duty Finder sort key keep their own rooms and earlier fights together.
+    private static long RoomOrder(DutyBattle d, PreBattle? pre) =>
+        ((long)d.Instance << 41) + (d.RoomNumber == 0 ? int.MaxValue : (long)d.RoomNumber) * 256 + (pre?.Number ?? 255);
 
     internal static BattleOrder Build(IEnumerable<QuestRoster> rosters, ExcelSheet<Quest> quests, ExcelSheet<QuestBattle> battles,
         ExcelSheet<ScenarioTree> scenario, ExcelSheet<ContentFinderCondition> duties, ExcelSheet<CompleteJournal> journal)

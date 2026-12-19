@@ -51,4 +51,26 @@ internal static class CollisionLanding
         }
         return n;
     }
+
+    // The earlier fights of duties: collision floor, or where the collision files lack the arena (Emanation) the cached navmesh.
+    internal static int CheckEither(Lumina.GameData game, IEnumerable<uint> battles, Func<uint, QuestMap?> map, Func<string, Vector3, bool> navmesh, Action<bool, string> check)
+    {
+        var territories = game.GetExcelSheet<TerritoryType>()!;
+        var scenes = new Dictionary<string, CollisionScene>();
+        int n = 0, onNavmesh = 0;
+        foreach (var battle in battles)
+        {
+            var at = map(battle)!;
+            var bg = territories.GetRow(at.Zone).Bg.ExtractText();
+            if (!scenes.TryGetValue(bg, out var scene)) scenes[bg] = scene = new(game, bg);
+            var (floor, score) = Probe(scene, at.Position);
+            var viaCollision = floor && score >= 30;
+            var viaNavmesh = !viaCollision && navmesh(bg, at.Position);
+            if (viaNavmesh) { onNavmesh++; Console.WriteLine($"  navmesh only: battle {battle & 0xFFFFFF} Pre {(battle >> 24) & 0x7F} {at.Position} ({bg})"); }
+            check(viaCollision || viaNavmesh, $"battle {battle}: landing {at.Position} on {bg} (collision floor {floor}, {score}/36; navmesh {viaNavmesh})");
+            n++;
+        }
+        Console.WriteLine($"  {n} earlier fights of duties stand on floor ({onNavmesh} on the navmesh only)");
+        return n;
+    }
 }

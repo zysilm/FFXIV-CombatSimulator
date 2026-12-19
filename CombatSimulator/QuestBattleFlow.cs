@@ -109,6 +109,147 @@ internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 P
             [new(12718, 10069, "Mark II telotek colossus"), new(12720, 10071, "telotek sky armor"), new(12720, 10071, "telotek sky armor"),
              new(12717, 10068, "tempered imperial"), new(12717, 10068, "tempered imperial"), new(12717, 10068, "tempered imperial")],
             [], Leads: 2),
+        // Halatali (Hard): the four hunters fight first, Mumuepo and Narasimha stay the main fight (consolegameswiki; BNpcLinkNoGubal pairs 2607/2604/2605/2606). The arena is the main entry's.
+        new(DutyBattle.KeyOf(21), 1, "the four hunters", new(-257.87f, 19.07f, 18.29f),
+            [new(2725, 2607, "Silent Moss the Solemn", true), new(2721, 2604, "Franz the Fair", true), new(2722, 2605, "Langloisiert the Lionheart", true),
+             new(2723, 2606, "U'linbho the Sand Devil", true)],
+            [], Leads: 4),
+        // Pharos Sirius (Hard): Progenitrix dies before Progenitor spawns (consolegameswiki; bases 5191 and 5192 are neighbours). Same arena.
+        new(DutyBattle.KeyOf(40), 1, "Progenitrix", new(-95.43f, -5.5f, -291.25f),
+            [new(5191, 4575, "Progenitrix", true)],
+            [], Leads: 1),
+        // the Antitower: Calcabrina starts as three Calca and three Brina dolls (consolegameswiki; bases 5379 and 5380 follow Calcabrina). Same arena.
+        new(DutyBattle.KeyOf(43), 1, "Calca and Brina", new(232.04f, -9.5f, -182.01f),
+            [new(5379, 4811, "Calca"), new(5380, 4812, "Brina"), new(5379, 4811, "Calca"),
+             new(5380, 4812, "Brina"), new(5379, 4811, "Calca"), new(5380, 4812, "Brina")],
+            [], Leads: 2),
+        // Hullbreaker Isle (Hard): Slafyrsyn is the first form of the last boss (consolegameswiki; bases 5702 and 5703 are neighbours). Same arena.
+        new(DutyBattle.KeyOf(45), 1, "Slafyrsyn", new(-353.62f, 7.86f, 57.63f),
+            [new(5702, 4913, "Grand Storm Marshal Slafyrsyn", true)],
+            [], Leads: 1),
+        // Ultima's Bane: Garuda, Titan and Ifrit come before the Weapon (consolegameswiki; bases 2320-2322). The trial is one 25 m cylinder (planmap LVD_maprange_01), so all stand on the main entry's point.
+        new(DutyBattle.KeyOf(20013), 1, "Ultima Garuda", new(0f, 0f, 0f),
+            [new(2322, 2141, "Ultima Garuda", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(20013), 2, "Ultima Titan", new(0f, 0f, 0f),
+            [new(2321, 2140, "Ultima Titan", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(20013), 3, "Ultima Ifrit", new(0f, 0f, 0f),
+            [new(2320, 2139, "Ultima Ifrit", true)],
+            [], Leads: 1),
+        // Emanation: two dreaming kshatriya guard Lakshmi (consolegameswiki). The navmesh floor is at y -50 (collision files lack it), the main marker hangs 0.8 m above.
+        new(DutyBattle.KeyOf(20048), 1, "dreaming kshatriya", new(-0.03f, -50f, 0.1f),
+            [new(7312, 6386, "dreaming kshatriya", true), new(7312, 6386, "dreaming kshatriya", true)],
+            [], Leads: 1),
+        // Castrum Fluminis: the specters of the Matriarch and Patriarch, then of Asahi and Zenos, come while Tsukuyomi is away (consolegameswiki; bases 8759-8762). The Homeland and Empire waves are left out.
+        new(DutyBattle.KeyOf(20055), 1, "Matriarch and Patriarch", new(100f, 0f, 100f),
+            [new(8760, 7228, "specter of the Matriarch", true), new(8759, 7227, "specter of the Patriarch", true)],
+            [], Leads: 2),
+        new(DutyBattle.KeyOf(20055), 2, "Asahi", new(100f, 0f, 100f),
+            [new(8761, 7476, "specter of Asahi", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(20055), 3, "Zenos", new(100f, 0f, 100f),
+            [new(8762, 7537, "specter of Zenos", true)],
+            [], Leads: 1),
+        // the Dancing Plague: Titania is immune and gone from 50%: the three fairies are the whole phase (consolegameswiki; bases 10212-10214).
+        new(DutyBattle.KeyOf(20062), 1, "Puck, Peaseblossom and Mustardseed", new(100f, 0f, 100f),
+            [new(10214, 8355, "Puck", true), new(10213, 8356, "Peaseblossom", true), new(10212, 8357, "Mustardseed", true)],
+            [], Leads: 3),
+        // Containment Bay P1T6: the three Demiurges fight while Sophia is invulnerable (consolegameswiki; bases 6029-6031).
+        new(DutyBattle.KeyOf(20041), 1, "the Demiurges", new(0.2f, 0f, 0.1f),
+            [new(6031, 5204, "the First Demiurge", true), new(6029, 5202, "the Second Demiurge", true), new(6030, 5203, "the Third Demiurge", true)],
+            [], Leads: 3),
+        // the Final Day: the Endsinger's necklace, kakodaimon, is the add phase (consolegameswiki; base 13559, four after the Endsinger).
+        new(DutyBattle.KeyOf(20079), 1, "Kakodaimon", new(100f, 0f, 100f),
+            [new(13559, 10447, "kakodaimon", true)],
+            [], Leads: 1),
+        // the Limitless Blue (Hard): Bismarck cannot be hit in phases 1 and 2: the Vundu harpooners, then ul'sanuwa and so'sanuwa (consolegameswiki; bases 3826-3829).
+        new(DutyBattle.KeyOf(20033), 1, "Vundu harpooners", new(-15.8f, -0.1f, 0.2f),
+            [new(3827, 3653, "vuk'maii Vundu", true), new(3826, 3652, "lan'maii Vundu", true)],
+            [], Leads: 2),
+        new(DutyBattle.KeyOf(20033), 2, "Ul'sanuwa and So'sanuwa", new(-15.8f, -0.1f, 0.2f),
+            [new(3829, 3655, "ul'sanuwa", true), new(3828, 3654, "so'sanuwa", true)],
+            [], Leads: 2),
+        // the Unmaking: Enuo is untargetable in the shadow phase (consolegameswiki; bases 19900 and 19901). The count of uncast shadows is a guess.
+        new(DutyBattle.KeyOf(20108), 1, "Looming Shadow", new(100f, 0f, 100f),
+            [new(19900, 14752, "looming shadow", true), new(19901, 14753, "uncast shadow"), new(19901, 14753, "uncast shadow"),
+             new(19901, 14753, "uncast shadow")],
+            [], Leads: 1),
+        // Thordan's Reign: Ser Adelphel and Ser Janlenoux are one wave of the knights while Thordan is away (consolegameswiki; bases 5205 and 5206).
+        new(DutyBattle.KeyOf(20036), 1, "Ser Adelphel and Ser Janlenoux", new(0.1f, 0f, -0.1f),
+            [new(5205, 3634, "Ser Adelphel", true), new(5206, 3635, "Ser Janlenoux", true)],
+            [], Leads: 2),
+        // Hades's Elegy: the shades come before Hades: Nabriales, Lahabrea and Igeyorhm, Ascian prime (bases 11300-11303 sit next to Hades 11292, name links 9180-9183; 11351, the pair's combined name, has no model). Same arena.
+        new(DutyBattle.KeyOf(20067), 1, "Nabriales's shade", new(100f, 0f, 115f),
+            [new(11300, 9180, "Nabriales's shade", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(20067), 2, "Lahabrea's and Igeyorhm's shades", new(100f, 0f, 115f),
+            [new(11301, 9181, "Lahabrea's shade", true), new(11302, 9182, "Igeyorhm's shade", true)],
+            [], Leads: 2),
+        new(DutyBattle.KeyOf(20067), 3, "Ascian prime's shade", new(100f, 0f, 115f),
+            [new(11303, 9183, "Ascian prime's shade", true)],
+            [], Leads: 1),
+        // Kugane Ohashi: Yojimbo turns into Gilgamesh at 80% (consolegameswiki; bases 9725 and 9728). The main entry is Gilgamesh, the final form.
+        new(DutyBattle.KeyOf(20059), 1, "Yojimbo", new(100.5f, 0f, 100.2f),
+            [new(9725, 7570, "Yojimbo", true)],
+            [], Leads: 1),
+        // Binding Coil of Bahamut, Turn 5: three scourges of Meracydia stand before Twintania (consolegameswiki; base 2023, block 2021-2026). Same arena.
+        new(DutyBattle.KeyOf(30006), 1, "scourges of Meracydia", new(-3f, 50.01f, -7f),
+            [new(2023, 2176, "the scourge of Meracydia", true), new(2023, 2176, "the scourge of Meracydia", true), new(2023, 2176, "the scourge of Meracydia", true)],
+            [], Leads: 1),
+        // Second Coil of Bahamut, Turn 4: Nael is invulnerable at 65%: three Dalamud spawn fight (consolegameswiki; base 2748). Same arena.
+        new(DutyBattle.KeyOf(30010), 1, "Dalamud spawn", new(0f, -0.05f, 0f),
+            [new(2748, 2634, "Dalamud spawn", true), new(2748, 2634, "Dalamud spawn", true), new(2748, 2634, "Dalamud spawn", true)],
+            [], Leads: 1),
+        // Final Coil of Bahamut, Turn 4: at 52% Bahamut Prime is away and the dragons of Meracydia fight (consolegameswiki; bases 3307-3312). Same arena.
+        new(DutyBattle.KeyOf(30019), 1, "dragons of Meracydia", new(450f, 0f, -2f),
+            [new(3307, 3213, "the storm of Meracydia", true), new(3310, 3215, "the blood of Meracydia", true), new(3309, 3214, "the pain of Meracydia", true),
+             new(3312, 3217, "the gust of Meracydia", true), new(3311, 3216, "the sin of Meracydia", true)],
+            [], Leads: 2),
+        // Alexander, the Fist of the Father: Faust is the first boss, the Oppressor the second (consolegameswiki; bases 3774-3778). Same arena.
+        new(DutyBattle.KeyOf(30021), 1, "Faust", new(-0.04f, -24f, -146.51f),
+            [new(3774, 3745, "Faust", true)],
+            [], Leads: 1),
+        // Alexander, the Cuff of the Son: Blaster, Brawler and Swindler come before Vortexer, each on its own tier of the corridor: the planmap's boss start markers at y -26, -20 and -14 (LVD_gimmick_03h); place names 1719-1721.
+        new(DutyBattle.KeyOf(30031), 1, "Blaster", new(0f, -25.9f, -121.3f),
+            [new(5393, 4699, "Blaster", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(30031), 2, "Brawler", new(0f, -19.9f, -184.2f),
+            [new(5398, 4703, "Brawler", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(30031), 3, "Swindler", new(0f, -14f, -248.1f),
+            [new(5403, 4705, "Swindler", true)],
+            [], Leads: 1),
+        // Alexander, the Burden of the Son: Onslaughter, Brawler and Vortexer, Swindler and Blaster come before Brute Justice, who is the main entry (consolegameswiki; bases 5413-5425). Same arena.
+        new(DutyBattle.KeyOf(30033), 1, "Onslaughter", new(0f, 10.5f, 0.2f),
+            [new(5413, 4707, "Onslaughter", true)],
+            [], Leads: 1),
+        new(DutyBattle.KeyOf(30033), 2, "Brawler and Vortexer", new(0f, 10.5f, 0.2f),
+            [new(5421, 4703, "Brawler", true), new(5419, 4706, "Vortexer", true)],
+            [], Leads: 2),
+        new(DutyBattle.KeyOf(30033), 3, "Swindler and Blaster", new(0f, 10.5f, 0.2f),
+            [new(5420, 4705, "Swindler", true), new(5417, 4699, "Blaster", true)],
+            [], Leads: 2),
+        // Alphascape V2.0: Midgardsormr leaves and the ancient dragon fights (consolegameswiki; base 9292). Same arena.
+        new(DutyBattle.KeyOf(30070), 1, "ancient dragon", new(100.8f, 0f, 98.4f),
+            [new(9292, 7645, "ancient dragon", true)],
+            [], Leads: 1),
+        // the Orbonne Monastery: Ultima summons three demi-Lucavi first (consolegameswiki; bases 9780-9783). Same platform as the main entry (planmap LVD_BOSS_04).
+        new(DutyBattle.KeyOf(30077), 1, "Demi-Lucavi", new(600.9f, -600f, -601.1f),
+            [new(9780, 7912, "Demi-Famfrit", true), new(9782, 7914, "Demi-Belias", true), new(9783, 7911, "Demi-Hashmal", true)],
+            [], Leads: 3),
+        // Dun Scaith: Diabolos fights before Diabolos Hollow (consolegameswiki; bases 6407 and 6408). Same arena.
+        new(DutyBattle.KeyOf(30047), 1, "Diabolos", new(350f, -300f, -445f),
+            [new(6407, 2564, "Diabolos", true)],
+            [], Leads: 1),
+        // the Tower at Paradigm's Breach: False Idol leads into Her Inflorescence (consolegameswiki; bases 12685 and 12688). Same arena (planmap LVD_Boss_04).
+        new(DutyBattle.KeyOf(30105), 1, "False Idol", new(-700.1f, 600f, -702.3f),
+            [new(12685, 9948, "False Idol", true)],
+            [], Leads: 1),
+        // Windurst: the Third Walk: Shinryu Paradox fights before the Hollow King (consolegameswiki; base 19858). Same arena (planmap Boss4_base).
+        new(DutyBattle.KeyOf(30163), 1, "Shinryu Paradox", new(819.9f, -879f, -820.2f),
+            [new(19858, 14729, "Shinryu Paradox", true)],
+            [], Leads: 1),
     ];
 
     // Places: the duty's own trigger and start markers, moved onto open floor where a marker has none.
