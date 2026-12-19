@@ -226,6 +226,21 @@ internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 P
             [new(15729, 12066, "Furcas", true), new(15730, 12067, "visitant voidskipper"), new(15730, 12067, "visitant voidskipper"),
              new(15732, 12069, "visitant persona")],
             []),
+        // The Key to Victory: the ambush at the Saltery before the Avenger. A Spectacle for the Ages: the grand melee
+        // before the duel. The Protector and the Destroyer: Otis Oathbroken's platform before Gwyddrud.
+        new(158, 1, "Saltery ambush", new(-288.06f, 11.3f, 202.39f),
+            [new(7807, 6357, "12th Legion colossus", true), new(7808, 6358, "12th Legion vanguard"), new(7808, 6358, "12th Legion vanguard"),
+             new(7812, 6359, "12th Legion slasher"), new(7812, 6359, "12th Legion slasher")],
+            [new(7804, 5970, "Lyse"), new(7805, 4130, "Alphinaud"), new(7806, 713, "Thancred"), new(7810, 6356, "Wiscar")]),
+        new(0x80000000u | 5001, 1, "Grand melee", new(-62.58f, 298.9f, -205.33f),
+            [new(5456, 4741, "Storm Commander Rhiki", true), new(5457, 4742, "Serpent Commander Heuloix", true),
+             new(5455, 4740, "Pipin of the Steel Heart"), new(5439, 4733, "flame veteran"), new(5438, 4729, "storm veteran")],
+            [new(5452, 4738, "Emmanellain the Lofty"), new(5451, 4737, "the Mongrel"), new(5449, 4735, "Aymeric the Blue"),
+             new(5450, 4736, "Lucia the Radiant")], Leads: 2),
+        new(0x80000000u | 5075, 1, "Otis Oathbroken", new(350f, 70f, -14f),
+            [new(17218, 13168, "Otis Oathbroken", true), new(17213, 13162, "Everkeep aerostat"), new(17213, 13162, "Everkeep aerostat"),
+             new(17222, 13163, "Everkeep turret"), new(17217, 13164, "Everkeep sentry R10")],
+            [new(17208, 12487, "Wuk Lamat"), new(17209, 9869, "Alisaie")]),
     ];
 
     internal static PreBattle? Find(uint key) => Array.Find(All, p => p.Key == key);

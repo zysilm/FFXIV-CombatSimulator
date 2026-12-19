@@ -90,7 +90,7 @@ foreach (var roster in QuestBattleCatalog.Rosters)
     var (zone, anchor) = QuestMapAnchors.Lookup(roster.Battle);
     Check(zone > 0 && anchor > 0 && QuestBattleCatalog.Anchors[roster.Battle] == (zone, anchor));
     Check(QuestMapAnchors.IsTaskMap(roster.Battle) == QuestBattleCatalog.IsTaskMap(roster.Battle));
-    Check(roster.Enemies.Length is > 0 and <= 5 && roster.Allies.Length <= 3 &&
+    Check(roster.Enemies.Length is > 0 and <= 5 && roster.Allies.Length <= 4 &&
         roster.Enemies.Concat(roster.Allies).All(a => a.BaseId > 0 && a.NameId > 0 && a.Name.Length > 0));
 }
 Check(QuestRosterMap.All.All(r => !QuestBattleCatalog.IsTaskMap(r.Battle)));
@@ -101,7 +101,7 @@ Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.Ordin
 Check(PreBattle.All.Select(p => p.Key).SequenceEqual(new uint[] { 65691, 131227, 196763, 262299, 65727, 131263,
     2147554225, 2147619761, 2147685297, 2147750833, 2147816369, 2147881905, 2147947441, 2148012977, 2148078513,
     2147554210, 2147554228, 2147619764, 65686, 131222, 65696, 65597, 65572, 65717,
-    65548, 65574, 65601, 65643, 65703, 2147554192, 2147619728, 2147554249 }));
+    65548, 65574, 65601, 65643, 65703, 2147554192, 2147619728, 2147554249, 65694, 2147554185, 2147554259 }));
 foreach (var pre in PreBattle.All)
 {
     Check(pre.Key == pre.Battle + pre.Number * 65536 && (pre.Battle >= 0x80000000u) == (pre.Key >= 0x80000000u));
@@ -150,6 +150,21 @@ Check(QuestRosterMap.Profiles.Where(r => r.Cut == 1394).Single().Battle == 155 &
 Check(QuestRosterMap.Resolve(155, 1394) is { Title: "In Crimson It Began", Enemies: [{ BaseId: 7332 }], Allies.Length: 0 });
 Check(QuestRosterMap.Resolve(191, 2041) is { Title: "A Feast of Lies", Enemies: [{ BaseId: 10586 }], Allies.Length: 3 });
 Check(DutyBattle.Find(0x80000000u | 100) is { Zone: 1242, Anchor: 0, LayoutPoint: { Y: -87.9f } });
+// The battles added from the missing-quest list: eleven quest battles and solo duties of their own, three earlier fights.
+// A scene that only the quest plays (never its battle) does not start a battle, as with 150 and 160.
+foreach (var battle in new uint[] { 62, 158, 159, 178, 186, 192 })
+    Check(QuestRosterMap.Resolve(battle, 0) is { Cut: 0 } && QuestBattleCatalog.Anchors.ContainsKey(battle) &&
+        QuestMapAnchors.Landing(battle) is { } spot && float.IsFinite(spot.X + spot.Y + spot.Z));
+foreach (var instance in new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 })
+    Check(FieldBattle.Find(0x80000000u | instance) is { Point: { } point, Field: 0, Anchor: 0 } field && float.IsFinite(point.X + point.Y + point.Z) &&
+        field.Roster is { Cut: 0 } && field.Roster.Enemies.Any(e => e.Boss) && QuestRosterMap.Resolve(field.Roster.Battle, 0) == field.Roster);
+// The three that start at an NPC of the open-world map: the event map is named with the NPC's object.
+Check(QuestMapAnchors.FieldAnchored(159) == (670u, 1020503u) && QuestMapAnchors.FieldAnchored(178) == (634u, 1024989u) &&
+    QuestMapAnchors.FieldAnchored(163) == (685u, 1020056u) && QuestMapAnchors.FieldAnchored(62) == null &&
+    QuestMapAnchors.Lookup(159) == (612u, 6829584u) && QuestMapAnchors.Lookup(178) == (614u, 7226598u));
+Check(PreBattle.Find(158 + 65536) is { Number: 1, Cut: 0, Music: null } saltery && saltery.Roster.Title == "The Key to Victory - Pre 1: Saltery ambush" &&
+    PreBattle.Find((0x80000000u | 5001) + 65536) is { Leads: 2 } melee && melee.Allies.All(a => a.Name != "Hilda") &&
+    PreBattle.Find((0x80000000u | 5075) + 65536) is { Cut: 0 } otis && otis.Enemies[0].BaseId == 17218 && otis.Main == FieldBattle.Find(0x80000000u | 5075)!.Roster);
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71);
