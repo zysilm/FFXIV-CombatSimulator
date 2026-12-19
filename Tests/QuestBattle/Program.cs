@@ -81,14 +81,19 @@ Check(FieldBattle.All.Select(f => f.Quest).Distinct().Count() == FieldBattle.All
 Check(FieldBattle.Find(0x80000000u | 5009) is { EventZone: 708, Quest: 68098, Point: not null } deck &&
     deck.Roster.Enemies.Select(e => e.BaseId).SequenceEqual(new uint[] { 7144, 7145, 7146, 7149 }) &&
     deck.Roster.Allies.Single().BaseId == 7148);
-Check(QuestBattleCatalog.Anchors.Count == QuestBattleCatalog.Rosters.Length);
+Check(QuestBattleCatalog.Anchors.Count + QuestBattleCatalog.Rosters.Count(r => QuestMapAnchors.EventOnly(r.Battle) != null) == QuestBattleCatalog.Rosters.Length);
 foreach (var roster in QuestBattleCatalog.Rosters)
 {
     Check(roster.Battle is > 0 and < 5000 && QuestRosterMap.All.All(r => r.Battle != roster.Battle));
     Check(QuestRosterMap.Resolve(roster.Battle, roster.Cut) == roster);
     Check(roster.Cut == 0 || QuestRosterMap.Resolve(roster.Battle, 0) == null);
     var (zone, anchor) = QuestMapAnchors.Lookup(roster.Battle);
-    Check(zone > 0 && anchor > 0 && QuestBattleCatalog.Anchors[roster.Battle] == (zone, anchor));
+    // An event map without a Level row and without a field map of its background has its own point instead of an anchor.
+    if (QuestMapAnchors.EventOnly(roster.Battle) is { } only)
+        Check(zone == 0 && anchor == 0 && !QuestBattleCatalog.Anchors.ContainsKey(roster.Battle) && QuestBattleCatalog.IsTaskMap(roster.Battle) &&
+            only.Zone > 0 && float.IsFinite(only.Point.X + only.Point.Y + only.Point.Z));
+    else
+        Check(zone > 0 && anchor > 0 && QuestBattleCatalog.Anchors[roster.Battle] == (zone, anchor));
     Check(QuestMapAnchors.IsTaskMap(roster.Battle) == QuestBattleCatalog.IsTaskMap(roster.Battle));
     Check(roster.Enemies.Length is > 0 and <= 5 && roster.Allies.Length <= 4 &&
         roster.Enemies.Concat(roster.Allies).All(a => a.BaseId > 0 && a.NameId > 0 && a.Name.Length > 0));
@@ -165,6 +170,29 @@ Check(QuestMapAnchors.FieldAnchored(159) == (670u, 1020503u) && QuestMapAnchors.
 Check(PreBattle.Find(158 + 65536) is { Number: 1, Cut: 0, Music: null } saltery && saltery.Roster.Title == "The Key to Victory - Pre 1: Saltery ambush" &&
     PreBattle.Find((0x80000000u | 5001) + 65536) is { Leads: 2 } melee && melee.Allies.All(a => a.Name != "Hilda") &&
     PreBattle.Find((0x80000000u | 5075) + 65536) is { Cut: 0 } otis && otis.Enemies[0].BaseId == 17218 && otis.Main == FieldBattle.Find(0x80000000u | 5075)!.Roster);
+// The disciple, role and side quest battles: quest battles by key, solo duties by instance.
+var questList = new uint[] { 13, 19, 50, 54, 83, 153, 154, 156, 161, 164, 165, 166, 169, 170, 176, 182, 183, 187, 189, 190, 193, 194, 196 };
+var soloList = new uint[] { 5007, 5012, 5014, 5016, 5018, 5019, 5020, 5027, 5029, 5030, 5033, 5034, 5036, 5066, 5078, 5082 };
+foreach (var battle in questList)
+{
+    Check(QuestRosterMap.Resolve(battle, 0) is { Cut: 0 } roster && QuestBattleCatalog.Rosters.Contains(roster) && roster.Enemies.Length is > 0 and <= 5 && roster.Allies.Length <= 4);
+    Check(QuestMapAnchors.Lookup(battle) != default || QuestMapAnchors.EventOnly(battle) != null);
+}
+foreach (var instance in soloList)
+    Check(FieldBattle.Find(0x80000000u | instance) is { } field && field.Roster is { Cut: 0 } && field.Roster.Enemies.Length is > 0 and <= 5 && field.Roster.Allies.Length <= 4 &&
+        field.Roster.Enemies.Any(e => e.Boss) && field.Quest != 0 && (field.Point != null ? field.Field == 0 && float.IsFinite(field.Point.Value.X + field.Point.Value.Y + field.Point.Value.Z)
+            : field.Field != 0 && field.Anchor != 0 && QuestMapAnchors.Landing(field.Roster.Battle) is { } arena && float.IsFinite(arena.X + arena.Y + arena.Z)));
+// Four quest battle rows name no quest: the override table is the one place that says which quest each stands for.
+Check(QuestCategory.QuestOverrides.OrderBy(o => o.Key).SequenceEqual(new KeyValuePair<uint, uint>[] { new(13, 69398), new(19, 65797), new(50, 65992), new(54, 65627) }));
+Check(QuestCategory.QuestOfRow(13, 854246) == 69398 && QuestCategory.QuestOfRow(54, 852182) == 65627 && QuestCategory.QuestOfRow(14, 12345) == 12345);
+// Event maps with neither a Level row nor a field map of their background: the map and the point are listed.
+Check(new uint[] { 166, 170, 176 }.All(b => QuestMapAnchors.EventOnly(b) is { Zone: > 0 } && QuestMapAnchors.IsTaskMap(b) && QuestMapAnchors.Lookup(b) == default) &&
+    QuestMapAnchors.EventOnly(183) == null && QuestMapAnchors.EventOnly(62) == null);
+// Battles that start at an NPC or object of the open-world map: the event map is named with that object.
+Check(new[] { (154u, 664u), (156u, 667u), (164u, 675u), (169u, 678u), (182u, 760u), (187u, 869u), (190u, 872u), (193u, 865u), (194u, 866u), (196u, 871u) }
+    .All(p => QuestMapAnchors.FieldAnchored(p.Item1) is { } npc && npc.EventZone == p.Item2 && npc.Object > 1000000 && QuestMapAnchors.Lookup(p.Item1).Zone > 0));
+// A name pair the snapshot lacks, proved by the quest battle script (The Power to Protect).
+Check(CombatSimulator.Npcs.BattleNpcNameResolver.ProvenPairs.Contains((7115u, 6299u)) && QuestBattleCatalog.Rosters.Single(r => r.Battle == 153).Enemies[0] is { BaseId: 7115, NameId: 6299 });
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71);

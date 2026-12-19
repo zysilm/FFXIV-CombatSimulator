@@ -43,12 +43,20 @@ internal static class BattleNpcNameResolver
         return result;
     }
 
+    // Pairs the snapshot lacks but the game itself proves: the quest battle's own script names both ids.
+    // The Power to Protect: BNPCBASE_BOSS = 7115 (the armoured weapon) with BNPCNAME_THEOBALD_VOICE = 6299.
+    // The Path Infernal: base 16357 is Clive (ModelChara 3979 and the face of his event NPC); base 16356, the only one of
+    // model m0847, is the monster the quest's cutscenes show beside Ifrit (m0096) and Torgal (m0858): the Infernal Shadow.
+    internal static readonly (uint Appearance, uint Name)[] ProvenPairs = [(7115, 6299), (16356, 12564), (16357, 12565)];
+
     // Castrum Abania's Number XXIV is absent from the bundled snapshot.
     // Keep the dungeon appearance distinct from Subject Number XXIV (16187).
     internal static IReadOnlyDictionary<uint, uint[]> ReadCatalogLinks(Stream stream)
     {
         var links = ReadLinks(stream);
         links.TryAdd(6829, [6267]);
+        foreach (var (appearance, name) in ProvenPairs)
+            links[appearance] = links.TryGetValue(appearance, out var known) && !known.Contains(name) ? [.. known, name] : links.GetValueOrDefault(appearance) ?? [name];
         return links;
     }
 

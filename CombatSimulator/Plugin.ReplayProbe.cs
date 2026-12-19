@@ -135,7 +135,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
     private void BuildBattleIndex()
     {
         var quests = Services.DataManager.GetExcelSheet<Quest>();
-        var byQuest = Services.DataManager.GetExcelSheet<QuestBattle>().ToLookup(b => b.Quest.RowId);
+        var byQuest = Services.DataManager.GetExcelSheet<QuestBattle>().ToLookup(b => QuestCategory.QuestOfRow(b.RowId, b.Quest.RowId));
         var index = new System.Collections.Generic.Dictionary<string, BattleLink>(StringComparer.OrdinalIgnoreCase);
         var sceneIds = new System.Collections.Generic.Dictionary<string, uint[]>(StringComparer.OrdinalIgnoreCase);
         // A repeated title is usable when only one of its rows has scenes to replay.

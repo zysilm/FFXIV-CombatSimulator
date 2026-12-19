@@ -37,6 +37,22 @@ internal static class QuestMapAnchors
         // on the road, moved 2 m from its Level row to open floor (30 of 36 on the collision files).
         186 => new(-232.06f, 87.83f, -519.59f),
         192 => new(317.28f, 307.76f, -380.25f),
+        // The missing quest battles of the disciples of war and magic and the role quests: the script's own fight range
+        // (event range, boss spot or first pack) where the Level row stands elsewhere; each point checked on the collision files.
+        13 => new(35f, 10.1f, -15f),
+        50 => new(-111.94f, 45.13f, -246.53f),
+        54 => new(-510.14f, 6f, 29.18f),
+        83 => new(-4.1f, 39.95f, 237.78f),
+        153 => new(76.2f, 62.4f, -659.6f),
+        154 => new(21.01f, 10.5f, -212.57f),
+        156 => new(12.67f, 9.29f, 3.15f),
+        161 => new(-530.79f, -17.68f, 48f),
+        164 => new(-237.01f, -38.66f, 521.66f),
+        169 => new(-384.27f, 40.4f, 484.91f),
+        // Duties that are a copy of a field map: the boss arena, not the Level row that starts the quest.
+        0x80000000u | 5030 => new(-117.08f, 0.01f, -760.98f),
+        0x80000000u | 5033 => new(-440f, -121.68f, -676f),
+        0x80000000u | 5034 => new(-247.11f, 10.05f, 688.33f),
         _ => null
     };
 
@@ -47,6 +63,26 @@ internal static class QuestMapAnchors
         163 => (685, 1020056),
         159 => (670, 1020503),
         178 => (634, 1024989),
+        154 => (664, 1021261),
+        156 => (667, 1021309),
+        164 => (675, 1021442),
+        169 => (678, 1019590),
+        182 => (760, 2009283),
+        187 => (869, 2009948),
+        190 => (872, 2010170),
+        193 => (865, 1029041),
+        194 => (866, 1029121),
+        196 => (871, 2010407),
+        _ => null
+    };
+
+    // Quest battles whose event map has neither a Level row of its own nor a field map of the same background: the
+    // event map is the only map, and the point is where the script starts the fight (its boss or arena range).
+    internal static (uint Zone, Vector3 Point)? EventOnly(uint battle) => battle switch
+    {
+        166 => (676, new(377.78f, -39f, -59.8f)),
+        170 => (701, new(25.82f, 13.94f, -0.69f)),
+        176 => (721, new(199.93f, 44f, -132.5f)),
         _ => null
     };
 

@@ -81,6 +81,16 @@ internal static class Ordering
         check(order.Story(Story(Solo(5001) + 65536)) + 1 == order.Story(Story(Solo(5001))) && order.Story(Story(Solo(5075) + 65536)) + 1 == order.Story(Story(Solo(5075))) &&
             order.Story(Story(158 + 65536)) + 1 == order.Story(Story(158)), "earlier fights of the missing-quest list stand right before their main entry");
 
+        // The disciple, role and side quest battles are ranked in their expansion's story order: a main scenario quest
+        // among the main scenario, the others right after the quests they follow.
+        var listKeys = new uint[] { 13, 19, 50, 54, 83, 153, 154, 156, 161, 164, 165, 166, 169, 170, 176, 182, 183, 187, 189, 190, 193, 194, 196 }
+            .Concat(new uint[] { 5007, 5012, 5014, 5016, 5018, 5019, 5020, 5027, 5029, 5030, 5033, 5034, 5036, 5066, 5078, 5082 }.Select(i => 0x80000000u | i));
+        foreach (var key in listKeys)
+        {
+            var at = inOrder.FindIndex(r => r.Battle == key);
+            check(at >= 0 && order.Story(inOrder[at]) != int.MaxValue, $"battle {key}: ranked");
+            Console.WriteLine($"  Story order of {inOrder[at].Title}: after {string.Join(" / ", inOrder.Skip(Math.Max(0, at - 1)).Take(Math.Min(1, at)).Select(r => r.Title))}, before {string.Join(" / ", inOrder.Skip(at + 1).Take(1).Select(r => r.Title))}");
+        }
         // Main scenario battles follow the scenario guide (ScenarioTree) order.
         uint QuestId(QuestRoster r) => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id));
         var msq = profiles.Select(r => (Roster: r, Quest: QuestId(r)))

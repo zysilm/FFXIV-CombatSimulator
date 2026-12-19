@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Numerics;
 using Lumina.Excel.Sheets;
 
@@ -62,6 +63,15 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
             if (duty.LandingY is float floor) position.Y = floor;
             if (!float.IsFinite(position.X + position.Y + position.Z)) return null;
             return new(duty.Zone, position, zoneRow.PlaceName.Value.Name.ExtractText(), true, true);
+        }
+        if (QuestMapAnchors.EventOnly(battle) is { } only)
+        {
+            // The event map is the only map: it must carry this quest battle and its duty finder entry.
+            if (territory(only.Zone) is not { } alone || alone.RowId != only.Zone || alone.TerritoryIntendedUse.RowId != 9 ||
+                alone.QuestBattle.RowId != battle || alone.Bg.ExtractText().Length == 0 ||
+                alone.ContentFinderCondition.ValueNullable is not { } link || link.ContentLinkType != 5 || link.Content.RowId != battle ||
+                !float.IsFinite(only.Point.X + only.Point.Y + only.Point.Z)) return null;
+            return new(alone.RowId, only.Point, alone.PlaceName.Value.Name.ExtractText(), true, true);
         }
         var (zone, anchor) = QuestMapAnchors.Lookup(battle);
         if (zone == 0 || territory(zone) is not { } t || t.RowId != zone ||
@@ -127,12 +137,21 @@ internal static class QuestCategory
         return section is 0 or 1 ? 1 : section != 6 ? 2 : category.RowId == 95 ? 4 : 3;
     }
 
+    // QuestBattle rows whose Quest column names no quest row (the sheet holds 852184 and the like), and the quest
+    // that starts each. A second quest row of the same name shares the battle (19 with 65824, 50 with 65993, 54 with
+    // 65683, 13 with 66276): the listed one carries the main scenario or class journal group, so the battle stands under it.
+    internal static readonly Dictionary<uint, uint> QuestOverrides = new() { [13] = 69398, [19] = 65797, [50] = 65992, [54] = 65627 };
+
+    // The quest a QuestBattle row stands for: every reader of the row's Quest column goes through here.
+    internal static uint QuestOfRow(uint battle, uint rowQuest) => QuestOverrides.GetValueOrDefault(battle, rowQuest);
+
     // Zero for dungeons, trials and unknown rows.
     internal static uint QuestOf(uint battle, Func<uint, QuestBattle?> row)
     {
         // An earlier fight belongs to its main entry's quest.
         battle = PreBattle.QuestBattleOf(battle);
         if (FieldBattle.Find(battle) is { } field) return field.Quest;
-        return DutyBattle.Find(battle) == null && row(battle) is { } quest ? quest.Quest.RowId : 0;
+        if (DutyBattle.Find(battle) != null || row(battle) is not { } quest) return 0;
+        return QuestOverrides.GetValueOrDefault(battle, quest.Quest.RowId);
     }
 }

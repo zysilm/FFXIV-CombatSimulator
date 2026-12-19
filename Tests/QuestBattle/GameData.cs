@@ -62,22 +62,30 @@ internal static class GameData
         // Earlier entries keep resolving through the same path.
         foreach (var roster in QuestRosterMap.Profiles) Check(Map(roster.Battle) != null, $"{roster.Title}: map does not resolve");
 
+        // The override table holds exactly the rows whose Quest column names no quest, and names a quest that starts the battle.
+        foreach (var (row, questOfRow) in QuestCategory.QuestOverrides)
+        {
+            Check(quests.GetRowOrDefault(battles.GetRow(row).Quest.RowId) is not { } named || named.Name.ExtractText().Length == 0, $"qb{row}: the Quest column names a quest, no override needed");
+            Check(quests.GetRow(questOfRow).QuestParams.Any(p => p.ScriptArg == row && p.ScriptInstruction.ToString().StartsWith("QUESTBATTLE", StringComparison.Ordinal)), $"qb{row}: quest {questOfRow} does not start it");
+        }
         foreach (var roster in QuestBattleCatalog.Rosters)
         {
             var battle = battles.GetRowOrDefault(roster.Battle);
-            Check(battle != null && quests.GetRowOrDefault(battle.Value.Quest.RowId) is { } quest &&
+            // The quest of a row is its Quest column, or the override table where that column names no quest row.
+            uint questId = QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id));
+            Check(battle != null && quests.GetRowOrDefault(questId) is { } quest &&
                 quest.Name.ExtractText().Length > 0 && roster.Title.StartsWith(quest.Name.ExtractText().Trim(), StringComparison.Ordinal),
                 $"{roster.Title}: quest row");
-            Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == battle!.Value.Quest.RowId, $"{roster.Title}: quest lookup");
-            Check(QuestBattleCatalog.Rosters.Count(r => battles.GetRow(r.Battle).Quest.RowId == battle.Value.Quest.RowId) == 1 &&
-                QuestRosterMap.All.All(r => battles.GetRow(r.Battle).Quest.RowId != battle.Value.Quest.RowId),
+            Check(questId == QuestCategory.QuestOfRow(roster.Battle, battle!.Value.Quest.RowId), $"{roster.Title}: quest lookup");
+            Check(QuestBattleCatalog.Rosters.Count(r => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id)) == questId) == 1 &&
+                QuestRosterMap.All.All(r => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id)) != questId),
                 $"{roster.Title}: repeated phase");
             var map = Map(roster.Battle)!;
             Check(map.TaskMap == QuestBattleCatalog.IsTaskMap(roster.Battle), $"{roster.Title}: task map flag");
             if (roster.Cut != 0)
                 Check(battle.Value.QuestBattleParams.Any(p => p.ScriptValue == roster.Cut &&
                     BattleSceneFilter.Classify(p.ScriptInstruction.ToString()) != BattleSceneKind.None) &&
-                    game.GetExcelSheet<CompleteJournal>()!.Any(j => j.Unknown0 + 65536u == battle.Value.Quest.RowId &&
+                    game.GetExcelSheet<CompleteJournal>()!.Any(j => j.Unknown0 + 65536u == questId &&
                         j.Cutscene.Any(c => c.RowId == roster.Cut)), $"{roster.Title}: journal scene");
         }
         foreach (var field in FieldBattle.All)
@@ -140,6 +148,11 @@ internal static class GameData
             .Concat(new uint[] { 0x80000000u | 5001, 0x80000000u | 5075 }.Select(i => i + 65536)).ToArray();
         Check(missing.All(k => QuestRosterMap.Resolve(k, 0) != null), "a battle of the missing-quest list is not in the catalogue");
         CollisionLanding.CheckAll(game, missing, Map, Check);
+        // The disciple, role and side quest battles stand on collision floor the same way.
+        var listed = new uint[] { 13, 19, 50, 54, 83, 153, 154, 156, 161, 164, 165, 166, 169, 170, 176, 182, 183, 187, 189, 190, 193, 194, 196 }
+            .Concat(new uint[] { 5007, 5012, 5014, 5016, 5018, 5019, 5020, 5027, 5029, 5030, 5033, 5034, 5036, 5066, 5078, 5082 }.Select(i => 0x80000000u | i)).ToArray();
+        Check(listed.All(k => QuestRosterMap.Resolve(k, 0) != null), "a battle of the quest list is not in the catalogue");
+        CollisionLanding.CheckAll(game, listed, Map, Check);
 
         // Fight Only offers a normal and an event map. Count what each entry can use.
         var kinds = new Dictionary<string, int[]>();
@@ -161,7 +174,7 @@ internal static class GameData
         }
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
-        Check(kinds["Quest battle"].SequenceEqual(new[] { 166, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 22, 0, 55, 0 }) &&
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 185, 0, 20, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 25, 0, 68, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
 
@@ -212,6 +225,19 @@ internal static class GameData
             "journal sections moved");
         Check(QuestCategory.Classify(quests.GetRow(68098)) == 3 && QuestCategory.Classify(quests.GetRow(68051)) == 1 &&
             QuestCategory.Classify(quests.GetRow(70359)) == 4 && QuestCategory.Classify(quests.GetRow(70255)) == 2, "category samples");
+        // Each battle of the disciple, role and side quest list stands in its quest's own journal group
+        // (1 main scenario, 2 side quests, 3 class and job quests, 4 role quests), whichever map it is fought on.
+        var groups = new Dictionary<uint, int>
+        {
+            [13] = 1, [183] = 2, [182] = 2, [0x80000000u | 5036] = 2, [0x80000000u | 5027] = 2, [0x80000000u | 5066] = 2,
+            [187] = 4, [190] = 4, [196] = 4,
+        };
+        foreach (var key in new uint[] { 19, 50, 54, 83, 153, 154, 156, 161, 164, 165, 166, 169, 170, 176, 189, 193, 194 }
+                     .Concat(new uint[] { 5007, 5012, 5014, 5016, 5018, 5019, 5020 }.Select(i => 0x80000000u | i))) groups[key] = 3;
+        foreach (var key in new uint[] { 5029, 5030, 5033, 5034, 5078, 5082 }.Select(i => 0x80000000u | i)) groups[key] = 4;
+        foreach (var (key, group) in groups)
+            Check(QuestCategory.Classify(quests.GetRow(QuestCategory.QuestOf(key, id => battles.GetRowOrDefault(id)))) == group,
+                $"battle {key & 0x7FFFFFFF}: journal group {group}");
         var counts = new int[QuestCategory.Names.Length];
         foreach (var roster in QuestRosterMap.Profiles)
             if (QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) is var id and not 0)
