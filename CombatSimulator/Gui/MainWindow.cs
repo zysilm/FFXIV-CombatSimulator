@@ -2374,8 +2374,8 @@ public partial class MainWindow : IDisposable
 
     // The "Ground contact detection" choices and their names, which differ from the library's.
     private static readonly GroundContactMode[] GroundContactOrder =
-        { GroundContactMode.Relaxed, GroundContactMode.Standard, GroundContactMode.SlopesOnly, GroundContactMode.Disabled };
-    private static readonly string[] GroundContactLabels = { "Standard", "Enhanced", "Only on slopes", "Disabled" };
+        { GroundContactMode.Standard, GroundContactMode.Balanced, GroundContactMode.Relaxed, GroundContactMode.SlopesOnly, GroundContactMode.Disabled };
+    private static readonly string[] GroundContactLabels = { "Enhanced", "Balanced", "Pose Keeping", "Only on slopes", "Disabled" };
 
     private static readonly string[] OthersSkillEffectLabels = { "All", "Limited", "None" };
 
@@ -3299,8 +3299,9 @@ public partial class MainWindow : IDisposable
                         config.Save();
                     }
                     HelpMarker("Starts physics early when the falling body reaches the ground or another body, so it does not sink in.\n" +
-                               "Standard: on slopes, and on flat ground only when the head or chest has sunk more than 5 cm into it.\n" +
                                "Enhanced: as soon as the body reaches the ground, flat or sloped.\n" +
+                               "Balanced: on slopes, and on flat ground once the upper body has landed and is nearly still (not while it is still falling, not for a kneeling or sitting body).\n" +
+                               "Pose Keeping (default): on slopes, and on flat ground only when the head or chest has sunk more than 5 cm into it.\n" +
                                "Only on slopes: on flat ground the death animation plays on.\n" +
                                "Disabled: never starts early.\n" +
                                "Falling onto another body works the same in all but Disabled.");

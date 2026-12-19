@@ -277,7 +277,7 @@ public partial class Configuration : IPluginConfiguration
     // RagdollActivationDelay seconds; the others find the moment from the animation or the fall.
     public int RagdollTriggerMode { get; set; } = 5; // When the body has stopped moving
     // What contact starts physics before that moment: the library's GroundContactMode. The dropdown has its own names:
-    // "Standard" is the library's Relaxed (the default), "Enhanced" its Standard (MainWindow.GroundContactOrder).
+    // "Pose Keeping" is the library's Relaxed (the default), "Enhanced" its Standard, "Balanced" its Balanced (MainWindow.GroundContactOrder).
     public int GroundContactDetection { get; set; } = 1;
     // Ragdoll tab > Ragdoll Trigger Profiles (2026-12-14): saved death animation mod/option + trigger pairs, and the
     // one in use (its Id; empty: None, the user's own Penumbra settings). New lists: no migration needed.
