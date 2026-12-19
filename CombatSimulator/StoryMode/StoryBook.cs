@@ -90,11 +90,20 @@ internal sealed class StoryBook
         return book;
     }
 
-    /// <summary>The battle's own story, or the generic one of its kind of enemy; null only when the files are missing.</summary>
+    /// <summary>The battle whose story is told: itself when it has one, else its main battle (an earlier fight of it), else itself.</summary>
+    internal uint Source(uint battle)
+    {
+        if (ByBattle.ContainsKey(battle)) return battle;
+        var main = PreBattle.QuestBattleOf(battle);
+        return ByBattle.ContainsKey(main) ? main : battle;
+    }
+
+    /// <summary>The battle's own story, the story of its main battle, or the generic one of its kind of enemy; null only when the files are missing.</summary>
     internal StoryText? Find(uint battle, string language)
     {
+        battle = Source(battle);
         var text = ByBattle.TryGetValue(battle, out var entry) ? entry.Text
-            : Generic.GetValueOrDefault(Kinds.GetValueOrDefault(battle, DefaultKind)) ?? Generic.GetValueOrDefault(DefaultKind);
+            : Generic.GetValueOrDefault(Kinds.GetValueOrDefault(battle, Kinds.GetValueOrDefault(PreBattle.QuestBattleOf(battle), DefaultKind))) ?? Generic.GetValueOrDefault(DefaultKind);
         return text?.GetValueOrDefault(language) ?? text?.GetValueOrDefault(StoryLanguage.English);
     }
 

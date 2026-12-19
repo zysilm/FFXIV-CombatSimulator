@@ -95,7 +95,9 @@ internal sealed class BattleNames
                         if (!english) title = $"{dutyName} - {names.Actors(Leaders(duty.Bosses), " & ")}";
                     }
                     else
+                        // A boss room's earlier fight is named after the room, not after its boss (DutyBattle.PreBase).
                         title = duty.RoomNumber == 0 ? dutyName
+                            : pre != null ? $"{dutyName} - Boss {duty.RoomNumber}"
                             : $"{dutyName} - Boss {duty.RoomNumber}: {names.Actors(duty.Bosses, " & ")}";
                 }
             }
@@ -105,7 +107,7 @@ internal sealed class BattleNames
                 quests.GetRowOrDefault(questId) is { } quest)
                 title = Text(quest.Name);
             if (title != null && pre != null)
-                title = $"{title} - Pre {pre.Number}: {(string.Equals(title, pre.Main.Title, StringComparison.OrdinalIgnoreCase)
+                title = $"{title} - Pre {pre.Number}: {(string.Equals(title, pre.Base, StringComparison.OrdinalIgnoreCase)
                     ? pre.Who : names.Actors(pre.Enemies.Take(pre.Leads), " & "))}";
             if (title != null) names.titles[roster.Battle] = title;
         }

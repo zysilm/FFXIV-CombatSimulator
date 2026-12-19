@@ -15,8 +15,8 @@ namespace CombatSimulator;
 // row. A chain without a main scenario prerequisite starts after the last main scenario quest
 // of its expansion at or below its first quest's level. A duty sits right after the quest that unlocks it
 // (Quest.InstanceContentUnlock), or by its required level the same way when none does.
-// A duty's rooms run Boss 1, Boss 2, ... then the final boss; a quest battle's earlier fights
-// Pre 1, Pre 2, ... then the quest battle.
+// A duty's rooms run Boss 1, Boss 2, ... then the final boss; the earlier fights of a quest battle or of a duty's
+// room (or final boss) Pre 1, Pre 2, ... then that entry.
 //
 // Duty order (Dungeon, Trial and Raid filters): the Duty Finder's own order,
 // ContentFinderCondition.SortKey, then the rooms as above.
@@ -30,7 +30,7 @@ internal sealed class BattleOrder
     internal int Story(QuestRoster roster) => story.GetValueOrDefault(roster.Battle, int.MaxValue);
     internal int Duty(QuestRoster roster) => duty.GetValueOrDefault(roster.Battle, int.MaxValue);
 
-    private readonly record struct Key(int Anchor, int Step, int Level, int Journal, uint Owner, int Room, uint Battle) : IComparable<Key>
+    private readonly record struct Key(int Anchor, int Step, int Level, int Journal, uint Owner, long Room, uint Battle) : IComparable<Key>
     {
         public int CompareTo(Key o)
         {
@@ -46,7 +46,8 @@ internal sealed class BattleOrder
     }
 
     // The final boss after every numbered room.
-    private static int RoomOrder(DutyBattle d) => d.RoomNumber == 0 ? int.MaxValue : (int)d.RoomNumber;
+    // Each earlier fight (Pre N) of a room sits directly before it, in number order (the main entry is part 255).
+    private static long RoomOrder(DutyBattle d, PreBattle? pre) => (d.RoomNumber == 0 ? int.MaxValue : (long)d.RoomNumber) * 256 + (pre?.Number ?? 255);
 
     internal static BattleOrder Build(IEnumerable<QuestRoster> rosters, ExcelSheet<Quest> quests, ExcelSheet<QuestBattle> battles,
         ExcelSheet<ScenarioTree> scenario, ExcelSheet<ContentFinderCondition> duties, ExcelSheet<CompleteJournal> journal)
@@ -91,7 +92,7 @@ internal sealed class BattleOrder
             if (anchor < 0) anchor = AtLevel(q.Expansion.RowId, q.ClassJobLevel[0]);
             return memo[id] = (anchor, depth + 1);
         }
-        Key QuestKey(uint id, int extraStep, uint battle, int room)
+        Key QuestKey(uint id, int extraStep, uint battle, long room)
         {
             if (quests.GetRowOrDefault(id) is not { } q) return new(int.MaxValue, 0, 0, int.MaxValue, id, room, battle);
             var (anchor, depth) = Chain(id, 0);
@@ -114,16 +115,17 @@ internal sealed class BattleOrder
                 unlock[q.InstanceContentUnlock.RowId] = q.RowId;
 
         var storyKeys = new List<(uint Battle, Key Key)>();
-        var dutyKeys = new List<(uint Battle, (int Sort, int Room, uint Battle) Key)>();
+        var dutyKeys = new List<(uint Battle, (int Sort, long Room, uint Battle) Key)>();
         foreach (var roster in rosters)
         {
-            if (DutyBattle.Find(roster.Battle) is { } d)
+            var pre = PreBattle.Find(roster.Battle);
+            if (DutyBattle.Find(pre?.Battle ?? roster.Battle) is { } d)
             {
                 // Save the Queen's duty finder row links to a PublicContent row (link 3, ContentType 29), not to an instance.
                 ContentFinderCondition cfc = default;
                 if (d.Type == DutyType.SaveTheQueen) publics.TryGetValue(d.ContentRow, out cfc);
                 else finder.TryGetValue(d.Instance, out cfc);
-                int room = RoomOrder(d);
+                long room = RoomOrder(d, pre);
                 // Duties unlocked together keep their duty finder order; the fights of one field operation their scene order.
                 uint order = cfc.RowId == 0 || d.Type == DutyType.SaveTheQueen ? d.Instance : cfc.SortKey;
                 Key key;
@@ -141,7 +143,7 @@ internal sealed class BattleOrder
                 continue;
             }
             var quest = QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id));
-            int part = PreBattle.Find(roster.Battle) is { } pre ? (int)pre.Number : int.MaxValue;
+            int part = pre != null ? (int)pre.Number : int.MaxValue;
             storyKeys.Add((roster.Battle, quest == 0 ? new(int.MaxValue, 0, 0, int.MaxValue, 0, 0, roster.Battle)
                 : QuestKey(quest, 0, roster.Battle, part)));
         }

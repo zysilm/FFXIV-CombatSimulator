@@ -72,9 +72,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
             id => Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(id),
             id => Services.DataManager.GetExcelSheet<Level>().GetRowOrDefault(id));
         var map = normal ?? special;
-        var duty = DutyBattle.Find(roster.Battle);
+        // An earlier fight (Pre) is of its main entry's kind.
+        var main = PreBattle.QuestBattleOf(roster.Battle);
+        var duty = DutyBattle.Find(main);
         var kind = duty == null ? 2 : DutyKind(duty);
-        var zone = FieldBattle.Find(PreBattle.QuestBattleOf(roster.Battle))?.EventZone ?? map?.Zone ?? 0;
+        var zone = FieldBattle.Find(main)?.EventZone ?? map?.Zone ?? 0;
         var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
         // A Carnivale stage has the expansion of the quest that opens it (its arena is in the first expansion's territory).
         if (duty is { UnlockQuest: not 0 } && Services.DataManager.GetExcelSheet<Quest>().GetRowOrDefault(duty.UnlockQuest) is { } opener)
@@ -92,7 +94,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var title = names.Title(roster);
         var actors = names.Actors(roster.Enemies.Concat(roster.Allies), " ");
         // A Variant dungeon title already names its boss: its rooms and its last boss are listed as they are.
-        var label = duty is { RoomNumber: 0, Type: not DutyType.VariantDungeon } && (duty.Dungeon || DutyBattle.HasRooms(duty.Instance))
+        var label = main == roster.Battle && duty is { RoomNumber: 0, Type: not DutyType.VariantDungeon } && (duty.Dungeon || DutyBattle.HasRooms(duty.Instance))
             ? $"{title} - Final Boss: {names.Actors(roster.Enemies, " & ")}"
             : title;
         // The English title stays searchable on every client.

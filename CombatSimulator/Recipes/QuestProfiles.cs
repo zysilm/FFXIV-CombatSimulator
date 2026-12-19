@@ -21,7 +21,7 @@ internal static class QuestProfiles
         var used = profiles.Select(p => p.Name).ToHashSet(StringComparer.OrdinalIgnoreCase);
         foreach (var roster in QuestRosterMap.Profiles)
         {
-            var duty = DutyBattle.Find(roster.Battle);
+            var duty = DutyBattle.Find(PreBattle.QuestBattleOf(roster.Battle));
             var label = "[CutScene] " + (duty == null ? "" : duty.Kind + " - ") + roster.Title;
             var name = label;
             for (int suffix = 2; !used.Add(name); suffix++) name = $"{label} ({suffix})";

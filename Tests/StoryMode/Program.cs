@@ -67,11 +67,29 @@ foreach (var (battle, kind) in book.Kinds)
 }
 foreach (var (battle, roster) in battles)
 {
-    Check(book.Kinds.ContainsKey(battle), $"kinds.json: {roster.Title} ({battle}) is missing");
+    // An earlier fight without a story of its own tells its main battle's story, so that one must have its own.
+    var source = book.Source(battle);
+    if (source != battle) Check(book.ByBattle.ContainsKey(source) && PreBattle.Find(battle)?.Battle == source, $"{roster.Title}: its main battle has no story");
+    else if (PreBattle.Find(battle) is { } own && !book.ByBattle.ContainsKey(battle)) Check(false, $"{roster.Title}: the main battle (and itself) has no story");
+    else Check(book.Kinds.ContainsKey(battle), $"kinds.json: {roster.Title} ({battle}) is missing");
     foreach (var language in StoryLanguage.Codes)
         Check(book.Find(battle, language) is { Title.Length: > 0, Background.Length: > 0, Defeat.Length: > 0 }, $"{roster.Title}/{language}: no story");
-    var enemy = roster.Enemies.FirstOrDefault(e => e.Boss) ?? roster.Enemies[0];
+    // The enemy name put into the story is the one of the battle whose story is told.
+    var told = battles[source];
+    var enemy = told.Enemies.FirstOrDefault(e => e.Boss) ?? told.Enemies[0];
     Check(book.Chinese.Enemies.ContainsKey(enemy.NameId), $"names.zh.json: {enemy.Name} ({enemy.NameId}) is missing");
+}
+// Earlier fights of a duty's room: no keys of their own in the story files, the room's story is told.
+foreach (var pre in PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null))
+    foreach (var language in StoryLanguage.Codes)
+        Check(!book.ByBattle.ContainsKey(pre.Key) && book.Source(pre.Key) == pre.Battle && book.Find(pre.Key, language) == book.Find(pre.Battle, language),
+            $"{pre.Roster.Title}/{language}: not the story of its main battle");
+// Without a story of its own, the main battle's story is the Pre's; with no story at all, the generic one (the test above fails then).
+{
+    var main = new StoryEntry { Battles = [1], Text = new() { ["en"] = new() { Title = "main" } } };
+    var lone = new StoryBook();
+    lone.ByBattle[1] = main;
+    Check(lone.Source(1) == 1 && lone.Source(2) == 2 && lone.Find(1, "en")!.Title == "main" && lone.Find(2, "en") == null, "story lookup");
 }
 Check(book.Find(0, "xx") is { Title.Length: > 0 }, "unknown battle and language have no English fallback");
 var filled = new StoryText { Background = ["{enemy} at {place}"], Defeat = ["x"], Title = "{enemy}", Reason = "{place}" }.With("A", "B");

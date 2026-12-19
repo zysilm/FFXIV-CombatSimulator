@@ -241,7 +241,7 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
 
     private string EnemyName(string language)
     {
-        var enemies = Array.Find(QuestRosterMap.Profiles, r => r.Battle == Flow.Battle)?.Enemies ?? [];
+        var enemies = Array.Find(QuestRosterMap.Profiles, r => r.Battle == Book.Source(Flow.Battle))?.Enemies ?? [];
         if ((enemies.FirstOrDefault(e => e.Boss) ?? enemies.FirstOrDefault()) is not { } enemy) return "???";
         if (language == StoryLanguage.Chinese && Book.Chinese.Enemies.TryGetValue(enemy.NameId, out var chinese)) return chinese;
         var row = Sheet<BNpcName>(language).GetRowOrDefault(enemy.NameId);

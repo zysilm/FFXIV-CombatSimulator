@@ -21,7 +21,7 @@ internal static class GameChecks
             var (normal, special) = QuestMap.ResolveBoth(roster.Battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
             var place = territories.GetRowOrDefault((special ?? normal)?.Zone ?? 0)?.PlaceName.RowId ?? 0;
             check(place != 0 && book.Chinese.Places.ContainsKey(place), $"names.zh.json: place {place} of {roster.Title} is missing");
-            if (book.ByBattle.ContainsKey(roster.Battle)) continue;
+            if (book.ByBattle.ContainsKey(book.Source(roster.Battle))) continue;
             var enemy = roster.Enemies.FirstOrDefault(e => e.Boss) ?? roster.Enemies[0];
             foreach (var (code, language) in new[] { ("en", Language.English), ("ja", Language.Japanese), ("de", Language.German), ("fr", Language.French), ("zh", Language.None) })
             {

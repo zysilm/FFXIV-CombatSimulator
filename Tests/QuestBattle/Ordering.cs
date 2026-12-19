@@ -74,6 +74,17 @@ internal static class Ordering
             check(ranks.Zip(ranks.Skip(1)).All(p => p.Second == p.First + 1), $"{group.First().Main.Title}: Pre 1, Pre 2, ... then the quest battle");
         }
 
+        // The earlier fights of a duty's room stand directly before it, in number order, in both orders; Boss 1 before them, the final boss after.
+        foreach (var rank in new Func<QuestRoster, int>[] { order.Duty, order.Story })
+            foreach (var group in PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null).GroupBy(p => p.Battle))
+            {
+                var main = DutyBattle.Find(group.Key)!;
+                var chain = group.OrderBy(p => p.Number).Select(p => p.Roster).Append(main.Roster).ToArray();
+                check(chain.Zip(chain.Skip(1)).All(p => rank(p.Second) == rank(p.First) + 1), $"{main.Title}: Pre 1, Pre 2, ... then the room");
+                if (main.RoomNumber > 1) check(rank(Duty(main.Instance, main.RoomNumber - 1)) < rank(chain[0]), $"{main.Title}: after the room before it");
+                if (main.RoomNumber != 0) check(rank(chain[^1]) < rank(Duty(main.Instance)), $"{main.Title}: before the final boss");
+            }
+
         // The battles of the missing-quest list sit in their expansion's story order, each earlier fight right before its main entry.
         var inOrder = profiles.OrderBy(order.Story).ToList();
         foreach (var key in new uint[] { 62, 158, 159, 178, 186, 192 }.Concat(new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 }.Select(i => 0x80000000u | i)))

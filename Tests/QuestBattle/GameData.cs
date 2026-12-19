@@ -109,7 +109,8 @@ internal static class GameData
             i => bgms.GetRowOrDefault(i), i => situations.GetRowOrDefault(i), i => instances.GetRowOrDefault(i));
         // Quest battles whose enemies or place were corrected without a Pre are listed here.
         var changed = new uint[] { 64, 104, 106, 110, 111, 181 };
-        var mains = PreBattle.All.Select(p => p.Main).Distinct().Concat(QuestRosterMap.All.Where(r => changed.Contains(r.Battle))).ToArray();
+        // A duty's main entry is checked by its own tests (FieldDuties, RaidBattles).
+        var mains = PreBattle.All.Where(p => DutyBattle.Find(p.Battle) == null).Select(p => p.Main).Distinct().Concat(QuestRosterMap.All.Where(r => changed.Contains(r.Battle))).ToArray();
         // The main entry's music, where a main is fixed by the catalogue (everything else must only play something).
         var mainMusic = new Dictionary<uint, uint> { [155] = 207, [191] = 173, [36] = 94, [160] = 406, [12] = 94, [38] = 94 };
         foreach (var roster in mains.Concat(PreBattle.All.Select(p => p.Roster)))
@@ -123,7 +124,7 @@ internal static class GameData
                 (field == null || duty == null || field.Position == duty.Position), $"{roster.Title}: maps");
             if (pre != null) Check((field ?? duty)!.Position == pre.Point && (duty ?? field)!.Position == pre.Point, $"{roster.Title}: place");
             Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) &&
-                QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) != 0, $"{roster.Title}: quest lookup");
+                (QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) != 0 || DutyBattle.Find(main) != null), $"{roster.Title}: quest lookup");
             foreach (var zone in new[] { field?.Zone, duty?.Zone }.OfType<uint>())
             {
                 var song = Song(roster.Battle, zone);
@@ -145,7 +146,8 @@ internal static class GameData
         // The battles of the missing-quest list stand on the game's collision files (maps without a cached navmesh too).
         var missing = new uint[] { 62, 158, 159, 178, 186, 192, 158 + 65536 }
             .Concat(new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 }.Select(i => 0x80000000u | i))
-            .Concat(new uint[] { 0x80000000u | 5001, 0x80000000u | 5075 }.Select(i => i + 65536)).ToArray();
+            .Concat(new uint[] { 0x80000000u | 5001, 0x80000000u | 5075 }.Select(i => i + 65536))
+            .Concat(PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null).Select(p => p.Key)).ToArray();
         Check(missing.All(k => QuestRosterMap.Resolve(k, 0) != null), "a battle of the missing-quest list is not in the catalogue");
         CollisionLanding.CheckAll(game, missing, Map, Check);
         // The disciple, role and side quest battles stand on collision floor the same way.
@@ -167,7 +169,7 @@ internal static class GameData
                     territories.GetRowOrDefault(map.Zone) is { } zone && zone.Bg.ExtractText().Length > 0, $"{roster.Title}: landing");
             Check(normal == null || special == null || normal.Zone != special.Zone &&
                 territories.GetRow(normal.Zone).Bg.ExtractText() == territories.GetRow(special.Zone).Bg.ExtractText(), $"{roster.Title}: maps differ in layout");
-            var duty = DutyBattle.Find(roster.Battle);
+            var duty = DutyBattle.Find(PreBattle.QuestBattleOf(roster.Battle));
             var group = duty != null ? duty.Kind : FieldBattle.Find(PreBattle.QuestBattleOf(roster.Battle)) != null ? "Solo duty" : "Quest battle";
             if (!kinds.TryGetValue(group, out var row)) kinds[group] = row = new int[4];
             row[normal != null ? special != null ? 0 : 1 : special != null ? 2 : 3]++;
@@ -175,7 +177,7 @@ internal static class GameData
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
         Check(kinds["Quest battle"].SequenceEqual(new[] { 185, 0, 20, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 25, 0, 68, 0 }) &&
-            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
+            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307 + 2 /* the two earlier fights of Paglth'an Boss 2 */, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96 + 19 + 22, 0 }), "map kind counts");
         Check(kinds["Masked Carnivale"].SequenceEqual(new[] { 0, 0, FieldDuties.Stages, 0 }) && kinds["Save the Queen"].SequenceEqual(new[] { 0, 0, FieldDuties.Queen, 0 }) &&
             kinds["Variant Dungeon"].SequenceEqual(new[] { 0, 0, FieldDuties.Variants + FieldDuties.VariantRooms, 0 }), "map kind counts of the field duties");
@@ -289,7 +291,10 @@ internal static class GameData
             foreach (var pre in PreBattle.All)
             {
                 var title = shown.Title(pre.Roster);
-                Check(title == $"{shown.Title(pre.Main)} - Pre {pre.Number}: {(shown == english ? pre.Who : shown.Actors(pre.Enemies.Take(pre.Leads), " & "))}", title);
+                // A duty's boss room is named without its boss ("<duty> - Boss N - Pre M: ...").
+                var shownMain = DutyBattle.Find(pre.Battle) is { RoomNumber: not 0, Type: DutyType.Dungeon or DutyType.Trial or DutyType.Raid } boss
+                    ? $"{shown.Title(DutyBattle.All.Single(d => d.Instance == boss.Instance).Roster)} - Boss {boss.RoomNumber}" : shown.Title(pre.Main);
+                Check(title == $"{shownMain} - Pre {pre.Number}: {(shown == english ? pre.Who : shown.Actors(pre.Enemies.Take(pre.Leads), " & "))}", title);
                 Console.WriteLine("  " + title);
             }
         var room = DutyBattle.Intermediate[0].Roster;

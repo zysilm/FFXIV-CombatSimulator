@@ -74,8 +74,9 @@ internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, ui
 
 // An earlier fight of a battle, listed before it as "<title> - Pre N: <who>". The battle is any main entry:
 // a quest battle or a solo duty. It shares that battle's maps, weather and music; only the place and the
-// characters are its own. Key = main key + Number * 65536 (a solo duty's key carries the high bit, so the
-// two kinds never meet). Cut is the journal scene that starts this fight, zero when none does; the main
+// characters are its own. Key = main key + Number * 65536; for a duty (dungeon, trial, raid, boss room, variant,
+// Save the Queen) Number * 16777216, because bits 16-23 of a duty key are its room number. A solo duty's key
+// carries the high bit, so the kinds never meet. Cut is the journal scene that starts this fight, zero when none does; the main
 // entry then keeps the scene after it. Who is the English label; other languages name the Leads.
 // Music is the QuestBattle script key of the fight's own track, null for the main entry's; NormalTrack
 // skips the scripted tracks and plays the map's ordinary battle music.
@@ -83,12 +84,32 @@ internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 P
     QuestActor[] Enemies, QuestActor[] Allies, int Leads = 1, string? Music = null, uint Cut = 0)
 {
     internal const string NormalTrack = "";
-    internal uint Key => Battle + (Number << 16);
-    internal QuestRoster Main => Array.Find(QuestRosterMap.Mains, r => r.Battle == Battle)!;
-    internal QuestRoster Roster => new(Key, Cut, $"{Main.Title} - Pre {Number}: {Who}", Enemies, Allies);
+    internal uint Key => Battle + (Number << (DutyBattle.Find(Battle) != null ? 24 : 16));
+    internal QuestRoster Main => Array.Find(QuestRosterMap.Mains, r => r.Battle == Battle) ?? DutyBattle.Find(Battle)!.Roster;
+    // What the title starts with: a boss room is named without its boss ("Paglth'an - Boss 2 - Pre 1: ...").
+    internal string Base => DutyBattle.Find(Battle)?.PreBase ?? Main.Title;
+    internal QuestRoster Roster => new(Key, Cut, $"{Base} - Pre {Number}: {Who}", Enemies, Allies);
 
     private static readonly QuestActor[] RhalgrAllies =
         [new(7320, 4130, "Alphinaud"), new(7322, 5239, "Alisaie"), new(7324, 4740, "Pipin of the Steel Heart"), new(7323, 4846, "Krile")];
+
+    // Earlier fights of dungeons, trials, raids and their boss rooms: the waves of an encounter whose enemies change.
+    // Battle is DutyBattle.KeyOf(instance, room), room 0 for the final boss; Number counts 1, 2, ... in the order fought.
+    // One comment per duty names the source; the main entry's own story is the Pre's story.
+    private static readonly PreBattle[] Duties =
+    [
+        // Paglth'an, Boss 2 (the magitek core). The party fights the waves on the ground of the arena (the layer's PopRange
+        // 8638219, floor y -25) and is thrown back out at half health for the second wave (consolegameswiki). The base block
+        // 12716-12722 is the duty's own; the numbers of enemies are the first spawn of each wave in the guide.
+        new(DutyBattle.KeyOf(77, 2), 1, "telotek predators and tempered imperials", new(-175f, -25f, 43f),
+            [new(12719, 10070, "telotek predator"), new(12717, 10068, "tempered imperial"), new(12719, 10070, "telotek predator"),
+             new(12717, 10068, "tempered imperial"), new(12717, 10068, "tempered imperial")],
+            [], Leads: 2),
+        new(DutyBattle.KeyOf(77, 2), 2, "Mark II telotek colossus and sky armors", new(-175f, -25f, 43f),
+            [new(12718, 10069, "Mark II telotek colossus"), new(12720, 10071, "telotek sky armor"), new(12720, 10071, "telotek sky armor"),
+             new(12717, 10068, "tempered imperial"), new(12717, 10068, "tempered imperial"), new(12717, 10068, "tempered imperial")],
+            [], Leads: 2),
+    ];
 
     // Places: the duty's own trigger and start markers, moved onto open floor where a marker has none.
     internal static readonly PreBattle[] All =
@@ -241,6 +262,7 @@ internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 P
             [new(17218, 13168, "Otis Oathbroken", true), new(17213, 13162, "Everkeep aerostat"), new(17213, 13162, "Everkeep aerostat"),
              new(17222, 13163, "Everkeep turret"), new(17217, 13164, "Everkeep sentry R10")],
             [new(17208, 12487, "Wuk Lamat"), new(17209, 9869, "Alisaie")]),
+        .. Duties,
     ];
 
     internal static PreBattle? Find(uint key) => Array.Find(All, p => p.Key == key);

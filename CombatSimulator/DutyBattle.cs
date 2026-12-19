@@ -44,7 +44,9 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
     // The top bit identifies instance content. Bits 16-23 select a fight-only
     // room. Zero preserves existing journal keys and saved final boss profiles.
     internal uint RoomNumber { get; private init; }
-    internal uint Key => Instance | 0x80000000u | (RoomNumber << 16);
+    internal uint Key => KeyOf(Instance, RoomNumber);
+    // The key of an instance's opening (room 0, its final boss) or of one of its boss rooms.
+    internal static uint KeyOf(uint instance, uint room = 0) => instance | 0x80000000u | (room << 16);
     // Set per list below and checked against ContentFinderCondition.ContentType by Tests/QuestBattle.
     internal DutyType Type { get; private init; }
     internal bool Dungeon => Type == DutyType.Dungeon;
@@ -60,6 +62,10 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         DutyType.SaveTheQueen => "Save the Queen", DutyType.Carnivale => "Masked Carnivale", _ => "Raid",
     };
     internal QuestRoster Roster => new(Key, RoomNumber == 0 ? Cut : 0, Title, Bosses, []);
+    // The title an earlier fight (PreBattle) is listed under. A numbered boss room of a dungeon, trial or raid
+    // is named without its boss; everything else keeps its title.
+    internal string PreBase => RoomNumber != 0 && Type is DutyType.Dungeon or DutyType.Trial or DutyType.Raid
+        ? $"{Openings[Instance].Title} - Boss {RoomNumber}" : Title;
 
     // One representative encounter per unique journal opening. Anchor is the
     // arena's Level marker, sometimes shared by difficulties on the same layout.
