@@ -1,5 +1,18 @@
 [
   {
+    "version": "3.1.2.0",
+    "date": "2026-12-19",
+    "title": "Combat Simulator 3.1.2.0",
+    "changes": [
+      "Added 18 missing main scenario battles.",
+      "Added the fights that lead up to a story battle, listed as Pre 1, Pre 2 and so on.",
+      "More enemies use their own skills.",
+      "Calmer skill effects in large battles. Attacks that hit you always show.",
+      "Improved ragdolls: arms no longer pass through the body, better floating on water, improved soft body physics.",
+      "Ragdolls now react to bodies on the ground. See Ground contact detection."
+    ]
+  },
+  {
     "version": "3.1.1.0",
     "date": "2026-12-19",
     "title": "Combat Simulator 3.1.1.0",
