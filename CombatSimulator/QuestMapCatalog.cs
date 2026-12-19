@@ -38,10 +38,11 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
                 level(field.Anchor) is not { Type: 40 or 45 } start || start.Territory.RowId != dest.RowId ||
                 !float.IsFinite(start.X + start.Y + start.Z)) return null;
             // The duty map shares the field's layout, so the same point is on its floor.
+            var spot = QuestMapAnchors.Landing(battle) ?? new Vector3(start.X, start.Y, start.Z);
             if (eventMap)
                 return sourceZone.IsPvpZone ? null
-                    : new(sourceZone.RowId, new(start.X, start.Y, start.Z), sourceZone.PlaceName.Value.Name.ExtractText(), true, true);
-            return new(dest.RowId, new(start.X, start.Y, start.Z), dest.PlaceName.Value.Name.ExtractText(), true, false);
+                    : new(sourceZone.RowId, spot, sourceZone.PlaceName.Value.Name.ExtractText(), true, true);
+            return new(dest.RowId, spot, dest.PlaceName.Value.Name.ExtractText(), true, false);
         }
         if (DutyBattle.Find(battle) is { } duty)
         {

@@ -1,0 +1,1226 @@
+[
+  {
+    "battles": [
+      2147554225
+    ],
+    "note": "Warrior of Light; phantom Amaurot (Faded Memories); shades raised by Elidibus, who watches and speaks; alone; first set: shades of Thancred, Y'shtola, Yda, Papalymo (the real Y'shtola is Elidibus's captive)",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, who has saved the world. Your enemy, the Ascian Elidibus, has taken your friend Y'shtola and shut her away at the far end of a phantom city. You have just walked through the city gate when you see four people: Thancred, Y'shtola, Yda and Papalymo. They guided you when you first began your adventures. But all four are phantoms made by Elidibus, and they want to defeat you. If you lose, no one will go to save the real Y'shtola."
+        ],
+        "defeat": [
+          "You cannot bring yourself to strike them. Yda's fist hits your breastplate, and Papalymo's fireball bursts at your feet. The phantom of Y'shtola hits your knee with a stone, and a sword blow from Thancred knocks you to the ground.",
+          "“This is only the first fight,” Elidibus says. “Your adventure began by following them. So follow them and learn from the beginning, starting with walking.” Thancred and Yda grab your hands, one on each side, and pull you up. The phantom of Y'shtola stands ten steps away and opens her arms to you. Yda taps your left foot to make you step forward, then taps your right foot.",
+          "You take three steps, your knees give way, and you kneel. Thancred and Yda drag you back to the start and begin again. The second time, you step with your right foot first. Elidibus says it is wrong, and you are dragged back again. The third time, you try to break free and run, and Papalymo's fire flares up right in front of your feet. You have no choice but to walk step by step as told. At the ninth step you fall in front of the phantom of Y'shtola. She lowers her arms and steps back ten paces. “Again,” Elidibus says. “She has not learned yet.” Thancred and Yda take your hands again."
+        ],
+        "title": "Learning to Walk Again",
+        "reason": "Your friends' phantoms make you relearn walking; a wrong step restarts it"
+      },
+      "ja": {
+        "background": [
+          "あなたは世界を救った光の戦士だ。敵のアシエン・エリディブスは、あなたの仲間のヤ・シュトラをさらい、幻影の都のいちばん奥に閉じこめた。あなたが都の門を入ると、四人の姿が見える。サンクレッド、ヤ・シュトラ、イダ、パパリモだ。あなたが冒険を始めたころ、彼らが導いてくれた。だが、目の前の四人はエリディブスが作った幻影で、あなたを倒そうとしている。負ければ、本物のヤ・シュトラを助けに行く者はいなくなる。"
+        ],
+        "defeat": [
+          "あなたはすぐには手を出せない。イダのこぶしがあなたの胸当てを打ち、パパリモの火の玉があなたの足もとで弾ける。ヤ・シュトラの幻影が石であなたの膝を打ち、サンクレッドの一太刀があなたを地面に倒す。",
+          "「これはまだ最初の戦いだ」とエリディブスは言う。「おまえの冒険は、彼らについていくところから始まった。ならば彼らについて、最初から学び直せ。まずは歩くことからだ」。サンクレッドとイダが左右からあなたの手をつかみ、引き起こす。ヤ・シュトラの幻影は十歩離れて立ち、あなたに向かって両腕を広げる。イダがあなたの左足をつついて前へ出させ、次に右足をつつく。",
+          "あなたは三歩歩いて、膝の力が抜け、ひざまずく。サンクレッドとイダはあなたを出発点まで引きずり戻し、やり直させる。二度目は、右足から出す。エリディブスは間違いだと言い、あなたはまた引き戻される。三度目は、振りほどいて逃げようとするが、パパリモの火がすぐに足もとまで迫る。あなたは言われたとおり、一歩ずつ歩くしかない。九歩目で、あなたはヤ・シュトラの幻影の前で転ぶ。彼女は両腕を下ろし、また十歩下がる。「もう一度だ」とエリディブスは言う。「彼女はまだ覚えていない」。サンクレッドとイダが、またあなたの手をつかむ。"
+        ],
+        "title": "一から歩き方を習う",
+        "reason": "仲間の幻影に支えられ、一から歩き方を習う。間違えると出発点へ戻される"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, die die Welt gerettet hat. Dein Feind, der Ascian Elidibus, hat deine Gefährtin Y'shtola entführt und am hintersten Ende einer Trugbildstadt eingesperrt. Du bist gerade durch das Stadttor gegangen, da siehst du vier Menschen: Thancred, Y'shtola, Yda und Papalymo. Sie haben dich geführt, als du deine Abenteuer begonnen hast. Aber diese vier sind Trugbilder, die Elidibus gemacht hat, und sie wollen dich besiegen. Wenn du verlierst, geht niemand los, um die echte Y'shtola zu retten."
+        ],
+        "defeat": [
+          "Du bringst es nicht über dich, sie zu schlagen. Ydas Faust trifft deinen Brustpanzer, und Papalymos Feuerball platzt vor deinen Füßen. Das Trugbild von Y'shtola trifft dein Knie mit einem Stein, und ein Schwerthieb von Thancred wirft dich zu Boden.",
+          "„Das ist erst der erste Kampf“, sagt Elidibus. „Dein Abenteuer hat damit begonnen, dass du ihnen gefolgt bist. Dann folge ihnen und lerne von vorn, zuerst das Laufen.“ Thancred und Yda packen deine Hände, einer links und einer rechts, und ziehen dich hoch. Das Trugbild von Y'shtola steht zehn Schritte entfernt und breitet die Arme für dich aus. Yda tippt gegen deinen linken Fuß, damit du ihn vorsetzt, und dann gegen deinen rechten.",
+          "Du gehst drei Schritte, deine Knie geben nach, und du sinkst nieder. Thancred und Yda schleifen dich zurück zum Anfang und lassen dich von vorn beginnen. Beim zweiten Mal setzt du zuerst den rechten Fuß vor. Elidibus sagt, das sei falsch, und du wirst wieder zurückgeschleift. Beim dritten Mal versuchst du dich loszureißen und wegzulaufen, und Papalymos Feuer lodert sofort vor deinen Füßen auf. Dir bleibt nichts anderes übrig, als Schritt für Schritt zu gehen, wie es dir gesagt wird. Beim neunten Schritt stürzt du vor dem Trugbild von Y'shtola. Sie lässt die Arme sinken und tritt zehn Schritte zurück. „Noch einmal“, sagt Elidibus. „Sie hat es noch nicht gelernt.“ Thancred und Yda nehmen wieder deine Hände."
+        ],
+        "title": "Das Laufen neu lernen",
+        "reason": "Trugbilder deiner Freunde lehren dich das Laufen; ein Fehltritt wirft zurück"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui a sauvé le monde. Votre ennemi, l'Ascien Elidibus, a enlevé votre compagne Y'shtola et l'a enfermée au fond d'une cité fantôme. Vous venez de franchir la porte de la cité quand vous voyez quatre personnes : Thancred, Y'shtola, Yda et Papalymo. Ils vous ont guidée quand vous avez commencé vos aventures. Mais ces quatre-là sont des fantômes créés par Elidibus, et ils veulent vous vaincre. Si vous perdez, personne n'ira sauver la vraie Y'shtola."
+        ],
+        "defeat": [
+          "Vous n'arrivez pas à frapper vos amis. Le poing de Yda touche votre plastron, et la boule de feu de Papalymo éclate à vos pieds. Le fantôme de Y'shtola vous frappe le genou avec une pierre, et un coup d'épée de Thancred vous jette au sol.",
+          "« Ce n'est que le premier combat, dit Elidibus. Votre aventure a commencé en les suivant. Alors suivez-les et apprenez depuis le début, d'abord à marcher. » Thancred et Yda vous saisissent les mains, un de chaque côté, et vous relèvent. Le fantôme de Y'shtola se tient à dix pas et vous ouvre les bras. Yda tapote votre pied gauche pour que vous avanciez, puis votre pied droit.",
+          "Vous faites trois pas, vos genoux cèdent, et vous tombez à genoux. Thancred et Yda vous traînent jusqu'au point de départ et recommencent. La deuxième fois, vous avancez d'abord le pied droit. Elidibus dit que c'est faux, et vous êtes ramenée en arrière. La troisième fois, vous essayez de vous dégager et de fuir, et le feu de Papalymo jaillit aussitôt devant vos pieds. Vous n'avez pas d'autre choix que de marcher pas à pas, comme on vous le dit. Au neuvième pas, vous tombez devant le fantôme de Y'shtola. Elle baisse les bras et recule de dix pas. « Encore, dit Elidibus. Elle n'a pas encore appris. » Thancred et Yda vous reprennent les mains."
+        ],
+        "title": "Apprendre à marcher",
+        "reason": "Les fantômes d'amis vous font remarcher ; un faux pas, retour au début"
+      },
+      "zh": {
+        "background": [
+          "你是拯救过世界的光之战士。你的敌人艾里迪布斯抓走了你的同伴雅·修特拉，把她关在一座幻影之城的尽头。你刚走进城门，就看见了四个人：桑克瑞德、雅·修特拉、伊达和帕帕力莫。你刚开始冒险的时候，就是他们带着你。可是眼前这四个都是艾里迪布斯造出来的幻影，他们要打倒你。你要是输了，真正的雅·修特拉就没人去救了。"
+        ],
+        "defeat": [
+          "你一时下不了手。伊达的拳头打中你的胸甲，帕帕力莫的火球在你脚边炸开。雅·修特拉的幻影用石块砸中你的膝盖，桑克瑞德一剑把你打倒在地。",
+          "“这才是第一场，”艾里迪布斯说，“你的冒险是跟着他们开始的。那就跟着他们从头学，先学走路。”桑克瑞德和伊达一左一右抓住你的手，把你拉起来。雅·修特拉的幻影站在十步以外，向你张开双臂。伊达踢了踢你的左脚，让你迈出去，再踢了踢右脚。",
+          "你走了三步，膝盖一软，跪了下去。桑克瑞德和伊达把你拖回起点，重新开始。第二次，你先迈了右脚。艾里迪布斯说错了，你又被拖了回去。第三次，你想挣脱他们逃走，帕帕力莫的火马上烧到你脚前。你只好一步一步照着走。走到第九步，你摔倒在雅·修特拉的幻影面前。她收回双臂，又向后退了十步。“再来，”艾里迪布斯说，“她还没学会。”桑克瑞德和伊达又抓住了你的手。"
+        ],
+        "title": "从头学走路",
+        "reason": "同伴的幻影架着你，让你从头学走路，走错一步就退回起点"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147816369
+    ],
+    "note": "Warrior of Light; phantom Amaurot (Faded Memories); shades raised by Elidibus, who watches and speaks; alone; fifth set: shades of Aymeric, Raubahn (Flame General Aldynn), Lucia",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and nations ask for your help when they go to war. Aymeric, the commander of the Temple Knights, General Raubahn and the knight Lucia are your allies, and they have fought on the battlefield with you. The Ascian Elidibus has kidnapped your friend Y'shtola and told you to get through a phantom city to find her. He has made phantoms of these three allies and has them draw their swords and block the road. He says your allies are kind to you only because they can use you. If you lose, you cannot reach Y'shtola."
+        ],
+        "defeat": [
+          "Three phantoms come at you from three sides. You block Aymeric's sword, but Raubahn's sword hits you and shoves you back. Lucia cuts your leg from the side. Aymeric strikes your helmet with another blow, and you fall face down on the ground.",
+          "“Every time they come to you, they want something done,” Elidibus says. “Today there is one more.” He takes out a letter and gives it to Aymeric. Aymeric pushes the letter into your hand and points his sword at Raubahn, who stands at the far end of the street. You cannot stand up. Lucia beats your back with the flat of her sword until you start to crawl. You crawl down the whole street and hand the letter to Raubahn.",
+          "Raubahn looks at the envelope, pushes the letter back into your hand and points his sword at Lucia. You crawl to Lucia. She will not take it either and points at Aymeric. You crawl back to Aymeric's feet, and he points at Raubahn again. You throw the letter away. Lucia picks it up, pushes it into your mouth and tells you to carry it in your teeth. You make six rounds in all, your knee guards wear through on the stones, and the letter is soaked. Elidibus takes the letter and says it is too dirty to use. He takes out a new one and gives it to Aymeric. Aymeric puts it down in front of you and points his sword at Raubahn."
+        ],
+        "title": "Crawling With a Letter",
+        "reason": "Three allies' phantoms make you crawl a letter around; none will keep it"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、各国は戦のときにあなたに助けを求める。神殿騎士団総長のアイメリク、将軍ラウバーン、女騎士ルキアは、あなたの味方で、あなたと一緒に戦場に立ったことがある。アシエン・エリディブスはあなたの仲間のヤ・シュトラをさらい、幻影の都を抜けて探しに来いと言う。彼はこの三人の味方の幻影を作り、剣を抜かせて、道をふさがせる。彼は、味方があなたに優しいのは、あなたが役に立つからにすぎないと言う。負ければ、ヤ・シュトラのもとへたどり着けない。"
+        ],
+        "defeat": [
+          "三人の幻影が三方から歩いてくる。あなたはアイメリクの剣を受け止めるが、ラウバーンの剣にはね飛ばされて後ろへ下がる。ルキアが横からあなたの脚を斬る。アイメリクがもう一度あなたの兜を打ち、あなたはうつぶせに倒れる。",
+          "「彼らがおまえのところへ来るときは、いつも用事を頼みに来るときだ」とエリディブスは言う。「今日も一つある」。彼は一通の手紙を取り出し、アイメリクに渡す。アイメリクは手紙をあなたの手に押しこみ、通りの向こうに立つラウバーンを剣で指す。あなたは立ち上がれない。ルキアが剣の平であなたの背中を叩き、あなたが這いはじめるまで叩く。あなたは通りの端まで這っていき、手紙をラウバーンに渡す。",
+          "ラウバーンは封筒を見て、手紙をあなたの手に押し返し、ルキアを剣で指す。あなたはルキアのところまで這っていく。彼女も受け取らず、アイメリクを指す。あなたはアイメリクの足もとへ這って戻り、彼はまたラウバーンを指す。あなたは手紙を投げ捨てる。ルキアがそれを拾い、あなたの口に押しこみ、くわえて行けと言う。あなたは全部で六往復し、膝当ては石畳ですり切れ、手紙はぐっしょり濡れる。エリディブスは手紙を取り上げ、汚れすぎて使えないと言う。彼は新しい手紙を取り出し、アイメリクに渡す。アイメリクはそれをあなたの前に置き、ラウバーンを剣で指す。"
+        ],
+        "title": "這って手紙を届ける",
+        "reason": "三人の味方の幻影が、手紙を持って這い回らせる。誰も受け取らない"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, und Nationen bitten dich um Hilfe, wenn sie in den Krieg ziehen. Aymeric, der Anführer der Tempelritter, General Raubahn und die Ritterin Lucia sind deine Verbündeten und haben mit dir auf dem Schlachtfeld gestanden. Der Ascian Elidibus hat deine Gefährtin Y'shtola entführt und sagt, du sollst dich durch eine Trugbildstadt zu ihr durchschlagen. Er hat Trugbilder dieser drei Verbündeten gemacht und lässt sie die Schwerter ziehen und dir den Weg versperren. Er sagt, deine Verbündeten seien nur freundlich zu dir, weil sie dich brauchen können. Wenn du verlierst, kommst du nicht zu Y'shtola."
+        ],
+        "defeat": [
+          "Die drei Trugbilder kommen von drei Seiten auf dich zu. Du fängst Aymerics Schwert ab, aber Raubahns Schwert trifft dich und drängt dich zurück. Lucia schlägt von der Seite nach deinem Bein. Aymeric trifft deinen Helm mit einem weiteren Hieb, und du fällst bäuchlings zu Boden.",
+          "„Jedes Mal, wenn sie zu dir kommen, wollen sie, dass du etwas für sie erledigst“, sagt Elidibus. „Heute gibt es wieder etwas.“ Er holt einen Brief hervor und gibt ihn Aymeric. Aymeric drückt dir den Brief in die Hand und zeigt mit dem Schwert auf Raubahn, der am anderen Ende der Straße steht. Du kannst nicht aufstehen. Lucia schlägt dir mit der flachen Klinge auf den Rücken, bis du anfängst zu kriechen. Du kriechst die ganze Straße entlang und gibst Raubahn den Brief.",
+          "Raubahn sieht den Umschlag an, drückt dir den Brief wieder in die Hand und zeigt mit dem Schwert auf Lucia. Du kriechst zu Lucia. Auch sie nimmt ihn nicht und zeigt auf Aymeric. Du kriechst zurück zu Aymerics Füßen, und er zeigt wieder auf Raubahn. Du wirfst den Brief weg. Lucia hebt ihn auf, steckt ihn dir in den Mund und sagt, du sollst ihn zwischen den Zähnen tragen. Du machst insgesamt sechs Runden, deine Knieschützer reiben sich auf den Steinen durch, und der Brief ist durchnässt. Elidibus nimmt den Brief und sagt, er sei zu schmutzig, um ihn zu benutzen. Er holt einen neuen hervor und gibt ihn Aymeric. Aymeric legt ihn vor dir ab und zeigt mit dem Schwert auf Raubahn."
+        ],
+        "title": "Der Brief auf allen vieren",
+        "reason": "Trugbilder dreier Verbündeter lassen dich einen Brief umherkriechen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et les nations vous demandent de l'aide quand elles partent en guerre. Aymeric, le commandant des chevaliers du Temple, le général Raubahn et la chevalière Lucia sont vos alliés, et ils ont combattu à vos côtés sur le champ de bataille. L'Ascien Elidibus a enlevé votre compagne Y'shtola et vous dit de traverser une cité fantôme pour la retrouver. Il a créé des fantômes de ces trois alliés et leur fait tirer l'épée pour vous barrer la route. Il dit que vos alliés ne sont gentils avec vous que parce qu'ils peuvent se servir de vous. Si vous perdez, vous ne pourrez pas atteindre Y'shtola."
+        ],
+        "defeat": [
+          "Les trois fantômes avancent vers vous de trois côtés. Vous bloquez l'épée d'Aymeric, mais celle de Raubahn vous touche et vous repousse. Lucia vous entaille la jambe de côté. Aymeric frappe votre casque d'un nouveau coup, et vous tombez face contre terre.",
+          "« Chaque fois qu'ils viennent vers vous, c'est qu'ils veulent vous confier une tâche, dit Elidibus. Aujourd'hui, il y en a une de plus. » Il sort une lettre et la donne à Aymeric. Aymeric vous enfonce la lettre dans la main et désigne de son épée Raubahn, qui se tient au bout de la rue. Vous ne pouvez pas vous relever. Lucia vous frappe le dos du plat de son épée jusqu'à ce que vous commenciez à ramper. Vous rampez le long de toute la rue et donnez la lettre à Raubahn.",
+          "Raubahn regarde l'enveloppe, vous remet la lettre dans la main et désigne Lucia de son épée. Vous rampez jusqu'à Lucia. Elle refuse aussi et désigne Aymeric. Vous rampez jusqu'aux pieds d'Aymeric, et il désigne de nouveau Raubahn. Vous jetez la lettre. Lucia la ramasse, vous la fourre dans la bouche et vous dit de la porter entre les dents. Vous faites six tours en tout, vos genouillères s'usent sur les pavés, et la lettre est trempée. Elidibus prend la lettre et dit qu'elle est trop sale pour servir. Il sort une nouvelle lettre et la donne à Aymeric. Aymeric la pose devant vous et désigne Raubahn de son épée."
+        ],
+        "title": "La lettre à quatre pattes",
+        "reason": "Les fantômes de trois alliés vous font ramper avec une lettre"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，各国打仗的时候都请你帮忙。骑士团总长艾默里克、将军劳班和女骑士露琪亚是你的盟友，和你一起上过战场。无影艾里迪布斯绑架了你的同伴雅·修特拉，要你闯过一座幻影之城去找她。他造出了这三位盟友的幻影，让他们拔剑挡在路上。他说盟友对你好，只是因为用得着你。你要是输了，就到不了雅·修特拉身边。"
+        ],
+        "defeat": [
+          "三个幻影从三面走过来。你挡住了艾默里克的剑，劳班的剑就把你震得后退。露琪亚从侧面砍中你的腿。艾默里克又一剑打在你的头盔上，你趴倒在地。",
+          "“他们每次找你，都是有事要你办，”艾里迪布斯说，“今天也有一件。”他拿出一封信，交给艾默里克。艾默里克把信塞进你手里，用剑指了指站在街那头的劳班。你站不起来。露琪亚用剑面拍你的后背，拍到你开始爬。你爬过整条街，把信交给了劳班。",
+          "劳班看了看信封，又把信塞回你手里，用剑指了指露琪亚。你爬到露琪亚那里。她也不收，指了指艾默里克。你爬回艾默里克脚边，他又指了指劳班。你把信扔了。露琪亚捡起来，塞进你嘴里，让你咬着走。你一共送了六圈，护膝在石板上磨破了，信也湿透了。艾里迪布斯拿过信，说这封信太脏，不能用了。他又拿出一封新的，交给艾默里克。艾默里克把它放到你面前，用剑指了指劳班。"
+        ],
+        "title": "爬着送信",
+        "reason": "三位盟友的幻影让你爬来爬去送一封信，谁收到都不留下"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147947441
+    ],
+    "note": "Warrior of Light; phantom Amaurot (Faded Memories); shades raised by Elidibus, who watches and speaks; alone; seventh set: shades of Magnai, Sadu, Grynewaht",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, who once measured yourself against the strongest warriors on the steppe in the east. Magnai and Sadu are the chiefs of two steppe tribes, and later they went to war with you. Grynewaht is a big Imperial soldier who always wants to kill you with his own hands. Now the Ascian Elidibus has hidden your friend Y'shtola in a phantom city and made these three from your memory. All three phantoms want to be the first to defeat you. If you lose, no one will bring Y'shtola home."
+        ],
+        "defeat": [
+          "Sadu's fireball drives you toward Magnai. You dodge his axe, but not Grynewaht. Grynewaht knocks you flying with one blow, and you land in the middle of the street, your weapon sliding far away.",
+          "“The strong fight only the strong,” Elidibus says. “You no longer count.” The three phantoms turn their backs on you and start brawling with each other. You get up and hit Magnai's back armor with your fist. He does not turn around. You go to pull Grynewaht's arm. He stops, lifts you by your belt, sets you down at the roadside and goes back to the fight.",
+          "You pick up your weapon and slash at Sadu. She steps aside, takes your weapon and puts it on a windowsill you cannot reach. Magnai takes you by the back of your collar and drags you back to the roadside. The third time you crawl in among them, all three phantoms stop at once and wait for someone to carry you away. This time it is Sadu's turn, and she drags you by one foot to the foot of a wall. You shout their names, and no one looks at you. Elidibus says the road has been cleared for you, yet you cannot even stand. He walks toward the place where Y'shtola is held. You crawl one step, and Grynewaht walks over and puts you back at the foot of the wall."
+        ],
+        "title": "Carried to the Roadside",
+        "reason": "Three phantoms no longer see you as a rival and carry you off the road"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、東の草原で最強の戦士たちと力を競ったことがある。マグナイとサドゥは二つの草原の部族の長で、のちにあなたについて戦に出た。グリーンワートは帝国の大男の軍人で、いつも自分の手であなたを殺したがっている。今、アシエン・エリディブスはあなたの仲間のヤ・シュトラを幻影の都に隠し、あなたの記憶をもとにこの三人を作った。三人の幻影は、どれも最初にあなたを倒したがっている。負ければ、ヤ・シュトラを連れて帰る者はいなくなる。"
+        ],
+        "defeat": [
+          "サドゥの火の玉に追われて、あなたはマグナイの前に出る。あなたは彼の斧をよけるが、グリーンワートはよけられない。グリーンワートの一撃で、あなたは吹き飛ばされ、通りの真ん中に落ちる。武器は遠くへ滑っていく。",
+          "「強い者が戦うのは、強い者だけだ」とエリディブスは言う。「おまえはもう数に入らない」。三人の幻影は、あなたに背を向け、お互いに殴り合いを始める。あなたは起き上がり、マグナイの背中の鎧をこぶしで打つ。彼は振り向かない。あなたはグリーンワートの腕を引く。彼は手を止め、あなたの帯をつかんで持ち上げ、道ばたに置いて、また戦いに戻る。",
+          "あなたは武器を拾い、サドゥに斬りかかる。彼女は身をかわし、あなたの武器を取り上げて、手の届かない窓辺に置く。マグナイはあなたの襟首をつかみ、道ばたへ引きずり戻す。あなたは三度目に、彼らのあいだへ這っていく。三人の幻影はいっせいに手を止め、誰かがあなたを運んでいくのを待つ。今度はサドゥの番で、彼女はあなたの片足を引いて、壁の下まで引きずる。あなたは三人の名前を叫ぶが、誰もあなたを見ない。エリディブスは、道はもう空けてやったのに、おまえは立つこともできないと言う。彼はヤ・シュトラが捕らわれている場所へ歩いていく。あなたが一歩這い出すと、グリーンワートが歩いてきて、あなたを壁の下に戻す。"
+        ],
+        "title": "道ばたへ運ばれる",
+        "reason": "三人の幻影はあなたを相手にせず、あなたが戻るたびに道ばたへ運ぶ"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, die sich einst in der Steppe im Osten mit den stärksten Kriegern gemessen hat. Magnai und Sadu sind die Anführer zweier Steppenstämme und sind später mit dir in den Krieg gezogen. Grynewaht ist ein großer Soldat des Kaiserreichs, der dich unbedingt mit eigenen Händen töten will. Jetzt hat der Ascian Elidibus deine Gefährtin Y'shtola in einer Trugbildstadt versteckt und diese drei nach deiner Erinnerung nachgebildet. Alle drei Trugbilder wollen dich als Erste besiegen. Wenn du verlierst, bringt niemand Y'shtola nach Hause."
+        ],
+        "defeat": [
+          "Sadus Feuerball treibt dich vor Magnai. Seiner Axt weichst du aus, aber Grynewaht nicht. Grynewaht schleudert dich mit einem Schlag weg, und du landest mitten auf der Straße, deine Waffe rutscht weit fort.",
+          "„Die Starken kämpfen nur mit den Starken“, sagt Elidibus. „Du zählst nicht mehr.“ Die drei Trugbilder drehen dir den Rücken zu und beginnen, sich gegenseitig zu verprügeln. Du stehst auf und schlägst mit der Faust auf Magnais Rückenpanzer. Er dreht sich nicht um. Du ziehst an Grynewahts Arm. Er hält inne, hebt dich am Gürtel hoch, setzt dich am Straßenrand ab und geht wieder zum Kampf zurück.",
+          "Du holst deine Waffe und schlägst nach Sadu. Sie weicht zur Seite aus, nimmt dir die Waffe ab und legt sie auf ein Fensterbrett, an das du nicht herankommst. Magnai packt dich am Kragen und schleift dich zurück an den Straßenrand. Beim dritten Mal kriechst du zwischen sie, und alle drei Trugbilder halten gleichzeitig inne und warten darauf, dass dich jemand wegträgt. Diesmal ist Sadu an der Reihe, und sie zieht dich an einem Fuß bis an den Fuß einer Mauer. Du rufst ihre Namen, und niemand sieht dich an. Elidibus sagt, der Weg sei jetzt für dich frei, aber du könntest nicht einmal stehen. Er geht zu dem Ort, an dem Y'shtola gefangen gehalten wird. Du kriechst einen Schritt, und Grynewaht kommt herüber und setzt dich wieder an den Fuß der Mauer."
+        ],
+        "title": "An den Straßenrand getragen",
+        "reason": "Drei Trugbilder sehen in dir keine Gegnerin mehr und tragen dich weg"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui s'est un jour mesurée aux plus forts guerriers dans la steppe de l'est. Magnai et Sadu sont les chefs de deux tribus de la steppe, et ils sont partis ensuite à la guerre avec vous. Grynewaht est un grand soldat de l'Empire, qui veut toujours vous tuer de ses propres mains. Maintenant, l'Ascien Elidibus a caché votre compagne Y'shtola dans une cité fantôme et a créé ces trois-là d'après vos souvenirs. Les trois fantômes veulent tous vous vaincre les premiers. Si vous perdez, personne ne ramènera Y'shtola chez elle."
+        ],
+        "defeat": [
+          "La boule de feu de Sadu vous pousse devant Magnai. Vous esquivez sa hache, mais pas Grynewaht. D'un coup, Grynewaht vous envoie voler, et vous tombez au milieu de la rue, votre arme glissant au loin.",
+          "« Les forts ne se battent qu'avec les forts, dit Elidibus. Vous ne comptez plus. » Les trois fantômes vous tournent le dos et commencent à se battre entre eux. Vous vous relevez et frappez du poing l'armure dorsale de Magnai. Il ne se retourne pas. Vous tirez le bras de Grynewaht. Il s'arrête, vous soulève par la ceinture, vous dépose au bord de la route et retourne au combat.",
+          "Vous ramassez votre arme et frappez Sadu. Elle s'écarte, prend votre arme et la pose sur un appui de fenêtre hors de votre portée. Magnai vous attrape par le col et vous traîne de nouveau au bord de la route. La troisième fois, vous rampez parmi eux, et les trois fantômes s'arrêtent en même temps et attendent que quelqu'un vous emporte. Cette fois, c'est le tour de Sadu, et elle vous traîne par un pied jusqu'au pied d'un mur. Vous criez leurs noms, et personne ne vous regarde. Elidibus dit que la route est libre pour vous, mais que vous ne tenez même pas debout. Il marche vers l'endroit où Y'shtola est retenue. Vous rampez d'un pas, et Grynewaht s'approche et vous remet au pied du mur."
+        ],
+        "title": "Portée au bord de la route",
+        "reason": "Trois fantômes vous écartent de la route, vous n'êtes plus une rivale"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，曾在东方的草原上和最强的战士们较量。玛格奈和纱都是两个草原部族的首领，后来跟着你去打仗。格林瓦特是帝国的大个子军人，总想亲手杀死你。现在艾里迪布斯把你的同伴雅·修特拉藏在一座幻影之城里，又照你的记忆造出了这三个人。三个幻影都想第一个打倒你。你要是输了，就没有人带雅·修特拉回家了。"
+        ],
+        "defeat": [
+          "纱都的火球先把你逼到玛格奈面前。你躲开了他的斧头，却没有躲开格林瓦特。格林瓦特一下把你打飞，你摔在街道中央，武器滑到了远处。",
+          "“强者只和强者打，”艾里迪布斯说，“你已经不算了。”三个幻影转过身去，背对着你，开始互相厮打。你爬起来，一拳打在玛格奈的背甲上。他没有回头。你又去拉格林瓦特的胳膊。他停下来，抓着你的腰带把你提起来，放到路边，又回去接着打。",
+          "你捡回武器，朝纱都砍过去。她侧身让开，拿走你的武器，放在你够不着的窗台上。玛格奈抓着你的后领，把你拖回了路边。你第三次爬到他们中间。三个幻影同时停了手，等着有人把你搬走。这次轮到纱都，她拖着你的一只脚，把你拖到墙根下。你大声喊他们的名字，谁也没有看你。艾里迪布斯说，路已经让出来了，你却连站都站不稳。他朝关着雅·修特拉的地方走去。你刚爬出一步，格林瓦特又走过来，把你放回了墙根。"
+        ],
+        "title": "被搬到路边",
+        "reason": "三个幻影不再把你当对手，你每次爬回来，都被搬到路边"
+      }
+    }
+  },
+  {
+    "battles": [
+      2148012977
+    ],
+    "note": "Warrior of Light; phantom Amaurot (Faded Memories); shades raised by Elidibus, who watches and speaks; alone; eighth set: shades of Hien and Yugiri",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, who helped the Domans drive out the Empire that had occupied their country. Hien, the young ruler of Doma, is a samurai, and Yugiri, his follower, is a ninja. Both trust you. The Ascian Elidibus has taken your friend Y'shtola, and you have chased her halfway through the phantom city he made. The phantoms of Hien and Yugiri stand ahead. Elidibus says that many Domans died because they followed you to war. If you lose, Y'shtola will die too."
+        ],
+        "defeat": [
+          "Yugiri vanishes before your eyes. She comes out behind you, and her two short blades hit your wrists. You drop your weapon. Hien draws his sword and swings, striking your side with the back of the blade. You fall.",
+          "“Others always die in your place,” Elidibus says. “This time you take their place.” Yugiri walks up and stands in front of Hien. Hien raises his sword and brings it down. Yugiri makes a seal with both hands, and a puff of smoke rises. When the smoke clears, she stands where you were lying, and you lie where she was standing. The back of the blade lands on your shoulder guard.",
+          "Hien pulls back his sword and raises it again. Yugiri walks up to him again and makes the seal again. This time the back of the blade hits your back. You hurry to crawl far away. You reach a street corner, smoke rises, and you are back under Hien's blade. You hold on to a lamp post, and when the smoke rises the lamp post is gone from your arms. Later, whenever you see Yugiri raise her hand, you curl up and cover your head. Sometimes she only raises her hand without making a seal, and you curl up anyway. Elidibus counts, and says you have taken her place twenty times, and many more Domans than that have died. He tells the two phantoms to go on and walks ahead. Yugiri raises her hand again."
+        ],
+        "title": "This Time You Take Her Place",
+        "reason": "Yugiri's phantom swaps places with you; you take Hien's blade for her"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、ドマの人々が、国を占領した帝国を追い出すのを助けた。ドマの若い君主ヒエンは侍で、彼の部下ユウギリは忍者だ。二人ともあなたを信頼している。アシエン・エリディブスがあなたの仲間のヤ・シュトラをさらい、あなたは彼が作った幻影の都を、半分まで追ってきた。前にはヒエンとユウギリの幻影が立っている。エリディブスは、あなたについて戦に出て死んだドマの人が大勢いると言う。負ければ、ヤ・シュトラも死ぬ。"
+        ],
+        "defeat": [
+          "ユウギリがあなたの目の前で消える。彼女は背後から現れ、二本の短刀があなたの手首を打つ。あなたは武器を落とす。ヒエンが刀を抜いて振り、峰であなたの脇腹を打つ。あなたは倒れる。",
+          "「他の者が、いつもおまえの代わりに死んできた」とエリディブスは言う。「今度はおまえが代わる番だ」。ユウギリがヒエンの前に歩いてきて、立つ。ヒエンは刀を振り上げ、振り下ろす。ユウギリが両手で印を結ぶと、煙が上がる。煙が晴れると、彼女はあなたが倒れていた場所に立ち、あなたは彼女が立っていた場所に倒れている。刀の峰があなたの肩当てに落ちる。",
+          "ヒエンは刀を引き、また振り上げる。ユウギリはまた彼の前に歩いてきて、もう一度印を結ぶ。今度は刀の峰があなたの背中を打つ。あなたは急いで遠くへ這っていく。街角まで来たところで煙が上がり、あなたはまたヒエンの刀の下にいる。あなたは街灯の柱にしがみつくが、煙が上がると、腕の中の柱はなくなっている。そのうち、ユウギリが手を上げるのを見ただけで、あなたは身を縮めて頭をかばう。ときには彼女が手を上げるだけで、印を結ばないこともあるが、あなたはそれでも縮こまる。エリディブスは数えていて、あなたはもう二十回代わったと言い、死んだドマの人はそれよりずっと多いと言う。彼は二人の幻影に続けろと命じ、自分は先へ歩いていく。ユウギリがまた手を上げる。"
+        ],
+        "title": "今度はあなたが身代わり",
+        "reason": "ユウギリの幻影が身代わりの術を使い、あなたが何度もヒエンの峰打ちを受ける"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, die den Domanern geholfen hat, das Kaiserreich zu vertreiben, das ihr Land besetzt hielt. Hien, der junge Herrscher von Doma, ist ein Samurai, und Yugiri, seine Gefolgsfrau, ist eine Ninja. Beide vertrauen dir. Der Ascian Elidibus hat deine Gefährtin Y'shtola entführt, und du bist ihr durch die Trugbildstadt, die er geschaffen hat, bis zur Hälfte gefolgt. Vor dir stehen die Trugbilder von Hien und Yugiri. Elidibus sagt, viele Domaner seien gestorben, weil sie mit dir in den Krieg gezogen sind. Wenn du verlierst, stirbt auch Y'shtola."
+        ],
+        "defeat": [
+          "Yugiri verschwindet vor deinen Augen. Sie taucht hinter dir auf, und ihre beiden kurzen Klingen treffen deine Handgelenke. Du lässt deine Waffe fallen. Hien zieht sein Schwert und schwingt es und trifft mit dem Klingenrücken deine Seite. Du fällst.",
+          "„Immer sind andere an deiner Stelle gestorben“, sagt Elidibus. „Diesmal nimmst du ihre Stelle ein.“ Yugiri geht zu Hien und stellt sich vor ihn. Hien hebt sein Schwert und schlägt zu. Yugiri formt mit beiden Händen ein Fingerzeichen, und eine Rauchwolke steigt auf. Als sich der Rauch lichtet, steht sie dort, wo du gelegen hast, und du liegst dort, wo sie gestanden hat. Der Klingenrücken fällt auf deinen Schulterschutz.",
+          "Hien zieht das Schwert zurück und hebt es wieder. Yugiri geht wieder zu ihm und formt wieder das Fingerzeichen. Diesmal trifft der Klingenrücken deinen Rücken. Du kriechst eilig weit weg. Du erreichst eine Straßenecke, Rauch steigt auf, und du bist wieder unter Hiens Klinge. Du umklammerst einen Laternenpfahl, und als der Rauch aufsteigt, ist der Laternenpfahl aus deinen Armen verschwunden. Später ziehst du dich zusammen und schützt deinen Kopf, sobald du Yugiri die Hand heben siehst. Manchmal hebt sie nur die Hand, ohne ein Zeichen zu formen, und du ziehst dich trotzdem zusammen. Elidibus zählt mit und sagt, du habest schon zwanzigmal ihre Stelle eingenommen, und viel mehr Domaner seien gestorben. Er befiehlt den beiden Trugbildern weiterzumachen und geht voraus. Yugiri hebt wieder die Hand."
+        ],
+        "title": "Diesmal an ihrer Stelle",
+        "reason": "Yugiris Trugbild tauscht mit dir; du nimmst Hiens Klingenrücken für sie"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, qui a aidé les Domiens à chasser l'Empire qui occupait leur pays. Hien, le jeune seigneur de Doma, est un samouraï, et Yugiri, sa subordonnée, est une ninja. Tous deux ont confiance en vous. L'Ascien Elidibus a enlevé votre compagne Y'shtola, et vous l'avez poursuivie jusqu'à la moitié de la cité fantôme qu'il a créée. Devant vous se tiennent les fantômes de Hien et de Yugiri. Elidibus dit que beaucoup de Domiens sont morts pour vous avoir suivie à la guerre. Si vous perdez, Y'shtola mourra aussi."
+        ],
+        "defeat": [
+          "Yugiri disparaît sous vos yeux. Elle surgit derrière vous, et ses deux lames courtes frappent vos poignets. Vous lâchez votre arme. Hien dégaine son sabre et le balance, frappant votre flanc du dos de la lame. Vous tombez.",
+          "« Ce sont toujours les autres qui sont morts à votre place, dit Elidibus. Cette fois, vous prenez leur place. » Yugiri s'avance et se place devant Hien. Hien lève son sabre et l'abat. Yugiri joint les deux mains en un sceau, et un nuage de fumée s'élève. Quand la fumée se dissipe, elle se tient là où vous étiez couchée, et vous êtes couchée là où elle se tenait. Le dos de la lame tombe sur votre épaulière.",
+          "Hien retire son sabre et le lève de nouveau. Yugiri s'avance encore devant lui et refait le sceau. Cette fois, le dos de la lame frappe votre dos. Vous vous hâtez de ramper au loin. Vous atteignez un coin de rue, la fumée s'élève, et vous voilà de nouveau sous le sabre de Hien. Vous vous accrochez à un lampadaire, et quand la fumée s'élève, il n'est plus entre vos bras. Plus tard, dès que vous voyez Yugiri lever la main, vous vous recroquevillez et vous protégez la tête. Parfois, elle lève seulement la main, sans faire de sceau, et vous vous recroquevillez quand même. Elidibus compte, et dit que vous avez pris sa place vingt fois, et que beaucoup plus de Domiens sont morts. Il ordonne aux deux fantômes de continuer et marche devant. Yugiri lève de nouveau la main."
+        ],
+        "title": "Cette fois, à sa place",
+        "reason": "Le fantôme de Yugiri prend votre place ; vous encaissez le sabre de Hien"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，帮多玛人赶走过占领他们国家的帝国。多玛的年轻君主飞燕是个武士，他的部下夕雾是个忍者，两个人都信任你。无影艾里迪布斯掳走了你的同伴雅·修特拉，你在他造的幻影之城里追到了一半。飞燕和夕雾的幻影站在前面。艾里迪布斯说，许多多玛人因为跟着你打仗而死。你要是输了，雅·修特拉也会死。"
+        ],
+        "defeat": [
+          "夕雾在你眼前消失了。她从背后出来，两把短刀打中你的手腕。你丢了武器。飞燕拔刀一挥，用刀背打在你的侧腹上。你倒了下去。",
+          "“别人总是替你去死，”艾里迪布斯说，“这次换你来替。”夕雾走到飞燕面前站好。飞燕举起刀劈下去。夕雾双手结印，一阵烟冒出来。等烟散了，她站在你刚才躺的地方，你却躺在她刚才站的地方。刀背落在你的肩甲上。",
+          "飞燕收刀，再举起来。夕雾又走到他面前，又结了一次印。这一次刀背打在你的背上。你赶紧朝远处爬。你爬到了街角，一阵烟冒起来，你又回到了飞燕的刀下。你抱住一根灯柱不放，烟一冒，你怀里的灯柱就没有了。后来你一看见夕雾抬手，就缩起身子护住头。有时候她只抬手，不结印，你也缩起来。艾里迪布斯数着，说你已经替了二十次，死去的多玛人比这多得多。他叫两个幻影继续，自己往前走了。夕雾又抬起了手。"
+        ],
+        "title": "这次换你来替",
+        "reason": "夕雾的幻影用替身术，让你一次次替她挨飞燕的刀背"
+      }
+    }
+  },
+  {
+    "battles": [
+      2148078513
+    ],
+    "note": "Warrior of Light; phantom Amaurot (Faded Memories); shades raised by Elidibus, who watches and speaks; alone; ninth and last set: shade of Zenos yae Galvus",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, whom everyone calls the strongest warrior of the age. Only one person has strength to compare with yours: Zenos, the crown prince of the Empire. He treats war as a hunt and you as the best prey. The Ascian Elidibus says that you and he are both beasts. He has made a phantom of Zenos in the phantom city and set it in front of the last door. Behind the door is your friend Y'shtola, who was taken. If you lose, you can only lie outside the door and cannot save her."
+        ],
+        "defeat": [
+          "The phantom of Zenos walks slowly toward you. You strike first, and he turns it aside with his scabbard. He swings three times in a row. The first blow knocks away your weapon, the second splits your shoulder guard, and the third knocks you down in front of the door.",
+          "“The two beasts have finished,” Elidibus says. “The one that loses must roll over, all four legs in the air, to show it yields.” You turn onto your stomach and try to push yourself up. Zenos slides his scabbard under you and flicks, and you turn over and lie on your back on the paving stones. You roll back. He flicks again, and again you lie face up.",
+          "You try to roll to the side. He follows and pushes you back into place with his scabbard. You hold on to the scabbard, and he lifts it and shakes you off, and you still land on your back. Elidibus says your arms and legs must be raised too. Zenos taps your elbows and the soles of your boots with the scabbard until both your hands and both your feet hang in the air. As soon as you put your hands down, he taps again. You lie like this, limbs in the air, shaking with tiredness. “This one yields,” Elidibus says. The phantom of Zenos lays the scabbard across you and stands guard over you. Elidibus opens the door and closes it behind him."
+        ],
+        "title": "On Your Back, Legs Up",
+        "reason": "Zenos's phantom flips you onto your back again and again until you yield"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、誰もがあなたを当代最強の戦士と呼ぶ。あなたと力を比べられるのはただ一人、帝国の皇太子ゼノスだ。彼は戦を狩りだと思っていて、あなたを最高の獲物だと思っている。アシエン・エリディブスは、あなたも彼も獣だと言う。彼は幻影の都にゼノスの幻影を作り、最後の扉の前に置いた。扉の向こうには、さらわれたあなたの仲間のヤ・シュトラがいる。負ければ、あなたは扉の外で倒れたままで、彼女を救えない。"
+        ],
+        "defeat": [
+          "ゼノスの幻影がゆっくり歩いてくる。あなたが先に打ちかかるが、彼は鞘で払いのける。彼は続けて三度刀を振る。一度目はあなたの武器を弾き飛ばし、二度目はあなたの肩当てを割り、三度目はあなたを扉の前に打ち倒す。",
+          "「二匹の獣の勝負は終わった」とエリディブスは言う。「負けたほうは、体を返して、四本の足を上に向け、降参を示さなければならない」。あなたは腹ばいになり、手をついて立ち上がろうとする。ゼノスは鞘をあなたの下に差し入れて、ひょいと返し、あなたは石畳に仰向けに倒れる。あなたはまた腹ばいに戻る。彼がまた返し、あなたはまた仰向けになる。",
+          "あなたは横へ転がろうとするが、彼はついてきて、鞘であなたを元の場所へ戻す。あなたが鞘にしがみつくと、彼は鞘を持ち上げて、あなたごと振り落とし、あなたはやはり背中から地面に落ちる。エリディブスは、手足も上げなければいけないと言う。ゼノスはあなたの肘とブーツの底を鞘で叩き、両手と両足が宙に浮くまで叩く。あなたが手を下ろすと、彼はまた叩く。あなたはそうして手足を宙に上げたまま寝かされ、疲れて震える。「この獣は降参した」とエリディブスは言う。ゼノスの幻影は鞘をあなたの体の上に横に置き、あなたを見張る。エリディブスは扉を開け、入って、後ろで閉める。"
+        ],
+        "title": "仰向けで手足を上げる",
+        "reason": "ゼノスの幻影が何度もあなたを仰向けにひっくり返し、獣のように降参させる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, die alle für die stärkste Kämpferin ihrer Zeit halten. Nur einer hat eine Kraft, die sich mit deiner messen lässt: Zenos, der Kronprinz des Kaiserreichs. Für ihn ist Krieg eine Jagd, und du bist die beste Beute. Der Ascian Elidibus sagt, du und er, ihr seid beide Bestien. Er hat in der Trugbildstadt ein Trugbild von Zenos gemacht und vor die letzte Tür gestellt. Hinter der Tür ist deine entführte Gefährtin Y'shtola. Wenn du verlierst, kannst du nur vor der Tür liegen und sie nicht retten."
+        ],
+        "defeat": [
+          "Das Trugbild von Zenos geht langsam auf dich zu. Du greifst zuerst an, und er lenkt es mit der Scheide ab. Er schwingt dreimal hintereinander. Der erste Hieb schlägt dir die Waffe weg, der zweite spaltet deinen Schulterschutz, und der dritte wirft dich vor der Tür zu Boden.",
+          "„Die beiden Bestien sind fertig“, sagt Elidibus. „Die, die verliert, muss sich umdrehen und alle viere von sich strecken, um sich zu ergeben.“ Du drehst dich auf den Bauch und willst dich aufstützen. Zenos schiebt seine Scheide unter dich und kippt sie hoch, und du drehst dich um und liegst auf dem Rücken auf dem Pflaster. Du rollst zurück. Er kippt wieder, und wieder liegst du auf dem Rücken.",
+          "Du versuchst, zur Seite zu rollen. Er folgt dir und schiebt dich mit der Scheide an die alte Stelle zurück. Du hältst die Scheide fest, und er hebt sie an und schüttelt dich ab, und du fällst trotzdem auf den Rücken. Elidibus sagt, auch Arme und Beine müssten hoch. Zenos klopft mit der Scheide an deine Ellenbogen und an die Sohlen deiner Stiefel, bis deine beiden Hände und deine beiden Füße in der Luft hängen. Sobald du die Hände senkst, klopft er wieder. So liegst du da, die Glieder in der Luft, und zitterst vor Erschöpfung. „Diese hier ergibt sich“, sagt Elidibus. Das Trugbild von Zenos legt die Scheide quer über dich und bewacht dich. Elidibus öffnet die Tür und schließt sie hinter sich."
+        ],
+        "title": "Auf dem Rücken, Beine hoch",
+        "reason": "Zenos' Trugbild wirft dich immer wieder auf den Rücken, bis du aufgibst"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, que tous disent la plus forte combattante de l'époque. Une seule personne a une force comparable à la vôtre : Zenos, le prince héritier de l'Empire. Pour lui, la guerre est une chasse, et vous êtes la meilleure des proies. L'Ascien Elidibus dit que vous et lui êtes tous deux des bêtes. Il a créé dans la cité fantôme un fantôme de Zenos et l'a placé devant la dernière porte. Derrière la porte se trouve votre compagne Y'shtola, qui a été enlevée. Si vous perdez, vous ne pourrez que rester couchée devant la porte, sans pouvoir la sauver."
+        ],
+        "defeat": [
+          "Le fantôme de Zenos s'approche lentement. Vous attaquez la première, et il détourne votre coup avec son fourreau. Il frappe trois fois de suite. Le premier coup fait voler votre arme, le deuxième fend votre épaulière, et le troisième vous jette à terre devant la porte.",
+          "« Les deux bêtes en ont fini, dit Elidibus. Celle qui perd doit se retourner et lever les quatre pattes en l'air pour montrer qu'elle se rend. » Vous vous mettez sur le ventre et essayez de vous relever en vous appuyant. Zenos glisse son fourreau sous vous et soulève d'un coup, et vous vous retournez et vous retrouvez sur le dos sur les pavés. Vous vous retournez de nouveau. Il soulève encore, et vous voilà de nouveau sur le dos.",
+          "Vous essayez de rouler sur le côté. Il vous suit et vous repousse à votre place avec son fourreau. Vous vous accrochez au fourreau, et il le soulève et vous secoue pour vous faire tomber, et vous retombez quand même sur le dos. Elidibus dit qu'il faut lever aussi les bras et les jambes. Zenos tape sur vos coudes et sur la semelle de vos bottes avec le fourreau, jusqu'à ce que vos deux mains et vos deux pieds restent en l'air. Dès que vous baissez les mains, il tape de nouveau. Vous restez ainsi, les membres en l'air, tremblante de fatigue. « Celle-ci se rend », dit Elidibus. Le fantôme de Zenos pose le fourreau en travers de vous et vous garde. Elidibus ouvre la porte et la referme derrière lui."
+        ],
+        "title": "Sur le dos, les pattes en l'air",
+        "reason": "Le fantôme de Zenos vous retourne sur le dos jusqu'à votre reddition"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，人人都说你是当代最强的战士。只有一个人的力量能和你相比，就是帝国皇太子芝诺斯。他把打仗当成打猎，把你当成最好的猎物。无影艾里迪布斯说，你和他都是野兽。他在幻影之城里造出了芝诺斯的幻影，放在最后一道门前，门后就是你被抓走的同伴雅·修特拉。你要是输了，就只能倒在门外，救不了她。"
+        ],
+        "defeat": [
+          "芝诺斯的幻影慢慢走过来。你抢先出手，他用刀鞘挡开了。他连挥三刀，第一刀打飞你的武器，第二刀劈裂你的肩甲，第三刀把你打倒在门前。",
+          "“两头野兽打完了，”艾里迪布斯说，“输的那头要翻过身来，四脚朝天，表示认输。”你翻身趴下，想撑着地站起来。芝诺斯把刀鞘伸到你身下一挑，你翻了过来，仰面躺在石板上。你又翻回去。他又一挑，你又仰面朝天。",
+          "你试着往旁边滚，他跟上来，用刀鞘把你拨回原处。你抓住刀鞘不放，他就提起刀鞘，连你一起抖了下来，你还是背朝下摔在地上。艾里迪布斯说手脚也要抬起来。芝诺斯用刀鞘敲你的胳膊肘，敲你的靴底，敲到你的两只手和两只脚都悬在空中。你的手一放下，他就再敲一次。你就这样躺着，手脚举在半空，累得发抖。“这头认输了，”艾里迪布斯说。芝诺斯的幻影把刀鞘横在你身上，守着你。艾里迪布斯推开了门，又把门在身后关上。"
+        ],
+        "title": "四脚朝天",
+        "reason": "芝诺斯的幻影一次次把你翻成仰面朝天，逼你像野兽一样认输"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147554192
+    ],
+    "note": "Warrior of Light; the Naadam on the Azim Steppe, fighting for the Mol; Magnai of the Oronir with two Oroniri warriors and a hunter; allies Hien, Lyse, Gosetsu, Cirina",
+    "text": {
+      "en": {
+        "background": [
+          "You are a hero from the west, and you are taking part in the Naadam, the great war of the tribes, on the Azim Steppe. Whoever takes the glowing sacred ground first rules the steppe. You and Hien, the ruler of Doma, are fighting for the weak Mol tribe, and Lyse, Gosetsu and Cirina are at your side. If you win, the tribes of the steppe will send soldiers to help Doma drive out the Empire. The strongest tribe, the Oronir, blocks your way. Their chief Magnai says he is the son of the sun god. If you lose, Hien cannot borrow any soldiers."
+        ],
+        "defeat": [
+          "An Oronir hunter holds you off with a spear, and two Oronir warriors slash at you from either side. You beat them back, and then Magnai's great axe sweeps at you. You fall on the grass. Hien, Lyse and the others are blocked behind by Oronir people.",
+          "You lie on the ground gasping, your face toward the grass. Magnai is displeased. “The sun is here. Where are you looking?” he says. “Everything on the steppe must face the sun.” Two warriors pull you up, make you kneel straight and turn your face toward Magnai. Magnai walks a few steps to the left. The warriors at once hold your shoulders and turn you to the left too.",
+          "Magnai walks one whole circle around you, and you kneel on the grass and are turned one whole circle too. When you close your eyes, the hunter strikes your helmet with his spear shaft until you open them. When you turn your head aside, a warrior lifts your chin and turns it back. The faster Magnai walks, the faster they turn you. You grow dizzy and fall. “The sun has not set yet,” Magnai says. The warriors set you upright again. Cirina calls your name, and you try to look back at her, but they do not let you. Magnai walks to the sacred ground and stands in the middle of the light, and becomes the ruler of the steppe. The warriors drag you to the edge of the sacred ground and make you kneel facing him."
+        ],
+        "title": "Turned Toward the Sun",
+        "reason": "Magnai calls himself the sun and turns your face to him wherever he goes"
+      },
+      "ja": {
+        "background": [
+          "あなたは西から来た英雄で、アジムステップで、部族の大合戦に加わっている。光る聖地を最初に押さえた者が、草原を治める。あなたはドマの君主ヒエンと一緒に、弱いモル族のために戦い、リセ、ゴウセツ、シリナもあなたのそばにいる。勝てば、草原の部族が兵を出し、ドマが帝国を追い出すのを助けてくれる。いちばん強いオロニル族が、あなたたちの前に立ちはだかる。彼らの長マグナイは、自分は太陽神の子だと言う。負ければ、ヒエンは兵を借りられない。"
+        ],
+        "defeat": [
+          "オロニル族の狩人が槍であなたを押さえ、二人の戦士が両側から斬りかかる。あなたは二人を押し返すが、そこへマグナイの大斧が横から襲う。あなたは草の上に倒れる。ヒエンとリセたちは、オロニル族の者に後ろで足止めされている。",
+          "あなたは地面に倒れて息をつき、顔は草のほうを向いている。マグナイは不機嫌になる。「太陽はここにいる。おまえはどこを見ている」と彼は言う。「草原のすべては、太陽のほうを向かなければならない」。二人の戦士があなたを引き起こし、まっすぐにひざまずかせ、あなたの顔をマグナイのほうへ向ける。マグナイは左へ数歩歩く。戦士たちはすぐあなたの肩をつかみ、あなたも左へ向ける。",
+          "マグナイはあなたのまわりをひとまわり歩き、草の上にひざまずくあなたも、ひとまわり回される。あなたが目を閉じると、狩人が槍の柄で兜を叩き、あなたが目を開けるまで叩く。あなたが顔をそむけると、戦士があごを持ち上げて、元に戻す。マグナイの足が速くなるほど、彼らの回し方も速くなる。あなたは目が回り、倒れる。「太陽はまだ沈んでいない」とマグナイは言う。戦士たちはあなたをまた起こして、まっすぐにする。シリナがあなたの名前を呼び、あなたは振り向いて彼女を見ようとするが、彼らは振り向かせない。マグナイは聖地へ歩いていき、光の真ん中に立って、草原の支配者になる。戦士たちはあなたを聖地のふちまで引きずり、彼のほうを向いてひざまずかせる。"
+        ],
+        "title": "太陽のほうへ向かされる",
+        "reason": "マグナイは自分を太陽と呼び、歩くたびにあなたの顔を自分へ向けさせる"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Heldin aus dem Westen und nimmst in der Azim-Steppe am Naadam teil, dem großen Krieg der Stämme. Wer den leuchtenden heiligen Boden zuerst einnimmt, herrscht über die Steppe. Du kämpfst zusammen mit Hien, dem Herrscher von Doma, für den schwachen Stamm der Mol, und Lyse, Gosetsu und Cirina sind an deiner Seite. Wenn ihr gewinnt, schicken die Stämme der Steppe Soldaten, damit Doma das Kaiserreich vertreiben kann. Der stärkste Stamm, die Oronir, versperrt euch den Weg. Ihr Anführer Magnai sagt, er sei der Sohn des Sonnengottes. Wenn du verlierst, bekommt Hien keine Soldaten."
+        ],
+        "defeat": [
+          "Ein Oronir-Jäger hält dich mit dem Speer auf, und zwei Oronir-Krieger schlagen von beiden Seiten nach dir. Du schlägst sie zurück, doch dann fegt Magnais große Axt auf dich zu. Du fällst ins Gras. Hien, Lyse und die anderen werden hinten von Oronir aufgehalten.",
+          "Du liegst keuchend am Boden, das Gesicht im Gras. Magnai ist verärgert. „Die Sonne ist hier. Wohin siehst du?“, sagt er. „Alles in der Steppe muss sich der Sonne zuwenden.“ Zwei Krieger ziehen dich hoch, lassen dich gerade knien und drehen dein Gesicht zu Magnai. Magnai geht ein paar Schritte nach links. Die Krieger halten sofort deine Schultern und drehen dich ebenfalls nach links.",
+          "Magnai geht einmal ganz um dich herum, und du kniest im Gras und wirst ebenfalls einmal ganz herumgedreht. Wenn du die Augen schließt, schlägt der Jäger mit dem Speerschaft auf deinen Helm, bis du sie öffnest. Wenn du den Kopf zur Seite wendest, hebt ein Krieger dein Kinn an und dreht ihn zurück. Je schneller Magnai geht, desto schneller drehen sie dich. Dir wird schwindlig, und du fällst um. „Die Sonne ist noch nicht untergegangen“, sagt Magnai. Die Krieger richten dich wieder auf. Cirina ruft deinen Namen, und du willst dich nach ihr umsehen, aber sie lassen es nicht zu. Magnai geht zum heiligen Boden, stellt sich mitten ins Licht und wird zum Herrscher der Steppe. Die Krieger schleifen dich an den Rand des heiligen Bodens und lassen dich mit dem Gesicht zu ihm knien."
+        ],
+        "title": "Zur Sonne gedreht",
+        "reason": "Magnai nennt sich Sonne und dreht dein Gesicht zu sich, wohin er auch geht"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une héroïne venue de l'ouest, et vous participez dans la steppe d'Azim au Naadam, la grande guerre des tribus. La tribu qui prend la première la terre sacrée lumineuse règne sur la steppe. Vous combattez avec Hien, le seigneur de Doma, pour la tribu faible des Mols, et Lyse, Gosetsu et Cirina sont à vos côtés. Si vous gagnez, les tribus de la steppe enverront des soldats pour aider Doma à chasser l'Empire. La tribu la plus forte, les Oronir, vous barre la route. Leur chef Magnai dit qu'il est le fils du dieu soleil. Si vous perdez, Hien n'obtiendra aucun soldat."
+        ],
+        "defeat": [
+          "Un chasseur oronir vous retient avec une lance, et deux guerriers oronir vous frappent de chaque côté. Vous les repoussez, puis la grande hache de Magnai vous balaie. Vous tombez dans l'herbe. Hien, Lyse et les autres sont retenus derrière par des Oronir.",
+          "Vous êtes couchée par terre, haletante, le visage vers l'herbe. Magnai est mécontent. « Le soleil est ici. Où regardez-vous ? dit-il. Tout ce qui est dans la steppe doit se tourner vers le soleil. » Deux guerriers vous relèvent, vous font vous agenouiller bien droite et tournent votre visage vers Magnai. Magnai fait quelques pas vers la gauche. Les guerriers vous tiennent aussitôt par les épaules et vous tournent aussi vers la gauche.",
+          "Magnai fait un tour complet autour de vous, et vous, à genoux dans l'herbe, êtes tournée d'un tour complet. Quand vous fermez les yeux, le chasseur frappe votre casque avec la hampe de sa lance jusqu'à ce que vous les rouvriez. Quand vous tournez la tête de côté, un guerrier vous relève le menton et la remet en face. Plus Magnai marche vite, plus vite ils vous tournent. Vous avez le vertige et vous tombez. « Le soleil n'est pas encore couché », dit Magnai. Les guerriers vous remettent droite. Cirina crie votre nom, et vous essayez de vous retourner pour la voir, mais ils ne vous laissent pas. Magnai marche vers la terre sacrée, se tient au milieu de la lumière et devient le maître de la steppe. Les guerriers vous traînent au bord de la terre sacrée et vous font vous agenouiller face à lui."
+        ],
+        "title": "Tournée vers le soleil",
+        "reason": "Magnai se dit le soleil et tourne votre visage vers lui où qu'il aille"
+      },
+      "zh": {
+        "background": [
+          "你是从西方来的英雄，正在太阳神草原上参加部族大战那达慕。谁先占住那块发光的圣地，谁就统治草原。你和多玛的君主飞燕替弱小的模儿部出战，莉瑟、豪雪和其日娜也在你身边。赢了，草原各部就会出兵帮多玛赶走帝国。最强的奥罗尼部拦住了你们。他们的首领玛格奈说自己是太阳神的儿子。你要是输了，飞燕就借不到兵。"
+        ],
+        "defeat": [
+          "奥罗尼部的猎人用长枪逼住你，两个战士从两边砍过来。你打退了他们，玛格奈的大斧又扫了过来。你摔在草地上。飞燕和莉瑟他们被奥罗尼部的人挡在后面。",
+          "你趴在地上喘气，脸朝着草。玛格奈很不高兴。“太阳在这里，你往哪里看？”他说，“草原上的一切都要朝着太阳。”两个战士把你拉起来，让你跪好，把你的脸转向玛格奈。玛格奈向左走了几步。战士们马上抱着你的肩膀，把你也向左转。",
+          "玛格奈绕着你走了一整圈，你跪在草地上，也被转了一整圈。你闭上眼睛，猎人就用枪杆敲你的头盔，敲到你睁开。你把头扭到一边，战士就托着你的下巴扭回来。玛格奈越走越快，他们就越转越快。你头晕眼花，倒了下去。“太阳还没有落山，”玛格奈说。战士们又把你扶正。其日娜喊你的名字，你想回头看她，他们不让你回头。玛格奈朝圣地走去，站到了光的中间，成了草原的统治者。战士们把你拖到圣地边上，让你跪着，脸朝着他。"
+        ],
+        "title": "朝着太阳转",
+        "reason": "玛格奈自称太阳，他走到哪里，就叫人把你的脸转到哪里"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147619728
+    ],
+    "note": "Warrior of Light; the Naadam on the Azim Steppe; Sadu Heavensflame with a Dotharli warrior, a Dotharli hunter and a stellar chuluu (stone that feeds her falling-star spell); allies Hien, Lyse, Gosetsu, Cirina",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. The tribes of the steppe are fighting a great war for the right to rule the steppe, and you fight for the herding Mol tribe. Hien, Lyse, Gosetsu and Cirina fight beside you. The Dotharl charge at you. They believe the dead are reborn, so none of them fears death. Their chief Sadu is a mage who loves a fight, and she is calling down meteors with a big stone called the stellar chuluu. If you lose, the Mol will be defeated, and Hien will get no help to save Doma."
+        ],
+        "defeat": [
+          "You charge at the stellar chuluu. A Dotharl warrior stops you with an axe, and a Dotharl hunter's spear trips you. Sadu finishes her spell. Meteors crash down and knock you, Hien and the others to the ground. Your weapon is gone.",
+          "Sadu runs over and stares at you. “You fight so well, you must have been one of our tribe in your last life,” she says. She thinks for a moment, and says you are the woman warrior who died thirty years ago. A Dotharl warrior darkens at this. “She owed my father three sheep and never paid them back,” he says. “Now you pay.” You say you do not know her and have no sheep.",
+          "“Even reborn, you must pay,” Sadu says. The warrior pulls off your gauntlets and says that counts as one sheep. He takes your helmet as the second. He pulls off one of your boots as the third. The hunter remembers she also borrowed his mother's pot, and takes the other boot. Sadu says she also promised in her past life to milk the sheep for the whole tribe for a day, and did not. You sit barefoot on the grass as they read out the debts one by one and take your cloak, pack and rations to pay them. At last Sadu says that a bag of salt is still owed, to be paid in your next life. She tells you to remember this, then leads her people in a charge toward the sacred ground. Cirina hurries over to help you up, but the Dotharl already hold the sacred ground."
+        ],
+        "title": "Paying Last Life's Debts",
+        "reason": "Sadu says you are a reborn tribesman and makes you pay past-life debts"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。草原の部族は、草原を治める資格をかけて大合戦をしていて、あなたは牧民のモル族のために戦っている。ヒエン、リセ、ゴウセツ、シリナが一緒に戦っている。ドタール族の者たちが突っこんでくる。彼らは死んだ者は生まれ変わると信じていて、誰も死を恐れない。長のサドゥは戦いが好きな魔道士で、流星のチョローという大きな石を使って、隕石を呼んでいる。負ければ、モル族は敗れ、ヒエンはドマを救うための援軍を得られない。"
+        ],
+        "defeat": [
+          "あなたは流星のチョローへ突っこむ。ドタール族の戦士が斧であなたを止め、狩人の槍があなたの足をすくう。サドゥが呪文を唱え終える。隕石が降ってきて、あなたもヒエンたちも、まとめて倒される。あなたの武器はなくなる。",
+          "サドゥが走ってきて、あなたの顔をじっと見る。「おまえはよく戦う。前の世では、うちの部族の者だったにちがいない」と彼女は言う。彼女は少し考えて、おまえは三十年前に戦死した女戦士だと言う。ドタール族の戦士は、それを聞いて顔を曇らせる。「彼女は父に羊を三頭借りたまま、返していない」と彼は言う。「今、おまえが返せ」。あなたは、その人を知らないし、羊も持っていないと言う。",
+          "「生まれ変わっても返さなければならない」とサドゥは言う。戦士はあなたの籠手を脱がせ、これで羊一頭だと言う。兜を取って、二頭目にする。ブーツを片方脱がせて、三頭目にする。狩人は、彼女が自分の母から鍋も借りていたのを思い出し、もう片方のブーツを取っていく。サドゥは、前の世で、部族みんなのために一日羊の乳をしぼると約束して、しなかったとも言う。あなたは素足で草の上に座り、彼らは借りを一つずつ読み上げ、あなたのマントも荷物も食料も、返済に取られる。最後にサドゥは、まだ塩を一袋借りていると言い、次の世で返せと言う。彼女はあなたにそれを覚えておけと言い、部族の者たちを連れて、聖地へ突っこんでいく。シリナが急いであなたを助け起こしに来るが、聖地はもうドタール族が押さえている。"
+        ],
+        "title": "前世の借りを返す",
+        "reason": "サドゥは、あなたが死んだ部族の者の生まれ変わりだと言い、生前の借りを返させる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Die Stämme der Steppe führen einen großen Krieg um das Recht, über die Steppe zu herrschen, und du kämpfst für den Hirtenstamm der Mol. Hien, Lyse, Gosetsu und Cirina kämpfen an deiner Seite. Die Dotharl stürmen auf dich zu. Sie glauben, dass die Toten wiedergeboren werden, und darum fürchtet keiner von ihnen den Tod. Ihre Anführerin Sadu ist eine Magierin, die gern kämpft, und sie ruft mit einem großen Stein namens stellarer Chuluu Meteore herbei. Wenn du verlierst, werden die Mol besiegt, und Hien bekommt keine Hilfe, um Doma zu retten."
+        ],
+        "defeat": [
+          "Du stürmst auf den stellaren Chuluu zu. Ein Dotharl-Krieger hält dich mit einer Axt auf, und der Speer eines Dotharl-Jägers bringt dich zu Fall. Sadu spricht ihren Zauber zu Ende. Meteore schlagen ein und werfen dich, Hien und die anderen zu Boden. Deine Waffe ist weg.",
+          "Sadu läuft herbei und starrt dir ins Gesicht. „Du kämpfst so gut, du musst in deinem letzten Leben aus unserem Stamm gewesen sein“, sagt sie. Sie denkt kurz nach und sagt, du seist die Kriegerin, die vor dreißig Jahren gefallen ist. Ein Dotharl-Krieger verfinstert sich bei diesen Worten. „Sie war meinem Vater drei Schafe schuldig und hat sie nie zurückgegeben“, sagt er. „Jetzt gibst du sie zurück.“ Du sagst, du kennst sie nicht und hast keine Schafe.",
+          "„Auch wiedergeboren muss man zahlen“, sagt Sadu. Der Krieger zieht dir die Handschuhe aus und sagt, das zähle als ein Schaf. Deinen Helm nimmt er als zweites. Er zieht dir einen Stiefel aus, als drittes. Der Jäger erinnert sich, dass sie sich von seiner Mutter auch einen Topf geliehen hat, und nimmt den anderen Stiefel. Sadu sagt, in ihrem früheren Leben habe sie auch versprochen, einen Tag lang für den ganzen Stamm die Schafe zu melken, und es nicht getan. Du sitzt barfuß im Gras, während sie die Schulden einzeln vorlesen und deinen Umhang, Rucksack und Proviant zur Begleichung nehmen. Zuletzt sagt Sadu, ein Sack Salz sei noch offen, das könne man im nächsten Leben zurückgeben. Sie sagt dir, du sollst dir das merken, dann führt sie ihre Leute im Sturm zum heiligen Boden. Cirina eilt herbei, um dir aufzuhelfen, aber den heiligen Boden haben die Dotharl schon eingenommen."
+        ],
+        "title": "Schulden aus dem letzten Leben",
+        "reason": "Sadu hält dich für eine Wiedergeborene und lässt dich deren Schulden zahlen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Les tribus de la steppe mènent une grande guerre pour le droit de régner sur la steppe, et vous combattez pour la tribu d'éleveurs des Mols. Hien, Lyse, Gosetsu et Cirina combattent à vos côtés. Les Dotharl se ruent sur vous. Ils croient que les morts renaissent, et aucun d'eux ne craint donc la mort. Leur chef Sadu est une magicienne qui aime se battre, et elle appelle des météorites avec une grande pierre nommée chuluu stellaire. Si vous perdez, les Mols seront battus, et Hien n'aura aucune aide pour sauver Doma."
+        ],
+        "defeat": [
+          "Vous vous élancez vers le chuluu stellaire. Un guerrier dotharl vous arrête avec une hache, et la lance d'un chasseur dotharl vous fait trébucher. Sadu achève son incantation. Les météorites s'abattent et vous jettent à terre, vous, Hien et les autres. Votre arme a disparu.",
+          "Sadu accourt et regarde fixement votre visage. « Vous vous battez si bien que vous deviez être de notre tribu dans votre vie passée », dit-elle. Elle réfléchit un instant et dit que vous êtes la guerrière morte il y a trente ans. Le visage d'un guerrier dotharl s'assombrit quand il l'entend. « Elle devait trois moutons à mon père et ne les a jamais rendus, dit-il. Maintenant, c'est vous qui les rendez. » Vous dites que vous ne la connaissez pas et que vous n'avez pas de moutons.",
+          "« Même réincarnée, il faut payer », dit Sadu. Le guerrier vous retire vos gantelets et dit que cela fait un mouton. Il prend votre casque pour le deuxième. Il vous retire une botte pour le troisième. Le chasseur se souvient qu'elle a aussi emprunté une marmite à sa mère, et prend l'autre botte. Sadu dit que, dans sa vie passée, elle avait aussi promis de traire les moutons un jour entier pour toute la tribu, et ne l'a pas fait. Vous êtes assise sans bottes dans l'herbe, et ils énumèrent les dettes une par une, et votre cape, votre sac et vos vivres sont pris pour les payer. À la fin, Sadu dit qu'il reste un sac de sel à rendre, dans votre prochaine vie. Elle vous dit de ne pas l'oublier, puis conduit les siens à l'assaut de la terre sacrée. Cirina accourt pour vous aider à vous relever, mais les Dotharl tiennent déjà la terre sacrée."
+        ],
+        "title": "Les dettes de votre vie passée",
+        "reason": "Sadu vous prend pour une réincarnée et vous fait payer ses dettes"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士。草原各部正在大战，争夺统治草原的资格，你替牧民模儿部出战。飞燕、莉瑟、豪雪和其日娜跟你并肩作战。朵塔儿部的人冲了过来。他们相信人死了会转世，所以谁也不怕死。他们的首领纱都是个爱打架的女法师，正用一块叫流星朝鲁的大石头召唤陨石。你要是输了，模儿部就会败，飞燕也得不到援军去救多玛。"
+        ],
+        "defeat": [
+          "你冲向流星朝鲁，朵塔儿部的战士用斧头拦住你，猎人的长枪绊倒了你。纱都念完了咒语。陨石砸下来，把你和飞燕他们都掀倒了。你的武器不见了。",
+          "纱都跑过来，盯着你的脸看。“你打得真好，你上辈子一定是我们部的人，”她说。她想了想，说你就是三十年前战死的那个女战士。朵塔儿部的战士一听，脸就沉了下来。“她欠我父亲三只羊，一直没还，”他说，“现在你还。”你说你不认识她，也没有羊。",
+          "“转世了也要还，”纱都说。战士脱下你的手甲，说这算一只羊。他摘走你的头盔，算第二只。他又拔下你的一只靴子，算第三只。猎人想起来，她还借过他母亲一口锅，就拿走了另一只靴子。纱都说她生前还答应给全族挤一天羊奶，也没有挤。你光着脚坐在草地上，他们一条一条地念，你的披风、背包和干粮都拿去还了债。最后纱都说还欠一口袋盐，下辈子再还。她叫你记住这件事，然后带着族人冲向圣地。其日娜赶来扶你，圣地已经被朵塔儿部占住了。"
+        ],
+        "title": "还上辈子的债",
+        "reason": "纱都说你是死去的族人转世，叫你替她还清生前欠的债"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488656
+    ],
+    "note": "NEW VERSION of the main text (the fight is now the third phase). Warrior of Light, just crowned khagan; the Azim Steppe right after the Naadam; Grynewaht with an armored weapon, Doman conscripts (two hoplomachi, eques, signifer); allies Hien, Lyse, Magnai, Sadu",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you have just won the Naadam, the great war of the steppe tribes. Now you are the khagan, and every tribe of the steppe must follow your orders. You are going to lead them to help Hien win back his country, Doma. Before anyone can celebrate, the Imperial soldier Grynewaht comes charging in with an armored weapon and a squad of Doman soldiers. He has lost to you many times, and this time he is determined to win. Hien, Lyse, Magnai and Sadu stand beside you. If you lose, the tribes will scatter and Doma cannot be saved."
+        ],
+        "defeat": [
+          "The shaking of the armored weapon keeps you from standing, and the fireball of a Doman signifer blocks your sight. Grynewaht roars as he rushes out and knocks you down with one blow. “I hit! I hit!” he cries, jumping for joy.",
+          "Magnai and Sadu come up with their people and surround him. Grynewaht panics. A Doman hoplomachus tells him that everyone on the steppe obeys the khagan. Grynewaht thinks for a while, lifts you by the back of your collar and crouches behind you. He pinches his voice and imitates a woman's voice: “I am the khagan. The khagan says, everyone step back!” He grabs your wrist and swings your hand twice.",
+          "Magnai says that is not the khagan's voice. Grynewaht says it is, and pushes your head down in a nod twice. “The khagan says, put down your weapons! The khagan says, the big man sits on the ground!” You shout not to listen to him, and he covers your mouth with his big hand and goes on speaking for you. A Doman eques points his lance at you, and Hien has to tell everyone to obey. Magnai sits down, red in the face with anger. “The khagan says, everyone applaud Grynewaht!” The people of the steppe tribes slowly begin to clap. “The khagan says, Grynewaht is the greatest!” The last order is that every tribe go home. He tucks you under his arm, climbs into the armored weapon, and walks off with you toward Doma."
+        ],
+        "title": "The Khagan Says",
+        "reason": "Grynewaht hides behind you and mimics your voice to order the steppe"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、草原の部族の大合戦に勝ったばかりだ。今、あなたはハーンで、草原のすべての部族があなたの命令に従う。あなたは彼らを連れて、ヒエンが祖国のドマを取り戻すのを助けに行く。誰もまだ祝っていないうちに、帝国の軍人グリーンワートが、アームドウェポンとドマの兵の一隊を連れて攻めてくる。彼は何度もあなたに負けていて、今度は必ず勝つつもりだ。ヒエン、リセ、マグナイ、サドゥがあなたのそばに立つ。負ければ、部族は散り、ドマも救えない。"
+        ],
+        "defeat": [
+          "アームドウェポンの振動で、あなたは立っていられず、ドマ・シグニフェルの火の玉が目をふさぐ。グリーンワートが叫びながら飛び出し、一撃であなたを倒す。「当たった。当たったぞ」と彼は言い、喜んで跳びはねる。",
+          "マグナイとサドゥが部族の者を連れて取り囲む。グリーンワートはうろたえる。ドマ・ホプロマクスの一人が、草原の者はみなハーンの命令に従うと彼に教える。グリーンワートはしばらく考え、あなたの襟首をつかんで持ち上げ、自分はあなたの後ろにしゃがむ。彼は声を細くして、女の声をまねる。「わたしがハーンだ。ハーンは言う。全員さがれ」。彼はあなたの手首をつかみ、あなたの手を二度振らせる。",
+          "マグナイは、それはハーンの声ではないと言う。グリーンワートは、そうだと言い、あなたの頭を押さえて二度うなずかせる。「ハーンは言う。武器を置け。ハーンは言う。大男は地面に座れ」。あなたが、彼の言うことを聞くなと叫ぶと、彼は大きな手であなたの口をふさぎ、あなたの代わりに言い続ける。ドマ・エクエスの槍があなたに向けられ、ヒエンは全員に従えと言うしかない。マグナイは座るが、怒って顔が真っ赤だ。「ハーンは言う。全員、グリーンワートに拍手しろ」。草原の者たちは、ゆっくり拍手を始める。「ハーンは言う。グリーンワートがいちばん強い」。最後の命令は、各部族は家に帰れというものだ。彼はあなたを脇にはさんで、アームドウェポンに乗りこみ、あなたを連れてドマの方向へ歩いていく。"
+        ],
+        "title": "ハーンは言う",
+        "reason": "グリーンワートはあなたの後ろに隠れ、声をまねて、草原へ命令を出す"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hast gerade das Naadam gewonnen, den großen Krieg der Steppenstämme. Jetzt bist du die Khagan, und alle Stämme der Steppe müssen deinen Befehlen folgen. Du willst sie anführen, damit sie Hien helfen, sein Land Doma zurückzuerobern. Bevor jemand feiern kann, greift der Soldat des Kaiserreichs, Grynewaht, mit einer Panzerwaffe und einem Trupp domanischer Soldaten an. Er hat schon oft gegen dich verloren und will diesmal unbedingt gewinnen. Hien, Lyse, Magnai und Sadu stehen neben dir. Wenn du verlierst, zerfallen die Stämme, und Doma ist nicht mehr zu retten."
+        ],
+        "defeat": [
+          "Das Beben der Panzerwaffe lässt dich nicht stehen, und der Feuerball eines Doma-Signifers nimmt dir die Sicht. Grynewaht stürmt brüllend heran und schlägt dich mit einem Hieb nieder. „Ich habe getroffen! Ich habe getroffen!“, ruft er und hüpft vor Freude.",
+          "Magnai und Sadu kommen mit ihren Leuten und umzingeln ihn. Grynewaht gerät in Panik. Ein Doma-Hoplomachus sagt ihm, dass alle in der Steppe dem Khagan gehorchen. Grynewaht denkt eine Weile nach, hebt dich am Kragen hoch und hockt sich hinter dich. Er verstellt seine Stimme und ahmt eine Frauenstimme nach: „Ich bin die Khagan. Die Khagan sagt, alle treten zurück!“ Er packt dein Handgelenk und lässt deine Hand zweimal schwingen.",
+          "Magnai sagt, das sei nicht die Stimme der Khagan. Grynewaht sagt, doch, und drückt deinen Kopf zweimal zu einem Nicken nach unten. „Die Khagan sagt, legt die Waffen nieder! Die Khagan sagt, der Große setzt sich auf den Boden!“ Du rufst, man solle nicht auf ihn hören, und er hält dir mit seiner großen Hand den Mund zu und spricht weiter für dich. Die Lanze eines Doma-Laquearius zielt auf dich, und Hien muss allen sagen, dass sie gehorchen sollen. Magnai setzt sich, vor Wut ganz rot im Gesicht. „Die Khagan sagt, alle klatschen für Grynewaht!“ Die Leute der Steppenstämme fangen langsam an zu klatschen. „Die Khagan sagt, Grynewaht ist der Größte!“ Der letzte Befehl lautet, dass alle Stämme nach Hause gehen. Er klemmt dich unter den Arm, steigt in die Panzerwaffe und geht mit dir in Richtung Doma davon."
+        ],
+        "title": "Die Khagan sagt",
+        "reason": "Grynewaht versteckt sich hinter dir und gibt in deiner Stimme Befehle"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous venez de gagner le Naadam, la grande guerre des tribus de la steppe. Maintenant, vous êtes le khagan, et toutes les tribus de la steppe doivent suivre vos ordres. Vous allez les mener aider Hien à reprendre son pays, Doma. Avant que quiconque ait pu fêter la victoire, le soldat de l'Empire Grynewaht se rue sur vous avec une arme blindée et une troupe de soldats domiens. Il a perdu contre vous bien des fois et est déterminé à gagner cette fois. Hien, Lyse, Magnai et Sadu se tiennent à vos côtés. Si vous perdez, les tribus se disperseront et Doma ne pourra pas être sauvé."
+        ],
+        "defeat": [
+          "Les secousses de l'arme blindée vous empêchent de tenir debout, et la boule de feu d'un signifer domien vous cache la vue. Grynewaht surgit en rugissant et vous abat d'un seul coup. « Touché ! Touché ! » crie-t-il en sautant de joie.",
+          "Magnai et Sadu arrivent avec leurs gens et l'encerclent. Grynewaht s'affole. Un hoplomachus domien lui dit que tous les gens de la steppe obéissent au khagan. Grynewaht réfléchit un moment, vous soulève par le col et s'accroupit derrière vous. Il prend une petite voix et imite une voix de femme : « Je suis le khagan. Le khagan dit : tout le monde recule ! » Il vous saisit le poignet et vous fait agiter la main deux fois.",
+          "Magnai dit que ce n'est pas la voix du khagan. Grynewaht dit que si, et vous pousse la tête vers le bas pour vous faire hocher deux fois. « Le khagan dit : posez vos armes ! Le khagan dit : le grand s'assoit par terre ! » Vous criez de ne pas l'écouter, et il vous couvre la bouche de sa grande main et continue de parler à votre place. La lance d'un eques domien se pointe sur vous, et Hien doit dire à tous d'obéir. Magnai s'assoit, le visage tout rouge de colère. « Le khagan dit : tout le monde applaudit Grynewaht ! » Les gens des tribus de la steppe se mettent lentement à applaudir. « Le khagan dit : Grynewaht est le plus fort ! » Le dernier ordre est que chaque tribu rentre chez elle. Il vous coince sous son bras, monte dans l'arme blindée et s'éloigne avec vous en direction de Doma."
+        ],
+        "title": "Le khagan dit",
+        "reason": "Grynewaht, caché derrière vous, imite votre voix pour commander la steppe"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，刚刚赢了草原各部的大战那达慕。现在你是可汗，草原上所有的部族都要听你的命令。你要带他们去帮飞燕夺回他的国家多玛。大家还没来得及庆祝，帝国军人格林瓦特就带着一台战争机器和一队多玛士兵杀了过来。他输给你很多次，这次一定要赢。飞燕、莉瑟、玛格奈和纱都站在你身边。你要是输了，各部就会散掉，多玛也没救了。"
+        ],
+        "defeat": [
+          "武装重甲的震动让你站不稳，多玛旗手的火球挡住了你的眼睛。格林瓦特大吼着冲出来，一下把你打倒。“我打中了！我打中了！”他高兴得跳了起来。",
+          "玛格奈和纱都带着族人围上来。格林瓦特慌了。一个多玛斗士告诉他，草原上的人都听可汗的命令。格林瓦特想了一会儿，抓着你的后领把你提起来，自己蹲在你身后。他捏着嗓子，学女人的声音说：“我是可汗。可汗说，大家都退后！”他抓着你的手腕，把你的手挥了两下。",
+          "玛格奈说那不是可汗的声音。格林瓦特说就是，又按着你的头点了两下。“可汗说，把武器放下！可汗说，大个子坐到地上！”你喊不要听他的，他就用大手捂住你的嘴，继续替你说。多玛骑士的长枪指着你，飞燕只好叫大家照做。玛格奈坐下了，气得满脸通红。“可汗说，大家给格林瓦特鼓掌！”草原各部的人慢慢鼓起掌来。“可汗说，格林瓦特最厉害！”最后一道命令是各部都回家去。他把你夹在胳膊下面，爬上武装重甲，带着你往多玛的方向走了。"
+        ],
+        "title": "可汗说",
+        "reason": "格林瓦特躲在你身后捏着嗓子学你说话，替你向草原下命令"
+      }
+    }
+  },
+  {
+    "battles": [
+      12
+    ],
+    "note": "Young adventurer trusted by Gridania; Guardian Tree, Central Shroud (To Guard a Guardian, main); the masked mage and a lesser gargoyle; allies Yda, Papalymo",
+    "text": {
+      "en": {
+        "background": [
+          "You are a young adventurer whom Gridania has just begun to trust. The oldest sacred tree in the forest was attacked by the bird-men called Ixal, and you have just driven them back. The guards have gone to help elsewhere and left you alone to protect the tree. A mage in a red mask appears. He is the one who stirred up the Ixal. He calls out a lesser gargoyle and says he will kill you. The scholars Yda and Papalymo come to help you. If you lose, no one will be left to guard the sacred tree."
+        ],
+        "defeat": [
+          "You and Yda drive the lesser gargoyle back. The masked mage freezes your feet with ice, and the gargoyle swings its tail and sweeps you down onto the tree roots. The mage then sends out a wall of fire that keeps Yda and Papalymo out. You try to stand up, but your legs will not move.",
+          "The mage picks up an axe that the Ixal dropped. “The spirits of the forest are angry at whoever hurts this tree,” he says. “So you will be the one to chop it.” The gargoyle pushes the axe into your hands, grips both your hands in its claws, raises the axe and brings it down on the sacred tree. A crack opens in the bark.",
+          "You try to let go, but the gargoyle's claws grip tighter. It makes you chop a second time and a third. Outside the fire, Yda shouts, “She did not do it!” The spirits do not listen. A root comes out of the ground and strikes the back of your hand. The gargoyle makes you chop again, and the root strikes you again. At the tenth chop, a great wind blows through the whole forest. A root wraps around your waist, drags you away from the sacred tree and throws you into a mud pit. “The spirits will remember you,” the mage says. He takes a crystal out of the cut in the tree and leaves with the gargoyle."
+        ],
+        "title": "Chopping the Tree for Him",
+        "reason": "A gargoyle held your hands and made you chop the sacred tree"
+      },
+      "ja": {
+        "background": [
+          "あなたはグリダニアに信頼され始めたばかりの若い冒険者だ。森でいちばん古い聖なる木が鳥人イクサル族に襲われ、あなたは彼らを追い返したところだ。衛兵たちはほかの場所へ助けに行き、あなた一人が木を守ることになった。赤い仮面をつけた魔道士が現れる。イクサル族をそそのかしたのは彼だ。彼はレッサー・ガーゴイルを呼び出し、あなたを殺すと言う。学者のイダとパパリモが、あなたを助けに駆けつける。負ければ、聖なる木を守る者はいなくなる。"
+        ],
+        "defeat": [
+          "あなたはイダと一緒に、レッサー・ガーゴイルを押し返す。仮面の魔道士は氷であなたの足を凍らせる。ガーゴイルが尾を振り、あなたをなぎ倒して木の根の上に倒れさせる。魔道士はさらに炎の壁を放ち、イダとパパリモを近づけない。あなたは立ち上がろうとするが、足が動かない。",
+          "魔道士は、イクサル族が落とした斧を地面から拾う。「この木を傷つけた者には、森の精霊が怒る」と彼は言う。「だから、切るのはおまえだ」。ガーゴイルは斧をあなたの手に押しこみ、爪であなたの両手を握る。そして斧を持ち上げ、聖なる木に振り下ろす。樹皮に裂け目ができる。",
+          "あなたは手を離そうとするが、ガーゴイルの爪はいっそう強く握る。ガーゴイルはあなたに二度目、三度目を切らせる。炎の外で、イダが叫ぶ。「彼女がやったんじゃない！」精霊たちは聞かない。地面から根が伸びて、あなたの手の甲を打つ。ガーゴイルがまた切らせると、根がまた打つ。十回目に、森じゅうに大風が吹く。根があなたの腰に巻きつき、聖なる木から引きはなして、泥の穴に投げこむ。「精霊はおまえを覚えたぞ」と魔道士は言う。彼は木の裂け目からクリスタルを取り出し、ガーゴイルを連れて去る。"
+        ],
+        "title": "彼の代わりに木を切る",
+        "reason": "ガーゴイルがあなたの手を握り、聖なる木を切らせた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine junge Abenteurerin, der Gridania gerade erst zu vertrauen beginnt. Der älteste heilige Baum im Wald wurde von den Vogelwesen namens Ixal angegriffen, und du hast sie gerade zurückgeschlagen. Die Wachen sind woanders zu Hilfe gegangen und haben dich allein beim Baum zurückgelassen. Ein Magier mit roter Maske erscheint. Er hat die Ixal aufgehetzt. Er ruft einen Gargoyle herbei und sagt, er werde dich töten. Die Gelehrten Yda und Papalymo kommen dir zu Hilfe. Wenn du verlierst, wacht niemand mehr über den heiligen Baum."
+        ],
+        "defeat": [
+          "Du und Yda schlagt den Gargoyle zurück. Der maskierte Magier friert dir die Füße mit Eis fest, und der Gargoyle schwingt seinen Schwanz und fegt dich zwischen die Baumwurzeln. Dann schickt der Magier eine Wand aus Feuer, die Yda und Papalymo fernhält. Du willst aufstehen, aber deine Beine bewegen sich nicht.",
+          "Der Magier hebt eine Axt auf, die die Ixal fallen gelassen haben. „Die Geister des Waldes zürnen jedem, der diesen Baum verletzt“, sagt er. „Darum wirst du ihn hacken.“ Der Gargoyle drückt dir die Axt in die Hände, umklammert mit seinen Klauen beide Hände, hebt die Axt und schlägt sie in den heiligen Baum. In der Rinde öffnet sich ein Riss.",
+          "Du willst loslassen, aber die Klauen des Gargoyles packen fester zu. Er lässt dich ein zweites und ein drittes Mal zuschlagen. Außerhalb des Feuers ruft Yda: „Sie war es nicht!“ Die Geister hören nicht zu. Eine Wurzel schiebt sich aus der Erde und schlägt dir auf den Handrücken. Der Gargoyle lässt dich wieder zuschlagen, und die Wurzel schlägt dich wieder. Beim zehnten Schlag fährt ein heftiger Wind durch den ganzen Wald. Eine Wurzel schlingt sich um deine Hüfte, zieht dich vom heiligen Baum weg und wirft dich in eine Schlammgrube. „Die Geister werden sich an dich erinnern“, sagt der Magier. Er nimmt einen Kristall aus dem Einschnitt im Baum und geht mit dem Gargoyle davon."
+        ],
+        "title": "Für ihn den Baum hacken",
+        "reason": "Ein Gargoyle hielt deine Hände und ließ dich den heiligen Baum hacken"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une jeune aventurière à qui Gridania commence tout juste à faire confiance. Le plus vieil arbre sacré de la forêt a été attaqué par les hommes-oiseaux appelés Ixal, et vous venez de les repousser. Les gardes sont partis aider ailleurs et vous ont laissée seule à protéger l'arbre. Un mage au masque rouge apparaît. C'est lui qui a poussé les Ixal à attaquer. Il appelle une gargouille inférieure et dit qu'il va vous tuer. Les érudits Yda et Papalymo viennent vous aider. Si vous perdez, personne ne gardera plus l'arbre sacré."
+        ],
+        "defeat": [
+          "Vous repoussez la gargouille inférieure avec Yda. Le mage masqué vous gèle les pieds avec de la glace, et la gargouille balance sa queue et vous jette entre les racines de l'arbre. Le mage lance ensuite un mur de feu qui tient Yda et Papalymo à l'écart. Vous essayez de vous relever, mais vos jambes ne bougent plus.",
+          "Le mage ramasse une hache que les Ixal ont laissée tomber. « Les esprits de la forêt s'irritent contre quiconque blesse cet arbre, dit-il. C'est donc toi qui le couperas. » La gargouille vous enfonce la hache dans les mains, serre vos deux mains dans ses griffes, lève la hache et l'abat sur l'arbre sacré. Une fente s'ouvre dans l'écorce.",
+          "Vous voulez lâcher, mais les griffes de la gargouille serrent plus fort. Elle vous fait frapper une deuxième fois, puis une troisième. Au-delà du feu, Yda crie : « Ce n'est pas elle ! » Les esprits n'écoutent pas. Une racine sort de terre et vous frappe le dos de la main. La gargouille vous fait frapper encore, et la racine vous frappe encore. Au dixième coup, un grand vent souffle sur toute la forêt. Une racine s'enroule autour de votre taille, vous tire loin de l'arbre sacré et vous jette dans un trou de boue. « Les esprits se souviendront de toi », dit le mage. Il prend un cristal dans l'entaille de l'arbre et s'en va avec la gargouille."
+        ],
+        "title": "Couper l'arbre à sa place",
+        "reason": "Une gargouille a tenu vos mains et vous a fait couper l'arbre sacré"
+      },
+      "zh": {
+        "background": [
+          "你是刚得到格里达尼亚信任的年轻冒险者。森林里最古老的圣树遭到鸟人族攻击，你刚把他们打退。卫兵们去别处支援，留下你一个人守树。一个戴红面具的魔法师出现了，鸟人族就是他煽动来的。他叫出一只小石像鬼，要杀死你。学者伊达和帕帕力莫赶来帮你。你要是输了，圣树就没有人守了。"
+        ],
+        "defeat": [
+          "你和伊达一起打退了小石像鬼。假面魔法师用冰冻住了你的脚，石像鬼甩动尾巴，把你扫倒在树根上。魔法师又放出一片火，把伊达和帕帕力莫挡在外面。你想站起来，腿却动不了。",
+          "魔法师从地上捡起一把鸟人族丢下的斧头。“谁伤了这棵树，森林的精灵就会对谁发怒，”他说，“所以由你来砍。”石像鬼把斧头塞进你手里，用爪子握住你的两只手，举起斧头，朝圣树砍下去。树皮上裂开了一道口子。",
+          "你想松手，石像鬼的爪子握得更紧。它带着你砍了第二下、第三下。伊达在火外面大喊：“不是她砍的！”精灵们听不进去。一条树根从土里伸出来，打在你的手背上。石像鬼又带着你砍一下，树根又打你一下。砍到第十下，整片森林都刮起了大风。树根缠住你的腰，把你从圣树旁边拖开，扔进了泥坑。“精灵记住你了，”魔法师说。他从树上的口子里取出一块水晶，带着石像鬼走了。"
+        ],
+        "title": "替他砍圣树",
+        "reason": "假面魔法师让石像鬼握着你的手，逼你一斧一斧砍伤圣树"
+      }
+    }
+  },
+  {
+    "battles": [
+      38
+    ],
+    "note": "Young adventurer becoming known in Ul'dah; the Unholy Heir, Central Thanalan (Duty, Honor, Country, main); the masked mage and a lesser gargoyle; ally Thancred",
+    "text": {
+      "en": {
+        "background": [
+          "You are a young adventurer. The crown of Ul'dah, the desert city, has been stolen, and you went with the royal guard knights to some ruins outside the city to pay the ransom and get it back. The thieves turned on you and attacked, and you beat them. The knights have gone after the thieves who ran away, and you are left behind alone. The masked mage who sent the thieves appears with a lesser gargoyle. You smashed his colossus, and he wants your life. The swordsman Thancred comes to help you. If you lose, the mage will go on harming the city."
+        ],
+        "defeat": [
+          "The mage's fireballs force you to hide behind a broken wall. The lesser gargoyle leaps down from the wall and knocks you over. Thancred rushes to save you, and the mage freezes his legs with ice. Then a large block of ice hits your head, and you fall in a pile of rubble.",
+          "“You smashed my colossus,” the mage says. “Then you will be the colossus.” The gargoyle carries stones from the ruins and piles them one by one on your shoulders, arms and back. The mage speaks a spell, and the stones stick to your armor. The last stone is fitted over your head and leaves only your eyes uncovered. “Rise, colossus,” he says.",
+          "The stones are too heavy, and you cannot move. The gargoyle pushes you up from behind. “Walk,” the mage orders. You take one step and fall, and the stones scatter on the ground. The gargoyle picks the stones up and piles them on again. “Hit him,” the mage says, pointing at Thancred. You refuse, so the gargoyle lifts your arm. The stones on the arm pull you down again. They pile the stones five times, and you fall five times. “This is the worst colossus I have ever made,” the mage says. He leaves you in the pile of stones, tells the gargoyle to drag Thancred away, and walks off toward Ul'dah."
+        ],
+        "title": "The Worst Colossus",
+        "reason": "The masked mage piled stones on you and ordered you to be his colossus"
+      },
+      "ja": {
+        "background": [
+          "あなたは若い冒険者だ。砂漠の都ウルダハの王冠が盗まれ、あなたは近衛騎士たちと、身代金を払って取り戻すために、都の外の廃墟へ行った。盗賊たちは裏切って襲いかかってきたが、あなたたちは打ち倒した。騎士たちは逃げた盗賊を追いかけ、あなたは一人で残される。盗賊をけしかけた仮面の魔道士が、レッサー・ガーゴイルを連れて現れる。あなたは彼の巨像を壊したことがあり、彼はあなたの命を狙っている。剣士のサンクレッドが、あなたを助けに駆けつける。負ければ、彼はこの都を苦しめ続ける。"
+        ],
+        "defeat": [
+          "魔道士の火の玉に追われ、あなたは崩れた壁の裏に身を隠す。レッサー・ガーゴイルが壁の上から飛びかかり、あなたを倒す。サンクレッドが助けに走るが、魔道士は氷で彼の足を凍らせる。そのとき、大きな氷のかたまりがあなたの頭に当たり、あなたはがれきの山に倒れる。",
+          "「おまえは私の巨像を壊した」と魔道士は言う。「ならば、おまえが巨像になれ」。ガーゴイルは廃墟から石を運び、あなたの肩、腕、背中に一つずつ積んでいく。魔道士が呪文を唱えると、石はあなたの鎧にくっつく。最後の石があなたの頭にかぶせられ、目だけが出る。「立て、巨像」と彼は言う。",
+          "石は重すぎて、あなたは動けない。ガーゴイルが後ろからあなたを押し立てる。「歩け」と魔道士は命じる。あなたは一歩進んで倒れ、石が地面に散らばる。ガーゴイルは石を拾い、また積み直す。「あいつを殴れ」と、魔道士はサンクレッドを指して言う。あなたが拒むと、ガーゴイルがあなたの腕を持ち上げる。腕の石に引っぱられて、あなたはまた倒れる。石を積むこと五回、倒れること五回。「私が作った中で、いちばん出来の悪い巨像だ」と魔道士は言う。彼はあなたを石の山に置き去りにし、ガーゴイルにサンクレッドを引きずらせ、自分はウルダハのほうへ歩いていく。"
+        ],
+        "title": "いちばん出来の悪い巨像",
+        "reason": "仮面の魔道士はあなたに石を積み、自分の巨像になれと命じた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine junge Abenteurerin. Die Krone der Wüstenstadt Ul'dah wurde gestohlen, und du bist mit den Rittern der Palastgarde zu einer Ruine vor der Stadt gegangen, um das Lösegeld zu zahlen und sie zurückzubekommen. Die Diebe haben sich gegen euch gewandt und angegriffen, und du hast sie besiegt. Die Ritter sind den geflohenen Dieben nachgelaufen, und du bleibst allein zurück. Der maskierte Magier, der die Diebe geschickt hat, erscheint mit einem Gargoyle. Du hast seinen Koloss zerschlagen, und er will dein Leben. Der Schwertkämpfer Thancred kommt dir zu Hilfe. Wenn du verlierst, wird der Magier der Stadt weiter schaden."
+        ],
+        "defeat": [
+          "Die Feuerbälle des Magiers zwingen dich, hinter eine zerbrochene Mauer zu springen. Der Gargoyle stürzt sich von der Mauer auf dich und wirft dich um. Thancred eilt dir zu Hilfe, und der Magier friert ihm die Beine mit Eis fest. Dann trifft ein großer Eisblock deinen Kopf, und du fällst in einen Haufen Trümmer.",
+          "„Du hast meinen Koloss zerschlagen“, sagt der Magier. „Dann wirst du der Koloss sein.“ Der Gargoyle trägt Steine aus der Ruine herbei und stapelt sie einen nach dem anderen auf deine Schultern, Arme und deinen Rücken. Der Magier spricht einen Zauber, und die Steine kleben an deiner Rüstung fest. Der letzte Stein wird dir über den Kopf gestülpt, nur deine Augen bleiben frei. „Steh auf, Koloss“, sagt er.",
+          "Die Steine sind zu schwer, du kannst dich nicht bewegen. Der Gargoyle schiebt dich von hinten hoch. „Geh“, befiehlt der Magier. Du machst einen Schritt und fällst, und die Steine liegen verstreut am Boden. Der Gargoyle sammelt sie auf und stapelt sie neu. „Schlag ihn“, sagt der Magier und zeigt auf Thancred. Du weigerst dich, also hebt der Gargoyle deinen Arm. Die Steine am Arm ziehen dich wieder zu Boden. Fünfmal stapeln sie die Steine, und fünfmal fällst du. „Das ist der schlechteste Koloss, den ich je gemacht habe“, sagt der Magier. Er lässt dich im Steinhaufen liegen, befiehlt dem Gargoyle, Thancred wegzuschleifen, und geht selbst nach Ul'dah."
+        ],
+        "title": "Der schlechteste Koloss",
+        "reason": "Der Magier stapelte Steine auf dich und machte dich zu seinem Koloss"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une jeune aventurière. La couronne d'Ul'dah, la cité du désert, a été volée, et vous êtes allée avec les gardes royaux jusqu'à des ruines hors de la ville pour payer la rançon et la récupérer. Les voleurs se sont retournés contre vous et ont attaqué, et vous les avez vaincus. Les chevaliers sont partis à la poursuite des voleurs en fuite, et vous restez seule. Le mage masqué qui a envoyé les voleurs apparaît avec une gargouille inférieure. Vous avez brisé son colosse, et il veut votre vie. Le bretteur Thancred vient vous aider. Si vous perdez, le mage continuera à faire du mal à la ville."
+        ],
+        "defeat": [
+          "Les boules de feu du mage vous forcent à vous cacher derrière un mur brisé. La gargouille inférieure bondit du mur et vous renverse. Thancred accourt à votre secours, et le mage lui gèle les jambes avec de la glace. Puis un gros bloc de glace frappe votre tête, et vous tombez dans un tas de gravats.",
+          "« Tu as brisé mon colosse, dit le mage. Alors tu seras le colosse. » La gargouille apporte des pierres des ruines et les empile une à une sur vos épaules, vos bras et votre dos. Le mage récite un sort, et les pierres collent à votre armure. La dernière pierre est posée sur votre tête et ne laisse voir que vos yeux. « Debout, colosse », dit-il.",
+          "Les pierres sont trop lourdes, et vous ne pouvez pas bouger. La gargouille vous pousse debout par-derrière. « Marche », ordonne le mage. Vous faites un pas et vous tombez, et les pierres se répandent par terre. La gargouille les ramasse et les empile de nouveau. « Frappe-le », dit le mage en montrant Thancred. Vous refusez, alors la gargouille soulève votre bras. Les pierres sur le bras vous font tomber encore. Ils empilent les pierres cinq fois, et vous tombez cinq fois. « C'est le pire colosse que j'aie jamais fait », dit le mage. Il vous laisse dans le tas de pierres, ordonne à la gargouille de traîner Thancred plus loin et part lui-même vers Ul'dah."
+        ],
+        "title": "Le pire colosse",
+        "reason": "Le mage a empilé des pierres sur vous pour faire de vous son colosse"
+      },
+      "zh": {
+        "background": [
+          "你是年轻的冒险者。沙漠城市乌尔达哈的王冠被偷了，你陪近卫骑士到城外的废墟赎回它。盗贼们翻脸动手，被你们打败了。骑士们去追逃走的盗贼，你一个人留在后面。指使盗贼的假面魔法师带着一只小石像鬼出现了。你打碎过他的巨像，他要你的命。剑士桑克瑞德赶来帮你。你要是输了，他就会继续害这座城市。"
+        ],
+        "defeat": [
+          "魔法师的火球逼得你躲到断墙后面。小石像鬼从墙上扑下来，把你撞倒。桑克瑞德冲过来救你，魔法师用冰冻住了他的腿。接着一大块冰打中你的头，你倒在碎石堆里。",
+          "“你打碎了我的巨像，”魔法师说，“那就由你来当巨像。”石像鬼从废墟里搬来石块，一块一块堆在你的肩膀、胳膊和背上。魔法师念起咒语，石块就粘在了你的铠甲上。最后一块石头扣在你头上，只露出眼睛。“起来，巨像，”他说。",
+          "石头太重，你动不了。石像鬼从后面把你推起来。“走，”魔法师命令。你走了一步就摔倒了，石块散了一地。石像鬼把石块捡回来，重新堆好。“打他，”魔法师指着桑克瑞德说。你不肯动手，石像鬼就抬起你的胳膊。胳膊上的石头带着你又倒了下去。他们堆了五次，你倒了五次。“这是我做过的最差的巨像，”魔法师说。他把你丢在石堆里，叫石像鬼拖走桑克瑞德，自己朝乌尔达哈走去。"
+        ],
+        "title": "最差的巨像",
+        "reason": "假面魔法师在你身上堆满石块，命令你当他的巨像"
+      }
+    }
+  },
+  {
+    "battles": [
+      65
+    ],
+    "note": "Scions' champion in Castrum Centri, Mor Dhona, breaking out with the freed Scions (Escape from Castrum Centri, main); magitek colossus, 5th Cohort optio, magitek vanguard, eques, signifer; allies Papalymo, Urianger, Biggs, Wedge",
+    "text": {
+      "en": {
+        "background": [
+          "You are an adventurer fighting the Garlean Empire. The Empire captured your friends of the Scions of the Seventh Dawn and locked them in a fortress. You slipped in and let them out. Now you, Papalymo, Urianger, Biggs and Wedge are rushing toward the way out. The garrison has sent a huge war machine, a magitek colossus, to block the road. The 5th Cohort optio commanding it has orders: if he does not bring the prisoners back, he will lose his head. If you lose, everyone will be locked up in prison."
+        ],
+        "defeat": [
+          "A magitek vanguard charges in from the side and knocks you against a wall. A signifer's fireball bursts on you. The magitek colossus fires a beam that blows up the ground under your feet. Then it raises its great sword and slaps you down onto the ground with the flat of the blade.",
+          "“Lock her up,” the optio orders the colossus. The colossus reaches out to grab you. Its hand is too big, and it misses twice. So the optio tells it to lay its great sword flat on the ground. An eques and a signifer push you onto the blade and make you lie in the middle. “Lift it,” the optio says. The colossus holds the sword up in both hands and carries you toward the prison tower.",
+          "With every step the colossus takes, the sword sways. At a turn you roll off the sword and fall to the ground. “Stop!” the optio shouts. The eques pushes you back onto the sword, and the colossus walks on. Before long you roll off again. The optio tells you to sit up and hold on to both sides of the sword. You have no strength left, and you fall off a third time. Biggs and Wedge are surrounded by soldiers and can only watch. At the tower door the sword is too long to go in. The optio tells the colossus to tilt the sword. You slide down the blade through the door, all the way to the floor of a cell. The eques locks the door. The optio goes back with the colossus to catch the others."
+        ],
+        "title": "Prisoner on a Great Sword",
+        "reason": "The colossus carried you to a cell on its sword, and you kept rolling off"
+      },
+      "ja": {
+        "background": [
+          "あなたはガレマール帝国と戦う冒険者だ。帝国は暁の血盟のあなたの仲間を捕らえ、要塞に閉じこめた。あなたは忍びこんで、彼らを出してやった。今、あなたはパパリモ、ウリエンジェ、ビッグス、ウェッジと一緒に出口へ急いでいる。守備隊は、巨大な戦争の機械、魔導コロッサスを出して道をふさいだ。それを指揮するVコホルスのオプティオは、囚人を連れ戻せなければ首が飛ぶと命じられている。負ければ、全員がまた牢に入れられる。"
+        ],
+        "defeat": [
+          "横から魔導ヴァンガードが突っこんできて、あなたを壁ぎわに叩きつける。シグニフェルの火の玉があなたの上ではじける。魔導コロッサスが光線を撃ち、あなたの足もとの地面を吹き飛ばす。それから大剣を持ち上げ、刃の腹であなたを地面に叩き伏せる。",
+          "「その女を閉じこめろ」と、オプティオはコロッサスに命じる。コロッサスは手を伸ばしてあなたをつかもうとする。手が大きすぎて、二度つかみそこなう。そこでオプティオは、大剣を地面に平らに置けと命じる。エクエスとシグニフェルが、あなたを剣の上に押し上げ、真ん中に寝かせる。「持ち上げろ」とオプティオは言う。コロッサスは両手で剣を持ち、あなたを乗せたまま、囚人を入れる塔へ歩いていく。",
+          "コロッサスが一歩進むたびに、剣が揺れる。曲がり角で、あなたは剣から転がり落ちて地面に落ちる。「止まれ！」とオプティオが叫ぶ。エクエスがあなたを剣の上に押し戻し、コロッサスはまた歩く。いくらも進まないうちに、あなたはまた転がり落ちる。オプティオは、自分で座って剣の両側につかまれと言う。あなたに力はなく、三度目も落ちる。ビッグスとウェッジは兵士に囲まれ、見ていることしかできない。塔の入口で、剣は長すぎて入らない。オプティオはコロッサスに、剣を斜めにしろと命じる。あなたは刃を滑って戸口を通り、牢の床まで滑りこむ。エクエスが戸に鍵をかける。オプティオはコロッサスを連れて、ほかの者を捕まえに戻る。"
+        ],
+        "title": "大剣に乗せられた囚人",
+        "reason": "コロッサスは剣であなたを牢へ運び、あなたは何度も転がり落ちた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Abenteurerin, die gegen das garleische Kaiserreich kämpft. Das Kaiserreich hat deine Freunde von der Morgenröte gefangen und in einer Festung eingesperrt. Du hast dich hineingeschlichen und sie befreit. Jetzt rennst du mit Papalymo, Urianger, Biggs und Wedge zum Ausgang. Die Besatzung hat eine riesige Kriegsmaschine geschickt, einen Magitek-Colossus, der den Weg versperrt. Der Optio der V. Kohorte, der ihn befehligt, hat den Befehl: Bringt er die Gefangenen nicht zurück, verliert er den Kopf. Wenn du verlierst, werden alle wieder eingesperrt."
+        ],
+        "defeat": [
+          "Ein Magitek-Frontbrecher stürmt von der Seite heran und wirft dich gegen eine Wand. Der Feuerball eines Signifers explodiert an dir. Der Magitek-Colossus feuert einen Strahl, der den Boden unter deinen Füßen aufreißt. Dann hebt er sein Großschwert und schlägt dich mit der flachen Klinge zu Boden.",
+          "„Sperrt sie ein“, befiehlt der Optio dem Colossus. Der Colossus greift nach dir. Seine Hand ist zu groß, und er greift zweimal daneben. Da befiehlt der Optio ihm, das Großschwert flach auf den Boden zu legen. Ein Eques und ein Signifer schieben dich auf die Klinge und legen dich in die Mitte. „Heb es hoch“, sagt der Optio. Der Colossus hält das Schwert mit beiden Händen und trägt dich zum Turm, in dem die Gefangenen sitzen.",
+          "Bei jedem Schritt des Colossus schwankt das Schwert. An einer Kurve rollst du vom Schwert und fällst zu Boden. „Halt!“, ruft der Optio. Der Eques schiebt dich zurück auf das Schwert, und der Colossus geht weiter. Nach kurzer Zeit rollst du wieder herunter. Der Optio sagt, du sollst dich selbst hinsetzen und dich an beiden Seiten des Schwertes festhalten. Du hast keine Kraft mehr und fällst ein drittes Mal. Biggs und Wedge sind von Soldaten umringt und können nur zusehen. An der Turmtür ist das Schwert zu lang. Der Optio befiehlt dem Colossus, das Schwert zu kippen. Du rutschst an der Klinge durch die Tür, bis auf den Boden einer Zelle. Der Eques schließt die Tür ab. Der Optio geht mit dem Colossus zurück, um die anderen zu fangen."
+        ],
+        "title": "Gefangene auf dem Großschwert",
+        "reason": "Der Colossus trug dich auf dem Schwert zur Zelle, und du rolltest herunter"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une aventurière qui combat l'Empire garlean. L'Empire a capturé vos amis des Héritiers de la Septième Aube et les a enfermés dans une forteresse. Vous vous y êtes glissée et vous les avez libérés. Maintenant, vous courez vers la sortie avec Papalymo, Urianger, Biggs et Wedge. La garnison a envoyé une immense machine de guerre, un colosse magitek, pour barrer la route. L'optio de la 5e cohorte qui le commande a reçu un ordre : s'il ne ramène pas les prisonniers, il perdra la tête. Si vous perdez, tout le monde sera de nouveau mis en prison."
+        ],
+        "defeat": [
+          "Une avant-garde magitek arrive de côté et vous projette contre un mur. La boule de feu d'un signifer explose sur vous. Le colosse magitek tire un rayon qui fait sauter le sol sous vos pieds. Puis il lève sa grande épée et vous écrase au sol du plat de la lame.",
+          "« Enfermez-la », ordonne l'optio au colosse. Le colosse tend la main pour vous saisir. Sa main est trop grande, et il vous manque deux fois. Alors l'optio lui ordonne de poser sa grande épée à plat sur le sol. Un eques et un signifer vous poussent sur la lame et vous couchent au milieu. « Soulève », dit l'optio. Le colosse tient l'épée à deux mains et vous porte vers la tour où sont gardés les prisonniers.",
+          "À chaque pas du colosse, l'épée oscille. À un tournant, vous roulez de l'épée et tombez par terre. « Halte ! » crie l'optio. L'eques vous repousse sur l'épée, et le colosse continue. Peu après, vous roulez de nouveau. L'optio vous dit de vous asseoir seule et de vous tenir des deux côtés de l'épée. Vous n'avez plus de force, et vous tombez une troisième fois. Biggs et Wedge sont encerclés par des soldats et ne peuvent que regarder. À la porte de la tour, l'épée est trop longue pour entrer. L'optio ordonne au colosse d'incliner l'épée. Vous glissez le long de la lame, à travers la porte, jusqu'au sol d'une cellule. L'eques ferme la porte à clé. L'optio repart avec le colosse pour attraper les autres."
+        ],
+        "title": "Prisonnière sur la grande épée",
+        "reason": "Le colosse vous a portée à la cellule sur son épée, et vous avez roulé"
+      },
+      "zh": {
+        "background": [
+          "你是和加雷马帝国作战的冒险者。帝国抓了你在拂晓血盟的伙伴，关在一座要塞里。你混进去，把他们放了出来。现在你和帕帕力莫、于里昂热、比格斯、魏吉正往外冲。守军派出一台巨大的战争机器魔导巨兵，拦住了路。指挥它的副官接到命令，抓不回犯人就要掉脑袋。你要是输了，大家都会被关进牢里。"
+        ],
+        "defeat": [
+          "一台魔导先锋从侧面冲过来，把你撞到墙边。旗手的火球在你身上炸开。魔导巨兵射出光束，炸翻了你脚下的地面。然后它举起大剑，用剑身把你拍倒在地上。",
+          "“把她关起来，”副官命令巨兵。巨兵伸手来抓你。它的手太大，抓了两次都没抓住。副官就叫它把大剑平放在地上。骑士和旗手把你推上剑身，让你躺在正中间。“端起来，”副官说。巨兵双手端着剑，带着你朝关犯人的塔走去。",
+          "巨兵每走一步，剑就晃一下。走到转弯的地方，你从剑上滚下来，摔在地上。“停！”副官喊。骑士把你推回剑上，巨兵接着走。没走多远，你又滚了下来。副官叫你自己坐好，抓住剑的两边。你没有力气，第三次掉了下去。比格斯和魏吉被士兵围住，只能看着。到了塔门口，剑太长，进不去。副官叫巨兵把剑斜过来。你顺着剑身滑进门里，一直滑到牢房的地板上。骑士锁上了门。副官带着巨兵回去抓其他人。"
+        ],
+        "title": "大剑上的犯人",
+        "reason": "魔导巨兵用大剑端着你去牢房，你一次次从剑上滚下来"
+      }
+    }
+  },
+  {
+    "battles": [
+      107
+    ],
+    "note": "Warrior of Light; the Blue Window, Sea of Clouds (Familiar Faces, main); 6th Legion gunship, two imperial hoplomachi, imperial medicus; ally Alphinaud; the unarmed Vanu Vanu they protect",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. With the young scholar Alphinaud you have come to a floating island in the Sea of Clouds to look for the archbishop of Ishgard, who has fled. The Garlean 6th Legion is looking for him too. You saved an unarmed Vanu Vanu, a native of the island, from the imperial soldiers. Before the centurion fell, he called in a gunship. The gunship and the remaining soldiers are now attacking you. If you lose, all three of you will be taken away."
+        ],
+        "defeat": [
+          "The gunship fires from the air. You push the Vanu Vanu behind a rock and run out yourself. A hoplomachus stops you with his shield. The gunship fires again, and the shell lands beside you and throws you onto the grass. Your weapon falls off the island.",
+          "“Ishgardian, where is the archbishop's airship?” the medicus asks. You say you are looking for it too. “Then that is convenient. You can look for us,” he says. The gunship lowers a rope. The hoplomachus ties the rope to your belt. The gunship rises and hangs you face down beneath its hull. “Shout when you see the airship,” the medicus says.",
+          "The gunship flies around the island. You pass in and out of the clouds, and your face and the inside of your armor are soaked. “What do you see?” the medicus shouts. “Clouds,” you say. The gunship climbs a little and goes around again. “And now?” “Clouds.” The medicus says you are not looking hard enough and tells the gunship to take you into thicker clouds. Alphinaud is held down on the ground by the hoplomachus. He says you are not the archbishop's people, but no one listens to him. On the ninth round you see a dark shape and shout. The gunship chases it, and it is a big bird. The medicus is very angry and does not let the gunship put you down. The soldiers take Alphinaud and the Vanu Vanu away. The gunship takes you on to the next island to keep searching."
+        ],
+        "title": "Lookout Under the Gunship",
+        "reason": "Soldiers hung you under a gunship to look for the archbishop's airship"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。若い学者アルフィノと一緒に、逃げたイシュガルドの教皇を探して、アバラシア雲海の浮島へ来た。ガレマール帝国のVIレギオンも彼を探している。あなたは、島の住民である武器を持たないバヌバヌ族を、帝国兵から助けた。センチュリオンは倒れる前に、ガンシップを呼んだ。ガンシップと残りの兵が、あなたたちに襲いかかってくる。負ければ、三人とも連れ去られる。"
+        ],
+        "defeat": [
+          "ガンシップが空から撃ってくる。あなたはバヌバヌ族を岩のかげに押しこみ、自分は走り出る。ホプロマクスが盾であなたを止める。ガンシップがまた撃ち、砲弾があなたのそばに落ちて、あなたを草の上に吹き飛ばす。あなたの武器は、浮島から落ちていく。",
+          "「イシュガルド人、教皇の飛空艇はどこだ」とメディクスが聞く。あなたも探していると答える。「ちょうどいい。おまえが私たちの代わりに探せ」と彼は言う。ガンシップが縄を下ろす。ホプロマクスが縄をあなたのベルトに結ぶ。ガンシップが上がり、あなたを顔を下にして船体の下に吊り下げる。「飛空艇が見えたら叫べ」とメディクスは言う。",
+          "ガンシップは浮島のまわりを飛ぶ。あなたは雲を出たり入ったりし、顔も鎧の中も水びたしになる。「何が見える」とメディクスが叫ぶ。「雲」とあなたは答える。ガンシップは少し上がり、もう一周する。「今は」「雲」。メディクスは、探し方がまじめでないと言い、もっと厚い雲の中へ飛べと命じる。アルフィノはホプロマクスに地面へ押さえつけられ、あなたたちは教皇の仲間ではないと言うが、誰も聞かない。九周目に、あなたは黒い影を見つけて叫ぶ。ガンシップが追いかけると、それは大きな鳥だった。メディクスはひどく怒り、ガンシップにあなたを下ろさせない。兵士たちはアルフィノとバヌバヌ族を連れ去る。ガンシップは次の島へ、あなたを連れて探し続ける。"
+        ],
+        "title": "ガンシップの下の見張り番",
+        "reason": "帝国兵はあなたをガンシップに吊るし、教皇の飛空艇を探させた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Mit dem jungen Gelehrten Alphinaud bist du auf eine schwebende Insel im Abalathischen Wolkenmeer gekommen, um den geflohenen Erzbischof von Ishgard zu suchen. Auch die VI. Legion des garleischen Kaiserreichs sucht ihn. Du hast einen unbewaffneten Vanu Vanu, einen Bewohner der Insel, vor den kaiserlichen Soldaten gerettet. Bevor der Centurio fiel, rief er ein Kanonenschiff. Das Kanonenschiff und die übrigen Soldaten greifen euch jetzt an. Wenn du verlierst, werdet ihr drei weggebracht."
+        ],
+        "defeat": [
+          "Das Kanonenschiff feuert aus der Luft. Du schiebst den Vanu Vanu hinter einen Felsen und rennst selbst hinaus. Ein Hoplomachus hält dich mit seinem Schild auf. Das Kanonenschiff feuert wieder, das Geschoss schlägt neben dir ein und wirft dich ins Gras. Deine Waffe stürzt von der Insel.",
+          "„Ishgarderin, wo ist das Luftschiff des Erzbischofs?“, fragt der Medicus. Du sagst, dass du es auch suchst. „Dann passt das gut. Du suchst für uns“, sagt er. Das Kanonenschiff lässt ein Seil herab. Der Hoplomachus bindet das Seil an deinen Gürtel. Das Kanonenschiff steigt auf und hängt dich mit dem Gesicht nach unten unter seinen Rumpf. „Ruf, wenn du das Luftschiff siehst“, sagt der Medicus.",
+          "Das Kanonenschiff fliegt um die Insel. Du tauchst in die Wolken ein und wieder auf, und dein Gesicht und das Innere deiner Rüstung sind nass. „Was siehst du?“, ruft der Medicus. „Wolken“, sagst du. Das Kanonenschiff steigt ein Stück und fliegt noch eine Runde. „Und jetzt?“ „Wolken.“ Der Medicus sagt, du suchst nicht gründlich, und befiehlt dem Kanonenschiff, dich in dichtere Wolken zu bringen. Alphinaud wird vom Hoplomachus am Boden festgehalten. Er sagt, ihr gehört nicht zu den Leuten des Erzbischofs, aber niemand hört ihm zu. In der neunten Runde siehst du einen dunklen Schatten und rufst. Das Kanonenschiff verfolgt ihn, und es ist ein großer Vogel. Der Medicus ist sehr wütend und erlaubt dem Kanonenschiff nicht, dich herunterzulassen. Die Soldaten führen Alphinaud und den Vanu Vanu ab. Das Kanonenschiff fliegt mit dir zur nächsten Insel und sucht weiter."
+        ],
+        "title": "Ausguck unter dem Kanonenschiff",
+        "reason": "Soldaten hängten dich unter ein Kanonenschiff, um das Luftschiff zu suchen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Avec le jeune érudit Alphinaud, vous êtes venue sur une île flottante de l'Écume des cieux d'Abalathia pour chercher l'archevêque d'Ishgard, qui s'est enfui. La 6e légion garlean le cherche aussi. Vous avez sauvé des soldats impériaux un Vanu Vanu sans arme, un habitant de l'île. Avant de tomber, le centurion a appelé un vaisseau de la 6e légion. Le vaisseau et les soldats restants vous attaquent maintenant. Si vous perdez, vous serez tous les trois emmenés."
+        ],
+        "defeat": [
+          "Le vaisseau tire depuis les airs. Vous poussez le Vanu Vanu derrière un rocher et vous courez dehors. Un hoplomachus vous arrête avec son bouclier. Le vaisseau tire encore, l'obus tombe à côté de vous et vous jette dans l'herbe. Votre arme tombe de l'île.",
+          "« Ishgardaise, où est l'aéronef de l'archevêque ? » demande le medicus. Vous dites que vous le cherchez aussi. « Alors c'est parfait. Tu le chercheras pour nous », dit-il. Le vaisseau descend une corde. L'hoplomachus attache la corde à votre ceinture. Le vaisseau monte et vous suspend la tête en bas sous sa coque. « Crie quand tu verras l'aéronef », dit le medicus.",
+          "Le vaisseau tourne autour de l'île. Vous passez dans les nuages et en ressortez, et votre visage et l'intérieur de votre armure sont trempés. « Que vois-tu ? » crie le medicus. « Des nuages », dites-vous. Le vaisseau monte un peu et fait un autre tour. « Et maintenant ? » « Des nuages. » Le medicus dit que vous ne cherchez pas sérieusement et ordonne au vaisseau de vous emmener dans des nuages plus épais. Alphinaud est plaqué au sol par l'hoplomachus. Il dit que vous n'êtes pas des gens de l'archevêque, mais personne ne l'écoute. Au neuvième tour, vous voyez une ombre noire et vous criez. Le vaisseau la poursuit, et c'est un gros oiseau. Le medicus est très en colère et ne permet pas au vaisseau de vous descendre. Les soldats emmènent Alphinaud et le Vanu Vanu. Le vaisseau vous emporte vers l'île suivante pour continuer à chercher."
+        ],
+        "title": "Vigie sous le vaisseau",
+        "reason": "Les soldats vous ont suspendue sous un vaisseau pour chercher l'aéronef"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，和少年学者阿尔菲诺来到云海上的浮岛，寻找逃走的伊修加德教皇。加雷马帝国的第六军团也在找他。你们从帝国兵手里救下了一个没有武器的瓦努族人，他是岛上的居民。百夫长倒下之前，叫来了一艘魔导炮艇。炮艇和剩下的士兵正朝你们攻过来。你要是输了，你们三个都会被抓走。"
+        ],
+        "defeat": [
+          "炮艇在半空中开火。你把瓦努族人推到岩石后面，自己冲了出去。一个剑斗士用盾牌把你顶住。炮艇又开了一炮，炮弹落在你身边，把你掀翻在草地上。你的武器掉下了浮岛。",
+          "“伊修加德人，教皇的飞空艇在哪里？”医护兵问。你说你也在找。“那正好，你替我们找，”他说。炮艇放下一根绳子。剑斗士把绳子绑在你的腰带上。炮艇升起来，把你脸朝下吊在艇身下面。“看见飞空艇就喊，”医护兵说。",
+          "炮艇绕着浮岛飞。你在云里钻进钻出，脸上和铠甲里全是水。“看见什么了？”医护兵喊。“云，”你说。炮艇升高一些，又绕了一圈。“现在呢？”“云。”医护兵说你找得不认真，叫炮艇带你飞进更厚的云里。阿尔菲诺被剑斗士按在地上，说你们不是教皇的人，没有人听他的。到第九圈，你看见一个黑影，喊了出来。炮艇追过去，那是一只大鸟。医护兵很生气，不许炮艇放你下来。士兵们押走了阿尔菲诺和瓦努族人。炮艇带着你去下一座岛接着找。"
+        ],
+        "title": "炮艇下面的瞭望手",
+        "reason": "帝国兵把你吊在炮艇下面，逼你替他们找教皇的飞空艇"
+      }
+    }
+  },
+  {
+    "battles": [
+      65703
+    ],
+    "note": "Warrior of Light; the Lochs, north of the gates of Ala Mhigo (The Measure of His Reach, Pre 1); Ferae Domitae: three spear-wolves, two bow-wolves; ally Alphinaud",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, attacking the city of Ala Mhigo, which the Garlean Empire holds, together with the allied army. A company of wolfmen soldiers comes from the north to destroy the army's cannons. Their home is Doma in the east, and the Empire forces them to fight by threatening the lives of their families. Not long ago you helped Doma drive out the Empire, so you and Alphinaud go to tell them. They say you are liars and raise their spears and bows. If you lose, the allied army will lose its cannons."
+        ],
+        "defeat": [
+          "Two arrows fly at you, and you dodge them. Three wolfmen charge together with their spears. You do not want to kill them and only turn the spear points aside. One spear shaft sweeps your legs, and another presses against your chest and pins you down in the mud. The archers' arrows hold Alphinaud in place.",
+          "“You say Doma is free,” a spearman says. “You were there that day?” You say you were. “If Doma is free, our people will howl in the mountains all night,” he says. “You must have heard it. Show us.” You raise your head and howl. The wolfmen look at each other. “That is a dog's bark,” an archer says.",
+          "The spearman howls himself and tells you to copy him. You copy it once, and he says it is too short. You copy it again, and he says it is too high. Another spearman grabs your helmet, bends your head back and says a howl needs the head raised like this. You howl until your throat is hoarse. An archer covers his ears and says even a wolfman child howls better than you. Alphinaud shouts that you and he were not up in the mountains that night. The wolfmen do not believe him. They tell you to howl one last time, and you make only a faint hoarse sound. “She has never been to Doma,” the spearman says. The five wolfmen leave you lying in the mud and walk toward the allied army's cannons."
+        ],
+        "title": "Learning to Howl",
+        "reason": "The wolfmen made you howl again and again to prove you had been to Doma"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。同盟軍と一緒に、ガレマール帝国に占領されたアラミゴの都を攻めている。人狼の兵士の部隊が北から来て、同盟軍の大砲をこわそうとしている。彼らの故郷は東のドマで、帝国は家族の命を人質にして彼らを戦わせている。あなたは少し前に、ドマが帝国を追い出すのを手伝った。そこで、アルフィノと一緒にそれを伝えに行く。彼らはあなたたちをうそつきと呼び、槍と弓を構える。負ければ、同盟軍は大砲を失う。"
+        ],
+        "defeat": [
+          "矢が二本飛んでくるが、あなたはかわす。三人の人狼が槍を構えて、いっしょに突っこんでくる。あなたは彼らを殺したくなくて、槍先をそらすだけにする。一本の槍の柄があなたの足をはらい、もう一本が胸を押さえて、あなたを泥の地面に倒す。弓術士の矢が、アルフィノの動きを止める。",
+          "「ドマが自由になったと言うのか」と、槍術士の一人が言う。「あの日、おまえはそこにいたのか」。あなたはいたと答える。「ドマが自由になったなら、同胞は山で一晩じゅう遠吠えするはずだ」と彼は言う。「おまえも聞いたはずだ。やってみせろ」。あなたは顔を上げ、吠える。人狼たちは顔を見合わせる。「犬の声だ」と弓術士が言う。",
+          "槍術士は自分でも吠え、まねをしろと言う。あなたがまねると、短すぎると言う。もう一度やると、高すぎると言う。別の槍術士があなたの兜をつかみ、頭を後ろにそらせて、遠吠えはこうやって顔を上げてやるものだと言う。あなたは喉がかれるまで吠える。弓術士は耳をふさぎ、人狼の子どものほうがおまえよりうまいと言う。アルフィノは、あの夜、自分とあなたは山に登っていないと叫ぶ。人狼たちは信じない。最後にもう一度吠えろと言われるが、あなたはかすれた小さな声しか出ない。「この女はドマへ行ったことがない」と槍術士は言う。五人の人狼はあなたを泥の中に残し、同盟軍の大砲のほうへ歩いていく。"
+        ],
+        "title": "狼の遠吠えをまねる",
+        "reason": "人狼たちはあなたに何度も遠吠えをさせ、ドマへ行ったか試した"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und greifst mit dem Heer der Allianz die Stadt Ala Mhigo an, die das garleische Kaiserreich besetzt hält. Eine Truppe von Wolfsmenschen-Soldaten kommt aus dem Norden, um die Kanonen der Allianz zu zerstören. Ihre Heimat ist Doma im Osten, und das Kaiserreich zwingt sie zu kämpfen, indem es das Leben ihrer Familien bedroht. Du hast Doma vor Kurzem geholfen, das Kaiserreich zu vertreiben, und gehst deshalb mit Alphinaud zu ihnen, um es ihnen zu sagen. Sie nennen euch Lügner und heben ihre Speere und Bögen. Wenn du verlierst, verliert die Allianz ihre Kanonen."
+        ],
+        "defeat": [
+          "Zwei Pfeile fliegen auf dich zu, und du weichst aus. Drei Wolfsmenschen stürmen gemeinsam mit ihren Speeren heran. Du willst sie nicht töten und lenkst nur die Speerspitzen ab. Ein Speerschaft fegt dir die Beine weg, ein anderer drückt gegen deine Brust und presst dich in den Schlamm. Die Pfeile der Schützen halten Alphinaud fest.",
+          "„Du sagst, Doma ist frei“, sagt einer der Pikeniere. „Warst du an dem Tag dort?“ Du sagst, dass du dort warst. „Wenn Doma frei ist, heult unser Volk die ganze Nacht in den Bergen“, sagt er. „Das musst du gehört haben. Mach es uns vor.“ Du hebst den Kopf und heulst. Die Wolfsmenschen sehen einander an. „Das ist ein Hundegebell“, sagt ein Schütze.",
+          "Der Pikenier heult selbst und sagt, du sollst es nachmachen. Du machst es nach, und er sagt, es sei zu kurz. Du machst es noch einmal, und er sagt, es sei zu hoch. Ein anderer Pikenier packt deinen Helm, biegt deinen Kopf zurück und sagt, ein Heulen brauche einen so erhobenen Kopf. Du heulst, bis deine Stimme heiser ist. Ein Schütze hält sich die Ohren zu und sagt, selbst ein Wolfskind heule besser als du. Alphinaud ruft den Wolfsmenschen zu, dass du und er in jener Nacht nicht oben in den Bergen wart. Die Wolfsmenschen glauben ihm nicht. Sie sagen, du sollst ein letztes Mal heulen, und du bringst nur einen schwachen, heiseren Laut heraus. „Sie war nie in Doma“, sagt der Pikenier. Die fünf Wolfsmenschen lassen dich im Schlamm liegen und gehen auf die Kanonen der Allianz zu."
+        ],
+        "title": "Wolfsheulen lernen",
+        "reason": "Wolfsmenschen ließen dich heulen, um zu beweisen, dass du in Doma warst"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière et vous attaquez avec l'armée de l'Alliance la ville d'Ala Mhigo, tenue par l'Empire garlean. Une troupe de soldats hommes-loups arrive du nord pour détruire les canons de l'Alliance. Leur pays est Doma, à l'est, et l'Empire les force à se battre en menaçant la vie de leurs familles. Vous avez aidé Doma récemment à chasser l'Empire, alors vous allez le leur dire avec Alphinaud. Ils vous traitent de menteurs et lèvent leurs lances et leurs arcs. Si vous perdez, l'Alliance perdra ses canons."
+        ],
+        "defeat": [
+          "Deux flèches filent vers vous, et vous les esquivez. Trois hommes-loups chargent ensemble, lances en avant. Vous ne voulez pas les tuer et vous contentez de détourner les pointes. Une hampe vous fauche les jambes, une autre vous appuie sur la poitrine et vous plaque dans la boue. Les flèches des archers retiennent Alphinaud.",
+          "« Tu dis que Doma est libre, dit un lancier. Tu étais là ce jour-là ? » Vous dites que vous y étiez. « Si Doma est libre, notre peuple hurlera toute la nuit dans les montagnes, dit-il. Tu as dû l'entendre. Montre-nous. » Vous levez la tête et vous hurlez. Les hommes-loups se regardent. « C'est un aboiement de chien », dit un archer.",
+          "Le lancier hurle lui-même et vous dit de l'imiter. Vous l'imitez une fois, et il dit que c'est trop court. Vous recommencez, et il dit que c'est trop aigu. Un autre lancier saisit votre casque, vous rejette la tête en arrière et dit qu'un hurlement demande la tête levée comme ça. Vous hurlez jusqu'à ce que votre voix soit rauque. Un archer se bouche les oreilles et dit que même un petit loup hurle mieux que vous. Alphinaud crie aux hommes-loups que vous et lui n'étiez pas dans les montagnes cette nuit-là. Les hommes-loups ne le croient pas. Ils vous disent de hurler une dernière fois, et vous ne sortez qu'un faible son rauque. « Elle n'est jamais allée à Doma », dit le lancier. Les cinq hommes-loups vous laissent dans la boue et marchent vers les canons de l'Alliance."
+        ],
+        "title": "Apprendre à hurler",
+        "reason": "Des hommes-loups vous ont fait hurler pour prouver votre passage à Doma"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正和联军一起攻打被加雷马帝国占领的阿拉米格城。一队狼人士兵从北边过来，要毁掉联军的大炮。他们的家乡是东方的多玛，帝国用他们家人的性命逼他们打仗。你不久前帮多玛赶走了帝国，就和阿尔菲诺去告诉他们。他们说你们是骗子，举起了长枪和弓。你要是输了，联军就会失去大炮。"
+        ],
+        "defeat": [
+          "两支箭射过来，你躲开了。三个狼人端着长枪一起冲上来。你不想杀他们，只把枪尖挡开。一根枪杆扫中你的腿，另一根顶住你的胸口，把你按倒在泥地上。弓箭手的箭逼住了阿尔菲诺。",
+          "“你说多玛自由了，”一个枪术师说，“那天你在场？”你说你在场。“多玛要是自由了，我们的族人会在山上嚎叫一整夜，”他说，“你一定听见了。学给我们听。”你仰起头，嚎了一声。狼人们互相看了看。“这是狗叫，”弓箭手说。",
+          "枪术师自己嚎了一声，叫你跟着学。你学了一遍，他说太短。你又学了一遍，他说太高。另一个枪术师抓住你的头盔，把你的头往后扳，说嚎叫要这样抬头。你嚎到嗓子哑了。弓箭手捂住耳朵，说狼人的小孩都比你会叫。阿尔菲诺喊，你们那天夜里没有上山。狼人们不信他。他们叫你最后再嚎一次，你只发出一点沙哑的声音。“她没有去过多玛，”枪术师说。五个狼人留下你躺在泥里，朝联军的大炮走去。"
+        ],
+        "title": "学狼嚎",
+        "reason": "狼人士兵逼你一遍遍学狼嚎，证明你真的去过多玛"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147554249
+    ],
+    "note": "Warrior of Light; snowfield near Tertium, Garlemald (An Unforeseen Bargain, Pre 1); Furcas, two visitant voidskippers, a visitant persona; alone, two Garlean soldiers behind her",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, helping the people who survived the war in cold Garlemald. A great swarm of voidsent is pouring down from the mountains, monsters that live by draining life. A party headed for Camp Broken Glass has gone silent, and you went out alone to find it. In the snow you found two soldiers. The voidsent Furcas has followed you with two visitant voidskippers and a visitant persona. If you lose, the soldiers will die, and the voidsent will next attack Tertium Station, where the civilians are sheltering."
+        ],
+        "defeat": [
+          "The two voidskippers send lightning down above your head. You block it, but the persona's tail lashes your legs from behind. Furcas fires a beam of burning light that burns a furrow in the snow. You dodge the beam but not its next blow. You fall in the snow.",
+          "“This land is full of life,” Furcas says. “It is time to harvest. You are the first sheaf.” It tears a long rope from an overturned transport, binds your arms against your body, and winds the rope around you from the shoulders to the feet. Then it picks you up and plants you upright in the snow. “A bound crop must stand,” it says.",
+          "The snow is too loose, and you tip over. Furcas pulls you out and plants you somewhere else. You fall again. The persona props you up, and Furcas piles snow around your feet up to knee height. This time you stay standing. It grabs your shoulders and shakes you, and nothing falls off. “No grain,” it says. It drains some life from you, and your head droops. The two voidskippers bring back the soldiers who ran away. Furcas binds them too and plants them in the snow, one on each side of you. It counts and says three sheaves are too few, and tells the voidskippers to watch you. Then it walks toward Tertium."
+        ],
+        "title": "The First Sheaf",
+        "reason": "Furcas said it was harvest time, bound you and planted you in the snow"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。寒いガレマルドで、戦争を生き残った人々を助けている。山から妖異の大群が押し寄せている。命を吸って生きる怪物だ。キャンプ・ブロークングラスへ向かった部隊からの連絡が途絶え、あなたは一人で探しに出て、雪の中で兵士を二人見つけた。妖異のフルカスが、二体のビジタント・スキッパーと一体のビジタント・ペルソナを連れて追ってくる。負ければ、兵士は死に、妖異は次に、人々が避難しているテルティウム駅を襲う。"
+        ],
+        "defeat": [
+          "二体のスキッパーが、あなたの頭の上に雷を落とす。あなたはそれを防ぐが、ペルソナの尾が後ろからあなたの足を打つ。フルカスは焼けつく光を放ち、雪に溝を焼き刻む。あなたは光をかわすが、次の一撃はかわせない。あなたは雪の中に倒れる。",
+          "「この土地は命に満ちている」とフルカスは言う。「刈り取りの時だ。おまえが最初の一束だ」。フルカスは横倒しの輸送車から長い縄を引きちぎり、あなたの腕を体にぴったりつけて、肩から足まで何重にも縛る。それからあなたをつかみ上げ、雪の中にまっすぐ立てて突き刺す。「縛った作物は立たせておくものだ」と言う。",
+          "雪はやわらかすぎて、あなたは倒れる。フルカスはあなたを引き抜き、別の場所に立て直す。あなたはまた倒れる。ペルソナがあなたを押し立て、フルカスは足もとに雪を膝の高さまで積む。今度はあなたは立っている。フルカスはあなたの肩をつかんで揺らすが、何も落ちない。「実が入っていない」と言う。そしてあなたから命を少し吸い取り、あなたの頭は垂れる。二体のスキッパーが、逃げた兵士を連れ戻す。フルカスは彼らも縛り、あなたの左右に立てる。数えて、三束では少ないと言い、スキッパーにあなたたちを見張らせる。それから、テルティウムのほうへ歩いていく。"
+        ],
+        "title": "最初の一束",
+        "reason": "フルカスは刈り取りの時だと言い、あなたを縛って雪に立てた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hilfst im kalten Garlemald den Menschen, die den Krieg überlebt haben. Eine große Schar Nichtsgesandter strömt aus den Bergen herab, Ungeheuer, die vom Aussaugen des Lebens leben. Ein Trupp auf dem Weg nach Camp Splitterglas ist verstummt, und du bist allein losgezogen, um ihn zu suchen. Im Schnee hast du zwei Soldaten gefunden. Der Nichtsgesandte Furcas ist dir mit zwei Besucher-Springern und einer Besucher-Persona gefolgt. Wenn du verlierst, sterben die Soldaten, und die Nichtsgesandten greifen als Nächstes den Bahnhof Tertium an, wo die Zivilisten Schutz suchen."
+        ],
+        "defeat": [
+          "Die beiden Besucher-Springer lassen über deinem Kopf Blitze niedergehen. Du wehrst sie ab, aber der Schwanz der Persona trifft dich von hinten an den Beinen. Furcas schießt einen Strahl glühenden Lichts, der eine Furche in den Schnee brennt. Dem Strahl weichst du aus, dem nächsten Hieb nicht. Du fällst in den Schnee.",
+          "„Dieses Land ist voller Leben“, sagt Furcas. „Es ist Zeit zu ernten. Du bist die erste Garbe.“ Er reißt ein langes Seil von einem umgestürzten Transportwagen, bindet deine Arme eng an den Körper und wickelt das Seil von den Schultern bis zu den Füßen um dich. Dann hebt er dich auf und steckt dich aufrecht in den Schnee. „Gebundenes Korn muss stehen“, sagt er.",
+          "Der Schnee ist zu locker, und du kippst um. Furcas zieht dich heraus und steckt dich an einer anderen Stelle ein. Du kippst wieder um. Die Persona stützt dich, und Furcas häuft Schnee um deine Füße bis zur Höhe der Knie. Diesmal bleibst du stehen. Er packt deine Schultern und schüttelt dich, und nichts fällt ab. „Keine Körner“, sagt er. Er saugt etwas Leben aus dir heraus, und dein Kopf sinkt herab. Die beiden Besucher-Springer bringen die geflohenen Soldaten zurück. Furcas bindet auch sie und steckt sie links und rechts neben dir in den Schnee. Er zählt, sagt, drei Garben seien zu wenig, und befiehlt den Besucher-Springern, euch zu bewachen. Dann geht er auf Tertium zu."
+        ],
+        "title": "Die erste Garbe",
+        "reason": "Furcas sagte, es sei Erntezeit, band dich und steckte dich in den Schnee"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière et vous aidez, dans le froid Garlemald, les gens qui ont survécu à la guerre. Une grande horde de créatures du néant dévale des montagnes, des monstres qui vivent en aspirant la vie. Une troupe partie pour le camp Bris-de-glace ne donne plus de nouvelles, et vous êtes partie seule la chercher. Dans la neige, vous avez trouvé deux soldats. La créature du néant Furcas vous a suivie avec deux cisailleurs visiteurs et une persona visiteuse. Si vous perdez, les soldats mourront, et les créatures du néant attaqueront ensuite la gare de Tertium, où les civils sont à l'abri."
+        ],
+        "defeat": [
+          "Les deux cisailleurs lâchent des éclairs au-dessus de votre tête. Vous les parez, mais la queue de la persona vous frappe les jambes par-derrière. Furcas tire un rayon de lumière brûlante qui creuse un sillon dans la neige. Vous esquivez le rayon, mais pas son coup suivant. Vous tombez dans la neige.",
+          "« Cette terre est pleine de vie, dit Furcas. Il est temps de moissonner. Tu es la première gerbe. » Il arrache une longue corde à un transport renversé, vous attache les bras contre le corps et enroule la corde autour de vous des épaules jusqu'aux pieds. Puis il vous soulève et vous plante debout dans la neige. « Une récolte liée doit tenir debout », dit-il.",
+          "La neige est trop meuble, et vous basculez. Furcas vous arrache et vous replante ailleurs. Vous basculez encore. La persona vous redresse, et Furcas entasse de la neige autour de vos pieds jusqu'aux genoux. Cette fois, vous tenez debout. Il vous saisit les épaules et vous secoue, et rien ne tombe. « Pas de grain », dit-il. Il aspire un peu de votre vie, et votre tête retombe. Les deux cisailleurs ramènent les soldats qui avaient fui. Furcas les lie eux aussi et les plante dans la neige, un de chaque côté de vous. Il compte, dit que trois gerbes, c'est trop peu, et ordonne aux cisailleurs de vous surveiller. Puis il marche vers Tertium."
+        ],
+        "title": "La première gerbe",
+        "reason": "Furcas a dit que c'était la moisson, vous a liée et plantée dans la neige"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在寒冷的加雷马帮助战争后活下来的人。一大群妖异从山里涌来，这种怪物靠吸取生命活着。一支去碎璃营地的队伍断了消息，你一个人出去找，在雪地里找到了两个士兵。妖异佛尔卡斯带着两只虚无巨蝇和一个假面妖异追了上来。你要是输了，士兵会死，妖异接着就会攻打平民避难的车站第三站。"
+        ],
+        "defeat": [
+          "两只巨蝇在你头顶放出雷电。你挡开了它们，假面妖异的尾巴从背后抽中你的腿。佛尔卡斯射出一道灼热的光，在雪地上烧出一条沟。你躲开了光，没有躲开它的下一击。你倒在雪里。",
+          "“这片土地充满了生命，”佛尔卡斯说，“该收割了。你是第一捆。”它从翻倒的运输车上扯下一根长绳子，把你的胳膊贴着身体捆住，从肩膀一圈一圈捆到脚。然后它抓起你，把你竖着插在雪地里。“捆好的庄稼要站着，”它说。",
+          "雪太松，你歪倒了。佛尔卡斯把你拔出来，换了个地方再插。你又倒了。假面妖异把你顶起来，佛尔卡斯在你脚边堆上雪，堆到膝盖那么高。这一次你站住了。它抓住你的肩膀摇了摇，什么也没有掉下来。“没有谷粒，”它说。它从你身上吸走一些生命，你的头垂了下去。两只巨蝇把逃跑的士兵抓了回来。佛尔卡斯把他们也捆好，一左一右插在你旁边。它数了数，说三捆太少，叫巨蝇看住你们。然后它朝第三站走去。"
+        ],
+        "title": "第一捆庄稼",
+        "reason": "佛尔卡斯说收割的时候到了，把你捆成一捆插在雪地里"
+      }
+    }
+  },
+  {
+    "battles": [
+      65548
+    ],
+    "note": "Moved from 12, corrected: Adventurer trusted by Gridania; Guardian Tree, Central Shroud (Pre 1); Quzal Huatotl and the Ixal; allies Galfrid, Miraudont, a Gods' Quiver bow, a Wood Wailer lance",
+    "text": {
+      "en": {
+        "background": [
+          "You are a young adventurer whom Gridania has begun to trust. The Guardian Tree is the oldest tree in the Black Shroud, and the Gridanians hold it sacred. The bird-men called Ixal have surrounded it in great numbers. Their leader, Quzal Huatotl the Shrieker, says they will cut a crystal out of the tree as an offering to their god. Officer Galfrid, the lancer Miraudont and the guards fight with you. You hold the center of the line. If you lose, the Ixal will cut open the sacred tree."
+        ],
+        "defeat": [
+          "The Ixal come in waves. You hold the center of the line, but they come around from both sides and rush in behind you. Their leader leaps at you and strikes you with his talons. A spear hits your leg. You fall beside the roots of the sacred tree.",
+          "The Ixal gather round you and screech. Their leader, Quzal Huatotl the Shrieker, looks at you with his head on one side. “No feathers,” he says. “A bald chick that fell out of the nest.” He pulls a handful of feathers from a dead bird and tells his warriors to bring pine sap from the tree.",
+          "The warriors smear sap on your arms, your shoulders and your hair. Then they stick the feathers on, one by one. They argue about where each feather should go. One sticks a long feather in your hair like a crest. Another sticks small ones on your cheeks. When they are done, the leader flaps his wings at you. “Fly, chick,” he says. You cannot move. The Ixal laugh their screeching laugh. Galfrid, Miraudont and the guards are pushed back. Then the Ixal turn to the tree with their axes."
+        ],
+        "title": "Feathers Stuck On",
+        "reason": "The Ixal stuck feathers all over you and called you a chick"
+      },
+      "ja": {
+        "background": [
+          "あなたはグリダニアに信頼され始めた若い冒険者だ。長老の木は黒衣森でいちばん古い木で、グリダニアの人々は聖なるものとして敬っている。鳥人イクサル族が大勢でその木を取り囲んだ。頭目の高声のクザル・ファトトルは、木の中からクリスタルを切り出して自分たちの神に捧げると言っている。士官のガルフリッド、槍兵のミロードンと衛兵たちが、あなたと共に戦う。あなたは陣の真ん中を任された。負ければ、イクサル族は神聖な木を切り開く。"
+        ],
+        "defeat": [
+          "イクサル族が波のように押し寄せてくる。あなたは陣の中央を守るが、彼らは両側から回りこみ、あなたの後ろへなだれこむ。頭目が飛びかかり、鉤爪であなたを打つ。槍が足に刺さる。あなたは聖なる木の根もとに倒れる。",
+          "イクサル族があなたを囲み、甲高く鳴く。頭目の高声のクザル・ファトトルが首をかしげてあなたを見る。「羽根がない。巣から落ちた、はげたひなだ」。頭目は死んだ鳥から羽根をひとつかみ抜き、戦士たちに木から松やにを取ってこいと言う。",
+          "戦士たちはあなたの腕に、肩に、髪に松やにを塗る。それから羽根を一本ずつ貼りつけていく。どこにどの羽根をつけるかで、彼らは言い争う。一人はあなたの髪に長い羽根を一本立て、とさかのようにする。別の一人はあなたのほおに小さな羽根を貼る。終わると、頭目はあなたに向かって翼をばたつかせる。「飛べ、ひな」。あなたは動けない。イクサル族が甲高い声で笑う。ガルフリッドとミロードンと衛兵たちは押し返される。それからイクサル族は斧を手に、木の方へ向かう。"
+        ],
+        "title": "羽根をつけられて",
+        "reason": "イクサル族はあなたの体じゅうに羽根を貼りつけ、ひなと呼んだ"
+      },
+      "de": {
+        "background": [
+          "Du bist eine junge Abenteurerin, der Gridania zu vertrauen beginnt. Der Wächterbaum ist der älteste Baum im Finsterwald, und die Leute aus Gridania halten ihn heilig. Die Vogelwesen namens Ixal haben ihn in großer Zahl umstellt. Ihr Anführer Quzal Huatotl der Schreier sagt, sie werden einen Kristall aus dem Baum schneiden und ihrem Gott opfern. Der Offizier Galfrid, der Lanzenträger Miraudont und die Wachen kämpfen mit dir. Du hältst die Mitte der Linie. Wenn du verlierst, schneiden die Ixal den heiligen Baum auf."
+        ],
+        "defeat": [
+          "Die Ixal kommen in Wellen. Du hältst die Mitte der Linie, aber sie umgehen sie von beiden Seiten und stürmen hinter dich. Ihr Anführer springt dich an und trifft dich mit seinen Krallen. Ein Speer trifft dein Bein. Du fällst neben die Wurzeln des heiligen Baumes.",
+          "Die Ixal umringen dich und kreischen. Ihr Anführer, Quzal Huatotl der Schreier, legt den Kopf schief und sieht dich an. „Keine Federn“, sagt er. „Ein federloses Küken, das aus dem Nest gefallen ist.“ Er rupft einem toten Vogel eine Handvoll Federn aus und lässt seine Krieger Harz vom Baum holen.",
+          "Die Krieger schmieren Harz auf deine Arme, deine Schultern und dein Haar. Dann kleben sie die Federn an, eine nach der anderen. Sie streiten, wohin jede Feder gehört. Einer steckt dir eine lange Feder ins Haar wie einen Kamm. Ein anderer klebt dir kleine auf die Wangen. Als sie fertig sind, schlägt der Anführer vor dir mit den Flügeln. „Flieg, Küken“, sagt er. Du kannst dich nicht bewegen. Die Ixal lachen ihr kreischendes Lachen. Galfrid, Miraudont und die Wachen werden zurückgedrängt. Dann gehen die Ixal mit ihren Äxten auf den Baum zu."
+        ],
+        "title": "Mit Federn beklebt",
+        "reason": "Die Ixal klebten dir überall Federn an und nannten dich ein Küken"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une jeune aventurière en qui Gridania commence à avoir confiance. L'Arbre gardien est le plus vieil arbre de la forêt de Sombrelinceul, et les Gridaniens le tiennent pour sacré. Les hommes-oiseaux appelés Ixal l'ont encerclé en grand nombre. Leur chef, Quzal Huatotl le hurleur, dit qu'ils vont tailler un cristal dans l'arbre pour l'offrir à leur dieu. L'officier Galfrid, le lancier Miraudont et les gardes se battent avec vous. Vous tenez le centre de la ligne. Si vous perdez, les Ixal fendront l'arbre sacré."
+        ],
+        "defeat": [
+          "Les Ixal arrivent par vagues. Vous tenez le centre de la ligne, mais ils la contournent des deux côtés et se jettent derrière vous. Leur chef bondit sur vous et vous frappe de ses serres. Une lance vous touche à la jambe. Vous tombez à côté des racines de l'arbre sacré.",
+          "Les Ixal vous entourent et poussent des cris aigus. Leur chef, Quzal Huatotl le Hurleur, penche la tête et vous regarde. « Pas de plumes, dit-il. Un oisillon sans plumes tombé du nid. » Il arrache une poignée de plumes à un oiseau mort et envoie ses guerriers chercher de la résine sur l'arbre.",
+          "Les guerriers étalent la résine sur vos bras, vos épaules et vos cheveux. Puis ils collent les plumes une par une. Ils se disputent pour savoir où va chaque plume. L'un vous plante une longue plume dans les cheveux, comme une crête. Un autre vous en colle des petites sur les joues. Quand ils ont fini, le chef bat des ailes devant vous. « Vole, oisillon », dit-il. Vous ne pouvez pas bouger. Les Ixal rient de leur rire aigu. Galfrid, Miraudont et les gardes sont repoussés. Puis les Ixal marchent vers l'arbre avec leurs haches."
+        ],
+        "title": "Couverte de plumes",
+        "reason": "Les Ixal vous ont collé des plumes partout et vous ont appelée oisillon"
+      },
+      "zh": {
+        "background": [
+          "你是开始受到格里达尼亚信任的年轻冒险者。守护大树是黑衣森林最古老的树，格里达尼亚人把它当作圣物。大批鸟人族伊克萨尔包围了这棵树。他们的头领高鸣者库扎尔·法托特尔说，要从树里砍出一块水晶献给他们的神。军官加尔弗里德、枪兵米罗东和卫兵们同你一起战斗。你守在阵线正中间。你要是输了，伊克萨尔就会砍开这棵神圣的大树。"
+        ],
+        "defeat": [
+          "伊克萨尔族一波接一波地冲上来。你守住阵线中间，可是他们从两边绕过来，冲到你背后。他们的头领扑过来，用爪子抓中了你。一支长矛刺中你的腿。你倒在圣树的树根旁边。",
+          "伊克萨尔族围住你，尖声大叫。头领高鸣者库扎尔·法托特尔歪着头看你。“没有羽毛，”他说，“一只从窝里掉出来的秃毛雏鸟。”他从一只死鸟身上拔下一把羽毛，叫战士们去树上取松脂。",
+          "战士们把松脂抹在你的胳膊上、肩膀上和头发上。然后他们把羽毛一根一根粘上去。他们为每根羽毛该粘在哪里争吵。一个战士在你头发里插了一根长羽毛，像鸡冠一样。另一个在你脸颊上粘了几根小羽毛。粘完以后，头领对着你扇了扇翅膀。“飞啊，雏鸟，”他说。你动不了。伊克萨尔族发出尖利的笑声。加尔弗里德、米罗东和卫兵们被逼退了。然后伊克萨尔族拿着斧头朝大树走去。"
+        ],
+        "title": "粘满羽毛",
+        "reason": "伊克萨尔族在你身上粘满羽毛，叫你雏鸟"
+      }
+    }
+  },
+  {
+    "battles": [
+      65574
+    ],
+    "note": "Moved from 38, corrected: Adventurer becoming known in Ul'dah; the Unholy Heir, Central Thanalan (Pre 1); Garibald, a bowman, a fistfighter, a spellweaver, a cursedealer; allies Owyne, Papashan, two Sultansworn elites",
+    "text": {
+      "en": {
+        "background": [
+          "You are an adventurer whose name is becoming known in Ul'dah. The crown of Ul'dah has been stolen. The royal guard knight Owyne has received a ransom note. You go with him to a ruin outside the city to pay the ransom. Garibald the Fargone, the leader of the outlaws, is waiting there with a bowman, a fistfighter, a spellweaver and a cursedealer. Garibald takes the ransom but means to kill you both. The old knight Papashan comes to help with two royal guard knights. If you lose, Owyne and the crown are both lost."
+        ],
+        "defeat": [
+          "The bowman shoots at you from the rocks. The fistfighter rushes up and punches you in the stomach. The cursedealer's flames hit your back. Garibald gives you the last blow with the haft of his axe. You fall in the dust.",
+          "Papashan and the royal guard knights are pushed back too. Garibald's men bring over the bag with the crown. He takes out the stolen crown and turns it in his hands. “All of Ul'dah is looking for this,” he says. “Let us see whose head it fits.” He kneels and puts the crown on your head. It slips over one eye. He pushes it straight. “Long live the queen,” he says.",
+          "The outlaws bow to you, one after another. “Your Majesty,” says the fistfighter, and bows so low that his nose almost touches yours. “What are your orders, Your Majesty?” asks the bowman. You say nothing. “The queen is tired,” Garibald says. “The queen cannot stand.” They laugh. The spellweaver asks you to bless him, takes your hand and puts it on his head. When they have had enough, Garibald takes the crown back and puts it in the bag. “Your reign is over,” he says. They tie up Owyne, the royal guard knight, and walk away with the crown."
+        ],
+        "title": "Queen for a Moment",
+        "reason": "The outlaws put the stolen crown on your head and bowed to you in mockery"
+      },
+      "ja": {
+        "background": [
+          "あなたはウルダハで名前を知られ始めた冒険者だ。ウルダハの王冠が盗まれた。近衛騎士オワインのもとに、身代金を要求する手紙が届いた。あなたは彼と一緒に、身代金を払うため都の外の廃墟へ向かう。そこでは無法者の頭、外道のガリバルドが、弓術士、格闘士、幻術士、呪術士を連れて待っている。ガリバルドは身代金を受け取ると、あなたたちを殺そうとする。老騎士パパシャンが、二人の近衛騎士を連れて助けに駆けつける。負ければ、オワインも王冠も失われる。"
+        ],
+        "defeat": [
+          "弓術士が岩の上からあなたを射る。格闘士が駆け寄り、あなたの腹を殴る。呪術士の炎があなたの背中に当たる。ガリバルドが斧の柄で最後の一撃を入れる。あなたは砂ぼこりの中に倒れる。",
+          "パパシャンと近衛騎士たちも押し返される。ガリバルドの手下が、王冠の入った袋を持ってくる。彼は盗んだ王冠を取り出し、手の中で回す。「ウルダハじゅうがこれを探している。誰の頭に合うか見てみよう」。ガリバルドはひざをつき、王冠をあなたの頭にかぶせる。王冠は片目の上までずり落ちる。ガリバルドはそれをまっすぐに直す。「女王陛下ばんざい」と彼は言う。",
+          "無法者たちが一人ずつあなたにおじぎをする。「陛下」と格闘士が言い、鼻があなたの鼻につきそうなほど深く頭を下げる。「ご命令は、陛下？」と弓術士が聞く。あなたは何も言わない。「女王はお疲れだ」とガリバルドが言う。「女王は立てないのだ」。彼らは笑う。幻術士は祝福してくださいと言って、あなたの手を取り、自分の頭にのせる。気がすむと、ガリバルドは王冠を取り返して袋に入れる。「おまえの治世は終わりだ」と彼は言う。無法者たちは近衛騎士のオワインを縛り上げ、王冠を持って立ち去る。"
+        ],
+        "title": "ひとときの女王",
+        "reason": "無法者たちは盗んだ王冠をあなたにかぶせ、ふざけておじぎをした"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Abenteurerin, deren Name in Ul'dah bekannt wird. Die Krone von Ul'dah wurde gestohlen. Der Palastgardist Owyne hat eine Lösegeldforderung bekommen. Du gehst mit ihm zu einer Ruine vor der Stadt, um das Lösegeld zu zahlen. Dort wartet Garibald, der Anführer der Gesetzlosen, mit einem Schützen, einem Boxer, einem Hexer und einem Zauberer. Garibald nimmt das Lösegeld, will euch aber töten. Der alte Ritter Papashan kommt dir mit zwei Palastgardisten zu Hilfe. Wenn du verlierst, sind Owyne und die Krone verloren."
+        ],
+        "defeat": [
+          "Der Schütze schießt von den Felsen auf dich. Der Boxer kommt nah heran und schlägt dir in den Magen. Die Flammen des Zauberers treffen deinen Rücken. Garibald gibt dir den letzten Schlag mit dem Stiel seiner Axt. Du fällst in den Staub.",
+          "Papashan und die Palastgardisten werden ebenfalls zurückgedrängt. Garibalds Männer bringen den Beutel mit der Krone. Er holt die gestohlene Krone heraus und dreht sie in den Händen. „Ganz Ul'dah sucht danach“, sagt er. „Mal sehen, auf wessen Kopf sie passt.“ Er kniet sich hin und setzt dir die Krone auf. Sie rutscht dir über ein Auge. Er rückt sie gerade. „Lang lebe die Königin“, sagt er.",
+          "Die Gesetzlosen verneigen sich vor dir, einer nach dem anderen. „Majestät“, sagt der Boxer und verbeugt sich so tief, dass seine Nase fast deine berührt. „Was befehlt Ihr, Majestät?“, fragt der Schütze. Du sagst nichts. „Die Königin ist müde“, sagt Garibald. „Die Königin kann nicht stehen.“ Sie lachen. Der Hexer bittet dich um deinen Segen, nimmt deine Hand und legt sie auf seinen Kopf. Als sie genug haben, nimmt Garibald die Krone zurück und steckt sie in den Beutel. „Deine Herrschaft ist vorbei“, sagt er. Sie fesseln den Palastgardisten Owyne und gehen mit der Krone davon."
+        ],
+        "title": "Königin für einen Augenblick",
+        "reason": "Die Gesetzlosen setzten dir die Krone auf und verneigten sich"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une aventurière dont le nom commence à être connu à Ul'dah. La couronne d'Ul'dah a été volée. Le garde royal Owyne a reçu une demande de rançon. Vous allez avec lui jusqu'à des ruines hors de la ville pour payer. Garibald le vil, le chef des hors-la-loi, y attend avec un archer, un pugiliste, un élémentaliste et un occultiste. Garibald prend la rançon, mais veut vous tuer tous les deux. Le vieux chevalier Papashan vient vous aider avec deux gardes royaux. Si vous perdez, Owyne et la couronne seront perdus."
+        ],
+        "defeat": [
+          "L'archer vous tire dessus depuis les rochers. Le pugiliste s'approche et vous frappe au ventre. Le feu de l'occultiste vous touche dans le dos. Garibald termine avec le manche de sa hache. Vous tombez dans la poussière.",
+          "Papashan et les gardes royaux sont repoussés eux aussi. Les hommes de Garibald apportent le sac contenant la couronne. Il sort la couronne volée et la tourne entre ses mains. « Tout Ul'dah la cherche, dit-il. Voyons sur quelle tête elle va. » Il s'agenouille et vous pose la couronne sur la tête. Elle glisse sur un œil. Il la remet droite. « Vive la reine », dit-il.",
+          "Les hors-la-loi s'inclinent devant vous, l'un après l'autre. « Majesté », dit le pugiliste, et il s'incline si bas que son nez touche presque le vôtre. « Quels sont vos ordres, Majesté ? » demande l'archer. Vous ne dites rien. « La reine est fatiguée, dit Garibald. La reine ne peut pas se lever. » Ils rient. L'élémentaliste vous demande de le bénir, prend votre main et la pose sur sa tête. Quand ils en ont assez, Garibald reprend la couronne et la remet dans le sac. « Ton règne est fini », dit-il. Ils attachent le garde royal Owyne et s'en vont avec la couronne."
+        ],
+        "title": "Reine un instant",
+        "reason": "Les bandits vous ont mis la couronne et se sont inclinés"
+      },
+      "zh": {
+        "background": [
+          "你是在乌尔达哈渐渐有了名气的冒险者。乌尔达哈的王冠被偷走了。近卫骑士欧文收到了勒索信。你跟他去城外的一片废墟付赎金。不法之徒的头目堕落者加里巴尔德带着一个弓箭手、一个格斗家、一个幻术师和一个咒术师在那里等着。加里巴尔德收下赎金，却要杀了你们。老骑士帕帕夏恩带着两个近卫骑士赶来帮忙。你要是输了，欧文和王冠就都完了。"
+        ],
+        "defeat": [
+          "弓箭手从岩石上向你射箭。格斗家冲到你跟前，一拳打在你肚子上。咒术师的火焰打中你的后背。加里巴尔德用斧柄给了你最后一下。你倒在尘土里。",
+          "帕帕夏恩和近卫骑士们也被逼退了。加里巴尔德的手下送来装着王冠的袋子。他拿出偷来的王冠，在手里转了转。“全乌尔达哈都在找这个，”他说，“看看它合谁的头。”他跪下来，把王冠戴在你头上。王冠滑下来遮住了一只眼睛。他把它扶正。“女王万岁，”他说。",
+          "不法之徒们一个接一个向你行礼。“陛下，”格斗家说，他的腰弯得那么低，鼻子差点碰到你的鼻子。“陛下有什么吩咐？”弓箭手问。你什么也没说。“女王累了，”加里巴尔德说，“女王站不起来。”他们哈哈大笑。幻术师请你为他祝福，拿起你的手放在自己头上。他们玩够了，加里巴尔德就把王冠拿回来，放进袋子里。“你的统治结束了，”他说。他们把近卫骑士欧文绑起来，带着王冠走了。"
+        ],
+        "title": "当了一会儿女王",
+        "reason": "不法之徒把偷来的王冠戴在你头上，假装向你行礼"
+      }
+    }
+  },
+  {
+    "battles": [
+      65601
+    ],
+    "note": "Moved from 65, corrected: Slayer of four primals; storage tower of Castrum Centri, Mor Dhona (Pre 1); 5th Cohort optio, eques, signifer, hoplomachus, medicus; allies Biggs, Wedge",
+    "text": {
+      "en": {
+        "background": [
+          "You are an adventurer who has defeated four gods of the beast tribes. Wearing an imperial helmet and robe, you walked into an imperial fortress in Mor Dhona. The soldiers saluted you and did not look at your face. You found your friends of the Scions of the Seventh Dawn locked in a tower. You took off the helmet so that they would know you. The 5th Cohort optio who guards them rushes at you at once with his soldiers. Biggs and Wedge fight beside you. You must defeat them before the alarm sounds. If you lose, your friends will stay locked up."
+        ],
+        "defeat": [
+          "The optio's soldiers press toward you in a tight row. Biggs and Wedge are pushed back. You knock down an eques, and a medicus heals him at once. The optio rushes up to you. His axe knocks your weapon aside, and a hoplomachus's shield slams you into the wall. You fall on the stone floor.",
+          "The optio looks down at you. He sees the imperial robe. “Ah,” he says. “So you are the officer my men saluted at the gate.” He picks up your imperial helmet from the floor and puts it back on your head, crooked. “An officer must be saluted,” he says, and calls his men into a line.",
+          "One by one, the soldiers step up to you. Each one stands straight, clicks his heels and salutes. “Sir,” each one says. Then he steps back and the next one comes. When your head rolls to one side, the optio straightens the helmet so they can salute properly. The Scions watch through the iron bars of the tower. The last soldier salutes, and the optio salutes too. “Dismissed,” he says. Then he takes the helmet off you and throws it down the corridor. The soldiers lock the Scions back in their cells."
+        ],
+        "title": "The Salute",
+        "reason": "The imperial soldiers lined up and saluted you as you lay beaten"
+      },
+      "ja": {
+        "background": [
+          "あなたは蛮族の神を四柱倒した冒険者だ。帝国の兜とローブを身につけ、あなたはモードゥナにある帝国の砦に入りこんだ。兵士たちはあなたに敬礼し、顔を見ようともしなかった。あなたは塔に閉じこめられた暁の血盟の仲間たちを見つけた。仲間にわかるように、あなたは兜を脱いだ。仲間を見張っていたVコホルスのオプティオが、すぐに兵士を連れて襲いかかってくる。ビッグスとウェッジがあなたの横で戦う。警報が鳴る前に、彼らを倒さなければならない。負ければ、仲間たちは捕らわれたままだ。"
+        ],
+        "defeat": [
+          "オプティオの兵士たちが、すき間なく並んで押し寄せてくる。ビッグスとウェッジが押し返される。あなたはエクエスを一人倒すが、メディクスがすぐに治す。オプティオがあなたの前に来る。彼の斧があなたの武器を払いのけ、ホプロマクスの盾があなたを壁に叩きつける。あなたは石の床に倒れる。",
+          "オプティオがあなたを見下ろす。彼は帝国のローブに目をとめる。「ほう。門で部下が敬礼した士官殿は、おまえか」。彼は床からあなたの帝国の兜を拾い、あなたの頭にななめにかぶせる。「士官には敬礼せねばならん」と言って、部下たちを一列に並ばせる。",
+          "兵士たちが一人ずつあなたの前に出る。それぞれ背筋を伸ばし、かかとを鳴らして敬礼する。「上官殿」と一人ずつ言う。そして下がり、次の者が来る。あなたの頭が横に転がると、オプティオは兜をまっすぐに直し、兵士たちがきちんと敬礼できるようにする。暁の仲間たちは塔の鉄格子ごしにそれを見ている。最後の兵士が敬礼し、オプティオも敬礼する。「解散」と彼は言う。それから兜をあなたから取り、廊下の先へ投げる。兵士たちは暁の仲間たちを牢に閉じこめなおす。"
+        ],
+        "title": "敬礼",
+        "reason": "帝国兵たちは一列に並び、倒れたあなたにふざけて敬礼した"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Abenteurerin, die vier Götter der Stämme besiegt hat. Mit einem kaiserlichen Helm und Gewand bist du in eine kaiserliche Festung in Mor Dhona gegangen. Die Soldaten haben dir salutiert und dir nicht ins Gesicht gesehen. Du hast deine Freunde von der Morgenröte in einem Turm eingesperrt gefunden. Du hast den Helm abgenommen, damit sie dich erkennen. Der Optio der V. Kohorte, der sie bewacht, stürzt sich sofort mit seinen Soldaten auf dich. Biggs und Wedge kämpfen neben dir. Ihr müsst sie besiegen, bevor der Alarm losgeht. Wenn du verlierst, bleiben deine Freunde eingesperrt."
+        ],
+        "defeat": [
+          "Die Soldaten des Optio drängen in einer dichten Reihe auf dich zu. Biggs und Wedge werden zurückgedrängt. Du schlägst einen Eques nieder, und ein Medicus heilt ihn sofort. Der Optio erreicht dich. Seine Axt schlägt deine Waffe zur Seite, und der Schild eines Hoplomachus schmettert dich gegen die Wand. Du fällst auf den Steinboden.",
+          "Der Optio sieht auf dich herab. Er sieht die kaiserliche Robe. „Ah“, sagt er. „Also der Offizier, vor dem meine Männer am Tor salutiert haben.“ Er hebt deinen kaiserlichen Helm vom Boden auf und setzt ihn dir schief auf den Kopf. „Vor einem Offizier wird salutiert“, sagt er und ruft seine Männer in eine Reihe.",
+          "Einer nach dem anderen treten die Soldaten vor dich. Jeder steht gerade, schlägt die Hacken zusammen und salutiert. „Herr Offizier“, sagt jeder. Dann tritt er zurück, und der nächste kommt. Wenn dein Kopf zur Seite rollt, rückt der Optio den Helm gerade, damit sie richtig salutieren können. Die Freunde von der Morgenröte sehen durch die Eisengitter des Turms zu. Der letzte Soldat salutiert, und auch der Optio salutiert. „Wegtreten“, sagt er. Dann nimmt er dir den Helm ab und wirft ihn den Gang hinunter. Die Soldaten sperren die Freunde von der Morgenröte wieder in ihre Zellen."
+        ],
+        "title": "Der Salut",
+        "reason": "Die kaiserlichen Soldaten stellten sich auf und salutierten vor dir"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une aventurière qui a vaincu quatre dieux des tribus. Avec un casque et une robe impériaux, vous êtes entrée dans une forteresse impériale de Mor Dhona. Les soldats vous ont saluée sans regarder votre visage. Vous avez trouvé vos amis des Héritiers de la Septième Aube enfermés dans une tour. Vous avez enlevé le casque pour qu'ils vous reconnaissent. L'optio de la 5e cohorte qui les garde se jette aussitôt sur vous avec ses soldats. Biggs et Wedge se battent à vos côtés. Vous devez les vaincre avant que l'alarme sonne. Si vous perdez, vos amis resteront enfermés."
+        ],
+        "defeat": [
+          "Les soldats de l'optio avancent vers vous en rang serré. Biggs et Wedge sont repoussés. Vous abattez un eques, et un medicus le soigne aussitôt. L'optio arrive jusqu'à vous. Sa hache écarte votre arme, et le bouclier d'un hoplomachus vous projette contre le mur. Vous tombez sur le sol de pierre.",
+          "L'optio vous regarde de haut. Il voit la robe impériale. « Ah, dit-il. Donc voici l'officier que mes hommes ont salué à la porte. » Il ramasse votre casque impérial sur le sol et vous le remet sur la tête, de travers. « On salue un officier », dit-il, et il met ses hommes en ligne.",
+          "Un par un, les soldats s'avancent vers vous. Chacun se tient droit, claque des talons et salue. « Mon officier », dit chacun. Puis il recule, et le suivant arrive. Quand votre tête roule sur le côté, l'optio redresse le casque pour qu'ils puissent saluer correctement. Les Héritiers regardent à travers les barreaux de fer de la tour. Le dernier soldat salue, et l'optio salue aussi. « Rompez », dit-il. Puis il vous retire le casque et le lance au bout du couloir. Les soldats enferment de nouveau les Héritiers dans leurs cellules."
+        ],
+        "title": "Le salut",
+        "reason": "Les soldats impériaux se sont alignés pour vous saluer, à terre"
+      },
+      "zh": {
+        "background": [
+          "你是打倒过四位蛮神的冒险者。你戴着帝国的头盔，穿着帝国的长袍，走进了摩杜纳的一座帝国要塞。士兵们向你敬礼，没有人看你的脸。你在一座塔里找到了被关着的拂晓血盟伙伴们。为了让他们认出你，你摘下了头盔。看守他们的副官马上带着士兵扑过来。比格斯和魏吉在你身边战斗。你们得在警报响起之前打倒他们。你要是输了，伙伴们就还得被关着。"
+        ],
+        "defeat": [
+          "副官的士兵排成密密的一排，朝你们压过来。比格斯和魏吉被逼退了。你打倒了一个骑士，医护兵马上把他治好。副官冲到你面前。他的斧头打开你的武器，剑斗士的盾牌把你撞到墙上。你倒在石头地板上。",
+          "副官低头看着你，看见了那件帝国长袍。“啊，”他说，“原来是我的部下在门口敬过礼的那位长官。”他从地上捡起你的帝国头盔，歪歪地戴回你头上。“长官是要敬礼的，”他说，叫部下们排成一排。",
+          "士兵们一个接一个走到你面前。每个人都站得笔直，靴跟一碰，敬一个礼。“长官，”每个人都这样说。然后他退回去，下一个走上来。你的头歪向一边，副官就把头盔扶正，好让他们敬礼敬得标准。拂晓的伙伴们隔着塔里的铁栏杆看着。最后一个士兵敬完礼，副官也敬了一个礼。“解散，”他说。然后他摘下你的头盔，扔到走廊那头。士兵们把拂晓的伙伴们重新锁回牢房。"
+        ],
+        "title": "敬礼",
+        "reason": "帝国士兵排成一排，向倒在地上的你敬礼"
+      }
+    }
+  },
+  {
+    "battles": [
+      65643
+    ],
+    "note": "Moved from 107, corrected: Warrior of Light sheltered in Ishgard; the Blue Window, Sea of Clouds (Pre 1); imperial centurion, three hoplomachi, medicus of the VIth Legion; ally Alphinaud",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, sheltered in Ishgard. The archbishop has flown north over the Sea of Clouds, and you and Alphinaud are trying to find out where he went. On a floating island you see imperial soldiers holding a young Vanu Vanu, a native of these islands. The centurion leading them takes you for Ishgardians and wants you alive, so that he can learn where the archbishop is. If you lose, you and the young Vanu Vanu will be taken away."
+        ],
+        "defeat": [
+          "Three hoplomachi close in from both sides, and the centurion attacks from the front. You dodge the first sword, but a shield slams into you and throws you against a rock. The centurion's sword knocks your weapon over the edge of the island into the clouds. You fall on the grass.",
+          "The centurion looks at the young Vanu Vanu, who is covered in feathers, and then at you. “The natives fly,” he says. “Can an Ishgardian?” His soldiers laugh. Four of them pick you up by your arms and legs. They swing you back and forth, and then they throw you up into the air.",
+          "You fall, and they catch you. They throw you higher. You fall again, and they catch you again. “Not flying yet,” the centurion says. They throw you higher still, and this time they let you hit the ground before they pick you up. The soldiers take turns. Each time, you land a little closer to the edge of the island. Alphinaud shouts at them to stop. At last the centurion says, “She cannot fly,” and they drop you in the grass. They chain you, Alphinaud and the young Vanu Vanu together and march you away."
+        ],
+        "title": "Tossed in the Air",
+        "reason": "The soldiers tossed you into the air between them to see if you could fly"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。イシュガルドにかくまわれている。教皇は飛空艇でアバラシア雲海の北へ飛び去った。あなたとアルフィノは、彼がどこへ行ったのかを探している。ある浮島で、帝国の兵士たちが島の民であるバヌバヌ族の若者を捕らえているのを見つける。隊を率いるセンチュリオンはあなたたちをイシュガルド人だと思い、教皇の居場所を聞き出すために、生け捕りにしようとする。負ければ、あなたたちもバヌバヌ族の若者も連れ去られる。"
+        ],
+        "defeat": [
+          "三人のホプロマクスが両側から囲み、センチュリオンが正面から攻めてくる。あなたは最初の剣をよけるが、盾がぶつかってきて、あなたは岩に叩きつけられる。センチュリオンの剣があなたの武器を弾き、浮島のふちから雲の中へ落とす。あなたは草の上に倒れる。",
+          "センチュリオンは、羽毛におおわれた若いバヌバヌ族を見て、それからあなたを見る。「原住民は飛べる。イシュガルド人はどうかな？」兵士たちが笑う。四人の兵士があなたの両腕と両足を持ち上げる。前後に揺らしてから、あなたを宙に放り投げる。",
+          "あなたは落ち、兵士たちが受け止める。彼らはもっと高く投げる。あなたはまた落ち、また受け止められる。「まだ飛ばないな」とセンチュリオンが言う。さらに高く投げ、今度は地面にぶつかるまで受け止めない。兵士たちは交代で投げる。投げられるたびに、あなたは浮島のふちに少しずつ近いところに落ちる。アルフィノがやめろと叫ぶ。最後にセンチュリオンが「飛べないようだな」と言い、兵士たちはあなたを草の上に落とす。彼らはあなたとアルフィノと若いバヌバヌ族を鎖でつなぎ、連行していく。"
+        ],
+        "title": "宙に投げられて",
+        "reason": "帝国兵たちは、飛べるかどうか見ようとあなたを宙に放り投げた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und lebst geschützt in Ishgard. Der Erzbischof ist mit einem Luftschiff über das Abalathische Wolkenmeer nach Norden geflogen, und du und Alphinaud versucht herauszufinden, wohin. Auf einer schwebenden Insel seht ihr kaiserliche Soldaten, die einen jungen Vanu Vanu festhalten, einen Einheimischen dieser Inseln. Der Centurio, der sie anführt, hält euch für Ishgarder, will euch lebend fangen und von euch erfahren, wo der Erzbischof ist. Wenn du verlierst, werdet ihr und der junge Vanu Vanu weggebracht."
+        ],
+        "defeat": [
+          "Drei Hoplomachi umzingeln dich von beiden Seiten, und der Centurio greift von vorn an. Du weichst dem ersten Hieb aus, aber ein Schild prallt auf dich und schleudert dich gegen einen Felsen. Die Klinge des Centurio schlägt dir die Waffe über den Rand der Insel in die Wolken. Du fällst ins Gras.",
+          "Der Centurio sieht den jungen Vanu Vanu an, der voller Federn ist, und dann dich. „Die Eingeborenen fliegen“, sagt er. „Kann eine Ishgarderin das auch?“ Seine Soldaten lachen. Vier von ihnen heben dich an Armen und Beinen hoch. Sie schwingen dich hin und her, und dann werfen sie dich in die Luft.",
+          "Du fällst, und sie fangen dich auf. Sie werfen dich höher. Du fällst wieder, und sie fangen dich wieder. „Fliegt noch nicht“, sagt der Centurio. Sie werfen dich noch höher, und diesmal lassen sie dich auf den Boden schlagen, bevor sie dich aufheben. Die Soldaten wechseln sich ab. Jedes Mal landest du ein Stück näher am Rand der Insel. Alphinaud ruft, sie sollen aufhören. Zuletzt sagt der Centurio: „Sie kann nicht fliegen“, und sie lassen dich ins Gras fallen. Sie ketten dich, Alphinaud und den jungen Vanu Vanu zusammen und führen euch ab."
+        ],
+        "title": "In die Luft geworfen",
+        "reason": "Die Soldaten warfen dich in die Luft, um zu sehen, ob du fliegen kannst"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, sous la protection d'Ishgard. L'archevêque s'est envolé vers le nord au-dessus de l'Écume des cieux d'Abalathia dans un aéronef, et Alphinaud et vous cherchez où il est allé. Sur une île flottante, vous voyez des soldats impériaux qui retiennent un jeune Vanu Vanu, un habitant de ces îles. Le centurion qui les commande vous prend pour des Ishgardais, veut vous prendre vivants et apprendre de vous où se trouve l'archevêque. Si vous perdez, vous et le jeune Vanu Vanu serez emmenés."
+        ],
+        "defeat": [
+          "Trois hoplomachi vous encerclent des deux côtés, et le centurion attaque de face. Vous esquivez la première lame, mais un bouclier vous heurte et vous projette contre un rocher. La lame du centurion envoie votre arme par-dessus le bord de l'île, dans les nuages. Vous tombez dans l'herbe.",
+          "Le centurion regarde le jeune Vanu Vanu, couvert de plumes, puis vous. « Les indigènes volent, dit-il. Et une Ishgardaise ? » Ses soldats rient. Quatre d'entre eux vous soulèvent par les bras et les jambes. Ils vous balancent d'avant en arrière, puis ils vous lancent en l'air.",
+          "Vous retombez, et ils vous rattrapent. Ils vous lancent plus haut. Vous retombez, et ils vous rattrapent encore. « Elle ne vole pas encore », dit le centurion. Ils vous lancent encore plus haut, et cette fois, ils vous laissent toucher le sol avant de vous ramasser. Les soldats se relaient. Chaque fois, vous retombez un peu plus près du bord de l'île. Alphinaud leur crie d'arrêter. À la fin, le centurion dit : « Elle ne sait pas voler », et ils vous laissent tomber dans l'herbe. Ils enchaînent ensemble vous, Alphinaud et le jeune Vanu Vanu, et vous emmènent."
+        ],
+        "title": "Jetée en l’air",
+        "reason": "Les soldats vous ont jetée en l’air pour voir si vous saviez voler"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，在伊修加德避难。教皇乘飞空艇往阿巴拉提亚云海的北边飞去了，你和阿尔菲诺正在打听他去了哪里。你们在一座浮岛上看见帝国士兵抓住了一个年轻的瓦努族人，他是这些岛上的原住民。带队的百夫长把你们当成伊修加德人，要抓活的，好问出教皇在哪里。你要是输了，你们和那个瓦努族人都会被带走。"
+        ],
+        "defeat": [
+          "三个剑斗士从两边围过来，百夫长从正面进攻。你躲开了第一剑，可是一面盾牌撞上来，把你撞到一块岩石上。百夫长的剑把你的武器打飞，越过浮岛的边缘掉进了云里。你倒在草地上。",
+          "百夫长看了看那个浑身羽毛的年轻瓦努族人，又看了看你。“原住民会飞，”他说，“伊修加德人会不会呢？”他的士兵们笑了。四个士兵抓住你的胳膊和腿，把你抬起来，前后荡了几下，然后把你抛到空中。",
+          "你掉下来，他们接住。他们把你抛得更高。你又掉下来，他们又接住。“还没飞起来，”百夫长说。他们把你抛得再高一些，这一次等你摔在地上才把你捡起来。士兵们轮流抛你。每一次，你都落得离浮岛边缘更近一点。阿尔菲诺大喊着叫他们住手。最后百夫长说：“她不会飞，”他们就把你丢在草地上。他们用铁链把你、阿尔菲诺和年轻的瓦努族人锁在一起，押着你们走了。"
+        ],
+        "title": "被抛来抛去",
+        "reason": "帝国士兵把你抛到空中，看你会不会飞"
+      }
+    }
+  }
+]

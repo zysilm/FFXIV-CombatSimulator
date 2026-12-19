@@ -99,7 +99,9 @@ Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.Ordin
 // Earlier fights of a main entry (quest battle or solo duty): own keys, and a scene of their own at most;
 // the main entries' own links stand.
 Check(PreBattle.All.Select(p => p.Key).SequenceEqual(new uint[] { 65691, 131227, 196763, 262299, 65727, 131263,
-    2147554225, 2147619761, 2147685297, 2147750833, 2147554210, 2147554228, 2147619764, 65686, 131222, 65696, 65597, 65572, 65717 }));
+    2147554225, 2147619761, 2147685297, 2147750833, 2147816369, 2147881905, 2147947441, 2148012977, 2148078513,
+    2147554210, 2147554228, 2147619764, 65686, 131222, 65696, 65597, 65572, 65717,
+    65548, 65574, 65601, 65643, 65703, 2147554192, 2147619728, 2147554249 }));
 foreach (var pre in PreBattle.All)
 {
     Check(pre.Key == pre.Battle + pre.Number * 65536 && (pre.Battle >= 0x80000000u) == (pre.Key >= 0x80000000u));
@@ -117,10 +119,20 @@ Check(allKeys.Distinct().Count() == allKeys.Length);
 Check(QuestRosterMap.Profiles.Select(p => (p.Battle, p.Cut)).Distinct().Count() == QuestRosterMap.Profiles.Length);
 Check(QuestRosterMap.Mains.All(m => PreBattle.Find(m.Battle) == null && PreBattle.QuestBattleOf(m.Battle) == m.Battle));
 // A Pre of a solo duty: the duty's key plus the number, the duty's own roster as main.
-var fadedMemories = PreBattle.Find((0x80000000u | 5041) + (2u << 16))!;
+var fadedMemories = PreBattle.Find((0x80000000u | 5041) + (3u << 16))!;
 Check(fadedMemories is { Battle: 0x80000000u | 5041, Cut: 0 } && fadedMemories.Main == FieldBattle.Find(0x80000000u | 5041)!.Roster &&
-    fadedMemories.Roster.Title == "Faded Memories - Pre 2: Crystal Braves" && PreBattle.QuestBattleOf(fadedMemories.Key) == (0x80000000u | 5041));
-Check(PreBattle.All.Count(p => p.Battle == (0x80000000u | 5041)) == 4 && PreBattle.All.Single(p => p.Battle == (0x80000000u | 5026)).Allies.Length == 0);
+    fadedMemories.Roster.Title == "Faded Memories - Pre 3: Crystal Braves" && PreBattle.QuestBattleOf(fadedMemories.Key) == (0x80000000u | 5041));
+Check(PreBattle.All.Count(p => p.Battle == (0x80000000u | 5041)) == 9 && PreBattle.All.Single(p => p.Battle == (0x80000000u | 5026)).Allies.Length == 0);
+// The stages of Faded Memories follow the duty's order; the texts of the old numbers moved with them.
+Check(PreBattle.All.Where(p => p.Battle == (0x80000000u | 5041)).Select(p => p.Number).SequenceEqual(Enumerable.Range(1, 9).Select(n => (uint)n)) &&
+    PreBattle.Find(2147881905)!.Who == "Nidhogg" && PreBattle.Find(2147619761)!.Who == "Gaius and tribunes");
+// Quest battles whose earlier fight took the old content: the Pre starts at the old scene, the main entry at the next.
+foreach (var (battle, pre, next) in new (uint, uint, uint)[] { (12, 58, 59), (38, 194, 195), (65, 258, 259) })
+    Check(PreBattle.Find(battle + 65536) is { Cut: var cut } && cut == pre && QuestRosterMap.Resolve(battle, next) != null &&
+        QuestRosterMap.Resolve(battle, pre) == null && QuestMapAnchors.Landing(battle) != null);
+Check(PreBattle.Find(12 + 65536)!.Music == PreBattle.NormalTrack && PreBattle.Find(38 + 65536)!.Music == PreBattle.NormalTrack);
+Check(QuestRosterMap.Resolve(5008 | 0x80000000u, 0) is { Enemies: [{ BaseId: 6970 }, ..] } && QuestMapAnchors.Landing(107) != null &&
+    QuestRosterMap.Resolve(107, 0) is { Enemies: [{ BaseId: 4151 }, ..] });
 // A Pre with a scene of its own: the journal scene starts it, the next scene starts the quest battle.
 Check(PreBattle.Find(36 + 65536) is { Cut: 208, Music: PreBattle.NormalTrack } feint && feint.Roster.Title == "Feint and Strike - Pre 1: Baenryss");
 Check(PreBattle.Find(181 + 65536) is { Cut: 1676 });

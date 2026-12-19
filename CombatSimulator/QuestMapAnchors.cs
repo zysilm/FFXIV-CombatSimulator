@@ -15,11 +15,17 @@ internal static class QuestMapAnchors
     // the map and checks it): the main entry's own enemies, found in the battle script.
     internal static Vector3? Landing(uint battle) => battle switch
     {
+        12 => new(-315.62f, 21f, 177.08f),
         36 => new(655.08f, 9f, 513.62f),
+        38 => new(276f, -19f, -121f),
+        65 => new(-487.27f, -3.22f, -262.95f),
         61 => new(-897.77f, 228.5f, -2.85f),
+        107 => new(-706f, -36f, 5f),
         111 => new(456f, 157.4f, -548f),
         150 => new(4f, -292f, -100f),
         160 => new(-199.09f, 40.97f, 183.32f),
+        // Naadam: the anchor's own point scores 29 of 36; this one, a metre away, 31.
+        0x80000000u | 5008 => new(491f, 39f, -453.1f),
         _ => null
     };
 

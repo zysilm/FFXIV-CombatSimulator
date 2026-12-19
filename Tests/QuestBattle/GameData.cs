@@ -98,7 +98,7 @@ internal static class GameData
         var changed = new uint[] { 64, 104, 106, 110, 111, 181 };
         var mains = PreBattle.All.Select(p => p.Main).Distinct().Concat(QuestRosterMap.All.Where(r => changed.Contains(r.Battle))).ToArray();
         // The main entry's music, where a main is fixed by the catalogue (everything else must only play something).
-        var mainMusic = new Dictionary<uint, uint> { [155] = 207, [191] = 173, [36] = 94, [160] = 406 };
+        var mainMusic = new Dictionary<uint, uint> { [155] = 207, [191] = 173, [36] = 94, [160] = 406, [12] = 94, [38] = 94 };
         foreach (var roster in mains.Concat(PreBattle.All.Select(p => p.Roster)))
         {
             foreach (var actor in roster.Enemies.Concat(roster.Allies)) Actor(roster, actor);
@@ -149,7 +149,7 @@ internal static class GameData
         }
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
-        Check(kinds["Quest battle"].SequenceEqual(new[] { 154, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 14, 0, 41, 0 }) &&
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 159, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 22, 0, 41, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
 
