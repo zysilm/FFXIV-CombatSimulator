@@ -136,6 +136,8 @@ internal static class GameData
                     climate == CombatSimulator.Effects.SceneClimate.Resolve(main, territories.GetRow(zone), territories), $"{roster.Title}: climate {climate}");
             }
 #if VNAVMESH
+            // The earlier fights of duties are checked on collision floor or navmesh below (a cached layout may lack the arena).
+            if (DutyBattle.Find(main) != null) continue;
             var at = field ?? duty!;
             var (meshes, standing, score) = Landing.Probe(territories.GetRow(at.Zone).Bg.ExtractText(), at.Position);
             Check(meshes > 0 && standing == meshes && score >= 30, $"{roster.Title}: landing ({standing}/{meshes} meshes, score {score}/36)");
@@ -147,9 +149,17 @@ internal static class GameData
         var missing = new uint[] { 62, 158, 159, 178, 186, 192, 158 + 65536 }
             .Concat(new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 }.Select(i => 0x80000000u | i))
             .Concat(new uint[] { 0x80000000u | 5001, 0x80000000u | 5075 }.Select(i => i + 65536))
-            .Concat(PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null).Select(p => p.Key)).ToArray();
+            .ToArray();
         Check(missing.All(k => QuestRosterMap.Resolve(k, 0) != null), "a battle of the missing-quest list is not in the catalogue");
         CollisionLanding.CheckAll(game, missing, Map, Check);
+        // The earlier fights of duties: collision floor, or the cached navmesh where the collision files lack the arena.
+        var dutyPreKeys = PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null).Select(p => p.Key).ToArray();
+        Check(dutyPreKeys.All(k => QuestRosterMap.Resolve(k, 0) != null), "an earlier fight of a duty is not in the catalogue");
+#if VNAVMESH
+        CollisionLanding.CheckEither(game, dutyPreKeys, Map, (bg, p) => Landing.Probe(bg, p) is var (meshes, standing, score) && meshes > 0 && standing == meshes && score >= 30, Check);
+#else
+        CollisionLanding.CheckEither(game, dutyPreKeys, Map, (_, _) => false, Check);
+#endif
         // The disciple, role and side quest battles stand on collision floor the same way.
         var listed = new uint[] { 13, 19, 50, 54, 83, 153, 154, 156, 161, 164, 165, 166, 169, 170, 176, 182, 183, 187, 189, 190, 193, 194, 196 }
             .Concat(new uint[] { 5007, 5012, 5014, 5016, 5018, 5019, 5020, 5027, 5029, 5030, 5033, 5034, 5036, 5066, 5078, 5082 }.Select(i => 0x80000000u | i)).ToArray();
@@ -177,8 +187,8 @@ internal static class GameData
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
         Check(kinds["Quest battle"].SequenceEqual(new[] { 185, 0, 20, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 25, 0, 68, 0 }) &&
-            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307 + 2 /* the two earlier fights of Paglth'an Boss 2 */, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
-            kinds["Raid"].SequenceEqual(new[] { 0, 0, 96 + 19 + 22, 0 }), "map kind counts");
+            kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307 + 2 /* the two earlier fights of Paglth'an Boss 2 */ + 4, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104 + 18, 0 }) &&
+            kinds["Raid"].SequenceEqual(new[] { 0, 0, 96 + 19 + 22 + 15, 0 }), "map kind counts");
         Check(kinds["Masked Carnivale"].SequenceEqual(new[] { 0, 0, FieldDuties.Stages, 0 }) && kinds["Save the Queen"].SequenceEqual(new[] { 0, 0, FieldDuties.Queen, 0 }) &&
             kinds["Variant Dungeon"].SequenceEqual(new[] { 0, 0, FieldDuties.Variants + FieldDuties.VariantRooms, 0 }), "map kind counts of the field duties");
 

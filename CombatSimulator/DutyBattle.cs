@@ -372,7 +372,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         new(20055, 7559, 778, 7396261, 1785, "Castrum Fluminis",
             [new(8720, 7225, "Tsukuyomi", true)]),
         new(20059, 7560, 806, 7693606, 1851, "Kugane Ohashi",
-            [new(9725, 7570, "Yojimbo", true)]),
+            [new(9728, 7573, "Gilgamesh", true)]),
         new(20053, 7561, 761, 7396227, 1783, "the Great Hunt",
             [new(8489, 7221, "Rathalos", true)]),
         new(20051, 7562, 746, 7239033, 1733, "the Jade Stoa",
@@ -587,7 +587,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(5381, 3376, "Quickthinx Allthoughts", true)]),
         // Level 6211085 score 36; bosses: boss name id
         new(30033, 7460, 523, 6211085, 1129, "Alexander - The Burden of the Son",
-            [new(5413, 4707, "Onslaughter", true)]),
+            [new(5425, 4708, "Brute Justice", true)]),
         // Level 6446122 moved to floor, score 34; bosses: boss name id
         new(30039, 7461, 580, 0, 1282, "Alexander - The Eyes of the Creator",
             [new(6105, 5170, "Refurbisher 0", true)], new Vector3(10.23f, -250.25f, -249.86f)),
@@ -644,7 +644,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
             [new(9329, 7695, "Omega", true)]),
         // Level 7848804 score 36; bosses: boss name id
         new(30072, 7541, 801, 7848804, 1841, "Alphascape V4.0",
-            [new(9340, 7635, "Omega", true)]),
+            [new(9340, 7635, "Omega", true), new(9339, 7633, "Omega-M", true)]),
         // Level 8144740 score 36; bosses: named by hand
         new(30087, 7601, 882, 8144740, 2217, "the Copied Factory",
             [new(11380, 9153, "9S-operated walking fortress", true)]),
@@ -1130,10 +1130,10 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // the Great Gubal Library
         Room(31, 1, new(-9.93f, 0f, 0.12f), [new(3714, 3923, "demon tome", true)]),
         Room(31, 2, new(177.79f, -8f, 40.95f), [new(3715, 3925, "Byblos", true)]),
-        // the Aetherochemical Research Facility (Lahabrea has no catalogued model; Igeyorhm alone)
+        // the Aetherochemical Research Facility (Boss 3: Igeyorhm and Lahabrea, who merge into Ascian prime)
         Room(38, 1, new(-124.08f, 395.21f, -295.61f), [new(3735, 3818, "Regula van Hydrus", true)]),
         Room(38, 2, new(241.67f, 225.25f, 272.19f), [new(3738, 3821, "Harmachis", true)]),
-        Room(38, 3, new(230f, -96.25f, -168.42f), [new(15779, 3822, "Igeyorhm", true)]),
+        Room(38, 3, new(230f, -96.25f, -168.42f), [new(15779, 3822, "Igeyorhm", true), new(15780, 2143, "Lahabrea", true)]),
         // Neverreap
         Room(33, 1, new(55.78f, 38.25f, 221.03f), [new(3947, 3726, "Nunyenunc", true)]),
         Room(33, 2, new(172.04f, 64.13f, -10.5f), [new(3970, 3734, "Canu Vanu", true)]),

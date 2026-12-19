@@ -121,7 +121,18 @@ foreach (var pre in PreBattle.All)
 // Earlier fights of duties: stable keys (never renumber), room and Pre number both readable, the main entry's own key unchanged,
 // and no Pre of one room can be a key of another room, a final boss or a Pre of another duty.
 var dutyPres = PreBattle.All.Where(p => DutyBattle.Find(p.Battle) != null).ToArray();
-Check(dutyPres.Select(p => p.Key).SequenceEqual(new uint[] { 2164392013, 2181169229 }));
+// How many earlier fights each duty (instance, room) has; the numbers run 1, 2, ... (checked below), the keys are main key + Number << 24.
+var preCounts = new Dictionary<(uint Instance, uint Room), int>
+{
+    [(77, 2)] = 2, [(21, 0)] = 1, [(40, 0)] = 1, [(43, 0)] = 1, [(45, 0)] = 1,
+    [(20013, 0)] = 3, [(20048, 0)] = 1, [(20055, 0)] = 3, [(20062, 0)] = 1, [(20041, 0)] = 1, [(20079, 0)] = 1, [(20033, 0)] = 2, [(20108, 0)] = 1,
+    [(20036, 0)] = 1, [(20067, 0)] = 3, [(20059, 0)] = 1,
+    [(30006, 0)] = 1, [(30010, 0)] = 1, [(30019, 0)] = 1, [(30021, 0)] = 1, [(30031, 0)] = 3, [(30033, 0)] = 3, [(30070, 0)] = 1, [(30077, 0)] = 1,
+    [(30047, 0)] = 1, [(30105, 0)] = 1, [(30163, 0)] = 1,
+};
+Check(dutyPres.Length == preCounts.Values.Sum() && dutyPres.Length == 39 && dutyPres.GroupBy(p => p.Battle).ToDictionary(g => g.Key, g => g.Count())
+    .OrderBy(k => k.Key).SequenceEqual(preCounts.ToDictionary(k => DutyBattle.KeyOf(k.Key.Instance, k.Key.Room), k => k.Value).OrderBy(k => k.Key)));
+Check(dutyPres.Select(p => p.Key).Take(2).SequenceEqual(new uint[] { 2164392013, 2181169229 }) && dutyPres.Select(p => p.Key).Distinct().Count() == dutyPres.Length);
 Check(DutyBattle.KeyOf(77, 2) == 2147614797 && DutyBattle.Find(2147614797)!.Roster.Title == "Paglth'an - Boss 2: magitek core");
 Check(dutyPres.All(p => p.Number is >= 1 and <= 127 && ((p.Key >> 24) & 0x7F) == p.Number && (p.Key & 0xFFFFFF) == (p.Battle & 0xFFFFFF) &&
     DutyBattle.Find(p.Key) == null && !DutyBattle.All.Concat(DutyBattle.Intermediate).Any(d => d.Key == p.Key)));
