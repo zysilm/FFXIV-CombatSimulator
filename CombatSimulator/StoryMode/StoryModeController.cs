@@ -78,13 +78,13 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
     // In the vote popup and in the confirmation popup.
     private void DrawVote()
     {
-        ImGui.TextUnformatted("Should story mode be removed?");
+        ImGui.TextUnformatted("Should story mode stay?");
         var now = vote.Now();
         if (now == StoryVote.State.Done) { ImGui.TextDisabled("Thanks for voting."); return; }
         ImGui.BeginDisabled(now == StoryVote.State.Sending);
-        if (ImGui.Button("Yes, remove it")) vote.Send(remove: true);
+        if (ImGui.Button("Yes, keep it")) vote.Send(remove: false);
         ImGui.SameLine();
-        if (ImGui.Button("No, keep it")) vote.Send(remove: false);
+        if (ImGui.Button("No, remove it")) vote.Send(remove: true);
         ImGui.EndDisabled();
         ImGui.TextDisabled(now switch
         {
