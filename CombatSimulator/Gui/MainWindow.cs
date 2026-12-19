@@ -2372,6 +2372,11 @@ public partial class MainWindow : IDisposable
         (120f, 0.18f, 0.3f),
     };
 
+    // The "Ground contact detection" choices and their names, which differ from the library's.
+    private static readonly GroundContactMode[] GroundContactOrder =
+        { GroundContactMode.Relaxed, GroundContactMode.Standard, GroundContactMode.SlopesOnly, GroundContactMode.Disabled };
+    private static readonly string[] GroundContactLabels = { "Standard", "Enhanced", "Only on slopes", "Disabled" };
+
     private static readonly string[] OthersSkillEffectLabels = { "All", "Limited", "None" };
 
     private void DrawSoundSection()
@@ -2419,8 +2424,9 @@ public partial class MainWindow : IDisposable
                     config.Save();
                 }
                 HelpMarker("Applies to allies and enemies, including attacks that hit you.\n" +
-                           "Limited allows one particle every half-second within 20 m of the camera.\n" +
-                           "None hides their skill particles. Your own effects remain on.");
+                           "Limited: auto-attacks and skills that hit you always show. Of all other skills, up to 4 at once, " +
+                           "within 20 m of the camera, near ones preferred. An area skill shows its impact on one target.\n" +
+                           "None hides them all. Your own effects remain on.");
             }
 
             var spark = config.EnableHitVfx || config.EnableHitSparkVfx;
@@ -3282,6 +3288,22 @@ public partial class MainWindow : IDisposable
                     ImGui.TextUnformatted("Activation Delay (s)");
                     HelpMarker("Seconds after death before ragdoll physics take over.");
                     DrawRagdollNowKeptHint();
+                }
+                else
+                {
+                    var contact = Math.Max(0, Array.IndexOf(GroundContactOrder, GroundContact.ClampMode(config.GroundContactDetection)));
+                    ImGui.SetNextItemWidth(360);
+                    if (ImGui.Combo("Ground contact detection##ragdoll", ref contact, GroundContactLabels, GroundContactLabels.Length))
+                    {
+                        config.GroundContactDetection = (int)GroundContactOrder[contact];
+                        config.Save();
+                    }
+                    HelpMarker("Starts physics early when the falling body reaches the ground or another body, so it does not sink in.\n" +
+                               "Standard: on slopes, and on flat ground only when the head or chest has sunk more than 5 cm into it.\n" +
+                               "Enhanced: as soon as the body reaches the ground, flat or sloped.\n" +
+                               "Only on slopes: on flat ground the death animation plays on.\n" +
+                               "Disabled: never starts early.\n" +
+                               "Falling onto another body works the same in all but Disabled.");
                 }
 
                 var guidance = Math.Max(0, Array.IndexOf(RagdollDeathGuidances.DropdownOrder, config.RagdollDeathGuidance));

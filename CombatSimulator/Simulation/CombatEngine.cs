@@ -327,6 +327,14 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         }
     }
 
+    /// <summary>The effects of an enemy's skill the player guarded: it struck nobody, so no hit asks for them.</summary>
+    internal void PlayGuardedSkillVfx(SimulatedEntityState source, uint actionId, bool suppressCastVfx)
+    {
+        if (actionDataProvider.GetActionData(actionId) is { } data)
+            animationController.PlayActionVfx(BuildActionEffectRequest(source, HitSettlement.CloneActionData(data),
+                [new(State.PlayerState, new DamageResult())], suppressCastVfx));
+    }
+
     private ushort playerCaptiveLoop;
 
     /// <summary>One of the player's side has been taken captive.</summary>

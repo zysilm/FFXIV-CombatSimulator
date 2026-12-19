@@ -87,6 +87,34 @@ internal static class GameData
                 { TaskMap: true } duty && duty.Zone == field.EventZone, $"{field.Roster.Title}: event map");
         }
 
+        // Earlier fights of a quest battle: the quest battle's maps, own place, music and characters.
+        var bgms = game.GetExcelSheet<BGM>()!;
+        var situations = game.GetExcelSheet<BGMSituation>()!;
+        var instances = game.GetExcelSheet<InstanceContent>()!;
+        uint Song(uint battle, uint zone) => CombatSimulator.Effects.BattleMusicSelection.Choose(battle, territories.GetRow(zone), territories,
+            i => bgms.GetRowOrDefault(i), i => situations.GetRowOrDefault(i), i => instances.GetRowOrDefault(i));
+        var mains = PreBattle.All.Select(p => p.Main).Distinct().ToArray();
+        foreach (var roster in mains.Concat(PreBattle.All.Select(p => p.Roster)))
+        {
+            foreach (var actor in roster.Enemies.Concat(roster.Allies)) Actor(roster, actor);
+            var main = PreBattle.QuestBattleOf(roster.Battle);
+            var (field, duty) = QuestMap.ResolveBoth(roster.Battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
+            Check((field?.Zone, duty?.Zone) == (main == 155 ? (635u, 659u) : (820u, 863u)) && field!.Position == duty!.Position, $"{roster.Title}: maps");
+            if (PreBattle.Find(roster.Battle) is { } pre) Check(field!.Position == pre.Point, $"{roster.Title}: place");
+            Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == battles.GetRow(main).Quest.RowId, $"{roster.Title}: quest lookup");
+            foreach (var zone in new[] { field!.Zone, duty!.Zone })
+            {
+                Check(Song(roster.Battle, zone) == (main == 155 ? 207u : roster.Battle == 131263 ? 206u : 173u), $"{roster.Title}: music {Song(roster.Battle, zone)}");
+                Check(CombatSimulator.Effects.SceneClimate.Resolve(roster.Battle, territories.GetRow(zone), territories) is var climate && climate != default &&
+                    climate == CombatSimulator.Effects.SceneClimate.Resolve(main, territories.GetRow(zone), territories), $"{roster.Title}: climate {climate}");
+            }
+#if VNAVMESH
+            var (meshes, standing, score) = Landing.Probe(territories.GetRow(field.Zone).Bg.ExtractText(), field.Position);
+            Check(meshes > 0 && standing == meshes && score >= 30, $"{roster.Title}: landing ({standing}/{meshes} meshes, score {score}/36)");
+            Console.WriteLine($"  {roster.Battle} {roster.Title}: {field.Position} {standing}/{meshes} meshes, {score}/36");
+#endif
+        }
+
         // Fight Only offers a normal and an event map. Count what each entry can use.
         var kinds = new Dictionary<string, int[]>();
         foreach (var roster in QuestRosterMap.Profiles)
@@ -107,7 +135,7 @@ internal static class GameData
         }
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
-        Check(kinds["Quest battle"].SequenceEqual(new[] { 144, 0, 14, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 9, 0, 39, 0 }) &&
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 150, 0, 14, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 9, 0, 39, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
 
@@ -197,6 +225,14 @@ internal static class GameData
                 Check(japanese.HasActor(actor) && name.Length > 0, $"{roster.Title}: {actor.Name} has no Japanese name");
             }
         }
+        // Earlier fights: the quest battle's shown title, then the label (English) or the lead enemies.
+        foreach (var shown in new[] { english, japanese })
+            foreach (var pre in PreBattle.All)
+            {
+                var title = shown.Title(pre.Roster);
+                Check(title == $"{shown.Title(pre.Main)} - Pre {pre.Number}: {(shown == english ? pre.Who : shown.Actors(pre.Enemies.Take(pre.Leads), " & "))}", title);
+                Console.WriteLine("  " + title);
+            }
         var room = DutyBattle.Intermediate[0].Roster;
         Console.WriteLine($"  Japanese: {japanese.Title(QuestRosterMap.All[0])} / {japanese.Title(room)} / {japanese.Actors(QuestRosterMap.All[0].Allies, ", ")}");
         Check(japanese.Title(room).Contains(" - Boss 1: ") && japanese.Title(room).StartsWith(japanese.Title(DutyBattle.All.Single(d => d.Instance == DutyBattle.Intermediate[0].Instance).Roster)),

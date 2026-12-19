@@ -73,6 +73,56 @@ internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, ui
     internal static FieldBattle? Find(uint key) => Array.Find(All, f => f.Roster.Battle == key);
 }
 
+// An earlier fight of a quest battle, listed before it as "<quest> - Pre N: <who>". It shares the quest
+// battle's maps, weather and music; only the place and the characters are its own. Key = QuestBattle row
+// + Number * 65536 (duties carry the high bit, so the two never meet). Cut is always zero: the journal
+// only leads to the quest battle itself. Who is the English label; other languages name the Leads.
+// Music is the QuestBattle script key of the fight's own track, null for the quest battle's.
+internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 Point,
+    QuestActor[] Enemies, QuestActor[] Allies, int Leads = 1, string? Music = null)
+{
+    internal uint Key => Battle + (Number << 16);
+    internal QuestRoster Main => Array.Find(QuestRosterMap.All, r => r.Battle == Battle)!;
+    internal QuestRoster Roster => new(Key, 0, $"{Main.Title} - Pre {Number}: {Who}", Enemies, Allies);
+
+    private static readonly QuestActor[] RhalgrAllies =
+        [new(7320, 4130, "Alphinaud"), new(7322, 5239, "Alisaie"), new(7324, 4740, "Pipin of the Steel Heart"), new(7323, 4846, "Krile")];
+
+    // Places: the duty's own trigger and start markers, moved onto open floor where a marker has none.
+    internal static readonly PreBattle[] All =
+    [
+        new(155, 1, "12th Legion", new(-34.37f, 18.53f, 134.46f),
+            [new(7326, 5948, "12th Legion secutor"), new(7327, 5949, "12th Legion signifer"), new(7327, 5949, "12th Legion signifer"),
+             new(7325, 5947, "12th Legion laquearius"), new(7325, 5947, "12th Legion laquearius")],
+            RhalgrAllies),
+        // The trigger centre (-18.51, 6.17, 71.31) hangs above a narrow passage; the floor opens 7 m west.
+        new(155, 2, "Reapers", new(-25.51f, 2.82f, 70.81f),
+            [new(7336, 5958, "12th Legion reaper"), new(7336, 5958, "12th Legion reaper"), new(7325, 5947, "12th Legion laquearius"),
+             new(7326, 5948, "12th Legion secutor"), new(7327, 5949, "12th Legion signifer"), new(7327, 5949, "12th Legion signifer")],
+            RhalgrAllies),
+        new(155, 3, "Ferae Domitae", new(49.34f, 0f, 5.47f),
+            [new(7333, 5955, "Ferae Domitae blade-wolf"), new(7334, 5956, "Ferae Domitae spear-wolf"),
+             new(7335, 5957, "Ferae Domitae bow-wolf"), new(7335, 5957, "Ferae Domitae bow-wolf"),
+             new(7325, 5947, "12th Legion laquearius"), new(7326, 5948, "12th Legion secutor")],
+            RhalgrAllies),
+        new(155, 4, "Fordola", new(85.27f, .48f, -66.32f),
+            [new(7331, 5953, "Fordola rem Lupis", true), new(7330, 5952, "Skulls mage"), new(7330, 5952, "Skulls mage"),
+             new(7328, 5950, "Skulls blade"), new(7329, 5951, "Skulls spear")],
+            RhalgrAllies),
+        new(191, 1, "Eulmoran soldiers", new(-.41f, -5.09f, -101.8f),
+            [new(10582, 8645, "Eulmoran soldier"), new(10598, 8645, "Eulmoran soldier"), new(10599, 8645, "Eulmoran soldier"),
+             new(10582, 8645, "Eulmoran soldier"), new(10598, 8645, "Eulmoran soldier")],
+            [new(10597, 5239, "Alisaie"), new(10592, 729, "Y'shtola"), new(10595, 1492, "Urianger")]),
+        new(191, 2, "red and blue jongleurs", new(-1.07f, 6f, -35.3f),
+            [new(10585, 8648, "red jongleur", true), new(10584, 8649, "blue jongleur", true)],
+            [new(10596, 4130, "Alphinaud")], Leads: 2, Music: "BGM_CALCO_BRINA_BATTLE"),
+    ];
+
+    internal static PreBattle? Find(uint key) => Array.Find(All, p => p.Key == key);
+    // The QuestBattle row behind a battle: a pre entry's own quest battle, anything else unchanged.
+    internal static uint QuestBattleOf(uint battle) => Find(battle)?.Battle ?? battle;
+}
+
 internal static class QuestRosterMap
 {
     // Compact encounters drawn from one phase of each duty. NameId 0 denotes an ENpc resident.
@@ -147,8 +197,8 @@ internal static class QuestRosterMap
             [new(3735, 3818, "Regula van Hydrus", true), new(4203, 4148, "imperial centurion"), new(4204, 4147, "imperial medicus")],
             [new(3974, 4130, "Alphinaud"), new(3984, 1394, "Estinien Wyrmblood"), new(913, 729, "Y'shtola")]),
         new(155, 1394, "In Crimson It Began",
-            [new(6710, 5954, "Zenos yae Galvus", true), new(6499, 5580, "imperial secutor"), new(6500, 5581, "imperial signifer")],
-            [new(6755, 4130, "Alphinaud"), new(5455, 4740, "Pipin of the Steel Heart"), new(6090, 5239, "Alisaie")]),
+            [new(7332, 5954, "Zenos yae Galvus", true)],
+            []),
         new(163, 1431, "The Time between the Seconds",
             [new(7082, 6039, "Zenos yae Galvus", true)],
             [new(6492, 5574, "Yugiri Mistwalker")]),
@@ -156,7 +206,7 @@ internal static class QuestRosterMap
             [new(6633, 6141, "imperial centurion", true), new(6757, 6143, "imperial hastatus"), new(6496, 5577, "imperial hoplomachus"), new(4204, 4147, "imperial medicus")],
             [new(8624, 7054, "Tansui the Foxed"), new(8620, 4130, "Alphinaud"), new(6492, 5574, "Yugiri Mistwalker")]),
         new(191, 2041, "A Feast of Lies",
-            [new(10578, 8374, "Ran'jit", true), new(10579, 8373, "Eulmoran adjutant")],
+            [new(10586, 8374, "Ran'jit", true)],
             [new(10071, 8378, "Y'shtola"), new(6090, 5239, "Alisaie"), new(10596, 4130, "Alphinaud")]),
         new(180, 1741, "Return to the Rift",
             [new(7741, 5625, "level checker"), new(6825, 6263, "magna roader"), new(6825, 6263, "magna roader")],
@@ -335,7 +385,7 @@ internal static class QuestRosterMap
     ];
 
     internal static readonly QuestRoster[] Profiles = [.. All, .. DutyBattle.All.Select(d => d.Roster), .. FieldBattle.All.Select(f => f.Roster),
-        .. DutyBattle.Intermediate.Select(d => d.Roster), .. QuestBattleCatalog.Rosters];
+        .. DutyBattle.Intermediate.Select(d => d.Roster), .. QuestBattleCatalog.Rosters, .. PreBattle.All.Select(p => p.Roster)];
 
     internal static QuestRoster? Resolve(uint battle, uint cut)
         => Array.Find(Profiles, r => r.Battle == battle && r.Cut == cut);

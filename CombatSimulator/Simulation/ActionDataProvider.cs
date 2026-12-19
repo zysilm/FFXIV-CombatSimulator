@@ -100,6 +100,21 @@ public partial class ActionDataProvider
         return ActionIntent.Support; // buffs, heals, role utility, self-targeted, etc.
     }
 
+    /// <summary>Upper limits (and a cone angle the omen does not give) for a row a monster kit took in cut down to size.</summary>
+    public readonly record struct AreaFit(float MaxRadius, float MaxWidth, float? ConeAngleDeg);
+
+    private readonly Dictionary<uint, AreaFit> areaFits = new();
+
+    /// <summary>
+    /// Cut a row's area down for everyone who reads it: telegraph, hit test, markers, pricing. The donut hole keeps
+    /// its share of the radius. Survives <see cref="ClearCache"/>.
+    /// </summary>
+    public void FitArea(uint actionId, AreaFit fit)
+    {
+        areaFits[actionId] = fit;
+        cache.Remove(actionId);
+    }
+
     public ActionData? GetActionData(uint actionId)
     {
         if (cachedBasicPotency != config.LightAttackPotency)
@@ -110,6 +125,9 @@ public partial class ActionDataProvider
 
         if (cache.TryGetValue(actionId, out var cached))
             return cached;
+
+        if (MotionAction.Is(actionId))
+            return cache[actionId] = BuildMotionAction(actionId);
 
         var sheet = dataManager.GetExcelSheet<Action>();
         if (sheet == null)
@@ -162,16 +180,42 @@ public partial class ActionDataProvider
         // Overlay curated/authored geometry from Actions.json. Potency is deliberately not read
         // from the file anymore; the virtual action model owns damage and MP pricing globally.
         ApplyDatabaseOverride(actionId, data);
+        var fitted = areaFits.TryGetValue(actionId, out var fit);
+        if (fitted)
+        {
+            data.Radius = MathF.Min(data.Radius, fit.MaxRadius);
+            data.Width = MathF.Min(data.Width, fit.MaxWidth);
+        }
 
         // Area details the shape alone can't carry, as the game's ground marker draws them: the omen's cone
         // angle and donut hole, the rectangle's width.
         ResolveOmenDetails(action, data);
+        if (fitted && fit.ConeAngleDeg is { } coneAngle)
+            data.ConeAngleDeg = coneAngle;
 
         // Combat potency is not reliably exposed by the client sheets. Use the action-game
         // model for both MP price and damage potency after geometry overrides are applied.
         VirtualActionModel.Apply(data, config.LightAttackPotency);
 
         cache[actionId] = data;
+        return data;
+    }
+
+    /// <summary>A monster's own motion as a plain single-target melee weaponskill (<see cref="MotionAction"/>), priced like any other.</summary>
+    private ActionData BuildMotionAction(uint actionId)
+    {
+        var data = new ActionData
+        {
+            ActionId = actionId,
+            Name = "Special attack",
+            RecastTime = 2.5f,
+            Range = 3f,
+            CastType = 1,
+            CanTargetHostile = true,
+            IsPlayerAction = false,
+            AnimationEndTimelineId = MotionAction.TimelineOf(actionId),
+        };
+        VirtualActionModel.Apply(data, config.LightAttackPotency);
         return data;
     }
 

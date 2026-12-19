@@ -1,0 +1,410 @@
+[
+  {
+    "battles": [
+      65691
+    ],
+    "note": "Warrior of Light; Rhalgr's Reach; 12th Legion secutores, signifers, laquearii round up wounded Resistance fighters; allies Alphinaud, Alisaie (Pipin named)",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, famous across Eorzea, and you fight beside the Ala Mhigan Resistance against the Garlean Empire. While you were scouting with Pipin, a Resistance commander, the Empire attacked the Resistance's hidden base, Rhalgr's Reach. You run back with Alphinaud and Alisaie and find fallen fighters everywhere. In one corner, soldiers of the 12th Legion, secutores, signifers and laquearii, are gathering the wounded who have surrendered. You attack to free them. If you lose, you will be counted among their prisoners."
+        ],
+        "defeat": [
+          "The legion soldiers fight in a tight line. A secutor knocks your weapon aside, and a laquearius throws a rope around your arms. The others drive Alphinaud and Alisaie back. You are pulled down onto the stones, among the wounded you came to free.",
+          "The laquearii tie your wrists with the same rope they used on the wounded and fasten you to the line along the wall. A signifer walks down the line with a tablet and counts the prisoners aloud. He stops in front of you. He does not know your face. “Wounded, number thirty-eight,” he says, and writes it down.",
+          "A secutor puts your weapon on the pile with the weapons of the wounded. The man next to you has a bandage around his head. He asks you which wound you have. You tell him you have none and that you came to free him. He laughs until he coughs. The soldiers order the line to sit still and be quiet. The cart for the prisoners arrives soon, and the line will be loaded onto it in the order of the numbers."
+        ],
+        "title": "Number Thirty-Eight",
+        "reason": "The 12th Legion tied you in with the wounded and counted you as one"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。エオルゼアに名の知れた英雄で、ガレマール帝国と戦うアラミゴ解放軍に力を貸している。解放軍の指揮官ピピンと偵察に出ている間に、帝国軍が解放軍の隠れた本拠地ラールガーズリーチを攻めた。あなたはアルフィノとアリゼーと共に駆け戻り、あちこちに倒れた戦士たちを見つける。片隅では、第XII軍団の兵士たち、セクトールやシグニフェルやラクエリウスが、降伏した負傷者を集めている。あなたは彼らを助けるために戦う。負ければ、あなたも捕虜の一人に数えられる。"
+        ],
+        "defeat": [
+          "帝国兵たちは隙のない列で戦う。セクトールがあなたの武器をはじき、ラクエリウスがあなたの腕に縄を投げて巻きつける。アルフィノとアリゼーは、ほかの兵に押し戻される。あなたは、助けに来たはずの負傷者たちの間の石畳に引き倒される。",
+          "ラクエリウスたちは、負傷者に使ったのと同じ縄であなたの手首を縛り、壁ぎわに並んだ列につなぐ。シグニフェルが板を持って列に沿って歩き、捕虜の数を声に出して数える。彼はあなたの前で足を止める。あなたの顔を知らない。「負傷者、三十八番」と言って、板に書きつける。",
+          "セクトールが、あなたの武器を負傷者たちの武器の山に置く。隣の男は頭に包帯を巻いている。彼はあなたに、どこを怪我したのかと尋ねる。あなたは、怪我はない、彼を助けに来たのだと答える。男は咳きこむまで笑う。兵士たちが、静かに座っていろと列に命じる。捕虜を運ぶ荷車はもうすぐ来る。来たら、列は番号の順に荷台へ乗せられる。"
+        ],
+        "title": "三十八番",
+        "reason": "第XII軍団はあなたを負傷者の列につなぎ、ただの負傷者として数えた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, in ganz Eorzea berühmt, und kämpfst an der Seite des Widerstands von Ala Mhigo gegen das Garleische Kaiserreich. Während du mit Pipin, einem Anführer des Widerstands, auf Erkundung warst, hat das Kaiserreich das geheime Lager des Widerstands angegriffen, Rhalgrs Wacht. Du läufst mit Alphinaud und Alisaie zurück und findest überall gefallene Kämpfer. In einer Ecke sammeln Soldaten der XII. Legion, Secutoren, Signiferi und Laquearii, die Verwundeten ein, die sich ergeben haben. Du greifst an, um sie zu befreien. Wenn du verlierst, zählt man dich zu den Gefangenen."
+        ],
+        "defeat": [
+          "Die Soldaten der Legion kämpfen in einer engen Reihe. Ein Secutor schlägt dir die Waffe zur Seite, und ein Laquearius wirft dir ein Seil um die Arme. Die anderen drängen Alphinaud und Alisaie zurück. Du wirst auf das Pflaster gezogen, mitten zwischen die Verwundeten, die du befreien wolltest.",
+          "Die Laquearii binden dir die Handgelenke mit demselben Seil wie den Verwundeten und knüpfen dich an die Reihe an der Mauer. Ein Signifer geht mit einer Tafel an der Reihe entlang und zählt die Gefangenen laut. Vor dir bleibt er stehen. Er kennt dein Gesicht nicht. „Verwundet, Nummer achtunddreißig“, sagt er und schreibt es auf.",
+          "Ein Secutor legt deine Waffe zu dem Haufen mit den Waffen der Verwundeten. Der Mann neben dir hat einen Verband um den Kopf. Er fragt dich, welche Wunde du hast. Du sagst, du hast keine, du bist gekommen, um ihn zu befreien. Er lacht, bis er hustet. Die Soldaten befehlen der Reihe, still zu sitzen. Der Karren für die Gefangenen kommt bald. Wenn er da ist, wird die Reihe in der Reihenfolge der Nummern aufgeladen."
+        ],
+        "title": "Nummer achtunddreißig",
+        "reason": "Die XII. Legion band dich zu den Verwundeten und zählte dich mit"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, célèbre dans tout Éorzéa, et vous combattez aux côtés de la Résistance d’Ala Mhigo contre l’Empire garlemaldais. Pendant que vous faisiez une reconnaissance avec Pipin, un chef de la Résistance, l’Empire a attaqué la base secrète de la Résistance, l’Étendue de Rhalgr. Vous revenez en courant avec Alphinaud et Alisaie et trouvez des combattants tombés partout. Dans un coin, des soldats de la 12e légion, des secutores, des signiferi et des laquearii, rassemblent les blessés qui se sont rendus. Vous attaquez pour les libérer. Si vous perdez, on vous comptera parmi les prisonniers."
+        ],
+        "defeat": [
+          "Les soldats de la légion combattent en ligne serrée. Un secutor écarte votre arme, et un laquearius vous jette une corde autour des bras. Les autres repoussent Alphinaud et Alisaie. On vous tire à terre, sur les pavés, parmi les blessés que vous étiez venue libérer.",
+          "Les laquearii vous lient les poignets avec la même corde que les blessés et vous attachent à la file le long du mur. Un signifer longe la file avec une tablette et compte les prisonniers à voix haute. Il s’arrête devant vous. Il ne connaît pas votre visage. « Blessé, numéro trente-huit », dit-il, et il l’écrit.",
+          "Un secutor pose votre arme sur le tas des armes des blessés. L’homme à côté de vous a la tête bandée. Il vous demande quelle est votre blessure. Vous répondez que vous n’en avez pas, que vous êtes venue le délivrer. Il rit jusqu’à tousser. Les soldats ordonnent à la file de rester assise et de se taire. La charrette des prisonniers arrive bientôt. Quand elle sera là, la file y sera chargée dans l’ordre des numéros."
+        ],
+        "title": "« Numéro trente-huit »",
+        "reason": "La 12e légion vous a attachée aux blessés et comptée parmi eux"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，在整个艾欧泽亚都有名气，正在帮阿拉米格解放军对抗加雷马帝国。你和解放军指挥官皮平出去侦察的时候，帝国军攻打了解放军的秘密据点神拳痕。你和阿尔菲诺、阿莉塞一起跑回去，到处都是倒下的战士。在一个角落里，第十二军团的拳斗士、旗手和绳斗士正在把已经投降的伤员聚到一起。你冲上去想救出他们。你要是输了，你也会被算作俘虏。"
+        ],
+        "defeat": [
+          "帝国兵排成紧密的队列作战。拳斗士打开你的武器，绳斗士把绳子甩出去缠住你的双臂。阿尔菲诺和阿莉塞被其他士兵逼退。你被拽倒在石板地上，倒在你想救的伤员中间。",
+          "绳斗士们用捆伤员的同一种绳子绑住你的手腕，把你系在贴墙的那一排人后面。一个旗手拿着木板沿着队伍走，大声数俘虏的人数。他走到你面前停了下来。他不认识你的脸。“伤员，三十八号，”他说，然后在木板上记了一笔。",
+          "一个拳斗士把你的武器放到伤员们的武器堆上。你旁边的人头上缠着绷带。他问你哪里受了伤。你说你没受伤，你是来救他的。他笑到咳嗽起来。士兵叫整排人坐好别出声。运送俘虏的车马上就到，到了以后，队伍会按号码顺序装上车。"
+        ],
+        "title": "三十八号",
+        "reason": "第十二军团把你绑进伤员的队伍，当作一个普通伤员点了名"
+      }
+    }
+  },
+  {
+    "battles": [
+      131227
+    ],
+    "note": "Warrior of Light; Rhalgr's Reach; two 12th Legion reapers (magitek armor) and soldiers block the evacuation road; allies Pipin, Alisaie (Alphinaud also present)",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are helping the Resistance carry its wounded out of the base under attack. The Resistance fighters take them along the road that leads out. On this road the Empire has placed two reapers of the 12th Legion, large magitek war machines with a soldier inside each. Imperial soldiers stand beside them. Pipin and Alisaie fight at your side. You must clear the road. If you lose, the wounded cannot leave."
+        ],
+        "defeat": [
+          "The reapers do not stop. Their steel arms swing wide and push you back, step by step, away from the road. A soldier's shield throws Pipin down, and Alisaie is forced aside. The machines drive you into the corner of a ruined storehouse and stand shoulder to shoulder in front of you.",
+          "A claw closes around your weapon and pulls it out of your hands. The reaper lifts it high so that the soldiers can see it. Then it hangs the weapon on a hook on its back, beside the swords and spears of other fighters it has taken that day. The soldier inside speaks through the machine in a flat voice. “Disarmed. Hold position.”",
+          "A soldier draws a circle in chalk on the floor around your feet. The second reaper turns its lamp onto your face. When you try to stand, the claw taps your shoulder, not hard, and you sit down again. Outside, the wounded are stopped on the road, and the soldiers send them back. The reapers stay in front of you until the soldiers come to take you away."
+        ],
+        "title": "Weapon on a Hook",
+        "reason": "Two reapers cornered you and hung your weapon on a hook"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。襲われた本拠地から、解放軍が負傷者を運び出すのを手伝っている。解放軍の戦士たちは、負傷者を担いで外へ続く道を進む。その道に、帝国軍が第XII軍団のリーパーを二体置いた。中に兵士が一人ずつ乗る、大きな魔導の戦闘兵器だ。帝国兵もそばに立っている。ピピンとアリゼーが、あなたと共に戦う。あなたは道を開けなければならない。負ければ、負傷者たちは外に出られない。"
+        ],
+        "defeat": [
+          "リーパーは止まらない。鋼の腕が大きく振られ、あなたを一歩ずつ道から押し戻す。帝国兵の盾がピピンを倒し、アリゼーも脇へ追いやられる。魔導兵器はあなたを、壊れた倉庫の隅へ追いこみ、肩を並べてその前に立ちはだかる。",
+          "爪があなたの武器をつかみ、手から引き抜く。リーパーはそれを高く掲げ、兵士たちに見せる。それから背中のフックに武器を掛ける。そこには、この日に奪われたほかの戦士たちの剣や槍がすでに掛かっている。中の兵士が機械を通して、抑揚のない声で言う。「武装解除。待機」。",
+          "兵士の一人が、あなたの足もとの床に白墨で円を描く。もう一体のリーパーが、ライトをあなたの顔に向ける。立ち上がろうとすると、爪があなたの肩を軽くたたき、あなたはまた座りこむ。外では負傷者たちが道で止められ、兵士たちに引き返させられている。リーパーは、兵士たちがあなたを連れに来るまで、あなたの前から動かない。"
+        ],
+        "title": "フックにかけられた武器",
+        "reason": "二体のリーパーはあなたを隅に追いこみ、武器をフックに掛け、顔にライトを向けた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hilfst dem Widerstand, seine Verwundeten aus dem angegriffenen Lager zu schaffen. Die Kämpfer des Widerstands tragen sie die Straße entlang, die hinausführt. Auf dieser Straße hat das Kaiserreich zwei Schnitter der XII. Legion aufgestellt, große Magitek-Kriegsmaschinen mit je einem Soldaten darin. Kaiserliche Soldaten stehen daneben. Pipin und Alisaie kämpfen an deiner Seite. Du musst die Straße freimachen. Wenn du verlierst, können die Verwundeten nicht hinaus."
+        ],
+        "defeat": [
+          "Die Schnitter bleiben nicht stehen. Ihre Stahlarme schwingen weit aus und schieben dich Schritt für Schritt von der Straße zurück. Der Schild eines Soldaten wirft Pipin zu Boden, und Alisaie wird zur Seite gedrängt. Die Maschinen treiben dich in die Ecke eines zerstörten Lagerhauses und stellen sich Schulter an Schulter vor dich.",
+          "Eine Klaue schließt sich um deine Waffe und reißt sie dir aus den Händen. Der Schnitter hebt sie hoch, damit die Soldaten sie sehen. Dann hängt er die Waffe an einen Haken auf seinem Rücken, neben die Schwerter und Speere anderer Kämpfer, die er an diesem Tag genommen hat. Der Soldat im Inneren spricht mit flacher Stimme durch die Maschine. „Entwaffnet. Position halten.“",
+          "Ein Soldat zieht mit Kreide einen Kreis um deine Füße auf den Boden. Der zweite Schnitter richtet seine Lampe auf dein Gesicht. Als du versuchst aufzustehen, tippt die Klaue dir auf die Schulter, nicht fest, und du setzt dich wieder. Draußen werden die Verwundeten auf der Straße aufgehalten, und die Soldaten schicken sie zurück. Die Schnitter bleiben vor dir stehen, bis die Soldaten kommen und dich abholen."
+        ],
+        "title": "Die Waffe am Haken",
+        "reason": "Zwei Schnitter trieben dich in die Ecke und hängten deine Waffe auf"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous aidez la Résistance à faire sortir ses blessés de la base attaquée. Les combattants de la Résistance les portent le long de la route qui mène dehors. Sur cette route, l’Empire a placé deux faucheuses de la 12e légion, de grandes machines de guerre magitek avec un soldat à l’intérieur de chacune. Des soldats impériaux se tiennent à côté. Pipin et Alisaie se battent à vos côtés. Vous devez dégager la route. Si vous perdez, les blessés ne pourront pas partir."
+        ],
+        "defeat": [
+          "Les faucheuses ne s’arrêtent pas. Leurs bras d’acier balaient large et vous repoussent pas à pas loin de la route. Le bouclier d’un soldat jette Pipin à terre, et Alisaie est écartée. Les machines vous poussent dans le coin d’un entrepôt en ruine et se placent épaule contre épaule devant vous.",
+          "Une pince se referme sur votre arme et vous l’arrache des mains. La faucheuse la soulève bien haut pour que les soldats la voient. Puis elle l’accroche à un crochet dans son dos, à côté des épées et des lances d’autres combattants qu’elle a prises ce jour-là. Le soldat à l’intérieur parle par la machine, d’une voix plate. « Désarmée. Maintenez la position. »",
+          "Un soldat trace à la craie un cercle sur le sol autour de vos pieds. La seconde faucheuse braque sa lampe sur votre visage. Quand vous essayez de vous lever, la pince vous tape sur l’épaule, sans force, et vous vous rasseyez. Dehors, les blessés sont arrêtés sur la route, et les soldats les font rebrousser chemin. Les faucheuses restent devant vous jusqu’à ce que les soldats viennent vous emmener."
+        ],
+        "title": "« L’arme au crochet »",
+        "reason": "Deux faucheuses vous ont acculée et ont accroché votre arme"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在帮解放军把伤员从遭到袭击的据点里送出去。解放军的战士抬着伤员沿着通向外面的道路走。帝国军在这条路上放了两台第十二军团魔导死神，那是每台里面坐着一个士兵的大型魔导战争兵器。帝国士兵站在它们旁边。皮平和阿莉塞和你并肩作战。你必须把路清出来。你要是输了，伤员就出不去了。"
+        ],
+        "defeat": [
+          "魔导死神不会停。它们的钢铁手臂大幅挥动，把你一步一步从路上逼退。一个士兵的盾牌把皮平撞倒，阿莉塞被挤到一边。两台机器把你赶进一间破仓库的角落，肩并肩挡在你面前。",
+          "一只铁爪夹住你的武器，从你手里拔了出去。魔导死神把它高高举起，让士兵们看见。然后它把武器挂在背后的钩子上，旁边已经挂着它这一天从别的战士手里夺来的刀和枪。里面的士兵通过机器说话，声音平平的。“已缴械。原地待命。”",
+          "一个士兵用白垩在你脚边的地上画了一个圈。另一台魔导死神把灯照在你脸上。你想站起来，铁爪就轻轻拍一下你的肩膀，你只好又坐下。外面，路上的伤员被拦住，士兵叫他们退回去。魔导死神一直站在你面前，直到士兵来把你带走。"
+        ],
+        "title": "挂在钩子上的武器",
+        "reason": "两台魔导死神把你逼进角落，把你的武器挂上钩子，还用灯照着你的脸"
+      }
+    }
+  },
+  {
+    "battles": [
+      196763
+    ],
+    "note": "Warrior of Light; Rhalgr's Reach; Ferae Domitae (wolfmen: blade-, spear-, bow-wolves) guard the way to the captured Conrad; allies Alphinaud, Alisaie, Pipin",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. The Empire has taken Conrad, a Resistance captain, and other fighters prisoner, and you are fighting your way toward them. The only way in is guarded by the Ferae Domitae, a unit of wolfmen, soldiers with wolf faces whom the Empire has brought from a distant land. Some carry blades, some spears, and some bows. Alphinaud, Alisaie and Pipin are with you. You attack the wolfmen to open the way. If you lose, the prisoners will not be freed."
+        ],
+        "defeat": [
+          "The wolfmen fight as a pack. The blade-wolf rushes in from the front, the spear-wolf keeps you at a distance with long thrusts, and the bow-wolves shoot into the ground around your feet until you cannot step back. Alphinaud shouts a warning, but the pack has already closed in behind you. The two bow-wolves throw a heavy net over you from above.",
+          "The weights on the net pull you down. You cannot lift your arms. The wolfmen walk around you and sniff at the net and at you. They say nothing. Then two of them push a spear shaft through the mesh, lift its ends onto their shoulders and raise you off the ground.",
+          "They carry you across the base, your arms and legs hanging through the net. A bow-wolf walks in front and howls, and the others answer. Imperial soldiers stop to watch, and wounded Resistance fighters turn their faces away. The wolfmen do not look at you. They stop at the pen where the Empire keeps its prisoners, drop the net inside, and walk back to their post."
+        ],
+        "title": "Carried on a Spear",
+        "reason": "The wolfmen netted you and carried you off on a spear shaft"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。帝国は、解放軍の隊長コンラッドやほかの戦士たちを捕らえた。あなたは彼らのいる場所を目指して戦っている。そこへ入る唯一の道を守っているのは、人狼連隊だ。狼の顔を持つ人狼たちの部隊で、帝国が遠い土地から連れてきた。刀を持つ者、槍を持つ者、弓を持つ者がいる。アルフィノ、アリゼー、ピピンがあなたと一緒にいる。あなたは道を開けるために人狼たちを攻める。負ければ、捕虜たちは救えない。"
+        ],
+        "defeat": [
+          "人狼たちは群れで戦う。刀術士が正面から飛びこみ、槍術士が長い突きであなたを近づけず、弓術士があなたの足もとの地面に矢を射こんで、下がれなくする。アルフィノが警告を叫ぶが、群れはもうあなたの後ろまで回っている。二人の弓術士が、上から重い網をあなたにかぶせる。",
+          "網の重りがあなたを引き倒す。腕が上がらない。人狼たちはあなたのまわりを歩き、網とあなたのにおいをかぐ。誰も何も言わない。やがて二人が網の目に槍の柄を通し、両端を肩にのせて、あなたを地面から持ち上げる。",
+          "彼らはあなたを網に入れたまま、拠点の中を運ぶ。腕も足も網の目から垂れ下がる。先頭の弓術士が遠ぼえを上げると、ほかの者が応える。帝国兵は足を止めて見ており、負傷した解放軍の兵は顔をそむける。人狼たちはあなたを見ない。帝国が捕虜を入れている囲いの前で止まり、網を中へ落として、持ち場へ戻っていく。"
+        ],
+        "title": "槍の柄に吊るされて",
+        "reason": "人狼たちはあなたを網で捕らえ、槍の柄に吊るして捕虜の囲いまで運んだ"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Das Kaiserreich hat Conrad, einen Hauptmann des Widerstands, und weitere Kämpfer gefangen genommen, und du kämpfst dich zu ihnen durch. Den einzigen Weg dorthin bewachen die Ferae Domitae, eine Einheit von Wolfsmännern, Soldaten mit Wolfsgesichtern, die das Kaiserreich aus einem fernen Land geholt hat. Manche tragen Schwerter, manche Speere, manche Bögen. Alphinaud, Alisaie und Pipin sind bei dir. Du greifst die Wolfsmänner an, um den Weg zu öffnen. Wenn du verlierst, werden die Gefangenen nicht befreit."
+        ],
+        "defeat": [
+          "Die Wolfsmänner kämpfen als Rudel. Der Schlitzer rennt von vorn heran, der Spießer hält dich mit langen Stößen auf Abstand, und die Schützen schießen dir in den Boden um die Füße, bis du nicht mehr zurückweichen kannst. Alphinaud ruft eine Warnung, aber das Rudel hat sich schon hinter dir geschlossen. Die beiden Schützen werfen ein schweres Netz von oben über dich.",
+          "Die Gewichte am Netz ziehen dich zu Boden. Du kannst die Arme nicht heben. Die Wolfsmänner gehen um dich herum und schnuppern an dem Netz und an dir. Sie sagen nichts. Dann schieben zwei von ihnen einen Speerschaft durch die Maschen, legen sich die Enden auf die Schultern und heben dich vom Boden.",
+          "Sie tragen dich durch das Lager, Arme und Beine hängen durch das Netz. Ein Schütze geht voran und heult, und die anderen antworten. Kaiserliche Soldaten bleiben stehen und sehen zu, und verwundete Kämpfer des Widerstands wenden das Gesicht ab. Die Wolfsmänner sehen dich nicht an. Sie halten an dem Pferch, in dem das Kaiserreich seine Gefangenen hält, werfen das Netz hinein und gehen zurück auf ihren Posten."
+        ],
+        "title": "Am Speerschaft getragen",
+        "reason": "Die Wolfsmänner fingen dich im Netz und trugen dich an einer Stange"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. L’Empire a fait prisonniers Conrad, un capitaine de la Résistance, et d’autres combattants, et vous vous frayez un chemin jusqu’à eux. Le seul passage est gardé par les Ferae Domitae, une unité d’hommes-loups, des soldats au visage de loup que l’Empire a fait venir d’un pays lointain. Certains portent des lames, d’autres des lances, d’autres des arcs. Alphinaud, Alisaie et Pipin sont avec vous. Vous attaquez les hommes-loups pour ouvrir le passage. Si vous perdez, les prisonniers ne seront pas libérés."
+        ],
+        "defeat": [
+          "Les hommes-loups combattent en meute. Le bretteur fonce de face, le lancier vous tient à distance à coups de lance, et les archers tirent dans le sol autour de vos pieds jusqu’à ce que vous ne puissiez plus reculer. Alphinaud crie un avertissement, mais la meute s’est déjà refermée derrière vous. Les deux archers jettent un lourd filet sur vous.",
+          "Les poids du filet vous tirent à terre. Vous ne pouvez plus lever les bras. Les hommes-loups tournent autour de vous et reniflent le filet et vous. Ils ne disent rien. Puis deux d’entre eux passent une hampe de lance dans les mailles, posent les extrémités sur leurs épaules et vous soulèvent du sol.",
+          "Ils vous portent à travers la base, bras et jambes pendant à travers le filet. Un archer marche devant et hurle, et les autres répondent. Des soldats impériaux s’arrêtent pour regarder, et des combattants blessés de la Résistance détournent la tête. Les hommes-loups ne vous regardent pas. Ils s’arrêtent devant l’enclos où l’Empire garde ses prisonniers, jettent le filet à l’intérieur et retournent à leur poste."
+        ],
+        "title": "« Portée sur une hampe »",
+        "reason": "Les hommes-loups vous ont prise au filet et portée sur une hampe"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士。帝国俘虏了解放军的队长康拉德和其他战士，你正在朝他们所在的地方杀过去。通往那里的唯一一条路被狼人连队守着。这是一支由狼人组成的部队，狼人长着狼的脸，是帝国从遥远的地方带来的。有的拿刀，有的拿长矛，有的拿弓。阿尔菲诺、阿莉塞和皮平和你在一起。你攻击狼人，想把路打开。你要是输了，俘虏就救不出来了。"
+        ],
+        "defeat": [
+          "狼人成群作战。刀术师从正面冲上来，枪术师用长长的突刺把你挡在远处，弓箭手朝你脚边的地上射箭，直到你退无可退。阿尔菲诺大声警告你，但狼群已经在你身后合拢。两个弓箭手从上面把一张沉重的网罩在你身上。",
+          "网上的重物把你拽倒在地。你抬不起胳膊。狼人们围着你走，嗅着网，也嗅着你。没人说话。然后其中两个把一根长矛的杆子穿过网眼，把两头扛在肩上，把你从地上抬了起来。",
+          "他们抬着你穿过据点，你的胳膊和腿从网眼里垂下来。一个弓箭手走在前面嚎叫，其他人应和。帝国士兵停下来看，受伤的解放军战士把脸转开。狼人不看你。他们在帝国关俘虏的围栏前停下，把网扔进去，回到自己的岗位。"
+        ],
+        "title": "挂在矛杆上",
+        "reason": "狼人用网捉住你，把你挂在矛杆上抬到了俘虏的围栏"
+      }
+    }
+  },
+  {
+    "battles": [
+      262299
+    ],
+    "note": "Warrior of Light; Rhalgr's Reach; Fordola rem Lupis and the Skulls guard the captured Lyse and others; allies Alphinaud, Alisaie, Pipin",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. The Empire holds Lyse, a leader of the Resistance, and other captured fighters in the inner part of the base. They are guarded by the Skulls, a unit of the imperial army. Its commander is Fordola rem Lupis, and she does not mean to let anyone through. Alphinaud, Alisaie and Pipin fight with you. You step into her line to free the prisoners. If you lose, they stay where they are."
+        ],
+        "defeat": [
+          "The Skulls keep a tight line, and Fordola lets them wear you out before she steps in herself. Her first blow knocks the weapon from your hand. Her boot pushes you onto your back. Alphinaud, Alisaie and Pipin are held at spear point by the Skulls.",
+          "Fordola calls her whole unit together and stands over you. “Look at her,” she says. “The Warrior of Light. She fought well, and she lost. I will show you how.” The Skulls form a half circle. She tells a Skulls blade to say where you stood, a Skulls spear to say where your guard was open, and a Skulls mage to say when you stopped watching her. They answer one after the other, and Fordola corrects each answer with a single word.",
+          "When they have finished, Fordola has each soldier step forward and look at you closely, one at a time, so that they remember. Then she picks your weapon up from the ground and gives it to the youngest soldier in the unit as a reward for the day. He holds it in both hands. “That is how a fight is lost,” she tells the unit. “Dismissed.” The Skulls go back to their posts, and you lie where you fell, in front of the prisoners you came to free."
+        ],
+        "title": "A Lesson for the Skulls",
+        "reason": "Fordola showed her unit how you lost and gave away your weapon"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。帝国は、解放軍の指導者の一人であるリセと、ほかの捕らえられた戦士たちを、拠点の奥に閉じこめている。見張っているのは、帝国軍の部隊、髑髏連隊だ。指揮官はフォルドラ・レム・ルプスで、誰も通すつもりがない。アルフィノ、アリゼー、ピピンがあなたと共に戦う。あなたは捕虜を助けるために、彼女の隊列に踏みこむ。負ければ、捕虜たちはそこに残される。"
+        ],
+        "defeat": [
+          "髑髏連隊は隙のない列を保ち、フォルドラはあなたが疲れるまで部下に戦わせてから、自分で前に出る。最初の一撃で、あなたの手から武器が飛ぶ。彼女のブーツがあなたを仰向けに押し倒す。アルフィノとアリゼーとピピンは、髑髏連隊に槍を向けられて動けない。",
+          "フォルドラは部隊全員を呼び集め、あなたの前に立つ。「見ろ。光の戦士だ。よく戦ったが、負けた。どう負けたか、これから見せる」。髑髏連隊は半円を作る。彼女は剣撃士の一人に、あなたがどこに立っていたかを言わせ、槍撃士の一人に、守りのどこが空いていたかを言わせ、魔撃士の一人に、あなたがいつ彼女から目を離したかを言わせる。三人は順に答え、フォルドラは一言でそれぞれの答えを直す。",
+          "全員が終わると、フォルドラは兵を一人ずつ前に出させて、あなたをよく見させる。覚えさせるためだ。それから彼女は地面からあなたの武器を拾い、その日の褒美として、部隊でいちばん若い兵に渡す。若い兵は両手でそれを持つ。「戦いはこうやって負けるのだ」と彼女は部隊に言う。「解散」。髑髏連隊は持ち場へ戻り、あなたは助けに来たはずの捕虜たちの前に、倒れた場所のまま残される。"
+        ],
+        "title": "髑髏連隊の授業",
+        "reason": "フォルドラは部隊の前であなたの負け方を示し、武器を最年少の兵に与えた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Das Kaiserreich hält Lyse, eine Anführerin des Widerstands, und weitere gefangene Kämpfer im inneren Teil des Lagers fest. Bewacht werden sie von den Wolfsschädeln, einer Einheit der kaiserlichen Armee. Ihre Befehlshaberin ist Fordola rem Lupus, und sie will niemanden durchlassen. Alphinaud, Alisaie und Pipin kämpfen mit dir. Du trittst in ihre Reihe, um die Gefangenen zu befreien. Wenn du verlierst, bleiben sie, wo sie sind."
+        ],
+        "defeat": [
+          "Die Wolfsschädel halten eine enge Reihe, und Fordola lässt sie dich müde machen, bevor sie selbst eingreift. Ihr erster Hieb schlägt dir die Waffe aus der Hand. Ihr Stiefel drückt dich auf den Rücken. Alphinaud, Alisaie und Pipin werden von den Wolfsschädeln mit Speeren in Schach gehalten.",
+          "Fordola ruft ihre ganze Einheit zusammen und stellt sich über dich. „Seht sie euch an“, sagt sie. „Die Kriegerin des Lichts. Sie hat gut gekämpft, und sie hat verloren. Ich zeige euch, wie.“ Die Wolfsschädel bilden einen Halbkreis. Sie lässt einen Wolfsschädel-Schwertkämpfer sagen, wo du standest, einen Wolfsschädel-Speerträger, wo deine Deckung offen war, und einen Wolfsschädel-Magier, wann du aufgehört hast, sie zu beobachten. Sie antworten nacheinander, und Fordola verbessert jede Antwort mit einem einzigen Wort.",
+          "Als sie fertig sind, lässt Fordola jeden Soldaten einzeln vortreten und dich genau ansehen, damit er es sich merkt. Dann hebt sie deine Waffe vom Boden auf und gibt sie als Belohnung für den Tag dem jüngsten Soldaten der Einheit. Er hält sie mit beiden Händen. „So verliert man einen Kampf“, sagt sie zur Einheit. „Wegtreten.“ Die Wolfsschädel gehen auf ihre Posten zurück, und du liegst dort, wo du gefallen bist, vor den Gefangenen, die du befreien wolltest."
+        ],
+        "title": "Lehrstunde für die Wolfsschädel",
+        "reason": "Fordola führte vor, wie du verloren hast, und gab deine Waffe weiter"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. L’Empire détient Lyse, une dirigeante de la Résistance, et d’autres combattants capturés dans la partie intérieure de la base. Ils sont gardés par les Crânes, une unité de l’armée impériale. Sa commandante est Fordola rem Lupus, et elle n’a pas l’intention de laisser passer qui que ce soit. Alphinaud, Alisaie et Pipin se battent avec vous. Vous entrez dans sa ligne pour libérer les prisonniers. Si vous perdez, ils restent où ils sont."
+        ],
+        "defeat": [
+          "Les Crânes gardent une ligne serrée, et Fordola les laisse vous épuiser avant d’intervenir elle-même. Son premier coup vous fait lâcher votre arme. Sa botte vous pousse sur le dos. Alphinaud, Alisaie et Pipin sont tenus en respect à la pointe des lances par les Crânes.",
+          "Fordola rassemble toute son unité et se tient debout au-dessus de vous. « Regardez-la, dit-elle. La Guerrière de la Lumière. Elle s’est bien battue, et elle a perdu. Je vais vous montrer comment. » Les Crânes forment un demi-cercle. Elle demande à un épéiste des Crânes de dire où vous vous teniez, à un lancier des Crânes de dire où votre garde était ouverte, et à un mage des Crânes de dire quand vous avez cessé de la surveiller. Ils répondent l’un après l’autre, et Fordola corrige chaque réponse d’un seul mot.",
+          "Quand ils ont fini, Fordola fait avancer chaque soldat, un par un, pour qu’il vous regarde de près et s’en souvienne. Puis elle ramasse votre arme et, en récompense de la journée, la donne au plus jeune soldat de l’unité. Il la tient à deux mains. « Voilà comment on perd un combat, dit-elle à l’unité. Rompez. » Les Crânes retournent à leurs postes, et vous restez là où vous êtes tombée, devant les prisonniers que vous étiez venue libérer."
+        ],
+        "title": "« Une leçon pour les Crânes »",
+        "reason": "Fordola a montré comment vous avez perdu et donné votre arme"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士。帝国把解放军的领导者之一莉瑟和其他被俘的战士关在据点的深处。看守他们的是帝国军的部队骷髅连队，指挥官是芙朵拉·雷姆·卢普斯，她不打算放任何人过去。阿尔菲诺、阿莉塞和皮平和你一起战斗。你冲进她的队列，想把俘虏救出来。你要是输了，他们就还留在原处。"
+        ],
+        "defeat": [
+          "骷髅连队排成紧密的队列，芙朵拉先让他们把你耗累，然后才亲自出手。她第一击就把你的武器打飞。她的靴子把你推倒，你仰面躺在地上。阿尔菲诺、阿莉塞和皮平被骷髅连队用长矛指着，动不了。",
+          "芙朵拉把全连队叫到一起，站在你面前。“看着她，”她说，“光之战士。她打得不错，可她输了。我来给你们看她是怎么输的。”骷髅连队围成一个半圆。她让一名剑击士说你当时站在哪里，让一名枪击士说你的防守哪里有空档，让一名魔击士说你是什么时候不再盯着她的。他们依次回答，芙朵拉用一个词纠正每一个答案。",
+          "他们说完以后，芙朵拉让每个士兵一个一个走上前来，仔细看你，好让他们记住。然后她从地上捡起你的武器，作为今天的奖赏，交给连队里最年轻的士兵。他用双手握着。“仗就是这样输的，”她对连队说，“解散。”骷髅连队回到各自的岗位，你仍然躺在倒下的地方，面前是你想救出来的俘虏。"
+        ],
+        "title": "骷髅连队的一堂课",
+        "reason": "芙朵拉当着部队的面讲解你是怎么输的，又把你的武器赏给最年轻的士兵"
+      }
+    }
+  },
+  {
+    "battles": [
+      65727
+    ],
+    "note": "Warrior of Light in the First; Eulmore stairs to the upper city; mind-controlled Eulmoran soldiers; allies Y'shtola, Alisaie (Thancred, Ryne hold the crowd)",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, in another world called the First. You have come to the rich city of Eulmore to find the last Lightwarden. The city's ruler, Vauthry, has taken away the will of its people, and today he has ordered the city's soldiers to stop you. They stand on the stairs that lead to the upper city. Thancred and Ryne hold back the crowd below, and Y'shtola and Alisaie fight at your side. You must climb these stairs without hurting the soldiers more than you have to. If you lose, you will not get past them."
+        ],
+        "defeat": [
+          "The soldiers of Eulmore do not shout and do not speak. They stand in rows on the stairs and step forward together whenever you strike one of them. You hold back your blows so as not to hurt them, and they do not hold back theirs. A shield hits your shoulder, a spear shaft hits your legs, and you fall down three steps. Y'shtola and Alisaie are held at the bottom by the crowd.",
+          "A soldier says, “The master wishes that no one goes up.” The others say the same words in the same voice. Four of them pick you up, one at each arm and each leg, and carry you down the stairs. At the foot of the stairs stands a handcart that the city uses to take away its rubbish: broken crates, torn awnings, spoiled food. They put you in it, among the rubbish.",
+          "A soldier reads aloud from a slip of paper: “Obstacle on the stairs. Removed.” Another soldier makes a mark in a book. They take the handles of the cart and push it down the street toward the lower gate, where the city tips out its rubbish. People of Eulmore walk past and do not look at you. The soldiers who are left walk back to their places on the stairs."
+        ],
+        "title": "Removed From the Stairs",
+        "reason": "The Eulmoran soldiers put you on the rubbish cart"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。第一世界という別の世界で、豊かな都ユールモアに、最後の大罪喰いを探しに来た。この都の支配者ヴァウスリーは、人々の意思を奪い、今日、都の兵士たちにあなたを止めるよう命じた。兵士たちは、上の街へ続く階段に立っている。下ではサンクレッドとリーンが群衆を食い止め、ヤ・シュトラとアリゼーがあなたの横で戦う。あなたは兵士をなるべく傷つけずに、この階段を上らなければならない。負ければ、彼らの前を通れない。"
+        ],
+        "defeat": [
+          "ユールモアの兵士たちは叫びも話しもしない。階段に列を作り、あなたが誰かを打つたびに、そろって一歩前に出る。あなたは傷つけないよう手加減し、彼らは手加減しない。盾があなたの肩を打ち、槍の柄があなたの足を打って、あなたは階段を三段落ちる。ヤ・シュトラとアリゼーは、下で群衆に押さえられている。",
+          "兵士の一人が言う。「主は、誰も上へ通すなとお望みだ」。ほかの兵士たちも同じ声で同じ言葉を言う。四人があなたの両腕と両足を一人ずつつかんで持ち上げ、階段を下りる。階段の下には、都がごみを運び出すのに使う手押し車がある。壊れた木箱、破れた日よけ、傷んだ食べ物が入っている。兵士たちは、あなたをそのごみの上に乗せる。",
+          "兵士の一人が、紙切れを声に出して読む。「階段の障害物、撤去」。別の兵士が帳面に印をつける。彼らは手押し車の柄を持ち、都がごみを捨てる下の門のほうへ通りを押していく。ユールモアの人々は通り過ぎるが、あなたを見ない。残った兵士たちは階段の持ち場へ戻る。"
+        ],
+        "title": "階段から片づけられて",
+        "reason": "ユールモアの兵士たちはあなたを階段から運び下ろし、ごみ運びの手押し車に乗せた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, in einer anderen Welt, der Ersten Welt. Du bist in die reiche Stadt Eulmore gekommen, um den letzten Lichtwächter zu finden. Ihr Herrscher Vauthry hat den Menschen den eigenen Willen genommen, und heute hat er den Soldaten der Stadt befohlen, dich aufzuhalten. Sie stehen auf den Treppen, die zur Oberstadt führen. Thancred und Ryne halten unten die Menge zurück, und Y'shtola und Alisaie kämpfen an deiner Seite. Du musst diese Treppen hinaufsteigen und die Soldaten dabei möglichst nicht verletzen. Wenn du verlierst, kommst du nicht an ihnen vorbei."
+        ],
+        "defeat": [
+          "Die Soldaten von Eulmore rufen nichts und sagen nichts. Sie stehen in Reihen auf den Treppen und treten gemeinsam vor, sooft du einen von ihnen triffst. Du hältst deine Schläge zurück, um sie nicht zu verletzen, und sie halten ihre nicht zurück. Ein Schild trifft deine Schulter, ein Speerschaft deine Beine, und du stürzt drei Stufen hinab. Y'shtola und Alisaie werden unten von der Menge aufgehalten.",
+          "Ein Soldat sagt: „Der Herr wünscht, dass niemand hinaufgeht.“ Die anderen sagen dieselben Worte mit derselben Stimme. Vier von ihnen heben dich an Armen und Beinen hoch, je einer an jedem, und tragen dich die Treppe hinunter. Am Fuß der Treppe steht ein Handkarren, mit dem die Stadt ihren Abfall wegbringt: zerbrochene Kisten, zerrissene Sonnensegel, verdorbenes Essen. Sie legen dich in den Abfall.",
+          "Ein Soldat liest von einem Zettel ab: „Hindernis auf der Treppe. Entfernt.“ Ein anderer macht einen Strich in ein Buch. Sie nehmen die Griffe des Karrens und schieben ihn die Straße hinab zum unteren Tor, wo die Stadt ihren Abfall ablädt. Die Leute von Eulmore gehen vorbei und sehen dich nicht an. Die übrigen Soldaten gehen auf ihre Plätze auf der Treppe zurück."
+        ],
+        "title": "Von der Treppe entfernt",
+        "reason": "Die Soldaten von Eulmore legten dich auf den Abfallkarren"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, dans un autre monde appelé le Premier Monde. Vous êtes venue dans la riche ville d’Eulmore pour trouver le dernier Gardien de la lumière. Son maître, Vauthry, a ôté aux habitants leur volonté, et aujourd’hui il a ordonné aux soldats de la ville de vous arrêter. Ils se tiennent sur les escaliers qui mènent à la ville haute. Thancred et Ryne retiennent la foule en bas, et Y’shtola et Alisaie se battent à vos côtés. Vous devez monter ces escaliers sans blesser les soldats plus qu’il n’est nécessaire. Si vous perdez, vous ne passerez pas."
+        ],
+        "defeat": [
+          "Les soldats d’Eulmore ne crient pas et ne parlent pas. Ils se tiennent en rangs sur les escaliers et avancent ensemble d’un pas chaque fois que vous en frappez un. Vous retenez vos coups pour ne pas les blesser, et eux ne retiennent pas les leurs. Un bouclier vous frappe l’épaule, une hampe de lance les jambes, et vous tombez de trois marches. Y’shtola et Alisaie sont retenues en bas par la foule.",
+          "Un soldat dit : « Le maître souhaite que personne ne monte. » Les autres disent les mêmes mots, de la même voix. Quatre d’entre eux vous soulèvent, un à chaque bras et à chaque jambe, et vous descendent l’escalier. Au bas de l’escalier se trouve une charrette à bras que la ville utilise pour évacuer ses déchets : des caisses cassées, des auvents déchirés, de la nourriture avariée. Ils vous déposent dans les déchets.",
+          "Un soldat lit à voix haute un bout de papier : « Obstacle sur l’escalier. Retiré. » Un autre fait une marque dans un registre. Ils prennent les poignées de la charrette et la poussent le long de la rue vers la porte basse, où la ville vide ses déchets. Les habitants d’Eulmore passent sans vous regarder. Les soldats restants retournent à leur place sur l’escalier."
+        ],
+        "title": "« Retirée de l’escalier »",
+        "reason": "Les soldats d’Eulmore vous ont déposée sur la charrette à déchets"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，身在另一个叫第一世界的世界。你来到富庶的城市游末邦，要找最后一个大食罪灵。城市的统治者沃斯里夺走了人们的意志，今天他命令城里的士兵拦住你。士兵们站在通往上城的台阶上。桑克瑞德和琳在下面挡住人群，雅·修特拉和阿莉塞在你身边战斗。你必须爬上这些台阶，而且要尽量不伤到士兵。你要是输了，就过不了他们这一关。"
+        ],
+        "defeat": [
+          "游末邦的士兵不喊也不说话。他们一排一排站在台阶上，你每打一个，他们就一起往前迈一步。你收着力不想伤他们，他们却一点不收力。盾牌打在你的肩上，矛杆扫在你的腿上，你从台阶上滚下三级。雅·修特拉和阿莉塞在下面被人群拦住了。",
+          "一个士兵说：“主人希望谁都不要上去。”其他士兵用同一个声音说同样的话。四个人一人抓住你的一只胳膊或一条腿，把你抬起来，沿台阶抬下去。台阶下面停着一辆手推车，城里用它来运垃圾：坏木箱、破了的遮阳布、变质的食物。他们把你放进垃圾里。",
+          "一个士兵拿着一张纸条念：“台阶上有障碍物，已清除。”另一个士兵在簿子上画了一道。他们握住手推车的把手，沿着街推向下面的城门，城里的垃圾都倒在那里。游末邦的人从旁边走过，没有人看你。留下的士兵回到台阶上自己的位置。"
+        ],
+        "title": "从台阶上清走",
+        "reason": "游末邦的士兵把你抬下台阶，放进了运垃圾的手推车"
+      }
+    }
+  },
+  {
+    "battles": [
+      131263
+    ],
+    "note": "Warrior of Light in the First; Eulmore street to the Canopy; the red and the blue jongleur; only Alphinaud with you",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are climbing through Eulmore toward the upper city. The others hold the stairs below, and only Alphinaud is still with you. On the street, two jesters come to meet you, a red jongleur and a blue jongleur. You saw them when you first came to the city. They live well in Eulmore, and they do not want to lose that life. They tell you that this is a dead end. You draw your weapon with Alphinaud. If you lose, you climb no higher."
+        ],
+        "defeat": [
+          "The red jongleur and the blue jongleur fight in an act they have played many times. One throws coloured clubs at your head, and the other hooks your ankle with a cane. Alphinaud calls to you, but the red jongleur knocks him down with a hoop. A club hits the backs of your knees, and you fall in the middle of the street.",
+          "“Every act needs a third,” says the red jongleur. The blue jongleur holds your hands down while the red one paints your face white with powder and draws a wide red grin on it, then puts a cap with bells on your head. People of Eulmore stop in the street to watch. “Ladies and gentlemen,” says the blue jongleur, “the Warrior of Light, our new fool!”",
+          "Then they play their act with you. The red jongleur hits you with a stuffed bladder, and you are made to fall down. The blue jongleur pulls you up by the bells, and the red one hits you again. Each time you fall, the crowd laughs and the two jongleurs bow. They do it twelve times. Alphinaud lies where he fell and has to watch. At the end the two announce that the show will be here again tomorrow and that you are in it."
+        ],
+        "title": "The Third Jester",
+        "reason": "The two jongleurs painted your face and made you the fool in their act"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士。ユールモアの上の街を目指して進んでいる。仲間たちは下で階段を守り、アルフィノだけがあなたについてくる。通りで、二人の道化師が待っている。赤い衣の道化師と青い衣の道化師だ。初めてこの街に来たときに会っている。二人はユールモアで良い暮らしをしていて、それを失いたくない。二人は、ここが行き止まりだと言う。あなたはアルフィノと共に武器を構える。負ければ、これより上へは行けない。"
+        ],
+        "defeat": [
+          "赤い衣の道化師と青い衣の道化師は、何度も演じてきた芸の通りに戦う。一人が色とりどりのこん棒をあなたの頭めがけて投げ、もう一人が杖であなたの足首を引っかける。アルフィノがあなたを呼ぶが、赤い衣の道化師が輪でアルフィノを打ち倒す。あなたはひざの裏にこん棒を受け、通りのまん中に倒れる。",
+          "「どの芸にも、三人目が必要だ」と赤い衣の道化師が言う。青い衣の道化師があなたの両手を押さえ、赤い衣の道化師が、おしろいであなたの顔を白く塗り、大きな赤い笑い口を描いて、鈴のついた帽子をあなたにかぶせる。ユールモアの人々が通りで足を止めて見ている。「紳士淑女のみなさん」と青い衣の道化師が言う。「光の戦士、わたしたちの新しい道化です！」",
+          "それから二人は、あなたを使って芸を演じる。赤い衣の道化師が、あなたを綿入りのふくろで打ち、あなたは倒れさせられる。青い衣の道化師が鈴をつかんであなたを引き起こし、赤い衣の道化師がまた打つ。あなたが倒れるたびに、観客は笑い、二人の道化師はおじぎをする。それを十二回やる。アルフィノは倒れた場所で、それを見ているしかない。最後に二人は、この芸は明日もここで演じる、あなたも出ると言う。"
+        ],
+        "title": "三人目の道化",
+        "reason": "二人の道化師はあなたの顔を塗り、芸の中の道化にした"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und steigst durch Eulmore zur Oberstadt hinauf. Die anderen halten unten die Treppen, nur Alphinaud ist noch bei dir. Auf der Straße kommen dir zwei Närrinnen entgegen, die rote Närrin und die blaue Närrin. Du hast sie bei deinem ersten Besuch in der Stadt gesehen. Sie leben gut in Eulmore und wollen das nicht verlieren. Sie sagen dir, dass hier eine Sackgasse ist. Du ziehst mit Alphinaud deine Waffe. Wenn du verlierst, kommst du nicht höher hinauf."
+        ],
+        "defeat": [
+          "Die rote Närrin und die blaue Närrin kämpfen in einer Nummer, die sie schon oft gespielt haben. Die eine wirft bunte Keulen nach deinem Kopf, die andere hakt mit einem Stock nach deinem Knöchel. Alphinaud ruft dich, aber die rote Närrin schlägt ihn mit einem Reifen nieder. Eine Keule trifft deine Kniekehlen, und du fällst mitten auf die Straße.",
+          "„Jede Nummer braucht eine Dritte“, sagt die rote Närrin. Die blaue Närrin hält deine Hände fest, während die rote dir mit Puder das Gesicht weiß macht, ein breites rotes Grinsen darauf malt und dir eine Kappe mit Glöckchen aufsetzt. Die Leute von Eulmore bleiben auf der Straße stehen und sehen zu. „Verehrte Damen und Herren“, sagt die blaue Närrin, „die Kriegerin des Lichts, unsere neue Närrin!“",
+          "Dann spielen sie ihre Nummer mit dir. Die rote Närrin schlägt dich mit einer ausgestopften Blase, und du musst hinfallen. Die blaue Närrin zieht dich an den Glöckchen hoch, und die rote schlägt wieder zu. Jedes Mal, wenn du fällst, lacht die Menge, und die beiden Närrinnen verbeugen sich. Sie machen es zwölfmal. Alphinaud liegt dort, wo er hingefallen ist, und muss zusehen. Am Ende sagen die beiden, dass die Vorstellung morgen wieder hier stattfindet und dass du dabei bist."
+        ],
+        "title": "Die dritte Närrin",
+        "reason": "Die Närrinnen malten dir ein Gesicht und machten dich zur Närrin"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière et vous montez à travers Eulmore vers la ville haute. Les autres tiennent les escaliers en bas, et seul Alphinaud est encore avec vous. Dans la rue, deux bouffonnes viennent à votre rencontre, la bouffonne rouge et la bouffonne bleue. Vous les avez vues lors de votre première visite dans la ville. Elles vivent bien à Eulmore et ne veulent pas perdre cette vie. Elles vous disent que vous êtes dans une impasse. Vous tirez votre arme avec Alphinaud. Si vous perdez, vous n’irez pas plus haut."
+        ],
+        "defeat": [
+          "La bouffonne rouge et la bouffonne bleue se battent dans un numéro qu’elles ont joué bien des fois. L’une lance des massues colorées vers votre tête, l’autre accroche votre cheville avec une canne. Alphinaud vous appelle, mais la bouffonne rouge l’abat avec un cerceau. Une massue vous frappe derrière les genoux, et vous tombez au milieu de la rue.",
+          "« Chaque numéro a besoin d’une troisième », dit la bouffonne rouge. La bouffonne bleue vous maintient les mains pendant que la rouge vous poudre le visage en blanc, y dessine un large sourire rouge et vous met sur la tête un bonnet à grelots. Des habitants d’Eulmore s’arrêtent dans la rue pour regarder. « Mesdames et messieurs, dit la bouffonne bleue, la Guerrière de la Lumière, notre nouvelle bouffonne ! »",
+          "Puis elles jouent leur numéro avec vous. La bouffonne rouge vous frappe avec une vessie rembourrée, et vous devez tomber. La bouffonne bleue vous relève par les grelots, et la rouge frappe de nouveau. Chaque fois que vous tombez, la foule rit et les deux bouffonnes s’inclinent. Elles le font douze fois. Alphinaud reste là où il est tombé et doit regarder. À la fin, elles annoncent que le spectacle aura de nouveau lieu ici demain et que vous en êtes."
+        ],
+        "title": "« La troisième bouffonne »",
+        "reason": "Les bouffonnes vous ont peint le visage et fait leur bouffonne"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在游末邦里往上城爬。其他人在下面守着台阶，只有阿尔菲诺还跟着你。街上有两个小丑迎面走来，一个是红衣小丑，一个是蓝衣小丑。你第一次来这座城的时候见过这两个小丑。小丑在游末邦过得很好，不想失去这样的日子。两个小丑告诉你，这里是死路一条。你和阿尔菲诺拔出武器。你要是输了，就上不去了。"
+        ],
+        "defeat": [
+          "红衣小丑和蓝衣小丑一边打，一边演着一出演过很多遍的节目。一个把彩色的木棒朝你的头扔过来，另一个用手杖勾住你的脚踝。阿尔菲诺喊你，红衣小丑却用一只铁圈把阿尔菲诺打倒在地。你的膝弯挨了一棍，倒在街中间。",
+          "“每个节目都需要第三个人，”红衣小丑说。蓝衣小丑按住你的双手，红衣小丑用白粉把你的脸涂白，画上一张咧得很大的红嘴，再把一顶挂着铃铛的帽子扣在你头上。游末邦的人在街上停下来看。“女士们先生们，”蓝衣小丑说，“光之战士，我们的新小丑！”",
+          "然后两个小丑拿你演起节目来。红衣小丑用一个填满东西的皮囊打你，你被迫倒下去。蓝衣小丑抓着铃铛把你拉起来，红衣小丑又打一下。你每倒一次，观众就笑，两个小丑就鞠一躬。他们演了十二遍。阿尔菲诺倒在原地，只能看着。最后两个小丑宣布，这个节目明天还在这里演，你也要上场。"
+        ],
+        "title": "第三个小丑",
+        "reason": "两个小丑把你的脸涂花，让你成了节目里的小丑"
+      }
+    }
+  }
+]

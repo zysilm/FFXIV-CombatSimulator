@@ -20,7 +20,6 @@ using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 using Lumina.Data.Parsing;
 using BepuSimulation = BepuPhysics.Simulation;
 using RenderModel = FFXIVClientStructs.FFXIV.Client.Graphics.Render.Model;
@@ -3838,7 +3837,7 @@ public unsafe partial class DismembermentController : IDisposable
             // sits exactly on its collision box for any orientation. (Was inverse-rotated, which left a
             // constant (R-I)*offset world gap that only vanished for an upright, yaw-only death pose.)
             c.GearExtraOffset = shapeSpec.OffsetWorld;
-            c.GearGroundY = BGCollisionModule.RaycastMaterialFilter(
+            c.GearGroundY = GroundQuery.Raycast(
                 new Vector3(spawnPos.X, spawnPos.Y + 5f, spawnPos.Z), new Vector3(0, -1, 0), out var groundHit, 80f)
                 ? groundHit.Point.Y : spawnPos.Y - 1.5f;
 
@@ -5474,7 +5473,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (dx * dx + dz * dz < 0.25f * 0.25f) return;
         c.GearGroundSampleX = bodyPos.X;
         c.GearGroundSampleZ = bodyPos.Z;
-        if (BGCollisionModule.RaycastMaterialFilter(
+        if (GroundQuery.Raycast(
                 new Vector3(bodyPos.X, bodyPos.Y + 5f, bodyPos.Z), new Vector3(0, -1, 0), out var hit, 80f)
             && hit.Point.Y <= bodyPos.Y + 0.05f)
             c.GearGroundY += (hit.Point.Y - c.GearGroundY) * 0.5f;
@@ -8161,7 +8160,7 @@ public unsafe partial class DismembermentController : IDisposable
 
         var patchY = aboveY - 1.5f;
         var anyHit = false;
-        if (BGCollisionModule.RaycastMaterialFilter(new Vector3(centerX, aboveY + 5f, centerZ), new Vector3(0, -1, 0), out var ch, 80f))
+        if (GroundQuery.Raycast(new Vector3(centerX, aboveY + 5f, centerZ), new Vector3(0, -1, 0), out var ch, 80f))
         { patchY = ch.Point.Y; anyHit = true; }
 
         var heights = new float[grid, grid];
@@ -8169,7 +8168,7 @@ public unsafe partial class DismembermentController : IDisposable
         for (int gx = 0; gx < grid; gx++)
         {
             var wx = ox + gx * step; var wz = oz + gz * step;
-            if (BGCollisionModule.RaycastMaterialFilter(new Vector3(wx, patchY + 5f, wz), new Vector3(0, -1, 0), out var gh, 80f))
+            if (GroundQuery.Raycast(new Vector3(wx, patchY + 5f, wz), new Vector3(0, -1, 0), out var gh, 80f))
             { heights[gx, gz] = gh.Point.Y; anyHit = true; }
             else heights[gx, gz] = patchY;
         }

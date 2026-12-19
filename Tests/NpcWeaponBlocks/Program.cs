@@ -1,6 +1,8 @@
 // NPC-only weapon models → job by model block (Npcs/NpcWeaponClassifier.cs), from the installed game data:
 // the derived block table, that no player catalogue model changes job, the named cases, and how many
-// humanoid BNpc/ENpc rows with an NPC-only main hand gain a job.
+// humanoid BNpc/ENpc rows with an NPC-only main hand gain a job. Weapons whose block says nothing take the job of
+// the game's motion table (chara/xls/weapontype/motion.wtd): which ones, that nothing else moved, and that their
+// kits are real and their motions exist in the stance (MotionWeapons.cs).
 using System.Diagnostics;
 using CombatSimulator.Npcs;
 using Lumina;
@@ -11,7 +13,8 @@ using var game = new GameData(sqpack);
 var items = game.GetExcelSheet<Item>()!;
 var jobs = game.GetExcelSheet<ClassJob>()!;
 var modelCharas = game.GetExcelSheet<ModelChara>()!;
-NpcWeaponClassifier.Initialize(() => items, () => jobs, () => modelCharas, null);
+NpcWeaponClassifier.Initialize(() => items, () => jobs, () => modelCharas, null,
+    () => game.GetFile(NpcWeaponClassifier.MotionTablePath)?.Data);
 
 var sw = Stopwatch.StartNew();
 var blocks = NpcWeaponClassifier.WeaponBlocks;
@@ -129,7 +132,7 @@ foreach (var kind in new[] { "BNpc", "ENpc" })
         if (w.JobId == 0) stay++;
         else if (Crafter(w.JobId)) gainCrafter++;
         else gainCombat++;
-        if (!perBlock.TryGetValue(w.Block, out var pb)) pb = (0, new(), w.JobId);
+        if (!perBlock.TryGetValue(w.Block, out var pb)) pb = (0, new(), blocks.TryGetValue(w.Block, out var own) ? own.JobId : 0);
         pb.Rows++; pb.Models.Add(w.ModelId);
         perBlock[w.Block] = pb;
     }
@@ -141,7 +144,7 @@ Console.WriteLine("| NPC-only block | Rows | Models | → Job |");
 Console.WriteLine("|---|---|---|---|");
 foreach (var (b, pb) in perBlock)
     Console.WriteLine($"| {b:D2}xx | {pb.Rows} | {string.Join(",", pb.Models.OrderBy(x => x).Take(10))}{(pb.Models.Count > 10 ? ",…" : "")} | " +
-                      $"{(pb.Job == 0 ? "none" : $"{pb.Job} {Abbr(pb.Job)}")} |");
+                      $"{(pb.Job == 0 ? "none (motion table below)" : $"{pb.Job} {Abbr(pb.Job)}")} |");
 
 // 4. Named cases.
 void Expect(string what, ulong packed, uint job, NpcAttackStyle style)
@@ -161,6 +164,8 @@ Expect("Alphinaud's grimoire 1703", 1703, 26, NpcAttackStyle.Magic);
 Expect("NPC-only bow 694", 694, 23, NpcAttackStyle.Ranged);
 // 90xx holds props (books, brooms, tools); its one job claim is an unnamed placeholder row.
 Expect("Prop 9001", 9001, 0, NpcAttackStyle.Auto);
+
+MotionWeapons.Run(game, failures);
 
 Console.WriteLine();
 Console.WriteLine(failures.Count == 0 ? "PASS" : "FAIL:\n  " + string.Join("\n  ", failures));

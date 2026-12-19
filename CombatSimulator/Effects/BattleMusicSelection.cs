@@ -35,17 +35,19 @@ internal static class BattleMusicSelection
         }
         else if (battle != 0)
         {
+            var questBattle = PreBattle.QuestBattleOf(battle);
+            // A Feast of Lies names a track per phase; its own entry is the last one, against Ran'jit.
+            var named = PreBattle.Find(battle)?.Music ?? (questBattle == 191 ? "BGM_RANJIT_BATTLE" : null);
             foreach (var t in territories)
             {
-                if (t.QuestBattle.RowId != battle) continue;
-                // The roster for A Feast of Lies represents the later Ran'jit phase.
+                if (t.QuestBattle.RowId != questBattle) continue;
                 foreach (var p in t.QuestBattle.Value.QuestBattleParams)
                 {
                     if (p.ScriptValue <= 1) continue;
                     var key = p.ScriptInstruction.ToString();
                     if (!key.StartsWith("BGM_", StringComparison.Ordinal) ||
                         (!key.Contains("BATTLE", StringComparison.Ordinal) && key is not ("BGM_LASTHALF" or "BGM_LATTER_HALF")) ||
-                        (battle == 191 && key != "BGM_RANJIT_BATTLE")) continue;
+                        (named != null && key != named)) continue;
                     if (Valid(p.ScriptValue)) return p.ScriptValue;
                 }
                 var track = t.BGM.RowId;

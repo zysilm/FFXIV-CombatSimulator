@@ -466,7 +466,11 @@ internal sealed class ReplaySettings : IHostSettingsSource
         foreach (var property in typeof(HostSettings).GetProperties(BindingFlags.Public | BindingFlags.Instance))
         {
             if (!values.TryGetValue(property.Name, out var value))
+            {
+                // Recorded only when it is not Standard; absent in every recording from before it existed.
+                if (property.Name == nameof(HostSettings.GroundContactMode)) { settings.GroundContactMode = 0; continue; }
                 throw new ReplayUnsupportedException($"setting {property.Name} is not in the recording");
+            }
             property.SetValue(settings, Decode(property.PropertyType, value));
         }
         return true;
@@ -569,6 +573,16 @@ internal sealed class ReplayLog : IRagdollLog
     public void Error(Exception exception, string message) => Problems.Add($"error: {message} ({exception.GetType().Name}: {exception.Message})\n{exception.StackTrace}");
 }
 
+/// <summary>The characters near the waiting target, as recorded (NearBodies records; none in older recordings).</summary>
+internal sealed class ReplayNearBodies : IHostNearBodies
+{
+    private readonly ReplaySource source;
+    public ReplayNearBodies(ReplaySource source) => this.source = source;
+
+    public int Read(System.Numerics.Vector3 center, float radius, List<NearBody> into) =>
+        source.Take(RecordType.NearBodies, inFrameOnly: true) is { } record ? IHostNearBodies.ReadRecord(record, into) : 0;
+}
+
 /// <summary>
 /// The host's pose board as the recording says it answered (PoseBoardRead records, read for mesh collider pieces,
 /// docs/MESH_COLLIDERS.md): each read takes the record its own call produced. Nothing a replay publishes is kept: the
@@ -581,6 +595,13 @@ internal sealed class ReplayPoseBoard : IHostPoseBoard
 
     public void Publish(nint actor, RootTransform root, ReadOnlySpan<BoneQs> pose) { }
     public void Withdraw(nint actor) { }
+
+    /// <summary>Capsules follow the board when the game read it for this character in this frame.</summary>
+    public bool CollidersFollow(nint actor)
+    {
+        var (_, index) = source.Peek(RecordType.PoseBoardRead, x => (nint)x[0].AsULong == actor);
+        return index >= source.FrameIndex && index >= 0 && (source.FrameEnd < 0 || index < source.FrameEnd);
+    }
 
     public bool TryRead(nint actor, out BoardPose pose)
     {

@@ -6,7 +6,6 @@ using CombatSimulator.Core;
 using Dalamud.Bindings.ImGui;
 using Dalamud.Game.ClientState.Conditions;
 using FFXIVClientStructs.FFXIV.Client.LayoutEngine;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 using Lumina.Excel.Sheets;
 using NativeActor = FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject;
 
@@ -29,11 +28,11 @@ public sealed unsafe partial class CombatSimulatorPlugin
         for (int height = 3; height <= 13; height += 2)
         {
             var from = new Vector3(pos.X, markerY + height, pos.Z);
-            if (BGCollisionModule.RaycastMaterialFilter(from, -Vector3.UnitY, out var surface, 2.1f) &&
+            if (Animation.GroundQuery.Raycast(from, -Vector3.UnitY, out var surface, 2.1f) &&
                 float.IsFinite(surface.Point.Y)) return surface.Point.Y;
         }
         var top = new Vector3(pos.X, markerY + 1, pos.Z);
-        return BGCollisionModule.RaycastMaterialFilter(top, -Vector3.UnitY, out var below, 13f)
+        return Animation.GroundQuery.Raycast(top, -Vector3.UnitY, out var below, 13f)
             ? below.Point.Y : float.NaN;
     }
     private bool triedRecoveryPlacement, placementPending;
@@ -329,7 +328,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
             }
             var pos = player.Position;
             // Accept the floor under the player, even if they walked away from the marker.
-            bool found = BGCollisionModule.RaycastMaterialFilter(pos + Vector3.UnitY * 2, -Vector3.UnitY, out var hit, 5f);
+            bool found = Animation.GroundQuery.Raycast(pos + Vector3.UnitY * 2, -Vector3.UnitY, out var hit, 5f);
             bool airborne = SceneAirborne();
             if (now >= nextLandingLog)
             {

@@ -67,8 +67,25 @@ public static unsafe class NpcWeaponClassifier
     /// <summary>A weapon model block as derived from the player catalogue.</summary>
     public readonly record struct WeaponBlock(int Block, uint JobId, NpcAttackStyle Style, int CatalogueModels);
 
-    /// <summary>What the classifier makes of a main-hand model no player item uses.</summary>
-    public readonly record struct NpcOnlyWeapon(ushort ModelId, int Block, uint JobId, int CatalogueModels);
+    /// <summary>What the classifier makes of a main-hand model no player item uses. <paramref name="Motion"/> is
+    /// the game's motion code when the job came from it, empty when it came from the block (or there is none).</summary>
+    public readonly record struct NpcOnlyWeapon(ushort ModelId, int Block, uint JobId, int CatalogueModels, string Motion);
+
+    // Blocks 80xx (and 11xx, 12xx) hold NPC-only weapons of every class, so the block says nothing there. The game's
+    // own table does: it maps ranges of weapon sets to the motion code that names the stance folder
+    // (bt_<code>_…) the character fights in, and the weaponskill motions live in that folder only. The job is the
+    // one whose player weapons carry the same code: 8003 (Gaius' gunblade) is "swd" like a paladin's sword and has
+    // no gunbreaker motions, 8004 (gauntlets that are part of the armour) is "clw", 8009 (Vergilia's spear) "2sp".
+    // Codes no player weapon has (gdt and emp: props; 2cb: crossbow) give no job. The stances are the Human skeleton's:
+    // DemiHuman and Monster models holding such a weapon (beastmen with 80xx staves and guns) are left alone.
+    public const string MotionTablePath = "chara/xls/weapontype/motion.wtd";
+
+    /// <summary>A range of weapon sets, from <paramref name="FirstSet"/> up to the next range, and its motion code.</summary>
+    private readonly record struct MotionRange(uint FirstSet, string Code);
+
+    private static MotionRange[] motionRanges = Array.Empty<MotionRange>();
+    // Motion code -> job and style of the player main-hand weapons that carry it.
+    private static readonly Dictionary<string, (uint JobId, NpcAttackStyle Style)> motionTable = new();
 
     private static readonly Dictionary<int, WeaponBlock> blockTable = new();
     // Build-time only: per block, the jobs, distinct model ids and weapon styles of its named items.
@@ -88,23 +105,26 @@ public static unsafe class NpcWeaponClassifier
     private static Func<ExcelSheet<Item>?>? itemSheet;
     private static Func<ExcelSheet<ClassJob>?>? classJobSheet;
     private static Func<ExcelSheet<ModelChara>?>? modelCharaSheet;
+    private static Func<byte[]?>? motionTableFile;
     private static IPluginLog? pluginLog;
     private static bool cacheBuilt;
 
     public static void Initialize(IDataManager dataManager, IPluginLog log)
         => Initialize(() => dataManager.GetExcelSheet<Item>(), () => dataManager.GetExcelSheet<ClassJob>(),
-            () => dataManager.GetExcelSheet<ModelChara>(), log);
+            () => dataManager.GetExcelSheet<ModelChara>(), log, () => dataManager.GetFile(MotionTablePath)?.Data);
 
     /// <summary>The same from bare sheets: the offline tests open the game data with Lumina directly.</summary>
     public static void Initialize(
         Func<ExcelSheet<Item>?> items,
         Func<ExcelSheet<ClassJob>?> classJobs,
         Func<ExcelSheet<ModelChara>?> modelCharas,
-        IPluginLog? log)
+        IPluginLog? log,
+        Func<byte[]?>? motionTableData = null)
     {
         itemSheet = items;
         classJobSheet = classJobs;
         modelCharaSheet = modelCharas;
+        motionTableFile = motionTableData;
         pluginLog = log;
         itemCategoryCache.Clear();
         itemJobCache.Clear();
@@ -112,6 +132,8 @@ public static unsafe class NpcWeaponClassifier
         jobClaims.Clear();
         blockTable.Clear();
         blockClaims.Clear();
+        motionRanges = Array.Empty<MotionRange>();
+        motionTable.Clear();
         cacheBuilt = false;
     }
 
@@ -121,7 +143,7 @@ public static unsafe class NpcWeaponClassifier
             return NpcAttackStyle.Auto;
 
         var weapon = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand).ModelId;
-        var style = DetectFromWeapon(weapon.Id, weapon.Type, weapon.Variant);
+        var style = DetectFromWeapon(weapon.Id, weapon.Type, weapon.Variant, IsHumanSkeleton(character));
 
         log?.Info(
             $"NPC weapon classify '{name ?? "unknown"}': " +
@@ -130,19 +152,20 @@ public static unsafe class NpcWeaponClassifier
         return style;
     }
 
-    public static NpcAttackStyle DetectFromPackedWeapon(ulong packedWeapon)
+    /// <param name="humanModel">Whether a Human model holds it: only those use the game's weapon stances.</param>
+    public static NpcAttackStyle DetectFromPackedWeapon(ulong packedWeapon, bool humanModel = true)
     {
         if (packedWeapon == 0)
             return NpcAttackStyle.Auto;
 
         var weapon = *(WeaponModelId*)&packedWeapon;
-        return DetectFromWeapon(weapon.Id, weapon.Type, weapon.Variant);
+        return DetectFromWeapon(weapon.Id, weapon.Type, weapon.Variant, humanModel);
     }
 
     /// <summary>
     /// Resolve the ClassJob that equips this character's main-hand weapon, via the weapon model →
-    /// Item.ClassJobUse map (an NPC-only model: its model block). Returns 0 when neither gives one
-    /// job (monster weapon, NPC-only block, ambiguous) — the caller then treats the enemy as monster/auto.
+    /// Item.ClassJobUse map (an NPC-only model: its model block, else its motion code). Returns 0 when none
+    /// gives one job (monster weapon, prop, ambiguous) — the caller then treats the enemy as monster/auto.
     /// </summary>
     public static uint DetectJobFromCharacter(Character* character)
     {
@@ -175,7 +198,7 @@ public static unsafe class NpcWeaponClassifier
         var weapon = character->DrawData.Weapon(DrawDataContainer.WeaponSlot.MainHand).ModelId;
         if (weapon.Id == 0)
             return false;
-        return RootOf(DetectJobFromWeapon(weapon.Id, weapon.Type, weapon.Variant)) == ArcherJobId;
+        return RootOf(DetectJobFromWeapon(weapon.Id, weapon.Type, weapon.Variant, IsHumanSkeleton(character))) == ArcherJobId;
     }
 
     private const uint ArcherJobId = 5;
@@ -199,16 +222,62 @@ public static unsafe class NpcWeaponClassifier
         return DetectJobFromWeapon(weapon.Id, weapon.Type, weapon.Variant);
     }
 
-    private static uint DetectJobFromWeapon(ushort id, ushort type, ushort variant)
+    private static uint DetectJobFromWeapon(ushort id, ushort type, ushort variant, bool humanModel = true)
     {
         EnsureItemCategoryCache();
         if (itemJobCache.TryGetValue(id, out var job))
             return job;
-        // NPC-only model: the job of its block (0 when the block has no single job).
-        return blockTable.TryGetValue(id / WeaponModelBlockSize, out var block) ? block.JobId : 0u;
+        return ResolveNpcOnly(id, humanModel).JobId;
     }
 
-    private static NpcAttackStyle DetectFromWeapon(ushort id, ushort type, ushort variant)
+    /// <summary>An NPC-only model: the job and style of its block, else (in a Human model's hand) of its motion code;
+    /// job 0 when neither has one.</summary>
+    private static (uint JobId, NpcAttackStyle Style, string Motion) ResolveNpcOnly(ushort id, bool humanModel)
+    {
+        if (blockTable.TryGetValue(id / WeaponModelBlockSize, out var block) && block.JobId != 0)
+            return (block.JobId, block.Style, string.Empty);
+
+        var code = humanModel ? MotionCodeOf(id) : string.Empty;
+        return motionTable.TryGetValue(code, out var motion) && motion.JobId != 0
+            ? (motion.JobId, motion.Style, code)
+            : (0u, NpcAttackStyle.Auto, string.Empty);
+    }
+
+    /// <summary>The motion code of a weapon set; empty when its block has no range of its own. The table leaves out
+    /// blocks it has nothing to say about (19xx, the props of abilities, would read as the 18xx daggers before it).</summary>
+    private static string MotionCodeOf(ushort id)
+    {
+        for (var i = motionRanges.Length - 1; i >= 0; i--)
+            if (motionRanges[i].FirstSet <= id)
+                return motionRanges[i].FirstSet / WeaponModelBlockSize == (uint)(id / WeaponModelBlockSize)
+                    ? motionRanges[i].Code
+                    : string.Empty;
+        return string.Empty;
+    }
+
+    /// <summary>The table: a 16-bit version (1) and entry count, then per entry the first set (32-bit) and the code
+    /// as four characters in reverse order. Ascending by set.</summary>
+    private static MotionRange[] ReadMotionTable(byte[]? data)
+    {
+        if (data == null || data.Length < 4 || BitConverter.ToUInt16(data, 0) != 1)
+            return Array.Empty<MotionRange>();
+        var ranges = new MotionRange[BitConverter.ToUInt16(data, 2)];
+        if (data.Length < 4 + ranges.Length * 8)
+            return Array.Empty<MotionRange>();
+        Span<char> code = stackalloc char[4];
+        for (var i = 0; i < ranges.Length; i++)
+        {
+            var at = 4 + i * 8;
+            var length = 0;
+            for (var c = 7; c >= 4; c--)
+                if (data[at + c] != 0)
+                    code[length++] = (char)data[at + c];
+            ranges[i] = new MotionRange(BitConverter.ToUInt32(data, at), new string(code[..length]));
+        }
+        return ranges;
+    }
+
+    private static NpcAttackStyle DetectFromWeapon(ushort id, ushort type, ushort variant, bool humanModel)
     {
         if (TryDetectFromItemCategory(id, out var itemStyle))
             return itemStyle;
@@ -216,17 +285,13 @@ public static unsafe class NpcWeaponClassifier
         if (PhysicalRangedWeaponModels.Contains(new WeaponModelKey(id, type, variant)))
             return NpcAttackStyle.Ranged;
 
-        // NPC-only model: the style of the block its job came from, so style and job agree.
-        if (id != 0 && !itemJobCache.ContainsKey(id) &&
-            blockTable.TryGetValue(id / WeaponModelBlockSize, out var block) && block.JobId != 0)
-            return block.Style;
-
-        return NpcAttackStyle.Auto;
+        // NPC-only model: the style of the block or motion code its job came from, so style and job agree.
+        return id != 0 && !itemJobCache.ContainsKey(id) ? ResolveNpcOnly(id, humanModel).Style : NpcAttackStyle.Auto;
     }
 
     /// <summary>
-    /// The block inference for a main-hand model no player item uses; null when the weapon is empty
-    /// or is a catalogue model (the exact lookup decides those). JobId 0 = no single job for the block.
+    /// The block or motion-code inference for a main-hand model no player item uses; null when the weapon is
+    /// empty or is a catalogue model (the exact lookup decides those). JobId 0 = neither names one job.
     /// </summary>
     public static NpcOnlyWeapon? DescribeNpcOnlyWeapon(ulong packedWeapon)
     {
@@ -237,9 +302,8 @@ public static unsafe class NpcWeaponClassifier
         if (itemJobCache.ContainsKey(id))
             return null;
         var b = id / WeaponModelBlockSize;
-        return blockTable.TryGetValue(b, out var block)
-            ? new NpcOnlyWeapon(id, b, block.JobId, block.CatalogueModels)
-            : new NpcOnlyWeapon(id, b, 0, 0);
+        var (job, _, motion) = ResolveNpcOnly(id, humanModel: true);
+        return new NpcOnlyWeapon(id, b, job, blockTable.TryGetValue(b, out var block) ? block.CatalogueModels : 0, motion);
     }
 
     /// <summary>The derived block table (block → job, style, catalogue model count), for the offline checks.</summary>
@@ -292,6 +356,11 @@ public static unsafe class NpcWeaponClassifier
                 }
             }
 
+            motionRanges = ReadMotionTable(motionTableFile?.Invoke());
+            if (motionRanges.Length == 0 && motionTableFile != null)
+                pluginLog?.Warning($"NPC weapons: {MotionTablePath} could not be read; weapons outside a class block auto-attack only.");
+            var motionClaims = new Dictionary<string, BlockClaims>();
+
             foreach (var item in sheet)
             {
                 // Job map: any item that declares an equipping job and carries a weapon model.
@@ -306,6 +375,9 @@ public static unsafe class NpcWeaponClassifier
                     {
                         AddBlockClaim(item.ModelMain, job, style);
                         AddBlockClaim(item.ModelSub, job, style);
+                        // Main hands only: the code says how the character stands.
+                        if (item.EquipSlotCategory.ValueNullable?.MainHand == 1)
+                            AddMotionClaim(motionClaims, item.ModelMain, job, style);
                     }
                 }
 
@@ -329,16 +401,14 @@ public static unsafe class NpcWeaponClassifier
             var blocksResolved = 0;
             foreach (var (b, claims) in blockClaims)
             {
-                var blockJob = ResolveClaims(claims.Jobs);
-                // One style per block (all its items ranged, or all magic, or all melee/other).
-                var blockStyle = NpcAttackStyle.Auto;
-                if (claims.Styles.Count == 1)
-                    foreach (var only in claims.Styles) blockStyle = only;
-                blockTable[b] = new WeaponBlock(b, blockJob, blockJob != 0 ? blockStyle : NpcAttackStyle.Auto,
-                    claims.Models.Count);
+                var (blockJob, blockStyle) = ResolveJobAndStyle(claims);
+                blockTable[b] = new WeaponBlock(b, blockJob, blockStyle, claims.Models.Count);
                 if (blockJob != 0) blocksResolved++;
             }
             blockClaims.Clear();
+
+            foreach (var (code, claims) in motionClaims)
+                motionTable[code] = ResolveJobAndStyle(claims);
 
             // 13xx holds only NPC-only pistols (Merlwyb, Rhoswen, pirates: 67 NPCs, all gun wielders), so no
             // player item speaks for it; set by hand (user decision 2026-12-18): machinist, ranged.
@@ -351,7 +421,8 @@ public static unsafe class NpcWeaponClassifier
             pluginLog?.Info(
                 $"NPC weapon caches built: {itemCategoryCache.Count} style mappings, " +
                 $"{itemJobCache.Count} job mappings ({poisoned} ambiguous), " +
-                $"{blocksResolved}/{blockTable.Count} model blocks with one job.");
+                $"{blocksResolved}/{blockTable.Count} model blocks with one job, " +
+                $"{motionTable.Count} motion codes from {motionRanges.Length} ranges.");
         }
         catch (Exception ex)
         {
@@ -409,6 +480,27 @@ public static unsafe class NpcWeaponClassifier
         claims.Jobs.Add(job);
         claims.Models.Add(setId);
         claims.Styles.Add(style);
+    }
+
+    private static void AddMotionClaim(Dictionary<string, BlockClaims> all, ulong packedModel, uint job, NpcAttackStyle style)
+    {
+        var code = MotionCodeOf(UnpackModel(packedModel).Id);
+        if (code.Length == 0)
+            return;
+        if (!all.TryGetValue(code, out var claims))
+            all[code] = claims = new BlockClaims();
+        claims.Jobs.Add(job);
+        claims.Styles.Add(style);
+    }
+
+    /// <summary>The one job behind the claims, and their style when they all share it (all ranged, all magic, or all melee).</summary>
+    private static (uint JobId, NpcAttackStyle Style) ResolveJobAndStyle(BlockClaims claims)
+    {
+        var job = ResolveClaims(claims.Jobs);
+        var style = NpcAttackStyle.Auto;
+        if (job != 0 && claims.Styles.Count == 1)
+            foreach (var only in claims.Styles) style = only;
+        return (job, style);
     }
 
     private static uint ResolveClaims(HashSet<uint> jobs)

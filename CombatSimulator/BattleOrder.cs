@@ -15,7 +15,8 @@ namespace CombatSimulator;
 // row. A chain without a main scenario prerequisite starts after the last main scenario quest
 // of its expansion at or below its first quest's level. A duty sits right after the quest that unlocks it
 // (Quest.InstanceContentUnlock), or by its required level the same way when none does.
-// A duty's rooms run Boss 1, Boss 2, ... then the final boss.
+// A duty's rooms run Boss 1, Boss 2, ... then the final boss; a quest battle's earlier fights
+// Pre 1, Pre 2, ... then the quest battle.
 //
 // Duty order (Dungeon, Trial and Raid filters): the Duty Finder's own order,
 // ContentFinderCondition.SortKey, then the rooms as above.
@@ -131,8 +132,9 @@ internal sealed class BattleOrder
                 continue;
             }
             var quest = QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id));
+            int part = PreBattle.Find(roster.Battle) is { } pre ? (int)pre.Number : int.MaxValue;
             storyKeys.Add((roster.Battle, quest == 0 ? new(int.MaxValue, 0, 0, int.MaxValue, 0, 0, roster.Battle)
-                : QuestKey(quest, 0, roster.Battle, 0)));
+                : QuestKey(quest, 0, roster.Battle, part)));
         }
         var result = new BattleOrder();
         int i = 0;

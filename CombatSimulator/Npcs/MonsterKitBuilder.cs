@@ -25,7 +25,8 @@ public readonly record struct MonsterActionCandidate(
     bool TargetsAllies,
     bool DeadTargetOnly,
     bool HasOmen,
-    ushort TimelineId);
+    ushort TimelineId,
+    bool TogglesVisibility = false);
 
 /// <summary>
 /// Chooses which of a monster family's real actions a simulated monster uses. The family's
@@ -43,6 +44,9 @@ public static class MonsterKitBuilder
     public const float MaxLineLength = 20f;
     /// <summary>Casts longer than this are special mechanics (enrage timers, add phases).</summary>
     public const float MaxCastSeconds = 6f;
+
+    /// <summary>Widest rectangle a clamped row keeps, the limit borrowed areas already have.</summary>
+    public const float MaxLineWidth = 15f;
 
     private const uint CategoryAutoAttack = 1;
     private const uint CategorySpell = 2;
@@ -94,6 +98,56 @@ public static class MonsterKitBuilder
             !c.TargetsAllies &&
             c.CastSeconds <= MaxCastSeconds);
 
+    /// <summary>
+    /// Second pass, for a family whose normal selection is empty: the same attacks, with the size and cast-length
+    /// limits left to <see cref="Clamp"/>. A self-targeted single row with an attack type counts as a single-target
+    /// attack. Utility rows (no attack type) and timelines that make the actor vanish or appear stay out.
+    /// </summary>
+    public static bool IsUsableClamped(in MonsterActionCandidate c)
+    {
+        if (string.IsNullOrWhiteSpace(c.Name) || !IsMotionUsable(c))
+            return false;
+        return CastTypeMapping.Map(c.CastType, c.Range, c.CanTargetHostile) == AoeShape.Single
+            ? c.CastType == 1
+            : c.EffectRange > 0f;
+    }
+
+    /// <summary>
+    /// Whether a row's timeline may be played as a bare auto-attack motion (no area, no VFX) when no row of the
+    /// family is fit to lend them: an attack (spell or weaponskill with an attack type) that is neither a
+    /// movement nor aimed at allies or the dead. Its size and cast length do not matter.
+    /// </summary>
+    public static bool IsMotionUsable(in MonsterActionCandidate c)
+        => c.Category is (CategorySpell or CategoryWeaponskill) &&
+           c.AttackType != 0 &&
+           !c.DeadTargetOnly && !c.TargetsAllies && !c.TogglesVisibility &&
+           !CastTypeMapping.IsCharge(c.CastType) && c.CastType != 7;
+
+    /// <summary>The row with its area and cast brought down to the limits above.</summary>
+    public static MonsterActionCandidate Clamp(in MonsterActionCandidate c)
+    {
+        var line = CastTypeMapping.Map(c.CastType, c.Range, c.CanTargetHostile) == AoeShape.Line;
+        return c with
+        {
+            EffectRange = Math.Min(c.EffectRange, line ? MaxLineLength : MaxAreaRadius),
+            XAxisModifier = Math.Min(c.XAxisModifier, MaxLineWidth),
+            CastSeconds = Math.Min(c.CastSeconds, MaxCastSeconds),
+        };
+    }
+
+    /// <summary>
+    /// Cone angle for a row whose omen gives none: that of the family's cones of the same cast type played with the
+    /// same motion (timeline length and strike frame), when they agree. Null otherwise.
+    /// </summary>
+    public static float? SiblingConeAngle(byte castType, (int Length, int Strike) motion,
+        IEnumerable<(byte CastType, (int Length, int Strike) Motion, float Angle)> known)
+    {
+        if (motion.Length <= 0 || motion.Strike <= 0)
+            return null;
+        var angles = known.Where(k => k.CastType == castType && k.Motion == motion).Select(k => k.Angle).Distinct().ToList();
+        return angles.Count == 1 ? angles[0] : null;
+    }
+
     public static bool IsArea(in MonsterActionCandidate c)
         => CastTypeMapping.Map(c.CastType, c.Range, c.CanTargetHostile) != AoeShape.Single;
 
@@ -103,14 +157,20 @@ public static class MonsterKitBuilder
     /// monster still presses something between big casts. Deterministic for a given input.
     /// </summary>
     public static List<MonsterActionCandidate> Select(IEnumerable<MonsterActionCandidate> candidates, int maxSkills)
+        => Pick(candidates.Where(c => IsUsable(c)), maxSkills);
+
+    /// <summary>The same choice among the clamped rows of the second pass (<see cref="IsUsableClamped"/>).</summary>
+    public static List<MonsterActionCandidate> SelectClamped(IEnumerable<MonsterActionCandidate> candidates, int maxSkills)
+        => Pick(candidates.Where(c => IsUsableClamped(c)).Select(c => Clamp(c)), maxSkills);
+
+    private static List<MonsterActionCandidate> Pick(IEnumerable<MonsterActionCandidate> usable, int maxSkills)
     {
         if (maxSkills <= 0)
             return new List<MonsterActionCandidate>();
 
         // Several rows often share one animation (per-duty copies of the same skill); one per
         // timeline, then one per name, preferring the row that has an omen and a cast.
-        var distinct = candidates
-            .Where(c => IsUsable(c))
+        var distinct = usable
             .OrderByDescending(c => c.HasOmen)
             .ThenByDescending(c => c.CastSeconds > 0f)
             .ThenBy(c => c.ActionId)

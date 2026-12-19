@@ -69,6 +69,7 @@ internal sealed class ConfigRagdollSettings : IHostSettingsSource
         if (Bits(s.RagdollSquashIntensity) != Bits(c.RagdollSquashIntensity)) { s.RagdollSquashIntensity = c.RagdollSquashIntensity; changed = true; }
         if (s.RagdollSquashStretch != c.RagdollSquashStretch) { s.RagdollSquashStretch = c.RagdollSquashStretch; changed = true; }
         if (s.RagdollTriggerMode != c.RagdollTriggerMode) { s.RagdollTriggerMode = c.RagdollTriggerMode; changed = true; }
+        if (s.GroundContactMode != c.GroundContactDetection) { s.GroundContactMode = c.GroundContactDetection; changed = true; }
         if (s.RagdollVerboseLog != c.RagdollVerboseLog) { s.RagdollVerboseLog = c.RagdollVerboseLog; changed = true; }
         if (s.RagdollWaterBuoyancy != c.RagdollWaterBuoyancy) { s.RagdollWaterBuoyancy = c.RagdollWaterBuoyancy; changed = true; }
         if (s.RagdollWaterLiquid != c.RagdollWaterLiquid) { s.RagdollWaterLiquid = c.RagdollWaterLiquid; changed = true; }

@@ -67,6 +67,15 @@ public sealed class NpcTimelineVfxTrackProvider
         return projectileTimelines.Contains(tmbPath);
     }
 
+    private readonly Dictionary<string, int> lengths = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>The timeline's authored length in frames, 0 when unknown.</summary>
+    internal int Length(string tmbPath)
+    {
+        GetTrack(tmbPath);
+        return lengths.GetValueOrDefault(tmbPath);
+    }
+
     private readonly Dictionary<string, NpcTimelineVfxRole> roleCache =
         new(StringComparer.OrdinalIgnoreCase);
 
@@ -110,6 +119,9 @@ public sealed class NpcTimelineVfxTrackProvider
                 if (offset > data.Length - 8) { timing.Reject(); break; }
                 var size = ReadInt32(data, offset + 4);
                 if (size < 8 || size > data.Length - offset) { timing.Reject(); break; }
+
+                if (HasMagic(data, offset, "TMDH") && size >= 16)
+                    lengths[tmbPath] = ReadInt16(data, offset + 12);
 
                 if (HasMagic(data, offset, "C011") && size == 20 && ReadInt32(data, offset + 12) == 1)
                 {

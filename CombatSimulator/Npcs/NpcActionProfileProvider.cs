@@ -13,7 +13,7 @@ namespace CombatSimulator.Npcs;
 /// Builds a simulated enemy's behavior straight from its weapon — no manual action-type
 /// selection. A humanoid whose main-hand weapon resolves to a job (<see cref="NpcWeaponClassifier"/>)
 /// casts that job's real damage kit (<see cref="JobActionKitProvider"/>) at the sim enemy level;
-/// monsters and NPC-only weapons resolve to no job and auto-attack only. Training dummies never
+/// monsters and weapons without a job (props) resolve to no job and auto-attack only. Training dummies never
 /// attack. This replaces the old template-per-behavior-type system (BasicMelee/Ranged/Boss with
 /// hardcoded fake skills).
 /// </summary>
@@ -44,7 +44,7 @@ public class NpcActionProfileProvider
 
     /// <summary>
     /// Derive an enemy's behavior. <paramref name="jobId"/> is the ClassJob the weapon resolved to
-    /// (0 = monster / NPC-only weapon → auto-attack only). <paramref name="weaponStyle"/> sets the
+    /// (0 = monster / prop in hand → auto-attack only). <paramref name="weaponStyle"/> sets the
     /// auto-attack motion; <paramref name="level"/> caps the job kit.
     /// </summary>
     public NpcBehavior Create(string npcName, uint jobId, NpcAttackStyle weaponStyle, int level, uint bNpcBaseId = 0,

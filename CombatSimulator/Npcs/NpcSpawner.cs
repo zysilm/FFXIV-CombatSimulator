@@ -478,15 +478,17 @@ public unsafe partial class NpcSpawner : IDisposable
                     $"MH=0x{mainHandWeapon:X} OH=0x{offHandWeapon:X}" +
                     (weaponOverride.OffHandItemId != 0 ? $" with {weaponOverride.OffHandItemId} '{weaponOverride.OffHandItemName}'" : ""));
             }
-            var weaponStyle = NpcWeaponClassifier.DetectFromPackedWeapon(mainHandWeapon);
+            var weaponStyle = NpcWeaponClassifier.DetectFromPackedWeapon(mainHandWeapon, weaponUsesHumanJob);
             var jobId = weaponUsesHumanJob
                 ? NpcWeaponClassifier.DetectJobFromPackedWeapon(mainHandWeapon)
                 : 0u;
-            // A bespoke NPC-only weapon takes the job of its model block (or none): say which.
+            // A bespoke NPC-only weapon takes the job of its model block or motion code (or none): say which.
             if (weaponUsesHumanJob && NpcWeaponClassifier.DescribeNpcOnlyWeapon(mainHandWeapon) is { } npcOnly)
                 log.Info(npcOnly.JobId != 0
-                    ? $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; block {npcOnly.Block} → job {npcOnly.JobId} ({npcOnly.CatalogueModels} catalogue models in block), style={weaponStyle}"
-                    : $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; no single job for block {npcOnly.Block}; auto-attack only");
+                    ? npcOnly.Motion.Length > 0
+                        ? $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; motion {npcOnly.Motion} → job {npcOnly.JobId}, style={weaponStyle}"
+                        : $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; block {npcOnly.Block} → job {npcOnly.JobId} ({npcOnly.CatalogueModels} catalogue models in block), style={weaponStyle}"
+                    : $"NPC weapon classify '{npcName}': model {npcOnly.ModelId} is NPC-only; no single job for block {npcOnly.Block} or its motion; auto-attack only");
             // A bare-handed humanoid ENpc fights with its fists — pugilist/monk kit.
             if (jobId == 0 && mainHandWeapon == 0 && weaponUsesHumanJob)
                 jobId = NpcWeaponClassifier.MonkJobId;

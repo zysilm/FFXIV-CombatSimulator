@@ -13,7 +13,6 @@ using Dalamud.Game.ClientState.Keys;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 using GameCameraManager = FFXIVClientStructs.FFXIV.Client.Game.Control.CameraManager;
 
 namespace CombatSimulator.Npcs;
@@ -1073,7 +1072,7 @@ public unsafe partial class EnemyControlController : IDisposable
     {
         const float rayStart = 2f;
         const float rayDist = 50f;
-        if (BGCollisionModule.RaycastMaterialFilter(
+        if (Animation.GroundQuery.Raycast(
                 new Vector3(x, refY + rayStart, z), new Vector3(0, -1f, 0), out var hit, rayDist))
             return hit.Point.Y;
 

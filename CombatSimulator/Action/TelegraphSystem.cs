@@ -62,6 +62,8 @@ public sealed class ActiveTelegraph
     public bool ModelTimelineOwnsVfx;
     /// <summary>Cast/channel VFX already spawned when this telegraph began — the strike skips it.</summary>
     public bool CastVfxPlayed;
+    /// <summary>Whether its skill effects are shown (Limited); null in the other modes.</summary>
+    internal SkillUse? VfxUse;
     // After the circle closes (perfect moment), a short window where a late guard still counts.
     public bool InGrace;
     public float GraceRemaining;
@@ -158,6 +160,15 @@ public sealed class TelegraphSystem
                      (frames.Length > 0
                          ? $": strike at C011 f{frames[0]} (projectile), windup {windup:F2}s."
                          : $": {(fly >= 0 ? $"C011 f{fly} outside frames {NpcStrikeTiming.FirstStrikeFrame}..{NpcStrikeTiming.LastStrikeFrame}" : "no C011")} (projectile), fixed windup {windup:F2}s."));
+
+        // Snapshot the attack's area now (origin, facing, size), draw it, and hit against exactly it at
+        // the strike. An auto-attack that plays a borrowed area row's animation takes that row's area; a
+        // melee swing with no area sweeps a frontal cone; ranged/magic single-target hits the target alone.
+        var shape = SnapshotShape(combatEngine, source, req, target, prepared?.ActionId ?? 0, out var areaActionId);
+        // Before anything asks for an effect: a skill at the player is shown from its start.
+        var vfxUse = animationController.BeginSkill(source.SimulatedEntityId, req.IsAutoAttack,
+            target.IsPlayer || ReachesPlayer(false, shape));
+
         var release = (req.Style is NpcAttackStyle.Ranged or NpcAttackStyle.Magic ||
             (req.IsAutoAttack && req.Style == NpcAttackStyle.Auto && frames.Length == 0))
             ? animationController.PrepareRangedRelease(source, req.ActionId, req.IsAutoAttack)
@@ -188,10 +199,6 @@ public sealed class TelegraphSystem
                 castVfxPlayed = animationController.PlayNpcCastVfx(source, castData);
         }
 
-        // Snapshot the attack's area now (origin, facing, size), draw it, and hit against exactly it at
-        // the strike. An auto-attack that plays a borrowed area row's animation takes that row's area; a
-        // melee swing with no area sweeps a frontal cone; ranged/magic single-target hits the target alone.
-        var shape = SnapshotShape(combatEngine, source, req, target, prepared?.ActionId ?? 0, out var areaActionId);
         if (req.IsAutoAttack && shape.IsArea && !shape.IsSwing && loggedBorrowedAreas.Add(areaActionId))
             log.Info($"Telegraph: {source.Name}'s auto-attack takes the area of borrowed action {areaActionId} " +
                      $"({shape.Kind} r{shape.Radius:F1} w{shape.Width:F1} {float.RadiansToDegrees(shape.HalfAngleRad * 2f):F0}°, " +
@@ -222,6 +229,7 @@ public sealed class TelegraphSystem
             ModelVfxActionId = modelVfxActionId,
             ModelTimelineOwnsVfx = modelTimelineOwnsVfx,
             CastVfxPlayed = castVfxPlayed,
+            VfxUse = vfxUse,
         };
         UpdatePlayerThreat(telegraph);
         AddMarker(telegraph);
@@ -253,10 +261,12 @@ public sealed class TelegraphSystem
             {
                 // The attack never strikes: nothing reached the player.
                 t.PlayerInStrike = false;
+                t.VfxUse?.Contact(false, last: true);
                 Finish(t, TelegraphOutcome.Dodged);
                 continue;
             }
             UpdatePlayerThreat(t);
+            t.VfxUse?.Hold(t.PlayerInStrike);
 
             if (t.ReleasePath is { } releasePath)
             {
@@ -368,11 +378,21 @@ public sealed class TelegraphSystem
     /// guard ring (<see cref="TelegraphGuardRules"/>): live, every tick while the telegraph is pending.
     /// </summary>
     private void UpdatePlayerThreat(ActiveTelegraph t)
+        => t.PlayerInStrike = ReachesPlayer(t.TargetIsPlayer, t.Shape);
+
+    private bool ReachesPlayer(bool targetIsPlayer, in TelegraphShape shape)
     {
         var player = combatEngine.State.PlayerState;
-        t.PlayerInStrike = TelegraphGuardRules.PlayerInStrike(
-            t.TargetIsPlayer, t.Shape, player.IsAlive, combatEngine.GetSimulatedEntityPosition(player));
+        return TelegraphGuardRules.PlayerInStrike(
+            targetIsPlayer, shape, player.IsAlive, combatEngine.GetSimulatedEntityPosition(player));
     }
+
+    /// <summary>
+    /// This contact lands now; <see cref="ActiveTelegraph.PlayerInStrike"/> says whether on the player, guarded or not.
+    /// Told before the contact's effects are requested, so they follow it.
+    /// </summary>
+    private static void JudgeEffects(ActiveTelegraph t)
+        => t.VfxUse?.Contact(t.PlayerInStrike, last: t.Burst == null || t.Burst.Index + 1 >= t.Frames.Length);
 
     /// <summary>Areas (skills, borrowed rows, melee swings) resolve everyone standing in them, not just the primary.</summary>
     private static bool HasArea(ActiveTelegraph t) => EnemyAttackArea.HitArea(t.Shape) != null;
@@ -443,10 +463,15 @@ public sealed class TelegraphSystem
     private void DoGuard(ActiveTelegraph t, bool primaryInside, SimulatedEntityState target)
     {
         playerPerfectGuard();
+        JudgeEffects(t);
         var playerId = TelegraphGuardRules.GuardSpares(t.TargetIsPlayer, t.Request.TargetId, combatEngine.State.PlayerState.EntityId);
         var struckOthers = HasArea(t) && ResolveStrike(t, playerId).Success;
         if (!t.WindupAnimationPlayed && !struckOthers)
             PlayWhiffSwing(t);
+        // Nobody was struck, so nothing asked for the effects; in Limited a guarded skill shows them on the player.
+        if (!struckOthers && t.VfxUse is { Auto: false } && !t.ModelTimelineOwnsVfx)
+            combatEngine.PlayGuardedSkillVfx(t.Source.State,
+                t.ModelVfxActionId != 0 ? t.ModelVfxActionId : t.Request.ActionId, t.CastVfxPlayed);
         if (!t.TargetIsPlayer)
             log.Info($"Guard: guarded {t.Source.Name}'s strike aimed at {target.Name}; " +
                      (primaryInside ? "companion still struck." : "companion was out of the area."));
@@ -464,6 +489,7 @@ public sealed class TelegraphSystem
         // sync with the circle closing. (Same path normal mode uses, so feedback matches.) The
         // engine ties the sound/hit-react to a swing, so on a HIT this is the one case that can
         // briefly double-swing when a windup swing already played.
+        JudgeEffects(t);
         ResolveStrike(t);
         Finish(t, TelegraphOutcome.Hit);
     }
@@ -471,6 +497,7 @@ public sealed class TelegraphSystem
     private void DoDodge(ActiveTelegraph t)
     {
         // The primary stepped out, but a real area still lands on whoever else is inside it.
+        JudgeEffects(t);
         var struckOthers = HasArea(t) && ResolveStrike(t).Success;
         if (!t.WindupAnimationPlayed && !struckOthers)
             PlayWhiffSwing(t);
@@ -485,12 +512,16 @@ public sealed class TelegraphSystem
         // from the model family, which on a monster is some other skill's animation.
         if (config.EnemyMonsterRealSkills && !t.Request.IsAutoAttack &&
             t.Request.Style is NpcAttackStyle.Melee or NpcAttackStyle.Auto)
-            animationController.PlayNpcWindupPose(t.Source, t.Request.ActionId);
+            PlayWhiffPose(t);
         else if (t.Request.Style is NpcAttackStyle.Melee or NpcAttackStyle.Auto)
             animationController.PlayNpcMeleeAnimationOnly(t.Source);
         else
-            animationController.PlayNpcWindupPose(t.Source, t.Request.ActionId);
+            PlayWhiffPose(t);
     }
+
+    private void PlayWhiffPose(ActiveTelegraph t)
+        => animationController.PlayNpcWindupPose(t.Source, t.Request.ActionId,
+            combatEngine.State.PlayerState.EntityId, out t.ModelVfxActionId, out t.ModelTimelineOwnsVfx);
 
     // Physical melee swings (auto-attacks AND melee weaponskills) play their real animation at the
     // START of the windup and get single-swing suppression at the strike — so the swing reads as a

@@ -11,7 +11,8 @@ using Lumina.Excel.Sheets;
 
 namespace CombatSimulator.Animation;
 
-public readonly record struct NpcModelActionSelection(uint ActionId, ushort TimelineId);
+/// <param name="MotionOnly">Play the timeline without any VFX, its own included: a big move's swing lent to an auto-attack.</param>
+public readonly record struct NpcModelActionSelection(uint ActionId, ushort TimelineId, bool MotionOnly = false);
 
 /// <summary>
 /// Resolves attack animations that belong to a DemiHuman/Monster model's own <c>mon_sp</c>
@@ -24,6 +25,7 @@ public sealed class NpcModelActionTimelineProvider
 
     private readonly IDataManager dataManager;
     private readonly IPluginLog log;
+    private readonly NpcTimelineVfxTrackProvider tracks;
     private readonly Dictionary<uint, FamilyEntry> cache = new();
     private readonly Dictionary<uint, ushort> lastSelection = new();
 
@@ -33,8 +35,8 @@ public sealed class NpcModelActionTimelineProvider
         /// <summary>
         /// One entry per timeline: the family's Action rows that
         /// <see cref="MonsterKitBuilder.IsAnimationUsable"/> accepts, or every timeline (ActionId 0)
-        /// when no Action row is linked at all. Empty when linked rows exist but none is usable —
-        /// the generic auto-attack then plays.
+        /// when no Action row is linked at all. When linked rows exist but none is usable, the motions of
+        /// its attack rows alone (MotionOnly); empty when it has none — the generic auto-attack then plays.
         /// </summary>
         public NpcModelActionSelection[] AttackPool { get; init; } = Array.Empty<NpcModelActionSelection>();
         /// <summary>
@@ -49,8 +51,9 @@ public sealed class NpcModelActionTimelineProvider
         public string Tier { get; init; } = "none";
     }
 
-    public NpcModelActionTimelineProvider(IDataManager dataManager, IPluginLog log)
+    public NpcModelActionTimelineProvider(IDataManager dataManager, IPluginLog log, NpcTimelineVfxTrackProvider tracks)
     {
+        this.tracks = tracks;
         this.dataManager = dataManager;
         this.log = log;
     }
@@ -165,6 +168,64 @@ public sealed class NpcModelActionTimelineProvider
     public IReadOnlyList<uint> GetLinkedActionIds(uint modelCharaId)
         => modelCharaId == 0 ? Array.Empty<uint>() : GetFamily(modelCharaId).LinkedActionIds;
 
+    private const int CueFrames = 4, WithSwing = 3;
+
+    /// <summary>
+    /// Attack motions of a family without any Action row, best first, for single-target skills made of the
+    /// model's own timelines. A timeline counts as an attack when it has a strike frame with an effect of the
+    /// model's own on it (a cast pose, a walk-on or a transformation has none). First those whose effect lands
+    /// on the target, then those released like an attack (a common release effect at frame 0), then the rest.
+    /// Only a family with no such timeline uses those whose effect starts with the swing instead.
+    /// Empty for families with Action rows.
+    /// </summary>
+    public IReadOnlyList<ushort> OwnAttackMotions(uint modelCharaId)
+    {
+        if (modelCharaId == 0 || GetFamily(modelCharaId) is not { LinkedActionIds.Length: 0 } family)
+            return Array.Empty<ushort>();
+
+        var ranked = new List<(int Rank, ushort Timeline)>();
+        var sheet = dataManager.GetExcelSheet<ActionTimeline>();
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var timeline in family.AllTimelines.Order())
+        {
+            if (MonsterActionRows.TogglesVisibility(sheet?.GetRowOrDefault(timeline)?.Key.ExtractText()) ||
+                ResolveTmbPath(modelCharaId, timeline) is not { } path ||
+                tracks.StrikeFrames(path) is not { Length: > 0 } frames ||
+                !seen.Add(path))
+                continue;
+
+            bool before = false, onStrike = false, onTarget = tracks.HasProjectile(path), released = false;
+            foreach (var e in tracks.GetTrack(path))
+            {
+                if (e.Path.StartsWith("vfx/common/", StringComparison.OrdinalIgnoreCase))
+                {
+                    released |= e.DelaySeconds <= 0f;
+                    continue;
+                }
+                var late = e.DelaySeconds * 30f - frames[0];
+                before |= late < 0f;
+                if (MathF.Abs(late) > CueFrames + 0.5f)
+                    continue;
+                onStrike = true;
+                onTarget |= (e.Role & NpcTimelineVfxRole.Impact) != 0;
+            }
+            if (onStrike || onTarget)
+                ranked.Add((onTarget ? 0 : released ? 1 : 2, timeline));
+            else if (before)
+                ranked.Add((released ? WithSwing : WithSwing + 1, timeline));
+        }
+        ranked.Sort();
+        if (ranked.Count > 0 && ranked[0].Rank < WithSwing)
+            ranked.RemoveAll(static r => r.Rank >= WithSwing);
+        return ranked.Select(static r => r.Timeline).ToArray();
+    }
+
+    /// <summary>The timeline's length and first strike frame (0 = none), to tell whether two timelines are one motion.</summary>
+    public (int Length, int Strike) MotionOf(uint modelCharaId, ushort timelineId)
+        => ResolveTmbPath(modelCharaId, timelineId) is { } path
+            ? (tracks.Length(path), tracks.StrikeFrames(path) is { Length: > 0 } frames ? frames[0] : 0)
+            : default;
+
     /// <summary>Whether <paramref name="timelineId"/> belongs to the model's own family.</summary>
     public bool FamilyContainsTimeline(uint modelCharaId, ushort timelineId)
         => modelCharaId != 0 && timelineId != 0 && GetFamily(modelCharaId).AllTimelines.Contains(timelineId);
@@ -207,27 +268,9 @@ public sealed class NpcModelActionTimelineProvider
                 // current actor's skeleton family when they play. Only admit a template when
                 // that exact family's TMB exists; otherwise PlayTimeline would address a
                 // nonexistent resource and leave the actor motionless.
-                var templatePool = new List<NpcModelActionSelection>();
-                foreach (var row in timelineSheet)
-                {
-                    if (row.RowId > ushort.MaxValue)
-                        continue;
-
-                    var key = row.Key.ExtractText();
-                    if (!key.StartsWith(SkeletonTemplatePrefix, StringComparison.OrdinalIgnoreCase))
-                        continue;
-
-                    var suffix = key.AsSpan(SkeletonTemplatePrefix.Length);
-                    if (suffix.Length != 3 || !int.TryParse(suffix, out var specialIndex))
-                        continue;
-
-                    var familyTmbPath =
-                        $"chara/action/{prefix}mon_sp{specialIndex:D3}.tmb";
-                    if (!dataManager.FileExists(familyTmbPath))
-                        continue;
-
-                    templatePool.Add(new NpcModelActionSelection(0, (ushort)row.RowId));
-                }
+                var templatePool = TemplateTimelines(timelineSheet, prefix)
+                    .Select(static timeline => new NpcModelActionSelection(0, timeline))
+                    .ToList();
 
                 if (templatePool.Count > 0)
                 {
@@ -265,8 +308,8 @@ public sealed class NpcModelActionTimelineProvider
             // The pool's Action id also picks the VFX that plays on the target, so a row is only
             // borrowed when it is an attack (MonsterKitBuilder.IsAnimationUsable: the kit's rule plus
             // the family's own single-target auto-attack/ability swings): escapes, buffs, heals and
-            // arena mechanics stay out. A family whose rows are all rejected gets an empty pool, and
-            // the caller falls back to the generic auto-attack.
+            // arena mechanics stay out. A family whose rows are all rejected lends its attack rows' motions
+            // alone; without any, the caller falls back to the generic auto-attack.
             NpcModelActionSelection[] pool;
             string tier;
             if (linked.Length > 0)
@@ -287,18 +330,31 @@ public sealed class NpcModelActionTimelineProvider
                 tier = "family-fallback";
             }
 
-            log.Info(
-                $"NPC model action family: ModelChara={modelCharaId}, prefix={prefix}, " +
-                $"timelines={all.Count}, linkedActions={linked.Length}, attackPool={pool.Length}, tier={tier}" +
-                (pool.Length == 0 ? "; using generic attack fallback." : "."));
+            // A few literal rows do not mean the family has no other attack: with no Action row to say which ones
+            // count, its template timelines belong to it too. They only serve OwnAttackMotions, not the pool.
+            var own = all;
+            if (linked.Length == 0)
+                own = all.Concat(TemplateTimelines(timelineSheet, prefix)).ToHashSet();
 
             var flourishes = pool.Length > 0
                 ? pool.Select(static entry => entry.TimelineId)
                 : linked.Select(static action => (ushort)action.AnimationEnd.RowId);
 
+            if (pool.Length == 0)
+            {
+                pool = AttackMotions(modelCharaId, linked);
+                if (pool.Length > 0)
+                    tier = "attack-motion";
+            }
+
+            log.Info(
+                $"NPC model action family: ModelChara={modelCharaId}, prefix={prefix}, " +
+                $"timelines={all.Count}, linkedActions={linked.Length}, attackPool={pool.Length}, tier={tier}" +
+                (pool.Length == 0 ? "; using generic attack fallback." : "."));
+
             return new FamilyEntry
             {
-                AllTimelines = all,
+                AllTimelines = own,
                 AttackPool = pool,
                 FlourishTimelines = flourishes.Distinct().Order().ToArray(),
                 LinkedActionIds = linked.Select(static action => action.RowId).ToArray(),
@@ -311,5 +367,44 @@ public sealed class NpcModelActionTimelineProvider
             log.Warning(ex, $"Failed to resolve model action family for ModelChara {modelCharaId}.");
             return new FamilyEntry();
         }
+    }
+
+    /// <summary>The generic <c>[SKL_ID]</c> rows this family has a TMB for.</summary>
+    private IEnumerable<ushort> TemplateTimelines(Lumina.Excel.ExcelSheet<ActionTimeline> sheet, string prefix)
+    {
+        foreach (var row in sheet)
+        {
+            if (row.RowId > ushort.MaxValue)
+                continue;
+
+            var key = row.Key.ExtractText();
+            if (!key.StartsWith(SkeletonTemplatePrefix, StringComparison.OrdinalIgnoreCase))
+                continue;
+
+            var suffix = key.AsSpan(SkeletonTemplatePrefix.Length);
+            if (suffix.Length != 3 || !int.TryParse(suffix, out var specialIndex))
+                continue;
+
+            if (dataManager.FileExists($"chara/action/{prefix}mon_sp{specialIndex:D3}.tmb"))
+                yield return (ushort)row.RowId;
+        }
+    }
+
+    /// <summary>
+    /// The motions of a family's attack rows, none of which may lend its area or VFX. Those without a strike
+    /// frame are left out when others have one: they would land before the swing.
+    /// </summary>
+    private NpcModelActionSelection[] AttackMotions(uint modelCharaId, Lumina.Excel.Sheets.Action[] linked)
+    {
+        var motions = linked
+            .Select(static action => MonsterActionRows.ToCandidate(action))
+            .Where(static candidate => MonsterKitBuilder.IsMotionUsable(candidate))
+            .Select(static candidate => candidate.TimelineId)
+            .Distinct()
+            .ToArray();
+        var timed = motions.Where(timeline => MotionOf(modelCharaId, timeline).Strike > 0).ToArray();
+        return (timed.Length > 0 ? timed : motions)
+            .Select(static timeline => new NpcModelActionSelection(0, timeline, MotionOnly: true))
+            .ToArray();
     }
 }

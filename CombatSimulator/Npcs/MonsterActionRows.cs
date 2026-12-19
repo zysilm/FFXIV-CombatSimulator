@@ -2,6 +2,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
+using System;
 using Action = Lumina.Excel.Sheets.Action;
 
 namespace CombatSimulator.Npcs;
@@ -27,5 +28,12 @@ public static class MonsterActionRows
         a.CanTargetParty || a.CanTargetAlly || a.CanTargetAlliance || a.CanTargetOwnPet || a.CanTargetPartyPet,
         a.DeadTargetBehaviour == 1,
         a.Omen.RowId != 0,
-        a.AnimationEnd.RowId <= ushort.MaxValue ? (ushort)a.AnimationEnd.RowId : (ushort)0);
+        a.AnimationEnd.RowId <= ushort.MaxValue ? (ushort)a.AnimationEnd.RowId : (ushort)0,
+        TogglesVisibility(a.AnimationEnd.ValueNullable?.Key.ExtractText()));
+
+    /// <summary>The game files the timelines that make a model vanish or appear under <c>hide/</c> and <c>show/</c>.</summary>
+    public static bool TogglesVisibility(string? timelineKey)
+        => timelineKey != null &&
+           (timelineKey.Contains("/hide/", StringComparison.OrdinalIgnoreCase) ||
+            timelineKey.Contains("/show/", StringComparison.OrdinalIgnoreCase));
 }

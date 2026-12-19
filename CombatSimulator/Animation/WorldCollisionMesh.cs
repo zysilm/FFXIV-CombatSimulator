@@ -23,13 +23,24 @@ public static unsafe class WorldCollisionMesh
     [DllImport("kernel32.dll")]
     private static extern void ReleaseSRWLockShared(nint* srwLock);
 
+    // Per thread: ragdolls ask from the render hook as well as from framework ticks.
+    [ThreadStatic] private static List<Vector3>? waterScratch;
+
     /// <summary>
-    /// Append every ground triangle overlapping the box, three world-space vertices per triangle.
+    /// Append every ground triangle overlapping the box, three world-space vertices per triangle; a water
+    /// surface only where it is the only floor (<see cref="GroundQuery"/>).
     /// Returns false (leaving the list as it was) when the scene cannot be read or holds more than
     /// <paramref name="maxTriangles"/> triangles there.
     /// </summary>
     public static bool TryCollectGround(Vector3 min, Vector3 max, List<Vector3> triangles, int maxTriangles)
-        => TryCollect(min, max, triangles, maxTriangles, CollisionMeshGeometry.IsGround);
+    {
+        var water = waterScratch ??= new List<Vector3>();
+        water.Clear();
+        if (!TryCollect(min, max, triangles, maxTriangles, GroundQuery.IsDryGround, water)) return false;
+        // After the scene lock is released: these are rays, which take it themselves.
+        GroundQuery.AddFloors(new GroundQuery.GameRays(), water, min, max, triangles);
+        return true;
+    }
 
     /// <summary>
     /// Append every solid triangle overlapping the box (ground, walls, roofs: what a navigation mesh is
@@ -42,8 +53,13 @@ public static unsafe class WorldCollisionMesh
     private static bool IsSolid(ulong material)
         => (material & 0x410) != 0x400 && !CollisionMeshGeometry.IsWater(material);
 
-    private static bool TryCollect(Vector3 min, Vector3 max, List<Vector3> triangles, int maxTriangles, Func<ulong, bool> accept)
+    private static bool TryCollect(Vector3 min, Vector3 max, List<Vector3> triangles, int maxTriangles, Func<ulong, bool> accept,
+        List<Vector3>? water = null)
     {
+        // Where a triangle of a material goes: null leaves it out.
+        List<Vector3>? Target(ulong material)
+            => accept(material) ? triangles : water != null && GroundQuery.IsWaterWithGroundBit(material) ? water : null;
+        Func<ulong, List<Vector3>?> target = Target;
         var start = triangles.Count;
         var framework = Framework.Instance();
         if (framework == null) return false;
@@ -62,8 +78,8 @@ public static unsafe class WorldCollisionMesh
                     if (collider == null) continue;
                     // Same gates a ground raycast applies: active, and on the default layer.
                     if ((collider->VisibilityFlags & 1) == 0 || (collider->LayerMask & 1) == 0) continue;
-                    AppendCollider(collider, min, max, triangles, accept);
-                    if ((triangles.Count - start) / 3 > maxTriangles) { ok = false; break; }
+                    AppendCollider(collider, min, max, target);
+                    if ((triangles.Count - start + (water?.Count ?? 0)) / 3 > maxTriangles) { ok = false; break; }
                 }
                 if (!ok) break;
             }
@@ -83,29 +99,11 @@ public static unsafe class WorldCollisionMesh
 
     /// <summary>
     /// Height of the water surface above or below a point, if the game has a water collider there.
-    /// Ground raycasts never see water (its material lacks the ground bit), so this asks for it by name.
     /// </summary>
     public static bool TryFindWaterSurface(Vector3 position, float searchAbove, float searchBelow, out float surfaceY)
-    {
-        surfaceY = 0f;
-        var framework = Framework.Instance();
-        if (framework == null) return false;
-        var module = framework->BGCollisionModule;
-        if (module == null || module->ShuttingDown) return false;
+        => GroundQuery.TryFindWater(new GroundQuery.GameRays(), position, searchAbove, searchBelow, out surfaceY);
 
-        // Material filter as two 64-bit words, mask then value: accept colliders whose material has the water bit.
-        var flags = stackalloc int[] { (int)CollisionMeshGeometry.WaterMaterial, 0, (int)CollisionMeshGeometry.WaterMaterial, 0 };
-        var origin = position + new Vector3(0f, searchAbove, 0f);
-        var direction = new Vector3(0f, -1f, 0f);
-        var hit = new RaycastHit();
-        if (!module->RaycastMaterialFilter(&hit, &origin, &direction, searchAbove + searchBelow, 1, flags))
-            return false;
-        if (!float.IsFinite(hit.Point.Y)) return false;
-        surfaceY = hit.Point.Y;
-        return true;
-    }
-
-    private static void AppendCollider(Collider* collider, Vector3 min, Vector3 max, List<Vector3> triangles, Func<ulong, bool> accept)
+    private static void AppendCollider(Collider* collider, Vector3 min, Vector3 max, Func<ulong, List<Vector3>?> target)
     {
         switch (collider->GetColliderType())
         {
@@ -117,26 +115,26 @@ public static unsafe class WorldCollisionMesh
                 var pcb = (MeshPCB*)mesh->Mesh;
                 if (pcb->RootNode == null) return;
                 AppendMeshNode(pcb->RootNode, mesh->World.Row0, mesh->World.Row1, mesh->World.Row2, mesh->World.Row3,
-                    collider->ObjectMaterialValue, collider->ObjectMaterialMask, min, max, triangles, 0, accept);
+                    collider->ObjectMaterialValue, collider->ObjectMaterialMask, min, max, 0, target);
                 return;
             }
             case ColliderType.Box:
             {
-                if (!accept(collider->ObjectMaterialValue)) return;
+                if (target(collider->ObjectMaterialValue) is not { } triangles) return;
                 var box = (ColliderBox*)collider;
                 AppendIfNear(triangles, min, max, list => CollisionMeshGeometry.AppendBox(list, box->World.Row0, box->World.Row1, box->World.Row2, box->World.Row3));
                 return;
             }
             case ColliderType.Cylinder:
             {
-                if (!accept(collider->ObjectMaterialValue)) return;
+                if (target(collider->ObjectMaterialValue) is not { } triangles) return;
                 var cylinder = (ColliderCylinder*)collider;
                 AppendIfNear(triangles, min, max, list => CollisionMeshGeometry.AppendCylinder(list, cylinder->World.Row0, cylinder->World.Row1, cylinder->World.Row2, cylinder->World.Row3));
                 return;
             }
             case ColliderType.Sphere:
             {
-                if (!accept(collider->ObjectMaterialValue)) return;
+                if (target(collider->ObjectMaterialValue) is not { } triangles) return;
                 var sphere = (ColliderSphere*)collider;
                 AppendIfNear(triangles, min, max, list => CollisionMeshGeometry.AppendSphere(list, sphere->World.Row0, sphere->World.Row1, sphere->World.Row2, sphere->World.Row3));
                 return;
@@ -165,7 +163,7 @@ public static unsafe class WorldCollisionMesh
     }
 
     private static void AppendMeshNode(MeshPCB.FileNode* node, Vector3 row0, Vector3 row1, Vector3 row2, Vector3 row3,
-        ulong objectValue, ulong objectMask, Vector3 min, Vector3 max, List<Vector3> triangles, int depth, Func<ulong, bool> accept)
+        ulong objectValue, ulong objectMask, Vector3 min, Vector3 max, int depth, Func<ulong, List<Vector3>?> target)
     {
         if (node == null || depth > MaxNodeDepth) return;
 
@@ -190,7 +188,7 @@ public static unsafe class WorldCollisionMesh
         {
             ref var primitive = ref primitives[i];
             if (primitive.V1 >= vertexCount || primitive.V2 >= vertexCount || primitive.V3 >= vertexCount) continue;
-            if (!accept(CollisionMeshGeometry.EffectiveMaterial(primitive.Material, objectValue, objectMask))) continue;
+            if (target(CollisionMeshGeometry.EffectiveMaterial(primitive.Material, objectValue, objectMask)) is not { } triangles) continue;
             var a = CollisionMeshGeometry.Transform(node->Vertex(primitive.V1), row0, row1, row2, row3);
             var b = CollisionMeshGeometry.Transform(node->Vertex(primitive.V2), row0, row1, row2, row3);
             var c = CollisionMeshGeometry.Transform(node->Vertex(primitive.V3), row0, row1, row2, row3);
@@ -200,7 +198,7 @@ public static unsafe class WorldCollisionMesh
             triangles.Add(c);
         }
 
-        AppendMeshNode(node->Child1, row0, row1, row2, row3, objectValue, objectMask, min, max, triangles, depth + 1, accept);
-        AppendMeshNode(node->Child2, row0, row1, row2, row3, objectValue, objectMask, min, max, triangles, depth + 1, accept);
+        AppendMeshNode(node->Child1, row0, row1, row2, row3, objectValue, objectMask, min, max, depth + 1, target);
+        AppendMeshNode(node->Child2, row0, row1, row2, row3, objectValue, objectMask, min, max, depth + 1, target);
     }
 }

@@ -10,7 +10,6 @@ using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 using HkaPose = FFXIVClientStructs.Havok.Animation.Rig.hkaPose;
 
 namespace CombatSimulator.Animation.Hosting;
@@ -259,7 +258,7 @@ internal sealed class FfxivWorldQuery : IHostWorldQuery
 
     public bool Raycast(RaycastSite site, Vector3 origin, Vector3 direction, float maxDistance, out RayHit hit)
     {
-        var result = BGCollisionModule.RaycastMaterialFilter(origin, direction, out var raw, maxDistance);
+        var result = GroundQuery.Raycast(origin, direction, out var raw, maxDistance);
         hit = new RayHit
         {
             Point = raw.Point,

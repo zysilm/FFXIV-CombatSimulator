@@ -34,7 +34,8 @@ internal sealed class BattleNames
     }
 
     // Quest battles: the owning quest's name. Solo duties and duty openings: the duty finder
-    // name of their instance. Boss rooms: that duty name and the room's bosses. Actors: the
+    // name of their instance. Boss rooms: that duty name and the room's bosses. Earlier fights of a
+    // quest battle: the quest's name and its lead enemies (their English label on English clients). Actors: the
     // battle NPC name, or the event NPC resident when NameId is zero.
     internal static BattleNames Build(IEnumerable<QuestRoster> rosters, ExcelSheet<Quest> quests, ExcelSheet<QuestBattle> battles,
         ExcelSheet<ContentFinderCondition> duties, ExcelSheet<BNpcName> battleNames, ExcelSheet<ENpcResident> residents)
@@ -67,7 +68,12 @@ internal sealed class BattleNames
                 title = dutyNames.GetValueOrDefault(field.Instance);
             else if (QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) is var questId and not 0 &&
                 quests.GetRowOrDefault(questId) is { } quest)
+            {
                 title = Text(quest.Name);
+                if (title != null && PreBattle.Find(roster.Battle) is { } pre)
+                    title = $"{title} - Pre {pre.Number}: {(string.Equals(title, pre.Main.Title, StringComparison.OrdinalIgnoreCase)
+                        ? pre.Who : names.Actors(pre.Enemies.Take(pre.Leads), " & "))}";
+            }
             if (title != null) names.titles[roster.Battle] = title;
         }
         return names;

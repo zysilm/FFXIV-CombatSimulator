@@ -19,8 +19,9 @@ internal readonly record struct SceneClimate(int? Minute, byte? Weather)
         }
         else
         {
+            var questBattle = PreBattle.QuestBattleOf(battle);
             foreach (var t in territories)
-                if (battle != 0 && t.QuestBattle.RowId == battle &&
+                if (battle != 0 && t.QuestBattle.RowId == questBattle &&
                     t.Bg.ExtractText() == current.Bg.ExtractText()) { source = t; break; }
         }
         if (source is not { } zone) return default;

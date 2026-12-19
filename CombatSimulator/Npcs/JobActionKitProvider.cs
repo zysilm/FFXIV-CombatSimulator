@@ -20,7 +20,7 @@ namespace CombatSimulator.Npcs;
 /// <see cref="NpcSkill"/> entries the AI can cast with their genuine action ids — so a humanoid
 /// enemy performs its real weaponskills instead of a hardcoded template.
 ///
-/// Monsters / NPC-only weapons resolve to job 0 upstream and never reach here (auto-attack only).
+/// Monsters and weapons without a job (props) resolve to job 0 upstream and never reach here (auto-attack only).
 /// </summary>
 public class JobActionKitProvider
 {

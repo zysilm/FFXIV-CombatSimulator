@@ -21,7 +21,6 @@ using Dalamud.Game.ClientState.Objects.Types;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 
 namespace CombatSimulator.Companions;
 
@@ -1228,7 +1227,7 @@ public unsafe partial class CombatCompanionManager : CombatantController<CombatC
     {
         try
         {
-            if (BGCollisionModule.RaycastMaterialFilter(
+            if (Animation.GroundQuery.Raycast(
                     point + new Vector3(0, 10f, 0),
                     new Vector3(0, -1, 0),
                     out var hit,

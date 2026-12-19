@@ -9,6 +9,10 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
 {
     internal static QuestMap? Resolve(uint battle, Func<uint, TerritoryType?> territory, Func<uint, Level?> level, bool eventMap = false)
     {
+        // An earlier fight happens on its quest battle's maps, at its own place.
+        if (PreBattle.Find(battle) is { } pre)
+            return Resolve(pre.Battle, territory, level, eventMap) is { } shared
+                ? shared with { Position = pre.Point, Estimated = true } : null;
         if (FieldBattle.Find(battle) is { Point: { } landing } solo)
         {
             // The duty map is the only map. Both requests land on it.
@@ -123,6 +127,6 @@ internal static class QuestCategory
     internal static uint QuestOf(uint battle, Func<uint, QuestBattle?> row)
     {
         if (FieldBattle.Find(battle) is { } field) return field.Quest;
-        return DutyBattle.Find(battle) == null && row(battle) is { } quest ? quest.Quest.RowId : 0;
+        return DutyBattle.Find(battle) == null && row(PreBattle.QuestBattleOf(battle)) is { } quest ? quest.Quest.RowId : 0;
     }
 }

@@ -56,6 +56,13 @@ internal static class Ordering
                 .All(p => p.First < p.Second), $"{kind} duty finder order");
         }
 
+        // A quest battle's earlier fights stand right before it, in order.
+        foreach (var group in PreBattle.All.GroupBy(p => p.Battle))
+        {
+            var ranks = group.OrderBy(p => p.Number).Select(p => order.Story(p.Roster)).Append(order.Story(group.First().Main)).ToArray();
+            check(ranks.Zip(ranks.Skip(1)).All(p => p.Second == p.First + 1), $"{group.First().Main.Title}: Pre 1, Pre 2, ... then the quest battle");
+        }
+
         // Main scenario battles follow the scenario guide (ScenarioTree) order.
         uint QuestId(QuestRoster r) => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id));
         var msq = profiles.Select(r => (Roster: r, Quest: QuestId(r)))

@@ -80,7 +80,7 @@ public partial class Configuration : IPluginConfiguration
     public Dictionary<string, Battle.Rules.OutcomeTextOverride> ResultBannerTexts { get; set; } = new();
     // Starting or resetting a battle switches the camera to the Directed camera.
     public bool DirectedCameraOnBattle { get; set; } = false;
-    // 0 all, 1 two nearby particles per second, 2 none. Includes hits on the player.
+    // 0 all, 1 a few whole skills at a time (Animation/SkillVfxPolicy.cs), 2 none. Includes hits on the player.
     public int OthersSkillEffects { get; set; } = 1;
     // Mute the game's BGM while the player is down in a simulated battle; given back on revive, reset or stop
     // (Effects/DeathMusicMute.cs). Off by default.
@@ -276,6 +276,9 @@ public partial class Configuration : IPluginConfiguration
     // When physics takes over from the death animation: index into RagdollTrigger.Labels. 0 waits
     // RagdollActivationDelay seconds; the others find the moment from the animation or the fall.
     public int RagdollTriggerMode { get; set; } = 5; // When the body has stopped moving
+    // What contact starts physics before that moment: the library's GroundContactMode. The dropdown has its own names:
+    // "Standard" is the library's Relaxed (the default), "Enhanced" its Standard (MainWindow.GroundContactOrder).
+    public int GroundContactDetection { get; set; } = 1;
     // Ragdoll tab > Ragdoll Trigger Profiles (2026-12-14): saved death animation mod/option + trigger pairs, and the
     // one in use (its Id; empty: None, the user's own Penumbra settings). New lists: no migration needed.
     public List<Animation.RagdollTriggerProfile> RagdollTriggerProfiles { get; set; } = new();

@@ -16,7 +16,6 @@ using CombatSimulator.Safety;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 using Lumina.Excel.Sheets;
 
 namespace CombatSimulator.Spectators;
@@ -937,7 +936,7 @@ public sealed unsafe partial class SpectatorController : IDisposable
     {
         try
         {
-            if (BGCollisionModule.RaycastMaterialFilter(
+            if (Animation.GroundQuery.Raycast(
                     new Vector3(x, referenceY + 20f, z),
                     new Vector3(0f, -1f, 0f),
                     out var hit,

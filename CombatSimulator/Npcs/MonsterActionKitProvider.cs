@@ -70,37 +70,37 @@ public sealed class MonsterActionKitProvider
                 candidates.Add(MonsterActionRows.ToCandidate(a));
             }
 
+            // Three sources, the next one only when the one before gives nothing: the family's rows as they are,
+            // the rows that are only too large or too long cut down to the limits, and for a family without any
+            // rows its own attack motions as single-target skills.
+            var pass = "rows";
             foreach (var c in MonsterKitBuilder.Select(candidates, maxSkills))
-            {
-                var data = actionData.GetActionData(c.ActionId);
-                if (data == null)
-                    continue;
+                AddRow(result, c, autoAttackPotency, clamped: false);
 
-                var isArea = MonsterKitBuilder.IsArea(c);
-                result.Add(new NpcSkill
+            if (result.Count == 0)
+            {
+                pass = "clamped rows";
+                foreach (var c in MonsterKitBuilder.SelectClamped(candidates, maxSkills))
                 {
-                    ActionId = c.ActionId,
-                    Name = c.Name,
-                    Potency = MonsterKitBuilder.Potency(data.Potency, autoAttackPotency, isArea, c.CastSeconds),
-                    // Instant by default, like the humanoid kits; the real cast is kept aside and only
-                    // used when telegraphed casts are enabled (see NpcSkill.NativeCastTime).
-                    CastTime = 0f,
-                    NativeCastTime = c.CastSeconds,
-                    Cooldown = MonsterKitBuilder.Cooldown(c),
-                    Range = MonsterKitBuilder.EngageRange(c),
-                    Radius = isArea ? c.EffectRange : 0f,
-                    // Melee style for every monster skill: the windup then plays the skill's own
-                    // model-family timeline, and no skill flips a melee monster to ranged intent.
-                    AttackStyle = NpcAttackStyle.Melee,
-                    IsMonsterSkill = true,
-                    Priority = result.Count,
-                    HpThreshold = 1.0f,
-                });
+                    actionData.FitArea(c.ActionId, new ActionDataProvider.AreaFit(
+                        c.EffectRange, c.XAxisModifier, MissingConeAngle(modelCharaId, c, sheet)));
+                    AddRow(result, c, autoAttackPotency, clamped: true);
+                }
+            }
+
+            if (result.Count == 0)
+            {
+                pass = "own motions";
+                foreach (var timeline in families.OwnAttackMotions(modelCharaId).Take(maxSkills))
+                    AddRow(result, new MonsterActionCandidate(MotionAction.Of(timeline), "Special attack", 1, 3f, 0f, 0f, 0f, 0f,
+                        0, 0, true, false, false, false, timeline), autoAttackPotency, clamped: false);
             }
 
             log.Info(
-                $"MonsterActionKitProvider: ModelChara={modelCharaId} candidates={candidates.Count} → {result.Count} skills: " +
-                string.Join(", ", result.Select(s => $"{s.Name}#{s.ActionId}(p{s.Potency},r{s.Radius},cast{s.NativeCastTime:0.0})")));
+                $"MonsterActionKitProvider: ModelChara={modelCharaId} candidates={candidates.Count} " +
+                $"pass={(result.Count > 0 ? pass : "none")} → {result.Count} skills: " +
+                string.Join(", ", result.Select(s => $"{s.Name}#{(MotionAction.Is(s.ActionId) ? $"timeline {MotionAction.TimelineOf(s.ActionId)}" : s.ActionId)}" +
+                    $"(p{s.Potency},r{s.Radius},cast{s.NativeCastTime:0.0})")));
         }
         catch (Exception ex)
         {
@@ -108,5 +108,51 @@ public sealed class MonsterActionKitProvider
             result.Clear();
         }
         return result;
+    }
+
+    private void AddRow(List<NpcSkill> kit, in MonsterActionCandidate c, int autoAttackPotency, bool clamped)
+    {
+        var data = actionData.GetActionData(c.ActionId);
+        if (data == null)
+            return;
+
+        var isArea = MonsterKitBuilder.IsArea(c);
+        kit.Add(new NpcSkill
+        {
+            ActionId = c.ActionId,
+            Name = c.Name,
+            Potency = MonsterKitBuilder.Potency(data.Potency, autoAttackPotency, isArea, c.CastSeconds),
+            // Instant by default, like the humanoid kits; the real cast is kept aside and only
+            // used when telegraphed casts are enabled (see NpcSkill.NativeCastTime).
+            CastTime = 0f,
+            NativeCastTime = c.CastSeconds,
+            Cooldown = MonsterKitBuilder.Cooldown(c),
+            Range = MonsterKitBuilder.EngageRange(c),
+            Radius = !isArea ? 0f : clamped ? data.Radius : c.EffectRange,
+            // Melee style for every monster skill: the windup then plays the skill's own
+            // model-family timeline, and no skill flips a melee monster to ranged intent.
+            AttackStyle = NpcAttackStyle.Melee,
+            IsMonsterSkill = true,
+            Priority = kit.Count,
+            HpThreshold = 1.0f,
+        });
+    }
+
+    /// <summary>
+    /// The angle for a clamped cone whose own omen names none, from the family's cones played with the same motion
+    /// (<see cref="MonsterKitBuilder.SiblingConeAngle"/>); null keeps the default.
+    /// </summary>
+    private float? MissingConeAngle(uint modelCharaId, in MonsterActionCandidate c, Lumina.Excel.ExcelSheet<Action> sheet)
+    {
+        if (CastTypeMapping.Map(c.CastType, c.Range, c.CanTargetHostile) != AoeShape.Cone || AngleOf(c.ActionId) != null)
+            return null;
+
+        var known = new List<(byte, (int, int), float)>();
+        foreach (var id in families.GetLinkedActionIds(modelCharaId))
+            if (AngleOf(id) is { } angle && sheet.GetRowOrDefault(id) is { } row)
+                known.Add((row.CastType, families.MotionOf(modelCharaId, (ushort)row.AnimationEnd.RowId), angle));
+        return MonsterKitBuilder.SiblingConeAngle(c.CastType, families.MotionOf(modelCharaId, c.TimelineId), known);
+
+        float? AngleOf(uint id) => CastTypeMapping.ParseConeAngleDeg(sheet.GetRowOrDefault(id)?.Omen.ValueNullable?.Path.ExtractText());
     }
 }

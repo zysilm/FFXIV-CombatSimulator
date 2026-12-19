@@ -1,4 +1,22 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
-  <ItemGroup><Compile Include="../../CombatSimulator/Animation/SkillVfxPolicy.cs" /></ItemGroup>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><DefineConstants>$(DefineConstants);KITS</DefineConstants></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../CombatSimulator/Animation/SkillVfxPolicy.cs" LinkBase="Production" />
+    <!-- The simulated battle: the plugin's own attack step (skills, cooldowns, MP, the skill rate limit, locks). -->
+    <Compile Include="../../CombatSimulator/Animation/NpcStrikeTiming.cs;../../CombatSimulator/Animation/ActorVisualStateController.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Combat/CombatStep.cs;../../CombatSimulator/Combat/Combatant.cs;../../CombatSimulator/Combat/CombatantAiState.cs;../../CombatSimulator/Combat/CombatantMath.cs;../../CombatSimulator/Combat/ICombatAiSettings.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Simulation/CombatBudgetModel.cs;../../CombatSimulator/Simulation/EnemyMovementMath.cs;../../CombatSimulator/Simulation/SimulatedEntityState.cs;../../CombatSimulator/Npcs/NpcBehavior.cs" LinkBase="Production" />
+    <!-- What All shows (SameAsAll.cs): the plugin's own kits and timeline reader over the installed game. -->
+    <Compile Include="../RangedTiming/MonsterKits.cs" LinkBase="Shared" />
+    <Compile Include="../../CombatSimulator/Animation/NpcMotionCues.cs;../../CombatSimulator/Animation/NpcModelActionTimelineProvider.cs;../../CombatSimulator/Animation/NpcTimelineVfxTrackProvider.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Npcs/MonsterKitBuilder.cs;../../CombatSimulator/Npcs/MonsterActionRows.cs;../../CombatSimulator/Npcs/MonsterActionKitProvider.cs;../../CombatSimulator/Npcs/JobActionKitProvider.cs;../../CombatSimulator/Npcs/EnemyPhasePlanner.cs;../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Simulation/CastTypeMapping.cs;../../CombatSimulator/Simulation/ActionData.cs;../../CombatSimulator/Simulation/ActionDataProvider.cs;../../CombatSimulator/Simulation/ActionDatabaseProvider.cs;../../CombatSimulator/Simulation/VirtualActionModel.cs;../../CombatSimulator/Simulation/CombatGeometry.cs;../../CombatSimulator/Simulation/TelegraphShape.cs;../../CombatSimulator/Simulation/MotionAction*.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Action/EnemyAttackArea.cs;../../CombatSimulator/QuestBattleFlow.cs;../../CombatSimulator/QuestMapAnchors.cs;../../CombatSimulator/DutyBattle.cs;../../CombatSimulator/QuestBattleCatalog.cs;../../CombatSimulator/QuestMapCatalog.cs" LinkBase="Production" />
+    <EmbeddedResource Include="../../CombatSimulator/Resources/Actions.json" LogicalName="CombatSimulator.Resources.Actions.json" />
+    <Reference Include="Lumina"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Lumina.dll</HintPath></Reference>
+    <Reference Include="Lumina.Excel"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Lumina.Excel.dll</HintPath></Reference>
+    <Reference Include="Dalamud"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Dalamud.dll</HintPath></Reference>
+    <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>
+    <Reference Include="InteropGenerator.Runtime"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/InteropGenerator.Runtime.dll</HintPath></Reference>
+  </ItemGroup>
 </Project>

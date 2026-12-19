@@ -3,7 +3,6 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System.Numerics;
-using FFXIVClientStructs.FFXIV.Common.Component.BGCollision;
 
 namespace CombatSimulator.Simulation;
 
@@ -18,7 +17,7 @@ public static class TerrainHeightService
     public static bool TrySampleGroundNear(Vector3 point, float above, float below, out float y)
     {
         y = 0f;
-        if (!BGCollisionModule.RaycastMaterialFilter(
+        if (!Animation.GroundQuery.Raycast(
                 point + new Vector3(0f, above, 0f),
                 new Vector3(0, -1, 0),
                 out var hit,

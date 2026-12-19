@@ -341,4 +341,37 @@ Check(empty.Count == 0, "empty kit untouched");
 var original = new NpcSkill { ActionId = 5, CooldownRemaining = 3 };
 Check(original.CloneDefinition().CooldownRemaining == 0, "clone resets cooldown");
 
+// Second pass: rows rejected only for size or cast length come back cut down to the limits.
+MonsterActionCandidate BigRow(uint id, string name, byte castType, float radius, float cast, byte attackType = 1, ushort timeline = 100,
+        uint category = 3, bool ally = false, bool dead = false, bool hides = false, float width = 0f, bool hostile = false, float range = 0f)
+    => new(id, name, castType, range, radius, width, cast, 40f, category, attackType, hostile, ally, dead, false, timeline, hides);
+var huge = BigRow(1, "Release", 2, 60, 5, timeline: 1);
+var slow = BigRow(2, "Triple", 13, 60, 12, timeline: 2);
+var lane = BigRow(3, "Lane", 4, 50, 8, width: 30, timeline: 3, hostile: true, range: 50);
+var selfStrike = BigRow(4, "Coiled Strike", 1, 0, 5, timeline: 4);
+var secondPass = new[] { huge, slow, lane, selfStrike };
+Check(MonsterKitBuilder.Select(secondPass, 9).Count == 0, "the normal pass rejects them all");
+var cut = MonsterKitBuilder.SelectClamped(secondPass, 9).ToDictionary(c => c.ActionId);
+Check(cut.Count == 4, "the second pass takes them all");
+Check(cut[1].EffectRange == 15 && cut[1].CastSeconds == 5, "circle cut to 15 m");
+Check(cut[2].EffectRange == 15 && cut[2].CastSeconds == 6, "cone cut to 15 m, cast to 6 s");
+Check(cut[3].EffectRange == 20 && cut[3].XAxisModifier == 15 && cut[3].CastSeconds == 6, "line cut to 20 x 15 m");
+Check(!MonsterKitBuilder.IsArea(cut[4]), "a self-targeted single row is a single-target attack");
+foreach (var (row, why) in new[]
+{
+    (BigRow(10, "Telega", 1, 0, 0, attackType: 0), "utility"), (BigRow(11, "", 2, 60, 5), "unnamed"), (BigRow(12, "Heal", 2, 60, 5, ally: true), "ally"),
+    (BigRow(13, "Raise", 1, 0, 5, dead: true), "dead target"), (BigRow(14, "Glory Blaze", 2, 60, 5, hides: true), "vanishing timeline"),
+    (BigRow(15, "Rush", 8, 60, 5, width: 5), "charge"), (BigRow(16, "Ability", 2, 60, 5, category: 4), "ability"),
+})
+    Check(!MonsterKitBuilder.IsUsableClamped(row) && (why == "unnamed" || !MonsterKitBuilder.IsMotionUsable(row)), $"never: {why}");
+Check(MonsterKitBuilder.SelectClamped(new[] { slow, slow with { ActionId = 5, TimelineId = 9 }, slow with { ActionId = 6, TimelineId = 8 } }, 3).Count == 1, "one copy of one move");
+var fans = new[] { ((byte)13, (56, 11), 270f), ((byte)13, (56, 11), 270f), ((byte)3, (56, 11), 90f), ((byte)13, (70, 19), 120f) };
+Check(MonsterKitBuilder.SiblingConeAngle(13, (56, 11), fans) == 270f, "angle of the same motion");
+Check(MonsterKitBuilder.SiblingConeAngle(13, (56, 12), fans) == null && MonsterKitBuilder.SiblingConeAngle(13, (56, 0), fans) == null, "another motion gives no angle");
+Check(MonsterKitBuilder.SiblingConeAngle(13, (56, 11), fans.Append(((byte)13, (56, 11), 180f))) == null, "siblings that disagree give no angle");
+// Synthetic ids of motion skills never reach the game, and no game row can be mistaken for one.
+Check(MotionAction.Is(MotionAction.Of(3212)) && MotionAction.TimelineOf(MotionAction.Of(3212)) == 3212, "motion id round trip");
+Check(MotionAction.ForGame(MotionAction.Of(3212)) == 7 && MotionAction.ForGame(34250) == 34250 && !MotionAction.Is(0) && !MotionAction.Is(50000), "motion id stays inside");
+
+
 Console.WriteLine($"MonsterSkills: {checks} checks passed.");

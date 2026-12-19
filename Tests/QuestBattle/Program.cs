@@ -95,6 +95,20 @@ foreach (var roster in QuestBattleCatalog.Rosters)
 Check(QuestRosterMap.All.All(r => !QuestBattleCatalog.IsTaskMap(r.Battle)));
 Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.OrdinalIgnoreCase).Count() >=
     QuestRosterMap.Profiles.Length - 3);
+// Earlier fights of a quest battle: own keys, never linked to a cutscene; the quest battles' own links stand.
+Check(PreBattle.All.Select(p => p.Key).SequenceEqual(new uint[] { 65691, 131227, 196763, 262299, 65727, 131263 }));
+foreach (var pre in PreBattle.All)
+{
+    Check(pre.Roster.Cut == 0 && pre.Key == pre.Battle + pre.Number * 65536 && pre.Key < 0x80000000u);
+    Check(PreBattle.Find(pre.Key) == pre && PreBattle.QuestBattleOf(pre.Key) == pre.Battle);
+    Check(DutyBattle.Find(pre.Key) == null && FieldBattle.Find(pre.Key) == null && QuestMapAnchors.Lookup(pre.Key) == default);
+    Check(QuestRosterMap.Resolve(pre.Key, 0)?.Enemies == pre.Enemies && pre.Enemies.Length is > 0 and <= 6 && pre.Allies.Length is > 0 and <= 4);
+    Check(QuestRosterMap.Profiles.Where(r => r.Cut != 0).All(r => r.Battle != pre.Key && QuestRosterMap.Resolve(pre.Key, r.Cut) == null));
+}
+Check(PreBattle.Find(155) == null && PreBattle.QuestBattleOf(155) == 155 && PreBattle.QuestBattleOf(0x80000000u | 100) == (0x80000000u | 100));
+Check(QuestRosterMap.Profiles.Where(r => r.Cut == 1394).Single().Battle == 155 && QuestRosterMap.Profiles.Where(r => r.Cut == 2041).Single().Battle == 191);
+Check(QuestRosterMap.Resolve(155, 1394) is { Title: "In Crimson It Began", Enemies: [{ BaseId: 7332 }], Allies.Length: 0 });
+Check(QuestRosterMap.Resolve(191, 2041) is { Title: "A Feast of Lies", Enemies: [{ BaseId: 10586 }], Allies.Length: 3 });
 Check(DutyBattle.Find(0x80000000u | 100) is { Zone: 1242, Anchor: 0, LayoutPoint: { Y: -87.9f } });
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);

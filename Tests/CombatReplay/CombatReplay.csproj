@@ -23,6 +23,7 @@
     <Compile Include="../../CombatSimulator/Combat/CombatantAiState.cs" Link="Production/Loop/CombatantAiState.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanion.cs" Link="Production/Loop/CombatCompanion.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.cs" Link="Production/Loop/CombatCompanionManager.cs" />
+    <Compile Include="../../CombatSimulator/Animation/GroundQuery.cs" Link="Production/Loop/GroundQuery.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Aggro.cs" Link="Production/Loop/CombatCompanionManager.Aggro.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Crowd.cs" Link="Production/Loop/CombatCompanionManager.Crowd.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Lord.cs" Link="Production/Loop/CombatCompanionManager.Lord.cs" />

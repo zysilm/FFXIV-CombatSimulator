@@ -547,7 +547,7 @@
     "battles": [
       191
     ],
-    "note": "Warrior of Light in the First; the Canopy, Eulmore; General Ran'jit and adjutant; allies Y'shtola, Alisaie, Alphinaud",
+    "note": "Warrior of Light in the First; the Canopy, Eulmore; General Ran'jit alone; allies Y'shtola, Alisaie, Alphinaud",
     "text": {
       "en": {
         "title": "Fed the Bread",
@@ -556,7 +556,7 @@
           "You are the Warrior of Light, in another world called the First. The monster you came to kill, the last Lightwarden, is hiding in Eulmore. The city's rulers have controlled the people with special bread, and this morning they told the whole city to stop you. Your friends hold the stairs. You go up alone to the top floor of the palace, where the lords and ladies feast. General Ran'jit waits there among the tables. Y'shtola, Alisaie and Alphinaud catch up and fight with you. If you lose, the Lightwarden will not be found."
         ],
         "defeat": [
-          "Ran'jit and his adjutant fight together among the tables. Plates and glasses fly. Your friends are held back by the guards at the doors. Ran'jit's chain catches your arm, the adjutant strikes your knees, and you fall on the feast table among the food.",
+          "Ran'jit fights alone among the tables. Plates and glasses fly. Your friends are held back by the guards at the doors. Ran'jit's chain catches your arm, then sweeps your knees, and you fall on the feast table among the food.",
           "The lords and ladies of Eulmore gather round the table to look at you. They laugh behind their fans. A fat lord picks up a loaf of the special bread, the bread that makes people obey. “She has not eaten it,” he says. “That is why she is so rude. Let us feed her.” Ran'jit holds your arms.",
           "The lord tears off a piece and pushes it into your mouth. You spit it out. The ladies laugh. He pushes in another piece and holds your mouth shut until you swallow. Then a lady wants a turn. She feeds you a piece and claps when you swallow. They line up. Each lord and lady feeds you one piece and says something polite, “Eat up, dear,” “Good girl.” Crumbs cover your face. When the loaf is gone, they send for another. Y'shtola, Alisaie and Alphinaud cannot get past the guards. The Lightwarden stays hidden."
         ]
@@ -568,7 +568,7 @@
           "あなたは光の戦士。第一世界という別の世界にいる。あなたが倒しに来た魔物、最後の大罪喰いは、ユールモアに隠れている。都の支配者たちは特別なパンで人々を操ってきた。そして今朝、都中の人々にあなたを止めろと命じた。仲間たちが階段を守っている。あなたは一人で、貴族たちが宴を開く宮殿の最上階へ上がる。テーブルの間で、ランジート将軍が待っている。ヤ・シュトラ、アリゼー、アルフィノが追いつき、あなたと共に戦う。負ければ、大罪喰いは見つからない。"
         ],
         "defeat": [
-          "ランジートとその副官は、テーブルの間で息を合わせて戦う。皿やグラスが飛ぶ。仲間たちは扉の衛兵に押さえられている。ランジートの鎖があなたの腕をとらえ、副官があなたのひざを打つ。あなたはごちそうの並んだ宴のテーブルの上に倒れる。",
+          "ランジートは一人で、テーブルの間を動き回って戦う。皿やグラスが飛ぶ。仲間たちは扉の衛兵に押さえられている。ランジートの鎖があなたの腕をとらえ、次にひざをなぎ払う。あなたはごちそうの並んだ宴のテーブルの上に倒れる。",
           "ユールモアの紳士淑女たちがテーブルの周りに集まり、あなたを眺める。扇の陰で笑っている。太った貴族が、特別なパンを一つ手に取る。人を従わせるパンだ。「この女はこれを食べていない。だからこんなに無作法なのだ。食べさせてやろう」。ランジートがあなたの腕を押さえる。",
           "貴族はパンをちぎり、あなたの口に押しこむ。あなたは吐き出す。婦人たちが笑う。彼はもう一切れ押しこみ、あなたが飲みこむまで口を押さえる。すると婦人の一人が、自分もやりたいと言う。彼女はあなたに一切れ食べさせ、あなたが飲みこむと手をたたく。彼らは列を作る。紳士も淑女も一人一切れずつあなたに食べさせ、「たんとお食べ」「いい子ね」と上品な言葉をかける。あなたの顔はパンくずだらけになる。パンがなくなると、もう一つ持ってこさせる。ヤ・シュトラとアリゼーとアルフィノは衛兵を突破できない。大罪喰いは隠れたままになる。"
         ]
@@ -580,7 +580,7 @@
           "Du bist die Kriegerin des Lichts in einer anderen Welt, der Ersten Welt. Das Ungeheuer, das du töten willst, der letzte Lichtwächter, versteckt sich in Eulmore. Die Herrscher der Stadt haben die Leute mit einem besonderen Brot gelenkt, und heute Morgen haben sie der ganzen Stadt befohlen, dich aufzuhalten. Deine Freunde halten die Treppen. Du gehst allein ins oberste Stockwerk des Palasts, wo die feinen Herrschaften feiern. Dort wartet General Ran'jit zwischen den Tischen. Y'shtola, Alisaie und Alphinaud holen dich ein und kämpfen mit dir. Wenn du verlierst, wird der Lichtwächter nicht gefunden."
         ],
         "defeat": [
-          "Ran'jit und sein Adjutant kämpfen gemeinsam zwischen den Tischen. Teller und Gläser fliegen. Deine Freunde werden von den Wachen an den Türen aufgehalten. Ran'jits Kette erwischt deinen Arm, der Adjutant trifft deine Knie, und du fällst auf die Festtafel zwischen das Essen.",
+          "Ran'jit kämpft allein zwischen den Tischen. Teller und Gläser fliegen. Deine Freunde werden von den Wachen an den Türen aufgehalten. Ran'jits Kette erwischt deinen Arm und fegt dir dann die Knie weg, und du fällst auf die Festtafel zwischen das Essen.",
           "Die Herren und Damen von Eulmore stellen sich um den Tisch, um dich anzusehen. Sie lachen hinter ihren Fächern. Ein dicker Herr nimmt einen Laib des besonderen Brotes, des Brotes, das die Leute gehorsam macht. „Sie hat es nicht gegessen“, sagt er. „Darum ist sie so unhöflich. Füttern wir sie.“ Ran'jit hält deine Arme fest.",
           "Der Herr reißt ein Stück ab und schiebt es dir in den Mund. Du spuckst es aus. Die Damen lachen. Er schiebt ein weiteres Stück hinein und hält dir den Mund zu, bis du schluckst. Dann will eine Dame auch einmal. Sie füttert dich mit einem Stück und klatscht, als du schluckst. Sie stellen sich an. Jeder Herr und jede Dame füttert dich mit einem Stück und sagt etwas Höfliches: „Iss nur, meine Liebe“, „Braves Mädchen.“ Krümel bedecken dein Gesicht. Als der Laib leer ist, lassen sie einen neuen holen. Y'shtola, Alisaie und Alphinaud kommen nicht an den Wachen vorbei. Der Lichtfürst bleibt versteckt."
         ]
@@ -592,7 +592,7 @@
           "Vous êtes la Guerrière de la Lumière, dans un autre monde appelé le Premier Monde. Le monstre que vous êtes venue tuer, le dernier Gardien de la lumière, se cache à Eulmore. Les maîtres de la ville contrôlent les gens avec un pain spécial, et ce matin, ils ont ordonné à toute la ville de vous arrêter. Vos amis tiennent les escaliers. Vous montez seule au dernier étage du palais, où les nobles font la fête. Le général Ran'jit vous attend entre les tables. Y'shtola, Alisaie et Alphinaud vous rejoignent et se battent avec vous. Si vous perdez, le Gardien de la lumière ne sera pas trouvé."
         ],
         "defeat": [
-          "Ran’jit et son aide de camp se battent ensemble entre les tables. Les assiettes et les verres volent. Vos amis sont retenus par les gardes aux portes. La chaîne de Ran’jit vous attrape le bras, l’aide de camp vous frappe aux genoux, et vous tombez sur la table du festin, au milieu des plats.",
+          "Ran’jit se bat seul entre les tables. Les assiettes et les verres volent. Vos amis sont retenus par les gardes aux portes. La chaîne de Ran’jit vous attrape le bras, puis vous balaie les genoux, et vous tombez sur la table du festin, au milieu des plats.",
           "Les seigneurs et les dames d’Eulmore se rassemblent autour de la table pour vous regarder. Ils rient derrière leurs éventails. Un gros seigneur prend une miche du pain spécial, le pain qui rend les gens obéissants. « Elle n’en a pas mangé, dit-il. C’est pour cela qu’elle est si grossière. Nourrissons-la. » Ran’jit vous tient les bras.",
           "Le seigneur arrache un morceau et vous l’enfonce dans la bouche. Vous le recrachez. Les dames rient. Il enfonce un autre morceau et vous tient la bouche fermée jusqu’à ce que vous avaliez. Puis une dame veut son tour. Elle vous donne un morceau et applaudit quand vous avalez. Ils font la queue. Chaque seigneur et chaque dame vous donne un morceau et dit quelque chose de poli : « Mange, ma chère », « C’est bien. » Les miettes couvrent votre visage. Quand la miche est finie, ils en font apporter une autre. Y’shtola, Alisaie et Alphinaud ne peuvent pas passer les gardes. L’Éminence de la Lumière reste cachée."
         ]
@@ -604,7 +604,7 @@
           "你是光之战士，身在另一个叫第一世界的世界。你要消灭的怪物，最后一个大食罪灵，就藏在游末邦。城里的统治者一直用一种特别的面包控制百姓，今天早上，他们命令全城的人拦住你。你的伙伴们守住了楼梯。你一个人走上宫殿顶层，贵族们在那里举行宴会。兰吉特将军在餐桌之间等着你。雅·修特拉、阿莉塞和阿尔菲诺追上来和你一起战斗。你要是输了，就找不到大食罪灵了。"
         ],
         "defeat": [
-          "兰吉特和他的副官在餐桌之间配合作战。盘子和酒杯到处乱飞。你的伙伴们被门口的卫兵拦住了。兰吉特的锁链缠住你的胳膊，副官打中你的膝盖，你倒在宴会桌上的饭菜中间。",
+          "兰吉特一个人在餐桌之间作战。盘子和酒杯到处乱飞。你的伙伴们被门口的卫兵拦住了。兰吉特的锁链缠住你的胳膊，又扫中你的膝盖，你倒在宴会桌上的饭菜中间。",
           "游末邦的老爷太太们围到桌边来看你。他们躲在扇子后面笑。一个胖老爷拿起一个特别的面包，就是让人听话的那种面包。“她没吃过这个，”他说，“所以她才这么没礼貌。我们来喂喂她。”兰吉特按住了你的胳膊。",
           "老爷撕下一块面包，塞进你嘴里。你吐了出来。太太们笑了。他又塞进去一块，捂住你的嘴，直到你咽下去。接着一位太太也想试试。她喂了你一块，你咽下去时她拍起手来。他们排起了队。每个老爷和太太都喂你一块，还说一句客气话：“多吃点，亲爱的。”“真乖。”你满脸都是面包屑。一个面包喂完了，他们又叫人拿来一个。雅·修特拉、阿莉塞和阿尔菲诺冲不过卫兵。大食罪灵仍然藏着，没有被找到。"
         ]

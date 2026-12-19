@@ -1,5 +1,6 @@
 // Ranged / caster enemy attack timing, read from the installed game's TMB + AVFX files.
 // Research tool; section 5 (strike frame A/B) exits 1 on a regression. Run: dotnet run --project Tests/RangedTiming -c Release [-- --dump <tmbPath>]
+// Monster kits and attack pools of every family, and the checks on them (MonsterKits.cs): [-- --kits] / [-- --kits-dump <file>]
 // Frames are TMB frames (30 fps). AVFX binder Life / COF keys are printed raw: neither turned out to encode the flight time (see report).
 using System.Buffers.Binary;
 using System.Text;
@@ -11,6 +12,8 @@ var sqpack = Environment.GetEnvironmentVariable("FFXIV_SQPACK") ??
     @"C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack";
 if (!Directory.Exists(sqpack)) { Console.WriteLine("Game data not found (set FFXIV_SQPACK)."); return 0; }
 using var game = new Lumina.GameData(sqpack);
+if (args.Length >= 1 && args[0].StartsWith("--kits"))
+    return MonsterKits.Run(game, args);
 var actions = game.GetExcelSheet<LAction>()!;
 var timelines = game.GetExcelSheet<ActionTimeline>()!;
 var jobs = game.GetExcelSheet<ClassJob>()!;

@@ -132,7 +132,9 @@ internal static class ReplayDriver
             Meshes = synthetic ? new SyntheticMeshSource(meshes, skeletons) : meshes,
             // The game's board held the poses other ragdolls wrote; a replay answers the recorded reads. The synthetic
             // first run has no other ragdolls: an empty board, whose answers its recording then holds.
-            PoseBoard = synthetic ? new RagdollPoseBoard() : new ReplayPoseBoard(source),
+            // It lists nobody, so the synthetic run decides like the recordings from before the body handoff.
+            PoseBoard = synthetic ? new RagdollPoseBoard { ListsActors = false } : new ReplayPoseBoard(source),
+            NearBodies = synthetic ? null : new ReplayNearBodies(source),
             // The plugin build under test, as the game's host gives it (written into the replayed recording's header; the
             // library is compiled once, so this replaces the plugin's conditional compilation, stage A4).
             Build = CombatSimulator.Animation.Hosting.FfxivRagdollHost.ThisBuild,

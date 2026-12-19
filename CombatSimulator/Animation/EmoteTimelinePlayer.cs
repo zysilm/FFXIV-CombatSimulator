@@ -26,7 +26,7 @@ public struct ActionTimelineAnimParams
     [FieldOffset(0x24)] public float Intensity;
     [FieldOffset(0x28)] public float StartTS;
     [FieldOffset(0x2C)] public float Unk1C;
-    [FieldOffset(0x30)] public ulong Unk20;
+    [FieldOffset(0x30)] public uint ActionId;
     [FieldOffset(0x38)] public ulong TargetObjId;
     [FieldOffset(0x40)] public uint Unk30;
     [FieldOffset(0x44)] public uint Priority;
@@ -79,15 +79,22 @@ public unsafe class EmoteTimelinePlayer
     }
 
     /// <summary>
+    /// An action id with no row. The game runs a timeline's own VFX events (C012, C173) whoever plays it, unless the
+    /// action it plays for has no row: then it skips them, as it does for a player who turned others' effects off.
+    /// </summary>
+    private const uint NoAction = 0xFFFFFF;
+
+    /// <summary>
     /// Play a one-shot emote animation via blend.
     /// </summary>
-    public void PlayOneShot(Character* native, ushort timelineId, ulong targetObjId = 0)
+    /// <param name="motionOnly">Leave out the VFX events inside the timeline.</param>
+    public void PlayOneShot(Character* native, ushort timelineId, ulong targetObjId = 0, bool motionOnly = false)
     {
         if (native == null || timelineId == 0) return;
 
         try
         {
-            BlendTimeline(native, timelineId, priority: -1, targetObjId: targetObjId);
+            BlendTimeline(native, timelineId, priority: -1, targetObjId: targetObjId, actionId: motionOnly ? NoAction : 0);
             log.Verbose($"EmoteTimelinePlayer: Played one-shot timeline {timelineId} target=0x{targetObjId:X}.");
         }
         catch (Exception ex)
@@ -125,7 +132,7 @@ public unsafe class EmoteTimelinePlayer
     /// Core blend: allocate ActionTimelineAnimParams, configure, and call PlayTimeline.
     /// Mirrors BypassEmote's ExperimentalBlend approach.
     /// </summary>
-    private void BlendTimeline(Character* native, ushort actionTimeline, int priority = -1, ulong targetObjId = 0)
+    private void BlendTimeline(Character* native, ushort actionTimeline, int priority = -1, ulong targetObjId = 0, uint actionId = 0)
     {
         var animParams = (ActionTimelineAnimParams*)Marshal.AllocHGlobal(0x60);
         try
@@ -134,7 +141,7 @@ public unsafe class EmoteTimelinePlayer
             animParams->Intensity = 1.0f;
             animParams->StartTS = 0.0f;
             animParams->Unk1C = -1.0f;
-            animParams->Unk20 = 0;
+            animParams->ActionId = actionId;
             animParams->TargetObjId = targetObjId;
             animParams->Unk30 = 0;
             animParams->Priority = (uint)priority;
