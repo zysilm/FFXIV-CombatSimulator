@@ -167,13 +167,16 @@ Check(PreBattle.Find(158 + 65536) is { Number: 1, Cut: 0, Music: null } saltery 
     PreBattle.Find((0x80000000u | 5075) + 65536) is { Cut: 0 } otis && otis.Enemies[0].BaseId == 17218 && otis.Main == FieldBattle.Find(0x80000000u | 5075)!.Roster);
 Check(DutyBattle.All.Count(d => d.Dungeon) == 103);
 Check(DutyBattle.All.Count(d => d.Type == DutyType.Trial) == 104);
-Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71);
+Check(DutyBattle.All.Count(d => d.Type == DutyType.Raid) == 71 + 19);
 Check(DutyBattle.All.All(d => d.Kind == d.Type switch { DutyType.Dungeon => "Dungeon", DutyType.Trial => "Trial", _ => "Raid" }));
 // The kind no longer follows the instance range: every raid is a 30000 row, every earlier entry keeps its kind.
 Check(DutyBattle.All.All(d => d.Type == (d.Instance < 20000 ? DutyType.Dungeon : d.Instance < 30000 || d.Instance == 64013 ? DutyType.Trial : DutyType.Raid)));
 Check(QuestRosterMap.Profiles.Select(p => p.Battle).Distinct().Count() == QuestRosterMap.Profiles.Length);
-Check(DutyBattle.All.Select(d => d.Cut).Distinct().Count() == DutyBattle.All.Length);
-Check(DutyBattle.All.Select(d => d.Journal).Distinct().Count() == DutyBattle.All.Length);
+// Two raid turns have no opening scene and no journal row in the instance data: zero, so only the others are compared.
+Check(DutyBattle.All.Count(d => d.Cut == 0) == 2 && DutyBattle.All.Count(d => d.Journal == 0) == 2 &&
+    DutyBattle.All.Where(d => d.Cut == 0).Select(d => d.Instance).OrderBy(i => i).SequenceEqual(new uint[] { 30005, 30008 }));
+Check(DutyBattle.All.Where(d => d.Cut != 0).Select(d => d.Cut).Distinct().Count() == DutyBattle.All.Length - 2);
+Check(DutyBattle.All.Where(d => d.Journal != 0).Select(d => d.Journal).Distinct().Count() == DutyBattle.All.Length - 2);
 Check(DutyBattle.All.Count(d => d.LandingY.HasValue) == 21);
 Check(DutyBattle.Find(0x80000000u | 95)?.LandingY == -474f);
 Check(DutyBattle.Find(0x80000000u | 97)?.LandingY == 12f);
@@ -185,17 +188,19 @@ foreach (var duty in DutyBattle.All)
     Check(QuestRosterMap.Resolve(duty.Key, duty.Cut)?.Enemies == duty.Bosses);
     Check(QuestRosterMap.Resolve(duty.Key, duty.Cut + 1) == null);
     Check(duty.Zone > 0 && (duty.Anchor > 0) != duty.LayoutPoint.HasValue);
-    Check(duty.Bosses.Length > 0 && duty.Bosses.All(a => a.Boss && a.NameId > 0 && a.BaseId > 0));
+    // Waves without a single boss (Binding Coil Turn 4, the Cuff of the Father) mark their largest enemy; the other enemies are not bosses.
+    Check(duty.Bosses.Length > 0 && duty.Bosses.Any(a => a.Boss) && duty.Bosses.All(a => a.NameId > 0 && a.BaseId > 0));
+    Check(duty.Bosses.All(a => a.Boss) || duty.Bosses[0].Boss && duty.Instance is 30005 or 30022 or 30135);
 }
-Check(DutyBattle.Intermediate.Length == 229);
-Check(DutyBattle.Intermediate.Count(d => d.Dungeon) == 204 && DutyBattle.Intermediate.Count(d => d.Type == DutyType.Raid) == 25);
-Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 111);
+Check(DutyBattle.Intermediate.Length == 229 + 22);
+Check(DutyBattle.Intermediate.Count(d => d.Dungeon) == 204 && DutyBattle.Intermediate.Count(d => d.Type == DutyType.Raid) == 25 + 22);
+Check(DutyBattle.Intermediate.Select(d => d.Instance).Distinct().Count() == 111 + 7);
 Check(DutyBattle.Intermediate.Select(d => d.Key).Distinct().Count() == DutyBattle.Intermediate.Length);
 Check(DutyBattle.Intermediate.All(d => DutyBattle.HasRooms(d.Instance)) && !DutyBattle.HasRooms(68) && DutyBattle.HasRooms(30058));
 foreach (var room in DutyBattle.Intermediate)
 {
     var opening = DutyBattle.All.Single(d => d.Instance == room.Instance);
-    Check(room.Type == opening.Type && room.Type != DutyType.Trial && room.RoomNumber is >= 1 and <= 3 && room.Zone == opening.Zone);
+    Check(room.Type == opening.Type && room.Type != DutyType.Trial && room.RoomNumber is >= 1 and <= 4 && (room.RoomNumber < 4 || room.Instance == 30047) && room.Zone == opening.Zone);
     Check(room.Cut == opening.Cut && room.Journal == opening.Journal);
     Check(DutyBattle.Find(room.Key) == room && DutyBattle.Find(opening.Key) == opening);
     Check(room.Anchor == 0 && room.LandingY == null && room.LayoutPoint is { } p && float.IsFinite(p.X + p.Y + p.Z));

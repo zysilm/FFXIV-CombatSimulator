@@ -163,7 +163,7 @@ internal static class GameData
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
         Check(kinds["Quest battle"].SequenceEqual(new[] { 166, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 22, 0, 55, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
-            kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
+            kinds["Raid"].SequenceEqual(new[] { 0, 0, 96 + 19 + 22, 0 }), "map kind counts");
 
         // Duty kind = the duty finder's ContentType (2 dungeon, 4 trial, 5 raid), never the id range.
         var finder = game.GetExcelSheet<ContentFinderCondition>()!.Where(c => c.ContentLinkType == 1 && c.Content.RowId != 0)
@@ -186,8 +186,8 @@ internal static class GameData
             Vector3.Distance(scylla, new Vector3(0f, -590f, -156f)) < 1f, "Syrcus Tower boss 1 stands at Scylla's marker");
         // Round 3 additions: raids, their rooms and three dungeon rooms.
         var newRooms = new HashSet<uint> { 38 | 3u << 16, 53 | 2u << 16, 88 | 1u << 16 };
-        var round3 = DutyBattle.All.Where(d => d.Type == DutyType.Raid)
-            .Concat(DutyBattle.Intermediate.Where(d => d.Type == DutyType.Raid || newRooms.Contains(d.Key & 0xFFFFFFu)))
+        var round3 = DutyBattle.All.Where(d => d.Type == DutyType.Raid && !RaidBattles.Is(d))
+            .Concat(DutyBattle.Intermediate.Where(d => !RaidBattles.Is(d) && (d.Type == DutyType.Raid || newRooms.Contains(d.Key & 0xFFFFFFu))))
             .Where(d => d.Key == KeyOf(30011, 1) || !round4Keys.Contains(d.Key)).ToArray();
         Check(round3.Length == 67 + 18 + 3, "round 3 entry count");
         foreach (var d in round3.Concat(round4).Distinct())
@@ -203,6 +203,9 @@ internal static class GameData
 #else
         Console.WriteLine("  Landing: vnavmesh not installed, navmesh checks skipped.");
 #endif
+
+        // The raids added from the full list: collision landing, ground around the spawn, bases.
+        RaidBattles.Run(game, Map, Check, Actor);
 
         // The filter reads the journal's own grouping.
         var sections = game.GetExcelSheet<JournalSection>()!;
