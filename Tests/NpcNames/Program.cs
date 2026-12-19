@@ -41,7 +41,7 @@ foreach(var (appearance,ids) in links)
         Check(ids.Contains(result.NameId),"Resolver invented a pair outside direct source data");
 // A roster actor only spawns when the catalogue holds its exact appearance and name pair.
 var added=CombatSimulator.QuestBattleCatalog.Rosters.Concat(CombatSimulator.QuestBattleCatalog.SoloDuties.Select(f=>f.Roster)).ToArray();
-Check(added.Length==119,"Unexpected number of added quest battles");
+Check(added.Length==137,"Unexpected number of added quest battles");
 foreach(var roster in added)
     foreach(var actor in roster.Enemies.Concat(roster.Allies))
         Check(actor.NameId!=0&&catalog.TryGetValue(actor.BaseId,out var pairs)&&pairs.Contains(actor.NameId),$"{roster.Title}: {actor.Name} ({actor.BaseId}/{actor.NameId}) has no direct name link");

@@ -54,6 +54,11 @@ internal static class GameData
             Check(map != null && float.IsFinite(map.Position.X + map.Position.Y + map.Position.Z), $"{roster.Title}: map does not resolve");
             foreach (var actor in roster.Enemies.Concat(roster.Allies)) Actor(roster, actor);
         }
+        // A quest stands under one key only: no quest battle, solo duty or older entry repeats another's quest.
+        var mainQuests = QuestRosterMap.Mains.Select(r => (Roster: r, Quest: QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id)))).ToArray();
+        Check(mainQuests.All(m => m.Quest != 0), "a main entry without a quest");
+        foreach (var group in mainQuests.GroupBy(m => m.Quest).Where(g => g.Count() > 1))
+            Check(false, $"quest {group.Key} ({quests.GetRow(group.Key).Name.ExtractText()}) stands under two keys: {string.Join(", ", group.Select(m => m.Roster.Title))}");
         // Earlier entries keep resolving through the same path.
         foreach (var roster in QuestRosterMap.Profiles) Check(Map(roster.Battle) != null, $"{roster.Title}: map does not resolve");
 
@@ -129,6 +134,13 @@ internal static class GameData
 #endif
         }
 
+        // The battles of the missing-quest list stand on the game's collision files (maps without a cached navmesh too).
+        var missing = new uint[] { 62, 158, 159, 178, 186, 192, 158 + 65536 }
+            .Concat(new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 }.Select(i => 0x80000000u | i))
+            .Concat(new uint[] { 0x80000000u | 5001, 0x80000000u | 5075 }.Select(i => i + 65536)).ToArray();
+        Check(missing.All(k => QuestRosterMap.Resolve(k, 0) != null), "a battle of the missing-quest list is not in the catalogue");
+        CollisionLanding.CheckAll(game, missing, Map, Check);
+
         // Fight Only offers a normal and an event map. Count what each entry can use.
         var kinds = new Dictionary<string, int[]>();
         foreach (var roster in QuestRosterMap.Profiles)
@@ -149,7 +161,7 @@ internal static class GameData
         }
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
-        Check(kinds["Quest battle"].SequenceEqual(new[] { 159, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 22, 0, 41, 0 }) &&
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 166, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 22, 0, 55, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
 

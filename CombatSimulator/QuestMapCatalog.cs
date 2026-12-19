@@ -83,16 +83,17 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
 
         var at = QuestMapAnchors.Landing(battle) ?? new Vector3(l.X, l.Y, l.Z);
         bool placed = QuestMapAnchors.Landing(battle) != null;
-        // Yanxia has no duty Level rows. Use the pre-battle objective on the same map.
-        if (battle == 163)
+        // Yanxia (163, 178) and the Fringes (159) have no duty Level rows. Use the NPC of the quest on the same map.
+        var anchored = QuestMapAnchors.FieldAnchored(battle);
+        if (anchored is { } npc)
         {
-            if (source.RowId != zone || l.Object.RowId != 1020056) return null;
+            if (source.RowId != zone || l.Object.RowId != npc.Object) return null;
         }
         else if (source.QuestBattle.RowId != battle || l.Type is not (40 or 8 or 9)) return null;
         if (eventMap && !taskMap)
         {
-            // Yanxia's anchor belongs to the field, all other anchors to the duty.
-            var eventZone = battle == 163 ? 685u : source.RowId;
+            // A field-anchored battle names its event map, all other anchors belong to the duty.
+            var eventZone = anchored?.EventZone ?? source.RowId;
             if (territory(eventZone) is not { } target || target.RowId != eventZone ||
                 target.QuestBattle.RowId != battle || target.TerritoryIntendedUse.RowId != 9 ||
                 target.Bg.ExtractText() != t.Bg.ExtractText() ||

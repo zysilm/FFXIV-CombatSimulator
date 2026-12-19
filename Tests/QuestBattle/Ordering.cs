@@ -63,6 +63,24 @@ internal static class Ordering
             check(ranks.Zip(ranks.Skip(1)).All(p => p.Second == p.First + 1), $"{group.First().Main.Title}: Pre 1, Pre 2, ... then the quest battle");
         }
 
+        // The battles of the missing-quest list sit in their expansion's story order, each earlier fight right before its main entry.
+        var inOrder = profiles.OrderBy(order.Story).ToList();
+        foreach (var key in new uint[] { 62, 158, 159, 178, 186, 192 }.Concat(new uint[] { 5001, 5003, 5017, 5024, 5032, 5038, 5042, 5046, 5047, 5063, 5068, 5075 }.Select(i => 0x80000000u | i)))
+        {
+            var at = inOrder.FindIndex(r => r.Battle == key);
+            check(at >= 0 && order.Story(inOrder[at]) != int.MaxValue, $"battle {key}: ranked");
+            Console.WriteLine($"  Story order of {inOrder[at].Title}: after {string.Join(" / ", inOrder.Skip(Math.Max(0, at - 2)).Take(Math.Min(2, at)).Select(r => r.Title))}, before {string.Join(" / ", inOrder.Skip(at + 1).Take(2).Select(r => r.Title))}");
+        }
+
+        // The story's own sequence, within each expansion, and the earlier fight right before its main entry.
+        QuestRoster Story(uint key) => profiles.Single(r => r.Battle == key);
+        uint Solo(uint instance) => 0x80000000u | instance;
+        foreach (var chain in new[] { new[] { Solo(5001), Solo(5003) }, new[] { 158u, Solo(5017) },
+                     new[] { Solo(5032), 186u, 192u, Solo(5038), Solo(5042) }, new[] { Solo(5046), Solo(5047) }, new[] { Solo(5068), Solo(5075) } })
+            check(Before(order.Story, chain.Select(Story).ToArray()), "story order " + string.Join(", ", chain.Select(k => Story(k).Title)));
+        check(order.Story(Story(Solo(5001) + 65536)) + 1 == order.Story(Story(Solo(5001))) && order.Story(Story(Solo(5075) + 65536)) + 1 == order.Story(Story(Solo(5075))) &&
+            order.Story(Story(158 + 65536)) + 1 == order.Story(Story(158)), "earlier fights of the missing-quest list stand right before their main entry");
+
         // Main scenario battles follow the scenario guide (ScenarioTree) order.
         uint QuestId(QuestRoster r) => QuestCategory.QuestOf(r.Battle, id => battles.GetRowOrDefault(id));
         var msq = profiles.Select(r => (Roster: r, Quest: QuestId(r)))

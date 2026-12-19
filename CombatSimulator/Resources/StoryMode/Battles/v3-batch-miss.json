@@ -1,0 +1,1430 @@
+[
+  {
+    "battles": [
+      62
+    ],
+    "note": "62-M Notorious Biggs; adventurer becoming known; Daniffen Pass, Coerthas; 5th Cohort decurion, two sagittarii, laquearius, magitek vanguard H-1; allies Biggs, Yda, Y'shtola; core: the second escaped engineer is missing, so she must pass for tiny Wedge on her knees",
+    "text": {
+      "zh": {
+        "background": [
+          "你是渐渐有了名气的年轻冒险者。加隆德炼铁厂的工程师比格斯和魏吉从押送他们的帝国飞空艇上逃了出来，在库尔札斯的雪地里走散了。魏吉已经得救，他求你去找比格斯。你在雪山的山口找到了他。他快冻死了，一队帝国兵正围着他。带队的十夫长奉命抓他回去，死活都行。伊达和雅·修特拉同你一起冲了上去。你要是输了，比格斯就会被带走。"
+        ],
+        "defeat": [
+          "魔导先锋的钻头撞在你的胸甲上，把你顶到了岩壁边。弓斗士的箭射中了你的腿。十夫长一拳打在你的下巴上，你倒进雪里。伊达和雅·修特拉被赶来的援兵挡在远处。",
+          "十夫长从怀里掏出命令，念了一遍。“逃走的工程师有两个，”他说，“比格斯在这里，魏吉在哪里？”没有人知道。他不想回去挨骂，就指着你说：“她就是魏吉。”一个弓斗士说，命令上写着魏吉是男的，是拉拉菲尔族，只有普通人的腰那么高。“那就让她矮一点，”十夫长说。",
+          "绳斗士把你拉起来，让你跪在雪里，又用绳子捆住你的小腿，不让你站直。十夫长从比格斯的口袋里翻出一副护目镜，扣在你头上。比格斯喊：“她不是魏吉！”十夫长叫你用膝盖走几步。你走了几步，他说还是太高，叫你把头缩下去。你一抬头，绳斗士就把你的头按回去。“叫什么名字？”十夫长问。你说出自己的名字，他说错了，又问一遍。问到第六遍，你冻得说不出话来。他就在命令上写下“两人都已抓获”。士兵们架着比格斯，赶着你用膝盖跟在后面，朝山下走去。"
+        ],
+        "title": "冒充魏吉",
+        "reason": "十夫长少抓了一个逃犯，就让你跪着走路，冒充矮小的魏吉"
+      },
+      "en": {
+        "background": [
+          "You are a young adventurer who is slowly becoming known. Biggs and Wedge, two engineers of Garlond Ironworks, escaped from the Imperial airship that was taking them away, and they lost each other in the snow of Coerthas. Wedge has been saved, and he begs you to find Biggs. You find Biggs in a pass in the snowy mountains. He is nearly frozen, and a squad of Imperial soldiers surrounds him. The decurion of the 5th Cohort who leads them has orders to bring him back, dead or alive. Yda and Y'shtola charge in with you. If you lose, Biggs will be taken away."
+        ],
+        "defeat": [
+          "The magitek vanguard's drill hits your breastplate and pushes you against the rock wall. A sagittarius's arrow hits your leg. The decurion punches you in the jaw, and you fall into the snow. Yda and Y'shtola are held far away by reinforcements that have arrived.",
+          "The decurion takes the orders out of his coat and reads them. “Two engineers escaped,” he says. “Biggs is here. Where is Wedge?” No one knows. He does not want to go back and be scolded, so he points at you and says, “She is Wedge.” One of the sagittarii says that the orders describe Wedge as a man, a Lalafell, only as tall as an ordinary person's waist. “Then make her shorter,” the decurion says.",
+          "The laquearius pulls you up, makes you kneel in the snow, and ties your calves with rope so that you cannot stand straight. The decurion finds a pair of goggles in Biggs's pocket and fastens them on your head. Biggs shouts, “She is not Wedge!” The decurion orders you to walk a few steps on your knees. You walk a few steps, and he says you are still too tall and tells you to lower your head. Every time you lift your head, the laquearius pushes it back down. “What is your name?” the decurion asks. You say your name, and he gets it wrong and asks again. By the sixth time you are so cold that you cannot speak. So he writes on the orders, “Both captured.” The soldiers take Biggs by the arms and drive you after them on your knees, down the mountain."
+        ],
+        "title": "Pretending to Be Wedge",
+        "reason": "One prisoner short, the decurion makes you kneel and pass as tiny Wedge"
+      },
+      "ja": {
+        "background": [
+          "あなたは名前が知られ始めた若い冒険者だ。ガーロンド・アイアンワークス社の技師ビッグスとウェッジは、連行されていた帝国の飛空艇から逃げ出し、クルザスの雪の中ではぐれた。ウェッジは助かり、ビッグスを探してほしいとあなたに頼む。あなたは雪山の峠でビッグスを見つける。彼は凍えて死にかけていて、帝国兵の一隊に囲まれている。隊を率いるVコホルス・デクリオンは、彼を生死を問わず連れ戻せと命じられている。イダとヤ・シュトラも、あなたと一緒に突っこむ。負ければ、ビッグスは連れていかれる。"
+        ],
+        "defeat": [
+          "魔導ヴァンガードのドリルがあなたの胸当てにぶつかり、あなたは岩壁まで押される。サジタリウスの矢があなたの脚に刺さる。デクリオンのこぶしがあなたのあごを打ち、あなたは雪の中に倒れる。イダとヤ・シュトラは、駆けつけた増援に阻まれて、遠くにいる。",
+          "デクリオンは懐から命令書を取り出して読む。「逃げた技師は二人だ」と彼は言う。「ビッグスはここにいる。ウェッジはどこだ」。誰も知らない。彼は戻って叱られたくないので、あなたを指さして言う。「こいつがウェッジだ」。サジタリウスの一人が、命令書にはウェッジは男で、ララフェル族で、普通の人の腰ほどの背丈しかないと書いてあると言う。「ならば、低くしてやれ」とデクリオンは言う。",
+          "ラクエリウスがあなたを引き起こし、雪の中でひざまずかせ、まっすぐ立てないようにふくらはぎをロープで縛る。デクリオンはビッグスのポケットからゴーグルを見つけ出し、あなたの頭にかぶせる。ビッグスは叫ぶ。「彼女はウェッジじゃない！」。デクリオンはあなたに、ひざで何歩か歩けと命じる。あなたが何歩か歩くと、彼はまだ高すぎると言い、頭を下げろと言う。あなたが頭を上げるたびに、ラクエリウスがそれを押し戻す。「名前は何だ」とデクリオンは聞く。あなたが自分の名前を言うと、彼は言い間違え、もう一度聞く。六回目には、あなたは凍えて声が出ない。すると彼は命令書に「二名とも捕縛」と書く。兵士たちはビッグスを両脇から抱え、ひざで歩くあなたを追い立てて、山を下りていく。"
+        ],
+        "title": "ウェッジのふり",
+        "reason": "捕虜が一人足りないデクリオンは、あなたをひざ歩きのウェッジに仕立てる"
+      },
+      "de": {
+        "background": [
+          "Du bist eine junge Abenteurerin, die langsam bekannt wird. Biggs und Wedge, zwei Ingenieure von Garlond Ironworks, sind aus dem kaiserlichen Luftschiff entkommen, das sie fortbrachte, und haben sich im Schnee von Coerthas aus den Augen verloren. Wedge ist gerettet und bittet dich, Biggs zu suchen. Du findest Biggs auf einem Pass in den verschneiten Bergen. Er ist fast erfroren, und eine Gruppe kaiserlicher Soldaten umringt ihn. Der Decurio der V. Kohorte, der sie anführt, hat den Befehl, ihn zurückzubringen, tot oder lebendig. Yda und Y'shtola stürmen mit dir hinein. Wenn du verlierst, wird Biggs fortgebracht."
+        ],
+        "defeat": [
+          "Der Bohrer des Magitek-Frontbrechers prallt gegen deinen Brustpanzer und drückt dich an die Felswand. Der Pfeil eines Sagittarius trifft dein Bein. Der Decurio schlägt dir mit der Faust ans Kinn, und du fällst in den Schnee. Yda und Y'shtola werden von Verstärkung, die herbeigeeilt ist, weit weg festgehalten.",
+          "Der Decurio zieht den Befehl aus seinem Mantel und liest ihn vor. „Es sind zwei Ingenieure entkommen“, sagt er. „Biggs ist hier. Wo ist Wedge?“ Niemand weiß es. Er will nicht zurückkehren und ausgeschimpft werden, also zeigt er auf dich und sagt: „Sie ist Wedge.“ Einer der Sagittarii sagt, im Befehl stehe, Wedge sei ein Mann, ein Lalafell, nur so groß wie die Hüfte eines gewöhnlichen Menschen. „Dann macht sie kleiner“, sagt der Decurio.",
+          "Der Laquearius zieht dich hoch, lässt dich im Schnee niederknien und bindet deine Waden mit einem Seil fest, damit du dich nicht aufrichten kannst. Der Decurio findet in Biggs' Tasche eine Schutzbrille und setzt sie dir auf. Biggs ruft: „Sie ist nicht Wedge!“ Der Decurio befiehlt dir, ein paar Schritte auf den Knien zu gehen. Du gehst ein paar Schritte, und er sagt, du seist immer noch zu groß, und du sollst den Kopf einziehen. Jedes Mal, wenn du den Kopf hebst, drückt der Laquearius ihn wieder nach unten. „Wie heißt du?“, fragt der Decurio. Du nennst deinen Namen, er sagt ihn falsch und fragt noch einmal. Beim sechsten Mal bist du so durchgefroren, dass du nicht mehr sprechen kannst. Da schreibt er in den Befehl: „Beide ergriffen.“ Die Soldaten nehmen Biggs an den Armen und treiben dich auf den Knien hinterher, den Berg hinab."
+        ],
+        "title": "Als Wedge verkleidet",
+        "reason": "Dem Decurio fehlt ein Gefangener: du musst auf Knien als Wedge gehen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une jeune aventurière qui commence à se faire connaître. Biggs et Wedge, deux ingénieurs de Garlond Ironworks, se sont échappés de l'aéronef impérial qui les emmenait, et ils se sont perdus de vue dans la neige du Coerthas. Wedge est sauvé, et il vous supplie de retrouver Biggs. Vous trouvez Biggs dans un col des montagnes enneigées. Il est presque gelé, et une troupe de soldats impériaux l'entoure. Le decurio de la 5e cohorte qui la commande a l'ordre de le ramener, mort ou vif. Yda et Y'shtola se jettent dans la bataille avec vous. Si vous perdez, Biggs sera emmené."
+        ],
+        "defeat": [
+          "La foreuse de l'avant-garde magitek frappe votre plastron et vous repousse contre la paroi rocheuse. La flèche d'un sagittarius vous touche à la jambe. Le decurio vous frappe à la mâchoire du poing, et vous tombez dans la neige. Yda et Y'shtola sont retenues au loin par des renforts arrivés à la hâte.",
+          "Le decurio sort les ordres de son manteau et les lit. « Deux ingénieurs se sont échappés, dit-il. Biggs est ici. Où est Wedge ? » Personne ne le sait. Il ne veut pas rentrer se faire réprimander, alors il vous montre du doigt et dit : « C'est elle, Wedge. » Un des sagittarii dit que les ordres décrivent Wedge comme un homme, un Lalafell, haut seulement comme la taille d'une personne ordinaire. « Alors baissez-vous-la », dit le decurio.",
+          "Le laquearius vous relève, vous fait mettre à genoux dans la neige et vous attache les mollets avec une corde pour que vous ne puissiez pas vous tenir droite. Le decurio trouve des lunettes de protection dans la poche de Biggs et vous les fixe sur la tête. Biggs crie : « Ce n'est pas Wedge ! » Le decurio vous ordonne de faire quelques pas sur les genoux. Vous faites quelques pas, et il dit que vous êtes encore trop grande et que vous devez baisser la tête. Chaque fois que vous relevez la tête, le laquearius la repousse vers le bas. « Comment t'appelles-tu ? » demande le decurio. Vous dites votre nom, il le prononce mal et vous le redemande. À la sixième fois, vous avez si froid que vous ne pouvez plus parler. Alors il écrit sur les ordres : « Les deux sont capturés. » Les soldats emmènent Biggs en le tenant par les bras et vous poussent à les suivre à genoux, vers le bas de la montagne."
+        ],
+        "title": "Passer pour Wedge",
+        "reason": "Un prisonnier manque au decurio : vous devez marcher à genoux comme Wedge"
+      }
+    }
+  },
+  {
+    "battles": [
+      65694
+    ],
+    "note": "158-1 The Key to Victory, Pre 1; Warrior of Light; the empty Saltery, the Lochs; magitek alarm, 12th Legion colossus, two vanguards, two slashers; allies Lyse, Alphinaud, Thancred, Wiscar; core: the machines take her for an absent salt worker and make her fill a barrel with a hole",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，正和解放军一起夺回被加雷马帝国占领的阿拉米格。你的朋友可露儿被关在城里。解放军青年维斯卡说，他爷爷有一把钥匙，可以从水下的旧通道进城。你和莉瑟、阿尔菲诺、桑克瑞德陪他来到盐村，他爷爷从前在这里干活。村里一个人也没有。一台魔导装置忽然响起警报，一群无人驾驶的机器围了过来。你要是输了，维斯卡就会落到帝国手里，你们也找不到钥匙。"
+        ],
+        "defeat": [
+          "魔导巨兵射出光线，把你们冲散了。两台魔导先锋拦住了莉瑟他们。你挡在维斯卡前面，两台魔导螳螂的刀臂从两边打过来，打掉了你的武器。巨兵用剑身一拍，你倒在一堆盐上。",
+          "警报停了。装置发出没有感情的声音：“盐工缺勤。立即开工。”机器把你当成了没来上班的盐工。一台魔导螳螂把一只空木桶推到你面前。“装满，方可休息，”装置说。你想爬走，螳螂就用刀背把你拨回桶边。你只好用两只手捧起盐，往桶里装。",
+          "光线早就在桶底打穿了一个洞。你捧进去一把，就漏出来一把。你装了很久，桶里还是只有一层盐。“未满，”装置说，“扣除午餐。”你把桶翻过来，给它看那个洞。“损坏木桶，”装置说，“扣除工钱。”你用披风堵住洞口，盐终于堆到了桶边。螳螂伸出刀臂检查，把披风勾了出来，盐又流了一地。“未满，”装置说，“加班到天亮。”魔导先锋赶走了莉瑟他们，夹着维斯卡离开了盐村。魔导巨兵守在你身后。你又捧起了一把盐。"
+        ],
+        "title": "装不满的盐桶",
+        "reason": "机器把你当成缺勤的盐工，逼你往一只漏底的桶里装盐"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are fighting with the Ala Mhigan Resistance to take back Ala Mhigo, which the Garlean Empire holds. Your friend Krile is held prisoner in the city. Wiscar, a young Resistance fighter, says his grandfather has a key, and that it can open an old passage into the city from under the water. You come to the Saltery with Lyse, Alphinaud and Thancred, where Wiscar's grandfather used to work. There is no one in the village. Suddenly a magitek device sounds an alarm, and a group of machines with no drivers closes in. If you lose, Wiscar will fall into Imperial hands, and you will not find the key."
+        ],
+        "defeat": [
+          "The magitek colossus fires a beam and scatters your group. Two magitek vanguards hold Lyse and the others back. You stand in front of Wiscar, and the blade arms of two slashers strike from both sides and knock your weapon away. The colossus slaps you with the flat of its sword, and you fall on a pile of salt.",
+          "The alarm stops. The device speaks in a voice with no feeling: “Salt worker absent. Begin work at once.” The machines take you for a salt worker who did not come to work. A slasher pushes an empty wooden barrel in front of you. “Fill it, then you may rest,” the device says. You try to crawl away, and the slasher pushes you back to the barrel with the back of its blade. You have no choice but to scoop up salt with both hands and put it in the barrel.",
+          "The beam punched a hole in the bottom of the barrel long ago. Every handful you put in runs out again. You work for a long time, and there is still only a thin layer of salt in the barrel. “Not full,” the device says. “Lunch deducted.” You turn the barrel over to show it the hole. “Barrel damaged,” the device says. “Wages deducted.” You block the hole with your cloak, and at last the salt piles up to the rim. A slasher reaches out its blade arm to inspect it and hooks the cloak out, and the salt pours across the ground again. “Not full,” the device says. “Overtime until dawn.” The vanguards drive Lyse and the others away and leave the Saltery with Wiscar held under their arms. The colossus stands guard behind you. You pick up another handful of salt."
+        ],
+        "title": "The Barrel That Never Fills",
+        "reason": "Machines take you for a missing salt worker and make you fill a leaky barrel"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、アラミゴ解放軍とともに、ガレマール帝国に占領されたアラミゴを取り戻そうとしている。あなたの友人クルルは、街に捕らえられている。解放軍の青年ウィスカーは、祖父が鍵を持っていて、水の下の古い通路から街に入れると言う。あなたはリセ、アルフィノ、サンクレッドとともに、ウィスカーの祖父がかつて働いていたソルトリーに来る。村には誰もいない。突然、魔導装置が警報を鳴らし、人の乗っていない機械の群れが近づいてくる。負ければ、ウィスカーは帝国の手に落ち、鍵も見つからない。"
+        ],
+        "defeat": [
+          "魔導コロッサスが光線を放ち、あなたたちを散り散りにする。二台の魔導ヴァンガードがリセたちを阻む。あなたはウィスカーの前に立つが、二台のスラッシャーの刃の腕が左右から振るわれ、あなたの武器を叩き落とす。コロッサスが剣の腹であなたを打ち、あなたは塩の山に倒れる。",
+          "警報が止まる。装置が感情のない声で言う。「塩工、欠勤。ただちに作業開始」。機械はあなたを、出勤しなかった塩工だと思いこむ。スラッシャーの一台が、空の木桶をあなたの前に押し出す。「満たせば、休憩可」と装置は言う。あなたは這って逃げようとするが、スラッシャーが刃の背であなたを桶のそばへ押し戻す。あなたは両手で塩をすくい、桶に入れるしかない。",
+          "光線は、とうに桶の底に穴を開けていた。ひとつかみ入れるたびに、ひとつかみ漏れ出る。長い時間やっても、桶には薄く塩が積もるだけだ。「満たされていない」と装置は言う。「昼食、控除」。あなたは桶をひっくり返して穴を見せる。「木桶破損」と装置は言う。「賃金、控除」。あなたはマントで穴をふさぎ、ようやく塩が桶のふちまで積もる。スラッシャーが刃の腕を伸ばして確かめ、マントを引っかけて抜き取り、塩はまた地面にこぼれる。「満たされていない」と装置は言う。「夜明けまで残業」。ヴァンガードはリセたちを追い払い、ウィスカーを脇に抱えてソルトリーを去る。コロッサスはあなたの後ろで見張る。あなたはまた塩をひとつかみすくう。"
+        ],
+        "title": "いっぱいにならない桶",
+        "reason": "機械はあなたを欠勤した塩工と思い、底の抜けた桶に塩を詰めさせる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und kämpfst mit dem Widerstand von Ala Mhigo, um die Stadt zurückzuholen, die das Garleanische Kaiserreich besetzt hält. Deine Freundin Krile ist in der Stadt gefangen. Wiscar, ein junger Kämpfer des Widerstands, sagt, sein Großvater habe einen Schlüssel, mit dem man durch einen alten Gang unter dem Wasser in die Stadt kommt. Du gehst mit Lyse, Alphinaud und Thancred zum Salzgarten, wo Wiscars Großvater früher gearbeitet hat. Im Dorf ist niemand. Plötzlich schlägt ein Magitek-Gerät Alarm, und eine Gruppe von Maschinen ohne Fahrer rückt auf euch zu. Wenn du verlierst, fällt Wiscar dem Kaiserreich in die Hände, und ihr findet den Schlüssel nicht."
+        ],
+        "defeat": [
+          "Der Magitek-Colossus schießt einen Strahl und sprengt eure Gruppe auseinander. Zwei Magitek-Frontbrecher halten Lyse und die anderen auf. Du stellst dich vor Wiscar, und die Klingenarme zweier Magitek-Schlitzer schlagen von beiden Seiten zu und schlagen dir die Waffe aus der Hand. Der Colossus trifft dich mit der flachen Seite seines Schwertes, und du stürzt auf einen Salzhaufen.",
+          "Der Alarm verstummt. Das Gerät spricht mit einer Stimme ohne Gefühl: „Salzarbeiter fehlt. Arbeit sofort aufnehmen.“ Die Maschinen halten dich für einen Salzarbeiter, der nicht zur Arbeit erschienen ist. Ein Schlitzer schiebt ein leeres Holzfass vor dich. „Füllen, dann Pause“, sagt das Gerät. Du willst wegkriechen, und der Schlitzer schiebt dich mit dem Klingenrücken zurück zum Fass. Dir bleibt nichts übrig, als das Salz mit beiden Händen zu schöpfen und ins Fass zu füllen.",
+          "Der Strahl hat längst ein Loch in den Fassboden geschlagen. Jede Handvoll, die du hineingibst, läuft wieder heraus. Du arbeitest lange, und im Fass liegt immer nur eine dünne Schicht Salz. „Nicht voll“, sagt das Gerät. „Mittagessen abgezogen.“ Du drehst das Fass um und zeigst ihm das Loch. „Fass beschädigt“, sagt das Gerät. „Lohn abgezogen.“ Du stopfst das Loch mit deinem Umhang zu, und endlich häuft sich das Salz bis zum Rand. Ein Schlitzer streckt seinen Klingenarm aus, um nachzusehen, zieht den Umhang heraus, und das Salz rinnt wieder über den Boden. „Nicht voll“, sagt das Gerät. „Überstunden bis zum Morgengrauen.“ Die Frontbrecher vertreiben Lyse und die anderen und verlassen den Salzgarten mit Wiscar unter dem Arm. Der Colossus bleibt hinter dir auf Wache. Du schöpfst wieder eine Handvoll Salz."
+        ],
+        "title": "Das Fass, das nie voll wird",
+        "reason": "Du bist für die Maschinen eine Salzarbeiterin und füllst ein Fass mit Loch"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous combattez avec la Résistance pour reprendre Ala Mhigo, tenue par l'Empire garlean. Votre amie Krile est prisonnière dans la ville. Wiscar, un jeune combattant de la Résistance, dit que son grand-père a une clé, qui ouvre un vieux passage sous l'eau pour entrer dans la ville. Vous allez avec Lyse, Alphinaud et Thancred à la Salaisonnerie, où le grand-père de Wiscar travaillait autrefois. Il n'y a personne au village. Soudain, un dispositif magitek sonne l'alarme, et un groupe de machines sans pilote se rapproche. Si vous perdez, Wiscar tombera aux mains de l'Empire, et vous ne trouverez pas la clé."
+        ],
+        "defeat": [
+          "Le colosse magitek tire un rayon et disperse votre groupe. Deux avant-gardes magitek retiennent Lyse et les autres. Vous vous placez devant Wiscar, et les bras-lames de deux tailladeurs magitek frappent des deux côtés et font sauter votre arme. Le colosse vous frappe du plat de son épée, et vous tombez sur un tas de sel.",
+          "L'alarme s'arrête. Le dispositif parle d'une voix sans émotion : « Saunier absent. Commencer le travail immédiatement. » Les machines vous prennent pour un saunier qui n'est pas venu travailler. Un tailladeur pousse un tonneau de bois vide devant vous. « Remplir, puis repos », dit le dispositif. Vous essayez de ramper pour vous enfuir, et le tailladeur vous repousse vers le tonneau avec le dos de sa lame. Vous n'avez pas le choix : vous prenez du sel à pleines mains et le mettez dans le tonneau.",
+          "Le rayon a percé un trou dans le fond du tonneau depuis longtemps. Chaque poignée que vous mettez dedans ressort aussitôt. Vous travaillez longtemps, et il n'y a toujours qu'une mince couche de sel dans le tonneau. « Non plein », dit le dispositif. « Déjeuner déduit. » Vous retournez le tonneau pour lui montrer le trou. « Tonneau endommagé », dit le dispositif. « Salaire déduit. » Vous bouchez le trou avec votre cape, et le sel monte enfin jusqu'au bord. Un tailladeur tend son bras-lame pour vérifier, accroche la cape et la tire dehors, et le sel se répand de nouveau sur le sol. « Non plein », dit le dispositif. « Heures supplémentaires jusqu'à l'aube. » Les avant-gardes chassent Lyse et les autres et quittent la Salaisonnerie en emportant Wiscar sous le bras. Le colosse monte la garde derrière vous. Vous prenez encore une poignée de sel."
+        ],
+        "title": "Le tonneau jamais plein",
+        "reason": "Pour les machines, vous êtes une saunière : vous remplissez un tonneau percé"
+      }
+    }
+  },
+  {
+    "battles": [
+      158
+    ],
+    "note": "158-M The Key to Victory; Warrior of Light; gate of Sali Monastery, the Lochs; magitek avenger E1, two shield generators, vanguard, gunship; allies Lyse, Alphinaud, Thancred, Wiscar; core: both generators refuse passage and push her back and forth between them",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，要潜入帝国占领的阿拉米格城，救出被关在那里的朋友可露儿。解放军青年维斯卡的爷爷瓦特有进城的钥匙，他躲在萨利僧院里。可是僧院门口立着一台高大的帝国机器，叫魔导复仇者，旁边有两台装置给它加上护盾。桑克瑞德去引开它，你负责打坏装置。莉瑟、阿尔菲诺和维斯卡也在战斗。你要是输了，就见不到瓦特，也拿不到钥匙。"
+        ],
+        "defeat": [
+          "你冲向左边的装置，武器打在护盾上，弹了回来。炮艇在你身边开火。魔导复仇者甩开桑克瑞德，一头撞在你身上。你飞了出去，落在两台装置中间，爬不起来。",
+          "左边的装置亮了。“禁止通行，”它用机器的声音说，“请从另一侧离开。”它推出一道护盾，推着你滑过地面，一直滑到右边的装置跟前。右边的装置也亮了。“禁止通行，”它说，“请从另一侧离开。”它也推出一道护盾，把你推了回去。",
+          "你说你正要离开。左边的装置又说了一遍同样的话，把你推向右边。你想从中间往外爬，可是魔导先锋挡在前面，魔导复仇者挡在后面。你抱住一块石头不放，护盾就连石头一起推走。你的头盔掉了，跟着你在地上滑来滑去。莉瑟冲进来拉你的手，护盾一推，她摔出去很远，你又滑到了右边。“第三十次警告，”装置说，“请从另一侧离开。”维斯卡受了伤，桑克瑞德只好带着大家往后退。僧院的门还是被堵着。天黑以后，两台装置还在说话，你还在它们中间滑过来，滑过去。"
+        ],
+        "title": "请从另一侧离开",
+        "reason": "两台护盾装置都不让你过去，把你在中间推来推去"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light. You want to slip into Ala Mhigo, which the Empire holds, and rescue your friend Krile, who is held prisoner there. Wiscar, a young Resistance fighter, has a grandfather named Watt who owns the key to the city, and he is hiding in Sali Monastery. But a tall Imperial machine, a magitek avenger, stands at the monastery gate, and two devices beside it give it shields. Thancred goes to draw it away, and you are to break the devices. Lyse, Alphinaud and Wiscar are fighting too. If you lose, you will not reach Watt or get the key."
+        ],
+        "defeat": [
+          "You rush at the device on the left, and your weapon hits its shield and bounces back. A gunship opens fire beside you. The magitek avenger shakes off Thancred and rams into you. You fly through the air and land between the two devices, unable to get up.",
+          "The device on the left lights up. “No passage,” it says in a machine voice. “Please leave by the other side.” It pushes out a shield and slides you across the ground, all the way to the device on the right. The device on the right lights up too. “No passage,” it says. “Please leave by the other side.” It also pushes out a shield and pushes you back.",
+          "You say you were just about to leave. The device on the left says the same words again and pushes you toward the right. You try to crawl out from between them, but a vanguard blocks the way in front and the avenger blocks the way behind. You hold on to a stone, and the shield pushes the stone away together with you. Your helmet comes off, and it slides back and forth on the ground after you. Lyse rushes in and takes your hand, but the shield pushes, she is thrown far away, and you slide to the right again. “Thirtieth warning,” the device says. “Please leave by the other side.” Wiscar is wounded, so Thancred has to lead everyone back. The monastery gate is still blocked. After dark, the two devices are still talking, and you are still sliding back and forth between them."
+        ],
+        "title": "Please Leave by the Other Side",
+        "reason": "Both shield devices refuse to let you pass and push you back and forth"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。帝国に占領されたアラミゴの街にひそかに入り、そこに捕らえられている友人クルルを助け出そうとしている。解放軍の青年ウィスカーの祖父ワットが、街に入る鍵を持っていて、サリ僧院に隠れている。ところが僧院の門の前には、魔導アヴェンジャーという背の高い帝国の機械が立っていて、そばの二台の装置がそれに盾を与えている。サンクレッドが機械を引きつけに行き、あなたは装置を壊す役目だ。リセ、アルフィノ、ウィスカーも戦っている。負ければ、ワットには会えず、鍵も手に入らない。"
+        ],
+        "defeat": [
+          "あなたは左の装置に突っこむが、武器は盾に当たってはね返される。あなたのそばで、ガンシップが砲撃を始める。魔導アヴェンジャーはサンクレッドを振り払い、あなたに体当たりする。あなたは吹き飛ばされ、二台の装置のあいだに落ちて、起き上がれない。",
+          "左の装置が光る。「通行禁止」と、機械の声で言う。「反対側から退出してください」。装置は盾を押し出し、あなたを地面の上で滑らせて、右の装置の前まで押していく。右の装置も光る。「通行禁止」と言う。「反対側から退出してください」。こちらも盾を押し出し、あなたを押し返す。",
+          "あなたは、今出ていくところだと言う。左の装置は同じ言葉をもう一度言い、あなたを右へ押す。あなたは二台のあいだから這い出そうとするが、前にはヴァンガードがふさがり、後ろには魔導アヴェンジャーがふさがっている。あなたは石にしがみつくが、盾は石ごとあなたを押していく。あなたの兜が脱げて、あなたのあとから地面を行ったり来たりする。リセが駆けこんであなたの手をつかむが、盾が押すと彼女は遠くへ投げ出され、あなたはまた右へ滑っていく。「警告、三十回目」と装置は言う。「反対側から退出してください」。ウィスカーが傷を負い、サンクレッドは皆を連れて後退するしかない。僧院の門はふさがれたままだ。日が暮れても、二台の装置はまだ話し続け、あなたはまだ二台のあいだを行ったり来たりしている。"
+        ],
+        "title": "反対側から退出を",
+        "reason": "二台の盾の装置があなたを通さず、あいだで押し返し続ける"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Du willst dich in die Stadt Ala Mhigo schleichen, die das Kaiserreich besetzt hält, und deine Freundin Krile befreien, die dort gefangen ist. Der Großvater des jungen Widerstandskämpfers Wiscar, Watt, hat den Schlüssel zur Stadt und versteckt sich im Sali-Kloster. Aber vor dem Klostertor steht eine hohe kaiserliche Maschine, ein Magitek-Rächer, und zwei Geräte neben ihm geben ihm Schilde. Thancred lockt ihn weg, und du sollst die Geräte zerstören. Lyse, Alphinaud und Wiscar kämpfen ebenfalls. Wenn du verlierst, erreichst du Watt nicht und bekommst den Schlüssel nicht."
+        ],
+        "defeat": [
+          "Du rennst auf das linke Gerät zu, doch deine Waffe trifft den Schild und prallt ab. Neben dir eröffnet ein Kanonenschiff das Feuer. Der Magitek-Rächer schüttelt Thancred ab und rammt dich. Du fliegst durch die Luft und landest zwischen den beiden Geräten und kannst nicht aufstehen.",
+          "Das linke Gerät leuchtet auf. „Durchgang verboten“, sagt es mit einer Maschinenstimme. „Bitte verlassen Sie das Gelände auf der anderen Seite.“ Es schiebt einen Schild vor und schiebt dich über den Boden, bis du vor dem rechten Gerät liegst. Auch das rechte Gerät leuchtet auf. „Durchgang verboten“, sagt es. „Bitte verlassen Sie das Gelände auf der anderen Seite.“ Auch es schiebt einen Schild vor und schiebt dich zurück.",
+          "Du sagst, du wolltest gerade gehen. Das linke Gerät wiederholt dieselben Worte und schiebt dich nach rechts. Du versuchst, zwischen ihnen hervorzukriechen, aber vorn versperrt dir ein Frontbrecher den Weg und hinten der Rächer. Du klammerst dich an einen Stein, und der Schild schiebt den Stein samt dir weg. Dein Helm fällt ab und rutscht dir hinterher über den Boden, hin und her. Lyse stürmt herein und greift nach deiner Hand, doch der Schild schiebt, sie wird weit weggeschleudert, und du rutschst wieder nach rechts. „Dreißigste Warnung“, sagt das Gerät. „Bitte verlassen Sie das Gelände auf der anderen Seite.“ Wiscar ist verwundet, und Thancred muss alle zurückführen. Das Klostertor bleibt versperrt. Als es dunkel wird, sprechen die beiden Geräte immer noch, und du rutschst immer noch zwischen ihnen hin und her."
+        ],
+        "title": "Bitte die andere Seite nehmen",
+        "reason": "Zwei Schildgeräte lassen dich nicht durch und schieben dich hin und her"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Vous voulez vous glisser dans la ville d'Ala Mhigo, tenue par l'Empire, et délivrer votre amie Krile, qui y est prisonnière. Watt, le grand-père du jeune résistant Wiscar, a la clé de la ville et se cache au monastère de Sali. Mais devant la porte du monastère se dresse une grande machine impériale, un vengeur magitek, et deux dispositifs à côté de lui lui donnent des boucliers. Thancred va l'attirer ailleurs, et vous devez briser les dispositifs. Lyse, Alphinaud et Wiscar se battent aussi. Si vous perdez, vous n'atteindrez pas Watt et n'aurez pas la clé."
+        ],
+        "defeat": [
+          "Vous vous jetez sur le dispositif de gauche, mais votre arme heurte son bouclier et rebondit. Un vaisseau ouvre le feu à côté de vous. Le vengeur magitek se débarrasse de Thancred et vous percute. Vous volez dans les airs et retombez entre les deux dispositifs, incapable de vous relever.",
+          "Le dispositif de gauche s'allume. « Passage interdit », dit-il d'une voix de machine. « Veuillez sortir par l'autre côté. » Il projette un bouclier et vous fait glisser sur le sol, jusqu'au dispositif de droite. Le dispositif de droite s'allume aussi. « Passage interdit », dit-il. « Veuillez sortir par l'autre côté. » Il projette lui aussi un bouclier et vous repousse.",
+          "Vous dites que vous alliez partir. Le dispositif de gauche répète les mêmes mots et vous pousse vers la droite. Vous essayez de ramper hors de l'espace entre eux, mais une avant-garde bloque le devant et le vengeur bloque l'arrière. Vous vous accrochez à une pierre, et le bouclier pousse la pierre avec vous. Votre casque tombe et glisse derrière vous, de-ci de-là sur le sol. Lyse se précipite pour vous prendre la main, mais le bouclier pousse, elle est projetée très loin, et vous glissez de nouveau vers la droite. « Trentième avertissement », dit le dispositif. « Veuillez sortir par l'autre côté. » Wiscar est blessé, et Thancred doit ramener tout le monde en arrière. La porte du monastère reste bloquée. La nuit tombée, les deux dispositifs parlent encore, et vous glissez encore de l'un à l'autre."
+        ],
+        "title": "Sortez par l'autre côté",
+        "reason": "Deux dispositifs refusent de vous laisser passer et vous repoussent sans fin"
+      }
+    }
+  },
+  {
+    "battles": [
+      159
+    ],
+    "note": "159-M Best Served with Cold Steel; Warrior of Light; East End, the Fringes; Grynewaht, magitek vanguard I prototype, hastatus, princeps; allies Raubahn, Alisaie, M'naago, Conrad; core: Grynewaht rehearses presenting her to Zenos",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，正在帮助阿拉米格解放军反抗加雷马帝国。帝国要试用一种新型魔导兵器。将军劳班和解放军的首领康拉德设下埋伏，要把它毁掉。阿莉塞和弓箭手梅·娜格也在你身边。押送兵器的军官是格林瓦特，一个力气很大、脑子很笨的大个子。他以前输给过你，一心想报仇，好让皇太子芝诺斯夸奖他。你要是输了，埋伏就失败了，帝国会用新兵器攻打解放军。"
+        ],
+        "defeat": [
+          "试验型魔导先锋的炮火炸散了你们的队伍。帝国兵一批接一批地冲上来，把劳班他们挡在远处。你刚打坏先锋的一门炮，格林瓦特就从后面用斧柄打中你的背。你趴倒在地。",
+          "“我赢了！”格林瓦特大喊，“我要把她献给芝诺斯殿下！”他高兴了一会儿，忽然害怕起来。他不知道见了殿下该说什么。他决定先练一练。他叫一个青年兵坐在弹药箱上，扮演芝诺斯，然后抓着你的腰带，把你提到箱子前面。“殿下，”他说，“我把那个……那个谁抓来了！”他一松手，你掉在地上。",
+          "“殿下不会理你的，”青年兵说。格林瓦特觉得是你掉得不好看。他把你提起来，从头再走一遍。第二次，他说错了自己的名字。第三次他说对了，可是你脸朝下，看不出是谁。第四次，他说到一半忘了词，低下头问你他说到哪里了。练到第九次，青年兵打了个哈欠。“殿下就是这样的，”他说。格林瓦特急得满头是汗。他把你夹在胳膊下面，带着完好的新兵器往回走。他一路念着要说的话，每念错一次，就停下来，把你扔在地上再练一遍。"
+        ],
+        "title": "献俘排练",
+        "reason": "格林瓦特一次次把你提起来又扔下，练习怎么把你献给芝诺斯"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are helping the Ala Mhigan Resistance fight the Garlean Empire. The Empire is about to test a new magitek weapon. General Raubahn and Conrad, the leader of the Resistance, have set an ambush to destroy it. Alisaie and the archer M'naago are with you. The officer who escorts the weapon is Grynewaht, a big man who is very strong and not very clever. He lost to you before, and he wants revenge so that Prince Zenos will praise him. If you lose, the ambush fails, and the Empire will use the new weapon to attack the Resistance."
+        ],
+        "defeat": [
+          "The prototype vanguard's cannon fire blows your group apart. Imperial soldiers charge in wave after wave and hold Raubahn and the others far away. You have just broken one of the vanguard's guns when Grynewaht hits you in the back with the shaft of his axe from behind. You fall flat on the ground.",
+          "“I won!” Grynewaht shouts. “I will present her to His Highness Zenos!” He is happy for a while, and then he suddenly becomes afraid. He does not know what to say when he meets His Highness. He decides to practice first. He tells a young hastatus to sit on an ammunition crate and play Zenos, and then he takes you by the belt, lifts you up, and carries you in front of the crate. “Your Highness,” he says, “I have caught that... that one!” He lets go, and you drop to the ground.",
+          "“His Highness will not pay attention to you,” the hastatus says. Grynewaht thinks you did not fall well. He lifts you up and starts again from the beginning. The second time, he says his own name wrong. The third time he says it right, but you are face down and nobody can tell who you are. The fourth time, he forgets his words halfway, and lowers his head to ask you where he was. By the ninth time, the hastatus yawns. “That is how His Highness is,” he says. Grynewaht is so worried that sweat covers his forehead. He tucks you under his arm and starts back with the new weapon, undamaged. All the way he recites what he will say, and every time he gets it wrong, he stops, throws you on the ground, and practices again."
+        ],
+        "title": "Practicing the Presentation",
+        "reason": "Grynewaht practices presenting you to Zenos by dropping you again and again"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、アラミゴ解放軍がガレマール帝国と戦うのを助けている。帝国は新型の魔導兵器を試そうとしている。ラウバーン将軍と解放軍の指導者コンラッドは、待ち伏せを仕掛けて、それを壊すつもりだ。アリゼーと弓使いのメ・ナーゴも、あなたのそばにいる。兵器を護送する将校はグリーンワートで、力は強いが頭の悪い大男だ。彼は以前あなたに負けたことがあり、復讐を望んでいる。そうすれば、ゼノス殿下にほめてもらえるからだ。負ければ、待ち伏せは失敗し、帝国は新兵器で解放軍を攻める。"
+        ],
+        "defeat": [
+          "試作型ヴァンガードの砲撃が、あなたたちの隊列を吹き飛ばす。帝国兵が次々に押し寄せ、ラウバーンたちを遠くに阻む。あなたがヴァンガードの砲を一門壊したところで、グリーンワートが後ろから斧の柄であなたの背中を打つ。あなたは地面に倒れ伏す。",
+          "「勝ったぞ！」とグリーンワートは叫ぶ。「この女を、ゼノス殿下に献上する！」。彼はしばらく喜んでいたが、突然こわくなる。殿下の前で何を言えばいいか、わからないのだ。彼は先に練習することにする。ハスタトゥスの一人に、弾薬箱に座ってゼノスの役をしろと命じ、あなたのベルトをつかんで箱の前まで持ち上げて運ぶ。「殿下」と彼は言う。「あの……あれを捕まえてまいりました！」。彼が手を離し、あなたは地面に落ちる。",
+          "「殿下は相手にしませんよ」とハスタトゥスは言う。グリーンワートは、あなたの落ち方が悪かったのだと思う。彼はあなたを持ち上げ、最初からやり直す。二度目は、自分の名前を言い間違える。三度目は正しく言えたが、あなたは顔を下にしていて、誰かわからない。四度目は、途中で言葉を忘れ、頭を下げてあなたに、どこまで言ったかと聞く。九度目になると、ハスタトゥスはあくびをする。「殿下はこんなものですよ」と彼は言う。グリーンワートは焦って、額に汗をかく。彼はあなたをわきに抱え、無傷の新兵器を連れて引き返す。道々、言うべき言葉を唱え、間違えるたびに足を止め、あなたを地面に放り出して、もう一度練習する。"
+        ],
+        "title": "献上の練習",
+        "reason": "グリーンワートは、あなたを何度も持ち上げては落とし、ゼノスへの献上を練習する"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hilfst dem Widerstand von Ala Mhigo im Kampf gegen das Garleanische Kaiserreich. Das Kaiserreich will eine neue Magitek-Waffe erproben. General Raubahn und Conrad, der Anführer des Widerstands, haben einen Hinterhalt gelegt, um sie zu zerstören. Auch Alisaie und die Bogenschützin M'naago sind an deiner Seite. Der Offizier, der die Waffe begleitet, ist Grynewaht, ein großer Kerl, sehr stark und nicht sehr klug. Er hat früher gegen dich verloren und will sich rächen, damit Prinz Zenos ihn lobt. Wenn du verlierst, scheitert der Hinterhalt, und das Kaiserreich greift den Widerstand mit der neuen Waffe an."
+        ],
+        "defeat": [
+          "Das Feuer des Prototyps des Magitek-Frontbrechers sprengt eure Reihen auseinander. Kaiserliche Soldaten stürmen Welle um Welle heran und halten Raubahn und die anderen weit weg. Du hast gerade eine Kanone des Frontbrechers zerstört, da trifft dich Grynewaht von hinten mit dem Axtstiel im Rücken. Du fällst flach auf den Boden.",
+          "„Ich habe gewonnen!“, ruft Grynewaht. „Ich werde sie Seiner Hoheit Zenos übergeben!“ Er freut sich eine Weile, dann bekommt er plötzlich Angst. Er weiß nicht, was er sagen soll, wenn er vor Seiner Hoheit steht. Er beschließt, erst zu üben. Er befiehlt einem jungen Hastatus, sich auf eine Munitionskiste zu setzen und Zenos zu spielen, dann packt er dich am Gürtel, hebt dich hoch und trägt dich vor die Kiste. „Hoheit“, sagt er, „ich habe diese … diese Dingsda gefangen!“ Er lässt los, und du fällst auf den Boden.",
+          "„Seine Hoheit wird Euch nicht beachten“, sagt der Hastatus. Grynewaht denkt, du seist nicht schön genug gefallen. Er hebt dich hoch und beginnt von vorn. Beim zweiten Mal sagt er seinen eigenen Namen falsch. Beim dritten Mal sagt er ihn richtig, aber du liegst mit dem Gesicht nach unten, und niemand erkennt, wer du bist. Beim vierten Mal vergisst er mitten im Satz die Worte und beugt sich zu dir hinunter, um dich zu fragen, wo er stehen geblieben ist. Beim neunten Mal gähnt der Hastatus. „So ist Seine Hoheit eben“, sagt er. Grynewaht gerät in Not, und der Schweiß steht ihm auf der Stirn. Er klemmt dich unter den Arm und macht sich mit der unversehrten neuen Waffe auf den Rückweg. Unterwegs murmelt er, was er sagen will, und jedes Mal, wenn er es falsch sagt, bleibt er stehen, wirft dich auf den Boden und übt noch einmal."
+        ],
+        "title": "Die Übergabe wird geprobt",
+        "reason": "Grynewaht übt die Übergabe an Zenos und lässt dich dabei immer wieder fallen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous aidez la Résistance d'Ala Mhigo à combattre l'Empire garlean. L'Empire veut essayer une nouvelle arme magitek. Le général Raubahn et Conrad, le chef de la Résistance, ont tendu une embuscade pour la détruire. Alisaie et l'archère M'naago sont à vos côtés. L'officier qui escorte l'arme est Grynewaht, un grand gaillard très fort et pas très malin. Il a déjà perdu contre vous et veut se venger pour que le prince Zenos le félicite. Si vous perdez, l'embuscade échoue, et l'Empire attaquera la Résistance avec la nouvelle arme."
+        ],
+        "defeat": [
+          "Les tirs de l'avant-garde magitek prototype dispersent votre groupe. Les soldats impériaux se ruent par vagues et retiennent Raubahn et les autres au loin. Vous venez de briser un canon de l'avant-garde quand Grynewaht vous frappe dans le dos, par derrière, avec le manche de sa hache. Vous tombez à plat ventre.",
+          "« J'ai gagné ! » crie Grynewaht. « Je vais l'offrir à Son Altesse Zenos ! » Il se réjouit un moment, puis il prend soudain peur. Il ne sait pas quoi dire devant Son Altesse. Il décide de s'entraîner d'abord. Il ordonne à un jeune hastatus de s'asseoir sur une caisse de munitions et de jouer Zenos, puis il vous attrape par la ceinture, vous soulève et vous porte devant la caisse. « Altesse, dit-il, j'ai capturé cette... cette comment-elle-s'appelle ! » Il vous lâche, et vous tombez par terre.",
+          "« Son Altesse ne vous prêtera aucune attention », dit le hastatus. Grynewaht pense que vous êtes mal tombée. Il vous soulève et recommence depuis le début. La deuxième fois, il se trompe sur son propre nom. La troisième fois, il le dit correctement, mais vous êtes face contre terre, et personne ne voit qui vous êtes. La quatrième fois, il oublie ses mots à mi-phrase et se penche pour vous demander où il en était. À la neuvième fois, le hastatus bâille. « Son Altesse est comme ça », dit-il. Grynewaht, anxieux, a le front en sueur. Il vous coince sous son bras et repart avec la nouvelle arme intacte. Tout le long du chemin, il récite ce qu'il va dire, et chaque fois qu'il se trompe, il s'arrête, vous jette par terre et recommence."
+        ],
+        "title": "Répétition de la présentation",
+        "reason": "Grynewaht vous laisse tomber en répétant comment vous offrir à Zenos"
+      }
+    }
+  },
+  {
+    "battles": [
+      178
+    ],
+    "note": "178-M His Forgotten Home; Warrior of Light; river bank by the Eastern Ryurin Bridge, Yanxia; slickshell captain and four softshells of the Red; allies Asahi, Yugiri, Alisaie, Isse; core: the turtle sellswords tie a shell on her and drill her in pulling in her head",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，帮助东方的多玛赶走了加雷马帝国。帝国派来一个讲和的使节，名叫朝阳，他自己也是多玛人。今天他想看看故乡，你和忍者夕雾、剑士阿莉塞陪着他。你们坐船来到东龙鳞桥附近，听见有人呼救。男孩一亩和一个小女孩被红甲族的雇佣兵包围了。红甲族是长着硬壳的龟人。朝阳第一个跑了过去。你要是输了，两个孩子就没人救了。"
+        ],
+        "defeat": [
+          "红甲族水兵长大喊一声，援兵从桥下冲了出来。你挡在两个孩子前面。一个软壳兵念动法术，你脚下的地面结了冰，你滑倒了。水兵长用刀背砸在你背上。朝阳、夕雾和阿莉塞被援兵缠住，过不来。",
+          "水兵长用刀敲了敲你的背甲。“这么薄的壳，也敢来打架，”他说，“连我手下最嫩的新兵都不如。”他叫人从船上搬来一只空龟壳，扣在你背上，用绳子绑紧。龟壳很重，你只能趴着。“先学缩头，”水兵长说，“新兵都从这个学起。”",
+          "他用刀背敲了一下龟壳，喊：“缩！”你没有动，软壳兵就往你头上泼了一桶河水。他再敲，你把头缩进了壳里。“手！脚！”他喊。龟壳太小，你缩进去左手，右脚又露了出来。软壳兵们一边笑，一边用刀鞘把你露在外面的手脚往里捅。他们轮流来敲，比谁能让你缩得最快。一亩跑过来想帮你，被一个软壳兵拎了起来。“别打她了，打她没有钱拿，”水兵长对手下说。他们抓着两个孩子上了船，顺着河划走了。龟壳还绑在你背上，绳结在你够不着的地方。"
+        ],
+        "title": "学缩头",
+        "reason": "红甲族雇佣兵把龟壳绑在你背上，敲一下就叫你缩一次头"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you helped Doma in the east drive out the Garlean Empire. The Empire has sent an envoy to talk of peace. His name is Asahi, and he is a Doman himself. Today he wants to see his homeland, and the ninja Yugiri and the swordswoman Alisaie go with him and you. You come by boat near the Eastern Ryurin Bridge and hear someone calling for help. A boy named Isse and a little girl are surrounded by sellswords of the Red Kojin. The Red Kojin are turtle people with hard shells. Asahi is the first to run to them. If you lose, no one will save the two children."
+        ],
+        "defeat": [
+          "The slickshell captain of the Red Kojin gives a shout, and reinforcements rush out from under the bridge. You stand in front of the two children. A softshell casts a spell, the ground under your feet freezes, and you slip and fall. The captain smashes the back of his blade against your back. Asahi, Yugiri and Alisaie are caught up by reinforcements and cannot come to you.",
+          "The captain taps your back armor with his blade. “A shell this thin, and you dare to fight,” he says. “You are worse than the greenest recruit under me.” He has his men bring an empty turtle shell from the boat, puts it on your back, and ties it tight with rope. The shell is heavy, and you can only lie on your belly. “First, learn to pull in your head,” the captain says. “Every recruit starts with this.”",
+          "He raps the shell with the back of his blade and shouts, “In!” You do not move, and a softshell pours a bucket of river water over your head. He raps again, and you pull your head into the shell. “Hands! Feet!” he shouts. The shell is too small, and when you pull in your left hand, your right foot sticks out again. The softshells laugh and poke your hands and feet that stick out back in with their scabbards. They take turns rapping, to see who can make you pull in fastest. Isse runs over to help you, and a softshell lifts him up. “Stop hitting her. There is no pay for hitting her,” the captain tells his men. They take the two children onto the boat and row away down the river. The shell is still tied on your back, and the knot is where you cannot reach."
+        ],
+        "title": "Learning to Pull In Your Head",
+        "reason": "Sellswords tie a shell on your back and knock to make you pull in your head"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、東のドマがガレマール帝国を追い払うのを助けた。帝国は、和平を話し合う使節を送ってきた。名はアサヒといい、自分もドマ人だ。今日、彼は故郷を見たがり、忍者のユウギリと剣士のアリゼーが、あなたとともに付き添う。あなたたちは船で東龍鱗橋の近くに来て、助けを求める声を聞く。少年のイッセと小さな女の子が、紅甲羅の傭兵たちに囲まれている。紅甲羅はコウジン族の一派で、硬い甲羅を持つ亀の民だ。アサヒがまっ先に駆けていく。負ければ、二人の子どもを助ける者はいなくなる。"
+        ],
+        "defeat": [
+          "紅甲羅の水兵頭が大声を上げると、橋の下から援軍が飛び出してくる。あなたは二人の子どもの前に立つ。雑兵の一人が呪文を唱え、あなたの足もとの地面が凍り、あなたは滑って転ぶ。水兵頭が刀の峰であなたの背中を打つ。アサヒ、ユウギリ、アリゼーは援軍に足止めされ、こちらに来られない。",
+          "水兵頭は刀であなたの背の防具をたたく。「こんなに薄い甲羅で、よく戦いに来たものだ」と彼は言う。「うちの一番若い新兵にも劣る」。彼は部下に命じて船から空の亀の甲羅を運ばせ、あなたの背に載せて、縄できつく縛る。甲羅は重く、あなたは腹ばいになるしかない。「まず首を引っこめることを覚えろ」と水兵頭は言う。「新兵はみなそこから始める」。",
+          "彼は刀の峰で甲羅をたたき、「引っこめ！」と叫ぶ。あなたが動かないと、雑兵が川の水を桶ごとあなたの頭にかける。彼がまたたたくと、あなたは頭を甲羅の中に引っこめる。「手！　足！」と彼は叫ぶ。甲羅は小さすぎて、左手を引っこめると、右足がまたはみ出す。雑兵たちは笑いながら、はみ出したあなたの手足を鞘で中へ突っこむ。彼らは順番にたたき、誰があなたを一番早く引っこめさせられるか競う。イッセが助けようと駆け寄るが、雑兵の一人に持ち上げられる。「もう殴るな。殴っても金にならん」と水兵頭は部下に言う。彼らは二人の子どもを連れて船に乗り、川を下って去っていく。甲羅はまだあなたの背に縛られたままで、結び目は手の届かない場所にある。"
+        ],
+        "title": "首の引っこめ方を習う",
+        "reason": "傭兵が背に甲羅を縛り、たたくたびにあなたの首を引っこめさせる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hast Doma im Osten geholfen, das Garleanische Kaiserreich zu vertreiben. Das Kaiserreich hat einen Gesandten geschickt, der über Frieden sprechen soll. Er heißt Asahi und ist selbst ein Doman. Heute will er seine Heimat sehen, und die Ninja Yugiri und die Schwertkämpferin Alisaie begleiten ihn mit dir. Ihr kommt mit dem Boot in die Nähe der Östlichen Ryurin-Brücke und hört jemanden um Hilfe rufen. Ein Junge namens Isse und ein kleines Mädchen sind von Söldnern der Rotpanzer umringt. Die Rotpanzer sind Schildkrötenleute mit hartem Panzer. Asahi rennt als Erster hin. Wenn du verlierst, rettet niemand die beiden Kinder."
+        ],
+        "defeat": [
+          "Der Wellenoberst der Rotpanzer brüllt, und Verstärkung stürmt unter der Brücke hervor. Du stellst dich vor die beiden Kinder. Ein Rotpanzer-Soldat spricht einen Zauber, der Boden unter deinen Füßen gefriert, und du rutschst aus. Der Wellenoberst schlägt dir mit dem Klingenrücken auf den Rücken. Asahi, Yugiri und Alisaie werden von der Verstärkung aufgehalten und kommen nicht zu dir.",
+          "Der Wellenoberst klopft mit der Klinge auf deinen Rückenpanzer. „So einen dünnen Panzer, und du wagst es zu kämpfen“, sagt er. „Du bist schlechter als der grünste Rekrut unter mir.“ Er lässt von einem Boot einen leeren Schildkrötenpanzer holen, legt ihn dir auf den Rücken und bindet ihn mit einem Seil fest. Der Panzer ist schwer, und du kannst nur auf dem Bauch liegen. „Zuerst lernst du, den Kopf einzuziehen“, sagt der Wellenoberst. „Jeder Rekrut fängt damit an.“",
+          "Er klopft mit dem Klingenrücken auf den Panzer und ruft: „Einziehen!“ Du rührst dich nicht, und ein Rotpanzer-Soldat schüttet dir einen Eimer Flusswasser über den Kopf. Er klopft noch einmal, und du ziehst den Kopf in den Panzer. „Hände! Füße!“, ruft er. Der Panzer ist zu klein, und wenn du die linke Hand einziehst, ragt der rechte Fuß wieder heraus. Die Soldaten lachen und stoßen deine herausragenden Hände und Füße mit den Scheiden zurück hinein. Sie klopfen abwechselnd, um zu sehen, wer dich am schnellsten einziehen lässt. Isse läuft herbei, um dir zu helfen, und ein Soldat hebt ihn hoch. „Hört auf, sie zu schlagen. Fürs Schlagen gibt es kein Geld“, sagt der Wellenoberst zu seinen Männern. Sie nehmen die beiden Kinder mit auf das Boot und rudern den Fluss hinab. Der Panzer ist noch immer auf deinen Rücken gebunden, und der Knoten sitzt dort, wo du nicht hinkommst."
+        ],
+        "title": "Das Einziehen lernen",
+        "reason": "Söldner binden dir einen Panzer um; bei jedem Klopfen ziehst du den Kopf ein"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous avez aidé Doma, à l'est, à chasser l'Empire garlean. L'Empire a envoyé un émissaire pour parler de paix. Il s'appelle Asahi, et il est lui-même Doman. Aujourd'hui, il veut revoir sa patrie, et la ninja Yugiri et l'épéiste Alisaie l'accompagnent avec vous. Vous arrivez en bateau près du pont Ryurin du levant et entendez quelqu'un appeler à l'aide. Un garçon nommé Isse et une petite fille sont encerclés par des mercenaires des Kojin rouges. Les Kojin rouges sont des hommes-tortues à la carapace dure. Asahi court le premier. Si vous perdez, personne ne sauvera les deux enfants."
+        ],
+        "defeat": [
+          "Le capitaine kojin rouge pousse un cri, et des renforts surgissent de sous le pont. Vous vous placez devant les deux enfants. Un zohyo rouge lance un sort, le sol gèle sous vos pieds, et vous glissez et tombez. Le capitaine vous frappe le dos du plat de sa lame. Asahi, Yugiri et Alisaie sont retenus par les renforts et ne peuvent pas vous rejoindre.",
+          "Le capitaine tapote votre protection dorsale avec sa lame. « Une carapace aussi mince, et vous osez vous battre, dit-il. Vous êtes pire que la plus jeune de mes recrues. » Il fait apporter du bateau une carapace de tortue vide, la pose sur votre dos et l'attache solidement avec une corde. La carapace est lourde, et vous ne pouvez rester que couchée à plat ventre. « D'abord, apprenez à rentrer la tête, dit le capitaine. Toutes les recrues commencent par là. »",
+          "Il frappe la carapace du dos de sa lame et crie : « Rentrez ! » Vous ne bougez pas, et un zohyo vous verse un seau d'eau de la rivière sur la tête. Il frappe de nouveau, et vous rentrez la tête dans la carapace. « Les mains ! Les pieds ! » crie-t-il. La carapace est trop petite : quand vous rentrez la main gauche, le pied droit ressort. Les zohyo rient et repoussent à l'intérieur, avec leurs fourreaux, vos mains et vos pieds qui dépassent. Ils frappent à tour de rôle, pour voir qui vous fera rentrer le plus vite. Isse accourt pour vous aider, et un zohyo le soulève. « Arrêtez de la frapper. Frapper ne rapporte rien », dit le capitaine à ses hommes. Ils embarquent les deux enfants et s'éloignent en ramant sur la rivière. La carapace est toujours attachée sur votre dos, et le nœud est là où vous ne pouvez pas l'atteindre."
+        ],
+        "title": "Rentrer la tête",
+        "reason": "Des mercenaires vous attachent une carapace et vous font rentrer la tête"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147554185
+    ],
+    "note": "5001-1 A Spectacle for the Ages, Pre 1 (friendly melee); Warrior of Light in House Fortemps colours; before the Gates of Judgement; Rhiki, Heuloix, Pipin, two veterans; allies Emmanellain, Hilda, Aymeric, Lucia; core: three commanders claim her ten points, so she must fall again and again for the referee",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，伊修加德人把你当作英雄。骑士团总长艾默里克办了一场大比武，让伊修加德和各国联军较量。这是友谊赛，谁也不会丧命。他想让伊修加德赢一场，好鼓舞国民。你穿着福尔唐家的颜色出战，艾默里克、露琪亚、希尔达和胆小的少爷埃马内兰跟你一队。对面是皮平等联军的指挥官。被点名的选手值十分，这次点到了你。你要是输了，艾默里克盼望的胜利就没有了。"
+        ],
+        "defeat": [
+          "黑涡团的尔·阿夏挥着大斧，逼得你连连后退。双蛇党的沃尔赛勒伸出枪杆，绊住了你的脚。恒辉队的皮平跳起来，用盾牌撞在你的腰上。你一屁股坐在雪地里，武器掉了。",
+          "“十分！”三个人一起喊。然后他们互相看了看。“是我逼退她的，”尔·阿夏说。“是我绊倒她的，”沃尔赛勒说。“最后一下是我撞的，”皮平说。当裁判的神殿骑士没有看清楚。他想了想，请你照原样再倒一次。",
+          "你站回原来的地方。大斧挥过来，你后退；枪杆伸出来，你摔倒了。裁判说这次倒得太快，皮平还没有撞到。你站起来又倒了一次，这次倒错了方向。联军的士兵们围成一圈，帮着出主意。有人说你刚才叫了一声，这次没有叫。你只好再倒一次，叫了一声。埃马内兰捂住了脸。倒到第五次，裁判还是分不出来。他问你，到底是谁把你打倒的。你小声说，三个人都有份。“那就每人十分，”裁判说。联军一下子多了三十分，赢了比武。皮平客气地扶你起来，拍掉你身上的雪，说你最后一次倒得最好。"
+        ],
+        "title": "请照原样再倒一次",
+        "reason": "三个指挥官抢着要打倒你的十分，裁判请你一遍遍重新摔倒"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and the people of Ishgard treat you as a hero. Lord Commander Aymeric of the Temple Knights has organized a great tournament, in which Ishgard fights against the allied armies of the other nations. It is a friendly match, and no one will die. He wants Ishgard to win one round to lift the spirits of its people. You fight in the colors of House Fortemps, on a team with Aymeric, Lucia, Hilda and the timid young lord Emmanellain. Across from you are the commanders of the allied armies, Pipin among them. A named fighter is worth ten points, and this time you have been named. If you lose, the victory that Aymeric hopes for is gone."
+        ],
+        "defeat": [
+          "Rhiki of the Maelstrom swings a great axe and drives you back step after step. Heuloix of the Twin Adder reaches out with his spear shaft and trips you. Pipin of the Immortal Flames jumps up and strikes your hip with his shield. You sit down hard in the snow, and your weapon falls.",
+          "“Ten points!” all three shout together. Then they look at one another. “I drove her back,” Rhiki says. “I tripped her,” Heuloix says. “I struck the last blow,” Pipin says. The Temple Knight who is the referee did not see clearly. He thinks it over, then asks you to fall again exactly as before.",
+          "You stand back where you were. The great axe swings, and you step back. The spear shaft reaches out, and you fall. The referee says you fell too fast, and Pipin had not yet struck. You stand up and fall again, and this time you fall in the wrong direction. The soldiers of the allied armies form a circle and offer advice. Someone says you cried out before, and this time you did not. So you fall once more, and you cry out. Emmanellain covers his face. By the fifth fall, the referee still cannot decide. He asks you who actually knocked you down. You say quietly that all three had a part. “Then ten points each,” the referee says. The allied armies suddenly gain thirty points and win the tournament. Pipin politely helps you up, brushes the snow off you, and says your last fall was your best."
+        ],
+        "title": "Please Fall Again Just as Before",
+        "reason": "Three commanders fight over your ten points; you must fall again and again"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、イシュガルドの人々はあなたを英雄として迎える。神殿騎士団総長アイメリクが武術大会を開き、イシュガルドと各国の連合軍を戦わせる。これは親善試合で、誰も命を落とさない。彼はイシュガルドに一勝させ、国民を励ましたい。あなたはフォルタン家の色をつけて出場し、アイメリク、ルキア、ヒルダ、臆病な若様エマネランが同じ組だ。向こうには、ピピンをはじめ連合軍の指揮官たちがいる。指名された選手は十点になり、今回はあなたが指名された。負ければ、アイメリクの望む勝利は消える。"
+        ],
+        "defeat": [
+          "黒渦団のル・アシャが大斧を振るい、あなたを何歩も後ろへ追いやる。双蛇党のボルセルが槍の柄を伸ばして、あなたの足をひっかける。不滅隊のピピンが跳び上がり、盾であなたの腰にぶつかる。あなたは雪の上にしりもちをつき、武器が手から落ちる。",
+          "「十点！」三人が声をそろえて叫ぶ。それから、三人は顔を見合わせる。「俺が追いつめた」とル・アシャは言う。「俺が足をひっかけた」とボルセルは言う。「最後は俺がぶつけた」とピピンは言う。審判の神殿騎士ははっきり見ていなかった。彼はしばらく考え、あなたに、同じように、もう一度倒れてほしいと頼む。",
+          "あなたは元の場所に立つ。大斧が振られ、あなたは下がる。槍の柄が伸び、あなたは倒れる。審判は、今度は倒れるのが早すぎて、ピピンがまだぶつかっていないと言う。あなたは立ち上がり、また倒れるが、今度は向きを間違える。連合軍の兵士たちが輪になって、口々に助言する。さっきは声を上げたが、今度は上げなかったと言う者がいる。あなたはもう一度倒れ、声を上げる。エマネランは顔をおおう。五回目になっても、審判はまだ決められない。彼はあなたに、本当は誰があなたを倒したのかと聞く。あなたは小さな声で、三人とも関わったと言う。「では、それぞれ十点だ」と審判は言う。連合軍は一気に三十点を得て、大会に勝つ。ピピンは丁寧にあなたを助け起こし、体の雪を払って、最後の倒れ方が一番よかったと言う。"
+        ],
+        "title": "もう一度同じように倒れてください",
+        "reason": "三人の指揮官が十点を取り合い、審判があなたに何度も倒れ直させる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts, und die Ishgarder sehen in dir eine Heldin. Kommandant Aymeric von den Tempelrittern hat ein großes Turnier veranstaltet, bei dem Ishgard gegen die verbündeten Heere der Länder antritt. Es ist ein Freundschaftskampf, und niemand wird sterben. Er will, dass Ishgard einen Kampf gewinnt, um das Volk zu ermutigen. Du trittst in den Farben des Hauses Fortemps an, und Aymeric, Lucia, Hilda und der furchtsame junge Herr Emmanellain sind in deiner Mannschaft. Gegenüber stehen die Kommandanten der verbündeten Heere, darunter Pipin. Ein genannter Kämpfer ist zehn Punkte wert, und diesmal bist du genannt worden. Wenn du verlierst, ist der Sieg, auf den Aymeric hofft, dahin."
+        ],
+        "defeat": [
+          "R'ashaht vom Mahlstrom schwingt eine große Axt und drängt dich Schritt für Schritt zurück. Vorsaile von der Bruderschaft der Morgenviper streckt den Speerschaft aus und bringt dich ins Stolpern. Pipin von der Legion der Unsterblichen springt hoch und rammt dir den Schild in die Hüfte. Du sitzt plötzlich im Schnee, und deine Waffe fällt dir aus der Hand.",
+          "„Zehn Punkte!“, rufen alle drei zugleich. Dann sehen sie einander an. „Ich habe sie zurückgedrängt“, sagt R'ashaht. „Ich habe sie zum Stolpern gebracht“, sagt Vorsaile. „Den letzten Schlag habe ich gesetzt“, sagt Pipin. Der Tempelritter, der Schiedsrichter ist, hat es nicht genau gesehen. Er überlegt und bittet dich, noch einmal genau so zu fallen.",
+          "Du stellst dich wieder an die alte Stelle. Die große Axt schwingt, du weichst zurück; der Speerschaft schiebt sich vor, und du fällst. Der Schiedsrichter sagt, diesmal sei es zu schnell gewesen, Pipin habe dich noch nicht getroffen. Du stehst auf und fällst noch einmal, und diesmal fällst du in die falsche Richtung. Die Soldaten der verbündeten Heere bilden einen Kreis und geben Ratschläge. Jemand sagt, vorhin hättest du geschrien, diesmal nicht. Also fällst du ein weiteres Mal und schreist. Emmanellain hält sich das Gesicht zu. Beim fünften Mal kann der Schiedsrichter sich immer noch nicht entscheiden. Er fragt dich, wer dich eigentlich niedergeschlagen hat. Du sagst leise, alle drei hätten ihren Anteil. „Dann je zehn Punkte“, sagt der Schiedsrichter. Die verbündeten Heere bekommen auf einmal dreißig Punkte mehr und gewinnen das Turnier. Pipin hilft dir höflich auf, klopft dir den Schnee ab und sagt, dein letzter Sturz sei der beste gewesen."
+        ],
+        "title": "Bitte noch einmal so fallen",
+        "reason": "Drei Kommandanten wollen zehn Punkte; du musst immer wieder neu fallen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et les Ishgardais voient en vous une héroïne. Le capitaine général des templiers, Aymeric, a organisé un grand tournoi où Ishgard affronte les armées alliées des différents pays. C'est un match amical, et personne n'y mourra. Il veut qu'Ishgard gagne un combat, pour encourager le peuple. Vous combattez aux couleurs de la maison Fortemps, dans la même équipe qu'Aymeric, Lucia, Hilda et le jeune seigneur Emmanellain, qui est peureux. En face se tiennent les commandants des armées alliées, dont Pipin. Un combattant désigné vaut dix points, et cette fois, c'est vous qui avez été désignée. Si vous perdez, la victoire qu'Aymeric espère est perdue."
+        ],
+        "defeat": [
+          "R'ashaht du Maelstrom brandit une grande hache et vous fait reculer pas à pas. Vorsaile des Deux Vipères avance la hampe de sa lance et vous fait trébucher. Pipin des Immortels bondit et vous heurte la hanche de son bouclier. Vous tombez assise dans la neige, et votre arme vous échappe.",
+          "« Dix points ! » crient-ils tous les trois ensemble. Puis ils se regardent. « C'est moi qui l'ai fait reculer », dit R'ashaht. « C'est moi qui l'ai fait trébucher », dit Vorsaile. « Le dernier coup, c'est moi », dit Pipin. Le templier qui sert d'arbitre n'a pas bien vu. Il réfléchit, puis vous demande de tomber encore une fois, exactement de la même façon.",
+          "Vous retournez à votre place. La grande hache fend l'air, vous reculez ; la hampe avance, vous tombez. L'arbitre dit que vous êtes tombée trop vite, que Pipin ne vous avait pas encore touchée. Vous vous relevez et tombez de nouveau, mais cette fois du mauvais côté. Les soldats des armées alliées forment un cercle et donnent des conseils. Quelqu'un dit que tout à l'heure vous avez crié, et que cette fois non. Vous tombez donc encore une fois, et vous criez. Emmanellain se cache le visage. À la cinquième chute, l'arbitre ne parvient toujours pas à trancher. Il vous demande qui vous a vraiment mise à terre. Vous dites à voix basse que tous les trois y ont pris part. « Alors dix points chacun », dit l'arbitre. Les armées alliées gagnent d'un coup trente points et remportent le tournoi. Pipin vous aide poliment à vous relever, vous époussette la neige et dit que votre dernière chute était la meilleure."
+        ],
+        "title": "Retombez comme avant",
+        "reason": "Trois commandants veulent dix points, et l'arbitre vous fait retomber encore"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488649
+    ],
+    "note": "5001-M A Spectacle for the Ages (friendly duel); Warrior of Light for Ishgard; before the Gates of Judgement; Flame General Raubahn, one-armed; Emmanellain calls from the edge; core: beaming Raubahn carries her on his shoulder past both armies to shake hands",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士。伊修加德正和各国联军举行一场友谊比武，你替伊修加德出战。打到最后，联军的劳班走了出来。他是乌尔达哈的将军，从前是竞技场里有名的剑士，现在只剩一条胳膊。他撞开所有人，要和你一对一决斗。火焰在你们四周烧成一圈，别人都进不来。跟你同队的少爷埃马内兰在外面大喊，叫你不许输。你要是输了，伊修加德就输了这场比武。"
+        ],
+        "defeat": [
+          "你们打了很久。劳班越打越高兴，大声笑着。他一剑压住你的武器，用肩膀一顶，你仰面摔在雪地上。剑尖停在你的鼻子前面。火焰熄灭了，所有人都看见你躺在那里。",
+          "“痛快！好久没有这么痛快了！”劳班把剑插回鞘里，弯下腰，用一条胳膊把你捞起来，扛到肩上。你说你自己能走。他没有听见，他正对着联军大喊：“都来看看！这就是光之战士！她让我出了一身汗！”联军的士兵们鼓起掌来。",
+          "劳班扛着你，沿着联军的队伍走。你头朝下挂在他背后。他每走到一队人面前，就停下来讲一遍你是怎么摔倒的，再叫大家跟你握手。士兵们一个接一个握住你垂下来的手，摇一摇，说打得好。走完联军，他又走到伊修加德这边，从头讲了一遍。埃马内兰红着眼睛跟你握了手。总长艾默里克也跟你握了手，然后宣布联军得胜。你又请劳班放你下来。“对，差点忘了！”劳班说，“后排的人还没有握到！”他把你往肩上颠了颠，扛着你从头再走一圈。"
+        ],
+        "title": "扛在肩上握手",
+        "reason": "劳班赢得太高兴，把你扛在肩上，让两边的士兵一个个跟你握手"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light. Ishgard is holding a friendly tournament against the allied armies of the nations, and you fight for Ishgard. At the end, Raubahn of the allied armies steps forward. He is a general of Ul'dah, a famous swordsman of the arena in the past, and now he has only one arm. He pushes everyone aside and wants to fight you one on one. Flames burn in a ring around you, and no one else can come in. Emmanellain, who is on your team, shouts from outside that you must not lose. If you lose, Ishgard loses the tournament."
+        ],
+        "defeat": [
+          "You fight for a long time. Raubahn grows happier the longer it goes, and laughs loudly. He pins your weapon down with his sword, bumps you with his shoulder, and you fall on your back in the snow. The point of his sword stops in front of your nose. The flames die down, and everyone sees you lying there.",
+          "“Splendid! It has been a long time since I enjoyed a fight so much!” Raubahn puts his sword back in its sheath, bends down, scoops you up with his one arm and lifts you onto his shoulder. You say you can walk by yourself. He does not hear. He is shouting at the allied armies: “Everyone, look! This is the Warrior of Light! She made me sweat!” The soldiers of the allied armies begin to applaud.",
+          "Raubahn carries you along the lines of the allied armies. You hang head down behind his back. At each unit he stops, tells again how you fell, and has everyone shake your hand. The soldiers take your hanging hand one after another, shake it, and say you fought well. When he has finished with the allied armies, he walks to the Ishgard side and tells it all again from the beginning. Emmanellain shakes your hand with red eyes. Lord Commander Aymeric shakes your hand too, and then announces that the allied armies have won. You ask Raubahn again to put you down. “Right, I almost forgot!” Raubahn says. “The back rows have not shaken it yet!” He hitches you up on his shoulder and carries you around again from the beginning."
+        ],
+        "title": "Handshakes on His Shoulder",
+        "reason": "Raubahn carries you on his shoulder so both armies can shake your hand"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。イシュガルドは各国の連合軍と親善の武術大会を開いていて、あなたはイシュガルドのために出場する。最後に、連合軍からラウバーンが進み出る。彼はウルダハの将軍で、かつては闘技場で名高い剣士だったが、今は片腕しかない。彼は皆を押しのけ、あなたと一対一で戦おうとする。炎があなたたちの周りで輪になって燃え、ほかの者は入れない。同じ組の若様エマネランが、外から、負けるなと叫ぶ。負ければ、イシュガルドはこの大会に負ける。"
+        ],
+        "defeat": [
+          "二人は長く戦う。ラウバーンは戦うほどに喜び、大声で笑う。彼は剣であなたの武器を押さえつけ、肩で突き、あなたは雪の上にあおむけに倒れる。剣先があなたの鼻の前で止まる。炎が消え、あなたが横たわっているのを、全員が見る。",
+          "「痛快だ！　こんなに痛快なのは久しぶりだ！」。ラウバーンは剣を鞘に収め、身をかがめて、片腕であなたをすくい上げ、肩に担ぐ。あなたは自分で歩けると言う。彼には聞こえない。彼は連合軍に向かって叫んでいる。「皆、見ろ！　これが光の戦士だ！　俺に汗をかかせた！」。連合軍の兵士たちが拍手を始める。",
+          "ラウバーンはあなたを担いだまま、連合軍の列に沿って歩く。あなたは彼の背中に頭を下にして垂れている。彼は一隊の前に着くたびに足を止め、あなたがどう倒れたかをもう一度話し、皆にあなたと握手させる。兵士たちは一人ずつ、垂れ下がったあなたの手を握り、振って、よく戦ったと言う。連合軍を回り終えると、彼はイシュガルド側へ行き、また最初から話す。エマネランは目を赤くして、あなたと握手する。総長アイメリクもあなたと握手し、それから連合軍の勝利を宣言する。あなたはもう一度、ラウバーンに下ろしてくれと頼む。「そうだ、忘れるところだった！」とラウバーンは言う。「後ろの列がまだ握手していない！」。彼はあなたを肩に担ぎ直し、また最初から一周する。"
+        ],
+        "title": "肩の上で握手",
+        "reason": "ラウバーンは勝って大喜びし、あなたを肩に担いで両軍の兵士と握手させる"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Ishgard trägt ein Freundschaftsturnier gegen die verbündeten Heere der Länder aus, und du kämpfst für Ishgard. Am Ende tritt Raubahn von den verbündeten Heeren vor. Er ist ein General aus Ul'dah, früher ein berühmter Schwertkämpfer der Arena, und jetzt hat er nur noch einen Arm. Er stößt alle beiseite und will einzeln gegen dich kämpfen. Flammen brennen als Ring um euch, und niemand sonst kommt herein. Dein Mitstreiter, der junge Herr Emmanellain, ruft von draußen, du sollst nicht verlieren. Wenn du verlierst, verliert Ishgard das Turnier."
+        ],
+        "defeat": [
+          "Ihr kämpft lange. Raubahn wird immer fröhlicher und lacht laut. Er drückt mit seinem Schwert deine Waffe nieder, stößt dich mit der Schulter an, und du fällst rücklings in den Schnee. Die Schwertspitze hält vor deiner Nase an. Die Flammen erlöschen, und alle sehen dich dort liegen.",
+          "„Herrlich! Es ist lange her, dass ich solche Freude hatte!“ Raubahn steckt das Schwert in die Scheide, beugt sich hinunter, hebt dich mit seinem einen Arm auf und legt dich über die Schulter. Du sagst, du könntest allein gehen. Er hört es nicht. Er ruft den verbündeten Heeren zu: „Kommt alle her und seht! Das ist die Kriegerin des Lichts! Sie hat mich ins Schwitzen gebracht!“ Die Soldaten der verbündeten Heere fangen an zu klatschen.",
+          "Raubahn trägt dich an den Reihen der verbündeten Heere entlang. Du hängst mit dem Kopf nach unten hinter seinem Rücken. Bei jeder Truppe bleibt er stehen, erzählt noch einmal, wie du gefallen bist, und lässt alle dir die Hand schütteln. Die Soldaten ergreifen einer nach dem anderen deine herabhängende Hand, schütteln sie und sagen, du habest gut gekämpft. Als er mit den verbündeten Heeren fertig ist, geht er zur Seite Ishgards und erzählt alles noch einmal von vorn. Emmanellain schüttelt dir mit roten Augen die Hand. Auch Kommandant Aymeric schüttelt dir die Hand und verkündet dann den Sieg der verbündeten Heere. Du bittest Raubahn noch einmal, dich abzusetzen. „Richtig, das hätte ich fast vergessen!“, sagt Raubahn. „Die hinteren Reihen haben noch nicht die Hand geschüttelt!“ Er hievt dich auf seiner Schulter zurecht und trägt dich noch einmal von Anfang an herum."
+        ],
+        "title": "Händeschütteln auf der Schulter",
+        "reason": "Raubahn trägt dich auf der Schulter, und beide Heere schütteln dir die Hand"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Ishgard dispute un tournoi amical contre les armées alliées des pays, et vous combattez pour Ishgard. À la fin, Raubahn, des armées alliées, s'avance. C'est un général d'Ul'dah, autrefois un épéiste célèbre de l'arène, et il n'a plus qu'un bras. Il écarte tout le monde et veut vous affronter en combat singulier. Des flammes brûlent en cercle autour de vous, et personne d'autre ne peut entrer. Votre coéquipier, le jeune seigneur Emmanellain, crie de l'extérieur que vous ne devez pas perdre. Si vous perdez, Ishgard perd le tournoi."
+        ],
+        "defeat": [
+          "Vous vous battez longtemps. Raubahn est de plus en plus content et rit à gorge déployée. Il bloque votre arme avec son épée, vous pousse de l'épaule, et vous tombez sur le dos dans la neige. La pointe de l'épée s'arrête devant votre nez. Les flammes s'éteignent, et tout le monde vous voit étendue là.",
+          "« Magnifique ! Ça faisait longtemps que je ne m'étais pas autant amusé ! » Raubahn range son épée au fourreau, se penche, vous ramasse de son seul bras et vous charge sur l'épaule. Vous dites que vous pouvez marcher seule. Il n'entend pas. Il crie aux armées alliées : « Venez tous voir ! Voici la Guerrière de la Lumière ! Elle m'a fait transpirer ! » Les soldats des armées alliées se mettent à applaudir.",
+          "Raubahn vous porte le long des rangs des armées alliées. Vous pendez la tête en bas dans son dos. Devant chaque troupe, il s'arrête, raconte de nouveau comment vous êtes tombée, et fait serrer votre main par tout le monde. Les soldats saisissent l'un après l'autre votre main qui pend, la secouent et disent que vous avez bien combattu. Quand il a fini avec les armées alliées, il va du côté d'Ishgard et raconte tout depuis le début. Emmanellain vous serre la main, les yeux rouges. Le capitaine général Aymeric vous serre aussi la main, puis annonce la victoire des armées alliées. Vous demandez encore à Raubahn de vous reposer. « C'est vrai, j'allais oublier ! dit Raubahn. Les derniers rangs ne vous ont pas encore serré la main ! » Il vous remonte sur son épaule et refait le tour depuis le début."
+        ],
+        "title": "Serrer des mains sur l'épaule",
+        "reason": "Raubahn vous porte sur l'épaule pour que les deux camps vous serrent la main"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488651
+    ],
+    "note": "5003-M One Life for One World; Warrior of Light; the Bowl of Embers; the five Warriors of Darkness, fallen heroes of another world; allies Alisaie, Alphinaud, Thancred, Urianger; core: she must name her deeds, each is answered 'we did that too, it was no use' and the chain grows shorter",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士。有五个人自称暗之战士，一直跟你作对。他们从前是另一个世界的英雄，可是那个世界快要毁灭了。他们相信，只要你死了，这个世界就会大乱，他们的世界就能得救。你们听说蜥蜴人族要召唤火神，就赶到了火神的祭坛炎帝陵。等在那里的是这五个人。阿莉塞、阿尔菲诺、桑克瑞德和于里昂热同你一起战斗。你要是输了，他们就会杀死你。"
+        ],
+        "defeat": [
+          "暗之猎人的箭打掉了你的武器。暗之巫师放出大火，把阿莉塞他们隔在外面。暗之战士一斧劈裂你的肩甲，你跪倒在地。暗之导师念动咒语，一条光做的锁链捆住了你的双手，另一头连着地面。",
+          "“你救过很多人，”暗之战士说，“说一件给我们听。”你说你打倒过火神，就在这里。“我们也打倒过许多怪物，”他说，“没有用。”锁链缩短了一节，把你的手往下拉。“再说一件，”他说。你说你帮一座城赶走了龙群。“我们也救过城，”暗之魔剑士说，“没有用。”锁链又缩短了一节。",
+          "你说有一个孩子因为你活了下来。暗之导师低下头，说他们也救过孩子，没有用。你每说一件，他们都说自己也做过，锁链就缩短一节。你先是弯下了腰，后来胳膊肘贴着地，再后来额头也贴着地。暗之巫师问你还有没有。你想了很久，再也说不出来了。“我们那时候也是这样，”暗之战士说，“每一件事都做对了，我们的世界还是完了。你做过的事也都没有用。只有你的死有用。”你的额头贴着地面，抬不起来。他叫同伴们退后，双手举起了斧头。"
+        ],
+        "title": "一件也没有用",
+        "reason": "暗之战士们让你说出自己的功绩，你说一件，他们就说一件没有用"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light. Five people who call themselves the Warriors of Darkness keep opposing you. They were heroes of another world, but that world is about to be destroyed. They believe that if you die, this world will fall into chaos and their world will be saved. You hear that the Amalj'aa want to summon Ifrit, the god of fire, and you hurry to his altar, the Bowl of Embers. The five are waiting there. Alisaie, Alphinaud, Thancred and Urianger fight with you. If you lose, they will kill you."
+        ],
+        "defeat": [
+          "The arrow of the Ranger of Darkness knocks your weapon away. The Magus of Darkness unleashes a great fire that cuts Alisaie and the others off outside. The Warrior of Darkness splits your pauldron with one axe blow, and you fall to your knees. The Devout of Darkness speaks a spell, and a chain made of light binds your hands, with its other end joined to the ground.",
+          "“You have saved many people,” the Warrior of Darkness says. “Tell us one deed.” You say you defeated the god of fire, right here. “We too defeated many monsters,” he says. “It was no use.” The chain becomes one link shorter and pulls your hands down. “Tell another,” he says. You say you helped a city drive away a swarm of dragons. “We too saved cities,” the Knight of Darkness says. “It was no use.” The chain becomes shorter by one more link.",
+          "You say that a child lived because of you. The Devout of Darkness bows their head and says they saved children too, and it was no use. Each time you say something, they say they did it too, and the chain gets one link shorter. First you bend at the waist, then your elbows touch the ground, and then your forehead touches the ground too. The Magus of Darkness asks if you have more. You think for a long time and cannot say anything more. “It was the same for us,” the Warrior of Darkness says. “We did every single thing right, and our world was still lost. Everything you have done is also no use. Only your death is of use.” Your forehead is pressed to the ground, and you cannot lift it. He tells his companions to step back and raises his axe with both hands."
+        ],
+        "title": "None of It Was Any Use",
+        "reason": "The Warriors of Darkness make you name your deeds and call each one useless"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。闇の戦士を名乗る五人が、ずっとあなたに立ちはだかっている。彼らはかつて別の世界の英雄だったが、その世界はもうすぐ滅びる。彼らは、あなたが死ねばこの世界は大混乱になり、自分たちの世界が救われると信じている。アマルジャ族が火の神イフリートを呼び出そうとしていると聞き、あなたはその祭壇のある炎帝祭跡へ急ぐ。待っていたのは、その五人だ。アリゼー、アルフィノ、サンクレッド、ウリエンジェもあなたとともに戦う。負ければ、彼らはあなたを殺す。"
+        ],
+        "defeat": [
+          "闇の狩人の矢が、あなたの武器を打ち落とす。闇の魔人が大きな炎を放ち、アリゼーたちを外に隔てる。闇の戦士が斧の一撃であなたの肩当てを割り、あなたはひざをつく。闇の導師が呪文を唱えると、光でできた鎖があなたの両手を縛り、もう一方の端は地面につながる。",
+          "「おまえは多くの人を救った」と闇の戦士は言う。「ひとつ話してみろ」。あなたは、まさにこの場所で、火の神を倒したと言う。「われわれも多くの怪物を倒した」と彼は言う。「無駄だった」。鎖がひと節短くなり、あなたの手を下へ引く。「もうひとつ話せ」と彼は言う。あなたは、竜の群れを追い払うのを手伝って、ひとつの街を救ったと言う。「われわれも街を救った」と闇の魔剣士は言う。「無駄だった」。鎖はまたひと節短くなる。",
+          "あなたは、ひとりの子どもがあなたのおかげで生き延びたと言う。闇の導師は頭を下げ、自分たちも子どもを救ったが、無駄だったと言う。あなたがひとつ話すたびに、彼らは自分たちもやったと言い、鎖がひと節短くなる。あなたは初めは腰を折り、次にひじが地面につき、さらに額も地面につく。闇の魔人は、ほかにあるかと聞く。あなたは長く考えるが、もう何も言えない。「われわれもあのとき同じだった」と闇の戦士は言う。「ひとつ残らず正しくやったのに、われわれの世界は滅びた。おまえがしたことも、すべて無駄だ。役に立つのは、おまえの死だけだ」。あなたの額は地面についたまま、上げられない。彼は仲間たちを下がらせ、両手で斧を振り上げる。"
+        ],
+        "title": "ひとつも役に立たない",
+        "reason": "闇の戦士たちはあなたに功績を話させ、一つ話すたびに無駄だと言う"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Fünf Menschen, die sich Krieger der Dunkelheit nennen, stellen sich dir immer wieder in den Weg. Sie waren einst Helden einer anderen Welt, aber diese Welt wird bald untergehen. Sie glauben, dass diese Welt im Chaos versinkt, wenn du stirbst, und dass ihre Welt dadurch gerettet wird. Du hörst, dass die Amalj'aa Ifrit, den Gott des Feuers, rufen wollen, und eilst zu seinem Altar, dem Grab der Lohe. Dort warten die fünf. Alisaie, Alphinaud, Thancred und Urianger kämpfen mit dir. Wenn du verlierst, töten sie dich."
+        ],
+        "defeat": [
+          "Der Pfeil der Jägerin der Dunkelheit schlägt dir die Waffe aus der Hand. Der Magus der Dunkelheit entfesselt ein großes Feuer, das Alisaie und die anderen draußen aussperrt. Der Krieger der Dunkelheit spaltet mit einem Axthieb deine Schulterplatte, und du sinkst auf die Knie. Die Priesterin der Dunkelheit spricht einen Zauber, und eine Kette aus Licht fesselt deine Hände, ihr anderes Ende ist mit dem Boden verbunden.",
+          "„Du hast viele Menschen gerettet“, sagt der Krieger der Dunkelheit. „Nenne uns eine Tat.“ Du sagst, du habest hier den Gott des Feuers besiegt. „Wir haben auch viele Ungeheuer besiegt“, sagt er. „Es hat nichts genützt.“ Die Kette wird um ein Glied kürzer und zieht deine Hände nach unten. „Nenne noch eine“, sagt er. Du sagst, du habest einer Stadt geholfen, eine Drachenschar zu vertreiben. „Wir haben auch Städte gerettet“, sagt der Paladin der Dunkelheit. „Es hat nichts genützt.“ Die Kette wird um ein weiteres Glied kürzer.",
+          "Du sagst, ein Kind habe wegen dir überlebt. Die Priesterin der Dunkelheit senkt den Kopf und sagt, sie hätten auch Kinder gerettet, und es habe nichts genützt. Bei jeder Tat, die du nennst, sagen sie, sie hätten sie auch getan, und die Kette wird um ein Glied kürzer. Zuerst beugst du dich nach vorn, dann berühren deine Ellbogen den Boden, und dann berührt auch deine Stirn den Boden. Der Magus der Dunkelheit fragt, ob du noch mehr hast. Du denkst lange nach und kannst nichts mehr sagen. „So war es damals auch bei uns“, sagt der Krieger der Dunkelheit. „Wir haben jede Sache richtig gemacht, und unsere Welt ist doch verloren. Alles, was du getan hast, nützt auch nichts. Nur dein Tod nützt.“ Deine Stirn liegt am Boden, und du kannst sie nicht heben. Er schickt seine Gefährten zurück und hebt die Axt mit beiden Händen."
+        ],
+        "title": "Nichts davon hat genützt",
+        "reason": "Du nennst deine Taten, und die Krieger der Dunkelheit sagen: nutzlos"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Cinq personnes qui se font appeler les Guerriers des Ténèbres vous barrent toujours la route. Ils étaient autrefois des héros d'un autre monde, mais ce monde est sur le point de périr. Ils croient que, si vous mourez, ce monde sombrera dans le chaos et que leur monde sera sauvé. Vous apprenez que les Amalj'aa veulent invoquer Ifrit, le dieu du feu, et vous vous hâtez vers son autel, le Cratère des tisons. Les cinq vous y attendent. Alisaie, Alphinaud, Thancred et Urianger combattent avec vous. Si vous perdez, ils vous tueront."
+        ],
+        "defeat": [
+          "La flèche de la chasseuse des Ténèbres fait voler votre arme. Le sorcier des Ténèbres lance un grand feu qui isole Alisaie et les autres à l'extérieur. Le guerrier des Ténèbres vous fend l'épaulière d'un coup de hache, et vous tombez à genoux. La prêtresse des Ténèbres prononce un sort, et une chaîne de lumière vous lie les mains, son autre bout relié au sol.",
+          "« Vous avez sauvé beaucoup de gens, dit le guerrier des Ténèbres. Racontez-nous un de vos actes. » Vous dites que vous avez vaincu le dieu du feu, ici même. « Nous aussi, nous avons vaincu beaucoup de monstres, dit-il. Cela n'a servi à rien. » La chaîne se raccourcit d'un maillon et tire vos mains vers le bas. « Un autre », dit-il. Vous dites que vous avez aidé une ville à repousser une horde de dragons. « Nous aussi, nous avons sauvé des villes, dit le chevalier des Ténèbres. Cela n'a servi à rien. » La chaîne se raccourcit encore d'un maillon.",
+          "Vous dites qu'un enfant a survécu grâce à vous. La prêtresse des Ténèbres baisse la tête et dit qu'ils ont eux aussi sauvé des enfants, et que cela n'a servi à rien. Chaque fois que vous citez un acte, ils disent qu'ils l'ont fait aussi, et la chaîne se raccourcit d'un maillon. D'abord vous vous courbez, puis vos coudes touchent le sol, puis votre front touche le sol aussi. Le sorcier des Ténèbres demande si vous en avez d'autres. Vous réfléchissez longtemps et ne trouvez plus rien à dire. « C'était pareil pour nous, dit le guerrier des Ténèbres. Nous avons tout fait comme il fallait, et notre monde est quand même perdu. Tout ce que vous avez fait ne sert à rien non plus. Seule votre mort servira. » Votre front est collé au sol, et vous ne pouvez pas le relever. Il fait reculer ses compagnons et lève sa hache à deux mains."
+        ],
+        "title": "Rien n'a servi",
+        "reason": "Les Guerriers des Ténèbres vous font citer vos actes et répondent : inutile"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488665
+    ],
+    "note": "5017-M The Resonant; Warrior of Light; the Resonatorium in the Ala Mhigan Quarter; Fordola with hoplomachus, signifer, laquearius; allies Lyse, Thancred; core: Fordola calls out each of her moves beforehand and the soldiers already stand there",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，正和解放军一起夺回阿拉米格。帝国把你的朋友可露儿关在城里的一座研究所，那里拿活人做实验。你和莉瑟、桑克瑞德从水下潜进城，打开城门，冲进了研究所。芙朵拉带着士兵等着你们。她是阿拉米格人，却替帝国打仗。最近她能提前看出别人的每一个动作。你带着一台仪器，也许能让她失去这种本领。你要是输了，可露儿就救不出来了。"
+        ],
+        "defeat": [
+          "你刚拿出仪器，芙朵拉就笑了。“左手，”她说，一剑打在你的左手上。仪器掉在地上，被她一脚踩碎。你出了三招，三招她都先躲开了。她的剑柄打中你的头，你倒在地板上。别的士兵把莉瑟和桑克瑞德挡在了门外。",
+          "芙朵拉蹲在你旁边。“她要去拿武器，用右手，”她对士兵们说。你的右手刚伸出去，绳斗士已经站在那里，一脚把武器踢开了。“她要滚到左边去。”你往左边一滚，撞在剑斗士的盾牌上。盾牌早就立在那里了。",
+          "“现在她什么也不做，想骗我，”芙朵拉说。你确实在等。士兵们笑了。“她生气了，她要抓我的脚。”你的手停在半路上。“缩回去了，”她说。她说你要咳嗽，你就咳嗽了。她说你要看门口，你的眼睛已经转了过去。你闭上眼睛，不让她看出来。“她在数数，”她说，“数到十，她就跳起来。”旗手替你大声数到十。你跳起来，头撞在剑斗士举好的盾牌上。芙朵拉站起身，拍了拍膝盖。“接下来她不会动了，”她说。你躺在地板上，一动也没有动。她叫士兵关上通往可露儿牢房的门。"
+        ],
+        "title": "她先说了出来",
+        "reason": "芙朵拉提前说出你的每一个动作，让士兵们先站在那里等你"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are fighting with the Resistance to take back Ala Mhigo. The Empire holds your friend Krile in a research institute in the city, where experiments are made on living people. With Lyse and Thancred you dove into the city from under the water, opened the city gate, and rushed into the institute. Fordola is waiting for you with her soldiers. She is an Ala Mhigan, but she fights for the Empire. Lately she can see each of another person's movements before they happen. You carry a device that may take this ability from her. If you lose, Krile cannot be rescued."
+        ],
+        "defeat": [
+          "As soon as you take out the device, Fordola laughs. “Left hand,” she says, and her sword strikes your left hand. The device falls to the floor, and she crushes it under her foot. You make three moves, and she avoids all three before you make them. The hilt of her sword hits your head, and you fall on the floor. The other soldiers hold Lyse and Thancred outside the door.",
+          "Fordola crouches next to you. “She will reach for her weapon, with her right hand,” she tells the soldiers. Your right hand has barely moved when the laquearius is already standing there and kicks the weapon away. “She will roll to the left.” You roll left and hit the shield of the hoplomachus. The shield had been standing there all along.",
+          "“Now she will do nothing, to trick me,” Fordola says. You really are waiting. The soldiers laugh. “She is angry. She will grab my foot.” Your hand stops halfway. “She pulled it back,” she says. She says you will cough, and you cough. She says you will look at the door, and your eyes have already turned. You close your eyes so she cannot see. “She is counting,” she says. “At ten she will jump up.” The signifer counts loudly to ten for you. You jump up, and your head hits the shield that the hoplomachus has raised ready. Fordola stands up and pats her knees. “Now she will not move,” she says. You lie on the floor and do not move at all. She has the soldiers shut the door that leads to Krile's cell."
+        ],
+        "title": "She Says It First",
+        "reason": "Fordola names each of your moves first, and the soldiers wait there already"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、解放軍とともにアラミゴを取り戻そうとしている。帝国は、あなたの友人クルルを、街にある研究所に閉じこめている。そこでは生きた人間を使って実験をしている。あなたはリセ、サンクレッドとともに水の下から街に潜り、城門を開け、研究所に突入した。フォルドラが兵士たちを連れて待っている。彼女はアラミゴ人なのに、帝国のために戦っている。最近の彼女は、相手の動きをひとつ残らず先に見抜く。あなたは、その力を失わせるかもしれない装置を持っている。負ければ、クルルは助け出せない。"
+        ],
+        "defeat": [
+          "あなたが装置を取り出すと、フォルドラは笑う。「左手」と彼女は言い、剣であなたの左手を打つ。装置は床に落ち、彼女は足で踏み砕く。あなたは三つの技を出すが、三つとも、彼女は先にかわす。剣の柄があなたの頭を打ち、あなたは床に倒れる。ほかの兵士たちが、リセとサンクレッドを扉の外に阻む。",
+          "フォルドラはあなたのそばにしゃがむ。「こいつは武器を取る。右手でだ」と彼女は兵士たちに言う。あなたの右手が伸びた瞬間、ラクエリウスはもうそこに立っていて、足で武器を蹴り飛ばす。「左に転がる」。あなたが左に転がると、ホプロマクスの盾にぶつかる。盾は、とっくにそこに立ててあった。",
+          "「今は何もしない。私をだまそうとしている」とフォルドラは言う。あなたは本当に待っていた。兵士たちが笑う。「怒った。私の足をつかむ」。あなたの手は途中で止まる。「引っこめた」と彼女は言う。彼女がせきをすると言うと、あなたはせきをする。彼女が入口を見ると言うと、あなたの目はもうそちらを向いている。あなたは目を閉じ、悟られないようにする。「数えている」と彼女は言う。「十まで数えたら、跳び上がる」。シグニフェルがあなたの代わりに大声で十まで数える。あなたは跳び上がり、ホプロマクスが構えていた盾に頭をぶつける。フォルドラは立ち上がり、ひざを払う。「次は、動かない」と彼女は言う。あなたは床に横たわり、まったく動かない。彼女は兵士たちに、クルルの牢へ通じる扉を閉めさせる。"
+        ],
+        "title": "彼女が先に言う",
+        "reason": "フォルドラはあなたの動きを先に言い当て、兵士たちは先回りして待つ"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und kämpfst mit dem Widerstand, um Ala Mhigo zurückzuholen. Das Kaiserreich hält deine Freundin Krile in einem Forschungsinstitut in der Stadt gefangen, wo an lebenden Menschen Versuche gemacht werden. Mit Lyse und Thancred bist du unter Wasser in die Stadt getaucht, hast das Stadttor geöffnet und bist in das Institut gestürmt. Fordola wartet dort mit ihren Soldaten. Sie stammt aus Ala Mhigo, kämpft aber für das Kaiserreich. Seit Kurzem sieht sie jede Bewegung eines anderen im Voraus. Du hast ein Gerät bei dir, das ihr diese Fähigkeit vielleicht nehmen kann. Wenn du verlierst, kann Krile nicht befreit werden."
+        ],
+        "defeat": [
+          "Kaum hast du das Gerät hervorgeholt, lacht Fordola. „Linke Hand“, sagt sie und trifft mit dem Schwert deine linke Hand. Das Gerät fällt zu Boden, und sie zertritt es. Du setzt drei Hiebe an, und sie weicht allen dreien aus, bevor du sie führst. Ihr Schwertgriff trifft deinen Kopf, und du stürzt auf den Boden. Die anderen Soldaten halten Lyse und Thancred vor der Tür auf.",
+          "Fordola hockt sich neben dich. „Sie greift nach ihrer Waffe, mit der rechten Hand“, sagt sie zu den Soldaten. Deine rechte Hand hat sich kaum bewegt, da steht der Laquearius schon dort und tritt die Waffe weg. „Sie rollt nach links.“ Du rollst nach links und stößt gegen den Schild des Hoplomachus. Der Schild stand schon lange dort.",
+          "„Jetzt tut sie nichts, um mich zu täuschen“, sagt Fordola. Du wartest wirklich. Die Soldaten lachen. „Sie ist wütend. Sie greift nach meinem Fuß.“ Deine Hand bleibt auf halbem Weg stehen. „Sie hat sie zurückgezogen“, sagt sie. Sie sagt, du werdest husten, und du hustest. Sie sagt, du werdest zur Tür sehen, und deine Augen haben sich schon dorthin gedreht. Du schließt die Augen, damit sie es nicht merkt. „Sie zählt“, sagt sie. „Bei zehn springt sie auf.“ Der Signifer zählt für dich laut bis zehn. Du springst auf, und dein Kopf prallt gegen den Schild, den der Hoplomachus bereitgehalten hat. Fordola steht auf und klopft sich die Knie ab. „Jetzt rührt sie sich nicht mehr“, sagt sie. Du liegst auf dem Boden und rührst dich überhaupt nicht. Sie lässt die Soldaten die Tür zu Kriles Zelle schließen."
+        ],
+        "title": "Sie sagt es zuerst",
+        "reason": "Fordola sagt deine Bewegungen voraus, die Soldaten stehen schon bereit"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière et vous combattez avec la Résistance pour reprendre Ala Mhigo. L'Empire retient votre amie Krile dans un institut de recherche de la ville, où l'on fait des expériences sur des personnes vivantes. Avec Lyse et Thancred, vous avez plongé sous l'eau pour entrer dans la ville, ouvert la porte de la cité et fait irruption dans l'institut. Fordola vous attend avec ses soldats. Elle est originaire d'Ala Mhigo, mais elle se bat pour l'Empire. Depuis peu, elle voit à l'avance chacun des mouvements des autres. Vous avez sur vous un appareil qui peut peut-être lui retirer ce don. Si vous perdez, Krile ne pourra pas être sauvée."
+        ],
+        "defeat": [
+          "À peine avez-vous sorti l'appareil que Fordola rit. « Main gauche », dit-elle, et son épée frappe votre main gauche. L'appareil tombe par terre, et elle l'écrase du pied. Vous tentez trois coups, et elle les évite tous les trois avant que vous les portiez. La garde de son épée frappe votre tête, et vous tombez sur le sol. Les autres soldats retiennent Lyse et Thancred derrière la porte.",
+          "Fordola s'accroupit près de vous. « Elle va chercher son arme, de la main droite », dit-elle aux soldats. Votre main droite a à peine bougé que le laquearius est déjà là et repousse l'arme du pied. « Elle va rouler vers la gauche. » Vous roulez vers la gauche et heurtez le bouclier du hoplomachus. Le bouclier était déjà là depuis longtemps.",
+          "« Maintenant elle ne fait rien, pour me tromper », dit Fordola. Vous attendez vraiment. Les soldats rient. « Elle est en colère. Elle va attraper mon pied. » Votre main s'arrête à mi-chemin. « Elle l'a retirée », dit-elle. Elle dit que vous allez tousser, et vous toussez. Elle dit que vous allez regarder la porte, et vos yeux sont déjà tournés. Vous fermez les yeux pour qu'elle ne le voie pas. « Elle compte, dit-elle. À dix, elle bondira. » Le signifer compte à haute voix jusqu'à dix à votre place. Vous bondissez, et votre tête heurte le bouclier que le hoplomachus tenait levé. Fordola se redresse et se tape les genoux. « Maintenant elle ne bougera plus », dit-elle. Vous êtes couchée sur le sol et vous ne bougez pas du tout. Elle fait fermer par les soldats la porte qui mène à la cellule de Krile."
+        ],
+        "title": "Elle le dit d'abord",
+        "reason": "Fordola annonce chacun de vos mouvements, et les soldats sont déjà en place"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488672
+    ],
+    "note": "5024-M Return of the Bull; Warrior of Light; throne room of Ala Mhigo; Sri Lakshmi, two dreaming fighters, dreaming kshatriya; allies Arenvald, Fordola, Raubahn, Lyse; core: the Echo keeps her awake, so the dreamers push up the corners of her mouth to teach her to smile",
+    "text": {
+      "zh": {
+        "background": [
+          "你是光之战士，帮助阿拉米格赶走了帝国。今天莉瑟请各地的代表来王宫大殿开会，商量怎么一起治理国家。阿难陀族伽黎亚派的族长忽然召唤出了美神吉祥天女。她的光会迷住人的心，被迷住的人永远做着美梦，永远崇拜她。大殿的卫兵已经被迷住了。只有你、阿雷恩瓦尔德和芙朵拉不会被迷住。劳班和莉瑟也留下来帮忙。你要是输了，所有的代表都会变成她的信徒。"
+        ],
+        "defeat": [
+          "两个美神信徒的长枪从两边刺过来。他们原来是大殿的卫兵，你不想伤害他们，只能后退。梦寐的刹帝利打倒了阿雷恩瓦尔德。吉祥天女放出耀眼的光，芙朵拉替大家挡了一会儿，也倒下了。光把你掀翻在地。",
+          "莉瑟和劳班不再打了。他们站在那里，脸上带着笑，被迷住了。吉祥天女飘到你面前，用光照了你一次，又照了一次。你还是醒着。“可怜的孩子，”她说，“你为什么不笑？”两个信徒跪在你两边，用手指把你的嘴角往上推。“这样，”他们温柔地说。",
+          "他们一松手，你的嘴角就垂了下来。吉祥天女叹了口气，信徒们又推上去。莉瑟蹲在你面前，笑给你看，叫你照着学。劳班说你笑得不够大，叫你把牙齿露出来。你喊他们的名字，叫他们醒醒。“她还在说难过的话，”吉祥天女说，“教到她会笑为止。”各地的代表一个接一个跪下来，向美神发誓。每跪下一个，信徒们就推起你的嘴角，让你也笑一笑。最后，大殿里站着的、跪着的人都在笑。他们围着你坐成一圈，等着你学会。"
+        ],
+        "title": "学会微笑",
+        "reason": "吉祥天女迷不住你，就叫信徒们用手指推起你的嘴角，教你笑"
+      },
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you helped Ala Mhigo drive out the Empire. Today Lyse has invited delegates from every region to the great hall of the palace to discuss how to govern the country together. Suddenly the chief of the Qalyana clan of the Ananta summons Lakshmi, the goddess of beauty. Her light enchants hearts. Those who are enchanted dream a lovely dream forever and worship her forever. The guards of the hall are already enchanted. Only you, Arenvald and Fordola cannot be enchanted. Raubahn and Lyse also stay to help. If you lose, all the delegates will become her followers."
+        ],
+        "defeat": [
+          "The spears of two dreaming fighters thrust at you from both sides. They were guards of the great hall, and you do not want to hurt them, so you can only step back. A dreaming kshatriya knocks Arenvald down. Lakshmi releases a dazzling light. Fordola shields everyone from it for a while, and then she falls too. The light throws you to the ground.",
+          "Lyse and Raubahn stop fighting. They stand there with smiles on their faces, enchanted. Lakshmi floats in front of you and shines her light on you once, and again. You are still awake. “Poor child,” she says, “why do you not smile?” Two followers kneel on both sides of you and push up the corners of your mouth with their fingers. “Like this,” they say gently.",
+          "As soon as they let go, the corners of your mouth fall down. Lakshmi sighs, and the followers push them up again. Lyse crouches in front of you, smiles to show you, and tells you to copy her. Raubahn says your smile is not wide enough and tells you to show your teeth. You call their names and tell them to wake up. “She is still saying sad words,” Lakshmi says. “Teach her until she can smile.” The delegates of every region kneel one after another and swear to the goddess. Each time one kneels, the followers push up the corners of your mouth so that you smile too. In the end, everyone in the hall, standing or kneeling, is smiling. They sit in a circle around you and wait for you to learn."
+        ],
+        "title": "Learning to Smile",
+        "reason": "Lakshmi cannot enchant you, so followers push your mouth up into a smile"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、アラミゴが帝国を追い払うのを助けた。今日、リセは各地の代表を王宮の大広間に招き、国を共に治める方法を話し合っている。突然、アナンタ族カリヤナ派の族長が、美神ラクシュミを呼び出した。彼女の光は人の心を惑わし、惑わされた者は永遠に美しい夢を見て、永遠に彼女を崇める。大広間の衛兵は、すでに惑わされている。惑わされないのは、あなたとアレンヴァルドとフォルドラだけだ。ラウバーンとリセも残って手を貸す。負ければ、すべての代表が彼女の信者になる。"
+        ],
+        "defeat": [
+          "二人のテンパード・ファイターの槍が、左右から突き出される。彼らはもともと大広間の衛兵で、あなたは傷つけたくなく、下がるしかない。テンパード・クシャトリアがアレンヴァルドを倒す。ラクシュミがまばゆい光を放ち、フォルドラはしばらくみんなを守ったが、やがて倒れる。光があなたを地面にはね飛ばす。",
+          "リセとラウバーンは戦うのをやめる。二人は顔に笑みを浮かべて立っている。惑わされたのだ。ラクシュミはあなたの前に漂ってきて、光をあなたに一度当て、もう一度当てる。あなたはまだ目覚めている。「かわいそうな子」と彼女は言う。「どうして笑わないの」。二人の信者があなたの左右にひざまずき、指であなたの口の端を押し上げる。「こうよ」と彼らはやさしく言う。",
+          "彼らが手を離すと、あなたの口の端は垂れ下がる。ラクシュミはため息をつき、信者たちがまた押し上げる。リセはあなたの前にしゃがみ、笑って見せて、まねをしなさいと言う。ラウバーンは、笑いが足りない、歯を見せろと言う。あなたは二人の名前を呼び、目を覚ませと言う。「まだ悲しい言葉を言っているわ」とラクシュミは言う。「笑えるようになるまで教えなさい」。各地の代表が一人ずつひざまずき、美神に誓う。一人がひざまずくたびに、信者たちはあなたの口の端を押し上げ、あなたも笑わせる。ついに、大広間では、立っている者もひざまずいている者も、みな笑っている。彼らはあなたを囲んで輪になって座り、あなたが覚えるのを待つ。"
+        ],
+        "title": "笑い方を習う",
+        "reason": "ラクシュミは惑わせないあなたに、信者の指で口を押し上げ笑い方を教える"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hast Ala Mhigo geholfen, das Kaiserreich zu vertreiben. Heute hat Lyse Gesandte aus allen Regionen in den großen Saal des Palastes eingeladen, um zu beraten, wie man das Land gemeinsam regiert. Plötzlich ruft der Anführer der Qalyana-Ananta Lakshmi, die Göttin der Schönheit, herbei. Ihr Licht verzaubert die Herzen. Wer verzaubert wird, träumt für immer einen schönen Traum und verehrt sie für immer. Die Wachen des Saals sind schon verzaubert. Nur du, Arenvald und Fordola lasst euch nicht verzaubern. Auch Raubahn und Lyse bleiben, um zu helfen. Wenn du verlierst, werden alle Gesandten ihre Anhänger."
+        ],
+        "defeat": [
+          "Die Speere zweier verträumter Kämpfer stoßen von beiden Seiten auf dich zu. Sie waren Wachen des Saals, und du willst ihnen nicht wehtun und kannst nur zurückweichen. Eine verträumte Kshatriya schlägt Arenvald nieder. Lakshmi sendet ein gleißendes Licht aus. Fordola schützt alle eine Weile davor und stürzt dann auch. Das Licht wirft dich zu Boden.",
+          "Lyse und Raubahn hören auf zu kämpfen. Sie stehen da, mit einem Lächeln im Gesicht, verzaubert. Lakshmi schwebt vor dich und lässt ihr Licht einmal auf dich fallen, dann noch einmal. Du bist immer noch wach. „Armes Kind“, sagt sie. „Warum lächelst du nicht?“ Zwei Anhänger knien sich links und rechts neben dich und schieben dir mit den Fingern die Mundwinkel nach oben. „So“, sagen sie sanft.",
+          "Sobald sie loslassen, sinken deine Mundwinkel wieder. Lakshmi seufzt, und die Anhänger schieben sie wieder hoch. Lyse hockt sich vor dich, lächelt dir vor und sagt, du sollst es nachmachen. Raubahn sagt, du lächelst nicht breit genug, du sollst die Zähne zeigen. Du rufst ihre Namen und sagst, sie sollen aufwachen. „Sie spricht immer noch traurige Worte“, sagt Lakshmi. „Lehrt sie, bis sie lächeln kann.“ Die Gesandten aller Regionen knien einer nach dem anderen nieder und schwören der Göttin. Jedes Mal, wenn einer niederkniet, schieben die Anhänger deine Mundwinkel hoch, damit auch du lächelst. Am Ende lächeln alle im Saal, die stehenden und die knienden. Sie setzen sich im Kreis um dich und warten, bis du es gelernt hast."
+        ],
+        "title": "Lächeln lernen",
+        "reason": "Lakshmi verzaubert dich nicht, also schiebt man dir die Mundwinkel hoch"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous avez aidé Ala Mhigo à chasser l'Empire. Aujourd'hui, Lyse a invité des délégués de toutes les régions dans la grande salle du palais pour discuter de la façon de gouverner le pays ensemble. Soudain, le chef des Ananta Qalyana invoque Lakshmi, la déesse de la beauté. Sa lumière charme les cœurs. Celui qui est charmé fait pour toujours un beau rêve et l'adore pour toujours. Les gardes de la salle sont déjà charmés. Seuls vous, Arenvald et Fordola ne pouvez pas l'être. Raubahn et Lyse restent aussi pour aider. Si vous perdez, tous les délégués deviendront ses fidèles."
+        ],
+        "defeat": [
+          "Les lances de deux combattants subjugués surgissent des deux côtés. C'étaient des gardes de la grande salle, vous ne voulez pas les blesser et ne pouvez que reculer. Une kshatriya rêveuse abat Arenvald. Lakshmi lance une lumière éblouissante. Fordola protège tout le monde un moment, puis tombe à son tour. La lumière vous jette à terre.",
+          "Lyse et Raubahn cessent de se battre. Ils restent là, le visage souriant, charmés. Lakshmi flotte devant vous et vous éclaire une fois de sa lumière, puis une autre fois. Vous êtes toujours éveillée. « Pauvre enfant, dit-elle. Pourquoi ne souriez-vous pas ? » Deux fidèles s'agenouillent de chaque côté de vous et, du bout des doigts, relèvent les coins de votre bouche. « Comme ça », disent-ils doucement.",
+          "Dès qu'ils lâchent, les coins de votre bouche retombent. Lakshmi soupire, et les fidèles les relèvent de nouveau. Lyse s'accroupit devant vous, vous montre son sourire et vous dit de l'imiter. Raubahn dit que votre sourire n'est pas assez large et que vous devez montrer les dents. Vous appelez leurs noms et leur dites de se réveiller. « Elle dit encore des paroles tristes, dit Lakshmi. Enseignez-lui jusqu'à ce qu'elle sache sourire. » Les délégués de toutes les régions s'agenouillent l'un après l'autre et prêtent serment à la déesse. Chaque fois que l'un s'agenouille, les fidèles relèvent les coins de votre bouche pour que vous souriiez aussi. À la fin, tous ceux qui sont dans la salle, debout ou à genoux, sourient. Ils s'assoient en cercle autour de vous et attendent que vous ayez appris."
+        ],
+        "title": "Apprendre à sourire",
+        "reason": "Lakshmi ne vous charme pas : ses fidèles vous relèvent les coins du sourire"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488711
+    ],
+    "note": "5063-M The Steps of Faith; adventurer of rising fame; the last ward on the bridge to Ishgard; Vishap, two Horde wyverns, biast, aevis; allies Estinien, Thancred, Y'shtola, Lucia; core: the giant dragon does not notice that she is stuck between its toes and carries her along",
+    "text": {
+      "zh": {
+        "background": [
+          "你是名气越来越大的冒险者。北方的国家伊修加德一直在和龙族打仗。冰之巫女打破了皇都外面的屏障，龙群落在了通向皇都的大石桥上。桥上有三处结界保护着皇都，前两处已经被巨龙维刹普撞破了。你和龙骑士埃斯蒂尼安、骑士露琪亚守着最后一处，桑克瑞德和雅·修特拉也来帮忙。你要是输了，最后的结界就会破，龙群会飞进皇都，把它烧光。"
+        ],
+        "defeat": [
+          "部落雷蛟的闪电打中你的后背，两条双足飞龙把埃斯蒂尼安引开了。维刹普低着头往前走，你站在桥中间拦它。它用鼻子一拱，你滚倒在石板上。它没有停下来看你。",
+          "它的前脚落下来，没有踩中你，却把你夹在了两根脚趾中间。它抬起脚，你也跟着升到半空。它落下脚，你又回到桥面上。你推它的脚趾，推不动。维刹普一点也没有发觉。它一步一步朝皇都走去，你就跟着一上一下。",
+          "露琪亚命令大炮瞄准它的前脚。“别开炮！”桑克瑞德喊，“她在那里！”炮手们只好停下。维刹普走过了一门又一门大炮。你在它的脚趾中间大喊，叫他们不要管你，快开炮。它的脚步声太响，谁也没有听清。走到最后的结界前面，它觉得脚上硌着一个东西，就停下来，在桥边的石柱上蹭了蹭脚。你被蹭了出来，掉在石柱底下，满身都是它脚上的泥。它抬起那只脚，踩碎了结界。龙群从你头顶飞过去，飞进了皇都。"
+        ],
+        "title": "夹在龙的脚趾里",
+        "reason": "巨龙维刹普没发觉你夹在它的脚趾中间，带着你一步步走向皇都"
+      },
+      "en": {
+        "background": [
+          "You are an adventurer whose fame is growing. In the northern country of Ishgard, the war against the dragons never stops. Iceheart broke the barrier outside the capital, and a horde of dragons has landed on the great stone bridge that leads to the city. Three wards on the bridge protect the city, and the great dragon Vishap has already broken through the first two. You, the dragoon Estinien and the knight Lucia guard the last one, and Thancred and Y'shtola have come to help. If you lose, the last ward will break, and the dragons will fly into Ishgard and burn it to the ground."
+        ],
+        "defeat": [
+          "The lightning of a Horde biast hits your back, and two Horde wyverns lure Estinien away. Vishap walks forward with its head down, and you stand in the middle of the bridge to stop it. It nudges you with its snout, and you roll onto the paving stones. It does not stop to look at you.",
+          "Its front foot comes down. It does not step on you, but it traps you between two of its toes. It lifts its foot, and you rise with it into the air. It sets its foot down, and you are back on the bridge. You push at its toes, but they do not move. Vishap notices nothing. It walks toward Ishgard step by step, and you go up and down with it.",
+          "Lucia orders the cannons to aim at its front foot. “Do not fire!” Thancred shouts. “She is there!” The gunners have to stop. Vishap walks past one cannon after another. You shout between its toes and tell them to ignore you and fire. Its footsteps are too loud, and no one hears. When it reaches the last ward, it feels something pressing on its foot, stops, and rubs its foot on a stone pillar at the side of the bridge. You are rubbed out and fall at the foot of the pillar, covered with the mud from its foot. It lifts that foot and crushes the ward. The dragons fly over your head and into Ishgard."
+        ],
+        "title": "Caught Between a Dragon's Toes",
+        "reason": "Vishap does not notice you in its toes and walks you toward Ishgard"
+      },
+      "ja": {
+        "background": [
+          "あなたは名が知られ始めた冒険者だ。北の国イシュガルドは、ずっと竜族と戦っている。氷の巫女が街の外の結界を破り、竜の群れが街へ続く大きな石橋に降り立った。橋の上には街を守る三つの結界があり、最初の二つは、すでに巨竜ヴィシャップに破られた。あなたは竜騎士エスティニアン、騎士ルキアとともに最後の結界を守り、サンクレッドとヤ・シュトラも手を貸す。負ければ、最後の結界は破れ、竜の群れがイシュガルドに飛びこんで、街を焼き尽くす。"
+        ],
+        "defeat": [
+          "ホード・ビアストの雷があなたの背中を打ち、二頭のホード・ワイバーンがエスティニアンをおびき寄せる。ヴィシャップは頭を低くして進み、あなたは橋の真ん中に立って止める。竜が鼻で押すと、あなたは石畳に転がる。竜は立ち止まってあなたを見ない。",
+          "竜の前足が下りてくる。あなたを踏みはしなかったが、あなたを二本の足の指のあいだにはさむ。竜が足を上げると、あなたも宙に上がる。足を下ろすと、あなたはまた橋の上に戻る。あなたは足の指を押すが、びくともしない。ヴィシャップはまったく気づいていない。竜は一歩ずつイシュガルドへ歩き、あなたはそれに合わせて上がったり下がったりする。",
+          "ルキアは大砲に、前足をねらえと命じる。「撃つな！」とサンクレッドは叫ぶ。「彼女がそこにいる！」。砲手たちは撃つのをやめるしかない。ヴィシャップは大砲の前を一門また一門と通り過ぎる。あなたは足の指のあいだから、構わず撃てと叫ぶ。足音が大きすぎて、誰にも聞こえない。最後の結界の前まで来ると、竜は足に何かが当たるのを感じて立ち止まり、橋のそばの石柱に足をこすりつける。あなたはこすり出され、石柱の根もとに落ち、全身に竜の足の泥をかぶる。竜はその足を上げ、結界を踏み砕く。竜の群れがあなたの頭の上を飛び越え、イシュガルドへ飛びこんでいく。"
+        ],
+        "title": "竜の足の指にはさまれて",
+        "reason": "巨竜ヴィシャップはあなたに気づかず、足の指にはさんだままイシュガルドへ歩く"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Abenteurerin, die immer bekannter wird. Im Land Ishgard im Norden herrscht seit Langem Krieg gegen die Drachen. Eisherz hat die Barriere vor der Stadt durchbrochen, und eine Schar von Drachen ist auf der großen Steinbrücke gelandet, die zur Stadt führt. Auf der Brücke schützen drei Schutzzauber die Stadt, und die ersten beiden hat der große Drache Vishap schon durchbrochen. Du, der Dragoon Estinien und die Ritterin Lucia, ihr bewacht den letzten, und Thancred und Y'shtola helfen mit. Wenn du verlierst, bricht der letzte Schutzzauber, die Drachen fliegen nach Ishgard und brennen es nieder."
+        ],
+        "defeat": [
+          "Der Blitz eines Horden-Smei trifft deinen Rücken, und zwei Horden-Wyvern locken Estinien fort. Vishap schreitet mit gesenktem Kopf voran, und du stellst dich mitten auf die Brücke, um ihn aufzuhalten. Er schiebt dich mit der Schnauze weg, und du rollst auf die Steinplatten. Er bleibt nicht stehen, um dich anzusehen.",
+          "Sein Vorderfuß setzt auf. Er tritt nicht auf dich, klemmt dich aber zwischen zwei Zehen ein. Er hebt den Fuß, und du steigst mit in die Luft. Er setzt den Fuß ab, und du bist wieder auf der Brücke. Du drückst gegen seine Zehen, aber sie geben nicht nach. Vishap merkt nichts. Er geht Schritt für Schritt auf Ishgard zu, und du gehst mit ihm auf und ab.",
+          "Lucia befiehlt den Kanonen, auf seinen Vorderfuß zu zielen. „Nicht schießen!“, ruft Thancred. „Sie ist dort!“ Die Kanoniere müssen innehalten. Vishap geht an einer Kanone nach der anderen vorbei. Du rufst zwischen seinen Zehen, sie sollen dich nicht beachten und schießen. Seine Schritte sind zu laut, und niemand hört es. Als er vor dem letzten Schutzzauber ankommt, spürt er etwas Drückendes am Fuß, bleibt stehen und reibt den Fuß an einer Steinsäule am Brückenrand. Du wirst herausgerieben und fällst am Fuß der Säule nieder, über und über mit dem Dreck von seinem Fuß bedeckt. Er hebt diesen Fuß und zertritt den Schutzzauber. Die Drachen fliegen über deinen Kopf hinweg nach Ishgard."
+        ],
+        "title": "Zwischen den Zehen des Drachen",
+        "reason": "Vishap merkt dich in seinen Zehen nicht und trägt dich nach Ishgard"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une aventurière dont la renommée grandit. Dans le pays d'Ishgard, au nord, la guerre contre les dragons ne cesse jamais. Cœur-de-glace a brisé la barrière à l'extérieur de la cité, et une horde de dragons s'est posée sur le grand pont de pierre qui mène à la ville. Trois protections magiques défendent la ville sur le pont, et le grand dragon Vishap a déjà brisé les deux premières. Vous, le chevalier dragon Estinien et la chevalière Lucia, vous gardez la dernière, et Thancred et Y'shtola viennent aider. Si vous perdez, la dernière protection se brisera, les dragons s'engouffreront dans Ishgard et la brûleront entièrement."
+        ],
+        "defeat": [
+          "La foudre d'un biast dravanien vous frappe dans le dos, et deux wyvernes dravaniennes attirent Estinien au loin. Vishap avance la tête basse, et vous vous placez au milieu du pont pour l'arrêter. Il vous pousse du museau, et vous roulez sur les dalles. Il ne s'arrête pas pour vous regarder.",
+          "Sa patte avant retombe. Elle ne vous écrase pas, mais vous coince entre deux orteils. Il lève la patte, et vous montez avec elle dans les airs. Il la repose, et vous voilà de nouveau sur le pont. Vous poussez ses orteils, mais ils ne bougent pas. Vishap ne s'aperçoit de rien. Il marche vers Ishgard pas à pas, et vous montez et descendez avec lui.",
+          "Lucia ordonne aux canons de viser sa patte avant. « Ne tirez pas ! crie Thancred. Elle est là ! » Les canonniers doivent s'arrêter. Vishap passe devant un canon après l'autre. Vous criez entre ses orteils pour qu'ils ne se soucient pas de vous et tirent. Ses pas sont trop bruyants, et personne n'entend. Arrivé devant la dernière protection, il sent quelque chose qui le gêne sous la patte, s'arrête et se frotte la patte contre un pilier de pierre au bord du pont. Vous êtes délogée et tombez au pied du pilier, couverte de la boue de sa patte. Il lève cette patte et écrase la protection. Les dragons passent au-dessus de votre tête et s'engouffrent dans Ishgard."
+        ],
+        "title": "Coincée entre les orteils",
+        "reason": "Vishap ne vous remarque pas entre ses orteils et vous emmène vers Ishgard"
+      }
+    }
+  },
+  {
+    "battles": [
+      186
+    ],
+    "note": "186-M When It Rains; hero called the Warrior of Darkness in the First; the Ostall Imperative, Lakeland; forgiven hypocrisy, cowardice, deceit, folly; allies Alphinaud, Alisaie, Y'shtola, Urianger; core: coated in hard white light she is taken for a sin eater and the guards shoot at her",
+    "text": {
+      "en": {
+        "background": [
+          "You are a hero summoned to the First, and the people here call you the Warrior of Darkness. Sin eaters are white monsters that devour people, and some of the people they kill become sin eaters themselves. Today a great host of sin eaters attacks Lakeland, outside the Crystarium. You hurry to the Ostall Imperative with Alphinaud, Alisaie, Y'shtola and Urianger. Guards from the Crystarium are fighting hard there, with wounded people behind them. The sin eater leading the attack is Forgiven Hypocrisy. If you lose, the guards and the wounded will die."
+        ],
+        "defeat": [
+          "Three small sin eaters surround Hypocrisy and shield it from attacks. You have just driven one back when Hypocrisy charges from behind and knocks you to the ground. Your friends are busy protecting the wounded and do not see you fall.",
+          "Hypocrisy lowers its head and spits a beam of white light at you. Wherever the light touches, a white shell forms. You turn white from head to foot and cannot even speak. From far away you look like a sin eater. Hypocrisy lifts you with its head, pushes you in among the three small sin eaters and walks toward the guards. The small sin eaters press against you from both sides and make you walk along.",
+          "“Another one!” a guard shouts, and an arrow hits your breastplate. You raise both hands and shake your head hard. “Careful, it is about to cast!” another guard shouts, and throws a stone at your head. You crouch and try to write your name on the ground, but a wounded soldier knocks your hand away with his crutch. You turn to leave, but the small sin eaters push you back to the front. All the guards' arrows fly at you, and not one hits Hypocrisy. When the arrows are used up, Hypocrisy steps out from behind you and rushes into the crowd. Alisaie runs up to you with her sword raised and is about to strike. You are so desperate that you cry, and your tears cut two lines through the white shell. She recognizes your eyes and stops. By then all the guards have fallen."
+        ],
+        "title": "Another One!",
+        "reason": "Coated in white and pushed to the front, you were shot at as a monster"
+      },
+      "ja": {
+        "background": [
+          "あなたは第一世界に召喚された英雄で、ここの人々はあなたを闇の戦士と呼ぶ。罪喰いは人の命を食らう白い怪物で、殺された人の中には自分も罪喰いになる者がいる。今日、大勢の罪喰いがクリスタリウムの外のレイクランドを襲っている。あなたはアルフィノ、アリゼー、ヤ・シュトラ、ウリエンジェとともにオスタル厳命城へ駆けつける。クリスタリウムの衛兵たちがそこで苦戦していて、後ろには負傷者がいる。先頭の罪喰いはフォーギヴン・ヒポクリシーだ。負ければ、衛兵も負傷者も命を落とす。"
+        ],
+        "defeat": [
+          "三体の小さな罪喰いがヒポクリシーを囲み、攻撃から守っている。あなたが一体を押し返したところで、ヒポクリシーが後ろから突進し、あなたを地面に倒す。仲間たちは負傷者を守るのに忙しく、あなたが倒れたことに気づかない。",
+          "ヒポクリシーは頭を下げ、あなたに白い光を吐く。光が当たったところは、白い殻で固まっていく。あなたは頭から足まで白くなり、声も出せなくなる。遠くから見れば、あなたは罪喰いにしか見えない。ヒポクリシーは頭であなたを持ち上げ、三体の小さな罪喰いの間に押しこみ、衛兵たちのほうへ歩いていく。小さな罪喰いたちは両側からあなたを押し、いっしょに歩かせる。",
+          "「また来たぞ！」と衛兵が叫び、矢があなたの胸当てに当たる。あなたは両手を上げ、必死に首を振る。「気をつけろ、魔法を使う気だ！」と別の衛兵が叫び、あなたの頭に石を投げる。あなたはしゃがんで地面に自分の名前を書こうとするが、負傷した兵が松葉杖であなたの手をはらいのける。あなたは背を向けて立ち去ろうとするが、小さな罪喰いたちはあなたをまた最前列へ押し戻す。衛兵たちの矢はすべてあなたに向かい、ヒポクリシーには一本も当たらない。矢が尽きると、ヒポクリシーはあなたの後ろから出てきて、人々の中へ突っこむ。アリゼーが剣を構えてあなたの前に走ってきて、斬りかかろうとする。あなたは焦って泣き、涙が白い殻に二本の筋を作る。彼女はあなたの目に気づき、手を止める。そのときには、衛兵たちはもうみな倒れていた。"
+        ],
+        "title": "また来たぞ",
+        "reason": "罪喰いに白く固められて前に押し出され、衛兵に怪物として矢を射られた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Heldin, die in die Erste Welt gerufen wurde. Die Menschen hier nennen dich die Kriegerin der Dunkelheit. Sündenvertilger sind weiße Monster, die Menschen verschlingen, und manche ihrer Opfer werden selbst zu Sündenvertilgern. Heute greift ein großes Heer von Sündenvertilgern das Seenland vor dem Crystarium an. Du eilst mit Alphinaud, Alisaie, Y'shtola und Urianger zu Ostalls Befehl. Dort kämpfen die Wachen des Crystariums verbissen, und hinter ihnen liegen Verwundete. Der Sündenvertilger, der den Angriff anführt, heißt Geläuterte Heuchelei. Wenn du verlierst, sterben die Wachen und die Verwundeten."
+        ],
+        "defeat": [
+          "Drei kleine Sündenvertilger umringen Heuchelei und schützen sie vor Angriffen. Kaum hast du einen zurückgedrängt, stürmt Heuchelei von hinten heran und wirft dich zu Boden. Deine Freunde sind damit beschäftigt, die Verwundeten zu schützen, und sehen dich nicht fallen.",
+          "Heuchelei senkt den Kopf und speit einen weißen Lichtstrahl auf dich. Wo das Licht trifft, bildet sich eine weiße Schale. Du wirst von Kopf bis Fuß weiß und kannst nicht einmal mehr sprechen. Von Weitem siehst du aus wie ein Sündenvertilger. Heuchelei hebt dich mit dem Kopf an, schiebt dich zwischen die drei kleinen Sündenvertilger und geht auf die Wachen zu. Die kleinen Sündenvertilger drängen von beiden Seiten gegen dich, damit du mitgehst.",
+          "„Noch einer!“, ruft eine Wache, und ein Pfeil trifft deinen Brustpanzer. Du hebst beide Hände und schüttelst heftig den Kopf. „Vorsicht, er will gleich zaubern!“, ruft eine andere Wache und wirft dir einen Stein an den Kopf. Du gehst in die Hocke und willst deinen Namen auf den Boden schreiben, doch ein verwundeter Soldat schlägt dir mit seiner Krücke die Hand weg. Du drehst dich um und willst gehen, aber die kleinen Sündenvertilger schieben dich wieder nach vorn. Alle Pfeile der Wachen fliegen auf dich, kein einziger trifft Heuchelei. Als die Pfeile aufgebraucht sind, tritt Heuchelei hinter dir hervor und stürmt in die Menge. Alisaie rennt mit erhobenem Schwert auf dich zu und will zuschlagen. Du bist so verzweifelt, dass du weinst, und deine Tränen ziehen zwei Spuren durch die weiße Schale. Sie erkennt deine Augen und hält inne. Da sind die Wachen schon alle gefallen."
+        ],
+        "title": "Noch einer!",
+        "reason": "In Weiß gehüllt und nach vorn geschoben, wurdest du als Monster beschossen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une héroïne invoquée dans le Premier Monde, et les gens d'ici vous appellent la Guerrière des Ténèbres. Les purgateurs sont des monstres blancs qui dévorent les vies, et certaines de leurs victimes deviennent purgateurs à leur tour. Aujourd'hui, une grande armée de purgateurs attaque le Grand-Lac, devant Cristarium. Vous courez à l'Impératif d'Ostall avec Alphinaud, Alisaie, Y'shtola et Urianger. Les gardes de Cristarium s'y battent durement, avec des blessés derrière eux. Le purgateur qui mène l'attaque est l'hypocrisie pardonnée. Si vous perdez, les gardes et les blessés mourront."
+        ],
+        "defeat": [
+          "Trois petits purgateurs entourent l'hypocrisie pardonnée et la protègent des coups. Vous venez d'en repousser un quand elle fonce sur vous par-derrière et vous jette à terre. Vos amis sont occupés à protéger les blessés et ne vous voient pas tomber.",
+          "L'hypocrisie baisse la tête et crache sur vous un rayon de lumière blanche. Là où la lumière touche, une coque blanche se forme. Vous devenez blanche de la tête aux pieds et vous ne pouvez même plus parler. De loin, vous ressemblez à un purgateur. L'hypocrisie vous soulève avec la tête, vous pousse entre les trois petits purgateurs et marche vers les gardes. Les petits purgateurs vous serrent des deux côtés pour vous faire avancer avec eux.",
+          "« Encore un ! » crie un garde, et une flèche frappe votre cuirasse. Vous levez les deux mains et secouez la tête de toutes vos forces. « Attention, il va lancer un sort ! » crie un autre garde, et il vous jette une pierre sur la tête. Vous vous accroupissez pour écrire votre nom sur le sol, mais un soldat blessé écarte votre main d'un coup de béquille. Vous vous retournez pour partir, mais les petits purgateurs vous repoussent en première ligne. Toutes les flèches des gardes volent vers vous, et aucune ne touche l'hypocrisie. Quand les flèches sont épuisées, l'hypocrisie sort de derrière vous et se jette dans la foule. Alisaie accourt devant vous, l'épée levée, prête à frapper. Vous êtes si désespérée que vous pleurez, et vos larmes tracent deux sillons dans la coque blanche. Elle reconnaît vos yeux et s'arrête. À ce moment, tous les gardes sont déjà tombés."
+        ],
+        "title": "Encore un !",
+        "reason": "Couverte de blanc et poussée devant, vous passez pour un monstre à abattre"
+      },
+      "zh": {
+        "background": [
+          "你是被召唤到第一世界的英雄，这里的人叫你暗之战士。食罪灵是吞吃人命的白色怪物，有些被它们害死的人也会变成食罪灵。今天，一大群食罪灵攻打水晶都外面的雷克兰德。你和阿尔菲诺、阿莉塞、雅·修特拉、于里昂热赶到奥斯塔尔严命城。水晶都的卫兵正在那里苦战，身后都是伤员。领头的食罪灵叫得到宽恕的伪善。你要是输了，卫兵和伤员就都没命了。"
+        ],
+        "defeat": [
+          "三只小食罪灵围着伪善，替它挡住攻击。你刚打退一只，伪善就从后面冲过来，把你撞倒在地上。伙伴们忙着保护伤员，没有看见你倒下。",
+          "伪善低下头，朝你喷出一道白光。光照到哪里，哪里就结成一层白壳。你从头到脚都成了白色，连话也说不出来了。从远处看，你就是一只食罪灵。伪善用头把你顶起来，推到三只小食罪灵中间，朝卫兵们走去。小食罪灵从两边挤着你，让你跟着一起走。",
+          "“又来一只！”一个卫兵喊，一箭射在你的胸甲上。你举起双手，拼命摇头。“小心，它要放魔法！”另一个卫兵喊，把一块石头扔到你头上。你蹲下来，想在地上写自己的名字，一个伤兵用拐杖把你的手打开。你转身想走，小食罪灵又把你顶回最前面。卫兵们的箭全都射向你，没有一支射中伪善。等他们的箭用完了，伪善从你身后走出来，冲进了人群。阿莉塞举着剑跑到你面前，正要砍下去。你急得哭了，眼泪在白壳上冲出两道印子。她认出了你的眼睛，停住了手。这时候卫兵们已经全都倒下了。"
+        ],
+        "title": "又来一只",
+        "reason": "食罪灵把你裹成白色推在最前面，卫兵们把你当成怪物射箭"
+      }
+    }
+  },
+  {
+    "battles": [
+      192
+    ],
+    "note": "192-M A-Digging We Will Go; hero in the First; mouth of the cave of the Duergar's Tewel, Kholusia; forgiven enmity (manticore), two forgiven prejudice; allies Korutt, Crystal Exarch; core: the beast cannot reach the dwarf in the cave and pushes her in by the boots to fish him out",
+    "text": {
+      "en": {
+        "background": [
+          "You are a hero summoned to the First, and you are fighting white monsters called sin eaters. The last great sin eater hides in the high mountains. To defeat it, you must first find a rare ore with magic in it. A young dwarf miner named Korutt offers to lead the way. He is very good at finding ore and very bad at fighting. You and the leader of the Crystarium, the Crystal Exarch, protect him on the road. At the entrance of the mine, a sin eater shaped like a lion blocks your way. It is called Forgiven Enmity. If you lose, Korutt will die and you will not get the ore."
+        ],
+        "defeat": [
+          "Enmity roars so loudly that none of you can stand steady. The Crystal Exarch raises a shield to protect Korutt, and a swipe of its claw knocks him down. “Into the mine, quick!” you shout. Korutt helps the Exarch crawl in. You stay outside to hold the beast back, but Enmity's tail sweeps over and knocks you down at the entrance.",
+          "The entrance is small, and Enmity's head cannot fit through. It reaches in with a paw to dig, but cannot reach Korutt either. It looks at you, bites your boot and pushes you into the mine head first. It pushes until only your two feet stick out. It stops for a moment, then drags you out again and sniffs to see whether you hold a dwarf in your hands.",
+          "You do not. It pushes you in again, deeper. Your helmet bangs against the roof of the mine. “Grab my hand!” Korutt shouts in the dark. He wants to save you and pulls you inward with both hands. Enmity feels that it has caught something and at once drags back. Korutt is pulled halfway out, screams in fear and quickly lets go. The Exarch tells him not to pull again. But Enmity now knows that you are useful. Again and again it pushes you in and drags you out. Each time you come out, your hands are empty and your face is covered in stone dust. Night falls. Enmity lies down at the entrance with your boot in its mouth, ready to dig again tomorrow. Korutt and the Exarch are trapped in the mine and cannot get out."
+        ],
+        "title": "Digging the Mine with You",
+        "reason": "A sin eater kept pushing you into a mine by the boot to dig out a dwarf"
+      },
+      "ja": {
+        "background": [
+          "あなたは第一世界に召喚された英雄で、罪喰いという白い怪物と戦っている。最後の大きな罪喰いは高い山に隠れている。それを倒すには、まず魔力を帯びた珍しい鉱石を見つけなければならない。若いドワーフの鉱夫コルットが、道案内を買って出る。彼は鉱石を探すのがとてもうまいが、戦いはまったくできない。あなたと、クリスタリウムの指導者である水晶公が、道中ずっと彼を守る。坑道の入り口の前で、ライオンの姿をした罪喰いがあなたたちを止める。その名はフォーギヴン・エンミティーだ。負ければ、コルットは命を落とし、鉱石も手に入らない。"
+        ],
+        "defeat": [
+          "エンミティーが大声で吠え、あなたたちは立っていられなくなる。水晶公はコルットを守る盾を張るが、爪の一撃で倒される。「早く坑道に入って！」とあなたは叫ぶ。コルットは水晶公を支え、中へ入りこむ。あなたは外に残って食い止めるが、エンミティーの尾が飛んできて、入り口であなたを倒す。",
+          "入り口は小さく、エンミティーの頭は入らない。前足を入れてかき出そうとするが、コルットには届かない。エンミティーはあなたを見て、ブーツにかみつき、あなたを頭から坑道に押しこむ。両足だけが外に出るまで押しこむと、しばらく止まり、また引きずり出して、あなたの手にドワーフがいないか嗅ぐ。",
+          "いない。エンミティーはあなたをもう一度、さらに奥へ押しこむ。ヘルメットが坑道の天井にぶつかって、ガンガン鳴る。「ぼくの手につかまって！」と、暗闇でコルットが叫ぶ。彼はあなたを助けようと、両手であなたを奥へ引っ張る。エンミティーは何かをつかまえたと思い、すぐに外へ引く。コルットは体を半分引き出され、怖くて叫び、あわてて手を放す。水晶公は、もう引っ張るなと彼に言う。だが、エンミティーはもう、あなたが役に立つことを知っている。何度も何度もあなたを押しこみ、引きずり出す。出てくるたびに、あなたの手は空で、顔は石の粉だらけだ。日が暮れる。エンミティーはあなたのブーツをくわえたまま入り口に伏せ、明日またかき出すつもりだ。コルットと水晶公は坑道に閉じこめられ、出られない。"
+        ],
+        "title": "あなたで坑道をさらう",
+        "reason": "罪喰いにブーツをくわえられ、坑道の中のドワーフを出すために何度も押しこまれた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Heldin, die in die Erste Welt gerufen wurde, und kämpfst gegen weiße Monster, die Sündenvertilger heißen. Der letzte große Sündenvertilger versteckt sich in den hohen Bergen. Um ihn zu besiegen, musst du zuerst ein seltenes Erz mit magischer Kraft finden. Der junge Zwergenbergmann Korutt bietet sich an, den Weg zu zeigen. Er ist sehr gut darin, Erz zu finden, aber im Kampf völlig hilflos. Du und der Anführer des Crystariums, der Kristallexarch, beschützt ihn auf der ganzen Reise. Vor dem Eingang der Mine versperrt euch ein löwenförmiger Sündenvertilger den Weg. Er heißt Geläuterte Zwietracht. Wenn du verlierst, stirbt Korutt, und du bekommst das Erz nicht."
+        ],
+        "defeat": [
+          "Zwietracht brüllt so laut, dass ihr alle ins Wanken kommt. Der Kristallexarch spannt einen Schild, um Korutt zu schützen, und wird von einem Prankenhieb niedergeschlagen. „Schnell in die Mine!“, rufst du. Korutt stützt den Exarchen und schlüpft hinein. Du bleibst draußen und hältst die Bestie auf, doch Zwietrachts Schwanz fegt heran und wirft dich am Eingang zu Boden.",
+          "Der Eingang ist klein, und Zwietrachts Kopf passt nicht hinein. Sie greift mit der Pranke hinein, kommt aber auch so nicht an Korutt heran. Sie sieht dich an, beißt in deinen Stiefel und schiebt dich mit dem Kopf voran in die Mine. Sie schiebt, bis nur noch deine beiden Füße herausschauen. Dann hält sie kurz inne, zieht dich wieder heraus und schnuppert, ob du einen Zwerg in den Händen hältst.",
+          "Nein. Sie schiebt dich wieder hinein, noch tiefer. Dein Helm schlägt scheppernd gegen die Decke der Mine. „Fass meine Hand!“, ruft Korutt in der Dunkelheit. Er will dich retten und zieht mit beiden Händen an dir. Zwietracht spürt, dass sie etwas gefangen hat, und zerrt sofort zurück. Korutt wird halb hinausgezogen, schreit vor Angst und lässt schnell los. Der Exarch sagt ihm, er solle nicht noch einmal ziehen. Aber Zwietracht weiß jetzt, dass du nützlich bist. Immer wieder schiebt sie dich hinein und zieht dich heraus. Jedes Mal kommst du mit leeren Händen heraus, das Gesicht voller Steinstaub. Es wird dunkel. Zwietracht legt sich mit deinem Stiefel im Maul vor den Eingang und will morgen weitergraben. Korutt und der Exarch sitzen in der Mine fest und kommen nicht heraus."
+        ],
+        "title": "Mit dir die Mine ausgeräumt",
+        "reason": "Ein Sündenvertilger schiebt dich in die Mine, um einen Zwerg zu holen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une héroïne invoquée dans le Premier Monde, et vous combattez des monstres blancs appelés purgateurs. Le dernier grand purgateur se cache dans les hautes montagnes. Pour le vaincre, il faut d'abord trouver un minerai rare chargé de magie. Le jeune mineur nain Korutt se propose pour guider le groupe. Il est très doué pour trouver le minerai, mais il ne sait pas du tout se battre. Vous et le chef de Cristarium, l'exarque du Cristal, le protégez pendant tout le trajet. À l'entrée de la mine, un purgateur en forme de lion vous barre la route. Il s'appelle l'inimitié pardonnée. Si vous perdez, Korutt mourra et vous n'aurez pas le minerai."
+        ],
+        "defeat": [
+          "L'inimitié rugit si fort que personne ne tient plus debout. L'exarque du Cristal dresse un bouclier pour protéger Korutt, et un coup de griffe l'abat. « Vite, dans la mine ! » criez-vous. Korutt soutient l'exarque et s'y glisse. Vous restez dehors pour retenir la bête, mais la queue de l'inimitié balaie l'air et vous renverse à l'entrée.",
+          "L'entrée est petite, et la tête de l'inimitié n'y passe pas. Elle y enfonce une patte pour fouiller, mais n'atteint pas Korutt. Elle vous regarde, mord votre botte et vous pousse dans la mine, la tête la première. Elle pousse jusqu'à ce que seuls vos deux pieds dépassent. Elle s'arrête un instant, puis vous ressort et renifle vos mains pour voir si vous tenez un nain.",
+          "Non. Elle vous enfonce de nouveau, plus profond. Votre casque cogne contre le plafond de la mine. « Prends ma main ! » crie Korutt dans le noir. Il veut vous sauver et vous tire vers l'intérieur à deux mains. L'inimitié sent qu'elle a attrapé quelque chose et tire aussitôt vers l'extérieur. Korutt est tiré à moitié dehors, crie de peur et lâche vite prise. L'exarque lui dit de ne plus tirer. Mais l'inimitié sait maintenant que vous êtes utile. Encore et encore, elle vous enfonce et vous ressort. À chaque fois, vos mains sont vides et votre visage est couvert de poussière de pierre. La nuit tombe. L'inimitié se couche à l'entrée, votre botte dans la gueule, prête à fouiller de nouveau demain. Korutt et l'exarque sont bloqués dans la mine et ne peuvent pas sortir."
+        ],
+        "title": "Fouiller la mine avec vous",
+        "reason": "Un purgateur vous enfonce dans la mine pour en sortir un nain"
+      },
+      "zh": {
+        "background": [
+          "你是被召唤到第一世界的英雄，正在对付一种叫食罪灵的白色怪物。最后一只大食罪灵躲在高山上，要打倒它，你们先得找到一种带魔力的稀有矿石。年轻的矮人矿工扣鲁图自愿带路。他很会找矿，打架却一点也不会。你和水晶都的首领水晶公一路保护他。走到矿洞前面的时候，一只狮子模样的食罪灵拦住了你们，它叫得到宽恕的憎恨。你要是输了，扣鲁图会没命，矿石也拿不到。"
+        ],
+        "defeat": [
+          "憎恨大吼一声，震得你们都站不稳。水晶公张开护盾保护扣鲁图，被它一爪打倒了。“快进洞！”你喊。扣鲁图扶着水晶公钻进了矿洞。你留在外面挡着，憎恨的尾巴扫过来，把你打倒在洞口。",
+          "洞口很小，憎恨的头伸不进去。它把爪子伸进去掏，也够不着扣鲁图。它看了看你，咬住你的靴子，把你头朝前塞进了洞里。它一直塞到你只剩两只脚在外面，停了一会儿，又把你拖出来，闻了闻你手里有没有矮人。",
+          "没有。它又把你塞进去，塞得更深。你的头盔在洞顶上碰得当当响。“抓住我的手！”扣鲁图在黑暗里喊。他想救你，两只手拉着你往里拽。憎恨觉得抓到了东西，马上往外拖。扣鲁图被带出来半个身子，吓得大叫，赶紧松了手。水晶公叫他别再去拉了。可是憎恨已经知道你有用。它一次又一次把你塞进去，再拖出来。你每次出来，手里都是空的，满脸都是石粉。天黑了，憎恨叼着你的靴子，在洞口趴了下来，准备明天再掏。扣鲁图和水晶公被堵在洞里，出不来了。"
+        ],
+        "title": "用你掏矿洞",
+        "reason": "食罪灵咬着你的靴子，一次次把你塞进矿洞，想掏出里面的矮人"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488680
+    ],
+    "note": "5032-M Legend of the Not-so-hidden Temple; hero in the First; last chamber of the Great Pyramid, Rak'tika; General Ran'jit of Eulmore and his adjutant; allies Y'shtola, Almet, Uimet, Cymet; core: Ran'jit sends her ahead to test each trapped floor slab",
+    "text": {
+      "en": {
+        "background": [
+          "You are a hero summoned to the First, and you are searching the great forest for a hidden great sin eater. There is an ancient pyramid in the forest, and the way ahead opens only when you start the machine at its bottom. The pyramid is full of traps. You and Y'shtola get past the poison fog and the rolling stones and reach the bottom. Then General Ran'jit of Eulmore catches up with an officer. He is very old and very skilled with weapons, and he wants to take revenge on you for his master. The three sisters Almet, Uimet and Cymet, who guard the ruins, come to stop him. If you lose, the way will not open."
+        ],
+        "defeat": [
+          "The three sisters block Ran'jit together, and he beats them down one by one. You rush in, and before you can see his movement you are lying on the stone floor. Y'shtola has used up her strength on the way and leans against the wall, unable to stand.",
+          "The place that starts the machine is at the far end of the hall. Strange patterns are carved on the stone slabs between. The officer takes one step toward it, the slab under his foot sinks, and an arrow shoots from the wall and knocks off his hat. “Fool,” Ran'jit says. “Let her go first.” The officer pulls you up and pushes you onto the first slab. Green smoke sprays in your face, and you cough and fall to the ground. “This one is poisonous,” the officer says, and writes it down with a pen.",
+          "The second slab springs up and throws you into the air, and you fall back down. “This one bounces,” the officer says. The third slab sends you away somewhere. A long time later, soldiers carry you back from the great doorway of the pyramid. Ran'jit has waited a long time and tells the officer to hurry. The fourth slab does nothing. The officer is not sure and tells you to jump on it three times. By the twentieth slab, three arrows are stuck in your armor, your face is smoked green and your hair is full of sand. Ran'jit steps on the slabs you have tested, crosses the hall, and not a speck of dust gets on his shoes. He has the officer destroy the machine, then points the way back. “She goes first,” he says."
+        ],
+        "title": "Let Her Go First",
+        "reason": "Ran'jit used you to test the trapped floor, one slab after another"
+      },
+      "ja": {
+        "background": [
+          "あなたは第一世界に召喚された英雄で、大森林で隠れている大きな罪喰いを探している。森には古代のピラミッドがあり、その底にある仕掛けを動かさないと、先への道は開かない。ピラミッドの中は罠だらけだ。あなたとヤ・シュトラは毒の霧と転がる岩をかわし、底にたどり着く。そのとき、ユールモアのランジート将軍が、一人の将校を連れて追いついてくる。彼はとても年を取っているが、武芸は優れていて、主人のためにあなたに復讐しようとしている。遺跡を守る三姉妹、アルメ、ウィメ、シャイメが、彼を止めに駆けつける。負ければ、道は開かない。"
+        ],
+        "defeat": [
+          "三姉妹は力を合わせてランジートを止めるが、一人ずつ倒される。あなたは飛びこむが、彼の動きを見る前に、石の床に倒れている。ヤ・シュトラは道中で力を使い果たし、壁にもたれて立ち上がれない。",
+          "仕掛けを動かす場所は、広間の反対側にある。間にある石の板には、奇妙な模様が刻まれている。将校がそちらへ一歩踏み出すと、足元の板が沈み、壁から矢が飛んできて、彼の帽子を撃ち落とす。「愚か者め」とランジートは言う。「あの女に先に行かせろ」。将校はあなたを引き起こし、最初の板に押し出す。緑の煙があなたの顔に吹きつけ、あなたは咳をして座りこむ。「この板は毒だ」と将校は言い、ペンで書き留める。",
+          "二枚目の板は上にはね上がり、あなたを空中に飛ばして、また落とす。「この板ははねる」と将校が言う。三枚目の板は、あなたをどこかへ転送する。ずいぶん後になって、兵士たちがピラミッドの大きな入り口からあなたを担いで戻す。ランジートはひどく待たされて、将校をせかす。四枚目の板は何も起こらない。将校は不安で、その上で三回跳べとあなたに言う。二十枚目まで調べるころには、あなたの鎧には矢が三本刺さり、顔は煙で緑に染まり、髪は砂だらけだ。ランジートはあなたが調べた板を踏んで広間を渡り、靴には埃一つつかない。彼は将校に仕掛けを壊させ、帰り道を指さす。「あの女が先だ」と彼は言う。"
+        ],
+        "title": "あの女が先だ",
+        "reason": "ランジートに前へ押し出され、床の罠を一枚ずつ試す道具にされた"
+      },
+      "de": {
+        "background": [
+          "Du bist eine Heldin, die in die Erste Welt gerufen wurde, und suchst im großen Wald nach einem versteckten großen Sündenvertilger. Im Wald steht eine uralte Pyramide, und der Weg nach vorn öffnet sich erst, wenn du die Mechanik am Fuß der Pyramide in Gang setzt. In der Pyramide gibt es überall Fallen. Du entkommst mit Y'shtola dem Giftnebel und den rollenden Steinen und erreichst den Grund. Da holt dich General Ran'jit von Eulmore mit einem Offizier ein. Er ist sehr alt und ein großer Kämpfer, und er will sich im Namen seines Herrn an dir rächen. Die drei Schwestern Almet, Uimet und Cymet, die die Ruinen bewachen, eilen herbei, um ihn aufzuhalten. Wenn du verlierst, öffnet sich der Weg nicht."
+        ],
+        "defeat": [
+          "Die drei Schwestern stellen sich Ran'jit gemeinsam entgegen, und er schlägt sie eine nach der anderen nieder. Du stürmst vor, und bevor du seine Bewegung siehst, liegst du auf dem Steinboden. Y'shtola hat unterwegs all ihre Kraft verbraucht und lehnt an der Wand, ohne aufstehen zu können.",
+          "Die Stelle, die die Mechanik in Gang setzt, liegt am anderen Ende der Halle. Auf den Steinplatten dazwischen sind seltsame Muster eingeritzt. Der Offizier macht einen Schritt darauf zu, die Platte unter seinem Fuß sinkt ab, aus der Wand schießt ein Pfeil und schlägt ihm den Hut vom Kopf. „Dummkopf“, sagt Ran'jit. „Lass sie zuerst gehen.“ Der Offizier zieht dich hoch und schiebt dich auf die erste Platte. Grüner Rauch spritzt dir ins Gesicht, du hustest und sackst zusammen. „Diese hier ist giftig“, sagt der Offizier und notiert es mit einem Stift.",
+          "Die zweite Platte schnellt nach oben und schleudert dich in die Luft, und du fällst wieder herunter. „Diese hier springt“, sagt der Offizier. Die dritte Platte versetzt dich irgendwohin. Erst nach langer Zeit tragen Soldaten dich vom großen Tor der Pyramide zurück. Ran'jit hat lange gewartet und drängt den Offizier, sich zu beeilen. Die vierte Platte tut gar nichts. Der Offizier traut ihr nicht und befiehlt dir, dreimal darauf zu springen. Bei der zwanzigsten Platte stecken drei Pfeile in deiner Rüstung, dein Gesicht ist vom Rauch grün gefärbt, und dein Haar ist voller Sand. Ran'jit tritt auf die Platten, die du getestet hast, geht durch die Halle, und auf seinen Schuhen liegt kein Staubkorn. Er lässt den Offizier die Mechanik zerstören und zeigt dann auf den Rückweg. „Sie geht zuerst“, sagt er."
+        ],
+        "title": "Lass sie zuerst gehen",
+        "reason": "Ran'jit testet mit dir die Fallen im Boden, Platte für Platte"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une héroïne invoquée dans le Premier Monde, et vous cherchez dans la grande forêt un grand purgateur caché. Dans la forêt se dresse une pyramide ancienne, et la route ne s'ouvre que si l'on actionne le mécanisme tout en bas. La pyramide est pleine de pièges. Vous traversez avec Y'shtola le brouillard empoisonné et les rochers qui roulent, et vous arrivez au fond. C'est alors que le général Ran'jit d'Eulmore vous rattrape, avec un officier. Il est très vieux et très habile aux armes, et il veut se venger de vous au nom de son maître. Les trois sœurs Almet, Uimet et Cymet, qui gardent les ruines, accourent pour l'arrêter. Si vous perdez, la route ne s'ouvrira pas."
+        ],
+        "defeat": [
+          "Les trois sœurs barrent la route à Ran'jit ensemble, et il les abat l'une après l'autre. Vous vous précipitez, et avant d'avoir vu son geste, vous êtes allongée sur le sol de pierre. Y'shtola a épuisé ses forces en chemin et s'adosse au mur, incapable de se relever.",
+          "L'endroit qui actionne le mécanisme est à l'autre bout de la salle. Des motifs étranges sont gravés sur les dalles entre les deux. L'officier fait un pas dans cette direction, la dalle sous son pied s'enfonce, une flèche jaillit du mur et lui arrache son chapeau. « Imbécile, dit Ran'jit. Qu'elle passe la première. » L'officier vous relève et vous pousse sur la première dalle. Une fumée verte vous gicle au visage, et vous toussez en vous effondrant. « Celle-ci est empoisonnée », dit l'officier, et il le note avec un stylo.",
+          "La deuxième dalle se soulève d'un coup, vous projette en l'air, et vous retombez. « Celle-ci rebondit », dit l'officier. La troisième dalle vous téléporte ailleurs. Longtemps après, des soldats vous ramènent en vous portant depuis la grande porte de la pyramide. Ran'jit a attendu longtemps et presse l'officier d'aller plus vite. La quatrième dalle ne fait rien. L'officier se méfie et vous ordonne de sauter dessus trois fois. À la vingtième dalle, trois flèches sont plantées dans votre armure, votre visage est verdi par la fumée et vos cheveux sont pleins de sable. Ran'jit marche sur les dalles que vous avez essayées, traverse la salle, et pas un grain de poussière ne se pose sur ses chaussures. Il fait détruire le mécanisme par l'officier, puis montre le chemin du retour. « Elle passe la première », dit-il."
+        ],
+        "title": "Qu'elle passe la première",
+        "reason": "Ran'jit essaie avec vous les pièges du sol, dalle après dalle"
+      },
+      "zh": {
+        "background": [
+          "你是被召唤到第一世界的英雄，正在大森林里找一只藏起来的大食罪灵。森林里有一座古代的金字塔，启动塔底的机关，才能打开前面的路。金字塔里到处是陷阱。你和雅·修特拉躲过毒雾和滚石，走到了塔底。这时候，游末邦的兰吉特将军带着一个军官追了上来。他年纪很大，武艺很高，要替他的主人报复你。守护遗迹的三姐妹奥梅、维梅和夏梅赶来拦他。你要是输了，路就打不开了。"
+        ],
+        "defeat": [
+          "三姐妹一起拦住兰吉特，被他一个个打倒了。你冲上去，还没有看清他的动作，就倒在了石头地板上。雅·修特拉一路上用完了力气，靠在墙边站不起来。",
+          "启动机关的地方在大厅另一头，中间的石板上刻着奇怪的花纹。军官朝那边走了一步，脚下的石板往下一沉，墙里射出一支箭，打飞了他的帽子。“蠢货，”兰吉特说，“让她先走。”军官把你拖起来，推到第一块石板上。一股绿烟喷在你脸上，你咳嗽着坐倒了。“这块有毒，”军官说，拿笔记了下来。",
+          "第二块石板往上一弹，把你弹到半空，又摔了下来。“这块会弹，”军官说。第三块把你传送走了。过了很久，士兵们才从金字塔的大门口把你抬回来。兰吉特等得很不耐烦，叫军官快一点。第四块石板一点反应也没有，军官不放心，叫你在上面跳三下。试到第二十块，你的铠甲上插着三支箭，脸被烟熏绿了，头发里全是沙子。兰吉特踩着你试过的石板，走过了大厅，鞋上一点灰也没有。他叫军官毁掉了机关，然后指了指回去的路。“她先走，”他说。"
+        ],
+        "title": "让她先走",
+        "reason": "兰吉特把你推在前面，用你一块一块地试地板上的陷阱"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488686
+    ],
+    "note": "5038-M A Sleep Disturbed; Warrior of Light in the First; sealed tomb in the Qitana Ravel; the guardian huaca with three lesser huaca; allies Y'shtola, Almet, Uimet, Cymet; core: the riddle-loving guardian makes riddles whose answer is always her",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and in the First you are facing a very powerful enemy. You and the scholar Y'shtola want to find knowledge about him in an ancient ruin. The three sisters Almet, Uimet and Cymet, who guard the great forest, have found a ruin that nobody has entered. They lead you to the door at the very back. Uimet picks up an owl statue, and the huaca that guards the tomb wakes. It loves riddles and wants to test whether you are worthy to enter. If you lose, the door will not open, and you will not get the knowledge inside."
+        ],
+        "defeat": [
+          "The huaca releases poison fog and calls up several small monsters. Y'shtola and the three sisters are busy with them. You rush alone at the huaca, and with one palm it slaps you into the corner of the wall. Your weapon flies away, and you sit on the ground, unable to stand.",
+          "“You fail the test of strength,” the huaca says. “Now the test of mind. And the test of your friends.” It surrounds you with a ring of stone spikes. “Wearing armor, but cannot stand. Carrying a weapon, but cannot hit. What is it?” Almet looks at you, then at Y'shtola, and nobody speaks. “If you cannot answer, she cannot come out,” the huaca says. “... It is her,” Cymet says quietly. “Louder,” the huaca says.",
+          "The second riddle is: “At the door she said she would protect everyone. Now she sits in the corner and waits for everyone to protect her.” Uimet says it is you. The third riddle is: “First to rush in, first to fall.” Y'shtola closes her eyes and says your name. The huaca grows happier with every riddle. It speaks of your crooked helmet, and of the cry you made when you fell, and the answer to every riddle is you. You try to cut in, but it says the answer is not allowed to speak. By the thirtieth, Cymet answers loudly with a red face, “It is her!” “All correct,” the huaca says. “Your friends are very clever. But the answer is too weak, so the door still cannot open.” It pulls back its spikes and drives all five of you out of the ruin."
+        ],
+        "title": "The Answer Is You",
+        "reason": "A huaca tells thirty riddles that mock you, and each answer is your name"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、第一世界で非常に強い敵と向き合っている。あなたと学者のヤ・シュトラは、古代の遺跡から彼についての知識を探したい。大森林を守る三姉妹、アルメ、ウィメ、シャイメが、まだだれも入ったことのない遺跡を見つけ、あなたたちを一番奥の扉の前へ連れてくる。ウィメがフクロウの像を手に取ると、墓を守るフアガスが目を覚ます。フアガスはなぞなぞが好きで、あなたたちに入る資格があるかを試そうとする。負ければ、扉は開かず、中の知識も手に入らない。"
+        ],
+        "defeat": [
+          "フアガスは毒の霧を放ち、小さな魔物を何体か呼び出す。ヤ・シュトラと三姉妹はその相手で手いっぱいだ。あなたは一人でフアガスの前へ飛び出すが、手のひらの一撃で壁の隅まで叩きつけられる。武器は飛んでいき、あなたは地面に座りこんだまま、立ち上がれない。",
+          "「力の試験は不合格だ」とフアガスは言う。「次は頭の試験だ。おまえの友人たちの頭のな」。フアガスは石のとげの輪で、あなたを囲む。「鎧を着ているのに、しっかり立てない。武器を持っているのに、当てられない。これはだれだ？」アルメはあなたを見て、次にヤ・シュトラを見るが、だれも口を開かない。「答えられなければ、その女は出られないぞ」とフアガスは言う。「……その人です」とシャイメが小声で言う。「もっと大きな声で」とフアガスは言う。",
+          "二つ目のなぞなぞはこうだ。「扉の前では、みんなを守ると言った。今は隅に座り、みんなに守られるのを待っている」。ウィメは、あなただと答える。三つ目のなぞなぞはこうだ。「先頭に立って飛び出し、先頭に立って倒れた」。ヤ・シュトラは目を閉じ、あなたの名前を言う。フアガスはなぞなぞを出すたびに楽しそうになる。あなたの曲がった兜のこと、あなたが倒れたときに上げた声のこと、どのなぞなぞの答えもあなただ。あなたが口をはさもうとすると、答えはしゃべってはいけないと言う。三十個目で、シャイメは顔を赤くして大声で答える。「その人です！」「全問正解だ」とフアガスは言う。「おまえの友人たちはとても賢い。だが、答えが弱すぎる。だから扉はやはり開かない」。フアガスはとげを引っこめ、五人全員を遺跡から追い出す。"
+        ],
+        "title": "答えはあなた",
+        "reason": "フアガスのなぞなぞは三十個ともあなたを笑うもので、答えは全部あなた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und stehst in der Ersten Welt einem sehr mächtigen Feind gegenüber. Du und die Gelehrte Y'shtola wollt in einer uralten Ruine Wissen über ihn finden. Die drei Schwestern Almet, Uimet und Cymet, die den großen Wald beschützen, haben eine Ruine entdeckt, die noch nie jemand betreten hat, und führen euch zur Tür ganz hinten. Uimet nimmt eine Eulenstatue in die Hand, und die Huaca, die die Gruft bewacht, erwacht. Sie liebt Rätsel und will prüfen, ob ihr würdig seid einzutreten. Wenn du verlierst, öffnet sich die Tür nicht, und du bekommst das Wissen dahinter nicht."
+        ],
+        "defeat": [
+          "Die Huaca lässt Giftnebel aufsteigen und ruft einige kleine Monster herbei. Y'shtola und die drei Schwestern sind mit ihnen beschäftigt. Du stürmst allein auf die Huaca zu, und sie schleudert dich mit einem Schlag in die Ecke an der Wand. Deine Waffe fliegt davon, und du sitzt am Boden und kannst nicht aufstehen.",
+          "„Die Prüfung der Kraft ist nicht bestanden“, sagt die Huaca. „Nun die Prüfung des Verstandes. Und die deiner Freunde.“ Sie umgibt dich mit einem Ring aus Steinstacheln. „Sie trägt eine Rüstung und steht doch nicht fest. Sie trägt eine Waffe und trifft doch nicht. Wer ist das?“ Almet sieht dich an, dann Y'shtola, und niemand spricht. „Wenn ihr es nicht erratet, kommt sie nicht heraus“, sagt die Huaca. „... Sie ist es“, sagt Cymet leise. „Lauter“, sagt die Huaca.",
+          "Das zweite Rätsel lautet: „Am Tor sagte sie, sie werde alle beschützen. Jetzt sitzt sie in der Ecke und wartet, dass alle sie beschützen.“ Uimet sagt, du seist es. Das dritte Rätsel lautet: „Als Erste stürmte sie vor, als Erste fiel sie um.“ Y'shtola schließt die Augen und spricht deinen Namen aus. Die Huaca freut sich mit jedem Rätsel mehr. Sie spricht von deinem schiefen Helm und von dem Schrei, den du beim Sturz ausgestoßen hast, und die Lösung jedes Rätsels bist du. Du willst dazwischenreden, doch sie sagt, die Lösung darf nicht sprechen. Beim dreißigsten Rätsel ruft Cymet mit rotem Kopf: „Sie ist es!“ „Alles richtig“, sagt die Huaca. „Deine Freunde sind sehr klug. Aber die Lösung ist zu schwach, deshalb kann die Tür trotzdem nicht aufgehen.“ Sie zieht ihre Stacheln ein und jagt euch alle fünf aus der Ruine."
+        ],
+        "title": "Die Lösung bist du",
+        "reason": "Eine Huaca stellt dreißig Rätsel über dich; die Lösung bist immer du"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et dans le Premier Monde vous affrontez un ennemi très puissant. Avec l'érudite Y'shtola, vous voulez trouver dans une ruine ancienne un savoir sur lui. Les trois sœurs Almet, Uimet et Cymet, qui protègent la grande forêt, ont découvert une ruine où personne n'est jamais entré, et vous mènent à la porte tout au fond. Uimet prend une statue de chouette, et le huaca qui garde la tombe se réveille. Il aime les devinettes et veut vérifier si vous méritez d'entrer. Si vous perdez, la porte ne s'ouvrira pas, et le savoir qu'elle cache vous échappera."
+        ],
+        "defeat": [
+          "Le huaca lâche un brouillard empoisonné et appelle plusieurs petits monstres. Y'shtola et les trois sœurs sont occupées à les combattre. Vous vous précipitez seule vers le huaca, et d'un coup de paume il vous projette dans un coin du mur. Votre arme s'envole, et vous restez assise par terre, incapable de vous relever.",
+          "« Épreuve de force : échec », dit le huaca. « Maintenant, l'épreuve de l'esprit. Et celle de tes amis. » Il vous entoure d'un cercle de pointes de pierre. « Elle porte une armure et ne tient pas debout. Elle porte une arme et ne touche rien. Qui est-ce ? » Almet vous regarde, puis regarde Y'shtola, et personne ne parle. « Si vous ne trouvez pas, elle ne sortira pas », dit le huaca. « ... C'est elle », dit Cymet à voix basse. « Plus fort », dit le huaca.",
+          "La deuxième devinette est : « À la porte, elle a dit qu'elle protégerait tout le monde. Maintenant, elle est assise dans un coin et attend que tout le monde la protège. » Uimet dit que c'est vous. La troisième est : « La première à foncer, la première à tomber. » Y'shtola ferme les yeux et prononce votre nom. Le huaca est plus content à chaque devinette. Il parle de votre casque de travers, puis du cri que vous avez poussé en tombant, et la réponse de chaque devinette, c'est vous. Vous voulez intervenir, mais il dit que la réponse n'a pas le droit de parler. À la trentième, Cymet répond à haute voix, le visage rouge : « C'est elle ! » « Tout est juste », dit le huaca. « Vos amis sont très intelligents. Mais la réponse est trop faible, alors la porte ne peut toujours pas s'ouvrir. » Il rentre ses pointes et vous chasse tous les cinq hors de la ruine."
+        ],
+        "title": "La réponse, c'est vous",
+        "reason": "Un huaca pose trente devinettes sur vous : la réponse, c'est toujours vous"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在第一世界对付一个很厉害的敌人。你和学者雅·修特拉想从古代遗迹里找到关于他的知识。守护大森林的三姐妹奥梅、维梅和夏梅发现了一处没人进去过的遗迹，带你们来到最里面的门前。维梅拿起一个猫头鹰雕像，守墓的华迦斯就醒了。它喜欢出谜语，要考一考你们有没有资格进去。你要是输了，门不会打开，里面的知识也拿不到了。"
+        ],
+        "defeat": [
+          "华迦斯放出毒雾，又叫来几只小怪物。雅·修特拉和三姐妹忙着对付它们。你一个人冲到华迦斯面前，它一掌把你拍到墙角。你的武器飞了出去，你坐在地上，站不起来。",
+          "“力气的考试不合格，”华迦斯说，“现在考脑子，考你的朋友。”它用一圈石刺把你围在中间。“穿着铠甲，却站不稳；带着武器，却打不中。这是什么？”奥梅看了看你，又看了看雅·修特拉，谁也不说话。“答不出来，她就出不来，”华迦斯说。“……是她，”夏梅小声说。“大声一点，”华迦斯说。",
+          "第二个谜语是：“进门的时候说要保护大家，现在坐在墙角等大家保护。”维梅说是你。第三个谜语是：“第一个冲上去，第一个倒下来。”雅·修特拉闭上眼睛，说出了你的名字。华迦斯越出越高兴。它说到你歪掉的头盔，又说到你摔倒时叫的那一声，每一个谜语的谜底都是你。你想插嘴，它说谜底不许说话。到了第三十个，夏梅红着脸大声回答：“是她！”“全部答对，”华迦斯说，“你的朋友很聪明。可是谜底太弱，门还是不能开。”它收起石刺，把你们五个人都赶出了遗迹。"
+        ],
+        "title": "谜底都是你",
+        "reason": "华迦斯出了三十个谜语笑话你，每一个都要你的朋友答出你的名字"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488690
+    ],
+    "note": "5042-M The Great Ship Vylbrand; Warrior of Light; the Navel; tempered kobolds of the 2nd Order: rocksplitter, pickman, alchemist, roundsman, O'Ghomoro golem; allies Alisaie, Alphinaud, G'raha Tia, Merlwyb; core: kobolds say everything in three words, so she must do each thing three times",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are helping Limsa Lominsa, the seaside nation, make peace with the kobolds. The kobold priest Za Da has had his mind taken over by their god Titan. Admiral Merlwyb of Limsa used a plan to meet him and told her men to bind him with iron chains. Alisaie is using magic to bring him back to his senses, and she must not stop. Angry kobold soldiers rush in wave after wave to kill her. You, Alphinaud and G'raha Tia guard her, and you must not kill the kobolds. If you lose, Za Da will not wake, and the hope of peace will be gone."
+        ],
+        "defeat": [
+          "The O'Ghomoro golem slams a fist into the ground, and you cannot stand steady. An alchemist throws a bottle that explodes beside you. A rocksplitter hits you on the head with the shaft of his pick, and you go down. Your friends are scattered, and Alisaie's magic stops.",
+          "“Knock her down, beat her, bring her down!” the rocksplitter cries happily. Kobolds always say one idea in three words. “Kneel to Lord Titan, go down, bend the knee!” The pickman pushes you down to kneel. “That is kneel,” the roundsman counts. “And where are go down and bend the knee?” They pull you up and push you to kneel two more times.",
+          "“Knock your head, bump your head, bang your head!” the rocksplitter shouts. You knock your head on the ground three times. “Turn, spin, circle!” You turn three times on your knees and get so dizzy that you fall to the ground. The rocksplitter says he has not yet shouted fall. He shouts at once: “Fall, drop, lie down!” You get up and fall once, then lie down once more. The alchemist says that when you lie down your face must be up, and your face was down. They talk it over for a while and tell you to start again from kneeling. “I am tired,” you say. “One,” the roundsman counts. “I am tired, I have no strength, I cannot get up,” you say. They are very pleased and say you have learned to speak. Then they shout again: “Kneel, go down, bend the knee!” Za Da breaks free of the chains and begins to summon Titan. You kneel beside him, with two more to go."
+        ],
+        "title": "Every Order Three Times",
+        "reason": "Kobolds say one idea in three words, and made you do everything three times"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、海辺の国リムサ・ロミンサとコボルド族の和平を手伝っている。コボルド族の司祭ザ・ダは、彼らの神タイタンに心を操られている。リムサの提督メルウィブは、策を使って彼に会い、部下に鉄の鎖で縛らせた。アリゼーは魔法で彼を正気に戻そうとしていて、その間、止めることはできない。怒ったコボルド族の兵士が次々に押し寄せ、彼女を殺そうとする。あなたはアルフィノ、グ・ラハ・ティアとともに彼女のそばを守るが、コボルド族の命を奪ってはならない。負ければ、ザ・ダは目覚めず、和平の望みも消える。"
+        ],
+        "defeat": [
+          "ゴモロ・ゴーレムが拳を地面に叩きつけ、あなたは立っていられなくなる。アルケミストが投げた薬びんが、あなたのそばで爆発する。ロックスプリッターがつるはしの柄であなたの頭を殴り、あなたは倒れる。仲間たちはちりぢりになり、アリゼーの魔法は止まってしまう。",
+          "「倒せ、打ち負かせ、のしてしまえ！」とロックスプリッターが楽しそうに叫ぶ。コボルド族は話すとき、一つの意味を必ず三つの言葉で言う。「タイタンさまにひざまずけ、ひざをつけ、ひれ伏せ！」ピックマンがあなたを押さえつけて、ひざまずかせる。「これは『ひざまずけ』だ」とラウンズマンが数える。「『ひざをつけ』と『ひれ伏せ』はどうした？」彼らはあなたを引き起こし、さらに二回、ひざまずかせる。",
+          "「頭を下げろ、頭をつけろ、額をぶつけろ！」とロックスプリッターが叫ぶ。あなたは三回、額を地面にぶつける。「回れ、巡れ、ぐるぐる回れ！」あなたはひざをついたまま三回まわり、目がまわって地面に倒れる。ロックスプリッターは、まだ「倒れろ」と言っていないと言う。彼はすぐに叫ぶ。「倒れろ、転がれ、寝そべれ！」あなたは起き上がって一回倒れ、もう一回寝そべる。アルケミストは、寝そべるときは顔を上にするものだと言うが、あなたは顔を下にしていた。彼らはしばらく相談して、ひざまずくところからやり直せとあなたに言う。「疲れた」とあなたは言う。「一つ」とラウンズマンが数える。「疲れた、力が出ない、起き上がれない」とあなたは言う。彼らは大満足で、あなたが話せるようになったと言う。それから、また叫ぶ。「ひざまずけ、ひざをつけ、ひれ伏せ！」ザ・ダは鎖を振りほどき、タイタンを呼び出し始める。あなたは彼のそばにひざまずいている。あと二回だ。"
+        ],
+        "title": "一つの命令を三回",
+        "reason": "コボルド族は一つの意味を三つの言葉で言い、あなたにすべてを三回ずつさせた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und hilfst Limsa Lominsa, dem Land am Meer, Frieden mit den Kobolden zu schließen. Der Kobold-Priester Za Da steht unter dem Bann ihres Gottes Titan. Admiral Merlwyb von Limsa hat ihn mit einer List getroffen und ihre Männer angewiesen, ihn mit Eisenketten zu fesseln. Alisaie bringt ihn mit Magie wieder zu Verstand, und sie darf dabei nicht innehalten. Wütende Kobold-Soldaten stürmen in Wellen heran, um sie zu töten. Du, Alphinaud und G'raha Tia schützt sie, und ihr dürft die Kobolde nicht töten. Wenn du verlierst, erwacht Za Da nicht, und die Hoffnung auf Frieden ist dahin."
+        ],
+        "defeat": [
+          "Der Ghomoro-Golem schlägt mit der Faust auf den Boden, und du kannst dich nicht mehr halten. Ein Alchemist wirft eine Flasche, die neben dir explodiert. Ein Felsspalter schlägt dir mit dem Stiel seiner Spitzhacke auf den Kopf, und du gehst zu Boden. Deine Freunde sind auseinandergetrieben, und Alisaies Magie bricht ab.",
+          "„Schlagt sie, besiegt sie, werft sie nieder!“, ruft der Felsspalter fröhlich. Kobolde sagen eine Sache immer mit drei Wörtern. „Kniet vor Titan nieder, geht auf die Knie, beugt das Knie!“ Der Hauer drückt dich zu Boden, sodass du kniest. „Das war ‚kniet nieder‘“, zählt der Laufbursche. „Und wo sind ‚geht auf die Knie‘ und ‚beugt das Knie‘?“ Sie ziehen dich hoch und drücken dich noch zweimal auf die Knie.",
+          "„Kopf runter, Stirn runter, Haupt runter!“, ruft der Felsspalter. Du schlägst dreimal mit der Stirn auf den Boden. „Dreh dich, wende dich, kreise!“ Du drehst dich auf den Knien dreimal im Kreis und wirst so schwindlig, dass du zu Boden fällst. Der Felsspalter sagt, er habe noch nicht „fall um“ gerufen. Er ruft es sofort: „Fall um, leg dich hin, streck dich aus!“ Du stehst auf und fällst einmal um und legst dich noch einmal hin. Der Alchemist sagt, beim Hinlegen müsse das Gesicht nach oben zeigen, und dein Gesicht war unten. Sie beraten sich eine Weile und sagen dir, du sollst noch einmal vom Knien an beginnen. „Ich bin müde“, sagst du. „Eins“, zählt der Laufbursche. „Ich bin müde, ich habe keine Kraft mehr, ich kann nicht aufstehen“, sagst du. Sie sind sehr zufrieden und sagen, du habest sprechen gelernt. Dann rufen sie wieder: „Kniet nieder, geht auf die Knie, beugt das Knie!“ Za Da reißt sich von den Ketten los und beginnt, Titan zu beschwören. Du kniest neben ihm, noch zwei Mal fehlen."
+        ],
+        "title": "Jeder Befehl dreimal",
+        "reason": "Kobolde sagen eine Sache mit drei Wörtern und ließen dich alles dreimal tun"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous aidez Limsa Lominsa, le pays de la mer, à faire la paix avec les Kobolds. Le prêtre kobold Za Da a l'esprit contrôlé par leur dieu Titan. L'amirale Merlwyb de Limsa l'a rencontré par ruse et a ordonné à ses hommes de le lier avec des chaînes de fer. Alisaie utilise la magie pour lui rendre la raison, et elle ne doit pas s'arrêter. Des soldats kobolds en colère se ruent par vagues pour la tuer. Vous, Alphinaud et G'raha Tia la protégez, et vous ne devez pas tuer les Kobolds. Si vous perdez, Za Da ne se réveillera pas, et l'espoir de paix disparaîtra."
+        ],
+        "defeat": [
+          "Le golem d'O'Ghomoro frappe le sol du poing, et vous ne tenez plus debout. Un alchimiste lance une fiole qui explose près de vous. Un perforateur vous frappe à la tête avec le manche de sa pioche, et vous tombez. Vos amis sont dispersés, et la magie d'Alisaie s'arrête.",
+          "« Terrassez-la, battez-la, renversez-la ! » crie le perforateur, ravi. Les Kobolds disent toujours une seule chose avec trois mots. « Mets-toi à genoux devant Titan, agenouille-toi, plie le genou ! » Le piocheur vous plaque au sol à genoux. « Ça, c'est \"mets-toi à genoux\" », compte le livreur. « Et \"agenouille-toi\" et \"plie le genou\" ? » Ils vous relèvent et vous remettent à genoux deux fois de plus.",
+          "« Courbe la tête, baisse le front, cogne le front ! » crie le perforateur. Vous cognez trois fois le front par terre. « Tourne, pivote, vire ! » Vous tournez trois fois sur les genoux et vous avez si mal au cœur que vous tombez par terre. Le perforateur dit qu'il n'a pas encore crié de tomber. Il le crie aussitôt : « Tombe, couche-toi, étends-toi ! » Vous vous relevez pour tomber une fois, puis vous vous couchez encore une fois. L'alchimiste dit que, couchée, il faut avoir le visage vers le haut, et que votre visage était vers le bas. Ils en discutent un moment et vous disent de recommencer depuis l'agenouillement. « Je suis fatiguée », dites-vous. « Un », compte le livreur. « Je suis fatiguée, je n'ai plus de force, je ne peux plus me relever », dites-vous. Ils sont très contents et disent que vous avez appris à parler. Puis ils crient de nouveau : « Mets-toi à genoux, agenouille-toi, plie le genou ! » Za Da se libère des chaînes et commence à invoquer Titan. Vous êtes à genoux près de lui, et il en reste deux."
+        ],
+        "title": "Chaque ordre trois fois",
+        "reason": "Les Kobolds disent tout en trois mots : vous devez tout faire trois fois"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在帮海边的国家利姆萨·罗敏萨和地灵族讲和。地灵族的教士扎鞑被他们的神泰坦控制了心。利姆萨的提督梅尔维布用计见到了他，叫部下用铁链捆住他。阿莉塞正用法术让他清醒过来，中间不能停。愤怒的地灵族士兵一批批冲过来，要杀死她。你和阿尔菲诺、古·拉哈·提亚守在她身边，又不能要地灵族的命。你要是输了，扎鞑醒不过来，讲和也就没有希望了。"
+        ],
+        "defeat": [
+          "哥摩罗巨像一拳砸在地上，震得你站不稳。炼金术士扔来一个药瓶，在你身边炸开。裂岩者用镐柄打在你头上，你倒了下去。伙伴们被冲散了，阿莉塞的法术停了下来。",
+          "“打倒，击败，放倒！”裂岩者高兴地喊。地灵族说话，一个意思总要说成三个词。“向泰坦大人跪下，下跪，屈膝！”采集员按着你跪了下去。“这是跪下，”巡逻员数着，“还有下跪和屈膝呢？”他们把你拉起来，又按着你跪了两次。",
+          "“磕头，叩头，叩首！”裂岩者喊。你磕了三个头。“转圈，绕圈，打转！”你跪着转了三圈，头晕得倒在地上。裂岩者说他还没有喊倒下。他马上喊了：“倒下，躺下，卧倒！”你爬起来倒了一次，又躺了一次。炼金术士说躺下的时候脸要朝上，你脸朝下了。他们商量了一会儿，叫你从跪下重新开始。“我累了，”你说。“一个，”巡逻员数。“我累了，没力气了，起不来了，”你说。他们很满意，说你学会说话了。然后他们又喊：“跪下，下跪，屈膝！”扎鞑挣脱了铁链，开始召唤泰坦。你跪在他旁边，还差两次。"
+        ],
+        "title": "一道命令做三遍",
+        "reason": "地灵族说话一个意思要说三个词，逼你把每件事都做三遍"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488694
+    ],
+    "note": "5046-M Worthy of His Back (friendly spar); Warrior of Light in the distant past; Elpis; Venat; her steed Argos watches; core: Argos will not let the loser ride and carries her across by the collar in his mouth",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. To find the cause of the end of the world, you have traveled to the distant past. In Elpis, a land floating in the sky, you met Venat, who is wise and strong. You want to go to a floating island far away to look for clues, and the only way is to fly there. But Venat's mount, the great beast Argos, will not let strangers ride. Venat suggests that you spar with her so Argos can see what you can do. This is not a fight to the death. If you lose, Argos will not let you ride on its back."
+        ],
+        "defeat": [
+          "You block Venat's first two rounds, and she praises you happily. In the third round, light falls from all sides and your steps fall apart. She pushes you aside lightly with her sword, and you sit down on the grass, your weapon fallen far away among the flowers. “That is enough for today,” she says with a laugh, and pulls you to your feet.",
+          "Argos has been watching the whole time. Venat asks what it thinks. It yawns, turns around and shows you its back. “It says no,” Venat says. “Go and ask it yourself.” You walk around to its front, bow to it and ask it to take you across. It turns away again. You go around to the front again, and it turns again. Venat watches from the side and bends over with laughter.",
+          "You follow it around seven times, and then you sit down on the ground again. Venat speaks for you. She says you traveled a long way and, though you lost, you tried hard. Argos thinks about it, comes over, bites the back of your collar and lifts you up. “It will take you,” Venat says happily. “It just will not let you sit on its back.” She climbs up herself, and Argos leaps into the air. You hang from its mouth, your arms and legs swinging in the wind, and you lose one boot. Venat leans out and tells you which step you got wrong a moment ago, all the way to the island. After landing, Argos opens its mouth and you drop into the grass. “It does not matter,” Venat says. “Tomorrow we will fight again.”"
+        ],
+        "title": "Carried by the Collar",
+        "reason": "You lost the spar, so Argos will not let you ride and carries you along"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。世界が終わる理由を知るために、はるか昔の古代へやって来た。空に浮かぶ大地エルピスで、あなたは賢く強いヴェーネスと出会った。あなたたちは遠くの浮島へ手がかりを探しに行きたいが、行くには飛んでいくしかない。しかし、ヴェーネスの騎獣である大きな獣アルゴスは、見知らぬ人を乗せない。ヴェーネスは、アルゴスにあなたの腕前を見せるために、手合わせしようと言う。命のやり取りではない。負ければ、アルゴスはあなたを背中に乗せてくれない。"
+        ],
+        "defeat": [
+          "あなたはヴェーネスの最初の二回の攻撃を防ぎ、彼女はうれしそうにあなたをほめる。三回目では、光が四方から降り注ぎ、あなたの足運びが乱れる。彼女が剣で軽くはらうと、あなたは草の上に座りこみ、武器は遠くの花の中に落ちる。「今日はここまでにしましょう」と彼女は笑って言い、あなたを引き起こす。",
+          "アルゴスはずっとそばで見ている。ヴェーネスがどう思うかと尋ねると、アルゴスはあくびをして、後ろを向き、あなたに背中を見せる。「だめだって」とヴェーネスは言う。「自分で頼んでみて」。あなたはアルゴスの前に回り、おじぎをして、連れていってほしいと頼む。アルゴスはまた向こうを向く。あなたがまた前に回ると、アルゴスはまた向きを変える。ヴェーネスはそばで見ていて、お腹を抱えて笑う。",
+          "あなたはアルゴスを追って七周し、また地面に座りこむ。ヴェーネスは、あなたのために取りなす。あなたは遠くから来て、負けはしたけれど、がんばったのだと。アルゴスは少し考え、近づいてきて、あなたの襟の後ろをくわえ、持ち上げる。「連れていってくれるって」とヴェーネスはうれしそうに言う。「ただ、背中には乗せないみたい」。彼女は自分で背中に乗り、アルゴスは空へ跳び上がる。あなたはアルゴスの口からぶら下がり、手足が風に揺れ、ブーツを片方落とす。ヴェーネスは身を乗り出して、さっきどの一歩を間違えたのかを、島に着くまで教えてくれる。着地すると、アルゴスは口を開け、あなたは草の中に落ちる。「気にしないで」とヴェーネスは言う。「明日、もう一度やりましょう」。"
+        ],
+        "title": "襟をくわえて運ばれた",
+        "reason": "手合わせに負けて、アルゴスは背中に乗せてくれず、襟をくわえて飛んだ"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Um den Grund für das Ende der Welt zu finden, bist du in die ferne Vergangenheit gereist. In Elpis, einem Land, das am Himmel schwebt, hast du Venat kennengelernt, die klug und stark ist. Ihr wollt zu einer weit entfernten schwebenden Insel, um Hinweise zu suchen, und dorthin kommt man nur fliegend. Aber Venats Reittier, das große Tier Argos, lässt keine Fremden aufsitzen. Venat schlägt vor, dass du dich mit ihr misst, damit Argos sieht, was du kannst. Es ist kein Kampf auf Leben und Tod. Wenn du verlierst, lässt Argos dich nicht auf seinen Rücken."
+        ],
+        "defeat": [
+          "Du wehrst Venats ersten beiden Angriffe ab, und sie lobt dich fröhlich. In der dritten Runde fällt das Licht von allen Seiten herab, und dein Schritt gerät durcheinander. Sie schiebt dich mit einer leichten Bewegung ihres Schwertes beiseite, und du sitzt im Gras, die Waffe weit weg in den Blumen. „Das reicht für heute“, sagt sie lachend und zieht dich auf die Füße.",
+          "Argos hat die ganze Zeit zugesehen. Venat fragt es, was es davon hält. Es gähnt, dreht sich um und zeigt dir den Rücken. „Es sagt nein“, sagt Venat. „Geh und bitte es selbst.“ Du gehst um es herum, verneigst dich vor ihm und bittest es, dich hinüberzubringen. Es dreht sich wieder weg. Du gehst wieder nach vorn, und es dreht sich wieder. Venat sieht daneben zu und krümmt sich vor Lachen.",
+          "Du läufst siebenmal mit ihm im Kreis und sitzt dann wieder am Boden. Venat spricht für dich. Sie sagt, du hättest einen weiten Weg hinter dir, und auch wenn du verloren hast, hättest du dich sehr bemüht. Argos denkt nach, kommt herüber, beißt dich hinten am Kragen und hebt dich hoch. „Es nimmt dich mit“, sagt Venat fröhlich. „Es lässt dich nur nicht auf seinem Rücken sitzen.“ Sie steigt selbst auf, und Argos springt in die Luft. Du hängst an seinem Maul, Arme und Beine schwingen im Wind, und du verlierst einen Stiefel. Venat beugt sich herab und erklärt dir, bei welchem Schritt du vorhin einen Fehler gemacht hast, den ganzen Weg bis zur Insel. Nach der Landung öffnet Argos das Maul, und du fällst ins Gras. „Macht nichts“, sagt Venat. „Morgen kämpfen wir noch einmal.“"
+        ],
+        "title": "Am Kragen getragen",
+        "reason": "Nach der Niederlage trägt Argos dich am Kragen, statt dich reiten zu lassen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. Pour comprendre la cause de la fin du monde, vous avez voyagé dans un passé très lointain. À Elpis, une terre qui flotte dans le ciel, vous avez rencontré Venat, qui est sage et forte. Vous voulez aller sur une île flottante lointaine chercher des indices, et il n'y a qu'un moyen : y voler. Mais la monture de Venat, la grande bête Argos, ne laisse pas les inconnus monter. Venat propose que vous vous battiez contre elle, pour qu'Argos voie ce dont vous êtes capable. Ce n'est pas un combat à mort. Si vous perdez, Argos ne vous laissera pas monter sur son dos."
+        ],
+        "defeat": [
+          "Vous parez les deux premières attaques de Venat, et elle vous félicite avec joie. À la troisième, la lumière tombe de tous côtés et vos pas se brouillent. D'un petit coup d'épée, elle vous écarte, et vous voilà assise dans l'herbe, votre arme tombée au loin dans les fleurs. « On arrête là pour aujourd'hui », dit-elle en riant, et elle vous aide à vous relever.",
+          "Argos regarde depuis le début. Venat lui demande ce qu'il en pense. Il bâille, se retourne et vous montre son dos. « Il dit non, dit Venat. Va le lui demander toi-même. » Vous le contournez, vous inclinez devant lui et lui demandez de vous emmener. Il se détourne encore. Vous repassez devant lui, et il se retourne encore. Venat regarde à côté, pliée en deux de rire.",
+          "Vous le suivez en tournant sept fois, puis vous vous asseyez de nouveau par terre. Venat plaide pour vous. Elle dit que vous avez fait un long chemin, et que, même si vous avez perdu, vous avez fait de gros efforts. Argos réfléchit, s'approche, vous attrape par le col avec les dents, par-derrière, et vous soulève. « Il accepte de t'emmener, dit Venat, ravie. Mais pas sur son dos. » Elle monte elle-même, et Argos bondit dans les airs. Vous pendez à sa gueule, bras et jambes ballants dans le vent, et vous perdez une botte. Venat se penche et vous explique quel pas vous avez raté tout à l'heure, jusqu'à l'île. À l'atterrissage, Argos ouvre la gueule, et vous tombez dans l'herbe. « Ce n'est pas grave, dit Venat. Demain, on recommence. »"
+        ],
+        "title": "Portée par le col",
+        "reason": "Vous avez perdu : Argos vous porte par le col au lieu de vous laisser monter"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士。为了弄清世界末日的原因，你来到了遥远的古代。你在一片浮在天上的土地厄尔庇斯认识了维涅斯，她又聪明又强。你们要去远处的一座浮岛找线索，只有飞过去才行。可是维涅斯的坐骑，大兽阿尔戈斯，不肯让陌生人骑。维涅斯提议你和她比一场，让阿尔戈斯看看你的本事。这不是拼命。你要是输了，阿尔戈斯就不会让你骑到它背上。"
+        ],
+        "defeat": [
+          "你挡住了维涅斯的前两轮进攻，她高兴地夸了你。到了第三轮，光从四面八方落下来，你的脚步乱了。她用剑轻轻一拨，你坐在了草地上，武器掉在远处的花丛里。“今天就到这里，”她笑着说，拉你站起来。",
+          "阿尔戈斯一直在旁边看着。维涅斯问它觉得怎么样。它打了个哈欠，转过身去，背对着你。“它说不行，”维涅斯说，“你自己去求求它吧。”你绕到它面前，向它鞠躬，请它带你过去。它又转过身去。你再绕到前面，它再转。维涅斯在一旁看着，笑得弯下了腰。",
+          "你跟着它转了七圈，又坐到了地上。维涅斯替你说情，说你赶了很远的路，虽然输了，可是很努力。阿尔戈斯想了想，走过来咬住你的后领，把你叼了起来。“它肯带你了，”维涅斯高兴地说，“只是不让你坐在背上。”她自己骑了上去，阿尔戈斯跳进了空中。你挂在它嘴边，手脚在风里晃来晃去，掉了一只靴子。维涅斯探出头来，给你讲你刚才哪一步走错了，一直讲到那座岛上。落地以后，阿尔戈斯一张嘴，你掉进了草里。“没关系，”维涅斯说，“明天我们再比一场。”"
+        ],
+        "title": "只肯叼着你",
+        "reason": "你比武输了，坐骑阿尔戈斯不让你骑，叼着你的后领飞过去"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488695
+    ],
+    "note": "5047-M Endwalker; Warrior of Light alone at the edge of the universe, after the Endsinger; Zenos viator Galvus; core: Zenos closes his hand round hers and strikes himself with her weapon, each time too weak for him",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light. At the end of the universe you stopped the end of the world. You have already sent your friends back to the ship, and now you alone remain in the darkness, covered in wounds. Zenos viator Galvus, crown prince of the Empire, has come for you. He does not care what happens to the world and only wants a good fight with you. A moment ago he even helped you, and now he wants a final fight. He says you may walk away, but you want to settle this with him here. If you lose, you will never return to your friends."
+        ],
+        "defeat": [
+          "You fight for a long time until neither of you can stand steady. Zenos laughs out loud and tells you to give all your strength. One of his blows cracks your breastplate, and another hits your leg. You fall on your back and cannot get up.",
+          "“It cannot end yet,” Zenos says. “I have not had enough.” Your fingers will not move. He kneels beside you, presses the weapon into your hand, wraps his own hand around yours and grips tight. Then he raises your hand and strikes his own chest with your weapon. The weapon hits his armor and rings once. “Too light,” he says.",
+          "He strikes again, and again it is too light. He asks if you hate him. He speaks of the people he killed and of what he took from your hands, and with each one he raises your hand and strikes himself. “Harder,” he says. Your arm is limp and has no strength. Your eyes are about to close, and he pats your face and tells you to look at him, and strikes again. At the end, there is not one new mark on his armor. “So this is all the strength you have,” he says. He lets go, and your hand falls to the ground and the weapon rolls aside. He sits beside you, and the smile is gone from his face. After a while, he takes your hand again and tries once more. There is only darkness all around, and no one comes to take you back."
+        ],
+        "title": "Too Light",
+        "reason": "Zenos strikes himself with your weapon in your hand; every blow is too light"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士だ。宇宙の果てで、あなたは世界の終わりを止めた。仲間たちはもう船に戻し、いま暗闇に残っているのはあなた一人で、体は傷だらけだ。帝国の皇太子ゼノス・ヴェトル・ガルヴァスが、あなたを探しに来た。彼は世界がどうなろうと気にせず、ただあなたと思いきり戦いたい。さっきは彼があなたを助けたが、今は最後の戦いを望んでいる。彼はあなたに立ち去ってもいいと言うが、あなたはここで彼と決着をつけたい。負ければ、もう二度と仲間のもとへは帰れない。"
+        ],
+        "defeat": [
+          "あなたたちは長く戦い、二人とも足元がふらつく。ゼノスは大声で笑い、力をすべて出せとあなたに言う。彼の一撃があなたの胸当てを割り、次の一撃があなたの脚に当たる。あなたは仰向けに倒れ、起き上がれない。",
+          "「まだ終わらせるな」とゼノスは言う。「まだ足りん」。あなたの指は動かない。彼はあなたのそばにひざをつき、あなたの手に武器を押しこみ、自分の手であなたの手を包んで握らせる。それから、あなたの手を持ち上げ、あなたの武器で自分の胸を打つ。武器は彼の鎧に当たって、一度、音を立てる。「軽い」と彼は言う。",
+          "彼はもう一度打つが、やはり軽い。彼は、自分を憎んでいるかとあなたに尋ねる。彼が殺した人々のこと、あなたの手から奪ったもののことを話し、一つ話すたびに、あなたの手を持ち上げて自分を打つ。「もっと強く」と彼は言う。あなたの腕はぐったりして、力がない。あなたのまぶたが閉じかけると、彼はあなたの頬を叩き、自分を見ろと言って、また打つ。最後まで、彼の鎧には新しい傷が一つもつかない。「おまえの力は、これだけか」と彼は言う。彼が手を放すと、あなたの手は地面に落ち、武器は横に転がる。彼はあなたのそばに座り、顔から笑みが消えている。しばらくして、彼はまたあなたの手を握り、もう一度試す。周りは暗闇だけで、あなたを連れ帰りに来る者はいない。"
+        ],
+        "title": "軽い",
+        "reason": "ゼノスはあなたの手を握り、あなたの武器で自分を打って、毎回軽すぎると言った"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts. Am Rand des Universums hast du das Ende der Welt verhindert. Deine Freunde hast du schon zum Schiff zurückgeschickt, und nun bist du allein in der Dunkelheit, voller Wunden. Der Kronprinz des Kaiserreichs, Zenos viator Galvus, ist gekommen, um dich zu finden. Ihm ist gleichgültig, was aus der Welt wird, er will nur einen guten Kampf mit dir. Eben noch hat er dir sogar geholfen, und jetzt will er den letzten Kampf. Er sagt, du dürftest gehen, aber du willst es hier mit ihm zu Ende bringen. Wenn du verlierst, kehrst du nie mehr zu deinen Freunden zurück."
+        ],
+        "defeat": [
+          "Ihr kämpft lange, bis keiner von euch mehr sicher steht. Zenos lacht laut und sagt, du sollst all deine Kraft aufbringen. Einer seiner Schläge bricht deinen Brustpanzer, ein weiterer trifft dein Bein. Du fällst auf den Rücken und kannst nicht mehr aufstehen.",
+          "„Es kann noch nicht vorbei sein“, sagt Zenos. „Ich habe noch nicht genug.“ Deine Finger rühren sich nicht. Er kniet sich neben dich, drückt dir die Waffe in die Hand, legt seine Hand um deine und drückt fest zu. Dann hebt er deine Hand und schlägt mit deiner Waffe gegen seine eigene Brust. Die Waffe trifft seine Rüstung und klingt einmal auf. „Zu leicht“, sagt er.",
+          "Er schlägt noch einmal, und wieder ist es zu leicht. Er fragt, ob du ihn hasst. Er spricht von den Menschen, die er getötet hat, und von dem, was er dir genommen hat, und bei jedem hebt er deine Hand und schlägt sich selbst. „Fester“, sagt er. Dein Arm ist schlaff und ohne Kraft. Deine Augen wollen sich schließen, da klopft er dir auf die Wange, sagt, du sollst ihn ansehen, und schlägt wieder. Am Ende ist auf seiner Rüstung nicht eine einzige neue Spur. „Das ist also alles, was du an Kraft hast“, sagt er. Er lässt los, deine Hand fällt zu Boden, und die Waffe rollt zur Seite. Er setzt sich neben dich, und das Lächeln ist aus seinem Gesicht verschwunden. Nach einer Weile nimmt er deine Hand wieder und versucht es noch einmal. Ringsum ist nur Dunkelheit, und niemand kommt, um dich zurückzubringen."
+        ],
+        "title": "Zu leicht",
+        "reason": "Zenos führt deine Hand und schlägt sich selbst; jeder Schlag ist zu leicht"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière. À l'extrémité de l'univers, vous avez empêché la fin du monde. Vous avez déjà renvoyé vos amis vers le vaisseau, et maintenant vous êtes seule dans l'obscurité, couverte de blessures. Zenos viator Galvus, le prince héritier de l'Empire, est venu vous chercher. Il se moque de ce que deviendra le monde et veut seulement un beau combat avec vous. Tout à l'heure, il vous a même aidée, et maintenant il veut un dernier combat. Il dit que vous pouvez partir, mais vous voulez régler cela avec lui, ici. Si vous perdez, vous ne reviendrez jamais auprès de vos amis."
+        ],
+        "defeat": [
+          "Vous vous battez longtemps, jusqu'à ce que ni l'un ni l'autre ne tienne plus debout. Zenos rit à voix haute et vous dit de donner toute votre force. L'un de ses coups fend votre cuirasse, un autre vous frappe à la jambe. Vous tombez sur le dos et ne pouvez plus vous relever.",
+          "« Cela ne peut pas encore finir, dit Zenos. Je n'en ai pas eu assez. » Vos doigts ne bougent pas. Il s'agenouille près de vous, vous met l'arme dans la main, referme sa propre main sur la vôtre et serre. Puis il lève votre main et se frappe la poitrine avec votre arme. L'arme heurte son armure et résonne une fois. « Trop léger », dit-il.",
+          "Il frappe encore, et c'est encore trop léger. Il demande si vous le haïssez. Il parle des gens qu'il a tués et de ce qu'il vous a pris, et à chaque fois, il lève votre main et se frappe. « Plus fort », dit-il. Votre bras est mou et sans force. Vos yeux vont se fermer, alors il vous tapote la joue, vous dit de le regarder, et frappe encore. À la fin, il n'y a pas une seule marque neuve sur son armure. « Voilà donc toute la force que tu as », dit-il. Il vous lâche, votre main tombe par terre et l'arme roule de côté. Il s'assoit près de vous, et son sourire a disparu. Après un moment, il reprend votre main et essaie encore une fois. Tout autour, il n'y a que l'obscurité, et personne ne vient vous ramener."
+        ],
+        "title": "Trop léger",
+        "reason": "Zenos guide votre main et se frappe ; chaque coup est trop léger pour lui"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士。你在宇宙的尽头阻止了世界末日。你已经把伙伴们送回了飞船，现在只有你一个人留在黑暗里，身上都是伤。帝国的皇太子芝诺斯来找你了。他不在乎世界会怎么样，只想和你痛快地打一场。刚才他还帮过你，现在他要和你打最后一战。他说你可以走开，可是你想在这里跟他做个了断。你要是输了，就再也回不到伙伴们身边了。"
+        ],
+        "defeat": [
+          "你们打了很久，两个人都站不稳了。芝诺斯大声笑着，叫你把力气全部拿出来。他的一击打裂了你的胸甲，又一击打在你的腿上。你仰面倒下，爬不起来了。",
+          "“还不能结束，”芝诺斯说，“我还没有打够。”你的手指动不了。他在你身边跪下来，把武器塞进你手里，用自己的手包住你的手，握紧。然后他举起你的手，用你的武器朝自己的胸口打了一下。武器碰在他的铠甲上，响了一声。“太轻了，”他说。",
+          "他又打了一下，还是太轻。他问你恨不恨他。他说起被他杀死的人，说起他从你手里夺走的东西，每说一件，就举起你的手往自己身上打一下。“用力，”他说。你的胳膊软软的，一点力气也没有。你的眼睛快要闭上了，他拍了拍你的脸，叫你看着他，又打了一下。打到最后，他的铠甲上一道新的印子也没有。“原来你只有这么一点力气，”他说。他松开手，你的手掉在地上，武器滚到了一边。他坐在你身边，脸上没有了笑容。过了一会儿，他又握起你的手，再试一次。四周只有黑暗，没有人来带你回去。"
+        ],
+        "title": "太轻了",
+        "reason": "芝诺斯握着你的手，用你的武器打他自己，每一次都嫌太轻"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488716
+    ],
+    "note": "5068-M A Father First (friendly duel); famous adventurer helping Wuk Lamat in her contest for the throne; Sunperch, the palace of Tuliyollal; Gulool Ja Ja, king and Wuk Lamat's father; core: he hides the beaten hero behind the throne when his daughter comes in",
+    "text": {
+      "en": {
+        "background": [
+          "You are a famous adventurer, and you have come to Tuliyollal, a great country in the west. Princess Wuk Lamat is competing with her brothers for the throne, and you are her helper. Her father, Gulool Ja Ja, is the king, and he is also a huge warrior. Today he sent for you to come to the palace and told you not to tell his daughter. As soon as you enter the great hall, he wants to spar with you. He wants to see how strong his daughter's helper is. Nearly everyone who sparred with him before was carried out. This is not a fight to the death. But if you lose, you will bring shame on Wuk Lamat."
+        ],
+        "defeat": [
+          "Gulool Ja Ja moves fast and hits hard. You block the first blow, and the second knocks you sliding far away. As soon as you steady yourself, his tail sweeps over, and you fall on your back on the floor of the great hall and cannot move. “Good! A satisfying fight!” he laughs loudly.",
+          "Footsteps come from outside the door. “Father? Are you in there?” It is Wuk Lamat. Gulool Ja Ja stops laughing at once. “Trouble,” he says quietly. “She must not know.” He looks left and right, grabs your belt, stuffs you behind the throne and covers you with his own cloak. Then he sits on the throne and wipes off the sweat.",
+          "Wuk Lamat walks in and asks if he has seen you. “No,” the king says. “Nobody came today.” She asks why there is a weapon on the floor. He says it is his toothpick. You ache all over and groan. The king coughs loudly. You groan again, and he coughs again. “Father,” Wuk Lamat says, “two boots are sticking out from behind the throne.” The king says the boots are his. “Too small,” she says. She walks behind, lifts the cloak and sees you curled up there, your helmet crooked. She scolds her father, calls four guards and has you laid on a stretcher. The guards carry you through the palace, and the people in the corridors stop to look. The king walks beside the stretcher and quietly begs you to come again next time."
+        ],
+        "title": "Boots Behind the Throne",
+        "reason": "Gulool Ja Ja hides you behind the throne so his daughter will not know"
+      },
+      "ja": {
+        "background": [
+          "あなたは有名な冒険者で、西の大国トライヨラへやって来た。王女ウクラマトは兄弟たちと王位を争っていて、あなたは彼女の手助けをしている。彼女の父グルージャジャは国王で、体の大きな戦士でもある。今日、彼はあなたを宮殿に呼び、娘には言うなと告げた。あなたが大広間に入るなり、彼は手合わせを申し込む。娘の助っ人がどれほど強いか見たいのだ。以前、彼と手合わせした者は、ほとんどが運び出された。命のやり取りではない。だが、負ければ、ウクラマトに恥をかかせることになる。"
+        ],
+        "defeat": [
+          "グルージャジャの動きは速く、一撃が重い。最初の一撃は防ぐが、二撃目であなたは遠くまで滑る。体勢を立て直すより早く、彼の尾が襲ってきて、あなたは大広間の床に仰向けに倒れ、動けなくなる。「よし！ いい勝負だった！」と彼は大声で笑う。",
+          "扉の外から足音が聞こえる。「お父さん？ 中にいる？」ウクラマトの声だ。グルージャジャはすぐに笑うのをやめる。「まずい」と彼は小声で言う。「あいつに知られてはならん」。彼は左右を見回し、あなたのベルトをつかみ、玉座の後ろへ押しこんで、自分のマントをかぶせる。それから玉座に座り、汗をぬぐう。",
+          "ウクラマトが入ってきて、あなたを見なかったかと尋ねる。「いや」と王は言う。「今日はだれも来ておらん」。彼女は、床に武器が落ちているのはなぜかと尋ねる。彼は、それは自分の爪楊枝だと言う。あなたは体が痛くて、うめく。王は大きく咳をする。あなたがまたうめくと、王はまた咳をする。「お父さん」とウクラマトは言う。「玉座の後ろから、ブーツが二つはみ出してる」。王は、そのブーツは自分のだと言う。「小さすぎるよ」と彼女は言う。彼女は後ろに回り、マントをめくって、あなたが兜を傾けたまま丸まっているのを見つける。彼女は父を叱りつけ、衛兵を四人呼んで、あなたを担架に乗せる。衛兵たちはあなたを担いで宮殿を通り、廊下の人々は立ち止まって見る。王は担架のそばを歩きながら、次もまた来てくれと、小声であなたに頼む。"
+        ],
+        "title": "玉座の後ろのブーツ",
+        "reason": "グルージャジャは娘に知られるのを恐れ、負けたあなたを玉座の後ろに隠した"
+      },
+      "de": {
+        "background": [
+          "Du bist eine berühmte Abenteurerin und bist nach Tuliyollal gekommen, einem großen Land im Westen. Prinzessin Wuk Lamat kämpft mit ihren Brüdern um den Thron, und du bist ihre Helferin. Ihr Vater Gulool Ja Ja ist der König und zugleich ein riesiger Krieger. Heute hat er dich in den Palast rufen lassen und gesagt, du solltest es seiner Tochter nicht verraten. Kaum hast du den großen Saal betreten, will er mit dir kämpfen. Er will sehen, wie stark die Helferin seiner Tochter ist. Fast alle, die früher mit ihm gekämpft haben, wurden hinausgetragen. Es ist kein Kampf auf Leben und Tod. Aber wenn du verlierst, bringst du Schande über Wuk Lamat."
+        ],
+        "defeat": [
+          "Gulool Ja Ja ist schnell und schlägt hart. Den ersten Schlag wehrst du ab, der zweite schleudert dich weit weg. Kaum stehst du wieder, fegt sein Schwanz heran, und du fällst auf den Rücken auf den Boden des großen Saals und kannst dich nicht mehr bewegen. „Gut! Das war ein herrlicher Kampf!“, lacht er laut.",
+          "Vor der Tür sind Schritte zu hören. „Vater? Bist du da drin?“ Es ist Wuk Lamat. Gulool Ja Ja hört sofort auf zu lachen. „Verflixt“, flüstert er. „Sie darf es nicht erfahren.“ Er sieht nach links und rechts, packt deinen Gürtel, stopft dich hinter den Thron und deckt dich mit seinem Umhang zu. Dann setzt er sich auf den Thron und wischt sich den Schweiß ab.",
+          "Wuk Lamat kommt herein und fragt, ob er dich gesehen habe. „Nein“, sagt der König. „Heute ist niemand gekommen.“ Sie fragt, warum eine Waffe auf dem Boden liegt. Er sagt, das sei sein Zahnstocher. Dir tut alles weh, und du ächzt. Der König hustet laut. Du ächzt noch einmal, und er hustet noch einmal. „Vater“, sagt Wuk Lamat, „hinter dem Thron ragen zwei Stiefel hervor.“ Der König sagt, die Stiefel seien seine. „Zu klein“, sagt sie. Sie geht nach hinten, hebt den Umhang an und sieht dich dort zusammengekauert, den Helm schief. Sie schimpft mit ihrem Vater, ruft vier Wachen und lässt dich auf eine Trage legen. Die Wachen tragen dich durch den Palast, und die Leute auf den Gängen bleiben stehen und schauen. Der König geht neben der Trage her und bittet dich leise, nächstes Mal wiederzukommen."
+        ],
+        "title": "Stiefel hinter dem Thron",
+        "reason": "Gulool Ja Ja versteckt dich hinter dem Thron, damit die Tochter nichts merkt"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes une aventurière célèbre, et vous êtes venue à Tuliyollal, un grand pays de l'ouest. La princesse Wuk Lamat se bat avec ses frères pour le trône, et vous l'aidez. Son père, Gulool Ja Ja, est le roi, et aussi un guerrier immense. Aujourd'hui, il vous a fait appeler au palais en vous disant de n'en rien dire à sa fille. À peine entrée dans la grande salle, il veut vous affronter. Il veut voir quelle est la force de l'aide de sa fille. Presque tous ceux qui l'ont affronté avant vous ont été emportés sur des civières. Ce n'est pas un combat à mort. Mais si vous perdez, vous ferez honte à Wuk Lamat."
+        ],
+        "defeat": [
+          "Gulool Ja Ja est rapide et frappe fort. Vous parez le premier coup, et le deuxième vous fait glisser très loin. À peine remise sur vos pieds, sa queue balaie l'air, et vous tombez sur le dos sur le sol de la grande salle, incapable de bouger. « Bien ! Un combat qui fait plaisir ! » rit-il bruyamment.",
+          "Des pas se font entendre derrière la porte. « Papa ? Tu es là ? » C'est Wuk Lamat. Gulool Ja Ja cesse de rire aussitôt. « Zut, dit-il à voix basse. Elle ne doit pas savoir. » Il regarde à gauche et à droite, attrape votre ceinture, vous fourre derrière le trône et vous couvre de sa propre cape. Puis il s'assoit sur le trône et s'essuie la sueur.",
+          "Wuk Lamat entre et lui demande s'il vous a vue. « Non, dit le roi. Personne n'est venu aujourd'hui. » Elle demande pourquoi il y a une arme sur le sol. Il répond que c'est son cure-dent. Vous avez mal partout et vous grognez. Le roi tousse fort. Vous grognez encore, et il tousse encore. « Papa, dit Wuk Lamat, deux bottes dépassent de derrière le trône. » Le roi dit que ces bottes sont les siennes. « Trop petites », dit-elle. Elle passe derrière, soulève la cape et vous trouve recroquevillée là, le casque de travers. Elle gronde son père, appelle quatre gardes et vous fait mettre sur une civière. Les gardes vous portent à travers le palais, et les gens dans les couloirs s'arrêtent pour regarder. Le roi marche à côté de la civière et vous supplie à voix basse de revenir la prochaine fois."
+        ],
+        "title": "Des bottes derrière le trône",
+        "reason": "Gulool Ja Ja vous cache derrière le trône pour que sa fille ne sache rien"
+      },
+      "zh": {
+        "background": [
+          "你是有名的冒险者，来到了西方的大国图莱尤拉。公主乌克·拉玛特正和兄弟们争夺王位，你是她的帮手。她的父亲古鲁加加是国王，也是一个身材巨大的战士。今天他派人叫你进宫，还叫你别告诉他女儿。你一进大殿，他就要和你比武。他想看看女儿的帮手有多厉害。以前跟他比武的人，差不多都是被抬出去的。这不是拼命。可是你要是输了，就会给乌克·拉玛特丢脸。"
+        ],
+        "defeat": [
+          "古鲁加加的动作又快又重。第一下你挡住了，第二下打得你滑出去很远。你刚站稳，他的尾巴扫过来，你仰面摔倒在大殿的地板上，动不了了。“好！打得痛快！”他哈哈大笑。",
+          "门外传来了脚步声。“爸爸？你在里面吗？”是乌克·拉玛特。古鲁加加马上不笑了。“糟糕，”他小声说，“不能让她知道。”他左右看了看，抓起你的腰带，把你塞到王座后面，又用自己的披风盖住你。然后他坐到王座上，擦了擦汗。",
+          "乌克·拉玛特走进来，问他有没有看见你。“没有，”国王说，“今天一个人也没有来。”她问地板上为什么有一把武器。他说那是他的牙签。你身上疼，哼了一声。国王大声咳嗽。你又哼了一声，他又咳嗽。“爸爸，”乌克·拉玛特说，“王座后面露出来两只靴子。”国王说靴子是他的。“太小了，”她说。她绕到后面，掀开披风，看见你蜷在那里，头盔歪在一边。她把父亲骂了一顿，叫来四个卫兵，把你放上担架。卫兵们抬着你穿过王宫，走廊里的人都停下来看。国王跟在担架旁边，小声求你下次再来。"
+        ],
+        "title": "王座后面的靴子",
+        "reason": "古鲁加加怕女儿发现他找你比武，把打输的你塞在王座后面"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147554259
+    ],
+    "note": "5075-1 The Protector and the Destroyer, Pre 1; Warrior of Light; Solution Nine in Everkeep; Otis Oathbroken under Zoraal Ja's control, two aerostats, turret, sentry R10; allies Wuk Lamat, Alisaie; core: the knight captain takes her for a recruit and has the machines drag her through his formations",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you have come to Solution Nine, a city inside a giant tower. King Zoraal Ja chases power like a madman and orders his machine soldiers to kill his own people and take their souls. You, Wuk Lamat and Alisaie save people along the way, and Queen Sphene comes to help. The one who blocks you is Otis. He was once the captain of the knights who protected the queen. Now he lives in a body made of machine, and Zoraal Ja has taken control of his mind. He commands the machine soldiers and no longer knows anyone. If you lose, the people of the city will have no chance to live."
+        ],
+        "defeat": [
+          "“First formation!” Otis shouts. Two Everkeep aerostats open fire from both sides, and an Everkeep turret seals your way back with its laser. You smash a machine soldier in front of the turret, and Otis's sword comes down and knocks you to the ground. The lasers keep Wuk Lamat and Alisaie outside.",
+          "Otis looks down at you. “Recruit, stand straight,” he says. “One is missing from the formation.” The one missing is the machine soldier you just broke. An Everkeep sentry R10 grabs your arm, drags you to the empty place and makes you kneel upright. “First formation, show the courage of knights!” Otis shouts. You tilt over, and the sentry sets you straight again.",
+          "“Second formation, seize the glory of victory!” The sentry drags you to the right. Otis says you were half a beat slow and you must start again. You are dragged back to the left, then to the right again, and your boots scrape two lines in the floor. “Third formation, for Alexandria!” This time you are dragged to the very front. “Recruit, shout the battle cry!” he says. You shout his name, then Sphene's name, and tell him to wake up. “Wrong cry,” he says. “Again.” Sphene begs him from far away to stop, and he does not recognize her. On the twelfth round, he says you may go to the battlefield. The sentry holds you up in the first row, the aerostats at both sides, the turret behind. Otis raises his sword and points at the building where the citizens are hiding. “Advance!” he shouts. The machine soldiers walk you toward it."
+        ],
+        "title": "Recruit, Stand Straight",
+        "reason": "Otis takes you for a recruit and has machines drag you into formation"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、巨大な塔の中にある都市ソリューション・ナインへやって来た。国王ゾラージャは狂ったように力を求め、機械兵に命じて自分の民を殺し、魂を奪わせている。あなたはウクラマト、アリゼーとともに道中で人々を救い、女王スフェーンも助けに来る。あなたたちを止めるのはオーティスだ。彼はかつて女王を守る騎士団の隊長だった。いまは機械の体に宿り、ゾラージャに心を操られている。機械兵を率いて、もうだれのこともわからない。負ければ、都市の人々は生き延びられない。"
+        ],
+        "defeat": [
+          "「第一陣形！」とオーティスが叫ぶ。二機のキープ・エアロスタットが両側から撃ち、キープ・レーザータレットがレーザーであなたの退路をふさぐ。あなたはタレットの前の機械兵を一体壊すが、オーティスの剣が振り下ろされ、あなたは地面に倒れる。ウクラマトとアリゼーは、レーザーに阻まれて近づけない。",
+          "オーティスはあなたを見下ろす。「新兵、きちんと立て」と彼は言う。「陣形に一人足りない」。足りないのは、あなたがさっき壊した機械兵だ。キープ・セントリーR10はあなたの腕をつかみ、空いた場所まで引きずって、まっすぐひざまずかせる。「第一陣形、騎士の勇気を見せろ！」とオーティスが叫ぶ。あなたが横に倒れると、セントリーはあなたをまっすぐに直す。",
+          "「第二陣形、勝利の栄光をつかめ！」セントリーはあなたを右へ引きずっていく。オーティスは、半拍遅れた、最初からやり直せと言う。あなたは左へ引き戻され、また右へ引きずられ、ブーツが床に二本の跡をつける。「第三陣形、アレクサンドリアのために！」今度は、あなたは一番前まで引きずられる。「新兵、掛け声を叫べ！」と彼は言う。あなたは彼の名前を呼び、次にスフェーンの名前を呼んで、目を覚ましてと言う。「掛け声が違う」と彼は言う。「やり直せ」。スフェーンは遠くから、やめてほしいと彼に頼むが、彼は彼女がだれかわからない。十二回目で、彼は戦場に出てよいと言う。セントリーは、あなたを最前列で支え、エアロスタットは両側に、タレットは後ろにつく。オーティスは剣を上げ、市民たちが隠れている建物を指す。「前進！」と彼は叫ぶ。機械兵たちは、あなたを支えたまま、そちらへ歩いていく。"
+        ],
+        "title": "新兵、きちんと立て",
+        "reason": "オーティスはあなたを新兵と思いこみ、機械兵に引きずらせて何度も陣形に並ばせた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und bist nach Lösung Neun gekommen, einer Stadt in einem riesigen Turm. König Zoraal Ja jagt wie besessen nach Macht und befiehlt seinen Maschinensoldaten, sein eigenes Volk zu töten und ihm die Seelen zu nehmen. Du rettest mit Wuk Lamat und Alisaie unterwegs Menschen, und Königin Sphene kommt zu Hilfe. Der, der euch aufhält, ist Otis. Er war einst der Hauptmann der Ritter, die die Königin beschützten. Jetzt lebt er in einem Körper aus Maschinen, und Zoraal Ja hat seinen Geist unter Kontrolle. Er befehligt die Maschinensoldaten und erkennt niemanden mehr. Wenn du verlierst, haben die Menschen der Stadt keine Überlebenschance."
+        ],
+        "defeat": [
+          "„Erste Formation!“, ruft Otis. Zwei Immerfried-Aerostaten feuern von beiden Seiten, und eine Immerfried-Geschützdrohne versperrt dir mit ihrem Laser den Rückweg. Du zerschlägst einen Maschinensoldaten vor der Geschützdrohne, da fährt Otis' Schwert herab und wirft dich zu Boden. Die Laser halten Wuk Lamat und Alisaie draußen.",
+          "Otis blickt auf dich herab. „Rekrut, steh gerade“, sagt er. „In der Formation fehlt einer.“ Der, der fehlt, ist der Maschinensoldat, den du eben zerstört hast. Die Immerfried-Einheit R10 packt deinen Arm, schleift dich auf den leeren Platz und lässt dich aufrecht knien. „Erste Formation, zeigt den Mut der Ritter!“, ruft Otis. Du kippst zur Seite, und die Einheit stellt dich wieder gerade.",
+          "„Zweite Formation, erringt den Ruhm des Sieges!“ Die Einheit schleift dich nach rechts. Otis sagt, du seist einen halben Takt zu langsam gewesen und müsstest von vorn anfangen. Du wirst nach links zurückgeschleift, dann wieder nach rechts, und deine Stiefel ziehen zwei Spuren über den Boden. „Dritte Formation, für Alexandria!“ Diesmal wirst du ganz nach vorn geschleift. „Rekrut, ruf die Parole!“, sagt er. Du rufst seinen Namen, dann Sphenes Namen, und bittest ihn aufzuwachen. „Falsche Parole“, sagt er. „Noch einmal.“ Sphene fleht ihn aus der Ferne an aufzuhören, und er erkennt sie nicht. Bei der zwölften Wiederholung sagt er, du dürftest in die Schlacht. Die Einheit hält dich in der ersten Reihe aufrecht, die Aerostaten zu beiden Seiten, die Geschützdrohne dahinter. Otis hebt sein Schwert und zeigt auf das Gebäude, in dem sich die Bürger verstecken. „Vorwärts!“, ruft er. Die Maschinensoldaten schleppen dich darauf zu."
+        ],
+        "title": "Rekrut, steh gerade",
+        "reason": "Otis hält dich für einen Rekruten und lässt dich in Formation schleifen"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous êtes arrivée à Solution Neuf, une ville à l'intérieur d'une tour géante. Le roi Zoraal Ja poursuit la puissance comme un fou et ordonne à ses soldats-machines de tuer son propre peuple et de lui prendre ses âmes. Avec Wuk Lamat et Alisaie, vous sauvez des gens en chemin, et la reine Sphene vient aussi aider. Celui qui vous barre la route est Otis. Il était autrefois le capitaine des chevaliers qui protégeaient la reine. Maintenant, il vit dans un corps de machine, et Zoraal Ja contrôle son esprit. Il commande les soldats-machines et ne reconnaît plus personne. Si vous perdez, les habitants de la ville n'auront aucune chance de survivre."
+        ],
+        "defeat": [
+          "« Première formation ! » crie Otis. Deux aérostats de l'Éternité ouvrent le feu de chaque côté, et une tourelle laser de l'Éternité vous coupe la retraite avec son laser. Vous brisez un soldat-machine devant la tourelle, et l'épée d'Otis s'abat et vous jette à terre. Les lasers retiennent Wuk Lamat et Alisaie dehors.",
+          "Otis vous regarde de haut. « Recrue, tiens-toi droite », dit-il. « Il manque quelqu'un dans la formation. » Celui qui manque, c'est le soldat-machine que vous venez de briser. Une sentinelle de l'Éternité R10 vous attrape le bras, vous traîne à la place vide et vous fait agenouiller bien droite. « Première formation, montrez le courage des chevaliers ! » crie Otis. Vous penchez de côté, et la sentinelle vous remet droite.",
+          "« Deuxième formation, saisissez la gloire de la victoire ! » La sentinelle vous traîne vers la droite. Otis dit que vous avez été d'un demi-temps trop lente et qu'il faut recommencer depuis le début. On vous ramène à gauche, puis de nouveau à droite, et vos bottes tracent deux sillons sur le sol. « Troisième formation, pour Alexandria ! » Cette fois, on vous traîne tout devant. « Recrue, crie le mot d'ordre ! » dit-il. Vous criez son nom, puis celui de Sphene, en lui demandant de se réveiller. « Mauvais mot d'ordre, dit-il. Recommence. » Sphene le supplie de loin d'arrêter, et il ne la reconnaît pas. À la douzième fois, il dit que vous pouvez aller au combat. La sentinelle vous soutient au premier rang, les aérostats de chaque côté, la tourelle derrière. Otis lève son épée et désigne l'immeuble où se cachent les citoyens. « En avant ! » crie-t-il. Les soldats-machines vous soutiennent et vous font marcher vers cet immeuble."
+        ],
+        "title": "Recrue, tiens-toi droite",
+        "reason": "Otis vous prend pour une recrue et vous fait traîner en formation"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，来到一座巨塔里的城市九号解决方案。国王佐拉加疯狂地追求力量，命令机器兵杀死自己的百姓，夺走他们的灵魂。你和乌克·拉玛特、阿莉塞一路救人，女王斯菲因也来帮忙。拦住你们的是欧提斯。他从前是保护女王的骑士队长，现在住在机器做的身体里，又被佐拉加控制了心。他指挥着机器兵，谁也不认识了。你要是输了，城里的人就没有活路了。"
+        ],
+        "defeat": [
+          "“第一阵型！”欧提斯喊。两台航空机从两边开火，激光炮塔封住了你的退路。你打坏了炮塔前面的一台机器兵，欧提斯的剑劈下来，把你打倒在地。乌克·拉玛特和阿莉塞被激光挡在外面。",
+          "欧提斯低头看着你。“新兵，站好，”他说，“阵型里缺了一个人。”缺的就是你刚才打坏的那台机器兵。哨兵R10抓着你的胳膊，把你拖到空位上，让你跪直。“第一阵型，拿出骑士的勇气！”欧提斯喊。你歪倒了，哨兵又把你扶正。",
+          "“第二阵型，夺取胜利的荣耀！”哨兵拖着你赶到右边。欧提斯说你慢了半拍，要从头再来。你被拖回左边，又拖到右边，靴子在地板上磨出两道印子。“第三阵型，为了亚历山德里亚！”这一次你被拖到了最前面。“新兵，喊口号！”他说。你喊他的名字，又喊斯菲因的名字，叫他醒一醒。“口号错了，”他说，“重来。”斯菲因在远处求他停下，他没有认出她。排到第十二遍，他说你可以上战场了。哨兵架着你站在第一排，航空机在两边，炮塔在后面。欧提斯举起剑，指向市民们躲藏的大楼。“前进！”他喊。机器兵架着你朝那里走去。"
+        ],
+        "title": "新兵，站好",
+        "reason": "欧提斯把你当成新兵，叫机器兵拖着你一遍遍排阵型"
+      }
+    }
+  },
+  {
+    "battles": [
+      2147488723
+    ],
+    "note": "5075-M The Protector and the Destroyer; Warrior of Light; Solution Nine in Everkeep; the fiend Gwyddrud, two balls of levin; allies Wuk Lamat, Alisaie, Otis Oathmender (himself again), Sphene unarmed; core: lightning drains away into the metal floor, so the fiend eats its levin balls off her back",
+    "text": {
+      "en": {
+        "background": [
+          "You are the Warrior of Light, and you are saving people in Solution Nine, a city inside a giant tower. King Zoraal Ja wants to kill all his own people, and the streets are full of machine soldiers and monsters. Otis, the captain of the knights, has just come back to his senses. His machine body is about to break, but he still wants to protect Queen Sphene with you. Wuk Lamat and Alisaie are also fighting. Then the fiend Gwyddrud charges in. It draws balls of levin to its side, and eating them makes it stronger. If you lose, it will kill Sphene and the citizens hiding here."
+        ],
+        "defeat": [
+          "You scatter one ball of levin, and another bursts behind you. Your whole body goes numb, you fall on your face, and your arms and legs will not obey. Wuk Lamat and Alisaie are also struck down by the lightning. Otis blocks a bolt for Sphene, and his body stops where it is and never moves again.",
+          "Gwyddrud begins to eat the balls of levin. The first ball drops onto the metal floor, and the lightning runs away along the floor, so it eats nothing. It slaps the ground angrily with its claw. The second ball rolls onto your back and stops on your cloak, crackling, and does not run away. It watches for a while, comes closer and eats the ball off your back.",
+          "It pushes another ball over with its nose and puts it on your back. You twist, and the ball rolls off and drains away. It growls at you, presses your back flat with its claw and puts on another. Your hair stands up and your teeth chatter, but you do not dare move. It lies down beside you and eats slowly. Once you cannot hold it back and sneeze, the ball wobbles, and it reaches out a claw at once and steadies it. When it finishes one, it puts on another. Seventeen balls of levin are put on your back in all. At last it burps, and a bolt of lightning comes out of its mouth and scorches your cloak. It is full, and its body shines so bright that it hurts to look. It pushes you aside and walks toward Sphene and the citizens."
+        ],
+        "title": "Your Back as a Plate",
+        "reason": "Gwyddrud puts balls of levin on your back and eats them one by one"
+      },
+      "ja": {
+        "background": [
+          "あなたは光の戦士で、巨大な塔の中にある都市ソリューション・ナインで人々を救っている。国王ゾラージャは自分の民をみな殺そうとし、街には機械兵と魔物があふれている。騎士隊長のオーティスは、いま正気に戻ったところだ。機械の体はもう壊れそうなのに、彼はあなたたちとともに女王スフェーンを守ろうとする。ウクラマトとアリゼーも戦っている。そこへ魔物グウィドリトが突っこんでくる。グウィドリトは雷球を身のまわりに引き寄せ、食べると強くなる。負ければ、スフェーンとここに隠れている市民が殺される。"
+        ],
+        "defeat": [
+          "あなたは雷球を一つ散らすが、もう一つが背後で炸裂する。全身がしびれ、あなたはうつ伏せに倒れ、手足が言うことをきかない。ウクラマトとアリゼーも雷に打たれて倒れる。オーティスはスフェーンのために雷を一本受け止め、その場で体が止まり、二度と動かない。",
+          "グウィドリトは雷球を食べ始める。最初の雷球は金属の床に落ち、雷は床を伝って流れてしまい、何も食べられない。グウィドリトは怒って爪で床を叩く。二つ目の雷球は、あなたの背中に転がり、マントの上でパチパチと音を立て、流れていかない。グウィドリトはしばらく見つめ、近づいて、あなたの背中の雷球を食べる。",
+          "グウィドリトは鼻でもう一つ雷球を押してきて、あなたの背中に載せる。あなたの体が傾き、雷球は転がり落ちて流れていく。グウィドリトはあなたにうなり、爪であなたの背中を平らに押さえ、もう一つ載せる。あなたの髪は逆立ち、歯はがちがち鳴るが、動く勇気はない。グウィドリトはあなたのそばに伏せ、ゆっくり食べる。一度、あなたはこらえきれずにくしゃみをして、雷球が揺れると、グウィドリトはすぐに爪を伸ばして支える。一つ食べ終わると、次を載せる。あなたの背中には、全部で十七個の雷球が載った。最後に、グウィドリトはげっぷをし、口から雷が一筋出て、あなたのマントを焦がす。満腹になったその体は、まぶしくて見ていられないほど輝く。グウィドリトはあなたを脇へ押しのけ、スフェーンと市民たちのほうへ歩いていく。"
+        ],
+        "title": "背中を皿にされた",
+        "reason": "グウィドリトはあなたの背中に雷球を載せ、そばに伏せて一つずつゆっくり食べた"
+      },
+      "de": {
+        "background": [
+          "Du bist die Kriegerin des Lichts und rettest in Lösung Neun, einer Stadt in einem riesigen Turm, Menschen. König Zoraal Ja will sein ganzes Volk töten, und auf den Straßen wimmelt es von Maschinensoldaten und Monstern. Der Ritterhauptmann Otis ist gerade zu sich gekommen. Sein Maschinenkörper geht bald kaputt, doch er will mit dir zusammen Königin Sphene beschützen. Auch Wuk Lamat und Alisaie kämpfen. Da stürmt das Monster Gwyddrud heran. Es zieht Blitzkugeln an sich, und wenn es sie frisst, wird es stärker. Wenn du verlierst, tötet es Sphene und die Bürger, die sich hier verstecken."
+        ],
+        "defeat": [
+          "Du zerstreust eine Blitzkugel, und eine andere birst hinter dir. Dein ganzer Körper wird taub, du fällst auf das Gesicht, und Arme und Beine gehorchen dir nicht. Auch Wuk Lamat und Alisaie werden vom Blitz niedergestreckt. Otis fängt einen Blitz für Sphene ab, und sein Körper bleibt stehen und regt sich nie wieder.",
+          "Gwyddrud beginnt, die Blitzkugeln zu fressen. Die erste Kugel fällt auf den Metallboden, der Blitz fließt am Boden ab, und es bekommt nichts. Wütend schlägt es mit der Klaue auf den Boden. Die zweite Kugel rollt auf deinen Rücken und bleibt knisternd auf deinem Umhang liegen, ohne abzufließen. Es sieht eine Weile zu, kommt näher und frisst dir die Kugel vom Rücken.",
+          "Mit der Nase schiebt es noch eine Kugel heran und legt sie auf deinen Rücken. Du kippst zur Seite, die Kugel rollt hinunter und fließt ab. Es knurrt dich an, drückt mit der Klaue deinen Rücken flach und legt eine neue auf. Dir stehen die Haare zu Berge und die Zähne klappern, doch du wagst nicht, dich zu rühren. Es legt sich neben dich und frisst langsam. Einmal kannst du dich nicht beherrschen und niest, die Kugel wackelt, und sofort streckt es die Klaue aus und hält sie fest. Wenn es eine gefressen hat, legt es die nächste auf. Insgesamt liegen siebzehn Blitzkugeln auf deinem Rücken. Zuletzt rülpst es, ein Blitz fährt aus seinem Maul und versengt deinen Umhang. Es ist satt, und sein Körper leuchtet so grell, dass man nicht hinsehen kann. Es schiebt dich beiseite und geht auf Sphene und die Bürger zu."
+        ],
+        "title": "Dein Rücken als Teller",
+        "reason": "Gwyddrud legt Blitzkugeln auf deinen Rücken und frisst sie einzeln"
+      },
+      "fr": {
+        "background": [
+          "Vous êtes la Guerrière de la Lumière, et vous sauvez des gens à Solution Neuf, une ville à l'intérieur d'une tour géante. Le roi Zoraal Ja veut tuer tout son peuple, et les rues sont pleines de soldats-machines et de monstres. Le capitaine des chevaliers, Otis, vient de reprendre ses esprits. Son corps de machine est sur le point de se briser, mais il veut quand même protéger la reine Sphene avec vous. Wuk Lamat et Alisaie se battent aussi. C'est alors que le monstre Gwyddrud fonce sur vous. Il attire des orbes de foudre près de lui, et en les mangeant il devient plus fort. Si vous perdez, il tuera Sphene et les citoyens cachés ici."
+        ],
+        "defeat": [
+          "Vous dispersez un orbe de foudre, et un autre éclate dans votre dos. Tout votre corps s'engourdit, vous tombez face contre terre, et vos bras et vos jambes ne vous obéissent plus. Wuk Lamat et Alisaie sont aussi abattues par la foudre. Otis arrête un éclair pour Sphene, et son corps reste immobile à cet endroit, pour toujours.",
+          "Gwyddrud se met à manger les orbes de foudre. Le premier orbe tombe sur le sol de métal, la foudre s'écoule le long du sol, et il ne mange rien. Il frappe le sol avec sa griffe, furieux. Le second orbe roule sur votre dos et s'arrête sur votre cape en crépitant, sans s'écouler. Il le regarde un moment, s'approche et mange l'orbe sur votre dos.",
+          "Il pousse un autre orbe avec son nez et le pose sur votre dos. Vous vous penchez, l'orbe roule et s'écoule. Il gronde vers vous, aplatit votre dos de sa griffe et en pose un autre. Vos cheveux se dressent et vos dents claquent, mais vous n'osez pas bouger. Il se couche à côté de vous et mange lentement. Une fois, vous ne pouvez pas vous retenir et vous éternuez, l'orbe vacille, et il tend aussitôt la griffe pour le retenir. Quand il en a fini un, il en pose un autre. En tout, dix-sept orbes de foudre sont passés sur votre dos. À la fin, il rote, un éclair sort de sa gueule et roussit votre cape. Il est rassasié, et son corps brille d'une lumière si vive qu'on ne peut pas la regarder. Il vous pousse de côté et marche vers Sphene et les citoyens."
+        ],
+        "title": "Votre dos pour assiette",
+        "reason": "Gwyddrud pose des orbes de foudre sur votre dos et les mange un à un"
+      },
+      "zh": {
+        "background": [
+          "你是光之战士，正在巨塔里的城市九号解决方案救人。国王佐拉加要杀光自己的百姓，街上到处是机器兵和魔物。骑士队长欧提斯刚刚清醒过来。他的机器身体快要坏了，他还是要和你们一起保护女王斯菲因。乌克·拉玛特和阿莉塞也在战斗。这时候，魔物格威德鲁特冲了过来。它把雷球吸到身边，吃下去就会变强。你要是输了，它就会杀死斯菲因和躲在这里的市民。"
+        ],
+        "defeat": [
+          "你打散了一个雷球，另一个在你背后炸开。你全身发麻，趴倒在地，手脚都不听使唤。乌克·拉玛特和阿莉塞也被雷电打倒了。欧提斯替斯菲因挡住一道闪电，身体停在那里，再也不动了。",
+          "格威德鲁特开始吃雷球。第一个雷球掉在金属地板上，雷电顺着地板流走了，它什么也没有吃到。它生气地用爪子拍地。第二个雷球滚到了你背上，停在你的披风上噼啪响，没有流走。它看了一会儿，凑过来，把你背上的雷球吃掉了。",
+          "它又用鼻子推来一个雷球，放在你背上。你身子一歪，雷球滚下去流走了。它朝你低吼，用爪子把你的背按平，再放上一个。你的头发竖了起来，牙齿打着颤，可是你不敢动。它趴在你旁边，慢慢地吃。有一次你没忍住，打了个喷嚏，雷球晃了晃，它马上伸出爪子扶住。吃完一个，它就再放上一个。你的背一共放过十七个雷球。最后它打了一个嗝，一道闪电从它嘴里冒出来，烧焦了你的披风。它吃饱了，身上亮得刺眼。它把你推到一边，朝斯菲因和市民们走去。"
+        ],
+        "title": "用你的背当盘子",
+        "reason": "格威德鲁特把雷球放在你背上，趴在旁边一个一个慢慢吃"
+      }
+    }
+  }
+]

@@ -26,6 +26,27 @@ internal static class QuestMapAnchors
         160 => new(-199.09f, 40.97f, 183.32f),
         // Naadam: the anchor's own point scores 29 of 36; this one, a metre away, 31.
         0x80000000u | 5008 => new(491f, 39f, -453.1f),
+        // Notorious Biggs: the anchor's own point scores 23 of 36; ten metres east on the same ledge, 33.
+        62 => new(-489.47f, 287.83f, 160.42f),
+        // The Key to Victory: the look-out above the Sali Monastery gate, where the Avenger stands.
+        158 => new(57.97f, 43.8f, 736.43f),
+        // Best Served with Cold Steel and His Forgotten Home: the centre of the scripted arena, where the party appears.
+        159 => new(-472.77f, 82.14f, -197.07f),
+        178 => new(460.83f, 17.77f, 303.46f),
+        // When It Rains: the Ostall Imperative, where the journal scene ends. A-Digging We Will Go: the fifth phase
+        // on the road, moved 2 m from its Level row to open floor (30 of 36 on the collision files).
+        186 => new(-232.06f, 87.83f, -519.59f),
+        192 => new(317.28f, 307.76f, -380.25f),
+        _ => null
+    };
+
+    // Quest battles whose event map has no Level row of its own: the anchor is an NPC on the open-world map, and
+    // the event map (the one that carries the quest battle) is named here with the NPC's object id.
+    internal static (uint EventZone, uint Object)? FieldAnchored(uint battle) => battle switch
+    {
+        163 => (685, 1020056),
+        159 => (670, 1020503),
+        178 => (634, 1024989),
         _ => null
     };
 

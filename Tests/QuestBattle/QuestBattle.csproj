@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
   <PropertyGroup><DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath></PropertyGroup>
   <ItemGroup>
     <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" />
@@ -7,10 +7,14 @@
     <Compile Include="../../CombatSimulator/Effects/BattleMusicSelection.cs" /><Compile Include="../../CombatSimulator/Effects/SceneClimate.cs" />
     <Compile Include="../../CombatSimulator/BattleNames.cs" /><Compile Include="../../CombatSimulator/BattleOrder.cs" />
     <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
+    <!-- The collision files of a map, for landing points on maps without a cached navmesh. -->
+    <Compile Include="../WaterGround/CollisionScene.cs" Link="Collision/CollisionScene.cs" /><Compile Include="../../CombatSimulator/Animation/GroundQuery.cs" Link="Collision/GroundQuery.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
     <!-- The game data checks read the same sheet definitions as the plugin. -->
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
     <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
+    <Reference Include="FFXIVClientStructs"><HintPath>$(DalamudLibPath)FFXIVClientStructs.dll</HintPath></Reference>
+    <Reference Include="InteropGenerator.Runtime"><HintPath>$(DalamudLibPath)InteropGenerator.Runtime.dll</HintPath></Reference>
   </ItemGroup>
   <!-- Landing checks read vnavmesh's mesh cache when the plugin is installed; skipped otherwise. -->
   <PropertyGroup><VnavmeshPath Condition="'$(VnavmeshPath)' == ''">$(AppData)\XIVLauncher\installedPlugins\vnavmesh\1.2.3.15\</VnavmeshPath></PropertyGroup>
