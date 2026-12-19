@@ -42,7 +42,18 @@ internal static class Ordering
             check(Before(rank, Duty(30134, 1), Duty(30134, 2), Duty(30134, 3), Duty(30134)), "Thaleia rooms");
             check(Before(rank, Duty(30002), Duty(30003)), "Binding Coil turns 1, 2");
             check(Before(rank, Duty(30016), Duty(30017)), "Final Coil turns 1, 2");
+            // The raids added from the full list: rooms before the final boss, turns in order.
+            foreach (var instance in new uint[] { 30001, 30020, 30029, 30038, 30153, 30163 })
+                check(Before(rank, Duty(instance, 1), Duty(instance, 2), Duty(instance, 3), Duty(instance)), $"raid {instance} rooms");
+            check(Before(rank, Duty(30047, 1), Duty(30047, 2), Duty(30047, 3), Duty(30047, 4), Duty(30047)), "Dun Scaith rooms");
         }
+        check(Before(order.Duty, Duty(30001), Duty(30011), Duty(30020)), "Crystal Tower raids");
+        check(Before(order.Duty, Duty(30003), Duty(30005), Duty(30006), Duty(30007), Duty(30008), Duty(30009), Duty(30010)), "Binding and Second Coil turns");
+        check(Before(order.Duty, Duty(30029), Duty(30038), Duty(30047), Duty(30021), Duty(30022), Duty(30023), Duty(30024)), "Heavensward raids");
+        check(Before(order.Duty, Duty(30049), Duty(30050), Duty(30051), Duty(30052)), "Deltascape turns");
+        check(Before(order.Duty, Duty(30126), Duty(30128), Duty(30130)), "Anabaseios circles");
+        check(Before(order.Duty, Duty(30135), Duty(30137)), "AAC Light-heavyweight M1, M2");
+        check(Before(order.Duty, Duty(30144), Duty(30153), Duty(30163)), "Jeuno, San d'Oria, Windurst");
         check(Before(order.Duty, Duty(30003), Duty(30007)), "Binding Coil before Second Coil");
         check(Before(order.Duty, Duty(30007), Duty(30017)), "Second Coil before Final Coil");
 

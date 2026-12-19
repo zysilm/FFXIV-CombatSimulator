@@ -488,18 +488,43 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
     // printed them from round4\emit.tsv, landing points moved onto the cached navmesh the same way.
     private static readonly DutyBattle[] Raids =
     [
+        // Raids added from the full list (2026-12-19). Landing points are checked on the game's collision files
+        // (Tests/QuestBattle, 30 of 36 probes or more), not on the navmesh cache, which most of these maps lack.
+        // Level 4501008 collision 36/36; bosses: objective text
+        new(30001, 7372, 174, 4501008, 409, "the Labyrinth of the Ancients",
+            [new(2360, 732, "Phlegethon", true)]),
         // Level 4797420 score 36; bosses: objective text
         new(30011, 7373, 372, 4797420, 550, "Syrcus Tower",
             [new(3035, 2824, "Xande", true)]),
+        // Level 5647965 collision 36/36; bosses: objective text
+        new(30020, 7374, 151, 5647965, 774, "the World of Darkness",
+            [new(3322, 3240, "Cloud of Darkness", true)]),
         // Round 4: planmap LVD_gimmick_boss EventObject moved to floor, score 34; bosses: boss name id
         new(30002, 7375, 241, 0, 375, "the Binding Coil of Bahamut - Turn 1",
             [new(2007, 1466, "Caduceus", true)], new Vector3(-24f, 0.46f, -402.1f)),
         // Round 4: planmap LVD_BNPC_boss_07 PopRange moved to floor (boss_01..06 are the node rooms), score 34; bosses: boss name id
         new(30003, 7376, 242, 0, 380, "the Binding Coil of Bahamut - Turn 2",
             [new(2009, 1459, "ADS", true)], new Vector3(6f, -65.75f, 82.6f)),
+        // Turn 4 has no boss: the last wave stands in (its largest enemy marked as the boss); no opening scene in the instance data.
+        // Arena centre, collision 36/36
+        new(30005, 0, 244, 0, 0, "the Binding Coil of Bahamut - Turn 4",
+            [new(2020, 1478, "clockwork dreadnaught", true), new(2018, 1477, "clockwork knight"), new(2017, 1475, "clockwork soldier"),
+             new(2019, 1476, "spinner-rook"), new(2016, 1474, "clockwork bug")], new Vector3(0f, -0.05f, 0f)),
+        // Arena centre, collision 36/36; bosses: boss name id
+        new(30006, 7379, 245, 0, 385, "the Binding Coil of Bahamut - Turn 5",
+            [new(2021, 1482, "Twintania", true)], new Vector3(-3f, 50.01f, -7f)),
         // planmap boss1 layer, score 36; bosses: boss name id
         new(30007, 7380, 355, 0, 476, "the Second Coil of Bahamut - Turn 1",
             [new(2726, 2609, "rafflesia", true)], new Vector3(-272.64f, 10.41f, 32.57f)),
+        // Between the two boss room doors, collision 36/36; bosses: boss name id; no opening scene in the instance data
+        new(30008, 0, 356, 0, 0, "the Second Coil of Bahamut - Turn 2",
+            [new(2732, 2610, "Melusine", true)], new Vector3(-450f, 800f, 70f)),
+        // Centre of the four boss event ranges, collision 36/36; bosses: boss name id
+        new(30009, 7382, 357, 0, 485, "the Second Coil of Bahamut - Turn 3",
+            [new(2738, 2611, "the Avatar", true)], new Vector3(-2.69f, -506.98f, 105.3f)),
+        // Single arena, collision 36/36; bosses: boss name id
+        new(30010, 7383, 358, 0, 489, "the Second Coil of Bahamut - Turn 4",
+            [new(2742, 2612, "Nael deus Darnus", true)], new Vector3(0f, -0.05f, 0f)),
         // Round 4: planmap LVD_gimmick_Boss PopRange moved to floor, score 36; bosses: boss name id
         new(30016, 7384, 193, 0, 631, "the Final Coil of Bahamut - Turn 1",
             [new(3285, 3192, "Imdugud", true)], new Vector3(0f, 0.04f, -281.1f)),
@@ -512,9 +537,28 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // planmap boss1 layer, score 36; bosses: boss name id
         new(30019, 7387, 196, 0, 638, "the Final Coil of Bahamut - Turn 4",
             [new(3304, 3210, "Bahamut Prime", true)], new Vector3(450f, 0f, -2f)),
+        // Level 6082936 collision 36/36; bosses: objective text (Echidna 4631/5107 over the humanoid 4632/5108 by judgment)
+        new(30029, 7450, 508, 6082936, 1063, "the Void Ark",
+            [new(5107, 4631, "Echidna", true)]),
+        // Level 6259663 collision 36/36; bosses: objective text
+        new(30038, 7451, 556, 6259663, 1207, "the Weeping City of Mhach",
+            [new(5729, 4897, "Calofisteri", true)]),
+        // BG layer z2r3_bos06 / 'Unwhere' MapRange, collision 36/36; bosses: objective text (the Hollow body)
+        new(30047, 7452, 627, 0, 1366, "Dun Scaith",
+            [new(6408, 5526, "Diabolos Hollow", true)], new Vector3(350f, -300f, -445f)),
         // Level 5910916 moved to floor, score 36; bosses: boss name id
         new(30021, 7453, 442, 0, 998, "Alexander - The Fist of the Father",
             [new(3776, 3747, "oppressor", true)], new Vector3(-0.04f, -24f, -146.51f)),
+        // Level 5910930 collision 36/36; waves, no single boss: the last wave stands in (the gobwidow marked as the boss)
+        new(30022, 7454, 443, 5910930, 1001, "Alexander - The Cuff of the Father",
+            [new(3851, 3760, "magitek gobwidow G-IX", true), new(3841, 3754, "Gordian hardhelm"), new(3842, 3755, "Gordian hardmind"),
+             new(3849, 3758, "boomtype magitek gobwalker G-VII"), new(3850, 3759, "jagd doll")]),
+        // Level 5910939 collision 36/36; bosses: boss name id
+        new(30023, 7455, 444, 5910939, 1004, "Alexander - The Arm of the Father",
+            [new(3934, 3765, "living liquid", true)]),
+        // Level 5910941 collision 36/36; bosses: boss name id
+        new(30024, 7456, 445, 5910941, 1007, "Alexander - The Burden of the Father",
+            [new(3892, 3772, "the Manipulator", true)]),
         // Level 6211078 score 36; bosses: boss name id
         new(30030, 7457, 520, 6211078, 1120, "Alexander - The Fist of the Son",
             [new(5353, 4687, "Ratfinx Twinkledinks", true)]),
@@ -551,9 +595,15 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Level 6939113 moved to floor, score 36; bosses: boss name id
         new(30049, 7530, 691, 0, 1579, "Deltascape V1.0",
             [new(6767, 5629, "Alte Roite", true)], new Vector3(0f, 0f, 2f)),
+        // Level 6939116 collision 36/36; bosses: boss name id
+        new(30050, 7531, 692, 6939116, 1581, "Deltascape V2.0",
+            [new(7305, 5631, "Catastrophe", true)]),
         // Level 6939118 moved to floor, score 36; bosses: boss name id
         new(30051, 7532, 693, 0, 1583, "Deltascape V3.0",
             [new(7396, 5633, "Halicarnassus", true)], new Vector3(0f, 0f, 2f)),
+        // Level 6939128 collision 36/36; bosses: boss name id (Exdeath, not the later Neo Exdeath)
+        new(30052, 7533, 694, 6939128, 1585, "Deltascape V4.0",
+            [new(7455, 6052, "Exdeath", true)]),
         // Level 7230768 moved to floor, score 34; bosses: boss name id
         new(30059, 7534, 748, 0, 1717, "Sigmascape V1.0",
             [new(8510, 7127, "Phantom Train", true)], new Vector3(0.14f, 0.25f, 7.85f)),
@@ -659,6 +709,9 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Level 9830258 moved to floor, score 36; bosses: objective text
         new(30126, 7673, 1147, 0, 3091, "Anabaseios: The Ninth Circle",
             [new(16085, 12369, "Kokytos", true)], new Vector3(100.01f, 0f, 99.93f)),
+        // Arena centre, collision 36/36 (the Level row is below the floor); bosses: objective text
+        new(30128, 7674, 1149, 0, 3093, "Anabaseios: The Tenth Circle",
+            [new(16153, 12354, "Pandæmonium", true)], new Vector3(100f, 0f, 100f)),
         // Level 9830259 moved to floor, score 36; bosses: objective text
         new(30130, 7675, 1151, 0, 3095, "Anabaseios: The Eleventh Circle",
             [new(16108, 12388, "Themis", true)], new Vector3(99.99f, 0f, 100f)),
@@ -668,6 +721,15 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Level 11004255 score 36; bosses: named by hand
         new(30144, 7739, 1248, 11004255, 3544, "Jeuno: The First Walk",
             [new(18007, 13653, "Shadow Lord", true)]),
+        // Level 11829473 collision 36/36; bosses: boss name in the objective text (the Celestial Nexus)
+        new(30153, 7740, 1304, 11829473, 3703, "San d'Oria: The Second Walk",
+            [new(17935, 14086, "Eald'narche", true)]),
+        // Level 12484443 collision 36/36; bosses: the last named boss (the second phase of the final fight)
+        new(30163, 7741, 1368, 12484443, 3979, "Windurst: The Third Walk",
+            [new(19862, 14730, "Hollow King", true)]),
+        // Level 10501251 collision 36/36; bosses: objective text (Copy Cat: the two clones of the opening)
+        new(30135, 7742, 1225, 10501251, 3489, "AAC Light-heavyweight M1",
+            [new(17052, 12686, "Black Cat", true), new(17053, 13071, "Copy Cat"), new(17053, 13071, "Copy Cat")]),
         // Level 10501272 score 36; bosses: objective text
         new(30137, 7743, 1227, 10501272, 3491, "AAC Light-heavyweight M2",
             [new(16938, 12685, "Honey B. Lovely", true)]),
@@ -1030,12 +1092,38 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // the Clyteum
         Room(104, 1, new(-615f, 0f, 574f), [new(19500, 14716, "eye of the scorpion", true)]),
         Room(104, 2, new(660f, -15f, -141f), [new(19519, 14734, "chort", true)]),
+        // Raids added from the full list (2026-12-19): room positions are checked on the game's collision files.
+        // the Labyrinth of the Ancients: the halls of the three paths (Decay, Vice, Redemption).
+        Room(30001, 1, new(-451f, 25.51f, 21f), [new(2347, 706, "bone dragon", true)]),
+        Room(30001, 2, new(450.8f, 66.21f, 281.7f), [new(2350, 710, "Thanatos", true)]),
+        Room(30001, 3, new(-110f, 68.04f, -370f), [new(2354, 727, "king behemoth", true)]),
         // Alliance raids: planmap "LVD_boss<N>" markers moved onto the cached navmesh; N is the boss number.
         // Syrcus Tower. Round 4: planmap LVD_mboss_0<N> PopRanges, names from the objective text. Room 1 stood in
         // Xande's arena before round 4; it keeps its key (saved profiles), only the position changed.
         Room(30011, 1, new(0f, -589.76f, -156f), [new(3009, 2809, "Scylla", true)]),
         Room(30011, 2, new(2.1f, 0.23f, -179.6f), [new(3031, 2815, "Glasya Labolas", true)]),
         Room(30011, 3, new(14.2f, 600f, -178.6f), [new(3040, 2821, "Amon", true)]),
+        // the World of Darkness: planmap LVD_boss_01..03.
+        Room(30020, 1, new(-147f, 34f, 296f), [new(3584, 3231, "Angra Mainyu", true)]),
+        Room(30020, 2, new(200f, 82.01f, 190f), [new(3580, 3227, "five-headed dragon", true)]),
+        Room(30020, 3, new(0f, -500.28f, -198f), [new(3574, 3234, "Cerberus", true)]),
+        // the Void Ark: LVD_boss_1..3_gimmick event ranges.
+        Room(30029, 1, new(-288f, 196.5f, 0f), [new(5111, 4613, "Cetus", true)]),
+        Room(30029, 2, new(0f, -192f, 130f), [new(5105, 4623, "Irminsul", true), new(5103, 4624, "sawtooth", true)]),
+        Room(30029, 3, new(288f, -415.88f, 138.75f), [new(5139, 4626, "Cuchulainn", true)]),
+        // the Weeping City of Mhach. Boss 3 (Ozma): the arena is a ring around a hole; the point is the boss layer's own
+        // pop where the ring meets the entry bridge (30/36 probes). It has floor in all 24 directions at the spawn distance
+        // (5 m), so the player and a single opponent placed in front of them in any facing stand on the floor
+        // (GroundQuery.Raycast, Tests/QuestBattle/RaidBattles.cs).
+        Room(30038, 1, new(16f, -0.6f, -29f), [new(5687, 4871, "Arachne Eve", true)]),
+        Room(30038, 2, new(-300f, -74.11f, -390f), [new(5671, 4878, "Forgall", true)]),
+        Room(30038, 3, new(280.39f, -445f, -387.89f), [new(5472, 4896, "Ozma", true)]),
+        // Dun Scaith: LVD_BOSS_01/02 pops, the Queen's Graces and the Queen's Pride (the last two are deduced from the
+        // objective order and the BG boss layers).
+        Room(30047, 1, new(326f, 2.87f, 409.5f), [new(6415, 5507, "Deathgaze Hollow", true)]),
+        Room(30047, 2, new(-350f, -7f, 240f), [new(6440, 5509, "Ferdiad Hollow", true)]),
+        Room(30047, 3, new(0f, -600f, -50f), [new(6503, 3780, "Proto Ultima", true)]),
+        Room(30047, 4, new(-350f, 1f, -50f), [new(6479, 5515, "Scathach", true)]),
         // the Royal City of Rabanastre
         Room(30058, 1, new(-310f, 1.5f, 265f), [new(8091, 6929, "Mateus, the Corrupt", true)]),
         Room(30058, 2, new(-320f, 10.46f, -20f), [new(8067, 6922, "Hashmal, Bringer of Order", true)]),
@@ -1069,6 +1157,14 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         Room(30134, 1, new(-945f, -842f, 945f), [new(16460, 11298, "Thaliak", true)]),
         Room(30134, 2, new(-4f, -163.5f, -885f), [new(16420, 11299, "Llymlaen", true)]),
         Room(30134, 3, new(-2f, 50f, 765f), [new(16493, 11300, "Oschon", true)]),
+        // San d'Oria: The Second Walk (Boss<N>_base layers).
+        Room(30153, 1, new(-850f, -900f, 790f), [new(18748, 14053, "Faithbound Kirin", true)]),
+        Room(30153, 2, new(800f, 380f, 800f), [new(18712, 14230, "Omega, the One", true), new(18713, 14231, "Ultima, the Feared", true)]),
+        Room(30153, 3, new(-200f, -900f, 150f), [new(18680, 14043, "Kam'lanaut", true)]),
+        // Windurst: The Third Walk
+        Room(30163, 1, new(0f, 30f, -720f), [new(19871, 14778, "Shantotto the Demon", true)]),
+        Room(30163, 2, new(0f, -450f, 390.2f), [new(19804, 14529, "Alexander Resurrected", true)]),
+        Room(30163, 3, new(-820f, -900f, -820f), [new(19950, 14779, "Promathia", true)]),
     ];
 
     private static readonly Dictionary<uint, DutyBattle> ByKey = All.Concat(Intermediate).ToDictionary(d => d.Key);
