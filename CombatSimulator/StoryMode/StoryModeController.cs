@@ -103,6 +103,9 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
             ImGui.PushTextWrapPos(380f * ImGuiHelpers.GlobalScale);
             ImGui.TextUnformatted("The stories may contain spoilers for the game's story.");
             ImGui.TextUnformatted("The story texts were written by AI based on the game's story.");
+            ImGui.PushStyleColor(ImGuiCol.Text, new Vector4(1f, .35f, .3f, 1f));
+            ImGui.TextUnformatted("This feature is experimental and may be removed at any time.");
+            ImGui.PopStyleColor();
             ImGui.PopTextWrapPos();
             ImGui.Spacing();
             if (ImGui.Button("Turn on")) answer = true;

@@ -130,7 +130,6 @@ public sealed unsafe partial class CombatSimulatorPlugin
         }
         var chapterNames = chapters!;
         var kindNames = fightKinds!;
-        storyMode?.DrawOption(); // Plugin.StoryMode.cs
         var width = ImGui.GetContentRegionAvail().X - 8;
         ImGui.SetNextItemWidth(width);
         changed |= ImGui.InputTextWithHint("##fightSearch", "Battle, map or character", ref fightSearch, 128);
@@ -158,7 +157,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var notice = travelNotice ?? leftover;
         // Reserve room for the selection, notice, destination, event warning and launch row.
         var line = ImGui.GetTextLineHeightWithSpacing();
-        var footer = line * (notice != null ? 5 : 3) + ImGui.GetFrameHeightWithSpacing() + 16f;
+        var footer = line * (notice != null ? 5 : 3) + ImGui.GetFrameHeightWithSpacing() + 16f + mainWindow.WarSelectorFooter;
         var listHeight = MathF.Max(line * 7, ImGui.GetContentRegionAvail().Y - footer);
         if (ImGui.BeginListBox("##fights", new Vector2(width, listHeight)))
         {
