@@ -74,7 +74,8 @@ internal static class Harness
     /// <param name="Twist">Angle between pelvis and chest, relative to the reference pose, once settled (radians).</param>
     /// <param name="ArmSpeed">Fastest an arm moved after the first half second, m/s.</param>
     /// <param name="Drift">Furthest any body moved from where it started, with no gravity (m): what the volumes do to each other by merely overlapping.</param>
-    private readonly record struct Lying(float[] Clearance, float[] Natural, float Speed, float Twist = 0f, float ArmSpeed = 0f, float Drift = 0f);
+    private readonly record struct Lying(float[] Clearance, float[] Natural, float Speed, float Twist = 0f, float ArmSpeed = 0f, float Drift = 0f,
+        float Press = 0f, float SoftRaw = 0f, float SoftDepth = 0f, float SoftWidth = 0f, float SoftStretch = 1f, Vector3 SoftStretchAt = default);
 
     // How many joints of the real rig each link of this one stands for: the clavicle, the neck and
     // the upper-knee stub are left out here. The ragdoll lets bodies up to two joints apart overlap.
@@ -96,6 +97,8 @@ internal static class Harness
             if (sklb == null) { Console.WriteLine($"{body.Label}: no skeleton"); continue; }
             var skeleton = Skeleton.Read(sklb);
             var targets = new HashSet<string>(FfxivHumanoidProfile.Profile.FitTargets.Select(t => t.Bone));
+            var soft = new StructuralMeshSampler.SoftTissue(skeleton.Names, skeleton.Parents, skeleton.Model, targets);
+            var collected = targets.Concat(soft.Bones.Keys).ToHashSet();
             var samples = new Dictionary<string, List<Sample>>();
             var loaded = 0;
             var watch = new Stopwatch();
@@ -108,7 +111,7 @@ internal static class Harness
                 StructuralMeshSampler.Collect(data, uint.MaxValue, new bool[data.Shapes.Length],
                     body.Race == body.SourceRace ? null : names => StructuralMeshSampler.RaceDeformation(
                         pbd, (ushort)body.SourceRace, (ushort)body.Race, names, skeleton.Names, skeleton.Parents),
-                    targets, samples);
+                    collected, samples, soft);
                 watch.Stop();
             }
             if (loaded < 2) continue;
@@ -126,7 +129,11 @@ internal static class Harness
                 int bone = skeleton.Index(target.Bone), child = skeleton.Index(target.Child);
                 if (bone < 0 || child < 0 || !samples.TryGetValue(target.Bone, out var list)) { reasons.Add($"{target.Bone}: no samples"); continue; }
                 if (Fitter.TryFit(target, height, skeleton.Model[bone], skeleton.Model[child].Translation, list, At("j_kubi") - At("j_kosi"), out var fit, out var reason))
+                {
+                    if (soft.Surface.TryGetValue(target.Bone, out var softSurface))
+                        Fitter.MeasureSoftGive(fit, skeleton.Model[bone], softSurface, StructuralMeshSampler.SoftTissue.Forward);
                     fits[target.Bone] = fit;
+                }
                 else reasons.Add($"{target.Bone}: {reason}");
             }
             foreach (var (left, right) in FfxivHumanoidProfile.Profile.FitPairs)
@@ -183,6 +190,7 @@ internal static class Harness
                 skin[bone] = samples.TryGetValue(bone, out var list)
                     ? list.Where(s => s.Influence >= 0.5f).Select(s => s.Position).ToList() : new();
 
+            var tissue = SoftSkin.Create(fits, newVolumes, skeleton, soft, samples);
             var lying = new Lying[6];
             var driftBefore = Lie(pool, skeleton, oldVolumes, skin, -forward, weightless: true).Drift;
             var driftAfter = Lie(pool, skeleton, newVolumes, skin, -forward, weightless: true).Drift;
@@ -192,12 +200,26 @@ internal static class Harness
             foreach (var (slot, name, direction) in new[] { (0, "supine", -forward), (2, "prone", forward), (4, "side", Vector3.UnitX) })
             {
                 var before = lying[slot] = Lie(pool, skeleton, oldVolumes, skin, direction);
-                var after = lying[slot + 1] = Lie(pool, skeleton, newVolumes, skin, direction);
+                var after = lying[slot + 1] = Lie(pool, skeleton, newVolumes, skin, direction, tissue: tissue);
                 var line = $"   {name,-6} skin above ground, cm (built-in -> fitted | a rigid body at best):";
                 for (var i = 0; i < Reported.Length; i++)
                     line += $"  {ReportedNames[i]} {before.Clearance[i] * 100:+0.0;-0.0}->{after.Clearance[i] * 100:+0.0;-0.0}|{after.Natural[i] * 100:0.0}";
                 Console.WriteLine(line + $"   speed {before.Speed * 100:F1}->{after.Speed * 100:F1} cm/s, waist bend {before.Twist * 57.3f:F0}->{after.Twist * 57.3f:F0} deg, arm peak {before.ArmSpeed:F1}->{after.ArmSpeed:F1} m/s");
+                if (tissue != null)
+                    Console.WriteLine($"          soft tissue pressed {after.Press:F2}: deepest {after.SoftRaw * 100:F1} -> {after.SoftDepth * 100:F1} cm below ground, width {after.SoftWidth * 100:+0.0;-0.0} %, most stretched skin {after.SoftStretch:F2} at {after.SoftStretchAt * 100:F0} cm");
                 if (!body.Verified || fits.Count < FfxivHumanoidProfile.Profile.FitTargets.Length) continue;
+                if (tissue != null && body.Naked)
+                {
+                    Check(after.SoftDepth < 0.02f, $"{name}: soft tissue is {after.SoftDepth * 100:F1} cm below the ground");
+                    if (slot == 0) Check(after.Press == 0f, $"{name}: soft tissue is flattened");
+                    if (slot == 2)
+                    {
+                        Check(after.Press > 0.5f, $"{name}: soft tissue is not flattened");
+                        // A body mod shares this skin with the trunk and spreads 7-12 %; the game's own models do not.
+                        Check(after.SoftWidth is > 0.05f and < 0.18f, $"{name}: soft tissue grows {after.SoftWidth * 100:F1} % wider");
+                    }
+                    Check(after.SoftStretch < 1.6f, $"{name}: skin is stretched {after.SoftStretch:F2} times");
+                }
 
                 if (slot == 4)
                 {
@@ -337,7 +359,7 @@ internal static class Harness
     /// reference pose would have it.
     /// </summary>
     private static Lying Lie(BufferPool pool, Skeleton skeleton, List<Volume> volumes, Dictionary<string, List<Vector3>> skin, Vector3 down,
-        bool weightless = false)
+        bool weightless = false, SoftSkin? tissue = null)
     {
         var noContact = new HashSet<(int, int)>();
         var startOverlap = new StartOverlapAllowance();
@@ -415,14 +437,20 @@ internal static class Harness
             return sorted.Count == 0 ? 0f : sorted[(int)(sorted.Count * 0.04f)];
         }
         var rigidFloor = Fitted.Where(b => skin[b].Count > 0).Min(b => Lowest(skin[b].Select(p => -Vector3.Dot(p, down))));
+        Vector3 Settled(string bone, Vector3 p)
+        {
+            var body = simulation.Bodies.GetBodyReference(handles[bone]);
+            var from = start[bone];
+            return body.Pose.Position + Vector3.Transform(World(p) - from.Position, Quaternion.Normalize(body.Pose.Orientation * Quaternion.Inverse(from.Orientation)));
+        }
+        // What the ground does to the soft tissue on the trunk: that skin is judged as it is drawn.
+        var (press, normal) = tissue?.Pressed(p => Settled(tissue.Trunk, p)) ?? (Array.Empty<float>(), Vector3.UnitY);
         var clearance = new float[Reported.Length];
         var natural = new float[Reported.Length];
         for (var i = 0; i < Reported.Length; i++)
         {
-            var body = simulation.Bodies.GetBodyReference(handles[Reported[i]]);
-            var from = start[Reported[i]];
-            var delta = Quaternion.Normalize(body.Pose.Orientation * Quaternion.Inverse(from.Orientation));
-            clearance[i] = Lowest(skin[Reported[i]].Select(p => (body.Pose.Position + Vector3.Transform(World(p) - from.Position, delta)).Y));
+            var bone = Reported[i];
+            clearance[i] = Lowest(skin[bone].Select(p => Settled(bone, bone == tissue?.Trunk ? tissue.Flatten(p, press, normal) : p).Y));
             // The legs swing down at the hip, so a thigh can always reach the ground.
             natural[i] = Reported[i].StartsWith("j_asi") ? 0f : Lowest(skin[Reported[i]].Select(p => -Vector3.Dot(p, down))) - rigidFloor;
         }
@@ -432,8 +460,23 @@ internal static class Harness
         Quaternion Turned(string bone) => Quaternion.Normalize(simulation.Bodies.GetBodyReference(handles[bone]).Pose.Orientation * Quaternion.Inverse(start[bone].Orientation));
         var between = Quaternion.Normalize(Quaternion.Inverse(Turned("j_kosi")) * Turned("j_sebo_c"));
         var twist = 2f * MathF.Acos(Math.Clamp(MathF.Abs(between.W), 0f, 1f));
+        var lying = new Lying(clearance, natural, speed, twist, armSpeed);
+        if (tissue != null)
+        {
+            float Depth(Func<Vector3, Vector3> at)
+            {
+                var heights = tissue.Surface.Select(p => Settled(tissue.Trunk, at(p)).Y).OrderBy(y => y).ToList();
+                return heights.Count == 0 ? 0f : -heights[(int)(heights.Count * 0.02f)];
+            }
+            var (width, stretch, stretchAt) = tissue.Shape(press, normal);
+            lying = lying with
+            {
+                Press = press.Max(), SoftRaw = Depth(p => p), SoftDepth = Depth(p => tissue.Flatten(p, press, normal)),
+                SoftWidth = width, SoftStretch = stretch, SoftStretchAt = stretchAt,
+            };
+        }
         simulation.Dispose();
-        return new Lying(clearance, natural, speed, twist, armSpeed);
+        return lying;
     }
 
     /// <summary>Properties of the fit that do not depend on any particular body.</summary>

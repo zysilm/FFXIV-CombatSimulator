@@ -13,6 +13,10 @@ place); it reads files through Lumina and never opens a game process. The model 
 plugin's, called by reflection; the fit, the sampler and the hull shape are the production sources.
 Modded bodies are included when the mod folder named in `Harness.cs` exists.
 
+Skin on soft tissue is judged as it is drawn: flattened by the ground, through the library's `SoftFlattening`
+(`SoftSkin.cs`). The checks are its depth below the ground (2 cm at most), that it spreads sideways face down
+and stays as it is on the back, and that the skin is not torn.
+
 Options: `--only=<text>` runs the bodies whose label contains the text, `--trace` prints every body's
 speed and height once a second while it settles.
 
