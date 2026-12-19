@@ -87,31 +87,45 @@ internal static class GameData
                 { TaskMap: true } duty && duty.Zone == field.EventZone, $"{field.Roster.Title}: event map");
         }
 
-        // Earlier fights of a quest battle: the quest battle's maps, own place, music and characters.
+        // Earlier fights of a main entry (quest battle or solo duty): its maps, own place, music and characters.
+        // The main entries that changed with them are checked the same way.
         var bgms = game.GetExcelSheet<BGM>()!;
         var situations = game.GetExcelSheet<BGMSituation>()!;
         var instances = game.GetExcelSheet<InstanceContent>()!;
         uint Song(uint battle, uint zone) => CombatSimulator.Effects.BattleMusicSelection.Choose(battle, territories.GetRow(zone), territories,
             i => bgms.GetRowOrDefault(i), i => situations.GetRowOrDefault(i), i => instances.GetRowOrDefault(i));
-        var mains = PreBattle.All.Select(p => p.Main).Distinct().ToArray();
+        // Quest battles whose enemies or place were corrected without a Pre are listed here.
+        var changed = new uint[] { 64, 104, 106, 110, 111, 181 };
+        var mains = PreBattle.All.Select(p => p.Main).Distinct().Concat(QuestRosterMap.All.Where(r => changed.Contains(r.Battle))).ToArray();
+        // The main entry's music, where a main is fixed by the catalogue (everything else must only play something).
+        var mainMusic = new Dictionary<uint, uint> { [155] = 207, [191] = 173, [36] = 94, [160] = 406 };
         foreach (var roster in mains.Concat(PreBattle.All.Select(p => p.Roster)))
         {
             foreach (var actor in roster.Enemies.Concat(roster.Allies)) Actor(roster, actor);
+            var pre = PreBattle.Find(roster.Battle);
             var main = PreBattle.QuestBattleOf(roster.Battle);
             var (field, duty) = QuestMap.ResolveBoth(roster.Battle, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
-            Check((field?.Zone, duty?.Zone) == (main == 155 ? (635u, 659u) : (820u, 863u)) && field!.Position == duty!.Position, $"{roster.Title}: maps");
-            if (PreBattle.Find(roster.Battle) is { } pre) Check(field!.Position == pre.Point, $"{roster.Title}: place");
-            Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == battles.GetRow(main).Quest.RowId, $"{roster.Title}: quest lookup");
-            foreach (var zone in new[] { field!.Zone, duty!.Zone })
+            var (mainField, mainDuty) = QuestMap.ResolveBoth(main, id => territories.GetRowOrDefault(id), id => levels.GetRowOrDefault(id));
+            Check((field ?? duty) != null && (field?.Zone, duty?.Zone) == (mainField?.Zone, mainDuty?.Zone) &&
+                (field == null || duty == null || field.Position == duty.Position), $"{roster.Title}: maps");
+            if (pre != null) Check((field ?? duty)!.Position == pre.Point && (duty ?? field)!.Position == pre.Point, $"{roster.Title}: place");
+            Check(QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) == QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) &&
+                QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) != 0, $"{roster.Title}: quest lookup");
+            foreach (var zone in new[] { field?.Zone, duty?.Zone }.OfType<uint>())
             {
-                Check(Song(roster.Battle, zone) == (main == 155 ? 207u : roster.Battle == 131263 ? 206u : 173u), $"{roster.Title}: music {Song(roster.Battle, zone)}");
-                Check(CombatSimulator.Effects.SceneClimate.Resolve(roster.Battle, territories.GetRow(zone), territories) is var climate && climate != default &&
+                var song = Song(roster.Battle, zone);
+                // A Pre plays its main entry's track unless it names one: the scripted track of A Feast of Lies, or none.
+                uint expected = roster.Battle == 131263 ? 206u : pre?.Music == PreBattle.NormalTrack ? 0 : pre != null ? Song(main, zone) : mainMusic.GetValueOrDefault(roster.Battle);
+                Check(song > 1 && (expected == 0 || song == expected) && (pre?.Music != PreBattle.NormalTrack || song != mainMusic[main]), $"{roster.Title}: music {song}");
+                Check(CombatSimulator.Effects.SceneClimate.Resolve(roster.Battle, territories.GetRow(zone), territories) is var climate &&
+                    (climate != default || main is not (155 or 191)) &&
                     climate == CombatSimulator.Effects.SceneClimate.Resolve(main, territories.GetRow(zone), territories), $"{roster.Title}: climate {climate}");
             }
 #if VNAVMESH
-            var (meshes, standing, score) = Landing.Probe(territories.GetRow(field.Zone).Bg.ExtractText(), field.Position);
+            var at = field ?? duty!;
+            var (meshes, standing, score) = Landing.Probe(territories.GetRow(at.Zone).Bg.ExtractText(), at.Position);
             Check(meshes > 0 && standing == meshes && score >= 30, $"{roster.Title}: landing ({standing}/{meshes} meshes, score {score}/36)");
-            Console.WriteLine($"  {roster.Battle} {roster.Title}: {field.Position} {standing}/{meshes} meshes, {score}/36");
+            Console.WriteLine($"  {roster.Battle} {roster.Title}: {at.Position} {standing}/{meshes} meshes, {score}/36");
 #endif
         }
 
@@ -129,13 +143,13 @@ internal static class GameData
             Check(normal == null || special == null || normal.Zone != special.Zone &&
                 territories.GetRow(normal.Zone).Bg.ExtractText() == territories.GetRow(special.Zone).Bg.ExtractText(), $"{roster.Title}: maps differ in layout");
             var duty = DutyBattle.Find(roster.Battle);
-            var group = duty != null ? duty.Kind : FieldBattle.Find(roster.Battle) != null ? "Solo duty" : "Quest battle";
+            var group = duty != null ? duty.Kind : FieldBattle.Find(PreBattle.QuestBattleOf(roster.Battle)) != null ? "Solo duty" : "Quest battle";
             if (!kinds.TryGetValue(group, out var row)) kinds[group] = row = new int[4];
             row[normal != null ? special != null ? 0 : 1 : special != null ? 2 : 3]++;
         }
         foreach (var (group, row) in kinds.OrderBy(k => k.Key))
             Console.WriteLine($"  {group}: both {row[0]}, normal only {row[1]}, event only {row[2]}, none {row[3]}");
-        Check(kinds["Quest battle"].SequenceEqual(new[] { 150, 0, 14, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 9, 0, 39, 0 }) &&
+        Check(kinds["Quest battle"].SequenceEqual(new[] { 154, 0, 16, 0 }) && kinds["Solo duty"].SequenceEqual(new[] { 14, 0, 41, 0 }) &&
             kinds["Dungeon"].SequenceEqual(new[] { 0, 0, 307, 0 }) && kinds["Trial"].SequenceEqual(new[] { 0, 0, 104, 0 }) &&
             kinds["Raid"].SequenceEqual(new[] { 0, 0, 96, 0 }), "map kind counts");
 

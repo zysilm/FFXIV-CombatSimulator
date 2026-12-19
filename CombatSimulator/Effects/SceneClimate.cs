@@ -8,6 +8,9 @@ internal readonly record struct SceneClimate(int? Minute, byte? Weather)
     internal static SceneClimate Resolve(uint battle, TerritoryType current, IEnumerable<TerritoryType> territories)
     {
         TerritoryType? source = null;
+        // An earlier fight has the climate of its main entry.
+        var questBattle = PreBattle.QuestBattleOf(battle);
+        battle = questBattle;
         if (FieldBattle.Find(battle) is { } field)
         {
             foreach (var t in territories)
@@ -19,7 +22,6 @@ internal readonly record struct SceneClimate(int? Minute, byte? Weather)
         }
         else
         {
-            var questBattle = PreBattle.QuestBattleOf(battle);
             foreach (var t in territories)
                 if (battle != 0 && t.QuestBattle.RowId == questBattle &&
                     t.Bg.ExtractText() == current.Bg.ExtractText()) { source = t; break; }

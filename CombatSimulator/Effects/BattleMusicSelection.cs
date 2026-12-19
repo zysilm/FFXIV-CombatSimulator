@@ -12,6 +12,10 @@ internal static class BattleMusicSelection
         bool Valid(uint id) => id is > 1 and <= ushort.MaxValue &&
             song(id) is { } b && b.File.ExtractText().Length > 0;
         uint Field(uint id) => situation(id)?.BattleID.RowId ?? 0;
+        // An earlier fight plays its main entry's music unless it names a track of its own.
+        var named = PreBattle.Find(battle)?.Music;
+        var questBattle = PreBattle.QuestBattleOf(battle);
+        battle = questBattle;
         if (FieldBattle.Find(battle) is { } fieldBattle && instance(fieldBattle.Instance) is { } solo &&
             solo.InstanceContentType.RowId == 7 && Valid(solo.BGM.RowId)) return solo.BGM.RowId;
         if (DutyBattle.Find(battle) is { } duty && instance(duty.Instance) is { } content &&
@@ -35,9 +39,8 @@ internal static class BattleMusicSelection
         }
         else if (battle != 0)
         {
-            var questBattle = PreBattle.QuestBattleOf(battle);
             // A Feast of Lies names a track per phase; its own entry is the last one, against Ran'jit.
-            var named = PreBattle.Find(battle)?.Music ?? (questBattle == 191 ? "BGM_RANJIT_BATTLE" : null);
+            named ??= questBattle == 191 ? "BGM_RANJIT_BATTLE" : null;
             foreach (var t in territories)
             {
                 if (t.QuestBattle.RowId != questBattle) continue;

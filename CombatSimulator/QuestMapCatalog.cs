@@ -80,6 +80,8 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
             t.ContentFinderCondition.RowId != 0 || t.ContentFinderCondition.ValueNullable?.Content.RowId != 0)
             return null;
 
+        var at = QuestMapAnchors.Landing(battle) ?? new Vector3(l.X, l.Y, l.Z);
+        bool placed = QuestMapAnchors.Landing(battle) != null;
         // Yanxia has no duty Level rows. Use the pre-battle objective on the same map.
         if (battle == 163)
         {
@@ -95,9 +97,9 @@ internal sealed record QuestMap(uint Zone, Vector3 Position, string Name, bool E
                 target.Bg.ExtractText() != t.Bg.ExtractText() ||
                 target.ContentFinderCondition.ValueNullable is not { } finder ||
                 finder.ContentLinkType != 5 || finder.Content.RowId != battle) return null;
-            return new(eventZone, new(l.X, l.Y, l.Z), target.PlaceName.Value.Name.ExtractText(), l.Type != 40, true);
+            return new(eventZone, at, target.PlaceName.Value.Name.ExtractText(), placed || l.Type != 40, true);
         }
-        return new(zone, new(l.X, l.Y, l.Z), t.PlaceName.Value.Name.ExtractText(), l.Type != 40, taskMap);
+        return new(zone, at, t.PlaceName.Value.Name.ExtractText(), placed || l.Type != 40, taskMap);
     }
 
     // What Fight Only can offer: the open-world map, the event map, either or both.
@@ -126,7 +128,9 @@ internal static class QuestCategory
     // Zero for dungeons, trials and unknown rows.
     internal static uint QuestOf(uint battle, Func<uint, QuestBattle?> row)
     {
+        // An earlier fight belongs to its main entry's quest.
+        battle = PreBattle.QuestBattleOf(battle);
         if (FieldBattle.Find(battle) is { } field) return field.Quest;
-        return DutyBattle.Find(battle) == null && row(PreBattle.QuestBattleOf(battle)) is { } quest ? quest.Quest.RowId : 0;
+        return DutyBattle.Find(battle) == null && row(battle) is { } quest ? quest.Quest.RowId : 0;
     }
 }

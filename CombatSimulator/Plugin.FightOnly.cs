@@ -73,7 +73,7 @@ public sealed unsafe partial class CombatSimulatorPlugin
         var map = normal ?? special;
         var duty = DutyBattle.Find(roster.Battle);
         var kind = duty == null ? 2 : DutyKind(duty);
-        var zone = FieldBattle.Find(roster.Battle)?.EventZone ?? map?.Zone ?? 0;
+        var zone = FieldBattle.Find(PreBattle.QuestBattleOf(roster.Battle))?.EventZone ?? map?.Zone ?? 0;
         var expansion = Services.DataManager.GetExcelSheet<TerritoryType>().GetRowOrDefault(zone)?.ExVersion.RowId;
         // A quest belongs to its own expansion and journal group, wherever it is fought.
         var questId = QuestCategory.QuestOf(roster.Battle,

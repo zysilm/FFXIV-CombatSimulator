@@ -58,22 +58,23 @@ internal sealed class BattleNames
         foreach (var roster in list)
         {
             string? title = null;
-            if (DutyBattle.Find(roster.Battle) is { } duty)
+            // An earlier fight is named after its main entry.
+            var pre = PreBattle.Find(roster.Battle);
+            var main = pre?.Battle ?? roster.Battle;
+            if (DutyBattle.Find(main) is { } duty)
             {
                 if (dutyNames.TryGetValue(duty.Instance, out var dutyName))
                     title = duty.RoomNumber == 0 ? dutyName
                         : $"{dutyName} - Boss {duty.RoomNumber}: {names.Actors(duty.Bosses, " & ")}";
             }
-            else if (FieldBattle.Find(roster.Battle) is { } field)
+            else if (FieldBattle.Find(main) is { } field)
                 title = dutyNames.GetValueOrDefault(field.Instance);
-            else if (QuestCategory.QuestOf(roster.Battle, id => battles.GetRowOrDefault(id)) is var questId and not 0 &&
+            else if (QuestCategory.QuestOf(main, id => battles.GetRowOrDefault(id)) is var questId and not 0 &&
                 quests.GetRowOrDefault(questId) is { } quest)
-            {
                 title = Text(quest.Name);
-                if (title != null && PreBattle.Find(roster.Battle) is { } pre)
-                    title = $"{title} - Pre {pre.Number}: {(string.Equals(title, pre.Main.Title, StringComparison.OrdinalIgnoreCase)
-                        ? pre.Who : names.Actors(pre.Enemies.Take(pre.Leads), " & "))}";
-            }
+            if (title != null && pre != null)
+                title = $"{title} - Pre {pre.Number}: {(string.Equals(title, pre.Main.Title, StringComparison.OrdinalIgnoreCase)
+                    ? pre.Who : names.Actors(pre.Enemies.Take(pre.Leads), " & "))}";
             if (title != null) names.titles[roster.Battle] = title;
         }
         return names;

@@ -73,17 +73,20 @@ internal sealed record FieldBattle(uint Instance, uint EventZone, uint Field, ui
     internal static FieldBattle? Find(uint key) => Array.Find(All, f => f.Roster.Battle == key);
 }
 
-// An earlier fight of a quest battle, listed before it as "<quest> - Pre N: <who>". It shares the quest
-// battle's maps, weather and music; only the place and the characters are its own. Key = QuestBattle row
-// + Number * 65536 (duties carry the high bit, so the two never meet). Cut is always zero: the journal
-// only leads to the quest battle itself. Who is the English label; other languages name the Leads.
-// Music is the QuestBattle script key of the fight's own track, null for the quest battle's.
+// An earlier fight of a battle, listed before it as "<title> - Pre N: <who>". The battle is any main entry:
+// a quest battle or a solo duty. It shares that battle's maps, weather and music; only the place and the
+// characters are its own. Key = main key + Number * 65536 (a solo duty's key carries the high bit, so the
+// two kinds never meet). Cut is the journal scene that starts this fight, zero when none does; the main
+// entry then keeps the scene after it. Who is the English label; other languages name the Leads.
+// Music is the QuestBattle script key of the fight's own track, null for the main entry's; NormalTrack
+// skips the scripted tracks and plays the map's ordinary battle music.
 internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 Point,
-    QuestActor[] Enemies, QuestActor[] Allies, int Leads = 1, string? Music = null)
+    QuestActor[] Enemies, QuestActor[] Allies, int Leads = 1, string? Music = null, uint Cut = 0)
 {
+    internal const string NormalTrack = "";
     internal uint Key => Battle + (Number << 16);
-    internal QuestRoster Main => Array.Find(QuestRosterMap.All, r => r.Battle == Battle)!;
-    internal QuestRoster Roster => new(Key, 0, $"{Main.Title} - Pre {Number}: {Who}", Enemies, Allies);
+    internal QuestRoster Main => Array.Find(QuestRosterMap.Mains, r => r.Battle == Battle)!;
+    internal QuestRoster Roster => new(Key, Cut, $"{Main.Title} - Pre {Number}: {Who}", Enemies, Allies);
 
     private static readonly QuestActor[] RhalgrAllies =
         [new(7320, 4130, "Alphinaud"), new(7322, 5239, "Alisaie"), new(7324, 4740, "Pipin of the Steel Heart"), new(7323, 4846, "Krile")];
@@ -116,6 +119,61 @@ internal sealed record PreBattle(uint Battle, uint Number, string Who, Vector3 P
         new(191, 2, "red and blue jongleurs", new(-1.07f, 6f, -35.3f),
             [new(10585, 8648, "red jongleur", true), new(10584, 8649, "blue jongleur", true)],
             [new(10596, 4130, "Alphinaud")], Leads: 2, Music: "BGM_CALCO_BRINA_BATTLE"),
+        // Faded Memories: the shades Elidibus raises, in the duty's order. Places: the duty's own markers.
+        new(0x80000000u | 5041, 1, "Gaius and tribunes", new(-187.07f, -281.11f, 200.78f),
+            [new(12053, 2136, "Gaius van Baelsar", true), new(12050, 2118, "Livia sas Junius"),
+             new(12051, 2160, "Rhitahtyn sas Arvina"), new(12052, 2135, "Nero tol Scaeva")],
+            []),
+        new(0x80000000u | 5041, 2, "Crystal Braves", new(-186.09f, -281.11f, 253.65f),
+            [new(12057, 9674, "Ilberd", true), new(12056, 9672, "Laurentius"), new(12055, 9671, "Yuyuhase")],
+            []),
+        new(0x80000000u | 5041, 3, "Heavens' Ward", new(-252.1f, -266f, 302.95f),
+            [new(12061, 3632, "King Thordan", true), new(12060, 3633, "Ser Zephirin"),
+             new(12058, 3639, "Ser Grinnaux"), new(12059, 3642, "Ser Charibert")],
+            []),
+        new(0x80000000u | 5041, 4, "Nidhogg", new(-224.13f, -266f, 441.53f),
+            [new(12065, 3458, "Nidhogg", true)],
+            []),
+        // The Will of the Moon: the same spot as the duty's own entry, which stands at Nhaama's Retreat.
+        new(0x80000000u | 5026, 1, "Sadu", new(-210.3f, 2.7f, 519.3f),
+            [new(9376, 6152, "Sadu Heavensflame", true)],
+            []),
+        // Death Unto Dawn: the stages before Ifrit, each with the Scions who hold it.
+        new(0x80000000u | 5044, 1, "Lunar Odin", new(146.5f, -16.01f, 69.5f),
+            [new(12800, 10034, "Lunar Odin", true)],
+            [new(12779, 9348, "Thancred"), new(12780, 8378, "Y'shtola"), new(12778, 9349, "Urianger")]),
+        new(0x80000000u | 5044, 2, "Lunar Ravana", new(-142f, -16f, 68f),
+            [new(12801, 10037, "Lunar Ravana", true)],
+            [new(12775, 10011, "G'raha Tia"), new(12773, 9869, "Alisaie")]),
+        // As Goes Light, So Goes Darkness: the Vault's guards (the entry's old content), then the two knights.
+        new(150, 1, "Vault guards", new(-9f, -300f, 86.8f),
+            [new(5258, 3841, "Vault ostiary", true), new(5262, 3842, "Vault friar"), new(5263, 3842, "Vault friar"),
+             new(5261, 4401, "Vault auditor"), new(5261, 4401, "Vault auditor")],
+            [new(5271, 4595, "Aymeric the Blue"), new(5272, 4596, "Artoirel Ironbone"), new(5270, 713, "Thancred")]),
+        new(150, 2, "knights of day and night", new(1f, -300f, -30f),
+            [new(5266, 4598, "diurnal knight", true), new(5267, 4599, "nocturnal knight", true), new(5264, 3843, "Vault deacon")],
+            [new(5271, 4595, "Aymeric the Blue"), new(5272, 4596, "Artoirel Ironbone")], Leads: 2),
+        new(160, 1, "bridge guard", new(-142.16f, 40.2f, -59.75f),
+            [new(6902, 5972, "12th Legion predator", true), new(6902, 5972, "12th Legion predator", true),
+             new(6793, 5968, "12th Legion hoplomachus"), new(6793, 5968, "12th Legion hoplomachus"),
+             new(6794, 5969, "12th Legion signifer"), new(6794, 5969, "12th Legion signifer")],
+            [new(6787, 5659, "Conrad Farsight"), new(6786, 5970, "Lyse"), new(6788, 5964, "Arenvald")]),
+        new(61, 1, "false inquisitor", new(-891f, 228f, -1f),
+            [new(1746, 2083, "Inquisitor Guillaime", true), new(1748, 1293, "wyrmhound"),
+             new(1748, 1293, "wyrmhound"), new(1748, 1293, "wyrmhound")],
+            [new(1750, 2085, "Drillemont the Honest"), new(1751, 2086, "House Durendaire knight"), new(1752, 2086, "House Durendaire knight")]),
+        // Feint and Strike: the raid on Swiftperch (scene 208 leads in), then the masked mage. The Ascian's
+        // track belongs to him alone.
+        new(36, 1, "Baenryss", new(658.8f, 9.5f, 489.6f),
+            [new(906, 1373, "Baenryss of the Deep", true), new(907, 978, "drowned outranger"), new(908, 977, "drowned brawler"),
+             new(914, 975, "drowned diviner"), new(915, 976, "drowned saltmage")],
+            [new(910, 982, "Ryssfloh"), new(909, 836, "Glazrael Saltwind"), new(911, 981, "Yellowjacket"), new(912, 981, "Yellowjacket")],
+            Music: NormalTrack, Cut: 208),
+        new(181, 1, "imperial raiders", new(558.23f, .23f, 788.95f),
+            [new(8626, 5579, "imperial eques", true), new(8626, 5579, "imperial eques", true),
+             new(8627, 5577, "imperial hoplomachus"), new(8627, 5577, "imperial hoplomachus"), new(8628, 5581, "imperial signifer")],
+            [new(8624, 7054, "Tansui the Foxed"), new(8622, 6381, "Yugiri Mistwalker"), new(8620, 4130, "Alphinaud"),
+             new(8633, 7136, "Confederate lancer")], Cut: 1676),
     ];
 
     internal static PreBattle? Find(uint key) => Array.Find(All, p => p.Key == key);
@@ -145,10 +203,9 @@ internal static class QuestRosterMap
             [new(924, 946, "Quzal Huatotl the Shrieker", true), new(925, 193, "Ixali lostwing"),
              new(926, 194, "Ixali slowbeak"), new(927, 947, "Ixali sincaller")],
             [new(922, 948, "Galfrid the Gallant"), new(920, 619, "Yda"), new(921, 620, "Papalymo")]),
-        new(36, 208, "Feint and Strike",
-            [new(906, 1373, "Baenryss of the Deep", true), new(907, 978, "Drowned outranger"),
-             new(908, 977, "Drowned brawler"), new(915, 976, "Drowned saltmage")],
-            [new(910, 982, "Ryssfloh"), new(911, 981, "Yellowjacket"), new(913, 729, "Y'shtola")]),
+        new(36, 209, "Feint and Strike",
+            [new(918, 617, "masked mage", true), new(917, 980, "lesser gargoyle")],
+            [new(913, 729, "Y'shtola")]),
         new(38, 194, "Duty, Honor, Country",
             [new(891, 949, "Garibald the Fargone", true), new(892, 974, "Lawless bowman"),
              new(893, 973, "Lawless fistfighter"), new(896, 972, "Lawless spellweaver")],
@@ -170,7 +227,7 @@ internal static class QuestRosterMap
             [new(1020, 996, "imperial decurion", true), new(1023, 995, "imperial funditor"), new(1022, 997, "imperial imaginifer"), new(1021, 998, "imperial bestiarius")],
             [new(966, 1005, "flame thaumaturge"), new(1025, 1006, "flame conjurer"), new(965, 1007, "flame pugilist")]),
         new(64, 256, "Every Little Thing She Does Is Magitek",
-            [new(55, 2234, "imperial hoplomachus"), new(63, 2235, "imperial secutor"), new(64, 2236, "imperial signifer"), new(62, 2238, "imperial eques")],
+            [new(1958, 2089, "magitek vanguard H-1"), new(1873, 1810, "5th Cohort laquearius"), new(1874, 1811, "5th Cohort eques"), new(1875, 1812, "5th Cohort secutor")],
             [new(1876, 1486, "Cid"), new(2173, 1502, "Wedge")]),
         new(65, 258, "Escape from Castrum Centri",
             [new(1020, 996, "imperial decurion", true), new(62, 2238, "imperial eques"), new(64, 2236, "imperial signifer")],
@@ -179,30 +236,30 @@ internal static class QuestRosterMap
             [new(3101, 2872, "Hoary Boulder", true), new(3102, 2873, "Coultenet the Cultured")],
             []),
         new(111, 792, "At the End of Our Hope",
-            [new(3980, 4125, "spear-wielding heretic"), new(3982, 4126, "cane-waving heretic"), new(4319, 4127, "spell-weaving heretic")],
+            [new(4316, 4116, "wild-eyed swordsman"), new(4318, 4126, "cane-waving heretic"), new(4319, 4127, "spell-weaving heretic")],
             []),
-        new(104, 794, "A Series of Unfortunate Events",
-            [new(4051, 3515, "lan'laii Vundu"), new(4053, 3517, "vuk'laii Vundu"), new(4052, 3516, "nat'laii Vundu")],
+        new(104, 0, "A Series of Unfortunate Events",
+            [new(4096, 4128, "lan'laii Gundu"), new(4097, 3502, "nat'laii Gundu"), new(4098, 3503, "vuk'laii Gundu")],
             [new(4099, 4129, "Emmanellain the Lofty"), new(1738, 2082, "Haurchefant of the Silver Fuller")]),
         new(105, 796, "Divine Intervention",
             [new(4112, 3850, "Ser Grinnaux the Bull", true), new(4113, 4131, "Ser Paulecrain Coldfire")],
             [new(4111, 4130, "Alphinaud")]),
-        new(106, 800, "Keeping the Flame Alive",
-            [new(3494, 3119, "Ilberd of the Dull Blade", true), new(3952, 4135, "Crystal Brave lancer"), new(3953, 4136, "Crystal Brave archer"), new(3954, 4137, "Crystal Brave conjurer")],
+        new(106, 0, "Keeping the Flame Alive",
+            [new(3494, 3119, "Ilberd of the Dull Blade", true), new(3951, 3120, "Golden Eye Yuyuhase"), new(3978, 2064, "Legless Laurentius"), new(3954, 4137, "Crystal Brave conjurer")],
             [new(3974, 4130, "Alphinaud"), new(3512, 3127, "Yugiri Mistwalker"), new(3783, 4133, "Raubahn")]),
         new(109, 854, "Fire and Blood",
             [new(3843, 4142, "Ser Charibert the Stern", true), new(4171, 4143, "Temple Knight magicker")],
             [new(4162, 4130, "Alphinaud"), new(4169, 4144, "the Mongrel")]),
         new(110, 895, "Close Encounters of the VIth Kind",
-            [new(3735, 3818, "Regula van Hydrus", true), new(4203, 4148, "imperial centurion"), new(4204, 4147, "imperial medicus")],
+            [new(3868, 3818, "Regula van Hydrus", true), new(4158, 4150, "1st Maniple centurion"), new(4160, 4152, "1st Maniple signifer"), new(4161, 4153, "1st Maniple sagittarius")],
             [new(3974, 4130, "Alphinaud"), new(3984, 1394, "Estinien Wyrmblood"), new(913, 729, "Y'shtola")]),
         new(155, 1394, "In Crimson It Began",
             [new(7332, 5954, "Zenos yae Galvus", true)],
             []),
-        new(163, 1431, "The Time between the Seconds",
+        new(163, 0, "The Time between the Seconds",
             [new(7082, 6039, "Zenos yae Galvus", true)],
             [new(6492, 5574, "Yugiri Mistwalker")]),
-        new(181, 1676, "Hope on the Waves",
+        new(181, 1677, "Hope on the Waves",
             [new(6633, 6141, "imperial centurion", true), new(6757, 6143, "imperial hastatus"), new(6496, 5577, "imperial hoplomachus"), new(4204, 4147, "imperial medicus")],
             [new(8624, 7054, "Tansui the Foxed"), new(8620, 4130, "Alphinaud"), new(6492, 5574, "Yugiri Mistwalker")]),
         new(191, 2041, "A Feast of Lies",
@@ -383,6 +440,9 @@ internal static class QuestRosterMap
             [new(10666, 8395, "Sophrosyne", true)],
             [new(10665, 8396, "Giott the Aleforged")])
     ];
+
+    // The entries a Pre can belong to: quest battles and solo duties.
+    internal static readonly QuestRoster[] Mains = [.. All, .. QuestBattleCatalog.Rosters, .. FieldBattle.All.Select(f => f.Roster)];
 
     internal static readonly QuestRoster[] Profiles = [.. All, .. DutyBattle.All.Select(d => d.Roster), .. FieldBattle.All.Select(f => f.Roster),
         .. DutyBattle.Intermediate.Select(d => d.Roster), .. QuestBattleCatalog.Rosters, .. PreBattle.All.Select(p => p.Roster)];

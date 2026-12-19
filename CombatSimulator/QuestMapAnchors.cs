@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Numerics;
 
 namespace CombatSimulator;
 
@@ -9,6 +10,18 @@ internal static class QuestMapAnchors
     internal const int NoInstanceContent = 1 << 16;
     internal static bool IsTaskMap(uint battle) => battle is 51 or 53 or 85 or 105 or 106 or 131 or 149 or 180 ||
         QuestBattleCatalog.IsTaskMap(battle);
+
+    // Where the fight itself starts when the anchor's Level row stands elsewhere (the row still names
+    // the map and checks it): the main entry's own enemies, found in the battle script.
+    internal static Vector3? Landing(uint battle) => battle switch
+    {
+        36 => new(655.08f, 9f, 513.62f),
+        61 => new(-897.77f, 228.5f, -2.85f),
+        111 => new(456f, 157.4f, -548f),
+        150 => new(4f, -292f, -100f),
+        160 => new(-199.09f, 40.97f, 183.32f),
+        _ => null
+    };
 
     internal static (uint Zone, uint Anchor) Lookup(uint battle) => battle switch
     {
@@ -86,7 +99,7 @@ internal static class QuestMapAnchors
         155 => (635, 6842088),
         162 => (146, 6796546),
         163 => (614, 6782478),
-        181 => (613, 7182212),
+        181 => (613, 7186209),
         191 => (820, 7959994),
         195 => (814, 7963584),
         51 => (286, 4334920),

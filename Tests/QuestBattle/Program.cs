@@ -48,7 +48,8 @@ foreach (var roster in QuestRosterMap.All)
 {
     Check(QuestRosterMap.Resolve(roster.Battle, roster.Cut) == roster);
     Check(roster.Enemies.Length > 0 && roster.Enemies.All(e => e.BaseId > 0 && e.NameId > 0));
-    Check(QuestRosterMap.All.Where(other => other != roster).All(other =>
+    // Another entry's scene never resolves this one (zero is direct launch, not a scene).
+    Check(QuestRosterMap.All.Where(other => other != roster && other.Cut != 0).All(other =>
         QuestRosterMap.Resolve(roster.Battle, other.Cut) == null));
 }
 Check(QuestRosterMap.Resolve(11, 55) == null);
@@ -89,22 +90,49 @@ foreach (var roster in QuestBattleCatalog.Rosters)
     var (zone, anchor) = QuestMapAnchors.Lookup(roster.Battle);
     Check(zone > 0 && anchor > 0 && QuestBattleCatalog.Anchors[roster.Battle] == (zone, anchor));
     Check(QuestMapAnchors.IsTaskMap(roster.Battle) == QuestBattleCatalog.IsTaskMap(roster.Battle));
-    Check(roster.Enemies.Length is > 0 and <= 4 && roster.Allies.Length <= 3 &&
+    Check(roster.Enemies.Length is > 0 and <= 5 && roster.Allies.Length <= 3 &&
         roster.Enemies.Concat(roster.Allies).All(a => a.BaseId > 0 && a.NameId > 0 && a.Name.Length > 0));
 }
 Check(QuestRosterMap.All.All(r => !QuestBattleCatalog.IsTaskMap(r.Battle)));
 Check(QuestRosterMap.Profiles.Select(p => p.Title).Distinct(StringComparer.OrdinalIgnoreCase).Count() >=
     QuestRosterMap.Profiles.Length - 3);
-// Earlier fights of a quest battle: own keys, never linked to a cutscene; the quest battles' own links stand.
-Check(PreBattle.All.Select(p => p.Key).SequenceEqual(new uint[] { 65691, 131227, 196763, 262299, 65727, 131263 }));
+// Earlier fights of a main entry (quest battle or solo duty): own keys, and a scene of their own at most;
+// the main entries' own links stand.
+Check(PreBattle.All.Select(p => p.Key).SequenceEqual(new uint[] { 65691, 131227, 196763, 262299, 65727, 131263,
+    2147554225, 2147619761, 2147685297, 2147750833, 2147554210, 2147554228, 2147619764, 65686, 131222, 65696, 65597, 65572, 65717 }));
 foreach (var pre in PreBattle.All)
 {
-    Check(pre.Roster.Cut == 0 && pre.Key == pre.Battle + pre.Number * 65536 && pre.Key < 0x80000000u);
-    Check(PreBattle.Find(pre.Key) == pre && PreBattle.QuestBattleOf(pre.Key) == pre.Battle);
+    Check(pre.Key == pre.Battle + pre.Number * 65536 && (pre.Battle >= 0x80000000u) == (pre.Key >= 0x80000000u));
+    Check(PreBattle.Find(pre.Key) == pre && PreBattle.QuestBattleOf(pre.Key) == pre.Battle && pre.Main.Battle == pre.Battle);
+    Check(pre.Roster.Cut == pre.Cut && (pre.Cut == 0 || QuestRosterMap.Profiles.Count(r => r.Cut == pre.Cut) == 1));
     Check(DutyBattle.Find(pre.Key) == null && FieldBattle.Find(pre.Key) == null && QuestMapAnchors.Lookup(pre.Key) == default);
-    Check(QuestRosterMap.Resolve(pre.Key, 0)?.Enemies == pre.Enemies && pre.Enemies.Length is > 0 and <= 6 && pre.Allies.Length is > 0 and <= 4);
-    Check(QuestRosterMap.Profiles.Where(r => r.Cut != 0).All(r => r.Battle != pre.Key && QuestRosterMap.Resolve(pre.Key, r.Cut) == null));
+    Check(QuestRosterMap.Resolve(pre.Key, pre.Cut)?.Enemies == pre.Enemies && pre.Enemies.Length is > 0 and <= 6 && pre.Allies.Length <= 4);
+    Check(QuestRosterMap.Resolve(pre.Key, pre.Cut + 1) == null && (pre.Cut == 0 || QuestRosterMap.Resolve(pre.Key, 0) == null));
+    Check(QuestRosterMap.Profiles.Where(r => r.Cut != 0 && r.Cut != pre.Cut).All(r => r.Battle != pre.Key && QuestRosterMap.Resolve(pre.Key, r.Cut) == null));
 }
+// Every battle key is its own: quest battles, solo duties, duties, their rooms and the earlier fights.
+var allKeys = QuestRosterMap.Mains.Select(r => r.Battle)
+    .Concat(DutyBattle.All.Select(d => d.Key)).Concat(DutyBattle.Intermediate.Select(d => d.Key)).Concat(PreBattle.All.Select(p => p.Key)).ToArray();
+Check(allKeys.Distinct().Count() == allKeys.Length);
+Check(QuestRosterMap.Profiles.Select(p => (p.Battle, p.Cut)).Distinct().Count() == QuestRosterMap.Profiles.Length);
+Check(QuestRosterMap.Mains.All(m => PreBattle.Find(m.Battle) == null && PreBattle.QuestBattleOf(m.Battle) == m.Battle));
+// A Pre of a solo duty: the duty's key plus the number, the duty's own roster as main.
+var fadedMemories = PreBattle.Find((0x80000000u | 5041) + (2u << 16))!;
+Check(fadedMemories is { Battle: 0x80000000u | 5041, Cut: 0 } && fadedMemories.Main == FieldBattle.Find(0x80000000u | 5041)!.Roster &&
+    fadedMemories.Roster.Title == "Faded Memories - Pre 2: Crystal Braves" && PreBattle.QuestBattleOf(fadedMemories.Key) == (0x80000000u | 5041));
+Check(PreBattle.All.Count(p => p.Battle == (0x80000000u | 5041)) == 4 && PreBattle.All.Single(p => p.Battle == (0x80000000u | 5026)).Allies.Length == 0);
+// A Pre with a scene of its own: the journal scene starts it, the next scene starts the quest battle.
+Check(PreBattle.Find(36 + 65536) is { Cut: 208, Music: PreBattle.NormalTrack } feint && feint.Roster.Title == "Feint and Strike - Pre 1: Baenryss");
+Check(PreBattle.Find(181 + 65536) is { Cut: 1676 });
+Check(QuestRosterMap.Resolve(36 + 65536, 208) == PreBattle.Find(36 + 65536)!.Roster && QuestRosterMap.Resolve(36, 208) == null &&
+    QuestRosterMap.Resolve(36, 209) is { Enemies: [{ BaseId: 918 }, { BaseId: 917 }] } && QuestRosterMap.Resolve(36 + 65536, 209) == null);
+Check(QuestRosterMap.Resolve(181, 1677) is { Title: "Hope on the Waves" } && QuestRosterMap.Resolve(181, 1676) == null &&
+    QuestRosterMap.Resolve(181 + 65536, 1676) != null);
+// Scenes that play after the fight, or lead elsewhere, no longer start it; the entries stay.
+foreach (var battle in new uint[] { 63, 104, 106, 163 })
+    Check(QuestRosterMap.Resolve(battle, 0) is { Cut: 0 } && QuestRosterMap.Profiles.Count(r => r.Battle == battle) == 1);
+// A fight's own place beats its anchor's row where one is given.
+Check(QuestMapAnchors.Landing(150) is { } quire && quire.Y < -290f && QuestMapAnchors.Landing(11) == null);
 Check(PreBattle.Find(155) == null && PreBattle.QuestBattleOf(155) == 155 && PreBattle.QuestBattleOf(0x80000000u | 100) == (0x80000000u | 100));
 Check(QuestRosterMap.Profiles.Where(r => r.Cut == 1394).Single().Battle == 155 && QuestRosterMap.Profiles.Where(r => r.Cut == 2041).Single().Battle == 191);
 Check(QuestRosterMap.Resolve(155, 1394) is { Title: "In Crimson It Began", Enemies: [{ BaseId: 7332 }], Allies.Length: 0 });

@@ -384,8 +384,9 @@ public sealed unsafe partial class CombatSimulatorPlugin
     {
         if (ImGui.Begin("Quest Battle", ImGuiWindowFlags.AlwaysAutoResize))
         {
-            if (request.Link.Mode == SceneMode.EventMap || QuestMapAnchors.IsTaskMap(request.Link.Battle) || DutyBattle.Find(request.Link.Battle) != null ||
-                FieldBattle.Find(request.Link.Battle)?.Point != null) DrawTaskWarning();
+            var main = PreBattle.QuestBattleOf(request.Link.Battle);
+            if (request.Link.Mode == SceneMode.EventMap || QuestMapAnchors.IsTaskMap(main) || DutyBattle.Find(main) != null ||
+                FieldBattle.Find(main)?.Point != null) DrawTaskWarning();
             if (loadingMap) ImGui.TextUnformatted($"Waiting for terrain in zone #{request.Zone}...");
             else
             {
