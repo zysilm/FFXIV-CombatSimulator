@@ -493,6 +493,13 @@ var cases = new (string, Action)[]
         Check(CombatBudgetModel.EnemySkillMpCost(1500, 5000) == 750 && CombatBudgetModel.EnemySkillMpCost(8500, 5000) == 4250 && CombatBudgetModel.EnemySkillMpCost(0, 5000) == 0, "enemy MP prices");
         Check(CombatBudgetModel.EnemyMaxHp(180_000, EnemyTier.Normal, false, 1f) == (int)MathF.Round(180_000 * 10f / 11f), "normal enemy HP");
         Check(CombatBudgetModel.EnemyMaxHp(1, EnemyTier.Weak, true, 0.0001f) >= 1, "enemy HP floor");
+        foreach (var ranged in new[] { false, true })
+        {
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Boss, ranged) == 180_000, "a human boss has the player's HP");
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Elite, ranged) <= 180_000, "a human elite has no more than a human boss");
+            Check(CombatBudgetModel.HumanEnemyMaxHp(180_000, EnemyTier.Normal, ranged) == CombatBudgetModel.EnemyMaxHp(180_000, EnemyTier.Normal, ranged), "a normal human is unchanged");
+        }
+        Check(CombatBudgetModel.HumanEnemyMaxHp(160_000, EnemyTier.Boss, false, 1e9f) == int.MaxValue, "human boss HP overflow");
     }),
 };
 

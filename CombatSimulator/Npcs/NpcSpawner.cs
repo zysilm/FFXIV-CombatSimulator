@@ -503,7 +503,7 @@ public unsafe partial class NpcSpawner : IDisposable
             var npcTier = EnemyStrength.ResolveTier(request.Tier, request.BNpcBaseId);
             var behavior = actionProfileProvider.Create(npcName, jobId, weaponStyle, npcLevel, request.BNpcBaseId,
                 (uint)Math.Max(0, character->ModelContainer.ModelCharaId));
-            int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel);
+            int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel, weaponUsesHumanJob && !request.Ally);
             if (weaponStyle is NpcAttackStyle.Ranged or NpcAttackStyle.Magic || jobId != 0)
                 log.Info($"NPC weapon classify '{npcName}' from ENpcBase: packedMainHand=0x{mainHandWeapon:X} -> style={weaponStyle}, job={jobId}");
 

@@ -236,7 +236,7 @@ public unsafe class NpcSelector : IDisposable
         var behavior = actionProfileProvider.Create(
             obj.Name.TextValue, NpcWeaponClassifier.DetectJobFromCharacter(character), weaponStyle, npcLevel,
             modelCharaId: (uint)Math.Max(0, originalModelCharaId));
-        int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel);
+        int maxHp = EnemyStrength.MaxHp(npcTier, behavior.FightsAtRange, npcLevel, NpcWeaponClassifier.IsHumanSkeleton(character));
 
         var npc = new SimulatedNpc
         {

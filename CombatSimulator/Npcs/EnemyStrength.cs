@@ -27,10 +27,14 @@ internal static class EnemyStrength
 
     public static float LevelFactor(int enemyLevel) => CombatBudgetModel.LevelFactor(enemyLevel, PlayerLevel);
 
-    /// <summary>Enemy HP is sized from the player's own maximum HP (see CombatBudgetModel).</summary>
-    public static int MaxHp(EnemyTier tier, bool fightsAtRange, int enemyLevel)
-        => CombatBudgetModel.EnemyMaxHp(Services.ObjectTable.LocalPlayer?.MaxHp ?? 1000u, tier, fightsAtRange,
-            LevelFactor(enemyLevel));
+    /// <summary>HP is sized from the player's own maximum HP (see CombatBudgetModel); a human enemy never has more.</summary>
+    public static int MaxHp(EnemyTier tier, bool fightsAtRange, int enemyLevel, bool humanEnemy)
+    {
+        var playerMaxHp = Services.ObjectTable.LocalPlayer?.MaxHp ?? 1000u;
+        return humanEnemy
+            ? CombatBudgetModel.HumanEnemyMaxHp(playerMaxHp, tier, fightsAtRange, LevelFactor(enemyLevel))
+            : CombatBudgetModel.EnemyMaxHp(playerMaxHp, tier, fightsAtRange, LevelFactor(enemyLevel));
+    }
 
     private static int PlayerLevel => Services.ObjectTable.LocalPlayer?.Level ?? 1;
 }

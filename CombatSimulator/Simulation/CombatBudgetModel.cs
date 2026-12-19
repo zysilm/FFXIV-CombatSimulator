@@ -178,6 +178,18 @@ public static class CombatBudgetModel
     }
 
     /// <summary>
+    /// Maximum HP of a human enemy: never more than the player's own. It attacks with a whole job kit, far more
+    /// often than a monster, so a long fight cannot be guarded through (2026-12-19, user decision). A boss has exactly
+    /// the player's HP, at range too; the other tiers keep theirs up to that. Damage is not changed.
+    /// </summary>
+    public static int HumanEnemyMaxHp(float playerMaxHp, EnemyTier tier, bool ranged, float levelFactor = 1f)
+    {
+        var own = MathF.Max(1f, playerMaxHp) * MathF.Max(0.0001f, levelFactor);
+        var cap = own >= int.MaxValue ? int.MaxValue : (int)MathF.Max(1f, MathF.Round(own));
+        return tier == EnemyTier.Boss ? cap : Math.Min(cap, EnemyMaxHp(playerMaxHp, tier, ranged, levelFactor));
+    }
+
+    /// <summary>
     /// What an enemy or an ally pays for a skill priced against the player's 10 000 MP pool: the same
     /// share of its own pool as the player pays of theirs. A spell that empties most of the player's MP
     /// empties most of theirs.
