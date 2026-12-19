@@ -90,7 +90,7 @@ internal sealed class StoryModeController(Configuration config, IPluginLog log, 
         {
             StoryVote.State.Sending => "Sending...",
             StoryVote.State.Failed => "Could not reach GitHub. Please try again.",
-            _ => "One vote, no account needed. Counted through GitHub.",
+            _ => "You can vote only once. Votes are counted through this plugin's GitHub.",
         });
     }
 

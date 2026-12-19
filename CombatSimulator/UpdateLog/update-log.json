@@ -1,5 +1,15 @@
 [
   {
+    "version": "3.1.2.1",
+    "date": "2026-12-19",
+    "title": "Combat Simulator 3.1.2.1",
+    "changes": [
+      "Added 211 battles.",
+      "Human boss HP now depends on how many enemies you fight.",
+      "Story mode is experimental. Vote on whether it stays."
+    ]
+  },
+  {
     "version": "3.1.2.0",
     "date": "2026-12-19",
     "title": "Combat Simulator 3.1.2.0",
