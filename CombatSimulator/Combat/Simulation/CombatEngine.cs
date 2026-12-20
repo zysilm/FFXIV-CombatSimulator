@@ -32,7 +32,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
     private readonly MovementBlockHook movementBlockHook;
     private readonly ICombatEngineSettings config;
     private readonly Combat.IEnemySelection npcSelector;
-    // Who is on the player's side, and who fights whom (built before the engine; Refactoring II).
+    // Who is on the player's side, and who fights whom (built before the engine).
     private readonly Combat.CombatRoster roster;
     private readonly Combat.TargetingService targeting;
     private readonly IClientState clientState;
@@ -50,10 +50,10 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
 
     public SimulationState State { get; } = new();
     public bool IsActive => State.IsActive;
-    /// <summary>The war-rule switches as named queries, read live (docs/PLUGIN_ARCHITECTURE.md §5.3).</summary>
+    /// <summary>The war-rule switches as named queries, read live.</summary>
     public Battle.BattleRules Rules { get; }
     public List<CombatLogEntry> CombatLog { get; } = new();
-    /// <summary>The engine's notifications, subscribed by the composition root (docs/PLUGIN_ARCHITECTURE.md §6.3).</summary>
+    /// <summary>The engine's notifications, subscribed by the composition root.</summary>
     public CombatEvents Events { get; } = new();
     public Action? OnSimulationStarted { get => Events.SimulationStarted; set => Events.SimulationStarted = value; }
     /// <summary>

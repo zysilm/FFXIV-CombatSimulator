@@ -5,7 +5,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// The closes under Zoom follow (docs/DEATH_SHOTS.md §5.3, 2026-12-09): the view turned from the eye onto the
+/// The closes under Zoom follow (2026-12-09): the view turned from the eye onto the
 /// head-to-knees span against the zoom about the view axis alone ("before": the lens the zoom settles on about
 /// Follow's own look-at, its goal at rest, which is where the old zoom ended). Synthetic bodies at rest on flat ground
 /// (on the back, on the front, on the side, curled on the side), the camera at the head end (0°), 45°, side on (90°),

@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Camera;
 
-/// <summary>What decides whether the user's own camera asks for the camera (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>What decides whether the user's own camera asks for the camera.
 /// Read-only.</summary>
 public interface ICameraModeSettings
 {

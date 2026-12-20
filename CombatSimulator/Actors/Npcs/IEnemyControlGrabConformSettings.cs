@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>How the creature's digits close on a grabbed body (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>How the creature's digits close on a grabbed body. Read-only.</summary>
 public interface IEnemyControlGrabConformSettings
 {
     float EnemyControlGrabGripReach { get; }

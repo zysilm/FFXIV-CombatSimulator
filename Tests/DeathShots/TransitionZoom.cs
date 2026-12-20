@@ -5,7 +5,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// The death transitions Zoom (docs/DEATH_SHOTS.md §5.3) and Zoom follow (§5.4) against Default and Follow: on
+/// The death transitions Zoom and Zoom follow against Default and Follow: on
 /// synthetic falls and over the recorded deaths (every trajectory × 16 start cameras: 8 azimuths × near / far). Per
 /// variant: the head top and each knee in the picture, the head top to the knees as a part of the frame's height
 /// (mean, p10, p90; all frames and at rest), the lens (least / mean / most), how fast the lens turns (p99 / most, °/s)
@@ -32,7 +32,7 @@ internal static partial class Transitions
         public readonly List<float> Lag = new(), GoalRate = new(), Behind = new();
         public float EyeOff, LookOff, FollowEyeOff, FollowLookOff;
         public long Differs, FollowDiffers, EyeDiffers, FollowEyeDiffers;
-        /// <summary>The view turned off the base camera's (a close, §5.3): the angle (°) every frame, and how fast it changes (°/s).</summary>
+        /// <summary>The view turned off the base camera's (a close): the angle (°) every frame, and how fast it changes (°/s).</summary>
         public readonly List<float> Turn = new(), TurnRate = new();
         public double Seconds;
 
@@ -241,7 +241,7 @@ internal static partial class Transitions
                 var aims = DeathShotZoom.Aims(ShotRecipe.Of(profile));
                 for (var i = 0; i < z.Length; i++)
                 {
-                    // (A close turns the view from the base camera's eye onto the head-to-knees span, §5.3.)
+                    // (A close turns the view from the base camera's eye onto the head-to-knees span.)
                     ok &= z[i].Eye == d[i].Eye && (aims || z[i].Look == d[i].Look);
                     var turn = ViewAngle(z[i], d[i]);
                     turnMost = MathF.Max(turnMost, turn);
@@ -517,8 +517,8 @@ internal static partial class Transitions
     /// point). Zoom follow also against Zoom: the three points in the picture no less often (within a point).
     /// <paramref name="followSlack"/>: the points Zoom follow may fall below Follow in the picture (1; on the synthetic
     /// falls 2: the crumple in place on the ground-line shots, where Follow's eye keeps closing in after the body lies
-    /// down and the lens' 0.5 s spring trails the widening goal, docs/DEATH_SHOTS.md §5.4). <paramref name="aims"/>: the
-    /// shot is a close, which also turns the view from the base camera's eye onto the head-to-knees span (§5.3): its
+    /// down and the lens' 0.5 s spring trails the widening goal). <paramref name="aims"/>: the
+    /// shot is a close, which also turns the view from the base camera's eye onto the head-to-knees span: its
     /// eye is the base camera's, its look-at is not; the turn is held under the zoom's rate.</summary>
     private static void Gates(string name, ZoomStat[] stats, double followSlack = 1.0, double zoomSlack = 1.0, bool aims = false)
     {

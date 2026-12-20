@@ -26,7 +26,7 @@ public readonly record struct DeathShotRequest(
     bool RagdollToCome);
 
 /// <summary>
-/// The automatic death shot in the game (docs/DEATH_SHOTS.md): runs <see cref="DeathShotSolver"/> on the fallen body
+/// The automatic death shot in the game: runs <see cref="DeathShotSolver"/> on the fallen body
 /// every frame and hands its eye and look-at point to the game.
 ///
 /// Positions: the animated bones (<see cref="BoneTransformService"/>) until the body's ragdoll says its physics has
@@ -49,12 +49,12 @@ public readonly record struct DeathShotRequest(
 /// Directed and Duel share the same automatic death shot. While Enemy Control's grab holds
 /// the body (a carried corpse included) the solver is told, and frames it as a held body ("When grabbed").
 ///
-/// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
+/// The "Death transition" setting is read once per death: Default and Follow both
 /// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
 /// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
-/// Zoom (§5.3) hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
+/// Zoom hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
 /// fits the body from the top of the head to the knees (to the feet on a shot that asks for it); on a close it also
-/// turns the view from that eye onto the head-to-knees span. Zoom follow (§5.4) is the same on Follow's pose.
+/// turns the view from that eye onto the head-to-knees span. Zoom follow is the same on Follow's pose.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
 {
@@ -754,7 +754,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
         shotTime += Math.Clamp(dt, 0f, 0.1f);
 
         // Zoom / Zoom follow: the eye is Default's / Follow's, the lens is fitted to the head top and the knees (from the bones read this frame;
-        // a knee never read is none, and the lens is then Default's); a close also turns the view onto that span (the look-at; §5.3).
+        // a knee never read is none, and the lens is then Default's); a close also turns the view onto that span (the look-at).
         var lens = o.Fov;
         var lookAt = o.LookAt;
         if (DeathShotTransitions.Zooms(transition))

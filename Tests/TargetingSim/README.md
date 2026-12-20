@@ -12,18 +12,18 @@ target, 2.5 s auto-attacks, production threat math (`EnemyMovementMath`, linked)
 - `CurrentNoOverride` — same, seizers get +400 on the holder instead of the hard override (the in-game bug).
 - `Softmax` — the old scores drawn by softmax (T = 50), redrawn only on events.
 - `Weighted` — the first, untuned multiplicative weight (sticky x2, crowd K 3, task x12, guards x3, hold 3–6 s).
-- `Production` — the plugin's own choice: `AggroModel` (in `CombatSimulator/Combat/`, linked: weights, draw, hold,
+- `Production` — the plugin's own choice: `AggroModel` (in `CombatSimulator/Combat/Roster/`, linked: weights, draw, hold,
   due check, "hit by someone new"), applied as `CombatCompanionManager.Aggro.cs` does: allies look again only with no
   live target or every 0.25 s (+ id stagger), enemies every frame; crowding counts living enemies and companions with a
   target, not the player; the situation multipliers are the production ones (focus x2, attacking the living player
   x1.5, the holder x100 for seizers, the seizers x30 and the near-body bonus for guards, someone kneeling x3).
-  This replaced `WeightedCalm`, the tuned copy of the weights the plugin was built from (refactor stage B1).
+  This replaced `WeightedCalm`, the tuned copy of the weights the plugin was built from.
 
-Production vs. the numbers the plugin was tuned on (`WeightedCalm`, docs/PROJECT_LOG.md §2), same machine:
+Production vs. the numbers the plugin was tuned on (`WeightedCalm`), same machine:
 
 | | field win | field time | field sw/min | guarding win | guarding sw/min | seizers on the prayer |
 | --- | --- | --- | --- | --- | --- | --- |
-| WeightedCalm, 100 seeds (the log) | 98% | 84 s | 5.6 | 45% | 3.7 | 0.72 |
+| WeightedCalm, 100 seeds (the tuning run) | 98% | 84 s | 5.6 | 45% | 3.7 | 0.72 |
 | Production, 100 seeds | 99% | 84 s | 5.2 | 56% | 3.5 | 0.88 |
 | WeightedCalm, 400 seeds | 98% | 84 s | 5.6 | 42% | 3.6 | 0.72 |
 | Production, 400 seeds | 98% | 84 s | 5.2 | 47% | 3.4 | 0.88 |
@@ -47,7 +47,7 @@ oscillation.
 ## Corpse seizure (`--seize`, 2026-11-15)
 
 `dotnet run -c Release -- --seize 400`: the lord has just fallen (Warring States with Retreat); the plugin's own
-`Battle/CorpseSeizure.cs` (linked, over `SeizeWorld`) picks the seizers, counts them against the retainers within
+`Combat/Battle/CorpseSeizure.cs` (linked, over `SeizeWorld`) picks the seizers, counts them against the retainers within
 3.5 m, fills, drains, takes the hits (`NoteHit` for every allied hit) and carries the body off. Around it: Production
 targeting (seizers x100 on the holder, guards x30 on seizers), seizers moving as `NpcAiController.TryCrowdMove` sends
 them (held off: fight the guard in reach; else straight to the body and no swinging), the one praying x4 and replaced
@@ -60,7 +60,7 @@ on a seizer at the body), 400 seeds; seized % / mean seconds from the fall:
 
 | case | before | after | fight alone (nobody seizes): retainers win | body cannot be taken: retainers win |
 | --- | --- | --- | --- | --- |
-| 9 v 9 lord down: 8 v 9 (the log) | 100% / 13.9 s | 100% / 20.0 s | 0% | 0% |
+| 9 v 9 lord down: 8 v 9 | 100% / 13.9 s | 100% / 20.0 s | 0% | 0% |
 | equal numbers: 8 v 8 | 100% / 19.1 s | 100% / 23.7 s | 0% | 0% |
 | Palace: 20 v 20 | 100% / 24.0 s | 100% / 46.6 s | 0% | 0% |
 | outnumbered: 8 v 12 | 100% / 9.9 s | 100% / 15.9 s | 0% | 0% |

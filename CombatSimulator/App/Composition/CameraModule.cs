@@ -12,7 +12,7 @@ namespace CombatSimulator.Composition;
 
 /// <summary>
 /// The camera: the coordinator (the one writer), the game camera hook, the active and the dynamic
-/// camera, the automatic death shots, the cutscene shots and the duel camera (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// camera, the automatic death shots, the cutscene shots and the duel camera.
 /// </summary>
 internal sealed unsafe class CameraModule
 {
@@ -73,7 +73,7 @@ internal sealed unsafe class CameraModule
     }
 
     /// <summary>
-    /// Cutscene follow shots (docs/CUTSCENE_SHOTS.md): the game's own cutscene camera work on our characters at victory
+    /// Cutscene follow shots: the game's own cutscene camera work on our characters at victory
     /// and death. Hands the game the shot's eye and look-at point inside its camera update (the active camera's
     /// SetCameraLookAt detour) and its FoV through the coordinator; the post-update hook stops a stalled shot and checks the result.
     /// </summary>
@@ -98,12 +98,12 @@ internal sealed unsafe class CameraModule
     }
 
     /// <summary>
-    /// The duel camera (docs/DUEL_CAMERA.md), camera mode "Duel": a two-shot of the player and one opponent while a
+    /// The duel camera, camera mode "Duel": a two-shot of the player and one opponent while a
     /// simulation runs. Its lens, the game camera's yaw and the held zoom and pitch go through the coordinator (owner
     /// Duel, just above the Directed camera's combat framing and below everything else); its eye and look-at point
     /// through the same hand-over as the shots.
     ///
-    /// With it, the automatic death shot (docs/DEATH_SHOTS.md): in Directed or Duel, it takes the camera when
+    /// With it, the automatic death shot: in Directed or Duel, it takes the camera when
     /// the player goes down. It reads the player's body, asks Enemy
     /// Control whether a grab holds it, and hands its pose over the same way.
     ///

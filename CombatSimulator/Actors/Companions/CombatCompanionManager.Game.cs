@@ -12,7 +12,7 @@ using Dalamud.Plugin.Services;
 
 namespace CombatSimulator.Companions;
 
-// The plugin's constructor: the game behind the manager's seams (stage B4a). Not compiled by
+// The plugin's constructor: the game behind the manager's seams. Not compiled by
 // Tests/CombatReplay, which builds the manager over a fake world instead.
 public unsafe partial class CombatCompanionManager
 {

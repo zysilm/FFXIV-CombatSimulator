@@ -17,7 +17,7 @@ public enum VoiceSourceKind
     NpcBattle,
     /// <summary>Monster sound-effect pack (sound/battle/mon/{sepack}.scd). Language independent.</summary>
     MonsterSePack,
-    /// <summary>A voiced NpcYell line (sound/voice/vo_line/{8200000+id}). Audition only in phase 1.</summary>
+    /// <summary>A voiced NpcYell line (sound/voice/vo_line/{8200000+id}). Audition only.</summary>
     YellLine,
 }
 
@@ -71,7 +71,7 @@ public readonly record struct VoiceSource(VoiceSourceKind Kind, string Code, uin
 /// <summary>
 /// Pure mapping from actor appearance/identity to a game voice file. No game state: everything
 /// here is checked offline by Tests/Voice. The tables were read from the game data (CharaMakeType,
-/// Race/Tribe and a FileExists sweep of vo_battle); see docs/acceptance/voice.md.
+/// Race/Tribe and a FileExists sweep of vo_battle).
 /// </summary>
 public static class VoiceSelection
 {

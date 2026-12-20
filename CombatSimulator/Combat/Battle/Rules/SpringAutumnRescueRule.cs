@@ -12,12 +12,12 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
-/// Spring and Autumn: allies run to a fallen or captive friend and raise or free them
-/// (docs/WAR_GENERATOR.md). Triage: the lord first, then tanks, then the others, nearest first; at most
+/// Spring and Autumn: allies run to a fallen or captive friend and raise or free them.
+/// Triage: the lord first, then tanks, then the others, nearest first; at most
 /// one ally in four raising at a time; nobody sent into the thick of the enemy but for the lord. The one
 /// raising kneels 8 s at the friend's side taking four times the damage; pushed off, the raise runs down
 /// at half its rate; hurt badly on the way, it gives up and rests 6 s. A raise brings the friend back at
-/// half its HP with no MP. Moved from <c>CombatCompanionManager.Rescue.cs</c> (refactor stage B5).
+/// half its HP with no MP.
 /// </summary>
 public sealed unsafe class SpringAutumnRescueRule : BattleRule
 {

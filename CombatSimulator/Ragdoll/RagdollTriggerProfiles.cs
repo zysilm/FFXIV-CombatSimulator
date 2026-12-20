@@ -10,7 +10,7 @@ using System.Text.Json;
 
 namespace CombatSimulator.Animation;
 
-// Ragdoll tab > Ragdoll Trigger Profiles (docs/RAGDOLL_TRIGGER_PROFILES.md). Game-free: the saved profile, its
+// Ragdoll tab > Ragdoll Trigger Profiles. Game-free: the saved profile, its
 // texts, reading a Penumbra mod's option files, and the order in which Penumbra's temporary mod settings are set
 // and removed (through IDeathModPenumbra, faked in Tests/RagdollTriggerProfiles).
 

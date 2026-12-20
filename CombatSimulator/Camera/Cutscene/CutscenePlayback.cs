@@ -8,7 +8,7 @@ using System.Numerics;
 namespace CombatSimulator.Camera.Cutscene;
 
 /// <summary>A camera pose: eye, look-at point and VERTICAL field of view in radians. No roll: the game camera is driven
-/// through its eye and look-at point, and it has no roll the plugin knows to work (docs/CUTSCENE_SHOTS.md §6.7).</summary>
+/// through its eye and look-at point, and it has no roll the plugin knows to work.</summary>
 public readonly record struct CutPose(Vector3 Eye, Vector3 Target, float VerticalFov)
 {
     public bool IsFinite =>
@@ -35,7 +35,7 @@ public readonly record struct CutPose(Vector3 Eye, Vector3 Target, float Vertica
 }
 
 /// <summary>
-/// The reading of the cutscene lens that is not yet calibrated in game (docs/CUTSCENE_SHOTS.md §5). One constant so it
+/// The reading of the cutscene lens that is not yet calibrated in game. One constant so it
 /// can be flipped after the passive probe (<c>/combatsim cutprobe</c>) has measured a real cutscene.
 /// </summary>
 public static class CutsceneLens

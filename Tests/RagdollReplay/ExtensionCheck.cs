@@ -23,8 +23,8 @@ internal sealed class ReplayHooks
 }
 
 /// <summary>
-/// Stage A3b: the extension points (IRagdollStepExtension, IRagdollContactExtension) are called where the partial
-/// methods were. Replays recordings with dummy extensions registered and checks:
+/// The extension points (IRagdollStepExtension, IRagdollContactExtension) are called where the partial
+/// methods were before them. Replays recordings with dummy extensions registered and checks:
 ///  1. passive extensions (registered before activation, and more after the simulation exists): the replay is still
 ///     bit-identical; each fixed step calls the step extension exactly once, before that step's Timestep; contact
 ///     extensions run only inside a Timestep, on the simulation being stepped; the context shows the controller's state;

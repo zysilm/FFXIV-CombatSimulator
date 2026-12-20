@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Dev;
 
-/// <summary>Whose armour comes off, when, and which slots (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>Whose armour comes off, when, and which slots. Read-only.</summary>
 public interface IKoStripSettings
 {
     ArmorDetachmentTrigger KoStripTrigger { get; }

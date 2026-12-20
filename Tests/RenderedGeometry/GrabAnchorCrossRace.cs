@@ -4,7 +4,7 @@ using CombatSimulator.Npcs;
 using Lumina;
 
 /// <summary>
-/// Anchored grab across races (docs/ENEMY_CONTROL_GRAB.md §3), on installed game data, bind pose: points are picked on
+/// Anchored grab across races, on installed game data, bind pose: points are picked on
 /// one race's naked body with the production picking math (nearest triangle, owning bone, bone-local point), resolved
 /// on another race's skeleton, and measured against that race's own naked body. "Before" is how far the resolved point
 /// is from that body's surface; "after" is the same once the point is moved along its normal onto the surface (the

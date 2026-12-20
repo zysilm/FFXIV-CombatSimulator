@@ -15,8 +15,8 @@ using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 namespace CombatSimulator.Animation;
 
 /// <summary>
-/// The plugin's ragdoll: the library's <see cref="Ragdoll"/> (AdvancedRagdoll) on the FFXIV host. Stage A4 moved the
-/// ragdoll into the library; this thin shell keeps what touches the game and every name the plugin uses: the
+/// The plugin's ragdoll: the library's <see cref="Ragdoll"/> (AdvancedRagdoll) on the FFXIV host. The
+/// simulation lives in the library; this thin shell keeps what touches the game and every name the plugin uses: the
 /// constructors that build the FFXIV host (<see cref="FfxivRagdollHost"/>) and subscribe the render hook and the
 /// framework tick, the guided-collapse profiles embedded in the plugin, the FFXIV humanoid profile, and the members
 /// whose signatures carry game types or FFXIV bone names. Everything else (including the nested types, reachable as
@@ -32,7 +32,7 @@ public unsafe partial class RagdollController : Ragdoll, IPlayerRagdoll
     /// <summary>
     /// Registers the FFXIV humanoid profile with the library when the plugin assembly loads, before any plugin code
     /// can create a ragdoll or read <see cref="Ragdoll.AllBoneDefaults"/> (the tables were static initializers of this
-    /// class until stage A4).
+    /// class before the library was split off).
     /// </summary>
 #pragma warning disable CA2255 // The plugin is loaded as a library, but this is exactly a module-load registration.
     [ModuleInitializer]
@@ -99,7 +99,7 @@ public unsafe partial class RagdollController : Ragdoll, IPlayerRagdoll
         }
     }
 
-    /// <summary>The validated model parser, which stage A2b moved to the mesh source (FfxivMeshSource). Kept here
+    /// <summary>The validated model parser, which lives in the mesh source (FfxivMeshSource). Kept here
     /// under its old name for callers outside the ragdoll that still use it.</summary>
     internal static bool TryReadModelGeometryData(byte[] bytes, out ModelGeometryData data)
         => FfxivMeshSource.TryReadModelGeometryData(bytes, out data);

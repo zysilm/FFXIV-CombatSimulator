@@ -9,8 +9,7 @@ using FFXIVClientStructs.FFXIV.Client.System.Resource.Handle;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// Capsules fitted to the body-mesh vertices each soft-tissue bone skins (moved here from
-// RagdollController.SoftTissueMesh.cs in stage A2b, unchanged).
+// Capsules fitted to the body-mesh vertices each soft-tissue bone skins.
 internal sealed unsafe partial class FfxivMeshSource
 {
     private const int SoftTissueMeshMinimumSamples = 8;

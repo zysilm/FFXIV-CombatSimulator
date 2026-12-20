@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source": "Tests/CutsceneCamera: dotnet run -c Release -- curate (see docs/CUTSCENE_SHOTS.md)",
+  "source": "Tests/CutsceneCamera: dotnet run -c Release -- curate",
   "note": "References into the game's own cutscenes plus derived features only; the camera curves are read from the user's game install at runtime.",
   "shots": [
     {

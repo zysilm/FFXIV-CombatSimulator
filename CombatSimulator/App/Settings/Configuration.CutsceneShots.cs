@@ -4,7 +4,7 @@
 
 namespace CombatSimulator;
 
-/// <summary>Cutscene follow shots (docs/CUTSCENE_SHOTS.md): the shots chosen for victory and death, by their id in
+/// <summary>Cutscene follow shots: the shots chosen for victory and death, by their id in
 /// Resources/CutsceneShots.json. Empty = off.</summary>
 public partial class Configuration
 {

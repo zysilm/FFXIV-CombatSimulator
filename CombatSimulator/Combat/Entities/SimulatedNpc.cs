@@ -37,7 +37,7 @@ public unsafe class SimulatedNpc : Combatant
     /// </summary>
     public bool IsSentry { get; set; }
     /// <summary>
-    /// Moved this frame by the crowd on the plugin's navigation mesh (docs/AI_MOVEMENT_REWRITE.md):
+    /// Moved this frame by the crowd on the plugin's navigation mesh:
     /// its range tests then use the same reach and the same gap as its movement.
     /// </summary>
     public bool CrowdDriven { get; set; }

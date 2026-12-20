@@ -21,8 +21,8 @@ namespace CombatSimulator.Ai;
 
 /// <summary>
 /// The enemies' controller: the one combatant controller (<see cref="CombatantController{TSelf}"/>) for
-/// the enemy side, ticked after the crowd step and only in combat. What stays here is the enemies' own
-/// (docs/PLUGIN_ARCHITECTURE.md §2.2, §3.3): engaging, sentries and patrols, call for help, tactics, casts
+/// the enemy side, ticked after the crowd step and only in combat. What stays here is the enemies' own:
+/// engaging, sentries and patrols, call for help, tactics, casts
 /// and their telegraph snapshots, the passive pack, their movement pass and their death state.
 /// </summary>
 public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
@@ -275,8 +275,8 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         TickSentries(npcs, targetByNpcId);
         UpdateMeleeAdmission(npcs, targetByNpcId);
 
-        // Movement: every enemy is moved by the crowd on the plugin's navigation mesh
-        // (docs/AI_MOVEMENT_REWRITE.md); there is no other mover. Without a mesh under it (the first
+        // Movement: every enemy is moved by the crowd on the plugin's navigation mesh;
+        // there is no other mover. Without a mesh under it (the first
         // moment of a battle, before the mesh is built) an enemy stands where it is.
         crowdDriven.Clear();
         var crowd = Crowd;
@@ -568,7 +568,7 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
         return post;
     }
 
-    // --- Movement on the navigation mesh (phase B of docs/AI_MOVEMENT_REWRITE.md) --------------------
+    // --- Movement on the navigation mesh --------------------
 
     // Close in to a comfortable gap for melee; ranged stops just inside its reach. Moving resumes only
     // once the target is out of reach, so a small step back does not set it walking (CombatantMath,

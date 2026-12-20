@@ -4,7 +4,7 @@ using CombatSimulator.Camera.DeathShots;
 using CombatSimulator.Camera.Duel;
 using DuelCamera;
 
-// Offline check of the duel camera (docs/DUEL_CAMERA.md).
+// Offline check of the duel camera.
 //   dotnet run -c Release                 unit checks, then the metric run over the scripted duels and its gates
 //                                         (exit code 0 = all pass)
 //   dotnet run -c Release -- unit         unit checks only
@@ -147,7 +147,7 @@ Console.WriteLine("== key moments (duel \"key moments\"): push-in per scripted m
     }
 }
 
-// ---- the three framings and the two cameras the user has today, over the ordinary duels ----
+// ---- the three framings and the two cameras there were before, over the ordinary duels ----
 Console.WriteLine();
 Console.WriteLine("== framings and baselines over the ordinary duels (after the first 1.5 s of each)");
 Console.WriteLine("| camera | both in % | heads in % | opposite sides % | separation p50 | player size p50 | opponent size p50 | \"forward\" off the way to the opponent ° mean | view °/s p99 |");
@@ -244,7 +244,7 @@ foreach (var (s, r) in results)
     if (r.PlayerIn < r.Frames * (s.Ordinary ? 0.99f : 0.95f)) failures += Fail($"{s.Name}: the player in the picture only {Pct(r.PlayerIn, r.Frames)} % of the time");
 }
 {
-    // Against what the user has today: the two-shot must beat the pulled-back camera on presence and the close one on
+    // Against the two cameras there were before: the two-shot must beat the pulled-back camera on presence and the close one on
     // keeping the opponent in the picture.
     var duel = summaries["Duel, Standard"];
     var far = summaries["Game camera, pulled back (6 m, yaw untouched)"];

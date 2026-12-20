@@ -8,7 +8,7 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle;
 
 /// <summary>
-/// The questions the battle asks of the war-rule switches (docs/PLUGIN_ARCHITECTURE.md §5.3), one named
+/// The questions the battle asks of the war-rule switches, one named
 /// query each, instead of reading <c>WarFallenRule</c>, <c>WarCaptives</c> and <c>WarRetreat</c> where
 /// they are needed. Nothing is cached: every query reads the settings (and the battle's state) when it
 /// is asked, as the old expressions did every frame, so changing a switch mid-battle still takes effect

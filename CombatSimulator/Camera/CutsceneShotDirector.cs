@@ -20,7 +20,7 @@ using GameObject = FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject;
 namespace CombatSimulator.Camera;
 
 /// <summary>
-/// Plays the game's own cutscene follow-camera work on our characters (docs/CUTSCENE_SHOTS.md): the shot chosen for
+/// Plays the game's own cutscene follow-camera work on our characters: the shot chosen for
 /// death when the player is killed, the one chosen for victory when the player's side wins, and any shot on demand
 /// ("Play Now", Camera tab → Cutscene Shots).
 ///

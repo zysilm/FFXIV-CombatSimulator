@@ -26,8 +26,8 @@ namespace CombatSimulator.Companions;
 
 /// <summary>
 /// The allies' controller: the one combatant controller (<see cref="CombatantController{TSelf}"/>) for the
-/// ally side, ticked before the crowd step and also out of combat. What stays here is the allies' own
-/// (docs/PLUGIN_ARCHITECTURE.md §2.2, §3.3): spawning and cloning, the command anchor and formation,
+/// ally side, ticked before the crowd step and also out of combat. What stays here is the allies' own:
+/// spawning and cloning, the command anchor and formation,
 /// captives, the battle rules' takeovers (rescue, prayer, the guard's leash), where to go without a target,
 /// their death (in their own next turn), the DPS tally, and for now both sides' target draws.
 /// </summary>
@@ -104,7 +104,7 @@ public unsafe partial class CombatCompanionManager : CombatantController<CombatC
     public int PendingCount => pendingSpawns.Count + spawnQueue.Count;
     public bool HasLivingCompanions => roster.HasLivingAllies;
 
-    // What the allies' side reports (stage B9: slots of the engine's CombatEvents; these names read and
+    // What the allies' side reports (slots of the engine's CombatEvents; these names read and
     // write the same slots).
     public Action<CombatCompanion>? OnCompanionSpawnComplete { get => combatEngine.Events.AllySpawned; set => combatEngine.Events.AllySpawned = value; }
     public Action<nint>? OnCompanionDeathRagdoll { get => combatEngine.Events.AllyDied; set => combatEngine.Events.AllyDied = value; }

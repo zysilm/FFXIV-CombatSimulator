@@ -5,8 +5,8 @@
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// Where a combatant's AI is, both sides (refactor stage B9: the enemies' <c>NpcAiState</c> and the
-/// allies' <c>CompanionAiState</c> merged, docs/PLUGIN_ARCHITECTURE.md §2.2). Each side uses the states
+/// Where a combatant's AI is, both sides (the enemies' <c>NpcAiState</c> and the
+/// allies' <c>CompanionAiState</c> merged). Each side uses the states
 /// it always used, by the same names, so anything that prints a state prints the same word as before:
 /// <list type="bullet">
 /// <item>both: <see cref="Idle"/>, <see cref="Dead"/>;</item>

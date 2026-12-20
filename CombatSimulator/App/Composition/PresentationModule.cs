@@ -21,7 +21,7 @@ namespace CombatSimulator.Composition;
 /// <summary>
 /// What the player sees and hears besides the game: the windows, the HP bars and damage numbers, the
 /// overlays, the enemies' voices, the update-log popup; and the per-frame drawing
-/// of all of them (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// of all of them.
 /// </summary>
 internal sealed class PresentationModule
 {

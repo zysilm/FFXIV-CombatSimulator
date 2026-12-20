@@ -142,7 +142,7 @@ public static class CombatBudgetModel
 
     /// <summary>
     /// Times the damage a Boss-tier enemy deals, on every hit it lands (auto-attacks, skills, extra
-    /// targets, ranged hits). The only exception to "tiers change HP only" (2026-12-13, user decision).
+    /// targets, ranged hits). The only exception to "tiers change HP only".
     /// Allies and the player are never scaled by it, whatever their tier.
     /// </summary>
     public const float BossDamageFactor = 2f;
@@ -178,7 +178,7 @@ public static class CombatBudgetModel
     }
 
     /// <summary>
-    /// A human boss's HP in times the player's, by how many opponents the fight has (2026-12-19, user decision):
+    /// A human boss's HP in times the player's, by how many opponents the fight has:
     /// one alone can be guarded against and died to two counters, several at once cannot and must fall fast.
     /// </summary>
     public static float HumanBossHpShare(int opponents) => opponents switch { <= 1 => 3f, 2 => 2f, _ => 1f };

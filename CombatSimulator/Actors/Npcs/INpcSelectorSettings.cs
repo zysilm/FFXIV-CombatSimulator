@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>How many enemies can be active at once (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>How many enemies can be active at once. Read-only.</summary>
 public interface INpcSelectorSettings
 {
     int MaxTargets { get; }

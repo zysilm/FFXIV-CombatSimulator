@@ -117,7 +117,7 @@ internal static unsafe class GrabAnchorSkeleton
 }
 
 /// <summary>
-/// Turns a click on a character into an anchor (docs/ENEMY_CONTROL_GRAB.md §3): one snapshot of the model as it is
+/// Turns a click on a character into an anchor: one snapshot of the model as it is
 /// drawn now (the same capture the mesh-volume ragdoll uses), the ray under the mouse, the nearest triangle it
 /// crosses, the bone that owns that patch of skin, and the point in that bone's frame.
 /// </summary>

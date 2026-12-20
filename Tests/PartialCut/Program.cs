@@ -1,9 +1,9 @@
-// Stage A3c check (docs/RAGDOLL_LIBRARY_ARCHITECTURE.md §9 suggestion 3): RagdollController.cs was cut into partial
+// Checks of two refactorings of the ragdoll code. The first: RagdollController.cs was cut into partial
 // files of the same class. This tool proves that nothing but the file a member lives in changed.
 //
 //   list    <file.cs>                         members of the class with their line ranges (used to plan the cut)
 //   split   <file.cs> <plan.txt> <outDir>     cut the members named in the plan into partial files, verbatim
-//                                             (a3c-plan.txt is the plan used for A3c, against RagdollController.cs at 8605a57)
+//                                             (a3c-plan.txt is the plan that was used, against RagdollController.cs at 8605a57)
 //   members <oldDir> <newDir>                 member declarations of RagdollController*.cs: old multiset == new multiset,
 //                                             compared on the full text (comments included) and on the tokens alone,
 //                                             parsed without defines, with DEV_EXPERIMENTAL and with PUBLIC_BUILD
@@ -21,8 +21,8 @@
 //   dotnet run -c Release -- members <oldDir> ../../CombatSimulator/Animation
 //   dotnet run -c Release -- il <old>/CombatSimulator.dll <new>/CombatSimulator.dll
 //
-// Stage A5 (the dropped-weapon simulation moved from the plugin's WeaponDropController into the library's
-// AdvancedRagdoll.WeaponDrop.WeaponDropSimulation):
+// The second: the dropped-weapon simulation moved from the plugin's WeaponDropController into the library's
+// AdvancedRagdoll.WeaponDrop.WeaponDropSimulation:
 //   a5members <old WeaponDropController.cs> <new WeaponDropSimulation.cs>
 //                                             every member of the top-level types, matched by type and signature
 //                                             shape, old type names mapped to the new ones: verbatim (full text),

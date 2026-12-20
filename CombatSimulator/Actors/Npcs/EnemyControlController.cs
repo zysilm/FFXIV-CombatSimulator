@@ -479,7 +479,7 @@ public unsafe partial class EnemyControlController : IDisposable
     public bool IsHoldingGrab => grabAttackActive;
 
     /// <summary>Raised once each time a grab takes hold (every pair armed). The Enemy Control window hides its
-    /// grab-point markers on it (docs/ENEMY_CONTROL_GRAB.md §3.2).</summary>
+    /// grab-point markers on it.</summary>
     public event Action? GrabStarted;
 
     /// <summary>Attack input starts/releases the configured grab pairs.</summary>
@@ -610,9 +610,9 @@ public unsafe partial class EnemyControlController : IDisposable
             if (string.IsNullOrWhiteSpace(pair.NpcBone) || string.IsNullOrWhiteSpace(pair.PlayerBone))
                 continue;
 
-            // The picked points, if any (docs/ENEMY_CONTROL_GRAB.md §3). An enemy anchor names a bone of the creature
+            // The picked points, if any. An enemy anchor names a bone of the creature
             // it was picked on; another creature may not have it, and then the grab falls back to the hand chain below
-            // and the point is dropped (user decision 2026-11-15).
+            // and the point is dropped.
             var npcAnchor = pair.NpcAnchor;
             if (npcAnchor != null && !CreatureHasBone(npcAnchor.Bone))
             {
@@ -754,7 +754,7 @@ public unsafe partial class EnemyControlController : IDisposable
         }
     }
 
-    // ── Anchored grab (docs/ENEMY_CONTROL_GRAB.md §3) ──
+    // ── Anchored grab ──
 
     /// <summary>Turns clicks on the models into anchors (the Enemy Control window's Pick buttons).</summary>
     public EnemyControlGrabAnchorPicker AnchorPicker => anchorPicker;

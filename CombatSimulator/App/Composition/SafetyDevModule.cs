@@ -17,7 +17,7 @@ using FFXIVClientStructs.Havok.Animation.Rig;
 namespace CombatSimulator.Composition;
 
 /// <summary>
-/// The hook safety checker and the experimental dev module's seams (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// The hook safety checker and the experimental dev module's seams.
 /// The dev module itself is created by the plugin's constructor (its <c>#if DEV_EXPERIMENTAL</c> block)
 /// and handed here; the plugin class keeps its partial-method extension points.
 /// </summary>

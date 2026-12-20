@@ -26,11 +26,10 @@ public sealed class AggroState
 }
 
 /// <summary>
-/// Who fights whom, for both sides, by chance (docs/PLUGIN_ARCHITECTURE.md §4): each fighter draws its
+/// Who fights whom, for both sides, by chance: each fighter draws its
 /// target at random, weighted by threat and the situation, and keeps it a few seconds; it draws again
 /// only when something happens (its target falls, its time is up, someone new hits it, an outside
-/// change). The same weights for allies and enemies. Pure: moved unchanged from
-/// CombatCompanionManager.Aggro.cs (refactor stage B1); the situation multipliers are applied by the
+/// change). The same weights for allies and enemies. Pure: the situation multipliers are applied by the
 /// caller. Tests/TargetingSim links it.
 /// </summary>
 public static class AggroModel

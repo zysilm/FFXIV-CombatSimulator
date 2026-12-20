@@ -18,8 +18,7 @@ namespace CombatSimulator.Composition;
 /// <summary>
 /// The fight: damage, the engine and its notifications (<see cref="CombatEvents"/>), action combat
 /// (combo input, guard, telegraphs, enemy areas, hit feedback, the attack router), the enemies' AI and
-/// their feet on corpses, the virtual enemies' look-at, and the safety hooks (UseAction, SetHardTarget)
-/// (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// their feet on corpses, the virtual enemies' look-at, and the safety hooks (UseAction, SetHardTarget).
 /// </summary>
 internal sealed class CombatModule
 {

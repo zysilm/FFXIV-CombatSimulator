@@ -8,7 +8,7 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
-/// Which parts a battle runs, from the war settings (docs/PLUGIN_ARCHITECTURE.md §5.4), and the parts
+/// Which parts a battle runs, from the war settings, and the parts
 /// themselves, in the one order every hook is asked in.
 /// </summary>
 public static class BattleRuleFactory

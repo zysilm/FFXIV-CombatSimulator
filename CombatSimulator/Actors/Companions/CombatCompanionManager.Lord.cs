@@ -14,8 +14,7 @@ namespace CombatSimulator.Companions;
 /// The lord's side of the allies' controller: what the battle tells it about the lord's body, the
 /// retainers at the body, and their surrender. The Warring States rules themselves (the lord's fall, the
 /// one praying over the body, the guard's leash and target choice) are rule parts
-/// (<see cref="WarringStatesLordRule"/>, <see cref="LordGuardRule"/>, <see cref="CorpseSeizureRule"/>;
-/// refactor stage B5).
+/// (<see cref="WarringStatesLordRule"/>, <see cref="LordGuardRule"/>, <see cref="CorpseSeizureRule"/>).
 /// </summary>
 public unsafe partial class CombatCompanionManager
 {

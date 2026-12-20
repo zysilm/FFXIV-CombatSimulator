@@ -1,4 +1,4 @@
-// Offline checks of the anchored grab (docs/ENEMY_CONTROL_GRAB.md §3). Run: dotnet run -c Release
+// Offline checks of the anchored grab. Run: dotnet run -c Release
 using System.Numerics;
 using CombatSimulator.Npcs;
 using Newtonsoft.Json;

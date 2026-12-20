@@ -10,7 +10,7 @@ using System.Numerics;
 namespace CombatSimulator.Npcs;
 
 /// <summary>
-/// A point on a character's surface where a grab holds, picked by clicking the model (docs/ENEMY_CONTROL_GRAB.md §3).
+/// A point on a character's surface where a grab holds, picked by clicking the model.
 /// Stored in the frame of the bone that owns that patch of skin, so it follows the bone through any pose and scales
 /// with the skeleton on another body. <see cref="Offset"/> is in model units: the actor's draw scale at pick time is
 /// divided out (<see cref="PickScale"/> keeps it for the log), and multiplied back in by whatever actor it is resolved

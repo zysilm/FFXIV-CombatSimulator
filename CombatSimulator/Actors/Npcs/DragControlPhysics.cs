@@ -17,7 +17,7 @@ namespace CombatSimulator.Npcs;
 internal readonly record struct DragControlHit(Ragdoll Ragdoll, string Bone, BodyHandle Body, Vector3 Point, Vector3 Normal, float Distance);
 
 /// <summary>
-/// Drag control's physics side (docs/ENEMY_CONTROL_GRAB.md §5), with no game types, so Tests/RagdollReplay --drag runs it
+/// Drag control's physics side, with no game types, so Tests/RagdollReplay --drag runs it
 /// on the real controller offline. Picking is an exact ray test against the rigs' own collision shapes (capsules,
 /// boxes, fitted hulls, mesh bodies: whatever each body was built with), through the library's extension context; the
 /// hold is the library's anchored grab (<c>CreateGrabConstraintAt</c>) with a moving target.

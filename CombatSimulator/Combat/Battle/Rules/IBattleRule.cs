@@ -11,15 +11,15 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
-/// One part of a battle's rules (docs/PLUGIN_ARCHITECTURE.md §5.1). A battle runs the parts
+/// One part of a battle's rules. A battle runs the parts
 /// <see cref="BattleRuleFactory.PartsFor"/> composes from the war settings, held by a
 /// <see cref="BattleRuleSet"/>; a new mode is a new part, a line in the factory and a name in the
 /// dropdown. Mechanics (captives, emotes held, revives, forced outcomes) stay with the engine and the
 /// allies' controller; a part decides when they are used.
 /// </summary>
 /// <remarks>
-/// Refactor stage B5 wired the hooks the allies' controller calls (where it called its Lord and Rescue
-/// code); stage B6 the engine side: <see cref="TickAfterEngine"/> (the plugin's war tick, after the engine),
+/// The allies' controller calls its hooks where it called its Lord and Rescue
+/// code before the rules became parts. The engine side: <see cref="TickAfterEngine"/> (the plugin's war tick, after the engine),
 /// <see cref="OnLethalBlow"/> (the engine's hit settlement) and <see cref="DescribeOutcome"/> (the result
 /// banner). Those keep the old code's reach (see <see cref="BattleRuleSet"/>): the lethal blow is asked of the
 /// composition as the old code read the switches (the killer's possession was a hook too until 2026-11-15, when
@@ -82,7 +82,7 @@ public interface IBattleRule
     /// <summary>The word before a name on the HP bars, or null: another part's, else "Fighting".</summary>
     string? StatusWord(BattleContext ctx, SimulatedEntityState who);
 
-    // ---- the engine side (stage B6) ----
+    // ---- the engine side ----
 
     /// <summary>
     /// Once a frame while a battle is under way, after the engine and before the enemy AI (the plugin's war
@@ -127,7 +127,7 @@ public readonly record struct EnemyTargetQuery(SimulatedNpc Enemy, uint Holder, 
 public readonly record struct AllyTargetQuery(CombatCompanion Ally, SimulatedNpc Enemy, Vector3 EnemyPosition);
 
 /// <summary>
-/// What holds an ally to one place (docs/PLUGIN_ARCHITECTURE.md §5.2, <c>LeashFor</c>): the anchor, the
+/// What holds an ally to one place (<c>LeashFor</c>): the anchor, the
 /// radius, the way back and where it stands while nobody comes.
 /// </summary>
 public interface IAllyLeash

@@ -14,8 +14,7 @@ namespace CombatSimulator.Companions;
 /// <summary>
 /// The mechanics the War Generator's rules use on the player's side: a captive (held at 1 HP, kneeling,
 /// until executed or freed), standing still for an emote, and bringing a companion back. Who raises or
-/// frees whom under the Spring and Autumn rule is a rule part (<see cref="SpringAutumnRescueRule"/>;
-/// refactor stage B5).
+/// frees whom under the Spring and Autumn rule is a rule part (<see cref="SpringAutumnRescueRule"/>).
 /// </summary>
 public unsafe partial class CombatCompanionManager
 {

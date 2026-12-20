@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Animation;
 
-/// <summary>How a separated garment holds on, slides, tears and expires (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>How a separated garment holds on, slides, tears and expires.
 /// Read-only.</summary>
 public interface IDismembermentSettings
 {

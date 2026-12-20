@@ -11,7 +11,7 @@ using CombatSimulator.Simulation;
 
 namespace CombatSimulator.Composition;
 
-// What each feature module reads from the settings (docs/PLUGIN_ARCHITECTURE.md §7): the settings of the
+// What each feature module reads from the settings (docs/ARCHITECTURE.md, rule 4): the settings of the
 // systems it builds that take a settings view, and the few it reads itself. Read-only; implemented by
 // Configuration with its own properties, so the stored JSON does not change.
 //

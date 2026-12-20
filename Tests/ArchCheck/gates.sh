@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
-# The offline gates of docs/ARCHITECTURE_MIGRATION.md §6. One process at a time, at low priority.
-#   gates.sh baseline                   record the baseline into $ARCH_BASE (default docs/arch/baseline); first put the
-#                                       trajectories DeathShots reads into <baseline>/traj (RagdollReplay --export-trajectories)
+# The offline gates for a refactoring: the same behaviour before and after. One process at a time, at low priority.
+#   gates.sh baseline                   record the baseline into $ARCH_BASE (default docs/internal/arch/baseline, a local
+#                                       folder that is not versioned: record your own before the first comparison); first
+#                                       put the trajectories DeathShots reads into <baseline>/traj (RagdollReplay
+#                                       --export-trajectories)
 #   gates.sh build|arch|tests|replay    run one group and compare it with the baseline
 #   gates.sh all                        all groups
 # Options after the group: --il (pure moves: the IL of both builds must be identical), --max N (violations allowed),
@@ -9,7 +11,7 @@
 # Nothing is written to CombatSimulator/bin/Release. Results: $ARCH_OUT (default %TEMP%/ArchGates).
 here="$(cd "$(dirname "$0")" && pwd)"; repo="$(cd "$here/../.." && pwd)"
 tmp="$(cygpath -m "$TEMP")"
-BASE="${ARCH_BASE:-$(cygpath -m "$repo")/docs/arch/baseline}"; OUT="${ARCH_OUT:-$tmp/ArchGates}"
+BASE="${ARCH_BASE:-$(cygpath -m "$repo")/docs/internal/arch/baseline}"; OUT="${ARCH_OUT:-$tmp/ArchGates}"
 REC="$(cygpath -m "$APPDATA")/XIVLauncher/pluginConfigs/CombatSimulator/ragdoll-rec"
 group="$1"; shift; il=0; max=; names=()
 while [ $# -gt 0 ]; do case "$1" in --il) il=1;; --max) max="$2"; shift;; *) names+=("$1");; esac; shift; done
@@ -104,6 +106,6 @@ case "$group" in
   baseline) BASEDIR="$BASE"; OUT="$BASEDIR"; mkdir -p "$OUT/tests" "$OUT/replay"; git rev-parse HEAD >"$OUT/commit.txt"; build; arch; tests; replay;;
   build) build;; arch) arch;; tests) tests;; replay) replay;;
   all) build; arch; tests; replay;;
-  *) sed -n 2,9p "$0"; exit 2;;
+  *) sed -n 2,11p "$0"; exit 2;;
 esac
 [ $fail = 0 ] && echo "GATES PASSED ($group)$([ $looks = 0 ] || echo ", $looks to be judged by a person (look)")" || echo "GATES FAILED ($group)"; exit $fail

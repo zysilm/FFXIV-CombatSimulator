@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!-- Offline architecture check: resolves every reference in the plugin source with the C# compiler and reports the
-       ones that break the layer rules in arch-rules.json. See docs/ARCHITECTURE_MIGRATION.md. Not part of CI: it needs
+       ones that break the layer rules in arch-rules.json. See docs/ARCHITECTURE.md. Not part of CI: it needs
        the local Dalamud assemblies. -->
   <PropertyGroup>
     <OutputType>Exe</OutputType>

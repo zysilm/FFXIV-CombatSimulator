@@ -5,7 +5,7 @@
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// Every setting the enemy and ally AI read (docs/PLUGIN_ARCHITECTURE.md §7). Read-only; implemented by
+/// Every setting the enemy and ally AI read. Read-only; implemented by
 /// <c>Configuration</c> with its own properties, so the stored JSON does not change. Offline
 /// tests give a small fake instead of a Configuration (which needs Dalamud).
 /// </summary>

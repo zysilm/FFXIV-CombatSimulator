@@ -13,13 +13,13 @@ using Dalamud.Plugin.Services;
 
 namespace CombatSimulator.Combat;
 
-/// <summary>A question to the battle rules about one candidate target (docs/PLUGIN_ARCHITECTURE.md §4).</summary>
+/// <summary>A question to the battle rules about one candidate target.</summary>
 public readonly record struct TargetQuery(Combatant Self, uint CandidateId);
 
 /// <summary>
-/// The rule hooks on target selection (docs/PLUGIN_ARCHITECTURE.md §4, §5.1). Declared here for the
-/// battle-rule parts; nothing calls them yet: today's rule weights are still applied where they were
-/// (CombatCompanionManager.Aggro.cs), in the same order, until refactor stage B5 moves them.
+/// The rule hooks on target selection. Declared here for the
+/// battle-rule parts; nothing calls them yet: today's rule weights are applied in
+/// CombatCompanionManager.Aggro.cs.
 /// </summary>
 public interface ITargetingRules
 {
@@ -34,12 +34,12 @@ public interface ITargetingRules
 }
 
 /// <summary>
-/// Who fights whom: the state behind both sides' target draws (docs/PLUGIN_ARCHITECTURE.md §4,
-/// refactor stage B2b). Every fighter's threat table, every fighter's <see cref="AggroState"/> and its
+/// Who fights whom: the state behind both sides' target draws.
+/// Every fighter's threat table, every fighter's <see cref="AggroState"/> and its
 /// generator, the enemies' current targets, how many fighters are on each target, and the draw and
-/// switch counts behind the <c>Targets:</c> log line, and the player's recent damage. Moved unchanged out of
-/// CombatCompanionManager (stage B2b); built before the engine and given to the engine and the manager by
-/// constructor (Refactoring II): the engine reports here the hits that make threat (an enemy's on the player's
+/// switch counts behind the <c>Targets:</c> log line, and the player's recent damage.
+/// Built before the engine and given to the engine and the allies' manager (CombatCompanionManager) by
+/// constructor: the engine reports here the hits that make threat (an enemy's on the player's
 /// side, the player's on an enemy) and the targets it forces. The draws themselves (and the situation
 /// multipliers) are still the manager's, which the engine asks through <c>CombatEngine.ResolveNpcTarget</c>.
 /// </summary>

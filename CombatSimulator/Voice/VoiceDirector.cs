@@ -329,7 +329,7 @@ public sealed unsafe class VoiceDirector
 
     /// <summary>
     /// Raised after a voice actually starts: speaker address, event, source and entry. Seam for
-    /// phase 2 speech bubbles (a text source per enemy does not exist yet).
+    /// later speech bubbles (a text source per enemy does not exist yet).
     /// </summary>
     public Action<nint, VoiceEvent, VoiceSource, int>? VoicePlayed { get; set; }
 

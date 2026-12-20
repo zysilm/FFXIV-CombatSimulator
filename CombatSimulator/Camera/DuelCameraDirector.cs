@@ -23,7 +23,7 @@ using GameObject = FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject;
 namespace CombatSimulator.Camera;
 
 /// <summary>
-/// The duel camera in the game (docs/DUEL_CAMERA.md), the third camera mode next to Follow bone and Directed: runs
+/// The duel camera in the game, the third camera mode next to Follow bone and Directed: runs
 /// <see cref="DuelCameraSolver"/> on the player and one opponent every frame and hands its eye and look-at point to
 /// the game.
 ///

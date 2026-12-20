@@ -14,7 +14,7 @@ using CombatSimulator.Animation;
 namespace RagdollReplay;
 
 /// <summary>
-/// "What if" re-simulation (death guidance, phase P0; README.md):
+/// "What if" re-simulation (death guidance; README.md):
 ///   RagdollReplay &lt;file.rgdrec | folder&gt; --what-if &lt;recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto&gt;
 ///       [--start-at 0|25|50|75|100] [--out folder] [--seconds 12] [--recorded-dt] [--only text]
 ///       [--set Field=value ...] [--label name] [--render-scale]

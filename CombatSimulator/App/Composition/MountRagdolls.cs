@@ -115,7 +115,7 @@ internal sealed unsafe class MountRagdolls : IDisposable
     /// <summary>
     /// Framework tick: while the player rides with Exact character & mount collision on (Ragdoll tab &gt; Mounts &amp; NPCs), the
     /// player's ragdoll captures the mount's model once, so a mounted death finds its surface ready instead of reading
-    /// the model in the frame the player dies (docs/MESH_COLLIDERS.md §3.2).
+    /// the model in the frame the player dies.
     /// </summary>
     public void PrewarmMountCollision(RagdollController playerRagdoll)
     {

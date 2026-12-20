@@ -9,7 +9,7 @@ namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
 /// Warring States with Hostages: a lethal blow on the player's side leaves the victim at 1 HP and takes it
-/// captive (docs/WAR_GENERATOR.md), whoever struck it and whether or not it was aimed at them. The capture
+/// captive, whoever struck it and whether or not it was aimed at them. The capture
 /// itself (1 HP, the captive's state and kneel) is the engine's. The executed captives' "ROUTED" is
 /// <see cref="WarringStatesLordRule"/>'s, as the lord's fall without Retreat takes captives too. That an
 /// enemy executes a captive only with nobody else left to fight is the allies' controller's for every

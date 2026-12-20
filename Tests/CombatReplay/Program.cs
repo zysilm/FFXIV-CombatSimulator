@@ -21,18 +21,18 @@ using CombatSimulator.Simulation;
     if (rolls != 2 || all != 101 || partial != 67) throw new Exception("Burst damage budget");
 }
 
-// Fixed-seed decision replay (docs/PLUGIN_ARCHITECTURE.md §8.1), the part the extracted pure code allows
-// at refactor stage B1. See README.md.
+// Fixed-seed decision replay: the pure code alone, the two real combat loops, and the engine side.
+// See README.md.
 //
 //   dotnet run -c Release             compare with the golden files, exit 1 on the first difference
 //   dotnet run -c Release -- --write  (re)write the golden files
 //   dotnet run -c Release -- --write-missing  write only the golden files that do not exist yet (a new scenario)
 //
-// golden/functions.txt: every CombatantMath / AggroModel function on a fixed input table (the function level
-// of §8.1). golden/<scenario>.txt: a flat fake world stepped frame by frame in which every decision the pure
+// golden/functions.txt: every CombatantMath / AggroModel function on a fixed input table (the function
+// level). golden/<scenario>.txt: a flat fake world stepped frame by frame in which every decision the pure
 // layer makes (targets drawn and their weights, reach, standing gap, in-reach hysteresis, stand points,
 // speeds, turning, MP prices, pace) comes from the production code. The frame loop around them is this
-// harness's, not the plugin's: the two controllers cannot run offline before stage B4a.
+// harness's, not the plugin's: the two controllers' own loops run at the round level.
 
 // `-- --kneel-metrics`: no golden files; how close those raising or praying kneel to the body, in the
 // scenarios where someone kneels (to compare a change of where they kneel with the code before it).
@@ -71,7 +71,7 @@ foreach (var scenario in Scenarios.All)
         sb.Append(new Replay(scenario, seed: 1 + i, steps: Steps.ForSeedIndex(i)).Run());
     outputs.Add((scenario.Name + ".txt", sb.ToString()));
 }
-// The round level (stage B4a): the real combat loops in the flat fake world (LoopReplay.cs).
+// The round level: the real combat loops in the flat fake world (LoopReplay.cs).
 foreach (var scenario in LoopScenarios.All)
 {
     var sb = new StringBuilder();
@@ -79,12 +79,12 @@ foreach (var scenario in LoopScenarios.All)
     for (var i = 0; i < 3; i++)
         sb.Append(new LoopReplay(scenario, seed: 1 + i, steps: Steps.ForSeedIndex(i)).Run());
     // Two files from the one run: loop-<name>.weights.txt with every target draw's weights (W lines, added
-    // after stage B5), and loop-<name>.txt without them, the file as recorded before the W lines existed.
+    // later), and loop-<name>.txt without them, the file as recorded before the W lines existed.
     var full = sb.ToString();
     outputs.Add(("loop-" + scenario.Name + ".txt", string.Concat(full.Split('\n').Where(l => !l.StartsWith("W ", StringComparison.Ordinal)).Select(l => l + "\n"))[..^1]));
     outputs.Add(("loop-" + scenario.Name + ".weights.txt", full));
 }
-// The engine side (stage B6, SettlementReplay.cs): hits settled, the banner's words, the corpse seizure.
+// The engine side (SettlementReplay.cs): hits settled, the banner's words, the corpse seizure.
 outputs.Add(("settlement.txt", SettlementReplay.Run()));
 outputs.Add(("outcomes.txt", Outcomes.Table()));
 outputs.Add(("seizure.txt", SeizureReplay.Run()));
@@ -327,10 +327,10 @@ static class Scenarios
 // ------------------------------------------------------------------ the replay
 
 /// <summary>
-/// One run. Per frame, in the plugin's order (docs/PLUGIN_ARCHITECTURE.md §6.4): threat decays; allies
+/// One run. Per frame, in the plugin's order: threat decays; allies
 /// look for targets (throttled to 0.25 s), then enemies; allies act and set their goals; the "crowd" moves
 /// everyone with a goal in a straight line; simulation time advances; enemies act and set their goals.
-/// Seeds as §8.1: enemy skill draws Random(s), ally timers Random(s+1), the aggro seed source Random(s+2),
+/// Seeds: enemy skill draws Random(s), ally timers Random(s+1), the aggro seed source Random(s+2),
 /// damage Random(s+3).
 /// </summary>
 sealed class Replay
@@ -786,7 +786,7 @@ sealed class Replay
     }
 }
 
-// ------------------------------------------------------------------ the function table (§8.1, function level)
+// ------------------------------------------------------------------ the function table (function level)
 
 static class FunctionTable
 {

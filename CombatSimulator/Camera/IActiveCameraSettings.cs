@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Camera;
 
-/// <summary>Camera mode "Follow bone", and which of the other modes is on (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>Camera mode "Follow bone", and which of the other modes is on.
 /// Read-only.</summary>
 public interface IActiveCameraSettings
 {

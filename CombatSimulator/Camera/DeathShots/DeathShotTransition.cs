@@ -8,7 +8,7 @@ namespace CombatSimulator.Camera.DeathShots;
 
 /// <summary>
 /// The Duel Camera header's "Death transition": how the death shot takes the camera from the fight when the player
-/// goes down (docs/DEATH_SHOTS.md §5.2, §5.3, §5.4). All take over at the moment of death, from the picture as it is,
+/// goes down. All take over at the moment of death, from the picture as it is,
 /// and ease in to the same shot; Default and Follow differ in how the camera keeps up with a body that is still
 /// falling, Zoom is Default's camera with the lens alone fitted to the body, Zoom follow is Follow's camera with the
 /// same lens. The numbers are what is saved. 1, 2 and 3 were Focused, Delayed and Focused (self), removed on

@@ -21,8 +21,8 @@ public enum CombatSide
 
 /// <summary>
 /// What an enemy (<see cref="SimulatedNpc"/>) and an ally (<see cref="Companions.CombatCompanion"/>)
-/// have in common: every member both declared with the same name, type and meaning
-/// (docs/PLUGIN_ARCHITECTURE.md §2.1). Side-specific members stay on the two classes.
+/// have in common: every member both declared with the same name, type and meaning.
+/// Side-specific members stay on the two classes.
 /// </summary>
 public abstract unsafe class Combatant
 {
@@ -52,7 +52,7 @@ public abstract unsafe class Combatant
     public SimulatedEntityState State { get; set; } = new();
 
     // AI
-    /// <summary>Where its AI is. One enum for both sides (stage B9); each side uses its own states of it (<see cref="CombatantAiState"/>).</summary>
+    /// <summary>Where its AI is. One enum for both sides; each side uses its own states of it (<see cref="CombatantAiState"/>).</summary>
     public CombatantAiState AiState { get; set; } = CombatantAiState.Idle;
     public NpcBehavior Behavior { get; set; } = new();
     public Vector3 SpawnPosition { get; set; }
@@ -78,6 +78,6 @@ public abstract unsafe class Combatant
     /// <summary>The side it fights on. Read-only; nothing branches on it yet.</summary>
     public abstract CombatSide Side { get; }
 
-    /// <summary>How its side reaches, acts and moves (docs/PLUGIN_ARCHITECTURE.md §2.3); read by <see cref="CombatStep"/>.</summary>
+    /// <summary>How its side reaches, acts and moves; read by <see cref="CombatStep"/>.</summary>
     public abstract CombatPolicy Policy { get; }
 }

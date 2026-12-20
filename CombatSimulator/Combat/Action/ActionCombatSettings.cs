@@ -6,7 +6,7 @@ using Dalamud.Game.ClientState.GamePad;
 
 namespace CombatSimulator.ActionCombat;
 
-// The settings action combat reads, one small read-only view per function (docs/PLUGIN_ARCHITECTURE.md §7).
+// The settings action combat reads, one small read-only view per function.
 // Implemented by Configuration with its own properties, so the stored JSON does not change.
 
 /// <summary>What the player's skill and guard buttons map to (<see cref="ActionComboSink"/>).</summary>

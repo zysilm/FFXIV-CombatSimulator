@@ -18,7 +18,7 @@ namespace CombatSimulator;
 
 /// <summary>
 /// The settings views a module or system is given instead of the whole Configuration
-/// (docs/PLUGIN_ARCHITECTURE.md §7), read-only unless the view says otherwise. Declarations only: every
+/// (docs/ARCHITECTURE.md, rule 4), read-only unless the view says otherwise. Declarations only: every
 /// member is an existing one, and the few with another name or type are explicit (non-public)
 /// implementations, which the JSON serializer and the reflection-based "reset to defaults" do not see.
 /// </summary>

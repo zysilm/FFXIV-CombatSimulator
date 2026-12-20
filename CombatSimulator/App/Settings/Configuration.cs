@@ -290,7 +290,7 @@ public partial class Configuration : IPluginConfiguration
     public SeparationTiming DismemberTiming { get; set; } = SeparationTiming.OnDeath;
 
     // Ragdoll Trigger: "Death guidance" - what the body does when physics takes it over (player, allies and
-    // enemies alike; docs/RAGDOLL_DEATH_GUIDANCE.md). Replaced the GuidedCollapse object and its one switch,
+    // enemies alike). Replaced the GuidedCollapse object and its one switch,
     // "Knee buckle on death" (2026-11-22, MigrateRagdollDeathGuidance).
     public RagdollDeathGuidance RagdollDeathGuidance { get; set; } = RagdollDeathGuidance.Limp;
     // Weapon drop physics — runs as part of ragdoll; weapon detaches and falls on death
@@ -338,7 +338,7 @@ public partial class Configuration : IPluginConfiguration
     public float RagdollNpcCollisionScale { get; set; } = 0.0001f;
     // Ragdoll tab > Mounts & NPCs > "Exact character & mount collision" (a checkbox): BoneCapsule (off, the default) = a
     // capsule per bone; Mesh (on) = the local player's ragdoll collides with other characters' rendered models, one
-    // triangle mesh per bone that follows the bone (docs/MESH_COLLIDERS.md). The saved value "Mesh" of the retired
+    // triangle mesh per bone that follows the bone. The saved value "Mesh" of the retired
     // "Accurate" choice keeps meaning "on".
     public RagdollNpcCollisionMode RagdollNpcCollisionMode { get; set; } = RagdollNpcCollisionMode.BoneCapsule;
 
@@ -424,7 +424,7 @@ public partial class Configuration : IPluginConfiguration
     // standing for the weakest weapon of that type (Npcs/WeaponOverrideCatalog). 0 = off: their own weapon.
     public uint SpawnWeaponOverride { get; set; } = 0;
     public float MapSpawnRadius { get; set; } = 60.0f;
-    // War Generator rules for the player's side. See docs/WAR_GENERATOR.md.
+    // War Generator rules for the player's side.
     public bool WarCaptives { get; set; } = false;
     public uint WarCaptiveEmoteId { get; set; } = 19; // Kneel
     public int WarFallenRule { get; set; } = 0;        // WarFallenRule
@@ -592,17 +592,17 @@ public partial class Configuration : IPluginConfiguration
         "KoStripEnabled", "KoStripOnHitEnabled",
         // "Body / Legs" removed, 2026-12-07 (MigrateArmorDetachmentGarmentHolds).
         "KoStripClothHoldPreset",
-        // Armor Detachment's "Pull", removed (2026-12-15, user's decision): always the Normal strength.
+        // Armor Detachment's "Pull", removed (2026-12-15): always the Normal strength.
         "KoStripHangPull",
         // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
         "EnemyControlOnDeath",
         // A development build's per-hit slot list and its HP lines, replaced by Armor Detachment: Activate by HP
         // (ArmorDetachSlotAt75/50/25, 2026-12-14); the saved values are dropped.
         "HitStripOrderEnabled", "HitStripOrder", "HitStripSlotAt75", "HitStripSlotAt50", "HitStripSlotAt25",
-        // Enemy skills' "Game omens" area markers and "Outline over omen", removed (2026-12-13, user's decision: the
+        // Enemy skills' "Game omens" area markers and "Outline over omen", removed (2026-12-13: the
         // game's omen never lined up with the area). A saved Game omens choice keeps real shapes, i.e. Drawn outlines.
         "EnemyNativeOmenVfx", "EnemyAreaOverlayWithOmen",
-        // Enemy skills' "Area markers" (Drawn outlines / Classic circles), removed (2026-12-18, user's decision): drawn
+        // Enemy skills' "Area markers" (Drawn outlines / Classic circles), removed (2026-12-18): drawn
         // outlines are the only behaviour; a saved Classic circles is ignored.
         "EnemyTelegraphRealShapes",
         // "Knee buckle on death" became one choice of "Death guidance" (RagdollDeathGuidance), 2026-11-22.
@@ -642,7 +642,7 @@ public partial class Configuration : IPluginConfiguration
         // Action combat is the only combat (2026-11-13). The tab-target lock that went with the old mode
         // (target keybinds, auto-counter, the locked target's marker) was unreachable since, removed 2026-11-15.
         "ActionMode", "EnableCustomTargeting", "EnableAutoCounter", "ShowLockMarker",
-        // The player-only damage multiplier, removed (2026-11-15, user's decision: not used).
+        // The player-only damage multiplier, removed (2026-11-15: not used).
         "DamageMultiplier",
         // The old movers, replaced by the crowd on the plugin's navigation mesh (2026-11-13).
         "EnableTargetApproach", "UseSoloTargetFormationWhenNoCompanions", "TargetApproachDistance",
@@ -658,26 +658,26 @@ public partial class Configuration : IPluginConfiguration
         "DynCamPivotBoneName", "DynCamHeightOffset", "DynCamInputHold", "DynCamDeathMaximizeBody",
         "DynCamDeathCloseUpDistance", "DynCamDeathTranslateDuration", "MigratedDynCamPivotBone",
         "ShowSimLabel", "ShowDeadLabel", "ShowDeathNameAlias",
-        // Enemy Control's "spawn a creature on death", removed (2026-11-15, user's decision): Enemy
+        // Enemy Control's "spawn a creature on death", removed (2026-11-15): Enemy
         // Control only ever takes over one enemy of the fight.
         "EnemyControlSpawnOnDeath", "EnemyControlModelId", "EnemyControlModelNameId",
-        // Enemy Control's swarm (other enemies following and climbing corpses), removed (2026-11-15, user's
-        // decision): Enemy Control only controls its one enemy. (The arm-pose override removed with it was
-        // restored on 2026-11-21 at the user's request; its keys are live again.)
+        // Enemy Control's swarm (other enemies following and climbing corpses), removed
+        // (2026-11-15): Enemy Control only controls its one enemy. (The arm-pose override removed with it was
+        // restored on 2026-11-21; its keys are live again.)
         "EnemyControlSwarmEnabled", "EnemyControlSwarmFollowDistance", "EnemyControlSwarmCompactness",
         "EnemyControlSwarmClimbCorpses", "EnemyControlSwarmRepositionOnCorpse",
         "EnemyControlSwarmLandmarkChangeFrequency",
-        // Armor Detachment's "Still-attached pieces follow the body", removed (2026-11-21, user's decision):
+        // Armor Detachment's "Still-attached pieces follow the body", removed (2026-11-21):
         // pieces never ride along when the body is relocated onto a grab or hold.
         "KoStripGarmentFollowsBody",
         "DynCamDeathFraming", "DynCamDeathIgnoreKiller", "DynCamDeathBodyVisibility",
         "DynCamDeathBodyBand", "DynCamDeathAngle", "ShowDynamicCamToolbar",
         "DeathShotProfile", "DeathShotBelowGround",
-        // The Duel death shot's "Side preference", removed (2026-11-22, user's decision): the death shot no longer
+        // The Duel death shot's "Side preference", removed (2026-11-22): the death shot no longer
         // chooses a side at all, the horizontal direction is the player's.
         "DuelDeathShotSide",
         // Fighting Mode (the experimental 1v1 side-view lane, its weapon hitboxes, AI and cameras), removed
-        // (2026-11-15, user's decision: no longer used).
+        // (2026-11-15: no longer used).
         "FightingMode", "FightingModeLaneHalfWidth", "FightingModeMinSeparation", "FightingModeMaxSeparation",
         "FightingModeCameraMargin", "FightingModeCameraMinDistance", "FightingModeCameraMaxDistance",
         "FightingModeCameraSmoothing", "FightingModeCameraHeight", "FightingModeCameraVerticalAngle",

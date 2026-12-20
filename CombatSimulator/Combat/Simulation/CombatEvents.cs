@@ -7,7 +7,7 @@ using System;
 namespace CombatSimulator.Simulation;
 
 /// <summary>
-/// What the combat engine tells the rest of the plugin (docs/PLUGIN_ARCHITECTURE.md §6.1–§6.3): the
+/// What the combat engine tells the rest of the plugin: the
 /// notifications, apart from the queries and commands it is given. One object, owned by the engine
 /// (<see cref="CombatEngine.Events"/>); the composition root (Plugin.cs) subscribes in one ordered list.
 ///
@@ -47,7 +47,7 @@ public sealed class CombatEvents
     /// <summary>An enemy's attack landed on the still-living player (the attacker's simulated id). Nothing in the plugin subscribes since the target lock was removed; kept as the settlement's notification (the settlement replay records it).</summary>
     public Action<uint>? PlayerHitBy { get; set; }
 
-    // The allies' side (stage B9; raised by CombatCompanionManager, whose older members OnCompanionSpawnComplete,
+    // The allies' side (raised by CombatCompanionManager, whose older members OnCompanionSpawnComplete,
     // OnCompanionDeathRagdoll, OnCompanionRevived and OnSpawnError read and write these same slots).
 
     /// <summary>A cloned ally finished drawing and joined the party (an adopted catalog ally does not raise it).</summary>

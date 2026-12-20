@@ -11,7 +11,7 @@ using AdvancedRagdoll.SkeletonProfiles;
 namespace CombatSimulator.Animation;
 
 /// <summary>
-/// The skeleton profile of FFXIV's humanoid skeleton (docs/RAGDOLL_LIBRARY_ARCHITECTURE.md §5): every
+/// The skeleton profile of FFXIV's humanoid skeleton: every
 /// FFXIV bone name the ragdoll uses, its bone table, ranges of motion, mass budget and the rest, as
 /// code. The values were moved here from the ragdoll code unchanged (same expressions, same order), so
 /// the ragdoll behaves bit for bit as before. Pure data: nothing here touches the game, so the offline

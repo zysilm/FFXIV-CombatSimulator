@@ -6,7 +6,7 @@ using CombatSimulator.Camera.Duel;
 
 namespace CombatSimulator.Camera;
 
-/// <summary>Camera mode "Duel": the mode switches and its framing (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>Camera mode "Duel": the mode switches and its framing. Read-only.</summary>
 public interface IDuelCameraSettings
 {
     bool EnableDuelCamera { get; }

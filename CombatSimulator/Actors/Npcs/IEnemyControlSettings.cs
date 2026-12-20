@@ -6,7 +6,7 @@ using System.Collections.Generic;
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>Enemy Control: movement, camera, the grab and the arm pose (docs/PLUGIN_ARCHITECTURE.md §7). It includes the
+/// <summary>Enemy Control: movement, camera, the grab and the arm pose. It includes the
 /// conform settings because the controller creates those solvers. Read-only but for
 /// <see cref="EnemyControlCameraFollowsControlledTarget"/>.</summary>
 public interface IEnemyControlSettings : IEnemyControlGrabConformSettings

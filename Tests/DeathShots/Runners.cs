@@ -115,7 +115,7 @@ internal static class Runners
 
     /// <summary>
     /// Baseline 1: the Directed camera's death framing as designed (DynamicCameraController.SolveDeathFraming,
-    /// corpse only), with the user's saved values: body band 0.3, angle χ −0.25 (looking up), coverage 1.05, killer
+    /// corpse only), with tuned values: body band 0.3, angle χ −0.25 (looking up), coverage 1.05, killer
     /// ignored. The yaw is the player's and never changes. Same order as the controller: smoothed ground under the
     /// chest, camera height derived from the band, <see cref="DynamicCameraSolver.GroundedFit"/> over the head-to-feet
     /// anchors, a 2 s translate from the start camera, then the position spring, then the ground floor (0.06 m).
@@ -226,7 +226,7 @@ internal static class Runners
     /// over the transition they ease (smoothstep, shortest way round) from the camera at death, and the look-at
     /// point eases from where the camera looked to the bone (j_kosi) + height + side offset (across the view); after
     /// that the look-at point is the bone, unsmoothed. The lens is the preset's from the first frame. No ground
-    /// check (the user had camera collision off). Game convention: the eye is at look-at + distance ·
+    /// check (as with camera collision off). Game convention: the eye is at look-at + distance ·
     /// (sin H · cos V, −sin V, cos H · cos V), so a positive DirV puts the camera below, looking up.
     /// </summary>
     public static Cam[] OldDeathCam(Trajectory t, StartCamera start, OldShot shot)

@@ -12,7 +12,7 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
-/// The battle's rule parts (docs/PLUGIN_ARCHITECTURE.md §5.1, §5.4), asked in one fixed order
+/// The battle's rule parts, asked in one fixed order
 /// (<see cref="BattleRuleFactory.CreateAll"/>). The parts live as long as the set; the composition is
 /// read from the switches live, as the old code read them every frame.
 /// </summary>
@@ -218,7 +218,7 @@ public sealed class BattleRuleSet
         return "Fighting";
     }
 
-    // ---- the engine side (stage B6) ----
+    // ---- the engine side ----
 
     /// <summary>
     /// Once a frame while a battle is under way, after the engine and before the enemy AI (the plugin's war

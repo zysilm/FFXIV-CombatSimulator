@@ -19,7 +19,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Object;
 namespace CombatSimulator.Composition;
 
 /// <summary>
-/// How a battle ends (docs/PLUGIN_ARCHITECTURE.md §6.1): the victory celebration, the result banner, and
+/// How a battle ends: the victory celebration, the result banner, and
 /// under Warring States with Retreat, the lord's body: guarded until the enemy is driven off ("body
 /// recovered"), or carried off by an enemy that reaches it (Enemy Control's grab, with its current
 /// settings), which loses the battle. The fight over the body is <see cref="CorpseSeizure{TNpc}"/>, run by

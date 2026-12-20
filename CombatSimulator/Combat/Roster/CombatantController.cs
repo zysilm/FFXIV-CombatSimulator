@@ -12,13 +12,13 @@ using Dalamud.Plugin.Services;
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// The one controller type for every combatant (refactor stage B9, docs/PLUGIN_ARCHITECTURE.md §2–§3):
+/// The one controller type for every combatant:
 /// the seams, the per-combatant turn both sides run, and every per-combatant decision whose side
 /// difference is a policy of the combatant (<see cref="Combatant.Policy"/>: how far it reaches, how it
-/// acts, how fast it moves and turns). One instance per side, each ticked at its own point of the frame
-/// (docs/REFACTOR_PLAN.md §4, "must preserve" #2): the allies' (<c>CombatCompanionManager</c>) before the
+/// acts, how fast it moves and turns). One instance per side, each ticked at its own point of the frame,
+/// and that order is behaviour too: the allies' (<c>CombatCompanionManager</c>) before the
 /// crowd step and also out of combat, the enemies' (<c>NpcAiController</c>) after it and only in combat.
-/// <para>A side's controller keeps what design §2.2 / §3.3 leave with that side: the enemies' sentries,
+/// <para>A side's controller keeps what is that side's alone: the enemies' sentries,
 /// patrols, tactics, casts and telegraph snapshots and their movement pass; the allies' spawning, command
 /// anchor, rescue, prayer, captives, where to go without a target, and (for now) both sides' target draws.
 /// Death stays each side's (<see cref="OnDeadTurn"/>): the enemies' death animation and ragdoll come from
@@ -28,8 +28,8 @@ namespace CombatSimulator.Combat;
 public abstract unsafe class CombatantController<TSelf> : IDisposable where TSelf : Combatant
 {
     protected readonly ICombatLoopEngine combatEngine;
-    // The game objects, the movement block hook, the visual states and the animations (stage B4a:
-    // GameCombatWorld in the plugin, a flat fake world in Tests/CombatReplay).
+    // The game objects, the movement block hook, the visual states and the animations
+    // (GameCombatWorld in the plugin, a flat fake world in Tests/CombatReplay).
     protected readonly ICombatWorld world;
     // Where attacks go (GameAttackSink in the plugin): the enemies' attack router and telegraph
     // snapshot, the engine's companion action.
@@ -107,7 +107,7 @@ public abstract unsafe class CombatantController<TSelf> : IDisposable where TSel
 
     /// <summary>
     /// The animation lock and every skill cooldown run down by <paramref name="deltaTime"/>, to 0 at the
-    /// least. (Before stage B9 the enemies skipped a value already at 0 and ran the lock down only once
+    /// least. (Before both sides shared this controller the enemies skipped a value already at 0 and ran the lock down only once
     /// alive; neither changes anything: the values are never negative, a dead fighter's lock is cleared.)
     /// </summary>
     protected static void TickActionTimers(Combatant self, float deltaTime)

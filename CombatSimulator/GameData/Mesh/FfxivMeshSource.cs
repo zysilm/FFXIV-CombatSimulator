@@ -16,7 +16,7 @@ using CombatSimulator.Core;
 namespace CombatSimulator.Animation.Hosting;
 
 /// <summary>
-/// The FFXIV side of <see cref="IMeshSource"/> (docs/RAGDOLL_LIBRARY_ARCHITECTURE.md §3.2, stage A2b): every read of
+/// The FFXIV side of <see cref="IMeshSource"/>: every read of
 /// a model file or of the game's model memory the ragdoll used to make itself, moved here unchanged — same reads,
 /// same order within a call, same background tasks. One per controller (it keeps the hair model it follows and the
 /// stamps of the last rendered capture).
@@ -65,8 +65,7 @@ internal sealed unsafe partial class FfxivMeshSource : IMeshSource
 
     // ------------------------------------------------------------------ hair
 
-    // The local player's hair model (slot 10) as last seen, and its samples, loaded on a worker (moved here from
-    // RagdollController.HairRig.cs in stage A2b, unchanged).
+    // The local player's hair model (slot 10) as last seen, and its samples, loaded on a worker.
     private HairMeshBinding? hairMesh;
     private Task<HairMeshBinding?>? hairMeshLoad;
     private nint hairMeshResource;

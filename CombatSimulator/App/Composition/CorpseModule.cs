@@ -23,7 +23,7 @@ namespace CombatSimulator.Composition;
 /// <summary>
 /// Bodies: the player's ragdoll and every NPC's (queued, staggered, removed), dropped weapons, severed
 /// parts, armour coming off, arrows that stuck, the player's weapon visibility; and the questions the
-/// fight asks about bodies (<see cref="ICorpseQuery"/>) (docs/PLUGIN_ARCHITECTURE.md §6.1, §6.5).
+/// fight asks about bodies (<see cref="ICorpseQuery"/>).
 /// </summary>
 internal sealed unsafe class CorpseModule : ICorpseQuery
 {

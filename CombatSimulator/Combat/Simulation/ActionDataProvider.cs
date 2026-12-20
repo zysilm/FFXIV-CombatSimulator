@@ -13,7 +13,7 @@ using Action = Lumina.Excel.Sheets.Action;
 
 namespace CombatSimulator.Simulation;
 
-/// <summary>The one setting the action data reads (docs/PLUGIN_ARCHITECTURE.md §7).</summary>
+/// <summary>The one setting the action data reads.</summary>
 public interface IActionDataSettings
 {
     int LightAttackPotency { get; }

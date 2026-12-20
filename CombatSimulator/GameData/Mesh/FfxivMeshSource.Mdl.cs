@@ -17,7 +17,7 @@ using Lumina.Data.Parsing;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// Raw model files (moved here from RagdollController.cs in stage A2b, unchanged): the validated MDL parser and
+// Raw model files: the validated MDL parser and
 // the helpers the model readers share.
 internal sealed unsafe partial class FfxivMeshSource
 {
@@ -65,7 +65,7 @@ internal sealed unsafe partial class FfxivMeshSource
     /// <summary>
     /// The scale a character is drawn with, read straight from the game, for the model readers here: the render
     /// skeleton root's scale (<see cref="FfxivRenderScale"/>, the draw object's scale times the height scale). The
-    /// ragdoll's GetCharacterScale and the dropped-weapon simulation (stage A5) read the same through their hosts.
+    /// ragdoll's GetCharacterScale and the dropped-weapon simulation read the same through their hosts.
     /// </summary>
     internal static Vector3 GetCharacterScale(nint address, SkeletonAccess ns)
     {

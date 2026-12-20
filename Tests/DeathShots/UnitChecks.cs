@@ -705,8 +705,8 @@ internal static class UnitChecks
     /// fitted to the feet). Low-mid close's height and elevation sit between Low's and Mid's, nearer Low (0.28 to 9/20
     /// of the way); Low-mid full body keeps its height on every lying pose, at least 1.3 times as far. Then the zoom of
     /// both on a lying body, from four sides: Low-mid close fits the head top to the knees, Low-mid full body the head top
-    /// to the feet (both in the picture, within its safe frame). <paramref name="print"/>: the table for
-    /// docs/DEATH_SHOTS.md (the "heights" command).
+    /// to the feet (both in the picture, within its safe frame). <paramref name="print"/>: prints the table
+    /// (the "heights" command).
     /// </summary>
     public static void LowMid(bool print)
     {

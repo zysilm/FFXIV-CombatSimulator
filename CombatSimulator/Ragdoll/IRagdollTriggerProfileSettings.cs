@@ -6,8 +6,8 @@ using System.Collections.Generic;
 
 namespace CombatSimulator.Animation;
 
-/// <summary>The saved ragdoll trigger profiles, the one in use, and the trigger it sets
-/// (docs/PLUGIN_ARCHITECTURE.md §7). Changes are followed by <see cref="Save"/>.</summary>
+/// <summary>The saved ragdoll trigger profiles, the one in use, and the trigger it sets.
+/// Changes are followed by <see cref="Save"/>.</summary>
 internal interface IRagdollTriggerProfileSettings
 {
     /// <summary>The stored list itself: edited in place, then <see cref="Save"/>.</summary>

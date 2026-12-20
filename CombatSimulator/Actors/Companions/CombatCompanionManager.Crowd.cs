@@ -14,7 +14,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Object;
 namespace CombatSimulator.Companions;
 
 /// <summary>
-/// Allies on the plugin's navigation mesh (docs/AI_MOVEMENT_REWRITE.md): every move and stop goes
+/// Allies on the plugin's navigation mesh: every move and stop goes
 /// through the same DetourCrowd as the enemies, and an ally fights by the same reach and gap as they
 /// do. There is no other mover: off the mesh an ally stands where it is.
 /// </summary>

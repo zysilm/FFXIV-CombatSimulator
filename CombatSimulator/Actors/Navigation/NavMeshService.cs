@@ -18,7 +18,7 @@ namespace CombatSimulator.Navigation;
 
 /// <summary>
 /// The plugin's own navigation mesh: built with DotRecast from the game's loaded collision around the
-/// player (see docs/AI_MOVEMENT_REWRITE.md). The collision is read on the framework thread, under the
+/// player. The collision is read on the framework thread, under the
 /// game's lock; the mesh is built on a worker thread and swapped in when done. Queries run on the
 /// framework thread only.
 /// </summary>

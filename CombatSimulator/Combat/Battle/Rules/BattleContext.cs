@@ -12,8 +12,8 @@ using CombatSimulator.Npcs;
 namespace CombatSimulator.Battle.Rules;
 
 /// <summary>
-/// What the rule parts see and use (docs/PLUGIN_ARCHITECTURE.md §5.1): the switches as named queries, the
-/// engine's mechanics, the game objects, the allies' controller and this frame's enemies. At stage B5 the
+/// What the rule parts see and use: the switches as named queries, the
+/// engine's mechanics, the game objects, the allies' controller and this frame's enemies. The
 /// allies' controller builds it; the engine's mechanics are its seam (<see cref="ICombatLoopEngine"/>).
 /// </summary>
 public sealed class BattleContext
@@ -46,8 +46,8 @@ public sealed class BattleContext
 }
 
 /// <summary>
-/// The allies and their controller as the rule parts use them (docs/PLUGIN_ARCHITECTURE.md §5.1,
-/// <c>IAllyDriver</c>): who they are, and how to move one, turn it, stop it for an emote, revive it.
+/// The allies and their controller as the rule parts use them:
+/// who they are, and how to move one, turn it, stop it for an emote, revive it.
 /// Implemented by <c>CombatCompanionManager</c>.
 /// </summary>
 public interface IRuleAllies

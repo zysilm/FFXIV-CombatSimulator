@@ -7,7 +7,7 @@ using System.Numerics;
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// What the fight asks about bodies on the ground (docs/PLUGIN_ARCHITECTURE.md §6.5), answered by the
+/// What the fight asks about bodies on the ground, answered by the
 /// plugin's corpse module (<c>Composition/CorpseModule.cs</c>) from the ragdolls. Given to the allies'
 /// controller by constructor (and through it to the battle rules), and to the enemies' feet, in place of
 /// the plugin's methods they were handed before.

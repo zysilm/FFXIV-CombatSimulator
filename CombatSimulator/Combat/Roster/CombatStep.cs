@@ -29,8 +29,8 @@ public enum AnimationLockWrite
 }
 
 /// <summary>
-/// How a side acts once its target is within reach (docs/PLUGIN_ARCHITECTURE.md §2.3, §3.2). When the
-/// cooldowns and the animation lock tick, and what happens on death, stay with each controller (§3.3).
+/// How a side acts once its target is within reach. When the
+/// cooldowns and the animation lock tick, and what happens on death, stay with each controller.
 /// </summary>
 /// <param name="Choice">Random ready skill, or highest priority.</param>
 /// <param name="UsesSkillTokens">A skill start takes a token from the side's shared bucket; none left: auto-attack instead, the skill's cooldown unspent.</param>
@@ -50,7 +50,7 @@ public sealed record ActPolicy(
     public static ActPolicy Ally { get; } = new(SkillChoice.HighestPriority, false, false, AnimationLockWrite.Overwrite, 0.6f);
 }
 
-/// <summary>A side's three policies (docs/PLUGIN_ARCHITECTURE.md §2.3).</summary>
+/// <summary>A side's three policies.</summary>
 public sealed record CombatPolicy(ReachPolicy Reach, ActPolicy Act, MovePolicy Move)
 {
     public static CombatPolicy Enemy { get; } = new(ReachPolicy.Enemy, ActPolicy.Enemy, MovePolicy.Enemy);
@@ -142,7 +142,7 @@ public sealed class SkillTokenBucket
 }
 
 /// <summary>
-/// The part of an attack both sides do the same way (docs/PLUGIN_ARCHITECTURE.md §3): with the target
+/// The part of an attack both sides do the same way: with the target
 /// within reach, use a ready skill or, failing that, the auto-attack when it is due. The side's
 /// differences come from <see cref="Combatant.Policy"/> and its <see cref="ICombatStepSink{TSelf, TTarget}"/>.
 /// What happens before (cooldown and lock ticks, death, casts, rules, tactics, reach and movement)

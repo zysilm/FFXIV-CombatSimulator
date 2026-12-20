@@ -501,7 +501,7 @@ public partial class MainWindow
                              "and the other on the pelvis for a carry/lift pose.");
     }
 
-    // ── Grab points picked on the models (docs/ENEMY_CONTROL_GRAB.md §3) ──
+    // ── Grab points picked on the models ──
 
     private int enemyControlAnchorPickPair = -1;
     private bool enemyControlAnchorPickEnemy;

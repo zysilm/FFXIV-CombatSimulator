@@ -17,8 +17,7 @@ namespace CombatSimulator.Battle.Rules;
 /// back; one that cannot get nearer kneels where it is; if it falls the next takes its place. The others guard
 /// the body: held within 10 m of it (back until 70% of the way in), standing in a ring 3 m out while nobody
 /// comes, drawing their targets with the seizers x30, those near the body up to x2 more, those out of reach
-/// x0.05, and letting go at once of a target gone out of reach. Moved from
-/// <c>CombatCompanionManager.Lord.cs</c> and <c>.Aggro.cs</c> (refactor stage B5).
+/// x0.05, and letting go at once of a target gone out of reach.
 /// </summary>
 public sealed unsafe class LordGuardRule : BattleRule, IAllyLeash
 {

@@ -8,8 +8,7 @@ namespace CombatSimulator.Battle.Rules;
 /// Warring States: the player is the lord. When the lord falls (once, until the lord is up again) every
 /// part hears it; without Retreat every retainer left is taken captive, to be executed (with Retreat the
 /// guard of the lord's body takes over, <see cref="LordGuardRule"/>). The banner speaks of the lord: the
-/// captured soldiers executed, the lord's remains secured. Moved from <c>CombatCompanionManager.Lord.cs</c>
-/// (refactor stage B5) and <c>Plugin.War.cs</c> (B6).
+/// captured soldiers executed, the lord's remains secured.
 /// </summary>
 /// <remarks>
 /// The fall is noticed here, before the allies act, as the old <c>TickLord</c> noticed it (the engine does

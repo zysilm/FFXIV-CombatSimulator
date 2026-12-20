@@ -3,7 +3,7 @@ using System.Numerics;
 
 namespace CombatSimulator.StoryMode;
 
-/// <summary>Story mode's settings (docs/PLUGIN_ARCHITECTURE.md §7). Its own windows change them, then call
+/// <summary>Story mode's settings. Its own windows change them, then call
 /// <see cref="Save"/>.</summary>
 internal interface IStoryModeSettings
 {

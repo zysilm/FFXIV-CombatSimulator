@@ -13,7 +13,7 @@
     <Compile Include="../../CombatSimulator/Combat/Simulation/VirtualActionModel.cs" Link="Production/VirtualActionModel.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
   </ItemGroup>
-  <!-- The round level (stage B4a): the two real combat loops over their seams, driven by a flat fake
+  <!-- The round level: the two real combat loops over their seams, driven by a flat fake
        world (LoopReplay.cs). The rest of the controllers' partial classes (spawning, appearance) is
        compiled but never run; it needs the game's assemblies only to compile. -->
   <ItemGroup>
@@ -50,7 +50,7 @@
     <Compile Include="../../CombatSimulator/Combat/Battle/IBattleRuleSettings.cs" Link="Production/Loop/IBattleRuleSettings.cs" />
     <Compile Include="../../CombatSimulator/Combat/Battle/Rules/*.cs" LinkBase="Production/Loop/Rules" />
     <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Rules.cs" Link="Production/Loop/CombatCompanionManager.Rules.cs" />
-    <!-- Stage B6: the engine's hit settlement, the corpse seizure, the geometry the fake engine's areas use. -->
+    <!-- The engine side: the engine's hit settlement, the corpse seizure, the geometry the fake engine's areas use. -->
     <Compile Include="../../CombatSimulator/Combat/Simulation/HitSettlement.cs" Link="Production/Loop/HitSettlement.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/CombatGeometry.cs" Link="Production/Loop/CombatGeometry.cs" />
     <!-- The player's guard and counter rules (game-free), for the counter's settlement in PlayerHitReplay.cs. -->

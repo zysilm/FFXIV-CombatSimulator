@@ -6,7 +6,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// Death guidance, phase P0: the tables and contact sheets over the "what if" re-simulations that
+/// Death guidance: the tables and contact sheets over the "what if" re-simulations that
 /// Tests/RagdollReplay --what-if writes (one folder per profile and start point: &lt;root&gt;/&lt;profile&gt;/s&lt;percent&gt;/, a
 /// trajectory and a ".wi" file of simulation numbers per recording).
 ///   guidance &lt;root&gt; [--profiles a,b,c]       the metric table per start class, the first profile against the others,

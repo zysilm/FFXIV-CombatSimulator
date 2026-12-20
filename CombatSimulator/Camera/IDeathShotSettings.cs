@@ -6,7 +6,7 @@ using CombatSimulator.Camera.DeathShots;
 
 namespace CombatSimulator.Camera;
 
-/// <summary>When the automatic death shot runs and how it frames the body (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>When the automatic death shot runs and how it frames the body.
 /// Read-only but for <see cref="DuelDeathShotAngle"/>.</summary>
 public interface IDeathShotSettings
 {

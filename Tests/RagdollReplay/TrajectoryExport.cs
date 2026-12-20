@@ -11,7 +11,7 @@ using AdvancedRagdoll.Recording;
 namespace RagdollReplay;
 
 /// <summary>
-/// Read-only export of pose trajectories for the death-shot camera's offline check (docs/DEATH_SHOTS.md):
+/// Read-only export of pose trajectories for the death-shot camera's offline check (Tests/DeathShots):
 ///   RagdollReplay &lt;file.rgdrec | folder&gt; --export-trajectories [outFolder]
 /// Nothing is replayed. For every render frame of a recording it writes the time, whether physics had started,
 /// and the world positions of a fixed list of bones: before physics from the frame's SkeletonPose (PreFrame)

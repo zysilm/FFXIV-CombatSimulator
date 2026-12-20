@@ -9,7 +9,7 @@ namespace CombatSimulator.Animation;
 
 /// <summary>
 /// Plugin-scoped weapon drop physics: the library's <see cref="WeaponDropSimulation"/> (AdvancedRagdoll) on the FFXIV
-/// host. Stage A5 moved the simulation into the library; this thin shell keeps the constructor the plugin uses, builds
+/// host. The simulation lives in the library; this thin shell keeps the constructor the plugin uses, builds
 /// the host (<see cref="FfxivWeaponDropHost"/>) and subscribes the render hook. Every public member
 /// (<c>SpawnFor</c>, <c>RemoveFor</c>, <c>RemoveAll</c>, <c>HasEntry</c>, <c>AcquireExternalControl</c>, <c>Dispose</c>)
 /// is inherited unchanged.

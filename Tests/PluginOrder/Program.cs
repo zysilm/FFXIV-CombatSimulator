@@ -1,5 +1,5 @@
-// Stage B7 check (docs/REFACTOR_PLAN.md §4, docs/PLUGIN_ARCHITECTURE.md §6): Plugin.cs was split into feature modules
-// (CombatSimulator/Composition). Plugin.cs cannot run offline, so this proves mechanically, from the source, that
+// Plugin.cs was split into feature modules (CombatSimulator/App/Composition). Plugin.cs cannot run offline, so this
+// proves mechanically, from the source, that
 //   (a) the per-frame update (OnFrameworkUpdate and every plugin/module method it calls as a statement, inlined),
 //   (b) the constructor (every build step it calls, inlined: object creations, calls, property and delegate
 //       assignments and subscriptions, in order), and
@@ -10,16 +10,17 @@
 //
 // Usage (from this folder):  dotnet run -c Release [-- <old-rev> [<dump-dir>]]
 //   old = CombatSimulator/Plugin*.cs at <old-rev>, read with git show, and CombatSimulator/Composition/*.cs when that
-//         revision has them (a revision after the split). Default e50250f: the last feature commit that changed the
-//         build steps (the armor detachment for allies and enemies), after the split; every later revision up to
-//         Refactoring II compares equal to it. The split itself (stage B7) was checked against 9ea6cba, the commit
-//         before it; that revision still runs, but (b) and (d) then also show e50250f (OnNpcDeathRagdoll and
+//         revision has them (a revision after the split). The default is set below. e50250f is the last feature
+//         commit that changed the build steps (the armor detachment for allies and enemies) before the change called
+//         Refactoring II below; the revisions in between compare equal to it. The split itself was checked against
+//         9ea6cba, the commit before it; that revision still runs, but (b) and (d) then also show e50250f (OnNpcDeathRagdoll and
 //         OnCompanionDeathRagdoll strip armour on a KO, and the AllyRevived handler forgets it).
 //   new = CombatSimulator/Plugin.cs, CombatSimulator/App/Plugin.*.cs and CombatSimulator/App/Composition/*.cs in the
 //         working tree (an old revision may have them at either place).
-//   Refactoring II (stages R2-P1, R2-P2) changed the build list on purpose; the changes are listed one by one in
-//   RefactoringII at the end of this file and applied to the old sequence before (b) compares (each stage's list
-//   only when the old revision is from before that stage). A module's "m.Config" (the whole Configuration, handed
+//   Refactoring II (what the engine, the allies' manager and the enemies' AI need is given to their constructors, in
+//   two steps, R2-P1 and R2-P2) changed the build list on purpose; the changes are listed one by one in
+//   RefactoringII at the end of this file and applied to the old sequence before (b) compares (each step's list
+//   only when the old revision is from before that step). A module's "m.Config" (the whole Configuration, handed
 //   on explicitly) reads as "config" (its narrow settings view).
 //   Each comparison is made twice: parsed without defines and with DEV_EXPERIMENTAL (the private module's #if blocks).
 //   <dump-dir> receives the extracted sequences (old-*.txt, new-*.txt) for reading. Exit code 0 = everything equal.
@@ -29,10 +30,10 @@
 //     and m.Corpse.PlayerRagdoll are "ragdollController", corpseModule.DeactivateAllNpcRagdolls() is
 //     "DeactivateAllNpcRagdolls()" (the accessor table is read from the modules' "public T Name => field;" members);
 //   - CombatEvents' slots are read as the engine members they back (combatEvents.SimulationReset is
-//     combatEngine.OnSimulationReset; Simulation/CombatEvents.cs, CombatEngine.cs), the allies' slots (stage B9) as the
+//     combatEngine.OnSimulationReset; Simulation/CombatEvents.cs, CombatEngine.cs), the allies' slots as the
 //     companion manager's members that now forward to them (combatEngine.Events.AllySpawned is
 //     companionManager.OnCompanionSpawnComplete);
-//   - a state of the two AI state enums merged at stage B9 (Ai.NpcAiState.Idle, CompanionAiState.Dead) is read as the
+//   - a state of the two AI state enums that were merged (Ai.NpcAiState.Idle, CompanionAiState.Dead) is read as the
 //     merged enum's member of the same name (CombatantAiState.Idle);
 //   - "this." is dropped;
 //   - creating an object is compared by the "new ..." expression alone (a field of the plugin that became a module
@@ -177,8 +178,8 @@ static List<(string Name, string Text)> GitShowPluginFiles(string repo, string r
         .OrderBy(p => Path.GetFileName(p), StringComparer.Ordinal)
         .ToList();
     var files = names.Select(p => (Name: Path.GetFileName(p), Text: Git(repo, $"show {rev}:{p}"))).ToList();
-    // A revision after the split (stage B7) has the modules too: read them as the working tree's are read
-    // ("Composition/<file>"), so a later stage can be checked against it.
+    // A revision after the split has the modules too: read them as the working tree's are read
+    // ("Composition/<file>"), so a later change can be checked against it.
     var modules = Git(repo, $"ls-tree --name-only {rev} CombatSimulator/Composition/ CombatSimulator/App/Composition/")
         .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
         .Where(p => p.EndsWith(".cs"))
@@ -223,8 +224,8 @@ sealed class Model
         "combatEvents", "combatModule.Events", "combatEngine.Events", "Events", "m.Combat.Events",
     };
 
-    // Stage B9 merged the enemies' NpcAiState and the allies' CompanionAiState into one enum, CombatantAiState, with the
-    // same member names (CombatSimulator/Combat/CombatantAiState.cs): a member of any of them, however qualified, is
+    // The enemies' NpcAiState and the allies' CompanionAiState were merged into one enum, CombatantAiState, with the
+    // same member names (CombatSimulator/Combat/Roster/CombatantAiState.cs): a member of any of them, however qualified, is
     // read as the merged enum's member of that name.
     static readonly HashSet<string> AiStateTypes = new(StringComparer.Ordinal)
     {
@@ -244,7 +245,7 @@ sealed class Model
         ["PlayerDied"] = "combatEngine.OnPlayerDeath",
         ["PlayerDamaged"] = "combatEngine.OnPlayerDamagedByNpc",
         ["PlayerHitBy"] = "combatEngine.OnPlayerHitByNpc",
-        // Stage B9: the allies' notifications moved from the companion manager's own delegate properties into
+        // The allies' notifications moved from the companion manager's own delegate properties into
         // CombatEvents slots; the manager's old members are now forwarders to these slots (CombatCompanionManager.cs,
         // .Rescue.cs), so assigning the slot is assigning the old member.
         ["AllySpawned"] = "companionManager.OnCompanionSpawnComplete",
@@ -535,7 +536,7 @@ sealed class Model
             var name = node.Name.Identifier.Text;
             if (node.Expression is ThisExpressionSyntax)
                 return Visit(node.Name);
-            // Refactoring II (settings views): a module reads its own settings through a narrow view still named
+            // Settings views: a module reads its own settings through a narrow view still named
             // "config", and hands the whole Configuration (PluginModules.Config) explicitly to what still takes it
             // or writes it. Both are the plugin's one Configuration object.
             if (receiver is "m" or "modules" && name == "Config")
@@ -552,7 +553,7 @@ sealed class Model
 }
 
 /// <summary>
-/// Refactoring II, stage R2-P1 (docs/REFACTOR_PLAN.md §4.9 items 5 and 6): the engine is given the roster of the
+/// Refactoring II, first step (R2-P1): the engine is given the roster of the
 /// player's side, who fights whom and the battle's rule parts by constructor instead of the seven queries and the
 /// rule parts it was handed after the allies' manager was built; the manager is given the same three. These are the
 /// only changes to the build list, each listed here and each required to apply exactly once to the old sequence (so
@@ -560,7 +561,7 @@ sealed class Model
 /// enemies' selector and spawner, the other two right before the engine), the engine and the manager are created
 /// with them, and the seven assignments are gone (CombatModule.WireCompanions keeps ResolveNpcTarget). Applied only
 /// when the new side has that shape and the old side has not.
-/// <para>Stage R2-P2 (docs/REFACTOR_PLAN.md §6, the R2-P1 tails): the allies' manager is given the corpse queries
+/// <para>Second step (R2-P2): the allies' manager is given the corpse queries
 /// (the corpse module as ICorpseQuery) and "is this player a selected enemy" by constructor, the enemies' AI the
 /// party's positions; the five assignments that handed them over after construction are gone. Applied after
 /// R2-P1's list, only when the new side has the R2-P2 manager and the old side (so edited) has not.</para>
@@ -658,17 +659,17 @@ static class RefactoringII
 }
 
 /// <summary>
-/// The architecture migration (docs/ARCHITECTURE_MIGRATION.md): creations whose arguments changed on purpose, whole
+/// The move to the layers of docs/ARCHITECTURE.md: creations whose arguments changed on purpose, whole
 /// expressions, old text and new text. An edit that does not fit leaves a difference, so nothing can hide behind it.
 /// </summary>
 static class Migration
 {
     static readonly (string Old, string New)[] Edits =
     {
-        // Step 3.3: the limbs no longer build the ragdoll settings source from the whole Configuration.
+        // The limbs no longer build the ragdoll settings source from the whole Configuration.
         ("clone , forceCombatDeath : true ) , objectTable , config , log )",
             "clone , forceCombatDeath : true ) , objectTable , config , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
-        // Step 3.4: the ragdolls and the dropped weapons are given their settings source, one each as before.
+        // The ragdolls and the dropped weapons are given their settings source, one each as before.
         ("new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , config , log , GetPlayerCollisionAddresses )",
             "new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , GetPlayerCollisionAddresses )"),
         ("new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , config , log , GetPartyCollisionAddresses )",
@@ -679,18 +680,18 @@ static class Migration
             "new RagdollController ( boneService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
         ("new WeaponDropController ( boneTransformService , config , log , ragdollController )",
             "new WeaponDropController ( boneTransformService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , ragdollController )"),
-        // Step 4.1: the cutscene shots and the cold breath take the allies' list from the roster, not from its controller.
+        // The cutscene shots and the cold breath take the allies' list from the roster, not from its controller.
         ("new CutsceneShotDirector ( config , cameraModeCoordinator , dynamicCameraController , combatEngine , npcSelector , companionManager , boneTransformService , address => RagdollFor ( address ) ? . IsActive == true , ( address , bone ) => RagdollFor ( address ) is { IsActive : true } ragdoll ? ragdoll . GetBodyWorldPosition ( bone ) : null , ( ) => targetManager . Target ? . Address ?? nint . Zero , path => dataManager . GetFile ( path ) ? . Data , configDirectory , sceneActive , condition , clientState , log )",
             "new CutsceneShotDirector ( config , cameraModeCoordinator , dynamicCameraController , combatEngine , npcSelector , combatRoster , boneTransformService , address => RagdollFor ( address ) ? . IsActive == true , ( address , bone ) => RagdollFor ( address ) is { IsActive : true } ragdoll ? ragdoll . GetBodyWorldPosition ( bone ) : null , ( ) => targetManager . Target ? . Address ?? nint . Zero , path => dataManager . GetFile ( path ) ? . Data , configDirectory , sceneActive , condition , clientState , log )"),
         ("new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , companionManager , dismembermentController . IsHelperClone , log )",
             "new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , combatRoster , dismembermentController . IsHelperClone , log )"),
-        // Step 4.5: the trigger profiles ask one question about the body, not two controllers.
+        // The trigger profiles ask one question about the body, not two controllers.
         ("new RagdollTriggerProfileController ( config , dismembermentController , armorDetachmentController , combatEngine , log )",
             "new RagdollTriggerProfileController ( config , armorDetachmentController . IsBodyInUse , combatEngine , log )"),
-        // Step 4.6: the animations get the two things they ask of the arrows, not their controller.
+        // The animations get the two things they ask of the arrows, not their controller.
         ("animationController . ArrowImpacts = arrowImpactController",
             "animationController . ArrowImpacts = ( ( ) => arrowImpactController . Enabled , arrowImpactController . NotifyShot )"),
-        // Step 4.9: the composition builds the enemies' game adapters, which their controller's plugin constructor built.
+        // The composition builds the enemies' game adapters, which their controller's plugin constructor built.
         ("new NpcAiController ( combatEngine , animationController , movementBlockHook , config , log , combatModeRouter , npcCorpseFootIkSolver , ",
             "new NpcAiController ( combatEngine , new GameCombatWorld ( Core . Services . ObjectTable , null , animationController , movementBlockHook , npcCorpseFootIkSolver ) , new GameAttackSink ( combatEngine , combatModeRouter ) , config , log , "),
     };

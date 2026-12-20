@@ -494,7 +494,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
     ];
 
     // Normal raids: one entry per turn (each is its own arena). Alliance raids: the final boss here,
-    // earlier bosses in Intermediate. Generated from the game data (round 3, see docs/PROJECT_LOG.md):
+    // earlier bosses in Intermediate. Generated from the game data:
     // anchor = the arena's Level marker (type 51) when it stands on the navmesh, otherwise that marker
     // or the planmap "LVD_boss<N>" marker moved onto the cached navmesh. Bosses come from the duty's
     // "Defeat X" objective text or InstanceContent's boss name id; the alliance raids marked "named by hand" name none in
@@ -1155,7 +1155,7 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         // Sohr Khai
         Room(44, 1, new(-400.06f, 8f, -159.03f), [new(5627, 4943, "Chieftain Moglin", true)]),
         Room(44, 2, new(394.22f, 25.5f, 99.61f), [new(5468, 4952, "Poqhiraj", true)]),
-        // Hullbreaker Isle (Hard). Room 1 (round 4): planmap LVD_mboss_01 PopRange; objective text "Defeat the Sanguine Sirens".
+        // Hullbreaker Isle (Hard). Room 1: planmap LVD_mboss_01 PopRange; objective text "Defeat the Sanguine Sirens".
         Room(45, 1, new(220.2f, 64.92f, 5f), [new(5689, 4907, "Sanguine Sirens targirl", true), new(5691, 4908, "Sanguine Sirens lodeswoman", true), new(5694, 4909, "Sanguine Sirens gunner", true)]),
         Room(45, 2, new(-71.79f, 44.34f, -123.91f), [new(5699, 4911, "Ymir", true)]),
         // Xelphatol
@@ -1331,8 +1331,8 @@ internal sealed record DutyBattle(uint Instance, uint Journal, uint Zone, uint A
         Room(30001, 2, new(450.8f, 66.21f, 281.7f), [new(2350, 710, "Thanatos", true)]),
         Room(30001, 3, new(-110f, 68.04f, -370f), [new(2354, 727, "king behemoth", true)]),
         // Alliance raids: planmap "LVD_boss<N>" markers moved onto the cached navmesh; N is the boss number.
-        // Syrcus Tower. Round 4: planmap LVD_mboss_0<N> PopRanges, names from the objective text. Room 1 stood in
-        // Xande's arena before round 4; it keeps its key (saved profiles), only the position changed.
+        // Syrcus Tower: planmap LVD_mboss_0<N> PopRanges, names from the objective text. Room 1 once stood in
+        // Xande's arena; it keeps its key (saved profiles), only the position changed.
         Room(30011, 1, new(0f, -589.76f, -156f), [new(3009, 2809, "Scylla", true)]),
         Room(30011, 2, new(2.1f, 0.23f, -179.6f), [new(3031, 2815, "Glasya Labolas", true)]),
         Room(30011, 3, new(14.2f, 600f, -178.6f), [new(3040, 2821, "Amon", true)]),

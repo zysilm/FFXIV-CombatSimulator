@@ -7,7 +7,7 @@ using Dalamud.Plugin.Services;
 namespace CombatSimulator.Composition;
 
 /// <summary>
-/// The plugin's feature modules (docs/PLUGIN_ARCHITECTURE.md §6.1). Creating them builds nothing: every
+/// The plugin's feature modules. Creating them builds nothing: every
 /// module starts empty and is filled by its build steps, which the plugin's constructor calls in the one
 /// order the game objects and hooks have always been created in. A module reads another module's
 /// objects when it uses them (a late lookup, as the plugin's fields were read), so a module may be

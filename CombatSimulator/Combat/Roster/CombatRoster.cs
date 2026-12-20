@@ -9,7 +9,7 @@ using CombatSimulator.Companions;
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// Who is on the player's side of the field (docs/PLUGIN_ARCHITECTURE.md §6.1): the allies' list, owned
+/// Who is on the player's side of the field: the allies' list, owned
 /// here and kept by the allies' controller (<see cref="CombatCompanionManager"/>), and the questions the
 /// engine asks about it. Built before the engine and given to both by constructor, so the engine no
 /// longer needs the allies' controller for them (the queries it was handed after construction).

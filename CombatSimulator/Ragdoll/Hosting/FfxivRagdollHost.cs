@@ -13,7 +13,7 @@ using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// The FFXIV side of the ragdoll's host interfaces (docs/RAGDOLL_LIBRARY_ARCHITECTURE.md §3.2). Each member
+// The FFXIV side of the ragdoll's host interfaces. Each member
 // is the game access the controller used to make itself, moved here unchanged: same reads, same writes,
 // same order within a call.
 
@@ -46,7 +46,7 @@ internal static class FfxivRagdollHost
     }
 
     /// <summary>The one board every controller of the plugin publishes its written pose on and reads other ragdolled
-    /// characters from (mesh collider pieces, docs/MESH_COLLIDERS.md §3.3). Render thread only.</summary>
+    /// characters from (mesh collider pieces). Render thread only.</summary>
     internal static readonly RagdollPoseBoard PoseBoard = new();
 
     /// <summary>This plugin build, for the library (compiled once): written into recordings (with the plugin's version);

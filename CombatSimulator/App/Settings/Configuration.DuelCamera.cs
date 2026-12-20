@@ -4,7 +4,7 @@
 
 namespace CombatSimulator;
 
-/// <summary>Duel camera settings (docs/DUEL_CAMERA.md): the mode itself, its framing and distance, and the automatic
+/// <summary>Duel camera settings: the mode itself, its framing and distance, and the automatic
 /// death shot options shared with Directed.</summary>
 public partial class Configuration
 {

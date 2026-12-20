@@ -15,7 +15,7 @@ namespace CombatSimulator.Camera.Cutscene;
 public readonly record struct CutsceneShotSpan(int Shot, int From, int To);
 
 /// <summary>
-/// One entry of the curated follow-shot list (<c>Resources/CutsceneShots.json</c>, docs/CUTSCENE_SHOTS.md §4): a reference
+/// One entry of the curated follow-shot list (<c>Resources/CutsceneShots.json</c>): a reference
 /// into one of the game's cutscenes plus our own derived features. The camera curves are read from the user's game at
 /// run time (<see cref="CutsceneShotLoader"/>).
 /// </summary>

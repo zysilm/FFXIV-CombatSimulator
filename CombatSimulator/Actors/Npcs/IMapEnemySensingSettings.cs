@@ -4,8 +4,8 @@
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>Which characters on the map become enemies, how many, how near and how strong
-/// (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>Which characters on the map become enemies, how many, how near and how strong.
+/// Read-only.</summary>
 public interface IMapEnemySensingSettings
 {
     bool EnableMapEnemySensing { get; }

@@ -13,10 +13,10 @@ using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
 
-// The round level of docs/PLUGIN_ARCHITECTURE.md §8.1 (stage B4a): the two REAL combat loops,
+// The round level: the two REAL combat loops,
 // NpcAiController and CombatCompanionManager (production sources, linked), stepped frame by frame over a
 // flat fake world through their seams (Combat/CombatLoopSeams.cs). Recorded as golden/loop-*.txt so that
-// stage B4b (one shared combat step) can be compared byte for byte. See README.md for what is faked.
+// later code (one shared combat step) can be compared byte for byte. See README.md for what is faked.
 
 // ------------------------------------------------------------------ scenarios
 
@@ -27,7 +27,7 @@ sealed record LoopCast(Vector3 PlayerAt, bool PlayerAlive, List<LoopFighter> Fig
 /// <param name="AllyLevel">The allies' level factor (their HP is the player's 60000 times this).</param>
 /// <param name="RecordRuleLog">
 /// Also record the battle rules' own summary line (<c>Rescue:</c>, timed by the simulation clock) as <c>G</c>
-/// lines. Off for the scenarios recorded before stage B5, whose files do not have them.
+/// lines. Off for the scenarios recorded before the rules became parts, whose files do not have them.
 /// </param>
 sealed record LoopScenario(string Name, string Description, Settings Settings, IBattleRuleSettings Rules, Func<LoopCast> Build,
     float AllyLevel = LoopScenarios.AllyLevelFactor, bool RecordRuleLog = false);
@@ -116,7 +116,7 @@ static class LoopScenarios
                     list.Add(new($"E{i + 1}", false, i % 4 == 3 ? Kits.Ranged() : Kits.Melee(), new Vector3((i - 3.5f) * 3f, 0f, 22f + (i % 3)), 25000, 5000, 5000, Seizer: i % 2 == 0));
                 return new LoopCast(Vector3.Zero, false, list);
             }),
-        // Stage B5: the rules the scenarios above do not reach, recorded from the code before the rules became parts.
+        // The rules the scenarios above do not reach, recorded from the code before the rules became parts.
         new("rescue", "the real loops: Spring and Autumn, the player fallen; 8 allies (2 tanks, 2 ranged, level 0.5) vs 7 enemies: triage, raising the lord and allies, rescuers falling",
             Base, new RuleSettings(WarFallenRule.SpringAndAutumn, false), () =>
             {
@@ -389,7 +389,7 @@ sealed unsafe class FlatWorld : ICombatWorld, ICrowdAgents
 
 /// <summary>
 /// No corpses in the flat world (the README: "No corpses to stand on"): no body lies anywhere, no surface to
-/// step on, as when the manager's corpse queries were left unset before stage R2-P2 injected them.
+/// step on, as when the manager's corpse queries were left unset before they came by constructor.
 /// </summary>
 sealed class NoCorpses : ICorpseQuery
 {
@@ -459,7 +459,7 @@ sealed class FakeEngine : ICombatLoopEngine
     public void RegisterCompanionEntity(CombatCompanion companion) => State.Entities[companion.SimulatedEntityId] = companion.State;
     public void UnregisterNpcEntity(uint entityId) => State.Entities.Remove(entityId);
     public void TriggerEnemyVictoryIfPartyDefeated() => log.Line($"L {log.Frame} victory check");
-    // The state changes as CombatEngine makes them (stage B5: the rescue and lord scenarios reach them); no
+    // The state changes as CombatEngine makes them (the rescue and lord scenarios reach them); no
     // emotes, executions or movement block.
     public void TakeCaptive(SimulatedEntityState friend)
     {
@@ -583,7 +583,7 @@ sealed class FakeAttacks : IAttackSink
 }
 
 /// <summary>
-/// Records every target draw's weights, both sides, as <c>W</c> lines (the B5 leftover: the decisions alone do
+/// Records every target draw's weights, both sides, as <c>W</c> lines (the decisions alone do
 /// not show a weight changed by a small factor). Observes only: the production code is not changed and every
 /// number it draws is the one it would have drawn. Each fighter's draw state (<c>TargetingService.AggroOf</c>)
 /// holds its own generator, used only by <c>AggroModel.Draw</c> (one number, none when there is no candidate)
@@ -682,9 +682,9 @@ public class NullLogProxy : DispatchProxy
 // ------------------------------------------------------------------ the run
 
 /// <summary>
-/// One run, in the plugin's frame order (Plugin.OnFrameworkUpdate, docs/PLUGIN_ARCHITECTURE.md §6.4):
+/// One run, in the plugin's frame order (Plugin.OnFrameworkUpdate):
 /// CombatCompanionManager.Tick; telegraphs land; the crowd steps; CombatEngine.Tick (the clock); the war
-/// (seizers of the lord's body); NpcAiController.Tick. Seeds as §8.1: NpcAiController.RandomSource
+/// (seizers of the lord's body); NpcAiController.Tick. Seeds: NpcAiController.RandomSource
 /// Random(s), CombatCompanionManager.RandomSource Random(s+1), AggroSeedSource Random(s+2), the
 /// DamageCalculator Random(s+3).
 /// </summary>
@@ -960,7 +960,7 @@ sealed unsafe class LoopReplay
         }
     }
 
-    // The frame hash takes a fighter's AI state as a number. Before stage B9 each side had its own enum
+    // The frame hash takes a fighter's AI state as a number. At first each side had its own enum
     // (NpcAiState, CompanionAiState) and the hash took their ordinals; the merged CombatantAiState numbers
     // the states differently (the two enums gave Dead different numbers). These give each state the number
     // its side's old enum gave it, so the golden files keep their bytes. A state the side never had

@@ -12,7 +12,7 @@ using CombatSimulator.Npcs;
 namespace RagdollReplay;
 
 /// <summary>
-/// Enemy Control's "On death: Drag control" (docs/ENEMY_CONTROL_GRAB.md §5), offline:
+/// Enemy Control's "On death: Drag control", offline:
 ///   RagdollReplay &lt;file.rgdrec | folder&gt; --drag [--only text] [--max N] [--no-drag]
 /// First the screen-to-plane maths alone (DragControlPlane against an exact pinhole camera, random cameras and cursors).
 /// Then, per recording, the "what if" re-simulation (WhatIf.cs, profile limp, physics from the recorded start) with the

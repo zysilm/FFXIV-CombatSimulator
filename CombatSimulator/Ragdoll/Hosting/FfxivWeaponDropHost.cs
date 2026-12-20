@@ -9,7 +9,7 @@ using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// The FFXIV side of the dropped-weapon simulation's host (stage A5). Each member is the game access the plugin's
+// The FFXIV side of the dropped-weapon simulation's host. Each member is the game access the plugin's
 // WeaponDropController made itself before the simulation moved into the library, moved here unchanged: same reads,
 // same writes, same order within a call.
 

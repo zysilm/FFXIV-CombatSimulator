@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Camera;
 
-/// <summary>Camera mode "Directed": the mode switches, its framing and smoothing (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>Camera mode "Directed": the mode switches, its framing and smoothing.
 /// Read-only but for what it remembers of the fight.</summary>
 public interface IDynamicCameraSettings
 {

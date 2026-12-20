@@ -11,7 +11,7 @@ using CombatSimulator.Npcs;
 namespace CombatSimulator.Companions;
 
 /// <summary>
-/// The battle's rule parts (Battle/Rules, docs/PLUGIN_ARCHITECTURE.md §5), called where the old Lord and
+/// The battle's rule parts (Combat/Battle/Rules), called where the old Lord and
 /// Rescue code was: before the allies act (<see cref="BattleRuleSet.TickBeforeAllies"/>), in each ally's turn
 /// (<see cref="BattleRuleSet.TakesOverAlly"/>), in both sides' target draws, the leash and the HP-bar word.
 /// </summary>

@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Effects;
 
-/// <summary>Which of the player's weapons are hidden (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>Which of the player's weapons are hidden. Read-only.</summary>
 public interface IPlayerWeaponVisibilitySettings
 {
     bool HidePlayerRightWeapon { get; }

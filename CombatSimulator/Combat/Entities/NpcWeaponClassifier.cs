@@ -411,7 +411,7 @@ public static unsafe class NpcWeaponClassifier
                 motionTable[code] = ResolveJobAndStyle(claims);
 
             // 13xx holds only NPC-only pistols (Merlwyb, Rhoswen, pirates: 67 NPCs, all gun wielders), so no
-            // player item speaks for it; set by hand (user decision 2026-12-18): machinist, ranged.
+            // player item speaks for it; set by hand: machinist, ranged.
             if (!blockTable.ContainsKey(NpcGunBlock))
             {
                 blockTable[NpcGunBlock] = new WeaponBlock(NpcGunBlock, MachinistJobId, NpcAttackStyle.Ranged, 0);

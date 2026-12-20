@@ -12,7 +12,7 @@ using Dalamud.Bindings.ImGui;
 namespace CombatSimulator.Gui;
 
 /// <summary>
-/// Duel camera controls, shown in the Camera page when the camera mode is Duel (docs/DUEL_CAMERA.md): two options of
+/// Duel camera controls, shown in the Camera page when the camera mode is Duel: two options of
 /// its own framing and distance, followed by shared death camera settings.
 /// </summary>
 public partial class MainWindow
@@ -48,7 +48,7 @@ public partial class MainWindow
         }
         HelpMarker("Tight: close, from the waist up. Standard: most of the body. Wide: further back, whole bodies.");
 
-        // A slider by the user's choice (the one exception to "options are dropdowns"); no typing a number in.
+        // A slider (the one exception to "options are dropdowns"); no typing a number in.
         var distance = Math.Clamp(config.DuelCameraDistance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps);
         ImGui.SetNextItemWidth(CameraItemWidth());
         if (ImGui.SliderInt("Distance##duelcam", ref distance, -DuelCameraSolver.DistanceSteps, DuelCameraSolver.DistanceSteps,

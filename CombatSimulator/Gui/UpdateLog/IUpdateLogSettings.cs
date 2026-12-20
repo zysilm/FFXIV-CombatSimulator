@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.UpdateLog;
 
-/// <summary>The settings of the update log window (docs/PLUGIN_ARCHITECTURE.md §7): shown once per version.</summary>
+/// <summary>The settings of the update log window: shown once per version.</summary>
 public interface IUpdateLogSettings
 {
     bool ShowUpdateLogOnUpdate { get; }

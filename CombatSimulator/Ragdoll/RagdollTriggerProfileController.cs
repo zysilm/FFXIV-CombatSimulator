@@ -14,7 +14,7 @@ using GameObject = FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject;
 namespace CombatSimulator.Animation;
 
 /// <summary>
-/// Ragdoll tab > Ragdoll Trigger Profiles (docs/RAGDOLL_TRIGGER_PROFILES.md): saved pairs of "the death animation
+/// Ragdoll tab > Ragdoll Trigger Profiles: saved pairs of "the death animation
 /// mod and option the player uses" + "when the ragdoll starts". Choosing one sets the trigger in the configuration
 /// and switches the death animation through Penumbra temporary mod settings on the player's collection
 /// (<see cref="DeathModProfileApplier"/>); the user's own Penumbra settings are never written. The temporary

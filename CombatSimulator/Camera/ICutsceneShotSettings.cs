@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Camera;
 
-/// <summary>The cutscene shots chosen for victory and death, by id; empty: off (docs/PLUGIN_ARCHITECTURE.md §7).
+/// <summary>The cutscene shots chosen for victory and death, by id; empty: off.
 /// Read-only.</summary>
 public interface ICutsceneShotSettings
 {

@@ -1,8 +1,11 @@
 # Ragdoll: fitted hulls for the torso and thighs
 
-Code: `Animation/StructuralMeshFitter.cs` (the fit, pure), `StructuralMeshSampler.cs` (reads a model's
-surface, pure), `StructuralHullShape.cs` (physics shape), `RagdollController.StructuralMeshFit.cs`
-(gathers the drawn models, runs the fit on a worker, caches it). Test: `Tests/RagdollHullFit`.
+Code, in the [AdvancedRagdoll](https://github.com/zysilm/AdvancedRagdoll) library under `src/AdvancedRagdoll/`:
+`Rig/StructuralMeshFitter.cs` (the fit, pure), `Rig/StructuralHullShape.cs` (physics shape),
+`Ragdoll/Ragdoll.StructuralMeshFit.cs` (runs the fit on a worker). In this repository, under `CombatSimulator/`:
+`GameData/StructuralMeshSampler.cs` (reads a model's surface, pure) and
+`GameData/Mesh/FfxivMeshSource.StructuralFit.cs` (gathers the drawn models, caches the fit). Test:
+`Tests/RagdollHullFit`.
 
 ## What was wrong
 
@@ -96,7 +99,7 @@ fastest arm speed and the weightless drift for every body.
 
 ## When physics starts (2026-11-11)
 
-`Animation/RagdollTrigger.cs` (pure; test `Tests/RagdollTrigger`) decides the moment physics takes the
+`Activation/RagdollTrigger.cs` in the library (pure; test `tests/RagdollTrigger` there) decides the moment physics takes the
 body over from the death animation. Ragdoll tab, "Ragdoll Trigger", "Ragdoll starts":
 
 | Choice | Starts |
@@ -119,5 +122,6 @@ the 6.2 s animation, with about 2 cm of its slow ease-out left to the ragdoll), 
 The last five also start when the death animation runs out (a death without a fall), fall back on the
 fixed delay when nothing they go by can be read, and never start later than 30 seconds. The
 animation followed is the one with the most weight on the body's skeleton, and only if it was seen from
-near its start, so the looping stance the character died in is not mistaken for the death. Enemy
-ragdolls keep their short fixed delay; the player and companions use the choice.
+near its start, so the looping stance the character died in is not mistaken for the death. The
+player, companions and enemies all use the choice; in a wave of deaths the ragdolls of companions and enemies are
+started slightly apart.

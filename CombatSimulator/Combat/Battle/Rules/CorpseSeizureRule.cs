@@ -15,9 +15,7 @@ namespace CombatSimulator.Battle.Rules;
 /// (<see cref="IBattleRule.TickAfterEngine"/>, every frame whatever the switches, as the plugin's war tick
 /// did). The body carried off is the battle lost in disgrace (<see cref="IBattleRule.DescribeOutcome"/>); its
 /// seizer is the enemy Enemy Control takes over (Battle/KillerPossession.cs). The seizers' target choice: the one standing in
-/// their way is drawn at x100, and a new one makes them draw again. Moved from
-/// <c>CombatCompanionManager.Lord.cs</c> and <c>.Aggro.cs</c> (refactor stage B5) and <c>Plugin.War.cs</c>,
-/// <c>Plugin.cs</c> (B6).
+/// their way is drawn at x100, and a new one makes them draw again.
 /// </summary>
 public sealed class CorpseSeizureRule : BattleRule
 {

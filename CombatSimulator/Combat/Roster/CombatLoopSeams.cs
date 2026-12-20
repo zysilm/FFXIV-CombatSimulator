@@ -13,8 +13,8 @@ using FFXIVClientStructs.FFXIV.Client.Game.Object;
 
 namespace CombatSimulator.Combat;
 
-// The narrow seam between the two combat loops (NpcAiController, CombatCompanionManager) and the game
-// (docs/PLUGIN_ARCHITECTURE.md §9, stage B4a). Every read and write of a game object those loops make
+// The narrow seam between the two combat loops (NpcAiController, CombatCompanionManager) and the game.
+// Every read and write of a game object those loops make
 // goes through one of these; GameCombatWorld and GameAttackSink do exactly the pointer operations the
 // loops did before, and Tests/CombatReplay gives a flat fake world instead. Nothing here decides
 // anything: each member is one game operation.

@@ -6,7 +6,7 @@ using System.Collections.Generic;
 
 namespace CombatSimulator.Spectators;
 
-/// <summary>The crowd's chatter, emotes and reactions (docs/PLUGIN_ARCHITECTURE.md §7). The lists are the stored ones:
+/// <summary>The crowd's chatter, emotes and reactions. The lists are the stored ones:
 /// the controller repairs and converts old settings once at the start (replacing lists or editing them in place),
 /// then calls <see cref="Save"/>; after that it only reads.</summary>
 public interface ISpectatorSettings

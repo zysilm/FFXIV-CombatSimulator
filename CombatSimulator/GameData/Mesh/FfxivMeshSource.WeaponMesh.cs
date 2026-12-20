@@ -10,8 +10,8 @@ namespace CombatSimulator.Animation.Hosting;
 
 internal sealed unsafe partial class FfxivMeshSource
 {
-    // A dropped weapon's collision hulls from its drawn model (moved here from RagdollController.WeaponMesh.cs
-    // in stage A2b, unchanged; the setting check and the warning stay in RagdollController.TryBuildWeaponMesh).
+    // A dropped weapon's collision hulls from its drawn model
+    // (the setting check and the warning stay in RagdollController.TryBuildWeaponMesh).
     public WeaponMeshGeometry? BuildWeaponMesh(nint weaponModel, bool verboseLog)
     {
         return BuildWeaponMesh((DrawObject*)weaponModel, verboseLog);

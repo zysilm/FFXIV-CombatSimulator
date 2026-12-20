@@ -8,7 +8,7 @@ using System.Numerics;
 namespace CombatSimulator.Npcs;
 
 /// <summary>
-/// Where Drag control (docs/ENEMY_CONTROL_GRAB.md §5) wants the held point: pure maths, no game and no physics, so the
+/// Where Drag control wants the held point: pure maths, no game and no physics, so the
 /// offline check (Tests/RagdollReplay --drag) runs it as is.
 ///
 /// The cursor moves the target on a plane through the point caught at the press, facing the camera (normal = the view

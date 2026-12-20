@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Effects;
 
-/// <summary>The visual scale of the active enemies (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>The visual scale of the active enemies. Read-only.</summary>
 public interface INpcScaleSettings
 {
     bool EnableNpcScale { get; }

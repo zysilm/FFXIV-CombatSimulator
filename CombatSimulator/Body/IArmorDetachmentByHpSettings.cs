@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Dev;
 
-/// <summary>The piece that comes off at each HP line (docs/PLUGIN_ARCHITECTURE.md §7);
+/// <summary>The piece that comes off at each HP line;
 /// <see cref="HitStripLines.NoSlot"/> = none. Read-only.</summary>
 public interface IArmorDetachmentByHpSettings
 {

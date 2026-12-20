@@ -8,7 +8,7 @@ namespace CombatSimulator;
 
 /// <summary>
 /// Ragdoll tab > Ragdoll Trigger > "Death guidance": what the body does when physics takes it over from the death
-/// animation (docs/RAGDOLL_DEATH_GUIDANCE.md). One setting for the player, allies and enemies. Saved as a number:
+/// animation. One setting for the player, allies and enemies. Saved as a number:
 /// the values are the saved ones and never change; the dropdown has its own order
 /// (<see cref="RagdollDeathGuidances.DropdownOrder"/>).
 /// </summary>

@@ -40,7 +40,7 @@ public static class DuelView
 }
 
 /// <summary>
-/// The duel camera (docs/DUEL_CAMERA.md): a two-shot of the player and one opponent, from behind and to one side of
+/// The duel camera: a two-shot of the player and one opponent, from behind and to one side of
 /// the player, that an offline check and the plugin both run. Game-free: it is fed two <see cref="DuelSubject"/>s a
 /// frame and asks the world three things (<see cref="IDeathShotWorld"/>: ground, water, what blocks a segment).
 ///
@@ -110,7 +110,7 @@ public sealed class DuelCameraSolver
     public const float MinUserPitch = -14f * Deg, MaxUserPitch = 30f * Deg;
     public const float WheelStep = 0.10f, MinUserSize = 0.6f, MaxUserSize = 1.8f;
 
-    // ---- the saved "Distance" (docs/DUEL_CAMERA.md §2.1) ----
+    // ---- the saved "Distance" ----
     /// <summary>Steps either side of the framing's own distance (<see cref="DuelInput.Distance"/>). Further: a wheel
     /// notch's worth each (×1.65 at the most). Closer: from the framing's own distance to the closest, evenly in
     /// log-distance.</summary>

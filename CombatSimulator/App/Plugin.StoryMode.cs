@@ -3,7 +3,7 @@ using System;
 
 namespace CombatSimulator;
 
-/// <summary>Story mode's place in the plugin (docs/STORY_MODE.md): the battle's events and the banner. Its option and the
+/// <summary>Story mode's place in the plugin: the battle's events and the banner. Its option and the
 /// held start are called from the Fight Only card (Plugin.FightOnly.cs), its windows from <see cref="OnDraw"/>.</summary>
 public sealed unsafe partial class CombatSimulatorPlugin
 {

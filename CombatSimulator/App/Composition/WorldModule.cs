@@ -12,7 +12,7 @@ namespace CombatSimulator.Composition;
 
 /// <summary>
 /// Reading and writing the game: animation, bones, the movement block, the other plugins' IPC, the
-/// rendered world geometry, and the navigation mesh with its crowd (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// rendered world geometry, and the navigation mesh with its crowd.
 /// Built in steps that the plugin's constructor calls where these objects were always built (several
 /// hook or subscribe to the game when created, so the order between modules is kept as it was).
 /// </summary>

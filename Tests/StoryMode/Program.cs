@@ -25,7 +25,7 @@ const double TitleEm = 18, ReasonEm = 42;
 static double Em(string s) => s.Sum(c => c >= 0x2E80 ? 1 : .55);
 static bool Cjk(string s) => s.Any(c => c is >= '\u4E00' and <= '\u9FFF');
 var placeholder = new Regex(@"\{[^}]*\}|[{}]");
-// A tripwire, not a judge: the writing guide's hard limit (docs/STORY_MODE.md) is checked by the reader of every text.
+// A tripwire, not a judge: the stories' hard limit (no sexual content) is checked by the reader of every text.
 var banned = new Regex(@"\b(naked|nude|nudity|breasts?|grop\w+|fondl\w+|erotic|lust\w*|moan\w*|rape\w*|seduc\w+|nackt\w*|busen|stöhn\w*|vergewaltig\w*|lüstern\w*|nue?s?|seins|viol(er|ée?s?)|gémi\w*|caress\w+)\b|裸|全裸|胸を揉|喘ぎ|犯され|乳房|呻吟|强奸|猥亵|抚摸|性感", RegexOptions.IgnoreCase);
 
 void CheckText(string where, Dictionary<string, StoryText> text)

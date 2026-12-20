@@ -12,10 +12,10 @@ namespace RagdollReplay;
 
 /// <summary>
 /// RagdollReplay --config-migration [saved config.json]
-/// The "Death guidance" setting (docs/RAGDOLL_DEATH_GUIDANCE.md) from a saved configuration: the plugin's real
+/// The "Death guidance" setting from a saved configuration: the plugin's real
 /// Configuration, read the way Dalamud reads it, run through Initialize (no plugin interface: nothing is saved),
 /// and handed to the library by the plugin's settings source. Lives here because this is the test project that
-/// loads the built plugin. With a file (the user's saved configuration; only read), the same on that file.
+/// loads the built plugin. With a file (a saved configuration; only read), the same on that file.
 /// </summary>
 internal static class ConfigMigrationCheck
 {

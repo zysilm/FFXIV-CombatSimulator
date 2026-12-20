@@ -29,7 +29,7 @@ public interface IKillerPossessionWorld<TNpc> where TNpc : class
 }
 
 /// <summary>
-/// Enemy Control's "On death: Control killer", one rule for every battle (2026-11-15, the user's decision): Enemy Control
+/// Enemy Control's "On death: Control killer", one rule for every battle: Enemy Control
 /// takes over an enemy only once the battle is lost. The lord's death alone decides nothing (allies may still win
 /// it, or raise him): the killer is remembered by its entity id when the lord falls (<see cref="OnLordFell"/>) and,
 /// in the war tick (<see cref="Tick"/>), taken over once the outcome is decided as a defeat. If the lord's body was

@@ -114,7 +114,7 @@ public struct DeathShotOutput
 /// <summary>
 /// The automatic death shot: every frame, from bone positions alone, a camera pose that frames the fallen body.
 /// Game-free and deterministic; the plugin feeds it bones or ragdoll bodies and writes its output to the camera,
-/// Tests/DeathShots feeds it recorded trajectories. Design and numbers: docs/DEATH_SHOTS.md.
+/// Tests/DeathShots feeds it recorded trajectories.
 ///
 /// The horizontal direction is the player's: the azimuth is the camera's own when the shot began plus the player's
 /// orbit, one to one. The solver never chooses a side and never turns the camera about the body (where the face and
@@ -131,7 +131,7 @@ public struct DeathShotOutput
 /// </summary>
 public sealed class DeathShotSolver
 {
-    // ---- numbers (docs/DEATH_SHOTS.md §4) ----
+    // ---- numbers ----
     public const float GroundClearance = 0.10f;
     public const float WaterClearance = 0.10f;
     public const float GroundRayLift = 1.5f;
@@ -459,7 +459,7 @@ public sealed class DeathShotSolver
         var subjectFrame = holding ? BodyFrame.From(heldPoints, heldGround) : frame;
 
         // ---- 3. the shot: the dropdown's, or the framing of a held body ----
-        // Nothing here chooses a side: the horizontal direction is the player's (§4). A change of shot changes the
+        // Nothing here chooses a side: the horizontal direction is the player's. A change of shot changes the
         // subject, the elevation and the distance only, and the damping eases it.
         var wasGrabbed = grabbed;
         if (input.Grabbed)

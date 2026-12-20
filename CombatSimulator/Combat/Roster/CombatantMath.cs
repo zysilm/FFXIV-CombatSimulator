@@ -10,7 +10,7 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Combat;
 
 /// <summary>
-/// How a side measures its reach (docs/PLUGIN_ARCHITECTURE.md §2.3). Enemies scale every range by the
+/// How a side measures its reach. Enemies scale every range by the
 /// settings (NpcAttackRangeScale, and NpcScale for melee) and gate skills by HP; allies use authored
 /// ranges as they are, with a 3 m floor on a melee auto-attack.
 /// </summary>
@@ -27,8 +27,7 @@ public sealed record ReachPolicy(bool ScaledBySettings, float MeleeAutoFloor, fl
 }
 
 /// <summary>
-/// How a side moves (docs/PLUGIN_ARCHITECTURE.md §2.3; the corpse-stepping and write-back fields come
-/// with the shared step in B4).
+/// How a side moves.
 /// </summary>
 /// <param name="SpeedScale">Speed = MoveSpeed × this when MoveSpeed &gt; 0.</param>
 /// <param name="FallbackSpeed">Speed when MoveSpeed is not positive.</param>
@@ -61,8 +60,7 @@ public readonly record struct ReachScale(float NonMelee, float Melee)
 
 /// <summary>
 /// Pure arithmetic both sides of a fight share: body gaps, where to stand, when a target counts as in
-/// reach, how far a fighter reaches, attack pace, MP prices, speed and turning. Moved here unchanged
-/// from NpcAiController and CombatCompanionManager (refactor stage B1); the two sides' real differences
+/// reach, how far a fighter reaches, attack pace, MP prices, speed and turning. The two sides' real differences
 /// are the <see cref="ReachPolicy"/> and <see cref="MovePolicy"/> they pass. No game state, so the
 /// offline tests link it.
 /// </summary>

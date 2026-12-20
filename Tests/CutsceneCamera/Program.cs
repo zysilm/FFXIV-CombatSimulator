@@ -60,7 +60,7 @@ if (mode == "bind")
 }
 if (mode == "curate")
 {
-    // Curated follow-shot list for the plugin (docs/CUTSCENE_SHOTS.md). Default output: the plugin's Resources folder.
+    // Curated follow-shot list for the plugin. Default output: the plugin's Resources folder.
     var body = new Bind.Body
     {
         Skel = Skeleton.Read(gd.GetFile("chara/human/c0101/skeleton/base/b0001/skl_c0101b0001.sklb")!.Data),

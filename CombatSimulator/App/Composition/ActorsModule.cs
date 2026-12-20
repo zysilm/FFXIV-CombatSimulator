@@ -20,8 +20,7 @@ namespace CombatSimulator.Composition;
 
 /// <summary>
 /// Who is on the field: action data and the enemies' kits, the selected and spawned enemies, the
-/// allies, spectators and the map's own enemies, and the allies' Glamourer queue
-/// (docs/PLUGIN_ARCHITECTURE.md §6.1).
+/// allies, spectators and the map's own enemies, and the allies' Glamourer queue.
 /// </summary>
 internal sealed unsafe class ActorsModule
 {
@@ -140,7 +139,7 @@ internal sealed unsafe class ActorsModule
     /// <summary>What the allies' manager and the spawner report back: spawned, died, revived, failed.</summary>
     public void WireActorCallbacks(IChatGui chatGui)
     {
-        // The allies' notifications are CombatEvents slots (stage B9).
+        // The allies' notifications are CombatEvents slots.
         combatEngine.Events.AllySpawned = companion =>
         {
             combatEngine.RegisterCompanionEntity(companion);

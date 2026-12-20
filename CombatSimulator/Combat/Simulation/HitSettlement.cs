@@ -17,7 +17,7 @@ internal readonly record struct AppliedActionDamage(
     DamageResult DamageResult);
 
 /// <summary>
-/// How one side's hits land (docs/PLUGIN_ARCHITECTURE.md §9 B6, §10.2): what differs between an enemy's
+/// How one side's hits land: what differs between an enemy's
 /// attack on the player's side and an ally's attack on an enemy. Everything else is the one settlement
 /// (<see cref="HitSettlement.Settle"/>).
 /// </summary>
@@ -134,7 +134,7 @@ internal interface IHitSettlementHost
 
     /// <summary>Takes a landed hit off the target's HP (<c>CombatEngine.LandDamage</c>).</summary>
     void LandDamage(SimulatedEntityState target, DamageResult damage, SimulatedEntityState? source);
-    /// <summary>The hit's threat (<c>TargetingService.RegisterHit</c>; the engine's <c>OnHit</c> before Refactoring II).</summary>
+    /// <summary>The hit's threat (<c>TargetingService.RegisterHit</c>).</summary>
     void RaiseHit(SimulatedEntityState source, SimulatedEntityState target, int damage);
     /// <summary><c>OnDamageLanded</c>.</summary>
     void RaiseDamageLanded(SimulatedEntityState target, DamageResult damage, SimulatedEntityState? source);
@@ -192,8 +192,8 @@ public sealed class NpcStrikeBudget
 }
 
 /// <summary>
-/// How an attack lands, for both sides (refactor stage B6: the engine's two paths, one for an enemy's attack
-/// and one for an ally's, made one, the differences being the side's <see cref="HitSide"/>): the damage,
+/// How an attack lands, for both sides (one path for an enemy's attack
+/// and an ally's, the differences being the side's <see cref="HitSide"/>): the damage,
 /// who else the action takes in, the hit landing now or when the shot arrives, the effects, the log line,
 /// the deaths. Game-free: everything it needs of the game is its host's.
 /// </summary>

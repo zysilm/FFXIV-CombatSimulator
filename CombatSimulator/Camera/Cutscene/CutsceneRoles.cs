@@ -26,7 +26,7 @@ public readonly record struct CutsceneRoleInput(
 public readonly record struct CutsceneRoleResult(nint Subject, nint Other, string Rule);
 
 /// <summary>
-/// The user's role rules (docs/CUTSCENE_SHOTS.md §6):
+/// The role rules:
 /// single shots — death: the player; victory: the player if alive, else the deciding ally;
 /// two-person — death: subject = the player (the body), other = the killer; victory, player alive: subject = the player,
 /// other = the last enemy to fall; victory, player dead: subject = the ally who landed the final blow on the last enemy

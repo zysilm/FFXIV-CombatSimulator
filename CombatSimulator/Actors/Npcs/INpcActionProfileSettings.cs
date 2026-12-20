@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>How many real skills an enemy's kit gets (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>How many real skills an enemy's kit gets. Read-only.</summary>
 public interface INpcActionProfileSettings
 {
     int EnemyMaxRealSkills { get; }

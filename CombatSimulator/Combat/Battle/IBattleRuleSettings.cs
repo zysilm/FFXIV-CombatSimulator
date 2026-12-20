@@ -7,7 +7,7 @@ using CombatSimulator.Simulation;
 namespace CombatSimulator.Battle;
 
 /// <summary>
-/// The settings the battle rules read (docs/PLUGIN_ARCHITECTURE.md §7). Read-only; implemented by
+/// The settings the battle rules read. Read-only; implemented by
 /// <c>Configuration</c>, where the members named differently from its stored properties are
 /// explicit interface implementations, so the stored JSON does not change.
 /// </summary>

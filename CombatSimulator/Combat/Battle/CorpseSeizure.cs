@@ -9,9 +9,9 @@ using System.Numerics;
 namespace CombatSimulator.Battle;
 
 /// <summary>
-/// What the corpse seizure needs from the battle (docs/PLUGIN_ARCHITECTURE.md §6.5): the lord's body,
+/// What the corpse seizure needs from the battle: the lord's body,
 /// the enemies, the retainers standing over the body, the battle's mechanics and its logs. Implemented
-/// over the game by the plugin (<c>Plugin.War.cs</c>) and by a fake world in <c>Tests/CorpseSeizure</c>.
+/// over the game by the plugin (<c>Composition/BattleModule.cs</c>) and by a fake world in <c>Tests/CorpseSeizure</c>.
 /// </summary>
 public interface ICorpseSeizureWorld<TNpc> where TNpc : class
 {
@@ -66,7 +66,7 @@ public interface ICorpseSeizureWorld<TNpc> where TNpc : class
     void Warning(string text);
 }
 
-/// <summary>The grab on the seized body (Enemy Control in the plugin, docs/PLUGIN_ARCHITECTURE.md §6.5).</summary>
+/// <summary>The grab on the seized body (Enemy Control in the plugin).</summary>
 public interface ICorpseGrab<TNpc> where TNpc : class
 {
     /// <summary>The seizer is taken over at all (Enemy Control's "On death: Control killer"); off: the body is carried off, nobody is taken over.</summary>
@@ -85,11 +85,11 @@ public interface ICorpseGrab<TNpc> where TNpc : class
 /// <summary>
 /// The Warring States corpse seizure (with Retreat): once the lord falls, half the living enemies go
 /// for the body and carry it off, the faster the more they outnumber the retainers standing over it,
-/// and not at all while those are at least as many. Moved from <c>Plugin.War.cs</c> (refactor stage B3);
-/// its battle rule (<c>Rules.CorpseSeizureRule</c>) calls <see cref="Tick"/> in the plugin's war tick (stage B6),
+/// and not at all while those are at least as many.
+/// Its battle rule (<c>Rules.CorpseSeizureRule</c>) calls <see cref="Tick"/> in the plugin's war tick,
 /// the plugin calls <see cref="Reset"/> where <c>ResetWar</c> reset it and <see cref="NoteHit"/> for every hit
 /// that lands (<c>CombatEvents.DamageLanded</c>). The rule by numbers and the knock-back on a hit date from
-/// 2026-11-15 (docs/WAR_GENERATOR.md §4.3).
+/// 2026-11-15.
 /// </summary>
 public sealed class CorpseSeizure<TNpc> where TNpc : class
 {

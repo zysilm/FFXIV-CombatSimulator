@@ -13,7 +13,7 @@ using Dalamud.Plugin.Services;
 namespace CombatSimulator.Npcs;
 
 /// <summary>
-/// Enemy Control's "Drag control" switch (docs/ENEMY_CONTROL_GRAB.md §5; may be on together with On death: Control
+/// Enemy Control's "Drag control" switch (may be on together with On death: Control
 /// killer: a left press over a ragdoll grabs it, any other left press is left to the game — Enemy Control's own grab is a
 /// key, never the mouse). While it is on and the battle is lost with
 /// you down, every body that is simulating (yours, enemies', allies') can be taken with the left mouse button and

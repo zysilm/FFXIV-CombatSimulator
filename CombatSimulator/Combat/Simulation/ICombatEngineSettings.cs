@@ -7,7 +7,7 @@ using System.Collections.Generic;
 namespace CombatSimulator.Simulation;
 
 /// <summary>
-/// The settings the combat engine reads (docs/PLUGIN_ARCHITECTURE.md §7): the damage formula's switches, the
+/// The settings the combat engine reads: the damage formula's switches, the
 /// player's light attack, the ragdoll and its severed parts on the player's death, the
 /// captive's emote, and the battle rules it builds (<see cref="Battle.IBattleRuleSettings"/>). Read-only;
 /// implemented by <c>Configuration</c> with its own properties, so the stored JSON does not change.

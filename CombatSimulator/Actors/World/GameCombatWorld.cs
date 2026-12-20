@@ -19,7 +19,7 @@ namespace CombatSimulator.Combat;
 
 /// <summary>
 /// The game side of <see cref="ICombatWorld"/>: each member is the pointer operation (or the call) the
-/// combat loops made in that place before stage B4a, unchanged.
+/// combat loops made in that place before this interface existed, unchanged.
 /// </summary>
 public sealed unsafe class GameCombatWorld : ICombatWorld
 {
@@ -117,7 +117,7 @@ public sealed unsafe class GameCombatWorld : ICombatWorld
 
 /// <summary>
 /// The game side of <see cref="IAttackSink"/>: the enemies' attack router and telegraph snapshot, and the
-/// engine's companion action, called exactly as the loops called them before stage B4a.
+/// engine's companion action, called exactly as the loops called them before this interface existed.
 /// </summary>
 public sealed class GameAttackSink : IAttackSink
 {

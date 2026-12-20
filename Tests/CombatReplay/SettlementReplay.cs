@@ -9,11 +9,11 @@ using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 
-// The engine side of a battle, offline (refactor stage B6): how hits are settled (HitSettlement, the
+// The engine side of a battle, offline: how hits are settled (HitSettlement, the
 // production code, over a recording fake of the engine), the result banner's words and the killer's
 // possession over every combination of the war switches, and the corpse seizure carried through to its end.
 // Recorded before the two settlement paths were merged and the rule hooks were wired (README.md); since
-// stage B6 the banner, the killer and the war tick are asked of the production rule parts.
+// then the banner, the killer and the war tick are asked of the production rule parts.
 
 /// <summary>The war switches, changed between events.</summary>
 sealed class MutableRules : IBattleRuleSettings
@@ -71,7 +71,7 @@ sealed class RecordingHost : IHitSettlementHost
     }
 
     // Crit, DirectHit and Multiplier are still drawn and written on each ally event (so the event stream and its
-    // lines stay as recorded), but since Refactoring II stage R2-P2 the settlement no longer reads them: an ally's
+    // lines stay as recorded), but the settlement no longer reads them: an ally's
     // attack without a potency goes by the action's bare potency, as an enemy's does (one set of numbers).
 
     // CombatEngine.GetHostileTargets.
@@ -430,7 +430,7 @@ static class Outcomes
 
     /// <summary>
     /// The banner's title and reason, the battle rules' (BattleRuleSet.DescribeOutcome). Recorded from
-    /// Plugin.War.cs DescribeOutcome as it was before stage B6.
+    /// Plugin.War.cs DescribeOutcome as it was before the rules became parts.
     /// </summary>
     public static string Describe(bool playerWon, BattleRuleSet rules)
     {

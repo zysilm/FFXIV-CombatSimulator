@@ -6,7 +6,7 @@ using System.Collections.Generic;
 
 namespace CombatSimulator.Effects;
 
-/// <summary>The settings of the arrows lodged in bodies (docs/PLUGIN_ARCHITECTURE.md §7). Read-only but for
+/// <summary>The settings of the arrows lodged in bodies. Read-only but for
 /// <see cref="ArrowImpactPreferredSpots"/>, whose old entries are converted once and saved.</summary>
 public interface IArrowImpactSettings
 {

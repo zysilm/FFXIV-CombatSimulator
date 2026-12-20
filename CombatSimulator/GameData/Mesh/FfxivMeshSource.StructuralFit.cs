@@ -18,8 +18,8 @@ using StructuralFitResult = AdvancedRagdoll.Ragdoll.StructuralFitResult;
 
 namespace CombatSimulator.Animation.Hosting;
 
-// Reading the models a hull fit needs, and the fit itself on a worker (moved here from
-// RagdollController.StructuralMeshFit.cs in stage A2b, unchanged). One appearance is fitted once and
+// Reading the models a hull fit needs, and the fit itself on a worker.
+// One appearance is fitted once and
 // shared by every ragdoll that wears it.
 internal sealed unsafe partial class FfxivMeshSource
 {

@@ -4,7 +4,7 @@
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>Where spawned characters appear and the weapon they are given (docs/PLUGIN_ARCHITECTURE.md §7). Read-only.</summary>
+/// <summary>Where spawned characters appear and the weapon they are given. Read-only.</summary>
 public interface INpcSpawnerSettings
 {
     float SpawnDistance { get; }

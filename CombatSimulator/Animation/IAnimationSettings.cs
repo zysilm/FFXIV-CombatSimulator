@@ -5,7 +5,7 @@
 namespace CombatSimulator.Animation;
 
 /// <summary>
-/// The settings the animation controller reads (docs/PLUGIN_ARCHITECTURE.md §7): which skill effects are shown,
+/// The settings the animation controller reads: which skill effects are shown,
 /// the hit, guard and telegraph effects, and when a hit's effect lands. Read-only.
 /// </summary>
 public interface IAnimationSettings

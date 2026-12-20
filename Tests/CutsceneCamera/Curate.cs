@@ -492,7 +492,7 @@ internal static class Curate
         {
             w.WriteStartObject();
             w.WriteNumber("version", 1);
-            w.WriteString("source", "Tests/CutsceneCamera: dotnet run -c Release -- curate (see docs/CUTSCENE_SHOTS.md)");
+            w.WriteString("source", "Tests/CutsceneCamera: dotnet run -c Release -- curate");
             w.WriteString("note", "References into the game's own cutscenes plus derived features only; the camera curves are read from the user's game install at runtime.");
             w.WriteStartArray("shots");
             foreach (var s in list)

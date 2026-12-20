@@ -7,7 +7,7 @@ using System.Collections.Generic;
 namespace CombatSimulator.Voice;
 
 /// <summary>
-/// The settings of the enemies' voices (docs/PLUGIN_ARCHITECTURE.md §7). Read-only but for
+/// The settings of the enemies' voices. Read-only but for
 /// <see cref="EnemyVoicePersonaOverrides"/>, which a hand-picked voice changes and saves.
 /// </summary>
 public interface IVoiceSettings

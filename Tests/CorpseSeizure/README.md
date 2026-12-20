@@ -2,8 +2,8 @@
 
 Run `dotnet run -c Release` from this folder. Exit code 0 when every check passes.
 
-Refactor stage B3 moved the Warring States corpse seizure out of `CombatSimulator/Plugin.War.cs` into
-`CombatSimulator/Battle/CorpseSeizure.cs`, which reads the game only through `ICorpseSeizureWorld` and
+The Warring States corpse seizure was moved out of `CombatSimulator/Plugin.War.cs` into
+`CombatSimulator/Combat/Battle/CorpseSeizure.cs`, which reads the game only through `ICorpseSeizureWorld` and
 `ICorpseGrab`, so it runs here against a fake world (linked with `BattleRules.cs`, `IBattleRuleSettings.cs`,
 `WarFallenRule.cs`). The expectations were worked out from the code as it stood in `Plugin.War.cs` at `e93e51e`,
 not from the moved code. Steps are 1/64 s or 1/4 s so float sums are exact and each expectation names a frame.
