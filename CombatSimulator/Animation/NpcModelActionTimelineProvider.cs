@@ -11,9 +11,6 @@ using Lumina.Excel.Sheets;
 
 namespace CombatSimulator.Animation;
 
-/// <param name="MotionOnly">Play the timeline without any VFX, its own included: a big move's swing lent to an auto-attack.</param>
-public readonly record struct NpcModelActionSelection(uint ActionId, ushort TimelineId, bool MotionOnly = false);
-
 /// <summary>
 /// Resolves attack animations that belong to a DemiHuman/Monster model's own <c>mon_sp</c>
 /// family. The game does not expose a universal BNpc-to-skill-kit table, so this deliberately
