@@ -22,12 +22,12 @@
     <Compile Include="../../CombatSimulator/Combat/Ai/EnemyLayer.cs" Link="Production/Loop/EnemyLayer.cs" />
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatantAiState.cs" Link="Production/Loop/CombatantAiState.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/CombatCompanion.cs" Link="Production/Loop/CombatCompanion.cs" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.cs" Link="Production/Loop/CombatCompanionManager.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.cs" Link="Production/Loop/CombatCompanionManager.cs" />
     <Compile Include="../../CombatSimulator/GameData/GroundQuery.cs" Link="Production/Loop/GroundQuery.cs" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Aggro.cs" Link="Production/Loop/CombatCompanionManager.Aggro.cs" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Crowd.cs" Link="Production/Loop/CombatCompanionManager.Crowd.cs" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Lord.cs" Link="Production/Loop/CombatCompanionManager.Lord.cs" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Rescue.cs" Link="Production/Loop/CombatCompanionManager.Rescue.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Aggro.cs" Link="Production/Loop/CombatCompanionManager.Aggro.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Crowd.cs" Link="Production/Loop/CombatCompanionManager.Crowd.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Lord.cs" Link="Production/Loop/CombatCompanionManager.Lord.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Rescue.cs" Link="Production/Loop/CombatCompanionManager.Rescue.cs" />
     <Compile Include="../../CombatSimulator/Combat/Roster/Combatant.cs" Link="Production/Loop/Combatant.cs" />
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatLoopSeams.cs" Link="Production/Loop/CombatLoopSeams.cs" />
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatStep.cs" Link="Production/Loop/CombatStep.cs" />
@@ -37,7 +37,7 @@
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatRoster.cs" Link="Production/Loop/CombatRoster.cs" />
     <Compile Include="../../CombatSimulator/Combat/Roster/ICorpseQuery.cs" Link="Production/Loop/ICorpseQuery.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/SimulatedNpc.cs" Link="Production/Loop/SimulatedNpc.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/NpcSpawnRequest.cs" Link="Production/Loop/NpcSpawnRequest.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/NpcSpawnRequest.cs" Link="Production/Loop/NpcSpawnRequest.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/NpcWeaponClassifier.cs" Link="Production/Loop/NpcWeaponClassifier.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/SimulationState.cs" Link="Production/Loop/SimulationState.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/SimulatedActionResult.cs" Link="Production/Loop/SimulatedActionResult.cs" />
@@ -48,7 +48,7 @@
     <Compile Include="../../CombatSimulator/Combat/Battle/BattleRules.cs" Link="Production/Loop/BattleRules.cs" />
     <Compile Include="../../CombatSimulator/Combat/Battle/IBattleRuleSettings.cs" Link="Production/Loop/IBattleRuleSettings.cs" />
     <Compile Include="../../CombatSimulator/Combat/Battle/Rules/*.cs" LinkBase="Production/Loop/Rules" />
-    <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Rules.cs" Link="Production/Loop/CombatCompanionManager.Rules.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Companions/CombatCompanionManager.Rules.cs" Link="Production/Loop/CombatCompanionManager.Rules.cs" />
     <!-- Stage B6: the engine's hit settlement, the corpse seizure, the geometry the fake engine's areas use. -->
     <Compile Include="../../CombatSimulator/Combat/Simulation/HitSettlement.cs" Link="Production/Loop/HitSettlement.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/CombatGeometry.cs" Link="Production/Loop/CombatGeometry.cs" />

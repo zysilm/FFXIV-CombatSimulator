@@ -10,6 +10,6 @@
     <Compile Include="../../CombatSimulator/Combat/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
     <Compile Include="../../CombatSimulator/Combat/Action/EnemyAttackArea.cs" Link="Production/EnemyAttackArea.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyPhasePlanner.cs" Link="Production/EnemyPhasePlanner.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/EnemyPhasePlanner.cs" Link="Production/EnemyPhasePlanner.cs" />
   </ItemGroup>
 </Project>

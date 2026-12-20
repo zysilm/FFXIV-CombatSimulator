@@ -8,8 +8,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Configuration.EnemyControl.cs" Link="Production/Configuration.EnemyControl.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyControlGrabAnchor.cs" Link="Production/EnemyControlGrabAnchor.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyControlGrabPairConfig.cs" Link="Production/EnemyControlGrabPairConfig.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyControlGrabProfile.cs" Link="Production/EnemyControlGrabProfile.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/EnemyControlGrabAnchor.cs" Link="Production/EnemyControlGrabAnchor.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/EnemyControlGrabPairConfig.cs" Link="Production/EnemyControlGrabPairConfig.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/EnemyControlGrabProfile.cs" Link="Production/EnemyControlGrabProfile.cs" />
   </ItemGroup>
 </Project>
