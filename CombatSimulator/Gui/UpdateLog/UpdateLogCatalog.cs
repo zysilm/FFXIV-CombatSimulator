@@ -39,7 +39,7 @@ public sealed class UpdateLogCatalog
     {
         get
         {
-            var version = typeof(CombatSimulatorPlugin).Assembly.GetName().Version;
+            var version = typeof(UpdateLogCatalog).Assembly.GetName().Version;
             return version == null ? "" : NormalizeVersion(version.ToString());
         }
     }

@@ -13,7 +13,7 @@
   ],
   "rules": [
     ["^(App|Gui|Actors|Battles|Ragdoll|Body|Animation|Camera|Effects|Voice|Combat|GameData|Core)/", "$FOLDER"],
-    ["^Dev/(IDevExperimental|DevExperimentalStub)\\.cs$", "App"],
+    ["^Dev/DevExperimentalStub\\.cs$", "App"],
     ["^(Plugin|AdvancedRagdollUsings)\\.cs$", "App"]
   ]
 }
