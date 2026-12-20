@@ -83,10 +83,10 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public void CreatePlayerBody(IObjectTable objectTable)
     {
         mountRagdolls = new MountRagdolls(m.Config, boneTransformService, log, () => devExperimental);
-        ragdollController = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPlayerCollisionAddresses);
+        ragdollController = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, new Animation.Hosting.ConfigRagdollSettings(m.Config), log, GetPlayerCollisionAddresses);
         ragdollController.RunAnimatedHair = true;
         ragdollController.CharacterLoadTarget = IsCharacterLoadTarget;
-        weaponDropController = new WeaponDropController(boneTransformService, m.Config, log, ragdollController);
+        weaponDropController = new WeaponDropController(boneTransformService, new Animation.Hosting.ConfigRagdollSettings(m.Config), log, ragdollController);
         playerWeaponVisibilityController = new Effects.PlayerWeaponVisibilityController(m.Config, objectTable, boneTransformService);
     }
 
@@ -245,8 +245,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
 
         var partyMode = config.EnableCombatCompanions;
         var controller = partyMode
-            ? new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPartyCollisionAddresses)
-            : new RagdollController(boneTransformService, m.Config, log);
+            ? new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, new Animation.Hosting.ConfigRagdollSettings(m.Config), log, GetPartyCollisionAddresses)
+            : new RagdollController(boneTransformService, new Animation.Hosting.ConfigRagdollSettings(m.Config), log);
 
         IReadOnlyList<string> bones = Array.Empty<string>();
         if (config.EnableEnemyDismemberment)
@@ -352,7 +352,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
 
         log.Info($"Companion death ragdoll: activating for 0x{address:X}");
 
-        var controller = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, m.Config, log, GetPartyCollisionAddresses);
+        var controller = new RagdollController(boneTransformService, AddCombatTargets, movementBlockHook, new Animation.Hosting.ConfigRagdollSettings(m.Config), log, GetPartyCollisionAddresses);
         controller.SetDismemberedBones(Array.Empty<string>());
         // Shares the enemy stagger budget — a wipe drops companions alongside enemies, and they are
         // the same kind of load. See ActivateNpcDeathRagdoll.

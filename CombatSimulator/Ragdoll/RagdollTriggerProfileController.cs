@@ -26,7 +26,7 @@ internal sealed unsafe class RagdollTriggerProfileController : IDisposable
     private const float AvailabilityCheckSeconds = 3f;
     private const float NowRefreshSeconds = 2f;
 
-    private readonly Configuration config;
+    private readonly IRagdollTriggerProfileSettings config;
     private readonly DismembermentController dismemberment;
     private readonly Dev.KoStripController koStrip;
     private readonly CombatEngine combatEngine;
@@ -41,7 +41,7 @@ internal sealed unsafe class RagdollTriggerProfileController : IDisposable
     private string? nowError;
     private (string Key, DateTime Written, IReadOnlyList<ModOptionFiles> Options)? modFilesCache;
 
-    public RagdollTriggerProfileController(Configuration config, DismembermentController dismemberment,
+    public RagdollTriggerProfileController(IRagdollTriggerProfileSettings config, DismembermentController dismemberment,
         Dev.KoStripController koStrip, CombatEngine combatEngine, IPluginLog log)
     {
         this.config = config;

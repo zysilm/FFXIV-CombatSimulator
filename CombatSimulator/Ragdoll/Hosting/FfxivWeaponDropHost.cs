@@ -17,13 +17,13 @@ namespace CombatSimulator.Animation.Hosting;
 /// (not those of a ragdoll), so nothing it reads is ever written into a ragdoll recording.</summary>
 internal static class FfxivWeaponDropHost
 {
-    public static WeaponDropHost Create(BoneTransformService boneService, Configuration config, IPluginLog log) => new()
+    public static WeaponDropHost Create(BoneTransformService boneService, IHostSettingsSource settings, IPluginLog log) => new()
     {
         Skeletons = new FfxivSkeletonSource(boneService),
         World = FfxivWorldQuery.Instance,
         Actors = new FfxivRagdollActor(null),
         Weapons = new FfxivWeaponDrawSource(boneService),
-        Settings = new ConfigRagdollSettings(config),
+        Settings = settings,
         Log = new DalamudRagdollLog(log),
         Profile = FfxivHumanoidProfile.Profile,
         Clock = StopwatchRagdollClock.Instance,

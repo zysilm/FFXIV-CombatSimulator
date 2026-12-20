@@ -23,7 +23,7 @@ internal static class FfxivRagdollHost
 {
     /// <param name="colliderCandidates">Adds the characters the ragdoll builds per-bone collision for (null: none, and
     /// the options that need them stay off). The combat simulator passes its combat targets.</param>
-    public static RagdollHostServices Create(BoneTransformService boneService, Configuration config, IPluginLog log,
+    public static RagdollHostServices Create(BoneTransformService boneService, IHostSettingsSource settings, IPluginLog log,
         Action<List<ColliderCandidate>>? colliderCandidates, Safety.MovementBlockHook? movementBlockHook,
         Func<IReadOnlyList<nint>>? extraCollisionProvider)
     {
@@ -37,7 +37,7 @@ internal static class FfxivRagdollHost
             World = FfxivWorldQuery.Instance,
             Actors = actors,
             Colliders = new FfxivColliderActors(colliderCandidates, movementBlockHook, extraCollisionProvider),
-            Settings = new ConfigRagdollSettings(config),
+            Settings = settings,
             Log = ragdollLog,
             Scheduler = scheduler,
             Meshes = new FfxivMeshSource(boneService, actors, ragdollLog, scheduler),

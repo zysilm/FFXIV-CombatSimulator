@@ -18,8 +18,9 @@ public class WeaponDropController : WeaponDropSimulation
 {
     private readonly BoneTransformService boneService;
 
-    public WeaponDropController(BoneTransformService boneService, Configuration config, IPluginLog log, RagdollController ragdoll)
-        : base(FfxivWeaponDropHost.Create(boneService, config, log), ragdoll)
+    // Internal, not public: IHostSettingsSource is internal to the library.
+    internal WeaponDropController(BoneTransformService boneService, IHostSettingsSource settings, IPluginLog log, RagdollController ragdoll)
+        : base(FfxivWeaponDropHost.Create(boneService, settings, log), ragdoll)
     {
         this.boneService = boneService;
         boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;

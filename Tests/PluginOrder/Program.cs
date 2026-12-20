@@ -76,7 +76,7 @@ foreach (var defines in new[] { Array.Empty<string>(), new[] { "DEV_EXPERIMENTAL
 
     failures += CompareSequence("(b) constructor", oldModel, newModel, m => m.Constructor(), label, (o, w) => RefactoringII.Apply(o, w) + Migration.Apply(o));
     failures += CompareSequence("(a) per-frame update (OnFrameworkUpdate)", oldModel, newModel,
-        m => m.MethodSequence(Model.PluginClass, "OnFrameworkUpdate"), label);
+        m => m.MethodSequence(Model.PluginClass, "OnFrameworkUpdate"), label, (o, _) => Migration.Apply(o));
     failures += CompareSequence("(c) Dispose", oldModel, newModel, m => m.MethodSequence(Model.PluginClass, "Dispose"), label);
     failures += CompareBodies(oldModel, newModel);
     Console.WriteLine($"  module containers created (not steps): {string.Join(", ", newModel.ContainerCreations.Distinct())}");
@@ -668,6 +668,17 @@ static class Migration
         // Step 3.3: the limbs no longer build the ragdoll settings source from the whole Configuration.
         ("clone , forceCombatDeath : true ) , objectTable , config , log )",
             "clone , forceCombatDeath : true ) , objectTable , config , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
+        // Step 3.4: the ragdolls and the dropped weapons are given their settings source, one each as before.
+        ("new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , config , log , GetPlayerCollisionAddresses )",
+            "new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , GetPlayerCollisionAddresses )"),
+        ("new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , config , log , GetPartyCollisionAddresses )",
+            "new RagdollController ( boneTransformService , AddCombatTargets , movementBlockHook , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , GetPartyCollisionAddresses )"),
+        ("new RagdollController ( boneTransformService , config , log )",
+            "new RagdollController ( boneTransformService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
+        ("new RagdollController ( boneService , config , log )",
+            "new RagdollController ( boneService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
+        ("new WeaponDropController ( boneTransformService , config , log , ragdollController )",
+            "new WeaponDropController ( boneTransformService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , ragdollController )"),
     };
 
     public static string Apply(string text) => Edits.Aggregate(text, (t, e) => t.Replace(e.Old, e.New));

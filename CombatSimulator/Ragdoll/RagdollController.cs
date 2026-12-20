@@ -41,9 +41,9 @@ public unsafe partial class RagdollController : Ragdoll
     /// <param name="colliderCandidates">Adds the characters this ragdoll collides with per bone (the combat simulator:
     /// its combat targets).</param>
     internal RagdollController(BoneTransformService boneService, Action<List<ColliderCandidate>> colliderCandidates,
-        Safety.MovementBlockHook movementBlockHook, Configuration config, IPluginLog log,
+        Safety.MovementBlockHook movementBlockHook, IHostSettingsSource settings, IPluginLog log,
         Func<IReadOnlyList<nint>>? extraCollisionProvider = null)
-        : this(FfxivRagdollHost.Create(boneService, config, log, colliderCandidates, movementBlockHook, extraCollisionProvider), boneService)
+        : this(FfxivRagdollHost.Create(boneService, settings, log, colliderCandidates, movementBlockHook, extraCollisionProvider), boneService)
     {
         boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
         pluginLog = log;
@@ -51,8 +51,9 @@ public unsafe partial class RagdollController : Ragdoll
     }
 
     /// <summary>Lightweight constructor for NPC ragdolls (no NPC collision volumes or movement blocking).</summary>
-    public RagdollController(BoneTransformService boneService, Configuration config, IPluginLog log)
-        : this(FfxivRagdollHost.Create(boneService, config, log, null, null, null), boneService)
+    // Internal, not public: IHostSettingsSource is internal to the library.
+    internal RagdollController(BoneTransformService boneService, IHostSettingsSource settings, IPluginLog log)
+        : this(FfxivRagdollHost.Create(boneService, settings, log, null, null, null), boneService)
     {
         boneService.OnRenderFrame += OnRenderFrameOutsideAreaChange;
         Core.Services.Framework.Update += ApplyDeferredFollowTransform;

@@ -91,7 +91,7 @@ internal sealed unsafe class MountRagdolls : IDisposable
             old.Dispose();
 
         // The lightweight controller: the mount's ragdoll needs no other characters as colliders.
-        var controller = new RagdollController(boneService, config, log);
+        var controller = new RagdollController(boneService, new Animation.Hosting.ConfigRagdollSettings(config), log);
         controller.SetDismemberedBones(excluded);
         controller.Activate(mountAddress, 0f);
         ragdolls[mountAddress] = controller;
