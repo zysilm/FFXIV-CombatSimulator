@@ -14,7 +14,7 @@ internal static partial class Seams
     /// <summary>Synthetic skin weights of typical pieces, worn in a slot that does not match what they cover.</summary>
     internal static void CoverageRules()
     {
-        // The user's "necklace": an armour top with a skirt, skinned to torso, arm, skirt and leg bones.
+        // A modded "necklace" that is not one: an armour top with a skirt, skinned to torso, arm, skirt and leg bones.
         var armourNecklace = GearCoverage.Classify(W(("j_kosi", 120), ("j_sebo_a", 90), ("j_sebo_b", 110), ("j_sebo_c", 80),
             ("j_mune_l", 40), ("j_mune_r", 40), ("j_sako_l", 15), ("j_sako_r", 15), ("j_ude_a_l", 30), ("j_ude_a_r", 30),
             ("j_sk_f_a_l", 60), ("j_sk_f_a_r", 60), ("j_sk_b_a_l", 60), ("j_sk_b_a_r", 60), ("j_asi_a_l", 40), ("j_asi_a_r", 40), ("j_kubi", 10)));

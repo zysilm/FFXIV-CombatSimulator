@@ -34,7 +34,7 @@ public enum CameraOwner
     DynamicDeath = 25,
     /// <summary>Optional external camera provider. User camera can still take over.</summary>
     External = 45,
-    /// <summary>User-enabled Active Camera. Always wins.</summary>
+    /// <summary>User-enabled Active Camera. Wins whenever it asks (see ActiveCameraStepsAside).</summary>
     UserActiveCam = 50,
     /// <summary>A cutscene follow shot (victory / death / Play Now), only while it plays. Above everything: the
     /// shot hands the game its eye and look-at point inside the camera update (CutsceneShotDirector), and whoever owned the
@@ -88,8 +88,11 @@ public sealed unsafe partial class CameraModeCoordinator
         public int Ttl;
     }
 
-    private readonly Configuration config;
+    private readonly ICameraModeSettings config;
     public Func<bool>? ActiveCameraEnabledOverride { get; set; }
+    /// <summary>True while a death shot runs (or blends out) over the user's Active Cam, which then makes no request:
+    /// the shot's own request wins, and the Active Cam is back on the first Apply after it ends.</summary>
+    public Func<bool>? ActiveCameraStepsAside { get; set; }
     private readonly IPluginLog log;
 
     // Indexed by owner; small fixed set, iterated high→low.
@@ -130,7 +133,7 @@ public sealed unsafe partial class CameraModeCoordinator
     /// getCameraPosition hook must be live even if the user's Active Cam is off.</summary>
     public bool WantsOrbitHook => CurrentOrbitCenter.HasValue;
 
-    public CameraModeCoordinator(Configuration config, IPluginLog log)
+    public CameraModeCoordinator(ICameraModeSettings config, IPluginLog log)
     {
         this.config = config;
         this.log = log;
@@ -154,7 +157,7 @@ public sealed unsafe partial class CameraModeCoordinator
         // The user's Active Cam is represented as an implicit, always-live request
         // while enabled; ActiveCameraController does its own bone-orbit work when
         // it is the winner.
-        if (ActiveCameraEnabledOverride?.Invoke() ?? config.EnableActiveCamera)
+        if (ActiveCameraEnabledOverride?.Invoke() ?? (config.EnableActiveCamera && ActiveCameraStepsAside?.Invoke() != true))
             slots[CameraOwner.UserActiveCam] = new Slot { Request = default, Ttl = SlotTtl };
         else slots.Remove(CameraOwner.UserActiveCam);
 

@@ -3,21 +3,21 @@
   <PropertyGroup><DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath></PropertyGroup>
   <!-- Another checkout's CombatSimulator folder, to dump its kits for a comparison (kits-dump mode). -->
   <PropertyGroup><ProductionRoot Condition="'$(ProductionRoot)' == ''">../../CombatSimulator</ProductionRoot></PropertyGroup>
-  <PropertyGroup Condition="Exists('$(ProductionRoot)/Simulation/MotionAction.cs')"><DefineConstants>$(DefineConstants);KITS</DefineConstants></PropertyGroup>
+  <PropertyGroup Condition="Exists('$(ProductionRoot)/Combat/Simulation/MotionAction.cs')"><DefineConstants>$(DefineConstants);KITS</DefineConstants></PropertyGroup>
   <ItemGroup>
     <!-- Production row rules (monster attack pool / kit), as the plugin compiles them. -->
-    <Compile Include="$(ProductionRoot)/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
-    <Compile Include="$(ProductionRoot)/Npcs/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
-    <Compile Include="$(ProductionRoot)/Npcs/MonsterActionRows.cs" Link="Production/MonsterActionRows.cs" />
-    <Compile Include="$(ProductionRoot)/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="$(ProductionRoot)/Combat/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
+    <Compile Include="$(ProductionRoot)/Combat/Entities/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
+    <Compile Include="$(ProductionRoot)/Combat/Entities/MonsterActionRows.cs" Link="Production/MonsterActionRows.cs" />
+    <Compile Include="$(ProductionRoot)/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
     <!-- Production strike-frame rule (what the windup uses today). -->
-    <Compile Include="$(ProductionRoot)/Animation/NpcStrikeTiming.cs" Link="Production/NpcStrikeTiming.cs" />
+    <Compile Include="$(ProductionRoot)/Combat/Action/NpcStrikeTiming.cs" Link="Production/NpcStrikeTiming.cs" />
     <Compile Include="$(ProductionRoot)/Animation/NpcMotionCues.cs" Link="Production/NpcMotionCues.cs" />
     <!-- The kit and attack pool providers themselves, over the installed game data (MonsterKits.cs). -->
-    <Compile Include="$(ProductionRoot)/Npcs/MonsterActionKitProvider.cs;$(ProductionRoot)/Npcs/EnemyPhasePlanner.cs;$(ProductionRoot)/Npcs/BattleNpcNameResolver.cs" LinkBase="Production" />
-    <Compile Include="$(ProductionRoot)/Animation/NpcModelActionTimelineProvider.cs;$(ProductionRoot)/Animation/NpcTimelineVfxTrackProvider.cs" LinkBase="Production" />
-    <Compile Include="$(ProductionRoot)/Simulation/ActionData.cs;$(ProductionRoot)/Simulation/ActionDataProvider.cs;$(ProductionRoot)/Simulation/ActionDatabaseProvider.cs;$(ProductionRoot)/Simulation/VirtualActionModel.cs;$(ProductionRoot)/Simulation/CombatGeometry.cs;$(ProductionRoot)/Simulation/TelegraphShape.cs;$(ProductionRoot)/Simulation/MotionAction*.cs" LinkBase="Production" />
-    <Compile Include="$(ProductionRoot)/Action/EnemyAttackArea.cs;$(ProductionRoot)/QuestBattleFlow.cs;$(ProductionRoot)/QuestMapAnchors.cs;$(ProductionRoot)/DutyBattle.cs;$(ProductionRoot)/QuestBattleCatalog.cs;$(ProductionRoot)/QuestMapCatalog.cs" LinkBase="Production" />
+    <Compile Include="$(ProductionRoot)/Actors/Npcs/MonsterActionKitProvider.cs;$(ProductionRoot)/Actors/Npcs/EnemyPhasePlanner.cs;$(ProductionRoot)/Actors/Npcs/BattleNpcNameResolver.cs" LinkBase="Production" />
+    <Compile Include="$(ProductionRoot)/Animation/NpcModelActionTimelineProvider.cs;$(ProductionRoot)/Combat/Action/NpcModelActionSelection.cs;$(ProductionRoot)/Animation/NpcTimelineVfxTrackProvider.cs" LinkBase="Production" />
+    <Compile Include="$(ProductionRoot)/Combat/Simulation/ActionData.cs;$(ProductionRoot)/Combat/Simulation/ActionDataProvider.cs;$(ProductionRoot)/Combat/Simulation/ActionDatabaseProvider.cs;$(ProductionRoot)/Combat/Simulation/VirtualActionModel.cs;$(ProductionRoot)/Combat/Simulation/CombatGeometry.cs;$(ProductionRoot)/Combat/Simulation/TelegraphShape.cs;$(ProductionRoot)/Combat/Simulation/MotionAction*.cs" LinkBase="Production" />
+    <Compile Include="$(ProductionRoot)/Combat/Action/EnemyAttackArea.cs;$(ProductionRoot)/Battles/QuestBattleFlow.cs;$(ProductionRoot)/Battles/QuestMapAnchors.cs;$(ProductionRoot)/Battles/DutyBattle.cs;$(ProductionRoot)/Battles/QuestBattleCatalog.cs;$(ProductionRoot)/Battles/QuestMapCatalog.cs" LinkBase="Production" />
     <EmbeddedResource Include="$(ProductionRoot)/Resources/Actions.json" LogicalName="CombatSimulator.Resources.Actions.json" Condition="Exists('$(ProductionRoot)/Resources/Actions.json')" />
     <Reference Include="Dalamud"><HintPath>$(DalamudLibPath)Dalamud.dll</HintPath></Reference>
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>

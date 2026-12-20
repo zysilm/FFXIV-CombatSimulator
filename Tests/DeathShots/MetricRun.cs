@@ -9,8 +9,8 @@ namespace DeathShots;
 
 /// <summary>
 /// The metric run: every shot (without input, with "Allow below ground", with the player orbiting, and as the
-/// framing of a held body) and the two baselines over every trajectory from eight start azimuths; the table of
-/// docs/DEATH_SHOTS.md §8 and its gates.
+/// framing of a held body) and the two baselines over every trajectory from eight start azimuths; the table and
+/// its gates.
 /// </summary>
 internal static class MetricRun
 {

@@ -9,7 +9,7 @@ using Lumina.Excel.Sheets;
 
 namespace CombatSimulator
 {
-    public class Configuration { public int LightAttackPotency => 120; }
+    public class Configuration : IActionDataSettings { public int LightAttackPotency => 120; }
 }
 
 namespace CombatSimulator.Core

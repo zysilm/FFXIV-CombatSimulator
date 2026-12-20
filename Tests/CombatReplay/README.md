@@ -1,18 +1,18 @@
 # Combat decision replay (golden files)
 
 Run `dotnet run -c Release` from this folder: compares the output with the golden files in `golden/` and exits 1
-at the first different line. `dotnet run -c Release -- --write` rewrites them (only on purpose, after a behaviour
-change the user approved); `-- --write-missing` writes only the files that do not exist yet (a new scenario, recorded
-from the code before the change it is to check). "Identical" means byte for byte on the same machine and runtime
-(docs/PLUGIN_ARCHITECTURE.md §8.1); `golden/` is marked `-text` so git does not change its line endings.
+at the first different line. `dotnet run -c Release -- --write` rewrites them (only on purpose, after an intended
+behaviour change); `-- --write-missing` writes only the files that do not exist yet (a new scenario, recorded
+from the code before the change it is to check). "Identical" means byte for byte on the same machine and runtime;
+`golden/` is marked `-text` so git does not change its line endings.
 
-Two levels. The function level and the three `<scenario>.txt` files were built at refactor stage B1 and cover
-what the extracted pure code (`CombatSimulator/Combat/CombatantMath.cs`, `AggroModel.cs`, linked) decides, in a
-loop of this harness's own. The round level (`golden/loop-*.txt`, stage B4a) runs the two REAL combat loops,
+Two levels. The function level and the three `<scenario>.txt` files cover
+what the pure code (`CombatSimulator/Combat/Roster/CombatantMath.cs`, `AggroModel.cs`, linked) decides, in a
+loop of this harness's own. The round level (`golden/loop-*.txt`) runs the two REAL combat loops,
 `NpcAiController` and `CombatCompanionManager` (production sources linked), over their seams
-(`CombatSimulator/Combat/CombatLoopSeams.cs`) in a flat fake world (`LoopReplay.cs`); see the end of this file.
+(`CombatSimulator/Combat/Roster/CombatLoopSeams.cs`) in a flat fake world (`LoopReplay.cs`); see the end of this file.
 
-- `golden/functions.txt` — the function level of §8.1: every `CombatantMath` / `AggroModel` function on a fixed
+- `golden/functions.txt` — the function level: every `CombatantMath` / `AggroModel` function on a fixed
   input table (gaps, stand points, standing gap, reach hysteresis, the settings' reach scale, auto/skill/current
   reach for both policies, MP prices, pace, speed, turn rate and turning, threat share, weights, the due check,
   "hit by someone new", draw and hold with seeded generators). Floats as raw bits; any NaN is written `NaN`
@@ -38,7 +38,7 @@ loop of this harness's own. The round level (`golden/loop-*.txt`, stage B4a) run
   every fighter every 2 s (HP, MP, position, facing, current reach, standing gap, in reach, target, auto timer,
   lock, cooldowns), `end`.
 
-Seeds as §8.1: enemy skill draws `Random(s)`, ally timers `Random(s+1)`, the aggro seed source `Random(s+2)`, the
+Seeds: enemy skill draws `Random(s)`, ally timers `Random(s+1)`, the aggro seed source `Random(s+2)`, the
 production `DamageCalculator` with `Random(s+3)`.
 
 What comes from production code: every distance, reach, standing, hysteresis, speed, turning, pace and MP-price
@@ -51,9 +51,9 @@ What is the harness's own (a stand-in, not the plugin's loop): the frame order (
 enemies, allies act, a straight-line "crowd" step, time advances, enemies act), the action step (it follows the two
 controllers' rules: random ready skill with a shared token bucket for enemies, highest priority for allies, lock
 0.6 s), skills dealt as a bare potency, no casts or telegraphs, no tactics (flee, strafe, charge, melee slots), no
-navigation or body blocking, no rescue, prayer or seizure progress (rules come with B5), the player stands still.
+navigation or body blocking, no rescue, prayer or seizure progress (the round level runs the rules), the player stands still.
 
-## The round level (`golden/loop-*.txt`, stage B4a)
+## The round level (`golden/loop-*.txt`)
 
 The same three scenarios (`loop-field-8v8-melee`, `loop-mixed-ranged-magic`, `loop-guard-body`), seeds 1–3, time steps
 1/60 s, 1/30 s and the jittered sequence, 30 s at most, now played by the plugin's own loops. Frame order as
@@ -61,11 +61,11 @@ The same three scenarios (`loop-field-8v8-melee`, `loop-mixed-ranged-magic`, `lo
 the war (seizers), `NpcAiController.Tick`. Seeds: `NpcAiController.RandomSource` Random(s),
 `CombatCompanionManager.RandomSource` Random(s+1), `AggroSeedSource` Random(s+2), the `DamageCalculator` Random(s+3).
 Allies join through the real `CombatCompanionManager.AdoptNpc` (HP = the player's 60000 × level factor 0.5).
-Since stage B4b both loops attack through the shared step `Combat/CombatStep.cs` (each side's `ActPolicy` and its
-own sink); the loop golden files were recorded by B4a from the old loops and were not re-recorded. Since stage B9
-both controllers are `Combat/CombatantController.cs` (the shared turn head, reach, speed, turning and the step's
+Both loops attack through the shared step `Combat/Roster/CombatStep.cs` (each side's `ActPolicy` and its
+own sink); the loop golden files were recorded from the two separate loops before that and were not re-recorded for it.
+Both controllers are `Combat/Roster/CombatantController.cs` (the shared turn head, reach, speed, turning and the step's
 context from each fighter's policies), one per side, ticked at their old points; and the two AI state enums are one,
-`Combat/CombatantAiState.cs`. The `F` line hashes a fighter's state as a number: `LoopReplay.AllyStateCode` /
+`Combat/Roster/CombatantAiState.cs`. The `F` line hashes a fighter's state as a number: `LoopReplay.AllyStateCode` /
 `EnemyStateCode` give each state the number its side's old enum (`CompanionAiState` / `NpcAiState`) gave it, so the
 files kept their bytes (the merged enum numbers them differently); a side found in a state it never had throws.
 
@@ -102,15 +102,15 @@ What is faked (everything else is the production code):
 - The war: while the lord's body is guarded, the scripted seizers go for it, held while a retainer is within 3.5 m;
   no seizure progress, capture or result banner (`Battle/CorpseSeizure` is not run).
 - `IPluginLog` drops everything (the loops' summary lines are timed by the wall clock and decide nothing), except, in
-  the scenarios added at stage B5, the battle rules' `Rescue:` line (timed by the simulation clock), recorded as
+  the three rule scenarios below, the battle rules' `Rescue:` line (timed by the simulation clock), recorded as
   `G <frame> <text>`.
 - Compile only, never run: the managers' spawning and appearance code, and with it `Core/Services.cs`,
-  `Core/ClientActorSlotAllocator.cs`, `Npcs/NpcWeaponClassifier.cs`, `Resources/Sheets/HairMakeTypeSheet.cs` and the
+  `Core/ClientActorSlotAllocator.cs`, `Combat/Entities/NpcWeaponClassifier.cs`, `GameData/Sheets/HairMakeTypeSheet.cs` and the
   game's assemblies (Dalamud, FFXIVClientStructs, Lumina, from the dev hooks folder). `LoopStubs.cs` only declares two
   namespaces the controllers import; the plain types they use from the engine (`SimulatedActionResult`,
   `CombatLogType`) are linked from their own files in `Simulation/`.
 
-Added at stage B5 (rule parts, `CombatSimulator/Battle/Rules`), recorded with `--write-missing` from the code before
+Three scenarios for the rule parts (`CombatSimulator/Combat/Battle/Rules`), recorded with `--write-missing` from the code before
 the rules became parts:
 
 - `loop-rescue` — Spring and Autumn, the player fallen: triage, raising the lord and allies, rescuers falling, the
@@ -121,7 +121,7 @@ the rules became parts:
   at each change): Spring and Autumn, at 6 s Warring States with retreat, at 13 s retreat off, at 17 s Spring and
   Autumn, at 23 s Warring States with retreat; the parts leaving and joining the composition mid-battle.
 
-The weights (added after stage B5, before B6): every loop scenario also writes `golden/loop-<name>.weights.txt`, the
+The weights: every loop scenario also writes `golden/loop-<name>.weights.txt`, the
 same run with a `W <frame> <who> n <count> <candidate>:<weight bits> ...` line for every target draw, both sides, the
 weights exactly as the draw is made from them (raw float bits). `loop-<name>.txt` is that run without the `W` lines,
 byte for byte the file recorded before the `W` lines existed. The weights are only observed: `DrawSpy` (LoopReplay.cs)
@@ -131,12 +131,12 @@ out the same numbers and, on the first number of a draw, writes the candidate li
 or a part answering for one frame more or less (`BattleRuleSet.Live`) shows in the weights files although the
 decisions in the loop files stay the same.
 
-## The engine side (`golden/settlement.txt`, `outcomes.txt`, `seizure.txt`, stage B6)
+## The engine side (`golden/settlement.txt`, `outcomes.txt`, `seizure.txt`)
 
 Recorded with `--write-missing` before the engine's two settlement paths were merged and the battle rules' engine
-hooks wired (from the old paths moved unchanged into `CombatSimulator/Simulation/HitSettlement.cs`, the banner's
+hooks wired (from the old paths moved unchanged into `CombatSimulator/Combat/Simulation/HitSettlement.cs`, the banner's
 words and the killer's possession as `Plugin.War.cs` and `Plugin.cs` decided them, the corpse seizure ticked as the
-plugin ticked it); since B6 the same output comes from the merged settlement and the rule parts (SettlementReplay.cs).
+plugin ticked it); the same output now comes from the merged settlement and the rule parts (SettlementReplay.cs).
 
 - `settlement.txt` — seeds 1–3, 700 random events each: enemy attacks (auto-attacks and skills with and without
   action data and potency, styles, splash, snapshotted areas with and without the guarded player, the windup's
@@ -166,7 +166,7 @@ instead of 114 (3 seizers against 2, then 1, then 0 retainers fill at margin / 4
 still taken at frame 150 and "never ready" still ends ANNIHILATED. The other 18 files were unchanged.
 
 2026-11-15: `loop-guard-body`, `loop-rescue`, `loop-rule-switch` (and their `.weights.txt`) re-recorded for the gameplay
-change to where the ones raising and praying kneel (`Battle/Rules/KneelSpot.cs`, docs/WAR_GENERATOR.md "跪点"): in reach
+change to where the ones raising and praying kneel (`Combat/Battle/Rules/KneelSpot.cs`): in reach
 (unchanged), they walk the last bit to a spot 0.25 m from the body and are held there as a crowd obstacle, so the kneel
 emote comes 6–13 frames (about 0.1–0.4 s) later than before and everything after diverges; the other 13 files were unchanged.
 `dotnet run -c Release -- --kneel-metrics` (no golden files) prints, for those three scenarios, how far from the nearest
@@ -175,7 +175,7 @@ and to every corpse). Before the change: prayer 1.3–1.8 m from the lord's body
 in `loop-rule-switch` where two raises of an ally lying within 0.25 m of the lord's body, while another ally knelt at
 the lord, found no spot 0.8 m clear of that kneeler and knelt where they stood (1.26 and 1.49 m), as before.
 
-2026-11-15 (Refactoring II, stage R2-P2): `settlement.txt` re-recorded for two intended changes in `HitSettlement`; the
+2026-11-15: `settlement.txt` re-recorded for two intended changes in `HitSettlement`; the
 other 18 files were unchanged. (1) An enemy's log line names the one it hit: "→ You" only on the player, else the
 target's name (before, every enemy line said "→ You"). (2) An ally's attack given without a potency went through the
 full formula (critical and direct hits, the damage multiplier, the action's damage type); it now takes the action's

@@ -7,25 +7,10 @@ using FFXIVClientStructs.FFXIV.Client.Game.Character;
 
 namespace CombatSimulator.Animation;
 
-public enum ActorVisualStateKind
-{
-    None,
-    CombatIdle,
-    Moving,
-    ActionLocked,
-    Dead,
-}
-
-public sealed class ActorVisualState
-{
-    public ActorVisualStateKind Kind { get; set; }
-    public float MovementReassertTimer { get; set; }
-}
-
 public static unsafe class ActorVisualStateController
 {
     public const ushort NormalRunTimelineId = 22;
-    public const ushort NormalWalkTimelineId = 13;
+    public const ushort NormalWalkTimelineId = Combat.LocomotionTimelines.NormalWalk;
     private const float MovementReassertInterval = 0.25f;
 
     public static void ApplyMoving(Character* character, ActorVisualState state, float deltaTime)

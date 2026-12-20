@@ -2,13 +2,13 @@
   <PropertyGroup><Nullable>enable</Nullable><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><AllowUnsafeBlocks>true</AllowUnsafeBlocks></PropertyGroup>
   <PropertyGroup><DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath></PropertyGroup>
   <ItemGroup>
-    <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/DutyBattle.cs" />
-    <Compile Include="../../CombatSimulator/QuestBattleCatalog.cs" /><Compile Include="../../CombatSimulator/QuestMapCatalog.cs" />
-    <Compile Include="../../CombatSimulator/Effects/BattleMusicSelection.cs" /><Compile Include="../../CombatSimulator/Effects/SceneClimate.cs" />
-    <Compile Include="../../CombatSimulator/BattleNames.cs" /><Compile Include="../../CombatSimulator/BattleOrder.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
+    <Compile Include="../../CombatSimulator/Battles/QuestBattleFlow.cs" /><Compile Include="../../CombatSimulator/Battles/QuestMapAnchors.cs" /><Compile Include="../../CombatSimulator/Battles/DutyBattle.cs" />
+    <Compile Include="../../CombatSimulator/Battles/QuestBattleCatalog.cs" /><Compile Include="../../CombatSimulator/Battles/QuestMapCatalog.cs" />
+    <Compile Include="../../CombatSimulator/Battles/BattleMusicSelection.cs" /><Compile Include="../../CombatSimulator/Battles/SceneClimate.cs" />
+    <Compile Include="../../CombatSimulator/Battles/BattleNames.cs" /><Compile Include="../../CombatSimulator/Battles/BattleOrder.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/BattleNpcNameResolver.cs" />
     <!-- The collision files of a map, for landing points on maps without a cached navmesh. -->
-    <Compile Include="../WaterGround/CollisionScene.cs" Link="Collision/CollisionScene.cs" /><Compile Include="../../CombatSimulator/Animation/GroundQuery.cs" Link="Collision/GroundQuery.cs" />
+    <Compile Include="../WaterGround/CollisionScene.cs" Link="Collision/CollisionScene.cs" /><Compile Include="../../CombatSimulator/GameData/GroundQuery.cs" Link="Collision/GroundQuery.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
     <!-- The game data checks read the same sheet definitions as the plugin. -->
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>

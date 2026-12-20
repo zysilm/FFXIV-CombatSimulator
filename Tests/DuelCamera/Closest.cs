@@ -5,7 +5,7 @@ using CombatSimulator.Camera.Duel;
 namespace DuelCamera;
 
 /// <summary>
-/// The "Distance" setting at its closest (docs/DUEL_CAMERA.md §2.1): a player standing still, an opponent standing at
+/// The "Distance" setting at its closest: a player standing still, an opponent standing at
 /// a range of separations (or none), the camera settled. Reports how far the eye is and which part of the player's
 /// body the picture shows (the picture's top and bottom edges where they cross the player's upright axis), and gates
 /// the closest setting on "the top of the head to the hips".

@@ -26,7 +26,7 @@ public readonly record struct DeathShotRequest(
     bool RagdollToCome);
 
 /// <summary>
-/// The automatic death shot in the game (docs/DEATH_SHOTS.md): runs <see cref="DeathShotSolver"/> on the fallen body
+/// The automatic death shot in the game: runs <see cref="DeathShotSolver"/> on the fallen body
 /// every frame and hands its eye and look-at point to the game.
 ///
 /// Positions: the animated bones (<see cref="BoneTransformService"/>) until the body's ragdoll says its physics has
@@ -49,12 +49,12 @@ public readonly record struct DeathShotRequest(
 /// Directed and Duel share the same automatic death shot. While Enemy Control's grab holds
 /// the body (a carried corpse included) the solver is told, and frames it as a held body ("When grabbed").
 ///
-/// The death transition ("Death transition", docs/DEATH_SHOTS.md §5.2) is read once per death: Default and Follow both
+/// The "Death transition" setting is read once per death: Default and Follow both
 /// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
 /// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
-/// Zoom (§5.3) hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
+/// Zoom hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
 /// fits the body from the top of the head to the knees (to the feet on a shot that asks for it); on a close it also
-/// turns the view from that eye onto the head-to-knees span. Zoom follow (§5.4) is the same on Follow's pose.
+/// turns the view from that eye onto the head-to-knees span. Zoom follow is the same on Follow's pose.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
 {
@@ -88,10 +88,10 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     private enum State { Idle, Waiting, Running, BlendOut }
 
-    private readonly Configuration config;
+    private readonly IDeathShotSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly BoneTransformService bones;
-    private readonly Func<nint, RagdollController?> ragdollFor;
+    private readonly Func<nint, Ragdoll?> ragdollFor;
     private readonly Simulation.CombatEngine combatEngine;
     /// <summary>Enemy Control's grab holds the player's body now (the plugin's one way of catching it: a corpse being
     /// carried off goes through it too).</summary>
@@ -108,6 +108,9 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     /// <summary>True while a cutscene shot holds the camera (not while it blends out): the death shot waits.</summary>
     public Func<bool>? CutsceneOwnsCamera { get; set; }
+
+    /// <summary>The shot also runs over the user's Active Camera (it then does not ask EnableDeathCamera).</summary>
+    public Func<bool>? AllowOverActiveCamera { get; set; }
 
     // ---- shot state ----
     private State state = State.Idle;
@@ -199,11 +202,11 @@ public sealed unsafe class DeathShotDirector : IDisposable
     private int windowFrames, windowRays, windowRaysMax, skippedFrames;
 
     public DeathShotDirector(
-        Configuration config,
+        IDeathShotSettings config,
         CameraModeCoordinator coordinator,
         Simulation.CombatEngine combatEngine,
         BoneTransformService bones,
-        Func<nint, RagdollController?> ragdollFor,
+        Func<nint, Ragdoll?> ragdollFor,
         Func<bool> bodyGrabbed,
         Func<bool> sceneActive,
         ICondition condition,
@@ -240,8 +243,14 @@ public sealed unsafe class DeathShotDirector : IDisposable
     // Per frame
     // ------------------------------------------------------------------
 
-    private bool DeathCameraEnabled => config.EnableDeathCamera && !config.EnableActiveCamera &&
-        (config.EnableDynamicCamera || config.EnableDuelCamera);
+    private bool OverActiveCamera => config.EnableActiveCamera && AllowOverActiveCamera?.Invoke() == true;
+
+    private bool DeathCameraEnabled => config.EnableActiveCamera ? OverActiveCamera
+        : config.EnableDeathCamera && (config.EnableDynamicCamera || config.EnableDuelCamera);
+
+    /// <summary>The Active Camera makes way now (CameraModeCoordinator.ActiveCameraStepsAside): a shot runs or blends
+    /// out over it. Never in a scene, whose own camera must not be let through by it.</summary>
+    public bool ActiveCameraStepsAside => IsRunning && OverActiveCamera && !sceneActive();
 
     /// <summary>CombatEvents.BeforePlayerDeath: the player's death animation starts now, and with it the ragdoll is
     /// armed (when ragdolls are on). Until then a shot that already runs (the player has been down since the killing
@@ -308,7 +317,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     public void OnSimulationReset() => Stop("simulation reset");
 
     /// <summary>
-    /// Every framework tick (before the coordinator applies): in Directed or Duel, with a simulation running and the player
+    /// Every framework tick (before the coordinator applies): where <see cref="DeathCameraEnabled"/>, with a simulation running and the player
     /// down, the death shot runs; a player back on their feet gets the camera back over 0.3 s; anything else ends it
     /// at once.
     /// </summary>
@@ -458,7 +467,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         // A cutscene shot (or anything else above the death shot) has the camera: wait, and start again from the
         // camera it leaves.
         var above = CutsceneOwnsCamera?.Invoke() == true ? CameraOwner.CutsceneShot : coordinator.CurrentOwner;
-        if (above > CameraOwner.DynamicDeath)
+        // The Active Camera has it until the shot runs, and makes way then.
+        if (above > CameraOwner.DynamicDeath && !(above == CameraOwner.UserActiveCam && OverActiveCamera))
         {
             if (state != State.Waiting)
             {
@@ -744,7 +754,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
         shotTime += Math.Clamp(dt, 0f, 0.1f);
 
         // Zoom / Zoom follow: the eye is Default's / Follow's, the lens is fitted to the head top and the knees (from the bones read this frame;
-        // a knee never read is none, and the lens is then Default's); a close also turns the view onto that span (the look-at; §5.3).
+        // a knee never read is none, and the lens is then Default's); a close also turns the view onto that span (the look-at).
         var lens = o.Fov;
         var lookAt = o.LookAt;
         if (DeathShotTransitions.Zooms(transition))
@@ -826,7 +836,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     /// <summary>The 22 rigid bodies into <see cref="bodyNow"/>. False when one of the seven of the body frame has no
     /// body (the frame then stays on the bones, and is reported as bones); a bone of the rest without a body uses
     /// its bone.</summary>
-    private bool ReadBodies(RagdollController? ragdoll)
+    private bool ReadBodies(Ragdoll? ragdoll)
     {
         if (ragdoll is not { IsActive: true }) return false;
         for (var i = 0; i < Bones.Length; i++)

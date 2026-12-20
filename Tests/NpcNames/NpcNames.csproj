@@ -1,12 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
   <ItemGroup>
-    <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" Link="Production/BattleNpcNameResolver.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/BattleNpcNameResolver.cs" Link="Production/BattleNpcNameResolver.cs" />
     <!-- Battle rosters: every listed appearance must have its name pair in the bundled links. -->
-    <Compile Include="../../CombatSimulator/QuestBattleFlow.cs" Link="Production/QuestBattleFlow.cs" />
-    <Compile Include="../../CombatSimulator/QuestBattleCatalog.cs" Link="Production/QuestBattleCatalog.cs" />
-    <Compile Include="../../CombatSimulator/QuestMapAnchors.cs" Link="Production/QuestMapAnchors.cs" />
-    <Compile Include="../../CombatSimulator/DutyBattle.cs" Link="Production/DutyBattle.cs" />
+    <Compile Include="../../CombatSimulator/Battles/QuestBattleFlow.cs" Link="Production/QuestBattleFlow.cs" />
+    <Compile Include="../../CombatSimulator/Battles/QuestBattleCatalog.cs" Link="Production/QuestBattleCatalog.cs" />
+    <Compile Include="../../CombatSimulator/Battles/QuestMapAnchors.cs" Link="Production/QuestMapAnchors.cs" />
+    <Compile Include="../../CombatSimulator/Battles/DutyBattle.cs" Link="Production/DutyBattle.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
   </ItemGroup>
 </Project>

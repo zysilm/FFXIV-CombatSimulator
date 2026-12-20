@@ -9,18 +9,18 @@ using static CombatSimulator.Camera.DeathShots.DeathShotMath;
 namespace CombatSimulator.Camera.DeathShots;
 
 /// <summary>
-/// The death transition <see cref="DeathShotTransition.Zoom"/> (docs/DEATH_SHOTS.md §5.3): Default's camera with the
+/// The death transition <see cref="DeathShotTransition.Zoom"/>: Default's camera with the
 /// lens changed so the body from the top of the head to the knees fills the picture's safe frame (a shot whose recipe
 /// asks for <see cref="ZoomSpan.HeadToFeet"/>: the head top to the feet into the shot's own safe frame; "the knees"
 /// below then reads as the feet). A body that is far or small is zoomed in on (a narrower lens); one that overfills the
 /// picture gets a wider lens, but never much wider than Default's own. Game-free: it reads the solver's output and
-/// the bones, and hands back a vertical FoV and a look-at point. <see cref="DeathShotTransition.ZoomFollow"/> (§5.4) is
+/// the bones, and hands back a vertical FoV and a look-at point. <see cref="DeathShotTransition.ZoomFollow"/> is
 /// this same lens fed Follow's output instead of Default's: below, "Default" reads as whichever camera it is fed.
 ///
 /// The eye is always Default's. A whole-body shot (<see cref="ZoomSpan.HeadToFeet"/>, and the framings of a held body)
 /// keeps Default's look-at as well and zooms about the view axis. The closes (<see cref="Aims"/>: the whole body's
 /// distance, the zoom fitted to the head top and the knees) also turn the view, from the eye, toward the head-to-knees
-/// span (§5.3, 2026-12-09): Default aims at the whole body's middle (about the hips), so seen from the side the head
+/// span: Default aims at the whole body's middle (about the hips), so seen from the side the head
 /// stands about twice as far from the view axis as the knees and a zoom about that axis stops at nearly the whole body.
 /// Turned onto the span, the head top and the knees fill the safe frame from any side. A shot placed by the body's
 /// lowest point (<see cref="ShotAnchor.Lowest"/>, Ground line close) keeps its composition: the span's lowest point

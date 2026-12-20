@@ -156,7 +156,7 @@ void Expect(string what, ulong packed, uint job, NpcAttackStyle style)
 }
 var merlwyb = game.GetExcelSheet<BNpcBase>()!.GetRow(14489).NpcEquip.Value.ModelMainHand;
 Console.WriteLine();
-// 13xx (Merlwyb, Rhoswen, pirates: guns) holds no player item; set by hand to machinist (user decision 2026-12-18).
+// 13xx (Merlwyb, Rhoswen, pirates: guns) holds no player item; set by hand to machinist.
 Expect("Merlwyb (BNpcBase 14489)", merlwyb, 31, NpcAttackStyle.Ranged);
 Expect("Krile's brush 2903", 2903, 42, NpcAttackStyle.Magic);
 Expect("Lyse's fists 1604", 1604, 20, NpcAttackStyle.Auto);

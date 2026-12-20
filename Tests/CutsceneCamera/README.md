@@ -23,8 +23,7 @@ rule: byte arrays and a file-loader delegate only), and are compiled into this t
 (C004 + rig evaluation), `Eid.cs` (bind points), `CutsceneSequence.cs` (default sequence: unconditional tracks, last
 track wins), plus the shot list, loader, playback, anchoring, roles and view-matrix code. This folder keeps the research:
 `Bind.cs` (actor placements, attach mapping test), `Sequence.cs` (sequence statistics), `Curate.cs` (the curated list),
-`Digest.cs` / `Verify.cs` (the checks above). Research findings: `docs/PROJECT_LOG.md`; the curated list and its
-playback: `docs/CUTSCENE_SHOTS.md`.
+`Digest.cs` / `Verify.cs` (the checks above).
 
 ## Curated follow shots (`-- curate`)
 

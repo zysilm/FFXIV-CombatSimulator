@@ -1,10 +1,13 @@
 # Ragdoll joint model: frames and range of motion
 
-How the ragdoll decides where a joint's limits sit, and what is still open. This replaces the old
-"D → B → C → A" overhaul plan (deleted from the repository root in 0d9a587); what became of that plan is in §5.
+How the ragdoll decides where a joint's limits sit, and what is still open.
 
-The code is in the AdvancedRagdoll library (`Ragdoll.Joints.cs`, `Ragdoll.RigBuild.cs`); the numbers are in
-`CombatSimulator/Animation/FfxivHumanoidProfile.cs` (`BoneDefinitions`, `RangeOfMotion`, `HingeFrameTargets`).
+The code is in the [AdvancedRagdoll](https://github.com/zysilm/AdvancedRagdoll) library
+(`src/AdvancedRagdoll/Ragdoll/Ragdoll.Joints.cs` and `Ragdoll.RigBuild.cs`); the numbers are in this repository, in
+`CombatSimulator/GameData/FfxivHumanoidProfile.cs` (`BoneDefinitions`, `RangeOfMotion`, `HingeFrameTargets`). Tests
+named `tests/...` are the library's, `Tests/...` the plugin's. Of the commits the measurements name, `0e2340a` (elbows
+given hinge frames from the reference pose, and a heavier clavicle) and `88a937c` are the plugin's, `138cde8` and
+`d370736` the library's.
 
 ## 1. The problem this solves
 
@@ -54,7 +57,7 @@ Limits built from the frame, when the option is on:
 measured against the hand-off pose when it is built, and a limit the pose is already past is opened on that side
 only, by the overshoot plus 0.05 rad (`ContainStart`, `ContainStartTwist`). So turning the option on never
 produces a first-step correction. The twist measured for this (`MeasureTwist`) is the same measurement BEPU's
-`TwistLimit` makes; `tests/JointFrames` in the library checks that against the solver, sign included.
+`TwistLimit` makes; `tests/JointFrames` checks that against the solver, sign included.
 
 One line per activation reports it:
 `[Ragdoll Init] Joint frames: N from the reference pose, M from the skeleton root; anatomical range of motion on/off; K limit(s) opened to hold the start pose, most X deg (<limit>)`.
@@ -118,8 +121,8 @@ Under 6 degrees the bend plane is noise; from 10 degrees the two axes agree with
 is not twisted, so turning between 6 and 15 degrees changes nothing for those and frees the twisted ones.
 
 **The elbow has no passive rest.** Knees and elbows both used to carry a servo about the hinge axis that pulls
-the joint straight (`AddAnatomicalHingeRestBias`: target 0, 10 Hz, torque budget 200; in the plugin since June,
-always on since the option was removed in 88a937c). On a knee that is wanted and stays. On an elbow the budget is
+the joint straight (`AddAnatomicalHingeRestBias`: target 0, 10 Hz, torque budget 200; always on
+since its option was removed in 88a937c). On a knee that is wanted and stays. On an elbow the budget is
 far above the forearm's own weight, so the arm was one rod: an elbow handed over bent was straight a third of a
 second after physics started and stayed straight while the body was carried or swung. While the hyperextension
 wall was misplaced (0e2340a) the wall hid the servo and the elbow sat at the hand-off bend minus 18 degrees; with
@@ -131,7 +134,7 @@ changed with it (every scenario has two elbows; the weapon-drop goldens, which h
 
 ## 3. What was measured
 
-Offline, `Tests/RagdollReplay --what-if limp`, 8 s, 9 player recordings (2 more are skipped: private modules),
+Offline, `Tests/RagdollReplay --what-if limp`, 8 s, 9 player recordings,
 started at 100 % of the death animation (lying), 50 % (falling) and 0 % (standing). "Today" is the option off on
 the arm fixes of 0e2340a (elbow hinge frames, clavicle mass) with library 0.1.0-beta.7; "old" is the same build
 with the option on; "new" is this change (library 0.1.0-beta.8) with the option on. Median / maximum over the
@@ -271,14 +274,13 @@ after; swung, elbows that stayed at 8 degrees or less 13 / 23 before, 13 / 34 af
 
 ## 4. Status and what is open
 
-- **The option stays off by default.** The numbers above are mixed, and the last in-game verdict on this option
-  (2026-07-04: "knees fold forward, bending too large") was about how it looks, which these metrics have not
-  predicted well before. It needs an in-game look first. The option is not in the UI; `RagdollAnatomicalRom` in
+- **The option stays off by default.** The numbers above are mixed, and in the game an earlier version of
+  this option looked wrong (knees folding forward, bending too far). These metrics have not predicted looks well
+  before, so it needs an in-game look first. The option is not in the UI; `RagdollAnatomicalRom` in
   the plugin configuration turns it on.
-- The elbow's passive rest servo is gone (library 0.1.0-beta.8, local pack); the knee's stays. To be looked at in
-  the game: a carried body's forearms swing; a lying body's elbows keep the bend they fell with.
-- Elbow axis from the hand-off bend plane: implemented in 0.1.0-beta.8, pending in-game verification (grab a body
-  whose forearm is pronated; the forearm must swing and straighten).
+- The elbow's passive rest servo is gone and its axis comes from the hand-off bend plane (both since library
+  0.1.0-beta.8); the knee's servo stays. What to look for in the game: a carried body's forearms swing and straighten,
+  also when the forearm is pronated; a lying body's elbows keep the bend they fell with.
 - The late-spike counts move by a few runs in either direction between builds. The runs involved are ones that
   are already thrashing at the 14 rad/s cap in both builds; this is an open stability item of its own, not an
   elbow item.
@@ -290,11 +292,11 @@ after; swung, elbows that stayed at 8 degrees or less 13 / 23 before, 13 / 34 af
   4. The shoulder's bounding cone is centred on the frame's "down", which follows the chest, not the clavicle.
      The per-direction caps do the real work; the cone is only a backstop.
 
-## 5. What became of the old plan
+## 5. What became of the earlier approaches
 
-| Old tier | What it was | Now |
+| Approach | What it was | Now |
 |---|---|---|
-| D — data | per-joint anatomical ranges in the profile | Kept, trimmed. The clavicle entry was a copy of the shoulder's ranges (±90 degrees of twist for a clavicle) and is gone; the spine and neck entries were direction-less cones wider than the bones' own cones and are gone; the two knee hinges' fold caps summed to 160 degrees against the table's own stated 135–145 and are now 50 + 85. |
-| B — hinge axes | knee axis from the pose, not from a guess | Superseded: knee axes come from the reference pose (`HingeFrameTargets`), always on. The pose-derived fallback remains for hinges without an entry and now reads the joint frame. |
-| C — range of motion | directional caps, kneecap caps, axial ranges, a signed hinge flexion limit | Directional and kneecap caps and axial ranges are kept, on the joint frames of §2 instead of facing yaw and world up. The signed hinge flexion limit is deleted: it duplicated the knee's always-on signed limit with the opposite sign convention. |
-| A — articulation | replace the maximal-coordinate rig with an articulated one | Never started and not planned. Nothing measured here points at the solver formulation. |
+| Data | per-joint anatomical ranges in the profile | Kept, trimmed. The clavicle entry was a copy of the shoulder's ranges (±90 degrees of twist for a clavicle) and is gone; the spine and neck entries were direction-less cones wider than the bones' own cones and are gone; the two knee hinges' fold caps summed to 160 degrees against the table's own stated 135–145 and are now 50 + 85. |
+| Hinge axes | knee axis from the pose, not from a guess | Superseded: knee axes come from the reference pose (`HingeFrameTargets`), always on. The pose-derived fallback remains for hinges without an entry and now reads the joint frame. |
+| Range of motion | directional caps, kneecap caps, axial ranges, a signed hinge flexion limit | Directional and kneecap caps and axial ranges are kept, on the joint frames of §2 instead of facing yaw and world up. The signed hinge flexion limit is deleted: it duplicated the knee's always-on signed limit with the opposite sign convention. |
+| Articulation | replace the maximal-coordinate rig with an articulated one | Never started and not planned. Nothing measured here points at the solver formulation. |

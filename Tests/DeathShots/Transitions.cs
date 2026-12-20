@@ -6,7 +6,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// The death transition (docs/DEATH_SHOTS.md §5.2): Default against Follow, on synthetic fast falls and over the
+/// The death transition: Default against Follow, on synthetic fast falls and over the
 /// recorded deaths, from a near (2.2 m) and a far (5 m) start camera. Per variant: how far the look-at point and the
 /// eye trail where the shot wants them while the body falls (mean, p90, most; and as a time lag), how much of the body
 /// (head, hips, all of it) is in the picture, how fast and how sharply the eye and the look-at move, the cuts, and how

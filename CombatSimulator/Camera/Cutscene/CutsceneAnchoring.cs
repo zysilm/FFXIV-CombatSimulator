@@ -33,7 +33,7 @@ public sealed class CutsceneActor
 }
 
 /// <summary>
-/// Attach slots resolved on our actors (docs/CUTSCENE_SHOTS.md): the bind point's world frame is a translation to the
+/// Attach slots resolved on our actors: the bind point's world frame is a translation to the
 /// point and the actor's facing (offsets in the actor's own frame), as the curated list was measured.
 /// <list type="bullet">
 /// <item>Bone points (head 1/26/27, chest 28, belly 18, weapons 77/78, ...): the live bone (the ragdoll body when the

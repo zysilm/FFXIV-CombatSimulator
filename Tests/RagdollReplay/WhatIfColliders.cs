@@ -16,7 +16,7 @@ using CombatSimulator.Animation.Hosting;
 
 namespace RagdollReplay;
 
-// --what-if ... --colliders [--board <recording>] [--sqpack <dir>] [--mesh on|off] (docs/MESH_COLLIDERS.md §4.3)
+// --what-if ... --colliders [--board <recording>] [--sqpack <dir>] [--mesh on|off]
 //
 // The other characters of the recording, restored: the characters the controller was given as colliders (ActorList
 // records), each posed every frame as the recording read it (its ColliderBuild / ColliderFrame skeleton poses); with
@@ -283,7 +283,7 @@ internal sealed class RestoredColliders(RecordedColliders recorded) : IHostColli
 }
 
 /// <summary>
-/// What a run with restored colliders did to the target against the board's character (docs/MESH_COLLIDERS.md §4.3),
+/// What a run with restored colliders did to the target against the board's character,
 /// from the recording the run wrote: the pelvis over time, the largest body speed, and how deep body centres went into
 /// the character's model as drawn (the offline model skinned to its written pose, every sixth frame).
 /// </summary>

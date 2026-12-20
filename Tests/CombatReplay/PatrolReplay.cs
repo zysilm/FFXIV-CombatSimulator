@@ -9,8 +9,8 @@ using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game.Character;
 
 /// <summary>
-/// Patrol and Enemy Control after a lost fight (2026-11-15, the user's report: "with Patrol on nobody patrols,
-/// all stand still"; "Enemy Control and Patrol conflict"). The real <see cref="NpcAiController"/> in the flat
+/// Patrol and Enemy Control after a lost fight: with Patrol on, nobody patrolled and all stood still, and Enemy
+/// Control and Patrol got in each other's way. The real <see cref="NpcAiController"/> in the flat
 /// world (LoopReplay.cs): the player dead, no allies, a squad of patrolling sentries close together. One case
 /// per thing that used to stop everyone's patrol:
 /// <list type="bullet">
@@ -40,7 +40,7 @@ static unsafe class PatrolReplay
         yield return Run("controlled-killer", controlledKiller: true, forcedEngage: false);
         yield return Run("forced-engage", controlledKiller: false, forcedEngage: true);
         yield return Run("controlled-killer+forced-engage", controlledKiller: true, forcedEngage: true);
-        // Review 2026-11-15: the player was off the mesh when it was built (the crowd cannot tell what is reachable):
+        // The player was off the mesh when it was built (the crowd cannot tell what is reachable):
         // the sentries still patrol (any walkable floor about the post).
         yield return Run("no-player-piece", controlledKiller: true, forcedEngage: false, canJudgeReach: false);
         yield return RunSharedPost();
@@ -69,7 +69,7 @@ static unsafe class PatrolReplay
     {
         var log = new LoopLog();
         var world = new FlatWorld(log) { CanJudgeReach = canJudgeReach };
-        // Party mode on (the user's setting); "Idle until engaged" on unless the case forces engaging.
+        // Party mode on; "Idle until engaged" on unless the case forces engaging.
         var settings = new Settings { SensePartyMembers = false, EnableCombatCompanions = true, TacticsRespectEngage = !forcedEngage };
         var engine = new FakeEngine(world, log, new RuleSettings(WarFallenRule.StayDown, false));
         var attacks = new FakeAttacks(engine, new DamageCalculator(new Random(4)) { PlayerMaxHp = () => 60000f }, log);
@@ -232,7 +232,7 @@ static unsafe class PatrolReplay
     }
 
     /// <summary>
-    /// Review 2026-11-15: five sentries that hold their post (no patrol) whose posts all came out at one spot (behind
+    /// Five sentries that hold their post (no patrol) whose posts all came out at one spot (behind
     /// one wall): the posts are spread PostSpacing apart, each walks to its own and stands still there.
     /// </summary>
     private static CaseResult RunSharedPost()
@@ -284,7 +284,7 @@ static unsafe class PatrolReplay
     }
 
     /// <summary>
-    /// Review 2026-11-15: auto-engage fires while an enemy is held (Enemy Control / a director): it joins the fight
+    /// Auto-engage fires while an enemy is held (Enemy Control / a director): it joins the fight
     /// once it is let go, instead of standing idle for the rest of the battle.
     /// </summary>
     private static CaseResult RunMissedAutoEngage()

@@ -1,0 +1,19 @@
+{
+  "layers": [
+    { "name": "entry",      "modules": ["App"] },
+    { "name": "interface",  "modules": ["Gui"] },
+    { "name": "play",       "modules": ["Actors", "Battles"] },
+    { "name": "features",   "modules": ["Ragdoll", "Body", "Animation", "Camera", "Effects", "Voice"] },
+    { "name": "foundation", "modules": ["Combat", "GameData"] },
+    { "name": "base",       "modules": ["Core"] }
+  ],
+  "allowed": [
+    { "from": "^Gui/MainWindow[^/]*\\.cs$", "type": "Configuration",
+      "why": "the main window is the settings editor: about 250 settings read and written; a view would repeat the whole object" }
+  ],
+  "rules": [
+    ["^(App|Gui|Actors|Battles|Ragdoll|Body|Animation|Camera|Effects|Voice|Combat|GameData|Core)/", "$FOLDER"],
+    ["^Dev/DevExperimentalStub\\.cs$", "App"],
+    ["^(Plugin|AdvancedRagdollUsings)\\.cs$", "App"]
+  ]
+}

@@ -18,4 +18,4 @@ in the chain, stable and spread assignment, fx and small-persona lines never pic
 per-line fallback without data or for de/fr). It prints the per-band coverage table.
 
 These offline tests do not certify native playback, volume routing, 3D positioning or what any
-sound entry actually sounds like; see docs/acceptance/voice.md for the in-game checklist.
+sound entry actually sounds like; those are checked by ear in the game.

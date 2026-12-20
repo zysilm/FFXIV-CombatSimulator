@@ -1,0 +1,1451 @@
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Linq;
+using System.Numerics;
+using System.Text;
+using System.Threading.Tasks;
+using CombatSimulator.Animation;
+using CombatSimulator.Battle.Rules;
+using CombatSimulator.Combat;
+using CombatSimulator.Integration;
+using CombatSimulator.Npcs;
+using CombatSimulator.Safety;
+using CombatSimulator.Simulation;
+using Dalamud.Game.ClientState.Objects.SubKinds;
+using Dalamud.Game.ClientState.Objects.Types;
+using Dalamud.Plugin.Services;
+using FFXIVClientStructs.FFXIV.Client.Game.Character;
+using FFXIVClientStructs.FFXIV.Client.Game.Object;
+
+namespace CombatSimulator.Companions;
+
+/// <summary>
+/// The allies' controller: the one combatant controller (<see cref="CombatantController{TSelf}"/>) for the
+/// ally side, ticked before the crowd step and also out of combat. What stays here is the allies' own:
+/// spawning and cloning, the command anchor and formation,
+/// captives, the battle rules' takeovers (rescue, prayer, the guard's leash), where to go without a target,
+/// their death (in their own next turn), the DPS tally, and for now both sides' target draws.
+/// </summary>
+public unsafe partial class CombatCompanionManager : CombatantController<CombatCompanion>
+{
+    private readonly IObjectTable objectTable;
+    private readonly IClientState clientState;
+
+    // The allies' list is the roster's (who is on the field); this controller adds, removes and orders them.
+    private readonly CombatRoster roster;
+    private readonly List<CombatCompanion> companions;
+    private readonly List<PendingSpawn> pendingSpawns = new();
+    private readonly ConcurrentQueue<CompanionSpawnSource> spawnQueue = new();
+    private readonly HashSet<int> allocatedIndices = new();
+    // Who fights whom: threat tables, draw states and the enemies' current targets (both sides).
+    private readonly TargetingService targeting;
+    private uint nextEntityId = 0xF1000001;
+
+
+    // Floor for plugin-synthesised entity IDs. Spawned virtual enemies start at
+    // 0xF0000001 and companion clones at 0xF1000001; no real player's EntityId
+    // falls in this range. Used to keep our own spawned actors out of the
+    // "sense visible players" scan (otherwise a humanoid enemy that ends up as a
+    // Pc, or an existing companion clone, would be re-cloned into the party).
+    private const uint SimulatedEntityIdFloor = 0xF0000000;
+
+    private uint selectedFocusTargetId;
+    private uint lastFocusTargetId;
+    private float senseTimer;
+    private bool combatAnchorActive;
+    private Vector3 combatAnchorPosition;
+    private float combatAnchorRotation;
+
+    /// <summary>Hard cap on simultaneous companions. The game's object table runs
+    /// out of slots before this in practice, which is handled gracefully at spawn.</summary>
+    public const int MaxCompanionCap = 50;
+
+    private const int MaxPendingFrames = 120;
+    private const float FollowDistance = 3.0f;
+    private const float FollowStopDistance = 0.6f;
+    private const float CombatAnchorRelocateDistance = 10.0f;
+    private const float SenseInterval = 1.0f;
+    private const float TargetSelectInterval = 0.25f;
+    private const float ReachabilityRecoveryDistance = 0.75f;
+    private static readonly DrawDataContainer.EquipmentSlot[] AppearanceEquipmentSlots =
+    {
+        DrawDataContainer.EquipmentSlot.Head,
+        DrawDataContainer.EquipmentSlot.Body,
+        DrawDataContainer.EquipmentSlot.Hands,
+        DrawDataContainer.EquipmentSlot.Legs,
+        DrawDataContainer.EquipmentSlot.Feet,
+        DrawDataContainer.EquipmentSlot.Ears,
+        DrawDataContainer.EquipmentSlot.Neck,
+        DrawDataContainer.EquipmentSlot.Wrists,
+        DrawDataContainer.EquipmentSlot.RFinger,
+        DrawDataContainer.EquipmentSlot.LFinger,
+    };
+
+    public IReadOnlyList<CombatCompanion> Companions => companions;
+
+    /// <summary>Where the living party stands: the player and every living companion.</summary>
+    public void CollectPartyPositions(List<Vector3> into)
+    {
+        var player = world.LocalPlayer;
+        if (player != null && combatEngine.State.PlayerState.IsAlive)
+            into.Add(player.Position);
+        if (!config.EnableCombatCompanions)
+            return;
+        foreach (var companion in companions)
+            if (companion.IsSpawned && companion.State.IsAlive && companion.BattleChara != null)
+                into.Add(world.PositionOf(companion));
+    }
+    public Func<bool>? SuspendCombat { get; set; }
+    public int PendingCount => pendingSpawns.Count + spawnQueue.Count;
+    public bool HasLivingCompanions => roster.HasLivingAllies;
+
+    // What the allies' side reports (slots of the engine's CombatEvents; these names read and
+    // write the same slots).
+    public Action<CombatCompanion>? OnCompanionSpawnComplete { get => combatEngine.Events.AllySpawned; set => combatEngine.Events.AllySpawned = value; }
+    public Action<nint>? OnCompanionDeathRagdoll { get => combatEngine.Events.AllyDied; set => combatEngine.Events.AllyDied = value; }
+    public Action<string>? OnSpawnError { get => combatEngine.Events.AllySpawnError; set => combatEngine.Events.AllySpawnError = value; }
+
+    /// <summary>False while a client-side safety barrier is down (Safety/SafetyBarriers.cs): no ally is created
+    /// then. Null (before the barriers exist, and offline) allows.</summary>
+    public Func<bool>? SpawnAllowed { get; set; }
+    private bool spawnRefusalReported;
+    // Whether a player seen nearby is one of the selected enemies (then it is not cloned into the party).
+    private readonly Func<uint, bool> isSourceEnemy;
+    // The bodies on the ground: where the lord's and a fallen friend's lie, and the corpse surface underfoot.
+    private readonly ICorpseQuery corpses;
+
+    /// <summary>
+    /// The manager over its seams (the plugin's constructor is in CombatCompanionManager.Game.cs). The
+    /// roster (whose allies' list this manager keeps), who fights whom, and the battle's rule parts are
+    /// built before the engine, which is given them too; the rule parts get their context here, the
+    /// allies being this manager. The bodies on the ground and whether a player is a selected enemy are
+    /// asked of <paramref name="corpses"/> and <paramref name="isSourceEnemy"/>.
+    /// </summary>
+    public CombatCompanionManager(
+        IObjectTable objectTable,
+        IClientState clientState,
+        ICombatAiSettings config,
+        ICombatLoopEngine combatEngine,
+        CombatRoster roster,
+        TargetingService targeting,
+        BattleRuleSet ruleParts,
+        ICorpseQuery corpses,
+        Func<uint, bool> isSourceEnemy,
+        ICombatWorld world,
+        IAttackSink attackSink,
+        IPluginLog log)
+        : base(combatEngine, world, attackSink, config, log)
+    {
+        this.objectTable = objectTable;
+        this.clientState = clientState;
+        this.roster = roster;
+        companions = roster.AllyList;
+        this.targeting = targeting;
+        this.corpses = corpses;
+        this.isSourceEnemy = isSourceEnemy;
+        stepSink = new AllyStepSink(this);
+        ruleParts.Bind(new BattleContext(combatEngine.Rules, combatEngine, world, new RuleAllies(this)));
+        this.ruleParts = ruleParts;
+    }
+
+    /// <summary>
+    /// Take over a creature the NPC spawner made as an ally (any model, not only a humanoid): from
+    /// here on it is a companion like the cloned ones, fighting with its own kit and with the HP
+    /// its strength and level gave it. The actor and its slot become this manager's.
+    /// </summary>
+    public bool AdoptNpc(SimulatedNpc npc, NpcSpawnRequest request)
+    {
+        if (npc.BattleChara == null)
+            return false;
+
+        var obj = (GameObject*)npc.BattleChara;
+        if (companions.Count + PendingCount >= MaxCompanionCap)
+        {
+            var clientObjMgr = ClientObjectManager.Instance();
+            if (clientObjMgr != null && npc.ObjectIndex >= 0)
+            {
+                obj->DisableDraw();
+                clientObjMgr->DeleteObjectByIndex((ushort)npc.ObjectIndex, 0);
+            }
+            OnSpawnError?.Invoke($"Cannot add {npc.Name}: the party is full ({MaxCompanionCap}).");
+            return false;
+        }
+
+        var entityId = nextEntityId++;
+        world.SetEntityId(npc, entityId);
+        allocatedIndices.Add(npc.ObjectIndex);
+
+        // A Normal ally at the player's level is about as tough as the player; its strength scales its
+        // HP as it does an enemy's. Its hits are everyone's: the same skill does the same damage.
+        combatEngine.EnsurePlayerInitialized();
+        var playerHp = Math.Max(1, combatEngine.State.PlayerState.MaxHp);
+        var state = npc.State;
+        var scale = CombatBudgetModel.SecondsToKill(state.Tier) / CombatBudgetModel.SecondsToKill(EnemyTier.Normal)
+                    * MathF.Max(0.0001f, state.LevelFactor);
+        state.EntityId = entityId;
+        state.IsPlayer = false;
+        state.IsCompanion = true;
+        state.MaxHp = (int)Math.Clamp(playerHp * (double)scale, 1, int.MaxValue);
+        state.CurrentHp = state.MaxHp;
+
+        var companion = new CombatCompanion
+        {
+            SimulatedEntityId = entityId,
+            ObjectIndex = npc.ObjectIndex,
+            SourceEntityId = 0,
+            Name = npc.Name,
+            BattleChara = npc.BattleChara,
+            GameObjectRef = npc.GameObjectRef,
+            SpawnPosition = npc.SpawnPosition,
+            Behavior = npc.Behavior,
+            IsRanged = npc.IsRanged,
+            IsSpawned = true,
+            AutoAttackTimer = RandomSource.NextSingle() * MathF.Max(0.1f, npc.Behavior.AutoAttackDelay),
+            State = state,
+            IsCatalogNpc = true,
+            CatalogRequest = request,
+        };
+        foreach (var skill in companion.Behavior.Skills)
+            skill.CooldownRemaining = RandomSource.NextSingle() * skill.Cooldown;
+
+        companions.Add(companion);
+        combatEngine.RegisterCompanionEntity(companion);
+        log.Info($"Ally '{companion.Name}' joined the party at index {companion.ObjectIndex}, entityId={entityId:X}.");
+        return true;
+    }
+
+    /// <summary>Remove one companion from the world.</summary>
+    public void DespawnCompanion(CombatCompanion companion)
+    {
+        if (!companions.Contains(companion))
+            return;
+        Despawn(companion);
+    }
+
+    public int SpawnFromVisiblePlayers(int maxToQueue = int.MaxValue)
+    {
+        if (!config.EnableCombatCompanions)
+            return 0;
+
+        var max = Math.Clamp(config.CombatCompanionMaxCount, 0, MaxCompanionCap);
+        var availableSlots = Math.Max(0, max - companions.Count - PendingCount);
+        availableSlots = Math.Min(availableSlots, Math.Max(0, maxToQueue));
+        if (availableSlots == 0)
+            return 0;
+
+        var queued = 0;
+        var seenSources = BuildSeenSourceSet();
+        foreach (var obj in objectTable)
+        {
+            if (queued >= availableSlots)
+                break;
+            if (obj is not IPlayerCharacter player)
+                continue;
+            if (objectTable.LocalPlayer != null && player.EntityId == objectTable.LocalPlayer.EntityId)
+                continue;
+            if (player.EntityId >= SimulatedEntityIdFloor)
+                continue;
+            if (player.Address == nint.Zero)
+                continue;
+            if (isSourceEnemy(player.EntityId))
+                continue;
+            if (ShouldLeaveVisiblePlayerForEnemySide(player.EntityId))
+                continue;
+            if (!seenSources.Add(player.EntityId))
+                continue;
+
+            spawnQueue.Enqueue(CompanionSpawnSource.FromObject(player));
+            queued++;
+        }
+
+        return queued;
+    }
+
+    public int SpawnSelfCharacters(int count, bool randomizeAppearance, bool ignoreConfiguredMax = false)
+    {
+        if (!config.EnableCombatCompanions)
+            return 0;
+
+        var max = ignoreConfiguredMax
+            ? MaxCompanionCap
+            : Math.Clamp(config.CombatCompanionMaxCount, 0, MaxCompanionCap);
+        var availableSlots = Math.Max(0, max - companions.Count - PendingCount);
+        var toQueue = Math.Min(Math.Max(0, count), availableSlots);
+        var queued = 0;
+        for (var i = 0; i < toQueue; i++)
+        {
+            if (!SpawnSelfCharacter(randomizeAppearance, ignoreConfiguredMax))
+                break;
+            queued++;
+        }
+        return queued;
+    }
+
+    public bool SpawnSelfCharacter(bool randomizeAppearance = false, bool ignoreConfiguredMax = false)
+    {
+        if (!config.EnableCombatCompanions)
+            return false;
+
+        var max = ignoreConfiguredMax
+            ? MaxCompanionCap
+            : Math.Clamp(config.CombatCompanionMaxCount, 0, MaxCompanionCap);
+        if (companions.Count + PendingCount >= max)
+            return false;
+
+        var player = objectTable.LocalPlayer;
+        if (player == null || player.Address == nint.Zero)
+            return false;
+
+        // Intentionally no source-dedupe here: the player can be cloned many times
+        // (each click adds one self-clone) up to the max count / available game slots.
+        spawnQueue.Enqueue(CompanionSpawnSource.FromObject(player, randomizeAppearance));
+        return true;
+    }
+
+
+    public override void Tick(float deltaTime, IReadOnlyList<SimulatedNpc> enemies)
+    {
+        while (spawnQueue.TryDequeue(out var source))
+            ProcessSpawnRequest(source);
+
+        TickPendingSpawns();
+
+        if (!config.EnableCombatCompanions)
+            return;
+
+        TickSensing(deltaTime);
+        targeting.DecayThreat(deltaTime);
+
+        targeting.TrackEnemies(enemies);
+        TickCombatAnchor(enemies);
+        UpdateFocusTarget(enemies);
+
+        var now = combatEngine.State.SimulationTime;
+        var liveCompanions = companions.ToList();
+
+        for (var i = 0; i < liveCompanions.Count; i++)
+        {
+            var companion = liveCompanions[i];
+            TickRecentDps(companion, deltaTime);
+
+            // Target (re)selection is the heavy per-companion work — it scores every enemy,
+            // each with a reachability probe. Throttle it to a few times a second, but
+            // reselect immediately when the companion has no target or its target just
+            // died, otherwise it would briefly retreat before re-engaging.
+            var hasLiveTarget = companion.CurrentTargetId != 0 &&
+                HasLiveEnemy(enemies, companion.CurrentTargetId);
+            if (!hasLiveTarget || now >= companion.NextTargetSelectAt)
+            {
+                AssignCompanionTarget(companion, enemies);
+                // Stagger by entity id so companions don't all look on the same frame.
+                companion.NextTargetSelectAt = now + TargetSelectInterval + (companion.SimulatedEntityId % 8) * 0.02f;
+            }
+        }
+
+        foreach (var enemy in enemies)
+        {
+            if (!enemy.IsSpawned || !enemy.State.IsAlive)
+                continue;
+            // A sentry that has not noticed the party presses on nobody.
+            if (enemy.IsSentry && enemy.AiState == CombatantAiState.Idle)
+                continue;
+            SelectEnemyTargetInternal(enemy);
+        }
+
+        // The battle's rules (Spring and Autumn rescues; the lord's fall, the one praying over the body).
+        ruleParts.Context.Enemies = enemies;
+        ruleParts.TickBeforeAllies(deltaTime);
+        for (var i = 0; i < liveCompanions.Count; i++)
+            TickCompanion(liveCompanions[i], deltaTime, enemies, i, liveCompanions.Count);
+
+        targeting.TickPlayerRecentDps(deltaTime);
+        ReportActivity(enemies);
+        ReportTargetSwitches(enemies);
+    }
+
+    public void RegisterDamage(uint companionEntityId, int damage)
+    {
+        var companion = companions.FirstOrDefault(c => c.SimulatedEntityId == companionEntityId);
+        if (companion == null)
+            return;
+
+        companion.RecentDamage += Math.Max(0, damage);
+        companion.RecentDps = Math.Max(companion.RecentDps, companion.RecentDamage / TargetingService.RecentDpsWindowSeconds);
+    }
+
+    /// <summary>
+    /// The enemy's current target as decided by <see cref="Tick"/>, which scores with the shared
+    /// pressure map. Callers outside that pass (AI, look-at, engine) only read the decision: rescoring
+    /// here without pressure disagreed with Tick and flipped the target every frame. A fresh
+    /// selection happens only when there is no live decision yet (new enemy, target died).
+    /// </summary>
+    public SimulatedEntityState? SelectEnemyTarget(SimulatedNpc enemy)
+    {
+        if (config.EnableCombatCompanions &&
+            targeting.TryGetEnemyTarget(enemy.SimulatedEntityId, out var currentId) &&
+            ResolveTargetState(currentId) is { IsAlive: true } current)
+            return current;
+
+        return SelectEnemyTargetInternal(enemy);
+    }
+
+    private SimulatedEntityState? ResolveTargetState(uint entityId)
+    {
+        var player = combatEngine.State.PlayerState;
+        if (entityId == player.EntityId)
+            return player;
+
+        foreach (var companion in companions)
+        {
+            if (companion.SimulatedEntityId == entityId)
+                return companion.IsSpawned ? companion.State : null;
+        }
+
+        return null;
+    }
+
+    private SimulatedEntityState? SelectEnemyTargetInternal(SimulatedNpc enemy)
+    {
+        if (!config.EnableCombatCompanions)
+            return combatEngine.State.PlayerState.IsAlive ? combatEngine.State.PlayerState : null;
+
+        var livingCompanions = companions
+            .Where(c => c.IsSpawned && c.State.IsAlive)
+            .ToList();
+        var hasLivingCompanions = livingCompanions.Count > 0;
+        if (!hasLivingCompanions)
+            return combatEngine.State.PlayerState.IsAlive ? combatEngine.State.PlayerState : null;
+
+        var candidates = new List<(uint EntityId, SimulatedEntityState State, float Dps)>();
+        if (combatEngine.State.PlayerState.IsAlive)
+            candidates.Add((combatEngine.State.PlayerState.EntityId, combatEngine.State.PlayerState, targeting.PlayerRecentDps));
+
+        foreach (var companion in livingCompanions)
+            candidates.Add((companion.SimulatedEntityId, companion.State, companion.RecentDps));
+
+        candidates.RemoveAll(c => !c.State.IsAlive);
+        if (candidates.Count == 0)
+            return null;
+        // A captive is executed only by an enemy with nobody else left to fight.
+        if (candidates.Exists(c => !c.State.IsCaptive))
+            candidates.RemoveAll(c => c.State.IsCaptive);
+
+        return DrawEnemyTarget(enemy, candidates);
+    }
+
+    private static bool IsRangedStyle(NpcAttackStyle style) => AggroModel.IsRangedStyle(style);
+
+    public CombatCompanion? GetCompanion(uint entityId)
+        => companions.FirstOrDefault(c => c.SimulatedEntityId == entityId);
+
+    public void ForceEnemyTarget(uint enemyId, uint targetId)
+        => targeting.ForceEnemyTarget(enemyId, targetId);
+
+    /// <summary>
+    /// Combat reset while keeping companions: revive + heal each one and clear its
+    /// combat state so it is battle-ready again, without despawning/re-cloning.
+    /// </summary>
+    public void ResetForCombatReset()
+    {
+        targeting.Reset();
+        selectedFocusTargetId = 0;
+        lastFocusTargetId = 0;
+
+        ruleParts.Reset();
+        foreach (var companion in companions)
+        {
+            companion.State.CurrentHp = companion.State.MaxHp;
+            companion.State.CurrentMp = companion.State.MaxMp;
+            companion.State.IsCaptive = false;
+            companion.State.Executed = false;
+            companion.State.IncomingDamageScale = 1f;
+            companion.State.AnimationLock = 0;
+            companion.DeathAnimationPlayed = false;
+            companion.CaptiveEmotePlayed = false;
+            companion.EquipmentVariantApplied = false;
+            companion.AutoAttackTimer = 0;
+            ClearCompanionTargetState(companion);
+            companion.RecentDamage = 0;
+            companion.RecentDps = 0;
+
+            if (companion.BattleChara == null)
+                continue;
+
+            try
+            {
+                world.ResetDeathAnimation(companion);
+                RestoreCompanionEquipment(companion);
+                world.SetNormalMode(companion);
+            }
+            catch (Exception ex)
+            {
+                log.Warning(ex, $"Failed to revive companion '{companion.Name}' on reset.");
+            }
+        }
+    }
+
+    public void DespawnAll()
+    {
+        while (spawnQueue.TryDequeue(out _)) { }
+
+        var clientObjMgr = ClientObjectManager.Instance();
+        foreach (var pending in pendingSpawns)
+        {
+            if (clientObjMgr != null && pending.Companion.ObjectIndex >= 0)
+                clientObjMgr->DeleteObjectByIndex((ushort)pending.Companion.ObjectIndex, 0);
+        }
+        pendingSpawns.Clear();
+
+        foreach (var companion in companions.ToList())
+            Despawn(companion);
+
+        allocatedIndices.Clear();
+        ruleParts.AlliesDismissed();
+        targeting.Reset();
+        selectedFocusTargetId = 0;
+        lastFocusTargetId = 0;
+        combatAnchorActive = false;
+    }
+
+    private void TickSensing(float deltaTime)
+    {
+        if (!config.SensePartyMembers)
+            return;
+        // Only sense/auto-clone party members during an active battle. Otherwise
+        // companions would keep spawning while idle in the world or after Stop.
+        if (!combatEngine.IsActive)
+            return;
+
+        senseTimer = Math.Max(0, senseTimer - deltaTime);
+        if (senseTimer > 0)
+            return;
+
+        senseTimer = SenseInterval;
+        FillFromVisibleSources();
+    }
+
+    private int FillFromVisibleSources()
+    {
+        var max = Math.Clamp(config.CombatCompanionMaxCount, 0, MaxCompanionCap);
+        var availableSlots = Math.Max(0, max - companions.Count - PendingCount);
+        if (availableSlots == 0)
+            return 0;
+
+        var queued = 0;
+        var seenSources = BuildSeenSourceSet();
+
+        foreach (var obj in objectTable)
+        {
+            if (queued >= availableSlots)
+                break;
+            if (obj is not IPlayerCharacter player)
+                continue;
+            if (objectTable.LocalPlayer != null && player.EntityId == objectTable.LocalPlayer.EntityId)
+                continue;
+            if (player.EntityId >= SimulatedEntityIdFloor)
+                continue;
+            if (isSourceEnemy(player.EntityId))
+                continue;
+            if (ShouldLeaveVisiblePlayerForEnemySide(player.EntityId))
+                continue;
+            if (player.Address == nint.Zero || !seenSources.Add(player.EntityId))
+                continue;
+
+            spawnQueue.Enqueue(CompanionSpawnSource.FromObject(player));
+            queued++;
+        }
+
+        return queued;
+    }
+
+    private HashSet<uint> BuildSeenSourceSet()
+    {
+        var seen = new HashSet<uint>(companions.Select(c => c.SourceEntityId));
+        foreach (var pending in pendingSpawns)
+            seen.Add(pending.Companion.SourceEntityId);
+        foreach (var queued in spawnQueue)
+            seen.Add(queued.EntityId);
+        return seen;
+    }
+
+    public bool HasSourceEntity(uint sourceEntityId) => BuildSeenSourceSet().Contains(sourceEntityId);
+
+    private bool ShouldLeaveVisiblePlayerForEnemySide(uint sourceEntityId)
+    {
+        if (!config.EnableMapPlayerEnemySensing)
+            return false;
+        if (!config.SensePartyMembers)
+            return false;
+
+        return Random.Shared.Next(2) == 0;
+    }
+
+    private void ProcessSpawnRequest(CompanionSpawnSource sourceInfo)
+    {
+        if (SpawnAllowed?.Invoke() == false)
+        {
+            // Reported once until spawning is allowed again (the party-awareness loop retries every cycle).
+            if (!spawnRefusalReported)
+            {
+                spawnRefusalReported = true;
+                log.Warning("Ally spawn refused: a client-side safety barrier is down (Diagnose tab).");
+                OnSpawnError?.Invoke("Not spawned: a client-side safety barrier is down (see the Diagnose tab).");
+            }
+            return;
+        }
+        spawnRefusalReported = false;
+
+        try
+        {
+            if (sourceInfo.Address == nint.Zero)
+                return;
+
+            var source = (Character*)sourceInfo.Address;
+            var sourceRace = ((byte*)&source->DrawData.CustomizeData)[0];
+            if (sourceRace == 0)
+            {
+                OnSpawnError?.Invoke($"Cannot clone {sourceInfo.Name}: source is not a humanoid model.");
+                return;
+            }
+
+            var clientObjMgr = ClientObjectManager.Instance();
+            if (clientObjMgr == null)
+            {
+                OnSpawnError?.Invoke("ClientObjectManager is null. Are you logged in?");
+                return;
+            }
+
+            var hint = Core.ClientActorSlotAllocator.FindFreeAscending(clientObjMgr, 100);
+            if (hint == uint.MaxValue)
+            {
+                OnSpawnError?.Invoke("CreateBattleCharacter failed - no available slot.");
+                return;
+            }
+            var createResult = clientObjMgr->CreateBattleCharacter(hint);
+            if (createResult == 0xFFFFFFFF)
+            {
+                OnSpawnError?.Invoke("CreateBattleCharacter failed - no available slot.");
+                return;
+            }
+
+            var index = (int)createResult;
+            if (index < 0 || index >= Core.ClientActorSlotAllocator.SharedSlotLimit)
+            {
+                if (index >= 0 && index < Core.ClientActorSlotAllocator.TotalSlotCount)
+                    clientObjMgr->DeleteObjectByIndex((ushort)index, 0);
+                OnSpawnError?.Invoke("CreateBattleCharacter returned an actor slot reserved by another system.");
+                return;
+            }
+
+            var obj = clientObjMgr->GetObjectByIndex((ushort)index);
+            if (obj == null)
+            {
+                clientObjMgr->DeleteObjectByIndex((ushort)index, 0);
+                OnSpawnError?.Invoke($"Object null at index {index} after creation.");
+                return;
+            }
+            allocatedIndices.Add(index);
+
+            var chara = (BattleChara*)obj;
+            var character = (Character*)chara;
+
+            obj->ObjectKind = ObjectKind.Pc;
+            obj->SubKind = 0;
+            obj->TargetableStatus = 0;
+            obj->RenderFlags = VisibilityFlags.None;
+
+            var spawnPos = CalculateSpawnPosition(companions.Count + pendingSpawns.Count);
+            spawnPos = SnapToTerrain(spawnPos) ?? spawnPos;
+            obj->Position = spawnPos;
+            obj->Rotation = CalculateSpawnRotation(spawnPos);
+
+            var name = sourceInfo.Name;
+            var nameBytes = Encoding.UTF8.GetBytes(name);
+            for (int j = 0; j < 64; j++)
+                obj->Name[j] = j < nameBytes.Length && j < 63 ? nameBytes[j] : (byte)0;
+
+            const CharacterSetupContainer.CopyFlags flags =
+                CharacterSetupContainer.CopyFlags.ClassJob |
+                CharacterSetupContainer.CopyFlags.WeaponHiding;
+            character->CharacterSetup.CopyFromCharacter(source, flags);
+            character->CharacterSetup.CopyFromCharacter(character, CharacterSetupContainer.CopyFlags.None);
+            if (sourceInfo.RandomizeAppearance)
+                RandomizeHairAndFace(character);
+            character->SetMode(CharacterModes.Normal, 0);
+
+            IGameObject? gameObjectRef = null;
+            try { gameObjectRef = objectTable.CreateObjectReference((nint)obj); }
+            catch (Exception ex) { log.Warning(ex, "CreateObjectReference failed for companion clone."); }
+
+            var entityId = nextEntityId++;
+            obj->EntityId = entityId;
+
+            var classJobId = sourceInfo.ClassJobId;
+            var weaponStyle = NpcWeaponClassifier.DetectFromCharacter(character, log, name);
+            var behavior = CreateCompanionBehavior(weaponStyle);
+
+            // A companion is "another me": HP, offense, and defenses all mirror
+            // the local player's real combat stats. Only appearance, job, and
+            // attack style stay per-source. EnsurePlayerInitialized covers the
+            // case where companions are spawned before the simulation starts.
+            combatEngine.EnsurePlayerInitialized();
+            var pp = combatEngine.State.PlayerState;
+
+            var companion = new CombatCompanion
+            {
+                SimulatedEntityId = entityId,
+                ObjectIndex = index,
+                SourceEntityId = sourceInfo.EntityId,
+                Name = name,
+                BattleChara = chara,
+                GameObjectRef = gameObjectRef,
+                SpawnPosition = spawnPos,
+                Behavior = behavior,
+                IsRanged = weaponStyle == NpcAttackStyle.Ranged,
+                RandomizedLook = sourceInfo.RandomizeAppearance,
+                IsSpawned = false,
+                AutoAttackTimer = RandomSource.NextSingle() * behavior.AutoAttackDelay,
+                State = new SimulatedEntityState
+                {
+                    EntityId = entityId,
+                    Name = name,
+                    IsPlayer = false,
+                    IsCompanion = true,
+                    Level = pp.Level,
+                    MaxHp = Math.Max(1, pp.MaxHp),
+                    CurrentHp = Math.Max(1, pp.MaxHp),
+                    MaxMp = pp.MaxMp > 0 ? pp.MaxMp : 10000,
+                    CurrentMp = pp.MaxMp > 0 ? pp.MaxMp : 10000,
+                    ClassJobId = classJobId,
+                    IsTank = IsTankJob(classJobId),
+                },
+            };
+            pendingSpawns.Add(new PendingSpawn { Companion = companion });
+            log.Info($"Companion clone '{name}' created at index {index}, entityId={entityId:X}. Pending draw...");
+        }
+        catch (Exception ex)
+        {
+            log.Error(ex, "Exception in companion spawn.");
+            OnSpawnError?.Invoke($"Companion spawn failed: {ex.Message}");
+        }
+    }
+
+    // Randomize only hair style, hair color, and face on a freshly cloned
+    // character, leaving race/gender/tribe and the rest of the appearance as
+    // copied from the source. Written before EnableDraw so the redraw picks up
+    // the new customize bytes.
+    private void RandomizeHairAndFace(Character* character)
+    {
+        try
+        {
+            var customize = (byte*)&character->DrawData.CustomizeData;
+            var race = customize[0x00];
+            var tribe = customize[0x04];
+            var gender = customize[0x01];
+
+            // Face: 1-4 is valid for every race/tribe/gender.
+            customize[0x05] = (byte)Random.Shared.Next(1, 5);
+            // Hair color: index into the race's color palette.
+            customize[0x0A] = (byte)Random.Shared.Next(1, 193);
+
+            // Hair style must be one actually valid for this race/tribe/gender,
+            // otherwise the model renders bald. If we can't resolve a valid set,
+            // leave the source's (already valid) hairstyle untouched.
+            var hairStyle = PickRandomHairStyle(race, tribe, gender);
+            if (hairStyle.HasValue)
+                customize[0x06] = hairStyle.Value;
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, "Failed to randomize companion hair/face appearance.");
+        }
+    }
+
+    private byte? PickRandomHairStyle(byte race, byte tribe, byte gender)
+    {
+        try
+        {
+            var sheet = Core.Services.DataManager.GetExcelSheet<Resources.Sheets.HairMakeTypeSheet>();
+            if (sheet == null)
+                return null;
+
+            var styles = new List<byte>();
+            foreach (var entry in sheet)
+            {
+                if (entry.Race.RowId != race || entry.Tribe.RowId != tribe || entry.Gender != gender)
+                    continue;
+
+                foreach (var styleRef in entry.HairStyles)
+                {
+                    if (!styleRef.IsValid)
+                        continue;
+
+                    var featureId = styleRef.Value.FeatureID;
+                    if (featureId is > 0 and <= byte.MaxValue)
+                        styles.Add((byte)featureId);
+                }
+            }
+
+            if (styles.Count == 0)
+                return null;
+
+            return styles[Random.Shared.Next(styles.Count)];
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, "Failed to resolve valid hairstyles; keeping cloned hairstyle.");
+            return null;
+        }
+    }
+
+    private void TickPendingSpawns()
+    {
+        for (int i = pendingSpawns.Count - 1; i >= 0; i--)
+        {
+            var pending = pendingSpawns[i];
+            var companion = pending.Companion;
+            pending.FramesWaited++;
+
+            try
+            {
+                if (companion.BattleChara == null)
+                {
+                    pendingSpawns.RemoveAt(i);
+                    continue;
+                }
+
+                if (companion.BattleChara->IsReadyToDraw() || pending.FramesWaited >= MaxPendingFrames)
+                {
+                    companion.BattleChara->EnableDraw();
+                    CaptureCompanionEquipment(companion);
+                    var obj = (GameObject*)companion.BattleChara;
+                    obj->TargetableStatus = ObjectTargetableFlags.IsTargetable;
+                    companion.IsSpawned = true;
+                    companions.Add(companion);
+                    pendingSpawns.RemoveAt(i);
+                    OnCompanionSpawnComplete?.Invoke(companion);
+                }
+            }
+            catch (Exception ex)
+            {
+                log.Error(ex, $"Error while enabling companion '{companion.Name}'.");
+                pendingSpawns.RemoveAt(i);
+            }
+        }
+    }
+
+    private void TickCompanion(
+        CombatCompanion companion,
+        float deltaTime,
+        IReadOnlyList<SimulatedNpc> enemies,
+        int companionIndex,
+        int companionCount)
+    {
+        if (SuspendCombat?.Invoke() == true || !companion.IsSpawned || companion.BattleChara == null)
+            return;
+
+        // Lock and cooldowns run down; dead: OnDeadTurn; alive: MP comes back as it does for enemies
+        // (steadily, and with each auto-attack).
+        if (!BeginTurn(companion, deltaTime))
+            return;
+
+        if (TickCaptive(companion) || ruleParts.TakesOverAlly(companion, deltaTime))
+        {
+            NoteActivity(ActivityOther);
+            return;
+        }
+
+        // Only a rule's leash (guarding the lord's body) holds an ally to one place; otherwise it fights
+        // wherever the fight goes.
+        if (LeashOf(companion) != null && !IsWithinCommandRange(companion))
+        {
+            NoteActivity(ActivityReturning);
+            ClearActionState(companion);
+            ClearCompanionTargetState(companion);
+            EnterCompanionState(companion, CombatantAiState.ReturningToCommandRange, deltaTime);
+            MoveToCommandRange(companion, deltaTime, companionIndex, companionCount);
+            return;
+        }
+
+        var target = GetCurrentCompanionTarget(companion, enemies);
+        if (target == null || target.BattleChara == null)
+        {
+            NoteActivity(ActivityNoTarget);
+            ClearActionState(companion);
+            ClearCompanionTargetState(companion);
+            EnterCompanionState(companion, CombatantAiState.ReturningToCommandRange, deltaTime);
+            MoveToCommandRange(companion, deltaTime, companionIndex, companionCount);
+            return;
+        }
+
+        // Out of its standing spot: the crowd walks it in. It attacks whenever the target is within
+        // reach, as enemies do, walking or not: in a crush it may never reach its spot.
+        var walking = CrowdApproach(companion, target, deltaTime);
+        var dist = CrowdGap(companion, target);
+        if (walking && dist > ReachNowOf(companion))
+        {
+            NoteActivity(ActivityWalkingIn);
+            return;
+        }
+        if (!walking)
+        {
+            var targetPos = world.PositionOf(target);
+            StopMove(companion);
+            EnterCompanionState(companion, CombatantAiState.CombatReady);
+            TurnToward(companion, targetPos, deltaTime);
+        }
+        NoteActivity(ActivityFighting);
+
+        // Lock, skills (the first ready one by priority), auto-attack: the step both sides share
+        // (Combat/CombatStep.cs).
+        Act(companion, target, dist, deltaTime, stepSink);
+    }
+
+    /// <summary>
+    /// A dead ally's turn: it drops its action and target and lies dead; the first time, its death
+    /// animation, its ragdoll and the check whether the party has fallen (no 0.5 s queue, unlike enemies).
+    /// </summary>
+    protected override void OnDeadTurn(CombatCompanion companion)
+    {
+        ClearActionState(companion);
+        ClearCompanionTargetState(companion);
+        StopMove(companion);
+        EnterCompanionState(companion, CombatantAiState.Dead);
+        if (!companion.DeathAnimationPlayed)
+        {
+            ApplyCompanionDefeatAppearance(companion);
+            // (An executed captive drops from its kneel straight into the ragdoll.)
+            if (!companion.State.Executed)
+                world.PlayDeathAnimation(ToSimulatedNpcView(companion));
+            if (config.PartyCompanionDeathRagdoll && companion.Address != nint.Zero)
+                OnCompanionDeathRagdoll?.Invoke(companion.Address);
+            companion.DeathAnimationPlayed = true;
+            combatEngine.TriggerEnemyVictoryIfPartyDefeated();
+        }
+    }
+
+    private readonly AllyStepSink stepSink;
+
+    /// <summary>
+    /// The allies' half of the shared step: an attack is resolved at once by the engine's companion
+    /// action; one that lands counts toward the ally's DPS and adds threat on its target.
+    /// </summary>
+    private sealed class AllyStepSink(CombatCompanionManager owner) : ICombatStepSink<CombatCompanion, SimulatedNpc>
+    {
+        public void ShowLocked(CombatCompanion companion)
+            => owner.EnterCompanionState(companion, CombatantAiState.ActionLocked);
+
+        // Its stance was set before the step (CombatReady when standing, the crowd's when walking).
+        public void ShowReady(CombatCompanion companion)
+        {
+        }
+
+        public AttackCommit CommitSkill(CombatCompanion companion, SimulatedNpc target, NpcSkill skill, int mpCost)
+        {
+            var result = owner.attackSink.ProcessCompanionAction(companion, target,
+                skill.ActionId, skill.Potency, skill.AttackStyle, skill.Radius);
+            if (!result.Success)
+                return AttackCommit.Failed;
+            owner.Landed(companion, target, result);
+            return AttackCommit.Landed;
+        }
+
+        public bool CommitAutoAttack(CombatCompanion companion, SimulatedNpc target)
+        {
+            var result = owner.attackSink.ProcessCompanionAction(
+                companion, target,
+                companion.Behavior.AutoAttackActionId,
+                companion.Behavior.AutoAttackPotency,
+                companion.Behavior.AutoAttackStyle);
+            if (!result.Success)
+                return false;
+            owner.Landed(companion, target, result);
+            return true;
+        }
+    }
+
+    private void Landed(CombatCompanion companion, SimulatedNpc target, SimulatedActionResult result)
+    {
+        RegisterDamage(companion.SimulatedEntityId, result.Damage);
+        targeting.AddThreat(target.SimulatedEntityId, companion.SimulatedEntityId, result.Damage, companion.State.IsTank);
+    }
+
+    private void ClearCompanionTargetState(CombatCompanion companion)
+    {
+        companion.CurrentTargetId = 0;
+    }
+
+    private void AssignCompanionTarget(CombatCompanion companion, IReadOnlyList<SimulatedNpc> enemies)
+    {
+        if (!companion.IsSpawned || !companion.State.IsAlive || companion.BattleChara == null)
+            return;
+
+        if (LeashOf(companion) != null && !IsWithinCommandRange(companion))
+        {
+            ClearCompanionTargetState(companion);
+            return;
+        }
+
+        var target = SelectCompanionTarget(companion, enemies);
+        if (target == null)
+        {
+            ClearCompanionTargetState(companion);
+            return;
+        }
+        companion.CurrentTargetId = target.SimulatedEntityId;
+    }
+
+    private SimulatedNpc? GetCurrentCompanionTarget(CombatCompanion companion, IReadOnlyList<SimulatedNpc> enemies)
+        => companion.CurrentTargetId == 0
+            ? null
+            : enemies.FirstOrDefault(e =>
+                e.SimulatedEntityId == companion.CurrentTargetId &&
+                e.IsSpawned &&
+                e.State.IsAlive &&
+                e.BattleChara != null);
+
+    private bool IsWithinCommandRange(CombatCompanion companion)
+    {
+        var player = world.LocalPlayer;
+        if (player == null || companion.BattleChara == null)
+            return false;
+
+        var leash = LeashOf(companion);
+        var current = world.PositionOf(companion);
+        var delta = current - CommandAnchor(player.Position, leash);
+        delta.Y = 0;
+        if (leash == null)
+        {
+            companion.ReturningToLord = false;
+            return delta.Length() <= CommandLimit(companion.SimulatedEntityId, leash);
+        }
+        return leash.Inside(companion, delta.Length(), CommandLimit(companion.SimulatedEntityId, leash));
+    }
+
+    /// <summary>What holds this ally to one place under the battle's rules (the lord's body), or null.</summary>
+    private IAllyLeash? LeashOf(CombatCompanion companion) => ruleParts.LeashFor(companion);
+
+    /// <summary>
+    /// What the allies keep close to: a rule's leash anchor (the lord's body while they guard it),
+    /// otherwise where the fight began (or the player).
+    /// </summary>
+    private Vector3 CommandAnchor(Vector3 playerPosition, IAllyLeash? leash)
+        => leash != null ? leash.Anchor(ruleParts.Context, playerPosition) : !combatAnchorActive ? playerPosition : combatAnchorPosition;
+
+    /// <summary>
+    /// How far from the command anchor this ally may go: the party range (a rule's leash radius, the
+    /// guard range around the lord's body), a little less for some.
+    /// </summary>
+    private float CommandLimit(uint actorId, IAllyLeash? leash)
+    {
+        var jitter = StableUnit(actorId ^ 0xC001u);
+        var factor = 1.0f - Math.Clamp(config.PartyCommandRangeRandomness, 0, 0.8f) * jitter;
+        return MathF.Max(1.0f, (leash != null ? leash.Radius : config.PartyCommandRange) * factor);
+    }
+
+    private static float StableUnit(uint x)
+    {
+        x ^= x >> 16;
+        x *= 0x7feb352du;
+        x ^= x >> 15;
+        x *= 0x846ca68bu;
+        x ^= x >> 16;
+        return (x & 0xFFFFFF) / 16777216.0f;
+    }
+
+    private void MoveToCommandRange(
+        CombatCompanion companion,
+        float deltaTime,
+        int companionIndex,
+        int companionCount)
+    {
+        var player = world.LocalPlayer;
+        if (player == null || companion.BattleChara == null)
+            return;
+
+        // Its place in the formation behind the anchor (the player, or where the fight began); guarding
+        // the lord, its place in the ring round the body.
+        var leash = LeashOf(companion);
+        var current = world.PositionOf(companion);
+        var anchor = CommandAnchor(player.Position, leash);
+        var anchorRotation = combatAnchorActive && leash == null ? combatAnchorRotation : player.Rotation;
+        var goal = leash != null
+            ? leash.IdleGoal(ruleParts.Context, companion, anchor, current, CommandLimit(companion.SimulatedEntityId, leash))
+            : CalculateFollowPosition(anchor, anchorRotation, companionIndex, companionCount);
+        if (FlatDistance(current, goal) > FollowStopDistance)
+        {
+            MoveToward(companion, goal, deltaTime);
+            return;
+        }
+        StopMove(companion);
+        EnterCompanionState(companion, companion.CurrentTargetId == 0 ? CombatantAiState.Idle : CombatantAiState.CombatReady);
+        TurnToward(companion, player.Position, deltaTime);
+    }
+
+
+    private SimulatedNpc? SelectCompanionTarget(CombatCompanion companion, IReadOnlyList<SimulatedNpc> enemies)
+    {
+        // (A sentry that has not noticed the party is left alone: it may be far off on the map.)
+        var aliveEnemies = enemies
+            .Where(e => e.IsSpawned && e.State.IsAlive && e.BattleChara != null &&
+                        !(e.IsSentry && e.AiState == CombatantAiState.Idle))
+            .ToList();
+        if (aliveEnemies.Count == 0)
+            return null;
+
+        return DrawCompanionTarget(companion, aliveEnemies);
+    }
+
+    private static bool HasLiveEnemy(IReadOnlyList<SimulatedNpc> enemies, uint entityId)
+    {
+        for (var i = 0; i < enemies.Count; i++)
+        {
+            var e = enemies[i];
+            if (e.SimulatedEntityId == entityId && e.IsSpawned && e.State.IsAlive && e.BattleChara != null)
+                return true;
+        }
+        return false;
+    }
+
+    /// <summary>
+    /// Whether this ally can stand within reach of the enemy and still be inside its command range,
+    /// and by how much it would overshoot.
+    /// </summary>
+    private (bool Reachable, float Overflow) ComputeCompanionReachability(
+        CombatCompanion companion,
+        SimulatedNpc enemy)
+    {
+        var player = world.LocalPlayer;
+        var leash = LeashOf(companion);
+        if (leash == null || player == null || companion.BattleChara == null || enemy.BattleChara == null)
+            return (true, 0f);
+
+        var enemyPos = world.PositionOf(enemy);
+        var anchor = CommandAnchor(player.Position, leash);
+        var standOff = ReachNowOf(companion) + HitboxOf(companion) + world.HitboxRadiusOf(enemy);
+        var overflow = FlatDistance(enemyPos, anchor) - standOff - CommandLimit(companion.SimulatedEntityId, leash);
+        return (overflow <= ReachabilityRecoveryDistance, MathF.Max(0f, overflow));
+    }
+
+    private void UpdateFocusTarget(IReadOnlyList<SimulatedNpc> enemies)
+    {
+        var selectedTargetId = ResolveSelectedEnemyTargetId(enemies);
+        if (selectedTargetId == selectedFocusTargetId)
+            return;
+
+        lastFocusTargetId = selectedFocusTargetId;
+        selectedFocusTargetId = selectedTargetId;
+    }
+
+    private uint ResolveSelectedEnemyTargetId(IReadOnlyList<SimulatedNpc> enemies)
+    {
+        var selected = world.PlayerTarget;
+        if (selected == null)
+            return 0;
+
+        foreach (var enemy in enemies)
+        {
+            if (!enemy.IsSpawned || !enemy.State.IsAlive || enemy.BattleChara == null)
+                continue;
+
+            if (selected.EntityId == enemy.SimulatedEntityId || selected.EntityId == world.EntityIdOf(enemy) || selected.Address == enemy.Address)
+                return enemy.SimulatedEntityId;
+        }
+
+        return 0;
+    }
+
+    /// <summary>
+    /// Walk this ally toward a point with the crowd on the navigation mesh. Off the mesh (no mesh yet,
+    /// or none near it) it stands where it is.
+    /// </summary>
+    private void MoveToward(CombatCompanion companion, Vector3 targetPos, float deltaTime)
+    {
+        if (TryCrowdMove(companion, targetPos, deltaTime))
+            return;
+        StopCompanionAtMoveTarget(companion, targetPos, deltaTime);
+    }
+
+    private void StopCompanionAtMoveTarget(CombatCompanion companion, Vector3 faceTarget, float deltaTime)
+    {
+        StopMove(companion);
+        EnterCompanionState(
+            companion,
+            companion.CurrentTargetId == 0 ? CombatantAiState.Idle : CombatantAiState.CombatReady);
+        TurnToward(companion, faceTarget, deltaTime);
+    }
+
+    private void TickCombatAnchor(IReadOnlyList<SimulatedNpc> enemies)
+    {
+        var player = world.LocalPlayer;
+        var hasCombat = player != null &&
+                        companions.Any(c => c.IsSpawned && c.State.IsAlive) &&
+                        enemies.Any(e => e.IsSpawned && e.State.IsAlive);
+        if (!hasCombat)
+        {
+            combatAnchorActive = false;
+            return;
+        }
+
+        if (!combatAnchorActive)
+        {
+            combatAnchorPosition = player!.Position;
+            combatAnchorRotation = player.Rotation;
+            combatAnchorActive = true;
+            return;
+        }
+
+        var delta = player!.Position - combatAnchorPosition;
+        delta.Y = 0;
+        if (delta.Length() >= CombatAnchorRelocateDistance)
+        {
+            combatAnchorPosition = player.Position;
+            combatAnchorRotation = player.Rotation;
+        }
+    }
+
+    private static Vector3 CalculateFollowPosition(Vector3 playerPos, float playerRot, int index, int count)
+    {
+        var clampedCount = Math.Max(1, count);
+        var row = index / 4;
+        var slot = index % 4;
+        var spacing = 1.6f;
+        var lateral = (slot - Math.Min(3, clampedCount - 1) / 2.0f) * spacing;
+        var backward = FollowDistance + row * 1.5f;
+
+        var back = new Vector3(MathF.Sin(playerRot + MathF.PI), 0, MathF.Cos(playerRot + MathF.PI));
+        var right = new Vector3(MathF.Sin(playerRot - MathF.PI / 2f), 0, MathF.Cos(playerRot - MathF.PI / 2f));
+        return playerPos + back * backward + right * lateral;
+    }
+
+    private Vector3? SnapToTerrain(Vector3 point)
+    {
+        try
+        {
+            if (Animation.GroundQuery.Raycast(
+                    point + new Vector3(0, 10f, 0),
+                    new Vector3(0, -1, 0),
+                    out var hit,
+                    80f))
+            {
+                return point with { Y = hit.Point.Y };
+            }
+        }
+        catch (Exception ex)
+        {
+            log.Verbose($"Companion terrain snap failed: {ex.Message}");
+        }
+
+        return null;
+    }
+
+    private void StopMove(CombatCompanion companion)
+    {
+        // On the mesh it holds its place in the crowd (and is nudged aside by those passing).
+        if (TryCrowdMove(companion, null, 0f))
+            return;
+        StopMoveAnim(companion);
+    }
+
+    private void StopMoveAnim(CombatCompanion companion)
+    {
+        if (companion.BattleChara != null)
+            world.ClearMovement(companion.Address, companion.VisualState);
+    }
+
+    private void CaptureCompanionEquipment(CombatCompanion companion)
+    {
+        if (companion.BattleChara == null)
+            return;
+
+        var character = (Character*)companion.BattleChara;
+        companion.OriginalEquipment = new ulong[AppearanceEquipmentSlots.Length];
+        for (var i = 0; i < AppearanceEquipmentSlots.Length; i++)
+            companion.OriginalEquipment[i] = character->DrawData.Equipment(AppearanceEquipmentSlots[i]).Value;
+    }
+
+    private void ApplyCompanionDefeatAppearance(CombatCompanion companion)
+    {
+        if (!config.DevCompanionAppearanceVariant ||
+            companion.IsCatalogNpc ||
+            companion.BattleChara == null ||
+            companion.EquipmentVariantApplied)
+        {
+            return;
+        }
+
+        if (companion.OriginalEquipment == null)
+            CaptureCompanionEquipment(companion);
+
+        var character = (Character*)companion.BattleChara;
+        foreach (var slot in AppearanceEquipmentSlots)
+            LoadCompanionEquipmentSlot(character, slot, 0);
+
+        companion.EquipmentVariantApplied = true;
+    }
+
+    private void RestoreCompanionEquipment(CombatCompanion companion)
+    {
+        if (companion.BattleChara == null || companion.OriginalEquipment == null)
+            return;
+
+        var character = (Character*)companion.BattleChara;
+        var count = Math.Min(AppearanceEquipmentSlots.Length, companion.OriginalEquipment.Length);
+        for (var i = 0; i < count; i++)
+            LoadCompanionEquipmentSlot(character, AppearanceEquipmentSlots[i], companion.OriginalEquipment[i]);
+    }
+
+    private static void LoadCompanionEquipmentSlot(Character* character, DrawDataContainer.EquipmentSlot slot, ulong value)
+    {
+        var model = new EquipmentModelId { Value = value };
+        character->DrawData.Equipment(slot).Value = value;
+        character->DrawData.LoadEquipment(slot, &model, true);
+    }
+
+    private void EnterCompanionState(CombatCompanion companion, CombatantAiState state, float deltaTime = 0)
+    {
+        companion.AiState = state;
+        if (companion.BattleChara == null)
+            return;
+
+        switch (state)
+        {
+            case CombatantAiState.ReturningToCommandRange:
+            case CombatantAiState.MovingToTarget:
+                world.ApplyMoving(companion, deltaTime);
+                break;
+            case CombatantAiState.ActionLocked:
+                world.ApplyActionLocked(companion);
+                break;
+            case CombatantAiState.Dead:
+                world.ApplyDead(companion);
+                break;
+            default:
+                world.ApplyCombatIdle(companion);
+                break;
+        }
+    }
+
+
+    private void TickRecentDps(CombatCompanion companion, float deltaTime)
+    {
+        if (companion.RecentDamage <= 0)
+        {
+            companion.RecentDps = 0;
+            return;
+        }
+
+        var decayPerSecond = companion.RecentDamage / TargetingService.RecentDpsWindowSeconds;
+        companion.RecentDamage = Math.Max(0, companion.RecentDamage - decayPerSecond * deltaTime);
+        companion.RecentDps = companion.RecentDamage / TargetingService.RecentDpsWindowSeconds;
+    }
+
+    private void Despawn(CombatCompanion companion)
+    {
+        try
+        {
+            world.RemoveApproachNpc(companion.Address);
+            // Only touch game memory while the session is alive — on game close Dispose runs after
+            // the game freed these objects, so DisableDraw/DeleteObjectByIndex would crash.
+            var clientObjMgr = ClientObjectManager.Instance();
+            if (clientObjMgr != null && companion.ObjectIndex >= 0 && Core.Services.ObjectTable.LocalPlayer != null)
+            {
+                if (companion.BattleChara != null)
+                    ((GameObject*)companion.BattleChara)->DisableDraw();
+                clientObjMgr->DeleteObjectByIndex((ushort)companion.ObjectIndex, 0);
+            }
+        }
+        catch (Exception ex)
+        {
+            log.Warning(ex, $"Failed to despawn companion '{companion.Name}'.");
+        }
+
+        combatEngine.UnregisterNpcEntity(companion.SimulatedEntityId);
+        allocatedIndices.Remove(companion.ObjectIndex);
+        companions.Remove(companion);
+    }
+
+    private Vector3 CalculateSpawnPosition(int index)
+    {
+        var player = objectTable.LocalPlayer;
+        if (player == null)
+            return Vector3.Zero;
+
+        var angle = player.Rotation + MathF.PI + (index - 1) * 0.7f;
+        var offset = new Vector3(MathF.Sin(angle), 0, MathF.Cos(angle)) * 3.0f;
+        return player.Position + offset;
+    }
+
+    private float CalculateSpawnRotation(Vector3 spawnPos)
+    {
+        var player = objectTable.LocalPlayer;
+        if (player == null)
+            return 0;
+        var dir = player.Position - spawnPos;
+        return MathF.Atan2(dir.X, dir.Z);
+    }
+
+    private static NpcBehavior CreateCompanionBehavior(NpcAttackStyle style)
+    {
+        var type = style == NpcAttackStyle.Ranged || style == NpcAttackStyle.Magic
+            ? NpcBehaviorType.BasicRanged
+            : NpcBehaviorType.BasicMelee;
+        var behavior = NpcBehavior.Create(type);
+        behavior.AutoAttackStyle = style == NpcAttackStyle.Auto ? behavior.AutoAttackStyle : style;
+        if (style == NpcAttackStyle.Ranged || style == NpcAttackStyle.Magic)
+            behavior.AutoAttackRange = 25.0f;
+        else
+            behavior.AutoAttackRange = 1.0f;
+        return behavior;
+    }
+
+    private SimulatedNpc ToSimulatedNpcView(CombatCompanion companion) => new()
+    {
+        SimulatedEntityId = companion.SimulatedEntityId,
+        ObjectIndex = companion.ObjectIndex,
+        Name = companion.Name,
+        BattleChara = companion.BattleChara,
+        GameObjectRef = companion.GameObjectRef,
+        State = companion.State,
+        Behavior = companion.Behavior,
+        IsSpawned = companion.IsSpawned,
+        IsClientControlled = true,
+        IsRanged = companion.IsRanged,
+    };
+
+    private static bool IsTankJob(uint classJobId)
+        => classJobId is 19 or 21 or 32 or 37;
+
+    public override void Dispose() => DespawnAll();
+
+    private class PendingSpawn
+    {
+        public CombatCompanion Companion { get; set; } = null!;
+        public int FramesWaited { get; set; }
+    }
+
+    private readonly record struct CompanionSpawnSource(
+        uint EntityId,
+        nint Address,
+        string Name,
+        uint ClassJobId,
+        bool RandomizeAppearance)
+    {
+        public static CompanionSpawnSource FromObject(IGameObject obj, bool randomizeAppearance = false)
+        {
+            var classJobId = obj is IPlayerCharacter player ? player.ClassJob.RowId : 0;
+            return new CompanionSpawnSource(
+                obj.EntityId,
+                obj.Address,
+                obj.Name.TextValue,
+                classJobId,
+                randomizeAppearance);
+        }
+    }
+
+}

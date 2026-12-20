@@ -1,5 +1,5 @@
 // Fails when a string literal starting with an FFXIV bone prefix ("j_" or "n_", also $"..." and @"...") appears in the
-// plugin's thin shells over the ragdoll library (CombatSimulator/Animation/RagdollController*.cs and
+// plugin's thin shells over the ragdoll library (CombatSimulator/Ragdoll/RagdollController*.cs and
 // WeaponDropController*.cs): bone names live in the skeleton profile (FfxivHumanoidProfile.cs). Comments count too:
 // quote a bone name in a comment without the quotes.
 //
@@ -18,7 +18,7 @@ var literal = new Regex("\"[jn]_", RegexOptions.Compiled);
 
 var scanned = new List<string>();
 foreach (var shell in new[] { "RagdollController*.cs", "WeaponDropController*.cs" })
-    foreach (var file in Directory.EnumerateFiles(Path.Combine(root, "CombatSimulator", "Animation"), shell))
+    foreach (var file in Directory.EnumerateFiles(Path.Combine(root, "CombatSimulator", "Ragdoll"), shell))
         scanned.Add(Path.GetRelativePath(root, file).Replace('\\', '/'));
 scanned.Sort(StringComparer.Ordinal);
 
@@ -35,7 +35,7 @@ foreach (var relative in scanned)
 }
 
 // Control: the scanner must see the literals where they belong, or a broken pattern or path would pass.
-var profile = Path.Combine(root, "CombatSimulator", "Animation", "FfxivHumanoidProfile.cs");
+var profile = Path.Combine(root, "CombatSimulator", "GameData", "FfxivHumanoidProfile.cs");
 var control = File.Exists(profile) ? File.ReadAllLines(profile).Count(l => literal.IsMatch(l)) : 0;
 
 Console.WriteLine($"scanned {scanned.Count} plugin shell files; control: {control} bone-name lines in FfxivHumanoidProfile.cs");

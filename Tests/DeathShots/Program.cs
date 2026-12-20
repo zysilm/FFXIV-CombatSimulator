@@ -1,7 +1,7 @@
 using System.Globalization;
 using DeathShots;
 
-// Offline check of the automatic death shots (docs/DEATH_SHOTS.md).
+// Offline check of the automatic death shots.
 //   dotnet run -c Release                      unit checks, then the metric run and its gates (exit code 0 = all pass)
 //   dotnet run -c Release -- stats             what the exported trajectories contain
 //   dotnet run -c Release -- unit              unit checks only
@@ -19,7 +19,7 @@ using DeathShots;
 //   dotnet run -c Release -- closeaim          the closes under Zoom follow: the view turned onto the head-to-knees span against the zoom alone, by pose and angle
 //   dotnet run -c Release -- compare           every dropdown shot under Default and Zoom follow: distance, eye, lens, head-to-knees / -feet fill, by orbit angle
 //   ... --traj <folder>                        trajectories from somewhere else (default %TEMP%\DeathShots\traj)
-// The trajectories come from the user's ragdoll recordings:
+// The trajectories come from ragdoll recordings:
 //   Tests/RagdollReplay: dotnet run -c Release -- <ragdoll-rec folder> --export-trajectories
 CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
@@ -28,7 +28,7 @@ var at = Array.IndexOf(args, "--traj");
 if (at >= 0 && at + 1 < args.Length) folder = args[at + 1];
 var command = args.Length > 0 && !args[0].StartsWith("--", StringComparison.Ordinal) ? args[0] : "run";
 
-// Death guidance (ragdoll), phase P0: tables and sheets over the what-if re-simulations of Tests/RagdollReplay
+// Death guidance (ragdoll): tables and sheets over the what-if re-simulations of Tests/RagdollReplay
 // (Guidance.cs). They read <root>/<profile>/s<percent>/ (default %TEMP%\DeathGuidance\whatif), not the trajectory folder:
 //   dotnet run -c Release -- guidance [root] [--start 100]      Limp against the tension profiles, per start class
 //   dotnet run -c Release -- guidance-validate [root] --traj <folder>   the "recorded" what-if against the recordings

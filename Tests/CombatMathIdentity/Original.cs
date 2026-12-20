@@ -2,7 +2,7 @@ using System.Numerics;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 
-// Verbatim copies of the expressions B1 moved into CombatantMath / AggroModel, taken from
+// Verbatim copies of the expressions that were moved into CombatantMath / AggroModel, taken from
 // `git show f3568b9:<path>` (the commit before the move). Only the surroundings are adapted: a game
 // pointer read becomes a parameter, `config` is a plain object with the same property names, and
 // `combatEngine.GetActionData(id)?.MpCost ?? 0` becomes `priceOf(id)`. The arithmetic is untouched.

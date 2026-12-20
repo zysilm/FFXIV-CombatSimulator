@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Numerics;
 using CombatSimulator.Animation;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
@@ -26,7 +27,7 @@ public sealed unsafe partial class DynamicCameraController : IDisposable
         Combat,
     }
 
-    private readonly Configuration config;
+    private readonly IDynamicCameraSettings config;
     public Func<bool>? EnabledOverride { get; set; }
     public Func<bool>? ActiveCameraEnabledOverride { get; set; }
     public Func<bool>? ProfileFramingOverride { get; set; }
@@ -35,7 +36,7 @@ public sealed unsafe partial class DynamicCameraController : IDisposable
     private bool ActiveCameraEnabled => ActiveCameraEnabledOverride?.Invoke() ?? config.EnableActiveCamera;
     private readonly CameraModeCoordinator coordinator;
     private readonly CombatEngine combatEngine;
-    private readonly NpcSelector npcSelector;
+    private readonly IEnemyRoster npcSelector;
     private readonly BoneTransformService boneService;
     private readonly IPluginLog log;
 
@@ -99,10 +100,10 @@ public sealed unsafe partial class DynamicCameraController : IDisposable
     public Func<CameraOwner>? GetCurrentOwner { get; set; }
 
     public DynamicCameraController(
-        Configuration config,
+        IDynamicCameraSettings config,
         CameraModeCoordinator coordinator,
         CombatEngine combatEngine,
-        NpcSelector npcSelector,
+        IEnemyRoster npcSelector,
         BoneTransformService boneService,
         IPluginLog log)
     {

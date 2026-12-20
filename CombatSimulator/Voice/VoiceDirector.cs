@@ -8,6 +8,7 @@ using System.IO;
 using System.Numerics;
 using System.Reflection;
 using CombatSimulator.ActionCombat;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
@@ -21,7 +22,7 @@ namespace CombatSimulator.Voice;
 /// voice, and rate-limits the result so a large fight stays readable.
 ///
 /// Everything is local playback through the client's own sound player; nothing is sent anywhere.
-/// With <see cref="Configuration.EnableEnemyVoices"/> off the per-frame tick returns after one
+/// With <see cref="IVoiceSettings.EnableEnemyVoices"/> off the per-frame tick returns after one
 /// flag check and the native player is never touched.
 /// </summary>
 public sealed unsafe class VoiceDirector
@@ -37,8 +38,8 @@ public sealed unsafe class VoiceDirector
     // which was already voiced at cast start.
     private const float CastResolveGrace = 1.0f;
 
-    private readonly Configuration config;
-    private readonly NpcSelector npcSelector;
+    private readonly IVoiceSettings config;
+    private readonly IEnemyRoster npcSelector;
     private readonly CombatEngine combatEngine;
     private readonly Func<bool> hasLivingCompanions;
     private readonly IDataManager dataManager;
@@ -107,7 +108,7 @@ public sealed unsafe class VoiceDirector
         public Vector3 Position;
     }
 
-    public VoiceDirector(Configuration config, NpcSelector npcSelector, CombatEngine combatEngine,
+    public VoiceDirector(IVoiceSettings config, IEnemyRoster npcSelector, CombatEngine combatEngine,
         Func<bool> hasLivingCompanions, IDataManager dataManager, IPluginLog log)
     {
         this.config = config;
@@ -328,7 +329,7 @@ public sealed unsafe class VoiceDirector
 
     /// <summary>
     /// Raised after a voice actually starts: speaker address, event, source and entry. Seam for
-    /// phase 2 speech bubbles (a text source per enemy does not exist yet).
+    /// later speech bubbles (a text source per enemy does not exist yet).
     /// </summary>
     public Action<nint, VoiceEvent, VoiceSource, int>? VoicePlayed { get; set; }
 

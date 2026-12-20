@@ -1,15 +1,14 @@
 # Ragdoll replay
 
-Stages A2a and A2b of the refactor (`docs/REFACTOR_PLAN.md`, `docs/RAGDOLL_LIBRARY_ARCHITECTURE.md` §8). Replays a
-ragdoll recording made in the game (`/combatsim ragdollrec start`, see `Tests/RagdollRecording`) through the plugin's
+Replays a ragdoll recording made in the game (`/combatsim ragdollrec start`) through the plugin's
 real `RagdollController`, offline, and checks that it produces the same output bit for bit.
 
 ## How the controller runs offline
 
-The controller (since stage A4 the library's `Ragdoll`, which the plugin's `RagdollController` derives from) asks
-everything of the game through the internal host interfaces in the library's `Hosting/` folder (https://github.com/zysilm/AdvancedRagdoll) (named `IHost*` since stage A7;
-the public API other games use is a facade over them) (skeletons, world queries, characters, colliders, the models (`IMeshSource`,
-A2b), settings, clock, random, scheduler, log). In the game those are thin adapters over the old calls; here
+The controller (the library's `Ragdoll`, which the plugin's `RagdollController` derives from) asks
+everything of the game through the internal host interfaces `IHost*` in the library's `Hosting/` folder
+(https://github.com/zysilm/AdvancedRagdoll; the public API other games use is a facade over them): skeletons, world
+queries, characters, colliders, the models (`IMeshSource`), settings, clock, random, scheduler, log. In the game those are thin adapters over the old calls; here
 `ReplayHost.cs` and `ReplayMeshSource.cs` implement them from the recording: every query takes the record its own
 call produced in the game, checks that it was asked the same thing, and answers what the game answered. The
 controller is built with its internal host constructor, so nothing is hooked and no game memory is touched; the
@@ -31,7 +30,7 @@ the replay references a public build of the plugin.
 
 ## Format versions
 
-- **Version 3** (from A2b): what the mesh source handed over is recorded as finished products (MeshProduct records:
+- **Version 3**: what the mesh source handed over is recorded as finished products (MeshProduct records:
   body surfaces, the reduced surfaces taken from them, weapon-contact surfaces, soft-tissue fits, other characters'
   collision surfaces (body surfaces of use 2, AdvancedRagdoll 0.1.0-beta.6), the hair rebuild flag, and the body
   surfaces carried into the activation), every wall-clock reading but the frame's dt is a Clock record, and the
@@ -90,7 +89,7 @@ inactive controller builds it before the recording opens), the hair model "chang
 live hair rebuilds inside the recording, and the ragdoll's hair is built when physics starts; `--synthetic-meshes`: the same plus mesh volumes and
 reduced surfaces (not repeatable, see above). It says nothing about the game's real models.
 
-### Extension points (stage A3b)
+### Extension points
 
 ```
 ... RagdollReplay.dll <file | folder> --extensions
@@ -111,15 +110,15 @@ configuration; in every case an extension registered after the one that handled 
 ```
 
 Replays nothing. `TrajectoryExport.cs` reads each recording and writes one small `.dstraj` file (default
-`%TEMP%DeathShots	raj`, about 32 MB for the 97 recordings, a few seconds): per render frame the time, whether
+`%TEMP%\DeathShots\traj`, about 32 MB for the 97 recordings, a few seconds): per render frame the time, whether
 physics had started, and the world positions of 22 bones (hips, spine, neck, head, clavicles, arms, legs) from the
 frame's SkeletonPose record before physics and its PoseOut record after, plus the centre of each bone's rigid body
 from the frame's last BodyStates record; and the ground the recording knows (every ground ray hit, the exact ground
 triangles where recorded, the water surface). It prints one line per recording (frames, seconds, poses present,
-when physics started). `Tests/DeathShots` reads these files (`docs/DEATH_SHOTS.md`). They are derived from the
-user's recordings and do not go into the repository.
+when physics started). `Tests/DeathShots` reads these files. They are derived from the
+game recordings and do not go into the repository.
 
-### "What if" re-simulation (death guidance, phase P0)
+### "What if" re-simulation (death guidance)
 
 ```
 ... RagdollReplay.dll <file | folder> --what-if <recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto>
@@ -137,7 +136,7 @@ times, to the end of the recording). One recording therefore gives standing, mid
 - Profiles: `recorded` leaves the recording's guidance settings and pending collapse alone (for the comparison with
   the recording itself); `limp` switches every guidance off (the baseline); `knee-buckle`, `hold-legs`, `hold-pose`,
   `slow-slump` and `auto` are the library's death guidance profiles (`GuidedCollapseOptions.TensionProfile`, in
-  AdvancedRagdoll from 0.1.0-beta.5; the plugin's setting is "Death guidance", `docs/RAGDOLL_DEATH_GUIDANCE.md`). `--set Field=value` (repeatable) sets one of the library's guidance numbers (`PoseHoldTuning`) for
+  AdvancedRagdoll from 0.1.0-beta.5; the plugin's setting is "Death guidance"). `--set Field=value` (repeatable) sets one of the library's guidance numbers (`PoseHoldTuning`) for
   the run; `--label name` writes the run into `<out>/<name>/` instead of `<out>/<profile>/`, so a variant can stand
   beside the profiles in the tables (`Tests/DeathShots guidance --profiles limp,hold-legs,<name>`).
 - Scale: the recorded draw-object scale, as the plugin's host answered before 2026-11-28; `--render-scale` answers the
@@ -150,8 +149,8 @@ times, to the end of the recording). One recording therefore gives standing, mid
   hair, mesh volumes, weapon strikes. The random source is seeded by the recording's name. A recording that never
   started physics has no hull fits: its body is built from the default volumes. A recording made with the private
   module is skipped unless `--allow-private` (its extensions do not run here; the runs still compare with each other).
-- `--colliders [--board <recording>] [--sqpack <dir>] [--mesh on|off]` (`WhatIfColliders.cs`, docs/MESH_COLLIDERS.md
-  §4.3): the characters the controller was given as colliders (ActorList records) are restored, each posed every frame
+- `--colliders [--board <recording>] [--sqpack <dir>] [--mesh on|off]` (`WhatIfColliders.cs`):
+  the characters the controller was given as colliders (ActorList records) are restored, each posed every frame
   as the recording read it (its ColliderBuild / ColliderFrame skeleton poses). `--board`: a recording of a character
   driven by its own ragdoll in the same session (the player's mount on a mounted death), frame-aligned by render
   frame number; its written poses (PoseOut, the frame before) answer the pose board. `--sqpack`: that character's
@@ -183,9 +182,9 @@ predictor of one particular death.
 ... RagdollReplay.dll <file | folder> --drag [--max 12] [--only text] [--no-drag]
 ```
 
-Enemy Control's "On death: Drag control" (`docs/ENEMY_CONTROL_GRAB.md` §5), on the "what if" re-simulation (profile
-limp, physics from the recorded start) with the plugin's own Drag control code (`Npcs/DragControlMath.cs`,
-`Npcs/DragControlPhysics.cs`) driving it (`DragCheck.cs`). First the screen-to-plane maths against an exact pinhole camera
+Enemy Control's "On death: Drag control", on the "what if" re-simulation (profile
+limp, physics from the recorded start) with the plugin's own Drag control code (`Actors/Npcs/DragControlMath.cs`,
+`Actors/Npcs/DragControlPhysics.cs`) driving it (`DragCheck.cs`). First the screen-to-plane maths against an exact pinhole camera
 (2000 random cameras); then per recording: 2.5 s of settling; a pick aimed at the centre of every pickable body from a
 camera 2.5 m off must take the body a one-body-at-a-time brute force finds nearest, at the same distance, and the hit
 point must lie on that body's surface; then a body part (hand, forearm, head, calf or pelvis, by recording) is taken

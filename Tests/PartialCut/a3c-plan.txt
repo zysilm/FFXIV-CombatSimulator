@@ -1,4 +1,4 @@
-# Stage A3c cut plan: member index ranges (PartialCut list) -> partial file suffix.
+# The cut plan: member index ranges (PartialCut list) -> partial file suffix.
 # Not listed (stay in the main file): 0-133 shared state, 195 197 static tables, 243 249 251-253 ctors, 305 306 310 311 320,
 # 381-384 390 397-401 410 429-460 513 560-563 571-573 579 580 588 (every field with an initializer, and the field groups they sit in),
 # 632 FindBodyHandle, 634 Dispose.

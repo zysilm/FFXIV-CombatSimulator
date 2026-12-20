@@ -13,7 +13,7 @@ using RagdollReplay;
 
 // Usage:
 //   RagdollReplay <file.rgdrec | folder> [--keep] [--synthetic-meshes | --synthetic-colliders | --synthetic-hair]
-//   RagdollReplay <file.rgdrec | folder> --extensions   (stage A3b: the extension points, see ExtensionCheck.cs)
+//   RagdollReplay <file.rgdrec | folder> --extensions   (the extension points, see ExtensionCheck.cs)
 //   RagdollReplay <file.rgdrec | folder> --export-trajectories [outFolder]   (read-only, see TrajectoryExport.cs)
 //   RagdollReplay <file.rgdrec | folder> --what-if <profile> [--start-at 0..100] ...   (re-simulation, see WhatIf.cs)
 //   RagdollReplay --config-migration [saved config.json]   (the "Death guidance" setting, see ConfigMigrationCheck.cs)
@@ -99,7 +99,7 @@ internal static class ReplayDriver
         if (RagdollRecordingAnalysis.Summarize(path).CarriedState == null)
             throw new ReplayUnsupportedException("the Activate record holds no carried-over state");
         // A version 2 recording has the mesh products only where the controller used them, which is not enough to
-        // answer the mesh paths (stage A2b records what the mesh source hands over: version 3).
+        // answer the mesh paths (version 3 records what the mesh source hands over).
         if (!source.HasMeshProducts)
         {
             foreach (var index in source.IndicesOf(RecordType.Decision))
@@ -136,7 +136,7 @@ internal static class ReplayDriver
             PoseBoard = synthetic ? new RagdollPoseBoard { ListsActors = false } : new ReplayPoseBoard(source),
             NearBodies = synthetic ? null : new ReplayNearBodies(source),
             // The plugin build under test, as the game's host gives it (written into the replayed recording's header; the
-            // library is compiled once, so this replaces the plugin's conditional compilation, stage A4).
+            // library is compiled once, so this replaces the plugin's conditional compilation).
             Build = CombatSimulator.Animation.Hosting.FfxivRagdollHost.ThisBuild,
         };
 

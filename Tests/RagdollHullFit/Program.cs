@@ -7,7 +7,8 @@ using Lumina;
 
 string sqpack = args.Length > 0 ? args[0] : "C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack";
 string root = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../../../"));
-string pluginDirectory = Path.Combine(root, "CombatSimulator/bin/Release");
+string pluginDirectory = Environment.GetEnvironmentVariable("COMBATSIM_PLUGIN_DIR") is { Length: > 0 } custom
+    ? custom : Path.Combine(root, "CombatSimulator/bin/Release");
 string devDirectory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "XIVLauncher/addon/Hooks/dev");
 AssemblyLoadContext.Default.Resolving += (_, name) =>
 {

@@ -17,7 +17,7 @@ using AdvancedRagdoll.Recording;
 namespace RagdollReplay;
 
 /// <summary>
-/// The models, as the recording says the game's mesh source handed them over (stage A2b). Format version 3 records
+/// The models, as the recording says the game's mesh source handed them over. Format version 3 records
 /// every product (MeshProduct records); each question takes the product its own call produced, in order. A version 2
 /// recording has only what the controller recorded where it used a product: the hull fits (StructuralFits), the
 /// soft-tissue fits (read back from the bone definitions they became) and the hair samples (HairMesh); its body

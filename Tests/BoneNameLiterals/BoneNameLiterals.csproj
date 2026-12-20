@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Stage A3 completion check (docs/RAGDOLL_LIBRARY_ARCHITECTURE.md §5), plugin side: no FFXIV bone-name literals
+  <!-- Plugin side of the game-independence check: no FFXIV bone-name literals
        ("j_..." / "n_...") in the plugin's RagdollController / WeaponDropController shells. Bone names live in the skeleton
-       profile (CombatSimulator/Animation/FfxivHumanoidProfile.cs). The library's own checks run in its repository
+       profile (CombatSimulator/GameData/FfxivHumanoidProfile.cs). The library's own checks run in its repository
        (tests/BoneNameLiterals there).
        Run: dotnet run -c Release   (exit code 0 = clean). -->
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>

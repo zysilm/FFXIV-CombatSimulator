@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Offline replay of ragdoll recordings (docs/REFACTOR_PLAN.md stage A2a; see README.md). It drives the real
+  <!-- Offline replay of ragdoll recordings (see README.md). It drives the real
        RagdollController of a PUBLIC_BUILD of the plugin (the gold recordings were made with one) through the host
        interfaces, feeding back what the recording says the game answered, and compares the outputs bit for bit.
 

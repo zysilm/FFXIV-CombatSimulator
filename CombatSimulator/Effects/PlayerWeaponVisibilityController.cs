@@ -9,7 +9,7 @@ namespace CombatSimulator.Effects;
 /// <summary>Local-player visual override. Never edits equipment or networked weapon state.</summary>
 public sealed unsafe class PlayerWeaponVisibilityController : IDisposable
 {
-    private readonly Configuration config;
+    private readonly IPlayerWeaponVisibilitySettings config;
     private readonly IObjectTable objects;
     private readonly BoneTransformService bones;
     private nint owner;
@@ -21,7 +21,7 @@ public sealed unsafe class PlayerWeaponVisibilityController : IDisposable
         public bool WasVisible;
     }
 
-    public PlayerWeaponVisibilityController(Configuration config, IObjectTable objects, BoneTransformService bones)
+    public PlayerWeaponVisibilityController(IPlayerWeaponVisibilitySettings config, IObjectTable objects, BoneTransformService bones)
     {
         this.config = config;
         this.objects = objects;

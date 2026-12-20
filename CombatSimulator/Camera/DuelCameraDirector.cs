@@ -10,6 +10,7 @@ using CombatSimulator.Animation;
 using CombatSimulator.Camera.Cutscene;
 using CombatSimulator.Camera.DeathShots;
 using CombatSimulator.Camera.Duel;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Game.ClientState.Conditions;
@@ -22,7 +23,7 @@ using GameObject = FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject;
 namespace CombatSimulator.Camera;
 
 /// <summary>
-/// The duel camera in the game (docs/DUEL_CAMERA.md), the third camera mode next to Follow bone and Directed: runs
+/// The duel camera in the game, the third camera mode next to Follow bone and Directed: runs
 /// <see cref="DuelCameraSolver"/> on the player and one opponent every frame and hands its eye and look-at point to
 /// the game.
 ///
@@ -60,7 +61,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     public static readonly string[] FramingLabels = { "Tight", "Standard", "Wide" };
     public static readonly DuelFraming[] Framings = { DuelFraming.Tight, DuelFraming.Standard, DuelFraming.Wide };
 
-    /// <summary>What the "Distance" slider shows for a step (<see cref="Configuration.DuelCameraDistance"/>).</summary>
+    /// <summary>What the "Distance" slider shows for a step (<see cref="IDuelCameraSettings.DuelCameraDistance"/>).</summary>
     public static string DistanceLabel(int step) => step switch
     {
         0 => "As the framing",
@@ -73,13 +74,13 @@ public sealed unsafe class DuelCameraDirector : IDisposable
 
     private enum State { Idle, Waiting, Running, BlendOut }
 
-    private readonly Configuration config;
+    private readonly IDuelCameraSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly CombatEngine combatEngine;
-    private readonly NpcSelector npcSelector;
+    private readonly IEnemyRoster npcSelector;
     private readonly BoneTransformService bones;
     private readonly TelegraphSystem telegraphs;
-    private readonly Func<nint, RagdollController?> ragdollFor;
+    private readonly Func<nint, Ragdoll?> ragdollFor;
     private readonly Func<nint> currentTarget;
     private readonly Func<bool> sceneActive;
     private readonly ICondition condition;
@@ -163,13 +164,13 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     private int windowFrames, windowRays, windowRaysMax, beatsTaken, beatsRefused;
 
     public DuelCameraDirector(
-        Configuration config,
+        IDuelCameraSettings config,
         CameraModeCoordinator coordinator,
         CombatEngine combatEngine,
-        NpcSelector npcSelector,
+        IEnemyRoster npcSelector,
         BoneTransformService bones,
         TelegraphSystem telegraphs,
-        Func<nint, RagdollController?> ragdollFor,
+        Func<nint, Ragdoll?> ragdollFor,
         Func<nint> currentTarget,
         Func<bool> sceneActive,
         ICondition condition,

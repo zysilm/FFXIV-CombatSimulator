@@ -25,7 +25,7 @@ using Dalamud.Plugin.Services;
 namespace CombatSimulator;
 
 /// <summary>
-/// The composition root (docs/PLUGIN_ARCHITECTURE.md §6). The plugin's objects live in feature modules
+/// The composition root (docs/ARCHITECTURE.md). The plugin's objects live in feature modules
 /// (<see cref="Composition.PluginModules"/>: World, Actors, Corpse, Camera, Combat, Battle,
 /// Presentation, Safety/Dev); this class keeps what only it can do:
 /// <list type="bullet">
@@ -33,10 +33,10 @@ namespace CombatSimulator;
 /// hooks have always been created, and between them the subscriptions to the engine's notifications
 /// (<see cref="CombatEvents"/>) at the points they were always made;</item>
 /// <item>the host's events (draw, the two UI openers, framework update, territory change) and the slash command;</item>
-/// <item>the per-frame list (<see cref="OnFrameworkUpdate"/>, §6.4), written out in one place;</item>
+/// <item>the per-frame list (<see cref="OnFrameworkUpdate"/>), written out in one place;</item>
 /// <item>Dispose, in the order it always ran;</item>
 /// <item>the private module's partial-method extension points, and the members it reads by name
-/// (forwarding properties to the module that now owns each object; §6.6).</item>
+/// (forwarding properties to the module that now owns each object).</item>
 /// </list>
 /// </summary>
 public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
@@ -84,7 +84,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private Effects.DeathMusicMute deathMusicMute = null!;
     private bool wasLoggedIn;
 
-    // ---- The feature modules (docs/PLUGIN_ARCHITECTURE.md §6.1) ----
+    // ---- The feature modules ----
     private WorldModule worldModule => modules.World;
     private ActorsModule actorsModule => modules.Actors;
     private CorpseModule corpseModule => modules.Corpse;
@@ -95,11 +95,11 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     private BattleModule battleModule => modules.Battle;
     private PresentationModule presentationModule => modules.Presentation;
     private SafetyDevModule safetyDevModule => modules.SafetyDev;
-    /// <summary>The engine's notifications; subscribed only in the constructor below (§6.3).</summary>
+    /// <summary>The engine's notifications; subscribed only in the constructor below.</summary>
     private CombatEvents combatEvents => combatModule.Events;
 
     // ---- The plugin's objects, under the names the plugin class (and the private module's partial code)
-    // has always used for them. Each forwards to the module that owns the object now (§6.6), and reads
+    // has always used for them. Each forwards to the module that owns the object now, and reads
     // null before that module has built it, as the field did before it was assigned. ----
     // World
     private GlamourerIpc glamourerIpc => worldModule.Glamourer;
@@ -219,8 +219,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         config.SeedEnemyControlGrabProfiles();
 
         // ---- The build list. The order below is the order the game objects, hooks and subscriptions
-        // have always been made in (docs/PLUGIN_ARCHITECTURE.md §6, docs/REFACTOR_PLAN.md §4 "must
-        // preserve"); Tests/PluginOrder checks it against the code before the modules. Creating the
+        // have always been made in, and that order must be
+        // preserved; Tests/PluginOrder checks it against the code before the modules. Creating the
         // modules builds nothing. ----
         modules = new PluginModules(config, log);
 
@@ -283,13 +283,13 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             // player's death animation and ragdoll (CombatEngine.ExecuteDeathAnimation, right after this event).
             corpseModule.MountRagdolls.OnBeforePlayerDeath();
         };
-        // Cutscene follow shots for death and victory (docs/CUTSCENE_SHOTS.md).
+        // Cutscene follow shots for death and victory.
         cameraModule.CreateCutsceneShots(targetManager, dataManager, condition, clientState, pluginInterface.GetPluginConfigDirectory(), () => PrivateDirectorActive);
         combatEvents.BeforePlayerDeath += cutsceneShots.OnPlayerDeath;
         combatEvents.DamageLanded += cutsceneShots.NoteDamage;
         combatEvents.SimulationStarted += cutsceneShots.OnSimulationStarted;
         combatEvents.SimulationReset += cutsceneShots.OnSimulationReset;
-        // The duel camera (docs/DUEL_CAMERA.md), camera mode "Duel": under the death shot and the cutscene shots in the
+        // The duel camera, camera mode "Duel": under the death shot and the cutscene shots in the
         // pose hand-over. Heavy hits and the finishing blow are its key moments.
         cameraModule.CreateDuel(targetManager, condition, clientState, gamepadState, gameConfig, () => PrivateDirectorActive);
         combatEvents.DamageLanded += duelCamera.NoteDamage;
@@ -403,7 +403,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         useActionHook.Enable();
         movementBlockHook.Enable();
         // The cold-zone breath stops on simulated bodies (the game only stops it for Mode == Dead).
-        coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, companionManager,
+        coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, actorsModule.Roster,
             dismembermentController.IsHelperClone, log);
         deathMusicMute = new Effects.DeathMusicMute(new Effects.GameMusicMuteSwitch(gameConfig), line => log.Info(line));
 
@@ -551,7 +551,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         ragdollController.Dispose();
         weaponDropController.Dispose();
         dismembermentController.Dispose();
-        // Any ragdoll recording still open (docs/REFACTOR_PLAN.md, stage A0) is closed with the plugin.
+        // Any ragdoll recording still open is closed with the plugin.
         RagdollRecordingSession.Stop();
         boneTransformService.Dispose();
         cutsceneShots.Dispose();
@@ -588,7 +588,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         {
             case "navmesh":
                 {
-                    // Phase A of the movement rewrite (docs/AI_MOVEMENT_REWRITE.md): build and look at the mesh.
+                    // Build and look at the navigation mesh.
                     var navCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "status";
                     var navPlayer = Services.ObjectTable.LocalPlayer;
                     if (navCommand == "build" && navPlayer != null)
@@ -613,7 +613,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
             case "ragdollrec":
                 {
-                    // Stage A0 of the refactor (docs/REFACTOR_PLAN.md): record ragdoll runs for offline replay.
+                    // Record ragdoll runs for offline replay (Tests/RagdollReplay).
                     var recCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "status";
                     var recText = recCommand switch
                     {
@@ -627,7 +627,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
 
             case "cutprobe":
                 {
-                    // Passive calibration of the cutscene lens (docs/CUTSCENE_SHOTS.md §5): record the real camera
+                    // Passive calibration of the cutscene lens: record the real camera
                     // while one of the game's own cutscenes plays. Read-only.
                     var probeCommand = parts.Length > 1 ? parts[1].Trim().ToLowerInvariant() : "status";
                     var probeText = probeCommand switch
@@ -795,8 +795,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
     }
 
     /// <summary>
-    /// The per-frame list (docs/PLUGIN_ARCHITECTURE.md §6.4; docs/REFACTOR_PLAN.md §4 "must preserve",
-    /// item 1): every module's tick, in the one order they run. Allies (in the companion manager's tick)
+    /// The per-frame list:
+    /// every module's tick, in the one order they run. Allies (in the companion manager's tick)
     /// act before the crowd steps and run outside a battle too; enemies act after it, only in a battle;
     /// the war rules write the seizers before the enemy AI reads them in the same frame.
     /// </summary>

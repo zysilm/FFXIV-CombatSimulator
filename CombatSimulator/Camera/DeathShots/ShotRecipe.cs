@@ -13,7 +13,7 @@ namespace CombatSimulator.Camera.DeathShots;
 /// with the automatic side choice: there is nothing left for it to decide), Face 2, Along the body 3, Overhead 4,
 /// Ground profile 5, and the three that differed from the others only by direction: Hips up to the face 11, Low from
 /// the feet 12, Low from behind 13; Level close 15 (no different enough from the others); Low on the face 10 (the
-/// head alone, close: dropped at the user's request) (<see cref="DeathShotProfiles.Migrate"/>).
+/// head alone, close) (<see cref="DeathShotProfiles.Migrate"/>).
 /// </summary>
 public enum DeathShotProfile
 {
@@ -179,13 +179,13 @@ public sealed record ShotRecipe(
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: -12f * Deg,
         MinDistance: 1.2f, MaxDistance: 9f, ZoomSpan: ZoomSpan.HeadToFeet);
 
-    /// <summary>The recipe that was "Low-mid full body" until 2026-12-06, renamed and kept number for number (the user
-    /// liked its look as a close shot): the whole body, as far as it takes to keep all of it in 0.85 of the frame,
+    /// <summary>The recipe that was "Low-mid full body" until 2026-12-06, renamed and kept number for number (its
+    /// look suits a close shot): the whole body, as far as it takes to keep all of it in 0.85 of the frame,
     /// looking down 2°, the eye at least 0.38 m above the ground. On a body lying on the ground the whole body is
     /// fitted by the frame's width, so the shot ends close (about 1.9 m), the eye half low (the floor lifts it to about
     /// 9–13° above the look-at). With Zoom / Zoom follow, which fit the head top to the knees, this is a telephoto
     /// head-to-knees picture whose lens narrows (to 15°) as the player orbits toward the feet, where the head and the
-    /// knees line up along the view (docs/DEATH_SHOTS.md §4). Not a low shot: "Allow below ground" does not apply.</summary>
+    /// knees line up along the view. Not a low shot: "Allow below ground" does not apply.</summary>
     public static readonly ShotRecipe LowMidClose = new(DeathShotProfile.LowMidClose, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.85f, Elevation: 2f * Deg,
         MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f);
@@ -195,7 +195,7 @@ public sealed record ShotRecipe(
     /// whole with room around it, about 2.7 m away (1.4 times Low-mid close's; 0.62 would be 1.27 times, 0.50 1.5 times
     /// and over 5 m on a standing body). With Zoom / Zoom follow the lens is fitted to the head top and the feet into
     /// that same 0.55 (<see cref="ZoomSpan.HeadToFeet"/>), so the zoom keeps the whole body and the room, and orbiting
-    /// toward the feet does not turn it into a telephoto close-up (docs/DEATH_SHOTS.md §4). Not a low shot.</summary>
+    /// toward the feet does not turn it into a telephoto close-up. Not a low shot.</summary>
     public static readonly ShotRecipe LowMidFullBody = new(DeathShotProfile.LowMidFullBody, ShotSubject.WholeBody,
         Fov: 0.62f, FrameHeight: 0f, SafeFrame: 0.55f, Elevation: 2f * Deg,
         MinDistance: 1.2f, MaxDistance: 9f, Low: false, EyeFloor: 0.38f, ZoomSpan: ZoomSpan.HeadToFeet);

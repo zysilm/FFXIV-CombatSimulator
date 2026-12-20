@@ -295,7 +295,7 @@ void CrowdFrame(DtCrowd crowd, bool weighted, Vector3 player, Vector3 playerVelo
 // An enemy standing to fight (no goal) with the player standing in it or walking into it, stepped as the plugin steps
 // it; the agents' parameters are the production ones (CombatSimulator/Navigation/CrowdAgentParams.cs, linked). Before
 // (2026-12-08) every agent had a collision query range, so DtCrowd's collision pass pushed the standing enemy out to a
-// radius sum from the player: the user's "enemies pushed away from me, more as I walk into them".
+// radius sum from the player: enemies were pushed away from the player, the more so as the player walked into them.
 void HoldGround()
 {
     const float dt = 1f / 60f;

@@ -4,7 +4,7 @@ using CombatSimulator.Camera.DeathShots;
 
 namespace DeathShots;
 
-/// <summary>What the exported trajectories contain (the P0 data report): durations, the pose class at the start,
+/// <summary>What the exported trajectories contain: durations, the pose class at the start,
 /// when the ragdoll starts and when the body has settled, the size of the position jump where the source changes
 /// from bones to rigid bodies, and the check that the body frame's front agrees with the recorded facing.</summary>
 internal static class Stats

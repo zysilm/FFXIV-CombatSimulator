@@ -2,14 +2,14 @@
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Animation/NpcMotionCues.cs" Link="Production/NpcMotionCues.cs" />
-    <Compile Include="../../CombatSimulator/Animation/NpcStrikeTiming.cs" Link="Production/NpcStrikeTiming.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/MotionAction.cs" Link="Production/MotionAction.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/CombatGeometry.cs" Link="Production/CombatGeometry.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
-    <Compile Include="../../CombatSimulator/Action/EnemyAttackArea.cs" Link="Production/EnemyAttackArea.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/EnemyPhasePlanner.cs" Link="Production/EnemyPhasePlanner.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Action/NpcStrikeTiming.cs" Link="Production/NpcStrikeTiming.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/MotionAction.cs" Link="Production/MotionAction.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/CombatGeometry.cs" Link="Production/CombatGeometry.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Action/EnemyAttackArea.cs" Link="Production/EnemyAttackArea.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="../../CombatSimulator/Actors/Npcs/EnemyPhasePlanner.cs" Link="Production/EnemyPhasePlanner.cs" />
   </ItemGroup>
 </Project>

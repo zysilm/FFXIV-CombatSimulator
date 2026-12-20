@@ -584,8 +584,8 @@ internal sealed class ReplayNearBodies : IHostNearBodies
 }
 
 /// <summary>
-/// The host's pose board as the recording says it answered (PoseBoardRead records, read for mesh collider pieces,
-/// docs/MESH_COLLIDERS.md): each read takes the record its own call produced. Nothing a replay publishes is kept: the
+/// The host's pose board as the recording says it answered (PoseBoardRead records, read for mesh collider
+/// pieces): each read takes the record its own call produced. Nothing a replay publishes is kept: the
 /// other ragdolls that published in the game are not running here.
 /// </summary>
 internal sealed class ReplayPoseBoard : IHostPoseBoard

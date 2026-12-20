@@ -3,7 +3,7 @@ using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 
-// Refactor stage B1: every function moved into CombatantMath / AggroModel must give bit-identical
+// Every function moved into CombatantMath / AggroModel must give bit-identical
 // results to the code it replaced (Original.cs, copied from f3568b9), over a fixed table of edge values
 // and a seeded random sweep. Draw-based functions must also consume the generator identically, and the
 // MP-price lookups must happen in the same number and order. Exit code 1 on any difference.

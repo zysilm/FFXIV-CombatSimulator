@@ -3,8 +3,8 @@
 Run `dotnet run -c Release` from this folder (optional first argument: random cases per function, default 200 000).
 Exit code 0 when every function matches.
 
-Refactor stage B1 moved the pure arithmetic of `NpcAiController` and `CombatCompanionManager` into
-`CombatSimulator/Combat/CombatantMath.cs` and `AggroModel.cs` (linked here). `Original.cs` holds verbatim copies of
+The pure arithmetic of `NpcAiController` and `CombatCompanionManager` was moved into
+`CombatSimulator/Combat/Roster/CombatantMath.cs` and `AggroModel.cs` (linked here). `Original.cs` holds verbatim copies of
 the replaced expressions from commit `f3568b9` (`git show f3568b9:<path>`, line numbers in the comments); only the
 surroundings are adapted (a game-pointer read becomes a parameter, `config` a plain object with the same property
 names, the action-data price lookup a delegate).

@@ -4,8 +4,8 @@
 
 namespace CombatSimulator.Gui;
 
-// The settings the combat overlays read, one small read-only view per overlay or group of overlays
-// (docs/PLUGIN_ARCHITECTURE.md §7). Implemented by Configuration with its own properties, so the stored JSON
+// The settings the combat overlays read, one small read-only view per overlay or group of overlays.
+// Implemented by Configuration with its own properties, so the stored JSON
 // does not change. (The main window reads and writes the settings and keeps the whole Configuration.)
 
 /// <summary>The HP bars over the fighters and on the HUD (<see cref="HpBarOverlay"/>).</summary>

@@ -35,7 +35,7 @@ public unsafe class ActiveCameraController : IDisposable
     private readonly IClientState clientState;
     private readonly IGameInteropProvider gameInterop;
     private readonly ISigScanner sigScanner;
-    private readonly Configuration config;
+    private readonly IActiveCameraSettings config;
     private readonly IPluginLog log;
 
     // getCameraPosition hook (resolved by sig-anchoring against setCameraLookAt) — replaces orbit center
@@ -147,7 +147,7 @@ public unsafe class ActiveCameraController : IDisposable
     public Func<CameraOwner>? GetCurrentOwner;
 
     public ActiveCameraController(IGameInteropProvider gameInterop, IClientState clientState,
-        ISigScanner sigScanner, Configuration config, IPluginLog log)
+        ISigScanner sigScanner, IActiveCameraSettings config, IPluginLog log)
     {
         this.gameInterop = gameInterop;
         this.clientState = clientState;
@@ -465,6 +465,9 @@ public unsafe class ActiveCameraController : IDisposable
         var owner = GetCurrentOwner?.Invoke() ?? CameraOwner.None;
         var modeOwnsAngles = owner is CameraOwner.DynamicCam or CameraOwner.Duel or CameraOwner.DynamicDeath or CameraOwner.CutsceneShot ||
             owner == CameraOwner.External && (ExternalOwnsAngles?.Invoke() ?? true);
+        // A death shot over the user's own Active Camera: the pitch is the shot's, but the configured minimum distance
+        // stays. The shot holds the user's zoom for them, and the game would clamp a closer one to its own minimum.
+        var underDeathShot = userActive && owner == CameraOwner.DynamicDeath;
 
         UpdateCollisionPolicy();
 
@@ -506,7 +509,7 @@ public unsafe class ActiveCameraController : IDisposable
         }
 
         // Camera distance + vertical angle overrides
-        if (IsActive && !modeOwnsAngles)
+        if (IsActive && (!modeOwnsAngles || underDeathShot))
         {
             try
             {
@@ -524,7 +527,7 @@ public unsafe class ActiveCameraController : IDisposable
                     gameCam->MinDistance = Input(Inputs?.MinDistance, config.ActiveCameraMinZoomDistance);
 
                     // Lock vertical angle if configured
-                    if (Inputs?.LockVertical ?? config.ActiveCameraLockVertical)
+                    if (!modeOwnsAngles && (Inputs?.LockVertical ?? config.ActiveCameraLockVertical))
                     {
                         gameCam->DirV = Input(Inputs?.VerticalAngle, config.ActiveCameraVerticalAngle);
                         gameCam->InputDeltaV = 0;
@@ -631,7 +634,9 @@ public unsafe class ActiveCameraController : IDisposable
     // below-ground death shot does not depend on it: its eye is written after the game's collision has run, into the
     // buffers the game stores without another check. The patch only keeps the game's own orbit camera, which is
     // what the shot blends back to, from being pulled about meanwhile. The duel camera hands its eye over the same
-    // way; in Duel mode the patch also stays on while the camera is back with the game for want of an opponent.)
+    // way; in Duel mode the patch also stays on while the camera is back with the game for want of an opponent.
+    // A death shot over the user's Active Camera leaves that camera's own collision setting alone: the shot blends back
+    // to the camera the user then gets, so nothing changes on the frame it ends.)
     public void UpdateCollisionPolicy()
     {
         if (DirectedOrDuel || (IsActive && config.ActiveCameraDisableCollision))

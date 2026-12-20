@@ -13,7 +13,7 @@ namespace CombatSimulator.Gui;
 
 public partial class MainWindow
 {
-    /// <summary>Ragdoll tab > Ragdoll Trigger Profiles (docs/RAGDOLL_TRIGGER_PROFILES.md).</summary>
+    /// <summary>Ragdoll tab > Ragdoll Trigger Profiles.</summary>
     internal RagdollTriggerProfileController? TriggerProfiles { get; set; }
 
     private static readonly Vector4 TriggerProfileWarningColor = new(1f, 0.75f, 0.3f, 1f);

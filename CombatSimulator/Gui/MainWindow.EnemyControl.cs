@@ -148,7 +148,8 @@ public partial class MainWindow
             ImGui.EndCombo();
         }
         if (ImGui.IsItemHovered())
-            ImGui.SetTooltip("Starts and releases the configured grab.");
+            ImGui.SetTooltip("Starts and releases the configured grab.\n" +
+                             "Without grab pairs it only plays and stops the grab animation.");
 
         DrawEnemyControlGrabAnimationPicker();
         DrawEnemyControlGrabPairsList(ctrl);
@@ -234,7 +235,8 @@ public partial class MainWindow
         }
         if (ImGui.IsItemHovered())
             ImGui.SetTooltip("Which animation the creature plays while holding the grab. \"Default\" is the built-in\n" +
-                             "grab-and-hold pose; anything else is an emote's own loop animation, searchable by name.");
+                             "grab-and-hold pose; anything else is an emote's own loop animation, searchable by name.\n" +
+                             "Without grab pairs the grab key plays and stops this animation only.");
     }
 
     private string newEnemyControlGrabProfileName = "";
@@ -499,7 +501,7 @@ public partial class MainWindow
                              "and the other on the pelvis for a carry/lift pose.");
     }
 
-    // ── Grab points picked on the models (docs/ENEMY_CONTROL_GRAB.md §3) ──
+    // ── Grab points picked on the models ──
 
     private int enemyControlAnchorPickPair = -1;
     private bool enemyControlAnchorPickEnemy;

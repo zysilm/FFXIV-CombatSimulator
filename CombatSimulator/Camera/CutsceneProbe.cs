@@ -23,7 +23,7 @@ namespace CombatSimulator.Camera;
 /// position, look-at, view and projection matrices and FOV fields, the playing cutscene's id (Cutscene sheet row) and the
 /// time since it started, and the root and head bones of the characters near the camera. Read-only: it never writes game
 /// memory and calls no game function. Used later to settle whether c116 is the vertical or horizontal FOV and what c117
-/// is (docs/CUTSCENE_SHOTS.md §5).
+/// is.
 /// </summary>
 public sealed unsafe class CutsceneProbe : IDisposable
 {

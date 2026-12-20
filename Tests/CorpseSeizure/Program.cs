@@ -1,7 +1,7 @@
 // Scenario tests for the corpse seizure (CombatSimulator/Battle/CorpseSeizure.cs, linked).
 //
 // Every expectation below was worked out by reading the code as it stood in Plugin.War.cs at commit
-// e93e51e (before refactor stage B3 moved it), not from the moved code. Time steps are powers of two
+// e93e51e (before it was moved), not from the moved code. Time steps are powers of two
 // (1/64 s, 1/4 s) so the float sums are exact and the frame on which something happens is exact.
 
 using System.Globalization;
@@ -468,7 +468,7 @@ const float Dt = 1f / 64f;          // exact in binary
     Check(s, w3.Infos.Count == 1 && w3.Infos[0] == expected3, $"empty line:\n  got      {w3.Infos.FirstOrDefault()}\n  expected {expected3}");
 }
 
-// --- 2026-11-15 review: Enemy Control "On death: Nothing" never takes over the seizer. -------------------------
+// --- Enemy Control "On death: Nothing" never takes over the seizer. -------------------------
 {
     const string s = "seizer-not-taken-when-off";
     var w = new World { TakesOverSeizer = false };
@@ -480,8 +480,8 @@ const float Dt = 1f / 64f;          // exact in binary
     Check(s, w.TakeControlCalls == 0 && w.Grabs == 0, "nobody taken over, no grab");
 }
 
-// --- KillerPossession (CombatSimulator/Battle/KillerPossession.cs): one rule for every battle (2026-11-15, the
-// user's decision): the killer is remembered by id at the lord's fall and taken over only once the battle is lost.
+// --- KillerPossession (CombatSimulator/Combat/Battle/KillerPossession.cs): one rule for every battle:
+// the killer is remembered by id at the lord's fall and taken over only once the battle is lost.
 {
     (KillerPossession<Npc> P, PossessionWorld W, Npc Killer) Make()
     {

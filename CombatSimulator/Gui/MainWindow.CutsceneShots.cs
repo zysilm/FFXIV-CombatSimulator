@@ -9,7 +9,7 @@ using Dalamud.Bindings.ImGui;
 namespace CombatSimulator.Gui;
 
 /// <summary>Camera tab → "Cutscene Shots": pick one of the curated follow shots from the game's own cutscenes for
-/// victory and for death (docs/CUTSCENE_SHOTS.md).</summary>
+/// victory and for death.</summary>
 public partial class MainWindow
 {
     /// <summary>The cutscene shot player; set by the composition root after the window is built.</summary>

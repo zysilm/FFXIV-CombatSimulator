@@ -7,7 +7,7 @@ using CombatSimulator.Camera.DeathShots;
 namespace DeathShots;
 
 /// <summary>
-/// Every dropdown shot side by side, under Default and under Zoom follow (docs/DEATH_SHOTS.md §4): over the recordings
+/// Every dropdown shot side by side, under Default and under Zoom follow: over the recordings
 /// (every trajectory × 16 start cameras: 8 azimuths × far 5 m / near 2.2 m, no input), split into a lying body at rest
 /// and a body in motion. Per shot: distance (eye to look-at), the eye above the ground, the eye's elevation about the
 /// look-at point, the shot's own lens and the lens handed out, the head top to the knees and the head top to the feet as

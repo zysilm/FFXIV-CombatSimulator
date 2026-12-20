@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Offline check of the duel camera (docs/DUEL_CAMERA.md): unit checks of the solver and the opponent picker, and
+  <!-- Offline check of the duel camera: unit checks of the solver and the opponent picker, and
        the metric run over synthetic duels (there are no recordings of two fighters): scripted approach, circling,
        dashes through each other, knock-back, a fighter going down, opponent switches, a wall, a bank, a large
        monster, the player's own camera input, and closed-loop runs where the player moves by the rendered yaw. -->
