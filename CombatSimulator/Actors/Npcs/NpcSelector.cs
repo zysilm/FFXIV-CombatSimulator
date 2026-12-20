@@ -20,7 +20,7 @@ public unsafe class NpcSelector : IDisposable
     private const uint SimulatedEntityIdFloor = 0xF0000000;
 
     private readonly IObjectTable objectTable;
-    private readonly Configuration config;
+    private readonly INpcSelectorSettings config;
     private readonly NpcActionProfileProvider actionProfileProvider;
     private readonly IPluginLog log;
 
@@ -32,7 +32,7 @@ public unsafe class NpcSelector : IDisposable
 
     public NpcSelector(
         IObjectTable objectTable,
-        Configuration config,
+        INpcSelectorSettings config,
         NpcActionProfileProvider actionProfileProvider,
         IPluginLog log)
     {

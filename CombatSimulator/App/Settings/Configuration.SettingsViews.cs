@@ -28,6 +28,9 @@ public partial class Configuration :
     IActionComboSettings, IActionInputSettings, IPlayerHitboxSettings, IPlayerGuardSettings,
     IEnemyAttackSettings, IHitFeedbackSettings, IEnemyAreaDisplaySettings,
     IVirtualEnemyLookAtSettings, IActionDataSettings,
+    // Enemies, taking one over, and the crowd.
+    INpcSelectorSettings, INpcSpawnerSettings, INpcActionProfileSettings, INpcScaleSettings,
+    IMapEnemySensingSettings, IEnemyControlSettings, Spectators.ISpectatorSettings,
     // Animation, voices and effects.
     IAnimationSettings, IVoiceSettings, IArrowImpactSettings, IPlayerWeaponVisibilitySettings,
     // Ragdoll trigger profiles (the ragdolls themselves read the settings through ConfigRagdollSettings).
@@ -50,5 +53,6 @@ public partial class Configuration :
     bool IBattleRuleSettings.Hostages => WarCaptives;
     bool IBattleRuleSettings.Retreat => WarRetreat;
     uint IBattleRuleSettings.CaptiveEmoteId => WarCaptiveEmoteId;
+    IReadOnlyCollection<string> IEnemyControlSettings.DismemberPocBones => DismemberPocBones;
     IReadOnlyDictionary<string, Dictionary<string, List<int>>> IVoiceSettings.EnemyVoiceEntryLabels => EnemyVoiceEntryLabels;
 }

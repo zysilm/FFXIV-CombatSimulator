@@ -24,7 +24,7 @@ public class NpcActionProfileProvider
     private const uint TrainingDummyBNpcBaseId = 541;
 
     private readonly JobActionKitProvider jobKits;
-    private readonly Configuration config;
+    private readonly INpcActionProfileSettings config;
     private readonly IPluginLog log;
 
     /// <summary>Dev-experimental seam: when true, every enemy is stripped of its skill list entirely
@@ -35,7 +35,7 @@ public class NpcActionProfileProvider
     /// <summary>Monster kits from model-family Action rows; wired once the animation layer exists.</summary>
     public MonsterActionKitProvider? MonsterKits { private get; set; }
 
-    public NpcActionProfileProvider(JobActionKitProvider jobKits, Configuration config, IPluginLog log)
+    public NpcActionProfileProvider(JobActionKitProvider jobKits, INpcActionProfileSettings config, IPluginLog log)
     {
         this.jobKits = jobKits;
         this.config = config;

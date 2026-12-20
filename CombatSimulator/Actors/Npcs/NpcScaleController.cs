@@ -20,12 +20,12 @@ namespace CombatSimulator.Effects;
 /// </summary>
 public sealed unsafe class NpcScaleController : IDisposable
 {
-    private readonly Configuration config;
+    private readonly INpcScaleSettings config;
     private readonly NpcSelector npcSelector;
     private readonly IObjectTable objectTable;
     private readonly Dictionary<nint, OriginalScale> originalScales = new();
 
-    public NpcScaleController(Configuration config, NpcSelector npcSelector, IObjectTable objectTable)
+    public NpcScaleController(INpcScaleSettings config, NpcSelector npcSelector, IObjectTable objectTable)
     {
         this.config = config;
         this.npcSelector = npcSelector;

@@ -47,7 +47,7 @@ public unsafe partial class EnemyControlController : IDisposable
     private readonly MovementBlockHook movementBlock;
     private readonly ActiveCameraController activeCamera;
     private readonly VNavmeshIpc vnavmesh;
-    private readonly Configuration config;
+    private readonly IEnemyControlSettings config;
     private readonly IPluginLog log;
 
     // Puts the grab on the body's surface instead of inside it: aims the pull at the hand's grip
@@ -133,7 +133,7 @@ public unsafe partial class EnemyControlController : IDisposable
         RagdollController playerRagdoll, AnimationController animation, BoneTransformService boneService,
         MovementBlockHook movementBlock, ActiveCameraController activeCamera,
         VNavmeshIpc vnavmesh,
-        Configuration config, IPluginLog log)
+        IEnemyControlSettings config, IPluginLog log)
     {
         this.keyState = keyState;
         this.gamepad = gamepad;

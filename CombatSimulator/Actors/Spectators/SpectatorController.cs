@@ -80,7 +80,7 @@ public sealed unsafe partial class SpectatorController : IDisposable
         EmoteTimelinePlayer emotePlayer,
         VNavmeshIpc vnavmesh,
         IClientState clientState,
-        Configuration config,
+        ISpectatorSettings config,
         Func<bool> hasLivingFriendlySide,
         IPluginLog log)
     {

@@ -26,7 +26,7 @@ public unsafe partial class NpcSpawner : IDisposable
     private readonly IObjectTable objectTable;
     private readonly IDataManager dataManager;
     private readonly IClientState clientState;
-    private readonly Configuration config;
+    private readonly INpcSpawnerSettings config;
     private readonly NpcActionProfileProvider actionProfileProvider;
     private readonly Safety.MovementBlockHook movementBlockHook;
     private readonly IPluginLog log;
@@ -121,7 +121,7 @@ public unsafe partial class NpcSpawner : IDisposable
         IObjectTable objectTable,
         IDataManager dataManager,
         IClientState clientState,
-        Configuration config,
+        INpcSpawnerSettings config,
         NpcActionProfileProvider actionProfileProvider,
         Safety.MovementBlockHook movementBlockHook,
         IPluginLog log)

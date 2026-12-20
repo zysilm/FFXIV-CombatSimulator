@@ -71,7 +71,7 @@ public sealed unsafe class EnemyControlGrabConformSolver : IDisposable
 
     private readonly BoneTransformService boneService;
     private readonly RagdollController playerRagdoll;
-    private readonly Configuration config;
+    private readonly IEnemyControlGrabConformSettings config;
     private readonly IPluginLog log;
 
     private sealed class ConformInstance
@@ -106,7 +106,7 @@ public sealed unsafe class EnemyControlGrabConformSolver : IDisposable
     private readonly List<int> pendingRemovals = new();
 
     public EnemyControlGrabConformSolver(BoneTransformService boneService, RagdollController playerRagdoll,
-        Configuration config, IPluginLog log)
+        IEnemyControlGrabConformSettings config, IPluginLog log)
     {
         this.boneService = boneService;
         this.playerRagdoll = playerRagdoll;

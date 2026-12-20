@@ -22,7 +22,7 @@ public sealed unsafe class MapEnemyController
     private const uint SimulatedEntityIdFloor = 0xF0000000;
 
     private readonly IObjectTable objectTable;
-    private readonly Configuration config;
+    private readonly IMapEnemySensingSettings config;
     private readonly NpcSelector npcSelector;
     private readonly CombatEngine combatEngine;
     private readonly Func<IReadOnlyList<CombatCompanion>> getCompanions;
@@ -37,7 +37,7 @@ public sealed unsafe class MapEnemyController
 
     public MapEnemyController(
         IObjectTable objectTable,
-        Configuration config,
+        IMapEnemySensingSettings config,
         NpcSelector npcSelector,
         CombatEngine combatEngine,
         Func<IReadOnlyList<CombatCompanion>> getCompanions,

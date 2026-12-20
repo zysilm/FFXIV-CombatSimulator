@@ -30,7 +30,7 @@ public sealed unsafe partial class SpectatorController
     private const double PendingBridgeLifetimeSeconds = 5d;
     private const byte DefaultBalloonParentBone = 25;
 
-    private readonly Configuration config;
+    private readonly ISpectatorSettings config;
     private readonly List<PendingBridgeMessage> pendingBridgeMessages = new();
     private readonly object pendingBridgeLock = new();
 
