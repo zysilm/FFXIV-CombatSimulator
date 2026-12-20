@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using CombatSimulator.ActionCombat;
 
 namespace CombatSimulator.Animation;
 
@@ -11,7 +12,7 @@ internal enum MotionEffect { Play, OnPlayer, Wait, Drop }
 /// holds a slot, or without one while it is at the player: from its start until it is known to miss, and for good once
 /// it hits.
 /// </summary>
-internal sealed class SkillUse(SkillVfxPolicy policy, float cameraDistance, bool atPlayer, bool auto = false)
+internal sealed class SkillUse(SkillVfxPolicy policy, float cameraDistance, bool atPlayer, bool auto = false) : ISkillShow
 {
     private bool atPlayer = atPlayer, decided, missed, struck, impactOnPlayer;
     private readonly HashSet<string> motionFiles = new(StringComparer.OrdinalIgnoreCase);
@@ -103,6 +104,11 @@ internal sealed class SkillUse(SkillVfxPolicy policy, float cameraDistance, bool
         ReachesPlayer = reachesPlayer;
         Hold();
     }
+
+    // What its telegraph uses.
+    bool ISkillShow.Auto => Auto;
+    void ISkillShow.Contact(bool reachesPlayer, bool last) => Contact(reachesPlayer, last);
+    void ISkillShow.Hold(bool reachesPlayer) => Hold(reachesPlayer);
 
     internal bool Over => until <= policy.Now &&
         (policy.Frame - heldFrame > 1 || policy.Now - Since >= SkillVfxPolicy.MaxHoldSeconds);

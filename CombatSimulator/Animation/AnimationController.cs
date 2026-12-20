@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
 using System.Runtime.InteropServices;
+using CombatSimulator.ActionCombat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Game.ClientState.Conditions;
@@ -24,7 +25,7 @@ using GameUIState = FFXIVClientStructs.FFXIV.Client.Game.UI.UIState;
 
 namespace CombatSimulator.Animation;
 
-public unsafe class AnimationController : IDisposable, ICombatPresentation
+public unsafe class AnimationController : IDisposable, ICombatPresentation, IWindupPresentation
 {
     private readonly IPluginLog log;
     private readonly IClientState clientState;
@@ -2414,6 +2415,17 @@ public unsafe class AnimationController : IDisposable, ICombatPresentation
         }
         return selection;
     }
+
+    // The telegraphs' calls to internal members.
+    ISkillShow? IWindupPresentation.BeginSkill(uint caster, bool autoAttack, bool atPlayer) => BeginSkill(caster, autoAttack, atPlayer);
+    NpcModelActionSelection IWindupPresentation.PrepareWindup(SimulatedNpc npc, uint actionId, out int[] frames, out int? projectileFlyText)
+        => PrepareWindup(npc, actionId, out frames, out projectileFlyText);
+    (ushort Timeline, string Path, float Impact)? IWindupPresentation.PrepareRangedRelease(SimulatedNpc npc, uint actionId, bool auto)
+        => PrepareRangedRelease(npc, actionId, auto);
+    bool IWindupPresentation.PlayRangedRelease(SimulatedNpc npc, uint target, ushort timeline, string path)
+        => PlayRangedRelease(npc, target, timeline, path);
+    bool IWindupPresentation.HasReleaseVfx(string path) => HasReleaseVfx(path);
+    float IWindupPresentation.SwingRate(uint entityId) => SwingRate(entityId);
 
     /// <summary>
     /// Plays a selected model-family windup toward the supplied target and reports whether that

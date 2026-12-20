@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><DefineConstants>$(DefineConstants);KITS</DefineConstants></PropertyGroup>
   <ItemGroup>
-    <Compile Include="../../CombatSimulator/Animation/SkillVfxPolicy.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Animation/SkillVfxPolicy.cs;../../CombatSimulator/Combat/Action/ISkillShow.cs" LinkBase="Production" />
     <!-- The simulated battle: the plugin's own attack step (skills, cooldowns, MP, the skill rate limit, locks). -->
     <Compile Include="../../CombatSimulator/Combat/Action/NpcStrikeTiming.cs;../../CombatSimulator/Combat/Roster/ActorVisualState.cs;../../CombatSimulator/Combat/Roster/ActorVisualStateKind.cs" LinkBase="Production" />
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatStep.cs;../../CombatSimulator/Combat/Roster/Combatant.cs;../../CombatSimulator/Combat/Roster/CombatantAiState.cs;../../CombatSimulator/Combat/Roster/CombatantMath.cs;../../CombatSimulator/Combat/Roster/ICombatAiSettings.cs" LinkBase="Production" />

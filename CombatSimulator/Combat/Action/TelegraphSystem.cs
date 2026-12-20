@@ -63,7 +63,7 @@ public sealed class ActiveTelegraph
     /// <summary>Cast/channel VFX already spawned when this telegraph began — the strike skips it.</summary>
     public bool CastVfxPlayed;
     /// <summary>Whether its skill effects are shown (Limited); null in the other modes.</summary>
-    internal SkillUse? VfxUse;
+    internal ISkillShow? VfxUse;
     // After the circle closes (perfect moment), a short window where a late guard still counts.
     public bool InGrace;
     public float GraceRemaining;
@@ -96,7 +96,7 @@ public sealed class TelegraphSystem
     private const float RecoveryDuration = 0.3f;
 
     private readonly CombatEngine combatEngine;
-    private readonly AnimationController animationController;
+    private readonly IWindupPresentation animationController;
     private readonly IEnemyAttackSettings config;
     private readonly Func<bool> playerGuardActive;
     private readonly Action playerPerfectGuard;
@@ -119,7 +119,7 @@ public sealed class TelegraphSystem
 
     public TelegraphSystem(
         CombatEngine combatEngine,
-        AnimationController animationController,
+        IWindupPresentation animationController,
         IEnemyAttackSettings config,
         Func<bool> playerGuardActive,
         Action playerPerfectGuard,
