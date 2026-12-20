@@ -13,20 +13,35 @@ BASE="${ARCH_BASE:-$(cygpath -m "$repo")/docs/arch/baseline}"; OUT="${ARCH_OUT:-
 REC="$(cygpath -m "$APPDATA")/XIVLauncher/pluginConfigs/CombatSimulator/ragdoll-rec"
 group="$1"; shift; il=0; max=; names=()
 while [ $# -gt 0 ]; do case "$1" in --il) il=1;; --max) max="$2"; shift;; *) names+=("$1");; esac; shift; done
-fail=0; bad() { echo "FAIL  $*"; fail=1; }; ok() { echo "ok    $*"; }
+fail=0; looks=0; bad() { echo "FAIL  $*"; fail=1; }; look() { echo "look  $*"; looks=$((looks+1)); }; ok() { echo "ok    $*"; }
 cd "$repo"; mkdir -p "$OUT/tests" "$OUT/replay"
 check="$here/bin/out/ArchCheck.dll"
 tool() { dotnet build "$here/ArchCheck.csproj" -c Release -o "$here/bin/out" -v q --nologo >/dev/null </dev/null; }
 same() { if cmp -s "$BASE/$1" "$OUT/$1"; then ok "$1 identical"; else bad "$1 differs: $(diff "$BASE/$1" "$OUT/$1" | grep -c '^[<>]') lines (diff $BASE/$1 $OUT/$1)"; fi; }
 
-# The IL of a build against the baseline. The field initialisers of a partial class run in the path order of its files, so a
-# move may reorder a constructor: accepted (and named) when only constructors differ and their lines are the same ones.
+# The IL of a build against the baseline. The only difference let through is the order of field initialisers within one
+# constructor (they run in the path order of a partial class's files); "look" when a person must judge that order.
 sameil() {
-  local f="il-$1.txt" d; cmp -s "$BASE/$f" "$OUT/$f" && { ok "$f identical"; return; }
-  d="$(diff "$BASE/$f" "$OUT/$f" | grep '^[<>]')"
-  if ! grep -qvE '^. M [^ ]+::\.c?ctor ' <<<"$d" && cmp -s <(dotnet "$check" --il "$BASE/$1/CombatSimulator.dll" ::.c </dev/null | sort) <(dotnet "$check" --il "$OUT/$1/CombatSimulator.dll" ::.c </dev/null | sort)
-  then ok "$f identical but for the order of field initialisers in: $(grep -oE '[^ ]+::\.c?ctor' <<<"$d" | sort -u | tr '\n' ' ')"
-  else bad "$f differs: $(wc -l <<<"$d") lines (diff $BASE/$f $OUT/$f)"; fi
+  local word rest n=0; cmp -s "$BASE/il-$1.txt" "$OUT/il-$1.txt" && { ok "il-$1.txt identical"; return; }
+  while read -r word rest; do
+    n=1; case "$word" in ok|look|bad) $word "il-$1.txt $rest";; *) bad "il-$1.txt $word $rest";; esac
+  done < <(dotnet "$check" --il-compare "$BASE/$1/CombatSimulator.dll" "$OUT/$1/CombatSimulator.dll" 2>&1 </dev/null | tr -d "\r")
+  [ $n = 1 ] || bad "il-$1.txt: no answer from ArchCheck"
+}
+# A test's output without what differs from run to run of the same code. Only the number is blanked, the line stays.
+# An id 0 means "nothing found" and stays visible.
+steady() { # <project> <file>
+  local f=(-e "/\.cs\([0-9]+,[0-9]+\): warning [A-Z]+[0-9]+: /d") # compiler output: its order varies, a cached build has none
+  case "$1" in
+    CombatMathIdentity) f+=(-e "s/^(.{42} *[0-9]+ +[0-9]+) +[0-9]+$/\1 #/");; # the last column: NaN payloads
+    Navigation) f+=(-e "s/\b(poly) [1-9][0-9]*/\1 #/g; s/(island piece|on the island) [1-9][0-9]*/\1 #/; s/^(built [0-9]+ triangles in) [0-9]+ ms/\1 #/"
+      -e "s/^( *updates over 3 ms after the first second:) [0-9]+ of ([0-9]+), [0-9]+ of them during a GC; [0-9]+ gen-0 GCs/\1 # of \2, # #/"
+      -e "/^ *crowd update: mean /s/[0-9.]+ ms/#/g");;
+    RagdollHullFit) f+=(-e "s/read [0-9]+ ms, fit [0-9]+ ms/read #, fit #/; /^Cost per physics step /s/[0-9.]+ us/#/g");;
+    NpcWeaponBlocks) f+=(-e "/^Cache build /s/[0-9]+ ms/#/");;
+    DeathShots) f+=(-e "/^metric run: /s/[0-9.]+ s\r?$/#/");;
+  esac
+  sed -E "${f[@]}" "$2"
 }
 
 build() { # G1 G2 G5, G13 with --il
@@ -36,7 +51,7 @@ build() { # G1 G2 G5, G13 with --il
     nice -n 10 dotnet build CombatSimulator/CombatSimulator.csproj -c Release "${def[@]}" -o "$OUT/$kind" --no-incremental --nologo >"$OUT/build-$kind.log" 2>&1 </dev/null \
       || { bad "build $kind: $(grep -m3 -E 'error ' "$OUT/build-$kind.log")"; continue; }
     grep -oE 'warning [A-Z]+[0-9]+' "$OUT/build-$kind.log" | sort | uniq -c >"$OUT/warnings-$kind.txt"
-    tool; dotnet "$check" --resources "$OUT/$kind/CombatSimulator.dll" >"$OUT/resources-$kind.txt" </dev/null
+    tool || bad "ArchCheck does not build"; dotnet "$check" --resources "$OUT/$kind/CombatSimulator.dll" >"$OUT/resources-$kind.txt" </dev/null
     dotnet "$check" --il "$OUT/$kind/CombatSimulator.dll" >"$OUT/il-$kind.txt" </dev/null
     ok "build $kind"
     [ "$group" = baseline ] && continue
@@ -53,7 +68,7 @@ arch() { # G3 G4 G10 G11
   [ "$group" = baseline ] && return
   same private.txt
   if [ $il = 1 ]; then same hashes.txt; same signatures-pub.txt; same signatures-full.txt
-  else for s in pub full; do echo "info  signatures-$s: removed $(comm -23 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l), added $(comm -13 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l)"; done; fi
+  else for s in pub full; do echo "info  signatures-$s: removed $(LC_ALL=C comm -23 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l), added $(LC_ALL=C comm -13 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l)"; done; fi
 }
 tests() { # G6 G7 G12: reads the builds of "build"
   [ ${#names[@]} = 0 ] && for p in Tests/*/*.csproj; do p="$(basename "$p" .csproj)"; case "$p" in ArchCheck|RagdollReplay|GearDropProbe|PartialCut) ;; *) names+=("$p");; esac; done
@@ -65,8 +80,8 @@ tests() { # G6 G7 G12: reads the builds of "build"
     echo "$code" >"$OUT/tests/$p.exit"
     [ "$group" = baseline ] && { echo "$p exit $code ${SECONDS}s | $(tail -1 "$OUT/tests/$p.txt" | cut -c1-110)"; continue; }
     if [ "$code" != "$(cat "$BASE/tests/$p.exit")" ]; then bad "$p exit $code, baseline $(cat "$BASE/tests/$p.exit")"
-    elif diff <(grep -vE '[0-9] ?(ms|s|µs)\b|warning|elapsed' "$BASE/tests/$p.txt") <(grep -vE '[0-9] ?(ms|s|µs)\b|warning|elapsed' "$OUT/tests/$p.txt") >"$OUT/tests/$p.diff"; then ok "$p"
-    else echo "look  $p: same exit code, output differs in $(grep -c '^[<>]' "$OUT/tests/$p.diff") lines ($OUT/tests/$p.diff)"; fi
+    elif diff <(steady "$p" "$BASE/tests/$p.txt") <(steady "$p" "$OUT/tests/$p.txt") >"$OUT/tests/$p.diff"; then ok "$p"
+    else bad "$p: same exit code, output differs in $(grep -c '^[<>]' "$OUT/tests/$p.diff") lines ($OUT/tests/$p.diff)"; fi
   done
 }
 replay() { # G8: the public build of "build"
@@ -89,4 +104,4 @@ case "$group" in
   all) build; arch; tests; replay;;
   *) sed -n 2,9p "$0"; exit 2;;
 esac
-[ $fail = 0 ] && echo "GATES PASSED ($group)" || echo "GATES FAILED ($group)"; exit $fail
+[ $fail = 0 ] && echo "GATES PASSED ($group)$([ $looks = 0 ] || echo ", $looks to be judged by a person (look)")" || echo "GATES FAILED ($group)"; exit $fail

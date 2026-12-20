@@ -1,8 +1,9 @@
 // Architecture check. Usage:
 //   ArchCheck <pluginDir> <rules.json> [--refs dir]... [--max N] [--report file] [--signatures file] [--private]
 //   ArchCheck --resources <dll>          (prints the embedded resource names of a built assembly, sorted)
-//   ArchCheck --il <dll> [text]          (one line per type, field and method with a hash of its body; see IlDump.cs;
+//   ArchCheck --il <dll> [text]          (the metadata and a hash of every method body, one line per item; see IlDump.cs;
 //                                         with text: the bodies of the methods whose name contains it)
+//   ArchCheck --il-compare <old> <new>   (ok / look / bad lines; exit 1 on bad)
 // A violation is one (file, type) pair where the file's module may not use the type's module: a module may use only
 // modules in layers below its own, and never another module of its own layer.
 using System.Reflection.Metadata;
@@ -28,6 +29,8 @@ if (args.Length >= 2 && args[0] == "--il")
     return 0;
 }
 
+if (args.Length >= 3 && args[0] == "--il-compare") return IlDump.Compare(args[1], args[2]) ? 0 : 1;
+
 var root = Path.GetFullPath(args[0]).Replace('\\', '/').TrimEnd('/');
 var rulesDoc = JsonDocument.Parse(File.ReadAllText(args[1])).RootElement;
 var refDirs = new List<string>();
@@ -46,6 +49,12 @@ var rank = new Dictionary<string, int>();
 var layers = rulesDoc.GetProperty("layers").EnumerateArray().ToList();
 for (int i = 0; i < layers.Count; i++)
     foreach (var m in layers[i].GetProperty("modules").EnumerateArray()) rank[m.GetString()] = layers.Count - i;
+
+var full = new SymbolDisplayFormat(SymbolDisplayGlobalNamespaceStyle.Included, SymbolDisplayTypeQualificationStyle.NameAndContainingTypesAndNamespaces,
+    (SymbolDisplayGenericsOptions)7, (SymbolDisplayMemberOptions)0xFF & ~SymbolDisplayMemberOptions.IncludeAccessibility, SymbolDisplayDelegateStyle.NameAndSignature,
+    SymbolDisplayExtensionMethodStyle.StaticMethod, (SymbolDisplayParameterOptions)0xFF & ~SymbolDisplayParameterOptions.IncludeOptionalBrackets,
+    SymbolDisplayPropertyStyle.ShowReadWriteDescriptor, SymbolDisplayLocalOptions.None, SymbolDisplayKindOptions.IncludeTypeKeyword,
+    SymbolDisplayMiscellaneousOptions.UseSpecialTypes | SymbolDisplayMiscellaneousOptions.EscapeKeywordIdentifiers | SymbolDisplayMiscellaneousOptions.IncludeNullableReferenceTypeModifier);
 
 var files = Directory.GetFiles(root, "*.cs", SearchOption.AllDirectories).Select(f => f.Replace('\\', '/'))
     .Where(f => !f.Contains("/bin/") && !f.Contains("/obj/") && !f.Contains("/Tests/") && (withPrivate || !f.Contains("/Dev/Experimental/")))
@@ -75,20 +84,37 @@ string ModuleOf(string rel)
 }
 INamedTypeSymbol Outer(INamedTypeSymbol t) { while (t.ContainingType != null) t = t.ContainingType; return t.OriginalDefinition; }
 
+// Everything another file can depend on: containing type, types, names, defaults, modifiers, constraints, bases.
+string Signature(ISymbol m)
+{
+    var text = m.ToDisplayString(full);
+    if (m is IFieldSymbol { HasConstantValue: true } f && !text.Contains(" = ")) text += " = " + f.ConstantValue;
+    if (m is INamedTypeSymbol t)
+    {
+        text = string.Concat(new[] { (t.IsStatic, "static "), (t.IsAbstract && t.TypeKind == TypeKind.Class, "abstract "), (t.IsSealed && t.TypeKind == TypeKind.Class, "sealed ") }
+            .Where(x => x.Item1).Select(x => x.Item2)) + text;
+        var bases = (t.TypeKind == TypeKind.Enum ? new[] { t.EnumUnderlyingType } : t.TypeKind == TypeKind.Class && t.BaseType != null ? new[] { t.BaseType } : new INamedTypeSymbol[0])
+            .Concat(t.Interfaces.OrderBy(i => i.ToDisplayString(full), StringComparer.Ordinal));
+        text += " : " + string.Join(", ", bases.Select(b => b.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat)));
+    }
+    return m.DeclaredAccessibility + " " + m.Kind + " " + text.Replace("\n", "\\n").Replace("\r", "\\r");
+}
+
 if (signatures != null)
 {
-    var lines = new SortedSet<string>(StringComparer.Ordinal);
+    var lines = new List<string>();
     void Walk(INamespaceOrTypeSymbol s)
     {
         foreach (var m in s.GetMembers())
         {
             if (m is INamespaceSymbol ns) { Walk(ns); continue; }
             if (!m.Locations.Any(l => l.IsInSource) || m.IsImplicitlyDeclared) continue;
-            lines.Add(m.DeclaredAccessibility + " " + m.Kind + " " + m.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat));
+            lines.Add(Signature(m));
             if (m is INamedTypeSymbol t) Walk(t);
         }
     }
     Walk(comp.Assembly.GlobalNamespace);
+    lines.Sort(StringComparer.Ordinal);
     File.WriteAllLines(signatures, lines);
     Console.WriteLine($"signatures: {lines.Count} lines -> {signatures}");
 }
