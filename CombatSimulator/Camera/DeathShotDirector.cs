@@ -109,6 +109,9 @@ public sealed unsafe class DeathShotDirector : IDisposable
     /// <summary>True while a cutscene shot holds the camera (not while it blends out): the death shot waits.</summary>
     public Func<bool>? CutsceneOwnsCamera { get; set; }
 
+    /// <summary>The shot also runs over the user's Active Camera (it then does not ask EnableDeathCamera).</summary>
+    public Func<bool>? AllowOverActiveCamera { get; set; }
+
     // ---- shot state ----
     private State state = State.Idle;
     private bool ranThisFrame;
@@ -240,8 +243,14 @@ public sealed unsafe class DeathShotDirector : IDisposable
     // Per frame
     // ------------------------------------------------------------------
 
-    private bool DeathCameraEnabled => config.EnableDeathCamera && !config.EnableActiveCamera &&
-        (config.EnableDynamicCamera || config.EnableDuelCamera);
+    private bool OverActiveCamera => config.EnableActiveCamera && AllowOverActiveCamera?.Invoke() == true;
+
+    private bool DeathCameraEnabled => config.EnableActiveCamera ? OverActiveCamera
+        : config.EnableDeathCamera && (config.EnableDynamicCamera || config.EnableDuelCamera);
+
+    /// <summary>The Active Camera makes way now (CameraModeCoordinator.ActiveCameraStepsAside): a shot runs or blends
+    /// out over it. Never in a scene, whose own camera must not be let through by it.</summary>
+    public bool ActiveCameraStepsAside => IsRunning && OverActiveCamera && !sceneActive();
 
     /// <summary>CombatEvents.BeforePlayerDeath: the player's death animation starts now, and with it the ragdoll is
     /// armed (when ragdolls are on). Until then a shot that already runs (the player has been down since the killing
@@ -308,7 +317,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     public void OnSimulationReset() => Stop("simulation reset");
 
     /// <summary>
-    /// Every framework tick (before the coordinator applies): in Directed or Duel, with a simulation running and the player
+    /// Every framework tick (before the coordinator applies): where <see cref="DeathCameraEnabled"/>, with a simulation running and the player
     /// down, the death shot runs; a player back on their feet gets the camera back over 0.3 s; anything else ends it
     /// at once.
     /// </summary>
@@ -458,7 +467,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         // A cutscene shot (or anything else above the death shot) has the camera: wait, and start again from the
         // camera it leaves.
         var above = CutsceneOwnsCamera?.Invoke() == true ? CameraOwner.CutsceneShot : coordinator.CurrentOwner;
-        if (above > CameraOwner.DynamicDeath)
+        // The Active Camera has it until the shot runs, and makes way then.
+        if (above > CameraOwner.DynamicDeath && !(above == CameraOwner.UserActiveCam && OverActiveCamera))
         {
             if (state != State.Waiting)
             {

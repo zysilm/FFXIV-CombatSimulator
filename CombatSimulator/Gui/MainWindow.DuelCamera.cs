@@ -66,8 +66,6 @@ public partial class MainWindow
 
     private void DrawDeathCameraSection()
     {
-        if (config.EnableActiveCamera || !(config.EnableDynamicCamera || config.EnableDuelCamera))
-            return;
         if (!ImGui.CollapsingHeader("Death Camera (for Directed and Duel Camera)"))
             return;
 

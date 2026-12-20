@@ -186,12 +186,36 @@ var settings = new JsonSerializerSettings
         new() { NpcBone = "j_te_r", PlayerBone = "j_kubi", NpcAnchor = At("j_te_r", 0.03f), PlayerAnchor = At("j_kubi", -0.03f) },
         new() { NpcBone = "j_te_r", PlayerBone = "j_kubi" },                                          // plain duplicate
     };
-    var changed = EnemyControlGrabPairList.Deduplicate(pairs, ensureOne: true);
+    var changed = EnemyControlGrabPairList.Deduplicate(pairs);
     Check(changed && pairs.Count == 4, $"dedupe keeps the 4 different holds (kept {pairs.Count})");
     Check(pairs.Count(p => p.PlayerAnchor == null && p.NpcAnchor == null) == 1, "plain duplicate dropped once");
     Check(pairs.All(p => p.NpcBone == "j_te_r"), "dedupe trims bone names");
     var empty = new List<EnemyControlGrabPairConfig>();
-    Check(EnemyControlGrabPairList.Deduplicate(empty, ensureOne: true) && empty.Count == 1 && empty[0].NpcAnchor == null, "empty list gets the default pair");
+    Check(!EnemyControlGrabPairList.Deduplicate(empty) && empty.Count == 0, "empty list stays empty");
+    Check(EnemyControlGrabPairList.CopyForUse(new EnemyControlGrabProfile().Pairs).Count == 0, "profile without pairs loads without pairs");
+}
+
+// ── 4b. The saved pair list in the configuration itself (Configuration.EnemyControl.cs), loaded as Dalamud loads it ──
+{
+    CombatSimulator.Configuration Load(string text)
+    {
+        var loaded = JsonConvert.DeserializeObject<CombatSimulator.Configuration>(text, settings)!;
+        loaded.SeedEnemyControlGrabProfiles();
+        return loaded;
+    }
+    string Bones(CombatSimulator.Configuration c) => string.Join(" ", c.EnemyControlGrabPairs.Select(p => $"{p.NpcBone}>{p.PlayerBone}"));
+    var fresh = new CombatSimulator.Configuration();
+    fresh.SeedEnemyControlGrabProfiles();
+    Check(Bones(fresh) == "j_te_r>j_kubi", $"new configuration has the default pair ({Bones(fresh)})");
+    Check(Bones(Load("{}")) == "j_te_r>j_kubi", "configuration without the key gets the default pair");
+    var two = Load("""{"EnemyControlGrabPairs":[{"NpcBone":"j_te_l","PlayerBone":"j_kosi"},{"NpcBone":"j_te_l","PlayerBone":"j_kao"}]}""");
+    Check(Bones(two) == "j_te_l>j_kosi j_te_l>j_kao", $"two saved pairs load without an extra one ({Bones(two)})");
+    two.EnemyControlGrabPairs.Clear();
+    var emptied = JsonConvert.SerializeObject(two, settings);
+    Check(emptied.Contains("\"EnemyControlGrabPairs\":[]"), "an emptied list is saved empty");
+    var reloaded = Load(emptied);
+    Check(reloaded.EnemyControlGrabPairs.Count == 0 && reloaded.Saves == 0, $"and stays empty after a reload ({Bones(reloaded)})");
+    Check(reloaded.EnemyControlGrabProfiles.Count == 2, "with the two built-in profiles once each");
 }
 
 // ── 5. Arm pose override in profiles (restored 2026-11-21): stored next to the anchors ──

@@ -19,6 +19,7 @@ public sealed class DevExperimentalStub : IDevExperimental
     public bool NpcAutoAttackOnly => false;
     public bool VirtualEnemyStripBodyLegs => false;
     public bool VirtualEnemyStripAccessories => false;
+    public bool DeathShotOverActiveCamera => false;
     public bool SuppressEnemyInitiation => false;
     public void OnPlayerAttackLanded() { }
     public bool TryReplacePlayerAttack(uint actionId, ulong targetEntityId) => false;

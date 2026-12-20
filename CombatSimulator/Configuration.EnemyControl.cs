@@ -29,7 +29,9 @@ public partial class Configuration
     // One pair per hold: which of the creature's own bones grabs, and which of the grabbed body's
     // bones it catches. Arbitrarily many can be live at once — e.g. one hand on the neck, the other
     // on the pelvis, for a carry/lift pose — so this is a list rather than a single fixed pair. The
-    // default seeds exactly the old single-pair behavior for configs written before this existed.
+    // default seeds exactly the old single-pair behavior for configs written before this existed. A saved list replaces
+    // it (Newtonsoft would append to it), so a saved empty list stays empty: the grab key then only plays the animation.
+    [Newtonsoft.Json.JsonProperty(ObjectCreationHandling = Newtonsoft.Json.ObjectCreationHandling.Replace)]
     public List<EnemyControlGrabPairConfig> EnemyControlGrabPairs { get; set; } =
         new() { new EnemyControlGrabPairConfig() };
     // Which animation the creature plays while holding a grab. 0 = the built-in grab-and-hold pose
@@ -133,11 +135,11 @@ public partial class Configuration
 
         EnemyControlGrabPairs ??= new List<EnemyControlGrabPairConfig>();
         EnemyControlGrabProfiles ??= new List<EnemyControlGrabProfile>();
-        changed |= DeduplicateEnemyControlGrabPairs(EnemyControlGrabPairs, ensureOne: true);
+        changed |= EnemyControlGrabPairList.Deduplicate(EnemyControlGrabPairs);
         foreach (var profile in EnemyControlGrabProfiles)
         {
             profile.Pairs ??= new List<EnemyControlGrabPairConfig>();
-            changed |= DeduplicateEnemyControlGrabPairs(profile.Pairs, ensureOne: false);
+            changed |= EnemyControlGrabPairList.Deduplicate(profile.Pairs);
         }
 
         if (!EnemyControlGrabProfiles.Exists(p => p.Name == "Default"))
@@ -197,10 +199,6 @@ public partial class Configuration
 
         if (changed) Save();
     }
-
-    // Pairs differ by bones AND anchors (two picked points under the same pair of bones are two holds).
-    private static bool DeduplicateEnemyControlGrabPairs(List<EnemyControlGrabPairConfig> pairs, bool ensureOne)
-        => EnemyControlGrabPairList.Deduplicate(pairs, ensureOne);
 
     // A development build of 2026-12-13 briefly stored On death as one number, EnemyControlOnDeath (0 Nothing,
     // 1 Control killer, 2 Drag control), and retired EnemyControlControlKiller. Back to the switch plus a separate

@@ -118,6 +118,8 @@ internal sealed unsafe class CameraModule
             () => m.Actors.EnemyControl.IsHoldingGrab,
             sceneActive, condition, clientState, log);
         deathShotDirector.CutsceneOwnsCamera = () => cutsceneShotDirector.OwnsCamera;
+        deathShotDirector.AllowOverActiveCamera = () => m.SafetyDev.DevExperimental.DeathShotOverActiveCamera;
+        cameraModeCoordinator.ActiveCameraStepsAside = () => deathShotDirector.ActiveCameraStepsAside;
         duelCameraDirector = new DuelCameraDirector(
             m.Config, cameraModeCoordinator, combatEngine, npcSelector, boneTransformService, m.Combat.Telegraphs,
             RagdollFor,

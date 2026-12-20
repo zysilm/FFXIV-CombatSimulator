@@ -117,6 +117,7 @@ public unsafe partial class EnemyControlController : IDisposable
     private uint grabAttackResolvedEmoteId = uint.MaxValue;
     private bool grabAttackLoopResolveWarned;
     private bool grabAttackActive;
+    private bool grabEmotePlaying; // the grab key without grab pairs: the animation alone, nothing is held
     private bool grabAttackRestorePending;
     private bool grabAttackTimelineCaptured;
     private ushort grabAttackSavedBaseOverride;
@@ -470,7 +471,7 @@ public unsafe partial class EnemyControlController : IDisposable
     {
         // Keyboard attack key (configurable) + gamepad Cross/South button.
         var down = Down((VirtualKey)config.EnemyControlAttackKey) || gamepad.Raw(GamepadButtons.South) != 0;
-        if (down && !prevAttackKeyDown) OnAttackInput(); // edge trigger
+        if (down && !prevAttackKeyDown && !ToggleGrabEmote()) OnAttackInput(); // edge trigger
         prevAttackKeyDown = down;
     }
 
@@ -499,6 +500,29 @@ public unsafe partial class EnemyControlController : IDisposable
             ToggleGrabAttack();
     }
 
+    /// <summary>
+    /// The grab key with no grab pairs configured: plays the grab animation alone, and the next press stops it (also
+    /// when a pair was added meanwhile). False when the press is a grab's. Key presses only: what calls
+    /// <see cref="OnAttackInput"/> itself (the corpse carrying) wants a hold or nothing.
+    /// </summary>
+    private bool ToggleGrabEmote()
+    {
+        if (grabEmotePlaying)
+        {
+            grabEmotePlaying = false;
+            RestoreGrabAttackTimeline();
+            return true;
+        }
+        if (ExternalControlActive || grabAttackActive || config.EnemyControlGrabPairs.Count > 0) return false;
+
+        CaptureGrabAttackTimeline();
+        // As for a grab: young and elder bodies need the adult male file before the pose is first set.
+        BodyTypeAnimationFallback.EnsureEmoteFiles((Character*)controlledAddress, ResolveGrabAnimationTimeline(config.EnemyControlGrabEmoteId));
+        grabAttackRestorePending = false;
+        grabEmotePlaying = true; // TickGrabAttack applies it, now and whenever the creature stands still
+        return true;
+    }
+
     public void CancelGrabAttack()
     {
         foreach (var pair in activeGrabPairs)
@@ -516,6 +540,7 @@ public unsafe partial class EnemyControlController : IDisposable
         activeGrabPairs.Clear();
 
         grabAttackActive = false;
+        grabEmotePlaying = false;
         grabAttackRestorePending = false;
         RestoreGrabAttackTimeline();
     }
@@ -547,6 +572,7 @@ public unsafe partial class EnemyControlController : IDisposable
             return;
         }
 
+        grabEmotePlaying = false; // a hold takes the animation over
         CaptureGrabAttackTimeline();
         // Young and elder bodies lack most emote files: swap in the adult male file before the pose
         // is first set (ApplyGrabAttackTimeline may wait while locomotion owns the timeline).
@@ -854,6 +880,8 @@ public unsafe partial class EnemyControlController : IDisposable
                 }
             }
         }
+        else if (grabEmotePlaying && !lastMovementActive)
+            ApplyGrabAttackTimeline();
 
         if (!grabAttackRestorePending)
             return;

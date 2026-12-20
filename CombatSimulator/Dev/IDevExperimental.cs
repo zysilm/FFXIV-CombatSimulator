@@ -33,6 +33,9 @@ public interface IDevExperimental : IDisposable
     /// body + legs stripped (head, hands, feet, ears, neck, wrists, rings).</summary>
     bool VirtualEnemyStripAccessories { get; }
 
+    /// <summary>Dev-only, off by default: the automatic death shot also runs over the user's Active Camera.</summary>
+    bool DeathShotOverActiveCamera { get; }
+
     /// <summary>True while the dev enemy-pack gate is waiting for a real player hit.</summary>
     bool SuppressEnemyInitiation { get; }
 

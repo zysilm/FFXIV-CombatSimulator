@@ -212,9 +212,9 @@ public static class EnemyControlGrabPairList
         PlayerAnchor = pair.PlayerAnchor?.Clone(),
     };
 
-    /// <summary>Drops empty and repeated pairs and trims bone names, in place; with <paramref name="ensureOne"/> an
-    /// emptied list gets the default pair back. True when anything changed.</summary>
-    public static bool Deduplicate(List<EnemyControlGrabPairConfig> pairs, bool ensureOne)
+    /// <summary>Drops empty and repeated pairs and trims bone names, in place. True when anything changed. The list may
+    /// be empty: the grab key then only plays the animation.</summary>
+    public static bool Deduplicate(List<EnemyControlGrabPairConfig> pairs)
     {
         var changed = false;
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -247,21 +247,16 @@ public static class EnemyControlGrabPairList
             }
         }
 
-        if (ensureOne && pairs.Count == 0)
-        {
-            pairs.Add(new EnemyControlGrabPairConfig());
-            changed = true;
-        }
         return changed;
     }
 
-    /// <summary>Deep copies of <paramref name="source"/>, de-duplicated; never empty.</summary>
+    /// <summary>Deep copies of <paramref name="source"/>, de-duplicated.</summary>
     public static List<EnemyControlGrabPairConfig> CopyForUse(IEnumerable<EnemyControlGrabPairConfig> source)
     {
         var copy = new List<EnemyControlGrabPairConfig>();
         foreach (var pair in source)
             if (pair != null) copy.Add(Clone(pair));
-        Deduplicate(copy, ensureOne: true);
+        Deduplicate(copy);
         return copy;
     }
 }
