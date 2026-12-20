@@ -34,6 +34,9 @@ public partial class Configuration :
     IRagdollTriggerProfileSettings,
     // Severed parts and armour.
     IDismembermentSettings, Dev.IKoStripSettings, Dev.IArmorDetachmentByHpSettings,
+    // The cameras.
+    Camera.ICameraModeSettings, Camera.IActiveCameraSettings, Camera.IDynamicCameraSettings,
+    Camera.IDuelCameraSettings, Camera.IDeathShotSettings, Camera.ICutsceneShotSettings,
     // Story mode.
     StoryMode.IStoryModeSettings,
     // The overlays.

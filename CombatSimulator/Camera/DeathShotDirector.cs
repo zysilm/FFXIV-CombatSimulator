@@ -88,7 +88,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     private enum State { Idle, Waiting, Running, BlendOut }
 
-    private readonly Configuration config;
+    private readonly IDeathShotSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly BoneTransformService bones;
     private readonly Func<nint, RagdollController?> ragdollFor;
@@ -202,7 +202,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     private int windowFrames, windowRays, windowRaysMax, skippedFrames;
 
     public DeathShotDirector(
-        Configuration config,
+        IDeathShotSettings config,
         CameraModeCoordinator coordinator,
         Simulation.CombatEngine combatEngine,
         BoneTransformService bones,

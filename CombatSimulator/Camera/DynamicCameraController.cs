@@ -26,7 +26,7 @@ public sealed unsafe partial class DynamicCameraController : IDisposable
         Combat,
     }
 
-    private readonly Configuration config;
+    private readonly IDynamicCameraSettings config;
     public Func<bool>? EnabledOverride { get; set; }
     public Func<bool>? ActiveCameraEnabledOverride { get; set; }
     public Func<bool>? ProfileFramingOverride { get; set; }
@@ -99,7 +99,7 @@ public sealed unsafe partial class DynamicCameraController : IDisposable
     public Func<CameraOwner>? GetCurrentOwner { get; set; }
 
     public DynamicCameraController(
-        Configuration config,
+        IDynamicCameraSettings config,
         CameraModeCoordinator coordinator,
         CombatEngine combatEngine,
         NpcSelector npcSelector,

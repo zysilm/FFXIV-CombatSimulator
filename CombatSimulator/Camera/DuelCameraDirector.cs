@@ -60,7 +60,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     public static readonly string[] FramingLabels = { "Tight", "Standard", "Wide" };
     public static readonly DuelFraming[] Framings = { DuelFraming.Tight, DuelFraming.Standard, DuelFraming.Wide };
 
-    /// <summary>What the "Distance" slider shows for a step (<see cref="Configuration.DuelCameraDistance"/>).</summary>
+    /// <summary>What the "Distance" slider shows for a step (<see cref="IDuelCameraSettings.DuelCameraDistance"/>).</summary>
     public static string DistanceLabel(int step) => step switch
     {
         0 => "As the framing",
@@ -73,7 +73,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
 
     private enum State { Idle, Waiting, Running, BlendOut }
 
-    private readonly Configuration config;
+    private readonly IDuelCameraSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly CombatEngine combatEngine;
     private readonly NpcSelector npcSelector;
@@ -163,7 +163,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     private int windowFrames, windowRays, windowRaysMax, beatsTaken, beatsRefused;
 
     public DuelCameraDirector(
-        Configuration config,
+        IDuelCameraSettings config,
         CameraModeCoordinator coordinator,
         CombatEngine combatEngine,
         NpcSelector npcSelector,

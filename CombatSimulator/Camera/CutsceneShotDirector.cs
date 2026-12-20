@@ -55,7 +55,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
 
     private enum Phase { Idle, Playing, BlendOut }
 
-    private readonly Configuration config;
+    private readonly ICutsceneShotSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly DynamicCameraController dynamicCamera;
     private readonly CombatEngine engine;
@@ -110,7 +110,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
     private bool lastFallenKillerIsAlly;
 
     public CutsceneShotDirector(
-        Configuration config,
+        ICutsceneShotSettings config,
         CameraModeCoordinator coordinator,
         DynamicCameraController dynamicCamera,
         CombatEngine engine,

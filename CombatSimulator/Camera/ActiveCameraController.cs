@@ -35,7 +35,7 @@ public unsafe class ActiveCameraController : IDisposable
     private readonly IClientState clientState;
     private readonly IGameInteropProvider gameInterop;
     private readonly ISigScanner sigScanner;
-    private readonly Configuration config;
+    private readonly IActiveCameraSettings config;
     private readonly IPluginLog log;
 
     // getCameraPosition hook (resolved by sig-anchoring against setCameraLookAt) — replaces orbit center
@@ -147,7 +147,7 @@ public unsafe class ActiveCameraController : IDisposable
     public Func<CameraOwner>? GetCurrentOwner;
 
     public ActiveCameraController(IGameInteropProvider gameInterop, IClientState clientState,
-        ISigScanner sigScanner, Configuration config, IPluginLog log)
+        ISigScanner sigScanner, IActiveCameraSettings config, IPluginLog log)
     {
         this.gameInterop = gameInterop;
         this.clientState = clientState;
