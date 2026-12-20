@@ -37,7 +37,7 @@ public unsafe partial class DismembermentController
             bodyStamp = stamp;
             bodyBuild = null;
             surfaceLogged = false;
-            if (!RagdollController.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(actor,skel),out var rest)) return null;
+            if (!Ragdoll.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(actor,skel),out var rest)) return null;
             bodyReference = new Matrix4x4[rest.Length];
             bodySkin = new Matrix4x4[rest.Length];
             for (int i=0;i<rest.Length;i++)
@@ -84,7 +84,7 @@ public unsafe partial class DismembermentController
 
     private float[] BindCloth(SkeletonAccess skel, GarmentRig rig, string[] names)
     {
-        if (!RagdollController.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(0, skel), out var rest))
+        if (!Ragdoll.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(0, skel), out var rest))
             throw new InvalidOperationException("No reference pose");
         var skeleton = skel.CharBase->Skeleton;
         var mobility = new float[names.Length];

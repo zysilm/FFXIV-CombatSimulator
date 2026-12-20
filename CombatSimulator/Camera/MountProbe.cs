@@ -63,8 +63,8 @@ public sealed unsafe class MountProbe : IDisposable
     private readonly IPluginLog log;
     private readonly BoneTransformService bones;
     private readonly ActiveCameraController activeCamera;
-    private readonly Func<RagdollController?> playerRagdoll;
-    private readonly Func<IEnumerable<RagdollController>> mountRagdollSource;
+    private readonly Func<Ragdoll?> playerRagdoll;
+    private readonly Func<IEnumerable<Ragdoll>> mountRagdollSource;
     private readonly CombatEvents events;
 
     private bool sampling;
@@ -101,14 +101,14 @@ public sealed unsafe class MountProbe : IDisposable
     private int lastRootReadsB;
 
     // Ragdoll state captured in the render hook's read-only observer (render thread), read on the framework thread.
-    private RagdollController?[] mountRagdolls = Array.Empty<RagdollController?>();
+    private Ragdoll?[] mountRagdolls = Array.Empty<Ragdoll?>();
     private readonly RagdollSnapshot riderSnap = new();
     private readonly RagdollSnapshot mountSnap = new();
 
     private readonly Dictionary<(nint Skeleton, string Bone), int> boneIndexCache = new();
 
     public MountProbe(IFramework framework, ICondition condition, IPluginLog log, BoneTransformService bones,
-        ActiveCameraController activeCamera, Func<RagdollController?> playerRagdoll, Func<IEnumerable<RagdollController>> mountRagdollSource,
+        ActiveCameraController activeCamera, Func<Ragdoll?> playerRagdoll, Func<IEnumerable<Ragdoll>> mountRagdollSource,
         CombatEvents events)
     {
         this.framework = framework;
@@ -197,7 +197,7 @@ public sealed unsafe class MountProbe : IDisposable
         catch (Exception ex) { riderSnap.Error = ex.GetType().Name + ": " + ex.Message; }
         try
         {
-            RagdollController? mount = null;
+            Ragdoll? mount = null;
             foreach (var r in mountRagdolls)
                 if (r != null && r.IsActive) { mount = r; break; }
             CaptureRagdoll(mount, mountSnap, MountSpineBones);
@@ -258,11 +258,11 @@ public sealed unsafe class MountProbe : IDisposable
         mountRagdolls = ReadMountRagdolls();
     }
 
-    private RagdollController?[] ReadMountRagdolls()
+    private Ragdoll?[] ReadMountRagdolls()
     {
-        var list = new List<RagdollController?>();
+        var list = new List<Ragdoll?>();
         foreach (var r in mountRagdollSource()) list.Add(r);
-        return list.Count == 0 ? Array.Empty<RagdollController?>() : list.ToArray();
+        return list.Count == 0 ? Array.Empty<Ragdoll?>() : list.ToArray();
     }
 
     private void WatchEvents()
@@ -706,7 +706,7 @@ public sealed unsafe class MountProbe : IDisposable
         }
     }
 
-    private void CaptureRagdoll(RagdollController? ragdoll, RagdollSnapshot snap, string[] boneCandidates)
+    private void CaptureRagdoll(Ragdoll? ragdoll, RagdollSnapshot snap, string[] boneCandidates)
     {
         if (ragdoll == null || !ragdoll.IsActive)
         {

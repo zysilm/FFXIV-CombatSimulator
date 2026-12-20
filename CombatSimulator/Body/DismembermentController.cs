@@ -152,12 +152,12 @@ public unsafe partial class DismembermentController : IDisposable
     public float DismemberActivationImpulse { get; set; }
     public bool EnablePcDismemberNpcCollision { get; set; }
     public Func<IReadOnlyList<nint>>? PcDismemberNpcCollisionProvider { get; set; }
-    public RagdollController? PlayerRagdollController { get; set; }
+    public Ragdoll? PlayerRagdollController { get; set; }
 
     /// <summary>The death ragdoll driving the character at an address (the player's or an enemy's), or null
     /// while it has none. A separated part scheduled "on ragdoll activated" waits until this ragdoll's
     /// physics has started; a part separated at death keeps its piece hidden on the body until then.</summary>
-    public Func<nint, RagdollController?>? RagdollFor { get; set; }
+    public Func<nint, Ragdoll?>? RagdollFor { get; set; }
 
     // A part scheduled for the ragdoll's start is dropped if no ragdoll starts for its body by then.
     private const float MaxRagdollWaitSeconds = 60f;
@@ -207,8 +207,8 @@ public unsafe partial class DismembermentController : IDisposable
         public List<(int Idx, Vector3 T, Quaternion R, Vector3 S)>? LimbSnapshot; // frozen limb pose
         public List<TypedIndex>? Shapes; // compound + child shapes to dispose
         public BodyHandle? Body;
-        public RagdollController.ExternalBodyHandle? GearRagdollBody;
-        public RagdollController.ExternalRigHandle? GearRagdollRig;
+        public Ragdoll.ExternalBodyHandle? GearRagdollBody;
+        public Ragdoll.ExternalRigHandle? GearRagdollRig;
         public GarmentRig? GearGarmentRig;
         public LimbRig? Rig;
         public StaticHandle? GroundTile;
@@ -409,7 +409,7 @@ public unsafe partial class DismembermentController : IDisposable
         public BodyHandle Body;
         public Quaternion BodyToBoneRotation;
         public float SegmentHalfLength;
-        public RagdollController.RagdollBoneDef Def;
+        public Ragdoll.RagdollBoneDef Def;
     }
 
     // Body-collision proxy tracking one of the player's/NPC's bone segments. KINEMATIC (not static): a
@@ -1737,11 +1737,11 @@ public unsafe partial class DismembermentController : IDisposable
             }
         }
 
-        var parts = new RagdollController.ExternalShapePart[spec.Parts.Length];
+        var parts = new Ragdoll.ExternalShapePart[spec.Parts.Length];
         for (int i = 0; i < spec.Parts.Length; i++)
         {
             var p = spec.Parts[i];
-            parts[i] = new RagdollController.ExternalShapePart(
+            parts[i] = new Ragdoll.ExternalShapePart(
                 p.Half * spec.Scale,
                 p.Center * spec.Scale,
                 p.Rotation);
@@ -1788,7 +1788,7 @@ public unsafe partial class DismembermentController : IDisposable
     // Fully pinned clothing reads the source pose and never creates solver bodies.
     // The cloth pass still projects against the player's capsules in world space.
     private bool TryFollowGarmentDirectly(Clone c, GarmentRig rig,
-        List<RagdollController.ExternalRigBodySpec> specs)
+        List<Ragdoll.ExternalRigBodySpec> specs)
     {
         if (!rig.DirectFollow) return false;
         for (int i = 0; i < rig.Bodies.Count; i++)
@@ -1805,12 +1805,12 @@ public unsafe partial class DismembermentController : IDisposable
     private bool TryBuildGarmentRigSpecs(SkeletonAccess skel, Clone c, GearShapeSpec spec,
         Vector3 skelPos, Quaternion skelRot,
         out GarmentRig rig,
-        out List<RagdollController.ExternalRigBodySpec> bodySpecs,
-        out List<RagdollController.ExternalRigJointSpec> joints)
+        out List<Ragdoll.ExternalRigBodySpec> bodySpecs,
+        out List<Ragdoll.ExternalRigJointSpec> joints)
     {
         rig = new GarmentRig();
-        bodySpecs = new List<RagdollController.ExternalRigBodySpec>();
-        joints = new List<RagdollController.ExternalRigJointSpec>();
+        bodySpecs = new List<Ragdoll.ExternalRigBodySpec>();
+        joints = new List<Ragdoll.ExternalRigJointSpec>();
         var indexByName = new Dictionary<string, int>(StringComparer.Ordinal);
         var seed = ResolveGearBodySeedVelocity(c);
         var baseLinear = seed?.Linear ?? Vector3.Zero;
@@ -1937,7 +1937,7 @@ public unsafe partial class DismembermentController : IDisposable
         for (var i = 0; i < joints.Count; i++)
         {
             var joint = joints[i];
-            if (joint.Kind != RagdollController.ExternalRigJointKind.BallSocketSwing ||
+            if (joint.Kind != Ragdoll.ExternalRigJointKind.BallSocketSwing ||
                 joint.ChildIndex < 0 || joint.ChildIndex >= bodySpecs.Count)
                 continue;
             var lever = MathF.Max(0.04f, rig.Bodies[joint.ChildIndex].SegmentHalfLength);
@@ -1957,8 +1957,8 @@ public unsafe partial class DismembermentController : IDisposable
     // down over them, and open the joints fully with no worn-shape hold. With nothing pinned (a glove, a
     // boot, a garment that lost its body) every segment gets the same pull.
     private void ApplyGarmentTether(SkeletonAccess skel, Clone c, GarmentRig rig,
-        List<RagdollController.ExternalRigBodySpec> bodySpecs,
-        List<RagdollController.ExternalRigJointSpec> joints, Vector3 skelPos, Quaternion skelRot)
+        List<Ragdoll.ExternalRigBodySpec> bodySpecs,
+        List<Ragdoll.ExternalRigJointSpec> joints, Vector3 skelPos, Quaternion skelRot)
     {
         c.GearLimp = true;
         var pinCenter = Vector3.Zero;
@@ -1990,7 +1990,7 @@ public unsafe partial class DismembermentController : IDisposable
         {
             if (rig.Bodies[i].Pinned) continue;
             var spec = bodySpecs[i];
-            bodySpecs[i] = new RagdollController.ExternalRigBodySpec(spec.Name, spec.Parts, spec.Mass,
+            bodySpecs[i] = new Ragdoll.ExternalRigBodySpec(spec.Name, spec.Parts, spec.Mass,
                 spec.Position, spec.Orientation,
                 spec.LinearVelocity + GarmentTether.PullVelocity(towardFeet, lift,
                     pinned > 0 ? Vector3.Distance(spec.Position, pinCenter) : GarmentTether.ReferenceDistance, GarmentPull),
@@ -2000,8 +2000,8 @@ public unsafe partial class DismembermentController : IDisposable
         for (var i = 0; i < joints.Count; i++)
         {
             var joint = joints[i];
-            if (joint.Kind != RagdollController.ExternalRigJointKind.BallSocketSwing) continue;
-            joints[i] = new RagdollController.ExternalRigJointSpec(joint.ParentIndex, joint.ChildIndex, joint.AnchorWorld,
+            if (joint.Kind != Ragdoll.ExternalRigJointKind.BallSocketSwing) continue;
+            joints[i] = new Ragdoll.ExternalRigJointSpec(joint.ParentIndex, joint.ChildIndex, joint.AnchorWorld,
                 MathF.Max(joint.SwingLimit, GarmentTether.FoldSwingLimit), initialSwingFactor: 1f);
         }
     }
@@ -2352,8 +2352,8 @@ public unsafe partial class DismembermentController : IDisposable
         Clone c,
         GearShapeSpec spec,
         GarmentRig rig,
-        List<RagdollController.ExternalRigBodySpec> bodySpecs,
-        List<RagdollController.ExternalRigJointSpec> joints,
+        List<Ragdoll.ExternalRigBodySpec> bodySpecs,
+        List<Ragdoll.ExternalRigJointSpec> joints,
         Dictionary<string, int> indexByName,
         Vector3 skelPos,
         Quaternion skelRot,
@@ -2511,7 +2511,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
     }
 
-    private TypedIndex BuildLocalRigBodyShape(IReadOnlyList<RagdollController.ExternalShapePart> parts,
+    private TypedIndex BuildLocalRigBodyShape(IReadOnlyList<Ragdoll.ExternalShapePart> parts,
         out List<TypedIndex> shapes, out BodyInertia inertia, float mass)
     {
         // Garment rig bodies are always a single origin-centred box (see AddGarmentRigBody).
@@ -2526,7 +2526,7 @@ public unsafe partial class DismembermentController : IDisposable
 
     // Local-sim equivalent of RagdollController.AddExternalRigJoint: BallSocket (position) + SwingLimit
     // (cone ROM) + AngularMotor targeting zero (floppy angular damping, not a rest-pose servo).
-    private void AddLocalGarmentRigJoint(GarmentRig rig, RagdollController.ExternalRigJointSpec joint)
+    private void AddLocalGarmentRigJoint(GarmentRig rig, Ragdoll.ExternalRigJointSpec joint)
     {
         if (simulation == null)
             return;
@@ -2618,7 +2618,7 @@ public unsafe partial class DismembermentController : IDisposable
         => c.GearKind == GearKind.Top ? BodyGarmentSwingHoldFrames : 0;
 
     private static float GarmentInitialSwingFactor(Clone c)
-        => c.GearKind == GearKind.Top ? BodyGarmentInitialSwingFactor : RagdollController.GarmentRigInitialSwingFactor;
+        => c.GearKind == GearKind.Top ? BodyGarmentInitialSwingFactor : Ragdoll.GarmentRigInitialSwingFactor;
 
     // Swing-limit relaxation multiplier (initial .. 1) for a garment rig this many frames after handoff.
     // Body garments keep a short tight hold and then relax slower than pants, reducing the first-frame
@@ -2806,7 +2806,7 @@ public unsafe partial class DismembermentController : IDisposable
         SkeletonAccess skel,
         Clone c,
         GarmentRig rig,
-        List<RagdollController.ExternalRigBodySpec> specs,
+        List<Ragdoll.ExternalRigBodySpec> specs,
         Dictionary<string, int> indexByName,
         string boneName,
         string? childName,
@@ -2849,10 +2849,10 @@ public unsafe partial class DismembermentController : IDisposable
         var bodyIndex = specs.Count;
         var parts = new[]
         {
-            new RagdollController.ExternalShapePart(half, Vector3.Zero, Quaternion.Identity),
+            new Ragdoll.ExternalShapePart(half, Vector3.Zero, Quaternion.Identity),
         };
         var boneSeed = ResolveBodySeedVelocity(c, boneName);
-        specs.Add(new RagdollController.ExternalRigBodySpec(
+        specs.Add(new Ragdoll.ExternalRigBodySpec(
             boneName,
             parts,
             MathF.Max(0.05f, mass),
@@ -2896,12 +2896,12 @@ public unsafe partial class DismembermentController : IDisposable
         Vector3 skelPos,
         Quaternion skelRot,
         Dictionary<string, int> indexByName,
-        List<RagdollController.ExternalRigJointSpec> joints,
+        List<Ragdoll.ExternalRigJointSpec> joints,
         string parentName,
         string childName,
         string anchorBoneName,
         float swingLimit,
-        float initialSwingFactor = RagdollController.GarmentRigInitialSwingFactor,
+        float initialSwingFactor = Ragdoll.GarmentRigInitialSwingFactor,
         float poseGuideMaxForce = 0f,
         float poseGuideFrequency = BodyGarmentPoseGuideFrequency)
     {
@@ -2912,7 +2912,7 @@ public unsafe partial class DismembermentController : IDisposable
             return;
         }
 
-        joints.Add(new RagdollController.ExternalRigJointSpec(parent, child, anchor, swingLimit, initialSwingFactor,
+        joints.Add(new Ragdoll.ExternalRigJointSpec(parent, child, anchor, swingLimit, initialSwingFactor,
             poseGuideMaxForce, poseGuideFrequency));
     }
 
@@ -3147,9 +3147,9 @@ public unsafe partial class DismembermentController : IDisposable
         });
     }
 
-    private bool TryGetRagdollDebugCapsules(nint address, out List<RagdollController.DebugCapsule> capsules)
+    private bool TryGetRagdollDebugCapsules(nint address, out List<Ragdoll.DebugCapsule> capsules)
     {
-        capsules = new List<RagdollController.DebugCapsule>();
+        capsules = new List<Ragdoll.DebugCapsule>();
         var ragdoll = PlayerRagdollController;
         if (ragdoll == null ||
             !ragdoll.IsSimulationReady ||
@@ -3160,7 +3160,7 @@ public unsafe partial class DismembermentController : IDisposable
         return capsules.Count > 0;
     }
 
-    private void BuildPcNpcCollisionFromRagdoll(nint address, IReadOnlyList<RagdollController.DebugCapsule> capsules)
+    private void BuildPcNpcCollisionFromRagdoll(nint address, IReadOnlyList<Ragdoll.DebugCapsule> capsules)
     {
         if (simulation == null)
             return;
@@ -3197,9 +3197,9 @@ public unsafe partial class DismembermentController : IDisposable
         });
     }
 
-    private TypedIndex CreateRagdollMirrorShape(RagdollController.DebugCapsule cap)
+    private TypedIndex CreateRagdollMirrorShape(Ragdoll.DebugCapsule cap)
     {
-        if (cap.ColliderShape == RagdollController.RagdollColliderShape.Mesh)
+        if (cap.ColliderShape == Ragdoll.RagdollColliderShape.Mesh)
         {
             if (bufferPool == null || PlayerRagdollController == null) return default;
             foreach (var surface in PlayerRagdollController.GetCharacterSurfaceDebugBones(CharacterSurfaceUsage.Physics))
@@ -3225,7 +3225,7 @@ public unsafe partial class DismembermentController : IDisposable
             // separate dropped-garment simulation.
             return default;
         }
-        if (cap.ColliderShape == RagdollController.RagdollColliderShape.Box)
+        if (cap.ColliderShape == Ragdoll.RagdollColliderShape.Box)
         {
             var h = cap.BoxHalfExtents;
             return simulation!.Shapes.Add(new Box(h.X * 2f, h.Y * 2f, h.Z * 2f));
@@ -3367,7 +3367,7 @@ public unsafe partial class DismembermentController : IDisposable
 
             // A source rebuild can replace a capsule with a mesh, and shape indices
             // index separate batches. Never dereference an old index as another type.
-            if (cap.ColliderShape == RagdollController.RagdollColliderShape.Mesh &&
+            if (cap.ColliderShape == Ragdoll.RagdollColliderShape.Mesh &&
                 bs.Shape.Type != BepuPhysics.Collidables.Mesh.Id)
             {
                 state.RagdollGeometryGeneration = -1;
@@ -3376,7 +3376,7 @@ public unsafe partial class DismembermentController : IDisposable
 
             MoveKinematic(bs.Handle, cap.Position, cap.Orientation,
                 ref bs.PreviousPosition, ref bs.PreviousOrientation, ref bs.HasPreviousPose);
-            if (cap.ColliderShape == RagdollController.RagdollColliderShape.Mesh && PlayerRagdollController != null)
+            if (cap.ColliderShape == Ragdoll.RagdollColliderShape.Mesh && PlayerRagdollController != null)
             {
                 foreach (var surface in PlayerRagdollController.GetCharacterSurfaceDebugBones(CharacterSurfaceUsage.Physics))
                 {
@@ -3403,8 +3403,8 @@ public unsafe partial class DismembermentController : IDisposable
         return state;
     }
 
-    private static bool TryFindRagdollCapsule(IReadOnlyList<RagdollController.DebugCapsule> capsules,
-        string name, out RagdollController.DebugCapsule capsule)
+    private static bool TryFindRagdollCapsule(IReadOnlyList<Ragdoll.DebugCapsule> capsules,
+        string name, out Ragdoll.DebugCapsule capsule)
     {
         for (int i = 0; i < capsules.Count; i++)
         {
@@ -4453,7 +4453,7 @@ public unsafe partial class DismembermentController : IDisposable
     {
         if (c.GearRagdollRig != null)
             return PlayerRagdollController?.TrySetExternalRigBodyShape(c.GearRagdollRig, rb.ExternalIndex,
-                new[] { new RagdollController.ExternalShapePart(half, Vector3.Zero, Quaternion.Identity) }, rb.Mass) == true;
+                new[] { new Ragdoll.ExternalShapePart(half, Vector3.Zero, Quaternion.Identity) }, rb.Mass) == true;
 
         if (!rb.LocalBody.HasValue || simulation == null)
             return false;
@@ -5583,13 +5583,13 @@ public unsafe partial class DismembermentController : IDisposable
         return scaled;
     }
 
-    private static RagdollController.ExternalShapePart[] BuildExternalShapeParts(GearShapePart[] parts, float scale)
+    private static Ragdoll.ExternalShapePart[] BuildExternalShapeParts(GearShapePart[] parts, float scale)
     {
-        var externalParts = new RagdollController.ExternalShapePart[parts.Length];
+        var externalParts = new Ragdoll.ExternalShapePart[parts.Length];
         for (int i = 0; i < parts.Length; i++)
         {
             var p = parts[i];
-            externalParts[i] = new RagdollController.ExternalShapePart(
+            externalParts[i] = new Ragdoll.ExternalShapePart(
                 p.Half * scale,
                 p.Center * scale,
                 p.Rotation);
@@ -7090,7 +7090,7 @@ public unsafe partial class DismembermentController : IDisposable
             skeleton->Transform.Rotation.W));
 
         var defs = GetRagdollBoneDefs();
-        var selected = new List<RagdollController.RagdollBoneDef>();
+        var selected = new List<Ragdoll.RagdollBoneDef>();
         foreach (var def in defs)
         {
             if (!IsLimbRigRole(def.AnatomicalRole) || def.SoftBody)
@@ -7364,7 +7364,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
     }
 
-    private static RagdollController.RagdollBoneDef[] GetRagdollBoneDefs() => RagdollController.DefaultBoneDefs;
+    private static Ragdoll.RagdollBoneDef[] GetRagdollBoneDefs() => Ragdoll.DefaultBoneDefs;
 
     private bool IsHumanoidSkeleton(SkeletonAccess skel)
     {
@@ -7411,13 +7411,13 @@ public unsafe partial class DismembermentController : IDisposable
         return result;
     }
 
-    private List<RagdollController.RagdollBoneDef> BuildGenericPieceDefs(
+    private List<Ragdoll.RagdollBoneDef> BuildGenericPieceDefs(
         SkeletonAccess skel,
         int limbRoot,
         IReadOnlyList<int> boundaryRoots)
     {
         var n = Math.Min(skel.BoneCount, skel.ParentCount);
-        var result = new List<RagdollController.RagdollBoneDef>();
+        var result = new List<Ragdoll.RagdollBoneDef>();
         if (limbRoot < 0 || limbRoot >= n) return result;
 
         var positions = ReadModelPositions(skel, n);
@@ -7454,7 +7454,7 @@ public unsafe partial class DismembermentController : IDisposable
 
             var segLen = MathF.Max(minSegment, MathF.Max(longestChild[i], distToParent[i]));
             var radius = Math.Clamp(segLen * 0.28f, 0.02f, 0.18f);
-            result.Add(new RagdollController.RagdollBoneDef
+            result.Add(new Ragdoll.RagdollBoneDef
             {
                 Name = name,
                 ParentName = i == limbRoot ? null : SelectedAncestorName(i),
@@ -7462,11 +7462,11 @@ public unsafe partial class DismembermentController : IDisposable
                 CapsuleHalfLength = segLen * 0.45f,
                 Mass = Math.Clamp(segLen * 20f, 0.5f, 12f),
                 SwingLimit = 0.6f,
-                Joint = RagdollController.JointType.Ball,
+                Joint = Ragdoll.JointType.Ball,
                 TwistMinAngle = -0.35f,
                 TwistMaxAngle = 0.35f,
                 AnatomicalRole = SkeletonBoneRole.Generic,
-                ColliderShape = RagdollController.RagdollColliderShape.Capsule,
+                ColliderShape = Ragdoll.RagdollColliderShape.Capsule,
                 BoxHalfExtents = new Vector3(radius, segLen * 0.45f, radius),
             });
         }
@@ -7588,17 +7588,17 @@ public unsafe partial class DismembermentController : IDisposable
         return skel.HavokSkeleton->Bones[index].Name.String ?? string.Empty;
     }
 
-    private RagdollController.RagdollBoneDef ResolveHeadDef()
+    private Ragdoll.RagdollBoneDef ResolveHeadDef()
     {
         foreach (var def in GetRagdollBoneDefs())
             if (string.Equals(def.Name, "j_kao", StringComparison.Ordinal))
                 return def;
 
-        foreach (var def in RagdollController.DefaultBoneDefs)
+        foreach (var def in Ragdoll.DefaultBoneDefs)
             if (string.Equals(def.Name, "j_kao", StringComparison.Ordinal))
                 return def;
 
-        return new RagdollController.RagdollBoneDef
+        return new Ragdoll.RagdollBoneDef
         {
             Name = "j_kao",
             CapsuleRadius = 0.08f,
@@ -7617,7 +7617,7 @@ public unsafe partial class DismembermentController : IDisposable
             or SkeletonBoneRole.Ankle
             or SkeletonBoneRole.Foot;
 
-    private static string? FindSelectedChild(string parentName, List<RagdollController.RagdollBoneDef> defs)
+    private static string? FindSelectedChild(string parentName, List<Ragdoll.RagdollBoneDef> defs)
     {
         foreach (var def in defs)
             if (string.Equals(def.ParentName, parentName, StringComparison.Ordinal))
@@ -7630,7 +7630,7 @@ public unsafe partial class DismembermentController : IDisposable
         Vector3 skelPos,
         Quaternion skelRot,
         string parentName,
-        RagdollController.RagdollBoneDef[] defs,
+        Ragdoll.RagdollBoneDef[] defs,
         int limbRoot,
         out Vector3 worldPos)
     {
@@ -7651,9 +7651,9 @@ public unsafe partial class DismembermentController : IDisposable
         return false;
     }
 
-    private TypedIndex CreateRigShape(RagdollController.RagdollBoneDef def, float bodyHalfLength, float mass, out BodyInertia inertia)
+    private TypedIndex CreateRigShape(Ragdoll.RagdollBoneDef def, float bodyHalfLength, float mass, out BodyInertia inertia)
     {
-        if (def.ColliderShape == RagdollController.RagdollColliderShape.Box)
+        if (def.ColliderShape == Ragdoll.RagdollColliderShape.Box)
         {
             var extents = ResolveBoxHalfExtents(def, bodyHalfLength) * RigVolumeScale(def.AnatomicalRole);
             var box = new Box(extents.X * 2f, extents.Y * 2f, extents.Z * 2f);
@@ -7703,7 +7703,7 @@ public unsafe partial class DismembermentController : IDisposable
             SpringSettings = jointSpring,
         });
 
-        if (child.Def.Joint == RagdollController.JointType.Hinge)
+        if (child.Def.Joint == Ragdoll.JointType.Hinge)
         {
             var hingeAxis = ComputeHingeAxis(childSeg);
             var forward = ComputeHingeForward(hingeAxis, parentSeg, childSeg);
@@ -8260,14 +8260,14 @@ public unsafe partial class DismembermentController : IDisposable
         return Quaternion.CreateFromAxisAngle(axis, MathF.Acos(Math.Clamp(d, -1f, 1f)));
     }
 
-    private static float ResolveBodyHalfLength(RagdollController.RagdollBoneDef def)
+    private static float ResolveBodyHalfLength(Ragdoll.RagdollBoneDef def)
     {
-        if (def.ColliderShape == RagdollController.RagdollColliderShape.Box && def.BoxHalfExtents.Y > 0)
+        if (def.ColliderShape == Ragdoll.RagdollColliderShape.Box && def.BoxHalfExtents.Y > 0)
             return def.BoxHalfExtents.Y;
         return MathF.Max(0f, def.CapsuleHalfLength);
     }
 
-    private static Vector3 ResolveBoxHalfExtents(RagdollController.RagdollBoneDef def, float bodyHalfLength)
+    private static Vector3 ResolveBoxHalfExtents(Ragdoll.RagdollBoneDef def, float bodyHalfLength)
     {
         var x = def.BoxHalfExtents.X > 0 ? def.BoxHalfExtents.X : MathF.Max(0.01f, def.CapsuleRadius);
         var y = def.BoxHalfExtents.Y > 0 ? def.BoxHalfExtents.Y : MathF.Max(0.01f, bodyHalfLength);

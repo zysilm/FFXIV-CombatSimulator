@@ -8,6 +8,7 @@ using System.Numerics;
 using System.Runtime.CompilerServices;
 using CombatSimulator.Animation.CollapseProfiles;
 using CombatSimulator.Animation.Hosting;
+using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 
@@ -21,7 +22,7 @@ namespace CombatSimulator.Animation;
 /// whose signatures carry game types or FFXIV bone names. Everything else (including the nested types, reachable as
 /// <c>RagdollController.X</c>) is inherited unchanged.
 /// </summary>
-public unsafe partial class RagdollController : Ragdoll
+public unsafe partial class RagdollController : Ragdoll, IPlayerRagdoll
 {
     // Only the render-hook subscription uses it; null offline.
     private readonly BoneTransformService? boneService;
@@ -106,6 +107,13 @@ public unsafe partial class RagdollController : Ragdoll
     /// <summary>A dropped weapon's collision hulls from the model it is drawn with, or null when mesh collision for
     /// weapons is off or the model is unsupported.</summary>
     internal WeaponMeshGeometry? TryBuildWeaponMesh(DrawObject* draw) => TryBuildWeaponMesh((nint)draw);
+
+    // IPlayerRagdoll: the library's IsActive and Deactivate are public and implement it as inherited; these are
+    // internal to the library, so they need a forward each.
+    nint IPlayerRagdoll.TargetCharacterAddress => TargetCharacterAddress;
+    void IPlayerRagdoll.Activate(nint characterAddress) => Activate(characterAddress);
+    void IPlayerRagdoll.Activate(nint characterAddress, float delayOverride) => Activate(characterAddress, delayOverride);
+    void IPlayerRagdoll.SetDismemberedBones(IEnumerable<string> bones) => SetDismemberedBones(bones);
 
     /// <inheritdoc cref="Ragdoll.CreateStandingSupport"/>
     public new bool CreateStandingSupport(Vector3 anchorWorldPos, Quaternion uprightRot, string anchorBoneName = FfxivHumanoidProfile.PelvisBoneName)

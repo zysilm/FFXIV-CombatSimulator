@@ -91,7 +91,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     private readonly IDeathShotSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly BoneTransformService bones;
-    private readonly Func<nint, RagdollController?> ragdollFor;
+    private readonly Func<nint, Ragdoll?> ragdollFor;
     private readonly Simulation.CombatEngine combatEngine;
     /// <summary>Enemy Control's grab holds the player's body now (the plugin's one way of catching it: a corpse being
     /// carried off goes through it too).</summary>
@@ -206,7 +206,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
         CameraModeCoordinator coordinator,
         Simulation.CombatEngine combatEngine,
         BoneTransformService bones,
-        Func<nint, RagdollController?> ragdollFor,
+        Func<nint, Ragdoll?> ragdollFor,
         Func<bool> bodyGrabbed,
         Func<bool> sceneActive,
         ICondition condition,
@@ -836,7 +836,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
     /// <summary>The 22 rigid bodies into <see cref="bodyNow"/>. False when one of the seven of the body frame has no
     /// body (the frame then stays on the bones, and is reported as bones); a bone of the rest without a body uses
     /// its bone.</summary>
-    private bool ReadBodies(RagdollController? ragdoll)
+    private bool ReadBodies(Ragdoll? ragdoll)
     {
         if (ragdoll is not { IsActive: true }) return false;
         for (var i = 0; i < Bones.Length; i++)

@@ -80,7 +80,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     private readonly IEnemyRoster npcSelector;
     private readonly BoneTransformService bones;
     private readonly TelegraphSystem telegraphs;
-    private readonly Func<nint, RagdollController?> ragdollFor;
+    private readonly Func<nint, Ragdoll?> ragdollFor;
     private readonly Func<nint> currentTarget;
     private readonly Func<bool> sceneActive;
     private readonly ICondition condition;
@@ -170,7 +170,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
         IEnemyRoster npcSelector,
         BoneTransformService bones,
         TelegraphSystem telegraphs,
-        Func<nint, RagdollController?> ragdollFor,
+        Func<nint, Ragdoll?> ragdollFor,
         Func<nint> currentTarget,
         Func<bool> sceneActive,
         ICondition condition,

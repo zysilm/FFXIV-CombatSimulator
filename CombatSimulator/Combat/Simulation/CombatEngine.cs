@@ -37,7 +37,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
     private readonly Combat.TargetingService targeting;
     private readonly IClientState clientState;
     private readonly IPluginLog log;
-    private readonly RagdollController ragdollController;
+    private readonly IPlayerRagdoll ragdollController;
     private readonly HitSettlement settlement;
     /// <summary>Optional cinematic victory sequence (dev-only); set after construction. Null = none.</summary>
     public IVictorySequence? VictorySequence { private get; set; }
@@ -145,7 +145,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
         DamageCalculator damageCalculator,
         AnimationController animationController,
         MovementBlockHook movementBlockHook,
-        RagdollController ragdollController,
+        IPlayerRagdoll ragdollController,
         ICombatEngineSettings config,
         Combat.IEnemySelection npcSelector,
         Combat.CombatRoster roster,

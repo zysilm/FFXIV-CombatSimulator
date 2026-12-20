@@ -209,7 +209,7 @@ public unsafe partial class DismembermentController
     private bool BindOverride(SkeletonAccess skel, GarmentOverride binding)
     {
         if (binding.Bound) return true;
-        if (!RagdollController.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(0, skel), out var rest)) return false;
+        if (!Ragdoll.TryBuildReferenceModelTransforms(new Hosting.FfxivSkeletonPose(0, skel), out var rest)) return false;
         for (int i = 0; i < binding.Controls.Length; i++)
         {
             var pair = binding.Pairs[i];
