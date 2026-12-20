@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
+using CombatSimulator.Combat;
 using CombatSimulator.Simulation;
 using Dalamud.Game.ClientState.Objects.SubKinds;
 using Dalamud.Game.ClientState.Objects.Types;
@@ -15,7 +16,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Object;
 
 namespace CombatSimulator.Npcs;
 
-public unsafe class NpcSelector : IDisposable
+public unsafe class NpcSelector : IEnemySelection, IDisposable
 {
     private const uint SimulatedEntityIdFloor = 0xF0000000;
 

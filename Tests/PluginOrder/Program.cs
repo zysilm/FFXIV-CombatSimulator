@@ -679,6 +679,11 @@ static class Migration
             "new RagdollController ( boneService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
         ("new WeaponDropController ( boneTransformService , config , log , ragdollController )",
             "new WeaponDropController ( boneTransformService , new Animation . Hosting . ConfigRagdollSettings ( config ) , log , ragdollController )"),
+        // Step 4.1: the cutscene shots and the cold breath take the allies' list from the roster, not from its controller.
+        ("new CutsceneShotDirector ( config , cameraModeCoordinator , dynamicCameraController , combatEngine , npcSelector , companionManager , boneTransformService , address => RagdollFor ( address ) ? . IsActive == true , ( address , bone ) => RagdollFor ( address ) is { IsActive : true } ragdoll ? ragdoll . GetBodyWorldPosition ( bone ) : null , ( ) => targetManager . Target ? . Address ?? nint . Zero , path => dataManager . GetFile ( path ) ? . Data , configDirectory , sceneActive , condition , clientState , log )",
+            "new CutsceneShotDirector ( config , cameraModeCoordinator , dynamicCameraController , combatEngine , npcSelector , combatRoster , boneTransformService , address => RagdollFor ( address ) ? . IsActive == true , ( address , bone ) => RagdollFor ( address ) is { IsActive : true } ragdoll ? ragdoll . GetBodyWorldPosition ( bone ) : null , ( ) => targetManager . Target ? . Address ?? nint . Zero , path => dataManager . GetFile ( path ) ? . Data , configDirectory , sceneActive , condition , clientState , log )"),
+        ("new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , companionManager , dismembermentController . IsHelperClone , log )",
+            "new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , combatRoster , dismembermentController . IsHelperClone , log )"),
     };
 
     public static string Apply(string text) => Edits.Aggregate(text, (t, e) => t.Replace(e.Old, e.New));

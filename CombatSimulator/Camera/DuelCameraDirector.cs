@@ -10,6 +10,7 @@ using CombatSimulator.Animation;
 using CombatSimulator.Camera.Cutscene;
 using CombatSimulator.Camera.DeathShots;
 using CombatSimulator.Camera.Duel;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Game.ClientState.Conditions;
@@ -76,7 +77,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
     private readonly IDuelCameraSettings config;
     private readonly CameraModeCoordinator coordinator;
     private readonly CombatEngine combatEngine;
-    private readonly NpcSelector npcSelector;
+    private readonly IEnemyRoster npcSelector;
     private readonly BoneTransformService bones;
     private readonly TelegraphSystem telegraphs;
     private readonly Func<nint, RagdollController?> ragdollFor;
@@ -166,7 +167,7 @@ public sealed unsafe class DuelCameraDirector : IDisposable
         IDuelCameraSettings config,
         CameraModeCoordinator coordinator,
         CombatEngine combatEngine,
-        NpcSelector npcSelector,
+        IEnemyRoster npcSelector,
         BoneTransformService bones,
         TelegraphSystem telegraphs,
         Func<nint, RagdollController?> ragdollFor,

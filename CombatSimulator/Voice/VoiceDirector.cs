@@ -8,6 +8,7 @@ using System.IO;
 using System.Numerics;
 using System.Reflection;
 using CombatSimulator.ActionCombat;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
@@ -38,7 +39,7 @@ public sealed unsafe class VoiceDirector
     private const float CastResolveGrace = 1.0f;
 
     private readonly IVoiceSettings config;
-    private readonly NpcSelector npcSelector;
+    private readonly IEnemyRoster npcSelector;
     private readonly CombatEngine combatEngine;
     private readonly Func<bool> hasLivingCompanions;
     private readonly IDataManager dataManager;
@@ -107,7 +108,7 @@ public sealed unsafe class VoiceDirector
         public Vector3 Position;
     }
 
-    public VoiceDirector(IVoiceSettings config, NpcSelector npcSelector, CombatEngine combatEngine,
+    public VoiceDirector(IVoiceSettings config, IEnemyRoster npcSelector, CombatEngine combatEngine,
         Func<bool> hasLivingCompanions, IDataManager dataManager, IPluginLog log)
     {
         this.config = config;

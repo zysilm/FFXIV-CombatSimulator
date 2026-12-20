@@ -403,7 +403,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
         useActionHook.Enable();
         movementBlockHook.Enable();
         // The cold-zone breath stops on simulated bodies (the game only stops it for Mode == Dead).
-        coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, companionManager,
+        coldBreathSuppressor = new Effects.ColdBreathSuppressor(gameInterop, sigScanner, combatEngine, npcSelector, actorsModule.Roster,
             dismembermentController.IsHelperClone, log);
         deathMusicMute = new Effects.DeathMusicMute(new Effects.GameMusicMuteSwitch(gameConfig), line => log.Info(line));
 

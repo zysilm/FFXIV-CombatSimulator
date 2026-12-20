@@ -9,8 +9,7 @@ using System.Numerics;
 using System.Reflection;
 using CombatSimulator.Animation;
 using CombatSimulator.Camera.Cutscene;
-using CombatSimulator.Companions;
-using CombatSimulator.Npcs;
+using CombatSimulator.Combat;
 using CombatSimulator.Simulation;
 using Dalamud.Game.ClientState.Conditions;
 using Dalamud.Plugin.Services;
@@ -59,8 +58,8 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
     private readonly CameraModeCoordinator coordinator;
     private readonly DynamicCameraController dynamicCamera;
     private readonly CombatEngine engine;
-    private readonly NpcSelector npcSelector;
-    private readonly CombatCompanionManager companions;
+    private readonly IEnemyRoster npcSelector;
+    private readonly CombatRoster roster;
     private readonly BoneTransformService bones;
     private readonly Func<nint, bool> ragdollActive;
     private readonly Func<nint, string, Vector3?> ragdollBody;
@@ -114,8 +113,8 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         CameraModeCoordinator coordinator,
         DynamicCameraController dynamicCamera,
         CombatEngine engine,
-        NpcSelector npcSelector,
-        CombatCompanionManager companions,
+        IEnemyRoster npcSelector,
+        CombatRoster roster,
         BoneTransformService bones,
         Func<nint, bool> ragdollActive,
         Func<nint, string, Vector3?> ragdollBody,
@@ -132,7 +131,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         this.dynamicCamera = dynamicCamera;
         this.engine = engine;
         this.npcSelector = npcSelector;
-        this.companions = companions;
+        this.roster = roster;
         this.bones = bones;
         this.ragdollActive = ragdollActive;
         this.ragdollBody = ragdollBody;
@@ -715,7 +714,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         if (player != null && player.Address == address) return !engine.State.PlayerState.IsAlive;
         foreach (var npc in npcSelector.SelectedNpcs)
             if (npc.Address == address) return !npc.State.IsAlive;
-        foreach (var ally in companions.Companions)
+        foreach (var ally in roster.Allies)
             if (ally.Address == address) return !ally.State.IsAlive;
         return false;
     }
@@ -727,7 +726,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         if (player != null && player.Address == address) return true;
         foreach (var npc in npcSelector.SelectedNpcs)
             if (npc.Address == address) return npc.IsSpawned;
-        foreach (var ally in companions.Companions)
+        foreach (var ally in roster.Allies)
             if (ally.Address == address) return ally.IsSpawned;
         foreach (var o in Core.Services.ObjectTable)
             if (o != null && o.Address == address) return true;
@@ -741,7 +740,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         if (player != null && player.Address == address) return $"you (0x{address:X})";
         foreach (var npc in npcSelector.SelectedNpcs)
             if (npc.Address == address) return $"{npc.Name} (0x{address:X})";
-        foreach (var ally in companions.Companions)
+        foreach (var ally in roster.Allies)
             if (ally.Address == address) return $"{ally.Name} (0x{address:X})";
         foreach (var o in Core.Services.ObjectTable)
             if (o != null && o.Address == address) return $"{o.Name.TextValue} (0x{address:X})";
@@ -769,7 +768,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
     private nint AllyAddress(uint entityId)
     {
         if (entityId == 0) return 0;
-        var ally = companions.GetCompanion(entityId);
+        var ally = roster.Ally(entityId);
         return ally is { IsSpawned: true } && ally.Address != nint.Zero ? ally.Address : 0;
     }
 
@@ -778,7 +777,7 @@ public sealed unsafe class CutsceneShotDirector : IDisposable
         var from = ragdollActive(player) ? ragdollBody(player, CutsceneAnchoring.PelvisBone) ?? Position(player) : Position(player);
         nint best = 0;
         var bestDist = float.MaxValue;
-        foreach (var ally in companions.Companions)
+        foreach (var ally in roster.Allies)
         {
             if (!ally.IsSpawned || !ally.State.IsAlive || ally.Address == nint.Zero) continue;
             var d = Vector3.DistanceSquared(Position(ally.Address), from);

@@ -31,7 +31,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
     private readonly AnimationController animationController;
     private readonly MovementBlockHook movementBlockHook;
     private readonly ICombatEngineSettings config;
-    private readonly NpcSelector npcSelector;
+    private readonly Combat.IEnemySelection npcSelector;
     // Who is on the player's side, and who fights whom (built before the engine; Refactoring II).
     private readonly Combat.CombatRoster roster;
     private readonly Combat.TargetingService targeting;
@@ -147,7 +147,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
         MovementBlockHook movementBlockHook,
         RagdollController ragdollController,
         ICombatEngineSettings config,
-        NpcSelector npcSelector,
+        Combat.IEnemySelection npcSelector,
         Combat.CombatRoster roster,
         Combat.TargetingService targeting,
         Battle.Rules.BattleRuleSet ruleParts,

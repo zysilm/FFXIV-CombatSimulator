@@ -4,6 +4,7 @@
 
 using System;
 using System.Numerics;
+using CombatSimulator.Combat;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 
@@ -22,10 +23,10 @@ public sealed class PlayerHitboxResolver
     private const float PointBlankMeleeAngleDeg = 360f;
 
     private readonly CombatEngine combatEngine;
-    private readonly NpcSelector npcSelector;
+    private readonly IEnemyRoster npcSelector;
     private readonly IPlayerHitboxSettings config;
 
-    public PlayerHitboxResolver(CombatEngine combatEngine, NpcSelector npcSelector, IPlayerHitboxSettings config)
+    public PlayerHitboxResolver(CombatEngine combatEngine, IEnemyRoster npcSelector, IPlayerHitboxSettings config)
     {
         this.combatEngine = combatEngine;
         this.npcSelector = npcSelector;

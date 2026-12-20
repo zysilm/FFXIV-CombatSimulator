@@ -15,12 +15,11 @@ namespace CombatSimulator.Composition;
 // systems it builds that take a settings view, and the few it reads itself. Read-only; implemented by
 // Configuration with its own properties, so the stored JSON does not change.
 //
-// A module does not see the whole Configuration through these. What still takes the whole Configuration is
-// handed PluginModules.Config explicitly (m.Config): the systems outside the combat path that read many settings
-// or write them (the ragdoll and its parts, the cameras and Enemy Control, the roster's
-// selector and spawner, spectators and map enemies, the main window, the update-log popup), and the few
-// module steps that write a setting (the directed camera switch, the voices' one-time default, an adopted ally
-// turning the party features on).
+// A module does not see the whole Configuration through these. Where it uses PluginModules.Config (m.Config), the
+// system it builds usually takes it as a settings view of its own. Only the ragdolls' settings source
+// (ConfigRagdollSettings), the mount ragdolls and the main window take the whole Configuration. The camera module
+// has no view here and reads its few switches from m.Config; the module steps that write a setting use it too
+// (the directed camera switch, the voices' one-time default, an adopted ally turning the party features on).
 
 /// <summary>The actors module: the allies' controller (and through it the roster) and the allies' Glamourer design.</summary>
 internal interface IActorsModuleSettings : ICombatAiSettings

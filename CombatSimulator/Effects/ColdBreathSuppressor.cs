@@ -4,8 +4,7 @@
 
 using System;
 using System.Collections.Generic;
-using CombatSimulator.Companions;
-using CombatSimulator.Npcs;
+using CombatSimulator.Combat;
 using CombatSimulator.Simulation;
 using Dalamud.Hooking;
 using Dalamud.Plugin.Services;
@@ -36,8 +35,8 @@ public sealed unsafe class ColdBreathSuppressor : IDisposable
     private delegate void ColdBreathDelegate(nint vfxContainer);
 
     private readonly CombatEngine engine;
-    private readonly NpcSelector npcSelector;
-    private readonly CombatCompanionManager companions;
+    private readonly IEnemyRoster npcSelector;
+    private readonly CombatRoster roster;
     private readonly IPluginLog log;
     private readonly Hook<ColdBreathDelegate>? hook;
 
@@ -64,12 +63,12 @@ public sealed unsafe class ColdBreathSuppressor : IDisposable
     private readonly Func<nint, bool> isHelperClone;
 
     public ColdBreathSuppressor(IGameInteropProvider gameInterop, ISigScanner sigScanner, CombatEngine engine,
-        NpcSelector npcSelector, CombatCompanionManager companions, Func<nint, bool> isHelperClone, IPluginLog log)
+        IEnemyRoster npcSelector, CombatRoster roster, Func<nint, bool> isHelperClone, IPluginLog log)
     {
         this.isHelperClone = isHelperClone;
         this.engine = engine;
         this.npcSelector = npcSelector;
-        this.companions = companions;
+        this.roster = roster;
         this.log = log;
 
         nint address;
@@ -195,7 +194,7 @@ public sealed unsafe class ColdBreathSuppressor : IDisposable
             if (npc.Address != 0 && !npc.State.IsAlive)
                 deadBodies[npc.Address] = npc.Name;
 
-        foreach (var ally in companions.Companions)
+        foreach (var ally in roster.Allies)
             if (ally.Address != 0 && !ally.State.IsAlive)
                 deadBodies[ally.Address] = ally.Name;
     }

@@ -81,7 +81,7 @@ internal sealed unsafe class CameraModule
         string configDirectory, System.Func<bool> sceneActive)
     {
         cutsceneShotDirector = new CutsceneShotDirector(
-            m.Config, cameraModeCoordinator, dynamicCameraController, combatEngine, npcSelector, m.Actors.Companions,
+            m.Config, cameraModeCoordinator, dynamicCameraController, combatEngine, npcSelector, m.Actors.Roster,
             boneTransformService,
             address => RagdollFor(address)?.IsActive == true,
             (address, bone) => RagdollFor(address) is { IsActive: true } ragdoll ? ragdoll.GetBodyWorldPosition(bone) : null,
