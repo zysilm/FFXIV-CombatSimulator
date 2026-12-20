@@ -7,8 +7,8 @@
     <DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="$(Plugin)StoryMode/StoryLanguage.cs;$(Plugin)StoryMode/StoryBook.cs;$(Plugin)StoryMode/StoryFlow.cs;$(Plugin)StoryMode/StoryNames.cs;$(Plugin)StoryMode/StoryConsent.cs" />
-    <Compile Include="$(Plugin)QuestBattleFlow.cs;$(Plugin)QuestMapAnchors.cs;$(Plugin)DutyBattle.cs;$(Plugin)QuestBattleCatalog.cs;$(Plugin)QuestMapCatalog.cs" />
+    <Compile Include="$(Plugin)Battles/StoryMode/StoryLanguage.cs;$(Plugin)Battles/StoryMode/StoryBook.cs;$(Plugin)Battles/StoryMode/StoryFlow.cs;$(Plugin)Battles/StoryMode/StoryNames.cs;$(Plugin)Battles/StoryMode/StoryConsent.cs" />
+    <Compile Include="$(Plugin)Battles/QuestBattleFlow.cs;$(Plugin)Battles/QuestMapAnchors.cs;$(Plugin)Battles/DutyBattle.cs;$(Plugin)Battles/QuestBattleCatalog.cs;$(Plugin)Battles/QuestMapCatalog.cs" />
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
     <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
   </ItemGroup>
