@@ -30,6 +30,8 @@ public partial class Configuration :
     IVirtualEnemyLookAtSettings, IActionDataSettings,
     // Animation, voices and effects.
     IAnimationSettings, IVoiceSettings, IArrowImpactSettings, IPlayerWeaponVisibilitySettings,
+    // Severed parts and armour.
+    IDismembermentSettings, Dev.IKoStripSettings, Dev.IArmorDetachmentByHpSettings,
     // Story mode.
     StoryMode.IStoryModeSettings,
     // The overlays.

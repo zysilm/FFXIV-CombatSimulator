@@ -1,11 +1,21 @@
 // This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
 using System;
 using System.Numerics;
+using AdvancedRagdoll.Attachment;
 
 namespace CombatSimulator.Animation;
 
 internal static class GarmentSlide
 {
+    // Every part in the two "stays on at" tables (KoStripTopHolds, KoStripLowerHolds), and nothing else.
+    internal const int AllTopHolds =
+        GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
+        GarmentTether.TopLeftUpperArm | GarmentTether.TopLeftForearm |
+        GarmentTether.TopRightUpperArm | GarmentTether.TopRightForearm;
+    internal const int AllLowerHolds =
+        GarmentTether.LowerWaist | GarmentTether.LowerLeftThigh | GarmentTether.LowerLeftShin |
+        GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
+
     // Only permanently held segments have a fully prescribed pose. Slide off
     // needs live rigid bodies to carry the release velocity past the feet.
     public static bool CanFollowDirectly(int mode, int pinned, int count) =>

@@ -135,14 +135,8 @@ public partial class Configuration : IPluginConfiguration
     // "Drop when the body settles" were removed 2026-12-07; MigrateArmorDetachmentGarmentHolds): which parts
     // of the top / lower garment stay on the body (sums of the GarmentTether.Top* / Lower* bits; none ticked:
     // it starts fully worn and comes off once Hold slip and Tearing have played, GarmentRelease).
-    // Every part in the two "stays on at" tables, and nothing else.
-    internal const int AllTopHolds =
-        GarmentTether.TopWaist | GarmentTether.TopBelly | GarmentTether.TopChest | GarmentTether.TopCollar |
-        GarmentTether.TopLeftUpperArm | GarmentTether.TopLeftForearm |
-        GarmentTether.TopRightUpperArm | GarmentTether.TopRightForearm;
-    internal const int AllLowerHolds =
-        GarmentTether.LowerWaist | GarmentTether.LowerLeftThigh | GarmentTether.LowerLeftShin |
-        GarmentTether.LowerRightThigh | GarmentTether.LowerRightShin;
+    internal const int AllTopHolds = Animation.GarmentSlide.AllTopHolds;
+    internal const int AllLowerHolds = Animation.GarmentSlide.AllLowerHolds;
     public int KoStripTopHolds { get; set; } = AllTopHolds;
     public int KoStripLowerHolds { get; set; } = AllLowerHolds;
     public bool KoStripTearing { get; set; } = true;

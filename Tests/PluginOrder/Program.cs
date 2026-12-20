@@ -74,7 +74,7 @@ foreach (var defines in new[] { Array.Empty<string>(), new[] { "DEV_EXPERIMENTAL
     var oldModel = new Model(oldFiles, defines);
     var newModel = new Model(newFiles, defines);
 
-    failures += CompareSequence("(b) constructor", oldModel, newModel, m => m.Constructor(), label, RefactoringII.Apply);
+    failures += CompareSequence("(b) constructor", oldModel, newModel, m => m.Constructor(), label, (o, w) => RefactoringII.Apply(o, w) + Migration.Apply(o));
     failures += CompareSequence("(a) per-frame update (OnFrameworkUpdate)", oldModel, newModel,
         m => m.MethodSequence(Model.PluginClass, "OnFrameworkUpdate"), label);
     failures += CompareSequence("(c) Dispose", oldModel, newModel, m => m.MethodSequence(Model.PluginClass, "Dispose"), label);
@@ -139,7 +139,7 @@ int CompareBodies(Model oldModel, Model newModel)
         }
         var candidates = newModel.BodiesNamed(name).ToList();
         if (candidates.Count == 0) { missing.Add(key); continue; }
-        if (candidates.Any(c => c.Body == body)) { same++; continue; }
+        if (candidates.Any(c => c.Body == body || c.Body == Migration.Apply(body))) { same++; continue; }
         diffs.Add($"{key}: {candidates.Count} candidate(s), e.g. {candidates[0].Key}\n      old: {Clip(body)}\n      new: {Clip(candidates[0].Body)}");
     }
     Console.WriteLine($"  (d) method and property bodies of the old plugin class: {same} identical, {diffs.Count} different, " +
@@ -654,5 +654,28 @@ static class RefactoringII
             oldSteps.InsertRange(at, replacement);
         }
         return failures;
+    }
+}
+
+/// <summary>
+/// The architecture migration (docs/ARCHITECTURE_MIGRATION.md): creations whose arguments changed on purpose, whole
+/// expressions, old text and new text. An edit that does not fit leaves a difference, so nothing can hide behind it.
+/// </summary>
+static class Migration
+{
+    static readonly (string Old, string New)[] Edits =
+    {
+        // Step 3.3: the limbs no longer build the ragdoll settings source from the whole Configuration.
+        ("clone , forceCombatDeath : true ) , objectTable , config , log )",
+            "clone , forceCombatDeath : true ) , objectTable , config , new Animation . Hosting . ConfigRagdollSettings ( config ) , log )"),
+    };
+
+    public static string Apply(string text) => Edits.Aggregate(text, (t, e) => t.Replace(e.Old, e.New));
+
+    public static int Apply(List<string> oldSteps)
+    {
+        for (var i = 0; i < oldSteps.Count; i++)
+            oldSteps[i] = Apply(oldSteps[i]);
+        return 0;
     }
 }

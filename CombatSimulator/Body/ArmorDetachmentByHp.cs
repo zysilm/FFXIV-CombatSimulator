@@ -19,7 +19,7 @@ namespace CombatSimulator.Dev;
 /// </summary>
 public sealed class ArmorDetachmentByHp : IDisposable
 {
-    private readonly Configuration config;
+    private readonly IArmorDetachmentByHpSettings config;
     private readonly KoStripController koStrip;
     private readonly CombatEngine combatEngine;
     private readonly IPluginLog log;
@@ -27,7 +27,7 @@ public sealed class ArmorDetachmentByHp : IDisposable
     private readonly int[] slots = new int[3];
     private bool playerWasAlive = true;
 
-    public ArmorDetachmentByHp(Configuration config, KoStripController koStrip, CombatEngine combatEngine, IPluginLog log)
+    public ArmorDetachmentByHp(IArmorDetachmentByHpSettings config, KoStripController koStrip, CombatEngine combatEngine, IPluginLog log)
     {
         this.config = config;
         this.koStrip = koStrip;

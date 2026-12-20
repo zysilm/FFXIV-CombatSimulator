@@ -102,7 +102,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
         RagdollRecordingSession.Configure(System.IO.Path.Combine(pluginInterface.GetPluginConfigDirectory(), "ragdoll-rec"), new Animation.Hosting.DalamudRagdollLog(log));
         dismembermentController = new DismembermentController(boneTransformService, glamourerIpc,
             clone => animationController.PlayDeathAnimationOnActor((FFXIVClientStructs.FFXIV.Client.Game.Character.Character*)clone, forceCombatDeath: true),
-            objectTable, m.Config, log);
+            objectTable, m.Config, new Animation.Hosting.ConfigRagdollSettings(m.Config), log);
         dismembermentController.PlayerRagdollController = ragdollController;
         dismembermentController.EnemyNpcIdentityResolver = address =>
         {

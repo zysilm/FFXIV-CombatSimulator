@@ -3,12 +3,21 @@ using CombatSimulator.Animation;
 using CombatSimulator.Dev;
 namespace CombatSimulator
 {
-    public sealed class Configuration
+    public sealed class Configuration : IKoStripSettings
     {
-        public bool KoStripHead, KoStripBody = true, KoStripHands, KoStripLegs, KoStripFeet,
-            KoStripEars, KoStripNeck, KoStripWrists, KoStripRFinger, KoStripLFinger;
-        public CombatSimulator.Dev.ArmorDetachmentTrigger KoStripTrigger = CombatSimulator.Dev.ArmorDetachmentTrigger.OnKo;
-        public bool KoStripAllies, KoStripEnemies;
+        public bool KoStripHead { get; set; }
+        public bool KoStripBody { get; set; } = true;
+        public bool KoStripHands { get; set; }
+        public bool KoStripLegs { get; set; }
+        public bool KoStripFeet { get; set; }
+        public bool KoStripEars { get; set; }
+        public bool KoStripNeck { get; set; }
+        public bool KoStripWrists { get; set; }
+        public bool KoStripRFinger { get; set; }
+        public bool KoStripLFinger { get; set; }
+        public ArmorDetachmentTrigger KoStripTrigger { get; set; } = ArmorDetachmentTrigger.OnKo;
+        public bool KoStripAllies { get; set; }
+        public bool KoStripEnemies { get; set; }
         public float RagdollActivationDelay;
     }
 }

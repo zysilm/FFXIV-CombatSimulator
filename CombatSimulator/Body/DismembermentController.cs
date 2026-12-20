@@ -42,11 +42,11 @@ public unsafe partial class DismembermentController : IDisposable
     // the clone keeps the pose it was spawned in.
     private readonly Action<nint>? playCloneDeathAnimation;
     private readonly IObjectTable objectTable;
-    private readonly Configuration config;
+    private readonly IDismembermentSettings config;
     // What the local simulation's contact callbacks read on the physics worker threads: a copy of the
     // settings taken before each step, never the Configuration itself.
     private readonly HostSettings contactSettings = new();
-    private Hosting.ConfigRagdollSettings? contactSettingsSource;
+    private readonly IHostSettingsSource contactSettingsSource;
     private readonly IPluginLog log;
 
     // Limb physics proxy (one capsule shape shared by all limb bodies). Generic limb-sized chunk.
@@ -538,14 +538,17 @@ public unsafe partial class DismembermentController : IDisposable
         "j_asi_b_l", "j_asi_b_r",
     };
 
-    public DismembermentController(BoneTransformService boneService, GlamourerIpc glamourerIpc,
-        Action<nint>? playCloneDeathAnimation, IObjectTable objectTable, Configuration config, IPluginLog log)
+    // Internal, not public: IHostSettingsSource is internal to the library.
+    internal DismembermentController(BoneTransformService boneService, GlamourerIpc glamourerIpc,
+        Action<nint>? playCloneDeathAnimation, IObjectTable objectTable, IDismembermentSettings config,
+        IHostSettingsSource contactSettingsSource, IPluginLog log)
     {
         this.boneService = boneService;
         this.glamourerIpc = glamourerIpc;
         this.playCloneDeathAnimation = playCloneDeathAnimation;
         this.objectTable = objectTable;
         this.config = config;
+        this.contactSettingsSource = contactSettingsSource;
         this.log = log;
         boneService.OnRenderFrame += OnRenderFrame;
         boneService.OnFinalPoseModifiers += HideSeparatedPartsOnBodies;
@@ -842,8 +845,8 @@ public unsafe partial class DismembermentController : IDisposable
 
         var tethered = StayOnBodyUsesTether && IsGarmentKind(kind) && hiddenOppositeRootBone == null;
         var (holds, nothingTicked) = kind == GearKind.Top
-            ? GarmentSlide.Holds(config.KoStripTopHolds, Configuration.AllTopHolds)
-            : GarmentSlide.Holds(config.KoStripLowerHolds, Configuration.AllLowerHolds);
+            ? GarmentSlide.Holds(config.KoStripTopHolds, GarmentSlide.AllTopHolds)
+            : GarmentSlide.Holds(config.KoStripLowerHolds, GarmentSlide.AllLowerHolds);
         nothingTicked &= tethered;
 
         var p = new Pending
@@ -1053,7 +1056,7 @@ public unsafe partial class DismembermentController : IDisposable
             {
                 if (simulation != null)
                 {
-                    (contactSettingsSource ??= new Hosting.ConfigRagdollSettings(config)).Refresh(contactSettings);
+                    contactSettingsSource.Refresh(contactSettings);
                     simulation.Timestep(FixedStep);
                 }
                 physicsAccumulator -= FixedStep;

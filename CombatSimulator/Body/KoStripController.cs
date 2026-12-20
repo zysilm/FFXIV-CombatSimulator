@@ -53,7 +53,7 @@ public static class ArmorDetachmentTriggers
 /// </summary>
 public unsafe class KoStripController : IDisposable
 {
-    private readonly Configuration config;
+    private readonly IKoStripSettings config;
     private readonly GlamourerIpc glamourer;
     private readonly DismembermentController dismemberment;
     private readonly IPluginLog log;
@@ -122,7 +122,7 @@ public unsafe class KoStripController : IDisposable
     // reserved clone slots; others' pieces are capped together, the oldest retired first.
     internal const int MaxOthersDroppedPieces = 16;
 
-    public KoStripController(Configuration config, GlamourerIpc glamourer,
+    public KoStripController(IKoStripSettings config, GlamourerIpc glamourer,
         DismembermentController dismemberment, IPluginLog log)
     {
         this.config = config;
@@ -137,10 +137,10 @@ public unsafe class KoStripController : IDisposable
     {
         public readonly byte ApiSlot;
         public readonly DrawDataContainer.EquipmentSlot GameSlot;
-        public readonly Func<Configuration, bool> Enabled;
+        public readonly Func<IKoStripSettings, bool> Enabled;
         public readonly int ModelSlot;
         public StripSlot(byte apiSlot, DrawDataContainer.EquipmentSlot gameSlot,
-            Func<Configuration, bool> enabled, int modelSlot)
+            Func<IKoStripSettings, bool> enabled, int modelSlot)
         {
             ApiSlot = apiSlot; GameSlot = gameSlot; Enabled = enabled; ModelSlot = modelSlot;
         }
