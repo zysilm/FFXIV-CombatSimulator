@@ -44,7 +44,7 @@ public sealed unsafe class SceneProbe : IDisposable
     private const int MaxSeconds = 120;
     private const int MaxObjectLines = 120;
     private const int MaxVisibleAddons = 48;
-    private const uint SimulatedEntityIdFloor = 0xF0000000;   // Safety/FakeActorGuard.cs
+    private const uint SimulatedEntityIdFloor = 0xF0000000;   // Actors/Safety/FakeActorGuard.cs
     private const uint InvalidEntityId = 0xE0000000;
 
     // The object table by index (GameObjectManager.Objects.IndexSorted, 819 entries): 0–199 the world's characters,

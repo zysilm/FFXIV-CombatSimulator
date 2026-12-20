@@ -4,7 +4,6 @@
 
 using System;
 using System.Numerics;
-using CombatSimulator.Simulation;
 using Dalamud.Hooking;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.Game;
@@ -27,7 +26,7 @@ namespace CombatSimulator.Safety;
 /// </summary>
 public unsafe class UseActionHook : IDisposable
 {
-    private readonly CombatEngine combatEngine;
+    private readonly ICombatActivity combatEngine;
     private readonly IPluginLog log;
     private readonly CombatSimulator.ActionCombat.IPlayerActionSink actionSink;
 
@@ -89,7 +88,7 @@ public unsafe class UseActionHook : IDisposable
 
     public UseActionHook(
         IGameInteropProvider gameInterop,
-        CombatEngine combatEngine,
+        ICombatActivity combatEngine,
         IPluginLog log,
         CombatSimulator.ActionCombat.IPlayerActionSink actionSink)
     {

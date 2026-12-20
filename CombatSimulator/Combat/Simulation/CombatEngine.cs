@@ -24,7 +24,7 @@ public class CombatLogEntry
     public CombatLogType Type { get; set; }
 }
 
-public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine
+public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, ICombatActivity
 {
     private readonly ActionDataProvider actionDataProvider;
     private readonly DamageCalculator damageCalculator;
