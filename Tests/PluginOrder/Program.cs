@@ -15,7 +15,8 @@
 //         Refactoring II compares equal to it. The split itself (stage B7) was checked against 9ea6cba, the commit
 //         before it; that revision still runs, but (b) and (d) then also show e50250f (OnNpcDeathRagdoll and
 //         OnCompanionDeathRagdoll strip armour on a KO, and the AllyRevived handler forgets it).
-//   new = CombatSimulator/Plugin*.cs and CombatSimulator/Composition/*.cs in the working tree.
+//   new = CombatSimulator/Plugin.cs, CombatSimulator/App/Plugin.*.cs and CombatSimulator/App/Composition/*.cs in the
+//         working tree (an old revision may have them at either place).
 //   Refactoring II (stages R2-P1, R2-P2) changed the build list on purpose; the changes are listed one by one in
 //   RefactoringII at the end of this file and applied to the old sequence before (b) compares (each stage's list
 //   only when the old revision is from before that stage). A module's "m.Config" (the whole Configuration, handed
@@ -52,10 +53,13 @@ var repo = FindRepoRoot();
 var pluginDir = Path.Combine(repo, "CombatSimulator");
 
 var oldFiles = GitShowPluginFiles(repo, oldRev);
-var newFiles = Directory.GetFiles(pluginDir, "Plugin*.cs")
-    .Concat(Directory.GetFiles(Path.Combine(pluginDir, "Composition"), "*.cs"))
-    .OrderBy(f => f, StringComparer.Ordinal)
-    .Select(f => (Name: Path.GetRelativePath(pluginDir, f), Text: File.ReadAllText(f)))
+// Plugin.cs stays in the project's root; its parts and the modules are in App/ (named without it, as before).
+var appDir = Path.Combine(pluginDir, "App");
+var newFiles = Directory.GetFiles(pluginDir, "Plugin*.cs").Select(f => (Root: pluginDir, File: f))
+    .Concat(Directory.GetFiles(appDir, "Plugin*.cs")
+        .Concat(Directory.GetFiles(Path.Combine(appDir, "Composition"), "*.cs")).Select(f => (Root: appDir, File: f)))
+    .Select(f => (Name: Path.GetRelativePath(f.Root, f.File), Text: File.ReadAllText(f.File)))
+    .OrderBy(f => f.Name, StringComparer.Ordinal)
     .ToList();
 
 Console.WriteLine($"old ({oldRev}): {string.Join(", ", oldFiles.Select(f => f.Name))}");
@@ -167,15 +171,15 @@ static string FindRepoRoot()
 
 static List<(string Name, string Text)> GitShowPluginFiles(string repo, string rev)
 {
-    var names = Git(repo, $"ls-tree --name-only {rev} CombatSimulator/")
+    var names = Git(repo, $"ls-tree --name-only {rev} CombatSimulator/ CombatSimulator/App/")
         .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
         .Where(p => Path.GetFileName(p).StartsWith("Plugin") && p.EndsWith(".cs"))
-        .OrderBy(p => p, StringComparer.Ordinal)
+        .OrderBy(p => Path.GetFileName(p), StringComparer.Ordinal)
         .ToList();
     var files = names.Select(p => (Name: Path.GetFileName(p), Text: Git(repo, $"show {rev}:{p}"))).ToList();
     // A revision after the split (stage B7) has the modules too: read them as the working tree's are read
     // ("Composition/<file>"), so a later stage can be checked against it.
-    var modules = Git(repo, $"ls-tree --name-only {rev} CombatSimulator/Composition/")
+    var modules = Git(repo, $"ls-tree --name-only {rev} CombatSimulator/Composition/ CombatSimulator/App/Composition/")
         .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
         .Where(p => p.EndsWith(".cs"))
         .OrderBy(p => p, StringComparer.Ordinal);
