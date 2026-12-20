@@ -38,6 +38,7 @@
     <Compile Include="../../CombatSimulator/Combat/Roster/ICorpseQuery.cs" Link="Production/Loop/ICorpseQuery.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/SimulatedNpc.cs" Link="Production/Loop/SimulatedNpc.cs" />
     <Compile Include="../../CombatSimulator/Actors/Npcs/NpcSpawnRequest.cs" Link="Production/Loop/NpcSpawnRequest.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/SpawnPlacement.cs" Link="Production/Loop/SpawnPlacement.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/NpcWeaponClassifier.cs" Link="Production/Loop/NpcWeaponClassifier.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/SimulationState.cs" Link="Production/Loop/SimulationState.cs" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/SimulatedActionResult.cs" Link="Production/Loop/SimulatedActionResult.cs" />

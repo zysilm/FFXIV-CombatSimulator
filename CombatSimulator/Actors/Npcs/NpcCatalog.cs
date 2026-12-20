@@ -12,26 +12,6 @@ using Lumina.Excel.Sheets;
 
 namespace CombatSimulator.Npcs;
 
-/// <summary>
-/// Human/DemiHuman/Monster are real ModelChara categories. BNpc and ENpc remain as legacy recipe
-/// filters so existing JSON continues to mean "use this source sheet" rather than a model kind.
-/// </summary>
-public enum NpcCatalogType
-{
-    BNpc,
-    ENpc,
-    Human,
-    DemiHuman,
-    Monster,
-}
-
-public enum NpcCatalogSource
-{
-    BNpcBase,
-    ENpcBase,
-    ModelChara,
-}
-
 public class NpcCatalogEntry
 {
     /// <summary>Row ID in <see cref="Source"/>.</summary>
