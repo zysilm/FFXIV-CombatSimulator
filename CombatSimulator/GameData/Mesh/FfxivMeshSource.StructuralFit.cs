@@ -14,7 +14,7 @@ using CombatSimulator.Core;
 using FFXIVClientStructs.FFXIV.Client.Game.Object;
 using FFXIVClientStructs.FFXIV.Client.Graphics.Scene;
 using FFXIVClientStructs.FFXIV.Client.System.Resource.Handle;
-using StructuralFitResult = CombatSimulator.Animation.RagdollController.StructuralFitResult;
+using StructuralFitResult = AdvancedRagdoll.Ragdoll.StructuralFitResult;
 
 namespace CombatSimulator.Animation.Hosting;
 
@@ -37,7 +37,7 @@ internal sealed unsafe partial class FfxivMeshSource
     {
         var cb = skel.CharBase;
         if (cb == null || cb->Models == null || skel.HavokSkeleton == null ||
-            cb->GetModelType() != CharacterBase.ModelType.Human || !RagdollController.ReadCharacterSurfaceIdentity(actors, actor).IsHumanoid)
+            cb->GetModelType() != CharacterBase.ModelType.Human || !Ragdoll.ReadCharacterSurfaceIdentity(actors, actor).IsHumanoid)
             return null;
 
         var targetRace = ((Human*)cb)->RaceSexId;
@@ -242,6 +242,6 @@ internal sealed unsafe partial class FfxivMeshSource
             referenceModel = Array.Empty<Matrix4x4>();
             return false;
         }
-        return RagdollController.TryBuildReferenceModelTransforms(new FfxivSkeletonPose(0, skel), out referenceModel);
+        return Ragdoll.TryBuildReferenceModelTransforms(new FfxivSkeletonPose(0, skel), out referenceModel);
     }
 }

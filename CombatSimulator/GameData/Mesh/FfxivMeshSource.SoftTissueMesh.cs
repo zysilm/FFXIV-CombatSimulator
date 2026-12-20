@@ -45,12 +45,12 @@ internal sealed unsafe partial class FfxivMeshSource
     /// skinning path as mesh collision, but preserves ownership instead of flattening everything
     /// into an anonymous triangle soup.
     /// </summary>
-    private Dictionary<int, RagdollController.SoftTissueMeshFit> BuildSoftTissueMeshFits(
+    private Dictionary<int, Ragdoll.SoftTissueMeshFit> BuildSoftTissueMeshFits(
         SkeletonAccess skel,
         HashSet<int> targetBoneIndices,
         bool verboseLog)
     {
-        var result = new Dictionary<int, RagdollController.SoftTissueMeshFit>();
+        var result = new Dictionary<int, Ragdoll.SoftTissueMeshFit>();
         if (targetBoneIndices.Count == 0 || skel.CharBase == null)
             return result;
 
@@ -209,7 +209,7 @@ internal sealed unsafe partial class FfxivMeshSource
         int boneIndex,
         List<SoftTissueMeshSample> samples,
         bool verboseLog,
-        out RagdollController.SoftTissueMeshFit fit)
+        out Ragdoll.SoftTissueMeshFit fit)
     {
         fit = default;
         if (samples.Count < SoftTissueMeshMinimumSamples ||
@@ -296,7 +296,7 @@ internal sealed unsafe partial class FfxivMeshSource
             retainedWeight <= 0f)
             return false;
 
-        fit = new RagdollController.SoftTissueMeshFit(
+        fit = new Ragdoll.SoftTissueMeshFit(
             MathF.Max(0.002f, radius),
             halfLength,
             centerOffset,
@@ -374,7 +374,7 @@ internal sealed unsafe partial class FfxivMeshSource
             zz += delta.Z * delta.Z * w;
         }
 
-        var axis = RagdollController.NormalizeOrFallback(seed, Vector3.UnitY);
+        var axis = Ragdoll.NormalizeOrFallback(seed, Vector3.UnitY);
         for (int iteration = 0; iteration < 10; iteration++)
         {
             var next = new Vector3(

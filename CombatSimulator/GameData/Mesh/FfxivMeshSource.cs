@@ -54,10 +54,10 @@ internal sealed unsafe partial class FfxivMeshSource : IMeshSource
     public bool TryGetCollisionGeometry(FrozenMeshGeometryCache cache, string bone, out BodyMeshGeometry local)
         => cache.TryGetCollisionGeometry(bone, out local);
 
-    public Task<RagdollController.StructuralFitResult>? StartStructuralFit(nint actor, IHostSkeleton skeleton)
+    public Task<Ragdoll.StructuralFitResult>? StartStructuralFit(nint actor, IHostSkeleton skeleton)
         => StartStructuralMeshFit(actor, FfxivSkeletonPose.Of(skeleton));
 
-    public Dictionary<int, RagdollController.SoftTissueMeshFit> SoftTissueFits(nint actor, IHostSkeleton skeleton,
+    public Dictionary<int, Ragdoll.SoftTissueMeshFit> SoftTissueFits(nint actor, IHostSkeleton skeleton,
         HashSet<int> candidates, bool verboseLog)
     {
         return BuildSoftTissueMeshFits(FfxivSkeletonPose.Of(skeleton), candidates, verboseLog);
@@ -136,12 +136,12 @@ internal sealed unsafe partial class FfxivMeshSource : IMeshSource
 
     // Game-skeleton forms of the controller's skeleton helpers.
     private static int ResolveBoneIndex(SkeletonAccess skel, string boneName)
-        => RagdollController.ResolveBoneIndex(new FfxivSkeletonPose(0, skel), boneName);
+        => Ragdoll.ResolveBoneIndex(new FfxivSkeletonPose(0, skel), boneName);
 
     private static Vector3 GetSkeletonScale(SkeletonAccess ns)
-        => ns.CharBase == null ? Vector3.One : RagdollController.GetSkeletonScale(new FfxivSkeletonPose(0, ns));
+        => ns.CharBase == null ? Vector3.One : Ragdoll.GetSkeletonScale(new FfxivSkeletonPose(0, ns));
 
-    private static Matrix4x4 QsToMatrix(BoneQs transform) => RagdollController.QsToMatrix(transform);
+    private static Matrix4x4 QsToMatrix(BoneQs transform) => Ragdoll.QsToMatrix(transform);
 
     private static bool IsFinite(Vector3 v) =>
         float.IsFinite(v.X) && float.IsFinite(v.Y) && float.IsFinite(v.Z);
