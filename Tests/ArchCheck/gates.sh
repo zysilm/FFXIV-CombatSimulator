@@ -68,7 +68,9 @@ arch() { # G3 G4 G10 G11
   [ "$group" = baseline ] && return
   same private.txt
   if [ $il = 1 ]; then same hashes.txt; same signatures-pub.txt; same signatures-full.txt
-  else for s in pub full; do echo "info  signatures-$s: removed $(LC_ALL=C comm -23 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l), added $(LC_ALL=C comm -13 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l)"; done; fi
+  else for s in pub full; do local gone; gone="$(LC_ALL=C comm -23 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt")"
+    echo "info  signatures-$s: removed $(grep -c . <<<"$gone"), added $(LC_ALL=C comm -13 "$BASE/signatures-$s.txt" "$OUT/signatures-$s.txt" | wc -l)"
+    [ -z "$gone" ] || { look "signatures-$s: these lines are gone or changed, each needs a reason"; sed "s/^/        /" <<<"$gone"; }; done; fi
 }
 tests() { # G6 G7 G12: reads the builds of "build"
   [ ${#names[@]} = 0 ] && for p in Tests/*/*.csproj; do p="$(basename "$p" .csproj)"; case "$p" in ArchCheck|RagdollReplay|GearDropProbe|PartialCut) ;; *) names+=("$p");; esac; done
