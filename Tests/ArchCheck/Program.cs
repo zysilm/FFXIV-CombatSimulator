@@ -1,6 +1,7 @@
 // Architecture check. Usage:
 //   ArchCheck <pluginDir> <rules.json> [--refs dir]... [--max N] [--report file] [--signatures file] [--private]
 //   ArchCheck --resources <dll>          (prints the embedded resource names of a built assembly, sorted)
+//   ArchCheck --il <dll>                 (one line per type, field and method with a hash of its body; see IlDump.cs)
 // A violation is one (file, type) pair where the file's module may not use the type's module: a module may use only
 // modules in layers below its own, and never another module of its own layer.
 using System.Reflection.Metadata;
@@ -17,6 +18,12 @@ if (args.Length >= 2 && args[0] == "--resources")
     var md = pe.GetMetadataReader();
     foreach (var n in md.ManifestResources.Select(h => md.GetString(md.GetManifestResource(h).Name)).OrderBy(x => x, StringComparer.Ordinal))
         Console.WriteLine(n);
+    return 0;
+}
+
+if (args.Length >= 2 && args[0] == "--il")
+{
+    foreach (var line in IlDump.Lines(args[1])) Console.WriteLine(line);
     return 0;
 }
 
