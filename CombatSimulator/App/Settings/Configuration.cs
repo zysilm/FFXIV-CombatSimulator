@@ -16,31 +16,6 @@ using Newtonsoft.Json.Linq;
 namespace CombatSimulator;
 
 [Serializable]
-public class RecentNpcEntry
-{
-    public uint BNpcBaseId { get; set; }
-    public uint BNpcNameId { get; set; }
-    public uint ModelCharaId { get; set; }
-    public Npcs.NpcCatalogType Type { get; set; } = Npcs.NpcCatalogType.BNpc;
-    public Npcs.NpcCatalogSource Source { get; set; } = Npcs.NpcCatalogSource.BNpcBase;
-}
-
-public enum RagdollNpcCollisionMode
-{
-    BoneCapsule = 0,
-    Mesh = 2,
-}
-
-/// <summary>When a separated part comes off (PC and enemy separation alike).</summary>
-public enum SeparationTiming
-{
-    /// <summary>At the death itself: the part comes off and is hidden on the body while the death animation still plays.</summary>
-    OnDeath = 0,
-    /// <summary>The moment the body's ragdoll physics starts.</summary>
-    OnRagdollActivated = 1,
-}
-
-[Serializable]
 public partial class Configuration : IPluginConfiguration
 {
     public bool ShowJournalBattleWindow { get; set; } = true;
