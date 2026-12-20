@@ -16,7 +16,7 @@ namespace CombatSimulator.StoryMode;
 
 /// <summary>Story mode in the game: its option and the confirmation before it turns on, the two popups, the banner's
 /// words and the Chinese font. What happens when is <see cref="StoryFlow"/>'s; inert while the option is off.</summary>
-internal sealed class StoryModeController(Configuration config, IPluginLog log, Func<bool> travelling, Func<bool> battleActive) : IDisposable
+internal sealed class StoryModeController(IStoryModeSettings config, IPluginLog log, Func<bool> travelling, Func<bool> battleActive) : IDisposable
 {
     private const string ResourcePrefix = "CombatSimulator.Resources.StoryMode.";
     private const string AskPopup = "Story###storyModeAsk";

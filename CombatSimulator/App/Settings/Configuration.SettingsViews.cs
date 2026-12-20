@@ -8,6 +8,7 @@ using CombatSimulator.Animation;
 using CombatSimulator.Battle;
 using CombatSimulator.Combat;
 using CombatSimulator.Composition;
+using CombatSimulator.Effects;
 using CombatSimulator.Gui;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
@@ -27,8 +28,10 @@ public partial class Configuration :
     IActionComboSettings, IActionInputSettings, IPlayerHitboxSettings, IPlayerGuardSettings,
     IEnemyAttackSettings, IHitFeedbackSettings, IEnemyAreaDisplaySettings,
     IVirtualEnemyLookAtSettings, IActionDataSettings,
-    // Animation and voices.
-    IAnimationSettings, IVoiceSettings,
+    // Animation, voices and effects.
+    IAnimationSettings, IVoiceSettings, IArrowImpactSettings, IPlayerWeaponVisibilitySettings,
+    // Story mode.
+    StoryMode.IStoryModeSettings,
     // The overlays.
     IHpBarSettings, IDamageNumberSettings, ICombatLinkSettings, IActionOverlaySettings,
     IDynamicCameraDebugSettings, IRagdollDebugSettings,

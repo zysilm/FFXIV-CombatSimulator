@@ -118,7 +118,7 @@ public sealed unsafe class ArrowImpactController : IDisposable
 
     private readonly record struct Capsule(int Bone, int Parent, Vector3 Start, Vector3 End, Vector3 Joint, float Radius);
 
-    private readonly Configuration config;
+    private readonly IArrowImpactSettings config;
     private readonly BoneTransformService bones;
     private readonly IPluginLog log;
     private readonly WorldGeometryLayer layer;
@@ -134,7 +134,7 @@ public sealed unsafe class ArrowImpactController : IDisposable
     private bool layerEnabled, hadGeometry, disposed, spotsNormalized;
     private int arrowCount;
 
-    public ArrowImpactController(Configuration config, BoneTransformService bones, WorldGeometryRenderer renderer, IPluginLog log)
+    public ArrowImpactController(IArrowImpactSettings config, BoneTransformService bones, WorldGeometryRenderer renderer, IPluginLog log)
     {
         this.config = config;
         this.bones = bones;

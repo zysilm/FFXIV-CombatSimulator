@@ -11,7 +11,7 @@ namespace CombatSimulator.StoryMode;
 /// The vote on story mode. A vote is one request for a small file of the "story-vote" GitHub release, whose download count
 /// is the number of votes. Sent only on a click and once per installation; the answer is not read, saved or run.
 /// </summary>
-internal sealed class StoryVote(Configuration config, IPluginLog log) : IDisposable
+internal sealed class StoryVote(IStoryModeSettings config, IPluginLog log) : IDisposable
 {
     private const string Address = "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/story-vote/";
 
