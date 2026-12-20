@@ -8,6 +8,7 @@
     { "name": "base",       "modules": ["Core"] }
   ],
   "rules": [
+    ["(^|/)Configuration(\\.[A-Za-z]+)?\\.cs$", "App"],
     ["^(GameData|Battles|Actors|Body|Ragdoll|App)/", "$FOLDER"],
     ["^Animation/(BoneTransformService|ModelGeometryData|RenderedGeometryDecoder|RenderedRaceDeformation|StructuralMeshSampler|FfxivHumanoidProfile|GroundQuery|WorldCollisionMesh)", "GameData"],
     ["^Animation/Hosting/FfxivMeshSource", "GameData"],

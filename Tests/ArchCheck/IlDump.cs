@@ -48,6 +48,21 @@ static class IlDump
         return lines;
     }
 
+    /// <summary>The written-out bodies of the methods whose name contains <paramref name="text"/>, without offsets.</summary>
+    public static IEnumerable<string> Bodies(string dll, string text)
+    {
+        using var pe = new PEReader(File.OpenRead(dll));
+        var names = new Names(pe.GetMetadataReader());
+        foreach (var mh in names.Md.MethodDefinitions)
+        {
+            var name = names.Of(mh);
+            var rva = names.Md.GetMethodDefinition(mh).RelativeVirtualAddress;
+            if (rva == 0 || !name.Contains(text)) continue;
+            yield return "== " + name;
+            foreach (var line in Body(pe.GetMethodBody(rva), names).Split('\n')) yield return Regex.Replace(line, @"^\d+ ", "");
+        }
+    }
+
     private static string Body(MethodBodyBlock block, Names names)
     {
         var sb = new StringBuilder();
