@@ -2,28 +2,33 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
+using System.Collections.Generic;
 using CombatSimulator.ActionCombat;
+using CombatSimulator.Animation;
 using CombatSimulator.Battle;
 using CombatSimulator.Combat;
 using CombatSimulator.Composition;
 using CombatSimulator.Gui;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
+using CombatSimulator.Voice;
 
 namespace CombatSimulator;
 
 /// <summary>
-/// The read-only settings views a module or system is given instead of the whole Configuration
-/// (docs/PLUGIN_ARCHITECTURE.md §7). Declarations only: every member is an existing property, and the
-/// few named differently are explicit (non-public) implementations, which the JSON serializer and the
-/// reflection-based "reset to defaults" do not see.
+/// The settings views a module or system is given instead of the whole Configuration
+/// (docs/PLUGIN_ARCHITECTURE.md §7), read-only unless the view says otherwise. Declarations only: every
+/// member is an existing one, and the few with another name or type are explicit (non-public)
+/// implementations, which the JSON serializer and the reflection-based "reset to defaults" do not see.
 /// </summary>
 public partial class Configuration :
     // The fight's systems.
     ICombatAiSettings, IBattleRuleSettings, ICombatRosterSettings, ICombatEngineSettings,
     IActionComboSettings, IActionInputSettings, IPlayerHitboxSettings, IPlayerGuardSettings,
     IEnemyAttackSettings, IHitFeedbackSettings, IEnemyAreaDisplaySettings,
-    IVirtualEnemyLookAtSettings,
+    IVirtualEnemyLookAtSettings, IActionDataSettings,
+    // Animation and voices.
+    IAnimationSettings, IVoiceSettings,
     // The overlays.
     IHpBarSettings, IDamageNumberSettings, ICombatLinkSettings, IActionOverlaySettings,
     IDynamicCameraDebugSettings, IRagdollDebugSettings,
@@ -35,4 +40,5 @@ public partial class Configuration :
     bool IBattleRuleSettings.Hostages => WarCaptives;
     bool IBattleRuleSettings.Retreat => WarRetreat;
     uint IBattleRuleSettings.CaptiveEmoteId => WarCaptiveEmoteId;
+    IReadOnlyDictionary<string, Dictionary<string, List<int>>> IVoiceSettings.EnemyVoiceEntryLabels => EnemyVoiceEntryLabels;
 }

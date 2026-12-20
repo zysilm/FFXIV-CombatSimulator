@@ -13,11 +13,17 @@ using Action = Lumina.Excel.Sheets.Action;
 
 namespace CombatSimulator.Simulation;
 
+/// <summary>The one setting the action data reads (docs/PLUGIN_ARCHITECTURE.md §7).</summary>
+public interface IActionDataSettings
+{
+    int LightAttackPotency { get; }
+}
+
 public partial class ActionDataProvider
 {
     private readonly IDataManager dataManager;
     private readonly IPluginLog log;
-    private readonly Configuration config;
+    private readonly IActionDataSettings config;
     private readonly ActionDatabaseProvider actionDb;
     private readonly Dictionary<uint, ActionData> cache = new();
     private int cachedBasicPotency;
@@ -52,7 +58,7 @@ public partial class ActionDataProvider
         return TargetSideVfxRegex().IsMatch(file);
     }
 
-    public ActionDataProvider(IDataManager dataManager, IPluginLog log, Configuration config)
+    public ActionDataProvider(IDataManager dataManager, IPluginLog log, IActionDataSettings config)
     {
         this.dataManager = dataManager;
         this.log = log;

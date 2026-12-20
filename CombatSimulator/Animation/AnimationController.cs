@@ -81,7 +81,7 @@ public unsafe class AnimationController : IDisposable
     public EmoteTimelinePlayer EmotePlayer => emotePlayer;
     /// <summary>Shared so monster skill kits read the same model families the animations come from.</summary>
     public NpcModelActionTimelineProvider NpcModelActions => npcModelActionTimelines;
-    private readonly Configuration config;
+    private readonly IAnimationSettings config;
     private readonly IDataManager dataManager;
     private readonly Dictionary<uint, float> actionAnimationDurationCache = new();
     private readonly Dictionary<string, ushort> actionTimelineKeyCache = new(StringComparer.OrdinalIgnoreCase);
@@ -219,7 +219,7 @@ public unsafe class AnimationController : IDisposable
         IDataManager dataManager,
         IGameInteropProvider gameInterop,
         ISigScanner sigScanner,
-        Configuration config)
+        IAnimationSettings config)
     {
         this.log = log;
         this.clientState = clientState;

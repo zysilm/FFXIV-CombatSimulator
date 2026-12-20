@@ -21,7 +21,7 @@ namespace CombatSimulator.Voice;
 /// voice, and rate-limits the result so a large fight stays readable.
 ///
 /// Everything is local playback through the client's own sound player; nothing is sent anywhere.
-/// With <see cref="Configuration.EnableEnemyVoices"/> off the per-frame tick returns after one
+/// With <see cref="IVoiceSettings.EnableEnemyVoices"/> off the per-frame tick returns after one
 /// flag check and the native player is never touched.
 /// </summary>
 public sealed unsafe class VoiceDirector
@@ -37,7 +37,7 @@ public sealed unsafe class VoiceDirector
     // which was already voiced at cast start.
     private const float CastResolveGrace = 1.0f;
 
-    private readonly Configuration config;
+    private readonly IVoiceSettings config;
     private readonly NpcSelector npcSelector;
     private readonly CombatEngine combatEngine;
     private readonly Func<bool> hasLivingCompanions;
@@ -107,7 +107,7 @@ public sealed unsafe class VoiceDirector
         public Vector3 Position;
     }
 
-    public VoiceDirector(Configuration config, NpcSelector npcSelector, CombatEngine combatEngine,
+    public VoiceDirector(IVoiceSettings config, NpcSelector npcSelector, CombatEngine combatEngine,
         Func<bool> hasLivingCompanions, IDataManager dataManager, IPluginLog log)
     {
         this.config = config;
