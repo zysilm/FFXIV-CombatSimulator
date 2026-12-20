@@ -1,15 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks><NoWarn>CA1416</NoWarn></PropertyGroup>
   <ItemGroup>
-    <Compile Include="../../CombatSimulator/Npcs/NpcWeaponClassifier.cs" Link="Production/NpcWeaponClassifier.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/CombatGeometry.cs" Link="Production/CombatGeometry.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/NpcWeaponClassifier.cs" Link="Production/NpcWeaponClassifier.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/CombatGeometry.cs" Link="Production/CombatGeometry.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
     <!-- The job kits and the battle catalogue, over the installed game data. -->
-    <Compile Include="../../CombatSimulator/Npcs/JobActionKitProvider.cs;../../CombatSimulator/Npcs/MonsterActionKitProvider.cs;../../CombatSimulator/Npcs/MonsterKitBuilder.cs;../../CombatSimulator/Npcs/MonsterActionRows.cs;../../CombatSimulator/Npcs/EnemyPhasePlanner.cs;../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Npcs/JobActionKitProvider.cs;../../CombatSimulator/Npcs/MonsterActionKitProvider.cs;../../CombatSimulator/Combat/Entities/MonsterKitBuilder.cs;../../CombatSimulator/Combat/Entities/MonsterActionRows.cs;../../CombatSimulator/Npcs/EnemyPhasePlanner.cs;../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" LinkBase="Production" />
     <Compile Include="../../CombatSimulator/Animation/NpcModelActionTimelineProvider.cs;../../CombatSimulator/Animation/NpcTimelineVfxTrackProvider.cs;../../CombatSimulator/Animation/NpcStrikeTiming.cs;../../CombatSimulator/Animation/NpcMotionCues.cs" LinkBase="Production" />
-    <Compile Include="../../CombatSimulator/Simulation/ActionData.cs;../../CombatSimulator/Simulation/ActionDataProvider.cs;../../CombatSimulator/Simulation/ActionDatabaseProvider.cs;../../CombatSimulator/Simulation/VirtualActionModel.cs;../../CombatSimulator/Simulation/MotionAction.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/ActionData.cs;../../CombatSimulator/Combat/Simulation/ActionDataProvider.cs;../../CombatSimulator/Combat/Simulation/ActionDatabaseProvider.cs;../../CombatSimulator/Combat/Simulation/VirtualActionModel.cs;../../CombatSimulator/Combat/Simulation/MotionAction.cs" LinkBase="Production" />
     <Compile Include="../../CombatSimulator/QuestBattleFlow.cs;../../CombatSimulator/QuestMapAnchors.cs;../../CombatSimulator/DutyBattle.cs;../../CombatSimulator/QuestBattleCatalog.cs;../../CombatSimulator/QuestMapCatalog.cs" LinkBase="Production" />
     <EmbeddedResource Include="../../CombatSimulator/Resources/Actions.json" LogicalName="CombatSimulator.Resources.Actions.json" Condition="Exists('../../CombatSimulator/Resources/Actions.json')" />
     <Reference Include="Dalamud"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Dalamud.dll</HintPath></Reference>

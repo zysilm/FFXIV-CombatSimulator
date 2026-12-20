@@ -3,12 +3,12 @@
   <PropertyGroup><DalamudLibPath Condition="'$(DalamudLibPath)' == ''">$(AppData)\XIVLauncher\addon\Hooks\dev\</DalamudLibPath></PropertyGroup>
   <ItemGroup>
     <!-- The production rules, as the plugin compiles them. -->
-    <Compile Include="../../CombatSimulator/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
-    <Compile Include="../../CombatSimulator/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
-    <Compile Include="../../CombatSimulator/Action/EnemyAttackArea.cs" Link="Production/EnemyAttackArea.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/MonsterActionRows.cs" Link="Production/MonsterActionRows.cs" />
-    <Compile Include="../../CombatSimulator/Npcs/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Simulation/TelegraphShape.cs" Link="Production/TelegraphShape.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Action/EnemyAttackArea.cs" Link="Production/EnemyAttackArea.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/MonsterActionRows.cs" Link="Production/MonsterActionRows.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
     <!-- The same sheet definitions as the plugin. -->
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
     <Reference Include="Lumina.Excel"><HintPath>$(DalamudLibPath)Lumina.Excel.dll</HintPath></Reference>
