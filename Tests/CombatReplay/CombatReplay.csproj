@@ -23,7 +23,7 @@
     <Compile Include="../../CombatSimulator/Combat/CombatantAiState.cs" Link="Production/Loop/CombatantAiState.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanion.cs" Link="Production/Loop/CombatCompanion.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.cs" Link="Production/Loop/CombatCompanionManager.cs" />
-    <Compile Include="../../CombatSimulator/Animation/GroundQuery.cs" Link="Production/Loop/GroundQuery.cs" />
+    <Compile Include="../../CombatSimulator/GameData/GroundQuery.cs" Link="Production/Loop/GroundQuery.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Aggro.cs" Link="Production/Loop/CombatCompanionManager.Aggro.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Crowd.cs" Link="Production/Loop/CombatCompanionManager.Crowd.cs" />
     <Compile Include="../../CombatSimulator/Companions/CombatCompanionManager.Lord.cs" Link="Production/Loop/CombatCompanionManager.Lord.cs" />
@@ -59,7 +59,7 @@
     <Compile Include="../../CombatSimulator/Animation/ActorVisualStateController.cs" Link="Production/Loop/ActorVisualStateController.cs" />
     <Compile Include="../../CombatSimulator/Core/Services.cs" Link="Production/Loop/Services.cs" />
     <Compile Include="../../CombatSimulator/Core/ClientActorSlotAllocator.cs" Link="Production/Loop/ClientActorSlotAllocator.cs" />
-    <Compile Include="../../CombatSimulator/Resources/Sheets/HairMakeTypeSheet.cs" Link="Production/Loop/HairMakeTypeSheet.cs" />
+    <Compile Include="../../CombatSimulator/GameData/Sheets/HairMakeTypeSheet.cs" Link="Production/Loop/HairMakeTypeSheet.cs" />
     <Reference Include="Dalamud"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/Dalamud.dll</HintPath></Reference>
     <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>
     <Reference Include="InteropGenerator.Runtime"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/InteropGenerator.Runtime.dll</HintPath></Reference>

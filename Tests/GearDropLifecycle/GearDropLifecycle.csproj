@@ -10,15 +10,15 @@
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Dev/KoStripController.cs" Link="Production/KoStripController.cs" />
     <Compile Include="../../CombatSimulator/Dev/GlamourStateItems.cs" Link="Production/GlamourStateItems.cs" />
-    <Compile Include="../../CombatSimulator/Animation/ModelGeometryData.cs" Link="Production/ModelGeometryData.cs" />
-    <Compile Include="../../CombatSimulator/Animation/RenderedGeometryDecoder.cs" Link="Production/RenderedGeometryDecoder.cs" />
+    <Compile Include="../../CombatSimulator/GameData/ModelGeometryData.cs" Link="Production/ModelGeometryData.cs" />
+    <Compile Include="../../CombatSimulator/GameData/RenderedGeometryDecoder.cs" Link="Production/RenderedGeometryDecoder.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentModelCache.cs" Link="Production/GarmentModelCache.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentTear.cs" Link="Production/GarmentTear.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentSlide.cs" Link="Production/GarmentSlide.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentRemesh.cs" Link="Production/GarmentRemesh.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentMeshConstraints.cs" Link="Production/GarmentMeshConstraints.cs" />
     <Compile Include="../../CombatSimulator/Animation/GarmentBodySurface.cs" Link="Production/GarmentBodySurface.cs" />
-    <Compile Include="../../CombatSimulator/Animation/FfxivHumanoidProfile.cs" Link="Production/FfxivHumanoidProfile.cs" />
+    <Compile Include="../../CombatSimulator/GameData/FfxivHumanoidProfile.cs" Link="Production/FfxivHumanoidProfile.cs" />
     <Compile Include="../../CombatSimulator/Animation/GearCoverage.cs" Link="Production/GearCoverage.cs" />
     <Compile Include="../RagdollHullFit/Skeleton.cs" Link="Shared/Skeleton.cs" />
     <Reference Include="FFXIVClientStructs"><HintPath>$(APPDATA)/XIVLauncher/addon/Hooks/dev/FFXIVClientStructs.dll</HintPath></Reference>

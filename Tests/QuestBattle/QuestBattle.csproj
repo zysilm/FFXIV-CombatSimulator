@@ -8,7 +8,7 @@
     <Compile Include="../../CombatSimulator/BattleNames.cs" /><Compile Include="../../CombatSimulator/BattleOrder.cs" />
     <Compile Include="../../CombatSimulator/Npcs/BattleNpcNameResolver.cs" />
     <!-- The collision files of a map, for landing points on maps without a cached navmesh. -->
-    <Compile Include="../WaterGround/CollisionScene.cs" Link="Collision/CollisionScene.cs" /><Compile Include="../../CombatSimulator/Animation/GroundQuery.cs" Link="Collision/GroundQuery.cs" />
+    <Compile Include="../WaterGround/CollisionScene.cs" Link="Collision/CollisionScene.cs" /><Compile Include="../../CombatSimulator/GameData/GroundQuery.cs" Link="Collision/GroundQuery.cs" />
     <EmbeddedResource Include="../../CombatSimulator/Npcs/Data/BNpcLinkNoGubal.csv" LogicalName="CombatSimulator.Npcs.Data.BNpcLinkNoGubal.csv" />
     <!-- The game data checks read the same sheet definitions as the plugin. -->
     <Reference Include="Lumina"><HintPath>$(DalamudLibPath)Lumina.dll</HintPath></Reference>
