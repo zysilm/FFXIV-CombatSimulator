@@ -3,6 +3,7 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
+using CombatSimulator.ActionCombat;
 
 namespace CombatSimulator.Gui;
 
@@ -17,8 +18,8 @@ namespace CombatSimulator.Gui;
 /// </summary>
 public static class ParryRewardLayout
 {
-    public const float MinMultiplier = 1.5f;
-    public const float MaxMultiplier = 4.0f;
+    public const float MinMultiplier = CounterFeedback.MinMultiplier;
+    public const float MaxMultiplier = CounterFeedback.MaxMultiplier;
 
     // ---- Guard ----
     /// <summary>A guard's reward is over (inner ring and "GUARD" gone).</summary>
@@ -65,14 +66,14 @@ public static class ParryRewardLayout
     public const float CounterTextHold = 0.30f;
     public const float GuardTextHold = 0.20f;
 
-    // ---- Hit feedback on the countered enemy ----
-    public const float HitstopPerMultiplier = 0.25f;
-    public const float MaxCounterHitstopMs = 200f;
-    public const float MaxCounterShake = 0.4f;
+    // ---- Hit feedback on the countered enemy (Combat/Action/CounterFeedback.cs) ----
+    public const float HitstopPerMultiplier = CounterFeedback.HitstopPerMultiplier;
+    public const float MaxCounterHitstopMs = CounterFeedback.MaxCounterHitstopMs;
+    public const float MaxCounterShake = CounterFeedback.MaxCounterShake;
 
     /// <summary>A counter's strength, 0 at ×1.5 … 1 at ×4.0.</summary>
     public static float Intensity(float multiplier)
-        => float.IsFinite(multiplier) ? Math.Clamp((multiplier - MinMultiplier) / (MaxMultiplier - MinMultiplier), 0f, 1f) : 0f;
+        => CounterFeedback.Intensity(multiplier);
 
     public static float End(bool counter) => counter ? CounterEnd : GuardEnd;
 
@@ -202,15 +203,15 @@ public static class ParryRewardLayout
 
     /// <summary>The countered enemy's hitstop and camera punch scale: 1 + 0.25·(×N − 1.5), so ×1.5 → 1, ×4.0 → 1.625.</summary>
     public static float CounterFeedbackScale(float multiplier)
-        => 1f + HitstopPerMultiplier * (MaxMultiplier - MinMultiplier) * Intensity(multiplier);
+        => CounterFeedback.CounterFeedbackScale(multiplier);
 
     /// <summary>A counter's hitstop in ms from the configured one, at most <see cref="MaxCounterHitstopMs"/> (never below the configured).</summary>
     public static float CounterHitstopMs(float configuredMs, float multiplier)
-        => configuredMs <= 0f ? 0f : MathF.Max(configuredMs, MathF.Min(configuredMs * CounterFeedbackScale(multiplier), MaxCounterHitstopMs));
+        => CounterFeedback.CounterHitstopMs(configuredMs, multiplier);
 
     /// <summary>A counter's camera punch from the configured one, at most <see cref="MaxCounterShake"/> (never below the configured).</summary>
     public static float CounterShake(float configured, float multiplier)
-        => configured <= 0f ? 0f : MathF.Max(configured, MathF.Min(configured * CounterFeedbackScale(multiplier), MaxCounterShake));
+        => CounterFeedback.CounterShake(configured, multiplier);
 
     private static float Fade(float t, float holdUntil, float end)
     {

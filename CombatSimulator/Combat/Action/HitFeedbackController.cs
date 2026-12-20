@@ -57,10 +57,10 @@ public sealed class HitFeedbackController
     internal void OnPlayerHitSettled(PlayerHit hit, IReadOnlyList<AppliedActionDamage> landed)
     {
         // A counter (CombatEngine.CounterPlayerAttack: named, scaled by its multiplier) lands at once through this
-        // same settlement; its hitstop and camera punch are heavier with the multiplier (Gui/ParryRewardLayout.cs).
+        // same settlement; its hitstop and camera punch are heavier with the multiplier (CounterFeedback.cs).
         var counter = hit.Label == GuardRing.CounterLabel;
-        var hitstopMs = counter ? Gui.ParryRewardLayout.CounterHitstopMs(config.HitstopMs, hit.DamageScale) : config.HitstopMs;
-        var shake = counter ? Gui.ParryRewardLayout.CounterShake(config.HitCameraShake, hit.DamageScale) : config.HitCameraShake;
+        var hitstopMs = counter ? CounterFeedback.CounterHitstopMs(config.HitstopMs, hit.DamageScale) : config.HitstopMs;
+        var shake = counter ? CounterFeedback.CounterShake(config.HitCameraShake, hit.DamageScale) : config.HitCameraShake;
         if (counter)
             LogCounterReward(hit.DamageScale, hitstopMs, shake);
 
@@ -85,11 +85,9 @@ public sealed class HitFeedbackController
             hitstopMs = 0f;
             shake = 0f;
         }
-        var edge = Gui.ParryRewardLayout.EdgeFlash(0f, multiplier);
         log.Info($"Counter: reward x{multiplier:F2} (hitstop {hitstopMs:F0}ms, shake {shake:F3}" +
                  (config.EnableHitFeedback ? "" : ", hit feedback off") +
-                 $"; ring wave {Gui.ParryRewardLayout.WaveReach(true, multiplier):F2}R, " +
-                 $"{Gui.ParryRewardLayout.ShardCount(true, multiplier)} shards, edge flash {edge.Alpha:F2}/{edge.Width:F0}px).");
+                 ").");
     }
 
     /// <summary>Actually apply the feedback (camera + spark + hitstop) on the target now.</summary>

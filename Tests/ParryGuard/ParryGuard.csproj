@@ -8,6 +8,7 @@
     <Compile Include="../../CombatSimulator/Combat/Simulation/CastTypeMapping.cs" Link="Production/CastTypeMapping.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/MonsterKitBuilder.cs" Link="Production/MonsterKitBuilder.cs" />
     <Compile Include="../../CombatSimulator/Combat/Entities/NpcBehavior.cs" Link="Production/NpcBehavior.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Action/CounterFeedback.cs" Link="Production/CounterFeedback.cs" />
     <Compile Include="../../CombatSimulator/Gui/ParryRingLayout.cs" Link="Production/ParryRingLayout.cs" />
     <Compile Include="../../CombatSimulator/Gui/ParryRewardLayout.cs" Link="Production/ParryRewardLayout.cs" />
   </ItemGroup>
