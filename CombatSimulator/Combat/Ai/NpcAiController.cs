@@ -49,7 +49,7 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
     // Enemies that were held (EnemyLayer.Controlled) when the auto-engage fired: engaged once they are let go.
     private readonly HashSet<uint> missedAutoEngage = new();
 
-    /// <summary>The controller over its seams (the plugin's constructor is in NpcAiController.Game.cs).</summary>
+    /// <summary>The controller over its seams: the game's in the plugin, a fake world in Tests/CombatReplay.</summary>
     public NpcAiController(
         ICombatLoopEngine combatEngine,
         ICombatWorld world,

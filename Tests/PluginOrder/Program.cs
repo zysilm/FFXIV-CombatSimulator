@@ -690,6 +690,9 @@ static class Migration
         // Step 4.6: the animations get the two things they ask of the arrows, not their controller.
         ("animationController . ArrowImpacts = arrowImpactController",
             "animationController . ArrowImpacts = ( ( ) => arrowImpactController . Enabled , arrowImpactController . NotifyShot )"),
+        // Step 4.9: the composition builds the enemies' game adapters, which their controller's plugin constructor built.
+        ("new NpcAiController ( combatEngine , animationController , movementBlockHook , config , log , combatModeRouter , npcCorpseFootIkSolver , ",
+            "new NpcAiController ( combatEngine , new GameCombatWorld ( Core . Services . ObjectTable , null , animationController , movementBlockHook , npcCorpseFootIkSolver ) , new GameAttackSink ( combatEngine , combatModeRouter ) , config , log , "),
     };
 
     public static string Apply(string text) => Edits.Aggregate(text, (t, e) => t.Replace(e.Old, e.New));

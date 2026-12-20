@@ -163,8 +163,10 @@ internal sealed class CombatModule
     {
         npcCorpseFootIkSolver = new NpcCorpseFootIkSolver(boneTransformService, log);
         npcAiController = new NpcAiController(
-            combatEngine, animationController, movementBlockHook, config, log,
-            combatModeRouter, npcCorpseFootIkSolver,
+            combatEngine,
+            new GameCombatWorld(Core.Services.ObjectTable, null, animationController, movementBlockHook, npcCorpseFootIkSolver),
+            new GameAttackSink(combatEngine, combatModeRouter),
+            config, log,
             companionManager.CollectPartyPositions,
             // The AI only queries during framework ticks.
             addr => devExperimental.ControlsNpc(addr) || enemyControlController.ControlsNpc(addr),
