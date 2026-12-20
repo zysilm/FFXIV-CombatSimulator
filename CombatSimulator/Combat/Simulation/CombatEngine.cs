@@ -28,7 +28,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
 {
     private readonly ActionDataProvider actionDataProvider;
     private readonly DamageCalculator damageCalculator;
-    private readonly AnimationController animationController;
+    private readonly ICombatPresentation animationController;
     private readonly MovementBlockHook movementBlockHook;
     private readonly ICombatEngineSettings config;
     private readonly Combat.IEnemySelection npcSelector;
@@ -143,7 +143,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
     public CombatEngine(
         ActionDataProvider actionDataProvider,
         DamageCalculator damageCalculator,
-        AnimationController animationController,
+        ICombatPresentation animationController,
         MovementBlockHook movementBlockHook,
         IPlayerRagdoll ragdollController,
         ICombatEngineSettings config,
@@ -228,7 +228,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
             {
                 if (worldAlive && npc.BattleChara != null)
                 {
-                    animationController.ResetDeathAnimation(npc.BattleChara);
+                    animationController.ResetDeathAnimation((nint)npc.BattleChara);
                     animationController.ClearBattleStance(npc);
                     var character = (FFXIVClientStructs.FFXIV.Client.Game.Character.Character*)npc.BattleChara;
                     character->Mode = FFXIVClientStructs.FFXIV.Client.Game.Character.CharacterModes.Normal;
@@ -277,7 +277,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
             {
                 if (npc.BattleChara != null)
                 {
-                    animationController.ResetDeathAnimation(npc.BattleChara);
+                    animationController.ResetDeathAnimation((nint)npc.BattleChara);
                     var character = (Character*)npc.BattleChara;
                     character->Mode = CharacterModes.Normal;
                     character->ModeParam = 0;
@@ -359,14 +359,11 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
         if (friend.IsPlayer)
         {
             movementBlockHook.IsBlocking = true;
-            unsafe
-            {
-                var player = Core.Services.ObjectTable.LocalPlayer;
-                if (player != null && player.Address != nint.Zero)
-                    playerCaptiveLoop = animationController.PlayEmoteOn((Character*)player.Address, config.WarCaptiveEmoteId)
-                        ? animationController.EmoteLoopTimeline(config.WarCaptiveEmoteId)
-                        : (ushort)0;
-            }
+            var player = Core.Services.ObjectTable.LocalPlayer;
+            if (player != null && player.Address != nint.Zero)
+                playerCaptiveLoop = animationController.PlayEmoteOn(player.Address, config.WarCaptiveEmoteId)
+                    ? animationController.EmoteLoopTimeline(config.WarCaptiveEmoteId)
+                    : (ushort)0;
         }
 
         OnCaptured?.Invoke(friend);
@@ -384,12 +381,9 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
         if (friend.IsPlayer && !playerDeathTriggered)
         {
             movementBlockHook.IsBlocking = false;
-            unsafe
-            {
-                var player = Core.Services.ObjectTable.LocalPlayer;
-                if (player != null && player.Address != nint.Zero)
-                    animationController.EmotePlayer.ResetEmote((Character*)player.Address);
-            }
+            var player = Core.Services.ObjectTable.LocalPlayer;
+            if (player != null && player.Address != nint.Zero)
+                animationController.ResetEmote(player.Address);
             animationController.RestorePlayerCombatVisualState();
         }
     }
@@ -440,12 +434,9 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
         // A captive player keeps kneeling: the loop is reasserted every frame (see HoldEmoteLoop).
         if (State.PlayerState.IsCaptive && State.PlayerState.IsAlive && playerCaptiveLoop != 0)
         {
-            unsafe
-            {
-                var captivePlayer = Core.Services.ObjectTable.LocalPlayer;
-                if (captivePlayer != null && captivePlayer.Address != nint.Zero)
-                    AnimationController.HoldEmoteLoop((Character*)captivePlayer.Address, playerCaptiveLoop);
-            }
+            var captivePlayer = Core.Services.ObjectTable.LocalPlayer;
+            if (captivePlayer != null && captivePlayer.Address != nint.Zero)
+                animationController.HoldEmoteLoop(captivePlayer.Address, playerCaptiveLoop);
         }
 
         if (!State.IsActive)
@@ -506,7 +497,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
 
     /// <summary>
     /// The player guards, attacks or is hit: their weapon comes out, through the game's own draw, and stays out for
-    /// the rest of the fight (<see cref="AnimationController.DrawPlayerWeaponForFight"/>). <paramref name="instant"/>
+    /// the rest of the fight (<see cref="ICombatPresentation.DrawPlayerWeaponForFight"/>). <paramref name="instant"/>
     /// for a guard or attack (its own animation plays now); a hit plays the draw animation.
     /// </summary>
     public void DrawPlayerWeaponForFight(string cause, bool instant)
@@ -1510,7 +1501,7 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
                 if (ragdollController.IsActive && ragdollController.TargetCharacterAddress == victim.Address)
                     ragdollController.Deactivate();
 
-                animationController.ResetDeathAnimation(victim.BattleChara);
+                animationController.ResetDeathAnimation((nint)victim.BattleChara);
                 animationController.ClearBattleStance(victim);
                 var character = (Character*)victim.BattleChara;
                 character->Mode = CharacterModes.Normal;

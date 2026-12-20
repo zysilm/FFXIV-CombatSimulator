@@ -24,7 +24,7 @@ using GameUIState = FFXIVClientStructs.FFXIV.Client.Game.UI.UIState;
 
 namespace CombatSimulator.Animation;
 
-public unsafe class AnimationController : IDisposable
+public unsafe class AnimationController : IDisposable, ICombatPresentation
 {
     private readonly IPluginLog log;
     private readonly IClientState clientState;
@@ -2234,6 +2234,13 @@ public unsafe class AnimationController : IDisposable
             return false;
         }
     }
+
+    // The combat engine's calls by address.
+    void ICombatPresentation.ResetDeathAnimation(nint characterAddress)
+        => ResetDeathAnimation((FFXIVClientStructs.FFXIV.Client.Game.Character.BattleChara*)characterAddress);
+    bool ICombatPresentation.PlayEmoteOn(nint characterAddress, uint emoteId) => PlayEmoteOn((Character*)characterAddress, emoteId);
+    void ICombatPresentation.HoldEmoteLoop(nint characterAddress, ushort loopTimeline) => HoldEmoteLoop((Character*)characterAddress, loopTimeline);
+    void ICombatPresentation.ResetEmote(nint characterAddress) => EmotePlayer.ResetEmote((Character*)characterAddress);
 
     /// <summary>
     /// Play an emote on an NPC character (looped: intro then BaseOverride loop).
