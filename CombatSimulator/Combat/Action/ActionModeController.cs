@@ -3,7 +3,6 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
-using CombatSimulator.Animation;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
@@ -30,7 +29,7 @@ public sealed class ActionModeController
     private readonly PlayerGuardController guard;
     private readonly TelegraphSystem telegraphs;
     private readonly CombatEngine combatEngine;
-    private readonly AnimationController animationController;
+    private readonly IPlayerActionPresentation animationController;
     private readonly IGamepadState gamepadState;
     private readonly IPluginLog log;
 
@@ -53,7 +52,7 @@ public sealed class ActionModeController
         PlayerGuardController guard,
         TelegraphSystem telegraphs,
         CombatEngine combatEngine,
-        AnimationController animationController,
+        IPlayerActionPresentation animationController,
         IGamepadState gamepadState,
         IPluginLog log)
     {

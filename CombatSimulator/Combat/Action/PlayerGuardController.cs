@@ -3,7 +3,6 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 using System;
-using CombatSimulator.Animation;
 using Dalamud.Plugin.Services;
 
 namespace CombatSimulator.ActionCombat;
@@ -18,7 +17,7 @@ namespace CombatSimulator.ActionCombat;
 /// </summary>
 public sealed class PlayerGuardController
 {
-    private readonly AnimationController animationController;
+    private readonly IPlayerGuardPresentation animationController;
     private readonly IPluginLog log;
     private readonly IPlayerGuardSettings config;
     private readonly Func<bool> playerCanGuard;
@@ -43,7 +42,7 @@ public sealed class PlayerGuardController
     public (float Multiplier, System.Numerics.Vector3? Target)? LastCounter { get; private set; }
 
     public PlayerGuardController(
-        AnimationController animationController,
+        IPlayerGuardPresentation animationController,
         IPlayerGuardSettings config,
         Func<bool> playerCanGuard,
         Action drawWeapon,

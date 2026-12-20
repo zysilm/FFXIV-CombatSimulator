@@ -25,7 +25,8 @@ using GameUIState = FFXIVClientStructs.FFXIV.Client.Game.UI.UIState;
 
 namespace CombatSimulator.Animation;
 
-public unsafe class AnimationController : IDisposable, ICombatPresentation, IWindupPresentation
+public unsafe class AnimationController : IDisposable, ICombatPresentation, IWindupPresentation,
+    IPlayerActionPresentation, IPlayerGuardPresentation, IHitFeedbackPresentation
 {
     private readonly IPluginLog log;
     private readonly IClientState clientState;

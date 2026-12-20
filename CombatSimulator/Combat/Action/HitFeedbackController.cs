@@ -5,7 +5,6 @@
 using System;
 using System.Collections.Generic;
 using System.Numerics;
-using CombatSimulator.Animation;
 using CombatSimulator.Npcs;
 using CombatSimulator.Simulation;
 using Dalamud.Plugin.Services;
@@ -21,7 +20,7 @@ public sealed class HitFeedbackController
 {
     private readonly IHitFeedbackSettings config;
     private readonly Func<uint, SimulatedNpc?> resolveNpc;
-    private readonly AnimationController anim;
+    private readonly IHitFeedbackPresentation anim;
     private readonly IPluginLog log;
 
     // Camera shake state.
@@ -40,7 +39,7 @@ public sealed class HitFeedbackController
     public HitFeedbackController(
         IHitFeedbackSettings config,
         Func<uint, SimulatedNpc?> resolveNpc,
-        AnimationController anim,
+        IHitFeedbackPresentation anim,
         IPluginLog log)
     {
         this.config = config;
