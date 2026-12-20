@@ -45,6 +45,8 @@ public partial class Configuration :
     // The overlays.
     IHpBarSettings, IDamageNumberSettings, ICombatLinkSettings, IActionOverlaySettings,
     IDynamicCameraDebugSettings, IRagdollDebugSettings,
+    // The update log window.
+    UpdateLog.IUpdateLogSettings,
     // The feature modules (Composition/ModuleSettings.cs).
     IActorsModuleSettings, ICorpseModuleSettings, ICombatModuleSettings, IBattleModuleSettings,
     IPresentationModuleSettings

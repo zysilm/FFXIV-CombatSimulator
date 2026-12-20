@@ -8,7 +8,7 @@ namespace CombatSimulator.UpdateLog;
 
 public sealed class UpdateLogPopupController
 {
-    private readonly Configuration config;
+    private readonly IUpdateLogSettings config;
     private readonly IPluginLog log;
     private readonly bool hadExistingConfig;
     private readonly UpdateLogCatalog catalog;
@@ -16,7 +16,7 @@ public sealed class UpdateLogPopupController
     private readonly string currentVersion;
     private bool checkedForUpdate;
 
-    public UpdateLogPopupController(Configuration config, IPluginLog log, bool hadExistingConfig)
+    public UpdateLogPopupController(IUpdateLogSettings config, IPluginLog log, bool hadExistingConfig)
     {
         this.config = config;
         this.log = log;
