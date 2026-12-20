@@ -1507,13 +1507,13 @@ public unsafe class AnimationController : IDisposable
         return caster != null && NpcWeaponClassifier.IsHumanSkeleton(caster);
     }
 
-    /// <summary>Arrows left in struck bodies; null until the effect is wired up.</summary>
-    public Effects.ArrowImpactController? ArrowImpacts { get; set; }
+    /// <summary>Arrows left in struck bodies; null until the effect is wired up. NotifyShot takes the shooter, the
+    /// target, the target's entity id and the seconds until contact (negative: unknown).</summary>
+    public (Func<bool> Enabled, Action<nint, nint, uint, float> NotifyShot)? ArrowImpacts { get; set; }
 
     private void NotifyArrowImpacts(ActionEffectRequest request)
     {
-        var arrows = ArrowImpacts;
-        if (arrows == null || !arrows.Enabled || request.AttackStyle == NpcAttackStyle.Magic)
+        if (ArrowImpacts is not { } arrows || !arrows.Enabled() || request.AttackStyle == NpcAttackStyle.Magic)
             return;
 
         var (casterAddr, _) = ResolveActorAddress(request.SourceEntityId, request.IsSourcePlayer);

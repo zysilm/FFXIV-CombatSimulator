@@ -27,8 +27,7 @@ internal sealed unsafe class RagdollTriggerProfileController : IDisposable
     private const float NowRefreshSeconds = 2f;
 
     private readonly IRagdollTriggerProfileSettings config;
-    private readonly DismembermentController dismemberment;
-    private readonly Dev.KoStripController koStrip;
+    private readonly Func<nint, bool> bodyInUse;
     private readonly CombatEngine combatEngine;
     private readonly IPluginLog log;
     private readonly PenumbraDeathMods penumbra;
@@ -41,12 +40,12 @@ internal sealed unsafe class RagdollTriggerProfileController : IDisposable
     private string? nowError;
     private (string Key, DateTime Written, IReadOnlyList<ModOptionFiles> Options)? modFilesCache;
 
-    public RagdollTriggerProfileController(IRagdollTriggerProfileSettings config, DismembermentController dismemberment,
-        Dev.KoStripController koStrip, CombatEngine combatEngine, IPluginLog log)
+    /// <param name="bodyInUse">Something drives or reads the body of the actor at an address: no redraw now.</param>
+    public RagdollTriggerProfileController(IRagdollTriggerProfileSettings config, Func<nint, bool> bodyInUse,
+        CombatEngine combatEngine, IPluginLog log)
     {
         this.config = config;
-        this.dismemberment = dismemberment;
-        this.koStrip = koStrip;
+        this.bodyInUse = bodyInUse;
         this.combatEngine = combatEngine;
         this.log = log;
         RagdollProfileText.TriggerLabels = AdvancedRagdoll.RagdollTrigger.Labels;
@@ -221,9 +220,7 @@ internal sealed unsafe class RagdollTriggerProfileController : IDisposable
         var address = player.Address;
         if (((GameObject*)address)->DrawObject == null) return false;
         if (combatEngine.State.IsActive && !combatEngine.State.PlayerState.IsAlive) return false;
-        if (dismemberment.RagdollFor?.Invoke(address) != null) return false;
-        if (koStrip.HasWork) return false;
-        return !dismemberment.HasPiecesReadingFrom(address);
+        return !bodyInUse(address);
     }
 
     /// <summary>The game path of the player's death animation (<see cref="DeathAnimationPath.Resident"/>: every race

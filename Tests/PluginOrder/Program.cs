@@ -684,6 +684,12 @@ static class Migration
             "new CutsceneShotDirector ( config , cameraModeCoordinator , dynamicCameraController , combatEngine , npcSelector , combatRoster , boneTransformService , address => RagdollFor ( address ) ? . IsActive == true , ( address , bone ) => RagdollFor ( address ) is { IsActive : true } ragdoll ? ragdoll . GetBodyWorldPosition ( bone ) : null , ( ) => targetManager . Target ? . Address ?? nint . Zero , path => dataManager . GetFile ( path ) ? . Data , configDirectory , sceneActive , condition , clientState , log )"),
         ("new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , companionManager , dismembermentController . IsHelperClone , log )",
             "new Effects . ColdBreathSuppressor ( gameInterop , sigScanner , combatEngine , npcSelector , combatRoster , dismembermentController . IsHelperClone , log )"),
+        // Step 4.5: the trigger profiles ask one question about the body, not two controllers.
+        ("new RagdollTriggerProfileController ( config , dismembermentController , armorDetachmentController , combatEngine , log )",
+            "new RagdollTriggerProfileController ( config , armorDetachmentController . IsBodyInUse , combatEngine , log )"),
+        // Step 4.6: the animations get the two things they ask of the arrows, not their controller.
+        ("animationController . ArrowImpacts = arrowImpactController",
+            "animationController . ArrowImpacts = ( ( ) => arrowImpactController . Enabled , arrowImpactController . NotifyShot )"),
     };
 
     public static string Apply(string text) => Edits.Aggregate(text, (t, e) => t.Replace(e.Old, e.New));

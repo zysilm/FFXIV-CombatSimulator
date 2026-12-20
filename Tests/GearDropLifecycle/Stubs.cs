@@ -105,6 +105,8 @@ namespace CombatSimulator.Animation
             if (++Calls == FailCall) return null;
             var operation = new GearDropOperation(); Operations.Add(operation); return operation;
         }
+        public Func<nint, object?>? RagdollFor { get; set; }
+        internal bool HasPiecesReadingFrom(nint address) => false;
         internal bool IsGearDropSourceUnchanged(GearDropOperation operation) => SourceUnchanged;
         internal bool CanDetachArmorFrom(nint address) { Judged++; return Detachable; }
         // Stands in for the object-table lookup: the same entity still in that slot.

@@ -93,7 +93,7 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public void CreateArrowImpacts()
     {
         arrowImpactController = new Effects.ArrowImpactController(m.Config, boneTransformService, worldGeometryRenderer, log);
-        animationController.ArrowImpacts = arrowImpactController;
+        animationController.ArrowImpacts = (() => arrowImpactController.Enabled, arrowImpactController.NotifyShot);
     }
 
     /// <summary>Ragdoll recording, severed parts and armour coming off.</summary>
@@ -183,8 +183,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
     public RagdollTriggerProfileController TriggerProfiles { get; private set; } = null!;
 
     public void CreateTriggerProfiles()
-        => TriggerProfiles = new RagdollTriggerProfileController(m.Config, dismembermentController,
-            armorDetachmentController, combatEngine, log);
+        => TriggerProfiles = new RagdollTriggerProfileController(m.Config, armorDetachmentController.IsBodyInUse,
+            combatEngine, log);
 
     public void OnNpcDeathRagdoll(nint address)
     {

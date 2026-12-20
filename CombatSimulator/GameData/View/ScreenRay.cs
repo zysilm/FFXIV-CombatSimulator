@@ -33,7 +33,7 @@ public static class ScreenRay
         residualPixels = float.MaxValue;
         if (!GameCameraView.TryRead(out var view) || displaySize.X < 1f || displaySize.Y < 1f) return false;
 
-        Camera.DynamicCameraSolver.BasisFromForward(view.Forward, out var right, out var up);
+        ViewBasis.FromForward(view.Forward, out var right, out var up);
         var ndcX = screen.X / displaySize.X * 2f - 1f;
         var ndcY = 1f - screen.Y / displaySize.Y * 2f;
         var a0 = ndcX * view.TanHalfH;

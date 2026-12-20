@@ -230,6 +230,11 @@ public unsafe class KoStripController : IDisposable
     /// <summary>A knockout waits for its ragdoll, or a detachment waits for its pieces to load.</summary>
     public bool HasWork => awaitingRagdoll.Count > 0 || preparedStrips.Count > 0;
 
+    /// <summary>A ragdoll drives this actor's body, armour is about to come off, or a piece still reads the body:
+    /// redrawing the actor now would break it.</summary>
+    public bool IsBodyInUse(nint address)
+        => dismemberment.RagdollFor?.Invoke(address) != null || HasWork || dismemberment.HasPiecesReadingFrom(address);
+
     public void Tick(float deltaTime)
     {
         TickAwaitingRagdoll(deltaTime);
