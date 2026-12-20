@@ -8,35 +8,8 @@
     { "name": "base",       "modules": ["Core"] }
   ],
   "rules": [
-    ["(^|/)Configuration(\\.[A-Za-z]+)?\\.cs$", "App"],
-    ["^(GameData|Battles|Actors|Body|Ragdoll|App)/", "$FOLDER"],
-    ["^Animation/(BoneTransformService|ModelGeometryData|RenderedGeometryDecoder|RenderedRaceDeformation|StructuralMeshSampler|FfxivHumanoidProfile|GroundQuery|WorldCollisionMesh)", "GameData"],
-    ["^Animation/Hosting/FfxivMeshSource", "GameData"],
-    ["^Animation/Hair/", "GameData"],
-    ["^Resources/", "GameData"],
-    ["^Camera/(GameCameraView|ScreenRay)\\.cs$", "GameData"],
-    ["^Rendering/WorldGeometry/", "GameData"],
-    ["^Npcs/(SimulatedNpc|NpcBehavior|EnemyStrength|NpcWeaponClassifier|MonsterActionRows|MonsterKitBuilder)\\.cs$", "Combat"],
-    ["^Companions/CombatCompanion\\.cs$", "Combat"],
-    ["^Recipes/", "Battles"],
-    ["^(DutyBattle|QuestBattle|QuestMap|BattleNames|BattleOrder|SceneTravelGuard)", "Battles"],
-    ["^StoryMode/", "Battles"],
-    ["^Effects/(BattleMusicSelection|SceneClimate)\\.cs$", "Battles"],
-    ["^(Simulation|Combat|Battle|Ai|Action)/", "Combat"],
-    ["^(Npcs|Companions|Spectators|Navigation)/", "Actors"],
-    ["^Effects/NpcScaleController", "Actors"],
-    ["^Animation/HeadLookAt", "Actors"],
-    ["^Animation/(Dismemberment|Garment|GearCoverage)", "Body"],
-    ["^Dev/(ArmorDetachmentByHp|KoStripController|HitStripLines|GlamourStateItems)", "Body"],
-    ["^Animation/(AnimationController|BodyTypeAnimationFallback|EmoteTimelinePlayer|ActorVisualStateController|Npc|SkillVfxPolicy)", "Animation"],
-    ["^Animation/", "Ragdoll"],
-    ["^Camera/", "Camera"],
-    ["^Voice/", "Voice"],
-    ["^(Effects|Rendering)/", "Effects"],
-    ["^(Gui|UpdateLog)/", "Gui"],
-    ["^Composition/", "App"],
+    ["^(App|Gui|Actors|Battles|Ragdoll|Body|Animation|Camera|Effects|Voice|Combat|GameData|Core)/", "$FOLDER"],
     ["^Dev/(IDevExperimental|DevExperimentalStub)\\.cs$", "App"],
-    ["^(Plugin|Configuration|AdvancedRagdollUsings)[^/]*$", "App"],
-    ["^(Core|Safety|Integration|Dev)/", "Core"]
+    ["^(Plugin|AdvancedRagdollUsings)\\.cs$", "App"]
   ]
 }
