@@ -3,7 +3,7 @@
   <ItemGroup>
     <Compile Include="../../CombatSimulator/Animation/SkillVfxPolicy.cs" LinkBase="Production" />
     <!-- The simulated battle: the plugin's own attack step (skills, cooldowns, MP, the skill rate limit, locks). -->
-    <Compile Include="../../CombatSimulator/Combat/Action/NpcStrikeTiming.cs;../../CombatSimulator/Animation/ActorVisualStateController.cs" LinkBase="Production" />
+    <Compile Include="../../CombatSimulator/Combat/Action/NpcStrikeTiming.cs;../../CombatSimulator/Combat/Roster/ActorVisualState.cs;../../CombatSimulator/Combat/Roster/ActorVisualStateKind.cs" LinkBase="Production" />
     <Compile Include="../../CombatSimulator/Combat/Roster/CombatStep.cs;../../CombatSimulator/Combat/Roster/Combatant.cs;../../CombatSimulator/Combat/Roster/CombatantAiState.cs;../../CombatSimulator/Combat/Roster/CombatantMath.cs;../../CombatSimulator/Combat/Roster/ICombatAiSettings.cs" LinkBase="Production" />
     <Compile Include="../../CombatSimulator/Combat/Simulation/CombatBudgetModel.cs;../../CombatSimulator/Combat/Simulation/EnemyMovementMath.cs;../../CombatSimulator/Combat/Simulation/SimulatedEntityState.cs;../../CombatSimulator/Combat/Entities/NpcBehavior.cs" LinkBase="Production" />
     <!-- What All shows (SameAsAll.cs): the plugin's own kits and timeline reader over the installed game. -->

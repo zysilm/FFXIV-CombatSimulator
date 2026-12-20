@@ -58,6 +58,9 @@
     <Compile Include="../../CombatSimulator/Combat/Battle/CorpseSeizure.cs" Link="Production/Loop/CorpseSeizure.cs" />
     <Compile Include="../../CombatSimulator/Combat/Action/IAttackExecutor.cs" Link="Production/Loop/IAttackExecutor.cs" />
     <Compile Include="../../CombatSimulator/Animation/ActorVisualStateController.cs" Link="Production/Loop/ActorVisualStateController.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Roster/ActorVisualState.cs" Link="Production/Loop/ActorVisualState.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Roster/ActorVisualStateKind.cs" Link="Production/Loop/ActorVisualStateKind.cs" />
+    <Compile Include="../../CombatSimulator/Combat/Roster/LocomotionTimelines.cs" Link="Production/Loop/LocomotionTimelines.cs" />
     <Compile Include="../../CombatSimulator/Core/Services.cs" Link="Production/Loop/Services.cs" />
     <Compile Include="../../CombatSimulator/Core/ClientActorSlotAllocator.cs" Link="Production/Loop/ClientActorSlotAllocator.cs" />
     <Compile Include="../../CombatSimulator/GameData/Sheets/HairMakeTypeSheet.cs" Link="Production/Loop/HairMakeTypeSheet.cs" />

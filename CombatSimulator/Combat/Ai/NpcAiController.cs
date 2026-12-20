@@ -698,7 +698,7 @@ public unsafe partial class NpcAiController : CombatantController<SimulatedNpc>
             if (IsWalking(busy ? velocity - push : velocity, out var flat))
             {
                 var pushed = !IsWalking(velocity - push, out _);
-                StartApproachMoveAnim(npc, deltaTime, npc.WalkPace || pushed ? ActorVisualStateController.NormalWalkTimelineId : (ushort)0);
+                StartApproachMoveAnim(npc, deltaTime, npc.WalkPace || pushed ? LocomotionTimelines.NormalWalk : (ushort)0);
                 ForceRotateToward(npc, position + flat, deltaTime);
             }
             else
