@@ -45,6 +45,8 @@ for (int i = 2; i < args.Length; i++)
 }
 
 var rules = rulesDoc.GetProperty("rules").EnumerateArray().Select(r => (new Regex(r[0].GetString()), r[1].GetString())).ToList();
+// Uses let through, each with its reason in the rules file: from which files, of which type.
+var allowed = rulesDoc.GetProperty("allowed").EnumerateArray().Select(a => (From: new Regex(a.GetProperty("from").GetString()), Type: a.GetProperty("type").GetString())).ToList();
 var rank = new Dictionary<string, int>();
 var layers = rulesDoc.GetProperty("layers").EnumerateArray().ToList();
 for (int i = 0; i < layers.Count; i++)
@@ -160,6 +162,7 @@ foreach (var tree in trees)
 var violations = new SortedDictionary<string, SortedSet<string>>(StringComparer.Ordinal);
 var count = new Dictionary<string, HashSet<string>> { ["settings"] = new(), ["misplaced"] = new(), ["code"] = new() };
 var unknown = new SortedSet<string>();
+var exempt = new HashSet<string>();
 foreach (var ((from, key), (to, kind)) in uses)
 {
     string a = ModuleOf(from), b = ModuleOf(to), type = key.Split('|')[0];
@@ -167,6 +170,7 @@ foreach (var ((from, key), (to, kind)) in uses)
     if (b == "?") unknown.Add(to);
     if (a == b || !rank.ContainsKey(a) || !rank.ContainsKey(b)) continue;
     if (rank[a] > rank[b]) continue;
+    if (allowed.Any(x => x.Type == type && x.From.IsMatch(from))) { exempt.Add(from + ">" + type); continue; }
     var why = rank[a] < rank[b] ? "up" : "side";
     count[kind].Add(from + ">" + type);
     var k = $"{a} -> {b} [{why}]";
@@ -178,7 +182,7 @@ var sw = new StringWriter();
 sw.WriteLine($"files {files.Count}  references {refs.Count}  compile errors {errors.Count}");
 foreach (var e in errors.Take(5)) sw.WriteLine("  " + e.Id + " " + e.GetMessage());
 foreach (var u in unknown) sw.WriteLine("  NO MODULE: " + u);
-sw.WriteLine($"VIOLATIONS {total}  (settings {count["settings"].Count}, misplaced {count["misplaced"].Count}, code {count["code"].Count})  groups {violations.Count}");
+sw.WriteLine($"VIOLATIONS {total}  (settings {count["settings"].Count}, misplaced {count["misplaced"].Count}, code {count["code"].Count})  groups {violations.Count}  allowed {exempt.Count}");
 foreach (var (k, set) in violations.OrderByDescending(v => v.Value.Count))
 {
     sw.WriteLine($"{k}: {set.Count}");
