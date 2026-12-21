@@ -1,0 +1,2 @@
+# The profile dump baseline is compared byte for byte (ProfileDump.cs): never convert its line ends.
+ffxiv-humanoid-profile.txt -text

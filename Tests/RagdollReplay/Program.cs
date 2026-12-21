@@ -17,6 +17,7 @@ using RagdollReplay;
 //   RagdollReplay <file.rgdrec | folder> --export-trajectories [outFolder]   (read-only, see TrajectoryExport.cs)
 //   RagdollReplay <file.rgdrec | folder> --what-if <profile> [--start-at 0..100 | --start-seconds S] [--grip case] ...   (re-simulation, see WhatIf.cs)
 //   RagdollReplay --summarize <out> [--a auto] [--b biomechanics] [--extra profile] [--held-out] [--report file.md]   (acceptance summary, see Summary.cs)
+//   RagdollReplay --profile-dump <out.txt> [--compare baseline.txt]   (the plugin's skeleton profile as text, see ProfileDump.cs)
 //   RagdollReplay --config-migration [saved config.json]   (the "Death guidance" setting, see ConfigMigrationCheck.cs)
 //   RagdollReplay <file.rgdrec | folder> --drag [--max N] [--only text] [--no-drag]   (Enemy Control's Drag control, see DragCheck.cs)
 // Replays each recording through the plugin's RagdollController and reports, per file, "identical" or the
@@ -31,6 +32,8 @@ if (args.Length < 1)
 if (args.Contains("--config-migration")) return ConfigMigrationCheck.Run(args);
 // No recording: the acceptance summary of what-if runs (Summary.cs).
 if (args.Contains("--summarize")) return Summary.Run(args);
+// No recording: the plugin's humanoid skeleton profile as text (ProfileDump.cs).
+if (args.Contains("--profile-dump")) return ProfileDump.Run(args);
 if (args.Contains("--extensions")) return ExtensionCheck.Run(args[0]);
 // Not a replay: re-simulates a recording from a chosen point of its death animation with a chosen guidance profile
 // (WhatIf.cs).

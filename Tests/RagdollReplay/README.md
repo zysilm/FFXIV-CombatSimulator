@@ -226,6 +226,7 @@ needs a built tool folder, see Run above, and the recordings in the game's `ragd
 ```
 bash biomech.sh <tool folder> <out folder> [--held-out] [--profiles "auto biomechanics"] [--extra profile] [--jobs 2] [--quick]
 bash byte-identity.sh <baseline tool folder> <new tool folder> <out folder> [--only a,b,c] [--starts "s0 s100"] [--seconds 4]
+    [--profiles "..."] [--grips "..."] [--grip-profiles "auto biomechanics"] [--grip-starts "s100"] [--keep-base]
 ... RagdollReplay.dll --summarize <out folder> [--a auto] [--b biomechanics] [--extra profile] [--held-out] [--report file.md]
 ```
 
@@ -250,11 +251,26 @@ bash byte-identity.sh <baseline tool folder> <new tool folder> <out folder> [--o
   20261221-104904-001 at 100 % with the right knee reversed over 10 degrees for 0 s; the byte identity below, when
   `<out>/identity.txt` exists. Library tests, plugin builds and the architecture check are not this tool's. Exit code 0
   when every line passed.
-- `byte-identity.sh` runs every other choice (limp, knee-buckle, hold-legs, hold-pose, slow-slump, auto) with
-  two tool folders on a few recordings (default three, at 0 and 100 %, 4 s) and compares the `.wi` and `.dstraj` files
-  byte for byte; it writes `<out>/identity.txt`, whose last line `RESULT: IDENTICAL ...` the summary reads. Build the
+- `byte-identity.sh` checks that a library change leaves the physics alone: it runs every choice (limp, knee-buckle,
+  hold-legs, hold-pose, slow-slump, auto, biomechanics) and the grip cases `wrist`, `ankle`, `wrists`, `drag`, `lift`
+  and `pull-apart` (under auto and biomechanics, at 100 %, held from 1 s to 3 s) with two tool folders on a few
+  recordings (default three, at 0 and 100 %, 4 s) and compares the `.wi` and `.dstraj` files byte for byte
+  (`--keep-base` reuses the baseline side of an earlier run). A change to Biomechanics itself leaves it out:
+  `--profiles "limp knee-buckle hold-legs hold-pose slow-slump auto" --grip-profiles auto`. It writes `<out>/identity.txt`, whose last line `RESULT: IDENTICAL ...` the summary reads. Build the
   tool once, copy its folder and replace `AdvancedRagdoll.dll` in the copy with the other library build, so only the
   library differs. Same machine and runtime: the runs are bit-exact repeatable.
+
+### Profile dump (`--profile-dump`)
+
+```
+... RagdollReplay.dll --profile-dump <out.txt> [--compare ffxiv-humanoid-profile.txt]
+```
+
+Writes the plugin's humanoid skeleton profile (`FfxivHumanoidProfile.Profile`) as text: every field of every object it
+holds, read by reflection, arrays in order, dictionaries and sets sorted, floats as the hex of their bits, enums as
+numbers (`ProfileDump.cs`). `--compare` checks it byte for byte against a baseline; exit code 0 when identical. The
+baseline `ffxiv-humanoid-profile.txt` was written with the library at 46001b8 (before the 1.0 public surface): a library
+change that must leave the profile's data alone must leave this file alone too.
 
 ### Drag control (`--drag`)
 
