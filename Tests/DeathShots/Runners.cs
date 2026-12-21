@@ -73,7 +73,7 @@ internal static class Runners
     public static Cam[] New(Trajectory t, RecordedWorld world, StartCamera start, DeathShotProfile profile, out float bodyScale, bool oldSourceAtSwitch = true, bool belowGround = false,
         Func<float, float>? yaw = null, DeathShotGrabbedFraming? grabbed = null, float? remembered = null, bool follow = false, bool zoom = false)
     {
-        var lens = zoom ? new DeathShotZoom() : null;
+        var lens = zoom ? new DeathShotZoom { HeldToMidThigh = follow } : null;
         int kneeL = t.BoneIndex(DeathShotZoom.KneeBones[0]), kneeR = t.BoneIndex(DeathShotZoom.KneeBones[1]);
         var solver = new DeathShotSolver(world);
         // A remembered angle is from the body's facing at death, as the plugin stores it.

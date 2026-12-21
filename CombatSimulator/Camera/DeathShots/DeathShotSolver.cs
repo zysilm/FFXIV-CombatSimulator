@@ -50,7 +50,9 @@ public struct DeathShotInput
     public DeathShotGrabbedFraming GrabbedFraming;
     /// <summary>The death transitions <see cref="DeathShotTransition.Follow"/> and <see cref="DeathShotTransition.ZoomFollow"/>: the camera (look-at point and eye alike)
     /// is carried with the body as it moves, so the shot's springs only ease the framing, not the body's own motion
-    /// (<see cref="DeathShotSolver.FollowSmoothTime"/>). Not while the body is held at rest, nor while it is grabbed.
+    /// (<see cref="DeathShotSolver.FollowSmoothTime"/>). Not while the body is held at rest. A grabbed body (lifted,
+    /// dragged, swinging) is carried the same way, on the same springs as a body that is not held: the slower springs
+    /// and the wider dead zone of a held body (<see cref="DeathShotSolver.HeldLookDamping"/>) are Default's only.
     /// False: the shot as it has always been (bit for bit).</summary>
     public bool Follow;
 }
@@ -150,7 +152,8 @@ public sealed class DeathShotSolver
     public const float SwitchSeconds = 0.5f;
     /// <summary>After a held body is let go, the shot of the lying body is taken up when it lies still, or after this.</summary>
     public const float ReleaseSeconds = 4f;
-    /// <summary>A held body swings: the look-at point and the orbit follow on springs this much slower.</summary>
+    /// <summary>A held body swings: the look-at point and the orbit follow on springs this much slower (not with
+    /// <see cref="DeathShotInput.Follow"/>, which carries a held body as it carries a falling one).</summary>
     public const float HeldLookDamping = 4f, HeldEyeDamping = 2f, HeldBlendSeconds = 0.5f;
     /// <summary>and the look-at point answers only when the subject has left a ball this wide (3 cm otherwise).</summary>
     public const float HeldDeadZone = 0.12f;
@@ -565,13 +568,13 @@ public sealed class DeathShotSolver
         // Before the springs the look-at point is carried by it, so the springs are left with the framing only and do
         // not trail the body's own motion; the eye, whose place is the look-at point plus the orbit, comes with it (the
         // eye's speed cap is widened by the carry, step 7: like the player's orbit, the carry is not one of the
-        // program's own moves). Fading out while the body is grabbed (a held body swings: the slow springs keep the
-        // picture steady, as Default).
+        // program's own moves). A grabbed body is carried the same way: a grab lifts and drags the body over half a
+        // second and it keeps swinging, and a camera left to the held body's slow springs (Default's) loses it.
         var carried = Vector3.Zero;
         var pivot = look;
         if (input.Follow && has)
         {
-            carried = followStep * (1f - SmoothStep(heldBlend));
+            carried = followStep;
             look += carried;
         }
         // The only jump left is the very first frame of a shot that was not given a camera to start from.
@@ -601,8 +604,9 @@ public sealed class DeathShotSolver
             // Dead zone: the goal has to leave a 3 cm ball before the camera answers.
             var away = goal.LookAt - heldLook;
             var far = away.Length();
-            // (A held body swings: the ball is wider while it is held, see heldEase below.)
-            var dead = DeadZone + (HeldDeadZone - DeadZone) * SmoothStep(heldBlend);
+            // (A held body swings: the ball is wider while it is held, see heldEase below. Not with Follow, which
+            // carries a held body as it carries a falling one: a wider ball would leave the look-at trailing by it.)
+            var dead = input.Follow ? DeadZone : DeadZone + (HeldDeadZone - DeadZone) * SmoothStep(heldBlend);
             if (holding) heldLook = goal.LookAt; // a body at rest is framed exactly
             else if (far > dead) heldLook += away * ((far - dead) / far);
             var dd = goal.Distance - heldDistance;
@@ -616,8 +620,9 @@ public sealed class DeathShotSolver
             var bump = sinceSwitch < SwitchSeconds ? MathF.Sin(MathF.PI * MathF.Max(0f, sinceSwitch) / SwitchSeconds) : 0f;
             var boost = 1f + bump * bump;
             // A held body swings: the camera follows it on slower springs (they come in and go out over half a second).
+            // Default only: Follow carries a held body with it, on the springs of a body that is not held.
             heldBlend = Math.Clamp(heldBlend + (grabbed ? dt : -dt) / HeldBlendSeconds, 0f, 1f);
-            var heldEase = SmoothStep(heldBlend);
+            var heldEase = input.Follow ? 0f : SmoothStep(heldBlend);
             var lookTime = (LookSmoothTime + (EntryLookSmoothTime - LookSmoothTime) * entry) * boost * (1f + (HeldLookDamping - 1f) * heldEase);
             var eyeTime = (EyeSmoothTime + (EntryEyeSmoothTime - EyeSmoothTime) * entry) * boost * (1f + (HeldEyeDamping - 1f) * heldEase);
 

@@ -51,9 +51,11 @@ public readonly record struct DeathShotRequest(
 ///
 /// The "Death transition" setting is read once per death: Default and Follow both
 /// take over at the moment of death and ease in to the same shot; with Follow the solver also carries the camera with
-/// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late.
+/// the body as it moves (<see cref="DeathShotInput.Follow"/>), so a fast fall is not answered late (nor a grab that
+/// lifts or drags the body).
 /// Zoom hands the game Default's eye unchanged and changes the lens (<see cref="DeathShotZoom"/>): it
-/// fits the body from the top of the head to the knees (to the feet on a shot that asks for it); on a close it also
+/// fits the body from the top of the head to the knees (to the feet on a shot that asks for it; a held body to the
+/// middle of the thighs); on a close it also
 /// turns the view from that eye onto the head-to-knees span. Zoom follow is the same on Follow's pose.
 /// </summary>
 public sealed unsafe class DeathShotDirector : IDisposable
@@ -581,8 +583,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
             if (!zoomStartPending)
             log.Info(transition == DeathShotTransition.Follow
                 ? $"DuelCam: transition=Follow — the death shot takes over at once and eases in to {Label(profile)}, carried with the body as it moves " +
-                  $"(the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed): the look-at point and the eye keep up with the fall. " +
-                  "Once a second while the body moves: how far the look-at trails the shot."
+                  $"(the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest; a grabbed body too, lifted, dragged or swinging): the look-at point and the eye keep up with the fall and the grab. " +
+                  "Once a second while the body moves (held or not): how far the look-at trails the shot."
                 : $"DuelCam: transition=Default — the death shot takes over at once and eases in to {Label(profile)}; its springs follow the body " +
                   $"(look-at {DeathShotSolver.EntryLookSmoothTime:0.0#} s for the first {DeathShotSolver.EntrySeconds:0.#} s, then {DeathShotSolver.LookSmoothTime:0.0#} s, at most {DeathShotSolver.MaxLookSpeed:0} m/s): a fast fall is answered a moment late.");
         }
@@ -761,6 +763,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
         {
             Vector3? kneeL = boneKnown[KneeBones[0]] ? source[KneeBones[0]] : null;
             Vector3? kneeR = boneKnown[KneeBones[1]] ? source[KneeBones[1]] : null;
+            // (Zoom follow fits a held body to the middle of the thighs; Zoom, as ever, to the knees.)
+            zoom.HeldToMidThigh = DeathShotTransitions.Follows(transition);
             lens = zoom.Step(in o, in points, kneeL, kneeR, solver.BodyScale, aspect, userSize, dt, world);
             lookAt = zoom.LookAt;
         }
@@ -1079,8 +1083,8 @@ public sealed unsafe class DeathShotDirector : IDisposable
 
     /// <summary>
     /// The death transition's lines (<c>DuelCam: transition=Default</c> / <c>Follow</c> / <c>Zoom</c> / <c>Zoom follow</c>):
-    /// how far the look-at point trails where the shot wants it (its subject) while the body moves (not at rest, not
-    /// held). With Follow once a second (the mean and the most of that second, the eye's most, how far the camera was
+    /// how far the look-at point trails where the shot wants it (its subject) while the body moves (not at rest; held
+    /// only with Follow and Zoom follow, which carry a held body). With Follow once a second (the mean and the most of that second, the eye's most, how far the camera was
     /// carried with the body); for each, a summary when the body comes to rest, to compare them in the log. Zoom: its
     /// start line on the first frame, and once a second while the body is not at rest, the lens handed out, the lens it
     /// is heading for and the head top to the knees as a part of the frame's height (its rest line says the same).
@@ -1098,12 +1102,18 @@ public sealed unsafe class DeathShotDirector : IDisposable
                 zoomStartPending = false;
                 log.Info($"{tag} — the death shot takes over at once and eases in to {Label(o.Shot)} " +
                          (DeathShotTransitions.Follows(transition)
-                             ? $"exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest, not while grabbed), only the lens changes: "
+                             ? $"exactly as Follow (eye and look-at carried with the body as it moves: the shot's subject, smoothed over {DeathShotSolver.FollowSmoothTime:0.00} s; not at rest; a grabbed body too), only the lens changes: "
                              : "exactly as Default (eye and look-at), only the lens changes: ") +
                          (DeathShotZoom.Aims(ShotRecipe.Of(o.Shot)) ? "(a close: the view also turns from the eye onto the head-to-knees span) " : "") +
                          $"it zooms to fit the body from the top of the head to the " +
-                         (ShotRecipe.Of(o.Shot) is { ZoomSpan: ZoomSpan.HeadToFeet } toFeet ? $"feet into {toFeet.SafeFrame:0.00} of the frame " : $"knees into {DeathShotZoom.SafeFrame:0.00} of the frame ") +
-                         $"(lens {Degrees(DeathShotZoom.MinFov):0}° at the narrowest, at most ×{DeathShotZoom.WidenLimit:0.00} of the shot's own; spring {DeathShotZoom.SmoothTime:0.0} s, at most {Degrees(DeathShotZoom.MaxRate):0}°/s). " +
+                         (ShotRecipe.Of(o.Shot) switch
+                         {
+                             { ZoomSpan: ZoomSpan.HeadToFeet } toFeet => $"feet into {toFeet.SafeFrame:0.00} of the frame ",
+                             { ZoomSpan: ZoomSpan.HeadToMidThigh } when zoom.HeldToMidThigh => $"middle of the thighs into {DeathShotZoom.SafeFrame:0.00} of the frame ",
+                             _ => $"knees into {DeathShotZoom.SafeFrame:0.00} of the frame ",
+                         }) +
+                         (zoom.HeldToMidThigh ? $"(a held body: to the middle of the thighs, widening on a {DeathShotZoom.HeldWidenSmoothTime:0.0} s spring; " : "(") +
+                         $"lens {Degrees(DeathShotZoom.MinFov):0}° at the narrowest, at most ×{DeathShotZoom.WidenLimit:0.00} of the shot's own; spring {DeathShotZoom.SmoothTime:0.0} s, at most {Degrees(DeathShotZoom.MaxRate):0}°/s). " +
                          $"Now: {ZoomState(o)}. Once a second while the body moves: the lens and the fit" +
                          (DeathShotTransitions.Follows(transition) ? ", and how far the look-at trails the shot." : "."));
             }
@@ -1115,7 +1125,9 @@ public sealed unsafe class DeathShotDirector : IDisposable
                 secondSpanFrames++;
             }
         }
-        if (!o.Holding && !o.Grabbed)
+        // (Default and Zoom leave a grabbed body to the held body's slow springs: those frames are not counted. Follow
+        // and Zoom follow carry it as they carry a falling one, and count it.)
+        if (!o.Holding && (!o.Grabbed || DeathShotTransitions.Follows(transition)))
         {
             lagReported = false;
             lagFrames++;
@@ -1166,7 +1178,7 @@ public sealed unsafe class DeathShotDirector : IDisposable
             : "");
 
     /// <summary>What the zoom fits the head top down to on this shot (<see cref="ZoomSpan"/>).</summary>
-    private string SpanEnd => zoom.ToFeet ? "feet" : "knees";
+    private string SpanEnd => zoom.ToFeet ? "feet" : zoom.ToMidThigh ? "mid-thigh" : "knees";
 
     private void ResetZoomSecond()
     {

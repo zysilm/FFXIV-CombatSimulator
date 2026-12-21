@@ -264,25 +264,8 @@ internal static partial class Transitions
             Check("a twitching body: the look-at shakes less than a third of the twitch (±0.5 cm)", shakeF < 0.005f, $"±{shakeF * 100f:0.00} cm");
         }
 
-        // A held body: Follow leaves the held framing to Default's slow springs (the carry fades out with the grab).
-        {
-            var gap = 0f;
-            Func<float, Body> swing = t =>
-            {
-                var a = 20f * Deg * MathF.Sin(MathF.Tau * 0.5f * t);
-                var q = Quaternion.CreateFromAxisAngle(Vector3.UnitX, a);
-                var hang = new Vector3(0f, 0.6f, 0f);
-                return Map(StandingBody(), v => Vector3.Transform(v - new Vector3(0f, 1.5f, 0f), q) + new Vector3(0f, 1.5f, 0f) + hang);
-            };
-            for (var k = 0; k < 8; k++)
-            {
-                var d = RunSynthetic(swing, k * 45f * Deg, DeathShotProfile.LowClose, false, 2.2f, 8f, _ => true);
-                var f = RunSynthetic(swing, k * 45f * Deg, DeathShotProfile.LowClose, true, 2.2f, 8f, _ => true);
-                for (var i = d.Eye.Length - 60; i < d.Eye.Length; i++)
-                    gap = MathF.Max(gap, MathF.Max(Vector3.Distance(d.Eye[i], f.Eye[i]), Vector3.Distance(d.Look[i], f.Look[i])));
-            }
-            Check("a held, swinging body: after the first seconds Follow frames it as Default does (within 2 cm)", gap < 0.02f, $"{gap * 100f:0.00} cm");
-        }
+        // A held body (lifted, dragged, swinging): Follow carries it as it carries a falling one (TransitionHeld.cs).
+        Held();
         return failures;
     }
 

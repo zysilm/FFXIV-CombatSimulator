@@ -12,7 +12,8 @@ namespace CombatSimulator.Camera.DeathShots;
 /// The death transition <see cref="DeathShotTransition.Zoom"/>: Default's camera with the
 /// lens changed so the body from the top of the head to the knees fills the picture's safe frame (a shot whose recipe
 /// asks for <see cref="ZoomSpan.HeadToFeet"/>: the head top to the feet into the shot's own safe frame; "the knees"
-/// below then reads as the feet). A body that is far or small is zoomed in on (a narrower lens); one that overfills the
+/// below then reads as the feet; under Zoom follow (<see cref="HeldToMidThigh"/>) a held body's framing,
+/// <see cref="ZoomSpan.HeadToMidThigh"/>: the head top to the middle of the thighs into <see cref="SafeFrame"/>, widening on <see cref="HeldWidenSmoothTime"/>; the knees below then read as the middle of the thighs). A body that is far or small is zoomed in on (a narrower lens); one that overfills the
 /// picture gets a wider lens, but never much wider than Default's own. Game-free: it reads the solver's output and
 /// the bones, and hands back a vertical FoV and a look-at point. <see cref="DeathShotTransition.ZoomFollow"/> is
 /// this same lens fed Follow's output instead of Default's: below, "Default" reads as whichever camera it is fed.
@@ -49,13 +50,20 @@ public sealed class DeathShotZoom
     /// <summary>The widest lens, against Default's lens of the same frame (as tan(fov / 2)): the same cap the shot
     /// itself takes when a wall pulls the eye in (<see cref="DeathShotSolver.MaxFovWiden"/>). 35.5° → 46.9°.</summary>
     public const float WidenLimit = DeathShotSolver.MaxFovWiden;
-    /// <summary>The head top and the knees are kept within this of the way to the frame edge (1 = the edge).</summary>
+    /// <summary>The head top and the knees (a held body: the middle of the thighs) are kept within this of the way to
+    /// the frame edge (1 = the edge).</summary>
     public const float SafeFrame = 0.85f;
     /// <summary>While the shot pushes in at rest, the head top and the knees may come this near the edge, no nearer.</summary>
     public const float PushInSafeFrame = 0.92f;
     /// <summary>The lens' and the turn's spring (in zoom space / in the view plane), their speed cap (FoV or turn,
     /// radians a second) and the ramp of that cap.</summary>
     public const float SmoothTime = 0.5f, MaxRate = 15f * Deg, RampSeconds = 0.6f;
+    /// <summary>A held body (<see cref="ZoomSpan.HeadToMidThigh"/>): the lens widens on this quicker spring (it narrows
+    /// on <see cref="SmoothTime"/>, under the same <see cref="MaxRate"/>). A grab lifts or drags the body over half a
+    /// second, the eye comes in to the held framing's distance and the body keeps swinging: on the 0.5 s spring the
+    /// lens trailed a widening goal and the middle of the thighs left the frame (offline: a held body moved 1 m in
+    /// 0.5 s, 0.85 of the frame and 0.5 s: up to 1.02 of the way to the edge; 0.2 s: 0.99).</summary>
+    public const float HeldWidenSmoothTime = 0.2f;
     /// <summary>The goal moves only once it is this far from where it was (in zoom space: 2 % of the size; the turn:
     /// 2 % of the half frame's height).</summary>
     public const float DeadBand = 0.02f;
@@ -95,6 +103,13 @@ public sealed class DeathShotZoom
     /// <summary>Whether this frame's shot fits the head top to the feet (<see cref="ZoomSpan.HeadToFeet"/>): then
     /// <see cref="Span"/> and <see cref="Reach"/> are of the head top and the feet.</summary>
     public bool ToFeet { get; private set; }
+    /// <summary>Whether this frame's shot is a held body's (<see cref="ZoomSpan.HeadToMidThigh"/>): then <see cref="Span"/>
+    /// and <see cref="Reach"/> are of the head top and the middle of the thighs.</summary>
+    public bool ToMidThigh { get; private set; }
+    /// <summary>Zoom follow (set by the caller; kept across <see cref="Reset"/>): a held body's framing is fitted to the
+    /// head top and the middle of the thighs and widens on <see cref="HeldWidenSmoothTime"/>. False (Zoom): a held body
+    /// is fitted to the head top and the knees on <see cref="SmoothTime"/>, as every other shot.</summary>
+    public bool HeldToMidThigh { get; set; }
     /// <summary>The head top to the knees (or the feet, <see cref="ToFeet"/>) in the picture handed out: their vertical spread as a part of the frame's
     /// height, and how far the furthest of them reaches toward the frame edge (1 = the edge). NaN when not fitted.</summary>
     public float Span { get; private set; } = float.NaN;
@@ -113,7 +128,7 @@ public sealed class DeathShotZoom
         LookAt = default;
         AimShift = AimAngle = 0f;
         AimBlocked = MidThigh = false;
-        Fitted = ToFeet = false;
+        Fitted = ToFeet = ToMidThigh = false;
         Span = Reach = float.NaN;
     }
 
@@ -140,14 +155,22 @@ public sealed class DeathShotZoom
         var least = MathF.Min(ZoomOf(MinFov), baseZoom);
         var widest = MathF.Log(WidenLimit);
 
-        // The shot's span: the head top to the knees (into SafeFrame), or to the feet (into the shot's own safe frame).
+        // The shot's span: the head top to the knees (into SafeFrame), or to the feet (into the shot's own safe frame),
+        // or on a held body to the middle of the thighs (into SafeFrame).
         var recipe = ShotRecipe.Of(o.Shot);
         ToFeet = recipe.ZoomSpan == ZoomSpan.HeadToFeet;
+        ToMidThigh = HeldToMidThigh && recipe.ZoomSpan == ZoomSpan.HeadToMidThigh;
         var safe = ToFeet ? recipe.SafeFrame : SafeFrame;
         if (ToFeet)
         {
             kneeL = p.FootL;
             kneeR = p.FootR;
+        }
+        else if (ToMidThigh)
+        {
+            // A held body: the middle of the thighs (from the knees: a knee not read leaves the shot's own lens, as ever).
+            if (kneeL is { } l) kneeL = Vector3.Lerp(l, p.Hips, 0.5f);
+            if (kneeR is { } r) kneeR = Vector3.Lerp(r, p.Hips, 0.5f);
         }
         var pushIn = o.PushIn is > 0.5f and <= 1f ? o.PushIn : 1f;
 
@@ -305,7 +328,9 @@ public sealed class DeathShotZoom
             var ramp = Math.Clamp(age / RampSeconds, 0.02f, 1f);
             var rate = MaxRate * ramp / MathF.Max(0.05f, MathF.Sin(FovOf(baseZoom + offset)));
             var before = offset;
-            offset = Spring(offset, held, ref velocity, SmoothTime, rate, dt);
+            // (A held body: widening answers on a quicker spring, see HeldWidenSmoothTime.)
+            var smoothTime = ToMidThigh && held > offset ? HeldWidenSmoothTime : SmoothTime;
+            offset = Spring(offset, held, ref velocity, smoothTime, rate, dt);
             var step = offset - before;
             if (MathF.Abs(step) > rate * dt)
             {

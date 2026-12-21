@@ -110,6 +110,14 @@ public enum ZoomSpan
     /// <summary>The head top and both feet, into the shot's own <see cref="ShotRecipe.SafeFrame"/>: the room the shot
     /// keeps around the whole body is kept with the zoom as well.</summary>
     HeadToFeet,
+    /// <summary>A held body (the framings of a grab), under Zoom follow (<see cref="DeathShotZoom.HeldToMidThigh"/>; under
+    /// Zoom it reads as <see cref="HeadToKnees"/>): the head top and the middle of both thighs (halfway from each knee
+    /// to the hips: what the held framing shows), into <see cref="DeathShotZoom.SafeFrame"/>; the lens widens on the
+    /// quicker <see cref="DeathShotZoom.HeldWidenSmoothTime"/>. Its eye is at the
+    /// upper body's distance (about 1.3–1.5 m), where the head top to the knees would need a lens wider than the widest
+    /// (<see cref="DeathShotZoom.WidenLimit"/>): fitted to them, the lens sat on that cap and the knees, and with them
+    /// the body as it swung, went out of the picture.</summary>
+    HeadToMidThigh,
 }
 
 /// <summary>What the frame's vertical placement is solved from (the distance and the orbit are the subject's either way).</summary>
@@ -240,12 +248,12 @@ public sealed record ShotRecipe(
     /// frame runs on down the body as far as that distance shows.</summary>
     public static readonly ShotRecipe GrabbedLevel = new(DeathShotProfile.GrabbedLevel, ShotSubject.HeldBody,
         Fov: 0.62f, FrameHeight: 0.95f, SafeFrame: 0.80f, Elevation: 0f,
-        MinDistance: 1.0f, MaxDistance: 4f, Low: false, Anchor: ShotAnchor.HeadTop, AnchorAt: 1f - HeldHeadroom);
+        MinDistance: 1.0f, MaxDistance: 4f, Low: false, Anchor: ShotAnchor.HeadTop, AnchorAt: 1f - HeldHeadroom, ZoomSpan: ZoomSpan.HeadToMidThigh);
 
     /// <summary>The same, looking down 17°.</summary>
     public static readonly ShotRecipe GrabbedAbove = new(DeathShotProfile.GrabbedAbove, ShotSubject.HeldBody,
         Fov: 0.62f, FrameHeight: 0.95f, SafeFrame: 0.80f, Elevation: 17f * Deg,
-        MinDistance: 1.0f, MaxDistance: 4f, Low: false, Anchor: ShotAnchor.HeadTop, AnchorAt: 1f - HeldHeadroom);
+        MinDistance: 1.0f, MaxDistance: 4f, Low: false, Anchor: ShotAnchor.HeadTop, AnchorAt: 1f - HeldHeadroom, ZoomSpan: ZoomSpan.HeadToMidThigh);
 
     /// <summary>A held body: the room above the top of the head, as a fraction of the frame's height.</summary>
     public const float HeldHeadroom = 0.09f;
