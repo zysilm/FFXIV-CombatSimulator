@@ -2,6 +2,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
+using System;
 using AdvancedRagdoll.Hosting;
 
 namespace CombatSimulator;
@@ -26,6 +27,16 @@ public enum RagdollDeathGuidance
     SlowSlump = 4,
     /// <summary>Chosen by the library from how the body is posed and moving when physics starts.</summary>
     Auto = 5,
+    // 6 was a discarded draft choice; a saved 6 loads as Auto (Configuration.MigrateRetiredDeathGuidance). Not reused.
+    /// <summary>Coupled joints, passive tissue and muscle tone; a creature without a humanoid skeleton holds the pose.</summary>
+    Biomechanics = 7,
+}
+
+/// <summary>Settings of one ragdoll that depend on its target's skeleton; the ragdoll says which kind it is.</summary>
+internal interface IRagdollRigSettings
+{
+    /// <summary>Whether the ragdoll's target has no humanoid skeleton (false while there is no target).</summary>
+    Func<bool>? TargetIsCreature { set; }
 }
 
 public static class RagdollDeathGuidances
@@ -33,19 +44,20 @@ public static class RagdollDeathGuidances
     /// <summary>The dropdown, top to bottom.</summary>
     public static readonly RagdollDeathGuidance[] DropdownOrder =
     {
-        RagdollDeathGuidance.Auto, RagdollDeathGuidance.Limp, RagdollDeathGuidance.KneeBuckle,
+        RagdollDeathGuidance.Auto, RagdollDeathGuidance.Biomechanics, RagdollDeathGuidance.Limp, RagdollDeathGuidance.KneeBuckle,
         RagdollDeathGuidance.HoldLegs, RagdollDeathGuidance.HoldPose, RagdollDeathGuidance.SlowSlump,
     };
 
     /// <summary>The labels, in <see cref="DropdownOrder"/>.</summary>
     public static readonly string[] DropdownLabels =
-        { "Auto", "Limp", "Knee buckle", "Hold the legs", "Hold the pose", "Slow slump" };
+        { "Auto", "Biomechanics", "Limp", "Knee buckle", "Hold the legs", "Hold the pose", "Slow slump" };
 
     /// <summary>What each choice does and how it did offline, in <see cref="DropdownOrder"/>.</summary>
     public static readonly string[] DropdownHelp =
     {
         "Auto: picks one from how the body is when physics starts. Standing: Knee buckle. Still falling: Slow slump.\n" +
         "  Kneeling, crouched or lying: Hold the legs. Creatures without a humanoid skeleton: Hold the pose.",
+        "Biomechanics (trial): coupled joints, a brief balance response and softer grabs. Try a short delay to see the fall.",
         "Limp: nothing is held, the plain ragdoll.",
         "Knee buckle: the knees give way and the body folds forward over them. Only when the body still stands\n" +
         "  when physics starts (a delay near zero); otherwise the same as Limp. Jittery in offline tests.",
@@ -58,7 +70,7 @@ public static class RagdollDeathGuidances
     };
 
     public static RagdollDeathGuidance Clamp(RagdollDeathGuidance value)
-        => value is >= RagdollDeathGuidance.Limp and <= RagdollDeathGuidance.Auto ? value : RagdollDeathGuidance.Limp;
+        => Enum.IsDefined(value) ? value : RagdollDeathGuidance.Limp;
 
     /// <summary>
     /// The setting from the retired "Knee buckle on death" switch (GuidedCollapse.Enabled): on = Knee buckle,
@@ -67,9 +79,11 @@ public static class RagdollDeathGuidances
     public static RagdollDeathGuidance FromRetiredKneeBuckleSwitch(bool enabled)
         => enabled ? RagdollDeathGuidance.KneeBuckle : RagdollDeathGuidance.Limp;
 
-    /// <summary>The library's profile of a choice (GuidedCollapseOptions.TensionProfile, read when physics starts).</summary>
-    internal static RagdollTensionProfile ToLibrary(RagdollDeathGuidance value) => value switch
+    /// <summary>The library's profile of a choice (GuidedCollapseOptions.TensionProfile, read when physics starts).
+    /// <paramref name="creature"/>: the target has no humanoid skeleton.</summary>
+    internal static RagdollTensionProfile ToLibrary(RagdollDeathGuidance value, bool creature = false) => value switch
     {
+        RagdollDeathGuidance.Biomechanics when creature => RagdollTensionProfile.HoldPose,
         RagdollDeathGuidance.KneeBuckle => RagdollTensionProfile.KneeBuckle,
         RagdollDeathGuidance.HoldLegs => RagdollTensionProfile.HoldLegs,
         RagdollDeathGuidance.HoldPose => RagdollTensionProfile.HoldPose,

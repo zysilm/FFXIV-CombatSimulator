@@ -69,6 +69,27 @@ public unsafe partial class RagdollController : Ragdoll, IPlayerRagdoll
         : base(host, new CollapseProfileBook(host.Log), FfxivHumanoidProfile.Profile)
     {
         this.boneService = boneService;
+        skeletons = host.Skeletons;
+        if (host.Settings is IRagdollRigSettings rigSettings) rigSettings.TargetIsCreature = TargetIsCreature;
+    }
+
+    // Whether the target has no humanoid skeleton, by the library's own rule (a signature bone is missing). Asked by
+    // the settings at the start of every frame; looked up once per target and skeleton size while physics is still to
+    // start, and kept after that.
+    private readonly IHostSkeletonSource skeletons;
+    private (nint Target, int Bones, bool Creature) targetRig;
+
+    private bool TargetIsCreature()
+    {
+        if (!IsActive) { targetRig = default; return false; }
+        if (PhysicsStarted) return targetRig.Creature;
+        if (skeletons.TryGetSkeleton(TargetCharacterAddress) is not { } skeleton) return targetRig.Creature;
+        if (targetRig.Target == TargetCharacterAddress && targetRig.Bones == skeleton.BoneCount) return targetRig.Creature;
+        var creature = false;
+        foreach (var bone in FfxivHumanoidProfile.Profile.SignatureBones)
+            creature |= ResolveBoneIndex(skeleton, bone) < 0;
+        targetRig = (TargetCharacterAddress, skeleton.BoneCount, creature);
+        return creature;
     }
 
     private void ApplyDeferredFollowTransform(IFramework _) => OnFrameworkTick();

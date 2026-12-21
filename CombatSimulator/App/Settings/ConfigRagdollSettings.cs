@@ -2,6 +2,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
+using System;
 using System.Collections.Generic;
 using AdvancedRagdoll;
 using AdvancedRagdoll.Hosting;
@@ -9,9 +10,12 @@ using AdvancedRagdoll.Hosting;
 namespace CombatSimulator.Animation.Hosting;
 
 /// <summary>The plugin's settings source: copies the user's <see cref="Configuration"/> (stays in the plugin with it).</summary>
-internal sealed class ConfigRagdollSettings : IHostSettingsSource
+internal sealed class ConfigRagdollSettings : IHostSettingsSource, IRagdollRigSettings
 {
     private readonly Configuration config;
+
+    /// <inheritdoc/>
+    public Func<bool>? TargetIsCreature { private get; set; }
 
     public ConfigRagdollSettings(Configuration config) => this.config = config;
 
@@ -27,8 +31,11 @@ internal sealed class ConfigRagdollSettings : IHostSettingsSource
         }
         // Death guidance: the profile alone. Enabled (the library's own knee-buckle switch, armed at activation
         // whatever the pose) stays off: the Knee buckle profile starts the same buckle itself, and only on a body
-        // that stands when physics starts; both on would start it twice.
-        var guidance = RagdollDeathGuidances.ToLibrary(c.RagdollDeathGuidance);
+        // that stands when physics starts; both on would start it twice. Biomechanics on a creature holds the pose.
+        var bio = c.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics;
+        var creature = bio && TargetIsCreature?.Invoke() == true;
+        var guidance = RagdollDeathGuidances.ToLibrary(c.RagdollDeathGuidance, creature);
+        if (s.Biomechanics != (bio && !creature)) { s.Biomechanics = bio && !creature; changed = true; }
         if (s.GuidedCollapse.Enabled || s.GuidedCollapse.TensionProfile != guidance)
         {
             s.GuidedCollapse = new GuidedCollapseOptions { TensionProfile = guidance };
@@ -42,7 +49,8 @@ internal sealed class ConfigRagdollSettings : IHostSettingsSource
         if (s.NpcRagdollFineDetail != c.NpcRagdollFineDetail) { s.NpcRagdollFineDetail = c.NpcRagdollFineDetail; changed = true; }
         if (s.PartyCompanionDeathRagdoll != c.PartyCompanionDeathRagdoll) { s.PartyCompanionDeathRagdoll = c.PartyCompanionDeathRagdoll; changed = true; }
         if (Bits(s.RagdollActivationDelay) != Bits(c.RagdollActivationDelay)) { s.RagdollActivationDelay = c.RagdollActivationDelay; changed = true; }
-        if (s.RagdollAnatomicalRom != c.RagdollAnatomicalRom) { s.RagdollAnatomicalRom = c.RagdollAnatomicalRom; changed = true; }
+        var anatomicalRom = s.Biomechanics || c.RagdollAnatomicalRom;
+        if (s.RagdollAnatomicalRom != anatomicalRom) { s.RagdollAnatomicalRom = anatomicalRom; changed = true; }
         if (s.RagdollExactGroundCollision != c.RagdollExactGroundCollision) { s.RagdollExactGroundCollision = c.RagdollExactGroundCollision; changed = true; }
         if (s.RagdollHairBodyMesh != c.RagdollHairBodyMesh) { s.RagdollHairBodyMesh = c.RagdollHairBodyMesh; changed = true; }
         if (s.RagdollHairPhysics != c.RagdollHairPhysics) { s.RagdollHairPhysics = c.RagdollHairPhysics; changed = true; }

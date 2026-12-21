@@ -276,8 +276,9 @@ after; swung, elbows that stayed at 8 degrees or less 13 / 23 before, 13 / 34 af
 
 - **The option stays off by default.** The numbers above are mixed, and in the game an earlier version of
   this option looked wrong (knees folding forward, bending too far). These metrics have not predicted looks well
-  before, so it needs an in-game look first. The option is not in the UI; `RagdollAnatomicalRom` in
-  the plugin configuration turns it on.
+  before, so it needs an in-game look first. Players reach it by choosing "Biomechanics" under
+  Ragdoll tab > Ragdoll Trigger > "Death guidance", which turns it on for humanoid bodies;
+  `RagdollAnatomicalRom` in the plugin configuration turns it on under every other choice.
 - The elbow's passive rest servo is gone and its axis comes from the hand-off bend plane (both since library
   0.1.0-beta.8); the knee's servo stays. What to look for in the game: a carried body's forearms swing and straighten,
   also when the forearm is pronated; a lying body's elbows keep the bend they fell with.

@@ -60,12 +60,14 @@ internal static class ConfigMigrationCheck
         reset.ResetRagdollPageDefaults();
         Check("Reset All to Defaults (Ragdoll tab) -> Limp", reset.RagdollDeathGuidance == RagdollDeathGuidance.Limp);
 
-        // What the library is handed: the profile, and its own knee-buckle switch always off.
+        // What the library is handed: the profile, its own knee-buckle switch always off, and
+        // the biomechanics switch and the anatomical ranges with the choice Biomechanics only.
         var expected = new (RagdollDeathGuidance Choice, RagdollTensionProfile Profile)[]
         {
             (RagdollDeathGuidance.Limp, RagdollTensionProfile.None), (RagdollDeathGuidance.KneeBuckle, RagdollTensionProfile.KneeBuckle),
             (RagdollDeathGuidance.HoldLegs, RagdollTensionProfile.HoldLegs), (RagdollDeathGuidance.HoldPose, RagdollTensionProfile.HoldPose),
             (RagdollDeathGuidance.SlowSlump, RagdollTensionProfile.SlowSlump), (RagdollDeathGuidance.Auto, RagdollTensionProfile.Auto),
+            (RagdollDeathGuidance.Biomechanics, RagdollTensionProfile.None),
         };
         var config = Load(Head + " }");
         var source = new ConfigRagdollSettings(config);
@@ -78,9 +80,29 @@ internal static class ConfigMigrationCheck
             var again = source.Refresh(host);
             Check($"{choice} reaches the library as {profile}",
                 host.GuidedCollapse.TensionProfile == profile && !host.GuidedCollapse.Enabled
+                && host.Biomechanics == (choice == RagdollDeathGuidance.Biomechanics)
+                && host.RagdollAnatomicalRom == (choice == RagdollDeathGuidance.Biomechanics)
                 && changed == (choice != RagdollDeathGuidance.Limp) && !again,
                 $"profile {host.GuidedCollapse.TensionProfile}, Enabled {host.GuidedCollapse.Enabled}, changed {changed}, again {again}");
         }
+        // A creature (the ragdoll says so): Biomechanics holds the pose, every other choice is the same as for a human.
+        source.TargetIsCreature = () => true;
+        foreach (var (choice, profile) in expected)
+        {
+            config.RagdollDeathGuidance = choice;
+            source.Refresh(host);
+            var want = choice == RagdollDeathGuidance.Biomechanics ? RagdollTensionProfile.HoldPose : profile;
+            Check($"creature: {choice} reaches the library as {want}", host.GuidedCollapse.TensionProfile == want, host.GuidedCollapse.TensionProfile.ToString());
+        }
+        source.TargetIsCreature = null;
+        config.RagdollDeathGuidance = RagdollDeathGuidance.Limp;
+        config.RagdollAnatomicalRom = true;
+        source.Refresh(host);
+        Check("the hidden RagdollAnatomicalRom still works under another choice", host.RagdollAnatomicalRom && !host.GuidedCollapse.Enabled);
+        Check("a saved choice is kept (Biomechanics)", Load(Head + ", \"RagdollDeathGuidance\": 7 }").RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics);
+        var draft = Load(Head + ", \"RagdollDeathGuidance\": 6 }");
+        Check("the discarded draft choice (saved 6) -> Auto", draft.RagdollDeathGuidance == RagdollDeathGuidance.Auto, draft.RagdollDeathGuidance.ToString());
+        Check("6 is no choice any more", !Enum.IsDefined((RagdollDeathGuidance)6) && (int)RagdollDeathGuidance.Biomechanics == 7);
         Check("the dropdown lists every choice once",
             RagdollDeathGuidances.DropdownOrder.Length == expected.Length && RagdollDeathGuidances.DropdownLabels.Length == expected.Length
             && RagdollDeathGuidances.DropdownHelp.Length == expected.Length

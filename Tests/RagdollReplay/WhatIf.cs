@@ -9,15 +9,18 @@ using System.Text;
 using AdvancedRagdoll;
 using AdvancedRagdoll.Hosting;
 using AdvancedRagdoll.Recording;
+using CombatSimulator;
 using CombatSimulator.Animation;
+using ConfigRagdollSettings = CombatSimulator.Animation.Hosting.ConfigRagdollSettings;
+using RagdollNpcCollisionMode = AdvancedRagdoll.Hosting.RagdollNpcCollisionMode;
 
 namespace RagdollReplay;
 
 /// <summary>
 /// "What if" re-simulation (death guidance; README.md):
-///   RagdollReplay &lt;file.rgdrec | folder&gt; --what-if &lt;recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto&gt;
-///       [--start-at 0|25|50|75|100] [--out folder] [--seconds 12] [--recorded-dt] [--only text]
-///       [--set Field=value ...] [--label name] [--render-scale]
+///   RagdollReplay &lt;file.rgdrec | folder&gt; --what-if &lt;recorded|limp|knee-buckle|hold-legs|hold-pose|slow-slump|auto|biomechanics&gt;
+///       [--start-at 0..100 | --start-seconds S] [--out folder] [--seconds 12] [--recorded-dt] [--only text[,text...]]
+///       [--set Field=value ...] [--label name] [--render-scale] [--grip case [--grip-at 2] [--release-at 4]]
 /// --render-scale: the character's scale is the skeleton root's (what the plugin's host answers since 2026-11-28: the
 /// scale the game renders with, which includes the height scale) instead of the recorded draw-object scale.
 /// It is not a replay: nothing is compared bit for bit. From a recording it takes the character (skeleton, scale,
@@ -25,11 +28,13 @@ namespace RagdollReplay;
 /// (the pose of every frame before physics started), starts physics at a chosen point of that animation with a
 /// chosen guidance profile, and lets the real controller run on from there. The ground is rebuilt from the recorded
 /// ray hits and ground triangles (a ray the recording cast is answered as the game answered it; any other from the
-/// height field of all recorded hits). Not restored: other characters' colliders, grabs and every other call from
-/// outside, hair, mesh volumes, weapon strikes. The random source is seeded per recording.
+/// height field of all recorded hits). Not restored: other characters' colliders, the recording's grabs and every other
+/// call from outside, hair, mesh volumes, weapon strikes; --grip adds grips of its own (WhatIfGrips.cs). The random
+/// source is seeded per recording.
 /// Per run it writes a pose trajectory (the format Tests/DeathShots reads, by TrajectoryExport) and a small text file
-/// of numbers only the simulation knows (joint angles, energy, rest; see <see cref="PhysicsNumbers"/>) into
-/// &lt;out&gt;/&lt;profile&gt;/s&lt;start&gt;/. Tests/DeathShots "guidance" turns those folders into the tables.
+/// of numbers only the simulation knows (joint angles, energy, rest; see <see cref="PhysicsNumbers"/>, LimbNumbers and
+/// JointRanges) into &lt;out&gt;/&lt;profile&gt;/&lt;condition&gt;/, the condition being s&lt;percent&gt; or t&lt;seconds&gt;, with
+/// _&lt;grip&gt; after it. Tests/DeathShots "guidance" turns those folders into the tables; Summary.cs the acceptance summary.
 /// </summary>
 internal static class WhatIf
 {
@@ -48,6 +53,7 @@ internal static class WhatIf
         ["slow-slump"] = RagdollTensionProfile.SlowSlump,
         ["knee-buckle"] = RagdollTensionProfile.KneeBuckle,
         ["auto"] = RagdollTensionProfile.Auto,
+        ["biomechanics"] = RagdollTensionProfile.None, // as the plugin's "Biomechanics" sets the library up (WhatIfSettings)
     };
 
     public static int Run(string[] args)
@@ -59,6 +65,9 @@ internal static class WhatIf
             return 2;
         }
         var startPercent = int.Parse(Value(args, "--start-at") ?? "100", Inv);
+        // --start-seconds: the hand-off that many seconds into the recorded death animation (instead of a percentage).
+        StartSeconds = Value(args, "--start-seconds") is { } startSeconds ? float.Parse(startSeconds, Inv) : null;
+        var startLabel = StartSeconds is { } s0 ? "t" + s0.ToString("0.0##", Inv) : "s" + startPercent.ToString(Inv);
         var outRoot = Value(args, "--out") ?? Path.Combine(Path.GetTempPath(), "DeathGuidance", "whatif");
         var seconds = float.Parse(Value(args, "--seconds") ?? "12", Inv);
         var recordedDt = args.Contains("--recorded-dt");
@@ -68,6 +77,24 @@ internal static class WhatIf
         Sqpack = Value(args, "--sqpack");
         MeshOverride = Value(args, "--mesh") is { } mesh ? mesh.Equals("on", StringComparison.OrdinalIgnoreCase) : null;
         AllowPrivate = args.Contains("--allow-private");
+        PlainSettings = args.Contains("--plain-settings");
+        LimbSeries = args.Contains("--limb-series");
+        // Grips (WhatIfGrips.cs): --grip <case>, held from --grip-at to --release-at seconds of physics. The older
+        // --head-grips 1|2 is the case head / head-neck, let go after one second.
+        GripCase = Value(args, "--grip")?.ToLowerInvariant() ?? "none";
+        var headGrips = int.Parse(Value(args, "--head-grips") ?? "0", Inv);
+        if (headGrips is < 0 or > 2) throw new ArgumentOutOfRangeException("--head-grips");
+        if (headGrips > 0) GripCase = headGrips == 1 ? "head" : "head-neck";
+        if (!WhatIfGrips.Cases.Contains(GripCase))
+        {
+            Console.Error.WriteLine("--grip needs one of: " + string.Join(", ", WhatIfGrips.Cases));
+            return 2;
+        }
+        GripAt = float.Parse(Value(args, "--grip-at") ?? "2", Inv);
+        ReleaseAt = float.Parse(Value(args, "--release-at") ?? (headGrips > 0 ? "3" : "4"), Inv);
+        if (GripCase != "none") startLabel += "_" + GripCase;
+        Biomechanics = profile.Equals("biomechanics", StringComparison.OrdinalIgnoreCase);
+        AnatomicalOverride = Value(args, "--anatomical") is { } anatomical ? anatomical.Equals("on", StringComparison.OrdinalIgnoreCase) : null;
         var only = Value(args, "--only");
         // The library's guidance numbers (PoseHoldTuning), by field name: --set HoldLegsTension=3 --set GroundHold=false ...
         for (var i = 0; i + 1 < args.Length; i++)
@@ -77,9 +104,14 @@ internal static class WhatIf
         var files = Directory.Exists(target)
             ? Directory.GetFiles(target, "*" + RagdollRecordingFormat.FileExtension).OrderBy(p => p, StringComparer.Ordinal).ToArray()
             : new[] { target };
-        if (only != null) files = files.Where(f => Path.GetFileName(f).Contains(only, StringComparison.OrdinalIgnoreCase)).ToArray();
+        // --only a,b,c: the recordings whose file name contains any of the parts.
+        if (only != null)
+        {
+            var parts = only.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+            files = files.Where(f => parts.Any(p => Path.GetFileName(f).Contains(p, StringComparison.OrdinalIgnoreCase))).ToArray();
+        }
         // --label: the folder of a variant (a profile with other numbers), so the tables can show it beside the others.
-        var folder = Path.Combine(outRoot, (Value(args, "--label") ?? profile).ToLowerInvariant(), "s" + startPercent.ToString(Inv));
+        var folder = Path.Combine(outRoot, (Value(args, "--label") ?? profile).ToLowerInvariant(), startLabel);
         Directory.CreateDirectory(folder);
         int done = 0, skipped = 0, failed = 0;
         foreach (var file in files)
@@ -97,7 +129,7 @@ internal static class WhatIf
                 Console.WriteLine($"{Path.GetFileName(file)}: WHAT-IF ERROR: {ex.GetType().Name}: {ex.Message}\n{ex.StackTrace}");
             }
         }
-        Console.WriteLine($"== what-if {profile} at {startPercent}%: {done} run(s), {skipped} skipped, {failed} failed -> {folder}");
+        Console.WriteLine($"== what-if {profile} at {startLabel}: {done} run(s), {skipped} skipped, {failed} failed -> {folder}");
         return failed == 0 ? 0 : 1;
     }
 
@@ -107,6 +139,18 @@ internal static class WhatIf
     internal static string? Sqpack;
     internal static bool? MeshOverride;
     internal static bool AllowPrivate;
+    internal static bool Biomechanics;
+    /// <summary>--start-seconds: the hand-off this many seconds into the death animation (null: --start-at's percentage).</summary>
+    internal static float? StartSeconds;
+    /// <summary>--grip: the grip case (WhatIfGrips.Cases), held from GripAt to ReleaseAt seconds of physics.</summary>
+    internal static string GripCase = "none";
+    internal static float GripAt = 2f, ReleaseAt = 4f;
+    /// <summary>--plain-settings: every other setting as a host on the library's public API has it.</summary>
+    internal static bool PlainSettings;
+    /// <summary>--limb-series: the knees, arms and fastest bone of every frame as &lt;recording&gt;.limbs.csv.</summary>
+    internal static bool LimbSeries;
+    /// <summary>--anatomical on|off: the anatomical range of motion for the run, whatever the profile says.</summary>
+    internal static bool? AnatomicalOverride;
 
     private static string? Value(string[] args, string name)
     {
@@ -167,6 +211,19 @@ internal static class WhatIf
         if (preFrames < 1 || preFramePose.Count == 0) return "SKIPPED: no pose before physics";
         // The frame physics starts in (from 0): the last frame not flagged as physics is the recorded start.
         var startFrame = Math.Clamp((int)MathF.Round(startPercent / 100f * preFrames) - 1, 0, preFrames - 1);
+        var startNote = "";
+        if (StartSeconds is { } wanted)
+        {
+            // The frame whose middle is nearest the wanted time into the animation (past its end: the last one).
+            float at = 0f, best = float.MaxValue;
+            for (var i = 0; i < preFrames; i++)
+            {
+                var middle = at + frames[i].Dt * 0.5f;
+                at += frames[i].Dt;
+                if (MathF.Abs(middle - wanted) < best) { best = MathF.Abs(middle - wanted); startFrame = i; }
+            }
+            if (wanted > at) startNote = string.Create(Inv, $" (the animation lasts only {at:F2} s)");
+        }
         while (startFrame > 0 && !preFramePose.ContainsKey(startFrame)) startFrame--;
         if (!preFramePose.ContainsKey(startFrame)) return "SKIPPED: no pose at the start frame";
         float before = 0f, upTo = 0f;
@@ -250,6 +307,7 @@ internal static class WhatIf
         var stressPinned = 0;
         var physicsFrames = 0;
         var physicsSeconds = 0f;
+        var grips = GripCase == "none" ? null : new WhatIfGrips(GripCase, GripAt, ReleaseAt);
         try
         {
             controller.Activate(actor, delay, RagdollTriggerMode.FixedDelay, 0f);
@@ -278,6 +336,7 @@ internal static class WhatIf
                 if (frame >= startFrame)
                 {
                     physicsFrames++;
+                    grips?.Frame(controller, skeletons.Target, physicsSeconds);
                     if (frame > startFrame) physicsSeconds += dt;
                     if (AfterFrame != null && !AfterFrame(controller, skeletons.Target, physicsSeconds)) break;
                 }
@@ -304,12 +363,16 @@ internal static class WhatIf
         try
         {
             TrajectoryExport.ExportAs(produced, folder, name);
-            var numbers = PhysicsNumbers.Read(produced);
+            var numbers = PhysicsNumbers.Read(produced, grips?.Bones);
             var text = new StringBuilder();
             void Line(string key, string value) => text.Append(key).Append('=').Append(value).Append('\n');
             Line("name", name);
             Line("profile", Path.GetFileName(Path.GetDirectoryName(folder))!);
+            Line("condition", Path.GetFileName(folder));
             Line("startPercent", startPercent.ToString(Inv));
+            Line("startSeconds", StartSeconds is { } wantedStart ? wantedStart.ToString("R", Inv) : "");
+            Line("grip", GripCase);
+            grips?.WriteTo(text);
             Line("startFrame", startFrame.ToString(Inv));
             Line("preFrames", preFrames.ToString(Inv));
             Line("startTime", upTo.ToString("R", Inv));
@@ -327,6 +390,9 @@ internal static class WhatIf
             Line("exactRays", world.ExactAnswers.ToString(Inv));
             Line("fieldRays", world.FieldAnswers.ToString(Inv));
             numbers.WriteTo(text);
+            LimbNumbers.WriteTo(produced, text, LimbSeries ? Path.Combine(folder, name + ".limbs.csv") : null);
+            foreach (var bone in new[] { "j_ude_a_l", "j_ude_a_r" })
+                Line("limitStress_" + bone, string.Join(",", stress.Where(s => s.BoneName == bone).Select(s => s.Stress.ToString("F3", Inv))));
             if (recordedColliders != null)
             {
                 var groundY = source.Peek(RecordType.InitEnd).Record?[3].AsFloat ?? 0f;
@@ -340,7 +406,7 @@ internal static class WhatIf
                                string.Concat(log.MeshColliders.Select(l => "\n    " + l));
             }
             File.WriteAllText(Path.Combine(folder, name + ".wi"), text.ToString());
-            note = $"start frame {startFrame + 1} of {preFrames} ({upTo.ToString("F2", Inv)} s), {numbers.Ticks} fixed steps, " +
+            note = $"start frame {startFrame + 1} of {preFrames} ({upTo.ToString("F2", Inv)} s){startNote}, {(grips != null ? grips.Note + ", " : "")}{numbers.Ticks} fixed steps, " +
                    $"{numbers.Bodies} bodies{(log.Guidance != null ? ", " + log.Guidance : "")}" +
                    $"{(log.Problems.Count > 0 ? $", {log.Problems.Count} problem(s): {log.Problems[0].Split('\n')[0]}" : "")}" +
                    colliderNote;
@@ -689,8 +755,14 @@ internal sealed class WhatIfColliders : IHostColliders
 }
 
 /// <summary>The recording's settings with the guidance profile replaced and what is not restored switched off.</summary>
-internal sealed class WhatIfSettings : IHostSettingsSource
+internal sealed class WhatIfSettings : IHostSettingsSource, IRagdollRigSettings
 {
+    // The profile "biomechanics".
+    private readonly ConfigRagdollSettings? biomechanics = WhatIf.Biomechanics
+        ? new ConfigRagdollSettings(new Configuration { RagdollDeathGuidance = RagdollDeathGuidance.Biomechanics }) : null;
+    private readonly HostSettings plugin = new();
+    public Func<bool>? TargetIsCreature { set { if (biomechanics != null) biomechanics.TargetIsCreature = value; } }
+
     private readonly IHostSettingsSource inner;
     private readonly RagdollTensionProfile libraryProfile;
     private readonly bool keepRecorded;
@@ -707,6 +779,31 @@ internal sealed class WhatIfSettings : IHostSettingsSource
         inner.Refresh(settings);
         if (!keepRecorded)
             settings.GuidedCollapse = new GuidedCollapseOptions { TensionProfile = libraryProfile };
+        if (biomechanics != null)
+        {
+            // Handed over by the plugin's own settings source, which asks the controller for the target's skeleton.
+            biomechanics.Refresh(plugin);
+            settings.GuidedCollapse = plugin.GuidedCollapse;
+            settings.RagdollAnatomicalRom = plugin.RagdollAnatomicalRom;
+            settings.Biomechanics = plugin.Biomechanics;
+        }
+        // Biomechanics is a death guidance choice of its own: a recording made with it (from 2026-12-21) must not
+        // carry it into the other profiles.
+        else if (!keepRecorded) settings.Biomechanics = false;
+        if (WhatIf.PlainSettings)
+        {
+            // What the library's public API hands over (its facade): no soft tissue, no exact ground, no other extras.
+            var plain = new HostSettings
+            {
+                GuidedCollapse = settings.GuidedCollapse, RagdollAnatomicalRom = settings.RagdollAnatomicalRom,
+                Biomechanics = settings.Biomechanics,
+                NpcRagdollFineDetail = true, RagdollMeshContactQuality = 50, RagdollMeshLodToleranceMm = 5.5f,
+                RagdollSquashIntensity = 0.5f, RagdollNpcCollisionScale = 1f,
+            };
+            foreach (var p in typeof(HostSettings).GetProperties())
+                if (p.CanWrite) p.SetValue(settings, p.GetValue(plain));
+        }
+        if (WhatIf.AnatomicalOverride is { } anatomical) settings.RagdollAnatomicalRom = anatomical;
         settings.RagdollMeshVolumes = false;
         settings.RagdollHairPhysics = false;
         settings.RagdollHairBodyMesh = false;
@@ -799,7 +896,22 @@ internal sealed class PhysicsNumbers
         public bool HasStart, Main;
     }
 
-    public static PhysicsNumbers Read(string recording)
+    /// <summary>The bodies whose peak speeds are reported apart (peakLin*/peakAng*), besides all of the skeleton's own.</summary>
+    private static readonly (string Key, string[] Names)[] SpeedGroups =
+    {
+        ("Hands", new[] { "j_te_l", "j_te_r" }),
+        ("Feet", new[] { "j_asi_d_l", "j_asi_d_r" }),
+        ("Head", new[] { "j_kao" }),
+    };
+
+    /// <summary>A body moves (for the rest time) above these speeds: m/s, rad/s.</summary>
+    private const float RestLinear = 0.05f, RestAngular = 0.5f;
+    /// <summary>A joint turning more than this in one fixed step (degrees) counts as a flip.</summary>
+    private const float FlipDegrees = 30f;
+
+    /// <param name="held">The bones the run's grips held (null: no grips); the grab and the release are found by their
+    /// calls in the recording.</param>
+    public static PhysicsNumbers Read(string recording, string[]? held = null)
     {
         var n = new PhysicsNumbers();
         var bodies = new List<Body>();
@@ -813,8 +925,22 @@ internal sealed class PhysicsNumbers
             list.Add(value);
         }
         float lastEnergy = 0f, maxAngular = 0f, lateMaxAngular = 0f, lateMaxEnergy = 0f, maxEnergy = 0f, maxLinear = 0f;
+        var spikeLog = new List<string>(); // the energy spikes: tick, joules before and after, the body that gained most
+        var bodyEnergy = new Dictionary<string, float>();
         int spikes = 0, lateSpikes = 0, ticks = 0, restTick = -1, asleepTick = -1, lastTick = 0, firstSpike = -1, lastSpike = -1;
         var pelvisVelocity = Vector3.Zero;
+        // Peak speeds per group (linear, angular), flips, rest, the grab window and the release.
+        var peakLin = new Dictionary<string, float>();
+        var peakAng = new Dictionary<string, float>();
+        void Peak(Dictionary<string, float> peaks, string key, float value) => peaks[key] = MathF.Max(peaks.GetValueOrDefault(key), value);
+        var previousRelative = new Dictionary<int, Quaternion>();
+        var previousPose = new Dictionary<int, (int Tick, Vector3 P, Quaternion Q)>();
+        float flipMax = 0f, heldFlipMax = 0f, heldLin = 0f, heldAng = 0f;
+        string flipBone = "";
+        int flipTick = -1, flips = 0, lastMoving = 0, spikesAfter1s = 0, grabTick = -1, releaseTick = -1;
+        float releaseHeldBefore = float.NaN, releaseHeld = float.NaN, releaseHeldAfter = float.NaN, releaseAllAfter = float.NaN;
+        float heldSpeedNow = float.NaN;
+        var spikeTicks = new List<(int Tick, float Rise)>();
         var lastState = Array.Empty<float>();
         int[] lastHandles = Array.Empty<int>();
         using var reader = RagdollRecordingReader.Open(recording);
@@ -872,6 +998,11 @@ internal sealed class PhysicsNumbers
                     }
                     break;
                 }
+                case RecordType.ApiCall when r[0].AsInt == 0:
+                    // The run's grips (WhatIfGrips): the step the grab was made after, and the release.
+                    if (r[1].AsString is "CreateGrabConstraint" or "CreateGrabConstraintAt" && grabTick < 0) grabTick = lastTick;
+                    else if (r[1].AsString == "RemoveGrabConstraint") { releaseTick = lastTick; releaseHeldBefore = heldSpeedNow; }
+                    break;
                 case RecordType.FrameEnd:
                     if (r[2].AsBool && restTick < 0) restTick = r[5].AsInt;
                     if (!r[2].AsBool) restTick = -1;
@@ -886,6 +1017,8 @@ internal sealed class PhysicsNumbers
                     var pose = new Dictionary<int, (Vector3 P, Quaternion Q, Vector3 V, Vector3 W)>(count);
                     var awake = 0;
                     var energy = 0f;
+                    var before = new Dictionary<string, float>(bodyEnergy);
+                    var counted = new HashSet<int>();
                     for (var i = 0; i < count; i++)
                     {
                         var handle = handles.IntAt(i);
@@ -902,7 +1035,10 @@ internal sealed class PhysicsNumbers
                         if (!body.Main || (i < flags.Length && (flags[i] & 2) != 0) || !float.IsFinite(v.LengthSquared() + w.LengthSquared())) continue;
                         // Rotation with the inertia of a solid cylinder across its axis (the bodies are capsules, boxes and hulls).
                         var inertia = body.Mass * (body.Radius * body.Radius / 4f + body.HalfLength * body.HalfLength / 3f);
-                        energy += 0.5f * body.Mass * v.LengthSquared() + 0.5f * inertia * w.LengthSquared();
+                        var own = 0.5f * body.Mass * v.LengthSquared() + 0.5f * inertia * w.LengthSquared();
+                        bodyEnergy[body.Name] = own;
+                        counted.Add(handle);
+                        energy += own;
                         maxAngular = MathF.Max(maxAngular, w.Length());
                         maxLinear = MathF.Max(maxLinear, v.Length());
                         if (tick > 240) lateMaxAngular = MathF.Max(lateMaxAngular, w.Length());
@@ -928,8 +1064,12 @@ internal sealed class PhysicsNumbers
                         if (tick > 30 && energy - lastEnergy > MathF.Max(0.05f, 0.25f * lastEnergy))
                         {
                             spikes++;
+                            var most = bodyEnergy.MaxBy(b => b.Value - before.GetValueOrDefault(b.Key)).Key;
+                            spikeLog.Add(string.Create(Inv, $"{tick}:{lastEnergy:F2}>{energy:F2}:{most}"));
+                            spikeTicks.Add((tick, energy - lastEnergy));
                             lastSpike = tick;
                             if (tick > 240) lateSpikes++;
+                            if (tick > 60) spikesAfter1s++;
                         }
                         if (tick > 240) lateMaxEnergy = MathF.Max(lateMaxEnergy, energy);
                     }
@@ -937,6 +1077,50 @@ internal sealed class PhysicsNumbers
                     lastEnergy = energy;
                     if (awake == 0 && asleepTick < 0 && tick > 0) asleepTick = tick;
                     if (awake > 0) asleepTick = -1;
+                    if (tick > 0)
+                    {
+                        // Peak speeds, flips (a joint turning a lot in one step) and the last step anything moved.
+                        var isHeld = grabTick >= 0 && tick > grabTick && (releaseTick < 0 || tick <= releaseTick);
+                        heldSpeedNow = float.NaN;
+                        var afterRelease = releaseTick >= 0 && tick > releaseTick && tick <= releaseTick + 30;
+                        foreach (var body in bodies)
+                        {
+                            if (!counted.Contains(body.Handle)) continue;
+                            var own = pose[body.Handle];
+                            // Speeds from the poses of two steps, not from the recorded velocities: a body a grip holds
+                            // moves at the grip's pace while its recorded velocity stays near zero.
+                            var hadBefore = previousPose.TryGetValue(body.Handle, out var was0);
+                            previousPose[body.Handle] = (tick, own.P, own.Q);
+                            if (!hadBefore || tick <= was0.Tick) continue;
+                            var stepSeconds = (tick - was0.Tick) / 60f;
+                            var lin = Vector3.Distance(own.P, was0.P) / stepSeconds;
+                            var ang = 2f * MathF.Acos(Math.Clamp(MathF.Abs(Quaternion.Dot(was0.Q, own.Q)), 0f, 1f)) / stepSeconds;
+                            Peak(peakLin, "All", lin);
+                            Peak(peakAng, "All", ang);
+                            foreach (var (key, names) in SpeedGroups)
+                                if (Array.IndexOf(names, body.Name) >= 0) { Peak(peakLin, key, lin); Peak(peakAng, key, ang); }
+                            if (lin > RestLinear || ang > RestAngular) lastMoving = tick;
+                            var holding = held != null && Array.IndexOf(held, body.Name) >= 0;
+                            if (isHeld) { heldLin = MathF.Max(heldLin, lin); heldAng = MathF.Max(heldAng, ang); }
+                            if (holding && isHeld) heldSpeedNow = MathF.Max(float.IsNaN(heldSpeedNow) ? 0f : heldSpeedNow, lin);
+                            if (holding && releaseTick >= 0 && tick == releaseTick + 1) releaseHeld = MathF.Max(float.IsNaN(releaseHeld) ? 0f : releaseHeld, lin);
+                            if (afterRelease)
+                            {
+                                releaseAllAfter = MathF.Max(float.IsNaN(releaseAllAfter) ? 0f : releaseAllAfter, lin);
+                                if (holding) releaseHeldAfter = MathF.Max(float.IsNaN(releaseHeldAfter) ? 0f : releaseHeldAfter, lin);
+                            }
+                            if (body.Parent < 0 || !pose.TryGetValue(bodies[body.Parent].Handle, out var parent)) continue;
+                            var relative = Quaternion.Normalize(Quaternion.Conjugate(parent.Q) * own.Q);
+                            if (previousRelative.TryGetValue(body.Handle, out var was))
+                            {
+                                var jump = 2f * MathF.Acos(Math.Clamp(MathF.Abs(Quaternion.Dot(was, relative)), 0f, 1f)) * 180f / MathF.PI;
+                                if (jump > flipMax) { flipMax = jump; flipBone = body.Name; flipTick = tick; }
+                                if (jump > FlipDegrees) flips++;
+                                if (isHeld) heldFlipMax = MathF.Max(heldFlipMax, jump);
+                            }
+                            previousRelative[body.Handle] = relative;
+                        }
+                    }
                     ticks = Math.Max(ticks, tick);
                     lastTick = tick;
                     if (Array.IndexOf(SampleTicks, tick) >= 0) Measure(bodies, pose, Sample);
@@ -966,6 +1150,7 @@ internal sealed class PhysicsNumbers
         n.scalars["bodies"] = n.Bodies.ToString(Inv);
         n.scalars["energySpikes"] = spikes.ToString(Inv);
         n.scalars["energySpikesLate"] = lateSpikes.ToString(Inv);
+        n.scalars["spikeList"] = string.Join(" ", spikeLog);
         n.scalars["firstSpikeTick"] = firstSpike.ToString(Inv);
         n.scalars["lastSpikeTick"] = lastSpike.ToString(Inv);
         n.scalars["maxEnergy"] = maxEnergy.ToString("R", Inv);
@@ -976,6 +1161,35 @@ internal sealed class PhysicsNumbers
         n.scalars["restTick"] = restTick.ToString(Inv);
         n.scalars["asleepTick"] = asleepTick.ToString(Inv);
         n.scalars["pelvisVelocity"] = string.Join(",", new[] { pelvisVelocity.X, pelvisVelocity.Y, pelvisVelocity.Z }.Select(v => v.ToString("R", Inv)));
+        string F(float value) => float.IsNaN(value) ? "" : value.ToString("F3", Inv);
+        foreach (var key in new[] { "All" }.Concat(SpeedGroups.Select(g => g.Key)))
+        {
+            n.scalars["peakLin" + key] = F(peakLin.GetValueOrDefault(key, float.NaN));
+            n.scalars["peakAng" + key] = F(peakAng.GetValueOrDefault(key, float.NaN));
+        }
+        n.scalars["energySpikesAfter1s"] = spikesAfter1s.ToString(Inv);
+        // The same without the grab's own pull (the half second after it): what a grip set off later.
+        bool Counted((int Tick, float Rise) s) => s.Tick > 60 && !(grabTick >= 0 && s.Tick > grabTick && s.Tick <= grabTick + 30);
+        n.scalars["energySpikesAfter1sNoGrab"] = spikeTicks.Count(Counted).ToString(Inv);
+        // Only the spikes that add a joule or more (a jolt, not the buzz of a light body at rest).
+        n.scalars["energyJumpsAfter1sNoGrab"] = spikeTicks.Count(s => Counted(s) && s.Rise >= 1f).ToString(Inv);
+        n.scalars["flipMax"] = F(flipMax);
+        n.scalars["flipBone"] = flipBone;
+        n.scalars["flipTick"] = flipTick.ToString(Inv);
+        n.scalars["flips"] = flips.ToString(Inv);
+        // Rest: the last fixed step any of the skeleton's own bodies moved (above RestLinear / RestAngular); settled when
+        // nothing moved for the last second of the run.
+        n.scalars["settleSeconds"] = F(lastMoving / 60f);
+        n.scalars["settled"] = ticks - lastMoving >= 60 ? "1" : "0";
+        n.scalars["grabTick"] = grabTick.ToString(Inv);
+        n.scalars["releaseTick"] = releaseTick.ToString(Inv);
+        n.scalars["heldPeakLin"] = grabTick >= 0 ? F(heldLin) : "";
+        n.scalars["heldPeakAng"] = grabTick >= 0 ? F(heldAng) : "";
+        n.scalars["heldFlipMax"] = grabTick >= 0 ? F(heldFlipMax) : "";
+        n.scalars["releaseSpeedHeldBefore"] = F(releaseHeldBefore);
+        n.scalars["releaseSpeedHeld"] = F(releaseHeld);
+        n.scalars["releaseSpeedHeldAfter"] = F(releaseHeldAfter);
+        n.scalars["releaseSpeedAllAfter"] = F(releaseAllAfter);
         return n;
     }
 

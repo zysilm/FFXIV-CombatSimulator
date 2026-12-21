@@ -271,8 +271,8 @@ public partial class Configuration : IPluginConfiguration
     public bool NpcRagdollFineDetail { get; set; } = false;
     // Read by the private module; the ragdoll's gravity is fixed (RagdollTuning.Gravity).
     [JsonIgnore] public float RagdollGravity => RagdollTuning.Gravity;
-    // Directional/asymmetric range-of-motion limits (Tier C). Default off after field testing and no
-    // longer in the UI; the code stays pending in-game validation of the swing-ROM split fix.
+    // Directional/asymmetric range-of-motion limits (Tier C) for every "Death guidance" choice. Off by default and not
+    // in the UI; the choice "Biomechanics" uses them whatever this says.
     public bool RagdollAnatomicalRom { get; set; } = false;
 
     // Dismemberment POC: while the player ragdoll is active, collapse each selected limb's bone
@@ -560,6 +560,7 @@ public partial class Configuration : IPluginConfiguration
         MigrateEnemyTacticsMeleeCap();
         MigrateNpcCollisionConvexHullDefault(); // forces bone capsule once; the mesh migration above only sets its flag
         NormalizeNpcCollisionMode();
+        MigrateRetiredDeathGuidance(); // before the clamp, which would turn the retired number into Limp
         RagdollDeathGuidance = RagdollDeathGuidances.Clamp(RagdollDeathGuidance);
         MigrateRagdollLegModelRebuild();
     }
@@ -782,6 +783,16 @@ public partial class Configuration : IPluginConfiguration
         var enabled = saved is JObject guided && guided.TryGetValue("Enabled", out var token)
                       && token.Type == JTokenType.Boolean && token.Value<bool>();
         RagdollDeathGuidance = RagdollDeathGuidances.FromRetiredKneeBuckleSwitch(enabled);
+    }
+
+    // "Death guidance" value 6 was a draft choice, discarded (2026-12-21); a saved 6 becomes Auto. The number is
+    // not reused, so the other saved choices keep their meaning.
+    private const int RetiredDeathGuidanceDraft = 6;
+
+    private void MigrateRetiredDeathGuidance()
+    {
+        if ((int)RagdollDeathGuidance == RetiredDeathGuidanceDraft)
+            RagdollDeathGuidance = RagdollDeathGuidance.Auto;
     }
 
     private void RemoveRetiredOptions()

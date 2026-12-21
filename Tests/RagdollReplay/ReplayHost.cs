@@ -469,6 +469,7 @@ internal sealed class ReplaySettings : IHostSettingsSource
             {
                 // Recorded only when it is not Standard; absent in every recording from before it existed.
                 if (property.Name == nameof(HostSettings.GroundContactMode)) { settings.GroundContactMode = 0; continue; }
+                if (property.Name == nameof(HostSettings.Biomechanics)) { settings.Biomechanics = false; continue; }
                 throw new ReplayUnsupportedException($"setting {property.Name} is not in the recording");
             }
             property.SetValue(settings, Decode(property.PropertyType, value));

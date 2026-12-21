@@ -287,7 +287,7 @@ internal static class TrajectoryExport
 
     /// <summary>The model pose of partial skeleton 0 in a pose record, following "same as the previous record of
     /// this purpose".</summary>
-    private static byte[]? PartialZero(RagdollRecord pose, int purpose, Dictionary<int, byte[]> last, out bool fresh)
+    internal static byte[]? PartialZero(RagdollRecord pose, int purpose, Dictionary<int, byte[]> last, out bool fresh)
     {
         fresh = false;
         var key = pose.Type == RecordType.PoseOut ? 1000 + purpose : purpose;
