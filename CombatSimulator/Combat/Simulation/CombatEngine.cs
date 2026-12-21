@@ -172,9 +172,13 @@ public partial class CombatEngine : IDisposable, Combat.ICombatLoopEngine, IComb
         settlement = new HitSettlement(new SettlementHost(this), damageCalculator);
     }
 
+    /// <summary>Whether a simulation must not start now; the refusal tells the player why. Null (offline) allows.</summary>
+    public Func<bool>? StartRefused { get; set; }
+
+    /// <summary>Starts a simulation; <see cref="IsActive"/> stays false when it is refused.</summary>
     public void StartSimulation()
     {
-        if (State.IsActive)
+        if (State.IsActive || StartRefused?.Invoke() == true)
             return;
 
         animationController.CapturePlayerCombatVisualState();

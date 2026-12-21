@@ -76,10 +76,13 @@ public partial class MainWindow : IDisposable
     /// The one barrier check before anything that starts the simulation or spawns its actors. Barriers up: true,
     /// go ahead. A barrier down: false, and the "Safety Barrier Down" popup opens: a plain start can still be
     /// confirmed there (<paramref name="start"/> runs on "Start Anyway"); one that spawns simulated actors is
-    /// refused outright.
+    /// refused outright. In a real fight: false, with a chat line and no popup.
     /// </summary>
     private bool PassSafetyBarrier(Action? start, bool spawnsActors)
     {
+        if (SafetyBarriers.RefuseStartInRealFight())
+            return false;
+
         if (SafetyBarriersHealthy)
             return true;
 
@@ -493,7 +496,8 @@ public partial class MainWindow : IDisposable
     private void StartSimulationNow()
     {
         combatEngine.StartSimulation();
-        chatGui.Print("[CombatSim] Combat simulation started.");
+        if (combatEngine.IsActive)
+            chatGui.Print("[CombatSim] Combat simulation started.");
     }
 
     /// <summary>Reboot from a button: stop, then start again behind the same barrier check as Start.</summary>
@@ -507,7 +511,8 @@ public partial class MainWindow : IDisposable
     {
         combatEngine.StopSimulation();
         combatEngine.StartSimulation();
-        chatGui.Print("[CombatSim] Combat simulation rebooted.");
+        if (combatEngine.IsActive)
+            chatGui.Print("[CombatSim] Combat simulation rebooted.");
     }
 
     private void DrawStatusSection()
@@ -2486,42 +2491,35 @@ public partial class MainWindow : IDisposable
 
         DrawPcDismemberSection();
         // The private PC Dismemberment section ends above; its "Timing" is drawn here, as its last row, while
-        // that header is open (the setting is shared with Enemy Dismemberment).
+        // that header is open (the setting is shared with Monster Dismemberment).
         var devUnlocked = false;
         GetDevExperimentalUnlocked(ref devUnlocked);
         if (devUnlocked && ImGui.GetStateStorage().GetInt(ImGui.GetID("PC Dismemberment"), 0) != 0)
             DrawSeparationTimingCombo("pc");
 
-        if (ImGui.CollapsingHeader("Enemy Dismemberment"))
+        if (ImGui.CollapsingHeader("Monster Dismemberment"))
         {
             DrawSeparationTimingCombo("enemy");
             if (ImGui.Button("Reset Defaults##enemy_dismemberment_defaults"))
             {
                 var defaults = new Configuration();
                 config.EnableEnemyDismemberment = defaults.EnableEnemyDismemberment;
-                config.EnemyHumanoidDismembermentCount = defaults.EnemyHumanoidDismembermentCount;
                 config.EnemyMonsterDismembermentBonePercent = defaults.EnemyMonsterDismembermentBonePercent;
                 config.Save();
             }
-            HelpMarker("Restore enemy settings to defaults: off, human limb count 0, monster bone percent 100%.");
+            HelpMarker("Restore these settings to defaults: off, monster bone percent 100%.");
 
             var enemyDismember = config.EnableEnemyDismemberment;
-            if (ImGui.Checkbox("Enable for enemies##enemy_dismemberment_enable", ref enemyDismember))
+            if (ImGui.Checkbox("Enable for monsters##enemy_dismemberment_enable", ref enemyDismember))
             {
                 config.EnableEnemyDismemberment = enemyDismember;
                 config.Save();
             }
-            HelpMarker("Randomly separates visible pieces when an enemy dies (see Timing). Human enemies use a fixed count; non-human enemies use a percentage of eligible skeleton branches.");
+            HelpMarker("Randomly separates visible pieces when a monster dies (see Timing): a percentage of its eligible skeleton branches. " +
+                       "Human enemies are not affected.");
 
             if (config.EnableEnemyDismemberment)
             {
-                var humanCount = Math.Clamp(config.EnemyHumanoidDismembermentCount, 0, DismemberParts.Length);
-                if (ImGui.SliderInt("Human limb count##enemy_dismemberment_human_count", ref humanCount, 0, DismemberParts.Length))
-                {
-                    config.EnemyHumanoidDismembermentCount = humanCount;
-                    config.Save();
-                }
-
                 var monsterPercent = Array.FindIndex(MonsterBonePercents, p => MathF.Abs(p - config.EnemyMonsterDismembermentBonePercent) < 0.01f);
                 if (PresetCombo("Monster bone percent##enemy_dismemberment_monster_percent", MonsterBonePercentLabels, monsterPercent, out var pickedPercent))
                 {
@@ -2544,7 +2542,7 @@ public partial class MainWindow : IDisposable
             config.DismemberTiming = (SeparationTiming)timing;
             config.Save();
         }
-        HelpMarker("When the parts come off, for you (PC Dismemberment) and enemies (Enemy Dismemberment) alike.\n" +
+        HelpMarker("When the parts come off, for you (PC Dismemberment) and monsters (Monster Dismemberment) alike.\n" +
                    "On death: at the moment of death, while the death animation still plays.\n" +
                    "On ragdoll activated: when the body goes limp (Ragdoll tab > Ragdoll Trigger > Ragdoll starts).");
     }

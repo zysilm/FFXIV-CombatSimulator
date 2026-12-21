@@ -36,7 +36,6 @@ internal interface ICorpseModuleSettings
     bool EnableCombatCompanions { get; }
     bool PartyCompanionDeathRagdoll { get; }
     bool EnableEnemyDismemberment { get; }
-    int EnemyHumanoidDismembermentCount { get; }
     float EnemyMonsterDismembermentBonePercent { get; }
     float RagdollActivationDelay { get; }
     int RagdollTriggerMode { get; }

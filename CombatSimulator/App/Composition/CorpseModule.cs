@@ -251,9 +251,8 @@ internal sealed unsafe class CorpseModule : ICorpseQuery
         IReadOnlyList<string> bones = Array.Empty<string>();
         if (config.EnableEnemyDismemberment)
         {
-            bones = dismembermentController.SelectRandomEnemyBones(
+            bones = dismembermentController.SelectMonsterBones(
                 address,
-                config.EnemyHumanoidDismembermentCount,
                 config.EnemyMonsterDismembermentBonePercent);
         }
 

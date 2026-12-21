@@ -697,7 +697,8 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
                     break;
                 }
                 combatEngine.StartSimulation();
-                chatGui.Print("[CombatSim] Combat simulation started.");
+                if (combatEngine.IsActive)
+                    chatGui.Print("[CombatSim] Combat simulation started.");
                 break;
 
             case "stop":
@@ -820,6 +821,7 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             TickDeathMusic(loggedIn);
             if (!loggedIn)
                 return;
+            StopForRealFight();
             TickPrivateCommandBridge();
 
             // Real wall-clock delta for all per-frame simulation. The framework fires
@@ -959,6 +961,22 @@ public sealed unsafe partial class CombatSimulatorPlugin : IDalamudPlugin
             log.Error(ex, "Error in framework update, stopping simulation.");
             combatEngine.StopSimulation();
         }
+    }
+
+    /// <summary>
+    /// A running simulation ends as soon as the player is in a real fight: it swallows the player's actions.
+    /// Judged from the game's state every frame, whatever drives the battle. The same full stop as Fast Combat's
+    /// Stop: the simulation's reset ends the directors, camera shots and ragdolls and puts armour back, and the
+    /// opponents and allies leave. Spectators and world effects are not part of a battle and stay. During an area
+    /// change it waits, since the game is freeing actors then.
+    /// </summary>
+    private void StopForRealFight()
+    {
+        if (!combatEngine.IsActive || !SafetyBarriers.InRealFight || Core.AreaChange.InProgress)
+            return;
+        log.Info("The player is in a real fight: auto-stopping combat simulation.");
+        chatGui.Print("[CombatSim] You are in a real fight. Combat simulation stopped.");
+        mainWindow.StopFastCombat(print: false);
     }
 
     private void OnTerritoryChanged(uint territoryId)

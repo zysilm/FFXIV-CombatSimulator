@@ -210,6 +210,7 @@ internal sealed class CombatModule
     {
         useActionHook = new UseActionHook(gameInterop, combatEngine, log, actionComboSink);
         safetyBarriers = new SafetyBarriers(useActionHook, hardTargetGuard);
+        combatEngine.StartRefused = SafetyBarriers.RefuseStartInRealFight;
         npcSpawner.SpawnAllowed = () => safetyBarriers.AllHealthy;
         companionManager.SpawnAllowed = () => safetyBarriers.AllHealthy;
         fakeActorGuard = new FakeActorGuard(combatEngine, npcSpawner, companionManager, safetyBarriers, log);

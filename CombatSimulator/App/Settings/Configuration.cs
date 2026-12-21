@@ -284,9 +284,8 @@ public partial class Configuration : IPluginConfiguration
     // "rolls away" half). Off = just hide on the body. POC: local player only.
     public bool EnableDismemberRollaway { get; set; } = false;
     public bool EnableEnemyDismemberment { get; set; } = false;
-    public int EnemyHumanoidDismembermentCount { get; set; } = 0;
     public float EnemyMonsterDismembermentBonePercent { get; set; } = 100.0f;
-    // PC Dismemberment and Enemy Dismemberment: "Timing".
+    // PC Dismemberment and Monster Dismemberment: "Timing".
     public SeparationTiming DismemberTiming { get; set; } = SeparationTiming.OnDeath;
 
     // Ragdoll Trigger: "Death guidance" - what the body does when physics takes it over (player, allies and
@@ -551,12 +550,12 @@ public partial class Configuration : IPluginConfiguration
         MigrateDuelDeathShot(); // reads retired keys, so before they are purged
         MigrateArmorDetachmentGarmentHolds(); // reads a retired key, so before they are purged
         MigrateEnemyControlOnDeathNumber(); // reads a retired key, so before they are purged
+        MigrateEnemyDismembermentDefaults(); // reads a retired key, so before they are purged
         RemoveRetiredOptions();
         MigrateSplitVfxToggles();
         MigrateActionGuardDefaultButton();
         MigrateActionBasicAttackDefaultButton();
         MigrateActionAttackShapeDefaults();
-        MigrateEnemyDismembermentDefaults();
         MigrateNpcCollisionMeshDefault();
         MigrateEnemyTacticsMeleeCap();
         MigrateNpcCollisionConvexHullDefault(); // forces bone capsule once; the mesh migration above only sets its flag
@@ -594,6 +593,8 @@ public partial class Configuration : IPluginConfiguration
         "KoStripClothHoldPreset",
         // Armor Detachment's "Pull", removed (2026-12-15): always the Normal strength.
         "KoStripHangPull",
+        // Human enemies are not dismembered (MigrateEnemyDismembermentDefaults).
+        "EnemyHumanoidDismembermentCount",
         // Enemy Control's "On death" as one number, briefly in a development build (MigrateEnemyControlOnDeathNumber), 2026-12-13.
         "EnemyControlOnDeath",
         // A development build's per-hit slot list and its HP lines, replaced by Armor Detachment: Activate by HP
@@ -973,11 +974,12 @@ public partial class Configuration : IPluginConfiguration
             return;
 
         if (!EnableEnemyDismemberment &&
-            EnemyHumanoidDismembermentCount == 3 &&
+            PrivateConfigFields != null &&
+            PrivateConfigFields.TryGetValue("EnemyHumanoidDismembermentCount", out var humanCount) &&
+            humanCount.Type == JTokenType.Integer && humanCount.Value<int>() == 3 &&
             MathF.Abs(EnemyMonsterDismembermentBonePercent - 50.0f) < 0.001f)
         {
             EnableEnemyDismemberment = true;
-            EnemyHumanoidDismembermentCount = 0;
             EnemyMonsterDismembermentBonePercent = 100.0f;
         }
 

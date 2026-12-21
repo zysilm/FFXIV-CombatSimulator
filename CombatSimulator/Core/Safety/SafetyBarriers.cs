@@ -3,6 +3,9 @@
 // file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 
+using CombatSimulator.Core;
+using Dalamud.Game.ClientState.Conditions;
+
 namespace CombatSimulator.Safety;
 
 /// <summary>
@@ -40,4 +43,22 @@ public sealed class SafetyBarriers
         : !UseActionLocationHealthy ? "UseActionLocation interceptor"
         : !HardTargetGuardHealthy ? "Hard-target guard"
         : null;
+
+    /// <summary>
+    /// The player is in a real fight (the game's own condition). A simulation swallows the player's actions, so
+    /// none is started then, and a running one is stopped.
+    /// </summary>
+    public static bool InRealFight => Services.Condition[ConditionFlag.InCombat];
+
+    /// <summary>
+    /// True, with one chat line saying so, when a simulation may not start because of a real fight. Asked by the
+    /// engine on every start, and by the main window before the work that surrounds one.
+    /// </summary>
+    public static bool RefuseStartInRealFight()
+    {
+        if (!InRealFight)
+            return false;
+        Services.ChatGui.PrintError("[CombatSim] You are in a real fight. Combat simulation not started.");
+        return true;
+    }
 }

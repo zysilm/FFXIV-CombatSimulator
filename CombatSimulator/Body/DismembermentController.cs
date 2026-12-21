@@ -596,24 +596,19 @@ public unsafe partial class DismembermentController : IDisposable
         return picked;
     }
 
-    public IReadOnlyList<string> SelectRandomEnemyBones(nint sourceAddress, int humanoidCount, float genericPercent)
+    /// <summary>
+    /// The bones a dead enemy loses: <paramref name="bonePercent"/> of the generic candidates of its skeleton,
+    /// whatever its shape. None for an enemy that renders a human model, or whose draw object cannot be read.
+    /// </summary>
+    public IReadOnlyList<string> SelectMonsterBones(nint sourceAddress, float bonePercent)
     {
+        if (!RendersNonHumanModel(sourceAddress)) return Array.Empty<string>();
         var skelN = boneService.TryGetSkeleton(sourceAddress);
         if (skelN == null) return Array.Empty<string>();
         var skel = skelN.Value;
 
-        if (IsHumanoidSkeleton(skel))
-        {
-            var candidates = new List<string>();
-            foreach (var bone in HumanoidEnemyBones)
-                if (boneService.ResolveBoneIndex(skel, bone) >= 0)
-                    candidates.Add(bone);
-
-            return PickRandom(candidates, Math.Clamp(humanoidCount, 0, candidates.Count));
-        }
-
         var genericCandidates = BuildGenericEnemyCandidates(skel);
-        var percent = Math.Clamp(genericPercent, 0f, 100f);
+        var percent = Math.Clamp(bonePercent, 0f, 100f);
         var count = (int)Math.Round(genericCandidates.Count * (percent / 100f), MidpointRounding.AwayFromZero);
         return PickRandomNonOverlapping(skel, genericCandidates, Math.Clamp(count, 0, genericCandidates.Count));
     }
@@ -903,6 +898,17 @@ public unsafe partial class DismembermentController : IDisposable
         if (boneService.TryGetSkeleton(p.SourceAddress) is { } skel)
             CaptureSourceSkeletonFingerprint(p, skel);
         p.IdentityCaptured = true;
+    }
+
+    // Decided by the rendered model: humanoid monsters and quadrupeds carry the human signature bones, and a dead
+    // monster can report ModelCharaId 0. False while there is no character draw object to read.
+    private static bool RendersNonHumanModel(nint address)
+    {
+        if (address == nint.Zero) return false;
+        var draw = ((GameObject*)address)->DrawObject;
+        return draw != null &&
+               draw->Object.GetObjectType() == FFXIVClientStructs.FFXIV.Client.Graphics.Scene.ObjectType.CharacterBase &&
+               ((CharacterBase*)draw)->GetModelType() != CharacterBase.ModelType.Human;
     }
 
     private static RenderedHumanAppearance? CaptureRenderedHuman(CharacterBase* draw)
