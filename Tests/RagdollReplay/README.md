@@ -220,7 +220,7 @@ predictor of one particular death.
 
 ### Biomechanics acceptance (`biomech.sh`, `--summarize`, `byte-identity.sh`)
 
-The "what if" runs that compare the death guidance choice "Biomechanics" with the reference, "Auto" (the plugin's default guidance), in one command (Git Bash; it
+The "what if" runs that compare the death guidance choice "Biomechanics" with the reference, "Auto" (the library's profile behind the choice "Fast", called Auto before 3.1.3.0; the plugin's default guidance is Biomechanics), in one command (Git Bash; it
 needs a built tool folder, see Run above, and the recordings in the game's `ragdoll-rec` folder):
 
 ```
@@ -297,7 +297,8 @@ without the hold (the baseline). Exit code 0 when every check passed.
 
 No recording (`ConfigMigrationCheck.cs`). It reads the plugin's real `Configuration` the way Dalamud does, runs
 `Initialize` (nothing is saved) and checks: the retired `GuidedCollapse` object becomes `RagdollDeathGuidance` (on =
-Knee buckle, off = Limp) and is purged; a saved choice survives; a saved 6 (a discarded draft choice) becomes Auto; "Reset All to Defaults" gives Limp; each choice
+Knee buckle, off = Limp, which the one-time move below then turns into Biomechanics) and is purged; a saved choice survives; a saved 6 (a discarded draft choice) becomes Fast (the choice called Auto before 3.1.3.0); a new install gets Biomechanics, and
+3.1.3.0's one-time move turns a saved Limp or Fast into Biomechanics while a Limp or Fast picked afterwards stays; "Reset All to Defaults" gives Biomechanics; each choice
 reaches the library as its `RagdollTensionProfile`, with `GuidedCollapseOptions.Enabled` always off and Biomechanics and the
 anatomical range of motion on for Biomechanics only; Biomechanics holds the pose of a creature; exact ground and weapon
 body-mesh collision are off for a new install and after the reset while a saved "on" is kept; the NPC collision shape

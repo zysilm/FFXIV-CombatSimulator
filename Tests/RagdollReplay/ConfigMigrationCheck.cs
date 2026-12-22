@@ -28,6 +28,8 @@ internal static class ConfigMigrationCheck
 
     // An existing install: its one-time ragdoll page reset (MigrateRagdollLegModelRebuild) has already run.
     private const string Head = "{ \"$type\": \"CombatSimulator.Configuration, CombatSimulator\", \"Version\": 1, \"RagdollLegModelRebuildMigrated20260816\": true";
+    // The same install after 3.1.3.0's one-time move of a saved Fast (Auto) to Biomechanics.
+    private const string After313 = Head + ", \"DeathGuidanceBiomechanicsMigrated20261222\": true";
     private const string OldObject = "\"GuidedCollapse\": { \"$type\": \"CombatSimulator.GuidedCollapseSettings, CombatSimulator\", \"Enabled\": ";
 
     public static int Run(string[] args)
@@ -48,17 +50,42 @@ internal static class ConfigMigrationCheck
         Check("read again: still Knee buckle", Load(resaved).RagdollDeathGuidance == RagdollDeathGuidance.KneeBuckle);
 
         var off = Load(Head + ", " + OldObject + "false } }");
-        Check("saved Knee buckle on death = off -> Limp", off.RagdollDeathGuidance == RagdollDeathGuidance.Limp, off.RagdollDeathGuidance.ToString());
-        Check("an old object without the switch -> Limp",
-            Load(Head + ", \"GuidedCollapse\": { } }").RagdollDeathGuidance == RagdollDeathGuidance.Limp);
-        Check("a new install -> Limp", Load("{ \"$type\": \"CombatSimulator.Configuration, CombatSimulator\" }").RagdollDeathGuidance == RagdollDeathGuidance.Limp);
-        Check("a saved choice is kept (Auto)", Load(Head + ", \"RagdollDeathGuidance\": 5 }").RagdollDeathGuidance == RagdollDeathGuidance.Auto);
-        Check("a saved choice is kept (Hold the legs)", Load(Head + ", \"RagdollDeathGuidance\": 2 }").RagdollDeathGuidance == RagdollDeathGuidance.HoldLegs);
-        Check("a number that is no choice -> Limp", Load(Head + ", \"RagdollDeathGuidance\": 99 }").RagdollDeathGuidance == RagdollDeathGuidance.Limp);
+        // Off is Limp, which 3.1.3.0's one-time move (these old configurations have not had it) turns into Biomechanics.
+        Check("saved Knee buckle on death = off -> Limp -> Biomechanics", off.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics, off.RagdollDeathGuidance.ToString());
+        Check("an old object without the switch -> Limp -> Biomechanics",
+            Load(Head + ", \"GuidedCollapse\": { } }").RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics);
+        var offAfter = Load(After313 + ", " + OldObject + "false } }");
+        Check("saved Knee buckle on death = off, after 3.1.3.0 -> Limp", offAfter.RagdollDeathGuidance == RagdollDeathGuidance.Limp, offAfter.RagdollDeathGuidance.ToString());
+        var newInstall = Load("{ \"$type\": \"CombatSimulator.Configuration, CombatSimulator\" }");
+        Check("a new install -> Biomechanics", newInstall.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics, newInstall.RagdollDeathGuidance.ToString());
+        Check("a new install records the 3.1.3.0 move as done", newInstall.DeathGuidanceBiomechanicsMigrated20261222);
+        Check("Fast is still saved as 5", (int)RagdollDeathGuidance.Fast == 5);
+        // 3.1.3.0's one-time move: a saved Limp or Fast (Auto) becomes Biomechanics; picked again afterwards, it stays.
+        foreach (var moved in new[] { RagdollDeathGuidance.Fast, RagdollDeathGuidance.Limp })
+        {
+            var old = Load(Head + $", \"RagdollDeathGuidance\": {(int)moved} }}");
+            Check($"saved {moved} before 3.1.3.0 -> Biomechanics, once", old.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics
+                && old.DeathGuidanceBiomechanicsMigrated20261222, old.RagdollDeathGuidance.ToString());
+            old.RagdollDeathGuidance = moved;
+            var picked = Load(JsonConvert.SerializeObject(old, Formatting.Indented, DalamudSettings));
+            Check($"{moved} picked after the move, saved and read again -> stays {moved}", picked.RagdollDeathGuidance == moved, picked.RagdollDeathGuidance.ToString());
+            var after = Load(After313 + $", \"RagdollDeathGuidance\": {(int)moved} }}").RagdollDeathGuidance;
+            Check($"saved {moved} after 3.1.3.0 -> stays {moved}", after == moved, after.ToString());
+        }
+        foreach (var keep in new[] { RagdollDeathGuidance.KneeBuckle, RagdollDeathGuidance.HoldLegs,
+                     RagdollDeathGuidance.HoldPose, RagdollDeathGuidance.SlowSlump, RagdollDeathGuidance.Biomechanics })
+        {
+            var before = Load(Head + $", \"RagdollDeathGuidance\": {(int)keep} }}").RagdollDeathGuidance;
+            var after = Load(After313 + $", \"RagdollDeathGuidance\": {(int)keep} }}").RagdollDeathGuidance;
+            Check($"a saved choice is kept ({keep}), before and after the 3.1.3.0 move", before == keep && after == keep, $"{before}, {after}");
+        }
+        Check("a number that is no choice -> Limp", Load(After313 + ", \"RagdollDeathGuidance\": 99 }").RagdollDeathGuidance == RagdollDeathGuidance.Limp);
+        Check("a number that is no choice, before 3.1.3.0 -> Limp -> Biomechanics", Load(Head + ", \"RagdollDeathGuidance\": 99 }").RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics);
 
-        var reset = Load(Head + ", \"RagdollDeathGuidance\": 5 }");
+        var reset = Load(After313 + ", \"RagdollDeathGuidance\": 5 }");
         reset.ResetRagdollPageDefaults();
-        Check("Reset All to Defaults (Ragdoll tab) -> Limp", reset.RagdollDeathGuidance == RagdollDeathGuidance.Limp);
+        Check("Reset All to Defaults (Ragdoll tab) -> Biomechanics", reset.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics);
+        Check("Reset All to Defaults keeps the 3.1.3.0 move done", reset.DeathGuidanceBiomechanicsMigrated20261222);
 
         // What the library is handed: the profile, its own knee-buckle switch always off, and
         // the biomechanics switch and the anatomical ranges with the choice Biomechanics only.
@@ -66,10 +93,11 @@ internal static class ConfigMigrationCheck
         {
             (RagdollDeathGuidance.Limp, RagdollTensionProfile.None), (RagdollDeathGuidance.KneeBuckle, RagdollTensionProfile.KneeBuckle),
             (RagdollDeathGuidance.HoldLegs, RagdollTensionProfile.HoldLegs), (RagdollDeathGuidance.HoldPose, RagdollTensionProfile.HoldPose),
-            (RagdollDeathGuidance.SlowSlump, RagdollTensionProfile.SlowSlump), (RagdollDeathGuidance.Auto, RagdollTensionProfile.Auto),
+            (RagdollDeathGuidance.SlowSlump, RagdollTensionProfile.SlowSlump), (RagdollDeathGuidance.Fast, RagdollTensionProfile.Auto),
             (RagdollDeathGuidance.Biomechanics, RagdollTensionProfile.None),
         };
         var config = Load(Head + " }");
+        config.RagdollDeathGuidance = RagdollDeathGuidance.Limp; // the loop below starts from Limp
         var source = new ConfigRagdollSettings(config);
         var host = new HostSettings();
         source.Refresh(host);
@@ -100,8 +128,10 @@ internal static class ConfigMigrationCheck
         source.Refresh(host);
         Check("the hidden RagdollAnatomicalRom still works under another choice", host.RagdollAnatomicalRom && !host.GuidedCollapse.Enabled);
         Check("a saved choice is kept (Biomechanics)", Load(Head + ", \"RagdollDeathGuidance\": 7 }").RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics);
-        var draft = Load(Head + ", \"RagdollDeathGuidance\": 6 }");
-        Check("the discarded draft choice (saved 6) -> Auto", draft.RagdollDeathGuidance == RagdollDeathGuidance.Auto, draft.RagdollDeathGuidance.ToString());
+        var draft = Load(After313 + ", \"RagdollDeathGuidance\": 6 }");
+        Check("the discarded draft choice (saved 6) -> Fast", draft.RagdollDeathGuidance == RagdollDeathGuidance.Fast, draft.RagdollDeathGuidance.ToString());
+        var oldDraft = Load(Head + ", \"RagdollDeathGuidance\": 6 }");
+        Check("the discarded draft choice (saved 6) before 3.1.3.0 -> Biomechanics", oldDraft.RagdollDeathGuidance == RagdollDeathGuidance.Biomechanics, oldDraft.RagdollDeathGuidance.ToString());
         Check("6 is no choice any more", !Enum.IsDefined((RagdollDeathGuidance)6) && (int)RagdollDeathGuidance.Biomechanics == 7);
         Check("the dropdown lists every choice once",
             RagdollDeathGuidances.DropdownOrder.Length == expected.Length && RagdollDeathGuidances.DropdownLabels.Length == expected.Length

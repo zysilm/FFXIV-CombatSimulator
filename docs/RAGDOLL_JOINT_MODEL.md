@@ -14,7 +14,7 @@ given hinge frames from the reference pose, and a heavier clavicle) and `88a937c
 A ragdoll takes over a body in whatever pose the death animation left it: standing, mid-fall, or already lying.
 Two things used to be built from that moment's pose or from the world:
 
-- With the anatomical range of motion **off** (the default), every ball joint's cone and twist range is centred
+- With the anatomical range of motion **off** (every "Death guidance" choice but the default, "Biomechanics"), every ball joint's cone and twist range is centred
   on the hand-off pose. A shoulder handed over raised 100 degrees may then swing a further 77 degrees (its
   cone) in any direction, including straight through its real limit.
 - With it **on**, the limits were anatomical, but their directions came from the character's facing yaw and from
@@ -274,11 +274,9 @@ after; swung, elbows that stayed at 8 degrees or less 13 / 23 before, 13 / 34 af
 
 ## 4. Status and what is open
 
-- **The option stays off by default.** The numbers above are mixed, and in the game an earlier version of
-  this option looked wrong (knees folding forward, bending too far). These metrics have not predicted looks well
-  before, so it needs an in-game look first. Players reach it by choosing "Biomechanics" under
-  Ragdoll tab > Ragdoll Trigger > "Death guidance", which turns it on for humanoid bodies;
-  `RagdollAnatomicalRom` in the plugin configuration turns it on under every other choice.
+- **The option is on by default.** "Biomechanics", the default under Ragdoll tab > Ragdoll Trigger >
+  "Death guidance", turns it on for humanoid bodies; the other choices leave it off, and `RagdollAnatomicalRom`
+  in the plugin configuration turns it on under them too.
 - The elbow's passive rest servo is gone and its axis comes from the hand-off bend plane (both since library
   0.1.0-beta.8); the knee's servo stays. What to look for in the game: a carried body's forearms swing and straighten,
   also when the forearm is pronated; a lying body's elbows keep the bend they fell with.

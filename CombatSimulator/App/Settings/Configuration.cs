@@ -35,6 +35,7 @@ public partial class Configuration : IPluginConfiguration
     public bool RagdollLegModelRebuildMigrated20260816 { get; set; } = false;
     public bool EnemyTacticsMeleeCapMigrated20261102 { get; set; } = false;
     public bool ArmorDetachmentGarmentHoldsMigrated20261207 { get; set; } = false;
+    public bool DeathGuidanceBiomechanicsMigrated20261222 { get; set; } = false;
 
     // General
     public bool ShowMainWindow { get; set; } = false;
@@ -290,8 +291,9 @@ public partial class Configuration : IPluginConfiguration
 
     // Ragdoll Trigger: "Death guidance" - what the body does when physics takes it over (player, allies and
     // enemies alike). Replaced the GuidedCollapse object and its one switch,
-    // "Knee buckle on death" (2026-11-22, MigrateRagdollDeathGuidance).
-    public RagdollDeathGuidance RagdollDeathGuidance { get; set; } = RagdollDeathGuidance.Limp;
+    // "Knee buckle on death" (2026-11-22, MigrateRagdollDeathGuidance). Biomechanics by default since 3.1.3.0
+    // (MigrateDeathGuidanceBiomechanicsDefault).
+    public RagdollDeathGuidance RagdollDeathGuidance { get; set; } = RagdollDeathGuidance.Biomechanics;
     // Weapon drop physics — runs as part of ragdoll; weapon detaches and falls on death
     public bool WeaponDropMeshCollision { get; set; } = false;
     public bool HidePlayerLeftWeapon { get; set; }
@@ -562,6 +564,7 @@ public partial class Configuration : IPluginConfiguration
         NormalizeNpcCollisionMode();
         MigrateRetiredDeathGuidance(); // before the clamp, which would turn the retired number into Limp
         RagdollDeathGuidance = RagdollDeathGuidances.Clamp(RagdollDeathGuidance);
+        MigrateDeathGuidanceBiomechanicsDefault(); // after both lines above: a saved 6 is Fast and a stray number Limp by then
         MigrateRagdollLegModelRebuild();
     }
 
@@ -785,14 +788,26 @@ public partial class Configuration : IPluginConfiguration
         RagdollDeathGuidance = RagdollDeathGuidances.FromRetiredKneeBuckleSwitch(enabled);
     }
 
-    // "Death guidance" value 6 was a draft choice, discarded (2026-12-21); a saved 6 becomes Auto. The number is
+    // "Death guidance" value 6 was a draft choice, discarded (2026-12-21); a saved 6 becomes Fast. The number is
     // not reused, so the other saved choices keep their meaning.
     private const int RetiredDeathGuidanceDraft = 6;
 
     private void MigrateRetiredDeathGuidance()
     {
         if ((int)RagdollDeathGuidance == RetiredDeathGuidanceDraft)
-            RagdollDeathGuidance = RagdollDeathGuidance.Auto;
+            RagdollDeathGuidance = RagdollDeathGuidance.Fast;
+    }
+
+    // 3.1.3.0 made Biomechanics the default "Death guidance" and renamed Auto to Fast. One-time: a saved Limp or Fast
+    // (Auto) becomes Biomechanics, every other choice stays; a Limp or Fast picked afterwards is kept.
+    private void MigrateDeathGuidanceBiomechanicsDefault()
+    {
+        if (DeathGuidanceBiomechanicsMigrated20261222)
+            return;
+        if (RagdollDeathGuidance is RagdollDeathGuidance.Fast or RagdollDeathGuidance.Limp)
+            RagdollDeathGuidance = RagdollDeathGuidance.Biomechanics;
+        DeathGuidanceBiomechanicsMigrated20261222 = true;
+        Save();
     }
 
     private void RemoveRetiredOptions()

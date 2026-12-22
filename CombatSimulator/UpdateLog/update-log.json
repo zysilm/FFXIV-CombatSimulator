@@ -1,5 +1,16 @@
 [
   {
+    "version": "3.1.3.0",
+    "date": "2026-12-22",
+    "title": "Combat Simulator 3.1.3.0",
+    "changes": [
+      "AdvancedRagdoll updated to 1.0.0-rc.1; the death physics Biomechanics is now the default. Switch back to the faster Fast mode under Ragdoll > Ragdoll Trigger > Death guidance.",
+      "Death Cam: Follow camera improved.",
+      "Gear drop: an empty slot is no longer treated as a worn piece.",
+      "More robust code."
+    ]
+  },
+  {
     "version": "3.1.2.1",
     "date": "2026-12-19",
     "title": "Combat Simulator 3.1.2.1",

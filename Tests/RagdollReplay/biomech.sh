@@ -8,7 +8,7 @@
 #
 # <tool folder>: a built RagdollReplay (RagdollReplay.dll and the plugin and library DLLs beside it).
 # The tuning set is run unless --held-out is given (the held-out set is for the acceptance run only).
-# The first profile is the reference of every comparison (Auto, the plugin's default guidance), the second the
+# The first profile is the reference of every comparison (Auto: the library's profile behind the choice Fast, the former Auto; the plugin's default guidance is Biomechanics), the second the
 # candidate; --extra runs a third one (another profile or a --label variant) shown beside them in the tables only.
 # --quick: the grips at 100 % only and no 60 % start. Each process runs one choice at one start point over the whole
 # set (about a minute and a half for the tuning set). The summary goes to <out>/summary-<set>.md.
