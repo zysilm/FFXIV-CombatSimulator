@@ -176,7 +176,7 @@ public unsafe class KoStripController : IDisposable
     // The physical pieces a slot drops as, from what its rendered model covers (GearCoverage), not from the
     // slot: a necklace model that is really a top with a skirt drops as a top. Gloves and boots (a pair in one
     // model) produce TWO clones; HiddenOppositeRootBone identifies only the other arm/leg subtree to hide, so
-    // the visible side keeps its complete bind pose. Clothing hides baked-in skin materials.
+    // the visible side keeps its complete bind pose.
     private static GearDropSpec[] PiecesFor(GearCoverage.Result coverage)
     {
         var sides = GearCoverage.PairedSides(coverage.Kind);
@@ -338,7 +338,8 @@ public unsafe class KoStripController : IDisposable
                 accepted = true;
                 continue;
             }
-            if (other && !dismemberment.HasEquipmentInSlot(characterAddress, slot.ModelSlot)) continue;
+            // An empty slot still draws the body's own underwear: that never comes off.
+            if (!dismemberment.HasEquipmentInSlot(characterAddress, slot.ModelSlot)) continue;
             accepted |= PrepareSlot(characterAddress, objectIndex, slot, glamState, other);
         }
 
@@ -524,6 +525,12 @@ public unsafe class KoStripController : IDisposable
             EntityId = ((GameObject*)characterAddress)->EntityId, GlamourState = glamourBase64,
         };
         var coverage = dismemberment.ClassifyGear(characterAddress, slot.ModelSlot);
+        if (coverage.NothingToDetach)
+        {
+            // An item that shows only the body: no piece, no change of the slot, and not a failure. Asked again next time.
+            log.Info($"KoStrip: slot {slot.ApiSlot} shows only skin; nothing to detach");
+            return false;
+        }
         var drops = PiecesFor(coverage);
         if (other)
         {
@@ -534,8 +541,7 @@ public unsafe class KoStripController : IDisposable
         foreach (var drop in drops)
         {
             var operation = dismemberment.SpawnGearDrop(characterAddress, drop.Bone, slot.ModelSlot, drop.Kind,
-                glamourBase64, hideSkin: GearCoverage.IsClothing(drop.Kind),
-                hiddenOppositeRootBone: drop.HiddenOppositeRootBone, slideOff: slideOff);
+                glamourBase64, hiddenOppositeRootBone: drop.HiddenOppositeRootBone, slideOff: slideOff);
             if (operation == null)
             {
                 foreach (var piece in preparation.Pieces) piece.Cancel();

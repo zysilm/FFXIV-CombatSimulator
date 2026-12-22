@@ -57,6 +57,10 @@ unsafe class Program
             NativeMemory.Free(otherDraw->Models); NativeMemory.Free(otherDraw); NativeMemory.Free(Other);
         }
     }
+    static void AllSlots(Configuration config)
+        => config.KoStripHead = config.KoStripBody = config.KoStripHands = config.KoStripLegs = config.KoStripFeet =
+            config.KoStripEars = config.KoStripNeck = config.KoStripWrists = config.KoStripRFinger = config.KoStripLFinger = true;
+
     static void Main(string[] args)
     {
         if (args.Length > 0 && args[0] == "cloth-body") { foreach (var path in args.Skip(1)) Seams.BodyModel(path); return; }
@@ -65,11 +69,14 @@ unsafe class Program
         if (args.Length > 0 && args[0] == "cloth") { foreach (var file in args.Skip(1)) Seams.Cloth(file); return; }
         if (args.Length > 0 && args[0] == "coverage") { Seams.CoverageFiles(args.Skip(1)); return; }
         if (args.Length > 1 && args[0] == "coverage-scan") { foreach (var race in args.Skip(1)) Seams.CoverageScan(race); return; }
+        if (args.Length > 0 && args[0] == "skin-scan") { Seams.SkinScan(args.Skip(1)); return; }
         if (args.Length > 0 && args[0] == "cloth-pieces") { Seams.ClothPieces(args.Skip(1).ToArray()); return; }
         if (args.Length > 2 && args[0] == "extract") { Seams.Extract(args[1], args.Skip(2)); return; }
         var tests = new (string, Action)[]
         {
             ("dropped gear is classified by the bones it covers, not by its slot", Seams.CoverageRules),
+            ("skin materials are told from an item's own by their path", Seams.SkinMaterials),
+            ("a model showing only skin has nothing to detach, an unreadable one keeps the fallback", Seams.SkinOnlyModels),
             ("body skinning and final seam contact", Seams.BodyContact),
             ("torn panels sag, stay attached and settle on contact", Seams.TornCloth),
             ("each tear width opens the cloth wider and finishes, Normal as before", Seams.TearWidths),
@@ -134,7 +141,7 @@ unsafe class Program
                 Check(f.Glamour.Removes == 0 && f.Drops.Calls == 12, "unexpected immediate removal or clone count");
                 for (int i = 0; i < 10; i++)
                     Check(f.Drops.Spawns.Count(s => s.Slot == i) == (i is 2 or 4 ? 2 : 1), "wrong piece count");
-                // Ordinary items take the path their slot always had (same kind, bone, skin hiding, sides).
+                // Ordinary items take the path their slot always had (same kind, bone, sides).
                 var expected = new (int Slot, GearKind Kind, string Bone, string? Hidden)[]
                 {
                     (0, GearKind.Hat, "j_kao", null), (1, GearKind.Top, "j_kosi", null), (3, GearKind.Lower, "j_asi_b_l", null),
@@ -144,7 +151,7 @@ unsafe class Program
                     (7, GearKind.Bracelets, "j_te_l", null), (8, GearKind.Ring, "j_te_r", null), (9, GearKind.Ring, "j_te_l", null),
                 };
                 foreach (var (slot, kind, bone, hidden) in expected)
-                    Check(f.Drops.SpawnKinds.Contains((slot, kind, GearCoverage.IsClothing(kind), hidden)) &&
+                    Check(f.Drops.SpawnKinds.Contains((slot, kind, hidden)) &&
                           f.Drops.Spawns.Contains((slot, bone)), $"slot {slot} not dropped as {kind} from {bone}");
             }),
             ("a necklace model that covers the torso and a skirt drops as a top", () => {
@@ -152,7 +159,7 @@ unsafe class Program
                 f.Drops.Covers[6] = new() { ["j_kosi"] = 28, ["j_sebo_b"] = 17, ["j_sebo_c"] = 4, ["j_sk_f_a_l"] = 8,
                     ["j_sk_f_a_r"] = 8, ["j_sk_b_a_l"] = 7, ["j_sk_b_a_r"] = 7, ["j_asi_a_l"] = 3, ["j_asi_a_r"] = 3 };
                 f.Controller.StripNow(f.Address);
-                Check(f.Drops.SpawnKinds.SequenceEqual(new[] { (6, GearKind.Top, true, (string?)null) }) &&
+                Check(f.Drops.SpawnKinds.SequenceEqual(new[] { (6, GearKind.Top, (string?)null) }) &&
                       f.Drops.Spawns.SequenceEqual(new[] { (6, "j_kosi") }), "torso-skinned necklace not dropped as a top");
                 Check(f.Log.Lines.Exists(l => l.Contains("as Top")), "no log of the kind");
             }),
@@ -160,8 +167,100 @@ unsafe class Program
                 using var f = new Fixture(); f.Config.KoStripBody = false; f.Config.KoStripRFinger = true;
                 f.Drops.Covers[8] = f.Drops.Covers[2];
                 f.Controller.StripNow(f.Address);
-                Check(f.Drops.SpawnKinds.Count == 2 && f.Drops.SpawnKinds.All(s => s.Slot == 8 && s.Kind == GearKind.Hands && s.HideSkin),
+                Check(f.Drops.SpawnKinds.Count == 2 && f.Drops.SpawnKinds.All(s => s.Slot == 8 && s.Kind == GearKind.Hands),
                       "glove model in an accessory slot not split into two cloth pieces");
+            }),
+            // An empty slot draws the body's own underwear (model 0, or 9903 on NPCs): it never comes off.
+            ("underwear never comes off the player, on a knockout or on Detach Now", () => {
+                foreach (ushort id in new ushort[] { 0, 9903 })
+                {
+                    using var f = new Fixture(); AllSlots(f.Config);
+                    for (var slot = 0; slot < 10; slot++) f.Drops.ModelIds[slot] = id;
+                    f.Controller.StripNow(f.Address); f.Controller.StripOnKo(f.Address); f.Commit();
+                    Check(f.Drops.Calls == 0 && f.Glamour.Removes == 0 && f.Drops.Writes.Count == 0 && !f.Controller.HasWork, $"model {id} came off");
+                    Check(f.Log.Warnings == 0, "warned about an empty slot");
+                    // Dressed again: the same knockout trigger works.
+                    f.Drops.ModelIds.Clear();
+                    f.Controller.StripOnKo(f.Address); f.Commit();
+                    Check(f.Drops.Calls == 12 && f.Glamour.Removes == 10, "not detached after dressing");
+                }
+            }),
+            ("underwear never comes off at an HP line, on ragdoll activated, or off allies and enemies", () => {
+                foreach (ushort id in new ushort[] { 0, 9903 })
+                {
+                    using var f = new Fixture(); f.Config.KoStripLegs = f.Config.KoStripAllies = f.Config.KoStripEnemies = true;
+                    f.Drops.ModelIds[1] = f.Drops.ModelIds[3] = id;
+                    Check(!f.Controller.SlideOffSlot(f.Address, 1) && !f.Controller.SlideOffSlot(f.Address, 3), "an HP line took underwear");
+                    f.Controller.StripOtherOnKo(f.OtherAddress, ally: true); f.Controller.Forget(f.OtherAddress);
+                    f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
+                    f.Config.KoStripTrigger = ArmorDetachmentTrigger.OnRagdollActivated;
+                    f.Controller.RagdollPhysicsStarted = _ => true;
+                    f.Controller.StripOnKo(f.Address); f.Controller.Tick(.1f);
+                    Check(f.Drops.Calls == 0 && f.Drops.RetireRequests == 0 && f.Drops.Writes.Count == 0 && f.Glamour.Removes == 0 && f.Log.Warnings == 0,
+                        $"model {id} came off");
+                }
+            }),
+            ("empty slots are skipped without a warning, worn ones come off", () => {
+                using var f = new Fixture(); AllSlots(f.Config);
+                foreach (var slot in new[] { 0, 3, 5, 6, 7, 8, 9 }) f.Drops.ModelIds[slot] = 0;
+                f.Controller.StripNow(f.Address); f.Commit();
+                Check(f.Drops.Spawns.Select(s => s.Slot).Distinct().Order().SequenceEqual([1, 2, 4]) && f.Glamour.Removes == 3 && f.Log.Warnings == 0, "wrong slots");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 3, "wrong slots put back");
+            }),
+            ("a knockout after the HP lines took everything is still settled once, and again after the reset", () => {
+                using var f = new Fixture(); f.Controller.SlideOffSlot(f.Address, 1); f.Commit();
+                f.Drops.ModelIds[1] = 0; // what the actor draws once the item is off
+                f.Controller.StripOnKo(f.Address); f.Controller.StripNow(f.Address); f.Commit();
+                Check(f.Drops.Calls == 1 && f.Glamour.Removes == 1, "the underwear left by the first detachment came off");
+                f.Controller.Reset(restoreOutfits: true); f.Drops.ModelIds.Clear();
+                Check(f.Glamour.Restores.Count == 1 && f.Glamour.Worn["Body"].Item == 2002, "outfit not put back");
+                f.Controller.StripOnKo(f.Address);
+                Check(f.Drops.Calls == 2, "not detached in the next fight");
+            }),
+            // An item that shows only the body (an invisible outfit): nothing to detach either.
+            ("a bare slot drops nothing, changes nothing and is no failure", () => {
+                using var f = new Fixture(); f.Config.KoStripLegs = true;
+                f.Drops.SkinOnly.Add(1); f.Drops.SkinOnly.Add(3);
+                f.Controller.StripNow(f.Address); f.Controller.StripOnKo(f.Address);
+                for (var i = 0; i < 100; i++) f.Controller.Tick(.1f);
+                Check(f.Drops.Calls == 0 && f.Glamour.Removes == 0 && f.Drops.Writes.Count == 0 && !f.Controller.HasWork, "touched a bare slot");
+                Check(f.Log.Warnings == 0 && f.Log.Lines.Count(l => l.Contains("nothing to detach")) == 4, "warned, or not one line per slot and request");
+                // Dressed again: the same knockout trigger works, nothing was used up.
+                f.Drops.SkinOnly.Clear();
+                f.Controller.StripOnKo(f.Address); f.Commit();
+                Check(f.Drops.Calls == 2 && f.Glamour.Removes == 2, "not detached after dressing");
+            }),
+            ("a bare slot does not hold up the worn ones", () => {
+                using var f = new Fixture(); f.Config.KoStripLegs = f.Config.KoStripFeet = true;
+                f.Drops.SkinOnly.Add(1);
+                f.Controller.StripOnKo(f.Address); f.Commit();
+                Check(f.Drops.Spawns.Count(s => s.Slot == 3) == 1 && f.Drops.Spawns.Count(s => s.Slot == 4) == 2 && f.Drops.Calls == 3 &&
+                      f.Glamour.Removes == 2 && f.Glamour.Worn["Body"].Item == 2002, "wrong slots came off");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 2 && !f.Glamour.Restores.Exists(r => r.Slot == "Body"), "restored a slot that never came off");
+            }),
+            ("a second detachment leaves the body bared by the first alone", () => {
+                using var f = new Fixture(); f.Controller.StripNow(f.Address); f.Commit();
+                f.Drops.SkinOnly.Add(1); f.Controller.StripNow(f.Address); f.Commit();
+                Check(f.Drops.Calls == 1 && f.Glamour.Removes == 1, "dropped the bare body");
+                f.Controller.Reset(restoreOutfits: true);
+                Check(f.Glamour.Restores.Count == 1 && f.Glamour.Restores[0].Item == 2002, "outfit not put back");
+            }),
+            ("a requested slot that is bare is skipped, and works once dressed", () => {
+                using var f = new Fixture(); f.Drops.SkinOnly.Add(1);
+                Check(!f.Controller.SlideOffSlot(f.Address, 1) && f.Drops.Calls == 0 && f.Glamour.Removes == 0, "took the bare body");
+                Check(f.Controller.SlideOffSlot(f.Address, 3), "legs held up");
+                f.Drops.SkinOnly.Clear();
+                Check(f.Controller.SlideOffSlot(f.Address, 1), "body not taken once dressed");
+            }),
+            ("an ally's or enemy's bare slot retires nobody's piece", () => {
+                using var f = new Fixture(); f.Config.KoStripEnemies = true; f.Drops.SkinOnly.Add(1);
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
+                Check(f.Drops.RetireRequests == 0 && f.Drops.Calls == 0 && f.Drops.Writes.Count == 0 && f.Log.Warnings == 0, "made room for nothing");
+                f.Drops.SkinOnly.Clear();
+                f.Controller.StripOtherOnKo(f.OtherAddress, ally: false);
+                Check(f.Drops.RetireRequests == 1 && f.Drops.Calls == 1, "not detached once dressed");
             }),
             ("original remains until rendered clone is ready", () => {
                 using var f = new Fixture(); f.Controller.StripNow(f.Address); f.Controller.Tick(.1f);
@@ -482,7 +581,7 @@ unsafe class Program
             // One slot on request on the player (SlideOffSlot).
             ("a requested slot slides off, skipping what is not worn or already off", () => {
                 using var f = new Fixture(); f.Glamour.Worn["Neck"] = (3001, 0, 0);
-                f.Drops.Bare.Add(5);
+                f.Drops.ModelIds[5] = 0;
                 Check(!f.Controller.SlideOffSlot(f.Address, 5), "took an empty slot");
                 Check(f.Controller.SlideOffSlot(f.Address, 6), "necklace not taken");
                 Check(f.Drops.Spawns.Count == 1 && f.Drops.Spawns[0] == (6, "j_kubi") && f.Drops.SpawnModes[0].SlideOff,

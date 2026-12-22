@@ -1,6 +1,7 @@
 using System.Numerics;
 using AdvancedRagdoll;
 using Lumina;
+using Lumina.Data.Parsing;
 using CombatSimulator.Animation;
 
 // Dropped gear chooses its physics path from the bones its mesh is skinned to (GearCoverage), not from the slot.
@@ -59,6 +60,172 @@ internal static partial class Seams
         foreach (var kind in Enum.GetValues<GearKind>())
             Expect(GearCoverage.IsClothing(kind) != GearCoverage.IsTrinket(kind) || kind == GearKind.Hat, $"{kind} is both or neither");
         Expect(GearCoverage.GarmentCode(GearKind.Top) == 1 && GearCoverage.GarmentCode(GearKind.Lower) == 3, "library garment codes");
+        // What weighs as cloth: exactly these (a piece's mass follows its kind, not whether it has skin to hide).
+        Expect(Enum.GetValues<GearKind>().Where(GearCoverage.IsClothing)
+            .SequenceEqual([GearKind.Top, GearKind.Hands, GearKind.Lower, GearKind.Feet]), "clothing kinds");
+    }
+
+    /// <summary>Which models are an empty slot, and which materials are the body's skin (game paths, a mod's files on disk).</summary>
+    internal static void SkinMaterials()
+    {
+        Expect(Enumerable.Range(0, 65536).Where(id => GearCoverage.IsEmptySlotModel((ushort)id)).SequenceEqual([0, 9903]), "empty slot models");
+        foreach (var skin in new[]
+        {
+            "chara/human/c0201/obj/body/b0001/material/v0001/mt_c0201b0001_a.mtrl",
+            "|3_0_x|D:/Mods/Equipment/Skin/chara/human/c0201/obj/body/b0001/material/v0001/mt_c0201b0001_x.mtrl",
+            @"D:\Mods\equipment\chara\human\c1401\obj\body\b0101\material\v0001\mt_c1401b0101_a.mtrl",
+        })
+            Expect(GearCoverage.IsSkinMaterial(skin), $"not recognised as skin: {skin}");
+        foreach (var item in new[]
+        {
+            "", "chara/equipment/e0103/material/v0001/mt_c0201e0103_top_a.mtrl",
+            "chara/accessory/a0001/material/v0001/mt_c0101a0001_nek_a.mtrl",
+            "D:/Mods/Body/Outfit/chara/equipment/e0103/material/v0001/mt_c0201e0103_top_a.mtrl",
+            "D:/Mods/body/chara/accessory/a0001/material/v0001/mt_c0101a0001_nek_a.mtrl",
+        })
+            Expect(!GearCoverage.IsSkinMaterial(item), $"taken for skin: {item}");
+    }
+
+    // A model with one mesh per entry: a material, the bone it is skinned to and the size of its one triangle (m).
+    // A weight of 0 makes the vertices unreadable for the decoder, as an unknown vertex format would.
+    static ModelGeometryData Model(params (ushort Material, string Bone, float Size, uint Attribute, byte Weight)[] meshes)
+    {
+        const int stride = 20;
+        var bytes = new byte[meshes.Length * (3 * stride + 6)];
+        var indexStart = meshes.Length * 3 * stride;
+        var strings = new List<byte>();
+        var offsets = new List<uint>();
+        for (int m = 0; m < meshes.Length; m++)
+        {
+            offsets.Add((uint)strings.Count);
+            strings.AddRange(System.Text.Encoding.UTF8.GetBytes(meshes[m].Bone + "\0"));
+            for (int v = 0; v < 3; v++)
+            {
+                int at = (m * 3 + v) * stride;
+                BitConverter.TryWriteBytes(bytes.AsSpan(at), v == 1 ? meshes[m].Size : 0f);
+                BitConverter.TryWriteBytes(bytes.AsSpan(at + 4), v == 2 ? meshes[m].Size : 0f);
+                bytes[at + 12] = meshes[m].Weight;
+                bytes[at + 16] = (byte)m;
+                BitConverter.TryWriteBytes(bytes.AsSpan(indexStart + (m * 3 + v) * 2), (ushort)v);
+            }
+        }
+        var elements = new MdlStructs.VertexElement[]
+        {
+            new() { Offset = 0, Type = 2, Usage = 0 }, new() { Offset = 12, Type = 8, Usage = 1 }, new() { Offset = 16, Type = 5, Usage = 2 },
+        };
+        return new ModelGeometryData
+        {
+            Data = bytes,
+            FileHeader = new() { VertexOffset = [0, 0, 0], IndexOffset = [(uint)indexStart, 0, 0] },
+            Lods = [new() { MeshIndex = 0, MeshCount = (ushort)meshes.Length }],
+            Strings = strings.ToArray(), BoneNameOffsets = offsets.ToArray(),
+            BoneTables = [new() { BoneIndex = Enumerable.Range(0, meshes.Length).Select(i => (ushort)i).ToArray(), BoneCount = (byte)meshes.Length }],
+            VertexDeclarations = meshes.Select(_ => new MdlStructs.VertexDeclarationStruct { VertexElements = elements }).ToArray(),
+            Meshes = meshes.Select((mesh, m) => new MdlStructs.MeshStruct
+            {
+                VertexCount = 3, IndexCount = 3, MaterialIndex = mesh.Material, SubMeshIndex = (ushort)m, SubMeshCount = 1,
+                StartIndex = (uint)m * 3, VertexBufferOffset = [(uint)(m * 3 * stride), 0, 0], VertexBufferStride = [stride, 0, 0],
+            }).ToArray(),
+            Submeshes = meshes.Select((mesh, m) => new MdlStructs.SubmeshStruct
+                { IndexOffset = (uint)m * 3, IndexCount = 3, AttributeIndexMask = mesh.Attribute }).ToArray(),
+        };
+    }
+
+    /// <summary>A model that was read and shows only skin has nothing to detach; any other surface is a piece.</summary>
+    internal static void SkinOnlyModels()
+    {
+        ISet<int> skin = new HashSet<int> { 0 };
+        GearCoverage.Result Of(ModelGeometryData data, uint attributes = 1) => GearCoverage.ClassifyModel(data, attributes, skin, out _);
+        var body = ((ushort)0, "j_sebo_b", .4f, 0u, (byte)255);
+        Expect(Of(Model(body, (0, "j_kosi", .4f, 0, 255))).NothingToDetach, "the bare body has something to detach");
+        // Unreadable: the old fallback (a small rigid piece at the waist), never "nothing".
+        var unreadable = GearCoverage.Classify(new Dictionary<string, float>());
+        Expect(!unreadable.NothingToDetach && unreadable is { Kind: GearKind.Necklace, Anchor: "j_kosi" }, "unreadable model");
+        Expect(!Of(new ModelGeometryData()).NothingToDetach, "a model without geometry counted as read");
+        Expect(!Of(Model(body, (1, "j_kosi", .4f, 0, 0))).NothingToDetach, "an unreadable mesh counted as skin");
+        // Skin and a small decoration (a few cm²): the decoration alone decides.
+        var decorated = Of(Model(body, (1, "j_kubi", .03f, 0, 255)));
+        Expect(decorated is { NothingToDetach: false, Kind: GearKind.Necklace, Anchor: "j_kubi" } &&
+               MathF.Abs(decorated.Area - .00045f) < 1e-6f, $"skin with a decoration: {decorated}");
+        // A hidden part (its attribute off) and a leftover without area are nothing to see; switched on, a piece.
+        var hidden = Model(body, (1, "j_kubi", .03f, 2, 255));
+        Expect(Of(hidden).NothingToDetach && !Of(hidden, 3).NothingToDetach, "attribute of a hidden part ignored");
+        Expect(Of(Model(body, (1, "j_kubi", 0, 0, 255))).NothingToDetach, "a triangle without area counted as a piece");
+        // Cloth only in the extra meshes (glass): the weights leave them out, but it is not a bare body.
+        var glass = Model(body, (1, "j_kubi", .03f, 0, 255));
+        glass.Lods[0].MeshCount = 1; glass.ExtraLodEnabled = true;
+        glass.ExtraLods = [new() { GlassMeshIndex = 1, GlassMeshCount = 1 }];
+        Expect(!Of(glass).NothingToDetach, "a glass part counted as nothing");
+        // Cloth over skin: the same result as for the cloth alone.
+        var cloth = Of(Model(body, (1, "j_sebo_c", .3f, 0, 255), (1, "j_ude_a_l", .3f, 0, 255)));
+        Expect(cloth == Of(Model((1, "j_sebo_c", .3f, 0, 255), (1, "j_ude_a_l", .3f, 0, 255))) && cloth.Kind == GearKind.Top, $"cloth over skin: {cloth}");
+    }
+
+    // The path the game resolves a model's material name to, and what is left over (neither item nor body).
+    static string MaterialPath(string name, string model)
+    {
+        var m = System.Text.RegularExpressions.Regex.Match(name, @"mt_(c\d{4})([a-z])(\d{4})");
+        if (!m.Success) return model[..model.LastIndexOf("/model/")] + "/material/v0001" + name;
+        var (race, type, id) = (m.Groups[1].Value, m.Groups[2].Value, m.Groups[3].Value);
+        return type switch
+        {
+            "e" => $"chara/equipment/e{id}/material/v0001{name}",
+            "a" => $"chara/accessory/a{id}/material/v0001{name}",
+            _ => $"chara/human/{race}/obj/{type switch { "b" => "body", "f" => "face", "h" => "hair", "t" => "tail", "z" => "zear", _ => type }}/{type}{id}/material/v0001{name}",
+        };
+    }
+
+    static string[] MaterialNames(ModelGeometryData data) => System.Text.Encoding.UTF8.GetString(data.Strings)
+        .Split('\0').Where(s => s.EndsWith(".mtrl", StringComparison.Ordinal)).ToArray();
+
+    static readonly string[] Races = Enumerable.Range(1, 18).Select(i => $"c{i:D2}01").Append("c0104").Append("c0204").Append("c9104").Append("c9204").ToArray();
+
+    /// <summary>
+    /// Every vanilla equipment and accessory model of every race with its skin materials left out, as in game:
+    /// which have nothing to detach, which other materials than the item's own and the body's occur, and whether
+    /// leaving the skin out changes the kind. All attributes on (an item's variant can only hide parts).
+    /// </summary>
+    internal static void SkinScan(IEnumerable<string> races)
+    {
+        using var game = new GameData(Environment.GetEnvironmentVariable("FFXIV_SQPACK") ?? @"C:/Program Files (x86)/SquareEnix/FINAL FANTASY XIV - A Realm Reborn/game/sqpack");
+        var only = races.ToArray();
+        var others = new SortedDictionary<string, int>();
+        int total = 0, unparsed = 0, fallback = 0, mismatch = 0;
+        foreach (var race in only.Length > 0 ? only : Races)
+        {
+            int models = 0, withSkin = 0;
+            var nothing = new List<string>();
+            foreach (var suffix in new[] { "met", "top", "glv", "dwn", "sho", "ear", "nek", "wrs", "rir", "ril" })
+            for (int id = 0; id < 10000; id++)
+            {
+                var path = suffix is "ear" or "nek" or "wrs" or "rir" or "ril"
+                    ? $"chara/accessory/a{id:D4}/model/{race}a{id:D4}_{suffix}.mdl" : $"chara/equipment/e{id:D4}/model/{race}e{id:D4}_{suffix}.mdl";
+                if (!game.FileExists(path) || game.GetFile(path)?.Data is not { } raw) continue;
+                models++;
+                ModelGeometryData data;
+                try { data = ReadProbe(raw); }
+                catch (Exception ex) { unparsed++; Console.WriteLine($"  unparsed {path}: {ex.GetBaseException().Message}"); continue; }
+                var names = MaterialNames(data);
+                if (data.Meshes.Any(m => m.MaterialIndex >= names.Length)) { mismatch++; Console.WriteLine($"  material names {path}"); }
+                var skin = new HashSet<int>();
+                for (int i = 0; i < names.Length; i++)
+                {
+                    var material = MaterialPath(names[i], path);
+                    if (GearCoverage.IsSkinMaterial(material)) skin.Add(i);
+                    else if (!material.StartsWith("chara/equipment/") && !material.StartsWith("chara/accessory/"))
+                        others[$"{names[i]} ({path})"] = 1;
+                }
+                if (skin.Count > 0) withSkin++;
+                var result = GearCoverage.ClassifyModel(data, uint.MaxValue, skin, out _);
+                if (id == 0) Console.WriteLine($"  {Path.GetFileName(path)} [{string.Join(" ", names)}] -> {result}");
+                if (result.NothingToDetach) nothing.Add($"e/a{id:D4}_{suffix}({(data.Meshes.Length == 0 ? "no mesh" : skin.Count > 0 ? "skin" : "empty")})");
+                else if (result.Area <= 0) { fallback++; Console.WriteLine($"  no readable surface {path}"); }
+            }
+            total += models;
+            Console.WriteLine($"{race}: {models} models, {withSkin} with skin; nothing to detach {nothing.Count}: {string.Join(" ", nothing)}");
+        }
+        Console.WriteLine($"total {total}, unparsed {unparsed}, without readable surface {fallback}, material name mismatch {mismatch}; other materials: {others.Count}");
+        foreach (var other in others.Keys.Take(40)) Console.WriteLine($"  {other}");
     }
 
     /// <summary>Classify model files (e.g. a mod's) and print the shares and the heaviest bones.</summary>

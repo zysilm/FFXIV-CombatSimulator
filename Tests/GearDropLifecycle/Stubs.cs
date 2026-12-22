@@ -77,9 +77,11 @@ namespace CombatSimulator.Animation
         internal readonly List<(int Slot, bool SlideOff)> SpawnModes = new();
         public int Calls, FailCall = -1, Judged, RetireRequests, LastKeep = -1;
         public bool SourceUnchanged = true, Detachable = true, Equipped = true;
-        // Model slots that render nothing (in addition to Equipped = false for all).
-        public readonly HashSet<int> Bare = new();
-        internal readonly List<(int Slot, GearKind Kind, bool HideSkin, string? Hidden)> SpawnKinds = new();
+        // The model id drawn in a slot, where it is not an ordinary item's (0: nothing worn, the body's underwear).
+        public readonly Dictionary<int, ushort> ModelIds = new();
+        // Model slots whose item was read and shows only the bare body.
+        public readonly HashSet<int> SkinOnly = new();
+        internal readonly List<(int Slot, GearKind Kind, string? Hidden)> SpawnKinds = new();
         // What each model slot's mesh covers. Defaults are the skin weights of ordinary items of that slot;
         // a test replaces one (e.g. a necklace model that is really a top with a skirt).
         internal readonly Dictionary<int, Dictionary<string, float>> Covers = new()
@@ -95,12 +97,13 @@ namespace CombatSimulator.Animation
             [8] = new() { ["j_kusu_a_r"] = 1 },
             [9] = new() { ["j_kusu_a_l"] = 1 },
         };
-        internal GearCoverage.Result ClassifyGear(nint address, int modelSlot) => GearCoverage.Classify(Covers[modelSlot]);
+        internal GearCoverage.Result ClassifyGear(nint address, int modelSlot)
+            => SkinOnly.Contains(modelSlot) ? new GearCoverage.Result { NothingToDetach = true } : GearCoverage.Classify(Covers[modelSlot]);
         internal GearDropOperation? SpawnGearDrop(nint address, string bone, int slot, GearKind kind, string? state,
-            bool hideSkin, string? hiddenOppositeRootBone, bool slideOff = false)
+            string? hiddenOppositeRootBone, bool slideOff = false)
         {
             Spawns.Add((slot, bone));
-            SpawnKinds.Add((slot, kind, hideSkin, hiddenOppositeRootBone));
+            SpawnKinds.Add((slot, kind, hiddenOppositeRootBone));
             SpawnModes.Add((slot, slideOff));
             if (++Calls == FailCall) return null;
             var operation = new GearDropOperation(); Operations.Add(operation); return operation;
@@ -113,7 +116,7 @@ namespace CombatSimulator.Animation
         internal unsafe bool IsSameLiveActor(nint address, uint objectIndex, uint entityId)
             => ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)address)->ObjectIndex == objectIndex &&
                ((FFXIVClientStructs.FFXIV.Client.Game.Object.GameObject*)address)->EntityId == entityId;
-        internal bool HasEquipmentInSlot(nint address, int modelSlot) => Equipped && !Bare.Contains(modelSlot);
+        internal bool HasEquipmentInSlot(nint address, int modelSlot) => Equipped && !GearCoverage.IsEmptySlotModel(ModelIds.GetValueOrDefault(modelSlot, (ushort)103));
         internal int RetireOldestOthersGearPieces(int keep) { RetireRequests++; LastKeep = keep; return 0; }
         // Direct writes of an equipment slot (model and dyes), applied to the actor's draw data.
         internal readonly List<(nint Address, FFXIVClientStructs.FFXIV.Client.Game.Character.DrawDataContainer.EquipmentSlot Slot, ulong Value)> Writes = new();
@@ -137,8 +140,9 @@ namespace Dalamud.Plugin.Services
     public sealed class Log : IPluginLog
     {
         public readonly List<string> Lines = new();
+        public int Warnings;
         public void Info(string message) => Lines.Add(message);
-        public void Warning(string message) => Lines.Add(message);
-        public void Warning(Exception exception, string message) => Lines.Add(message);
+        public void Warning(string message) { Warnings++; Lines.Add(message); }
+        public void Warning(Exception exception, string message) { Warnings++; Lines.Add(message); }
     }
 }

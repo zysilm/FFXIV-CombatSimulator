@@ -43,7 +43,10 @@ internal static class GearCoverage
     internal readonly record struct Result(GearKind Kind, string Anchor, float Torso, float Wrap, float Lower,
         float Hands, float Feet, float Head, float Area, int Fingers = 0, float Hips = 0, float Ear = 0, float Arm = 0, float Chest = 0)
     {
-        public override string ToString() =>
+        /// <summary>The model was read and shows nothing besides skin (the bare body): there is no piece to drop.</summary>
+        public bool NothingToDetach { get; init; }
+
+        public override string ToString() => NothingToDetach ? "skin only, nothing to detach" :
             $"{Kind} anchor={Anchor} torso={Torso:F2} wrap={Wrap:F2} lower={Lower:F2} hands={Hands:F2} feet={Feet:F2} " +
             $"head={Head:F2} ear={Ear:F2} hips={Hips:F2} arm={Arm:F2} fingers={Fingers} area={Area * 1e4f:F0}cm2";
     }
@@ -164,6 +167,88 @@ internal static class GearCoverage
         return result with { Kind = kind, Anchor = anchor };
     }
 
+    /// <summary>
+    /// The body's own underwear, not an item: model id 0 (nothing worn) and 9903, the same smallclothes as NPCs wear
+    /// them (no item has that model). Such a slot is empty.
+    /// </summary>
+    internal static bool IsEmptySlotModel(ushort modelId) => modelId is 0 or 9903;
+
+    /// <summary>
+    /// Is this material (its resource path: a game path, or a mod's file on disk) the skin of the body? Skin lies
+    /// under chara/human/cXXXX/obj/body/, also in a mod's folder; a worn item's own material lies under
+    /// equipment/ or accessory/, wherever the mod itself is kept.
+    /// </summary>
+    internal static bool IsSkinMaterial(string path)
+    {
+        path = path.Replace('\\', '/');
+        int Last(string folder) => path.LastIndexOf(folder, StringComparison.OrdinalIgnoreCase);
+        var body = Last("/body/");
+        return body >= 0 && body > Last("/equipment/") && body > Last("/accessory/");
+    }
+
+    /// <summary>
+    /// Classify a model that was read: its visible surface without the skin materials. Nothing to detach when no
+    /// other surface is visible at all.
+    /// </summary>
+    internal static Result ClassifyModel(ModelGeometryData data, uint attributes, ISet<int> skinMaterials,
+        out Dictionary<string, float> weights)
+    {
+        weights = BoneWeights(data, attributes, skinMaterials);
+        var result = Classify(weights);
+        return result.Area <= 0 && ShowsOnlySkin(data, attributes, skinMaterials) ? result with { NothingToDetach = true } : result;
+    }
+
+    // No visible surface outside the skin materials, also in the meshes the weights leave out (glass, crest). A mesh
+    // whose vertices cannot be read may show something: then it is not "only skin".
+    private static bool ShowsOnlySkin(ModelGeometryData data, uint attributes, ISet<int> skinMaterials)
+    {
+        if (data.Lods.Length == 0) return false;
+        var ranges = new List<(int Start, int Count)> { (data.Lods[0].MeshIndex, data.Lods[0].MeshCount) };
+        if (data.ExtraLodEnabled && data.ExtraLods.Length > 0)
+        {
+            var extra = data.ExtraLods[0];
+            ranges.Add((extra.GlassMeshIndex, extra.GlassMeshCount));
+            ranges.Add((extra.MaterialChangeMeshIndex, extra.MaterialChangeMeshCount));
+            ranges.Add((extra.CrestChangeMeshIndex, extra.CrestChangeMeshCount));
+        }
+        foreach (var (start, count) in ranges)
+            for (int m = start; m < Math.Min(data.Meshes.Length, start + count); m++)
+            {
+                var mesh = data.Meshes[m];
+                if (skinMaterials.Contains(mesh.MaterialIndex) || mesh.IndexCount == 0) continue;
+                if (mesh.SubMeshCount > 0)
+                {
+                    if (mesh.SubMeshIndex + mesh.SubMeshCount > data.Submeshes.Length) return false;
+                    var visible = false;
+                    for (int s = mesh.SubMeshIndex; s < mesh.SubMeshIndex + mesh.SubMeshCount; s++)
+                        visible |= data.Submeshes[s].IndexCount > 0 &&
+                                   (data.Submeshes[s].AttributeIndexMask & attributes) == data.Submeshes[s].AttributeIndexMask;
+                    if (!visible) continue;
+                }
+                // Decoded, but every triangle without area: a hidden leftover. Anything else is something to see.
+                if (!DecodeMesh(data, m, attributes, out var vertices, out var triangles) ||
+                    vertices.Count == 0 || triangles.Count > 0) return false;
+            }
+        return true;
+    }
+
+    // One mesh of LOD 0 in bind pose, its influences numbered by the model's bone names. False: no bone table.
+    private static bool DecodeMesh(ModelGeometryData data, int m, uint attributes,
+        out List<RenderedGeometryVertex> vertices, out List<int> triangles)
+    {
+        vertices = new List<RenderedGeometryVertex>();
+        triangles = new List<int>();
+        var mesh = data.Meshes[m];
+        if (mesh.BoneTableIndex >= data.BoneTables.Length) return false;
+        int bones = data.BoneNameOffsets.Length;
+        var map = Array.ConvertAll(data.BoneTables[mesh.BoneTableIndex].BoneIndex, b => b < bones ? b : -1);
+        var identity = new Matrix4x4[Math.Max(1, bones)];
+        Array.Fill(identity, Matrix4x4.Identity);
+        RenderedGeometryDecoder.Append(data, 0, m, -1, attributes, new bool[data.Shapes.Length], map, identity, null,
+            Matrix4x4.Identity, vertices, triangles);
+        return true;
+    }
+
     /// <summary>A small rigid piece (earrings, a necklace, bracelets, a ring).</summary>
     internal static bool IsTrinket(GearKind kind) => kind >= GearKind.Earrings;
 
@@ -175,7 +260,7 @@ internal static class GearCoverage
         _ => Array.Empty<(string, string)>(),
     };
 
-    /// <summary>Whether the piece is cloth (hides baked-in skin materials, deforms as cloth).</summary>
+    /// <summary>Whether the piece is cloth (deforms and weighs as cloth).</summary>
     internal static bool IsClothing(GearKind kind) => kind is GearKind.Top or GearKind.Lower or GearKind.Hands or GearKind.Feet;
 
     /// <summary>The library's garment code (GarmentTether): 1 = top, 3 = lower garment, else 0.</summary>
@@ -193,21 +278,11 @@ internal static class GearCoverage
         if (data.Lods.Length == 0) return result;
         var names = new string[data.BoneNameOffsets.Length];
         for (int i = 0; i < names.Length; i++) names[i] = RenderedGeometryDecoder.StringAt(data.Strings, data.BoneNameOffsets[i]);
-        var identity = new Matrix4x4[Math.Max(1, names.Length)];
-        Array.Fill(identity, Matrix4x4.Identity);
-        var shapes = new bool[data.Shapes.Length];
         var lod = data.Lods[0];
         for (int m = lod.MeshIndex; m < Math.Min(data.Meshes.Length, lod.MeshIndex + lod.MeshCount); m++)
         {
-            var mesh = data.Meshes[m];
-            if (skipMaterials?.Contains(mesh.MaterialIndex) == true || mesh.BoneTableIndex >= data.BoneTables.Length) continue;
-            var palette = data.BoneTables[mesh.BoneTableIndex].BoneIndex;
-            var map = new int[palette.Length];
-            for (int i = 0; i < map.Length; i++) map[i] = palette[i] < names.Length ? palette[i] : -1;
-            var vertices = new List<RenderedGeometryVertex>();
-            var triangles = new List<int>();
-            RenderedGeometryDecoder.Append(data, 0, m, -1, attributes, shapes, map, identity, null, Matrix4x4.Identity,
-                vertices, triangles);
+            if (skipMaterials?.Contains(data.Meshes[m].MaterialIndex) == true ||
+                !DecodeMesh(data, m, attributes, out var vertices, out var triangles)) continue;
             for (int t = 0; t + 2 < triangles.Count; t += 3)
             {
                 var a = vertices[triangles[t]]; var b = vertices[triangles[t + 1]]; var c = vertices[triangles[t + 2]];

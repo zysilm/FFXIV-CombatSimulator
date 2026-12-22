@@ -251,7 +251,6 @@ public unsafe partial class DismembermentController : IDisposable
         public List<(int Slot, nint Ptr)>? GearHiddenModels; // nulled model pointers, restored on despawn
         public HashSet<int>? GearHiddenSlots;                // slots already cached (avoid dup caching)
         public Vector3 GearExtraOffset;                      // body-frame offset bone->piece centroid
-        public bool GearHideSkin;                            // clothing: hide the baked-in skin material(s)
         public List<(int Idx, nint Ptr)>? GearHiddenMaterials; // nulled skin material pointers (restored)
         public HashSet<int>? GearHiddenMatSet;
         public List<(int Idx, Vector3 T, Quaternion R, Vector3 S)>? GearPoseSnapshot; // frozen pose (independent)
@@ -472,7 +471,6 @@ public unsafe partial class DismembermentController : IDisposable
         public int GearKeepModelSlot = -1;
         public GearKind GearKind;
         public string? GearExpectedAppearanceSignature;
-        public bool GearHideSkin;
         public string? GearHiddenOppositeRootBone;
         public bool GearRealAttachmentRequested;
         public bool GearTethered;
@@ -811,7 +809,7 @@ public unsafe partial class DismembermentController : IDisposable
     /// With no hold ticked a garment never waits and plays the configured hold slip instead (GarmentRelease).
     /// <paramref name="kind"/> is what the model covers (<see cref="ClassifyGear"/>); it alone picks the physics.</summary>
     internal GearDropOperation? SpawnGearDrop(nint sourceAddress, string attachBone, int keepModelSlot, GearKind kind,
-        string? glamourBase64, bool hideSkin = false, string? hiddenOppositeRootBone = null, bool slideOff = false)
+        string? glamourBase64, string? hiddenOppositeRootBone = null, bool slideOff = false)
     {
         if (sourceAddress == nint.Zero || string.IsNullOrEmpty(attachBone) || keepModelSlot < 0) return null;
 
@@ -864,7 +862,6 @@ public unsafe partial class DismembermentController : IDisposable
             // clone cannot arm against that bootstrap appearance while a race/customize redraw is
             // still pending.
             GearExpectedAppearanceSignature = GetModelAppearanceSignature(srcCb->Models[keepModelSlot]),
-            GearHideSkin = hideSkin,
             GearHiddenOppositeRootBone = hiddenOppositeRootBone,
         };
         CaptureSourceIdentity(p);
@@ -1212,7 +1209,6 @@ public unsafe partial class DismembermentController : IDisposable
             GearNothingTicked = p.GearNothingTicked,
             GearHolds = p.GearHolds,
             GearExpectedAppearanceSignature = p.GearExpectedAppearanceSignature,
-            GearHideSkin = p.GearHideSkin,
             GearHiddenOppositeRootBone = p.GearHiddenOppositeRootBone,
         });
         log.Info($"Dismember: clone idx={index} bone={p.LimbRootBone} at ({severancePos.X:F1},{severancePos.Y:F1},{severancePos.Z:F1})");
@@ -3729,7 +3725,7 @@ public unsafe partial class DismembermentController : IDisposable
         }
         HideNonKeptModels(c);
         HideWeapons(c);
-        if (c.GearHideSkin) HideSkinMaterials(c); // clothing: drop the baked-in body skin, keep the cloth
+        HideSkinMaterials(c); // drop the baked-in body skin, keep the piece
 
         // Auto-recycle: a dropped piece left lying around indefinitely is exactly what can survive
         // into a zone change and hit the same unsafe-write crash class the rest of this cleanup path
@@ -6228,12 +6224,11 @@ public unsafe partial class DismembermentController : IDisposable
                 cb->Models[slot] = (RenderModel*)ptr;
     }
 
-    // Clothing only: an equipment "top" model bakes in the body skin as a SEPARATE material (e.g. a
-    // /body/ skin .mtrl) alongside the cloth material. Null the skin material pointer(s) on the kept
-    // model so only the cloth renders. Identified by the resource path ("/body/" = skin; cloth is
-    // "/equipment/", accessories are "/accessory/"), so this is a no-op for hats/accessories. Pointers
-    // are cached and restored on despawn. NOTE: nulling a material is riskier than a model (the renderer
-    // indexes materials per-submesh); kept behind the clothing toggle.
+    // An equipment "top" model bakes in the body skin as a SEPARATE material (e.g. a /body/ skin .mtrl)
+    // alongside the cloth material. Null the skin material pointer(s) on the kept model, whatever kind of
+    // piece it is, so only the piece renders. Identified by the resource path (GearCoverage.IsSkinMaterial);
+    // a no-op for a model without skin (ordinary hats and accessories). Pointers are cached and restored on
+    // despawn. NOTE: nulling a material is riskier than a model (the renderer indexes materials per-submesh).
     private RenderModel* GetKeptModel(Clone c)
     {
         if (c.Chara == null || c.GearKeepModelSlot < 0) return null;
@@ -6317,7 +6312,8 @@ public unsafe partial class DismembermentController : IDisposable
         character->DrawData.LoadEquipment(slot, &model, true);
     }
 
-    /// <summary>Does this human draw a real equipment model (not the bare body) in model slot <paramref name="modelSlot"/>?</summary>
+    /// <summary>Does this human draw a real equipment model (not the bare body or its underwear) in model slot
+    /// <paramref name="modelSlot"/>? Asked of what is drawn, so a glamour counts as worn.</summary>
     internal bool HasEquipmentInSlot(nint address, int modelSlot)
     {
         if (address == nint.Zero) return false;
@@ -6327,7 +6323,7 @@ public unsafe partial class DismembermentController : IDisposable
         if (cb->GetModelType() != CharacterBase.ModelType.Human) return false;
         if (cb->Models == null || modelSlot < 0 || modelSlot >= cb->SlotCount || cb->Models[modelSlot] == null) return false;
         var human = (Human*)cb;
-        return modelSlot < human->EquipmentModels.Length && human->EquipmentModels[modelSlot].Id != 0;
+        return modelSlot < human->EquipmentModels.Length && !GearCoverage.IsEmptySlotModel(human->EquipmentModels[modelSlot].Id);
     }
 
     /// <summary>
@@ -6415,10 +6411,7 @@ public unsafe partial class DismembermentController : IDisposable
             if (mat == null) continue;
             var rh = mat->MaterialResourceHandle;
             if (rh == null) continue;
-            var path = Encoding.UTF8.GetString(rh->FileName.AsSpan());
-
-
-            if (!string.IsNullOrEmpty(path) && path.Contains("/body/", StringComparison.OrdinalIgnoreCase))
+            if (GearCoverage.IsSkinMaterial(Encoding.UTF8.GetString(rh->FileName.AsSpan())))
             {
                 c.GearHiddenMatSet.Add(i);
                 c.GearHiddenMaterials.Add((i, (nint)mat));
@@ -6516,7 +6509,7 @@ public unsafe partial class DismembermentController : IDisposable
             return modelSpec;
 
         var half = ComputeGearShapeHalf(parts) * scale;
-        var mass = c.GearHideSkin && !pairedPiece ? 0.8f : GearPieceMass;
+        var mass = GearCoverage.IsClothing(c.GearKind) && !pairedPiece ? 0.8f : GearPieceMass;
         return new GearShapeSpec(parts, scale, half, off * scale, mass);
     }
 
@@ -6534,7 +6527,7 @@ public unsafe partial class DismembermentController : IDisposable
         var fittedParts = BuildModelDrivenGearShapeParts(c.GearKind, targetHalf, templateParts, templateHalf);
         var half = ComputeGearShapeHalf(fittedParts) * scale;
         spec = new GearShapeSpec(fittedParts, scale, half, templateOffset * scale,
-            c.GearHideSkin ? 0.8f : GearPieceMass);
+            GearCoverage.IsClothing(c.GearKind) ? 0.8f : GearPieceMass);
 
         log.Verbose(
             $"GearDrop: clone idx={c.ObjectIndex} slot={c.GearKeepModelSlot} mdl proxy path={modelPath} " +

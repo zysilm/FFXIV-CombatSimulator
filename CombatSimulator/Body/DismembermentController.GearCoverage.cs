@@ -17,7 +17,8 @@ public unsafe partial class DismembermentController
     /// <summary>
     /// Classify the model <paramref name="address"/> renders in <paramref name="modelSlot"/> by the surface it
     /// covers per body region: the visible submeshes (enabled attributes), skin materials left out. A model that
-    /// cannot be read is a small rigid piece at the waist (logged).
+    /// was read and shows only skin has nothing to detach; one that cannot be read is a small rigid piece at the
+    /// waist (logged).
     /// </summary>
     internal GearCoverage.Result ClassifyGear(nint address, int modelSlot)
     {
@@ -37,8 +38,7 @@ public unsafe partial class DismembermentController
             {
                 var material = model->Materials[i];
                 if (material != null && material->MaterialResourceHandle != null &&
-                    Encoding.UTF8.GetString(material->MaterialResourceHandle->FileName.AsSpan())
-                        .Contains("/body/", StringComparison.OrdinalIgnoreCase))
+                    GearCoverage.IsSkinMaterial(Encoding.UTF8.GetString(material->MaterialResourceHandle->FileName.AsSpan())))
                     skipped.Add(i);
             }
         var key = (path, model->EnabledAttributeIndexMask, string.Join(",", skipped));
@@ -50,8 +50,7 @@ public unsafe partial class DismembermentController
                 log.Warning($"GearDrop: coverage of slot {modelSlot} unreadable ({path}); dropping it as a small rigid piece");
                 return fallback;
             }
-            var weights = GearCoverage.BoneWeights(data, model->EnabledAttributeIndexMask, skipped);
-            var result = GearCoverage.Classify(weights);
+            var result = GearCoverage.ClassifyModel(data, model->EnabledAttributeIndexMask, skipped, out var weights);
             log.Info($"GearDrop: coverage slot={modelSlot} -> {result} bones=[{GearCoverage.TopBones(weights)}] ({route})");
             if (coverageCache.Count > 256) coverageCache.Clear();
             coverageCache[key] = result;

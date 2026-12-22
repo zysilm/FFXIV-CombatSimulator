@@ -83,7 +83,7 @@ public unsafe partial class DismembermentController
                     // Disabled variants may have empty material slots. Exclude them from the
                     // mesh without dropping the other slots or relaxing signature checks.
                     if (mat == null || mat->MaterialResourceHandle == null) { hidden.Add(i); continue; }
-                    if (Encoding.UTF8.GetString(mat->MaterialResourceHandle->FileName.AsSpan()).Contains("/body/", StringComparison.OrdinalIgnoreCase)) hidden.Add(i);
+                    if (GearCoverage.IsSkinMaterial(Encoding.UTF8.GetString(mat->MaterialResourceHandle->FileName.AsSpan()))) hidden.Add(i);
                 }
                 uint attributes = source->EnabledAttributeIndexMask;
                 var writer = AppDomain.CurrentDomain.GetAssemblies()
